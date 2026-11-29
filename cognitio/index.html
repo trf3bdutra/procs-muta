@@ -3508,7 +3508,7 @@ function cogMonoFallback(it){
  const cnj=String(it.processo||''),classe=it.recurso||it.classe||'',assunto=it.assunto||it.assunto_detalhado||it.assuntoDet||'';
  const f={processo:cnj,Processo:cnj,classe_judicial:classe,Classe:classe,assunto_judicial:assunto,Assunto:assunto,tarefa_atual:it.tarefa||'Monocráticas',polo_ativo:it.partes||'',etiquetas:it.etiquetas||'',prioridade:''};
  const assinado=!!it.data_assinatura||/assinado/i.test(String(it.equipe?.situacao||''));
- const r={Processo:cnj,Destino:'monocratica','Mono - Tipo de ato':it.triagem?.ato||it.prontuario_triagem?.ctl?.tipoAto||'','Tipo de Julgamento':it.prontuario_triagem?.cartao?.tipoJ||classe,'Detalhamento do caso':it.tipo_caso||it.assunto_detalhado||'','Tópico-síntese':it.resultado||it.observacao||'',SERVIDOR:it.equipe?.minuta||'',Assinado:assinado?'Sim':'','Data da Assinatura':it.data_assinatura||''};
+ const r={Processo:cnj,Destino:'Monocrática','Mono - Tipo de ato':it.triagem?.ato||it.prontuario_triagem?.ctl?.tipoAto||'','Tipo de Julgamento':it.prontuario_triagem?.cartao?.tipoJ||classe,'Detalhamento do caso':it.tipo_caso||it.assunto_detalhado||'','Tópico-síntese':it.resultado||it.observacao||'',SERVIDOR:it.equipe?.minuta||'',Assinado:assinado?'Sim':'','Data da Assinatura':it.data_assinatura||''};
  const o=proc(f,r);o.row=r;return o;
 }
 function cogMonoBase(){
@@ -3516,7 +3516,7 @@ function cogMonoBase(){
  for(const it of COG_MONO_LOTE?.itens||[]){
   const d=dg(it.processo);if(d.length!==20||vistos.has(d))continue;vistos.add(d);
   const base=IDX.get(d),o=base?Object.assign({},base,{row:Object.assign({},base.row||{})}):cogMonoFallback(it);
-  o.row=o.row||{};o.row.Destino='monocratica';
+  o.row=o.row||{};o.row.Destino='Monocrática';
   const ato=it.triagem?.ato||it.prontuario_triagem?.ctl?.tipoAto;if(ato&&!o.row['Mono - Tipo de ato'])o.row['Mono - Tipo de ato']=ato;
   if(it.data_assinatura||/assinado/i.test(String(it.equipe?.situacao||''))){o.row.Assinado='Sim';if(it.data_assinatura)o.row['Data da Assinatura']=it.data_assinatura;}
   o.dest={k:'mono',t:'Monocrática · lote GitHub'};o.monoE=true;
