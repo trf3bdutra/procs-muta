@@ -62,14 +62,14 @@ test('classificação conservadora dos atos, sem conclusão fictícia',()=>{
 });
 test('aba Monocráticas reproduz exatamente os CNJs do lote GitHub',()=>{
  const lote=JSON.parse(read('acervo/lotes/adp-mono-terminativas.json'));
- const ids=lote.itens.map(x=>String(x.processo||'').replace(/\\D/g,''));
+ const ids=lote.itens.map(x=>String(x.processo||'').replace(/\D/g,''));
  assert.ok(ids.length>0);
  assert.equal(new Set(ids).size,ids.length,'o lote oficial não deve conter CNJs duplicados');
  const start=html.indexOf('function cogMonoBase(){'),end=html.indexOf('function cogDestinoCarregar()',start);
  assert.ok(start>=0&&end>start,'a aba deve montar sua base a partir do lote oficial');
  const rows=new Map(ids.map(d=>[d,{d,cnj:d,row:{Destino:'sessao'},etq:[],classe:'Classe',cl:'Cl',assunto:'Assunto',tarefa:'Tarefa',secao:'Seção',partes:'Partes'}]));
  const make=new Function('COG_MONO_LOTE','IDX','dg','cogMonoFallback','nz',html.slice(start,end)+';return cogMonoBase;');
- const base=make(lote,rows,x=>String(x||'').replace(/\\D/g,''),()=>{throw Error('fallback inesperado');},x=>String(x||'').normalize('NFD').replace(/[\\u0300-\\u036f]/g,'').toLowerCase())();
+ const base=make(lote,rows,x=>String(x||'').replace(/\D/g,''),()=>{throw Error('fallback inesperado');},x=>String(x||'').toLowerCase())();
  assert.deepEqual(base.map(x=>x.d),ids,'a ordem e o conjunto devem ser os do lote do GitHub');
  assert.ok(base.every(x=>x.row.Destino==='Monocrática'&&x.dest.k==='mono'));
  assert.ok([...rows.values()].every(x=>x.row.Destino==='sessao'),'a montagem não pode alterar a ficha original');
