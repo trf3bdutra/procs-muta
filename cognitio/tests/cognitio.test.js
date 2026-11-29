@@ -71,7 +71,7 @@ test('aba Monocráticas reproduz exatamente os CNJs do lote GitHub',()=>{
  const make=new Function('COG_MONO_LOTE','IDX','dg','cogMonoFallback','nz',html.slice(start,end)+';return cogMonoBase;');
  const base=make(lote,rows,x=>String(x||'').replace(/\\D/g,''),()=>{throw Error('fallback inesperado');},x=>String(x||'').normalize('NFD').replace(/[\\u0300-\\u036f]/g,'').toLowerCase())();
  assert.deepEqual(base.map(x=>x.d),ids,'a ordem e o conjunto devem ser os do lote do GitHub');
- assert.ok(base.every(x=>x.row.Destino==='monocratica'&&x.dest.k==='mono'));
+ assert.ok(base.every(x=>x.row.Destino==='Monocrática'&&x.dest.k==='mono'));
  assert.ok([...rows.values()].every(x=>x.row.Destino==='sessao'),'a montagem não pode alterar a ficha original');
 });
 test('todos os scripts inline têm sintaxe válida',()=>{
