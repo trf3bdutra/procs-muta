@@ -3475,6 +3475,7 @@ function nTriados() { const D = _colD.triados; if (!D) return '…'; const v = n
 function cogTriAnalisado(o){const r=o.row||{},st=r['Status da triagem'];return st==='Triado'||(st!=='A triar'&&!!(String(r['Triado em']||'').trim()||String(r['Registro - Atualizado em']||'').trim()||String(r['Registro - Triagem']||'').trim()));}
 const TRI_FAC={fac:{secao:[],classe:[],assunto:[],tarefa:[],prior:[]},etIn:[],etOut:[],rail:LS.get('cog_tri_rail',{secao:true,tarefa:true,etq:true})};
 let COG_LOTES=null,COG_LOTE=null,COG_LOTE_ERR='',COG_LOTE_LOADING=false,COG_GRUPO='';
+let COG_MONO_LOTE=null,COG_MONO_LOTE_LOADING=false,COG_MONO_LOTE_ERR='';
 let COG_SES_FILTRO='',COG_DEST_COLECAO='';
 function cogSerie(l){return !!(l&&(l.serie||/^adp-serie-/.test(l.id)));}
 function cogGrupoDe(o){const it=COG_LOTE&&(COG_LOTE.itens||[]).find(i=>dg(i.processo)===o.d);return it&&it.grupo||'__';}
@@ -3486,24 +3487,66 @@ function cogSelecaoData(){
  let sess='';if(explicit==='SELECIONADO PREVIAMENTE')sess=dt||(st.sd?'':'reserva');else if(!explicit&&!dest&&!Object.prototype.hasOwnProperty.call(o.row||{},'Seleção Prévia'))sess=legacy.get(o.d)||'';
  if(sess&&(sess==='reserva'||abertas.has(sess)))P.push({o,sess});}return P;
 }
+async function cogMonoLoteCarregar(forca=false){
+ if(COG_MONO_LOTE_LOADING||(!forca&&COG_MONO_LOTE))return;
+ if(forca)COG_MONO_LOTE=null;
+ COG_MONO_LOTE_LOADING=true;COG_MONO_LOTE_ERR='';
+ if(COG==='mono')refazTriEm();
+ try{
+  let l=null;const P=PM();
+  if(P&&P.ler){try{l=JSON.parse(await P.ler('acervo/lotes/adp-mono-terminativas.json'));}catch(e){}}
+  if(!l){try{const j=await cogApi('/api/painel?lote=1&id=adp-mono-terminativas'+(COG_SESSAO&&COG_SESSAO.gestor?'&modo=cg':''));l=j.lote||null;}catch(e){}}
+  if(!l||!Array.isArray(l.itens))throw Error('O lote GitHub adp-mono-terminativas não foi localizado ou não contém itens.');
+  if(l.id&&l.id!=='adp-mono-terminativas')throw Error('A fonte retornou outro lote: '+l.id+'.');
+  const vistos=new Set();for(const it of l.itens){const d=dg(it.processo);if(d.length!==20)throw Error('O lote oficial contém registro sem CNJ válido.');if(vistos.has(d))throw Error('O lote oficial contém CNJ duplicado: '+fmtCnj(d)+'.');vistos.add(d);}
+  if(!l.itens.length)throw Error('O lote oficial de Monocráticas está vazio.');
+  COG_MONO_LOTE=Object.assign({},l,{itens:l.itens.slice()});
+ }catch(e){COG_MONO_LOTE_ERR=String(e&&e.message||e);}
+ finally{COG_MONO_LOTE_LOADING=false;if(COG==='mono')refazTriEm();}
+}
+function cogMonoFallback(it){
+ const cnj=String(it.processo||''),classe=it.recurso||it.classe||'',assunto=it.assunto||it.assunto_detalhado||it.assuntoDet||'';
+ const f={processo:cnj,Processo:cnj,classe_judicial:classe,Classe:classe,assunto_judicial:assunto,Assunto:assunto,tarefa_atual:it.tarefa||'Monocráticas',polo_ativo:it.partes||'',etiquetas:it.etiquetas||'',prioridade:''};
+ const assinado=!!it.data_assinatura||/assinado/i.test(String(it.equipe?.situacao||''));
+ const r={Processo:cnj,Destino:'monocratica','Mono - Tipo de ato':it.triagem?.ato||it.prontuario_triagem?.ctl?.tipoAto||'','Tipo de Julgamento':it.prontuario_triagem?.cartao?.tipoJ||classe,'Detalhamento do caso':it.tipo_caso||it.assunto_detalhado||'','Tópico-síntese':it.resultado||it.observacao||'',SERVIDOR:it.equipe?.minuta||'',Assinado:assinado?'Sim':'','Data da Assinatura':it.data_assinatura||''};
+ const o=proc(f,r);o.row=r;return o;
+}
+function cogMonoBase(){
+ const L=[],vistos=new Set();
+ for(const it of COG_MONO_LOTE?.itens||[]){
+  const d=dg(it.processo);if(d.length!==20||vistos.has(d))continue;vistos.add(d);
+  const base=IDX.get(d),o=base?Object.assign({},base,{row:Object.assign({},base.row||{})}):cogMonoFallback(it);
+  o.row=o.row||{};o.row.Destino='monocratica';
+  const ato=it.triagem?.ato||it.prontuario_triagem?.ctl?.tipoAto;if(ato&&!o.row['Mono - Tipo de ato'])o.row['Mono - Tipo de ato']=ato;
+  if(it.data_assinatura||/assinado/i.test(String(it.equipe?.situacao||''))){o.row.Assinado='Sim';if(it.data_assinatura)o.row['Data da Assinatura']=it.data_assinatura;}
+  o.dest={k:'mono',t:'Monocrática · lote GitHub'};o.monoE=true;
+  o.hay=nz([o.cnj,o.d,o.classe,o.cl,o.assunto,o.tarefa,o.secao,o.partes,(o.etq||[]).join(' '),o.dest.t,it.tipo_caso,it.resultado,it.observacao].join(' '));
+  L.push(o);
+ }
+ return L;
+}
 function cogDestinoCarregar(){
  if(COG_LOTES===null&&!COG_LOTE_ERR&&!COG_LOTE_LOADING)setTimeout(()=>{if(COG!=='acervo'&&COG_LOTES===null&&!COG_LOTE_LOADING)cogLotesCarregar();},0);
  if(!_colD.triados&&!_colLendo.triados)lerColecoes('triados');
  if(COG==='selecao'&&!_colD.selecao&&!_colLendo.selecao)lerColecoes('selecao');
+ if(COG==='mono'&&!COG_MONO_LOTE&&!COG_MONO_LOTE_LOADING&&!COG_MONO_LOTE_ERR)setTimeout(()=>{if(COG==='mono')cogMonoLoteCarregar();},0);
 }
 function cogDestinoBase(k=COG){
- if(k==='mono')return cogRecorte('mono',COG_STATUS,ALL||[]);
+ if(k==='mono')return cogMonoBase();
  if(k==='selecao')return cogSelecaoData().filter(x=>!COG_SES_FILTRO||x.sess===COG_SES_FILTRO).map(x=>x.o);
  return [];
 }
 function cogOrigemMap(){
- const M=new Map();for(const l of (_colD.triados?.lotes||[])){if(l.arquivado||cogSerie(l))continue;for(const it of l.itens||[]){const d=dg(it.processo);if(!M.has(d))M.set(d,{l,it});}}return M;
+ const M=new Map();for(const l of (_colD.triados?.lotes||[])){if(l.arquivado||cogSerie(l))continue;for(const it of l.itens||[]){const d=dg(it.processo);if(!M.has(d))M.set(d,{l,it});}}
+ if(COG==='mono'&&COG_MONO_LOTE)for(const it of COG_MONO_LOTE.itens||[]){const d=dg(it.processo);if(d)M.set(d,{l:COG_MONO_LOTE,it});}
+ return M;
 }
 function cogDestinoColecoes(){
  const P=cogDestinoBase(),orig=cogOrigemMap(),M=new Map();for(const o of P){const z=orig.get(o.d),id=z?.l.id||'__soltos',x=M.get(id)||{id,titulo:z?.l.titulo||'Sem coleção de origem',n:0};x.n++;M.set(id,x);}return [...M.values()];
 }
 function cogTriBaseOrig(){
  let L=COG==='triagem'?(COG_TRANSFER?filtrar((U||[]).filter(o=>F.conj||F.base.includes(o.grupo))):(U||[])):cogDestinoBase();
+ if(COG==='mono')L=L.filter(o=>cogAssinado(o)===(COG_STATUS==='concluidos'));
  if(COG!=='triagem'&&COG_DEST_COLECAO){const M=cogOrigemMap();L=L.filter(o=>(M.get(o.d)?.l.id||'__soltos')===COG_DEST_COLECAO);}
  if(!COG_LOTE)return L;const ids=new Set((COG_LOTE.itens||[]).filter(it=>!COG_GRUPO||(it.grupo||'__')===COG_GRUPO).map(it=>dg(it.processo)));return L.filter(o=>ids.has(o.d));
 }
@@ -3738,7 +3781,7 @@ function cogTipo(o){
 }
 function cogNoPje(o){const r=o.row||{};return /^(sim|s|true|1)$/i.test(String(r['Minuta no PJe']||'').trim())||!!String(r['Minuta no PJe - Data']||'').trim();}
 function cogAssinado(o){const r=o.row||{};return /^(sim|s|true|1)$/i.test(String(r.Assinado||'').trim())||!!String(r['Data da Assinatura']||'').trim();}
-function cogRecorte(k,status,all){return all.filter(o=>status==='confirmar'?cogTipo(o)==='confirmar':cogTipo(o)===k&&cogAssinado(o)===(status==='concluidos'));}
+function cogRecorte(k,status,all){const L=k==='mono'?cogMonoBase():all;return L.filter(o=>status==='confirmar'?cogTipo(o)==='confirmar':(k==='mono'||cogTipo(o)===k)&&cogAssinado(o)===(status==='concluidos'));}
 /* Outros destinos: coleção virtual dos Triados, derivada da ficha única; não grava lote nem duplica o acervo. */
 const COG_OUTROS_ID='cog-outros-destinos';
 function cogGrupoOutro(o){
@@ -4324,6 +4367,7 @@ function cogDestinoSidebar(){
  return (mono?'<div class="at-abas" role="tablist">'+status('ativos','Ativos')+status('concluidos','Assinados')+'</div>':'<div class="tri-cx-c"><label class="tri-sel"><span>Sessões e banco de reserva</span><select data-cog-sessao-filtro>'+opt('','Todas · '+nf(P.length),!COG_SES_FILTRO)+opt('reserva','Banco de reserva · '+nf(P.filter(x=>x.sess==='reserva').length),COG_SES_FILTRO==='reserva')+sessoesPrevia().map(ss=>opt(ss.data,'Sessão de '+nomeSes(ss)+' · '+nf(P.filter(x=>x.sess===ss.data).length),COG_SES_FILTRO===ss.data)).join('')+'</select></label></div>')+
  '<div class="tri-cx-c"><label class="tri-sel"><span>Coleções de origem</span><select data-cog-dest-colecao>'+opt('','Todas as coleções',!COG_DEST_COLECAO)+C.map(x=>opt(x.id,x.titulo+' · '+nf(x.n),x.id===COG_DEST_COLECAO)).join('')+'</select></label></div>';
 }
+D.addEventListener('click',e=>{if(e.target.closest?.('[data-cog-mono-refresh]')){e.preventDefault();cogMonoLoteCarregar(true);}},true);
 D.addEventListener('change',e=>{const t=e.target;if(!t.matches?.('[data-cog-sessao-filtro],[data-cog-dest-colecao]'))return;if(t.hasAttribute('data-cog-sessao-filtro')){COG_SES_FILTRO=t.value;COG_DEST_COLECAO='';}else COG_DEST_COLECAO=t.value;COG_LOTE=null;COG_GRUPO='';SEL.clear();refazTriEm();pintaRodape();},true);
 function cogTemPendencia(o){return !!((o.pend||[]).length||String(o.row?.['O que falta sanar']||'').trim()||nz(o.row?.['Destino - Situação']||'')==='pendente');}
 function cogSidebarMetrics(L){
@@ -4458,12 +4502,12 @@ function cogToggleFull(b){const k=b.dataset.cogFull,host=b.closest('.cog-workspa
 D.addEventListener('click',e=>{const b=e.target.closest?.('[data-cog-full]');if(b){e.preventDefault();cogToggleFull(b);}},true);
 D.addEventListener('keydown',e=>{if(e.key!=='Escape'||D.querySelector('dialog[open]'))return;const b=D.querySelector('.cog-workspace.cog-full [data-cog-full]');if(b){e.preventDefault();cogToggleFull(b);}},true);
 function cogWorkspace(k,soTarefa=''){
- const tri=k==='triagem',P=cogTriRecorte(soTarefa),base=tri?cogTriRecorte(soTarefa,false):cogDestinoBase(k),name=tri?(soTarefa||'Processos em triagem'):COG_PAGES[k],sub=tri?'triar':'destino',loading=k==='selecao'&&!_colD.selecao;
+ const tri=k==='triagem',P=cogTriRecorte(soTarefa),base=tri?cogTriRecorte(soTarefa,false):cogDestinoBase(k),name=tri?(soTarefa||'Processos em triagem'):COG_PAGES[k],sub=tri?'triar':'destino',loading=(k==='selecao'&&!_colD.selecao)||(k==='mono'&&!COG_MONO_LOTE&&!COG_MONO_LOTE_ERR),body=k==='mono'&&COG_MONO_LOTE_ERR&&!COG_MONO_LOTE?'<div class="tri-ld">Não foi possível carregar o lote oficial de Monocráticas: '+esc(COG_MONO_LOTE_ERR)+' <button type="button" class="lk" data-cog-mono-refresh>Tentar novamente</button></div>':loading&&!P.length?'<div class="tri-ld">'+(k==='mono'?'Lendo o lote oficial do GitHub…':'Lendo seleção prévia…')+'</div>':atCorpo(soTarefa);
  const modes=tri?[['lista','Lista'],['matriz','Matriz'],['funil','Funil'],['fluxo','Fluxo']]:[['lista','Lista'],['matriz','Matriz']];
- const ctx=tri?'Processos nas tarefas do PJe':k==='mono'?'Decisões terminativas do relator · ativos e assinados':'Sessões futuras e banco de reserva';
+ const ctx=tri?'Processos nas tarefas do PJe':k==='mono'?'Lote GitHub · adp-mono-terminativas · '+nf(COG_MONO_LOTE?.itens?.length||0)+' processos':'Sessões futuras e banco de reserva';
  return '<div class="at cog-workspace'+(COG_FULL===k?' cog-full':'')+'"><p class="at-k">Cognitio · ficha única · '+esc(ctx)+(FONTE_EM?' · fonte de '+esc(String(FONTE_EM).slice(0,10).split('-').reverse().join('/')):'')+'</p><div class="cog-work-title"><h2 class="at-h">'+esc(name)+'</h2><small data-cog-work-count>'+nf(P.length)+' de '+nf(base.length)+' processos</small></div>'+
  '<div class="cog-list-header"><div class="cog-list-header-main"><div class="at-ver" role="group" aria-label="Ver como"><span>Ver como</span>'+modes.map(x=>'<button type="button" '+'data-atver="'+x[0]+'" aria-pressed="'+(atVer()===x[0])+'">'+x[1]+'</button>').join('')+'</div>'+
- cogLoteBar()+'</div><div class="cog-list-header-actions"><div id="cog-matrix-tools">'+(atVer()==='matriz'?cogListTools():'')+'</div><div class="cog-list-tools cog-work-actions">'+cogFullButton(k)+'<button type="button" class="btn sm" data-cog-select-filtered>Selecionar filtrados ('+nf(P.length)+')</button><button type="button" class="btn sm" data-cog-groups="open">Expandir grupos</button><button type="button" class="btn sm" data-cog-groups="close">Recolher grupos</button>'+ '<button type="button" class="cog-xls-icon cog-filter-stats" data-cog-filter-stats aria-controls="cog-filter-stats-panel" aria-expanded="'+!!LS.get('cog_stats_open_'+COG,false)+'" title="Estatísticas dos filtrados" aria-label="Estatísticas dos filtrados"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 3v18h18M8 16v-4m5 4V7m5 9V4"/></svg></button>'+triExcelIcon('data-tri-xls="'+sub+'"'+(tri&&soTarefa?' data-xls-group="'+esc(soTarefa)+'"':'')+' data-xls-title="'+esc(name)+'"')+'</div></div><section id="cog-filter-stats-panel" class="cog-filter-stats-inline" aria-label="Estatísticas dos filtrados"'+(LS.get('cog_stats_open_'+COG,false)?'':' hidden')+'>'+(LS.get('cog_stats_open_'+COG,false)?cogFilteredStats():'')+'</section></div><div id="at-tab">'+(loading&&!P.length?'<div class="tri-ld">Lendo seleção prévia…</div>':atCorpo(soTarefa))+'</div></div>';
+ cogLoteBar()+'</div><div class="cog-list-header-actions"><div id="cog-matrix-tools">'+(atVer()==='matriz'?cogListTools():'')+'</div><div class="cog-list-tools cog-work-actions">'+cogFullButton(k)+'<button type="button" class="btn sm" data-cog-select-filtered>Selecionar filtrados ('+nf(P.length)+')</button><button type="button" class="btn sm" data-cog-groups="open">Expandir grupos</button><button type="button" class="btn sm" data-cog-groups="close">Recolher grupos</button>'+ '<button type="button" class="cog-xls-icon cog-filter-stats" data-cog-filter-stats aria-controls="cog-filter-stats-panel" aria-expanded="'+!!LS.get('cog_stats_open_'+COG,false)+'" title="Estatísticas dos filtrados" aria-label="Estatísticas dos filtrados"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 3v18h18M8 16v-4m5 4V7m5 9V4"/></svg></button>'+triExcelIcon('data-tri-xls="'+sub+'"'+(tri&&soTarefa?' data-xls-group="'+esc(soTarefa)+'"':'')+' data-xls-title="'+esc(name)+'"')+'</div></div><section id="cog-filter-stats-panel" class="cog-filter-stats-inline" aria-label="Estatísticas dos filtrados"'+(LS.get('cog_stats_open_'+COG,false)?'':' hidden')+'>'+(LS.get('cog_stats_open_'+COG,false)?cogFilteredStats():'')+'</section></div><div id="at-tab">'+body+'</div></div>';
 }
 function aTriarBands(soTarefa){
  if(COG_LOTES===null&&!COG_LOTE_ERR&&!COG_LOTE_LOADING)setTimeout(()=>{if(COG==='triagem'&&!COG_LOTE_LOADING&&COG_LOTES===null&&!COG_LOTE_ERR)cogLotesCarregar();},0);
