@@ -1,0 +1,16 @@
+{
+  "schema": "gabcmt.controle-fila-monocratica",
+  "versao": 1,
+  "atualizado_em": "2026-11-29",
+  "origem": "acervo/matrizes/monocratica.json",
+  "regra": "Registros retirados da matriz monocrática ativa são preservados aqui com a razão e a fonte; não se apagam do histórico.",
+  "exclusoes": {
+    "5010409-40.2018.4.03.6000": {
+      "grupo_anterior": "MON3",
+      "observacao_anterior": "Triagem: adp-remessas · RM3 Remessa · Não conhecimento ou prejuízo",
+      "destino_atual": "Sessão · Pronto para julgar",
+      "justificativa": "Relatório completo de triagem de 27/11/2026, p. 30: julgamento colegiado da remessa necessária, mantida a extinção (artigo 9º da Lei 4.717/1965). A ficha da planilha também registra destino Sessão.",
+      "acao": "Excluído da matriz monocrática ativa; preservado neste registro de controle e na matriz histórica do Drive."
+    }
+  }
+}
