@@ -59,6 +59,20 @@
    "cor": "#5a2a6a",
    "resultado": "",
    "modelo": ""
+  },
+  {
+   "id": "MON9",
+   "rotulo": "PIS/COFINS · crédito na compra de diesel (LC 192/2022)",
+   "cor": "#6a4a2a",
+   "resultado": "",
+   "modelo": ""
+  },
+  {
+   "id": "MON10",
+   "rotulo": "Professor substituto · interstício (Lei 8.745/1993)",
+   "cor": "#2a6a5a",
+   "resultado": "",
+   "modelo": ""
   }
  ],
  "colunas": [],
@@ -96,37 +110,32 @@
   "5000726-82.2023.4.03.6006": {
    "grupo": "MON2",
    "variacoes": [],
-   "observacao": "Triagem: adp-remessas · RM1 Remessa · Monocrática de desprovimento (artigo 932 do CPC)"
+   "observacao": "Código [R] no fechamento de 28/11/2026 · remessa necessária isolada · regra do gabinete aponta Sessão; confirmar com o Relator antes de liberar decisão monocrática."
   },
   "5002023-59.2025.4.03.6005": {
    "grupo": "MON2",
    "variacoes": [],
-   "observacao": "Triagem: adp-remessas · RM1 Remessa · Monocrática de desprovimento (artigo 932 do CPC)"
+   "observacao": "Código [R] no fechamento de 28/11/2026 · remessa necessária isolada · regra do gabinete aponta Sessão; confirmar com o Relator antes de liberar decisão monocrática."
   },
   "5005723-58.2025.4.03.6000": {
    "grupo": "MON2",
    "variacoes": [],
-   "observacao": "Triagem: adp-remessas · RM1 Remessa · Monocrática de desprovimento (artigo 932 do CPC)"
+   "observacao": "Código [R] no fechamento de 28/11/2026 · remessa necessária isolada · regra do gabinete aponta Sessão; confirmar com o Relator antes de liberar decisão monocrática."
   },
   "5000973-95.2025.4.03.6005": {
    "grupo": "MON2",
    "variacoes": [],
-   "observacao": "Triagem: adp-remessas · RM1 Remessa · Monocrática de desprovimento (artigo 932 do CPC)"
+   "observacao": "Código [D] no fechamento de 28/11/2026 · Revalida/registro CRM · proposta colegiada; monocrática pelo artigo 932, IV, c, apenas se confirmada a eficácia do IRDR 5."
   },
   "5011624-41.2024.4.03.6000": {
-   "grupo": "MON3",
+   "grupo": "MON2",
    "variacoes": [],
-   "observacao": "Triagem: adp-remessas · RM3 Remessa · Não conhecimento ou prejuízo"
-  },
-  "5010409-40.2018.4.03.6000": {
-   "grupo": "MON3",
-   "variacoes": [],
-   "observacao": "Triagem: adp-remessas · RM3 Remessa · Não conhecimento ou prejuízo"
+   "observacao": "Fechamento operacional de 28/11/2026 · [1] revisar e assinar · remessa necessária em MS · colação de grau independente do ENADE; divergência com o relatório completo de 27/11 preservada na planilha."
   },
   "5010798-15.2024.4.03.6000": {
-   "grupo": "MON3",
+   "grupo": "MON2",
    "variacoes": [],
-   "observacao": "Triagem: adp-remessas · RM3 Remessa · Não conhecimento ou prejuízo"
+   "observacao": "Fechamento operacional de 28/11/2026 · [1] revisar e assinar · remessa necessária em MS · colação de grau independente do ENADE; divergência com o relatório completo de 27/11 preservada na planilha."
   },
   "5013461-34.2024.4.03.6000": {
    "grupo": "MON3",
@@ -156,17 +165,17 @@
   "5009355-29.2024.4.03.6000": {
    "grupo": "MON5",
    "variacoes": [],
-   "observacao": "Triagem: adp-remessas · RA5 Apelação com remessa · ISS na base do PIS/COFINS (Tema 118/STF)"
+   "observacao": "Código [D] no fechamento de 28/11/2026 · Tema 118/STF · modulação pendente; aguarda decisão do Relator sobre aplicar a tese ou esperar os embargos."
   },
   "5009286-94.2024.4.03.6000": {
    "grupo": "MON5",
    "variacoes": [],
-   "observacao": "Triagem: adp-remessas · RA5 Apelação com remessa · ISS na base do PIS/COFINS (Tema 118/STF)"
+   "observacao": "Código [D] no fechamento de 28/11/2026 · Tema 118/STF · modulação pendente; aguarda decisão do Relator sobre aplicar a tese ou esperar os embargos."
   },
   "5009274-80.2024.4.03.6000": {
    "grupo": "MON5",
    "variacoes": [],
-   "observacao": "Triagem: adp-remessas · RA5 Apelação com remessa · ISS na base do PIS/COFINS (Tema 118/STF)"
+   "observacao": "Código [D] no fechamento de 28/11/2026 · Tema 118/STF · modulação pendente; aguarda decisão do Relator sobre aplicar a tese ou esperar os embargos."
   },
   "5004026-36.2024.4.03.6000": {
    "grupo": "MON6",
@@ -201,12 +210,12 @@
   "5007702-60.2022.4.03.6000": {
    "grupo": "MON8",
    "variacoes": [],
-   "observacao": "Triagem: adp-serie-perdimento · P2 Lote · Remessa · proprietário de boa-fé (sem recurso voluntário)"
+   "observacao": "Código [D] no fechamento de 28/11/2026 · perdimento de caminhão arrendado · decisão do Relator sobre a prova da boa-fé do proprietário pendente."
   },
   "5002479-24.2025.4.03.6000": {
-   "grupo": "MON8",
+   "grupo": "MON10",
    "variacoes": [],
-   "observacao": "Triagem: adp-serie-prof-substituto · S1 Lote · Professor substituto: interstício (Lei 8.745/1993)"
+   "observacao": "Código [R] no fechamento de 28/11/2026 · professor substituto · remessa isolada · aguarda confirmação do Relator."
   },
   "5012801-27.2026.4.03.0000": {
    "grupo": "MON8",
@@ -219,16 +228,36 @@
    "observacao": "Triagem: adp-ai · L03 Lote · Exceção de pré-executividade: matéria que exige dilação probatória"
   },
   "5010426-37.2022.4.03.6000": {
-   "grupo": "MON8",
+   "grupo": "MON9",
    "variacoes": [],
-   "observacao": "Triagem: adp-remessas · RA8 Apelação com remessa · PIS/COFINS: crédito na revenda de combustíveis (LC 192/2022)"
+   "observacao": "Fechamento operacional de 28/11/2026 · [1] revisar e assinar · crédito de PIS/COFINS na compra de diesel (LC 192/2022)."
   },
   "5010178-03.2024.4.03.6000": {
    "grupo": "MON8",
    "variacoes": [],
    "observacao": "Triagem: adp-remessas · RM2 Remessa · Voto ou monocrática conforme paradigma a conferir"
+  },
+  "5010438-51.2022.4.03.6000": {
+   "grupo": "MON9",
+   "variacoes": [],
+   "observacao": "Fechamento operacional de 28/11/2026 · [1] revisar e assinar · crédito de PIS/COFINS na compra de diesel (LC 192/2022)."
+  },
+  "5010442-88.2022.4.03.6000": {
+   "grupo": "MON9",
+   "variacoes": [],
+   "observacao": "Fechamento operacional de 28/11/2026 · [1] revisar e assinar · crédito de PIS/COFINS na compra de diesel (LC 192/2022)."
+  },
+  "5000225-63.2025.4.03.6005": {
+   "grupo": "MON10",
+   "variacoes": [],
+   "observacao": "Código [R] no fechamento de 28/11/2026 · professor substituto · remessa isolada · aguarda confirmação do Relator."
+  },
+  "5008824-16.2019.4.03.6000": {
+   "grupo": "MON8",
+   "variacoes": [],
+   "observacao": "Código [D] no fechamento de 28/11/2026 · TCFA de comércio de autopeças · linha apoiada em um único acórdão; depende de decisão do Relator."
   }
  },
- "atualizado_em": "2026-11-21",
- "por": "Triagem (lotes do Caput)"
+ "atualizado_em": "2026-11-29",
+ "por": "Reconciliação Cognitio · relatório completo 27/11 · fechamento operacional 28/11"
 }
