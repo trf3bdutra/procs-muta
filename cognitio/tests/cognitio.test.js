@@ -55,7 +55,8 @@ test('classificação conservadora dos atos, sem conclusão fictícia',()=>{
  const a=new Function('nz','cogMonoBase',html.slice(start,end)+';return {cogTipo,cogRecorte}')(nz,()=>items);
  const o=(tipo,assinado='')=>({row:{Destino:'Monocrática','Mono - Tipo de ato':tipo,Assinado:assinado}});
  const items=[o('Decisão monocrática (art. 932)'),o('Despacho','Sim'),o('Decisão de admissibilidade'),o('')];
- assert.equal(a.cogRecorte('mono','ativos',items).length,3);\n assert.equal(a.cogRecorte('mono','concluidos',items).length,1);
+ assert.equal(a.cogRecorte('mono','ativos',items).length,3);
+ assert.equal(a.cogRecorte('mono','concluidos',items).length,1);
  assert.equal(a.cogRecorte('outras','concluidos',items).length,1);
  assert.equal(a.cogRecorte('outras','confirmar',items).length,2);
 });
