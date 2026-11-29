@@ -52,12 +52,26 @@ test('a duplicação conserva integralmente o painel de processo, matriz e visã
 test('classificação conservadora dos atos, sem conclusão fictícia',()=>{
  const start=html.indexOf('function cogTipo(o){'),end=html.indexOf('function cogMatrizDestino',start);
  const nz=s=>String(s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
- const a=new Function('nz',html.slice(start,end)+';return {cogTipo,cogRecorte}')(nz);
+ const a=new Function('nz','cogMonoBase',html.slice(start,end)+';return {cogTipo,cogRecorte}')(nz,()=>items);
  const o=(tipo,assinado='')=>({row:{Destino:'Monocrática','Mono - Tipo de ato':tipo,Assinado:assinado}});
  const items=[o('Decisão monocrática (art. 932)'),o('Despacho','Sim'),o('Decisão de admissibilidade'),o('')];
- assert.equal(a.cogRecorte('mono','ativos',items).length,1);
+ assert.equal(a.cogRecorte('mono','ativos',items).length,3);\n assert.equal(a.cogRecorte('mono','concluidos',items).length,1);
  assert.equal(a.cogRecorte('outras','concluidos',items).length,1);
  assert.equal(a.cogRecorte('outras','confirmar',items).length,2);
+});
+test('aba Monocráticas reproduz exatamente os CNJs do lote GitHub',()=>{
+ const lote=JSON.parse(read('acervo/lotes/adp-mono-terminativas.json'));
+ const ids=lote.itens.map(x=>String(x.processo||'').replace(/\\D/g,''));
+ assert.ok(ids.length>0);
+ assert.equal(new Set(ids).size,ids.length,'o lote oficial não deve conter CNJs duplicados');
+ const start=html.indexOf('function cogMonoBase(){'),end=html.indexOf('function cogDestinoCarregar()',start);
+ assert.ok(start>=0&&end>start,'a aba deve montar sua base a partir do lote oficial');
+ const rows=new Map(ids.map(d=>[d,{d,cnj:d,row:{Destino:'sessao'},etq:[],classe:'Classe',cl:'Cl',assunto:'Assunto',tarefa:'Tarefa',secao:'Seção',partes:'Partes'}]));
+ const make=new Function('COG_MONO_LOTE','IDX','dg','cogMonoFallback','nz',html.slice(start,end)+';return cogMonoBase;');
+ const base=make(lote,rows,x=>String(x||'').replace(/\\D/g,''),()=>{throw Error('fallback inesperado');},x=>String(x||'').normalize('NFD').replace(/[\\u0300-\\u036f]/g,'').toLowerCase())();
+ assert.deepEqual(base.map(x=>x.d),ids,'a ordem e o conjunto devem ser os do lote do GitHub');
+ assert.ok(base.every(x=>x.row.Destino==='monocratica'&&x.dest.k==='mono'));
+ assert.ok([...rows.values()].every(x=>x.row.Destino==='sessao'),'a montagem não pode alterar a ficha original');
 });
 test('todos os scripts inline têm sintaxe válida',()=>{
  for(const [,attrs,code] of html.matchAll(/<script\b([^>]*)>([\s\S]*?)<\/script>/gi)){
