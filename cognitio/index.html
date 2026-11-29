@@ -3511,6 +3511,7 @@ function cogMonoFallback(it){
  const r={Processo:cnj,Destino:'Monocrática','Mono - Tipo de ato':it.triagem?.ato||it.prontuario_triagem?.ctl?.tipoAto||'','Tipo de Julgamento':it.prontuario_triagem?.cartao?.tipoJ||classe,'Detalhamento do caso':it.tipo_caso||it.assunto_detalhado||'','Tópico-síntese':it.resultado||it.observacao||'',SERVIDOR:it.equipe?.minuta||'',Assinado:assinado?'Sim':'','Data da Assinatura':it.data_assinatura||''};
  const o=proc(f,r);o.row=r;return o;
 }
+/* A lista é definida exclusivamente pelo lote GitHub; a ficha complementa os campos, mas nunca amplia o conjunto. */
 function cogMonoBase(){
  const L=[],vistos=new Set();
  for(const it of COG_MONO_LOTE?.itens||[]){
