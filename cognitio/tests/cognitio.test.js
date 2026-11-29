@@ -60,6 +60,15 @@ test('classificação conservadora dos atos, sem conclusão fictícia',()=>{
  assert.equal(a.cogRecorte('outras','concluidos',items).length,1);
  assert.equal(a.cogRecorte('outras','confirmar',items).length,2);
 });
+test('aba Monocráticas oferece filtros independentes de certeza e situação da minuta e agrupa por assunto',()=>{
+ assert.match(html,/data-cog-mono-cert/);
+ assert.match(html,/data-cog-mono-minuta/);
+ assert.match(html,/o\.monoCerteza=vars\.includes\('ALTA'\)/);
+ assert.match(html,/o\.monoMinuta=it\.pje\?\.em\?'PJE':it\.minuta===true\?'COM':'SEM'/);
+ assert.match(html,/if\(COG==='mono'&&z\)return z\.it\.tipo_caso/);
+ assert.match(html,/cog_mono_cert/);
+ assert.match(html,/cog_mono_minuta/);
+});
 test('aba Monocráticas reproduz exatamente os CNJs do lote GitHub',()=>{
  const lote=JSON.parse(read('acervo/lotes/adp-mono-terminativas.json'));
  const ids=lote.itens.map(x=>String(x.processo||'').replace(/\D/g,''));
