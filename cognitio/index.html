@@ -3520,8 +3520,12 @@ function cogMonoBase(){
   o.row=o.row||{};o.row.Destino='Monocrática';
   const ato=it.triagem?.ato||it.prontuario_triagem?.ctl?.tipoAto;if(ato&&!o.row['Mono - Tipo de ato'])o.row['Mono - Tipo de ato']=ato;
   if(it.data_assinatura||/assinado/i.test(String(it.equipe?.situacao||''))){o.row.Assinado='Sim';if(it.data_assinatura)o.row['Data da Assinatura']=it.data_assinatura;}
+  const vars=Array.isArray(it.variacoes)?it.variacoes:[];
+  o.monoCerteza=vars.includes('ALTA')?'ALTA':vars.includes('MEDIA')?'MEDIA':vars.includes('BAIXA')?'BAIXA':'SEM';
+  o.monoMinuta=it.pje?.em?'PJE':it.minuta===true?'COM':'SEM';
+  o.monoTema=String(it.tipo_caso||it.assuntoDet||it.assunto_detalhado||it.assunto||'Sem assunto classificado').trim();
   o.dest={k:'mono',t:'Monocrática · lote GitHub'};o.monoE=true;
-  o.hay=nz([o.cnj,o.d,o.classe,o.cl,o.assunto,o.tarefa,o.secao,o.partes,(o.etq||[]).join(' '),o.dest.t,it.tipo_caso,it.resultado,it.observacao].join(' '));
+  o.hay=nz([o.cnj,o.d,o.classe,o.cl,o.assunto,o.tarefa,o.secao,o.partes,(o.etq||[]).join(' '),o.dest.t,it.tipo_caso,it.resultado,it.observacao,o.monoTema,o.monoCerteza,o.monoMinuta].join(' '));
   L.push(o);
  }
  return L;
@@ -3547,7 +3551,12 @@ function cogDestinoColecoes(){
 }
 function cogTriBaseOrig(){
  let L=COG==='triagem'?(COG_TRANSFER?filtrar((U||[]).filter(o=>F.conj||F.base.includes(o.grupo))):(U||[])):cogDestinoBase();
- if(COG==='mono')L=L.filter(o=>cogAssinado(o)===(COG_STATUS==='concluidos'));
+ if(COG==='mono'){
+  L=L.filter(o=>cogAssinado(o)===(COG_STATUS==='concluidos'));
+  const cert=LS.get('cog_mono_cert',''),minuta=LS.get('cog_mono_minuta','');
+  if(cert)L=L.filter(o=>o.monoCerteza===cert);
+  if(minuta)L=L.filter(o=>o.monoMinuta===minuta);
+ }
  if(COG!=='triagem'&&COG_DEST_COLECAO){const M=cogOrigemMap();L=L.filter(o=>(M.get(o.d)?.l.id||'__soltos')===COG_DEST_COLECAO);}
  if(!COG_LOTE)return L;const ids=new Set((COG_LOTE.itens||[]).filter(it=>!COG_GRUPO||(it.grupo||'__')===COG_GRUPO).map(it=>dg(it.processo)));return L.filter(o=>ids.has(o.d));
 }
@@ -3561,9 +3570,10 @@ function cogLoteBar(){
  const idsDest=COG==='triagem'?null:new Set(cogDestinoBase().map(o=>o.d)),L=(COG_LOTES||[]).filter(l=>{if(!idsDest)return true;const full=(_colD.triados?.lotes||[]).find(x=>x.id===l.id);return !full||(full.itens||[]).some(it=>idsDest.has(dg(it.processo)));}),id=COG_LOTE&&COG_LOTE.id||'',opt=(l)=>'<option value="'+esc(l.id)+'"'+(l.id===id?' selected':'')+'>'+esc(l.titulo||l.id)+' · '+nf(l.total||0)+'</option>',G=COG_LOTE?.grupos||[],I=(COG_LOTE?.itens||[]).filter(it=>!idsDest||idsDest.has(dg(it.processo)));
  const group=(key,nome)=>'<option value="'+esc(key)+'"'+(COG_GRUPO===key?' selected':'')+'>'+esc(nome)+' · '+nf(I.filter(it=>(it.grupo||'__')===key).length)+'</option>';
  return '<div class="cog-lotbar"><label>Lotes e séries <select data-cog-lote-select><option value="">Todos os lotes e séries</option>'+[['Lotes de triagem',L.filter(l=>!cogSerie(l))],['Séries transversais',L.filter(cogSerie)]].filter(x=>x[1].length).map(([n,ls])=>'<optgroup label="'+esc(n)+'">'+ls.map(opt).join('')+'</optgroup>').join('')+(id&&!L.some(l=>l.id===id)?'<option selected value="'+esc(id)+'">'+esc(COG_LOTE.titulo)+'</option>':'')+'</select></label><button type="button" class="btn sm" data-cog-lotes-refresh title="Atualizar lotes e séries">'+(COG_LOTE_LOADING?'Carregando…':'↻ Atualizar')+'</button>'+(id&&COG_SESSAO&&COG_SESSAO.gestor?'<button type="button" class="btn sm" data-cog-col-add>＋ Coluna</button>':'')+(id?'<a class="lk" href="/amicus/cortex/cg/?id='+encodeURIComponent(id)+'">Cortex ↗</a>':'')+(COG_LOTE_ERR?'<small>'+esc(COG_LOTE_ERR)+'</small>':'')+'</div>'+
- (id?'<div class="cog-lotbar cog-lot-groups"><label>'+ (cogSerie(COG_LOTE)?'Grupos da série':'Grupos do lote')+' <select data-cog-grupo><option value="">Todos os grupos · '+nf(I.length)+'</option>'+G.map(g=>group(g.id,g.rotulo)).join('')+group('__','Sem grupo')+'</select></label><small>'+nf(G.length)+' grupos · '+nf(I.length)+' processos registrados</small></div>':'');
+ (id?'<div class="cog-lotbar cog-lot-groups"><label>'+ (cogSerie(COG_LOTE)?'Grupos da série':'Grupos do lote')+' <select data-cog-grupo><option value="">Todos os grupos · '+nf(I.length)+'</option>'+G.map(g=>group(g.id,g.rotulo)).join('')+group('__','Sem grupo')+'</select></label><small>'+nf(G.length)+' grupos · '+nf(I.length)+' processos registrados</small></div>':'')+
+ (COG==='mono'?'<div class="cog-lotbar cog-lot-groups" aria-label="Filtros de Monocráticas"><label>Certeza <select data-cog-mono-cert><option value="">Todos os níveis</option><option value="ALTA"'+(LS.get('cog_mono_cert','')==='ALTA'?' selected':'')+'>Alta</option><option value="MEDIA"'+(LS.get('cog_mono_cert','')==='MEDIA'?' selected':'')+'>Média</option><option value="BAIXA"'+(LS.get('cog_mono_cert','')==='BAIXA'?' selected':'')+'>Baixa</option><option value="SEM"'+(LS.get('cog_mono_cert','')==='SEM'?' selected':'')+'>Não classificada</option></select></label><label>Minuta <select data-cog-mono-minuta><option value="">Todas as situações</option><option value="COM"'+(LS.get('cog_mono_minuta','')==='COM'?' selected':'')+'>Com minuta no acervo</option><option value="SEM"'+(LS.get('cog_mono_minuta','')==='SEM'?' selected':'')+'>Sem minuta</option><option value="PJE"'+(LS.get('cog_mono_minuta','')==='PJE'?' selected':'')+'>Minuta no PJe</option></select></label><small>Assunto: grupos temáticos · busca por assunto no campo de pesquisa</small></div>':'');
 }
-D.addEventListener('change',e=>{if(e.target.matches('[data-cog-lote-select]'))cogLoteAbrir(e.target.value);if(e.target.matches('[data-cog-grupo]')){COG_GRUPO=e.target.value;SEL.clear();refazTriEm();pintaRodape();}},true);
+D.addEventListener('change',e=>{if(e.target.matches('[data-cog-lote-select]'))cogLoteAbrir(e.target.value);if(e.target.matches('[data-cog-grupo]')){COG_GRUPO=e.target.value;SEL.clear();refazTriEm();pintaRodape();}if(e.target.matches('[data-cog-mono-cert]')){LS.set('cog_mono_cert',e.target.value);SEL.clear();refazTriEm();pintaRodape();}if(e.target.matches('[data-cog-mono-minuta]')){LS.set('cog_mono_minuta',e.target.value);SEL.clear();refazTriEm();pintaRodape();}},true);
 D.addEventListener('click',e=>{if(e.target.closest('[data-cog-lotes-refresh]'))cogLotesCarregar();if(e.target.closest('[data-cog-col-add]'))cogNovaColunaDialog();},true);
 async function cogLotePost(b){const j=await cogApi('/api/painel?lote=1&modo=cg',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(b)});if(!j.ok)throw Error(j.erro||'Gravação sem confirmação');return j;}
 function cogNovaColunaDialog(){if(!COG_LOTE)return;const id=COG_LOTE.id,d=D.createElement('dialog');d.className='cog-create-lot';d.innerHTML='<form><header><h3>Nova coluna do lote</h3><button type="button" data-cancel>×</button></header><label>Nome<input name="nome" required maxlength="80"></label><label>Tipo<select name="tipo"><option value="texto">Texto curto</option><option value="longo">Texto longo</option><option value="lista">Lista de opções</option><option value="simnao">Sim / não</option><option value="numero">Número</option><option value="data">Data</option><option value="id">ID de peça</option></select></label><label>Opções (uma por linha, para tipo lista)<textarea name="opcoes" rows="4"></textarea></label><p role="status"></p><footer><button type="button" class="btn" data-cancel>Cancelar</button><button type="submit" class="btn pri">Adicionar coluna</button></footer></form>';D.body.appendChild(d);d.addEventListener('close',()=>d.remove(),{once:true});d.querySelectorAll('[data-cancel]').forEach(b=>b.onclick=()=>d.close());d.showModal();const f=d.querySelector('form');f.onsubmit=async e=>{e.preventDefault();const btn=f.querySelector('[type=submit]'),v=new FormData(f);btn.disabled=true;try{const j=await cogLotePost({acao:'triagem-coluna',id,nome:v.get('nome'),tipo:v.get('tipo'),opcoes:String(v.get('opcoes')||'').split(/\r?\n/)});if(COG_LOTE&&COG_LOTE.id===id){COG_LOTE.colunas_triagem=j.colunas_triagem;refazAtTab();}d.close();toast('Coluna adicionada ao lote.');}catch(err){f.querySelector('[role=status]').textContent=err.message;btn.disabled=false;}};}
@@ -3991,6 +4001,7 @@ function cogTriRecorte(task,filtrado=true){
 function cogMatrizGrupo(o,orig,sessoes){
  if(COG_LOTE)return cogGrupoNome(cogGrupoDe(o));if(COG==='triagem')return o.tarefa||o.grupo||'Triagem';
  const z=orig?.get(o.d),g=z?.l.grupos?.find(g=>g.id===z.it.grupo),sess=sessoes?.get(o.d);
+ if(COG==='mono'&&z)return z.it.tipo_caso||z.it.assuntoDet||z.it.assunto_detalhado||z.it.assunto||g?.rotulo||'Sem assunto classificado';
  return (sess?(sess==='reserva'?'Banco de reserva':br(sess))+' · ':'')+(z?(z.l.titulo||z.l.id)+(g?' / '+g.rotulo:''):(o.tarefa||'Sem coleção de origem'));
 }
 function cogMatrizGrupos(soTarefa){const groups=new Map(),orig=COG==='triagem'||COG_LOTE?null:cogOrigemMap(),sessoes=COG==='selecao'?new Map(cogSelecaoData().map(x=>[x.o.d,x.sess])):null;for(const o of cogTriRecorte(soTarefa)){const g=cogMatrizGrupo(o,orig,sessoes);if(!groups.has(g))groups.set(g,[]);groups.get(g).push(o);}return groups;}
