@@ -37,7 +37,7 @@ test('minutas: painel permite incorporação no resumo sem perder histórico e c
 });
 
 test('Produção mantém o painel de minutas para colegiado e evita duplicá-lo na monocrática', () => {
-  assert.match(source, /abaGruposCorpo\(A\) \+ \(mono \? '' : '<h3 class="fx-sub">Minutas<\\/h3>' \+ minutasFicha\(\)\)/);
+  assert.match(source, /abaGruposCorpo\(A\) \+ \(mono \? '' : '<h3 class="fx-sub">Minutas<\/h3>' \+ minutasFicha\(\)\)/);
 });
 
 test('ficha-dialogo.js permanece sintaticamente válido', () => {
