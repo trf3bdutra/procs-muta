@@ -3701,7 +3701,7 @@ function cogMonoProntuarioResumo(){
  const total=Number(COG_MONO_LOTE.total_matriz||n);
  const exOfficio=Number(COG_MONO_LOTE.total_inclusoes_ex_officio||0);
  const retiradas=Number(COG_MONO_LOTE.total_retiradas_ex_officio||0);
- const fonte='Matriz de '+(fonteData||'data não informada')+' · original: '+nf(matrizOriginal)+' · registros Ex Officio fora da matriz: '+nf(exOfficio)+' · consolidado: '+nf(total)+' · distribuição: '+nf(n)+' na fila monocrática + '+nf(colegiado)+' em Sessão + '+nf(outros)+' fora da fila/colegiado · '+nf(retiradas)+' retiradas/saídas registradas';
+ const fonte='Matriz de '+(fonteData||'data não informada')+' · original: '+nf(matrizOriginal)+' · processos com origem Ex Officio fora da matriz original: '+nf(exOfficio)+' · consolidado: '+nf(total)+' · distribuição: '+nf(n)+' na fila monocrática + '+nf(colegiado)+' em Sessão + '+nf(outros)+' fora da fila/colegiado · '+nf(retiradas)+' retiradas/saídas registradas';
  const sync=COG_MONO_SYNC_ERR?'Falha na sincronização Ex Officio: '+COG_MONO_SYNC_ERR:'Ex Officio sincronizado'+(COG_MONO_SYNC_EM?' · '+COG_MONO_SYNC_EM:'');
  return '<div class="cog-mono-summary" aria-label="Prontuário da fila monocrática"><div class="cog-mono-summary-copy"><b>Prontuário · inteiro teor e análise dos autos</b><small>'+esc(fonte)+'. Inteiro teor integral individualmente comprovado: '+nf(extraidos)+'/'+nf(n)+' · triagem anterior localizada: '+nf(triagem)+' · reconferência atual pendente: '+nf(reconferir)+' · prontos para julgar: '+nf(prontos)+' · fila com ressalva/condição: '+nf(excecoes)+legado+' · '+esc(sync)+'</small></div><button type="button" class="lk" data-cog-mono-refresh>↻ Atualizar</button></div>';
 }
