@@ -177,6 +177,7 @@ em.it{font-family:var(--eser);font-style:italic;font-weight:400;color:var(--eo)}
 .mdoc{max-height:440px;overflow:auto;background:var(--ew);border:1px solid var(--el);padding:6px 26px 18px;font:14.5px/1.6 var(--eser);color:var(--ei)}
 .mdoc h4{font:400 10px var(--emono);letter-spacing:.2em;text-align:center;margin:16px 0 10px;color:var(--em)}
 .mdoc p{margin:0 0 9px;text-align:justify;text-indent:2.5em}
+.mdoc p.pe{text-indent:0}.mdoc p.cit{margin:0 0 9px 2.5em;text-indent:0}.mdoc p b{font-weight:700}.mdoc p i{font-style:italic}
 .mdoc .mmov{margin:14px 0 2px;padding:8px 12px;border:1px solid var(--el);border-left:3px solid var(--eo2);font:400 12.5px/1.5 var(--eser);text-indent:0}.mdoc .mmov b{display:block;font:400 10px var(--emono);letter-spacing:.12em;text-transform:uppercase;color:var(--eo2);margin-bottom:3px}.mdoc .mmov .mcod{font:600 12px var(--emono)}.mdoc .mmov i{display:block;color:var(--em);font-size:11.5px;margin-top:2px}
 .mdoc .mcab{display:flex;justify-content:space-between;gap:10px;text-indent:0;margin:6px 0 0;padding-bottom:6px;border-bottom:1px dashed var(--el);font:400 10px var(--emono);letter-spacing:.08em;text-transform:uppercase;color:var(--eo2)}
 .b[disabled]{opacity:.4;cursor:not-allowed}
@@ -860,8 +861,36 @@ function docHtml(d){
   if(d&&d.erro)return `<p class="vazio" style="padding:0">${esc(d.erro)}</p>`;
   const s=d.secoes||{};
   const cab=`<p class="mcab"><span>Minuta vigente${d.vigente?' · '+esc(d.vigente):''}${d.rotulo?' · '+esc(d.rotulo):''}</span>${d.atualizado_em?`<span>${br(d.atualizado_em)}</span>`:''}</p>`;
-  return cab+SECS.map(([k,rot])=>(s[k]||[]).length?`<h4>${esc(rotSec(k,rot,d).toUpperCase())}</h4>`+(s[k]||[]).map(t=>`<p>${esc(t)}</p>`).join(''):'').join('')+(ehMono(d)?movHtml(d):'');
+  return cab+SECS.map(([k,rot])=>(s[k]||[]).length?`<h4>${esc(rotSec(k,rot,d).toUpperCase())}</h4>`+parsHtml(k,s[k]):'').join('')+(ehMono(d)?movHtml(d):'');
 }
+/* formatação padrão do gabinete (Manual de redação, 1.7 e 5.06): parágrafo justificado com recuo na primeira linha;
+   transcrição (parágrafo entre aspas ou precedente "Classe número, Rel. …, DJEN data: “…”") em bloco recuado e em itálico,
+   com a cabeça do precedente e o "(g.n.)" sem itálico; transcrição curta dentro do parágrafo em itálico;
+   ementa sem recuo, cabeçalho e subtítulos (I. Caso em exame…) em negrito, número do item em negrito
+   e rodapé com os rótulos em itálico depois de "__________". Só exibição: o texto gravado não muda. */
+const RE_ASP=/“(?:[^“”]|“[^“”]*”){40,}?”|"[^"]{40,}?"/g;
+const RE_PREC=/^([^“"]{8,300}?\b(?:DJe|DJEN|DJU|DJ|e-DJF3(?: Judicial 1)?|intima[çc][ãa]o via sistema|publica[çc][ãa]o)\b[^“":]{0,60}:\s*)(?=[“"])/;
+const RE_GN=/(\s*\(g\.\s?n\.\)[.;:]?)$/;
+function fmtInl(t){t=String(t||'');let h='',i=0;t.replace(RE_ASP,(m,o)=>{h+=esc(t.slice(i,o))+esc(m[0])+'<i>'+esc(m.slice(1,-1))+'</i>'+esc(m.slice(-1));i=o+m.length;return m});return h+esc(t.slice(i))}
+function fmtCita(t){const g=(t.match(RE_GN)||['',''])[1];t=g?t.slice(0,-g.length):t;return `<i>${esc(t)}</i>${esc(g)}`}
+function fmtPar(sec,t,j){
+  t=String(t==null?'':t);const tt=t.trim();
+  if(sec==='ementa'){
+    if(/^_{5,}$/.test(tt))return `<p class="pe">${esc(tt)}</p>`;
+    if(j===0&&tt===tt.toUpperCase()&&/[A-ZÀ-Ý]{4}/.test(tt))return `<p class="pe"><b>${esc(tt)}</b></p>`;
+    if(/^[IVX]+\.\s/.test(tt)&&tt.length<70&&!/[.;:]$/.test(tt))return `<p class="pe"><b>${esc(tt)}</b></p>`;
+    let m=tt.match(/^(Dispositivos? relevantes? citados?|Jurisprud[êe]ncia relevante citada|Teses? de julgamento)(:)/i);
+    if(m)return `<p class="pe"><i>${esc(m[1]+m[2])}</i>${fmtInl(tt.slice(m[0].length))}</p>`;
+    m=tt.match(/^(\d{1,3}\.)(\s)/);
+    if(m)return `<p class="pe"><b>${esc(m[1])}</b>${fmtInl(tt.slice(m[1].length))}</p>`;
+    return `<p class="pe">${fmtInl(tt)}</p>`;
+  }
+  if(/^[“"«]/.test(tt)&&tt.length>40)return `<p class="cit">${fmtCita(tt)}</p>`;
+  const m=tt.match(RE_PREC);
+  if(m)return `<p class="cit">${esc(m[1])}${fmtCita(tt.slice(m[1].length))}</p>`;
+  return `<p>${fmtInl(t)}</p>`;
+}
+function parsHtml(sec,L){return (L||[]).map((t,j)=>fmtPar(sec,t,j)).join('')}
 /* movimentação processual sugerida para lançar no PJe com a decisão monocrática, a interlocutória ou o despacho
    (códigos da Tabela Processual Unificada do CNJ já lançados pelo Gab. A, conforme o DataJud, e convenções do gabinete);
    a minuta pode trazer a sua em d.movimento = {codigo, nome, parte, obs}; sem ela, a sugestão sai do dispositivo */
@@ -1167,7 +1196,7 @@ async function carregarVersoes(){
       const on=S.cmpOn&&vs.length>1;
       $('#vb-w').hidden=!on; $('#cmp').textContent=on?'Fechar comparação':'Comparar'; $('#cmp').setAttribute('aria-pressed',String(on));
       if(on){const b0=$('#vb').value;$('#vb').innerHTML=op(b0&&b0!==a?b0:outra(a),a);await comparar(mx,vs,a,$('#vb').value)}
-      else{const d=$('#dif');d.innerHTML='<p class="vazio">Lendo a versão…</p>';try{const F=await foto(v.lote,mx,v.id);if($('#va')&&$('#va').value===a&&!S.cmpOn)d.innerHTML=`<div class="mdoc">${SECS.map(([s,rot])=>((F.secoes||{})[s]||[]).length?`<h4>${esc(rotSec(s,rot,F).toUpperCase())}</h4>`+F.secoes[s].map(t=>`<p>${esc(t)}</p>`).join(''):'').join('')}</div>`}catch(e){d.innerHTML=`<p class="vazio">Não foi possível ler a versão: ${esc(e.message)}</p>`}}
+      else{const d=$('#dif');d.innerHTML='<p class="vazio">Lendo a versão…</p>';try{const F=await foto(v.lote,mx,v.id);if($('#va')&&$('#va').value===a&&!S.cmpOn)d.innerHTML=`<div class="mdoc">${SECS.map(([s,rot])=>((F.secoes||{})[s]||[]).length?`<h4>${esc(rotSec(s,rot,F).toUpperCase())}</h4>`+parsHtml(s,F.secoes[s]):'').join('')}</div>`}catch(e){d.innerHTML=`<p class="vazio">Não foi possível ler a versão: ${esc(e.message)}</p>`}}
     };
     $('#va').onchange=mostra;
     $('#vb').onchange=()=>comparar(mx,vs,$('#va').value,$('#vb').value);
