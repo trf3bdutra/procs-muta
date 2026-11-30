@@ -406,7 +406,16 @@ test('Ausências: datas pessoais (aniversário, posse, chegada) gravadas por usu
 test('Prontuário: etapas dentro do cartão do processo (Monocráticas e Pauta, com o mesmo visual); Resultado numa linha; o Mural dispensa o painel Alertas do dia', () => {
   const fs = require('fs'), path = require('path');
   const h = fs.readFileSync(path.join(__dirname, '..', 'index.html'), 'utf8');
-  assert.match(h, /sec\(0\)\+'<\/div>'\+\n    '<p class="pm-sh pm-sh0">/);
+  /* 30/11/2026: pedido urgente e título do caso saíram do cabeçalho para o corpo, que rola; o cartão do caso não tem rolagem própria */
+  assert.match(h, /<section class="pm-s pm-urgb'\+\(uon\?' on':''\)\+'"'\+\(uon\?'':' hidden'\)\+'>/);
+  assert.match(h, /\.prt\.pmn\.pmn2 \.prt-body\.pm-bd\.pm-bd\{flex:1 1 auto!important;min-height:0!important;overflow-y:auto!important/);
+  assert.match(h, /\.prt\.pmn2 \.pm-caso\.pm-caso\{max-height:none!important;overflow:visible!important\}/);
+  assert.match(h, /function prtMini\(\)\{/);
+  /* o cartão do caso da Pauta é um .pc com data-k: as etapas e a designação acham o processo */
+  assert.match(h, /cx\.className='pm-caso pc prt-pc';cx\.setAttribute\('data-k',S\.prt\);/);
+  /* a etapa Assinada marca e desfaz a assinatura */
+  assert.match(h, /if\(i===3\)ac='data-a="'\+\(ass\?'desassinar':'assinar'\)/);
+  assert.match(h, /if\(a==='desassinar'\)\{/);
   assert.match(h, /pill\('corretor','Revisão'\)\+'<\/div><\/div><\/div>'\+/);
   assert.match(h, /if\(!mono&&vp\._ed\)prtPauta2\(el,it,o3,ix,V\);/);
   assert.match(h, /function prtPauta2\(el,it,o3,ix,V\)\{/);
