@@ -4772,7 +4772,7 @@ function cogWorkspaceMetrics(k,base,task,visiveis){
    '</section><p class="cog-work-metrics-note">Seleção prévia não equivale a ingresso em pauta oficial. A inclusão na sessão continua sujeita à confirmação e ao fluxo da pauta.</p>';
  }
  if(k==='triagem'){
-  const q=nz(LS.get('tri_atq','')).trim(),so=LS.get('tri_atso',''),L=cogTriBase().filter(o=>(!task||(o.tarefa||o.grupo||'Triagem')===task)&&(!q||q.split(/\s+/).every(t=>o.hay.includes(t)))&&(!so||(so==='com'?atTri(o):!atTri(o)))),a=L.filter(o=>cogTriStatusUi(o)==='A triar').length,em=L.filter(o=>cogTriStatusUi(o)==='Em análise').length,done=L.filter(o=>cogTriStatusUi(o)==='Triado').length,reconf=L.filter(o=>cogTriStatusUi(o)==='A reconferir').length,pend=L.filter(cogTemPendencia).length;
+  const q=nz(LS.get('tri_atq','')).trim(),so=LS.get('tri_atso',''),L=Array.isArray(visiveis)?visiveis:cogTriBase().filter(o=>cogTriStatus(o)&&(!task||(o.tarefa||o.grupo||'Triagem')===task)&&(!q||q.split(/\s+/).every(t=>o.hay.includes(t)))&&(!so||(so==='com'?atTri(o):!atTri(o)))),a=L.filter(o=>cogTriStatusUi(o)==='A triar').length,em=L.filter(o=>cogTriStatusUi(o)==='Em análise').length,done=L.filter(o=>cogTriStatusUi(o)==='Triado').length,reconf=L.filter(o=>cogTriStatusUi(o)==='A reconferir').length,pend=L.filter(cogTemPendencia).length;
   return '<section class="cog-work-metrics cog-work-metrics-triagem" aria-label="Indicadores da triagem">'+
    cogWorkspaceMetric('A triar',a,'sem registro de análise')+
    cogWorkspaceMetric('Em análise',em,'registro parcial, não concluído')+

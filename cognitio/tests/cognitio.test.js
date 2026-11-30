@@ -368,3 +368,13 @@ test('ficha aberta em Monocráticas prioriza a aba Produção com as minutas',()
  assert.match(src,/W\.CMTFicha\.abrir\(n,\{aba:abaInicial/);
  assert.match(src,/const o=IDX\.get\(dg\(cnj\)\),n=o\?o\.cnj:cnj;/);
 });
+test('indicadores da triagem acompanham a subaba e os filtros da lista (Triados não mostra A triar)',()=>{
+ const start=html.indexOf('function cogWorkspaceMetrics('),end=html.indexOf('\n}\n',start)+2;
+ assert.ok(start>0&&end>start);
+ const st=o=>o.st,ctx={nz:s=>String(s||''),LS:{get:(k,d)=>d===undefined?'':d},cogTriBase:()=>{throw Error('não deve recalcular o recorte quando a lista visível foi informada');},cogTriStatusUi:st,cogTemPendencia:()=>false,atTri:()=>true,nf:n=>String(n),esc:s=>s,cogTriStatus:()=>true,
+  cogWorkspaceMetric:(r,n)=>'['+r+':'+n+']'};
+ const f=new Function(...Object.keys(ctx),html.slice(start,end)+';return cogWorkspaceMetrics;')(...Object.values(ctx));
+ const visiveis=[{st:'Triado'},{st:'Triado'}];
+ const out=f('triagem',[{st:'A triar'},{st:'Triado'},{st:'Triado'}],'',visiveis);
+ assert.match(out,/\[A triar:0\]/);assert.match(out,/\[Triados:2\]/);
+});
