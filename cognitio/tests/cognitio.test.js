@@ -310,6 +310,8 @@ test('mesa de trabalho: Monocráticas distingue produção, aptidão e revalida�
  const li=html.slice(html.indexOf('function linha(o)'),html.indexOf('function cogListaCabecalho',html.indexOf('function linha(o)')));assert.ok(li.includes('cogMonoRowMeta(o)'),'a visualização Lista também deve exibir os indicadores de Monocráticas');
  assert.match(html,/Certeza · /);
  assert.match(html,/Minuta · /);
+ assert.match(html,/data-cog-mono-pje/);
+ assert.match(html,/PJe · revisar minuta/);
 });
 
 test('Monocráticas mantém grupos temáticos da matriz separados da classificação histórica de 28/11',()=>{
