@@ -82,6 +82,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#28594f">
 <title>Ex Officio · Gabinete CMT</title>
+<link rel="stylesheet" href="/padrao/entrada-office.css">
 <style>
 :root{--font:Figtree,system-ui,-apple-system,"Segoe UI",sans-serif;--mono:"JetBrains Mono",ui-monospace,Consolas,monospace;
 --g1:#3a6c5f;--g2:#2e5d52;--teal:#26524b;--petrol:#1f4c4f;--deep:#173c47;--gold:#e6c27a;--gold-d:#c9a24a;--mint:#9fd6c2;--sky:#a9cfe6;
@@ -93,19 +94,9 @@ button,input,select,textarea{font:inherit;color:inherit}button{cursor:pointer}[h
 #entrada{min-height:100vh;display:flex;flex-direction:column;color:#eef4f1;background:radial-gradient(85% 75% at 0% 0%,var(--g1) 0%,rgba(46,93,82,.6) 38%,transparent 72%),radial-gradient(65% 60% at 100% 100%,rgba(14,44,52,.7),transparent 75%),linear-gradient(150deg,var(--g2) 0%,#275550 42%,var(--petrol) 72%,#193f48 100%)}
 .en-top{display:flex;align-items:center;gap:10px;padding:18px 28px;font-weight:800;letter-spacing:.04em}.en-top i{width:28px;height:28px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 4px rgba(230,194,122,.2)}
 .en-main{flex:1;display:grid;grid-template-columns:minmax(320px,460px) minmax(280px,520px);gap:48px;align-items:center;justify-content:center;padding:20px 28px 40px}
-.en-card{background:rgba(10,30,36,.55);border:1px solid rgba(255,255,255,.12);border-radius:22px;padding:28px;box-shadow:0 30px 60px rgba(0,0,0,.3);backdrop-filter:blur(6px)}
-.en-card h1{margin:0 0 4px;font-size:26px}.en-card p{margin:0 0 16px;color:#c3d6d0}
-.en-k{font-size:10.5px;letter-spacing:.16em;font-weight:800;color:var(--mint);margin:14px 0 8px}
-.roster{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;max-height:260px;overflow:auto}
-.roster button{display:flex;align-items:center;gap:8px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:10px;padding:7px 8px;color:#eef4f1;font-size:12px;font-weight:700;text-align:left;overflow:hidden}
-.roster button b{flex:0 0 26px;height:26px;border-radius:50%;display:grid;place-items:center;font-size:10.5px;color:#fff;background:var(--av)}
-.roster button span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.roster button[aria-pressed=true]{border-color:var(--gold);background:rgba(230,194,122,.16)}
-.en-card input{width:100%;padding:11px 13px;border-radius:10px;border:1px solid rgba(255,255,255,.25);background:rgba(4,20,26,.55);color:#fff;margin-top:4px}
-.en-go{width:100%;margin-top:14px;padding:12px;border:0;border-radius:999px;background:var(--gold);color:#14263c;font-weight:800;font-size:15px}.en-go:disabled{opacity:.6}
-.en-er{color:#ffb4a3;font-weight:600;font-size:13px;margin:10px 0 0}.en-small{font-size:12px;color:#a8c0b8;margin-top:12px}
 .en-story h2{font-size:clamp(34px,4vw,52px);margin:0 0 10px;line-height:1.05}.en-story h2 em{color:var(--gold);font-style:normal}.en-story p{color:#c3d6d0;line-height:1.55}
 .en-story ol{list-style:none;padding:0;margin:18px 0 0;display:grid;gap:10px}.en-story li{display:flex;gap:12px;align-items:flex-start}.en-story li b{color:var(--sky);font-family:var(--mono)}
-@media (max-width:860px){.en-main{grid-template-columns:1fr}.en-story{display:none}.roster{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:860px){.en-main{grid-template-columns:1fr}.en-story{display:none}}
 /* ---------- app ---------- */
 #app header{position:sticky;top:0;z-index:20;display:flex;align-items:center;padding:10px 22px;background:linear-gradient(90deg,#173c47,#1f4c4f);color:#eef4f1}
 #app header .br{display:flex;align-items:center;gap:10px;font-weight:800}#app header .br em{color:var(--gold);font-style:normal}#app header .br i{width:22px;height:22px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 3px rgba(230,194,122,.2)}

@@ -1,0 +1,15 @@
+/* Cartão de entrada do Ex Officio (nome + senha), comum ao Office (#entrada) e ao Cognitio (#porta-tk).
+   Mudanças no visual do login entram aqui e valem nas duas páginas. Cores literais: a página que usa não precisa de variáveis. */
+.en-card{background:rgba(10,30,36,.55);border:1px solid rgba(255,255,255,.12);border-radius:22px;padding:28px;box-shadow:0 30px 60px rgba(0,0,0,.3);backdrop-filter:blur(6px);color:#eef4f1;font-family:Figtree,system-ui,-apple-system,"Segoe UI",sans-serif;font-size:14px;line-height:normal}
+.en-card :focus-visible{outline:2px solid #e6c27a;outline-offset:3px}
+.en-card *{box-sizing:border-box}
+.en-card h1{margin:0 0 4px;font-size:26px;color:inherit}.en-card p{margin:0 0 16px;color:#c3d6d0}
+.en-k{font-size:10.5px;letter-spacing:.16em;font-weight:800;color:#9fd6c2;margin:14px 0 8px}
+.roster{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;max-height:260px;overflow:auto}
+.roster button{display:flex;align-items:center;gap:8px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:10px;padding:7px 8px;color:#eef4f1;font:700 12px Figtree,system-ui,sans-serif;text-align:left;overflow:hidden;cursor:pointer}
+.roster button b{flex:0 0 26px;height:26px;border-radius:50%;display:grid;place-items:center;font-size:10.5px;color:#fff;background:var(--av)}
+.roster button span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.roster button[aria-pressed=true]{border-color:#e6c27a;background:rgba(230,194,122,.16)}
+.en-card input{width:100%;padding:11px 13px;border-radius:10px;border:1px solid rgba(255,255,255,.25);background:rgba(4,20,26,.55);color:#fff;margin-top:4px;font:inherit}
+.en-go{width:100%;margin-top:14px;padding:12px;border:0;border-radius:999px;background:#e6c27a;color:#14263c;font:800 15px Figtree,system-ui,sans-serif;cursor:pointer}.en-go:disabled{opacity:.6}
+.en-er{color:#ffb4a3;font-weight:600;font-size:13px;margin:10px 0 0}.en-small{font-size:12px;color:#a8c0b8;margin-top:12px}
+@media (max-width:860px){.roster{grid-template-columns:repeat(2,1fr)}}

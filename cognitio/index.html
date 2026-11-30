@@ -13,6 +13,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/init/assets/css/95-ficha-unica.css">
+<link rel="stylesheet" href="/padrao/entrada-office.css">
 <style>
 :root{--bg:#fcfbf8;--p:#fbfaf5;--w:#fff;--tx:#203b39;--m:#5c6b67;--m2:#4f5a57;--b:#d8d3c6;--b2:#c8c3b6;--l:#e3ded2;--l2:#f0ece2;--v:#173f3d;--v2:#235a55;--g:#805b18;--g2:#a57829;--ok:#1f5a4a;--ok2:#3b7150;--az:#24506f;--az2:#4b7fa8;--r:#8a2f22;--r2:#e2b3aa;--cz:#8a948f}
 *{box-sizing:border-box}
@@ -47,7 +48,7 @@ select{height:34px;padding:0 8px;font-weight:600;font-size:13px}
 .tb small{font:500 11px "JetBrains Mono",monospace;color:var(--m)}
 .tb .dot{width:9px;height:9px;border-radius:50%;display:inline-block}
 .tb.dash{background:transparent;border-style:dashed}
-#porta-tk{position:fixed;inset:0;z-index:2147483600;background:rgba(23,63,61,.55);backdrop-filter:blur(3px);display:flex;align-items:center;justify-content:center;padding:16px}#porta-tk .pt-c{background:var(--w,#fff);border-radius:12px;padding:22px 24px;width:min(460px,100%);box-shadow:0 18px 50px rgba(0,0,0,.25);font-size:14px;color:var(--tx)}#porta-tk h2{margin:4px 0 8px;font-size:24px;font-weight:800;letter-spacing:-.03em;color:var(--v)}#porta-tk input[type=password],#porta-tk input[type=text]{width:100%;box-sizing:border-box;padding:9px 10px;border:1px solid var(--b2,#cfd6d3);border-radius:7px;font:inherit;margin-top:6px}#porta-tk .pt-l{display:flex;gap:7px;align-items:center;margin-top:9px;font-size:12.5px;color:var(--m2)}#porta-tk #pt-e{margin:10px 0 0;color:var(--r,#a03a2a);font-weight:600;font-size:13px}#porta-tk .pt-f{display:flex;align-items:center;gap:8px;margin-top:14px}#porta-tk #pt-s{margin-right:auto;font-size:12.5px;color:var(--m)}
+/* Entrada: o mesmo cartão do login do Office (/padrao/entrada-office.css), sozinho, sobre fundo liso — sem a página por trás. */#porta-tk{position:fixed;inset:0;z-index:2147483600;background:var(--bg,#eef2f4);display:flex;align-items:center;justify-content:center;padding:16px;overflow:auto}#porta-tk .en-card{width:min(460px,100%);background:#0f2e2a;backdrop-filter:none;margin:auto}#porta-tk .en-small a{color:#e6c27a}
 body.motor-on #cmt-motor{left:0;top:48px;height:calc(100vh - 48px);visibility:visible;z-index:2147481500;background:#fff}#motor-bar{position:fixed;left:0;right:0;top:0;height:48px;z-index:2147481501;display:flex;align-items:center;gap:14px;padding:0 16px;background:var(--v,#173f3d);color:#fff;font:600 13px Figtree,sans-serif}#motor-bar span{font-weight:500;opacity:.8;font-size:12px}#motor-bar .btn{background:#fff}
 #carga-et{list-style:none;margin:14px 0 0;padding:0;display:grid;gap:4px;font-size:13px;color:var(--m2);text-align:left}#carga-et li.ok{color:#3f8a63}#carga-et li.err{color:var(--r)}#carga-et li.tm{font:500 11px 'JetBrains Mono',monospace;color:var(--m)}#carga-dica{margin:12px 0 0;font-size:12.5px;color:var(--m2)}
 #estado .btn.ib{width:34px;padding:0;color:var(--v)}
@@ -5583,17 +5584,31 @@ async function lerFonte(msg) { try { if (msg) msg('Lendo a fonte do acervo no pr
 /* Sem token pessoal ou link de colaborador: a sessão do Office é obrigatória. */
 function portaOffice(){return new Promise(resolve=>{
  const v=D.createElement('div');v.id='porta-tk';
- v.innerHTML='<form class="pt-c" autocomplete="on"><p class="k" style="margin:0;color:var(--g)">Gabinete CMT · Cognitio</p><h2>Entrar no Cognitio.</h2><p>Use o mesmo nome e senha do Ex Officio.</p><input id="pt-u" autocomplete="username" required placeholder="Nome" aria-label="Nome"><input id="pt-v" type="password" autocomplete="current-password" required placeholder="Senha" aria-label="Senha"><p id="pt-e" role="alert" hidden></p><div class="pt-f"><a href="/exofficio/">Ir ao Office</a><span id="pt-s"></span><button class="btn pri" type="submit">Entrar</button></div></form>';
+ const h=new Date().getHours(),sauda=h<12?'Bom dia':h<18?'Boa tarde':'Boa noite';
+ v.innerHTML='<form class="en-card" autocomplete="on"><h1>'+sauda+'</h1><p>Entre no Cognitio com o seu nome e a sua senha do Ex Officio.</p><div class="en-k">SELECIONE SEU NOME</div><div class="roster" id="pt-roster"><p class="en-small" style="margin:0">Carregando a equipe…</p></div><div class="en-k">SENHA</div><input id="pt-v" type="password" autocomplete="current-password" placeholder="Digite sua senha" required aria-label="Senha"><p class="en-er" id="pt-e" role="alert" hidden></p><button class="en-go" type="submit">Entrar</button><p class="en-small">Acesso pessoal, o mesmo do Ex Officio. <a href="/exofficio/">Ir ao Office</a></p></form>';
  D.body.appendChild(v);
- const u=v.querySelector('#pt-u'),p=v.querySelector('#pt-v'),er=v.querySelector('#pt-e'),bt=v.querySelector('button');
- v.querySelector('form').addEventListener('submit',async e=>{e.preventDefault();bt.disabled=true;er.hidden=true;try{const s=await W.CognitioAuth.entrar(u.value.trim(),p.value);p.value='';v.remove();resolve(s);}catch(x){er.textContent=x.message;er.hidden=false;p.value='';p.focus();}finally{bt.disabled=false;}});
- setTimeout(()=>u.focus(),30);
+ const ro=v.querySelector('#pt-roster'),p=v.querySelector('#pt-v'),er=v.querySelector('#pt-e'),bt=v.querySelector('button.en-go');let sel='';
+ const CORES=['#326799','#17847c','#7957b1','#b47a19','#3d9487','#c35e83','#527fc7','#5ca265','#e38a28','#926dd0','#6d8790','#326eaa','#218773','#7859b5','#b77e20'];
+ const marca=b=>{sel=b.dataset.u;ro.querySelectorAll('[data-u]').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));p.focus();};
+ ro.addEventListener('click',e=>{const b=e.target.closest('[data-u]');if(b)marca(b);});
+ W.fetch('/api/equipe',{credentials:'same-origin',cache:'no-store'}).then(r=>r.ok?r.json():Promise.reject(new Error('HTTP '+r.status))).then(j=>{const L=(j&&j.equipe)||[];
+  ro.innerHTML=L.map((n,i)=>'<button type="button" data-u="'+esc(n)+'" aria-pressed="false"><b style="--av:'+CORES[i%CORES.length]+'">'+esc(String(n).slice(0,2).toUpperCase())+'</b><span>'+esc(n)+'</span></button>').join('')||'<p class="en-er">Nenhum acesso cadastrado ainda.</p>';
+  let ult='';try{ult=localStorage.getItem('eq_ultimo')||'';}catch(e){}
+  const b=ult&&[...ro.querySelectorAll('[data-u]')].find(x=>x.dataset.u===ult);if(b)marca(b);
+ }).catch(x=>{ro.innerHTML='<p class="en-er">Não consegui ler a equipe: '+esc(x.message)+'</p>';});
+ v.querySelector('form').addEventListener('submit',async e=>{e.preventDefault();er.hidden=true;
+  if(!sel){er.textContent='Selecione o seu nome.';er.hidden=false;return;}
+  bt.disabled=true;bt.textContent='Conferindo…';
+  try{const s=await W.CognitioAuth.entrar(sel,p.value);try{localStorage.setItem('eq_ultimo',sel);}catch(x){}p.value='';v.remove();resolve(s);}
+  catch(x){er.textContent=x.message;er.hidden=false;p.value='';p.focus();}
+  finally{bt.disabled=false;bt.textContent='Entrar';}});
+ setTimeout(()=>p.focus(),30);
 });}
 /* Link de consulta (só leitura: Triagem, Seleção Prévia e Monocráticas). Quem abre /cognitio/?consulta=<chave> informa o nome;
    o servidor guarda o acesso no cookie cmt_cons e recusa qualquer gravação. Aqui, além disso, nenhuma gravação sai do navegador. */
 function portaConsulta(chave){return new Promise(resolve=>{
  const v=D.createElement('div');v.id='porta-tk';
- v.innerHTML='<form class="pt-c" autocomplete="on"><p class="k" style="margin:0;color:var(--g)">Gabinete CMT · Cognitio</p><h2>Consulta.</h2><p>Triagem, Seleção Prévia e Monocráticas, só para leitura. Informe o seu nome para abrir.</p><input id="pt-n" autocomplete="name" required maxlength="40" placeholder="Nome" aria-label="Nome"><p id="pt-e" role="alert" hidden></p><div class="pt-f"><span></span><span id="pt-s"></span><button class="btn pri" type="submit">Abrir</button></div></form>';
+ v.innerHTML='<form class="en-card" autocomplete="on"><h1>Consulta</h1><p>Triagem, Seleção Prévia e Monocráticas, só para leitura. Informe o seu nome para abrir.</p><div class="en-k">SEU NOME</div><input id="pt-n" type="text" autocomplete="name" required maxlength="40" placeholder="Digite seu nome" aria-label="Nome"><p class="en-er" id="pt-e" role="alert" hidden></p><button class="en-go" type="submit">Abrir</button></form>';
  D.body.appendChild(v);
  const n=v.querySelector('#pt-n'),er=v.querySelector('#pt-e'),bt=v.querySelector('button');
  v.querySelector('form').addEventListener('submit',async e=>{e.preventDefault();bt.disabled=true;er.hidden=true;try{const s=await W.CognitioAuth.entrarConsulta(chave,n.value.trim());v.remove();resolve(s);}catch(x){er.textContent=x.message;er.hidden=false;}finally{bt.disabled=false;}});
