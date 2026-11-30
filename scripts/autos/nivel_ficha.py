@@ -6,10 +6,12 @@ Para cada arquivo, grava em `origem` da ficha (acervo/operacional.json):
     Peça essencial sem texto (sentença, decisão, recurso, contrarrazões, procuração, parecer ou inicial sem texto);
   - "Autos - Peças essenciais sem texto": IDs e tipos dessas peças;
   - "Autos - Extraído em" e "Autos - Total", quando vazios ou de extração anterior.
-Planilhas e painéis leem esses campos; ninguém marca extração à mão. Processo sem arquivo fica sem os campos.
+Também grava acervo/controles/inteiro-teor.csv (processo, nível, extraído em, documentos, peças essenciais sem texto),
+que as planilhas importam (IMPORTDATA do arquivo bruto no GitHub); ninguém marca extração à mão.
+Processo sem arquivo fica sem os campos.
 Uso: python3 scripts/autos/nivel_ficha.py [--raiz .] [--seco]
 """
-import argparse, datetime, glob, gzip, json, os, re, sys
+import argparse, csv, datetime, glob, gzip, io, json, os, re, sys
 
 ESSENCIAL = re.compile(r'senten[çc]a|decis[ãa]o|apela[çc][ãa]o|agravo|recurso|contrarraz|contramin|embargos de declara|'
                        r'procura[çc][ãa]o|parecer|peti[çc][ãa]o inicial', re.I)
@@ -56,6 +58,16 @@ def aplicar(ficha, niveis):
     return mud
 
 
+def csv_texto(niveis):
+    b = io.StringIO()
+    w = csv.writer(b, lineterminator='\n')
+    w.writerow(['processo', 'inteiro_teor', 'extraido_em', 'documentos', 'pecas_essenciais_sem_texto'])
+    for cnj in sorted(niveis):
+        a = niveis[cnj]
+        w.writerow([cnj, a['nivel'], a['extraido_em'], a['total'], a['essenciais']])
+    return b.getvalue()
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser()
     ap.add_argument('--raiz', default='.')
@@ -74,6 +86,10 @@ def main(argv=None):
     ficha = json.load(open(fic, encoding='utf-8'))
     mud = aplicar(ficha, niveis)
     print(f'{len(niveis)} arquivo(s) de autos; {mud} ficha(s) atualizada(s).')
+    cp = os.path.join(a.raiz, 'acervo/controles/inteiro-teor.csv')
+    novo = csv_texto(niveis)
+    if not a.seco and (not os.path.exists(cp) or open(cp, encoding='utf-8').read() != novo):
+        open(cp, 'w', encoding='utf-8').write(novo)
     if mud and not a.seco:
         ficha['atualizado_em'] = datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%dT%H:%M:%S.000Z')
         open(fic, 'w', encoding='utf-8').write(json.dumps(ficha, ensure_ascii=False, indent=1) + '\n')

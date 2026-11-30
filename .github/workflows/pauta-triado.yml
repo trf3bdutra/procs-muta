@@ -42,8 +42,8 @@ jobs:
             python3 scripts/autos/nivel_ficha.py
             python3 scripts/triagem/reabrir_triagem.py
             python3 scripts/triagem/pauta_triado.py
-            if [ -z "$(git status --porcelain acervo/operacional.json)" ]; then echo 'Nada a gravar.'; exit 0; fi
-            git add acervo/operacional.json
+            if [ -z "$(git status --porcelain acervo/operacional.json acervo/controles/inteiro-teor.csv)" ]; then echo 'Nada a gravar.'; exit 0; fi
+            git add acervo/operacional.json acervo/controles/inteiro-teor.csv
             git commit -q -m "Ficha: inteiro teor, reabertura e triado da pauta (automático)"
             git push -q origin HEAD:main && exit 0
             sleep $((tentativa*5))
