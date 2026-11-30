@@ -27,6 +27,13 @@ COLS = [
     "inteiro_teor_extraido", "data_extracao", "registro_conferencia",
     "indicacao_atual", "fila",
 ]
+HEADERS = [
+    "Ordem", "Certeza do tipo de caso", "Processo", "Conferência nos autos / pendência",
+    "Resposta", "Proposta", "Matéria", "Bloco", "Classe", "Minuta",
+    "Incluído no PJe", "Assinado", "ID da decisão", "Destino na ficha", "Ficha",
+    "Pronto para julgar", "Inteiro teor extraído?", "Data da extração",
+    "Registro de conferência na ficha", "Indicação atual para monocrática", "Fila monocrática",
+]
 PALETTE = [
     "#315f83", "#6a5a8a", "#8a5d46", "#3e766c", "#846b39", "#526c8a",
     "#7c5d76", "#4d7860", "#86614f", "#596b7d", "#8b6a3d", "#5b7180",
@@ -49,8 +56,8 @@ def parse_rows(block, label):
     if not isinstance(values, list) or not values:
         raise ValueError(f"Aba {label}: intervalo vazio ou inválido.")
     header = values[0]
-    if len(header) != len(COLS):
-        raise ValueError(f"Aba {label}: esperadas 21 colunas, recebidas {len(header)}.")
+    if header != HEADERS:
+        raise ValueError(f"Aba {label}: cabeçalho diferente do esquema esperado.")
     rows = []
     for raw in values[1:]:
         if len(raw) < 21 or len(digits(raw[2] if len(raw) > 2 else "")) != 20:
