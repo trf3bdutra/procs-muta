@@ -3508,7 +3508,7 @@ async function cogMonoLoteCarregar(forca=false){
  }catch(e){COG_MONO_LOTE_ERR=String(e&&e.message||e);}
  finally{COG_MONO_LOTE_LOADING=false;if(COG==='mono')refazTriEm();}
 }
-/* Consolida por CNJ. A matriz histórica permanece intacta; a ficha só complementa, promove ou retira. */
+/* Consolida por CNJ. A matriz histórica permanece intacta; a ficha só complementa, promove ou retira. A sincronização é somente leitura no Cognitio e não regrava a planilha. */
 function cogMonoMesclarFicha(l,d){
  const ativos=new Map((l.itens||[]).map(it=>[dg(it.processo),Object.assign({},it)]));
  const fora=new Map((l.fora_fila||[]).map(it=>[dg(it.processo),Object.assign({},it)]));
