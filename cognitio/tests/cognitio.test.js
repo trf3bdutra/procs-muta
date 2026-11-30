@@ -119,14 +119,14 @@ test('aba Monocráticas reproduz a fila ativa e preserva os 22 destinos colegiad
 test('Prontuário de Monocráticas distingue extração do inteiro teor e análise dos autos',()=>{
  assert.match(html,/acervo\/lotes\/monocraticas-planilha\.json/);
  assert.doesNotMatch(html,/acervo\/lotes\/adp-mono-terminativas\.json/);
- assert.match(html,/Prontuário · inteiro teor e análise dos autos/);
+ assert.match(html,/Fonte oficial · matriz da planilha/);
  assert.match(html,/Inteiro teor extraído\?/);
  assert.match(html,/Registro de conferência na ficha/);
  assert.match(html,/Indicação atual para monocrática/);
  assert.match(html,/reconferência atual pendente/);
- assert.ok(html.includes('Levantamento consolidado · 28/11'));
+ assert.ok(html.includes('Classificação histórica de 28/11'));
  assert.match(html,/data-cog-mono-pronto/);
- assert.match(html,/prontos para julgar/);
+ assert.match(html,/aptidão indicada na planilha/);
  assert.match(html,/fila com ressalva/);
 });
 test('gerador reproduz a projeção da planilha sem divergência entre as duas abas',t=>{
