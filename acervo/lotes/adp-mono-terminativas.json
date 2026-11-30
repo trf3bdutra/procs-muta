@@ -22001,6 +22001,39 @@
    "ajustes": [],
    "pendencias": [],
    "minuta": true
+  },
+  {
+   "sessao": "",
+   "item": 267,
+   "processo": "0007294-38.2014.4.03.6000",
+   "recurso": "Apelação cível",
+   "partes": "",
+   "exequente": "",
+   "executado": "",
+   "assunto": "Embargos à execução fiscal · apelação contra decisão parcial de mérito (honorários)",
+   "assunto_detalhado": "",
+   "grupo": "t12",
+   "tipo_caso": "Embargos à execução fiscal · IRPF · coisa julgada parcial · honorários",
+   "resultado": "Ato a proferir: decisão monocrática de não conhecimento da apelação (artigos 356, § 5º, e 1.015, II, do CPC; erro grosseiro)",
+   "modelo": "",
+   "variacoes": [
+    "MONO",
+    "PJE"
+   ],
+   "observacao": "Minutada em 30/11/2026 para lançamento no PJe (pedido do dutra).",
+   "peculiaridades": "",
+   "peculiaridades_relator": "",
+   "orientacao": "",
+   "equipe": {
+    "minuta": "",
+    "correcao": "",
+    "situacao": "A minutar"
+   },
+   "mpf": "",
+   "triagem": {},
+   "ajustes": [],
+   "pendencias": [],
+   "minuta": true
   }
  ]
 }
