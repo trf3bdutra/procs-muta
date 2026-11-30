@@ -229,14 +229,18 @@ test('Monocráticas consolida a matriz com inclusões do Ex Officio sem duplicar
    {cnj:cnj(4),mono:true,assunto:'Tema externo',classe:'Apelação cível',tipoAto:'Decisão monocrática (art. 932)'},
    {cnj:cnj(5),mono:false,assunto:'Somente urgência',classe:'Agravo de instrumento'}
   ],
-  retiradas:[{cnj:cnj(3),mono:false,destinoAnterior:'Sessão',retiradaEm:'2026-11-30',retiradaPor:'Bruno'}]
+  retiradas:[
+   {cnj:cnj(3),mono:false,destinoAnterior:'Sessão',retiradaEm:'2026-11-30',retiradaPor:'Bruno'},
+   {cnj:cnj(6),mono:false,destinoAnterior:'Outro destino',retiradaEm:'2026-11-30',retiradaPor:'Bruno'}
+  ]
  });
  const ativos=out.itens.map(x=>dg(x.processo)),fora=out.fora_fila.map(x=>dg(x.processo));
  assert.deepEqual(ativos,[cnj(1),cnj(2),cnj(4)].map(dg));
- assert.deepEqual(fora,[cnj(3)].map(dg));
- assert.equal(new Set([...ativos,...fora]).size,4,'cada CNJ deve aparecer uma única vez');
- assert.equal(out.total_matriz_origem,3);assert.equal(out.total_matriz,4);assert.equal(out.total_ativos,3);
- assert.equal(out.total_colegiado,1);assert.equal(out.total_inclusoes_ex_officio,1);assert.equal(out.total_retiradas_ex_officio,1);
+ assert.deepEqual(fora,[cnj(3),cnj(6)].map(dg));
+ assert.equal(new Set([...ativos,...fora]).size,5,'cada CNJ deve aparecer uma única vez');
+ assert.equal(out.total_matriz_origem,3);assert.equal(out.total_matriz,5);assert.equal(out.total_ativos,3);
+ assert.equal(out.total_colegiado,1);assert.equal(out.total_outros_destinos,1);
+ assert.equal(out.total_inclusoes_ex_officio,2);assert.equal(out.total_retiradas_ex_officio,2);
  assert.equal(out.itens.find(x=>dg(x.processo)===dg(cnj(4))).registro_conferencia,'Entrada Ex Officio; triagem complementar pendente no Cognitio');
  assert.equal(out.itens.find(x=>dg(x.processo)===dg(cnj(4))).pronto_para_julgar,'Não');
  assert.equal(out.itens.find(x=>dg(x.processo)===dg(cnj(4))).origemIndicacao,'Ex Officio');
@@ -278,4 +282,16 @@ test('gravação da ficha aceita patch calculado sobre o registro atual e fornec
  assert.ok(src.includes("if (extra) extra(r, out, antes)"));
  assert.ok(html.includes("cogApi('/api/pauta?mono=1&integracao=1')"));
  assert.ok(html.includes("setInterval(()=>{if(COG==='mono'"));
+});
+
+
+test('Monocráticas separa os controles do prontuário e discrimina os destinos consolidados',()=>{
+ const i=html.indexOf('function cogMonoProntuarioResumo(){'),j=html.indexOf('function cogLoteBar(){',i);
+ const resumo=html.slice(i,j),wi=html.indexOf("function cogWorkspace(k,soTarefa=''"),wj=html.indexOf('function aTriarBands(',wi),w=html.slice(wi,wj);
+ assert.ok(resumo.includes('class="cog-mono-summary"'));
+ assert.ok(resumo.includes('total_outros_destinos'));
+ assert.ok(resumo.includes('fora da fila/colegiado'));
+ assert.ok(w.includes("cogLoteBar()+'</div>'+(k==='mono'?cogMonoProntuarioResumo():'')+'<div class=\\"cog-list-header-actions\\'"));
+ assert.ok(html.includes('.cog-mono-summary{display:grid;grid-template-columns:minmax(0,1fr) auto'));
+ assert.ok(w.includes('acervo processual de '),'a data do acervo deve ser distinguida da data da matriz');
 });
