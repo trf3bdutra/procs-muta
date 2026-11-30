@@ -340,7 +340,7 @@ module.exports = async (req, res) => {
       for (const f of (Array.isArray(lista) ? lista : []).filter(f => /^[a-z0-9-]+\.json$/i.test(f.name))) {
         const { dados: lote } = await lerLote('acervo/lotes/' + f.name).catch(nada);
         if (!lote || (lote.schema && lote.schema !== 'gabcmt.lote') || !loteVe(lote)) continue;
-        const it = (lote.itens || []).find(x => String(x.processo || '').replace(/\\D/g, '') === proc);
+        const it = (lote.itens || []).find(x => String(x.processo || '').replace(/\D/g, '') === proc);
         if (!it) continue;
         if (modo !== 'cg') { await anotar(lote, M); if (!ve(it)) continue; }
         const { dados: minuta } = await L.lerJson(caminhoMin(lote.id, mx)).catch(nada);
