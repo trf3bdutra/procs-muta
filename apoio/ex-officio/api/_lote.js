@@ -334,7 +334,7 @@ module.exports = async (req, res) => {
     if (q.minutas && q.processo) {
       const proc = String(q.processo).replace(/\\D/g, '');
       if (proc.length !== 20) return res.status(400).json({ erro: 'CNJ inválido' });
-      const mx = proc.slice(0, 10);
+      const mx = proc.slice(0, 7) + '-' + proc.slice(7, 9);
       const lista = await L.gh('/contents/acervo/lotes?ref=main').catch(e => e.status === 404 ? [] : Promise.reject(e));
       const minutas = [];
       for (const f of (Array.isArray(lista) ? lista : []).filter(f => /^[a-z0-9-]+\\.json$/i.test(f.name))) {
