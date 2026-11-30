@@ -334,10 +334,27 @@ test('Triagem, Seleção Prévia e Monocráticas compartilham indicadores contex
  assert.match(metrics,/k==='mono'/);
  assert.match(metrics,/k==='selecao'/);
  assert.match(metrics,/k==='triagem'/);
- assert.match(metrics,/cogTriAnalisado/);
+ assert.match(metrics,/cogTriStatusUi/);
  assert.match(metrics,/cogTemPendencia/);
  assert.ok(metrics.includes('q.split(/\\s+/)'),'a busca deve separar termos por espaços');
  assert.match(metrics,/cogSelecaoData/);
  assert.match(metrics,/banco de reserva/i);
  assert.match(html,/cogWorkspaceMetrics\(k,base,soTarefa,P\)/);
+});
+
+test('Triagem distingue A triar, Em análise, Triado e A reconferir sem ampliar o vocabulário persistido',()=>{
+ const i=html.indexOf('function cogTriTemRegistro(o)'),j=html.indexOf('const TRI_FAC',i);
+ assert.ok(i>=0&&j>i,'classificador de situação da triagem ausente');
+ const api=new Function(html.slice(i,j)+';return {cogTriStatusUi,cogTriAnalisado};')();
+ const status=row=>api.cogTriStatusUi({row});
+ assert.equal(status({'Status da triagem':'A triar'}),'A triar');
+ assert.equal(status({'Status da triagem':'A triar','Registro - Triagem':'análise parcial'}),'Em análise');
+ assert.equal(status({'Status da triagem':'Triado','Registro - Triagem':'análise concluída'}),'Triado');
+ assert.equal(status({'Status da triagem':'A reconferir'}),'A reconferir');
+ assert.equal(api.cogTriAnalisado({row:{'Status da triagem':'A triar','Registro - Atualizado em':'2026-11-28'}}),false,'registro parcial não pode ser contado como triagem concluída');
+ assert.match(html,/id:'em_analise',r:'Em análise'/);
+ assert.match(html,/id:'reconferir',r:'A reconferir'/);
+ assert.match(html,/TRI_SUBABA==='em_analise'/);
+ assert.match(html,/TRI_SUBABA==='reconferir'/);
+ assert.match(html,/\['triar','em_analise','reconferir'\]\.includes\(TRI_SUBABA\)/);
 });
