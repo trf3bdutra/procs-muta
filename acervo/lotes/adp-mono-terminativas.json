@@ -21605,6 +21605,39 @@
    "ajustes": [],
    "pendencias": [],
    "minuta": true
+  },
+  {
+   "sessao": "",
+   "item": 255,
+   "processo": "5000759-84.2023.4.03.6002",
+   "recurso": "Apelação cível",
+   "partes": "",
+   "exequente": "",
+   "executado": "",
+   "assunto": "Execução fiscal de conselho · piso do art. 8º da Lei 12.514/2011",
+   "assunto_detalhado": "",
+   "grupo": "t14",
+   "tipo_caso": "Execução fiscal · CRC/MS · anuidades · valor inferior ao piso legal",
+   "resultado": "Ato a proferir: decisão monocrática de desprovimento da apelação do CRC/MS (valor inferior ao piso do art. 8º da Lei 12.514/2011; REsp 2.043.494; Tema 1.193/STJ)",
+   "modelo": "",
+   "variacoes": [
+    "MONO",
+    "PJE"
+   ],
+   "observacao": "Minutada em 30/11/2026 para lançamento no PJe (pedido do dutra).",
+   "peculiaridades": "",
+   "peculiaridades_relator": "",
+   "orientacao": "",
+   "equipe": {
+    "minuta": "",
+    "correcao": "",
+    "situacao": "A minutar"
+   },
+   "mpf": "",
+   "triagem": {},
+   "ajustes": [],
+   "pendencias": [],
+   "minuta": true
   }
  ]
 }
