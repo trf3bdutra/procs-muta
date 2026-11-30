@@ -357,5 +357,6 @@ test('Triagem distingue A triar, Em análise, Triado e A reconferir sem ampliar 
  assert.match(html,/id:'reconferir',r:'A reconferir'/);
  assert.match(html,/TRI_SUBABA==='em_analise'/);
  assert.match(html,/TRI_SUBABA==='reconferir'/);
+ assert.doesNotMatch(html,/key==='triagem\\.Status da triagem'\\?cogTriStatusUi\\(o\\)/,'situação derivada não pode virar opção persistida no seletor da ficha');
  assert.match(html,/\['triar','em_analise','reconferir'\]\.includes\(TRI_SUBABA\)/);
 });
