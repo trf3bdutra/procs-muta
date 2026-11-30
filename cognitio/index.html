@@ -3955,7 +3955,7 @@ async function cogFichaGravar(cnj,campos){
 }
 function fichaDe(cnj,aba){
  const abaInicial=aba||(COG==='mono'?'Produção':'Triagem');
- const o=IDX.get(dg(cnj)),n=o?o.cnj;
+ const o=IDX.get(dg(cnj)),n=o?o.cnj:cnj;
  if(!W.CMTFicha)return toast('Ficha do processo ainda indisponível.',true);
  const carregar=async c=>{const j=await cogApi('/api/pauta?ficha='+encodeURIComponent(c));if(j.operacional&&!PEND.has(dg(c)))cogAtualizaFicha(j.operacional);try{const l=await cogApi('/api/painel?lote=1&processo='+encodeURIComponent(c)+(COG_SESSAO&&COG_SESSAO.gestor?'&modo=cg':''));j.indexacao=l.registros||[];j.indexacaoGestor=!!l.gestor;}catch(e){j.indexacaoErro=e.message;}return j;};
  W.CMTFicha.abrir(n,{aba:abaInicial,editarAoAbrir:!cogLeitura(),leitura:cogLeitura(),equipeDisponivel:cogEquipeCadastro,sessoesDisponiveis:()=>sessoesPrevia().map(nomeSes),gravarIndexacao:async(lote,coluna,processo,valor)=>{await cogLotePost({acao:'triagem-celula',id:lote,coluna,processo,valor});if(COG_LOTE&&COG_LOTE.id===lote){const it=COG_LOTE.itens.find(x=>dg(x.processo)===dg(processo));if(it)it.valores_triagem=Object.assign({},it.valores_triagem||{},{[coluna]:valor});if(COG==='triagem')refazAtTab();}},lista:(['triagem','selecao','mono'].includes(COG)?cogTriRecorte(COG==='triagem'?LS.get('tri_triar_tarefa',''):''):FILA).map(x=>x.cnj),carregar,gravar:cogFichaGravar,avisar:(t,e)=>toast(t,e==='warn'||e==='err'||e===true)});
