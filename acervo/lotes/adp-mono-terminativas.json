@@ -21836,6 +21836,39 @@
    "ajustes": [],
    "pendencias": [],
    "minuta": false
+  },
+  {
+   "sessao": "",
+   "item": 262,
+   "processo": "5001897-86.2023.4.03.6002",
+   "recurso": "Apelação cível",
+   "partes": "",
+   "exequente": "",
+   "executado": "",
+   "assunto": "Embargos à execução fiscal · apelação intempestiva",
+   "assunto_detalhado": "",
+   "grupo": "t12",
+   "tipo_caso": "Embargos à execução fiscal · ressarcimento de benefício (INSS) · sem garantia",
+   "resultado": "Ato a proferir: decisão monocrática de não conhecimento da apelação (intempestiva: ciência 19/12/2025, data limite 20/02/2026, protocolo 06/03/2026)",
+   "modelo": "",
+   "variacoes": [
+    "MONO",
+    "PJE"
+   ],
+   "observacao": "Minutada em 30/11/2026 para lançamento no PJe (pedido do dutra).",
+   "peculiaridades": "",
+   "peculiaridades_relator": "",
+   "orientacao": "",
+   "equipe": {
+    "minuta": "",
+    "correcao": "",
+    "situacao": "A minutar"
+   },
+   "mpf": "",
+   "triagem": {},
+   "ajustes": [],
+   "pendencias": [],
+   "minuta": true
   }
  ]
 }
