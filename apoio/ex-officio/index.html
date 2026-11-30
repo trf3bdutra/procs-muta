@@ -4558,12 +4558,7 @@ function prtMono2(it,secs,o3,ix,V){var c=it.ctl||{},k=S.prt,uon=!!urgDe(it),du=d
      (esp==='desp'?'':'<p class="pm-lb">Precedente ou fundamento</p><label class="pm-in">'+pm2Sv('<path d="M5 4h11l3 3v13H5z"/><path d="M9 11h6M9 15h6"/>')+'<input data-c="fundamento" value="'+esc(c.fundamento||'')+'" placeholder="súmula, tema repetitivo, IRDR/IAC ou dispositivo"></label>')+
      '<details class="pm-ft"'+(it.obs?' open':'')+'><summary><span class="pm-chv">›</span>Detalhes da minuta<small>'+(it.obs?'preenchido':'vazio')+'</small></summary><textarea rows="3" data-d="obs" placeholder="Anotações da minuta: o que considerar, o que falta, o que conferir">'+esc(it.obs||'')+'</textarea></details>'+
     '</div></section>'+
-    '<section class="pm-s"><p class="pm-sh"><span class="pm-ic">'+pm2Sv('<path d="M4 20h16M6 16l10-10 3 3-10 10H6z"/>')+'</span>Assinatura e publicação<i>a extensão também lê dos autos</i></p><div class="pm-card pm-pub">'+
-     '<div class="pm-r2"><div><p class="pm-lb">ID da decisão</p><label class="pm-in"><input data-d="decisaoId" value="'+esc(it.decisaoId||'')+'" inputmode="numeric" placeholder="ID no PJe"></label></div>'+
-     '<div><p class="pm-lb">Prazo</p><label class="pm-in"><input type="date" data-d="prazo" value="'+esc(it.prazo||'')+'"></label></div></div>'+
-     '<div class="pm-r2"><div><p class="pm-lb">Assinada em</p><label class="pm-in"><input type="date" data-d="dataAssinatura" value="'+esc(it.dataAssinatura||'')+'"></label></div>'+
-     '<div><p class="pm-lb">Publicada em</p><label class="pm-in"><input type="date" data-d="dataPublicacao" value="'+esc(it.dataPublicacao||'')+'"></label></div></div>'+
-    '</div></section>'+
+    /* assinatura e publicação (ID, prazo, datas) ficam só na ficha do processo; no prontuário basta a etapa Assinada (30/11/2026) */
     '<div class="ac pm-ac">'+pm2Sinal(it,c,PL)+'</div>'+pm2Notas(it)+
    '</div></section>';}
 /* sinalizações como na prévia: contadores no alto, cartões com resolução e a linha de inclusão (os mesmos campos da Pauta) */
