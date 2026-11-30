@@ -6,7 +6,7 @@
  "sessao": "2026-12-07",
  "item": "49",
  "padrao": "",
- "origem": "Minuta redigida no gabinete (30/11/2026), sem modelo na tabela vigente. Base: ApCiv 5003588-10.2024 (Rel. Juiz Fed. Conv. NEY DE ANDRADE, j. 16/11/2026), o mais recente da Turma sobre ingresso posterior a 1998 na ACP 0005019-15.1997, e ApCiv 5001645-26.2022 (Rel. Des. Fed. JEAN MARCOS, j. 04/11/2026) sobre policial rodoviário federal; trecho do modelo 1-a (item 85) sobre a ilegitimidade territorial, que a sentença afastou e a União reitera em memoriais. Pendências: conferir as citações de ementas da Turma e do STJ nelas referidas (AgInt no REsp 2.018.897; AgInt no REsp 1.258.838) e confirmar com o Relator o termo final da MP 305/2006 para o PRF.",
+ "origem": "Revisão contra os autos em 30/11/2026: ajustada à linha do Relator (ApCiv 5006015-77.2024, j. 14/11/2026): apuração concreta na origem, sem fixar termo final definitivo",
  "versoes": [
   {
    "id": "v1",
@@ -20,11 +20,24 @@
     "ementa": 16,
     "acordao": 1
    }
+  },
+  {
+   "id": "v2",
+   "rotulo": "Revisão de 30/11/2026",
+   "por": "Claude",
+   "em": "2026-11-30",
+   "origem": "Revisão contra os autos em 30/11/2026: ajustada à linha do Relator (ApCiv 5006015-77.2024, j. 14/11/2026): apuração concreta na origem, sem fixar termo final definitivo",
+   "paragrafos": {
+    "relatorio": 6,
+    "voto": 15,
+    "ementa": 16,
+    "acordao": 1
+   }
   }
  ],
- "vigente": "v1",
- "rotulo": "Minuta · ingresso em 2005 (PRF), apuração até a MP 305/2006",
- "registrado_por": "Bruno",
+ "vigente": "v2",
+ "rotulo": "Revisão de 30/11/2026",
+ "registrado_por": "Claude",
  "atualizado_em": "2026-11-30",
  "edicoes_na_versao": 0,
  "secoes": {
@@ -44,13 +57,13 @@
    "Inaplicáveis, ainda, o artigo 2º-A da Lei 9.494/1997 e o Tema 499/STF, restritos às ações coletivas de associações como representantes processuais, e superada a ADI 1.576 MC pela evolução jurisprudencial vinculante, tendo o Supremo Tribunal Federal assentado, quanto a esta mesma ação civil pública, que o reconhecimento de que os efeitos da coisa julgada “não estão circunscritos aos limites geográficos do órgão que realizou o julgamento, não destoa da jurisprudência da Suprema Corte” (ARE 1.585.247, Rel. Min. DIAS TOFFOLI, DJE de 19/02/2026).",
    "No mérito da execução, o título executivo judicial assegurou o reajuste aos servidores civis federais “respeitadas as datas de admissões, descontadas as reposições já feitas por força das Leis nº 8622/93 e 8627/93”. O ingresso no serviço público após janeiro de 1993 não constitui, portanto, causa de exclusão do direito, mas elemento para delimitar o período individual de incidência do percentual, o que afasta a extinção por falta de interesse processual.",
    "A sentença que reconhece vantagem em relação jurídica de trato continuado submete-se à cláusula rebus sic stantibus, cessando a obrigação com a superveniente incorporação do percentual por efetiva reestruturação remuneratória da carreira (RE 596.663, Tema 494/STF). Tal absorção, porém, é fato impeditivo cujo ônus incumbe à Fazenda Pública, e não se presume pela extensão administrativa do reajuste pela MP 1.704/1998, que compensou os reposicionamentos das Leis 8.622/1993 e 8.627/1993, nem por norma que apenas reorganize a carreira.",
-   "O Tema 549/STJ, invocado na sentença, refere-se à reestruturação promovida pela MP 1.915/1999 e não se aplica à carreira de policial rodoviário federal, para a qual a jurisprudência do Superior Tribunal de Justiça identifica na MP 305/2006, convertida na Lei 11.358/2006, que instituiu o subsídio, o termo final das diferenças do reajuste de 28,86% (AgInt no REsp 2.018.897, Rel. Min. FRANCISCO FALCÃO, DJe de 31/03/2023; AgInt no REsp 1.258.838, Rel. Min. ASSUSETE MAGALHÃES, DJe de 22/06/2022).",
-   "Assim, ingressando o exequente no cargo em agosto de 2005, antes da vigência da MP 305/2006, a subsistência e a extensão de eventual crédito dependem do cotejo, na origem, entre as tabelas remuneratórias aplicáveis, os valores pagos administrativamente e as compensações previstas no título, com observância do contraditório, sem reconhecimento antecipado do direito aos valores postulados.",
+   "O Tema 549/STJ, invocado na sentença, refere-se à reestruturação promovida pela MP 1.915/1999 e não se aplica à carreira de policial rodoviário federal, para a qual a jurisprudência do Superior Tribunal de Justiça identifica na MP 305/2006, convertida na Lei 11.358/2006, que instituiu o subsídio, o marco da absorção integral do reajuste de 28,86% (AgInt no REsp 2.018.897, Rel. Min. FRANCISCO FALCÃO, DJe de 31/03/2023; AgInt no REsp 1.258.838, Rel. Min. ASSUSETE MAGALHÃES, DJe de 22/06/2022).",
+   "Assim, ingressando o exequente no cargo em agosto de 2005, antes da vigência da MP 305/2006, a subsistência e a extensão de eventual crédito dependem do cotejo, na origem, entre as tabelas remuneratórias aplicáveis, os valores pagos administrativamente e as compensações previstas no título, com observância do contraditório, sem reconhecimento antecipado do direito aos valores postulados nem fixação, nesta instância, de termo final definitivo, cabendo ao Juízo de origem examinar também o marco da reestruturação remuneratória da carreira e as demais matérias da impugnação.",
    "Nesse sentido, o recente julgado da Turma, em execução do mesmo título por servidor que ingressou na carreira policial federal após 1998:",
    "ApCiv 5003588-10.2024.4.03.6000, Rel. Juiz Fed. Conv. NEY DE ANDRADE, j. em 16/11/2026: “DIREITO PROCESSUAL CIVIL E ADMINISTRATIVO. AGRAVO INTERNO NA APELAÇÃO CÍVEL. CUMPRIMENTO INDIVIDUAL DE SENTENÇA COLETIVA. AÇÃO CIVIL PÚBLICA. REAJUSTE DE 28,86%. LIMITAÇÃO TERRITORIAL INEXISTENTE NO TÍTULO EXECUTIVO. INGRESSO NO SERVIÇO PÚBLICO EM 2003. CLÁUSULA REBUS SIC STANTIBUS. REESTRUTURAÇÃO DA CARREIRA PELA LEI Nº 11.358/2006. PRESUNÇÃO DE ABSORÇÃO AFASTADA. AGRAVO INTERNO E APELAÇÃO PROVIDOS. I. CASO EM EXAME Agravo interno interposto contra decisão monocrática que negou provimento à apelação da parte autora, mantendo a sentença de extinção do cumprimento individual da sentença coletiva da Ação Civil Pública nº 0005019-15.1997.4.03.6000 (reajuste de 28,86%), sob os fundamentos de ilegitimidade ativa por ausência de vínculo/lotação no Estado de Mato Grosso do Sul e de presunção de absorção integral do índice pelo ingresso no cargo de policial federal em 30/12/2003 (posteriormente à Lei nº 9.266/1996 e à MP nº 1.704/1998). II. QUESTÃO EM DISCUSSÃO Há três questões em discussão: (i) saber se a eficácia territorial do título executivo judicial formado na ACP nº 0005019-15.1997.4.03.6000 restringe-se aos servidores sediados em Mato Grosso do Sul; (ii) verificar se o ingresso no serviço público em dezembro de 2003 afasta de plano a legitimidade ativa e o direito às diferenças do reajuste de 28,86%; e (iii) definir se a absorção integral do reajuste pode ser presumida antes da efetiva reestruturação remuneratória da carreira implementada pela Lei nº 11.358/2006. III. RAZÕES DE DECIDIR O título executivo judicial formado na ACP nº 0005019-15.1997.4.03.6000 não estabeleceu restrição geográfica em seus pedidos ou em seu dispositivo, revelando-se indevida a imposição de limite territorial em sede de cumprimento de sentença, sob pena de ofensa à coisa julgada. O Supremo Tribunal Federal, no julgamento do RE 1.101.937 (Tema 1.075), declarou a inconstitucionalidade do art. 16 da Lei nº 7.347/1985 (com redação dada pela Lei nº 9.494/1997), repristinando sua redação original, sendo inaplicáveis à ação civil pública o art. 2º-A da Lei nº 9.494/1997 e o Tema 499/STF. A sentença exequenda assegurou expressamente o reajuste com a observância da cláusula \"respeitadas as datas de admissões\", o que afasta a exclusão automática de servidores admitidos após janeiro de 1993 e impõe a análise do período individual de incidência. A eficácia executiva do título em relações jurídicas de trato continuado submete-se à cláusula rebus sic stantibus (RE 596.663/STF), cessando a obrigação a partir da superveniente incorporação definitiva do percentual aos vencimentos por reestruturação da carreira. A jurisprudência do Superior Tribunal de Justiça estabelece que a efetiva reestruturação remuneratória da carreira policial federal ocorreu apenas com a Medida Provisória nº 305/2006, convertida na Lei nº 11.358/2006, marco temporal final de incidência do percentual. A absorção remuneratória constitui fato impeditivo da pretensão executiva, cujo ônus probatório incumbe à Fazenda Pública devedora, mostrando-se descabida a extinção do processo por presunção e impondo-se a apuração contábil de eventuais diferenças devidas no interregno de 30/12/2003 a 2006. IV. DISPOSITIVO Agravo interno provido para, reconsiderando a decisão monocrática, dar provimento à apelação da parte exequente, afastar a extinção por ilegitimidade ativa, reformar a sentença e determinar o retorno dos autos ao juízo de origem para o regular prosseguimento do cumprimento de sentença.”",
    "No mesmo sentido, quanto ao policial rodoviário federal e à necessidade de apuração individualizada: ApCiv 5001645-26.2022.4.03.6000, Rel. Des. Fed. JEAN MARCOS, j. em 04/11/2026.",
    "Reformada a sentença, fica sem efeito a verba honorária nela fixada, restando prejudicado o pedido subsidiário de redução, cabendo ao Juízo de origem dispor sobre a sucumbência ao final.",
-   "Ante o exposto, dou provimento à apelação para reformar a sentença e determinar o retorno dos autos à origem para regular prosseguimento do cumprimento de sentença, com apuração individualizada das diferenças eventualmente devidas do ingresso do exequente até a vigência da MP 305/2006.",
+   "Ante o exposto, dou provimento à apelação para reformar a sentença e determinar o retorno dos autos à origem para regular prosseguimento do cumprimento de sentença, com apuração concreta das diferenças eventualmente devidas a partir do ingresso do exequente, nos termos supracitados.",
    "É como voto."
   ],
   "ementa": [
@@ -64,7 +77,7 @@
    "4. Matéria de ordem pública, a ilegitimidade ativa territorial não procede, pois o título não tem restrição geográfica, inconstitucional o artigo 16 da Lei 7.347/1985 na redação da Lei 9.494/1997 (Tema 1.075/STF).",
    "5. O título assegurou o reajuste respeitadas as datas de admissões, de modo que o ingresso após janeiro de 1993 delimita o período de incidência, mas não exclui o direito nem caracteriza falta de interesse processual.",
    "6. A absorção por reestruturação remuneratória é fato impeditivo a cargo da Fazenda, não presumível pela extensão administrativa da MP 1.704/1998, e o Tema 549/STJ, relativo à MP 1.915/1999, não alcança o policial rodoviário federal.",
-   "7. Para o policial rodoviário federal, a MP 305/2006, convertida na Lei 11.358/2006, é o termo final das diferenças, a apurar individualmente na origem, com dedução dos valores pagos e das compensações do título.",
+   "7. Para o policial rodoviário federal, a absorção integral do reajuste só ocorreu, segundo a jurisprudência, com a MP 305/2006, convertida na Lei 11.358/2006, de modo que eventuais diferenças, os valores pagos, as compensações do título e o marco da reestruturação devem ser apurados em concreto na origem, sem fixação de termo final definitivo nesta instância.",
    "IV. DISPOSITIVO",
    "8. Apelação provida.",
    "__________",
