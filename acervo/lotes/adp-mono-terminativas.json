@@ -22397,6 +22397,39 @@
    "ajustes": [],
    "pendencias": [],
    "minuta": true
+  },
+  {
+   "sessao": "",
+   "item": 279,
+   "processo": "5000269-18.2026.4.03.0001",
+   "recurso": "Apelação cível",
+   "partes": "",
+   "exequente": "",
+   "executado": "",
+   "assunto": "Execução fiscal · prescrição de multa contratual · transação PGDAU",
+   "assunto_detalhado": "",
+   "grupo": "",
+   "tipo_caso": "",
+   "resultado": "",
+   "modelo": "",
+   "variacoes": [
+    "MONO",
+    "PJE"
+   ],
+   "observacao": "Pulada em 30/11/2026: a agravante aderiu à transação (Edital PGDAU 11/2025) antes do agravo, mas sustenta que a confissão não impede discutir a prescrição (aspecto jurídico, Tema 375/STJ) e que a renúncia do edital é nula; não conhecer por falta de interesse exige decisão do Relator. Os paradigmas da nota (AI 5018155-67.2025 e 5009943-23.2026) são homologações de desistência, que não houve aqui. Há ainda o preparo em dobro a conferir (guia 'aguardando pagamento', comprovantes de 19/08/2026) e a União não foi intimada.",
+   "peculiaridades": "",
+   "peculiaridades_relator": "",
+   "orientacao": "",
+   "equipe": {
+    "minuta": "",
+    "correcao": "",
+    "situacao": "A minutar"
+   },
+   "mpf": "",
+   "triagem": {},
+   "ajustes": [],
+   "pendencias": [],
+   "minuta": false
   }
  ]
 }
