@@ -21539,6 +21539,39 @@
    "ajustes": [],
    "pendencias": [],
    "minuta": true
+  },
+  {
+   "sessao": "",
+   "item": 253,
+   "processo": "5002945-12.2025.4.03.6002",
+   "recurso": "Remessa necessária",
+   "partes": "",
+   "exequente": "",
+   "executado": "",
+   "assunto": "Demora na conclusão de processo administrativo (INSS)",
+   "assunto_detalhado": "",
+   "grupo": "t11",
+   "tipo_caso": "Mandado de segurança · demora do INSS em processo de apuração de BPC suspenso",
+   "resultado": "Ato a proferir: decisão monocrática de desprovimento da remessa necessária, como nas RemNecCiv 5010986-71.2025 e 5012112-59.2025 (19/11/2026)",
+   "modelo": "",
+   "variacoes": [
+    "MONO",
+    "PJE"
+   ],
+   "observacao": "Minutada em 30/11/2026 para lançamento no PJe (pedido do dutra).",
+   "peculiaridades": "",
+   "peculiaridades_relator": "",
+   "orientacao": "",
+   "equipe": {
+    "minuta": "",
+    "correcao": "",
+    "situacao": "A minutar"
+   },
+   "mpf": "",
+   "triagem": {},
+   "ajustes": [],
+   "pendencias": [],
+   "minuta": true
   }
  ]
 }
