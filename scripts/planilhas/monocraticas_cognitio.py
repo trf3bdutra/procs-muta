@@ -170,7 +170,7 @@ def build(data):
                 "grupo": group.get("id"),
                 "grupo_label": group.get("label"),
                 "certeza": group.get("certeza"),
-                "tipo_caso": group.get("tipo_caso"),
+                "tipo_caso": group.get("tipo_caso") or ("Proposta monocrática prioritária" if group.get("id") in ("1", "2", "3") else group.get("label")),
                 "destino_consolidado": group.get("destino"),
                 "prioridade": group.get("prioridade"),
                 "minuta_situacao": group.get("minuta"),
