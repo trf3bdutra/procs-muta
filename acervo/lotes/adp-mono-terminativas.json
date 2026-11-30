@@ -23123,6 +23123,39 @@
    "ajustes": [],
    "pendencias": [],
    "minuta": false
+  },
+  {
+   "sessao": "",
+   "item": 301,
+   "processo": "5001191-09.2024.4.03.9999",
+   "recurso": "Apelação cível",
+   "partes": "",
+   "exequente": "",
+   "executado": "",
+   "assunto": "Embargos à execução fiscal · EF extinta por baixa da inscrição",
+   "assunto_detalhado": "",
+   "grupo": "",
+   "tipo_caso": "",
+   "resultado": "",
+   "modelo": "",
+   "variacoes": [
+    "MONO",
+    "PJE"
+   ],
+   "observacao": "Não minutada em 30/11/2026 (lançamento no PJe): a execução fiscal foi extinta em 04/12/2024 porque a PGFN informou inscrição extinta (Portaria Conjunta 5/2024), mas a embargante pede nos embargos a nulidade das CDAs e a devolução do valor bloqueado e transferido da conta em dezembro/2020, e na petição de 08/12/2024 o cancelamento da restrição no veículo dado em garantia; sem saber se a inscrição se extinguiu pelo pagamento com o valor bloqueado, não é seguro declarar a perda total do objeto. A sentença dos embargos e a apelação estão no PDF digitalizado (ID 290620891, fls. 175/184) sem texto legível, e há outra sentença da execução de 24/01/2025 (ID 328674394) também sem texto. Conferir no PJe antes de minutar.",
+   "peculiaridades": "",
+   "peculiaridades_relator": "",
+   "orientacao": "",
+   "equipe": {
+    "minuta": "",
+    "correcao": "",
+    "situacao": "A minutar"
+   },
+   "mpf": "",
+   "triagem": {},
+   "ajustes": [],
+   "pendencias": [],
+   "minuta": false
   }
  ]
 }
