@@ -23090,6 +23090,39 @@
    "ajustes": [],
    "pendencias": [],
    "minuta": true
+  },
+  {
+   "sessao": "",
+   "item": 300,
+   "processo": "0004579-18.2017.4.03.6000",
+   "recurso": "Apelação cível",
+   "partes": "",
+   "exequente": "",
+   "executado": "",
+   "assunto": "CRP · Lei 9.717/1998 · Tema 968/STF",
+   "assunto_detalhado": "",
+   "grupo": "",
+   "tipo_caso": "",
+   "resultado": "",
+   "modelo": "",
+   "variacoes": [
+    "MONO",
+    "PJE"
+   ],
+   "observacao": "Não minutada em 30/11/2026 (lançamento no PJe): a sentença (ID 285250117) afastou o CRP só pela incompetência da União (contrária à tese 1 do Tema 968/STF), o que levaria a dar provimento à apelação da União (artigo 932, V, b), mas há pontos para o Relator: (1) só a União apelou, e a procedência alcançou também a CEF (operadora do CAUC), sem precedente do Relator sobre a extensão do provimento ao litisconsorte (artigo 1.005 do CPC); (2) redistribuição dos honorários fixados em R$ 2.000,00 e divididos entre CEF e União pelos embargos de 2023; (3) o Município, intimado sobre o Tema 968 (despacho de 07/01/2026), não se manifestou, e a União juntou a Nota Informativa SEI 144/2026 (ID 386717743). Não há paradigma do Relator sobre o Tema 968 no acervo.",
+   "peculiaridades": "",
+   "peculiaridades_relator": "",
+   "orientacao": "",
+   "equipe": {
+    "minuta": "",
+    "correcao": "",
+    "situacao": "A minutar"
+   },
+   "mpf": "",
+   "triagem": {},
+   "ajustes": [],
+   "pendencias": [],
+   "minuta": false
   }
  ]
 }
