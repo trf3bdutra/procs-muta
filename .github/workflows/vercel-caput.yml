@@ -60,7 +60,7 @@ jobs:
       - name: Confere o Cortex
         if: steps.v.outputs.publicar == '1'
         working-directory: apoio/ex-officio
-        run: node --test tests/collectio-previa.test.js tests/collectio-matriz.test.js
+        run: node --test tests/collectio-previa.test.js tests/collectio-matriz.test.js tests/collectio-versoes.test.js
       - name: Gerar Editorial e Compendium da ficha atual
         if: steps.v.outputs.publicar == '1'
         run: |
