@@ -111,6 +111,23 @@ test('Prontuário de Monocráticas distingue extração do inteiro teor e análi
  assert.match(html,/prontos para julgar/);
  assert.match(html,/fila com ressalva/);
 });
+test('gerador reproduz a projeção da planilha sem divergência entre as duas abas',t=>{
+ const cp=require('node:child_process'),os=require('node:os'),lote=JSON.parse(read('acervo/lotes/monocraticas-planilha.json'));
+ const py=cp.spawnSync('python3',['--version']);if(py.error)return t.skip('Python 3 não disponível neste ambiente.');
+ const headers=['Ordem','Certeza do tipo de caso','Processo','Conferência nos autos / pendência','Resposta','Proposta','Matéria','Bloco','Classe','Minuta','Incluído no PJe','Assinado','ID da decisão','Destino na ficha','Ficha','Pronto para julgar','Inteiro teor extraído?','Data da extração','Registro de conferência na ficha','Indicação atual para monocrática','Fila monocrática'];
+ const row=x=>[x.ordem,x.certeza,x.processo,x.conferencia,x.resposta,x.proposta,x.materia,x.bloco,x.classe,x.minuta,x.incluido_no_pje,x.assinado,x.id_decisao,x.destino,x.ficha,x.pronto_para_julgar,x.inteiro_teor_extraido,x.data_extracao,x.registro_conferencia,x.indicacao_atual,x.fila];
+ const matriz=[...lote.itens,...lote.fora_fila].sort((a,b)=>a.ordem-b.ordem);
+ const entrada={matriz:{values:[headers,...matriz.map(row)]},ativos:{values:[headers,...lote.itens.map(row)]}};
+ const dir=fs.mkdtempSync(path.join(os.tmpdir(),'cognitio-mono-')),input=path.join(dir,'entrada.json'),output=path.join(dir,'saida.json');
+ try{
+  fs.writeFileSync(input,JSON.stringify(entrada),'utf8');
+  cp.execFileSync('python3',[path.join(root,'scripts/planilhas/monocraticas_cognitio.py'),input,output],{cwd:root,stdio:'pipe'});
+  const gerado=JSON.parse(fs.readFileSync(output,'utf8'));
+  assert.equal(gerado.total_matriz,302);assert.equal(gerado.total_ativos,280);assert.equal(gerado.total_colegiado,22);
+  assert.deepEqual(gerado.itens.map(x=>x.processo),lote.itens.map(x=>x.processo));
+  assert.ok(gerado.itens.every(x=>x.verEquipe===true&&x.verRelator===true));
+ }finally{fs.rmSync(dir,{recursive:true,force:true});}
+});
 test('todos os scripts inline têm sintaxe válida',()=>{
  for(const [,attrs,code] of html.matchAll(/<script\b([^>]*)>([\s\S]*?)<\/script>/gi)){
  if(!/\bsrc=|application\/(?:json|ld\+json)|type="module"/.test(attrs))new vm.Script(code);
