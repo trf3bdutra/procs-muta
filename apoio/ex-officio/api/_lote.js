@@ -332,12 +332,12 @@ module.exports = async (req, res) => {
     const ve = it => modo === 'rel' ? it.verRelator : modo === 'eq' ? it.verEquipe : true;
     /* Acervo transversal de minutas: reúne, pelo CNJ, todas as coleções e séries vinculadas ao processo. */
     if (q.minutas && q.processo) {
-      const proc = String(q.processo).replace(/\\D/g, '');
+      const proc = String(q.processo).replace(/\D/g, '');
       if (proc.length !== 20) return res.status(400).json({ erro: 'CNJ inválido' });
       const mx = proc.slice(0, 7) + '-' + proc.slice(7, 9);
       const lista = await L.gh('/contents/acervo/lotes?ref=main').catch(e => e.status === 404 ? [] : Promise.reject(e));
       const minutas = [];
-      for (const f of (Array.isArray(lista) ? lista : []).filter(f => /^[a-z0-9-]+\\.json$/i.test(f.name))) {
+      for (const f of (Array.isArray(lista) ? lista : []).filter(f => /^[a-z0-9-]+\.json$/i.test(f.name))) {
         const { dados: lote } = await lerLote('acervo/lotes/' + f.name).catch(nada);
         if (!lote || (lote.schema && lote.schema !== 'gabcmt.lote') || !loteVe(lote)) continue;
         const it = (lote.itens || []).find(x => String(x.processo || '').replace(/\\D/g, '') === proc);
