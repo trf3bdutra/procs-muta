@@ -30,7 +30,7 @@ test('ficha monocrática: painel completo aparece no Resumo apenas para destino 
 
 test('minutas: painel permite incorporação no resumo sem perder histórico e comparação', () => {
   assert.match(source, /function minutasFicha\(inline\)/);
-  assert.match(source, /return inline \? body : card\('Minutas do processo'/);
+  assert.match(source, /var wrap = function \(body, nota\) \{ return inline \? body : card\('Minutas do processo'/);
   assert.match(source, /data-fx-minuta-comp=/);
   assert.match(source, /data-fx-minuta-copy=/);
   assert.match(source, /Comparação de versões/);
