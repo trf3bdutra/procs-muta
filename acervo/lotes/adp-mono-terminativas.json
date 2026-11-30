@@ -9284,7 +9284,7 @@
     "VAL",
     "BAIXA"
    ],
-   "observacao": "Há sentença na origem? Sem ela, a prova dos requisitos do Tema 217/STJ basta?",
+   "observacao": "Há sentença na origem? Sem ela, a prova dos requisitos do Tema 217/STJ basta? Pulada em 30/11/2026: a tutela recursal foi negada in limine, sem exame da probabilidade do direito (ID 377028468); a monocrática exigiria enquadrar a atividade da agravante como serviço hospitalar (prova) pela primeira vez. Fica para o Relator.",
    "peculiaridades": "",
    "peculiaridades_relator": "",
    "orientacao": "",
@@ -22925,6 +22925,105 @@
    "ajustes": [],
    "pendencias": [],
    "minuta": true
+  },
+  {
+   "sessao": "",
+   "item": 295,
+   "processo": "5000064-86.2026.4.03.0001",
+   "recurso": "Apelação cível",
+   "partes": "",
+   "exequente": "",
+   "executado": "",
+   "assunto": "Benefícios de ICMS nas bases de IRPJ/CSLL/PIS/COFINS · AI contra liminar parcial",
+   "assunto_detalhado": "",
+   "grupo": "",
+   "tipo_caso": "",
+   "resultado": "",
+   "modelo": "",
+   "variacoes": [
+    "MONO",
+    "PJE"
+   ],
+   "observacao": "Pulada em 30/11/2026: a tutela recursal foi negada in limine, sem exame da probabilidade do direito (ID 377946846); a liminar foi parcial e a matéria tem várias frentes (Tema 1.182/STJ, Lei 14.789/2023, PIS/COFINS), sem decisão do Relator a reproduzir; tempestividade depende da Portaria CATRF3R 48/2025. Fica para o Relator.",
+   "peculiaridades": "",
+   "peculiaridades_relator": "",
+   "orientacao": "",
+   "equipe": {
+    "minuta": "",
+    "correcao": "",
+    "situacao": "A minutar"
+   },
+   "mpf": "",
+   "triagem": {},
+   "ajustes": [],
+   "pendencias": [],
+   "minuta": false
+  },
+  {
+   "sessao": "",
+   "item": 296,
+   "processo": "5013823-91.2024.4.03.0000",
+   "recurso": "Apelação cível",
+   "partes": "",
+   "exequente": "",
+   "executado": "",
+   "assunto": "Execução fiscal · prescrição intercorrente · corresponsável",
+   "assunto_detalhado": "",
+   "grupo": "",
+   "tipo_caso": "",
+   "resultado": "",
+   "modelo": "",
+   "variacoes": [
+    "MONO",
+    "PJE"
+   ],
+   "observacao": "Pulada em 30/11/2026: a prescrição intercorrente do corresponsável exige conferência das datas de citação, suspensões e diligências da EF de 1998 (Tema 566/STJ), sem decisão anterior do Relator a reproduzir; há pedido de tutela reiterado (ID 406284408). Fica para o Relator.",
+   "peculiaridades": "",
+   "peculiaridades_relator": "",
+   "orientacao": "",
+   "equipe": {
+    "minuta": "",
+    "correcao": "",
+    "situacao": "A minutar"
+   },
+   "mpf": "",
+   "triagem": {},
+   "ajustes": [],
+   "pendencias": [],
+   "minuta": false
+  },
+  {
+   "sessao": "",
+   "item": 297,
+   "processo": "0000583-31.2025.4.03.6000",
+   "recurso": "Apelação cível",
+   "partes": "",
+   "exequente": "",
+   "executado": "",
+   "assunto": "PIS/COFINS nas próprias bases · Tema 1.067/STF pendente",
+   "assunto_detalhado": "",
+   "grupo": "",
+   "tipo_caso": "",
+   "resultado": "",
+   "modelo": "",
+   "variacoes": [
+    "MONO",
+    "PJE"
+   ],
+   "observacao": "Pulada em 30/11/2026: o Tema 1.067/STF segue pendente; negar provimento por monocrática dependeria só da jurisprudência da Turma, sem tese vinculante (artigo 932, IV). O preparo por Pix ao STN é aceito pelo critério do gabinete. Fica para o Relator decidir se julga por monocrática ou em sessão.",
+   "peculiaridades": "",
+   "peculiaridades_relator": "",
+   "orientacao": "",
+   "equipe": {
+    "minuta": "",
+    "correcao": "",
+    "situacao": "A minutar"
+   },
+   "mpf": "",
+   "triagem": {},
+   "ajustes": [],
+   "pendencias": [],
+   "minuta": false
   }
  ]
 }
