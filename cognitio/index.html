@@ -3710,7 +3710,7 @@ function cogTriBaseOrig(){
   if(cert)L=L.filter(o=>o.monoCerteza===cert);
   if(minuta)L=L.filter(o=>o.monoMinuta===minuta);
   if(pronto)L=L.filter(o=>pronto==='SIM'?o.monoPronto==='Sim':o.monoPronto!=='Sim');
-  if(pje)L=L.filter(o=>{const v=String(o.monoProntuario?.incluido_no_pje||'');return pje==='SIM'?/^sim\\b/i.test(v):pje==='CONFERIR'?/conferir/i.test(v):/^(não|nao)\\b/i.test(v);});
+  if(pje)L=L.filter(o=>{const v=String(o.monoProntuario?.incluido_no_pje||'');return pje==='SIM'?/^sim\b/i.test(v):pje==='CONFERIR'?/conferir/i.test(v):/^(não|nao)\b/i.test(v);});
  }
  if(COG!=='triagem'&&COG_DEST_COLECAO){const M=cogOrigemMap();L=L.filter(o=>(M.get(o.d)?.l.id||'__soltos')===COG_DEST_COLECAO);}
  if(COG==='mono'&&COG_MONO_GRUPO&&COG_MONO_LOTE){
@@ -4155,7 +4155,7 @@ function cogMonoRowMeta(o){
  if(COG!=='mono')return '';
  const certainty={ALTA:'Alta',MEDIA:'Média',BAIXA:'Baixa',SEM:'Não classificada'}[o.monoCerteza]||'Não classificada';
  const minuta={COM:'No acervo',PJE:'No PJe',SEM:'Sem indicação'}[o.monoMinuta]||'Não identificada';
- const apt=o.monoPronto==='Sim'?'Aptidão indicada':'Aptidão não confirmada',pje=String(o.monoProntuario?.incluido_no_pje||''),pjeLabel=/^sim\\b/i.test(pje)?(/revisar minuta/i.test(pje)?'PJe · revisar minuta':/assinar/i.test(pje)?'PJe · assinar ato':/revisar ato/i.test(pje)?'PJe · revisar ato':'PJe · incluída'):/conferir/i.test(pje)?'Conferir no PJe':'';
+ const apt=o.monoPronto==='Sim'?'Aptidão indicada':'Aptidão não confirmada',pje=String(o.monoProntuario?.incluido_no_pje||''),pjeLabel=/^sim\b/i.test(pje)?(/revisar minuta/i.test(pje)?'PJe · revisar minuta':/assinar/i.test(pje)?'PJe · assinar ato':/revisar ato/i.test(pje)?'PJe · revisar ato':'PJe · incluída'):/conferir/i.test(pje)?'Conferir no PJe':'';
  return '<span class="cog-mono-row-meta"><span class="cog-mono-chip certeza-'+String(o.monoCerteza||'sem').toLowerCase()+'">Certeza · '+esc(certainty)+'</span><span class="cog-mono-chip minuta-'+String(o.monoMinuta||'sem').toLowerCase()+'">Minuta · '+esc(minuta)+'</span><span class="cog-mono-chip aptidao">'+esc(apt)+'</span>'+(pjeLabel?'<span class="cog-mono-chip pje-status">'+esc(pjeLabel)+'</span>':'')+(o.monoOrigem?'<span class="cog-mono-chip origem">Ex Officio</span>':'')+'</span>';
 }
 function cogIdentity(o){
@@ -4738,7 +4738,7 @@ function cogWorkspaceMetrics(k,base,task,visiveis){
   if(!COG_MONO_LOTE)return '';
   const L=base||[],A=COG_MONO_LOTE.itens||[],signed=L.filter(cogAssinado).length,total=Number(COG_MONO_LOTE.total_ativos??L.length),active=Math.max(0,total-signed);
   const com=L.filter(o=>o.monoMinuta==='COM').length,pje=L.filter(o=>o.monoMinuta==='PJE').length,sem=L.filter(o=>o.monoMinuta==='SEM').length;
-  const ready=A.filter(it=>it.pronto_para_julgar==='Sim').length,incluidosPje=A.filter(it=>/^sim\\b/i.test(String(it.incluido_no_pje||''))).length,conferirPje=A.filter(it=>/conferir/i.test(String(it.incluido_no_pje||''))).length;
+  const ready=A.filter(it=>it.pronto_para_julgar==='Sim').length,incluidosPje=A.filter(it=>/^sim\b/i.test(String(it.incluido_no_pje||''))).length,conferirPje=A.filter(it=>/conferir/i.test(String(it.incluido_no_pje||''))).length;
   const revalidar=A.filter(it=>/revalida[cç][aã]o atual dos autos pendente/i.test(String(it.registro_conferencia||''))).length;
   const extraidos=A.filter(it=>/^(sim|extra[ií]do integralmente|integralmente extra[ií]do)$/i.test(String(it.inteiro_teor_extraido||'').trim())).length;
   return '<section class="cog-work-metrics cog-work-metrics-mono" aria-label="Indicadores da mesa monocrática">'+
