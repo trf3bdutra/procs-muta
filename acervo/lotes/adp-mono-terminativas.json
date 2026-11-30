@@ -22793,6 +22793,39 @@
    "ajustes": [],
    "pendencias": [],
    "minuta": false
+  },
+  {
+   "sessao": "",
+   "item": 291,
+   "processo": "5000141-95.2026.4.03.0001",
+   "recurso": "Agravo de instrumento",
+   "partes": "",
+   "exequente": "",
+   "executado": "",
+   "assunto": "Execução fiscal · multa aduaneira · ilegitimidade (veículo alienado) · suspensão",
+   "assunto_detalhado": "",
+   "grupo": "t12",
+   "tipo_caso": "AI contra decisão de tutela · execução fiscal · multa aduaneira",
+   "resultado": "Ato a proferir: decisão monocrática de provimento do agravo, confirmando a tutela recursal (suspensão da EF quanto à agravante; anulatória procedente e confirmada em apelação)",
+   "modelo": "",
+   "variacoes": [
+    "MONO",
+    "PJE"
+   ],
+   "observacao": "Minutada em 30/11/2026 para lançamento no PJe (pedido do dutra).",
+   "peculiaridades": "",
+   "peculiaridades_relator": "",
+   "orientacao": "",
+   "equipe": {
+    "minuta": "",
+    "correcao": "",
+    "situacao": "A minutar"
+   },
+   "mpf": "",
+   "triagem": {},
+   "ajustes": [],
+   "pendencias": [],
+   "minuta": true
   }
  ]
 }
