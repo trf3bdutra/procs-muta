@@ -202,4 +202,10 @@ jobs:
           # Confirma domínio antes de enviar qualquer arquivo ao projeto.
           curl -fsS -H "$H" "$API/v9/projects/$PRJ/domains?teamId=$ORG" | jq -e 'any(.domains[]?; .name == "gabinete-cmt.com" or .name == "www.gabinete-cmt.com")' >/dev/null || { echo "::error::O projeto não possui o domínio institucional esperado."; exit 1; }
           echo "Publicando no projeto $NAME da equipe $SCOPE"
-          VERCEL_ORG_ID="$ORG" VERCEL_PROJECT_ID="$PRJ" npx --yes vercel@latest deploy site --prod --yes --token "$VERCEL_TOKEN"
+          URL=$(VERCEL_ORG_ID="$ORG" VERCEL_PROJECT_ID="$PRJ" npx --yes vercel@latest deploy site --prod --yes --token "$VERCEL_TOKEN")
+          echo "Publicado: $URL"
+          # Depois de um rollback (instant rollback) a Vercel deixa de apontar o domínio para os deploys novos de produção.
+          # Promove explicitamente e confere que www.gabinete-cmt.com serve este deploy.
+          VERCEL_ORG_ID="$ORG" VERCEL_PROJECT_ID="$PRJ" npx --yes vercel@latest promote "$URL" --yes --token "$VERCEL_TOKEN" || echo "promote devolveu erro; conferindo o domínio"
+          ATUAL=$(curl -fsS -H "$H" "$API/v13/deployments/www.gabinete-cmt.com?teamId=$ORG" | jq -r '.url')
+          [ "https://$ATUAL" = "$URL" ] || { echo "::error::www.gabinete-cmt.com aponta para $ATUAL, não para $URL."; exit 1; }

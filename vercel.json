@@ -2,5 +2,7 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "git": {
     "deploymentEnabled": false
-  }
+  },
+  "ignoreCommand": "echo 'O site só é publicado pelo workflow Caput na Vercel (pasta site/). Deploy da raiz do repositório ignorado.'; exit 0",
+  "buildCommand": "echo 'Deploy da raiz do repositório bloqueado: publique pelo workflow Caput na Vercel, que monta a pasta site/ com as funções /api e as rotas.' >&2; exit 1"
 }
