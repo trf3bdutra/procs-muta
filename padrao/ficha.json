@@ -1895,6 +1895,7 @@
         "V a · decisão recorrida contrária a súmula",
         "V b · decisão recorrida contrária a repetitivo",
         "V c · decisão recorrida contrária a IRDR ou IAC",
+        "Linha do gabinete ou da Turma Regional (artigo 932 do CPC)",
         "Não se aplica"
        ],
        "regra": "Destino final Relator; pronunciamento Monocrática terminativa."
@@ -3636,6 +3637,7 @@
         "V a · decisão recorrida contrária a súmula",
         "V b · decisão recorrida contrária a repetitivo",
         "V c · decisão recorrida contrária a IRDR ou IAC",
+        "Linha do gabinete ou da Turma Regional (artigo 932 do CPC)",
         "Não se aplica"
        ],
        "apelido": "hipoteses_monocratica"

@@ -89,7 +89,7 @@ def _prod(a):
     def com(k, **mud): c = dict(C[k]); c.update(mud); return c
     TIPO_ATO = ['Decisão monocrática (art. 932)', 'Decisão de urgência', 'Despacho', 'Decisão de admissibilidade', 'Juízo de retratação', 'Homologação / extinção']
     HIP932 = ['III · recurso inadmissível, prejudicado ou sem impugnação específica', 'IV a · contrário a súmula do STF, STJ ou do TRF', 'IV b · contrário a repetitivo do STF ou STJ',
-              'IV c · contrário a IRDR ou IAC', 'V a · decisão recorrida contrária a súmula', 'V b · decisão recorrida contrária a repetitivo', 'V c · decisão recorrida contrária a IRDR ou IAC', 'Não se aplica']
+              'IV c · contrário a IRDR ou IAC', 'V a · decisão recorrida contrária a súmula', 'V b · decisão recorrida contrária a repetitivo', 'V c · decisão recorrida contrária a IRDR ou IAC', 'Linha do gabinete ou da Turma Regional (artigo 932 do CPC)', 'Não se aplica']
     RES_MONO = [o[0] for o in json.loads((R / 'padrao/vocabulario.json').read_text(encoding='utf-8'))['campos']['resJulg']['opcoes']]  # vocabulário único
     HONOR = ['Majorados', 'Mantidos', 'Invertidos', 'Fixados', 'Redistribuídos', 'Sem honorários recursais']
     a['seletor'] = {'secao': 'producao', 'chave': 'Destino', 'rotulo': 'Destino do julgamento',
