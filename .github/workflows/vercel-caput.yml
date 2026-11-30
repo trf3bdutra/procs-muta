@@ -66,6 +66,9 @@ jobs:
         run: |
           python3 scripts/repertorio/test_atualizar_normas.py
           python3 apoio/modus-operandi/fonte/build.py
+      - name: Validar scripts da ficha integrada
+        if: steps.v.outputs.publicar == '1'
+        run: node --check padrao/ficha-dialogo.js && node --check padrao/ficha-adaptador-monitor.js && node --check caput/assets/js/cmt-ficha.js && node --check caput/assets/js/cmt-ficha-monitor.js
       - name: Validar prontuário ampliado e montagem da prévia
         if: steps.v.outputs.publicar == '1'
         run: node --test apoio/ex-officio/tests/prontuario-ampliado.test.js apoio/ex-officio/tests/extensao-previa.test.js apoio/ex-officio/tests/abertura-editorial.test.js apoio/ex-officio/tests/compendio-contrato-redacional.test.js apoio/ex-officio/tests/breviario-canhoto.test.js
