@@ -21968,6 +21968,39 @@
    "ajustes": [],
    "pendencias": [],
    "minuta": true
+  },
+  {
+   "sessao": "",
+   "item": 266,
+   "processo": "0011423-18.2016.4.03.6000",
+   "recurso": "Apelação cível",
+   "partes": "",
+   "exequente": "",
+   "executado": "",
+   "assunto": "Execução de título extrajudicial (TCU) · apelação contra decisão interlocutória",
+   "assunto_detalhado": "",
+   "grupo": "t12",
+   "tipo_caso": "Execução de acórdão do TCU · impugnação à avaliação e suspensão de leilão",
+   "resultado": "Ato a proferir: decisão monocrática de não conhecimento da apelação (artigo 1.015, parágrafo único, do CPC; erro grosseiro)",
+   "modelo": "",
+   "variacoes": [
+    "MONO",
+    "PJE"
+   ],
+   "observacao": "Minutada em 30/11/2026 para lançamento no PJe (pedido do dutra).",
+   "peculiaridades": "",
+   "peculiaridades_relator": "",
+   "orientacao": "",
+   "equipe": {
+    "minuta": "",
+    "correcao": "",
+    "situacao": "A minutar"
+   },
+   "mpf": "",
+   "triagem": {},
+   "ajustes": [],
+   "pendencias": [],
+   "minuta": true
   }
  ]
 }
