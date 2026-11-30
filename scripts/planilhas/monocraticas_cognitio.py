@@ -96,10 +96,12 @@ def build(data):
     sessao = [x for x in matriz if (x.get("destino") or "").startswith("Sessão")]
     mono_ids = {digits(x["processo"]) for x in mono}
     active_map = {digits(x["processo"]): x for x in ativos}
-    if len(matriz) != 302 or len(mono) != 280 or len(sessao) != 22:
-        raise ValueError(
-            f"Universo inesperado: matriz={len(matriz)}, monocrática={len(mono)}, sessão={len(sessao)}."
-        )
+    if not matriz:
+        raise ValueError("A matriz principal está vazia.")
+    if len(mono) + len(sessao) != len(matriz):
+        raise ValueError("Há destino diferente de Monocrática/Sessão na matriz; classifique antes de publicar.")
+    if not mono:
+        raise ValueError("A fila monocrática ativa está vazia.")
     if mono_ids != set(active_map):
         raise ValueError("A aba Fila monocrática ativa diverge da matriz filtrada por destino.")
     for item in mono:
