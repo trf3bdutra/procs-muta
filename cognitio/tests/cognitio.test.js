@@ -71,7 +71,7 @@ test('aba Monocráticas oferece filtros independentes de certeza e situação da
 });
 test('aba Monocráticas reproduz a fila ativa e preserva os 22 destinos colegiados da planilha',()=>{
  const lote=JSON.parse(read('acervo/lotes/monocraticas-planilha.json'));
- const ids=lote.itens.map(x=>String(x.processo||'').replace(/\\D/g,''));
+ const ids=lote.itens.map(x=>String(x.processo||'').replace(/\D/g,''));
  assert.equal(lote.total_matriz,302);
  assert.equal(lote.total_ativos,280);
  assert.equal(lote.total_colegiado,22);
@@ -84,7 +84,7 @@ test('aba Monocráticas reproduz a fila ativa e preserva os 22 destinos colegiad
  assert.ok(start>=0&&end>start,'a aba deve montar sua base a partir da projeção da planilha');
  const rows=new Map(ids.map(d=>[d,{d,cnj:d,row:{Destino:'Sessão'},etq:[],classe:'Classe',cl:'Cl',assunto:'Assunto',tarefa:'Tarefa',secao:'Seção',partes:'Partes'}]));
  const make=new Function('COG_MONO_LOTE','IDX','dg','cogMonoFallback','nz','COG_MONO_BY_ID',html.slice(start,end)+';return cogMonoBase;');
- const base=make(lote,rows,x=>String(x||'').replace(/\\D/g,''),()=>{throw Error('fallback inesperado');},x=>String(x||'').toLowerCase(),new Map())();
+ const base=make(lote,rows,x=>String(x||'').replace(/\D/g,''),()=>{throw Error('fallback inesperado');},x=>String(x||'').toLowerCase(),new Map())();
  assert.deepEqual(base.map(x=>x.d),ids,'a ordem e o conjunto devem ser os da fila ativa');
  assert.ok(base.every(x=>x.row.Destino==='Monocrática'&&x.dest.k==='mono'));
  assert.ok(base.every(x=>x.monoProntuario&&x.monoProntuario.inteiro_teor_extraido));
@@ -97,10 +97,10 @@ test('aba Monocráticas reproduz a fila ativa e preserva os 22 destinos colegiad
  assert.equal(base.filter(x=>x.monoMinuta==='PJE').length,7);
 });
 test('Prontuário de Monocráticas distingue extração do inteiro teor e análise dos autos',()=>{
- assert.match(html,/acervo\\/lotes\\/monocraticas-planilha\\.json/);
- assert.doesNotMatch(html,/acervo\\/lotes\\/adp-mono-terminativas\\.json/);
+ assert.match(html,/acervo\/lotes\/monocraticas-planilha\.json/);
+ assert.doesNotMatch(html,/acervo\/lotes\/adp-mono-terminativas\.json/);
  assert.match(html,/Prontuário · inteiro teor e análise dos autos/);
- assert.match(html,/Inteiro teor extraído\\?/);
+ assert.match(html,/Inteiro teor extraído\?/);
  assert.match(html,/Registro de conferência na ficha/);
  assert.match(html,/Indicação atual para monocrática/);
  assert.match(html,/reconferência atual pendente/);
