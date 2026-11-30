@@ -23024,6 +23024,39 @@
    "ajustes": [],
    "pendencias": [],
    "minuta": false
+  },
+  {
+   "sessao": "",
+   "item": 298,
+   "processo": "5000711-14.2026.4.03.6005",
+   "recurso": "Apelação cível",
+   "partes": "",
+   "exequente": "",
+   "executado": "",
+   "assunto": "Cumprimento de sentença do JEF por cessionária na Vara Federal · competência absoluta do JEF",
+   "assunto_detalhado": "",
+   "grupo": "t12",
+   "tipo_caso": "Cumprimento de sentença do JEF por cessionária · Vara Federal incompetente",
+   "resultado": "Ato a proferir: decisão monocrática de desprovimento da apelação da cessionária (competência absoluta do JEF para executar as suas sentenças; artigo 3º da Lei 10.259/2001 e artigo 516 do CPC), na linha do AI 5004886-24.2026 do Relator",
+   "modelo": "",
+   "variacoes": [
+    "MONO",
+    "PJE"
+   ],
+   "observacao": "Minutada em 30/11/2026 para lançamento no PJe (pedido do dutra).",
+   "peculiaridades": "",
+   "peculiaridades_relator": "",
+   "orientacao": "",
+   "equipe": {
+    "minuta": "",
+    "correcao": "",
+    "situacao": "A minutar"
+   },
+   "mpf": "",
+   "triagem": {},
+   "ajustes": [],
+   "pendencias": [],
+   "minuta": true
   }
  ]
 }
