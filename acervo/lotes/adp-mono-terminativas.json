@@ -22166,6 +22166,39 @@
    "ajustes": [],
    "pendencias": [],
    "minuta": true
+  },
+  {
+   "sessao": "",
+   "item": 272,
+   "processo": "5003273-79.2024.4.03.6000",
+   "recurso": "Apelação cível",
+   "partes": "",
+   "exequente": "",
+   "executado": "",
+   "assunto": "Cumprimento de sentença coletiva · 28,86% · apelação contra decisão na impugnação",
+   "assunto_detalhado": "",
+   "grupo": "t12",
+   "tipo_caso": "Cumprimento individual de sentença coletiva · FUNASA · 28,86%",
+   "resultado": "Ato a proferir: decisão monocrática de não conhecimento da apelação (decisão que rejeitou a impugnação sem extinguir a execução: cabível agravo de instrumento, art. 1.015, parágrafo único, do CPC; erro grosseiro)",
+   "modelo": "",
+   "variacoes": [
+    "MONO",
+    "PJE"
+   ],
+   "observacao": "Minutada em 30/11/2026 para lançamento no PJe (pedido do dutra).",
+   "peculiaridades": "",
+   "peculiaridades_relator": "",
+   "orientacao": "",
+   "equipe": {
+    "minuta": "",
+    "correcao": "",
+    "situacao": "A minutar"
+   },
+   "mpf": "",
+   "triagem": {},
+   "ajustes": [],
+   "pendencias": [],
+   "minuta": true
   }
  ]
 }
