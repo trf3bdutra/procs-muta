@@ -307,6 +307,7 @@ test('mesa de trabalho: Monocráticas distingue produção, aptidão e revalida�
  assert.match(html,/Reconferência atual pendente/);
  assert.match(html,/function cogMonoRowMeta\(o\)/);
  assert.match(html,/cogMonoRowMeta\(o\)/,'os chips de certeza e minuta devem integrar a identificação da linha');
+ const li=html.slice(html.indexOf('function linha(o)'),html.indexOf('function cogListaCabecalho',html.indexOf('function linha(o)')));assert.ok(li.includes('cogMonoRowMeta(o)'),'a visualização Lista também deve exibir os indicadores de Monocráticas');
  assert.match(html,/Certeza · /);
  assert.match(html,/Minuta · /);
 });
