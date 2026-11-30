@@ -333,7 +333,7 @@ test('Triagem, Seleção Prévia e Monocráticas compartilham indicadores contex
  assert.match(metrics,/k==='triagem'/);
  assert.match(metrics,/cogTriAnalisado/);
  assert.match(metrics,/cogTemPendencia/);
- assert.ok(metrics.includes(String.raw\`q.split(/\s+/)\`),'a busca deve separar termos por espaços');
+ assert.ok(metrics.includes('q.split(/\\s+/)'),'a busca deve separar termos por espaços');
  assert.match(metrics,/cogSelecaoData/);
  assert.match(metrics,/banco de reserva/i);
  assert.match(html,/cogWorkspaceMetrics\(k,base,soTarefa,P\)/);
