@@ -869,7 +869,7 @@ function producaoMinuta(){
   rel+=ref('Decisão recorrida / atos de referência',[['triagem','Impugnada - ID'],['origem','Sentença - ID'],['origem','1G - Decisão ID'],['origem','2G - Monocrática ID'],['producao','Acórdão - ID']]);
   rel+=ref('Recursos',[['origem','Recursos']])+ref('Respostas',[['origem','Contrarrazões']])+ref('Parecer',[['triagem','MPF'],['triagem','ID do Parecer MPF']]);
  }
- rel+='<div class="gf w"><button type="button" class="btn line sm" data-minuta-autos>Consultar peças e documentos nos Autos</button></div>';
+ rel+='<div class="gf w"><button type="button" class="btn line sm pv-consulta-autos" data-minuta-autos>Consultar peças e documentos nos Autos</button></div>';
  rel+=prod(['Particularidades do relatório']);
  h+=block('relatorio','Relatório',rel,true);
  var Q=questoesLista(V('triagem','Alegações')),q='<div class="gf w"><span class="gl">Questões da ficha</span>'+(Q.length?'<ol class="hero-minuta-questoes">'+Q.map(function(x){return '<li>'+esc(x)+'</li>';}).join('')+'</ol>':'<span class="ro">Nenhuma questão registrada.</span>')+'<button type="button" class="lnk" data-minuta-caso>Editar no cartão Caso, Conteúdo e Questões</button></div>';
@@ -1243,7 +1243,7 @@ function heroOrganizarProntuario(){
   var as=el('div','hero-top-classif');
   var secao=S(R['Seção competente']||fonteVal({fonte:['Seção Competente','Seção competente']}));
   if(!secao){var etqS=[R['Etiquetas do PJe'],R['Etiquetas do gabinete'],V('origem','Etiquetas do gabinete'),fonteVal({fonte:['Etiquetas','etiquetas']})].map(S).join(';');var mS=etqS.match(/(?:^|[;,|\s])([1-4])\s*[ªº°a]?\s*se[cç][aã]o\b/i);if(mS)secao=mS[1]+'ª Seção';}
-  var smatch=secao.match(/([1-4])\s*[ªº°a]?/),stag=el('span','hero-secao'+(smatch?' hero-secao-'+smatch[1]:secao?'':' hero-secao-vazia'),smatch?smatch[1]+'ª':secao||'Seção ?');stag.title=smatch?smatch[1]+'ª Seção':secao||'Seção competente não informada (na Autuação, na fonte ou nas etiquetas)';stag.setAttribute('aria-label',stag.title);as.append(stag);
+  var smatch=secao.match(/([1-4])\s*[ªº°a]?/),stag=el('span','hero-secao'+(smatch?' hero-secao-'+smatch[1]:secao?'':' hero-secao-vazia'),smatch?smatch[1]+'ª Seção':secao||'Seção ?');stag.title=smatch?smatch[1]+'ª Seção':secao||'Seção competente não informada (na Autuação, na fonte ou nas etiquetas)';stag.setAttribute('aria-label',stag.title);as.append(stag);
   var assuntoTopo=assuntoCNJ();
   if(assuntoTopo){var assuntoEl=el('span','hero-assunto-cnj',assuntoTopo);assuntoEl.title='Assunto CNJ da autuação';as.append(assuntoEl);}else{var semAs=el('span','hero-assunto-vazio','Assunto CNJ ainda não sincronizado');semAs.title='Abra os autos do mesmo processo no PJe para recuperar a autuação';as.append(semAs);}
   id.append(as);

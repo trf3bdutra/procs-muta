@@ -52,6 +52,8 @@ def montar_universal(painel: pathlib.Path) -> str:
     overlay += '\n' + (AQUI / 'universal-matriz.js').read_text(encoding='utf-8')
     # 0.73: organização (rótulos das sinalizações, Solicitações só com o que há, atalho para a aba Autos).
     overlay += '\n' + (AQUI / 'universal-organizacao.js').read_text(encoding='utf-8')
+    # 0.77.61: ajustes visuais (cabeçalho do Resumo, altura do cabeçalho fixo, datas, bloco Caso recolhido).
+    overlay += '\n' + (AQUI / 'universal-visual.js').read_text(encoding='utf-8')
     (painel / 'gabinete-universal.js').write_text(fonte.replace(ancora, overlay + '\n' + ancora, 1), encoding='utf-8')
     # Compatibilidade dos caminhos públicos: o roteiro agora é uma única fonte.
     shutil.copy2(painel / 'roteiro.js', painel / 'roteiro-universal.js')

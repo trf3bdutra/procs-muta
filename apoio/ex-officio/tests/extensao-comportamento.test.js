@@ -524,3 +524,35 @@ test('HERO: Processo e Prontuário compartilham a ficha; Pauta recebe Sustentaç
     assert.deepEqual(P.erros,[]);
   } finally {await P.fim();}
 });
+
+test('universal 0.77.61: cabeçalho do Resumo enxuto, seção por extenso, rótulo do Encaminhamento inteiro e datas dd/mm/aaaa', { skip: pular, timeout: 90000 }, async () => {
+  const op = { processo: CNJ, origem: {}, triagem: { 'Tipo de Julgamento': 'Apelação' }, producao: { SERVIDOR: 'Rodrigo', MINUTADO: '2026-11-13', Destino: 'Sessão' }, pauta: {}, controles: {} };
+  const P = await abrir(op, { sigilo: '', liberado: true, porque: 'gestor' });
+  try {
+    const { pg } = P;
+    await pg.goto(pg.url().replace('/painel/painel.html', '/painel/universal.html'));
+    await pg.waitForFunction(() => window.MutaSessao && window.MutaSessao.estado().estado === 'on', null, { timeout: 15000 });
+    await pg.evaluate(cnj => { window.chrome.storage.session.set({ 'aba:1': { numero: cnj, classe: 'ApCiv', tarefa: '[Sessão] Aguardando a sessão', ctx: '', ed: false, lib: '' } }); }, CNJ);
+    await pg.click('#tab-pront');
+    await pg.evaluate(cnj => { window.MutaPje.autuacao = () => ({ numero: cnj, classe: 'APELAÇÃO CÍVEL (198)', assunto: 'Atraso na Entrega do Imóvel', secao: '2ª Seção', 'Seção competente': '2ª Seção' }); window.MutaGabinete.render(); }, CNJ);
+    await pg.waitForSelector('.hero-top-page .pm-top .hero-pront-commands', { state: 'attached', timeout: 15000 });
+    const v = await pg.evaluate(() => ({
+      fase: document.querySelector('.hero-top-page .pm-fase')?.hidden,
+      cmds: [...document.querySelectorAll('.pm-top .hero-pront-command')].map(b => b.textContent.trim()),
+      secao: document.querySelector('.hero-top-classif .hero-secao').textContent,
+      topo: getComputedStyle(document.documentElement).getPropertyValue('--h53-topo').trim(),
+      altura: Math.round(document.getElementById('topo-u').getBoundingClientRect().height) + 'px',
+      iso: /\d{4}-\d{2}-\d{2}T/.test(document.querySelector('.hero-top-pages').innerText)
+    }));
+    assert.equal(v.fase, true, 'sem o rótulo da fase (as Etapas mostram a atual)');
+    assert.deepEqual(v.cmds, ['Encaminhamento', 'Indexação'], 'comandos na linha dos dias na tarefa');
+    assert.match(v.secao, /^(\dª Seção|Seção \?)$/, 'seção por extenso: ' + v.secao);
+    assert.equal(v.topo, v.altura, 'cartão fixo abaixo do cabeçalho medido');
+    assert.equal(v.iso, false, 'sem data ISO crua no Resumo');
+    await pg.click('.pm-top [data-hero-dialog-open="enc"]');
+    await pg.waitForSelector('#hero-pront-dialog-enc .pm-sitj', { timeout: 15000 });
+    const w = await pg.evaluate(() => { const g = document.querySelector('#hero-pront-dialog-enc .pm-sitj>.gl').getBoundingClientRect(); return { largura: g.width, altura: g.height }; });
+    assert.ok(w.largura > 150 && w.altura < 40, 'rótulo "Situação para julgar" numa linha: ' + JSON.stringify(w));
+    assert.deepEqual(P.erros, [], 'sem erro de script');
+  } finally { await P.fim(); }
+});
