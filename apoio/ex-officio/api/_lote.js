@@ -347,7 +347,7 @@ module.exports = async (req, res) => {
         if (!minuta) continue;
         const grupo = (lote.grupos || []).find(x => x.id === it.grupo);
         minutas.push({ id: lote.id, titulo: lote.titulo || lote.id, tipo: tipoLote(lote), grupo: grupo ? grupo.rotulo || grupo.nome || grupo.id : '',
-          rotulo: minuta.rotulo || '', origem: minuta.origem || '', atualizado_em: minuta.atualizado_em || '', vigente: minuta.vigente || '',
+          rotulo: minuta.rotulo || '', origem: minuta.origem || '', registrado_por: minuta.registrado_por || '', atualizado_em: minuta.atualizado_em || '', vigente: minuta.vigente || '',
           paragrafos: contagem(minuta.secoes), versoes: relator ? [] : indiceVersoes(minuta),
           textoDisponivel: true });
       }
