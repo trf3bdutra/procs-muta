@@ -1,0 +1,61 @@
+{
+ "schema": "gabcmt.minuta",
+ "versao": "1",
+ "lote": "adp-mono-terminativas",
+ "processo": "5000261-41.2026.4.03.0001",
+ "sessao": "",
+ "item": "",
+ "padrao": "",
+ "origem": "Minuta em lote (30/11/2026), padrão M00074-M00077 (AI contra tutela: desprovimento pela decisão que indeferiu a tutela recursal, ID 385458348), com o Tema 485/STF; conferida nos autos extraídos.",
+ "vigente": "v1",
+ "rotulo": "Decisão monocrática · nega provimento (concurso, Tema 485/STF)",
+ "registrado_por": "Bruno",
+ "atualizado_em": "2026-11-30",
+ "edicoes_na_versao": 0,
+ "versoes": [
+  {
+   "id": "v1",
+   "rotulo": "Decisão monocrática · nega provimento (concurso, Tema 485/STF)",
+   "por": "Bruno",
+   "em": "2026-11-30",
+   "origem": "Minuta em lote (30/11/2026), padrão M00074-M00077 (AI contra tutela: desprovimento pela decisão que indeferiu a tutela recursal, ID 385458348), com o Tema 485/STF; conferida nos autos extraídos.",
+   "paragrafos": {
+    "relatorio": 6,
+    "voto": 17,
+    "ementa": 0,
+    "acordao": 0
+   }
+  }
+ ],
+ "secoes": {
+  "relatorio": [
+   "Vistos.",
+   "Trata-se de agravo de instrumento interposto contra decisão proferida pelo Juízo da 2ª Vara Federal de Ponta Porã/MS que, nos autos 5001384-07.2026.4.03.6005, indeferiu tutela de urgência para reserva de vaga e participação nas etapas subsequentes do Concurso Público Nacional Unificado 2025 (Bloco 6) e para reavaliação da prova discursiva do agravante.",
+   "Alegou o agravante, em síntese, que: (1) a correção da prova discursiva incorreu em vício fático e de motivação, pois reduziu a pontuação sob a premissa de ausência de tópicos que constam do texto definitivo, conforme parecer técnico, o que configura ilegalidade sindicável nos termos da ressalva do Tema 485/STF e da teoria dos motivos determinantes; e (2) a atribuição da pontuação devida asseguraria sua continuidade no certame.",
+   "Foi indeferida a antecipação de tutela recursal (ID 385458348).",
+   "Houve contraminuta (IDs 387636192 e 391701728).",
+   "É o relatório."
+  ],
+  "voto": [
+   "DECIDO.",
+   "Nos termos do artigo 932 do CPC, incumbe ao relator, por decisão monocrática: não conhecer de recurso inadmissível, prejudicado ou não impugnado em específico quanto aos fundamentos da decisão recorrida (inciso III); negar provimento a recurso contrário a súmulas de Tribunais Superiores ou da própria Corte (inciso IV, a), a julgados repetitivos de Cortes Superiores (inciso IV, b) e a entendimento firmado em incidente de resolução de demandas repetitivas ou de assunção de competência (inciso IV, c); e, facultadas contrarrazões, dar provimento ao recurso se a decisão recorrida contrariar súmula de Tribunais Superiores ou da própria Corte (inciso V, a), julgado repetitivo de Cortes Superiores (inciso V, b), e entendimento firmado em incidente de resolução de demandas repetitivas ou de assunção de competência (inciso V, c).",
+   "Segundo a Corte Superior, a legislação processual também permite “ao relator decidir monocraticamente o recurso, quando amparado em jurisprudência dominante ou Súmula de Tribunal Superior, consoante exegese do art. 932, IV e V, do CPC/2015. Eventual mácula na deliberação unipessoal fica superada, em razão da apreciação da matéria pelo órgão colegiado na seara do agravo interno” (AgInt nos EDcl no CC 139.267, Rel. Min. MARCO BUZZI, DJe 18/11/2016; AINTARESP 1.524.177, Rel. Min. MARCO BELLIZZE, DJE 12/12/2019; AIRESP 1.807.225, Rel. Min. LUIS FELIPE SALOMÃO, DJE 26/11/2019; AIRESP 1.702.970, Rel. Min. PAULO SANSEVERINO, DJE 30/08/2019; AIRESP 1.365.096, Rel. Min. RAUL ARAÚJO, DJE 01/07/2019; e AIRESP 1.794.297, Rel. Min. OG FERNANDES, DJE 12/06/2019).",
+   "A hipótese comporta julgamento sob tais parâmetros.",
+   "Com efeito, resta consolidada a jurisprudência no sentido de condicionar a tutela provisória de urgência - inclusive nos casos de agravo de instrumento, nos termos do artigo 1.019, I, do CPC, e demais recursos - ao cumprimento dos requisitos cumulativos do artigo 300 do CPC, assim tanto probabilidade do direito como, igualmente, perigo de dano ou risco ao resultado útil do processo, bastando, portanto, que um deles não esteja presente para inviabilizar a concessão postulada.",
+   "Ademais, a Suprema Corte, em repercussão geral, firmou a tese de que “não compete ao Poder Judiciário substituir a banca examinadora para reexaminar o conteúdo das questões e os critérios de correção utilizados, salvo ocorrência de ilegalidade ou de inconstitucionalidade” (Tema 485, RE 632.853, Rel. Min. GILMAR MENDES, DJe 29/06/2015).",
+   "Na espécie, ao apreciar o pedido de antecipação de tutela recursal, assim se decidiu (ID 385458348):",
+   "“Compulsando os autos, não se identifica, em análise própria deste momento processual, demonstração de dano concreto e iminente, de difícil ou impossível reparação, a incidir no caso no interstício temporal necessário para preservar o mínimo contraditório processual, enquanto providência essencial à segura caracterização da probabilidade do direito associada ao perigo de dano ou risco ao resultado útil do processo.",
+   "Com efeito, as provas síncronas, objetivas e discursivas, já foram realizadas, de modo que a própria ação de origem (autuada em 16/06/2026) foi distribuída meses depois ao último evento do cronograma do concurso constante do edital (ID 589039562, f. 52, origem), nada obstante o recorrente já soubesse do resultado de seus recursos administrativos ao menos desde 19/02/2026 (ID 589039565, origem). À míngua de qualquer demonstração de proximidade de ponto de irreversibilidade específico, inexistindo prova sequer da homologação do resultado final nos autos, não se justifica o pleito sequer de antecipação de tutela recursal, menos ainda inaudita altera parte.",
+   "Assim, sem prejuízo da eventual superveniência de fato novo, a ser exposta ao Juízo de origem, restam ausentes os requisitos condicionantes da antecipação da tutela recursal pleiteada.”",
+   "Não sobreveio aos autos, após tal decisão, elemento capaz de alterar a conclusão então adotada.",
+   "Ademais, a pretensão de rever a pontuação atribuída à prova discursiva, a partir de parecer técnico particular sobre a adequação das respostas ao padrão da banca, volta-se ao próprio conteúdo da correção, cujo reexame é vedado ao Judiciário, salvo ilegalidade ou inconstitucionalidade aferível de plano, não evidenciada na espécie, conforme a tese firmada pela Suprema Corte no Tema 485.",
+   "Ante o exposto, com esteio no artigo 932 do CPC, nego provimento ao agravo de instrumento.",
+   "Comunique-se o Juízo de origem.",
+   "Publique-se. Intime-se.",
+   "Oportunamente, arquivem-se os autos.",
+   "Campo Grande, data da assinatura."
+  ],
+  "ementa": [],
+  "acordao": []
+ }
+}

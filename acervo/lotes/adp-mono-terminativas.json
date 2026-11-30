@@ -10,7 +10,7 @@
  "sessoes": [],
  "filtro": {},
  "criado_por": "Bruno",
- "atualizado_em": "2026-11-27",
+ "atualizado_em": "2026-11-30",
  "colunas": [
   {
    "id": "ALTA",
@@ -16115,17 +16115,21 @@
    "item": 108,
    "processo": "5000496-37.2023.4.03.6007",
    "recurso": "Apelação",
-   "partes": "CONSELHO REGIONAL DE FARMÁCIA DO ESTADO DE MS x ANDERSON FERREIRA DIAS & CIA LTDA",
+   "partes": "CONSELHO REGIONAL DE FARMACIA DO ESTADO DE MATO GROSSO DO SUL x ANDERSON FERREIRA DIAS - ME",
    "exequente": "",
    "executado": "",
-   "assunto": "Profissional",
+   "assunto": "Conselhos Regionais e Afins (Anuidade)",
    "assunto_detalhado": "",
-   "grupo": null,
-   "tipo_caso": "Conselho profissional · execução fiscal · pedido de extinção pelo pagamento",
-   "resultado": "Ato a proferir: decisão monocrática que declara extinta a execução pelo pagamento, a pedido do exequente (petição ID 370094492, 30/04/2026, com termo de acordo e relatório financeiro IDs 370094503 e 370094498), e julga prejudicada a apelação do CRF/MS (ID 338480546, 14/11/2024), recebida com efeito suspensivo (decisão ID 344291673, 04/12/2025) ‖ Proposta pelos precedentes: extinção da execução pelo pagamento (artigo 924, II, do CPC) e apelação prejudicada (artigo 932, III, do CPC).",
+   "grupo": "t01",
+   "tipo_caso": "Conselho profissional · execução fiscal extinta (Tema 1.184/STF) · pagamento noticiado depois da apelação",
+   "resultado": "Ato a proferir: decisão monocrática que julga prejudicada a apelação do CRF/MS (art. 932, III, do CPC), diante da quitação noticiada pelo próprio apelante (ID 370094492)",
    "modelo": "",
-   "variacoes": [],
-   "observacao": "Etiqueta \"Pedido de extinção\"; Res. CNJ 547/2024.",
+   "variacoes": [
+    "MONO",
+    "ALTA",
+    "CONF"
+   ],
+   "observacao": "Executado não citado. Apelação recebida com efeito suspensivo (ID 344291673). Minutada em 30/11/2026. Não lançada no PJe.",
    "peculiaridades": "A petição de extinção foi dirigida ao relator anterior (Des. Fed. Marcelo Saraiva); redistribuído em 20/03/2026.",
    "peculiaridades_relator": "",
    "orientacao": "",
@@ -16137,12 +16141,17 @@
    "pecas": [],
    "mpf": "",
    "triagem": {
-    "ato": "Decisão monocrática de extinção da execução pelo pagamento; apelação prejudicada",
-    "monocratica": "Sim"
+    "ato": "Decisão monocrática (prejudicada; artigo 932, III, do CPC)",
+    "monocratica": "Sim",
+    "tempestividade": "Não examinada (prejudicada)",
+    "preparo": "Boleto e comprovante com a apelação (ID 338480548)",
+    "representacao": "Assessor jurídico do conselho"
    },
    "ajustes": [],
-   "pendencias": [],
-   "minuta": false
+   "pendencias": [
+    "Alternativa, se o Relator preferir: homologar a extinção pelo pagamento (art. 924, II) em vez de remeter o pedido à origem"
+   ],
+   "minuta": true
   },
   {
    "sessao": "",
@@ -20556,6 +20565,858 @@
    "ajustes": [],
    "pendencias": [
     "Preparo: PagTesouro ID 414496392. Comprovações do preparo juntadas entre 24 e 26/11/2026, após os despachos do Relator de 12-13/11; o PJe registrou \"decorrido prazo\" pelo prazo simples, mas, com o prazo em dobro da autarquia (art. 183 do CPC), são tempestivas, e o pagamento é anterior ou igual à data da apelação."
+   ],
+   "minuta": true
+  },
+  {
+   "sessao": "",
+   "item": 230,
+   "processo": "0002403-71.2014.4.03.6000",
+   "recurso": "Apelação",
+   "partes": "CONSELHO REGIONAL DE CONTABILIDADE DO MATO GROSSO DO SUL x IVANIR PALHANO DE SOUZA",
+   "exequente": "",
+   "executado": "",
+   "assunto": "Conselhos Regionais e Afins (Anuidade)",
+   "assunto_detalhado": "",
+   "grupo": "t14",
+   "tipo_caso": "Conselho profissional · execução fiscal · extinção sem providências prévias (Tema 1.184/STF; Resolução CNJ 547/2024)",
+   "resultado": "Ato a proferir: decisão monocrática de desprovimento da apelação do CRC/MS (ID 390854166) contra a sentença que extinguiu a execução fiscal pelo artigo 485, VI, do CPC (ID 390854164) ‖ Proposta pelos precedentes: desprovimento pelo Tema 1.184/STF (RE 1.355.208), como nas ApCiv 5000191-79.2020 e 5003374-24.2021 (19/11/2026)",
+   "modelo": "",
+   "variacoes": [
+    "MONO",
+    "ALTA",
+    "CONF"
+   ],
+   "observacao": "Execução ajuizada em 2014. Executado não citado; sem contrarrazões. Sem honorários na origem. Minutada em 30/11/2026 (desprovimento, art. 932 do CPC; M07291/M07295). Não lançada no PJe.",
+   "peculiaridades": "",
+   "peculiaridades_relator": "",
+   "orientacao": "",
+   "equipe": {
+    "minuta": "",
+    "correcao": "",
+    "situacao": "A minutar"
+   },
+   "pecas": [],
+   "mpf": "",
+   "triagem": {
+    "ato": "Decisão monocrática de desprovimento (artigo 932 do CPC; Tema 1.184/STF)",
+    "monocratica": "Sim",
+    "tempestividade": "Conferir no PJe",
+    "preparo": "consulta da STN juntada em 26/11/2026 (pagamento de 23/07/2026); comprovante depois do prazo do despacho, com pagamento em dia: relevado (critério do gabinete, 30/11/2026)",
+    "representacao": "Advogada do conselho"
+   },
+   "ajustes": [],
+   "pendencias": [
+    "Valor do crédito tirado da soma das CDAs (texto por OCR): conferir no PJe (R$ 2.379,36)"
+   ],
+   "minuta": true
+  },
+  {
+   "sessao": "",
+   "item": 231,
+   "processo": "5010203-26.2018.4.03.6000",
+   "recurso": "Apelação",
+   "partes": "CONSELHO REGIONAL DE CONTABILIDADE DO MATO GROSSO DO SUL x ROBERTO DOS SANTOS TEIXEIRA",
+   "exequente": "",
+   "executado": "",
+   "assunto": "Conselhos Regionais e Afins (Anuidade)",
+   "assunto_detalhado": "",
+   "grupo": "t14",
+   "tipo_caso": "Conselho profissional · execução fiscal · extinção sem providências prévias (Tema 1.184/STF; Resolução CNJ 547/2024)",
+   "resultado": "Ato a proferir: decisão monocrática de desprovimento da apelação do CRC/MS (ID 390851770) contra a sentença que extinguiu a execução fiscal pelo artigo 485, VI, do CPC (ID 390851769) ‖ Proposta pelos precedentes: desprovimento pelo Tema 1.184/STF (RE 1.355.208), como nas ApCiv 5000191-79.2020 e 5003374-24.2021 (19/11/2026)",
+   "modelo": "",
+   "variacoes": [
+    "MONO",
+    "ALTA",
+    "CONF"
+   ],
+   "observacao": "Execução ajuizada em 2018. Executado não citado; sem contrarrazões. Sem honorários na origem. Minutada em 30/11/2026 (desprovimento, art. 932 do CPC; M07291/M07295). Não lançada no PJe.",
+   "peculiaridades": "",
+   "peculiaridades_relator": "",
+   "orientacao": "",
+   "equipe": {
+    "minuta": "",
+    "correcao": "",
+    "situacao": "A minutar"
+   },
+   "pecas": [],
+   "mpf": "",
+   "triagem": {
+    "ato": "Decisão monocrática de desprovimento (artigo 932 do CPC; Tema 1.184/STF)",
+    "monocratica": "Sim",
+    "tempestividade": "Conferir no PJe",
+    "preparo": "consulta da STN juntada em 26/11/2026; comprovante depois do prazo do despacho, com pagamento em dia: relevado (critério do gabinete, 30/11/2026)",
+    "representacao": "Advogada do conselho"
+   },
+   "ajustes": [],
+   "pendencias": [
+    "Valor do crédito tirado da soma das CDAs (texto por OCR): conferir no PJe (R$ 7.447,77)"
+   ],
+   "minuta": true
+  },
+  {
+   "sessao": "",
+   "item": 232,
+   "processo": "0011513-31.2013.4.03.6000",
+   "recurso": "Apelação",
+   "partes": "CONSELHO REGIONAL DE CONTABILIDADE DO MATO GROSSO DO SUL x EDEVALDO RIBEIRO DAVALOS",
+   "exequente": "",
+   "executado": "",
+   "assunto": "Conselhos Regionais e Afins (Anuidade)",
+   "assunto_detalhado": "",
+   "grupo": "t14",
+   "tipo_caso": "Conselho profissional · execução fiscal · extinção sem providências prévias (Tema 1.184/STF; Resolução CNJ 547/2024)",
+   "resultado": "Ato a proferir: decisão monocrática de desprovimento da apelação do CRC/MS (ID 402343074) contra a sentença que extinguiu a execução fiscal pelo artigo 485, VI, do CPC (ID 402343071) ‖ Proposta pelos precedentes: desprovimento pelo Tema 1.184/STF (RE 1.355.208), como nas ApCiv 5000191-79.2020 e 5003374-24.2021 (19/11/2026)",
+   "modelo": "",
+   "variacoes": [
+    "MONO",
+    "ALTA",
+    "CONF"
+   ],
+   "observacao": "Execução ajuizada em 2013. Executado não citado; sem contrarrazões. Sem honorários na origem. Minutada em 30/11/2026 (desprovimento, art. 932 do CPC; M07291/M07295). Não lançada no PJe.",
+   "peculiaridades": "",
+   "peculiaridades_relator": "",
+   "orientacao": "",
+   "equipe": {
+    "minuta": "",
+    "correcao": "",
+    "situacao": "A minutar"
+   },
+   "pecas": [],
+   "mpf": "",
+   "triagem": {
+    "ato": "Decisão monocrática de desprovimento (artigo 932 do CPC; Tema 1.184/STF)",
+    "monocratica": "Sim",
+    "tempestividade": "Conferir no PJe",
+    "preparo": "consulta da STN juntada em 24/11/2026; comprovante depois do prazo do despacho, com pagamento em dia: relevado (critério do gabinete, 30/11/2026)",
+    "representacao": "Advogada do conselho"
+   },
+   "ajustes": [],
+   "pendencias": [
+    "Valor do crédito tirado da soma das CDAs (texto por OCR): conferir no PJe (R$ 1.850,06)"
+   ],
+   "minuta": true
+  },
+  {
+   "sessao": "",
+   "item": 233,
+   "processo": "5000550-29.2020.4.03.6000",
+   "recurso": "Apelação",
+   "partes": "CONSELHO REGIONAL DE CONTABILIDADE DO MATO GROSSO DO SUL x MAIZA RAMOS MESSA DE CARVALHO",
+   "exequente": "",
+   "executado": "",
+   "assunto": "Conselhos Regionais e Afins (Anuidade)",
+   "assunto_detalhado": "",
+   "grupo": "t14",
+   "tipo_caso": "Conselho profissional · execução fiscal · extinção sem providências prévias (Tema 1.184/STF; Resolução CNJ 547/2024)",
+   "resultado": "Ato a proferir: decisão monocrática de desprovimento da apelação do CRC/MS (ID 403307764) contra a sentença que extinguiu a execução fiscal pelo artigo 485, VI, do CPC (ID 403307762) ‖ Proposta pelos precedentes: desprovimento pelo Tema 1.184/STF (RE 1.355.208), como nas ApCiv 5000191-79.2020 e 5003374-24.2021 (19/11/2026)",
+   "modelo": "",
+   "variacoes": [
+    "MONO",
+    "ALTA",
+    "CONF"
+   ],
+   "observacao": "Execução ajuizada em 2020. Executado não citado; sem contrarrazões. Sem honorários na origem. Minutada em 30/11/2026 (desprovimento, art. 932 do CPC; M07291/M07295). Não lançada no PJe.",
+   "peculiaridades": "",
+   "peculiaridades_relator": "",
+   "orientacao": "",
+   "equipe": {
+    "minuta": "",
+    "correcao": "",
+    "situacao": "A minutar"
+   },
+   "pecas": [],
+   "mpf": "",
+   "triagem": {
+    "ato": "Decisão monocrática de desprovimento (artigo 932 do CPC; Tema 1.184/STF)",
+    "monocratica": "Sim",
+    "tempestividade": "Conferir no PJe",
+    "preparo": "consulta da STN juntada em 24/11/2026; comprovante depois do prazo do despacho, com pagamento em dia: relevado (critério do gabinete, 30/11/2026)",
+    "representacao": "Advogada do conselho"
+   },
+   "ajustes": [],
+   "pendencias": [
+    "Valor do crédito tirado da soma das CDAs (texto por OCR): conferir no PJe (R$ 2.131,27)"
+   ],
+   "minuta": true
+  },
+  {
+   "sessao": "",
+   "item": 234,
+   "processo": "5007221-05.2019.4.03.6000",
+   "recurso": "Apelação",
+   "partes": "CONSELHO REGIONAL DE CONTABILIDADE DO MATO GROSSO DO SUL x CARLOS JARBAS ARCE VIEIRA",
+   "exequente": "",
+   "executado": "",
+   "assunto": "Conselhos Regionais e Afins (Anuidade)",
+   "assunto_detalhado": "",
+   "grupo": "t14",
+   "tipo_caso": "Conselho profissional · execução fiscal · extinção sem providências prévias (Tema 1.184/STF; Resolução CNJ 547/2024)",
+   "resultado": "Ato a proferir: decisão monocrática de desprovimento da apelação do CRC/MS (ID 403306732) contra a sentença que extinguiu a execução fiscal pelo artigo 485, VI, do CPC (ID 403306530) ‖ Proposta pelos precedentes: desprovimento pelo Tema 1.184/STF (RE 1.355.208), como nas ApCiv 5000191-79.2020 e 5003374-24.2021 (19/11/2026)",
+   "modelo": "",
+   "variacoes": [
+    "MONO",
+    "ALTA",
+    "CONF"
+   ],
+   "observacao": "Execução ajuizada em 2019. Executado não citado; sem contrarrazões. Sem honorários na origem. Minutada em 30/11/2026 (desprovimento, art. 932 do CPC; M07291/M07295). Não lançada no PJe.",
+   "peculiaridades": "",
+   "peculiaridades_relator": "",
+   "orientacao": "",
+   "equipe": {
+    "minuta": "",
+    "correcao": "",
+    "situacao": "A minutar"
+   },
+   "pecas": [],
+   "mpf": "",
+   "triagem": {
+    "ato": "Decisão monocrática de desprovimento (artigo 932 do CPC; Tema 1.184/STF)",
+    "monocratica": "Sim",
+    "tempestividade": "Conferir no PJe",
+    "preparo": "consulta da STN juntada em 24/11/2026; comprovante depois do prazo do despacho, com pagamento em dia: relevado (critério do gabinete, 30/11/2026)",
+    "representacao": "Advogada do conselho"
+   },
+   "ajustes": [],
+   "pendencias": [
+    "Valor do crédito tirado da soma das CDAs (texto por OCR): conferir no PJe (R$ 2.872,69)"
+   ],
+   "minuta": true
+  },
+  {
+   "sessao": "",
+   "item": 235,
+   "processo": "5002155-05.2023.4.03.6000",
+   "recurso": "Apelação",
+   "partes": "CONSELHO REGIONAL DE CONTABILIDADE DO MATO GROSSO DO SUL x JUSCINEZ DOS SANTOS REIS",
+   "exequente": "",
+   "executado": "",
+   "assunto": "Conselhos Regionais e Afins (Anuidade)",
+   "assunto_detalhado": "",
+   "grupo": "t14",
+   "tipo_caso": "Conselho profissional · execução fiscal · extinção sem providências prévias (Tema 1.184/STF; Resolução CNJ 547/2024)",
+   "resultado": "Ato a proferir: decisão monocrática de desprovimento da apelação do CRC/MS (ID 402343092) contra a sentença que extinguiu a execução fiscal pelo artigo 485, VI, do CPC (ID 402343089) ‖ Proposta pelos precedentes: desprovimento pelo Tema 1.184/STF (RE 1.355.208), como nas ApCiv 5000191-79.2020 e 5003374-24.2021 (19/11/2026)",
+   "modelo": "",
+   "variacoes": [
+    "MONO",
+    "ALTA",
+    "CONF"
+   ],
+   "observacao": "Execução ajuizada em 2023 (já sob a Lei 14.195/2021). Executado não citado; sem contrarrazões. Sem honorários na origem. Minutada em 30/11/2026 (desprovimento, art. 932 do CPC; M07291/M07295). Não lançada no PJe.",
+   "peculiaridades": "",
+   "peculiaridades_relator": "",
+   "orientacao": "",
+   "equipe": {
+    "minuta": "",
+    "correcao": "",
+    "situacao": "A minutar"
+   },
+   "pecas": [],
+   "mpf": "",
+   "triagem": {
+    "ato": "Decisão monocrática de desprovimento (artigo 932 do CPC; Tema 1.184/STF)",
+    "monocratica": "Sim",
+    "tempestividade": "Conferir no PJe",
+    "preparo": "consulta da STN juntada em 24/11/2026; comprovante depois do prazo do despacho, com pagamento em dia: relevado (critério do gabinete, 30/11/2026)",
+    "representacao": "Advogada do conselho"
+   },
+   "ajustes": [],
+   "pendencias": [
+    "Valor do crédito tirado da soma das CDAs (texto por OCR): conferir no PJe (R$ 8.526,67)"
+   ],
+   "minuta": true
+  },
+  {
+   "sessao": "",
+   "item": 236,
+   "processo": "5000592-44.2021.4.03.6000",
+   "recurso": "Apelação",
+   "partes": "CONSELHO REGIONAL DE CONTABILIDADE DO MATO GROSSO DO SUL x WALDINEY GOMES LARA",
+   "exequente": "",
+   "executado": "",
+   "assunto": "Conselhos Regionais e Afins (Anuidade)",
+   "assunto_detalhado": "",
+   "grupo": "t14",
+   "tipo_caso": "Conselho profissional · execução fiscal · extinção sem providências prévias (Tema 1.184/STF; Resolução CNJ 547/2024)",
+   "resultado": "Ato a proferir: decisão monocrática de desprovimento da apelação do CRC/MS (ID 392257622) contra a sentença que extinguiu a execução fiscal pelo artigo 485, VI, do CPC (ID 392257620) ‖ Proposta pelos precedentes: desprovimento pelo Tema 1.184/STF (RE 1.355.208), como nas ApCiv 5000191-79.2020 e 5003374-24.2021 (19/11/2026)",
+   "modelo": "",
+   "variacoes": [
+    "MONO",
+    "ALTA",
+    "CONF"
+   ],
+   "observacao": "Execução ajuizada em 2021. Executado não citado; sem contrarrazões. Sem honorários na origem. Minutada em 30/11/2026 (desprovimento, art. 932 do CPC; M07291/M07295). Não lançada no PJe.",
+   "peculiaridades": "",
+   "peculiaridades_relator": "",
+   "orientacao": "",
+   "equipe": {
+    "minuta": "",
+    "correcao": "",
+    "situacao": "A minutar"
+   },
+   "pecas": [],
+   "mpf": "",
+   "triagem": {
+    "ato": "Decisão monocrática de desprovimento (artigo 932 do CPC; Tema 1.184/STF)",
+    "monocratica": "Sim",
+    "tempestividade": "Conferir no PJe",
+    "preparo": "consulta da STN juntada em 26/11/2026; comprovante depois do prazo do despacho, com pagamento em dia: relevado (critério do gabinete, 30/11/2026)",
+    "representacao": "Advogada do conselho"
+   },
+   "ajustes": [],
+   "pendencias": [
+    "Valor do crédito tirado da soma das CDAs (texto por OCR): conferir no PJe (R$ 3.092,39)"
+   ],
+   "minuta": true
+  },
+  {
+   "sessao": "",
+   "item": 237,
+   "processo": "0006749-36.2012.4.03.6000",
+   "recurso": "Apelação",
+   "partes": "CONSELHO REGIONAL DE MEDICINA VETERINARIA DO ESTADO DE MATO GROSSO DO SUL x MIGUEL DELOSSANTO CHAVES DE CABREIRA",
+   "exequente": "",
+   "executado": "",
+   "assunto": "Conselhos Regionais e Afins (Anuidade)",
+   "assunto_detalhado": "",
+   "grupo": "t06",
+   "tipo_caso": "Conselho profissional (CRMV/MS) · execução fiscal extinta · apelação sem preparo · intimação para recolher em dobro",
+   "resultado": "Ato a proferir: decisão monocrática de não conhecimento da apelação (ID 318148244) por deserção (art. 1.007, § 4º, c/c art. 932, III, do CPC), se confirmado que não houve recolhimento em dobro depois do despacho ID 411021767 (13/11/2026) ‖ Proposta pelos precedentes: não conhecimento por deserção, na linha das monocráticas do Relator (M07252, M00222)",
+   "modelo": "",
+   "variacoes": [
+    "MONO",
+    "ALTA",
+    "CONF"
+   ],
+   "observacao": "Despacho de 13/11/2026 (ID 411021767) para recolher o preparo em dobro em 5 dias, publicado em 18/11/2026; o PJe anotou 'decorrido prazo' em 26/11 (prazo simples). Contado em dobro (art. 183 do CPC; feriado de 20/11), o prazo vai até 03/12/2026. Minutada em 30/11/2026. Não lançada no PJe.",
+   "peculiaridades": "",
+   "peculiaridades_relator": "",
+   "orientacao": "",
+   "equipe": {
+    "minuta": "",
+    "correcao": "",
+    "situacao": "A minutar"
+   },
+   "pecas": [],
+   "mpf": "",
+   "triagem": {
+    "ato": "Decisão monocrática de não conhecimento (deserção; artigo 932, III, do CPC)",
+    "monocratica": "Sim",
+    "tempestividade": "Não examinada (deserção)",
+    "preparo": "Não recolhido; intimação para recolher em dobro (ID 411021767)",
+    "representacao": "Advogado do conselho"
+   },
+   "ajustes": [],
+   "pendencias": [
+    "Assinar só depois de 03/12/2026: o prazo do conselho é em dobro (art. 183 do CPC) e só então se confirma a deserção. Conferir no PJe que não houve recolhimento em dobro."
+   ],
+   "minuta": true
+  },
+  {
+   "sessao": "",
+   "item": 238,
+   "processo": "5000803-03.2023.4.03.6003",
+   "recurso": "Apelação",
+   "partes": "CONSELHO REGIONAL DOS CORRETORES DE IMOVEIS 14 REGIAO x JURIPLAN IMOVEIS LTDA",
+   "exequente": "",
+   "executado": "",
+   "assunto": "Conselhos Regionais e Afins (Anuidade)",
+   "assunto_detalhado": "",
+   "grupo": "t06",
+   "tipo_caso": "Conselho profissional (CRECI 14ª Região) · execução fiscal extinta · apelação sem preparo · intimação para recolher em dobro",
+   "resultado": "Ato a proferir: decisão monocrática de não conhecimento da apelação (ID 392478762) por deserção (art. 1.007, § 4º, c/c art. 932, III, do CPC), se confirmado que não houve recolhimento em dobro depois do despacho ID 411073784 (13/11/2026) ‖ Proposta pelos precedentes: não conhecimento por deserção, na linha das monocráticas do Relator (M07252, M00222)",
+   "modelo": "",
+   "variacoes": [
+    "MONO",
+    "ALTA",
+    "CONF"
+   ],
+   "observacao": "Despacho de 13/11/2026 (ID 411073784) para recolher o preparo em dobro em 5 dias, publicado em 18/11/2026; o PJe anotou 'decorrido prazo' em 26/11 (prazo simples). Contado em dobro (art. 183 do CPC; feriado de 20/11), o prazo vai até 03/12/2026. Minutada em 30/11/2026. Não lançada no PJe.",
+   "peculiaridades": "",
+   "peculiaridades_relator": "",
+   "orientacao": "",
+   "equipe": {
+    "minuta": "",
+    "correcao": "",
+    "situacao": "A minutar"
+   },
+   "pecas": [],
+   "mpf": "",
+   "triagem": {
+    "ato": "Decisão monocrática de não conhecimento (deserção; artigo 932, III, do CPC)",
+    "monocratica": "Sim",
+    "tempestividade": "Não examinada (deserção)",
+    "preparo": "Não recolhido; intimação para recolher em dobro (ID 411073784)",
+    "representacao": "Advogado do conselho"
+   },
+   "ajustes": [],
+   "pendencias": [
+    "Assinar só depois de 03/12/2026: o prazo do conselho é em dobro (art. 183 do CPC) e só então se confirma a deserção. Conferir no PJe que não houve recolhimento em dobro."
+   ],
+   "minuta": true
+  },
+  {
+   "sessao": "",
+   "item": 239,
+   "processo": "5001942-04.2020.4.03.6000",
+   "recurso": "Apelação",
+   "partes": "CONSELHO REGIONAL DE TECNICOS EM RADIOLOGIA 12 REGIAO x CELIA SAVALA DA SILVA",
+   "exequente": "",
+   "executado": "",
+   "assunto": "Conselhos Regionais e Afins (Anuidade)",
+   "assunto_detalhado": "",
+   "grupo": "t06",
+   "tipo_caso": "Conselho profissional (CRTR 12ª Região) · execução fiscal extinta · apelação sem preparo · intimação para recolher em dobro",
+   "resultado": "Ato a proferir: decisão monocrática de não conhecimento da apelação (ID 389904254) por deserção (art. 1.007, § 4º, c/c art. 932, III, do CPC), se confirmado que não houve recolhimento em dobro depois do despacho ID 411048819 (13/11/2026) ‖ Proposta pelos precedentes: não conhecimento por deserção, na linha das monocráticas do Relator (M07252, M00222)",
+   "modelo": "",
+   "variacoes": [
+    "MONO",
+    "ALTA",
+    "CONF"
+   ],
+   "observacao": "Despacho de 13/11/2026 (ID 411048819) para recolher o preparo em dobro em 5 dias, publicado em 18/11/2026; o PJe anotou 'decorrido prazo' em 26/11 (prazo simples). Contado em dobro (art. 183 do CPC; feriado de 20/11), o prazo vai até 03/12/2026. Minutada em 30/11/2026. Não lançada no PJe.",
+   "peculiaridades": "",
+   "peculiaridades_relator": "",
+   "orientacao": "",
+   "equipe": {
+    "minuta": "",
+    "correcao": "",
+    "situacao": "A minutar"
+   },
+   "pecas": [],
+   "mpf": "",
+   "triagem": {
+    "ato": "Decisão monocrática de não conhecimento (deserção; artigo 932, III, do CPC)",
+    "monocratica": "Sim",
+    "tempestividade": "Não examinada (deserção)",
+    "preparo": "Não recolhido; intimação para recolher em dobro (ID 411048819)",
+    "representacao": "Advogado do conselho"
+   },
+   "ajustes": [],
+   "pendencias": [
+    "Assinar só depois de 03/12/2026: o prazo do conselho é em dobro (art. 183 do CPC) e só então se confirma a deserção. Conferir no PJe que não houve recolhimento em dobro."
+   ],
+   "minuta": true
+  },
+  {
+   "sessao": "",
+   "item": 240,
+   "processo": "5002725-88.2023.4.03.6000",
+   "recurso": "Apelação",
+   "partes": "CONSELHO REGIONAL DOS CORRETORES DE IMOVEIS 14 REGIAO x JOAO VITOR DOS REIS BEGO",
+   "exequente": "",
+   "executado": "",
+   "assunto": "Conselhos Regionais e Afins (Anuidade)",
+   "assunto_detalhado": "",
+   "grupo": "t06",
+   "tipo_caso": "Conselho profissional (CRECI 14ª Região) · execução fiscal extinta · apelação sem preparo · intimação para recolher em dobro",
+   "resultado": "Ato a proferir: decisão monocrática de não conhecimento da apelação (ID 402675687) por deserção (art. 1.007, § 4º, c/c art. 932, III, do CPC), se confirmado que não houve recolhimento em dobro depois do despacho ID 411021732 (13/11/2026) ‖ Proposta pelos precedentes: não conhecimento por deserção, na linha das monocráticas do Relator (M07252, M00222)",
+   "modelo": "",
+   "variacoes": [
+    "MONO",
+    "ALTA",
+    "CONF"
+   ],
+   "observacao": "Despacho de 13/11/2026 (ID 411021732) para recolher o preparo em dobro em 5 dias, publicado em 18/11/2026; o PJe anotou 'decorrido prazo' em 26/11 (prazo simples). Contado em dobro (art. 183 do CPC; feriado de 20/11), o prazo vai até 03/12/2026. Minutada em 30/11/2026. Não lançada no PJe.",
+   "peculiaridades": "",
+   "peculiaridades_relator": "",
+   "orientacao": "",
+   "equipe": {
+    "minuta": "",
+    "correcao": "",
+    "situacao": "A minutar"
+   },
+   "pecas": [],
+   "mpf": "",
+   "triagem": {
+    "ato": "Decisão monocrática de não conhecimento (deserção; artigo 932, III, do CPC)",
+    "monocratica": "Sim",
+    "tempestividade": "Não examinada (deserção)",
+    "preparo": "Não recolhido; intimação para recolher em dobro (ID 411021732)",
+    "representacao": "Advogado do conselho"
+   },
+   "ajustes": [],
+   "pendencias": [
+    "Assinar só depois de 03/12/2026: o prazo do conselho é em dobro (art. 183 do CPC) e só então se confirma a deserção. Conferir no PJe que não houve recolhimento em dobro."
+   ],
+   "minuta": true
+  },
+  {
+   "sessao": "",
+   "item": 241,
+   "processo": "5002743-12.2023.4.03.6000",
+   "recurso": "Apelação",
+   "partes": "CONSELHO REGIONAL DOS CORRETORES DE IMOVEIS 14 REGIAO x MARCO ROBERTO SILVA DE ALENCASTRO",
+   "exequente": "",
+   "executado": "",
+   "assunto": "Conselhos Regionais e Afins (Anuidade)",
+   "assunto_detalhado": "",
+   "grupo": "t06",
+   "tipo_caso": "Conselho profissional (CRECI 14ª Região) · execução fiscal extinta · apelação sem preparo · intimação para recolher em dobro",
+   "resultado": "Ato a proferir: decisão monocrática de não conhecimento da apelação (ID 402678457) por deserção (art. 1.007, § 4º, c/c art. 932, III, do CPC), se confirmado que não houve recolhimento em dobro depois do despacho ID 411048831 (13/11/2026) ‖ Proposta pelos precedentes: não conhecimento por deserção, na linha das monocráticas do Relator (M07252, M00222)",
+   "modelo": "",
+   "variacoes": [
+    "MONO",
+    "ALTA",
+    "CONF"
+   ],
+   "observacao": "Despacho de 13/11/2026 (ID 411048831) para recolher o preparo em dobro em 5 dias, publicado em 18/11/2026; o PJe anotou 'decorrido prazo' em 26/11 (prazo simples). Contado em dobro (art. 183 do CPC; feriado de 20/11), o prazo vai até 03/12/2026. Minutada em 30/11/2026. Não lançada no PJe.",
+   "peculiaridades": "",
+   "peculiaridades_relator": "",
+   "orientacao": "",
+   "equipe": {
+    "minuta": "",
+    "correcao": "",
+    "situacao": "A minutar"
+   },
+   "pecas": [],
+   "mpf": "",
+   "triagem": {
+    "ato": "Decisão monocrática de não conhecimento (deserção; artigo 932, III, do CPC)",
+    "monocratica": "Sim",
+    "tempestividade": "Não examinada (deserção)",
+    "preparo": "Não recolhido; intimação para recolher em dobro (ID 411048831)",
+    "representacao": "Advogado do conselho"
+   },
+   "ajustes": [],
+   "pendencias": [
+    "Assinar só depois de 03/12/2026: o prazo do conselho é em dobro (art. 183 do CPC) e só então se confirma a deserção. Conferir no PJe que não houve recolhimento em dobro."
+   ],
+   "minuta": true
+  },
+  {
+   "sessao": "",
+   "item": 242,
+   "processo": "5002860-03.2023.4.03.6000",
+   "recurso": "Apelação",
+   "partes": "CONSELHO REGIONAL DOS CORRETORES DE IMOVEIS 14 REGIAO x WALDINEY MOREIRA DO NASCIMENTO",
+   "exequente": "",
+   "executado": "",
+   "assunto": "Conselhos Regionais e Afins (Anuidade)",
+   "assunto_detalhado": "",
+   "grupo": "t06",
+   "tipo_caso": "Conselho profissional (CRECI 14ª Região) · execução fiscal extinta · apelação sem preparo · intimação para recolher em dobro",
+   "resultado": "Ato a proferir: decisão monocrática de não conhecimento da apelação (ID 403305660) por deserção (art. 1.007, § 4º, c/c art. 932, III, do CPC), se confirmado que não houve recolhimento em dobro depois do despacho ID 411048793 (13/11/2026) ‖ Proposta pelos precedentes: não conhecimento por deserção, na linha das monocráticas do Relator (M07252, M00222)",
+   "modelo": "",
+   "variacoes": [
+    "MONO",
+    "ALTA",
+    "CONF"
+   ],
+   "observacao": "Despacho de 13/11/2026 (ID 411048793) para recolher o preparo em dobro em 5 dias, publicado em 18/11/2026; o PJe anotou 'decorrido prazo' em 26/11 (prazo simples). Contado em dobro (art. 183 do CPC; feriado de 20/11), o prazo vai até 03/12/2026. Minutada em 30/11/2026. Não lançada no PJe.",
+   "peculiaridades": "",
+   "peculiaridades_relator": "",
+   "orientacao": "",
+   "equipe": {
+    "minuta": "",
+    "correcao": "",
+    "situacao": "A minutar"
+   },
+   "pecas": [],
+   "mpf": "",
+   "triagem": {
+    "ato": "Decisão monocrática de não conhecimento (deserção; artigo 932, III, do CPC)",
+    "monocratica": "Sim",
+    "tempestividade": "Não examinada (deserção)",
+    "preparo": "Não recolhido; intimação para recolher em dobro (ID 411048793)",
+    "representacao": "Advogado do conselho"
+   },
+   "ajustes": [],
+   "pendencias": [
+    "Assinar só depois de 03/12/2026: o prazo do conselho é em dobro (art. 183 do CPC) e só então se confirma a deserção. Conferir no PJe que não houve recolhimento em dobro."
+   ],
+   "minuta": true
+  },
+  {
+   "sessao": "",
+   "item": 243,
+   "processo": "5014999-37.2026.4.03.0000",
+   "recurso": "Agravo de instrumento",
+   "partes": "PAULO ROBERTO SILVA PINTO x FUNDACAO CESGRANRIO e UNIÃO FEDERAL",
+   "exequente": "",
+   "executado": "",
+   "assunto": "Concurso Público / Edital",
+   "assunto_detalhado": "",
+   "grupo": "t03",
+   "tipo_caso": "Concurso público (CNU, Bloco 4, Cesgranrio) · anulação de questões objetivas · tutela negada (Tema 485/STF)",
+   "resultado": "Ato a proferir: decisão monocrática de desprovimento do agravo de instrumento, pela decisão que indeferiu a tutela recursal (ID 384641814) e pelo Tema 485/STF",
+   "modelo": "",
+   "variacoes": [
+    "MONO",
+    "ALTA",
+    "CONF"
+   ],
+   "observacao": "Minutada em 30/11/2026 (desprovimento, art. 932 do CPC; padrão M00074-M00077 e Tema 485/STF). Não lançada no PJe.",
+   "peculiaridades": "",
+   "peculiaridades_relator": "",
+   "orientacao": "",
+   "equipe": {
+    "minuta": "",
+    "correcao": "",
+    "situacao": "A minutar"
+   },
+   "pecas": [],
+   "mpf": "",
+   "triagem": {
+    "ato": "Decisão monocrática de desprovimento do agravo de instrumento (artigo 932 do CPC)",
+    "monocratica": "Sim",
+    "tempestividade": "Tempestivo",
+    "preparo": "PagTesouro (Pix), pago em 25/05/2026, dia da interposição (ID 381009936)",
+    "representacao": "Advogado do agravante"
+   },
+   "ajustes": [],
+   "pendencias": [],
+   "minuta": true
+  },
+  {
+   "sessao": "",
+   "item": 244,
+   "processo": "5010033-31.2026.4.03.0000",
+   "recurso": "Agravo de instrumento",
+   "partes": "DOMINGOS SAVIO DE CARVALHO ARRUDA x FUNDACAO CESGRANRIO e UNIÃO FEDERAL",
+   "exequente": "",
+   "executado": "",
+   "assunto": "Concurso Público / Edital",
+   "assunto_detalhado": "",
+   "grupo": "t03",
+   "tipo_caso": "Concurso público (CNU, Bloco 4, Cesgranrio) · anulação de questões objetivas · tutela negada (Tema 485/STF)",
+   "resultado": "Ato a proferir: decisão monocrática de desprovimento do agravo de instrumento, pela decisão que indeferiu a tutela recursal (ID 377384022) e pelo Tema 485/STF",
+   "modelo": "",
+   "variacoes": [
+    "MONO",
+    "ALTA",
+    "CONF"
+   ],
+   "observacao": "Minutada em 30/11/2026 (desprovimento, art. 932 do CPC; padrão M00074-M00077 e Tema 485/STF). Não lançada no PJe.",
+   "peculiaridades": "",
+   "peculiaridades_relator": "",
+   "orientacao": "",
+   "equipe": {
+    "minuta": "",
+    "correcao": "",
+    "situacao": "A minutar"
+   },
+   "pecas": [],
+   "mpf": "",
+   "triagem": {
+    "ato": "Decisão monocrática de desprovimento do agravo de instrumento (artigo 932 do CPC)",
+    "monocratica": "Sim",
+    "tempestividade": "Tempestivo",
+    "preparo": "PagTesouro (cartão), pago em 14/04/2026, data do agravo (ID 380428500)",
+    "representacao": "Advogado do agravante"
+   },
+   "ajustes": [],
+   "pendencias": [],
+   "minuta": true
+  },
+  {
+   "sessao": "",
+   "item": 245,
+   "processo": "5000284-84.2026.4.03.0001",
+   "recurso": "Agravo de instrumento",
+   "partes": "ALENCAR JACAMO DOS REIS x FUNDACAO CESGRANRIO e UNIÃO FEDERAL",
+   "exequente": "",
+   "executado": "",
+   "assunto": "Concurso Público / Edital",
+   "assunto_detalhado": "",
+   "grupo": "t03",
+   "tipo_caso": "Concurso público (CNU, Bloco 4, Cesgranrio) · anulação de questões objetivas · tutela negada (Tema 485/STF; sem urgência)",
+   "resultado": "Ato a proferir: decisão monocrática de desprovimento do agravo de instrumento, pela decisão que indeferiu a tutela recursal (ID 386365631) e pelo Tema 485/STF",
+   "modelo": "",
+   "variacoes": [
+    "MONO",
+    "ALTA",
+    "CONF"
+   ],
+   "observacao": "Minutada em 30/11/2026 (desprovimento, art. 932 do CPC; padrão M00074-M00077 e Tema 485/STF). Não lançada no PJe.",
+   "peculiaridades": "",
+   "peculiaridades_relator": "",
+   "orientacao": "",
+   "equipe": {
+    "minuta": "",
+    "correcao": "",
+    "situacao": "A minutar"
+   },
+   "pecas": [],
+   "mpf": "",
+   "triagem": {
+    "ato": "Decisão monocrática de desprovimento do agravo de instrumento (artigo 932 do CPC)",
+    "monocratica": "Sim",
+    "tempestividade": "Tempestivo",
+    "preparo": "Gratuidade deferida na origem (ID 591276630 da origem), reconhecida na decisão ID 386365631",
+    "representacao": "Advogado do agravante"
+   },
+   "ajustes": [],
+   "pendencias": [],
+   "minuta": true
+  },
+  {
+   "sessao": "",
+   "item": 246,
+   "processo": "5000261-41.2026.4.03.0001",
+   "recurso": "Agravo de instrumento",
+   "partes": "VAGNO GOMES FREITAS x FUNDACAO GETULIO VARGAS e UNIÃO FEDERAL",
+   "exequente": "",
+   "executado": "",
+   "assunto": "Concurso Público / Edital",
+   "assunto_detalhado": "",
+   "grupo": "t03",
+   "tipo_caso": "Concurso público (CPNU 2025, Bloco 6, FGV) · prova discursiva · tutela negada (sem urgência; Tema 485/STF)",
+   "resultado": "Ato a proferir: decisão monocrática de desprovimento do agravo de instrumento, pela decisão que indeferiu a tutela recursal (ID 385458348) e pelo Tema 485/STF",
+   "modelo": "",
+   "variacoes": [
+    "MONO",
+    "ALTA",
+    "CONF"
+   ],
+   "observacao": "Minutada em 30/11/2026 (desprovimento, art. 932 do CPC; padrão M00074-M00077 e Tema 485/STF). Não lançada no PJe.",
+   "peculiaridades": "",
+   "peculiaridades_relator": "",
+   "orientacao": "",
+   "equipe": {
+    "minuta": "",
+    "correcao": "",
+    "situacao": "A minutar"
+   },
+   "pecas": [],
+   "mpf": "",
+   "triagem": {
+    "ato": "Decisão monocrática de desprovimento do agravo de instrumento (artigo 932 do CPC)",
+    "monocratica": "Sim",
+    "tempestividade": "Tempestivo",
+    "preparo": "PagTesouro no dia seguinte ao protocolo (IDs 385263614 e 385263615); aceito pelo critério do gabinete (30/11/2026)",
+    "representacao": "Advogado do agravante"
+   },
+   "ajustes": [],
+   "pendencias": [],
+   "minuta": true
+  },
+  {
+   "sessao": "",
+   "item": 247,
+   "processo": "5000096-92.2024.4.03.6005",
+   "recurso": "Apelação / Remessa necessária",
+   "partes": "INSTITUTO NACIONAL DE ESTUDOS E PESQUISAS EDUCACIONAIS ANISIO TEIXEIRA x GUILHERME DE FRANCA SILVA",
+   "exequente": "",
+   "executado": "",
+   "assunto": "Ensino Superior / Revalidação de diploma estrangeiro",
+   "assunto_detalhado": "",
+   "grupo": "t03",
+   "tipo_caso": "Revalida · diploma no ato da inscrição · IRDR 5016497-47.2021 (TRF3)",
+   "resultado": "Ato a proferir: decisão monocrática de desprovimento da apelação do INEP e da remessa oficial (IRDR 5016497-47.2021; art. 932, IV, c, do CPC) ‖ Proposta pelos precedentes: ApCiv 5001036-62.2021.4.03.6005 (05/10/2026)",
+   "modelo": "",
+   "variacoes": [
+    "MONO",
+    "ALTA",
+    "CONF"
+   ],
+   "observacao": "Mandado de segurança concedido; INEP isento de preparo. Minutada em 30/11/2026. Não lançada no PJe.",
+   "peculiaridades": "",
+   "peculiaridades_relator": "",
+   "orientacao": "",
+   "equipe": {
+    "minuta": "",
+    "correcao": "",
+    "situacao": "A minutar"
+   },
+   "pecas": [],
+   "mpf": "",
+   "triagem": {
+    "ato": "Decisão monocrática de desprovimento (artigo 932, IV, c, do CPC)",
+    "monocratica": "Sim",
+    "tempestividade": "Conferir no PJe",
+    "preparo": "Isento (autarquia)",
+    "representacao": "Procuradoria Federal"
+   },
+   "ajustes": [],
+   "pendencias": [
+    "Sentença em mandado de segurança: a remessa oficial foi incluída no dispositivo (art. 14, § 1º, da Lei 12.016/2009); conferir na autuação se o processo está cadastrado também como remessa"
+   ],
+   "minuta": true
+  },
+  {
+   "sessao": "",
+   "item": 248,
+   "processo": "5000138-78.2023.4.03.6005",
+   "recurso": "Apelação / Remessa necessária",
+   "partes": "INSTITUTO NACIONAL DE ESTUDOS E PESQUISAS EDUCACIONAIS ANISIO TEIXEIRA x JOAO HENRIQUE DIAS LUZ",
+   "exequente": "",
+   "executado": "",
+   "assunto": "Ensino Superior / Revalidação de diploma estrangeiro",
+   "assunto_detalhado": "",
+   "grupo": "t03",
+   "tipo_caso": "Revalida · diploma no ato da inscrição · IRDR 5016497-47.2021 (TRF3)",
+   "resultado": "Ato a proferir: decisão monocrática de desprovimento da apelação do INEP e da remessa oficial (IRDR 5016497-47.2021; art. 932, IV, c, do CPC) ‖ Proposta pelos precedentes: ApCiv 5001036-62.2021.4.03.6005 (05/10/2026)",
+   "modelo": "",
+   "variacoes": [
+    "MONO",
+    "ALTA",
+    "CONF"
+   ],
+   "observacao": "Mandado de segurança concedido; INEP isento de preparo. Minutada em 30/11/2026. Não lançada no PJe.",
+   "peculiaridades": "",
+   "peculiaridades_relator": "",
+   "orientacao": "",
+   "equipe": {
+    "minuta": "",
+    "correcao": "",
+    "situacao": "A minutar"
+   },
+   "pecas": [],
+   "mpf": "",
+   "triagem": {
+    "ato": "Decisão monocrática de desprovimento (artigo 932, IV, c, do CPC)",
+    "monocratica": "Sim",
+    "tempestividade": "Conferir no PJe",
+    "preparo": "Isento (autarquia)",
+    "representacao": "Procuradoria Federal"
+   },
+   "ajustes": [],
+   "pendencias": [
+    "Sentença em mandado de segurança: a remessa oficial foi incluída no dispositivo (art. 14, § 1º, da Lei 12.016/2009); conferir na autuação se o processo está cadastrado também como remessa"
+   ],
+   "minuta": true
+  },
+  {
+   "sessao": "",
+   "item": 249,
+   "processo": "5011486-61.2026.4.03.0000",
+   "recurso": "Agravo de instrumento",
+   "partes": "CAMILA CARDOSO BARBOSA x FUNDO NACIONAL DE DESENVOLVIMENTO DA EDUCACAO, UNIÃO FEDERAL e BANCO DO BRASIL SA",
+   "exequente": "",
+   "executado": "",
+   "assunto": "FIES",
+   "assunto_detalhado": "",
+   "grupo": "t01",
+   "tipo_caso": "FIES · carência estendida na residência médica · liminar negada em MS · sentença superveniente",
+   "resultado": "Ato a proferir: decisão monocrática que julga prejudicado o agravo (art. 932, III, do CPC), pela sentença denegatória no MS 5002304-93.2026.4.03.6000",
+   "modelo": "",
+   "variacoes": [
+    "MONO",
+    "ALTA",
+    "CONF"
+   ],
+   "observacao": "A sentença não está nos autos do agravo: consta da decisão do Relator na TutCautAnt 5000794-97.2026.4.03.0001 (17/11/2026). Minutada em 30/11/2026. Não lançada no PJe.",
+   "peculiaridades": "",
+   "peculiaridades_relator": "",
+   "orientacao": "",
+   "equipe": {
+    "minuta": "",
+    "correcao": "",
+    "situacao": "A minutar"
+   },
+   "pecas": [],
+   "mpf": "",
+   "triagem": {
+    "ato": "Decisão monocrática (prejudicado; artigo 932, III, do CPC)",
+    "monocratica": "Sim",
+    "tempestividade": "Não examinada (prejudicado)",
+    "preparo": "Gratuidade",
+    "representacao": "Advogada da agravante"
+   },
+   "ajustes": [],
+   "pendencias": [
+    "Conferir no PJe da origem o ID e a data da sentença do MS 5002304-93.2026.4.03.6000, se quiser citá-los no texto"
    ],
    "minuta": true
   }

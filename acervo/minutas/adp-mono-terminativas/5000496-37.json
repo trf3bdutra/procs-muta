@@ -1,0 +1,49 @@
+{
+ "schema": "gabcmt.minuta",
+ "versao": "1",
+ "lote": "adp-mono-terminativas",
+ "processo": "5000496-37.2023.4.03.6007",
+ "sessao": "",
+ "item": "",
+ "padrao": "",
+ "origem": "Minuta em lote (30/11/2026), artigo 932, III, do CPC (fato superveniente: quitação noticiada pelo exequente apelante, ID 370094492); conferida nos autos extraídos.",
+ "vigente": "v1",
+ "rotulo": "Decisão monocrática · prejudicada (pagamento noticiado pelo apelante)",
+ "registrado_por": "Bruno",
+ "atualizado_em": "2026-11-30",
+ "edicoes_na_versao": 0,
+ "versoes": [
+  {
+   "id": "v1",
+   "rotulo": "Decisão monocrática · prejudicada (pagamento noticiado pelo apelante)",
+   "por": "Bruno",
+   "em": "2026-11-30",
+   "origem": "Minuta em lote (30/11/2026), artigo 932, III, do CPC (fato superveniente: quitação noticiada pelo exequente apelante, ID 370094492); conferida nos autos extraídos.",
+   "paragrafos": {
+    "relatorio": 4,
+    "voto": 7,
+    "ementa": 0,
+    "acordao": 0
+   }
+  }
+ ],
+ "secoes": {
+  "relatorio": [
+   "Vistos.",
+   "Trata-se de apelação interposta pelo exequente (ID 338480546) à sentença que extinguiu a execução fiscal, sem resolução do mérito, por falta de interesse de agir, nos termos do Tema 1.184/STF (ID 338480545).",
+   "O exequente noticiou o pagamento do débito, juntando termo de acordo e relatório financeiro, e requereu a extinção do processo, nos termos dos artigos 156, I, do CTN e 924, II, do CPC (IDs 370094492, 370094498 e 370094503).",
+   "É o relatório."
+  ],
+  "voto": [
+   "DECIDO.",
+   "Diante da notícia, pelo próprio apelante, da quitação do débito executado (ID 370094492), resta esvaziado o objeto da apelação, que visava ao prosseguimento da execução fiscal para a cobrança do mesmo crédito, sendo nítida a superveniente perda de interesse recursal, tendo em vista não mais subsistir a utilidade do recurso.",
+   "O pedido de extinção pelo pagamento e as providências dele decorrentes devem ser apreciados pelo Juízo de origem.",
+   "Ante o exposto, com esteio no artigo 932, III, do CPC, julgo prejudicada a apelação.",
+   "Publique-se. Intime-se.",
+   "Com o trânsito em julgado, baixem-se os autos à origem.",
+   "Campo Grande, data da assinatura."
+  ],
+  "ementa": [],
+  "acordao": []
+ }
+}
