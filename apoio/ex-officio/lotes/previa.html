@@ -925,7 +925,7 @@ if(!window.__pjcpOn){window.__pjcpOn=1;
     const sel=getSelection();if(!sel||!sel.rangeCount||sel.isCollapsed)return;const r=sel.getRangeAt(0);
     const n=r.commonAncestorContainer,el=n.nodeType===1?n:n.parentElement;if(!el||!el.closest('.mdoc'))return;
     const box=document.createElement('div');box.appendChild(r.cloneContents());
-    if(!box.querySelector('p')){const pp=el.closest('p');if(pp){const q=pp.cloneNode(false);q.appendChild(r.cloneContents());box.innerHTML='';box.appendChild(q)}}
+    if(!box.querySelector('p')){const pp=el.closest('p');if(pp){let f=r.cloneContents();for(let x=el;x&&x!==pp;x=x.parentElement){const w=x.cloneNode(false);w.appendChild(f);f=w}const q=pp.cloneNode(false);q.appendChild(f);box.innerHTML='';box.appendChild(q)}}
     const c=pjEstilo(box);e.clipboardData.setData('text/html',c.h);e.clipboardData.setData('text/plain',c.t);e.preventDefault()});
 }
 /* movimentação processual sugerida para lançar no PJe com a decisão monocrática, a interlocutória ou o despacho
