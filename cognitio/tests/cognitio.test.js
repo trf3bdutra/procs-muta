@@ -366,4 +366,5 @@ test('ficha aberta em Monocráticas prioriza a aba Produção com as minutas',()
  assert.ok(i>=0&&j>i,'função de abertura da ficha ausente');
  assert.match(src,/const abaInicial=aba\|\|\(COG==='mono'\?'Produção':'Triagem'\)/);
  assert.match(src,/W\.CMTFicha\.abrir\(n,\{aba:abaInicial/);
+ assert.match(src,/const o=IDX\.get\(dg\(cnj\)\),n=o\?o\.cnj:cnj;/);
 });
