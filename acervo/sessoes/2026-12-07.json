@@ -3,7 +3,7 @@
  "versao": 1,
  "nome": "07/12/2026",
  "date": "2026-12-07",
- "atualizadoEm": "2026-11-30T21:04:13.700Z",
+ "atualizadoEm": "2026-11-30T21:08:56.181Z",
  "itens": [
   {
    "cnj": "5000899-21.2023.4.03.6002",
@@ -2341,7 +2341,7 @@
    "julgamento": "",
    "resultado": "",
    "dataMinuta": "",
-   "dataCorrecao": "",
+   "dataCorrecao": "2026-11-30",
    "dataLiberacao": "",
    "obs": "",
    "ctl": {
@@ -2454,7 +2454,7 @@
      }
     },
     "editadoPor": "Bruno",
-    "editadoEm": "2026-11-21T03:35:15.953Z",
+    "editadoEm": "2026-11-30T21:08:56.181Z",
     "lote": {
      "id": "2886",
      "item": 39,
