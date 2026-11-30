@@ -1,0 +1,57 @@
+{
+ "schema": "gabcmt.minuta",
+ "versao": "1",
+ "lote": "2886",
+ "processo": "5001686-90.2022.4.03.6000",
+ "sessao": "2026-12-07",
+ "item": "39",
+ "versao_id": "v1",
+ "rotulo": "Minuta · ilegitimidade ativa (MS coletivo SINPRF/MS, ingresso em 1999)",
+ "registrado_por": "Bruno",
+ "registrado_em": "2026-11-30",
+ "origem": "Minuta redigida no gabinete (30/11/2026), sem modelo na tabela vigente. MPF: cumprimento de sentença, sem intervenção obrigatória e sem parecer pendente. Base: ApCiv 5000880-55.2022.4.03.6000 (Rel. Des. Fed. JEAN MARCOS, j. 04/11/2026), caso idêntico (PRF que ingressou em junho de 1999), e AgInt no REsp 2.018.897 (STJ). Pendências: (1) na mesma sessão de 04/11/2026, a Turma reconheceu a legitimidade de exequente fora do rol que ingressou depois (ApCiv 5001645-26.2022, Rel. Des. Fed. JEAN MARCOS, parcial provimento com apuração): confirmar com o Relator a linha a seguir; (2) o resultado parcial (só para afastar o art. 924, I) é inferência do resultado “deu parcial provimento” do 5000880-55, cuja ementa não explicita o ponto: conferir o voto; (3) conferir o texto da ementa do 5000880-55 no DJEN.",
+ "padrao": "",
+ "secoes": {
+  "relatorio": [
+   "Trata-se de apelação à sentença (ID 358530999) que, em cumprimento individual da sentença coletiva proferida no Mandado de Segurança 0002404-81.1999.4.03.6000, impetrado pelo Sindicato dos Policiais Rodoviários Federais no Estado de Mato Grosso do Sul (SINPRF/MS) para assegurar aos substituídos o reajuste de 28,86% (Leis 8.622/1993 e 8.627/1993), promovido por policial rodoviário federal que ingressou no cargo em junho de 1999, rejeitou a preliminar de inépcia da inicial, mas acolheu a impugnação da União para reconhecer a ilegitimidade ativa do exequente, por não constar do rol de substituídos que instruiu a impetração nem integrar, à época, a Classe D, padrões I, II e III, e a insubsistência do título, em razão do pagamento administrativo do reajuste a partir de julho de 1998 e da absorção de eventual resíduo na vigência da MP 305/2006, extinguindo o feito com fundamento nos artigos 924, I, e 485, VI, do CPC, com honorários advocatícios de 10% sobre o valor executado.",
+   "Os embargos de declaração do exequente (ID 358531000) foram rejeitados (ID 358531003).",
+   "Apelou o exequente (ID 358531004), com recolhimento do preparo, alegando, em suma, que: (1) o sindicato atua como substituto processual de toda a categoria, independentemente de autorização expressa ou de relação nominal de filiados, pelo que tem legitimidade para executar o título, ainda que não conste do rol que instruiu a inicial; e (2) não houve pagamento administrativo do reajuste, e o resíduo de 28,86% permanece devido mesmo após a Lei 11.358/2006, com pagamento de parcela complementar para preservar a irredutibilidade de vencimentos, requerendo a reforma da sentença e a elaboração dos cálculos pela contadoria.",
+   "Houve contrarrazões pela União (ID 358531008), sustentando que o próprio sindicato limitou a impetração aos substituídos relacionados na inicial, assim como o fez a decisão exequenda, o que distingue a hipótese da legitimidade ampla dos sindicatos.",
+   "É o relatório."
+  ],
+  "voto": [
+   "O Desembargador Federal Carlos Muta (Relator):",
+   "Senhores Desembargadores, o cumprimento de sentença funda-se no título formado no Mandado de Segurança 0002404-81.1999.4.03.6000, impetrado em 27/04/1999 pelo SINPRF/MS “em favor de seus substituídos, todos servidores públicos ativos (relação nominal em anexo)”, integrantes da Classe D, padrões I, II e III, sob o fundamento de que teriam sido excluídos da extensão do reajuste de 28,86% promovida pela MP 1.704/1998, com a relação dos servidores prejudicados juntada à inicial.",
+   "A decisão exequenda, proferida nesta Corte, deu provimento à apelação do impetrante para “assegurar aos seus substituídos o direito às diferenças vindicadas”, com compensação dos percentuais já percebidos e dos valores pagos administrativamente, e efeitos patrimoniais a partir da impetração, como próprio da via mandamental.",
+   "Os sindicatos detêm legitimidade para atuar como substitutos processuais de toda a categoria, independentemente de autorização expressa ou de relação nominal (artigo 8º, III, da CF), mas a extensão subjetiva da coisa julgada é definida pelo pedido e pelo título executivo judicial. Se a própria entidade delimitou a impetração aos substituídos relacionados na inicial e o título lhes assegurou o direito, nos limites do pedido (artigos 141, 492 e 502 do CPC), não cabe ampliar, na execução, o alcance subjetivo da coisa julgada a quem não integrou a relação processual.",
+   "Neste sentido, a jurisprudência do Superior Tribunal de Justiça distingue a legitimidade ampla do sindicato da hipótese em que a inicial limita a abrangência do pedido, relacionando expressamente os substituídos, caso em que o servidor não mencionado não é alcançado pelo título formado na ação coletiva (AgInt no REsp 2.018.897, Rel. Min. FRANCISCO FALCÃO, DJe de 31/03/2023).",
+   "No caso, o exequente não consta da relação nominal que instruiu a impetração e ingressou no cargo em junho de 1999, depois do ajuizamento do mandado de segurança, conforme reconhecido na sentença e não contestado na apelação. Não integrava, portanto, o grupo de substituídos na data da impetração, nem era servidor quando editada a MP 1.704/1998, cuja exclusão motivou o pedido, e o trânsito em julgado do título em 2017 não amplia seu alcance subjetivo.",
+   "Em caso idêntico, de policial rodoviário federal que ingressou no cargo em junho de 1999 e pretendia executar o mesmo título, assim decidiu a Turma:",
+   "ApCiv 5000880-55.2022.4.03.6000, Rel. Des. Fed. JEAN MARCOS, j. em 04/11/2026: “DIREITO ADMINISTRATIVO E PROCESSUAL CIVIL. CUMPRIMENTO INDIVIDUAL DE SENTENÇA COLETIVA. SERVIDOR PÚBLICO FEDERAL. POLICIAL RODOVIÁRIO FEDERAL. REAJUSTE DE 28,86%. LIMITES SUBJETIVOS DA COISA JULGADA. ILEGITIMIDADE ATIVA. [...] A coisa julgada deve observar os limites subjetivos do título executivo judicial, especialmente quando a petição inicial da ação coletiva delimita expressamente o grupo de beneficiários. Nessa hipótese, a execução individual restringe-se aos substituídos abrangidos pela demanda originária, não podendo alcançar terceiros estranhos à relação processual. O exequente ingressou no serviço público federal em junho de 1999, posteriormente ao ajuizamento da ação coletiva, e não integrava o grupo de servidores contemplados pelo título judicial, relativo aos integrantes da Classe D, padrões I, II e III, empossados a partir de julho de 1994. Por isso, o trânsito em julgado da decisão coletiva em 2017 não amplia o alcance subjetivo do título nem confere legitimidade ao exequente para executá-lo. [...]”",
+   "Reconhecida a ilegitimidade ativa, a sentença não poderia, contudo, declarar a insubsistência da obrigação e extinguir o feito também com fundamento no artigo 924, I, do CPC. A ausência de título em favor do exequente impede o exame da existência e da extensão do crédito, que só interessa aos substituídos, de modo que a extinção deve fundar-se apenas no artigo 485, VI, do CPC, sem resolução do mérito, ficando prejudicada a alegação de subsistência do resíduo após a MP 305/2006, convertida na Lei 11.358/2006.",
+   "Mantida a verba honorária fixada na sentença, que decorre da sucumbência do exequente na impugnação, é incabível a majoração em grau recursal, diante do provimento parcial da apelação (artigo 85, § 11, do CPC e Tema 1.059/STJ).",
+   "Ante o exposto, dou parcial provimento à apelação apenas para afastar a resolução do mérito, mantida a extinção do cumprimento de sentença, sem resolução do mérito, por ilegitimidade ativa (artigo 485, VI, do CPC).",
+   "É como voto."
+  ],
+  "ementa": [
+   "DIREITO PROCESSUAL CIVIL. ADMINISTRATIVO. CUMPRIMENTO INDIVIDUAL DE SENTENÇA COLETIVA. MANDADO DE SEGURANÇA COLETIVO. REAJUSTE DE 28,86%. POLICIAL RODOVIÁRIO FEDERAL. RELAÇÃO NOMINAL DE SUBSTITUÍDOS. LIMITES SUBJETIVOS DA COISA JULGADA. ILEGITIMIDADE ATIVA. EXTINÇÃO SEM RESOLUÇÃO DO MÉRITO. APELAÇÃO PARCIALMENTE PROVIDA.",
+   "I. CASO EM EXAME",
+   "1. Em cumprimento individual do título formado no MS coletivo 0002404-81.1999.4.03.6000 (28,86%), por policial rodoviário federal que ingressou no cargo em junho de 1999, a sentença reconheceu a ilegitimidade ativa e a insubsistência da obrigação.",
+   "II. QUESTÃO EM DISCUSSÃO",
+   "2. Há duas questões em discussão: (i) saber se o exequente, não relacionado na impetração, tem legitimidade para executar o título; e (ii) saber se subsiste resíduo do reajuste após a MP 305/2006.",
+   "III. RAZÕES DE DECIDIR",
+   "3. A legitimidade ampla do sindicato não afasta os limites subjetivos da coisa julgada, quando a própria inicial delimita os substituídos em relação nominal e o título lhes assegura o direito, nos limites do pedido.",
+   "4. O exequente não consta da relação nominal e ingressou no cargo após a impetração, não integrando o grupo de substituídos, e o trânsito em julgado do título não amplia seu alcance subjetivo.",
+   "5. Reconhecida a ilegitimidade ativa, é inviável o exame da existência do crédito, e a extinção deve fundar-se apenas no artigo 485, VI, do CPC, prejudicada a alegação de resíduo após a MP 305/2006.",
+   "6. Provida parcialmente a apelação, é incabível a majoração de honorários em grau recursal (Tema 1.059/STJ).",
+   "IV. DISPOSITIVO",
+   "7. Apelação parcialmente provida.",
+   "__________",
+   "Dispositivos relevantes citados: CF, artigo 8º, III; CPC, artigos 85, § 11, 141, 485, VI, 492, 502 e 924, I; MP 1.704/1998; e MP 305/2006 e Lei 11.358/2006.",
+   "Jurisprudência relevante citada: STJ, AgInt no REsp 2.018.897, Rel. Min. FRANCISCO FALCÃO, DJe 31/03/2023; STJ, Tema 1.059; e TRF3, ApCiv 5000880-55.2022.4.03.6000, Rel. Des. Fed. JEAN MARCOS, j. 04/11/2026."
+  ],
+  "acordao": [
+   "Deu parcial provimento à apelação."
+  ]
+ }
+}

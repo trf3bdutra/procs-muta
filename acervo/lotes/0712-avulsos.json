@@ -438,7 +438,7 @@
    "pendencias": [
     "Definir com o Relator o peso da prova da falha do sistema"
    ],
-   "minuta": false,
+   "minuta": true,
    "autos": {
     "extraido_em": "2026-11-19",
     "total": 39,
