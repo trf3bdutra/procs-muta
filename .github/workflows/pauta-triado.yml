@@ -1,0 +1,39 @@
+name: Pauta · triado automático
+# Processo incluído em pauta oficial (acervo/sessoes/AAAA-MM-DD.json › itens) passa a "Triado" na ficha, com destino
+# "Sessão" se estiver vazio (scripts/triagem/pauta_triado.py). Não altera "A reconferir" nem destino já registrado.
+# Commits deste fluxo (GITHUB_TOKEN) não disparam fluxos de novo.
+on:
+  push:
+    branches: [main]
+    paths: ["acervo/sessoes/*.json"]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: pauta-triado
+  cancel-in-progress: false
+jobs:
+  triado:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+        with: { ref: main }
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - name: Testes
+        run: python3 -m unittest scripts/triagem/test_pauta_triado.py -v
+      - name: Marca os pautados e grava
+        run: |
+          git config user.name 'pauta-triado[bot]'
+          git config user.email 'pauta-triado[bot]@users.noreply.github.com'
+          for tentativa in 1 2 3 4; do
+            git fetch -q origin main && git reset -q --hard origin/main
+            python3 scripts/triagem/pauta_triado.py
+            if [ -z "$(git status --porcelain acervo/operacional.json)" ]; then echo 'Nada a marcar.'; exit 0; fi
+            git add acervo/operacional.json
+            git commit -q -m "Ficha: processos em pauta oficial marcados como triados"
+            git push -q origin HEAD:main && exit 0
+            sleep $((tentativa*5))
+          done
+          exit 1
