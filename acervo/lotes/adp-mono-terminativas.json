@@ -22826,6 +22826,72 @@
    "ajustes": [],
    "pendencias": [],
    "minuta": true
+  },
+  {
+   "sessao": "",
+   "item": 292,
+   "processo": "5000294-95.2025.4.03.6005",
+   "recurso": "Apelação cível",
+   "partes": "",
+   "exequente": "",
+   "executado": "",
+   "assunto": "Perdimento de veículo · MS denegado · preparo",
+   "assunto_detalhado": "",
+   "grupo": "",
+   "tipo_caso": "",
+   "resultado": "",
+   "modelo": "",
+   "variacoes": [
+    "MONO",
+    "PJE"
+   ],
+   "observacao": "Pulada em 30/11/2026: preparo por comprovante bancário de 02/12/2025, sem o comprovante do Tesouro exigido no despacho ID 402941054; a apelante pede verificação administrativa ou prazo complementar (IDs 403508136 e 405377590). Pelo critério do gabinete o pagamento fora do PagTesouro é aceito, mas o mérito (perdimento de veículo de terceiro, boa-fé e reincidência apontada pela autoridade) é de fato e sem tese vinculante. Fica para o Relator. Obs.: o AI 5000294-34 (home care) não está na tarefa Minutar; a minuta feita para ele foi desfeita.",
+   "peculiaridades": "",
+   "peculiaridades_relator": "",
+   "orientacao": "",
+   "equipe": {
+    "minuta": "",
+    "correcao": "",
+    "situacao": "A minutar"
+   },
+   "mpf": "",
+   "triagem": {},
+   "ajustes": [],
+   "pendencias": [],
+   "minuta": false
+  },
+  {
+   "sessao": "",
+   "item": 293,
+   "processo": "5005023-19.2024.4.03.6000",
+   "recurso": "Apelação cível",
+   "partes": "",
+   "exequente": "",
+   "executado": "",
+   "assunto": "Contribuição patronal, SAT/RAT e terceiros · IRRF e contribuição do empregado (Tema 1.174/STJ)",
+   "assunto_detalhado": "",
+   "grupo": "t13",
+   "tipo_caso": "Mandado de segurança denegado · contribuições sobre folha · Tema 1.174/STJ",
+   "resultado": "Ato a proferir: decisão monocrática de desprovimento da apelação da impetrante (Tema 1.174/STJ; Tema 1.221/STF; sem nulidade nem sobrestamento)",
+   "modelo": "",
+   "variacoes": [
+    "MONO",
+    "PJE"
+   ],
+   "observacao": "Minutada em 30/11/2026 para lançamento no PJe (pedido do dutra).",
+   "peculiaridades": "",
+   "peculiaridades_relator": "",
+   "orientacao": "",
+   "equipe": {
+    "minuta": "",
+    "correcao": "",
+    "situacao": "A minutar"
+   },
+   "mpf": "",
+   "triagem": {},
+   "ajustes": [],
+   "pendencias": [],
+   "minuta": true
   }
  ]
 }
