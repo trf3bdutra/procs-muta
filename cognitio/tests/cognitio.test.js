@@ -360,3 +360,10 @@ test('Triagem distingue A triar, Em análise, Triado e A reconferir sem ampliar 
  assert.doesNotMatch(html,/key==='triagem\\.Status da triagem'\\?cogTriStatusUi\\(o\\)/,'situação derivada não pode virar opção persistida no seletor da ficha');
  assert.match(html,/\['triar','em_analise','reconferir'\]\.includes\(TRI_SUBABA\)/);
 });
+
+test('ficha aberta em Monocráticas prioriza a aba Produção com as minutas',()=>{
+ const i=html.indexOf('function fichaDe(cnj,aba)'),j=html.indexOf('/* a ficha atual do processo',i),src=html.slice(i,j);
+ assert.ok(i>=0&&j>i,'função de abertura da ficha ausente');
+ assert.match(src,/const abaInicial=aba\|\|\(COG==='mono'\?'Produção':'Triagem'\)/);
+ assert.match(src,/W\.CMTFicha\.abrir\(n,\{aba:abaInicial/);
+});
