@@ -69,7 +69,7 @@ test('a ficha consulta as minutas de um processo em todas as coleções pelo pre
   await comHandler(amb, async run => {
     const r = await run('GET', { processo: P, minutas: '1' });
     assert.equal(r.code, 200, JSON.stringify(r.body));
-    assert.equal(r.body.processo, P.replace(/\\D/g, ''));
+    assert.equal(r.body.processo, P.replace(/\D/g, ''));
     assert.equal(r.body.minutas.length, 1);
     assert.equal(r.body.minutas[0].id, 'acorrigir');
     assert.equal(r.body.minutas[0].vigente, 'v1');
