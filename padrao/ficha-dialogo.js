@@ -163,7 +163,7 @@ function ensureHost() {
 }
 function abrir(cnj, ad) {
   ensureHost();
-  ST.ad = ad || ST.ad || {}; ST.cnj = cnjFmt(cnj); ST.d = null; ST.minutaFicha = null; ST.err = ''; ST.edit = false; ST.draft = {}; ST.busy = false; ST.view = 'ficha'; ST.mostra = {}; ST.histAll = false; ST.obsEd = false; ST.obsTx = ''; descartarTeor();
+  ST.ad = ad || ST.ad || {}; ST.cnj = cnjFmt(cnj); ST.d = null; ST.minutaFicha = null; ST.minutaComparacao = null; ST.err = ''; ST.edit = false; ST.draft = {}; ST.busy = false; ST.view = 'ficha'; ST.mostra = {}; ST.histAll = false; ST.obsEd = false; ST.obsTx = ''; descartarTeor();
   ST.tab = tabNorm((ad && ad.aba) || 'resumo'); ST.vz = {};
   host.classList.add('on'); host.setAttribute('aria-hidden', 'false'); doc.documentElement.classList.add('cmt-fx-open');
   doc.addEventListener('keydown', onKey, true);
@@ -464,9 +464,15 @@ function minutasFicha() {
  if (!L.length) return card('Minutas do processo', '<p class="fx-dim">Nenhuma minuta vinculada foi localizada nas coleções e séries deste processo.</p><p class="fx-note">As minutas registradas no Cortex passam a aparecer aqui automaticamente pelo número CNJ.</p>');
  var h = L.map(function (m) {
    var vs = (m.versoes || []).slice().reverse(), sel = atual && atual.id === m.id, texto = sel ? (atual.loading ? '<p class="fx-note">Carregando versão…</p>' : atual.erro ? '<p class="fx-alert-p">' + E(atual.erro) + '</p>' : atual.dados ? '<div class="fx-minuta-texto">' + Object.keys(atual.dados.secoes || {}).map(function (k) { var arr = atual.dados.secoes[k] || []; return arr.length ? '<section><b>' + E(({relatorio:'Relatório',voto:'Voto',ementa:'Ementa',acordao:'Acórdão'}[k] || k)) + '</b>' + arr.map(function (p) { return '<p>' + E(p) + '</p>'; }).join('') + '</section>' : ''; }).join('') + '</div>' : '') : '';
-   var botoes = '<button type="button" class="fx-pill fx-mini" data-fx-minuta-v="vigente" data-fx-minuta-id="' + E(m.id) + '">' + (m.vigente ? 'Abrir vigente · ' + E(m.vigente) : 'Abrir minuta atual') + '</button>' + (!ST.d.minutasRelator ? vs.map(function (v) { return '<button type="button" class="fx-pill fx-mini' + (m.vigente === v.id ? ' is-on' : '') + '" data-fx-minuta-v="' + E(v.id) + '" data-fx-minuta-id="' + E(m.id) + '"' + (m.vigente === v.id ? ' aria-label="Versão vigente"' : '') + '>' + E(v.id) + (v.final ? ' · final' : '') + (v.pje ? ' · PJe' : '') + (m.vigente === v.id ? ' · vigente' : '') + '</button>'; }).join('') : '');
+   var botoes = '<button type="button" class="fx-pill fx-mini" data-fx-minuta-v="vigente" data-fx-minuta-id="' + E(m.id) + '">' + (m.vigente ? 'Abrir vigente · ' + E(m.vigente) : 'Abrir minuta atual') + '</button>' + (!ST.d.minutasRelator ? vs.map(function (v) { return '<span class="fx-minuta-vitem"><button type="button" class="fx-pill fx-mini' + (m.vigente === v.id ? ' is-on' : '') + '" data-fx-minuta-v="' + E(v.id) + '" data-fx-minuta-id="' + E(m.id) + '">' + E(v.id) + (v.final ? ' · final' : '') + (v.pje ? ' · PJe' : '') + (m.vigente === v.id ? ' · vigente' : '') + '</button>' + (m.vigente && m.vigente !== v.id ? '<button type="button" class="fx-pill fx-mini" data-fx-minuta-comp="' + E(v.id) + '" data-fx-minuta-id="' + E(m.id) + '">Comparar com vigente</button>' : '') + '</span>'; }).join('') : '');
+   if (sel && atual.dados && !atual.erro) texto = '<div class="fx-minuta-acoes"><button type="button" class="fx-pill fx-mini" data-fx-minuta-copy="1">Copiar texto da versão aberta</button></div>' + texto;
    return '<details class="fx-subgrupo fx-minuta-item"' + (sel ? ' open' : '') + '><summary><b>' + E(m.rotulo || m.titulo) + '</b><span class="fx-grow"></span><small>' + E(m.tipo || '') + (m.atualizado_em ? ' · ' + E(brD(iso(m.atualizado_em) || m.atualizado_em) || m.atualizado_em) : '') + '</small></summary><div class="fx-minuta-meta"><span>' + E(m.titulo) + '</span>' + (m.grupo ? '<span>Grupo: ' + E(m.grupo) + '</span>' : '') + (m.origem ? '<span>Origem: ' + E(m.origem) + '</span>' : '') + '</div><div class="fx-minuta-versoes">' + botoes + '</div>' + texto + '</details>';
  }).join('');
+ var cmp = ST.minutaComparacao && ST.minutaComparacao.id ? ST.minutaComparacao : null;
+ if (cmp) {
+   var sec = function (d) { return Object.keys(d && d.secoes || {}).map(function (k) { var a = d.secoes[k] || []; return a.length ? '<section><b>' + E(({relatorio:'Relatório',voto:'Voto',ementa:'Ementa',acordao:'Acórdão'}[k] || k)) + '</b>' + a.map(function (p) { return '<p>' + E(p) + '</p>'; }).join('') + '</section>' : ''; }).join(''); };
+   h += '<section class="fx-card fx-minuta-comparacao"><h4>Comparação de versões <span class="fx-grow"></span><button type="button" class="fx-pill fx-mini" data-fx-minuta-comp-fechar="1">Fechar comparação</button></h4>' + (cmp.loading ? '<p class="fx-note">Carregando as duas versões…</p>' : cmp.erro ? '<p class="fx-alert-p">' + E(cmp.erro) + '</p>' : '<div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px"><div><b>Versão ' + E(cmp.versao) + '</b><div class="fx-minuta-texto">' + sec(cmp.anterior) + '</div></div><div><b>Versão vigente · ' + E(cmp.vigente && cmp.vigente.versao || '') + '</b><div class="fx-minuta-texto">' + sec(cmp.vigente) + '</div></div></div>') + '</section>';
+ }
  return card('Minutas do processo', '<p class="fx-note">' + L.length + ' registro(s) encontrado(s) em lotes e séries do Cognitio. O histórico original permanece preservado no repositório.</p>' + h, { nota: L.length + ' vínculo(s)' });
 }
 function devolutivasFicha(){
@@ -963,6 +969,20 @@ function onClick(ev) {
   var t = ev.target.closest('[data-fx],[data-fx-tab],[data-fx-vz],[data-fx-inc],[data-fx-ir],[data-fx-tba],[data-fx-tbx],[data-fx-confdest]'); if (!t) return;
   if (t.hasAttribute('data-fx-confdest')) { var dv = t.getAttribute('data-fx-confdest'); if (ST.edit) { ST.draft['producao.Destino'] = dv; render(); } else gravar({ 'producao.Destino': dv }, dv === 'Monocrática' ? 'Destino confirmado: decisão monocrática.' : dv === 'Sessão' ? 'Destino confirmado: sessão.' : 'Destino desfeito: volta a definir na triagem.').catch(function () {}); return; }
   if (t.hasAttribute('data-fx-vz')) { var gz = t.getAttribute('data-fx-vz'); if (gz === '*') ST.vzTodos = !ST.vzTodos; else ST.vz[gz] = !ST.vz[gz]; render(); return; }
+  if (t.hasAttribute('data-fx-minuta-comp-fechar')) { ST.minutaComparacao = null; render(); return; }
+  if (t.hasAttribute('data-fx-minuta-copy')) {
+    var aberto = ST.minutaFicha && ST.minutaFicha.dados, secoesCopiar = aberto && aberto.secoes || {}, txtCopiar = Object.keys(secoesCopiar).map(function (k) { return (k.toUpperCase() + '\\n' + (secoesCopiar[k] || []).join('\\n\\n')); }).filter(Boolean).join('\\n\\n');
+    if (!txtCopiar) return avisar('A versão aberta não contém texto para copiar.', 'warn');
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(txtCopiar).then(function () { avisar('Texto da minuta copiado.', 'ok'); }, function () { avisar('Não foi possível copiar o texto.', 'err'); }); else avisar('A área de transferência não está disponível neste navegador.', 'warn');
+    return;
+  }
+  if (t.hasAttribute('data-fx-minuta-comp')) {
+    var cid = t.getAttribute('data-fx-minuta-id'), cv = t.getAttribute('data-fx-minuta-comp');
+    ST.minutaComparacao = { id: cid, versao: cv, loading: true }; render();
+    var base = '/api/painel?lote=1&id=' + encodeURIComponent(cid) + '&minuta=' + encodeURIComponent(dg(ST.cnj).slice(0, 10));
+    Promise.all([fetch(base + '&versao=' + encodeURIComponent(cv), { credentials: 'same-origin', cache: 'no-store' }), fetch(base, { credentials: 'same-origin', cache: 'no-store' })]).then(function (rs) { return Promise.all(rs.map(function (r) { return r.json().then(function (j) { if (!r.ok) throw new Error(j.erro || ('HTTP ' + r.status)); return j; }); })); }).then(function (ds) { if (!ST.minutaComparacao || ST.minutaComparacao.id !== cid) return; ST.minutaComparacao = { id: cid, versao: cv, anterior: ds[0], vigente: Object.assign({ versao: (ST.d.minutas || []).filter(function (x) { return x.id === cid; })[0].vigente }, ds[1]) }; render(); }).catch(function (e) { if (!ST.minutaComparacao || ST.minutaComparacao.id !== cid) return; ST.minutaComparacao = { id: cid, versao: cv, erro: e.message || 'Falha na comparação.' }; render(); });
+    return;
+  }
   if (t.hasAttribute('data-fx-minuta-v')) {
     var mid = t.getAttribute('data-fx-minuta-id'), ver = t.getAttribute('data-fx-minuta-v'), item = (ST.d && ST.d.minutas || []).filter(function (x) { return x.id === mid; })[0];
     if (!item) return;
