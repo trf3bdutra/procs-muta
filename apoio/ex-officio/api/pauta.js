@@ -85,9 +85,11 @@ module.exports = async (req, res) => {
   /* a ficha do processo também abre, só para leitura, pelo link próprio do painel do Desembargador (chave CMT_CHAVE) */
   const pelaChave = req.query.ficha && req.method === 'GET' && !L.quem(req) && require('./_cmt').porChave(req);
   /* e pelo link de consulta do Cognitio (cookie cmt_cons): só a leitura da ficha de um processo */
-  const consulta = !pelaChave && req.query.ficha && req.method === 'GET' && !L.quem(req) ? await L.quemConsulta(req).catch(() => null) : null;
+  const consulta = !pelaChave && req.method === 'GET' && (req.query.ficha || (req.query.mono && req.query.integracao)) && !L.quem(req) ? await L.quemConsulta(req).catch(() => null) : null;
   const u = pelaChave ? (process.env.CMT_RELATOR || 'CM') : consulta ? consulta.usuario : L.exigir(req, res); if (!u) return;
-  if (consulta) return FICHA(req, res, u);
+  if (consulta && req.query.ficha) return FICHA(req, res, u);
+  if (consulta && req.query.mono && req.query.integracao && req.method === 'GET') return require('./_mono')(req, res, u);
+  if (consulta) return res.status(403).json({ erro: 'A consulta permite apenas leitura da ficha e da sincronização de monocráticas.' });
   if (req.query.mono) return require('./_mono')(req, res, u);
   if (req.query.fichas) return FICHA.resumos(req, res, u);
   if (req.query.etiquetas) return FICHA.etiquetasGab(req, res, u);

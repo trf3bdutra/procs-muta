@@ -90,20 +90,31 @@ test('ponte no Cognitio: a consulta lê pelo GitHub e não grava', async () => {
   } finally { restaura(); }
 });
 
-test('pauta: a consulta abre a ficha só para ler; gravar continua exigindo o login do Office', async () => {
+test('pauta: a consulta lê ficha e sincronização mínima; gravação e endpoint completo continuam bloqueados', async () => {
   const { L, restaura } = carregar();
   try {
     const r0 = resposta(); L.emitirConsulta(r0, 'Maria', 1, 30); const cookie = cookieDe(r0);
-    const fp = api('_ficha.js'), salvo = require.cache[fp];
-    let chamou = null; require.cache[fp] = { id: fp, filename: fp, loaded: true, exports: Object.assign(async (req, res, u) => { chamou = u; return res.status(200).json({ ok: true }); }, { resumos: async () => {}, etiquetasGab: async () => {} }) };
+    const fp = api('_ficha.js'), mp = api('_mono.js'), salvo = require.cache[fp], salvoMono = require.cache[mp];
+    let chamou = null, chamouMono = null;
+    require.cache[fp] = { id: fp, filename: fp, loaded: true, exports: Object.assign(async (req, res, u) => { chamou = u; return res.status(200).json({ ok: true }); }, { resumos: async () => {}, etiquetasGab: async () => {} }) };
+    require.cache[mp] = { id: mp, filename: mp, loaded: true, exports: async (req, res, u) => { chamouMono = u; return res.status(200).json({ mono: true, itens: [], retiradas: [] }); } };
     try {
       const P = require(api('pauta.js'));
       let r = resposta(); await P({ query: { ficha: '5000187-84.2026.4.03.0001' }, method: 'GET', headers: { cookie } }, r);
       assert.strictEqual(r.code, 200); assert.strictEqual(chamou, 'Consulta · Maria');
       chamou = null; r = resposta(); await P({ query: { ficha: '1' }, method: 'POST', body: {}, headers: { cookie } }, r);
       assert.strictEqual(r.code, 401); assert.strictEqual(chamou, null);
+      r = resposta(); await P({ query: { mono: '1', integracao: '1' }, method: 'GET', headers: { cookie } }, r);
+      assert.strictEqual(r.code, 200); assert.strictEqual(chamouMono, 'Consulta · Maria');
+      chamouMono = null; r = resposta(); await P({ query: { mono: '1' }, method: 'GET', headers: { cookie } }, r);
+      assert.strictEqual(r.code, 401); assert.strictEqual(chamouMono, null, 'consulta não recebe o payload completo do Ex Officio');
+      r = resposta(); await P({ query: { mono: '1', integracao: '1' }, method: 'POST', body: {}, headers: { cookie } }, r);
+      assert.strictEqual(r.code, 401); assert.strictEqual(chamouMono, null, 'consulta não pode gravar pela rota de integração');
       r = resposta(); await P({ query: { ficha: '1', chegadas: '1' }, method: 'GET', headers: { cookie } }, r);
-      assert.strictEqual(chamou, 'Consulta · Maria', 'a consulta vai direto à leitura da ficha, sem outras rotas');
-    } finally { if (salvo) require.cache[fp] = salvo; else delete require.cache[fp]; }
+      assert.strictEqual(r.code, 200); assert.strictEqual(chamou, 'Consulta · Maria', 'a consulta continua restrita à leitura da ficha');
+    } finally {
+      if (salvo) require.cache[fp] = salvo; else delete require.cache[fp];
+      if (salvoMono) require.cache[mp] = salvoMono; else delete require.cache[mp];
+    }
   } finally { restaura(); }
 });

@@ -47,16 +47,67 @@ function item(r) {
   ctl.editadoPor = c['Monocrática - Atualizado por'] || ''; ctl.editadoEm = c['Monocrática - Atualizado em'] || '';
   return { cnj: r.processo, mono: p.Destino === 'Monocrática', monoEm: c['Monocrática - Registrada em'] || '', obs: c['Monocrática - Observação'] || '',
     servidor: p.SERVIDOR || '', corretor: p.CORRETOR || '', dataMinuta: p.MINUTADO || '', dataCorrecao: p['Data da Revisão'] || '', dataLiberacao: p['Data da Liberação'] || '',
-    /* assinatura e publicação (ficha · Decisão monocrática): a etapa final da monocrática */
-    assinado: p.Assinado === 'Sim' || !!p['Data da Assinatura'], dataAssinatura: p['Data da Assinatura'] || '', publicado: p.Publicado === 'Sim' || !!p['Mono - Data da publicação'], decisaoId: p['Decisão - ID'] || '', dataPublicacao: p['Mono - Data da publicação'] || '',
-    prazo: c['Monocrática - Prazo'] || '', ctl };
+    assinado: p.Assinado === 'Sim' || !!p['Data da Assinatura'], dataAssinatura: p['Data da Assinatura'] || '', publicado: p.Publicado === 'Sim' || !!p['Mono - Data da publicação'],
+    decisaoId: p['Decisão - ID'] || '', dataPublicacao: p['Mono - Data da publicação'] || '', prazo: c['Monocrática - Prazo'] || '',
+    origemIndicacao: c['Monocrática - Origem da indicação'] || (p.Destino === 'Monocrática' || c['Monocrática - Registrada em'] ? 'Ex Officio' : ''),
+    destinoAnterior: c['Monocrática - Destino anterior'] || '', retiradaEm: c['Monocrática - Retirada em'] || '', retiradaPor: c['Monocrática - Retirada por'] || '',
+    ctl };
+}
+/* Marca a proveniência e a retirada sem apagar a história nem confundir urgência com indicação monocrática. */
+function registrarRastro(r, C, out, antes, u, now) {
+  const p = r.producao || {}, c = r.controles = r.controles || {}, ant = (antes && antes.producao) || {};
+  const set = (k, v) => { if (String(c[k] == null ? '' : c[k]) !== String(v == null ? '' : v)) { c[k] = v; out.push('controles.' + k); } };
+  const del = k => { if (Object.prototype.hasOwnProperty.call(c, k)) { delete c[k]; out.push('controles.' + k); } };
+  if (!Object.prototype.hasOwnProperty.call(C || {}, 'mono')) return;
+  const ativa = C.mono === true || /^(1|true|sim)$/i.test(String(C.mono || ''));
+  if (ativa && p.Destino === 'Monocrática') {
+    set('Monocrática - Origem da indicação', c['Monocrática - Origem da indicação'] || 'Ex Officio');
+    if (!Object.prototype.hasOwnProperty.call(c, 'Monocrática - Destino anterior'))
+      set('Monocrática - Destino anterior', ant.Destino === 'Monocrática' ? '' : String(ant.Destino || ''));
+    set('Monocrática - Registrada em', c['Monocrática - Registrada em'] || String(now || '').slice(0, 10));
+    del('Monocrática - Retirada em'); del('Monocrática - Retirada por');
+  } else if (!ativa && ant.Destino === 'Monocrática' && p.Destino !== 'Monocrática') {
+    set('Monocrática - Origem da indicação', c['Monocrática - Origem da indicação'] || 'Ex Officio');
+    set('Monocrática - Retirada em', String(now || '').slice(0, 10));
+    set('Monocrática - Retirada por', u || '');
+  }
+}
+/* Projeção mínima: não entrega cartões, observações ou prontuários do Ex Officio ao Cognitio. */
+function itemIntegracao(r, base) {
+  const p = r.producao || {}, c = r.controles || {}, ativo = p.Destino === 'Monocrática';
+  const registroAnterior = !!c['Monocrática - Registrada em'] && !ativo;
+  return {
+    cnj: r.processo, mono: ativo, assunto: base && base.assunto || '', classe: base && base.classe || '',
+    partes: base && base.partes || '', tarefa: base && base.tarefa || '', desde: base && base.desde || '',
+    monoEm: c['Monocrática - Registrada em'] || '',
+    origemIndicacao: c['Monocrática - Origem da indicação'] || (ativo || registroAnterior ? 'Ex Officio' : ''),
+    destinoAnterior: c['Monocrática - Destino anterior'] || (registroAnterior ? p.Destino || '' : ''),
+    retiradaEm: c['Monocrática - Retirada em'] || '', retiradaPor: c['Monocrática - Retirada por'] || '',
+    servidor: p.SERVIDOR || '', corretor: p.CORRETOR || '', dataMinuta: p.MINUTADO || '',
+    dataCorrecao: p['Data da Revisão'] || '', dataLiberacao: p['Data da Liberação'] || '',
+    assinado: p.Assinado === 'Sim' || !!p['Data da Assinatura'], dataAssinatura: p['Data da Assinatura'] || '',
+    publicado: p.Publicado === 'Sim' || !!p['Mono - Data da publicação'],
+    decisaoId: p['Decisão - ID'] || '', dataPublicacao: p['Mono - Data da publicação'] || '',
+    tipoAto: p['Mono - Tipo de ato'] || '',
+    atualizadoPor: c['Monocrática - Atualizado por'] || '', atualizadoEm: c['Monocrática - Atualizado em'] || ''
+  };
 }
 const vale = r => (r.producao || {}).Destino === 'Monocrática' || !!(r.triagem || {})['Urgência'];
 module.exports = async (req, res, u) => {
   try {
     if (req.method === 'GET') {
       const [A, { doc }] = await Promise.all([acervo(), FICHA.lerOpLeitura()]);
-      const itens = (doc.registros || []).filter(vale).map(r => { const k = dg(r.processo); return Object.assign({}, A.base[k] || { cnj: r.processo, tarefa: 'fora do acervo' }, item(r), { noAcervo: !!A.base[k] }); });
+      const registros = doc.registros || [];
+      if (req.query.integracao) {
+        const itens = registros.filter(r => (r.producao || {}).Destino === 'Monocrática')
+          .map(r => itemIntegracao(r, A.base[dg(r.processo)] || {}));
+        const retiradas = registros.filter(r => {
+          const c = r.controles || {}, p = r.producao || {};
+          return p.Destino !== 'Monocrática' && (!!c['Monocrática - Retirada em'] || !!c['Monocrática - Registrada em']);
+        }).map(r => itemIntegracao(r, A.base[dg(r.processo)] || {}));
+        return res.status(200).json({ mono: true, itens, retiradas, atualizadoEm: doc.atualizado_em || '' });
+      }
+      const itens = registros.filter(vale).map(r => { const k = dg(r.processo); return Object.assign({}, A.base[k] || { cnj: r.processo, tarefa: 'fora do acervo' }, item(r), { noAcervo: !!A.base[k] }); });
       const tem = {}; itens.forEach(i => { if (i.ctl.urgTipo) tem[dg(i.cnj)] = 1; });
       return res.status(200).json({ mono: true, itens, sugestoes: A.sug.filter(b => !tem[dg(b.cnj)]), previa: [], atualizadoEm: doc.atualizado_em || '' });
     }
@@ -86,18 +137,35 @@ async function gravarMono(cnj, campos, u, gestorOk) {
     const C = Object.assign({}, campos || {});
     if (!gestorOk) GESTOR.forEach(k => delete C[k]);
     /* campos do cartão → ficha (mesmo mapa da pauta); destino e observação da monocrática; urgência retirada limpa o grupo inteiro */
-    const mud = FICHA.doCartao(C, C.cartao);
-    if ('mono' in C) (mud.producao = mud.producao || {}).Destino = C.mono ? 'Monocrática' : '';
-    if ('obs' in C) (mud.controles = mud.controles || {})['Monocrática - Observação'] = String(C.obs || '');
-    if ('prazo' in C) (mud.controles = mud.controles || {})['Monocrática - Prazo'] = String(C.prazo || '');
-    if ('urgTipo' in C && !C.urgTipo) { mud.triagem = mud.triagem || {}; URG_CAMPOS.forEach(k => { mud.triagem[k] = ''; }); }
-    const { r, out } = await FICHA.gravar(cnj, mud, 'Monocráticas e urgências (' + u + '): ' + cnj, (r, out) => {
+    const baseMud = FICHA.doCartao(C, C.cartao);
+    if ('obs' in C) (baseMud.controles = baseMud.controles || {})['Monocrática - Observação'] = String(C.obs || '');
+    if ('prazo' in C) (baseMud.controles = baseMud.controles || {})['Monocrática - Prazo'] = String(C.prazo || '');
+    if ('urgTipo' in C && !C.urgTipo) { baseMud.triagem = baseMud.triagem || {}; URG_CAMPOS.forEach(k => { baseMud.triagem[k] = ''; }); }
+    /* O patch é calculado sobre a ficha mais recente: retirar a monocrática restaura o destino anterior,
+       e a exclusão de uma urgência não apaga uma destinação de Sessão. */
+    const mud = atual => {
+      const M = JSON.parse(JSON.stringify(baseMud));
+      if ('mono' in C) {
+        const destino = (atual.producao || {}).Destino || '';
+        if (C.mono === true || /^(1|true|sim)$/i.test(String(C.mono || ''))) {
+          (M.producao = M.producao || {}).Destino = 'Monocrática';
+        } else if (destino === 'Monocrática') {
+          (M.producao = M.producao || {}).Destino = (atual.controles || {})['Monocrática - Destino anterior'] || '';
+        } else if (M.producao) {
+          delete M.producao.Destino;
+          if (!Object.keys(M.producao).length) delete M.producao;
+        }
+      }
+      return M;
+    };
+    const { r, out } = await FICHA.gravar(cnj, mud, 'Monocráticas e urgências (' + u + '): ' + cnj, (r, out, antes) => {
       const c = r.controles = r.controles || {};
       const x = extra(r); let mx = false;
       SEM_FICHA.forEach(k => { if (!(k in C)) return;
         if (k === 'cartao' && C.cartao && typeof C.cartao === 'object') { x.cartao = Object.assign(x.cartao || {}, C.cartao); mx = true; }
         else if (k !== 'cartao' && (x[k] || '') !== String(C[k] || '')) { x[k] = String(C[k] || ''); mx = true; } });
       if (mx) { c[EXTRA] = JSON.stringify(x); out.push('controles.Monocrática - ' + EXTRA); }
+      if ('mono' in C) registrarRastro(r, C, out, antes, u, new Date().toISOString());
     }, u);
     return { ok: true, item: item(r), semMudanca: !out.length, novaUrgencia: !!C.urgTipo && out.includes('triagem.Urgência'),
       paraAssinatura: !!C.dataLiberacao && out.includes('producao.Data da Liberação') && item(r).mono && !item(r).assinado };
@@ -105,3 +173,5 @@ async function gravarMono(cnj, campos, u, gestorOk) {
 module.exports.gravarMono = gravarMono;
 module.exports.item = item;
 module.exports.acervo = acervo;
+module.exports.registrarRastro = registrarRastro;
+module.exports.itemIntegracao = itemIntegracao;

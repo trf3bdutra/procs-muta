@@ -3475,7 +3475,7 @@ function nTriados() { const D = _colD.triados; if (!D) return '…'; const v = n
 function cogTriAnalisado(o){const r=o.row||{},st=r['Status da triagem'];return st==='Triado'||(st!=='A triar'&&!!(String(r['Triado em']||'').trim()||String(r['Registro - Atualizado em']||'').trim()||String(r['Registro - Triagem']||'').trim()));}
 const TRI_FAC={fac:{secao:[],classe:[],assunto:[],tarefa:[],prior:[]},etIn:[],etOut:[],rail:LS.get('cog_tri_rail',{secao:true,tarefa:true,etq:true})};
 let COG_LOTES=null,COG_LOTE=null,COG_LOTE_ERR='',COG_LOTE_LOADING=false,COG_GRUPO='';
-let COG_MONO_LOTE=null,COG_MONO_LOTE_LOADING=false,COG_MONO_LOTE_ERR='',COG_MONO_BY_ID=new Map();
+let COG_MONO_LOTE=null,COG_MONO_LOTE_LOADING=false,COG_MONO_LOTE_ERR='',COG_MONO_BY_ID=new Map(),COG_MONO_SYNC_LOADING=false,COG_MONO_SYNC_ERR='',COG_MONO_SYNC_EM='',COG_MONO_SYNC_LAST=0;
 let COG_SES_FILTRO='',COG_DEST_COLECAO='';
 function cogSerie(l){return !!(l&&(l.serie||/^adp-serie-/.test(l.id)));}
 function cogGrupoDe(o){const it=COG_LOTE&&(COG_LOTE.itens||[]).find(i=>dg(i.processo)===o.d);return it&&it.grupo||'__';}
@@ -3490,7 +3490,7 @@ function cogSelecaoData(){
 async function cogMonoLoteCarregar(forca=false){
  if(COG_MONO_LOTE_LOADING||(!forca&&COG_MONO_LOTE))return;
  if(forca){COG_MONO_LOTE=null;COG_MONO_BY_ID.clear();}
- COG_MONO_LOTE_LOADING=true;COG_MONO_LOTE_ERR='';
+ COG_MONO_LOTE_LOADING=true;COG_MONO_LOTE_ERR='';COG_MONO_SYNC_ERR='';
  if(COG==='mono')refazTriEm();
  try{
   let l=null;const P=PM(),path='acervo/lotes/monocraticas-planilha.json';
@@ -3498,14 +3498,106 @@ async function cogMonoLoteCarregar(forca=false){
   if(!l){try{const j=await cogApi('/api/painel?lote=1&id=monocraticas-planilha'+(COG_SESSAO&&COG_SESSAO.gestor?'&modo=cg':''));l=j.lote||null;}catch(e){}}
   if(!l||!Array.isArray(l.itens)||!Array.isArray(l.fora_fila))throw Error('A projeção da planilha Monocráticas não foi localizada ou está incompleta.');
   if(l.id!=='monocraticas-planilha'||l.schema!=='gabcmt.cognitio-monocraticas-planilha')throw Error('A fonte retornou uma projeção incompatível com a matriz oficial.');
-  if(l.total_matriz!==l.itens.length+l.fora_fila.length||l.total_ativos!==l.itens.length||l.total_colegiado!==l.fora_fila.length)throw Error('Os totais da matriz e da fila ativa não fecham.');
+  if(l.total_matriz!==l.itens.length+l.fora_fila.length||l.total_ativos!==l.itens.length||l.total_colegiado!==l.fora_fila.length)throw Error('Os totais da matriz original e da fila ativa não fecham.');
   const vistos=new Set();for(const it of l.itens){const d=dg(it.processo);if(d.length!==20)throw Error('A planilha contém registro sem CNJ válido.');if(vistos.has(d))throw Error('A planilha contém CNJ duplicado: '+fmtCnj(d)+'.');if(!String(it.destino||'').startsWith('Monocrática'))throw Error('A fila ativa contém destino diferente de Monocrática: '+fmtCnj(d)+'.');vistos.add(d);}
   const fora=new Set();for(const it of l.fora_fila){const d=dg(it.processo);if(d.length!==20||vistos.has(d)||fora.has(d))throw Error('A relação fora da fila contém CNJ inválido ou duplicado: '+fmtCnj(d)+'.');if(!String(it.destino||'').startsWith('Sessão'))throw Error('A relação fora da fila contém destino diferente de Sessão: '+fmtCnj(d)+'.');fora.add(d);}
   if(!l.itens.length)throw Error('A fila ativa de Monocráticas está vazia.');
   COG_MONO_LOTE=Object.assign({},l,{itens:l.itens.slice(),fora_fila:l.fora_fila.slice()});
-  COG_MONO_BY_ID=new Map(COG_MONO_LOTE.itens.map(it=>[dg(it.processo),it]));
+  await cogMonoFichaAtualizar(false);
+  COG_MONO_BY_ID=new Map((COG_MONO_LOTE.itens||[]).map(it=>[dg(it.processo),it]));
  }catch(e){COG_MONO_LOTE_ERR=String(e&&e.message||e);}
  finally{COG_MONO_LOTE_LOADING=false;if(COG==='mono')refazTriEm();}
+}
+/* Consolida por CNJ. A matriz histórica permanece intacta; a ficha só complementa, promove ou retira. */
+function cogMonoMesclarFicha(l,d){
+ const ativos=new Map((l.itens||[]).map(it=>[dg(it.processo),Object.assign({},it)]));
+ const fora=new Map((l.fora_fila||[]).map(it=>[dg(it.processo),Object.assign({},it)]));
+ const matrizIds=Array.isArray(l.matriz_ids)?l.matriz_ids.slice():[...ativos.keys(),...fora.keys()];
+ const matrizSet=new Set(matrizIds);
+ const ops=(d&&Array.isArray(d.itens)?d.itens:[]).filter(x=>x&&(x.mono===true||x.mono==='true'));
+ const idsAtivos=new Set(ops.map(x=>dg(x.cnj||x.processo)).filter(x=>x.length===20));
+ const meta=x=>({
+  origemIndicacao:x.origemIndicacao||'Ex Officio',monoEm:x.monoEm||'',destinoAnterior:x.destinoAnterior||'',
+  servidor:x.servidor||'',corretor:x.corretor||'',dataMinuta:x.dataMinuta||'',dataCorrecao:x.dataCorrecao||'',
+  dataLiberacao:x.dataLiberacao||'',dataAssinatura:x.dataAssinatura||'',assinado:!!x.assinado,
+  publicado:!!x.publicado,decisaoId:x.decisaoId||'',dataPublicacao:x.dataPublicacao||'',
+  tipoAto:x.tipoAto||'',atualizadoPor:x.atualizadoPor||'',atualizadoEm:x.atualizadoEm||''
+ });
+ const externo=(x,retirado=false)=>({
+  ordem:null,processo:x.cnj||x.processo,certeza:'Não classificada',conferencia:'',resposta:null,proposta:'',
+  materia:x.assunto||'',bloco:'Entradas Ex Officio',classe:x.classe||'',minuta:!!x.dataMinuta,
+  incluido_no_pje:'Não informado',assinado:x.assinado?'Sim':'Não',id_decisao:x.decisaoId||null,
+  destino:retirado?'Retirada no Ex Officio':'Monocrática · Triagem pendente',ficha:'',
+  pronto_para_julgar:'Não',inteiro_teor_extraido:'Não verificado no Cognitio',data_extracao:null,
+  registro_conferencia:retirado?'Saída registrada na ficha processual':'Entrada Ex Officio; triagem complementar pendente no Cognitio',
+  indicacao_atual:retirado?'Indicação retirada; destino atual preservado':'Indicação registrada no Ex Officio; classificar e conferir no Cognitio',
+  fila:retirado?'EXCLUIR — retirada no Ex Officio':'INCLUIR — entrada Ex Officio; triagem pendente',
+  grupo:'ex-officio',tipo_caso:x.assunto||'Entrada Ex Officio · assunto não informado',
+  assunto:x.assunto||'',assunto_detalhado:x.assunto||'',recurso:x.classe||'',variacoes:[],
+  verEquipe:true,verRelator:true,origemIndicacao:x.origemIndicacao||'Ex Officio',
+  origemExOfficio:true,operacional:meta(x),triagem:x.tipoAto?{ato:x.tipoAto}:{},
+  retiradaEm:x.retiradaEm||'',retiradaPor:x.retiradaPor||'',retiradaExOfficio:!!retirado
+ });
+ for(const op of ops){
+  const id=dg(op.cnj||op.processo);if(id.length!==20)continue;
+  const anterior=ativos.get(id)||fora.get(id);
+  let it;
+  if(anterior){
+   it=Object.assign({},anterior,{
+    destino:String(anterior.destino||'').startsWith('Monocrática')?anterior.destino:'Monocrática · Triagem pendente',
+    fila:String(anterior.fila||'').startsWith('INCLUIR')?anterior.fila:'INCLUIR — destino Monocrática',
+    origemIndicacao:op.origemIndicacao||'Ex Officio',origemExOfficio:true,operacional:meta(op)
+   });
+   if(op.assinado||op.dataAssinatura){it.assinado='Sim';if(op.dataAssinatura)it.data_assinatura=op.dataAssinatura;}
+   if(op.dataMinuta)it.minuta=true;
+   if(op.decisaoId)it.id_decisao=op.decisaoId;
+   if(!it.assunto&&op.assunto)it.assunto=op.assunto;
+   if(!it.assunto_detalhado&&op.assunto)it.assunto_detalhado=op.assunto;
+   if(!it.materia&&op.assunto)it.materia=op.assunto;
+   if(!it.recurso&&op.classe)it.recurso=op.classe;
+   if(!it.classe&&op.classe)it.classe=op.classe;
+   if(!it.tipo_caso&&op.assunto)it.tipo_caso=op.assunto;
+   if(op.tipoAto&&!it.triagem?.ato)it.triagem=Object.assign({},it.triagem||{},{ato:op.tipoAto});
+  }else it=externo(op,false);
+  ativos.set(id,it);fora.delete(id);
+ }
+ const retiradas=Array.isArray(d&&d.retiradas)?d.retiradas:[];
+ for(const ret of retiradas){
+  const id=dg(ret.cnj||ret.processo);if(id.length!==20||idsAtivos.has(id))continue;
+  let it=ativos.get(id)||fora.get(id)||externo(ret,true);
+  const anterior=String(ret.destinoAnterior||it.operacional?.destinoAnterior||(String(it.destino||'').startsWith('Sessão')?it.destino:String(it.destino||'').startsWith('Outro destino')?it.destino:''));
+  const restaurado=/^sess[aã]o/i.test(anterior)?anterior:/^outro destino/i.test(anterior)?anterior:'Retirada no Ex Officio';
+  it=Object.assign({},it,{
+   destino:restaurado,
+   fila:/^sess[aã]o/i.test(restaurado)||/^outro destino/i.test(restaurado)?'EXCLUIR — destino Sessão/Outro':'EXCLUIR — retirada no Ex Officio',
+   retiradaEm:ret.retiradaEm||'',retiradaPor:ret.retiradaPor||'',retiradaExOfficio:true,
+   origemExOfficio:true,origemIndicacao:ret.origemIndicacao||it.origemIndicacao||'Ex Officio',
+   operacional:Object.assign({},it.operacional||{},meta(ret))
+  });
+  ativos.delete(id);fora.set(id,it);
+ }
+ const out=Object.assign({},l,{matriz_ids:matrizIds,itens:[...ativos.values()],fora_fila:[...fora.values()]});
+ out.total_matriz_origem=l.total_matriz_origem??l.total_matriz??(l.itens.length+l.fora_fila.length);
+ out.total_ativos_origem=l.total_ativos_origem??l.total_ativos??l.itens.length;
+ out.total_matriz=out.itens.length+out.fora_fila.length;
+ out.total_ativos=out.itens.length;
+ out.total_colegiado=out.fora_fila.filter(it=>String(it.destino||'').startsWith('Sessão')).length;
+ out.total_ex_officio=out.itens.filter(it=>it.origemExOfficio).length;
+ out.total_inclusoes_ex_officio=[...out.itens,...out.fora_fila].filter(it=>it.origemExOfficio&&!matrizSet.has(dg(it.processo))).length;
+ out.total_retiradas_ex_officio=out.fora_fila.filter(it=>it.retiradaExOfficio).length;
+ out.integracao_ex_officio={atualizado_em:d&&d.atualizadoEm||'',total_registros:ops.length,inclusoes:out.total_inclusoes_ex_officio,retiradas:out.total_retiradas_ex_officio};
+ return out;
+}
+async function cogMonoFichaAtualizar(render=true){
+ if(!COG_MONO_LOTE||COG_MONO_SYNC_LOADING)return;
+ COG_MONO_SYNC_LOADING=true;
+ try{
+  const d=await cogApi('/api/pauta?mono=1&integracao=1');
+  if(!d||d.mono!==true||!Array.isArray(d.itens))throw Error('A sincronização Ex Officio retornou um formato incompatível.');
+  COG_MONO_LOTE=cogMonoMesclarFicha(COG_MONO_LOTE,d);
+  COG_MONO_SYNC_ERR='';COG_MONO_SYNC_EM=String(d.atualizadoEm||'');
+ }catch(e){COG_MONO_SYNC_ERR=String(e&&e.message||e);}
+ finally{COG_MONO_SYNC_LAST=Date.now();COG_MONO_SYNC_LOADING=false;if(render&&COG==='mono')refazTriEm();}
 }
 function cogMonoFallback(it){
  const cnj=String(it.processo||''),classe=it.recurso||it.classe||'',assunto=it.assunto||it.assunto_detalhado||it.assuntoDet||'';
@@ -3524,15 +3616,21 @@ function cogMonoBase(){
   const base=IDX.get(d),o=base?Object.assign({},base,{row:Object.assign({},base.row||{})}):cogMonoFallback(it);
   o.row=o.row||{};o.row.Destino='Monocrática';
   const sit=String(it.destino||'').split(' · ').slice(1).join(' · ');if(sit)o.row['Destino - Situação']=sit;
-  const ato=it.triagem?.ato||it.prontuario_triagem?.ctl?.tipoAto;if(ato&&!o.row['Mono - Tipo de ato'])o.row['Mono - Tipo de ato']=ato;
-  if(String(it.assinado||'').trim()==='Sim'&&!o.row.Assinado)o.row.Assinado='Sim';
+  const op=it.operacional||{},ato=it.triagem?.ato||it.prontuario_triagem?.ctl?.tipoAto||op.tipoAto;
+  if(ato&&!o.row['Mono - Tipo de ato'])o.row['Mono - Tipo de ato']=ato;
+  if((String(it.assinado||'').trim()==='Sim'||op.assinado||op.dataAssinatura)&&!o.row.Assinado)o.row.Assinado='Sim';
+  if(op.servidor&&!o.row.SERVIDOR)o.row.SERVIDOR=op.servidor;
+  if(op.corretor&&!o.row.CORRETOR)o.row.CORRETOR=op.corretor;
+  if(op.dataAssinatura&&!o.row['Data da Assinatura'])o.row['Data da Assinatura']=op.dataAssinatura;
+  if(op.decisaoId&&!o.row['Decisão - ID'])o.row['Decisão - ID']=op.decisaoId;
+  o.monoOrigem=it.origemExOfficio?'Ex Officio':'';
   const vars=Array.isArray(it.variacoes)?it.variacoes:[],certeza=String(it.certeza||'');
   o.monoCerteza=vars.includes('ALTA')||/1\s*[·-]\s*Alta/i.test(certeza)?'ALTA':vars.includes('MEDIA')||/2\s*[·-]\s*Média/i.test(certeza)?'MEDIA':vars.includes('BAIXA')||/3\s*[·-]\s*Baixa/i.test(certeza)?'BAIXA':'SEM';
   o.monoMinuta=it.pje?.em?'PJE':it.minuta===true||it.minuta==='Sim'?'COM':/no pje/i.test(String(it.minuta||''))?'PJE':'SEM';
   o.monoTema=String(it.materia||it.assuntoDet||it.assunto_detalhado||it.assunto||it.tipo_caso||'Sem assunto classificado').trim();
   o.monoDestino=String(it.destino||'Monocrática');o.monoPronto=String(it.pronto_para_julgar||'');o.monoProntuario=it;o.monoConsolidacao28=it.levantamento_28_11||null;
   o.dest={k:'mono',t:o.monoDestino};o.monoE=true;
-  o.hay=nz([o.cnj,o.d,o.classe,o.cl,o.assunto,o.tarefa,o.secao,o.partes,(o.etq||[]).join(' '),o.dest.t,it.tipo_caso,it.resultado,it.observacao,it.materia,it.proposta,it.conferencia,it.registro_conferencia,it.indicacao_atual,it.fila,o.monoTema,o.monoCerteza,o.monoMinuta,o.monoPronto].join(' '));
+  o.hay=nz([o.cnj,o.d,o.classe,o.cl,o.assunto,o.tarefa,o.secao,o.partes,(o.etq||[]).join(' '),o.dest.t,it.tipo_caso,it.resultado,it.observacao,it.materia,it.proposta,it.conferencia,it.registro_conferencia,it.indicacao_atual,it.fila,o.monoTema,o.monoCerteza,o.monoMinuta,o.monoPronto,o.monoOrigem,op.servidor,op.corretor,op.dataMinuta,op.dataAssinatura].join(' '));
   L.push(o);
  }
  return L;
@@ -3542,6 +3640,7 @@ function cogDestinoCarregar(){
  if(!_colD.triados&&!_colLendo.triados)lerColecoes('triados');
  if(COG==='selecao'&&!_colD.selecao&&!_colLendo.selecao)lerColecoes('selecao');
  if(COG==='mono'&&!COG_MONO_LOTE&&!COG_MONO_LOTE_LOADING&&!COG_MONO_LOTE_ERR)setTimeout(()=>{if(COG==='mono')cogMonoLoteCarregar();},0);
+ else if(COG==='mono'&&COG_MONO_LOTE&&!COG_MONO_SYNC_LOADING&&Date.now()-COG_MONO_SYNC_LAST>30000)setTimeout(()=>{if(COG==='mono')cogMonoFichaAtualizar(true);},0);
 }
 function cogDestinoBase(k=COG){
  if(k==='mono')return cogMonoBase();
@@ -3582,8 +3681,10 @@ function cogMonoProntuarioResumo(){
  const prontos=A.filter(it=>it.pronto_para_julgar==='Sim').length,excecoes=A.filter(it=>it.fila&&it.fila!=='INCLUIR — destino Monocrática').length,leg=COG_MONO_LOTE.consolidacao_28_11||{},rel=leg.relacao_com_matriz_atual||{};
  const legado=leg.total?' · Consolidação 28/11: '+nf(rel.correspondencias_na_fila_ativa||0)+'/'+nf(leg.total)+' relacionados à fila atual · '+nf(rel.fora_da_matriz_atual||0)+' fora da matriz · '+nf(leg.prioritarios||0)+' prioritários':'';
  const fonteData=String(COG_MONO_LOTE.atualizado_em||'').split('-').reverse().join('/');
- const fonte='Fonte: matriz de '+(fonteData||'data não informada')+' · '+nf(COG_MONO_LOTE.total_matriz||n)+' processos · '+nf(n)+' na fila monocrática · '+nf(COG_MONO_LOTE.total_colegiado||0)+' destinados ao colegiado · ';
- return '<div class="cog-lotbar cog-lot-groups" aria-label="Prontuário da fila monocrática"><b>Prontuário · inteiro teor e análise dos autos</b><small>'+esc(fonte)+'Inteiro teor integral comprovado: '+nf(extraidos)+'/'+nf(n)+' · triagem anterior localizada: '+nf(triagem)+' · reconferência atual pendente: '+nf(reconferir)+' · prontos para julgar: '+nf(prontos)+' · fila com ressalva/condição: '+nf(excecoes)+legado+'</small></div>';
+ const matrizOriginal=COG_MONO_LOTE.total_matriz_origem??COG_MONO_LOTE.total_matriz??n;
+ const fonte='Matriz '+(fonteData||'sem data')+' · original: '+nf(matrizOriginal)+' · consolidado atual: '+nf(COG_MONO_LOTE.total_matriz||n)+' · '+nf(n)+' na fila monocrática · '+nf(COG_MONO_LOTE.total_colegiado||0)+' destinados ao colegiado · '+nf(COG_MONO_LOTE.total_inclusoes_ex_officio||0)+' inclusões Ex Officio · '+nf(COG_MONO_LOTE.total_retiradas_ex_officio||0)+' retiradas/saídas registradas · ';
+ const sync=COG_MONO_SYNC_ERR?'Falha na sincronização Ex Officio: '+COG_MONO_SYNC_ERR:'Ex Officio sincronizado'+(COG_MONO_SYNC_EM?' · '+COG_MONO_SYNC_EM:'');
+ return '<div class="cog-lotbar cog-lot-groups" aria-label="Prontuário da fila monocrática"><div style="flex:1;min-width:220px"><b>Prontuário · inteiro teor e análise dos autos</b><small>'+esc(fonte)+'Inteiro teor integral comprovado: '+nf(extraidos)+'/'+nf(n)+' · triagem anterior localizada: '+nf(triagem)+' · reconferência atual pendente: '+nf(reconferir)+' · prontos para julgar: '+nf(prontos)+' · fila com ressalva/condição: '+nf(excecoes)+legado+' · '+esc(sync)+'</small></div><button type="button" class="lk" data-cog-mono-refresh>↻ Atualizar</button></div>';
 }
 function cogLoteBar(){
  const idsDest=COG==='triagem'?null:new Set(cogDestinoBase().map(o=>o.d)),L=(COG_LOTES||[]).filter(l=>{if(!idsDest)return true;const full=(_colD.triados?.lotes||[]).find(x=>x.id===l.id);return !full||(full.itens||[]).some(it=>idsDest.has(dg(it.processo)));}),id=COG_LOTE&&COG_LOTE.id||'',opt=(l)=>{const full=(_colD.triados?.lotes||[]).find(x=>x.id===l.id),itens=full?.itens||[],total=full?itens.length:(l.total||0),correspondentes=COG==='mono'&&full?itens.filter(it=>idsDest.has(dg(it.processo))).length:null,contagem=correspondentes===null?nf(total):nf(correspondentes)+' de '+nf(total);return '<option value="'+esc(l.id)+'"'+(l.id===id?' selected':'')+'>'+esc(l.titulo||l.id)+' · '+contagem+'</option>';},G=COG_LOTE?.grupos||[],I=(COG_LOTE?.itens||[]).filter(it=>!idsDest||idsDest.has(dg(it.processo)));
@@ -4399,6 +4500,8 @@ function cogDestinoSidebar(){
  '<div class="tri-cx-c"><label class="tri-sel"><span>Coleções de origem</span><select data-cog-dest-colecao>'+opt('','Todas as coleções',!COG_DEST_COLECAO)+C.map(x=>opt(x.id,x.titulo+' · '+nf(x.n),x.id===COG_DEST_COLECAO)).join('')+'</select></label></div>';
 }
 D.addEventListener('click',e=>{if(e.target.closest?.('[data-cog-mono-refresh]')){e.preventDefault();cogMonoLoteCarregar(true);}},true);
+D.addEventListener('visibilitychange',()=>{if(!D.hidden&&COG==='mono'&&COG_MONO_LOTE&&!COG_MONO_LOTE_LOADING&&!COG_MONO_SYNC_LOADING&&!PEND.size&&!SEL.size)cogMonoFichaAtualizar(true);});
+setInterval(()=>{if(COG==='mono'&&!D.hidden&&COG_MONO_LOTE&&!COG_MONO_LOTE_LOADING&&!COG_MONO_SYNC_LOADING&&!PEND.size&&!SEL.size&&!D.querySelector('dialog[open]')&&Date.now()-COG_MONO_SYNC_LAST>=90000)cogMonoFichaAtualizar(true);},15000);
 D.addEventListener('change',e=>{const t=e.target;if(!t.matches?.('[data-cog-sessao-filtro],[data-cog-dest-colecao]'))return;if(t.hasAttribute('data-cog-sessao-filtro')){COG_SES_FILTRO=t.value;COG_DEST_COLECAO='';}else COG_DEST_COLECAO=t.value;COG_LOTE=null;COG_GRUPO='';SEL.clear();refazTriEm();pintaRodape();},true);
 function cogTemPendencia(o){return !!((o.pend||[]).length||String(o.row?.['O que falta sanar']||'').trim()||nz(o.row?.['Destino - Situação']||'')==='pendente');}
 function cogSidebarMetrics(L){
@@ -4894,6 +4997,11 @@ D.addEventListener('toggle',async e=>{
  const v=String(f.Observações||'').trim(),base={},monoItem=profile==='mono'?COG_MONO_BY_ID.get(d):null,legadoItem=profile==='mono'?monoItem?.levantamento_28_11:null;
  const prRow=(label,value)=>'<div class="kv"><span>'+esc(label)+'</span><p>'+esc(value==null||value===''?'Não registrado':String(value))+'</p></div>';
  const monoProntuario=monoItem?'<div class="cog-op-signs">'+[
+  ['Origem da indicação',monoItem.origemIndicacao||(monoItem.origemExOfficio?'Ex Officio':'Matriz da planilha')],
+  ['Registro no Ex Officio',monoItem.operacional?.monoEm],['Responsável (Ex Officio)',monoItem.operacional?.servidor],
+  ['Revisor (Ex Officio)',monoItem.operacional?.corretor],['Minuta (Ex Officio)',monoItem.operacional?.dataMinuta],
+  ['Revisão (Ex Officio)',monoItem.operacional?.dataCorrecao],['Liberação (Ex Officio)',monoItem.operacional?.dataLiberacao],
+  ['Assinatura (Ex Officio)',monoItem.operacional?.dataAssinatura],['Publicação (Ex Officio)',monoItem.operacional?.dataPublicacao],
   ['Inteiro teor extraído?',monoItem.inteiro_teor_extraido],['Data da extração',monoItem.data_extracao],
   ['Registro de conferência na ficha',monoItem.registro_conferencia],['Conferência nos autos / pendência',monoItem.conferencia],
   ['Indicação atual para monocrática',monoItem.indicacao_atual],['Fila monocrática',monoItem.fila],
@@ -4921,9 +5029,9 @@ D.addEventListener('toggle',async e=>{
  try{const f=await fichaPlana(o.cnj);try{const j=await cogApi('/api/painel?lote=1&processo='+encodeURIComponent(o.cnj)+(COG_SESSAO&&COG_SESSAO.gestor?'&modo=cg':''));indexacao=j.registros||[];indexGestor=!!j.gestor;}catch(e){indexErr='Não foi possível consultar a indexação: '+e.message;}show(f);}catch(err){delete el.dataset.loaded;body.textContent='Não foi possível ler a ficha. Recolha e abra novamente.';}
 },true);
 function procExp(o){return '<div class="proc-exp on" id="proc-exp-'+o.d+'"><div data-cog-anotacoes="'+o.d+'"><p class="pe-vz">Lendo as anotações da ficha…</p></div></div>';}
-function linha(o) { const dt = o.dest, tg = dt.k ? '<span class="tg d-' + dt.k + '"' + (dt.k === 'esc' && dt.e && dt.e.cor ? ' style="border-color:' + esc(dt.e.cor) + '"' : '') + ' title="' + esc(dt.t) + '">' + esc(dt.t) + '</span>' : '<span class="tg">sem destino</span>', exp = true, aberto = PROC_EXP_ABERTO === o.d;
+function linha(o) { const dt = o.dest, tg = dt.k ? '<span class="tg d-' + dt.k + '"' + (dt.k === 'esc' && dt.e && dt.e.cor ? ' style="border-color:' + esc(dt.e.cor) + '"' : '') + ' title="' + esc(dt.t) + '">' + esc(dt.t) + '</span>' : '<span class="tg">sem destino</span>', origem=o.monoOrigem?'<span class="tg" title="Indicação registrada no Ex Officio">Ex Officio</span>':'', exp = true, aberto = PROC_EXP_ABERTO === o.d;
   const detalhes = cogNotasRodape(o);
-  return '<div class="proc-item"><div tabindex="0" aria-expanded="false" class="row' + (SEL.has(o.d) ? ' sel' : '') + '"><input type="checkbox" data-sel="' + o.d + '"' + (SEL.has(o.d) ? ' checked' : '') + ' aria-label="Selecionar ' + o.cnj + '"><span class="nm cog-proc-id">'+cogCopyCnj(o)+'</span><span title="' + esc(o.classe) + '">' + esc(o.cl) + '</span><span class="as"><b title="' + esc(o.assunto) + '">' + esc(o.assunto) + '</b><span>' + esc(o.secao) + (o.div ? ' <span title="etiqueta de seção divergente" style="color:var(--r)">⚑</span>' : '') + (o.prior ? ' <span class="tg pri">prioridade</span>' : '') + '</span></span><span class="as tar"><b title="' + esc(o.tarefa || 'sem tarefa no PJe') + '"' + (o.tarefa ? '' : ' style="color:var(--m);font-weight:500"') + '>' + esc(o.tarefa || 'sem tarefa no PJe') + '</b><span class="mono" style="font-size:11.5px">' + (o.desde ? 'desde ' + br(o.desde) + (dias(o.desde) != null ? ' · ' + nf(dias(o.desde)) + ' d' : '') : 'data de entrada não informada') + '</span></span><span class="cog-acervo-dest">' + tg + '<span class="cog-open-ficha">'+cogFichaIcon(o.d)+'</span></span>' + obsLinha(o) + '</div>' + detalhes + '</div>'; }
+  return '<div class="proc-item"><div tabindex="0" aria-expanded="false" class="row' + (SEL.has(o.d) ? ' sel' : '') + '"><input type="checkbox" data-sel="' + o.d + '"' + (SEL.has(o.d) ? ' checked' : '') + ' aria-label="Selecionar ' + o.cnj + '"><span class="nm cog-proc-id">'+cogCopyCnj(o)+'</span><span title="' + esc(o.classe) + '">' + esc(o.cl) + '</span><span class="as"><b title="' + esc(o.assunto) + '">' + esc(o.assunto) + '</b><span>' + esc(o.secao) + (o.div ? ' <span title="etiqueta de seção divergente" style="color:var(--r)">⚑</span>' : '') + (o.prior ? ' <span class="tg pri">prioridade</span>' : '') + '</span></span><span class="as tar"><b title="' + esc(o.tarefa || 'sem tarefa no PJe') + '"' + (o.tarefa ? '' : ' style="color:var(--m);font-weight:500"') + '>' + esc(o.tarefa || 'sem tarefa no PJe') + '</b><span class="mono" style="font-size:11.5px">' + (o.desde ? 'desde ' + br(o.desde) + (dias(o.desde) != null ? ' · ' + nf(dias(o.desde)) + ' d' : '') : 'data de entrada não informada') + '</span></span><span class="cog-acervo-dest">' + tg + origem + '<span class="cog-open-ficha">'+cogFichaIcon(o.d)+'</span></span>' + obsLinha(o) + '</div>' + detalhes + '</div>'; }
 function cogListaCabecalho(ordenavel=true,L=[],onde=''){
  const hdr=(k,t)=>ordenavel?'<button type="button" data-ord="'+k+'">'+t+(F.ord===k?(F.dir>0?' ↑':' ↓'):'')+'</button>':esc(t);
  const todosMarc=L.length&&L.every(o=>SEL.has(o.d));

@@ -331,8 +331,10 @@ function mudancaCoerente(r,mud){
 async function gravar(cnj, mud, msg, extra, u, outros) {
   const F = await ficha();
   for (let t = 0; t < 4; t++) {
-    const { doc, sha } = await lerOp(), r = registro(doc, cnj, F, true), efetiva = mudancaCoerente(r,mud), out = aplica(r, efetiva);
-    if (extra) extra(r, out);
+    const { doc, sha } = await lerOp(), r = registro(doc, cnj, F, true), antes = JSON.parse(JSON.stringify(r));
+    const patch = typeof mud === 'function' ? mud(r) : mud;
+    const efetiva = mudancaCoerente(r, patch), out = aplica(r, efetiva);
+    if (extra) extra(r, out, antes);
     if (!out.length) return { r, out };
     regras(r, out, u);
     doc.atualizado_em = agora();

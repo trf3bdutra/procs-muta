@@ -207,3 +207,75 @@ test('modo consulta: só Triagem, Seleção Prévia e Monocráticas, ficha em le
   assert.equal((await W.fetch('/api/acesso?consulta=1',{method:'DELETE'})).passou,'/api/acesso?consulta=1');
  })();
 });
+
+
+test('Monocráticas consolida a matriz com inclusões do Ex Officio sem duplicar nem absorver urgências',()=>{
+ const i=html.indexOf('function cogMonoMesclarFicha('),j=html.indexOf('async function cogMonoFichaAtualizar',i);
+ assert.ok(i>=0&&j>i,'função de integração da ficha ausente');
+ const dg=s=>String(s||'').replace(/\D/g,'');
+ const merge=new Function('dg',html.slice(i,j)+';return cogMonoMesclarFicha;')(dg);
+ const cnj=n=>String(n).repeat(20);
+ const base={total_matriz:3,total_ativos:2,total_colegiado:1,atualizado_em:'2026-11-29',
+  itens:[
+   {processo:cnj(1),destino:'Monocrática · Pronto para julgar',certeza:'1 · Alta',minuta:true,assinado:'Não',materia:'Tema A'},
+   {processo:cnj(3),destino:'Monocrática · Pendente',certeza:'2 · Média',minuta:false,assinado:'Não',materia:'Tema B'}
+  ],
+  fora_fila:[{processo:cnj(2),destino:'Sessão · Pronto para julgar',fila:'EXCLUIR — destino Sessão/Outro'}]
+ };
+ const out=merge(base,{mono:true,atualizadoEm:'2026-11-30',
+  itens:[
+   {cnj:cnj(1),mono:true,assunto:'Tema A',classe:'Agravo de instrumento',dataMinuta:'2026-11-29',servidor:'Ana',assinado:false},
+   {cnj:cnj(2),mono:true,assunto:'Tema C',classe:'Agravo de instrumento',tipoAto:'Decisão monocrática (art. 932)'},
+   {cnj:cnj(4),mono:true,assunto:'Tema externo',classe:'Apelação cível',tipoAto:'Decisão monocrática (art. 932)'},
+   {cnj:cnj(5),mono:false,assunto:'Somente urgência',classe:'Agravo de instrumento'}
+  ],
+  retiradas:[{cnj:cnj(3),mono:false,destinoAnterior:'Sessão',retiradaEm:'2026-11-30',retiradaPor:'Bruno'}]
+ });
+ const ativos=out.itens.map(x=>dg(x.processo)),fora=out.fora_fila.map(x=>dg(x.processo));
+ assert.deepEqual(ativos,[cnj(1),cnj(2),cnj(4)].map(dg));
+ assert.deepEqual(fora,[cnj(3)].map(dg));
+ assert.equal(new Set([...ativos,...fora]).size,4,'cada CNJ deve aparecer uma única vez');
+ assert.equal(out.total_matriz_origem,3);assert.equal(out.total_matriz,4);assert.equal(out.total_ativos,3);
+ assert.equal(out.total_colegiado,1);assert.equal(out.total_inclusoes_ex_officio,1);assert.equal(out.total_retiradas_ex_officio,1);
+ assert.equal(out.itens.find(x=>dg(x.processo)===dg(cnj(4))).registro_conferencia,'Entrada Ex Officio; triagem complementar pendente no Cognitio');
+ assert.equal(out.itens.find(x=>dg(x.processo)===dg(cnj(4))).pronto_para_julgar,'Não');
+ assert.equal(out.itens.find(x=>dg(x.processo)===dg(cnj(4))).origemIndicacao,'Ex Officio');
+ assert.equal(out.itens.find(x=>dg(x.processo)===dg(cnj(1))).operacional.servidor,'Ana');
+ assert.equal(out.fora_fila[0].destino,'Sessão');assert.equal(out.fora_fila[0].retiradaPor,'Bruno');
+ assert.ok(!ativos.includes(dg(cnj(5))),'urgência sem indicação monocrática não entra na fila');
+});
+
+test('Ex Officio registra origem, destino anterior e retirada sem apagar a urgência',()=>{
+ const src=read('apoio/ex-officio/api/_mono.js'),i=src.indexOf('function registrarRastro('),j=src.indexOf('function itemIntegracao(',i);
+ assert.ok(i>=0&&j>i,'trilha de proveniência ausente');
+ const f=new Function(src.slice(i,j)+';return registrarRastro;')();
+ const atual={producao:{Destino:'Monocrática'},controles:{}},antes={producao:{Destino:'Sessão'},controles:{}},out=[];
+ f(atual,{mono:true},out,antes,'Ana','2026-11-29T12:00:00Z');
+ assert.equal(atual.controles['Monocrática - Origem da indicação'],'Ex Officio');
+ assert.equal(atual.controles['Monocrática - Destino anterior'],'Sessão');
+ assert.equal(atual.controles['Monocrática - Registrada em'],'2026-11-29');
+ const retirado={producao:{Destino:'Sessão'},controles:Object.assign({},atual.controles)},antesRetirada={producao:{Destino:'Monocrática'},controles:Object.assign({},atual.controles)},out2=[];
+ f(retirado,{mono:false},out2,antesRetirada,'Ana','2026-11-30T12:00:00Z');
+ assert.equal(retirado.controles['Monocrática - Retirada em'],'2026-11-30');
+ assert.equal(retirado.controles['Monocrática - Retirada por'],'Ana');
+ const sessao={producao:{Destino:'Sessão'},controles:{}};
+ f(sessao,{mono:false},[],{producao:{Destino:'Sessão'},controles:{}},'Ana','2026-11-30T12:00:00Z');
+ assert.deepEqual(sessao.controles,{},'retirar urgência não cria retirada nem apaga destino de Sessão');
+});
+
+test('payload de integração do Ex Officio é mínimo e não expõe cartão ou observações',()=>{
+ const src=read('apoio/ex-officio/api/_mono.js'),i=src.indexOf('function registrarRastro('),j=src.indexOf('const vale =',i);
+ const f=new Function(src.slice(i,j)+';return itemIntegracao;')();
+ const x=f({processo:'5000187-84.2026.4.03.0001',producao:{Destino:'Monocrática',SERVIDOR:'Ana',Assinado:'Sim','Data da Assinatura':'2026-11-29'},controles:{'Monocrática - Registrada em':'2026-11-28','Monocrática - Origem da indicação':'Ex Officio','_monoExtra':'{"cartao":{"notas":["sigilosa"]}}'}},{assunto:'Tema',classe:'Agravo de instrumento',partes:'A x B',tarefa:'No gabinete'});
+ assert.equal(x.mono,true);assert.equal(x.origemIndicacao,'Ex Officio');assert.equal(x.servidor,'Ana');assert.equal(x.assinado,true);
+ assert.equal(x.assunto,'Tema');assert.equal(x.classe,'Agravo de instrumento');
+ assert.equal(Object.prototype.hasOwnProperty.call(x,'ctl'),false);assert.equal(Object.prototype.hasOwnProperty.call(x,'obs'),false);
+});
+
+test('gravação da ficha aceita patch calculado sobre o registro atual e fornece snapshot anterior',()=>{
+ const src=read('apoio/ex-officio/api/_ficha.js');
+ assert.match(src,/const patch = typeof mud === 'function' \\? mud\\(r\\) : mud/);
+ assert.match(src,/if \\(extra\\) extra\\(r, out, antes\\)/);
+ assert.match(html,/cogApi\\('\\/api\\/pauta\\?mono=1&integracao=1'\\)/);
+ assert.match(html,/setInterval\\(\\(\\)=>\\{if\\(COG==='mono'/);
+});
