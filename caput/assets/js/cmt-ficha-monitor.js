@@ -15,8 +15,14 @@
   function linha(cnj) { var w = mw(), c = w && w.__painelCentralComponent, R = (c && c.rows) || []; for (var i = 0; i < R.length; i++) if (dg(R[i].processo || R[i].Processo) === dg(cnj)) return R[i]; return null; }
   function registro(O, cnj) { var R = O.registros || []; for (var i = 0; i < R.length; i++) if (dg(R[i].processo) === dg(cnj)) return R[i]; return null; }
   var copia = function (o) { return o ? JSON.parse(JSON.stringify(o)) : null; };
+  function minutasDoProcesso(cnj) {
+    var url = '/api/painel?lote=1&processo=' + encodeURIComponent(dg(cnj)) + '&minutas=1';
+    return fetch(url, { credentials: 'same-origin', cache: 'no-store' }).then(function (r) {
+      return r.json().then(function (j) { if (!r.ok) throw new Error(j.erro || ('HTTP ' + r.status)); return { minutas: j.minutas || [], relator: !!j.relator }; });
+    }).catch(function (e) { return { minutas: [], erro: e && e.message || 'Não foi possível consultar as minutas.' }; });
+  }
   var AD = {
-    carregar: function (cnj) { return Promise.all([ficha(), oper()]).then(function (x) { return { ficha: x[0], operacional: copia(registro(x[1], cnj)), fonte: linha(cnj) || {}, gestor: true }; }); },
+    carregar: function (cnj) { return Promise.all([ficha(), oper(), minutasDoProcesso(cnj)]).then(function (x) { return { ficha: x[0], operacional: copia(registro(x[1], cnj)), fonte: linha(cnj) || {}, gestor: true, minutas: x[2].minutas, minutasRelator: x[2].relator, minutasErro: x[2].erro || '' }; }); },
     gravar: function (cnj, campos) {
       // Grava o documento completo no GitHub; a fila única impede que dois registros
       // editados na mesma aba sobrescrevam um ao outro durante commits simultâneos.
