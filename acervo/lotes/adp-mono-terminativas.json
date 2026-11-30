@@ -22430,6 +22430,72 @@
    "ajustes": [],
    "pendencias": [],
    "minuta": false
+  },
+  {
+   "sessao": "",
+   "item": 280,
+   "processo": "5001501-03.2023.4.03.6005",
+   "recurso": "Apelação cível",
+   "partes": "",
+   "exequente": "",
+   "executado": "",
+   "assunto": "Revalida · diploma na inscrição · IRDR 5",
+   "assunto_detalhado": "",
+   "grupo": "",
+   "tipo_caso": "",
+   "resultado": "",
+   "modelo": "",
+   "variacoes": [
+    "MONO",
+    "PJE"
+   ],
+   "observacao": "Pulada em 30/11/2026: no AI 5017920-71.2023 (4ª Turma, 22/02/2024) o TRF3 cassou a liminar porque a impetrante ainda não tinha concluído o curso (12º semestre), situação que a própria tese do IRDR 5 não alcança; a sentença diz que ela tinha certificado de conclusão. Depois da sentença houve pedido de cumprimento, mandado ao INEP e petições em 2024. Aplicar o IRDR 5 exige decidir esse ponto de fato, o que fica para o Relator.",
+   "peculiaridades": "",
+   "peculiaridades_relator": "",
+   "orientacao": "",
+   "equipe": {
+    "minuta": "",
+    "correcao": "",
+    "situacao": "A minutar"
+   },
+   "mpf": "",
+   "triagem": {},
+   "ajustes": [],
+   "pendencias": [],
+   "minuta": false
+  },
+  {
+   "sessao": "",
+   "item": 281,
+   "processo": "5002513-96.2025.4.03.6000",
+   "recurso": "Apelação cível",
+   "partes": "",
+   "exequente": "",
+   "executado": "",
+   "assunto": "Revalida · diploma na inscrição (IRDR 5/TRF3)",
+   "assunto_detalhado": "",
+   "grupo": "t12",
+   "tipo_caso": "Mandado de segurança concedido · Revalida · IRDR 5/TRF3",
+   "resultado": "Ato a proferir: decisão monocrática de desprovimento da apelação do INEP e da remessa oficial (inscrição no Revalida sem diploma: IRDR 5/TRF3)",
+   "modelo": "",
+   "variacoes": [
+    "MONO",
+    "PJE"
+   ],
+   "observacao": "Minutada em 30/11/2026 para lançamento no PJe (pedido do dutra).",
+   "peculiaridades": "",
+   "peculiaridades_relator": "",
+   "orientacao": "",
+   "equipe": {
+    "minuta": "",
+    "correcao": "",
+    "situacao": "A minutar"
+   },
+   "mpf": "",
+   "triagem": {},
+   "ajustes": [],
+   "pendencias": [],
+   "minuta": true
   }
  ]
 }
