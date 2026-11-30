@@ -648,3 +648,75 @@ html[data-tema=escuro] body.hero-redesign-v53 #gab :is(.hero-tri-with-dock,.hero
 /* 0.77.58: Marcar todas como lidas, na faixa das Notificações */
 html body #del-app .gx-ler-todas{font-size:10.5px;white-space:nowrap;padding:0 6px;color:var(--p53-teal,#235a55)}
 html body #del-app .gx-ler-todas:hover{text-decoration:underline}
+
+/* 0.77.61 · ajustes visuais da análise de 30/11/2026 (só apresentação). Escala 0.77.0: rótulo de seção 9,5 caixa alta ouro,
+   título do caso Georgia 16 com ponto dourado; tokens --p53-*. */
+/* Encaminhamento (diálogo): "Situação para julgar" em linha inteira, sem quebrar letra a letra; tipos de julgamento em largura total; legenda única */
+html body.hero-redesign-v53 .hero-pront-dialog .pm-sitj{display:flex!important;flex-wrap:wrap!important;align-items:center!important;gap:6px 8px!important;grid-column:1/-1!important;min-width:0}
+html body.hero-redesign-v53 .hero-pront-dialog .pm-sitj>.gl{flex:1 1 100%!important;min-width:0!important;width:auto!important;white-space:normal!important;word-break:normal!important;overflow-wrap:normal!important}
+html body.hero-redesign-v53 .hero-pront-dialog .pm-sitj .au-tag{display:inline-block;white-space:nowrap;margin-left:4px}
+html body.hero-redesign-v53 .hero-pront-dialog .pm-sitj>small{flex:1 1 100%}
+html body.hero-redesign-v53 .hero-pront-dialog .hero-enc-tipo{grid-template-columns:minmax(0,1fr)!important}
+html body.hero-redesign-v53 .hero-pront-dialog .hero-v53-section-head>small{display:none!important}
+/* Diligências: "Etapa" ao lado do seletor, sem quebrar */
+html body.hero-redesign-v53 .gx-et{display:inline-flex!important;align-items:center;gap:6px;white-space:nowrap}
+html body.hero-redesign-v53 .gx-et select{min-width:0}
+/* Prioridade: uma régua só (Diligências e Urgências): urgente e alta em vermelho, média em âmbar, baixa em cinza */
+html body.hero-redesign-v53 :is(.gx-c.u-urgente,.gx-c.u-alta,.gx-c.u-media,.gx-c.u-baixa){border:1px solid currentColor!important;border-radius:4px!important;padding:1px 6px!important;font:650 10px/1.4 var(--cmt-font,system-ui)!important}
+html body.hero-redesign-v53 .gx-c.u-urgente{background:#a7433d!important;color:#fff!important;border-color:#a7433d!important}
+html body.hero-redesign-v53 .gx-c.u-alta{background:#f8e5e2!important;color:#a7433d!important}
+html body.hero-redesign-v53 .gx-c.u-media{background:#f7ecd9!important;color:#8a5a12!important}
+html body.hero-redesign-v53 .gx-c.u-baixa{background:transparent!important;color:var(--p53-muted,#55584f)!important}
+html[data-tema=escuro] body.hero-redesign-v53 .gx-c.u-alta{background:#3a2220!important;color:#f2a397!important}
+html[data-tema=escuro] body.hero-redesign-v53 .gx-c.u-media{background:#33291a!important;color:#f3c48f!important}
+/* Faixa fixa: o cartão do processo fica logo abaixo do cabeçalho (altura medida em --h53-topo), sem se esconder sob ele */
+html body.hero-redesign-v53 #gab .pc.pm:has(.hero-v53-tabs>[aria-selected=true]:not([data-rot="res"])){top:var(--h53-topo,40px)!important}
+/* Cabeçalho do Resumo: Encaminhamento e Indexação na linha dos dias na tarefa */
+html body.hero-redesign-v53 #gab .pm-top{display:flex!important;align-items:center!important;gap:8px!important;flex-wrap:wrap}
+html body.hero-redesign-v53 #gab .pm-top>.hero-pront-commands{margin:0 0 0 auto!important;padding:0!important;border:0!important;display:flex!important;gap:4px!important;background:transparent!important;position:static!important}
+html body.hero-redesign-v53 #gab .hero-pront-commands>.hero-pront-command{min-height:24px!important;padding:2px 8px!important;font:600 10.5px/1.3 var(--cmt-font,system-ui)!important;border-radius:4px!important}
+html body.hero-redesign-v53 #gab .hero-pront-commands:not(.pv-cmds-topo){justify-content:flex-end}
+/* Título do caso em Georgia 16 com ponto dourado (escala 0.77.0); seção por extenso */
+html body.hero-redesign-v53 #gab .hero-top-classif .hero-assunto-stack>span.hero-assunto-cnj:first-child{font:600 16px/1.3 Georgia,"Times New Roman",serif!important;letter-spacing:0!important}
+html body.hero-redesign-v53 #gab .hero-top-classif span.hero-assunto-cnj::after{content:".";color:var(--p53-gold,#a57829)}
+html body.hero-redesign-v53 #gab .hero-top-classif .hero-secao{white-space:nowrap}
+/* Etapas: nome da etapa na cor dela quando feita ou atual, como no painel do Office */
+html body.hero-redesign-v53 #gab section.hero-steps .pv-stage:is(.ok,.at)>b{color:var(--stage-color)!important}
+/* Rótulos de seção do Resumo: um só estilo (9,5 caixa alta ouro) */
+html body.hero-redesign-v53 #gab .hero-top-page :is(h4.pm-mer-h:not(.hero-editorial-heading-main),.pm-tf>span:first-child,.pm-sit .pc-sh,.pm-sit .pc-sh h3,.hero-aut-historico>summary){font:700 9.5px/1.4 var(--cmt-font,system-ui)!important;text-transform:uppercase!important;letter-spacing:.12em!important;color:var(--p53-gold,#a57829)!important}
+/* Recolhíveis do Resumo: seta e título na mesma linha */
+html body.hero-redesign-v53 #gab .hero-top-page details>summary{display:flex!important;align-items:center!important;gap:6px!important;list-style:none}
+html body.hero-redesign-v53 #gab .hero-top-page details>summary::-webkit-details-marker{display:none}
+html body.hero-redesign-v53 #gab .hero-top-page details:is(.hero-v53-coverage,.hero-aut-historico)>summary::before{content:"";flex:none;width:6px;height:6px;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:rotate(-45deg);transition:transform .15s}
+html body.hero-redesign-v53 #gab .hero-top-page details:is(.hero-v53-coverage,.hero-aut-historico)[open]>summary::before{transform:rotate(45deg)}
+html body.hero-redesign-v53 #gab .hero-top-page details.hero-v53-coverage>summary{font:650 12.5px/1.35 var(--cmt-font,system-ui)!important}
+/* Triagem e Produção: título do passo à esquerda, seta à direita (como os demais recolhíveis) */
+html body.hero-redesign-v53 #gab ol.rt>li.hero-route-step>.rt-c>.rt-h{display:flex!important;flex-direction:row!important;align-items:center!important;justify-content:space-between!important;text-align:left!important;gap:8px}
+html body.hero-redesign-v53 #gab ol.rt>li.hero-route-step>.rt-c>.rt-h>b{text-align:left!important}
+html body.hero-redesign-v53 #gab .rt-b .pv-docref .pv-docline{padding-left:9px}
+/* Corretor: aviso sem editor no mesmo estilo dos avisos do Gerador */
+html body.hero-redesign-v53 .mn-ed p.status.mn-err{margin:6px 10px!important;padding:7px 10px!important;border:1px solid #e3c995!important;border-radius:6px!important;background:#fcf5e4!important;color:#7a5414!important;font-size:11.5px!important}
+html[data-tema=escuro] body.hero-redesign-v53 .mn-ed p.status.mn-err{background:#33291a!important;border-color:#6b5323!important;color:#f3c48f!important}
+html body.hero-redesign-v53 .hero-review-document .mn-ed-h .mn-tg b,html body.hero-redesign-v53 .hero-review-ref-head .hero-v53-page-title{text-transform:uppercase!important;letter-spacing:.12em!important;font-size:9.5px!important}
+/* Produção: "Consultar peças e documentos nos Autos" como link, não como campo */
+html body.hero-redesign-v53 #gab .rt-b .pv-consulta-autos{display:inline-block;border:0!important;background:none!important;padding:0!important;color:var(--p53-accent,#235a55)!important;text-decoration:underline;cursor:pointer;font-size:11px!important}
+/* Painel estreito (até 400 px): atalhos do topo só com ícone e número; Etapas · Acompanhamento · Monitoramento sem cortar */
+@media (max-width:400px){
+ html body.hero-redesign-v53 #topo-u>#tu-gestao.tu-gestao>button .nav-icon{display:inline-flex!important}
+ html body.hero-redesign-v53 #topo-u>#tu-gestao.tu-gestao>button .nav-text b{font-size:0!important;letter-spacing:0!important}
+ html body.hero-redesign-v53 #topo-u>#tu-gestao.tu-gestao>button .nav-text b .conf-badge{font-size:9px!important}
+ html body.hero-redesign-v53 #topo-u>#tu-gestao.tu-gestao>button{min-width:0!important;padding-inline:6px!important}
+ html body.hero-redesign-v53 #gab section.hero-steps .hero-steps-head{flex-wrap:wrap!important;row-gap:6px}
+ html body.hero-redesign-v53 #gab section.hero-steps .hero-steps-head>.hero-v53-dock-tabs{flex:0 0 auto!important;min-width:auto!important;max-width:100%;overflow:visible!important}
+ html body.hero-redesign-v53 #gab section.hero-steps .hero-v53-dock-tabs>button{padding-inline:5px!important;letter-spacing:0!important}
+}
+/* Tema escuro: cores por etapa nos roteiros (decisão de 26/11), em tons escuros de cada cor */
+html[data-tema=escuro] body.hero-redesign-v53 #gab :is(.hero-tri-with-dock,.hero-route-production) ol.rt>li.hero-route-step[data-route-tone=azul]{--rs-head:#1f3446;--rs-body:#192a38;--rs-edge:#36556f}
+html[data-tema=escuro] body.hero-redesign-v53 #gab :is(.hero-tri-with-dock,.hero-route-production) ol.rt>li.hero-route-step[data-route-tone=lilas]{--rs-head:#2e2740;--rs-body:#241f33;--rs-edge:#4e4366}
+html[data-tema=escuro] body.hero-redesign-v53 #gab :is(.hero-tri-with-dock,.hero-route-production) ol.rt>li.hero-route-step[data-route-tone=verde]{--rs-head:#233624;--rs-body:#1b2b1d;--rs-edge:#3d5a3f}
+html[data-tema=escuro] body.hero-redesign-v53 #gab :is(.hero-tri-with-dock,.hero-route-production) ol.rt>li.hero-route-step[data-route-tone=rosa]{--rs-head:#3b2530;--rs-body:#2e1d26;--rs-edge:#5f3d4c}
+html[data-tema=escuro] body.hero-redesign-v53 #gab :is(.hero-tri-with-dock,.hero-route-production) ol.rt>li.hero-route-step[data-route-tone=turquesa]{--rs-head:#1d3836;--rs-body:#172c2b;--rs-edge:#355d59}
+html[data-tema=escuro] body.hero-redesign-v53 #gab :is(.hero-tri-with-dock,.hero-route-production) ol.rt>li.hero-route-step[data-route-tone=areia]{--rs-head:#3a3020;--rs-body:#2c2519;--rs-edge:#5e4e30}
+html[data-tema=escuro] body.hero-redesign-v53 #gab :is(.hero-tri-with-dock,.hero-route-production) ol.rt>li.hero-route-step.is-al[data-route-tone]{--rs-head:#41321a;--rs-body:#302616;--rs-edge:#6b5323}
+/* PJe: o botão ◐ dentro das opções do PJe repete o do cabeçalho (que o aciona); fica oculto */
+html body.hero-redesign-v53 #pje-bar #pje-tema{display:none!important}
