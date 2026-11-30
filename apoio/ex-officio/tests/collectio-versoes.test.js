@@ -60,6 +60,25 @@ const NOVA = { relatorio: ['Trata-se de remessa necessária e de apelações à 
   voto: ['Senhores Desembargadores, nego provimento às apelações e à remessa necessária.', 'É como voto.'], ementa: ['DIREITO TRIBUTÁRIO.', '1. Apelações e remessa necessária desprovidas.'],
   acordao: ['Vistos e relatados estes autos...'] };
 
+test('a ficha consulta as minutas de um processo em todas as coleções pelo prefixo CNJ', async () => {
+  const amb = ambiente();
+  amb.mock.gh = async p => p === '/contents/acervo/lotes?ref=main' ? [{ name: 'acorrigir.json' }] : [];
+  amb.data[MIN].vigente = 'v1';
+  amb.data[MIN].registrado_por = 'Bruno';
+  amb.data[MIN].versoes = [{ id: 'v1', por: 'Bruno', em: '2026-11-21', rotulo: 'Minuta original', paragrafos: { relatorio: 2, voto: 2, ementa: 1, acordao: 0 } }];
+  await comHandler(amb, async run => {
+    const r = await run('GET', { processo: P, minutas: '1' });
+    assert.equal(r.code, 200, JSON.stringify(r.body));
+    assert.equal(r.body.processo, P.replace(/\\D/g, ''));
+    assert.equal(r.body.minutas.length, 1);
+    assert.equal(r.body.minutas[0].id, 'acorrigir');
+    assert.equal(r.body.minutas[0].vigente, 'v1');
+    assert.equal(r.body.minutas[0].registrado_por, 'Bruno');
+    assert.equal(r.body.minutas[0].versoes[0].por, 'Bruno');
+    assert.equal(r.body.minutas[0].versoes[0].em, '2026-11-21');
+  });
+});
+
 test('registrar outra versão sem trocar a vigente guarda a minuta anterior como v1', async () => {
   const amb = ambiente();
   await comHandler(amb, async run => {
