@@ -22034,6 +22034,105 @@
    "ajustes": [],
    "pendencias": [],
    "minuta": true
+  },
+  {
+   "sessao": "",
+   "item": 268,
+   "processo": "0001165-41.2019.4.03.6000",
+   "recurso": "Apelação cível",
+   "partes": "",
+   "exequente": "",
+   "executado": "",
+   "assunto": "Embargos à execução fiscal · honorários (Tema 1.229)",
+   "assunto_detalhado": "",
+   "grupo": "",
+   "tipo_caso": "",
+   "resultado": "",
+   "modelo": "",
+   "variacoes": [
+    "MONO",
+    "PJE"
+   ],
+   "observacao": "Não minutada em 30/11/2026 (lançamento PJe): a tempestividade depende de decidir se os embargos de declaração com ID de sentença de outro processo (mesma matéria de honorários) foram erro grosseiro ou erro material escusável; a apelação alega o segundo. Questão para o Relator.",
+   "peculiaridades": "",
+   "peculiaridades_relator": "",
+   "orientacao": "",
+   "equipe": {
+    "minuta": "",
+    "correcao": "",
+    "situacao": "A minutar"
+   },
+   "mpf": "",
+   "triagem": {},
+   "ajustes": [],
+   "pendencias": [],
+   "minuta": false
+  },
+  {
+   "sessao": "",
+   "item": 269,
+   "processo": "0006772-74.2015.4.03.6000",
+   "recurso": "Apelação cível",
+   "partes": "",
+   "exequente": "",
+   "executado": "",
+   "assunto": "Ação anulatória de débito tributário (IRPF) · apelação",
+   "assunto_detalhado": "",
+   "grupo": "",
+   "tipo_caso": "",
+   "resultado": "",
+   "modelo": "",
+   "variacoes": [
+    "MONO",
+    "PJE"
+   ],
+   "observacao": "Não minutada em 30/11/2026 (lançamento PJe): a intempestividade é discutível, porque o próprio Juízo mandou intimar pessoalmente o autor da sentença 'a fim de evitar eventual nulidade' (ID 359527518), intimação feita em 16/06/2025, e a apelação de 08/07/2025 pode estar no prazo contado dela. Questão para o Relator.",
+   "peculiaridades": "",
+   "peculiaridades_relator": "",
+   "orientacao": "",
+   "equipe": {
+    "minuta": "",
+    "correcao": "",
+    "situacao": "A minutar"
+   },
+   "mpf": "",
+   "triagem": {},
+   "ajustes": [],
+   "pendencias": [],
+   "minuta": false
+  },
+  {
+   "sessao": "",
+   "item": 270,
+   "processo": "5001023-33.2025.4.03.6002",
+   "recurso": "Apelação cível",
+   "partes": "",
+   "exequente": "",
+   "executado": "",
+   "assunto": "Mandado de segurança · PERSE · apelação intempestiva",
+   "assunto_detalhado": "",
+   "grupo": "t12",
+   "tipo_caso": "Mandado de segurança · PERSE · encerramento da alíquota zero pelo limite de custo fiscal",
+   "resultado": "Ato a proferir: decisão monocrática de não conhecimento da apelação (intempestiva: ciência 11/11/2025, data limite 04/12/2025, juntada 05/12/2025)",
+   "modelo": "",
+   "variacoes": [
+    "MONO",
+    "PJE"
+   ],
+   "observacao": "Minutada em 30/11/2026 para lançamento no PJe (pedido do dutra).",
+   "peculiaridades": "",
+   "peculiaridades_relator": "",
+   "orientacao": "",
+   "equipe": {
+    "minuta": "",
+    "correcao": "",
+    "situacao": "A minutar"
+   },
+   "mpf": "",
+   "triagem": {},
+   "ajustes": [],
+   "pendencias": [],
+   "minuta": true
   }
  ]
 }
