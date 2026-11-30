@@ -4763,7 +4763,7 @@ function cogWorkspaceMetrics(k,base,task,visiveis){
   const L=visiveis||[],ids=new Set(L.map(o=>o.d)),S=cogSelecaoData().filter(x=>ids.has(x.o.d));
   const reserva=S.filter(x=>x.sess==='reserva').length,sessoes=new Set(S.filter(x=>x.sess!=='reserva').map(x=>x.sess)).size,pend=L.filter(cogTemPendencia).length;
   return '<section class="cog-work-metrics" aria-label="Indicadores da seleção prévia">'+
-   cogWorkspaceMetric('Processos selecionados',L.length,'no recorte atual')+
+   cogWorkspaceMetric('Na seleção prévia',L.length,'no recorte atual')+
    cogWorkspaceMetric('Banco de reserva',reserva,'sem sessão definida')+
    cogWorkspaceMetric('Sessões com processos',sessoes,'sessões futuras elegíveis')+
    cogWorkspaceMetric('Com pendências',pend,'exigem conferência ou providência')+
