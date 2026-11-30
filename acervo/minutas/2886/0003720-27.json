@@ -6,7 +6,7 @@
  "sessao": "2026-12-07",
  "item": "84",
  "padrao": "",
- "origem": "Minuta redigida no gabinete (30/11/2026), sem modelo na tabela vigente. Base: precedentes do Relator sobre adequação da execução à coisa julgada, inclusive de ofício (ApCiv 0004047-04.2015, DJEN 23/02/2023; AI 5031383-17.2022, 13/06/2023; AI 5020269-81.2022, 12/10/2022). Pendências: a sentença de 19/07/2019 está nos volumes digitalizados (IDs 25067590 e 25068301 do primeiro grau), sem ID próprio identificado nesta instância; conferir antes da liberação. Trânsito em julgado certificado em 31/05/2021 (ID 221950410) apenas para os capítulos não recorridos (despacho ID 221950409).",
+ "origem": "Revisão contra os autos em 30/11/2026: sentença de 19/07/2019 localizada nos volumes digitalizados (fls. 1872/1917), sem ID próprio",
  "versoes": [
   {
    "id": "v1",
@@ -20,16 +20,29 @@
     "ementa": 16,
     "acordao": 1
    }
+  },
+  {
+   "id": "v2",
+   "rotulo": "Revisão de 30/11/2026",
+   "por": "Claude",
+   "em": "2026-11-30",
+   "origem": "Revisão contra os autos em 30/11/2026: sentença de 19/07/2019 localizada nos volumes digitalizados (fls. 1872/1917), sem ID próprio",
+   "paragrafos": {
+    "relatorio": 5,
+    "voto": 14,
+    "ementa": 16,
+    "acordao": 1
+   }
   }
  ],
- "vigente": "v1",
- "rotulo": "Minuta · honorários sobre o valor da causa (coisa julgada)",
- "registrado_por": "Bruno",
+ "vigente": "v2",
+ "rotulo": "Revisão de 30/11/2026",
+ "registrado_por": "Claude",
  "atualizado_em": "2026-11-30",
  "edicoes_na_versao": 0,
  "secoes": {
   "relatorio": [
-   "Trata-se de apelação à sentença que, em embargos à execução opostos pelo INSS à execução do título judicial formado na ação ordinária 0003539-07.1994.4.03.6000 e na ação cautelar 94.0001691-3, relativas ao reajuste de 28,86%, julgou parcialmente procedentes os embargos e, no que interessa ao recurso, reconheceu, de ofício, excesso na execução dos honorários advocatícios promovida pelo advogado Edson Pereira Campos, por terem sido calculados sobre o crédito de cada exequente, e não sobre o valor da causa, como fixado no título, apurando crédito de R$ 20,73 (5% e 10% sobre o valor da causa de CR$ 41.000,00, convertido e atualizado para abril de 2002, em R$ 138,24), condenando o embargado em verba honorária de 10% sobre a diferença entre o valor executado a título de honorários e o admitido pelo INSS, e determinando a formação de apenso para que o INSS requeira o que de direito, com vistas à recomposição do erário.",
+   "Trata-se de apelação à sentença (fls. 1872/1917 dos autos físicos digitalizados) que, em embargos à execução opostos pelo INSS à execução do título judicial formado na ação ordinária 0003539-07.1994.4.03.6000 e na ação cautelar 94.0001691-3, relativas ao reajuste de 28,86%, julgou parcialmente procedentes os embargos e, no que interessa ao recurso, reconheceu, de ofício, excesso na execução dos honorários advocatícios promovida pelo advogado Edson Pereira Campos, por terem sido calculados sobre o crédito de cada exequente, e não sobre o valor da causa, como fixado no título, apurando crédito de R$ 20,73 (5% e 10% sobre o valor da causa de CR$ 41.000,00, convertido e atualizado para abril de 2002, em R$ 138,24), condenando o embargado em verba honorária de 10% sobre a diferença entre o valor executado a título de honorários e o admitido pelo INSS, e determinando a formação de apenso para que o INSS requeira o que de direito, com vistas à recomposição do erário.",
    "Os embargos de declaração do apelante foram rejeitados (ID 221950395), assentando o Juízo que a alegação de prescrição, deduzida após os embargos de declaração, era intempestiva e alheia ao objeto da causa, pois a repetição dos valores recebidos a maior foi relegada ao apenso.",
    "Apelou Edson Pereira Campos (ID 221950398), alegando, em suma, que: (1) em prejudicial de mérito, prescreveu a pretensão do INSS de reaver os honorários supostamente pagos a maior, matéria que pode ser alegada em qualquer grau de jurisdição (artigo 193 do Código Civil); (2) a sentença é extra petita, pois o INSS não impugnou os honorários nos embargos e com eles concordou, tendo o Juízo agido de ofício em seu lugar, com ofensa aos artigos 2º, 7º, 141, 490 e 492 do CPC e ao artigo 5º, LV, da CF; (3) o valor da causa da ação principal foi meramente estimativo, de modo que os honorários devem incidir sobre o proveito econômico obtido, nos termos dos artigos 20, § 3º, do CPC/1973 e 85, § 2º, do CPC, e da Súmula Vinculante 47; e (4) a fixação em R$ 20,73 é irrisória e ofende a dignidade da advocacia, requerendo a condenação do INSS em honorários de 20% sobre o excesso reconhecido.",
    "Houve contrarrazões pelo INSS (ID 221950405), sustentando que o título fixou a verba honorária sobre o valor da causa e que a pretensão do apelante afronta a coisa julgada.",
