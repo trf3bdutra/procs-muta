@@ -21638,6 +21638,39 @@
    "ajustes": [],
    "pendencias": [],
    "minuta": true
+  },
+  {
+   "sessao": "",
+   "item": 256,
+   "processo": "0000647-41.2025.4.03.6000",
+   "recurso": "Apelação cível",
+   "partes": "",
+   "exequente": "",
+   "executado": "",
+   "assunto": "Concurso público · remarcação de TAF por motivo de saúde (Tema 335/STF)",
+   "assunto_detalhado": "",
+   "grupo": "t11",
+   "tipo_caso": "Mandado de segurança · CPNUJE/Cebraspe · TAF · AVC",
+   "resultado": "Ato a proferir: decisão monocrática de desprovimento da apelação da impetrante (Tema 335/STF; Tema 973/STF afasta analogia com gestante)",
+   "modelo": "",
+   "variacoes": [
+    "MONO",
+    "PJE"
+   ],
+   "observacao": "Minutada em 30/11/2026 para lançamento no PJe (pedido do dutra).",
+   "peculiaridades": "",
+   "peculiaridades_relator": "",
+   "orientacao": "",
+   "equipe": {
+    "minuta": "",
+    "correcao": "",
+    "situacao": "A minutar"
+   },
+   "mpf": "",
+   "triagem": {},
+   "ajustes": [],
+   "pendencias": [],
+   "minuta": true
   }
  ]
 }
