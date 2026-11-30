@@ -177,7 +177,7 @@ em.it{font-family:var(--eser);font-style:italic;font-weight:400;color:var(--eo)}
 .mdoc{max-height:440px;overflow:auto;background:var(--ew);border:1px solid var(--el);padding:6px 26px 18px;font:14.5px/1.6 var(--eser);color:var(--ei)}
 .mdoc h4{font:400 10px var(--emono);letter-spacing:.2em;text-align:center;margin:16px 0 10px;color:var(--em)}
 .mdoc p{margin:0 0 9px;text-align:justify;text-indent:2.5em}
-.mdoc p.pe{text-indent:0}.mdoc p.cit{margin:0 0 9px 2.5em;text-indent:0}.mdoc p b{font-weight:700}.mdoc p i{font-style:italic}
+.mdoc p.pe{text-indent:0}.mdoc p.cit{margin:0 0 9px 2.5em;text-indent:0}.mdoc p.mcp{display:flex;flex-wrap:wrap;align-items:center;gap:6px;text-indent:0;margin:6px 0 2px;font:400 10px var(--emono);letter-spacing:.08em;text-transform:uppercase;color:var(--em)}.mdoc .pjcp{font:400 10px var(--emono);letter-spacing:.06em;text-transform:uppercase;padding:2px 8px;border:1px solid var(--el);border-radius:4px;background:transparent;color:var(--eo2);cursor:pointer}.mdoc .pjcp:hover{border-color:var(--eo2)}.mdoc .pjcp:disabled{opacity:.7;cursor:default}.mdoc p b{font-weight:700}.mdoc p i{font-style:italic}
 .mdoc .mmov{margin:14px 0 2px;padding:8px 12px;border:1px solid var(--el);border-left:3px solid var(--eo2);font:400 12.5px/1.5 var(--eser);text-indent:0}.mdoc .mmov b{display:block;font:400 10px var(--emono);letter-spacing:.12em;text-transform:uppercase;color:var(--eo2);margin-bottom:3px}.mdoc .mmov .mcod{font:600 12px var(--emono)}.mdoc .mmov i{display:block;color:var(--em);font-size:11.5px;margin-top:2px}
 .mdoc .mcab{display:flex;justify-content:space-between;gap:10px;text-indent:0;margin:6px 0 0;padding-bottom:6px;border-bottom:1px dashed var(--el);font:400 10px var(--emono);letter-spacing:.08em;text-transform:uppercase;color:var(--eo2)}
 .b[disabled]{opacity:.4;cursor:not-allowed}
@@ -861,19 +861,22 @@ function docHtml(d){
   if(d&&d.erro)return `<p class="vazio" style="padding:0">${esc(d.erro)}</p>`;
   const s=d.secoes||{};
   const cab=`<p class="mcab"><span>Minuta vigente${d.vigente?' · '+esc(d.vigente):''}${d.rotulo?' · '+esc(d.rotulo):''}</span>${d.atualizado_em?`<span>${br(d.atualizado_em)}</span>`:''}</p>`;
-  return cab+SECS.map(([k,rot])=>(s[k]||[]).length?`<h4>${esc(rotSec(k,rot,d).toUpperCase())}</h4>`+parsHtml(k,s[k]):'').join('')+(ehMono(d)?movHtml(d):'');
+  const cp=SECS.filter(([k])=>(s[k]||[]).length).map(([k,rot])=>`<button type="button" class="pjcp" data-pjcp="${k}" title="Copia com a formatação do gabinete, para colar no editor do PJe">${esc(rotSec(k,rot,d))}</button>`).join('');
+  const cpb=cp?`<p class="mcp"><span>Copiar para o PJe</span>${cp}<button type="button" class="pjcp" data-pjcp="*" title="Copia todas as seções, na ordem da minuta">Tudo</button></p>`:'';
+  return cab+cpb+SECS.map(([k,rot])=>(s[k]||[]).length?`<h4 data-sec="${k}">${esc(rotSec(k,rot,d).toUpperCase())}</h4>`+parsHtml(k,s[k]):'').join('')+(ehMono(d)?movHtml(d):'');
 }
 /* formatação padrão do gabinete (Manual de redação, 1.7 e 5.06): parágrafo justificado com recuo na primeira linha;
-   transcrição (parágrafo entre aspas ou precedente "Classe número, Rel. …, DJEN data: “…”") em bloco recuado e em itálico,
+   transcrição (parágrafo entre aspas, parágrafo depois de "assim ementado:" ou "nos seguintes termos:", ou precedente "Classe número, Rel. …, DJEN data: “…”") em bloco recuado e em itálico,
    com a cabeça do precedente e o "(g.n.)" sem itálico; transcrição curta dentro do parágrafo em itálico;
    ementa sem recuo, cabeçalho e subtítulos (I. Caso em exame…) em negrito, número do item em negrito
    e rodapé com os rótulos em itálico depois de "__________". Só exibição: o texto gravado não muda. */
-const RE_ASP=/“(?:[^“”]|“[^“”]*”){40,}?”|"[^"]{40,}?"/g;
+const RE_ASP=/“(?:[^“”]|“[^“”]*”){40,}?”|"[^"”]{40,}?["”]|“[^“”"]{40,}?"/g;
+const RE_TRANS=/(?:ementad[oa]|seguinte ementa|seguintes termos|in verbis|verbis)\s*:\s*$/i;
 const RE_PREC=/^([^“"]{8,300}?\b(?:DJe|DJEN|DJU|DJ|e-DJF3(?: Judicial 1)?|intima[çc][ãa]o via sistema|publica[çc][ãa]o)\b[^“":]{0,60}:\s*)(?=[“"])/;
 const RE_GN=/(\s*\(g\.\s?n\.\)[.;:]?)$/;
 function fmtInl(t){t=String(t||'');let h='',i=0;t.replace(RE_ASP,(m,o)=>{h+=esc(t.slice(i,o))+esc(m[0])+'<i>'+esc(m.slice(1,-1))+'</i>'+esc(m.slice(-1));i=o+m.length;return m});return h+esc(t.slice(i))}
 function fmtCita(t){const g=(t.match(RE_GN)||['',''])[1];t=g?t.slice(0,-g.length):t;return `<i>${esc(t)}</i>${esc(g)}`}
-function fmtPar(sec,t,j){
+function fmtPar(sec,t,j,ant){
   t=String(t==null?'':t);const tt=t.trim();
   if(sec==='ementa'){
     if(/^_{5,}$/.test(tt))return `<p class="pe">${esc(tt)}</p>`;
@@ -888,9 +891,43 @@ function fmtPar(sec,t,j){
   if(/^[“"«]/.test(tt)&&tt.length>40)return `<p class="cit">${fmtCita(tt)}</p>`;
   const m=tt.match(RE_PREC);
   if(m)return `<p class="cit">${esc(m[1])}${fmtCita(tt.slice(m[1].length))}</p>`;
+  if(ant!=null&&RE_TRANS.test(String(ant).trim())&&tt.length>40)return `<p class="cit">${fmtCita(tt)}</p>`;
   return `<p>${fmtInl(t)}</p>`;
 }
-function parsHtml(sec,L){return (L||[]).map((t,j)=>fmtPar(sec,t,j)).join('')}
+function parsHtml(sec,L){return (L||[]).map((t,j,a)=>fmtPar(sec,t,j,j?a[j-1]:null)).join('')}
+/* cópia para o editor do PJe ("Colar do word"): os parágrafos levam estilo em linha (Arial 12, justificado,
+   recuo de 2,5 cm na primeira linha; ementa sem recuo; transcrição em bloco recuado de 2,5 cm), porque o editor
+   ignora as classes da tela. Vale para os botões "Copiar para o PJe" e para Ctrl+C sobre o texto da minuta. */
+const PJ_P='font-family:Arial;font-size:12pt;text-align:justify;';
+function pjEstilo(raiz){
+  raiz.querySelectorAll('h4,.mcab,.mcp,.mmov,button').forEach(e=>e.remove());
+  raiz.querySelectorAll('p').forEach(p=>{const c=p.classList;p.setAttribute('style',PJ_P+(c.contains('cit')?'margin-left:2.5cm;text-indent:0;':c.contains('pe')?'text-indent:0;':'text-indent:2.5cm;'));p.removeAttribute('class')});
+  raiz.querySelectorAll('b').forEach(b=>b.setAttribute('style','font-weight:bold'));
+  raiz.querySelectorAll('i').forEach(i=>i.setAttribute('style','font-style:italic'));
+  const h=raiz.innerHTML,t=[...raiz.querySelectorAll('p')].map(p=>p.textContent).join('\n\n')||raiz.textContent;
+  return {h:`<div style="font-family:Arial;font-size:12pt">${h}</div>`,t};
+}
+function pjSecao(doc,sec){
+  const box=document.createElement('div');let on=false;
+  [...doc.children].forEach(e=>{if(e.tagName==='H4'){on=sec==='*'||e.dataset.sec===sec;return}if(on&&e.tagName==='P'&&!e.classList.contains('mcab')&&!e.classList.contains('mcp'))box.appendChild(e.cloneNode(true))});
+  return pjEstilo(box);
+}
+let PJ_CP=null;
+async function pjCopia(c){
+  try{if(navigator.clipboard&&window.ClipboardItem){await navigator.clipboard.write([new ClipboardItem({'text/html':new Blob([c.h],{type:'text/html'}),'text/plain':new Blob([c.t],{type:'text/plain'})})]);return true}}catch(e){}
+  PJ_CP=c;let ok=false;try{ok=document.execCommand('copy')}catch(e){}PJ_CP=null;return ok;
+}
+if(!window.__pjcpOn){window.__pjcpOn=1;
+  document.addEventListener('click',async e=>{const b=e.target.closest('[data-pjcp]');if(!b)return;const doc=b.closest('.mdoc');if(!doc)return;
+    const ok=await pjCopia(pjSecao(doc,b.dataset.pjcp)),t0=b.textContent;b.textContent=ok?'copiado ✓':'não copiou';b.disabled=true;setTimeout(()=>{b.textContent=t0;b.disabled=false},1600)});
+  document.addEventListener('copy',e=>{
+    if(PJ_CP){e.clipboardData.setData('text/html',PJ_CP.h);e.clipboardData.setData('text/plain',PJ_CP.t);e.preventDefault();return}
+    const sel=getSelection();if(!sel||!sel.rangeCount||sel.isCollapsed)return;const r=sel.getRangeAt(0);
+    const n=r.commonAncestorContainer,el=n.nodeType===1?n:n.parentElement;if(!el||!el.closest('.mdoc'))return;
+    const box=document.createElement('div');box.appendChild(r.cloneContents());
+    if(!box.querySelector('p')){const pp=el.closest('p');if(pp){let f=r.cloneContents();for(let x=el;x&&x!==pp;x=x.parentElement){const w=x.cloneNode(false);w.appendChild(f);f=w}const q=pp.cloneNode(false);q.appendChild(f);box.innerHTML='';box.appendChild(q)}}
+    const c=pjEstilo(box);e.clipboardData.setData('text/html',c.h);e.clipboardData.setData('text/plain',c.t);e.preventDefault()});
+}
 /* movimentação processual sugerida para lançar no PJe com a decisão monocrática, a interlocutória ou o despacho
    (códigos da Tabela Processual Unificada do CNJ já lançados pelo Gab. A, conforme o DataJud, e convenções do gabinete);
    a minuta pode trazer a sua em d.movimento = {codigo, nome, parte, obs}; sem ela, a sugestão sai do dispositivo */
