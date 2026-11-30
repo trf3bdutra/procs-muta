@@ -167,6 +167,8 @@ function kindOf(tipo,desc,text,classeAbbr,naoJuntado){
     if(/agravo de instrumento/.test(head)||/^ai\b/.test(N(classeAbbr)))return 'recurso';
     return 'inicial';
   }
+  /* cópia da decisão agravada juntada pelo agravante como documento ("Documentos Diversos — Decisão recorrida") */
+  if(/^(decisao|sentenca)( (recorrida|agravada|impugnada|de origem|proferida|liminar))?$|^decisao (recorrida|agravada)\b/.test(d)&&/document|comprobat|anexo|outro/.test(t))return 'decisao';
   if(/memoria/.test(t))return 'memoriais';
   if(/procurac|substabelec/.test(t+' '+d))return 'procuracao';
   if(/custas|guia|gru|preparo/.test(t)||/^(comprovante|guia|gru)/.test(d)&&/custas|preparo|recolhiment/.test(d))return 'custas';
@@ -284,32 +286,102 @@ function parseTxt(raw){
 /* ───────────────────────── 2 · EXTRAÇÃO POR REGRAS ───────────────────────── */
 const sentences=t=>String(t||'').replace(/\n+/g,' ').split(/(?<=[.!?])\s+(?=[A-ZÀ-Ú"“(])/).map(s=>s.trim()).filter(Boolean);
 const VERB3=[[/^n[ãa]o conhe[çc]o/i,'não conheceu'],[/^conhe[çc]o/i,'conheceu'],[/^julgo/i,'julgou'],[/^nego/i,'negou'],[/^dou/i,'deu'],[/^rejeito/i,'rejeitou'],[/^acolho/i,'acolheu'],[/^extingo/i,'extinguiu'],[/^homologo/i,'homologou'],[/^defiro/i,'deferiu'],[/^indefiro/i,'indeferiu'],[/^concedo/i,'concedeu'],[/^denego/i,'denegou'],[/^declaro/i,'declarou'],[/^determino/i,'determinou'],[/^condeno/i,'condenou'],[/^fixo/i,'fixou'],[/^reconhe[çc]o/i,'reconheceu'],[/^anulo/i,'anulou'],[/^mantenho/i,'manteve'],[/^revogo/i,'revogou'],[/^recebo/i,'recebeu'],[/^n[ãa]o admito/i,'não admitiu'],[/^admito/i,'admitiu'],[/^suspendo/i,'suspendeu'],[/^julgo prejudicad/i,'julgou prejudicad']];
-function third(s){s=S(s).replace(/^[,:;\s]+/,'');for(const [re,to] of VERB3){if(re.test(s))return s.replace(re,to);}return s;}
+const VERB3_MAIS=[[/^confirmo/i,'confirmou'],[/^ratifico/i,'ratificou'],[/^torno/i,'tornou'],[/^resolvo/i,'resolveu'],[/^imponho/i,'impôs'],[/^arbitro/i,'arbitrou'],[/^suspendo/i,'suspendeu'],[/^afasto/i,'afastou'],[/^decreto/i,'decretou']];
+/* 1ª pessoa → 3ª no início e depois de "e" ou vírgula ("confirmo a liminar e CONCEDO A SEGURANÇA" → "confirmou a liminar e concedeu a segurança") */
+function third(s){
+  s=S(s).replace(/^[,:;\s]+/,'');const L=VERB3.concat(VERB3_MAIS);
+  const um=x=>{for(const [re,to] of L){if(re.test(x))return x.replace(re,to);}return x;};
+  s=um(s);
+  return s.replace(/(\s(?:e|bem como)\s+|,\s+)([A-Za-zÀ-ú]+)(?=\s)/g,(m,sep,w)=>{const r=um(w);return r===w?m:sep+r;});
+}
 const clip=(s,n=320)=>{s=S(s).replace(/\s+/g,' ');return s.length>n?s.slice(0,n).replace(/\s+\S*$/,'')+'…':s;};
 const ROUTINE=/^(publique-se|registre-se|intime(m)?-se|cumpra-se|p\.?\s?r\.?\s?i|int\.?$|arquivem-se|d[êe]-se baixa|oportunamente|campo grande|s[ãa]o paulo|data da assinatura|cumpra-se)/i;
-const DISP_RE=/\b(Ante o exposto|Diante do exposto|Pelo exposto|Em face do exposto|Isto posto|Posto isso|Do exposto|Diante disso|Por todo o exposto|Ante o acima exposto|Diante do quadro)[,:]?\s*/gi;
+const DISP_RE=/\b(Ante o exposto|Ante ao exposto|Diante o exposto|Diante do exposto|Pelo exposto|Em face do exposto|Isto posto|Posto isso|Do exposto|Diante disso|Por todo o exposto|Ante o acima exposto|Diante do quadro|Em vista do exposto|Face ao exposto|Pelo que foi exposto|Por tais raz[õo]es|Por esses fundamentos|Por estes fundamentos)[,:]?\s*/gi;
+/* honorários da sentença no padrão do gabinete: "Quem paga · quanto e sobre o quê · observações".
+   Ex.: "Parte ré (INSS) · 10% sobre o valor da condenação (Súmula 111/STJ)"; "Parte autora · 10% sobre o valor atualizado da causa · exigibilidade suspensa (gratuidade, artigo 98, § 3º, do CPC)". */
+const HON_ENT=[[/uni[ãa]o\s*(\(|-|–)?\s*fazenda nacional|fazenda nacional/i,'União (Fazenda Nacional)'],[/\buni[ãa]o\b/i,'União'],[/\binss\b|instituto nacional do seguro social/i,'INSS'],
+  [/\bcef\b|caixa econ[ôo]mica federal/i,'CEF'],[/\bincra\b/i,'INCRA'],[/\bfnde\b/i,'FNDE'],[/\bibama\b/i,'IBAMA'],[/\bdnit\b/i,'DNIT'],[/\banatel\b/i,'ANATEL'],[/\bantt\b/i,'ANTT'],[/\bfunai\b/i,'FUNAI'],
+  [/\bufms\b|universidade federal de mato grosso do sul/i,'UFMS'],[/\bifms\b/i,'IFMS'],[/\bembrapa\b/i,'EMBRAPA'],[/\bconselho regional\b[^,;.]{0,40}/i,null],[/\bdefensoria p[úu]blica da uni[ãa]o|\bdpu\b/i,'DPU']];
+function honEnt(x){for(const [re,n] of HON_ENT){const m=re.exec(x||'');if(m)return n||S(m[0]).replace(/^conselho/i,'Conselho');}return '';}
+function honPolo(x){x=N(x);
+  if(/ambas as partes|as partes|cada uma das partes|reciproc/.test(x))return 'rec';
+  if(/\b(autor|autora|autores|autoras|requerente|exequente|impetrante|embargante|demandante)s?\b/.test(x))return 'autor';
+  if(/\b(re|reu|res|reus|requerid[oa]s?|executad[oa]s?|embargad[oa]s?|impetrad[oa]s?|demandad[oa]s?)\b/.test(x))return 're';
+  return '';}
+function honorariosDe(L,t){
+  const ss=(L||[]).filter(s=>/honor[áa]rios/i.test(s)&&!/honor[áa]rios (periciais|do perito|contratuais|do assistente)|honor[áa]rios periciais/i.test(s));
+  if(!ss.length)return '';
+  const cab=S(t).slice(0,3000);
+  const reCab=(/\b(?:R[ÉE]US?|R[ÉE]S?|REQUERID[OA]S?|POLO PASSIVO|EXECUTAD[OA]S?|IMPETRAD[OA]S?|EMBARGAD[OA]S?)\s*:\s*([^\n]{3,90})/.exec(cab)||[])[1]||'';
+  const entRe=honEnt(reCab);
+  const um=(s)=>{
+    const n=N(s);
+    if((/^(sem|indevid[oa]s?|incabive(l|is))|deixo de (fixar|condenar|arbitrar)|nao ha (que se falar em )?(condenacao (em|de) )?honor|sem (condenacao (em|de|ao pagamento de) )?(custas e )?(sem )?honorarios/.test(n))&&!/\bcondeno\b/.test(n)){
+      const pq=/12\.?016|sumulas? 512|sumula 105|mandado de seguranca/.test(n)?'mandado de segurança: artigo 25 da Lei 12.016/2009':/9\.?099|10\.?259|artigo 55|art\.? 55/.test(n)?'Juizado: artigo 55 da Lei 9.099/1995':/citac|relacao processual|nao (se )?complet/.test(n)?'sem citação':/1\.?060|gratuid/.test(n)?'':'';
+      return 'Sem honorários'+(pq?' ('+pq+')':'');
+    }
+    /* quem paga */
+    let dev='',m;
+    if((m=/conden(?:o|a|ou|ando|ado|ada|ados|adas|a-se|ar)\s+(?:ainda,?\s+|tamb[ée]m\s+|,\s*ainda,\s*)?(.{2,90}?)\s+(?:ao\s+pagamento|a\s+pag|ao\s+reembolso|em\s+honor|nos\s+honor|nas\s+custas|ao\s+pagar|a\s+arcar|a\s+suportar|no\s+pagamento|em\s+custas|n[oa]s?\s+[ôo]nus|nas\s+verbas|na\s+verba)/i.exec(s)))dev=m[1];
+    else if((m=/arca(?:r[áa])?\s+(.{2,60}?)\s+com\s+(?:os\s+)?honor/i.exec(s)))dev=m[1];
+    else if((m=/(?:a\s+cargo|[àa]\s+conta)\s+d[aoe]s?\s+(.{2,60}?)(?:[,.;]|\s+(?:que|no|em|fixad))/i.exec(s)))dev=m[1];
+    else if((m=/(?:honor[áa]rios(?:\s+(?:advocat[íi]cios|de\s+advogado|de\s+sucumb[êe]ncia|sucumbenciais))?|devid[oa]s|pag[oa]s|suportad[oa]s|arcad[oa]s?)\s+pel[ao]s?\s+(.{2,60}?)(?:[,.;]|\s+(?:no|em|que|fixad))/i.exec(s)))dev=m[1];
+    else if((m=/(.{2,40}?)\s+dever[áa]\s+arcar\s+com\s+(?:os\s+)?honor/i.exec(s)))dev=m[1];
+    let favor=(/em\s+favor\s+d[aoe]s?\s+(.{2,60}?)(?:[,.;]|\s+(?:que|no|em))/i.exec(s)||/aos?\s+(?:advogad|procurador)[a-z]*\s+d[aoe]s?\s+(.{2,40}?)(?:[,.;(]|\s+(?:que|no|em))/i.exec(s)||[])[1]||'';
+    let polo=honPolo(dev),ent=honEnt(dev),quem='';
+    if(!polo&&!ent&&favor){const pf=honPolo(favor);polo=pf==='re'?'autor':pf==='autor'?'re':'';}
+    if(/sucumb[êe]ncia rec[íi]proca|reciprocamente|ambas as partes|cada uma das partes/i.test(s)&&(!dev||honPolo(dev)==='rec'))polo='rec';
+    if(polo==='rec')quem='Ambas as partes (sucumbência recíproca)';
+    else if(ent&&ent!=='DPU')quem=(polo==='autor'?'Parte autora ('+ent+')':polo==='re'||!polo?'Parte ré ('+ent+')':ent);
+    else if(polo==='autor')quem='Parte autora';
+    else if(polo==='re')quem='Parte ré'+(entRe?' ('+entRe+')':'');
+    if(/\bpro rata\b|para cada um[ao]? d[ao]s|cada um[ao]? d[ao]s r[ée]/i.test(s))quem+=(quem?' ':'')+(/para cada/i.test(s)?'(para cada réu)':'(pro rata)');
+    /* quanto */
+    let q='';const sh=s.slice(Math.max(0,s.search(/honor/i)));
+    if((m=/(\d{1,2}(?:[.,]\d+)?)\s?%/.exec(sh)||/(\d{1,2}(?:[.,]\d+)?)\s?%/.exec(s)))q=m[1].replace('.',',')+'%';
+    else if((m=/\b(um|dois|tr[êe]s|cinco|oito|dez|doze|quinze|vinte)\s+por\s+cento/i.exec(s)))q={um:'1',dois:'2','três':'3',tres:'3',cinco:'5',oito:'8',dez:'10',doze:'12',quinze:'15',vinte:'20'}[N(m[1])]+'%';
+    else if((m=/R\$\s?(\d{1,3}(?:\.\d{3})*(?:,\d{2})?)/.exec(s)))q='R$ '+m[1]+(/,\d{2}$/.test(m[1])?'':',00');
+    else if(/percentua(l|is) m[íi]nimo|valores m[íi]nimos|patamar m[íi]nimo/i.test(s))q='percentual mínimo do artigo 85, § 3º, do CPC';
+    if(/liquida[çc][ãa]o|§\s*4º?,?\s*(inciso\s*)?II\b/i.test(s)&&/percentua/i.test(s)&&!/\d\s?%/.test(s))q=(q?q+', ':'')+'a definir na liquidação (artigo 85, § 4º, II, do CPC)';
+    let base='';
+    if((m=/(?:sobre|d[oe])\s+(?:o\s+)?valor\s+(atualizado\s+|corrigido\s+)?(?:(?:dad[oa]|atribu[íi]d[oa])\s+[àa]\s+|d[ao]s?\s+)?(causa|condena[çc][ãa]o|proveito econ[ôo]mico(?:\s+obtido)?|d[ée]bito|d[íi]vida|execu[çc][ãa]o|benef[íi]cio econ[ôo]mico)/i.exec(s)))base='sobre o valor '+(m[1]?'atualizado ':'')+({causa:'da causa'}[N(m[2])]||(/condena/i.test(m[2])?'da condenação':/proveito|beneficio/i.test(N(m[2]))?'do proveito econômico':/debito/.test(N(m[2]))?'do débito':/divida/.test(N(m[2]))?'da dívida':'da execução'));
+    if(/s[úu]mula\s*(n[º°.]?\s*)?111|parcelas vencidas at[ée]/i.test(s))base+=(base?' ':'')+'(Súmula 111/STJ)';
+    const obs=[];
+    if(/equitativ|equidade|§\s*8º?\b/i.test(s))obs.push('por equidade (artigo 85, § 8º, do CPC)');
+    if(/gratuidade|justi[çc]a gratuita|assist[êe]ncia judici[áa]ria|exigibilidade|art(igo)?\.?\s*98/i.test(s))obs.push('exigibilidade suspensa (gratuidade, artigo 98, § 3º, do CPC)');
+    if(/defensoria p[úu]blica da uni[ãa]o|\bdpu\b/i.test(s))obs.push('em favor da DPU');
+    const v=[q,base].filter(Boolean).join(' ');
+    if(!quem&&!v)return '';
+    return [quem||'[VALIDAR: quem paga]',v||'[VALIDAR: valor]'].concat(obs).join(' · ');
+  };
+  const R=[];for(const s of ss.slice(0,3)){const r=um(s);if(r&&R.indexOf(r)<0)R.push(r);if(R.length===2)break;}
+  return R.join(' | ');
+}
 function extractDecision(doc){
-  const t=doc.text,out={};
+  /* título colado ao texto ("DISPOSITIVOAnte o exposto", "DISPOSITIVOIsto posto") */
+  const t=String(doc.text||'').replace(/(DISPOSITIVO|DECIS[ÃA]O|CONCLUS[ÃA]O)(?=[A-ZÀ-Ú][a-zà-ú])/g,'$1 '),out={};
   let m,last=null;DISP_RE.lastIndex=0;while((m=DISP_RE.exec(t)))last=m;
   let dispStart=-1,disp='';
   if(last){dispStart=last.index;const ss=sentences(t.slice(last.index+last[0].length,last.index+last[0].length+900));disp=ss[0]||'';if(disp.length<25&&ss[1])disp+=' '+ss[1];}
   else{
     const ss=sentences(t),from=Math.floor(ss.length*0.55);
-    for(let i=ss.length-1;i>=from;i--){if(/^(n[ãa]o conhe[çc]o|conhe[çc]o|julgo|nego|dou|rejeito|acolho|extingo|homologo|defiro|indefiro|concedo|denego)\b/i.test(ss[i])){disp=ss[i];dispStart=t.indexOf(ss[i]);break;}}
+    const VB=/^(?:(?:desta|dessa|deste|desse) (?:forma|modo|maneira),?\s*|assim,?\s*|portanto,?\s*|logo,?\s*|por conseguinte,?\s*|em conclus[ãa]o,?\s*|isso posto,?\s*)?(n[ãa]o conhe[çc]o|conhe[çc]o|julgo|nego|dou|rejeito|acolho|extingo|homologo|defiro|indefiro|concedo|denego|declaro extint)/i;
+    for(let i=ss.length-1;i>=from;i--){if(VB.test(ss[i])){disp=ss[i].replace(/^(?:(?:desta|dessa|deste|desse) (?:forma|modo|maneira)|assim|portanto|logo|por conseguinte|em conclus[ãa]o|isso posto),?\s*/i,'');dispStart=t.indexOf(ss[i]);break;}}
   }
   if(disp){
     const r=third(disp).replace(/[.;]\s*$/,'');out.resultado=clip(r,300);
     const n=N(disp);
     out.decisao=/(concedo|concedeu) (parcialmente|em parte) a seguranca|parcialmente procedente/.test(n)?'Parcialmente procedente':/(denego|denegou) a seguranca/.test(n)?'Improcedente':/(concedo|concedeu) a seguranca/.test(n)?'Procedente':/\bimprocedente/.test(n)?'Improcedente':/\bprocedente/.test(n)?'Procedente':/sem (resolucao|julgamento) do merito|extingo o processo/.test(n)?'Extinção sem resolução do mérito':/homologo/.test(n)?'Homologatória':'Outra';
   }
-  const before=dispStart>0?sentences(t.slice(Math.max(0,dispStart-1600),dispStart)):[];
+  /* a janela de 1.600 caracteres corta a primeira frase no meio: ela sai ("rá coisa julgada…") */
+  const b0=Math.max(0,dispStart-1600),before=dispStart>0?sentences(t.slice(b0,dispStart)).slice(b0>0?1:0):[];
   const fund=[...before].reverse().find(s=>/(configurad|imp[õo]e-se|raz[ãa]o pela qual|portanto|dessa forma|desse modo|^assim,|^logo,|conclui-se|ausente|n[ãa]o merece|merece (ser )?(acolhid|provid|reform))/i.test(s));
   if(fund)out.fundamento=clip(fund.replace(/[.;]\s*$/,''),320);
   const tail=dispStart>=0?sentences(t.slice(dispStart)):sentences(t.slice(-1500));
-  const hon=tail.find(s=>/honor[áa]rios/i.test(s));
+  const hon=tail.find(s=>/honor[áa]rios/i.test(s)&&!/honor[áa]rios (periciais|do perito|contratuais|do assistente)/i.test(s));
   if(hon){
-    if(/\bsem (condena[çc][ãa]o (em|ao pagamento de) )?honor[áa]rios|n[ãa]o h[áa] (condena[çc][ãa]o em )?honor[áa]rios|incab[íi]ve(l|is) honor/i.test(hon))out.honorarios='sem condenação em honorários advocatícios';
-    else{const p=/(\d{1,2}(?:[.,]\d+)?\s?%|\d{1,2}\s?\([a-zçãé ]+\)\s?por cento)[^.;]{0,140}/i.exec(hon);out.honorarios=clip(third(p?p[0]:hon).replace(/[.;]\s*$/,''),220);}
+    if(/\bsem (condena[çc][ãa]o (em|ao pagamento de) )?honor[áa]rios|n[ãa]o h[áa] (condena[çc][ãa]o em )?honor[áa]rios|incab[íi]ve(l|is) honor/i.test(hon))out.honorarios=honorariosDe([hon],t)||'Sem honorários';
+    else{const pd=honorariosDe(tail,t);if(pd)out.honorarios=pd;else{const p=/(\d{1,2}(?:[.,]\d+)?\s?%|\d{1,2}\s?\([a-zçãé ]+\)\s?por cento)[^.;]{0,140}/i.exec(hon);out.honorarios=clip(third(p?p[0]:hon).replace(/[.;]\s*$/,''),220);}}
   }
   const cus=tail.find(s=>/\bcustas\b/i.test(s)&&!/recolhiment|guia/i.test(s));
   if(cus)out.custas=clip(third(cus).replace(/[.;]\s*$/,''),220);
@@ -319,7 +391,7 @@ function extractDecision(doc){
   return out;
 }
 const PROC_HEAD=/^(D[AOE]S? )?(CASO EM EXAME|QUEST[AÃ]O EM DISCUSS|RAZ[OÕ]ES DE DECIDIR|DISPOSITIVO E TESE|TESE DE JULGAMENTO|JURISPRUD[EÊ]NCIA RELEVANTE|DISPOSITIVOS RELEVANTES|TEMPESTIVIDADE|CABIMENTO|ADMISSIBILIDADE|PREPARO|S[IÍ]NTESE|RELAT[OÓ]RIO|FATOS|BREVE|RESUMO|PEDIDOS?|REQUERIMENTOS?|CONCLUS|DECIS[AÃ]O AGRAVADA|DECIS[AÃ]O RECORRIDA|DECIS[AÃ]O EMBARGADA|SENTEN[CÇ]A RECORRIDA|R\.? ?DECIS|IMPUGNA[CÇ][AÃ]O ESPEC[IÍ]FICA|RAZ[OÕ]ES|EFEITO SUSPENSIVO|PEDIDO DE EFEITO|PERICULUM|FUMUS|TUTELA|LIMINAR|DIREITO$|M[EÉ]RITO$|PRELIMINARMENTE$|DISPOSITIVO|INTIMA[CÇ]|PRIORIDADE|GRATUIDADE|JUSTI[CÇ]A GRATUITA)/i;
-const KEEPCAP=/^(CDAs?|STN|STJ|STF|TRF\d?|CPC|LEF|CF|INSS|PJe|EPE|RFB|PGFN|MPF|AJG|DPU|SISPAR|SISBAJUD|RENAJUD|PIX|GRU|CNPJ|CPF|IRPJ|CSLL|PIS|COFINS|ICMS|IPI|ISS|SIMPLES|ME|EPP|LTDA|EIRELI|TNU|TR|IPCA|SELIC|RPV|BPC|LOAS|CTN|CLT|EC|ADI|ADC|RE|RESP|ARE|AI)$/i;
+const KEEPCAP=/^(ACP|CDC|ECA|LINDB|SUS|ANS|ANVISA|FUNAI|IBAMA|OAB|CEF|BACEN|UF|[IVX]{2,5}|CDAs?|STN|STJ|STF|TRF\d?|CPC|LEF|CF|INSS|PJe|EPE|RFB|PGFN|MPF|AJG|DPU|SISPAR|SISBAJUD|RENAJUD|PIX|GRU|CNPJ|CPF|IRPJ|CSLL|PIS|COFINS|ICMS|IPI|ISS|SIMPLES|ME|EPP|LTDA|EIRELI|TNU|TR|IPCA|SELIC|RPV|BPC|LOAS|CTN|CLT|EC|ADI|ADC|RE|RESP|ARE|AI)$/i;
 function headingCase(h){
   const caps=h.split(/\s+/).filter(w=>!/^[A-ZÀ-Ú]{2,}s$/.test(w)).join('').replace(/[^A-Za-zÀ-ú]/g,'');const isCaps=caps&&caps===caps.toUpperCase();
   let s=h.replace(/^\s*(D[aeo]s?)\s+/i,'');
@@ -350,6 +422,42 @@ function headings(t){
   const seen=new Set();return res.filter(h=>{const k=N(h.raw);if(seen.has(k))return false;seen.add(k);return true;})
     .filter(h=>!res.some(o=>o!==h&&o.num.startsWith(h.num+'.')));
 }
+/* tópico de petição que não é tese: assinatura (OAB), dispositivo citado de decisão, trecho de ementa ou de afetação citado,
+   continuação de citação legal ("cpc/2015, c/c art. 256…") e parêntese aberto */
+function teseLimpa(t){
+  /* tira numeração romana/arábica do início, número de página no fim e o tópico seguinte colado ("… 3. do sujeito passivo") */
+  return S(t).replace(/^\s*(?:[IVXivx]{1,5}|\d{1,2}(?:\.\d{1,2})*)\s*[-–—.)]\s*/,'').replace(/(?<!\b(?:art|arts|artigo|n[ºo°]|lei|§|inciso|tema|s[úu]mula|decreto)\.?)\s+\d{1,2}(?:\.\d{1,2})*\.\s+.*$/i,'').replace(/\s+\d{1,2}(?:\.\d{1,2})+$/,'').replace(/\s+\d{1,3}$/,'').replace(/[.…]{2,}$/,'').trim();
+}
+function teseValida(t){
+  const x=S(t),n=N(x),tok=x.split(/\s+/);
+  if(x.length<8)return false;
+  if(tok.length>=4&&tok.filter(w=>w.replace(/[^\wÀ-ú]/g,'').length<=2).length/tok.length>0.45)return false;           // OCR espaçado: "s íntese d o r ecurso"
+  if(/\boab\b|oab\/[a-z]{2}|\badvogad[oa]\b|\b(ltda|eireli|s\/a)\b/.test(n))return false;                                    // assinatura, nome de empresa
+  if(/^(exmo|excelentissim|egregio|ao egregio|a egregia|ilustrissim|meritissim|douto|colenda|senhor)/.test(n))return false; // endereçamento
+  if(/\d{7}-?\d{2}\.?\d{4}\.?\d\.?\d{2}\.?\d{4}/.test(x))return false;                                                       // número de processo
+  if(/^(diante|ante|pelo|em face|por todo)\s+(d?o\s+)?exposto|^isto posto|^posto isso/.test(n)&&/\b(defiro|indefiro|nego|dou|conheco|rejeito|acolho|julgo|mantenho)\b/.test(n))return false;
+  if(/^(cpc|ristj|ctn|lef|cf|ricarf)\b[\/\s,.]/.test(n))return false;
+  if(/^(em primeiro|em segundo|em terceiro|naturalmente|nesse contexto|neste contexto|no entanto|consoante|foi |nao tendo|acordo com|interposto|exa\b|requer|trata-se|cuida-se|com efeito|ocorre que|ademais|assim,|portanto)/.test(n))return false;
+  if(/\b(de|da|do|das|dos|pelo|pela|pelos|pelas|os|as|o|a|desta|deste|dessa|desse|e|em|na|no|nas|nos|para|com|que|ao|aos|à|às|sobre|entre|contra)$/.test(n))return false; // tópico cortado
+  if(((' '+x).match(/\s[b-df-hj-np-tv-zB-DF-HJ-NP-TV-Z]\s(?=[a-zà-ú]{2,})/g)||[]).length>=2)return false;                     // OCR com letra solta: "p edido de e feito"
+  if(/^[b-df-hj-np-tv-z]{2}/.test(x))return false;                                                                              // palavra cortada no início: "ncorporadora"
+  if(/^[A-ZÀ-Ú][a-zà-ú]/.test(x)&&(tok.length>=7||/\.$/.test(x)&&tok.length>=4))return false;                                   // frase de prosa (os títulos vêm em caixa alta)
+  if((x.match(/\s[-–]\s/g)||[]).length>=3)return false;                                                                         // cabeçalho de ementa citada
+  if(tok.length<=2&&/\d/.test(x))return false;
+  if(/\b(casa|rua|avenida|av\.|residencial|bairro|cep|lote|quadra)\s+[\wÀ-ú]/.test(n)&&/\d/.test(x)||/^rua\b/.test(n))return false;  // endereço
+  if(/^(\d{1,2}\s+de\s+)?(janeiro|fevereiro|marco|abril|maio|junho|julho|agosto|setembro|outubro|novembro|dezembro)\s+de\s+\d{4}$/.test(n))return false;
+  if(/^(a |o )?(uniao|fazenda nacional|caixa economica federal|inss|ibama|funai|anatel|ancine|antt|dnit)( - [a-z ]+)?$/.test(n))return false; // só o nome do ente
+  if(/vara federal|subsecao judiciaria|estado de mato grosso|tribunal regional federal/.test(n)&&!/\b(competencia|incompetencia|nulidade)\b/.test(n))return false; // cabeçalho                                                                                  // "casa 1029"
+  if(/^(conclusao|embargos de declaracao|recurso|apelacao civel|agravo de instrumento|o mic\/dta)$/.test(n))return false;
+  if(/^(na origem|desta forma|dessa forma|se houver|quanto a|apos,|servico publico federal|poder judiciario|ministerio publico|advocacia-geral|procuradoria|questoes em disc)/.test(n))return false;
+  if(x.length>50&&/\b\w+-se\b/.test(x)&&/,/.test(x))return false;                                                                  // frase de prosa ("tem-se", "intime-se")
+  if(/^(sintese|sontese|exposicao fatica|dos? fatos|fatos e fundamentos|apelacao|prequestionamento|pedidos e requerimentos|tempestividade|cabimento|merito recursal|razoes recursais|dos efeitos infringentes|efeitos infringentes|competencia)\b/.test(n))return false;
+  if((x.match(/\(/g)||[]).length!==(x.match(/\)/g)||[]).length)return false;
+  if(/["“”]/.test(x))return false;
+  if((x.match(/\.\s/g)||[]).length>=3)return false;
+  if(/^(delimitacao da controversia|recurso especial afetado|tese (firmada|fixada)|ementa)\b/.test(n))return false;
+  return true;
+}
 function extractPetition(doc){
   const t=doc.text,out={preliminares:[],teses:[],pedidos:[]};
   const hs=headings(t);let inPrelim=false;
@@ -359,8 +467,10 @@ function extractPetition(doc){
     if(/^(d[aeo]s? )?merito$/.test(raw)){inPrelim=false;return;}
     if(PROC_HEAD.test(h.raw.replace(/^\s*(D[AOE]S?)\s+/i,'').toUpperCase())||PROC_HEAD.test(h.raw))return;
     if(/preliminar/.test(raw)||inPrelim)out.preliminares.push(h.text.replace(/^preliminar(es)?( de)?\s*/i,''));
-    else out.teses.push(h.text);
+    else{const tx=teseLimpa(h.text);if(teseValida(tx))out.teses.push(tx);}
   });
+  /* sem repetições nem tópico contido em outro */
+  out.teses=out.teses.filter((x,i,L)=>!L.some((y,j)=>j!==i&&(N(y)===N(x)?j<i:N(y).includes(N(x))&&N(x).length<N(y).length)));
   // pedidos
   const re=/(DOS? PEDIDOS?|DOS? REQUERIMENTOS?|Ante o exposto,?\s*(?:requer|pugna|pede)[^:]{0,40}:|requer(?:-se)?(?: a [A-ZÀ-Ú]\w+)?\s*:)/g;let m,last=null;while((m=re.exec(t)))last=m;
   if(last){
@@ -528,20 +638,36 @@ function origemOf(parsed,sen){
   for(const d of parsed.docs.filter(z=>!z.outro)){const x=d.text.replace(/\s+/g,' ');const v=/VALOR ATRIBU[ÍI]DO [ÀA] CAUSA:\s*R\$\s*(\d{1,3}(?:\.\d{3})*,\d{2})/i.exec(x)||(d.kind==='inicial'?/(?:d[áa]-se|atribui-se|atribuindo-se)\s+(?:à|a)\s+(?:presente\s+)?(?:causa|a[çc][ãa]o|demanda)\s+o\s+valor\s+de\s+R\$\s*(\d{1,3}(?:\.\d{3})*,\d{2})/i.exec(x):null);if(v){o.valor='R$ '+v[1];o.valorDoc=d.id;break;}}
   return o;
 }
+/* decisão que só resolve embargos de declaração (rejeita, acolhe ou nega provimento aos embargos) */
+function soEmbargos(d){const t=N((d.text||'').slice(-2500));return /embargos de declara/.test(N((d.text||'').slice(0,3000))+t)&&/(rejeito|acolho|nego provimento a?os?|dou provimento a?os?|conheco d?os|nao conheco d?os|julgo improcedentes os|acolho parcialmente)\s+(os\s+)?(presentes\s+)?embargos|inexistindo causa que justifique a oposicao de embargos|nego provimento ao recurso\.?\s*intime/.test(t)&&!/julgo (parcialmente )?(im)?procedente o pedido|julgo extint/.test(t);}
 function preselect(parsed){
   const main=parsed.docs.filter(d=>!d.outro),key=d=>(d.date||'')+'|'+String(d.id).padStart(12,'0');
   const ord=[...main].sort((a,b)=>key(a).localeCompare(key(b)));
   parsed.docs.forEach(d=>{d.target='';d.hint='';d.info='';d.anexos=null;d.anexoDe='';d.dupOf='';});
   const recs=ord.filter(d=>d.kind==='recurso'&&!/especial\/extra/.test(N(d.recursoTipo)));
-  if(recs.length){
+  /* agravo de instrumento: o recurso é a petição do agravo; a decisão agravada é a cópia juntada com ele (ou a última decisão
+     até a data do agravo). Agravos internos posteriores ficam fora do quadro de recursos (têm configuração própria). */
+  const ai=recs.find(d=>/peticao inicial/.test(N(d.tipo))||/agravo de instrumento/.test(N(d.desc||'')));
+  if(ai&&(/^ai\b/.test(N(parsed.classeAbbr))||/^peticao inicial/.test(N(ai.tipo)))){
+    const anexa=ord.find(d=>d.kind==='decisao'&&/recorrida|agravada|impugnada/.test(N(d.desc||'')));
+    const dec=anexa||ord.filter(d=>['sentenca','decisao'].includes(d.kind)&&(d.date||'')<=(ai.date||'~')&&d!==ai).pop();
+    if(dec){dec.target='sentenca';dec.hint=(dec.hint?dec.hint+' ':'')+'Decisão agravada.';}
+    ai.target='recurso';
+    ord.filter(d=>d.kind==='contrarrazoes'&&key(d)>key(ai)).forEach(d=>d.target='contrarrazoes');
+  }
+  else if(recs.length){
     const last=recs[recs.length-1];
     const decs=ord.filter(d=>['sentenca','decisao','acordao'].includes(d.kind)&&key(d)<key(last));
-    const dec=decs[decs.length-1];
+    let dec=decs[decs.length-1];
+    /* a última decisão antes do recurso julgou embargos de declaração: a decisão recorrida é a anterior (de mérito); a dos embargos a integra */
+    if(dec&&soEmbargos(dec)){const ant=decs.slice(0,-1).filter(d=>!soEmbargos(d)).pop();if(ant){dec.target='sentenca';dec.edDe=ant.id;dec.hint=(dec.hint?dec.hint+' ':'')+'Decisão em embargos de declaração (integra a sentença ID '+ant.id+').';dec=ant;}}
     if(dec){dec.target='sentenca';recs.filter(d=>key(d)>key(dec)).forEach(d=>d.target='recurso');}
     else last.target='recurso';
     const first=recs.find(d=>d.target==='recurso');
     ord.filter(d=>d.kind==='contrarrazoes'&&first&&key(d)>key(first)).forEach(d=>d.target='contrarrazoes');
   }
+  /* sem recurso (remessa necessária): a sentença é a última juntada */
+  else{const sen=ord.filter(d=>d.kind==='sentenca').pop();if(sen)sen.target='sentenca';}
   const mpf=ord.filter(d=>d.kind==='mpf');if(mpf.length)mpf[mpf.length-1].target='mpf';
   /* procurações: todas as localizadas; só as confirmadas como do recorrente (e de seu advogado) são pré-selecionadas */
   const recDoc=ord.filter(d=>d.target==='recurso').pop()||recs[recs.length-1]||null;
@@ -724,25 +850,22 @@ function preparoExtrair(parsed,r,used,add){
 }
 
 function regSuggestions(parsed,r,used,add){
-  const key=d=>(d.date||'')+'|'+String(d.id).padStart(12,'0'),f=d=>br(d?.date)||'—';
-  const recs=used.filter(d=>d.target==='recurso').sort((a,b)=>key(a).localeCompare(key(b)));const rec=recs[0];if(!rec)return;
-  const who=recorrenteInfo(parsed,rec),sec=`Regularidade · ${rec.recursoTipo||'recurso'} ID ${rec.id}${who.name?' · '+who.name:''}`;
-  /* tempestividade: contado da própria data da decisão (antes de qualquer intimação), o prazo ainda não teria terminado? */
-  const dec=used.filter(d=>(d.target==='impugnada'||d.target==='sentenca')&&key(d)<key(rec)).sort((a,b)=>key(a).localeCompare(key(b))).pop();
-  const prazo=rec.recursoTipo==='Embargos de declaração'?5:15,dobro=who.dobro?2:1;
-  let c=null;
-  if(dec&&rec.date&&dec.date){try{c=page()?.tempCalc?.({...r,'Tempest - Publicação':iso10(dec.date),'Tempest - Protocolo':iso10(rec.date),'Tempest - Prazo legal':String(prazo),'Tempest - Dobro':String(dobro),'Tempest - Suspensões':r['Tempest - Suspensões']||''});}catch(_){}}
-  if(rec.date){add({sec,key:'Tempest - Protocolo',label:'Protocolo do recurso (calculador)',value:iso10(rec.date),current:r['Tempest - Protocolo'],doc:rec.id,kind:'field',
-      note:`Juntada do recurso no PJe em ${f(rec)}.`+(c&&c.ok===false?` Contado da própria data da decisão (${f(dec)}, ID ${dec.id}), o prazo terminaria em ${br(c.limit)}: a conclusão depende da data da intimação, que o inteiro teor não traz — informe-a no calculador.`:!dec?' Decisão recorrida não selecionada: informe a data da intimação no calculador.':'')});
-    add({sec,key:'Tempest - Prazo legal',label:'Prazo legal (dias úteis)',value:String(prazo),current:r['Tempest - Prazo legal'],doc:rec.id,kind:'select',options:['5','15','8','10','30']});
-    if(dobro===2)add({sec,key:'Tempest - Dobro',label:'Contagem',value:'2',current:String(r['Tempest - Dobro']||'')==='1'?'':r['Tempest - Dobro'],doc:rec.id,kind:'select',options:['1','2'],note:`Em dobro: ${who.dpu?'Defensoria Pública':who.mp?'Ministério Público':who.conselho?'conselho profissional (autarquia)':'Fazenda Pública'} (arts. 180, 183 e 186 do CPC).`});}
-  if(c&&c.ok===true)add({sec,key:'Tempestividade',label:'Tempestividade',value:'Tempestivo',current:VZ('tempest',r.Tempestividade),doc:`${dec.id}, ${rec.id}`,kind:'select',options:VL('tempest',['Não Verificado','Tempestivo','Intempestivo']),
-    note:`Recurso juntado em ${f(rec)}. Ainda que contado da própria data da decisão (${f(dec)}, ID ${dec.id}), o prazo de ${c.total} dias úteis${dobro===2?' (em dobro)':''} só terminaria em ${br(c.limit)}: tempestivo qualquer que seja a data da intimação.`});
-  preparoExtrair(parsed,r,used,add);
+ const key=d=>(d.date||'')+'|'+String(d.id).padStart(12,'0');
+ const recs=used.filter(d=>d.target==='recurso').sort((a,b)=>key(a).localeCompare(key(b)));
+ if(!recs.length)return;
+ const rows=recs.map(rec=>{const who=recorrenteInfo(parsed,rec);
+  return {id_recurso:String(rec.id),recorrente:who.name||'',protocolo:iso10(rec.date)||'',prazo:rec.recursoTipo==='Embargos de declaração'?'5':'15',dobro:who.dobro?'2':'1',situacao:'Não verificado',confirmado:'Não'};
+ });
+ add({sec:'Tempestividade por recurso',key:'Tempestividade por recurso',label:'Tempestividade por recurso',kind:'tempest-table',rows,doc:rows.map(x=>x.id_recurso).join(', '),note:'Protocolo e prazo sugeridos; vincule o ato recorrido e a intimação e confira o marco inicial. A data da decisão não equivale à data da intimação.'});
+ if(recs.length===1){
+  const rec=recs[0],row=rows[0],who=recorrenteInfo(parsed,rec),sec='Regularidade · '+(rec.recursoTipo||'recurso')+' ID '+rec.id+(who.name?' · '+who.name:'');
+  if(row.protocolo)add({sec,key:'Tempest - Protocolo',label:'Protocolo do recurso (calculador)',value:row.protocolo,current:r['Tempest - Protocolo'],doc:rec.id,kind:'field',note:'Data de juntada do recurso; conferir a data efetiva de protocolo.'});
+  add({sec,key:'Tempest - Prazo legal',label:'Prazo legal (dias úteis)',value:row.prazo,current:r['Tempest - Prazo legal'],doc:rec.id,kind:'select',options:['5','15','8','10','30']});
+  add({sec,key:'Tempest - Dobro',label:'Contagem',value:row.dobro,current:r['Tempest - Dobro'],doc:rec.id,kind:'select',options:['1','2'],note:'Conferir o regime de contagem aplicável ao recorrente.'});
   if(who.dpu)add({sec,key:'DPU (controle)',label:'Defensoria Pública da União',value:'Sim',current:yes(r['DPU (controle)'])?'Sim':'',doc:rec.id,kind:'select',options:['','Sim']});
-  /* representação ex lege: dispensa procuração */
-  if((who.publico||who.dpu||who.mp)&&!used.some(d=>d.target==='procuracao'))add({sec:'Representação',key:'Representação',label:'Representação',value:who.dpu?'Dispensada (DPU)':'Dispensada (procurador público)',current:VZ('repres',r.Representação),doc:rec.id,kind:'select',options:VL('repres',['Não Verificado','Regular','Negativo']),
-    note:`${who.dpu?'Defensoria Pública':who.mp?'Ministério Público':'Advocacia pública'}: representação decorrente da lei, sem procuração nos autos.`});
+  if((who.publico||who.dpu||who.mp)&&!used.some(d=>d.target==='procuracao'))add({sec:'Representação',key:'Representação',label:'Representação',value:who.dpu?'Dispensada (DPU)':'Dispensada (procurador público)',current:VZ('repres',r.Representação),doc:rec.id,kind:'select',options:VL('repres',['Não Verificado','Regular','Negativo']),note:'Representação legal do recorrente; conferir a identidade e a qualidade do representante.'});
+ }
+ preparoExtrair(parsed,r,used,add);
 }
 /* data do documento (juntada/assinatura no cabeçalho do PJe) em DD/MM/AAAA, para os botões de data do card */
 function docBr(d){const m=/^(\d{4})-(\d{2})-(\d{2})/.exec(S(d&&d.date));return m?`${m[3]}/${m[2]}/${m[1]}`:'';}
@@ -766,7 +889,7 @@ function buildSuggestions(parsed,r,ai){
   // Decisão recorrida / sentença
   const dec=used.filter(d=>d.target==='sentenca');
   if(dec.length){
-    const d=dec[dec.length-1],x=extractDecision(d),a=ai?.sentenca||{};
+    const d=dec.filter(z=>!z.edDe&&!soEmbargos(z)).pop()||dec[dec.length-1],x=extractDecision(d),a=ai?.sentenca||{};
     const ids=dec.map(z=>z.id).join(', ');
     add({sec:'Decisão recorrida / sentença',key:'Sentença - ID',label:'ID da decisão',value:ids,current:r['Sentença - ID'],doc:ids,kind:'field'});
     add({sec:'Decisão recorrida / sentença',key:'Sentença - Data',label:'Data da decisão',value:docBr(d),current:r['Sentença - Data'],doc:d.id,kind:'field'});
@@ -868,6 +991,8 @@ function buildSuggestions(parsed,r,ai){
       items.push({sec:'Representação',kind:'proc',key:'proc:'+d.id,label:`Procuração · ID ${d.id}`,value:d.id,proc,current:cur?fmt(cur):'',status,apply:status==='novo',doc:d.id,note:[d.procMatch?.how?`Do recorrente: ${d.procMatch.how}.`:'',note].filter(Boolean).join(' ')});
     });
   }
+  // 0.77.60 · matéria: temas e súmulas citados, benefício (NB, DER, DIB, DCB) e laudo pericial
+  try{materiaSuggestions(parsed,r,used,add);}catch(err){console.warn('[CMT] importação TXT · matéria',err);}
   // Outras peças
   const occ=Array.isArray(r._ocorrencias)?r._ocorrencias:[];
   /* v43: a peça é gravada com o NOME do documento (tipo “Outro” + Especifique), não como “Juntada de documento”;
@@ -880,6 +1005,65 @@ function buildSuggestions(parsed,r,ai){
     add(o);
   });
   return items;
+}
+
+/* 0.77.60 · dados de matéria localizados nos autos; tudo entra como sugestão (A conferir), nunca gravado sem confirmação.
+   Temas e súmulas: citações expressas na sentença, nos recursos, nas contrarrazões, no parecer e na decisão impugnada.
+   Benefício: NB, DER, DIB e DCB, preferindo a sentença, depois a inicial e os recursos.
+   Perícia: o laudo juntado (ID, data, conclusão sobre a incapacidade, DII e CID) e a impugnação ao laudo nas razões. */
+function milhar(n){n=String(n).replace(/\./g,'');return n.length>3?n.slice(0,-3)+'.'+n.slice(-3):n;}
+function citacoes(text){
+  const t=String(text||''),out=[];
+  const TR='(STF|STJ|TNU|TST|TRF ?3|Supremo Tribunal Federal|Superior Tribunal de Justi[çc]a)';
+  const trib=x=>/supremo/i.test(x)?'STF':/superior/i.test(x)?'STJ':x.replace(/\s/g,'').toUpperCase();
+  const reT=new RegExp('\\bTemas?\\s*(?:n\\.?\\s*[ºo°]?\\s*|n[ºo°]\\s*)?(\\d{1,2}\\.\\d{3}|\\d{1,4})((?:\\s*(?:,|e)\\s*(?:\\d{1,2}\\.\\d{3}|\\d{1,4}))*)\\s*(?:/|d[oa]\\s+|,\\s*d[oa]\\s+)\\s*'+TR,'gi');
+  let m;while((m=reT.exec(t))){const ns=[m[1]].concat((m[2]||'').split(/\s*(?:,|e)\s*/).filter(Boolean));ns.forEach(n=>out.push('Tema '+milhar(n)+'/'+trib(m[3])));}
+  const reS=new RegExp('\\bS[úu]mulas?\\s*(Vinculantes?\\s*)?(?:n\\.?\\s*[ºo°]?\\s*|n[ºo°]\\s*)?(\\d{1,3})((?:\\s*(?:,|e)\\s*\\d{1,3})*)\\s*(?:/|d[oa]\\s+|,\\s*d[oa]\\s+)\\s*'+TR,'gi');
+  while((m=reS.exec(t))){const ns=[m[2]].concat((m[3]||'').split(/\s*(?:,|e)\s*/).filter(Boolean));ns.forEach(n=>out.push('Súmula '+(m[1]?'Vinculante ':'')+n+'/'+trib(m[4])));}
+  return out;
+}
+function dataBr(t,re){const m=re.exec(t);return m?m[1].replace(/\b(\d)\//g,'0$1/'):'';}
+function materiaSuggestions(parsed,r,used,add){
+  const docs=parsed.docs||[],sel=used.length?used:docs;
+  const papel=d=>d.target==='sentenca'||d.kind==='sentenca'?'sentença':d.kind==='recurso'||d.target==='recurso'?(d.recursoTipo||'recurso').toLowerCase():d.kind==='contrarrazoes'?'contrarrazões':d.kind==='mpf'?'parecer do MPF':d.kind==='acordao'?'acórdão':d.kind==='decisao'?'decisão':d.kind==='inicial'?'inicial':'';
+  // temas e súmulas citados
+  const cit=new Map();
+  sel.filter(d=>!d.empty&&papel(d)).forEach(d=>{citacoes(d.text).forEach(c=>{const L=cit.get(c)||[];const w=papel(d)+' (ID '+d.id+')';if(!L.includes(w))L.push(w);cit.set(c,L);});});
+  if(cit.size){const L=[...cit.entries()].sort((a,b)=>b[1].length-a[1].length).map(([c,w])=>c+' — '+w.join(', '));
+    add({sec:'Temas e súmulas citados',key:'Temas e súmulas citados',label:'Citados nos autos (conferir se vinculam o caso)',value:L.join('\n'),current:r['Temas e súmulas citados'],doc:[...new Set(sel.filter(d=>citacoes(d.text).length).map(d=>d.id))].join(', '),kind:'area',note:'Citação não é aplicação: confira se o tema ou a súmula decide a questão e a situação do tema (afetado, julgado, suspensão).'});}
+  // benefício previdenciário
+  const ordem=['sentenca','inicial','recurso','decisao','acordao','contrarrazoes'];
+  const fontes=docs.filter(d=>!d.empty&&ordem.includes(d.target==='sentenca'?'sentenca':d.kind)).sort((a,b)=>ordem.indexOf(a.target==='sentenca'?'sentenca':a.kind)-ordem.indexOf(b.target==='sentenca'?'sentenca':b.kind));
+  const D='(\\d{1,2}/\\d{1,2}/\\d{4})';
+  const BEN=[['Benefício - NB','Número do benefício (NB)',/\b(?:NB|N\.?\s?B\.|benef[íi]cio\s+(?:previdenci[áa]rio\s+)?n(?:[ºo°.]|\.\s?[ºo°]|úmero)\s*)\s*[:nº°.]*\s*(?:(\d{2})\s*\/\s*)?(\d{2,3}\.?\d{3}\.?\d{3}-?\d)\b/i],
+    ['Benefício - DER','DER (entrada do requerimento)',new RegExp('\\b(?:DER|data\\s+d[aoe]\\s+entrada\\s+do\\s+requerimento(?:\\s+administrativo)?)\\b[^\\d\\n]{0,40}'+D,'i')],
+    ['Benefício - DIB','DIB (início do benefício)',new RegExp('\\b(?:DIB|data\\s+d[eo]\\s+in[íi]cio\\s+do\\s+benef[íi]cio)\\b[^\\d\\n]{0,40}'+D,'i')],
+    ['Benefício - DCB','DCB (cessação do benefício)',new RegExp('\\b(?:DCB|data\\s+d[ea]\\s+cessa[çc][ãa]o\\s+do\\s+benef[íi]cio)\\b[^\\d\\n]{0,40}'+D,'i')]];
+  BEN.forEach(([key,label,re])=>{for(const d of fontes){const m=re.exec(d.text);if(m){const v=key==='Benefício - NB'?m[2]+(m[1]?' (espécie '+m[1]+')':''):m[1].replace(/\b(\d)\//g,'0$1/');add({sec:'Benefício',key,label,value:v,current:r[key],doc:d.id,kind:'field',note:'Localizado em '+(papel(d)||d.tipo)+' (ID '+d.id+').'});break;}}});
+  // laudo pericial
+  const ehLaudo=d=>{const x=N(d.tipo+' '+d.descricao),h=N(String(d.text||'').slice(0,800));return (/laudo|pericia|pericial/.test(x)||/^\s*laudo (medico )?pericial|laudo de pericia/.test(h))&&!/quesito|nomea|honorario|impugna|manifesta|intima|esclarec|complementa(r|cao) (o|ao) laudo|agendamento|designa/.test(x);};
+  const laudos=docs.filter(ehLaudo);
+  if(laudos.length){
+    const d=laudos[laudos.length-1],t=String(d.text||''),n=N(t);
+    add({sec:'Perícia',key:'Perícia - Laudo ID',label:'ID do laudo pericial'+(laudos.length>1?' (o último juntado)':''),value:d.id,current:r['Perícia - Laudo ID'],doc:laudos.map(z=>z.id).join(', '),kind:'field',note:laudos.length>1?'Laudos juntados: '+laudos.map(z=>'ID '+z.id+(z.date?' ('+docBr(z)+')':'')).join(', ')+'.':''});
+    add({sec:'Perícia',key:'Perícia - Laudo data',label:'Data do laudo',value:docBr(d),current:r['Perícia - Laudo data'],doc:d.id,kind:'field'});
+    if(!d.empty){
+      /* frase negada ("não há incapacidade total e permanente") não conta como positiva */
+      const np=n.replace(/\b(nao|sem|inexiste)\s+(ha\s+|existe\s+|apresenta\s+|foi\s+(constatad|verificad|identificad)a\s+)?incapacidade[^.;\n]*/g,' ');
+      const conc=/incapacidade\s+(laborativa\s+|laboral\s+)?(total\s+e\s+permanente|permanente\s+e\s+total|total\s+e\s+definitiva)/.test(np)?'Incapacidade total e permanente'
+        :/incapacidade\s+(laborativa\s+|laboral\s+)?(total\s+e\s+tempor[a]ria|tempor[a]ria\s+e\s+total)/.test(np)?'Incapacidade total e temporária'
+        :/incapacidade\s+(laborativa\s+|laboral\s+)?(parcial\s+e\s+permanente|permanente\s+e\s+parcial|parcial\s+e\s+definitiva)/.test(np)?'Incapacidade parcial e permanente'
+        :/incapacidade\s+(laborativa\s+|laboral\s+)?(parcial\s+e\s+tempor[a]ria|tempor[a]ria\s+e\s+parcial)/.test(np)?'Incapacidade parcial e temporária'
+        :/\b(nao|sem)\s+(ha|foi\s+(constatad|verificad|identificad)a|apresenta|existe|se\s+verifica)\s+incapacidade|\bcapaz\s+para\s+(o\s+trabalho|as\s+atividades|sua\s+atividade)|\bapt[oa]\s+para\s+(o\s+trabalho|as\s+atividades|sua\s+atividade)|\bincapacidade:\s*nao\b|\bausencia\s+de\s+incapacidade/.test(n)?'Sem incapacidade':'';
+      if(conc)add({sec:'Perícia',key:'Perícia - Conclusão',label:'Conclusão do laudo',value:conc,current:r['Perícia - Conclusão'],doc:d.id,kind:'select',options:['Incapacidade total e permanente','Incapacidade total e temporária','Incapacidade parcial e permanente','Incapacidade parcial e temporária','Sem incapacidade','A conferir'],note:'Frase do laudo: conferir a resposta aos quesitos.'});
+      const dii=dataBr(t,new RegExp('\\b(?:DII|data\\s+d[eo]\\s+in[íi]cio\\s+da\\s+incapacidade)\\b[^\\d\\n]{0,60}'+D,'i'));
+      if(dii)add({sec:'Perícia',key:'Perícia - DII',label:'DII (início da incapacidade)',value:dii,current:r['Perícia - DII'],doc:d.id,kind:'field'});
+      const cid=[...new Set((t.match(/\bCID(?:[- ]?10)?\s*[:\-–]?\s*([A-TV-Z]\d{2}(?:\.\d{1,2})?)/g)||[]).map(x=>(/([A-TV-Z]\d{2}(?:\.\d{1,2})?)$/.exec(x)||[])[1]).filter(Boolean))].slice(0,5);
+      if(cid.length)add({sec:'Perícia',key:'Perícia - CID',label:'CID indicado no laudo',value:cid.join(', '),current:r['Perícia - CID'],doc:d.id,kind:'field'});
+    }
+    const imp=used.filter(z=>z.target==='recurso'&&!z.empty&&/(impugn|nulidade|cerceamento|nova pericia|complementacao|esclarecimento)[^.]{0,120}(laudo|pericia)|(laudo|pericia)[^.]{0,120}(impugn|nulidade|cerceamento|contradit|omiss|inconclusiv)/.test(N(z.text)));
+    if(imp.length)add({sec:'Perícia',key:'Perícia - Impugnada no recurso',label:'O recurso impugna o laudo?',value:'Sim',current:r['Perícia - Impugnada no recurso'],doc:imp.map(z=>z.id).join(', '),kind:'select',options:['Sim','Não'],note:'Pode ser preliminar de cerceamento de defesa.'});
+  }
 }
 
 /* nome da peça: “Tipo — Descrição” do cabeçalho do PJe (sem repetição); ou o nome editado no diálogo */
@@ -906,8 +1090,39 @@ function especie(parsed){
   if(last?.recursoTipo==='Agravo interno')return 'interno';
   return '';
 }
-window.CMTInteiroTeor=Object.assign(window.CMTInteiroTeor||{},{TARGETS,KIND_LABEL,KIND_TXT,parseTxt,preselect,preselectKind,especie,buildSuggestions,
-  otherPieceName,extractDecision,extractPetition,headings,decodeLine,procDate});
+/* Comandos com evidência literal; candidatos sujeitos à conferência. */
+function comandosRelatorio(doc){
+ const t=String(doc.text||'').replace(/(DISPOSITIVO|CONCLUS[ÃA]O)(?=[A-ZÀ-Ú][a-zà-ú])/g,'$1 '),id=S(doc.id);
+ if(!id||!S(t))return [];
+ const h=/(?:^|\n|\.\s+)(?:\d+[.)]\s*)?DISPOSITIVO\s*[:.]?\s*/gi;
+ let m,last=null;while((m=h.exec(t)))last=m;
+ let tail=last?t.slice(last.index+last[0].length):'';
+ if(!tail){DISP_RE.lastIndex=0;while((m=DISP_RE.exec(t)))last=m;if(!last||last.index<t.length*.25)return [];tail=t.slice(last.index+last[0].length);}
+ else{DISP_RE.lastIndex=0;const z=DISP_RE.exec(tail);if(z&&z.index<50)tail=tail.slice(z.index+z[0].length);}
+ const verb=/^(?:julgo|extingo|denego|concedo|homologo|declaro|acolho|rejeito|reconhe[çc]o|determino|condeno|defiro|indefiro|confirmo|revogo|fixo|arbitro|mantenho|anulo|suspendo|não conheço|nego|dou)\b/i;
+ const rows=[];
+ for(const raw of sentences(tail).flatMap(s=>s.split(/;\s*(?=(?:[a-z]\)|\d+[.)])?\s*(?:julgo|extingo|denego|concedo|homologo|declaro|acolho|rejeito|reconhe[çc]o|determino|condeno|defiro|indefiro|confirmo|revogo|fixo|arbitro|mantenho|anulo|suspendo|não conheço|nego|dou)\b)/i))){
+  const ev=S(raw),x=ev.replace(/^(?:[a-z]\)|\d+[.)])\s*/i,'').replace(/^(?:assim|portanto|dessa forma|desta forma|por fim),?\s+/i,'');
+  if(ROUTINE.test(x))continue;
+  const n=N(x),hon=/honorarios\b(?! periciais| do perito| contratuais| do assistente)/.test(n),cus=/\bcustas\b|gratuidade|exigibilidade suspensa/.test(n);
+  if(!verb.test(x)&&!hon&&!cus)continue;
+  const main=/^(julgo|extingo|denego|concedo|homologo|declaro extint|nao conheco|nego|dou)\b/.test(n);
+  const cat=(hon||cus)&&main?'A conferir':hon?'Honorários':cus?'Custas / gratuidade':main?'Resultado':'Providência';
+  let fr=third(x).replace(/[.;]\s*$/,'').replace(/^(julgou)\s+(PARCIALMENTE PROCEDENTES?|PROCEDENTES?|IMPROCEDENTES?)\b/,(_,v,r)=>v+' '+r.toLowerCase()).replace(/^(denegou|concedeu)\s+A SEGURANÇA\b/,'$1 a segurança');
+  rows.push({id_decisao:id,ordem:String(rows.length+1),categoria:cat,redacao:fr,evidencia:ev,confirmado:'Não'});
+ }
+ return rows;
+}
+function sucumbenciaRelatorio(rows){
+ return rows.filter(r=>r.categoria==='Honorários'||r.categoria==='Custas / gratuidade').map(r=>{
+  const t=r.evidencia,n=N(t),hon=r.categoria==='Honorários',p=/(\d+(?:[.,]\d+)?)\s*%/.exec(t),v=/R\$\s*([\d.,]+)/.exec(t),base=/(valor\s+(?:(?:atualizado|corrigido)\s+)?d[ao]\s+(?:causa|condena[çc][ãa]o|proveito econ[ôo]mico)|proveito econ[ôo]mico(?: obtido)?)/i.exec(t),dev=/condeno\s+(.{2,90}?)\s+(?:ao pagamento|a pagar|a arcar|a suportar)/i.exec(t);
+  const neg=/\bsem (?:condenacao (?:em|ao pagamento de) )?(?:custas e )?honorarios|deixo de (?:fixar|condenar)|nao (?:fixo|ha) honorarios/.test(n);
+  return {id_decisao:r.id_decisao,honorarios:hon?(neg?'Não':p||v?'Sim':'Não informado'):'Não informado',devedor:dev?dev[1]:'',criterio:p?'Percentual':v?'Valor certo':'Não informado',percentual:p?p[1]:'',valor:v?v[1]:'',base:base?base[0]:'',custas:/\bcustas\b/.test(n)?t:'',gratuidade:/\b(?:defiro|concedo|deferida|concedida)\b.{0,40}(?:gratuidade|justica gratuita)|(?:gratuidade|justica gratuita).{0,40}(?:deferida|concedida)/.test(n)?'Deferida':'Não informada',suspensao:/exigibilidade.{0,40}suspens|suspens.{0,40}exigibilidade/.test(n)?'Sim':'Não informado',fundamento:t};
+ });
+}
+
+window.CMTInteiroTeor=Object.assign(window.CMTInteiroTeor||{},{comandosRelatorio,sucumbenciaRelatorio,TARGETS,KIND_LABEL,KIND_TXT,parseTxt,preselect,preselectKind,especie,buildSuggestions,
+  otherPieceName,extractDecision,honorariosDe,extractPetition,headings,decodeLine,procDate});
 })();
 
 /* CMT · Ficha única do processo — diálogo no visual v198 (padrão cmtx), com os campos de padrao/ficha.json.
@@ -1035,7 +1250,6 @@ function fluxo() {
   var min = { etapa: 'Minutado', feito: !!iso(p('MINUTADO')), quem: p('SERVIDOR'), quando: brD(iso(p('MINUTADO'))) || 'sem data' };
   var cor = { etapa: 'Corrigido', feito: sim(p('CORRIGIDO')) || !!iso(p('Data da Revisão')), quem: p('CORRETOR'), quando: brD(iso(p('Data da Revisão'))) || (sim(p('CORRIGIDO')) ? 'feito' : 'aguardando') };
   var L = destino() === 'monocratica' ? [min, cor,
-    { etapa: 'No PJe', feito: sim(p('Minuta no PJe')) || !!iso(p('Minuta no PJe - Data')), quem: '', quando: brD(iso(p('Minuta no PJe - Data'))) || (sim(p('Minuta no PJe')) ? 'incluída' : 'a incluir') },
     { etapa: 'Assinado', feito: sim(p('Assinado')) || !!iso(p('Data da Assinatura')), quem: '', quando: brD(iso(p('Data da Assinatura'))) || (iso(p('Data da Liberação')) ? 'enviada em ' + brD(iso(p('Data da Liberação'))) : 'pendente') },
     { etapa: 'Publicada', feito: sim(p('Publicado')) || !!iso(p('Mono - Data da publicação')), quem: p('Decisão - ID') ? 'ID ' + p('Decisão - ID') : '', quando: brD(iso(p('Mono - Data da publicação'))) || 'a publicar', destino: true }]
     : [{ etapa: 'Pautado', feito: !!sessao, quem: ult.item ? 'item ' + ult.item : '', quando: sessao ? brD(sessao) : 'sem sessão' }, min, cor,
@@ -1076,8 +1290,8 @@ function ensureHost() {
 }
 function abrir(cnj, ad) {
   ensureHost();
-  ST.ad = ad || ST.ad || {}; ST.cnj = cnjFmt(cnj); ST.d = null; ST.err = ''; ST.edit = !!(ST.ad.editarAoAbrir && !ST.ad.leitura); ST.draft = {}; ST.busy = false; ST.view = 'ficha'; ST.mostra = {}; ST.histAll = false; ST.obsEd = false; ST.obsTx = ''; descartarTeor();
-  ST.tab = tabNorm((ad && ad.aba) || 'resumo'); ST.vz = {}; ST.documental=null;
+  ST.ad = ad || ST.ad || {}; ST.cnj = cnjFmt(cnj); ST.d = null; ST.minutaFicha = null; ST.minutaComparacao = null; ST.err = ''; ST.edit = false; ST.draft = {}; ST.busy = false; ST.view = 'ficha'; ST.mostra = {}; ST.histAll = false; ST.obsEd = false; ST.obsTx = ''; descartarTeor();
+  ST.tab = tabNorm((ad && ad.aba) || 'resumo'); ST.vz = {};
   host.classList.add('on'); host.setAttribute('aria-hidden', 'false'); doc.documentElement.classList.add('cmt-fx-open');
   doc.addEventListener('keydown', onKey, true);
   render();
@@ -1091,7 +1305,7 @@ function abrir(cnj, ad) {
 function fechar(force) {
   if (!host) return;
   if (!force && Object.keys(ST.draft).length && !window.confirm('Descartar as alterações não salvas da ficha?')) return;
-  descartarTeor(); ST.documental=null; host.classList.remove('on', 'is-drop'); host.setAttribute('aria-hidden', 'true'); host.innerHTML = '';
+  descartarTeor(); host.classList.remove('on', 'is-drop'); host.setAttribute('aria-hidden', 'true'); host.innerHTML = '';
   doc.documentElement.classList.remove('cmt-fx-open'); doc.removeEventListener('keydown', onKey, true); ST.edit = false; ST.draft = {};
 }
 function passo(n) {
@@ -1250,7 +1464,6 @@ function fichaView() {
 }
 function fichaView2() {
   var corpo = ST.tab === 'resumo' ? abaResumo() : ST.tab === 'Histórico' ? fxHistAba() : abaGrupos(abaDe(ST.tab) || F().abas[0]);
-
   var nav = '<nav class="fx-nav fx2-nav" aria-label="Seções da ficha"><div class="fx-seg" role="tablist">' + abas().map(function (a) {
     return '<button type="button" role="tab" data-fx-tab="' + E(a[0]) + '" aria-selected="' + (ST.tab === a[0]) + '">' + E(a[1]) + (a[2] ? '<span class="fx-badge' + (a[3] ? ' is-ce' : '') + '">' + a[2] + '</span>' : '') + '</button>';
   }).join('') + '</div><span class="fx-grow"></span>' + (ST.ad.leitura ? '' : '<div class="fx-seg fx-acts2" role="group" aria-label="Edição"><button type="button" data-fx="editar" aria-pressed="' + ST.edit + '" title="Liberar a edição dos campos do gabinete">' + svg('edit') + (ST.edit ? 'Editando' : 'Editar') + '</button></div>') + '</nav>';
@@ -1360,25 +1573,35 @@ function campo(c) {
   return '<div class="fx-f s' + span(c, v) + (ed ? ' is-edit' : '') + (sujo ? ' is-dirty' : '') + '">' + lab + body + '</div>';
 }
 var grade = function (campos) { return '<div class="fx-grid">' + campos.map(campo).join('') + '</div>'; };
-function fxPreparoCampo(c){return c.secao==='triagem'&&(c.chave==='AJG'||c.chave==='Gratuidade - Tipo de pessoa'||/^Preparo(?: -|$| por recurso$)/.test(c.chave));}
-function fxPreparoGrupos(campos,tudo){
- var C=campos.filter(fxPreparoCampo),main=C.find(function(c){return c.chave==='Preparo';});if(!main)return '';
- var v=N(S(valorCampo(main))),grupos=['Preparo · conferência','Preparo · recolhimento e comprovação','Preparo · gratuidade','Preparo · isenção / dispensa','Preparo · regularização'];
- var ativo=function(k){if(!v||v==='nao verificado'||k===grupos[0])return true;if(k===grupos[1])return !/gratuidade|justica gratuita|isento|assistencia da dpu|nao se aplica/.test(v);if(k===grupos[2])return /gratuidade|justica gratuita|dpu/.test(v);if(k===grupos[3])return /isento|dpu|nao se aplica/.test(v);return /recolhido|gratuidade pedida|comprovado/.test(v);};
- return '<section class="fx-subgrupo" style="margin-top:10px;border-top:1px solid #dce4df;padding-top:10px"><b>Preparo recursal</b><p class="fx-note">Exigibilidade, recolhimento, comprovação e regularização. Confira a situação por recorrente; a conclusão não decorre apenas da existência de uma guia.</p>'+grade([main])+grupos.map(function(k){var L=C.filter(function(c){return c!==main&&c.subgrupo===k;}),cheios=L.filter(temValor),show=ativo(k)||cheios.length;if(!L.length||!show||(!tudo&&!cheios.length))return '';return '<details class="fx-subgrupo" style="border-top:1px solid #dce4df;padding:8px 0"'+(ST.edit||cheios.length?' open':'')+'><summary style="cursor:pointer;font-weight:600">'+E(k.replace(/^Preparo · /,''))+'</summary><div style="padding-top:8px">'+grade(tudo?L:cheios)+'</div></details>';}).join('')+C.filter(function(c){return c.chave==='Preparo por recurso';}).map(function(c){return fxSubcard('Conferência individualizada',grade([c]));}).join('')+'</section>';
-}
 function abaGrupos(A) {
   if (ST.v2 && (A.aba === CE || A.aba === 'Produção')) {
     /* Monitoramento: só os controles de acompanhamento. Pauta (ou, na monocrática, o caso e o controle da monocrática) vai para o fim da Produção */
     var mn = ((abaDe(CE) || {}).grupos || []).filter(function (g) { return g.controle === 'monocratica'; });
     if (A.aba === CE) return abaControles({ grupos: (A.grupos || []).filter(function (g) { return g.controle !== 'monocratica'; }) });
     var AP2 = abaDe(PAUTA), mono = destino() === 'monocratica';
-    return abaGruposCorpo(A) + (mono ? '<h3 class="fx-sub">Monocrática</h3>' + fx2Mono() + abaControles({ grupos: mn }, true) : AP2 ? '<h3 class="fx-sub">Pauta</h3>' + abaGruposCorpo(AP2) : '');
+    return abaGruposCorpo(A) + '<h3 class="fx-sub">Minutas</h3>' + minutasFicha() + (mono ? '<h3 class="fx-sub">Monocrática</h3>' + fx2Mono() + abaControles({ grupos: mn }, true) : AP2 ? '<h3 class="fx-sub">Pauta</h3>' + abaGruposCorpo(AP2) : '');
   }
   if (A.aba === CE) { var AP = abaDe(PAUTA); return abaControles(A) + (AP ? '<h3 class="fx-sub">' + E(PAUTA) + '</h3>' + abaGruposCorpo(AP) : ''); }
   return abaGruposCorpo(A);
 }
 /* grupos de uma aba: na leitura, só os campos preenchidos; grupo sem nada vai para "Sem registro" (abre com um clique); na edição, tudo */
+function minutasFicha() {
+ var L = ST.d && ST.d.minutas || [], atual = ST.minutaFicha || null;
+ if (ST.d && ST.d.minutasErro) return card('Minutas do processo', '<p class="fx-note">Não foi possível consultar o acervo de minutas: ' + E(ST.d.minutasErro) + '</p>');
+ if (!L.length) return card('Minutas do processo', '<p class="fx-dim">Nenhuma minuta vinculada foi localizada nas coleções e séries deste processo.</p><p class="fx-note">As minutas registradas no Cortex passam a aparecer aqui automaticamente pelo número CNJ.</p>');
+ var h = L.map(function (m) {
+   var vs = (m.versoes || []).slice().reverse(), sel = atual && atual.id === m.id, texto = sel ? (atual.loading ? '<p class="fx-note">Carregando versão…</p>' : atual.erro ? '<p class="fx-alert-p">' + E(atual.erro) + '</p>' : atual.dados ? '<div class="fx-minuta-texto">' + Object.keys(atual.dados.secoes || {}).map(function (k) { var arr = atual.dados.secoes[k] || []; return arr.length ? '<section><b>' + E(({relatorio:'Relatório',voto:'Voto',ementa:'Ementa',acordao:'Acórdão'}[k] || k)) + '</b>' + arr.map(function (p) { return '<p>' + E(p) + '</p>'; }).join('') + '</section>' : ''; }).join('') + '</div>' : '') : '';
+   var botoes = '<button type="button" class="fx-pill fx-mini" data-fx-minuta-v="vigente" data-fx-minuta-id="' + E(m.id) + '">' + (m.vigente ? 'Abrir vigente · ' + E(m.vigente) : 'Abrir minuta atual') + '</button>' + (!ST.d.minutasRelator ? vs.map(function (v) { return '<span class="fx-minuta-vitem"><button type="button" class="fx-pill fx-mini' + (m.vigente === v.id ? ' is-on' : '') + '" data-fx-minuta-v="' + E(v.id) + '" data-fx-minuta-id="' + E(m.id) + '">' + E(v.id) + (v.final ? ' · final' : '') + (v.pje ? ' · PJe' : '') + (m.vigente === v.id ? ' · vigente' : '') + '</button>' + (m.vigente && m.vigente !== v.id ? '<button type="button" class="fx-pill fx-mini" data-fx-minuta-comp="' + E(v.id) + '" data-fx-minuta-id="' + E(m.id) + '">Comparar com vigente</button>' : '') + '</span>'; }).join('') : '');
+   if (sel && atual.dados && !atual.erro) texto = '<div class="fx-minuta-acoes"><button type="button" class="fx-pill fx-mini" data-fx-minuta-copy="1">Copiar texto da versão aberta</button></div>' + texto;
+   return '<details class="fx-subgrupo fx-minuta-item"' + (sel ? ' open' : '') + '><summary><b>' + E(m.rotulo || m.titulo) + '</b><span class="fx-grow"></span><small>' + E(m.tipo || '') + (m.atualizado_em ? ' · ' + E(brD(iso(m.atualizado_em) || m.atualizado_em) || m.atualizado_em) : '') + '</small></summary><div class="fx-minuta-meta"><span>' + E(m.titulo) + '</span>' + (m.grupo ? '<span>Grupo: ' + E(m.grupo) + '</span>' : '') + (m.origem ? '<span>Origem: ' + E(m.origem) + '</span>' : '') + '</div><div class="fx-minuta-versoes">' + botoes + '</div>' + texto + '</details>';
+ }).join('');
+ var cmp = ST.minutaComparacao && ST.minutaComparacao.id ? ST.minutaComparacao : null;
+ if (cmp) {
+   var sec = function (d) { return Object.keys(d && d.secoes || {}).map(function (k) { var a = d.secoes[k] || []; return a.length ? '<section><b>' + E(({relatorio:'Relatório',voto:'Voto',ementa:'Ementa',acordao:'Acórdão'}[k] || k)) + '</b>' + a.map(function (p) { return '<p>' + E(p) + '</p>'; }).join('') + '</section>' : ''; }).join(''); };
+   h += '<section class="fx-card fx-minuta-comparacao"><h4>Comparação de versões <span class="fx-grow"></span><button type="button" class="fx-pill fx-mini" data-fx-minuta-comp-fechar="1">Fechar comparação</button></h4>' + (cmp.loading ? '<p class="fx-note">Carregando as duas versões…</p>' : cmp.erro ? '<p class="fx-alert-p">' + E(cmp.erro) + '</p>' : '<div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px"><div><b>Versão ' + E(cmp.versao) + '</b><div class="fx-minuta-texto">' + sec(cmp.anterior) + '</div></div><div><b>Versão vigente · ' + E(cmp.vigente && cmp.vigente.versao || '') + '</b><div class="fx-minuta-texto">' + sec(cmp.vigente) + '</div></div></div>') + '</section>';
+ }
+ return card('Minutas do processo', '<p class="fx-note">' + L.length + ' registro(s) encontrado(s) em lotes e séries do Cognitio. O histórico original permanece preservado no repositório.</p>' + h, { nota: L.length + ' vínculo(s)' });
+}
 function devolutivasFicha(){
  var L=(ST.d&&ST.d.devolutivas)||[],estado={todo:'Pendente',doing:'Em andamento',done:'Concluída'};
  return '<div style="margin-top:12px;border-top:1px solid #dce4df;padding-top:8px"><b>Devolutivas às minutas · '+L.length+'</b>'+((ST.d&&ST.d.devolutivasErro)?'<p class="fx-dim">Não foi possível consultar as diligências.</p>':!L.length?'<p class="fx-dim">Sem devolutivas vinculadas ao processo.</p>':L.slice().sort(function(a,b){return S(b.data).localeCompare(S(a.data));}).map(function(t){return '<details style="border-bottom:1px solid #dce4df;padding:8px 0"><summary style="cursor:pointer"><b>'+E(t.autor||'Autor não identificado')+'</b> → '+E(t.destinatario||'Equipe')+' · '+E(t.data?brD(iso(t.data)||t.data):'')+' · '+E(estado[t.situacao]||t.situacao||'Sem situação')+'</summary><p style="white-space:pre-wrap;overflow-wrap:anywhere">'+E(t.texto||'')+'</p>'+(t.resposta?'<p style="white-space:pre-wrap;overflow-wrap:anywhere"><b>Resposta:</b> '+E(t.resposta)+'</p>':'')+'</details>';}).join(''))+'</div>';
@@ -1549,19 +1772,8 @@ function abaGruposCorpo(A) {
   if (A.destino && A.destino !== dn) return card('Não se aplica a este processo', '<p>' + (A.destino === 'sessao' ? 'O destino do julgamento é decisão monocrática: o processo não vai à pauta. A decisão fica em Produção › Decisão monocrática.' : 'Esta parte só vale para a decisão monocrática.') + '</p><p>Para mudar, use o destino no fim do fluxo, acima.</p>');
   if (A.seletor) h += '<p class="fx-info-p">' + svg('rule') + '<span><b>' + E(A.seletor.rotulo) + ':</b> ' + (dn === 'monocratica' ? 'decisão monocrática' : destinoDef() ? 'sessão (acórdão)' : 'a definir na triagem (o fluxo mostra o da sessão)') + '. ' + E(A.seletor.regra || '') + '</span></p>';
   var analiseStatus='', registrosHtml='';
-  if (A.aba === 'Triagem') {
-    if (!ST.edit) {
-      var st = val('triagem','Status da triagem'), triado = st === 'Triado' || (st !== 'A triar' && !!(val('triagem','Triado em') || val('triagem','Registro - Atualizado em') || val('triagem','Registro - Triagem')));
-      var ac = ST.ad.leitura ? '' : '<button type="button" class="fx-pill" data-fx="cog-tri-status" data-status="' + (triado ? 'A triar' : 'Triado') + '"' + (ST.busy ? ' disabled' : '') + '>' + (triado ? 'Reabrir triagem' : 'Concluir triagem') + '</button>';
-      analiseStatus = fxSubcard('Status da análise', '<p><b>' + (triado ? 'Triado' : 'A triar') + '</b> · independente do destino e das pendências.</p>', {acoes:ac});
-    }
-
-    var registros=ST.ad.registrosLote?ST.ad.registrosLote(ST.cnj):[];
-    if(registros&&registros.length)registrosHtml=card('Registros por lote',registros.map(function(l){return '<details open><summary><b>'+E(l.titulo)+'</b></summary><div style="padding:8px 12px">'+(l.campos||[]).map(function(c){return '<p style="white-space:pre-wrap;overflow-wrap:anywhere"><b>'+E(c.nome)+':</b> '+E(S(c.valor)||'—')+'</p>';}).join('')+'</div></details>';}).join('')+'<p class="fx-note">Campos específicos do lote atualmente aberto na Triagem. São editados na matriz do lote, sem duplicação na ficha.</p>');
-  }
   var gs = (A.grupos || []).filter(function (g) { return !(ST.v2 && A.aba==='Triagem' && g.grupo==='Sinalizações') && (!g.destino || g.destino === dn) && grupoVisivel(g) && !(ST.v2 && !ST.edit && FX2_SO_LADO.indexOf(g.grupo) >= 0); }), vazios = [];
   if (A.aba === 'Processo') gs = gs.map(function (g, i) { var k = PRI_PROC.indexOf(g.grupo); return [k < 0 ? 99 + i : k, g]; }).sort(function (a, b) { return a[0] - b[0]; }).map(function (x) { return x[1]; });
-  if(A.aba==='Triagem')gs=gs.map(function(g){return Object.assign({},g,{campos:g.campos.filter(function(c){return ['Registro - Teor dos autos','Registro - Peças'].indexOf(c.chave)<0;})});}).filter(function(g){return g.campos.length;});
   if(ST.v2)gs=gs.map(function(g){return Object.assign({},g,{campos:g.campos.filter(function(c){return (['Matéria','Caso, Conteúdo e Questões'].indexOf(g.grupo)>=0||['Detalhamento do caso','Síntese Processual','Síntese Fática','Alegações'].indexOf(c.chave)<0)&&c.chave!=='Observações'&&c.chave!=='Padrão - Espécie'&&!c.legado;})});}).filter(function(g){return g.campos.length;});
   h += gs.map(function (g) {
     if(A.aba==='Processo'&&g.grupo==='Teor dos autos · Documentos e peças')return fxDocGrupo(g,('0'+(++n)).slice(-2));
@@ -1571,7 +1783,7 @@ function abaGruposCorpo(A) {
     if(analise&&ST.v2)g=Object.assign({},g,{campos:g.campos.filter(function(c){return ['Destino - Situação','Destino - Confirmado em','Destino - Confirmado por'].indexOf(c.chave)<0 && (ST.edit||c.chave!=='Status da triagem');})});
     var cheios = (g.campos || []).filter(temValor), tudo = ST.edit || ST.vzTodos || ST.vz[g.grupo], nv = (g.campos || []).length - cheios.length;
     if(analise)return card('Análise e Indexação',grade(tudo?g.campos:cheios)+indexacaoFicha(),{n:('0'+(++n)).slice(-2)});
-    if(adm)return card('Admissibilidade e regularidade',grade((tudo?g.campos:cheios).filter(function(c){return !fxPreparoCampo(c); }))+cardTempest(true)+fxPreparoGrupos(g.campos,tudo),{n:('0'+(++n)).slice(-2),acoes:!ST.edit&&nv?'<button type="button" class="fx-pill fx-mini" data-fx-vz="'+E(g.grupo)+'">'+(ST.vz[g.grupo]?'Esconder vazios':'+ '+nv+' campos vazios')+'</button>':''});
+    if(adm)return card('Admissibilidade e regularidade',grade(tudo?g.campos:cheios)+cardTempest(true),{n:('0'+(++n)).slice(-2),acoes:!ST.edit&&nv?'<button type="button" class="fx-pill fx-mini" data-fx-vz="'+E(g.grupo)+'">'+(ST.vz[g.grupo]?'Esconder vazios':'+ '+nv+' campos vazios')+'</button>':''});
     if (!tudo && !cheios.length && g.grupo!=='Lote e correção (Index)') { vazios.push(g.grupo); return ''; }
     var ac = !ST.edit && !ST.vzTodos && nv ? '<button type="button" class="fx-pill fx-mini" data-fx-vz="' + E(g.grupo) + '">' + (ST.vz[g.grupo] ? 'esconder vazios' : '+ ' + nv + (nv > 1 ? ' campos vazios' : ' campo vazio')) + '</button>' : '';
     var rev=g.grupo==='Lote e correção (Index)', ocas=!!g.quando||!!g.controle||/^(Espécie e decisão impugnada|Acórdão recorrido|Embargos de declaração|Agravo interno|Juízo de retratação|Questões específicas da espécie|Sucumbência e consectários do julgamento)/.test(g.grupo);
@@ -1713,7 +1925,6 @@ function linhaAntiga() { var o = op(), r = Object.assign({ Processo: ST.cnj }, f
 function itensTeor(P) {
   var L = TX().buildSuggestions(P, linhaAntiga(), null) || [], out = [], contra = [], proc = [], TB = { rec: [], contra: [], proc: [], ocorr: [], docs: { rec: [], contra: [], proc: [], ocorr: [] } };
   L.forEach(function (it) {
-    if(it.kind==='prep-table'){var pc=alvoDe('Preparo por recurso');if(!pc)return;var old=linhasGravadas(pc.secao,pc.chave),value=it.rows||[],igual=JSON.stringify(old)===JSON.stringify(value);out.push(Object.assign({},it,{kind:'tabela',alvo:pc.secao+'.'+pc.chave,campo:pc,value:value,current:old,status:igual?'igual':old.length?'conflito':'novo',apply:false,manual:true}));return;}
     if (it.kind === 'contra') { if (it.key === 'ids') contra.push(it.value); (TB.contra[it.idx || 0] = TB.contra[it.idx || 0] || {})[it.key] = it.key === 'data' ? (iso(it.value) || it.value) : it.value; TB.docs.contra.push(it.doc); return; }
     if (it.kind === 'rec') { (TB.rec[it.idx || 0] = TB.rec[it.idx || 0] || {})[it.key] = it.key === 'data' ? (iso(it.value) || it.value) : it.value; TB.docs.rec.push(it.doc); return; }
     if (it.kind === 'proc') { proc.push(it); var q = it.proc || {}; TB.proc.push({ id: S(q.id) || S(it.doc), data: iso(q.data) || S(q.data), validade: S(q.validade), advogados: S(q.advogados) }); TB.docs.proc.push(it.doc); return; }
@@ -1747,7 +1958,6 @@ function descartarTeor() { if (ST.teor && ST.teor.parsed && ST.teor.parsed.docs)
 function fecharTeor() { descartarTeor(); render(); }
 /* inteiro teor extraído do PJe (acervo/autos/<CNJ>.json.gz, gravado pela extração dos autos): baixa como .json pela ponte da Ex Officio (sessão de nome e senha) */
 function cnjFmt(v) { var d = dg(v); return d.length === 20 ? d.slice(0, 7) + '-' + d.slice(7, 9) + '.' + d.slice(9, 13) + '.' + d.slice(13, 14) + '.' + d.slice(14, 16) + '.' + d.slice(16) : S(v); }
-/* Vista documental nativa: usa a ficha e o mesmo inteiro teor gravado pela HERO, sem copiar o texto para o operacional. */
 function docArray(v){if(Array.isArray(v))return v;try{var j=JSON.parse(v||'[]');return Array.isArray(j)?j:[];}catch(e){return [];}}
 function cardDocumental(n,extras){
  var M=new Map(),a=ST.documental,semId=[],historico=linhas('triagem','Registro - Peças'),meta=linhas('origem','Classificação documental');
@@ -1884,9 +2094,30 @@ function gravar(campos, msgOk) {
 function onClick(ev) {
   if (ev.target === host) return; /* clique fora não fecha (evita perder a edição) */
   var t = ev.target.closest('[data-fx],[data-fx-tab],[data-fx-vz],[data-fx-inc],[data-fx-ir],[data-fx-tba],[data-fx-tbx],[data-fx-confdest]'); if (!t) return;
-  if (t.getAttribute('data-fx') === 'cog-tri-status') { if (ST.ad.leitura || ST.busy) return; gravar({'triagem.Status da triagem':t.getAttribute('data-status')},'Situação da triagem atualizada.').catch(function () {}); return; }
   if (t.hasAttribute('data-fx-confdest')) { var dv = t.getAttribute('data-fx-confdest'); if (ST.edit) { ST.draft['producao.Destino'] = dv; render(); } else gravar({ 'producao.Destino': dv }, dv === 'Monocrática' ? 'Destino confirmado: decisão monocrática.' : dv === 'Sessão' ? 'Destino confirmado: sessão.' : 'Destino desfeito: volta a definir na triagem.').catch(function () {}); return; }
   if (t.hasAttribute('data-fx-vz')) { var gz = t.getAttribute('data-fx-vz'); if (gz === '*') ST.vzTodos = !ST.vzTodos; else ST.vz[gz] = !ST.vz[gz]; render(); return; }
+  if (t.hasAttribute('data-fx-minuta-comp-fechar')) { ST.minutaComparacao = null; render(); return; }
+  if (t.hasAttribute('data-fx-minuta-copy')) {
+    var aberto = ST.minutaFicha && ST.minutaFicha.dados, secoesCopiar = aberto && aberto.secoes || {}, txtCopiar = Object.keys(secoesCopiar).map(function (k) { return (k.toUpperCase() + '\\n' + (secoesCopiar[k] || []).join('\\n\\n')); }).filter(Boolean).join('\\n\\n');
+    if (!txtCopiar) return avisar('A versão aberta não contém texto para copiar.', 'warn');
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(txtCopiar).then(function () { avisar('Texto da minuta copiado.', 'ok'); }, function () { avisar('Não foi possível copiar o texto.', 'err'); }); else avisar('A área de transferência não está disponível neste navegador.', 'warn');
+    return;
+  }
+  if (t.hasAttribute('data-fx-minuta-comp')) {
+    var cid = t.getAttribute('data-fx-minuta-id'), cv = t.getAttribute('data-fx-minuta-comp');
+    ST.minutaComparacao = { id: cid, versao: cv, loading: true }; render();
+    var base = '/api/painel?lote=1&id=' + encodeURIComponent(cid) + '&minuta=' + encodeURIComponent(dg(ST.cnj).slice(0, 10));
+    Promise.all([fetch(base + '&versao=' + encodeURIComponent(cv), { credentials: 'same-origin', cache: 'no-store' }), fetch(base, { credentials: 'same-origin', cache: 'no-store' })]).then(function (rs) { return Promise.all(rs.map(function (r) { return r.json().then(function (j) { if (!r.ok) throw new Error(j.erro || ('HTTP ' + r.status)); return j; }); })); }).then(function (ds) { if (!ST.minutaComparacao || ST.minutaComparacao.id !== cid) return; ST.minutaComparacao = { id: cid, versao: cv, anterior: ds[0], vigente: Object.assign({ versao: (ST.d.minutas || []).filter(function (x) { return x.id === cid; })[0].vigente }, ds[1]) }; render(); }).catch(function (e) { if (!ST.minutaComparacao || ST.minutaComparacao.id !== cid) return; ST.minutaComparacao = { id: cid, versao: cv, erro: e.message || 'Falha na comparação.' }; render(); });
+    return;
+  }
+  if (t.hasAttribute('data-fx-minuta-v')) {
+    var mid = t.getAttribute('data-fx-minuta-id'), ver = t.getAttribute('data-fx-minuta-v'), item = (ST.d && ST.d.minutas || []).filter(function (x) { return x.id === mid; })[0];
+    if (!item) return;
+    ST.minutaFicha = { id: mid, versao: ver, loading: true }; render();
+    var url = '/api/painel?lote=1&id=' + encodeURIComponent(mid) + '&minuta=' + encodeURIComponent(dg(ST.cnj).slice(0, 10)) + (ver && ver !== 'vigente' && !ST.d.minutasRelator ? '&versao=' + encodeURIComponent(ver) : '');
+    fetch(url, { credentials: 'same-origin', cache: 'no-store' }).then(function (r) { return r.json().then(function (j) { if (!r.ok) throw new Error(j.erro || ('HTTP ' + r.status)); return j; }); }).then(function (j) { if (!ST.minutaFicha || ST.minutaFicha.id !== mid || ST.minutaFicha.versao !== ver) return; ST.minutaFicha = { id: mid, versao: ver, dados: j }; render(); }).catch(function (e) { if (!ST.minutaFicha || ST.minutaFicha.id !== mid) return; ST.minutaFicha = { id: mid, versao: ver, erro: e.message || 'Falha ao carregar a minuta.' }; render(); });
+    return;
+  }
   if (t.hasAttribute('data-fx-tab')) { ST.tab = tabNorm(t.getAttribute('data-fx-tab')); render(); var m = host.querySelector('.fx-main'); if (m) m.scrollTop = 0; return; }
   if (t.hasAttribute('data-fx-inc')) { var g = t.getAttribute('data-fx-inc'), x = CE_INC[g][1]; ST.mostra[g] = true; ST.edit = true; if (x) ST.draft[x[0]] = x[1]; render(); return; }
   if (t.hasAttribute('data-fx-ir')) { var c = t.getAttribute('data-fx-ir'); fechar(); if (!host.classList.contains('on') && ST.ad.irPara) ST.ad.irPara(c); return; }
