@@ -306,6 +306,7 @@ test('mesa de trabalho: Monocráticas distingue produção, aptidão e revalida�
  assert.match(html,/Inteiro teor integralmente comprovado/);
  assert.match(html,/Reconferência atual pendente/);
  assert.match(html,/function cogMonoRowMeta\(o\)/);
+ assert.match(html,/cogMonoRowMeta\(o\)/,'os chips de certeza e minuta devem integrar a identificação da linha');
  assert.match(html,/Certeza · /);
  assert.match(html,/Minuta · /);
 });
