@@ -12,8 +12,7 @@
                                                tirado, na hora, da sessão em acervo/sessoes/AAAA-MM-DD.json
    GET  ?lote=1&id=2886&minuta=X               a minuta do processo X (10 primeiros caracteres do número): acervo/minutas/<id>/X.json
    GET  ?lote=1&id=2886&minuta=X&versoes=1     as versões registradas da minuta (índice guardado na vigente); só a equipe
-   GET  ?lote=1&id=2886&minuta=X&versao=v2     o texto de uma versão: acervo/minutas/<id>/versoes/X/v2.json; só a equipe
-   Com &rel=1 (página do relator, /cmt/lotes/), a resposta é sempre a do relator, qualquer que seja o login.
+   GET  ?lote=1&id=2886&minuta=X&versao=v2     o texto de uma versão: acervo/minutas/<id>/versoes/X/v2.json; só a equipe\n   GET  ?lote=1&processo=<CNJ>&minutas=1       todas as minutas vinculadas ao processo, em qualquer lote/série\n   Com &rel=1 (página do relator, /cmt/lotes/), a resposta é sempre a do relator, qualquer que seja o login.
    O relator (link próprio, perfil desembargador ou &rel=1) só recebe os processos prontos: situação Corrigida ou Liberada, a mais
    adiantada entre a do lote e a do Ex Officio (dataCorrecao/dataLiberacao na sessão). Os que estão por fazer ou por corrigir
    não chegam a ele, nem a minuta deles.
@@ -331,6 +330,30 @@ module.exports = async (req, res) => {
     if (modo === 'cg' && !gestor) return res.status(403).json({ erro: 'Esta página é só do gestor.' });
     const loteVe = l => { const v = (l && l.visivel) || {}; return modo === 'cg' || (modo === 'rel' ? v.relator !== false : v.equipe !== false); };
     const ve = it => modo === 'rel' ? it.verRelator : modo === 'eq' ? it.verEquipe : true;
+    /* Acervo transversal de minutas: reúne, pelo CNJ, todas as coleções e séries vinculadas ao processo. */
+    if (q.minutas && q.processo) {
+      const proc = String(q.processo).replace(/\\D/g, '');
+      if (proc.length !== 20) return res.status(400).json({ erro: 'CNJ inválido' });
+      const mx = proc.slice(0, 10);
+      const lista = await L.gh('/contents/acervo/lotes?ref=main').catch(e => e.status === 404 ? [] : Promise.reject(e));
+      const minutas = [];
+      for (const f of (Array.isArray(lista) ? lista : []).filter(f => /^[a-z0-9-]+\\.json$/i.test(f.name))) {
+        const { dados: lote } = await lerLote('acervo/lotes/' + f.name).catch(nada);
+        if (!lote || (lote.schema && lote.schema !== 'gabcmt.lote') || !loteVe(lote)) continue;
+        const it = (lote.itens || []).find(x => String(x.processo || '').replace(/\\D/g, '') === proc);
+        if (!it) continue;
+        if (modo !== 'cg') { await anotar(lote, M); if (!ve(it)) continue; }
+        const { dados: minuta } = await L.lerJson(caminhoMin(lote.id, mx)).catch(nada);
+        if (!minuta) continue;
+        const grupo = (lote.grupos || []).find(x => x.id === it.grupo);
+        minutas.push({ id: lote.id, titulo: lote.titulo || lote.id, tipo: tipoLote(lote), grupo: grupo ? grupo.rotulo || grupo.nome || grupo.id : '',
+          rotulo: minuta.rotulo || '', origem: minuta.origem || '', atualizado_em: minuta.atualizado_em || '', vigente: minuta.vigente || '',
+          paragrafos: contagem(minuta.secoes), versoes: relator ? [] : indiceVersoes(minuta),
+          textoDisponivel: true });
+      }
+      minutas.sort((a, b) => String(b.atualizado_em).localeCompare(String(a.atualizado_em)) || a.titulo.localeCompare(b.titulo, 'pt-BR'));
+      return res.status(200).json({ processo: proc, minutas, gestor, relator });
+    }
     if (q.previa) {
       if (!gestor) return res.status(403).json({ erro: 'Só o gestor cria lotes.' });
       const ss = String(q.sessoes || '').split(',').filter(s => DATA.test(s)), f = { assunto: q.assunto, classe: q.classe, texto: q.texto };
