@@ -78,6 +78,12 @@ test('aba Monocráticas reproduz a fila ativa e preserva os 22 destinos colegiad
  assert.equal(ids.length,280);
  assert.equal(new Set(ids).size,ids.length,'a fila ativa não deve conter CNJs duplicados');
  assert.equal(lote.fora_fila.length,22);
+ assert.equal(lote.consolidacao_28_11.total,123);
+ assert.equal(lote.consolidacao_28_11.prioritarios,67);
+ assert.equal(lote.consolidacao_28_11.relacao_com_matriz_atual.correspondencias_na_fila_ativa,97);
+ assert.equal(lote.consolidacao_28_11.relacao_com_matriz_atual.fora_da_matriz_atual,26);
+ assert.equal(lote.itens.filter(x=>x.levantamento_28_11).length,97);
+ assert.equal(lote.itens.filter(x=>['1','2','3'].includes(x.levantamento_28_11?.grupo)).length,67);
  assert.ok(lote.itens.every(x=>String(x.destino||'').startsWith('Monocrática')));
  assert.ok(lote.fora_fila.every(x=>String(x.destino||'').startsWith('Sessão')));
  const start=html.indexOf('function cogMonoBase(){'),end=html.indexOf('function cogDestinoCarregar()',start);
@@ -88,6 +94,7 @@ test('aba Monocráticas reproduz a fila ativa e preserva os 22 destinos colegiad
  assert.deepEqual(base.map(x=>x.d),ids,'a ordem e o conjunto devem ser os da fila ativa');
  assert.ok(base.every(x=>x.row.Destino==='Monocrática'&&x.dest.k==='mono'));
  assert.ok(base.every(x=>x.monoProntuario&&x.monoProntuario.inteiro_teor_extraido));
+ assert.equal(base.filter(x=>x.monoConsolidacao28).length,97);
  assert.ok([...rows.values()].every(x=>x.row.Destino==='Sessão'),'a montagem não pode alterar a ficha original');
  assert.equal(base.filter(x=>x.monoCerteza==='ALTA').length,119);
  assert.equal(base.filter(x=>x.monoCerteza==='MEDIA').length,136);
@@ -107,6 +114,7 @@ test('Prontuário de Monocráticas distingue extração do inteiro teor e análi
  assert.match(html,/Registro de conferência na ficha/);
  assert.match(html,/Indicação atual para monocrática/);
  assert.match(html,/reconferência atual pendente/);
+ assert.ok(html.includes('Levantamento consolidado · 28/11'));
  assert.match(html,/data-cog-mono-pronto/);
  assert.match(html,/prontos para julgar/);
  assert.match(html,/fila com ressalva/);
@@ -125,6 +133,8 @@ test('gerador reproduz a projeção da planilha sem divergência entre as duas a
   const gerado=JSON.parse(fs.readFileSync(output,'utf8'));
   assert.equal(gerado.total_matriz,302);assert.equal(gerado.total_ativos,280);assert.equal(gerado.total_colegiado,22);
   assert.deepEqual(gerado.itens.map(x=>x.processo),lote.itens.map(x=>x.processo));
+  assert.equal(gerado.consolidacao_28_11.total,123);
+  assert.equal(gerado.itens.filter(x=>x.levantamento_28_11).length,97);
   assert.ok(gerado.itens.every(x=>x.verEquipe===true&&x.verRelator===true));
  }finally{fs.rmSync(dir,{recursive:true,force:true});}
 });
