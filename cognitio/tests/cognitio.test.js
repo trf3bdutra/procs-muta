@@ -103,7 +103,7 @@ test('Prontuário de Monocráticas distingue extração do inteiro teor e análi
  assert.match(html,/Inteiro teor extraído\\?/);
  assert.match(html,/Registro de conferência na ficha/);
  assert.match(html,/Indicação atual para monocrática/);
- assert.match(html,/Revalidação atual pendente/);
+ assert.match(html,/reconferência atual pendente/);
 });
 test('todos os scripts inline têm sintaxe válida',()=>{
  for(const [,attrs,code] of html.matchAll(/<script\b([^>]*)>([\s\S]*?)<\/script>/gi)){
