@@ -64,7 +64,14 @@ test('aba Monocráticas oferece filtros independentes de certeza e situação da
  assert.match(html,/data-cog-mono-cert/);
  assert.match(html,/data-cog-mono-minuta/);
  assert.match(html,/o\.monoCerteza=vars\.includes\('ALTA'\)/);
- assert.match(html,/o\.monoMinuta=it\.pje\?\.em\?'PJE':it\.minuta===true\?'COM':'SEM'/);
+ const mi=html.indexOf('o.monoMinuta='),mj=html.indexOf(';',mi);
+ assert.ok(mi>=0&&mj>mi,'a situação da minuta deve ser derivada da projeção da planilha');
+ const minuta=new Function('it','return '+html.slice(mi+'o.monoMinuta='.length,mj)+';');
+ assert.equal(minuta({pje:{em:'registrado'}}),'PJE');
+ assert.equal(minuta({minuta:true}),'COM');
+ assert.equal(minuta({minuta:'Sim'}),'COM');
+ assert.equal(minuta({minuta:'No PJe'}),'PJE');
+ assert.equal(minuta({minuta:false}),'SEM');
  assert.match(html,/if\(COG==='mono'&&z\)return z\.it\.tipo_caso/);
  assert.match(html,/cog_mono_cert/);
  assert.match(html,/cog_mono_minuta/);
