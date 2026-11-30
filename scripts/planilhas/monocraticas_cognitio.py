@@ -113,6 +113,8 @@ def build(data):
             "assunto_detalhado": x.get("materia") or "",
             "recurso": x.get("classe") or "",
             "variacoes": [certainty(x.get("certeza"))] if certainty(x.get("certeza")) else [],
+            "verEquipe": True,
+            "verRelator": True,
             "minuta": x.get("minuta") == "Sim",
             "pje": {"em": "registrado na planilha"} if x.get("minuta") == "No PJe" else None,
         })
