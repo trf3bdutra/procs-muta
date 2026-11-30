@@ -19181,10 +19181,10 @@
    "assunto_detalhado": "",
    "grupo": null,
    "tipo_caso": "Mandado de segurança · médico formado no exterior aprovado no REVALIDA · registro provisório no CRM-MS até a emissão do diploma revalidado · remessa necessária",
-   "resultado": "Ato a proferir: decisão monocrática na remessa necessária da sentença concessiva (ID 400130645, 24/07/2026), que confirmou a liminar e determinou o registro provisório da impetrante no CRM-MS, com prazo de 180 dias para apresentar o diploma revalidado; sem apelação do CRM-MS; a PRR opina pelo desprovimento (ID 401616734, 29/09/2026), registrando o cumprimento da ordem ‖ Proposta pelos precedentes: desprovimento da remessa; sem precedente direto do Relator sobre registro provisório no CRM (os julgados do Relator sobre REVALIDA tratam da inscrição no exame: ApCiv 5001036-62.2021.4.03.6005, 05/10/2026)",
+   "resultado": "Ato a proferir: decisão monocrática de desprovimento da remessa necessária da sentença concessiva (ID 400130645), como na RemNecCiv 5002023-59.2025.4.03.6005",
    "modelo": "",
    "variacoes": [],
-   "observacao": "Sentença sem honorários (Súmula 105/STJ); gratuidade deferida.",
+   "observacao": "Sentença sem honorários (Súmula 105/STJ); gratuidade deferida. Minutada em 30/11/2026 para lançamento no PJe (pedido do dutra).",
    "peculiaridades": "Sentença proferida pelo Núcleo Adjunto 4.0 da 3ª Vara Federal de Presidente Prudente.",
    "peculiaridades_relator": "",
    "orientacao": "",
@@ -19201,7 +19201,7 @@
    },
    "ajustes": [],
    "pendencias": [],
-   "minuta": false
+   "minuta": true
   },
   {
    "sessao": "",
