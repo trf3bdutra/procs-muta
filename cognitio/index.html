@@ -1632,6 +1632,40 @@ html[data-theme=dark] #cog-over-panel{--ep:#10222e;--ep2:#132835;--el:#1e3747;--
 .cr-preview{padding:18px!important}
 @media(max-width:750px){.cr-dochead{grid-template-columns:1fr;gap:3mm}.cr-dochead>div:first-child{border-right:0;padding-right:0}.cr-body,.cr-toc{padding:6mm}.cr-paper.landscape .cr-kpis{grid-template-columns:repeat(3,minmax(0,1fr))}.cr-bar{grid-template-columns:minmax(0,40%) minmax(0,1fr) auto 8mm}}
 </style><style>#cog-report{width:min(1440px,96vw);height:92vh;max-width:none;max-height:96vh;padding:0;border:1px solid var(--b);background:var(--p);color:var(--tx);border-radius:0;overflow:hidden}#cog-report::backdrop{background:#0b1828aa}.cr-head{display:flex;justify-content:space-between;align-items:center;padding:12px 18px;border-bottom:2px solid var(--cog-accent)}.cr-head h2{margin:0;font-size:19px}.cr-head small,.cr-cat>small{font:10px monospace;letter-spacing:.12em;color:var(--m)}.cr-layout{display:grid;grid-template-columns:220px minmax(0,1fr);height:calc(100% - 64px)}.cr-cat{overflow:auto;border-right:1px solid var(--b);padding:10px}.cr-cat button{display:block;width:100%;text-align:left;border:0;background:none;color:var(--tx);padding:9px 7px;border-bottom:1px solid var(--b);font-size:12px}.cr-cat button[aria-pressed=true]{background:var(--cog-accent-soft);color:var(--cog-accent);font-weight:650}.cr-main{overflow:auto;padding:12px}.cr-controls{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:7px}.cr-controls label{display:grid;gap:3px;font-size:11px;color:var(--m)}.cr-controls :is(input,select){width:100%;min-width:0;border:1px solid var(--b);padding:6px;background:var(--w);color:var(--tx);font:12px inherit}.cr-checks{display:flex;flex-wrap:wrap;gap:5px 12px;margin:8px 0}.cr-check{font-size:11px;display:flex;gap:4px;align-items:center}.cr-ch{border-top:1px solid var(--b);padding:6px 0;font-size:12px}.cr-actions{display:flex;justify-content:space-between;align-items:center;border-top:1px solid var(--b);padding:7px 0}.cr-preview{background:var(--l2);padding:14px;overflow:auto}.cr-preview .cr-paper{box-shadow:0 2px 10px #0001;border:1px solid #c5cdd4}@media(max-width:750px){.cr-layout{grid-template-columns:1fr;grid-template-rows:auto 1fr}.cr-cat{display:flex;overflow:auto;border-right:0;border-bottom:1px solid var(--b);gap:4px}.cr-cat button{min-width:140px}.cr-cat>small{display:none}}</style>
+<style id="cog-workspace-mesa-v2">
+.cog-work-metrics{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:9px 0 5px}
+.cog-work-metrics-mono{grid-template-columns:repeat(5,minmax(0,1fr))}
+.cog-work-metric{display:flex;flex-direction:column;gap:3px;min-width:0;padding:9px 11px;border:1px solid var(--l2,#dce3de);border-radius:9px;background:var(--w,#fff)}
+.cog-work-metric>span{font-size:10.5px;line-height:1.25;color:var(--m,#60716b);font-weight:650}
+.cog-work-metric>b{font:700 23px/1.1 Figtree,system-ui,sans-serif;color:var(--cog-accent,#24506f);font-variant-numeric:tabular-nums}
+.cog-work-metric>small{font-size:10px;line-height:1.3;color:var(--m,#60716b)}
+.cog-work-metrics-note{margin:2px 0 9px;color:var(--m,#60716b);font-size:11px;line-height:1.45}
+.cog-work-metrics-note b{color:var(--t,#243b4a);font-variant-numeric:tabular-nums}
+.cog-mono-summary{grid-template-columns:minmax(0,1fr) auto;align-items:center;padding:8px 11px;gap:10px}
+.cog-mono-summary-copy{gap:3px}
+.cog-mono-summary-copy>b{font-size:11.5px}
+.cog-mono-summary-copy>small{font-size:10.5px;line-height:1.4}
+.cog-mono-summary>.lk{justify-self:end}
+.cog-lotbar-source{margin-top:0}
+.cog-mono-group-filter{align-items:center}
+.cog-mono-group-filter label{flex:1 1 300px;min-width:230px}
+.cog-mono-group-filter small{flex:1 1 260px;line-height:1.4;color:var(--m,#60716b);font-size:10.5px}
+.cog-mono-filters label{min-width:170px}
+.cog-mono-row-meta{display:flex;flex-wrap:wrap;gap:4px;margin-top:5px}
+.cog-mono-chip{display:inline-flex;align-items:center;max-width:100%;padding:2px 6px;border:1px solid var(--l2,#dce3de);border-radius:5px;background:#f8faf9;color:#52645d;font-size:9.5px;line-height:1.25;font-weight:600;white-space:normal}
+.cog-mono-chip.certeza-alta{border-color:#b9cbd9;background:#eef4f8;color:#315f83}
+.cog-mono-chip.certeza-media{border-color:#e2d0a7;background:#faf5e8;color:#82652c}
+.cog-mono-chip.certeza-baixa{border-color:#d7c7e3;background:#f5f0f8;color:#73588a}
+.cog-mono-chip.minuta-com{border-color:#bfd8cb;background:#eef6f1;color:#3d7257}
+.cog-mono-chip.minuta-pje{border-color:#c1d1df;background:#eff4f8;color:#3d6686}
+.cog-mono-chip.aptidao{border-color:#d8dfe2;background:#f5f7f8;color:#53646b}
+.cog-mono-chip.origem{border-color:#d9d0e4;background:#f5f1f8;color:#705c87}
+.cog-mono-workspace .cog-list-header-main{display:grid;grid-template-columns:minmax(0,1fr);gap:8px}
+.cog-mono-workspace .cog-list-header-main>.at-ver{grid-column:1;grid-row:auto}
+.cog-mono-workspace .cog-list-header-main>.cog-lotbar{grid-column:1;min-width:0;display:flex;flex-wrap:wrap}
+@media(max-width:1200px){.cog-work-metrics-mono{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:850px){.cog-work-metrics{grid-template-columns:repeat(2,minmax(0,1fr))}.cog-work-metrics-mono{grid-template-columns:repeat(2,minmax(0,1fr))}.cog-mono-summary{grid-template-columns:minmax(0,1fr)}.cog-mono-summary>.lk{justify-self:start}}
+</style>
 </head>
 <body>
 <header id="top">
@@ -2666,7 +2700,7 @@ function rotear(){
  if(!COG_SESSAO)return;
  let p=location.hash.slice(1);
  if(p==='outras'){p='triagem';COG_SUB='triados';LS.set('tri_col_triados','cog-outros-destinos');try{history.replaceState(null,'','#triagem');}catch(e){}}
- let next=Object.prototype.hasOwnProperty.call(COG_PAGES,p)?p:(cogLeitura()?'mono':'acervo');if(cogLeitura()&&!COG_LEITURA_PAGES.includes(next))next='mono';if(next!==COG){COG_LOTE=null;COG_GRUPO='';COG_SES_FILTRO='';COG_DEST_COLECAO='';SEL.clear();if(!COG_TRANSFER||next!=='triagem'){COG_TRANSFER=false;cogTriFacLimpar();}}COG=next;D.documentElement.dataset.cogPage=COG;
+ let next=Object.prototype.hasOwnProperty.call(COG_PAGES,p)?p:(cogLeitura()?'mono':'acervo');if(cogLeitura()&&!COG_LEITURA_PAGES.includes(next))next='mono';if(next!==COG){COG_LOTE=null;COG_GRUPO='';COG_MONO_GRUPO='';COG_SES_FILTRO='';COG_DEST_COLECAO='';SEL.clear();if(!COG_TRANSFER||next!=='triagem'){COG_TRANSFER=false;cogTriFacLimpar();}}COG=next;D.documentElement.dataset.cogPage=COG;
  ABA='fila';
  if(COG==='triagem')TRI_SUBABA=COG_SUB;
  if(COG==='selecao')TRI_SUBABA='selecao';
@@ -2678,7 +2712,7 @@ function cogIr(p){
  if(!COG_SESSAO||!COG_PAGES[p])return;
  if(cogLeitura()&&!COG_LEITURA_PAGES.includes(p))return;
  if(COG==='triagem'&&['todos','triar','triados'].includes(TRI_SUBABA))COG_SUB=TRI_SUBABA;
- if(COG!==p){SEL.clear();FILA=[];COG_STATUS='ativos';COG_LOTE=null;COG_GRUPO='';COG_SES_FILTRO='';COG_DEST_COLECAO='';if(p!=='triagem')COG_TRANSFER=false;cogTriFacLimpar();LS.set('tri_atq','');LS.set('tri_atso','');}
+ if(COG!==p){SEL.clear();FILA=[];COG_STATUS='ativos';COG_LOTE=null;COG_GRUPO='';COG_MONO_GRUPO='';COG_SES_FILTRO='';COG_DEST_COLECAO='';if(p!=='triagem')COG_TRANSFER=false;cogTriFacLimpar();LS.set('tri_atq','');LS.set('tri_atso','');}
  if(location.hash!=='#'+p){try{history.pushState(null,'','#'+p);}catch(e){location.hash=p;return;}}
  rotear();
 }
@@ -3488,7 +3522,7 @@ function cogTriAnalisado(o){const r=o.row||{},st=r['Status da triagem'];return s
 const TRI_FAC={fac:{secao:[],classe:[],assunto:[],tarefa:[],prior:[]},etIn:[],etOut:[],rail:LS.get('cog_tri_rail',{secao:true,tarefa:true,etq:true})};
 let COG_LOTES=null,COG_LOTE=null,COG_LOTE_ERR='',COG_LOTE_LOADING=false,COG_GRUPO='';
 let COG_MONO_LOTE=null,COG_MONO_LOTE_LOADING=false,COG_MONO_LOTE_ERR='',COG_MONO_BY_ID=new Map(),COG_MONO_SYNC_LOADING=false,COG_MONO_SYNC_ERR='',COG_MONO_SYNC_EM='',COG_MONO_SYNC_LAST=0;
-let COG_SES_FILTRO='',COG_DEST_COLECAO='';
+let COG_SES_FILTRO='',COG_DEST_COLECAO='',COG_MONO_GRUPO='';
 function cogSerie(l){return !!(l&&(l.serie||/^adp-serie-/.test(l.id)));}
 function cogGrupoDe(o){const it=COG_LOTE&&(COG_LOTE.itens||[]).find(i=>dg(i.processo)===o.d);return it&&it.grupo||'__';}
 function cogGrupoNome(g){return (COG_LOTE?.grupos||[]).find(x=>x.id===g)?.rotulo||'Sem grupo';}
@@ -3678,7 +3712,14 @@ function cogTriBaseOrig(){
   if(pronto)L=L.filter(o=>pronto==='SIM'?o.monoPronto==='Sim':o.monoPronto!=='Sim');
  }
  if(COG!=='triagem'&&COG_DEST_COLECAO){const M=cogOrigemMap();L=L.filter(o=>(M.get(o.d)?.l.id||'__soltos')===COG_DEST_COLECAO);}
- if(!COG_LOTE)return L;const ids=new Set((COG_LOTE.itens||[]).filter(it=>{if(!COG_GRUPO)return true;if(String(COG_GRUPO).startsWith('hist:'))return String(it.levantamento_28_11?.grupo||'')===String(COG_GRUPO).slice(5);return (it.grupo||'__')===COG_GRUPO;}).map(it=>dg(it.processo)));return L.filter(o=>ids.has(o.d));
+ if(COG==='mono'&&COG_MONO_GRUPO&&COG_MONO_LOTE){
+  const hist=COG_MONO_GRUPO.indexOf('hist:')===0,grupo=hist?COG_MONO_GRUPO.slice(5):COG_MONO_GRUPO;
+  const ids=new Set((COG_MONO_LOTE.itens||[]).filter(it=>hist?String(it.levantamento_28_11?.grupo||'')===grupo:String(it.grupo||'__')===grupo).map(it=>dg(it.processo)));
+  L=L.filter(o=>ids.has(o.d));
+ }
+ if(!COG_LOTE)return L;
+ const ids=new Set((COG_LOTE.itens||[]).filter(it=>{if(!COG_GRUPO)return true;if(String(COG_GRUPO).startsWith('hist:'))return String(it.levantamento_28_11?.grupo||'')===String(COG_GRUPO).slice(5);return (it.grupo||'__')===COG_GRUPO;}).map(it=>dg(it.processo)));
+ return L.filter(o=>ids.has(o.d));
 }
 async function cogLotesCarregar(){
  if(COG_LOTE_LOADING)return;COG_LOTE_LOADING=true;COG_LOTE_ERR='';
@@ -3692,8 +3733,10 @@ function cogMonoProntuarioResumo(){
  const extraidos=A.filter(it=>/^(sim|extra[ií]do integralmente|integralmente extra[ií]do)$/i.test(String(it.inteiro_teor_extraido||'').trim())).length;
  const triagem=A.filter(it=>/triagem individual localizada/i.test(String(it.registro_conferencia||''))).length;
  const reconferir=A.filter(it=>/revalida[cç][aã]o atual dos autos pendente/i.test(String(it.registro_conferencia||''))).length;
- const prontos=A.filter(it=>it.pronto_para_julgar==='Sim').length,excecoes=A.filter(it=>it.fila&&it.fila!=='INCLUIR — destino Monocrática').length,leg=COG_MONO_LOTE.consolidacao_28_11||{},rel=leg.relacao_com_matriz_atual||{};
- const legado=leg.total?' · Consolidação 28/11: '+nf(rel.correspondencias_na_fila_ativa||0)+'/'+nf(leg.total)+' relacionados à fila atual · '+nf(rel.fora_da_matriz_atual||0)+' fora da matriz · '+nf(rel.prioritarios||0)+' prioritários':'';
+ const prontos=A.filter(it=>it.pronto_para_julgar==='Sim').length;
+ const excecoes=A.filter(it=>it.fila&&it.fila!=='INCLUIR — destino Monocrática').length;
+ const leg=COG_MONO_LOTE.consolidacao_28_11||{},rel=leg.relacao_com_matriz_atual||{};
+ const legado=leg.total?' · Classificação histórica de 28/11: '+nf(rel.correspondencias_na_fila_ativa||0)+'/'+nf(leg.total)+' relacionados à fila atual · '+nf(rel.fora_da_matriz_atual||0)+' fora da matriz · '+nf(rel.prioritarios||0)+' prioritários':'';
  const fonteData=String(COG_MONO_LOTE.atualizado_em||'').split('-').reverse().join('/');
  const matrizOriginal=COG_MONO_LOTE.total_matriz_origem??COG_MONO_LOTE.total_matriz??n;
  const colegiado=Number(COG_MONO_LOTE.total_colegiado||0);
@@ -3701,21 +3744,33 @@ function cogMonoProntuarioResumo(){
  const total=Number(COG_MONO_LOTE.total_matriz||n);
  const exOfficio=Number(COG_MONO_LOTE.total_inclusoes_ex_officio||0);
  const retiradas=Number(COG_MONO_LOTE.total_retiradas_ex_officio||0);
- const fonte='Matriz de '+(fonteData||'data não informada')+' · original: '+nf(matrizOriginal)+' · processos com origem Ex Officio fora da matriz original: '+nf(exOfficio)+' · consolidado: '+nf(total)+' · distribuição: '+nf(n)+' na fila monocrática + '+nf(colegiado)+' em Sessão + '+nf(outros)+' fora da fila/colegiado · '+nf(retiradas)+' retiradas/saídas registradas';
+ const fonte='Matriz oficial de '+(fonteData||'data não informada')+' · original: '+nf(matrizOriginal)+' · inclusões Ex Officio fora da matriz original: '+nf(exOfficio)+' · consolidado: '+nf(total)+' · distribuição: '+nf(n)+' na fila monocrática + '+nf(colegiado)+' em Sessão + '+nf(outros)+' fora da fila/colegiado · '+nf(retiradas)+' retiradas/saídas registradas';
  const sync=COG_MONO_SYNC_ERR?'Falha na sincronização Ex Officio: '+COG_MONO_SYNC_ERR:'Ex Officio sincronizado'+(COG_MONO_SYNC_EM?' · '+COG_MONO_SYNC_EM:'');
- return '<div class="cog-mono-summary" aria-label="Prontuário da fila monocrática"><div class="cog-mono-summary-copy"><b>Prontuário · inteiro teor e análise dos autos</b><small>'+esc(fonte)+'. Inteiro teor integral individualmente comprovado: '+nf(extraidos)+'/'+nf(n)+' · triagem anterior localizada: '+nf(triagem)+' · reconferência atual pendente: '+nf(reconferir)+' · prontos para julgar: '+nf(prontos)+' · fila com ressalva/condição: '+nf(excecoes)+legado+' · '+esc(sync)+'</small></div><button type="button" class="lk" data-cog-mono-refresh>↻ Atualizar</button></div>';
+ return '<div class="cog-mono-summary" aria-label="Fonte e integridade da fila monocrática"><div class="cog-mono-summary-copy"><b>Fonte oficial · matriz da planilha</b><small>'+esc(fonte)+'. Inteiro teor integralmente comprovado: '+nf(extraidos)+'/'+nf(n)+' · triagem individual localizada: '+nf(triagem)+' · reconferência atual pendente: '+nf(reconferir)+' · aptidão indicada na planilha: '+nf(prontos)+' · fila com ressalva/condição: '+nf(excecoes)+legado+' · '+esc(sync)+'</small></div><button type="button" class="lk" data-cog-mono-refresh>↻ Atualizar</button></div>';
 }
 function cogLoteBar(){
- const idsDest=COG==='triagem'?null:new Set(cogDestinoBase().map(o=>o.d)),L=(COG_LOTES||[]).filter(l=>{if(!idsDest)return true;const full=(_colD.triados?.lotes||[]).find(x=>x.id===l.id);return !full||(full.itens||[]).some(it=>idsDest.has(dg(it.processo)));}),id=COG_LOTE&&COG_LOTE.id||'',opt=(l)=>{const full=(_colD.triados?.lotes||[]).find(x=>x.id===l.id),itens=full?.itens||[],total=full?itens.length:(l.total||0),correspondentes=COG==='mono'&&full?itens.filter(it=>idsDest.has(dg(it.processo))).length:null,contagem=correspondentes===null?nf(total):nf(correspondentes)+' de '+nf(total);return '<option value="'+esc(l.id)+'"'+(l.id===id?' selected':'')+'>'+esc(l.titulo||l.id)+' · '+contagem+'</option>';},G=COG_LOTE?.grupos||[],I=(COG_LOTE?.itens||[]).filter(it=>!idsDest||idsDest.has(dg(it.processo))),isMono=COG==='mono'&&!!COG_MONO_LOTE,selected=id&&COG_GRUPO?(String(COG_GRUPO).startsWith('hist:')?'__mono_hist__'+String(COG_GRUPO).slice(5):'__mono_group__'+COG_GRUPO):id;
- const group=(key,nome,count)=>'<option value="'+esc(key)+'"'+(COG_GRUPO===key?' selected':'')+'>'+esc(nome)+' · '+nf(count)+'</option>';
- const monoGroups=isMono?G.map(g=>group(g.id,g.rotulo,I.filter(it=>(it.grupo||'__')===g.id).length)).join(''):'';
- const histGroups=isMono?(COG_MONO_LOTE.consolidacao_28_11?.grupos||[]).map(g=>group('hist:'+g.id,g.label,(COG_MONO_LOTE.itens||[]).filter(it=>String(it.levantamento_28_11?.grupo||'')===String(g.id)).length)).join(''):'';
- const legacyNote=isMono?'<small class="cog-lot-note">Consolidação histórica de 28/11 · recorte independente da fila atual; processos externos à matriz não são incorporados.</small>':'';
- return '<div class="cog-lotbar"><label>Lotes e séries <select data-cog-lote-select><option value="">Todos os lotes e séries</option>'+[['Lotes de triagem',L.filter(l=>!cogSerie(l))],['Séries transversais',L.filter(cogSerie)]].filter(x=>x[1].length).map(([n,ls])=>'<optgroup label="'+esc(n)+'">'+ls.map(opt).join('')+'</optgroup>').join('')+(isMono&&G.length?'<optgroup label="Grupos de monocráticas">'+G.map(g=>'<option value="__mono_group__'+esc(g.id)+'"'+(selected==='__mono_group__'+g.id?' selected':'')+'>'+esc(g.rotulo)+' · '+nf(I.filter(it=>(it.grupo||'__')===g.id).length)+'</option>').join('')+'</optgroup>':'')+(isMono&&histGroups?'<optgroup label="Histórico e consolidações · 28/11">'+(COG_MONO_LOTE.consolidacao_28_11.grupos||[]).map(g=>'<option value="__mono_hist__'+esc(g.id)+'"'+(selected==='__mono_hist__'+g.id?' selected':'')+'>'+esc(g.label)+' · '+nf((COG_MONO_LOTE.itens||[]).filter(it=>String(it.levantamento_28_11?.grupo||'')===String(g.id)).length)+' na fila atual / '+nf(g.total||0)+' no histórico</option>').join('')+'</optgroup>':'')+(id&&!L.some(l=>l.id===id)&&!isMono?'<option selected value="'+esc(id)+'">'+esc(COG_LOTE.titulo)+'</option>':'')+'</select></label><button type="button" class="btn sm" data-cog-lotes-refresh title="Atualizar lotes e séries">'+(COG_LOTE_LOADING?'Carregando…':'↻ Atualizar')+'</button>'+(id&&COG_SESSAO&&COG_SESSAO.gestor?'<button type="button" class="btn sm" data-cog-col-add>＋ Coluna</button>':'')+(id?'<a class="lk" href="/amicus/cortex/cg/?id='+encodeURIComponent(id)+'">Cortex ↗</a>':'')+(COG_LOTE_ERR?'<small>'+esc(COG_LOTE_ERR)+'</small>':'')+'</div>'+
- (id?'<div class="cog-lotbar cog-lot-groups"><label>'+ (isMono?'Grupos da matriz':cogSerie(COG_LOTE)?'Grupos da série':'Grupos do lote')+' <select data-cog-grupo><option value="">Todos os grupos · '+nf(I.length)+'</option>'+G.map(g=>group(g.id,g.rotulo,I.filter(it=>(it.grupo||'__')===g.id).length)).join('')+(isMono?'<optgroup label="Consolidação histórica · 28/11">'+(COG_MONO_LOTE.consolidacao_28_11?.grupos||[]).map(g=>group('hist:'+g.id,g.label,(COG_MONO_LOTE.itens||[]).filter(it=>String(it.levantamento_28_11?.grupo||'')===String(g.id)).length)).join('')+'</optgroup>':'')+group('__','Sem grupo',I.filter(it=>!it.grupo).length)+'</select></label><small>'+nf(G.length)+' grupos da matriz · '+nf(I.length)+' processos na coleção'+(isMono?' · histórico independente':'')+'</small></div>':legacyNote)+
- (COG==='mono'?'<div class="cog-lotbar cog-lot-groups" aria-label="Filtros de Monocráticas"><label>Certeza <select data-cog-mono-cert><option value="">Todos os níveis</option><option value="ALTA"'+(LS.get('cog_mono_cert','')==='ALTA'?' selected':'')+'>Alta</option><option value="MEDIA"'+(LS.get('cog_mono_cert','')==='MEDIA'?' selected':'')+'>Média</option><option value="BAIXA"'+(LS.get('cog_mono_cert','')==='BAIXA'?' selected':'')+'>Baixa</option><option value="SEM"'+(LS.get('cog_mono_cert','')==='SEM'?' selected':'')+'>Não classificada</option></select></label><label>Minuta <select data-cog-mono-minuta><option value="">Todas as situações</option><option value="COM"'+(LS.get('cog_mono_minuta','')==='COM'?' selected':'')+'>Com minuta no acervo</option><option value="SEM"'+(LS.get('cog_mono_minuta','')==='SEM'?' selected':'')+'>Sem minuta</option><option value="PJE"'+(LS.get('cog_mono_minuta','')==='PJE'?' selected':'')+'>Minuta no PJe</option></select></label><label>Aptidão <select data-cog-mono-pronto><option value="">Todas</option><option value="SIM"'+(LS.get('cog_mono_pronto','')==='SIM'?' selected':'')+'>Pronto para julgar</option><option value="NAO"'+(LS.get('cog_mono_pronto','')==='NAO'?' selected':'')+'>Com pendências</option></select></label><small>Assunto: grupos temáticos · busca por assunto no campo de pesquisa</small></div>':'');
+ const idsDest=COG==='triagem'?null:new Set(cogDestinoBase().map(o=>o.d));
+ const L=(COG_LOTES||[]).filter(l=>{if(!idsDest)return true;const full=(_colD.triados?.lotes||[]).find(x=>x.id===l.id);return !full||(full.itens||[]).some(it=>idsDest.has(dg(it.processo)));});
+ const id=COG_LOTE&&COG_LOTE.id||'',isMono=COG==='mono'&&!!COG_MONO_LOTE;
+ const opt=(l)=>{const full=(_colD.triados?.lotes||[]).find(x=>x.id===l.id),itens=full?.itens||[],total=full?itens.length:(l.total||0),correspondentes=COG==='mono'&&full?itens.filter(it=>idsDest.has(dg(it.processo))).length:null,contagem=correspondentes===null?nf(total):nf(correspondentes)+' de '+nf(total);return '<option value="'+esc(l.id)+'"'+(l.id===id?' selected':'')+'>'+esc(l.titulo||l.id)+' · '+contagem+'</option>';};
+ const source='<div class="cog-lotbar cog-lotbar-source"><label>Origem · lote/série <select data-cog-lote-select><option value="">Todas as origens</option>'+[['Lotes de triagem',L.filter(l=>!cogSerie(l))],['Séries transversais',L.filter(cogSerie)]].filter(x=>x[1].length).map(([n,ls])=>'<optgroup label="'+esc(n)+'">'+ls.map(opt).join('')+'</optgroup>').join('')+(id&&!L.some(l=>l.id===id)?'<option selected value="'+esc(id)+'">'+esc(COG_LOTE.titulo||id)+'</option>':'')+'</select></label><button type="button" class="btn sm" data-cog-lotes-refresh title="Atualizar lotes e séries">'+(COG_LOTE_LOADING?'Carregando…':'↻ Atualizar')+'</button>'+(id&&COG_SESSAO&&COG_SESSAO.gestor?'<button type="button" class="btn sm" data-cog-col-add>＋ Coluna</button>':'')+(id?'<a class="lk" href="/amicus/cortex/cg/?id='+encodeURIComponent(id)+'">Cortex ↗</a>':'')+(COG_LOTE_ERR?'<small>'+esc(COG_LOTE_ERR)+'</small>':'')+'</div>';
+ let groups='';
+ if(isMono){
+  const G=COG_MONO_LOTE.grupos||[],A=COG_MONO_LOTE.itens||[],hist=COG_MONO_LOTE.consolidacao_28_11?.grupos||[];
+  const op=(v,t,n)=>'<option value="'+esc(v)+'"'+(COG_MONO_GRUPO===v?' selected':'')+'>'+esc(t)+' · '+nf(n)+'</option>';
+  const official=G.map(g=>op(g.id,g.rotulo,A.filter(it=>String(it.grupo||'__')===String(g.id)).length)).join('');
+  const legacy=hist.map(g=>op('hist:'+g.id,g.label,(A.filter(it=>String(it.levantamento_28_11?.grupo||'')===String(g.id)).length)+' na fila atual / '+nf(g.total||0)+' no histórico')).join('');
+  const sem=A.filter(it=>!it.grupo).length;
+  groups='<div class="cog-lotbar cog-lot-groups cog-mono-group-filter"><label>Assunto / bloco da matriz <select data-cog-grupo><option value="">Todos os assuntos · '+nf(A.length)+'</option><optgroup label="Agrupamentos temáticos da matriz oficial">'+official+'</optgroup>'+(legacy?'<optgroup label="Classificação histórica · 28/11">'+legacy+'</optgroup>':'')+(sem?op('__','Sem assunto classificado',sem):'')+'</select></label><small>O agrupamento temático da planilha é a classificação principal. O histórico de 28/11 permanece como filtro independente e não altera a matriz.</small></div>';
+ }else if(id){
+  const G=COG_LOTE?.grupos||[],I=(COG_LOTE?.itens||[]).filter(it=>!idsDest||idsDest.has(dg(it.processo)));
+  const group=(key,nome,count)=>'<option value="'+esc(key)+'"'+(COG_GRUPO===key?' selected':'')+'>'+esc(nome)+' · '+nf(count)+'</option>';
+  groups='<div class="cog-lotbar cog-lot-groups"><label>'+ (cogSerie(COG_LOTE)?'Grupos da série':'Grupos do lote')+' <select data-cog-grupo><option value="">Todos os grupos · '+nf(I.length)+'</option>'+G.map(g=>group(g.id,g.rotulo,I.filter(it=>(it.grupo||'__')===g.id).length)).join('')+group('__','Sem grupo',I.filter(it=>!it.grupo).length)+'</select></label><small>'+nf(G.length)+' grupos · '+nf(I.length)+' processos na coleção</small></div>';
+ }
+ const monoFilters=isMono?'<div class="cog-lotbar cog-lot-groups cog-mono-filters" aria-label="Filtros da mesa monocrática"><label>Grau de certeza <select data-cog-mono-cert><option value="">Todos os níveis</option><option value="ALTA"'+(LS.get('cog_mono_cert','')==='ALTA'?' selected':'')+'>Alta</option><option value="MEDIA"'+(LS.get('cog_mono_cert','')==='MEDIA'?' selected':'')+'>Média</option><option value="BAIXA"'+(LS.get('cog_mono_cert','')==='BAIXA'?' selected':'')+'>Baixa</option><option value="SEM"'+(LS.get('cog_mono_cert','')==='SEM'?' selected':'')+'>Não classificada</option></select></label><label>Situação da minuta <select data-cog-mono-minuta><option value="">Todas as situações</option><option value="COM"'+(LS.get('cog_mono_minuta','')==='COM'?' selected':'')+'>No acervo</option><option value="PJE"'+(LS.get('cog_mono_minuta','')==='PJE'?' selected':'')+'>No PJe</option><option value="SEM"'+(LS.get('cog_mono_minuta','')==='SEM'?' selected':'')+'>Sem indicação</option></select></label><label>Aptidão indicada <select data-cog-mono-pronto><option value="">Todas</option><option value="SIM"'+(LS.get('cog_mono_pronto','')==='SIM'?' selected':'')+'>Sim</option><option value="NAO"'+(LS.get('cog_mono_pronto','')==='NAO'?' selected':'')+'>Não / não informada</option></select></label></div>':'';
+ return source+groups+monoFilters;
 }
-D.addEventListener('change',e=>{if(e.target.matches('[data-cog-lote-select]')){const v=e.target.value;if(v.startsWith('__mono_group__')||v.startsWith('__mono_hist__')){COG_LOTE=COG_MONO_LOTE;COG_GRUPO=v.startsWith('__mono_hist__')?'hist:'+v.slice(13):v.slice(14);SEL.clear();refazTriEm();pintaRodape();}else{COG_GRUPO='';cogLoteAbrir(v);}}if(e.target.matches('[data-cog-grupo]')){COG_GRUPO=e.target.value;SEL.clear();refazTriEm();pintaRodape();}if(e.target.matches('[data-cog-mono-cert]')){LS.set('cog_mono_cert',e.target.value);SEL.clear();refazTriEm();pintaRodape();}if(e.target.matches('[data-cog-mono-minuta]')){LS.set('cog_mono_minuta',e.target.value);SEL.clear();refazTriEm();pintaRodape();}if(e.target.matches('[data-cog-mono-pronto]')){LS.set('cog_mono_pronto',e.target.value);SEL.clear();refazTriEm();pintaRodape();}},true);
+D.addEventListener('change',e=>{if(e.target.matches('[data-cog-lote-select]')){COG_GRUPO='';cogLoteAbrir(e.target.value);}if(e.target.matches('[data-cog-grupo]')){if(COG==='mono')COG_MONO_GRUPO=e.target.value;else COG_GRUPO=e.target.value;SEL.clear();refazTriEm();pintaRodape();}if(e.target.matches('[data-cog-mono-cert]')){LS.set('cog_mono_cert',e.target.value);SEL.clear();refazTriEm();pintaRodape();}if(e.target.matches('[data-cog-mono-minuta]')){LS.set('cog_mono_minuta',e.target.value);SEL.clear();refazTriEm();pintaRodape();}if(e.target.matches('[data-cog-mono-pronto]')){LS.set('cog_mono_pronto',e.target.value);SEL.clear();refazTriEm();pintaRodape();}},true);
 D.addEventListener('click',e=>{if(e.target.closest('[data-cog-lotes-refresh]'))cogLotesCarregar();if(e.target.closest('[data-cog-col-add]'))cogNovaColunaDialog();},true);
 async function cogLotePost(b){const j=await cogApi('/api/painel?lote=1&modo=cg',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(b)});if(!j.ok)throw Error(j.erro||'Gravação sem confirmação');return j;}
 function cogNovaColunaDialog(){if(!COG_LOTE)return;const id=COG_LOTE.id,d=D.createElement('dialog');d.className='cog-create-lot';d.innerHTML='<form><header><h3>Nova coluna do lote</h3><button type="button" data-cancel>×</button></header><label>Nome<input name="nome" required maxlength="80"></label><label>Tipo<select name="tipo"><option value="texto">Texto curto</option><option value="longo">Texto longo</option><option value="lista">Lista de opções</option><option value="simnao">Sim / não</option><option value="numero">Número</option><option value="data">Data</option><option value="id">ID de peça</option></select></label><label>Opções (uma por linha, para tipo lista)<textarea name="opcoes" rows="4"></textarea></label><p role="status"></p><footer><button type="button" class="btn" data-cancel>Cancelar</button><button type="submit" class="btn pri">Adicionar coluna</button></footer></form>';D.body.appendChild(d);d.addEventListener('close',()=>d.remove(),{once:true});d.querySelectorAll('[data-cancel]').forEach(b=>b.onclick=()=>d.close());d.showModal();const f=d.querySelector('form');f.onsubmit=async e=>{e.preventDefault();const btn=f.querySelector('[type=submit]'),v=new FormData(f);btn.disabled=true;try{const j=await cogLotePost({acao:'triagem-coluna',id,nome:v.get('nome'),tipo:v.get('tipo'),opcoes:String(v.get('opcoes')||'').split(/\r?\n/)});if(COG_LOTE&&COG_LOTE.id===id){COG_LOTE.colunas_triagem=j.colunas_triagem;refazAtTab();}d.close();toast('Coluna adicionada ao lote.');}catch(err){f.querySelector('[role=status]').textContent=err.message;btn.disabled=false;}};}
@@ -4095,6 +4150,13 @@ function cogTramiteFields(o){
  return '<div class="cog-route-fields">'+active.map(line).join('')+(empty.length?'<details class="cog-route-more"><summary>Outros campos · '+empty.length+'</summary>'+empty.map(line).join('')+'</details>':'')+'</div>';
 }
 D.addEventListener('click',e=>{if(e.target.closest?.('.cog-route-more summary'))e.stopPropagation();},true);
+function cogMonoRowMeta(o){
+ if(COG!=='mono')return '';
+ const certainty={ALTA:'Alta',MEDIA:'Média',BAIXA:'Baixa',SEM:'Não classificada'}[o.monoCerteza]||'Não classificada';
+ const minuta={COM:'No acervo',PJE:'No PJe',SEM:'Sem indicação'}[o.monoMinuta]||'Não identificada';
+ const apt=o.monoPronto==='Sim'?'Aptidão indicada':'Aptidão não confirmada';
+ return '<div class="cog-mono-row-meta"><span class="cog-mono-chip certeza-'+String(o.monoCerteza||'sem').toLowerCase()+'">Certeza · '+esc(certainty)+'</span><span class="cog-mono-chip minuta-'+String(o.monoMinuta||'sem').toLowerCase()+'">Minuta · '+esc(minuta)+'</span><span class="cog-mono-chip aptidao">'+esc(apt)+'</span>'+(o.monoOrigem?'<span class="cog-mono-chip origem">Ex Officio</span>':'')+'</div>';
+}
 function cogIdentity(o){
  const j=cogFindColumn('triagem.Tipo de Julgamento'),st=cogFindColumn('triagem.Status da triagem'),raw=cogColValue(o,j),types=raw.split(/\s*(?:\+|;|,|·)\s*/).filter(Boolean),abbr={'primeiro julgamento':'1º','apelacao':'Ap','remessa necessaria':'RemNec','agravo de instrumento':'AI','mandado de seguranca':'MS','embargos de declaracao':'ED','agravo interno':'AgInt','juizo de retratacao':'JR'},tag=types.length?types.map(t=>abbr[nz(t)]||t).join(' · '):({pj:'1º',ed:'ED',ag:'AgInt',jr:'JR'}[mpTipo(o)]||'—')+'*',sign=cogSignalCell(o,true).replace(/^<td[^>]*>/,'').replace(/<\/td>$/,'');
  return '<div class="cog-id-block"><div class="cog-id-top">'+cogCopyCnj(o)+cogQuickIcon(o.d)+cogFichaIcon(o.d)+'</div><div class="cog-id-meta"><span class="at-cl" title="'+esc(o.classe||o.cl||'')+'">'+esc(o.cl||'—')+'</span>'+cogCompactField(o,j,tag)+'<span class="at-se">'+esc(o.secao||'Sem seção')+'</span></div><div class="cog-id-subject">'+esc(o.assunto||'Sem assunto')+'</div></div><div class="cog-id-signs"><div class="cog-id-edit">'+cogCompactField(o,st,cogTriAnalisado(o)?'✓ Triado':'○ A triar')+'</div>'+sign+'</div>';
@@ -4141,9 +4203,11 @@ function cogTriRecorte(task,filtrado=true){
  return cogTriOrdenar(cogTriBase().filter(o=>cogTriStatus(o)&&(!task||(o.tarefa||o.grupo||'Triagem')===task)&&(!q||q.split(/\s+/).every(t=>o.hay.includes(t)))&&(!so||(so==='com'?atTri(o):!atTri(o)))));
 }
 function cogMatrizGrupo(o,orig,sessoes){
- if(COG_LOTE)return cogGrupoNome(cogGrupoDe(o));if(COG==='triagem')return o.tarefa||o.grupo||'Triagem';
+ if(COG_LOTE&&COG!=='mono')return cogGrupoNome(cogGrupoDe(o));
+ if(COG==='triagem')return o.tarefa||o.grupo||'Triagem';
  const z=orig?.get(o.d),g=z?.l.grupos?.find(g=>g.id===z.it.grupo),sess=sessoes?.get(o.d);
  if(COG==='mono'&&z)return z.it.bloco||z.it.tipo_caso||z.it.materia||z.it.assuntoDet||z.it.assunto_detalhado||z.it.assunto||g?.rotulo||'Sem assunto classificado';
+ if(COG_LOTE)return cogGrupoNome(cogGrupoDe(o));
  return (sess?(sess==='reserva'?'Banco de reserva':br(sess))+' · ':'')+(z?(z.l.titulo||z.l.id)+(g?' / '+g.rotulo:''):(o.tarefa||'Sem coleção de origem'));
 }
 function cogMatrizGrupos(soTarefa){const groups=new Map(),orig=COG==='triagem'||COG_LOTE?null:cogOrigemMap(),sessoes=COG==='selecao'?new Map(cogSelecaoData().map(x=>[x.o.d,x.sess])):null;for(const o of cogTriRecorte(soTarefa)){const g=cogMatrizGrupo(o,orig,sessoes);if(!groups.has(g))groups.set(g,[]);groups.get(g).push(o);}return groups;}
@@ -4516,10 +4580,10 @@ document.addEventListener('click', (e) => { const t = e.target.closest && e.targ
   if (t.dataset.fnMais) { const k = t.dataset.fnMais; LS.set('tri_fnlim_' + k, LS.get('tri_fnlim_' + k, 30) + 30); refazAtTab(); return; }
   if (t.dataset.fnTc) fnTemaNoTipo(t.dataset.fnTc); }, true);
 function cogDestinoSidebar(){
- const opt=(v,t,on)=>'<option value="'+esc(v)+'"'+(on?' selected':'')+'>'+esc(t)+'</option>',P=COG==='selecao'?cogSelecaoData():[],C=cogDestinoColecoes(),mono=COG==='mono';
+ const opt=(v,t,on)=>'<option value="'+esc(v)+'"'+(on?' selected':'')+'>'+esc(t)+'</option>',P=COG==='selecao'?cogSelecaoData():[],mono=COG==='mono';
  const status=(v,t)=>'<button type="button" data-cog-status="'+v+'" role="tab" aria-selected="'+(COG_STATUS===v)+'">'+t+'<small>'+nf(cogRecorte('mono',v,ALL||[]).length)+'</small></button>';
- return (mono?'<div class="at-abas" role="tablist">'+status('ativos','Ativos')+status('concluidos','Assinados')+'</div>':'<div class="tri-cx-c"><label class="tri-sel"><span>Sessões e banco de reserva</span><select data-cog-sessao-filtro>'+opt('','Todas · '+nf(P.length),!COG_SES_FILTRO)+opt('reserva','Banco de reserva · '+nf(P.filter(x=>x.sess==='reserva').length),COG_SES_FILTRO==='reserva')+sessoesPrevia().map(ss=>opt(ss.data,'Sessão de '+nomeSes(ss)+' · '+nf(P.filter(x=>x.sess===ss.data).length),COG_SES_FILTRO===ss.data)).join('')+'</select></label></div>')+
- '<div class="tri-cx-c"><label class="tri-sel"><span>Coleções de origem</span><select data-cog-dest-colecao>'+opt('','Todas as coleções',!COG_DEST_COLECAO)+C.map(x=>opt(x.id,x.titulo+' · '+nf(x.n),x.id===COG_DEST_COLECAO)).join('')+'</select></label></div>';
+ if(mono)return '<div class="at-abas" role="tablist">'+status('ativos','Ativos')+status('concluidos','Assinados')+'</div>';
+ return '<div class="tri-cx-c"><label class="tri-sel"><span>Sessões e banco de reserva</span><select data-cog-sessao-filtro>'+opt('','Todas · '+nf(P.length),!COG_SES_FILTRO)+opt('reserva','Banco de reserva · '+nf(P.filter(x=>x.sess==='reserva').length),COG_SES_FILTRO==='reserva')+sessoesPrevia().map(ss=>opt(ss.data,'Sessão de '+nomeSes(ss)+' · '+nf(P.filter(x=>x.sess===ss.data).length),COG_SES_FILTRO===ss.data)).join('')+'</select></label></div>';
 }
 D.addEventListener('click',e=>{if(e.target.closest?.('[data-cog-mono-refresh]')){e.preventDefault();cogMonoLoteCarregar(true);}},true);
 D.addEventListener('visibilitychange',()=>{if(!D.hidden&&COG==='mono'&&COG_MONO_LOTE&&!COG_MONO_LOTE_LOADING&&!COG_MONO_SYNC_LOADING&&!PEND.size&&!SEL.size)cogMonoFichaAtualizar(true);});
@@ -4527,8 +4591,16 @@ setInterval(()=>{if(COG==='mono'&&!D.hidden&&COG_MONO_LOTE&&!COG_MONO_LOTE_LOADI
 D.addEventListener('change',e=>{const t=e.target;if(!t.matches?.('[data-cog-sessao-filtro],[data-cog-dest-colecao]'))return;if(t.hasAttribute('data-cog-sessao-filtro')){COG_SES_FILTRO=t.value;COG_DEST_COLECAO='';}else COG_DEST_COLECAO=t.value;COG_LOTE=null;COG_GRUPO='';SEL.clear();refazTriEm();pintaRodape();},true);
 function cogTemPendencia(o){return !!((o.pend||[]).length||String(o.row?.['O que falta sanar']||'').trim()||nz(o.row?.['Destino - Situação']||'')==='pendente');}
 function cogSidebarMetrics(L){
-  const m = [['Processos', L.length], ['Com prontuário', L.filter(atTri).length], ['Prioridade', L.filter((o) => o.prior).length], ['Liminar', L.filter(o=>cogLiminarPendente(o)).length],
-    COG==='mono'?['Assinados', L.filter(cogAssinado).length]:COG==='selecao'?['Com pendências', L.filter(cogTemPendencia).length]:['Mono?', L.filter((o) => o.cand && !(o.dest || {}).k).length], ...(COG==='mono'?[['No PJe · a assinar', L.filter(o=>cogNoPje(o)&&!cogAssinado(o)).length]]:[]), ['+180 dias', L.filter((o) => (atDias(o) || 0) > 180).length]];
+ let m;
+ if(COG==='mono'){
+  const revalidar=L.filter(o=>/revalida[cç][aã]o atual dos autos pendente/i.test(String(o.monoProntuario?.registro_conferencia||''))).length;
+  m=[['No recorte',L.length],['Aptidão indicada',L.filter(o=>o.monoPronto==='Sim').length],['Reconferir autos',revalidar],['Liminar pendente',L.filter(cogLiminarPendente).length],['+180 dias',L.filter(o=>(atDias(o)||0)>180).length]];
+ }else if(COG==='selecao'){
+  const ids=new Set(L.map(o=>o.d)),S=cogSelecaoData().filter(x=>ids.has(x.o.d));
+  m=[['No recorte',L.length],['Banco de reserva',S.filter(x=>x.sess==='reserva').length],['Sessões',new Set(S.filter(x=>x.sess!=='reserva').map(x=>x.sess)).size],['Com pendências',L.filter(cogTemPendencia).length]];
+ }else{
+  m=[['Processos',L.length],['Com prontuário',L.filter(atTri).length],['Prioridade',L.filter(o=>o.prior).length],['Liminar',L.filter(cogLiminarPendente).length],['Candidatos mono',L.filter(o=>o.cand&&!(o.dest||{}).k).length],['+180 dias',L.filter(o=>(atDias(o)||0)>180).length]];
+ }
  return m.map(x=>'<div><span>'+esc(x[0])+'</span><b>'+nf(x[1])+'</b></div>').join('');
 }
 function atLado(soTarefa){const L=cogTriRecorte(soTarefa);
@@ -4657,12 +4729,51 @@ function cogFullButton(k){const on=COG_FULL===k;return '<button type="button" cl
 function cogToggleFull(b){const k=b.dataset.cogFull,host=b.closest('.cog-workspace');if(!host)return;COG_FULL=COG_FULL===k?'':k;host.classList.toggle('cog-full',COG_FULL===k);b.outerHTML=cogFullButton(k);}
 D.addEventListener('click',e=>{const b=e.target.closest?.('[data-cog-full]');if(b){e.preventDefault();cogToggleFull(b);}},true);
 D.addEventListener('keydown',e=>{if(e.key!=='Escape'||D.querySelector('dialog[open]'))return;const b=D.querySelector('.cog-workspace.cog-full [data-cog-full]');if(b){e.preventDefault();cogToggleFull(b);}},true);
+function cogWorkspaceMetric(label,value,detail){
+ return '<article class="cog-work-metric"><span>'+esc(label)+'</span><b>'+nf(value)+'</b><small>'+esc(detail)+'</small></article>';
+}
+function cogWorkspaceMetrics(k,base,task,visiveis){
+ if(k==='mono'){
+  if(!COG_MONO_LOTE)return '';
+  const L=base||[],A=COG_MONO_LOTE.itens||[],signed=L.filter(cogAssinado).length,total=Number(COG_MONO_LOTE.total_ativos??L.length),active=Math.max(0,total-signed);
+  const com=L.filter(o=>o.monoMinuta==='COM').length,pje=L.filter(o=>o.monoMinuta==='PJE').length,sem=L.filter(o=>o.monoMinuta==='SEM').length;
+  const ready=A.filter(it=>it.pronto_para_julgar==='Sim').length;
+  const revalidar=A.filter(it=>/revalida[cç][aã]o atual dos autos pendente/i.test(String(it.registro_conferencia||''))).length;
+  const extraidos=A.filter(it=>/^(sim|extra[ií]do integralmente|integralmente extra[ií]do)$/i.test(String(it.inteiro_teor_extraido||'').trim())).length;
+  return '<section class="cog-work-metrics cog-work-metrics-mono" aria-label="Indicadores da mesa monocrática">'+
+   cogWorkspaceMetric('Ativas',active,'na fila monocrática')+
+   cogWorkspaceMetric('Assinadas',signed,'concluídas')+
+   cogWorkspaceMetric('Minuta no acervo',com,'identificada na planilha')+
+   cogWorkspaceMetric('Minuta no PJe',pje,'registrada na planilha')+
+   cogWorkspaceMetric('Sem indicação de minuta',sem,'conferir na ficha do processo')+
+   '</section><p class="cog-work-metrics-note">Aptidão indicada na planilha: <b>'+nf(ready)+'</b> · Reconferência atual pendente: <b>'+nf(revalidar)+'</b> · Inteiro teor integralmente comprovado: <b>'+nf(extraidos)+'/'+nf(A.length)+'</b>. A indicação de aptidão não substitui a conferência individual dos autos.</p>';
+ }
+ if(k==='selecao'){
+  const L=visiveis||[],ids=new Set(L.map(o=>o.d)),S=cogSelecaoData().filter(x=>ids.has(x.o.d));
+  const reserva=S.filter(x=>x.sess==='reserva').length,sessoes=new Set(S.filter(x=>x.sess!=='reserva').map(x=>x.sess)).size,pend=L.filter(cogTemPendencia).length;
+  return '<section class="cog-work-metrics" aria-label="Indicadores da seleção prévia">'+
+   cogWorkspaceMetric('Processos selecionados',L.length,'no recorte atual')+
+   cogWorkspaceMetric('Banco de reserva',reserva,'sem sessão definida')+
+   cogWorkspaceMetric('Sessões com processos',sessoes,'sessões futuras elegíveis')+
+   cogWorkspaceMetric('Com pendências',pend,'exigem conferência ou providência')+
+   '</section><p class="cog-work-metrics-note">Seleção prévia não equivale a ingresso em pauta oficial. A inclusão na sessão continua sujeita à confirmação e ao fluxo da pauta.</p>';
+ }
+ if(k==='triagem'){
+  const L=cogTriBase().filter(o=>!task||(o.tarefa||o.grupo||'Triagem')===task),done=L.filter(cogTriAnalisado).length,pend=L.filter(cogTemPendencia).length;
+  return '<section class="cog-work-metrics" aria-label="Indicadores da triagem">'+
+   cogWorkspaceMetric('Processos no escopo',L.length,'na tarefa ou coleção selecionada')+
+   cogWorkspaceMetric('A triar',Math.max(0,L.length-done),'sem registro de triagem concluída')+
+   cogWorkspaceMetric('Triados',done,'com registro de análise')+
+   cogWorkspaceMetric('Com pendências',pend,'pendências registradas na ficha')+
+   '</section><p class="cog-work-metrics-note">Triado indica leitura e classificação registradas; não significa, por si só, aptidão para julgamento.</p>';
+ }
+ return '';
+}
 function cogWorkspace(k,soTarefa=''){
  const tri=k==='triagem',P=cogTriRecorte(soTarefa),base=tri?cogTriRecorte(soTarefa,false):cogDestinoBase(k),name=tri?(soTarefa||'Processos em triagem'):COG_PAGES[k],sub=tri?'triar':'destino',loading=(k==='selecao'&&!_colD.selecao)||(k==='mono'&&!COG_MONO_LOTE&&!COG_MONO_LOTE_ERR),body=k==='mono'&&COG_MONO_LOTE_ERR&&!COG_MONO_LOTE?'<div class="tri-ld">Não foi possível carregar a fila oficial da planilha: '+esc(COG_MONO_LOTE_ERR)+' <button type="button" class="lk" data-cog-mono-refresh>Tentar novamente</button></div>':loading&&!P.length?'<div class="tri-ld">'+(k==='mono'?'Lendo a fila oficial da planilha…':'Lendo seleção prévia…')+'</div>':atCorpo(soTarefa);
  const modes=tri?[['lista','Lista'],['matriz','Matriz'],['funil','Funil'],['fluxo','Fluxo']]:[['lista','Lista'],['matriz','Matriz']];
  const monoTotal=k==='mono'?(COG_MONO_LOTE?.itens?.length||0):0,monoAssinadas=k==='mono'?base.filter(cogAssinado).length:0,monoAtivas=Math.max(0,monoTotal-monoAssinadas),monoSessao=k==='mono'?(COG_MONO_LOTE?.fora_fila?.length??COG_MONO_LOTE?.total_colegiado??0):0,monoOutros=k==='mono'?Number(COG_MONO_LOTE?.total_outros_destinos??Math.max(0,(COG_MONO_LOTE?.total_matriz||monoTotal+monoSessao)-monoTotal-monoSessao)):0,monoMatriz=k==='mono'?Number(COG_MONO_LOTE?.total_matriz??monoTotal+monoSessao+monoOutros):0;const ctx=tri?'Processos nas tarefas do PJe':k==='mono'?'Planilha oficial · Matriz '+nf(monoMatriz)+' · '+nf(monoTotal)+' monocráticas ('+nf(monoAtivas)+' ativas · '+nf(monoAssinadas)+' assinadas) · '+nf(monoSessao)+' em Sessão · '+nf(monoOutros)+' fora da fila/colegiado':'Sessões futuras e banco de reserva';
- return '<div class="at cog-workspace'+(COG_FULL===k?' cog-full':'')+(k==='mono'?' cog-mono-workspace':'')+'"><p class="at-k">Cognitio · ficha única · '+esc(ctx)+(FONTE_EM?' · acervo processual de '+esc(String(FONTE_EM).slice(0,10).split('-').reverse().join('/')):'')+'</p><div class="cog-work-title"><h2 class="at-h">'+esc(name)+'</h2><small data-cog-work-count>'+nf(P.length)+' de '+nf(base.length)+' processos</small></div>'+
- '<div class="cog-list-header"><div class="cog-list-header-main"><div class="at-ver" role="group" aria-label="Ver como"><span>Ver como</span>'+modes.map(x=>'<button type="button" '+'data-atver="'+x[0]+'" aria-pressed="'+(atVer()===x[0])+'">'+x[1]+'</button>').join('')+'</div>'+
+ return '<div class="at cog-workspace'+(COG_FULL===k?' cog-full':'')+(k==='mono'?' cog-mono-workspace':'')+'"><p class="at-k">Cognitio · ficha única · '+esc(ctx)+(FONTE_EM?' · acervo processual de '+esc(String(FONTE_EM).slice(0,10).split('-').reverse().join('/')):'')+'</p><div class="cog-work-title"><h2 class="at-h">'+esc(name)+'</h2><small data-cog-work-count>'+nf(P.length)+' de '+nf(base.length)+' processos</small></div>'+cogWorkspaceMetrics(k,base,soTarefa,P)+'<div class="cog-list-header"><div class="cog-list-header-main"><div class="at-ver" role="group" aria-label="Ver como"><span>Ver como</span>'+modes.map(x=>'<button type="button" '+'data-atver="'+x[0]+'" aria-pressed="'+(atVer()===x[0])+'">'+x[1]+'</button>').join('')+'</div>'+
  cogLoteBar()+'</div>'+(k==='mono'?cogMonoProntuarioResumo():'')+'<div class="cog-list-header-actions"><div id="cog-matrix-tools">'+(atVer()==='matriz'?cogListTools():'')+'</div><div class="cog-list-tools cog-work-actions">'+cogFullButton(k)+'<button type="button" class="btn sm" data-cog-select-filtered>Selecionar filtrados ('+nf(P.length)+')</button><button type="button" class="btn sm" data-cog-groups="open">Expandir grupos</button><button type="button" class="btn sm" data-cog-groups="close">Recolher grupos</button>'+ '<button type="button" class="cog-xls-icon cog-filter-stats" data-cog-filter-stats aria-controls="cog-filter-stats-panel" aria-expanded="'+!!LS.get('cog_stats_open_'+COG,false)+'" title="Estatísticas dos filtrados" aria-label="Estatísticas dos filtrados"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 3v18h18M8 16v-4m5 4V7m5 9V4"/></svg></button>'+triExcelIcon('data-tri-xls="'+sub+'"'+(tri&&soTarefa?' data-xls-group="'+esc(soTarefa)+'"':'')+' data-xls-title="'+esc(name)+'"')+'</div></div><section id="cog-filter-stats-panel" class="cog-filter-stats-inline" aria-label="Estatísticas dos filtrados"'+(LS.get('cog_stats_open_'+COG,false)?'':' hidden')+'>'+(LS.get('cog_stats_open_'+COG,false)?cogFilteredStats():'')+'</section></div><div id="at-tab">'+body+'</div></div>';
 }
 function aTriarBands(soTarefa){
