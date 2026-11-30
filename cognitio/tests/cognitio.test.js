@@ -274,8 +274,8 @@ test('payload de integração do Ex Officio é mínimo e não expõe cartão ou 
 
 test('gravação da ficha aceita patch calculado sobre o registro atual e fornece snapshot anterior',()=>{
  const src=read('apoio/ex-officio/api/_ficha.js');
- assert.match(src,/const patch = typeof mud === 'function' \\? mud\\(r\\) : mud/);
- assert.match(src,/if \\(extra\\) extra\\(r, out, antes\\)/);
- assert.match(html,/cogApi\\('\\/api\\/pauta\\?mono=1&integracao=1'\\)/);
- assert.match(html,/setInterval\\(\\(\\)=>\\{if\\(COG==='mono'/);
+ assert.ok(src.includes("const patch = typeof mud === 'function' ? mud(r) : mud"));
+ assert.ok(src.includes("if (extra) extra(r, out, antes)"));
+ assert.ok(html.includes("cogApi('/api/pauta?mono=1&integracao=1')"));
+ assert.ok(html.includes("setInterval(()=>{if(COG==='mono'"));
 });
