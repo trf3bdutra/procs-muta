@@ -1,11 +1,19 @@
-name: Pauta · triado automático
-# Processo incluído em pauta oficial de hoje em diante (acervo/sessoes/AAAA-MM-DD.json › itens) passa a "Triado" na ficha, com destino
-# "Sessão" se estiver vazio (scripts/triagem/pauta_triado.py). Não altera "A reconferir" nem destino já registrado.
-# Commits deste fluxo (GITHUB_TOKEN) não disparam fluxos de novo.
+name: Ficha · triagem e inteiro teor automáticos
+# Três regras na ficha (acervo/operacional.json), nesta ordem:
+#  1. Inteiro teor: o arquivo acervo/autos/<CNJ>.json.gz é a fonte única; grava "Autos - Inteiro teor" (Completo ·
+#     Lacunas em peças secundárias · Peça essencial sem texto) e as peças essenciais sem texto (scripts/autos/nivel_ficha.py).
+#  2. Reabertura: triado que entra em tarefa de embargos de declaração, agravo interno ou juízo de retratação volta a
+#     "A triar", uma vez por entrada na tarefa (scripts/triagem/reabrir_triagem.py).
+#  3. Pauta: processo incluído em pauta oficial de hoje em diante (acervo/sessoes/AAAA-MM-DD.json › itens) passa a
+#     "Triado", com destino "Sessão" se vazio (scripts/triagem/pauta_triado.py). Sessões já realizadas não contam.
+# Commits deste fluxo (GITHUB_TOKEN) não disparam fluxos de novo; a atualização da fonte (outro fluxo) chega por workflow_run.
 on:
   push:
     branches: [main]
-    paths: ["acervo/sessoes/*.json"]
+    paths: ["acervo/sessoes/*.json", "acervo/autos/**", "acervo/fonte.json"]
+  workflow_run:
+    workflows: ["Acervo fonte · atualizar"]
+    types: [completed]
   workflow_dispatch:
 permissions:
   contents: write
@@ -15,24 +23,28 @@ concurrency:
 jobs:
   triado:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v5
         with: { ref: main }
       - uses: actions/setup-python@v5
         with: { python-version: '3.12' }
       - name: Testes
-        run: python3 -m unittest scripts/triagem/test_pauta_triado.py -v
-      - name: Marca os pautados e grava
+        run: |
+          python3 -m unittest scripts/triagem/test_pauta_triado.py scripts/triagem/test_reabrir_triagem.py -v
+          python3 -m unittest scripts/autos/test_nivel_ficha.py -v
+      - name: Aplica as regras e grava
         run: |
           git config user.name 'pauta-triado[bot]'
           git config user.email 'pauta-triado[bot]@users.noreply.github.com'
           for tentativa in 1 2 3 4; do
             git fetch -q origin main && git reset -q --hard origin/main
+            python3 scripts/autos/nivel_ficha.py
+            python3 scripts/triagem/reabrir_triagem.py
             python3 scripts/triagem/pauta_triado.py
-            if [ -z "$(git status --porcelain acervo/operacional.json)" ]; then echo 'Nada a marcar.'; exit 0; fi
+            if [ -z "$(git status --porcelain acervo/operacional.json)" ]; then echo 'Nada a gravar.'; exit 0; fi
             git add acervo/operacional.json
-            git commit -q -m "Ficha: processos em pauta oficial marcados como triados"
+            git commit -q -m "Ficha: inteiro teor, reabertura e triado da pauta (automático)"
             git push -q origin HEAD:main && exit 0
             sleep $((tentativa*5))
           done

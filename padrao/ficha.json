@@ -973,6 +973,31 @@
        "subgrupo": "Extração do PJe"
       },
       {
+       "rotulo": "Inteiro teor",
+       "chave": "Autos - Inteiro teor",
+       "tipo": "lista",
+       "opcoes": [
+        "Completo",
+        "Lacunas em peças secundárias",
+        "Peça essencial sem texto"
+       ],
+       "secao": "origem",
+       "editavel": false,
+       "regra": "do arquivo acervo/autos/<CNJ>.json.gz (fonte única); atualizado por scripts/autos/nivel_ficha.py",
+       "apelido": "autos_inteiro_teor",
+       "subgrupo": "Extração do PJe"
+      },
+      {
+       "rotulo": "Peças essenciais sem texto",
+       "chave": "Autos - Peças essenciais sem texto",
+       "tipo": "texto",
+       "secao": "origem",
+       "editavel": false,
+       "regra": "do arquivo acervo/autos/<CNJ>.json.gz; atualizado por scripts/autos/nivel_ficha.py",
+       "apelido": "autos_pecas_essenciais_sem_texto",
+       "subgrupo": "Extração do PJe"
+      },
+      {
        "rotulo": "Lista de documentos (IDs)",
        "chave": "Autos - Documentos",
        "tipo": "tabela",
