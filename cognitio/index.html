@@ -3518,7 +3518,7 @@ function painelEmTriagem() {
 /* abas A triar | Triados | Seleção prévia: primeira faixa do painel de métricas e filtros de cada vista */
 const temTriC = (it) => !!((it.triagem && Object.keys(it.triagem).length) || (it.prontuario_triagem && Object.keys(it.prontuario_triagem).length) || (it.teor && Object.keys(it.teor).length));
 function nTriados() { const D = _colD.triados; if (!D) return '…'; const v = new Set(); D.lotes.filter((l) => !/^adp-serie-/.test(l.id)).forEach((l) => (l.itens || []).forEach((it) => { if (temTriC(it)) v.add(it.processo); })); return v.size; }
-function cogTriTemRegistro(o){const r=o.row||{};return !!(String(r['Triado em']||'').trim()||String(r['Registro - Atualizado em']||'').trim()||String(r['Registro - Triagem']||'').trim());}
+function cogTriTemRegistro(o){const r=o.row||{};return !!(String(r['Triado em']||'').trim()||String(r['Registro - Triagem']||'').trim());}
 function cogTriStatusUi(o){const r=o.row||{},st=String(r['Status da triagem']||'').trim();if(/reconfer/i.test(st))return 'A reconferir';if(st==='Triado')return 'Triado';if(cogTriTemRegistro(o))return 'Em análise';return 'A triar';}
 function cogTriAnalisado(o){return cogTriStatusUi(o)==='Triado';}
 const TRI_FAC={fac:{secao:[],classe:[],assunto:[],tarefa:[],prior:[]},etIn:[],etOut:[],rail:LS.get('cog_tri_rail',{secao:true,tarefa:true,etq:true})};
