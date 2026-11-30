@@ -471,7 +471,18 @@
       ],
       "pje": null,
       "verEquipe": true,
-      "verRelator": true
+      "verRelator": true,
+      "levantamento_28_11": {
+        "grupo": "2",
+        "grupo_label": "Média · minuta recuperada",
+        "certeza": "Média",
+        "tipo_caso": "Proposta monocrática prioritária",
+        "destino_consolidado": "Proposta monocrática prioritária — confirmar nos autos e pela gestão",
+        "prioridade": "Fila prioritária mono (67)",
+        "minuta_situacao": "Recuperada no acervo — não validada nos autos",
+        "minuta_recuperada": "Recuperada",
+        "autos_admissibilidade": "Não conferidos no controle de 28/11"
+      }
     },
     {
       "ordem": 2,
@@ -573,7 +584,18 @@
       ],
       "pje": null,
       "verEquipe": true,
-      "verRelator": true
+      "verRelator": true,
+      "levantamento_28_11": {
+        "grupo": "1",
+        "grupo_label": "Alta · minuta recuperada",
+        "certeza": "Alta",
+        "tipo_caso": "Proposta monocrática prioritária",
+        "destino_consolidado": "Proposta monocrática prioritária — confirmar nos autos e pela gestão",
+        "prioridade": "Fila prioritária mono (67)",
+        "minuta_situacao": "Recuperada no acervo — não validada nos autos",
+        "minuta_recuperada": "Recuperada",
+        "autos_admissibilidade": "Não conferidos no controle de 28/11"
+      }
     },
     {
       "ordem": 5,
@@ -641,7 +663,18 @@
       ],
       "pje": null,
       "verEquipe": true,
-      "verRelator": true
+      "verRelator": true,
+      "levantamento_28_11": {
+        "grupo": "1",
+        "grupo_label": "Alta · minuta recuperada",
+        "certeza": "Alta",
+        "tipo_caso": "Proposta monocrática prioritária",
+        "destino_consolidado": "Proposta monocrática prioritária — confirmar nos autos e pela gestão",
+        "prioridade": "Fila prioritária mono (67)",
+        "minuta_situacao": "Recuperada no acervo — não validada nos autos",
+        "minuta_recuperada": "Recuperada",
+        "autos_admissibilidade": "Não conferidos no controle de 28/11"
+      }
     },
     {
       "ordem": 7,
@@ -675,7 +708,18 @@
       ],
       "pje": null,
       "verEquipe": true,
-      "verRelator": true
+      "verRelator": true,
+      "levantamento_28_11": {
+        "grupo": "1",
+        "grupo_label": "Alta · minuta recuperada",
+        "certeza": "Alta",
+        "tipo_caso": "Proposta monocrática prioritária",
+        "destino_consolidado": "Proposta monocrática prioritária — confirmar nos autos e pela gestão",
+        "prioridade": "Fila prioritária mono (67)",
+        "minuta_situacao": "Recuperada no acervo — não validada nos autos",
+        "minuta_recuperada": "Recuperada",
+        "autos_admissibilidade": "Não conferidos no controle de 28/11"
+      }
     },
     {
       "ordem": 9,
@@ -709,7 +753,18 @@
       ],
       "pje": null,
       "verEquipe": true,
-      "verRelator": true
+      "verRelator": true,
+      "levantamento_28_11": {
+        "grupo": "R",
+        "grupo_label": "Remessa isolada · confirmar destino",
+        "certeza": "A confirmar — remessa isolada",
+        "tipo_caso": "Remessa isolada · confirmar destino",
+        "destino_consolidado": "Triagem — confirmar via monocrática ou colegiada",
+        "prioridade": "Triagem — confirmar via monocrática ou colegiada",
+        "minuta_situacao": "Não recuperada no levantamento anterior",
+        "minuta_recuperada": "Não recuperada",
+        "autos_admissibilidade": "Não conferidos no controle de 28/11"
+      }
     },
     {
       "ordem": 10,
@@ -743,7 +798,18 @@
       ],
       "pje": null,
       "verEquipe": true,
-      "verRelator": true
+      "verRelator": true,
+      "levantamento_28_11": {
+        "grupo": "1",
+        "grupo_label": "Alta · minuta recuperada",
+        "certeza": "Alta",
+        "tipo_caso": "Proposta monocrática prioritária",
+        "destino_consolidado": "Proposta monocrática prioritária — confirmar nos autos e pela gestão",
+        "prioridade": "Fila prioritária mono (67)",
+        "minuta_situacao": "Recuperada no acervo — não validada nos autos",
+        "minuta_recuperada": "Recuperada",
+        "autos_admissibilidade": "Não conferidos no controle de 28/11"
+      }
     },
     {
       "ordem": 11,
@@ -777,7 +843,18 @@
       ],
       "pje": null,
       "verEquipe": true,
-      "verRelator": true
+      "verRelator": true,
+      "levantamento_28_11": {
+        "grupo": "1",
+        "grupo_label": "Alta · minuta recuperada",
+        "certeza": "Alta",
+        "tipo_caso": "Proposta monocrática prioritária",
+        "destino_consolidado": "Proposta monocrática prioritária — confirmar nos autos e pela gestão",
+        "prioridade": "Fila prioritária mono (67)",
+        "minuta_situacao": "Recuperada no acervo — não validada nos autos",
+        "minuta_recuperada": "Recuperada",
+        "autos_admissibilidade": "Não conferidos no controle de 28/11"
+      }
     },
     {
       "ordem": 12,
@@ -811,7 +888,18 @@
       ],
       "pje": null,
       "verEquipe": true,
-      "verRelator": true
+      "verRelator": true,
+      "levantamento_28_11": {
+        "grupo": "1",
+        "grupo_label": "Alta · minuta recuperada",
+        "certeza": "Alta",
+        "tipo_caso": "Proposta monocrática prioritária",
+        "destino_consolidado": "Proposta monocrática prioritária — confirmar nos autos e pela gestão",
+        "prioridade": "Fila prioritária mono (67)",
+        "minuta_situacao": "Recuperada no acervo — não validada nos autos",
+        "minuta_recuperada": "Recuperada",
+        "autos_admissibilidade": "Não conferidos no controle de 28/11"
+      }
     },
     {
       "ordem": 13,
@@ -845,7 +933,18 @@
       ],
       "pje": null,
       "verEquipe": true,
-      "verRelator": true
+      "verRelator": true,
+      "levantamento_28_11": {
+        "grupo": "1",
+        "grupo_label": "Alta · minuta recuperada",
+        "certeza": "Alta",
+        "tipo_caso": "Proposta monocrática prioritária",
+        "destino_consolidado": "Proposta monocrática prioritária — confirmar nos autos e pela gestão",
+        "prioridade": "Fila prioritária mono (67)",
+        "minuta_situacao": "Recuperada no acervo — não validada nos autos",
+        "minuta_recuperada": "Recuperada",
+        "autos_admissibilidade": "Não conferidos no controle de 28/11"
+      }
     },
     {
       "ordem": 14,
@@ -879,7 +978,18 @@
       ],
       "pje": null,
       "verEquipe": true,
-      "verRelator": true
+      "verRelator": true,
+      "levantamento_28_11": {
+        "grupo": "1",
+        "grupo_label": "Alta · minuta recuperada",
+        "certeza": "Alta",
+        "tipo_caso": "Proposta monocrática prioritária",
+        "destino_consolidado": "Proposta monocrática prioritária — confirmar nos autos e pela gestão",
+        "prioridade": "Fila prioritária mono (67)",
+        "minuta_situacao": "Recuperada no acervo — não validada nos autos",
+        "minuta_recuperada": "Recuperada",
+        "autos_admissibilidade": "Não conferidos no controle de 28/11"
+      }
     },
     {
       "ordem": 15,
@@ -913,7 +1023,18 @@
       ],
       "pje": null,
       "verEquipe": true,
-      "verRelator": true
+      "verRelator": true,
+      "levantamento_28_11": {
+        "grupo": "2",
+        "grupo_label": "Média · minuta recuperada",
+        "certeza": "Média",
+        "tipo_caso": "Proposta monocrática prioritária",
+        "destino_consolidado": "Proposta monocrática prioritária — confirmar nos autos e pela gestão",
+        "prioridade": "Fila prioritária mono (67)",
+        "minuta_situacao": "Recuperada no acervo — não validada nos autos",
+        "minuta_recuperada": "Recuperada",
+        "autos_admissibilidade": "Não conferidos no controle de 28/11"
+      }
     },
     {
       "ordem": 16,
@@ -947,7 +1068,18 @@
       ],
       "pje": null,
       "verEquipe": true,
-      "verRelator": true
+      "verRelator": true,
+      "levantamento_28_11": {
+        "grupo": "2",
+        "grupo_label": "Média · minuta recuperada",
+        "certeza": "Média",
+        "tipo_caso": "Proposta monocrática prioritária",
+        "destino_consolidado": "Proposta monocrática prioritária — confirmar nos autos e pela gestão",
+        "prioridade": "Fila prioritária mono (67)",
+        "minuta_situacao": "Recuperada no acervo — não validada nos autos",
+        "minuta_recuperada": "Recuperada",
+        "autos_admissibilidade": "Não conferidos no controle de 28/11"
+      }
     },
     {
       "ordem": 17,
@@ -981,7 +1113,18 @@
       ],
       "pje": null,
       "verEquipe": true,
-      "verRelator": true
+      "verRelator": true,
+      "levantamento_28_11": {
+        "grupo": "1",
+        "grupo_label": "Alta · minuta recuperada",
+        "certeza": "Alta",
+        "tipo_caso": "Proposta monocrática prioritária",
+        "destino_consolidado": "Proposta monocrática prioritária — confirmar nos autos e pela gestão",
+        "prioridade": "Fila prioritária mono (67)",
+        "minuta_situacao": "Recuperada no acervo — não validada nos autos",
+        "minuta_recuperada": "Recuperada",
+        "autos_admissibilidade": "Não conferidos no controle de 28/11"
+      }
     },
     {
       "ordem": 18,
@@ -1015,7 +1158,18 @@
       ],
       "pje": null,
       "verEquipe": true,
-      "verRelator": true
+      "verRelator": true,
+      "levantamento_28_11": {
+        "grupo": "1",
+        "grupo_label": "Alta · minuta recuperada",
+        "certeza": "Alta",
+        "tipo_caso": "Proposta monocrática prioritária",
+        "destino_consolidado": "Proposta monocrática prioritária — confirmar nos autos e pela gestão",
+        "prioridade": "Fila prioritária mono (67)",
+        "minuta_situacao": "Recuperada no acervo — não validada nos autos",
+        "minuta_recuperada": "Recuperada",
+        "autos_admissibilidade": "Não conferidos no controle de 28/11"
+      }
     },
     {
       "ordem": 19,
@@ -1049,7 +1203,18 @@
       ],
       "pje": null,
       "verEquipe": true,
-      "verRelator": true
+      "verRelator": true,
+      "levantamento_28_11": {
+        "grupo": "1",
+        "grupo_label": "Alta · minuta recuperada",
+        "certeza": "Alta",
+        "tipo_caso": "Proposta monocrática prioritária",
+        "destino_consolidado": "Proposta monocrática prioritária — confirmar nos autos e pela gestão",
+        "prioridade": "Fila prioritária mono (67)",
+        "minuta_situacao": "Recuperada no acervo — não validada nos autos",
+        "minuta_recuperada": "Recuperada",
+        "autos_admissibilidade": "Não conferidos no controle de 28/11"
+      }
     },
     {
       "ordem": 20,
@@ -1083,7 +1248,18 @@
       ],
       "pje": null,
       "verEquipe": true,
-      "verRelator": true
+      "verRelator": true,
+      "levantamento_28_11": {
+        "grupo": "R",
+        "grupo_label": "Remessa isolada · confirmar destino",
+        "certeza": "A confirmar — remessa isolada",
+        "tipo_caso": "Remessa isolada · confirmar destino",
+        "destino_consolidado": "Triagem — confirmar via monocrática ou colegiada",
+        "prioridade": "Triagem — confirmar via monocrática ou colegiada",
+        "minuta_situacao": "Não recuperada no levantamento anterior",
+        "minuta_recuperada": "Não recuperada",
+        "autos_admissibilidade": "Não conferidos no controle de 28/11"
+      }
     },
     {
       "ordem": 21,
@@ -1117,7 +1293,18 @@
       ],
       "pje": null,
       "verEquipe": true,
-      "verRelator": true
+      "verRelator": true,
+      "levantamento_28_11": {
+        "grupo": "1",
+        "grupo_label": "Alta · minuta recuperada",
+        "certeza": "Alta",
+        "tipo_caso": "Proposta monocrática prioritária",
+        "destino_consolidado": "Proposta monocrática prioritária — confirmar nos autos e pela gestão",
+        "prioridade": "Fila prioritária mono (67)",
+        "minuta_situacao": "Recuperada no acervo — não validada nos autos",
+        "minuta_recuperada": "Recuperada",
+        "autos_admissibilidade": "Não conferidos no controle de 28/11"
+      }
     },
     {
       "ordem": 22,
@@ -1151,7 +1338,18 @@
       ],
       "pje": null,
       "verEquipe": true,
-      "verRelator": true
+      "verRelator": true,
+      "levantamento_28_11": {
+        "grupo": "1",
+        "grupo_label": "Alta · minuta recuperada",
+        "certeza": "Alta",
+        "tipo_caso": "Proposta monocrática prioritária",
+        "destino_consolidado": "Proposta monocrática prioritária — confirmar nos autos e pela gestão",
+        "prioridade": "Fila prioritária mono (67)",
+        "minuta_situacao": "Recuperada no acervo — não validada nos autos",
+        "minuta_recuperada": "Recuperada",
+        "autos_admissibilidade": "Não conferidos no controle de 28/11"
+      }
     },
     {
       "ordem": 23,
@@ -1185,7 +1383,18 @@
       ],
       "pje": null,
       "verEquipe": true,
-      "verRelator": true
+      "verRelator": true,
+      "levantamento_28_11": {
+        "grupo": "1",
+        "grupo_label": "Alta · minuta recuperada",
+        "certeza": "Alta",
+        "tipo_caso": "Proposta monocrática prioritária",
+        "destino_consolidado": "Proposta monocrática prioritária — confirmar nos autos e pela gestão",
+        "prioridade": "Fila prioritária mono (67)",
+        "minuta_situacao": "Recuperada no acervo — não validada nos autos",
+        "minuta_recuperada": "Recuperada",
+        "autos_admissibilidade": "Não conferidos no controle de 28/11"
+      }
     },
     {
       "ordem": 24,
@@ -1219,7 +1428,18 @@
       ],
       "pje": null,
       "verEquipe": true,
-      "verRelator": true
+      "verRelator": true,
+      "levantamento_28_11": {
+        "grupo": "1",
+        "grupo_label": "Alta · minuta recuperada",
+        "certeza": "Alta",
+        "tipo_caso": "Proposta monocrática prioritária",
+        "destino_consolidado": "Proposta monocrática prioritária — confirmar nos autos e pela gestão",
+        "prioridade": "Fila prioritária mono (67)",
+        "minuta_situacao": "Recuperada no acervo — não validada nos autos",
+        "minuta_recuperada": "Recuperada",
+        "autos_admissibilidade": "Não conferidos no controle de 28/11"
+      }
     },
     {
       "ordem": 25,
@@ -1287,7 +1507,18 @@
       ],
       "pje": null,
       "verEquipe": true,
-      "verRelator": true
+      "verRelator": true,
+      "levantamento_28_11": {
+        "grupo": "1",
+        "grupo_label": "Alta · minuta recuperada",
+        "certeza": "Alta",
+        "tipo_caso": "Proposta monocrática prioritária",
+        "destino_consolidado": "Proposta monocrática prioritária — confirmar nos autos e pela gestão",
+        "prioridade": "Fila prioritária mono (67)",
+        "minuta_situacao": "Recuperada no acervo — não validada nos autos",
+        "minuta_recuperada": "Recuperada",
+        "autos_admissibilidade": "Não conferidos no controle de 28/11"
+      }
     },
     {
       "ordem": 27,
@@ -1355,7 +1586,18 @@
       ],
       "pje": null,
       "verEquipe": true,
-      "verRelator": true
+      "verRelator": true,
+      "levantamento_28_11": {
+        "grupo": "1",
+        "grupo_label": "Alta · minuta recuperada",
+        "certeza": "Alta",
+        "tipo_caso": "Proposta monocrática prioritária",
+        "destino_consolidado": "Proposta monocrática prioritária — confirmar nos autos e pela gestão",
+        "prioridade": "Fila prioritária mono (67)",
+        "minuta_situacao": "Recuperada no acervo — não validada nos autos",
+        "minuta_recuperada": "Recuperada",
+        "autos_admissibilidade": "Não conferidos no controle de 28/11"
+      }
     },
     {
       "ordem": 29,
@@ -1389,7 +1631,18 @@
       ],
       "pje": null,
       "verEquipe": true,
-      "verRelator": true
+      "verRelator": true,
+      "levantamento_28_11": {
+        "grupo": "1",
+        "grupo_label": "Alta · minuta recuperada",
+        "certeza": "Alta",
+        "tipo_caso": "Proposta monocrática prioritária",
+        "destino_consolidado": "Proposta monocrática prioritária — confirmar nos autos e pela gestão",
+        "prioridade": "Fila prioritária mono (67)",
+        "minuta_situacao": "Recuperada no acervo — não validada nos autos",
+        "minuta_recuperada": "Recuperada",
+        "autos_admissibilidade": "Não conferidos no controle de 28/11"
+      }
     },
     {
       "ordem": 30,
@@ -1525,7 +1778,18 @@
       ],
       "pje": null,
       "verEquipe": true,
-      "verRelator": true
+      "verRelator": true,
+      "levantamento_28_11": {
+        "grupo": "2",
+        "grupo_label": "Média · minuta recuperada",
+        "certeza": "Média",
+        "tipo_caso": "Proposta monocrática prioritária",
+        "destino_consolidado": "Proposta monocrática prioritária — confirmar nos autos e pela gestão",
+        "prioridade": "Fila prioritária mono (67)",
+        "minuta_situacao": "Recuperada no acervo — não validada nos autos",
+        "minuta_recuperada": "Recuperada",
+        "autos_admissibilidade": "Não conferidos no controle de 28/11"
+      }
     },
     {
       "ordem": 34,
@@ -1559,7 +1823,18 @@
       ],
       "pje": null,
       "verEquipe": true,
-      "verRelator": true
+      "verRelator": true,
+      "levantamento_28_11": {
+        "grupo": "1",
+        "grupo_label": "Alta · minuta recuperada",
+        "certeza": "Alta",
+        "tipo_caso": "Proposta monocrática prioritária",
+        "destino_consolidado": "Proposta monocrática prioritária — confirmar nos autos e pela gestão",
+        "prioridade": "Fila prioritária mono (67)",
+        "minuta_situacao": "Recuperada no acervo — não validada nos autos",
+        "minuta_recuperada": "Recuperada",
+        "autos_admissibilidade": "Não conferidos no controle de 28/11"
+      }
     },
     {
       "ordem": 35,
@@ -1797,7 +2072,18 @@
       ],
       "pje": null,
       "verEquipe": true,
-      "verRelator": true
+      "verRelator": true,
+      "levantamento_28_11": {
+        "grupo": "R",
+        "grupo_label": "Remessa isolada · confirmar destino",
+        "certeza": "A confirmar — remessa isolada",
+        "tipo_caso": "Remessa isolada · confirmar destino",
+        "destino_consolidado": "Triagem — confirmar via monocrática ou colegiada",
+        "prioridade": "Triagem — confirmar via monocrática ou colegiada",
+        "minuta_situacao": "Não recuperada no levantamento anterior",
+        "minuta_recuperada": "Não recuperada",
+        "autos_admissibilidade": "Não conferidos no controle de 28/11"
+      }
     },
     {
       "ordem": 42,
@@ -1831,7 +2117,18 @@
       ],
       "pje": null,
       "verEquipe": true,
-      "verRelator": true
+      "verRelator": true,
+      "levantamento_28_11": {
+        "grupo": "R",
+        "grupo_label": "Remessa isolada · confirmar destino",
+        "certeza": "A confirmar — remessa isolada",
+        "tipo_caso": "Remessa isolada · confirmar destino",
+        "destino_consolidado": "Triagem — confirmar via monocrática ou colegiada",
+        "prioridade": "Triagem — confirmar via monocrática ou colegiada",
+        "minuta_situacao": "Não recuperada no levantamento anterior",
+        "minuta_recuperada": "Não recuperada",
+        "autos_admissibilidade": "Não conferidos no controle de 28/11"
+      }
     },
     {
       "ordem": 43,
@@ -1865,7 +2162,18 @@
       ],
       "pje": null,
       "verEquipe": true,
-      "verRelator": true
+      "verRelator": true,
+      "levantamento_28_11": {
+        "grupo": "R",
+        "grupo_label": "Remessa isolada · confirmar destino",
+        "certeza": "A confirmar — remessa isolada",
+        "tipo_caso": "Remessa isolada · confirmar destino",
+        "destino_consolidado": "Triagem — confirmar via monocrática ou colegiada",
+        "prioridade": "Triagem — confirmar via monocrática ou colegiada",
+        "minuta_situacao": "Não recuperada no levantamento anterior",
+        "minuta_recuperada": "Não recuperada",
+        "autos_admissibilidade": "Não conferidos no controle de 28/11"
+      }
     },
     {
       "ordem": 44,
@@ -1899,7 +2207,18 @@
       ],
       "pje": null,
       "verEquipe": true,
-      "verRelator": true
+      "verRelator": true,
+      "levantamento_28_11": {
+        "grupo": "2",
+        "grupo_label": "Média · minuta recuperada",
+        "certeza": "Média",
+        "tipo_caso": "Proposta monocrática prioritária",
+        "destino_consolidado": "Proposta monocrática prioritária — confirmar nos autos e pela gestão",
+        "prioridade": "Fila prioritária mono (67)",
+        "minuta_situacao": "Recuperada no acervo — não validada nos autos",
+        "minuta_recuperada": "Recuperada",
+        "autos_admissibilidade": "Não conferidos no controle de 28/11"
+      }
     },
     {
       "ordem": 45,
@@ -1933,7 +2252,18 @@
       ],
       "pje": null,
       "verEquipe": true,
-      "verRelator": true
+      "verRelator": true,
+      "levantamento_28_11": {
+        "grupo": "1",
+        "grupo_label": "Alta · minuta recuperada",
+        "certeza": "Alta",
+        "tipo_caso": "Proposta monocrática prioritária",
+        "destino_consolidado": "Proposta monocrática prioritária — confirmar nos autos e pela gestão",
+        "prioridade": "Fila prioritária mono (67)",
+        "minuta_situacao": "Recuperada no acervo — não validada nos autos",
+        "minuta_recuperada": "Recuperada",
+        "autos_admissibilidade": "Não conferidos no controle de 28/11"
+      }
     },
     {
       "ordem": 46,
@@ -1967,7 +2297,18 @@
       ],
       "pje": null,
       "verEquipe": true,
-      "verRelator": true
+      "verRelator": true,
+      "levantamento_28_11": {
+        "grupo": "1",
+        "grupo_label": "Alta · minuta recuperada",
+        "certeza": "Alta",
+        "tipo_caso": "Proposta monocrática prioritária",
+        "destino_consolidado": "Proposta monocrática prioritária — confirmar nos autos e pela gestão",
+        "prioridade": "Fila prioritária mono (67)",
+        "minuta_situacao": "Recuperada no acervo — não validada nos autos",
+        "minuta_recuperada": "Recuperada",
+        "autos_admissibilidade": "Não conferidos no controle de 28/11"
+      }
     },
     {
       "ordem": 47,
@@ -2001,7 +2342,18 @@
       ],
       "pje": null,
       "verEquipe": true,
-      "verRelator": true
+      "verRelator": true,
+      "levantamento_28_11": {
+        "grupo": "1",
+        "grupo_label": "Alta · minuta recuperada",
+        "certeza": "Alta",
+        "tipo_caso": "Proposta monocrática prioritária",
+        "destino_consolidado": "Proposta monocrática prioritária — confirmar nos autos e pela gestão",
+        "prioridade": "Fila prioritária mono (67)",
+        "minuta_situacao": "Recuperada no acervo — não validada nos autos",
+        "minuta_recuperada": "Recuperada",
+        "autos_admissibilidade": "Não conferidos no controle de 28/11"
+      }
     },
     {
       "ordem": 48,
@@ -2103,7 +2455,18 @@
       ],
       "pje": null,
       "verEquipe": true,
-      "verRelator": true
+      "verRelator": true,
+      "levantamento_28_11": {
+        "grupo": "3",
+        "grupo_label": "Alta · sem minuta",
+        "certeza": "Alta — sem minuta",
+        "tipo_caso": "Proposta monocrática prioritária",
+        "destino_consolidado": "Proposta monocrática prioritária — confirmar nos autos e pela gestão",
+        "prioridade": "Fila prioritária mono (67)",
+        "minuta_situacao": "Não recuperada no levantamento anterior",
+        "minuta_recuperada": "Não recuperada",
+        "autos_admissibilidade": "Não conferidos no controle de 28/11"
+      }
     },
     {
       "ordem": 51,
@@ -2137,7 +2500,18 @@
       ],
       "pje": null,
       "verEquipe": true,
-      "verRelator": true
+      "verRelator": true,
+      "levantamento_28_11": {
+        "grupo": "3",
+        "grupo_label": "Alta · sem minuta",
+        "certeza": "Alta — sem minuta",
+        "tipo_caso": "Proposta monocrática prioritária",
+        "destino_consolidado": "Proposta monocrática prioritária — confirmar nos autos e pela gestão",
+        "prioridade": "Fila prioritária mono (67)",
+        "minuta_situacao": "Não recuperada no levantamento anterior",
+        "minuta_recuperada": "Não recuperada",
+        "autos_admissibilidade": "Não conferidos no controle de 28/11"
+      }
     },
     {
       "ordem": 52,
@@ -2171,7 +2545,18 @@
       ],
       "pje": null,
       "verEquipe": true,
-      "verRelator": true
+      "verRelator": true,
+      "levantamento_28_11": {
+        "grupo": "3",
+        "grupo_label": "Alta · sem minuta",
+        "certeza": "Alta — sem minuta",
+        "tipo_caso": "Proposta monocrática prioritária",
+        "destino_consolidado": "Proposta monocrática prioritária — confirmar nos autos e pela gestão",
+        "prioridade": "Fila prioritária mono (67)",
+        "minuta_situacao": "Não recuperada no levantamento anterior",
+        "minuta_recuperada": "Não recuperada",
+        "autos_admissibilidade": "Não conferidos no controle de 28/11"
+      }
     },
     {
       "ordem": 53,
@@ -2205,7 +2590,18 @@
       ],
       "pje": null,
       "verEquipe": true,
-      "verRelator": true
+      "verRelator": true,
+      "levantamento_28_11": {
+        "grupo": "D",
+        "grupo_label": "Pendente de decisão do Relator",
+        "certeza": "Pendente de decisão do Relator",
+        "tipo_caso": "Pendente de decisão do Relator",
+        "destino_consolidado": "Triagem — aguarda decisão do Relator",
+        "prioridade": "Triagem — aguarda decisão do Relator",
+        "minuta_situacao": "Não recuperada no levantamento anterior",
+        "minuta_recuperada": "Não recuperada",
+        "autos_admissibilidade": "Não conferidos no controle de 28/11"
+      }
     },
     {
       "ordem": 54,
@@ -2239,7 +2635,18 @@
       ],
       "pje": null,
       "verEquipe": true,
-      "verRelator": true
+      "verRelator": true,
+      "levantamento_28_11": {
+        "grupo": "D",
+        "grupo_label": "Pendente de decisão do Relator",
+        "certeza": "Pendente de decisão do Relator",
+        "tipo_caso": "Pendente de decisão do Relator",
+        "destino_consolidado": "Triagem — aguarda decisão do Relator",
+        "prioridade": "Triagem — aguarda decisão do Relator",
+        "minuta_situacao": "Não recuperada no levantamento anterior",
+        "minuta_recuperada": "Não recuperada",
+        "autos_admissibilidade": "Não conferidos no controle de 28/11"
+      }
     },
     {
       "ordem": 59,
@@ -2273,7 +2680,18 @@
       ],
       "pje": null,
       "verEquipe": true,
-      "verRelator": true
+      "verRelator": true,
+      "levantamento_28_11": {
+        "grupo": "D",
+        "grupo_label": "Pendente de decisão do Relator",
+        "certeza": "Pendente de decisão do Relator",
+        "tipo_caso": "Pendente de decisão do Relator",
+        "destino_consolidado": "Triagem — aguarda decisão do Relator",
+        "prioridade": "Triagem — aguarda decisão do Relator",
+        "minuta_situacao": "Não recuperada no levantamento anterior",
+        "minuta_recuperada": "Não recuperada",
+        "autos_admissibilidade": "Não conferidos no controle de 28/11"
+      }
     },
     {
       "ordem": 60,
@@ -2341,7 +2759,18 @@
       ],
       "pje": null,
       "verEquipe": true,
-      "verRelator": true
+      "verRelator": true,
+      "levantamento_28_11": {
+        "grupo": "1",
+        "grupo_label": "Alta · minuta recuperada",
+        "certeza": "Alta",
+        "tipo_caso": "Proposta monocrática prioritária",
+        "destino_consolidado": "Proposta monocrática prioritária — confirmar nos autos e pela gestão",
+        "prioridade": "Fila prioritária mono (67)",
+        "minuta_situacao": "Recuperada no acervo — não validada nos autos",
+        "minuta_recuperada": "Recuperada",
+        "autos_admissibilidade": "Não conferidos no controle de 28/11"
+      }
     },
     {
       "ordem": 62,
@@ -2375,7 +2804,18 @@
       ],
       "pje": null,
       "verEquipe": true,
-      "verRelator": true
+      "verRelator": true,
+      "levantamento_28_11": {
+        "grupo": "D",
+        "grupo_label": "Pendente de decisão do Relator",
+        "certeza": "Pendente de decisão do Relator",
+        "tipo_caso": "Pendente de decisão do Relator",
+        "destino_consolidado": "Triagem — aguarda decisão do Relator",
+        "prioridade": "Triagem — aguarda decisão do Relator",
+        "minuta_situacao": "Não recuperada no levantamento anterior",
+        "minuta_recuperada": "Não recuperada",
+        "autos_admissibilidade": "Não conferidos no controle de 28/11"
+      }
     },
     {
       "ordem": 63,
@@ -2409,7 +2849,18 @@
       ],
       "pje": null,
       "verEquipe": true,
-      "verRelator": true
+      "verRelator": true,
+      "levantamento_28_11": {
+        "grupo": "1",
+        "grupo_label": "Alta · minuta recuperada",
+        "certeza": "Alta",
+        "tipo_caso": "Proposta monocrática prioritária",
+        "destino_consolidado": "Proposta monocrática prioritária — confirmar nos autos e pela gestão",
+        "prioridade": "Fila prioritária mono (67)",
+        "minuta_situacao": "Recuperada no acervo — não validada nos autos",
+        "minuta_recuperada": "Recuperada",
+        "autos_admissibilidade": "Não conferidos no controle de 28/11"
+      }
     },
     {
       "ordem": 64,
@@ -2443,7 +2894,18 @@
       ],
       "pje": null,
       "verEquipe": true,
-      "verRelator": true
+      "verRelator": true,
+      "levantamento_28_11": {
+        "grupo": "1",
+        "grupo_label": "Alta · minuta recuperada",
+        "certeza": "Alta",
+        "tipo_caso": "Proposta monocrática prioritária",
+        "destino_consolidado": "Proposta monocrática prioritária — confirmar nos autos e pela gestão",
+        "prioridade": "Fila prioritária mono (67)",
+        "minuta_situacao": "Recuperada no acervo — não validada nos autos",
+        "minuta_recuperada": "Recuperada",
+        "autos_admissibilidade": "Não conferidos no controle de 28/11"
+      }
     },
     {
       "ordem": 65,
@@ -2477,7 +2939,18 @@
       ],
       "pje": null,
       "verEquipe": true,
-      "verRelator": true
+      "verRelator": true,
+      "levantamento_28_11": {
+        "grupo": "1",
+        "grupo_label": "Alta · minuta recuperada",
+        "certeza": "Alta",
+        "tipo_caso": "Proposta monocrática prioritária",
+        "destino_consolidado": "Proposta monocrática prioritária — confirmar nos autos e pela gestão",
+        "prioridade": "Fila prioritária mono (67)",
+        "minuta_situacao": "Recuperada no acervo — não validada nos autos",
+        "minuta_recuperada": "Recuperada",
+        "autos_admissibilidade": "Não conferidos no controle de 28/11"
+      }
     },
     {
       "ordem": 66,
@@ -2511,7 +2984,18 @@
       ],
       "pje": null,
       "verEquipe": true,
-      "verRelator": true
+      "verRelator": true,
+      "levantamento_28_11": {
+        "grupo": "D",
+        "grupo_label": "Pendente de decisão do Relator",
+        "certeza": "Pendente de decisão do Relator",
+        "tipo_caso": "Pendente de decisão do Relator",
+        "destino_consolidado": "Triagem — aguarda decisão do Relator",
+        "prioridade": "Triagem — aguarda decisão do Relator",
+        "minuta_situacao": "Não recuperada no levantamento anterior",
+        "minuta_recuperada": "Não recuperada",
+        "autos_admissibilidade": "Não conferidos no controle de 28/11"
+      }
     },
     {
       "ordem": 67,
@@ -2545,7 +3029,18 @@
       ],
       "pje": null,
       "verEquipe": true,
-      "verRelator": true
+      "verRelator": true,
+      "levantamento_28_11": {
+        "grupo": "2",
+        "grupo_label": "Média · minuta recuperada",
+        "certeza": "Média",
+        "tipo_caso": "Proposta monocrática prioritária",
+        "destino_consolidado": "Proposta monocrática prioritária — confirmar nos autos e pela gestão",
+        "prioridade": "Fila prioritária mono (67)",
+        "minuta_situacao": "Recuperada no acervo — não validada nos autos",
+        "minuta_recuperada": "Recuperada",
+        "autos_admissibilidade": "Não conferidos no controle de 28/11"
+      }
     },
     {
       "ordem": 69,
@@ -2579,7 +3074,18 @@
       ],
       "pje": null,
       "verEquipe": true,
-      "verRelator": true
+      "verRelator": true,
+      "levantamento_28_11": {
+        "grupo": "D",
+        "grupo_label": "Pendente de decisão do Relator",
+        "certeza": "Pendente de decisão do Relator",
+        "tipo_caso": "Pendente de decisão do Relator",
+        "destino_consolidado": "Triagem — aguarda decisão do Relator",
+        "prioridade": "Triagem — aguarda decisão do Relator",
+        "minuta_situacao": "Não recuperada no levantamento anterior",
+        "minuta_recuperada": "Não recuperada",
+        "autos_admissibilidade": "Não conferidos no controle de 28/11"
+      }
     },
     {
       "ordem": 70,
@@ -2613,7 +3119,18 @@
       ],
       "pje": null,
       "verEquipe": true,
-      "verRelator": true
+      "verRelator": true,
+      "levantamento_28_11": {
+        "grupo": "D",
+        "grupo_label": "Pendente de decisão do Relator",
+        "certeza": "Pendente de decisão do Relator",
+        "tipo_caso": "Pendente de decisão do Relator",
+        "destino_consolidado": "Triagem — aguarda decisão do Relator",
+        "prioridade": "Triagem — aguarda decisão do Relator",
+        "minuta_situacao": "Não recuperada no levantamento anterior",
+        "minuta_recuperada": "Não recuperada",
+        "autos_admissibilidade": "Não conferidos no controle de 28/11"
+      }
     },
     {
       "ordem": 71,
@@ -2647,7 +3164,18 @@
       ],
       "pje": null,
       "verEquipe": true,
-      "verRelator": true
+      "verRelator": true,
+      "levantamento_28_11": {
+        "grupo": "D",
+        "grupo_label": "Pendente de decisão do Relator",
+        "certeza": "Pendente de decisão do Relator",
+        "tipo_caso": "Pendente de decisão do Relator",
+        "destino_consolidado": "Triagem — aguarda decisão do Relator",
+        "prioridade": "Triagem — aguarda decisão do Relator",
+        "minuta_situacao": "Não recuperada no levantamento anterior",
+        "minuta_recuperada": "Não recuperada",
+        "autos_admissibilidade": "Não conferidos no controle de 28/11"
+      }
     },
     {
       "ordem": 72,
@@ -2681,7 +3209,18 @@
       ],
       "pje": null,
       "verEquipe": true,
-      "verRelator": true
+      "verRelator": true,
+      "levantamento_28_11": {
+        "grupo": "3",
+        "grupo_label": "Alta · sem minuta",
+        "certeza": "Alta — sem minuta",
+        "tipo_caso": "Proposta monocrática prioritária",
+        "destino_consolidado": "Proposta monocrática prioritária — confirmar nos autos e pela gestão",
+        "prioridade": "Fila prioritária mono (67)",
+        "minuta_situacao": "Não recuperada no levantamento anterior",
+        "minuta_recuperada": "Não recuperada",
+        "autos_admissibilidade": "Não conferidos no controle de 28/11"
+      }
     },
     {
       "ordem": 73,
@@ -2749,7 +3288,18 @@
       ],
       "pje": null,
       "verEquipe": true,
-      "verRelator": true
+      "verRelator": true,
+      "levantamento_28_11": {
+        "grupo": "D",
+        "grupo_label": "Pendente de decisão do Relator",
+        "certeza": "Pendente de decisão do Relator",
+        "tipo_caso": "Pendente de decisão do Relator",
+        "destino_consolidado": "Triagem — aguarda decisão do Relator",
+        "prioridade": "Triagem — aguarda decisão do Relator",
+        "minuta_situacao": "Não recuperada no levantamento anterior",
+        "minuta_recuperada": "Não recuperada",
+        "autos_admissibilidade": "Não conferidos no controle de 28/11"
+      }
     },
     {
       "ordem": 75,
@@ -2783,7 +3333,18 @@
       ],
       "pje": null,
       "verEquipe": true,
-      "verRelator": true
+      "verRelator": true,
+      "levantamento_28_11": {
+        "grupo": "D",
+        "grupo_label": "Pendente de decisão do Relator",
+        "certeza": "Pendente de decisão do Relator",
+        "tipo_caso": "Pendente de decisão do Relator",
+        "destino_consolidado": "Triagem — aguarda decisão do Relator",
+        "prioridade": "Triagem — aguarda decisão do Relator",
+        "minuta_situacao": "Não recuperada no levantamento anterior",
+        "minuta_recuperada": "Não recuperada",
+        "autos_admissibilidade": "Não conferidos no controle de 28/11"
+      }
     },
     {
       "ordem": 76,
@@ -2817,7 +3378,18 @@
       ],
       "pje": null,
       "verEquipe": true,
-      "verRelator": true
+      "verRelator": true,
+      "levantamento_28_11": {
+        "grupo": "3",
+        "grupo_label": "Alta · sem minuta",
+        "certeza": "Alta — sem minuta",
+        "tipo_caso": "Proposta monocrática prioritária",
+        "destino_consolidado": "Proposta monocrática prioritária — confirmar nos autos e pela gestão",
+        "prioridade": "Fila prioritária mono (67)",
+        "minuta_situacao": "Não recuperada no levantamento anterior",
+        "minuta_recuperada": "Não recuperada",
+        "autos_admissibilidade": "Não conferidos no controle de 28/11"
+      }
     },
     {
       "ordem": 77,
@@ -2851,7 +3423,18 @@
       ],
       "pje": null,
       "verEquipe": true,
-      "verRelator": true
+      "verRelator": true,
+      "levantamento_28_11": {
+        "grupo": "3",
+        "grupo_label": "Alta · sem minuta",
+        "certeza": "Alta — sem minuta",
+        "tipo_caso": "Proposta monocrática prioritária",
+        "destino_consolidado": "Proposta monocrática prioritária — confirmar nos autos e pela gestão",
+        "prioridade": "Fila prioritária mono (67)",
+        "minuta_situacao": "Não recuperada no levantamento anterior",
+        "minuta_recuperada": "Não recuperada",
+        "autos_admissibilidade": "Não conferidos no controle de 28/11"
+      }
     },
     {
       "ordem": 78,
@@ -2885,7 +3468,18 @@
       ],
       "pje": null,
       "verEquipe": true,
-      "verRelator": true
+      "verRelator": true,
+      "levantamento_28_11": {
+        "grupo": "3",
+        "grupo_label": "Alta · sem minuta",
+        "certeza": "Alta — sem minuta",
+        "tipo_caso": "Proposta monocrática prioritária",
+        "destino_consolidado": "Proposta monocrática prioritária — confirmar nos autos e pela gestão",
+        "prioridade": "Fila prioritária mono (67)",
+        "minuta_situacao": "Não recuperada no levantamento anterior",
+        "minuta_recuperada": "Não recuperada",
+        "autos_admissibilidade": "Não conferidos no controle de 28/11"
+      }
     },
     {
       "ordem": 79,
@@ -2919,7 +3513,18 @@
       ],
       "pje": null,
       "verEquipe": true,
-      "verRelator": true
+      "verRelator": true,
+      "levantamento_28_11": {
+        "grupo": "3",
+        "grupo_label": "Alta · sem minuta",
+        "certeza": "Alta — sem minuta",
+        "tipo_caso": "Proposta monocrática prioritária",
+        "destino_consolidado": "Proposta monocrática prioritária — confirmar nos autos e pela gestão",
+        "prioridade": "Fila prioritária mono (67)",
+        "minuta_situacao": "Não recuperada no levantamento anterior",
+        "minuta_recuperada": "Não recuperada",
+        "autos_admissibilidade": "Não conferidos no controle de 28/11"
+      }
     },
     {
       "ordem": 80,
@@ -2953,7 +3558,18 @@
       ],
       "pje": null,
       "verEquipe": true,
-      "verRelator": true
+      "verRelator": true,
+      "levantamento_28_11": {
+        "grupo": "3",
+        "grupo_label": "Alta · sem minuta",
+        "certeza": "Alta — sem minuta",
+        "tipo_caso": "Proposta monocrática prioritária",
+        "destino_consolidado": "Proposta monocrática prioritária — confirmar nos autos e pela gestão",
+        "prioridade": "Fila prioritária mono (67)",
+        "minuta_situacao": "Não recuperada no levantamento anterior",
+        "minuta_recuperada": "Não recuperada",
+        "autos_admissibilidade": "Não conferidos no controle de 28/11"
+      }
     },
     {
       "ordem": 81,
@@ -2987,7 +3603,18 @@
       ],
       "pje": null,
       "verEquipe": true,
-      "verRelator": true
+      "verRelator": true,
+      "levantamento_28_11": {
+        "grupo": "3",
+        "grupo_label": "Alta · sem minuta",
+        "certeza": "Alta — sem minuta",
+        "tipo_caso": "Proposta monocrática prioritária",
+        "destino_consolidado": "Proposta monocrática prioritária — confirmar nos autos e pela gestão",
+        "prioridade": "Fila prioritária mono (67)",
+        "minuta_situacao": "Não recuperada no levantamento anterior",
+        "minuta_recuperada": "Não recuperada",
+        "autos_admissibilidade": "Não conferidos no controle de 28/11"
+      }
     },
     {
       "ordem": 82,
@@ -3021,7 +3648,18 @@
       ],
       "pje": null,
       "verEquipe": true,
-      "verRelator": true
+      "verRelator": true,
+      "levantamento_28_11": {
+        "grupo": "3",
+        "grupo_label": "Alta · sem minuta",
+        "certeza": "Alta — sem minuta",
+        "tipo_caso": "Proposta monocrática prioritária",
+        "destino_consolidado": "Proposta monocrática prioritária — confirmar nos autos e pela gestão",
+        "prioridade": "Fila prioritária mono (67)",
+        "minuta_situacao": "Não recuperada no levantamento anterior",
+        "minuta_recuperada": "Não recuperada",
+        "autos_admissibilidade": "Não conferidos no controle de 28/11"
+      }
     },
     {
       "ordem": 84,
@@ -3055,7 +3693,18 @@
       ],
       "pje": null,
       "verEquipe": true,
-      "verRelator": true
+      "verRelator": true,
+      "levantamento_28_11": {
+        "grupo": "3",
+        "grupo_label": "Alta · sem minuta",
+        "certeza": "Alta — sem minuta",
+        "tipo_caso": "Proposta monocrática prioritária",
+        "destino_consolidado": "Proposta monocrática prioritária — confirmar nos autos e pela gestão",
+        "prioridade": "Fila prioritária mono (67)",
+        "minuta_situacao": "Não recuperada no levantamento anterior",
+        "minuta_recuperada": "Não recuperada",
+        "autos_admissibilidade": "Não conferidos no controle de 28/11"
+      }
     },
     {
       "ordem": 85,
@@ -3089,7 +3738,18 @@
       ],
       "pje": null,
       "verEquipe": true,
-      "verRelator": true
+      "verRelator": true,
+      "levantamento_28_11": {
+        "grupo": "3",
+        "grupo_label": "Alta · sem minuta",
+        "certeza": "Alta — sem minuta",
+        "tipo_caso": "Proposta monocrática prioritária",
+        "destino_consolidado": "Proposta monocrática prioritária — confirmar nos autos e pela gestão",
+        "prioridade": "Fila prioritária mono (67)",
+        "minuta_situacao": "Não recuperada no levantamento anterior",
+        "minuta_recuperada": "Não recuperada",
+        "autos_admissibilidade": "Não conferidos no controle de 28/11"
+      }
     },
     {
       "ordem": 86,
@@ -3123,7 +3783,18 @@
       ],
       "pje": null,
       "verEquipe": true,
-      "verRelator": true
+      "verRelator": true,
+      "levantamento_28_11": {
+        "grupo": "3",
+        "grupo_label": "Alta · sem minuta",
+        "certeza": "Alta — sem minuta",
+        "tipo_caso": "Proposta monocrática prioritária",
+        "destino_consolidado": "Proposta monocrática prioritária — confirmar nos autos e pela gestão",
+        "prioridade": "Fila prioritária mono (67)",
+        "minuta_situacao": "Não recuperada no levantamento anterior",
+        "minuta_recuperada": "Não recuperada",
+        "autos_admissibilidade": "Não conferidos no controle de 28/11"
+      }
     },
     {
       "ordem": 87,
@@ -3157,7 +3828,18 @@
       ],
       "pje": null,
       "verEquipe": true,
-      "verRelator": true
+      "verRelator": true,
+      "levantamento_28_11": {
+        "grupo": "3",
+        "grupo_label": "Alta · sem minuta",
+        "certeza": "Alta — sem minuta",
+        "tipo_caso": "Proposta monocrática prioritária",
+        "destino_consolidado": "Proposta monocrática prioritária — confirmar nos autos e pela gestão",
+        "prioridade": "Fila prioritária mono (67)",
+        "minuta_situacao": "Não recuperada no levantamento anterior",
+        "minuta_recuperada": "Não recuperada",
+        "autos_admissibilidade": "Não conferidos no controle de 28/11"
+      }
     },
     {
       "ordem": 88,
@@ -3191,7 +3873,18 @@
       ],
       "pje": null,
       "verEquipe": true,
-      "verRelator": true
+      "verRelator": true,
+      "levantamento_28_11": {
+        "grupo": "3",
+        "grupo_label": "Alta · sem minuta",
+        "certeza": "Alta — sem minuta",
+        "tipo_caso": "Proposta monocrática prioritária",
+        "destino_consolidado": "Proposta monocrática prioritária — confirmar nos autos e pela gestão",
+        "prioridade": "Fila prioritária mono (67)",
+        "minuta_situacao": "Não recuperada no levantamento anterior",
+        "minuta_recuperada": "Não recuperada",
+        "autos_admissibilidade": "Não conferidos no controle de 28/11"
+      }
     },
     {
       "ordem": 89,
@@ -3225,7 +3918,18 @@
       ],
       "pje": null,
       "verEquipe": true,
-      "verRelator": true
+      "verRelator": true,
+      "levantamento_28_11": {
+        "grupo": "3",
+        "grupo_label": "Alta · sem minuta",
+        "certeza": "Alta — sem minuta",
+        "tipo_caso": "Proposta monocrática prioritária",
+        "destino_consolidado": "Proposta monocrática prioritária — confirmar nos autos e pela gestão",
+        "prioridade": "Fila prioritária mono (67)",
+        "minuta_situacao": "Não recuperada no levantamento anterior",
+        "minuta_recuperada": "Não recuperada",
+        "autos_admissibilidade": "Não conferidos no controle de 28/11"
+      }
     },
     {
       "ordem": 90,
@@ -3259,7 +3963,18 @@
       ],
       "pje": null,
       "verEquipe": true,
-      "verRelator": true
+      "verRelator": true,
+      "levantamento_28_11": {
+        "grupo": "3",
+        "grupo_label": "Alta · sem minuta",
+        "certeza": "Alta — sem minuta",
+        "tipo_caso": "Proposta monocrática prioritária",
+        "destino_consolidado": "Proposta monocrática prioritária — confirmar nos autos e pela gestão",
+        "prioridade": "Fila prioritária mono (67)",
+        "minuta_situacao": "Não recuperada no levantamento anterior",
+        "minuta_recuperada": "Não recuperada",
+        "autos_admissibilidade": "Não conferidos no controle de 28/11"
+      }
     },
     {
       "ordem": 91,
@@ -3293,7 +4008,18 @@
       ],
       "pje": null,
       "verEquipe": true,
-      "verRelator": true
+      "verRelator": true,
+      "levantamento_28_11": {
+        "grupo": "3",
+        "grupo_label": "Alta · sem minuta",
+        "certeza": "Alta — sem minuta",
+        "tipo_caso": "Proposta monocrática prioritária",
+        "destino_consolidado": "Proposta monocrática prioritária — confirmar nos autos e pela gestão",
+        "prioridade": "Fila prioritária mono (67)",
+        "minuta_situacao": "Não recuperada no levantamento anterior",
+        "minuta_recuperada": "Não recuperada",
+        "autos_admissibilidade": "Não conferidos no controle de 28/11"
+      }
     },
     {
       "ordem": 92,
@@ -3327,7 +4053,18 @@
       ],
       "pje": null,
       "verEquipe": true,
-      "verRelator": true
+      "verRelator": true,
+      "levantamento_28_11": {
+        "grupo": "3",
+        "grupo_label": "Alta · sem minuta",
+        "certeza": "Alta — sem minuta",
+        "tipo_caso": "Proposta monocrática prioritária",
+        "destino_consolidado": "Proposta monocrática prioritária — confirmar nos autos e pela gestão",
+        "prioridade": "Fila prioritária mono (67)",
+        "minuta_situacao": "Não recuperada no levantamento anterior",
+        "minuta_recuperada": "Não recuperada",
+        "autos_admissibilidade": "Não conferidos no controle de 28/11"
+      }
     },
     {
       "ordem": 93,
@@ -3361,7 +4098,18 @@
       ],
       "pje": null,
       "verEquipe": true,
-      "verRelator": true
+      "verRelator": true,
+      "levantamento_28_11": {
+        "grupo": "3",
+        "grupo_label": "Alta · sem minuta",
+        "certeza": "Alta — sem minuta",
+        "tipo_caso": "Proposta monocrática prioritária",
+        "destino_consolidado": "Proposta monocrática prioritária — confirmar nos autos e pela gestão",
+        "prioridade": "Fila prioritária mono (67)",
+        "minuta_situacao": "Não recuperada no levantamento anterior",
+        "minuta_recuperada": "Não recuperada",
+        "autos_admissibilidade": "Não conferidos no controle de 28/11"
+      }
     },
     {
       "ordem": 94,
@@ -3395,7 +4143,18 @@
       ],
       "pje": null,
       "verEquipe": true,
-      "verRelator": true
+      "verRelator": true,
+      "levantamento_28_11": {
+        "grupo": "3",
+        "grupo_label": "Alta · sem minuta",
+        "certeza": "Alta — sem minuta",
+        "tipo_caso": "Proposta monocrática prioritária",
+        "destino_consolidado": "Proposta monocrática prioritária — confirmar nos autos e pela gestão",
+        "prioridade": "Fila prioritária mono (67)",
+        "minuta_situacao": "Não recuperada no levantamento anterior",
+        "minuta_recuperada": "Não recuperada",
+        "autos_admissibilidade": "Não conferidos no controle de 28/11"
+      }
     },
     {
       "ordem": 95,
@@ -3429,7 +4188,18 @@
       ],
       "pje": null,
       "verEquipe": true,
-      "verRelator": true
+      "verRelator": true,
+      "levantamento_28_11": {
+        "grupo": "3",
+        "grupo_label": "Alta · sem minuta",
+        "certeza": "Alta — sem minuta",
+        "tipo_caso": "Proposta monocrática prioritária",
+        "destino_consolidado": "Proposta monocrática prioritária — confirmar nos autos e pela gestão",
+        "prioridade": "Fila prioritária mono (67)",
+        "minuta_situacao": "Não recuperada no levantamento anterior",
+        "minuta_recuperada": "Não recuperada",
+        "autos_admissibilidade": "Não conferidos no controle de 28/11"
+      }
     },
     {
       "ordem": 96,
@@ -3463,7 +4233,18 @@
       ],
       "pje": null,
       "verEquipe": true,
-      "verRelator": true
+      "verRelator": true,
+      "levantamento_28_11": {
+        "grupo": "3",
+        "grupo_label": "Alta · sem minuta",
+        "certeza": "Alta — sem minuta",
+        "tipo_caso": "Proposta monocrática prioritária",
+        "destino_consolidado": "Proposta monocrática prioritária — confirmar nos autos e pela gestão",
+        "prioridade": "Fila prioritária mono (67)",
+        "minuta_situacao": "Não recuperada no levantamento anterior",
+        "minuta_recuperada": "Não recuperada",
+        "autos_admissibilidade": "Não conferidos no controle de 28/11"
+      }
     },
     {
       "ordem": 97,
@@ -3497,7 +4278,18 @@
       ],
       "pje": null,
       "verEquipe": true,
-      "verRelator": true
+      "verRelator": true,
+      "levantamento_28_11": {
+        "grupo": "3",
+        "grupo_label": "Alta · sem minuta",
+        "certeza": "Alta — sem minuta",
+        "tipo_caso": "Proposta monocrática prioritária",
+        "destino_consolidado": "Proposta monocrática prioritária — confirmar nos autos e pela gestão",
+        "prioridade": "Fila prioritária mono (67)",
+        "minuta_situacao": "Não recuperada no levantamento anterior",
+        "minuta_recuperada": "Não recuperada",
+        "autos_admissibilidade": "Não conferidos no controle de 28/11"
+      }
     },
     {
       "ordem": 98,
@@ -3531,7 +4323,18 @@
       ],
       "pje": null,
       "verEquipe": true,
-      "verRelator": true
+      "verRelator": true,
+      "levantamento_28_11": {
+        "grupo": "3",
+        "grupo_label": "Alta · sem minuta",
+        "certeza": "Alta — sem minuta",
+        "tipo_caso": "Proposta monocrática prioritária",
+        "destino_consolidado": "Proposta monocrática prioritária — confirmar nos autos e pela gestão",
+        "prioridade": "Fila prioritária mono (67)",
+        "minuta_situacao": "Não recuperada no levantamento anterior",
+        "minuta_recuperada": "Não recuperada",
+        "autos_admissibilidade": "Não conferidos no controle de 28/11"
+      }
     },
     {
       "ordem": 99,
@@ -3565,7 +4368,18 @@
       ],
       "pje": null,
       "verEquipe": true,
-      "verRelator": true
+      "verRelator": true,
+      "levantamento_28_11": {
+        "grupo": "3",
+        "grupo_label": "Alta · sem minuta",
+        "certeza": "Alta — sem minuta",
+        "tipo_caso": "Proposta monocrática prioritária",
+        "destino_consolidado": "Proposta monocrática prioritária — confirmar nos autos e pela gestão",
+        "prioridade": "Fila prioritária mono (67)",
+        "minuta_situacao": "Não recuperada no levantamento anterior",
+        "minuta_recuperada": "Não recuperada",
+        "autos_admissibilidade": "Não conferidos no controle de 28/11"
+      }
     },
     {
       "ordem": 100,
@@ -3769,7 +4583,18 @@
       ],
       "pje": null,
       "verEquipe": true,
-      "verRelator": true
+      "verRelator": true,
+      "levantamento_28_11": {
+        "grupo": "U",
+        "grupo_label": "Urgência não terminativa",
+        "certeza": "Não se aplica — urgente não terminativa",
+        "tipo_caso": "Urgência não terminativa",
+        "destino_consolidado": "Urgência — providência não terminativa; fora da fila de terminativas",
+        "prioridade": "Fora da fila mono terminativa",
+        "minuta_situacao": "Não recuperada no levantamento anterior",
+        "minuta_recuperada": "Não recuperada",
+        "autos_admissibilidade": "Não conferidos no controle de 28/11"
+      }
     },
     {
       "ordem": 106,
@@ -4075,7 +4900,18 @@
       ],
       "pje": null,
       "verEquipe": true,
-      "verRelator": true
+      "verRelator": true,
+      "levantamento_28_11": {
+        "grupo": "D",
+        "grupo_label": "Pendente de decisão do Relator",
+        "certeza": "Pendente de decisão do Relator",
+        "tipo_caso": "Pendente de decisão do Relator",
+        "destino_consolidado": "Triagem — aguarda decisão do Relator",
+        "prioridade": "Triagem — aguarda decisão do Relator",
+        "minuta_situacao": "Não recuperada no levantamento anterior",
+        "minuta_recuperada": "Não recuperada",
+        "autos_admissibilidade": "Não conferidos no controle de 28/11"
+      }
     },
     {
       "ordem": 116,
@@ -4143,7 +4979,18 @@
       ],
       "pje": null,
       "verEquipe": true,
-      "verRelator": true
+      "verRelator": true,
+      "levantamento_28_11": {
+        "grupo": "U",
+        "grupo_label": "Urgência não terminativa",
+        "certeza": "Não se aplica — urgente não terminativa",
+        "tipo_caso": "Urgência não terminativa",
+        "destino_consolidado": "Urgência — providência não terminativa; fora da fila de terminativas",
+        "prioridade": "Fora da fila mono terminativa",
+        "minuta_situacao": "Não recuperada no levantamento anterior",
+        "minuta_recuperada": "Não recuperada",
+        "autos_admissibilidade": "Não conferidos no controle de 28/11"
+      }
     },
     {
       "ordem": 118,
@@ -4245,7 +5092,18 @@
       ],
       "pje": null,
       "verEquipe": true,
-      "verRelator": true
+      "verRelator": true,
+      "levantamento_28_11": {
+        "grupo": "U",
+        "grupo_label": "Urgência não terminativa",
+        "certeza": "Não se aplica — urgente não terminativa",
+        "tipo_caso": "Urgência não terminativa",
+        "destino_consolidado": "Urgência — providência não terminativa; fora da fila de terminativas",
+        "prioridade": "Fora da fila mono terminativa",
+        "minuta_situacao": "Não recuperada no levantamento anterior",
+        "minuta_recuperada": "Não recuperada",
+        "autos_admissibilidade": "Não conferidos no controle de 28/11"
+      }
     },
     {
       "ordem": 121,
@@ -4415,7 +5273,18 @@
       ],
       "pje": null,
       "verEquipe": true,
-      "verRelator": true
+      "verRelator": true,
+      "levantamento_28_11": {
+        "grupo": "U",
+        "grupo_label": "Urgência não terminativa",
+        "certeza": "Não se aplica — urgente não terminativa",
+        "tipo_caso": "Urgência não terminativa",
+        "destino_consolidado": "Urgência — providência não terminativa; fora da fila de terminativas",
+        "prioridade": "Fora da fila mono terminativa",
+        "minuta_situacao": "Não recuperada no levantamento anterior",
+        "minuta_recuperada": "Não recuperada",
+        "autos_admissibilidade": "Não conferidos no controle de 28/11"
+      }
     },
     {
       "ordem": 126,
@@ -6217,7 +7086,18 @@
       ],
       "pje": null,
       "verEquipe": true,
-      "verRelator": true
+      "verRelator": true,
+      "levantamento_28_11": {
+        "grupo": "3",
+        "grupo_label": "Alta · sem minuta",
+        "certeza": "Alta — sem minuta",
+        "tipo_caso": "Proposta monocrática prioritária",
+        "destino_consolidado": "Proposta monocrática prioritária — confirmar nos autos e pela gestão",
+        "prioridade": "Fila prioritária mono (67)",
+        "minuta_situacao": "Não recuperada no levantamento anterior",
+        "minuta_recuperada": "Não recuperada",
+        "autos_admissibilidade": "Não conferidos no controle de 28/11"
+      }
     },
     {
       "ordem": 182,
@@ -6693,7 +7573,18 @@
       ],
       "pje": null,
       "verEquipe": true,
-      "verRelator": true
+      "verRelator": true,
+      "levantamento_28_11": {
+        "grupo": "3",
+        "grupo_label": "Alta · sem minuta",
+        "certeza": "Alta — sem minuta",
+        "tipo_caso": "Proposta monocrática prioritária",
+        "destino_consolidado": "Proposta monocrática prioritária — confirmar nos autos e pela gestão",
+        "prioridade": "Fila prioritária mono (67)",
+        "minuta_situacao": "Não recuperada no levantamento anterior",
+        "minuta_recuperada": "Não recuperada",
+        "autos_admissibilidade": "Não conferidos no controle de 28/11"
+      }
     },
     {
       "ordem": 196,
@@ -6863,7 +7754,18 @@
       ],
       "pje": null,
       "verEquipe": true,
-      "verRelator": true
+      "verRelator": true,
+      "levantamento_28_11": {
+        "grupo": "3",
+        "grupo_label": "Alta · sem minuta",
+        "certeza": "Alta — sem minuta",
+        "tipo_caso": "Proposta monocrática prioritária",
+        "destino_consolidado": "Proposta monocrática prioritária — confirmar nos autos e pela gestão",
+        "prioridade": "Fila prioritária mono (67)",
+        "minuta_situacao": "Não recuperada no levantamento anterior",
+        "minuta_recuperada": "Não recuperada",
+        "autos_admissibilidade": "Não conferidos no controle de 28/11"
+      }
     },
     {
       "ordem": 203,
@@ -6897,7 +7799,18 @@
       ],
       "pje": null,
       "verEquipe": true,
-      "verRelator": true
+      "verRelator": true,
+      "levantamento_28_11": {
+        "grupo": "3",
+        "grupo_label": "Alta · sem minuta",
+        "certeza": "Alta — sem minuta",
+        "tipo_caso": "Proposta monocrática prioritária",
+        "destino_consolidado": "Proposta monocrática prioritária — confirmar nos autos e pela gestão",
+        "prioridade": "Fila prioritária mono (67)",
+        "minuta_situacao": "Não recuperada no levantamento anterior",
+        "minuta_recuperada": "Não recuperada",
+        "autos_admissibilidade": "Não conferidos no controle de 28/11"
+      }
     },
     {
       "ordem": 204,
@@ -6931,7 +7844,18 @@
       ],
       "pje": null,
       "verEquipe": true,
-      "verRelator": true
+      "verRelator": true,
+      "levantamento_28_11": {
+        "grupo": "3",
+        "grupo_label": "Alta · sem minuta",
+        "certeza": "Alta — sem minuta",
+        "tipo_caso": "Proposta monocrática prioritária",
+        "destino_consolidado": "Proposta monocrática prioritária — confirmar nos autos e pela gestão",
+        "prioridade": "Fila prioritária mono (67)",
+        "minuta_situacao": "Não recuperada no levantamento anterior",
+        "minuta_recuperada": "Não recuperada",
+        "autos_admissibilidade": "Não conferidos no controle de 28/11"
+      }
     },
     {
       "ordem": 205,
@@ -7067,7 +7991,18 @@
       ],
       "pje": null,
       "verEquipe": true,
-      "verRelator": true
+      "verRelator": true,
+      "levantamento_28_11": {
+        "grupo": "3",
+        "grupo_label": "Alta · sem minuta",
+        "certeza": "Alta — sem minuta",
+        "tipo_caso": "Proposta monocrática prioritária",
+        "destino_consolidado": "Proposta monocrática prioritária — confirmar nos autos e pela gestão",
+        "prioridade": "Fila prioritária mono (67)",
+        "minuta_situacao": "Não recuperada no levantamento anterior",
+        "minuta_recuperada": "Não recuperada",
+        "autos_admissibilidade": "Não conferidos no controle de 28/11"
+      }
     },
     {
       "ordem": 209,
@@ -7101,7 +8036,18 @@
       ],
       "pje": null,
       "verEquipe": true,
-      "verRelator": true
+      "verRelator": true,
+      "levantamento_28_11": {
+        "grupo": "3",
+        "grupo_label": "Alta · sem minuta",
+        "certeza": "Alta — sem minuta",
+        "tipo_caso": "Proposta monocrática prioritária",
+        "destino_consolidado": "Proposta monocrática prioritária — confirmar nos autos e pela gestão",
+        "prioridade": "Fila prioritária mono (67)",
+        "minuta_situacao": "Não recuperada no levantamento anterior",
+        "minuta_recuperada": "Não recuperada",
+        "autos_admissibilidade": "Não conferidos no controle de 28/11"
+      }
     },
     {
       "ordem": 210,
@@ -7169,7 +8115,18 @@
       ],
       "pje": null,
       "verEquipe": true,
-      "verRelator": true
+      "verRelator": true,
+      "levantamento_28_11": {
+        "grupo": "3",
+        "grupo_label": "Alta · sem minuta",
+        "certeza": "Alta — sem minuta",
+        "tipo_caso": "Proposta monocrática prioritária",
+        "destino_consolidado": "Proposta monocrática prioritária — confirmar nos autos e pela gestão",
+        "prioridade": "Fila prioritária mono (67)",
+        "minuta_situacao": "Não recuperada no levantamento anterior",
+        "minuta_recuperada": "Não recuperada",
+        "autos_admissibilidade": "Não conferidos no controle de 28/11"
+      }
     },
     {
       "ordem": 212,
@@ -7441,7 +8398,18 @@
       ],
       "pje": null,
       "verEquipe": true,
-      "verRelator": true
+      "verRelator": true,
+      "levantamento_28_11": {
+        "grupo": "D",
+        "grupo_label": "Pendente de decisão do Relator",
+        "certeza": "Pendente de decisão do Relator",
+        "tipo_caso": "Pendente de decisão do Relator",
+        "destino_consolidado": "Triagem — aguarda decisão do Relator",
+        "prioridade": "Triagem — aguarda decisão do Relator",
+        "minuta_situacao": "Não recuperada no levantamento anterior",
+        "minuta_recuperada": "Não recuperada",
+        "autos_admissibilidade": "Não conferidos no controle de 28/11"
+      }
     },
     {
       "ordem": 222,
@@ -7475,7 +8443,18 @@
       ],
       "pje": null,
       "verEquipe": true,
-      "verRelator": true
+      "verRelator": true,
+      "levantamento_28_11": {
+        "grupo": "D",
+        "grupo_label": "Pendente de decisão do Relator",
+        "certeza": "Pendente de decisão do Relator",
+        "tipo_caso": "Pendente de decisão do Relator",
+        "destino_consolidado": "Triagem — aguarda decisão do Relator",
+        "prioridade": "Triagem — aguarda decisão do Relator",
+        "minuta_situacao": "Não recuperada no levantamento anterior",
+        "minuta_recuperada": "Não recuperada",
+        "autos_admissibilidade": "Não conferidos no controle de 28/11"
+      }
     },
     {
       "ordem": 223,
@@ -7509,7 +8488,18 @@
       ],
       "pje": null,
       "verEquipe": true,
-      "verRelator": true
+      "verRelator": true,
+      "levantamento_28_11": {
+        "grupo": "D",
+        "grupo_label": "Pendente de decisão do Relator",
+        "certeza": "Pendente de decisão do Relator",
+        "tipo_caso": "Pendente de decisão do Relator",
+        "destino_consolidado": "Triagem — aguarda decisão do Relator",
+        "prioridade": "Triagem — aguarda decisão do Relator",
+        "minuta_situacao": "Não recuperada no levantamento anterior",
+        "minuta_recuperada": "Não recuperada",
+        "autos_admissibilidade": "Não conferidos no controle de 28/11"
+      }
     },
     {
       "ordem": 224,
@@ -7577,7 +8567,18 @@
       ],
       "pje": null,
       "verEquipe": true,
-      "verRelator": true
+      "verRelator": true,
+      "levantamento_28_11": {
+        "grupo": "D",
+        "grupo_label": "Pendente de decisão do Relator",
+        "certeza": "Pendente de decisão do Relator",
+        "tipo_caso": "Pendente de decisão do Relator",
+        "destino_consolidado": "Triagem — aguarda decisão do Relator",
+        "prioridade": "Triagem — aguarda decisão do Relator",
+        "minuta_situacao": "Não recuperada no levantamento anterior",
+        "minuta_recuperada": "Não recuperada",
+        "autos_admissibilidade": "Não conferidos no controle de 28/11"
+      }
     },
     {
       "ordem": 226,
@@ -7645,7 +8646,18 @@
       ],
       "pje": null,
       "verEquipe": true,
-      "verRelator": true
+      "verRelator": true,
+      "levantamento_28_11": {
+        "grupo": "D",
+        "grupo_label": "Pendente de decisão do Relator",
+        "certeza": "Pendente de decisão do Relator",
+        "tipo_caso": "Pendente de decisão do Relator",
+        "destino_consolidado": "Triagem — aguarda decisão do Relator",
+        "prioridade": "Triagem — aguarda decisão do Relator",
+        "minuta_situacao": "Não recuperada no levantamento anterior",
+        "minuta_recuperada": "Não recuperada",
+        "autos_admissibilidade": "Não conferidos no controle de 28/11"
+      }
     },
     {
       "ordem": 228,
@@ -7747,7 +8759,18 @@
       ],
       "pje": null,
       "verEquipe": true,
-      "verRelator": true
+      "verRelator": true,
+      "levantamento_28_11": {
+        "grupo": "D",
+        "grupo_label": "Pendente de decisão do Relator",
+        "certeza": "Pendente de decisão do Relator",
+        "tipo_caso": "Pendente de decisão do Relator",
+        "destino_consolidado": "Triagem — aguarda decisão do Relator",
+        "prioridade": "Triagem — aguarda decisão do Relator",
+        "minuta_situacao": "Não recuperada no levantamento anterior",
+        "minuta_recuperada": "Não recuperada",
+        "autos_admissibilidade": "Não conferidos no controle de 28/11"
+      }
     },
     {
       "ordem": 231,
@@ -7781,7 +8804,18 @@
       ],
       "pje": null,
       "verEquipe": true,
-      "verRelator": true
+      "verRelator": true,
+      "levantamento_28_11": {
+        "grupo": "D",
+        "grupo_label": "Pendente de decisão do Relator",
+        "certeza": "Pendente de decisão do Relator",
+        "tipo_caso": "Pendente de decisão do Relator",
+        "destino_consolidado": "Triagem — aguarda decisão do Relator",
+        "prioridade": "Triagem — aguarda decisão do Relator",
+        "minuta_situacao": "Não recuperada no levantamento anterior",
+        "minuta_recuperada": "Não recuperada",
+        "autos_admissibilidade": "Não conferidos no controle de 28/11"
+      }
     },
     {
       "ordem": 232,
@@ -9257,7 +10291,18 @@
       ],
       "pje": null,
       "verEquipe": true,
-      "verRelator": true
+      "verRelator": true,
+      "levantamento_28_11": {
+        "grupo": "U",
+        "grupo_label": "Urgência não terminativa",
+        "certeza": "Não se aplica — urgente não terminativa",
+        "tipo_caso": "Urgência não terminativa",
+        "destino_consolidado": "Urgência — providência não terminativa; fora da fila de terminativas",
+        "prioridade": "Fora da fila mono terminativa",
+        "minuta_situacao": "Não recuperada no levantamento anterior",
+        "minuta_recuperada": "Não recuperada",
+        "autos_admissibilidade": "Não conferidos no controle de 28/11"
+      }
     },
     {
       "ordem": 282,
@@ -9359,7 +10404,18 @@
       ],
       "pje": null,
       "verEquipe": true,
-      "verRelator": true
+      "verRelator": true,
+      "levantamento_28_11": {
+        "grupo": "SP",
+        "grupo_label": "Série previdenciária · expansão",
+        "certeza": "Em expansão — fora do acervo",
+        "tipo_caso": "Série previdenciária · expansão",
+        "destino_consolidado": "Expansão — fora do acervo; conferir competência, vínculo e admissibilidade",
+        "prioridade": "Expansão — fora do acervo",
+        "minuta_situacao": "Não recuperada no levantamento anterior",
+        "minuta_recuperada": "Não recuperada",
+        "autos_admissibilidade": "Não conferidos no controle de 28/11"
+      }
     },
     {
       "ordem": 285,
@@ -9529,7 +10585,18 @@
       ],
       "pje": null,
       "verEquipe": true,
-      "verRelator": true
+      "verRelator": true,
+      "levantamento_28_11": {
+        "grupo": "SP",
+        "grupo_label": "Série previdenciária · expansão",
+        "certeza": "Em expansão — fora do acervo",
+        "tipo_caso": "Série previdenciária · expansão",
+        "destino_consolidado": "Expansão — fora do acervo; conferir competência, vínculo e admissibilidade",
+        "prioridade": "Expansão — fora do acervo",
+        "minuta_situacao": "Não recuperada no levantamento anterior",
+        "minuta_recuperada": "Não recuperada",
+        "autos_admissibilidade": "Não conferidos no controle de 28/11"
+      }
     },
     {
       "ordem": 290,
@@ -10503,5 +11570,298 @@
       "fila": "EXCLUIR — destino Sessão/Outro",
       "grupo": "sessao"
     }
-  ]
+  ],
+  "consolidacao_28_11": {
+    "fonte": "Consolidacao_Monocraticas_Cognitio_29-11-2026.xlsx",
+    "data_referencia": "28/11/2026",
+    "total": 123,
+    "prioritarios": 67,
+    "outros": 56,
+    "relacao_com_matriz_atual": {
+      "correspondencias_na_fila_ativa": 97,
+      "fora_da_matriz_atual": 26,
+      "fora_da_matriz_prefixos": [
+        "5000674122020",
+        "0014005592014",
+        "5000646442020",
+        "0006790322014",
+        "5000244422020",
+        "5001896492019",
+        "0002553522014",
+        "5000116562019",
+        "5004991482023",
+        "0002403712014",
+        "5000592442021",
+        "5010203262018",
+        "5000084482019",
+        "5000155872018",
+        "5002127712022",
+        "0014423942014",
+        "0014734852014",
+        "0003540112016",
+        "5008801702019",
+        "5000803032023",
+        "0006749362012",
+        "5002725882023",
+        "5002860032023",
+        "5002743122023",
+        "5001942042020",
+        "5002080292024"
+      ]
+    },
+    "grupos": [
+      {
+        "id": "1",
+        "label": "Alta · minuta recuperada",
+        "certeza": "Alta",
+        "destino": "Proposta monocrática prioritária — confirmar nos autos e pela gestão",
+        "minuta": "Recuperada no acervo — não validada nos autos",
+        "minutaRecuperada": "Recuperada",
+        "prioridade": "Fila prioritária mono (67)",
+        "total": 26,
+        "processos": [
+          "5000852532023",
+          "5003181382023",
+          "5006116512023",
+          "5006761812020",
+          "5000567772025",
+          "5000704592025",
+          "5003444702023",
+          "5004026362024",
+          "5005440062023",
+          "5010426372022",
+          "5010438512022",
+          "5010442882022",
+          "5013461342024",
+          "5012801272026",
+          "5025289822024",
+          "5010798152024",
+          "5011624412024",
+          "5000303902026",
+          "5010285342026",
+          "5011109272025",
+          "5000286542026",
+          "5022961142026",
+          "5019962882026",
+          "5010897692026",
+          "5002817192026",
+          "5000765502026"
+        ]
+      },
+      {
+        "id": "2",
+        "label": "Média · minuta recuperada",
+        "certeza": "Média",
+        "destino": "Proposta monocrática prioritária — confirmar nos autos e pela gestão",
+        "minuta": "Recuperada no acervo — não validada nos autos",
+        "minutaRecuperada": "Recuperada",
+        "prioridade": "Fila prioritária mono (67)",
+        "total": 6,
+        "processos": [
+          "5008350402022",
+          "5005209292026",
+          "5032023492024",
+          "5007986632025",
+          "5000187842026",
+          "5026921122025"
+        ]
+      },
+      {
+        "id": "3",
+        "label": "Alta · sem minuta",
+        "certeza": "Alta — sem minuta",
+        "destino": "Proposta monocrática prioritária — confirmar nos autos e pela gestão",
+        "minuta": "Não recuperada no levantamento anterior",
+        "minutaRecuperada": "Não recuperada",
+        "prioridade": "Fila prioritária mono (67)",
+        "total": 35,
+        "processos": [
+          "5009382962026",
+          "5019207642026",
+          "5003042122025",
+          "5001897862023",
+          "5002431652025",
+          "5008033082023",
+          "5005378632023",
+          "5008248812023",
+          "5000139282026",
+          "5000497322026",
+          "5000834322023",
+          "5001098972024",
+          "5001693782019",
+          "5001005512021",
+          "5001467372023",
+          "5001696912023",
+          "5004611252023",
+          "5000496372023",
+          "0009261502016",
+          "0000173712019",
+          "5000269182026",
+          "5001191092024",
+          "5009351762026",
+          "5000096922024",
+          "5000138782023",
+          "5013138922025",
+          "5011486612026",
+          "5000261412026",
+          "5000284842026",
+          "5007201252026",
+          "5008152952025",
+          "5000114602026",
+          "5010327832026",
+          "0000081292024",
+          "5000132362026"
+        ]
+      },
+      {
+        "id": "U",
+        "label": "Urgência não terminativa",
+        "certeza": "Não se aplica — urgente não terminativa",
+        "destino": "Urgência — providência não terminativa; fora da fila de terminativas",
+        "minuta": "Não recuperada no levantamento anterior",
+        "minutaRecuperada": "Não recuperada",
+        "prioridade": "Fora da fila mono terminativa",
+        "total": 5,
+        "processos": [
+          "5000840862026",
+          "5000003312026",
+          "5000005982026",
+          "5030316752026",
+          "5032026382023"
+        ]
+      },
+      {
+        "id": "SP",
+        "label": "Série previdenciária · expansão",
+        "certeza": "Em expansão — fora do acervo",
+        "destino": "Expansão — fora do acervo; conferir competência, vínculo e admissibilidade",
+        "minuta": "Não recuperada no levantamento anterior",
+        "minutaRecuperada": "Não recuperada",
+        "prioridade": "Expansão — fora do acervo",
+        "total": 28,
+        "processos": [
+          "5000674122020",
+          "0014005592014",
+          "5000646442020",
+          "0006790322014",
+          "5000244422020",
+          "5001896492019",
+          "0002553522014",
+          "5000116562019",
+          "5004991482023",
+          "0002403712014",
+          "5000592442021",
+          "5010203262018",
+          "5001955372019",
+          "5000084482019",
+          "5000155872018",
+          "5002127712022",
+          "0014423942014",
+          "0014734852014",
+          "0003540112016",
+          "5008801702019",
+          "5003689182022",
+          "5000803032023",
+          "0006749362012",
+          "5002725882023",
+          "5002860032023",
+          "5002743122023",
+          "5001942042020",
+          "5002080292024"
+        ]
+      },
+      {
+        "id": "D",
+        "label": "Pendente de decisão do Relator",
+        "certeza": "Pendente de decisão do Relator",
+        "destino": "Triagem — aguarda decisão do Relator",
+        "minuta": "Não recuperada no levantamento anterior",
+        "minutaRecuperada": "Não recuperada",
+        "prioridade": "Triagem — aguarda decisão do Relator",
+        "total": 18,
+        "processos": [
+          "5000351492026",
+          "5009274802024",
+          "5009286942024",
+          "5009355292024",
+          "5008824162019",
+          "5000277922026",
+          "5030963072025",
+          "5000009382026",
+          "5000973952025",
+          "5023174202026",
+          "5021382652025",
+          "5003273792024",
+          "5006049622018",
+          "5007702602022",
+          "5008024962026",
+          "5000188692026",
+          "5000029292026",
+          "5003201792026"
+        ]
+      },
+      {
+        "id": "R",
+        "label": "Remessa isolada · confirmar destino",
+        "certeza": "A confirmar — remessa isolada",
+        "destino": "Triagem — confirmar via monocrática ou colegiada",
+        "minuta": "Não recuperada no levantamento anterior",
+        "minutaRecuperada": "Não recuperada",
+        "prioridade": "Triagem — confirmar via monocrática ou colegiada",
+        "total": 5,
+        "processos": [
+          "5005723582025",
+          "5002023592025",
+          "5000726822023",
+          "5000225632025",
+          "5002479242025"
+        ]
+      }
+    ],
+    "grupo_matches": [
+      {
+        "grupo": "1",
+        "total": 26,
+        "naFilaAtual": 26,
+        "foraDaMatriz": 0
+      },
+      {
+        "grupo": "2",
+        "total": 6,
+        "naFilaAtual": 6,
+        "foraDaMatriz": 0
+      },
+      {
+        "grupo": "3",
+        "total": 35,
+        "naFilaAtual": 35,
+        "foraDaMatriz": 0
+      },
+      {
+        "grupo": "U",
+        "total": 5,
+        "naFilaAtual": 5,
+        "foraDaMatriz": 0
+      },
+      {
+        "grupo": "SP",
+        "total": 28,
+        "naFilaAtual": 2,
+        "foraDaMatriz": 26
+      },
+      {
+        "grupo": "D",
+        "total": 18,
+        "naFilaAtual": 18,
+        "foraDaMatriz": 0
+      },
+      {
+        "grupo": "R",
+        "total": 5,
+        "naFilaAtual": 5,
+        "foraDaMatriz": 0
+      }
+    ],
+    "nota": "Levantamento histórico separado da matriz de 29/11. Minutas recuperadas não foram validadas nos autos; admissibilidade e extração integral não conferidas no controle de 28/11. Não altera destino, minuta ou ficha atual."
+  }
 }
