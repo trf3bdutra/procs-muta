@@ -95,6 +95,9 @@ test('aba Monocráticas reproduz a fila ativa e preserva os 22 destinos colegiad
  assert.equal(base.filter(x=>x.monoMinuta==='COM').length,48);
  assert.equal(base.filter(x=>x.monoMinuta==='SEM').length,225);
  assert.equal(base.filter(x=>x.monoMinuta==='PJE').length,7);
+ assert.ok(lote.itens.every(x=>x.verEquipe===true&&x.verRelator===true));
+ assert.equal(lote.resumo.pronto.Sim,138);
+ assert.equal(lote.resumo.pronto.Não,142);
 });
 test('Prontuário de Monocráticas distingue extração do inteiro teor e análise dos autos',()=>{
  assert.match(html,/acervo\/lotes\/monocraticas-planilha\.json/);
@@ -104,6 +107,9 @@ test('Prontuário de Monocráticas distingue extração do inteiro teor e análi
  assert.match(html,/Registro de conferência na ficha/);
  assert.match(html,/Indicação atual para monocrática/);
  assert.match(html,/reconferência atual pendente/);
+ assert.match(html,/data-cog-mono-pronto/);
+ assert.match(html,/prontos para julgar/);
+ assert.match(html,/fila com ressalva/);
 });
 test('todos os scripts inline têm sintaxe válida',()=>{
  for(const [,attrs,code] of html.matchAll(/<script\b([^>]*)>([\s\S]*?)<\/script>/gi)){
