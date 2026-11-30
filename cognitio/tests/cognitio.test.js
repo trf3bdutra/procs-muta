@@ -72,7 +72,10 @@ test('aba Monocráticas oferece filtros independentes de certeza e situação da
  assert.equal(minuta({minuta:'Sim'}),'COM');
  assert.equal(minuta({minuta:'No PJe'}),'PJE');
  assert.equal(minuta({minuta:false}),'SEM');
- assert.match(html,/if\(COG==='mono'&&z\)return z\.it\.tipo_caso/);
+ assert.match(html,/if\(COG==='mono'&&z\)return z\.it\.bloco\|\|z\.it\.tipo_caso/);
+ assert.match(html,/Fonte: matriz de/);
+ assert.match(html,/correspondentes=COG==='mono'&&full/);
+ assert.match(html,/nf\(correspondentes\)\+' de '\+nf\(total\)/);
  assert.match(html,/cog_mono_cert/);
  assert.match(html,/cog_mono_minuta/);
 });
