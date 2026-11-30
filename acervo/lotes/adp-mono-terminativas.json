@@ -22133,6 +22133,39 @@
    "ajustes": [],
    "pendencias": [],
    "minuta": true
+  },
+  {
+   "sessao": "",
+   "item": 271,
+   "processo": "5006438-76.2020.4.03.6000",
+   "recurso": "Apelação cível",
+   "partes": "",
+   "exequente": "",
+   "executado": "",
+   "assunto": "Produção antecipada de prova · apelação intempestiva",
+   "assunto_detalhado": "",
+   "grupo": "t12",
+   "tipo_caso": "Produção antecipada de prova pericial · ANAC e Estado de MS · honorários por resistência",
+   "resultado": "Ato a proferir: decisão monocrática de não conhecimento da apelação (intempestiva: publicação dos embargos de declaração em 10/12/2024, data limite 30/01/2025, juntada 19/02/2025)",
+   "modelo": "",
+   "variacoes": [
+    "MONO",
+    "PJE"
+   ],
+   "observacao": "Minutada em 30/11/2026 para lançamento no PJe (pedido do dutra).",
+   "peculiaridades": "",
+   "peculiaridades_relator": "",
+   "orientacao": "",
+   "equipe": {
+    "minuta": "",
+    "correcao": "",
+    "situacao": "A minutar"
+   },
+   "mpf": "",
+   "triagem": {},
+   "ajustes": [],
+   "pendencias": [],
+   "minuta": true
   }
  ]
 }
