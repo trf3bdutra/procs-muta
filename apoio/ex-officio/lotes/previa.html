@@ -546,7 +546,7 @@ function linha(x,cheio){
     if(fontes.length>1)tags.push(['in','Minuta em '+fontes.length+' coleções']);else if(z&&z.compart)tags.push(['in','Minuta em '+z.titulo]);
     if(!String(x.servidor||'').trim())tags.push(['cr','Sem minutante']);
     const txt={minutar:'a minutar',minutada:x.dataMinuta?'minutada '+brc(x.dataMinuta):'minutada',corrigida:'revisada '+brc(x.dataCorrecao),liberada:'para assinatura '+brc(x.dataLiberacao),assinada:x.dataAssinatura?'assinada '+brc(x.dataAssinatura):pub?'publicada '+brc(pub.d):'assinada'}[etapa];
-    return {x,z,it,c,fontes,item:Number(x.item)||0,etapa,passos:[m,co,li,as],tags,nivel,txt,retido:false,cheio:false,fi,pub,mono:true,meu:souEu(x.corretor)};
+    return {x,z,it,c,fontes,item:Number(x.item)||0,etapa,passos:[m,co,li,as],tags,nivel,txt,retido:false,cheio:false,fi,pub,mono:true,meu:souEu(x.corretor),minha:souEu(x.servidor)};
   }
   const retido=/retirad|adiad/i.test(c.intercorTipo||'');
   /* a versão final não é etapa: é o indicador da fase liberada (só nas minhas correções) */
@@ -572,11 +572,13 @@ function linha(x,cheio){
   }
   const txt={minutar:'a minutar',minutada:x.dataMinuta?'minutada '+brc(x.dataMinuta):'minutada',corrigida:'corrigida '+brc(x.dataCorrecao),pje:'no PJe '+brc(it&&it.pje&&it.pje.em),liberada:'liberada '+brc(x.dataLiberacao)+(cheio?(fi?' · versão final ✓'+(pub?' (Ementário)':''):' · sem versão final'):''),retido:'fora da sessão'}[etapa];
   return {x,z,it,c,fontes,item:Number(x.item)||0,etapa,passos,tags,nivel,txt,retido,cheio,fi,pub,
-    meu:souEu(x.corretor)};
+    meu:souEu(x.corretor),minha:souEu(x.servidor)};
 }
 /* o corretor pode ser dupla ("Bruno/Alex"): basta um dos nomes ser o do login (nome inteiro ou o primeiro nome) */
 function souEu(v){const u=sem(S.usuario);if(!u)return false;return sem(v).split(/[\/,;]|\s+e\s+/).map(s=>s.trim()).some(s=>s&&(s===u||s===u.split(' ')[0]||s.split(' ')[0]===u))}
-function escopo(){return S.linhas.filter(r=>S.vista==='todos'||r.meu)}
+function escopo(){return S.linhas.filter(r=>S.vista==='todos'||(S.vista==='minutas'?r.minha:r.meu))}
+/* recorte sem processos do usuário cai no outro recorte dele (correções ou minutas) ou em toda a pauta */
+function ajVista(){if(S.vista==='todos')return;const tem=k=>S.linhas.some(r=>r[k]);if(tem(S.vista==='minutas'?'minha':'meu'))return;S.vista=tem('meu')?'meus':tem('minha')?'minutas':'todos'}
 function filtradas(){
   const q=sem(S.q);
   return escopo().filter(r=>{
@@ -640,7 +642,7 @@ async function carregarMono(k){
   S.itens=(D.itens||[]).filter(x=>tipoMono(x)===k).map(x=>Object.assign({},x,{_mono:true,item:x.item||''}));
   try{const V=await get('/api/painel?lote=1&matriz='+k+MODO());const mx=V&&V.matriz;if(mx)S.mxSes={grupos:mx.grupos||[],colunas:mx.colunas||[],itens:mx.itens||{},em:mx.atualizado_em,por:mx.por}}catch(e){}
   S.linhas=S.itens.map(x=>linha(x));
-  if(!S.linhas.some(r=>r.meu))S.vista='todos';
+  ajVista();
   const eu=$('#eu');if(S.usuario){eu.hidden=false;eu.textContent='★ '+S.usuario}
   render();
   indiceAvulsas(true).catch(()=>{});
@@ -659,7 +661,7 @@ async function carregarLote(id,ses){
   S.itens=(l.itens||[]).map(it=>{S.por[it.processo]={lote:l.id,titulo:S.colTit,it};const e=it.equipe||{},d=e.datas||{};
     return P[it.processo]||{cnj:it.processo,item:it.item!=null?String(it.item):'',classe:it.recurso||'',assunto:it.assunto||'',partes:it.partes||'',servidor:e.minuta||'',corretor:e.correcao||'',dataMinuta:d.minuta||'',dataCorrecao:d.correcao||'',dataLiberacao:d.liberacao||'',dataAssinatura:d.assinatura||'',ctl:{tipoAto:dec?(it.ato||(it.triagem||{}).ato||MONO[dec]):''},_mono:!!dec}});
   S.linhas=S.itens.map(x=>linha(x));
-  if(!S.linhas.some(r=>r.meu))S.vista='todos';
+  ajVista();
   const eu=$('#eu');if(S.usuario){eu.hidden=false;eu.textContent='★ '+S.usuario}
   const pp=params.get('processo'), ra=pp&&S.linhas.find(r=>r.x.cnj.startsWith(pp));if(ra)S.aberto=ra.x.cnj;
   render();
@@ -679,7 +681,7 @@ async function carregarSessao(){
   R.forEach((r,k)=>{if(!r||!r.lote)return;const l=r.lote;S.lotes[l.id]=l;(l.itens||[]).forEach(it=>{if(it.sessao&&it.sessao!==S.data)return;const ant=S.por[it.processo];if(!ant||(!ant.it.minuta&&it.minuta))S.por[it.processo]={lote:l.id,titulo:l.titulo||l.id,it}})});
   S.itens=(P.itens||[]);
   S.linhas=S.itens.map(x=>linha(x));
-  if(!S.linhas.some(r=>r.meu))S.vista='todos';
+  ajVista();
   const eu=$('#eu');if(S.usuario){eu.hidden=false;eu.textContent='★ '+S.usuario}
   S.aberto=params.get('processo')&&S.linhas.some(r=>r.x.cnj.startsWith(params.get('processo')))?S.linhas.find(r=>r.x.cnj.startsWith(params.get('processo'))).x.cnj:S.aberto;
   if(params.get('item')){const ri=S.linhas.find(r=>String(r.x.item)===params.get('item'));if(ri){S.aberto=ri.x.cnj;params.set('processo',ri.x.cnj.slice(0,10))}}
@@ -745,8 +747,9 @@ function render(){
     <div class="box">
      <div class="met fl" style="grid-template-columns:repeat(${etapas().length},minmax(0,1fr))" role="group" aria-label="Etapas e fila de cada uma">${etapas().map(e=>colEtapa(e,esc0)).join('')}</div>
      <div class="ph">
-      <span class="seg" role="group" aria-label="Recorte"><button type="button" data-vista="meus" aria-pressed="${S.vista==='meus'}"${meus?'':' disabled'}>Minhas correções</button><button type="button" data-vista="todos" aria-pressed="${S.vista==='todos'}">${S.mono||S.loteSel?'Toda a coleção':'Toda a pauta'}</button></span>
+      <span class="seg" role="group" aria-label="Recorte"><button type="button" data-vista="meus" aria-pressed="${S.vista==='meus'}"${meus?'':' disabled'}>Minhas correções</button><button type="button" data-vista="minutas" aria-pressed="${S.vista==='minutas'}"${S.linhas.some(r=>r.minha)?'':' disabled'}>Minhas minutas</button><button type="button" data-vista="todos" aria-pressed="${S.vista==='todos'}">${S.mono||S.loteSel?'Toda a coleção':'Toda a pauta'}</button></span>
       <label class="bq"><span class="sr">Buscar</span><input type="search" id="q" placeholder="item, processo, parte ou assunto" value="${esc(S.q)}"></label>
+      <button type="button" class="b" data-xls title="Baixa uma planilha do Excel com as pendências dos processos em tela (recorte, busca e etapa escolhidos)">⬇ Excel das pendências</button>
       <span class="fora">Fora do fluxo: <button type="button" class="b" data-fo="retido" aria-pressed="${S.fora==='retido'}">Retirados <i>${n('retido')}</i></button>${S.etapa||S.fora||S.q?`<button type="button" class="b" id="limpa">× Limpar filtros</button>`:''}</span>
      </div>
     </div>
@@ -754,7 +757,7 @@ function render(){
 
    ${matrizHtml(esc0)}
 
-   <section class="sec" id="procs"><div class="shd"><div><p class="k">03 / Lista</p><h2>Processos <em class="it">${S.etapa?esc((etapas().find(e=>e[0]===S.etapa)||[])[2]):S.fora==='retido'?'retirados':S.fora==='minutar'?'sem minuta':'da '+(S.vista==='meus'?'correção':S.loteSel||S.mono?'coleção':'sessão')}.</em></h2><p class="d">${lst.length} de ${esc0.length}, por etapa e na ordem ${S.mono?'de registro':'da pauta'}. A barra mostra as etapas; a vazada com contorno é a etapa pulada.</p></div>
+   <section class="sec" id="procs"><div class="shd"><div><p class="k">03 / Lista</p><h2>Processos <em class="it">${S.etapa?esc((etapas().find(e=>e[0]===S.etapa)||[])[2]):S.fora==='retido'?'retirados':S.fora==='minutar'?'sem minuta':'da '+(S.vista==='meus'?'correção':S.vista==='minutas'?'minuta':S.loteSel||S.mono?'coleção':'sessão')}.</em></h2><p class="d">${lst.length} de ${esc0.length}, por etapa e na ordem ${S.mono?'de registro':'da pauta'}. A barra mostra as etapas; a vazada com contorno é a etapa pulada.</p></div>
      <span class="seg pil" role="group" aria-label="Exibição da lista"><button type="button" id="abre-t" aria-pressed="${!S.fechados.size}" title="Expandir todos os grupos">Expandir</button><button type="button" id="fecha-t" aria-pressed="${S.fechados.size>=etapas().length}" title="Recolher todos os grupos">Recolher</button><i class="sep" aria-hidden="true"></i><button type="button" id="mn-t" aria-pressed="${minTodas(lst)}" title="Mostrar, abaixo de cada processo, a minuta vigente no Cortex">${minTodas(lst)?'Fechar minutas':'Abrir todas as minutas'}</button></span></div>
     <div class="box"><div class="tw"><table class="tb">
      <thead><tr><th scope="col">${comItem()?'Item':'<span class="sr">Item</span>'}</th><th scope="col">Processo</th><th scope="col">Minuta</th><th scope="col">Correção</th><th scope="col">Etapas</th><th scope="col">Alertas</th><th scope="col"><span class="sr">Abrir</span></th></tr></thead>
@@ -786,8 +789,8 @@ function renderMesa(){
   const esc0=escopo(), lst=filtradas(), n=k=>conta(esc0,k), meus=S.linhas.filter(r=>r.meu).length, alertas=esc0.filter(r=>r.nivel).length;
   const aba=S.aba==='matriz'?'matriz':'lista';
   const ctx=S.mono?'Coleção de decisões · '+esc(MONO[S.mono])+(S.loteSel?' · '+esc(S.colTit):''):S.loteSel?(S.loteSes?'Pauta de '+br(S.loteSes)+' · '+esc(S.colTit):esc(ROT_COL[S.colTipo]||'Coleção')+' · '+esc(S.colTit)):'Coleção de pauta · sessão de '+br(S.data);
-  const titulo=S.vista==='meus'?'Minhas <em class="it">correções.</em>':(S.loteSel||S.mono?'Toda a <em class="it">coleção.</em>':'Toda a <em class="it">pauta.</em>');
-  const sub=S.etapa?esc((etapas().find(e=>e[0]===S.etapa)||[])[2]):S.fora==='retido'?'retirados':'da '+(S.vista==='meus'?'correção':S.loteSel||S.mono?'coleção':'sessão');
+  const titulo=S.vista==='meus'?'Minhas <em class="it">correções.</em>':S.vista==='minutas'?'Minhas <em class="it">minutas.</em>':(S.loteSel||S.mono?'Toda a <em class="it">coleção.</em>':'Toda a <em class="it">pauta.</em>');
+  const sub=S.etapa?esc((etapas().find(e=>e[0]===S.etapa)||[])[2]):S.fora==='retido'?'retirados':'da '+(S.vista==='meus'?'correção':S.vista==='minutas'?'minuta':S.loteSel||S.mono?'coleção':'sessão');
   const mini=!!S.latMin, rotAt=(S.linhas.find(r=>r.x.cnj===S.aberto)||{x:{}}).x;
   $('#app').innerHTML=`<div class="mesa${S.aberto?' com-proc':''}${mini?' lat-min':''}">
   <nav class="lx-sub ms-lat" aria-label="Coleções, seções e etapas">
@@ -821,8 +824,9 @@ function renderMesa(){
    </header>
    <nav class="ms-reg" style="--n:${etapas().length+(S.mono?0:1)}" aria-label="Etapas: filtram a lista e a matriz">${etapas().map(e=>regua(e,esc0)).join('')}${S.mono?'':`<button type="button" class="ms-et fora${n('retido')?'':' zero'}" data-fo="retido" aria-pressed="${S.fora==='retido'}" title="Processos retirados ou adiados"><span class="n">fora</span><span class="r">Retirados</span><b>${n('retido')}</b><span class="a">Fora do fluxo</span><small>retirados ou adiados</small></button>`}</nav>
    <div class="ms-bar">
-    <span class="seg" role="group" aria-label="Recorte"><button type="button" data-vista="meus" aria-pressed="${S.vista==='meus'}"${meus?'':' disabled'}>Minhas correções</button><button type="button" data-vista="todos" aria-pressed="${S.vista==='todos'}">${S.mono||S.loteSel?'Toda a coleção':'Toda a pauta'}</button></span>
+    <span class="seg" role="group" aria-label="Recorte"><button type="button" data-vista="meus" aria-pressed="${S.vista==='meus'}"${meus?'':' disabled'}>Minhas correções</button><button type="button" data-vista="minutas" aria-pressed="${S.vista==='minutas'}"${S.linhas.some(r=>r.minha)?'':' disabled'}>Minhas minutas</button><button type="button" data-vista="todos" aria-pressed="${S.vista==='todos'}">${S.mono||S.loteSel?'Toda a coleção':'Toda a pauta'}</button></span>
     <label class="bq"><span class="sr">Buscar</span><input type="search" id="q" placeholder="item, processo, parte ou assunto" value="${esc(S.q)}"></label>
+    <button type="button" class="b" data-xls title="Baixa uma planilha do Excel com as pendências dos processos em tela (recorte, busca e etapa escolhidos)">⬇ Excel das pendências</button>
     ${S.etapa||S.fora||S.q?`<button type="button" class="b" id="limpa">× Limpar filtros</button>`:''}
     <span class="sp"></span>
     <span class="seg ms-abas" role="tablist" aria-label="Lista ou matriz"><button type="button" role="tab" data-aba="lista" aria-pressed="${aba==='lista'}" aria-selected="${aba==='lista'}">Lista <small>${lst.length}</small></button><button type="button" role="tab" data-aba="matriz" aria-pressed="${aba==='matriz'}" aria-selected="${aba==='matriz'}">Matriz</button></span>
@@ -1032,6 +1036,43 @@ function colEtapa([k,r,t,d],base){
 /* prioridade do acervo vem como Sim/Não */
 const priLegal=x=>{const v=String((x.acervo||{}).prioridade||'').trim();return !!v&&!/^n[ãa]o$/i.test(v)};
 const c_=x=>x.ctl||{}, ca_=x=>(c_(x).cartao)||{};
+/* Excel das pendências do que está em tela (recorte, busca e etapa): .xlsx montado aqui mesmo (zip sem compressão) */
+const XCRC=(()=>{const t=new Uint32Array(256);for(let n=0;n<256;n++){let c=n;for(let k=0;k<8;k++)c=c&1?0xEDB88320^(c>>>1):c>>>1;t[n]=c>>>0}return t})();
+function xCrc(u){let c=0xFFFFFFFF;for(let i=0;i<u.length;i++)c=XCRC[(c^u[i])&255]^(c>>>8);return (c^0xFFFFFFFF)>>>0}
+function xZip(fs){const te=new TextEncoder(),parts=[],cen=[];let off=0;
+  const u16=n=>[n&255,(n>>8)&255],u32=n=>[n&255,(n>>8)&255,(n>>16)&255,(n>>>24)&255];
+  fs.forEach(([nm,tx])=>{const d=te.encode(tx),n=te.encode(nm),c=xCrc(d);
+    const h=new Uint8Array([0x50,0x4b,3,4,...u16(20),...u16(0x800),...u16(0),...u16(0),...u16(0x21),...u32(c),...u32(d.length),...u32(d.length),...u16(n.length),...u16(0)]);
+    parts.push(h,n,d);cen.push(new Uint8Array([0x50,0x4b,1,2,...u16(20),...u16(20),...u16(0x800),...u16(0),...u16(0),...u16(0x21),...u32(c),...u32(d.length),...u32(d.length),...u16(n.length),...u16(0),...u16(0),...u16(0),...u16(0),...u32(0),...u32(off)]),n);off+=h.length+n.length+d.length});
+  const cl=cen.reduce((a,b)=>a+b.length,0);
+  return new Blob([...parts,...cen,new Uint8Array([0x50,0x4b,5,6,0,0,0,0,...u16(fs.length),...u16(fs.length),...u32(cl),...u32(off),0,0])],{type:'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet'});
+}
+function xlsx(cab,rows,larg){const xe=v=>String(v??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c])).replace(/[\x00-\x08\x0b\x0c\x0e-\x1f]/g,'');
+  const col=i=>{let s='';i++;while(i){const m=(i-1)%26;s=String.fromCharCode(65+m)+s;i=(i-m-1)/26}return s};
+  const lin=(r,j,st)=>`<row r="${j}">${r.map((v,i)=>`<c r="${col(i)}${j}" t="inlineStr" s="${st}"><is><t xml:space="preserve">${xe(v)}</t></is></c>`).join('')}</row>`;
+  const ref='A1:'+col(cab.length-1)+(rows.length+1);
+  const sh=`<?xml version="1.0" encoding="UTF-8" standalone="yes"?><worksheet xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main"><sheetViews><sheetView workbookViewId="0"><pane ySplit="1" topLeftCell="A2" activePane="bottomLeft" state="frozen"/></sheetView></sheetViews><cols>${larg.map((w,i)=>`<col min="${i+1}" max="${i+1}" width="${w}" customWidth="1"/>`).join('')}</cols><sheetData>${lin(cab,1,1)}${rows.map((r,k)=>lin(r,k+2,2)).join('')}</sheetData><autoFilter ref="${ref}"/></worksheet>`;
+  const X='<?xml version="1.0" encoding="UTF-8" standalone="yes"?>',NS='http://schemas.openxmlformats.org/';
+  return xZip([['[Content_Types].xml',X+`<Types xmlns="${NS}package/2006/content-types"><Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/><Default Extension="xml" ContentType="application/xml"/><Override PartName="/xl/workbook.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.sheet.main+xml"/><Override PartName="/xl/worksheets/sheet1.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.worksheet+xml"/><Override PartName="/xl/styles.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.styles+xml"/></Types>`],
+    ['_rels/.rels',X+`<Relationships xmlns="${NS}package/2006/relationships"><Relationship Id="rId1" Type="${NS}officeDocument/2006/relationships/officeDocument" Target="xl/workbook.xml"/></Relationships>`],
+    ['xl/workbook.xml',X+`<workbook xmlns="${NS}spreadsheetml/2006/main" xmlns:r="${NS}officeDocument/2006/relationships"><sheets><sheet name="Pendências" sheetId="1" r:id="rId1"/></sheets><definedNames><definedName name="_xlnm._FilterDatabase" localSheetId="0" hidden="1">'Pendências'!$A$1:$${col(cab.length-1)}$${rows.length+1}</definedName></definedNames></workbook>`],
+    ['xl/_rels/workbook.xml.rels',X+`<Relationships xmlns="${NS}package/2006/relationships"><Relationship Id="rId1" Type="${NS}officeDocument/2006/relationships/worksheet" Target="worksheets/sheet1.xml"/><Relationship Id="rId2" Type="${NS}officeDocument/2006/relationships/styles" Target="styles.xml"/></Relationships>`],
+    ['xl/styles.xml',X+`<styleSheet xmlns="${NS}spreadsheetml/2006/main"><fonts count="2"><font><sz val="10"/><name val="Arial"/></font><font><b/><sz val="10"/><name val="Arial"/></font></fonts><fills count="3"><fill><patternFill patternType="none"/></fill><fill><patternFill patternType="gray125"/></fill><fill><patternFill patternType="solid"><fgColor rgb="FFE8E2D0"/></patternFill></fill></fills><borders count="2"><border/><border><left style="thin"><color rgb="FFC8C0AA"/></left><right style="thin"><color rgb="FFC8C0AA"/></right><top style="thin"><color rgb="FFC8C0AA"/></top><bottom style="thin"><color rgb="FFC8C0AA"/></bottom></border></borders><cellStyleXfs count="1"><xf/></cellStyleXfs><cellXfs count="3"><xf/><xf fontId="1" fillId="2" borderId="1" applyFont="1" applyFill="1" applyBorder="1" applyAlignment="1"><alignment vertical="center" wrapText="1"/></xf><xf borderId="1" applyBorder="1" applyAlignment="1"><alignment vertical="top" wrapText="1"/></xf></cellXfs><cellStyles count="1"><cellStyle name="Normal" xfId="0" builtinId="0"/></cellStyles></styleSheet>`],
+    ['xl/worksheets/sheet1.xml',sh]]);
+}
+function xlsPendencias(){
+  const lst=filtradas(),pd=p=>typeof p==='string'?p:(p&&(p.desc||p.texto))||'';
+  const cab=['Item','Processo','Classe','Assunto','Partes','Minutante','Corretor','Etapa','Pendências da minuta','Pendências [VALIDAR] da ficha','Alertas'];
+  const rows=lst.map(r=>{const x=r.x,it=r.it||{};
+    const pm=(Array.isArray(it.pendencias)?it.pendencias:[]).map(pd).filter(Boolean);
+    const pf=(ca_(x).pendencias||[]).filter(q=>q&&!q.ok).map(pd).filter(Boolean);
+    const al=(r.tags||[]).filter(t=>t[0]==='al'||t[0]==='cr').map(t=>t[1]);
+    return [x.item||'',x.cnj,x.classe||'',x.assunto||'',x.partes||'',x.servidor||'',x.corretor||'',r.txt||r.etapa,pm.map((p,k)=>(pm.length>1?(k+1)+'. ':'')+p).join('\n'),pf.join('\n'),al.join('\n')]});
+  const rec=S.vista==='meus'?'minhas-correcoes':S.vista==='minutas'?'minhas-minutas':'todos';
+  const base=(S.mono?'decisoes-'+S.mono:S.loteSel?'colecao-'+S.loteSel:'pauta-'+S.data)+'-'+rec+(S.etapa?'-'+S.etapa:'')+(S.fora?'-'+S.fora:'')+(S.q?'-busca':'');
+  const a=document.createElement('a');a.href=URL.createObjectURL(xlsx(cab,rows,[6,27,22,30,34,14,14,18,60,50,30]));a.download='pendencias-'+base.replace(/[^\w.-]+/g,'-')+'.xlsx';
+  document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);document.body.removeChild(a)},2000);
+}
 const NAO1={ED:'ED',AgInt:'AgInt',JR:'JR','Embargos de Declaração':'ED','Agravo Interno':'AgInt','Juízo de Retratação':'JR'};
 const TIPO={'Decisão monocrática (art. 932)':'932','Decisão de urgência':'Urg','Despacho':'Desp','Decisão de admissibilidade':'Adm','Juízo de retratação':'JR','Homologação / extinção':'Hom','Outra':'Outra','Apelação':'Ap','Embargos de Declaração':'ED','Remessa Necessária':'Rem','Agravo Interno':'AgInt','Agravo de Instrumento':'AI','Juízo de Retratação':'JR'};
 const FIXOS=[
@@ -1364,6 +1405,7 @@ function ligar(){
   $$('[data-et]').forEach(b=>b.onclick=()=>{const k=b.dataset.et;S.etapa=S.etapa===k?'':k;S.fora='';render();ir('procs')});
   $$('[data-fo]').forEach(b=>b.onclick=()=>{const k=b.dataset.fo;S.fora=S.fora===k?'':k;S.etapa='';render();ir('procs')});
   $$('[data-vista]').forEach(b=>b.onclick=()=>{S.vista=b.dataset.vista;render()});
+  $$('[data-xls]').forEach(b=>b.onclick=()=>xlsPendencias());
   const l=$('#limpa');if(l)l.onclick=()=>{S.etapa='';S.fora='';S.q='';render()};
   const q=$('#q');if(q){q.oninput=()=>{S.q=q.value;clearTimeout(q._t);q._t=setTimeout(()=>{const p=q.selectionStart;render();const n=$('#q');n.focus();n.setSelectionRange(p,p)},250)}}
   $$('[data-abre]').forEach(b=>b.onclick=e=>{e.stopPropagation();abre(b.dataset.abre)});
