@@ -5,13 +5,14 @@
  "processo": "5007279-32.2024.4.03.6000",
  "sessao": "2026-12-07",
  "item": 61,
- "origem": "Atualizada em 30/11/2026 ao texto vigente dos acórdãos de 28,86% de 14/11 e 30/11/2026: acrescentado o parágrafo de 14/11 e 30/11 sobre a ausência do termo de acordo (art. 6º × art. 7º das MPs; Temas 550 e 1.102/STJ). Relatório sem alteração.",
+ "origem": "Revisão contra os autos em 30/11/2026: relatados os memoriais da União de 20/11/2026 (ID 413829765); a prescrição neles reiterada fica prejudicada junto com a das contrarrazões.",
  "atualizado_em": "2026-11-30",
  "secoes": {
   "relatorio": [
    "Trata-se de apelação à sentença (ID 399536868) que, em cumprimento de sentença proferida na ACP 0005019-15.1997.4.03.6000 para incorporação, a partir de janeiro de 1993, do reajuste de 28,86% (Leis 8.622/1993 e 8.627/1993) às remunerações de servidores públicos civis federais, ativos, inativos e pensionistas, extinguiu a execução, com fundamento no artigo 924, II, do CPC, por considerar integralmente quitado o débito relativo às diferenças de 28,86% mediante acordo e pagamentos administrativos comprovados nas fichas financeiras, com condenação da parte exequente em honorários advocatícios de 10% sobre o valor executado, suspensa a exigibilidade em razão da gratuidade de justiça.",
    "Apelou a parte exequente (ID 399536869), alegando, em suma, que: (1) não foi apresentado instrumento de acordo administrativo assinado e homologado judicialmente, de modo que a existência da avença não poderia ser presumida apenas a partir dos registros de pagamento; (2) conforme o Tema 1.102 do STJ, fichas financeiras ou documentos do SIAPE somente poderiam comprovar a transação para acordos posteriores à vigência da MP 1.962-33/2000; e (3) os valores pagos deveriam ser abatidos do crédito, com prosseguimento da execução para apuração de eventual saldo.",
    "Houve contrarrazões pela União (ID 399536871), pugnando pela manutenção da sentença e suscitando, entre outros fundamentos, a ausência de legitimidade da exequente, a prescrição da pretensão executória e a necessidade de suspensão do feito em razão da afetação do Tema Repetitivo 1.433 do STJ.",
+   "A União apresentou memoriais (ID 413829765), requerendo o desprovimento da apelação e, subsidiariamente, o reconhecimento da prescrição da pretensão executória.",
    "É o relatório."
   ],
   "voto": [
@@ -41,7 +42,7 @@
    "Na espécie, a existência de fichas financeiras com registro de pagamento de diferenças decorrentes da vantagem de 28,86% - rubrica \"VANTAGEM ADMINIST. 28.86%-APOS\", com registros de pagamentos administrativos entre 1999 e 2005, faz presumir, em favor da Administração Pública, que houve composição administrativa regular entre as partes, sendo ônus do administrado demonstrar a eventual ilegalidade da conduta administrativa, o que não se verificou.",
    "Não se podendo presumir ilegalidade nem que pagamentos administrativos tenham sido realizados por mera liberdade da administração, privilegiando interesses privados em detrimento do interesse público, fato grave que pode gerar responsabilidade não apenas administrativa como criminal, o que resta a considerar, na espécie, é que a prova produzida ampara a conclusão no sentido de que a parte exequente aderiu à composição administrativa para satisfação do direito, obstando, consequentemente, o exercício da pretensão deduzida no cumprimento individual da sentença coletiva, a que se refere a ação civil pública ajuizada pelo Ministério Público Federal.",
    "Ressalte-se que a ausência de juntada do termo de acordo não altera tal conclusão, pois, inexistente litígio judicial ao tempo da avença, não incide o artigo 7º da série de medidas provisórias, que exige homologação judicial da transação e prevê sua comprovação por documentos do SIAPE em caso de extravio do instrumento, regime ao qual se refere a tese I do Tema 1.102/STJ. Para o acordo individual do artigo 6º, sujeito ao Tema 550/STJ, o registro de pagamentos de parcelas da vantagem específica nas fichas financeiras basta para comprová-lo, conforme exposto. Pela mesma razão, a invocação do Tema 1.102/STJ na apelação não infirma a solução adotada, por não demonstrado, na espécie, o pressuposto de litígio judicial prévio.",
-   "Afigura-se, pois, correta a solução dada na origem, prejudicada, assim, a discussão da prescrição aventada em contrarrazões.",
+   "Afigura-se, pois, correta a solução dada na origem, prejudicada, assim, a discussão da prescrição aventada em contrarrazões e em memoriais.",
    "Pela sucumbência recursal, a parte exequente deve suportar condenação adicional (artigo 85, § 11, do CPC), no equivalente a 1%, à sucumbência fixada na sentença pelo decaimento na instância de §",
    "Ante o exposto, nego provimento à apelação.",
    "É como voto."
@@ -69,8 +70,8 @@
    "Negou provimento à apelação."
   ]
  },
- "vigente": "v2",
- "rotulo": "Atualizada ao texto de 14/11 e 30/11",
+ "vigente": "v4",
+ "rotulo": "Revisão de 30/11/2026",
  "registrado_por": "Claude",
  "padrao": "",
  "edicoes_na_versao": 0,
@@ -96,6 +97,32 @@
    "origem": "Atualizada em 30/11/2026 ao texto vigente dos acórdãos de 28,86% de 14/11 e 30/11/2026: acrescentado o parágrafo de 14/11 e 30/11 sobre a ausência do termo de acordo (art. 6º × art. 7º das MPs; Temas 550 e 1.102/STJ). Relatório sem alteração.",
    "paragrafos": {
     "relatorio": 4,
+    "voto": 30,
+    "ementa": 17,
+    "acordao": 1
+   }
+  },
+  {
+   "id": "v3",
+   "rotulo": "Revisão de 30/11/2026",
+   "por": "Claude",
+   "em": "2026-11-30",
+   "origem": "Revisão contra os autos em 30/11/2026: relatados os memoriais da União de 20/11/2026 (ID 413829765) e declarado prejudicado o pedido subsidiário de prescrição, mantida a extinção.",
+   "paragrafos": {
+    "relatorio": 5,
+    "voto": 31,
+    "ementa": 17,
+    "acordao": 1
+   }
+  },
+  {
+   "id": "v4",
+   "rotulo": "Revisão de 30/11/2026",
+   "por": "Claude",
+   "em": "2026-11-30",
+   "origem": "Revisão contra os autos em 30/11/2026: relatados os memoriais da União de 20/11/2026 (ID 413829765); a prescrição neles reiterada fica prejudicada junto com a das contrarrazões.",
+   "paragrafos": {
+    "relatorio": 5,
     "voto": 30,
     "ementa": 17,
     "acordao": 1

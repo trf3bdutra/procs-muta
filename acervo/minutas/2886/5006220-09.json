@@ -5,13 +5,14 @@
  "processo": "5006220-09.2024.4.03.6000",
  "sessao": "2026-12-07",
  "item": 55,
- "origem": "Minuta da LIA conferida no gabinete (lotes de 17 e 18/11/2026)",
- "atualizado_em": "2026-11-18",
+ "origem": "Revisão contra os autos em 30/11/2026: relatados os memoriais da União de 20/11/2026 (ID 413828674) e declarado prejudicado o pedido subsidiário de sobrestamento (Tema 1.433/STJ), mantida a extinção.",
+ "atualizado_em": "2026-11-30",
  "secoes": {
   "relatorio": [
-   "Trata-se de apelação à sentença [VALIDAR: ID da sentença] que, em cumprimento de sentença proferida na ACP 0005019-15.1997.4.03.6000 para incorporação, a partir de janeiro de 1993, do reajuste de 28,86% (Leis 8.622/1993 e 8.627/1993) às remunerações de servidores públicos civis federais, ativos, inativos e pensionistas, extinguiu o processo sem resolução do mérito, com fundamento no artigo 485, VI, do CPC, por ilegitimidade ativa decorrente da ausência de vínculo funcional com Mato Grosso do Sul e pela inexistência de título executivo em razão de acordo administrativo comprovado nos autos, fixada verba honorária de 10% sobre o valor atualizado da causa, suspensa a exigibilidade nos termos do artigo 98, § 3º, do CPC.",
-   "Apelou a exequente (ID [VALIDAR: ID da apelação]), alegando, em suma, que: (1) a sentença coletiva não restringiu sua eficácia territorial aos servidores vinculados a órgãos localizados em Mato Grosso do Sul; (2) a existência de pagamentos administrativos não comprova, por si só, a celebração de acordo, cuja prova exigiria instrumento assinado e, conforme o caso, homologado judicialmente; e (3) o Tema 1.102 do STJ impede que fichas financeiras ou registros do SIAPE comprovem acordos anteriores à vigência da norma que autorizou essa forma de comprovação, devendo os valores pagos ser apenas deduzidos do crédito apurado.",
-   "Houve contrarrazões pela União (ID [VALIDAR: ID das contrarrazões]), requerendo o desprovimento do recurso.",
+   "Trata-se de apelação à sentença (ID 395646041) que, em cumprimento de sentença proferida na ACP 0005019-15.1997.4.03.6000 para incorporação, a partir de janeiro de 1993, do reajuste de 28,86% (Leis 8.622/1993 e 8.627/1993) às remunerações de servidores públicos civis federais, ativos, inativos e pensionistas, extinguiu o processo sem resolução do mérito, com fundamento no artigo 485, VI, do CPC, por ilegitimidade ativa decorrente da ausência de vínculo funcional com Mato Grosso do Sul e pela inexistência de título executivo em razão de acordo administrativo comprovado nos autos, fixada verba honorária de 10% sobre o valor atualizado da causa, suspensa a exigibilidade nos termos do artigo 98, § 3º, do CPC.",
+   "Apelou a exequente (ID 395646042), alegando, em suma, que: (1) a sentença coletiva não restringiu sua eficácia territorial aos servidores vinculados a órgãos localizados em Mato Grosso do Sul; (2) a existência de pagamentos administrativos não comprova, por si só, a celebração de acordo, cuja prova exigiria instrumento assinado e, conforme o caso, homologado judicialmente; e (3) o Tema 1.102 do STJ impede que fichas financeiras ou registros do SIAPE comprovem acordos anteriores à vigência da norma que autorizou essa forma de comprovação, devendo os valores pagos ser apenas deduzidos do crédito apurado.",
+   "Houve contrarrazões pela União (ID 395646045), requerendo o desprovimento do recurso.",
+   "A União apresentou memoriais (ID 413828674), reiterando a ilegitimidade ativa e requerendo, subsidiariamente, o sobrestamento do feito até o julgamento do Tema 1.433/STJ e, caso superada a questão, o exame das demais matérias de defesa.",
    "É o relatório."
   ],
   "voto": [
@@ -65,6 +66,7 @@
    "Não se podendo presumir ilegalidade nem que pagamentos administrativos tenham sido realizados por mera liberdade da administração, privilegiando interesses privados em detrimento do interesse público, fato grave que pode gerar responsabilidade não apenas administrativa como criminal, o que resta a considerar, na espécie, é que a prova produzida ampara a conclusão no sentido de que a parte exequente aderiu à composição administrativa para satisfação do direito, obstando, consequentemente, o exercício da pretensão deduzida no cumprimento individual da sentença coletiva, a que se refere a ação civil pública ajuizada pelo Ministério Público Federal.",
    "A conclusão está em consonância com a tese da ApCiv 5008405-20.2024.4.03.6000, Rel. Des. Fed. Carlos Muta, publicada em 09/10/2026, segundo a qual a adesão a acordo administrativo impede o cumprimento individual de sentença coletiva para reabrir pretensão exaurida, e com a ApCiv 5002762-81.2024.4.03.6000, Rel. Des. Fed. Carlos Muta, que reconheceu o acordo administrativo como fundamento autônomo para manutenção da extinção. A ApCiv 5003544-88.2024.4.03.6000, relativa à limitação territorial, não altera essa conclusão, pois, neste caso, a extinção se sustenta autonomamente na composição administrativa comprovada.",
    "Em suma, embora a parte exequente seja legitimada, não se autoriza, em razão do acordo administrativo firmado, a pretensão de promover cumprimento individual da sentença coletiva referente ao mesmo valor transacionado administrativamente.",
+   "Mantida a extinção do cumprimento de sentença, resta prejudicado o pedido subsidiário de sobrestamento do feito até o julgamento do Tema 1.433/STJ, formulado em memoriais.",
    "Pela sucumbência recursal, a parte exequente deve suportar condenação adicional (artigo 85, § 11, CPC), no equivalente a 1%, à sucumbência fixada na sentença pelo decaimento na instância de origem, suspensa a exigibilidade pela gratuidade judiciária.",
    "Ante o exposto, nego provimento à apelação.",
    "É como voto."
@@ -93,5 +95,50 @@
   "acordao": [
    "Negou provimento à apelação."
   ]
- }
+ },
+ "versoes": [
+  {
+   "id": "v1",
+   "rotulo": "Minuta inicial do lote",
+   "por": "",
+   "em": "2026-11-18",
+   "origem": "Minuta da LIA conferida no gabinete (lotes de 17 e 18/11/2026)",
+   "paragrafos": {
+    "relatorio": 4,
+    "voto": 53,
+    "ementa": 19,
+    "acordao": 1
+   }
+  },
+  {
+   "id": "v2",
+   "rotulo": "Revisão de 30/11/2026",
+   "por": "Claude",
+   "em": "2026-11-30",
+   "origem": "Revisão contra os autos em 30/11/2026: IDs da sentença (395646041), da apelação (395646042) e das contrarrazões (395646045) conferidos nos autos; tiradas as marcas [VALIDAR].",
+   "paragrafos": {
+    "relatorio": 4,
+    "voto": 53,
+    "ementa": 19,
+    "acordao": 1
+   }
+  },
+  {
+   "id": "v3",
+   "rotulo": "Revisão de 30/11/2026",
+   "por": "Claude",
+   "em": "2026-11-30",
+   "origem": "Revisão contra os autos em 30/11/2026: relatados os memoriais da União de 20/11/2026 (ID 413828674) e declarado prejudicado o pedido subsidiário de sobrestamento (Tema 1.433/STJ), mantida a extinção.",
+   "paragrafos": {
+    "relatorio": 5,
+    "voto": 54,
+    "ementa": 19,
+    "acordao": 1
+   }
+  }
+ ],
+ "vigente": "v3",
+ "rotulo": "Revisão de 30/11/2026",
+ "registrado_por": "Claude",
+ "edicoes_na_versao": 0
 }

@@ -5,13 +5,14 @@
  "processo": "5006039-08.2024.4.03.6000",
  "sessao": "2026-12-07",
  "item": 54,
- "origem": "Minuta da LIA conferida no gabinete (lotes de 17 e 18/11/2026)",
- "atualizado_em": "2026-11-18",
+ "origem": "Revisão contra os autos em 30/11/2026: tirada nota interna sobre contrarrazões; conferido nos autos que, intimada (ato ordinatório de 14/07/2026), a parte executada não contra-arrazoou.",
+ "atualizado_em": "2026-11-30",
  "secoes": {
   "relatorio": [
    "Trata-se de apelação à sentença (ID 397914149) que, em cumprimento de sentença proferida na ACP 0005019-15.1997.4.03.6000 para incorporação, a partir de janeiro de 1993, do reajuste de 28,86% (Leis 8.622/1993 e 8.627/1993) às remunerações de servidores públicos civis federais, ativos, inativos e pensionistas, extinguiu a execução, por reconhecer satisfeita a obrigação em razão de acordo administrativo, nos termos do artigo 924, II, do CPC, com condenação do exequente ao pagamento de honorários advocatícios de 10% sobre o valor executado.",
    "Apelou o exequente (ID 397914150), alegando, em suma, que: (1) não há termo de acordo administrativo assinado e homologado judicialmente, e o documento apresentado teria rasura na data; (2) as fichas financeiras e os registros do SIAPE não comprovariam, por si sós, transação celebrada antes da vigência da MP 2.169-43/2001, sendo aplicável o Tema 1.102 do STJ; e (3) os valores recebidos administrativamente deveriam ser deduzidos do crédito, sem extinção da execução, que deveria prosseguir quanto ao saldo remanescente.",
-   "Não foram localizadas contrarrazões nos documentos disponibilizados.",
+   "Não houve contrarrazões.",
+   "A União apresentou memoriais (ID 413829764), requerendo o desprovimento da apelação e, subsidiariamente, o reconhecimento da prescrição da pretensão executória.",
    "É o relatório."
   ],
   "voto": [
@@ -43,6 +44,7 @@
    "Não se podendo presumir ilegalidade nem que pagamentos administrativos tenham sido realizados por mera liberdade da administração, privilegiando interesses privados em detrimento do interesse público, fato grave que pode gerar responsabilidade não apenas administrativa como criminal, o que resta a considerar, na espécie, é que a prova produzida ampara a conclusão no sentido de que a parte exequente aderiu à composição administrativa para satisfação do direito, obstando, consequentemente, o exercício da pretensão deduzida no cumprimento individual da sentença coletiva, a que se refere a ação civil pública ajuizada pelo Ministério Público Federal.",
    "Ainda que se tratasse de diferenças não reconhecidas ou pagas na via administrativa, não se autoriza ajuizar cumprimento individual de sentença coletiva para reabrir objeto e pretensão exauridos com a adesão a acordo administrativo, conforme a tese adotada pelo TRF3 na ApCiv 5008405-20.2024.4.03.6000, Rel. Des. Fed. Carlos Muta, publicada em 09/10/2026. No mesmo sentido, a ApCiv 5002762-81.2024.4.03.6000, Rel. Des. Fed. Carlos Muta, reconheceu o acordo administrativo como fundamento autônomo para manutenção da extinção.",
    "Afigura-se, pois, correta a solução dada na origem.",
+   "Mantida a extinção do cumprimento de sentença, resta prejudicado o pedido subsidiário de reconhecimento da prescrição, formulado em memoriais.",
    "Pela sucumbência recursal, o exequente deve suportar condenação adicional (artigo 85, § 11, CPC), no equivalente a 1%, à sucumbência fixada na sentença pelo decaimento na instância de origem.",
    "Ante o exposto, nego provimento à apelação.",
    "É como voto."
@@ -67,5 +69,50 @@
   "acordao": [
    "negou provimento à apelação"
   ]
- }
+ },
+ "versoes": [
+  {
+   "id": "v1",
+   "rotulo": "Minuta inicial do lote",
+   "por": "",
+   "em": "2026-11-18",
+   "origem": "Minuta da LIA conferida no gabinete (lotes de 17 e 18/11/2026)",
+   "paragrafos": {
+    "relatorio": 4,
+    "voto": 31,
+    "ementa": 15,
+    "acordao": 1
+   }
+  },
+  {
+   "id": "v2",
+   "rotulo": "Revisão de 30/11/2026",
+   "por": "Claude",
+   "em": "2026-11-30",
+   "origem": "Revisão contra os autos em 30/11/2026: relatados os memoriais da União de 20/11/2026 (ID 413829764) e declarado prejudicado o pedido subsidiário de prescrição, mantida a extinção.",
+   "paragrafos": {
+    "relatorio": 5,
+    "voto": 32,
+    "ementa": 15,
+    "acordao": 1
+   }
+  },
+  {
+   "id": "v3",
+   "rotulo": "Revisão de 30/11/2026",
+   "por": "Claude",
+   "em": "2026-11-30",
+   "origem": "Revisão contra os autos em 30/11/2026: tirada nota interna sobre contrarrazões; conferido nos autos que, intimada (ato ordinatório de 14/07/2026), a parte executada não contra-arrazoou.",
+   "paragrafos": {
+    "relatorio": 5,
+    "voto": 32,
+    "ementa": 15,
+    "acordao": 1
+   }
+  }
+ ],
+ "vigente": "v3",
+ "rotulo": "Revisão de 30/11/2026",
+ "registrado_por": "Claude",
+ "edicoes_na_versao": 0
 }

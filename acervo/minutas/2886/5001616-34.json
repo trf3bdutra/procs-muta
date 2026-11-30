@@ -5,13 +5,13 @@
  "processo": "5001616-34.2026.4.03.6000",
  "sessao": "2026-12-07",
  "item": 45,
- "origem": "Atualizada em 30/11/2026 ao texto vigente dos acórdãos de 28,86% de 14/11 e 30/11/2026: tirada a abertura \"A controvérsia envolve discutir…\"; acrescentado o bloco \"Tampouco procedem os demais fundamentos…\" (art. 293 do CPC/1973, item II do Tema 1.075, Tema 480/STJ). Relatório sem alteração.",
+ "origem": "Revisão contra os autos em 30/11/2026: a peça do INSS indicada como contrarrazões está juntada como impugnação ao cumprimento de sentença; identificada no relatório.",
  "atualizado_em": "2026-11-30",
  "secoes": {
   "relatorio": [
    "Trata-se de apelação à sentença (ID 373083941) que, em cumprimento de sentença proferida na ACP 0005019-15.1997.4.03.6000 para incorporação, a partir de janeiro de 1993, do reajuste de 28,86% (Leis 8.622/1993 e 8.627/1993) às remunerações de servidores públicos civis federais, ativos, inativos e pensionistas, extinguiu o cumprimento de sentença, sem resolução do mérito, por entender que os efeitos do título coletivo se limitariam aos servidores lotados em órgãos no Estado de Mato Grosso do Sul, diante da redação então vigente do artigo 16 da Lei 7.347/1985, deferida a gratuidade da justiça, sem condenação em custas ou honorários advocatícios.",
    "Apelou o exequente (ID 373083942), alegando, em suma, que: (1) a inicial e o título da ação civil pública não limitaram os beneficiários por residência ou lotação no Estado de Mato Grosso do Sul; (2) o Tema 1.075 do Supremo Tribunal Federal afastou a limitação territorial prevista no artigo 16 da Lei 7.347/1985; e (3) o Tema 480 do Superior Tribunal de Justiça permite o cumprimento individual da sentença coletiva sem restrição geográfica, razão pela qual deve ser reformada a sentença e determinado o prosseguimento da execução.",
-   "Houve contrarrazões pelo INSS (ID 373083944), sustentando a limitação territorial e subjetiva do título, a impossibilidade de sua ampliação após o trânsito em julgado, a ilegitimidade ativa do exequente e a prescrição quinquenal da pretensão executória. Impugnou, ainda, a gratuidade da justiça e requereu, sucessivamente, a condenação do exequente em honorários advocatícios.",
+   "Houve contrarrazões pelo INSS, em peça intitulada impugnação ao cumprimento de sentença (ID 373083944), sustentando a limitação territorial e subjetiva do título, a impossibilidade de sua ampliação após o trânsito em julgado, a ilegitimidade ativa do exequente e a prescrição quinquenal da pretensão executória. Impugnou, ainda, a gratuidade da justiça e requereu, sucessivamente, a condenação do exequente em honorários advocatícios.",
    "É o relatório."
   ],
   "voto": [
@@ -70,8 +70,8 @@
    "deu provimento à apelação"
   ]
  },
- "vigente": "v2",
- "rotulo": "Atualizada ao texto de 14/11 e 30/11",
+ "vigente": "v3",
+ "rotulo": "Revisão de 30/11/2026",
  "registrado_por": "Claude",
  "padrao": "",
  "edicoes_na_versao": 0,
@@ -95,6 +95,19 @@
    "por": "Claude",
    "em": "2026-11-30",
    "origem": "Atualizada em 30/11/2026 ao texto vigente dos acórdãos de 28,86% de 14/11 e 30/11/2026: tirada a abertura \"A controvérsia envolve discutir…\"; acrescentado o bloco \"Tampouco procedem os demais fundamentos…\" (art. 293 do CPC/1973, item II do Tema 1.075, Tema 480/STJ). Relatório sem alteração.",
+   "paragrafos": {
+    "relatorio": 4,
+    "voto": 31,
+    "ementa": 17,
+    "acordao": 1
+   }
+  },
+  {
+   "id": "v3",
+   "rotulo": "Revisão de 30/11/2026",
+   "por": "Claude",
+   "em": "2026-11-30",
+   "origem": "Revisão contra os autos em 30/11/2026: a peça do INSS indicada como contrarrazões está juntada como impugnação ao cumprimento de sentença; identificada no relatório.",
    "paragrafos": {
     "relatorio": 4,
     "voto": 31,

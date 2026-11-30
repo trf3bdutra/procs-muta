@@ -5,13 +5,14 @@
  "processo": "5008046-70.2024.4.03.6000",
  "sessao": "2026-12-07",
  "item": 78,
- "origem": "Atualizada em 30/11/2026 ao texto vigente dos acórdãos de 28,86% de 14/11 e 30/11/2026: acrescentado o parágrafo de 14/11 e 30/11 sobre a ausência do termo de acordo (art. 6º × art. 7º das MPs; Temas 550 e 1.102/STJ). Relatório sem alteração.",
+ "origem": "Revisão contra os autos em 30/11/2026: incluídos os IDs da sentença (395121951), da apelação (395121952) e das contrarrazões (395121954), conferidos nos autos.",
  "atualizado_em": "2026-11-30",
  "secoes": {
   "relatorio": [
-   "Trata-se de apelação à sentença que, em cumprimento de sentença proferida na ACP 0005019-15.1997.4.03.6000 para incorporação, a partir de janeiro de 1993, do reajuste de 28,86% (Leis 8.622/1993 e 8.627/1993) às remunerações de servidores públicos civis federais, ativos, inativos e pensionistas, acolheu a preliminar de ilegitimidade ativa e extinguiu o cumprimento de sentença, sem resolução do mérito, por reconhecer a existência de acordo administrativo, com condenação da parte exequente em honorários advocatícios de 10% do valor atualizado da causa, suspensa a exigibilidade nos termos do artigo 98, § 3º, do CPC.",
-   "Apelou a exequente, alegando, em suma, que: (1) não foi juntado termo de acordo administrativo assinado e homologado judicialmente, não sendo suficiente a anotação do SIAPE ou o registro de pagamentos nas fichas financeiras para comprovar transação celebrada antes da norma que autorizou esse meio de prova; (2) o Tema 1.102 do STJ determina que, ausente instrumento de transação devidamente homologado, os valores pagos administrativamente sejam deduzidos do montante apurado, e não que se extinga o cumprimento de sentença; e (3) o Tema 550 do STJ não seria aplicável ao caso, razão pela qual pede a reforma da sentença e o prosseguimento da execução.",
-   "Houve contrarrazões pela União, que requereu o desprovimento da apelação e, subsidiariamente, o exame das alegações de limitação territorial e subjetiva do título coletivo e a suspensão da execução em razão da afetação do Tema 1.433 do STJ.",
+   "Trata-se de apelação à sentença (ID 395121951) que, em cumprimento de sentença proferida na ACP 0005019-15.1997.4.03.6000 para incorporação, a partir de janeiro de 1993, do reajuste de 28,86% (Leis 8.622/1993 e 8.627/1993) às remunerações de servidores públicos civis federais, ativos, inativos e pensionistas, acolheu a preliminar de ilegitimidade ativa e extinguiu o cumprimento de sentença, sem resolução do mérito, por reconhecer a existência de acordo administrativo, com condenação da parte exequente em honorários advocatícios de 10% do valor atualizado da causa, suspensa a exigibilidade nos termos do artigo 98, § 3º, do CPC.",
+   "Apelou a exequente (ID 395121952), alegando, em suma, que: (1) não foi juntado termo de acordo administrativo assinado e homologado judicialmente, não sendo suficiente a anotação do SIAPE ou o registro de pagamentos nas fichas financeiras para comprovar transação celebrada antes da norma que autorizou esse meio de prova; (2) o Tema 1.102 do STJ determina que, ausente instrumento de transação devidamente homologado, os valores pagos administrativamente sejam deduzidos do montante apurado, e não que se extinga o cumprimento de sentença; e (3) o Tema 550 do STJ não seria aplicável ao caso, razão pela qual pede a reforma da sentença e o prosseguimento da execução.",
+   "Houve contrarrazões pela União (ID 395121954), que requereu o desprovimento da apelação e, subsidiariamente, o exame das alegações de limitação territorial e subjetiva do título coletivo e a suspensão da execução em razão da afetação do Tema 1.433 do STJ.",
+   "A União apresentou memoriais (ID 413829761), requerendo o desprovimento da apelação e, subsidiariamente, o reconhecimento da prescrição da pretensão executória.",
    "É o relatório."
   ],
   "voto": [
@@ -42,6 +43,7 @@
    "Não se podendo presumir ilegalidade nem que pagamentos administrativos tenham sido realizados por mera liberdade da administração, privilegiando interesses privados em detrimento do interesse público, fato grave que pode gerar responsabilidade não apenas administrativa como criminal, o que resta a considerar, na espécie, é que a prova produzida ampara a conclusão no sentido de que a parte exequente aderiu à composição administrativa para satisfação do direito, obstando, consequentemente, o exercício da pretensão deduzida no cumprimento individual da sentença coletiva, a que se refere a ação civil pública ajuizada pelo Ministério Público Federal.",
    "Ressalte-se que a ausência de juntada do termo de acordo não altera tal conclusão, pois, inexistente litígio judicial ao tempo da avença, não incide o artigo 7º da série de medidas provisórias, que exige homologação judicial da transação e prevê sua comprovação por documentos do SIAPE em caso de extravio do instrumento, regime ao qual se refere a tese I do Tema 1.102/STJ. Para o acordo individual do artigo 6º, sujeito ao Tema 550/STJ, o registro de pagamentos de parcelas da vantagem específica nas fichas financeiras basta para comprová-lo, conforme exposto. Pela mesma razão, a invocação do Tema 1.102/STJ na apelação não infirma a solução adotada, por não demonstrado, na espécie, o pressuposto de litígio judicial prévio.",
    "Afigura-se, pois, correta a solução dada na origem.",
+   "Mantida a extinção do cumprimento de sentença, resta prejudicado o pedido subsidiário de reconhecimento da prescrição, formulado em memoriais.",
    "Pela sucumbência recursal, a exequente deve suportar condenação adicional (artigo 85, § 11, CPC), no equivalente a 1%, à sucumbência fixada na sentença pelo decaimento na instância de §",
    "Ante o exposto, nego provimento à apelação.",
    "É como voto."
@@ -68,8 +70,8 @@
    "Negou provimento à apelação."
   ]
  },
- "vigente": "v2",
- "rotulo": "Atualizada ao texto de 14/11 e 30/11",
+ "vigente": "v4",
+ "rotulo": "Revisão de 30/11/2026",
  "registrado_por": "Claude",
  "padrao": "",
  "edicoes_na_versao": 0,
@@ -96,6 +98,32 @@
    "paragrafos": {
     "relatorio": 4,
     "voto": 30,
+    "ementa": 16,
+    "acordao": 1
+   }
+  },
+  {
+   "id": "v3",
+   "rotulo": "Revisão de 30/11/2026",
+   "por": "Claude",
+   "em": "2026-11-30",
+   "origem": "Revisão contra os autos em 30/11/2026: relatados os memoriais da União de 20/11/2026 (ID 413829761) e declarado prejudicado o pedido subsidiário de prescrição, mantida a extinção.",
+   "paragrafos": {
+    "relatorio": 5,
+    "voto": 31,
+    "ementa": 16,
+    "acordao": 1
+   }
+  },
+  {
+   "id": "v4",
+   "rotulo": "Revisão de 30/11/2026",
+   "por": "Claude",
+   "em": "2026-11-30",
+   "origem": "Revisão contra os autos em 30/11/2026: incluídos os IDs da sentença (395121951), da apelação (395121952) e das contrarrazões (395121954), conferidos nos autos.",
+   "paragrafos": {
+    "relatorio": 5,
+    "voto": 31,
     "ementa": 16,
     "acordao": 1
    }
