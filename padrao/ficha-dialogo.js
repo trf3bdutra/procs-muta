@@ -715,12 +715,13 @@ function fx2DecisaoMinuta() {
   var publicado = sim(p('Publicado')) || !!iso(p('Mono - Data da publicação'));
   var enviado = !!iso(p('Data da Liberação'));
   var noPje = sim(p('Minuta no PJe'));
-  var status = publicado ? 'Publicada' : assinado ? 'Assinada' : enviado ? 'Enviada para assinatura' : noPje ? 'Minuta incluída no PJe' : p('MINUTADO') ? 'Minuta elaborada' : 'Sem registro de produção';
+  var status = publicado ? 'Publicada' : assinado ? 'Assinada' : enviado ? 'Enviada para assinatura' : noPje ? 'Minuta incluída no PJe' : p('MINUTADO') ? 'Minuta elaborada' : (ST.d && ST.d.minutas && ST.d.minutas.length) ? 'Minuta localizada no Cortex' : 'Sem registro de produção';
   var item = function (rotulo, valor, amplo) {
     return '<div class="fx2-dm-item' + (amplo ? ' is-wide' : '') + '"><span>' + E(rotulo) + '</span><b' + (S(valor) ? '' : ' class="is-empty"') + '>' + E(S(valor) || 'Não informado') + '</b></div>';
   };
   var corpo = '<div class="fx2-dm-status"><span>Situação da decisão</span><b>' + E(status) + '</b><button type="button" data-fx-tab="Produção" title="Abrir os campos completos de Produção">Abrir Produção ›</button></div>' +
     '<div class="fx2-dm-grid">' +
+    item('Tipo de decisão proposto', val('triagem', 'Próximo pronunciamento')) +
     item('Pronunciamento', p('Mono - Tipo de ato')) +
     item('Resultado', p('Voto - Resultado')) +
     item('ID da decisão no PJe', p('Decisão - ID')) +
