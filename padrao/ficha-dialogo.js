@@ -979,7 +979,7 @@ function onClick(ev) {
   if (t.hasAttribute('data-fx-minuta-comp')) {
     var cid = t.getAttribute('data-fx-minuta-id'), cv = t.getAttribute('data-fx-minuta-comp');
     ST.minutaComparacao = { id: cid, versao: cv, loading: true }; render();
-    var base = '/api/painel?lote=1&id=' + encodeURIComponent(cid) + '&minuta=' + encodeURIComponent(dg(ST.cnj).slice(0, 10));
+    var base = '/api/painel?lote=1&id=' + encodeURIComponent(cid) + '&minuta=' + encodeURIComponent(cnjFmt(ST.cnj).slice(0, 10));
     Promise.all([fetch(base + '&versao=' + encodeURIComponent(cv), { credentials: 'same-origin', cache: 'no-store' }), fetch(base, { credentials: 'same-origin', cache: 'no-store' })]).then(function (rs) { return Promise.all(rs.map(function (r) { return r.json().then(function (j) { if (!r.ok) throw new Error(j.erro || ('HTTP ' + r.status)); return j; }); })); }).then(function (ds) { if (!ST.minutaComparacao || ST.minutaComparacao.id !== cid) return; ST.minutaComparacao = { id: cid, versao: cv, anterior: ds[0], vigente: Object.assign({ versao: (ST.d.minutas || []).filter(function (x) { return x.id === cid; })[0].vigente }, ds[1]) }; render(); }).catch(function (e) { if (!ST.minutaComparacao || ST.minutaComparacao.id !== cid) return; ST.minutaComparacao = { id: cid, versao: cv, erro: e.message || 'Falha na comparação.' }; render(); });
     return;
   }
@@ -987,7 +987,7 @@ function onClick(ev) {
     var mid = t.getAttribute('data-fx-minuta-id'), ver = t.getAttribute('data-fx-minuta-v'), item = (ST.d && ST.d.minutas || []).filter(function (x) { return x.id === mid; })[0];
     if (!item) return;
     ST.minutaFicha = { id: mid, versao: ver, loading: true }; render();
-    var url = '/api/painel?lote=1&id=' + encodeURIComponent(mid) + '&minuta=' + encodeURIComponent(dg(ST.cnj).slice(0, 10)) + (ver && ver !== 'vigente' && !ST.d.minutasRelator ? '&versao=' + encodeURIComponent(ver) : '');
+    var url = '/api/painel?lote=1&id=' + encodeURIComponent(mid) + '&minuta=' + encodeURIComponent(cnjFmt(ST.cnj).slice(0, 10)) + (ver && ver !== 'vigente' && !ST.d.minutasRelator ? '&versao=' + encodeURIComponent(ver) : '');
     fetch(url, { credentials: 'same-origin', cache: 'no-store' }).then(function (r) { return r.json().then(function (j) { if (!r.ok) throw new Error(j.erro || ('HTTP ' + r.status)); return j; }); }).then(function (j) { if (!ST.minutaFicha || ST.minutaFicha.id !== mid || ST.minutaFicha.versao !== ver) return; ST.minutaFicha = { id: mid, versao: ver, dados: j }; render(); }).catch(function (e) { if (!ST.minutaFicha || ST.minutaFicha.id !== mid) return; ST.minutaFicha = { id: mid, versao: ver, erro: e.message || 'Falha ao carregar a minuta.' }; render(); });
     return;
   }
