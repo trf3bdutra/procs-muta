@@ -21419,6 +21419,93 @@
     "Conferir no PJe da origem o ID e a data da sentença do MS 5002304-93.2026.4.03.6000, se quiser citá-los no texto"
    ],
    "minuta": true
+  },
+  {
+   "sessao": "",
+   "item": 250,
+   "processo": "5001896-49.2019.4.03.6000",
+   "recurso": "Apelação",
+   "partes": "CONSELHO REGIONAL DE CONTABILIDADE DO MATO GROSSO DO SUL x ELENIR PEREIRA PADILHA",
+   "exequente": "",
+   "executado": "",
+   "assunto": "Conselhos Regionais e Afins (Anuidade)",
+   "assunto_detalhado": "",
+   "grupo": "t14",
+   "tipo_caso": "Conselho profissional · execução fiscal · extinção sem providências prévias (Tema 1.184/STF; Resolução CNJ 547/2024)",
+   "resultado": "Ato a proferir: decisão monocrática de desprovimento da apelação do CRC/MS (ID 390956486) contra a sentença que extinguiu a execução fiscal pelo artigo 485, VI, do CPC (ID 390956484) ‖ Proposta pelos precedentes: desprovimento pelo Tema 1.184/STF (RE 1.355.208), como nas ApCiv 5000191-79.2020 e 5003374-24.2021 (19/11/2026)",
+   "modelo": "",
+   "variacoes": [
+    "MONO",
+    "ALTA",
+    "CONF"
+   ],
+   "observacao": "Execução ajuizada em 2019. Executada não citada; sem contrarrazões. Sem honorários na origem. Minutada em 30/11/2026 (desprovimento, art. 932 do CPC; M07291/M07295). Não lançada no PJe.",
+   "peculiaridades": "",
+   "peculiaridades_relator": "",
+   "orientacao": "",
+   "equipe": {
+    "minuta": "",
+    "correcao": "",
+    "situacao": "A minutar"
+   },
+   "pecas": [],
+   "mpf": "",
+   "triagem": {
+    "ato": "Decisão monocrática de desprovimento (artigo 932 do CPC; Tema 1.184/STF)",
+    "monocratica": "Sim",
+    "tempestividade": "Conferir no PJe",
+    "preparo": "Consulta da STN juntada em 26/11/2026 (ID 414678279), um dia depois do prazo do despacho ID 410766540, com pagamento de 23/07/2026: relevado (critério do gabinete, 30/11/2026)",
+    "representacao": "Procuradora do conselho"
+   },
+   "ajustes": [],
+   "pendencias": [
+    "Valor do crédito pela petição inicial e pela apelação (R$ 3.006,11): conferir no PJe"
+   ],
+   "minuta": true
+  },
+  {
+   "sessao": "",
+   "item": 251,
+   "processo": "5002233-04.2020.4.03.6000",
+   "recurso": "Apelação",
+   "partes": "CONSELHO REGIONAL DE ENFERMAGEM DE MATO GROSSO DO SUL x ROSELI APARECIDA ILARIO",
+   "exequente": "",
+   "executado": "",
+   "assunto": "Conselhos Regionais e Afins (Anuidade)",
+   "assunto_detalhado": "",
+   "grupo": "t14",
+   "tipo_caso": "Conselho profissional · execução fiscal · extinção sem providências prévias (Tema 1.184/STF; Resolução CNJ 547/2024)",
+   "resultado": "Ato a proferir: decisão monocrática de desprovimento da apelação do COREN/MS (ID 405973781) contra a sentença que extinguiu a execução fiscal pelo artigo 485, VI, do CPC (ID 405973780) ‖ Proposta pelos precedentes: desprovimento pelo Tema 1.184/STF, como nas ApCiv 5000191-79.2020 e 5003374-24.2021 (19/11/2026)",
+   "modelo": "",
+   "variacoes": [
+    "MONO",
+    "ALTA",
+    "CONF"
+   ],
+   "observacao": "Execução ajuizada em 2020; executada citada por edital, com curadoria especial da DPU (contrarrazões ID 405973788). Sem honorários na origem. Minutada em 30/11/2026. Não lançada no PJe.",
+   "peculiaridades": "",
+   "peculiaridades_relator": "",
+   "orientacao": "",
+   "equipe": {
+    "minuta": "",
+    "correcao": "",
+    "situacao": "A minutar"
+   },
+   "pecas": [],
+   "mpf": "",
+   "triagem": {
+    "ato": "Decisão monocrática de desprovimento (artigo 932 do CPC; Tema 1.184/STF)",
+    "monocratica": "Sim",
+    "tempestividade": "Tempestiva com o prazo em dobro (sentença publicada em 27/07/2026)",
+    "preparo": "Pix com comprovante bancário, sem a consulta da STN: aceito (critério do gabinete, 30/11/2026)",
+    "representacao": "Advogados do conselho"
+   },
+   "ajustes": [],
+   "pendencias": [
+    "Autuado como ApelRemNec: a sentença terminativa não se sujeita a reexame (valor abaixo do art. 496, § 3º, do CPC); conferir a classe no PJe",
+    "Valor da causa (R$ 2.157,57) pela petição inicial: conferir no PJe"
+   ],
+   "minuta": true
   }
  ]
 }
