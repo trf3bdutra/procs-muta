@@ -21671,6 +21671,39 @@
    "ajustes": [],
    "pendencias": [],
    "minuta": true
+  },
+  {
+   "sessao": "",
+   "item": 257,
+   "processo": "5001305-44.2020.4.03.6003",
+   "recurso": "Apelação cível",
+   "partes": "",
+   "exequente": "",
+   "executado": "",
+   "assunto": "Revisão da vida toda (ADIs 2.110 e 2.111; Tema 1.102/STF)",
+   "assunto_detalhado": "",
+   "grupo": "t16",
+   "tipo_caso": "Previdenciário · revisão da vida toda · pedido de sobrestamento pela modulação",
+   "resultado": "Ato a proferir: decisão monocrática de desprovimento da apelação do autor (ADIs 2.110 e 2.111; Tema 1.102/STF; indeferido o sobrestamento)",
+   "modelo": "",
+   "variacoes": [
+    "MONO",
+    "PJE"
+   ],
+   "observacao": "Minutada em 30/11/2026 para lançamento no PJe (pedido do dutra).",
+   "peculiaridades": "",
+   "peculiaridades_relator": "",
+   "orientacao": "",
+   "equipe": {
+    "minuta": "",
+    "correcao": "",
+    "situacao": "A minutar"
+   },
+   "mpf": "",
+   "triagem": {},
+   "ajustes": [],
+   "pendencias": [],
+   "minuta": true
   }
  ]
 }
