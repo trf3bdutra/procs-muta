@@ -349,6 +349,7 @@ test('Triagem distingue A triar, Em análise, Triado e A reconferir sem ampliar 
  const status=row=>api.cogTriStatusUi({row});
  assert.equal(status({'Status da triagem':'A triar'}),'A triar');
  assert.equal(status({'Status da triagem':'A triar','Registro - Triagem':'análise parcial'}),'Em análise');
+ assert.equal(status({'Status da triagem':'A triar','Registro - Atualizado em':'2026-11-28'}),'A triar','timestamp de atualização isolado não comprova início da triagem');
  assert.equal(status({'Status da triagem':'Triado','Registro - Triagem':'análise concluída'}),'Triado');
  assert.equal(status({'Status da triagem':'A reconferir'}),'A reconferir');
  assert.equal(api.cogTriAnalisado({row:{'Status da triagem':'A triar','Registro - Atualizado em':'2026-11-28'}}),false,'registro parcial não pode ser contado como triagem concluída');
