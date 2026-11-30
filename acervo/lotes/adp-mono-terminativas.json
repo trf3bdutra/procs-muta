@@ -21690,7 +21690,7 @@
     "MONO",
     "PJE"
    ],
-   "observacao": "Minutada em 30/11/2026 para lançamento no PJe (pedido do dutra).",
+   "observacao": "Minutada em 30/11/2026 para lançamento no PJe (pedido do dutra). PJe: minuta salva no editor em 30/11/2026 (sem assinar).",
    "peculiaridades": "",
    "peculiaridades_relator": "",
    "orientacao": "",
@@ -21704,6 +21704,138 @@
    "ajustes": [],
    "pendencias": [],
    "minuta": true
+  },
+  {
+   "sessao": "",
+   "item": 258,
+   "processo": "5000630-90.2020.4.03.6000",
+   "recurso": "Apelação cível",
+   "partes": "",
+   "exequente": "",
+   "executado": "",
+   "assunto": "",
+   "assunto_detalhado": "",
+   "grupo": "",
+   "tipo_caso": "",
+   "resultado": "",
+   "modelo": "",
+   "variacoes": [
+    "MONO",
+    "PJE"
+   ],
+   "observacao": "PJe 30/11/2026: não lançada; processo já em Assinar ato judicial com minuta da equipe.",
+   "peculiaridades": "",
+   "peculiaridades_relator": "",
+   "orientacao": "",
+   "equipe": {
+    "minuta": "",
+    "correcao": "",
+    "situacao": "A minutar"
+   },
+   "mpf": "",
+   "triagem": {},
+   "ajustes": [],
+   "pendencias": [],
+   "minuta": false
+  },
+  {
+   "sessao": "",
+   "item": 259,
+   "processo": "5001783-86.2019.4.03.6003",
+   "recurso": "Apelação cível",
+   "partes": "",
+   "exequente": "",
+   "executado": "",
+   "assunto": "",
+   "assunto_detalhado": "",
+   "grupo": "",
+   "tipo_caso": "",
+   "resultado": "",
+   "modelo": "",
+   "variacoes": [
+    "MONO",
+    "PJE"
+   ],
+   "observacao": "PJe 30/11/2026: não lançada; processo já em Assinar ato judicial com minuta da equipe.",
+   "peculiaridades": "",
+   "peculiaridades_relator": "",
+   "orientacao": "",
+   "equipe": {
+    "minuta": "",
+    "correcao": "",
+    "situacao": "A minutar"
+   },
+   "mpf": "",
+   "triagem": {},
+   "ajustes": [],
+   "pendencias": [],
+   "minuta": false
+  },
+  {
+   "sessao": "",
+   "item": 260,
+   "processo": "5002080-29.2024.4.03.6000",
+   "recurso": "Apelação cível",
+   "partes": "",
+   "exequente": "",
+   "executado": "",
+   "assunto": "Embargos à execução fiscal extintos por falta de garantia (CREF11/MS)",
+   "assunto_detalhado": "",
+   "grupo": "",
+   "tipo_caso": "",
+   "resultado": "",
+   "modelo": "",
+   "variacoes": [
+    "MONO",
+    "PJE"
+   ],
+   "observacao": "PJe 30/11/2026: não lançada. Questão controvertida: embargante pediu gratuidade e dispensa de garantia por hipossuficiência, não examinadas na sentença; o Relator aplicou o REsp 1.487.772 no AI 5031478-08.2026. Precisa de orientação do Relator entre desprovimento e anulação.",
+   "peculiaridades": "",
+   "peculiaridades_relator": "",
+   "orientacao": "",
+   "equipe": {
+    "minuta": "",
+    "correcao": "",
+    "situacao": "A minutar"
+   },
+   "mpf": "",
+   "triagem": {},
+   "ajustes": [],
+   "pendencias": [],
+   "minuta": false
+  },
+  {
+   "sessao": "",
+   "item": 261,
+   "processo": "5002202-52.2018.4.03.6000",
+   "recurso": "Apelação cível",
+   "partes": "",
+   "exequente": "",
+   "executado": "",
+   "assunto": "Execução fiscal CRC/MS extinta por falta de prova da notificação (Súmula 673/STJ)",
+   "assunto_detalhado": "",
+   "grupo": "",
+   "tipo_caso": "",
+   "resultado": "",
+   "modelo": "",
+   "variacoes": [
+    "MONO",
+    "PJE"
+   ],
+   "observacao": "PJe 30/11/2026: não lançada. A apelação não ataca o fundamento da sentença (notificação), discute piso e Tema 1.184, e junta processo administrativo digitalizado sem texto (ID 405815951). Definir entre não conhecimento (art. 932, III) e desprovimento após ler o PA.",
+   "peculiaridades": "",
+   "peculiaridades_relator": "",
+   "orientacao": "",
+   "equipe": {
+    "minuta": "",
+    "correcao": "",
+    "situacao": "A minutar"
+   },
+   "mpf": "",
+   "triagem": {},
+   "ajustes": [],
+   "pendencias": [],
+   "minuta": false
   }
  ]
 }
