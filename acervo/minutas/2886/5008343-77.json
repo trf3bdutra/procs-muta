@@ -6,10 +6,10 @@
  "sessao": "2026-12-07",
  "item": "67",
  "padrao": "",
- "origem": "Minuta redigida no gabinete (21/11/2026) sobre o modelo vigente 7-b, adaptado. Pendências: Modelo 7-b (5006685-18.2024, sessão 05/10/2026), com a situação invertida: aqui a sentença é por ilegitimidade ativa (limites subjetivos do título) e a apelação discute só o acordo administrativo. Os parágrafos do caso foram redigidos sobre o texto do modelo; os da dialeticidade, a transcrição do AgI",
+ "origem": "Revisão contra os autos em 30/11/2026: ID da sentença levado para o início do relatório e desfeitos os parênteses encaixados no fim do parágrafo.",
  "secoes": {
   "relatorio": [
-   "Trata-se de apelação à sentença que, em cumprimento de sentença proferida na ACP 0005019-15.1997.4.03.6000, para incorporação a partir de janeiro de 1993 do reajuste de 28,86% (Leis 8.622/1993 e 8.627/1993) às remunerações de servidores públicos civis federais, ativos, inativos e pensionistas, acolheu a impugnação da União e extinguiu o processo, sem resolução do mérito, por ilegitimidade ativa, ante a falta de comprovação de vínculo da parte exequente com órgão ou entidade abrangidos pelo título coletivo, nos limites em que constituída a relação processual originária, condenada a parte exequente em custas e em honorários advocatícios no percentual mínimo do artigo 85, § 3º, do CPC, sobre o valor atualizado da causa, observado o artigo 98, § 3º, do CPC (deferida gratuidade de justiça (ID 399509275)) (ID 399509346).",
+   "Trata-se de apelação à sentença (ID 399509346) que, em cumprimento de sentença proferida na ACP 0005019-15.1997.4.03.6000, para incorporação a partir de janeiro de 1993 do reajuste de 28,86% (Leis 8.622/1993 e 8.627/1993) às remunerações de servidores públicos civis federais, ativos, inativos e pensionistas, acolheu a impugnação da União e extinguiu o processo, sem resolução do mérito, por ilegitimidade ativa, ante a falta de comprovação de vínculo da parte exequente com órgão ou entidade abrangidos pelo título coletivo, nos limites em que constituída a relação processual originária, condenada a parte exequente em custas e em honorários advocatícios no percentual mínimo do artigo 85, § 3º, do CPC, sobre o valor atualizado da causa, observado o artigo 98, § 3º, do CPC, ante a gratuidade de justiça deferida (ID 399509275).",
    "Apelou a parte exequente (ID 399509347), alegando, em suma, que: (1) o Ministério Público Federal atuou na condição de substituto processual de todos os servidores públicos civis federais, em todo o território nacional, com vínculo estatutário com os órgãos que figuraram no polo passivo; (2) a sentença fundamentou-se em suposições, sem a devida comprovação de existência de acordo administrativo; (3) não existe termo de acordo assinado e homologado em juízo, o que enquadra o caso na tese do Tema 1.102/STJ, inaplicável o Tema 550/STJ, pois as telas do SIAPE somente provam acordo firmado a partir da vigência da MP 2.169-43/2001; e (4) cabe à União juntar aos autos o termo de acordo. Requereu a reforma da sentença e o prosseguimento da execução.",
    "Houve contrarrazões da União (ID 399509349).",
    "A União apresentou memoriais (ID 413827113).",
@@ -64,11 +64,24 @@
     "ementa": 13,
     "acordao": 1
    }
+  },
+  {
+   "id": "v2",
+   "rotulo": "Revisão de 30/11/2026",
+   "por": "Claude",
+   "em": "2026-11-30",
+   "origem": "Revisão contra os autos em 30/11/2026: ID da sentença levado para o início do relatório e desfeitos os parênteses encaixados no fim do parágrafo.",
+   "paragrafos": {
+    "relatorio": 5,
+    "voto": 15,
+    "ementa": 13,
+    "acordao": 1
+   }
   }
  ],
- "vigente": "v1",
- "rotulo": "Minuta · modelo 7-b adaptado",
- "registrado_por": "Bruno",
- "atualizado_em": "2026-11-23",
+ "vigente": "v2",
+ "rotulo": "Revisão de 30/11/2026",
+ "registrado_por": "Claude",
+ "atualizado_em": "2026-11-30",
  "edicoes_na_versao": 0
 }

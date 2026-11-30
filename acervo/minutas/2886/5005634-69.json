@@ -5,8 +5,8 @@
  "processo": "5005634-69.2024.4.03.6000",
  "sessao": "2026-12-07",
  "item": 52,
- "origem": "Minuta da LIA conferida no gabinete (lotes de 17 e 18/11/2026)",
- "atualizado_em": "2026-11-18",
+ "origem": "Revisão contra os autos em 30/11/2026: retirado da jurisprudência da ementa trecho truncado sem número de processo",
+ "atualizado_em": "2026-11-30",
  "secoes": {
   "relatorio": [
    "Trata-se de apelação à sentença (ID 369654720) que, em cumprimento de sentença proferida na ACP 0005019-15.1997.4.03.6000 para incorporação, a partir de janeiro de 1993, do reajuste de 28,86% (Leis 8.622/1993 e 8.627/1993) às remunerações de servidores públicos civis federais, ativos, inativos e pensionistas, acolheu a impugnação ao cumprimento de sentença, reconheceu a ausência de título executivo em razão de acordo administrativo e extinguiu o processo sem resolução do mérito, com fundamento no artigo 485, inciso VI, do Código de Processo Civil, fixando honorários advocatícios em 10% sobre o valor atualizado da causa, com exigibilidade suspensa nos termos do artigo 98, § 3º, do Código de Processo Civil.",
@@ -59,10 +59,42 @@
    "IV. Dispositivo",
    "7. Apelação desprovida.",
    "Dispositivos relevantes citados: Medida Provisória 1.704/1998, artigos 6º e 7º; Medida Provisória 1.775-6/1998; Medida Provisória 1.812-9/1999; Medida Provisória 1.962-33/2000, artigo 7º, § 2º; Medida Provisória 2.169-43/2001, artigos 6º e 7º; Código de Processo Civil, artigos 487, inciso III, alínea b, 331, §§ 2º e 3º, 85, §§ 2º e 3º, e 98, § 3º.",
-   "Jurisprudência relevante citada: Superior Tribunal de Justiça, Temas 550 e 1.102. Des. Fed. Carlos Muta, julgada em 06/10/2026, publicada em 09/10/2026; ApCiv 5008922-59.2023.4.03.6000, Rel. Des. Fed. Renata Lotufo, publicação no Diário da Justiça Eletrônico Nacional de 05/11/2025; e ApCiv 5008102-06.2024.4.03.6000, Rel. Des. Fed. Carlos Francisco, publicação no Diário da Justiça Eletrônico Nacional de 15/04/2026."
+   "Jurisprudência relevante citada: Superior Tribunal de Justiça, Temas 550 e 1.102; TRF3, ApCiv 5008922-59.2023.4.03.6000, Rel. Des. Fed. Renata Lotufo, publicação no Diário da Justiça Eletrônico Nacional de 05/11/2025; e ApCiv 5008102-06.2024.4.03.6000, Rel. Des. Fed. Carlos Francisco, publicação no Diário da Justiça Eletrônico Nacional de 15/04/2026."
   ],
   "acordao": [
-   "negou provimento à apelação"
+   "Negou provimento à apelação."
   ]
- }
+ },
+ "versoes": [
+  {
+   "id": "v1",
+   "rotulo": "Minuta inicial do lote",
+   "por": "",
+   "em": "2026-11-18",
+   "origem": "Minuta da LIA conferida no gabinete (lotes de 17 e 18/11/2026)",
+   "paragrafos": {
+    "relatorio": 4,
+    "voto": 29,
+    "ementa": 14,
+    "acordao": 1
+   }
+  },
+  {
+   "id": "v2",
+   "rotulo": "Revisão de 30/11/2026",
+   "por": "Claude",
+   "em": "2026-11-30",
+   "origem": "Revisão contra os autos em 30/11/2026: retirado da jurisprudência da ementa trecho truncado sem número de processo",
+   "paragrafos": {
+    "relatorio": 4,
+    "voto": 29,
+    "ementa": 14,
+    "acordao": 1
+   }
+  }
+ ],
+ "vigente": "v2",
+ "rotulo": "Revisão de 30/11/2026",
+ "registrado_por": "Claude",
+ "edicoes_na_versao": 0
 }
