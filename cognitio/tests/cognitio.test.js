@@ -295,3 +295,44 @@ test('Monocráticas separa os controles do prontuário e discrimina os destinos 
  assert.ok(html.includes('.cog-mono-summary{display:grid;grid-template-columns:minmax(0,1fr) auto'));
  assert.ok(w.includes('acervo processual de '),'a data do acervo deve ser distinguida da data da matriz');
 });
+
+
+test('mesa de trabalho: Monocráticas distingue produção, aptidão e revalidação sem inferir regularidade',()=>{
+ assert.match(html,/function cogWorkspaceMetrics\(k,base,task,visiveis\)/);
+ assert.match(html,/Minuta no acervo/);
+ assert.match(html,/Minuta no PJe/);
+ assert.match(html,/Sem indicação de minuta/);
+ assert.match(html,/Aptidão indicada na planilha/);
+ assert.match(html,/Inteiro teor integralmente comprovado/);
+ assert.match(html,/Reconferência atual pendente/);
+ assert.match(html,/function cogMonoRowMeta\(o\)/);
+ assert.match(html,/Certeza · /);
+ assert.match(html,/Minuta · /);
+});
+
+test('Monocráticas mantém grupos temáticos da matriz separados da classificação histórica de 28/11',()=>{
+ const i=html.indexOf('function cogLoteBar(){'),j=html.indexOf("D.addEventListener('change',e=>{if(e.target.matches('[data-cog-lote-select]'))",i);
+ assert.ok(i>=0&&j>i,'barra de lotes e grupos ausente');
+ const bar=html.slice(i,j);
+ assert.match(bar,/Origem · lote\/série/);
+ assert.match(bar,/Assunto \/ bloco da matriz/);
+ assert.match(bar,/Classificação histórica · 28\/11/);
+ assert.match(bar,/data-cog-grupo/);
+ assert.doesNotMatch(bar,/Grupos de monocráticas/,'grupos não devem duplicar o seletor de lotes');
+ const base=html.slice(html.indexOf('function cogTriBaseOrig(){'),html.indexOf('async function cogLotesCarregar()',html.indexOf('function cogTriBaseOrig(){')));
+ assert.match(base,/COG_MONO_GRUPO/);
+});
+
+test('Triagem, Seleção Prévia e Monocráticas compartilham indicadores contextuais sem misturar os critérios',()=>{
+ const i=html.indexOf('function cogWorkspaceMetrics('),j=html.indexOf('function cogWorkspace(',i);
+ assert.ok(i>=0&&j>i,'faixa de indicadores comum ausente');
+ const metrics=html.slice(i,j);
+ assert.match(metrics,/k==='mono'/);
+ assert.match(metrics,/k==='selecao'/);
+ assert.match(metrics,/k==='triagem'/);
+ assert.match(metrics,/cogTriAnalisado/);
+ assert.match(metrics,/cogTemPendencia/);
+ assert.match(metrics,/cogSelecaoData/);
+ assert.match(metrics,/banco de reserva/i);
+ assert.match(html,/cogWorkspaceMetrics\(k,base,soTarefa,P\)/);
+});
