@@ -112,6 +112,18 @@
    "cor": "#7d6a8a",
    "resultado": "Não vai por decisão monocrática terminativa",
    "modelo": ""
+  },
+  {
+   "id": "t14",
+   "rotulo": "Execução fiscal de conselho · Tema 1.184/STF (sem protesto)",
+   "cor": "#3c763d",
+   "resultado": "Decisão monocrática terminativa"
+  },
+  {
+   "id": "t15",
+   "rotulo": "Execução fiscal de conselho · Súmula 673/STJ (notificação do lançamento)",
+   "cor": "#5b7f95",
+   "resultado": "Decisão monocrática terminativa"
   }
  ],
  "grupo_outros": {
@@ -15495,12 +15507,16 @@
    "executado": "",
    "assunto": "Multas e demais Sanções",
    "assunto_detalhado": "",
-   "grupo": null,
+   "grupo": "t14",
    "tipo_caso": "Conselho profissional · execução fiscal · extinção sem providências prévias (Tema 1.184/STF; Resolução CNJ 547/2024)",
    "resultado": "Ato a proferir: decisão monocrática de desprovimento da apelação do CREA-MS (ID 390854374, 29/04/2026) contra a sentença que extinguiu a execução fiscal pelo artigo 485, VI, do CPC (ID 390854373, 10/03/2026) ‖ Proposta pelos precedentes: desprovimento pelo Tema 1.184/STF (RE 1.355.208), na fórmula das monocráticas do Relator de 26/11/2026 em casos idênticos do CREA-MS (ApCiv 0001375-54.2017.4.03.6003, ID 414109367; ApCiv 0005322-77.2007.4.03.6000, ID 414269213)",
    "modelo": "",
-   "variacoes": [],
-   "observacao": "Executado não citado; sem contrarrazões (despacho ID 390854376). Sem honorários na origem.",
+   "variacoes": [
+    "MONO",
+    "MEDIA",
+    "CONF"
+   ],
+   "observacao": "Executado não citado; sem contrarrazões (despacho ID 390854376). Sem honorários na origem. Minutada em 30/11/2026 (desprovimento, art. 932 do CPC; M07291/M07295 (Tema 1.184, conselho)). Não lançada no PJe.",
    "peculiaridades": "A apelação pede o afastamento da Resolução CNJ 547/2024 e, subsidiariamente, a suspensão em vez da extinção.",
    "peculiaridades_relator": "",
    "orientacao": "",
@@ -15520,9 +15536,10 @@
    },
    "ajustes": [],
    "pendencias": [
-    "Conferir no PJe o comprovante do preparo (ID 390854375, imagem) e a data de intimação da sentença"
+    "Conferir no PJe o comprovante do preparo (ID 390854375, imagem) e a data de intimação da sentença",
+    "Custas da apelação só em imagem (sem texto): conferir o comprovante STN [VALIDAR]"
    ],
-   "minuta": false
+   "minuta": true
   },
   {
    "sessao": "",
@@ -16490,12 +16507,16 @@
    "executado": "",
    "assunto": "Profissional",
    "assunto_detalhado": "",
-   "grupo": null,
+   "grupo": "t14",
    "tipo_caso": "Conselho profissional · execução fiscal sem tentativa prévia de cobrança (Tema 1.184/STF)",
    "resultado": "Ato a proferir: decisão monocrática na apelação do CREA-MS (ID 390969971, 24/06/2026) contra a sentença ID 390969970 (20/05/2026), que extinguiu a execução fiscal sem resolução do mérito (artigo 485, VI, do CPC) por falta de interesse de agir, sem tentativa prévia de cobrança (como o protesto da CDA) ‖ Proposta pelos precedentes: desprovimento (artigo 932 do CPC), na linha do Tema 1.184/STF aplicada pelo Relator nas execuções de conselhos decididas em 19/11/2026 (ex.: 5000461-93.2026.4.03.6000, decisão ID 413738552).",
    "modelo": "",
-   "variacoes": [],
-   "observacao": "Etiquetas: APTO, MONOCRÁTICA TERMINATIVA, Ausência de prévio protesto/cadastro de inadimplentes.",
+   "variacoes": [
+    "MONO",
+    "MEDIA",
+    "CONF"
+   ],
+   "observacao": "Etiquetas: APTO, MONOCRÁTICA TERMINATIVA, Ausência de prévio protesto/cadastro de inadimplentes. Minutada em 30/11/2026 (desprovimento, art. 932 do CPC; M07291/M07295 (Tema 1.184, conselho)). Não lançada no PJe.",
    "peculiaridades": "Executada sem advogado constituído; sem honorários na sentença.",
    "peculiaridades_relator": "",
    "orientacao": "",
@@ -16512,9 +16533,10 @@
    },
    "ajustes": [],
    "pendencias": [
-    "Comprovante de preparo (ID 390969973) é imagem: conferir no PJe se é do Tesouro"
+    "Comprovante de preparo (ID 390969973) é imagem: conferir no PJe se é do Tesouro",
+    "Comprovante do preparo só em imagem (ID 390969973): conferir na consulta STN [VALIDAR]"
    ],
-   "minuta": false
+   "minuta": true
   },
   {
    "sessao": "",
@@ -17186,7 +17208,9 @@
    "tipo_caso": "Conselho profissional · CREA · execução fiscal extinta sem providências prévias (Tema 1.184/STF)",
    "resultado": "Ato a proferir: decisão monocrática de desprovimento da apelação do exequente (ID 402679537, 16/09/2026) contra a sentença que extinguiu a execução fiscal pelo artigo 485, VI, do CPC (ID 402679536, 23/07/2026) ‖ Proposta pelos precedentes: desprovimento, na linha da monocrática do Relator ApCiv 5001022-59.2022.4.03.6000 (ID 413741568, 19/11/2026)",
    "modelo": "",
-   "variacoes": [],
+   "variacoes": [
+    "BAIXA"
+   ],
    "observacao": "Executado não citado; a sentença não fixou honorários.",
    "peculiaridades": "",
    "peculiaridades_relator": "",
@@ -17203,7 +17227,9 @@
     "monocratica": "Sim"
    },
    "ajustes": [],
-   "pendencias": [],
+   "pendencias": [
+    "Não minutada em 30/11/2026: veículo penhorado em 19/02/2023 (avaliado em R$ 15.000,00, acima da dívida); a apelação do CREA-MS insiste nessa garantia. Precisa da linha do Relator antes de aplicar o Tema 1.184."
+   ],
    "minuta": false
   },
   {
@@ -17700,7 +17726,9 @@
    "tipo_caso": "Conselho profissional · execução abaixo do limite do artigo 8º da Lei 12.514/2011 (Tema 1.193/STJ)",
    "resultado": "Ato a proferir: decisão monocrática de desprovimento da apelação do CREA-MS (ID 404793169, 08/12/2025) contra a sentença que extinguiu a execução fiscal de R$ 4.960,42, inferior ao limite do artigo 8º da Lei 12.514/2011 na data do ajuizamento (R$ 5.012,47), pelo artigo 485, VI, do CPC, com honorários de 10% do valor da causa (ID 404793168) ‖ Proposta pelos precedentes: desprovimento pelo Tema 1.193/STJ, na fórmula das monocráticas do Relator de 19/11/2026 (ApCiv 5002131-11.2022.4.03.6000, ID 413745929; ApCiv 5002238-55.2022.4.03.6000, ID 413745917), com majoração dos honorários (artigo 85, § 11, do CPC)",
    "modelo": "",
-   "variacoes": [],
+   "variacoes": [
+    "BAIXA"
+   ],
    "observacao": "Contrarrazões do executado (ID 404793179, 07/10/2026), com procuração (ID 404793180): pedem, além da manutenção, o reconhecimento da prescrição.",
    "peculiaridades": "",
    "peculiaridades_relator": "",
@@ -17720,7 +17748,8 @@
    "ajustes": [],
    "pendencias": [
     "Conferir no PJe o comprovante de preparo juntado com a apelação (ID 404793170, imagem sem texto)",
-    "Tempestividade: o conselho alega ciência em 21/10/2025 (alegação da parte); conferir a intimação da sentença"
+    "Tempestividade: o conselho alega ciência em 21/10/2025 (alegação da parte); conferir a intimação da sentença",
+    "Não minutada em 30/11/2026: a sentença (piso do art. 8º da Lei 12.514/2011) condenou o CREA-MS em 10% de honorários, mas o executado não tinha advogado antes da sentença; a apelação ataca os honorários e pode merecer provimento parcial."
    ],
    "minuta": false
   },
@@ -18578,12 +18607,16 @@
    "executado": "",
    "assunto": "Conselhos Regionais e Afins (Anuidade)",
    "assunto_detalhado": "",
-   "grupo": null,
+   "grupo": "t14",
    "tipo_caso": "Conselho profissional · execução fiscal sem providências prévias (Tema 1.184/STF)",
    "resultado": "Ato a proferir: decisão monocrática de desprovimento da apelação do CREA-MS (ID 390974530, 14/07/2026) contra a sentença que extinguiu a execução pelo artigo 485, VI, do CPC (ID 390974529, 12/06/2026) ‖ Proposta pelos precedentes: desprovimento pelo Tema 1.184/STF, na fórmula das monocráticas do Relator de 26/11/2026 (ApCiv 5006878-38.2021.4.03.6000, ID 414169954; ApCiv 5006284-92.2019.4.03.6000, ID 414114372)",
    "modelo": "",
-   "variacoes": [],
-   "observacao": "Preparo por GRU Judicial paga na CAIXA em 14/07/2026 (ID 390974531).",
+   "variacoes": [
+    "MONO",
+    "MEDIA",
+    "CONF"
+   ],
+   "observacao": "Preparo por GRU Judicial paga na CAIXA em 14/07/2026 (ID 390974531). Minutada em 30/11/2026 (desprovimento, art. 932 do CPC; M07291/M07295 (Tema 1.184, conselho)). Não lançada no PJe.",
    "peculiaridades": "",
    "peculiaridades_relator": "",
    "orientacao": "",
@@ -18602,9 +18635,10 @@
    },
    "ajustes": [],
    "pendencias": [
-    "Definir o critério para a GRU Judicial paga na CAIXA depois de 03/04/2026 (ID 390974531)"
+    "Definir o critério para a GRU Judicial paga na CAIXA depois de 03/04/2026 (ID 390974531)",
+    "Preparo: GRU paga na CAIXA em 14/07/2026; conferir se o recolhimento fora do PagTesouro é aceito [VALIDAR]"
    ],
-   "minuta": false
+   "minuta": true
   },
   {
    "sessao": "",
@@ -20007,6 +20041,523 @@
    "ajustes": [],
    "pendencias": [],
    "minuta": false
+  },
+  {
+   "sessao": "",
+   "item": 220,
+   "processo": "5008374-10.2018.4.03.6000",
+   "recurso": "Apelação",
+   "partes": "CONSELHO REGIONAL DE PSICOLOGIA DE MS - 14ª REGIÃO x GISELE DAL POGETO DE DEUS",
+   "exequente": "",
+   "executado": "",
+   "assunto": "Dívida Ativa (Execução Fiscal)",
+   "assunto_detalhado": "",
+   "grupo": "t14",
+   "tipo_caso": "Conselho profissional · execução fiscal · extinção sem providências prévias (Tema 1.184/STF; Resolução CNJ 547/2024)",
+   "resultado": "Ato a proferir: decisão monocrática de desprovimento da apelação (ID 405387101) contra a sentença de extinção (ID 405387098), artigo 932 do CPC",
+   "modelo": "M07291/M07295 (Tema 1.184, conselho)",
+   "variacoes": [
+    "MONO",
+    "MEDIA",
+    "CONF"
+   ],
+   "observacao": "Minutada em 30/11/2026 (desprovimento, art. 932 do CPC; M07291/M07295 (Tema 1.184, conselho)). Não lançada no PJe.",
+   "peculiaridades": "",
+   "peculiaridades_relator": "",
+   "orientacao": "",
+   "equipe": {
+    "minuta": "",
+    "correcao": "",
+    "situacao": "A minutar"
+   },
+   "pecas": [
+    {
+     "peca": "Sentença",
+     "id": "405387098",
+     "data": ""
+    },
+    {
+     "peca": "Apelação",
+     "id": "405387101",
+     "data": ""
+    }
+   ],
+   "mpf": "",
+   "triagem": {
+    "ato": "Decisão monocrática de desprovimento (artigo 932 do CPC)",
+    "monocratica": "Sim",
+    "preparo": "Não verificado"
+   },
+   "ajustes": [],
+   "pendencias": [],
+   "minuta": true
+  },
+  {
+   "sessao": "",
+   "item": 221,
+   "processo": "5002587-29.2020.4.03.6000",
+   "recurso": "Apelação",
+   "partes": "CONSELHO REGIONAL DE CONTABILIDADE DO MATO GROSSO DO SUL x ENOQUE DE ARAUJO FERREIRA",
+   "exequente": "",
+   "executado": "",
+   "assunto": "Dívida Ativa (Execução Fiscal)",
+   "assunto_detalhado": "",
+   "grupo": "t14",
+   "tipo_caso": "Conselho profissional · execução fiscal · extinção sem providências prévias (Tema 1.184/STF; Resolução CNJ 547/2024)",
+   "resultado": "Ato a proferir: decisão monocrática de desprovimento da apelação (ID 405384985) contra a sentença de extinção (ID 405384982), artigo 932 do CPC",
+   "modelo": "M07291/M07295 (Tema 1.184, conselho)",
+   "variacoes": [
+    "MONO",
+    "MEDIA",
+    "CONF"
+   ],
+   "observacao": "Minutada em 30/11/2026 (desprovimento, art. 932 do CPC; M07291/M07295 (Tema 1.184, conselho)). Não lançada no PJe.",
+   "peculiaridades": "",
+   "peculiaridades_relator": "",
+   "orientacao": "",
+   "equipe": {
+    "minuta": "",
+    "correcao": "",
+    "situacao": "A minutar"
+   },
+   "pecas": [
+    {
+     "peca": "Sentença",
+     "id": "405384982",
+     "data": ""
+    },
+    {
+     "peca": "Apelação",
+     "id": "405384985",
+     "data": ""
+    }
+   ],
+   "mpf": "",
+   "triagem": {
+    "ato": "Decisão monocrática de desprovimento (artigo 932 do CPC)",
+    "monocratica": "Sim",
+    "preparo": "Não verificado"
+   },
+   "ajustes": [],
+   "pendencias": [],
+   "minuta": true
+  },
+  {
+   "sessao": "",
+   "item": 222,
+   "processo": "0011723-77.2016.4.03.6000",
+   "recurso": "Apelação",
+   "partes": "CONSELHO REGIONAL DE CONTABILIDADE DO MATO GROSSO DO SUL x ROSANGELA PANIAGO AJALA FERNANDES",
+   "exequente": "",
+   "executado": "",
+   "assunto": "Dívida Ativa (Execução Fiscal)",
+   "assunto_detalhado": "",
+   "grupo": "t14",
+   "tipo_caso": "Conselho profissional · execução fiscal · extinção sem providências prévias (Tema 1.184/STF; Resolução CNJ 547/2024)",
+   "resultado": "Ato a proferir: decisão monocrática de desprovimento da apelação (ID 402672987) contra a sentença de extinção (ID 402672985), artigo 932 do CPC",
+   "modelo": "M07291/M07295 (Tema 1.184, conselho)",
+   "variacoes": [
+    "MONO",
+    "MEDIA",
+    "CONF"
+   ],
+   "observacao": "Minutada em 30/11/2026 (desprovimento, art. 932 do CPC; M07291/M07295 (Tema 1.184, conselho)). Não lançada no PJe.",
+   "peculiaridades": "",
+   "peculiaridades_relator": "",
+   "orientacao": "",
+   "equipe": {
+    "minuta": "",
+    "correcao": "",
+    "situacao": "A minutar"
+   },
+   "pecas": [
+    {
+     "peca": "Sentença",
+     "id": "402672985",
+     "data": ""
+    },
+    {
+     "peca": "Apelação",
+     "id": "402672987",
+     "data": ""
+    }
+   ],
+   "mpf": "",
+   "triagem": {
+    "ato": "Decisão monocrática de desprovimento (artigo 932 do CPC)",
+    "monocratica": "Sim",
+    "preparo": "PagTesouro ID 414244465 (pago em 22/09/2026)"
+   },
+   "ajustes": [],
+   "pendencias": [
+    "Valor da causa não localizado no texto extraído [VALIDAR]",
+    "Multas (não anuidades): conferir se cabe o parágrafo sobre natureza do crédito",
+    "Preparo: PagTesouro ID 414244465 (pago em 22/09/2026). Comprovações do preparo juntadas entre 24 e 26/11/2026, após os despachos do Relator de 12-13/11; o PJe registrou \"decorrido prazo\" pelo prazo simples, mas, com o prazo em dobro da autarquia (art. 183 do CPC), são tempestivas, e o pagamento é anterior ou igual à data da apelação."
+   ],
+   "minuta": true
+  },
+  {
+   "sessao": "",
+   "item": 223,
+   "processo": "5000491-52.2022.4.03.6006",
+   "recurso": "Apelação",
+   "partes": "CONSELHO REGIONAL DE CONTABILIDADE DO MATO GROSSO DO SUL x RUY RUYTHER RIBEIRO DE CASSIO ANANIAS",
+   "exequente": "",
+   "executado": "",
+   "assunto": "Dívida Ativa (Execução Fiscal)",
+   "assunto_detalhado": "",
+   "grupo": "t14",
+   "tipo_caso": "Conselho profissional · execução fiscal · extinção sem providências prévias (Tema 1.184/STF; Resolução CNJ 547/2024)",
+   "resultado": "Ato a proferir: decisão monocrática de desprovimento da apelação (ID 403310194) contra a sentença de extinção (ID 403310192), artigo 932 do CPC",
+   "modelo": "M07291/M07295 (Tema 1.184, conselho)",
+   "variacoes": [
+    "MONO",
+    "MEDIA",
+    "CONF"
+   ],
+   "observacao": "Minutada em 30/11/2026 (desprovimento, art. 932 do CPC; M07291/M07295 (Tema 1.184, conselho)). Não lançada no PJe.",
+   "peculiaridades": "",
+   "peculiaridades_relator": "",
+   "orientacao": "",
+   "equipe": {
+    "minuta": "",
+    "correcao": "",
+    "situacao": "A minutar"
+   },
+   "pecas": [
+    {
+     "peca": "Sentença",
+     "id": "403310192",
+     "data": ""
+    },
+    {
+     "peca": "Apelação",
+     "id": "403310194",
+     "data": ""
+    }
+   ],
+   "mpf": "",
+   "triagem": {
+    "ato": "Decisão monocrática de desprovimento (artigo 932 do CPC)",
+    "monocratica": "Sim",
+    "preparo": "Não verificado"
+   },
+   "ajustes": [],
+   "pendencias": [],
+   "minuta": true
+  },
+  {
+   "sessao": "",
+   "item": 224,
+   "processo": "5003584-75.2021.4.03.6000",
+   "recurso": "Apelação",
+   "partes": "CONSELHO REGIONAL DE CONTABILIDADE DO MATO GROSSO DO SUL x ISRAUL CARDOSO DE ANDRADE",
+   "exequente": "",
+   "executado": "",
+   "assunto": "Dívida Ativa (Execução Fiscal)",
+   "assunto_detalhado": "",
+   "grupo": "t14",
+   "tipo_caso": "Conselho profissional · execução fiscal · extinção sem providências prévias (Tema 1.184/STF; Resolução CNJ 547/2024)",
+   "resultado": "Ato a proferir: decisão monocrática de desprovimento da apelação (ID 402694004) contra a sentença de extinção (ID 402694002), artigo 932 do CPC",
+   "modelo": "M07291/M07295 (Tema 1.184, conselho)",
+   "variacoes": [
+    "MONO",
+    "MEDIA",
+    "CONF"
+   ],
+   "observacao": "Minutada em 30/11/2026 (desprovimento, art. 932 do CPC; M07291/M07295 (Tema 1.184, conselho)). Não lançada no PJe.",
+   "peculiaridades": "",
+   "peculiaridades_relator": "",
+   "orientacao": "",
+   "equipe": {
+    "minuta": "",
+    "correcao": "",
+    "situacao": "A minutar"
+   },
+   "pecas": [
+    {
+     "peca": "Sentença",
+     "id": "402694002",
+     "data": ""
+    },
+    {
+     "peca": "Apelação",
+     "id": "402694004",
+     "data": ""
+    }
+   ],
+   "mpf": "",
+   "triagem": {
+    "ato": "Decisão monocrática de desprovimento (artigo 932 do CPC)",
+    "monocratica": "Sim",
+    "preparo": "PagTesouro ID 414246205 (22/09/2026)"
+   },
+   "ajustes": [],
+   "pendencias": [
+    "Preparo: PagTesouro ID 414246205 (22/09/2026). Comprovações do preparo juntadas entre 24 e 26/11/2026, após os despachos do Relator de 12-13/11; o PJe registrou \"decorrido prazo\" pelo prazo simples, mas, com o prazo em dobro da autarquia (art. 183 do CPC), são tempestivas, e o pagamento é anterior ou igual à data da apelação."
+   ],
+   "minuta": true
+  },
+  {
+   "sessao": "",
+   "item": 225,
+   "processo": "5005503-07.2018.4.03.6000",
+   "recurso": "Apelação",
+   "partes": "CONSELHO REGIONAL DE CONTABILIDADE DO MATO GROSSO DO SUL x MARIA DE LOURDES SANTOS DE REZENDE",
+   "exequente": "",
+   "executado": "",
+   "assunto": "Dívida Ativa (Execução Fiscal)",
+   "assunto_detalhado": "",
+   "grupo": "t14",
+   "tipo_caso": "Conselho profissional · execução fiscal · extinção sem providências prévias (Tema 1.184/STF; Resolução CNJ 547/2024)",
+   "resultado": "Ato a proferir: decisão monocrática de desprovimento da apelação (ID 402679167) contra a sentença de extinção (ID 402679165), artigo 932 do CPC",
+   "modelo": "M07291/M07295 (Tema 1.184, conselho)",
+   "variacoes": [
+    "MONO",
+    "MEDIA",
+    "CONF"
+   ],
+   "observacao": "Minutada em 30/11/2026 (desprovimento, art. 932 do CPC; M07291/M07295 (Tema 1.184, conselho)). Não lançada no PJe.",
+   "peculiaridades": "",
+   "peculiaridades_relator": "",
+   "orientacao": "",
+   "equipe": {
+    "minuta": "",
+    "correcao": "",
+    "situacao": "A minutar"
+   },
+   "pecas": [
+    {
+     "peca": "Sentença",
+     "id": "402679165",
+     "data": ""
+    },
+    {
+     "peca": "Apelação",
+     "id": "402679167",
+     "data": ""
+    }
+   ],
+   "mpf": "",
+   "triagem": {
+    "ato": "Decisão monocrática de desprovimento (artigo 932 do CPC)",
+    "monocratica": "Sim",
+    "preparo": "PagTesouro ID 414244481 (10/09/2026)"
+   },
+   "ajustes": [],
+   "pendencias": [
+    "Preparo: PagTesouro ID 414244481 (10/09/2026). Comprovações do preparo juntadas entre 24 e 26/11/2026, após os despachos do Relator de 12-13/11; o PJe registrou \"decorrido prazo\" pelo prazo simples, mas, com o prazo em dobro da autarquia (art. 183 do CPC), são tempestivas, e o pagamento é anterior ou igual à data da apelação."
+   ],
+   "minuta": true
+  },
+  {
+   "sessao": "",
+   "item": 226,
+   "processo": "5000674-12.2020.4.03.6000",
+   "recurso": "Apelação",
+   "partes": "CONSELHO REGIONAL DE ENFERMAGEM DE MATO GROSSO DO SUL x MARISTELA RODRIGUES DIAS",
+   "exequente": "",
+   "executado": "",
+   "assunto": "Dívida Ativa (Execução Fiscal)",
+   "assunto_detalhado": "",
+   "grupo": "t14",
+   "tipo_caso": "Conselho profissional · execução fiscal · extinção sem providências prévias (Tema 1.184/STF; Resolução CNJ 547/2024)",
+   "resultado": "Ato a proferir: decisão monocrática de desprovimento da apelação (ID 390507123) contra a sentença de extinção (ID 390507122), artigo 932 do CPC",
+   "modelo": "M07291/M07295 (Tema 1.184, conselho)",
+   "variacoes": [
+    "MONO",
+    "MEDIA",
+    "CONF"
+   ],
+   "observacao": "Minutada em 30/11/2026 (desprovimento, art. 932 do CPC; M07291/M07295 (Tema 1.184, conselho)). Não lançada no PJe.",
+   "peculiaridades": "",
+   "peculiaridades_relator": "",
+   "orientacao": "",
+   "equipe": {
+    "minuta": "",
+    "correcao": "",
+    "situacao": "A minutar"
+   },
+   "pecas": [
+    {
+     "peca": "Sentença",
+     "id": "390507122",
+     "data": ""
+    },
+    {
+     "peca": "Apelação",
+     "id": "390507123",
+     "data": ""
+    }
+   ],
+   "mpf": "",
+   "triagem": {
+    "ato": "Decisão monocrática de desprovimento (artigo 932 do CPC)",
+    "monocratica": "Sim",
+    "preparo": "PagTesouro ID 414488648 (07/05/2026)"
+   },
+   "ajustes": [],
+   "pendencias": [
+    "Preparo: PagTesouro ID 414488648 (07/05/2026). Comprovações do preparo juntadas entre 24 e 26/11/2026, após os despachos do Relator de 12-13/11; o PJe registrou \"decorrido prazo\" pelo prazo simples, mas, com o prazo em dobro da autarquia (art. 183 do CPC), são tempestivas, e o pagamento é anterior ou igual à data da apelação."
+   ],
+   "minuta": true
+  },
+  {
+   "sessao": "",
+   "item": 227,
+   "processo": "5000646-44.2020.4.03.6000",
+   "recurso": "Apelação",
+   "partes": "CONSELHO REGIONAL DE ENFERMAGEM DE MATO GROSSO DO SUL x MARIA JOSE PALMEIRA DE MACEDO ALVES FERREIRA",
+   "exequente": "",
+   "executado": "",
+   "assunto": "Dívida Ativa (Execução Fiscal)",
+   "assunto_detalhado": "",
+   "grupo": "t14",
+   "tipo_caso": "Conselho profissional · execução fiscal · extinção sem providências prévias (Tema 1.184/STF; Resolução CNJ 547/2024)",
+   "resultado": "Ato a proferir: decisão monocrática de desprovimento da apelação (ID 390611671) contra a sentença de extinção (ID 390611670), artigo 932 do CPC",
+   "modelo": "M07291/M07295 (Tema 1.184, conselho)",
+   "variacoes": [
+    "MONO",
+    "MEDIA",
+    "CONF"
+   ],
+   "observacao": "Minutada em 30/11/2026 (desprovimento, art. 932 do CPC; M07291/M07295 (Tema 1.184, conselho)). Não lançada no PJe.",
+   "peculiaridades": "",
+   "peculiaridades_relator": "",
+   "orientacao": "",
+   "equipe": {
+    "minuta": "",
+    "correcao": "",
+    "situacao": "A minutar"
+   },
+   "pecas": [
+    {
+     "peca": "Sentença",
+     "id": "390611670",
+     "data": ""
+    },
+    {
+     "peca": "Apelação",
+     "id": "390611671",
+     "data": ""
+    }
+   ],
+   "mpf": "",
+   "triagem": {
+    "ato": "Decisão monocrática de desprovimento (artigo 932 do CPC)",
+    "monocratica": "Sim",
+    "preparo": "PagTesouro ID 414494318 (26/06/2026)"
+   },
+   "ajustes": [],
+   "pendencias": [
+    "Preparo: PagTesouro ID 414494318 (26/06/2026). Comprovações do preparo juntadas entre 24 e 26/11/2026, após os despachos do Relator de 12-13/11; o PJe registrou \"decorrido prazo\" pelo prazo simples, mas, com o prazo em dobro da autarquia (art. 183 do CPC), são tempestivas, e o pagamento é anterior ou igual à data da apelação."
+   ],
+   "minuta": true
+  },
+  {
+   "sessao": "",
+   "item": 228,
+   "processo": "0006790-32.2014.4.03.6000",
+   "recurso": "Apelação",
+   "partes": "CONSELHO REGIONAL DE CONTABILIDADE DO MATO GROSSO DO SUL x SONIA CORVALAN",
+   "exequente": "",
+   "executado": "",
+   "assunto": "Dívida Ativa (Execução Fiscal)",
+   "assunto_detalhado": "",
+   "grupo": "t14",
+   "tipo_caso": "Conselho profissional · execução fiscal · extinção sem providências prévias (Tema 1.184/STF; Resolução CNJ 547/2024)",
+   "resultado": "Ato a proferir: decisão monocrática de desprovimento da apelação (ID 403303490) contra a sentença de extinção (ID 403303489), artigo 932 do CPC",
+   "modelo": "M07291/M07295 (Tema 1.184, conselho)",
+   "variacoes": [
+    "MONO",
+    "MEDIA",
+    "CONF"
+   ],
+   "observacao": "Minutada em 30/11/2026 (desprovimento, art. 932 do CPC; M07291/M07295 (Tema 1.184, conselho)). Não lançada no PJe.",
+   "peculiaridades": "",
+   "peculiaridades_relator": "",
+   "orientacao": "",
+   "equipe": {
+    "minuta": "",
+    "correcao": "",
+    "situacao": "A minutar"
+   },
+   "pecas": [
+    {
+     "peca": "Sentença",
+     "id": "403303489",
+     "data": ""
+    },
+    {
+     "peca": "Apelação",
+     "id": "403303490",
+     "data": ""
+    }
+   ],
+   "mpf": "",
+   "triagem": {
+    "ato": "Decisão monocrática de desprovimento (artigo 932 do CPC)",
+    "monocratica": "Sim",
+    "preparo": "Comprovante ID 414628192 (03/09/2026)"
+   },
+   "ajustes": [],
+   "pendencias": [
+    "REsp 2.276.415 (decisão monocrática de 26/06/2026, citada pelo apelante): conferir o teor antes de assinar [VALIDAR]",
+    "Preparo: Comprovante ID 414628192 (03/09/2026). Comprovações do preparo juntadas entre 24 e 26/11/2026, após os despachos do Relator de 12-13/11; o PJe registrou \"decorrido prazo\" pelo prazo simples, mas, com o prazo em dobro da autarquia (art. 183 do CPC), são tempestivas, e o pagamento é anterior ou igual à data da apelação."
+   ],
+   "minuta": true
+  },
+  {
+   "sessao": "",
+   "item": 229,
+   "processo": "0014423-94.2014.4.03.6000",
+   "recurso": "Apelação",
+   "partes": "CONSELHO REGIONAL DE ENFERMAGEM DE MATO GROSSO DO SUL x ELLIS REGINA SIEGRIST ROCHA",
+   "exequente": "",
+   "executado": "",
+   "assunto": "Dívida Ativa (Execução Fiscal)",
+   "assunto_detalhado": "",
+   "grupo": "t15",
+   "tipo_caso": "Conselho profissional · execução fiscal · crédito não constituído: falta de notificação válida do lançamento (Súmula 673/STJ)",
+   "resultado": "Ato a proferir: decisão monocrática de desprovimento da apelação (ID 402338769) contra a sentença de extinção (ID 402338768), artigo 932 do CPC",
+   "modelo": "M07297 (Súmula 673/STJ)",
+   "variacoes": [
+    "MONO",
+    "MEDIA",
+    "CONF"
+   ],
+   "observacao": "Minutada em 30/11/2026 (desprovimento, art. 932 do CPC; M07297 (Súmula 673/STJ)). Não lançada no PJe.",
+   "peculiaridades": "",
+   "peculiaridades_relator": "",
+   "orientacao": "",
+   "equipe": {
+    "minuta": "",
+    "correcao": "",
+    "situacao": "A minutar"
+   },
+   "pecas": [
+    {
+     "peca": "Sentença",
+     "id": "402338768",
+     "data": ""
+    },
+    {
+     "peca": "Apelação",
+     "id": "402338769",
+     "data": ""
+    }
+   ],
+   "mpf": "",
+   "triagem": {
+    "ato": "Decisão monocrática de desprovimento (artigo 932 do CPC)",
+    "monocratica": "Sim",
+    "preparo": "PagTesouro ID 414496392"
+   },
+   "ajustes": [],
+   "pendencias": [
+    "Preparo: PagTesouro ID 414496392. Comprovações do preparo juntadas entre 24 e 26/11/2026, após os despachos do Relator de 12-13/11; o PJe registrou \"decorrido prazo\" pelo prazo simples, mas, com o prazo em dobro da autarquia (art. 183 do CPC), são tempestivas, e o pagamento é anterior ou igual à data da apelação."
+   ],
+   "minuta": true
   }
  ]
 }
