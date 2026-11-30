@@ -128,7 +128,7 @@ def build(data):
             "pje": {"em": "registrado na planilha"} if x.get("minuta") == "No PJe" else None,
         })
         return x
-    return {
+    result = {
         "schema": "gabcmt.cognitio-monocraticas-planilha",
         "versao": 1,
         "id": "monocraticas-planilha",
@@ -162,12 +162,42 @@ def build(data):
         "itens": [enrich(x) for x in mono],
         "fora_fila": [dict(x, grupo="sessao") for x in sessao],
     }
+    overlay = data.get("consolidacao_28_11")
+    if overlay:
+        by_prefix = {}
+        for group in overlay.get("grupos", []):
+            meta = {
+                "grupo": group.get("id"),
+                "grupo_label": group.get("label"),
+                "certeza": group.get("certeza"),
+                "tipo_caso": group.get("tipo_caso"),
+                "destino_consolidado": group.get("destino"),
+                "prioridade": group.get("prioridade"),
+                "minuta_situacao": group.get("minuta"),
+                "minuta_recuperada": group.get("minutaRecuperada"),
+                "autos_admissibilidade": "Não conferidos no controle de 28/11",
+            }
+            for processo in group.get("processos", []):
+                by_prefix[digits(processo)[:13]] = meta
+        for item in result["itens"] + result["fora_fila"]:
+            legacy = by_prefix.get(digits(item.get("processo"))[:13])
+            if legacy:
+                item["levantamento_28_11"] = dict(legacy)
+        result["consolidacao_28_11"] = overlay
+    return result
 
 
 def main():
     if len(sys.argv) != 3:
         raise SystemExit("Uso: monocraticas_cognitio.py entrada.json saida.json")
     source = json.loads(Path(sys.argv[1]).read_text(encoding="utf-8"))
+    existing_path = Path(__file__).resolve().parents[2] / "acervo/lotes/monocraticas-planilha.json"
+    if not source.get("consolidacao_28_11") and existing_path.exists():
+        try:
+            previous = json.loads(existing_path.read_text(encoding="utf-8"))
+            source["consolidacao_28_11"] = previous.get("consolidacao_28_11")
+        except (OSError, json.JSONDecodeError):
+            pass
     result = build(source)
     Path(sys.argv[2]).write_text(json.dumps(result, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(json.dumps({
