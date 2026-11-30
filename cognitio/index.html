@@ -3530,7 +3530,7 @@ function cogMonoBase(){
   o.monoCerteza=vars.includes('ALTA')||/1\s*[·-]\s*Alta/i.test(certeza)?'ALTA':vars.includes('MEDIA')||/2\s*[·-]\s*Média/i.test(certeza)?'MEDIA':vars.includes('BAIXA')||/3\s*[·-]\s*Baixa/i.test(certeza)?'BAIXA':'SEM';
   o.monoMinuta=it.pje?.em?'PJE':it.minuta===true||it.minuta==='Sim'?'COM':/no pje/i.test(String(it.minuta||''))?'PJE':'SEM';
   o.monoTema=String(it.materia||it.assuntoDet||it.assunto_detalhado||it.assunto||it.tipo_caso||'Sem assunto classificado').trim();
-  o.monoDestino=String(it.destino||'Monocrática');o.monoPronto=String(it.pronto_para_julgar||'');o.monoProntuario=it;
+  o.monoDestino=String(it.destino||'Monocrática');o.monoPronto=String(it.pronto_para_julgar||'');o.monoProntuario=it;o.monoConsolidacao28=it.levantamento_28_11||null;
   o.dest={k:'mono',t:o.monoDestino};o.monoE=true;
   o.hay=nz([o.cnj,o.d,o.classe,o.cl,o.assunto,o.tarefa,o.secao,o.partes,(o.etq||[]).join(' '),o.dest.t,it.tipo_caso,it.resultado,it.observacao,it.materia,it.proposta,it.conferencia,it.registro_conferencia,it.indicacao_atual,it.fila,o.monoTema,o.monoCerteza,o.monoMinuta,o.monoPronto].join(' '));
   L.push(o);
@@ -3579,8 +3579,9 @@ function cogMonoProntuarioResumo(){
  const A=COG_MONO_LOTE.itens||[],n=A.length,extraidos=A.filter(it=>/^(sim|extra[ií]do integralmente|integralmente extra[ií]do)$/i.test(String(it.inteiro_teor_extraido||'').trim())).length;
  const triagem=A.filter(it=>/triagem individual localizada/i.test(String(it.registro_conferencia||''))).length;
  const reconferir=A.filter(it=>/revalida[cç][aã]o atual dos autos pendente/i.test(String(it.registro_conferencia||''))).length;
- const prontos=A.filter(it=>it.pronto_para_julgar==='Sim').length,excecoes=A.filter(it=>it.fila&&it.fila!=='INCLUIR — destino Monocrática').length;
- return '<div class="cog-lotbar cog-lot-groups" aria-label="Prontuário da fila monocrática"><b>Prontuário · inteiro teor e análise dos autos</b><small>Inteiro teor integral comprovado: '+nf(extraidos)+'/'+nf(n)+' · triagem anterior localizada: '+nf(triagem)+' · reconferência atual pendente: '+nf(reconferir)+' · prontos para julgar: '+nf(prontos)+' · fila com ressalva/condição: '+nf(excecoes)+'</small></div>';
+ const prontos=A.filter(it=>it.pronto_para_julgar==='Sim').length,excecoes=A.filter(it=>it.fila&&it.fila!=='INCLUIR — destino Monocrática').length,leg=COG_MONO_LOTE.consolidacao_28_11||{},rel=leg.relacao_com_matriz_atual||{};
+ const legado=leg.total?' · Consolidação 28/11: '+nf(rel.correspondencias_na_fila_ativa||0)+'/'+nf(leg.total)+' relacionados à fila atual · '+nf(rel.fora_da_matriz_atual||0)+' fora da matriz · '+nf(leg.prioritarios||0)+' prioritários':'';
+ return '<div class="cog-lotbar cog-lot-groups" aria-label="Prontuário da fila monocrática"><b>Prontuário · inteiro teor e análise dos autos</b><small>Inteiro teor integral comprovado: '+nf(extraidos)+'/'+nf(n)+' · triagem anterior localizada: '+nf(triagem)+' · reconferência atual pendente: '+nf(reconferir)+' · prontos para julgar: '+nf(prontos)+' · fila com ressalva/condição: '+nf(excecoes)+legado+'</small></div>';
 }
 function cogLoteBar(){
  const idsDest=COG==='triagem'?null:new Set(cogDestinoBase().map(o=>o.d)),L=(COG_LOTES||[]).filter(l=>{if(!idsDest)return true;const full=(_colD.triados?.lotes||[]).find(x=>x.id===l.id);return !full||(full.itens||[]).some(it=>idsDest.has(dg(it.processo)));}),id=COG_LOTE&&COG_LOTE.id||'',opt=(l)=>'<option value="'+esc(l.id)+'"'+(l.id===id?' selected':'')+'>'+esc(l.titulo||l.id)+' · '+nf(l.total||0)+'</option>',G=COG_LOTE?.grupos||[],I=(COG_LOTE?.itens||[]).filter(it=>!idsDest||idsDest.has(dg(it.processo)));
@@ -4888,7 +4889,7 @@ D.addEventListener('toggle',async e=>{
  }
  let indexacao=[],indexErr='',indexGestor=false;
  const show=f=>{
- const v=String(f.Observações||'').trim(),base={},monoItem=profile==='mono'?COG_MONO_BY_ID.get(d):null;
+ const v=String(f.Observações||'').trim(),base={},monoItem=profile==='mono'?COG_MONO_BY_ID.get(d):null,legadoItem=profile==='mono'?monoItem?.levantamento_28_11:null;
  const prRow=(label,value)=>'<div class="kv"><span>'+esc(label)+'</span><p>'+esc(value==null||value===''?'Não registrado':String(value))+'</p></div>';
  const monoProntuario=monoItem?'<div class="cog-op-signs">'+[
   ['Inteiro teor extraído?',monoItem.inteiro_teor_extraido],['Data da extração',monoItem.data_extracao],
@@ -4903,8 +4904,12 @@ D.addEventListener('toggle',async e=>{
  const part=(n,open=false)=>{const [title,keys]=sections[n];return '<details class="cog-q-section cog-q-'+n+'"'+(open?' open':'')+'><summary><b>'+esc(title.replace(/^\d+\s*·\s*/,''))+'</b></summary><div class="cog-quick-fields">'+[...new Set(keys)].filter(k=>fields.has(k)).map(control).join('')+'</div>'+(title.includes('Preparo')?'<div data-quick-preparo-rows></div><p data-q-prep-warn></p>':'')+(title.includes('Análise e Acompanhamento')?acompanhamentoQ(f):'')+'</details>';};
  const section=(title,content)=>'<section class="cog-op-col"><h4>'+esc(title)+'</h4>'+content+'</section>';
  const notes='<section class="cog-op-notes"><h4>Anotações da ficha</h4><div class="cog-op-log">'+(v?'<p class="cog-notes-log">'+esc(v)+'</p>':'<span>Sem anotações registradas.</span>')+'</div><label><span>Nova anotação</span><textarea data-quick-note rows="3" aria-label="Nova anotação" placeholder="Registrar observação, orientação ou providência…"></textarea><small>Acrescentada ao histórico ao salvar.</small></label></section>';
+ const legadoHtml=legadoItem?'<div class="cog-op-signs">'+[
+  ['Grupo no levantamento de 28/11',legadoItem.grupo+' · '+legadoItem.grupo_label],['Classificação anterior',legadoItem.certeza],['Tipo de caso no levantamento',legadoItem.tipo_caso],['Destino/fila anterior',legadoItem.destino_consolidado],['Prioridade anterior',legadoItem.prioridade],['Minuta recuperada',legadoItem.minuta_situacao],['Autos/admissibilidade',legadoItem.autos_admissibilidade]
+ ].map(([k,v])=>prRow(k,v)).join('')+'</div>':'';
  body.innerHTML='<form class="cog-quick-form">'+cogPainelCabeca(o,f,profile)+'<div class="cog-quick-grid cog-op-grid">'+
  (monoProntuario?section('Prontuário · inteiro teor e análise dos autos',monoProntuario):'')+
+ (legadoHtml?section('Levantamento consolidado · 28/11',legadoHtml):'')+
  section('Sinais e acompanhamento','<div class="cog-op-signs">'+cogSignalCell({...o,row:f}).replace(/^<td[^>]*>/,'<div>').replace(/<\/td>$/,'</div>')+'</div>'+cogPainelProducao(f,profile)+part(1,false)+part(7,true)+part(6,false)+part(3,false)+part(4,false)+part(5,false))+
  section('Caso, conteúdo e observações',cogPainelResumo(o,f,profile)+part(0,true)+notes+part(2,false)+ix)+'</div><footer class="cog-op-foot"><span>Dados compartilhados com a ficha única · nenhum registro paralelo.</span><span role="status" aria-live="polite"></span></footer></form>';
  el.querySelector('summary small').textContent=v?v.split(/\n/).filter(Boolean).length+' anotação(ões)':'';
