@@ -1,6 +1,7 @@
 import os, sys, unittest
 sys.path.insert(0, os.path.dirname(__file__))
-from pauta_triado import aplicar
+import json, tempfile
+from pauta_triado import aplicar, cnjs_pautados
 
 
 class PautaTriado(unittest.TestCase):
@@ -21,6 +22,13 @@ class PautaTriado(unittest.TestCase):
         self.assertNotIn('N', R, 'processo fora da ficha não ganha registro novo')
         self.assertEqual(sorted(m[0] for m in mud), ['A', 'B'])
         self.assertNotIn('Destino - Confirmado por', R['A']['triagem'])
+
+    def test_sessao_ja_realizada_nao_conta(self):
+        with tempfile.TemporaryDirectory() as d:
+            for data, cnj in [('2026-11-13', 'VELHO'), ('2026-11-30', 'HOJE'), ('2026-12-07', 'FUTURO')]:
+                json.dump({'itens': [{'cnj': cnj}], 'previa': [{'cnj': 'PREVIA'}]}, open(os.path.join(d, data + '.json'), 'w'))
+            json.dump({'x': 1}, open(os.path.join(d, 'calendario.json'), 'w'))
+            self.assertEqual(cnjs_pautados(d, '2026-11-30'), {'HOJE': '2026-11-30', 'FUTURO': '2026-12-07'})
 
 
 if __name__ == '__main__':

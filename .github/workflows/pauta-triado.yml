@@ -1,5 +1,5 @@
 name: Pauta · triado automático
-# Processo incluído em pauta oficial (acervo/sessoes/AAAA-MM-DD.json › itens) passa a "Triado" na ficha, com destino
+# Processo incluído em pauta oficial de hoje em diante (acervo/sessoes/AAAA-MM-DD.json › itens) passa a "Triado" na ficha, com destino
 # "Sessão" se estiver vazio (scripts/triagem/pauta_triado.py). Não altera "A reconferir" nem destino já registrado.
 # Commits deste fluxo (GITHUB_TOKEN) não disparam fluxos de novo.
 on:
