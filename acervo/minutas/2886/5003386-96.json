@@ -1,12 +1,12 @@
 {
  "schema": "gabcmt.minuta",
- "versao": 1,
+ "versao": 2,
  "lote": "2886",
  "processo": "5003386-96.2025.4.03.6000",
  "sessao": "2026-12-07",
  "item": 158,
- "origem": "Minuta da LIA conferida no gabinete (lotes de 17 e 18/11/2026)",
- "atualizado_em": "2026-11-18",
+ "origem": "Minuta da LIA conferida no gabinete (lotes de 17 e 18/11/2026) · 01/12/2026: relatório completado com a leitura dos embargos de declaração no PJe; voto e ementa mantidos.",
+ "atualizado_em": "2026-12-01",
  "secoes": {
   "relatorio": [
    "Trata-se de embargos de declaração contra acórdão assim ementado:",
@@ -22,8 +22,10 @@
    "O disposto no artigo 2º-A da Lei 9.494/1997 ou a tese do Tema 499/STF somente se aplica às ações coletivas, de rito ordinário, ajuizadas por associações civis na condição de representantes processuais de associados, em nome destes e na defesa dos interesses destes, mediante respectiva autorização e relação nominal, enquanto nas ações civis públicas, como no caso, entre outras ações coletivas, o legitimado atua como substituto processual, em nome próprio e na defesa de direito alheio, dispensadas autorização dos membros da categoria ou apresentação de relação nominal dos substituídos.",
    "Não socorre à parte executada eventual invocação da decisão proferida em abril de 1997 na ADI 1.576 MC, que validou naquela ocasião a restrição dos efeitos da sentença proferida em ação civil pública à competência territorial do órgão prolator, pois restou absolutamente superada pela evolução jurisprudencial vinculante da Suprema Corte.",
    "IV. DISPOSITIVO",
-   "Apelação provida. Alegou-se omissão, inclusive em prequestionamento, pois: [VALIDAR: o inteiro teor dos embargos de declaração não consta dos documentos disponibilizados; conferir e especificar os vícios e as questões suscitadas pela embargante].",
-   "Em resposta aos embargos de declaração, pugnou-se por sua rejeição. A parte embargada sustentou que o acórdão enfrentou fundamentadamente os pontos controvertidos e que os embargos inovam e reiteram argumentos recursais com o propósito de modificar o resultado do julgamento. A Procuradoria Regional da República deixou de opinar quanto ao mérito, por ausência de hipótese de intervenção (ID 388370218). É o relatório."
+   "Apelação provida.",
+   "Alegou-se omissão, inclusive em prequestionamento, pois: (1) o acórdão não se manifestou sobre a prescrição da pretensão executória, arguida na impugnação ao cumprimento de sentença e nas contrarrazões de apelação; (2) o protesto não se presta à interrupção da prescrição, ausente demonstração da legitimidade e da impossibilidade de execução pela parte dentro do prazo; (3) a matéria foi afetada ao Tema 1.033/STJ, impondo-se a suspensão da execução; (4) há prescrição para a habilitação de sucessores, matéria afetada ao Tema 1.254/STJ, com determinação de sobrestamento; e (5) houve falta de fundamentação e ofensa à ampla defesa. Requereu o acolhimento dos embargos, com efeitos infringentes, e a intimação da parte contrária, nos termos do artigo 1.023, § 2º, do CPC (ID 405816628).",
+   "Em resposta aos embargos de declaração, pugnou-se por sua rejeição. A parte embargada sustentou que o acórdão enfrentou fundamentadamente os pontos controvertidos e que os embargos inovam e reiteram argumentos recursais com o propósito de modificar o resultado do julgamento. A Procuradoria Regional da República deixou de opinar quanto ao mérito, por ausência de hipótese de intervenção (ID 388370218).",
+   "É o relatório."
   ],
   "voto": [
    "O Desembargador Federal Carlos Muta (Relator):",
@@ -62,5 +64,21 @@
   "acordao": [
    "Rejeitou os embargos de declaração."
   ]
- }
+ },
+ "versoes": [
+  {
+   "id": "v1",
+   "rotulo": "Minuta da LIA conferida (17-18/11/2026)",
+   "por": "Gabinete",
+   "em": "2026-11-18"
+  },
+  {
+   "id": "v2",
+   "rotulo": "Relatório com os embargos lidos no PJe (01/12/2026)",
+   "por": "Claude",
+   "em": "2026-12-01",
+   "origem": "01/12/2026: relatório completado com a leitura dos embargos de declaração no PJe; voto e ementa mantidos."
+  }
+ ],
+ "vigente": "v2"
 }

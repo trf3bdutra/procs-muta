@@ -1,12 +1,12 @@
 {
  "schema": "gabcmt.minuta",
- "versao": 1,
+ "versao": 2,
  "lote": "2886",
  "processo": "5002655-66.2026.4.03.6000",
  "sessao": "2026-12-07",
  "item": 154,
- "origem": "Minuta da LIA conferida no gabinete (lotes de 17 e 18/11/2026)",
- "atualizado_em": "2026-11-18",
+ "origem": "Minuta da LIA conferida no gabinete (lotes de 17 e 18/11/2026) · 01/12/2026: relatório completado com a leitura dos embargos de declaração no PJe; voto e ementa mantidos.",
+ "atualizado_em": "2026-12-01",
  "secoes": {
   "relatorio": [
    "Trata-se de embargos de declaração contra acórdão assim ementado:",
@@ -26,7 +26,7 @@
    "Apelação provida.",
    "Dispositivos relevantes citados: Leis 8.622 e 8.627/1993; Lei 7.347/1985, artigo 16; Lei 9.494/1997; CPC, artigos 535, § 8º, e 2º-A; MP 1.704/1998 e MP 2.169-43/2001, artigos 6º e 7º.",
    "Jurisprudência relevante citada: STF, Temas 1.075, 499 e 733; ARE 1.585.247 e ADI 1.576 MC; STJ, ProAfR no REsp 2.234.888, AgInt no REsp 1.841.604, AgInt no AREsp 2.996.314 e AgInt no AREsp 2.993.227; TRF3, ApCiv 5005688-98.2025.4.03.6000; STJ, Temas 1.102 e 550, e AgInt nos EDcl no REsp 1.513.012.",
-   "Alegou-se omissão, inclusive em prequestionamento, pois: [VALIDAR: o conteúdo integral dos embargos de declaração opostos pela União não consta dos documentos selecionados; conferir as alegações específicas no ID 404355836] (ID 404355836).",
+   "Alegou-se omissão, inclusive em prequestionamento, pois: (1) a ação civil pública foi proposta e julgada sob a vigência da redação do artigo 16 da Lei 7.347/1985 dada pela Lei 9.494/1997, que limitava a eficácia da coisa julgada à competência territorial do órgão prolator, sem que a sentença tenha afastado sua incidência, o que conduz à ilegitimidade ativa da parte exequente; (2) o Tema 1.075/STF não se aplica retroativamente, diante da validade do artigo 16 da Lei 7.347/1985 reconhecida na ADI 1.576 e da necessidade de ação rescisória, nos termos do Tema 733/STF, com violação ao artigo 5º, XXXVII, LIII e LIV, da Constituição Federal; (3) o sentido da condenação deve ser extraído do pedido, que se limitou aos servidores de órgãos situados no Estado de Mato Grosso do Sul, nos termos dos artigos 2º, 5º, 141, 322, § 2º, 489, § 3º, e 492 do Código de Processo Civil; (4) o caso se amolda ao Tema 1.302/STJ, impondo-se a suspensão do feito até o respectivo julgamento; e (5) as centenas de execuções ajuizadas em todo o país com base na ACP 0005019-15.1997.4.03.6000 exigem a ponderação das consequências práticas da decisão, nos termos do artigo 20 da LINDB. Requereu o acolhimento dos embargos, com efeitos infringentes, e o prequestionamento explícito dos dispositivos legais e constitucionais apontados (ID 404355836).",
    "Em resposta aos embargos de declaração, pugnou-se por sua rejeição (ID 406982280).",
    "A Procuradoria Regional da República (ID 392717130) deixou de opinar quanto ao mérito, por ausência de hipótese de intervenção.",
    "É o relatório."
@@ -69,5 +69,21 @@
   "acordao": [
    "Rejeitou os embargos de declaração."
   ]
- }
+ },
+ "versoes": [
+  {
+   "id": "v1",
+   "rotulo": "Minuta da LIA conferida (17-18/11/2026)",
+   "por": "Gabinete",
+   "em": "2026-11-18"
+  },
+  {
+   "id": "v2",
+   "rotulo": "Relatório com os embargos lidos no PJe (01/12/2026)",
+   "por": "Claude",
+   "em": "2026-12-01",
+   "origem": "01/12/2026: relatório completado com a leitura dos embargos de declaração no PJe; voto e ementa mantidos."
+  }
+ ],
+ "vigente": "v2"
 }
