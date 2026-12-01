@@ -601,3 +601,110 @@ def painel_pecas(H):
               '<div class="pc-grid">' + ''.join(cards) + '</div></section>')
     k = ini[0].start()
     return H[:k] + painel + H[k:]
+
+
+def tipos_subtopico(H):
+    """Distingue no sumário, nos índices dos capítulos e no painel das peças o molde (partes da peça) do aprofundamento
+    (regras, questões, blocos e roteiros), com uma marca por tipo."""
+    import re as _re
+    if 'id="tp-css"' in H:
+        return H
+    H = _re.sub(r'data-mngo="([a-z0-9-]+-(regras|questoes|blocos|roteiros))"', r'data-mngo="\1" data-tp="\2"', H)
+    H = _re.sub(r'<li>(<a href="#mn-[a-z0-9-]+" data-mngo="[a-z0-9-]+" data-tp=)', r'<li class="ap">\1', H)
+    css = ('<style id="tp-css">'
+           '.mn-toc li.ap a{font-size:12.5px;display:flex;gap:6px;align-items:baseline}'
+           '.mn-toc li:not(.ap)+li.ap{margin-top:5px;padding-top:5px;border-top:1px dashed var(--line2)}'
+           '.mn-toc a[data-tp]::before,.pc-ap a[data-tp]::before{flex:none;font:800 9px/15px var(--sans);letter-spacing:.04em;border-radius:4px;padding:0 4px;color:#fff;align-self:center}'
+           '[data-tp="regras"]{--tp:#1f5a55}[data-tp="questoes"]{--tp:#6b4ea0}[data-tp="blocos"]{--tp:#2c6a9a}[data-tp="roteiros"]{--tp:#8c6d38}'
+           '.mn-toc a[data-tp]::before,.pc-ap a[data-tp]::before{background:var(--tp)}'
+           'a[data-tp="regras"]::before{content:"REGRAS"}a[data-tp="questoes"]::before{content:"QUESTÕES"}a[data-tp="blocos"]::before{content:"BLOCOS"}a[data-tp="roteiros"]::before{content:"ROTEIRO"}'
+           '.cap-ix a[data-tp]::before{content:none}.cap-ix a[data-tp]{border-style:dashed;border-color:var(--tp)}.cap-ix a[data-tp] b{background:var(--tp);color:#fff}'
+           '.pc-ap a[data-tp]{display:flex;gap:6px;align-items:baseline}.pc-ap a[data-tp] b{display:none}'
+           'html[data-theme=dark] [data-tp="regras"]{--tp:#4f9c95}html[data-theme=dark] [data-tp="questoes"]{--tp:#9a80cc}html[data-theme=dark] [data-tp="blocos"]{--tp:#5c97c4}html[data-theme=dark] [data-tp="roteiros"]{--tp:#b8954f}'
+           '.mn-legtp{display:flex;flex-wrap:wrap;gap:4px;margin:4px 0 10px;font-size:11px;color:var(--mut);align-items:center}'
+           '.mn-legtp span[data-tp]{font:800 9px/15px var(--sans);letter-spacing:.04em;border-radius:4px;padding:0 5px;color:#fff;background:var(--tp);text-transform:uppercase}.mn-legtp em{font-style:normal;width:100%}'
+           '</style>')
+    leg = ('<div class="mn-legtp" aria-label="Tipos de subtópico"><em>Sem marca, as partes do molde; com marca, o aprofundamento:</em>'
+           '<span data-tp="regras">Regras</span><span data-tp="questoes">Questões</span>'
+           '<span data-tp="blocos">Blocos</span><span data-tp="roteiros">Roteiros</span></div>')
+    H = H.replace('<div class="lab" style="margin-top:0">Sumário</div>', css + '<div class="lab" style="margin-top:0">Sumário</div>' + leg, 1)
+    return H
+
+
+def regras_no_topo(H):
+    """Regras de elaboração por parte no alto da seção da parte a que se referem (Relatório, Voto, Ementa, Proclamação;
+    Estrutura e Dispositivo da monocrática e do despacho). A seção "Regras de elaboração por parte" sai; os ids antigos
+    ficam como âncoras e as seções seguintes do capítulo são renumeradas."""
+    import re as _re
+    ALVO = {'estrutura': {'relatorio': 'estrutura-0', 'voto': 'estrutura-1', 'ementa': 'estrutura-2', 'acordao': 'estrutura-3'},
+            'monocratica': {'Relato': 'monocratica-0', 'Marco decisório e fundamentação': 'monocratica-0',
+                            'Dispositivo': 'monocratica-1', 'Fecho': 'monocratica-1'},
+            'despacho': {'Despacho': 'despacho-0'}}
+    for cap, mapa in ALVO.items():
+        ini = H.find('<div class="mn-sec" id="mn-%s-regras">' % cap)
+        if ini < 0:
+            continue
+        r = _bloco(H, 'mn-%s-regras' % cap)
+        if not r or r[0] != ini:
+            continue
+        sec = H[r[0]:r[1]]
+        num = _re.search(r'<span class="h3n">([\d.]+)</span>', sec).group(1)
+        miolo = sec[sec.find('</h3>') + 5:sec.rfind('</div>')]
+        ancoras = ''.join(_re.findall(r'<span id="[^"]+"></span>', miolo.split('<h5')[0].split('<div class="mn-r')[0]))
+        miolo = _re.sub(r'<p class="mn-lead">.*?</p>', '', miolo, count=1)
+        grupos = {}
+        if cap == 'estrutura':
+            for m in _re.finditer(r'<h5 class="mn-h5" id="mn-orientacoes-([a-z]+)">.*?</h5>(.*?)(?=<h5 class="mn-h5"|$)', miolo, _re.S):
+                k = m.group(1)
+                corpo = m.group(2)
+                grupos.setdefault(mapa.get(k, 'estrutura-0'), []).append('<span id="mn-orientacoes-%s"></span>' % k + corpo)
+        else:
+            resto = miolo
+            for m in _re.finditer(r'<div class="mn-r"><h4>(.*?)</h4>', miolo):
+                b = _bloco_div(miolo, m.start())
+                grupos.setdefault(mapa.get(m.group(1), list(mapa.values())[0]), []).append(b)
+                resto = resto.replace(b, '', 1)
+            ancoras += ''.join(_re.findall(r'<span id="[^"]+"></span>', resto))
+        H = H[:ini] + H[ini + len(sec):]
+        primeiro = True
+        for alvo, partes in grupos.items():
+            m = _re.search(r'<div class="mn-sec" id="mn-%s"><h3>.*?</h3>' % _re.escape(alvo), H)
+            if not m:
+                continue
+            caixa = ('<div class="mn-ep">' + ('<span id="mn-%s-regras"></span>' % cap + ancoras if primeiro else '') +
+                     '<p class="mn-ep-k"><span data-tp="regras">Regras</span>de elaboração desta parte</p>' + ''.join(partes) + '</div>')
+            primeiro = False
+            H = H[:m.end()] + caixa + H[m.end():]
+        # sumário, índice do capítulo e renumeração das seções seguintes
+        H = _re.sub(r'<li><a href="#mn-%s-regras" data-mngo="%s-regras">[^<]*</a></li>' % (cap, cap), '', H)
+        H = _re.sub(r'<a href="#mn-%s-regras" data-mngo="%s-regras"><b>[^<]*</b>[^<]*</a>' % (cap, cap), '', H)
+        a = H.find('<section class="mn-cap" id="mn-%s"' % cap)
+        z = H.find('<section class="mn-cap"', a + 10)
+        z = z if z > 0 else len(H)
+        pre, n0 = num.rsplit('.', 1)
+        n0 = int(n0)
+        def menos(mm):
+            p, n = mm.group(2).rsplit('.', 1)
+            return mm.group(1) + (p + '.' + str(int(n) - 1) if p == pre and int(n) > n0 else mm.group(2)) + mm.group(3)
+        S = _re.sub(r'(<span class="h3n">)([\d.]+)(</span>)', menos, H[a:z])
+        S = _re.sub(r'(<b>)(\d+\.\d+)(</b>)', menos, S)
+        S = _re.sub(r'(<span class="cap-st">)(\d+)( seç)', lambda mm: mm.group(1) + str(int(mm.group(2)) - 1) + mm.group(3), S, count=1)
+        H = H[:a] + S + H[z:]
+    if 'id="ep-css"' not in H and 'class="mn-ep"' in H:
+        css = ('<style id="ep-css">.mn-ep{margin:6px 0 18px;padding:2px 0 2px 14px;border-left:3px solid #1f5a55}'
+               '.mn-ep-k{display:flex;gap:6px;align-items:center;margin:0 0 6px;font:700 10.5px var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--mut)}'
+               '.mn-ep-k span{font:800 9px/15px var(--sans);letter-spacing:.04em;border-radius:4px;padding:0 5px;color:#fff;background:#1f5a55}'
+               'html[data-theme=dark] .mn-ep{border-left-color:#4f9c95}html[data-theme=dark] .mn-ep-k span{background:#4f9c95}</style>')
+        H = H.replace('<div class="mn-ep">', css + '<div class="mn-ep">', 1)
+    return H
+
+
+def _bloco_div(T, i):
+    """Bloco <div ...>…</div> equilibrado que começa em T[i]."""
+    import re as _re
+    n = 0
+    for m in _re.finditer(r'<div\b|</div>', T[i:]):
+        n += 1 if m.group(0) != '</div>' else -1
+        if n == 0:
+            return T[i:i + m.end()]
+    return T[i:]
