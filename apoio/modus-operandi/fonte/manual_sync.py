@@ -212,59 +212,73 @@ if __name__ == '__main__':
         src.write_text(H, encoding='utf-8')
 
 
-# Padrões decisórios › Roteiros por assunto: o catálogo de perguntas da minuta (roteiros.json), que saiu do Minutário por ora.
-# Gerado a cada build, para o capítulo acompanhar o catálogo; fica na aba restrita (data-aba="padroes").
-_ROT_GRUPOS = (('assunto', 'Por assunto'), ('especie', 'Por espécie de recurso'), ('transversal', 'Transversais'), ('mestre', 'Roteiro-mestre'))
+# Diretrizes públicas › Roteiros de conferência da minuta, agrupados por finalidade.
+_ROT_GRUPOS = (('mestre', 'Roteiro-mestre'), ('especie', 'Por espécie processual'), ('assunto', 'Por matéria'), ('transversal', 'Temas transversais'))
 
 
 def roteiros(H, rot):
     import html as _h
     e = lambda x: _h.escape(str(x or ''), quote=True)
     blocos = rot.get('blocos') or []
-    ordem = [b for g, _ in _ROT_GRUPOS for b in blocos if b.get('g') == g]
+    ordem = [(g, titulo, [b for b in blocos if b.get('g') == g]) for g, titulo in _ROT_GRUPOS]
+    ordem = [(g, titulo, L) for g, titulo, L in ordem if L]
     if not ordem or 'id="mn-roteiros"' in H:
         return H
-    ix, secs, toc, n, ness = [], [], [], 0, 0
-    grupo_ant = None
-    for i, b in enumerate(ordem):
-        sid = 'roteiros-%d' % i
-        rotulo = dict(_ROT_GRUPOS).get(b.get('g'), '')
-        ix.append('<a href="#mn-%s" data-mngo="%s"><b>R.%d</b>%s</a>' % (sid, sid, i + 1, e(b['nome'])))
-        toc.append('<li><a href="#mn-%s" data-mngo="%s">%s</a></li>' % (sid, sid, e(b['nome'])))
-        corpo = ''
-        if rotulo != grupo_ant:
-            grupo_ant = rotulo
-        por_pos = {}
-        for it in b.get('itens') or []:
-            por_pos.setdefault(it.get('pos') or '', []).append(it)
-        for pos, L in por_pos.items():
-            corpo += '<h5 class="mn-h5">%s</h5>' % e(pos)
-            for it in sorted(L, key=lambda x: not x.get('e')):
-                n += 1
-                ness += 1 if it.get('e') else 0
-                corpo += ('<div class="mn-r"><span class="rn" title="Número da pergunta neste capítulo">R.%02d</span><h4>%s%s</h4>' % (n, e(it.get('q')), ' <span class="rt-ess">essencial</span>' if it.get('e') else '')
-                          + ('<p><span class="xlb ok">Orientação</span>%s</p>' % e(it['o']) if it.get('o') else '')
-                          + ('<p class="mn-obs rt-f"><b>Fórmula</b> %s</p>' % e(it['f']) if it.get('f') else '')
-                          + ('<p class="mn-obs">Fonte: %s</p>' % e(it['fn']) if it.get('fn') else '') + '</div>')
-        secs.append('<div class="mn-sec" id="mn-%s"><h3><span class="h3n">R.%d</span>%s</h3><p class="mn-k rt-g">%s</p>%s%s</div>'
-                    % (sid, i + 1, e(b['nome']), e(rotulo), ('<p class="mn-lead">%s</p>' % e(b['nota'])) if b.get('nota') else '', corpo))
+    grupos_html, grupos_ix, grupos_toc = [], [], []
+    n = ness = 0
+    bi = 0
+    for gi, (g, titulo, L) in enumerate(ordem, 1):
+        gid = 'roteiros-grupo-' + g
+        grupos_ix.append('<a href="#mn-%s" data-mngo="%s"><b>10.%d</b>%s</a>' % (gid, gid, gi, e(titulo)))
+        rotas_toc = []
+        rotas_html = []
+        for b in L:
+            sid = 'roteiro-%d' % bi
+            nome = 'Conferência integral' if g == 'mestre' else b.get('nome') or 'Roteiro'
+            rotas_toc.append('<li><a href="#mn-%s" data-mngo="%s">%s</a></li>' % (sid, sid, e(nome)))
+            corpo = ''
+            por_pos = {}
+            for it in b.get('itens') or []:
+                por_pos.setdefault(it.get('pos') or '', []).append(it)
+            for pos, itens in por_pos.items():
+                corpo += '<h5 class="mn-h5">%s</h5>' % e(pos)
+                for it in sorted(itens, key=lambda x: not x.get('e')):
+                    n += 1
+                    ness += 1 if it.get('e') else 0
+                    corpo += ('<div class="mn-r rt-item"><span class="rn" title="Número da pergunta no roteiro">R.%02d</span><h4>%s%s</h4>' %
+                              (n, e(it.get('q')), ' <span class="rt-ess">essencial</span>' if it.get('e') else '')
+                              + ('<p><span class="xlb ok">Orientação</span>%s</p>' % e(it['o']) if it.get('o') else '')
+                              + ('<p class="mn-obs rt-f"><b>Fórmula</b> %s</p>' % e(it['f']) if it.get('f') else '')
+                              + ('<p class="mn-obs"><b>Fonte:</b> %s</p>' % e(it['fn']) if it.get('fn') else '')
+                              + '</div>')
+            nota = '<p class="mn-lead">%s</p>' % e(b['nota']) if b.get('nota') else ''
+            rotas_html.append('<div class="mn-r rt-route" id="mn-%s"><h4>%s</h4>%s%s</div>' %
+                              (sid, e(nome), nota, corpo))
+            bi += 1
+        grupos_html.append('<div class="mn-sec rt-group" id="mn-%s"><h3><span class="h3n">10.%d</span>%s</h3>%s</div>' %
+                           (gid, gi, e(titulo), ''.join(rotas_html)))
+        grupos_toc.append('<li><a href="#mn-%s" data-mngo="%s">%s</a><ol>%s</ol></li>' %
+                          (gid, gid, e(titulo), ''.join(rotas_toc)))
     cap = ('<section class="mn-cap" id="mn-roteiros" data-aba="manual"><h2><span>10</span>Roteiros de conferência da minuta</h2>'
-           '<div class="cap-meta"><span class="cap-st">%d seções · %d perguntas · %d essenciais</span><nav class="cap-ix" aria-label="Seções do capítulo">%s</nav></div>'
-           '<p class="mn-lead">Perguntas do catálogo público do gabinete para conferir a minuta, por matéria, espécie de recurso e temas transversais, com orientação e fórmula. O Minutário mantém orientações contextuais próprias de cada bloco. '
-           'No Minutário, o roteiro está fora por ora.</p>%s</section>') % (len(ordem), n, ness, ''.join(ix), ''.join(secs))
+           '<div class="cap-meta"><span class="cap-st">%d grupos · %d roteiros · %d perguntas · %d essenciais</span>'
+           '<nav class="cap-ix" aria-label="Grupos de roteiros">%s</nav></div>'
+           '<p class="mn-lead">Roteiro-mestre, conferências por espécie processual, matéria e temas transversais. Cada pergunta identifica o ponto a verificar e, quando pertinente, traz orientação, fórmula de redação e fonte. Os roteiros incorporam as orientações jurídicas e processuais vigentes do gabinete.</p>%s</section>') % (
+               len(ordem), bi, n, ness, ''.join(grupos_ix), ''.join(grupos_html))
     css = ('<style>.rt-ess{font:600 9.5px var(--sans,Inter,sans-serif);letter-spacing:.08em;text-transform:uppercase;color:#805b18;border:1px solid #d9c49a;border-radius:4px;padding:1px 5px;margin-left:6px;vertical-align:2px}'
-           '.rt-f{white-space:pre-wrap}.rt-g{margin:-4px 0 6px}</style>')
+           '.rt-f{white-space:pre-wrap}.rt-route{margin:12px 0 18px;padding:10px 12px;border:1px solid var(--line);background:var(--paper)}'
+           '.rt-route>h4{margin:0 0 6px}.rt-group{scroll-margin-top:18px}.rt-item{margin-left:10px}</style>')
     a = '<section class="mn-cap" id="mn-vocabulario"'
     if a not in H:
         return H
     H = H.replace(a, cap + a, 1)
     t = '<div class="lab tp" data-aba="manual">Anexos</div>'
     if t in H:
-        H = H.replace(t, '<div class="lab tp" data-aba="manual">Roteiros de conferência</div><ol data-aba="manual"><li><a href="#mn-roteiros" data-mngo="roteiros">Roteiros por assunto</a><ol>%s</ol></li></ol>%s' % (''.join(toc), t), 1)
+        H = H.replace(t, '<div class="lab tp" data-aba="manual">Roteiros de conferência</div><ol data-aba="manual"><li><a href="#mn-roteiros" data-mngo="roteiros">Roteiros da minuta</a><ol>%s</ol></li></ol>%s' %
+                      (''.join(grupos_toc), t), 1)
     return H.replace('</head>', css + '</head>', 1) if '</head>' in H else css + H
 
 
-# Diretrizes › 7. Orientações por parte e bloco: as orientações editoriais e jurídicas (orientacoes.json) e as regras de cada bloco
+# Diretrizes › 7 e 8. Regras de elaboração e questões jurídicas/processuais, seguidas das regras específicas de cada bloco
 # (editorial_pecas.json › elementos), que saíram do canhoto do Minutário; lá ficam só em balão sobre a folha.
 def orientacoes(H, ori, pecas):
     import html as _h
@@ -337,7 +351,7 @@ def orientacoes(H, ori, pecas):
     sec_ju = ('<section class="mn-cap" id="mn-questoes" data-aba="manual"><h2><span>8</span>Questões jurídicas e processuais</h2>'
               '<div class="cap-meta"><span class="cap-st">%d seções · %d orientações</span><nav class="cap-ix" aria-label="Questões jurídicas e processuais">%s</nav></div>'
               '<p class="mn-lead">Orientações de enquadramento jurídico e processual fixadas para a elaboração dos votos. Não são regras meramente formais de redação; devem ser aplicadas conforme a matéria, os fatos e o direito vigente.</p>%s</section>') % (len(ju_secs), ju_count, ''.join(ju_ix), ''.join(ju_secs))
-    a = '<header class="mn-hd" data-aba="padroes">'
+    a = '<section class="mn-cap" id="mn-prev"'
     if a not in H:
         return H
     H = H.replace(a, sec_ed + sec_ju + a, 1)

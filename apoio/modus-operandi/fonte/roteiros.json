@@ -54,7 +54,7 @@
     {
      "pos": "Admissibilidade",
      "q": "Tempestividade, preparo e regularidade formal conferidos?",
-     "o": "Prazo em dias úteis (artigo 219 do CPC), em dobro para a Fazenda Pública (artigo 183 do CPC). Sem preparo comprovado na interposição, a deserção só se declara após intimação para recolhimento em dobro (artigo 1.007, § 4º, do CPC).",
+     "o": "Prazo em dias úteis (artigo 219 do CPC), em dobro para a Fazenda Pública (artigo 183 do CPC). Conferir certidões de indisponibilidade dos sistemas judiciais eletrônicos e atos de suspensão ou prorrogação dos prazos, delimitando o sistema afetado e o intervalo certificado. Sem preparo comprovado na interposição, a deserção só se declara após intimação para recolhimento em dobro (artigo 1.007, § 4º, do CPC).",
      "e": true,
      "f": "",
      "fn": ""
@@ -118,7 +118,7 @@
     {
      "pos": "Moldura jurídica",
      "q": "Precedente qualificado localizado, transcrito e conferido?",
-     "o": "Tema, súmula, IRDR ou IAC aplicável: transcrever a tese, não apenas o número; conferir redação vigente, modulação e data. Hierarquia: Supremo Tribunal Federal → Superior Tribunal de Justiça → TRF-3. Precedente da TNU é vedado. Priorizar julgados do STF, STJ e TRF3; subsidiariamente, outros TRFs. Não citar diretamente jurisprudência, Temas ou Súmulas da TNU, inclusive em especialidade. Se não houver precedente pertinente nas Cortes Superiores, procurar julgado do TRF3 que adote o entendimento pertinente e citar o julgado do TRF3, sem ocultar precedente obrigatório aplicável.",
+     "o": "Conferir redação vigente, modulação e data. Priorizar STF, STJ e TRF3; subsidiariamente, outros TRFs. Não citar diretamente jurisprudência, Temas ou Súmulas da TNU. Se não houver precedente pertinente nas Cortes Superiores, localizar e citar julgado do TRF3 que adote o entendimento pertinente, sem ocultar precedente obrigatório aplicável.",
      "e": true,
      "f": "",
      "fn": ""
@@ -214,7 +214,7 @@
     {
      "pos": "Ementa e acórdão",
      "q": "Ementa na estrutura do gabinete (Recomendação CNJ 154/2024 adaptada)?",
-     "o": "Cabeçalho em caixa alta — ramo do Direito · classe · assunto · conclusão, até três linhas → I. CASO EM EXAME → II. QUESTÃO EM DISCUSSÃO → III. RAZÕES DE DECIDIR → IV. DISPOSITIVO (\"IV. DISPOSITIVO E TESE\" só se houver tese) → linha → rodapé. Numeração contínua entre seções, sem saltos; um fundamento por item.",
+     "o": "Cabeçalho em caixa alta — ramo do Direito · classe processual · assunto principal · conclusão, preferencialmente até três linhas → I. CASO EM EXAME → II. QUESTÃO EM DISCUSSÃO → III. RAZÕES DE DECIDIR → IV. DISPOSITIVO → linha → rodapé. Numeração contínua, sem saltos; um fundamento por item. Não criar seção “Tese de julgamento”. A ementa deve derivar do voto e do dispositivo finais, com dados objetivos reaproveitados da Ficha Única/Prontuário.",
      "e": true,
      "f": "DIREITO [RAMO]. [CLASSE]. [ASSUNTO]. [CONCLUSÃO].\nI. CASO EM EXAME\n1. [Apelação contra sentença que …].\nII. QUESTÃO EM DISCUSSÃO\n2. A questão em discussão consiste em saber se [ …].\nIII. RAZÕES DE DECIDIR\n3. [FUNDAMENTO].\n4. [FUNDAMENTO].\nIV. DISPOSITIVO\n5. [Apelação desprovida.]\n__________\nDispositivos relevantes citados: [CF/1988, artigo …; Lei …/…, artigo …; e CPC, artigo …].\nJurisprudência relevante citada: [STF, RE …, Rel. Min. NOME, DJe DD/MM/AAAA; STJ, REsp …; e TRF-3, ApCiv …, Rel. Des. Fed. NOME, DJEN DD/MM/AAAA].",
      "fn": "Manual CMT · Recomendação CNJ 154/2024"
@@ -222,7 +222,7 @@
     {
      "pos": "Ementa e acórdão",
      "q": "Ementa limpa e fiel ao voto?",
-     "o": "Sem ID, sem nome das partes, sem \"trata-se de\", sem doutrina, sem TNU; \"União\", nunca \"União Federal\"; frases de até 40 palavras. Rodapé: diplomas na ordem hierárquica e julgados na ordem STF → STJ → TRF-3, com relator em caixa alta e DJe/DJEN. Tema aplicado: tese transcrita no voto.",
+     "o": "Sem ID, nomes das partes, “Trata-se de”, doutrina ou seção “Tese de julgamento”; “União”, nunca “União Federal”; frases de até 40 palavras. A ementa reproduz a estrutura e os fundamentos do voto final, sem inserir conclusão autônoma. Rodapé: diplomas e precedentes efetivamente usados, em ordem STF → STJ → TRF-3; não citar TNU.",
      "e": false,
      "f": "",
      "fn": ""
@@ -478,7 +478,7 @@
     {
      "pos": "Admissibilidade",
      "q": "A sentença está sujeita ao reexame?",
-     "o": "Hipóteses e dispensas do artigo 496 do CPC (valor, súmula, repetitivo, orientação administrativa). Previdenciário com condenação aferível por simples cálculo abaixo do limite do § 3º, I: remessa dispensada (Tema 1.081/STJ). Em votos previdenciários, mencionar reexame necessário no relatório somente se a sentença foi submetida a ele ou se o INSS impugnou a dispensa (como argumento recursal). Se não houve submissão nem insurgência do INSS, não afastar novamente no voto. Se submetida, examinar e afastar pelo valor da condenação conforme orientação do relator, demonstrando o cabimento da dispensa no caso concreto (artigo 496, § 3º, I, do CPC).",
+     "o": "Hipóteses e dispensas do artigo 496 do CPC (valor, súmula, repetitivo, orientação administrativa). Em matéria previdenciária, só mencionar o reexame no relatório se a sentença o submeteu ou se o INSS impugnou a dispensa. Se não houve submissão nem insurgência do INSS, não afastar novamente no voto. Se submetida, examinar e afastar pelo valor da condenação, demonstrando a dispensa no caso concreto (artigo 496, § 3º, I, do CPC; Tema 1.081/STJ quando aplicável).",
      "e": true,
      "f": "",
      "fn": ""
@@ -622,7 +622,7 @@
     {
      "pos": "Na espécie: fatos",
      "q": "Qualidade de segurado e carência na DII?",
-     "o": "Período de graça (artigo 15 da Lei 8.213/1991) e carência (artigo 25 da Lei 8.213/1991), conferidos no CNIS (ID). Aplicar artigo 15, § 4º, da Lei 8.213/1991: a perda ocorre no dia seguinte ao vencimento da contribuição referente ao mês imediatamente posterior ao fim do período de graça, normalmente dia 16 do segundo mês subsequente. Conferir prorrogações e calendário bancário (artigo 30, II e § 2º, I, da Lei 8.212/1991). Exemplo da comunicação: início 23/01/2025, 12 meses até janeiro de 2026, competência fevereiro, perda nominal em 16/03/2026; como 15/03/2026 é domingo, vencimento em 16/03 e perda efetiva em 17/03/2026, salvo outro impedimento. Precisar a data quando relevante à DII/DCB; dispensar cálculo detalhado se a diferença de anos torna incontroverso o resultado.",
+     "o": "Conferir período de graça (artigo 15 da Lei 8.213/1991) e carência (artigo 25) no CNIS. Aplicar o § 4º do artigo 15: a perda ocorre no dia seguinte ao vencimento da contribuição referente ao mês imediatamente posterior ao fim do período de graça, em regra no dia 16 do segundo mês subsequente. Exemplo da orientação: período de 12 meses iniciado em 23/01/2025, encerrado em 23/01/2026; considerada a contribuição do mês seguinte e o vencimento ordinário no dia 15, a perda é em 16/03/2026. Calcular precisamente quando a data for decisiva para a DII/DCB; se houver diferença de anos, dispensar cálculo minucioso.",
      "e": false,
      "f": "",
      "fn": ""
@@ -678,10 +678,10 @@
     {
      "pos": "Consectários",
      "q": "DIB e DCB fixadas?",
-     "o": "Requerimento ou cessação indevida; prazo estimado e reavaliação (artigo 60, §§ 8º e 9º, da Lei 8.213/1991). Orientação interna do relator sobre Tema 343/TNU: a cessação administrativa tem presunção de validade e legitimidade; incumbe ao autor demonstrar sua irregularidade. Retroagir a DIB à data em que prova válida demonstra incapacidade; à DCB somente quando documentos contemporâneos ou próximos (atestados, prontuários, laudos, exames) sustentem continuidade. Perícia anos depois não basta sem documentação do intervalo. Não invocar o Tema 343/TNU na minuta segundo a orientação comunicada; submeter eventual questão de precedente obrigatório ou superveniente ao relator.",
+     "o": "Fixar a DIB conforme o requerimento ou a cessação indevida e a prova disponível. A cessação administrativa tem presunção de validade e legitimidade; cabe ao autor demonstrar sua irregularidade. Retroagir a DIB apenas até a data em que prova válida demonstra incapacidade. Para reconhecer continuidade desde a DCB, exigir documentos contemporâneos ou próximos (atestados, prontuários, laudos ou exames) que cubram o intervalo; perícia realizada anos depois, isoladamente, não basta.",
      "e": false,
      "f": "Impõe-se, portanto, a reforma da sentença para conceder o benefício de [BENEFÍCIO] desde a DER, em [DATA DA DER].",
-     "fn": "Manual CMT"
+     "fn": "Orientação interna do relator"
     }
    ]
   },
@@ -1870,7 +1870,7 @@
     {
      "pos": "Honorários",
      "q": "Previdenciário?",
-     "o": "Parcelas vencidas até a sentença (Súmula 111/STJ; Tema 1.105/STJ); nunca em salário mínimo.",
+     "o": "Parcelas vencidas até a sentença (Súmula 111/STJ; Tema 1.105/STJ), observada a orientação específica de sucumbência do gabinete. Consultar o Anexo C — Textos de sucumbência — e selecionar a fórmula correspondente à inversão, modificação, majoração, sucumbência recíproca ou ausência de majoração.",
      "e": false,
      "f": "",
      "fn": ""
@@ -1886,7 +1886,7 @@
     {
      "pos": "Honorários",
      "q": "Hipóteses sem majoração?",
-     "o": "Desistência do recurso; mandado de segurança; agravo interno ou embargos contra decisão que já majorou; respeitar os limites dos §§ 2º e 3º.",
+     "o": "Desistência do recurso; mandado de segurança; agravo interno ou embargos contra decisão que já majorou; provimento total ou parcial; sentença anulada; processo extinto ou remetido por questão preliminar; e hipótese de análise de fatos novos, como reafirmação da DER, em que não cabe fixar honorários em desfavor do INSS pelo resultado alcançado nesta instância. Respeitar os limites dos §§ 2º e 3º do artigo 85 do CPC.",
      "e": false,
      "f": "",
      "fn": ""
