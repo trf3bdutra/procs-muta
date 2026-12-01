@@ -1,12 +1,12 @@
 {
  "schema": "gabcmt.minuta",
- "versao": 1,
+ "versao": 2,
  "lote": "2886",
  "processo": "5001271-05.2025.4.03.6000",
  "sessao": "2026-12-07",
  "item": 156,
- "origem": "Minuta da LIA conferida no gabinete (lotes de 17 e 18/11/2026)",
- "atualizado_em": "2026-11-18",
+ "origem": "Minuta da LIA conferida no gabinete (lotes de 17 e 18/11/2026) · 01/12/2026: relatório completado com a leitura dos embargos de declaração no PJe; voto e ementa mantidos.",
+ "atualizado_em": "2026-12-01",
  "secoes": {
   "relatorio": [
    "Trata-se de embargos de declaração contra acórdão assim ementado:",
@@ -23,7 +23,7 @@
    "7. Embora a prescrição seja questão de ordem pública, a controvérsia suscitada em contrarrazões exigia contraditório e dilação probatória na origem. Quanto à gratuidade judiciária, não cabia alterar o benefício sem prévio contraditório e com fundamento exclusivamente objetivo.",
    "IV. Dispositivo",
    "8. Apelação provida para reformar a sentença e determinar o retorno dos autos à origem para regular prosseguimento do cumprimento de sentença.",
-   "Alegou-se omissão, inclusive em prequestionamento, pois: [VALIDAR: a petição de embargos de declaração não foi disponibilizada entre os documentos selecionados. Pelas contrarrazões, o INSS teria suscitado questões relativas à abrangência territorial do título e à existência de acordo administrativo.]",
+   "Alegou-se omissão, inclusive em prequestionamento, pois: (1) a ação civil pública foi proposta em 18/09/1997, quando vigente a redação do artigo 16 da Lei 7.347/1985 que limitava a eficácia da coisa julgada à competência territorial do órgão prolator, devendo ser observados os Temas 733/STF e 1.075/STF quanto à delimitação territorial do título; e (2) há ilegitimidade ativa, pois o título judicial excluiu expressamente da condenação os servidores que firmaram acordo administrativo. Requereu o acolhimento dos embargos, com saneamento das omissões, inclusive para efeito de prequestionamento (ID 404256992).",
    "Em resposta aos embargos de declaração, pugnou-se por sua rejeição (ID 405636365).",
    "A Procuradoria Regional da República opinou pelo regular prosseguimento do feito (ID 369908663).",
    "É o relatório."
@@ -64,5 +64,21 @@
   "acordao": [
    "Rejeitou os embargos de declaração."
   ]
- }
+ },
+ "versoes": [
+  {
+   "id": "v1",
+   "rotulo": "Minuta da LIA conferida (17-18/11/2026)",
+   "por": "Gabinete",
+   "em": "2026-11-18"
+  },
+  {
+   "id": "v2",
+   "rotulo": "Relatório com os embargos lidos no PJe (01/12/2026)",
+   "por": "Claude",
+   "em": "2026-12-01",
+   "origem": "01/12/2026: relatório completado com a leitura dos embargos de declaração no PJe; voto e ementa mantidos."
+  }
+ ],
+ "vigente": "v2"
 }
