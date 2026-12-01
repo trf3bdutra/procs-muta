@@ -6,7 +6,7 @@
  "sessao": "",
  "item": "",
  "padrao": "",
- "origem": "Minuta em lote (30/11/2026) para lançamento no PJe, pedido do dutra",
+ "origem": "Refeita em 01/12/2026 (pedido do dutra) replicando o precedente do Relator: ApCiv 5123344-10.2025.4.03.9999, decisão monocrática de 26/06/2026 (intempestividade da apelação)",
  "secoes": {
   "relatorio": [
    "Vistos.",
@@ -22,11 +22,9 @@
    "Nos termos do artigo 932 do CPC, incumbe ao relator, por decisão monocrática: não conhecer de recurso inadmissível, prejudicado ou não impugnado em específico quanto aos fundamentos da decisão recorrida (inciso III); negar provimento a recurso contrário a súmulas de Tribunais Superiores ou da própria Corte (inciso IV, a), a julgados repetitivos de Cortes Superiores (inciso IV, b) e a entendimento firmado em incidente de resolução de demandas repetitivas ou de assunção de competência (inciso IV, c); e, facultadas contrarrazões, dar provimento ao recurso se a decisão recorrida contrariar súmula de Tribunais Superiores ou da própria Corte (inciso V, a), julgado repetitivo de Cortes Superiores (inciso V, b), e entendimento firmado em incidente de resolução de demandas repetitivas ou de assunção de competência (inciso V, c).",
    "Segundo a Corte Superior, a legislação processual também permite “ao relator decidir monocraticamente o recurso, quando amparado em jurisprudência dominante ou Súmula de Tribunal Superior, consoante exegese do art. 932, IV e V, do CPC/2015. Eventual mácula na deliberação unipessoal fica superada, em razão da apreciação da matéria pelo órgão colegiado na seara do agravo interno” (AgInt nos EDcl no CC 139.267, Rel. Min. MARCO BUZZI, DJe 18/11/2016; AINTARESP 1.524.177, Rel. Min. MARCO BELLIZZE, DJE 12/12/2019; AIRESP 1.807.225, Rel. Min. LUIS FELIPE SALOMÃO, DJE 26/11/2019; AIRESP 1.702.970, Rel. Min. PAULO SANSEVERINO, DJE 30/08/2019; AIRESP 1.365.096, Rel. Min. RAUL ARAÚJO, DJE 01/07/2019; e AIRESP 1.794.297, Rel. Min. OG FERNANDES, DJE 12/06/2019).",
    "A hipótese comporta julgamento sob tais parâmetros.",
-   "Com efeito, o prazo para interposição de apelação é de 15 (quinze) dias úteis, contados da intimação da sentença (artigos 219 e 1.003, caput e § 5º, do CPC).",
-   "Na espécie, conforme informação automática de dados de tramitação do processo (ID 352707381), a impetrante foi intimada da sentença pelo Diário Eletrônico, com ciência registrada em 11/11/2025, sendo 04/12/2025, às 23h59, a data limite para interposição do recurso, termo final, aliás, indicado na própria petição de interposição. A apelação e os comprovantes de recolhimento do preparo, porém, somente foram juntados em 05/12/2025 (IDs 352707375 a 352707378), após o esgotamento do prazo legal, sem alegação de indisponibilidade do sistema ou de qualquer outra causa de suspensão ou prorrogação, revelando-se, pois, intempestivo o recurso.",
-   "A data aposta na petição e a do pagamento das custas não suprem a protocolização tardia, pois a tempestividade do recurso interposto por meio eletrônico afere-se pela data e hora do protocolo no sistema (artigos 213 e 1.003, § 3º, do CPC).",
-   "A tempestividade constitui requisito extrínseco de admissibilidade recursal, cuja ausência impede o exame das razões deduzidas no apelo.",
-   "Ante o exposto, não conheço da apelação, nos termos do artigo 932, III, do CPC.",
+   "Na espécie, conforme informação de ID 352707381, a impetrante registrou ciência da sentença em 11/11/2025, findando o prazo para a interposição do recurso em 04/12/2025.",
+   "Considerando a interposição da apelação em 05/12/2025 (ID 352707375), o recurso é intempestivo, nos termos do artigo 1.003, § 5º, do CPC.",
+   "Ante o exposto, com esteio nos artigos 932, III, e 1.011, I, do CPC, não conheço da apelação.",
    "Publique-se. Intime-se.",
    "Oportunamente, baixem os autos ao Juízo de origem.",
    "Campo Grande, data da assinatura."
@@ -34,10 +32,10 @@
   "ementa": [],
   "acordao": []
  },
- "vigente": "v1",
+ "vigente": "v2",
  "rotulo": "Decisão monocrática · não conhece da apelação (intempestividade)",
  "registrado_por": "Bruno",
- "atualizado_em": "2026-11-30",
+ "atualizado_em": "2026-12-01",
  "edicoes_na_versao": "0",
  "versoes": [
   {
@@ -49,6 +47,19 @@
    "paragrafos": {
     "relatorio": 7,
     "voto": 12,
+    "ementa": 0,
+    "acordao": 0
+   }
+  },
+  {
+   "id": "v2",
+   "rotulo": "Decisão monocrática · não conhece da apelação (intempestividade)",
+   "por": "Bruno",
+   "em": "2026-12-01",
+   "origem": "Refeita em 01/12/2026 (pedido do dutra) replicando o precedente do Relator: ApCiv 5123344-10.2025.4.03.9999, decisão monocrática de 26/06/2026 (intempestividade da apelação)",
+   "paragrafos": {
+    "relatorio": 7,
+    "voto": 10,
     "ementa": 0,
     "acordao": 0
    }
