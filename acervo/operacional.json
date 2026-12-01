@@ -6,7 +6,7 @@
   "arquivo": "acervo/fonte.json",
   "chave": "processo"
  },
- "atualizado_em": "2026-11-30T23:22:19.928Z",
+ "atualizado_em": "2026-12-01T05:15:57.381Z",
  "registros": [
   {
    "processo": "0000008-23.2025.4.03.6000",
@@ -2168,7 +2168,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-30T23:22:19.669Z",
+    "atualizado_em": "2026-12-01T05:15:54.092Z",
     "Autos - Inteiro teor": "Lacunas em peças secundárias",
     "Autos - Peças essenciais sem texto": "",
     "Autos - Extraído em": "2026-11-26",
@@ -2239,7 +2239,7 @@
    "producao": {
     "Destino": "Sessão",
     "SERVIDOR": "Maria Eduarda",
-    "MINUTADO": "",
+    "MINUTADO": "2026-11-30",
     "Refinado": "",
     "CORRETOR": "Vanilda",
     "CORRIGIDO": "",
@@ -2247,7 +2247,7 @@
     "LIBERADO": "",
     "Data da Liberação": "",
     "Rev - Atenção": "",
-    "Tópico-síntese": "",
+    "Tópico-síntese": "Não",
     "Rev - Ementa": "",
     "Rev - Subementa": "",
     "Rev - IDs": "",
@@ -2261,8 +2261,8 @@
     "Relatório Padronizado": "",
     "Adequação Ementa": "",
     "Formatação Subementa": "",
-    "Voto - Resultado": "Proposta: negar provimento ao agravo interno: correção do FGTS pela TR (Tema 731/STJ; ADI 5.090/STF, efeitos prospectivos) (honorários: sentença fixou 10% do valor atualizado da causa, com exigibilidade suspensa pela gratuidade; a decisão monocrática (ID 376494205) acrescentou 1% pelo artigo 85, § 11, do CPC; o agravo interno (ID 380864915) pede o afastamento dessa majoração)",
-    "Voto - Honorários": "",
+    "Voto - Resultado": "Parcialmente provido",
+    "Voto - Honorários": "Sem honorários recursais",
     "Mídias Necessárias": "",
     "Voto - Descrição": "",
     "Lote": "15/12 · 1ª Seção · item 167 · sessão 2026-12-15",
@@ -2274,7 +2274,8 @@
     "Lote - Ajustes da correção": [],
     "Lote - Pendências": "[PRONTIDÃO · conferir] memoriais após a pauta (ID 414150797, 23/11/2026)\n[PRONTIDÃO · conferir] memoriais após a pauta (ID 414150797, 23/11/2026)\n[PRONTIDÃO · conferir] memoriais após a pauta (ID 414150797): não impedem o julgamento\nHonorários: 10% na sentença, com exigibilidade suspensa; +1% pela decisão monocrática (ID 376494205, artigo 85, § 11, do CPC); o agravo interno (ID 380864915) pede o afastamento da majoração",
     "Lote - Minuta": "sem minuta no lote",
-    "Destino - Situação": "Pronto para julgar"
+    "Destino - Situação": "Pronto para julgar",
+    "Consectários no julgamento": "Não"
    },
    "pauta": {
     "Status de Julgamento": "",
@@ -2291,7 +2292,8 @@
      }
     ],
     "Sustentação oral": "Videoconferência"
-   }
+   },
+   "controles": {}
   },
   {
    "processo": "0000120-34.2012.4.03.6004",
@@ -2623,7 +2625,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-27T02:48:31.645Z",
+    "atualizado_em": "2026-12-01T05:15:52.869Z",
     "_recursos": [
      {
       "verbo": "",
@@ -2659,13 +2661,13 @@
     "Tempest - Prazo legal": "",
     "Tempest - Dobro": "",
     "Tempest - Suspensões": "",
-    "Tipo de Julgamento": "",
+    "Tipo de Julgamento": "Agravo Interno",
     "Hipóteses Monocrática": "",
-    "Tempestividade": "",
-    "Preparo": "",
+    "Tempestividade": "Tempestivo",
+    "Preparo": "Não se aplica",
     "AJG": "",
     "DPU (controle)": "",
-    "Representação": "",
+    "Representação": "Regular",
     "ID da Procuração": "",
     "Impedimento / Suspeição": "",
     "Observação do Impedimento": "",
@@ -2673,7 +2675,7 @@
     "Regularidade Manual": "",
     "Observação da Representação": "",
     "MPF": "",
-    "MPF - Custos Legis": "",
+    "MPF - Custos Legis": "Sem hipótese",
     "ID do Parecer MPF": "",
     "Parecer - Sentido": "",
     "MPF - Info adicional": "",
@@ -2681,11 +2683,11 @@
     "Tema": "FGTS · TR × IPCA · agravo interno",
     "COMPLEXIDADE": "",
     "Tipo de Voto": "",
-    "Prelim.": "",
+    "Prelim.": "Sem preliminares",
     "Descrição da Preliminar": "",
     "META": "",
     "Seleção Prévia": "",
-    "Mídias": "",
+    "Mídias": "Não se aplica",
     "Etiquetas": "1ª Seção, FGTS, Maria Eduarda",
     "Alegações": "",
     "O que falta sanar": "[VALIDAR] honorários recursais no agravo interno\n[PRONTIDÃO · conferir] memoriais após a pauta (ID 414150799, 23/11/2026)\n[PRONTIDÃO · conferir] memoriais após a pauta (ID 414150799, 23/11/2026)",
@@ -2705,7 +2707,7 @@
     "LIBERADO": "",
     "Data da Liberação": "",
     "Rev - Atenção": "",
-    "Tópico-síntese": "",
+    "Tópico-síntese": "Não",
     "Rev - Ementa": "",
     "Rev - Subementa": "",
     "Rev - IDs": "",
@@ -2719,8 +2721,8 @@
     "Relatório Padronizado": "",
     "Adequação Ementa": "",
     "Formatação Subementa": "",
-    "Voto - Resultado": "Proposta: negar provimento ao agravo interno: correção do FGTS pela TR (Tema 731/STJ; ADI 5.090/STF, efeitos prospectivos) [VALIDAR: honorários recursais no agravo interno]",
-    "Voto - Honorários": "",
+    "Voto - Resultado": "Parcialmente provido",
+    "Voto - Honorários": "Sem honorários recursais",
     "Mídias Necessárias": "",
     "Voto - Descrição": "",
     "_ementa": {
@@ -2737,7 +2739,8 @@
     "Lote - Observação": "Decisão monocrática conheceu do recurso inominado como apelação e negou provimento (ID 376487678); agravo interno (ID 380850342) pede afastar a majoração de honorários; memoriais (IDs 403184933 e 414150799).",
     "Lote - Ajustes da correção": [],
     "Lote - Pendências": "[PRONTIDÃO · conferir] memoriais após a pauta (ID 414150799, 23/11/2026)\n[PRONTIDÃO · conferir] memoriais após a pauta (ID 414150799, 23/11/2026)\n[PRONTIDÃO · conferir] memoriais após a pauta (ID 414150799): não impedem o julgamento\nHonorários: 10% na sentença, com exigibilidade suspensa; +1% pela decisão monocrática (ID 376487678, artigo 85, § 11, do CPC); o agravo interno (ID 380850342) pede o afastamento da majoração",
-    "Lote - Minuta": "sem minuta no lote"
+    "Lote - Minuta": "sem minuta no lote",
+    "Consectários no julgamento": "Não"
    },
    "pauta": {
     "Status de Julgamento": "",
@@ -2767,7 +2770,8 @@
       "resultado": ""
      }
     ]
-   }
+   },
+   "controles": {}
   },
   {
    "processo": "0000136-24.2017.4.03.6000",
@@ -10926,7 +10930,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-27T02:48:31.951Z",
+    "atualizado_em": "2026-12-01T05:15:52.101Z",
     "Autos - Inteiro teor": "Peça essencial sem texto",
     "Autos - Peças essenciais sem texto": "389631594 (Procuração/substabelecimento com reserva de poderes)",
     "Autos - Extraído em": "2026-11-26",
@@ -10984,7 +10988,7 @@
     "SERVIDOR": "Debora",
     "MINUTADO": "",
     "Refinado": "",
-    "CORRETOR": "Bruno",
+    "CORRETOR": "Vanilda",
     "CORRIGIDO": "",
     "Data da Revisão": "",
     "LIBERADO": "",
@@ -12289,7 +12293,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-26T22:00:37.208Z",
+    "atualizado_em": "2026-12-01T05:15:41.786Z",
     "Origem - Juízo": "2ª Vara Federal de Campo Grande",
     "Origem - Documentos 1G": [
      {
@@ -12315,8 +12319,8 @@
     "Tempest - Suspensões": "",
     "Tipo de Julgamento": "",
     "Hipóteses Monocrática": "",
-    "Tempestividade": "",
-    "Preparo": "",
+    "Tempestividade": "Tempestivo",
+    "Preparo": "Não se aplica",
     "AJG": "",
     "DPU (controle)": "",
     "Representação": "",
@@ -12327,7 +12331,7 @@
     "Regularidade Manual": "",
     "Observação da Representação": "",
     "MPF": "",
-    "MPF - Custos Legis": "",
+    "MPF - Custos Legis": "Sem hipótese",
     "ID do Parecer MPF": "",
     "Parecer - Sentido": "",
     "MPF - Info adicional": "",
@@ -12335,11 +12339,11 @@
     "Tema": "",
     "COMPLEXIDADE": "",
     "Tipo de Voto": "",
-    "Prelim.": "",
+    "Prelim.": "Sem preliminares",
     "Descrição da Preliminar": "",
     "META": "META 2 CNJ (até 2022)",
     "Seleção Prévia": "",
-    "Mídias": "",
+    "Mídias": "Não se aplica",
     "Etiquetas": "2ª Seção, META 2 CNJ (até 2022)",
     "Alegações": "",
     "O que falta sanar": "",
@@ -12362,7 +12366,7 @@
     "LIBERADO": "",
     "Data da Liberação": "",
     "Rev - Atenção": "",
-    "Tópico-síntese": "",
+    "Tópico-síntese": "Não",
     "Rev - Ementa": "",
     "Rev - Subementa": "",
     "Rev - IDs": "",
@@ -12376,10 +12380,11 @@
     "Relatório Padronizado": "",
     "Adequação Ementa": "",
     "Formatação Subementa": "",
-    "Voto - Resultado": "",
-    "Voto - Honorários": "",
+    "Voto - Resultado": "Rejeitados",
+    "Voto - Honorários": "Sem honorários recursais",
     "Mídias Necessárias": "",
-    "Voto - Descrição": ""
+    "Voto - Descrição": "",
+    "Consectários no julgamento": "Não"
    },
    "pauta": {
     "Status de Julgamento": "",
@@ -14476,7 +14481,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-21T11:09:44.894Z",
+    "atualizado_em": "2026-12-01T05:15:34.462Z",
     "Origem - Juízo": "1ª Vara Federal de Três Lagoas",
     "Origem - Documentos 1G": [
      {
@@ -14545,7 +14550,7 @@
    "producao": {
     "Destino": "Sessão",
     "SERVIDOR": "Rodrigo",
-    "MINUTADO": "",
+    "MINUTADO": "2026-11-27",
     "Refinado": "",
     "CORRETOR": "Bruno",
     "CORRIGIDO": "",
@@ -20697,7 +20702,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-30T23:22:19.722Z",
+    "atualizado_em": "2026-12-01T05:15:45.032Z",
     "Sentença - Data": "02/06/2023",
     "Origem - Juízo": "1ª Vara Federal de Dourados",
     "Recursos": [
@@ -20755,10 +20760,10 @@
     "Tipo de Julgamento": "Primeiro julgamento",
     "Hipóteses Monocrática": "Não se aplica",
     "Tempestividade": "Tempestivo",
-    "Preparo": "Isento (ente público/MP)",
+    "Preparo": "Não se aplica",
     "AJG": "",
     "DPU (controle)": "",
-    "Representação": "Dispensada (procurador público)",
+    "Representação": "Não se aplica",
     "ID da Procuração": "",
     "Impedimento / Suspeição": "",
     "Observação do Impedimento": "",
@@ -20805,8 +20810,8 @@
    },
    "producao": {
     "Destino": "Sessão",
-    "SERVIDOR": "José",
-    "MINUTADO": "",
+    "SERVIDOR": "Wellington",
+    "MINUTADO": "2026-11-25",
     "Refinado": "",
     "CORRETOR": "Bruno",
     "CORRIGIDO": "",
@@ -23870,7 +23875,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-23T21:04:45.218Z",
+    "atualizado_em": "2026-12-01T05:15:42.183Z",
     "Origem - Juízo": "1ª Vara Federal de Campo Grande",
     "Origem - Documentos 1G": [
      {
@@ -23896,11 +23901,11 @@
     "Tempest - Suspensões": "",
     "Tipo de Julgamento": "",
     "Hipóteses Monocrática": "",
-    "Tempestividade": "",
-    "Preparo": "",
+    "Tempestividade": "Tempestivo",
+    "Preparo": "Não se aplica",
     "AJG": "",
     "DPU (controle)": "",
-    "Representação": "",
+    "Representação": "Regular",
     "ID da Procuração": "",
     "Impedimento / Suspeição": "",
     "Observação do Impedimento": "",
@@ -23908,7 +23913,7 @@
     "Regularidade Manual": "",
     "Observação da Representação": "",
     "MPF": "",
-    "MPF - Custos Legis": "",
+    "MPF - Custos Legis": "Sem hipótese",
     "ID do Parecer MPF": "",
     "Parecer - Sentido": "",
     "MPF - Info adicional": "",
@@ -23916,11 +23921,11 @@
     "Tema": "",
     "COMPLEXIDADE": "",
     "Tipo de Voto": "",
-    "Prelim.": "",
+    "Prelim.": "Sem preliminares",
     "Descrição da Preliminar": "",
     "META": "META 2 CNJ (até 2022)",
     "Seleção Prévia": "",
-    "Mídias": "",
+    "Mídias": "Não se aplica",
     "Etiquetas": "Processo Candidato à Redistribuição, 1ª Seção, EE embargos à execução, META 2 CNJ (até 2022)",
     "Alegações": "",
     "O que falta sanar": "",
@@ -23935,7 +23940,7 @@
    "producao": {
     "Destino": "Sessão",
     "SERVIDOR": "Victor",
-    "MINUTADO": "",
+    "MINUTADO": "2026-11-30",
     "Refinado": "",
     "CORRETOR": "Vanilda",
     "CORRIGIDO": "",
@@ -23957,7 +23962,7 @@
     "Relatório Padronizado": "",
     "Adequação Ementa": "",
     "Formatação Subementa": "",
-    "Voto - Resultado": "",
+    "Voto - Resultado": "Rejeitados",
     "Voto - Honorários": "",
     "Mídias Necessárias": "",
     "Voto - Descrição": ""
@@ -24215,7 +24220,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-26T19:35:01.571Z",
+    "atualizado_em": "2026-12-01T05:15:45.502Z",
     "Autos - Inteiro teor": "Lacunas em peças secundárias",
     "Autos - Peças essenciais sem texto": "",
     "Autos - Extraído em": "2026-11-26",
@@ -24276,7 +24281,7 @@
     "SERVIDOR": "José",
     "MINUTADO": "",
     "Refinado": "",
-    "CORRETOR": "Bruno",
+    "CORRETOR": "Vanilda",
     "CORRIGIDO": "",
     "Data da Revisão": "",
     "LIBERADO": "",
@@ -24324,7 +24329,8 @@
       "resultado": ""
      }
     ]
-   }
+   },
+   "controles": {}
   },
   {
    "processo": "0002032-42.2021.4.03.6201",
@@ -41045,7 +41051,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-23T21:04:43.549Z",
+    "atualizado_em": "2026-12-01T05:15:41.359Z",
     "Origem - Juízo": "4ª Vara Federal de Campo Grande",
     "Origem - Documentos 1G": [
      {
@@ -41076,11 +41082,11 @@
     "Tempest - Suspensões": "",
     "Tipo de Julgamento": "",
     "Hipóteses Monocrática": "",
-    "Tempestividade": "",
-    "Preparo": "",
+    "Tempestividade": "Tempestivo",
+    "Preparo": "Não se aplica",
     "AJG": "",
     "DPU (controle)": "",
-    "Representação": "",
+    "Representação": "Regular",
     "ID da Procuração": "",
     "Impedimento / Suspeição": "",
     "Observação do Impedimento": "",
@@ -41088,7 +41094,7 @@
     "Regularidade Manual": "",
     "Observação da Representação": "",
     "MPF": "",
-    "MPF - Custos Legis": "",
+    "MPF - Custos Legis": "Sem hipótese",
     "ID do Parecer MPF": "",
     "Parecer - Sentido": "",
     "MPF - Info adicional": "",
@@ -41096,11 +41102,11 @@
     "Tema": "",
     "COMPLEXIDADE": "",
     "Tipo de Voto": "",
-    "Prelim.": "",
+    "Prelim.": "Sem preliminares",
     "Descrição da Preliminar": "",
     "META": "META 2 CNJ (até 2022)",
     "Seleção Prévia": "",
-    "Mídias": "",
+    "Mídias": "Não se aplica",
     "Etiquetas": "1ª Seção, Prevenção, FGTS, META 2 CNJ (até 2022)",
     "Alegações": "",
     "O que falta sanar": "",
@@ -41115,7 +41121,7 @@
    "producao": {
     "Destino": "Sessão",
     "SERVIDOR": "Victor",
-    "MINUTADO": "",
+    "MINUTADO": "2026-11-30",
     "Refinado": "",
     "CORRETOR": "Vanilda",
     "CORRIGIDO": "",
@@ -41137,7 +41143,7 @@
     "Relatório Padronizado": "",
     "Adequação Ementa": "",
     "Formatação Subementa": "",
-    "Voto - Resultado": "",
+    "Voto - Resultado": "Rejeitados",
     "Voto - Honorários": "",
     "Mídias Necessárias": "",
     "Voto - Descrição": ""
@@ -41280,7 +41286,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-21T11:02:04.131Z",
+    "atualizado_em": "2026-12-01T05:15:34.051Z",
     "Origem - Juízo": "1ª Vara Federal de Dourados"
    },
    "triagem": {
@@ -41333,7 +41339,7 @@
    "producao": {
     "Destino": "Sessão",
     "SERVIDOR": "Rodrigo",
-    "MINUTADO": "",
+    "MINUTADO": "2026-11-27",
     "Refinado": "",
     "CORRETOR": "Bruno",
     "CORRIGIDO": "",
@@ -41396,7 +41402,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-30T23:22:19.716Z",
+    "atualizado_em": "2026-12-01T05:15:44.633Z",
     "Sentença - Data": "05/11/2025",
     "Autos - Inteiro teor": "Completo",
     "Autos - Peças essenciais sem texto": "",
@@ -41469,7 +41475,7 @@
     "SERVIDOR": "Victor",
     "MINUTADO": "",
     "Refinado": "",
-    "CORRETOR": "Bruno",
+    "CORRETOR": "Vanilda",
     "CORRIGIDO": "",
     "Data da Revisão": "",
     "LIBERADO": "",
@@ -41518,7 +41524,8 @@
       "resultado": ""
      }
     ]
-   }
+   },
+   "controles": {}
   },
   {
    "processo": "0006162-38.2017.4.03.6000",
@@ -42680,7 +42687,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-27T02:48:32.007Z",
+    "atualizado_em": "2026-12-01T05:15:56.985Z",
     "Autos - Inteiro teor": "Completo",
     "Autos - Peças essenciais sem texto": "",
     "Autos - Extraído em": "2026-11-26",
@@ -42698,7 +42705,7 @@
     "Tempest - Prazo legal": "",
     "Tempest - Dobro": "",
     "Tempest - Suspensões": "",
-    "Tipo de Julgamento": "",
+    "Tipo de Julgamento": "Embargos de Declaração",
     "Hipóteses Monocrática": "",
     "Tempestividade": "",
     "Preparo": "",
@@ -54338,7 +54345,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-27T02:48:31.996Z",
+    "atualizado_em": "2026-12-01T05:15:54.933Z",
     "Autos - Inteiro teor": "Lacunas em peças secundárias",
     "Autos - Peças essenciais sem texto": "",
     "Autos - Extraído em": "2026-11-26",
@@ -54356,7 +54363,7 @@
     "Tempest - Prazo legal": "",
     "Tempest - Dobro": "",
     "Tempest - Suspensões": "",
-    "Tipo de Julgamento": "",
+    "Tipo de Julgamento": "Embargos de Declaração",
     "Hipóteses Monocrática": "",
     "Tempestividade": "",
     "Preparo": "",
@@ -56613,7 +56620,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-26T22:00:28.493Z",
+    "atualizado_em": "2026-12-01T05:15:40.933Z",
     "Origem - Juízo": "1ª Vara Federal de Campo Grande",
     "Origem - Documentos 1G": [
      {
@@ -56698,8 +56705,8 @@
     "MINUTADO": "2026-11-26",
     "Refinado": "",
     "CORRETOR": "Alexander",
-    "CORRIGIDO": "",
-    "Data da Revisão": "",
+    "CORRIGIDO": "Sim",
+    "Data da Revisão": "2026-12-01",
     "LIBERADO": "",
     "Data da Liberação": "",
     "Rev - Atenção": "",
@@ -57387,7 +57394,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-26T21:56:59.912Z",
+    "atualizado_em": "2026-12-01T05:15:31.564Z",
     "Origem - Juízo": "1ª Vara Federal de Dourados",
     "Origem - Documentos 1G": [
      {
@@ -57418,19 +57425,19 @@
     "Tempest - Suspensões": "",
     "Tipo de Julgamento": "",
     "Hipóteses Monocrática": "",
-    "Tempestividade": "",
+    "Tempestividade": "Tempestivo",
     "Preparo": "",
     "AJG": "",
     "DPU (controle)": "",
-    "Representação": "",
+    "Representação": "Regular",
     "ID da Procuração": "",
     "Impedimento / Suspeição": "",
     "Observação do Impedimento": "",
     "Regularidade": "Representação ainda não verificada.",
     "Regularidade Manual": "",
     "Observação da Representação": "",
-    "MPF": "",
-    "MPF - Custos Legis": "",
+    "MPF": "Com parecer",
+    "MPF - Custos Legis": "Mandado de segurança",
     "ID do Parecer MPF": "",
     "Parecer - Sentido": "",
     "MPF - Info adicional": "",
@@ -57438,11 +57445,11 @@
     "Tema": "",
     "COMPLEXIDADE": "",
     "Tipo de Voto": "",
-    "Prelim.": "",
+    "Prelim.": "Há preliminares",
     "Descrição da Preliminar": "",
     "META": "",
     "Seleção Prévia": "",
-    "Mídias": "",
+    "Mídias": "Não se aplica",
     "Etiquetas": "MS, 2ª Seção, Mais Médicos",
     "Alegações": "",
     "O que falta sanar": "",
@@ -57462,7 +57469,7 @@
     "LIBERADO": "",
     "Data da Liberação": "",
     "Rev - Atenção": "",
-    "Tópico-síntese": "",
+    "Tópico-síntese": "Não",
     "Rev - Ementa": "",
     "Rev - Subementa": "",
     "Rev - IDs": "",
@@ -57476,10 +57483,11 @@
     "Relatório Padronizado": "",
     "Adequação Ementa": "",
     "Formatação Subementa": "",
-    "Voto - Resultado": "",
-    "Voto - Honorários": "",
+    "Voto - Resultado": "Provido",
+    "Voto - Honorários": "Sem honorários recursais",
     "Mídias Necessárias": "",
-    "Voto - Descrição": ""
+    "Voto - Descrição": "",
+    "Consectários no julgamento": "Não"
    },
    "pauta": {
     "Status de Julgamento": "",
@@ -70340,7 +70348,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-27T18:25:49.316Z",
+    "atualizado_em": "2026-12-01T05:15:29.061Z",
     "Origem - Juízo": "1ª Vara Federal de Ponta Porã",
     "Origem - Documentos 1G": [
      {
@@ -70413,7 +70421,7 @@
    "producao": {
     "Destino": "Sessão",
     "SERVIDOR": "José",
-    "MINUTADO": "",
+    "MINUTADO": "2026-11-27",
     "Refinado": "",
     "CORRETOR": "Bruno",
     "CORRIGIDO": "",
@@ -77241,7 +77249,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-27T02:48:31.753Z",
+    "atualizado_em": "2026-12-01T05:15:48.074Z",
     "Autos - Inteiro teor": "Completo",
     "Autos - Peças essenciais sem texto": "",
     "Autos - Extraído em": "2026-11-26",
@@ -77272,8 +77280,8 @@
     "Regularidade": "Representação ainda não verificada.",
     "Regularidade Manual": "",
     "Observação da Representação": "",
-    "MPF": "",
-    "MPF - Custos Legis": "",
+    "MPF": "Com parecer",
+    "MPF - Custos Legis": "Sem hipótese",
     "ID do Parecer MPF": "",
     "Parecer - Sentido": "",
     "MPF - Info adicional": "",
@@ -77281,7 +77289,7 @@
     "Tema": "Idosa · demora na análise do requerimento (INSS) · MS denegado",
     "COMPLEXIDADE": "",
     "Tipo de Voto": "",
-    "Prelim.": "",
+    "Prelim.": "Sem preliminares",
     "Descrição da Preliminar": "",
     "META": "",
     "Seleção Prévia": "",
@@ -77297,9 +77305,9 @@
    "producao": {
     "Destino": "Sessão",
     "SERVIDOR": "Dalete",
-    "MINUTADO": "",
+    "MINUTADO": "2026-11-30",
     "Refinado": "",
-    "CORRETOR": "Bruno",
+    "CORRETOR": "Alexander",
     "CORRIGIDO": "",
     "Data da Revisão": "",
     "LIBERADO": "",
@@ -77347,7 +77355,8 @@
       "resultado": ""
      }
     ]
-   }
+   },
+   "controles": {}
   },
   {
    "processo": "5000140-58.2026.4.03.6000",
@@ -107428,7 +107437,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-27T02:48:31.994Z",
+    "atualizado_em": "2026-12-01T05:15:54.492Z",
     "Autos - Inteiro teor": "Completo",
     "Autos - Peças essenciais sem texto": "",
     "Autos - Extraído em": "2026-11-26",
@@ -107446,7 +107455,7 @@
     "Tempest - Prazo legal": "",
     "Tempest - Dobro": "",
     "Tempest - Suspensões": "",
-    "Tipo de Julgamento": "",
+    "Tipo de Julgamento": "Embargos de Declaração",
     "Hipóteses Monocrática": "",
     "Tempestividade": "",
     "Preparo": "",
@@ -108452,7 +108461,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-30T23:22:18.741Z",
+    "atualizado_em": "2026-12-01T05:15:31.153Z",
     "Origem - Juízo": "1ª Vara Federal de Três Lagoas",
     "Origem - Documentos 1G": [
      {
@@ -108602,7 +108611,7 @@
    "producao": {
     "Destino": "Sessão",
     "SERVIDOR": "José",
-    "MINUTADO": "",
+    "MINUTADO": "2026-11-27",
     "Refinado": "",
     "CORRETOR": "Bruno",
     "CORRIGIDO": "",
@@ -110561,7 +110570,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-27T19:26:41.432Z",
+    "atualizado_em": "2026-12-01T05:15:47.259Z",
     "Sentença - Data": "13/08/2025",
     "Autos - Inteiro teor": "Peça essencial sem texto",
     "Autos - Peças essenciais sem texto": "369941417 (Outros Documentos); 369941388 (Outros Documentos)",
@@ -110636,7 +110645,7 @@
     "SERVIDOR": "Maria Eduarda",
     "MINUTADO": "",
     "Refinado": "",
-    "CORRETOR": "Bruno",
+    "CORRETOR": "Vanilda",
     "CORRIGIDO": "",
     "Data da Revisão": "",
     "LIBERADO": "",
@@ -110685,7 +110694,8 @@
       "resultado": ""
      }
     ]
-   }
+   },
+   "controles": {}
   },
   {
    "processo": "5000384-15.2025.4.03.6002",
@@ -133754,7 +133764,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-30T23:22:19.732Z",
+    "atualizado_em": "2026-12-01T05:15:46.819Z",
     "Sentença - Data": "05/02/2026",
     "Autos - Inteiro teor": "Peça essencial sem texto",
     "Autos - Peças essenciais sem texto": "372623834 (Procuração/substabelecimento com reserva de poderes); 372623835 (Procuração/substabelecimento com reserva de poderes); 372623836 (Procuração/substabelecimento com reserva de poderes)",
@@ -133830,7 +133840,7 @@
     "SERVIDOR": "José",
     "MINUTADO": "",
     "Refinado": "",
-    "CORRETOR": "Bruno",
+    "CORRETOR": "Vanilda",
     "CORRIGIDO": "",
     "Data da Revisão": "",
     "LIBERADO": "",
@@ -143804,7 +143814,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-21T11:02:04.131Z",
+    "atualizado_em": "2026-12-01T05:15:35.341Z",
     "Origem - Processo de referência": "5008133-55.2026.4.03.6000",
     "Origem - Juízo": "6ª Vara Federal de Campo Grande"
    },
@@ -143858,7 +143868,7 @@
    "producao": {
     "Destino": "Monocrática",
     "SERVIDOR": "Dalete",
-    "MINUTADO": "2026-10-13",
+    "MINUTADO": "2026-11-27",
     "Refinado": "",
     "CORRETOR": "Bruno",
     "CORRIGIDO": "",
@@ -147939,7 +147949,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-30T23:22:18.736Z",
+    "atualizado_em": "2026-12-01T05:15:28.646Z",
     "Origem - Juízo": "1ª Vara Federal de Naviraí",
     "Origem - Documentos 1G": [
      {
@@ -148137,8 +148147,8 @@
     "Tempest - Suspensões": "",
     "Tipo de Julgamento": "",
     "Hipóteses Monocrática": "",
-    "Tempestividade": "",
-    "Preparo": "",
+    "Tempestividade": "Tempestivo",
+    "Preparo": "Comprovado",
     "AJG": "",
     "DPU (controle)": "",
     "Representação": "",
@@ -148149,7 +148159,7 @@
     "Regularidade Manual": "",
     "Observação da Representação": "",
     "MPF": "",
-    "MPF - Custos Legis": "",
+    "MPF - Custos Legis": "Sem hipótese",
     "ID do Parecer MPF": "",
     "Parecer - Sentido": "",
     "MPF - Info adicional": "",
@@ -148157,11 +148167,11 @@
     "Tema": "Concurso — a triar",
     "COMPLEXIDADE": "",
     "Tipo de Voto": "",
-    "Prelim.": "",
+    "Prelim.": "Sem preliminares",
     "Descrição da Preliminar": "",
     "META": "",
     "Seleção Prévia": "",
-    "Mídias": "",
+    "Mídias": "Não se aplica",
     "Etiquetas": "2ª Seção, Conselho profissional",
     "Alegações": "",
     "O que falta sanar": "Conferir se a extração está completa\nTriar o processo\nLista de documentos incompleta no Index: só as peças principais foram registradas (extração de 19/11/2026). Conferir a íntegra dos autos no PJe",
@@ -148181,7 +148191,7 @@
     "LIBERADO": "",
     "Data da Liberação": "",
     "Rev - Atenção": "",
-    "Tópico-síntese": "",
+    "Tópico-síntese": "Não",
     "Rev - Ementa": "",
     "Rev - Subementa": "",
     "Rev - IDs": "",
@@ -148195,8 +148205,8 @@
     "Relatório Padronizado": "",
     "Adequação Ementa": "",
     "Formatação Subementa": "",
-    "Voto - Resultado": "",
-    "Voto - Honorários": "",
+    "Voto - Resultado": "Desprovido",
+    "Voto - Honorários": "Sem honorários recursais",
     "Mídias Necessárias": "",
     "Voto - Descrição": "",
     "Lote": "07/12 · A triar — Concurso público · item 95 · sessão 2026-12-07",
@@ -148207,7 +148217,8 @@
     "Lote - Observação": "Autos extraídos em 19/11/2026 (nova tentativa terminou por tempo esgotado)",
     "Lote - Ajustes da correção": [],
     "Lote - Pendências": "Conferir se a extração está completa",
-    "Lote - Minuta": "sem minuta no lote"
+    "Lote - Minuta": "sem minuta no lote",
+    "Consectários no julgamento": "Não"
    },
    "pauta": {
     "Status de Julgamento": "",
@@ -149763,7 +149774,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-21T10:26:16.842Z",
+    "atualizado_em": "2026-12-01T05:15:42.641Z",
     "Origem - Juízo": "2ª Vara Federal de Ponta Porã",
     "Origem - Documentos 1G": [
      {
@@ -149808,11 +149819,11 @@
     "Tempest - Suspensões": "",
     "Tipo de Julgamento": "",
     "Hipóteses Monocrática": "",
-    "Tempestividade": "",
-    "Preparo": "",
+    "Tempestividade": "Tempestivo",
+    "Preparo": "Não se aplica",
     "AJG": "",
     "DPU (controle)": "",
-    "Representação": "",
+    "Representação": "Regular",
     "ID da Procuração": "",
     "Impedimento / Suspeição": "Impedimento",
     "Observação do Impedimento": "Ney",
@@ -149820,7 +149831,7 @@
     "Regularidade Manual": "",
     "Observação da Representação": "",
     "MPF": "",
-    "MPF - Custos Legis": "",
+    "MPF - Custos Legis": "Sem hipótese",
     "ID do Parecer MPF": "",
     "Parecer - Sentido": "",
     "MPF - Info adicional": "",
@@ -149828,11 +149839,11 @@
     "Tema": "",
     "COMPLEXIDADE": "",
     "Tipo de Voto": "",
-    "Prelim.": "",
+    "Prelim.": "Sem preliminares",
     "Descrição da Preliminar": "",
     "META": "META 2 CNJ (até 2022)",
     "Seleção Prévia": "",
-    "Mídias": "",
+    "Mídias": "Não se aplica",
     "Etiquetas": "Víctor Neres, 1ª Seção, Reforma Militar, Estela Carneiro, 09/02, EMENTA ALTERADA, revisado Vanilda, ED 27/04/2026, META 2 CNJ (até 2022), mesa, IMPEDIMENTO - DR. NEY",
     "Alegações": "",
     "O que falta sanar": "",
@@ -149853,7 +149864,7 @@
    "producao": {
     "Destino": "Sessão",
     "SERVIDOR": "Victor",
-    "MINUTADO": "",
+    "MINUTADO": "2026-11-30",
     "Refinado": "",
     "CORRETOR": "Vanilda",
     "CORRIGIDO": "",
@@ -149875,7 +149886,7 @@
     "Relatório Padronizado": "",
     "Adequação Ementa": "",
     "Formatação Subementa": "",
-    "Voto - Resultado": "",
+    "Voto - Resultado": "Rejeitados",
     "Voto - Honorários": "",
     "Mídias Necessárias": "",
     "Voto - Descrição": ""
@@ -149925,7 +149936,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-21T11:09:44.894Z",
+    "atualizado_em": "2026-12-01T05:15:33.639Z",
     "Origem - Juízo": "1ª Vara Federal de Ponta Porã",
     "Origem - Documentos 1G": [
      {
@@ -149961,11 +149972,11 @@
     "Tempest - Suspensões": "",
     "Tipo de Julgamento": "",
     "Hipóteses Monocrática": "",
-    "Tempestividade": "",
-    "Preparo": "",
-    "AJG": "",
+    "Tempestividade": "Tempestivo",
+    "Preparo": "Justiça gratuita",
+    "AJG": "Sim",
     "DPU (controle)": "",
-    "Representação": "",
+    "Representação": "Regular",
     "ID da Procuração": "",
     "Impedimento / Suspeição": "",
     "Observação do Impedimento": "",
@@ -149973,7 +149984,7 @@
     "Regularidade Manual": "",
     "Observação da Representação": "",
     "MPF": "",
-    "MPF - Custos Legis": "",
+    "MPF - Custos Legis": "Sem hipótese",
     "ID do Parecer MPF": "",
     "Parecer - Sentido": "",
     "MPF - Info adicional": "",
@@ -149981,11 +149992,11 @@
     "Tema": "",
     "COMPLEXIDADE": "",
     "Tipo de Voto": "",
-    "Prelim.": "",
+    "Prelim.": "Há preliminares",
     "Descrição da Preliminar": "",
     "META": "",
     "Seleção Prévia": "",
-    "Mídias": "",
+    "Mídias": "Não se aplica",
     "Etiquetas": "2ª Seção, Revalida, Revisão de nota/Anulação de questão",
     "Alegações": "",
     "O que falta sanar": "",
@@ -149997,7 +150008,7 @@
    "producao": {
     "Destino": "Sessão",
     "SERVIDOR": "Maria Eduarda",
-    "MINUTADO": "",
+    "MINUTADO": "2026-11-30",
     "Refinado": "",
     "CORRETOR": "Bruno",
     "CORRIGIDO": "",
@@ -150005,7 +150016,7 @@
     "LIBERADO": "",
     "Data da Liberação": "",
     "Rev - Atenção": "",
-    "Tópico-síntese": "",
+    "Tópico-síntese": "Não",
     "Rev - Ementa": "",
     "Rev - Subementa": "",
     "Rev - IDs": "",
@@ -150019,10 +150030,11 @@
     "Relatório Padronizado": "",
     "Adequação Ementa": "",
     "Formatação Subementa": "",
-    "Voto - Resultado": "",
-    "Voto - Honorários": "",
+    "Voto - Resultado": "Desprovido",
+    "Voto - Honorários": "Majorados",
     "Mídias Necessárias": "",
-    "Voto - Descrição": ""
+    "Voto - Descrição": "",
+    "Consectários no julgamento": "Não"
    },
    "pauta": {
     "Status de Julgamento": "",
@@ -157379,7 +157391,7 @@
   {
    "processo": "5000847-11.2026.4.03.6005",
    "origem": {
-    "atualizado_em": "2026-11-27T02:48:31.920Z",
+    "atualizado_em": "2026-12-01T05:15:50.528Z",
     "Sentença - Decisão": "",
     "Sentença - ID": "",
     "Sentença - Honorários": "",
@@ -157446,7 +157458,7 @@
    "producao": {
     "Destino": "Sessão",
     "SERVIDOR": "Dalete",
-    "MINUTADO": "",
+    "MINUTADO": "2026-11-30",
     "Refinado": "",
     "CORRETOR": "Alexander",
     "CORRIGIDO": "",
@@ -157496,7 +157508,8 @@
       "resultado": ""
      }
     ]
-   }
+   },
+   "controles": {}
   },
   {
    "processo": "5000847-42.2025.4.03.6006",
@@ -159640,7 +159653,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-21T11:02:04.131Z",
+    "atualizado_em": "2026-12-01T05:15:26.554Z",
     "Origem - Juízo": "1ª Vara Federal de Corumbá",
     "Origem - Documentos 1G": [
      {
@@ -159676,11 +159689,11 @@
     "Tempest - Suspensões": "",
     "Tipo de Julgamento": "",
     "Hipóteses Monocrática": "",
-    "Tempestividade": "",
+    "Tempestividade": "Tempestivo",
     "Preparo": "",
     "AJG": "",
     "DPU (controle)": "",
-    "Representação": "",
+    "Representação": "Regular",
     "ID da Procuração": "",
     "Impedimento / Suspeição": "",
     "Observação do Impedimento": "",
@@ -159688,7 +159701,7 @@
     "Regularidade Manual": "",
     "Observação da Representação": "",
     "MPF": "",
-    "MPF - Custos Legis": "",
+    "MPF - Custos Legis": "Sem hipótese",
     "ID do Parecer MPF": "",
     "Parecer - Sentido": "",
     "MPF - Info adicional": "",
@@ -159696,11 +159709,11 @@
     "Tema": "",
     "COMPLEXIDADE": "",
     "Tipo de Voto": "",
-    "Prelim.": "",
+    "Prelim.": "Há preliminares",
     "Descrição da Preliminar": "",
     "META": "",
     "Seleção Prévia": "",
-    "Mídias": "",
+    "Mídias": "Não se aplica",
     "Etiquetas": "2ª Seção, Apreensão - Veículo",
     "Alegações": "",
     "O que falta sanar": "",
@@ -159712,7 +159725,7 @@
    "producao": {
     "Destino": "Sessão",
     "SERVIDOR": "Maria Eduarda",
-    "MINUTADO": "",
+    "MINUTADO": "2026-11-27",
     "Refinado": "",
     "CORRETOR": "Bruno",
     "CORRIGIDO": "",
@@ -159720,7 +159733,7 @@
     "LIBERADO": "",
     "Data da Liberação": "",
     "Rev - Atenção": "",
-    "Tópico-síntese": "",
+    "Tópico-síntese": "Não",
     "Rev - Ementa": "",
     "Rev - Subementa": "",
     "Rev - IDs": "",
@@ -159734,10 +159747,11 @@
     "Relatório Padronizado": "",
     "Adequação Ementa": "",
     "Formatação Subementa": "",
-    "Voto - Resultado": "",
-    "Voto - Honorários": "",
+    "Voto - Resultado": "Parcialmente provido",
+    "Voto - Honorários": "Mantidos",
     "Mídias Necessárias": "",
-    "Voto - Descrição": ""
+    "Voto - Descrição": "",
+    "Consectários no julgamento": "Sim"
    },
    "pauta": {
     "Status de Julgamento": "",
@@ -164157,7 +164171,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-26T20:57:41.650Z",
+    "atualizado_em": "2026-12-01T05:15:34.926Z",
     "Origem - Processo de referência": "0801565-15.2022.8.12.0024"
    },
    "triagem": {
@@ -164211,11 +164225,11 @@
    "producao": {
     "Destino": "Sessão",
     "SERVIDOR": "Dalete",
-    "MINUTADO": "",
+    "MINUTADO": "2026-11-26",
     "Refinado": "",
     "CORRETOR": "Alexander",
-    "CORRIGIDO": "",
-    "Data da Revisão": "",
+    "CORRIGIDO": "Sim",
+    "Data da Revisão": "2026-12-01",
     "LIBERADO": "",
     "Data da Liberação": "",
     "Rev - Atenção": "",
@@ -168595,7 +168609,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-26T21:55:18.410Z",
+    "atualizado_em": "2026-12-01T05:15:26.933Z",
     "Origem - Juízo": "2ª Vara Federal de Dourados",
     "Origem - Documentos 1G": [
      {
@@ -168641,7 +168655,7 @@
     "Tempest - Suspensões": "",
     "Tipo de Julgamento": "",
     "Hipóteses Monocrática": "",
-    "Tempestividade": "",
+    "Tempestividade": "Tempestivo",
     "Preparo": "",
     "AJG": "",
     "DPU (controle)": "",
@@ -168652,8 +168666,8 @@
     "Regularidade": "Representação ainda não verificada.",
     "Regularidade Manual": "",
     "Observação da Representação": "",
-    "MPF": "",
-    "MPF - Custos Legis": "",
+    "MPF": "Com parecer",
+    "MPF - Custos Legis": "Idoso em risco",
     "ID do Parecer MPF": "",
     "Parecer - Sentido": "",
     "MPF - Info adicional": "",
@@ -168661,11 +168675,11 @@
     "Tema": "",
     "COMPLEXIDADE": "",
     "Tipo de Voto": "",
-    "Prelim.": "",
+    "Prelim.": "Há preliminares",
     "Descrição da Preliminar": "",
     "META": "",
     "Seleção Prévia": "",
-    "Mídias": "",
+    "Mídias": "Não se aplica",
     "Etiquetas": "",
     "Alegações": "",
     "O que falta sanar": "",
@@ -168685,7 +168699,7 @@
     "LIBERADO": "",
     "Data da Liberação": "",
     "Rev - Atenção": "",
-    "Tópico-síntese": "",
+    "Tópico-síntese": "Não",
     "Rev - Ementa": "",
     "Rev - Subementa": "",
     "Rev - IDs": "",
@@ -168699,10 +168713,11 @@
     "Relatório Padronizado": "",
     "Adequação Ementa": "",
     "Formatação Subementa": "",
-    "Voto - Resultado": "",
-    "Voto - Honorários": "",
+    "Voto - Resultado": "Desprovido",
+    "Voto - Honorários": "Majorados",
     "Mídias Necessárias": "",
-    "Voto - Descrição": ""
+    "Voto - Descrição": "",
+    "Consectários no julgamento": "Não"
    },
    "pauta": {
     "Status de Julgamento": "",
@@ -173196,7 +173211,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-30T23:22:18.750Z",
+    "atualizado_em": "2026-12-01T05:15:25.153Z",
     "Origem - Juízo": "2ª Vara Federal de Dourados",
     "Origem - Documentos 1G": [
      {
@@ -173317,7 +173332,7 @@
     "Tipo de Julgamento": "",
     "Hipóteses Monocrática": "",
     "Tempestividade": "",
-    "Preparo": "Não verificado",
+    "Preparo": "Justiça gratuita",
     "AJG": "Sim",
     "DPU (controle)": "",
     "Representação": "Regular",
@@ -184396,7 +184411,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-23T21:04:39.369Z",
+    "atualizado_em": "2026-12-01T05:15:36.984Z",
     "Origem - Juízo": "4ª Vara Federal de Campo Grande",
     "Origem - Documentos 1G": [
      {
@@ -184420,7 +184435,7 @@
     "Tempest - Prazo legal": "",
     "Tempest - Dobro": "",
     "Tempest - Suspensões": "",
-    "Tipo de Julgamento": "",
+    "Tipo de Julgamento": "Embargos de Declaração",
     "Hipóteses Monocrática": "",
     "Tempestividade": "Tempestivo",
     "Preparo": "Isento (ente público/MP)",
@@ -185657,7 +185672,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-21T10:28:22.726Z",
+    "atualizado_em": "2026-12-01T05:15:32.903Z",
     "Origem - Juízo": "1ª Vara Federal de Naviraí",
     "Origem - Documentos 1G": [
      {
@@ -185832,7 +185847,7 @@
    "producao": {
     "Destino": "Sessão",
     "SERVIDOR": "Debora",
-    "MINUTADO": "",
+    "MINUTADO": "2026-11-26",
     "Refinado": "",
     "CORRETOR": "Bruno",
     "CORRIGIDO": "",
@@ -192088,7 +192103,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-30T23:22:19.823Z",
+    "atualizado_em": "2026-12-01T05:15:50.132Z",
     "Sentença - Data": "31/10/2023",
     "Autos - Inteiro teor": "Peça essencial sem texto",
     "Autos - Peças essenciais sem texto": "285125617 (Documento Digitalizado)",
@@ -192165,7 +192180,7 @@
     "SERVIDOR": "Debora",
     "MINUTADO": "",
     "Refinado": "",
-    "CORRETOR": "Bruno",
+    "CORRETOR": "Vanilda",
     "CORRIGIDO": "",
     "Data da Revisão": "",
     "LIBERADO": "",
@@ -212280,7 +212295,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-21T10:28:22.726Z",
+    "atualizado_em": "2026-12-01T05:15:31.987Z",
     "Origem - Juízo": "2ª Vara Federal de Dourados",
     "Origem - Documentos 1G": [
      {
@@ -212453,7 +212468,7 @@
    "producao": {
     "Destino": "Sessão",
     "SERVIDOR": "Debora",
-    "MINUTADO": "",
+    "MINUTADO": "2026-11-26",
     "Refinado": "",
     "CORRETOR": "Bruno",
     "CORRIGIDO": "",
@@ -212627,7 +212642,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-21T10:26:16.842Z",
+    "atualizado_em": "2026-12-01T05:15:39.594Z",
     "Origem - Juízo": "4ª Vara Federal de Campo Grande",
     "Origem - Documentos 1G": [
      {
@@ -212658,11 +212673,11 @@
     "Tempest - Suspensões": "",
     "Tipo de Julgamento": "",
     "Hipóteses Monocrática": "",
-    "Tempestividade": "",
-    "Preparo": "",
+    "Tempestividade": "Tempestivo",
+    "Preparo": "Não se aplica",
     "AJG": "",
     "DPU (controle)": "",
-    "Representação": "",
+    "Representação": "Regular",
     "ID da Procuração": "",
     "Impedimento / Suspeição": "",
     "Observação do Impedimento": "",
@@ -212670,7 +212685,7 @@
     "Regularidade Manual": "",
     "Observação da Representação": "",
     "MPF": "",
-    "MPF - Custos Legis": "",
+    "MPF - Custos Legis": "Sem hipótese",
     "ID do Parecer MPF": "",
     "Parecer - Sentido": "",
     "MPF - Info adicional": "",
@@ -212678,11 +212693,11 @@
     "Tema": "",
     "COMPLEXIDADE": "",
     "Tipo de Voto": "",
-    "Prelim.": "",
+    "Prelim.": "Sem preliminares",
     "Descrição da Preliminar": "",
     "META": "",
     "Seleção Prévia": "",
-    "Mídias": "",
+    "Mídias": "Não se aplica",
     "Etiquetas": "1ª Seção, AG. PARECER - MPF, Cumprimento individual - ACP, 28, 86%, idoso",
     "Alegações": "",
     "O que falta sanar": "",
@@ -212694,7 +212709,7 @@
    "producao": {
     "Destino": "Sessão",
     "SERVIDOR": "Victor",
-    "MINUTADO": "",
+    "MINUTADO": "2026-11-30",
     "Refinado": "",
     "CORRETOR": "Vanilda",
     "CORRIGIDO": "",
@@ -212716,7 +212731,7 @@
     "Relatório Padronizado": "",
     "Adequação Ementa": "",
     "Formatação Subementa": "",
-    "Voto - Resultado": "",
+    "Voto - Resultado": "Rejeitados",
     "Voto - Honorários": "",
     "Mídias Necessárias": "",
     "Voto - Descrição": ""
@@ -215013,7 +215028,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-21T10:26:16.842Z",
+    "atualizado_em": "2026-12-01T05:15:26.192Z",
     "Origem - Juízo": "1ª Vara Federal de Dourados",
     "Origem - Documentos 1G": [
      {
@@ -215123,11 +215138,11 @@
     "Tempest - Suspensões": "",
     "Tipo de Julgamento": "",
     "Hipóteses Monocrática": "",
-    "Tempestividade": "",
-    "Preparo": "",
-    "AJG": "",
+    "Tempestividade": "Tempestivo",
+    "Preparo": "Justiça gratuita",
+    "AJG": "Sim",
     "DPU (controle)": "",
-    "Representação": "",
+    "Representação": "Regular",
     "ID da Procuração": "",
     "Impedimento / Suspeição": "",
     "Observação do Impedimento": "",
@@ -215135,7 +215150,7 @@
     "Regularidade Manual": "",
     "Observação da Representação": "",
     "MPF": "",
-    "MPF - Custos Legis": "",
+    "MPF - Custos Legis": "Sem hipótese",
     "ID do Parecer MPF": "",
     "Parecer - Sentido": "",
     "MPF - Info adicional": "",
@@ -215143,11 +215158,11 @@
     "Tema": "LEI-1 — intimação dos leilões, purgação e prestação de contas",
     "COMPLEXIDADE": "",
     "Tipo de Voto": "",
-    "Prelim.": "",
+    "Prelim.": "Sem preliminares",
     "Descrição da Preliminar": "",
     "META": "",
     "Seleção Prévia": "",
-    "Mídias": "",
+    "Mídias": "Não se aplica",
     "Etiquetas": "DPF MARCELLUS, 1ª Seção, leilão, Apto para julgamento",
     "Alegações": "",
     "O que falta sanar": "Conferir nos autos a prova da intimação das datas dos leilões\nLista de documentos incompleta no Index: só as peças principais foram registradas (extração de 19/11/2026). Conferir a íntegra dos autos no PJe",
@@ -215159,7 +215174,7 @@
    "producao": {
     "Destino": "Sessão",
     "SERVIDOR": "Victor",
-    "MINUTADO": "",
+    "MINUTADO": "2026-11-27",
     "Refinado": "",
     "CORRETOR": "Vanilda",
     "CORRIGIDO": "",
@@ -215181,8 +215196,8 @@
     "Relatório Padronizado": "",
     "Adequação Ementa": "",
     "Formatação Subementa": "",
-    "Voto - Resultado": "A definir pela prova da intimação das datas dos leilões",
-    "Voto - Honorários": "",
+    "Voto - Resultado": "Desprovido",
+    "Voto - Honorários": "Majorados",
     "Mídias Necessárias": "",
     "Voto - Descrição": "",
     "Lote": "07/12 · LEI-1 — Leilão: intimação, purgação da mora e contas · item 31 · sessão 2026-12-07",
@@ -215585,7 +215600,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-30T23:22:19.849Z",
+    "atualizado_em": "2026-12-01T05:15:50.957Z",
     "Sentença - Data": "17/10/2025",
     "Autos - Inteiro teor": "Lacunas em peças secundárias",
     "Autos - Peças essenciais sem texto": "",
@@ -215659,7 +215674,7 @@
     "SERVIDOR": "Debora",
     "MINUTADO": "",
     "Refinado": "",
-    "CORRETOR": "Bruno",
+    "CORRETOR": "Vanilda",
     "CORRIGIDO": "",
     "Data da Revisão": "",
     "LIBERADO": "",
@@ -223358,7 +223373,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-26T21:55:28.809Z",
+    "atualizado_em": "2026-12-01T05:15:27.433Z",
     "Origem - Juízo": "4ª Vara Federal de Campo Grande",
     "Origem - Documentos 1G": [
      {
@@ -223544,7 +223559,7 @@
    },
    "producao": {
     "Destino": "Sessão",
-    "SERVIDOR": "Maria Eduarda",
+    "SERVIDOR": "José",
     "MINUTADO": "2026-11-26",
     "Refinado": "",
     "CORRETOR": "Bruno",
@@ -224493,7 +224508,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-26T21:55:47.388Z",
+    "atualizado_em": "2026-12-01T05:15:27.850Z",
     "Origem - Juízo": "2ª Vara Federal de Dourados",
     "Origem - Documentos 1G": [
      {
@@ -224611,11 +224626,11 @@
     "Tempest - Suspensões": "",
     "Tipo de Julgamento": "",
     "Hipóteses Monocrática": "",
-    "Tempestividade": "",
-    "Preparo": "",
-    "AJG": "",
+    "Tempestividade": "Tempestivo",
+    "Preparo": "Justiça gratuita",
+    "AJG": "Sim",
     "DPU (controle)": "",
-    "Representação": "",
+    "Representação": "Regular",
     "ID da Procuração": "",
     "Impedimento / Suspeição": "",
     "Observação do Impedimento": "",
@@ -224623,7 +224638,7 @@
     "Regularidade Manual": "",
     "Observação da Representação": "",
     "MPF": "",
-    "MPF - Custos Legis": "",
+    "MPF - Custos Legis": "Sem hipótese",
     "ID do Parecer MPF": "",
     "Parecer - Sentido": "",
     "MPF - Info adicional": "",
@@ -224631,11 +224646,11 @@
     "Tema": "Concurso — a triar",
     "COMPLEXIDADE": "",
     "Tipo de Voto": "",
-    "Prelim.": "",
+    "Prelim.": "Há preliminares",
     "Descrição da Preliminar": "",
     "META": "",
     "Seleção Prévia": "",
-    "Mídias": "",
+    "Mídias": "Não se aplica",
     "Etiquetas": "2ª Seção, Concurso Público",
     "Alegações": "",
     "O que falta sanar": "Triar o processo\nLista de documentos incompleta no Index: só as peças principais foram registradas (extração de 19/11/2026). Conferir a íntegra dos autos no PJe",
@@ -224655,7 +224670,7 @@
     "LIBERADO": "",
     "Data da Liberação": "",
     "Rev - Atenção": "",
-    "Tópico-síntese": "",
+    "Tópico-síntese": "Não",
     "Rev - Ementa": "",
     "Rev - Subementa": "",
     "Rev - IDs": "",
@@ -224669,8 +224684,8 @@
     "Relatório Padronizado": "",
     "Adequação Ementa": "",
     "Formatação Subementa": "",
-    "Voto - Resultado": "",
-    "Voto - Honorários": "",
+    "Voto - Resultado": "Desprovido",
+    "Voto - Honorários": "Majorados",
     "Mídias Necessárias": "",
     "Voto - Descrição": "",
     "Lote": "07/12 · A triar — Concurso público · item 93 · sessão 2026-12-07",
@@ -224681,7 +224696,8 @@
     "Lote - Observação": "Autos extraídos em 19/11/2026",
     "Lote - Ajustes da correção": [],
     "Lote - Pendências": "",
-    "Lote - Minuta": "sem minuta no lote"
+    "Lote - Minuta": "sem minuta no lote",
+    "Consectários no julgamento": "Não"
    },
    "pauta": {
     "Status de Julgamento": "",
@@ -229045,7 +229061,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-23T21:04:46.190Z",
+    "atualizado_em": "2026-12-01T05:15:43.025Z",
     "Origem - Juízo": "1ª Vara Federal de Dourados",
     "Origem - Documentos 1G": [
      {
@@ -229107,11 +229123,11 @@
    "producao": {
     "Destino": "Sessão",
     "SERVIDOR": "Debora",
-    "MINUTADO": "",
+    "MINUTADO": "2026-11-30",
     "Refinado": "",
     "CORRETOR": "Alexander",
-    "CORRIGIDO": "",
-    "Data da Revisão": "",
+    "CORRIGIDO": "Sim",
+    "Data da Revisão": "2026-12-01",
     "LIBERADO": "",
     "Data da Liberação": "",
     "Rev - Atenção": "",
@@ -244457,7 +244473,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-21T11:02:04.131Z",
+    "atualizado_em": "2026-12-01T05:15:29.890Z",
     "Origem - Juízo": "1ª Vara Federal de Dourados",
     "Origem - Documentos 1G": [
      {
@@ -244524,7 +244540,7 @@
    "producao": {
     "Destino": "Sessão",
     "SERVIDOR": "Debora",
-    "MINUTADO": "",
+    "MINUTADO": "2026-11-27",
     "Refinado": "",
     "CORRETOR": "Bruno",
     "CORRIGIDO": "",
@@ -245971,7 +245987,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-23T21:04:38.895Z",
+    "atualizado_em": "2026-12-01T05:15:36.613Z",
     "Origem - Juízo": "4ª Vara Federal de Campo Grande",
     "Origem - Documentos 1G": [
      {
@@ -245995,7 +246011,7 @@
     "Tempest - Prazo legal": "",
     "Tempest - Dobro": "",
     "Tempest - Suspensões": "",
-    "Tipo de Julgamento": "",
+    "Tipo de Julgamento": "Embargos de Declaração",
     "Hipóteses Monocrática": "",
     "Tempestividade": "Tempestivo",
     "Preparo": "Isento (ente público/MP)",
@@ -250390,7 +250406,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-30T23:22:19.729Z",
+    "atualizado_em": "2026-12-01T05:15:45.909Z",
     "Sentença - Data": "20/04/2026",
     "Autos - Inteiro teor": "Lacunas em peças secundárias",
     "Autos - Peças essenciais sem texto": "",
@@ -250464,7 +250480,7 @@
     "SERVIDOR": "Maria Eduarda",
     "MINUTADO": "",
     "Refinado": "",
-    "CORRETOR": "Bruno",
+    "CORRETOR": "Vanilda",
     "CORRIGIDO": "",
     "Data da Revisão": "",
     "LIBERADO": "",
@@ -250513,7 +250529,8 @@
       "resultado": ""
      }
     ]
-   }
+   },
+   "controles": {}
   },
   {
    "processo": "5002749-53.2022.4.03.6000",
@@ -251119,7 +251136,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-21T11:02:04.131Z",
+    "atualizado_em": "2026-12-01T05:15:30.334Z",
     "Origem - Juízo": "2ª Vara Federal de Dourados",
     "Origem - Documentos 1G": [
      {
@@ -251191,7 +251208,7 @@
    "producao": {
     "Destino": "Sessão",
     "SERVIDOR": "José",
-    "MINUTADO": "",
+    "MINUTADO": "2026-11-27",
     "Refinado": "",
     "CORRETOR": "Bruno",
     "CORRIGIDO": "",
@@ -254665,7 +254682,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-30T23:22:19.855Z",
+    "atualizado_em": "2026-12-01T05:15:53.352Z",
     "Sentença - Data": "18/01/2023",
     "Autos - Inteiro teor": "Lacunas em peças secundárias",
     "Autos - Peças essenciais sem texto": "",
@@ -254684,7 +254701,7 @@
     "Tempest - Prazo legal": "15",
     "Tempest - Dobro": "2",
     "Tempest - Suspensões": "Apelação da DPU 8 dias após a sentença (18/01/2023); agravo interno da FUFMS 7 dias após a decisão de 10/05/2023.",
-    "Tipo de Julgamento": "Primeiro julgamento + Agravo interno",
+    "Tipo de Julgamento": "Agravo Interno",
     "Hipóteses Monocrática": "Não se aplica",
     "Tempestividade": "Tempestivo",
     "Preparo": "Assistência da DPU",
@@ -254794,7 +254811,8 @@
       "resultado": ""
      }
     ]
-   }
+   },
+   "controles": {}
   },
   {
    "processo": "5002966-91.2025.4.03.6000",
@@ -255833,7 +255851,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-21T10:28:46.126Z",
+    "atualizado_em": "2026-12-01T05:15:29.457Z",
     "Origem - Juízo": "2ª Vara Federal de Dourados",
     "Origem - Documentos 1G": [
      {
@@ -255925,7 +255943,7 @@
    "producao": {
     "Destino": "Sessão",
     "SERVIDOR": "José",
-    "MINUTADO": "",
+    "MINUTADO": "2026-11-30",
     "Refinado": "",
     "CORRETOR": "Bruno",
     "CORRIGIDO": "",
@@ -267902,7 +267920,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-27T19:26:41.430Z",
+    "atualizado_em": "2026-12-01T05:15:46.336Z",
     "Sentença - Data": "02/05/2026",
     "Autos - Inteiro teor": "Peça essencial sem texto",
     "Autos - Peças essenciais sem texto": "388898961 (Procuração/substabelecimento com reserva de poderes); 388898947 (Documento Comprobatório)",
@@ -267978,7 +267996,7 @@
     "SERVIDOR": "Maria Eduarda",
     "MINUTADO": "",
     "Refinado": "",
-    "CORRETOR": "Bruno",
+    "CORRETOR": "Vanilda",
     "CORRIGIDO": "",
     "Data da Revisão": "",
     "LIBERADO": "",
@@ -268027,7 +268045,8 @@
       "resultado": ""
      }
     ]
-   }
+   },
+   "controles": {}
   },
   {
    "processo": "5003335-79.2025.4.03.6002",
@@ -269994,7 +270013,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-23T21:04:39.853Z",
+    "atualizado_em": "2026-12-01T05:15:37.917Z",
     "Origem - Juízo": "1ª Vara Federal de Campo Grande",
     "Origem - Documentos 1G": [
      {
@@ -270018,7 +270037,7 @@
     "Tempest - Prazo legal": "",
     "Tempest - Dobro": "",
     "Tempest - Suspensões": "",
-    "Tipo de Julgamento": "",
+    "Tipo de Julgamento": "Embargos de Declaração",
     "Hipóteses Monocrática": "",
     "Tempestividade": "Tempestivo",
     "Preparo": "Isento (ente público/MP)",
@@ -274051,7 +274070,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-23T21:04:38.369Z",
+    "atualizado_em": "2026-12-01T05:15:35.711Z",
     "Origem - Juízo": "1ª Vara Federal de Campo Grande",
     "Origem - Documentos 1G": [
      {
@@ -274075,7 +274094,7 @@
     "Tempest - Prazo legal": "",
     "Tempest - Dobro": "",
     "Tempest - Suspensões": "",
-    "Tipo de Julgamento": "",
+    "Tipo de Julgamento": "Embargos de Declaração",
     "Hipóteses Monocrática": "",
     "Tempestividade": "Tempestivo",
     "Preparo": "Isento (ente público/MP)",
@@ -278293,7 +278312,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-23T21:04:38.604Z",
+    "atualizado_em": "2026-12-01T05:15:36.172Z",
     "Origem - Juízo": "1ª Vara Federal de Campo Grande",
     "Origem - Documentos 1G": [
      {
@@ -278317,7 +278336,7 @@
     "Tempest - Prazo legal": "",
     "Tempest - Dobro": "",
     "Tempest - Suspensões": "",
-    "Tipo de Julgamento": "",
+    "Tipo de Julgamento": "Embargos de Declaração",
     "Hipóteses Monocrática": "",
     "Tempestividade": "Tempestivo",
     "Preparo": "Isento (ente público/MP)",
@@ -298799,7 +298818,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-27T02:48:31.948Z",
+    "atualizado_em": "2026-12-01T05:15:51.714Z",
     "Autos - Inteiro teor": "Peça essencial sem texto",
     "Autos - Peças essenciais sem texto": "398168949 (Documento Comprobatório)",
     "Autos - Extraído em": "2026-11-26",
@@ -298857,7 +298876,7 @@
     "SERVIDOR": "Maria Eduarda",
     "MINUTADO": "",
     "Refinado": "",
-    "CORRETOR": "Bruno",
+    "CORRETOR": "Vanilda",
     "CORRIGIDO": "",
     "Data da Revisão": "",
     "LIBERADO": "",
@@ -298905,7 +298924,8 @@
       "resultado": ""
      }
     ]
-   }
+   },
+   "controles": {}
   },
   {
    "processo": "5004909-80.2024.4.03.6000",
@@ -309269,7 +309289,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-27T02:48:31.908Z",
+    "atualizado_em": "2026-12-01T05:15:47.613Z",
     "Autos - Inteiro teor": "Lacunas em peças secundárias",
     "Autos - Peças essenciais sem texto": "",
     "Autos - Extraído em": "2026-11-26",
@@ -309327,7 +309347,7 @@
     "SERVIDOR": "Maria Eduarda",
     "MINUTADO": "",
     "Refinado": "",
-    "CORRETOR": "Bruno",
+    "CORRETOR": "Vanilda",
     "CORRIGIDO": "",
     "Data da Revisão": "",
     "LIBERADO": "",
@@ -309375,7 +309395,8 @@
       "resultado": ""
      }
     ]
-   }
+   },
+   "controles": {}
   },
   {
    "processo": "5005536-55.2022.4.03.6000",
@@ -332551,7 +332572,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-30T23:22:19.820Z",
+    "atualizado_em": "2026-12-01T05:15:49.396Z",
     "Sentença - Data": "16/08/2024",
     "Autos - Inteiro teor": "Peça essencial sem texto",
     "Autos - Peças essenciais sem texto": "312563461 (Procuração/substabelecimento sem reserva de poderes)",
@@ -332627,7 +332648,7 @@
     "SERVIDOR": "Maria Eduarda",
     "MINUTADO": "",
     "Refinado": "",
-    "CORRETOR": "Bruno",
+    "CORRETOR": "Vanilda",
     "CORRIGIDO": "",
     "Data da Revisão": "",
     "LIBERADO": "",
@@ -332676,7 +332697,8 @@
       "resultado": ""
      }
     ]
-   }
+   },
+   "controles": {}
   },
   {
    "processo": "5006983-10.2024.4.03.6000",
@@ -333193,7 +333215,7 @@
   {
    "processo": "5007018-67.2024.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-11-26T19:35:01.530Z",
+    "atualizado_em": "2026-12-01T05:15:43.857Z",
     "Autos - Inteiro teor": "Peça essencial sem texto",
     "Autos - Peças essenciais sem texto": "404532831 (Procuração/substabelecimento sem reserva de poderes)",
     "Autos - Extraído em": "2026-11-21",
@@ -333201,7 +333223,7 @@
    },
    "triagem": {
     "Mídias": "Não se aplica",
-    "Intercorrências": "SDFSDF",
+    "Intercorrências": "",
     "O que falta sanar": "[VALIDAR] vínculo com o SINDSPREV/RJ: se a União alegou a ação coletiva 0023278-37.1995, o caso é do grupo 4",
     "Tema": "1 · Limitação territorial afastada",
     "Status da triagem": "Triado"
@@ -334262,7 +334284,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-21T11:02:04.131Z",
+    "atualizado_em": "2026-12-01T05:15:28.216Z",
     "Origem - Juízo": "2ª Vara Federal de Campo Grande",
     "Origem - Documentos 1G": [
      {
@@ -334323,7 +334345,7 @@
     "Tempest - Suspensões": "",
     "Tipo de Julgamento": "",
     "Hipóteses Monocrática": "",
-    "Tempestividade": "",
+    "Tempestividade": "Tempestivo",
     "Preparo": "Isento (ente público/MP)",
     "AJG": "Sim",
     "DPU (controle)": "Sim",
@@ -334334,8 +334356,8 @@
     "Regularidade": "Representação ainda não verificada.",
     "Regularidade Manual": "",
     "Observação da Representação": "",
-    "MPF": "",
-    "MPF - Custos Legis": "",
+    "MPF": "Com parecer",
+    "MPF - Custos Legis": "Incapaz (178, II)",
     "ID do Parecer MPF": "",
     "Parecer - Sentido": "",
     "MPF - Info adicional": "",
@@ -334343,11 +334365,11 @@
     "Tema": "",
     "COMPLEXIDADE": "",
     "Tipo de Voto": "",
-    "Prelim.": "",
+    "Prelim.": "Há preliminares",
     "Descrição da Preliminar": "",
     "META": "",
     "Seleção Prévia": "",
-    "Mídias": "",
+    "Mídias": "Não se aplica",
     "Etiquetas": "Epaiva",
     "Alegações": "",
     "O que falta sanar": "",
@@ -334363,7 +334385,7 @@
    "producao": {
     "Destino": "Sessão",
     "SERVIDOR": "Maria Eduarda",
-    "MINUTADO": "",
+    "MINUTADO": "2026-11-27",
     "Refinado": "",
     "CORRETOR": "Bruno",
     "CORRIGIDO": "",
@@ -334371,7 +334393,7 @@
     "LIBERADO": "",
     "Data da Liberação": "",
     "Rev - Atenção": "",
-    "Tópico-síntese": "",
+    "Tópico-síntese": "Não",
     "Rev - Ementa": "",
     "Rev - Subementa": "",
     "Rev - IDs": "",
@@ -334385,10 +334407,11 @@
     "Relatório Padronizado": "",
     "Adequação Ementa": "",
     "Formatação Subementa": "",
-    "Voto - Resultado": "",
-    "Voto - Honorários": "",
+    "Voto - Resultado": "Provido",
+    "Voto - Honorários": "Invertidos",
     "Mídias Necessárias": "",
-    "Voto - Descrição": ""
+    "Voto - Descrição": "",
+    "Consectários no julgamento": "Não"
    },
    "pauta": {
     "Status de Julgamento": "",
@@ -339317,7 +339340,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-30T23:22:19.821Z",
+    "atualizado_em": "2026-12-01T05:15:49.770Z",
     "Sentença - Data": "03/02/2026",
     "Autos - Inteiro teor": "Lacunas em peças secundárias",
     "Autos - Peças essenciais sem texto": "",
@@ -339391,7 +339414,7 @@
     "SERVIDOR": "Debora",
     "MINUTADO": "",
     "Refinado": "",
-    "CORRETOR": "Bruno",
+    "CORRETOR": "Vanilda",
     "CORRIGIDO": "",
     "Data da Revisão": "",
     "LIBERADO": "",
@@ -342601,7 +342624,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-21T10:28:46.126Z",
+    "atualizado_em": "2026-12-01T05:15:30.740Z",
     "Origem - Juízo": "4ª Vara Federal de Campo Grande",
     "Origem - Documentos 1G": [
      {
@@ -342678,7 +342701,7 @@
    "producao": {
     "Destino": "Sessão",
     "SERVIDOR": "José",
-    "MINUTADO": "",
+    "MINUTADO": "2026-11-30",
     "Refinado": "",
     "CORRETOR": "Bruno",
     "CORRIGIDO": "",
@@ -346723,7 +346746,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-21T11:02:04.131Z",
+    "atualizado_em": "2026-12-01T05:15:38.387Z",
     "Origem - Processo de referência": "5008846-11.2018.4.03.6000",
     "Origem - Juízo": "2ª Vara Federal de Campo Grande",
     "Autos - Inteiro teor": "Completo",
@@ -346781,7 +346804,7 @@
    "producao": {
     "Destino": "Sessão",
     "SERVIDOR": "Dalete",
-    "MINUTADO": "",
+    "MINUTADO": "2026-11-27",
     "Refinado": "",
     "CORRETOR": "Vanilda",
     "CORRIGIDO": "",
@@ -348106,7 +348129,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-21T10:26:16.842Z",
+    "atualizado_em": "2026-12-01T05:15:25.769Z",
     "Origem - Juízo": "4ª Vara Federal de Campo Grande",
     "Origem - Documentos 1G": [
      {
@@ -348183,11 +348206,11 @@
     "Tempest - Suspensões": "",
     "Tipo de Julgamento": "",
     "Hipóteses Monocrática": "",
-    "Tempestividade": "",
-    "Preparo": "",
-    "AJG": "",
+    "Tempestividade": "Tempestivo",
+    "Preparo": "Justiça gratuita",
+    "AJG": "Sim",
     "DPU (controle)": "",
-    "Representação": "",
+    "Representação": "Regular",
     "ID da Procuração": "",
     "Impedimento / Suspeição": "",
     "Observação do Impedimento": "",
@@ -348195,7 +348218,7 @@
     "Regularidade Manual": "",
     "Observação da Representação": "",
     "MPF": "",
-    "MPF - Custos Legis": "",
+    "MPF - Custos Legis": "Sem hipótese",
     "ID do Parecer MPF": "",
     "Parecer - Sentido": "",
     "MPF - Info adicional": "",
@@ -348203,11 +348226,11 @@
     "Tema": "LEI-1 — intimação dos leilões, purgação e prestação de contas",
     "COMPLEXIDADE": "",
     "Tipo de Voto": "",
-    "Prelim.": "",
+    "Prelim.": "Sem preliminares",
     "Descrição da Preliminar": "",
     "META": "",
     "Seleção Prévia": "",
-    "Mídias": "",
+    "Mídias": "Não se aplica",
     "Etiquetas": "DPF MARCELLUS, 1ª Seção, leilão, Apto para julgamento",
     "Alegações": "",
     "O que falta sanar": "Conferir nos autos a prova da intimação das datas dos leilões\nLista de documentos incompleta no Index: só as peças principais foram registradas (extração de 19/11/2026). Conferir a íntegra dos autos no PJe",
@@ -348219,7 +348242,7 @@
    "producao": {
     "Destino": "Sessão",
     "SERVIDOR": "Victor",
-    "MINUTADO": "",
+    "MINUTADO": "2026-11-27",
     "Refinado": "",
     "CORRETOR": "Vanilda",
     "CORRIGIDO": "",
@@ -348241,8 +348264,8 @@
     "Relatório Padronizado": "",
     "Adequação Ementa": "",
     "Formatação Subementa": "",
-    "Voto - Resultado": "A definir pela prova da intimação das datas dos leilões (Lei 9.514/1997, artigo 27, § 2º-A)",
-    "Voto - Honorários": "",
+    "Voto - Resultado": "Desprovido",
+    "Voto - Honorários": "Majorados",
     "Mídias Necessárias": "",
     "Voto - Descrição": "",
     "Lote": "07/12 · LEI-1 — Leilão: intimação, purgação da mora e contas · item 27 · sessão 2026-12-07",
@@ -350691,7 +350714,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-27T19:26:41.545Z",
+    "atualizado_em": "2026-12-01T05:15:51.324Z",
     "Sentença - Data": "29/02/2024",
     "Autos - Inteiro teor": "Peça essencial sem texto",
     "Autos - Peças essenciais sem texto": "292665714 (Procuração/substabelecimento com reserva de poderes)",
@@ -350773,7 +350796,7 @@
     "SERVIDOR": "Maria Eduarda",
     "MINUTADO": "",
     "Refinado": "",
-    "CORRETOR": "Bruno",
+    "CORRETOR": "Vanilda",
     "CORRIGIDO": "",
     "Data da Revisão": "",
     "LIBERADO": "",
@@ -350822,7 +350845,8 @@
       "resultado": ""
      }
     ]
-   }
+   },
+   "controles": {}
   },
   {
    "processo": "5008008-29.2022.4.03.6000",
@@ -351576,7 +351600,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-30T23:22:18.788Z",
+    "atualizado_em": "2026-12-01T05:15:32.482Z",
     "Origem - Juízo": "4ª Vara Federal de Campo Grande",
     "Origem - Documentos 1G": [
      {
@@ -351721,7 +351745,7 @@
    "producao": {
     "Destino": "Sessão",
     "SERVIDOR": "Debora",
-    "MINUTADO": "",
+    "MINUTADO": "2026-11-26",
     "Refinado": "",
     "CORRETOR": "Bruno",
     "CORRIGIDO": "",
@@ -352554,7 +352578,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-30T23:22:19.706Z",
+    "atualizado_em": "2026-12-01T05:15:44.237Z",
     "Sentença - Data": "29/01/2026",
     "Autos - Inteiro teor": "Peça essencial sem texto",
     "Autos - Peças essenciais sem texto": "365641448 (Documento Comprobatório)",
@@ -352631,7 +352655,7 @@
     "SERVIDOR": "Rodrigo",
     "MINUTADO": "",
     "Refinado": "",
-    "CORRETOR": "Vanilda",
+    "CORRETOR": "Bruno",
     "CORRIGIDO": "",
     "Data da Revisão": "",
     "LIBERADO": "",
@@ -352680,7 +352704,8 @@
       "resultado": ""
      }
     ]
-   }
+   },
+   "controles": {}
   },
   {
    "processo": "5008091-45.2022.4.03.6000",
@@ -376894,7 +376919,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-21T10:28:22.726Z",
+    "atualizado_em": "2026-12-01T05:15:33.260Z",
     "Origem - Juízo": "4ª Vara Federal de Campo Grande",
     "Origem - Documentos 1G": [
      {
@@ -377055,7 +377080,7 @@
    "producao": {
     "Destino": "Sessão",
     "SERVIDOR": "Debora",
-    "MINUTADO": "",
+    "MINUTADO": "2026-11-27",
     "Refinado": "",
     "CORRETOR": "Bruno",
     "CORRIGIDO": "",
@@ -377127,7 +377152,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-30T23:22:19.857Z",
+    "atualizado_em": "2026-12-01T05:15:53.705Z",
     "Sentença - Data": "29/01/2025",
     "Autos - Inteiro teor": "Lacunas em peças secundárias",
     "Autos - Peças essenciais sem texto": "",
@@ -377146,7 +377171,7 @@
     "Tempest - Prazo legal": "15",
     "Tempest - Dobro": "2",
     "Tempest - Suspensões": "Apelações de 04 e 07/02/2025 (data limite 28/03/2025); agravo interno 10 dias após a decisão de 15/04/2025.",
-    "Tipo de Julgamento": "Primeiro julgamento + Agravo interno",
+    "Tipo de Julgamento": "Agravo Interno",
     "Hipóteses Monocrática": "Não se aplica",
     "Tempestividade": "Tempestivo",
     "Preparo": "Isento (ente público/MP)",
@@ -377202,7 +377227,7 @@
     "SERVIDOR": "Debora",
     "MINUTADO": "",
     "Refinado": "",
-    "CORRETOR": "Bruno",
+    "CORRETOR": "Vanilda",
     "CORRIGIDO": "",
     "Data da Revisão": "",
     "LIBERADO": "",
@@ -379855,7 +379880,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-23T21:04:39.608Z",
+    "atualizado_em": "2026-12-01T05:15:37.414Z",
     "Origem - Juízo": "4ª Vara Federal de Campo Grande",
     "Origem - Documentos 1G": [
      {
@@ -379879,7 +379904,7 @@
     "Tempest - Prazo legal": "",
     "Tempest - Dobro": "",
     "Tempest - Suspensões": "",
-    "Tipo de Julgamento": "",
+    "Tipo de Julgamento": "Embargos de Declaração",
     "Hipóteses Monocrática": "",
     "Tempestividade": "Tempestivo",
     "Preparo": "Isento (ente público/MP)",
@@ -444902,7 +444927,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-23T21:04:40.102Z",
+    "atualizado_em": "2026-12-01T05:15:38.776Z",
     "Origem - Processo de referência": "5011050-18.2024.4.03.6000",
     "Origem - Juízo": "6ª Vara Federal de Campo Grande"
    },
@@ -444920,11 +444945,11 @@
     "Tempest - Suspensões": "",
     "Tipo de Julgamento": "",
     "Hipóteses Monocrática": "",
-    "Tempestividade": "",
-    "Preparo": "",
+    "Tempestividade": "Tempestivo",
+    "Preparo": "Não se aplica",
     "AJG": "",
     "DPU (controle)": "",
-    "Representação": "",
+    "Representação": "Regular",
     "ID da Procuração": "",
     "Impedimento / Suspeição": "",
     "Observação do Impedimento": "",
@@ -444932,7 +444957,7 @@
     "Regularidade Manual": "",
     "Observação da Representação": "",
     "MPF": "",
-    "MPF - Custos Legis": "",
+    "MPF - Custos Legis": "Sem hipótese",
     "ID do Parecer MPF": "",
     "Parecer - Sentido": "",
     "MPF - Info adicional": "",
@@ -444940,11 +444965,11 @@
     "Tema": "",
     "COMPLEXIDADE": "",
     "Tipo de Voto": "",
-    "Prelim.": "",
+    "Prelim.": "Sem preliminares",
     "Descrição da Preliminar": "",
     "META": "",
     "Seleção Prévia": "",
-    "Mídias": "",
+    "Mídias": "Não se aplica",
     "Etiquetas": "1ª Seção, Wellington, Contribuições Sociais, Agravo Interno, AI - Tutela provisória, 14/09",
     "Alegações": "",
     "O que falta sanar": "",
@@ -444956,7 +444981,7 @@
    "producao": {
     "Destino": "Sessão",
     "SERVIDOR": "Victor",
-    "MINUTADO": "",
+    "MINUTADO": "2026-11-30",
     "Refinado": "",
     "CORRETOR": "Vanilda",
     "CORRIGIDO": "",
@@ -444978,7 +445003,7 @@
     "Relatório Padronizado": "",
     "Adequação Ementa": "",
     "Formatação Subementa": "",
-    "Voto - Resultado": "",
+    "Voto - Resultado": "Rejeitados",
     "Voto - Honorários": "",
     "Mídias Necessárias": "",
     "Voto - Descrição": ""
@@ -450301,7 +450326,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-23T21:04:40.360Z",
+    "atualizado_em": "2026-12-01T05:15:39.174Z",
     "Origem - Processo de referência": "0800061-12.2021.8.12.0055"
    },
    "triagem": {
@@ -450354,7 +450379,7 @@
    "producao": {
     "Destino": "Sessão",
     "SERVIDOR": "Debora",
-    "MINUTADO": "",
+    "MINUTADO": "2026-11-30",
     "Refinado": "",
     "CORRETOR": "Alexander",
     "CORRIGIDO": "",
@@ -453192,7 +453217,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-27T02:48:32.005Z",
+    "atualizado_em": "2026-12-01T05:15:56.590Z",
     "Autos - Inteiro teor": "Lacunas em peças secundárias",
     "Autos - Peças essenciais sem texto": "",
     "Autos - Extraído em": "2026-11-26",
@@ -453210,7 +453235,7 @@
     "Tempest - Prazo legal": "",
     "Tempest - Dobro": "",
     "Tempest - Suspensões": "",
-    "Tipo de Julgamento": "",
+    "Tipo de Julgamento": "Embargos de Declaração",
     "Hipóteses Monocrática": "",
     "Tempestividade": "",
     "Preparo": "",
@@ -453993,7 +454018,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-27T02:48:32.010Z",
+    "atualizado_em": "2026-12-01T05:15:57.381Z",
     "Autos - Inteiro teor": "Lacunas em peças secundárias",
     "Autos - Peças essenciais sem texto": "",
     "Autos - Extraído em": "2026-11-26",
@@ -454011,7 +454036,7 @@
     "Tempest - Prazo legal": "",
     "Tempest - Dobro": "",
     "Tempest - Suspensões": "",
-    "Tipo de Julgamento": "",
+    "Tipo de Julgamento": "Embargos de Declaração",
     "Hipóteses Monocrática": "",
     "Tempestividade": "",
     "Preparo": "",
@@ -454051,11 +454076,11 @@
    "producao": {
     "Destino": "Sessão",
     "SERVIDOR": "Dalete",
-    "MINUTADO": "",
+    "MINUTADO": "2026-11-30",
     "Refinado": "",
     "CORRETOR": "Alexander",
-    "CORRIGIDO": "",
-    "Data da Revisão": "",
+    "CORRIGIDO": "Sim",
+    "Data da Revisão": "2026-12-01",
     "LIBERADO": "",
     "Data da Liberação": "",
     "Rev - Atenção": "",
@@ -459770,7 +459795,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-27T02:48:32.003Z",
+    "atualizado_em": "2026-12-01T05:15:56.121Z",
     "Autos - Inteiro teor": "Lacunas em peças secundárias",
     "Autos - Peças essenciais sem texto": "",
     "Autos - Extraído em": "2026-11-26",
@@ -459788,7 +459813,7 @@
     "Tempest - Prazo legal": "",
     "Tempest - Dobro": "",
     "Tempest - Suspensões": "",
-    "Tipo de Julgamento": "",
+    "Tipo de Julgamento": "Embargos de Declaração",
     "Hipóteses Monocrática": "",
     "Tempestividade": "",
     "Preparo": "",
@@ -461445,7 +461470,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-27T02:48:31.998Z",
+    "atualizado_em": "2026-12-01T05:15:55.343Z",
     "Autos - Inteiro teor": "Lacunas em peças secundárias",
     "Autos - Peças essenciais sem texto": "",
     "Autos - Extraído em": "2026-11-26",
@@ -461463,7 +461488,7 @@
     "Tempest - Prazo legal": "",
     "Tempest - Dobro": "",
     "Tempest - Suspensões": "",
-    "Tipo de Julgamento": "",
+    "Tipo de Julgamento": "Embargos de Declaração",
     "Hipóteses Monocrática": "",
     "Tempestividade": "",
     "Preparo": "",
@@ -461706,7 +461731,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-27T02:48:32.000Z",
+    "atualizado_em": "2026-12-01T05:15:55.721Z",
     "Autos - Inteiro teor": "Lacunas em peças secundárias",
     "Autos - Peças essenciais sem texto": "",
     "Autos - Extraído em": "2026-11-26",
@@ -461724,7 +461749,7 @@
     "Tempest - Prazo legal": "",
     "Tempest - Dobro": "",
     "Tempest - Suspensões": "",
-    "Tipo de Julgamento": "",
+    "Tipo de Julgamento": "Embargos de Declaração",
     "Hipóteses Monocrática": "",
     "Tempestividade": "",
     "Preparo": "",
@@ -463384,7 +463409,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-23T21:04:41.827Z",
+    "atualizado_em": "2026-12-01T05:15:40.045Z",
     "Origem - Processo de referência": "0800131-19.2025.8.12.0013"
    },
    "triagem": {
@@ -463437,11 +463462,11 @@
    "producao": {
     "Destino": "Sessão",
     "SERVIDOR": "Debora",
-    "MINUTADO": "",
+    "MINUTADO": "2026-11-30",
     "Refinado": "",
     "CORRETOR": "Alexander",
-    "CORRIGIDO": "",
-    "Data da Revisão": "",
+    "CORRIGIDO": "Sim",
+    "Data da Revisão": "2026-12-01",
     "LIBERADO": "",
     "Data da Liberação": "",
     "Rev - Atenção": "",
@@ -463647,7 +463672,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-23T21:04:42.619Z",
+    "atualizado_em": "2026-12-01T05:15:40.537Z",
     "Origem - Processo de referência": "0807592-61.2024.8.12.0018"
    },
    "triagem": {
@@ -463700,11 +463725,11 @@
    "producao": {
     "Destino": "Sessão",
     "SERVIDOR": "Debora",
-    "MINUTADO": "",
+    "MINUTADO": "2026-11-30",
     "Refinado": "",
     "CORRETOR": "Alexander",
-    "CORRIGIDO": "",
-    "Data da Revisão": "",
+    "CORRIGIDO": "Sim",
+    "Data da Revisão": "2026-12-01",
     "LIBERADO": "",
     "Data da Liberação": "",
     "Rev - Atenção": "",
@@ -464459,7 +464484,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-23T21:04:46.433Z",
+    "atualizado_em": "2026-12-01T05:15:43.417Z",
     "Origem - Processo de referência": "0800148-62.2024.8.12.0022"
    },
    "triagem": {
@@ -464512,11 +464537,11 @@
    "producao": {
     "Destino": "Sessão",
     "SERVIDOR": "Debora",
-    "MINUTADO": "",
+    "MINUTADO": "2026-11-30",
     "Refinado": "",
     "CORRETOR": "Alexander",
-    "CORRIGIDO": "",
-    "Data da Revisão": "",
+    "CORRIGIDO": "Sim",
+    "Data da Revisão": "2026-12-01",
     "LIBERADO": "",
     "Data da Liberação": "",
     "Rev - Atenção": "",
@@ -476420,7 +476445,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-27T02:48:31.759Z",
+    "atualizado_em": "2026-12-01T05:15:48.505Z",
     "Classificação documental": [
      {
       "id": "401132028",
@@ -476488,7 +476513,7 @@
     "SERVIDOR": "Maria Eduarda",
     "MINUTADO": "",
     "Refinado": "",
-    "CORRETOR": "Bruno",
+    "CORRETOR": "Vanilda",
     "CORRIGIDO": "",
     "Data da Revisão": "",
     "LIBERADO": "",
@@ -477588,7 +477613,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-27T02:48:31.916Z",
+    "atualizado_em": "2026-12-01T05:15:48.941Z",
     "Autos - Inteiro teor": "Lacunas em peças secundárias",
     "Autos - Peças essenciais sem texto": "",
     "Autos - Extraído em": "2026-11-26",
@@ -477646,7 +477671,7 @@
     "SERVIDOR": "Maria Eduarda",
     "MINUTADO": "",
     "Refinado": "",
-    "CORRETOR": "Bruno",
+    "CORRETOR": "Vanilda",
     "CORRIGIDO": "",
     "Data da Revisão": "",
     "LIBERADO": "",
@@ -477694,7 +477719,8 @@
       "resultado": ""
      }
     ]
-   }
+   },
+   "controles": {}
   },
   {
    "processo": "5421352-04.2026.4.03.9999",
@@ -484693,7 +484719,7 @@
   {
    "processo": "5455744-67.2026.4.03.9999",
    "origem": {
-    "atualizado_em": "2026-11-27T02:48:31.973Z",
+    "atualizado_em": "2026-12-01T05:15:52.489Z",
     "Sentença - Decisão": "",
     "Sentença - ID": "",
     "Sentença - Honorários": "",
@@ -484760,7 +484786,7 @@
    "producao": {
     "Destino": "Sessão",
     "SERVIDOR": "Dalete",
-    "MINUTADO": "",
+    "MINUTADO": "2026-11-30",
     "Refinado": "",
     "CORRETOR": "Alexander",
     "CORRIGIDO": "",
@@ -484810,7 +484836,8 @@
       "resultado": ""
      }
     ]
-   }
+   },
+   "controles": {}
   },
   {
    "processo": "5455766-28.2026.4.03.9999",

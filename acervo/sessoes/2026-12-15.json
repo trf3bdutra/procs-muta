@@ -3,7 +3,7 @@
  "versao": 1,
  "nome": "15/12/2026",
  "date": "2026-12-15",
- "atualizadoEm": "2026-11-30T23:22:20.494Z",
+ "atualizadoEm": "2026-12-01T05:15:57.219Z",
  "itens": [
   {
    "cnj": "5007018-67.2024.4.03.6000",
@@ -23,8 +23,8 @@
    "obs": "",
    "ctl": {
     "midias": "Não se aplica",
-    "editadoPor": "Bruno",
-    "editadoEm": "2026-11-25T00:30:08.456Z",
+    "editadoPor": "Planilha Google",
+    "editadoEm": "2026-12-01T05:15:43.647Z",
     "cartao": {
      "notas": [],
      "pendencias": [
@@ -44,8 +44,6 @@
      "tipoJ": "Apelação",
      "obsGeral": "Sentença por ilegitimidade ativa (servidora fora de MS), com custas e honorários; patrono do SINDSPREV/RJ."
     },
-    "intercor": "SDFSDF",
-    "intercorTipo": "Adiado",
     "resJulg": "Proposta: dar provimento à apelação, com retorno à origem (grupo 1) [VALIDAR: vínculo com o SINDSPREV/RJ: se a União alegou a ação coletiva 0023278-37.1995, o caso é do grupo 4]",
     "lote": {
      "id": "1512-2886",
@@ -994,7 +992,7 @@
    "classe": "ApCiv - APELAÇÃO CÍVEL",
    "partes": "JOSEFA RODRIGUES DA SILVA CHAVES x FUNDACAO NACIONAL DE SAUDE",
    "servidor": "Rodrigo",
-   "corretor": "Vanilda",
+   "corretor": "Bruno",
    "criterioMinuta": "regra · tema",
    "criterioCorrecao": "mesa de designação",
    "julgamento": "",
@@ -1015,7 +1013,21 @@
      "item": 25,
      "autos": 0
     },
-    "editadoPor": "Index"
+    "editadoPor": "Planilha Google",
+    "editadoEm": "2026-12-01T05:15:44.074Z",
+    "historicoDesignacoes": [
+     {
+      "em": "2026-12-01T05:15:44.074Z",
+      "por": "Planilha Google",
+      "alteracoes": [
+       {
+        "papel": "correção",
+        "de": "Vanilda",
+        "para": "Bruno"
+       }
+      ]
+     }
+    ]
    }
   },
   {
@@ -1992,7 +2004,7 @@
    "dataMinuta": "",
    "dataCorrecao": "",
    "dataLiberacao": "",
-   "obs": "",
+   "obs": "Execução Fiscal INMETRO",
    "ctl": {
     "cartao": {
      "tipoJ": "Apelação",
@@ -2021,7 +2033,8 @@
      "item": 44,
      "autos": 0
     },
-    "editadoPor": "Index"
+    "editadoPor": "Planilha Google",
+    "editadoEm": "2026-12-01T05:15:44.479Z"
    }
   },
   {
@@ -2075,7 +2088,7 @@
    "classe": "ApCiv - APELAÇÃO CÍVEL",
    "partes": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS x ROBERTO MITIO HARADA",
    "servidor": "Victor",
-   "corretor": "Bruno",
+   "corretor": "Vanilda",
    "criterioMinuta": "mesa de designação",
    "criterioCorrecao": "regra · seção (correção)",
    "julgamento": "",
@@ -2096,7 +2109,21 @@
      "item": 46,
      "autos": 0
     },
-    "editadoPor": "Index"
+    "editadoPor": "Planilha Google",
+    "editadoEm": "2026-12-01T05:15:44.483Z",
+    "historicoDesignacoes": [
+     {
+      "em": "2026-12-01T05:15:44.483Z",
+      "por": "Planilha Google",
+      "alteracoes": [
+       {
+        "papel": "correção",
+        "de": "Bruno",
+        "para": "Vanilda"
+       }
+      ]
+     }
+    ]
    }
   },
   {
@@ -2114,7 +2141,7 @@
    "dataMinuta": "",
    "dataCorrecao": "",
    "dataLiberacao": "",
-   "obs": "",
+   "obs": "Liberação de Licenciamento PGFN",
    "ctl": {
     "cartao": {
      "tipoJ": "Apelação",
@@ -2127,7 +2154,8 @@
      "item": 47,
      "autos": 0
     },
-    "editadoPor": "Index"
+    "editadoPor": "Planilha Google",
+    "editadoEm": "2026-12-01T05:15:44.863Z"
    }
   },
   {
@@ -2244,18 +2272,18 @@
    "assunto": "Multas e demais Sanções",
    "classe": "ApCiv - APELAÇÃO CÍVEL",
    "partes": "ANS AGENCIA NACIONAL DE SAUDE SUPLEMENTAR x UNIMED DE DOURADOS COOPERATIVA TRABALHO MEDICO",
-   "servidor": "José",
+   "servidor": "Wellington",
    "corretor": "Bruno",
    "criterioMinuta": "mesa de designação",
    "criterioCorrecao": "regra · tema",
    "julgamento": "",
    "resultado": "",
-   "dataMinuta": "",
+   "dataMinuta": "2026-11-25",
    "dataCorrecao": "",
    "dataLiberacao": "",
-   "obs": "",
+   "obs": "Execução Fiscal ANS",
    "ctl": {
-    "repres": "Dispensada (procurador público)",
+    "repres": "Não se aplica",
     "cartao": {
      "tipoJ": "Apelação",
      "orig": {
@@ -2284,15 +2312,33 @@
       }
      ]
     },
-    "editadoPor": "Bruno",
-    "editadoEm": "2026-11-25T19:29:41.799Z",
-    "preparo": "Isento (ente público/MP)",
+    "editadoPor": "Planilha Google",
+    "editadoEm": "2026-12-01T05:15:44.872Z",
+    "preparo": "Não se aplica",
     "resJulg": "Proposta: negar provimento à apelação da ANS [VALIDAR paradigma]: extinção após embargos gera honorários contra a exequente (Súmula 153/STJ), sem equidade quando o valor não é irrisório (Tema 1.076/STJ) [VALIDAR: valor da causa; Tema 1.229/STJ (honorários e artigo 26 da LEF)]",
     "lote": {
      "id": "1512-2s",
      "item": 50,
      "autos": 0
-    }
+    },
+    "mpf": "Sem hipótese",
+    "parecer": "Não se aplica",
+    "prelim": "Sem preliminares",
+    "tempest": "Tempestivo",
+    "midias": "Não se aplica",
+    "historicoDesignacoes": [
+     {
+      "em": "2026-12-01T05:15:44.872Z",
+      "por": "Planilha Google",
+      "alteracoes": [
+       {
+        "papel": "minuta",
+        "de": "José",
+        "para": "Wellington"
+       }
+      ]
+     }
+    ]
    }
   },
   {
@@ -2386,10 +2432,10 @@
    "dataMinuta": "",
    "dataCorrecao": "",
    "dataLiberacao": "",
-   "obs": "",
+   "obs": "honorários",
    "ctl": {
-    "editadoPor": "Bruno",
-    "editadoEm": "2026-11-23T21:04:47.600Z",
+    "editadoPor": "Planilha Google",
+    "editadoEm": "2026-12-01T05:15:45.284Z",
     "historicoDesignacoes": [
      {
       "em": "2026-11-23T21:04:47.600Z",
@@ -2724,7 +2770,7 @@
    "classe": "ApelRemNec - APELAÇÃO / REMESSA NECESSÁRIA",
    "partes": "EQUIPE ENGENHARIA LTDA x DNIT- DEPARTAMENTO NACIONAL DE INFRAESTRUTURA DE TRANSPORTES",
    "servidor": "José",
-   "corretor": "Bruno",
+   "corretor": "Vanilda",
    "criterioMinuta": "escolha manual",
    "criterioCorrecao": "regra · seção (correção)",
    "julgamento": "—",
@@ -2732,7 +2778,7 @@
    "dataMinuta": "",
    "dataCorrecao": "",
    "dataLiberacao": "",
-   "obs": "",
+   "obs": "ED",
    "ctl": {
     "meta": "M2",
     "cartao": {
@@ -2746,7 +2792,21 @@
      "item": 58,
      "autos": 0
     },
-    "editadoPor": "Index"
+    "editadoPor": "Planilha Google",
+    "editadoEm": "2026-12-01T05:15:45.295Z",
+    "historicoDesignacoes": [
+     {
+      "em": "2026-12-01T05:15:45.295Z",
+      "por": "Planilha Google",
+      "alteracoes": [
+       {
+        "papel": "correção",
+        "de": "Bruno",
+        "para": "Vanilda"
+       }
+      ]
+     }
+    ]
    }
   },
   {
@@ -2756,7 +2816,7 @@
    "classe": "ApCiv - APELAÇÃO CÍVEL",
    "partes": "CARLOS ALEXSANDER SIMAO NARCISO JUNIOR x FUNDACAO CESGRANRIO",
    "servidor": "Maria Eduarda",
-   "corretor": "Bruno",
+   "corretor": "Vanilda",
    "criterioMinuta": "mesa de designação",
    "criterioCorrecao": "regra · seção (correção)",
    "julgamento": "",
@@ -2777,7 +2837,21 @@
      "item": 59,
      "autos": 0
     },
-    "editadoPor": "Index"
+    "editadoPor": "Planilha Google",
+    "editadoEm": "2026-12-01T05:15:45.730Z",
+    "historicoDesignacoes": [
+     {
+      "em": "2026-12-01T05:15:45.730Z",
+      "por": "Planilha Google",
+      "alteracoes": [
+       {
+        "papel": "correção",
+        "de": "Bruno",
+        "para": "Vanilda"
+       }
+      ]
+     }
+    ]
    }
   },
   {
@@ -2787,7 +2861,7 @@
    "classe": "ApCiv - APELAÇÃO CÍVEL",
    "partes": "FERNANDA ROSA ALVES x FUNDACAO CESGRANRIO",
    "servidor": "Maria Eduarda",
-   "corretor": "Bruno",
+   "corretor": "Vanilda",
    "criterioMinuta": "mesa de designação",
    "criterioCorrecao": "regra · seção (correção)",
    "julgamento": "",
@@ -2821,7 +2895,21 @@
      "item": 60,
      "autos": 0
     },
-    "editadoPor": "Index"
+    "editadoPor": "Planilha Google",
+    "editadoEm": "2026-12-01T05:15:46.144Z",
+    "historicoDesignacoes": [
+     {
+      "em": "2026-12-01T05:15:46.144Z",
+      "por": "Planilha Google",
+      "alteracoes": [
+       {
+        "papel": "correção",
+        "de": "Bruno",
+        "para": "Vanilda"
+       }
+      ]
+     }
+    ]
    }
   },
   {
@@ -2831,7 +2919,7 @@
    "classe": "ApCiv - APELAÇÃO CÍVEL",
    "partes": "JEFERSON ALMEIDA ALVES x Chefe geral da CEBRASPE",
    "servidor": "José",
-   "corretor": "Bruno",
+   "corretor": "Vanilda",
    "criterioMinuta": "mesa de designação",
    "criterioCorrecao": "regra · seção (correção)",
    "julgamento": "",
@@ -2841,8 +2929,8 @@
    "dataLiberacao": "",
    "obs": "",
    "ctl": {
-    "editadoPor": "Bruno",
-    "editadoEm": "2026-11-23T21:04:54.142Z",
+    "editadoPor": "Planilha Google",
+    "editadoEm": "2026-12-01T05:15:46.651Z",
     "historicoDesignacoes": [
      {
       "em": "2026-11-23T21:04:54.142Z",
@@ -2852,6 +2940,17 @@
         "papel": "minuta",
         "de": "Dalete",
         "para": "José"
+       }
+      ]
+     },
+     {
+      "em": "2026-12-01T05:15:46.651Z",
+      "por": "Planilha Google",
+      "alteracoes": [
+       {
+        "papel": "correção",
+        "de": "Bruno",
+        "para": "Vanilda"
        }
       ]
      }
@@ -2876,7 +2975,7 @@
    "classe": "ApCiv - APELAÇÃO CÍVEL",
    "partes": "GABRIEL GARCIA FREIRE DE SOUZA x UNIÃO FEDERAL",
    "servidor": "Maria Eduarda",
-   "corretor": "Bruno",
+   "corretor": "Vanilda",
    "criterioMinuta": "mesa de designação",
    "criterioCorrecao": "regra · seção (correção)",
    "julgamento": "",
@@ -2910,7 +3009,21 @@
      "item": 62,
      "autos": 0
     },
-    "editadoPor": "Index"
+    "editadoPor": "Planilha Google",
+    "editadoEm": "2026-12-01T05:15:47.085Z",
+    "historicoDesignacoes": [
+     {
+      "em": "2026-12-01T05:15:47.085Z",
+      "por": "Planilha Google",
+      "alteracoes": [
+       {
+        "papel": "correção",
+        "de": "Bruno",
+        "para": "Vanilda"
+       }
+      ]
+     }
+    ]
    }
   },
   {
@@ -2920,7 +3033,7 @@
    "classe": "ApCiv - APELAÇÃO CÍVEL",
    "partes": "RENATO TOSTES DA SILVA x UNIÃO FEDERAL",
    "servidor": "Maria Eduarda",
-   "corretor": "Bruno",
+   "corretor": "Vanilda",
    "criterioMinuta": "mesa de designação",
    "criterioCorrecao": "regra · seção (correção)",
    "julgamento": "",
@@ -2972,7 +3085,21 @@
      "item": 63,
      "autos": 0
     },
-    "editadoPor": "Index"
+    "editadoPor": "Planilha Google",
+    "editadoEm": "2026-12-01T05:15:47.457Z",
+    "historicoDesignacoes": [
+     {
+      "em": "2026-12-01T05:15:47.457Z",
+      "por": "Planilha Google",
+      "alteracoes": [
+       {
+        "papel": "correção",
+        "de": "Bruno",
+        "para": "Vanilda"
+       }
+      ]
+     }
+    ]
    }
   },
   {
@@ -3108,15 +3235,15 @@
    "classe": "ApCiv - APELAÇÃO CÍVEL",
    "partes": "ERMELINDA PUCK BENITES x GERENTE EXECUTIVO INSS DOURADOS",
    "servidor": "Dalete",
-   "corretor": "Bruno",
+   "corretor": "Alexander",
    "criterioMinuta": "mesa de designação",
    "criterioCorrecao": "regra · seção (correção)",
    "julgamento": "",
    "resultado": "",
-   "dataMinuta": "",
+   "dataMinuta": "2026-11-30",
    "dataCorrecao": "",
    "dataLiberacao": "",
-   "obs": "",
+   "obs": "Provimento",
    "ctl": {
     "cartao": {
      "tipoJ": "Apelação",
@@ -3148,7 +3275,24 @@
      "item": 67,
      "autos": 0
     },
-    "editadoPor": "Index"
+    "editadoPor": "Planilha Google",
+    "mpf": "Sem hipótese",
+    "parecer": "Com parecer",
+    "prelim": "Sem preliminares",
+    "editadoEm": "2026-12-01T05:15:47.880Z",
+    "historicoDesignacoes": [
+     {
+      "em": "2026-12-01T05:15:47.880Z",
+      "por": "Planilha Google",
+      "alteracoes": [
+       {
+        "papel": "correção",
+        "de": "Bruno",
+        "para": "Alexander"
+       }
+      ]
+     }
+    ]
    }
   },
   {
@@ -3284,7 +3428,7 @@
    "classe": "ApCiv - APELAÇÃO CÍVEL",
    "partes": "GEIZIANE DOS SANTOS CORDEIRO x ESTADO DE MATO GROSSO DO SUL",
    "servidor": "Maria Eduarda",
-   "corretor": "Bruno",
+   "corretor": "Vanilda",
    "criterioMinuta": "escolha manual",
    "criterioCorrecao": "regra · seção (correção)",
    "julgamento": "",
@@ -3330,7 +3474,21 @@
      "item": 71,
      "autos": 0
     },
-    "editadoPor": "Index"
+    "editadoPor": "Planilha Google",
+    "editadoEm": "2026-12-01T05:15:48.302Z",
+    "historicoDesignacoes": [
+     {
+      "em": "2026-12-01T05:15:48.302Z",
+      "por": "Planilha Google",
+      "alteracoes": [
+       {
+        "papel": "correção",
+        "de": "Bruno",
+        "para": "Vanilda"
+       }
+      ]
+     }
+    ]
    }
   },
   {
@@ -3596,7 +3754,7 @@
    "classe": "ApCiv - APELAÇÃO CÍVEL",
    "partes": "JOAO PEDRO DA SILVA x INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
    "servidor": "Maria Eduarda",
-   "corretor": "Bruno",
+   "corretor": "Vanilda",
    "criterioMinuta": "regra · histórico",
    "criterioCorrecao": "regra · seção (correção)",
    "julgamento": "",
@@ -3642,7 +3800,21 @@
      "item": 78,
      "autos": 0
     },
-    "editadoPor": "Index"
+    "editadoPor": "Planilha Google",
+    "editadoEm": "2026-12-01T05:15:48.748Z",
+    "historicoDesignacoes": [
+     {
+      "em": "2026-12-01T05:15:48.748Z",
+      "por": "Planilha Google",
+      "alteracoes": [
+       {
+        "papel": "correção",
+        "de": "Bruno",
+        "para": "Vanilda"
+       }
+      ]
+     }
+    ]
    }
   },
   {
@@ -4018,10 +4190,10 @@
    "dataMinuta": "",
    "dataCorrecao": "",
    "dataLiberacao": "",
-   "obs": "",
+   "obs": "PIS/COFINS em IPVA- insumos",
    "ctl": {
-    "editadoPor": "Bruno",
-    "editadoEm": "2026-11-23T21:04:47.841Z",
+    "editadoPor": "Planilha Google",
+    "editadoEm": "2026-12-01T05:15:49.225Z",
     "historicoDesignacoes": [
      {
       "em": "2026-11-23T21:04:47.841Z",
@@ -4070,10 +4242,10 @@
    "dataMinuta": "",
    "dataCorrecao": "",
    "dataLiberacao": "",
-   "obs": "",
+   "obs": "Senac tema 1079 STJ",
    "ctl": {
-    "editadoPor": "Bruno",
-    "editadoEm": "2026-11-23T21:04:48.103Z",
+    "editadoPor": "Planilha Google",
+    "editadoEm": "2026-12-01T05:15:49.230Z",
     "historicoDesignacoes": [
      {
       "em": "2026-11-23T21:04:48.103Z",
@@ -5082,10 +5254,10 @@
    "dataMinuta": "",
    "dataCorrecao": "",
    "dataLiberacao": "",
-   "obs": "",
+   "obs": "Exclusão PIS/COFINS regime especial",
    "ctl": {
-    "editadoPor": "Bruno",
-    "editadoEm": "2026-11-23T21:04:48.340Z",
+    "editadoPor": "Planilha Google",
+    "editadoEm": "2026-12-01T05:15:49.234Z",
     "historicoDesignacoes": [
      {
       "em": "2026-11-23T21:04:48.340Z",
@@ -5328,7 +5500,7 @@
    "classe": "ApCiv - APELAÇÃO CÍVEL",
    "partes": "KATLIN SILVIA DUARTE x CRISTIANO MIRANDA CUPERTINO - REITOR DA UNIVERSIDADE ANHAGUERA/ UNIDERP",
    "servidor": "Maria Eduarda",
-   "corretor": "Bruno",
+   "corretor": "Vanilda",
    "criterioMinuta": "escolha manual",
    "criterioCorrecao": "regra · seção (correção)",
    "julgamento": "",
@@ -5348,8 +5520,22 @@
      "item": 116,
      "autos": 0
     },
-    "editadoPor": "Index",
-    "resJulg": "Proposta: apelação da impetrante contra a denegação (reprovação e colação de grau). Parecer do MPF (ID 312773087): prosseguimento do feito sem intervenção. Paradigma: não há precedente direto do Relator; aplicar os temas indicados."
+    "editadoPor": "Planilha Google",
+    "resJulg": "Proposta: apelação da impetrante contra a denegação (reprovação e colação de grau). Parecer do MPF (ID 312773087): prosseguimento do feito sem intervenção. Paradigma: não há precedente direto do Relator; aplicar os temas indicados.",
+    "editadoEm": "2026-12-01T05:15:49.238Z",
+    "historicoDesignacoes": [
+     {
+      "em": "2026-12-01T05:15:49.238Z",
+      "por": "Planilha Google",
+      "alteracoes": [
+       {
+        "papel": "correção",
+        "de": "Bruno",
+        "para": "Vanilda"
+       }
+      ]
+     }
+    ]
    }
   },
   {
@@ -5359,7 +5545,7 @@
    "classe": "ApCiv - APELAÇÃO CÍVEL",
    "partes": "IGOR VINICIUS BAIS NUNES x UNIÃO FEDERAL",
    "servidor": "Debora",
-   "corretor": "Bruno",
+   "corretor": "Vanilda",
    "criterioMinuta": "mesa de designação",
    "criterioCorrecao": "regra · seção (correção)",
    "julgamento": "",
@@ -5369,8 +5555,8 @@
    "dataLiberacao": "",
    "obs": "",
    "ctl": {
-    "editadoPor": "Bruno",
-    "editadoEm": "2026-11-23T21:04:52.399Z",
+    "editadoPor": "Planilha Google",
+    "editadoEm": "2026-12-01T05:15:49.610Z",
     "historicoDesignacoes": [
      {
       "em": "2026-11-23T21:04:52.399Z",
@@ -5380,6 +5566,17 @@
         "papel": "minuta",
         "de": "Victor",
         "para": "Debora"
+       }
+      ]
+     },
+     {
+      "em": "2026-12-01T05:15:49.610Z",
+      "por": "Planilha Google",
+      "alteracoes": [
+       {
+        "papel": "correção",
+        "de": "Bruno",
+        "para": "Vanilda"
        }
       ]
      }
@@ -5404,7 +5601,7 @@
    "classe": "ApCiv - APELAÇÃO CÍVEL",
    "partes": "FUNDAÇÃO UNIVERSIDADE FEDERAL DE MATO GROSSO DO SUL x DANIELA PENO PAIVA",
    "servidor": "Debora",
-   "corretor": "Bruno",
+   "corretor": "Vanilda",
    "criterioMinuta": "mesa de designação",
    "criterioCorrecao": "regra · seção (correção)",
    "julgamento": "",
@@ -5414,8 +5611,8 @@
    "dataLiberacao": "",
    "obs": "",
    "ctl": {
-    "editadoPor": "Bruno",
-    "editadoEm": "2026-11-23T21:04:52.665Z",
+    "editadoPor": "Planilha Google",
+    "editadoEm": "2026-12-01T05:15:49.988Z",
     "historicoDesignacoes": [
      {
       "em": "2026-11-23T21:04:52.665Z",
@@ -5425,6 +5622,17 @@
         "papel": "minuta",
         "de": "Victor",
         "para": "Debora"
+       }
+      ]
+     },
+     {
+      "em": "2026-12-01T05:15:49.988Z",
+      "por": "Planilha Google",
+      "alteracoes": [
+       {
+        "papel": "correção",
+        "de": "Bruno",
+        "para": "Vanilda"
        }
       ]
      }
@@ -6037,10 +6245,10 @@
    "criterioCorrecao": "regra · tema",
    "julgamento": "",
    "resultado": "",
-   "dataMinuta": "",
+   "dataMinuta": "2026-11-30",
    "dataCorrecao": "",
    "dataLiberacao": "",
-   "obs": "",
+   "obs": "Provimento",
    "ctl": {
     "cartao": {
      "tipoJ": "Apelação",
@@ -6078,7 +6286,8 @@
      "item": 129,
      "autos": 0
     },
-    "editadoPor": "Index"
+    "editadoPor": "Planilha Google",
+    "editadoEm": "2026-12-01T05:15:50.373Z"
    }
   },
   {
@@ -6496,7 +6705,7 @@
    "classe": "ApelRemNec - APELAÇÃO / REMESSA NECESSÁRIA",
    "partes": "Diretor de Ensino do Instituto Federal de Mato Grosso do Sul (IFMS) x JOAO GUILHERME GAMARRA MIYAZAKI DE SOUZA",
    "servidor": "Debora",
-   "corretor": "Bruno",
+   "corretor": "Vanilda",
    "criterioMinuta": "mesa de designação",
    "criterioCorrecao": "regra · seção (correção)",
    "julgamento": "",
@@ -6506,8 +6715,8 @@
    "dataLiberacao": "",
    "obs": "",
    "ctl": {
-    "editadoPor": "Bruno",
-    "editadoEm": "2026-11-23T21:04:52.914Z",
+    "editadoPor": "Planilha Google",
+    "editadoEm": "2026-12-01T05:15:50.746Z",
     "historicoDesignacoes": [
      {
       "em": "2026-11-23T21:04:52.914Z",
@@ -6517,6 +6726,17 @@
         "papel": "minuta",
         "de": "Victor",
         "para": "Debora"
+       }
+      ]
+     },
+     {
+      "em": "2026-12-01T05:15:50.746Z",
+      "por": "Planilha Google",
+      "alteracoes": [
+       {
+        "papel": "correção",
+        "de": "Bruno",
+        "para": "Vanilda"
        }
       ]
      }
@@ -6591,7 +6811,7 @@
    "classe": "ApCiv - APELAÇÃO CÍVEL",
    "partes": "ARTHUR PARAGUASSU DE JESUS DO VALE x PRO- REITOR DE GRADUAÇÃO DA FUNDAÇÃO UNIVERSIDADE FEDERAL DE MATO GROSSO DO SUL",
    "servidor": "Maria Eduarda",
-   "corretor": "Bruno",
+   "corretor": "Vanilda",
    "criterioMinuta": "escolha manual",
    "criterioCorrecao": "regra · seção (correção)",
    "julgamento": "",
@@ -6618,8 +6838,22 @@
      "item": 140,
      "autos": 0
     },
-    "editadoPor": "Index",
-    "resJulg": "Proposta: apelação do impetrante contra a denegação (transferência ex officio, artigo 49 da Lei 9.394/1996 e Lei 9.536/1997; congeneridade, ADI 3.324) Paradigma: não há precedente direto do Relator; aplicar os temas indicados."
+    "editadoPor": "Planilha Google",
+    "resJulg": "Proposta: apelação do impetrante contra a denegação (transferência ex officio, artigo 49 da Lei 9.394/1996 e Lei 9.536/1997; congeneridade, ADI 3.324) Paradigma: não há precedente direto do Relator; aplicar os temas indicados.",
+    "editadoEm": "2026-12-01T05:15:51.173Z",
+    "historicoDesignacoes": [
+     {
+      "em": "2026-12-01T05:15:51.173Z",
+      "por": "Planilha Google",
+      "alteracoes": [
+       {
+        "papel": "correção",
+        "de": "Bruno",
+        "para": "Vanilda"
+       }
+      ]
+     }
+    ]
    }
   },
   {
@@ -6835,7 +7069,7 @@
    "classe": "ApCiv - APELAÇÃO CÍVEL",
    "partes": "GRAZIELA ALVES RIBEIRO x DIRETOR DO INSTITUTO BRASILEIRO DE FORMAÇÃO E CAPACITAÇÃO - IBFC",
    "servidor": "Maria Eduarda",
-   "corretor": "Bruno",
+   "corretor": "Vanilda",
    "criterioMinuta": "regra · tema",
    "criterioCorrecao": "regra · seção (correção)",
    "julgamento": "",
@@ -6856,7 +7090,21 @@
      "item": 145,
      "autos": 0
     },
-    "editadoPor": "Index"
+    "editadoPor": "Planilha Google",
+    "editadoEm": "2026-12-01T05:15:51.559Z",
+    "historicoDesignacoes": [
+     {
+      "em": "2026-12-01T05:15:51.559Z",
+      "por": "Planilha Google",
+      "alteracoes": [
+       {
+        "papel": "correção",
+        "de": "Bruno",
+        "para": "Vanilda"
+       }
+      ]
+     }
+    ]
    }
   },
   {
@@ -6866,7 +7114,7 @@
    "classe": "ApelRemNec - APELAÇÃO / REMESSA NECESSÁRIA",
    "partes": "FUNDAÇÃO UNIVERSIDADE FEDERAL DE MATO GROSSO DO SUL x GABRIELA EWERLING SOUZA",
    "servidor": "Debora",
-   "corretor": "Bruno",
+   "corretor": "Vanilda",
    "criterioMinuta": "mesa de designação",
    "criterioCorrecao": "regra · seção (correção)",
    "julgamento": "",
@@ -6876,8 +7124,8 @@
    "dataLiberacao": "",
    "obs": "",
    "ctl": {
-    "editadoPor": "Bruno",
-    "editadoEm": "2026-11-23T21:04:53.172Z",
+    "editadoPor": "Planilha Google",
+    "editadoEm": "2026-12-01T05:15:51.926Z",
     "historicoDesignacoes": [
      {
       "em": "2026-11-23T21:04:53.172Z",
@@ -6887,6 +7135,17 @@
         "papel": "minuta",
         "de": "Victor",
         "para": "Debora"
+       }
+      ]
+     },
+     {
+      "em": "2026-12-01T05:15:51.926Z",
+      "por": "Planilha Google",
+      "alteracoes": [
+       {
+        "papel": "correção",
+        "de": "Bruno",
+        "para": "Vanilda"
        }
       ]
      }
@@ -7190,7 +7449,7 @@
    "dataMinuta": "",
    "dataCorrecao": "",
    "dataLiberacao": "",
-   "obs": "",
+   "obs": "incapacidade antes da DER",
    "ctl": {
     "cartao": {
      "tipoJ": "Apelação",
@@ -7246,7 +7505,8 @@
      "item": 151,
      "autos": 0
     },
-    "editadoPor": "Index"
+    "editadoPor": "Planilha Google",
+    "editadoEm": "2026-12-01T05:15:52.324Z"
    }
   },
   {
@@ -7264,7 +7524,7 @@
    "dataMinuta": "",
    "dataCorrecao": "",
    "dataLiberacao": "",
-   "obs": "",
+   "obs": "sem incapacidade",
    "ctl": {
     "cartao": {
      "tipoJ": "Apelação",
@@ -7320,7 +7580,8 @@
      "item": 152,
      "autos": 0
     },
-    "editadoPor": "Index"
+    "editadoPor": "Planilha Google",
+    "editadoEm": "2026-12-01T05:15:52.329Z"
    }
   },
   {
@@ -7568,7 +7829,7 @@
    "dataMinuta": "",
    "dataCorrecao": "",
    "dataLiberacao": "",
-   "obs": "",
+   "obs": "sentença trabalhista",
    "ctl": {
     "cartao": {
      "tipoJ": "Apelação",
@@ -7618,7 +7879,8 @@
      "item": 156,
      "autos": 0
     },
-    "editadoPor": "Index"
+    "editadoPor": "Planilha Google",
+    "editadoEm": "2026-12-01T05:15:52.333Z"
    }
   },
   {
@@ -7633,10 +7895,10 @@
    "criterioCorrecao": "regra · tema",
    "julgamento": "",
    "resultado": "",
-   "dataMinuta": "",
+   "dataMinuta": "2026-11-30",
    "dataCorrecao": "",
    "dataLiberacao": "",
-   "obs": "",
+   "obs": "sem vulnerabilidade, pai servidor publico",
    "ctl": {
     "cartao": {
      "tipoJ": "Apelação",
@@ -7686,7 +7948,8 @@
      "item": 157,
      "autos": 0
     },
-    "editadoPor": "Index"
+    "editadoPor": "Planilha Google",
+    "editadoEm": "2026-12-01T05:15:52.336Z"
    }
   },
   {
@@ -7704,7 +7967,7 @@
    "dataMinuta": "",
    "dataCorrecao": "",
    "dataLiberacao": "",
-   "obs": "",
+   "obs": "pedreiro- analisar deficiencia",
    "ctl": {
     "cartao": {
      "tipoJ": "Apelação",
@@ -7760,7 +8023,8 @@
      "item": 158,
      "autos": 0
     },
-    "editadoPor": "Index"
+    "editadoPor": "Planilha Google",
+    "editadoEm": "2026-12-01T05:15:52.719Z"
    }
   },
   {
@@ -8000,7 +8264,7 @@
    "dataMinuta": "",
    "dataCorrecao": "",
    "dataLiberacao": "",
-   "obs": "",
+   "obs": "retroativo",
    "ctl": {
     "cartao": {
      "tipoJ": "Apelação",
@@ -8056,7 +8320,8 @@
      "item": 162,
      "autos": 0
     },
-    "editadoPor": "Index"
+    "editadoPor": "Planilha Google",
+    "editadoEm": "2026-12-01T05:15:52.723Z"
    }
   },
   {
@@ -8145,13 +8410,13 @@
    "criterioCorrecao": "regra · julgamento",
    "julgamento": "AgInt",
    "resultado": "",
-   "dataMinuta": "",
+   "dataMinuta": "2026-10-22",
    "dataCorrecao": "",
    "dataLiberacao": "",
-   "obs": "",
+   "obs": "Dúvida sobre modelo pré-aprovado. Na ementa, consta que a apelação deve ser julgada",
    "ctl": {
     "cartao": {
-     "tipoJ": "Apelação",
+     "tipoJ": "Agravo Interno",
      "obsGeral": "Decisão monocrática conheceu do recurso inominado como apelação e negou provimento (ID 376487678); agravo interno (ID 380850342) pede afastar a majoração de honorários; memoriais (IDs 403184933 e 414150799).",
      "pendencias": [
       {
@@ -8186,13 +8451,23 @@
       }
      ]
     },
-    "resJulg": "Proposta: negar provimento ao agravo interno: correção do FGTS pela TR (Tema 731/STJ; ADI 5.090/STF, efeitos prospectivos) [VALIDAR: honorários recursais no agravo interno]",
+    "resJulg": "Parcialmente provido",
     "lote": {
      "id": "1512-1s",
      "item": 164,
      "autos": 0
     },
-    "editadoPor": "Index"
+    "editadoPor": "Planilha Google",
+    "mpf": "Sem hipótese",
+    "prelim": "Sem preliminares",
+    "tempest": "Tempestivo",
+    "preparo": "Não se aplica",
+    "repres": "Regular",
+    "midias": "Não se aplica",
+    "consect": "Não",
+    "honor": "Sem honorários recursais",
+    "topico": "Não",
+    "editadoEm": "2026-12-01T05:15:52.726Z"
    }
   },
   {
@@ -8213,7 +8488,7 @@
    "obs": "",
    "ctl": {
     "cartao": {
-     "tipoJ": "Apelação",
+     "tipoJ": "Agravo Interno",
      "pendencias": [
       {
        "desc": "[PRONTIDÃO] agravo interno da UFMS (ID 274249232, 17/05/2023) com vista para contrarrazões (ato ordinatório ID 274314133, 18/05/2023), sem resposta do agravado (decursos de prazo registrados em 05/07/2023 e 12/07/2023); apelação do autor (ID 271133141) com contrarrazões (ID 271133148)",
@@ -8241,8 +8516,9 @@
      "item": 165,
      "autos": 0
     },
-    "editadoPor": "Index",
-    "resJulg": "Proposta: agravo interno da UFMS (ID 274249232) contra a antecipação da tutela recursal (ID 273797065); a apelação do autor (ID 271133141) contra a improcedência está pendente; alternativas: julgar a apelação, com o agravo interno prejudicado, ou julgar só o agravo interno; há registros de inclusão em pauta em 19/11/2026, e os autos não indicam se a pauta abrange a apelação ‖ Paradigma do Relator: ApCiv 0001221-64.2025.4.03.6000 (acórdão do Relator, TRF-3, Turma Regional de MS, 09/06/2026); ApCiv 5001089-97.2017.4.03.6000 (acórdão do Relator, TRF-3, Turma Regional de MS, 28/09/2026)"
+    "editadoPor": "Planilha Google",
+    "resJulg": "Proposta: agravo interno da UFMS (ID 274249232) contra a antecipação da tutela recursal (ID 273797065); a apelação do autor (ID 271133141) contra a improcedência está pendente; alternativas: julgar a apelação, com o agravo interno prejudicado, ou julgar só o agravo interno; há registros de inclusão em pauta em 19/11/2026, e os autos não indicam se a pauta abrange a apelação ‖ Paradigma do Relator: ApCiv 0001221-64.2025.4.03.6000 (acórdão do Relator, TRF-3, Turma Regional de MS, 09/06/2026); ApCiv 5001089-97.2017.4.03.6000 (acórdão do Relator, TRF-3, Turma Regional de MS, 28/09/2026)",
+    "editadoEm": "2026-12-01T05:15:53.135Z"
    }
   },
   {
@@ -8252,7 +8528,7 @@
    "classe": "ApelRemNec - APELAÇÃO / REMESSA NECESSÁRIA",
    "partes": "INSTITUTO NACIONAL DE ESTUDOS E PESQUISAS EDUCACIONAIS ANISIO TEIXEIRA x PRO REITOR DA FUNDAÇÃO UNIVERSIDADE FEDERAL DE MATO GROSSO DO SUL - FUFMS",
    "servidor": "Debora",
-   "corretor": "Bruno",
+   "corretor": "Vanilda",
    "criterioMinuta": "mesa de designação",
    "criterioCorrecao": "regra · seção (correção)",
    "julgamento": "AgInt",
@@ -8262,8 +8538,8 @@
    "dataLiberacao": "",
    "obs": "",
    "ctl": {
-    "editadoPor": "Bruno",
-    "editadoEm": "2026-11-23T21:04:53.662Z",
+    "editadoPor": "Planilha Google",
+    "editadoEm": "2026-12-01T05:15:53.567Z",
     "historicoDesignacoes": [
      {
       "em": "2026-11-23T21:04:53.662Z",
@@ -8275,10 +8551,21 @@
         "para": "Debora"
        }
       ]
+     },
+     {
+      "em": "2026-12-01T05:15:53.567Z",
+      "por": "Planilha Google",
+      "alteracoes": [
+       {
+        "papel": "correção",
+        "de": "Bruno",
+        "para": "Vanilda"
+       }
+      ]
      }
     ],
     "cartao": {
-     "tipoJ": "Apelação",
+     "tipoJ": "Agravo Interno",
      "pendencias": [
       {
        "desc": "[PRONTIDÃO] agravo interno do INEP (ID 322223582, 25/04/2025) contra a decisão de 15/04/2025 (ID 321241349) que indeferiu o efeito suspensivo às apelações do INEP e da FUFMS, com contrarrazões (ID 322271289, 25/04/2025); apelações (IDs 319967674 e 319967676) com contrarrazões (ID 319967678); MPF: parecer de falta de interesse (ID 321120134) e manifestação (ID 322298223)",
@@ -8321,10 +8608,10 @@
    "criterioCorrecao": "regra · julgamento",
    "julgamento": "AgInt",
    "resultado": "",
-   "dataMinuta": "",
+   "dataMinuta": "2026-11-30",
    "dataCorrecao": "",
    "dataLiberacao": "",
-   "obs": "",
+   "obs": "Dúvida sobre modelo pré-aprovado. Na ementa, consta que a apelação deve ser julgada",
    "ctl": {
     "cartao": {
      "tipoJ": "Agravo Interno",
@@ -8371,13 +8658,23 @@
       }
      ]
     },
-    "resJulg": "Proposta: negar provimento ao agravo interno: correção do FGTS pela TR (Tema 731/STJ; ADI 5.090/STF, efeitos prospectivos) [VALIDAR: honorários recursais no agravo interno]",
+    "resJulg": "Parcialmente provido",
     "lote": {
      "id": "1512-1s",
      "item": 167,
      "autos": 0
     },
-    "editadoPor": "Index"
+    "editadoPor": "Planilha Google",
+    "mpf": "Sem hipótese",
+    "prelim": "Sem preliminares",
+    "tempest": "Tempestivo",
+    "preparo": "Não se aplica",
+    "repres": "Regular",
+    "midias": "Não se aplica",
+    "consect": "Não",
+    "honor": "Sem honorários recursais",
+    "topico": "Não",
+    "editadoEm": "2026-12-01T05:15:53.917Z"
    }
   },
   {
@@ -8562,7 +8859,7 @@
    "dataMinuta": "",
    "dataCorrecao": "",
    "dataLiberacao": "",
-   "obs": "",
+   "obs": "ED",
    "ctl": {
     "cartao": {
      "tipoJ": "Embargos de Declaração",
@@ -8621,7 +8918,8 @@
      "item": 170,
      "autos": 0
     },
-    "editadoPor": "Index"
+    "editadoPor": "Planilha Google",
+    "editadoEm": "2026-12-01T05:15:54.326Z"
    }
   },
   {
@@ -8639,7 +8937,7 @@
    "dataMinuta": "",
    "dataCorrecao": "",
    "dataLiberacao": "",
-   "obs": "",
+   "obs": "ED",
    "ctl": {
     "cartao": {
      "tipoJ": "Embargos de Declaração",
@@ -8692,7 +8990,8 @@
      "item": 171,
      "autos": 0
     },
-    "editadoPor": "Index"
+    "editadoPor": "Planilha Google",
+    "editadoEm": "2026-12-01T05:15:54.331Z"
    }
   },
   {
@@ -8710,10 +9009,10 @@
    "dataMinuta": "",
    "dataCorrecao": "",
    "dataLiberacao": "",
-   "obs": "",
+   "obs": "ED",
    "ctl": {
-    "editadoPor": "Bruno",
-    "editadoEm": "2026-11-23T21:04:53.916Z",
+    "editadoPor": "Planilha Google",
+    "editadoEm": "2026-12-01T05:15:54.334Z",
     "historicoDesignacoes": [
      {
       "em": "2026-11-23T21:04:53.916Z",
@@ -8728,7 +9027,7 @@
      }
     ],
     "cartao": {
-     "tipoJ": "Apelação",
+     "tipoJ": "Embargos de Declaração",
      "obsGeral": "Acórdão (ID 400934464): efeitos financeiros desde a DIB, sem postergação pela falta de pedido de retificação do CNIS.",
      "pendencias": [
       {
@@ -8786,10 +9085,10 @@
    "dataMinuta": "",
    "dataCorrecao": "",
    "dataLiberacao": "",
-   "obs": "",
+   "obs": "ED",
    "ctl": {
-    "editadoPor": "Bruno",
-    "editadoEm": "2026-11-23T21:04:59.848Z",
+    "editadoPor": "Planilha Google",
+    "editadoEm": "2026-12-01T05:15:54.714Z",
     "historicoDesignacoes": [
      {
       "em": "2026-11-23T21:04:59.848Z",
@@ -8804,7 +9103,7 @@
      }
     ],
     "cartao": {
-     "tipoJ": "Apelação",
+     "tipoJ": "Embargos de Declaração",
      "obsGeral": "Acórdão de 28/09/2026 deu parcial provimento à apelação (ID 400937174); contrarrazões aos embargos (ID 408912651).",
      "pendencias": [
       {
@@ -8844,10 +9143,10 @@
    "dataMinuta": "",
    "dataCorrecao": "",
    "dataLiberacao": "",
-   "obs": "",
+   "obs": "ED",
    "ctl": {
-    "editadoPor": "Bruno",
-    "editadoEm": "2026-11-23T21:05:00.087Z",
+    "editadoPor": "Planilha Google",
+    "editadoEm": "2026-12-01T05:15:55.171Z",
     "historicoDesignacoes": [
      {
       "em": "2026-11-23T21:05:00.087Z",
@@ -8862,7 +9161,7 @@
      }
     ],
     "cartao": {
-     "tipoJ": "Apelação",
+     "tipoJ": "Embargos de Declaração",
      "obsGeral": "95 documentos, sem peça tipada.",
      "pendencias": [
       {
@@ -8914,10 +9213,10 @@
    "dataMinuta": "",
    "dataCorrecao": "",
    "dataLiberacao": "",
-   "obs": "",
+   "obs": "ED",
    "ctl": {
-    "editadoPor": "Bruno",
-    "editadoEm": "2026-11-23T21:05:00.321Z",
+    "editadoPor": "Planilha Google",
+    "editadoEm": "2026-12-01T05:15:55.565Z",
     "historicoDesignacoes": [
      {
       "em": "2026-11-23T21:05:00.321Z",
@@ -8932,7 +9231,7 @@
      }
     ],
     "cartao": {
-     "tipoJ": "Apelação",
+     "tipoJ": "Embargos de Declaração",
      "obsGeral": "Apelação do autor (ID 375595921).",
      "pendencias": [
       {
@@ -8996,10 +9295,10 @@
    "dataMinuta": "",
    "dataCorrecao": "",
    "dataLiberacao": "",
-   "obs": "",
+   "obs": "ED",
    "ctl": {
-    "editadoPor": "Bruno",
-    "editadoEm": "2026-11-23T21:05:00.559Z",
+    "editadoPor": "Planilha Google",
+    "editadoEm": "2026-12-01T05:15:55.962Z",
     "historicoDesignacoes": [
      {
       "em": "2026-11-23T21:05:00.559Z",
@@ -9014,7 +9313,7 @@
      }
     ],
     "cartao": {
-     "tipoJ": "Apelação",
+     "tipoJ": "Embargos de Declaração",
      "obsGeral": "Sentença improcedente, honorários suspensos (ID 346449699); apelação ID 346449704.",
      "pendencias": [
       {
@@ -9066,10 +9365,10 @@
    "dataMinuta": "",
    "dataCorrecao": "",
    "dataLiberacao": "",
-   "obs": "",
+   "obs": "ED",
    "ctl": {
-    "editadoPor": "Bruno",
-    "editadoEm": "2026-11-23T21:04:49.855Z",
+    "editadoPor": "Planilha Google",
+    "editadoEm": "2026-12-01T05:15:56.360Z",
     "historicoDesignacoes": [
      {
       "em": "2026-11-23T21:04:49.855Z",
@@ -9084,7 +9383,7 @@
      }
     ],
     "cartao": {
-     "tipoJ": "Apelação",
+     "tipoJ": "Embargos de Declaração",
      "obsGeral": "Sentença procedente: magistério de 1999 a 2025 e aposentadoria de professor com renda de 100% (ID 358556409); apelação do INSS (ID 358556420).",
      "pendencias": [
       {
@@ -9140,7 +9439,7 @@
    "ctl": {
     "meta": "M2",
     "cartao": {
-     "tipoJ": "Apelação",
+     "tipoJ": "Embargos de Declaração",
      "obsGeral": "Acórdão (ID 393947021).",
      "pendencias": [
       {
@@ -9163,7 +9462,8 @@
      "item": 178,
      "autos": 0
     },
-    "editadoPor": "Index"
+    "editadoPor": "Planilha Google",
+    "editadoEm": "2026-12-01T05:15:56.836Z"
    }
   },
   {
@@ -9178,13 +9478,13 @@
    "criterioCorrecao": "escolha manual",
    "julgamento": "ED",
    "resultado": "",
-   "dataMinuta": "",
-   "dataCorrecao": "",
+   "dataMinuta": "2026-11-30",
+   "dataCorrecao": "2026-12-01",
    "dataLiberacao": "",
-   "obs": "",
+   "obs": "ED erro material",
    "ctl": {
-    "editadoPor": "Bruno",
-    "editadoEm": "2026-11-23T21:04:50.111Z",
+    "editadoPor": "Planilha Google",
+    "editadoEm": "2026-12-01T05:15:57.219Z",
     "historicoDesignacoes": [
      {
       "em": "2026-11-23T21:04:50.111Z",
@@ -9199,7 +9499,7 @@
      }
     ],
     "cartao": {
-     "tipoJ": "Apelação",
+     "tipoJ": "Embargos de Declaração",
      "obsGeral": "Sentença procedente (ID 333266392); apelação do INSS (ID 333266453); contrarrazões (ID 333266459).",
      "pendencias": [
       {
