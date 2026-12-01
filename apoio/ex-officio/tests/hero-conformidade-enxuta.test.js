@@ -109,4 +109,7 @@ test('revisão: troca que muda o gênero fica só com Ir ao trecho', () => {
   const it = M.enxuto(['Vistos.', 'Trata-se de apelação.', 'O decisum foi mantido. Outrossim, nada há.', 'Ante o exposto, nego provimento.', 'Publique-se. Intime-se.'], { diretrizes: D }).itens;
   const dec = it.find(x => x.regra === 'red-cor-04'); assert.ok(dec && dec.troca == null && dec.pos, 'decisum: Ir ao trecho, sem troca');
   const out = it.find(x => x.regra === 'red-cor-x'); assert.equal(out.troca, 'Ademais');
+  /* lista de caça: "o despacho saneador" → "a decisão de saneamento" também muda o gênero */
+  const caca = M.enxuto(['Vistos.', 'Trata-se de apelação.', 'O despacho saneador foi proferido ontem.', 'Ante o exposto, nego provimento.', 'Publique-se. Intime-se.'], {}).itens.find(x => /saneamento/.test(x.sug || ''));
+  assert.ok(caca && caca.troca == null && caca.pos, 'despacho saneador: Ir ao trecho, sem troca');
 });

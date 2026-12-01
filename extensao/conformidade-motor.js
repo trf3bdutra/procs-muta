@@ -98,15 +98,15 @@ var CACA = [
   ['\\bSenhores Julgadores\\b', 'Senhores Desembargadores', 'vocativo do voto'],
   ['\\bOutrossim\\b', 'Ademais, / Além disso,', 'conectivo fora do padrão'],
   ['\\bcar[êe]ncia de a[çc][ãa]o\\b', 'ausência de interesse processual ou ilegitimidade, conforme o caso', 'terminologia do CPC'],
-  ['\\bdespacho saneador\\b', 'decisão de saneamento', 'terminologia do CPC'],
+  ['\\bdespacho saneador\\b', 'decisão de saneamento', 'terminologia do CPC', 'genero'],
   ['\\bapela[çc][ãa]o julgada procedente\\b', 'apelação provida', 'verbo do resultado'],
-  ['\\bmandado de seguran[çc]a provido\\b', 'segurança concedida', 'verbo do resultado'],
+  ['\\bmandado de seguran[çc]a provido\\b', 'segurança concedida', 'verbo do resultado', 'genero'],
   ['\\b(categoricamente|absolutamente|flagrantemente|indubitavelmente|inegavelmente)\\b', 'formulação neutra', 'advérbio enfático'],
   ['Publique-se\\.\\s*Publique-se\\.', 'Publique-se.', 'fecho repetido'],
   ['§\\s*\\d+\\s*°', '§ 2º (ordinal “º”, não grau “°”)', 'símbolo de ordinal'],
   ['(?<![\\d./-])\\d{1,2}\\.\\d{1,2}\\.\\d{4}(?![\\d.])', 'DD/MM/AAAA', 'formato de data'],
   ['(?:^|[\\s;])(?:\\d{1,2}\\s?-\\s|\\d{1,2}\\)\\s)(?=[a-zà-ÿ])', '(1) …; (2) …; e (3) …', 'enumeração fora do padrão']
-].map(function (r) { return { re: r[0], sug: r[1], nome: r[2] }; });
+].map(function (r) { return { re: r[0], sug: r[1], nome: r[2], genero: r[3] === 'genero' }; }); /* genero: a troca muda o gênero (artigo e concordância ao redor): só Ir ao trecho */
 var NOME_PROPRIO = /^(Uni[ãa]o|Estado|INSS|Caixa|CEF|Minist[ée]rio|Supremo|Superior|Tribunal|Turma|Lei|C[óo]digo|Constitui[çc][ãa]o|Fazenda|Munic[íi]pio|Banco|Instituto|Ag[êe]ncia|Conselho|Procuradoria|Defensoria|Juiz|Ju[íi]zo|ACP|Tema|S[úu]mula)\b/;
 
 /* posição dentro de trecho citado entre aspas curvas (“…”) no meio do parágrafo */
@@ -491,7 +491,7 @@ function analisar(paragrafos, ctx) {
   CACA.forEach(function (r) {
     var flags = /^\^/.test(r.re) ? '' : 'i';
     if (/\[A-ZÀ-Ý\]\{4,\}/.test(r.re)) flags = '';
-    aplica(r.re, { ps: r.nome === 'enumeração fora do padrão' ? corpo : todos, flags: flags }, 'Redação', r.nome === 'colocação pronominal (próclise)' || r.nome === 'pontuação' ? 'media' : 'baixa', 'caça', 'Lista de caça · ' + r.nome + '.', r.sug, null, trocaCerta(r.sug) ? r.sug : null);
+    aplica(r.re, { ps: r.nome === 'enumeração fora do padrão' ? corpo : todos, flags: flags }, 'Redação', r.nome === 'colocação pronominal (próclise)' || r.nome === 'pontuação' ? 'media' : 'baixa', 'caça', 'Lista de caça · ' + r.nome + '.', r.sug, null, trocaCerta(r.sug) && !r.genero ? r.sug : null);
   });
   /* palavra repetida em seguida ("limitação limitação") */
   todos.forEach(function (p) {
