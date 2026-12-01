@@ -12,7 +12,7 @@
   function dados(){if(!ED){var el=document.getElementById('enc-dados');if(el){try{ED=JSON.parse(el.textContent);}catch(x){ED={};}}else if(EXT){ED=EXT;}else return {};
     ED.viaId={};(ED.vias||[]).forEach(function(v){ED.viaId[v.id]=v;});ED.guiaId={};(ED.guias||[]).forEach(function(g){ED.guiaId[g.id]=g;});
     ED.faseId={};(ED.fases||[]).forEach(function(f){ED.faseId[f.id]=f;});ED.cxId={};(ED.caixas||[]).forEach(function(c){ED.cxId[c.id]=c;});}return ED;}
-  var SUBS=[['vias','Recursos'],['qual','Qual via?'],['guias','Guias práticos'],['rotina','Rotina do gabinete'],['pje','Caixas e fluxos do PJe'],['comp','Competência'],['mat','Matérias'],['lex','Léxico'],['reg','Regimento']];
+  var SUBS=[['vias','Recursos'],['qual','Qual via?'],['guias','Guias práticos'],['rotina','Rotina do gabinete'],['pje','Caixas e fluxos do PJe'],['comp','Competência'],['mat','Matérias'],['lex','Léxico'],['reg','Regimento'],['padroes','Padrões decisórios']];
   function q(){return nq(ES.q[ES.s]||'');}
   function casa(txt){var t=q();if(!t)return true;var n=nq(semTag(txt));return t.split(/\s+/).every(function(w){return n.indexOf(w)>=0;});}
   function fluxo(id){var s=(dados().fluxogramas||{})[id];return s?'<div class="enc-flow" role="img" aria-label="Fluxograma">'+s+'</div>':'';}
@@ -125,16 +125,34 @@
   /* ---------- Regimento ---------- */
   function mainReg(){return cab('Regimento Interno do TRF3','O texto integral, com busca, estrutura e notas de redação, fica no Repertório.')+'<button class="btn" data-ereg>Abrir o Regimento Interno no Repertório</button>'+
     '<h3 class="enc-h">Ritos regimentais e Presidência</h3>'+(dados().guiaId.sreg?html(dados().guiaId.sreg.html,'g:sreg'):'');}
+  function mainPadroes(){
+    var D=dados(),raw=String(D.padroesHtml||'');
+    if(!raw)return cab('Padrões decisórios','Padrões extraídos dos acórdãos do Relator, organizados por matéria.')+vazio('O conteúdo de padrões decisórios não foi carregado.');
+    var box=document.createElement('div');box.innerHTML=raw;
+    var root=box.querySelector('#mn-rural');
+    if(!root)return cab('Padrões decisórios','Padrões extraídos dos acórdãos do Relator.')+html(raw,'pd');
+    if(q()){
+      var secs=Array.prototype.slice.call(root.querySelectorAll('.mn-sec'));
+      var keep=secs.filter(function(sec){return casa(sec.textContent);});
+      secs.forEach(function(sec){if(keep.indexOf(sec)<0)sec.remove();});
+      root.querySelectorAll('a[href^="#mn-rural-"]').forEach(function(link){
+        var id=(link.getAttribute('href')||'').slice(1);if(!root.querySelector('#'+id)){var tr=link.closest('tr');if(tr)tr.remove();else link.remove();}
+      });
+      if(!keep.length)return cab('Padrões decisórios','Busca nos padrões do Relator.')+vazio('Nenhum padrão corresponde à busca.');
+    }
+    return cab('Padrões decisórios','Padrões extraídos dos acórdãos do Relator, com critérios, prova, entendimento, desfecho e precedente de base.')+html(box.innerHTML,'pd');
+  }
 
   /* ---------- montagem ---------- */
   var R={vias:[asideVias,mainVias,'Buscar nos recursos: prazo, cabimento, palavra-chave…'],qual:[asideQual,mainQual,''],guias:[asideGuias,mainGuias,'Buscar nos guias…'],rotina:[asideRotina,mainRotina,'Buscar na rotina…'],
     pje:[asidePje,mainPje,'Buscar caixa, tarefa ou ato do PJe…'],comp:[asideComp,mainComp,'Em qual Seção cai? Digite a matéria…'],
     mat:[function(){var D=dados();return asideGrp(D.materiasGrupos||[],ES.mg,'data-emg',D.materias||[],'g');},mainMat,'Buscar matéria, súmula ou tema…'],
-    lex:[function(){var D=dados();return asideGrp(D.lexicoGrupos||[],ES.lg,'data-elg',D.lexico||[],'g');},mainLex,'Buscar verbete…'],reg:[function(){return '';},mainReg,'']};
+    lex:[function(){var D=dados();return asideGrp(D.lexicoGrupos||[],ES.lg,'data-elg',D.lexico||[],'g');},mainLex,'Buscar verbete…'],reg:[function(){return '';},mainReg,''],padroes:[function(){return '';},mainPadroes,'Buscar nos padrões decisórios…']};
   function render(){var D=dados();
     if(!D.vias){$e('#enc-aside').innerHTML='';$e('#enc-bar').hidden=true;$e('#enc-out').innerHTML='<div class="empty"><p>'+(ERRO?'Não foi possível carregar a Enciclopédia: '+e(ERRO)+'.':'Carregando a Enciclopédia…')+'</p><p class="meta">A Enciclopédia faz parte do modo avançado e é carregada do site do gabinete depois do login.</p></div>';return;}
     var r=R[ES.s]||R.vias;
     $e('#enc-aside').innerHTML=r[0]();$e('#enc-out').innerHTML=r[1]();
+    $e('#v-enc .layout').classList.toggle('enc-full',ES.s==='padroes');
     var qi=$e('#enc-q');qi.placeholder=r[2]||'Buscar na enciclopédia…';qi.disabled=!r[2];if(qi.value!==(ES.q[ES.s]||''))qi.value=ES.q[ES.s]||'';
     $e('#enc-bar').hidden=!r[2];
     Array.prototype.forEach.call(raiz.querySelectorAll('#enc-sub button'),function(b){b.setAttribute('aria-selected',String(b.getAttribute('data-s')===ES.s));});

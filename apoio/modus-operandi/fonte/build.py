@@ -11,7 +11,7 @@ Fontes (todas no procs-muta):
   roteiros.json                                     roteiro da minuta (mestre, espécie, assunto e transversais)
   nav_editorial.css                                 barra do cabeçalho, gêmea da do Ex Officio
   padrao_paginas.js · padrao_paginas.css            padrão comum das páginas: abertura, barra de consulta e trilho
-  diretrizes_manual.html                            manual de redação das Diretrizes (Padrões decisórios só no acesso avançado)
+  diretrizes_manual.html                            manual público de redação e roteiros; Padrões decisórios na Enciclopédia (acesso avançado)
   manual_sync.py                                    leva ao manual o que mudou em apoio/diretrizes.json
   ../../diretrizes.json · ../../repertorio.json     banco de redação e grafia de normas
   ../../../modelos/modelos.json · paragrafos.json   modelos-matriz e parágrafos-padrão
@@ -207,7 +207,7 @@ JS = JS.replace(_ANC, _ED + '\n' + _ANC)
 def blob_sha(p):
     b = p.read_bytes(); return hashlib.sha1(b'blob %d\0' % len(b) + b).hexdigest()
 ENC_SUBS = [('vias', 'Recursos'), ('qual', 'Qual via?'), ('guias', 'Guias práticos'), ('rotina', 'Rotina do gabinete'), ('pje', 'Caixas e fluxos do PJe'),
-            ('comp', 'Competência'), ('mat', 'Matérias'), ('lex', 'Léxico'), ('reg', 'Regimento')]
+            ('comp', 'Competência'), ('mat', 'Matérias'), ('lex', 'Léxico'), ('reg', 'Regimento'), ('padroes', 'Padrões decisórios')]
 ENC_SECAO = ('<section id="v-enc" hidden>\n  <div class="sub" role="tablist" id="enc-sub">' + ''.join(f'<button data-s="{k}" aria-selected="{str(k == "vias").lower()}">{n}</button>' for k, n in ENC_SUBS) +
              '</div>\n  <div class="layout">\n    <aside id="enc-aside" aria-label="Navegação da enciclopédia"></aside>\n    <div class="content">\n      <div class="bar" id="enc-bar"><input class="q" id="enc-q" type="search" aria-label="Buscar na enciclopédia"></div>\n      <div id="enc-out"></div>\n    </div>\n  </div>\n</section>\n\n')
 def troca(t, a, b):
@@ -221,11 +221,11 @@ def montar(var):
     css = (H/'ementario.css').read_text(encoding='utf-8') + (H/'consulta.css').read_text(encoding='utf-8') + (H/'consulta_2886.css').read_text(encoding='utf-8') + (H/'enciclopedia.css').read_text(encoding='utf-8') + (H/'editorial_d.css').read_text(encoding='utf-8')
     from escuro import escuro  # modo noturno de #v-edit (Minuta-Matriz, Modelos, Diretrizes), gerado de editorial_d.css
     css += escuro((H/'editorial_d.css').read_text(encoding='utf-8'))
-    # abas do modo avançado: Enunciados, Repertório e Enciclopédia (escondidas até o login com acesso)
+    # abas do modo avançado: Minutário, Enunciados, Repertório e Enciclopédia (escondidas até o login com acesso)
     t = troca(t, '<button class="tab" role="tab" data-v="temas" aria-selected="true">Enunciados</button>', '<button class="tab" role="tab" data-v="temas" aria-selected="false" data-av hidden>Enunciados</button>')
     t = troca(t, '<button class="tab" role="tab" data-v="rep" aria-selected="false">Repertório</button>', '<button class="tab" role="tab" data-v="rep" aria-selected="false" data-av hidden>Repertório</button>')
     a = '    <button class="tab" role="tab" data-v="edit" aria-selected="false">Editorial</button>\n'
-    t = troca(t, a, a + '    <button class="tab" role="tab" data-v="enc" aria-selected="false" data-av hidden>Enciclopédia</button>\n')
+    t = troca(t, a, '    <button class="tab" role="tab" data-v="edit" aria-selected="false" data-av hidden>Editorial</button>\n    <button class="tab" role="tab" data-v="enc" aria-selected="false" data-av hidden>Enciclopédia</button>\n')
     t = troca(t, '<section id="v-consulta" hidden>', ENC_SECAO + '<section id="v-consulta" hidden>')
     t = t.replace('<section id="v-temas">', '<section id="v-temas" hidden>', 1)
     # Diretrizes: manual de redação novo (documento próprio, embutido; Padrões decisórios só no acesso avançado)
