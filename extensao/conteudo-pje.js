@@ -491,7 +491,9 @@
     var cands = [];
     Array.prototype.forEach.call(A.el.querySelectorAll(BLOCOS), function (b) { if (!b.querySelector(BLOCOS)) cands.push(b); });
     if (!cands.length) cands = [A.el];
-    return cands.filter(function (b) { return textoDe(b) === x.ptxt; })[0] || null;
+    /* parágrafos de texto igual: vale a ocorrência que a análise apontou (a 1ª, a 2ª…) */
+    var iguais = cands.filter(function (b) { return textoDe(b) === x.ptxt; });
+    return iguais[Math.min(x.ocorr || 0, iguais.length - 1)] || null;
   }
   function rangeDoTrecho(A, x, bloco) {
     var d = A.doc, alvo = String(x.alvo || ''); if (!alvo || !bloco) return null;
@@ -514,7 +516,8 @@
     var blocos = lista.map(function (x) { return blocoDoTrecho(A, x); }), atual = {};
     lista.forEach(function (x, i) {
       /* se o editor redesenhou o parágrafo depois de uma troca, procura pelo texto já trocado */
-      var bl = blocos[i] && blocos[i].isConnected ? blocos[i] : (atual[x.ptxt] ? blocoDoTrecho(A, { ptxt: atual[x.ptxt] }) : null);
+      var ch = x.ptxt + '#' + (x.ocorr || 0);
+      var bl = blocos[i] && blocos[i].isConnected ? blocos[i] : (atual[ch] ? blocoDoTrecho(A, { ptxt: atual[ch], ocorr: 0 }) : null);
       var rg = rangeDoTrecho(A, x, bl); if (!rg) { falhas++; return; }
       var sel = w.getSelection(); sel.removeAllRanges(); sel.addRange(rg);
       try { d.dispatchEvent(new w.Event('selectionchange')); } catch (e) {}
@@ -529,7 +532,7 @@
         } catch (e) {}
         if (!ok) { try { ok = d.execCommand('insertText', false, novo); } catch (e) {} }
       } else { try { ok = d.execCommand('delete', false); } catch (e) {} }
-      if (ok) { feitas++; var base = atual[x.ptxt] || x.ptxt; if (base.slice(x.ini, x.fim) === x.alvo) atual[x.ptxt] = textoLimpo(base.slice(0, x.ini) + novo + base.slice(x.fim)); } else falhas++;
+      if (ok) { feitas++; var base = atual[ch] || x.ptxt; if (base.slice(x.ini, x.fim) === x.alvo) atual[ch] = textoLimpo(base.slice(0, x.ini) + novo + base.slice(x.fim)); } else falhas++;
     });
     return { ok: true, feitas: feitas, falhas: falhas };
   }

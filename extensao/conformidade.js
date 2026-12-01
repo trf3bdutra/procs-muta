@@ -154,8 +154,8 @@ caixa.addEventListener('click', function (e) {
 function editar(lista, trocar) {
   if (!lista.length) return;
   if (!window.MutaPje || !window.MutaPje.trocar) { K.msg = 'Fora da extensão: abra o PJe para trocar no editor.'; render(); return; }
-  var L = lista.map(function (x) { return { ptxt: x.pos.ptxt, ini: x.pos.ini, fim: x.pos.fim, alvo: x.pos.alvo, novo: trocar ? x.troca : null }; })
-    .sort(function (a, b) { return a.ptxt === b.ptxt ? b.ini - a.ini : 0; });
+  var L = lista.map(function (x) { return { ptxt: x.pos.ptxt, ocorr: x.pos.ocorr || 0, ini: x.pos.ini, fim: x.pos.fim, alvo: x.pos.alvo, novo: trocar ? x.troca : null }; })
+    .sort(function (a, b) { return a.ptxt === b.ptxt && a.ocorr === b.ocorr ? b.ini - a.ini : 0; });
   K.msg = trocar ? 'Trocando no editor…' : ''; render();
   window.MutaPje.trocar(L).then(function (r) {
     K.msg = trocar ? (r.feitas + ' troca' + (r.feitas === 1 ? '' : 's') + ' no editor' + (r.falhas ? '; ' + r.falhas + ' trecho(s) não encontrado(s) (o texto mudou? clique em Analisar)' : '') + '. Ctrl+Z no editor desfaz. Salve no PJe quando terminar.') : (r.feitas ? 'Trecho selecionado no editor.' : 'Trecho não encontrado no editor (o texto mudou? clique em Analisar).');

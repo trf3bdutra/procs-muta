@@ -238,11 +238,12 @@ function casar(orig, novo) { novo = String(novo); if (!novo) return novo; var a 
 function analisar(paragrafos, ctx) {
   ctx = ctx || {};
   var ps = (paragrafos || []).map(function (p) { return typeof p === 'string' ? { t: p } : p; }).filter(function (p) { return S(p.t); });
+  var ps0 = ps; /* 0.78: a lista inteira, para dizer qual ocorrência de um parágrafo repetido é o alvo no editor */
   while(ps.length && cabecalhoPje(ps[0].t))ps.shift();
   /* decisão e despacho: o que vem antes de "Vistos." também é cabeçalho */
   var iv = -1; ps.forEach(function (p, i) { if (iv < 0 && /^vistos\.?$/i.test(S(p.t))) iv = i; });
   if (iv > 0 && !ps.slice(0, iv).some(function (p) { return /^(relat[óo]rio|voto|ementa|ac[óo]rd[ãa]o)\.?$/i.test(S(p.t)); })) ps = ps.slice(iv);
-  var P = partes(ps), peca = tipoPeca(P, ps), itens = [], vistos = {};
+  var P = partes(ps), peca = tipoPeca(P, ps), itens = [], vistos = {}, corte = ps0.length - ps.length;
   var off = ctx.desligadas || {};
   function add(sev, grupo, regra, msg, p, ini, fim, sug, troca) {
     if (off[regra]) return;
@@ -252,7 +253,10 @@ function analisar(paragrafos, ctx) {
     var it = { sev: sev, grupo: grupo, regra: regra, msg: msg, sug: sug || '', par: p ? p.i : null, sec: p ? p.sec : '',
       trecho: p ? (ini != null ? trecho(t, ini, fim) : { antes: '', alvo: '', depois: t.length > 160 ? t.slice(0, 160) + '…' : t }) : null };
     /* 0.78: onde está no editor (parágrafo e posição) e, quando a troca é certa, o texto que entra no lugar */
-    if (p && ini != null && fim > ini) { it.pos = { ptxt: S(p.t), ini: ini, fim: fim, alvo: t.slice(ini, fim) }; if (troca != null) it.troca = String(troca); }
+    if (p && ini != null && fim > ini) {
+      var oc = 0; for (var j = 0; j < corte + p.i && j < ps0.length; j++) if (S(ps0[j].t) === t) oc++;
+      it.pos = { ptxt: t, ocorr: oc, ini: ini, fim: fim, alvo: t.slice(ini, fim) }; if (troca != null) it.troca = String(troca);
+    }
     itens.push(it);
   }
   /* no acórdão, o que vem antes do RELATÓRIO é o cabeçalho automático: fora das conferências */
@@ -552,7 +556,9 @@ function fora(x) {
     (/^(Estrutura|Ementa)$/.test(x.grupo) && /^(Falta |Sem RELATÓRIO|Sem VOTO)/.test(x.msg)) || (x.regra === 'MAN-CMT-039' && /fecha com|Ante o exposto/.test(x.msg));
 }
 function enxuto(paragrafos, ctx) {
-  var r = analisar(paragrafos, ctx || {});
+  /* só o texto: fora tudo o que depende do caso (prontuário, cartão, autos, questões, ficha) — a nota não muda quando o caso carrega */
+  var c = Object.assign({}, ctx || {}); ['prontuario', 'cartao', 'autos', 'autosTodos', 'questoes', 'fluxo', 'classe'].forEach(function (k) { delete c[k]; });
+  var r = analisar(paragrafos, c);
   var ps = (paragrafos || []).map(function (p) { return S(typeof p === 'string' ? p : p.t); }).filter(Boolean);
   var L = ELEM[r.peca] || [], elementos = L.map(function (e) { return { nome: e[0], ok: ps.some(function (t) { return e[1].test(t); }) }; });
   /* sem a ementa inteira, um ponto só (e não um por seção) */

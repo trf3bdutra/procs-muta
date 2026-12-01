@@ -61,15 +61,25 @@ let pw = null; for (const p of ['playwright', '/opt/npm-tools/node_modules/playw
 test('editor: Trocar substitui só o trecho e Ir ao trecho não altera', { skip: pw ? false : 'sem Playwright', timeout: 60000 }, async () => {
   const b = await pw.chromium.launch(); const p = await b.newPage();
   try {
-    await p.setContent('<div class="ProseMirror" contenteditable="true"><p>Trata-se de apelação.</p><p>Outrossim, o recurso recurso não prospera.</p></div>');
+    await p.setContent('<div class="ProseMirror" contenteditable="true"><p>Trata-se de apelação.</p><p>Outrossim, o recurso recurso não prospera.</p><p>Fim.</p><p>Outrossim, o recurso recurso não prospera.</p></div>');
     await p.evaluate(() => { window.__L = []; window.chrome = { runtime: { onMessage: { addListener: f => __L.push(f) }, sendMessage() {}, getURL: x => x, id: 'x' }, storage: { local: { get() { return Promise.resolve({}); }, set() {} }, onChanged: { addListener() {} } } }; });
     await p.addScriptTag({ content: read('extensao/conteudo-pje.js') });
     const ped = lista => p.evaluate(l => { let g = null; __L.forEach(f => f({ tipo: 'muta-trocar', lista: l }, {}, x => { g = x; })); return { g, t: document.querySelector('.ProseMirror').innerText }; }, lista);
     const P = 'Outrossim, o recurso recurso não prospera.';
-    let r = await ped([{ ptxt: P, ini: 0, fim: 9, alvo: 'Outrossim', novo: null }]);
-    assert.equal(r.g.feitas, 1); assert.ok(r.t.includes(P), 'Ir ao trecho não altera');
-    r = await ped([{ ptxt: P, ini: 13, fim: 28, alvo: 'recurso recurso', novo: 'recurso' }, { ptxt: P, ini: 0, fim: 9, alvo: 'Outrossim', novo: 'Ademais' }]);
+    const pars = t => t.split(/\n+/).map(x => x.trim()).filter(Boolean);
+    let r = await ped([{ ptxt: P, ocorr: 1, ini: 0, fim: 9, alvo: 'Outrossim', novo: null }]);
+    assert.equal(r.g.feitas, 1); assert.deepEqual(pars(r.t)[3], P, 'Ir ao trecho não altera');
+    /* duas trocas na 2ª ocorrência do parágrafo repetido: a 1ª fica como estava */
+    r = await ped([{ ptxt: P, ocorr: 1, ini: 13, fim: 28, alvo: 'recurso recurso', novo: 'recurso' }, { ptxt: P, ocorr: 1, ini: 0, fim: 9, alvo: 'Outrossim', novo: 'Ademais' }]);
     assert.deepEqual([r.g.feitas, r.g.falhas], [2, 0]);
-    assert.ok(r.t.includes('Ademais, o recurso não prospera.') && r.t.includes('Trata-se de apelação.'), r.t);
+    assert.deepEqual(pars(r.t), ['Trata-se de apelação.', P, 'Fim.', 'Ademais, o recurso não prospera.']);
   } finally { await b.close(); }
+});
+
+test('revisão: dados do caso não mudam a nota; parágrafo repetido leva a ocorrência certa', () => {
+  const ps = ['Vistos.', 'Trata-se de apelação contra a sentença (ID 1234567).', 'DECIDO.', 'O recurso recurso não prospera.', 'Ademais, nada há.', 'O recurso recurso não prospera.', 'Ante o exposto, nego provimento.', 'Publique-se. Intime-se.'];
+  const a = M.enxuto(ps, {}), b = M.enxuto(ps, { autos: [{ id: '1234567', tipo: 'Laudo', k: 'laudo' }], fluxo: { resultados: [{}, {}] }, questoes: ['Prescrição intercorrente reconhecida'] });
+  assert.equal(a.nota, b.nota); assert.deepEqual(a.itens.map(x => x.regra), b.itens.map(x => x.regra));
+  const rep = a.itens.filter(x => x.pos && x.pos.alvo === 'recurso recurso').map(x => x.pos.ocorr).sort();
+  assert.deepEqual(rep, [0, 1]);
 });
