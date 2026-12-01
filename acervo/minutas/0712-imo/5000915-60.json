@@ -1,11 +1,11 @@
 {
   "schema": "gabcmt.minuta",
-  "versao": "3",
+  "versao": "4",
   "lote": "0712-imo",
   "processo": "5000915-60.2023.4.03.6006",
   "sessao": "2026-12-07",
   "item": "19",
-  "origem": "Versão revisada: correta identificação dos EDcl na ApCiv 5003937-23.2018.4.03.6000, sob relatoria de Carlos Muta, como fundamento do parâmetro locatício dos lucros cessantes; retirada da atribuição ao Relator da manutenção originária dos danos morais; relatórios ajustados para mencionar contrarrazões apenas quando suscitam preliminar. | Revisão integrada do lote imobiliário: identificação correta do EDcl na ApCiv 5003937-23.2018.4.03.6000 e consideração da ApCiv 0008188-48.2013.4.03.6000 como precedente de dano moral, sem tarifação.",
+  "origem": "01/12/2026 (v4, decisão do dutra \"defina 14 a 19 e fundamente devidamente\"): acrescidos ao voto e à ementa os trechos do Muta nas ApCiv 5006798-65.2021 e 5002087-95.2018 (CEF executora e fiscalizadora responde; falta de entrega no prazo é descumprimento também da CEF); dano moral de R$ 5.000,00 em todos.",
   "atualizado_em": "2026-12-01",
   "secoes": {
     "relatorio": [
@@ -21,6 +21,8 @@
       "No mérito, a parte autora firmou, em 10/09/2013, contrato de compra e venda de terreno e mútuo para construção com alienação fiduciária em garantia, no Programa Minha Casa Minha Vida – Entidades, com recursos do Fundo de Desenvolvimento Social (FDS), para aquisição de unidade no Residencial Jardim Alvorada, em Jateí/MS, com prazo de doze meses para a construção, cujo termo final ocorreu em 10/09/2014, conforme assentado na sentença (ID 310207646), tendo a inicial apontado a entrega das chaves somente em setembro de 2015.",
       "A sentença reconheceu que a CEF, ao assumir o controle técnico da construção, responde pelos prejuízos decorrentes do atraso, mas afastou o dever de indenizar por considerar demonstrada a ocorrência de circunstâncias extraordinárias, consistentes em distrato com o primeiro empreiteiro, dificuldade de contratação de mão de obra qualificada, demora no fornecimento de materiais e na ligação de energia no canteiro de obras e dias chuvosos, com reprogramação do cronograma aceita pela área técnica da CEF.",
       "Todavia, tais fatos inserem-se no risco da atividade de construção e de execução do empreendimento, constituindo fortuito interno, que não exclui a responsabilidade pelo descumprimento do prazo contratual.",
+      "Com efeito, o atraso na entrega do imóvel além do prazo contratual é fato incontestável e, especialmente em relação à CEF, sua atuação no projeto não se limitou à de mero agente financiador para aquisição de imóvel, tendo, ao revés, agido como verdadeiro executor de política federal de promoção de moradia popular e fiscalizador da execução da obra, inclusive com controle técnico, financeiro e operacional sobre o curso da construção, assim respondendo por danos suportados pela parte autora (ApCiv 5006798-65.2021.4.03.6100, Rel. Des. Fed. CARLOS MUTA, j. 14/11/2023).",
+      "A falta de entrega da obra na data estabelecida configurou descumprimento do respectivo cronograma e contrato, e a inércia da CEF em, diante de tal situação, adotar as providências para garantir o cumprimento do prazo final de conclusão do empreendimento também importou descumprimento contratual por parte da instituição financeira, pois prorrogações que ultrapassam a tolerância permitida configuram “flagrante descumprimento contratual” (ApCiv 5002087-95.2018.4.03.6108, Rel. Des. Fed. CARLOS MUTA, j. 08/06/2023).",
       "A reprogramação do cronograma, aceita pela CEF na relação com a entidade organizadora, não é oponível à parte autora, que dela não participou, pois o Superior Tribunal de Justiça, no Tema 996, firmou a tese de que “Na aquisição de unidades autônomas em construção, o contrato deverá estabelecer, de forma clara, expressa e inteligível, o prazo certo para a entrega do imóvel, o qual não poderá estar vinculado à concessão do financiamento, ou a nenhum outro negócio jurídico, exceto o acréscimo do prazo de tolerância” (REsp 1.729.593, Rel. Min. MARCO AURÉLIO BELLIZZE, DJe 27/09/2019).",
       "Afastada a excludente de responsabilidade, aplica-se ao caso o Tema 996/STJ, cuja incidência a sentença recusou apenas por reconhecer as circunstâncias extraordinárias.",
       "Quanto aos lucros cessantes, o Superior Tribunal de Justiça, no Tema 996, firmou a tese de que “No caso de descumprimento do prazo para a entrega do imóvel, incluído o período de tolerância, o prejuízo do comprador é presumido, consistente na injusta privação do uso do bem, a ensejar o pagamento de indenização, na forma de aluguel mensal, com base no valor locatício de imóvel assemelhado, com termo final na data da disponibilização da posse direta ao adquirente da unidade autônoma” (REsp 1.729.593, Rel. Min. MARCO AURÉLIO BELLIZZE, DJe 27/09/2019).",
@@ -44,23 +46,24 @@
       "III. Razões de decidir",
       "3. O recurso dirigido à Turma Recursal e denominado recurso inominado, interposto no prazo e com os requisitos da apelação em processo de procedimento comum, é recebido como apelação. Não se conhece do pedido de multa compensatória (Tema 971/STJ), por inovação recursal.",
       "4. Dificuldades na execução da obra, como rescisão com empreiteiro, escassez de mão de obra e de materiais, demora na ligação de energia e chuvas, inserem-se no risco da atividade de construção e constituem fortuito interno, que não exclui a responsabilidade pelo descumprimento do prazo de entrega.",
-      "5. A reprogramação do cronograma aceita pela CEF perante a entidade organizadora não é oponível ao adquirente, pois o prazo de entrega deve ser certo e só admite o acréscimo de tolerância expressamente pactuada (Tema 996/STJ).",
-      "6. Descumprido o prazo de entrega, o prejuízo do adquirente é presumido (Tema 996/STJ). Os lucros cessantes são fixados em 0,5% do valor do imóvel por mês de atraso, tendo como referência o valor locatício de imóvel assemelhado, conforme esclarecido por esta Turma nos embargos de declaração na ApCiv 5003937-23.2018.4.03.6000.",
-      "7. Não comprovada a cobrança de juros ou encargos na fase de construção, improcede o pedido de devolução em dobro.",
-      "8. O atraso de cerca de um ano na entrega de moradia adquirida em programa habitacional de baixa renda ultrapassa o mero inadimplemento contratual e configura dano moral, fixado em R$ 5.000,00.",
+      "5. A CEF, que atuou como executora da política habitacional e fiscalizadora da obra, com controle técnico, financeiro e operacional sobre a construção, responde pelos danos decorrentes do atraso, e a falta de entrega na data estabelecida configura descumprimento contratual também por parte da instituição financeira.",
+      "6. A reprogramação do cronograma aceita pela CEF perante a entidade organizadora não é oponível ao adquirente, pois o prazo de entrega deve ser certo e só admite o acréscimo de tolerância expressamente pactuada (Tema 996/STJ).",
+      "7. Descumprido o prazo de entrega, o prejuízo do adquirente é presumido (Tema 996/STJ). Os lucros cessantes são fixados em 0,5% do valor do imóvel por mês de atraso, tendo como referência o valor locatício de imóvel assemelhado, conforme esclarecido por esta Turma nos embargos de declaração na ApCiv 5003937-23.2018.4.03.6000.",
+      "8. Não comprovada a cobrança de juros ou encargos na fase de construção, improcede o pedido de devolução em dobro.",
+      "9. O atraso de cerca de um ano na entrega de moradia adquirida em programa habitacional de baixa renda ultrapassa o mero inadimplemento contratual e configura dano moral, fixado em R$ 5.000,00.",
       "IV. Dispositivo",
-      "9. Apelação parcialmente conhecida e, na parte conhecida, parcialmente provida.",
+      "10. Apelação parcialmente conhecida e, na parte conhecida, parcialmente provida.",
       "__________",
       "Dispositivos relevantes citados: CC, artigos 393, 402 e 405; e CPC, artigos 85, § 2º, 86, parágrafo único, 329, 373, I, 1.003, § 5º, 1.010 e 1.013.",
-      "Jurisprudência relevante citada: STJ, REsp 1.729.593, Rel. Min. MARCO AURÉLIO BELLIZZE, DJe 27/09/2019 (Tema 996); STJ, Súmula 362; e TRF3, EDcl na ApCiv 5003937-23.2018.4.03.6000, Rel. Des. Fed. CARLOS MUTA, j. 12/05/2026, DJEN 21/05/2026; e TRF3, ApCiv 0008188-48.2013.4.03.6000, Rel. Des. Fed. CARLOS MUTA, DJEN 02/09/2026."
+      "Jurisprudência relevante citada: STJ, REsp 1.729.593, Rel. Min. MARCO AURÉLIO BELLIZZE, DJe 27/09/2019 (Tema 996); STJ, Súmula 362; e TRF3, EDcl na ApCiv 5003937-23.2018.4.03.6000, Rel. Des. Fed. CARLOS MUTA, j. 12/05/2026, DJEN 21/05/2026; e TRF3, ApCiv 0008188-48.2013.4.03.6000, Rel. Des. Fed. CARLOS MUTA, DJEN 02/09/2026; TRF3, ApCiv 5006798-65.2021.4.03.6100, Rel. Des. Fed. CARLOS MUTA, j. 14/11/2023; TRF3, ApCiv 5002087-95.2018.4.03.6108, Rel. Des. Fed. CARLOS MUTA, j. 08/06/2023."
     ],
     "acordao": [
       "Vistos e relatados estes autos em que são partes as acima indicadas, a Turma Regional de Mato Grosso do Sul, por unanimidade, conheceu em parte da apelação e, na parte conhecida, deu-lhe parcial provimento, nos termos do relatório e voto que ficam fazendo parte integrante do presente julgado."
     ]
   },
-  "versao_id": "v3",
-  "rotulo": "Revisão integrada — precedentes CMT e regra dos relatórios · 01/12/2026",
-  "registrado_por": "ChatGPT",
+  "versao_id": "v4",
+  "rotulo": "Fundamentação com texto do Muta (CEF executora e descumprimento) · 01/12/2026",
+  "registrado_por": "Claude",
   "registrado_em": "2026-12-01",
   "pendencias": []
 }
