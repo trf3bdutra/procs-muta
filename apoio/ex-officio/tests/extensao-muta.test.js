@@ -410,12 +410,25 @@ test('extensão 0.32: estado atual em gerúndio (aguardando, minutando, corrigin
   assert.equal(t({ registrado: true, servidor: 'José Victor' }), 'Minutando · José');
   assert.equal(t({ registrado: true, servidor: 'Maria', minutado: '2026-11-19', corretor: 'Bruno' }), 'Corrigindo · Bruno');
   assert.equal(t({ registrado: true, pend: ['Aguardar contrarrazões da União'] }), 'Aguardando contrarrazões');
-  assert.equal(t({ registrado: true, urg: 'Liminar', urgData: '2026-11-10' }), 'Aguardando apreciação da liminar');
+  assert.equal(t({ registrado: true, urg: 'Liminar', urgData: '2026-11-10' }), 'Urgência histórica a verificar (liminar)');
   assert.equal(t({ registrado: true, liberado: true, sessao: '07/12/2026' }), 'Aguardando a sessão de 07/12');
   assert.equal(E.estado({ registrado: true, servidor: 'X' }, { assinar: { aguarda: 2 } }).t, 'Aguardando assinatura do Relator');
   assert.equal(t({ tarefa: '[Sessão] Aguardando a sessão' }), 'Aguardando a sessão');
   assert.equal(t({ tarefa: 'Analisar tipo de decisão a proferir' }), 'Aguardando triagem');
   assert.match(read('extensao/conteudo-pje.js'), /E\.estado\(r, \{ assinar: cmt \}\)/);
+});
+
+test('extensão 0.78.2: alerta só para o urgente recém-chegado', () => {
+  const vm = require('vm'), ctx = { window: {} }; vm.createContext(ctx); vm.runInContext(read('extensao/etiquetas.js'), ctx);
+  const E = ctx.window.MutaEtiquetas, iso = d => { const t = new Date(); t.setDate(t.getDate() - d); return t.getFullYear() + '-' + String(t.getMonth() + 1).padStart(2, '0') + '-' + String(t.getDate()).padStart(2, '0'); };
+  const hoje = E.estado({ registrado: true, urg: 'Liminar', urgData: iso(0) });
+  assert.equal(hoje.k, 'al'); assert.equal(hoje.t, 'Alerta urgência atual (liminar) · chegou hoje');
+  assert.equal(E.estado({ registrado: true, urg: 'Tutela de urgência', urgData: iso(1) }).t, 'Alerta urgência atual (urgência) · chegou ontem');
+  const antigo = E.estado({ registrado: true, urg: 'Liminar', urgData: iso(5) });
+  assert.equal(antigo.k, 'ur'); assert.equal(antigo.t, 'Urgência histórica a verificar (liminar)');
+  assert.equal(E.estado({ registrado: true, urg: 'Liminar', desde: iso(0) }).k, 'al', 'sem data da urgência, vale a entrada na tarefa');
+  assert.notEqual((E.estado({ registrado: true, urg: 'Liminar', urgData: iso(0), urgApr: 'Deferida' }) || {}).k, 'al', 'apreciada não alerta');
+  const c = read('extensao/conteudo-pje.js'); assert.match(c, /\.hf-st-al\{/); assert.match(c, /al: 'sino'/);
 });
 
 test('extensão 0.33: sinalizações na faixa do topo, pendências recolhíveis, sem repetir etiqueta, APTO como símbolo', () => {
