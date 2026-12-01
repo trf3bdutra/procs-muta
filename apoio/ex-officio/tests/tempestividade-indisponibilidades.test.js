@@ -39,3 +39,6 @@ test('certidão com ressalva de matéria (exceto criminal) se aplica, mas avisa'
   const F=motor(),c=F.prazo({publicacao:'2026-03-13',prazo:5,grau:'1G'});
   assert.ok(c.pulados.some(x=>x[0]==='2026-03-16'));assert.ok(c.avisos.some(a=>/ressalva: exceto competência exclusiva criminal/.test(a)));
 });
+test('tipo de julgamento com mais de um recurso não escolhe um grau sozinho',()=>{
+  const F=motor();assert.equal(F.grauDe('Apelação / Embargos de declaração'),'');assert.equal(F.grauDe('Apelação / Remessa necessária'),'1G');assert.equal(F.grauDe('Agravo de instrumento'),'2G');
+});

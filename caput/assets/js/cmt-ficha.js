@@ -75,9 +75,9 @@ function base() { var b = window.CMTIndispTRF3; return b && Array.isArray(b.regi
 function grauDe(v) {
   var t = String(v || '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
   if (/^1g$|1o grau|primeiro grau/.test(t)) return '1G'; if (/^2g$|2o grau|segundo grau|tribunal/.test(t)) return '2G';
-  if (/agravo de instrumento|\bai\b|agravo interno|agint|embargos de declaracao|\bed\b|agravo regimental/.test(t)) return '2G';
-  if (/apelac|\bap\b|apciv|recurso ordinario|recurso inominado/.test(t)) return '1G';
-  return '';
+  var dois = /agravo de instrumento|\bai\b|agravo interno|agint|embargos de declaracao|\bed\b|agravo regimental/.test(t), um = /apelac|\bap\b|apciv|recurso ordinario|recurso inominado/.test(t);
+  /* mais de um tipo (ex.: "Apelação / Embargos de declaração"): grau indefinido, só entra o que alcança os dois graus */
+  return dois && um ? '' : dois ? '2G' : um ? '1G' : '';
 }
 function mins(h) { var m = /^(\d{1,2}):(\d{2})/.exec(h || ''); return m ? (+m[1]) * 60 + (+m[2]) : 0; }
 function cobre(gs, grau) { gs = gs || []; return grau ? gs.indexOf(grau) >= 0 : gs.indexOf('1G') >= 0 && gs.indexOf('2G') >= 0; }

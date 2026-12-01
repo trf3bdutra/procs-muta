@@ -183,7 +183,7 @@
     if(unico){var t=function(k){return g.V('triagem',k);};
       h+=bloco('',F.prazo({publicacao:t('Tempest - Publicação'),protocolo:t('Tempest - Protocolo'),prazo:t('Tempest - Prazo legal'),dobro:t('Tempest - Dobro'),suspensoes:t('Tempest - Suspensões'),grau:tipo},exp));}
     rows('triagem','Tempestividade por recurso').forEach(function(r){if(!S(r.publicacao))return;
-      h+=bloco('Recurso '+(S(r.id_recurso)||'?')+(S(r.recorrente)?' · '+S(r.recorrente):''),F.prazo({publicacao:r.publicacao,protocolo:r.protocolo,prazo:r.prazo,dobro:r.dobro,suspensoes:r.suspensoes,grau:tipo},exp));});
+      h+=bloco('Recurso '+(S(r.id_recurso)||'?')+(S(r.recorrente)?' · '+S(r.recorrente):''),F.prazo({publicacao:r.publicacao,protocolo:r.protocolo,prazo:r.prazo,dobro:r.dobro,suspensoes:r.suspensoes,grau:S(r.prazo)==='5'?'ED':tipo},exp));});
     return h?'<div class="rt-tcalc">'+h+'</div>':'';
   }
   /* ---------- desenho ---------- */
