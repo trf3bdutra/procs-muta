@@ -1,6 +1,6 @@
 /* ================= ACESSO: perfis do Compendium (apoio/acessos.json), cada um inclui o anterior =================
    equipe (todos, com ou sem login): Ementário e Diretrizes, só leitura
-   avancado: + Minutário, Enunciados, Repertório, Enciclopédia e atalho do Monitor
+   avancado: + Minutário, Modelos, Parágrafos, Enunciados, Repertório, Enciclopédia e atalho do Monitor
    editor: + edição de tudo (botões Editar, entradas rápidas e a página /editor/) */
 (function(){
   var SITE=/^https?:$/.test(location.protocol);

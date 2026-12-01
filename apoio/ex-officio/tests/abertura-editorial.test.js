@@ -60,7 +60,7 @@ test('Compendium restringe o Minutário e leva os Padrões decisórios à Encicl
  const manual=read('apoio/modus-operandi/fonte/diretrizes_manual.html');
  assert.match(nav,/\['pecas','Minutário','Acesso avançado'\]/);
  assert.match(nav,/\['pecas','mod','par','temas','rep','enc'\]/);
- assert.match(access,/Minutário, Enunciados, Repertório, Enciclopédia/);
+ assert.match(access,/Minutário, Modelos, Parágrafos, Enunciados, Repertório, Enciclopédia/);
  assert.match(build,/data-v="edit" aria-selected="false" data-av hidden/);
  assert.match(enc,/\['padroes','Padrões decisórios'\]/);
  assert.match(enc,/function mainPadroes\(\)/);

@@ -221,7 +221,7 @@ def montar(var):
     css = (H/'ementario.css').read_text(encoding='utf-8') + (H/'consulta.css').read_text(encoding='utf-8') + (H/'consulta_2886.css').read_text(encoding='utf-8') + (H/'enciclopedia.css').read_text(encoding='utf-8') + (H/'editorial_d.css').read_text(encoding='utf-8')
     from escuro import escuro  # modo noturno de #v-edit (Minuta-Matriz, Modelos, Diretrizes), gerado de editorial_d.css
     css += escuro((H/'editorial_d.css').read_text(encoding='utf-8'))
-    # abas do modo avançado: Minutário, Enunciados, Repertório e Enciclopédia (escondidas até o login com acesso)
+    # abas do modo avançado: Minutário, Modelos, Parágrafos, Enunciados, Repertório e Enciclopédia (escondidas até o login com acesso)
     t = troca(t, '<button class="tab" role="tab" data-v="temas" aria-selected="true">Enunciados</button>', '<button class="tab" role="tab" data-v="temas" aria-selected="false" data-av hidden>Enunciados</button>')
     t = troca(t, '<button class="tab" role="tab" data-v="rep" aria-selected="false">Repertório</button>', '<button class="tab" role="tab" data-v="rep" aria-selected="false" data-av hidden>Repertório</button>')
     a = '    <button class="tab" role="tab" data-v="edit" aria-selected="false">Editorial</button>\n'
