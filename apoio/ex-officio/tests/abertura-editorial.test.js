@@ -49,3 +49,41 @@ test('contrarrazões não verificadas ou contraditórias não viram ausência co
  const r=e.pecas.find(p=>p.id==='rel-ap').elementos.find(x=>x.n==='Razões');assert.match(r.f,/Apelou @recurso_1_parte @recurso_1_referencia/);
  assert.match(js,/!dkFixoCanhoto\(pt,t\)/);assert.match(js,/function dkFragmentosFicha/);
  });
+
+
+test('Compendium restringe o Minutário e leva os Padrões decisórios à Enciclopédia',()=>{
+ const nav=read('apoio/modus-operandi/fonte/editorial_d.js');
+ const access=read('apoio/modus-operandi/fonte/acesso.js');
+ const build=read('apoio/modus-operandi/fonte/build.py');
+ const enc=read('apoio/modus-operandi/fonte/enciclopedia.js');
+ const data=JSON.parse(read('apoio/enciclopedia.json'));
+ const manual=read('apoio/modus-operandi/fonte/diretrizes_manual.html');
+ assert.match(nav,/\['pecas','Minutário','Acesso avançado'\]/);
+ assert.match(nav,/\['pecas','temas','rep','enc'\]/);
+ assert.match(access,/Minutário, Enunciados, Repertório, Enciclopédia/);
+ assert.match(build,/data-v="edit" aria-selected="false" data-av hidden/);
+ assert.match(enc,/\['padroes','Padrões decisórios'\]/);
+ assert.match(enc,/function mainPadroes\(\)/);
+ assert.ok(data.padroesHtml.includes('Padrões decisórios por matéria'));
+ assert.doesNotMatch(manual,/id="mn-rural" data-aba="padroes"/);
+ assert.doesNotMatch(manual,/Por matéria<\/div><ol data-aba="padroes"/);
+});
+test('Roteiros públicos incorporam as orientações recentes sobre incapacidade, rural, qualidade e remessa',()=>{
+ const r=JSON.parse(read('apoio/modus-operandi/fonte/roteiros.json'));
+ const get=n=>r.blocos.find(b=>b.nome===n);
+ const inc=get('Benefícios por incapacidade'),rural=get('Rural e segurado especial'),rn=get('Remessa necessária'),m=get('Roteiro-mestre');
+ assert.match(inc.itens.find(i=>i.q==='O laudo responde ao que importa?').o,/idade da parte autora.*DER.*CIDs.*DID e DII/s);
+ assert.match(inc.itens.find(i=>i.q==='Laudo desfavorável × demais provas').o,/robusto e coerente/);
+ assert.match(inc.itens.find(i=>i.q==='DIB e DCB fixadas?').o,/presunção de validade e legitimidade/);
+ assert.match(rural.itens.find(i=>i.q==='Trabalho rural antes dos 12 anos comprovado?').o,/AgInt no AREsp 1\.811\.727/);
+ assert.match(rural.itens.find(i=>i.q==='Aposentadoria híbrida?').o,/artigo 18, § 1º, da EC 103\/2019/);
+ assert.match(rn.itens.find(i=>i.q==='A sentença está sujeita ao reexame?').o,/só mencionar o reexame no relatório/);
+ assert.match(m.itens.find(i=>i.q==='Ementa na estrutura do gabinete (Recomendação CNJ 154\/2024 adaptada)?').o,/IV\. DISPOSITIVO/);
+ assert.doesNotMatch(m.itens.find(i=>i.q==='Ementa na estrutura do gabinete (Recomendação CNJ 154\/2024 adaptada)?').o,/DISPOSITIVO E TESE/);
+});
+test('fixação recente da Ementa aparece nas Entradas rápidas como incorporada',()=>{
+ const r=JSON.parse(read('apoio/diretrizes-rapidas.json')).registros;
+ const e=r.find(x=>x.id==='rap-20261125-ementa-integrada');
+ assert.ok(e);assert.equal(e.situacao,'incorporada');assert.match(e.destino,/Diretrizes.*Ementa/);assert.match(e.texto,/IV\. Dispositivo/);
+ assert.match(read('apoio/modus-operandi/fonte/ementario.js'),/filtro:'todas'/);
+});

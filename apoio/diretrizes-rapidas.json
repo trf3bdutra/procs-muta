@@ -1,7 +1,18 @@
 {
  "schema": "gabcmt.apoio.diretrizes-rapidas",
  "versao": "1.0.0",
- "atualizadoEm": "2026-11-21",
+ "atualizadoEm": "2026-12-01",
  "descricao": "Quadro de entradas rápidas das Diretrizes do Compêndio: diretrizes, comandos, atualizações e padronizações fixadas pelo Des. Fed. Carlos Muta, registradas na hora, antes de ganharem lugar definitivo no manual ou nos modelos. Situação: nova (a incorporar) ou incorporada (com o destino).",
- "registros": []
+ "registros": [
+  {
+   "id": "rap-20261125-ementa-integrada",
+   "data": "2026-11-25",
+   "tipo": "Fixação",
+   "texto": "A ementa passa a ser composta de forma integrada ao voto e à Ficha Única: dados objetivos do processo são reaproveitados da ficha, sem redigitação em campos separados; fundamentos e resultado derivam do voto e do dispositivo efetivamente produzidos. Estrutura: cabeçalho (ramo do Direito, classe, assunto e conclusão, preferencialmente em até três linhas), I. Caso em exame, II. Questão em discussão, III. Razões de decidir, IV. Dispositivo e rodapé. O gerador sugere o preenchimento automático e preserva a edição editorial. O bloco de honorários seleciona a fórmula compatível com resultado, espécie, verba de origem, recorrente e gratuidade confirmada; provimento total ou parcial afasta majoração, observados o Tema 1.059/STJ e a ausência de honorários em mandado de segurança.",
+   "origem": "Fixações do Relator · integração da Ementa com a Ficha Única e o voto (25/11/2026)",
+   "autor": "",
+   "situacao": "incorporada",
+   "destino": "Diretrizes · Acórdão > Ementa; Roteiros > Roteiro-mestre"
+  }
+ ]
 }

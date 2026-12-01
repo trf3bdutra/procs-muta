@@ -631,8 +631,8 @@ $$('#x-sub button').forEach(function(b){b.addEventListener('click',function(){XS
 /* ===== Diretrizes em formato de manual: sumário à esquerda, capítulos numerados, busca e impressão ===== */
 var XM={q:''};
 /* ===== Diretrizes · quadro de entradas rápidas (apoio/diretrizes-rapidas.json): registra na hora o que o Desembargador fixar, antes de ganhar lugar no manual ===== */
-var RAP={vivo:null,tipo:'Padronização',txt:'',orig:'',filtro:'novas',grav:false};
-var RAP_TIPOS=['Padronização','Diretriz','Comando','Atualização'];
+var RAP={vivo:null,tipo:'Padronização',txt:'',orig:'',filtro:'todas',grav:false};
+var RAP_TIPOS=['Padronização','Diretriz','Comando','Atualização','Fixação'];
 function rapLista(){return (RAP.vivo||(ED&&ED.rapidas)||[]).slice().sort(function(a,b){return String(b.data||'').localeCompare(String(a.data||''))||String(b.id).localeCompare(String(a.id));});}
 function rapPode(){return !!(window.CMT_SITE&&window.CMT_ACESSO&&window.CMT_ACESSO().editor);}
 function rapJ(x){return JSON.stringify(x,function(k,v){return k.charAt(0)==='_'&&k!=='_topicos'&&k!=='_estrutura'?undefined:v;});}
@@ -643,7 +643,7 @@ function rapItem(r,pode,semInc){var inc=!semInc&&r.situacao==='incorporada';retu
 function rapHtml(nq,duas){
   var L=rapLista(),nov=L.filter(function(r){return r.situacao!=='incorporada';}).length,pode=rapPode();
   var V=L.filter(function(r){return (RAP.filtro==='todas'||(RAP.filtro==='novas'?r.situacao!=='incorporada':r.situacao==='incorporada'))&&(!nq||nz([r.tipo,r.texto,r.origem,r.destino].join(' ')).indexOf(nq)>=0);});
-  var h='<div class="rap-h"><div><h2>Entradas rápidas</h2><p>Diretrizes, comandos, atualizações e padronizações fixadas pelo Desembargador, registradas na hora; depois ganham lugar definitivo no manual, nos modelos ou nos parágrafos.</p></div>'+
+  var h='<div class="rap-h"><div><h2>Alterações e fixações recentes</h2><p>Atualizações, orientações, comandos e padronizações fixadas pelo Desembargador. Permanecem registradas em ordem cronológica e, quando incorporadas, apontam o capítulo das Diretrizes, o modelo ou o parágrafo correspondente.</p></div>'+
     (duas?'':'<div class="rap-f" role="group" aria-label="Filtrar entradas">'+[['novas','A incorporar ('+nov+')'],['incorp','Incorporadas'],['todas','Todas']].map(function(x){return '<button data-rapf="'+x[0]+'" aria-pressed="'+(RAP.filtro===x[0])+'">'+x[1]+'</button>';}).join('')+'</div>')+'</div>';
   if(pode)h+='<div class="rap-novo"><select data-raptipo aria-label="Tipo da entrada">'+RAP_TIPOS.map(function(t){return '<option'+(t===RAP.tipo?' selected':'')+'>'+t+'</option>';}).join('')+'</select>'+
     '<textarea data-raptxt rows="2" placeholder="Nova entrada: o que foi fixado, em uma ou duas frases (Ctrl+Enter salva)" aria-label="Texto da entrada">'+esc(RAP.txt)+'</textarea>'+
