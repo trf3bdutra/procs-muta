@@ -361,6 +361,22 @@ module.exports = async (req, res) => {
       for (const s of ss) { const it = (await itensSessao(s)).filter(x => passa(x, f)); porSessao[s] = it.length; it.slice(0, 40).forEach(x => amostra.push({ sessao: s, item: x.item, processo: x.cnj, assunto: x.assunto })); }
       return res.status(200).json({ total: Object.values(porSessao).reduce((a, b) => a + b, 0), porSessao, amostra: amostra.slice(0, 60) });
     }
+    /* controle das minutas da sessão (scripts/controle/minutas_controle.py): precedente do Relator, % literal, PJe e pendências */
+    if (q.controle) {
+      if (relator || consulta) return res.status(403).json({ erro: 'O controle das minutas fica só com a equipe.' });
+      if (!DATA.test(String(q.controle))) return res.status(400).json({ erro: 'sessão inválida' });
+      const { dados: ctl } = await L.lerJson('acervo/controle/minutas/' + q.controle + '.json').catch(nada);
+      return res.status(200).json(ctl || { sessao: String(q.controle), itens: [] });
+    }
+    /* texto do precedente do Relator usado como modelo, dividido nas partes da minuta (para o "Modelo × minuta") */
+    if (q.paradigma) {
+      if (relator || consulta) return res.status(403).json({ erro: 'Os modelos ficam só com a equipe.' });
+      const p = String(q.paradigma);
+      if (!/^\d{7}-\d{2}\.\d{4}$/.test(p)) return res.status(400).json({ erro: 'processo inválido' });
+      const { dados: par } = await L.lerJson('acervo/controle/paradigmas/' + p + '.json').catch(nada);
+      if (!par) return res.status(404).json({ erro: 'Texto do modelo não localizado.' });
+      return res.status(200).json(par);
+    }
     if (DECISOES.test(String(q.matriz || ''))) {
       const { dados: mxD } = await L.lerJson(caminhoMatriz(String(q.matriz))).catch(nada);
       return res.status(200).json({ id: String(q.matriz), matriz: mxD || null });
