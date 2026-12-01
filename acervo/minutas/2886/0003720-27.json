@@ -6,7 +6,7 @@
  "sessao": "2026-12-07",
  "item": "84",
  "padrao": "",
- "origem": "Revisão contra os autos em 30/11/2026: sentença de 19/07/2019 localizada nos volumes digitalizados (fls. 1872/1917), sem ID próprio",
+ "origem": "01/12/2026: frase de abertura do mérito com o texto literal do Muta (AI 5034588-49.2025, 14/04/2026). A tese (base de cálculo dos honorários fixada no título, adequação de ofício) não tem acórdão recente do Muta: sem paradigma; o voto transcreve julgados do próprio Muta de 2022-2023 (AI 5020269-81, AI 5031383-17, ApCiv 0004047-04).",
  "versoes": [
   {
    "id": "v1",
@@ -33,12 +33,19 @@
     "ementa": 16,
     "acordao": 1
    }
+  },
+  {
+   "id": "v3",
+   "rotulo": "Abertura literal do Muta · sem paradigma na tese (01/12/2026)",
+   "por": "Claude",
+   "em": "2026-12-01",
+   "origem": "01/12/2026: frase de abertura do mérito com o texto literal do Muta (AI 5034588-49.2025, 14/04/2026). A tese (base de cálculo dos honorários fixada no título, adequação de ofício) não tem acórdão recente do Muta: sem paradigma; o voto transcreve julgados do próprio Muta de 2022-2023 (AI 5020269-81, AI 5031383-17, ApCiv 0004047-04)."
   }
  ],
- "vigente": "v2",
- "rotulo": "Revisão de 30/11/2026",
+ "vigente": "v3",
+ "rotulo": "Abertura literal do Muta · sem paradigma na tese (01/12/2026)",
  "registrado_por": "Claude",
- "atualizado_em": "2026-11-30",
+ "atualizado_em": "2026-12-01",
  "edicoes_na_versao": 0,
  "secoes": {
   "relatorio": [
@@ -58,7 +65,7 @@
    "AI 5031383-17.2022.4.03.0000, Rel. Des. Fed. CARLOS MUTA, Intimação via sistema de 13/06/2023: “DIREITO PROCESSUAL CIVIL. AGRAVO DE INSTRUMENTO. CUMPRIMENTO DE SENTENÇA. COISA JULGADA. CONTADORIA JUDICIAL. VALOR SUPERIOR AO REQUERIDO PELO CREDOR. INEXISTÊNCIA DE JULGAMENTO ULTRA PETITA. PROVIMENTO. 1. Na fase de cumprimento é vedada alteração da coisa julgada, inexistindo julgamento ultra petita se, apesar de pleiteado pelo credor valor menor, apurar a contadoria judicial o direito a valor maior, demonstrando o auxiliar do Juízo a observância estrita do título judicial condenatório. 2. Agravo de instrumento provido.”",
    "AI 5020269-81.2022.4.03.0000, Rel. Des. Fed. CARLOS MUTA, Intimação via sistema de 12/10/2022: “DIREITO PROCESSUAL CIVIL. CUMPRIMENTO DE SENTENÇA. AUSÊNCIA DE IMPUGNAÇÃO COM A RESSALVA DE ENVIO DO CÁLCULO À CONTADORIA JUDICIAL PARA CONFERÊNCIA. TUTELA JUDICIAL À EXATA OBSERVÂNCIA DA COISA JULGADA NAS CIRCUNSTÂNCIAS ESPECÍFICAS DO CASO. PODER GERAL DE CAUTELA. 1. Embora intimada, a União não tenha impugnado o cálculo ofertado ao cumprimento do título judicial, requereu remessa dos autos à contadoria judicial para conferência, providência esta que, na especificidade do caso concreto, enseja acolhida, antes da expedição do precatório, a fim de tutelar corretamente a eficácia da coisa julgada, que não interessa exclusivamente às partes, mas igualmente ao Juízo. [...] 4. Agravo de instrumento provido.”",
    "No mérito, o título executivo judicial fixou expressamente a verba honorária “no importe de cinco por cento sobre o valor da causa”, na ação cautelar, e “no importe de 10% sobre o valor da causa”, na ação principal, critério legítimo no regime do artigo 20, §§ 3º e 4º, do CPC/1973, vigente à época, e não impugnado pela parte no momento oportuno.",
-   "Na liquidação e na execução é vedado discutir de novo a lide ou modificar a sentença que a julgou (artigo 509, § 4º, do CPC, correspondente ao artigo 610 do CPC/1973), de modo que a base de cálculo fixada no título não pode ser substituída, na fase executiva, pelo valor da condenação ou do proveito econômico, ainda que o valor atribuído à causa tenha sido estimativo. Eventual inconformismo com o critério adotado deveria ter sido deduzido por recurso na fase de conhecimento.",
+   "O cumprimento de sentença deve se dar nos exatos termos constantes do título executivo, não cabendo a sua modificação ou inovação, sob pena de violação à coisa julgada. Assim, nos termos do artigo 509, § 4º, do CPC (artigo 610 do CPC/1973), a base de cálculo fixada no título não pode ser substituída, na fase executiva, pelo valor da condenação ou do proveito econômico, ainda que o valor atribuído à causa tenha sido estimativo. Eventual inconformismo com o critério adotado deveria ter sido deduzido por recurso na fase de conhecimento.",
    "Não socorre ao apelante a Súmula Vinculante 47, que trata da natureza alimentar dos honorários e da forma de sua requisição, sem disciplinar a base de cálculo, nem os precedentes sobre a fixação da verba pelo artigo 85, § 2º, do CPC, relativos à fase de conhecimento, e não à execução de título que já a definiu. Tampouco a alegação de valor irrisório autoriza a alteração da coisa julgada, garantida a atualização monetária do valor da causa desde o ajuizamento (Súmula 14/STJ), como feito na sentença.",
    "Pela sucumbência recursal, cabe a condenação adicional do apelante (artigo 85, § 11, do CPC), no equivalente a 1%, a ser acrescido ao percentual fixado na sentença em favor dos procuradores do INSS.",
    "Ante o exposto, nego provimento à apelação, com majoração da verba honorária.",
