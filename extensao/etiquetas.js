@@ -10,7 +10,7 @@
   var N = function (v) { return S(v).normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase(); };
   function dias(d) { var m = /^(\d{4})-(\d{2})-(\d{2})/.exec(S(d)) || /^(\d{2})\/(\d{2})\/(\d{4})/.exec(S(d)); if (!m) return null;
     var t = m[1].length === 4 ? new Date(+m[1], m[2] - 1, +m[3]) : new Date(+m[3], m[2] - 1, +m[1]); return Math.max(0, Math.floor((Date.now() - t) / 864e5)); }
-  var CFG = { urgDias: 2, tarefaDias: 30, avisos: true, selos: true };
+  var CFG = { urgDias: 2, tarefaDias: 30, avisos: true, selos: true, alertaDias: 1 };
 
   /* campos derivados do resumo, usados pelas regras e pelos alertas */
   function preparar(r) {
@@ -75,7 +75,14 @@
     var E = function (v, c, k, d) { return { v: v, c: c || '', k: k, d: d == null ? r.dias : d, t: v + (c ? ' ' + c : '') }; };
     if (r.assinado) return E('Aguardando', 'publicação da decisão', 'ok', null);
     if (x.assinar || r.enviado) return E('Aguardando', 'assinatura do Relator', 'as', x.assinar && x.assinar.aguarda != null ? x.assinar.aguarda : null);
-    if (r.urgPend) return E('Aguardando', 'apreciação da ' + (/liminar/i.test(r.urg) ? 'liminar' : /suspensivo/i.test(r.urg) ? 'suspensividade' : 'urgência'), 'ur', r.urgDias);
+    if (r.urgPend) {
+      var oq = /liminar/i.test(r.urg) ? 'liminar' : /suspensivo/i.test(r.urg) ? 'suspensividade' : 'urgência';
+      /* 0.78.2 · alerta só para o urgente recém-chegado (pedido do gestor, 01/12/2026): chegada = data da urgência ou, sem ela, entrada na tarefa;
+         até CFG.alertaDias (1 = hoje ou ontem). Os demais ficam como "Urgência histórica · a verificar", com destaque discreto ('ur'). */
+      var dc = r.urgData ? r.urgDias : r.dias;
+      if (dc != null && dc <= (x.alertaDias != null ? x.alertaDias : CFG.alertaDias)) return E('Alerta', 'urgência atual (' + oq + ') · chegou ' + (dc === 0 ? 'hoje' : 'ontem'), 'al', null);
+      return E('Urgência histórica', 'a verificar (' + oq + ')', 'ur', r.urgDias);
+    }
     if (r.sobr) return E('Aguardando', 'julgamento do tema (sobrestado)', 'so');
     if (/aguardando|vista a abrir/.test(N(r.mpfSit))) return E('Aguardando', 'parecer do MPF', 'ag');
     if (/contrarraz/.test(pd)) return E('Aguardando', 'contrarrazões', 'ag');
