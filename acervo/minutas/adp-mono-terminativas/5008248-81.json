@@ -6,29 +6,27 @@
  "sessao": "",
  "item": "",
  "padrao": "",
- "origem": "Minuta em lote (30/11/2026) para lançamento no PJe, pedido do dutra",
+ "origem": "Refeita em 01/12/2026 (pedido do dutra) replicando o precedente do Relator: ApCiv 5001918-33.2021.4.03.6002, decisão monocrática de 30/07/2026 (homologação de desistência do recurso)",
  "secoes": {
   "relatorio": [
    "Vistos.",
    "Trata-se de apelação (ID 308709646) à sentença (ID 308709643) que denegou a segurança, em mandado de segurança impetrado para afastar a incidência da contribuição previdenciária patronal, do RAT e das contribuições destinadas a terceiros sobre a remuneração paga a aprendizes, com compensação do indébito.",
-   "Houve contrarrazões (ID 308709651), e o Ministério Público Federal deixou de opinar sobre o mérito, por ausência de interesse público a justificar sua intervenção (ID 308808574).",
-   "No curso da tramitação, as apelantes, por advogada com poderes especiais para desistir (ID 308709472), requereram a desistência do recurso, com fundamento no artigo 998 do CPC (ID 405593491)."
+   "No curso da tramitação, as apelantes requereram a desistência do recurso (ID 405593491)."
   ],
   "voto": [
    "DECIDO.",
-   "A desistência do recurso independe da anuência do recorrido ou dos litisconsortes (artigo 998, caput, do CPC) e foi manifestada por procuradora com poderes especiais para desistir, outorgados por substabelecimento (ID 308709472), não havendo óbice à sua homologação.",
-   "Ante o exposto, homologo o pedido de desistência do recurso, nos termos do artigo 998, c/c artigo 932, do CPC.",
+   "Homologo o pedido de desistência do recurso, nos termos do artigo 998 c/c artigo 932, do Código de Processo Civil.",
    "Publique-se. Intime-se.",
-   "Com o trânsito em julgado, baixem os autos ao Juízo de origem.",
+   "Com o trânsito em julgado, baixem-se os autos à origem.",
    "Campo Grande, data da assinatura."
   ],
   "ementa": [],
   "acordao": []
  },
- "vigente": "v1",
+ "vigente": "v2",
  "rotulo": "Decisão monocrática · homologa desistência da apelação (artigo 998 do CPC)",
  "registrado_por": "Bruno",
- "atualizado_em": "2026-11-30",
+ "atualizado_em": "2026-12-01",
  "edicoes_na_versao": "0",
  "versoes": [
   {
@@ -40,6 +38,19 @@
    "paragrafos": {
     "relatorio": 4,
     "voto": 6,
+    "ementa": 0,
+    "acordao": 0
+   }
+  },
+  {
+   "id": "v2",
+   "rotulo": "Decisão monocrática · homologa desistência da apelação (artigo 998 do CPC)",
+   "por": "Bruno",
+   "em": "2026-12-01",
+   "origem": "Refeita em 01/12/2026 (pedido do dutra) replicando o precedente do Relator: ApCiv 5001918-33.2021.4.03.6002, decisão monocrática de 30/07/2026 (homologação de desistência do recurso)",
+   "paragrafos": {
+    "relatorio": 3,
+    "voto": 5,
     "ementa": 0,
     "acordao": 0
    }

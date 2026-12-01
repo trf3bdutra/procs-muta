@@ -6,7 +6,7 @@
  "sessao": "",
  "item": "",
  "padrao": "",
- "origem": "Minuta em lote (30/11/2026) para lançamento no PJe, pedido do dutra",
+ "origem": "Refeita em 01/12/2026 (pedido do dutra) replicando o precedente do Relator: ApCiv 5002927-55.2020.4.03.6102, decisão monocrática de 14/10/2020 (renúncia à pretensão para adesão a transação, encargo legal e Súmula 168/TFR)",
  "secoes": {
   "relatorio": [
    "Vistos.",
@@ -16,10 +16,10 @@
   ],
   "voto": [
    "DECIDO.",
-   "A renúncia à pretensão formulada na ação independe da anuência da parte adversa e resulta na extinção do processo com resolução do mérito (artigo 487, III, c, do CPC), de modo a impedir a rediscussão da causa, sendo, no caso, condição para a adesão à transação extraordinária em que incluído o débito executado.",
-   "Na espécie, o pedido foi formulado por procurador habilitado, com poderes para desistir e renunciar (ID 378342183 e ID 378342184), sendo possível, portanto, o seu acolhimento.",
-   "Por sua vez, não são devidos honorários advocatícios pela renunciante, nos termos do artigo 90 do CPC, pois o encargo legal do Decreto-Lei 1.025/1969, incidente sobre os créditos das autarquias federais inscritos em dívida ativa (artigo 37-A, § 1º, da Lei 10.522/2002) e impugnado pela própria embargante na inicial, substitui, nas execuções fiscais, a condenação do executado em honorários advocatícios (Súmula 168/TFR).",
-   "Ante o exposto, homologo a renúncia à pretensão formulada na ação, decretando a extinção do processo, com resolução do mérito (artigo 487, III, c, do CPC), ficando prejudicada a apelação.",
+   "De fato, a adesão à transação extraordinária autorizada pela Lei 14.973/2024 (Portaria Normativa AGU 150/2024 e Edital de Transação 01/2024/PGF/AGU) está condicionada à renúncia à pretensão formulada nos embargos à execução fiscal em que discutido o débito incluído na transação (ID 312348701).",
+   "Independendo de anuência da parte adversa, a “renúncia à pretensão formulada na ação” resulta na extinção da ação com resolução do mérito (artigo 487, III, “c”, CPC), de modo a impedir a rediscussão da causa. Ademais, sendo efetuada por meio de procurador habilitado e com poderes para tanto, possível o acolhimento de tal pedido (ID 378342183 e ID 378342184).",
+   "Por sua vez, no caso concreto, não são devidos honorários advocatícios pelo renunciante, nos termos do artigo 90, CPC, tendo em vista que o encargo legal do Decreto-Lei 1.025/1969, incidente sobre os créditos das autarquias federais inscritos em dívida ativa (artigo 37-A, § 1º, da Lei 10.522/2002), substitui, nas execuções fiscais, a condenação do executado em honorários advocatícios, sendo vetusta a sua admissão no ordenamento legal (Súmula 168/TFR).",
+   "Ante o exposto, com esteio no artigo 932 do CPC, homologo a renúncia à pretensão formulada na ação, decretando a extinção do processo, com resolução do mérito (artigo 487, III, “c”, CPC), ficando prejudicada a apelação.",
    "Publique-se. Intime-se.",
    "Oportunamente, baixem os autos ao Juízo de origem.",
    "Campo Grande, data da assinatura."
@@ -27,10 +27,10 @@
   "ementa": [],
   "acordao": []
  },
- "vigente": "v1",
+ "vigente": "v2",
  "rotulo": "Decisão monocrática · homologa renúncia à pretensão (transação extraordinária) e julga prejudicada a apelação",
  "registrado_por": "Bruno",
- "atualizado_em": "2026-11-30",
+ "atualizado_em": "2026-12-01",
  "edicoes_na_versao": "0",
  "versoes": [
   {
@@ -39,6 +39,19 @@
    "por": "Bruno",
    "em": "2026-11-30",
    "origem": "",
+   "paragrafos": {
+    "relatorio": 4,
+    "voto": 8,
+    "ementa": 0,
+    "acordao": 0
+   }
+  },
+  {
+   "id": "v2",
+   "rotulo": "Decisão monocrática · homologa renúncia à pretensão (transação extraordinária) e julga prejudicada a apelação",
+   "por": "Bruno",
+   "em": "2026-12-01",
+   "origem": "Refeita em 01/12/2026 (pedido do dutra) replicando o precedente do Relator: ApCiv 5002927-55.2020.4.03.6102, decisão monocrática de 14/10/2020 (renúncia à pretensão para adesão a transação, encargo legal e Súmula 168/TFR)",
    "paragrafos": {
     "relatorio": 4,
     "voto": 8,
