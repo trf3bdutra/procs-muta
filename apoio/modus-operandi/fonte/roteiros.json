@@ -229,8 +229,16 @@
     },
     {
      "pos": "Ementa e acórdão",
+     "q": "Compatibilidade entre ficha, dispositivo, ementa e acórdão conferida?",
+     "o": "Confrontar os quatro elementos: a Ficha/Prontuário registra a solução e os dados do caso; o dispositivo traduz a solução do voto; a ementa reproduz o caso, as questões, a ratio decidendi e o resultado do voto; o acórdão/proclamação espelha o dispositivo. Conferir resultado, extensão do provimento, comandos, honorários e consectários. A checagem automática de estrutura e alertas não substitui a revisão material.",
+     "f": "",
+     "fn": "Conformidade integrada do Gerador e do Corretor",
+     "e": true
+    },
+    {
+     "pos": "Ementa e acórdão",
      "q": "Acórdão espelha o dispositivo?",
-     "o": "O resultado reproduz literalmente o dispositivo do voto, com a pessoa verbal ajustada (\"nego\" → \"negou\").",
+     "o": "O resultado do acórdão reproduz o dispositivo do voto, com ajuste apenas da pessoa verbal (“nego” → “negou”). Conferir também se a ementa espelha os fundamentos e o resultado do voto e se todos coincidem com a solução e os dados registrados na Ficha/Prontuário.",
      "e": false,
      "f": "Vistos e relatados estes autos em que são partes as acima indicadas, a Turma Regional de Mato Grosso do Sul, por unanimidade, [RESULTADO], nos termos do relatório e voto que ficam fazendo parte integrante do presente julgado.",
      "fn": "Guia de Conformidade"
