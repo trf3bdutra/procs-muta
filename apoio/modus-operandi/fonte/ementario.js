@@ -632,23 +632,42 @@ $$('#x-sub button').forEach(function(b){b.addEventListener('click',function(){XS
 /* ===== Diretrizes em formato de manual: sumário à esquerda, capítulos numerados, busca e impressão ===== */
 var XM={q:''};
 /* ===== Diretrizes · quadro de entradas rápidas (apoio/diretrizes-rapidas.json): registra na hora o que o Desembargador fixar, antes de ganhar lugar no manual ===== */
-var RAP={vivo:null,tipo:'Padronização',txt:'',orig:'',filtro:'todas',grav:false};
-var RAP_TIPOS=['Padronização','Diretriz','Comando','Atualização','Fixação'];
+/* Novidades e definições (01/12/2026): cada entrada aponta o tópico das Diretrizes (topico = id do .mn-sec); pendente, aparece em caixa
+   destacada dentro do tópico; incorporada, vira nota "Atualizado em". Indicador de novidades desde a última visita (localStorage, por leitor). */
+var RAP={vivo:null,tipo:'Nova definição',txt:'',orig:'',top:'',filtro:'todas',grav:false};
+var RAP_TIPOS=['Nova definição','Mudança de padrão','Novo paradigma','Correção do Relator','Aviso'];
+var RAP_VISTO_K='cmt-rap-visto';
+function rapVisto(){try{return localStorage.getItem(RAP_VISTO_K)||'';}catch(e){return '';}}
+function rapMarcaVisto(){try{localStorage.setItem(RAP_VISTO_K,new Date().toISOString());}catch(e){}}
+function rapQuando(r){return String(r.criado||r.data||'');}
+function rapNovos(){var v=rapVisto();return rapLista().filter(function(r){var q=rapQuando(r);return !v||q>v.slice(0,q.length);});}
+/* tópicos das Diretrizes, lidos do manual embutido: [{id,num,rot}] */
+var RAP_TOP=null;
+function rapTopicos(){if(RAP_TOP)return RAP_TOP;RAP_TOP=[];var src=document.getElementById('dir-manual');if(!src)return RAP_TOP;
+  try{var H=JSON.parse(src.textContent),D=new DOMParser().parseFromString(H,'text/html');
+    [].forEach.call(D.querySelectorAll('section.mn-cap[data-aba="manual"]'),function(c){var h2=c.querySelector('h2'),cap=h2?h2.textContent.replace(/^\s*([0-9A-Z]+)\s*/,'$1 · ').trim():'';
+      if(c.id&&c.id!=='mn-rap')RAP_TOP.push({id:c.id,num:'',rot:cap});
+      [].forEach.call(c.querySelectorAll('.mn-sec[id]'),function(x){var h3=x.querySelector('h3');if(!h3)return;var n=h3.querySelector('.h3n');
+        RAP_TOP.push({id:x.id,num:n?n.textContent.trim():'',rot:h3.textContent.replace(n?n.textContent:'','').trim()});});});}catch(e){}
+  return RAP_TOP;}
+function rapTopRot(id){var t=rapTopicos().filter(function(x){return x.id===id;})[0];return t?(t.num?t.num+' ':'')+t.rot:'';}
+function rapTopSel(){return '<select data-raptop aria-label="Tópico das Diretrizes"><option value="">Tópico das Diretrizes (opcional)</option>'+rapTopicos().map(function(t){return '<option value="'+esc(t.id)+'"'+(t.id===RAP.top?' selected':'')+'>'+esc(t.num?t.num+' · '+t.rot:t.rot)+'</option>';}).join('')+'</select>';}
 function rapLista(){return (RAP.vivo||(ED&&ED.rapidas)||[]).slice().sort(function(a,b){return String(b.data||'').localeCompare(String(a.data||''))||String(b.id).localeCompare(String(a.id));});}
 function rapPode(){return !!(window.CMT_SITE&&window.CMT_ACESSO&&window.CMT_ACESSO().editor);}
 function rapJ(x){return JSON.stringify(x,function(k,v){return k.charAt(0)==='_'&&k!=='_topicos'&&k!=='_estrutura'?undefined:v;});}
 function rapData(d){var m=/^(\d{4})-(\d{2})-(\d{2})/.exec(d||'');return m?m[3]+'/'+m[2]+'/'+m[1]:esc(d||'');}
-function rapItem(r,pode,semInc){var inc=!semInc&&r.situacao==='incorporada';return '<li class="'+(inc?'inc':'')+'"><div class="rap-m"><span class="rap-t">'+esc(r.tipo||'Entrada')+'</span><span>'+rapData(r.data)+'</span>'+(r.autor?'<span>'+esc(r.autor)+'</span>':'')+(inc?'<span class="rap-ok">incorporada'+(r.destino?' em '+esc(r.destino):'')+'</span>':'')+'</div>'+
+function rapItem(r,pode,semInc,novo){var inc=!semInc&&r.situacao==='incorporada',tr=r.topico?rapTopRot(r.topico):'';return '<li class="'+(inc?'inc':'')+(novo?' novo':'')+'"><div class="rap-m">'+(novo?'<span class="rap-nv">novo</span>':'')+'<span class="rap-t">'+esc(r.tipo||'Entrada')+'</span><span>'+rapData(r.data)+'</span>'+(r.autor?'<span>'+esc(r.autor)+'</span>':'')+(inc?'<span class="rap-ok">incorporada'+(r.destino?' em '+esc(r.destino):'')+'</span>':'<span class="rap-pd">pendente</span>')+'</div>'+
       '<p>'+xFm(r.texto||'')+'</p>'+(r.origem?'<p class="rap-o">Origem: '+esc(r.origem)+'</p>':'')+
+      (r.topico?'<p class="rap-o"><a href="#'+esc(r.topico)+'" data-mngo="'+esc(r.topico.replace(/^mn-/,''))+'">Ir ao tópico'+(tr?': '+esc(tr):'')+' →</a></p>':'')+
       (pode?'<div class="rap-a">'+(semInc?'':inc?'<button class="e-mini" data-rapsit="'+esc(r.id)+'">Voltar para “a incorporar”</button>':'<button class="e-mini" data-rapinc="'+esc(r.id)+'">Marcar como incorporada</button>')+'<button class="e-mini" data-rapdel="'+esc(r.id)+'">Excluir</button></div>':'')+'</li>';}
 function rapHtml(nq,duas){
-  var L=rapLista(),nov=L.filter(function(r){return r.situacao!=='incorporada';}).length,pode=rapPode();
+  var L=rapLista(),nov=L.filter(function(r){return r.situacao!=='incorporada';}).length,pode=rapPode(),NV=rapNovos().map(function(r){return r.id;});
   var V=L.filter(function(r){return (RAP.filtro==='todas'||(RAP.filtro==='novas'?r.situacao!=='incorporada':r.situacao==='incorporada'))&&(!nq||nz([r.tipo,r.texto,r.origem,r.destino].join(' ')).indexOf(nq)>=0);});
-  var h='<div class="rap-h"><div><h2>Alterações e fixações recentes</h2><p>Atualizações, orientações, comandos e padronizações fixadas pelo Desembargador. Permanecem registradas em ordem cronológica e, quando incorporadas, apontam o capítulo das Diretrizes, o modelo ou o parágrafo correspondente.</p></div>'+
-    (duas?'':'<div class="rap-f" role="group" aria-label="Filtrar entradas">'+[['novas','A incorporar ('+nov+')'],['incorp','Incorporadas'],['todas','Todas']].map(function(x){return '<button data-rapf="'+x[0]+'" aria-pressed="'+(RAP.filtro===x[0])+'">'+x[1]+'</button>';}).join('')+'</div>')+'</div>';
+  var h='<div class="rap-h"><div><h2>Novidades e definições'+(NV.length?' <span class="rap-nn" title="Desde a sua última visita">'+NV.length+' nova'+(NV.length>1?'s':'')+'</span>':'')+'</h2><p>Definições, mudanças de padrão, novos paradigmas e correções do Relator. Pendentes, aparecem em destaque dentro do tópico das Diretrizes; incorporadas, ficam como nota “Atualizado em” e seguem registradas aqui.</p></div>'+
+    (duas?'':'<div class="rap-f" role="group" aria-label="Filtrar entradas">'+[['novas','Pendentes ('+nov+')'],['incorp','Incorporadas'],['todas','Todas']].map(function(x){return '<button data-rapf="'+x[0]+'" aria-pressed="'+(RAP.filtro===x[0])+'">'+x[1]+'</button>';}).join('')+'</div>')+'</div>';
   if(pode)h+='<div class="rap-novo"><select data-raptipo aria-label="Tipo da entrada">'+RAP_TIPOS.map(function(t){return '<option'+(t===RAP.tipo?' selected':'')+'>'+t+'</option>';}).join('')+'</select>'+
     '<textarea data-raptxt rows="2" placeholder="Nova entrada: o que foi fixado, em uma ou duas frases (Ctrl+Enter salva)" aria-label="Texto da entrada">'+esc(RAP.txt)+'</textarea>'+
-    '<input data-raporig placeholder="Origem (opcional): processo, reunião, despacho…" value="'+esc(RAP.orig)+'" aria-label="Origem">'+
+    '<input data-raporig placeholder="Origem (opcional): processo, reunião, despacho…" value="'+esc(RAP.orig)+'" aria-label="Origem">'+rapTopSel()+
     '<button class="btn" data-rapadd'+(RAP.grav?' disabled':'')+'>'+(RAP.grav?'Gravando…':'Registrar')+'</button></div>';
   else h+='<p class="rap-ro">'+(window.CMT_SITE?'Leitura. Quem registra, incorpora e exclui entradas é o perfil Editor.':'Aberto como arquivo: o registro de entradas funciona no site do gabinete, para o perfil Editor.')+'</p>';
   /* duas=true (aba do editor): o registro à esquerda e a lista de entradas ao lado, sem a separação incorporar/incorporada */
@@ -656,16 +675,16 @@ function rapHtml(nq,duas){
     var bq='<div class="lp-tq rap-tq"><input type="search" id="rap-q" value="'+esc(RAP.q||'')+'" placeholder="Buscar nas entradas" aria-label="Buscar nas entradas">'+(T.length!==L.length?'<small>'+T.length+' de '+L.length+'</small>':'')+'</div>';
     var fm=pode?'<div class="rap-novo rap-fm">'+bq+'<p class="rap-fk">Nova entrada</p><div class="rap-l1"><select data-raptipo aria-label="Tipo da entrada">'+RAP_TIPOS.map(function(t){return '<option'+(t===RAP.tipo?' selected':'')+'>'+t+'</option>';}).join('')+'</select><button class="rap-reg" data-rapadd'+(RAP.grav?' disabled':'')+'>'+(RAP.grav?'Gravando…':'Registrar')+'</button></div>'+
       '<textarea data-raptxt rows="3" placeholder="O que foi fixado, em uma ou duas frases (Ctrl+Enter salva)" aria-label="Texto da entrada">'+esc(RAP.txt)+'</textarea>'+
-      '<input data-raporig placeholder="Origem (opcional): processo, reunião, despacho…" value="'+esc(RAP.orig)+'" aria-label="Origem"></div>'
+      '<input data-raporig placeholder="Origem (opcional): processo, reunião, despacho…" value="'+esc(RAP.orig)+'" aria-label="Origem">'+rapTopSel()+'</div>'
       :'<div class="rap-fm">'+bq+'<p class="rap-fk">Nova entrada</p><p class="rap-ro">'+(window.CMT_SITE?'Leitura. Quem registra e exclui entradas é o perfil Editor.':'Aberto como arquivo: o registro funciona no site do gabinete, para o perfil Editor.')+'</p></div>';
     var X='<svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>';
     /* mesmo desenho das leituras de Parágrafos e Peças: cabeçalho com sobretítulo, título serifado e texto corrido */
-    return '<div class="lp-ler rap-lp"><header class="lp-hd"><p class="mn-k">Compendium · editor do Desembargador</p><h1>Entradas rápidas</h1><p class="lp-sub" title="Diretrizes, comandos, atualizações e padronizações fixadas pelo Desembargador, registradas na hora.">Fixadas pelo Desembargador, registradas na hora.</p></header>'+
+    return '<div class="lp-ler rap-lp"><header class="lp-hd"><p class="mn-k">Compendium · editor do Desembargador</p><h1>Novidades e definições</h1><p class="lp-sub" title="Diretrizes, comandos, atualizações e padronizações fixadas pelo Desembargador, registradas na hora.">Fixadas pelo Desembargador, registradas na hora.</p></header>'+
       '<div class="lp-grid rap-g">'+fm+'<div class="lp-doc"><h2>Entradas<small>'+T.length+'</small></h2>'+
       (T.length?T.map(function(r){return '<div class="lp-c mn-ed rap-e"><p class="lp-m">'+esc(r.tipo||'Entrada')+' · '+rapData(r.data)+(r.autor?' · '+esc(r.autor):'')+'</p><div class="lp-t"><p>'+xFm(r.texto||'')+'</p></div>'+(r.origem?'<p class="lp-u"><b>Origem</b>'+esc(r.origem)+'</p>':'')+
         (pode?'<button type="button" class="mn-pen rap-del" data-rapdel="'+esc(r.id)+'" title="Excluir a entrada" aria-label="Excluir a entrada">'+X+'</button>':'')+'</div>';}).join('')
        :'<p class="lp-sub">'+(L.length?'Nenhuma entrada com esta busca.':'Nenhuma entrada ainda.')+'</p>')+'</div></div></div>';}
-  h+=V.length?'<ol class="rap-l">'+V.map(function(r){return rapItem(r,pode);}).join('')+'</ol>'
+  h+=V.length?'<ol class="rap-l">'+V.map(function(r){return rapItem(r,pode,false,NV.indexOf(r.id)>=0);}).join('')+'</ol>'
     :'<p class="rap-v">'+(L.length?'Nenhuma entrada neste filtro.':'Nenhuma entrada ainda.')+'</p>';
   return h;}
 function rapGrava(ops,msg,ok){RAP.grav=true;xManual();
@@ -673,14 +692,41 @@ function rapGrava(ops,msg,ok){RAP.grav=true;xManual();
   .then(function(r){return r.json().catch(function(){return {};}).then(function(j){if(!r.ok)throw new Error(j.erro||('HTTP '+r.status));return j;});})
   .then(function(){RAP.grav=false;ok();xManual();toast('Gravado nas Diretrizes');})
   .catch(function(e){RAP.grav=false;xManual();toast('Não foi possível gravar: '+e.message);});}
-function rapCarrega(){if(!window.CMT_SITE)return;fetch('/api/rapidas',{credentials:'same-origin',cache:'no-store'}).then(function(r){if(!r.ok)throw 0;return r.json();}).then(function(j){RAP.vivo=j.registros||[];if(!$('#v-dir').hidden)xManual();}).catch(function(){});}
+function rapCarrega(){if(!window.CMT_SITE)return;fetch('/api/rapidas',{credentials:'same-origin',cache:'no-store'}).then(function(r){if(!r.ok)throw 0;return r.json();}).then(function(j){RAP.vivo=j.registros||[];rapIndicador();if(!$('#v-dir').hidden)xManual();}).catch(function(){});}
+setTimeout(rapIndicador,300);
 document.addEventListener('cmt-acesso',function(){rapCarrega();if(!$('#v-dir').hidden&&ED)xManual();});
 function rapAcha(id){return (RAP.vivo||(ED&&ED.rapidas)||[]).filter(function(r){return r.id===id;})[0];}
 function rapBase(){if(!RAP.vivo)RAP.vivo=((ED&&ED.rapidas)||[]).slice();return RAP.vivo;}
 function rapNovo(){var t=RAP.txt.trim();if(!t){toast('Escreva a entrada');return;}var A=window.CMT_ACESSO?window.CMT_ACESSO():{};
   var d=new Date(),id='rap-'+d.toISOString().slice(0,10).replace(/-/g,'')+'-'+d.getTime().toString(36).slice(-5);
-  var rec={id:id,data:d.toISOString().slice(0,10),tipo:RAP.tipo,texto:t,origem:RAP.orig.trim(),autor:A.usuario||'',situacao:'nova',destino:''};
-  rapGrava([{op:'set',id:id,rec:rec,orig:'__novo__',idx:0}],'Diretrizes: entrada rápida ('+RAP.tipo.toLowerCase()+')',function(){rapBase().unshift(rec);RAP.txt='';RAP.orig='';});}
+  var rec={id:id,data:d.toISOString().slice(0,10),criado:d.toISOString(),tipo:RAP.tipo,texto:t,origem:RAP.orig.trim(),topico:RAP.top||'',autor:A.usuario||'',situacao:'nova',destino:''};
+  rapGrava([{op:'set',id:id,rec:rec,orig:'__novo__',idx:0}],'Diretrizes: novidade ('+RAP.tipo.toLowerCase()+')',function(){rapBase().unshift(rec);RAP.txt='';RAP.orig='';RAP.top='';});}
+/* caixas das novidades dentro dos tópicos das Diretrizes (documento do iframe); pendente em destaque, incorporada como nota */
+function rapNosTopicos(D){if(!D)return;[].forEach.call(D.querySelectorAll('.rap-box'),function(b){b.remove();});
+  rapLista().slice().reverse().forEach(function(r){if(!r.topico)return;var s=D.getElementById(r.topico);if(!s)return;
+    var h=s.querySelector('h3,h2'),b=D.createElement('div'),inc=r.situacao==='incorporada';b.className='rap-box'+(inc?' inc':'');
+    b.innerHTML=inc?'<span class="rb-k">Atualizado em '+rapData(r.data)+'</span> '+esc(r.tipo||'')+(r.origem?' · '+esc(r.origem):'')
+      :'<p class="rb-k">'+esc(r.tipo||'Novidade')+' · '+rapData(r.data)+' · pendente de incorporação</p><p>'+xFm(r.texto||'')+'</p>'+(r.origem?'<p class="rb-o">Origem: '+esc(r.origem)+'</p>':'');
+    if(h&&h.parentNode===s)s.insertBefore(b,h.nextSibling);else s.insertBefore(b,s.firstChild);});
+  /* faixa no topo do manual: novas desde a última visita e pendentes, com a mais recente e atalho para a fila do painel */
+  var fx=D.getElementById('rap-faixa');if(fx)fx.remove();
+  var L=rapLista(),NV=rapNovos(),PD=L.filter(function(r){return r.situacao!=='incorporada';}),u=NV[0]||PD[0],doc=D.querySelector('.mn-doc');
+  if(u&&doc){fx=D.createElement('div');fx.id='rap-faixa';fx.setAttribute('role','status');
+    fx.innerHTML='<b>Novidades</b>'+(NV.length?'<span class="rf-n">'+NV.length+' nova'+(NV.length>1?'s':'')+'</span>':'')+(PD.length?'<span class="rf-p">'+PD.length+' pendente'+(PD.length>1?'s':'')+'</span>':'')+
+      '<span class="rf-t">'+esc(u.tipo||'Novidade')+' · '+rapData(u.data)+': '+esc(String(u.texto||'').replace(/\s+/g,' ').slice(0,140))+(String(u.texto||'').length>140?'…':'')+'</span>'+
+      (u.topico?'<a href="#'+esc(u.topico)+'" data-mngo="'+esc(u.topico.replace(/^mn-/,''))+'">Ir ao tópico</a>':'')+'<button type="button" data-rapver>Ver a fila</button>';
+    doc.insertBefore(fx,doc.firstChild);}
+  if(!D.__rapver){D.__rapver=1;D.addEventListener('click',function(e){if(!e.target.closest||!e.target.closest('[data-rapver]'))return;var R=D.getElementById('mn-rap');if(!R)return;R.scrollTop=0;R.classList.add('rap-flash');setTimeout(function(){R.classList.remove('rap-flash');},1200);if(D.defaultView.innerWidth<=980)R.scrollIntoView({behavior:'smooth',block:'start'});});}
+  if(!D.getElementById('rap-box-css')){var st=D.createElement('style');st.id='rap-box-css';
+    st.textContent='.rap-box{margin:10px 0 14px;padding:10px 12px;border:1px solid #d9c49a;border-left:4px solid #a57829;background:#fbf5e6;border-radius:6px;font-size:13px;line-height:1.5}.rap-box p{margin:3px 0}.rap-box .rb-k{font:600 10.5px var(--sans,Inter,sans-serif);letter-spacing:.06em;text-transform:uppercase;color:#805b18}.rap-box .rb-o{font-size:12px;color:#6b6b6b}.rap-box.inc{background:transparent;border:0;border-left:3px solid #d8d3c6;padding:2px 10px;font-size:11.5px;color:#6b6b6b}.rap-box.inc .rb-k{font-size:10px}html[data-theme=dark] .rap-box{background:#1e3747;border-color:#6b5a32;border-left-color:#e6c27a;color:#ebeff1}html[data-theme=dark] .rap-box .rb-k{color:#e6c27a}html[data-theme=dark] .rap-box.inc{background:transparent;color:#aab4ba}'
+      +'#mn-rap .rap-nv,#mn-rap .rap-nn{background:#a57829;color:#fff;border-radius:9px;padding:0 6px;font:700 10px var(--sans,Inter,sans-serif);text-transform:none;letter-spacing:0}#mn-rap .rap-nn{vertical-align:2px;margin-left:6px}#mn-rap li.novo{border-left:3px solid #a57829;padding-left:8px}#mn-rap .rap-pd{color:#a5492a}#mn-rap .rap-o a{color:inherit;text-decoration:underline}'
+      +'#rap-faixa{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;margin:0 0 16px;padding:8px 12px;border:1px solid #d9c49a;border-left:4px solid #a57829;background:#fbf5e6;font-size:12.5px;line-height:1.45}#rap-faixa b{font:700 10.5px var(--sans,Inter,sans-serif);letter-spacing:.08em;text-transform:uppercase;color:#805b18}#rap-faixa .rf-n,#rap-faixa .rf-p{font:700 10px var(--sans,Inter,sans-serif);border-radius:9px;padding:1px 7px;background:#a57829;color:#fff}#rap-faixa .rf-p{background:transparent;color:#a5492a;border:1px solid #e0b9a8}#rap-faixa .rf-t{flex:1 1 260px;min-width:0}#rap-faixa a,#rap-faixa button{font:600 11.5px var(--sans,Inter,sans-serif);color:#235a55;background:none;border:0;padding:0;cursor:pointer;text-decoration:underline}html[data-theme=dark] #rap-faixa{background:#1e3747;border-color:#6b5a32;border-left-color:#e6c27a;color:#ebeff1}html[data-theme=dark] #rap-faixa b{color:#e6c27a}html[data-theme=dark] #rap-faixa a,html[data-theme=dark] #rap-faixa button{color:#6eba8a}'
+      +'#mn-rap{transition:transform .12s ease-out,box-shadow .3s}#mn-rap.rap-flash{box-shadow:0 0 0 3px #a57829}@media print{#rap-faixa,.rap-box:not(.inc){display:none!important}}';
+    (D.head||D.documentElement).appendChild(st);}}
+/* número de novidades no botão Diretrizes da navegação */
+function rapIndicador(){var b=document.querySelector('#cmp-nav .cn-b[data-cn="dir"]');if(!b)return;var n=rapNovos().length,i=b.querySelector('.rap-cnt');
+  if(!n){if(i)i.remove();return;}if(!i){i=document.createElement('span');i.className='rap-cnt';i.style.cssText='margin-left:6px;background:#a57829;color:#fff;border-radius:9px;padding:0 6px;font:700 10px/16px var(--sans,Inter,sans-serif)';b.appendChild(i);}
+  i.textContent=n;i.title=n+' novidade'+(n>1?'s':'')+' nas Diretrizes desde a sua última visita';}
 function rapMuda(id,fn,msg){var r=rapAcha(id);if(!r)return;var o=rapJ(r),n=JSON.parse(o);if(fn(n)===false)return;
   rapGrava([{op:'set',id:id,rec:n,orig:o,idx:0}],msg,function(){var L=rapBase();var i=L.indexOf(rapAcha(id));if(i>=0)L[i]=n;});}
 /* manual gerado das diretrizes (dados): no editor, é o que se edita no lugar; no Compendium vale o manual de redação de editorial_d.js */
@@ -749,12 +795,12 @@ $('#x-man').addEventListener('click',function(e){var b=e.target.closest('[data-r
   if(b.hasAttribute('data-rapf')){RAP.filtro=b.getAttribute('data-rapf');xManual();return;}
   if(b.hasAttribute('data-rapadd')){rapNovo();return;}
   var id=b.getAttribute('data-rapinc')||b.getAttribute('data-rapsit')||b.getAttribute('data-rapdel');
-  if(b.hasAttribute('data-rapinc')){var dst=window.prompt('Onde foi incorporada? (ex.: Manual · Vocabulário, modelo, parágrafo)','');if(dst===null)return;rapMuda(id,function(n){n.situacao='incorporada';n.destino=dst.trim();},'Diretrizes: entrada rápida incorporada');return;}
-  if(b.hasAttribute('data-rapsit')){rapMuda(id,function(n){n.situacao='nova';n.destino='';},'Diretrizes: entrada rápida reaberta');return;}
+  if(b.hasAttribute('data-rapinc')){var r0=rapAcha(id),dst=window.prompt('Onde foi incorporada? (tópico das Diretrizes, modelo ou parágrafo)',r0&&r0.topico?rapTopRot(r0.topico):'');if(dst===null)return;rapMuda(id,function(n){n.situacao='incorporada';n.destino=dst.trim();},'Diretrizes: novidade incorporada');return;}
+  if(b.hasAttribute('data-rapsit')){rapMuda(id,function(n){n.situacao='nova';n.destino='';},'Diretrizes: novidade reaberta');return;}
   if(b.hasAttribute('data-rapdel')){if(!window.confirm('Excluir esta entrada rápida?'))return;var r=rapAcha(id);if(!r)return;
     rapGrava([{op:'del',id:id,orig:rapJ(r)}],'Diretrizes: entrada rápida excluída',function(){var L=rapBase();L.splice(L.indexOf(rapAcha(id)),1);});}});
 $('#x-man').addEventListener('input',function(e){if(e.target.matches('[data-raptxt]')){RAP.txt=e.target.value;return;}if(e.target.matches('[data-raporig]')){RAP.orig=e.target.value;return;}});
-$('#x-man').addEventListener('change',function(e){if(e.target.matches('[data-raptipo]'))RAP.tipo=e.target.value;});
+$('#x-man').addEventListener('change',function(e){if(e.target.matches('[data-raptipo]'))RAP.tipo=e.target.value;if(e.target.matches('[data-raptop]'))RAP.top=e.target.value;});
 $('#x-man').addEventListener('keydown',function(e){if(e.target.matches('[data-raptxt]')&&(e.ctrlKey||e.metaKey)&&e.key==='Enter'){e.preventDefault();rapNovo();}});
 $('#x-man').addEventListener('input',function(e){if(e.target.id!=='mn-q')return;clearTimeout(xManual._t);var v=e.target.value;xManual._t=setTimeout(function(){XM.q=v.trim();xManual();},180);});
 var MN_PRINT='body{font-family:Georgia,serif;font-size:11pt;color:#111;max-width:17cm;margin:1.5cm auto}h1{font-size:20pt;margin:0}h2{font-size:14pt;border-bottom:1px solid #999;padding-bottom:3pt;margin-top:18pt}h2 span{margin-right:8pt}h3{font-size:11.5pt;margin:12pt 0 4pt}h4{margin:8pt 0 2pt;font-size:10.5pt}.mn-bar{display:none}table{border-collapse:collapse;width:100%;font-size:9.5pt}td,th{border:1px solid #bbb;padding:3pt 5pt;vertical-align:top;text-align:left}.xlb{font:700 7.5pt sans-serif;text-transform:uppercase;margin-right:5pt}.xlb.ok,.ok{color:#2f6b3c}.xlb.no,.no{color:#9a3d2e}.meta,.mn-obs{color:#555;font-size:9.5pt}p{margin:3pt 0}';
