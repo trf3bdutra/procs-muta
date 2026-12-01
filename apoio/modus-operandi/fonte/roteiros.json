@@ -38,7 +38,7 @@
     {
      "pos": "Relatório",
      "q": "Razões recursais enumeradas e atribuídas à parte?",
-     "o": "Um parágrafo por recurso, sem conectivo entre recursos sucessivos; enumeração (1) …; (2) …; e (3) …, com orações no infinitivo; pedido no último item ou em \"pelo que requereu\" — nunca nas duas posições. Sem adjetivação nem apreciação da prova.",
+     "o": "Um parágrafo por recurso, sem conectivo entre recursos sucessivos; enumeração (1) …; (2) …; e (3) …, com orações no infinitivo; pedido no último item ou em \"pelo que requereu\" — nunca nas duas posições. Sem adjetivação nem apreciação da prova. Relatar todos os argumentos específicos efetivamente apresentados pela parte, e não apenas os títulos dos capítulos. Individualizar cada fundamento (ex.: especialidade inadequada do perito e quesitos A, B e C não respondidos); condensar repetições e reunir fundamentos conexos sem omitir conteúdo nem criar argumento inexistente. Nas peças-modelo do INSS, excluir alegações genéricas sem relação com o caso concreto.",
      "e": true,
      "f": "Apelou [a União / a parte autora] (ID [ID]), alegando, em suma, que: (1) [ALEGAÇÃO]; (2) [ALEGAÇÃO]; e (3) [ALEGAÇÃO].",
      "fn": "Manual CMT"
@@ -118,7 +118,7 @@
     {
      "pos": "Moldura jurídica",
      "q": "Precedente qualificado localizado, transcrito e conferido?",
-     "o": "Tema, súmula, IRDR ou IAC aplicável: transcrever a tese, não apenas o número; conferir redação vigente, modulação e data. Hierarquia: Supremo Tribunal Federal → Superior Tribunal de Justiça → TRF-3. Precedente da TNU é vedado.",
+     "o": "Tema, súmula, IRDR ou IAC aplicável: transcrever a tese, não apenas o número; conferir redação vigente, modulação e data. Hierarquia: Supremo Tribunal Federal → Superior Tribunal de Justiça → TRF-3. Precedente da TNU é vedado. Priorizar julgados do STF, STJ e TRF3; subsidiariamente, outros TRFs. Não citar diretamente jurisprudência, Temas ou Súmulas da TNU, inclusive em especialidade. Se não houver precedente pertinente nas Cortes Superiores, procurar julgado do TRF3 que adote o entendimento pertinente e citar o julgado do TRF3, sem ocultar precedente obrigatório aplicável.",
      "e": true,
      "f": "",
      "fn": ""
@@ -142,7 +142,7 @@
     {
      "pos": "Aplicação ao caso",
      "q": "Cada alegação recursal enfrentada, sem rejeição genérica?",
-     "o": "Argumento capaz de infirmar a conclusão exige resposta (artigo 489, § 1º, IV, do CPC). Responder ponto a ponto com fórmula adversativa ou concessiva: \"Contrariamente ao sustentado\", \"Nem se alegue que\", \"Ainda que\".",
+     "o": "Argumento capaz de infirmar a conclusão exige resposta (artigo 489, § 1º, IV, do CPC). Responder ponto a ponto com fórmula adversativa ou concessiva: \"Contrariamente ao sustentado\", \"Nem se alegue que\", \"Ainda que\". Enfrentar todos os argumentos específicos do relatório, inclusive os menos relevantes, com profundidade proporcional à importância de cada um; explicar por que cada argumento altera ou não a conclusão. Conferir a correspondência em ambos os sentidos: questões recursais enfrentadas no voto devem estar no relatório, ressalvadas questões cognoscíveis de ofício e observado o contraditório. Trata-se de padrão interno mais rigoroso que o mínimo do artigo 489, § 1º, IV, do CPC.",
      "e": true,
      "f": "",
      "fn": ""
@@ -478,7 +478,7 @@
     {
      "pos": "Admissibilidade",
      "q": "A sentença está sujeita ao reexame?",
-     "o": "Hipóteses e dispensas do artigo 496 do CPC (valor, súmula, repetitivo, orientação administrativa). Previdenciário com condenação aferível por simples cálculo abaixo do limite do § 3º, I: remessa dispensada (Tema 1.081/STJ).",
+     "o": "Hipóteses e dispensas do artigo 496 do CPC (valor, súmula, repetitivo, orientação administrativa). Previdenciário com condenação aferível por simples cálculo abaixo do limite do § 3º, I: remessa dispensada (Tema 1.081/STJ). Em votos previdenciários, mencionar reexame necessário no relatório somente se a sentença foi submetida a ele ou se o INSS impugnou a dispensa (como argumento recursal). Se não houve submissão nem insurgência do INSS, não afastar novamente no voto. Se submetida, examinar e afastar pelo valor da condenação conforme orientação do relator, demonstrando o cabimento da dispensa no caso concreto (artigo 496, § 3º, I, do CPC).",
      "e": true,
      "f": "",
      "fn": ""
@@ -614,7 +614,7 @@
     {
      "pos": "Na espécie: provas",
      "q": "O laudo responde ao que importa?",
-     "o": "Diagnóstico, DII, grau (parcial ou total), duração (temporária ou permanente), prognóstico e quesitos. Transcrever entre aspas o trecho decisivo do perito.",
+     "o": "Diagnóstico, DII, grau (parcial ou total), duração (temporária ou permanente), prognóstico e quesitos. Transcrever entre aspas o trecho decisivo do perito. Apresentar idade da parte autora, DER e histórico de deferimentos e indeferimentos administrativos; inventariar provas médicas com IDs, patologias e CIDs; expor fundamentos e conclusão do laudo, incapacidade reconhecida ou não, CIDs, DID e DII; quando as datas forem controvertidas, transcrever respostas ou conclusões pertinentes; expor o tratamento da perícia na sentença e retomar sinteticamente os argumentos recursais já relatados. Responder divergências de datas, CIDs omitidos e documentos médicos ou perícias administrativas sob a perspectiva jurídica do ônus probatório, sem substituir o juízo médico.",
      "e": true,
      "f": "O laudo pericial judicial (ID [ID]), elaborado em [DATA], examinou [OBJETO] e concluiu por [CONCLUSÃO]: \"[TRECHO]\".",
      "fn": "Manual CMT"
@@ -622,7 +622,7 @@
     {
      "pos": "Na espécie: fatos",
      "q": "Qualidade de segurado e carência na DII?",
-     "o": "Período de graça (artigo 15 da Lei 8.213/1991) e carência (artigo 25 da Lei 8.213/1991), conferidos no CNIS (ID).",
+     "o": "Período de graça (artigo 15 da Lei 8.213/1991) e carência (artigo 25 da Lei 8.213/1991), conferidos no CNIS (ID). Aplicar artigo 15, § 4º, da Lei 8.213/1991: a perda ocorre no dia seguinte ao vencimento da contribuição referente ao mês imediatamente posterior ao fim do período de graça, normalmente dia 16 do segundo mês subsequente. Conferir prorrogações e calendário bancário (artigo 30, II e § 2º, I, da Lei 8.212/1991). Exemplo da comunicação: início 23/01/2025, 12 meses até janeiro de 2026, competência fevereiro, perda nominal em 16/03/2026; como 15/03/2026 é domingo, vencimento em 16/03 e perda efetiva em 17/03/2026, salvo outro impedimento. Precisar a data quando relevante à DII/DCB; dispensar cálculo detalhado se a diferença de anos torna incontroverso o resultado.",
      "e": false,
      "f": "",
      "fn": ""
@@ -630,10 +630,18 @@
     {
      "pos": "Aplicação ao caso",
      "q": "Laudo desfavorável × demais provas",
-     "o": "O juiz não fica adstrito ao laudo (artigo 479 do CPC), mas afastá-lo exige prova técnica de igual peso.",
+     "o": "Se o acervo probatório for robusto e coerente e a perícia divergir dele sem justificativa, afastar motivadamente o laudo (artigo 479 do CPC). Se o acervo não for consistente, conferir primazia ao laudo judicial. Não descartar genericamente documentos particulares: avaliar convergência, contemporaneidade, conteúdo e força probatória.",
      "e": false,
      "f": "",
      "fn": ""
+    },
+    {
+     "pos": "Aplicação ao caso",
+     "q": "Nova perícia realmente imprescindível?",
+     "o": "Nova perícia ou anulação com retorno à origem somente como último recurso, inclusive de ofício (artigo 480 do CPC), quando a questão não estiver suficientemente esclarecida. Exemplo: esclarecimentos contradizem o laudo inicial, ambas as partes alegam nulidade e o acervo não permite conclusão segura sobre incapacidade, DII ou DID.",
+     "e": true,
+     "f": "",
+     "fn": "Orientação interna do relator"
     },
     {
      "pos": "Aplicação ao caso",
@@ -670,7 +678,7 @@
     {
      "pos": "Consectários",
      "q": "DIB e DCB fixadas?",
-     "o": "Requerimento ou cessação indevida; prazo estimado e reavaliação (artigo 60, §§ 8º e 9º, da Lei 8.213/1991).",
+     "o": "Requerimento ou cessação indevida; prazo estimado e reavaliação (artigo 60, §§ 8º e 9º, da Lei 8.213/1991). Orientação interna do relator sobre Tema 343/TNU: a cessação administrativa tem presunção de validade e legitimidade; incumbe ao autor demonstrar sua irregularidade. Retroagir a DIB à data em que prova válida demonstra incapacidade; à DCB somente quando documentos contemporâneos ou próximos (atestados, prontuários, laudos, exames) sustentem continuidade. Perícia anos depois não basta sem documentação do intervalo. Não invocar o Tema 343/TNU na minuta segundo a orientação comunicada; submeter eventual questão de precedente obrigatório ou superveniente ao relator.",
      "e": false,
      "f": "Impõe-se, portanto, a reforma da sentença para conceder o benefício de [BENEFÍCIO] desde a DER, em [DATA DA DER].",
      "fn": "Manual CMT"
@@ -812,6 +820,14 @@
      "fn": ""
     },
     {
+     "pos": "Na espécie: provas",
+     "q": "Trabalho rural antes dos 12 anos comprovado?",
+     "o": "Admitir reconhecimento de trabalho rural comprovadamente exercido antes dos 12 anos, sem presunção abstrata de incapacidade física ou dispensabilidade à economia familiar. Normas protetivas do menor não podem prejudicar quem efetivamente trabalhou. Exigir início de prova material, admitindo documentos dos pais/guardiões ou terceiros com nexo de proximidade plausível, e prova testemunhal robusta sobre início e efetivo trabalho. Reconhecer desde a idade efetivamente comprovada. AgInt no AREsp 1.811.727, Rel. Min. HERMAN BENJAMIN, DJe 01/07/2021.",
+     "e": true,
+     "f": "",
+     "fn": "Orientação interna do relator"
+    },
+    {
      "pos": "Moldura jurídica",
      "q": "Boia-fria?",
      "o": "Prova material abrandada, mas não dispensada (Tema 554/STJ).",
@@ -822,7 +838,7 @@
     {
      "pos": "Moldura jurídica",
      "q": "Aposentadoria híbrida?",
-     "o": "Cômputo do rural remoto sem contribuição (Tema 1.007/STJ).",
+     "o": "Cômputo do rural remoto sem contribuição (Tema 1.007/STJ). Para aposentadoria híbrida com requisito etário implementado após a EC 103/2019, aplicar a transição do artigo 18, § 1º, da EC 103/2019 quando cabível: mulher 60 anos em 2019, 60 anos e 6 meses em 2020, 61 em 2021, 61 anos e 6 meses em 2022 e 62 a partir de 2023; homem 65 anos. Orientação do relator: derrogação parcial do artigo 48, § 3º, da Lei 8.213/1991 por simetria com a aposentadoria urbana. Conferir direito adquirido, filiação e regra aplicável.",
      "e": false,
      "f": "",
      "fn": ""

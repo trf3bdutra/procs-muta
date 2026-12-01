@@ -40,6 +40,10 @@
     [
      "COMANDOS",
      "Comandos da sentença enumerados; honorários e custas em nova frase."
+    ],
+    [
+     "REEXAME PREVIDENCIÁRIO",
+     "Em votos previdenciários, mencionar reexame necessário no relatório somente se a sentença foi submetida a ele ou se o INSS impugnou a dispensa (como argumento recursal). Se não houve submissão nem insurgência do INSS, não afastar novamente no voto. Se submetida, examinar e afastar pelo valor da condenação conforme orientação do relator, demonstrando o cabimento da dispensa no caso concreto (artigo 496, § 3º, I, do CPC)."
     ]
    ],
    "ju": [
@@ -61,6 +65,10 @@
     [
      "PEDIDO",
      "Fechar com o pedido: “pelo que requereu …”."
+    ],
+    [
+     "EXAUSTIVIDADE",
+     "Relatar todos os argumentos específicos efetivamente apresentados pela parte, e não apenas os títulos dos capítulos. Individualizar cada fundamento (ex.: especialidade inadequada do perito e quesitos A, B e C não respondidos); condensar repetições e reunir fundamentos conexos sem omitir conteúdo nem criar argumento inexistente. Nas peças-modelo do INSS, excluir alegações genéricas sem relação com o caso concreto."
     ]
    ],
    "ju": [
@@ -236,6 +244,10 @@
     [
      "ENFRENTAMENTO",
      "“Nem se alegue …” ou “Contrariamente …” para afastar a tese do recurso."
+    ],
+    [
+     "CORRESPONDÊNCIA RELATÓRIO–VOTO",
+     "Enfrentar todos os argumentos específicos do relatório, inclusive os menos relevantes, com profundidade proporcional à importância de cada um; explicar por que cada argumento altera ou não a conclusão. Conferir a correspondência em ambos os sentidos: questões recursais enfrentadas no voto devem estar no relatório, ressalvadas questões cognoscíveis de ofício e observado o contraditório. Trata-se de padrão interno mais rigoroso que o mínimo do artigo 489, § 1º, IV, do CPC."
     ]
    ],
    "ju": [
@@ -257,6 +269,10 @@
     [
      "CITAÇÃO",
      "“Em casos que tais, assim tem decidido esta Turma Regional:” e transcrição em bloco."
+    ],
+    [
+     "TNU",
+     "Priorizar julgados do STF, STJ e TRF3; subsidiariamente, outros TRFs. Não citar diretamente jurisprudência, Temas ou Súmulas da TNU, inclusive em especialidade. Se não houver precedente pertinente nas Cortes Superiores, procurar julgado do TRF3 que adote o entendimento pertinente e citar o julgado do TRF3, sem ocultar precedente obrigatório aplicável."
     ]
    ],
    "ju": [
