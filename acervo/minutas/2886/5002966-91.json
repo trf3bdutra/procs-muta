@@ -6,7 +6,7 @@
  "sessao": "2026-12-07",
  "item": "41",
  "padrao": "",
- "origem": "Minuta redigida no gabinete (30/11/2026), sem modelo na tabela vigente. Base: precedentes da Turma sobre o mesmo título (ApCiv 5013758-41.2024 e 5007488-64.2025, Rel. Des. Fed. JEAN MARCOS, j. 04/11/2026) e AI 5023045-20.2023 (Rel. Des. Fed. CARLOS MUTA). Pendências: conferir a citação da ementa da Turma (texto do DJEN) e confirmar o resultado com o Relator, pois não há precedente do próprio Relator sobre a execução coletiva da Ação Ordinária 0001538-49.1994.",
+ "origem": "01/12/2026: inseridos, em texto literal, os parágrafos do Muta sobre prescrição da execução contra a Fazenda e liquidação (AI 5023045-20.2023, 01/02/2024). A tese do recomeço da prescrição pelo último ato da execução coletiva (art. 9º do Decreto 20.910/1932) não tem acórdão do Muta: sem paradigma, segue a Turma (Jean Marcos, 04/11/2026).",
  "versoes": [
   {
    "id": "v1",
@@ -20,12 +20,19 @@
     "ementa": 17,
     "acordao": 1
    }
+  },
+  {
+   "id": "v2",
+   "rotulo": "Trechos literais do Muta (AI 5023045-20.2023) · sem paradigma na tese (01/12/2026)",
+   "por": "Claude",
+   "em": "2026-12-01",
+   "origem": "01/12/2026: inseridos, em texto literal, os parágrafos do Muta sobre prescrição da execução contra a Fazenda e liquidação (AI 5023045-20.2023, 01/02/2024). A tese do recomeço da prescrição pelo último ato da execução coletiva (art. 9º do Decreto 20.910/1932) não tem acórdão do Muta: sem paradigma, segue a Turma (Jean Marcos, 04/11/2026)."
   }
  ],
- "vigente": "v1",
- "rotulo": "Minuta · prescrição afastada (execução coletiva SINTSEP/MS)",
- "registrado_por": "Bruno",
- "atualizado_em": "2026-11-30",
+ "vigente": "v2",
+ "rotulo": "Trechos literais do Muta (AI 5023045-20.2023) · sem paradigma na tese (01/12/2026)",
+ "registrado_por": "Claude",
+ "atualizado_em": "2026-12-01",
  "edicoes_na_versao": 0,
  "secoes": {
   "relatorio": [
@@ -39,7 +46,13 @@
    "O Desembargador Federal Carlos Muta (Relator):",
    "Senhores Desembargadores, rejeita-se, de início, a preliminar de nulidade da sentença por deficiência de fundamentação, pois o Juízo expôs as razões pelas quais reputou reiniciado o prazo prescricional em 18/10/2017 e afastou, expressamente, a tese de ausência de inércia, inclusive na decisão dos embargos de declaração, que enfrentou a premissa dos precedentes invocados. A adoção de solução contrária à pretensão da parte não configura negativa de prestação jurisdicional, nem o artigo 489, § 1º, do CPC exige o exame individualizado de cada julgado citado, bastando o enfrentamento da tese jurídica deles extraída.",
    "No mérito, consta dos autos que o título judicial transitou em julgado em 25/09/1998, que a execução coletiva foi ajuizada pelo sindicato em 13/05/1999 e que a União opôs os embargos à execução 0003174-40.2000.4.03.6000 e 0003836-04.2000.4.03.6000, com trânsito em julgado em 16/10/2013 e 18/10/2017, respectivamente.",
-   "A pretensão executória contra a Fazenda Pública prescreve em cinco anos (artigo 1º do Decreto 20.910/1932 e Súmula 150/STF), e a prescrição interrompida recomeça a correr, pela metade do prazo, “da data do ato que a interrompeu ou do último ato ou termo do respectivo processo” (artigo 9º do Decreto 20.910/1932), sem que fique reduzida aquém de cinco anos quando interrompida na primeira metade do prazo (Súmula 383/STF).",
+   "Quanto à prescrição intercorrente, ressalte-se o entendimento sumulado do Supremo Tribunal Federal no sentido de que “prescreve a execução no mesmo prazo de prescrição da ação de conhecimento” - Súmula 150/STF.",
+   "Registre-se, outrossim, que a prescrição em face da Fazenda Pública é regida pelo artigo 1º do Decreto 20.910/1932:",
+   "\"Art. 1º As dívidas passivas da União, dos Estados e dos Municípios, bem assim todo e qualquer direito ou ação contra a Fazenda federal, estadual ou municipal, seja qual for a sua natureza, prescrevem em cinco anos contados da data do ato ou fato do qual se originarem.\"",
+   "Neste contexto, é pacífico o entendimento de que a liquidação é fase do processo de cognição, somente sendo possível iniciar a execução se o título estiver delimitado na sua extensão e certeza.",
+   "Neste sentido o seguinte julgado do Superior Tribunal de Justiça:",
+   "AgInt no AgInt no AREsp 1.976.342, Rel. Des. Fed. PAULO DOMINGUES, DJe 18/08/2023: “PROCESSUAL CIVIL. AGRAVO INTERNO. AGRAVO EM RECURSO ESPECIAL. AÇÃO COLETIVA. EXECUÇÃO INDIVIDUAL. PRESCRIÇÃO. TERMO INICIAL DO PRAZO. LIQUIDAÇÃO. SÚMULA 83/STJ. PROVIMENTO NEGADO. 1. Nos termos do acórdão recorrido, o Tribunal de origem assim se manifestou sobre a controvérsia: \"tratando-se de sentença ilíquida, não merece prosperar a prescrição pronunciada pelo magistrado de base, visto que o termo inicial para a contagem do prazo prescricional, não é o trânsito em julgado da ação coletiva, ocorrido em 05 de novembro de 2008, mas a data liquidação da sentença exequenda, que somente ocorreu em 15 de outubro de 2018, com a homologação dos cálculos apresentados pela contadoria judicial (Id 8160464)\" (fl. 468). 2. O Superior Tribunal de Justiça consolidou o entendimento de que a liquidação é fase do processo de cognição, só sendo possível iniciar a execução se o título, certo pelo trânsito em julgado da sentença de conhecimento, estiver também líquido (EREsp 1.426.968/MG, relatora Ministra Regina Helena Costa, Primeira Seção, DJe de 22/6/2018). 3. O acórdão recorrido está em sintonia com o atual entendimento do STJ, razão pela qual não merece prosperar a irresignação. Incide na presente hipótese a Súmula 83/STJ: \"não se conhece do Recurso Especial pela divergência, quando a orientação do Tribunal se firmou no mesmo sentido da decisão recorrida\". 4. Agravo interno a que se nega provimento.”",
+   "A prescrição interrompida recomeça a correr, pela metade do prazo, “da data do ato que a interrompeu ou do último ato ou termo do respectivo processo” (artigo 9º do Decreto 20.910/1932), sem que fique reduzida aquém de cinco anos quando interrompida na primeira metade do prazo (Súmula 383/STF).",
    "A execução coletiva, ajuizada antes de decorrido o quinquênio, interrompeu a prescrição em favor dos substituídos, e o processo que a interrompeu é a própria execução, e não os embargos do devedor. O trânsito em julgado destes resolve a impugnação aos cálculos, mas não encerra a execução embargada, que prossegue para apuração e satisfação dos créditos, de modo que não constitui, por si, o último ato ou termo do processo interruptivo.",
    "No caso, a execução coletiva prosseguiu após 18/10/2017. Conforme os documentos juntados com a réplica, houve intimação da parte exequente para manifestar-se sobre o prosseguimento (despacho de 05/05/2021), deferimento de prazo para informar as diferenças a apurar (despacho de 27/02/2023), dilação desse prazo (despacho de 20/11/2023), manifestações do sindicato sobre a viabilidade das execuções (06/03/2024 e 13/06/2024) e, por fim, o despacho de 24/06/2024, que deferiu o pedido e determinou o arquivamento dos autos coletivos, “já que as execuções serão livremente distribuídas”, com ciência da União em 25/06/2024.",
    "A própria condução do feito pelo Juízo, que deferiu prazos para apuração das diferenças e autorizou a distribuição dos cumprimentos individuais, afasta a inércia que fundamenta a prescrição, não sendo possível imputar aos substituídos a demora decorrente do processamento da execução coletiva. Por isso, o prazo não pode ser contado a partir de 18/10/2017, mas, quando muito, do último ato do processo interruptivo, em junho de 2024, e o presente cumprimento de sentença foi ajuizado em 04/04/2025, menos de um ano depois.",
@@ -71,6 +84,28 @@
   ],
   "acordao": [
    "Deu provimento à apelação."
+  ]
+ },
+ "fontes": {
+  "voto": [
+   "padrão",
+   "redação do gabinete (preliminar)",
+   "dados do caso",
+   "= AI 5023045-20.2023 (Muta, 01/02/2024)",
+   "= AI 5023045-20.2023 (Muta, 01/02/2024)",
+   "= AI 5023045-20.2023 (Muta, 01/02/2024)",
+   "= AI 5023045-20.2023 (Muta, 01/02/2024)",
+   "= AI 5023045-20.2023 (Muta, 01/02/2024)",
+   "= AI 5023045-20.2023 (Muta, 01/02/2024)",
+   "sem paradigma do Muta (art. 9º do Decreto 20.910/1932)",
+   "sem paradigma do Muta",
+   "sem paradigma do Muta",
+   "sem paradigma do Muta",
+   "citação",
+   "citação",
+   "sem paradigma do Muta",
+   "padrão",
+   "padrão"
   ]
  }
 }
