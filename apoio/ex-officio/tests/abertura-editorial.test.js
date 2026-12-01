@@ -80,6 +80,7 @@ test('Roteiros públicos incorporam as orientações recentes sobre incapacidade
  assert.match(rn.itens.find(i=>i.q==='A sentença está sujeita ao reexame?').o,/só mencionar o reexame no relatório/);
  assert.match(m.itens.find(i=>i.q==='Ementa na estrutura do gabinete (Recomendação CNJ 154\/2024 adaptada)?').o,/IV\. DISPOSITIVO/);
  assert.doesNotMatch(m.itens.find(i=>i.q==='Ementa na estrutura do gabinete (Recomendação CNJ 154\/2024 adaptada)?').o,/DISPOSITIVO E TESE/);
+ assert.ok(m.itens.some(i=>i.q==='Compatibilidade entre ficha, dispositivo, ementa e acórdão conferida?'));
 });
 test('fixação recente da Ementa aparece nas Entradas rápidas como incorporada',()=>{
  const r=JSON.parse(read('apoio/diretrizes-rapidas.json')).registros;
