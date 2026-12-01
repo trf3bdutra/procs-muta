@@ -5,8 +5,8 @@
  "processo": "5001686-85.2025.4.03.6000",
  "sessao": "2026-12-07",
  "item": "104",
- "padrao": "",
- "origem": "Texto lido no editor do PJe ([Sessão] Aguardando a sessão) em 01/12/2026",
+ "padrao": "Padrão de ementa do Relator (\"A discussão consiste em\")",
+ "origem": "Correção do Bruno sobre a minuta do José (v1), 01/12/2026: Ementa, item 2: \"A discussão consiste em:\".",
  "secoes": {
   "relatorio": [
    "Trata-se de apelação interposta à sentença que julgou parcialmente procedentes os pedidos formulados na ação anulatória de ato administrativo, declarando a nulidade parcial da decisão administrativa que apreciou o recurso interposto pelo autor quanto à prova discursiva, por ausência de motivação, e determinando que a Fundação CESGRANRIO profira nova decisão administrativa devidamente fundamentada acerca do recurso apresentado pelo autor, explicitando os critérios de correção aplicados, a pontuação atribuída a cada item avaliado e enfrentando, de forma individualizada e expressa, todos os pontos suscitados pelo candidato em seu recurso administrativo, no prazo de 45 dias. Por fim, condenou a União e a Fundação Cesgranrio ao pagamento de honorários advocatícios em favor da parte autora, fixados em R$ 5.000,00 (cinco mil reais) e condenou a parte autora ao pagamento de honorários advocatícios em favor da União e da Fundação Cesgranrio, fixados em R$ 500,00 (quinhentos reais) (ID 382237309).",
@@ -64,7 +64,7 @@
    "I. Caso em exame",
    "1. Apelação da União contra sentença que, em ação anulatória de ato administrativo, declarou parcialmente nula a decisão que apreciou recurso administrativo relativo à correção de prova discursiva e determinou que a Fundação Cesgranrio proferisse nova decisão fundamentada, com indicação dos critérios de correção e da pontuação atribuída a cada item, além do exame individualizado dos argumentos do candidato. A sentença também fixou honorários advocatícios em favor do autor e das rés.",
    "II. Questão em discussão",
-   "2. Há três questões em discussão: (i) se a União tem legitimidade passiva; (ii) se a determinação de motivação da decisão administrativa que apreciou o recurso do candidato viola os limites do controle judicial sobre a correção de provas; e (iii) se cabe alterar os honorários fixados na sentença.",
+   "2. A discussão consiste em: (i) se a União tem legitimidade passiva; (ii) se a determinação de motivação da decisão administrativa que apreciou o recurso do candidato viola os limites do controle judicial sobre a correção de provas; e (iii) se cabe alterar os honorários fixados na sentença.",
    "III. Razões de decidir",
    "3. A União tem legitimidade para responder por pretensão relacionada à revisão de prova e à reclassificação de candidato, pois responde pela realização, regulamentação e organização do certame e é destinatária dos serviços prestados pela banca examinadora.",
    "4. O dever de motivação dos atos administrativos que decidem recursos administrativos decorre do artigo 50, incisos III e V, e § 1º, da Lei 9.784/1999. A divulgação coletiva das decisões prevista no edital não afasta a obrigação legal de apresentar motivação explícita, clara e congruente. Exigir que a banca exponha os fundamentos da decisão e os critérios aplicados permite o controle de legalidade, sem substituir a avaliação técnica ou alterar a nota do candidato.",
@@ -77,8 +77,8 @@
   ],
   "acordao": []
  },
- "vigente": "v1",
- "rotulo": "Minuta do colega no PJe em 01/12/2026",
+ "vigente": "v2",
+ "rotulo": "Correção: ementa no padrão",
  "registrado_por": "Bruno",
  "atualizado_em": "2026-12-01",
  "edicoes_na_versao": 0,
@@ -89,6 +89,19 @@
    "por": "Bruno",
    "em": "2026-12-01",
    "origem": "Texto lido no editor do PJe ([Sessão] Aguardando a sessão) em 01/12/2026",
+   "paragrafos": {
+    "relatorio": 4,
+    "voto": 43,
+    "ementa": 14,
+    "acordao": 0
+   }
+  },
+  {
+   "id": "v2",
+   "rotulo": "Correção: ementa no padrão",
+   "por": "Bruno",
+   "em": "2026-12-01",
+   "origem": "Correção do Bruno sobre a minuta do José (v1), 01/12/2026: Ementa, item 2: \"A discussão consiste em:\".",
    "paragrafos": {
     "relatorio": 4,
     "voto": 43,

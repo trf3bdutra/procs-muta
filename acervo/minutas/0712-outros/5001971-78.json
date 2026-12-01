@@ -5,8 +5,8 @@
  "processo": "5001971-78.2025.4.03.6000",
  "sessao": "2026-12-07",
  "item": "96",
- "padrao": "",
- "origem": "Texto lido no editor do PJe ([Sessão] Aguardando a sessão) em 01/12/2026",
+ "padrao": "Padrão de ementa do Relator (\"A discussão consiste em\")",
+ "origem": "Correção do Bruno sobre a minuta do José (v1), 01/12/2026: Ementa, item 2: \"A discussão consiste em:\".",
  "secoes": {
   "relatorio": [
    "Trata-se de apelação interposta à sentença que denegou a ordem no mandado de segurança, sob o fundamento de que a impetrante tinha mera expectativa de direito à nomeação, uma vez que, para o cargo a que concorreu, havia previsão apenas de cadastro de reserva e que a impetrada informou não terem surgido novas vagas que possibilitassem a nomeação, além de ter optado por não prorrogar o concurso público (ID 333857713).",
@@ -42,7 +42,7 @@
    "I. Caso em exame",
    "1. Apelação interposta contra sentença que denegou a segurança requerida por candidata aprovada em primeiro lugar na ampla concorrência para o cargo de enfermeiro – hematologia e hemoterapia, em concurso destinado à formação de cadastro de reserva. A impetrante alegou preterição em razão da publicação, durante a validade do certame, de novo edital para formação de cadastro de reserva para o mesmo cargo.",
    "II. Questão em discussão",
-   "2. A questão em discussão consiste em verificar se a publicação de novo edital destinado à formação de cadastro de reserva para o mesmo cargo, durante a validade do concurso anterior, configura preterição arbitrária e gera direito subjetivo à nomeação da candidata aprovada fora do número de vagas.",
+   "2. A discussão consiste em: saber se a publicação de novo edital destinado à formação de cadastro de reserva para o mesmo cargo, durante a validade do concurso anterior, configura preterição arbitrária e gera direito subjetivo à nomeação da candidata aprovada fora do número de vagas.",
    "III. Razões de decidir",
    "3. A aprovação em concurso destinado à formação de cadastro de reserva não gera, por si só, direito subjetivo à nomeação. A candidata deve demonstrar o surgimento de vagas e a preterição arbitrária e imotivada pela Administração.",
    "4. O novo edital também previa apenas a formação de cadastro de reserva e, por isso, não comprovava a existência de cargos vagos nem a necessidade de nomeação.",
@@ -55,8 +55,8 @@
   ],
   "acordao": []
  },
- "vigente": "v1",
- "rotulo": "Minuta do colega no PJe em 01/12/2026",
+ "vigente": "v2",
+ "rotulo": "Correção: ementa no padrão",
  "registrado_por": "Bruno",
  "atualizado_em": "2026-12-01",
  "edicoes_na_versao": 0,
@@ -67,6 +67,19 @@
    "por": "Bruno",
    "em": "2026-12-01",
    "origem": "Texto lido no editor do PJe ([Sessão] Aguardando a sessão) em 01/12/2026",
+   "paragrafos": {
+    "relatorio": 5,
+    "voto": 20,
+    "ementa": 14,
+    "acordao": 0
+   }
+  },
+  {
+   "id": "v2",
+   "rotulo": "Correção: ementa no padrão",
+   "por": "Bruno",
+   "em": "2026-12-01",
+   "origem": "Correção do Bruno sobre a minuta do José (v1), 01/12/2026: Ementa, item 2: \"A discussão consiste em:\".",
    "paragrafos": {
     "relatorio": 5,
     "voto": 20,

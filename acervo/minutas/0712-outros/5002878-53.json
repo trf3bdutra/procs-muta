@@ -5,8 +5,8 @@
  "processo": "5002878-53.2025.4.03.6000",
  "sessao": "2026-12-07",
  "item": "105",
- "padrao": "",
- "origem": "Texto lido no editor do PJe ([Sessão] Aguardando a sessão) em 01/12/2026",
+ "padrao": "Padrão de ementa do Relator (\"A discussão consiste em\")",
+ "origem": "Correção do Bruno sobre a minuta do José (v1), 01/12/2026: Ementa, item 2: \"A discussão consiste em:\".",
  "secoes": {
   "relatorio": [
    "Trata-se de apelação interposta à sentença que, ao confirmar o indeferimento do pedido liminar, denegou a ordem no mandado de segurança, sob o fundamento de que o edital do concurso para o qual a impetrante se inscreveu não previa quantidade fixa de vagas, somente a abertura de vaga para “cadastro de reserva” e que não há prova de criação de vagas ou autorização legislativa e orçamentária para ocupação de cargos, tampouco prova de convocação de candidatos ao cargo de técnico de farmácia em violação à ordem de classificação (ID 383631506).",
@@ -46,7 +46,7 @@
    "I. Caso em exame",
    "1. Apelação interposta contra sentença que denegou a segurança em mandado de segurança impetrado por candidata aprovada em quinto lugar para o cargo de técnico de farmácia, em concurso destinado à formação de cadastro de reserva. A impetrante alegou preterição em razão da contratação temporária de candidatos para o exercício de funções relacionadas ao cargo.",
    "II. Questão em discussão",
-   "2. A questão em discussão consiste em verificar se a contratação temporária de candidatos durante a validade do concurso, sem previsão de vagas imediatas para o cargo, caracteriza preterição e gera direito subjetivo à nomeação da candidata aprovada em cadastro de reserva.",
+   "2. A discussão consiste em: saber se a contratação temporária de candidatos durante a validade do concurso, sem previsão de vagas imediatas para o cargo, caracteriza preterição e gera direito subjetivo à nomeação da candidata aprovada em cadastro de reserva.",
    "III. Razões de decidir",
    "3. O Supremo Tribunal Federal, no julgamento do Tema 784, firmou entendimento de que a aprovação fora do número de vagas não gera, por si só, direito subjetivo à nomeação. O candidato deve demonstrar preterição arbitrária e imotivada pela Administração, ou inobservância da ordem de classificação.",
    "4. O edital destinou o certame à formação de cadastro de reserva e autorizou a contratação temporária de candidatos para substituição de empregados afastados ou para atender a necessidades temporárias previstas.",
@@ -59,8 +59,8 @@
   ],
   "acordao": []
  },
- "vigente": "v1",
- "rotulo": "Minuta do colega no PJe em 01/12/2026",
+ "vigente": "v2",
+ "rotulo": "Correção: ementa no padrão",
  "registrado_por": "Bruno",
  "atualizado_em": "2026-12-01",
  "edicoes_na_versao": 0,
@@ -71,6 +71,19 @@
    "por": "Bruno",
    "em": "2026-12-01",
    "origem": "Texto lido no editor do PJe ([Sessão] Aguardando a sessão) em 01/12/2026",
+   "paragrafos": {
+    "relatorio": 5,
+    "voto": 24,
+    "ementa": 14,
+    "acordao": 0
+   }
+  },
+  {
+   "id": "v2",
+   "rotulo": "Correção: ementa no padrão",
+   "por": "Bruno",
+   "em": "2026-12-01",
+   "origem": "Correção do Bruno sobre a minuta do José (v1), 01/12/2026: Ementa, item 2: \"A discussão consiste em:\".",
    "paragrafos": {
     "relatorio": 5,
     "voto": 24,
