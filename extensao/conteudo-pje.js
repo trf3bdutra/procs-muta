@@ -444,7 +444,8 @@
 
   /* ---------- 0.25 · inserir no editor do PJe (parágrafo-padrão, citação de precedente) na posição do cursor ----------
      Cola como colagem comum (o editor converte o HTML no formato dele); sem cursor no editor, vai para o fim. */
-  function editorAlvo() {
+  function editorAlvo() { return editoresEditaveis()[0] || null; }
+  function editoresEditaveis() {
     var R = [];
     var ok = function (el, d) { if (el && visivel(el.ownerDocument === document ? el : (d.defaultView && d.defaultView.frameElement) || el)) R.push({ el: el, doc: d }); };
     todos('.ProseMirror[contenteditable="true"]').forEach(function (el) { if (!(el.parentElement && el.parentElement.closest('.ProseMirror'))) ok(el, document); });
@@ -455,7 +456,7 @@
       if ((d.body.isContentEditable || d.designMode === 'on') && visivel(f)) R.push({ el: d.body, doc: d });
     });
     if (!R.length) todos('[contenteditable="true"], .ck-editor__editable').forEach(function (el) { if (!(el.parentElement && el.parentElement.closest('[contenteditable="true"]'))) ok(el, document); });
-    return R[0] || null;
+    return R;
   }
   function inserirNoEditor(html, texto) {
     var A = editorAlvo(); if (!A) return { erro: 'Nenhum editor de texto aberto nesta tela do PJe.' };
@@ -509,7 +510,9 @@
     return rg;
   }
   function trocarNoEditor(lista) {
-    var A = editorAlvo(); if (!A) return { erro: 'Nenhum editor de texto aberto nesta tela do PJe.' };
+    /* o editor certo é o que tem os parágrafos analisados (com mais de um editor na tela, não vale o primeiro) */
+    var E = editoresEditaveis(); if (!E.length) return { erro: 'Nenhum editor de texto aberto nesta tela do PJe.' };
+    var A = E.map(function (a) { return { a: a, n: lista.filter(function (x) { return !!blocoDoTrecho(a, x); }).length }; }).sort(function (p, q) { return q.n - p.n; })[0].a;
     var d = A.doc, w = d.defaultView, feitas = 0, falhas = 0;
     try { A.el.focus(); } catch (e) {}
     /* os blocos são achados antes de qualquer troca: várias no mesmo parágrafo chegam do fim para o começo */

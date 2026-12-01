@@ -61,10 +61,10 @@ let pw = null; for (const p of ['playwright', '/opt/npm-tools/node_modules/playw
 test('editor: Trocar substitui só o trecho e Ir ao trecho não altera', { skip: pw ? false : 'sem Playwright', timeout: 60000 }, async () => {
   const b = await pw.chromium.launch(); const p = await b.newPage();
   try {
-    await p.setContent('<div class="ProseMirror" contenteditable="true"><p>Trata-se de apelação.</p><p>Outrossim, o recurso recurso não prospera.</p><p>Fim.</p><p>Outrossim, o recurso recurso não prospera.</p></div>');
+    await p.setContent('<div class="ProseMirror" contenteditable="true"><p>Outro editor: Outrossim, o recurso recurso não prospera.</p></div><div class="ProseMirror" contenteditable="true"><p>Trata-se de apelação.</p><p>Outrossim, o recurso recurso não prospera.</p><p>Fim.</p><p>Outrossim, o recurso recurso não prospera.</p></div>');
     await p.evaluate(() => { window.__L = []; window.chrome = { runtime: { onMessage: { addListener: f => __L.push(f) }, sendMessage() {}, getURL: x => x, id: 'x' }, storage: { local: { get() { return Promise.resolve({}); }, set() {} }, onChanged: { addListener() {} } } }; });
     await p.addScriptTag({ content: read('extensao/conteudo-pje.js') });
-    const ped = lista => p.evaluate(l => { let g = null; __L.forEach(f => f({ tipo: 'muta-trocar', lista: l }, {}, x => { g = x; })); return { g, t: document.querySelector('.ProseMirror').innerText }; }, lista);
+    const ped = lista => p.evaluate(l => { let g = null; __L.forEach(f => f({ tipo: 'muta-trocar', lista: l }, {}, x => { g = x; })); return { g, t: document.querySelectorAll('.ProseMirror')[1].innerText }; }, lista);
     const P = 'Outrossim, o recurso recurso não prospera.';
     const pars = t => t.split(/\n+/).map(x => x.trim()).filter(Boolean);
     let r = await ped([{ ptxt: P, ocorr: 1, ini: 0, fim: 9, alvo: 'Outrossim', novo: null }]);
@@ -72,7 +72,8 @@ test('editor: Trocar substitui só o trecho e Ir ao trecho não altera', { skip:
     /* duas trocas na 2ª ocorrência do parágrafo repetido: a 1ª fica como estava */
     r = await ped([{ ptxt: P, ocorr: 1, ini: 13, fim: 28, alvo: 'recurso recurso', novo: 'recurso' }, { ptxt: P, ocorr: 1, ini: 0, fim: 9, alvo: 'Outrossim', novo: 'Ademais' }]);
     assert.deepEqual([r.g.feitas, r.g.falhas], [2, 0]);
-    assert.deepEqual(pars(r.t), ['Trata-se de apelação.', P, 'Fim.', 'Ademais, o recurso não prospera.']);
+    assert.deepEqual(pars(r.t), ['Trata-se de apelação.', P, 'Fim.', 'Ademais, o recurso não prospera.'], 'mexe no editor que tem o parágrafo, não no primeiro');
+    assert.equal(await p.evaluate(() => document.querySelector('.ProseMirror').innerText.trim()), 'Outro editor: Outrossim, o recurso recurso não prospera.');
   } finally { await b.close(); }
 });
 
