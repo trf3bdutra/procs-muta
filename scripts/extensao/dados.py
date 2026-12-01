@@ -135,7 +135,7 @@ def diretrizes():
     for r in ler('apoio/diretrizes.json')['registros']:
         if r.get('tipo') in ('alerta', 'correcao') and r.get('padrao'):
             out.append({'id': r['id'], 'tipo': r['tipo'], 'escopo': r.get('escopo', ''), 'padrao': r['padrao'], 'flags': r.get('flags', ''),
-                        'msg': r.get('mensagem', ''), 'subst': r.get('substituir')})
+                        'msg': r.get('mensagem', ''), 'subst': r.get('substituir'), 'artigo': r.get('artigo', '')})
     return out
 
 

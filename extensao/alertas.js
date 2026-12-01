@@ -451,9 +451,7 @@
         tela ? 'Muda na hora; se algo ficar na tela, recarregue a aba do PJe.' : '') +
       sec('Leitura e preenchimento',
         ck('autoPreencher', lsLer(AJ_LS.autoPreencher, true), 'Preencher a ficha sozinho', 'lidas as peças, o que a leitura achou vai para os campos vazios; nunca troca o que já está gravado')) +
-      sec('Minuta',
-        ck('confAtiva', cf.ativa, 'Conformidade automática', 'analisa a minuta do editor sempre que ela muda') +
-        ck('confFmt', cf.fmt, 'Conferir a formatação', 'recuo, alinhamento, negrito e itálico, além do texto')) +
+      /* 0.78: a conformidade não tem mais interruptor nem caixa de formatação (relê sozinha; formatação sempre conferida) */
       sec('Avisos',
         ck('avisosApp', c.avisosApp !== false, 'Avisos do app do gabinete', 'urgentes e importantes viram notificação do Chrome')) +
       '<div class="ap-ajr">' + (gst ? '<button type="button" class="btn sm" data-aj-ctl>Controle do gabinete (gestor)</button>' : '') +

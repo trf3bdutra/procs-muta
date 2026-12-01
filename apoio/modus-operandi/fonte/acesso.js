@@ -1,6 +1,6 @@
 /* ================= ACESSO: perfis do Compendium (apoio/acessos.json), cada um inclui o anterior =================
-   equipe (todos, com ou sem login): Ementário, Editorial, Diretrizes com as entradas rápidas e Consulta, só leitura
-   avancado: + Enunciados, Repertório, Enciclopédia (conteúdo vindo do /api/compendio) e atalho do Monitor
+   equipe (todos, com ou sem login): Ementário, Diretrizes, Modelos e Parágrafos, só leitura
+   avancado: + Minutário, Enunciados, Repertório, Enciclopédia e atalho do Monitor
    editor: + edição de tudo (botões Editar, entradas rápidas e a página /editor/) */
 (function(){
   var SITE=/^https?:$/.test(location.protocol);
@@ -14,6 +14,7 @@
   function aplica(){var av=avOn();document.documentElement.classList.toggle('modo-av',av);
     Array.prototype.forEach.call(document.querySelectorAll('[data-av]'),function(el){el.hidden=!av;var w=el.parentElement;if(w&&w.classList.contains('tabw'))w.hidden=!av;});
     var cur=q('.tab[aria-selected="true"]');if(!av&&cur&&cur.hasAttribute('data-av')){var b=q('.tab[data-v="ement"]');if(b)b.click();}
+    if(!av&&q('#v-edit')&&!q('#v-edit').hidden&&typeof xRender==='function')xRender();
     var ed0=!!window.VDM_EDITOR;window.VDM_EDITOR=!!AC.editor||!!window.VDM_PAGINA_EDITOR&&!window.VDM_COLLECTIO;
     if(ed0!==window.VDM_EDITOR){try{var v=function(id){var x=q(id);return x&&!x.hidden;};if(v('#v-edit')&&typeof xRender==='function')xRender();}catch(x){}}
     if(av&&!AC.enc){AC.enc=1;api('/api/compendio').then(function(j){if(window.VDM_encDados)window.VDM_encDados(j.enciclopedia);}).catch(function(x){AC.enc=0;if(window.VDM_encDados)window.VDM_encDados(null,x.message);});}

@@ -6,7 +6,7 @@
  "sessao": "2026-12-07",
  "item": "142",
  "padrao": "",
- "origem": "Gerada em 23/11/2026 a partir dos autos extraídos do PJe 2G (padrão REV-1, ação comum), com os parágrafos do voto liberado no item 29 de 30/11 (5000135-89.2024).",
+ "origem": "Item 2 da ementa no padrão \"A discussão consiste em\", a pedido do gestor (01/12/2026); texto lançado no PJe",
  "pendencias": [
   "Contrarrazões: não há peça nos autos extraídos após a intimação (ID 303291225); conferir no PJe e, se houver, acrescentar ao relatório.",
   "Certificado de conclusão (11/01/2023) e prazo das inscrições (20/01/2023, conforme a decisão liminar) conferidos; diploma e histórico escaneados (sem texto).",
@@ -59,7 +59,7 @@
    "I. Caso em exame",
    "1. Apelação interposta pelo INEP contra sentença que julgou procedente o pedido de inscrição da autora no Revalida 2023, sem exigência do diploma no ato da inscrição, e condenou o réu ao pagamento de honorários advocatícios.",
    "II. Questão em discussão",
-   "2. A questão em discussão consiste em saber se é legítima a exigência editalícia de apresentação do diploma de Medicina no ato da inscrição no Revalida, quando comprovada a conclusão do curso por certificado.",
+   "2. A discussão consiste em saber se é legítima a exigência editalícia de apresentação do diploma de Medicina no ato da inscrição no Revalida, quando comprovada a conclusão do curso por certificado.",
    "III. Razões de decidir",
    "3. A ação não busca revalidação do diploma nem dispensa dos requisitos de participação no exame, mas apenas postergação da exigência documental de diploma da formação específica. A revalidação compete à universidade pública, e a participação no exame não importa reconhecimento do diploma nem habilita o candidato ao exercício da medicina.",
    "4. No julgamento do IRDR 5, firmou-se a ilegitimidade da exigência de apresentação do diploma de graduação em medicina no ato da inscrição no Revalida, mediante aplicação analógica da Súmula 266/STJ. O precedente é de observância obrigatória no âmbito da 3ª Região, nos termos dos artigos 927, III, e 985, I, do CPC.",
@@ -77,10 +77,10 @@
   ]
  },
  "lote_origem": "0712-rev-1",
- "vigente": "v1",
- "rotulo": "Minuta · REV-1 · 23/11/2026",
- "registrado_por": "Bruno",
- "atualizado_em": "2026-11-23",
+ "vigente": "v2",
+ "rotulo": "Padrão da ementa de 01/12/2026",
+ "registrado_por": "Claude",
+ "atualizado_em": "2026-12-01",
  "edicoes_na_versao": 0,
  "versoes": [
   {
@@ -89,6 +89,19 @@
    "por": "Bruno",
    "em": "2026-11-23",
    "origem": "Gerada em 23/11/2026 a partir dos autos extraídos do PJe 2G (padrão REV-1, ação comum), com os parágrafos do voto liberado no item 29 de 30/11 (5000135-89.2024).",
+   "paragrafos": {
+    "relatorio": 5,
+    "voto": 32,
+    "ementa": 16,
+    "acordao": 1
+   }
+  },
+  {
+   "id": "v2",
+   "rotulo": "Padrão da ementa de 01/12/2026",
+   "por": "Claude",
+   "em": "2026-12-01",
+   "origem": "Item 2 da ementa no padrão \"A discussão consiste em\", a pedido do gestor (01/12/2026); texto lançado no PJe",
    "paragrafos": {
     "relatorio": 5,
     "voto": 32,

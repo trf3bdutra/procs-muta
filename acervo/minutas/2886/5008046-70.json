@@ -5,8 +5,8 @@
  "processo": "5008046-70.2024.4.03.6000",
  "sessao": "2026-12-07",
  "item": 78,
- "origem": "Revisão contra os autos em 30/11/2026: incluídos os IDs da sentença (395121951), da apelação (395121952) e das contrarrazões (395121954), conferidos nos autos.",
- "atualizado_em": "2026-11-30",
+ "origem": "Item 2 da ementa no padrão \"A discussão consiste em\", a pedido do gestor (01/12/2026); texto lançado no PJe",
+ "atualizado_em": "2026-12-01",
  "secoes": {
   "relatorio": [
    "Trata-se de apelação à sentença (ID 395121951) que, em cumprimento de sentença proferida na ACP 0005019-15.1997.4.03.6000 para incorporação, a partir de janeiro de 1993, do reajuste de 28,86% (Leis 8.622/1993 e 8.627/1993) às remunerações de servidores públicos civis federais, ativos, inativos e pensionistas, acolheu a preliminar de ilegitimidade ativa e extinguiu o cumprimento de sentença, sem resolução do mérito, por reconhecer a existência de acordo administrativo, com condenação da parte exequente em honorários advocatícios de 10% do valor atualizado da causa, suspensa a exigibilidade nos termos do artigo 98, § 3º, do CPC.",
@@ -53,7 +53,7 @@
    "I. Caso em exame",
    "1. Em cumprimento de sentença proferida na ACP 0005019-15.1997.4.03.6000 para incorporação, a partir de janeiro de 1993, do reajuste de 28,86% (Leis 8.622/1993 e 8.627/1993) às remunerações de servidores públicos civis federais, ativos, inativos e pensionistas, a sentença extinguiu o processo, sem resolução do mérito, por reconhecer que a exequente firmou acordo administrativo sobre as diferenças pleiteadas.",
    "II. Questão em discussão",
-   "2. A questão em discussão consiste em saber se o registro de pagamentos administrativos da vantagem de 28,86% nas fichas financeiras, sem apresentação do instrumento de acordo, impede o cumprimento individual da sentença coletiva ou se os valores pagos devem apenas ser deduzidos do montante apurado.",
+   "2. A discussão consiste em saber se o registro de pagamentos administrativos da vantagem de 28,86% nas fichas financeiras, sem apresentação do instrumento de acordo, impede o cumprimento individual da sentença coletiva ou se os valores pagos devem apenas ser deduzidos do montante apurado.",
    "III. Razões de decidir",
    "3. Sobre a incorporação da vantagem de 28,86%, previram a MP 1.704, de 30/06/1998, e as sucessivamente editadas até a MP 2.169-43, de 24/08/2001, a possibilidade de pagamento administrativo para satisfação do direito mediante acordo individual (artigo 6º) ou transação administrativa sujeita à homologação judicial no caso de servidores em litígio judicial (artigo 7º), até o prazo de 19/02/1999, prorrogado para 19/05/1999. O acordo individual, destinado aos servidores sem prévia ação judicial, prescinde de homologação judicial (Tema 550/STJ) e a transação administrativa, para os que têm ação judicial proposta, exige, a partir da MP 1.962-33, de 21/12/2000, a homologação judicial da transação, suprindo-se a falta do instrumento, em caso de extravio, por fichas financeiras expedidas pelo SIAPE (Tema 1.102/STJ).",
    "4. O pagamento de parcelas devidas referentes à vantagem em discussão (\"VANTAGEM ADMINIST. 28.86%-ATIV\"), conforme demonstrado pelas fichas financeiras juntadas, não pode ser presumido como realizado sem cumprimento regular da legislação, seja quanto ao acordo individual, seja quanto à transação administrativa homologada judicialmente, não se podendo, portanto, imputar ilegalidade à administração sem prova específica e concreta, ônus processual que decorre da presunção de legitimidade e veracidade, que milita em favor dos atos administrativos.",
@@ -70,8 +70,8 @@
    "Negou provimento à apelação."
   ]
  },
- "vigente": "v4",
- "rotulo": "Revisão de 30/11/2026",
+ "vigente": "v5",
+ "rotulo": "Padrão da ementa de 01/12/2026",
  "registrado_por": "Claude",
  "padrao": "",
  "edicoes_na_versao": 0,
@@ -121,6 +121,19 @@
    "por": "Claude",
    "em": "2026-11-30",
    "origem": "Revisão contra os autos em 30/11/2026: incluídos os IDs da sentença (395121951), da apelação (395121952) e das contrarrazões (395121954), conferidos nos autos.",
+   "paragrafos": {
+    "relatorio": 5,
+    "voto": 31,
+    "ementa": 16,
+    "acordao": 1
+   }
+  },
+  {
+   "id": "v5",
+   "rotulo": "Padrão da ementa de 01/12/2026",
+   "por": "Claude",
+   "em": "2026-12-01",
+   "origem": "Item 2 da ementa no padrão \"A discussão consiste em\", a pedido do gestor (01/12/2026); texto lançado no PJe",
    "paragrafos": {
     "relatorio": 5,
     "voto": 31,

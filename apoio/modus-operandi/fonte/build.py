@@ -11,7 +11,7 @@ Fontes (todas no procs-muta):
   roteiros.json                                     roteiro da minuta (mestre, espécie, assunto e transversais)
   nav_editorial.css                                 barra do cabeçalho, gêmea da do Ex Officio
   padrao_paginas.js · padrao_paginas.css            padrão comum das páginas: abertura, barra de consulta e trilho
-  diretrizes_manual.html                            manual de redação das Diretrizes (Padrões decisórios só no acesso avançado)
+  diretrizes_manual.html                            manual público de redação e roteiros; Padrões decisórios na Enciclopédia (acesso avançado)
   manual_sync.py                                    leva ao manual o que mudou em apoio/diretrizes.json
   ../../diretrizes.json · ../../repertorio.json     banco de redação e grafia de normas
   ../../../modelos/modelos.json · paragrafos.json   modelos-matriz e parágrafos-padrão
@@ -199,7 +199,7 @@ JS = (H/'ementario.js').read_text(encoding='utf-8')
 # Editorial · Minuta-Matriz (arquitetura D): folha com abas, canhoto do bloco e orientações; substitui a apresentação da página Peças
 _AP = ler(H/'editorial_apoios.json')
 _ROT = ler(H/'roteiros.json')  # catálogo de roteiros por posição, espécie e assunto (Minuta-Matriz)
-_ORI = ler(H/'orientacoes.json')  # orientações editoriais e jurídicas por parte e bloco (balões da folha e capítulo do Breviário)
+_ORI = ler(H/'orientacoes.json')  # orientações editoriais e jurídicas por parte e bloco (balões da folha e capítulo das Diretrizes)
 _ED = ((H/'editorial_d.js').read_text(encoding='utf-8').replace('/*__DAJ__*/{}', js(_AP['ajuda'])).replace('/*__DPREL__*/[]', js(_AP['preliminares'])).replace('/*__DEMP__*/{}', js(_AP['ementa'])).replace('/*__DROT__*/{}', js(_ROT)).replace('/*__DORI__*/{}', js(_ORI)))
 _ANC = "$('#v-edit').addEventListener('click',function(e){"
 assert JS.count(_ANC) == 1
@@ -207,7 +207,7 @@ JS = JS.replace(_ANC, _ED + '\n' + _ANC)
 def blob_sha(p):
     b = p.read_bytes(); return hashlib.sha1(b'blob %d\0' % len(b) + b).hexdigest()
 ENC_SUBS = [('vias', 'Recursos'), ('qual', 'Qual via?'), ('guias', 'Guias práticos'), ('rotina', 'Rotina do gabinete'), ('pje', 'Caixas e fluxos do PJe'),
-            ('comp', 'Competência'), ('mat', 'Matérias'), ('lex', 'Léxico'), ('reg', 'Regimento')]
+            ('comp', 'Competência'), ('mat', 'Matérias'), ('lex', 'Léxico'), ('reg', 'Regimento'), ('padroes', 'Padrões decisórios')]
 ENC_SECAO = ('<section id="v-enc" hidden>\n  <div class="sub" role="tablist" id="enc-sub">' + ''.join(f'<button data-s="{k}" aria-selected="{str(k == "vias").lower()}">{n}</button>' for k, n in ENC_SUBS) +
              '</div>\n  <div class="layout">\n    <aside id="enc-aside" aria-label="Navegação da enciclopédia"></aside>\n    <div class="content">\n      <div class="bar" id="enc-bar"><input class="q" id="enc-q" type="search" aria-label="Buscar na enciclopédia"></div>\n      <div id="enc-out"></div>\n    </div>\n  </div>\n</section>\n\n')
 def troca(t, a, b):
@@ -221,11 +221,11 @@ def montar(var):
     css = (H/'ementario.css').read_text(encoding='utf-8') + (H/'consulta.css').read_text(encoding='utf-8') + (H/'consulta_2886.css').read_text(encoding='utf-8') + (H/'enciclopedia.css').read_text(encoding='utf-8') + (H/'editorial_d.css').read_text(encoding='utf-8')
     from escuro import escuro  # modo noturno de #v-edit (Minuta-Matriz, Modelos, Diretrizes), gerado de editorial_d.css
     css += escuro((H/'editorial_d.css').read_text(encoding='utf-8'))
-    # abas do modo avançado: Enunciados, Repertório e Enciclopédia (escondidas até o login com acesso)
+    # abas do modo avançado: Minutário, Enunciados, Repertório e Enciclopédia (escondidas até o login com acesso; Modelos e Parágrafos são públicos)
     t = troca(t, '<button class="tab" role="tab" data-v="temas" aria-selected="true">Enunciados</button>', '<button class="tab" role="tab" data-v="temas" aria-selected="false" data-av hidden>Enunciados</button>')
     t = troca(t, '<button class="tab" role="tab" data-v="rep" aria-selected="false">Repertório</button>', '<button class="tab" role="tab" data-v="rep" aria-selected="false" data-av hidden>Repertório</button>')
     a = '    <button class="tab" role="tab" data-v="edit" aria-selected="false">Editorial</button>\n'
-    t = troca(t, a, a + '    <button class="tab" role="tab" data-v="enc" aria-selected="false" data-av hidden>Enciclopédia</button>\n')
+    t = troca(t, a, '    <button class="tab" role="tab" data-v="edit" aria-selected="false" hidden aria-hidden="true">Editorial</button>\n    <button class="tab" role="tab" data-v="enc" aria-selected="false" data-av hidden>Enciclopédia</button>\n')
     t = troca(t, '<section id="v-consulta" hidden>', ENC_SECAO + '<section id="v-consulta" hidden>')
     t = t.replace('<section id="v-temas">', '<section id="v-temas" hidden>', 1)
     # Diretrizes: manual de redação novo (documento próprio, embutido; Padrões decisórios só no acesso avançado)
@@ -234,9 +234,9 @@ def montar(var):
     MANUAL, _rel = sincroniza((H/'diretrizes_manual.html').read_text(encoding='utf-8'), dir_)
     if _rel: print('manual de redação ← diretrizes:', _rel)
     from manual_sync import roteiros as _roteiros
-    MANUAL = _roteiros(MANUAL, _ROT)  # Padrões decisórios › Roteiros por assunto (fora do Minutário por ora)
+    MANUAL = _roteiros(MANUAL, _ROT)  # Diretrizes públicas › Roteiros por assunto (fora do Minutário por ora)
     from manual_sync import orientacoes as _orientacoes
-    MANUAL = _orientacoes(MANUAL, _ORI, ler(H/'editorial_pecas.json'))  # Breviário › 7. Orientações por parte e bloco (no Minutário, só em balão)
+    MANUAL = _orientacoes(MANUAL, _ORI, ler(H/'editorial_pecas.json'))  # Diretrizes › 7. Orientações por parte e bloco (no Minutário, só em balão)
     t = troca(t, '<section id="v-dir" hidden>', '<script type="application/json" id="dir-manual">' + json.dumps(MANUAL, ensure_ascii=False).replace('<', '\\u003c') + '</script>\n<section id="v-dir" hidden>')
     js = 'window.VDM_PUBLICO=true;\n' + js + '\n' + (H/'enciclopedia.js').read_text(encoding='utf-8') + '\n' + (H/'acesso.js').read_text(encoding='utf-8')
     # identidade gêmea do Ex Officio: cabeçalho, paleta e tema compartilhado (cmt-eq-tema)
@@ -293,7 +293,7 @@ def montar(var):
         if var == 'collectio':
             js = 'window.VDM_COLLECTIO=true;window.VDM_EDITOR=false;window.VDM_PAGINA_EDITOR=true;\n' + js
             t = t.replace('<title>Modus Operandi</title>', '<title>Collectio · Modelos e parágrafos · Gabinete CMT</title>', 1)
-            t = t.replace('<button data-s="dir" aria-selected="false">Breviário</button>', '<button data-s="par" aria-selected="false">Parágrafos</button>', 1)
+            t = t.replace('<button data-s="dir" aria-selected="false">Diretrizes</button>', '<button data-s="par" aria-selected="false">Parágrafos</button>', 1)
             js += '\n' + (H/'collectio.js').read_text(encoding='utf-8')
             css += (H/'collectio.css').read_text(encoding='utf-8')
         else:

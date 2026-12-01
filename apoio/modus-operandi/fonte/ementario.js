@@ -618,7 +618,8 @@ function grp(r){return r.grupo||'Termos e grafias';}
 function xRender(){
   if(!ED){$('#x-main').innerHTML='<p class="empty">Dados do editorial indisponíveis.</p>';return;}
   if(XS.ed==='dir'){XS.ed='pecas';var td=document.querySelector('.tab[data-v="dir"]');if(td){td.click();return;}}
-  var ed=XS.ed||'pecas';$$('#x-sub button').forEach(function(b){b.setAttribute('aria-selected',String(b.getAttribute('data-s')===ed));});
+  var ed=XS.ed||'pecas';var ac=window.CMT_ACESSO&&window.CMT_ACESSO();if(ed==='pecas'&&!(ac&&ac.avancado)){XS.ed='mod';ed='mod';}
+  var ttl=$('#x-title');if(ttl)ttl.textContent=ed==='pecas'?'Minutário':ed==='mod'?'Modelos':'Parágrafos';
   var xd=$('#x-desc');if(xd)xd.textContent=XDESC[ed]||'';
   if(ed==='mod'||ed==='par'){$('#x-wrap').hidden=true;layoutEm('#v-edit');EM.sub=ed;fecharIT();mostrar();return;}
   if($('#e-layout').parentNode===$('#v-edit'))layoutEm('#v-ement');
@@ -631,8 +632,8 @@ $$('#x-sub button').forEach(function(b){b.addEventListener('click',function(){XS
 /* ===== Diretrizes em formato de manual: sumário à esquerda, capítulos numerados, busca e impressão ===== */
 var XM={q:''};
 /* ===== Diretrizes · quadro de entradas rápidas (apoio/diretrizes-rapidas.json): registra na hora o que o Desembargador fixar, antes de ganhar lugar no manual ===== */
-var RAP={vivo:null,tipo:'Padronização',txt:'',orig:'',filtro:'novas',grav:false};
-var RAP_TIPOS=['Padronização','Diretriz','Comando','Atualização'];
+var RAP={vivo:null,tipo:'Padronização',txt:'',orig:'',filtro:'todas',grav:false};
+var RAP_TIPOS=['Padronização','Diretriz','Comando','Atualização','Fixação'];
 function rapLista(){return (RAP.vivo||(ED&&ED.rapidas)||[]).slice().sort(function(a,b){return String(b.data||'').localeCompare(String(a.data||''))||String(b.id).localeCompare(String(a.id));});}
 function rapPode(){return !!(window.CMT_SITE&&window.CMT_ACESSO&&window.CMT_ACESSO().editor);}
 function rapJ(x){return JSON.stringify(x,function(k,v){return k.charAt(0)==='_'&&k!=='_topicos'&&k!=='_estrutura'?undefined:v;});}
@@ -643,7 +644,7 @@ function rapItem(r,pode,semInc){var inc=!semInc&&r.situacao==='incorporada';retu
 function rapHtml(nq,duas){
   var L=rapLista(),nov=L.filter(function(r){return r.situacao!=='incorporada';}).length,pode=rapPode();
   var V=L.filter(function(r){return (RAP.filtro==='todas'||(RAP.filtro==='novas'?r.situacao!=='incorporada':r.situacao==='incorporada'))&&(!nq||nz([r.tipo,r.texto,r.origem,r.destino].join(' ')).indexOf(nq)>=0);});
-  var h='<div class="rap-h"><div><h2>Entradas rápidas</h2><p>Diretrizes, comandos, atualizações e padronizações fixadas pelo Desembargador, registradas na hora; depois ganham lugar definitivo no manual, nos modelos ou nos parágrafos.</p></div>'+
+  var h='<div class="rap-h"><div><h2>Alterações e fixações recentes</h2><p>Atualizações, orientações, comandos e padronizações fixadas pelo Desembargador. Permanecem registradas em ordem cronológica e, quando incorporadas, apontam o capítulo das Diretrizes, o modelo ou o parágrafo correspondente.</p></div>'+
     (duas?'':'<div class="rap-f" role="group" aria-label="Filtrar entradas">'+[['novas','A incorporar ('+nov+')'],['incorp','Incorporadas'],['todas','Todas']].map(function(x){return '<button data-rapf="'+x[0]+'" aria-pressed="'+(RAP.filtro===x[0])+'">'+x[1]+'</button>';}).join('')+'</div>')+'</div>';
   if(pode)h+='<div class="rap-novo"><select data-raptipo aria-label="Tipo da entrada">'+RAP_TIPOS.map(function(t){return '<option'+(t===RAP.tipo?' selected':'')+'>'+t+'</option>';}).join('')+'</select>'+
     '<textarea data-raptxt rows="2" placeholder="Nova entrada: o que foi fixado, em uma ou duas frases (Ctrl+Enter salva)" aria-label="Texto da entrada">'+esc(RAP.txt)+'</textarea>'+
@@ -670,7 +671,7 @@ function rapHtml(nq,duas){
 function rapGrava(ops,msg,ok){RAP.grav=true;xManual();
   fetch('/api/editor',{method:'POST',credentials:'same-origin',cache:'no-store',headers:Object.assign({'Content-Type':'application/json'},(typeof EDCMT!=='undefined'&&EDCMT)?{'x-cmt':'1','x-cmt-chave':EDCMTK}:{}),body:JSON.stringify({msg:msg,colecoes:{rap:ops}})})
   .then(function(r){return r.json().catch(function(){return {};}).then(function(j){if(!r.ok)throw new Error(j.erro||('HTTP '+r.status));return j;});})
-  .then(function(){RAP.grav=false;ok();xManual();toast('Gravado no Breviário');})
+  .then(function(){RAP.grav=false;ok();xManual();toast('Gravado nas Diretrizes');})
   .catch(function(e){RAP.grav=false;xManual();toast('Não foi possível gravar: '+e.message);});}
 function rapCarrega(){if(!window.CMT_SITE)return;fetch('/api/rapidas',{credentials:'same-origin',cache:'no-store'}).then(function(r){if(!r.ok)throw 0;return r.json();}).then(function(j){RAP.vivo=j.registros||[];if(!$('#v-dir').hidden)xManual();}).catch(function(){});}
 document.addEventListener('cmt-acesso',function(){rapCarrega();if(!$('#v-dir').hidden&&ED)xManual();});
@@ -679,7 +680,7 @@ function rapBase(){if(!RAP.vivo)RAP.vivo=((ED&&ED.rapidas)||[]).slice();return R
 function rapNovo(){var t=RAP.txt.trim();if(!t){toast('Escreva a entrada');return;}var A=window.CMT_ACESSO?window.CMT_ACESSO():{};
   var d=new Date(),id='rap-'+d.toISOString().slice(0,10).replace(/-/g,'')+'-'+d.getTime().toString(36).slice(-5);
   var rec={id:id,data:d.toISOString().slice(0,10),tipo:RAP.tipo,texto:t,origem:RAP.orig.trim(),autor:A.usuario||'',situacao:'nova',destino:''};
-  rapGrava([{op:'set',id:id,rec:rec,orig:'__novo__',idx:0}],'Breviário: entrada rápida ('+RAP.tipo.toLowerCase()+')',function(){rapBase().unshift(rec);RAP.txt='';RAP.orig='';});}
+  rapGrava([{op:'set',id:id,rec:rec,orig:'__novo__',idx:0}],'Diretrizes: entrada rápida ('+RAP.tipo.toLowerCase()+')',function(){rapBase().unshift(rec);RAP.txt='';RAP.orig='';});}
 function rapMuda(id,fn,msg){var r=rapAcha(id);if(!r)return;var o=rapJ(r),n=JSON.parse(o);if(fn(n)===false)return;
   rapGrava([{op:'set',id:id,rec:n,orig:o,idx:0}],msg,function(){var L=rapBase();var i=L.indexOf(rapAcha(id));if(i>=0)L[i]=n;});}
 /* manual gerado das diretrizes (dados): no editor, é o que se edita no lugar; no Compendium vale o manual de redação de editorial_d.js */
@@ -748,10 +749,10 @@ $('#x-man').addEventListener('click',function(e){var b=e.target.closest('[data-r
   if(b.hasAttribute('data-rapf')){RAP.filtro=b.getAttribute('data-rapf');xManual();return;}
   if(b.hasAttribute('data-rapadd')){rapNovo();return;}
   var id=b.getAttribute('data-rapinc')||b.getAttribute('data-rapsit')||b.getAttribute('data-rapdel');
-  if(b.hasAttribute('data-rapinc')){var dst=window.prompt('Onde foi incorporada? (ex.: Manual · Vocabulário, modelo, parágrafo)','');if(dst===null)return;rapMuda(id,function(n){n.situacao='incorporada';n.destino=dst.trim();},'Breviário: entrada rápida incorporada');return;}
-  if(b.hasAttribute('data-rapsit')){rapMuda(id,function(n){n.situacao='nova';n.destino='';},'Breviário: entrada rápida reaberta');return;}
+  if(b.hasAttribute('data-rapinc')){var dst=window.prompt('Onde foi incorporada? (ex.: Manual · Vocabulário, modelo, parágrafo)','');if(dst===null)return;rapMuda(id,function(n){n.situacao='incorporada';n.destino=dst.trim();},'Diretrizes: entrada rápida incorporada');return;}
+  if(b.hasAttribute('data-rapsit')){rapMuda(id,function(n){n.situacao='nova';n.destino='';},'Diretrizes: entrada rápida reaberta');return;}
   if(b.hasAttribute('data-rapdel')){if(!window.confirm('Excluir esta entrada rápida?'))return;var r=rapAcha(id);if(!r)return;
-    rapGrava([{op:'del',id:id,orig:rapJ(r)}],'Breviário: entrada rápida excluída',function(){var L=rapBase();L.splice(L.indexOf(rapAcha(id)),1);});}});
+    rapGrava([{op:'del',id:id,orig:rapJ(r)}],'Diretrizes: entrada rápida excluída',function(){var L=rapBase();L.splice(L.indexOf(rapAcha(id)),1);});}});
 $('#x-man').addEventListener('input',function(e){if(e.target.matches('[data-raptxt]')){RAP.txt=e.target.value;return;}if(e.target.matches('[data-raporig]')){RAP.orig=e.target.value;return;}});
 $('#x-man').addEventListener('change',function(e){if(e.target.matches('[data-raptipo]'))RAP.tipo=e.target.value;});
 $('#x-man').addEventListener('keydown',function(e){if(e.target.matches('[data-raptxt]')&&(e.ctrlKey||e.metaKey)&&e.key==='Enter'){e.preventDefault();rapNovo();}});

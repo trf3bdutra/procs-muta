@@ -4023,3 +4023,19 @@ html body.hero-redesign-v53 #topo-u :is(#pv-nav-main,#hero-area-header-tabs,#her
 .ap-ajs{display:grid;gap:2px;padding:8px 0 4px;border-bottom:1px dashed var(--line)}.ap-ajs .ap-ti2{font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted-fg);margin-bottom:4px}.ap-ajs>small{font-size:10.5px}
 .ap-aj .ap-off{opacity:.5}.ap-aj select{font:inherit;padding:2px 6px;border:1px solid var(--line);border-radius:6px;background:transparent;color:inherit}
 .ap-ajr{display:flex;flex-wrap:wrap;gap:6px;justify-content:flex-end;padding-top:8px}.ap-ajr .ap-perigo{border-color:#c62828;color:#c62828}
+/* 0.78 · conformidade enxuta: cinco blocos com ✓ ou contagem, ações no editor e a linha do modelo */
+.cf-bk{border:1px solid var(--border);border-radius:8px;background:var(--card);margin:6px 0;padding:0 10px}
+.cf-bk>summary{display:flex;gap:8px;align-items:center;padding:8px 0;cursor:pointer;list-style:none;font-size:12.5px}
+.cf-bk>summary::-webkit-details-marker{display:none}
+.cf-bk>summary small{margin-left:auto;color:var(--muted-fg);font-size:10.5px}
+.cf-bk[open]>summary{border-bottom:1px solid var(--border);margin-bottom:8px}
+.cf-bk>ul,.cf-bk>.bar,.cf-bk>p{margin-bottom:8px}
+.cf-bk-st{min-width:20px;height:20px;border-radius:999px;display:inline-flex;align-items:center;justify-content:center;font-size:10.5px;font-weight:700;background:#f3e3b5;color:#6a5014}
+.cf-bk-st[data-ok="1"]{background:#d6ebdf;color:#1f5a3c}.cf-bk-st[data-ok="sug"]{background:#dfe7e3;color:#36564d}
+.cf-bk[data-k=pendencias] .cf-bk-st[data-ok="0"],.cf-bk[data-k=estrutura] .cf-bk-st[data-ok="0"],.cf-bk[data-k=resultado] .cf-bk-st[data-ok="0"]{background:#f1c9c4;color:#7d241e}
+.cf-acoes{display:flex;gap:6px;flex-wrap:wrap;margin-top:6px}
+.cf-modelo{font-size:11.5px;margin:6px 0;display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+html[data-tema=escuro] .cf-bk-st{background:#4a3d1c;color:#f0dca4}
+html[data-tema=escuro] .cf-bk-st[data-ok="1"]{background:#1f3d2e;color:#a9dcbf}
+html[data-tema=escuro] .cf-bk-st[data-ok="sug"]{background:#24363a;color:#b9d0cb}
+html[data-tema=escuro] .cf-bk[data-k=pendencias] .cf-bk-st[data-ok="0"],html[data-tema=escuro] .cf-bk[data-k=estrutura] .cf-bk-st[data-ok="0"],html[data-tema=escuro] .cf-bk[data-k=resultado] .cf-bk-st[data-ok="0"]{background:#4c2420;color:#f3c2bc}

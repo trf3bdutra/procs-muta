@@ -5,8 +5,8 @@
  "processo": "5005634-69.2024.4.03.6000",
  "sessao": "2026-12-07",
  "item": 52,
- "origem": "Revisão contra os autos em 30/11/2026: retirado da jurisprudência da ementa trecho truncado sem número de processo",
- "atualizado_em": "2026-11-30",
+ "origem": "Item 2 da ementa no padrão \"A discussão consiste em\", a pedido do gestor (01/12/2026); texto lançado no PJe",
+ "atualizado_em": "2026-12-01",
  "secoes": {
   "relatorio": [
    "Trata-se de apelação à sentença (ID 369654720) que, em cumprimento de sentença proferida na ACP 0005019-15.1997.4.03.6000 para incorporação, a partir de janeiro de 1993, do reajuste de 28,86% (Leis 8.622/1993 e 8.627/1993) às remunerações de servidores públicos civis federais, ativos, inativos e pensionistas, acolheu a impugnação ao cumprimento de sentença, reconheceu a ausência de título executivo em razão de acordo administrativo e extinguiu o processo sem resolução do mérito, com fundamento no artigo 485, inciso VI, do Código de Processo Civil, fixando honorários advocatícios em 10% sobre o valor atualizado da causa, com exigibilidade suspensa nos termos do artigo 98, § 3º, do Código de Processo Civil.",
@@ -50,7 +50,7 @@
    "I. Caso em exame",
    "1. Em cumprimento de sentença proferida na ACP 0005019-15.1997.4.03.6000 para incorporação, a partir de janeiro de 1993, do reajuste de 28,86% (Leis 8.622/1993 e 8.627/1993) às remunerações de servidores públicos civis federais, ativos, inativos e pensionistas, a sentença acolheu a impugnação ao cumprimento de sentença e extinguiu o processo, sem resolução do mérito, em razão da comprovação de acordo administrativo.",
    "II. Questão em discussão",
-   "2. A questão em discussão consiste em saber se a adesão a acordo administrativo para recebimento da vantagem de 28,86%, demonstrada por termo e registros funcionais e financeiros, impede o cumprimento individual da sentença coletiva.",
+   "2. A discussão consiste em saber se a adesão a acordo administrativo para recebimento da vantagem de 28,86%, demonstrada por termo e registros funcionais e financeiros, impede o cumprimento individual da sentença coletiva.",
    "III. Razões de decidir",
    "3. Sobre a incorporação da vantagem de 28,86%, previram a MP 1.704, de 30/06/1998, e as sucessivamente editadas até a MP 2.169-43, de 24/08/2001, a possibilidade de pagamento administrativo para satisfação do direito mediante acordo individual (artigo 6º) ou transação administrativa sujeita à homologação judicial no caso de servidor em litígio judicial (artigo 7º), até o prazo de 19/02/1999, prorrogado para 19/05/1999. O acordo individual, destinada aos servidores sem prévia ação judicial, prescinde de homologação judicial (Tema 550/STJ) e a transação administrativa, para os que têm ação judicial proposta, exige, a partir da MP 1.962-33, de 21/12/2000, a homologação judicial da transação, suprindo-se a falta do instrumento, em caso de extravio, por fichas financeiras expedidas pelo SIAPE (Tema 1.102/STJ).",
    "4. As fichas financeiras registram pagamentos da vantagem sob a rubrica “00955 VANTAGEM ADMINIST. 28.86%-ATIV”. A impugnação também contém termo de acordo administrativo datado de 23/04/1999 e consulta ao Sistema Integrado de Administração de Recursos Humanos com registro de opção por acordo. Ausente prova de demanda individual pendente à época da avença, os elementos documentais corroboram a existência de acordo individual.",
@@ -91,10 +91,23 @@
     "ementa": 14,
     "acordao": 1
    }
+  },
+  {
+   "id": "v3",
+   "rotulo": "Padrão da ementa de 01/12/2026",
+   "por": "Claude",
+   "em": "2026-12-01",
+   "origem": "Item 2 da ementa no padrão \"A discussão consiste em\", a pedido do gestor (01/12/2026); texto lançado no PJe",
+   "paragrafos": {
+    "relatorio": 4,
+    "voto": 29,
+    "ementa": 14,
+    "acordao": 1
+   }
   }
  ],
- "vigente": "v2",
- "rotulo": "Revisão de 30/11/2026",
+ "vigente": "v3",
+ "rotulo": "Padrão da ementa de 01/12/2026",
  "registrado_por": "Claude",
  "edicoes_na_versao": 0
 }

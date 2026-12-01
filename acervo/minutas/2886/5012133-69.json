@@ -5,8 +5,8 @@
  "processo": "5012133-69.2024.4.03.6000",
  "sessao": "2026-12-07",
  "item": 72,
- "origem": "Atualizada em 30/11/2026 ao texto vigente dos acórdãos de 28,86% de 14/11 e 30/11/2026: tirada a abertura \"A controvérsia envolve discutir…\"; acrescentado o bloco \"Tampouco procedem os demais fundamentos…\" (art. 293 do CPC/1973, item II do Tema 1.075, Tema 480/STJ). Relatório sem alteração.",
- "atualizado_em": "2026-11-30",
+ "origem": "Item 2 da ementa no padrão \"A discussão consiste em\", a pedido do gestor (01/12/2026); texto lançado no PJe",
+ "atualizado_em": "2026-12-01",
  "secoes": {
   "relatorio": [
    "Trata-se de apelação à sentença (ID 400335484) que, em cumprimento de sentença promovido pelo espólio da servidora na ACP 0005019-15.1997.4.03.6000 para incorporação, a partir de janeiro de 1993, do reajuste de 28,86% (Leis 8.622/1993 e 8.627/1993) às remunerações de servidores públicos civis federais, ativos, inativos e pensionistas, extinguiu o processo sem resolução do mérito, por ilegitimidade ativa da exequente, fixada verba honorária de 10% sobre o valor atualizado da causa, suspensa a exigibilidade nos termos do artigo 98, § 3º, do CPC.",
@@ -50,7 +50,7 @@
    "I. Caso em exame",
    "1. Em cumprimento de sentença proferida na ACP 0005019-15.1997.4.03.6000 para incorporação, a partir de janeiro de 1993, do reajuste de 28,86% (Leis 8.622/1993 e 8.627/1993) às remunerações de servidores públicos civis federais, ativos, inativos e pensionistas, houve extinção do processo, sem resolução do mérito, por alegada ausência de vínculo da exequente com os limites territoriais de competência do órgão prolator da condenação.",
    "II. Questão em discussão",
-   "2. Definir o alcance da coisa julgada na ACP 0005019-15.1997.4.03.6000 para exame da legitimidade ativa para o cumprimento de sentença.",
+   "2. A discussão consiste em definir o alcance da coisa julgada na ACP 0005019-15.1997.4.03.6000 para exame da legitimidade ativa para o cumprimento de sentença.",
    "III. Razões de decidir",
    "3. Cabe observar, inicialmente, que não se cogita de sobrestamento do feito, por afetação do Tema 1.433/STJ, pois tal providência somente foi determinada em relação aos casos de recurso especial ou agravo em recurso especial em tramitação na Vice-Presidência da Corte ou no próprio Superior Tribunal de Justiça (ProAfR no REsp 2.234.888, Rel. Min. AFRÂNIO VILELA, j. em 05/05/2026), não obstando, portanto, o julgamento do presente recurso. A preliminar de ilegitimidade ativa, suscitada em contrarrazões, confunde-se com o próprio objeto do recurso.",
    "4. Da leitura dos pedidos da inicial da ACP 0005019-15.1997.4.03.6000 não é possível extrair qualquer limitação de abrangência territorial da coisa julgada na ação civil pública, por ausência de menção expressa nesse sentido. A relação apresentada pelo Ministério Público Federal, em aditamento, somente indicou os órgãos da União e entidades da administração pública indireta abrangidos pela demanda, sem restrição geográfica, sendo apontados endereços das respectivas regionais em Mato Grosso do Sul apenas para indicar locais em que poderiam ser citados e intimados, sem que se permita extrair de tal providência qualquer limitação territorial da pretensão. Tampouco o título executivo judicial possibilita tal interpretação, pois igualmente sentença, os acórdãos e as decisões posteriores não fizeram nenhuma restrição expressa aos limites territoriais de sua eficácia.",
@@ -68,8 +68,8 @@
    "Deu provimento à apelação."
   ]
  },
- "vigente": "v2",
- "rotulo": "Atualizada ao texto de 14/11 e 30/11",
+ "vigente": "v3",
+ "rotulo": "Padrão da ementa de 01/12/2026",
  "registrado_por": "Claude",
  "padrao": "",
  "edicoes_na_versao": 0,
@@ -93,6 +93,19 @@
    "por": "Claude",
    "em": "2026-11-30",
    "origem": "Atualizada em 30/11/2026 ao texto vigente dos acórdãos de 28,86% de 14/11 e 30/11/2026: tirada a abertura \"A controvérsia envolve discutir…\"; acrescentado o bloco \"Tampouco procedem os demais fundamentos…\" (art. 293 do CPC/1973, item II do Tema 1.075, Tema 480/STJ). Relatório sem alteração.",
+   "paragrafos": {
+    "relatorio": 4,
+    "voto": 29,
+    "ementa": 17,
+    "acordao": 1
+   }
+  },
+  {
+   "id": "v3",
+   "rotulo": "Padrão da ementa de 01/12/2026",
+   "por": "Claude",
+   "em": "2026-12-01",
+   "origem": "Item 2 da ementa no padrão \"A discussão consiste em\", a pedido do gestor (01/12/2026); texto lançado no PJe",
    "paragrafos": {
     "relatorio": 4,
     "voto": 29,

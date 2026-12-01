@@ -444,7 +444,8 @@
 
   /* ---------- 0.25 · inserir no editor do PJe (parágrafo-padrão, citação de precedente) na posição do cursor ----------
      Cola como colagem comum (o editor converte o HTML no formato dele); sem cursor no editor, vai para o fim. */
-  function editorAlvo() {
+  function editorAlvo() { return editoresEditaveis()[0] || null; }
+  function editoresEditaveis() {
     var R = [];
     var ok = function (el, d) { if (el && visivel(el.ownerDocument === document ? el : (d.defaultView && d.defaultView.frameElement) || el)) R.push({ el: el, doc: d }); };
     todos('.ProseMirror[contenteditable="true"]').forEach(function (el) { if (!(el.parentElement && el.parentElement.closest('.ProseMirror'))) ok(el, document); });
@@ -455,7 +456,7 @@
       if ((d.body.isContentEditable || d.designMode === 'on') && visivel(f)) R.push({ el: d.body, doc: d });
     });
     if (!R.length) todos('[contenteditable="true"], .ck-editor__editable').forEach(function (el) { if (!(el.parentElement && el.parentElement.closest('[contenteditable="true"]'))) ok(el, document); });
-    return R[0] || null;
+    return R;
   }
   function inserirNoEditor(html, texto) {
     var A = editorAlvo(); if (!A) return { erro: 'Nenhum editor de texto aberto nesta tela do PJe.' };
@@ -479,6 +480,76 @@
       if (!msg || msg.tipo !== 'muta-inserir') return;
       if (!editorAlvo()) return;
       responder(inserirNoEditor(String(msg.html || ''), String(msg.texto || '')));
+    });
+  } catch (e) {}
+
+  /* ---------- 0.78 · conformidade: trocar ou selecionar um trecho no editor (só o trecho; nunca salva) ----------
+     Cada pedido traz o texto do parágrafo (como a leitura o devolveu), a posição e o trecho. Acha o bloco folha com o
+     mesmo texto, a ocorrência do trecho mais próxima da posição e monta a seleção sobre os nós de texto. A troca entra
+     como colagem de texto simples (o editor registra no desfazer, Ctrl+Z). */
+  function textoLimpo(t) { return limpa(t); }
+  function blocoDoTrecho(A, x) {
+    var cands = [];
+    Array.prototype.forEach.call(A.el.querySelectorAll(BLOCOS), function (b) { if (!b.querySelector(BLOCOS)) cands.push(b); });
+    if (!cands.length) cands = [A.el];
+    /* parágrafos de texto igual: vale a ocorrência que a análise apontou (a 1ª, a 2ª…) */
+    var iguais = cands.filter(function (b) { return textoDe(b) === x.ptxt; });
+    return iguais[Math.min(x.ocorr || 0, iguais.length - 1)] || null;
+  }
+  function rangeDoTrecho(A, x, bloco) {
+    var d = A.doc, alvo = String(x.alvo || ''); if (!alvo || !bloco) return null;
+    /* texto do bloco como a leitura o vê (espaços seguidos viram um, <br> vira espaço), com o mapa de cada caractere
+       para o nó de origem: assim o trecho achado na análise é achado também aqui */
+    var mapa = [], txt = '', tw = d.createTreeWalker(bloco, 5 /* SHOW_ELEMENT | SHOW_TEXT */, null), n;
+    function poe(ch, ref) { var esp = /[\s\u00a0]/.test(ch); if (esp && (!txt || txt.charAt(txt.length - 1) === ' ')) return; txt += esp ? ' ' : ch; mapa.push(ref); }
+    while ((n = tw.nextNode())) {
+      if (n.nodeType === 1) { if (n.tagName === 'BR') poe(' ', { br: n }); continue; }
+      for (var i = 0; i < n.data.length; i++) poe(n.data.charAt(i), { no: n, o: i });
+    }
+    var al = alvo.replace(/[\s\u00a0]+/g, ' '), melhor = -1, dist = 1e9, k = txt.indexOf(al);
+    while (k >= 0) { var dd = Math.abs(k - (x.ini || 0)); if (dd < dist) { dist = dd; melhor = k; } k = txt.indexOf(al, k + 1); }
+    if (melhor < 0) return null;
+    var a = mapa[melhor], z = mapa[melhor + al.length - 1]; if (!a || !z) return null;
+    var rg = d.createRange();
+    if (a.br) rg.setStartBefore(a.br); else rg.setStart(a.no, a.o);
+    if (z.br) rg.setEndAfter(z.br); else rg.setEnd(z.no, z.o + 1);
+    return rg;
+  }
+  function trocarNoEditor(lista) {
+    /* o editor certo é o que tem os parágrafos analisados (com mais de um editor na tela, não vale o primeiro) */
+    var E = editoresEditaveis(); if (!E.length) return { erro: 'Nenhum editor de texto aberto nesta tela do PJe.' };
+    var A = E.map(function (a) { return { a: a, n: lista.filter(function (x) { return !!blocoDoTrecho(a, x); }).length }; }).sort(function (p, q) { return q.n - p.n; })[0].a;
+    var d = A.doc, w = d.defaultView, feitas = 0, falhas = 0;
+    try { A.el.focus(); } catch (e) {}
+    /* os blocos são achados antes de qualquer troca: várias no mesmo parágrafo chegam do fim para o começo */
+    var blocos = lista.map(function (x) { return blocoDoTrecho(A, x); }), atual = {};
+    lista.forEach(function (x, i) {
+      /* se o editor redesenhou o parágrafo depois de uma troca, procura pelo texto já trocado */
+      var ch = x.ptxt + '#' + (x.ocorr || 0);
+      var bl = blocos[i] && blocos[i].isConnected ? blocos[i] : (atual[ch] ? blocoDoTrecho(A, { ptxt: atual[ch], ocorr: 0 }) : null);
+      var rg = rangeDoTrecho(A, x, bl); if (!rg) { falhas++; return; }
+      var sel = w.getSelection(); sel.removeAllRanges(); sel.addRange(rg);
+      try { d.dispatchEvent(new w.Event('selectionchange')); } catch (e) {}
+      try { var el = rg.startContainer.parentElement; if (el && el.scrollIntoView) el.scrollIntoView({ block: 'center' }); } catch (e) {}
+      if (x.novo == null) { feitas++; return; }
+      var ok = false, novo = String(x.novo);
+      if (novo) {
+        try {
+          var dt = new w.DataTransfer(); dt.setData('text/plain', novo);
+          var ev = new w.ClipboardEvent('paste', { clipboardData: dt, bubbles: true, cancelable: true });
+          A.el.dispatchEvent(ev); ok = ev.defaultPrevented;
+        } catch (e) {}
+        if (!ok) { try { ok = d.execCommand('insertText', false, novo); } catch (e) {} }
+      } else { try { ok = d.execCommand('delete', false); } catch (e) {} }
+      if (ok) { feitas++; var base = atual[ch] || x.ptxt; if (base.slice(x.ini, x.fim) === x.alvo) atual[ch] = textoLimpo(base.slice(0, x.ini) + novo + base.slice(x.fim)); } else falhas++;
+    });
+    return { ok: true, feitas: feitas, falhas: falhas };
+  }
+  try {
+    chrome.runtime.onMessage.addListener(function (msg, sender, responder) {
+      if (!msg || msg.tipo !== 'muta-trocar') return;
+      if (!editorAlvo()) return;
+      responder(trocarNoEditor(Array.isArray(msg.lista) ? msg.lista : []));
     });
   } catch (e) {}
 

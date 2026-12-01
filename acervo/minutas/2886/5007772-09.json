@@ -5,8 +5,8 @@
  "processo": "5007772-09.2024.4.03.6000",
  "sessao": "2026-12-07",
  "item": 65,
- "origem": "Minuta da LIA conferida no gabinete (lotes de 17 e 18/11/2026)",
- "atualizado_em": "2026-11-18",
+ "origem": "Item 2 da ementa no padrão \"A discussão consiste em\", a pedido do gestor (01/12/2026); texto lançado no PJe",
+ "atualizado_em": "2026-12-01",
  "secoes": {
   "relatorio": [
    "Trata-se de apelação à sentença (ID 399051256) que, em cumprimento de sentença promovido por pensionista na ACP 0005019-15.1997.4.03.6000 para incorporação, a partir de janeiro de 1993, do reajuste de 28,86% (Leis 8.622/1993 e 8.627/1993) às remunerações de servidores públicos civis federais, ativos, inativos e pensionistas, reconheceu a ilegitimidade ativa da exequente, por ausência de vínculo com o Estado de Mato Grosso do Sul, e a inexistência de título executivo em razão de acordo administrativo, extinguindo o processo sem resolução do mérito, com condenação em honorários advocatícios de 10% sobre o valor atualizado da causa, suspensa a exigibilidade nos termos do artigo 98, § 3º, do CPC.",
@@ -73,7 +73,7 @@
    "I. Caso em exame",
    "1. Em cumprimento de sentença proferida na ACP 0005019-15.1997.4.03.6000 para incorporação, a partir de janeiro de 1993, do reajuste de 28,86% (Leis 8.622/1993 e 8.627/1993) às remunerações de servidores públicos civis federais, ativos, inativos e pensionistas, houve extinção do processo sem resolução do mérito, por não possuir a parte exequente vínculo com os limites territoriais de competência do órgão prolator da condenação e por realização de acordo administrativo, fixada verba honorária de 10% sobre o valor atualizado da causa, suspensa a exigibilidade nos termos do artigo 98, § 3º, do CPC.",
    "II. Questão em discussão",
-   "2. A controvérsia envolve definir o alcance da coisa julgada na ACP 0005019-15.1997.4.03.6000 para exame da legitimidade ativa para o cumprimento de sentença e verificar a viabilidade da pretensão face à alegação de transação extrajudicial do reajuste de 28,86%.",
+   "2. A discussão consiste em definir o alcance da coisa julgada na ACP 0005019-15.1997.4.03.6000 para exame da legitimidade ativa para o cumprimento de sentença e verificar a viabilidade da pretensão face à alegação de transação extrajudicial do reajuste de 28,86%.",
    "III. Razões de decidir",
    "3. Da leitura dos pedidos da inicial da ACP 0005019-15.1997.4.03.6000 não é possível extrair qualquer limitação de abrangência territorial da coisa julgada na ação civil pública, por ausência de menção expressa neste sentido. A relação apresentada pelo Ministério Público Federal, em aditamento, somente indicou os órgãos da União e entidades da administração pública indireta abrangidos pela demanda, sem restrição geográfica, sendo apontados endereços das respectivas regionais em Mato Grosso do Sul apenas para indicar locais em que poderiam ser citados e intimados, sem que se permita extrair de tal providência qualquer limitação territorial da pretensão. Tampouco o título executivo judicial possibilita tal interpretação, pois igualmente a sentença, acórdãos e decisões posteriores não fizeram nenhuma restrição expressa aos limites territoriais de sua eficácia.",
    "4. Conquanto o artigo 16 da Lei 7.347/1985, na redação da Lei 9.494/1997, estivesse vigente à época do ajuizamento da ação em 18/09/1997, da sentença em 02/07/2001 e do trânsito em julgado em 02/08/2019, é certo que, em 08/04/2021, no julgamento do RE 1.101.937 (Tema 1.075), foi reconhecida, sem modulação, a inconstitucionalidade da limitação territorial automática de sentenças em ações civis públicas com repristinação expressa da redação original daquele preceito legal.",
@@ -92,5 +92,37 @@
   "acordao": [
    "Negou provimento à apelação."
   ]
- }
+ },
+ "versoes": [
+  {
+   "id": "v1",
+   "rotulo": "Minuta inicial do lote",
+   "por": "",
+   "em": "2026-11-18",
+   "origem": "Minuta da LIA conferida no gabinete (lotes de 17 e 18/11/2026)",
+   "paragrafos": {
+    "relatorio": 4,
+    "voto": 52,
+    "ementa": 19,
+    "acordao": 1
+   }
+  },
+  {
+   "id": "v2",
+   "rotulo": "Padrão da ementa de 01/12/2026",
+   "por": "Claude",
+   "em": "2026-12-01",
+   "origem": "Item 2 da ementa no padrão \"A discussão consiste em\", a pedido do gestor (01/12/2026); texto lançado no PJe",
+   "paragrafos": {
+    "relatorio": 4,
+    "voto": 52,
+    "ementa": 19,
+    "acordao": 1
+   }
+  }
+ ],
+ "vigente": "v2",
+ "rotulo": "Padrão da ementa de 01/12/2026",
+ "registrado_por": "Claude",
+ "edicoes_na_versao": 0
 }

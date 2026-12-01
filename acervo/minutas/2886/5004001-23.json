@@ -5,8 +5,8 @@
  "processo": "5004001-23.2024.4.03.6000",
  "sessao": "2026-12-07",
  "item": 81,
- "origem": "Minuta elaborada a partir dos autos digitais e do texto vigente do grupo 1 (base 5008175-75, lido no PJe em 21/11/2026).",
- "atualizado_em": "2026-11-23",
+ "origem": "Item 2 da ementa no padrão \"A discussão consiste em\", a pedido do gestor (01/12/2026); texto lançado no PJe",
+ "atualizado_em": "2026-12-01",
  "secoes": {
   "relatorio": [
    "Trata-se de apelação à sentença (ID 395915666) que, em cumprimento de sentença proferida na ACP 0005019-15.1997.4.03.6000 para incorporação, a partir de janeiro de 1993, do reajuste de 28,86% (Leis 8.622/1993 e 8.627/1993) às remunerações de servidores públicos civis federais, ativos, inativos e pensionistas, acolheu a impugnação do Instituto Nacional de Colonização e Reforma Agrária - INCRA e extinguiu o processo, sem resolução do mérito, nos termos do artigo 485, VI, do CPC, por ilegitimidade ativa, à falta de comprovação de vínculo da parte exequente com o Estado de Mato Grosso do Sul. Condenou a parte exequente ao pagamento de custas e honorários advocatícios, fixados nos percentuais mínimos do artigo 85, § 3º, do CPC, aplicados de forma escalonada sobre o valor atualizado da causa.",
@@ -51,7 +51,7 @@
    "I. Caso em exame",
    "1. Em cumprimento de sentença relativo à ACP 0005019-15.1997.4.03.6000 para incorporação a partir de janeiro de 1993 de 28,86% (Leis 8.622/1993 e 8.627/1993) às remunerações de servidores públicos civis federais, ativos, inativos e pensionistas, houve acolhimento de impugnação, com extinção do processo, sem resolução do mérito, por ilegitimidade ativa, à falta de comprovação de vínculo da parte exequente com o Estado de Mato Grosso do Sul, e condenação da parte exequente em custas e honorários advocatícios.",
    "II. Questão em discussão",
-   "2. Definir, como objeto central da controvérsia, o alcance da coisa julgada firmada na ACP 0005019-15.1997.4.03.6000 para exame da legitimidade ativa para o cumprimento de sentença.",
+   "2. A discussão consiste em definir o alcance da coisa julgada firmada na ACP 0005019-15.1997.4.03.6000 para exame da legitimidade ativa para o cumprimento de sentença.",
    "III. Razões de decidir",
    "3. Cabe observar, inicialmente, que não se cogita de sobrestamento do feito, por afetação do Tema 1.433/STJ, pois tal providência somente foi determinada em relação aos casos de recurso especial ou agravo em recurso especial em tramitação na Vice-Presidência da Corte ou no próprio Superior Tribunal de Justiça (ProAfR no REsp 2.234.888, Rel. Min. AFRÂNIO VILELA, julgado em 05/05/2026), não obstando, portanto, o julgamento do presente recurso.",
    "4. Da leitura dos pedidos da inicial da ACP 0005019-15.1997.4.03.6000 não é possível extrair qualquer limitação de abrangência territorial da coisa julgada na ação civil pública, por ausência de menção expressa neste sentido. A relação apresentada pelo Ministério Público Federal, em aditamento, somente indicou os órgãos da União e entidades da administração pública indireta abrangidos pela demanda, sem restrição geográfica, sendo apontados endereços das respectivas regionais em Mato Grosso do Sul apenas para indicar locais em que poderiam ser citados e intimados, sem que se permita extrair de tal providência qualquer limitação territorial da pretensão. Tampouco o título executivo judicial possibilita tal interpretação, pois igualmente sentença, acórdãos e decisões posteriores não fizeram nenhuma restrição expressa aos limites territoriais de sua eficácia.",
@@ -70,5 +70,37 @@
   "acordao": [
    "Deu provimento à apelação."
   ]
- }
+ },
+ "versoes": [
+  {
+   "id": "v1",
+   "rotulo": "Minuta inicial do lote",
+   "por": "",
+   "em": "2026-11-23",
+   "origem": "Minuta elaborada a partir dos autos digitais e do texto vigente do grupo 1 (base 5008175-75, lido no PJe em 21/11/2026).",
+   "paragrafos": {
+    "relatorio": 4,
+    "voto": 30,
+    "ementa": 19,
+    "acordao": 1
+   }
+  },
+  {
+   "id": "v2",
+   "rotulo": "Padrão da ementa de 01/12/2026",
+   "por": "Claude",
+   "em": "2026-12-01",
+   "origem": "Item 2 da ementa no padrão \"A discussão consiste em\", a pedido do gestor (01/12/2026); texto lançado no PJe",
+   "paragrafos": {
+    "relatorio": 4,
+    "voto": 30,
+    "ementa": 19,
+    "acordao": 1
+   }
+  }
+ ],
+ "vigente": "v2",
+ "rotulo": "Padrão da ementa de 01/12/2026",
+ "registrado_por": "Claude",
+ "edicoes_na_versao": 0
 }

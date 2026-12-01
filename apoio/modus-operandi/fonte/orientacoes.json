@@ -46,6 +46,10 @@
     [
      "ARTIGO 489, I, DO CPC",
      "Suma do pedido, da resposta e das principais ocorrências."
+    ],
+    [
+     "REEXAME PREVIDENCIÁRIO",
+     "Em votos previdenciários, mencionar reexame necessário no relatório somente se a sentença foi submetida a ele ou se o INSS impugnou a dispensa (como argumento recursal). Se não houve submissão nem insurgência do INSS, não afastar novamente no voto. Se submetida, examinar e afastar pelo valor da condenação conforme orientação do relator, demonstrando o cabimento da dispensa no caso concreto (artigo 496, § 3º, I, do CPC)."
     ]
    ]
   },
@@ -61,6 +65,10 @@
     [
      "PEDIDO",
      "Fechar com o pedido: “pelo que requereu …”."
+    ],
+    [
+     "EXAUSTIVIDADE",
+     "Relatar todos os argumentos específicos efetivamente apresentados pela parte, e não apenas os títulos dos capítulos. Individualizar cada fundamento (ex.: especialidade inadequada do perito e quesitos A, B e C não respondidos); condensar repetições e reunir fundamentos conexos sem omitir conteúdo nem criar argumento inexistente. Nas peças-modelo do INSS, excluir alegações genéricas sem relação com o caso concreto."
     ]
    ],
    "ju": [
@@ -236,6 +244,10 @@
     [
      "ENFRENTAMENTO",
      "“Nem se alegue …” ou “Contrariamente …” para afastar a tese do recurso."
+    ],
+    [
+     "CORRESPONDÊNCIA RELATÓRIO–VOTO",
+     "Enfrentar todos os argumentos específicos do relatório, inclusive os menos relevantes, com profundidade proporcional à importância de cada um; explicar por que cada argumento altera ou não a conclusão. Conferir a correspondência em ambos os sentidos: questões recursais enfrentadas no voto devem estar no relatório, ressalvadas questões cognoscíveis de ofício e observado o contraditório. Trata-se de padrão interno mais rigoroso que o mínimo do artigo 489, § 1º, IV, do CPC."
     ]
    ],
    "ju": [
@@ -263,6 +275,10 @@
     [
      "PRECEDENTES",
      "Observar os precedentes do artigo 927 do CPC; distinguir com fundamento (artigo 489, § 1º, VI)."
+    ],
+    [
+     "TNU",
+     "Priorizar julgados do STF, STJ e TRF3; subsidiariamente, outros TRFs. Não citar diretamente jurisprudência, Temas ou Súmulas da TNU, inclusive em especialidade. Se não houver precedente pertinente nas Cortes Superiores, procurar julgado do TRF3 que adote o entendimento pertinente e citar o julgado do TRF3, sem ocultar precedente obrigatório aplicável."
     ]
    ]
   },
@@ -437,41 +453,53 @@
    "ed": [
     [
      "CABEÇALHO",
-     "Negrito e caixa alta. Ramo → classe → assunto → conclusão, em até 3 linhas."
+     "Em negrito e caixa alta, na ordem: ramo do Direito → classe processual → assunto principal → conclusão; preferencialmente em até três linhas (quatro apenas se o caso for muito complexo)."
     ],
     [
      "CASO EM EXAME",
-     "Sem “Trata-se de”."
+     "Descrever diretamente a ação, o recurso ou o incidente, a hipótese, o fato relevante e o pedido principal, sem “Trata-se”; pode ocupar mais de um parágrafo. Os dados objetivos vêm da Ficha Única/Prontuário, com preenchimento automático e edição preservada; não redigitar informação já registrada no relatório ou no voto."
     ],
     [
      "QUESTÃO EM DISCUSSÃO",
-     "Um só item: “A questão em discussão consiste em saber se …”."
+     "Usar a fórmula “A questão em discussão consiste em saber se …”. Se houver mais de uma questão, enumerá-las e manter a mesma ordem na fundamentação, no fecho e na ementa."
     ],
     [
      "RAZÕES DE DECIDIR",
-     "Um fundamento por item."
+     "Derivar do voto final efetivamente produzido; um fundamento determinante por item, na mesma sequência do voto. Não acrescentar fundamento ausente do voto nem repetir dados ou argumentos já expostos."
+    ],
+    [
+     "DISPOSITIVO",
+     "Síntese fiel do resultado e do comando decisório do voto, gerada a partir do dispositivo efetivamente redigido e editável para ajuste editorial. Deve permanecer coerente com o voto, a Ficha/Prontuário e a proclamação; não compor resultado autônomo."
+    ],
+    [
+     "CONFERÊNCIA CRUZADA",
+     "Confrontar a ementa com relatório, voto, dispositivo e acórdão/proclamação. Verificar se o caso e as questões correspondem ao relatório; se as razões reproduzem a ratio decidendi do voto, sem fundamento estranho nem omissão decisiva; se o resultado e a extensão do provimento coincidem com o dispositivo; e se o acórdão espelha o resultado do voto, com ajuste apenas da pessoa verbal. A conferência automática verifica estrutura e alertas redacionais; a compatibilidade material exige revisão humana."
     ],
     [
      "ITENS",
-     "Numeração contínua e em negrito. Frases com até 40 palavras e menos de 5 vírgulas. Sem ID."
+     "Numeração contínua e em negrito; frases preferencialmente com até 40 palavras e menos de cinco vírgulas; sem IDs, nomes das partes ou doutrina."
     ],
     [
      "RODAPÉ",
-     "Rótulos em itálico após “__________”."
+     "Após “__________”, inserir os rótulos em itálico. Relacionar apenas dispositivos e precedentes efetivamente utilizados no voto, em ordem STF → STJ → TRF-3; outros TRFs apenas subsidiariamente, quando efetivamente utilizados. Não citar jurisprudência, Temas ou Súmulas da TNU."
     ]
    ],
    "ju": [
     [
-     "O QUE DEVE CONSTAR",
-     "O caso, a questão decidida, os fundamentos determinantes e o resultado, tal como no voto."
+     "INTEGRAÇÃO COM O VOTO E A FICHA",
+     "A Ficha Única/Prontuário é a fonte dos dados objetivos do processo; o voto é a fonte dos fundamentos e do resultado. A ementa deve derivar do voto e do dispositivo efetivamente produzidos, não ser composta de forma independente a partir da ficha. Uma mesma informação não deve ser cadastrada separadamente para relatório, voto e ementa. O preenchimento automático sugere os dados disponíveis, mas preserva a edição editorial."
     ],
     [
-     "TESE",
-     "Só quando houver tese de julgamento; não incluir a seção por obrigação."
+     "HONORÁRIOS",
+     "O bloco de honorários é montado pela solução compatível com o resultado, a espécie processual, a verba fixada na origem, a parte recorrente e a gratuidade confirmada na ficha. Só mencionar gratuidade quando efetivamente concedida; provimento integral ou parcial afasta a majoração recursal; observar o Tema 1.059/STJ e a vedação de honorários em mandado de segurança (artigo 25 da Lei 12.016/2009)."
     ],
     [
      "RODAPÉ",
-     "Dispositivos e precedentes efetivamente usados no voto; ordem STF → STJ → TRF-3; TNU vedada."
+     "Dispositivos e precedentes efetivamente utilizados no voto, em ordem STF → STJ → TRF-3; outros TRFs apenas subsidiariamente. Não inserir doutrina nem jurisprudência da TNU."
+    ],
+    [
+     "CONFORMIDADE INTEGRADA",
+     "Usar a aba Conformidade do Gerador/Corretor para a conferência cruzada entre Ficha/Prontuário, dispositivo, ementa e acórdão. Verificar resultado, extensão do provimento, comandos, honorários e consectários. O indicador automático é auxiliar: não substitui a revisão jurídica e documental da compatibilidade material."
     ]
    ]
   },

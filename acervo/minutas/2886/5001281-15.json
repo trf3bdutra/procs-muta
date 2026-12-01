@@ -5,8 +5,8 @@
  "processo": "5001281-15.2026.4.03.6000",
  "sessao": "2026-12-07",
  "item": 38,
- "origem": "Revisão contra os autos em 30/11/2026: relatados os memoriais da União de 20/11/2026 (ID 413827104), como no item 74 e no paradigma de 30/11; o voto já afasta o sobrestamento pelo Tema 1.433/STJ.",
- "atualizado_em": "2026-11-30",
+ "origem": "Item 2 da ementa no padrão \"A discussão consiste em\", a pedido do gestor (01/12/2026); texto lançado no PJe",
+ "atualizado_em": "2026-12-01",
  "secoes": {
   "relatorio": [
    "Trata-se de apelação à sentença (ID 396555413) que, em cumprimento de sentença proferida na ACP 0005019-15.1997.4.03.6000 para incorporação, a partir de janeiro de 1993, do reajuste de 28,86% (Leis 8.622/1993 e 8.627/1993) às remunerações de servidores públicos civis federais, ativos, inativos e pensionistas, extinguiu o processo, sem resolução do mérito, por ilegitimidade ativa, ante a ausência de comprovação de vínculo funcional com órgão situado no Estado de Mato Grosso do Sul, sem fixação de honorários advocatícios.",
@@ -52,7 +52,7 @@
    "I. Caso em exame",
    "1. Em cumprimento de sentença proferida na ACP 0005019-15.1997.4.03.6000 para incorporação, a partir de janeiro de 1993, do reajuste de 28,86% (Leis 8.622/1993 e 8.627/1993) às remunerações de servidores públicos civis federais, ativos, inativos e pensionistas, houve extinção liminar do processo, sem resolução do mérito, por não possuir a parte exequente vínculo com os limites territoriais de competência do órgão prolator da condenação.",
    "II. Questão em discussão",
-   "2. Definir o alcance da coisa julgada na ACP 0005019-15.1997.4.03.6000 para exame da legitimidade ativa para o cumprimento de sentença.",
+   "2. A discussão consiste em definir o alcance da coisa julgada na ACP 0005019-15.1997.4.03.6000 para exame da legitimidade ativa para o cumprimento de sentença.",
    "III. Razões de decidir",
    "3. Cabe observar, inicialmente, que não se cogita de sobrestamento do feito, por afetação do Tema 1.433/STJ, pois tal providência somente foi determinada em relação aos casos de recurso especial ou agravo em recurso especial em tramitação na Vice-Presidência da Corte ou no próprio Superior Tribunal de Justiça (ProAfR no REsp 2.234.888, Rel. Min. AFRÂNIO VILELA, j. em 05/05/2026), não obstando, portanto, o julgamento do presente recurso. A preliminar de ilegitimidade ativa, suscitada em contrarrazões, confunde-se com o próprio objeto do recurso.",
    "4. Da leitura dos pedidos da inicial da ACP 0005019-15.1997.4.03.6000 não é possível extrair qualquer limitação de abrangência territorial da coisa julgada na ação civil pública, por ausência de menção expressa nesse sentido. A relação apresentada pelo Ministério Público Federal, em aditamento, somente indicou os órgãos da União e entidades da administração pública indireta abrangidos pela demanda, sem restrição geográfica, sendo apontados endereços das respectivas regionais em Mato Grosso do Sul apenas para indicar locais em que poderiam ser citados e intimados, sem que se permita extrair de tal providência qualquer limitação territorial da pretensão. Tampouco o título executivo judicial possibilita tal interpretação, pois igualmente a sentença, acórdãos e decisões posteriores não fizeram nenhuma restrição expressa aos limites territoriais de sua eficácia.",
@@ -70,8 +70,8 @@
    "Deu provimento à apelação."
   ]
  },
- "vigente": "v4",
- "rotulo": "Revisão de 30/11/2026",
+ "vigente": "v5",
+ "rotulo": "Padrão da ementa de 01/12/2026",
  "registrado_por": "Claude",
  "padrao": "",
  "edicoes_na_versao": 0,
@@ -121,6 +121,19 @@
    "por": "Claude",
    "em": "2026-11-30",
    "origem": "Revisão contra os autos em 30/11/2026: relatados os memoriais da União de 20/11/2026 (ID 413827104), como no item 74 e no paradigma de 30/11; o voto já afasta o sobrestamento pelo Tema 1.433/STJ.",
+   "paragrafos": {
+    "relatorio": 5,
+    "voto": 30,
+    "ementa": 17,
+    "acordao": 1
+   }
+  },
+  {
+   "id": "v5",
+   "rotulo": "Padrão da ementa de 01/12/2026",
+   "por": "Claude",
+   "em": "2026-12-01",
+   "origem": "Item 2 da ementa no padrão \"A discussão consiste em\", a pedido do gestor (01/12/2026); texto lançado no PJe",
    "paragrafos": {
     "relatorio": 5,
     "voto": 30,

@@ -5,8 +5,8 @@
  "processo": "5005760-22.2024.4.03.6000",
  "sessao": "2026-12-07",
  "item": 53,
- "origem": "Atualizada em 30/11/2026 ao texto vigente dos acórdãos de 28,86% de 14/11 e 30/11/2026: acrescentado o parágrafo de 14/11 e 30/11 sobre a ausência do termo de acordo (art. 6º × art. 7º das MPs; Temas 550 e 1.102/STJ). Relatório sem alteração.",
- "atualizado_em": "2026-11-30",
+ "origem": "Item 2 da ementa no padrão \"A discussão consiste em\", a pedido do gestor (01/12/2026); texto lançado no PJe",
+ "atualizado_em": "2026-12-01",
  "secoes": {
   "relatorio": [
    "Trata-se de apelação à sentença (ID 394845924) que, em cumprimento de sentença proferida na ACP 0005019-15.1997.4.03.6000 para incorporação, a partir de janeiro de 1993, do reajuste de 28,86% (Leis 8.622/1993 e 8.627/1993) às remunerações de servidores públicos civis federais, ativos, inativos e pensionistas, extinguiu o cumprimento de sentença, sem resolução do mérito, por ilegitimidade ativa da exequente, em razão do recebimento administrativo dos valores relativos ao reajuste, com fundamento no artigo 485, inciso VI, do CPC, fixada verba honorária de 10% sobre o valor atualizado da causa, suspensa a exigibilidade nos termos do artigo 98, § 3º, do CPC.",
@@ -51,7 +51,7 @@
    "I. Caso em exame",
    "1. Em cumprimento de sentença proferida na ACP 0005019-15.1997.4.03.6000 para incorporação, a partir de janeiro de 1993, do reajuste de 28,86% (Leis 8.622/1993 e 8.627/1993) às remunerações de servidores públicos civis federais, ativos, inativos e pensionistas, a sentença, ora apelada, extinguiu o processo, sem resolução do mérito, por ilegitimidade ativa da exequente, em razão do recebimento administrativo de valores relativos ao reajuste.",
    "II. Questão em discussão",
-   "2. A controvérsia envolve discutir, como centralidade decisória a repercutir em pontos secundários veiculados, o efeito de acordo individual ou transação administrativa sobre a pretensão de cumprimento individual de sentença coletiva proferida na ACP 0005019-15.1997.4.03.6000, que trata da incorporação, a partir de janeiro de 1993, do reajuste de 28,86% (Leis 8.622/1993 e 8.627/1993) às remunerações de servidores públicos civis federais, ativos, inativos e pensionistas.",
+   "2. A discussão consiste em definir o efeito de acordo individual ou transação administrativa sobre a pretensão de cumprimento individual de sentença coletiva proferida na ACP 0005019-15.1997.4.03.6000, que trata da incorporação, a partir de janeiro de 1993, do reajuste de 28,86% (Leis 8.622/1993 e 8.627/1993) às remunerações de servidores públicos civis federais, ativos, inativos e pensionistas.",
    "III. Razões de decidir",
    "3. Sobre a incorporação da vantagem de 28,86%, previram a MP 1.704, de 30/06/1998, e as sucessivamente editadas até a MP 2.169-43, de 24/08/2001, a possibilidade de pagamento administrativo para satisfação do direito mediante acordo individual (artigo 6º) ou transação administrativa sujeita à homologação judicial no caso de servidores em litígio judicial (artigo 7º), até o prazo de 19/02/1999, prorrogado para 19/05/1999. O acordo individual, destinado aos servidores sem prévia ação judicial, prescinde de homologação judicial (Tema 550/STJ) e a transação administrativa, para os que têm ação judicial proposta, exige, a partir da MP 1.962-33, de 21/12/2000, a homologação judicial da transação, suprindo-se a falta do instrumento, em caso de extravio, por fichas financeiras expedidas pelo SIAPE (Tema 1.102/STJ).",
    "4. O pagamento de parcelas devidas referentes à vantagem em discussão (\"VANTAGEM ADMINIST. 28.86%-ATIV\"), conforme demonstrado pelas fichas financeiras juntadas, não pode ser presumido como realizado sem cumprimento regular da legislação, seja quanto ao acordo individual, seja quanto à transação administrativa homologada judicialmente, não se podendo, portanto, imputar ilegalidade à administração sem prova específica e concreta, ônus processual que decorre da presunção de legitimidade e veracidade, que milita em favor dos atos administrativos.",
@@ -68,8 +68,8 @@
    "Negou provimento à apelação."
   ]
  },
- "vigente": "v2",
- "rotulo": "Atualizada ao texto de 14/11 e 30/11",
+ "vigente": "v3",
+ "rotulo": "Padrão da ementa de 01/12/2026",
  "registrado_por": "Claude",
  "padrao": "",
  "edicoes_na_versao": 0,
@@ -93,6 +93,19 @@
    "por": "Claude",
    "em": "2026-11-30",
    "origem": "Atualizada em 30/11/2026 ao texto vigente dos acórdãos de 28,86% de 14/11 e 30/11/2026: acrescentado o parágrafo de 14/11 e 30/11 sobre a ausência do termo de acordo (art. 6º × art. 7º das MPs; Temas 550 e 1.102/STJ). Relatório sem alteração.",
+   "paragrafos": {
+    "relatorio": 4,
+    "voto": 30,
+    "ementa": 16,
+    "acordao": 1
+   }
+  },
+  {
+   "id": "v3",
+   "rotulo": "Padrão da ementa de 01/12/2026",
+   "por": "Claude",
+   "em": "2026-12-01",
+   "origem": "Item 2 da ementa no padrão \"A discussão consiste em\", a pedido do gestor (01/12/2026); texto lançado no PJe",
    "paragrafos": {
     "relatorio": 4,
     "voto": 30,

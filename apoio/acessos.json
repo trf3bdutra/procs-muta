@@ -1,8 +1,8 @@
 {
  "schema": "gabcmt.apoio.acessos",
  "versao": "2.0.0",
- "atualizadoEm": "2026-11-15",
- "descricao": "Perfis do Modus Operandi. Cada perfil inclui o anterior. equipe (padrão: todos, com ou sem login): Ementário, Editorial, Diretrizes com as entradas rápidas, Consulta; só leitura. avancado: + Enunciados, Repertório, Enciclopédia e atalho do Monitor; só leitura. desembargador: painel do desembargador na Ex Officio (#cmt), além de tudo do editor. editor: + edição de tudo (modelos, parágrafos, peças, diretrizes, normas e entradas rápidas), na página e no /editor/. Nomes do login da Ex Officio; vale também por apelido do cadastro da equipe. Quem não está listado tem o perfil equipe.",
+ "atualizadoEm": "2026-12-01",
+ "descricao": "Perfis do Compendium. Cada perfil inclui o anterior. Equipe (padrão, com ou sem login): Ementário, Diretrizes, Modelos e Parágrafos, só leitura. Avançado: também Minutário, Enunciados, Repertório e Enciclopédia; a Enciclopédia inclui Padrões decisórios. Editor: edição de tudo (modelos, parágrafos, peças, diretrizes, normas e entradas rápidas), na página e no /editor/. Desembargador: painel do desembargador na Ex Officio, além de tudo do Editor. Nomes do login da Ex Officio; vale também por apelido do cadastro da equipe. Quem não está listado tem perfil Equipe.",
  "perfis": {
   "avancado": [],
   "editor": [

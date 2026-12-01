@@ -1,7 +1,18 @@
 {
  "schema": "gabcmt.apoio.diretrizes-rapidas",
  "versao": "1.0.0",
- "atualizadoEm": "2026-11-21",
+ "atualizadoEm": "2026-12-01",
  "descricao": "Quadro de entradas rápidas das Diretrizes do Compêndio: diretrizes, comandos, atualizações e padronizações fixadas pelo Des. Fed. Carlos Muta, registradas na hora, antes de ganharem lugar definitivo no manual ou nos modelos. Situação: nova (a incorporar) ou incorporada (com o destino).",
- "registros": []
+ "registros": [
+  {
+   "id": "rap-20261126-ementa-conformidade",
+   "data": "2026-11-26",
+   "tipo": "Fixação",
+   "texto": "Fixada a conferência integrada de compatibilidade entre Ficha/Prontuário, dispositivo, ementa e acórdão/proclamação. A Ficha registra os dados e a solução do caso; o dispositivo traduz a conclusão do voto; a ementa deve reproduzir o caso, as questões, os fundamentos e o resultado do voto; o acórdão deve espelhar o dispositivo. Conferir também extensão do provimento, comandos, honorários e consectários. A checagem estrutural e os alertas automáticos do Gerador/Corretor auxiliam, mas não substituem a revisão jurídica e documental.",
+   "origem": "Conformidade jurídico-processual integrada ao Gerador e ao Corretor (26/11/2026)",
+   "autor": "",
+   "situacao": "incorporada",
+   "destino": "Diretrizes · Acórdão > Ementa; Roteiros > Roteiro-mestre > Ementa e acórdão; Gerador/Corretor > Conformidade"
+  }
+ ]
 }

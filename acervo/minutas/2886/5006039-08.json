@@ -5,8 +5,8 @@
  "processo": "5006039-08.2024.4.03.6000",
  "sessao": "2026-12-07",
  "item": 54,
- "origem": "Revisão contra os autos em 30/11/2026: tirada nota interna sobre contrarrazões; conferido nos autos que, intimada (ato ordinatório de 14/07/2026), a parte executada não contra-arrazoou.",
- "atualizado_em": "2026-11-30",
+ "origem": "Item 2 da ementa no padrão \"A discussão consiste em\", a pedido do gestor (01/12/2026); texto lançado no PJe",
+ "atualizado_em": "2026-12-01",
  "secoes": {
   "relatorio": [
    "Trata-se de apelação à sentença (ID 397914149) que, em cumprimento de sentença proferida na ACP 0005019-15.1997.4.03.6000 para incorporação, a partir de janeiro de 1993, do reajuste de 28,86% (Leis 8.622/1993 e 8.627/1993) às remunerações de servidores públicos civis federais, ativos, inativos e pensionistas, extinguiu a execução, por reconhecer satisfeita a obrigação em razão de acordo administrativo, nos termos do artigo 924, II, do CPC, com condenação do exequente ao pagamento de honorários advocatícios de 10% sobre o valor executado.",
@@ -54,7 +54,7 @@
    "I. Caso em exame",
    "1. Em cumprimento de sentença proferida na ACP 0005019-15.1997.4.03.6000 para incorporação, a partir de janeiro de 1993, do reajuste de 28,86% (Leis 8.622/1993 e 8.627/1993) às remunerações de servidores públicos civis federais, ativos, inativos e pensionistas, a sentença extinguiu a execução, reconhecendo satisfeita a obrigação em razão de acordo administrativo.",
    "II. Questão em discussão",
-   "2. A questão em discussão consiste em saber se os registros do SIAPE e as fichas financeiras comprovam a composição administrativa e a quitação da vantagem de 28,86%, impedindo o prosseguimento do cumprimento individual da sentença coletiva.",
+   "2. A discussão consiste em saber se os registros do SIAPE e as fichas financeiras comprovam a composição administrativa e a quitação da vantagem de 28,86%, impedindo o prosseguimento do cumprimento individual da sentença coletiva.",
    "III. Razões de decidir",
    "3. Sobre a incorporação da vantagem de 28,86%, previram a MP 1.704, de 30/06/1998, e as sucessivamente editadas até a MP 2.169-43, de 24/08/2001, a possibilidade de pagamento administrativo para satisfação do direito mediante acordo individual (artigo 6º) ou transação administrativa sujeita à homologação judicial no caso de servidores em litígio judicial (artigo 7º), até o prazo de 19/02/1999, prorrogado para 19/05/1999. O acordo individual, destinado aos servidores sem prévia ação judicial, prescinde de homologação judicial (Tema 550/STJ) e a transação administrativa, para os que têm ação judicial proposta, exige, a partir da MP 1.962-33, de 21/12/2000, a homologação judicial da transação, suprindo-se a falta do instrumento, em caso de extravio, por fichas financeiras expedidas pelo SIAPE (Tema 1.102/STJ).",
    "4. O pagamento de parcelas devidas referentes à vantagem em discussão (\"VANTAGEM ADMINIST. 28.86%-ATIV\"), conforme demonstrado pelas fichas financeiras juntadas, não pode ser presumido como realizado sem cumprimento regular da legislação, seja quanto ao acordo individual, seja quanto à transação administrativa homologada judicialmente, não se podendo, portanto, imputar ilegalidade à administração sem prova específica e concreta, ônus processual que decorre da presunção de legitimidade e veracidade, que milita em favor dos atos administrativos.",
@@ -109,10 +109,23 @@
     "ementa": 15,
     "acordao": 1
    }
+  },
+  {
+   "id": "v4",
+   "rotulo": "Padrão da ementa de 01/12/2026",
+   "por": "Claude",
+   "em": "2026-12-01",
+   "origem": "Item 2 da ementa no padrão \"A discussão consiste em\", a pedido do gestor (01/12/2026); texto lançado no PJe",
+   "paragrafos": {
+    "relatorio": 5,
+    "voto": 32,
+    "ementa": 15,
+    "acordao": 1
+   }
   }
  ],
- "vigente": "v3",
- "rotulo": "Revisão de 30/11/2026",
+ "vigente": "v4",
+ "rotulo": "Padrão da ementa de 01/12/2026",
  "registrado_por": "Claude",
  "edicoes_na_versao": 0
 }

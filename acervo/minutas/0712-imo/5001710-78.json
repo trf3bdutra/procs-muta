@@ -6,7 +6,7 @@
  "sessao": "2026-12-07",
  "item": "24",
  "padrao": "",
- "origem": "Gerada em 23/11/2026 a partir dos autos extraídos do PJe 2G, na linha aprovada para o bloco C (CEF agente operador; ApCiv 0008188-48.2013 e 5003937-23.2018): provimento para afastar a ilegitimidade da CEF e devolver à origem.",
+ "origem": "Item 2 da ementa no padrão \"A discussão consiste em\", a pedido do gestor (01/12/2026); texto lançado no PJe",
  "pendencias": [
   "Datas do contrato e da entrega tomadas da petição inicial (contrato escaneado)."
  ],
@@ -38,7 +38,7 @@
    "I. Caso em exame",
    "1. Apelação contra sentença que, em ação indenizatória por atraso na entrega de imóvel adquirido no Programa Minha Casa Minha Vida – Entidades, indeferiu a petição inicial e extinguiu o processo sem resolução do mérito, por ilegitimidade passiva da CEF.",
    "II. Questão em discussão",
-   "2. A questão em discussão consiste em saber se a CEF tem legitimidade passiva para responder por atraso na entrega de imóvel construído com mútuo para obras no Programa Minha Casa Minha Vida – Entidades.",
+   "2. A discussão consiste em saber se a CEF tem legitimidade passiva para responder por atraso na entrega de imóvel construído com mútuo para obras no Programa Minha Casa Minha Vida – Entidades.",
    "III. Razões de decidir",
    "3. A CEF tem legitimidade passiva quando não atua como mero agente financeiro, mas como agente executor e operador de política federal de promoção de moradia para a população de baixa renda.",
    "4. No Programa Minha Casa Minha Vida – Entidades, o contrato tem por objeto a compra do terreno e o mútuo para a construção da unidade habitacional, e não a aquisição de imóvel pronto, o que insere a CEF como agente operador da política habitacional, com controle sobre a construção financiada.",
@@ -55,10 +55,10 @@
   ]
  },
  "lote_origem": "0712-imo-c",
- "vigente": "v1",
- "rotulo": "Minuta · IMO-C · 23/11/2026",
- "registrado_por": "Bruno",
- "atualizado_em": "2026-11-23",
+ "vigente": "v2",
+ "rotulo": "Padrão da ementa de 01/12/2026",
+ "registrado_por": "Claude",
+ "atualizado_em": "2026-12-01",
  "edicoes_na_versao": 0,
  "versoes": [
   {
@@ -67,6 +67,19 @@
    "por": "Bruno",
    "em": "2026-11-23",
    "origem": "Gerada em 23/11/2026 a partir dos autos extraídos do PJe 2G, na linha aprovada para o bloco C (CEF agente operador; ApCiv 0008188-48.2013 e 5003937-23.2018): provimento para afastar a ilegitimidade da CEF e devolver à origem.",
+   "paragrafos": {
+    "relatorio": 4,
+    "voto": 14,
+    "ementa": 15,
+    "acordao": 1
+   }
+  },
+  {
+   "id": "v2",
+   "rotulo": "Padrão da ementa de 01/12/2026",
+   "por": "Claude",
+   "em": "2026-12-01",
+   "origem": "Item 2 da ementa no padrão \"A discussão consiste em\", a pedido do gestor (01/12/2026); texto lançado no PJe",
    "paragrafos": {
     "relatorio": 4,
     "voto": 14,

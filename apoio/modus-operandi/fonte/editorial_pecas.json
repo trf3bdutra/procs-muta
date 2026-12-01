@@ -1,1666 +1,1680 @@
 {
-  "fontes": {
-    "P": "Padrão de voto e relatório do gabinete",
-    "M": "Memória de minutas do gabinete (relatório, voto, ementa, acórdão, decisões e despachos)",
-    "R": "Banco de redação do gabinete (procs-muta · apoio/diretrizes.json)",
-    "D": "Manual CMT (planilha do Vade Mecum, aba Diretrizes)"
+ "fontes": {
+  "P": "Padrão de voto e relatório do gabinete",
+  "M": "Memória de minutas do gabinete (relatório, voto, ementa, acórdão, decisões e despachos)",
+  "R": "Banco de redação do gabinete (procs-muta · apoio/diretrizes.json)",
+  "D": "Manual CMT (planilha do Vade Mecum, aba Diretrizes)"
+ },
+ "pecas": [
+  {
+   "id": "acordao-completo",
+   "grupo": "Acórdão",
+   "t": "Acórdão",
+   "resumo": "O acórdão reúne ementa, relatório, voto e proclamação, nesta ordem.",
+   "elementos": [
+    {
+     "n": "RELATÓRIO",
+     "f": "… É o relatório.",
+     "r": [
+      "Descreve o processo sem apreciar a prova nem antecipar a fundamentação."
+     ],
+     "fo": "M",
+     "ir": "relatorio"
+    },
+    {
+     "n": "VOTO",
+     "f": "O Desembargador Federal Carlos Muta (Relator):\nSenhores Desembargadores,\n… É como voto.",
+     "r": [
+      "Fundamenta e decide."
+     ],
+     "fo": "M",
+     "ir": "voto"
+    },
+    {
+     "n": "EMENTA",
+     "f": "CABEÇALHO\nI. CASO EM EXAME\nII. QUESTÃO EM DISCUSSÃO\nIII. RAZÕES DE DECIDIR\nIV. DISPOSITIVO",
+     "r": [
+      "Deriva do voto."
+     ],
+     "fo": "M",
+     "ir": "ementa"
+    },
+    {
+     "n": "ACÓRDÃO",
+     "f": "Vistos e relatados estes autos em que são partes as acima indicadas, …",
+     "r": [
+      "Espelha o dispositivo literalmente."
+     ],
+     "fo": "M",
+     "ir": "acordao"
+    }
+   ],
+   "notas": [
+    "Os títulos RELATÓRIO, VOTO, EMENTA e ACÓRDÃO são inseridos pelo PJe."
+   ],
+   "notas_fo": "P"
   },
-  "pecas": [
+  {
+   "id": "relatorio",
+   "grupo": "Acórdão",
+   "t": "Relatório",
+   "resumo": "Relatório conciso, objetivo e descritivo, com fórmulas fixas de abertura e encerramento. Sem adjetivação, apreciação da prova ou antecipação da fundamentação; as teses são atribuídas à parte.",
+   "elementos": [
     {
-      "id": "acordao-completo",
-      "grupo": "Acórdão",
-      "t": "Acórdão",
-      "resumo": "O acórdão reúne ementa, relatório, voto e proclamação, nesta ordem.",
-      "elementos": [
-        {
-          "n": "RELATÓRIO",
-          "f": "… É o relatório.",
-          "r": [
-            "Descreve o processo sem apreciar a prova nem antecipar a fundamentação."
-          ],
-          "fo": "M",
-          "ir": "relatorio"
-        },
-        {
-          "n": "VOTO",
-          "f": "O Desembargador Federal Carlos Muta (Relator):\nSenhores Desembargadores,\n… É como voto.",
-          "r": [
-            "Fundamenta e decide."
-          ],
-          "fo": "M",
-          "ir": "voto"
-        },
-        {
-          "n": "EMENTA",
-          "f": "CABEÇALHO\nI. CASO EM EXAME\nII. QUESTÃO EM DISCUSSÃO\nIII. RAZÕES DE DECIDIR\nIV. DISPOSITIVO",
-          "r": [
-            "Deriva do voto."
-          ],
-          "fo": "M",
-          "ir": "ementa"
-        },
-        {
-          "n": "ACÓRDÃO",
-          "f": "Vistos e relatados estes autos em que são partes as acima indicadas, …",
-          "r": [
-            "Espelha o dispositivo literalmente."
-          ],
-          "fo": "M",
-          "ir": "acordao"
-        }
-      ],
-      "notas": [
-        "Os títulos RELATÓRIO, VOTO, EMENTA e ACÓRDÃO são inseridos pelo PJe."
-      ],
-      "notas_fo": "P"
+     "n": "Abertura",
+     "f": "Apelação: “Trata-se de apelação interposta em ação de @assunto_detalhado”.\nAgravo de instrumento: “Trata-se de agravo de instrumento à decisão que, em […], […] (ID …).”",
+     "r": [
+      "Identifica o recurso e o objeto da ação."
+     ],
+     "fo": "P"
     },
     {
-      "id": "relatorio",
-      "grupo": "Acórdão",
-      "t": "Relatório",
-      "resumo": "Relatório conciso, objetivo e descritivo, com fórmulas fixas de abertura e encerramento. Sem adjetivação, apreciação da prova ou antecipação da fundamentação; as teses são atribuídas à parte.",
-      "elementos": [
-        {
-          "n": "Abertura",
-          "f": "Apelação: “Trata-se de apelação interposta em ação de @assunto_detalhado”.\nAgravo de instrumento: “Trata-se de agravo de instrumento à decisão que, em […], […] (ID …).”",
-          "r": [
-            "Identifica o recurso e o objeto da ação."
-          ],
-          "fo": "P"
-        },
-        {
-          "n": "Abertura (variante)",
-          "f": "Trata-se de apelação à sentença (ID @sentenca_id) que @comandos_dispositivos. @frase_honorarios_origem",
-          "r": [
-            "Honorários em nova frase."
-          ],
-          "fo": "M",
-          "alts": [
-            {
-              "lab": "Fórmula padrão",
-              "f": "Trata-se de apelação à sentença (ID @sentenca_id) que @comandos_dispositivos. @frase_honorarios_origem"
-            }
-          ]
-        },
-        {
-          "n": "Sentença",
-          "f": "A sentença (ID @sentenca_id) @comandos_dispositivos. @frase_honorarios_origem",
-          "r": [
-            "Resultado e, na mesma frase, honorários, base de cálculo, suspensão da exigibilidade e eventual multa."
-          ],
-          "fo": "P",
-          "alts": [
-            {
-              "lab": "Fórmula padrão",
-              "f": "A sentença (ID @sentenca_id) @comandos_dispositivos. @frase_honorarios_origem"
-            }
-          ]
-        },
-        {
-          "n": "Razões",
-          "f": "Apelou @recurso_1_parte @recurso_1_referencia, alegando, em suma, que: @recurso_1_razoes.",
-          "r": [
-            "Orações no infinitivo.",
-            "O pedido integra o último item ou fecha o parágrafo com “pelo que requereu”.",
-            "Um parágrafo por recurso, sem conectivo.",
-            "“aduz” só para acréscimo."
-          ],
-          "fo": "P+M",
-          "alts": [
-            {
-              "lab": "Fórmula padrão",
-              "f": "Apelou @recurso_1_parte @recurso_1_referencia, alegando, em suma, que: @recurso_1_razoes."
-            }
-          ]
-        },
-        {
-          "n": "Contrarrazões",
-          "f": "@resposta_ocorrencia contrarrazões @resposta_complemento.",
-          "r": [
-            "Parágrafo próprio.",
-            "Com preliminar nas contrarrazões, indicar qual (ex.: ilegitimidade ativa)."
-          ],
-          "fo": "P",
-          "alts": [
-            {
-              "lab": "Manifestação",
-              "f": "@resposta_ocorrencia contrarrazões @resposta_complemento."
-            },
-            {
-              "lab": "Houve",
-              "f": "Houve contrarrazões (ID @contrarrazoes_ids).",
-              "sub": [
-                {
-                  "lab": "Sem preliminar",
-                  "f": "Houve contrarrazões (ID @contrarrazoes_ids)."
-                },
-                {
-                  "lab": "Com preliminar",
-                  "f": "Houve contrarrazões, apontando @contrarrazoes_preliminares (ID @contrarrazoes_ids)."
-                }
-              ]
-            },
-            {
-              "lab": "Não houve",
-              "f": "Não houve contrarrazões."
-            }
-          ]
-        },
-        {
-          "n": "Ministério Público",
-          "f": "A Procuradoria Regional da República @parecer_manifestacao.",
-          "r": [
-            "Manifestação em 2º grau: Procuradoria Regional da República, por extenso.",
-            "Parecer de 1º grau: “Ministério Público Federal”."
-          ],
-          "fo": "P",
-          "alts": [
-            {
-              "lab": "Manifestação",
-              "f": "A Procuradoria Regional da República @parecer_manifestacao."
-            },
-            {
-              "lab": "Opinou no mérito",
-              "f": "A Procuradoria Regional da República opinou pelo @parecer_sentido_redacional do recurso (ID @parecer_mpf_id)."
-            },
-            {
-              "lab": "Pelo prosseguimento",
-              "f": "A Procuradoria Regional da República opinou pelo regular prosseguimento do feito (ID @parecer_mpf_id)."
-            },
-            {
-              "lab": "Sem exame do mérito",
-              "f": "A Procuradoria Regional da República deixou de analisar o mérito, considerando {{motivo}} (ID @parecer_mpf_id)."
-            },
-            {
-              "lab": "Sem intervenção",
-              "f": "[VALIDAR: redação para o Ministério Público que deixou de intervir no feito] (ID @parecer_mpf_id)."
-            }
-          ]
-        },
-        {
-          "n": "Encerramento",
-          "f": "É o relatório.",
-          "r": [
-            "Fecho em linhas próprias: contrarrazões, ocorrências, Procuradoria Regional da República e “É o relatório.”."
-          ],
-          "fo": "P+M"
-        }
-      ],
-      "notas": [
-        "Não acrescentar fatos por força do modelo (gratuidade, multa, parecer).",
-        "Manter uniforme a identificação da parte.",
-        "Variantes: mandado de segurança, remessa necessária com apelação, embargos de declaração (“opostos contra acórdão assim ementado:” + ementa) e agravo interno.",
-        "Referência aos autos: (ID …) ou (ID …, f. …/…)."
-      ],
-      "notas_fo": "P+M"
+     "n": "Abertura (variante)",
+     "f": "Trata-se de apelação à sentença (ID @sentenca_id) que @comandos_dispositivos. @frase_honorarios_origem",
+     "r": [
+      "Honorários em nova frase."
+     ],
+     "fo": "M",
+     "alts": [
+      {
+       "lab": "Fórmula padrão",
+       "f": "Trata-se de apelação à sentença (ID @sentenca_id) que @comandos_dispositivos. @frase_honorarios_origem"
+      }
+     ]
     },
     {
-      "id": "voto",
-      "grupo": "Acórdão",
-      "t": "Voto",
-      "resumo": "Redação direta, com normas pertinentes e distinções jurídicas explicadas. Sequência: afirmação → fonte → avaliação da prova → consequência jurídica.",
-      "elementos": [
-        {
-          "n": "Cabeçalho",
-          "f": "O Desembargador Federal Carlos Muta (Relator):",
-          "r": [],
-          "fo": "P+M"
-        },
-        {
-          "n": "Vocativo",
-          "f": "Senhores Desembargadores,",
-          "r": [
-            "O primeiro parágrafo após o vocativo inicia com letra minúscula."
-          ],
-          "fo": "P+M"
-        },
-        {
-          "n": "Abertura",
-          "f": "",
-          "r": [
-            "Admissibilidade ou sobrestamento; questão; sentença; norma."
-          ],
-          "fo": "M"
-        },
-        {
-          "n": "Sobrestamento sem suspensão",
-          "f": "Embora afetada a controvérsia, … não se determinou a suspensão …, pelo que se adentra ao exame do mérito devolvido.",
-          "r": [],
-          "fo": "M"
-        },
-        {
-          "n": "Transição ao mérito",
-          "f": "No mérito,\nSuperada a preliminar, passa-se à análise do mérito.",
-          "r": [],
-          "fo": "M"
-        },
-        {
-          "n": "Moldura jurídica",
-          "f": "@tese_juridica_adotada",
-          "r": [
-            "Fundamentação geral antes do caso.",
-            "Normas e teses transcritas em parágrafo próprio, entre aspas e em itálico."
-          ],
-          "fo": "P+M",
-          "alts": [
-            {
-              "lab": "Fórmula padrão",
-              "f": "@tese_juridica_adotada"
-            }
-          ]
-        },
-        {
-          "n": "Exame do caso",
-          "f": "Na espécie, @aplicacao_ao_caso_concreto",
-          "r": [
-            "Marca a análise concreta.",
-            "Indica o ID de cada prova.",
-            "Distingue alegação de fato demonstrado (“narrou ter…”).",
-            "Preserva o grau de certeza da prova.",
-            "Vincula cada premissa decisiva ao ID."
-          ],
-          "fo": "P+M",
-          "alts": [
-            {
-              "lab": "Fórmula padrão",
-              "f": "Na espécie, @aplicacao_ao_caso_concreto"
-            }
-          ]
-        },
-        {
-          "n": "Enfrentamento das alegações",
-          "f": "Nem se alegue que…\nContrariamente ao sustentado…",
-          "r": [
-            "Enfrentamento específico, ponto a ponto."
-          ],
-          "fo": "P+M"
-        },
-        {
-          "n": "Precedente",
-          "f": "Neste sentido:\n@precedentes_aplicaveis",
-          "r": [
-            "Vem depois do raciocínio que sustenta: confirma, não inaugura.",
-            "Classe e número sem UF; nome regimental em caixa alta.",
-            "Ordem: STF → STJ → TRF-3 → outros; TNU vedada.",
-            "Veículo conforme a fonte (DJe, DJEN, e-DJF3, intimação via sistema)."
-          ],
-          "fo": "P+M",
-          "alts": [
-            {
-              "lab": "Fórmula padrão",
-              "f": "Neste sentido:\n@precedentes_aplicaveis"
-            }
-          ]
-        },
-        {
-          "n": "Síntese",
-          "f": "Em suma,\nAssim, nada colhe o recurso…",
-          "r": [],
-          "fo": "M"
-        },
-        {
-          "n": "Honorários recursais",
-          "f": "Pela sucumbência recursal, @honorarios_solucao.",
-          "r": [],
-          "fo": "M",
-          "alts": [
-            {
-              "lab": "Solução do caso",
-              "f": "Pela sucumbência recursal, @honorarios_solucao."
-            },
-            {
-              "lab": "Autor com gratuidade",
-              "f": "Pela sucumbência recursal, {{o autor / a autora}} deve suportar condenação adicional (artigo 85, § 11, do CPC), no equivalente a 1%, a ser acrescido ao fixado na origem, observada a gratuidade de justiça concedida (artigo 98, § 3º, do CPC)."
-            },
-            {
-              "lab": "INSS ou ré (previdenciário)",
-              "f": "Pela sucumbência recursal, a ré deve suportar condenação adicional (artigo 85, § 11, do CPC), no equivalente a 1%, a ser acrescido ao fixado na origem, observada a Súmula 111/STJ, cuja incidência após a promulgação do CPC/2015 foi ratificada por ocasião do julgamento do Tema Repetitivo 1.105/STJ."
-            },
-            {
-              "lab": "União",
-              "f": "Pela sucumbência recursal, a União deve suportar condenação adicional (artigo 85, § 11, do CPC), no equivalente a 1%, a ser acrescido ao fixado na origem."
-            },
-            {
-              "lab": "Sem majoração",
-              "f": "Por fim, deixa-se de determinar a majoração dos honorários advocatícios, nos termos do Tema 1.059/STJ."
-            },
-            {
-              "lab": "Agravo de instrumento",
-              "f": "Quanto aos honorários advocatícios, devem ser tratados na ação originária, já que se trata, nesta sede, apenas de agravo de instrumento contra decisão de natureza interlocutória, que não põe termo, portanto, ao processo."
-            },
-            {
-              "lab": "Inversão",
-              "f": "Em razão da reforma da sentença, impõe-se a inversão da sucumbência, [critérios: percentual, base, faixas do artigo 85, § 3º, do CPC; parcelas vencidas até a sentença no previdenciário — Súmula 111/STJ]."
-            },
-            {
-              "lab": "Texto padrão sem gratuidade",
-              "f": "Pela sucumbência recursal, {{parte responsável}} deve suportar condenação adicional (artigo 85, § 11, do CPC), no equivalente a 1%, a ser acrescido ao fixado na origem."
-            },
-            {
-              "lab": "Mandado de segurança",
-              "f": "Sem condenação em honorários advocatícios (artigo 25 da Lei 12.016/2009 e Súmula 512/STF)."
-            },
-            {
-              "lab": "Sem fixação na origem",
-              "f": "[VALIDAR: não majorar honorários não fixados na origem; redação do gabinete]"
-            },
-            {
-              "lab": "Anulação / extinção",
-              "f": "[VALIDAR: solução de custas e honorários diante da anulação ou extinção]"
-            }
-          ],
-          "info": {
-            "txt": "Majora-se apenas quando o recurso é integralmente desprovido ou não conhecido, contra decisão publicada a partir de 18/03/2016, com honorários fixados na origem contra o recorrente. Respeitam-se os limites dos §§ 2º e 3º do artigo 85 do CPC (Tema 1.059/STJ). Contrarrazões não são requisito.",
-            "cab": [
-              "Situação",
-              "Honorários recursais"
-            ],
-            "linhas": [
-              [
-                "Recurso desprovido ou não conhecido",
-                "Majoração de 1% (artigo 85, § 11, do CPC)"
-              ],
-              [
-                "Recurso provido ou parcialmente provido",
-                "Sem majoração; rever a sucumbência e inverter se o resultado mudou"
-              ],
-              [
-                "Sem honorários fixados na origem",
-                "Sem majoração"
-              ],
-              [
-                "Mandado de segurança",
-                "Sem honorários (artigo 25 da Lei 12.016/2009; Súmula 512/STF)"
-              ],
-              [
-                "Agravo de instrumento contra interlocutória",
-                "Tratados na ação originária"
-              ],
-              [
-                "Sentença anulada, extinção de ofício ou remessa à origem",
-                "Rever os honorários, sem majoração"
-              ]
-            ],
-            "base": "Skill honorarios-consectarios do gabinete"
-          }
-        },
-        {
-          "n": "Consectários",
-          "f": "… as parcelas vencidas devem ser pagas de uma única vez e corrigidas monetariamente e acrescidas de juros de mora, observando-se: (i) até a entrada em vigor da EC 113/2021, o entendimento firmado no Tema 810/STF; (ii) da entrada em vigor da EC 113/2021 até a EC 136/2025, a incidência exclusiva da taxa Selic, conforme assentado no Tema 1.419/STF; e (iii) a partir da EC 136/2025, os critérios previstos nos artigos 389, parágrafo único, e 406 do Código Civil, com correção monetária pelo INPC e juros de mora correspondentes à taxa Selic, deduzido o INPC.",
-          "r": [
-            "Contra a Fazenda Pública, os critérios variam por período.",
-            "Juros de mora em benefício desde a citação (Súmula 204/STJ); entre a conta e a requisição, Tema 96/STF.",
-            "Questão não devolvida: redação genérica, com os critérios do Manual de Cálculos vigente."
-          ],
-          "fo": "P",
-          "alts": [
-            {
-              "lab": "Por período",
-              "f": "… as parcelas vencidas devem ser pagas de uma única vez e corrigidas monetariamente e acrescidas de juros de mora, observando-se: (i) até a entrada em vigor da EC 113/2021, o entendimento firmado no Tema 810/STF; (ii) da entrada em vigor da EC 113/2021 até a EC 136/2025, a incidência exclusiva da taxa Selic, conforme assentado no Tema 1.419/STF; e (iii) a partir da EC 136/2025, os critérios previstos nos artigos 389, parágrafo único, e 406 do Código Civil, com correção monetária pelo INPC e juros de mora correspondentes à taxa Selic, deduzido o INPC."
-            },
-            {
-              "lab": "Questão não devolvida",
-              "f": "[Correção monetária e juros de mora segundo os critérios do Manual de Cálculos vigente.] [VALIDAR: redação genérica]"
-            },
-            {
-              "lab": "Solução registrada na ficha",
-              "f": "@juros_correcao_monetaria"
-            }
-          ],
-          "info": {
-            "txt": "Os critérios contra a Fazenda Pública mudam com a EC 113/2021 e com a EC 136/2025. Juros de mora em benefício correm desde a citação (Súmula 204/STJ); entre a conta e a requisição, aplica-se o Tema 96/STF.",
-            "cab": [
-              "Período",
-              "Critério"
-            ],
-            "linhas": [
-              [
-                "Até 08/12/2021",
-                "Previdenciário: INPC (Tema 905/STJ). Administrativo e não tributário: IPCA-E (Tema 810/STF) e juros da poupança (artigo 1º-F da Lei 9.494/1997). Tributário: Selic (artigo 39, § 4º, da Lei 9.250/1995)."
-              ],
-              [
-                "De 09/12/2021 até a EC 136/2025",
-                "Selic exclusiva (artigo 3º da EC 113/2021; Tema 1.419/STF)."
-              ],
-              [
-                "A partir da EC 136/2025",
-                "Artigos 389, parágrafo único, e 406 do Código Civil: correção pelo INPC e juros pela Selic, deduzido o INPC. [VALIDAR a redação vigente com o Relator e o Manual de Cálculos; Tema 1.484/STF e ADI 7.873 pendentes]"
-              ],
-              [
-                "Requisitórios federais expedidos desde 09/09/2025",
-                "IPCA e juros simples de 2% ao ano, limitados à Selic (artigo 3º da EC 113/2021, na redação da EC 136/2025)."
-              ]
-            ],
-            "base": "Skill honorarios-consectarios do gabinete"
-          }
-        },
-        {
-          "n": "Dispositivo",
-          "f": "Ante o exposto, @dispositivo_conclusao.",
-          "r": [
-            "Direto e completo: resultado, ato anulado e extensão, destino dos autos, providências e situação do recurso.",
-            "Verbos por classe: recurso provido/desprovido; embargos de declaração acolhidos/rejeitados; segurança concedida/denegada."
-          ],
-          "fo": "P+M",
-          "alts": [
-            {
-              "lab": "Fórmula padrão",
-              "f": "Ante o exposto, @dispositivo_conclusao."
-            }
-          ]
-        },
-        {
-          "n": "Encerramento",
-          "f": "É como voto.",
-          "r": [],
-          "fo": "P+M"
-        }
-      ],
-      "notas": [
-        "Fato → prova → norma → consequência.",
-        "Nunca alterar resultado em silêncio."
-      ],
-      "notas_fo": "M"
+     "n": "Sentença",
+     "f": "A sentença (ID @sentenca_id) @comandos_dispositivos. @frase_honorarios_origem",
+     "r": [
+      "Resultado e, na mesma frase, honorários, base de cálculo, suspensão da exigibilidade e eventual multa.",
+      "Em votos previdenciários, mencionar reexame necessário no relatório somente se a sentença foi submetida a ele ou se o INSS impugnou a dispensa (como argumento recursal). Se não houve submissão nem insurgência do INSS, não afastar novamente no voto. Se submetida, examinar e afastar pelo valor da condenação conforme orientação do relator, demonstrando o cabimento da dispensa no caso concreto (artigo 496, § 3º, I, do CPC)."
+     ],
+     "fo": "P",
+     "alts": [
+      {
+       "lab": "Fórmula padrão",
+       "f": "A sentença (ID @sentenca_id) @comandos_dispositivos. @frase_honorarios_origem"
+      }
+     ]
     },
     {
-      "id": "ementa",
-      "grupo": "Acórdão",
-      "t": "Ementa",
-      "resumo": "Modelo CNJ 154/2024 adaptado. Deriva do voto.",
-      "elementos": [
-        {
-          "n": "Cabeçalho",
-          "f": "@ramo. @classe_ementa. @assunto_ementa. @conclusao.",
-          "r": [
-            "Negrito e caixa alta.",
-            "Ordem: ramo → classe → assunto → conclusão, em até 3 linhas."
-          ],
-          "fo": "M"
-        },
-        {
-          "n": "I. CASO EM EXAME",
-          "f": "@caso_em_exame",
-          "r": [
-            "Sem “Trata-se de”."
-          ],
-          "fo": "M",
-          "alts": [
-            {
-              "lab": "Fórmula padrão",
-              "f": "@caso_em_exame"
-            }
-          ]
-        },
-        {
-          "n": "II. QUESTÃO EM DISCUSSÃO",
-          "f": "@questao_em_discussao",
-          "r": [],
-          "fo": "M",
-          "alts": [
-            {
-              "lab": "Fórmula padrão",
-              "f": "@questao_em_discussao"
-            }
-          ]
-        },
-        {
-          "n": "III. RAZÕES DE DECIDIR",
-          "f": "@tese_juridica_adotada\n@aplicacao_ao_caso_concreto",
-          "r": [
-            "Um fundamento por item."
-          ],
-          "fo": "M",
-          "alts": [
-            {
-              "lab": "Fórmula padrão",
-              "f": "@tese_juridica_adotada\n@aplicacao_ao_caso_concreto"
-            }
-          ]
-        },
-        {
-          "n": "IV. DISPOSITIVO",
-          "f": "@dispositivo_ementa_ficha",
-          "r": [
-            "Preenchido a partir do dispositivo do voto; confira a redação."
-          ],
-          "fo": "M",
-          "alts": [
-            {
-              "lab": "Fórmula padrão",
-              "f": "@dispositivo_ementa_ficha"
-            }
-          ]
-        },
-        {
-          "n": "Itens",
-          "f": "1. …",
-          "r": [
-            "Números em negrito e contínuos.",
-            "Frases com até 40 palavras e menos de 5 vírgulas.",
-            "Sem ID."
-          ],
-          "fo": "M"
-        },
-        {
-          "n": "Rodapé",
-          "f": "__________\nDispositivos relevantes citados: @dispositivos_legais_aplicaveis\nJurisprudência relevante citada: @precedentes_aplicaveis",
-          "r": [
-            "Rótulos em itálico após “__________”."
-          ],
-          "fo": "P+M",
-          "alts": [
-            {
-              "lab": "Fórmula padrão",
-              "f": "__________\nDispositivos relevantes citados: @dispositivos_legais_aplicaveis\nJurisprudência relevante citada: @precedentes_aplicaveis"
-            }
-          ]
-        }
-      ],
-      "notas": [
-        "Ementa sem recuo; subtítulos em negrito."
-      ],
-      "notas_fo": "P"
+     "n": "Razões",
+     "f": "Apelou @recurso_1_parte @recurso_1_referencia, alegando, em suma, que: @recurso_1_razoes.",
+     "r": [
+      "Orações no infinitivo.",
+      "O pedido integra o último item ou fecha o parágrafo com “pelo que requereu”.",
+      "Um parágrafo por recurso, sem conectivo.",
+      "“aduz” só para acréscimo.",
+      "Relatar todos os argumentos específicos efetivamente apresentados pela parte, e não apenas os títulos dos capítulos. Individualizar cada fundamento (ex.: especialidade inadequada do perito e quesitos A, B e C não respondidos); condensar repetições e reunir fundamentos conexos sem omitir conteúdo nem criar argumento inexistente. Nas peças-modelo do INSS, excluir alegações genéricas sem relação com o caso concreto."
+     ],
+     "fo": "P+M",
+     "alts": [
+      {
+       "lab": "Fórmula padrão",
+       "f": "Apelou @recurso_1_parte @recurso_1_referencia, alegando, em suma, que: @recurso_1_razoes."
+      }
+     ]
     },
     {
-      "id": "acordao",
-      "grupo": "Acórdão",
-      "t": "Proclamação",
-      "resumo": "Espelha literalmente o dispositivo do voto.",
-      "elementos": [
+     "n": "Contrarrazões",
+     "f": "@resposta_ocorrencia contrarrazões @resposta_complemento.",
+     "r": [
+      "Parágrafo próprio.",
+      "Com preliminar nas contrarrazões, indicar qual (ex.: ilegitimidade ativa)."
+     ],
+     "fo": "P",
+     "alts": [
+      {
+       "lab": "Manifestação",
+       "f": "@resposta_ocorrencia contrarrazões @resposta_complemento."
+      },
+      {
+       "lab": "Houve",
+       "f": "Houve contrarrazões (ID @contrarrazoes_ids).",
+       "sub": [
         {
-          "n": "Fórmula",
-          "f": "Vistos e relatados estes autos em que são partes as acima indicadas, a Turma Regional de Mato Grosso do Sul, por unanimidade, @resultado, nos termos do voto do Desembargador Federal CARLOS MUTA (Relator). Votaram o {{2º julgador}} e o {{3º julgador}}, nos termos do relatório e voto que ficam fazendo parte integrante do presente julgado.",
-          "r": [
-            "O resultado repete o dispositivo do voto.",
-            "O resultado vem do dispositivo do voto; os julgadores vêm preenchidos e podem ser trocados."
-          ],
-          "fo": "M",
-          "padroes": {
-            "2º julgador": "Desembargador Federal JEAN MARCOS",
-            "3º julgador": "Juiz Federal Convocado NEY DE ANDRADE"
-          }
+         "lab": "Sem preliminar",
+         "f": "Houve contrarrazões (ID @contrarrazoes_ids)."
+        },
+        {
+         "lab": "Com preliminar",
+         "f": "Houve contrarrazões, apontando @contrarrazoes_preliminares (ID @contrarrazoes_ids)."
         }
-      ],
-      "notas": [],
-      "notas_fo": "M"
+       ]
+      },
+      {
+       "lab": "Não houve",
+       "f": "Não houve contrarrazões."
+      }
+     ]
     },
     {
-      "id": "monocratica",
-      "grupo": "Monocrática",
-      "t": "Decisão monocrática",
-      "resumo": "Relatório, marco decisório, fundamentação e dispositivo em primeira pessoa, com a base legal.",
-      "elementos": [
-        {
-          "n": "Abertura",
-          "f": "Vistos.",
-          "r": [],
-          "fo": "M"
-        },
-        {
-          "n": "Relato",
-          "f": "Trata-se de @relato_objeto.",
-          "r": [],
-          "fo": "M",
-          "alts": [
-            {
-              "lab": "Fórmula padrão",
-              "f": "Trata-se de @relato_objeto."
-            }
-          ]
-        },
-        {
-          "n": "Marco decisório",
-          "f": "DECIDO.",
-          "r": [
-            "Separa o relatório da fundamentação."
-          ],
-          "fo": "M+R"
-        },
-        {
-          "n": "Fundamentação",
-          "f": "@mono_fundamento\n@aplicacao_ao_caso_concreto",
-          "r": [],
-          "fo": "M",
-          "alts": [
-            {
-              "lab": "Fórmula padrão",
-              "f": "@mono_fundamento\n@aplicacao_ao_caso_concreto"
-            }
-          ]
-        },
-        {
-          "n": "Dispositivo",
-          "f": "Ante o exposto, @dispositivo_conclusao.",
-          "r": [
-            "Primeira pessoa e base legal."
-          ],
-          "fo": "M",
-          "alts": [
-            {
-              "lab": "Fórmula padrão",
-              "f": "Ante o exposto, @dispositivo_conclusao."
-            }
-          ]
-        },
-        {
-          "n": "Comunicação",
-          "f": "Publique-se. Intime-se.",
-          "r": [],
-          "fo": "M",
-          "alts": [
-            {
-              "lab": "Fórmula original",
-              "f": "Publique-se. Intime-se."
-            },
-            {
-              "lab": "Dados da ficha",
-              "f": "@providencias_determinadas"
-            }
-          ]
-        },
-        {
-          "n": "Destino dos autos",
-          "f": "",
-          "r": [],
-          "fo": "M"
-        },
-        {
-          "n": "Local e data",
-          "f": "[VALIDAR]",
-          "r": [
-            "Conferir a fórmula de local e data: ver Tensões entre fontes."
-          ],
-          "fo": "M"
-        },
-        {
-          "n": "Assinatura",
-          "f": "NOME REGIMENTAL\ncargo",
-          "r": [],
-          "fo": "M"
-        }
-      ],
-      "notas": [],
-      "notas_fo": "M",
-      "exemplos": "M"
+     "n": "Ministério Público",
+     "f": "A Procuradoria Regional da República @parecer_manifestacao.",
+     "r": [
+      "Manifestação em 2º grau: Procuradoria Regional da República, por extenso.",
+      "Parecer de 1º grau: “Ministério Público Federal”."
+     ],
+     "fo": "P",
+     "alts": [
+      {
+       "lab": "Manifestação",
+       "f": "A Procuradoria Regional da República @parecer_manifestacao."
+      },
+      {
+       "lab": "Opinou no mérito",
+       "f": "A Procuradoria Regional da República opinou pelo @parecer_sentido_redacional do recurso (ID @parecer_mpf_id)."
+      },
+      {
+       "lab": "Pelo prosseguimento",
+       "f": "A Procuradoria Regional da República opinou pelo regular prosseguimento do feito (ID @parecer_mpf_id)."
+      },
+      {
+       "lab": "Sem exame do mérito",
+       "f": "A Procuradoria Regional da República deixou de analisar o mérito, considerando {{motivo}} (ID @parecer_mpf_id)."
+      },
+      {
+       "lab": "Sem intervenção",
+       "f": "[VALIDAR: redação para o Ministério Público que deixou de intervir no feito] (ID @parecer_mpf_id)."
+      }
+     ]
     },
     {
-      "id": "despacho",
-      "grupo": "Monocrática",
-      "t": "Despacho",
-      "resumo": "Sem fórmula de dispositivo.",
-      "elementos": [
-        {
-          "n": "Baixa à origem para exame dos ED",
-          "f": "Vistos.\n{{circunstâncias do caso, com ID’s e datas}}\nAssim, mostra-se inviável, neste momento, a análise da apelação interposta {{pela parte …}}.\nAnte o exposto, determino a baixa dos autos à Vara de origem para o exame dos embargos de declaração.",
-          "r": [
-            "Embargos de declaração pendentes na origem.",
-            "[VALIDAR] O modelo do gabinete usa “Ante o exposto”; a regra do despacho dispensa a fórmula."
-          ],
-          "fo": "P"
-        },
-        {
-          "n": "Comunicação",
-          "f": "Intime-se.",
-          "r": [
-            "Sem “Ante o exposto”."
-          ],
-          "fo": "M"
-        }
-      ],
-      "notas": [],
-      "notas_fo": "M"
-    },
-    {
-      "id": "ed",
-      "grupo": "Variantes",
-      "t": "Embargos de declaração",
-      "resumo": "Rejeição em seis passos; correção de erro material de ofício; efeitos infringentes só com intimação prévia.",
-      "elementos": [
-        {
-          "n": "1. Vícios",
-          "f": "Verifica-se dos autos que os embargos de declaração não apontam vícios de omissão, contradição, obscuridade ou erro material sanáveis na via eleita, mas mera impugnação ao acórdão embargado, que teria incorrido em error in judicando, desvirtuando, pois, a própria natureza do recurso, que não é a de reapreciar a causa como pretendido.",
-          "r": [
-            "Vícios inexistentes ou error in judicando."
-          ],
-          "fo": "M",
-          "alts": [
-            {
-              "lab": "Error in judicando",
-              "f": "Verifica-se dos autos que os embargos de declaração não apontam vícios de omissão, contradição, obscuridade ou erro material sanáveis na via eleita, mas mera impugnação ao acórdão embargado, que teria incorrido em error in judicando, desvirtuando, pois, a própria natureza do recurso, que não é a de reapreciar a causa como pretendido."
-            },
-            {
-              "lab": "Só prequestionamento",
-              "f": "Os embargos de declaração, embora tenham apontado omissão, aludiram apenas à necessidade de garantir prequestionamento de normas discutidas, em termos de violação ou negativa de vigência, objetivando acesso às instâncias extraordinárias.\nNão houve impugnação específica nem indicação de omissão a exigir qualquer abordagem ou consideração adicional em face do que constou do acórdão embargado, pleiteando-se, como visto, apenas que se registre que foi alegada violação ou negativa de vigência aos {{dispositivos indicados}}.\nDe toda sorte, evidencia-se, revelando inexistência de omissão, ainda que para efeito de mero prequestionamento, que o acórdão restou devidamente fundamentado quanto à conclusão adotada, relacionada ao {{objeto da conclusão}}."
-            },
-            {
-              "lab": "Assiste razão · erro material",
-              "f": "Assiste razão à embargante, pois o acórdão embargado {{fundamento do acórdão}}, contudo {{erro material verificado}}.\nFaz-se, portanto, necessária a correção do erro material, com acolhimento dos embargos de declaração, com efeitos infringentes, para fazer constar que {{correção}}."
-            }
-          ]
-        },
-        {
-          "n": "2. Rediscussão",
-          "f": "Com efeito, resta evidenciado o intento de mera rediscussão da causa, pois o acórdão embargado {{fundamento enfrentado}}. De qualquer sorte, ainda que houvesse, em mera suposição, eventual ofensa à legislação, gerando error in judicando, tal discussão não seria passível de exame em embargos de declaração, a revelar, pois, que o aresto recorrido apreciou sem qualquer omissão, obscuridade ou contradição os pontos essenciais ao deslinde da causa, com fundamentação necessária e suficiente a respaldar o julgamento.",
-          "r": [],
-          "fo": "M"
-        },
-        {
-          "n": "3. Enfrentamento",
-          "f": "",
-          "r": [],
-          "fo": "M"
-        },
-        {
-          "n": "4. Natureza do inconformismo",
-          "f": "Como se observa, não se trata de omissão ou qualquer outro vício sanável na via eleita, pois o que se pretende é rediscutir a matéria decidida, alegando que houve error in judicando, o que não se presta à discussão em embargos de declaração. Se tal motivação, baseada na análise de matéria de fato para a interpretação do direito aplicável, é equivocada ou insuficiente, fere normas ({{normas invocadas}}) ou contraria julgados ou jurisprudência, deve a embargante veicular recurso próprio para a impugnação do acórdão e não rediscutir a matéria em embargos de declaração.",
-          "r": [
-            "Indicar o recurso próprio."
-          ],
-          "fo": "M"
-        },
-        {
-          "n": "Multa protelatória",
-          "f": "Quanto à condenação em multa pelo caráter protelatório dos embargos de declaração, inviável o acolhimento do pedido da embargada, pois, ainda que inexistentes os vícios apontados, disto não resulta a caracterização, por si, do intuito de procrastinar o feito e prejudicar a tramitação regular do processo, como exigido para que se imponha a sanção do artigo 1.026, § 2º, CPC.",
-          "r": [
-            "Quando a parte embargada pede a multa do artigo 1.026, § 2º, do CPC."
-          ],
-          "fo": "P"
-        },
-        {
-          "n": "5. Prequestionamento",
-          "f": "Embora tratados todos os pontos invocados nos embargos declaratórios, de relevância e pertinência à demonstração de que não houve qualquer vício no julgamento, é expresso o artigo 1.025 do Código de Processo Civil em enfatizar que se consideram incluídos no acórdão os elementos suscitados pela embargante, ainda que inadmitido ou rejeitado o recurso, para efeito de prequestionamento, pelo que aperfeiçoado, com os apontados destacados, o julgamento cabível no âmbito da Turma.",
-          "r": [
-            "Artigo 1.025 do CPC."
-          ],
-          "fo": "M",
-          "alts": [
-            {
-              "lab": "Um recurso",
-              "f": "Embora tratados todos os pontos invocados nos embargos declaratórios, de relevância e pertinência à demonstração de que não houve qualquer vício no julgamento, é expresso o artigo 1.025 do Código de Processo Civil em enfatizar que se consideram incluídos no acórdão os elementos suscitados pela embargante, ainda que inadmitido ou rejeitado o recurso, para efeito de prequestionamento, pelo que aperfeiçoado, com os apontados destacados, o julgamento cabível no âmbito da Turma."
-            },
-            {
-              "lab": "Duplos embargos",
-              "f": "Embora tratados todos os pontos de relevância e pertinência, é expresso o artigo 1.025 do Código de Processo Civil em enfatizar que se consideram incluídos no acórdão os elementos suscitados pelas embargantes, ainda que inadmitidos ou rejeitados os recursos, para efeito de prequestionamento, aperfeiçoando-se, pois, com os apontamentos destacados o julgamento cabível no âmbito da Turma."
-            }
-          ]
-        },
-        {
-          "n": "6. Dispositivo",
-          "f": "Ante o exposto, rejeito os embargos de declaração.",
-          "r": [],
-          "fo": "M",
-          "alts": [
-            {
-              "lab": "Rejeição",
-              "f": "Ante o exposto, rejeito os embargos de declaração."
-            },
-            {
-              "lab": "Duplos · não conheço e rejeito",
-              "f": "Ante o exposto, não conheço dos embargos de declaração {{da parte …}} e rejeito os {{da parte …}}."
-            },
-            {
-              "lab": "Acolhimento · efeitos modificativos",
-              "f": "Ante o exposto, acolho os embargos de declaração, com efeitos modificativos, para sanar erro material do acórdão embargado, nos termos supracitados."
-            }
-          ]
-        },
-        {
-          "n": "Erro material de ofício",
-          "f": "Não obstante, cumpre corrigir, de ofício, mero erro material do acórdão embargado para, sem qualquer efeito infringente, constar, como correto, que […]",
-          "r": [
-            "Não citar o artigo 494, I, do CPC."
-          ],
-          "fo": "P"
-        },
-        {
-          "n": "Voto com correção",
-          "f": "rejeito {{não conheço d}}os embargos de declaração e corrijo, de ofício, o acórdão embargado, nos termos da fundamentação mencionada",
-          "r": [],
-          "fo": "P"
-        },
-        {
-          "n": "Ementa com correção",
-          "f": "Erro material do acórdão embargado corrigido, de ofício[, sem efeitos infringentes]",
-          "r": [
-            "A ementa traz o resultado dos embargos."
-          ],
-          "fo": "P"
-        },
-        {
-          "n": "Efeitos infringentes",
-          "f": "",
-          "r": [
-            "Mudança do resultado do julgado embargado.",
-            "Exige intimação prévia da parte contrária (artigo 1.023, § 2º, do CPC)."
-          ],
-          "fo": "P"
-        }
-      ],
-      "notas": [
-        "Embargos de declaração são acolhidos ou rejeitados, não “providos”."
-      ],
-      "notas_fo": "M"
-    },
-    {
-      "id": "agint",
-      "grupo": "Variantes",
-      "t": "Agravo interno",
-      "resumo": "Fundamentação per relationem e multa do artigo 1.021, § 4º, do CPC conforme o Tema 1.201/STJ.",
-      "elementos": [
-        {
-          "n": "Fundamentação",
-          "f": "",
-          "r": [
-            "Per relationem (Tema 1.306/STJ)."
-          ],
-          "fo": "M"
-        },
-        {
-          "n": "Multa: precedente qualificado",
-          "f": "",
-          "r": [
-            "Decisão agravada fundada em precedente qualificado do STJ ou do STF e distinção genérica: multa de 1% do valor atualizado da causa, fundamentada."
-          ],
-          "fo": "P"
-        },
-        {
-          "n": "Multa: sem precedente qualificado",
-          "f": "não se impõe, no caso, a aplicação da multa",
-          "r": [
-            "Decisão agravada não fundada em precedente qualificado."
-          ],
-          "fo": "P"
-        }
-      ],
-      "notas": [],
-      "notas_fo": "P"
-    },
-    {
-      "id": "rel-ap",
-      "t": "Relatório · Apelação",
-      "grupo": "Relatórios",
-      "resumo": "Abertura pela sentença, razões, contrarrazões, parecer e fecho.",
-      "elementos": [
-        {
-          "n": "Abertura",
-          "f": "Trata-se de apelação à sentença (ID @sentenca_id) que @comandos_dispositivos. @frase_honorarios_origem",
-          "alts": [
-            {
-              "lab": "À sentença",
-              "f": "Trata-se de apelação à sentença (ID @sentenca_id) que @comandos_dispositivos. @frase_honorarios_origem"
-            }
-          ],
-          "r": [
-            "Quando a abertura já diz o que decidiu a sentença, o tópico Sentença sai.",
-            "Composição pela ficha: ID, resultado, comandos e honorários; não repetir Sentença quando integrada."
-          ],
-          "fo": "P"
-        },
-        {
-          "n": "Sentença",
-          "f": "A sentença (ID @sentenca_id) @comandos_dispositivos. @frase_honorarios_origem",
-          "r": [
-            "Resultado e, na mesma frase, honorários, base de cálculo, suspensão da exigibilidade e eventual multa."
-          ],
-          "fo": "P",
-          "alts": [
-            {
-              "lab": "Fórmula padrão",
-              "f": "A sentença (ID @sentenca_id) @comandos_dispositivos. @frase_honorarios_origem"
-            }
-          ]
-        },
-        {
-          "n": "Razões",
-          "f": "Apelou @recurso_1_parte @recurso_1_referencia, alegando, em suma, que: @recurso_1_razoes.",
-          "r": [
-            "Orações no infinitivo.",
-            "O pedido integra o último item ou fecha o parágrafo com “pelo que requereu”.",
-            "Um parágrafo por recurso, sem conectivo.",
-            "“aduz” só para acréscimo."
-          ],
-          "fo": "P+M",
-          "alts": [
-            {
-              "lab": "Fórmula padrão",
-              "f": "Apelou @recurso_1_parte @recurso_1_referencia, alegando, em suma, que: @recurso_1_razoes."
-            }
-          ]
-        },
-        {
-          "n": "Contrarrazões",
-          "f": "@resposta_ocorrencia contrarrazões @resposta_complemento.",
-          "r": [
-            "Parágrafo próprio.",
-            "Com preliminar nas contrarrazões, indicar qual (ex.: ilegitimidade ativa)."
-          ],
-          "fo": "P",
-          "alts": [
-            {
-              "lab": "Manifestação",
-              "f": "@resposta_ocorrencia contrarrazões @resposta_complemento."
-            },
-            {
-              "lab": "Houve",
-              "f": "Houve contrarrazões (ID @contrarrazoes_ids).",
-              "sub": [
-                {
-                  "lab": "Sem preliminar",
-                  "f": "Houve contrarrazões (ID @contrarrazoes_ids)."
-                },
-                {
-                  "lab": "Com preliminar",
-                  "f": "Houve contrarrazões, apontando @contrarrazoes_preliminares (ID @contrarrazoes_ids)."
-                }
-              ]
-            },
-            {
-              "lab": "Não houve",
-              "f": "Não houve contrarrazões."
-            }
-          ]
-        },
-        {
-          "n": "Ministério Público",
-          "f": "A Procuradoria Regional da República @parecer_manifestacao.",
-          "alts": [
-            {
-              "lab": "Manifestação",
-              "f": "A Procuradoria Regional da República @parecer_manifestacao."
-            },
-            {
-              "lab": "Prosseguimento",
-              "f": "A Procuradoria Regional da República opinou pelo regular prosseguimento do feito (ID @parecer_mpf_id)."
-            },
-            {
-              "lab": "Mérito",
-              "f": "A Procuradoria Regional da República opinou pelo @parecer_sentido_redacional do recurso (ID @parecer_mpf_id)."
-            },
-            {
-              "lab": "Sem exame do mérito",
-              "f": "A Procuradoria Regional da República não se manifestou sobre o mérito da demanda (ID @parecer_mpf_id)."
-            },
-            {
-              "lab": "Sem hipótese de intervenção",
-              "f": "A Procuradoria Regional da República (ID @parecer_mpf_id) deixou de opinar quanto ao mérito, por ausência de hipótese de intervenção."
-            },
-            {
-              "lab": "Sem interesse público",
-              "f": "A Procuradoria Regional da República opinou pela inexistência de interesse público para intervenção no feito (ID @parecer_mpf_id)."
-            }
-          ],
-          "r": [
-            "Manifestação em 2º grau: Procuradoria Regional da República, por extenso.",
-            "Parecer de 1º grau: “Ministério Público Federal”.",
-            "Sem parecer nos autos, retirar o trecho."
-          ],
-          "fo": "P"
-        },
-        {
-          "n": "Encerramento",
-          "f": "É o relatório.",
-          "r": [
-            "Fecho em linhas próprias: contrarrazões, ocorrências, Procuradoria Regional da República e “É o relatório.”."
-          ],
-          "fo": "P+M"
-        }
-      ],
-      "fonte": "Inteiros teores da base do gabinete (precedentes/inteiros-teores), padrões mais frequentes"
-    },
-    {
-      "id": "rel-dap",
-      "t": "Relatório · Dupla apelação",
-      "grupo": "Relatórios",
-      "resumo": "Duas apelações: razões de cada apelante, em parágrafos próprios.",
-      "elementos": [
-        {
-          "n": "Abertura",
-          "f": "Trata-se de dupla apelação à sentença (ID @sentenca_id) que @comandos_dispositivos. @frase_honorarios_origem",
-          "r": [
-            "[VALIDAR] Abertura no plural não localizada nos inteiros teores da base.",
-            "Composição pela ficha: ID, resultado, comandos e honorários; não repetir Sentença quando integrada."
-          ],
-          "fo": "P",
-          "alts": [
-            {
-              "lab": "Fórmula padrão",
-              "f": "Trata-se de dupla apelação à sentença (ID @sentenca_id) que @comandos_dispositivos. @frase_honorarios_origem"
-            }
-          ]
-        },
-        {
-          "n": "Razões do primeiro apelante",
-          "f": "Apelou @recurso_1_parte @recurso_1_referencia, alegando, em suma, que: @recurso_1_razoes.",
-          "r": [
-            "Um parágrafo para cada apelante."
-          ],
-          "fo": "P",
-          "alts": [
-            {
-              "lab": "Fórmula padrão",
-              "f": "Apelou @recurso_1_parte @recurso_1_referencia, alegando, em suma, que: @recurso_1_razoes."
-            }
-          ]
-        },
-        {
-          "n": "Razões do segundo apelante",
-          "f": "Apelou @recurso_2_parte @recurso_2_referencia, alegando, em suma, que: @recurso_2_razoes.",
-          "r": [],
-          "fo": "P",
-          "alts": [
-            {
-              "lab": "Fórmula padrão",
-              "f": "Apelou @recurso_2_parte @recurso_2_referencia, alegando, em suma, que: @recurso_2_razoes."
-            }
-          ]
-        },
-        {
-          "n": "Contrarrazões",
-          "f": "@resposta_ocorrencia contrarrazões @resposta_complemento.",
-          "r": [
-            "Parágrafo próprio.",
-            "Com preliminar nas contrarrazões, indicar qual (ex.: ilegitimidade ativa)."
-          ],
-          "fo": "P",
-          "alts": [
-            {
-              "lab": "Manifestação",
-              "f": "@resposta_ocorrencia contrarrazões @resposta_complemento."
-            },
-            {
-              "lab": "Houve",
-              "f": "Houve contrarrazões (ID @contrarrazoes_ids).",
-              "sub": [
-                {
-                  "lab": "Sem preliminar",
-                  "f": "Houve contrarrazões (ID @contrarrazoes_ids)."
-                },
-                {
-                  "lab": "Com preliminar",
-                  "f": "Houve contrarrazões, apontando @contrarrazoes_preliminares (ID @contrarrazoes_ids)."
-                }
-              ]
-            },
-            {
-              "lab": "Não houve",
-              "f": "Não houve contrarrazões."
-            }
-          ]
-        },
-        {
-          "n": "Ministério Público",
-          "f": "A Procuradoria Regional da República @parecer_manifestacao.",
-          "alts": [
-            {
-              "lab": "Manifestação",
-              "f": "A Procuradoria Regional da República @parecer_manifestacao."
-            },
-            {
-              "lab": "Prosseguimento",
-              "f": "A Procuradoria Regional da República opinou pelo regular prosseguimento do feito (ID @parecer_mpf_id)."
-            },
-            {
-              "lab": "Mérito",
-              "f": "A Procuradoria Regional da República opinou pelo @parecer_sentido_redacional do recurso (ID @parecer_mpf_id)."
-            },
-            {
-              "lab": "Sem exame do mérito",
-              "f": "A Procuradoria Regional da República não se manifestou sobre o mérito da demanda (ID @parecer_mpf_id)."
-            },
-            {
-              "lab": "Sem hipótese de intervenção",
-              "f": "A Procuradoria Regional da República (ID @parecer_mpf_id) deixou de opinar quanto ao mérito, por ausência de hipótese de intervenção."
-            },
-            {
-              "lab": "Sem interesse público",
-              "f": "A Procuradoria Regional da República opinou pela inexistência de interesse público para intervenção no feito (ID @parecer_mpf_id)."
-            }
-          ],
-          "r": [
-            "Manifestação em 2º grau: Procuradoria Regional da República, por extenso.",
-            "Parecer de 1º grau: “Ministério Público Federal”.",
-            "Sem parecer nos autos, retirar o trecho."
-          ],
-          "fo": "P"
-        },
-        {
-          "n": "Encerramento",
-          "f": "É o relatório.",
-          "r": [
-            "Fecho em linhas próprias: contrarrazões, ocorrências, Procuradoria Regional da República e “É o relatório.”."
-          ],
-          "fo": "P+M"
-        }
-      ],
-      "fonte": "Inteiros teores da base do gabinete (precedentes/inteiros-teores), padrões mais frequentes"
-    },
-    {
-      "id": "rel-aprn",
-      "t": "Relatório · Apelação e remessa necessária",
-      "grupo": "Relatórios",
-      "resumo": "Apelação com remessa necessária, ou só remessa.",
-      "elementos": [
-        {
-          "n": "Abertura",
-          "f": "Trata-se de apelação e remessa necessária à sentença (ID @sentenca_id) que @comandos_dispositivos. @frase_honorarios_origem",
-          "alts": [
-            {
-              "lab": "Fórmula padrão",
-              "f": "Trata-se de apelação e remessa necessária à sentença (ID @sentenca_id) que @comandos_dispositivos. @frase_honorarios_origem"
-            },
-            {
-              "lab": "Só remessa",
-              "f": "Trata-se de remessa necessária à sentença (ID @sentenca_id) que @comandos_dispositivos. @frase_honorarios_origem"
-            }
-          ],
-          "r": [
-            "Composição pela ficha: ID, resultado, comandos e honorários; não repetir Sentença quando integrada."
-          ],
-          "fo": "P"
-        },
-        {
-          "n": "Razões",
-          "f": "Apelou @recurso_1_parte @recurso_1_referencia, alegando, em suma, que: @recurso_1_razoes.",
-          "r": [
-            "Orações no infinitivo.",
-            "O pedido integra o último item ou fecha o parágrafo com “pelo que requereu”.",
-            "Um parágrafo por recurso, sem conectivo.",
-            "“aduz” só para acréscimo."
-          ],
-          "fo": "P+M",
-          "alts": [
-            {
-              "lab": "Fórmula padrão",
-              "f": "Apelou @recurso_1_parte @recurso_1_referencia, alegando, em suma, que: @recurso_1_razoes."
-            }
-          ]
-        },
-        {
-          "n": "Contrarrazões",
-          "f": "@resposta_ocorrencia contrarrazões @resposta_complemento.",
-          "r": [
-            "Parágrafo próprio.",
-            "Com preliminar nas contrarrazões, indicar qual (ex.: ilegitimidade ativa)."
-          ],
-          "fo": "P",
-          "alts": [
-            {
-              "lab": "Manifestação",
-              "f": "@resposta_ocorrencia contrarrazões @resposta_complemento."
-            },
-            {
-              "lab": "Houve",
-              "f": "Houve contrarrazões (ID @contrarrazoes_ids).",
-              "sub": [
-                {
-                  "lab": "Sem preliminar",
-                  "f": "Houve contrarrazões (ID @contrarrazoes_ids)."
-                },
-                {
-                  "lab": "Com preliminar",
-                  "f": "Houve contrarrazões, apontando @contrarrazoes_preliminares (ID @contrarrazoes_ids)."
-                }
-              ]
-            },
-            {
-              "lab": "Não houve",
-              "f": "Não houve contrarrazões."
-            }
-          ]
-        },
-        {
-          "n": "Ministério Público",
-          "f": "A Procuradoria Regional da República @parecer_manifestacao.",
-          "alts": [
-            {
-              "lab": "Manifestação",
-              "f": "A Procuradoria Regional da República @parecer_manifestacao."
-            },
-            {
-              "lab": "Prosseguimento",
-              "f": "A Procuradoria Regional da República opinou pelo regular prosseguimento do feito (ID @parecer_mpf_id)."
-            },
-            {
-              "lab": "Mérito",
-              "f": "A Procuradoria Regional da República opinou pelo @parecer_sentido_redacional do recurso (ID @parecer_mpf_id)."
-            },
-            {
-              "lab": "Remessa",
-              "f": "A Procuradoria Regional da República opinou pelo @parecer_sentido_redacional da remessa necessária (ID @parecer_mpf_id)."
-            },
-            {
-              "lab": "Sem exame do mérito",
-              "f": "A Procuradoria Regional da República não se manifestou sobre o mérito da demanda (ID @parecer_mpf_id)."
-            },
-            {
-              "lab": "Sem hipótese de intervenção",
-              "f": "A Procuradoria Regional da República (ID @parecer_mpf_id) deixou de opinar quanto ao mérito, por ausência de hipótese de intervenção."
-            },
-            {
-              "lab": "Sem interesse público",
-              "f": "A Procuradoria Regional da República opinou pela inexistência de interesse público para intervenção no feito (ID @parecer_mpf_id)."
-            }
-          ],
-          "r": [
-            "Manifestação em 2º grau: Procuradoria Regional da República, por extenso.",
-            "Parecer de 1º grau: “Ministério Público Federal”.",
-            "Sem parecer nos autos, retirar o trecho."
-          ],
-          "fo": "P"
-        },
-        {
-          "n": "Encerramento",
-          "f": "É o relatório.",
-          "r": [
-            "Fecho em linhas próprias: contrarrazões, ocorrências, Procuradoria Regional da República e “É o relatório.”."
-          ],
-          "fo": "P+M"
-        }
-      ],
-      "fonte": "Inteiros teores da base do gabinete (precedentes/inteiros-teores), padrões mais frequentes"
-    },
-    {
-      "id": "rel-ai",
-      "t": "Relatório · Agravo de instrumento",
-      "grupo": "Relatórios",
-      "resumo": "Decisão agravada, razões, contraminuta, parecer e fecho.",
-      "elementos": [
-        {
-          "n": "Abertura",
-          "f": "Trata-se de agravo de instrumento à decisão (ID @decisao_agravada_id) que @decisao_agravada_sintese.",
-          "r": [],
-          "fo": "P",
-          "alts": [
-            {
-              "lab": "Fórmula padrão",
-              "f": "Trata-se de agravo de instrumento à decisão (ID @decisao_agravada_id) que @decisao_agravada_sintese."
-            }
-          ]
-        },
-        {
-          "n": "Razões",
-          "f": "Agravou @recurso_1_parte @recurso_1_referencia, alegando, em suma, que: @recurso_1_razoes.",
-          "r": [
-            "Pedido de efeito suspensivo ou de tutela recursal, quando houver, com a decisão do Relator e o ID."
-          ],
-          "fo": "P",
-          "alts": [
-            {
-              "lab": "Fórmula padrão",
-              "f": "Agravou @recurso_1_parte @recurso_1_referencia, alegando, em suma, que: @recurso_1_razoes."
-            }
-          ]
-        },
-        {
-          "n": "Contraminuta",
-          "f": "@resposta_ocorrencia contraminuta @resposta_complemento.",
-          "alts": [
-            {
-              "lab": "Manifestação",
-              "f": "@resposta_ocorrencia contraminuta @resposta_complemento."
-            },
-            {
-              "lab": "Houve",
-              "f": "Houve contraminuta (ID @contrarrazoes_ids)."
-            },
-            {
-              "lab": "Não houve",
-              "f": "Não houve contraminuta."
-            }
-          ],
-          "r": [
-            "Parágrafo próprio."
-          ],
-          "fo": "P"
-        },
-        {
-          "n": "Ministério Público",
-          "f": "A Procuradoria Regional da República @parecer_manifestacao.",
-          "alts": [
-            {
-              "lab": "Manifestação",
-              "f": "A Procuradoria Regional da República @parecer_manifestacao."
-            },
-            {
-              "lab": "Prosseguimento",
-              "f": "A Procuradoria Regional da República opinou pelo regular prosseguimento do feito (ID @parecer_mpf_id)."
-            },
-            {
-              "lab": "Mérito",
-              "f": "A Procuradoria Regional da República opinou pelo @parecer_sentido_redacional do recurso (ID @parecer_mpf_id)."
-            },
-            {
-              "lab": "Sem exame do mérito",
-              "f": "A Procuradoria Regional da República não se manifestou sobre o mérito da demanda (ID @parecer_mpf_id)."
-            },
-            {
-              "lab": "Sem hipótese de intervenção",
-              "f": "A Procuradoria Regional da República (ID @parecer_mpf_id) deixou de opinar quanto ao mérito, por ausência de hipótese de intervenção."
-            },
-            {
-              "lab": "Sem interesse público",
-              "f": "A Procuradoria Regional da República opinou pela inexistência de interesse público para intervenção no feito (ID @parecer_mpf_id)."
-            }
-          ],
-          "r": [
-            "Manifestação em 2º grau: Procuradoria Regional da República, por extenso.",
-            "Parecer de 1º grau: “Ministério Público Federal”.",
-            "Sem parecer nos autos, retirar o trecho."
-          ],
-          "fo": "P"
-        },
-        {
-          "n": "Encerramento",
-          "f": "É o relatório.",
-          "r": [
-            "Fecho em linhas próprias: contrarrazões, ocorrências, Procuradoria Regional da República e “É o relatório.”."
-          ],
-          "fo": "P+M"
-        }
-      ],
-      "fonte": "Inteiros teores da base do gabinete (precedentes/inteiros-teores), padrões mais frequentes"
-    },
-    {
-      "id": "rel-ed",
-      "t": "Relatório · Embargos de declaração",
-      "grupo": "Relatórios",
-      "resumo": "Acórdão embargado com a ementa transcrita, vícios alegados, resposta e fecho.",
-      "elementos": [
-        {
-          "n": "Abertura",
-          "f": "Trata-se de embargos de declaração contra acórdão (ID @acordao_recorrido_id) assim ementado:",
-          "alts": [
-            {
-              "lab": "Fórmula padrão",
-              "f": "Trata-se de embargos de declaração contra acórdão (ID @acordao_recorrido_id) assim ementado:"
-            },
-            {
-              "lab": "Opostos contra acórdão",
-              "f": "Trata-se de embargos de declaração opostos contra acórdão (ID @acordao_recorrido_id) assim ementado:"
-            }
-          ],
-          "r": [],
-          "fo": "P"
-        },
-        {
-          "n": "Ementa embargada",
-          "f": "“@ementa_embargada_literal”",
-          "r": [
-            "Transcrição integral, em bloco recuado."
-          ],
-          "fo": "P",
-          "alts": [
-            {
-              "lab": "Fórmula padrão",
-              "f": "“@ementa_embargada_literal”"
-            }
-          ]
-        },
-        {
-          "n": "Vícios alegados",
-          "f": "Alegou-se @ed_vicio_redacao, inclusive em prequestionamento, pois: @ed_pontos_redacao.",
-          "r": [],
-          "fo": "P",
-          "alts": [
-            {
-              "lab": "Fórmula padrão",
-              "f": "Alegou-se @ed_vicio_redacao, inclusive em prequestionamento, pois: @ed_pontos_redacao."
-            }
-          ]
-        },
-        {
-          "n": "Resposta",
-          "f": "@resposta_ocorrencia contrarrazões @resposta_complemento.",
-          "alts": [
-            {
-              "lab": "Manifestação",
-              "f": "@resposta_ocorrencia contrarrazões @resposta_complemento."
-            },
-            {
-              "lab": "Houve",
-              "f": "Houve contrarrazões."
-            },
-            {
-              "lab": "Não houve",
-              "f": "Não houve contrarrazões."
-            },
-            {
-              "lab": "Pela rejeição",
-              "f": "Em resposta aos embargos de declaração, pugnou-se por sua rejeição."
-            }
-          ],
-          "r": [],
-          "fo": "P"
-        },
-        {
-          "n": "Ministério Público",
-          "f": "A Procuradoria Regional da República @parecer_manifestacao.",
-          "alts": [
-            {
-              "lab": "Manifestação",
-              "f": "A Procuradoria Regional da República @parecer_manifestacao."
-            },
-            {
-              "lab": "Prosseguimento",
-              "f": "A Procuradoria Regional da República opinou pelo regular prosseguimento do feito (ID @parecer_mpf_id)."
-            },
-            {
-              "lab": "Mérito",
-              "f": "A Procuradoria Regional da República opinou pelo @parecer_sentido_redacional do recurso (ID @parecer_mpf_id)."
-            },
-            {
-              "lab": "Sem exame do mérito",
-              "f": "A Procuradoria Regional da República não se manifestou sobre o mérito da demanda (ID @parecer_mpf_id)."
-            },
-            {
-              "lab": "Sem hipótese de intervenção",
-              "f": "A Procuradoria Regional da República (ID @parecer_mpf_id) deixou de opinar quanto ao mérito, por ausência de hipótese de intervenção."
-            },
-            {
-              "lab": "Sem interesse público",
-              "f": "A Procuradoria Regional da República opinou pela inexistência de interesse público para intervenção no feito (ID @parecer_mpf_id)."
-            }
-          ],
-          "r": [
-            "Manifestação em 2º grau: Procuradoria Regional da República, por extenso.",
-            "Parecer de 1º grau: “Ministério Público Federal”.",
-            "Sem parecer nos autos, retirar o trecho."
-          ],
-          "fo": "P"
-        },
-        {
-          "n": "Encerramento",
-          "f": "É o relatório.",
-          "r": [
-            "Fecho em linhas próprias: contrarrazões, ocorrências, Procuradoria Regional da República e “É o relatório.”."
-          ],
-          "fo": "P+M"
-        }
-      ],
-      "fonte": "Inteiros teores da base do gabinete (precedentes/inteiros-teores), padrões mais frequentes"
-    },
-    {
-      "id": "rel-agint",
-      "t": "Relatório · Agravo interno",
-      "grupo": "Relatórios",
-      "resumo": "Decisão agravada, razões, contraminuta e fecho.",
-      "elementos": [
-        {
-          "n": "Abertura",
-          "f": "Trata-se de agravo interno à decisão (ID @decisao_agravada_id) que @impugnada_sintese.",
-          "r": [
-            "Uma frase: o que decidiu a monocrática agravada."
-          ],
-          "fo": "P",
-          "alts": [
-            {
-              "lab": "Fórmula padrão",
-              "f": "Trata-se de agravo interno à decisão (ID @decisao_agravada_id) que @impugnada_sintese."
-            }
-          ]
-        },
-        {
-          "n": "Razões",
-          "f": "Alegou @agint_parte, em suma @agint_referencia: @agint_razoes.",
-          "r": [],
-          "fo": "P",
-          "alts": [
-            {
-              "lab": "Fórmula padrão",
-              "f": "Alegou @agint_parte, em suma @agint_referencia: @agint_razoes."
-            }
-          ]
-        },
-        {
-          "n": "Contraminuta",
-          "f": "@resposta_ocorrencia contraminuta @resposta_complemento.",
-          "alts": [
-            {
-              "lab": "Manifestação",
-              "f": "@resposta_ocorrencia contraminuta @resposta_complemento."
-            },
-            {
-              "lab": "Houve",
-              "f": "Houve contraminuta (ID @contrarrazoes_ids)."
-            },
-            {
-              "lab": "Não houve",
-              "f": "Não houve contraminuta."
-            }
-          ],
-          "r": [
-            "Parágrafo próprio."
-          ],
-          "fo": "P"
-        },
-        {
-          "n": "Encerramento",
-          "f": "É o relatório.",
-          "r": [
-            "Fecho em linhas próprias: contrarrazões, ocorrências, Procuradoria Regional da República e “É o relatório.”."
-          ],
-          "fo": "P+M"
-        }
-      ],
-      "fonte": "Inteiros teores da base do gabinete (precedentes/inteiros-teores), padrões mais frequentes"
+     "n": "Encerramento",
+     "f": "É o relatório.",
+     "r": [
+      "Fecho em linhas próprias: contrarrazões, ocorrências, Procuradoria Regional da República e “É o relatório.”."
+     ],
+     "fo": "P+M"
     }
-  ],
-  "forma": [
-    {
-      "t": "Formatação para o PJe",
-      "fo": "P",
-      "r": [
-        "Arial 12, justificado, recuo de 2,5 cm na primeira linha, espaço entre parágrafos.",
-        "Transcrição longa: bloco em itálico, recuado 2,5 cm, entre aspas, com “[...]”.",
-        "Ementa sem recuo; cabeçalho em maiúsculas e negrito; subtítulos em negrito; número do item em negrito; rodapé com rótulos em itálico após “__________”.",
-        "Os títulos RELATÓRIO, VOTO, EMENTA e ACÓRDÃO são inseridos pelo PJe."
-      ]
-    },
-    {
-      "t": "Normas e referências",
-      "fo": "P+M",
-      "r": [
-        "Normas sem “nº” (Lei 8.213/1991).",
-        "“artigo” por extenso na redação autoral.",
-        "Órgãos por extenso no corpo.",
-        "Veículo do precedente conforme a fonte (DJe, DJEN, e-DJF3, intimação via sistema).",
-        "Datas em DD/MM/AAAA."
-      ]
-    },
-    {
-      "t": "Citação de precedente",
-      "fo": "P+M",
-      "r": [
-        "classe número, Rel. …, veículo de data: “ementa” (g.n.)",
-        "Classe e número sem UF; nome regimental em caixa alta.",
-        "Ordem: STF → STJ → TRF-3 → outros; TNU vedada.",
-        "Grifo indicado por “(g.n.)”."
-      ]
-    },
-    {
-      "t": "Enumeração e remissões",
-      "fo": "M",
-      "r": [
-        "Enumeração “(1) …; (2) …; e (3) …”.",
-        "Referência aos autos “(ID …, f. 5/9)”.",
-        "“a sentença”, sem “r.”.",
-        "“União”, sem “Federal”."
-      ]
-    }
-  ],
-  "evitar": {
-    "fo": "M",
-    "itens": [
-      "Nesse sentido",
-      "Por outro lado",
-      "Nesse diapasão",
-      "Além disto",
-      "Outrossim",
-      "Egrégio",
-      "Colendo",
-      "Carta Magna",
-      "mandamus",
-      "writ",
-      "decisum",
-      "in casu",
-      "ex vi",
-      "quantum",
-      "cristalino",
-      "indubitável",
-      "carência de ação",
-      "despacho saneador",
-      "Apelação julgada procedente",
-      "“provimento” de embargos de declaração",
-      "Mandado de Segurança provido",
-      "União Federal",
-      "A r. sentença",
-      "sem julgamento de mérito",
-      "auxílio-doença",
-      "Senhores Julgadores"
-    ]
+   ],
+   "notas": [
+    "Não acrescentar fatos por força do modelo (gratuidade, multa, parecer).",
+    "Manter uniforme a identificação da parte.",
+    "Variantes: mandado de segurança, remessa necessária com apelação, embargos de declaração (“opostos contra acórdão assim ementado:” + ementa) e agravo interno.",
+    "Referência aos autos: (ID …) ou (ID …, f. …/…)."
+   ],
+   "notas_fo": "P+M"
   },
-  "tensoes": [
+  {
+   "id": "voto",
+   "grupo": "Acórdão",
+   "t": "Voto",
+   "resumo": "Redação direta, com normas pertinentes e distinções jurídicas explicadas. Sequência: afirmação → fonte → avaliação da prova → consequência jurídica.",
+   "elementos": [
     {
-      "t": "Honorários no relato da sentença",
-      "a": "Na mesma frase do resultado da sentença.",
-      "afo": "P+D",
-      "b": "Em nova frase.",
-      "bfo": "M"
+     "n": "Cabeçalho",
+     "f": "O Desembargador Federal Carlos Muta (Relator):",
+     "r": [],
+     "fo": "P+M"
     },
     {
-      "t": "Abertura do relatório de apelação",
-      "a": "“Trata-se de apelação interposta em ação de […]”.",
-      "afo": "P",
-      "b": "“Trata-se de apelação à sentença (ID …) que …”; evitar “interposta em ação de”.",
-      "bfo": "R+D"
+     "n": "Vocativo",
+     "f": "Senhores Desembargadores,",
+     "r": [
+      "O primeiro parágrafo após o vocativo inicia com letra minúscula."
+     ],
+     "fo": "P+M"
     },
     {
-      "t": "Ministério Público no relatório",
-      "a": "Procuradoria Regional da República (Manual I.2.2.2).",
-      "afo": "M",
-      "b": "“O Ministério Público Federal” (Manual II.1.1.2).",
-      "bfo": "M"
+     "n": "Abertura",
+     "f": "",
+     "r": [
+      "Admissibilidade ou sobrestamento; questão; sentença; norma."
+     ],
+     "fo": "M"
     },
     {
-      "t": "Extensão dos itens da ementa",
-      "a": "Itens de embargos de declaração com 80 a 150 palavras.",
-      "afo": "M",
-      "b": "Limite de 40 palavras por frase.",
-      "bfo": "M"
+     "n": "Sobrestamento sem suspensão",
+     "f": "Embora afetada a controvérsia, … não se determinou a suspensão …, pelo que se adentra ao exame do mérito devolvido.",
+     "r": [],
+     "fo": "M"
     },
     {
-      "t": "Títulos da ementa",
-      "a": "“I. Caso em exame”.",
-      "afo": "M",
-      "b": "“I. CASO EM EXAME”.",
-      "bfo": "M"
+     "n": "Transição ao mérito",
+     "f": "No mérito,\nSuperada a preliminar, passa-se à análise do mérito.",
+     "r": [],
+     "fo": "M"
     },
     {
-      "t": "Local nas decisões",
-      "a": "“Campo Grande, data da assinatura.” (Manual).",
-      "afo": "M",
-      "b": "“São Paulo, [data]” (Compêndio).",
-      "bfo": "M"
+     "n": "Moldura jurídica",
+     "f": "@tese_juridica_adotada",
+     "r": [
+      "Fundamentação geral antes do caso.",
+      "Normas e teses transcritas em parágrafo próprio, entre aspas e em itálico."
+     ],
+     "fo": "P+M",
+     "alts": [
+      {
+       "lab": "Fórmula padrão",
+       "f": "@tese_juridica_adotada"
+      }
+     ]
+    },
+    {
+     "n": "Exame do caso",
+     "f": "Na espécie, @aplicacao_ao_caso_concreto",
+     "r": [
+      "Marca a análise concreta.",
+      "Indica o ID de cada prova.",
+      "Distingue alegação de fato demonstrado (“narrou ter…”).",
+      "Preserva o grau de certeza da prova.",
+      "Vincula cada premissa decisiva ao ID."
+     ],
+     "fo": "P+M",
+     "alts": [
+      {
+       "lab": "Fórmula padrão",
+       "f": "Na espécie, @aplicacao_ao_caso_concreto"
+      }
+     ]
+    },
+    {
+     "n": "Enfrentamento das alegações",
+     "f": "Nem se alegue que…\nContrariamente ao sustentado…",
+     "r": [
+      "Enfrentamento específico, ponto a ponto.",
+      "Enfrentar todos os argumentos específicos do relatório, inclusive os menos relevantes, com profundidade proporcional à importância de cada um; explicar por que cada argumento altera ou não a conclusão. Conferir a correspondência em ambos os sentidos: questões recursais enfrentadas no voto devem estar no relatório, ressalvadas questões cognoscíveis de ofício e observado o contraditório. Trata-se de padrão interno mais rigoroso que o mínimo do artigo 489, § 1º, IV, do CPC."
+     ],
+     "fo": "P+M"
+    },
+    {
+     "n": "Precedente",
+     "f": "Neste sentido:\n@precedentes_aplicaveis",
+     "r": [
+      "Vem depois do raciocínio que sustenta: confirma, não inaugura.",
+      "Classe e número sem UF; nome regimental em caixa alta.",
+      "Ordem: STF → STJ → TRF-3 → outros; TNU vedada.",
+      "Veículo conforme a fonte (DJe, DJEN, e-DJF3, intimação via sistema).",
+      "Priorizar julgados do STF, STJ e TRF3; subsidiariamente, outros TRFs. Não citar diretamente jurisprudência, Temas ou Súmulas da TNU, inclusive em especialidade. Se não houver precedente pertinente nas Cortes Superiores, procurar julgado do TRF3 que adote o entendimento pertinente e citar o julgado do TRF3, sem ocultar precedente obrigatório aplicável."
+     ],
+     "fo": "P+M",
+     "alts": [
+      {
+       "lab": "Fórmula padrão",
+       "f": "Neste sentido:\n@precedentes_aplicaveis"
+      }
+     ]
+    },
+    {
+     "n": "Síntese",
+     "f": "Em suma,\nAssim, nada colhe o recurso…",
+     "r": [],
+     "fo": "M"
+    },
+    {
+     "n": "Honorários recursais",
+     "f": "Pela sucumbência recursal, @honorarios_solucao.",
+     "r": [],
+     "fo": "M",
+     "alts": [
+      {
+       "lab": "Solução do caso",
+       "f": "Pela sucumbência recursal, @honorarios_solucao."
+      },
+      {
+       "lab": "Autor com gratuidade",
+       "f": "Pela sucumbência recursal, {{o autor / a autora}} deve suportar condenação adicional (artigo 85, § 11, do CPC), no equivalente a 1%, a ser acrescido ao fixado na origem, observada a gratuidade de justiça concedida (artigo 98, § 3º, do CPC)."
+      },
+      {
+       "lab": "INSS ou ré (previdenciário)",
+       "f": "Pela sucumbência recursal, a ré deve suportar condenação adicional (artigo 85, § 11, do CPC), no equivalente a 1%, a ser acrescido ao fixado na origem, observada a Súmula 111/STJ, cuja incidência após a promulgação do CPC/2015 foi ratificada por ocasião do julgamento do Tema Repetitivo 1.105/STJ."
+      },
+      {
+       "lab": "União",
+       "f": "Pela sucumbência recursal, a União deve suportar condenação adicional (artigo 85, § 11, do CPC), no equivalente a 1%, a ser acrescido ao fixado na origem."
+      },
+      {
+       "lab": "Sem majoração",
+       "f": "Por fim, deixa-se de determinar a majoração dos honorários advocatícios, nos termos do Tema 1.059/STJ."
+      },
+      {
+       "lab": "Agravo de instrumento",
+       "f": "Quanto aos honorários advocatícios, devem ser tratados na ação originária, já que se trata, nesta sede, apenas de agravo de instrumento contra decisão de natureza interlocutória, que não põe termo, portanto, ao processo."
+      },
+      {
+       "lab": "Inversão",
+       "f": "Em razão da reforma da sentença, impõe-se a inversão da sucumbência, [critérios: percentual, base, faixas do artigo 85, § 3º, do CPC; parcelas vencidas até a sentença no previdenciário — Súmula 111/STJ]."
+      },
+      {
+       "lab": "Texto padrão sem gratuidade",
+       "f": "Pela sucumbência recursal, {{parte responsável}} deve suportar condenação adicional (artigo 85, § 11, do CPC), no equivalente a 1%, a ser acrescido ao fixado na origem."
+      },
+      {
+       "lab": "Mandado de segurança",
+       "f": "Sem condenação em honorários advocatícios (artigo 25 da Lei 12.016/2009 e Súmula 512/STF)."
+      },
+      {
+       "lab": "Sem fixação na origem",
+       "f": "[VALIDAR: não majorar honorários não fixados na origem; redação do gabinete]"
+      },
+      {
+       "lab": "Anulação / extinção",
+       "f": "[VALIDAR: solução de custas e honorários diante da anulação ou extinção]"
+      }
+     ],
+     "info": {
+      "txt": "Majora-se apenas quando o recurso é integralmente desprovido ou não conhecido, contra decisão publicada a partir de 18/03/2016, com honorários fixados na origem contra o recorrente. Respeitam-se os limites dos §§ 2º e 3º do artigo 85 do CPC (Tema 1.059/STJ). Contrarrazões não são requisito.",
+      "cab": [
+       "Situação",
+       "Honorários recursais"
+      ],
+      "linhas": [
+       [
+        "Recurso desprovido ou não conhecido",
+        "Majoração de 1% (artigo 85, § 11, do CPC)"
+       ],
+       [
+        "Recurso provido ou parcialmente provido",
+        "Sem majoração; rever a sucumbência e inverter se o resultado mudou"
+       ],
+       [
+        "Sem honorários fixados na origem",
+        "Sem majoração"
+       ],
+       [
+        "Mandado de segurança",
+        "Sem honorários (artigo 25 da Lei 12.016/2009; Súmula 512/STF)"
+       ],
+       [
+        "Agravo de instrumento contra interlocutória",
+        "Tratados na ação originária"
+       ],
+       [
+        "Sentença anulada, extinção de ofício ou remessa à origem",
+        "Rever os honorários, sem majoração"
+       ]
+      ],
+      "base": "Skill honorarios-consectarios do gabinete"
+     }
+    },
+    {
+     "n": "Consectários",
+     "f": "… as parcelas vencidas devem ser pagas de uma única vez e corrigidas monetariamente e acrescidas de juros de mora, observando-se: (i) até a entrada em vigor da EC 113/2021, o entendimento firmado no Tema 810/STF; (ii) da entrada em vigor da EC 113/2021 até a EC 136/2025, a incidência exclusiva da taxa Selic, conforme assentado no Tema 1.419/STF; e (iii) a partir da EC 136/2025, os critérios previstos nos artigos 389, parágrafo único, e 406 do Código Civil, com correção monetária pelo INPC e juros de mora correspondentes à taxa Selic, deduzido o INPC.",
+     "r": [
+      "Contra a Fazenda Pública, os critérios variam por período.",
+      "Juros de mora em benefício desde a citação (Súmula 204/STJ); entre a conta e a requisição, Tema 96/STF.",
+      "Questão não devolvida: redação genérica, com os critérios do Manual de Cálculos vigente."
+     ],
+     "fo": "P",
+     "alts": [
+      {
+       "lab": "Por período",
+       "f": "… as parcelas vencidas devem ser pagas de uma única vez e corrigidas monetariamente e acrescidas de juros de mora, observando-se: (i) até a entrada em vigor da EC 113/2021, o entendimento firmado no Tema 810/STF; (ii) da entrada em vigor da EC 113/2021 até a EC 136/2025, a incidência exclusiva da taxa Selic, conforme assentado no Tema 1.419/STF; e (iii) a partir da EC 136/2025, os critérios previstos nos artigos 389, parágrafo único, e 406 do Código Civil, com correção monetária pelo INPC e juros de mora correspondentes à taxa Selic, deduzido o INPC."
+      },
+      {
+       "lab": "Questão não devolvida",
+       "f": "[Correção monetária e juros de mora segundo os critérios do Manual de Cálculos vigente.] [VALIDAR: redação genérica]"
+      },
+      {
+       "lab": "Solução registrada na ficha",
+       "f": "@juros_correcao_monetaria"
+      }
+     ],
+     "info": {
+      "txt": "Os critérios contra a Fazenda Pública mudam com a EC 113/2021 e com a EC 136/2025. Juros de mora em benefício correm desde a citação (Súmula 204/STJ); entre a conta e a requisição, aplica-se o Tema 96/STF.",
+      "cab": [
+       "Período",
+       "Critério"
+      ],
+      "linhas": [
+       [
+        "Até 08/12/2021",
+        "Previdenciário: INPC (Tema 905/STJ). Administrativo e não tributário: IPCA-E (Tema 810/STF) e juros da poupança (artigo 1º-F da Lei 9.494/1997). Tributário: Selic (artigo 39, § 4º, da Lei 9.250/1995)."
+       ],
+       [
+        "De 09/12/2021 até a EC 136/2025",
+        "Selic exclusiva (artigo 3º da EC 113/2021; Tema 1.419/STF)."
+       ],
+       [
+        "A partir da EC 136/2025",
+        "Artigos 389, parágrafo único, e 406 do Código Civil: correção pelo INPC e juros pela Selic, deduzido o INPC. [VALIDAR a redação vigente com o Relator e o Manual de Cálculos; Tema 1.484/STF e ADI 7.873 pendentes]"
+       ],
+       [
+        "Requisitórios federais expedidos desde 09/09/2025",
+        "IPCA e juros simples de 2% ao ano, limitados à Selic (artigo 3º da EC 113/2021, na redação da EC 136/2025)."
+       ]
+      ],
+      "base": "Skill honorarios-consectarios do gabinete"
+     }
+    },
+    {
+     "n": "Dispositivo",
+     "f": "Ante o exposto, @dispositivo_conclusao.",
+     "r": [
+      "Direto e completo: resultado, ato anulado e extensão, destino dos autos, providências e situação do recurso.",
+      "Verbos por classe: recurso provido/desprovido; embargos de declaração acolhidos/rejeitados; segurança concedida/denegada."
+     ],
+     "fo": "P+M",
+     "alts": [
+      {
+       "lab": "Fórmula padrão",
+       "f": "Ante o exposto, @dispositivo_conclusao."
+      }
+     ]
+    },
+    {
+     "n": "Encerramento",
+     "f": "É como voto.",
+     "r": [],
+     "fo": "P+M"
     }
+   ],
+   "notas": [
+    "Fato → prova → norma → consequência.",
+    "Nunca alterar resultado em silêncio."
+   ],
+   "notas_fo": "M"
+  },
+  {
+   "id": "ementa",
+   "grupo": "Acórdão",
+   "t": "Ementa",
+   "resumo": "Modelo CNJ 154/2024 adaptado. Deriva do voto.",
+   "elementos": [
+    {
+     "n": "Cabeçalho",
+     "f": "@ramo. @classe_ementa. @assunto_ementa. @conclusao.",
+     "r": [
+      "Negrito e caixa alta.",
+      "Ordem: ramo → classe → assunto → conclusão, em até 3 linhas."
+     ],
+     "fo": "M"
+    },
+    {
+     "n": "I. CASO EM EXAME",
+     "f": "@caso_em_exame",
+     "r": [
+      "Sem “Trata-se de”."
+     ],
+     "fo": "M",
+     "alts": [
+      {
+       "lab": "Fórmula padrão",
+       "f": "@caso_em_exame"
+      }
+     ]
+    },
+    {
+     "n": "II. QUESTÃO EM DISCUSSÃO",
+     "f": "@questao_em_discussao",
+     "r": [],
+     "fo": "M",
+     "alts": [
+      {
+       "lab": "Fórmula padrão",
+       "f": "@questao_em_discussao"
+      }
+     ]
+    },
+    {
+     "n": "III. RAZÕES DE DECIDIR",
+     "f": "@tese_juridica_adotada\n@aplicacao_ao_caso_concreto",
+     "r": [
+      "Um fundamento por item."
+     ],
+     "fo": "M",
+     "alts": [
+      {
+       "lab": "Fórmula padrão",
+       "f": "@tese_juridica_adotada\n@aplicacao_ao_caso_concreto"
+      }
+     ]
+    },
+    {
+     "n": "IV. DISPOSITIVO",
+     "f": "@dispositivo_ementa_ficha",
+     "r": [
+      "Preenchido a partir do dispositivo do voto; confira a redação."
+     ],
+     "fo": "M",
+     "alts": [
+      {
+       "lab": "Fórmula padrão",
+       "f": "@dispositivo_ementa_ficha"
+      }
+     ]
+    },
+    {
+     "n": "Itens",
+     "f": "1. …",
+     "r": [
+      "Números em negrito e contínuos.",
+      "Frases com até 40 palavras e menos de 5 vírgulas.",
+      "Sem ID."
+     ],
+     "fo": "M"
+    },
+    {
+     "n": "Rodapé",
+     "f": "__________\nDispositivos relevantes citados: @dispositivos_legais_aplicaveis\nJurisprudência relevante citada: @precedentes_aplicaveis",
+     "r": [
+      "Rótulos em itálico após “__________”."
+     ],
+     "fo": "P+M",
+     "alts": [
+      {
+       "lab": "Fórmula padrão",
+       "f": "__________\nDispositivos relevantes citados: @dispositivos_legais_aplicaveis\nJurisprudência relevante citada: @precedentes_aplicaveis"
+      }
+     ]
+    }
+   ],
+   "notas": [
+    "Ementa sem recuo; subtítulos em negrito."
+   ],
+   "notas_fo": "P"
+  },
+  {
+   "id": "acordao",
+   "grupo": "Acórdão",
+   "t": "Proclamação",
+   "resumo": "Espelha literalmente o dispositivo do voto.",
+   "elementos": [
+    {
+     "n": "Fórmula",
+     "f": "Vistos e relatados estes autos em que são partes as acima indicadas, a Turma Regional de Mato Grosso do Sul, por unanimidade, @resultado, nos termos do voto do Desembargador Federal CARLOS MUTA (Relator). Votaram o {{2º julgador}} e o {{3º julgador}}, nos termos do relatório e voto que ficam fazendo parte integrante do presente julgado.",
+     "r": [
+      "O resultado repete o dispositivo do voto.",
+      "O resultado vem do dispositivo do voto; os julgadores vêm preenchidos e podem ser trocados."
+     ],
+     "fo": "M",
+     "padroes": {
+      "2º julgador": "Desembargador Federal JEAN MARCOS",
+      "3º julgador": "Juiz Federal Convocado NEY DE ANDRADE"
+     }
+    }
+   ],
+   "notas": [],
+   "notas_fo": "M"
+  },
+  {
+   "id": "monocratica",
+   "grupo": "Monocrática",
+   "t": "Decisão monocrática",
+   "resumo": "Relatório, marco decisório, fundamentação e dispositivo em primeira pessoa, com a base legal.",
+   "elementos": [
+    {
+     "n": "Abertura",
+     "f": "Vistos.",
+     "r": [],
+     "fo": "M"
+    },
+    {
+     "n": "Relato",
+     "f": "Trata-se de @relato_objeto.",
+     "r": [],
+     "fo": "M",
+     "alts": [
+      {
+       "lab": "Fórmula padrão",
+       "f": "Trata-se de @relato_objeto."
+      }
+     ]
+    },
+    {
+     "n": "Marco decisório",
+     "f": "DECIDO.",
+     "r": [
+      "Separa o relatório da fundamentação."
+     ],
+     "fo": "M+R"
+    },
+    {
+     "n": "Fundamentação",
+     "f": "@mono_fundamento\n@aplicacao_ao_caso_concreto",
+     "r": [],
+     "fo": "M",
+     "alts": [
+      {
+       "lab": "Fórmula padrão",
+       "f": "@mono_fundamento\n@aplicacao_ao_caso_concreto"
+      }
+     ]
+    },
+    {
+     "n": "Dispositivo",
+     "f": "Ante o exposto, @dispositivo_conclusao.",
+     "r": [
+      "Primeira pessoa e base legal."
+     ],
+     "fo": "M",
+     "alts": [
+      {
+       "lab": "Fórmula padrão",
+       "f": "Ante o exposto, @dispositivo_conclusao."
+      }
+     ]
+    },
+    {
+     "n": "Comunicação",
+     "f": "Publique-se. Intime-se.",
+     "r": [],
+     "fo": "M",
+     "alts": [
+      {
+       "lab": "Fórmula original",
+       "f": "Publique-se. Intime-se."
+      },
+      {
+       "lab": "Dados da ficha",
+       "f": "@providencias_determinadas"
+      }
+     ]
+    },
+    {
+     "n": "Destino dos autos",
+     "f": "",
+     "r": [],
+     "fo": "M"
+    },
+    {
+     "n": "Local e data",
+     "f": "[VALIDAR]",
+     "r": [
+      "Conferir a fórmula de local e data: ver Tensões entre fontes."
+     ],
+     "fo": "M"
+    },
+    {
+     "n": "Assinatura",
+     "f": "NOME REGIMENTAL\ncargo",
+     "r": [],
+     "fo": "M"
+    }
+   ],
+   "notas": [],
+   "notas_fo": "M",
+   "exemplos": "M"
+  },
+  {
+   "id": "despacho",
+   "grupo": "Monocrática",
+   "t": "Despacho",
+   "resumo": "Sem fórmula de dispositivo.",
+   "elementos": [
+    {
+     "n": "Baixa à origem para exame dos ED",
+     "f": "Vistos.\n{{circunstâncias do caso, com ID’s e datas}}\nAssim, mostra-se inviável, neste momento, a análise da apelação interposta {{pela parte …}}.\nAnte o exposto, determino a baixa dos autos à Vara de origem para o exame dos embargos de declaração.",
+     "r": [
+      "Embargos de declaração pendentes na origem.",
+      "[VALIDAR] O modelo do gabinete usa “Ante o exposto”; a regra do despacho dispensa a fórmula."
+     ],
+     "fo": "P"
+    },
+    {
+     "n": "Comunicação",
+     "f": "Intime-se.",
+     "r": [
+      "Sem “Ante o exposto”."
+     ],
+     "fo": "M"
+    }
+   ],
+   "notas": [],
+   "notas_fo": "M"
+  },
+  {
+   "id": "ed",
+   "grupo": "Variantes",
+   "t": "Embargos de declaração",
+   "resumo": "Rejeição em seis passos; correção de erro material de ofício; efeitos infringentes só com intimação prévia.",
+   "elementos": [
+    {
+     "n": "1. Vícios",
+     "f": "Verifica-se dos autos que os embargos de declaração não apontam vícios de omissão, contradição, obscuridade ou erro material sanáveis na via eleita, mas mera impugnação ao acórdão embargado, que teria incorrido em error in judicando, desvirtuando, pois, a própria natureza do recurso, que não é a de reapreciar a causa como pretendido.",
+     "r": [
+      "Vícios inexistentes ou error in judicando."
+     ],
+     "fo": "M",
+     "alts": [
+      {
+       "lab": "Error in judicando",
+       "f": "Verifica-se dos autos que os embargos de declaração não apontam vícios de omissão, contradição, obscuridade ou erro material sanáveis na via eleita, mas mera impugnação ao acórdão embargado, que teria incorrido em error in judicando, desvirtuando, pois, a própria natureza do recurso, que não é a de reapreciar a causa como pretendido."
+      },
+      {
+       "lab": "Só prequestionamento",
+       "f": "Os embargos de declaração, embora tenham apontado omissão, aludiram apenas à necessidade de garantir prequestionamento de normas discutidas, em termos de violação ou negativa de vigência, objetivando acesso às instâncias extraordinárias.\nNão houve impugnação específica nem indicação de omissão a exigir qualquer abordagem ou consideração adicional em face do que constou do acórdão embargado, pleiteando-se, como visto, apenas que se registre que foi alegada violação ou negativa de vigência aos {{dispositivos indicados}}.\nDe toda sorte, evidencia-se, revelando inexistência de omissão, ainda que para efeito de mero prequestionamento, que o acórdão restou devidamente fundamentado quanto à conclusão adotada, relacionada ao {{objeto da conclusão}}."
+      },
+      {
+       "lab": "Assiste razão · erro material",
+       "f": "Assiste razão à embargante, pois o acórdão embargado {{fundamento do acórdão}}, contudo {{erro material verificado}}.\nFaz-se, portanto, necessária a correção do erro material, com acolhimento dos embargos de declaração, com efeitos infringentes, para fazer constar que {{correção}}."
+      }
+     ]
+    },
+    {
+     "n": "2. Rediscussão",
+     "f": "Com efeito, resta evidenciado o intento de mera rediscussão da causa, pois o acórdão embargado {{fundamento enfrentado}}. De qualquer sorte, ainda que houvesse, em mera suposição, eventual ofensa à legislação, gerando error in judicando, tal discussão não seria passível de exame em embargos de declaração, a revelar, pois, que o aresto recorrido apreciou sem qualquer omissão, obscuridade ou contradição os pontos essenciais ao deslinde da causa, com fundamentação necessária e suficiente a respaldar o julgamento.",
+     "r": [],
+     "fo": "M"
+    },
+    {
+     "n": "3. Enfrentamento",
+     "f": "",
+     "r": [],
+     "fo": "M"
+    },
+    {
+     "n": "4. Natureza do inconformismo",
+     "f": "Como se observa, não se trata de omissão ou qualquer outro vício sanável na via eleita, pois o que se pretende é rediscutir a matéria decidida, alegando que houve error in judicando, o que não se presta à discussão em embargos de declaração. Se tal motivação, baseada na análise de matéria de fato para a interpretação do direito aplicável, é equivocada ou insuficiente, fere normas ({{normas invocadas}}) ou contraria julgados ou jurisprudência, deve a embargante veicular recurso próprio para a impugnação do acórdão e não rediscutir a matéria em embargos de declaração.",
+     "r": [
+      "Indicar o recurso próprio."
+     ],
+     "fo": "M"
+    },
+    {
+     "n": "Multa protelatória",
+     "f": "Quanto à condenação em multa pelo caráter protelatório dos embargos de declaração, inviável o acolhimento do pedido da embargada, pois, ainda que inexistentes os vícios apontados, disto não resulta a caracterização, por si, do intuito de procrastinar o feito e prejudicar a tramitação regular do processo, como exigido para que se imponha a sanção do artigo 1.026, § 2º, CPC.",
+     "r": [
+      "Quando a parte embargada pede a multa do artigo 1.026, § 2º, do CPC."
+     ],
+     "fo": "P"
+    },
+    {
+     "n": "5. Prequestionamento",
+     "f": "Embora tratados todos os pontos invocados nos embargos declaratórios, de relevância e pertinência à demonstração de que não houve qualquer vício no julgamento, é expresso o artigo 1.025 do Código de Processo Civil em enfatizar que se consideram incluídos no acórdão os elementos suscitados pela embargante, ainda que inadmitido ou rejeitado o recurso, para efeito de prequestionamento, pelo que aperfeiçoado, com os apontados destacados, o julgamento cabível no âmbito da Turma.",
+     "r": [
+      "Artigo 1.025 do CPC."
+     ],
+     "fo": "M",
+     "alts": [
+      {
+       "lab": "Um recurso",
+       "f": "Embora tratados todos os pontos invocados nos embargos declaratórios, de relevância e pertinência à demonstração de que não houve qualquer vício no julgamento, é expresso o artigo 1.025 do Código de Processo Civil em enfatizar que se consideram incluídos no acórdão os elementos suscitados pela embargante, ainda que inadmitido ou rejeitado o recurso, para efeito de prequestionamento, pelo que aperfeiçoado, com os apontados destacados, o julgamento cabível no âmbito da Turma."
+      },
+      {
+       "lab": "Duplos embargos",
+       "f": "Embora tratados todos os pontos de relevância e pertinência, é expresso o artigo 1.025 do Código de Processo Civil em enfatizar que se consideram incluídos no acórdão os elementos suscitados pelas embargantes, ainda que inadmitidos ou rejeitados os recursos, para efeito de prequestionamento, aperfeiçoando-se, pois, com os apontamentos destacados o julgamento cabível no âmbito da Turma."
+      }
+     ]
+    },
+    {
+     "n": "6. Dispositivo",
+     "f": "Ante o exposto, rejeito os embargos de declaração.",
+     "r": [],
+     "fo": "M",
+     "alts": [
+      {
+       "lab": "Rejeição",
+       "f": "Ante o exposto, rejeito os embargos de declaração."
+      },
+      {
+       "lab": "Duplos · não conheço e rejeito",
+       "f": "Ante o exposto, não conheço dos embargos de declaração {{da parte …}} e rejeito os {{da parte …}}."
+      },
+      {
+       "lab": "Acolhimento · efeitos modificativos",
+       "f": "Ante o exposto, acolho os embargos de declaração, com efeitos modificativos, para sanar erro material do acórdão embargado, nos termos supracitados."
+      }
+     ]
+    },
+    {
+     "n": "Erro material de ofício",
+     "f": "Não obstante, cumpre corrigir, de ofício, mero erro material do acórdão embargado para, sem qualquer efeito infringente, constar, como correto, que […]",
+     "r": [
+      "Não citar o artigo 494, I, do CPC."
+     ],
+     "fo": "P"
+    },
+    {
+     "n": "Voto com correção",
+     "f": "rejeito {{não conheço d}}os embargos de declaração e corrijo, de ofício, o acórdão embargado, nos termos da fundamentação mencionada",
+     "r": [],
+     "fo": "P"
+    },
+    {
+     "n": "Ementa com correção",
+     "f": "Erro material do acórdão embargado corrigido, de ofício[, sem efeitos infringentes]",
+     "r": [
+      "A ementa traz o resultado dos embargos."
+     ],
+     "fo": "P"
+    },
+    {
+     "n": "Efeitos infringentes",
+     "f": "",
+     "r": [
+      "Mudança do resultado do julgado embargado.",
+      "Exige intimação prévia da parte contrária (artigo 1.023, § 2º, do CPC)."
+     ],
+     "fo": "P"
+    }
+   ],
+   "notas": [
+    "Embargos de declaração são acolhidos ou rejeitados, não “providos”."
+   ],
+   "notas_fo": "M"
+  },
+  {
+   "id": "agint",
+   "grupo": "Variantes",
+   "t": "Agravo interno",
+   "resumo": "Fundamentação per relationem e multa do artigo 1.021, § 4º, do CPC conforme o Tema 1.201/STJ.",
+   "elementos": [
+    {
+     "n": "Fundamentação",
+     "f": "",
+     "r": [
+      "Per relationem (Tema 1.306/STJ)."
+     ],
+     "fo": "M"
+    },
+    {
+     "n": "Multa: precedente qualificado",
+     "f": "",
+     "r": [
+      "Decisão agravada fundada em precedente qualificado do STJ ou do STF e distinção genérica: multa de 1% do valor atualizado da causa, fundamentada."
+     ],
+     "fo": "P"
+    },
+    {
+     "n": "Multa: sem precedente qualificado",
+     "f": "não se impõe, no caso, a aplicação da multa",
+     "r": [
+      "Decisão agravada não fundada em precedente qualificado."
+     ],
+     "fo": "P"
+    }
+   ],
+   "notas": [],
+   "notas_fo": "P"
+  },
+  {
+   "id": "rel-ap",
+   "t": "Relatório · Apelação",
+   "grupo": "Relatórios",
+   "resumo": "Abertura pela sentença, razões, contrarrazões, parecer e fecho.",
+   "elementos": [
+    {
+     "n": "Abertura",
+     "f": "Trata-se de apelação à sentença (ID @sentenca_id) que @comandos_dispositivos. @frase_honorarios_origem",
+     "alts": [
+      {
+       "lab": "À sentença",
+       "f": "Trata-se de apelação à sentença (ID @sentenca_id) que @comandos_dispositivos. @frase_honorarios_origem"
+      }
+     ],
+     "r": [
+      "Quando a abertura já diz o que decidiu a sentença, o tópico Sentença sai.",
+      "Composição pela ficha: ID, resultado, comandos e honorários; não repetir Sentença quando integrada."
+     ],
+     "fo": "P"
+    },
+    {
+     "n": "Sentença",
+     "f": "A sentença (ID @sentenca_id) @comandos_dispositivos. @frase_honorarios_origem",
+     "r": [
+      "Resultado e, na mesma frase, honorários, base de cálculo, suspensão da exigibilidade e eventual multa."
+     ],
+     "fo": "P",
+     "alts": [
+      {
+       "lab": "Fórmula padrão",
+       "f": "A sentença (ID @sentenca_id) @comandos_dispositivos. @frase_honorarios_origem"
+      }
+     ]
+    },
+    {
+     "n": "Razões",
+     "f": "Apelou @recurso_1_parte @recurso_1_referencia, alegando, em suma, que: @recurso_1_razoes.",
+     "r": [
+      "Orações no infinitivo.",
+      "O pedido integra o último item ou fecha o parágrafo com “pelo que requereu”.",
+      "Um parágrafo por recurso, sem conectivo.",
+      "“aduz” só para acréscimo.",
+      "Relatar todos os argumentos específicos efetivamente apresentados pela parte, e não apenas os títulos dos capítulos. Individualizar cada fundamento (ex.: especialidade inadequada do perito e quesitos A, B e C não respondidos); condensar repetições e reunir fundamentos conexos sem omitir conteúdo nem criar argumento inexistente. Nas peças-modelo do INSS, excluir alegações genéricas sem relação com o caso concreto."
+     ],
+     "fo": "P+M",
+     "alts": [
+      {
+       "lab": "Fórmula padrão",
+       "f": "Apelou @recurso_1_parte @recurso_1_referencia, alegando, em suma, que: @recurso_1_razoes."
+      }
+     ]
+    },
+    {
+     "n": "Contrarrazões",
+     "f": "@resposta_ocorrencia contrarrazões @resposta_complemento.",
+     "r": [
+      "Parágrafo próprio.",
+      "Com preliminar nas contrarrazões, indicar qual (ex.: ilegitimidade ativa)."
+     ],
+     "fo": "P",
+     "alts": [
+      {
+       "lab": "Manifestação",
+       "f": "@resposta_ocorrencia contrarrazões @resposta_complemento."
+      },
+      {
+       "lab": "Houve",
+       "f": "Houve contrarrazões (ID @contrarrazoes_ids).",
+       "sub": [
+        {
+         "lab": "Sem preliminar",
+         "f": "Houve contrarrazões (ID @contrarrazoes_ids)."
+        },
+        {
+         "lab": "Com preliminar",
+         "f": "Houve contrarrazões, apontando @contrarrazoes_preliminares (ID @contrarrazoes_ids)."
+        }
+       ]
+      },
+      {
+       "lab": "Não houve",
+       "f": "Não houve contrarrazões."
+      }
+     ]
+    },
+    {
+     "n": "Ministério Público",
+     "f": "A Procuradoria Regional da República @parecer_manifestacao.",
+     "alts": [
+      {
+       "lab": "Manifestação",
+       "f": "A Procuradoria Regional da República @parecer_manifestacao."
+      },
+      {
+       "lab": "Prosseguimento",
+       "f": "A Procuradoria Regional da República opinou pelo regular prosseguimento do feito (ID @parecer_mpf_id)."
+      },
+      {
+       "lab": "Mérito",
+       "f": "A Procuradoria Regional da República opinou pelo @parecer_sentido_redacional do recurso (ID @parecer_mpf_id)."
+      },
+      {
+       "lab": "Sem exame do mérito",
+       "f": "A Procuradoria Regional da República não se manifestou sobre o mérito da demanda (ID @parecer_mpf_id)."
+      },
+      {
+       "lab": "Sem hipótese de intervenção",
+       "f": "A Procuradoria Regional da República (ID @parecer_mpf_id) deixou de opinar quanto ao mérito, por ausência de hipótese de intervenção."
+      },
+      {
+       "lab": "Sem interesse público",
+       "f": "A Procuradoria Regional da República opinou pela inexistência de interesse público para intervenção no feito (ID @parecer_mpf_id)."
+      }
+     ],
+     "r": [
+      "Manifestação em 2º grau: Procuradoria Regional da República, por extenso.",
+      "Parecer de 1º grau: “Ministério Público Federal”.",
+      "Sem parecer nos autos, retirar o trecho."
+     ],
+     "fo": "P"
+    },
+    {
+     "n": "Encerramento",
+     "f": "É o relatório.",
+     "r": [
+      "Fecho em linhas próprias: contrarrazões, ocorrências, Procuradoria Regional da República e “É o relatório.”."
+     ],
+     "fo": "P+M"
+    }
+   ],
+   "fonte": "Inteiros teores da base do gabinete (precedentes/inteiros-teores), padrões mais frequentes"
+  },
+  {
+   "id": "rel-dap",
+   "t": "Relatório · Dupla apelação",
+   "grupo": "Relatórios",
+   "resumo": "Duas apelações: razões de cada apelante, em parágrafos próprios.",
+   "elementos": [
+    {
+     "n": "Abertura",
+     "f": "Trata-se de dupla apelação à sentença (ID @sentenca_id) que @comandos_dispositivos. @frase_honorarios_origem",
+     "r": [
+      "[VALIDAR] Abertura no plural não localizada nos inteiros teores da base.",
+      "Composição pela ficha: ID, resultado, comandos e honorários; não repetir Sentença quando integrada."
+     ],
+     "fo": "P",
+     "alts": [
+      {
+       "lab": "Fórmula padrão",
+       "f": "Trata-se de dupla apelação à sentença (ID @sentenca_id) que @comandos_dispositivos. @frase_honorarios_origem"
+      }
+     ]
+    },
+    {
+     "n": "Razões do primeiro apelante",
+     "f": "Apelou @recurso_1_parte @recurso_1_referencia, alegando, em suma, que: @recurso_1_razoes.",
+     "r": [
+      "Um parágrafo para cada apelante.",
+      "Relatar todos os argumentos específicos efetivamente apresentados pela parte, e não apenas os títulos dos capítulos. Individualizar cada fundamento (ex.: especialidade inadequada do perito e quesitos A, B e C não respondidos); condensar repetições e reunir fundamentos conexos sem omitir conteúdo nem criar argumento inexistente. Nas peças-modelo do INSS, excluir alegações genéricas sem relação com o caso concreto."
+     ],
+     "fo": "P",
+     "alts": [
+      {
+       "lab": "Fórmula padrão",
+       "f": "Apelou @recurso_1_parte @recurso_1_referencia, alegando, em suma, que: @recurso_1_razoes."
+      }
+     ]
+    },
+    {
+     "n": "Razões do segundo apelante",
+     "f": "Apelou @recurso_2_parte @recurso_2_referencia, alegando, em suma, que: @recurso_2_razoes.",
+     "r": [
+      "Relatar todos os argumentos específicos efetivamente apresentados pela parte, e não apenas os títulos dos capítulos. Individualizar cada fundamento (ex.: especialidade inadequada do perito e quesitos A, B e C não respondidos); condensar repetições e reunir fundamentos conexos sem omitir conteúdo nem criar argumento inexistente. Nas peças-modelo do INSS, excluir alegações genéricas sem relação com o caso concreto."
+     ],
+     "fo": "P",
+     "alts": [
+      {
+       "lab": "Fórmula padrão",
+       "f": "Apelou @recurso_2_parte @recurso_2_referencia, alegando, em suma, que: @recurso_2_razoes."
+      }
+     ]
+    },
+    {
+     "n": "Contrarrazões",
+     "f": "@resposta_ocorrencia contrarrazões @resposta_complemento.",
+     "r": [
+      "Parágrafo próprio.",
+      "Com preliminar nas contrarrazões, indicar qual (ex.: ilegitimidade ativa)."
+     ],
+     "fo": "P",
+     "alts": [
+      {
+       "lab": "Manifestação",
+       "f": "@resposta_ocorrencia contrarrazões @resposta_complemento."
+      },
+      {
+       "lab": "Houve",
+       "f": "Houve contrarrazões (ID @contrarrazoes_ids).",
+       "sub": [
+        {
+         "lab": "Sem preliminar",
+         "f": "Houve contrarrazões (ID @contrarrazoes_ids)."
+        },
+        {
+         "lab": "Com preliminar",
+         "f": "Houve contrarrazões, apontando @contrarrazoes_preliminares (ID @contrarrazoes_ids)."
+        }
+       ]
+      },
+      {
+       "lab": "Não houve",
+       "f": "Não houve contrarrazões."
+      }
+     ]
+    },
+    {
+     "n": "Ministério Público",
+     "f": "A Procuradoria Regional da República @parecer_manifestacao.",
+     "alts": [
+      {
+       "lab": "Manifestação",
+       "f": "A Procuradoria Regional da República @parecer_manifestacao."
+      },
+      {
+       "lab": "Prosseguimento",
+       "f": "A Procuradoria Regional da República opinou pelo regular prosseguimento do feito (ID @parecer_mpf_id)."
+      },
+      {
+       "lab": "Mérito",
+       "f": "A Procuradoria Regional da República opinou pelo @parecer_sentido_redacional do recurso (ID @parecer_mpf_id)."
+      },
+      {
+       "lab": "Sem exame do mérito",
+       "f": "A Procuradoria Regional da República não se manifestou sobre o mérito da demanda (ID @parecer_mpf_id)."
+      },
+      {
+       "lab": "Sem hipótese de intervenção",
+       "f": "A Procuradoria Regional da República (ID @parecer_mpf_id) deixou de opinar quanto ao mérito, por ausência de hipótese de intervenção."
+      },
+      {
+       "lab": "Sem interesse público",
+       "f": "A Procuradoria Regional da República opinou pela inexistência de interesse público para intervenção no feito (ID @parecer_mpf_id)."
+      }
+     ],
+     "r": [
+      "Manifestação em 2º grau: Procuradoria Regional da República, por extenso.",
+      "Parecer de 1º grau: “Ministério Público Federal”.",
+      "Sem parecer nos autos, retirar o trecho."
+     ],
+     "fo": "P"
+    },
+    {
+     "n": "Encerramento",
+     "f": "É o relatório.",
+     "r": [
+      "Fecho em linhas próprias: contrarrazões, ocorrências, Procuradoria Regional da República e “É o relatório.”."
+     ],
+     "fo": "P+M"
+    }
+   ],
+   "fonte": "Inteiros teores da base do gabinete (precedentes/inteiros-teores), padrões mais frequentes"
+  },
+  {
+   "id": "rel-aprn",
+   "t": "Relatório · Apelação e remessa necessária",
+   "grupo": "Relatórios",
+   "resumo": "Apelação com remessa necessária, ou só remessa.",
+   "elementos": [
+    {
+     "n": "Abertura",
+     "f": "Trata-se de apelação e remessa necessária à sentença (ID @sentenca_id) que @comandos_dispositivos. @frase_honorarios_origem",
+     "alts": [
+      {
+       "lab": "Fórmula padrão",
+       "f": "Trata-se de apelação e remessa necessária à sentença (ID @sentenca_id) que @comandos_dispositivos. @frase_honorarios_origem"
+      },
+      {
+       "lab": "Só remessa",
+       "f": "Trata-se de remessa necessária à sentença (ID @sentenca_id) que @comandos_dispositivos. @frase_honorarios_origem"
+      }
+     ],
+     "r": [
+      "Composição pela ficha: ID, resultado, comandos e honorários; não repetir Sentença quando integrada."
+     ],
+     "fo": "P"
+    },
+    {
+     "n": "Razões",
+     "f": "Apelou @recurso_1_parte @recurso_1_referencia, alegando, em suma, que: @recurso_1_razoes.",
+     "r": [
+      "Orações no infinitivo.",
+      "O pedido integra o último item ou fecha o parágrafo com “pelo que requereu”.",
+      "Um parágrafo por recurso, sem conectivo.",
+      "“aduz” só para acréscimo.",
+      "Relatar todos os argumentos específicos efetivamente apresentados pela parte, e não apenas os títulos dos capítulos. Individualizar cada fundamento (ex.: especialidade inadequada do perito e quesitos A, B e C não respondidos); condensar repetições e reunir fundamentos conexos sem omitir conteúdo nem criar argumento inexistente. Nas peças-modelo do INSS, excluir alegações genéricas sem relação com o caso concreto."
+     ],
+     "fo": "P+M",
+     "alts": [
+      {
+       "lab": "Fórmula padrão",
+       "f": "Apelou @recurso_1_parte @recurso_1_referencia, alegando, em suma, que: @recurso_1_razoes."
+      }
+     ]
+    },
+    {
+     "n": "Contrarrazões",
+     "f": "@resposta_ocorrencia contrarrazões @resposta_complemento.",
+     "r": [
+      "Parágrafo próprio.",
+      "Com preliminar nas contrarrazões, indicar qual (ex.: ilegitimidade ativa)."
+     ],
+     "fo": "P",
+     "alts": [
+      {
+       "lab": "Manifestação",
+       "f": "@resposta_ocorrencia contrarrazões @resposta_complemento."
+      },
+      {
+       "lab": "Houve",
+       "f": "Houve contrarrazões (ID @contrarrazoes_ids).",
+       "sub": [
+        {
+         "lab": "Sem preliminar",
+         "f": "Houve contrarrazões (ID @contrarrazoes_ids)."
+        },
+        {
+         "lab": "Com preliminar",
+         "f": "Houve contrarrazões, apontando @contrarrazoes_preliminares (ID @contrarrazoes_ids)."
+        }
+       ]
+      },
+      {
+       "lab": "Não houve",
+       "f": "Não houve contrarrazões."
+      }
+     ]
+    },
+    {
+     "n": "Ministério Público",
+     "f": "A Procuradoria Regional da República @parecer_manifestacao.",
+     "alts": [
+      {
+       "lab": "Manifestação",
+       "f": "A Procuradoria Regional da República @parecer_manifestacao."
+      },
+      {
+       "lab": "Prosseguimento",
+       "f": "A Procuradoria Regional da República opinou pelo regular prosseguimento do feito (ID @parecer_mpf_id)."
+      },
+      {
+       "lab": "Mérito",
+       "f": "A Procuradoria Regional da República opinou pelo @parecer_sentido_redacional do recurso (ID @parecer_mpf_id)."
+      },
+      {
+       "lab": "Remessa",
+       "f": "A Procuradoria Regional da República opinou pelo @parecer_sentido_redacional da remessa necessária (ID @parecer_mpf_id)."
+      },
+      {
+       "lab": "Sem exame do mérito",
+       "f": "A Procuradoria Regional da República não se manifestou sobre o mérito da demanda (ID @parecer_mpf_id)."
+      },
+      {
+       "lab": "Sem hipótese de intervenção",
+       "f": "A Procuradoria Regional da República (ID @parecer_mpf_id) deixou de opinar quanto ao mérito, por ausência de hipótese de intervenção."
+      },
+      {
+       "lab": "Sem interesse público",
+       "f": "A Procuradoria Regional da República opinou pela inexistência de interesse público para intervenção no feito (ID @parecer_mpf_id)."
+      }
+     ],
+     "r": [
+      "Manifestação em 2º grau: Procuradoria Regional da República, por extenso.",
+      "Parecer de 1º grau: “Ministério Público Federal”.",
+      "Sem parecer nos autos, retirar o trecho."
+     ],
+     "fo": "P"
+    },
+    {
+     "n": "Encerramento",
+     "f": "É o relatório.",
+     "r": [
+      "Fecho em linhas próprias: contrarrazões, ocorrências, Procuradoria Regional da República e “É o relatório.”."
+     ],
+     "fo": "P+M"
+    }
+   ],
+   "fonte": "Inteiros teores da base do gabinete (precedentes/inteiros-teores), padrões mais frequentes"
+  },
+  {
+   "id": "rel-ai",
+   "t": "Relatório · Agravo de instrumento",
+   "grupo": "Relatórios",
+   "resumo": "Decisão agravada, razões, contraminuta, parecer e fecho.",
+   "elementos": [
+    {
+     "n": "Abertura",
+     "f": "Trata-se de agravo de instrumento à decisão (ID @decisao_agravada_id) que @decisao_agravada_sintese.",
+     "r": [],
+     "fo": "P",
+     "alts": [
+      {
+       "lab": "Fórmula padrão",
+       "f": "Trata-se de agravo de instrumento à decisão (ID @decisao_agravada_id) que @decisao_agravada_sintese."
+      }
+     ]
+    },
+    {
+     "n": "Razões",
+     "f": "Agravou @recurso_1_parte @recurso_1_referencia, alegando, em suma, que: @recurso_1_razoes.",
+     "r": [
+      "Pedido de efeito suspensivo ou de tutela recursal, quando houver, com a decisão do Relator e o ID.",
+      "Relatar todos os argumentos específicos efetivamente apresentados pela parte, e não apenas os títulos dos capítulos. Individualizar cada fundamento (ex.: especialidade inadequada do perito e quesitos A, B e C não respondidos); condensar repetições e reunir fundamentos conexos sem omitir conteúdo nem criar argumento inexistente. Nas peças-modelo do INSS, excluir alegações genéricas sem relação com o caso concreto."
+     ],
+     "fo": "P",
+     "alts": [
+      {
+       "lab": "Fórmula padrão",
+       "f": "Agravou @recurso_1_parte @recurso_1_referencia, alegando, em suma, que: @recurso_1_razoes."
+      }
+     ]
+    },
+    {
+     "n": "Contraminuta",
+     "f": "@resposta_ocorrencia contraminuta @resposta_complemento.",
+     "alts": [
+      {
+       "lab": "Manifestação",
+       "f": "@resposta_ocorrencia contraminuta @resposta_complemento."
+      },
+      {
+       "lab": "Houve",
+       "f": "Houve contraminuta (ID @contrarrazoes_ids)."
+      },
+      {
+       "lab": "Não houve",
+       "f": "Não houve contraminuta."
+      }
+     ],
+     "r": [
+      "Parágrafo próprio."
+     ],
+     "fo": "P"
+    },
+    {
+     "n": "Ministério Público",
+     "f": "A Procuradoria Regional da República @parecer_manifestacao.",
+     "alts": [
+      {
+       "lab": "Manifestação",
+       "f": "A Procuradoria Regional da República @parecer_manifestacao."
+      },
+      {
+       "lab": "Prosseguimento",
+       "f": "A Procuradoria Regional da República opinou pelo regular prosseguimento do feito (ID @parecer_mpf_id)."
+      },
+      {
+       "lab": "Mérito",
+       "f": "A Procuradoria Regional da República opinou pelo @parecer_sentido_redacional do recurso (ID @parecer_mpf_id)."
+      },
+      {
+       "lab": "Sem exame do mérito",
+       "f": "A Procuradoria Regional da República não se manifestou sobre o mérito da demanda (ID @parecer_mpf_id)."
+      },
+      {
+       "lab": "Sem hipótese de intervenção",
+       "f": "A Procuradoria Regional da República (ID @parecer_mpf_id) deixou de opinar quanto ao mérito, por ausência de hipótese de intervenção."
+      },
+      {
+       "lab": "Sem interesse público",
+       "f": "A Procuradoria Regional da República opinou pela inexistência de interesse público para intervenção no feito (ID @parecer_mpf_id)."
+      }
+     ],
+     "r": [
+      "Manifestação em 2º grau: Procuradoria Regional da República, por extenso.",
+      "Parecer de 1º grau: “Ministério Público Federal”.",
+      "Sem parecer nos autos, retirar o trecho."
+     ],
+     "fo": "P"
+    },
+    {
+     "n": "Encerramento",
+     "f": "É o relatório.",
+     "r": [
+      "Fecho em linhas próprias: contrarrazões, ocorrências, Procuradoria Regional da República e “É o relatório.”."
+     ],
+     "fo": "P+M"
+    }
+   ],
+   "fonte": "Inteiros teores da base do gabinete (precedentes/inteiros-teores), padrões mais frequentes"
+  },
+  {
+   "id": "rel-ed",
+   "t": "Relatório · Embargos de declaração",
+   "grupo": "Relatórios",
+   "resumo": "Acórdão embargado com a ementa transcrita, vícios alegados, resposta e fecho.",
+   "elementos": [
+    {
+     "n": "Abertura",
+     "f": "Trata-se de embargos de declaração contra acórdão (ID @acordao_recorrido_id) assim ementado:",
+     "alts": [
+      {
+       "lab": "Fórmula padrão",
+       "f": "Trata-se de embargos de declaração contra acórdão (ID @acordao_recorrido_id) assim ementado:"
+      },
+      {
+       "lab": "Opostos contra acórdão",
+       "f": "Trata-se de embargos de declaração opostos contra acórdão (ID @acordao_recorrido_id) assim ementado:"
+      }
+     ],
+     "r": [],
+     "fo": "P"
+    },
+    {
+     "n": "Ementa embargada",
+     "f": "“@ementa_embargada_literal”",
+     "r": [
+      "Transcrição integral, em bloco recuado."
+     ],
+     "fo": "P",
+     "alts": [
+      {
+       "lab": "Fórmula padrão",
+       "f": "“@ementa_embargada_literal”"
+      }
+     ]
+    },
+    {
+     "n": "Vícios alegados",
+     "f": "Alegou-se @ed_vicio_redacao, inclusive em prequestionamento, pois: @ed_pontos_redacao.",
+     "r": [
+      "Relatar todos os argumentos específicos efetivamente apresentados pela parte, e não apenas os títulos dos capítulos. Individualizar cada fundamento (ex.: especialidade inadequada do perito e quesitos A, B e C não respondidos); condensar repetições e reunir fundamentos conexos sem omitir conteúdo nem criar argumento inexistente. Nas peças-modelo do INSS, excluir alegações genéricas sem relação com o caso concreto."
+     ],
+     "fo": "P",
+     "alts": [
+      {
+       "lab": "Fórmula padrão",
+       "f": "Alegou-se @ed_vicio_redacao, inclusive em prequestionamento, pois: @ed_pontos_redacao."
+      }
+     ]
+    },
+    {
+     "n": "Resposta",
+     "f": "@resposta_ocorrencia contrarrazões @resposta_complemento.",
+     "alts": [
+      {
+       "lab": "Manifestação",
+       "f": "@resposta_ocorrencia contrarrazões @resposta_complemento."
+      },
+      {
+       "lab": "Houve",
+       "f": "Houve contrarrazões."
+      },
+      {
+       "lab": "Não houve",
+       "f": "Não houve contrarrazões."
+      },
+      {
+       "lab": "Pela rejeição",
+       "f": "Em resposta aos embargos de declaração, pugnou-se por sua rejeição."
+      }
+     ],
+     "r": [],
+     "fo": "P"
+    },
+    {
+     "n": "Ministério Público",
+     "f": "A Procuradoria Regional da República @parecer_manifestacao.",
+     "alts": [
+      {
+       "lab": "Manifestação",
+       "f": "A Procuradoria Regional da República @parecer_manifestacao."
+      },
+      {
+       "lab": "Prosseguimento",
+       "f": "A Procuradoria Regional da República opinou pelo regular prosseguimento do feito (ID @parecer_mpf_id)."
+      },
+      {
+       "lab": "Mérito",
+       "f": "A Procuradoria Regional da República opinou pelo @parecer_sentido_redacional do recurso (ID @parecer_mpf_id)."
+      },
+      {
+       "lab": "Sem exame do mérito",
+       "f": "A Procuradoria Regional da República não se manifestou sobre o mérito da demanda (ID @parecer_mpf_id)."
+      },
+      {
+       "lab": "Sem hipótese de intervenção",
+       "f": "A Procuradoria Regional da República (ID @parecer_mpf_id) deixou de opinar quanto ao mérito, por ausência de hipótese de intervenção."
+      },
+      {
+       "lab": "Sem interesse público",
+       "f": "A Procuradoria Regional da República opinou pela inexistência de interesse público para intervenção no feito (ID @parecer_mpf_id)."
+      }
+     ],
+     "r": [
+      "Manifestação em 2º grau: Procuradoria Regional da República, por extenso.",
+      "Parecer de 1º grau: “Ministério Público Federal”.",
+      "Sem parecer nos autos, retirar o trecho."
+     ],
+     "fo": "P"
+    },
+    {
+     "n": "Encerramento",
+     "f": "É o relatório.",
+     "r": [
+      "Fecho em linhas próprias: contrarrazões, ocorrências, Procuradoria Regional da República e “É o relatório.”."
+     ],
+     "fo": "P+M"
+    }
+   ],
+   "fonte": "Inteiros teores da base do gabinete (precedentes/inteiros-teores), padrões mais frequentes"
+  },
+  {
+   "id": "rel-agint",
+   "t": "Relatório · Agravo interno",
+   "grupo": "Relatórios",
+   "resumo": "Decisão agravada, razões, contraminuta e fecho.",
+   "elementos": [
+    {
+     "n": "Abertura",
+     "f": "Trata-se de agravo interno à decisão (ID @decisao_agravada_id) que @impugnada_sintese.",
+     "r": [
+      "Uma frase: o que decidiu a monocrática agravada."
+     ],
+     "fo": "P",
+     "alts": [
+      {
+       "lab": "Fórmula padrão",
+       "f": "Trata-se de agravo interno à decisão (ID @decisao_agravada_id) que @impugnada_sintese."
+      }
+     ]
+    },
+    {
+     "n": "Razões",
+     "f": "Alegou @agint_parte, em suma @agint_referencia: @agint_razoes.",
+     "r": [
+      "Relatar todos os argumentos específicos efetivamente apresentados pela parte, e não apenas os títulos dos capítulos. Individualizar cada fundamento (ex.: especialidade inadequada do perito e quesitos A, B e C não respondidos); condensar repetições e reunir fundamentos conexos sem omitir conteúdo nem criar argumento inexistente. Nas peças-modelo do INSS, excluir alegações genéricas sem relação com o caso concreto."
+     ],
+     "fo": "P",
+     "alts": [
+      {
+       "lab": "Fórmula padrão",
+       "f": "Alegou @agint_parte, em suma @agint_referencia: @agint_razoes."
+      }
+     ]
+    },
+    {
+     "n": "Contraminuta",
+     "f": "@resposta_ocorrencia contraminuta @resposta_complemento.",
+     "alts": [
+      {
+       "lab": "Manifestação",
+       "f": "@resposta_ocorrencia contraminuta @resposta_complemento."
+      },
+      {
+       "lab": "Houve",
+       "f": "Houve contraminuta (ID @contrarrazoes_ids)."
+      },
+      {
+       "lab": "Não houve",
+       "f": "Não houve contraminuta."
+      }
+     ],
+     "r": [
+      "Parágrafo próprio."
+     ],
+     "fo": "P"
+    },
+    {
+     "n": "Encerramento",
+     "f": "É o relatório.",
+     "r": [
+      "Fecho em linhas próprias: contrarrazões, ocorrências, Procuradoria Regional da República e “É o relatório.”."
+     ],
+     "fo": "P+M"
+    }
+   ],
+   "fonte": "Inteiros teores da base do gabinete (precedentes/inteiros-teores), padrões mais frequentes"
+  }
+ ],
+ "forma": [
+  {
+   "t": "Formatação para o PJe",
+   "fo": "P",
+   "r": [
+    "Arial 12, justificado, recuo de 2,5 cm na primeira linha, espaço entre parágrafos.",
+    "Transcrição longa: bloco em itálico, recuado 2,5 cm, entre aspas, com “[...]”.",
+    "Ementa sem recuo; cabeçalho em maiúsculas e negrito; subtítulos em negrito; número do item em negrito; rodapé com rótulos em itálico após “__________”.",
+    "Os títulos RELATÓRIO, VOTO, EMENTA e ACÓRDÃO são inseridos pelo PJe."
+   ]
+  },
+  {
+   "t": "Normas e referências",
+   "fo": "P+M",
+   "r": [
+    "Normas sem “nº” (Lei 8.213/1991).",
+    "“artigo” por extenso na redação autoral.",
+    "Órgãos por extenso no corpo.",
+    "Veículo do precedente conforme a fonte (DJe, DJEN, e-DJF3, intimação via sistema).",
+    "Datas em DD/MM/AAAA."
+   ]
+  },
+  {
+   "t": "Citação de precedente",
+   "fo": "P+M",
+   "r": [
+    "classe número, Rel. …, veículo de data: “ementa” (g.n.)",
+    "Classe e número sem UF; nome regimental em caixa alta.",
+    "Ordem: STF → STJ → TRF-3 → outros; TNU vedada.",
+    "Grifo indicado por “(g.n.)”."
+   ]
+  },
+  {
+   "t": "Enumeração e remissões",
+   "fo": "M",
+   "r": [
+    "Enumeração “(1) …; (2) …; e (3) …”.",
+    "Referência aos autos “(ID …, f. 5/9)”.",
+    "“a sentença”, sem “r.”.",
+    "“União”, sem “Federal”."
+   ]
+  }
+ ],
+ "evitar": {
+  "fo": "M",
+  "itens": [
+   "Nesse sentido",
+   "Por outro lado",
+   "Nesse diapasão",
+   "Além disto",
+   "Outrossim",
+   "Egrégio",
+   "Colendo",
+   "Carta Magna",
+   "mandamus",
+   "writ",
+   "decisum",
+   "in casu",
+   "ex vi",
+   "quantum",
+   "cristalino",
+   "indubitável",
+   "carência de ação",
+   "despacho saneador",
+   "Apelação julgada procedente",
+   "“provimento” de embargos de declaração",
+   "Mandado de Segurança provido",
+   "União Federal",
+   "A r. sentença",
+   "sem julgamento de mérito",
+   "auxílio-doença",
+   "Senhores Julgadores"
   ]
+ },
+ "tensoes": [
+  {
+   "t": "Honorários no relato da sentença",
+   "a": "Na mesma frase do resultado da sentença.",
+   "afo": "P+D",
+   "b": "Em nova frase.",
+   "bfo": "M"
+  },
+  {
+   "t": "Abertura do relatório de apelação",
+   "a": "“Trata-se de apelação interposta em ação de […]”.",
+   "afo": "P",
+   "b": "“Trata-se de apelação à sentença (ID …) que …”; evitar “interposta em ação de”.",
+   "bfo": "R+D"
+  },
+  {
+   "t": "Ministério Público no relatório",
+   "a": "Procuradoria Regional da República (Manual I.2.2.2).",
+   "afo": "M",
+   "b": "“O Ministério Público Federal” (Manual II.1.1.2).",
+   "bfo": "M"
+  },
+  {
+   "t": "Extensão dos itens da ementa",
+   "a": "Itens de embargos de declaração com 80 a 150 palavras.",
+   "afo": "M",
+   "b": "Limite de 40 palavras por frase.",
+   "bfo": "M"
+  },
+  {
+   "t": "Títulos da ementa",
+   "a": "“I. Caso em exame”.",
+   "afo": "M",
+   "b": "“I. CASO EM EXAME”.",
+   "bfo": "M"
+  },
+  {
+   "t": "Local nas decisões",
+   "a": "“Campo Grande, data da assinatura.” (Manual).",
+   "afo": "M",
+   "b": "“São Paulo, [data]” (Compêndio).",
+   "bfo": "M"
+  }
+ ]
 }

@@ -6,7 +6,7 @@
  "sessao": "2026-12-07",
  "item": "12",
  "padrao": "",
- "origem": "Gerada em 21/11/2026 a partir dos autos extraídos do PJe 2G, na linha do Relator (0008188-48.2013 e 5003937-23.2018): legitimidade da CEF, Tema 996, prescrição decenal, tolerância sem cláusula. Dano moral mantido em R$ 5.000,00 — a confirmar com o Relator.",
+ "origem": "Item 2 da ementa no padrão \"A discussão consiste em\", a pedido do gestor (01/12/2026); texto lançado no PJe",
  "pendencias": [
   "PREPARO: a apelação diz juntar guia e comprovante, mas não há documento de custas nos autos extraídos (apelação ID 340137854, 29/05/2025, último dia do prazo). Conferir no PJe; se não houver, intimar para recolhimento em dobro (artigo 1.007, § 4º, do CPC) antes do julgamento.",
   "Intempestividade alegada pela autora com base em 28/04/2025 (expedição e ciência da própria autora); ciência da CEF em 08/05/2025, prazo até 29/05/2025 (ID 340137858).",
@@ -47,7 +47,7 @@
    "I. Caso em exame",
    "1. Apelação da CEF contra sentença proferida em ação indenizatória por atraso na entrega de imóvel adquirido no Programa Minha Casa Minha Vida – Entidades. A sentença condenou a CEF ao pagamento de lucros cessantes de 0,5% do valor atualizado do imóvel por mês de atraso e de indenização por danos morais de R$ 5.000,00.",
    "II. Questão em discussão",
-   "2. Há quatro questões em discussão: (i) saber se a apelação é tempestiva; (ii) saber se a CEF tem legitimidade e responde pelo atraso na entrega do imóvel; (iii) saber se são devidos lucros cessantes; e (iv) saber se o dano moral está configurado.",
+   "2. A discussão consiste em: (i) saber se a apelação é tempestiva; (ii) saber se a CEF tem legitimidade e responde pelo atraso na entrega do imóvel; (iii) saber se são devidos lucros cessantes; e (iv) saber se o dano moral está configurado.",
    "III. Razões de decidir",
    "3. A apelação é tempestiva, pois interposta no termo final do prazo contado da ciência da CEF, intimada por expedição eletrônica.",
    "4. A CEF tem legitimidade passiva, pois atuou como agente operador do programa, com controle técnico, financeiro e operacional sobre a construção, e não como mero agente financeiro.",
@@ -64,10 +64,10 @@
    "Vistos e relatados estes autos em que são partes as acima indicadas, a Turma Regional de Mato Grosso do Sul, por unanimidade, negou provimento à apelação, nos termos do relatório e voto que ficam fazendo parte integrante do presente julgado."
   ]
  },
- "vigente": "v1",
- "rotulo": "Minuta · IMO-A · 21/11/2026",
- "registrado_por": "Bruno",
- "atualizado_em": "2026-11-21",
+ "vigente": "v2",
+ "rotulo": "Padrão da ementa de 01/12/2026",
+ "registrado_por": "Claude",
+ "atualizado_em": "2026-12-01",
  "edicoes_na_versao": 0,
  "versoes": [
   {
@@ -76,6 +76,19 @@
    "por": "Bruno",
    "em": "2026-11-21",
    "origem": "Gerada em 21/11/2026 a partir dos autos extraídos do PJe 2G, na linha do Relator (0008188-48.2013 e 5003937-23.2018): legitimidade da CEF, Tema 996, prescrição decenal, tolerância sem cláusula. Dano moral mantido em R$ 5.000,00 — a confirmar com o Relator.",
+   "paragrafos": {
+    "relatorio": 4,
+    "voto": 19,
+    "ementa": 16,
+    "acordao": 1
+   }
+  },
+  {
+   "id": "v2",
+   "rotulo": "Padrão da ementa de 01/12/2026",
+   "por": "Claude",
+   "em": "2026-12-01",
+   "origem": "Item 2 da ementa no padrão \"A discussão consiste em\", a pedido do gestor (01/12/2026); texto lançado no PJe",
    "paragrafos": {
     "relatorio": 4,
     "voto": 19,
