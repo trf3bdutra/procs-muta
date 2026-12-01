@@ -42,3 +42,20 @@ test('certidão com ressalva de matéria (exceto criminal) se aplica, mas avisa'
 test('tipo de julgamento com mais de um recurso não escolhe um grau sozinho',()=>{
   const F=motor();assert.equal(F.grauDe('Apelação / Embargos de declaração'),'');assert.equal(F.grauDe('Apelação / Remessa necessária'),'1G');assert.equal(F.grauDe('Agravo de instrumento'),'2G');
 });
+test('Informação automática de dados de tramitação: meio, ciência e limite do PJe sugeridos; hora do protocolo confirma',()=>{
+  const ctx={window:{}};vm.createContext(ctx);for(const f of ['padrao/indisponibilidades-trf3.js','padrao/calendario-forense.js','padrao/inteiro-teor.js'])vm.runInContext(read(f),ctx);
+  const T=ctx.window.CMTInteiroTeor,F=ctx.window.CMTForense;
+  const txt='PODER JUDICIÁRIO INFORMAÇÃO AUTOMÁTICA DE DADOS DE TRAMITAÇÃO DO PROCESSO EXPEDIENTES GERADOS Identificador do expediente: 51253037 Tipo de documento utilizado: Sentença Destinatário: UNIAO FEDERAL - FAZENDA NACIONAL Representante: PRFN Expedição eletrônica (07/11/2025 18:08:18) FULANO registrou ciência em 2025-11-13 14:39:42.765 Prazo: 30 dias Data limite prevista para manifestação: 29/01/2026 23:59:59 Expediente fechado Identificador do expediente: 51253039 Tipo de documento utilizado: Sentença Destinatário: GALES PARK HOTEL LTDA Diário Eletrônico (07/11/2025 18:08:18) O sistema registrou ciência em 2025-11-11 00:00:00.0 Prazo: 15 dias Data limite prevista para manifestação: 04/12/2025 23:59:59 Expediente fechado';
+  const docs=[{id:'352707381',text:txt,date:'2026-01-30'}];
+  assert.equal(T.expedientesTramitacao({docs}).length,2);
+  const e=T.expedienteDoRecurso({docs},{date:'2025-12-05'},'GALES PARK HOTEL LTDA');
+  assert.equal(e.meio,'DJEN');assert.equal(e.ciencia,'2025-11-11');assert.equal(e.limite,'2025-12-04');
+  const u=T.expedienteDoRecurso({docs},{date:'2026-01-20'},'UNIAO FEDERAL');assert.equal(u.meio,'Portal (expediente eletrônico)');assert.equal(u.envio,'2025-11-07');
+  const v={'Tempest - Ciência':e.ciencia,'Tempest - Meio':e.meio,'Tempest - Limite PJe':e.limite,'Tempest - Protocolo':'2025-12-05','Tempest - Hora protocolo':'00:40','Tempest - Prazo legal':'15','Tipo de Julgamento':'Apelação'};
+  const c=F.prazo(F.daFicha(k=>v[k]));
+  assert.equal(c.limite,'2025-12-04');assert.equal(c.ok,false);assert.match(c.avisos[0],/às 00:40.*intempestividade confirmada/);assert.ok(c.avisos.some(a=>/Limite igual ao previsto pelo PJe/.test(a)));
+});
+test('ficha: campos do meio de intimação, ciência, hora do protocolo e limite do PJe',()=>{
+  const f=JSON.parse(read('padrao/ficha.json')),k=f.abas.flatMap(a=>a.grupos.flatMap(g=>g.campos)).map(c=>c.chave);
+  for(const x of ['Tempest - Meio','Tempest - Disponibilização','Tempest - Envio','Tempest - Ciência','Tempest - Hora protocolo','Tempest - Limite PJe'])assert.ok(k.includes(x),x);
+});

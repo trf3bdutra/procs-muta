@@ -104,6 +104,7 @@ function proxUtil(t, E, extra) { var d = addD(t, 1), g = 0; while (g++ < 60 && m
 function termoInicial(o, E) {
   var pub = isoDe(o.publicacao), disp = isoDe(o.disponibilizacao), exp = isoDe(o.expedicao), ci = isoDe(o.ciencia);
   if (pub) return { publicacao: pub, como: 'publicação ou intimação informada' };
+  if (ci && !exp) return { publicacao: ci, como: 'ciência registrada no expediente do PJe em ' + br(ci) };
   if (disp) { var p = proxUtil(disp, E); return { publicacao: p, como: 'disponibilizado no DJEN em ' + br(disp) + ', publicado em ' + br(p) + ' (CPC, art. 224, § 2º)' }; }
   if (exp) { var tac = addD(exp, 10); if (motivo(tac, E) !== '') tac = proxUtil(tac, E);
     if (ci && ci < tac) { var cu = motivo(ci, E) !== '' ? proxUtil(ci, E) : ci; /* consulta em dia não útil: considera-se feita no 1º dia útil seguinte (Lei 11.419, art. 5º, § 2º) */
@@ -121,10 +122,10 @@ var CONFERIR = [
   'Hora do protocolo: vale o protocolo até 23h59 do último dia (art. 213; Lei 11.419, art. 3º, parágrafo único), não a data da juntada.'
 ];
 /* prazo processual em dias úteis, contado do dia seguinte à publicação:
-   { publicacao | disponibilizacao | expedicao + ciencia, protocolo, prazo, dobro, suspensoes, grau ('1G'/'2G' ou tipo do recurso) } */
+   { publicacao | ciencia | disponibilizacao | expedicao + ciencia, protocolo, protocoloHora, limitePJe, prazo, dobro, suspensoes, grau ('1G'/'2G' ou tipo do recurso) } */
 function prazo(o, E) {
   var ti = termoInicial(o, E), pub = ti.publicacao, prot = isoDe(o.protocolo), legal = parseInt(o.prazo, 10) || 15, dobro = /^(2|sim|true)$/i.test(String(o.dobro || '')) ? 2 : 1, total = legal * dobro;
-  var grau = grauDe(o.grau), avisos = [];
+  var grau = grauDe(o.grau), avisos = [], limPJe = isoDe(o.limitePJe), hm = /(\d{1,2})\s*[:h]\s*(\d{2})/.exec(String(o.protocoloHora || '')), hora = hm ? ('0' + hm[1]).slice(-2) + ':' + hm[2] : '';
   if (!pub) return { legal: legal, dobro: dobro, total: total, falta: true, conferir: CONFERIR };
   var extra = {}; String(o.suspensoes || '').split(/[\n,;]+/).map(isoDe).filter(Boolean).forEach(function (d) { extra[d] = 'Suspensão informada no processo'; });
   var avisadas = {};
@@ -152,13 +153,22 @@ function prazo(o, E) {
   var ok = prot ? prot <= limite : null;
   if (ok === false) {
     var seguinte = addD(limite, 1), g4 = 0; while (g4++ < 60 && motivoT(seguinte) !== '') seguinte = addD(seguinte, 1);
-    if (prot === seguinte) avisos.unshift('O protocolo informado é do dia útil seguinte ao limite. Confira no PJe a hora exata do protocolo: até 23h59 de ' + br(limite) + ' o recurso é tempestivo (CPC, art. 213), e a data da juntada pode ser posterior à do protocolo.');
+    if (prot === seguinte) avisos.unshift(hora ? 'Protocolo em ' + br(prot) + ' às ' + hora + ', depois das 23h59 de ' + br(limite) + ': intempestividade confirmada pela hora informada.' : 'O protocolo informado é do dia útil seguinte ao limite. Confira no PJe a hora exata do protocolo: até 23h59 de ' + br(limite) + ' o recurso é tempestivo (CPC, art. 213), e a data da juntada pode ser posterior à do protocolo.');
     var qp = quedasDia(prot, grau); if (qp.lista.length) avisos.push('No dia do protocolo (' + br(prot) + ') há queda registrada: ' + qp.lista.map(rotQueda).join(', ') + '. Ela não reabre prazo já vencido.');
   }
+  if (limPJe && limPJe !== limite) avisos.push('O PJe previu o limite em ' + br(limPJe) + ' e a calculadora chegou a ' + br(limite) + '. Confira a diferença (feriado local, portaria, certidão posterior ao expediente ou prorrogação por queda).');
+  else if (limPJe) avisos.push('Limite igual ao previsto pelo PJe (' + br(limPJe) + ').');
   if (!grau) avisos.push('Grau do protocolo não informado: certidões e quedas só de um grau não entram na conta.');
   var periodo = (base().registros || []).filter(function (r) { return r.data > pub && r.data <= limite && cobre(r.graus, grau); });
   return { publicacao: pub, termo: ti.como, protocolo: prot, legal: legal, dobro: dobro, total: total, limite: limite, limiteSemProrrogacao: limiteOriginal, pulados: pulados,
     prorrogacoes: prorrog, quedasNoPeriodo: periodo, avisos: avisos, conferir: CONFERIR, grau: grau, base: { atualizado: base().atualizado || '', registros: (base().registros || []).length, certidoes: (base().certidoes || []).length }, ok: ok };
+}
+/* os campos da ficha (triagem) no formato de prazo(): v(chave) devolve o valor gravado */
+function daFicha(v) {
+  var meio = String(v('Tempest - Meio') || ''), portal = /portal|expediente/i.test(meio), djen = /djen|di[aá]rio/i.test(meio);
+  return { publicacao: v('Tempest - Publicação'), ciencia: v('Tempest - Ciência'), disponibilizacao: djen || !portal ? v('Tempest - Disponibilização') : '', expedicao: portal ? v('Tempest - Envio') : '',
+    protocolo: v('Tempest - Protocolo'), protocoloHora: v('Tempest - Hora protocolo'), limitePJe: v('Tempest - Limite PJe'), prazo: v('Tempest - Prazo legal'),
+    dobro: /^(2|sim|true)$/i.test(String(v('Tempest - Dobro') || '')) ? 2 : 1, suspensoes: v('Tempest - Suspensões'), grau: v('Tipo de Julgamento') };
 }
 var NOTA = 'Conta dias úteis a partir do dia seguinte à publicação, sem fins de semana, recesso de 20/12 a 20/01 (CPC, art. 220), feriados nacionais e da Justiça Federal (Lei 5.010/66), feriados de MS, Carnaval, Semana Santa e Corpus Christi, as datas do calendário do gabinete marcadas como “não conta para prazo”, as suspensões informadas no processo e as certidões de suspensão de prazos do PJe no TRF3; queda do PJe registrada pelo TRF3 no primeiro ou no último dia, acima de 60 minutos entre 6h e 23h ou entre 23h e 24h, prorroga o prazo para o dia útil seguinte (Lei 11.419, art. 10, § 2º; CPC, art. 224, § 1º; Res. CNJ 185/2013, art. 11).';
 /* quadro de conferência em HTML (mesmo desenho na ficha, na HERO e no Caput): c = prazo(...) */
@@ -174,5 +184,5 @@ function quadro(c) {
   return h;
 }
 window.CMTForense = { versao: 2, TIPOS: TIPOS, SEM_PRAZO: SEM_PRAZO, sugestoes: sugestoes, feriadosPrazo: feriadosPrazo, motivo: motivo, prazo: prazo, pascoa: pascoa, NOTA: NOTA, iso: isoDe, atual: null,
-  termoInicial: termoInicial, grauDe: grauDe, quedasDia: quedasDia, certidaoDia: certidaoDia, quadro: quadro, CONFERIR: CONFERIR };
+  termoInicial: termoInicial, daFicha: daFicha, grauDe: grauDe, quedasDia: quedasDia, certidaoDia: certidaoDia, quadro: quadro, CONFERIR: CONFERIR };
 })();

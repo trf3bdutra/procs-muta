@@ -20,7 +20,7 @@ const dataIso=v=>{const s=S(v);let m=/^(\d{4})-(\d{2})-(\d{2})/.exec(s);if(m)ret
 const PC=()=>({date:dataIso});
 /* tempestividade pelo calendário forense do gabinete (padrao/calendario-forense.js), o mesmo do Controle de Pauta */
 function tempCalc(r){const F=window.CMTForense;if(!F)return null;
-  const c=F.prazo({publicacao:r['Tempest - Publicação'],protocolo:r['Tempest - Protocolo'],prazo:r['Tempest - Prazo legal'],dobro:r['Tempest - Dobro'],suspensoes:r['Tempest - Suspensões'],grau:r['Tipo de Julgamento']},F.atual);
+  const c=F.prazo(F.daFicha?F.daFicha(k=>r[k]):{publicacao:r['Tempest - Publicação'],protocolo:r['Tempest - Protocolo'],prazo:r['Tempest - Prazo legal'],dobro:r['Tempest - Dobro'],suspensoes:r['Tempest - Suspensões'],grau:r['Tipo de Julgamento']},F.atual);
   return c.falta?null:{limit:c.limite,total:c.total,ok:c.ok,skipped:c.pulados,extensions:c.prorrogacoes||[],warnings:c.avisos||[],calc:c};}
 const page=()=>({tempCalc});
 const cnjDigits=v=>String(v||'').replace(/\D/g,'');
@@ -773,6 +773,27 @@ function preparoExtrair(parsed,r,used,add){
  else {const old=Array.isArray(r['Preparo por recurso'])?r['Preparo por recurso']:[],merged=old.map(x=>({...x}));rows.forEach(q=>{const m=merged.find(x=>String(x.id_recurso)===q.id_recurso&&(!x.recorrente||!q.recorrente||N(x.recorrente)===N(q.recorrente)));if(m){Object.keys(q).forEach(k=>{if(!S(m[k]))m[k]=q[k];});}else merged.push(q);});add({sec,key:'Preparo por recurso',label:'Preparo individualizado',value:'Conferir '+rows.length+' recurso(s)',current:'',kind:'prep-table',rows:merged,doc:rows.map(q=>q.id_recurso).join(', '),manual:true,note:'Conferir cada recorrente. Os registros existentes são preservados.'});}
 }
 
+/* expedientes da "Informação automática de dados de tramitação" (juntada pela vara na remessa): meio, ciência, prazo e data limite do PJe */
+function expedientesTramitacao(parsed){
+ const out=[];
+ (parsed.docs||[]).filter(d=>!d.outro&&/INFORMA[ÇC][ÃA]O AUTOM[ÁA]TICA DE\s*DADOS DE TRAMITA/i.test(String(d.text||'').slice(0,3000))).forEach(d=>{
+  String(d.text).replace(/\s+/g,' ').split(/Identificador do expediente:\s*/).slice(1).forEach(ch=>{
+   const g=re=>{const m=re.exec(ch);return m?m[1].trim():'';};
+   const meioM=/(Diário Eletrônico|Expedição eletrônica|Central de Mandados|Correios)\s*\((\d{2}\/\d{2}\/\d{4})/i.exec(ch);
+   const lim=g(/Data limite prevista para manifesta[çc][ãa]o:\s*(\d{2}\/\d{2}\/\d{4})/i);
+   out.push({doc:String(d.id),expediente:g(/^(\d+)/),tipo:g(/Tipo de documento utilizado:\s*(.+?)\s+Destinat[áa]rio:/i),destinatario:g(/Destinat[áa]rio:\s*(.+?)\s+(?:Representante:|Diário Eletrônico|Expedição eletrônica|Central de Mandados|Correios)/i),
+    meio:meioM?(/di[áa]rio/i.test(meioM[1])?'DJEN':/expedi/i.test(meioM[1])?'Portal (expediente eletrônico)':'Pessoal / mandado'):'',envio:meioM?dataIso(meioM[2]):'',
+    ciencia:g(/registrou ci[êe]ncia em (\d{4}-\d{2}-\d{2})/i),prazo:g(/Prazo:\s*(\d+)\s*dias/i),limite:dataIso(lim)});
+  });
+ });
+ return out;
+}
+/* o expediente do ato recorrido dirigido ao recorrente: mesmo nome (duas primeiras palavras), sentença/decisão/acórdão, ciência até o protocolo */
+function expedienteDoRecurso(parsed,rec,nome){
+ const tk=N(nome).split(' ').filter(x=>x.length>2).slice(0,2);if(!tk.length)return null;
+ const L=expedientesTramitacao(parsed).filter(e=>/senten|decis|ac[óo]rd/i.test(e.tipo)&&e.ciencia&&tk.every(t=>N(e.destinatario).includes(t))&&(!rec.date||e.ciencia<=iso10(rec.date)));
+ return L.sort((a,b)=>b.ciencia.localeCompare(a.ciencia))[0]||null;
+}
 function regSuggestions(parsed,r,used,add){
  const key=d=>(d.date||'')+'|'+String(d.id).padStart(12,'0');
  const recs=used.filter(d=>d.target==='recurso').sort((a,b)=>key(a).localeCompare(key(b)));
@@ -783,6 +804,12 @@ function regSuggestions(parsed,r,used,add){
  add({sec:'Tempestividade por recurso',key:'Tempestividade por recurso',label:'Tempestividade por recurso',kind:'tempest-table',rows,doc:rows.map(x=>x.id_recurso).join(', '),note:'Protocolo e prazo sugeridos; vincule o ato recorrido e a intimação e confira o marco inicial. A data da decisão não equivale à data da intimação.'});
  if(recs.length===1){
   const rec=recs[0],row=rows[0],who=recorrenteInfo(parsed,rec),sec='Regularidade · '+(rec.recursoTipo||'recurso')+' ID '+rec.id+(who.name?' · '+who.name:'');
+  const ex=expedienteDoRecurso(parsed,rec,who.name||'');
+  if(ex){const nt='Expediente '+ex.expediente+' (Informação ID '+ex.doc+'): '+ex.tipo+' a '+ex.destinatario+', '+(ex.meio||'meio não identificado')+', ciência em '+br(ex.ciencia)+(ex.prazo?', prazo de '+ex.prazo+' dias':'')+(ex.limite?', limite previsto pelo PJe '+br(ex.limite):'')+'.';
+   if(ex.meio)add({sec,key:'Tempest - Meio',label:'Meio de intimação',value:ex.meio,current:r['Tempest - Meio'],doc:ex.doc,kind:'select',options:['DJEN','Portal (expediente eletrônico)','Pessoal / mandado'],note:nt});
+   add({sec,key:'Tempest - Ciência',label:'Ciência registrada no PJe',value:ex.ciencia,current:r['Tempest - Ciência'],doc:ex.doc,kind:'field',note:'Marco da contagem quando a publicação não está informada. '+nt});
+   if(ex.meio==='Portal (expediente eletrônico)'&&ex.envio)add({sec,key:'Tempest - Envio',label:'Envio da intimação pelo portal',value:ex.envio,current:r['Tempest - Envio'],doc:ex.doc,kind:'field'});
+   if(ex.limite)add({sec,key:'Tempest - Limite PJe',label:'Data limite prevista pelo PJe',value:ex.limite,current:r['Tempest - Limite PJe'],doc:ex.doc,kind:'field',note:'A calculadora compara com o limite que ela calcula.'});}
   if(row.protocolo)add({sec,key:'Tempest - Protocolo',label:'Protocolo do recurso (calculador)',value:row.protocolo,current:r['Tempest - Protocolo'],doc:rec.id,kind:'field',note:'Data de juntada do recurso; conferir a data efetiva de protocolo.'});
   add({sec,key:'Tempest - Prazo legal',label:'Prazo legal (dias úteis)',value:row.prazo,current:r['Tempest - Prazo legal'],doc:rec.id,kind:'select',options:['5','15','8','10','30']});
   add({sec,key:'Tempest - Dobro',label:'Contagem',value:row.dobro,current:r['Tempest - Dobro'],doc:rec.id,kind:'select',options:['1','2'],note:'Conferir o regime de contagem aplicável ao recorrente.'});
@@ -1045,6 +1072,6 @@ function sucumbenciaRelatorio(rows){
  });
 }
 
-window.CMTInteiroTeor=Object.assign(window.CMTInteiroTeor||{},{comandosRelatorio,sucumbenciaRelatorio,TARGETS,KIND_LABEL,KIND_TXT,parseTxt,preselect,preselectKind,especie,buildSuggestions,
+window.CMTInteiroTeor=Object.assign(window.CMTInteiroTeor||{},{expedientesTramitacao,expedienteDoRecurso,comandosRelatorio,sucumbenciaRelatorio,TARGETS,KIND_LABEL,KIND_TXT,parseTxt,preselect,preselectKind,especie,buildSuggestions,
   otherPieceName,extractDecision,honorariosDe,extractPetition,headings,decodeLine,procDate});
 })();

@@ -2786,6 +2786,59 @@
        "apelido": "tempest_suspensoes"
       },
       {
+       "rotulo": "Meio de intimação",
+       "chave": "Tempest - Meio",
+       "tipo": "lista",
+       "secao": "triagem",
+       "opcoes": [
+        "DJEN",
+        "Portal (expediente eletrônico)",
+        "Pessoal / mandado"
+       ],
+       "regra": "DJEN: publicação no 1º dia útil após a disponibilização; portal: ciência efetiva ou tácita em 10 dias corridos",
+       "apelido": "tempest_meio"
+      },
+      {
+       "rotulo": "Disponibilização no DJEN",
+       "chave": "Tempest - Disponibilização",
+       "tipo": "data",
+       "secao": "triagem",
+       "regra": "Usada quando a publicação não está informada: publicação no 1º dia útil seguinte (CPC, art. 224, § 2º)",
+       "apelido": "tempest_disponibilizacao"
+      },
+      {
+       "rotulo": "Envio da intimação pelo portal",
+       "chave": "Tempest - Envio",
+       "tipo": "data",
+       "secao": "triagem",
+       "regra": "Usada com o meio Portal: ciência tácita em 10 dias corridos (Lei 11.419, art. 5º, § 3º)",
+       "apelido": "tempest_envio"
+      },
+      {
+       "rotulo": "Ciência registrada",
+       "chave": "Tempest - Ciência",
+       "tipo": "data",
+       "secao": "triagem",
+       "regra": "Data da ciência no expediente do PJe (Informação automática de dados de tramitação)",
+       "apelido": "tempest_ciencia"
+      },
+      {
+       "rotulo": "Hora do protocolo",
+       "chave": "Tempest - Hora protocolo",
+       "tipo": "texto",
+       "secao": "triagem",
+       "regra": "HH:MM do protocolo do recurso (linha do tempo do 1º grau ou cabeçalho da petição)",
+       "apelido": "tempest_hora_protocolo"
+      },
+      {
+       "rotulo": "Data limite prevista pelo PJe",
+       "chave": "Tempest - Limite PJe",
+       "tipo": "data",
+       "secao": "triagem",
+       "regra": "Do expediente do PJe; a calculadora compara com o limite que ela calcula",
+       "apelido": "tempest_limite_pje"
+      },
+      {
        "rotulo": "AJG",
        "chave": "AJG",
        "tipo": "texto",

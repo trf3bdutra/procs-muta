@@ -104,6 +104,7 @@ function proxUtil(t, E, extra) { var d = addD(t, 1), g = 0; while (g++ < 60 && m
 function termoInicial(o, E) {
   var pub = isoDe(o.publicacao), disp = isoDe(o.disponibilizacao), exp = isoDe(o.expedicao), ci = isoDe(o.ciencia);
   if (pub) return { publicacao: pub, como: 'publicação ou intimação informada' };
+  if (ci && !exp) return { publicacao: ci, como: 'ciência registrada no expediente do PJe em ' + br(ci) };
   if (disp) { var p = proxUtil(disp, E); return { publicacao: p, como: 'disponibilizado no DJEN em ' + br(disp) + ', publicado em ' + br(p) + ' (CPC, art. 224, § 2º)' }; }
   if (exp) { var tac = addD(exp, 10); if (motivo(tac, E) !== '') tac = proxUtil(tac, E);
     if (ci && ci < tac) { var cu = motivo(ci, E) !== '' ? proxUtil(ci, E) : ci; /* consulta em dia não útil: considera-se feita no 1º dia útil seguinte (Lei 11.419, art. 5º, § 2º) */
@@ -121,10 +122,10 @@ var CONFERIR = [
   'Hora do protocolo: vale o protocolo até 23h59 do último dia (art. 213; Lei 11.419, art. 3º, parágrafo único), não a data da juntada.'
 ];
 /* prazo processual em dias úteis, contado do dia seguinte à publicação:
-   { publicacao | disponibilizacao | expedicao + ciencia, protocolo, prazo, dobro, suspensoes, grau ('1G'/'2G' ou tipo do recurso) } */
+   { publicacao | ciencia | disponibilizacao | expedicao + ciencia, protocolo, protocoloHora, limitePJe, prazo, dobro, suspensoes, grau ('1G'/'2G' ou tipo do recurso) } */
 function prazo(o, E) {
   var ti = termoInicial(o, E), pub = ti.publicacao, prot = isoDe(o.protocolo), legal = parseInt(o.prazo, 10) || 15, dobro = /^(2|sim|true)$/i.test(String(o.dobro || '')) ? 2 : 1, total = legal * dobro;
-  var grau = grauDe(o.grau), avisos = [];
+  var grau = grauDe(o.grau), avisos = [], limPJe = isoDe(o.limitePJe), hm = /(\d{1,2})\s*[:h]\s*(\d{2})/.exec(String(o.protocoloHora || '')), hora = hm ? ('0' + hm[1]).slice(-2) + ':' + hm[2] : '';
   if (!pub) return { legal: legal, dobro: dobro, total: total, falta: true, conferir: CONFERIR };
   var extra = {}; String(o.suspensoes || '').split(/[\n,;]+/).map(isoDe).filter(Boolean).forEach(function (d) { extra[d] = 'Suspensão informada no processo'; });
   var avisadas = {};
@@ -152,13 +153,22 @@ function prazo(o, E) {
   var ok = prot ? prot <= limite : null;
   if (ok === false) {
     var seguinte = addD(limite, 1), g4 = 0; while (g4++ < 60 && motivoT(seguinte) !== '') seguinte = addD(seguinte, 1);
-    if (prot === seguinte) avisos.unshift('O protocolo informado é do dia útil seguinte ao limite. Confira no PJe a hora exata do protocolo: até 23h59 de ' + br(limite) + ' o recurso é tempestivo (CPC, art. 213), e a data da juntada pode ser posterior à do protocolo.');
+    if (prot === seguinte) avisos.unshift(hora ? 'Protocolo em ' + br(prot) + ' às ' + hora + ', depois das 23h59 de ' + br(limite) + ': intempestividade confirmada pela hora informada.' : 'O protocolo informado é do dia útil seguinte ao limite. Confira no PJe a hora exata do protocolo: até 23h59 de ' + br(limite) + ' o recurso é tempestivo (CPC, art. 213), e a data da juntada pode ser posterior à do protocolo.');
     var qp = quedasDia(prot, grau); if (qp.lista.length) avisos.push('No dia do protocolo (' + br(prot) + ') há queda registrada: ' + qp.lista.map(rotQueda).join(', ') + '. Ela não reabre prazo já vencido.');
   }
+  if (limPJe && limPJe !== limite) avisos.push('O PJe previu o limite em ' + br(limPJe) + ' e a calculadora chegou a ' + br(limite) + '. Confira a diferença (feriado local, portaria, certidão posterior ao expediente ou prorrogação por queda).');
+  else if (limPJe) avisos.push('Limite igual ao previsto pelo PJe (' + br(limPJe) + ').');
   if (!grau) avisos.push('Grau do protocolo não informado: certidões e quedas só de um grau não entram na conta.');
   var periodo = (base().registros || []).filter(function (r) { return r.data > pub && r.data <= limite && cobre(r.graus, grau); });
   return { publicacao: pub, termo: ti.como, protocolo: prot, legal: legal, dobro: dobro, total: total, limite: limite, limiteSemProrrogacao: limiteOriginal, pulados: pulados,
     prorrogacoes: prorrog, quedasNoPeriodo: periodo, avisos: avisos, conferir: CONFERIR, grau: grau, base: { atualizado: base().atualizado || '', registros: (base().registros || []).length, certidoes: (base().certidoes || []).length }, ok: ok };
+}
+/* os campos da ficha (triagem) no formato de prazo(): v(chave) devolve o valor gravado */
+function daFicha(v) {
+  var meio = String(v('Tempest - Meio') || ''), portal = /portal|expediente/i.test(meio), djen = /djen|di[aá]rio/i.test(meio);
+  return { publicacao: v('Tempest - Publicação'), ciencia: v('Tempest - Ciência'), disponibilizacao: djen || !portal ? v('Tempest - Disponibilização') : '', expedicao: portal ? v('Tempest - Envio') : '',
+    protocolo: v('Tempest - Protocolo'), protocoloHora: v('Tempest - Hora protocolo'), limitePJe: v('Tempest - Limite PJe'), prazo: v('Tempest - Prazo legal'),
+    dobro: /^(2|sim|true)$/i.test(String(v('Tempest - Dobro') || '')) ? 2 : 1, suspensoes: v('Tempest - Suspensões'), grau: v('Tipo de Julgamento') };
 }
 var NOTA = 'Conta dias úteis a partir do dia seguinte à publicação, sem fins de semana, recesso de 20/12 a 20/01 (CPC, art. 220), feriados nacionais e da Justiça Federal (Lei 5.010/66), feriados de MS, Carnaval, Semana Santa e Corpus Christi, as datas do calendário do gabinete marcadas como “não conta para prazo”, as suspensões informadas no processo e as certidões de suspensão de prazos do PJe no TRF3; queda do PJe registrada pelo TRF3 no primeiro ou no último dia, acima de 60 minutos entre 6h e 23h ou entre 23h e 24h, prorroga o prazo para o dia útil seguinte (Lei 11.419, art. 10, § 2º; CPC, art. 224, § 1º; Res. CNJ 185/2013, art. 11).';
 /* quadro de conferência em HTML (mesmo desenho na ficha, na HERO e no Caput): c = prazo(...) */
@@ -174,7 +184,7 @@ function quadro(c) {
   return h;
 }
 window.CMTForense = { versao: 2, TIPOS: TIPOS, SEM_PRAZO: SEM_PRAZO, sugestoes: sugestoes, feriadosPrazo: feriadosPrazo, motivo: motivo, prazo: prazo, pascoa: pascoa, NOTA: NOTA, iso: isoDe, atual: null,
-  termoInicial: termoInicial, grauDe: grauDe, quedasDia: quedasDia, certidaoDia: certidaoDia, quadro: quadro, CONFERIR: CONFERIR };
+  termoInicial: termoInicial, daFicha: daFicha, grauDe: grauDe, quedasDia: quedasDia, certidaoDia: certidaoDia, quadro: quadro, CONFERIR: CONFERIR };
 })();
 
 /* vocabulário único (padrao/vocabulario.js, módulo VOC da página): opções e valores normalizados */
@@ -199,7 +209,7 @@ const dataIso=v=>{const s=S(v);let m=/^(\d{4})-(\d{2})-(\d{2})/.exec(s);if(m)ret
 const PC=()=>({date:dataIso});
 /* tempestividade pelo calendário forense do gabinete (padrao/calendario-forense.js), o mesmo do Controle de Pauta */
 function tempCalc(r){const F=window.CMTForense;if(!F)return null;
-  const c=F.prazo({publicacao:r['Tempest - Publicação'],protocolo:r['Tempest - Protocolo'],prazo:r['Tempest - Prazo legal'],dobro:r['Tempest - Dobro'],suspensoes:r['Tempest - Suspensões'],grau:r['Tipo de Julgamento']},F.atual);
+  const c=F.prazo(F.daFicha?F.daFicha(k=>r[k]):{publicacao:r['Tempest - Publicação'],protocolo:r['Tempest - Protocolo'],prazo:r['Tempest - Prazo legal'],dobro:r['Tempest - Dobro'],suspensoes:r['Tempest - Suspensões'],grau:r['Tipo de Julgamento']},F.atual);
   return c.falta?null:{limit:c.limite,total:c.total,ok:c.ok,skipped:c.pulados,extensions:c.prorrogacoes||[],warnings:c.avisos||[],calc:c};}
 const page=()=>({tempCalc});
 const cnjDigits=v=>String(v||'').replace(/\D/g,'');
@@ -952,6 +962,27 @@ function preparoExtrair(parsed,r,used,add){
  else {const old=Array.isArray(r['Preparo por recurso'])?r['Preparo por recurso']:[],merged=old.map(x=>({...x}));rows.forEach(q=>{const m=merged.find(x=>String(x.id_recurso)===q.id_recurso&&(!x.recorrente||!q.recorrente||N(x.recorrente)===N(q.recorrente)));if(m){Object.keys(q).forEach(k=>{if(!S(m[k]))m[k]=q[k];});}else merged.push(q);});add({sec,key:'Preparo por recurso',label:'Preparo individualizado',value:'Conferir '+rows.length+' recurso(s)',current:'',kind:'prep-table',rows:merged,doc:rows.map(q=>q.id_recurso).join(', '),manual:true,note:'Conferir cada recorrente. Os registros existentes são preservados.'});}
 }
 
+/* expedientes da "Informação automática de dados de tramitação" (juntada pela vara na remessa): meio, ciência, prazo e data limite do PJe */
+function expedientesTramitacao(parsed){
+ const out=[];
+ (parsed.docs||[]).filter(d=>!d.outro&&/INFORMA[ÇC][ÃA]O AUTOM[ÁA]TICA DE\s*DADOS DE TRAMITA/i.test(String(d.text||'').slice(0,3000))).forEach(d=>{
+  String(d.text).replace(/\s+/g,' ').split(/Identificador do expediente:\s*/).slice(1).forEach(ch=>{
+   const g=re=>{const m=re.exec(ch);return m?m[1].trim():'';};
+   const meioM=/(Diário Eletrônico|Expedição eletrônica|Central de Mandados|Correios)\s*\((\d{2}\/\d{2}\/\d{4})/i.exec(ch);
+   const lim=g(/Data limite prevista para manifesta[çc][ãa]o:\s*(\d{2}\/\d{2}\/\d{4})/i);
+   out.push({doc:String(d.id),expediente:g(/^(\d+)/),tipo:g(/Tipo de documento utilizado:\s*(.+?)\s+Destinat[áa]rio:/i),destinatario:g(/Destinat[áa]rio:\s*(.+?)\s+(?:Representante:|Diário Eletrônico|Expedição eletrônica|Central de Mandados|Correios)/i),
+    meio:meioM?(/di[áa]rio/i.test(meioM[1])?'DJEN':/expedi/i.test(meioM[1])?'Portal (expediente eletrônico)':'Pessoal / mandado'):'',envio:meioM?dataIso(meioM[2]):'',
+    ciencia:g(/registrou ci[êe]ncia em (\d{4}-\d{2}-\d{2})/i),prazo:g(/Prazo:\s*(\d+)\s*dias/i),limite:dataIso(lim)});
+  });
+ });
+ return out;
+}
+/* o expediente do ato recorrido dirigido ao recorrente: mesmo nome (duas primeiras palavras), sentença/decisão/acórdão, ciência até o protocolo */
+function expedienteDoRecurso(parsed,rec,nome){
+ const tk=N(nome).split(' ').filter(x=>x.length>2).slice(0,2);if(!tk.length)return null;
+ const L=expedientesTramitacao(parsed).filter(e=>/senten|decis|ac[óo]rd/i.test(e.tipo)&&e.ciencia&&tk.every(t=>N(e.destinatario).includes(t))&&(!rec.date||e.ciencia<=iso10(rec.date)));
+ return L.sort((a,b)=>b.ciencia.localeCompare(a.ciencia))[0]||null;
+}
 function regSuggestions(parsed,r,used,add){
  const key=d=>(d.date||'')+'|'+String(d.id).padStart(12,'0');
  const recs=used.filter(d=>d.target==='recurso').sort((a,b)=>key(a).localeCompare(key(b)));
@@ -962,6 +993,12 @@ function regSuggestions(parsed,r,used,add){
  add({sec:'Tempestividade por recurso',key:'Tempestividade por recurso',label:'Tempestividade por recurso',kind:'tempest-table',rows,doc:rows.map(x=>x.id_recurso).join(', '),note:'Protocolo e prazo sugeridos; vincule o ato recorrido e a intimação e confira o marco inicial. A data da decisão não equivale à data da intimação.'});
  if(recs.length===1){
   const rec=recs[0],row=rows[0],who=recorrenteInfo(parsed,rec),sec='Regularidade · '+(rec.recursoTipo||'recurso')+' ID '+rec.id+(who.name?' · '+who.name:'');
+  const ex=expedienteDoRecurso(parsed,rec,who.name||'');
+  if(ex){const nt='Expediente '+ex.expediente+' (Informação ID '+ex.doc+'): '+ex.tipo+' a '+ex.destinatario+', '+(ex.meio||'meio não identificado')+', ciência em '+br(ex.ciencia)+(ex.prazo?', prazo de '+ex.prazo+' dias':'')+(ex.limite?', limite previsto pelo PJe '+br(ex.limite):'')+'.';
+   if(ex.meio)add({sec,key:'Tempest - Meio',label:'Meio de intimação',value:ex.meio,current:r['Tempest - Meio'],doc:ex.doc,kind:'select',options:['DJEN','Portal (expediente eletrônico)','Pessoal / mandado'],note:nt});
+   add({sec,key:'Tempest - Ciência',label:'Ciência registrada no PJe',value:ex.ciencia,current:r['Tempest - Ciência'],doc:ex.doc,kind:'field',note:'Marco da contagem quando a publicação não está informada. '+nt});
+   if(ex.meio==='Portal (expediente eletrônico)'&&ex.envio)add({sec,key:'Tempest - Envio',label:'Envio da intimação pelo portal',value:ex.envio,current:r['Tempest - Envio'],doc:ex.doc,kind:'field'});
+   if(ex.limite)add({sec,key:'Tempest - Limite PJe',label:'Data limite prevista pelo PJe',value:ex.limite,current:r['Tempest - Limite PJe'],doc:ex.doc,kind:'field',note:'A calculadora compara com o limite que ela calcula.'});}
   if(row.protocolo)add({sec,key:'Tempest - Protocolo',label:'Protocolo do recurso (calculador)',value:row.protocolo,current:r['Tempest - Protocolo'],doc:rec.id,kind:'field',note:'Data de juntada do recurso; conferir a data efetiva de protocolo.'});
   add({sec,key:'Tempest - Prazo legal',label:'Prazo legal (dias úteis)',value:row.prazo,current:r['Tempest - Prazo legal'],doc:rec.id,kind:'select',options:['5','15','8','10','30']});
   add({sec,key:'Tempest - Dobro',label:'Contagem',value:row.dobro,current:r['Tempest - Dobro'],doc:rec.id,kind:'select',options:['1','2'],note:'Conferir o regime de contagem aplicável ao recorrente.'});
@@ -1224,7 +1261,7 @@ function sucumbenciaRelatorio(rows){
  });
 }
 
-window.CMTInteiroTeor=Object.assign(window.CMTInteiroTeor||{},{comandosRelatorio,sucumbenciaRelatorio,TARGETS,KIND_LABEL,KIND_TXT,parseTxt,preselect,preselectKind,especie,buildSuggestions,
+window.CMTInteiroTeor=Object.assign(window.CMTInteiroTeor||{},{expedientesTramitacao,expedienteDoRecurso,comandosRelatorio,sucumbenciaRelatorio,TARGETS,KIND_LABEL,KIND_TXT,parseTxt,preselect,preselectKind,especie,buildSuggestions,
   otherPieceName,extractDecision,honorariosDe,extractPetition,headings,decodeLine,procDate});
 })();
 
@@ -1913,7 +1950,7 @@ function cardDestino(interno) {
 /* tempestividade calculada pelo calendário forense do gabinete (padrao/calendario-forense.js) */
 function cardTempest(interno) {
   var Fr = window.CMTForense, t = function (k) { return val('triagem', k); }; if (!Fr) return '';
-  var c = Fr.prazo({ publicacao: t('Tempest - Publicação'), protocolo: t('Tempest - Protocolo'), prazo: t('Tempest - Prazo legal'), dobro: t('Tempest - Dobro') === '2' || sim(t('Tempest - Dobro')) ? 2 : 1, suspensoes: t('Tempest - Suspensões'), grau: t('Tipo de Julgamento') }, ST.d.expediente);
+  var c = Fr.prazo(Fr.daFicha ? Fr.daFicha(t) : { publicacao: t('Tempest - Publicação'), protocolo: t('Tempest - Protocolo'), prazo: t('Tempest - Prazo legal'), dobro: t('Tempest - Dobro') === '2' || sim(t('Tempest - Dobro')) ? 2 : 1, suspensoes: t('Tempest - Suspensões'), grau: t('Tipo de Julgamento') }, ST.d.expediente);
   var corpo = c.falta ? '<p>Informe a intimação ou publicação, o protocolo do recurso e o prazo (Triagem › Admissibilidade) para calcular.</p>' :
     '<div class="fx-g3"><div class="fx-f"><span class="fx-lab">Data-limite</span><span class="fx-calc">' + E(brD(c.limite)) + '</span></div><div class="fx-f"><span class="fx-lab">Prazo</span><span class="fx-v">' + c.total + ' dias úteis' + (c.dobro === 2 ? ' (em dobro)' : '') + '</span></div>' +
     '<div class="fx-f"><span class="fx-lab">Resultado</span><span class="fx-calc ' + (c.ok === false ? 'is-warn' : '') + '">' + (c.ok == null ? 'informe o protocolo' : c.ok ? '✓ Tempestivo' : '✕ Intempestivo') + (c.ok != null && t('Tempestividade') && (c.ok ? 'Tempestivo' : 'Intempestivo') !== t('Tempestividade') ? ' · difere do registrado (' + E(t('Tempestividade')) + ')' : '') + '</span></div></div>' +

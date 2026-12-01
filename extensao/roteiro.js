@@ -44,7 +44,7 @@
       estado: function (c) { var o = N(c.v('triagem', 'Impugnada - Órgão')); if (c.alerta(/orgao prolator|outra turma/)) return 'al'; if (!o) return 'pend'; return /regional|mato grosso do sul|trgms/.test(o) ? 'ok' : 'al'; },
       dica: 'Acórdão ou decisão de outra Turma, anterior à redistribuição, volta ao órgão prolator. Conferir a certidão de julgamento antes de minutar (orientação do Relator, 19/11/2026).' },
     { id: 'tempest', f: 'adm', t: 'Tempestividade', tipos: '*', nao: ['rn'],
-      campos: [['triagem', 'Tempestividade por recurso'], ['triagem', 'Tempestividade'], ['triagem', 'Tempest - Publicação', 'Intimação / publicação', 'calc'], ['triagem', 'Tempest - Protocolo', 'Protocolo', 'calc'], ['triagem', 'Tempest - Prazo legal', 'Prazo (dias úteis)', 'calc'], ['triagem', 'Tempest - Dobro', 'Contagem', 'calc'], ['triagem', 'Tempest - Suspensões', 'Suspensões', 'calc']],
+      campos: [['triagem', 'Tempestividade por recurso'], ['triagem', 'Tempestividade'], ['triagem', 'Tempest - Publicação', 'Intimação / publicação', 'calc'], ['triagem', 'Tempest - Protocolo', 'Protocolo', 'calc'], ['triagem', 'Tempest - Prazo legal', 'Prazo (dias úteis)', 'calc'], ['triagem', 'Tempest - Dobro', 'Contagem', 'calc'], ['triagem', 'Tempest - Suspensões', 'Suspensões', 'calc'], ['triagem', 'Tempest - Meio', 'Meio de intimação', 'calc'], ['triagem', 'Tempest - Disponibilização', 'Disponibilização no DJEN', 'calc'], ['triagem', 'Tempest - Envio', 'Envio pelo portal', 'calc'], ['triagem', 'Tempest - Ciência', 'Ciência registrada', 'calc'], ['triagem', 'Tempest - Hora protocolo', 'Hora do protocolo', 'calc'], ['triagem', 'Tempest - Limite PJe', 'Limite previsto pelo PJe', 'calc']],
       mais: [['triagem','Admissibilidade - Observação']],
       estado: function (c) { return c.tempestividade(); },
       dica: function (c) { return 'Dias úteis (artigo 219 do CPC), em dobro para a Fazenda (artigo 183). ' + (c.tem('ed') ? 'ED: 5 dias.' : c.tem('ai') || c.tem('agint') ? 'AI e AgInt: 15 dias.' : 'Apelação: 15 dias.'); } },
@@ -181,7 +181,7 @@
         (c.pulados.length?'<div class="muted">Não contados: '+esc(c.pulados.map(function(x){return br(x[0])+' ('+x[1]+')';}).join(' · '))+'</div>':'')+(F.quadro?F.quadro(c):'')+'</div>';
     }
     if(unico){var t=function(k){return g.V('triagem',k);};
-      h+=bloco('',F.prazo({publicacao:t('Tempest - Publicação'),protocolo:t('Tempest - Protocolo'),prazo:t('Tempest - Prazo legal'),dobro:t('Tempest - Dobro'),suspensoes:t('Tempest - Suspensões'),grau:tipo},exp));}
+      h+=bloco('',F.prazo(F.daFicha?F.daFicha(t):{publicacao:t('Tempest - Publicação'),protocolo:t('Tempest - Protocolo'),prazo:t('Tempest - Prazo legal'),dobro:t('Tempest - Dobro'),suspensoes:t('Tempest - Suspensões'),grau:tipo},exp));}
     rows('triagem','Tempestividade por recurso').forEach(function(r){if(!S(r.publicacao))return;
       h+=bloco('Recurso '+(S(r.id_recurso)||'?')+(S(r.recorrente)?' · '+S(r.recorrente):''),F.prazo({publicacao:r.publicacao,protocolo:r.protocolo,prazo:r.prazo,dobro:r.dobro,suspensoes:r.suspensoes,grau:S(r.prazo)==='5'?'ED':tipo},exp));});
     return h?'<div class="rt-tcalc">'+h+'</div>':'';
