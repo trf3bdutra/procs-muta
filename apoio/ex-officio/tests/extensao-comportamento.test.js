@@ -564,7 +564,7 @@ test('conformidade 0.78: cinco blocos, nota única, sem interruptor nem prontuá
     const { pg, erros } = P;
     await pg.evaluate(cnj => {
       const ps = ['RELATÓRIO', 'Trata-se de apelação à sentença (ID 9999999) que julgou improcedente o pedido.', 'É o relatório.', 'VOTO', 'O Desembargador Federal Carlos Muta (Relator):',
-        'Senhores Desembargadores, a apelação não prospera.', 'Na espécie, ' + Array(70).fill('palavra').join(' ') + '.', 'O recurso recurso não prospera.', 'Ante o exposto, nego provimento à apelação.', 'É como voto.'];
+        'Senhores Desembargadores, a apelação não prospera.', 'Na espécie, ' + Array.from({ length: 70 }, (_, i) => 'termo' + i).join(' ') + '.', 'O recurso recurso não prospera.', 'Ante o exposto, nego provimento à apelação.', 'É como voto.'];
       window.__trocas = [];
       window.MutaPje.lerEditor = () => Promise.resolve({ texto: ps.join('\n'), paragrafos: ps.map(t => ({ t })), fonte: 'editor do PJe', numero: cnj });
       window.MutaPje.trocar = l => { window.__trocas.push(l); return Promise.resolve({ ok: true, feitas: l.length, falhas: 0 }); };
