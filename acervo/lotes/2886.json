@@ -3024,9 +3024,9 @@
    "exequente": "Joao Carlos Zaniolo Costa",
    "executado": "BACEN",
    "grupo": "5",
-   "tipo_caso": "5 · BACEN — só gratuidade",
-   "resultado": "Desprovimento",
-   "modelo": "5006182-94.2024 (5)",
+   "tipo_caso": "5 · BACEN — gratuidade e honorários",
+   "resultado": "Parcial provimento",
+   "modelo": "5007415-29.2024 + 5007502-82.2024 (honorários)",
    "variacoes": [
     "GRA"
    ],
@@ -3035,7 +3035,7 @@
    "peculiaridades_relator": "",
    "orientacao": "",
    "equipe": {
-    "minuta": "Victor",
+    "minuta": "Claude",
     "correcao": "—",
     "situacao": "Minutada"
    },
@@ -4469,17 +4469,17 @@
    "partes": "CLAUDISBEL RODRIGUES DA SILVA x FUNDACAO NACIONAL DE SAUDE",
    "exequente": "Claudisbel Rodrigues Da Silva",
    "executado": "FUNASA",
-   "grupo": null,
-   "tipo_caso": "Grupo não anotado",
-   "resultado": "—",
-   "modelo": "—",
+   "grupo": "2",
+   "tipo_caso": "2 · Acordo administrativo (ilegitimidade não impugnada)",
+   "resultado": "Desprovimento",
+   "modelo": "5006220-09 (item 55) + art. 1.013 da 5007415-29.2024",
    "variacoes": [],
    "observacao": "",
    "peculiaridades": "",
    "peculiaridades_relator": "",
    "orientacao": "",
    "equipe": {
-    "minuta": "Victor",
+    "minuta": "Claude",
     "correcao": "—",
     "situacao": "Minutada"
    },
