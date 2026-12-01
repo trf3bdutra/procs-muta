@@ -5,8 +5,8 @@
  "processo": "5008082-15.2024.4.03.6000",
  "sessao": "2026-12-07",
  "item": 187,
- "origem": "Minuta da LIA conferida no gabinete (lotes de 17 e 18/11/2026)",
- "atualizado_em": "2026-11-18",
+ "origem": "Item 2 da ementa no padrão \"A discussão consiste em\", a pedido do gestor (01/12/2026); texto lançado no PJe",
+ "atualizado_em": "2026-12-01",
  "secoes": {
   "relatorio": [
    "Trata-se de embargos de declaração contra acórdão assim ementado:",
@@ -49,7 +49,7 @@
    "I. Caso em exame",
    "1. Embargos de declaração opostos pelo INCRA contra acórdão que deu provimento à apelação para afastar sentença que extinguiu, sem resolução do mérito, cumprimento de sentença fundado na Ação Civil Pública 0005019-15.1997.4.03.6000, relativa à incorporação do reajuste de 28,86% às remunerações de servidores públicos federais.",
    "II. Questão em discussão",
-   "2. A questão em discussão consiste em saber se há omissão ou deficiência de fundamentação no acórdão embargado quanto à legitimidade ativa dos exequentes que não estariam lotados em Mato Grosso do Sul e à abrangência territorial da coisa julgada formada na ação civil pública originária.",
+   "2. A discussão consiste em saber se há omissão ou deficiência de fundamentação no acórdão embargado quanto à legitimidade ativa dos exequentes que não estariam lotados em Mato Grosso do Sul e à abrangência territorial da coisa julgada formada na ação civil pública originária.",
    "III. Razões de decidir",
    "3. Os embargos de declaração não apontam vícios de omissão, contradição, obscuridade ou erro material sanáveis na via eleita, mas mera impugnação ao acórdão embargado, que teria incorrido em error in judicando, desvirtuando, pois, a própria natureza do recurso, que não é a de reapreciar a causa como pretendido.",
    "4. Com efeito, não se cogita de omissão no acórdão embargado, primeiramente porque restou, expressa e cristalinamente, registrado que, no julgamento do RE 1.101.937 (Tema 1.075/STF) firmou-se entendimento pela inconstitucionalidade da limitação territorial automática das sentenças proferidas em ações civis públicas, repristinando expressamente a redação original do artigo 16 da Lei 7.347/1985. Ainda, assentou-se pela prescindibilidade do ajuizamento de ação rescisória, em razão de o título executivo judicial ter sido firmado sem qualquer menção ao artigo repristinado.",
@@ -68,5 +68,37 @@
   "acordao": [
    "Rejeitou os embargos de declaração."
   ]
- }
+ },
+ "versoes": [
+  {
+   "id": "v1",
+   "rotulo": "Minuta inicial do lote",
+   "por": "",
+   "em": "2026-11-18",
+   "origem": "Minuta da LIA conferida no gabinete (lotes de 17 e 18/11/2026)",
+   "paragrafos": {
+    "relatorio": 20,
+    "voto": 12,
+    "ementa": 19,
+    "acordao": 1
+   }
+  },
+  {
+   "id": "v2",
+   "rotulo": "Padrão da ementa de 01/12/2026",
+   "por": "Claude",
+   "em": "2026-12-01",
+   "origem": "Item 2 da ementa no padrão \"A discussão consiste em\", a pedido do gestor (01/12/2026); texto lançado no PJe",
+   "paragrafos": {
+    "relatorio": 20,
+    "voto": 12,
+    "ementa": 19,
+    "acordao": 1
+   }
+  }
+ ],
+ "vigente": "v2",
+ "rotulo": "Padrão da ementa de 01/12/2026",
+ "registrado_por": "Claude",
+ "edicoes_na_versao": 0
 }

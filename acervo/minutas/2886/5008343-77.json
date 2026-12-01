@@ -6,7 +6,7 @@
  "sessao": "2026-12-07",
  "item": "67",
  "padrao": "",
- "origem": "Revisão contra os autos em 30/11/2026: ID da sentença levado para o início do relatório e desfeitos os parênteses encaixados no fim do parágrafo.",
+ "origem": "Item 2 da ementa no padrão \"A discussão consiste em\", a pedido do gestor (01/12/2026); texto lançado no PJe",
  "secoes": {
   "relatorio": [
    "Trata-se de apelação à sentença (ID 399509346) que, em cumprimento de sentença proferida na ACP 0005019-15.1997.4.03.6000, para incorporação a partir de janeiro de 1993 do reajuste de 28,86% (Leis 8.622/1993 e 8.627/1993) às remunerações de servidores públicos civis federais, ativos, inativos e pensionistas, acolheu a impugnação da União e extinguiu o processo, sem resolução do mérito, por ilegitimidade ativa, ante a falta de comprovação de vínculo da parte exequente com órgão ou entidade abrangidos pelo título coletivo, nos limites em que constituída a relação processual originária, condenada a parte exequente em custas e em honorários advocatícios no percentual mínimo do artigo 85, § 3º, do CPC, sobre o valor atualizado da causa, observado o artigo 98, § 3º, do CPC, ante a gratuidade de justiça deferida (ID 399509275).",
@@ -37,7 +37,7 @@
    "I. CASO EM EXAME",
    "1. Em cumprimento de sentença proferida na ACP 0005019-15.1997.4.03.6000, para incorporação a partir de janeiro de 1993 do reajuste de 28,86% (Leis 8.622/1993 e 8.627/1993) às remunerações de servidores públicos civis federais, ativos, inativos e pensionistas, houve extinção do processo, sem resolução do mérito, por ilegitimidade ativa, ante a falta de comprovação de vínculo da parte exequente com órgão ou entidade abrangidos pelo título coletivo, com condenação em honorários advocatícios no percentual mínimo do artigo 85, § 3º, do CPC. A apelante sustentou a falta de prova de acordo administrativo, com invocação dos Temas 550 e 1.102/STJ.",
    "II. QUESTÃO EM DISCUSSÃO",
-   "2. A questão em discussão consiste em saber se a apelação deve ser conhecida quando as razões recursais não impugnam o fundamento efetivamente adotado na sentença, vertendo razões dissociadas em descumprimento ao princípio da dialeticidade recursal.",
+   "2. A discussão consiste em saber se a apelação deve ser conhecida quando as razões recursais não impugnam o fundamento efetivamente adotado na sentença, vertendo razões dissociadas em descumprimento ao princípio da dialeticidade recursal.",
    "III. RAZÕES DE DECIDIR",
    "3. Veiculadas razões dissociadas do fundamento adotado na sentença, a apelação não cumpre o requisito da dialeticidade recursal, violando o artigo 1.010, II e III, do Código de Processo Civil, segundo o qual o recurso deve expor os fatos e o direito e indicar as razões do pedido de reforma, estabelecendo correlação lógica entre a impugnação recursal e os fundamentos da sentença, que permita a compreensão da controvérsia e a solução específica e pertinente ao caso concreto.",
    "4. A sentença extinguiu o cumprimento por ilegitimidade ativa, sem exame de acordo administrativo, e as razões recursais limitaram-se a discutir a prova da transação administrativa, com referência apenas genérica à substituição processual exercida pelo Ministério Público Federal, o que não infirma o fundamento determinante da sentença.",
@@ -77,11 +77,24 @@
     "ementa": 13,
     "acordao": 1
    }
+  },
+  {
+   "id": "v3",
+   "rotulo": "Padrão da ementa de 01/12/2026",
+   "por": "Claude",
+   "em": "2026-12-01",
+   "origem": "Item 2 da ementa no padrão \"A discussão consiste em\", a pedido do gestor (01/12/2026); texto lançado no PJe",
+   "paragrafos": {
+    "relatorio": 5,
+    "voto": 15,
+    "ementa": 13,
+    "acordao": 1
+   }
   }
  ],
- "vigente": "v2",
- "rotulo": "Revisão de 30/11/2026",
+ "vigente": "v3",
+ "rotulo": "Padrão da ementa de 01/12/2026",
  "registrado_por": "Claude",
- "atualizado_em": "2026-11-30",
+ "atualizado_em": "2026-12-01",
  "edicoes_na_versao": 0
 }

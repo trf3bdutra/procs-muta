@@ -5,8 +5,8 @@
  "processo": "5007636-12.2024.4.03.6000",
  "sessao": "2026-12-07",
  "item": 64,
- "origem": "Revisão contra os autos em 30/11/2026: o BACEN pediu honorários pela causalidade e eles foram fixados no voto, mas o dispositivo negava as duas apelações; ajustado ao paradigma de 14/11/2026 (5007502-82.2024): nega provimento à apelação da parte exequente e dá parcial provimento à do BACEN (voto, ementa e acórdão).",
- "atualizado_em": "2026-11-30",
+ "origem": "Item 2 da ementa no padrão \"A discussão consiste em\", a pedido do gestor (01/12/2026); texto lançado no PJe",
+ "atualizado_em": "2026-12-01",
  "secoes": {
   "relatorio": [
    "Trata-se de apelações à sentença (ID 355866288) que, em cumprimento de sentença proferida na ACP 0005019-15.1997.4.03.6000 para incorporação, a partir de janeiro de 1993, do reajuste de 28,86% (Leis 8.622/1993 e 8.627/1993) às remunerações de servidores públicos civis federais, ativos, inativos e pensionistas, extinguiu o processo sem resolução do mérito, por ilegitimidade passiva da União e do BACEN e ilegitimidade ativa da exequente, diante da ausência de comprovação de vínculo com os entes abrangidos pelo título coletivo, deferida a gratuidade da justiça em embargos de declaração (ID 355866293), sem condenação em custas ou honorários advocatícios.",
@@ -57,7 +57,7 @@
    "I. Caso em exame",
    "1. Apelações interpostas contra sentença que, em cumprimento de sentença fundado na Ação Civil Pública 0005019-15.1997.4.03.6000 relativo ao reajuste de 28,86%, extinguiu o processo sem resolução do mérito por ilegitimidade passiva da União e do BACEN e ilegitimidade ativa da exequente, deferiu a gratuidade da justiça em embargos de declaração e não fixou honorários advocatícios. A exequente sustentou a legitimidade passiva de ambas as entidades e a eficácia do título coletivo em seu favor. O BACEN requereu a revogação da gratuidade da justiça com base em parâmetros objetivos de renda e a fixação de honorários advocatícios sucumbenciais.",
    "II. Questão em discussão",
-   "2. Há três questões em discussão: (i) se a União e o BACEN possuem legitimidade passiva no cumprimento de sentença individual derivado da ACP 0005019-15.1997.4.03.6000; (ii) se a remuneração da exequente e parâmetros objetivos de renda autorizam a revogação da gratuidade da justiça; e (iii) se a manutenção da sentença extintiva, após a apresentação de contrarrazões, autoriza o arbitramento de honorários advocatícios sucumbenciais em desfavor da exequente.",
+   "2. A discussão consiste em: (i) se a União e o BACEN possuem legitimidade passiva no cumprimento de sentença individual derivado da ACP 0005019-15.1997.4.03.6000; (ii) se a remuneração da exequente e parâmetros objetivos de renda autorizam a revogação da gratuidade da justiça; e (iii) se a manutenção da sentença extintiva, após a apresentação de contrarrazões, autoriza o arbitramento de honorários advocatícios sucumbenciais em desfavor da exequente.",
    "III. Razões de decidir",
    "3. Não é nula a sentença que extingue liminarmente o processo sem resolução do mérito por ilegitimidade passiva, pois a apreciação de pressupostos processuais e condições da ação integra o desenvolvimento natural do procedimento e não configura, por si só, decisão surpresa.",
    "4. Não constando o BACEN como parte demandada na ação civil pública, cuja sentença transitou em julgado, constituindo o título executivo condenatório, cujo cumprimento se pretende, e sendo a parte exequente vinculada funcionalmente a tal autarquia e não à União, a decretação da ilegitimidade passiva de tais entidades é condizente com a coisa julgada, não sendo possível inovar ou alterar os termos da condenação somente na fase processual de cumprimento.",
@@ -99,10 +99,23 @@
     "ementa": 15,
     "acordao": 1
    }
+  },
+  {
+   "id": "v3",
+   "rotulo": "Padrão da ementa de 01/12/2026",
+   "por": "Claude",
+   "em": "2026-12-01",
+   "origem": "Item 2 da ementa no padrão \"A discussão consiste em\", a pedido do gestor (01/12/2026); texto lançado no PJe",
+   "paragrafos": {
+    "relatorio": 5,
+    "voto": 35,
+    "ementa": 15,
+    "acordao": 1
+   }
   }
  ],
- "vigente": "v2",
- "rotulo": "Revisão de 30/11/2026",
+ "vigente": "v3",
+ "rotulo": "Padrão da ementa de 01/12/2026",
  "registrado_por": "Claude",
  "edicoes_na_versao": 0
 }

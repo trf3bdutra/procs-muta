@@ -5,8 +5,8 @@
  "processo": "5006631-52.2024.4.03.6000",
  "sessao": "2026-12-07",
  "item": 57,
- "origem": "Minuta da LIA conferida no gabinete (lotes de 17 e 18/11/2026)",
- "atualizado_em": "2026-11-18",
+ "origem": "Item 2 da ementa no padrão \"A discussão consiste em\", a pedido do gestor (01/12/2026); texto lançado no PJe",
+ "atualizado_em": "2026-12-01",
  "secoes": {
   "relatorio": [
    "Trata-se de apelação à sentença (ID 382548741) que, em cumprimento de sentença proferida na ACP 0005019-15.1997.4.03.6000 para incorporação, a partir de janeiro de 1993, do reajuste de 28,86% (Leis 8.622/1993 e 8.627/1993) às remunerações de servidores públicos civis federais, ativos, inativos e pensionistas, acolheu as impugnações da União e do BACEN, reconheceu a ilegitimidade passiva de ambos e a ilegitimidade ativa do exequente, extinguiu o cumprimento de sentença sem resolução do mérito, com fundamento no artigo 485, inciso VI, do CPC, e manteve a gratuidade da justiça, fixada verba honorária de 10% sobre o valor da execução, suspensa a exigibilidade nos termos do artigo 98, § 3º, do CPC.",
@@ -37,7 +37,7 @@
    "I. Caso em exame",
    "1. Apelação interposta pelo BACEN contra sentença que, ao extinguir cumprimento de sentença sem resolução do mérito por ilegitimidade ativa do exequente e ilegitimidade passiva da União e do BACEN, manteve a gratuidade da justiça. A autarquia sustentou que a remuneração mensal do exequente, superior a R$ 29.000,00, afasta a presunção de insuficiência de recursos.",
    "II. Questão em discussão",
-   "2. A questão em discussão consiste em definir se a remuneração auferida pela parte exequente autoriza a manutenção da gratuidade da justiça.",
+   "2. A discussão consiste em definir se a remuneração auferida pela parte exequente autoriza a manutenção da gratuidade da justiça.",
    "III. Razões de decidir",
    "3. A concessão do benefício de gratuidade de justiça foi impugnada pela autarquia na primeira oportunidade de manifestação nos autos e, tendo sido mantida em sentença, resta autorizada a renovação da discussão em sede de apelação.",
    "4. No tocante à gratuidade judiciária, concedida na origem, não pode ser revogada sem garantir prévio contraditório e, menos ainda, com base em critério exclusivamente objetivo, a teor do que dispõe o julgamento repetitivo do Tema 1.178/STJ, cuja eficácia prevalece, no caso concreto, diante da modulação da interpretação conforme atribuída pela Suprema Corte no julgamento da ADC 80.",
@@ -49,5 +49,37 @@
   "acordao": [
    "Negou provimento à apelação."
   ]
- }
+ },
+ "versoes": [
+  {
+   "id": "v1",
+   "rotulo": "Minuta inicial do lote",
+   "por": "",
+   "em": "2026-11-18",
+   "origem": "Minuta da LIA conferida no gabinete (lotes de 17 e 18/11/2026)",
+   "paragrafos": {
+    "relatorio": 4,
+    "voto": 16,
+    "ementa": 12,
+    "acordao": 1
+   }
+  },
+  {
+   "id": "v2",
+   "rotulo": "Padrão da ementa de 01/12/2026",
+   "por": "Claude",
+   "em": "2026-12-01",
+   "origem": "Item 2 da ementa no padrão \"A discussão consiste em\", a pedido do gestor (01/12/2026); texto lançado no PJe",
+   "paragrafos": {
+    "relatorio": 4,
+    "voto": 16,
+    "ementa": 12,
+    "acordao": 1
+   }
+  }
+ ],
+ "vigente": "v2",
+ "rotulo": "Padrão da ementa de 01/12/2026",
+ "registrado_por": "Claude",
+ "edicoes_na_versao": 0
 }

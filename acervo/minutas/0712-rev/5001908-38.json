@@ -6,7 +6,7 @@
  "sessao": "2026-12-07",
  "item": "133",
  "padrao": "REV-1",
- "origem": "Gerada em 19/11/2026 a partir dos autos extraídos do PJe 2G (padrão REV-1). Conferir pendências.",
+ "origem": "Item 2 da ementa no padrão \"A discussão consiste em\", a pedido do gestor (01/12/2026); texto lançado no PJe",
  "pendencias": [
   "Contrarrazões: não localizadas no índice extraído; o ato ordinatório ID 383340936 intimou o impetrante.",
   "IDs 383340922 (telas do INEP) e 383340930 (informações da autoridade) são PDFs escaneados, sem texto: conferir na tela o motivo do indeferimento.",
@@ -45,7 +45,7 @@
    "I. Caso em exame",
    "1. Apelação e remessa necessária de sentença que concedeu a segurança para assegurar a inscrição do impetrante no Revalida 2025/2, considerando válida a certidão de conclusão do curso de Medicina apresentada, com a divulgação da nota da primeira etapa e a participação na etapa subsequente, condicionada a revalidação à posterior apresentação do diploma.",
    "II. Questão em discussão",
-   "2. A questão em discussão consiste em saber se é legítima a recusa da inscrição no Revalida pela ausência de registro acadêmico e de apostilamento ou autenticação consular do certificado de conclusão do curso de Medicina.",
+   "2. A discussão consiste em saber se é legítima a recusa da inscrição no Revalida pela ausência de registro acadêmico e de apostilamento ou autenticação consular do certificado de conclusão do curso de Medicina.",
    "III. Razões de decidir",
    "3. O IRDR 5 do Tribunal Regional Federal da 3ª Região fixou tese vinculante no sentido de que é ilegítima a exigência de apresentação, no ato da inscrição no Revalida, de diploma de graduação em Medicina reconhecido no país de origem e autenticado pela autoridade consular brasileira, com aplicação analógica da Súmula 266/STJ.",
    "4. A Lei 13.959/2019 não prevê a apresentação do diploma como requisito de inscrição no Revalida. A conferência formal da documentação acadêmica cabe à universidade pública revalidadora, após a aprovação no exame.",
@@ -60,5 +60,38 @@
    "Vistos e relatados estes autos em que são partes as acima indicadas, a Turma Regional de Mato Grosso do Sul, por unanimidade, negou provimento à apelação e à remessa necessária, nos termos do voto do Desembargador Federal CARLOS MUTA (Relator). Votaram o Desembargador Federal JEAN MARCOS e o Juiz Federal Convocado NEY DE ANDRADE, nos termos do relatório e voto que ficam fazendo parte integrante do presente julgado."
   ]
  },
- "lote_origem": "0712-rev-1"
+ "lote_origem": "0712-rev-1",
+ "versoes": [
+  {
+   "id": "v1",
+   "rotulo": "Minuta inicial do lote",
+   "por": "",
+   "em": "",
+   "origem": "Gerada em 19/11/2026 a partir dos autos extraídos do PJe 2G (padrão REV-1). Conferir pendências.",
+   "paragrafos": {
+    "relatorio": 8,
+    "voto": 15,
+    "ementa": 14,
+    "acordao": 1
+   }
+  },
+  {
+   "id": "v2",
+   "rotulo": "Padrão da ementa de 01/12/2026",
+   "por": "Claude",
+   "em": "2026-12-01",
+   "origem": "Item 2 da ementa no padrão \"A discussão consiste em\", a pedido do gestor (01/12/2026); texto lançado no PJe",
+   "paragrafos": {
+    "relatorio": 8,
+    "voto": 15,
+    "ementa": 14,
+    "acordao": 1
+   }
+  }
+ ],
+ "vigente": "v2",
+ "rotulo": "Padrão da ementa de 01/12/2026",
+ "registrado_por": "Claude",
+ "atualizado_em": "2026-12-01",
+ "edicoes_na_versao": 0
 }
