@@ -482,7 +482,7 @@ function analisar(paragrafos, ctx) {
     var ps2 = escopo[d.escopo || ''] || todos;
     if (!ps2.length) return;
     aplica(d.padrao, { ps: ps2, flags: d.flags }, d.tipo === 'correcao' ? 'Redação' : (d.escopo === 'ementa' ? 'Ementa' : 'Redação'), d.tipo === 'correcao' ? 'media' : 'media', d.id,
-      d.msg || ('Use “' + d.subst + '”.'), d.subst != null ? (d.subst || 'suprimir') : '', d.id === 'red-alv-02' ? filtroSigla : null, trocaCerta(d.subst) ? d.subst : null);
+      d.msg || ('Use “' + d.subst + '”.'), d.subst != null ? (d.subst || 'suprimir') : '', d.id === 'red-alv-02' ? filtroSigla : null, trocaCerta(d.subst) && !d.artigo ? d.subst : null); /* troca que muda o gênero ("o decisum" → "a decisão") exige mexer no artigo: só Ir ao trecho */
   });
   (ctx.manual || []).forEach(function (d) {
     if (!d.padrao) return;

@@ -74,6 +74,12 @@ test('editor: Trocar substitui só o trecho e Ir ao trecho não altera', { skip:
     assert.deepEqual([r.g.feitas, r.g.falhas], [2, 0]);
     assert.deepEqual(pars(r.t), ['Trata-se de apelação.', P, 'Fim.', 'Ademais, o recurso não prospera.'], 'mexe no editor que tem o parágrafo, não no primeiro');
     assert.equal(await p.evaluate(() => document.querySelector('.ProseMirror').innerText.trim()), 'Outro editor: Outrossim, o recurso recurso não prospera.');
+    /* quebra de linha (<br>) e espaços repetidos: o trecho é achado como a leitura o vê */
+    await p.evaluate(() => { document.querySelectorAll('.ProseMirror')[1].insertAdjacentHTML('beforeend', '<p>Nego  o recurso<br>recurso hoje.</p>'); });
+    const Q = await p.evaluate(() => { const b = document.querySelectorAll('.ProseMirror')[1].lastElementChild; return b.innerText.trim(); });
+    r = await ped([{ ptxt: Q, ocorr: 0, ini: Q.indexOf('recurso'), fim: Q.indexOf('recurso') + 15, alvo: Q.slice(Q.indexOf('recurso'), Q.indexOf('recurso') + 15), novo: 'recurso' }]);
+    assert.deepEqual([r.g.feitas, r.g.falhas], [1, 0]);
+    assert.equal(pars(r.t).pop().replace(/\s+/g, ' '), 'Nego o recurso hoje.');
   } finally { await b.close(); }
 });
 
@@ -91,4 +97,11 @@ test('revisão: elementos procurados na parte certa; voto-vista é voto', () => 
   assert.ok(semDisp.blocos[0].itens.some(x => /Ante o exposto/.test(x.msg)), JSON.stringify(semDisp.elementos));
   const vista = M.enxuto(['RELATÓRIO', 'Trata-se de apelação.', 'É o relatório.', 'VOTO-VISTA', 'Senhores Desembargadores, peço vênia.', 'Ante o exposto, nego provimento à apelação.', 'É como voto.'], {});
   assert.ok(vista.elementos.find(e => e.nome === 'Voto').ok, 'VOTO-VISTA conta como Voto');
+});
+
+test('revisão: troca que muda o gênero fica só com Ir ao trecho', () => {
+  const D = [{ id: 'red-cor-04', tipo: 'correcao', padrao: 'decisum\\b', flags: 'gi', subst: 'decisão', artigo: 'masc>fem' }, { id: 'red-cor-x', tipo: 'correcao', padrao: '\\bOutrossim\\b', flags: 'g', subst: 'Ademais', artigo: '' }];
+  const it = M.enxuto(['Vistos.', 'Trata-se de apelação.', 'O decisum foi mantido. Outrossim, nada há.', 'Ante o exposto, nego provimento.', 'Publique-se. Intime-se.'], { diretrizes: D }).itens;
+  const dec = it.find(x => x.regra === 'red-cor-04'); assert.ok(dec && dec.troca == null && dec.pos, 'decisum: Ir ao trecho, sem troca');
+  const out = it.find(x => x.regra === 'red-cor-x'); assert.equal(out.troca, 'Ademais');
 });

@@ -498,15 +498,21 @@
   }
   function rangeDoTrecho(A, x, bloco) {
     var d = A.doc, alvo = String(x.alvo || ''); if (!alvo || !bloco) return null;
-    /* texto bruto do bloco com o mapa de cada caractere para (nó, deslocamento) */
-    var nos = [], bruto = '', tw = d.createTreeWalker(bloco, 4 /* SHOW_TEXT */, null), n;
-    while ((n = tw.nextNode())) { for (var i = 0; i < n.data.length; i++) nos.push([n, i]); bruto += n.data; }
-    var norm = bruto.replace(/[\s ]/g, ' '), al = alvo.replace(/[\s ]/g, ' '), melhor = -1, dist = 1e9, k = norm.indexOf(al);
-    var desloc = norm.length - norm.replace(/^\s+/, '').length;
-    while (k >= 0) { var dd = Math.abs(k - desloc - (x.ini || 0)); if (dd < dist) { dist = dd; melhor = k; } k = norm.indexOf(al, k + 1); }
+    /* texto do bloco como a leitura o vê (espaços seguidos viram um, <br> vira espaço), com o mapa de cada caractere
+       para o nó de origem: assim o trecho achado na análise é achado também aqui */
+    var mapa = [], txt = '', tw = d.createTreeWalker(bloco, 5 /* SHOW_ELEMENT | SHOW_TEXT */, null), n;
+    function poe(ch, ref) { var esp = /[\s\u00a0]/.test(ch); if (esp && (!txt || txt.charAt(txt.length - 1) === ' ')) return; txt += esp ? ' ' : ch; mapa.push(ref); }
+    while ((n = tw.nextNode())) {
+      if (n.nodeType === 1) { if (n.tagName === 'BR') poe(' ', { br: n }); continue; }
+      for (var i = 0; i < n.data.length; i++) poe(n.data.charAt(i), { no: n, o: i });
+    }
+    var al = alvo.replace(/[\s\u00a0]+/g, ' '), melhor = -1, dist = 1e9, k = txt.indexOf(al);
+    while (k >= 0) { var dd = Math.abs(k - (x.ini || 0)); if (dd < dist) { dist = dd; melhor = k; } k = txt.indexOf(al, k + 1); }
     if (melhor < 0) return null;
-    var a = nos[melhor], z = nos[melhor + al.length - 1]; if (!a || !z) return null;
-    var rg = d.createRange(); rg.setStart(a[0], a[1]); rg.setEnd(z[0], z[1] + 1);
+    var a = mapa[melhor], z = mapa[melhor + al.length - 1]; if (!a || !z) return null;
+    var rg = d.createRange();
+    if (a.br) rg.setStartBefore(a.br); else rg.setStart(a.no, a.o);
+    if (z.br) rg.setEndAfter(z.br); else rg.setEnd(z.no, z.o + 1);
     return rg;
   }
   function trocarNoEditor(lista) {
