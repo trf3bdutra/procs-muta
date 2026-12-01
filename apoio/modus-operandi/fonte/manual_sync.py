@@ -277,7 +277,7 @@ def orientacoes(H, ori, pecas):
     import re as _re
     _sig = _re.compile(r'^(CPC|CF|STJ|STF|CNJ|MPF|MS|ED|TRF|TNU|INSS|EC|ACP|I|II|III|IV|V|VI|VII|VIII|IX|X)$')
     def cap(x):
-        ws = _re.split(r'(\\s+)', x)
+        ws = _re.split(r'(\s+)', x)
         out = []
         for i, w in enumerate(ws):
             c = _re.sub(r'[^A-Za-zÀ-ÿ]', '', w)
@@ -312,7 +312,7 @@ def orientacoes(H, ori, pecas):
     for pid in ordem:
         sec, link, n = montar(pid, 'ed', '7.%d' % (len(ed_secs)+1))
         if sec:
-            ed_secs.append(sec); ed_ix.append(link); ed_toc.append(toc if False else '<li><a href="#orientacoes-%s" data-mngo="orientacoes-%s">%s</a></li>' % (pid, pid, e(partes[pid]))); ed_count += n
+            ed_secs.append(sec); ed_ix.append(link); ed_toc.append('<li><a href="#orientacoes-%s" data-mngo="orientacoes-%s">%s</a></li>' % (pid, pid, e(partes[pid]))); ed_count += n
         sec, link, n = montar(pid, 'ju', '8.%d' % (len(ju_secs)+1))
         if sec:
             ju_secs.append(sec); ju_ix.append(link); ju_toc.append('<li><a href="#questoes-%s" data-mngo="questoes-%s">%s</a></li>' % (pid, pid, e(partes[pid]))); ju_count += n
