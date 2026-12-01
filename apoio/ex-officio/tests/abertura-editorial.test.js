@@ -146,3 +146,13 @@ test('Diretrizes: regras de elaboração no alto da parte (sem seção 1.8 próp
   const v=man.indexOf('id="mn-estrutura-1"');assert.ok(man.indexOf('class="mn-ep"',v)-v<300,'regras logo abaixo do título do Voto');
   assert.match(man,/data-tp="questoes"/);assert.match(man,/id="tp-css"/);
 });
+
+test('Diretrizes: Conferência da minuta fecha a Parte I (capítulo 4) e o sumário sem legenda',()=>{
+  const fs=require('fs'),path=require('path'),R=p=>fs.readFileSync(path.join(__dirname,'..','..','..',p),'utf8');
+  const man=JSON.parse(R('apoio/modus-operandi/modus-operandi.html').match(/<script type="application\/json" id="dir-manual">([\s\S]*?)<\/script>/)[1]);
+  const d=man.indexOf('id="mn-despacho"'),c=man.indexOf('id="mn-conferencia"'),f=man.indexOf('id="mn-frase"');
+  assert.ok(d<c&&c<f,'conferência entre Despacho e Redação');
+  assert.match(man,/<h2><span>4<\/span>Conferência da minuta/);
+  assert.match(man,/<h2><span>8<\/span>Matérias/);
+  assert.doesNotMatch(man,/class="mn-legtp"/);
+});
