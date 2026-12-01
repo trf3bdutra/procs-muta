@@ -469,7 +469,11 @@
     ],
     [
      "DISPOSITIVO",
-     "Síntese fiel do resultado e do comando decisório do voto, gerada a partir do dispositivo efetivamente redigido e editável para ajuste editorial. Deve permanecer coerente com o voto e com a proclamação; não compor resultado autônomo."
+     "Síntese fiel do resultado e do comando decisório do voto, gerada a partir do dispositivo efetivamente redigido e editável para ajuste editorial. Deve permanecer coerente com o voto, a Ficha/Prontuário e a proclamação; não compor resultado autônomo."
+    ],
+    [
+     "CONFERÊNCIA CRUZADA",
+     "Confrontar a ementa com relatório, voto, dispositivo e acórdão/proclamação. Verificar se o caso e as questões correspondem ao relatório; se as razões reproduzem a ratio decidendi do voto, sem fundamento estranho nem omissão decisiva; se o resultado e a extensão do provimento coincidem com o dispositivo; e se o acórdão espelha o resultado do voto, com ajuste apenas da pessoa verbal. A conferência automática verifica estrutura e alertas redacionais; a compatibilidade material exige revisão humana."
     ],
     [
      "ITENS",
@@ -492,6 +496,10 @@
     [
      "RODAPÉ",
      "Dispositivos e precedentes efetivamente utilizados no voto, em ordem STF → STJ → TRF-3; outros TRFs apenas subsidiariamente. Não inserir doutrina nem jurisprudência da TNU."
+    ],
+    [
+     "CONFORMIDADE INTEGRADA",
+     "Usar a aba Conformidade do Gerador/Corretor para a conferência cruzada entre Ficha/Prontuário, dispositivo, ementa e acórdão. Verificar resultado, extensão do provimento, comandos, honorários e consectários. O indicador automático é auxiliar: não substitui a revisão jurídica e documental da compatibilidade material."
     ]
    ]
   },
