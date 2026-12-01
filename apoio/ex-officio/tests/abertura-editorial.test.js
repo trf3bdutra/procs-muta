@@ -83,7 +83,7 @@ test('Roteiros públicos incorporam as orientações recentes sobre incapacidade
 });
 test('fixação recente da Ementa aparece nas Entradas rápidas como incorporada',()=>{
  const r=JSON.parse(read('apoio/diretrizes-rapidas.json')).registros;
- const e=r.find(x=>x.id==='rap-20261125-ementa-integrada');
+ const e=r.find(x=>x.id==='rap-20261126-ementa-conformidade');
  assert.ok(e);assert.equal(e.situacao,'incorporada');assert.match(e.destino,/Diretrizes.*Ementa/);assert.match(e.texto,/IV\. Dispositivo/);
  assert.match(read('apoio/modus-operandi/fonte/ementario.js'),/filtro:'todas'/);
 });
