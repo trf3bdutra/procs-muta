@@ -5,8 +5,8 @@
  "processo": "5000083-45.2023.4.03.6000",
  "sessao": "2026-12-07",
  "item": "126",
- "padrao": "",
- "origem": "Texto lido no editor do PJe ([Sessão] Aguardando a sessão) em 01/12/2026",
+ "padrao": "Padrão de ementa do Relator (\"A discussão consiste em\")",
+ "origem": "Correção do Bruno sobre a minuta do colega (v1), 01/12/2026: Ementa, item 2: \"A discussão consiste em:\".",
  "secoes": {
   "relatorio": [
    "Trata-se de apelação interposta em ação de fornecimento de medicamento para tratamento de esclerose múltipla, ajuizada por beneficiária do Programa de Assistência à Saúde da Fundação Universidade Federal de Mato Grosso do Sul (PAS/UFMS).",
@@ -50,7 +50,7 @@
    "I. Caso em exame",
    "1. Apelação à sentença que condenou a Fundação Universidade Federal de Mato Grosso do Sul ao fornecimento de ocrelizumabe 600 mg à beneficiária do Programa de Assistência à Saúde (PAS/UFMS), para tratamento de esclerose múltipla, enquanto subsistir a prescrição médica.",
    "II. Questão em discussão",
-   "2. A questão em discussão consiste em saber se: (i) cabe a inclusão da União no polo passivo da demanda; (ii) incide a Lei 9.656/1998 sobre o PAS/UFMS; e (iii) é devida a cobertura do medicamento, consideradas as limitações regulamentares do programa e os critérios estabelecidos na Diretriz de Utilização da ANS.",
+   "2. A discussão consiste em: (i) se cabe a inclusão da União no polo passivo da demanda; (ii) se incide a Lei 9.656/1998 sobre o PAS/UFMS; e (iii) se é devida a cobertura do medicamento, consideradas as limitações regulamentares do programa e os critérios estabelecidos na Diretriz de Utilização da ANS.",
    "III. Razões de decidir",
    "3. Superado o pedido de efeito suspensivo pelo recebimento da apelação apenas no efeito devolutivo.",
    "4. Descabe a inclusão da União no polo passivo da demanda, pois a pretensão versa sobre cobertura assistencial pelo PAS/UFMS, e não sobre fornecimento de medicamento pelo SUS, inaplicáveis as teses firmadas nos Temas 6 e 1.234/STF.",
@@ -69,8 +69,8 @@
   ],
   "acordao": []
  },
- "vigente": "v1",
- "rotulo": "Minuta do colega no PJe em 01/12/2026",
+ "vigente": "v2",
+ "rotulo": "Correção: ementa no padrão",
  "registrado_por": "Bruno",
  "atualizado_em": "2026-12-01",
  "edicoes_na_versao": 0,
@@ -81,6 +81,19 @@
    "por": "Bruno",
    "em": "2026-12-01",
    "origem": "Texto lido no editor do PJe ([Sessão] Aguardando a sessão) em 01/12/2026",
+   "paragrafos": {
+    "relatorio": 8,
+    "voto": 25,
+    "ementa": 20,
+    "acordao": 0
+   }
+  },
+  {
+   "id": "v2",
+   "rotulo": "Correção: ementa no padrão",
+   "por": "Bruno",
+   "em": "2026-12-01",
+   "origem": "Correção do Bruno sobre a minuta do colega (v1), 01/12/2026: Ementa, item 2: \"A discussão consiste em:\".",
    "paragrafos": {
     "relatorio": 8,
     "voto": 25,

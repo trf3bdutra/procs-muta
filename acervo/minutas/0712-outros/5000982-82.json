@@ -5,8 +5,8 @@
  "processo": "5000982-82.2024.4.03.6202",
  "sessao": "2026-12-07",
  "item": "88",
- "padrao": "",
- "origem": "Texto lido no editor do PJe ([Sessão] Aguardando a sessão) em 01/12/2026",
+ "padrao": "Padrão de ementa do Relator (\"A discussão consiste em\")",
+ "origem": "Correção do Bruno sobre a minuta do colega (v1), 01/12/2026: Ementa, item 2: \"A discussão consiste em:\".",
  "secoes": {
   "relatorio": [
    "Trata-se de apelação interposta contra sentença que julgou improcedente o pedido formulado em ação de obrigação de fazer proposta em face da União, do Estado de Mato Grosso do Sul e do Município de Dourados/MS, na qual se pleiteava a realização de procedimento cirúrgico para tratamento de aneurisma cerebral não roto (CID-10 I67.1), revogando a tutela provisória anteriormente concedida e condenando a autora ao pagamento de custas e honorários advocatícios sucumbenciais fixados em 10% sobre o valor atualizado da causa, com exigibilidade suspensa em razão da concessão da gratuidade da justiça (ID 352510623).",
@@ -66,7 +66,7 @@
    "I. Caso em exame",
    "1. Apelação interposta pela autora em face de sentença que julgou improcedente o pedido formulado em ação de obrigação de fazer para realização de procedimento cirúrgico de aneurisma cerebral não roto (CID-10 I67.1), revogando a tutela provisória anteriormente concedida e condenando a demandante ao pagamento de custas e honorários advocatícios em 10% sobre o valor atualizado da causa, com exigibilidade suspensa em razão da gratuidade da justiça. A apelante sustentou urgência médica decorrente do risco de ruptura, caracterização de omissão administrativa em virtude do tempo de espera, viabilidade do tratamento endovascular admitida pela Nota Técnica do NATJUS e dever constitucional de garantia à saúde.",
    "II. Questão em discussão",
-   "2. A controvérsia envolve discutir: (i) se o julgamento do mérito da apelação prejudica o agravo interno interposto contra o indeferimento de efeito suspensivo; (ii) se a responsabilidade solidária dos entes federativos impõe o custeio de cirurgia endovascular com material não padronizado no SUS (Stent Pipeline), sem a demonstração de sua imprescindibilidade e da inadequação das alternativas terapêuticas disponíveis na rede pública; e (iii) se o tempo transcorrido desde a inserção de solicitação no sistema de regulação para consulta médica especializada caracteriza omissão estatal na prestação de procedimento cirúrgico.",
+   "2. A discussão consiste em: (i) se o julgamento do mérito da apelação prejudica o agravo interno interposto contra o indeferimento de efeito suspensivo; (ii) se a responsabilidade solidária dos entes federativos impõe o custeio de cirurgia endovascular com material não padronizado no SUS (Stent Pipeline), sem a demonstração de sua imprescindibilidade e da inadequação das alternativas terapêuticas disponíveis na rede pública; e (iii) se o tempo transcorrido desde a inserção de solicitação no sistema de regulação para consulta médica especializada caracteriza omissão estatal na prestação de procedimento cirúrgico.",
    "III. Razões de decidir",
    "3. O julgamento do mérito do recurso de apelação torna prejudicado o agravo interno interposto contra a decisão que indeferiu o pedido de concessão de tutela recursal.",
    "4. A responsabilidade solidária dos entes federativos na área da saúde (Tema 793/STF) não autoriza a disponibilização indistinta de qualquer tratamento, exigindo-se a demonstração da necessidade do procedimento postulado e da inadequação das alternativas terapêuticas oferecidas na rede pública.",
@@ -82,8 +82,8 @@
   ],
   "acordao": []
  },
- "vigente": "v1",
- "rotulo": "Minuta do colega no PJe em 01/12/2026",
+ "vigente": "v2",
+ "rotulo": "Correção: ementa no padrão",
  "registrado_por": "Bruno",
  "atualizado_em": "2026-12-01",
  "edicoes_na_versao": 0,
@@ -94,6 +94,19 @@
    "por": "Bruno",
    "em": "2026-12-01",
    "origem": "Texto lido no editor do PJe ([Sessão] Aguardando a sessão) em 01/12/2026",
+   "paragrafos": {
+    "relatorio": 10,
+    "voto": 39,
+    "ementa": 17,
+    "acordao": 0
+   }
+  },
+  {
+   "id": "v2",
+   "rotulo": "Correção: ementa no padrão",
+   "por": "Bruno",
+   "em": "2026-12-01",
+   "origem": "Correção do Bruno sobre a minuta do colega (v1), 01/12/2026: Ementa, item 2: \"A discussão consiste em:\".",
    "paragrafos": {
     "relatorio": 10,
     "voto": 39,

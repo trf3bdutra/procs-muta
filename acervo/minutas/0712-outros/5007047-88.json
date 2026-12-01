@@ -5,8 +5,8 @@
  "processo": "5007047-88.2022.4.03.6000",
  "sessao": "2026-12-07",
  "item": "94",
- "padrao": "",
- "origem": "Texto lido no editor do PJe ([Sessão] Aguardando a sessão) em 01/12/2026",
+ "padrao": "Padrão de ementa do Relator (\"A discussão consiste em\")",
+ "origem": "Correção do Bruno sobre a minuta do colega (v1), 01/12/2026: Ementa, item 2: \"A discussão consiste em:\".",
  "secoes": {
   "relatorio": [
    "Trata-se de remessa necessária e apelações interpostas contra sentença que, mantida após a rejeição dos embargos de declaração, julgou procedente o pedido em ação de fornecimento de medicamento para condenar os réus ao fornecimento de canabidiol 200 mg/ml sem THC, conforme prescrição médica a ser renovada trimestralmente, a menor portador de epilepsia refratária, Síndrome de Lennox-Gastaut e transtorno do espectro autista, direcionando o cumprimento da obrigação à União e, subsidiariamente, ao Estado de Mato Grosso do Sul e ao Município de Campo Grande/MS, fixada verba honorária, por equidade, em R$ 15.000,00 (ID 392664302).",
@@ -119,7 +119,7 @@
    "I. Caso em exame",
    "1. Remessa necessária e apelações cíveis interpostas pela União e pelo Estado de Mato Grosso do Sul contra sentença que julgou procedente o pedido para condenar os réus ao fornecimento de canabidiol 200 mg/ml sem THC a menor portador de epilepsia refratária, Síndrome de Lennox-Gastaut e transtorno do espectro autista.",
    "II. Questão em discussão",
-   "2. A controvérsia consiste em examinar se estão preenchidos os requisitos cumulativos vinculantes estabelecidos pelo Supremo Tribunal Federal (Temas 6, 500 e 1.234 da repercussão geral e Súmulas Vinculantes 60 e 61/STF) e pelo Superior Tribunal de Justiça (Tema 106) para a concessão judicial de medicamento sem registro sanitário na ANVISA e não incorporado ao SUS.",
+   "2. A discussão consiste em: saber se estão preenchidos os requisitos cumulativos vinculantes estabelecidos pelo Supremo Tribunal Federal (Temas 6, 500 e 1.234 da repercussão geral e Súmulas Vinculantes 60 e 61/STF) e pelo Superior Tribunal de Justiça (Tema 106) para a concessão judicial de medicamento sem registro sanitário na ANVISA e não incorporado ao SUS.",
    "III. Razões de decidir",
    "3. A concessão judicial de medicamentos não incorporados e sem registro na ANVISA possui caráter excepcional e exige o preenchimento cumulativo dos pressupostos fixados pelo Supremo Tribunal Federal no julgamento dos Temas 6, 500 e 1.234 da repercussão geral, cabendo à parte autora demonstrar a imprescindibilidade clínica, a inexistência de substituto terapêutico incorporado e a eficácia e segurança lastreadas em evidências científicas de alto nível.",
    "4. O Plenário da CONITEC deliberou formalmente pela não incorporação do canabidiol ao SUS para o tratamento de crianças e adolescentes com epilepsia refratária (Registro de Deliberação 616/2021), hipótese em que compete ao autor evidenciar a ilegalidade do ato administrativo, vedada a incursão do Poder Judiciário no mérito administrativo.",
@@ -133,8 +133,8 @@
   ],
   "acordao": []
  },
- "vigente": "v1",
- "rotulo": "Minuta do colega no PJe em 01/12/2026",
+ "vigente": "v2",
+ "rotulo": "Correção: ementa no padrão",
  "registrado_por": "Bruno",
  "atualizado_em": "2026-12-01",
  "edicoes_na_versao": 0,
@@ -145,6 +145,19 @@
    "por": "Bruno",
    "em": "2026-12-01",
    "origem": "Texto lido no editor do PJe ([Sessão] Aguardando a sessão) em 01/12/2026",
+   "paragrafos": {
+    "relatorio": 6,
+    "voto": 96,
+    "ementa": 15,
+    "acordao": 0
+   }
+  },
+  {
+   "id": "v2",
+   "rotulo": "Correção: ementa no padrão",
+   "por": "Bruno",
+   "em": "2026-12-01",
+   "origem": "Correção do Bruno sobre a minuta do colega (v1), 01/12/2026: Ementa, item 2: \"A discussão consiste em:\".",
    "paragrafos": {
     "relatorio": 6,
     "voto": 96,

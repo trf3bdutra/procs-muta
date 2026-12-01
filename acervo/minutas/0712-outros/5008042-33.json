@@ -5,8 +5,8 @@
  "processo": "5008042-33.2024.4.03.6000",
  "sessao": "2026-12-07",
  "item": "128",
- "padrao": "",
- "origem": "Texto lido no editor do PJe ([Sessão] Aguardando a sessão) em 01/12/2026",
+ "padrao": "Padrão de ementa do Relator (\"A discussão consiste em\")",
+ "origem": "Correção do Bruno sobre a minuta do colega (v1), 01/12/2026: Ementa, item 2: \"A discussão consiste em:\".",
  "secoes": {
   "relatorio": [
    "Trata-se de apelação interposta em ação de ressarcimento de valores despendidos pelo Estado de Mato Grosso do Sul para fornecimento de medicamentos oncológicos, por força de decisões proferidas pela Justiça Estadual.",
@@ -42,7 +42,7 @@
    "I. Caso em exame",
    "1. Apelação interposta pela União contra sentença que extinguiu, sem resolução do mérito, ação de ressarcimento de valores despendidos pelo Estado de Mato Grosso do Sul com o fornecimento dos medicamentos oncológicos fulvestranto, palbociclibe e ribociclibe, por força de decisões judiciais, diante da perda superveniente do interesse processual decorrente do julgamento do Tema 1.234/STF, com condenação do ente federal ao pagamento de honorários advocatícios pelo princípio da causalidade. A União alegou cerceamento de defesa e requereu a inversão, exclusão ou distribuição recíproca dos ônus sucumbenciais ou, subsidiariamente, o arbitramento da verba honorária por apreciação equitativa.",
    "II. Questão em discussão",
-   "2. Há três questões em discussão: (i) definir se a ausência de intimação da União para manifestação sobre a proposta de acordo configura cerceamento de defesa; (ii) estabelecer a responsabilidade pelos ônus sucumbenciais diante da perda superveniente do interesse processual; e (iii) determinar se cabe o arbitramento dos honorários advocatícios por apreciação equitativa.",
+   "2. A discussão consiste em: (i) se a ausência de intimação da União para manifestação sobre a proposta de acordo configura cerceamento de defesa; (ii) estabelecer a responsabilidade pelos ônus sucumbenciais diante da perda superveniente do interesse processual; e (iii) determinar se cabe o arbitramento dos honorários advocatícios por apreciação equitativa.",
    "III. Razões de decidir",
    "3. A ausência de intimação da União para manifestação sobre a proposta de acordo não configura cerceamento de defesa, pois não houve homologação da proposta, tampouco condenação sucumbencial fundada em seus termos. Defendida pela própria apelante a manutenção da extinção do feito, não se cogita de nulidade processual, ausente demonstração de prejuízo, nos termos do artigo 282, § 1º, do CPC.",
    "4. O reconhecimento da repercussão geral da questão relativa à fixação de honorários advocatícios por apreciação equitativa nas causas em que figure a Fazenda Pública (Tema 1.255/STF) não obsta o julgamento da apelação, ausente determinação de sobrestamento dos feitos pela Suprema Corte.",
@@ -59,8 +59,8 @@
   ],
   "acordao": []
  },
- "vigente": "v1",
- "rotulo": "Minuta do colega no PJe em 01/12/2026",
+ "vigente": "v2",
+ "rotulo": "Correção: ementa no padrão",
  "registrado_por": "Bruno",
  "atualizado_em": "2026-12-01",
  "edicoes_na_versao": 0,
@@ -71,6 +71,19 @@
    "por": "Bruno",
    "em": "2026-12-01",
    "origem": "Texto lido no editor do PJe ([Sessão] Aguardando a sessão) em 01/12/2026",
+   "paragrafos": {
+    "relatorio": 7,
+    "voto": 18,
+    "ementa": 18,
+    "acordao": 0
+   }
+  },
+  {
+   "id": "v2",
+   "rotulo": "Correção: ementa no padrão",
+   "por": "Bruno",
+   "em": "2026-12-01",
+   "origem": "Correção do Bruno sobre a minuta do colega (v1), 01/12/2026: Ementa, item 2: \"A discussão consiste em:\".",
    "paragrafos": {
     "relatorio": 7,
     "voto": 18,

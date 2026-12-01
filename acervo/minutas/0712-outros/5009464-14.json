@@ -5,8 +5,8 @@
  "processo": "5009464-14.2022.4.03.6000",
  "sessao": "2026-12-07",
  "item": "130",
- "padrao": "",
- "origem": "Texto lido no editor do PJe ([Sessão] Aguardando a sessão) em 01/12/2026",
+ "padrao": "Padrão de ementa do Relator (\"A discussão consiste em\")",
+ "origem": "Correção do Bruno sobre a minuta do colega (v1), 01/12/2026: Ementa, item 2: \"A discussão consiste em:\".",
  "secoes": {
   "relatorio": [
    "Trata-se de apelação interposta em ação de fornecimento de medicamento.",
@@ -75,7 +75,7 @@
    "I. Caso em exame",
    "1. Apelação à sentença que revogou a tutela de urgência e julgou improcedente o pedido de fornecimento de dupilumabe 200 mg para tratamento de dermatite atópica grave, diante da ausência de comprovação da impossibilidade de utilização da ciclosporina, alternativa terapêutica disponibilizada pelo SUS. A autora sustentou a ineficácia dos tratamentos anteriormente realizados, os riscos associados à utilização da ciclosporina e a imprescindibilidade da manutenção do tratamento com dupilumabe, considerada a resposta clínica favorável e o risco de agravamento da enfermidade.",
    "II. Questão em discussão",
-   "2. A discussão consiste em definir se: (i) subsiste a competência da Justiça Federal, considerada a modulação dos efeitos do Tema 1.234/STF; (ii) a incorporação superveniente do dupilumabe ao SUS afasta o interesse recursal; e (iii) estão preenchidos os requisitos para fornecimento excepcional do medicamento, considerada a incorporação de alternativa terapêutica destinada à atual faixa etária da autora.",
+   "2. A discussão consiste em: (i) se subsiste a competência da Justiça Federal, considerada a modulação dos efeitos do Tema 1.234/STF; (ii) se a incorporação superveniente do dupilumabe ao SUS afasta o interesse recursal; e (iii) se estão preenchidos os requisitos para fornecimento excepcional do medicamento, considerada a incorporação de alternativa terapêutica destinada à atual faixa etária da autora.",
    "III. Razões de decidir",
    "3. A responsabilidade solidária dos entes federativos nas demandas prestacionais de saúde não afasta a observância das regras de repartição de competências, nos termos do Tema 793/STF. Ajuizada a demanda perante a Justiça Estadual em 17/12/2021, com posterior inclusão da União no polo passivo e remessa dos autos à Justiça Federal em novembro/2022, resta preservada a competência federal, independentemente do custo anual do tratamento, nos termos da modulação dos efeitos do Tema 1.234/STF.",
    "4. Não se cogita de perda superveniente do interesse recursal, pois a incorporação do dupilumabe ao SUS para tratamento de crianças com dermatite atópica grave não contempla a atual faixa etária da autora, de 14 anos de idade, subsistindo a controvérsia quanto ao fornecimento judicial do medicamento.",
@@ -94,8 +94,8 @@
   ],
   "acordao": []
  },
- "vigente": "v1",
- "rotulo": "Minuta do colega no PJe em 01/12/2026",
+ "vigente": "v2",
+ "rotulo": "Correção: ementa no padrão",
  "registrado_por": "Bruno",
  "atualizado_em": "2026-12-01",
  "edicoes_na_versao": 0,
@@ -106,6 +106,19 @@
    "por": "Bruno",
    "em": "2026-12-01",
    "origem": "Texto lido no editor do PJe ([Sessão] Aguardando a sessão) em 01/12/2026",
+   "paragrafos": {
+    "relatorio": 8,
+    "voto": 50,
+    "ementa": 20,
+    "acordao": 0
+   }
+  },
+  {
+   "id": "v2",
+   "rotulo": "Correção: ementa no padrão",
+   "por": "Bruno",
+   "em": "2026-12-01",
+   "origem": "Correção do Bruno sobre a minuta do colega (v1), 01/12/2026: Ementa, item 2: \"A discussão consiste em:\".",
    "paragrafos": {
     "relatorio": 8,
     "voto": 50,

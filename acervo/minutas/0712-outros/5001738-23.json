@@ -5,8 +5,8 @@
  "processo": "5001738-23.2021.4.03.6000",
  "sessao": "2026-12-07",
  "item": "121",
- "padrao": "",
- "origem": "Texto lido no editor do PJe ([Sessão] Aguardando a sessão) em 01/12/2026",
+ "padrao": "Padrão de ementa do Relator (\"A discussão consiste em\")",
+ "origem": "Correção do Bruno sobre a minuta do colega (v1), 01/12/2026: Ementa, item 2: \"A discussão consiste em:\".",
  "secoes": {
   "relatorio": [
    "Trata-se de apelação interposta em ação de fornecimento de medicamento oncológico, na qual, após o falecimento do autor, remanesceu controvérsia relativa à exigibilidade de multa cominatória pelo alegado descumprimento de tutela de urgência.",
@@ -39,7 +39,7 @@
    "I. Caso em exame",
    "1. Apelação interposta pela União contra sentença que, em razão do falecimento do autor, extinguiu o processo sem resolução do mérito quanto à obrigação de fornecimento do medicamento oncológico Crizotinibe 250 mg e, integrada por embargos de declaração, determinou o prosseguimento do feito exclusivamente quanto à pretensão relativa à multa cominatória fixada no curso do processo, reconhecida sua transmissibilidade aos sucessores. A União sustentou que a perda superveniente do objeto do agravo de instrumento implicou a insubsistência da tutela recursal e da multa cominatória, alegando risco de dano ao erário e requerendo a extinção integral do processo.",
    "II. Questão em discussão",
-   "2. Há três questões em discussão: (i) definir se a extinção da obrigação personalíssima de fornecimento do medicamento, em razão do falecimento do autor, impede o prosseguimento do feito quanto à pretensão patrimonial decorrente da multa cominatória; (ii) estabelecer se a perda superveniente do objeto do agravo de instrumento relativo à forma de cumprimento da obrigação afasta a exigibilidade da multa anteriormente fixada pelo Juízo de origem; e (iii) determinar se os requerimentos pendentes de habilitação e gratuidade da justiça devem ser apreciados na origem.",
+   "2. A discussão consiste em: (i) se a extinção da obrigação personalíssima de fornecimento do medicamento, em razão do falecimento do autor, impede o prosseguimento do feito quanto à pretensão patrimonial decorrente da multa cominatória; (ii) estabelecer se a perda superveniente do objeto do agravo de instrumento relativo à forma de cumprimento da obrigação afasta a exigibilidade da multa anteriormente fixada pelo Juízo de origem; e (iii) determinar se os requerimentos pendentes de habilitação e gratuidade da justiça devem ser apreciados na origem.",
    "III. Razões de decidir",
    "3. A multa diária de R$ 5.000,00, fixada pelo Juízo de origem em 14/05/2021, decorre do descumprimento da determinação de fornecimento do medicamento proferida no Agravo de Instrumento 5005819-70.2021.4.03.0000, cuja tutela recursal foi confirmada por acórdão transitado em julgado.",
    "4. A tutela posteriormente concedida no Agravo de Instrumento 5014877-97.2021.4.03.0000 restringe-se à alteração da forma de cumprimento da obrigação, mediante depósito judicial do valor necessário à aquisição do medicamento, sob pena de multa diária de R$ 10.000,00, efetivado o depósito em 29/07/2021. A perda superveniente do objeto desse recurso não desconstitui o comando judicial transitado em julgado no primeiro agravo, tampouco torna automaticamente inexigível a multa anteriormente arbitrada na origem.",
@@ -55,8 +55,8 @@
   ],
   "acordao": []
  },
- "vigente": "v1",
- "rotulo": "Minuta do colega no PJe em 01/12/2026",
+ "vigente": "v2",
+ "rotulo": "Correção: ementa no padrão",
  "registrado_por": "Bruno",
  "atualizado_em": "2026-12-01",
  "edicoes_na_versao": 0,
@@ -67,6 +67,19 @@
    "por": "Bruno",
    "em": "2026-12-01",
    "origem": "Texto lido no editor do PJe ([Sessão] Aguardando a sessão) em 01/12/2026",
+   "paragrafos": {
+    "relatorio": 6,
+    "voto": 16,
+    "ementa": 17,
+    "acordao": 0
+   }
+  },
+  {
+   "id": "v2",
+   "rotulo": "Correção: ementa no padrão",
+   "por": "Bruno",
+   "em": "2026-12-01",
+   "origem": "Correção do Bruno sobre a minuta do colega (v1), 01/12/2026: Ementa, item 2: \"A discussão consiste em:\".",
    "paragrafos": {
     "relatorio": 6,
     "voto": 16,

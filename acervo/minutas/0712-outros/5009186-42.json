@@ -5,8 +5,8 @@
  "processo": "5009186-42.2024.4.03.6000",
  "sessao": "2026-12-07",
  "item": "125",
- "padrao": "",
- "origem": "Texto lido no editor do PJe ([Sessão] Aguardando a sessão) em 01/12/2026",
+ "padrao": "Padrão de ementa do Relator (\"A discussão consiste em\")",
+ "origem": "Correção do Bruno sobre a minuta do colega (v1), 01/12/2026: Ementa, item 2: \"A discussão consiste em:\".",
  "secoes": {
   "relatorio": [
    "Trata-se de apelação interposta em ação de ressarcimento de valores despendidos pelo Estado de Mato Grosso do Sul para fornecimento de medicamentos oncológicos, por força de decisões proferidas pela Justiça Estadual.",
@@ -42,7 +42,7 @@
    "I. Caso em exame",
    "1. Apelação interposta pela União contra sentença que extinguiu, sem resolução do mérito, ação de ressarcimento de valores despendidos pelo Estado de Mato Grosso do Sul com o fornecimento de medicamentos oncológicos por força de decisões judiciais, diante da perda superveniente do interesse processual decorrente do julgamento do Tema 1.234/STF, com condenação do ente federal ao pagamento de honorários advocatícios, em observância ao princípio da causalidade. A União requereu a inversão, exclusão ou distribuição recíproca dos ônus sucumbenciais ou, subsidiariamente, o arbitramento da verba honorária por apreciação equitativa.",
    "II. Questão em discussão",
-   "2. Há três questões em discussão: (i) definir se cabe a suspensão do feito; (ii) estabelecer a responsabilidade pelos ônus sucumbenciais diante da perda superveniente do interesse processual; e (iii) determinar se cabe o arbitramento dos honorários advocatícios por apreciação equitativa.",
+   "2. A discussão consiste em: (i) se cabe a suspensão do feito; (ii) estabelecer a responsabilidade pelos ônus sucumbenciais diante da perda superveniente do interesse processual; e (iii) determinar se cabe o arbitramento dos honorários advocatícios por apreciação equitativa.",
    "III. Razões de decidir",
    "3. Prejudicado o pedido de efeito suspensivo pelo recebimento da apelação no duplo efeito. A existência de procedimento administrativo específico para ressarcimento interfederativo não obsta o julgamento do recurso, restrito aos ônus sucumbenciais, tampouco o reconhecimento da repercussão geral da matéria no Tema 1.255/STF, ausente determinação de sobrestamento dos feitos.",
    "4. À época do ajuizamento da ação, em 22/08/2024, embora o ressarcimento interfederativo encontrasse respaldo na orientação firmada no Tema 793/STF, inexistia regulamentação administrativa específica que viabilizasse a pretensão do ente estadual nas hipóteses em que a União não integrara a relação processual originária.",
@@ -58,8 +58,8 @@
   ],
   "acordao": []
  },
- "vigente": "v1",
- "rotulo": "Minuta do colega no PJe em 01/12/2026",
+ "vigente": "v2",
+ "rotulo": "Correção: ementa no padrão",
  "registrado_por": "Bruno",
  "atualizado_em": "2026-12-01",
  "edicoes_na_versao": 0,
@@ -70,6 +70,19 @@
    "por": "Bruno",
    "em": "2026-12-01",
    "origem": "Texto lido no editor do PJe ([Sessão] Aguardando a sessão) em 01/12/2026",
+   "paragrafos": {
+    "relatorio": 7,
+    "voto": 18,
+    "ementa": 17,
+    "acordao": 0
+   }
+  },
+  {
+   "id": "v2",
+   "rotulo": "Correção: ementa no padrão",
+   "por": "Bruno",
+   "em": "2026-12-01",
+   "origem": "Correção do Bruno sobre a minuta do colega (v1), 01/12/2026: Ementa, item 2: \"A discussão consiste em:\".",
    "paragrafos": {
     "relatorio": 7,
     "voto": 18,

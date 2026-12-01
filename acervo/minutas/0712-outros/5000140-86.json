@@ -5,8 +5,8 @@
  "processo": "5000140-86.2026.4.03.6702",
  "sessao": "2026-12-07",
  "item": "123",
- "padrao": "",
- "origem": "Texto lido no editor do PJe ([Sessão] Aguardando a sessão) em 01/12/2026",
+ "padrao": "ApCiv 5000130-42.2026.4.03.6702 (26/10/2026) e ApCiv 5004846-89.2023.4.03.6000 (30/11/2026), Muta relator",
+ "origem": "Correção do Bruno sobre a minuta da Débora (v1), 01/12/2026: Voto: tirado o parágrafo do medicamento incorporado (e os precedentes de Fabry e imatinibe), que não se aplica a medicamento não incorporado; no lugar, o parágrafo do Muta sobre os requisitos do Tema 6/STF (ApCiv 5000130-42.2026, 26/10/2026). Ementa, item 2: \"A discussão consiste em:\".",
  "secoes": {
   "relatorio": [
    "Trata-se de apelação interposta em ação de fornecimento de medicamento oncológico.",
@@ -34,10 +34,7 @@
    "O risco de eventual adoção de tratamentos experimentais sem comprovada eficácia, com dispêndio de elevados recursos públicos em favor de poucos e em detrimento de outros tantos, motivou a fixação de parâmetros para a concessão judicial de medicamentos não incorporados às políticas públicas, primeiro pelo Superior Tribunal de Justiça, no Tema 106/STJ (REsp 1.657.156), e, depois, pelo Supremo Tribunal Federal, no julgamento conjunto dos Temas 6/STF (RE 566.471) e 1.234/STF (RE 1.366.243), concluído em setembro de 2024, que originou as Súmulas Vinculantes 60 e 61:",
    "Súmula Vinculante 60: “O pedido e a análise administrativos de fármacos na rede pública de saúde, a judicialização do caso, bem ainda seus desdobramentos (administrativos e jurisdicionais), devem observar os termos dos 3 (três) acordos interfederativos (e seus fluxos) homologados pelo Supremo Tribunal Federal, em governança judicial colaborativa, no tema 1.234 da sistemática da repercussão geral RE 1.366.243.”",
    "Súmula Vinculante 61: “A concessão judicial de medicamento registrado na ANVISA, mas não incorporado às listas de dispensação do Sistema Único de Saúde, deve observar as teses firmadas no julgamento do Tema 6 da Repercussão Geral (RE 566.471).”",
-   "Como se observa, os requisitos cumulativos e excepcionais do Tema 6/STF, assim como os do Tema 106/STJ, destinam-se a medicamentos não incorporados às listas de dispensação do SUS. Quando a tecnologia integra a política pública, a controvérsia não envolve concessão excepcional, mas efetivação de tratamento já incorporado, e cabe aferir o enquadramento do paciente nos critérios do respectivo protocolo clínico, sem prejuízo das regras de custeio e ressarcimento fixadas no Tema 1.234/STF. A propósito, a própria incorporação pressupõe avaliação administrativa de eficácia, segurança, efetividade e custo-efetividade da tecnologia, conduzida pela CONITEC (artigo 19-Q, § 2º, da Lei 8.080/1990), o que dispensa nova demonstração judicial de tais aspectos.",
-   "Neste sentido, os seguintes precedentes da Corte e desta Turma Regional:",
-   "ApCiv 5001234-50.2023.4.03.6128, Rel. Des. Fed. SOUZA RIBEIRO, DJe 21/07/2026: “DIREITO CONSTITUCIONAL E ADMINISTRATIVO. APELAÇÃO. FORNECIMENTO DE MEDICAMENTO. DOENÇA DE FABRY. ALFAGALSIDASE (REPLAGAL). MEDICAMENTO REGISTRADO NA ANVISA E POSTERIORMENTE AO AJUIZAMENTO DA AÇÃO INCORPORADO AO SUS. JUÍZO DE RETRATAÇÃO. TEMAS 6 E 1234 DO STF. INAPLICABILIDADE DO TEMA 6 A MEDICAMENTO INCORPORADO. MANUTENÇÃO DO ACÓRDÃO. JUÍZO NEGATIVO DE RETRATAÇÃO. [...] No caso concreto, embora não estivesse incorporado ao SUS no momento do ajuizamento da ação, o medicamento alfagalsidase foi posteriormente incorporado ao sistema público de saúde, por meio da Portaria SECTICS/MS nº 26/2023, com ulterior regulamentação pelo Protocolo Clínico e Diretrizes Terapêuticas da Doença de Fabry aprovado pela Portaria Conjunta SAES/SECTICS nº 2/2025. A incorporação do medicamento ao SUS afasta a incidência material das teses do Tema 6, pois estas se aplicam exclusivamente a medicamentos não incorporados às políticas públicas de saúde, e a própria incorporação pela CONITEC pressupõe análise de segurança, eficácia e custo-efetividade, o que afasta a incidência das exigências destinadas a medicamentos não incorporados. [...] A incorporação posterior do medicamento ao SUS não afasta o interesse processual nem impede o cumprimento judicial da obrigação de fornecimento. Quanto ao custeio, o medicamento postulado integra o Grupo 1A do Componente Especializado da Assistência Farmacêutica, cuja aquisição é centralizada pelo Ministério da Saúde, competindo aos Estados apenas a logística de distribuição e dispensação. [...]”",
-   "ApCiv 0002095-98.2015.4.03.6000, Rel. Des. Fed. JEAN MARCOS, julgado em 17/10/2026: “DIREITO CONSTITUCIONAL, ADMINISTRATIVO E PROCESSUAL CIVIL. APELAÇÕES CÍVEIS. DIREITO À SAÚDE. FORNECIMENTO DE MEDICAMENTO ONCOLÓGICO. MESILATO DE IMATINIBE. TUMOR ESTROMAL GASTROINTESTINAL – GIST. MEDICAMENTO INCORPORADO AO SUS. PREENCHIMENTO DOS CRITÉRIOS DO PROTOCOLO CLÍNICO E DIRETRIZES TERAPÊUTICAS. INAPLICABILIDADE DO REGIME EXCEPCIONAL DO TEMA 6/STF E DO TEMA 106/STJ. RESPONSABILIDADE SOLIDÁRIA DOS ENTES FEDERATIVOS. RESSARCIMENTO INTERFEDERATIVO. TEMA 1.234/STF. [...] O mesilato de imatinibe integra a política pública do SUS para tratamento do tumor do estroma gastrointestinal, de modo que a controvérsia não se submete ao regime excepcional destinado ao fornecimento judicial de medicamentos não incorporados, disciplinado pelo Tema 106/STJ e pelo Tema 6/STF. [...] A incorporação do medicamento ao SUS pressupõe avaliação administrativa de eficácia, segurança, efetividade e custo-efetividade, nos termos da Lei nº 8.080/1990, razão pela qual não se exige nova demonstração judicial de custo-efetividade da tecnologia para efetivação de tratamento já incorporado e clinicamente indicado. A disciplina do custeio e do ressarcimento entre os entes federativos não afasta a responsabilidade solidária perante a paciente, mas regula as relações financeiras internas entre os integrantes do SUS. [...]”",
+   "Como se observa, a concessão judicial de medicamento registrado na ANVISA e não incorporado às listas de dispensação do SUS submete-se às teses do Tema 6/STF (RE 566.471), por força da Súmula Vinculante 61, e aos acordos interfederativos homologados no Tema 1.234/STF (RE 1.366.243), na forma da Súmula Vinculante 60, que condicionam o fornecimento à comprovação cumulativa, a cargo do autor, da negativa administrativa, do vício ou da mora no exame da incorporação pela Conitec, da impossibilidade de substituição por fármaco das listas do SUS, da eficácia respaldada em evidências científicas de alto nível, da imprescindibilidade clínica e da incapacidade financeira.",
    "Na espécie, discute-se o fornecimento do medicamento Trastuzumabe Deruxtecana (Enhertu®), prescrito à autora para tratamento de neoplasia maligna de mama metastática, com baixa expressão da proteína HER2 (HER2-low), diante da ausência de disponibilização do fármaco pelo SUS.",
    "Examinando o conjunto probatório, verifica-se que os relatórios médicos e exames dos autos indicam que a autora foi diagnosticada com carcinoma mamário invasivo à esquerda, grau 3, tendo sido submetida a mastectomia em 09/02/2022, quimioterapia adjuvante (AC + paclitaxel), radioterapia e hormonioterapia com letrozol. Em agosto/2025, apresentou recidiva metastática com comprometimento pleural, pulmonar, hepático, linfonodal e adrenal, confirmando-se em biópsia pleural de setembro/2025 o perfil HER2-low (escore 1+), iniciando-se tratamento com fulvestranto e ribociclibe, com progressão hepática e pleural documentada em PET/CT de 20/12/2025. Instituído em janeiro/2026 o esquema quimioterápico paliativo com gemcitabina associada a carboplatina, registrou-se nova progressão clínica em avaliação de 26/03/2026, circunstâncias que fundamentaram a prescrição do trastuzumabe deruxtecana, na dosagem de 300 mg, por via endovenosa, a cada 21 dias (ID 392352822, f. 1/4, 12/16 e 36/37; ID 392352829, f. 3/7).",
    "A negativa administrativa foi comprovada pelo Ofício 15/2026, de 11/02/2026, no qual a Secretaria Municipal de Saúde de Deodápolis/MS informou a indisponibilidade do medicamento em razão da ausência de incorporação às políticas públicas de saúde, bem como pela resposta negativa estadual de 17/03/2026 (ID 392352822, f. 46 e 51/54).",
@@ -76,7 +73,7 @@
    "I. Caso em exame",
    "1. Apelação da União à sentença que julgou procedente o pedido de fornecimento de trastuzumabe deruxtecana (Enhertu®), na dosagem de 300 mg, por via endovenosa, a cada 21 dias, para tratamento de neoplasia maligna de mama metastática HER2-low, enquanto perdurar a necessidade clínica. A União alegou cerceamento de defesa, ausência de interesse processual e não preenchimento dos requisitos estabelecidos nos Temas 6 e 1.234/STF, requerendo, subsidiariamente, a adequação das medidas de contracautela e dos parâmetros de aquisição do medicamento, além da redução dos honorários advocatícios.",
    "II. Questão em discussão",
-   "2. A discussão consiste em definir se: (i) houve cerceamento de defesa pelo indeferimento da perícia médica; (ii) o acompanhamento da autora em unidade habilitada como UNACON afasta o interesse processual; (iii) estão preenchidos os requisitos para fornecimento excepcional do medicamento não incorporado ao SUS; (iv) cabe a adequação das contracautelas e dos parâmetros de aquisição judicial do fármaco; e (v) comportam redução os honorários advocatícios fixados por apreciação equitativa.",
+   "2. A discussão consiste em: (i) se houve cerceamento de defesa pelo indeferimento da perícia médica; (ii) se o acompanhamento da autora em unidade habilitada como UNACON afasta o interesse processual; (iii) se estão preenchidos os requisitos para fornecimento excepcional do medicamento não incorporado ao SUS; (iv) se cabe a adequação das contracautelas e dos parâmetros de aquisição judicial do fármaco; e (v) se comportam redução os honorários advocatícios fixados por apreciação equitativa.",
    "III. Razões de decidir",
    "3. Prejudicado o pedido de atribuição de efeito suspensivo diante do julgamento da apelação.",
    "4. Descabe a alegação de cerceamento de defesa, pois a documentação clínica e a avaliação técnica do NATJUS fornecem elementos suficientes à resolução da controvérsia, cabível o indeferimento da prova pericial, nos termos do artigo 370 do CPC. A insurgência quanto à suficiência das provas para demonstrar a impossibilidade de substituição terapêutica constitui matéria de mérito. O acompanhamento da autora em unidade habilitada como UNACON, com financiamento da assistência oncológica mediante APAC, não afasta o interesse processual quanto ao fornecimento de medicamento não disponibilizado administrativamente, tampouco a responsabilidade da União pelo custeio do tratamento postulado, observadas as regras de repartição de competências estabelecidas nos Temas 793 e 1.234/STF.",
@@ -97,8 +94,8 @@
   ],
   "acordao": []
  },
- "vigente": "v1",
- "rotulo": "Minuta do colega no PJe em 01/12/2026",
+ "vigente": "v2",
+ "rotulo": "Correção: requisitos do Tema 6 pelo texto do Muta e ementa no padrão",
  "registrado_por": "Bruno",
  "atualizado_em": "2026-12-01",
  "edicoes_na_versao": 0,
@@ -112,6 +109,19 @@
    "paragrafos": {
     "relatorio": 5,
     "voto": 54,
+    "ementa": 22,
+    "acordao": 0
+   }
+  },
+  {
+   "id": "v2",
+   "rotulo": "Correção: requisitos do Tema 6 pelo texto do Muta e ementa no padrão",
+   "por": "Bruno",
+   "em": "2026-12-01",
+   "origem": "Correção do Bruno sobre a minuta da Débora (v1), 01/12/2026: Voto: tirado o parágrafo do medicamento incorporado (e os precedentes de Fabry e imatinibe), que não se aplica a medicamento não incorporado; no lugar, o parágrafo do Muta sobre os requisitos do Tema 6/STF (ApCiv 5000130-42.2026, 26/10/2026). Ementa, item 2: \"A discussão consiste em:\".",
+   "paragrafos": {
+    "relatorio": 5,
+    "voto": 51,
     "ementa": 22,
     "acordao": 0
    }
