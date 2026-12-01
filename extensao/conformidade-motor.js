@@ -534,11 +534,16 @@ function analisar(paragrafos, ctx) {
 /* ---------- 0.78 · a conformidade da aba Minuta: só o texto da minuta, em cinco blocos e uma nota ----------
    Fica de fora o que depende da ficha ou do prontuário (IDʼs fora do prontuário, MPF, questões, honorários
    registrados), a conferência cruzada com a ficha, a frase longa e o ID ausente da cronologia lida. */
+/* cabeçalho da ementa: o trecho até o primeiro ponto em caixa alta (mesma régua do MAN-CMT-032: hífen, dois-pontos, travessão e números valem) */
+function cabecalhoCaixaAlta(t) {
+  var c = String(t || '').split(/\.(\s|$)/)[0], letras = c.replace(/[^A-Za-zÀ-ÿ]/g, ''), maius = c.replace(/[^A-ZÀ-Ý]/g, '');
+  return letras.length >= 6 && maius.length / letras.length >= 0.85;
+}
 var ELEM = {
   /* no acórdão, cada elemento é procurado na sua parte (título da parte: o mesmo reconhecimento de partes(), com voto-vista) */
   acordao: [['Relatório', 'relatorio'], ['“É o relatório.”', /^É o relatório\.$/, 'relatorio'], ['Voto', 'voto'], ['“Senhores Desembargadores,”', /Senhores Desembargadores,/, 'voto'],
     ['“Ante o exposto,” no dispositivo', /^Ante o exposto,/, 'voto'], ['“É como voto.”', /^É como voto\.$/, 'voto'], ['Ementa', 'ementa'],
-    ['Cabeçalho da ementa em caixa alta', /^[A-ZÁÉÍÓÚÂÊÔÃÕÇ][A-ZÁÉÍÓÚÂÊÔÃÕÇ ,]{6,}\./, 'ementa'], ['I. Caso em exame', /^I\.\s*Caso em exame/i, 'ementa'], ['II. Questão em discussão', /^II\.\s*Quest[ãa]o em discuss[ãa]o/i, 'ementa'],
+    ['Cabeçalho da ementa em caixa alta', cabecalhoCaixaAlta, 'ementa'], ['I. Caso em exame', /^I\.\s*Caso em exame/i, 'ementa'], ['II. Questão em discussão', /^II\.\s*Quest[ãa]o em discuss[ãa]o/i, 'ementa'],
     ['III. Razões de decidir', /^III\.\s*Raz[õo]es de decidir/i, 'ementa'], ['IV. Dispositivo', /^IV\.\s*Dispositivo/i, 'ementa']],
   decisao: [['“Vistos.”', /^Vistos\.?$/], ['“Trata-se de …”', /^Trata-se de /], ['“Ante o exposto,” no dispositivo', /^Ante o exposto,/], ['“Publique-se. Intime-se.”', /^(Publique-se\.\s*)?Intimem?-se\./]],
   despacho: [['“Vistos.”', /^Vistos\.?$/], ['“Intime-se.”', /Intimem?-se\./]]
@@ -565,7 +570,7 @@ function enxuto(paragrafos, ctx) {
   var L = ELEM[r.peca] || [], elementos = L.map(function (e) {
     if (typeof e[1] === 'string') return { nome: e[0], ok: PP.titulos[e[1]] != null };
     var onde = e[2] ? PP[e[2]].map(function (p) { return p.t; }) : ps;
-    return { nome: e[0], ok: onde.some(function (t) { return e[1].test(t); }) };
+    return { nome: e[0], ok: onde.some(function (t) { return typeof e[1] === 'function' ? e[1](t) : e[1].test(t); }) };
   });
   /* sem a ementa inteira, um ponto só (e não um por seção) */
   var semEmenta = r.peca === 'acordao' && !(r.partes && r.partes.ementa) && elementos.some(function (e) { return e.nome === 'Ementa' && !e.ok; });

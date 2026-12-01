@@ -97,6 +97,11 @@ test('revisão: elementos procurados na parte certa; voto-vista é voto', () => 
   assert.ok(semDisp.blocos[0].itens.some(x => /Ante o exposto/.test(x.msg)), JSON.stringify(semDisp.elementos));
   const vista = M.enxuto(['RELATÓRIO', 'Trata-se de apelação.', 'É o relatório.', 'VOTO-VISTA', 'Senhores Desembargadores, peço vênia.', 'Ante o exposto, nego provimento à apelação.', 'É como voto.'], {});
   assert.ok(vista.elementos.find(e => e.nome === 'Voto').ok, 'VOTO-VISTA conta como Voto');
+  /* cabeçalho da ementa com hífen, dois-pontos ou números continua em caixa alta */
+  const cab = c => M.enxuto(['RELATÓRIO', 'Trata-se de apelação.', 'É o relatório.', 'VOTO', 'Senhores Desembargadores,', 'Ante o exposto, nego provimento.', 'É como voto.', 'EMENTA', c, 'I. Caso em exame', 'II. Questão em discussão', 'III. Razões de decidir', 'IV. Dispositivo'], {}).elementos.find(e => /Cabeçalho/.test(e.nome)).ok;
+  assert.ok(cab('PREVIDENCIÁRIO - APOSENTADORIA POR IDADE. APELAÇÃO DESPROVIDA.'));
+  assert.ok(cab('DIREITO TRIBUTÁRIO: IRPJ. LEI 9.430/96. APELAÇÃO DESPROVIDA.'));
+  assert.ok(!cab('Direito previdenciário. Aposentadoria por idade.'));
 });
 
 test('revisão: troca que muda o gênero fica só com Ir ao trecho', () => {
