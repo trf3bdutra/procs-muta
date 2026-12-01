@@ -1,0 +1,60 @@
+{
+ "schema": "gabcmt.minuta",
+ "versao": "1",
+ "lote": "2886",
+ "processo": "0003720-27.2002.4.03.6000",
+ "sessao": "2026-12-07",
+ "item": "84",
+ "padrao": "",
+ "origem": "01/12/2026: frase de abertura do mérito com o texto literal do Muta (AI 5034588-49.2025, 14/04/2026). A tese (base de cálculo dos honorários fixada no título, adequação de ofício) não tem acórdão recente do Muta: sem paradigma; o voto transcreve julgados do próprio Muta de 2022-2023 (AI 5020269-81, AI 5031383-17, ApCiv 0004047-04).",
+ "versao_id": "v3",
+ "rotulo": "Abertura literal do Muta · sem paradigma na tese (01/12/2026)",
+ "registrado_por": "Claude",
+ "registrado_em": "2026-12-01",
+ "secoes": {
+  "relatorio": [
+   "Trata-se de apelação à sentença (fls. 1872/1917 dos autos físicos digitalizados) que, em embargos à execução opostos pelo INSS à execução do título judicial formado na ação ordinária 0003539-07.1994.4.03.6000 e na ação cautelar 94.0001691-3, relativas ao reajuste de 28,86%, julgou parcialmente procedentes os embargos e, no que interessa ao recurso, reconheceu, de ofício, excesso na execução dos honorários advocatícios promovida pelo advogado Edson Pereira Campos, por terem sido calculados sobre o crédito de cada exequente, e não sobre o valor da causa, como fixado no título, apurando crédito de R$ 20,73 (5% e 10% sobre o valor da causa de CR$ 41.000,00, convertido e atualizado para abril de 2002, em R$ 138,24), condenando o embargado em verba honorária de 10% sobre a diferença entre o valor executado a título de honorários e o admitido pelo INSS, e determinando a formação de apenso para que o INSS requeira o que de direito, com vistas à recomposição do erário.",
+   "Os embargos de declaração do apelante foram rejeitados (ID 221950395), assentando o Juízo que a alegação de prescrição, deduzida após os embargos de declaração, era intempestiva e alheia ao objeto da causa, pois a repetição dos valores recebidos a maior foi relegada ao apenso.",
+   "Apelou Edson Pereira Campos (ID 221950398), alegando, em suma, que: (1) em prejudicial de mérito, prescreveu a pretensão do INSS de reaver os honorários supostamente pagos a maior, matéria que pode ser alegada em qualquer grau de jurisdição (artigo 193 do Código Civil); (2) a sentença é extra petita, pois o INSS não impugnou os honorários nos embargos e com eles concordou, tendo o Juízo agido de ofício em seu lugar, com ofensa aos artigos 2º, 7º, 141, 490 e 492 do CPC e ao artigo 5º, LV, da CF; (3) o valor da causa da ação principal foi meramente estimativo, de modo que os honorários devem incidir sobre o proveito econômico obtido, nos termos dos artigos 20, § 3º, do CPC/1973 e 85, § 2º, do CPC, e da Súmula Vinculante 47; e (4) a fixação em R$ 20,73 é irrisória e ofende a dignidade da advocacia, requerendo a condenação do INSS em honorários de 20% sobre o excesso reconhecido.",
+   "Houve contrarrazões pelo INSS (ID 221950405), sustentando que o título fixou a verba honorária sobre o valor da causa e que a pretensão do apelante afronta a coisa julgada.",
+   "É o relatório."
+  ],
+  "voto": [
+   "O Desembargador Federal Carlos Muta (Relator):",
+   "Senhores Desembargadores, o recurso restringe-se aos honorários advocatícios executados pelo apelante, transitada em julgado a sentença quanto aos demais capítulos (ID 221950409 e 221950410).",
+   "A alegação de prescrição, deduzida como prejudicial, não comporta acolhida. A sentença não condenou o apelante a restituir valores, limitando-se a definir, nos embargos à execução opostos em 2002, o crédito de honorários compatível com o título executivo judicial, e a pretensão de repetição do que foi requisitado a maior foi expressamente relegada ao apenso, onde o INSS deverá requerer o que entender de direito. A prescrição de tal pretensão, ainda não deduzida, não é objeto destes autos e deverá, se for o caso, ser examinada naquela sede, sob pena de supressão de instância.",
+   "Tampouco há julgamento extra petita. A observância da coisa julgada na execução é matéria de ordem pública, que não interessa exclusivamente às partes, mas igualmente ao Juízo, a quem cabe definir o valor que reflete o título executivo judicial, ainda que diverso do apresentado ou admitido pelas partes. A concordância do INSS com cálculo em desacordo com o título não vincula o Juízo, nem converte em devido o que a coisa julgada não assegurou, tanto mais diante da indisponibilidade do interesse público.",
+   "Neste sentido, os precedentes desta Corte:",
+   "ApCiv 0004047-04.2015.4.03.6133, Rel. Des. Fed. CARLOS MUTA, DJEN de 23/02/2023: “DIREITO PROCESSUAL CIVIL. TRIBUTÁRIO. EMBARGOS À EXECUÇÃO. RECURSO CABÍVEL. APELAÇÃO. CONTADORIA JUDICIAL. PREVALÊNCIA DA FORÇA DA COISA JULGADA. JULGAMENTO EXTRA OU ULTRA PETITA NÃO CONFIGURADO. HONORÁRIOS ADVOCATÍCIOS. [...] 4. Improcede ainda a alegação de que o valor da execução deve ser limitado ao que requerido inicialmente pela autora, pois diante do princípio da coisa julgada, não cabe alterar o título judicial condenatório, em função do princípio da congruência ou adstrição, cabendo ao magistrado definir o valor que melhor reflete o título judicial. [...] 6. Apelação desprovida.”",
+   "AI 5031383-17.2022.4.03.0000, Rel. Des. Fed. CARLOS MUTA, Intimação via sistema de 13/06/2023: “DIREITO PROCESSUAL CIVIL. AGRAVO DE INSTRUMENTO. CUMPRIMENTO DE SENTENÇA. COISA JULGADA. CONTADORIA JUDICIAL. VALOR SUPERIOR AO REQUERIDO PELO CREDOR. INEXISTÊNCIA DE JULGAMENTO ULTRA PETITA. PROVIMENTO. 1. Na fase de cumprimento é vedada alteração da coisa julgada, inexistindo julgamento ultra petita se, apesar de pleiteado pelo credor valor menor, apurar a contadoria judicial o direito a valor maior, demonstrando o auxiliar do Juízo a observância estrita do título judicial condenatório. 2. Agravo de instrumento provido.”",
+   "AI 5020269-81.2022.4.03.0000, Rel. Des. Fed. CARLOS MUTA, Intimação via sistema de 12/10/2022: “DIREITO PROCESSUAL CIVIL. CUMPRIMENTO DE SENTENÇA. AUSÊNCIA DE IMPUGNAÇÃO COM A RESSALVA DE ENVIO DO CÁLCULO À CONTADORIA JUDICIAL PARA CONFERÊNCIA. TUTELA JUDICIAL À EXATA OBSERVÂNCIA DA COISA JULGADA NAS CIRCUNSTÂNCIAS ESPECÍFICAS DO CASO. PODER GERAL DE CAUTELA. 1. Embora intimada, a União não tenha impugnado o cálculo ofertado ao cumprimento do título judicial, requereu remessa dos autos à contadoria judicial para conferência, providência esta que, na especificidade do caso concreto, enseja acolhida, antes da expedição do precatório, a fim de tutelar corretamente a eficácia da coisa julgada, que não interessa exclusivamente às partes, mas igualmente ao Juízo. [...] 4. Agravo de instrumento provido.”",
+   "No mérito, o título executivo judicial fixou expressamente a verba honorária “no importe de cinco por cento sobre o valor da causa”, na ação cautelar, e “no importe de 10% sobre o valor da causa”, na ação principal, critério legítimo no regime do artigo 20, §§ 3º e 4º, do CPC/1973, vigente à época, e não impugnado pela parte no momento oportuno.",
+   "O cumprimento de sentença deve se dar nos exatos termos constantes do título executivo, não cabendo a sua modificação ou inovação, sob pena de violação à coisa julgada. Assim, nos termos do artigo 509, § 4º, do CPC (artigo 610 do CPC/1973), a base de cálculo fixada no título não pode ser substituída, na fase executiva, pelo valor da condenação ou do proveito econômico, ainda que o valor atribuído à causa tenha sido estimativo. Eventual inconformismo com o critério adotado deveria ter sido deduzido por recurso na fase de conhecimento.",
+   "Não socorre ao apelante a Súmula Vinculante 47, que trata da natureza alimentar dos honorários e da forma de sua requisição, sem disciplinar a base de cálculo, nem os precedentes sobre a fixação da verba pelo artigo 85, § 2º, do CPC, relativos à fase de conhecimento, e não à execução de título que já a definiu. Tampouco a alegação de valor irrisório autoriza a alteração da coisa julgada, garantida a atualização monetária do valor da causa desde o ajuizamento (Súmula 14/STJ), como feito na sentença.",
+   "Pela sucumbência recursal, cabe a condenação adicional do apelante (artigo 85, § 11, do CPC), no equivalente a 1%, a ser acrescido ao percentual fixado na sentença em favor dos procuradores do INSS.",
+   "Ante o exposto, nego provimento à apelação, com majoração da verba honorária.",
+   "É como voto."
+  ],
+  "ementa": [
+   "DIREITO PROCESSUAL CIVIL. EMBARGOS À EXECUÇÃO. REAJUSTE DE 28,86%. HONORÁRIOS ADVOCATÍCIOS FIXADOS SOBRE O VALOR DA CAUSA. COISA JULGADA. ADEQUAÇÃO DE OFÍCIO DA EXECUÇÃO AO TÍTULO. JULGAMENTO EXTRA PETITA NÃO CONFIGURADO. PRESCRIÇÃO DA REPETIÇÃO ESTRANHA À CAUSA. APELAÇÃO DESPROVIDA.",
+   "I. CASO EM EXAME",
+   "1. Em embargos à execução de título relativo ao reajuste de 28,86%, a sentença reconheceu, de ofício, excesso na execução de honorários calculados sobre o crédito dos exequentes, e não sobre o valor da causa, como fixado no título.",
+   "II. QUESTÃO EM DISCUSSÃO",
+   "2. Há três questões em discussão: (i) saber se cabe examinar a prescrição da pretensão de repetição; (ii) saber se a adequação de ofício configura julgamento extra petita; e (iii) saber se cabe alterar a base de cálculo do título.",
+   "III. RAZÕES DE DECIDIR",
+   "3. A sentença apenas definiu o crédito compatível com o título, relegando a repetição dos valores requisitados a maior ao apenso, de modo que a prescrição de tal pretensão não é objeto destes autos.",
+   "4. A observância da coisa julgada na execução é matéria de ordem pública, cabendo ao Juízo definir o valor que reflete o título, ainda que diverso do admitido pelas partes, sem julgamento extra petita.",
+   "5. A concordância do INSS com cálculo em desacordo com o título não vincula o Juízo nem torna devido o que a coisa julgada não assegurou, diante da indisponibilidade do interesse público.",
+   "6. Fixados os honorários sobre o valor da causa, critério válido no CPC/1973, não cabe substituí-lo na execução pelo proveito econômico, sendo vedado modificar a sentença liquidanda (artigo 509, § 4º, do CPC).",
+   "7. A Súmula Vinculante 47 trata da natureza alimentar e da requisição dos honorários, e não de sua base de cálculo, e o valor reduzido não autoriza alterar a coisa julgada.",
+   "IV. DISPOSITIVO",
+   "8. Apelação desprovida, com honorários recursais de 1% em acréscimo ao fixado na origem.",
+   "__________",
+   "Dispositivos relevantes citados: CPC/1973, artigos 20, §§ 3º e 4º, e 610; CPC, artigos 85, §§ 2º e 11, 141, 492 e 509, § 4º; e Código Civil, artigo 193.",
+   "Jurisprudência relevante citada: STF, Súmula Vinculante 47; STJ, Súmula 14; TRF3, ApCiv 0004047-04.2015.4.03.6133, Rel. Des. Fed. CARLOS MUTA, DJEN 23/02/2023; TRF3, AI 5031383-17.2022.4.03.0000, Rel. Des. Fed. CARLOS MUTA, 13/06/2023; TRF3, AI 5020269-81.2022.4.03.0000, Rel. Des. Fed. CARLOS MUTA, 12/10/2022."
+  ],
+  "acordao": [
+   "Negou provimento à apelação."
+  ]
+ }
+}
