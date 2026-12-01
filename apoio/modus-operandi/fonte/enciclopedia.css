@@ -122,3 +122,6 @@ td .enc-lk{border:0;background:transparent;padding:0;font-weight:700;color:var(-
 #v-enc .enc-html label.req:has(input:checked) b{color:var(--good)}
 #v-enc .enc-html .alf-col h5{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--gold);margin:6px 0 2px}
 #v-enc .enc-html .alf-col>p{margin:0 0 6px;color:var(--mut);font-size:12.5px}
+
+#v-enc .layout.enc-full{grid-template-columns:minmax(0,1fr)}
+#v-enc .layout.enc-full #enc-aside{display:none}
