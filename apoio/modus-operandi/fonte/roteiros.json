@@ -231,7 +231,7 @@
      "pos": "Ementa e acórdão",
      "q": "Compatibilidade entre ficha, dispositivo, ementa e acórdão conferida?",
      "o": "Confrontar os quatro elementos: a Ficha/Prontuário registra a solução e os dados do caso; o dispositivo traduz a solução do voto; a ementa reproduz o caso, as questões, a ratio decidendi e o resultado do voto; o acórdão/proclamação espelha o dispositivo. Conferir resultado, extensão do provimento, comandos, honorários e consectários. A checagem automática de estrutura e alertas não substitui a revisão material.",
-     "f": "",
+     "f": "Ficha/Prontuário ↔ dispositivo do voto ↔ ementa ↔ acórdão/proclamação.",
      "fn": "Conformidade integrada do Gerador e do Corretor",
      "e": true
     },
