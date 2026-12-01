@@ -1431,7 +1431,7 @@ async function compararModelo(mx,Mo,Mi){
   try{
     const [FM,FI]=await Promise.all([foto('#mod',mx,'modelo',Mo.proc),foto(Mi.lote,mx,Mi.id,Mi.proc)]);
     const sm=FM.secoes||{},si=FI.secoes||{},todosMod=SECS.flatMap(([k])=>(sm[k]||[]).map(String)),todosMin=SECS.flatMap(([k])=>(si[k]||[]).map(String));
-    const refMod=trechos(todosMod),refMin=trechos(todosMin);let h='',pv=null;
+    const refMod=trechos([todosMod.join(' ')]),refMin=trechos([todosMin.join(' ')]);let h='',pv=null;
     SECS.forEach(([k,rt,ab])=>{
       const pm=(sm[k]||[]).map(String),pi=(si[k]||[]).map(String);if(!pm.length&&!pi.length)return;
       const R=literais(pi,refMod),Lm=literais(pm,refMin);if(k==='voto')pv=R.pct;

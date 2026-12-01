@@ -74,8 +74,16 @@ def planilha(linhas, arquivo, sessao):
     ws.conditional_formatting.add(f'U5:U{n}', CellIsRule(operator='equal', formula=['"Sim"'], fill=_fill(VERMELHO)))
     ws.conditional_formatting.add(f'N5:O{n}', CellIsRule(operator='equal', formula=['"Não"'], fill=_fill(AMARELO)))
     ws.conditional_formatting.add(f'H5:H{n}', CellIsRule(operator='notEqual', formula=['"Sim"'], fill=_fill(VERMELHO)))
+    # opções numa aba oculta: rótulos com vírgula ("No PJe, texto atual") não cabem numa lista escrita na validação
+    wl = wb.create_sheet('Listas')
+    wl.sheet_state = 'hidden'
+    listas = {}
+    for k, vals in enumerate((SITUACOES, ['Sim', 'Não'], ['Sim', 'Parcial', 'Não'], ['Aberta', 'Resolvida', 'Com o Relator', 'Descartada']), 1):
+        for r, v in enumerate(vals, 1):
+            wl.cell(r, k, v)
+        listas[tuple(vals)] = f"=Listas!${L(k)}$1:${L(k)}${len(vals)}"
     for rg, vals in ((f'R5:R{n}', SITUACOES), (f'U5:U{n}', ['Sim', 'Não']), (f'N5:O{n}', ['Sim', 'Não']), (f'H5:H{n}', ['Sim', 'Parcial', 'Não'])):
-        dv = DataValidation(type='list', formula1='"' + ','.join(vals) + '"', allow_blank=True)
+        dv = DataValidation(type='list', formula1=listas[tuple(vals)], allow_blank=True)
         ws.add_data_validation(dv)
         dv.add(rg)
     w2 = wb.create_sheet('Pendências')
@@ -90,7 +98,7 @@ def planilha(linhas, arquivo, sessao):
     for r in w2.iter_rows(min_row=2):
         for c in r:
             c.alignment = Alignment(vertical='top', wrap_text=c.column in (3, 6))
-    dv = DataValidation(type='list', formula1='"Aberta,Resolvida,Com o Relator,Descartada"')
+    dv = DataValidation(type='list', formula1=listas[('Aberta', 'Resolvida', 'Com o Relator', 'Descartada')])
     w2.add_data_validation(dv)
     dv.add(f'D2:D{w2.max_row}')
     w2.conditional_formatting.add(f'D2:D{w2.max_row}', CellIsRule(operator='equal', formula=['"Aberta"'], fill=_fill(AMARELO)))

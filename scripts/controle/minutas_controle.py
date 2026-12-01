@@ -88,9 +88,20 @@ def cobertura(paras, ref):
     return (round(100 * cov / tot) if tot else None), [t for _, t in trechos[:3]]
 
 
+def desachatar(t):
+    """Inteiro teor sem quebras de linha (parte da Base de Jurisprudência vem assim): recupera os títulos das partes
+    e quebra o texto em frases, para que a divisão e o lado a lado funcionem."""
+    t = re.sub(r'\s+(RELAT[ÓO]RIO|VOTO|EMENTA|AC[ÓO]RD[ÃA]O)\s+(?=[A-ZÀ-Ú0-9"“(])', r'\n\1\n', t)
+    t = re.sub(r'\s+(?=(?:[IVX]+\. [A-ZÀ-Ú]|\d{1,2}\. [A-ZÀ-Ú]))', '\n', t)
+    return re.sub(r'(?<=[a-zà-ú0-9)\]”"][.;:])\s+(?=[A-ZÀ-Ú“"])', '\n', t)
+
+
 def secoes_do_inteiro_teor(t):
     """Mesma divisão do Cortex (previa.html › fotoPub): RELATÓRIO / VOTO / EMENTA / ACÓRDÃO."""
-    ps = [p.strip() for p in re.split(r'\n+', t or '') if p.strip()]
+    t = t or ''
+    if t.count('\n') < 5 and len(t) > 2000:
+        t = desachatar(t)
+    ps = [p.strip() for p in re.split(r'\n+', t) if p.strip()]
 
     def ix(rx, de=0):
         for k in range(max(de, 0), len(ps)):
@@ -190,13 +201,15 @@ def main():
         linhas.append((i, arq, m, v, man, precs))
     textos = corpus(querem)
     for k, lst in textos.items():
-        melhor = max(lst, key=lambda x: (x['fonte'].startswith('Acórdão assinado'), x['data']))
+        partes = lambda x: sum(1 for v in x['secoes'].values() if v)
+        melhor = max(lst, key=lambda x: (x['fonte'].startswith('Acórdão assinado'), partes(x) >= 3, x['data']))
         gravar('acervo/controle/paradigmas/' + k + '.json', dict(melhor, schema='gabcmt.paradigma', fontes=[x['fonte'] for x in lst]))
     out = []
     for i, arq, m, v, man, precs in linhas:
         sec = v.get('secoes') or m.get('secoes') or {}
         do_rel = [c for c in precs if c in textos]
-        ref = shingles(t for c in do_rel for x in textos[c] for s in x['secoes'].values() for t in s)
+        # o texto inteiro de cada precedente, emendado: trechos que atravessam a divisão de parágrafos também contam
+        ref = shingles(' '.join(t for s in x['secoes'].values() for t in s) for c in do_rel for x in textos[c])
         voto, ementa = sec.get('voto') or [], sec.get('ementa') or []
         pv, tv = cobertura(voto[1:] if voto and voto[0].strip() == CAB else voto, ref) if ref and voto else (None, [])
         pe, te = cobertura(ementa, ref) if ref and ementa else (None, [])
@@ -221,12 +234,17 @@ def main():
             'pendencias': pend,
             'manual': man,
         })
+    # recorte por --servidor: as linhas dos outros minutantes (e o que se anotou nelas) continuam no arquivo
+    feitos = {o['processo'] for o in out}
+    out += [l for k, l in antes.items() if k not in feitos]
+    ordem = {str(i['item']): n for n, i in enumerate(ses['itens'])}
+    out.sort(key=lambda o: ordem.get(str(o['item']), 10 ** 6))
     gravar(saida, {'schema': 'gabcmt.controle-minutas', 'sessao': a.sessao, 'gerado_em': date.today().isoformat(),
                    'metodo': '%% literal: palavras da minuta em trechos de %d+ palavras iguais aos do precedente do Relator' % K, 'itens': out})
     print(saida, len(out), 'itens;', len(textos), 'paradigmas')
     if a.xlsx:
         from planilha_controle import planilha
-        planilha(out, a.xlsx, a.sessao)
+        planilha([o for o in out if not a.servidor or o.get('servidor') == a.servidor], a.xlsx, a.sessao)
 
 
 if __name__ == '__main__':
