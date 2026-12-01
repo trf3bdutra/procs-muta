@@ -294,13 +294,13 @@ details.dsec .pill{margin-left:auto}
 
 
 /* banco de trechos ao fim da Minuta-Matriz */
-body.dsk #x-banco{padding:8px 40px 56px}
+body.dsk #x-banco{padding:0 0 56px}
 body.dsk #x-banco .bk-h{border-top:2px solid #173f3d;padding:18px 0 14px}
 body.dsk #x-banco .bk-h .dkk{margin:0;font:500 10.5px "IBM Plex Mono",monospace;letter-spacing:.09em;color:#805b18}
 body.dsk #x-banco .bk-h h2{margin:6px 0 4px;font:700 28px/1.15 Inter,sans-serif;letter-spacing:-.02em;color:#173f3d}
 body.dsk #x-banco .bk-h p{margin:0;font-size:14px;color:#4f5a57;max-width:760px}
-body.dsk #x-banco #e-layout{border:1px solid #d8d3c6;border-radius:8px;background:#fff;overflow:hidden}
-@media (max-width:860px){body.dsk #x-banco{padding:8px 16px 40px}}
+body.dsk #x-banco #e-layout{border:0;border-radius:0;background:transparent;overflow:visible} /* Parágrafos com a mesma moldura de Modelos (sem caixa) */
+@media (max-width:860px){body.dsk #x-banco{padding:0 0 40px}}
 .dout2 button{grid-template-columns:24px minmax(0,1fr) minmax(0,44%)}.dout2 b{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.dout2 small{max-width:none}
 /* Diretrizes e Consulta dentro do Editorial: saem da barra do topo */
 .tab[data-v="dir"],.tab[data-v="consulta"]{display:none!important}

@@ -708,6 +708,8 @@ function rapNosTopicos(D){if(!D)return;[].forEach.call(D.querySelectorAll('.rap-
     b.innerHTML=inc?'<span class="rb-k">Atualizado em '+rapData(r.data)+'</span> '+esc(r.tipo||'')+(r.origem?' · '+esc(r.origem):'')
       :'<p class="rb-k">'+esc(r.tipo||'Novidade')+' · '+rapData(r.data)+' · pendente de incorporação</p><p>'+xFm(r.texto||'')+'</p>'+(r.origem?'<p class="rb-o">Origem: '+esc(r.origem)+'</p>':'');
     if(h&&h.parentNode===s)s.insertBefore(b,h.nextSibling);else s.insertBefore(b,s.firstChild);});
+  /* painel das peças: pendentes por capítulo no cartão da peça */
+  [].forEach.call(D.querySelectorAll('[data-pcnov]'),function(x){var c='mn-'+x.getAttribute('data-pcnov'),k=rapLista().filter(function(r){return r.situacao!=='incorporada'&&r.topico&&(r.topico===c||r.topico.indexOf(c+'-')===0);}).length;x.hidden=!k;x.textContent=k?k+' pendente'+(k>1?'s':''):'';x.title=k?k+' novidade'+(k>1?'s':'')+' a incorporar neste capítulo':'';});
   /* faixa no topo do manual: novas desde a última visita e pendentes, com a mais recente e atalho para a fila do painel */
   var fx=D.getElementById('rap-faixa');if(fx)fx.remove();
   var L=rapLista(),NV=rapNovos(),PD=L.filter(function(r){return r.situacao!=='incorporada';}),u=NV[0]||PD[0],doc=D.querySelector('.mn-doc');

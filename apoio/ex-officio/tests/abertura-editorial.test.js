@@ -114,3 +114,16 @@ test('Novidades: fila vertical que acompanha a rolagem e faixa no topo do manual
  assert.match(ed,/D\.__rapseg=1/);
  assert.match(ed,/R\.style\.transform='translateY\('/);
 });
+
+test('Diretrizes: painel das peças no alto da Parte I e sem a aba Padrões decisórios; Parágrafos sem caixa, como Modelos',()=>{
+  const fs=require('fs'),path=require('path'),R=p=>fs.readFileSync(path.join(__dirname,'..','..','..',p),'utf8');
+  const html=R('apoio/modus-operandi/modus-operandi.html');
+  const m=html.match(/<script type="application\/json" id="dir-manual">([\s\S]*?)<\/script>/);assert.ok(m);
+  const man=JSON.parse(m[1]);
+  assert.ok(man.indexOf('id="mn-pecas"')>=0&&man.indexOf('id="mn-pecas"')<man.indexOf('id="mn-estrutura"'),'painel antes do Acórdão');
+  for(const c of ['estrutura','monocratica','despacho'])assert.match(man,new RegExp('class="pc-card" data-pccap="'+c+'"'));
+  assert.doesNotMatch(man,/data-abab="padroes"/);
+  assert.doesNotMatch(man,/acesso restrito/);
+  const css=R('apoio/modus-operandi/fonte/editorial_d.css');
+  assert.doesNotMatch(css,/#x-banco #e-layout\{[^}]*overflow:hidden/,'overflow:hidden prende a coluna de filtros (sticky)');
+});
