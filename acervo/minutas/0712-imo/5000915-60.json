@@ -1,12 +1,12 @@
 {
   "schema": "gabcmt.minuta",
-  "versao": "4",
+  "versao": "5",
   "lote": "0712-imo",
   "processo": "5000915-60.2023.4.03.6006",
   "sessao": "2026-12-07",
   "item": "19",
   "origem": "01/12/2026 (v4, decisão do dutra \"defina 14 a 19 e fundamente devidamente\"): acrescidos ao voto e à ementa os trechos do Muta nas ApCiv 5006798-65.2021 e 5002087-95.2018 (CEF executora e fiscalizadora responde; falta de entrega no prazo é descumprimento também da CEF); dano moral de R$ 5.000,00 em todos.",
-  "atualizado_em": "2026-12-01",
+  "atualizado_em": "2026-12-01T16:53:06Z",
   "secoes": {
     "relatorio": [
       "Trata-se de apelação contra a sentença (ID 310207646) que julgou improcedentes os pedidos de indenização por lucros cessantes, devolução em dobro dos juros e encargos pagos no período do atraso e indenização por danos morais, formulados em razão do atraso na entrega de imóvel adquirido no Programa Minha Casa Minha Vida – Entidades, no Residencial Jardim Alvorada, em Jateí/MS, por reconhecer que o atraso decorreu de circunstâncias extraordinárias verificadas durante a construção. Condenou a parte autora ao pagamento de honorários advocatícios de 10% sobre o valor atualizado da causa, observada a gratuidade da justiça (artigo 98, § 3º, do CPC).",
@@ -42,7 +42,7 @@
       "I. Caso em exame",
       "1. Apelação contra sentença que julgou improcedentes os pedidos de lucros cessantes, devolução em dobro de juros e encargos e danos morais, decorrentes do atraso na entrega de imóvel adquirido no Programa Minha Casa Minha Vida – Entidades, por reconhecer circunstâncias extraordinárias na construção.",
       "II. Questão em discussão",
-      "2. Há três questões em discussão: (i) saber se as causas do atraso configuram caso fortuito ou força maior aptos a excluir a responsabilidade da CEF; (ii) saber se são devidos lucros cessantes e a devolução dos juros e encargos do período do atraso; e (iii) saber se o atraso gera dano moral indenizável.",
+      "2. A discussão consiste em saber: (i) se as causas do atraso configuram caso fortuito ou força maior aptos a excluir a responsabilidade da CEF; (ii) se são devidos lucros cessantes e a devolução dos juros e encargos do período do atraso; e (iii) se o atraso gera dano moral indenizável.",
       "III. Razões de decidir",
       "3. O recurso dirigido à Turma Recursal e denominado recurso inominado, interposto no prazo e com os requisitos da apelação em processo de procedimento comum, é recebido como apelação. Não se conhece do pedido de multa compensatória (Tema 971/STJ), por inovação recursal.",
       "4. Dificuldades na execução da obra, como rescisão com empreiteiro, escassez de mão de obra e de materiais, demora na ligação de energia e chuvas, inserem-se no risco da atividade de construção e constituem fortuito interno, que não exclui a responsabilidade pelo descumprimento do prazo de entrega.",
@@ -62,7 +62,7 @@
     ]
   },
   "versao_id": "v4",
-  "rotulo": "Fundamentação com texto do Muta (CEF executora e descumprimento) · 01/12/2026",
+  "rotulo": "Item 2 da ementa no padrão \"A discussão consiste em\"",
   "registrado_por": "Claude",
   "registrado_em": "2026-12-01",
   "pendencias": []
