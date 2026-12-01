@@ -1,0 +1,57 @@
+{
+ "schema": "gabcmt.minuta",
+ "versao": "1",
+ "lote": "0712-outros",
+ "processo": "5008870-42.2023.4.03.6201",
+ "sessao": "2026-12-07",
+ "item": "110",
+ "versao_id": "v1",
+ "rotulo": "Minuta do colega no PJe em 01/12/2026",
+ "registrado_por": "Bruno",
+ "registrado_em": "2026-12-01",
+ "origem": "Texto lido no editor do PJe ([Sessão] Aguardando a sessão) em 01/12/2026",
+ "padrao": "",
+ "secoes": {
+  "relatorio": [
+   "Trata-se de apelação interposta à sentença que indeferiu a petição inicial da ação de restituição de valores pagos à título de imposto de renda, e, , por consequência, extinguiu o feito sem resolução de mérito, sob o fundamento de que o autor não trouxe aos autos os documentos determinados pelo juízo e cuja ausência foi apontada na certidão de ID 377284394, os quais seriam indispensáveis à análise da questão litigiosa deduzida na inicial e da própria legitimidade ativa do autor para a ação (ID 377284402).",
+   "Apelou o autor (ID 377284404), sustentando, preliminarmente, que a sentença foi proferida contra as provas constantes dos autos, requerendo a declaração de nulidade da decisão. Quanto ao mérito, alegou que: (1) tinha direito à restituição dos valores pagos a maior a título de imposto de renda; e (2) o valor pago indevidamente perfazia o montante de R$ 53.309,07.",
+   "Houve contrarrazões (ID 377284407).",
+   "A Procuradoria Regional da República opinou pelo regular prosseguimento do feito (ID 382225219).",
+   "É o relatório."
+  ],
+  "voto": [
+   "O Desembargador Federal Carlos Muta (Relator):",
+   "Senhores Desembargadores, a controvérsia recursal exige, inicialmente, verificar se era cabível o indeferimento da inicial por ausência dos documentos apontados na sentença.",
+   "Nos termos dos artigos 319 e 320 do CPC, a petição inicial deve conter os elementos de qualificação das partes e ser instruída com os documentos indispensáveis à propositura da ação. Constatada irregularidade capaz de dificultar o julgamento do mérito, cabe ao juiz determinar sua correção, indicando precisamente o que deve ser emendado ou completado, na forma do artigo 321 do mesmo Código.",
+   "A certidão lavrada pela secretaria (ID 377284394) registrou a existência de procuração assinada, mas apontou a ausência de documento de identidade com foto, número de CPF e comprovante de endereço. Em seguida, o Juízo de origem determinou a juntada dos documentos indicados e a comprovação do recolhimento das custas iniciais (ID 377284397).",
+   "Devidamente intimado, o autor juntou o comprovante do pagamento das custas processuais, sem anexar os demais documentos indicados no referido despacho (ID 377284398).",
+   "O Juízo de origem concluiu que a determinação não fora integralmente cumprida e que a falta daqueles documentos impedia, inclusive, a análise da legitimidade do autor, indeferindo a petição inicial e extinguindo a ação sem resolução de mérito (ID 377284402).",
+   "Os elementos disponíveis, entretanto, não sustentam essa conclusão.",
+   "Constata-se que o autor, ao ajuizar a ação, anexou à petição inicial cópia de sua carteira da Ordem dos Advogados do Brasil, documento pessoal dotado de fé pública, capaz de comprovar sua identidade e qualificação, visto que nele constam sua foto e os números do RG e do CPF (ID 377284322)",
+   "Além disso, quanto ao endereço, a indicação feita na petição inicial e na procuração não se confunde com a apresentação de comprovante autônomo. Ainda assim, a falta desse comprovante, por si só, não autoriza a extinção da demanda sem que se demonstre sua necessidade concreta para a regular identificação da parte ou para o processamento da causa, consideradas as informações já constantes dos autos.",
+   "Em casos que tais, assim tem decidido a Corte:",
+   "ApCiv 5357414-45.2020.4.03.9999, Rel. Des. Fed. GILBERTO JORDAN, DJe em 30/03/2021: \"DIREITO PREVIDENCIÁRIO. BENEFÍCIO DE APOSENTADORIA POR IDADE. INÉPCIA DA INICIAL. NÃO CONFIGURADA. NULIDADE DA SENTENÇA. A parte autora indicou o seu domicílio na inicial, não havendo necessidade de promover a juntada de comprovante de residência. A ausência de comprovante de residência não configura inépcia da inicial. Apelação provida para anular a sentença.\"",
+   "Desse modo, a determinação de emenda não se dirigiu à correção de vício processual efetivo e indispensável ao desenvolvimento válido da demanda, mas à apresentação de documentos cuja ausência não impedia a compreensão da controvérsia, a formação da relação processual ou o exercício do contraditório.",
+   "A extinção do processo nessas circunstâncias contraria o artigo 321 do CPC e os princípios da cooperação processual, da primazia da resolução do mérito e da instrumentalidade das formas, além de representar formalismo excessivo incompatível com a garantia de acesso à Justiça.",
+   "Ante o exposto, dou provimento à apelação para reformar a sentença e determinar o retorno dos autos à origem para regular prosseguimento da ação.",
+   "É como voto."
+  ],
+  "ementa": [
+   "DIREITO PROCESSUAL CIVIL E TRIBUTÁRIO. APELAÇÃO CÍVEL. AÇÃO DE RESTITUIÇÃO DE IMPOSTO DE RENDA. INDEFERIMENTO DA PETIÇÃO INICIAL. AUSÊNCIA DE DOCUMENTOS. EXTINÇÃO SEM RESOLUÇÃO DO MÉRITO. RECURSO PROVIDO.",
+   "I. Caso em exame",
+   "1. Apelação contra sentença que indeferiu a petição inicial de ação de restituição de valores pagos a título de imposto de renda e extinguiu o processo sem resolução do mérito, por falta de juntada de documento de identidade, número de CPF e comprovante de endereço.",
+   "II. Questão em discussão",
+   "2. A questão em discussão consiste em verificar se a falta dos documentos indicados pelo juízo justificava o indeferimento da petição inicial, considerada a documentação já apresentada e as informações constantes dos autos.",
+   "III. Razões de decidir",
+   "3. O autor apresentou carteira da Ordem dos Advogados do Brasil com fotografia e números do RG e do CPF, documento apto a comprovar sua identidade e qualificação.",
+   "4. A ausência de comprovante autônomo de endereço não justifica, por si só, a extinção do processo, quando o juízo não demonstra sua necessidade concreta para a identificação da parte ou o processamento da causa.",
+   "5. A extinção, nessas circunstâncias, contraria o artigo 321 do CPC e os princípios da cooperação processual, da primazia da resolução do mérito e da instrumentalidade das formas.",
+   "IV. Dispositivo",
+   "6. Apelação provida para reformar a sentença e determinar o retorno dos autos à origem para regular prosseguimento.",
+   "___________",
+   "Dispositivos relevantes citados: CPC, artigos 319, 320 e 321.",
+   "Jurisprudência relevante citada: TRF3, ApCiv 5357414-45.2020.4.03.9999, Rel. Des. Fed. GILBERTO JORDAN, DJe 30/03/2021."
+  ],
+  "acordao": []
+ }
+}
