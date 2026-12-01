@@ -96,4 +96,21 @@ test('fixação recente da Ementa aparece nas Entradas rápidas como incorporada
  assert.ok(e);assert.equal(e.situacao,'incorporada');assert.match(e.destino,/Diretrizes.*Ementa/);assert.match(e.texto,/Ficha\/Prontuário.*dispositivo.*ementa.*acórdão\/proclamação/);
  assert.match(read('apoio/modus-operandi/fonte/ementario.js'),/filtro:'todas'/);
 });
-
+test('Novidades e definições: entrada ligada ao tópico, caixa no tópico e indicador de novas',()=>{
+ const js=read('apoio/modus-operandi/fonte/ementario.js'),ed=read('apoio/modus-operandi/fonte/editorial_d.js');
+ const e=JSON.parse(read('apoio/diretrizes-rapidas.json')).registros.find(x=>x.id==='rap-20261126-ementa-conformidade');
+ assert.equal(e.topico,'mn-estrutura-2');
+ assert.match(js,/var RAP_TIPOS=\['Nova definição','Mudança de padrão','Novo paradigma','Correção do Relator','Aviso'\];/);
+ assert.match(js,/function rapNosTopicos\(D\)/);
+ assert.match(js,/function rapIndicador\(\)/);
+ assert.match(js,/topico:RAP\.top\|\|''/);
+ assert.match(ed,/rapNosTopicos\(D\)/);
+ assert.match(ed,/if\(e\.target\.matches\('\[data-raptop\]'\)\)RAP\.top=e\.target\.value;/);
+});
+test('Novidades: fila vertical que acompanha a rolagem e faixa no topo do manual',()=>{
+ const js=read('apoio/modus-operandi/fonte/ementario.js'),ed=read('apoio/modus-operandi/fonte/editorial_d.js');
+ assert.match(js,/fx\.id='rap-faixa'/);
+ assert.match(js,/data-rapver/);
+ assert.match(ed,/D\.__rapseg=1/);
+ assert.match(ed,/R\.style\.transform='translateY\('/);
+});
