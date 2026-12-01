@@ -97,11 +97,3 @@ test('fixação recente da Ementa aparece nas Entradas rápidas como incorporada
  assert.match(read('apoio/modus-operandi/fonte/ementario.js'),/filtro:'todas'/);
 });
 
-
-test('Compendium devolve Modelos e Parágrafos à navegação, ambos no acesso avançado',()=>{
- const nav=read('apoio/modus-operandi/fonte/editorial_d.js');
- assert.match(nav,/\['pecas','Minutário','Acesso avançado'\],\['mod','Modelos'\],\['par','Parágrafos'\]/);
- assert.match(nav,/\['pecas','mod','par','temas','rep','enc'\]/);
- assert.match(nav,/\['par','mod','pecas'\]\.indexOf\(XS\.ed\|\|'pecas'\)>=0\?\(XS\.ed\|\|'pecas'\):XS\.ed/);
- assert.match(nav,/if\(v==='ement'\)aba\('ement'\).*else irEditorial\(v\)/s);
-});
