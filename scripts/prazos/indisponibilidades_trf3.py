@@ -121,6 +121,8 @@ def certidao(dados, ambiente, links):
     if m: abr = limpa(m.group(1))
     r = {'de': de, 'ate': ate or de, 'graus': graus(a), 'tipo': 'Portaria' if any(re.search('portaria', l.get('rotulo', ''), re.I) for l in links) else 'Certidão',
          'abrangencia': abr, 'restrita': bool(re.search(r'somente|apenas|subse', abr, re.I)), 'links': links, 'texto': d + ' | ' + a}
+    # ressalva de matéria ("exceto competência exclusiva criminal"): vale para os demais processos, com aviso na calculadora
+    if re.search(r'\bexceto\b|\bsalvo\b|ressalvad', abr, re.I): r['excecao'] = abr
     if re.search(r'/\d{3}\b', d) and not re.search(r'/\d{4}\b', d): r['duvida'] = 'ano incompleto no site; tirado do nome do PDF'
     return r
 

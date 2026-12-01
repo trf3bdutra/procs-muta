@@ -80,7 +80,7 @@ function cobre(gs, grau) { gs = gs || []; return grau ? gs.indexOf(grau) >= 0 : 
 function certidaoDia(t, grau) {
   var L = base().certidoes || [], r = null;
   for (var i = 0; i < L.length; i++) { var c = L[i]; if (!(c.de <= t && t <= (c.ate || c.de))) continue;
-    var ap = !c.restrita && cobre(c.graus, grau); if (ap) return { aplica: true, c: c }; if (!r) r = { aplica: false, c: c }; }
+    var ap = !c.restrita && cobre(c.graus, grau); if (ap) return { aplica: true, c: c, excecao: c.excecao || '' }; if (!r) r = { aplica: false, c: c }; }
   return r;
 }
 /* quedas registradas no dia: minutos entre 6h e 23h, queda entre 23h e 24h e se prorroga (Res. CNJ 185/2013, art. 11) */
@@ -101,7 +101,8 @@ function termoInicial(o, E) {
   if (pub) return { publicacao: pub, como: 'publicação ou intimação informada' };
   if (disp) { var p = proxUtil(disp, E); return { publicacao: p, como: 'disponibilizado no DJEN em ' + br(disp) + ', publicado em ' + br(p) + ' (CPC, art. 224, § 2º)' }; }
   if (exp) { var tac = addD(exp, 10); if (motivo(tac, E) !== '') tac = proxUtil(tac, E);
-    if (ci && ci < tac) return { publicacao: ci, como: 'ciência no portal em ' + br(ci) + ' (enviada em ' + br(exp) + ')' };
+    if (ci && ci < tac) { var cu = motivo(ci, E) !== '' ? proxUtil(ci, E) : ci; /* consulta em dia não útil: considera-se feita no 1º dia útil seguinte (Lei 11.419, art. 5º, § 2º) */
+      return { publicacao: cu, como: 'ciência no portal em ' + br(ci) + (cu !== ci ? ', considerada em ' + br(cu) + ' (Lei 11.419, art. 5º, § 2º)' : '') + ' (enviada em ' + br(exp) + ')' }; }
     return { publicacao: tac, como: 'ciência tácita em ' + br(tac) + ', 10 dias corridos após o envio pelo portal em ' + br(exp) + ' (Lei 11.419, art. 5º, § 3º)' }; }
   return { publicacao: '', como: '' };
 }
@@ -124,7 +125,9 @@ function prazo(o, E) {
   var avisadas = {};
   function avisaCert(t, x) { if (avisadas[t]) return; avisadas[t] = 1; avisos.push(br(t) + ': ' + rotCert(x.c) + ' que não se aplica automaticamente' + (x.c.restrita ? ' (abrangência restrita)' : grau ? ' (outro grau)' : ' (informe o grau do protocolo)') + '. Se alcançar o processo, informe o dia em Suspensões.'); }
   /* dia sem contagem por certidão de suspensão do TRF3 (entra como motivo, no mesmo lugar dos feriados) */
-  function motivoT(t) { var r = motivo(t, E, extra); if (r !== '') return r; var c = certidaoDia(t, grau); if (c && c.aplica) return rotCert(c.c); if (c) avisaCert(t, c); return ''; }
+  function motivoT(t) { var r = motivo(t, E, extra); if (r !== '') return r; var c = certidaoDia(t, grau);
+    if (c && c.aplica) { if (c.excecao && !avisadas['x' + c.c.de]) { avisadas['x' + c.c.de] = 1; avisos.push(rotCert(c.c) + ' aplicada a ' + br(c.c.de) + (c.c.ate && c.c.ate !== c.c.de ? '–' + br(c.c.ate) : '') + ', com ressalva: ' + c.excecao + '. Se o processo estiver na ressalva, retire esses dias.'); } return rotCert(c.c); }
+    if (c) avisaCert(t, c); return ''; }
   var d = addD(pub, 1), n = 0, guarda = 0, pulados = [], prorrog = [], primeiro = '';
   while (guarda++ < 900) {
     var r = motivoT(d);

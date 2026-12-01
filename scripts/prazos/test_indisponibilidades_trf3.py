@@ -36,7 +36,7 @@ class Coletor(unittest.TestCase):
         self.assertEqual((c[0]['de'], c[0]['graus'], c[0]['links'][0]['url']), ('2025-11-19', ['1G', '2G'], 'https://www.trf3.jus.br/documentos/dpje/Certidoes_de_indisponibilidade/19NOV25.pdf'))
         self.assertEqual((c[1]['de'], c[1]['ate']), ('2025-07-24', '2025-07-25'))
         self.assertTrue(c[2]['restrita']); self.assertEqual(c[2]['tipo'], 'Portaria')
-        self.assertEqual((c[3]['de'], c[3]['ate'], c[3]['restrita']), ('2026-03-16', '2026-03-20', False))
+        self.assertEqual((c[3]['de'], c[3]['ate'], c[3]['restrita'], c[3]['excecao']), ('2026-03-16', '2026-03-20', False, 'exceto competência exclusiva criminal'))
 
     def test_base_gravada(self):
         import json
