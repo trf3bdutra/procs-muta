@@ -556,3 +556,33 @@ test('universal 0.77.61: cabeçalho do Resumo enxuto, seção por extenso, rótu
     assert.deepEqual(P.erros, [], 'sem erro de script');
   } finally { await P.fim(); }
 });
+
+test('conformidade 0.78: cinco blocos, nota única, sem interruptor nem prontuário; Trocar chama o editor', { skip: pular, timeout: 90000 }, async () => {
+  const op = { processo: CNJ, origem: {}, triagem: {}, producao: { SERVIDOR: 'Rodrigo', MINUTADO: '2026-11-13', Destino: 'Sessão' }, pauta: {}, controles: {} };
+  const P = await abrir(op, { sigilo: '', liberado: true, porque: 'gestor' });
+  try {
+    const { pg, erros } = P;
+    await pg.evaluate(cnj => {
+      const ps = ['RELATÓRIO', 'Trata-se de apelação à sentença (ID 9999999) que julgou improcedente o pedido.', 'É o relatório.', 'VOTO', 'O Desembargador Federal Carlos Muta (Relator):',
+        'Senhores Desembargadores, a apelação não prospera.', 'Na espécie, ' + Array.from({ length: 70 }, (_, i) => 'termo' + i).join(' ') + '.', 'O recurso recurso não prospera.', 'Ante o exposto, nego provimento à apelação.', 'É como voto.'];
+      window.__trocas = [];
+      window.MutaPje.lerEditor = () => Promise.resolve({ texto: ps.join('\n'), paragrafos: ps.map(t => ({ t })), fonte: 'editor do PJe', numero: cnj });
+      window.MutaPje.trocar = l => { window.__trocas.push(l); return Promise.resolve({ ok: true, feitas: l.length, falhas: 0 }); };
+      window.MutaAbas.ir('min');
+      const w = document.getElementById('min-conf'); if (w && w.tagName === 'DETAILS') w.open = true; if (w) w.dataset.aberto = '1';
+      window.MutaConformidade.abrir();
+    }, CNJ);
+    await pg.waitForSelector('#conf-app .cf-bk', { timeout: 15000 });
+    const v = await pg.evaluate(() => ({ t: document.getElementById('conf-app').innerText, blocos: [...document.querySelectorAll('#conf-app .cf-bk > summary b')].map(b => b.textContent), sw: document.querySelectorAll('#conf-app .cf-sw, #conf-app [data-k=fmt], #conf-app .cf-matrix, #conf-app .cf-mx').length, nota: document.querySelector('#conf-app .cf-nota b').textContent, titulo: document.getElementById('mc-resumo').textContent }));
+    assert.deepEqual(v.blocos, ['Estrutura do ato', 'Dispositivo e resultado', 'Dados do caso', 'Pendências no texto', 'Estilo do Relator']);
+    assert.equal(v.sw, 0, 'sem interruptor, formatação, matriz de ajustes nem minuta-matriz');
+    assert.ok(!/prontuário|uma ideia por frase/i.test(v.t), v.t);
+    assert.ok(v.titulo.includes(v.nota), 'o título da aba mostra a mesma nota do círculo');
+    await pg.evaluate(() => { const d = document.querySelector('#conf-app .cf-bk[data-k=estilo]'); d.open = true; });
+    await pg.locator('#conf-app [data-troca]').first().click();
+    await pg.waitForFunction(() => window.__trocas.length === 1);
+    assert.equal(await pg.evaluate(() => window.__trocas[0][0].novo), 'recurso');
+    await pg.screenshot({ path: process.env.HERO_SHOT || path.join(os.tmpdir(), 'hero-conformidade.png'), fullPage: false });
+    assert.deepEqual(erros, []);
+  } finally { await P.fim(); }
+});

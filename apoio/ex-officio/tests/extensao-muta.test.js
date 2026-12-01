@@ -619,7 +619,8 @@ test('extensão 0.44: Ler/Reler sempre a íntegra; documentos do Roteiro em Auto
 test('extensão 0.45: Comparar só com modelos, precedentes, texto colado e 28,86%; minuta-matriz na Conformidade; Corretor com subabas e Cortex fora da navegação', () => {
   const c = read('extensao/comparar.js'), h = read('extensao/painel.html'), g = read('extensao/gerador.js');
   assert.match(c, /var FORA_CMP = \{ matriz: 1, lote: 1, tri: 1, par: 1 \};/); assert.match(c,/f\[0\] !== 'm2886'/); assert.match(c, /function estruturaConformidade\(aoBaixar\)/);
-  assert.match(read('extensao/conformidade.js'), /window\.MutaComparar\.estruturaConformidade\(render\)/);
+  /* 0.78: a minuta-matriz parágrafo a parágrafo saiu da Conformidade (falsos erros); fica o atalho para os precedentes */
+  assert.match(read('extensao/conformidade.js'), /window\.MutaComparar\.abrirPrecedentes\(\)/);
   assert.doesNotMatch(h, /data-mm="lote"|id="panel-lote"|id="lote-app"/);
   assert.match(h, /hero-v53-page-title">Corretor</);
   assert.match(h, /id="cmp-app"/); assert.match(c,/hero-v53-review-actions/);
