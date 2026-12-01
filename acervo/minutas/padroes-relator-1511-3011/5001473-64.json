@@ -73,7 +73,7 @@
    "Vistos e relatados estes autos em que são partes as acima indicadas, a Turma Regional de Mato Grosso do Sul, por unanimidade, rejeitou os embargos de declaração, nos termos do relatório e voto que ficam fazendo parte integrante do presente julgado."
   ]
  },
- "vigente": "v1",
+ "vigente": "v2",
  "rotulo": "Acórdão assinado pelo Relator (ID 415258498)",
  "registrado_por": "Bruno",
  "atualizado_em": "2026-12-01",
@@ -81,6 +81,19 @@
  "versoes": [
   {
    "id": "v1",
+   "rotulo": "Nossa minuta original (lote acorrigir, versão atual)",
+   "por": "Bruno",
+   "em": "2026-11-19",
+   "origem": "Cópia da minuta do gabinete comparada com o ato assinado: acervo/minutas/acorrigir (atual), registrada por Bruno em 2026-11-19.",
+   "paragrafos": {
+    "relatorio": 19,
+    "voto": 18,
+    "ementa": 18,
+    "acordao": 1
+   }
+  },
+  {
+   "id": "v2",
    "rotulo": "Acórdão assinado pelo Relator (ID 415258498)",
    "por": "Bruno",
    "em": "2026-12-01",

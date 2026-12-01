@@ -6,11 +6,11 @@
  "sessao": "2026-11-30",
  "item": "29",
  "versao_id": "v1",
- "rotulo": "Acórdão assinado pelo Relator (ID 415258482)",
+ "rotulo": "Nossa minuta original (lote acorrigir, versão v2)",
  "registrado_por": "Bruno",
- "registrado_em": "2026-12-01",
- "origem": "Texto do ato assinado pelo Relator (ID 415258482, 30/11/2026), lido no PJe em 01/12/2026, só consulta. Padrão para minutas futuras do mesmo tipo.",
- "padrao": "assinado pelo Relator",
+ "registrado_em": "2026-11-21",
+ "origem": "Cópia da minuta do gabinete comparada com o ato assinado: acervo/minutas/acorrigir (v2), registrada por Bruno em 2026-11-21.",
+ "padrao": "minuta original",
  "secoes": {
   "relatorio": [
    "Trata-se de agravo de instrumento contra decisão proferida, em plantão judiciário, nos autos 5013765-96.2025.4.03.6000, em trâmite na 4ª Vara Federal de Campo Grande/MS, que deferiu tutela de urgência para determinar à KZT Serviços Médicos de Atenção Domiciliar Ltda. – EPP a manutenção imediata, integral e ininterrupta do atendimento domiciliar (home care) prestado à autora, e à agravante o custeio integral e antecipado do tratamento, fixada multa diária de R$ 1.000,00 para cada ré (ID 497253914 dos autos de origem).",
@@ -72,8 +72,6 @@
    "Dispositivos relevantes citados: CPC, artigos 297, 497, 536 e 537, § 1º, I.",
    "Jurisprudência relevante citada: STJ, Súmula 608; STJ, REsp 2.096.898, Rel. Min. NANCY ANDRIGHI, DJe 23/10/2023; STJ, REsp 1.537.301, Rel. Min. RICARDO VILLAS BÔAS CUEVA, DJe 23/10/2015; STJ, AgInt no AREsp 835.892, Rel. Min. ANTONIO CARLOS FERREIRA, DJe 30/08/2019; e STJ, REsp 2.249.052, Rel. Min. DANIELA TEIXEIRA, DJEN 16/04/2026."
   ],
-  "acordao": [
-   "Vistos e relatados estes autos em que são partes as acima indicadas, a Turma Regional de Mato Grosso do Sul, por unanimidade, negou provimento ao agravo de instrumento e julgou prejudicado o agravo interno, nos termos do relatório e voto que ficam fazendo parte integrante do presente julgado."
-  ]
+  "acordao": []
  }
 }

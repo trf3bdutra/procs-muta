@@ -6,11 +6,11 @@
  "sessao": "2026-11-30",
  "item": "19",
  "versao_id": "v1",
- "rotulo": "Acórdão assinado pelo Relator (ID 415256521)",
+ "rotulo": "Nossa minuta original (lote acorrigir, versão v2)",
  "registrado_por": "Bruno",
- "registrado_em": "2026-12-01",
- "origem": "Texto do ato assinado pelo Relator (ID 415256521, 30/11/2026), lido no PJe em 01/12/2026, só consulta. Padrão para minutas futuras do mesmo tipo.",
- "padrao": "assinado pelo Relator",
+ "registrado_em": "2026-11-21",
+ "origem": "Cópia da minuta do gabinete comparada com o ato assinado: acervo/minutas/acorrigir (v2), registrada por Bruno em 2026-11-21.",
+ "padrao": "minuta original",
  "secoes": {
   "relatorio": [
    "Trata-se de apelação à sentença que denegou mandado de segurança impetrado contra atribuição de nota zero, por \"Texto insuficiente\", à redação no Exame Nacional do Ensino Médio de 2025, ao fundamento de que, desconsideradas linhas que reproduziam textos motivadores da proposta (item 14.8 do edital), a redação não atingiu mínimo de linhas, e de que não cabe ao Poder Judiciário substituir a banca examinadora na correção (ID 366723827).",
@@ -53,8 +53,6 @@
    "__________",
    "Jurisprudência relevante citada: STF, RE 632.853 (Tema 485), Rel. Min. GILMAR MENDES, DJe 29/06/2015; TRF-3, ApCiv 5001105-41.2023.4.03.6000, Rel. Juiz Conv. NEY DE ANDRADE, DJEN 20/08/2026; e TRF-3, ApCiv 5005865-67.2022.4.03.6000, Rel. Juiz Conv. THALES LEÃO, DJEN 04/02/2026."
   ],
-  "acordao": [
-   "Vistos e relatados estes autos em que são partes as acima indicadas, a Turma Regional de Mato Grosso do Sul, por unanimidade, negou provimento à apelação, nos termos do relatório e voto que ficam fazendo parte integrante do presente julgado."
-  ]
+  "acordao": []
  }
 }

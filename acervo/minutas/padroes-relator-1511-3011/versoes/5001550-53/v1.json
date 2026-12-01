@@ -6,16 +6,16 @@
  "sessao": "2026-11-30",
  "item": "32",
  "versao_id": "v1",
- "rotulo": "Acórdão assinado pelo Relator (ID 415256507)",
+ "rotulo": "Nossa minuta original (lote acorrigir, versão v2)",
  "registrado_por": "Bruno",
- "registrado_em": "2026-12-01",
- "origem": "Texto do ato assinado pelo Relator (ID 415256507, 30/11/2026), lido no PJe em 01/12/2026, só consulta. Padrão para minutas futuras do mesmo tipo.",
- "padrao": "assinado pelo Relator",
+ "registrado_em": "2026-11-21",
+ "origem": "Cópia da minuta do gabinete comparada com o ato assinado: acervo/minutas/acorrigir (v2), registrada por Bruno em 2026-11-21.",
+ "padrao": "minuta original",
  "secoes": {
   "relatorio": [
    "Trata-se de remessa necessária à sentença que julgou improcedentes pedidos formulados na ação civil pública ajuizada pelo Ministério Público Federal em face de Raízen Centro-Sul S.A., sucessora de Biosev S.A., ao fundamento de que não há provas nem elementos mínimos para condenação, pois o autor não instruiu o processo com os autos de infração lavrados em face da ré ou com documentação idônea que permitisse aferir as infrações praticadas (ID 349502999).",
    "A Procuradoria Regional da República opinou pela manutenção da sentença (ID 360639029), diante da ausência de elementos mínimos que demonstrem efetivo transporte de cargas com excesso de peso e da não interposição de recurso voluntário pelo Ministério Público Federal em primeiro grau.",
-   "A ré apresentou memoriais, requerendo a manutenção integral da sentença (ID 373648556).",
+   "A ré apresentou memoriais requerendo a manutenção integral da sentença (ID 373648556).",
    "É o relatório."
   ],
   "voto": [
@@ -51,8 +51,6 @@
    "Dispositivos relevantes citados: CPC, artigo 373, I; e Lei 4.717/1965, artigo 19.",
    "Jurisprudência relevante citada: STJ, REsp 1.908.497 (Tema 1.104), Rel. Min. TEODORO SILVA SANTOS, DJEN 04/12/2024."
   ],
-  "acordao": [
-   "Vistos e relatados estes autos em que são partes as acima indicadas, a Turma Regional de Mato Grosso do Sul, por unanimidade, negou provimento à remessa necessária, nos termos do relatório e voto que ficam fazendo parte integrante do presente julgado."
-  ]
+  "acordao": []
  }
 }

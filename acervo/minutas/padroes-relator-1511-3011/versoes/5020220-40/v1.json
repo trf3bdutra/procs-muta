@@ -6,11 +6,11 @@
  "sessao": "2026-11-30",
  "item": "47",
  "versao_id": "v1",
- "rotulo": "Acórdão assinado pelo Relator (ID 415254874)",
+ "rotulo": "Nossa minuta original (lote acorrigir, versão v1)",
  "registrado_por": "Bruno",
- "registrado_em": "2026-12-01",
- "origem": "Texto do ato assinado pelo Relator (ID 415254874, 30/11/2026), lido no PJe em 01/12/2026, só consulta. Padrão para minutas futuras do mesmo tipo.",
- "padrao": "assinado pelo Relator",
+ "registrado_em": "2026-11-21",
+ "origem": "Cópia da minuta do gabinete comparada com o ato assinado: acervo/minutas/acorrigir (v1), registrada por Bruno em 2026-11-21.",
+ "padrao": "minuta original",
  "secoes": {
   "relatorio": [
    "Trata-se de agravo de instrumento contra decisão que, em cumprimento de sentença relativo à cobrança de honorários advocatícios sucumbenciais, rejeitou impugnação à execução, afastando as alegações de irregularidade processual e excesso de execução.",
@@ -62,8 +62,6 @@
    "Dispositivos relevantes citados: CPC, artigos 18, 87, §§ 1º e 2º, 313, § 2º, 489, § 1º, 507, 523, § 1º, 525, § 4º, e 1.015, parágrafo único; CC, artigo 275; Manual de Cálculos da Justiça Federal, item 4.1.4.1.",
    "Jurisprudência relevante citada: Súmula 14/STJ."
   ],
-  "acordao": [
-   "Vistos e relatados estes autos em que são partes as acima indicadas, a Turma Regional de Mato Grosso do Sul, por unanimidade, negou provimento ao agravo de instrumento, nos termos do relatório e voto que ficam fazendo parte integrante do presente julgado."
-  ]
+  "acordao": []
  }
 }

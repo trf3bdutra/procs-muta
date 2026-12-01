@@ -94,7 +94,7 @@
    "Vistos e relatados estes autos em que são partes as acima indicadas, a Turma Regional de Mato Grosso do Sul, por unanimidade, deu parcial provimento à apelação da União e negou provimento à apelação do autor, nos termos do relatório e voto que ficam fazendo parte integrante do presente julgado."
   ]
  },
- "vigente": "v1",
+ "vigente": "v2",
  "rotulo": "Acórdão assinado pelo Relator (ID 415254873)",
  "registrado_por": "Bruno",
  "atualizado_em": "2026-12-01",
@@ -102,6 +102,19 @@
  "versoes": [
   {
    "id": "v1",
+   "rotulo": "Nossa minuta original (lote acorrigir, versão v1)",
+   "por": "Bruno",
+   "em": "2026-11-27",
+   "origem": "Cópia da minuta do gabinete comparada com o ato assinado: acervo/minutas/acorrigir (v1), registrada por Bruno em 2026-11-27.",
+   "paragrafos": {
+    "relatorio": 7,
+    "voto": 43,
+    "ementa": 22,
+    "acordao": 0
+   }
+  },
+  {
+   "id": "v2",
    "rotulo": "Acórdão assinado pelo Relator (ID 415254873)",
    "por": "Bruno",
    "em": "2026-12-01",

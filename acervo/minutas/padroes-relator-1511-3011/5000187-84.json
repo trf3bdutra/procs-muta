@@ -68,7 +68,7 @@
   "ementa": [],
   "acordao": []
  },
- "vigente": "v1",
+ "vigente": "v2",
  "rotulo": "Decisão Monocrática assinado pelo Relator (ID 413932575)",
  "registrado_por": "Bruno",
  "atualizado_em": "2026-12-01",
@@ -76,6 +76,19 @@
  "versoes": [
   {
    "id": "v1",
+   "rotulo": "Nossa minuta original (lote adp-mono-terminativas, versão v1)",
+   "por": "Bruno",
+   "em": "2026-11-21",
+   "origem": "Cópia da minuta do gabinete comparada com o ato assinado: acervo/minutas/adp-mono-terminativas (v1), registrada por Bruno em 2026-11-21.",
+   "paragrafos": {
+    "relatorio": 6,
+    "voto": 29,
+    "ementa": 0,
+    "acordao": 0
+   }
+  },
+  {
+   "id": "v2",
    "rotulo": "Decisão Monocrática assinado pelo Relator (ID 413932575)",
    "por": "Bruno",
    "em": "2026-12-01",
