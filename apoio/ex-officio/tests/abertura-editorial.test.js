@@ -51,7 +51,7 @@ test('contrarrazões não verificadas ou contraditórias não viram ausência co
  });
 
 
-test('Compendium restringe o Minutário e leva os Padrões decisórios à Enciclopédia',()=>{
+test('Compendium: Modelos e Parágrafos públicos; Minutário restrito; Padrões decisórios na Enciclopédia',()=>{
  const nav=read('apoio/modus-operandi/fonte/editorial_d.js');
  const access=read('apoio/modus-operandi/fonte/acesso.js');
  const build=read('apoio/modus-operandi/fonte/build.py');

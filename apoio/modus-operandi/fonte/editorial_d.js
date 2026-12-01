@@ -553,7 +553,7 @@ function dirPrep(f){var D=f.contentDocument;if(!D||!D.body)return;
 document.addEventListener('cmt-acesso',function(){var f=document.getElementById('dir-fr');if(f)dirPrep(f);});
 try{new MutationObserver(function(){var f=document.getElementById('dir-fr');if(f&&f.contentDocument)f.contentDocument.documentElement.setAttribute('data-theme',document.documentElement.getAttribute('data-theme')==='dark'?'dark':'light');}).observe(document.documentElement,{attributes:true,attributeFilter:['data-theme']});}catch(e){}
 
-/* ===== Navegação do Compendium: Ementário, Diretrizes, Modelos e Parágrafos são públicos; Minutário, Enunciados, Repertório e Enciclopédia exigem acesso avançado. ===== */
+/* ===== Navegação do Compendium: Modelos e Parágrafos são seções públicas independentes; o Minutário permanece restrito. ===== */
 (function(){var top=document.querySelector('header.top');if(!top)return;
   var IT=[['ement','Ementário'],['dir','Diretrizes'],['|'],['mod','Modelos'],['par','Parágrafos'],['||'],['pecas','Minutário','Acesso avançado'],['rep','Repertório'],['enc','Enciclopédia']];
   var bar=document.createElement('nav');bar.id='cmp-nav';bar.setAttribute('aria-label','Seções do Compendium');
