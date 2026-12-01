@@ -127,3 +127,22 @@ test('Diretrizes: painel das peças no alto da Parte I e sem a aba Padrões deci
   const css=R('apoio/modus-operandi/fonte/editorial_d.css');
   assert.doesNotMatch(css,/#x-banco #e-layout\{[^}]*overflow:hidden/,'overflow:hidden prende a coluna de filtros (sticky)');
 });
+
+test('Diretrizes: sumário acompanha a rolagem com o tópico atual; Novidades com texto recolhido em 4 linhas',()=>{
+  const fs=require('fs'),path=require('path'),R=p=>fs.readFileSync(path.join(__dirname,'..','..','..',p),'utf8');
+  const ed=R('apoio/modus-operandi/fonte/editorial_d.js'),em=R('apoio/modus-operandi/fonte/ementario.js');
+  assert.match(ed,/T\.style\.transform='translateY\(/);
+  assert.match(ed,/a\.atual/);
+  assert.match(em,/class="rap-x"/);
+  assert.match(em,/-webkit-line-clamp:4/);
+});
+
+test('Diretrizes: regras de elaboração no alto da parte (sem seção 1.8 própria) e marcas por tipo de subtópico',()=>{
+  const fs=require('fs'),path=require('path'),R=p=>fs.readFileSync(path.join(__dirname,'..','..','..',p),'utf8');
+  const man=JSON.parse(R('apoio/modus-operandi/modus-operandi.html').match(/<script type="application\/json" id="dir-manual">([\s\S]*?)<\/script>/)[1]);
+  assert.doesNotMatch(man,/<div class="mn-sec" id="mn-estrutura-regras">/);
+  assert.match(man,/<span id="mn-estrutura-regras"><\/span>/);
+  for(const k of ['relatorio','voto','ementa','acordao'])assert.match(man,new RegExp('<span id="mn-orientacoes-'+k+'"></span>'));
+  const v=man.indexOf('id="mn-estrutura-1"');assert.ok(man.indexOf('class="mn-ep"',v)-v<300,'regras logo abaixo do título do Voto');
+  assert.match(man,/data-tp="questoes"/);assert.match(man,/id="tp-css"/);
+});
