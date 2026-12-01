@@ -264,7 +264,7 @@ def roteiros(H, rot):
     return H.replace('</head>', css + '</head>', 1) if '</head>' in H else css + H
 
 
-# Breviário › 7. Orientações por parte e bloco: as orientações editoriais e jurídicas (orientacoes.json) e as regras de cada bloco
+# Diretrizes › 7. Orientações por parte e bloco: as orientações editoriais e jurídicas (orientacoes.json) e as regras de cada bloco
 # (editorial_pecas.json › elementos), que saíram do canhoto do Minutário; lá ficam só em balão sobre a folha.
 def orientacoes(H, ori, pecas):
     import html as _h
