@@ -2,7 +2,7 @@
  "schema": "gabcmt.apoio.diretrizes-rapidas",
  "versao": "1.0.0",
  "atualizadoEm": "2026-12-01",
- "descricao": "Quadro de entradas rápidas das Diretrizes do Compêndio: diretrizes, comandos, atualizações e padronizações fixadas pelo Des. Fed. Carlos Muta, registradas na hora, antes de ganharem lugar definitivo no manual ou nos modelos. Situação: nova (a incorporar) ou incorporada (com o destino).",
+ "descricao": "Novidades e definições das Diretrizes do Compêndio: definições, mudanças de padrão, novos paradigmas, correções do Relator e avisos fixados pelo Des. Fed. Carlos Muta, registrados na hora. topico = id do tópico das Diretrizes (ex.: mn-monocratica-regras), onde a entrada aparece em destaque enquanto pendente e como nota \"Atualizado em\" depois de incorporada. Situação: nova (pendente) ou incorporada (com o destino). criado = data e hora do registro, para o indicador de novidades.",
  "registros": [
   {
    "id": "rap-20261126-ementa-conformidade",
@@ -12,7 +12,8 @@
    "origem": "Conformidade jurídico-processual integrada ao Gerador e ao Corretor (26/11/2026)",
    "autor": "",
    "situacao": "incorporada",
-   "destino": "Diretrizes · Acórdão > Ementa; Roteiros > Roteiro-mestre > Ementa e acórdão; Gerador/Corretor > Conformidade"
+   "destino": "Diretrizes · Acórdão > Ementa; Roteiros > Roteiro-mestre > Ementa e acórdão; Gerador/Corretor > Conformidade",
+   "topico": "mn-estrutura-2"
   }
  ]
 }

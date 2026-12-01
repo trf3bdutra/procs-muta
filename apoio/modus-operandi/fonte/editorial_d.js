@@ -351,7 +351,7 @@ function dkFixoCanhoto(pt,t){var f=t.alts.length===1?String(t.alts[0].f||'').tri
 function dkOutros(pt,sel){var L=pt.tr.filter(function(t){return !dkFixoCanhoto(pt,t)&&!(t.n==='Sentença'&&sentNaAbertura(pt.tr,XP.alt));});if(!L.length||sel&&L.length<2)return '';
   return '<div class="dout2"><div class="cfl">'+(sel?'Outros blocos':'Blocos da parte')+'</div><ol>'+L.map(function(t,i){if(sel&&t.k===sel.k)return '';var fo=XP.fora[t.k],op=t.opc&&!XP.abre[t.k];return '<li><button type="button" data-'+(fo?'xvolta':op?'xabre':'dsel')+'="'+esc(t.k)+'"><span class="n">'+('0'+(i+1)).slice(-2)+'</span><b>'+esc(t.n)+'</b><small>'+esc(dkResumo(t))+' ›</small></button></li>';}).join('')+'</ol></div>';}
 function dkHead(){var h=$('#v-edit .pg-h');if(!h)return;var ed=XS.ed||'pecas',t=$('#v-edit .pg-t h1'),k=$('#v-edit .pg-t .dkk');if(!k&&t){k=document.createElement('p');k.className='dkk';t.parentNode.insertBefore(k,t);}
-  var I={pecas:['PADRÃO · MINUTÁRIO','Minutário','Estrutura do pronunciamento conforme o tipo de julgamento. Ao abrir um processo, os campos recebem os dados disponíveis da ficha e da pauta. Na ausência de modelo específico, a Minuta-Matriz sustenta a redação; modelos temáticos são oferecidos separadamente.',''],par:['PADRÃO · PARÁGRAFOS','Parágrafos-padrão','Trechos prontos por matéria e situação, com campos que se preenchem com o caso. Busque, abra e copie para a minuta.',''],mod:['PADRÃO · MODELOS','Modelos','Modelos de acórdão, decisão e despacho extraídos de votos e decisões do Relator, para consulta.','Os modelos ainda não são regra do gabinete: a curadoria está em andamento e a maior parte deles não foi revisada como padrão. Já disponível: busca e filtros por tipo, julgamento, assunto e classe; leitura da peça completa, com ficha e referências rápidas; preenchimento das variáveis pelo número do processo; cópia da peça ou do esqueleto, .docx e PDF.'],dir:['DIRETRIZES DO GABINETE','Diretrizes','Entradas rápidas do que o Desembargador fixar e o manual de redação do gabinete: frase, citação, vocabulário, grafias, formatação e estrutura das peças.']}[ed]||['','Editorial',''];
+  var I={pecas:['PADRÃO · MINUTÁRIO','Minutário','Estrutura do pronunciamento conforme o tipo de julgamento. Ao abrir um processo, os campos recebem os dados disponíveis da ficha e da pauta. Na ausência de modelo específico, a Minuta-Matriz sustenta a redação; modelos temáticos são oferecidos separadamente.',''],par:['PADRÃO · PARÁGRAFOS','Parágrafos-padrão','Trechos prontos por matéria e situação, com campos que se preenchem com o caso. Busque, abra e copie para a minuta.',''],mod:['PADRÃO · MODELOS','Modelos','Modelos de acórdão, decisão e despacho extraídos de votos e decisões do Relator, para consulta.','Os modelos ainda não são regra do gabinete: a curadoria está em andamento e a maior parte deles não foi revisada como padrão. Já disponível: busca e filtros por tipo, julgamento, assunto e classe; leitura da peça completa, com ficha e referências rápidas; preenchimento das variáveis pelo número do processo; cópia da peça ou do esqueleto, .docx e PDF.'],dir:['DIRETRIZES DO GABINETE','Diretrizes','Novidades e definições do Desembargador e o manual do gabinete, organizado por peça: acórdão, monocrática e despacho; redação; matérias e conferência.']}[ed]||['','Editorial',''];
   if(k)k.textContent=I[0];if(t)t.textContent=I[1];var d=$('#x-desc');if(d)d.textContent=I[2];var dv=$('#x-dev');if(!dv&&d){dv=document.createElement('p');dv.id='x-dev';d.parentNode.insertBefore(dv,d.nextSibling);}if(dv){dv.hidden=!I[3];dv.innerHTML=I[3]?'<b>Em desenvolvimento.</b> '+esc(I[3]):'';}
   var sb=$('#x-sub');if(sb&&!sb.querySelector('.dgp')){var gp=document.createElement('span');gp.className='dgp';gp.setAttribute('role','group');gp.setAttribute('aria-label','Padrão: versões alternativas');gp.innerHTML='<span class="dgl" data-n="01">Padrão</span><span class="dgs"></span>';
     sb.insertBefore(gp,sb.firstChild);['pecas','mod'].forEach(function(k){var b=sb.querySelector('button[data-s="'+k+'"]');if(b)gp.querySelector('.dgs').appendChild(b);});}
@@ -529,12 +529,12 @@ function rapLiga(R){
       if(b.hasAttribute('data-rapf')){RAP.filtro=b.getAttribute('data-rapf');xManual();return;}
       if(b.hasAttribute('data-rapadd')){rapNovo();return;}
       var id=b.getAttribute('data-rapinc')||b.getAttribute('data-rapsit')||b.getAttribute('data-rapdel');
-      if(b.hasAttribute('data-rapinc')){var dst=window.prompt('Onde foi incorporada? (ex.: Manual · Vocabulário, modelo, parágrafo)','');if(dst===null)return;rapMuda(id,function(n){n.situacao='incorporada';n.destino=dst.trim();},'Diretrizes: entrada rápida incorporada');return;}
-      if(b.hasAttribute('data-rapsit')){rapMuda(id,function(n){n.situacao='nova';n.destino='';},'Diretrizes: entrada rápida reaberta');return;}
+      if(b.hasAttribute('data-rapinc')){var r0=rapAcha(id),dst=window.prompt('Onde foi incorporada? (tópico das Diretrizes, modelo ou parágrafo)',r0&&r0.topico?rapTopRot(r0.topico):'');if(dst===null)return;rapMuda(id,function(n){n.situacao='incorporada';n.destino=dst.trim();},'Diretrizes: novidade incorporada');return;}
+      if(b.hasAttribute('data-rapsit')){rapMuda(id,function(n){n.situacao='nova';n.destino='';},'Diretrizes: novidade reaberta');return;}
       if(b.hasAttribute('data-rapdel')){if(!window.confirm('Excluir esta entrada rápida?'))return;var x=rapAcha(id);if(!x)return;
         rapGrava([{op:'del',id:id,orig:rapJ(x)}],'Diretrizes: entrada rápida excluída',function(){var L=rapBase();L.splice(L.indexOf(rapAcha(id)),1);});}});
   R.addEventListener('input',function(e){if(e.target.matches('[data-raptxt]'))RAP.txt=e.target.value;else if(e.target.matches('[data-raporig]'))RAP.orig=e.target.value;});
-  R.addEventListener('change',function(e){if(e.target.matches('[data-raptipo]'))RAP.tipo=e.target.value;});
+  R.addEventListener('change',function(e){if(e.target.matches('[data-raptipo]'))RAP.tipo=e.target.value;if(e.target.matches('[data-raptop]'))RAP.top=e.target.value;});
   R.addEventListener('keydown',function(e){if(e.target.matches('[data-raptxt]')&&(e.ctrlKey||e.metaKey)&&e.key==='Enter'){e.preventDefault();rapNovo();}});
 }
 window.rapLiga=rapLiga;
@@ -547,6 +547,15 @@ function dirPrep(f){var D=f.contentDocument;if(!D||!D.body)return;
   if(!D.__pa){D.__pa=1;D.addEventListener('click',function(e){var l=e.target.closest&&e.target.closest('.mn-toc .lab.tp');if(!l)return;l.classList.toggle('pa-fch');dirAjusta(f);});}
   if(!av&&D.body.getAttribute('data-aba')==='padroes'){var mb=D.querySelector('[data-abab="manual"]');if(mb)mb.click();}
   var r=D.getElementById('mn-rap');if(r)r.innerHTML=rapHtml('');
+  /* novidades: caixas nos tópicos e, aberta a página, o indicador zera na próxima visita */
+  /* fila vertical: o painel de novidades acompanha a rolagem da página, preso logo abaixo da barra do topo, sem sair da coluna */
+  if(!D.__rapseg){D.__rapseg=1;var seg=function(){var R=D.getElementById('mn-rap'),W=D.querySelector('.mn-wrap');if(!R||!W||!f.isConnected)return;
+      if(D.defaultView.innerWidth<=980){R.style.transform='';R.style.maxHeight='';return;}
+      var hd=document.querySelector('header.top'),hb=hd?hd.getBoundingClientRect().bottom:0,alto=Math.max(14,(hb>0&&getComputedStyle(hd).position!=='static'?hb:0)+12);
+      var fr=f.getBoundingClientRect(),wr=W.getBoundingClientRect();R.style.maxHeight=Math.max(320,window.innerHeight-alto-14)+'px';
+      var y=alto-(fr.top+wr.top),max=Math.max(0,wr.height-R.offsetHeight);R.style.transform='translateY('+Math.round(Math.max(0,Math.min(y,max)))+'px)';};
+    window.addEventListener('scroll',seg,{passive:true});document.addEventListener('scroll',seg,{passive:true,capture:true});window.addEventListener('resize',seg);setTimeout(seg,50);}
+  if(typeof rapNosTopicos==='function'){rapNosTopicos(D);if(!dirPrep._visto){dirPrep._visto=1;setTimeout(function(){rapMarcaVisto();rapIndicador();},4000);}}
   if(!D.__dk){D.__dk=1;rapLiga(D);
     try{new (f.contentWindow.ResizeObserver||ResizeObserver)(function(){dirAjusta(f);}).observe(D.body);}catch(e){setInterval(function(){dirAjusta(f);},800);}}
   dirAjusta(f);}
