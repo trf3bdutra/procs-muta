@@ -127,3 +127,12 @@ test('Diretrizes: painel das peças no alto da Parte I e sem a aba Padrões deci
   const css=R('apoio/modus-operandi/fonte/editorial_d.css');
   assert.doesNotMatch(css,/#x-banco #e-layout\{[^}]*overflow:hidden/,'overflow:hidden prende a coluna de filtros (sticky)');
 });
+
+test('Diretrizes: sumário acompanha a rolagem com o tópico atual; Novidades com texto recolhido em 4 linhas',()=>{
+  const fs=require('fs'),path=require('path'),R=p=>fs.readFileSync(path.join(__dirname,'..','..','..',p),'utf8');
+  const ed=R('apoio/modus-operandi/fonte/editorial_d.js'),em=R('apoio/modus-operandi/fonte/ementario.js');
+  assert.match(ed,/T\.style\.transform='translateY\(/);
+  assert.match(ed,/a\.atual/);
+  assert.match(em,/class="rap-x"/);
+  assert.match(em,/-webkit-line-clamp:4/);
+});
