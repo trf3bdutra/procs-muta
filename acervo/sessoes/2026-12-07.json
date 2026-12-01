@@ -3,7 +3,7 @@
  "versao": 1,
  "nome": "07/12/2026",
  "date": "2026-12-07",
- "atualizadoEm": "2026-11-30T21:20:41.919Z",
+ "atualizadoEm": "2026-12-01T05:15:43.261Z",
  "itens": [
   {
    "cnj": "5000899-21.2023.4.03.6002",
@@ -315,8 +315,8 @@
       "prot": "2025-10-29"
      }
     },
-    "editadoPor": "Bruno",
-    "editadoEm": "2026-11-30T20:56:55.478Z",
+    "editadoPor": "Planilha Google",
+    "editadoEm": "2026-12-01T05:15:24.922Z",
     "lote": {
      "id": "0712-imo",
      "item": 5,
@@ -325,7 +325,7 @@
     "mpf": "Sem hipótese",
     "parecer": "Não se aplica",
     "prelim": "Sem preliminares",
-    "preparo": "Não verificado",
+    "preparo": "Justiça gratuita",
     "repres": "Regular",
     "midias": "Não se aplica",
     "consect": "Não",
@@ -355,7 +355,7 @@
    "dataLiberacao": "",
    "obs": "",
    "ctl": {
-    "resJulg": "dano moral negado na origem)",
+    "resJulg": "A definir (cessionário; dano moral negado na origem)",
     "cartao": {
      "tipoJ": "Apelação",
      "pendencias": [
@@ -380,8 +380,8 @@
       "Réu/ré"
      ]
     },
-    "editadoPor": "Bruno",
-    "editadoEm": "2026-11-30T21:04:13.700Z",
+    "editadoPor": "Planilha Google",
+    "editadoEm": "2026-12-01T05:15:25.417Z",
     "lote": {
      "id": "0712-imo",
      "item": 6,
@@ -1614,12 +1614,12 @@
    "criterioCorrecao": "escolha manual",
    "julgamento": "",
    "resultado": "",
-   "dataMinuta": "",
+   "dataMinuta": "2026-11-27",
    "dataCorrecao": "",
    "dataLiberacao": "",
    "obs": "",
    "ctl": {
-    "resJulg": "A definir pela prova da intimação das datas dos leilões (Lei 9.514/1997, artigo 27, § 2º-A)",
+    "resJulg": "Desprovido",
     "cartao": {
      "tipoJ": "Apelação",
      "pendencias": [
@@ -1641,8 +1641,8 @@
       "Réu/ré"
      ]
     },
-    "editadoPor": "Bruno",
-    "editadoEm": "2026-11-21T01:33:33.032Z",
+    "editadoPor": "Planilha Google",
+    "editadoEm": "2026-12-01T05:15:25.585Z",
     "lote": {
      "id": "0712-lei-1",
      "item": 27,
@@ -1651,7 +1651,14 @@
     "planilhaEtapa": "A fazer",
     "planilhaOrigem": "Pauta_Sessao_07-12-2026 (2).xlsx",
     "planilhaReferencia": "2026-11-24",
-    "planilhaDataMinuta": ""
+    "planilhaDataMinuta": "",
+    "mpf": "Sem hipótese",
+    "prelim": "Sem preliminares",
+    "tempest": "Tempestivo",
+    "preparo": "Justiça gratuita",
+    "repres": "Regular",
+    "midias": "Não se aplica",
+    "honor": "Majorados"
    }
   },
   {
@@ -1814,12 +1821,12 @@
    "criterioCorrecao": "escolha manual",
    "julgamento": "",
    "resultado": "",
-   "dataMinuta": "",
+   "dataMinuta": "2026-11-27",
    "dataCorrecao": "",
    "dataLiberacao": "",
    "obs": "",
    "ctl": {
-    "resJulg": "A definir pela prova da intimação das datas dos leilões",
+    "resJulg": "Desprovido",
     "cartao": {
      "tipoJ": "Apelação",
      "pendencias": [
@@ -1841,8 +1848,8 @@
       "Réu/ré"
      ]
     },
-    "editadoPor": "Bruno",
-    "editadoEm": "2026-11-21T01:33:49.512Z",
+    "editadoPor": "Planilha Google",
+    "editadoEm": "2026-12-01T05:15:26.003Z",
     "lote": {
      "id": "0712-lei-1",
      "item": 31,
@@ -1851,7 +1858,14 @@
     "planilhaEtapa": "A fazer",
     "planilhaOrigem": "Pauta_Sessao_07-12-2026 (2).xlsx",
     "planilhaReferencia": "2026-11-24",
-    "planilhaDataMinuta": ""
+    "planilhaDataMinuta": "",
+    "mpf": "Sem hipótese",
+    "prelim": "Sem preliminares",
+    "tempest": "Tempestivo",
+    "preparo": "Justiça gratuita",
+    "repres": "Regular",
+    "midias": "Não se aplica",
+    "honor": "Majorados"
    }
   },
   {
@@ -5282,7 +5296,7 @@
    "dataMinuta": "2026-11-24",
    "dataCorrecao": "",
    "dataLiberacao": "",
-   "obs": "",
+   "obs": "Parcial provimento- lucro cessante",
    "ctl": {
     "cartao": {
      "papeis": [
@@ -5302,8 +5316,8 @@
     "preparo": "Isento (ente público/MP)",
     "repres": "Dispensada (procurador público)",
     "parecer": "Com parecer",
-    "editadoPor": "Bruno",
-    "editadoEm": "2026-11-26T21:55:08.220Z",
+    "editadoPor": "Planilha Google",
+    "editadoEm": "2026-12-01T05:15:26.407Z",
     "planilhaEtapa": "A fazer",
     "planilhaOrigem": "Pauta_Sessao_07-12-2026 (2).xlsx",
     "planilhaReferencia": "2026-11-24",
@@ -5322,7 +5336,7 @@
    "criterioCorrecao": "escolha manual",
    "julgamento": "",
    "resultado": "",
-   "dataMinuta": "",
+   "dataMinuta": "2026-11-27",
    "dataCorrecao": "",
    "dataLiberacao": "",
    "obs": "",
@@ -5342,12 +5356,21 @@
       }
      ]
     },
-    "editadoPor": "Bruno",
-    "editadoEm": "2026-11-21T03:35:22.593Z",
+    "editadoPor": "Planilha Google",
+    "editadoEm": "2026-12-01T05:15:26.411Z",
     "planilhaEtapa": "A fazer",
     "planilhaOrigem": "Pauta_Sessao_07-12-2026 (2).xlsx",
     "planilhaReferencia": "2026-11-24",
-    "planilhaDataMinuta": ""
+    "planilhaDataMinuta": "",
+    "mpf": "Sem hipótese",
+    "prelim": "Há preliminares",
+    "tempest": "Tempestivo",
+    "repres": "Regular",
+    "midias": "Não se aplica",
+    "resJulg": "Parcialmente provido",
+    "consect": "Sim",
+    "honor": "Mantidos",
+    "topico": "Não"
    }
   },
   {
@@ -5377,8 +5400,17 @@
     "planilhaOrigem": "Pauta_Sessao_07-12-2026 (2).xlsx",
     "planilhaReferencia": "2026-11-24",
     "planilhaDataMinuta": "",
-    "editadoPor": "Bruno",
-    "editadoEm": "2026-11-26T21:55:17.115Z"
+    "editadoPor": "Planilha Google",
+    "editadoEm": "2026-12-01T05:15:26.754Z",
+    "mpf": "Idoso em risco",
+    "parecer": "Com parecer",
+    "prelim": "Há preliminares",
+    "tempest": "Tempestivo",
+    "midias": "Não se aplica",
+    "resJulg": "Desprovido",
+    "consect": "Não",
+    "honor": "Majorados",
+    "topico": "Não"
    }
   },
   {
@@ -5452,7 +5484,7 @@
    "assunto": "Concurso Público / Edital",
    "classe": "ApCiv - APELAÇÃO CÍVEL",
    "partes": "PAULO LEANDRO MACHADO XAVIER x FUNDACAO CESGRANRIO",
-   "servidor": "Maria Eduarda",
+   "servidor": "José",
    "corretor": "Bruno",
    "criterioMinuta": "mesa de designação",
    "criterioCorrecao": "mesa de designação",
@@ -5477,8 +5509,8 @@
       "Réu/ré"
      ]
     },
-    "editadoPor": "Bruno",
-    "editadoEm": "2026-11-26T21:55:27.446Z",
+    "editadoPor": "Planilha Google",
+    "editadoEm": "2026-12-01T05:15:27.183Z",
     "lote": {
      "id": "0712-concurso",
      "item": 91,
@@ -5493,6 +5525,17 @@
         "papel": "minuta",
         "de": "José",
         "para": "Maria Eduarda"
+       }
+      ]
+     },
+     {
+      "em": "2026-12-01T05:15:27.183Z",
+      "por": "Planilha Google",
+      "alteracoes": [
+       {
+        "papel": "minuta",
+        "de": "Maria Eduarda",
+        "para": "José"
        }
       ]
      }
@@ -5565,8 +5608,8 @@
       "Réu/ré"
      ]
     },
-    "editadoPor": "Bruno",
-    "editadoEm": "2026-11-26T21:55:46.221Z",
+    "editadoPor": "Planilha Google",
+    "editadoEm": "2026-12-01T05:15:27.679Z",
     "lote": {
      "id": "0712-concurso",
      "item": 93,
@@ -5588,7 +5631,17 @@
     "planilhaEtapa": "A fazer",
     "planilhaOrigem": "Pauta_Sessao_07-12-2026 (2).xlsx",
     "planilhaReferencia": "2026-11-24",
-    "planilhaDataMinuta": ""
+    "planilhaDataMinuta": "",
+    "mpf": "Sem hipótese",
+    "prelim": "Há preliminares",
+    "tempest": "Tempestivo",
+    "preparo": "Justiça gratuita",
+    "repres": "Regular",
+    "midias": "Não se aplica",
+    "resJulg": "Desprovido",
+    "consect": "Não",
+    "honor": "Majorados",
+    "topico": "Não"
    }
   },
   {
@@ -5603,10 +5656,10 @@
    "criterioCorrecao": "escolha manual",
    "julgamento": "",
    "resultado": "",
-   "dataMinuta": "",
+   "dataMinuta": "2026-11-27",
    "dataCorrecao": "",
    "dataLiberacao": "",
-   "obs": "",
+   "obs": "dupla apelação. Fornecimento de medicamentos",
    "ctl": {
     "cartao": {
      "papeis": [
@@ -5617,7 +5670,18 @@
     "planilhaEtapa": "A fazer",
     "planilhaOrigem": "Pauta_Sessao_07-12-2026 (2).xlsx",
     "planilhaReferencia": "2026-11-24",
-    "planilhaDataMinuta": ""
+    "planilhaDataMinuta": "",
+    "mpf": "Incapaz (178, II)",
+    "parecer": "Com parecer",
+    "prelim": "Há preliminares",
+    "tempest": "Tempestivo",
+    "midias": "Não se aplica",
+    "resJulg": "Provido",
+    "consect": "Não",
+    "honor": "Invertidos",
+    "topico": "Não",
+    "editadoPor": "Planilha Google",
+    "editadoEm": "2026-12-01T05:15:28.062Z"
    }
   },
   {
@@ -5665,8 +5729,8 @@
      },
      "obsGeral": "Autos extraídos em 19/11/2026 (nova tentativa terminou por tempo esgotado)"
     },
-    "editadoPor": "Bruno",
-    "editadoEm": "2026-11-26T21:55:55.430Z",
+    "editadoPor": "Planilha Google",
+    "editadoEm": "2026-12-01T05:15:28.485Z",
     "lote": {
      "id": "0712-concurso",
      "item": 95,
@@ -5688,7 +5752,16 @@
     "planilhaEtapa": "A fazer",
     "planilhaOrigem": "Pauta_Sessao_07-12-2026 (2).xlsx",
     "planilhaReferencia": "2026-11-24",
-    "planilhaDataMinuta": ""
+    "planilhaDataMinuta": "",
+    "mpf": "Sem hipótese",
+    "prelim": "Sem preliminares",
+    "tempest": "Tempestivo",
+    "preparo": "Comprovado",
+    "midias": "Não se aplica",
+    "resJulg": "Desprovido",
+    "consect": "Não",
+    "honor": "Sem honorários recursais",
+    "topico": "Não"
    }
   },
   {
@@ -5757,7 +5830,7 @@
    "criterioCorrecao": "escolha manual",
    "julgamento": "",
    "resultado": "",
-   "dataMinuta": "",
+   "dataMinuta": "2026-11-27",
    "dataCorrecao": "",
    "dataLiberacao": "",
    "obs": "",
@@ -5777,8 +5850,8 @@
       "id": "332062056"
      }
     },
-    "editadoPor": "José",
-    "editadoEm": "2026-11-27T18:25:49.983Z"
+    "editadoPor": "Planilha Google",
+    "editadoEm": "2026-12-01T05:15:28.877Z"
    }
   },
   {
@@ -5840,7 +5913,7 @@
    "criterioCorrecao": "mesa de designação",
    "julgamento": "",
    "resultado": "",
-   "dataMinuta": "",
+   "dataMinuta": "2026-11-30",
    "dataCorrecao": "",
    "dataLiberacao": "",
    "obs": "",
@@ -5861,8 +5934,8 @@
       "Réu/ré"
      ]
     },
-    "editadoPor": "Bruno",
-    "editadoEm": "2026-11-21T01:35:48.424Z",
+    "editadoPor": "Planilha Google",
+    "editadoEm": "2026-12-01T05:15:29.283Z",
     "lote": {
      "id": "0712-concurso",
      "item": 99,
@@ -5889,7 +5962,7 @@
    "dataMinuta": "2026-11-23",
    "dataCorrecao": "",
    "dataLiberacao": "",
-   "obs": "",
+   "obs": "2 VERSÕES",
    "ctl": {
     "cartao": {
      "papeis": [
@@ -5900,7 +5973,9 @@
     "planilhaEtapa": "Minutado",
     "planilhaOrigem": "Pauta_Sessao_07-12-2026 (2).xlsx",
     "planilhaReferencia": "2026-11-24",
-    "planilhaDataMinuta": "2026-11-23"
+    "planilhaDataMinuta": "2026-11-23",
+    "editadoPor": "Planilha Google",
+    "editadoEm": "2026-12-01T05:15:29.709Z"
    }
   },
   {
@@ -5918,7 +5993,7 @@
    "dataMinuta": "2026-11-25",
    "dataCorrecao": "",
    "dataLiberacao": "",
-   "obs": "",
+   "obs": "Perdimento veiculo",
    "ctl": {
     "cartao": {
      "papeis": [
@@ -5945,8 +6020,8 @@
     "planilhaOrigem": "Pauta_Sessao_07-12-2026 (2).xlsx",
     "planilhaReferencia": "2026-11-24",
     "planilhaDataMinuta": "",
-    "editadoPor": "Bruno",
-    "editadoEm": "2026-11-26T21:56:04.929Z",
+    "editadoPor": "Planilha Google",
+    "editadoEm": "2026-12-01T05:15:29.714Z",
     "tempest": "Tempestivo",
     "repres": "Dispensada (procurador público)",
     "parecer": "Com parecer"
@@ -5964,7 +6039,7 @@
    "criterioCorrecao": "mesa de designação",
    "julgamento": "",
    "resultado": "",
-   "dataMinuta": "",
+   "dataMinuta": "2026-11-27",
    "dataCorrecao": "",
    "dataLiberacao": "",
    "obs": "",
@@ -5984,8 +6059,8 @@
       }
      ]
     },
-    "editadoPor": "Bruno",
-    "editadoEm": "2026-11-21T03:35:37.898Z",
+    "editadoPor": "Planilha Google",
+    "editadoEm": "2026-12-01T05:15:29.718Z",
     "planilhaEtapa": "A fazer",
     "planilhaOrigem": "Pauta_Sessao_07-12-2026 (2).xlsx",
     "planilhaReferencia": "2026-11-24",
@@ -6105,7 +6180,7 @@
    "criterioCorrecao": "escolha manual",
    "julgamento": "",
    "resultado": "",
-   "dataMinuta": "",
+   "dataMinuta": "2026-11-27",
    "dataCorrecao": "",
    "dataLiberacao": "",
    "obs": "",
@@ -6119,7 +6194,9 @@
     "planilhaEtapa": "A fazer",
     "planilhaOrigem": "Pauta_Sessao_07-12-2026 (2).xlsx",
     "planilhaReferencia": "2026-11-24",
-    "planilhaDataMinuta": ""
+    "planilhaDataMinuta": "",
+    "editadoPor": "Planilha Google",
+    "editadoEm": "2026-12-01T05:15:30.132Z"
    }
   },
   {
@@ -6134,7 +6211,7 @@
    "criterioCorrecao": "escolha manual",
    "julgamento": "",
    "resultado": "",
-   "dataMinuta": "",
+   "dataMinuta": "2026-11-30",
    "dataCorrecao": "",
    "dataLiberacao": "",
    "obs": "",
@@ -6148,7 +6225,9 @@
     "planilhaEtapa": "A fazer",
     "planilhaOrigem": "Pauta_Sessao_07-12-2026 (2).xlsx",
     "planilhaReferencia": "2026-11-24",
-    "planilhaDataMinuta": ""
+    "planilhaDataMinuta": "",
+    "editadoPor": "Planilha Google",
+    "editadoEm": "2026-12-01T05:15:30.585Z"
    }
   },
   {
@@ -6369,7 +6448,7 @@
    "criterioCorrecao": "mesa de designação",
    "julgamento": "",
    "resultado": "",
-   "dataMinuta": "",
+   "dataMinuta": "2026-11-27",
    "dataCorrecao": "",
    "dataLiberacao": "",
    "obs": "",
@@ -6384,8 +6463,8 @@
      },
      "obsGeral": "Autos extraídos em 19/11/2026"
     },
-    "editadoPor": "Bruno",
-    "editadoEm": "2026-11-21T01:35:52.577Z",
+    "editadoPor": "Planilha Google",
+    "editadoEm": "2026-12-01T05:15:30.985Z",
     "lote": {
      "id": "0712-concurso",
      "item": 113,
@@ -6494,8 +6573,18 @@
     "planilhaOrigem": "Pauta_Sessao_07-12-2026 (2).xlsx",
     "planilhaReferencia": "2026-11-24",
     "planilhaDataMinuta": "",
-    "editadoPor": "Bruno",
-    "editadoEm": "2026-11-26T21:56:58.853Z"
+    "editadoPor": "Planilha Google",
+    "editadoEm": "2026-12-01T05:15:31.377Z",
+    "mpf": "Mandado de segurança",
+    "parecer": "Com parecer",
+    "prelim": "Há preliminares",
+    "tempest": "Tempestivo",
+    "repres": "Regular",
+    "midias": "Não se aplica",
+    "resJulg": "Provido",
+    "consect": "Não",
+    "honor": "Sem honorários recursais",
+    "topico": "Não"
    }
   },
   {
@@ -6850,7 +6939,7 @@
    "dataMinuta": "2026-11-25",
    "dataCorrecao": "",
    "dataLiberacao": "",
-   "obs": "",
+   "obs": "ressarcimento entre entes",
    "ctl": {
     "resJulg": "A definir: apelação da União só sobre honorários",
     "cartao": {
@@ -6873,8 +6962,8 @@
      },
      "obsGeral": "Sentença 330667790: extinção sem mérito (artigo 485, VI, do CPC), honorários ao Estado; apelação da União 330667791. Par com o item 128"
     },
-    "editadoPor": "Bruno",
-    "editadoEm": "2026-11-26T21:57:27.520Z",
+    "editadoPor": "Planilha Google",
+    "editadoEm": "2026-12-01T05:15:31.808Z",
     "lote": {
      "id": "0712-med-entes",
      "item": 125,
@@ -6942,7 +7031,7 @@
    "criterioCorrecao": "escolha manual",
    "julgamento": "",
    "resultado": "",
-   "dataMinuta": "",
+   "dataMinuta": "2026-11-26",
    "dataCorrecao": "",
    "dataLiberacao": "",
    "obs": "",
@@ -6969,8 +7058,8 @@
       "Réu/ré"
      ]
     },
-    "editadoPor": "Bruno",
-    "editadoEm": "2026-11-21T01:36:23.430Z",
+    "editadoPor": "Planilha Google",
+    "editadoEm": "2026-12-01T05:15:31.812Z",
     "lote": {
      "id": "0712-avulsos",
      "item": 127,
@@ -6994,10 +7083,10 @@
    "criterioCorrecao": "escolha manual",
    "julgamento": "",
    "resultado": "",
-   "dataMinuta": "",
+   "dataMinuta": "2026-11-26",
    "dataCorrecao": "",
    "dataLiberacao": "",
-   "obs": "",
+   "obs": "ressarcimento entre entes",
    "ctl": {
     "resJulg": "A definir: apelação da União só sobre honorários",
     "cartao": {
@@ -7020,8 +7109,8 @@
      },
      "obsGeral": "Estado de MS pede ressarcimento de oncológico (R$ 366.022,90). Sentença 329437930: extinção por perda superveniente (Tema 1.234; Portaria GM/MS 6.212/2024), honorários contra a União. Apelação da União 329438032: afastar, recíprocos ou equidade. Efeito suspensivo não conhecido (decisão 389650526). MPF sem interesse (331583860). Par com o item 125"
     },
-    "editadoPor": "Bruno",
-    "editadoEm": "2026-11-21T01:36:27.687Z",
+    "editadoPor": "Planilha Google",
+    "editadoEm": "2026-12-01T05:15:32.287Z",
     "lote": {
      "id": "0712-med-entes",
      "item": 128,
@@ -7045,12 +7134,12 @@
    "criterioCorrecao": "escolha manual",
    "julgamento": "",
    "resultado": "",
-   "dataMinuta": "",
+   "dataMinuta": "2026-11-26",
    "dataCorrecao": "",
    "dataLiberacao": "",
    "obs": "",
    "ctl": {
-    "resJulg": "A definir pela prova (Tema 106/STJ), MPF pelo desprovimento",
+    "resJulg": "A definir pela prova (Tema 106/STJ); MPF pelo desprovimento",
     "cartao": {
      "tipoJ": "Apelação",
      "pendencias": [
@@ -7075,8 +7164,8 @@
       "Réu/ré"
      ]
     },
-    "editadoPor": "Bruno",
-    "editadoEm": "2026-11-21T01:36:34.128Z",
+    "editadoPor": "Planilha Google",
+    "editadoEm": "2026-12-01T05:15:32.720Z",
     "lote": {
      "id": "0712-avulsos",
      "item": 129,
@@ -7100,12 +7189,12 @@
    "criterioCorrecao": "escolha manual",
    "julgamento": "",
    "resultado": "",
-   "dataMinuta": "",
+   "dataMinuta": "2026-11-27",
    "dataCorrecao": "",
    "dataLiberacao": "",
    "obs": "",
    "ctl": {
-    "resJulg": "A definir pela prova (Tema 106/STJ), MPF pelo provimento",
+    "resJulg": "A definir pela prova (Tema 106/STJ); MPF pelo provimento",
     "cartao": {
      "tipoJ": "Apelação",
      "pendencias": [
@@ -7130,8 +7219,8 @@
       "Réu/ré"
      ]
     },
-    "editadoPor": "Bruno",
-    "editadoEm": "2026-11-21T01:36:38.303Z",
+    "editadoPor": "Planilha Google",
+    "editadoEm": "2026-12-01T05:15:33.121Z",
     "lote": {
      "id": "0712-avulsos",
      "item": 130,
@@ -7158,7 +7247,7 @@
    "dataMinuta": "2026-11-25",
    "dataCorrecao": "",
    "dataLiberacao": "",
-   "obs": "",
+   "obs": "provido- ACP e liquidação individual",
    "ctl": {
     "planilhaEtapa": "A fazer",
     "planilhaOrigem": "Pauta_Sessao_07-12-2026 (2).xlsx",
@@ -7180,8 +7269,8 @@
       "prot": "2024-10-14"
      }
     },
-    "editadoPor": "Bruno",
-    "editadoEm": "2026-11-26T21:57:52.688Z",
+    "editadoPor": "Planilha Google",
+    "editadoEm": "2026-12-01T05:15:33.495Z",
     "tempest": "Tempestivo"
    }
   },
@@ -7418,7 +7507,7 @@
    "criterioCorrecao": "escolha manual",
    "julgamento": "",
    "resultado": "",
-   "dataMinuta": "",
+   "dataMinuta": "2026-11-30",
    "dataCorrecao": "",
    "dataLiberacao": "",
    "obs": "",
@@ -7438,12 +7527,22 @@
       }
      ]
     },
-    "editadoPor": "Bruno",
-    "editadoEm": "2026-11-21T03:36:09.520Z",
+    "editadoPor": "Planilha Google",
+    "editadoEm": "2026-12-01T05:15:33.499Z",
     "planilhaEtapa": "A fazer",
     "planilhaOrigem": "Pauta_Sessao_07-12-2026 (2).xlsx",
     "planilhaReferencia": "2026-11-24",
-    "planilhaDataMinuta": ""
+    "planilhaDataMinuta": "",
+    "mpf": "Sem hipótese",
+    "prelim": "Há preliminares",
+    "tempest": "Tempestivo",
+    "preparo": "Justiça gratuita",
+    "repres": "Regular",
+    "midias": "Não se aplica",
+    "resJulg": "Desprovido",
+    "consect": "Não",
+    "honor": "Majorados",
+    "topico": "Não"
    }
   },
   {
@@ -7914,7 +8013,7 @@
    "criterioCorrecao": "escolha manual",
    "julgamento": "—",
    "resultado": "",
-   "dataMinuta": "",
+   "dataMinuta": "2026-11-27",
    "dataCorrecao": "",
    "dataLiberacao": "",
    "obs": "",
@@ -7929,7 +8028,9 @@
     "planilhaEtapa": "A fazer",
     "planilhaOrigem": "Pauta_Sessao_07-12-2026 (2).xlsx",
     "planilhaReferencia": "2026-11-24",
-    "planilhaDataMinuta": ""
+    "planilhaDataMinuta": "",
+    "editadoPor": "Planilha Google",
+    "editadoEm": "2026-12-01T05:15:33.855Z"
    }
   },
   {
@@ -7944,7 +8045,7 @@
    "criterioCorrecao": "escolha manual",
    "julgamento": "—",
    "resultado": "",
-   "dataMinuta": "",
+   "dataMinuta": "2026-11-27",
    "dataCorrecao": "",
    "dataLiberacao": "",
    "obs": "",
@@ -7953,7 +8054,9 @@
     "planilhaEtapa": "A fazer",
     "planilhaOrigem": "Pauta_Sessao_07-12-2026 (2).xlsx",
     "planilhaReferencia": "2026-11-24",
-    "planilhaDataMinuta": ""
+    "planilhaDataMinuta": "",
+    "editadoPor": "Planilha Google",
+    "editadoEm": "2026-12-01T05:15:34.307Z"
    }
   },
   {
@@ -8027,14 +8130,14 @@
    "dataMinuta": "2026-11-26",
    "dataCorrecao": "",
    "dataLiberacao": "",
-   "obs": "",
+   "obs": "Orçamento- provido",
    "ctl": {
     "planilhaEtapa": "A fazer",
     "planilhaOrigem": "Pauta_Sessao_07-12-2026 (2).xlsx",
     "planilhaReferencia": "2026-11-24",
     "planilhaDataMinuta": "",
-    "editadoPor": "Bruno",
-    "editadoEm": "2026-11-26T21:59:39.428Z"
+    "editadoPor": "Planilha Google",
+    "editadoEm": "2026-12-01T05:15:34.725Z"
    }
   },
   {
@@ -8049,10 +8152,10 @@
    "criterioCorrecao": "Histórico de assuntos",
    "julgamento": "",
    "resultado": "",
-   "dataMinuta": "",
-   "dataCorrecao": "",
+   "dataMinuta": "2026-11-26",
+   "dataCorrecao": "2026-12-01",
    "dataLiberacao": "",
-   "obs": "",
+   "obs": "cumprim ACP 1994",
    "ctl": {
     "cartao": {
      "papeis": [
@@ -8065,8 +8168,8 @@
      }
     },
     "midias": "Não se aplica",
-    "editadoPor": "Dalete",
-    "editadoEm": "2026-11-26T20:57:42.271Z",
+    "editadoPor": "Planilha Google",
+    "editadoEm": "2026-12-01T05:15:34.731Z",
     "planilhaEtapa": "A fazer",
     "planilhaOrigem": "Pauta_Sessao_07-12-2026 (2).xlsx",
     "planilhaReferencia": "2026-11-24",
@@ -8085,10 +8188,10 @@
    "criterioCorrecao": "escolha manual",
    "julgamento": "AI",
    "resultado": "",
-   "dataMinuta": "",
+   "dataMinuta": "2026-11-27",
    "dataCorrecao": "",
    "dataLiberacao": "",
-   "obs": "",
+   "obs": "AI tutela",
    "ctl": {
     "cartao": {
      "papeis": [
@@ -8099,7 +8202,9 @@
     "planilhaEtapa": "A fazer",
     "planilhaOrigem": "Pauta_Sessao_07-12-2026 (2).xlsx",
     "planilhaReferencia": "2026-11-24",
-    "planilhaDataMinuta": ""
+    "planilhaDataMinuta": "",
+    "editadoPor": "Planilha Google",
+    "editadoEm": "2026-12-01T05:15:35.157Z"
    }
   },
   {
@@ -8121,7 +8226,7 @@
    "ctl": {
     "resJulg": "Rejeitados",
     "cartao": {
-     "tipoJ": "Apelação",
+     "tipoJ": "Embargos de Declaração",
      "obsGeral": "Tema 1.302/STJ e LINDB",
      "pendencias": [
       {
@@ -8142,7 +8247,7 @@
       "Réu/ré"
      ]
     },
-    "editadoPor": "Bruno",
+    "editadoPor": "Planilha Google",
     "lote": {
      "id": "2886",
      "item": 152,
@@ -8158,7 +8263,7 @@
     "consect": "Não",
     "honor": "Sem honorários recursais",
     "topico": "Não",
-    "editadoEm": "2026-11-23T21:04:38.273Z",
+    "editadoEm": "2026-12-01T05:15:35.539Z",
     "historicoDesignacoes": [
      {
       "em": "2026-11-23T21:04:38.273Z",
@@ -8202,7 +8307,7 @@
    "ctl": {
     "resJulg": "Rejeitados",
     "cartao": {
-     "tipoJ": "Apelação",
+     "tipoJ": "Embargos de Declaração",
      "obsGeral": "Protesto interruptivo (Tema 880/STJ)",
      "pendencias": [
       {
@@ -8232,8 +8337,8 @@
       "Réu/ré"
      ]
     },
-    "editadoPor": "Bruno",
-    "editadoEm": "2026-11-23T21:04:38.511Z",
+    "editadoPor": "Planilha Google",
+    "editadoEm": "2026-12-01T05:15:36.012Z",
     "lote": {
      "id": "2886",
      "item": 153,
@@ -8292,7 +8397,7 @@
    "ctl": {
     "resJulg": "Rejeitados",
     "cartao": {
-     "tipoJ": "Apelação",
+     "tipoJ": "Embargos de Declaração",
      "pendencias": [
       {
        "desc": "O teor integral dos embargos de declaração da União, identificados no andamento como ID 404355836, não consta dos documentos selecionados. É necessário conferir e substituir a indicação “[VALIDAR]” pelas alegações efetivamente apresentadas.",
@@ -8318,7 +8423,7 @@
       "Réu/ré"
      ]
     },
-    "editadoPor": "Bruno",
+    "editadoPor": "Planilha Google",
     "lote": {
      "id": "2886",
      "item": 154,
@@ -8334,7 +8439,7 @@
     "consect": "Não",
     "honor": "Sem honorários recursais",
     "topico": "Não",
-    "editadoEm": "2026-11-23T21:04:38.760Z",
+    "editadoEm": "2026-12-01T05:15:36.412Z",
     "historicoDesignacoes": [
      {
       "em": "2026-11-23T21:04:38.760Z",
@@ -8427,7 +8532,7 @@
    "ctl": {
     "resJulg": "Rejeitados",
     "cartao": {
-     "tipoJ": "Apelação",
+     "tipoJ": "Embargos de Declaração",
      "pendencias": [
       {
        "desc": "A petição de embargos de declaração indicada no andamento como documento ID 404256992 não consta entre os documentos disponibilizados. É necessário conferir o teor da peça para confirmar os vícios alegados e se há pedido de multa.",
@@ -8459,7 +8564,7 @@
       "Réu/ré"
      ]
     },
-    "editadoPor": "Bruno",
+    "editadoPor": "Planilha Google",
     "lote": {
      "id": "2886",
      "item": 156,
@@ -8475,7 +8580,7 @@
     "consect": "Não",
     "honor": "Sem honorários recursais",
     "topico": "Não",
-    "editadoEm": "2026-11-23T21:04:39.277Z",
+    "editadoEm": "2026-12-01T05:15:36.829Z",
     "historicoDesignacoes": [
      {
       "em": "2026-11-23T21:04:39.277Z",
@@ -8519,7 +8624,7 @@
    "ctl": {
     "resJulg": "Rejeitados",
     "cartao": {
-     "tipoJ": "Apelação",
+     "tipoJ": "Embargos de Declaração",
      "obsGeral": "Agravo interno anterior",
      "pendencias": [
       {
@@ -8540,7 +8645,7 @@
       "Réu/ré"
      ]
     },
-    "editadoPor": "Bruno",
+    "editadoPor": "Planilha Google",
     "lote": {
      "id": "2886",
      "item": 157,
@@ -8556,7 +8661,7 @@
     "consect": "Não",
     "honor": "Sem honorários recursais",
     "topico": "Não",
-    "editadoEm": "2026-11-23T21:04:39.511Z",
+    "editadoEm": "2026-12-01T05:15:37.216Z",
     "historicoDesignacoes": [
      {
       "em": "2026-11-23T21:04:39.511Z",
@@ -8600,7 +8705,7 @@
    "ctl": {
     "resJulg": "Rejeitados",
     "cartao": {
-     "tipoJ": "Apelação",
+     "tipoJ": "Embargos de Declaração",
      "pendencias": [
       {
        "desc": "[VALIDAR] O inteiro teor dos embargos de declaração, especialmente os vícios apontados, os argumentos apresentados e os dispositivos indicados para prequestionamento, não foi localizado entre os documentos disponibilizados. A síntese das contrarrazões não detalha as alegações específicas.",
@@ -8620,7 +8725,7 @@
       "Réu/ré"
      ]
     },
-    "editadoPor": "Bruno",
+    "editadoPor": "Planilha Google",
     "lote": {
      "id": "2886",
      "item": 158,
@@ -8636,7 +8741,7 @@
     "consect": "Não",
     "honor": "Sem honorários recursais",
     "topico": "Não",
-    "editadoEm": "2026-11-23T21:04:39.753Z",
+    "editadoEm": "2026-12-01T05:15:37.707Z",
     "historicoDesignacoes": [
      {
       "em": "2026-11-23T21:04:39.753Z",
@@ -8673,15 +8778,17 @@
    "criterioCorrecao": "regra · julgamento",
    "julgamento": "AgInt",
    "resultado": "",
-   "dataMinuta": "",
+   "dataMinuta": "2026-11-27",
    "dataCorrecao": "",
    "dataLiberacao": "",
-   "obs": "",
+   "obs": "ED rejeitado",
    "ctl": {
     "planilhaEtapa": "A fazer",
     "planilhaOrigem": "Pauta_Sessao_07-12-2026 (2).xlsx",
     "planilhaReferencia": "2026-11-24",
-    "planilhaDataMinuta": ""
+    "planilhaDataMinuta": "",
+    "editadoPor": "Planilha Google",
+    "editadoEm": "2026-12-01T05:15:38.191Z"
    }
   },
   {
@@ -8696,7 +8803,7 @@
    "criterioCorrecao": "Histórico de assuntos",
    "julgamento": "AgInt",
    "resultado": "",
-   "dataMinuta": "",
+   "dataMinuta": "2026-11-30",
    "dataCorrecao": "",
    "dataLiberacao": "",
    "obs": "",
@@ -8707,8 +8814,8 @@
       "Autor(a)"
      ]
     },
-    "editadoPor": "Bruno",
-    "editadoEm": "2026-11-23T21:04:40.001Z",
+    "editadoPor": "Planilha Google",
+    "editadoEm": "2026-12-01T05:15:38.615Z",
     "historicoDesignacoes": [
      {
       "em": "2026-11-23T21:04:40.001Z",
@@ -8725,7 +8832,14 @@
     "planilhaEtapa": "A fazer",
     "planilhaOrigem": "Pauta_Sessao_07-12-2026 (2).xlsx",
     "planilhaReferencia": "2026-11-24",
-    "planilhaDataMinuta": ""
+    "planilhaDataMinuta": "",
+    "mpf": "Sem hipótese",
+    "prelim": "Sem preliminares",
+    "tempest": "Tempestivo",
+    "preparo": "Não se aplica",
+    "repres": "Regular",
+    "midias": "Não se aplica",
+    "resJulg": "Rejeitados"
    }
   },
   {
@@ -8740,10 +8854,10 @@
    "criterioCorrecao": "escolha manual",
    "julgamento": "ED",
    "resultado": "",
-   "dataMinuta": "",
+   "dataMinuta": "2026-11-30",
    "dataCorrecao": "",
    "dataLiberacao": "",
-   "obs": "ED",
+   "obs": "ED - S.O. - adv VIVIANE MONTOVANI",
    "ctl": {
     "cartao": {
      "papeis": [
@@ -8759,8 +8873,8 @@
       "pedido": "so-bcbcef6edffd"
      }
     },
-    "editadoPor": "Bruno",
-    "editadoEm": "2026-11-23T21:04:40.253Z",
+    "editadoPor": "Planilha Google",
+    "editadoEm": "2026-12-01T05:15:39.014Z",
     "historicoDesignacoes": [
      {
       "em": "2026-11-23T21:04:40.253Z",
@@ -8851,7 +8965,7 @@
    "dataMinuta": "2026-11-24",
    "dataCorrecao": "2026-11-26",
    "dataLiberacao": "",
-   "obs": "ED",
+   "obs": "ED - voto refeito - Alex",
    "ctl": {
     "cartao": {
      "papeis": [
@@ -8859,8 +8973,8 @@
       "Autor(a)"
      ]
     },
-    "editadoPor": "Bruno",
-    "editadoEm": "2026-11-26T21:59:57.958Z",
+    "editadoPor": "Planilha Google",
+    "editadoEm": "2026-12-01T05:15:39.432Z",
     "historicoDesignacoes": [
      {
       "em": "2026-11-23T21:04:40.752Z",
@@ -9045,7 +9159,7 @@
    "dataMinuta": "2026-11-24",
    "dataCorrecao": "2026-11-26",
    "dataLiberacao": "",
-   "obs": "ED",
+   "obs": "ED - voto refeito - Alex",
    "ctl": {
     "meta": "M2",
     "cartao": {
@@ -9058,8 +9172,8 @@
     "planilhaOrigem": "Pauta_Sessao_07-12-2026 (2).xlsx",
     "planilhaReferencia": "2026-11-24",
     "planilhaDataMinuta": "2026-11-24",
-    "editadoPor": "Bruno",
-    "editadoEm": "2026-11-26T22:00:17.168Z"
+    "editadoPor": "Planilha Google",
+    "editadoEm": "2026-12-01T05:15:39.436Z"
    }
   },
   {
@@ -9074,7 +9188,7 @@
    "criterioCorrecao": "regra · julgamento",
    "julgamento": "ED",
    "resultado": "",
-   "dataMinuta": "",
+   "dataMinuta": "2026-11-30",
    "dataCorrecao": "",
    "dataLiberacao": "",
    "obs": "",
@@ -9088,7 +9202,16 @@
     "planilhaEtapa": "A fazer",
     "planilhaOrigem": "Pauta_Sessao_07-12-2026 (2).xlsx",
     "planilhaReferencia": "2026-11-24",
-    "planilhaDataMinuta": ""
+    "planilhaDataMinuta": "",
+    "mpf": "Sem hipótese",
+    "prelim": "Sem preliminares",
+    "tempest": "Tempestivo",
+    "preparo": "Não se aplica",
+    "repres": "Regular",
+    "midias": "Não se aplica",
+    "resJulg": "Rejeitados",
+    "editadoPor": "Planilha Google",
+    "editadoEm": "2026-12-01T05:15:39.440Z"
    }
   },
   {
@@ -9103,8 +9226,8 @@
    "criterioCorrecao": "escolha manual",
    "julgamento": "ED",
    "resultado": "",
-   "dataMinuta": "",
-   "dataCorrecao": "",
+   "dataMinuta": "2026-11-30",
+   "dataCorrecao": "2026-12-01",
    "dataLiberacao": "",
    "obs": "ED",
    "ctl": {
@@ -9114,8 +9237,8 @@
       "Réu/ré"
      ]
     },
-    "editadoPor": "Bruno",
-    "editadoEm": "2026-11-23T21:04:41.730Z",
+    "editadoPor": "Planilha Google",
+    "editadoEm": "2026-12-01T05:15:39.809Z",
     "historicoDesignacoes": [
      {
       "em": "2026-11-23T21:04:41.730Z",
@@ -9252,8 +9375,8 @@
    "criterioCorrecao": "escolha manual",
    "julgamento": "ED",
    "resultado": "",
-   "dataMinuta": "",
-   "dataCorrecao": "",
+   "dataMinuta": "2026-11-30",
+   "dataCorrecao": "2026-12-01",
    "dataLiberacao": "",
    "obs": "ED",
    "ctl": {
@@ -9263,8 +9386,8 @@
       "Réu/ré"
      ]
     },
-    "editadoPor": "Bruno",
-    "editadoEm": "2026-11-23T21:04:42.522Z",
+    "editadoPor": "Planilha Google",
+    "editadoEm": "2026-12-01T05:15:40.377Z",
     "historicoDesignacoes": [
      {
       "em": "2026-11-23T21:04:42.522Z",
@@ -9402,7 +9525,7 @@
    "julgamento": "ED",
    "resultado": "",
    "dataMinuta": "2026-11-26",
-   "dataCorrecao": "",
+   "dataCorrecao": "2026-12-01",
    "dataLiberacao": "",
    "obs": "ED",
    "ctl": {
@@ -9412,8 +9535,8 @@
       "Autor(a)"
      ]
     },
-    "editadoPor": "Bruno",
-    "editadoEm": "2026-11-26T22:00:27.054Z",
+    "editadoPor": "Planilha Google",
+    "editadoEm": "2026-12-01T05:15:40.779Z",
     "historicoDesignacoes": [
      {
       "em": "2026-11-23T21:04:43.219Z",
@@ -9479,7 +9602,7 @@
    "criterioCorrecao": "escolha manual",
    "julgamento": "—",
    "resultado": "",
-   "dataMinuta": "",
+   "dataMinuta": "2026-11-30",
    "dataCorrecao": "",
    "dataLiberacao": "",
    "obs": "",
@@ -9491,8 +9614,8 @@
       "Réu/ré"
      ]
     },
-    "editadoPor": "Bruno",
-    "editadoEm": "2026-11-23T21:04:43.449Z",
+    "editadoPor": "Planilha Google",
+    "editadoEm": "2026-12-01T05:15:41.162Z",
     "historicoDesignacoes": [
      {
       "em": "2026-11-23T21:04:43.449Z",
@@ -9509,7 +9632,14 @@
     "planilhaEtapa": "A fazer",
     "planilhaOrigem": "Pauta_Sessao_07-12-2026 (2).xlsx",
     "planilhaReferencia": "2026-11-24",
-    "planilhaDataMinuta": ""
+    "planilhaDataMinuta": "",
+    "mpf": "Sem hipótese",
+    "prelim": "Sem preliminares",
+    "tempest": "Tempestivo",
+    "preparo": "Não se aplica",
+    "repres": "Regular",
+    "midias": "Não se aplica",
+    "resJulg": "Rejeitados"
    }
   },
   {
@@ -9681,8 +9811,8 @@
       "Autor(a)"
      ]
     },
-    "editadoPor": "Bruno",
-    "editadoEm": "2026-11-26T22:00:36.027Z",
+    "editadoPor": "Planilha Google",
+    "editadoEm": "2026-12-01T05:15:41.632Z",
     "historicoDesignacoes": [
      {
       "em": "2026-11-23T21:04:44.407Z",
@@ -9699,7 +9829,16 @@
     "planilhaEtapa": "A fazer",
     "planilhaOrigem": "Pauta_Sessao_07-12-2026 (2).xlsx",
     "planilhaReferencia": "2026-11-24",
-    "planilhaDataMinuta": ""
+    "planilhaDataMinuta": "",
+    "mpf": "Sem hipótese",
+    "prelim": "Sem preliminares",
+    "tempest": "Tempestivo",
+    "preparo": "Não se aplica",
+    "midias": "Não se aplica",
+    "resJulg": "Rejeitados",
+    "consect": "Não",
+    "honor": "Sem honorários recursais",
+    "topico": "Não"
    }
   },
   {
@@ -9829,7 +9968,7 @@
    "criterioCorrecao": "escolha manual",
    "julgamento": "—",
    "resultado": "",
-   "dataMinuta": "",
+   "dataMinuta": "2026-11-30",
    "dataCorrecao": "",
    "dataLiberacao": "",
    "obs": "",
@@ -9841,8 +9980,8 @@
       "Autor(a)"
      ]
     },
-    "editadoPor": "Bruno",
-    "editadoEm": "2026-11-23T21:04:45.119Z",
+    "editadoPor": "Planilha Google",
+    "editadoEm": "2026-12-01T05:15:42.026Z",
     "historicoDesignacoes": [
      {
       "em": "2026-11-23T21:04:45.119Z",
@@ -9859,7 +9998,14 @@
     "planilhaEtapa": "A fazer",
     "planilhaOrigem": "Pauta_Sessao_07-12-2026 (2).xlsx",
     "planilhaReferencia": "2026-11-24",
-    "planilhaDataMinuta": ""
+    "planilhaDataMinuta": "",
+    "mpf": "Sem hipótese",
+    "prelim": "Sem preliminares",
+    "tempest": "Tempestivo",
+    "preparo": "Não se aplica",
+    "repres": "Regular",
+    "midias": "Não se aplica",
+    "resJulg": "Rejeitados"
    }
   },
   {
@@ -9874,7 +10020,7 @@
    "criterioCorrecao": "regra · julgamento",
    "julgamento": "ED",
    "resultado": "",
-   "dataMinuta": "",
+   "dataMinuta": "2026-11-30",
    "dataCorrecao": "",
    "dataLiberacao": "",
    "obs": "",
@@ -9883,7 +10029,16 @@
     "planilhaEtapa": "A fazer",
     "planilhaOrigem": "Pauta_Sessao_07-12-2026 (2).xlsx",
     "planilhaReferencia": "2026-11-24",
-    "planilhaDataMinuta": ""
+    "planilhaDataMinuta": "",
+    "mpf": "Sem hipótese",
+    "prelim": "Sem preliminares",
+    "tempest": "Tempestivo",
+    "preparo": "Não se aplica",
+    "repres": "Regular",
+    "midias": "Não se aplica",
+    "resJulg": "Rejeitados",
+    "editadoPor": "Planilha Google",
+    "editadoEm": "2026-12-01T05:15:42.444Z"
    }
   },
   {
@@ -9901,7 +10056,7 @@
    "dataMinuta": "2026-11-24",
    "dataCorrecao": "2026-11-24",
    "dataLiberacao": "",
-   "obs": "REFAZER - ED prescrição e interrupção",
+   "obs": "ED prescrição e interrupção",
    "ctl": {
     "cartao": {
      "papeis": [
@@ -9917,8 +10072,8 @@
       "prot": "2026-09-02"
      }
     },
-    "editadoPor": "Dalete",
-    "editadoEm": "2026-11-24T21:19:01.069Z",
+    "editadoPor": "Planilha Google",
+    "editadoEm": "2026-12-01T05:15:42.862Z",
     "historicoDesignacoes": [
      {
       "em": "2026-11-23T21:04:45.367Z",
@@ -10043,7 +10198,7 @@
    "dataMinuta": "2026-11-24",
    "dataCorrecao": "2026-11-26",
    "dataLiberacao": "",
-   "obs": "ED",
+   "obs": "ED - voto refeito - Alex",
    "ctl": {
     "cartao": {
      "papeis": [
@@ -10051,8 +10206,8 @@
       "Réu/ré"
      ]
     },
-    "editadoPor": "Bruno",
-    "editadoEm": "2026-11-26T22:00:49.214Z",
+    "editadoPor": "Planilha Google",
+    "editadoEm": "2026-12-01T05:15:42.868Z",
     "historicoDesignacoes": [
      {
       "em": "2026-11-23T21:04:45.845Z",
@@ -10089,8 +10244,8 @@
    "criterioCorrecao": "escolha manual",
    "julgamento": "ED",
    "resultado": "",
-   "dataMinuta": "",
-   "dataCorrecao": "",
+   "dataMinuta": "2026-11-30",
+   "dataCorrecao": "2026-12-01",
    "dataLiberacao": "",
    "obs": "ED",
    "ctl": {
@@ -10100,8 +10255,8 @@
       "Autor(a)"
      ]
     },
-    "editadoPor": "Bruno",
-    "editadoEm": "2026-11-23T21:04:46.093Z",
+    "editadoPor": "Planilha Google",
+    "editadoEm": "2026-12-01T05:15:42.872Z",
     "historicoDesignacoes": [
      {
       "em": "2026-11-23T21:04:46.093Z",
@@ -10138,8 +10293,8 @@
    "criterioCorrecao": "escolha manual",
    "julgamento": "ED",
    "resultado": "",
-   "dataMinuta": "",
-   "dataCorrecao": "",
+   "dataMinuta": "2026-11-30",
+   "dataCorrecao": "2026-12-01",
    "dataLiberacao": "",
    "obs": "ED",
    "ctl": {
@@ -10149,8 +10304,8 @@
       "Réu/ré"
      ]
     },
-    "editadoPor": "Bruno",
-    "editadoEm": "2026-11-23T21:04:46.333Z",
+    "editadoPor": "Planilha Google",
+    "editadoEm": "2026-12-01T05:15:43.261Z",
     "historicoDesignacoes": [
      {
       "em": "2026-11-23T21:04:46.333Z",
