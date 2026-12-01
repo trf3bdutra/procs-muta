@@ -6,7 +6,7 @@
   "arquivo": "acervo/fonte.json",
   "chave": "processo"
  },
- "atualizado_em": "2026-12-01T15:44:15.402Z",
+ "atualizado_em": "2026-12-01T19:34:28.386Z",
  "registros": [
   {
    "processo": "0000008-23.2025.4.03.6000",
@@ -168599,17 +168599,17 @@
    "processo": "5000982-82.2024.4.03.6202",
    "origem": {
     "Sentença - Decisão": "",
-    "Sentença - ID": "",
+    "Sentença - ID": "352510623",
     "Sentença - Honorários": "",
     "Sentença - Custas": "",
     "Sentença - Resultado": "",
     "Sentença - Fundamento": "",
     "Sentença - Providências": "",
-    "Contrarrazões - Situação": "",
+    "Contrarrazões - Situação": "apresentadas",
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-01T05:15:26.933Z",
+    "atualizado_em": "2026-12-01T19:34:28.386Z",
     "Origem - Juízo": "2ª Vara Federal de Dourados",
     "Origem - Documentos 1G": [
      {
@@ -168668,7 +168668,7 @@
     "Observação da Representação": "",
     "MPF": "Com parecer",
     "MPF - Custos Legis": "Idoso em risco",
-    "ID do Parecer MPF": "",
+    "ID do Parecer MPF": "408729816",
     "Parecer - Sentido": "",
     "MPF - Info adicional": "",
     "Observação MPF": "",
@@ -168686,7 +168686,8 @@
     "Intercorrências": "",
     "Síntese Processual": "",
     "Especificidades": "",
-    "Status da triagem": "Triado"
+    "Status da triagem": "Triado",
+    "MPF - Data": "2026-11-04"
    },
    "producao": {
     "Destino": "Sessão",

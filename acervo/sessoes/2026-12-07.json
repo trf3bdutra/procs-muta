@@ -3,7 +3,7 @@
  "versao": 1,
  "nome": "07/12/2026",
  "date": "2026-12-07",
- "atualizadoEm": "2026-12-01T05:15:43.261Z",
+ "atualizadoEm": "2026-12-01T19:34:31.940Z",
  "itens": [
   {
    "cnj": "5000899-21.2023.4.03.6002",
@@ -5394,14 +5394,21 @@
      "papeis": [
       "Autor(a)",
       "Réu/ré"
-     ]
+     ],
+     "orig": {
+      "id": "352510623",
+      "tipo": "Sentença"
+     },
+     "mpfx": {
+      "id": "408729816"
+     }
     },
     "planilhaEtapa": "A fazer",
     "planilhaOrigem": "Pauta_Sessao_07-12-2026 (2).xlsx",
     "planilhaReferencia": "2026-11-24",
     "planilhaDataMinuta": "",
-    "editadoPor": "Planilha Google",
-    "editadoEm": "2026-12-01T05:15:26.754Z",
+    "editadoPor": "Bruno",
+    "editadoEm": "2026-12-01T19:34:31.940Z",
     "mpf": "Idoso em risco",
     "parecer": "Com parecer",
     "prelim": "Há preliminares",
