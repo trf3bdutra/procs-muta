@@ -248,7 +248,7 @@ def roteiros(H, rot):
                           + ('<p class="mn-obs">Fonte: %s</p>' % e(it['fn']) if it.get('fn') else '') + '</div>')
         secs.append('<div class="mn-sec" id="mn-%s"><h3><span class="h3n">R.%d</span>%s</h3><p class="mn-k rt-g">%s</p>%s%s</div>'
                     % (sid, i + 1, e(b['nome']), e(rotulo), ('<p class="mn-lead">%s</p>' % e(b['nota'])) if b.get('nota') else '', corpo))
-    cap = ('<section class="mn-cap" id="mn-roteiros" data-aba="padroes"><h2><span>R</span>Roteiros da minuta por assunto</h2>'
+    cap = ('<section class="mn-cap" id="mn-roteiros" data-aba="manual"><h2><span>R</span>Roteiros da minuta por assunto</h2>'
            '<div class="cap-meta"><span class="cap-st">%d seções · %d perguntas · %d essenciais</span><nav class="cap-ix" aria-label="Seções do capítulo">%s</nav></div>'
            '<p class="mn-lead">Perguntas do catálogo do gabinete para conferir a minuta, por assunto, espécie de recurso e temas transversais, com a orientação e a fórmula de cada uma. '
            'No Minutário, o roteiro está fora por ora.</p>%s</section>') % (len(ordem), n, ness, ''.join(ix), ''.join(secs))
@@ -258,9 +258,9 @@ def roteiros(H, rot):
     if a not in H:
         return H
     H = H.replace(a, cap + a, 1)
-    t = '</ol><div class="lab tp" data-aba="manual">Anexos</div>'
+    t = '<div class="lab tp" data-aba="manual">Anexos</div>'
     if t in H:
-        H = H.replace(t, '<li><a href="#mn-roteiros" data-mngo="roteiros">Roteiros por assunto</a><ol>%s</ol></li>%s' % (''.join(toc), t), 1)
+        H = H.replace(t, '<div class="lab tp" data-aba="manual">Roteiros</div><ol data-aba="manual"><li><a href="#mn-roteiros" data-mngo="roteiros">Roteiros por assunto</a><ol>%s</ol></li></ol>%s' % (''.join(toc), t), 1)
     return H.replace('</head>', css + '</head>', 1) if '</head>' in H else css + H
 
 

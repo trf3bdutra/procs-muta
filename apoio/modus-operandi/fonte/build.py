@@ -234,7 +234,7 @@ def montar(var):
     MANUAL, _rel = sincroniza((H/'diretrizes_manual.html').read_text(encoding='utf-8'), dir_)
     if _rel: print('manual de redação ← diretrizes:', _rel)
     from manual_sync import roteiros as _roteiros
-    MANUAL = _roteiros(MANUAL, _ROT)  # Padrões decisórios › Roteiros por assunto (fora do Minutário por ora)
+    MANUAL = _roteiros(MANUAL, _ROT)  # Diretrizes públicas › Roteiros por assunto (fora do Minutário por ora)
     from manual_sync import orientacoes as _orientacoes
     MANUAL = _orientacoes(MANUAL, _ORI, ler(H/'editorial_pecas.json'))  # Diretrizes › 7. Orientações por parte e bloco (no Minutário, só em balão)
     t = troca(t, '<section id="v-dir" hidden>', '<script type="application/json" id="dir-manual">' + json.dumps(MANUAL, ensure_ascii=False).replace('<', '\\u003c') + '</script>\n<section id="v-dir" hidden>')
