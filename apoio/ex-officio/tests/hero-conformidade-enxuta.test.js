@@ -83,3 +83,11 @@ test('revisão: dados do caso não mudam a nota; parágrafo repetido leva a ocor
   const rep = a.itens.filter(x => x.pos && x.pos.alvo === 'recurso recurso').map(x => x.pos.ocorr).sort();
   assert.deepEqual(rep, [0, 1]);
 });
+
+test('revisão: elementos procurados na parte certa; voto-vista é voto', () => {
+  /* "Ante o exposto," transcrito no relatório não supre o dispositivo do voto */
+  const semDisp = M.enxuto(['RELATÓRIO', 'Trata-se de apelação à sentença que concluiu: “Ante o exposto, julgo improcedente.”', 'Ante o exposto, julgo improcedente o pedido.', 'É o relatório.', 'VOTO', 'Senhores Desembargadores, a apelação não prospera.', 'É como voto.'], {});
+  assert.ok(semDisp.blocos[0].itens.some(x => /Ante o exposto/.test(x.msg)), JSON.stringify(semDisp.elementos));
+  const vista = M.enxuto(['RELATÓRIO', 'Trata-se de apelação.', 'É o relatório.', 'VOTO-VISTA', 'Senhores Desembargadores, peço vênia.', 'Ante o exposto, nego provimento à apelação.', 'É como voto.'], {});
+  assert.ok(vista.elementos.find(e => e.nome === 'Voto').ok, 'VOTO-VISTA conta como Voto');
+});

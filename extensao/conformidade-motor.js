@@ -535,10 +535,11 @@ function analisar(paragrafos, ctx) {
    Fica de fora o que depende da ficha ou do prontuário (IDʼs fora do prontuário, MPF, questões, honorários
    registrados), a conferência cruzada com a ficha, a frase longa e o ID ausente da cronologia lida. */
 var ELEM = {
-  acordao: [['Relatório', /^relat[óo]rio\.?$/i], ['“É o relatório.”', /^É o relatório\.$/], ['Voto', /^voto\.?$/i], ['“Senhores Desembargadores,”', /Senhores Desembargadores,/],
-    ['“Ante o exposto,” no dispositivo', /^Ante o exposto,/], ['“É como voto.”', /^É como voto\.$/], ['Ementa', /^e\s*m\s*e\s*n\s*t\s*a\.?$/i],
-    ['Cabeçalho da ementa em caixa alta', /^[A-ZÁÉÍÓÚÂÊÔÃÕÇ][A-ZÁÉÍÓÚÂÊÔÃÕÇ ,]{6,}\./], ['I. Caso em exame', /^I\.\s*Caso em exame/i], ['II. Questão em discussão', /^II\.\s*Quest[ãa]o em discuss[ãa]o/i],
-    ['III. Razões de decidir', /^III\.\s*Raz[õo]es de decidir/i], ['IV. Dispositivo', /^IV\.\s*Dispositivo/i]],
+  /* no acórdão, cada elemento é procurado na sua parte (título da parte: o mesmo reconhecimento de partes(), com voto-vista) */
+  acordao: [['Relatório', 'relatorio'], ['“É o relatório.”', /^É o relatório\.$/, 'relatorio'], ['Voto', 'voto'], ['“Senhores Desembargadores,”', /Senhores Desembargadores,/, 'voto'],
+    ['“Ante o exposto,” no dispositivo', /^Ante o exposto,/, 'voto'], ['“É como voto.”', /^É como voto\.$/, 'voto'], ['Ementa', 'ementa'],
+    ['Cabeçalho da ementa em caixa alta', /^[A-ZÁÉÍÓÚÂÊÔÃÕÇ][A-ZÁÉÍÓÚÂÊÔÃÕÇ ,]{6,}\./, 'ementa'], ['I. Caso em exame', /^I\.\s*Caso em exame/i, 'ementa'], ['II. Questão em discussão', /^II\.\s*Quest[ãa]o em discuss[ãa]o/i, 'ementa'],
+    ['III. Razões de decidir', /^III\.\s*Raz[õo]es de decidir/i, 'ementa'], ['IV. Dispositivo', /^IV\.\s*Dispositivo/i, 'ementa']],
   decisao: [['“Vistos.”', /^Vistos\.?$/], ['“Trata-se de …”', /^Trata-se de /], ['“Ante o exposto,” no dispositivo', /^Ante o exposto,/], ['“Publique-se. Intime-se.”', /^(Publique-se\.\s*)?Intimem?-se\./]],
   despacho: [['“Vistos.”', /^Vistos\.?$/], ['“Intime-se.”', /Intimem?-se\./]]
 };
@@ -560,7 +561,12 @@ function enxuto(paragrafos, ctx) {
   var c = Object.assign({}, ctx || {}); ['prontuario', 'cartao', 'autos', 'autosTodos', 'questoes', 'fluxo', 'classe'].forEach(function (k) { delete c[k]; });
   var r = analisar(paragrafos, c);
   var ps = (paragrafos || []).map(function (p) { return S(typeof p === 'string' ? p : p.t); }).filter(Boolean);
-  var L = ELEM[r.peca] || [], elementos = L.map(function (e) { return { nome: e[0], ok: ps.some(function (t) { return e[1].test(t); }) }; });
+  var PP = partes(ps.map(function (t) { return { t: t }; }));
+  var L = ELEM[r.peca] || [], elementos = L.map(function (e) {
+    if (typeof e[1] === 'string') return { nome: e[0], ok: PP.titulos[e[1]] != null };
+    var onde = e[2] ? PP[e[2]].map(function (p) { return p.t; }) : ps;
+    return { nome: e[0], ok: onde.some(function (t) { return e[1].test(t); }) };
+  });
   /* sem a ementa inteira, um ponto só (e não um por seção) */
   var semEmenta = r.peca === 'acordao' && !(r.partes && r.partes.ementa) && elementos.some(function (e) { return e.nome === 'Ementa' && !e.ok; });
   if (semEmenta) elementos = elementos.filter(function (e) { return e.nome === 'Ementa' || !/^(Cabeçalho da ementa|I\.|II\.|III\.|IV\.)/.test(e.nome); });
