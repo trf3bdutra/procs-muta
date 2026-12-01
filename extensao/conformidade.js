@@ -1,15 +1,15 @@
 /* Muta · conformidade (0.42: aba própria da Minuta — Comparar | Gerador | Conformidade; até a 0.41, rodapé fixo)
-   Painel ativável: com "Conformidade ativa", o painel relê o editor da minuta no PJe a cada poucos segundos e refaz a
-   análise quando o texto muda (só lê; não altera o editor). O motor está em conformidade-motor.js; as regras de redação
-   vêm do pacote do gabinete (fontes.js) e o contexto do caso, do prontuário e do cartão da pauta. */
+   0.78: conformidade enxuta. Avalia só o texto da minuta, em cinco blocos (estrutura do ato, dispositivo e resultado,
+   dados do caso, pendências, estilo do Relator) e uma nota única (100 − 15 por ponto grave − 5 por ponto a revisar).
+   Sem interruptor: relê o editor ao abrir a aba e quando o texto muda. Sem avisos do prontuário nem frase longa.
+   "Trocar" substitui no editor do PJe só o trecho apontado, quando a troca é certa; "Ir ao trecho" só o seleciona.
+   Nada se salva nem se assina: salvar continua com a pessoa. O motor está em conformidade-motor.js (enxuto). */
 (function () {
 'use strict';
 var $ = function (id) { return document.getElementById(id); };
 var MO = window.MutaConformidadeMotor, ED = window.MutaEditor, FT = window.MutaFontes, br = window.MutaProntuarioBridge, esc = window.MutaComparador.esc;
 var caixa = $('conf-app'), PREF = 'muta-pje:conformidade';
-var K = { ativa: false, fmt: true, grupo: '', r: null, dados: null, erroDados: '', em: 0, hash: 0 };
-try { var g = JSON.parse(localStorage.getItem(PREF) || '{}'); K.ativa = !!g.ativa; K.fmt = g.fmt !== false; } catch (e) {}
-function guarda() { try { localStorage.setItem(PREF, JSON.stringify({ ativa: K.ativa, fmt: K.fmt })); } catch (e) {} }
+var K = { ativa: true, fmt: true, grupo: '', r: null, dados: null, erroDados: '', em: 0, hash: 0 };
 function aberta() { var p = $('panel-min'), w = $('min-conf'); return p && !p.hidden && !(w && w.hidden); }
 /* rodapé: aberto ou recolhido (lembrado neste navegador) */
 var ROD = 'muta-pje:conf-rodape';
@@ -41,7 +41,7 @@ function analisar() {
   var ligado=!!(cnj&&E.numero&&!E.colado&&!E.erro&&dg(cnj).length===20&&dg(cnj)===dg(E.numero));
   if(!ligado||!ficha){ctx.prontuario=null;ctx.cartao=null;ctx.autos=null;ctx.autosTodos=false;ctx.questoes=[];if(!ligado)ctx.classe='';}
   if(ligado&&ficha)ctx.fluxo=ficha;
-  K.r = MO.analisar(E.paragrafos || [], ctx); K.em = Date.now();
+  K.r = MO.enxuto(E.paragrafos || [], ctx); K.em = Date.now();
   badge(); render();
 }
 function badge() {
@@ -53,30 +53,36 @@ function badge() {
   var b = $('conf-badge'); if (!b) return;
   var n = K.r ? K.r.resumo.alta + K.r.resumo.media : 0;
   b.textContent = K.r ? String(n) : ''; b.hidden = !K.r; b.dataset.sev = K.r && K.r.resumo.alta ? 'alta' : n ? 'media' : 'ok';
-  b.title = K.r ? K.r.resumo.alta + ' alta(s), ' + K.r.resumo.media + ' média(s), ' + K.r.resumo.baixa + ' baixa(s)' : '';
+  b.title = K.r ? K.r.resumo.alta + ' grave(s), ' + K.r.resumo.media + ' a revisar' : '';
 }
 function trecho(t) {
   if (!t) return '';
   return '<blockquote class="cf-tr">' + esc(t.antes) + (t.alvo ? '<mark>' + esc(t.alvo) + '</mark>' : '') + esc(t.depois) + '</blockquote>';
 }
 var SECN = { cabecalho: 'cabeçalho', relatorio: 'relatório', voto: 'voto', ementa: 'ementa', acordao: 'acórdão' };
-function itemHtml(x) {
-  return '<li class="cf-it" data-sev="' + x.sev + '"><div class="cf-it-h"><span class="cf-sev">' + SEVR[x.sev] + '</span><span class="cf-g">' + esc(x.grupo) + '</span><span class="cf-r">' + esc(x.regra) + '</span>' +
-    (x.sec ? '<span class="cf-pos">' + esc(SECN[x.sec] || x.sec) + (x.par != null ? ' · § ' + (x.par + 1) : '') + '</span>' : '') + '</div>' +
-    '<p>' + esc(x.msg) + '</p>' + trecho(x.trecho) + (x.sug ? '<p class="cf-sug">Sugestão: <b>' + esc(x.sug) + '</b></p>' : '') + '</li>';
+var SEVT = { alta: 'grave', media: 'a revisar', baixa: 'sugestão' };
+function onde(x) { return x.sec ? (SECN[x.sec] || x.sec) + (x.par != null ? ' · § ' + (x.par + 1) : '') : ''; }
+function itemHtml(x, i) {
+  var bt = x.pos ? (x.troca != null ? '<button type="button" class="btn solid sm" data-troca="' + i + '" title="Substitui só este trecho no editor do PJe; Ctrl+Z no editor desfaz">Trocar' + (x.troca ? ' por “' + esc(x.troca.length > 40 ? x.troca.slice(0, 40) + '…' : x.troca) + '”' : ' (suprimir)') + '</button>' : '') +
+    '<button type="button" class="btn line sm" data-ir="' + i + '" title="Seleciona o trecho no editor do PJe, sem alterar">Ir ao trecho</button>' : '';
+  return '<li class="cf-it" data-sev="' + x.sev + '"><div class="cf-it-h"><span class="cf-sev">' + SEVT[x.sev] + '</span>' + (onde(x) ? '<span class="cf-pos">' + esc(onde(x)) + '</span>' : '') + '</div>' +
+    '<p>' + esc(x.msg) + '</p>' + (x.trecho && x.trecho.alvo ? trecho(x.trecho) : '') + (x.sug && x.troca == null ? '<p class="cf-sug">Sugestão: <b>' + esc(x.sug) + '</b></p>' : '') +
+    (bt ? '<div class="bar cf-acoes">' + bt + '</div>' : '') + '</li>';
 }
-function matrizHtml(lista,total){
-  var rows=lista.map(function(x){
-    var pos=x.sec?(SECN[x.sec]||x.sec):'Geral';
-    var grau=SEVR[x.sev]||'Não informado';
-    var sev=/^(alta|media|baixa)$/.test(x.sev)?x.sev:'';
-    var regra=x.regra?'<small class="cf-matrix-rule">'+esc(x.regra)+'</small>':'';
-    return '<tr data-sev="'+sev+'"><td><b>'+esc(pos)+'</b>'+(x.par!=null?'<small class="cf-matrix-pos">§ '+(Number(x.par)+1)+'</small>':'')+'</td>'+
-      '<td><span class="cf-matrix-problem">'+esc(x.msg||'')+'</span>'+regra+(x.trecho?'<details class="cf-matrix-evidence"><summary>Trecho</summary>'+trecho(x.trecho)+'</details>':'')+'</td>'+
-      '<td>'+(x.sug?'<span class="cf-matrix-sug">'+esc(x.sug)+'</span>':'<small class="cf-matrix-none">Sem sugestão específica</small>')+'</td>'+
-      '<td><span class="cf-matrix-kind">'+esc(x.grupo||'Geral')+'</span><span class="cf-matrix-sev" data-sev="'+sev+'">'+esc(grau)+'</span></td></tr>';
-  }).join('');
-  return '<section class="cf-matrix"><div class="cf-matrix-head"><h3>Matriz de ajustes</h3><small>'+lista.length+(lista.length===1?' apontamento':' apontamentos')+(lista.length!==total?' de '+total:'')+'</small></div><div class="cf-matrix-scroll"><table class="cf-matrix-table" aria-label="Matriz de ajustes da conformidade"><colgroup><col style="width:17%"><col style="width:39%"><col style="width:26%"><col style="width:18%"></colgroup><thead><tr><th scope="col">Local</th><th scope="col">Problema</th><th scope="col">Correção</th><th scope="col">Natureza</th></tr></thead><tbody>'+rows+'</tbody></table></div></section>';
+/* um bloco: ✓ quando está limpo; senão, os pontos (Estilo recolhido, com "Trocar todos") */
+function blocoHtml(b, r) {
+  var n = b.itens.length, pesam = b.itens.filter(function (x) { return x.sev !== 'baixa'; }).length;
+  var extra = b.k === 'estrutura' && r.elementos && r.elementos.length ? '<small>' + r.elementos.filter(function (e) { return e.ok; }).length + ' de ' + r.elementos.length + ' elementos</small>' : '';
+  var trocas = b.itens.filter(function (x) { return x.troca != null && x.pos; }).length;
+  var cab = '<summary><span class="cf-bk-st" data-ok="' + (n ? (pesam ? '0' : 'sug') : '1') + '">' + (n ? (pesam || n) : '✓') + '</span><b>' + esc(b.t) + '</b>' + extra + '</summary>';
+  if (!n) return '<details class="cf-bk" data-k="' + b.k + '">' + cab + '<p class="muted">Nada a apontar.</p></details>';
+  return '<details class="cf-bk" data-k="' + b.k + '"' + (b.k !== 'estilo' && pesam ? ' open' : '') + '>' + cab +
+    (b.k === 'estilo' && trocas > 1 ? '<div class="bar"><button type="button" class="btn line sm" data-trocar-todos="1">Trocar todos (' + trocas + ')</button></div>' : '') +
+    '<ul class="cf-lista">' + b.itens.map(function (x) { return itemHtml(x, r.itens.indexOf(x)); }).join('') + '</ul></details>';
+}
+/* o modelo: o texto do precedente mais recente do Relator para a tese (a minuta-matriz genérica gerava falsos erros) */
+function modeloHtml() {
+  return '<p class="cf-modelo">Modelo: o julgado mais recente do Relator para a mesma tese. <button type="button" class="btn line sm" data-k="modelo">Comparar com precedentes</button></p>';
 }
 /* Encaminhamento explícito: o texto da minuta permanece no editor. */
 function comandoRevisao(host,opcoes){
@@ -98,39 +104,31 @@ function comandoRevisao(host,opcoes){
 function render() {
   if (!caixa || !aberta()) return;
   var E = ED.estado(), r = K.r, y = $('panel-conf').scrollTop;
-  var topo = '<div class="cf-top card"><label class="cf-sw"><input type="checkbox" data-k="ativa"' + (K.ativa ? ' checked' : '') + '><span></span><b>Conformidade ativa</b></label>' +
-    ''+
-    '<div class="bar"><button type="button" class="btn solid sm" data-k="agora"' + (E.lendo ? ' disabled' : '') + '>' + (E.lendo ? 'Lendo…' : 'Analisar agora') + '</button>' +
-    (r ? '<button type="button" class="btn line sm" data-k="copiar">Copiar relatório</button><button type="button" class="btn line sm" data-k="cheia" title="Abre a conformidade numa janela do tamanho da tela; acompanha as novas análises">Tela cheia</button>' : '') +
-    '<label class="cf-fmt" title="Confere negrito, itálico e recuo"><input type="checkbox" data-k="fmt"' + (K.fmt ? ' checked' : '') + '> formatação</label></div>' +
+  var topo = '<div class="cf-top card"><div class="bar"><button type="button" class="btn solid sm" data-k="agora"' + (E.lendo ? ' disabled' : '') + '>' + (E.lendo ? 'Lendo…' : 'Analisar') + '</button>' +
+    (r ? '<button type="button" class="btn line sm" data-k="copiar">Copiar relatório</button><button type="button" class="btn line sm" data-k="cheia" title="Abre a conformidade numa janela do tamanho da tela; acompanha as novas análises">Tela cheia</button>' : '') + '</div>' +
     (K.erroDados ? '<p class="status err">' + esc(K.erroDados) + ' A análise segue sem as regras de redação do Compendium.</p>' : '') +
     (E.erro ? '<p class="status err">' + esc(E.erro) + '</p>' : '') +
+    (K.msg ? '<p class="status" role="status">' + esc(K.msg) + '</p>' : '') +
     (E.texto ? '<p class="muted cf-fonte">Texto: ' + esc(E.fonte) + (K.em ? ' · analisado às ' + new Date(K.em).toLocaleTimeString('pt-BR', { hour: '2-digit', minute: '2-digit', second: '2-digit' }) : '') + '</p>' : '') + '</div>';
-  if (!r) { caixa.innerHTML = topo + '<div class="empty"><h3>Nada analisado</h3>Abra a minuta no editor do PJe e clique em Analisar agora, ou ligue a conformidade ativa.</div>'; return; }
-  var grupos = {}; r.itens.forEach(function (x) { grupos[x.grupo] = (grupos[x.grupo] || 0) + 1; });
-  var lista = r.itens.filter(function (x) { return !K.grupo || x.grupo === K.grupo; });
+  if (!r) { caixa.innerHTML = topo + '<div class="empty"><h3>Nada analisado</h3>Abra a minuta no editor do PJe: a análise começa sozinha.</div>'; return; }
   var resumo = '<div class="cf-res card"><div class="cf-nota" data-n="' + (r.nota >= 85 ? 'ok' : r.nota >= 60 ? 'med' : 'mau') + '"><b>' + r.nota + '</b><small>de 100</small></div>' +
     '<div><p><b>' + esc(PECA[r.peca] || r.peca) + '</b>' + (r.resultado ? ' · resultado: ' + esc(MO.RES_TXT[r.resultado]) : '') + '</p>' +
-    '<p class="cf-cont"><span data-sev="alta">' + r.resumo.alta + ' alta</span><span data-sev="media">' + r.resumo.media + ' média</span><span data-sev="baixa">' + r.resumo.baixa + ' baixa</span></p>' +
-    '</div></div>';
-  resumo+=r.fluxo&&r.fluxo.disponivel?'<p class="cf-flow-status">Ficha vinculada ao editor · '+r.fluxo.stats.questoes+' questões · '+r.fluxo.stats.recursos+' recursos · '+r.fluxo.stats.adotados+' materiais declarados adotados. Conferência indicativa, não validação jurídica.</p>':'<p class="cf-flow-status">Conferência cruzada indisponível: confirme o número do editor, a ficha e o sigilo. A análise textual permanece disponível.</p>';
-  var filtros = '<div class="seg cf-grupos"><button type="button" data-g="" aria-selected="' + !K.grupo + '">Todos · ' + r.itens.length + '</button>' +
-    Object.keys(grupos).map(function (gq) { return '<button type="button" data-g="' + esc(gq) + '" aria-selected="' + (K.grupo === gq) + '">' + esc(gq) + ' · ' + grupos[gq] + '</button>'; }).join('') + '</div>';
-  var hero=document.body.classList.contains('hero-redesign-v53');
-  var corpoCf = resumo + (r.itens.length ? (hero?matrizHtml(r.itens,r.itens.length):'<ul class="cf-lista">' + r.itens.map(itemHtml).join('') + '</ul>') : '<div class="empty"><h3>Nada a apontar</h3></div>');
-  if (window.MutaJanela) window.MutaJanela.atualizar('conformidade', 'Conformidade da minuta', corpoCf);
-  K.cheia = corpoCf;
-  /* 0.45: a comparação com a minuta-matriz do processo mora aqui (saiu da aba Comparar) */
-  var mxh = ''; try { mxh = window.MutaComparar && window.MutaComparar.estruturaConformidade ? window.MutaComparar.estruturaConformidade(render) : ''; } catch (e) {}
-  caixa.innerHTML = topo + resumo + mxh + (r.itens.length ? filtros + (hero?matrizHtml(lista,r.itens.length):'<ul class="cf-lista">' + lista.map(itemHtml).join('') + '</ul>') : '<div class="empty"><h3>Nada a apontar</h3>A minuta segue a estrutura e as regras conferidas. Confira os autos antes de liberar.</div>') ;
-  if(hero&&r.fluxo&&r.fluxo.disponivel)comandoRevisao(caixa,r.fluxo.itens);
+    '<p class="cf-cont"><span data-sev="alta">' + r.resumo.alta + ' grave' + (r.resumo.alta === 1 ? '' : 's') + '</span><span data-sev="media">' + r.resumo.media + ' a revisar</span>' + (r.resumo.baixa ? '<span data-sev="baixa">' + r.resumo.baixa + ' sugest' + (r.resumo.baixa === 1 ? 'ão' : 'ões') + '</span>' : '') + '</p>' +
+    '</div></div>' + modeloHtml();
+  var corpoCf = resumo + r.blocos.map(function (b) { return blocoHtml(b, r); }).join('');
+  /* na janela de tela cheia os botões não agem: vai só o texto */
+  var semBotoes = corpoCf.replace(/<button\b[^>]*>[\s\S]*?<\/button>/g, '');
+  if (window.MutaJanela) window.MutaJanela.atualizar('conformidade', 'Conformidade da minuta', semBotoes);
+  K.cheia = semBotoes;
+  caixa.innerHTML = topo + corpoCf;
+  if (document.body.classList.contains('hero-redesign-v53')) comandoRevisao(caixa, r.itens);
   $('panel-conf').scrollTop = y;
 }
 function relatorioTexto() {
   var r = K.r; if (!r) return '';
   var E = ED.estado(), f = contexto().prontuario;
-  return ['Conformidade · ' + ((f && f.caso && f.caso.numero) || E.numero || 'minuta') + ' · ' + new Date().toLocaleString('pt-BR'), 'Peça: ' + (PECA[r.peca] || r.peca) + ' · nota ' + r.nota + ' · ' + r.resumo.alta + ' alta, ' + r.resumo.media + ' média, ' + r.resumo.baixa + ' baixa', '']
-    .concat(r.itens.map(function (x, i) { return (i + 1) + '. [' + SEVR[x.sev] + '] ' + x.grupo + ' · ' + x.regra + (x.sec ? ' · ' + (SECN[x.sec] || x.sec) + (x.par != null ? ' § ' + (x.par + 1) : '') : '') + '\n   ' + x.msg + (x.trecho && x.trecho.alvo ? '\n   Trecho: …' + x.trecho.alvo + '…' : '') + (x.sug ? '\n   Sugestão: ' + x.sug : ''); })).join('\n');
+  return ['Conformidade · ' + ((f && f.caso && f.caso.numero) || E.numero || 'minuta') + ' · ' + new Date().toLocaleString('pt-BR'), 'Peça: ' + (PECA[r.peca] || r.peca) + ' · nota ' + r.nota + ' · ' + r.resumo.alta + ' grave(s), ' + r.resumo.media + ' a revisar, ' + r.resumo.baixa + ' sugestão(ões)', '']
+    .concat([].concat.apply([], r.blocos.map(function (b) { return [b.t + (b.itens.length ? '' : ': ok')].concat(b.itens.map(function (x, i) { return '  ' + (i + 1) + '. [' + SEVT[x.sev] + ']' + (onde(x) ? ' ' + onde(x) : '') + '\n     ' + x.msg + (x.trecho && x.trecho.alvo ? '\n     Trecho: …' + x.trecho.alvo + '…' : '') + (x.troca != null ? '\n     Trocar por: ' + (x.troca || '(suprimir)') : x.sug ? '\n     Sugestão: ' + x.sug : ''); })); }))).join('\n');
 }
 function carregarDados() {
   FT.base().then(function (d) { K.dados = d; K.erroDados = ''; if (ED.estado().texto) analisar(); }, function (e) { K.erroDados = 'Regras de redação indisponíveis (' + e.message + ').'; render(); });
@@ -146,20 +144,25 @@ caixa.addEventListener('click', function (e) {
   var b = e.target.closest('button'); if (!b) return;
   if (b.dataset.k === 'agora') { ED.ler().then(analisar, function () { render(); }); return; }
   if (b.dataset.k === 'copiar') { (navigator.clipboard ? navigator.clipboard.writeText(relatorioTexto()) : Promise.reject()).then(function () { b.textContent = 'Copiado'; setTimeout(function () { b.textContent = 'Copiar o relatório'; }, 1400); }, function () {}); return; }
-  if (b.dataset.g != null) { K.grupo = b.dataset.g; render(); return; }
+  if (b.dataset.k === 'modelo') { if (window.MutaComparar && window.MutaComparar.abrirPrecedentes) window.MutaComparar.abrirPrecedentes(); return; }
+  if (b.dataset.troca != null || b.dataset.ir != null) { var x = K.r && K.r.itens[+(b.dataset.troca != null ? b.dataset.troca : b.dataset.ir)]; if (x) editar([x], b.dataset.troca != null); return; }
+  if (b.dataset.trocarTodos) { editar(K.r.itens.filter(function (x) { return x.bloco === 'estilo' && x.troca != null && x.pos; }), true); return; }
   if (b.dataset.k === 'cheia') { if(expandirHero())return; if (window.MutaJanela && K.cheia) window.MutaJanela.abrir('conformidade', 'Conformidade da minuta', K.cheia); return; }
 });
-caixa.addEventListener('change', function (e) {
-  var t = e.target, k = t.dataset && t.dataset.k;
-  if (k === 'ativa') { K.ativa = t.checked; guarda(); ED.automatico(K.ativa); render(); }
-  else if (k === 'fmt') { K.fmt = t.checked; guarda(); analisar(); }
-});
-/* 0.77.58: Perfil › Ajustes › Minuta (a escolha já vem gravada) */
-document.addEventListener('hero:ajuste', function (e) {
-  var d = e.detail || {};
-  if (d.k === 'confAtiva') { K.ativa = !!d.v; ED.automatico(K.ativa); render(); }
-  else if (d.k === 'confFmt') { K.fmt = !!d.v; analisar(); }
-});
+/* 0.78 · Trocar / Ir ao trecho: o content script acha o parágrafo no editor do PJe e troca (ou seleciona) só o trecho.
+   Várias trocas no mesmo parágrafo vão do fim para o começo, para as posições continuarem valendo. */
+function editar(lista, trocar) {
+  if (!lista.length) return;
+  if (!window.MutaPje || !window.MutaPje.trocar) { K.msg = 'Fora da extensão: abra o PJe para trocar no editor.'; render(); return; }
+  var L = lista.map(function (x) { return { ptxt: x.pos.ptxt, ini: x.pos.ini, fim: x.pos.fim, alvo: x.pos.alvo, novo: trocar ? x.troca : null }; })
+    .sort(function (a, b) { return a.ptxt === b.ptxt ? b.ini - a.ini : 0; });
+  K.msg = trocar ? 'Trocando no editor…' : ''; render();
+  window.MutaPje.trocar(L).then(function (r) {
+    K.msg = trocar ? (r.feitas + ' troca' + (r.feitas === 1 ? '' : 's') + ' no editor' + (r.falhas ? '; ' + r.falhas + ' trecho(s) não encontrado(s) (o texto mudou? clique em Analisar)' : '') + '. Ctrl+Z no editor desfaz. Salve no PJe quando terminar.') : (r.feitas ? 'Trecho selecionado no editor.' : 'Trecho não encontrado no editor (o texto mudou? clique em Analisar).');
+    if (trocar) return ED.ler().then(analisar, function () { render(); });
+    render();
+  }, function (e) { K.msg = e.message; render(); });
+}
 ED.ouvir(function () { analisar(); });
 document.addEventListener('muta:prontuario', function () { if (ED.estado().texto) analisar(); });
 document.addEventListener('muta:fund-vinculos',function(){if(ED.estado().texto)analisar();});
@@ -170,8 +173,9 @@ window.MutaConformidade = { comandoRevisao:comandoRevisao,
   /* 0.51: o mesmo contexto (prontuário, autos, questões) para a Conformidade da versão no Cortex */
   contexto: function () { try { return contexto(); } catch (e) { return {}; } },
   abrir: function () { if (!K.dados && !K.erroDados) carregarDados(); render(); var E = ED.estado(); if (!E.texto && !E.lendo) ED.ler().then(analisar, function () { render(); }); },
-  ativa: function () { return K.ativa; }
+  ativa: function () { return true; }
 };
 carregarDados();
-if (K.ativa) ED.automatico(true);
+/* 0.78: sem interruptor; a releitura só corre com o painel visível (editor.js) */
+ED.automatico(true);
 })();

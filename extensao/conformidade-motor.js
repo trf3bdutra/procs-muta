@@ -231,6 +231,10 @@ function conferirFluxo(f,txt){
  if(Q.some(function(q){return S(q.repercussao_no_dispositivo);})&&!S(f.dispositivo))aviso('media','dispositivo-ficha','Há repercussões por questão, mas o dispositivo da ficha está em branco.','Conferir comando a redigir.');
  return {disponivel:true,itens:itens,stats:stats};
 }
+/* 0.78 · troca certa: a sugestão é o próprio texto que entra (sem alternativas, reticências nem explicação) */
+function trocaCerta(v) { return typeof v === 'string' && !/…|\/|\(|\bconforme o caso\b|^formula[çc][ãa]o|^ponto antes|^espa[çc]o depois|^DD\b/i.test(v); }
+/* mantém a inicial maiúscula do trecho trocado */
+function casar(orig, novo) { novo = String(novo); if (!novo) return novo; var a = orig.charAt(0); return a && a === a.toUpperCase() && a !== a.toLowerCase() ? novo.charAt(0).toUpperCase() + novo.slice(1) : novo; }
 function analisar(paragrafos, ctx) {
   ctx = ctx || {};
   var ps = (paragrafos || []).map(function (p) { return typeof p === 'string' ? { t: p } : p; }).filter(function (p) { return S(p.t); });
@@ -240,13 +244,16 @@ function analisar(paragrafos, ctx) {
   if (iv > 0 && !ps.slice(0, iv).some(function (p) { return /^(relat[óo]rio|voto|ementa|ac[óo]rd[ãa]o)\.?$/i.test(S(p.t)); })) ps = ps.slice(iv);
   var P = partes(ps), peca = tipoPeca(P, ps), itens = [], vistos = {};
   var off = ctx.desligadas || {};
-  function add(sev, grupo, regra, msg, p, ini, fim, sug) {
+  function add(sev, grupo, regra, msg, p, ini, fim, sug, troca) {
     if (off[regra]) return;
     var k = regra + '|' + (p ? p.i : '') + '|' + (ini == null ? '' : ini);
     if (vistos[k]) return; vistos[k] = 1;
     var t = p ? S(p.t) : '';
-    itens.push({ sev: sev, grupo: grupo, regra: regra, msg: msg, sug: sug || '', par: p ? p.i : null, sec: p ? p.sec : '',
-      trecho: p ? (ini != null ? trecho(t, ini, fim) : { antes: '', alvo: '', depois: t.length > 160 ? t.slice(0, 160) + '…' : t }) : null });
+    var it = { sev: sev, grupo: grupo, regra: regra, msg: msg, sug: sug || '', par: p ? p.i : null, sec: p ? p.sec : '',
+      trecho: p ? (ini != null ? trecho(t, ini, fim) : { antes: '', alvo: '', depois: t.length > 160 ? t.slice(0, 160) + '…' : t }) : null };
+    /* 0.78: onde está no editor (parágrafo e posição) e, quando a troca é certa, o texto que entra no lugar */
+    if (p && ini != null && fim > ini) { it.pos = { ptxt: S(p.t), ini: ini, fim: fim, alvo: t.slice(ini, fim) }; if (troca != null) it.troca = String(troca); }
+    itens.push(it);
   }
   /* no acórdão, o que vem antes do RELATÓRIO é o cabeçalho automático: fora das conferências */
   var corpo = P.relatorio.concat(P.voto), ementa = P.ementa, todos = (peca === 'acordao' ? [] : P.cabecalho).concat(P.relatorio, P.voto, P.ementa, P.acordao);
@@ -263,7 +270,7 @@ function analisar(paragrafos, ctx) {
       else if (fechoR[0] !== R[R.length - 1]) add('media', 'Estrutura', 'MAN-CMT-018', '“É o relatório.” não é o último parágrafo do relatório.', fechoR[0]);
       var raz = R.filter(function (p) { return /^(Apelou|Agravou|Embargou|Opôs|Interpôs|Apelaram|Agravaram)\b/.test(p.t); });
       R.forEach(function (p) { if (/^Aduz\b/.test(p.t) && raz.indexOf(p) < 0 && R.indexOf(p) <= 2) add('baixa', 'Redação', 'MAN-CMT-048', '“Aduz” é para acréscimo. Para abrir as razões: “Apelou … (ID …), alegando, em suma, que: (1) …; e (2) …”.', p, 0, 4); });
-      R.forEach(function (p) { var m = /Minist[ée]rio P[úu]blico Federal[^.]{0,60}\b(opinou|manifestou|oficiou)/i.exec(p.t); if (m) add('baixa', 'Redação', 'MAN-CMT-049', 'No 2º grau, prefira “Procuradoria Regional da República”, por extenso.', p, m.index, m.index + 28); });
+      R.forEach(function (p) { var m = /Minist[ée]rio P[úu]blico Federal[^.]{0,60}\b(opinou|manifestou|oficiou)/i.exec(p.t); if (m) add('baixa', 'Redação', 'MAN-CMT-049', 'No 2º grau, prefira “Procuradoria Regional da República”, por extenso.', p, m.index, m.index + 26); });
     }
     if (!Vt.length) add('alta', 'Estrutura', 'MAN-CMT-022', 'Sem VOTO identificado.', null);
     else {
@@ -286,7 +293,7 @@ function analisar(paragrafos, ctx) {
       if (!/\b(Na esp[ée]cie|No caso)\b/.test(txV)) add('baixa', 'Estrutura', 'MAN-CMT-025', 'Sem “Na espécie,” ou “No caso,”: a passagem da moldura jurídica aos fatos do processo, com os IDʼs.', null);
     }
   } else if (peca === 'decisao') {
-    if (!ps.some(function (p) { return /^(Publique-se\.\s*)?Intime-se\.|^Publique-se\. Intime-se\./.test(S(p.t)); })) add('media', 'Estrutura', 'MAN-CMT-039', 'Decisão monocrática fecha com “Publique-se. Intime-se.”.', ps[ps.length - 1]);
+    if (!ps.some(function (p) { return /^(Publique-se\.\s*)?Intimem?-se\./.test(S(p.t)); })) add('media', 'Estrutura', 'MAN-CMT-039', 'Decisão monocrática fecha com “Publique-se. Intime-se.”.', ps[ps.length - 1]);
     if (!ps.some(function (p) { return /^Ante o exposto,/.test(S(p.t)); })) add('media', 'Estrutura', 'MAN-CMT-039', 'Decisão monocrática: “Ante o exposto,” + primeira pessoa + base legal (ex.: “com esteio no artigo 932, III, do CPC”).', ps[ps.length - 1]);
   } else if (peca === 'despacho') {
     ps.forEach(function (p) { if (/^Ante o exposto,/.test(S(p.t))) add('media', 'Estrutura', 'MAN-CMT-040', 'Despacho não usa “Ante o exposto,”: Vistos. → determinação → Intime-se.', p, 0, 16); });
@@ -449,7 +456,7 @@ function analisar(paragrafos, ctx) {
   /* ---------- 6. redação: Compendium, Manual e lista de caça (fora das transcrições) ---------- */
   function regra(rx, flags) { try { return new RegExp(rx, (flags || '').replace(/[^gimsuy]/g, '').replace(/g/g, '') + 'g'); } catch (e) { return null; } }
   var marcados = {};   /* o mesmo trecho apontado por duas regras de redação aparece uma vez (vale a primeira) */
-  function aplica(lista, alvo, grupo, sev, cod, msg, sug, filtro) {
+  function aplica(lista, alvo, grupo, sev, cod, msg, sug, filtro, troca) {
     var re = regra(lista, alvo.flags); if (!re) return;
     alvo.ps.forEach(function (p) {
       if (citacao(p)) return;
@@ -459,7 +466,7 @@ function analisar(paragrafos, ctx) {
         if (entreAspas(p.t, m.index)) continue;
         if (filtro && !filtro(p.t, m)) continue;
         var mk = p.i + ':' + m.index; if (marcados[mk]) continue; marcados[mk] = 1;
-        add(sev, grupo, cod, msg, p, m.index, m.index + m[0].length, sug);
+        add(sev, grupo, cod, msg, p, m.index, m.index + m[0].length, sug, troca == null ? null : casar(m[0], troca));
       }
     });
   }
@@ -471,7 +478,7 @@ function analisar(paragrafos, ctx) {
     var ps2 = escopo[d.escopo || ''] || todos;
     if (!ps2.length) return;
     aplica(d.padrao, { ps: ps2, flags: d.flags }, d.tipo === 'correcao' ? 'Redação' : (d.escopo === 'ementa' ? 'Ementa' : 'Redação'), d.tipo === 'correcao' ? 'media' : 'media', d.id,
-      d.msg || ('Use “' + d.subst + '”.'), d.subst != null ? (d.subst || 'suprimir') : '', d.id === 'red-alv-02' ? filtroSigla : null);
+      d.msg || ('Use “' + d.subst + '”.'), d.subst != null ? (d.subst || 'suprimir') : '', d.id === 'red-alv-02' ? filtroSigla : null, trocaCerta(d.subst) ? d.subst : null);
   });
   (ctx.manual || []).forEach(function (d) {
     if (!d.padrao) return;
@@ -480,13 +487,13 @@ function analisar(paragrafos, ctx) {
   CACA.forEach(function (r) {
     var flags = /^\^/.test(r.re) ? '' : 'i';
     if (/\[A-ZÀ-Ý\]\{4,\}/.test(r.re)) flags = '';
-    aplica(r.re, { ps: r.nome === 'enumeração fora do padrão' ? corpo : todos, flags: flags }, 'Redação', r.nome === 'colocação pronominal (próclise)' || r.nome === 'pontuação' ? 'media' : 'baixa', 'caça', 'Lista de caça · ' + r.nome + '.', r.sug, null);
+    aplica(r.re, { ps: r.nome === 'enumeração fora do padrão' ? corpo : todos, flags: flags }, 'Redação', r.nome === 'colocação pronominal (próclise)' || r.nome === 'pontuação' ? 'media' : 'baixa', 'caça', 'Lista de caça · ' + r.nome + '.', r.sug, null, trocaCerta(r.sug) ? r.sug : null);
   });
   /* palavra repetida em seguida ("limitação limitação") */
   todos.forEach(function (p) {
     if (citacao(p)) return;
     var re = /\b([A-Za-zÀ-ÿ]{3,})\s+\1\b/gi, m;
-    while ((m = re.exec(p.t))) add('media', 'Redação', 'caça', 'Lista de caça · palavra repetida.', p, m.index, m.index + m[0].length, m[1]);
+    while ((m = re.exec(p.t))) add('media', 'Redação', 'caça', 'Lista de caça · palavra repetida.', p, m.index, m.index + m[0].length, m[1], m[1]);
   });
   /* frases longas no corpo (Manual, regra 1) */
   var longas = 0;
@@ -504,6 +511,14 @@ function analisar(paragrafos, ctx) {
     if (p.ita != null && /^[“"]/.test(t) && /[”"](\s*\(g\.n\.\))?[.;:]?$/.test(t) && t.length > 60 && (p.ita || 0) < 0.5) add('baixa', 'Formatação', 'MAN-CMT-009', 'Transcrição em parágrafo próprio, entre aspas e em itálico.', p, 0, 1);
   });
 
+  /* ---------- 7. (0.78) o que o Relator acrescenta com frequência, lido só no texto ---------- */
+  var txTudo = todos.map(function (p) { return p.t; }).join('\n');
+  if (maj && /gratuidade|justi[çc]a gratuita|assist[êe]ncia judici[áa]ria/i.test(txTudo) && !/98,?\s*§\s*3/.test(txC))
+    add('media', 'Resultado', 'gratuidade-texto', 'O texto menciona gratuidade e majora honorários: acrescente “observada a gratuidade de justiça (artigo 98, § 3º, do CPC)”.', dispV[dispV.length - 1] || null);
+  var trata = ps.filter(function (p) { return /^Trata-se de/i.test(S(p.t)); })[0];
+  if (trata && /^Trata-se de agravo de instrumento\b/i.test(S(trata.t)) && !/\(ID\s*[\d.]+,\s*origem\)/i.test(txTudo))
+    add('media', 'Autos', 'id-origem', 'Agravo de instrumento: identifique a decisão agravada pelo ID da origem, “(ID …, origem)”, no relatório e na abertura da transcrição.', trata);
+
   var fluxo=conferirFluxo(ctx.fluxo,{referencias:(peca==='acordao'?P.voto:peca==='decisao'?corpo:[]).map(function(p){return p.t;}).join('\n'),fundamentacao:(peca==='acordao'?P.voto:peca==='decisao'?corpo:[]).filter(function(p){return !citacao(p)&&!/^Ante o exposto,/i.test(p.t);}).map(function(p){return p.t;}).join('\n'),dispositivo:dispV.map(function(p){return p.t;}).join('\n'),resultados:[{nome:'dispositivo',texto:dispV.map(function(p){return p.t;}).join('\n')},{nome:'item IV da ementa',texto:(disE||[]).map(function(p){return p.t;}).join('\n')},{nome:'acórdão',texto:P.acordao.map(function(p){return p.t;}).join('\n')}]});
   fluxo.itens.forEach(function(x){if(!off[x.regra])itens.push(x);});
   itens.sort(function (x, y) { return (SEV[y.sev] - SEV[x.sev]) || ((x.par == null ? -1 : x.par) - (y.par == null ? -1 : y.par)); });
@@ -512,6 +527,52 @@ function analisar(paragrafos, ctx) {
   var nota = Math.max(0, 100 - 12 * resumo.alta - 4 * resumo.media - Math.min(20, resumo.baixa));
   return { peca: peca, itens: itens, resumo: resumo, nota: nota, fluxo:fluxo, resultado: individualizado?'':resV || resEm || resA || '', partes: { relatorio: P.relatorio.length, voto: P.voto.length, ementa: P.ementa.length, acordao: P.acordao.length } };
 }
-var API = { conferirFluxo:conferirFluxo, analisar: analisar, cabecalhoPje: cabecalhoPje, resultadoDe: resultadoDe, resultadoProntuario: resultadoProntuario, partes: partes, RES_TXT: RES_TXT, CACA: CACA };
+/* ---------- 0.78 · a conformidade da aba Minuta: só o texto da minuta, em cinco blocos e uma nota ----------
+   Fica de fora o que depende da ficha ou do prontuário (IDʼs fora do prontuário, MPF, questões, honorários
+   registrados), a conferência cruzada com a ficha, a frase longa e o ID ausente da cronologia lida. */
+var ELEM = {
+  acordao: [['Relatório', /^relat[óo]rio\.?$/i], ['“É o relatório.”', /^É o relatório\.$/], ['Voto', /^voto\.?$/i], ['“Senhores Desembargadores,”', /Senhores Desembargadores,/],
+    ['“Ante o exposto,” no dispositivo', /^Ante o exposto,/], ['“É como voto.”', /^É como voto\.$/], ['Ementa', /^e\s*m\s*e\s*n\s*t\s*a\.?$/i],
+    ['Cabeçalho da ementa em caixa alta', /^[A-ZÁÉÍÓÚÂÊÔÃÕÇ][A-ZÁÉÍÓÚÂÊÔÃÕÇ ,]{6,}\./], ['I. Caso em exame', /^I\.\s*Caso em exame/i], ['II. Questão em discussão', /^II\.\s*Quest[ãa]o em discuss[ãa]o/i],
+    ['III. Razões de decidir', /^III\.\s*Raz[õo]es de decidir/i], ['IV. Dispositivo', /^IV\.\s*Dispositivo/i]],
+  decisao: [['“Vistos.”', /^Vistos\.?$/], ['“Trata-se de …”', /^Trata-se de /], ['“Ante o exposto,” no dispositivo', /^Ante o exposto,/], ['“Publique-se. Intime-se.”', /^(Publique-se\.\s*)?Intimem?-se\./]],
+  despacho: [['“Vistos.”', /^Vistos\.?$/], ['“Intime-se.”', /Intimem?-se\./]]
+};
+var BLOCOS = [['estrutura', 'Estrutura do ato'], ['resultado', 'Dispositivo e resultado'], ['dados', 'Dados do caso'], ['pendencias', 'Pendências no texto'], ['estilo', 'Estilo do Relator']];
+function blocoDe(x) {
+  if (x.grupo === 'Pendências') return 'pendencias';
+  if (x.grupo === 'Resultado') return 'resultado';
+  if (x.grupo === 'Autos') return 'dados';
+  if (x.grupo === 'Estrutura' || (x.grupo === 'Ementa' && /^MAN-CMT-03[1-8]$/.test(x.regra) && x.regra !== 'MAN-CMT-033')) return 'estrutura';
+  return 'estilo';
+}
+function fora(x) {
+  return x.grupo === 'Prontuário' || x.grupo === 'Conformidade processual' || x.regra === 'MAN-CMT-001' || x.regra === 'ID-autos' ||
+    /* presença dos elementos: vem da lista de elementos obrigatórios, uma vez só */
+    (/^(Estrutura|Ementa)$/.test(x.grupo) && /^(Falta |Sem RELATÓRIO|Sem VOTO)/.test(x.msg)) || (x.regra === 'MAN-CMT-039' && /fecha com|Ante o exposto/.test(x.msg));
+}
+function enxuto(paragrafos, ctx) {
+  var r = analisar(paragrafos, ctx || {});
+  var ps = (paragrafos || []).map(function (p) { return S(typeof p === 'string' ? p : p.t); }).filter(Boolean);
+  var L = ELEM[r.peca] || [], elementos = L.map(function (e) { return { nome: e[0], ok: ps.some(function (t) { return e[1].test(t); }) }; });
+  /* sem a ementa inteira, um ponto só (e não um por seção) */
+  var semEmenta = r.peca === 'acordao' && !(r.partes && r.partes.ementa) && elementos.some(function (e) { return e.nome === 'Ementa' && !e.ok; });
+  if (semEmenta) elementos = elementos.filter(function (e) { return e.nome === 'Ementa' || !/^(Cabeçalho da ementa|I\.|II\.|III\.|IV\.)/.test(e.nome); });
+  var itens = [], visto = {};
+  elementos.forEach(function (e) { if (!e.ok) itens.push({ sev: r.peca === 'acordao' || /Ante o exposto/.test(e.nome) ? 'alta' : 'media', grupo: 'Estrutura', regra: 'elemento', msg: e.nome === 'Ementa' && semEmenta ? 'Falta a ementa (cabeçalho e seções I a IV).' : 'Falta ' + e.nome + '.', sug: '', par: null, sec: '', trecho: null }); });
+  r.itens.forEach(function (x) {
+    if (fora(x)) return;
+    /* o mesmo trecho apontado por duas regras: vale a primeira (as graves vêm antes) */
+    var k = x.pos ? x.par + ':' + x.pos.ini : x.regra + '|' + x.msg;
+    if (visto[k]) return; visto[k] = 1;
+    itens.push(x);
+  });
+  var resumo = { alta: 0, media: 0, baixa: 0 };
+  itens.forEach(function (x) { x.bloco = blocoDe(x); resumo[x.sev]++; });
+  var blocos = BLOCOS.map(function (b) { return { k: b[0], t: b[1], itens: itens.filter(function (x) { return x.bloco === b[0]; }) }; });
+  var nota = Math.max(0, 100 - 15 * resumo.alta - 5 * resumo.media);
+  return { peca: r.peca, resultado: r.resultado, partes: r.partes, elementos: elementos, blocos: blocos, itens: itens, resumo: resumo, nota: nota, trocas: itens.filter(function (x) { return x.troca != null; }).length };
+}
+var API = { conferirFluxo:conferirFluxo, analisar: analisar, enxuto: enxuto, BLOCOS: BLOCOS, cabecalhoPje: cabecalhoPje, resultadoDe: resultadoDe, resultadoProntuario: resultadoProntuario, partes: partes, RES_TXT: RES_TXT, CACA: CACA };
 if (typeof module !== 'undefined' && module.exports) module.exports = API; else raiz.MutaConformidadeMotor = API;
 })(typeof window !== 'undefined' ? window : this);

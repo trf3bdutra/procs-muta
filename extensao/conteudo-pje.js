@@ -482,6 +482,65 @@
     });
   } catch (e) {}
 
+  /* ---------- 0.78 · conformidade: trocar ou selecionar um trecho no editor (só o trecho; nunca salva) ----------
+     Cada pedido traz o texto do parágrafo (como a leitura o devolveu), a posição e o trecho. Acha o bloco folha com o
+     mesmo texto, a ocorrência do trecho mais próxima da posição e monta a seleção sobre os nós de texto. A troca entra
+     como colagem de texto simples (o editor registra no desfazer, Ctrl+Z). */
+  function textoLimpo(t) { return limpa(t); }
+  function blocoDoTrecho(A, x) {
+    var cands = [];
+    Array.prototype.forEach.call(A.el.querySelectorAll(BLOCOS), function (b) { if (!b.querySelector(BLOCOS)) cands.push(b); });
+    if (!cands.length) cands = [A.el];
+    return cands.filter(function (b) { return textoDe(b) === x.ptxt; })[0] || null;
+  }
+  function rangeDoTrecho(A, x, bloco) {
+    var d = A.doc, alvo = String(x.alvo || ''); if (!alvo || !bloco) return null;
+    /* texto bruto do bloco com o mapa de cada caractere para (nó, deslocamento) */
+    var nos = [], bruto = '', tw = d.createTreeWalker(bloco, 4 /* SHOW_TEXT */, null), n;
+    while ((n = tw.nextNode())) { for (var i = 0; i < n.data.length; i++) nos.push([n, i]); bruto += n.data; }
+    var norm = bruto.replace(/[\s ]/g, ' '), al = alvo.replace(/[\s ]/g, ' '), melhor = -1, dist = 1e9, k = norm.indexOf(al);
+    var desloc = norm.length - norm.replace(/^\s+/, '').length;
+    while (k >= 0) { var dd = Math.abs(k - desloc - (x.ini || 0)); if (dd < dist) { dist = dd; melhor = k; } k = norm.indexOf(al, k + 1); }
+    if (melhor < 0) return null;
+    var a = nos[melhor], z = nos[melhor + al.length - 1]; if (!a || !z) return null;
+    var rg = d.createRange(); rg.setStart(a[0], a[1]); rg.setEnd(z[0], z[1] + 1);
+    return rg;
+  }
+  function trocarNoEditor(lista) {
+    var A = editorAlvo(); if (!A) return { erro: 'Nenhum editor de texto aberto nesta tela do PJe.' };
+    var d = A.doc, w = d.defaultView, feitas = 0, falhas = 0;
+    try { A.el.focus(); } catch (e) {}
+    /* os blocos são achados antes de qualquer troca: várias no mesmo parágrafo chegam do fim para o começo */
+    var blocos = lista.map(function (x) { return blocoDoTrecho(A, x); }), atual = {};
+    lista.forEach(function (x, i) {
+      /* se o editor redesenhou o parágrafo depois de uma troca, procura pelo texto já trocado */
+      var bl = blocos[i] && blocos[i].isConnected ? blocos[i] : (atual[x.ptxt] ? blocoDoTrecho(A, { ptxt: atual[x.ptxt] }) : null);
+      var rg = rangeDoTrecho(A, x, bl); if (!rg) { falhas++; return; }
+      var sel = w.getSelection(); sel.removeAllRanges(); sel.addRange(rg);
+      try { d.dispatchEvent(new w.Event('selectionchange')); } catch (e) {}
+      try { var el = rg.startContainer.parentElement; if (el && el.scrollIntoView) el.scrollIntoView({ block: 'center' }); } catch (e) {}
+      if (x.novo == null) { feitas++; return; }
+      var ok = false, novo = String(x.novo);
+      if (novo) {
+        try {
+          var dt = new w.DataTransfer(); dt.setData('text/plain', novo);
+          var ev = new w.ClipboardEvent('paste', { clipboardData: dt, bubbles: true, cancelable: true });
+          A.el.dispatchEvent(ev); ok = ev.defaultPrevented;
+        } catch (e) {}
+        if (!ok) { try { ok = d.execCommand('insertText', false, novo); } catch (e) {} }
+      } else { try { ok = d.execCommand('delete', false); } catch (e) {} }
+      if (ok) { feitas++; var base = atual[x.ptxt] || x.ptxt; if (base.slice(x.ini, x.fim) === x.alvo) atual[x.ptxt] = textoLimpo(base.slice(0, x.ini) + novo + base.slice(x.fim)); } else falhas++;
+    });
+    return { ok: true, feitas: feitas, falhas: falhas };
+  }
+  try {
+    chrome.runtime.onMessage.addListener(function (msg, sender, responder) {
+      if (!msg || msg.tipo !== 'muta-trocar') return;
+      if (!editorAlvo()) return;
+      responder(trocarNoEditor(Array.isArray(msg.lista) ? msg.lista : []));
+    });
+  } catch (e) {}
+
   /* ---------- 0.19 · selos na lista de tarefas (só no quadro do painel de tarefas; só leitura) ----------
      Em cada cartão da lista: etapa, quem minuta e quem corrige, urgência não apreciada, intercorrências, pendências,
      dias na tarefa, meta, sobrestamento, caso sensível e as etiquetas do gabinete que faltam no PJe (clique copia). */

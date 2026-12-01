@@ -149,6 +149,15 @@
       }).then(function (r) { if (!r) throw new Error('Nenhum editor aberto na aba do PJe (o texto foi copiado).'); if (r.erro) throw new Error(r.erro); return r; },
         function (e) { throw new Error(/Receiving end|port closed|No tab/i.test(String(e && e.message)) ? 'Nenhum editor aberto na aba do PJe (o texto foi copiado; recarregue o PJe com F5 se a extensão foi atualizada).' : (e && e.message) || String(e)); });
     },
+    /* 0.78 · conformidade: troca (novo != null) ou seleciona trechos no editor do PJe; não salva */
+    trocar: function (lista) {
+      if (!temChrome) return Promise.reject(new Error('Fora da extensão: sem acesso ao editor do PJe.'));
+      return chrome.tabs.query({ active: true, lastFocusedWindow: true }).then(function (t) {
+        var id = t && t[0] ? t[0].id : abaAtiva; if (id == null) throw new Error('Nenhuma aba ativa.');
+        return chrome.tabs.sendMessage(id, { tipo: 'muta-trocar', lista: lista || [] });
+      }).then(function (r) { if (!r) throw new Error('Nenhum editor aberto na aba do PJe.'); if (r.erro) throw new Error(r.erro); return r; },
+        function (e) { throw new Error(/Receiving end|port closed|No tab/i.test(String(e && e.message)) ? 'Nenhum editor aberto na aba do PJe (recarregue o PJe com F5 se a extensão foi atualizada).' : (e && e.message) || String(e)); });
+    },
     /* cronologia dos autos digitais (painel esquerdo da página dos autos): documentos com ID, tipo, descrição e data */
     lerAutos: function (tudo) {
       if(primeiroGrau(hostAtual))return Promise.reject(new Error('Use Origem → Peças vinculadas do primeiro grau para registrar documentos do processo de referência.'));

@@ -551,6 +551,8 @@ window.MutaComparar = {
   estruturaConformidade: estruturaConformidade,
   /* 0.50: a minuta-matriz do processo (para o tipo de voto no cartão), só se os modelos já foram lidos */
   matriz: function () { try { return C.dados ? matrizDoProcesso() : null; } catch (e) { return null; } },
+  /* 0.78: atalho da Conformidade — abre a comparação com os precedentes do Relator (o modelo é o julgado mais recente dele) */
+  abrirPrecedentes: function () { processo(); C.fusao = false; C.fonte = 'ement'; guarda(); render(); var x = $('cmp-app'); if (x && x.scrollIntoView) x.scrollIntoView({ block: 'start' }); },
   triagem: function () { processo(); C.fusao=false; C.fonte = 'tri'; C.tri = null; C.triChave = ''; guarda(); if (window.MutaAbas) window.MutaAbas.ir('min'); else window.MutaComparar.abrir(); },
   abrir: function () { processo(); if (C.fonte === 'matriz' || C.fonte === 'modelo' || C.fonte === 'm2886' || C.fonte === 'par') dados().then(render); preparar(); var E = ED.estado(); if (!E.texto && !E.lendo) ED.ler().catch(function () {}); },
   /* o Ementário manda um julgado para comparar */
