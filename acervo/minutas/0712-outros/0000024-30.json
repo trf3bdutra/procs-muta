@@ -5,8 +5,8 @@
  "processo": "0000024-30.2009.4.03.6002",
  "sessao": "2026-12-07",
  "item": "144",
- "padrao": "",
- "origem": "Texto lido no editor do PJe ([Sessão] Aguardando a sessão) em 01/12/2026",
+ "padrao": "Padrão de ementa do Relator (\"A discussão consiste em\")",
+ "origem": "Correção do Bruno sobre a minuta do Rodrigo (v1), 01/12/2026: Ementa, item 2: \"A discussão consiste em:\".",
  "secoes": {
   "relatorio": [
    "Trata-se de apelação interposta em ação de cobrança de diferenças de correção monetária de saldo de caderneta de poupança mantida junto à Caixa Econômica Federal, decorrentes do Plano Verão (janeiro de 1989), proposta por Kazuyoshi Yamashita (ID 113796027, f. 4-8), contra sentença (ID 113796027, f. 56-59) que rejeitou a prescrição quinquenal e julgou procedente o pedido, para condenar a Caixa Econômica Federal ao pagamento das diferenças resultantes da não aplicação do IPC de janeiro de 1989 (42,72%), vez que a conta tinha aniversário no dia 1º, com correção monetária desde a data em que devido o pagamento, nos termos da Resolução CJF 561/2007, e juros de mora de 1% ao mês, desde a citação, além de custas e honorários advocatícios fixados em R$ 465,00 (artigo 20, § 4º, do CPC/1973).",
@@ -44,7 +44,7 @@
    "I. Caso em exame",
    "1. Apelação interposta contra sentença que julgou procedente pedido de diferenças de correção monetária de saldo de caderneta de poupança, decorrentes do Plano Verão (janeiro de 1989), com condenação da instituição financeira em honorários advocatícios de R$ 465,00. Após sobrestamento, a instituição financeira apresentou propostas de acordo, nos termos do acordo coletivo homologado na ADPF 165, sem manifestação do autor.",
    "II. Questão em discussão",
-   "2. Há três questões em discussão: (i) se cabe suspensão do feito e se prescrita a pretensão; (ii) se subsiste direito a diferenças de correção monetária pelos expurgos dos planos econômicos sem adesão ao acordo coletivo homologado na ADPF 165; e (iii) como fixar honorários advocatícios na inversão da sucumbência.",
+   "2. A discussão consiste em: (i) se cabe suspensão do feito e se prescrita a pretensão; (ii) se subsiste direito a diferenças de correção monetária pelos expurgos dos planos econômicos sem adesão ao acordo coletivo homologado na ADPF 165; e (iii) como fixar honorários advocatícios na inversão da sucumbência.",
    "III. Razões de decidir",
    "3. Prejudicado o pedido de suspensão, vez que já julgada a ADPF 165. Rejeitada a prescrição quinquenal, aplicável às ações individuais sobre critérios de remuneração de cadernetas de poupança o prazo vintenário do artigo 177 do Código Civil de 1916, conforme jurisprudência firmada pela Corte Superior em recursos repetitivos.",
    "4. A Suprema Corte, na ADPF 165, declarou a constitucionalidade dos Planos Bresser, Verão, Collor I e Collor II, com eficácia contra todos e efeito vinculante, e homologou acordo coletivo aplicável a todos os processos sobre expurgos inflacionários de poupança, com prazo de 24 meses da publicação da ata de julgamento para novas adesões.",
@@ -59,8 +59,8 @@
   ],
   "acordao": []
  },
- "vigente": "v1",
- "rotulo": "Minuta do colega no PJe em 01/12/2026",
+ "vigente": "v2",
+ "rotulo": "Correção: ementa no padrão",
  "registrado_por": "Bruno",
  "atualizado_em": "2026-12-01",
  "edicoes_na_versao": 0,
@@ -71,6 +71,19 @@
    "por": "Bruno",
    "em": "2026-12-01",
    "origem": "Texto lido no editor do PJe ([Sessão] Aguardando a sessão) em 01/12/2026",
+   "paragrafos": {
+    "relatorio": 5,
+    "voto": 22,
+    "ementa": 16,
+    "acordao": 0
+   }
+  },
+  {
+   "id": "v2",
+   "rotulo": "Correção: ementa no padrão",
+   "por": "Bruno",
+   "em": "2026-12-01",
+   "origem": "Correção do Bruno sobre a minuta do Rodrigo (v1), 01/12/2026: Ementa, item 2: \"A discussão consiste em:\".",
    "paragrafos": {
     "relatorio": 5,
     "voto": 22,

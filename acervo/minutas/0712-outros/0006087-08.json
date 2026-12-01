@@ -5,8 +5,8 @@
  "processo": "0006087-08.2008.4.03.6002",
  "sessao": "2026-12-07",
  "item": "145",
- "padrao": "",
- "origem": "Texto lido no editor do PJe ([Sessão] Aguardando a sessão) em 01/12/2026",
+ "padrao": "Padrão de ementa do Relator (\"A discussão consiste em\")",
+ "origem": "Correção do Bruno sobre a minuta do Rodrigo (v1), 01/12/2026: Ementa, item 2: \"A discussão consiste em:\".",
  "secoes": {
   "relatorio": [
    "Trata-se de apelação e recurso adesivo interpostos em ação de cobrança de diferenças de correção monetária de saldos de cadernetas de poupança mantidas junto à Caixa Econômica Federal, decorrentes dos Planos Verão (janeiro de 1989), Collor I (março, abril e maio de 1990) e Collor II (fevereiro de 1991), cumulada com exibição de documentos, proposta por Narciso Silveira Paim (ID 120494291, f. 4-25), contra sentença (ID 120494291, f. 137-145) que, integrada em embargos de declaração (ID 120494291, f. 191-192), rejeitou a prescrição quinquenal e julgou parcialmente procedente o pedido, para condenar a Caixa Econômica Federal ao pagamento das diferenças resultantes da não aplicação do IPC de março de 1990 (84,32%), de abril de 1990 (44,80%) e de maio de 1990 (7,87%) e do índice de 21,87% relativo a janeiro de 1991, sobre saldos das contas 14.018-8 e 45.664-9, com correção monetária segundo o Manual de Cálculos da Justiça Federal e juros de mora de 1% ao mês, desde a citação, sem juros remuneratórios. Afastou as diferenças de janeiro de 1989, vez que renovadas as contas na segunda quinzena do mês, e as relativas às contas 4426-3 e 966-9, por ausência de prova. Fixou sucumbência recíproca, com custas na forma da lei.",
@@ -45,7 +45,7 @@
    "I. Caso em exame",
    "1. Apelação e recurso adesivo interpostos contra sentença que julgou parcialmente procedente pedido de diferenças de correção monetária de saldos de cadernetas de poupança, decorrentes dos Planos Collor I e Collor II, com sucumbência recíproca. Após sobrestamento, a instituição financeira apresentou proposta de acordo, nos termos do acordo coletivo homologado na ADPF 165, sem manifestação do autor.",
    "II. Questão em discussão",
-   "2. Há três questões em discussão: (i) se cabe suspensão do feito e se prescrita a pretensão; (ii) se subsiste direito a diferenças de correção monetária pelos expurgos dos planos econômicos sem adesão ao acordo coletivo homologado na ADPF 165; e (iii) se prejudicado o recurso adesivo e como fixar honorários advocatícios na inversão da sucumbência.",
+   "2. A discussão consiste em: (i) se cabe suspensão do feito e se prescrita a pretensão; (ii) se subsiste direito a diferenças de correção monetária pelos expurgos dos planos econômicos sem adesão ao acordo coletivo homologado na ADPF 165; e (iii) se prejudicado o recurso adesivo e como fixar honorários advocatícios na inversão da sucumbência.",
    "III. Razões de decidir",
    "3. Prejudicado o pedido de suspensão, vez que já julgados a ADPF 165 e os Temas 284 e 285/STF. Rejeitada a prescrição quinquenal, aplicável às ações individuais sobre critérios de remuneração de cadernetas de poupança o prazo vintenário do artigo 177 do Código Civil de 1916, conforme jurisprudência firmada pela Corte Superior em recursos repetitivos.",
    "4. A Suprema Corte, na ADPF 165, declarou a constitucionalidade dos Planos Bresser, Verão, Collor I e Collor II, com eficácia contra todos e efeito vinculante, e homologou acordo coletivo aplicável a todos os processos sobre expurgos inflacionários de poupança, com prazo de 24 meses da publicação da ata de julgamento para novas adesões.",
@@ -60,8 +60,8 @@
   ],
   "acordao": []
  },
- "vigente": "v1",
- "rotulo": "Minuta do colega no PJe em 01/12/2026",
+ "vigente": "v2",
+ "rotulo": "Correção: ementa no padrão",
  "registrado_por": "Bruno",
  "atualizado_em": "2026-12-01",
  "edicoes_na_versao": 0,
@@ -72,6 +72,19 @@
    "por": "Bruno",
    "em": "2026-12-01",
    "origem": "Texto lido no editor do PJe ([Sessão] Aguardando a sessão) em 01/12/2026",
+   "paragrafos": {
+    "relatorio": 6,
+    "voto": 22,
+    "ementa": 16,
+    "acordao": 0
+   }
+  },
+  {
+   "id": "v2",
+   "rotulo": "Correção: ementa no padrão",
+   "por": "Bruno",
+   "em": "2026-12-01",
+   "origem": "Correção do Bruno sobre a minuta do Rodrigo (v1), 01/12/2026: Ementa, item 2: \"A discussão consiste em:\".",
    "paragrafos": {
     "relatorio": 6,
     "voto": 22,
