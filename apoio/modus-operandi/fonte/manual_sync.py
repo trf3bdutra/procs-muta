@@ -538,3 +538,66 @@ def por_peca(H):
     if i >= 0 and j > i:
         H = H[:i] + toc + H[j:]
     return H
+
+
+def painel_pecas(H):
+    """Painel das peças no alto da Parte I: um cartão por peça (molde, aprofundamento e atalhos), montado do próprio manual."""
+    import re as _re
+    if 'id="mn-pecas"' in H or 'id="mn-estrutura"' not in H:
+        return H
+    caps = [('estrutura', 'Colegiado: ementa, relatório, voto e proclamação'), ('monocratica', 'Relator decide sozinho (art. 932 do CPC)'),
+            ('despacho', 'Impulso do processo, sem dispositivo')]
+    ini = [_re.search(r'<section class="mn-cap" id="mn-%s"' % c, H) for c, _ in caps]
+    if not all(ini):
+        return H
+    fundo = ('regras', 'questoes', 'blocos', 'roteiros')
+    cards = []
+    for (cap, sub), m in zip(caps, ini):
+        fim = H.find('<section class="mn-cap"', m.end())
+        S = H[m.start():fim if fim > 0 else len(H)]
+        num, tit = _re.search(r'<h2><span>([^<]+)</span>(.*?)</h2>', S).groups()
+        lead = _re.search(r'<p class="mn-lead">(.*?)</p>', S)
+        secs = _re.findall(r'<a href="#mn-([^"]+)" data-mngo="[^"]+"><b>([^<]+)</b>([^<]+)</a>', S)
+        def conta(ident):
+            i = S.find('id="mn-%s"' % ident)
+            if i < 0:
+                return 0
+            j = S.find('<div class="mn-sec" id="mn-', i + 10)
+            return S[i:j if j > 0 else len(S)].count('class="mn-r')
+        molde = [(i, n, t) for i, n, t in secs if i.split('-')[-1] not in fundo]
+        apro = [(i, n, t) for i, n, t in secs if i.split('-')[-1] in fundo]
+        seq = ''.join('<a href="#mn-%s" data-mngo="%s">%s</a>' % (i, i, t.strip()) for i, n, t in molde)
+        ap = ''.join('<li><a href="#mn-%s" data-mngo="%s"><b>%s</b>%s</a><span class="pc-n">%s</span></li>' %
+                     (i, i, n, t.strip(), (lambda k: '%d regra%s' % (k, 's' if k != 1 else '') if k else '')(conta(i))) for i, n, t in apro)
+        tot = S.count('class="mn-r')
+        cards.append(
+            '<article class="pc-card" data-pccap="%s">' % cap +
+            '<header><span class="pc-num">%s</span><div><h3><a href="#mn-%s" data-mngo="%s">%s</a></h3><p class="pc-sub">%s</p></div>'
+            '<span class="pc-nov" data-pcnov="%s" hidden></span></header>' % (num, cap, cap, tit, sub, cap) +
+            ('<p class="pc-lead">%s</p>' % lead.group(1) if lead else '') +
+            '<div class="pc-k">Molde</div><nav class="pc-seq" aria-label="Molde da peça">%s</nav>' % seq +
+            ('<div class="pc-k">Aprofundar</div><ul class="pc-ap">%s</ul>' % ap if ap else '') +
+            '<footer><a class="pc-abrir" href="#mn-%s" data-mngo="%s">Abrir capítulo</a><span class="pc-tot">%d regras</span></footer></article>' % (cap, cap, tot))
+    css = ('<style id="pc-css">.mn-pecas{margin:0 0 28px}.mn-pecas>.mn-parte{margin-bottom:6px}.mn-pecas>p.pc-intro{margin:0 0 12px;color:var(--mut);font-size:13px}'
+           '.pc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px}'
+           '.pc-card{display:flex;flex-direction:column;gap:7px;border:1px solid var(--line2);border-top:3px solid var(--gold);border-radius:8px;background:var(--paper);padding:12px 14px}'
+           '.pc-card header{display:flex;align-items:flex-start;gap:10px}.pc-card header>div{flex:1;min-width:0}'
+           '.pc-num{flex:none;font:800 12px var(--sans);color:var(--gold);border:1.5px solid var(--gold);border-radius:8px;min-width:28px;height:28px;display:inline-flex;align-items:center;justify-content:center}'
+           '.pc-card h3{margin:0;font:700 16px/1.25 var(--serif)}.pc-card h3 a{color:var(--ink);text-decoration:none}.pc-card h3 a:hover{color:var(--acc)}'
+           '.pc-sub{margin:2px 0 0;font:italic 12px var(--serif);color:var(--mut)}'
+           '.pc-nov{flex:none;background:#a57829;color:#fff;border-radius:9px;padding:1px 7px;font:700 10px var(--sans);white-space:nowrap}'
+           '.pc-lead{margin:0;font-size:13px;line-height:1.45;color:var(--ink2)}'
+           '.pc-k{font:800 9.5px var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--gold);margin-top:2px}'
+           '.pc-seq{display:flex;flex-wrap:wrap;gap:4px 6px;font-size:12.5px}.pc-seq a{color:var(--acc);text-decoration:none;white-space:nowrap}.pc-seq a:hover{text-decoration:underline}'
+           '.pc-seq a:not(:last-child):after{content:"›";color:var(--mut);margin-left:6px}'
+           '.pc-ap{list-style:none;margin:0;padding:0;display:grid;gap:3px;font-size:12.5px}.pc-ap li{display:flex;gap:6px;align-items:baseline}'
+           '.pc-ap a{flex:1;color:var(--ink2);text-decoration:none}.pc-ap a:hover{color:var(--acc)}.pc-ap b{font:800 10px var(--sans);color:var(--acc);margin-right:6px}'
+           '.pc-n{font-size:11px;color:var(--mut);white-space:nowrap}'
+           '.pc-card footer{margin-top:auto;padding-top:8px;border-top:1px solid var(--line);display:flex;align-items:center;gap:8px}'
+           '.pc-abrir{background:var(--acc);color:var(--paper)!important;text-decoration:none;border-radius:6px;padding:5px 10px;font:600 12px var(--sans)}'
+           '.pc-tot{margin-left:auto;font-size:11px;color:var(--mut)}@media print{.mn-pecas{display:none}}</style>')
+    painel = ('<section class="mn-pecas" id="mn-pecas" data-aba="manual">' + css +
+              '<p class="mn-parte">Parte I · Peças · visão geral</p><p class="pc-intro">Escolha a peça: o molde mostra a ordem das partes e o aprofundamento leva às regras, questões e roteiros do capítulo. A conferência final de qualquer peça fica no <a href="#mn-conferencia" data-mngo="conferencia">capítulo 8</a>.</p>'
+              '<div class="pc-grid">' + ''.join(cards) + '</div></section>')
+    k = ini[0].start()
+    return H[:k] + painel + H[k:]

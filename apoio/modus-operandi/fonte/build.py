@@ -239,6 +239,8 @@ def montar(var):
     MANUAL = _orientacoes(MANUAL, _ORI, ler(H/'editorial_pecas.json'))  # Diretrizes › 7. Orientações por parte e bloco (no Minutário, só em balão)
     from manual_sync import por_peca as _por_peca
     MANUAL = _por_peca(MANUAL)  # Diretrizes por peça: regras, questões, blocos e roteiros no capítulo de cada peça; 7 Matérias; 8 Conferência
+    from manual_sync import painel_pecas as _painel_pecas
+    MANUAL = _painel_pecas(MANUAL)  # painel das peças: um cartão por peça no alto da Parte I
     t = troca(t, '<section id="v-dir" hidden>', '<script type="application/json" id="dir-manual">' + json.dumps(MANUAL, ensure_ascii=False).replace('<', '\\u003c') + '</script>\n<section id="v-dir" hidden>')
     js = 'window.VDM_PUBLICO=true;\n' + js + '\n' + (H/'enciclopedia.js').read_text(encoding='utf-8') + '\n' + (H/'acesso.js').read_text(encoding='utf-8')
     # identidade gêmea do Ex Officio: cabeçalho, paleta e tema compartilhado (cmt-eq-tema)
