@@ -592,7 +592,7 @@ function copia(s,b){function ok(){b.classList.add('ok');b.textContent='Copiado';
   function velho(){var t=D.createElement('textarea');t.value=s;t.style.position='fixed';t.style.opacity='0';D.body.appendChild(t);t.select();try{D.execCommand('copy');ok();}catch(e){aviso('Não foi possível copiar');}t.remove();}
   if(navigator.clipboard&&window.isSecureContext)navigator.clipboard.writeText(s).then(ok,velho);else velho();}
 /* busca com realce e contagem */
-var ALVOS='.mn-r, .mn-pe p, .mn-sec > p, .mn-cap > p.mn-lead, .mn-seq li, .mn-ul li, .mn-t tbody tr';
+var ALVOS='.mn-r, .mn-pe p, .mn-sec > p, .mn-cap > p.mn-lead, .mn-seq li, .mn-ul li, .mn-t tbody tr, .rap-box p';
 function limpa(){[].forEach.call(doc.querySelectorAll('mark.hit'),function(m){var p=m.parentNode;p.replaceChild(D.createTextNode(m.textContent),m);p.normalize();});}
 function realca(el,v){var n=0,w=D.createTreeWalker(el,NodeFilter.SHOW_TEXT,null),ns=[],x;while((x=w.nextNode())){if(!x.parentNode.closest('.cpb'))ns.push(x);}
   ns.forEach(function(t){var s=t.nodeValue,z=nz(s);if(z.length!==s.length)return;var i=z.indexOf(v);if(i<0)return;var f=D.createDocumentFragment(),p=0;

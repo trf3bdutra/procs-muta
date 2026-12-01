@@ -617,3 +617,6 @@ html.cmt-fx-open{overflow:hidden!important}
 #cmt-fx .fx-v2 .fx2-body{overflow-y:auto!important;overflow-x:hidden!important;overscroll-behavior-y:contain;touch-action:pan-y}
 #cmt-fx .fx-v2 .fx2-main,#cmt-fx .fx-v2 .fx-work,#cmt-fx .fx-v2 .fx-main{overflow:visible!important;height:auto!important;max-height:none!important;flex:none!important}
 }
+
+/* tempestividade: avisos e conferência do calendário forense (CMTForense.quadro) */
+.cf-avisos{margin:4px 0 0;padding-left:16px}.cf-avisos li{margin:2px 0}.cf-conferir{margin-top:4px;font-size:11.5px}.cf-conferir summary{cursor:pointer}.cf-conferir ul{margin:4px 0 0;padding-left:16px}
