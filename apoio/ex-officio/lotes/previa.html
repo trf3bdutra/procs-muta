@@ -898,7 +898,12 @@ function fmtPar(sec,t,j,ant){
   if(ant!=null&&RE_TRANS.test(String(ant).trim())&&tt.length>40)return `<p class="cit">${fmtCita(tt)}</p>`;
   return `<p>${fmtInl(t)}</p>`;
 }
-function parsHtml(sec,L){return (L||[]).map((t,j,a)=>fmtPar(sec,t,j,j?a[j-1]:null)).join('')}
+/* transcrição de vários parágrafos (abre aspas no primeiro e só fecha no último): os seguintes também são citação */
+function saldoAsp(t){return (String(t).match(/“/g)||[]).length-(String(t).match(/”/g)||[]).length}
+function parsHtml(sec,L){let ab=0;return (L||[]).map((t,j,a)=>{const tt=String(t==null?'':t).trim();
+  if(sec!=='ementa'&&ab>0&&tt){ab+=saldoAsp(tt);return `<p class="cit">${fmtCita(tt)}</p>`}
+  ab=sec!=='ementa'&&/^“/.test(tt)?Math.max(0,saldoAsp(tt)):0;
+  return fmtPar(sec,t,j,j?a[j-1]:null)}).join('')}
 /* cópia para o editor do PJe ("Colar do word"): os parágrafos levam estilo em linha (Arial 12, justificado,
    recuo de 2,5 cm na primeira linha; ementa sem recuo; transcrição em bloco recuado de 2,5 cm), porque o editor
    ignora as classes da tela. Vale para os botões "Copiar para o PJe" e para Ctrl+C sobre o texto da minuta. */
