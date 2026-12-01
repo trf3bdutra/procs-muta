@@ -618,7 +618,8 @@ function grp(r){return r.grupo||'Termos e grafias';}
 function xRender(){
   if(!ED){$('#x-main').innerHTML='<p class="empty">Dados do editorial indisponíveis.</p>';return;}
   if(XS.ed==='dir'){XS.ed='pecas';var td=document.querySelector('.tab[data-v="dir"]');if(td){td.click();return;}}
-  var ed=XS.ed||'pecas';$$('#x-sub button').forEach(function(b){b.setAttribute('aria-selected',String(b.getAttribute('data-s')===ed));});
+  var ed=XS.ed||'pecas';var ac=window.CMT_ACESSO&&window.CMT_ACESSO();if(ed==='pecas'&&!(ac&&ac.avancado)){XS.ed='mod';ed='mod';}
+  var ttl=$('#x-title');if(ttl)ttl.textContent=ed==='pecas'?'Minutário':ed==='mod'?'Modelos':'Parágrafos';
   var xd=$('#x-desc');if(xd)xd.textContent=XDESC[ed]||'';
   if(ed==='mod'||ed==='par'){$('#x-wrap').hidden=true;layoutEm('#v-edit');EM.sub=ed;fecharIT();mostrar();return;}
   if($('#e-layout').parentNode===$('#v-edit'))layoutEm('#v-ement');
