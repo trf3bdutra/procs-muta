@@ -597,7 +597,7 @@ def painel_pecas(H):
            '.pc-abrir{background:var(--acc);color:var(--paper)!important;text-decoration:none;border-radius:6px;padding:5px 10px;font:600 12px var(--sans)}'
            '.pc-tot{margin-left:auto;font-size:11px;color:var(--mut)}@media print{.mn-pecas{display:none}}</style>')
     painel = ('<section class="mn-pecas" id="mn-pecas" data-aba="manual">' + css +
-              '<p class="mn-parte">Parte I · Peças · visão geral</p><p class="pc-intro">Escolha a peça: o molde mostra a ordem das partes e o aprofundamento leva às regras, questões e roteiros do capítulo. A conferência final de qualquer peça fica no <a href="#mn-conferencia" data-mngo="conferencia">capítulo 8</a>.</p>'
+              '<p class="mn-parte">Parte I · Peças · visão geral</p><p class="pc-intro">Escolha a peça: o molde mostra a ordem das partes e o aprofundamento leva às regras, questões e roteiros do capítulo. A conferência final de qualquer peça fica no <a href="#mn-conferencia" data-mngo="conferencia">capítulo 4</a>, que fecha esta parte.</p>'
               '<div class="pc-grid">' + ''.join(cards) + '</div></section>')
     k = ini[0].start()
     return H[:k] + painel + H[k:]
@@ -627,7 +627,7 @@ def tipos_subtopico(H):
     leg = ('<div class="mn-legtp" aria-label="Tipos de subtópico"><em>Sem marca, as partes do molde; com marca, o aprofundamento:</em>'
            '<span data-tp="regras">Regras</span><span data-tp="questoes">Questões</span>'
            '<span data-tp="blocos">Blocos</span><span data-tp="roteiros">Roteiros</span></div>')
-    H = H.replace('<div class="lab" style="margin-top:0">Sumário</div>', css + '<div class="lab" style="margin-top:0">Sumário</div>' + leg, 1)
+    H = H.replace('<div class="lab" style="margin-top:0">Sumário</div>', css + '<div class="lab" style="margin-top:0">Sumário</div>', 1)  # sem legenda: as etiquetas falam por si
     return H
 
 
@@ -708,3 +708,52 @@ def _bloco_div(T, i):
         if n == 0:
             return T[i:i + m.end()]
     return T[i:]
+
+
+def conferencia_na_parte1(H):
+    """Conferência da minuta (Roteiro-mestre) passa a fechar a Parte I · Peças como capítulo 4, logo depois do Despacho;
+    Redação vira 5 a 7 e Matérias, 8 (Parte III só de matérias). Ids mantidos."""
+    import re as _re
+    if 'id="mn-conferencia"' not in H or '<span>4</span>Conferência' in H:
+        return H
+    r = _bloco(H, 'mn-conferencia')
+    if not r:
+        return H
+    conf = H[r[0]:r[1]]
+    H = H[:r[0]] + H[r[1]:]
+    k = H.find('<section class="mn-cap" id="mn-frase"')
+    if k < 0:
+        return H[:r[0]] + conf + H[r[0]:]
+    H = H[:k] + conf + H[k:]
+    NOVO = {'conferencia': ('8', '4'), 'frase': ('4', '5'), 'citacao': ('5', '6'), 'normas': ('6', '7'), 'materias': ('7', '8')}
+    for cap, (a, b) in NOVO.items():
+        i = H.find('<section class="mn-cap" id="mn-%s"' % cap)
+        if i < 0:
+            continue
+        j = H.find('</section>', i)
+        z = H.find('<section class="mn-cap"', i + 10)
+        z = z if z > 0 else len(H)
+        S = H[i:z]
+        S = S.replace('<h2><span>%s</span>' % a, '<h2><span>@%s</span>' % b, 1)
+        S = _re.sub(r'(<span class="h3n">|<b>)%s\.(\d+)(</span>|</b>)' % a, lambda m: m.group(1) + '@' + b + '.' + m.group(2) + m.group(3), S)
+        H = H[:i] + S + H[z:]
+        H = H.replace('data-mngo="%s">%s. ' % (cap, a), 'data-mngo="%s">@%s. ' % (cap, b), 1)
+    H = H.replace('<span>@', '<span>').replace('class="h3n">@', 'class="h3n">').replace('<b>@', '<b>').replace('">@', '">')
+    # sumário: o item da conferência vai para o fim da Parte I
+    m = _re.search(r'<li><a href="#mn-conferencia" data-mngo="conferencia">', H)
+    if m:
+        d, p = 0, m.start()
+        for x in _re.finditer(r'<(/?)li\b[^>]*>', H[m.start():]):
+            d += -1 if x.group(1) else 1
+            if d == 0:
+                p = m.start() + x.end()
+                break
+        li = H[m.start():p]
+        H = H[:m.start()] + H[p:]
+        alvo = '</ol><div class="lab tp" data-aba="manual">Parte II'
+        q = H.find(alvo)
+        if q > 0:
+            H = H[:q] + li + H[q:]
+    H = H.replace('Parte III · Matérias e conferência', 'Parte III · Matérias')
+    H = H.replace('os da matéria, no capítulo 7.', 'os da matéria, no capítulo 8.')
+    return H

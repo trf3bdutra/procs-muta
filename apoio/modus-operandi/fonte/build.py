@@ -241,6 +241,8 @@ def montar(var):
     MANUAL = _por_peca(MANUAL)  # Diretrizes por peça: regras, questões, blocos e roteiros no capítulo de cada peça; 7 Matérias; 8 Conferência
     from manual_sync import regras_no_topo as _regras_no_topo
     MANUAL = _regras_no_topo(MANUAL)  # regras de elaboração por parte no alto da seção da parte (Relatório, Voto, Ementa…)
+    from manual_sync import conferencia_na_parte1 as _conferencia_na_parte1
+    MANUAL = _conferencia_na_parte1(MANUAL)  # Conferência da minuta (Roteiro-mestre) fecha a Parte I como capítulo 4
     from manual_sync import painel_pecas as _painel_pecas
     MANUAL = _painel_pecas(MANUAL)  # painel das peças: um cartão por peça no alto da Parte I
     from manual_sync import tipos_subtopico as _tipos_subtopico
