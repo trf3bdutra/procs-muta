@@ -361,3 +361,180 @@ def orientacoes(H, ori, pecas):
                '<li><a href="#mn-questoes" data-mngo="questoes">8. Questões jurídicas e processuais</a><ol>%s</ol></li>') % (''.join(ed_toc), ''.join(ju_toc))
         H = H.replace(t, t + nav, 1)
     return H
+
+
+# Diretrizes por peça (pedido do dutra, 01/12/2026): tudo o que vale para uma peça fica no capítulo dela.
+# Só muda ordem e agrupamento: nenhum texto sai, e os ids antigos continuam no documento (âncoras).
+# 1 Acórdão, 2 Decisão monocrática e 3 Despacho recebem as regras por parte (antigo 7), as questões jurídicas e
+# processuais (antigo 8), as regras dos blocos e os roteiros da espécie (antigo 10.2); 7 Matérias reúne as
+# orientações previdenciárias (antigo 9), os roteiros por matéria e os temas transversais; 8 Conferência da minuta
+# fica com o roteiro-mestre.
+def _bloco(H, ident, tag=None):
+    """(início, fim) do elemento com id=ident, contando o aninhamento da própria tag."""
+    import re as _re
+    m = _re.search(r'<(div|section|span)\b[^>]*\bid="%s"' % _re.escape(ident), H)
+    if not m:
+        return None
+    t = m.group(1)
+    rx = _re.compile(r'<(/?)%s\b[^>]*>' % t)
+    d = 0
+    for x in rx.finditer(H, m.start()):
+        d += -1 if x.group(1) else 1
+        if d == 0:
+            return m.start(), x.end()
+    return None
+
+
+def _tira(H, ident):
+    b = _bloco(H, ident)
+    if not b:
+        return H, ''
+    return H[:b[0]] + H[b[1]:], H[b[0]:b[1]]
+
+
+def _miolo(div):
+    """Conteúdo de um .mn-sec sem o h3."""
+    import re as _re
+    div = _re.sub(r'^<div\b[^>]*>', '', div, 1)
+    div = div[:div.rfind('</div>')]
+    return _re.sub(r'^\s*<h3>.*?</h3>', '', div, 1, flags=_re.S)
+
+
+def por_peca(H):
+    import re as _re
+    if 'id="mn-materias"' in H or 'id="mn-estrutura"' not in H:
+        return H
+    PARTES = {'estrutura': ('relatorio', 'voto', 'ementa', 'acordao'), 'monocratica': ('monocratica',), 'despacho': ('despacho',)}
+    ROT = {'Apelação cível': 'estrutura', 'Agravo de instrumento': 'estrutura', 'Agravo interno': 'estrutura',
+           'Embargos de declaração': 'estrutura', 'Remessa necessária': 'estrutura',
+           'Cumprimento contra a Fazenda': 'estrutura', 'Decisão monocrática': 'monocratica'}
+    nomes = {}
+    for k, v in (('relatorio', 'Relatório'), ('voto', 'Voto'), ('ementa', 'Ementa'), ('acordao', 'Proclamação'),
+                 ('monocratica', 'Decisão monocrática'), ('despacho', 'Despacho')):
+        nomes[k] = v
+    # 1. tira os blocos das seções antigas
+    ori, que = {}, {}
+    for p in nomes:
+        H, ori[p] = _tira(H, 'orientacoes-' + p)
+        H, que[p] = _tira(H, 'questoes-' + p)
+    H, blocos = _tira(H, 'orientacoes-blocos')
+    grupos = {}
+    for g in ('mestre', 'especie', 'assunto', 'transversal'):
+        H, grupos[g] = _tira(H, 'mn-roteiros-grupo-' + g)
+    H, prev = _tira(H, 'mn-prev')
+    leads = {}
+    for s in ('mn-orientacoes', 'mn-questoes', 'mn-roteiros'):
+        H, x = _tira(H, s)
+        m = _re.search(r'<p class="mn-lead">.*?</p>', x, _re.S)
+        leads[s] = m.group(0) if m else ''
+        m = _re.search(r'<span class="cap-st">([^<]*)</span>', x)
+        leads[s + '-st'] = m.group(1) if m else ''
+    m = _re.search(r'<p class="mn-lead">.*?</p>', prev, _re.S) if prev else None
+    leads['mn-prev'] = m.group(0) if m else ''
+    # 2. regras dos blocos, separadas por peça pelo título h5
+    bl = {'estrutura': '', 'monocratica': '', 'despacho': ''}
+    if blocos:
+        for h5, corpo in _re.findall(r'(<h5 class="mn-h5">.*?</h5>)(.*?)(?=<h5 class="mn-h5">|\Z)', _miolo(blocos), _re.S):
+            t = _re.sub('<[^>]+>', '', h5)
+            dest = 'monocratica' if t.startswith('Decisão monocrática') else 'despacho' if t.startswith('Despacho') else 'estrutura'
+            bl[dest] += h5 + corpo
+    # 3. roteiros por espécie, cada um na sua peça
+    rot = {'estrutura': '', 'monocratica': ''}
+    if grupos['especie']:
+        g = grupos['especie']
+        for rid in _re.findall(r'<div class="mn-r rt-route" id="(mn-roteiro-\d+)">', g):
+            b = _bloco(g, rid)
+            r = g[b[0]:b[1]]
+            nome = _re.sub('<[^>]+>', '', _re.search(r'<h4>(.*?)</h4>', r).group(1))
+            rot[ROT.get(nome, 'estrutura')] += r
+    # 4. acrescenta ao capítulo de cada peça
+    def junta(cap, n0):
+        b = _bloco(H, 'mn-' + cap)
+        if not b:
+            return H
+        sec = H[b[0]:b[1]]
+        novos, ix = [], []
+        def add(sid, titulo, corpo, ancoras=''):
+            num = '%s.%d' % (n0, len(_re.findall(r'<div class="mn-sec"', sec)) + len(novos) + 1)
+            novos.append('<div class="mn-sec" id="mn-%s"><h3><span class="h3n">%s</span>%s</h3>%s%s</div>' % (sid, num, titulo, ancoras, corpo))
+            ix.append('<a href="#mn-%s" data-mngo="%s"><b>%s</b>%s</a>' % (sid, sid, num, titulo))
+        ps = PARTES[cap]
+        c = ''.join(('' if len(ps) == 1 else '<h5 class="mn-h5" id="mn-orientacoes-%s">%s</h5>' % (p, nomes[p])) + '<span id="orientacoes-%s"></span>' % p + _miolo(ori[p]) for p in ps if ori[p])
+        if c:
+            add(cap + '-regras', 'Regras de elaboração por parte', leads['mn-orientacoes'] + c, '<span id="mn-orientacoes"></span>' if cap == 'estrutura' else '')
+        c = ''.join(('' if len(ps) == 1 else '<h5 class="mn-h5" id="mn-questoes-%s">%s</h5>' % (p, nomes[p])) + '<span id="questoes-%s"></span>' % p + _miolo(que[p]) for p in ps if que[p])
+        if c:
+            add(cap + '-questoes', 'Questões jurídicas e processuais', leads['mn-questoes'] + c, '<span id="mn-questoes"></span>' if cap == 'estrutura' else '')
+        if bl.get(cap):
+            add(cap + '-blocos', 'Regras dos blocos', bl[cap], '<span id="orientacoes-blocos"></span>' if cap == 'estrutura' else '')
+        if rot.get(cap):
+            extra = ''
+            if cap == 'monocratica':
+                extra = '<p class="mn-obs">Ver também o roteiro do agravo de instrumento, em <a href="#mn-estrutura-roteiros" data-mngo="estrutura-roteiros">1. Acórdão › Roteiros por espécie</a>.</p>'
+            add(cap + '-roteiros', 'Roteiros por espécie' if cap == 'estrutura' else 'Roteiro de conferência', extra + rot[cap],
+                '<span id="mn-roteiros-grupo-especie"></span>' if cap == 'estrutura' else '')
+        if not novos:
+            return H
+        sec2 = sec[:sec.rfind('</section>')] + ''.join(novos) + '</section>'
+        sec2 = sec2.replace('</nav></div>', ''.join(ix) + '</nav></div>', 1)
+        tot = len(_re.findall(r'<div class="mn-sec"', sec2))
+        sec2 = _re.sub(r'(<span class="cap-st">)\d+ seç(ões|ão)', lambda m: '%s%d seções' % (m.group(1), tot), sec2, 1)
+        return H[:b[0]] + sec2 + H[b[1]:]
+    H = junta('estrutura', '1')
+    H = junta('monocratica', '2')
+    H = junta('despacho', '3')
+    # 5. 7 Matérias e 8 Conferência da minuta, depois de 6 Normas
+    subs, ix = [], []
+    def sub(sid, titulo, corpo, ancoras=''):
+        num = '7.%d' % (len(subs) + 1)
+        subs.append('<div class="mn-sec" id="mn-%s"><h3><span class="h3n">%s</span>%s</h3>%s%s</div>' % (sid, num, titulo, ancoras, corpo))
+        ix.append('<a href="#mn-%s" data-mngo="%s"><b>%s</b>%s</a>' % (sid, sid, num, titulo))
+    if prev:
+        k = 0
+        while True:
+            b = _bloco(prev, 'mn-prev-%d' % k)
+            if not b:
+                break
+            div = prev[b[0]:b[1]]
+            t = _re.sub('<[^>]+>', '', _re.search(r'<h3>.*?</h3>', div, _re.S).group(0))
+            t = _re.sub(r'^\s*\d+(\.\d+)?\s*', '', t).strip()
+            sub('prev-%d' % k, 'Previdenciário · ' + t, (leads['mn-prev'] if k == 0 else '') + _miolo(div), '<span id="mn-prev"></span>' if k == 0 else '')
+            k += 1
+    for g, titulo in (('assunto', 'Roteiros por matéria'), ('transversal', 'Temas transversais')):
+        if grupos[g]:
+            sub('materias-' + g, titulo, _miolo(grupos[g]), '<span id="mn-roteiros-grupo-%s"></span>' % g)
+    mat = ('<section class="mn-cap" id="mn-materias" data-aba="manual"><h2><span>7</span>Matérias</h2>'
+           '<div class="cap-meta"><span class="cap-st">%d seções</span><nav class="cap-ix" aria-label="Seções do capítulo">%s</nav></div>'
+           '<p class="mn-lead">Orientações e roteiros de conferência que dependem da matéria do processo, e temas que atravessam as matérias.</p>%s</section>') % (len(subs), ''.join(ix), ''.join(subs))
+    conf = ''
+    if grupos['mestre']:
+        conf = ('<section class="mn-cap" id="mn-conferencia" data-aba="manual"><h2><span>8</span>Conferência da minuta</h2>'
+                '<div class="cap-meta"><span class="cap-st">Catálogo de roteiros: ' + leads['mn-roteiros-st'] + '</span></div>'
+                '<p class="mn-lead">Roteiro-mestre para a conferência integral de qualquer minuta; os roteiros da espécie estão no capítulo de cada peça e os da matéria, no capítulo 7.</p>'
+                '%s<span id="mn-roteiros"></span><div class="mn-sec" id="mn-roteiros-grupo-mestre"><h3><span class="h3n">8.1</span>Roteiro-mestre</h3>%s</div></section>') % (leads['mn-roteiros'], _miolo(grupos['mestre']))
+    b = _bloco(H, 'mn-normas')
+    if b:
+        H = H[:b[1]] + mat + conf + H[b[1]:]
+    # 6. sumário: refeito a partir dos capítulos
+    def itens(cap):
+        b = _bloco(H, 'mn-' + cap)
+        if not b:
+            return ''
+        sec = H[b[0]:b[1]]
+        out = ''
+        for sid, num, t in _re.findall(r'<div class="mn-sec" id="mn-([^"]+)"><h3><span class="h3n">([^<]*)</span>(.*?)</h3>', sec):
+            out += '<li><a href="#mn-%s" data-mngo="%s">%s</a></li>' % (sid, sid, _re.sub('<[^>]+>', '', t))
+        return '<ol>%s</ol>' % out if out else ''
+    def li(cap, rot):
+        return '<li><a href="#mn-%s" data-mngo="%s">%s</a>%s</li>' % (cap, cap, rot, itens(cap))
+    toc = ('<div class="lab tp" data-aba="manual">Parte I · Peças</div><ol data-aba="manual">%s%s%s</ol>'
+           '<div class="lab tp" data-aba="manual">Parte II · Redação</div><ol data-aba="manual">%s%s%s</ol>'
+           '<div class="lab tp" data-aba="manual">Parte III · Matérias e conferência</div><ol data-aba="manual">%s%s</ol>') % (
+        li('estrutura', '1. Acórdão'), li('monocratica', '2. Decisão monocrática'), li('despacho', '3. Despacho'),
+        li('frase', '4. Construção textual'), li('citacao', '5. Citação de precedentes'), li('normas', '6. Normas, referências e remissões'),
+        li('materias', '7. Matérias'), li('conferencia', '8. Conferência da minuta'))
+    i = H.find('<div class="lab tp" data-aba="manual">Parte I</div>')
+    j = H.find('<div class="lab tp" data-aba="manual">Anexos</div>')
+    if i >= 0 and j > i:
+        H = H[:i] + toc + H[j:]
+    return H

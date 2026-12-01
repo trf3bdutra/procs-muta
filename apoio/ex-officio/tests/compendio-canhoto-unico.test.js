@@ -28,9 +28,13 @@ test('roteiro fora do Minutário; catálogo em Diretrizes › Padrões decisóri
   const t = ler('modus-operandi.html'), m = /<script type="application\/json" id="dir-manual">(.*?)<\/script>/s.exec(t);
   assert.ok(m, 'sem o manual das Diretrizes');
   const H = JSON.parse(m[1]);
-  assert.match(H, /<section class="mn-cap" id="mn-roteiros" data-aba="padroes">/);
+  // Diretrizes por peça (01/12/2026): roteiro da espécie no capítulo da peça, por matéria em 7 Matérias, mestre em 8 Conferência
+  assert.match(H, /<section class="mn-cap" id="mn-conferencia" data-aba="manual">/);
   assert.ok(H.includes(n + ' perguntas'), 'capítulo sem todas as perguntas do catálogo');
-  assert.match(H, /data-mngo="roteiros">Roteiros por assunto</);
+  assert.match(H, /id="mn-estrutura-roteiros"/);
+  assert.match(H, /id="mn-monocratica-roteiros"/);
+  assert.match(H, /id="mn-materias-assunto"/);
+  assert.match(H, /<span id="mn-roteiros"><\/span>/);
 });
 
 test('matrizes estão dentro de Modelos: sem "Matriz modular" no painel do caso nem botão próprio na barra', () => {
@@ -78,9 +82,12 @@ test('orientações fora do canhoto: no Breviário (capítulo 7) e em balão sob
   assert.match(js, /Material do caso/);
   const t = ler('modus-operandi.html'), m = /<script type="application\/json" id="dir-manual">(.*?)<\/script>/s.exec(t);
   const H = JSON.parse(m[1]);
-  assert.match(H, /<section class="mn-cap" id="mn-orientacoes" data-aba="manual">/);
+  // Diretrizes por peça (01/12/2026): as regras por parte ficam no capítulo de cada peça; o id antigo segue como âncora
+  assert.match(H, /id="mn-estrutura-regras"/);
+  assert.match(H, /id="mn-monocratica-regras"/);
+  assert.match(H, /id="mn-despacho-regras"/);
+  assert.match(H, /<span id="mn-orientacoes"><\/span>/);
   O.itens.forEach(i => assert.ok(H.includes(i.rotulo.replace(/&/g, '&amp;')), 'falta no Breviário: ' + i.rotulo));
-  assert.ok(H.includes(O.itens.length + ' orientações'));
 });
 
 test('Minutário: fórmula única, ficha fornece dados, não um construtor paralelo',()=>{
