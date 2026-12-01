@@ -20,8 +20,8 @@ const dataIso=v=>{const s=S(v);let m=/^(\d{4})-(\d{2})-(\d{2})/.exec(s);if(m)ret
 const PC=()=>({date:dataIso});
 /* tempestividade pelo calendário forense do gabinete (padrao/calendario-forense.js), o mesmo do Controle de Pauta */
 function tempCalc(r){const F=window.CMTForense;if(!F)return null;
-  const c=F.prazo({publicacao:r['Tempest - Publicação'],protocolo:r['Tempest - Protocolo'],prazo:r['Tempest - Prazo legal'],dobro:r['Tempest - Dobro'],suspensoes:r['Tempest - Suspensões']},F.atual);
-  return c.falta?null:{limit:c.limite,total:c.total,ok:c.ok,skipped:c.pulados};}
+  const c=F.prazo({publicacao:r['Tempest - Publicação'],protocolo:r['Tempest - Protocolo'],prazo:r['Tempest - Prazo legal'],dobro:r['Tempest - Dobro'],suspensoes:r['Tempest - Suspensões'],grau:r['Tipo de Julgamento']},F.atual);
+  return c.falta?null:{limit:c.limite,total:c.total,ok:c.ok,skipped:c.pulados,extensions:c.prorrogacoes||[],warnings:c.avisos||[],calc:c};}
 const page=()=>({tempCalc});
 const cnjDigits=v=>String(v||'').replace(/\D/g,'');
 const fmtCnj=d=>d.length===20?`${d.slice(0,7)}-${d.slice(7,9)}.${d.slice(9,13)}.${d.slice(13,14)}.${d.slice(14,16)}.${d.slice(16)}`:d;

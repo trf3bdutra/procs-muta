@@ -168,6 +168,24 @@
       return s==='intempestivo'?'al':s==='tempestivo'?'ok':'pend';});
     return states.indexOf('al')>=0?'al':states.every(function(s){return s==='ok';})?'ok':'pend';
   }
+  /* calculadora de tempestividade: calendário forense do gabinete + indisponibilidades do PJe no TRF3 (padrao/calendario-forense.js) */
+  function calcTempestHtml(g, unico){
+    var F=window.CMTForense;if(!F||!F.prazo)return '';
+    function rows(s,k){var a=g.V(s,k);if(typeof a==='string')try{a=JSON.parse(a);}catch(e){a=[];}return Array.isArray(a)?a:[];}
+    var tipo=S(g.V('triagem','Tipo de Julgamento')),exp=F.atual,h='';
+    function br(t){return t?t.split('-').reverse().join('/'):'';}
+    function bloco(rot,c){
+      if(!c||c.falta)return '';
+      var res=c.ok==null?'informe o protocolo':c.ok?'✓ Tempestivo':'✕ Intempestivo';
+      return '<div class="rt-tc'+(c.ok===false?' is-warn':'')+'">'+(rot?'<b>'+esc(rot)+'</b> · ':'')+'limite <b>'+esc(br(c.limite))+'</b>'+(c.limite!==c.limiteSemProrrogacao?' (prorrogado de '+esc(br(c.limiteSemProrrogacao))+')':'')+' · '+c.total+' dias úteis'+(c.dobro===2?' (em dobro)':'')+' · <b>'+esc(res)+'</b>'+
+        (c.pulados.length?'<div class="muted">Não contados: '+esc(c.pulados.map(function(x){return br(x[0])+' ('+x[1]+')';}).join(' · '))+'</div>':'')+(F.quadro?F.quadro(c):'')+'</div>';
+    }
+    if(unico){var t=function(k){return g.V('triagem',k);};
+      h+=bloco('',F.prazo({publicacao:t('Tempest - Publicação'),protocolo:t('Tempest - Protocolo'),prazo:t('Tempest - Prazo legal'),dobro:t('Tempest - Dobro'),suspensoes:t('Tempest - Suspensões'),grau:tipo},exp));}
+    rows('triagem','Tempestividade por recurso').forEach(function(r){if(!S(r.publicacao))return;
+      h+=bloco('Recurso '+(S(r.id_recurso)||'?')+(S(r.recorrente)?' · '+S(r.recorrente):''),F.prazo({publicacao:r.publicacao,protocolo:r.protocolo,prazo:r.prazo,dobro:r.dobro,suspensoes:r.suspensoes,grau:tipo},exp));});
+    return h?'<div class="rt-tcalc">'+h+'</div>':'';
+  }
   /* ---------- desenho ---------- */
   var ICO = { ok: '✓', al: '!', pend: '', na: '–' }, ROT = { ok: 'conferido', al: 'alerta', pend: 'a conferir' };
   function referenciaAdm(id,g){
@@ -266,7 +284,7 @@
           var mais = (p.mais || []).map(comSug).filter(Boolean);
           h += '<div class="rt-b">' + (!X.docRef && p.f === 'adm' ? referenciaAdm(p.id,g) : '') + (AP.length ? '<div class="al-l">' + AP.map(alHtml).join('') + '</div>' : '') + (visiveis.length ? '<div class="gr">' + visiveis.map(comSug).join('') + '</div>' : '') +
             (p.questoes && questoesHtml ? questoesHtml() : '') +
-            (calc.length ? '<details class="rt-calc"' + (x.st === 'ok' ? '' : ' open') + '><summary>Cálculo do prazo</summary><div class="gr">' + calc.map(comSug).join('') + '</div></details>' : '') +
+            (calc.length || p.id === 'tempest' ? '<details class="rt-calc"' + (x.st === 'ok' ? '' : ' open') + '><summary>Cálculo do prazo</summary>' + (calc.length ? '<div class="gr">' + calc.map(comSug).join('') + '</div>' : '') + (p.id === 'tempest' ? calcTempestHtml(g, calc.length > 0) : '') + '</details>' : '') +
             (p.extra === 'etiquetas' && X.etiquetas ? X.etiquetas : '') +
             (mais.length ? '<details class="rt-mais"><summary>Mais campos</summary><div class="gr">' + mais.join('') + '</div></details>' : '') +
             (dica ? '<p class="rt-d">' + esc(dica) + '</p>' : '') +
