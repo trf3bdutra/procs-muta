@@ -306,6 +306,21 @@ html[data-theme=dark] .st.s-e{--C:#4e9bcb}
 .dif ins{background:#d4ead9;color:#1d5a2f;text-decoration:none}
 html[data-theme=dark] .dif del{background:#5a2420;color:#ffd5cf}
 html[data-theme=dark] .dif ins{background:#1f4a2c;color:#d4f5dc}
+.dif .lit{background:#e3efe6;color:inherit}
+.dif .nu{color:var(--em);opacity:.75}
+.lit-leg{margin:8px 0 0;font:400 10.5px var(--emono);letter-spacing:.04em;color:var(--em)}
+.lit-leg span,.lit-leg ins{display:inline-block;padding:1px 6px;margin-right:8px;text-decoration:none}
+.lit-leg .lit{background:#e3efe6;color:var(--ei)}.lit-leg ins{background:#fbe3b8;color:#6b4300}.lit-leg .nu{opacity:.75}
+.lit-l>div{text-align:left}.lit-l ins{background:#fbe3b8;color:#6b4300;text-decoration:none}
+html[data-theme=dark] .dif .lit,html[data-theme=dark] .lit-leg .lit{background:#1f3a2a;color:inherit}
+html[data-theme=dark] .lit-l ins,html[data-theme=dark] .lit-leg ins{background:#5a4210;color:#ffe3ad}
+.tb.ct td{vertical-align:top;font-size:12px}.tb.ct tr[data-ctl]{cursor:pointer}.tb.ct tr[data-ctl]:hover td{background:var(--ep2)}
+.ct-p{display:inline-block;min-width:38px;padding:1px 6px;font:600 11px var(--emono);text-align:center;border-radius:3px}
+.ct-p.ok{background:#d4ead9;color:#1d5a2f}.ct-p.md{background:#fbe3b8;color:#6b4300}.ct-p.bx{background:#f6d6d2;color:#7d241e}.ct-p.nd{color:var(--em)}
+.ct-s{font:400 10.5px var(--emono)}.ct-s.ok{color:#1d5a2f}.ct-s.md{color:#8a5a00}.ct-s.bx{color:#7d241e}
+.ct-pr{display:block;font-size:11.5px;white-space:nowrap}.ct-rv{display:block;color:var(--em);font-size:10px}.ct-ob{display:block;color:var(--em);font-size:11px;max-width:340px}
+.ct-pd summary{cursor:pointer;font:600 11px var(--emono)}.ct-pd ul{margin:4px 0 0 14px;padding:0;max-width:380px}
+html[data-theme=dark] .ct-p.ok{background:#1f4a2c;color:#d4f5dc}html[data-theme=dark] .ct-p.md{background:#5a4210;color:#ffe3ad}html[data-theme=dark] .ct-p.bx{background:#5a2420;color:#ffd5cf}
 .dif .eq{padding:8px 18px;font:400 10.5px var(--emono);letter-spacing:.08em;text-transform:uppercase;color:var(--em);text-align:center;border-bottom:1px dashed var(--el)}
 .aj{width:100%;border-collapse:collapse;font-size:12.5px;background:var(--ew);border:1px solid var(--el)}
 .aj th{text-align:left;font:400 9px var(--emono);letter-spacing:.12em;text-transform:uppercase;color:var(--em);padding:7px 10px;border-bottom:1px solid var(--el)}
@@ -689,6 +704,37 @@ async function carregarSessao(){
   if(S.aberto&&params.get('processo'))ir('proc');
   indiceAvulsas().catch(()=>{});
   publicados().catch(()=>{});
+  carregaControle().catch(()=>{});
+}
+/* controle das minutas da sessão (acervo/controle/minutas/<sessão>.json): precedente do Relator, % literal, PJe e pendências */
+async function carregaControle(){
+  const d=S.data;S.ctl=null;if(!d)return;
+  const C=await get('/api/painel?lote=1&controle='+d).catch(()=>null);
+  if(S.data!==d||S.loteSel||S.mono||!C||!(C.itens||[]).length)return;
+  const por={};C.itens.forEach(o=>{por[o.processo]=o});S.ctl={sessao:d,gerado:C.gerado_em||'',metodo:C.metodo||'',por};render();
+}
+const pctC=v=>v==null?'<span class="ct-p nd" title="sem precedente do Relator para medir">—</span>':`<span class="ct-p ${v>=85?'ok':v>=50?'md':'bx'}">${v}%</span>`;
+const simC=(b,t,r)=>b==null?'':'<span class="ct-s '+(b?'ok':'md')+'" title="'+t+'">'+r+(b?' ✓':' fora')+'</span><br>';
+function controleHtml(rs){
+  if(!S.ctl||S.loteSel||S.mono)return '';
+  const L=rs.map(r=>({r,c:S.ctl.por[r.x.cnj]})).filter(o=>o.c).sort((a,b)=>a.r.item-b.r.item);
+  if(!L.length)return '';
+  const n=f=>L.filter(f).length, sp=n(o=>o.c.semParadigma), bx=n(o=>o.c.literal&&o.c.literal.voto!=null&&o.c.literal.voto<50), pd=L.reduce((a,o)=>a+((o.c.manual||{}).pendencias||[]).length+(o.c.pendencias||[]).length,0);
+  const dt=s=>s&&s.length>=10?s.slice(8,10)+'/'+s.slice(5,7)+'/'+s.slice(0,4):'';
+  const lin=({r,c})=>{const m=c.manual||{},par=(c.paradigmas||[]).map(p=>`<span class="ct-pr">${esc(p.classe||'ApCiv')} ${esc(p.processo)}${p.data?' · '+dt(p.data):''}</span>`).join('')||'<span class="ct-s bx">nenhum do Relator</span>';
+    const pe=[...(m.pendencias||[]),...(c.pendencias||[]).filter(p=>!(m.pendencias||[]).includes(p))];
+    return `<tr data-ctl="${esc(r.x.cnj)}" tabindex="0"><td class="it">${esc(c.item)}</td><td><span class="cnj">${esc(r.x.cnj.slice(0,15))}</span><br><small>${esc(c.resultado||'')}</small></td>
+     <td>${par}${(c.outros||[]).length?`<br><span class="ct-s bx" title="${esc(c.outros.join(', '))}">+ ${c.outros.length} de outro relator</span>`:''}</td>
+     <td>${pctC(c.literal&&c.literal.voto)}${m.pctRevisao!=null?'<small class="ct-rv" title="medido na revisão">rev. '+esc(m.pctRevisao)+'%</small>':''}</td><td>${pctC(c.literal&&c.literal.ementa)}</td>
+     <td>${simC(c.padrao&&c.padrao.ementaItem2,'Ementa, item 2: “A discussão consiste em”','ementa')}${simC(c.padrao&&c.padrao.cabecalhoVoto,'Voto: 1ª linha é o cabeçalho do Relator','voto')}</td>
+     <td>${esc(c.vigente||'—')}${c.versoes>1?' <small>de '+c.versoes+'</small>':''}</td>
+     <td><small>${esc(m.pje||'Não conferido')}${m.tipoVoto?' · tipo '+esc(m.tipoVoto):''}</small></td>
+     <td>${c.semParadigma?'<span class="ct-s bx">sem paradigma</span>':''}</td>
+     <td>${pe.length?`<details class="ct-pd"><summary>${pe.length}</summary><ul>${pe.map(p=>'<li>'+esc(p)+'</li>').join('')}</ul></details>`:''}${m.obs?`<small class="ct-ob">${esc(m.obs)}</small>`:''}</td></tr>`};
+  return `<section class="sec" id="controle"><div class="shd"><div><p class="k">Controle</p><h2>Controle das <em class="it">minutas.</em></h2><p class="d">${L.length} minutas no recorte · ${sp} sem paradigma · ${bx} com voto abaixo de 50% literal · ${pd} pendências. % literal: palavras da minuta em trechos de 6 ou mais palavras iguais aos do acórdão do Relator usado como modelo (dados do caso contam como não literais). Gerado em ${dt(S.ctl.gerado)}. Clique na linha para abrir a minuta e comparar com o modelo.</p></div></div>
+   <div class="box"><div class="tw"><table class="tb ct">
+    <thead><tr><th scope="col">Item</th><th scope="col">Processo</th><th scope="col">Precedente do Relator</th><th scope="col">Voto literal</th><th scope="col">Ementa literal</th><th scope="col">Padrão</th><th scope="col">Cortex</th><th scope="col">PJe</th><th scope="col">Paradigma</th><th scope="col">Pendências</th></tr></thead>
+    <tbody>${L.map(lin).join('')}</tbody></table></div></div></section>`;
 }
 
 /* ---------- página ---------- */
@@ -755,6 +801,8 @@ function render(){
     </div>
    </section>
 
+   ${controleHtml(esc0)}
+
    ${matrizHtml(esc0)}
 
    <section class="sec" id="procs"><div class="shd"><div><p class="k">03 / Lista</p><h2>Processos <em class="it">${S.etapa?esc((etapas().find(e=>e[0]===S.etapa)||[])[2]):S.fora==='retido'?'retirados':S.fora==='minutar'?'sem minuta':'da '+(S.vista==='meus'?'correção':S.vista==='minutas'?'minuta':S.loteSel||S.mono?'coleção':'sessão')}.</em></h2><p class="d">${lst.length} de ${esc0.length}, por etapa e na ordem ${S.mono?'de registro':'da pauta'}. A barra mostra as etapas; a vazada com contorno é a etapa pulada.</p></div>
@@ -787,7 +835,7 @@ function renderMesa(){
   if(S.latMin==null){try{S.latMin=localStorage.getItem('cmt-collectio-lat')==='min'}catch(e){S.latMin=false}}
   S.linhas=S.itens.map(x=>linha(x));
   const esc0=escopo(), lst=filtradas(), n=k=>conta(esc0,k), meus=S.linhas.filter(r=>r.meu).length, alertas=esc0.filter(r=>r.nivel).length;
-  const aba=S.aba==='matriz'?'matriz':'lista';
+  const temCtl=!!(S.ctl&&!S.loteSel&&!S.mono), aba=S.aba==='matriz'?'matriz':S.aba==='controle'&&temCtl?'controle':'lista';
   const ctx=S.mono?'Coleção de decisões · '+esc(MONO[S.mono])+(S.loteSel?' · '+esc(S.colTit):''):S.loteSel?(S.loteSes?'Pauta de '+br(S.loteSes)+' · '+esc(S.colTit):esc(ROT_COL[S.colTipo]||'Coleção')+' · '+esc(S.colTit)):'Coleção de pauta · sessão de '+br(S.data);
   const titulo=S.vista==='meus'?'Minhas <em class="it">correções.</em>':S.vista==='minutas'?'Minhas <em class="it">minutas.</em>':(S.loteSel||S.mono?'Toda a <em class="it">coleção.</em>':'Toda a <em class="it">pauta.</em>');
   const sub=S.etapa?esc((etapas().find(e=>e[0]===S.etapa)||[])[2]):S.fora==='retido'?'retirados':'da '+(S.vista==='meus'?'correção':S.vista==='minutas'?'minuta':S.loteSel||S.mono?'coleção':'sessão');
@@ -801,6 +849,7 @@ function renderMesa(){
     <span class="sep" aria-hidden="true"></span>
     <button type="button" data-aba="lista" aria-pressed="${aba==='lista'}" title="Lista"><i>≡</i><b>${lst.length}</b></button>
     <button type="button" data-aba="matriz" aria-pressed="${aba==='matriz'}" title="Matriz"><i>▦</i></button>
+    ${temCtl?`<button type="button" data-aba="controle" aria-pressed="${aba==='controle'}" title="Controle das minutas"><i>✓</i></button>`:''}
    </div>`:`<div class="lx-lt">
     <p class="k">Coleções</p>
     ${seletorColecoes()}
@@ -810,6 +859,7 @@ function renderMesa(){
    <p class="lx-nk">Nesta página</p>
    <button type="button" class="ir" data-aba="lista" aria-current="${aba==='lista'}"><i>01</i><span>Lista</span><small>${lst.length}</small></button>
    <button type="button" class="ir" data-aba="matriz" aria-current="${aba==='matriz'}"><i>02</i><span>Matriz</span></button>
+   ${temCtl?`<button type="button" class="ir" data-aba="controle" aria-current="${aba==='controle'}"><i>✓</i><span>Controle das minutas</span></button>`:''}
    ${S.aberto?`<button type="button" class="ir" id="lat-proc" aria-current="true"><i>03</i><span>${rotAt.item?'Item '+esc(rotAt.item):esc(String(S.aberto).slice(0,15))}</span></button>`:''}
    <p class="lx-nk" style="margin-top:14px">Etapas</p>
    ${etapas().map(([k,r])=>`<button type="button" class="ir" data-et="${k}" aria-current="${S.etapa===k}"><span>${esc(r.replace(/^\d · /,''))}</span><small>${n(k)}</small></button>`).join('')}
@@ -829,10 +879,10 @@ function renderMesa(){
     <button type="button" class="b" data-xls title="Baixa uma planilha do Excel com as pendências dos processos em tela (recorte, busca e etapa escolhidos)">⬇ Excel das pendências</button>
     ${S.etapa||S.fora||S.q?`<button type="button" class="b" id="limpa">× Limpar filtros</button>`:''}
     <span class="sp"></span>
-    <span class="seg ms-abas" role="tablist" aria-label="Lista ou matriz"><button type="button" role="tab" data-aba="lista" aria-pressed="${aba==='lista'}" aria-selected="${aba==='lista'}">Lista <small>${lst.length}</small></button><button type="button" role="tab" data-aba="matriz" aria-pressed="${aba==='matriz'}" aria-selected="${aba==='matriz'}">Matriz</button></span>
+    <span class="seg ms-abas" role="tablist" aria-label="Lista ou matriz"><button type="button" role="tab" data-aba="lista" aria-pressed="${aba==='lista'}" aria-selected="${aba==='lista'}">Lista <small>${lst.length}</small></button><button type="button" role="tab" data-aba="matriz" aria-pressed="${aba==='matriz'}" aria-selected="${aba==='matriz'}">Matriz</button>${temCtl?`<button type="button" role="tab" data-aba="controle" aria-pressed="${aba==='controle'}" aria-selected="${aba==='controle'}">Controle</button>`:''}</span>
    </div>
    <div class="ms-work">
-    <div class="ms-main">${aba==='matriz'?matrizHtml(S.etapa||S.fora||S.q?lst:esc0):`<section class="sec" id="procs"><div class="shd"><div><h2>Processos <em class="it">${sub}.</em></h2><p class="d">${lst.length} de ${esc0.length}, por etapa e na ordem ${S.mono?'de registro':'da pauta'}. Clique num processo para abrir o painel ao lado.</p></div>
+    <div class="ms-main">${aba==='controle'?controleHtml(S.etapa||S.fora||S.q?lst:esc0):aba==='matriz'?matrizHtml(S.etapa||S.fora||S.q?lst:esc0):`<section class="sec" id="procs"><div class="shd"><div><h2>Processos <em class="it">${sub}.</em></h2><p class="d">${lst.length} de ${esc0.length}, por etapa e na ordem ${S.mono?'de registro':'da pauta'}. Clique num processo para abrir o painel ao lado.</p></div>
       <span class="seg pil" role="group" aria-label="Exibição da lista"><button type="button" id="abre-t" aria-pressed="${!S.fechados.size}" title="Expandir todos os grupos">Expandir</button><button type="button" id="fecha-t" aria-pressed="${S.fechados.size>=etapas().length}" title="Recolher todos os grupos">Recolher</button><i class="sep" aria-hidden="true"></i><button type="button" id="mn-t" aria-pressed="${minTodas(lst)}" title="Mostrar, abaixo de cada processo, a minuta vigente no Cortex">${minTodas(lst)?'Fechar minutas':'Abrir todas as minutas'}</button></span></div>
      <div class="box"><div class="tw"><table class="tb">
       <thead><tr><th scope="col">${comItem()?'Item':'<span class="sr">Item</span>'}</th><th scope="col">Processo</th><th scope="col">Minuta</th><th scope="col">Correção</th><th scope="col">Etapas</th><th scope="col">Alertas</th><th scope="col"><span class="sr">Abrir</span></th></tr></thead>
@@ -1244,6 +1294,11 @@ async function carregarVersoes(){
     /* publicado no Ementário: entra como versão final quando nenhuma foi importada */
     const FS=r.fontes.slice();
     if(r.pub){FS.push({lote:'#pub',titulo:'Ementário'});vs.push({id:'publicado',rotulo:(r.mono?'Decisão publicada':'Acórdão publicado')+(r.pub.v?' · '+r.pub.v:''),em:r.pub.d,por:'',origem:'Ementário · série histórica do Relator (Base de Jurisprudência do TRF-3)',k:'#pub|publicado',lote:'#pub',col:'Ementário',ix:0,vig:false,final:true,pub:true})}
+    /* precedentes do Relator usados como modelo (controle das minutas): entram como "Modelo" para o lado a lado */
+    const CT=S.ctl&&S.ctl.por[cnj];
+    if(CT&&(CT.paradigmas||[]).length){FS.push({lote:'#mod',titulo:'Modelos do Relator'});
+      if(CT.paradigmas.length>1)vs.push({id:'modelo',rotulo:'Modelos do Relator juntos ('+CT.paradigmas.length+')',em:'',por:'',origem:'Todos os precedentes do Relator usados nesta minuta: '+CT.paradigmas.map(p=>p.processo).join(', '),k:'#mod|todos',lote:'#mod',col:'Modelos do Relator',ix:-1,vig:false,modelo:true,proc:CT.paradigmas.map(p=>p.processo)});
+      CT.paradigmas.forEach((p,i)=>vs.push({id:'modelo',rotulo:'Modelo · '+(p.classe||'ApCiv')+' '+p.processo+' (Muta'+(p.data?', '+br(p.data):'')+')',em:'',por:'',origem:'Precedente do Relator usado como modelo desta minuta',k:'#mod|'+p.processo,lote:'#mod',col:'Modelos do Relator',ix:i,vig:false,modelo:true,proc:p.processo}))}
     const nc=FS.length;
     $('#vs-k').textContent=vs.length?vs.length+(vs.length>1?' versões':' versão')+(nc>1?' em '+nc+' coleções':''):'nenhuma versão registrada';
     if(!vs.length){$('#vs').innerHTML='<p class="vazio" style="padding:0">A minuta está no Cortex, mas ainda sem versões registradas.</p>';return}
@@ -1257,7 +1312,7 @@ async function carregarVersoes(){
       <label class="vlb"><span>Versão</span><select class="sel" id="va">${op(a0)}</select></label><span id="va-b"></span>
       <label class="vlb pjm" title="Marque a versão que foi colada no editor do PJe: a correção entra na produção e a liberação passa a ser acompanhada"><input type="checkbox" id="va-pje"><span>importada no PJe</span></label>
       <label class="vlb" id="vb-w" hidden><span>comparar com</span><select class="sel" id="vb"></select></label>
-      <span class="sp"></span><button type="button" class="b" id="cmp" aria-pressed="false">Comparar</button></div>
+      <span class="sp"></span>${vs.some(v=>v.modelo)&&vs.some(v=>!v.modelo&&!v.pub)?'<button type="button" class="b" id="cmp-mod" title="Lado a lado: o precedente do Relator e o texto da minuta, com o que é literal e o que foi trocado">Modelo × minuta</button>':''}<button type="button" class="b" id="cmp" aria-pressed="false">Comparar</button></div>
      <p class="vor" id="va-o"></p><div id="dif"></div>`;
     const par=k=>{const p=meta(k).paragrafos;return p&&typeof p==='object'?SECS.map(([s,,ab])=>ab+' '+(p[s]||0)).join(' · '):''};
     /* segunda versão sugerida: na mesma coleção, a final contra a importada no PJe (ou a anterior); sem outra ali, a vigente da outra coleção */
@@ -1265,7 +1320,7 @@ async function carregarVersoes(){
       if(A.pub){const b=vs.find(v=>v.pje)||vs.find(v=>v.vig&&!v.pub)||vs.find(v=>v.k!==k);return b&&b.k}
       if(A.final){const b=mesma.find(v=>v.id===A.base)||pj||mesma[ix-1];if(b)return b.k}
       const c=fi||pj||mesma[ix-1]||mesma[ix+1];if(c)return c.k;
-      const o=vs.find(v=>v.lote!==A.lote&&v.vig)||vs.find(v=>v.k!==k);return o&&o.k;};
+      const o=vs.find(v=>v.lote!==A.lote&&v.vig&&!v.modelo)||vs.find(v=>v.k!==k&&!v.modelo)||vs.find(v=>v.k!==k);return o&&o.k;};
     const mostra=async()=>{
       const a=$('#va').value, v=meta(a);
       $('#va-b').innerHTML=bd(v);
@@ -1274,11 +1329,13 @@ async function carregarVersoes(){
       const on=S.cmpOn&&vs.length>1;
       $('#vb-w').hidden=!on; $('#cmp').textContent=on?'Fechar comparação':'Comparar'; $('#cmp').setAttribute('aria-pressed',String(on));
       if(on){const b0=$('#vb').value;$('#vb').innerHTML=op(b0&&b0!==a?b0:outra(a),a);await comparar(mx,vs,a,$('#vb').value)}
-      else{const d=$('#dif');d.innerHTML='<p class="vazio">Lendo a versão…</p>';try{const F=await foto(v.lote,mx,v.id);if($('#va')&&$('#va').value===a&&!S.cmpOn)d.innerHTML=`<div class="mdoc">${SECS.map(([s,rot])=>((F.secoes||{})[s]||[]).length?`<h4>${esc(rotSec(s,rot,F).toUpperCase())}</h4>`+parsHtml(s,F.secoes[s]):'').join('')}</div>`}catch(e){d.innerHTML=`<p class="vazio">Não foi possível ler a versão: ${esc(e.message)}</p>`}}
+      else{const d=$('#dif');d.innerHTML='<p class="vazio">Lendo a versão…</p>';try{const F=await foto(v.lote,mx,v.id,v.proc);if($('#va')&&$('#va').value===a&&!S.cmpOn)d.innerHTML=`<div class="mdoc">${SECS.map(([s,rot])=>((F.secoes||{})[s]||[]).length?`<h4>${esc(rotSec(s,rot,F).toUpperCase())}</h4>`+parsHtml(s,F.secoes[s]):'').join('')}</div>`}catch(e){d.innerHTML=`<p class="vazio">Não foi possível ler a versão: ${esc(e.message)}</p>`}}
     };
     $('#va').onchange=mostra;
     $('#vb').onchange=()=>comparar(mx,vs,$('#va').value,$('#vb').value);
     $('#cmp').onclick=()=>{S.cmpOn=!S.cmpOn;if(!S.cmpOn)$('#vb').innerHTML='';mostra()};
+    const cm=$('#cmp-mod');if(cm)cm.onclick=async()=>{const a=$('#va').value;if(meta(a).modelo||meta(a).pub)$('#va').value=a0;S.cmpOn=true;$('#vb').innerHTML='';await mostra();
+      const md=vs.find(v=>v.modelo);if(md&&$('#vb')){$('#vb').innerHTML=op(md.k,$('#va').value);$('#vb').value=md.k;comparar(mx,vs,$('#va').value,md.k)}};
     if(vs.length<2)$('#cmp').disabled=true;
     mostra();
   }catch(e){const el=$('#vs');if(el)el.innerHTML=`<p class="vazio" style="padding:0">Não foi possível ler as versões: ${esc(e.message)}</p>`}
@@ -1317,11 +1374,12 @@ async function marcaPje(r,v,el){
   }catch(e){el.checked=!el.checked;el.disabled=false;aviso('Não gravou: '+e.message)}
 }
 const fotos={};
-async function foto(lote,mx,v){const k=lote+'|'+mx+'|'+v;if(lote==='#pub'){const r=S.linhas.find(l=>l.x.cnj.slice(0,10)===mx);return fotos[k]||(fotos[k]=await fotoPub(r&&r.pub))}return fotos[k]||(fotos[k]=await get('/api/painel?lote=1&id='+encodeURIComponent(lote)+MODO()+'&minuta='+mx+(v==='atual'?'':'&versao='+encodeURIComponent(v))))}
+async function foto(lote,mx,v,proc){const k=lote+'|'+mx+'|'+v+'|'+(proc||'');if(lote==='#mod'){if(Array.isArray(proc)){if(fotos[k])return fotos[k];const Fs=await Promise.all(proc.map(x=>foto('#mod',mx,v,x)));const sc={};SECS.forEach(([s])=>{sc[s]=Fs.flatMap(F=>(F.secoes||{})[s]||[])});return fotos[k]={secoes:sc}}return fotos[k]||(fotos[k]=await get('/api/painel?lote=1&paradigma='+encodeURIComponent(proc)))}if(lote==='#pub'){const r=S.linhas.find(l=>l.x.cnj.slice(0,10)===mx);return fotos[k]||(fotos[k]=await fotoPub(r&&r.pub))}return fotos[k]||(fotos[k]=await get('/api/painel?lote=1&id='+encodeURIComponent(lote)+MODO()+'&minuta='+mx+(v==='atual'?'':'&versao='+encodeURIComponent(v))))}
 /* lado a lado: à esquerda a versão mais antiga, à direita a mais nova */
 async function comparar(mx,vs,x1,x2){
   const d=$('#dif'); if(!x1||!x2||x1===x2){d.innerHTML='<p class="vazio">Escolha duas versões diferentes.</p>';return}
   const m=k=>vs.find(v=>v.k===k)||{}, ord=v=>String(v.em||'')+'|'+String(v.ix).padStart(3,'0');
+  if(m(x1).modelo||m(x2).modelo){const [Mo,Mi]=m(x1).modelo?[m(x1),m(x2)]:[m(x2),m(x1)];return compararModelo(mx,Mo,Mi)}
   const [A,B]=ord(m(x1))<=ord(m(x2))?[m(x1),m(x2)]:[m(x2),m(x1)];
   const rot=v=>v.id+' · '+(v.rotulo||'')+(new Set(vs.map(q=>q.lote)).size>1?' · '+v.col:'');
   d.innerHTML='<p class="vazio">Comparando…</p>';
@@ -1346,6 +1404,44 @@ async function comparar(mx,vs,x1,x2){
     $('#vs-k').textContent=dif?dif+(dif>1?' parágrafos com diferença':' parágrafo com diferença'):'sem diferença';
     d.innerHTML=`<div class="dif"><div class="dif-h"><span>${esc(rot(A))}</span><span>${esc(rot(B))}</span></div>${h}</div>`;
   }catch(e){d.innerHTML=`<p class="vazio">Não foi possível comparar: ${esc(e.message)}</p>`}
+}
+/* Modelo × minuta: à esquerda o precedente do Relator, à direita a minuta. Na minuta, o que está em trecho de 6 ou mais
+   palavras iguais ao modelo fica marcado como literal; o resto (dados do caso, trocas, redação própria) fica destacado.
+   No modelo, fica marcado o que a minuta aproveitou. É a mesma medida do controle (scripts/controle/minutas_controle.py). */
+const KLIT=6;
+const nPal=w=>w.normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase();
+const pecas=t=>String(t||'').split(/([\p{L}\p{N}_]+)/u).filter(x=>x.length);
+const ehPal=x=>/^[\p{L}\p{N}_]+$/u.test(x);
+function literais(paras,ref){
+  /* marca, palavra a palavra, o que pertence a um trecho de KLIT palavras presente em ref (Set de trechos) */
+  let tot=0,lit=0;
+  const out=paras.map(p=>{const ps=pecas(p),ix=[];ps.forEach((x,i)=>{if(ehPal(x))ix.push(i)});const w=ix.map(i=>nPal(ps[i])),c=new Array(w.length).fill(false);
+    for(let j=0;j+KLIT<=w.length;j++)if(ref.has(w.slice(j,j+KLIT).join(' ')))for(let q=j;q<j+KLIT;q++)c[q]=true;
+    tot+=w.length;lit+=c.filter(Boolean).length;
+    const marca=new Array(ps.length).fill(null);ix.forEach((i,k)=>{marca[i]=c[k]});
+    /* pontuação entre duas palavras com a mesma marca acompanha a marca */
+    for(let i=0;i<ps.length;i++)if(marca[i]===null){let a=i-1,b=i+1;while(a>=0&&marca[a]===null)a--;while(b<ps.length&&marca[b]===null)b++;marca[i]=a>=0&&b<ps.length?(marca[a]&&marca[b]):a>=0?marca[a]:b<ps.length?marca[b]:true}
+    let h='',cur=null,buf='';const fl=()=>{if(buf)h+=cur?'<span class="lit">'+esc(buf)+'</span>':'<ins>'+esc(buf)+'</ins>';buf=''};
+    ps.forEach((x,i)=>{if(marca[i]!==cur){fl();cur=marca[i]}buf+=x});fl();return h});
+  return {html:out,pct:tot?Math.round(100*lit/tot):null};
+}
+function trechos(paras){const T=new Set();paras.forEach(p=>{const w=pecas(p).filter(ehPal).map(nPal);for(let j=0;j+KLIT<=w.length;j++)T.add(w.slice(j,j+KLIT).join(' '))});return T}
+async function compararModelo(mx,Mo,Mi){
+  const d=$('#dif');d.innerHTML='<p class="vazio">Comparando com o modelo…</p>';
+  try{
+    const [FM,FI]=await Promise.all([foto('#mod',mx,'modelo',Mo.proc),foto(Mi.lote,mx,Mi.id,Mi.proc)]);
+    const sm=FM.secoes||{},si=FI.secoes||{},todosMod=SECS.flatMap(([k])=>(sm[k]||[]).map(String)),todosMin=SECS.flatMap(([k])=>(si[k]||[]).map(String));
+    const refMod=trechos([todosMod.join(' ')]),refMin=trechos([todosMin.join(' ')]);let h='',pv=null;
+    SECS.forEach(([k,rt,ab])=>{
+      const pm=(sm[k]||[]).map(String),pi=(si[k]||[]).map(String);if(!pm.length&&!pi.length)return;
+      const R=literais(pi,refMod),Lm=literais(pm,refMin);if(k==='voto')pv=R.pct;
+      h+=`<div class="eq" style="color:var(--eo2);border-bottom:1px solid var(--el2)">${rotSec(k,rt,FI)}${R.pct!=null?' · <b class="ct-p '+(R.pct>=85?'ok':R.pct>=50?'md':'bx')+'">'+R.pct+'% literal</b>':''}</div>`;
+      const n=Math.max(pm.length,pi.length);
+      for(let i=0;i<n;i++)h+=`<div class="dif-l lit-l"><div${i<pm.length?'':' class="vz"'}>${i<pm.length?'<span class="pr">§ '+ab+(i+1)+'</span>'+Lm.html[i].replace(/<ins>/g,'<span class="nu">').replace(/<\/ins>/g,'</span>'):''}</div><div${i<pi.length?'':' class="vz"'}>${i<pi.length?'<span class="pr">§ '+ab+(i+1)+'</span>'+R.html[i]:''}</div></div>`;
+    });
+    $('#vs-k').textContent=pv!=null?'voto '+pv+'% literal em relação ao modelo':'comparação com o modelo';
+    d.innerHTML=`<p class="lit-leg"><span class="lit">literal do modelo</span><ins>trocado ou próprio da minuta</ins><span class="nu">do modelo, não aproveitado</span></p><div class="dif"><div class="dif-h"><span>${esc(Mo.rotulo)}</span><span>${esc(Mi.id+' · '+(Mi.rotulo||''))}</span></div>${h}</div>`;
+  }catch(e){d.innerHTML=`<p class="vazio">Não foi possível comparar com o modelo: ${esc(e.message)}</p>`}
 }
 /* parágrafos: LCS pelos textos normalizados; os blocos sem par são casados pela posição */
 function alinha(A,B){
@@ -1405,6 +1501,7 @@ function ligar(){
   $$('[data-et]').forEach(b=>b.onclick=()=>{const k=b.dataset.et;S.etapa=S.etapa===k?'':k;S.fora='';render();ir('procs')});
   $$('[data-fo]').forEach(b=>b.onclick=()=>{const k=b.dataset.fo;S.fora=S.fora===k?'':k;S.etapa='';render();ir('procs')});
   $$('[data-vista]').forEach(b=>b.onclick=()=>{S.vista=b.dataset.vista;render()});
+  $$('tr[data-ctl]').forEach(t=>{const f=e=>{if(e.target.closest('details'))return;abre(t.dataset.ctl)};t.onclick=f;t.onkeydown=e=>{if(e.key==='Enter')f(e)}});
   $$('[data-xls]').forEach(b=>b.onclick=()=>xlsPendencias());
   const l=$('#limpa');if(l)l.onclick=()=>{S.etapa='';S.fora='';S.q='';render()};
   const q=$('#q');if(q){q.oninput=()=>{S.q=q.value;clearTimeout(q._t);q._t=setTimeout(()=>{const p=q.selectionStart;render();const n=$('#q');n.focus();n.setSelectionRange(p,p)},250)}}
