@@ -1,0 +1,45 @@
+name: Indisponibilidades do PJe no TRF3 · coletar
+# Lê, só para consulta, o registro de indisponibilidades da SETI e a página de certidões de suspensão de prazos do PJe
+# (scripts/prazos/indisponibilidades_trf3.py) e grava a base padrao/indisponibilidades-trf3.json (+ .js e a cópia da HERO).
+# A calculadora de tempestividade (padrao/calendario-forense.js) usa essa base: certidão tira o dia da contagem e queda
+# no primeiro ou no último dia prorroga o prazo. Se houver novidade, grava um commit e pede a publicação pelo workflow
+# "Caput na Vercel" (o commit feito com o GITHUB_TOKEN não dispara outros workflows). Se o site do TRF3 não responder
+# daqui, o passo falha e a coleta pode ser feita no computador do gabinete com o mesmo script.
+on:
+  schedule:
+    - cron: '20 10,20 * * 1-5'   # 07h20 e 17h20 em Brasília, dias úteis
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: write
+concurrency:
+  group: indisponibilidades-trf3
+  cancel-in-progress: false
+jobs:
+  coletar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+        with: { ref: main }
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - name: Testes do coletor
+        run: python3 -m unittest scripts/prazos/test_indisponibilidades_trf3.py -v
+      - name: Coleta e gravação
+        id: coleta
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name 'indisponibilidades-trf3[bot]'
+          git config user.email 'indisponibilidades-trf3[bot]@users.noreply.github.com'
+          python3 scripts/prazos/indisponibilidades_trf3.py
+          git add padrao/indisponibilidades-trf3.json padrao/indisponibilidades-trf3.js extensao/padrao-indisponibilidades-trf3.js
+          # só a hora da coleta mudou: não grava
+          if git diff --cached --quiet -- padrao/indisponibilidades-trf3.js; then echo 'Sem novidade nas páginas do TRF3.'; exit 0; fi
+          git commit -q -m "Indisponibilidades do PJe no TRF3: coleta de $(TZ=America/Sao_Paulo date +%d/%m/%Y\ %H:%M)"
+          for tentativa in 1 2 3; do
+            if git push -q origin HEAD:main; then gh workflow run vercel-caput.yml --ref main; exit 0; fi
+            git pull -q --rebase origin main
+          done
+          exit 1

@@ -198,6 +198,7 @@ CAMPOS = {
                "Responsável", "Próxima ação", "Observações"],
     "triagem": ["Urgência", "Urgência - Observação", "Urgência - Nível", "Urgência - Apreciação", "Urgência - Data", "Urgência - Painel",
                 "Tempest - Publicação", "Tempest - Protocolo", "Tempest - Prazo legal", "Tempest - Dobro", "Tempest - Suspensões",
+                "Tempest - Meio", "Tempest - Disponibilização", "Tempest - Envio", "Tempest - Ciência", "Tempest - Hora protocolo", "Tempest - Limite PJe",
                 "Tipo de Julgamento", "Hipóteses Monocrática", "Tempestividade", "Preparo", "AJG", "DPU (controle)", "Representação",
                 "ID da Procuração", "Impedimento / Suspeição", "Observação do Impedimento", "Regularidade",
                 "Regularidade Manual", "Observação da Representação", "MPF", "MPF - Custos Legis", "ID do Parecer MPF",
