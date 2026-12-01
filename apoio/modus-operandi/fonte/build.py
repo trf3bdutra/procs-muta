@@ -237,6 +237,8 @@ def montar(var):
     MANUAL = _roteiros(MANUAL, _ROT)  # Diretrizes públicas › Roteiros por assunto (fora do Minutário por ora)
     from manual_sync import orientacoes as _orientacoes
     MANUAL = _orientacoes(MANUAL, _ORI, ler(H/'editorial_pecas.json'))  # Diretrizes › 7. Orientações por parte e bloco (no Minutário, só em balão)
+    from manual_sync import por_peca as _por_peca
+    MANUAL = _por_peca(MANUAL)  # Diretrizes por peça: regras, questões, blocos e roteiros no capítulo de cada peça; 7 Matérias; 8 Conferência
     t = troca(t, '<section id="v-dir" hidden>', '<script type="application/json" id="dir-manual">' + json.dumps(MANUAL, ensure_ascii=False).replace('<', '\\u003c') + '</script>\n<section id="v-dir" hidden>')
     js = 'window.VDM_PUBLICO=true;\n' + js + '\n' + (H/'enciclopedia.js').read_text(encoding='utf-8') + '\n' + (H/'acesso.js').read_text(encoding='utf-8')
     # identidade gêmea do Ex Officio: cabeçalho, paleta e tema compartilhado (cmt-eq-tema)
