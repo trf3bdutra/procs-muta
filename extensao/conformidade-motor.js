@@ -497,7 +497,7 @@ function analisar(paragrafos, ctx) {
   todos.forEach(function (p) {
     if (citacao(p)) return;
     var re = /\b([A-Za-zÀ-ÿ]{3,})\s+\1\b/gi, m;
-    while ((m = re.exec(p.t))) add('media', 'Redação', 'caça', 'Lista de caça · palavra repetida.', p, m.index, m.index + m[0].length, m[1], m[1]);
+    while ((m = re.exec(p.t))) if (!entreAspas(p.t, m.index)) add('media', 'Redação', 'caça', 'Lista de caça · palavra repetida.', p, m.index, m.index + m[0].length, m[1], m[1]);
   });
   /* frases longas no corpo (Manual, regra 1) */
   var longas = 0;

@@ -112,4 +112,7 @@ test('revisão: troca que muda o gênero fica só com Ir ao trecho', () => {
   /* lista de caça: "o despacho saneador" → "a decisão de saneamento" também muda o gênero */
   const caca = M.enxuto(['Vistos.', 'Trata-se de apelação.', 'O despacho saneador foi proferido ontem.', 'Ante o exposto, nego provimento.', 'Publique-se. Intime-se.'], {}).itens.find(x => /saneamento/.test(x.sug || ''));
   assert.ok(caca && caca.troca == null && caca.pos, 'despacho saneador: Ir ao trecho, sem troca');
+  /* palavra repetida dentro de citação entre aspas não é tocada */
+  const cit = M.enxuto(['Vistos.', 'Trata-se de apelação.', 'A sentença consignou: “o recurso recurso é intempestivo”.', 'Ante o exposto, nego provimento.', 'Publique-se. Intime-se.'], {}).itens;
+  assert.ok(!cit.some(x => /palavra repetida/.test(x.msg)), 'citação preservada');
 });
