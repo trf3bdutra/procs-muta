@@ -8269,15 +8269,25 @@ function rotQueda(r) { return (r.inicio || '') + '–' + (r.fim || '') + ' (' + 
 function rotCert(c) { return c.tipo + ' de suspensão de prazos do TRF3 (' + (c.graus || []).map(function (g) { return GRAU_NOME[g] || g; }).join(' e ') + (c.abrangencia ? '; ' + c.abrangencia : '') + ')'; }
 /* próximo dia útil para prazo, depois de t */
 function proxUtil(t, E, extra) { var d = addD(t, 1), g = 0; while (g++ < 60 && motivo(d, E, extra) !== '') d = addD(d, 1); return d; }
+/* dia com expediente forense, para publicar no DJEN ou considerar a ciência no portal: de 7 a 20/01 os prazos ficam suspensos (CPC, art. 220),
+   mas há expediente e a publicação ocorre; só o recesso de 20/12 a 6/01 (Lei 5.010/66, art. 62, I), feriados e dias sem expediente adiam */
+function semExpediente(t, E) {
+  var x = exp(E), md = t.slice(5), w = dow(t);
+  if (w === 0 || w === 6) return true;
+  if (md >= '12-20' || md <= '01-06') return true;
+  if (feriadosPrazo(+t.slice(0, 4))[t]) return true;
+  return !!x.semPrazo[t];
+}
+function proxExpediente(t, E) { var d = addD(t, 1), g = 0; while (g++ < 60 && semExpediente(d, E)) d = addD(d, 1); return d; }
 /* termo inicial pela forma de intimação: publicação no DJEN (1º dia útil após a disponibilização, CPC 224, § 2º; Lei 11.419, art. 4º, § 3º)
    ou portal (ciência efetiva ou tácita no 10º dia corrido do envio, Lei 11.419, art. 5º, § 3º; dia não útil: o seguinte) */
 function termoInicial(o, E) {
   var pub = isoDe(o.publicacao), disp = isoDe(o.disponibilizacao), exp = isoDe(o.expedicao), ci = isoDe(o.ciencia);
   if (pub) return { publicacao: pub, como: 'publicação ou intimação informada' };
   if (ci && !exp) return { publicacao: ci, como: 'ciência registrada no expediente do PJe em ' + br(ci) };
-  if (disp) { var p = proxUtil(disp, E); return { publicacao: p, como: 'disponibilizado no DJEN em ' + br(disp) + ', publicado em ' + br(p) + ' (CPC, art. 224, § 2º)' }; }
-  if (exp) { var tac = addD(exp, 10); if (motivo(tac, E) !== '') tac = proxUtil(tac, E);
-    if (ci && ci < tac) { var cu = motivo(ci, E) !== '' ? proxUtil(ci, E) : ci; /* consulta em dia não útil: considera-se feita no 1º dia útil seguinte (Lei 11.419, art. 5º, § 2º) */
+  if (disp) { var p = proxExpediente(disp, E); return { publicacao: p, como: 'disponibilizado no DJEN em ' + br(disp) + ', publicado em ' + br(p) + ' (CPC, art. 224, § 2º)' }; }
+  if (exp) { var tac = addD(exp, 10); if (semExpediente(tac, E)) tac = proxExpediente(tac, E);
+    if (ci && ci < tac) { var cu = semExpediente(ci, E) ? proxExpediente(ci, E) : ci; /* consulta em dia não útil: considera-se feita no 1º dia útil seguinte (Lei 11.419, art. 5º, § 2º) */
       return { publicacao: cu, como: 'ciência no portal em ' + br(ci) + (cu !== ci ? ', considerada em ' + br(cu) + ' (Lei 11.419, art. 5º, § 2º)' : '') + ' (enviada em ' + br(exp) + ')' }; }
     return { publicacao: tac, como: 'ciência tácita em ' + br(tac) + ', 10 dias corridos após o envio pelo portal em ' + br(exp) + ' (Lei 11.419, art. 5º, § 3º)' }; }
   return { publicacao: '', como: '' };

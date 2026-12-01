@@ -35,6 +35,11 @@ test('a base e o motor chegam à HERO, ao Ex Officio e ao Caput',()=>{
 test('portal: ciência efetiva em dia não útil vale no dia útil seguinte (Lei 11.419, art. 5º, § 2º)',()=>{
   const F=motor(),c=F.prazo({expedicao:'2026-11-11',ciencia:'2026-11-14',prazo:5});assert.equal(c.publicacao,'2026-11-16');assert.equal(c.limite,'2026-11-24');
 });
+test('DJEN entre 7 e 20/01: há expediente, a publicação é no dia seguinte e só a contagem espera o fim da suspensão (CPC, art. 220)',()=>{
+  const F=motor(),a=F.prazo({disponibilizacao:'2026-01-08',prazo:5,grau:'1G'}),b=F.prazo({publicacao:'2026-01-09',prazo:5,grau:'1G'});
+  assert.equal(a.publicacao,'2026-01-09');assert.equal(a.limite,b.limite);
+  assert.equal(F.prazo({disponibilizacao:'2025-12-19',prazo:5,grau:'1G'}).publicacao,'2026-01-07');
+});
 test('certidão com ressalva de matéria (exceto criminal) se aplica, mas avisa',()=>{
   const F=motor(),c=F.prazo({publicacao:'2026-03-13',prazo:5,grau:'1G'});
   assert.ok(c.pulados.some(x=>x[0]==='2026-03-16'));assert.ok(c.avisos.some(a=>/ressalva: exceto competência exclusiva criminal/.test(a)));
