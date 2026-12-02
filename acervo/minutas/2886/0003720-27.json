@@ -6,7 +6,7 @@
  "sessao": "2026-12-07",
  "item": "84",
  "padrao": "",
- "origem": "01/12/2026: frase de abertura do mérito com o texto literal do Muta (AI 5034588-49.2025, 14/04/2026). A tese (base de cálculo dos honorários fixada no título, adequação de ofício) não tem acórdão recente do Muta: sem paradigma; o voto transcreve julgados do próprio Muta de 2022-2023 (AI 5020269-81, AI 5031383-17, ApCiv 0004047-04).",
+ "origem": "02/12/2026 (v4, pedido do dutra: nova busca de paradigma, de qualquer data, acórdãos e monocráticas do Muta relator e decisões da Des. Eliana Marcelo). Paradigma da tese: Ap 0027120-22.2006.4.03.6100 (Muta, 3ª Turma, 31/05/2012): honorários atrelados ao valor da causa atribuído pela própria parte não se alteram na execução sob pretexto de erro na estimativa por destoar do proveito econômico (lá o devedor queria reduzir; aqui o credor quer majorar). Estrutura e princípio do mérito: AI 5034588-49.2025 (Muta, 14/04/2026, art. 509, § 4º). Os parágrafos de redação própria da v3 foram trocados por texto do Muta: prescrição (ApCiv 5013194-62.2024, 10/08/2026), extra petita (ApCiv 5003726-42.2023, 06/07/2026; AI 5002746-66.2016, 05/04/2017), concordância do INSS (AI 5012321-54.2023, 09/02/2024; Ap 0013757-75.2000, 23/10/2002), valor irrisório (Ap 0006256-50.2012, 03/07/2014), SV 47 (AI 5017214-93.2020, monocrática, 16/01/2023), Súmula 14 (AI 5016705-65.2020, 09/11/2020), honorários recursais e dispositivo (acórdão assinado de 30/11/2026, ApCiv 5000868-62.2018). Saíram o art. 20, §§ 3º e 4º, do CPC/1973 e a frase sobre os precedentes do art. 85, § 2º, sem texto do Muta. Relatório, ementa e acórdão mantidos. Nenhuma decisão da Des. Eliana Marcelo sobre o tema no acervo. Não lançado no PJe.",
  "versoes": [
   {
    "id": "v1",
@@ -40,12 +40,25 @@
    "por": "Claude",
    "em": "2026-12-01",
    "origem": "01/12/2026: frase de abertura do mérito com o texto literal do Muta (AI 5034588-49.2025, 14/04/2026). A tese (base de cálculo dos honorários fixada no título, adequação de ofício) não tem acórdão recente do Muta: sem paradigma; o voto transcreve julgados do próprio Muta de 2022-2023 (AI 5020269-81, AI 5031383-17, ApCiv 0004047-04)."
+  },
+  {
+   "id": "v4",
+   "rotulo": "Texto do Muta: paradigma Ap 0027120-22.2006 e AI 5034588-49.2025 (02/12/2026)",
+   "por": "Claude",
+   "em": "2026-12-02",
+   "origem": "02/12/2026 (v4, pedido do dutra: nova busca de paradigma, de qualquer data, acórdãos e monocráticas do Muta relator e decisões da Des. Eliana Marcelo). Paradigma da tese: Ap 0027120-22.2006.4.03.6100 (Muta, 3ª Turma, 31/05/2012): honorários atrelados ao valor da causa atribuído pela própria parte não se alteram na execução sob pretexto de erro na estimativa por destoar do proveito econômico (lá o devedor queria reduzir; aqui o credor quer majorar). Estrutura e princípio do mérito: AI 5034588-49.2025 (Muta, 14/04/2026, art. 509, § 4º). Os parágrafos de redação própria da v3 foram trocados por texto do Muta: prescrição (ApCiv 5013194-62.2024, 10/08/2026), extra petita (ApCiv 5003726-42.2023, 06/07/2026; AI 5002746-66.2016, 05/04/2017), concordância do INSS (AI 5012321-54.2023, 09/02/2024; Ap 0013757-75.2000, 23/10/2002), valor irrisório (Ap 0006256-50.2012, 03/07/2014), SV 47 (AI 5017214-93.2020, monocrática, 16/01/2023), Súmula 14 (AI 5016705-65.2020, 09/11/2020), honorários recursais e dispositivo (acórdão assinado de 30/11/2026, ApCiv 5000868-62.2018). Saíram o art. 20, §§ 3º e 4º, do CPC/1973 e a frase sobre os precedentes do art. 85, § 2º, sem texto do Muta. Relatório, ementa e acórdão mantidos. Nenhuma decisão da Des. Eliana Marcelo sobre o tema no acervo. Não lançado no PJe.",
+   "paragrafos": {
+    "relatorio": 5,
+    "voto": 19,
+    "ementa": 16,
+    "acordao": 1
+   }
   }
  ],
- "vigente": "v3",
- "rotulo": "Abertura literal do Muta · sem paradigma na tese (01/12/2026)",
+ "vigente": "v4",
+ "rotulo": "Texto do Muta: paradigma Ap 0027120-22.2006 e AI 5034588-49.2025 (02/12/2026)",
  "registrado_por": "Claude",
- "atualizado_em": "2026-12-01",
+ "atualizado_em": "2026-12-02",
  "edicoes_na_versao": 0,
  "secoes": {
   "relatorio": [
@@ -58,17 +71,22 @@
   "voto": [
    "O Desembargador Federal Carlos Muta (Relator):",
    "Senhores Desembargadores, o recurso restringe-se aos honorários advocatícios executados pelo apelante, transitada em julgado a sentença quanto aos demais capítulos (ID 221950409 e 221950410).",
-   "A alegação de prescrição, deduzida como prejudicial, não comporta acolhida. A sentença não condenou o apelante a restituir valores, limitando-se a definir, nos embargos à execução opostos em 2002, o crédito de honorários compatível com o título executivo judicial, e a pretensão de repetição do que foi requisitado a maior foi expressamente relegada ao apenso, onde o INSS deverá requerer o que entender de direito. A prescrição de tal pretensão, ainda não deduzida, não é objeto destes autos e deverá, se for o caso, ser examinada naquela sede, sob pena de supressão de instância.",
-   "Tampouco há julgamento extra petita. A observância da coisa julgada na execução é matéria de ordem pública, que não interessa exclusivamente às partes, mas igualmente ao Juízo, a quem cabe definir o valor que reflete o título executivo judicial, ainda que diverso do apresentado ou admitido pelas partes. A concordância do INSS com cálculo em desacordo com o título não vincula o Juízo, nem converte em devido o que a coisa julgada não assegurou, tanto mais diante da indisponibilidade do interesse público.",
+   "A alegação de prescrição não comporta acolhida. A sentença não condenou o apelante a restituir valores, limitando-se a definir, nos embargos à execução opostos em 2002, o crédito de honorários compatível com o título executivo judicial, e a pretensão de repetição do que foi requisitado a maior foi expressamente relegada ao apenso, onde o INSS deverá requerer o que entender de direito. Portanto, neste contexto, ainda que matéria de ordem pública, a alegação de prescrição deve ser suscitada perante o Juízo a quo, no apenso, inclusive porque vedado seu exame diretamente nesta Corte, sob pena de supressão de instância e violação ao devido processo legal.",
+   "Tampouco procede a alegação de julgamento extra petita, pois o excesso de execução é matéria de ordem pública, destinada a proteger a integridade da coisa julgada.",
+   "Embora o INSS tenha concordado com o valor executado a título de honorários, é firme o entendimento de que o assentimento por equívoco não enseja preclusão da matéria, em se tratando de questão de ordem pública relacionada ao cumprimento de coisa julgada, sendo indisponível tanto o interesse da Fazenda Pública, como a coisa julgada.",
    "Neste sentido, os precedentes desta Corte:",
    "ApCiv 0004047-04.2015.4.03.6133, Rel. Des. Fed. CARLOS MUTA, DJEN de 23/02/2023: “DIREITO PROCESSUAL CIVIL. TRIBUTÁRIO. EMBARGOS À EXECUÇÃO. RECURSO CABÍVEL. APELAÇÃO. CONTADORIA JUDICIAL. PREVALÊNCIA DA FORÇA DA COISA JULGADA. JULGAMENTO EXTRA OU ULTRA PETITA NÃO CONFIGURADO. HONORÁRIOS ADVOCATÍCIOS. [...] 4. Improcede ainda a alegação de que o valor da execução deve ser limitado ao que requerido inicialmente pela autora, pois diante do princípio da coisa julgada, não cabe alterar o título judicial condenatório, em função do princípio da congruência ou adstrição, cabendo ao magistrado definir o valor que melhor reflete o título judicial. [...] 6. Apelação desprovida.”",
    "AI 5031383-17.2022.4.03.0000, Rel. Des. Fed. CARLOS MUTA, Intimação via sistema de 13/06/2023: “DIREITO PROCESSUAL CIVIL. AGRAVO DE INSTRUMENTO. CUMPRIMENTO DE SENTENÇA. COISA JULGADA. CONTADORIA JUDICIAL. VALOR SUPERIOR AO REQUERIDO PELO CREDOR. INEXISTÊNCIA DE JULGAMENTO ULTRA PETITA. PROVIMENTO. 1. Na fase de cumprimento é vedada alteração da coisa julgada, inexistindo julgamento ultra petita se, apesar de pleiteado pelo credor valor menor, apurar a contadoria judicial o direito a valor maior, demonstrando o auxiliar do Juízo a observância estrita do título judicial condenatório. 2. Agravo de instrumento provido.”",
    "AI 5020269-81.2022.4.03.0000, Rel. Des. Fed. CARLOS MUTA, Intimação via sistema de 12/10/2022: “DIREITO PROCESSUAL CIVIL. CUMPRIMENTO DE SENTENÇA. AUSÊNCIA DE IMPUGNAÇÃO COM A RESSALVA DE ENVIO DO CÁLCULO À CONTADORIA JUDICIAL PARA CONFERÊNCIA. TUTELA JUDICIAL À EXATA OBSERVÂNCIA DA COISA JULGADA NAS CIRCUNSTÂNCIAS ESPECÍFICAS DO CASO. PODER GERAL DE CAUTELA. 1. Embora intimada, a União não tenha impugnado o cálculo ofertado ao cumprimento do título judicial, requereu remessa dos autos à contadoria judicial para conferência, providência esta que, na especificidade do caso concreto, enseja acolhida, antes da expedição do precatório, a fim de tutelar corretamente a eficácia da coisa julgada, que não interessa exclusivamente às partes, mas igualmente ao Juízo. [...] 4. Agravo de instrumento provido.”",
-   "No mérito, o título executivo judicial fixou expressamente a verba honorária “no importe de cinco por cento sobre o valor da causa”, na ação cautelar, e “no importe de 10% sobre o valor da causa”, na ação principal, critério legítimo no regime do artigo 20, §§ 3º e 4º, do CPC/1973, vigente à época, e não impugnado pela parte no momento oportuno.",
-   "O cumprimento de sentença deve se dar nos exatos termos constantes do título executivo, não cabendo a sua modificação ou inovação, sob pena de violação à coisa julgada. Assim, nos termos do artigo 509, § 4º, do CPC (artigo 610 do CPC/1973), a base de cálculo fixada no título não pode ser substituída, na fase executiva, pelo valor da condenação ou do proveito econômico, ainda que o valor atribuído à causa tenha sido estimativo. Eventual inconformismo com o critério adotado deveria ter sido deduzido por recurso na fase de conhecimento.",
-   "Não socorre ao apelante a Súmula Vinculante 47, que trata da natureza alimentar dos honorários e da forma de sua requisição, sem disciplinar a base de cálculo, nem os precedentes sobre a fixação da verba pelo artigo 85, § 2º, do CPC, relativos à fase de conhecimento, e não à execução de título que já a definiu. Tampouco a alegação de valor irrisório autoriza a alteração da coisa julgada, garantida a atualização monetária do valor da causa desde o ajuizamento (Súmula 14/STJ), como feito na sentença.",
-   "Pela sucumbência recursal, cabe a condenação adicional do apelante (artigo 85, § 11, do CPC), no equivalente a 1%, a ser acrescido ao percentual fixado na sentença em favor dos procuradores do INSS.",
-   "Ante o exposto, nego provimento à apelação, com majoração da verba honorária.",
+   "No mérito, o cumprimento de sentença deve se dar nos exatos termos constantes do título executivo, sendo incabível qualquer modificação ou inovação, sob pena de violação à coisa julgada, nos termos do artigo 509, § 4º, do CPC.",
+   "No caso, o título executivo judicial fixou a verba honorária “no importe de cinco por cento sobre o valor da causa”, na ação cautelar, e “no importe de 10% sobre o valor da causa”, na ação principal, e a sentença reconheceu, de ofício, que a execução dos honorários teve como base de cálculo o crédito de cada exequente, e não o valor da causa, que, à época, era de CR$ 41.000,00.",
+   "Neste contexto, verifica-se que a pretensão do apelante configura tentativa de rediscutir a matéria acobertada pela coisa julgada, uma vez que o título fixou a verba honorária sobre o valor da causa, e não sobre o valor da condenação ou do proveito econômico.",
+   "Inviável, assim, a alegação do apelante, pois a coisa julgada determinou o cálculo da verba honorária atrelada ao valor da causa e este foi atribuído pela própria parte autora, não podendo o apelante, nesta fase do processo, pretender emendar a inicial ou rescindir a coisa julgada para majorar o valor da condenação, sob pretexto de que houve erro na estimativa dada, por destoar do proveito econômico obtido. Se havia erro, deveria ter sido corrigido a tempo e modo, e não somente agora na fase de execução e embargos, vez que revestido da condição de coisa julgada o título executivo, com base no qual estritamente se apurou o valor da condenação.",
+   "O cálculo da sentença, nestes termos, reflete com exatidão o título executivo, observada a Súmula 14/STJ (“Arbitrados os honorários advocatícios em percentual sobre o valor da causa, a correção monetária incide a partir do respectivo ajuizamento”).",
+   "A discussão acerca da desproporcionalidade ou de irrisoriedade existente na condenação não é mais possível em razão do trânsito em julgado e menos ainda através de embargos do devedor, que não se prestam à rescisão do julgado.",
+   "Cabe registrar, ademais, que a Súmula Vinculante 47 (“Os honorários advocatícios incluídos na condenação ou destacados do montante principal devido ao credor consubstanciam verba de natureza alimentar cuja satisfação ocorrerá com a expedição de precatório ou requisição de pequeno valor, observada ordem especial restrita aos créditos dessa natureza”) é aplicável à verba honorária sucumbencial quanto à natureza alimentar e à forma de satisfação, não se autorizando, porém, que seja invocada para alterar a base de cálculo fixada no título judicial.",
+   "Pela sucumbência recursal, o apelante deve suportar condenação adicional (artigo 85, § 11, do CPC), no equivalente a 1%, a ser acrescido ao fixado na origem.",
+   "Ante o exposto, nego provimento à apelação.",
    "É como voto."
   ],
   "ementa": [
@@ -91,6 +109,29 @@
   ],
   "acordao": [
    "Negou provimento à apelação."
+  ]
+ },
+ "fontes": {
+  "voto": [
+   "padrão",
+   "~ AI 5034588-49.2025 (Muta, 14/04/2026): abertura + dados do caso",
+   "dados do caso (sentença, item 9.1) + ~ ApCiv 5013194-62.2024 (Muta, 10/08/2026): \"Portanto, neste contexto, ainda que matéria de ordem pública, a alegação de [ilegitimidade passiva da União] deve ser suscitada perante o Juízo a quo, inclusive porque vedado seu exame diretamente nesta Corte, sob pena de supressão de instância e violação ao devido processo legal\"",
+   "~ AI 5002746-66.2016 (Muta, 05/04/2017): \"Tampouco procede a alegação de julgamento ultra petita, pois\" + = ApCiv 5003726-42.2023 (Muta, 06/07/2026): \"O excesso de execução é matéria de ordem pública, destinada a proteger a integridade da coisa julgada\"",
+   "~ AI 5012321-54.2023 (Muta, decisão transcrita no acórdão de 09/02/2024): \"Embora a homologação dos cálculos tenha sido precedida de expressa concordância da agravante, é firme o entendimento de que o assentimento por equívoco não enseja preclusão da matéria, em se tratando de questão de ordem pública relacionada ao cumprimento de coisa julgada\" + = Ap 0013757-75.2000 (Muta, juiz convocado relator, 23/10/2002): \"sendo indisponível tanto o interesse da FAZENDA PÚBLICA, como a coisa julgada\"",
+   "padrão",
+   "citação: ementa da ApCiv 0004047-04.2015 (Muta, 16/02/2023, DJEN 23/02/2023)",
+   "citação: ementa do AI 5031383-17.2022 (Muta, 08/06/2023)",
+   "citação: ementa do AI 5020269-81.2022 (Muta, 10/10/2022)",
+   "= AI 5034588-49.2025 (Muta, 14/04/2026, ementa, item 3), precedido de \"No mérito,\"",
+   "dados do caso (título e sentença, itens 9 e 9.1), na forma do AI 5034588-49.2025 (Muta, 14/04/2026: \"No caso, ...\")",
+   "~ AI 5034588-49.2025 (Muta, 14/04/2026): \"Neste contexto, verifica-se que a pretensão do INSS configura tentativa de rediscutir a matéria acobertada pela coisa julgada, uma vez que a sentença determinou [...]\" + dados do caso",
+   "~ Ap 0027120-22.2006 (Muta, 3ª Turma, 31/05/2012, e-DJF3 15/06/2012, ementa, item 2) + dados do caso: lá a devedora queria reduzir a verba (\"reduzir o valor de sua condenação\", \"errou na estimativa dada\", \"fase de cumprimento e impugnação\"); aqui o credor quer majorá-la",
+   "~ AI 5034588-49.2025 (Muta, 14/04/2026): \"Os cálculos do autor, nestes termos, refletem com exatidão o título executivo\" + AI 5016705-65.2020 (Muta, 09/11/2020): \"a Súmula 14/STJ (“Arbitrados os honorários [...]”)\"",
+   "~ Ap 0006256-50.2012 (Muta, 3ª Turma, 03/07/2014, e-DJF3 11/07/2014, ementa, item 7): \"irrisoriedade\" no lugar de \"excesso\"",
+   "~ AI 5017214-93.2020 (Muta, monocrática, 16/01/2023): \"cabe registrar que a Súmula Vinculante 47 (“...”) é aplicável, exclusivamente, à verba honorária sucumbencial, [...] não se autorizando, porém, que tal solução seja adotada [...]\" + dados do caso",
+   "= ApCiv 5000868-62.2018 (Muta, acórdão assinado de 30/11/2026, ID 415259835), com 1% (como na ementa) no lugar de 5%",
+   "= ApCiv 5000868-62.2018 (Muta, 30/11/2026)",
+   "padrão"
   ]
  }
 }
