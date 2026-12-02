@@ -1,0 +1,61 @@
+{
+  "schema": "gabcmt.minuta",
+  "versao": "1",
+  "lote": "2886",
+  "processo": "5007033-36.2024.4.03.6000",
+  "sessao": "2026-12-07",
+  "item": 60,
+  "versao_id": "v3",
+  "rotulo": "Não conhecimento · dois fundamentos autônomos, só um impugnado",
+  "registrado_por": "Claude",
+  "registrado_em": "2026-12-02",
+  "origem": "Refeita em 02/12/2026 (v3) a pedido do gestor: mantido o não conhecimento; o voto expõe o raciocínio do gestor sobre os dois fundamentos autônomos (reverter só um não muda o resultado; recurso inútil) e o parágrafo da preclusão deixa de dizer 'sem provocação das partes', porque a FUNASA defendeu a ilegitimidade nas contrarrazões. Base: v2 (ApCiv 5006685-18.2024, Muta, 05/10/2026, e texto do gestor).",
+  "padrao": "",
+  "secoes": {
+    "relatorio": [
+      "Trata-se de apelação à sentença (ID 344181611) que, em cumprimento de sentença proferida na ACP 0005019-15.1997.4.03.6000 para incorporação, a partir de janeiro de 1993, do reajuste de 28,86% (Leis 8.622/1993 e 8.627/1993) às remunerações de servidores públicos civis federais, ativos, inativos e pensionistas, extinguiu o processo sem resolução do mérito, com fundamento no artigo 485, VI, do CPC, por ilegitimidade ativa decorrente da ausência de vínculo funcional com Mato Grosso do Sul e pela inexistência de título executivo em razão de acordo administrativo comprovado nos autos, mantida a gratuidade da justiça e fixada verba honorária de 10% sobre o valor atualizado da causa, suspensa a exigibilidade nos termos do artigo 98, § 3º, do CPC.",
+      "Apelou o exequente (ID 344181612), alegando, em suma, que: (1) a sentença deixou de aplicar o Tema 1.102 do STJ, segundo o qual a comprovação de transação administrativa por fichas financeiras ou documento do SIAPE só é admitida em relação a acordos firmados após a vigência da norma que autorizou essa forma de comprovação; e (2) a executada não apresentou o instrumento de transação homologado, devendo ser afastada a ausência de título executivo e determinado o prosseguimento do cumprimento de sentença, com inversão da sucumbência.",
+      "Houve contrarrazões pela FUNASA (ID 344181615), sustentando a ilegitimidade ativa do exequente, por ausência de vínculo com Mato Grosso do Sul, a inaplicabilidade do Tema 1.075/STF à coisa julgada anterior e a inaplicabilidade do Tema 1.102/STJ ao caso, e requerendo o desprovimento do recurso, com fixação de honorários recursais.",
+      "A Procuradoria Regional da República (ID 372873354) deixou de opinar quanto ao mérito, por ausência de hipótese de intervenção.",
+      "É o relatório."
+    ],
+    "voto": [
+      "O Desembargador Federal Carlos Muta (Relator):",
+      "Senhores Desembargadores, o Juízo de origem extinguiu o cumprimento de sentença, sem resolução do mérito, nos termos do artigo 485, inciso VI, do Código de Processo Civil, por reconhecer a ilegitimidade ativa do exequente, por ausência de vinculação com o Estado de Mato Grosso do Sul, e a ausência de título executivo em virtude da realização de acordo administrativo e do recebimento, pela via administrativa, das diferenças relativas ao reajuste de 28,86% (ID 344181611).",
+      "No ponto, consignou a sentença (ID 344181611):",
+      "“[...] Nesse cenário, não é possível o aproveitamento do título executivo extraído da ação coletiva n. 0005019-15.1997.403.6000 por servidor/pensionista que não possua/possuía vinculação com o Estado de Mato Grosso do Sul.",
+      "No caso, a parte exequente não comprovou qualquer vinculação com o Estado de Mato Grosso do Sul, de modo que não possui legitimidade ativa para deflagrar o cumprimento daquele título executivo.",
+      "Quanto ao argumento de que inexiste valor a ser pago ao exequente, sob o fundamento de que foi efetuado acordo administrativo, verifica-se que também assiste razão à executada.",
+      "[...]",
+      "Ante o exposto, acolho as preliminares de ilegitimidade ativa e de ausência de título executivo pela realização de acordo administrativo, arguidas pela executada, e declaro extinto o presente processo, sem resolução do mérito, nos termos do artigo 485, inciso VI, do Código de Processo Civil.”",
+      "O apelante, contudo, desenvolveu argumentação apenas em torno do fundamento relativo ao acordo administrativo, defendendo a aplicação do Tema 1.102/STJ e a necessidade de apresentação do instrumento de transação homologado (ID 344181612), embora tenha registrado, nas próprias razões recursais, que a sentença também se fundou na ilegitimidade ativa por ausência de vínculo com o Estado de Mato Grosso do Sul.",
+      "A sentença, assim, rejeitou a pretensão executória por dois fundamentos, a ilegitimidade ativa e o acordo administrativo, cada qual, isoladamente, suficiente para a extinção do cumprimento de sentença: reconhecida apenas a ilegitimidade, sem exame do acordo, a conclusão seria a mesma; reconhecido apenas o acordo, sem exame da ilegitimidade, a conclusão também seria a mesma. Para obter a reforma, cumpria ao apelante reverter ambos os fundamentos, pois, revertido apenas um, subsiste o outro e, com ele, o resultado do julgamento. Tendo impugnado somente o fundamento relativo ao acordo administrativo, sabe-se de antemão que a sentença não será alterada: ainda que acolhida a tese recursal no ponto, subsistiria a extinção por ilegitimidade ativa, capítulo não devolvido e, portanto, não sujeito a exame. O recurso, assim, não tem aptidão para alterar o resultado do julgamento, sendo inútil ao apelante, o que impede o seu conhecimento.",
+      "Nos termos do artigo 1.010, III, do CPC, incumbe ao apelante deduzir razões de fato e de direito que sustentem o pedido de reforma ou anulação, mediante impugnação específica e pertinente dos fundamentos da sentença. A falta de impugnação de fundamento autônomo e suficiente da sentença viola o princípio da dialeticidade, pois impede o cotejo entre o que foi decidido e os fundamentos invocados para sua revisão, impondo o não conhecimento do recurso.",
+      "Não cabe, por outro lado, o exame de ofício da legitimidade ativa, porque já decidida na sentença e, sem devolução em recurso, ocorre preclusão pro judicato. O fato de ser matéria cognoscível a qualquer tempo não autoriza que seja reexaminada ad infinitum, tanto menos quando a parte por ela prejudicada não a devolveu ao Tribunal, e a executada, nas contrarrazões (ID 344181615), defendeu a manutenção da sentença também nesse ponto, situação em que se presume estarem as partes satisfeitas com a solução dada à questão.",
+      "Nesse sentido:",
+      "AgInt no AREsp 3.144.390, Rel. Min. TEODORO SILVA SANTOS, DJEN 11/06/2026: \"PROCESSUAL CIVIL E DIREITO ADMINISTRATIVO. AGRAVO INTERNO NO AGRAVO EM RECURSO ESPECIAL. PENSÃO POR MORTE DE MILITAR. EXTINÇÃO DO BENEFÍCIO EM RAZÃO DE NOVA UNIÃO ESTÁVEL. JUÍZO DE ADMISSIBILIDADE. FUNDAMENTOS: ÓBICE DAS SÚMULAS N. 7 DO STJ E 280 DO STF E AUSÊNCIA DE COTEJO ANALÍTICO. AUSÊNCIA DE IMPUGNAÇÃO CONCRETA. INCIDÊNCIA DA SÚMULA N. 182 DO STJ. AGRAVO INTERNO DESPROVIDO. 1. Na origem: ação de concessão de pensão por morte ajuizada pela Agravante em face do Instituto de Previdência dos Servidores Militares do Estado de Minas Gerais - IPSM. O pleito foi julgado improcedente. 2. O Tribunal de origem negou provimento à apelação da Autora. 3. A Corte a quo não admitiu o apelo nobre, por incidir o recurso no óbice das Súmulas n. 280 do STF e 7 do STJ e por ausência do devido cotejo analítico entre os acórdãos tidos por divergentes. 4. Nesta Corte, decisão da lavra da Presidência, que não conheceu do agravo em recurso especial. 5. No caso, para infirmar, de modo adequado, o fundamento autônomo de ausência de cotejo analítico, no tocante à alegação de dissídio jurisprudencial, a comprovação exige o atendimento dos requisitos previstos no art. 1.029, § 1º, do Código de Processo Civil e no art. 255, § 1º, do Regimento Interno do Superior Tribunal de Justiça, consistentes em: apresentação de cópia, certidão ou citação de repositório oficial/credenciado do acórdão paradigma, com indicação da fonte, e realização de cotejo analítico entre o acórdão recorrido e o paradigma, demonstrando circunstâncias fáticas e jurídicas idênticas ou semelhantes. 6. A dialeticidade recursal é um princípio fundamental para se conhecer do recurso, a partir do qual se entende que o agravante deve atacar concretamente os argumentos da decisão agravada, e não somente manifestar a vontade de recorrer, ou aduzir razões genéricas, como fez a parte Agravante no caso em exame. 7. Não tendo a parte Agravante logrado êxito em infirmar os fundamentos que nortearam a decisão ora agravada, impõe-se a sua manutenção, em todos os seus termos. 8. Agravo interno desprovido.\"",
+      "Pela sucumbência recursal, a parte exequente deve suportar condenação adicional (artigo 85, § 11, CPC), no equivalente a 1%, à sucumbência fixada na sentença pelo decaimento na instância de origem, suspensa a exigibilidade pela gratuidade judiciária.",
+      "Ante o exposto, não conheço da apelação.",
+      "É como voto."
+    ],
+    "ementa": [
+      "DIREITO PROCESSUAL CIVIL. APELAÇÃO. CUMPRIMENTO INDIVIDUAL DE SENTENÇA COLETIVA. REAJUSTE DE 28,86%. ILEGITIMIDADE ATIVA E ACORDO ADMINISTRATIVO. FUNDAMENTO AUTÔNOMO NÃO IMPUGNADO. FALTA DE DIALETICIDADE RECURSAL. NÃO CONHECIMENTO.",
+      "I. Caso em exame",
+      "1. Em cumprimento de sentença proferida na ACP 0005019-15.1997.4.03.6000, para incorporação a partir de janeiro de 1993 do reajuste de 28,86% (Leis 8.622/1993 e 8.627/1993) às remunerações de servidores públicos civis federais, ativos, inativos e pensionistas, houve extinção do processo, sem resolução do mérito, por ilegitimidade ativa, em razão da ausência de vinculação do exequente com o Estado de Mato Grosso do Sul, e por falta de título executivo que ampare a pretensão, em razão da realização de acordo administrativo, fixada verba honorária de 10% sobre o valor atualizado da causa, suspensa a exigibilidade nos termos do artigo 98, § 3º, do CPC. O apelante impugnou apenas o fundamento do acordo administrativo, invocando o Tema 1.102/STJ.",
+      "II. Questão em discussão",
+      "2. A discussão consiste em verificar se a apelação deve ser conhecida quando as razões recursais não impugnam fundamento autônomo e suficiente adotado na sentença, em descumprimento ao princípio da dialeticidade recursal.",
+      "III. Razões de decidir",
+      "3. A sentença rejeitou a pretensão executória por dois fundamentos autônomos, a ilegitimidade ativa e o acordo administrativo, cada qual, isoladamente, suficiente para a extinção do cumprimento de sentença, de modo que a reforma dependia da reversão de ambos. Impugnado apenas o acordo administrativo, ainda que acolhida a tese recursal no ponto, subsistiria a extinção por ilegitimidade ativa, capítulo não devolvido, de modo que o recurso não tem aptidão para alterar o resultado do julgamento e é inútil ao apelante.",
+      "4. Não impugnado o fundamento autônomo da ilegitimidade ativa, a apelação não cumpre o requisito da dialeticidade recursal, violando o artigo 1.010, II e III, do Código de Processo Civil, segundo o qual o recurso deve expor os fatos e o direito e indicar as razões do pedido de reforma, estabelecendo correlação lógica entre a impugnação recursal e os fundamentos da sentença, que permita a compreensão da controvérsia e a solução específica e pertinente ao caso concreto.",
+      "5. Não cabe o exame de ofício da legitimidade ativa, já decidida na sentença e não devolvida em recurso, em razão da preclusão pro judicato. O fato de ser matéria cognoscível a qualquer tempo não autoriza que seja reexaminada ad infinitum, tanto menos quando a parte por ela prejudicada não a devolveu ao Tribunal e a parte contrária defendeu a manutenção da sentença no ponto.",
+      "IV. Dispositivo",
+      "6. Apelação não conhecida, honorários recursais em acréscimo ao fixado na origem.",
+      "__________",
+      "Dispositivos relevantes citados: CPC, artigos 85, § 11, 98, § 3º, 485, VI, e 1.010, II e III.",
+      "Jurisprudência relevante citada: STJ, AgInt no AREsp 3.144.390, Rel. Min. TEODORO SILVA SANTOS, DJEN 11/06/2026."
+    ],
+    "acordao": [
+      "Não conheceu da apelação."
+    ]
+  }
+}
