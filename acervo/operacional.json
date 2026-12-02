@@ -6,7 +6,7 @@
   "arquivo": "acervo/fonte.json",
   "chave": "processo"
  },
- "atualizado_em": "2026-12-02T16:40:05.899Z",
+ "atualizado_em": "2026-12-02T17:55:55.570Z",
  "registros": [
   {
    "processo": "0000008-23.2025.4.03.6000",
@@ -156848,7 +156848,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-27T22:32:26.000Z",
+    "atualizado_em": "2026-12-02T17:55:55.569Z",
     "Contrarrazões - Situação": "Vista a abrir",
     "Autos - Inteiro teor": "Peça essencial sem texto",
     "Autos - Peças essenciais sem texto": "413094239 (Outras peças)",
@@ -156969,7 +156969,7 @@
     "Voto - Descrição": "",
     "LIBERADO": "",
     "Data da Liberação": "",
-    "Mono - Tipo de ato": "Decisão interlocutória",
+    "Mono - Tipo de ato": "Decisão monocrática (art. 932)",
     "Mono - Fundamento": "Regra do gabinete: AI contra tutela ou liminar é decidido por monocrática (artigo 932 do CPC), depois da contraminuta (artigo 1.019, II, do CPC).",
     "Assinado": "",
     "Data da Assinatura": "",
@@ -157023,7 +157023,8 @@
     "Sensível - Responsável": "",
     "Sensível - Observação": "",
     "Monocrática - Atualizado por": "Wellington",
-    "Monocrática - Atualizado em": "2026-11-23"
+    "Monocrática - Atualizado em": "2026-12-02",
+    "Monocrática - Origem da indicação": "Ex Officio"
    }
   },
   {
