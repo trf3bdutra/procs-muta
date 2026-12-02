@@ -6,7 +6,7 @@
   "arquivo": "acervo/fonte.json",
   "chave": "processo"
  },
- "atualizado_em": "2026-12-02T17:55:55.570Z",
+ "atualizado_em": "2026-12-02T18:30:43.768Z",
  "registros": [
   {
    "processo": "0000008-23.2025.4.03.6000",
@@ -58600,8 +58600,10 @@
     "sessoes": []
    },
    "controles": {
-    "Monocrática - Atualizado por": "Bruno",
-    "Monocrática - Atualizado em": "2026-11-21"
+    "Monocrática - Atualizado por": "Wellington",
+    "Monocrática - Atualizado em": "2026-12-02",
+    "Monocrática - Origem da indicação": "Ex Officio",
+    "Monocrática - Registrada em": "2026-12-02"
    }
   },
   {
