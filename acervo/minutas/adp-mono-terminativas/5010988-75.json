@@ -10,7 +10,7 @@
  "secoes": {
   "relatorio": [
    "Vistos.",
-   "Trata-se de apelação (ID 349513923) à sentença (ID 349513920) que denegou a ordem em mandado de segurança impetrado para assegurar o direito ao crédito de PIS e COFINS na aquisição, para revenda, de bens sujeitos à tributação monofásica, com base no artigo 17 da Lei 11.033/2004, e à compensação do indébito, sem honorários advocatícios.",
+   "Trata-se de apelação (ID 349513923) à sentença (ID 349513920) que denegou mandado de segurança impetrado para assegurar o direito ao crédito de PIS/COFINS na aquisição, para revenda, de bens sujeitos à tributação monofásica, com base no artigo 17 da Lei 11.033/2004, e à compensação do indébito, sem honorários advocatícios.",
    "Alegou a apelante, em suma, que: (1) a vedação ao creditamento nas aquisições de produtos sujeitos à tributação monofásica desvirtua o regime não cumulativo, onerando indevidamente a etapa do varejo, em ofensa aos artigos 150, I, e 195, § 12, da Constituição; (2) o artigo 17 da Lei 11.033/2004 garante a manutenção dos créditos ainda que as saídas estejam sujeitas à alíquota zero, como já reconheceram julgados do Superior Tribunal de Justiça anteriores ao Tema 1.093; e (3) tem direito à compensação do indébito, pedindo, ao final, o prequestionamento da matéria.",
    "Houve contrarrazões (ID 349513926).",
    "O Ministério Público Federal deixou de opinar sobre o mérito, por ausência de interesse que justifique sua intervenção (ID 350520438)."
@@ -43,10 +43,10 @@
   "ementa": [],
   "acordao": []
  },
- "vigente": "v2",
+ "vigente": "v3",
  "rotulo": "Decisão monocrática · nega provimento (Tema 1.093/STJ)",
  "registrado_por": "Bruno",
- "atualizado_em": "2026-12-01",
+ "atualizado_em": "2026-12-02",
  "edicoes_na_versao": "0",
  "versoes": [
   {
@@ -68,6 +68,19 @@
    "por": "Bruno",
    "em": "2026-12-01",
    "origem": "Refeita em 01/12/2026 (pedido do dutra) replicando o precedente do Relator: ApCiv 5000999-14.2021.4.03.6109, decisão monocrática de 16/01/2023 (crédito de PIS/COFINS no regime monofásico, Tema 1.093/STJ), replicada a partir do mérito",
+   "paragrafos": {
+    "relatorio": 5,
+    "voto": 23,
+    "ementa": 0,
+    "acordao": 0
+   }
+  },
+  {
+   "id": "v3",
+   "rotulo": "Decisão monocrática · nega provimento (Tema 1.093/STJ)",
+   "por": "Relator (via PJe)",
+   "em": "2026-12-02",
+   "origem": "Texto editado pelo Relator no PJe (lido em 02/12/2026, tarefa Assinar ato judicial, só consulta): trocou \"denegou a ordem em mandado de segurança\" por \"denegou mandado de segurança\" e \"PIS e COFINS\" por \"PIS/COFINS\" no relatório; o resto ficou igual à v2.",
    "paragrafos": {
     "relatorio": 5,
     "voto": 23,
