@@ -3,7 +3,7 @@
  "versao": 1,
  "nome": "07/12/2026",
  "date": "2026-12-07",
- "atualizadoEm": "2026-12-01T19:34:31.940Z",
+ "atualizadoEm": "2026-12-02T07:55:16.557Z",
  "itens": [
   {
    "cnj": "5000899-21.2023.4.03.6002",
@@ -5310,7 +5310,9 @@
      },
      "adm": {
       "prot": "2026-09-02"
-     }
+     },
+     "obsGeral": "Parcial provimento- lucro cessante",
+     "pendencias": []
     },
     "tempest": "Tempestivo",
     "preparo": "Isento (ente público/MP)",
@@ -5321,7 +5323,12 @@
     "planilhaEtapa": "A fazer",
     "planilhaOrigem": "Pauta_Sessao_07-12-2026 (2).xlsx",
     "planilhaReferencia": "2026-11-24",
-    "planilhaDataMinuta": ""
+    "planilhaDataMinuta": "",
+    "lote": {
+     "id": "0712-outros",
+     "item": 86,
+     "autos": 0
+    }
    }
   },
   {
@@ -5354,7 +5361,8 @@
        "por": "Bruno · revisão das pautas",
        "obs": "Movida de Intercorrência em 20/11/2026: alerta a conferir, não processo retirado ou adiado."
       }
-     ]
+     ],
+     "tipoJ": "Apelação"
     },
     "editadoPor": "Planilha Google",
     "editadoEm": "2026-12-01T05:15:26.411Z",
@@ -5370,7 +5378,12 @@
     "resJulg": "Parcialmente provido",
     "consect": "Sim",
     "honor": "Mantidos",
-    "topico": "Não"
+    "topico": "Não",
+    "lote": {
+     "id": "0712-outros",
+     "item": 87,
+     "autos": 0
+    }
    }
   },
   {
@@ -5401,7 +5414,9 @@
      },
      "mpfx": {
       "id": "408729816"
-     }
+     },
+     "tipoJ": "Apelação",
+     "pendencias": []
     },
     "planilhaEtapa": "A fazer",
     "planilhaOrigem": "Pauta_Sessao_07-12-2026 (2).xlsx",
@@ -5417,7 +5432,12 @@
     "resJulg": "Desprovido",
     "consect": "Não",
     "honor": "Majorados",
-    "topico": "Não"
+    "topico": "Não",
+    "lote": {
+     "id": "0712-outros",
+     "item": 88,
+     "autos": 0
+    }
    }
   },
   {
@@ -5441,12 +5461,20 @@
      "papeis": [
       "Autor(a)",
       "Réu/ré"
-     ]
+     ],
+     "tipoJ": "Apelação",
+     "pendencias": []
     },
     "planilhaEtapa": "Minutado",
     "planilhaOrigem": "Pauta_Sessao_07-12-2026 (2).xlsx",
     "planilhaReferencia": "2026-11-24",
-    "planilhaDataMinuta": "2026-11-23"
+    "planilhaDataMinuta": "2026-11-23",
+    "lote": {
+     "id": "0712-outros",
+     "item": 89,
+     "autos": 0
+    },
+    "editadoPor": "Index"
    }
   },
   {
@@ -5470,7 +5498,9 @@
      "papeis": [
       "Autor(a)",
       "Réu/ré"
-     ]
+     ],
+     "tipoJ": "Apelação",
+     "pendencias": []
     },
     "planilhaEtapa": "Minutado",
     "planilhaOrigem": "Pauta_Sessao_07-12-2026 (2).xlsx",
@@ -5482,7 +5512,13 @@
     "tempest": "Tempestivo",
     "preparo": "Justiça gratuita",
     "repres": "Regular",
-    "midias": "Não se aplica"
+    "midias": "Não se aplica",
+    "lote": {
+     "id": "0712-outros",
+     "item": 90,
+     "autos": 0
+    },
+    "editadoPor": "Index"
    }
   },
   {
@@ -5519,9 +5555,9 @@
     "editadoPor": "Planilha Google",
     "editadoEm": "2026-12-01T05:15:27.183Z",
     "lote": {
-     "id": "0712-concurso",
+     "id": "0712-outros",
      "item": 91,
-     "autos": 8
+     "autos": 0
     },
     "historicoDesignacoes": [
      {
@@ -5574,14 +5610,21 @@
      "papeis": [
       "Autor(a)",
       "Réu/ré"
-     ]
+     ],
+     "tipoJ": "Apelação",
+     "pendencias": []
     },
     "planilhaEtapa": "A fazer",
     "planilhaOrigem": "Pauta_Sessao_07-12-2026 (2).xlsx",
     "planilhaReferencia": "2026-11-24",
     "planilhaDataMinuta": "",
     "editadoPor": "Bruno",
-    "editadoEm": "2026-11-26T21:55:36.543Z"
+    "editadoEm": "2026-11-26T21:55:36.543Z",
+    "lote": {
+     "id": "0712-outros",
+     "item": 92,
+     "autos": 0
+    }
    }
   },
   {
@@ -5618,9 +5661,9 @@
     "editadoPor": "Planilha Google",
     "editadoEm": "2026-12-01T05:15:27.679Z",
     "lote": {
-     "id": "0712-concurso",
+     "id": "0712-outros",
      "item": 93,
-     "autos": 6
+     "autos": 0
     },
     "historicoDesignacoes": [
      {
@@ -5672,7 +5715,10 @@
      "papeis": [
       "Réu/ré",
       "Autor(a)"
-     ]
+     ],
+     "tipoJ": "Apelação",
+     "obsGeral": "dupla apelação. Fornecimento de medicamentos",
+     "pendencias": []
     },
     "planilhaEtapa": "A fazer",
     "planilhaOrigem": "Pauta_Sessao_07-12-2026 (2).xlsx",
@@ -5688,7 +5734,12 @@
     "honor": "Invertidos",
     "topico": "Não",
     "editadoPor": "Planilha Google",
-    "editadoEm": "2026-12-01T05:15:28.062Z"
+    "editadoEm": "2026-12-01T05:15:28.062Z",
+    "lote": {
+     "id": "0712-outros",
+     "item": 94,
+     "autos": 0
+    }
    }
   },
   {
@@ -5739,9 +5790,9 @@
     "editadoPor": "Planilha Google",
     "editadoEm": "2026-12-01T05:15:28.485Z",
     "lote": {
-     "id": "0712-concurso",
+     "id": "0712-outros",
      "item": 95,
-     "autos": 11
+     "autos": 0
     },
     "historicoDesignacoes": [
      {
@@ -5815,9 +5866,9 @@
     "editadoPor": "Bruno",
     "editadoEm": "2026-11-21T01:35:44.190Z",
     "lote": {
-     "id": "0712-concurso",
+     "id": "0712-outros",
      "item": 96,
-     "autos": 7
+     "autos": 0
     },
     "planilhaEtapa": "A fazer",
     "planilhaOrigem": "Pauta_Sessao_07-12-2026 (2).xlsx",
@@ -5855,10 +5906,16 @@
      },
      "mpfx": {
       "id": "332062056"
-     }
+     },
+     "pendencias": []
     },
     "editadoPor": "Planilha Google",
-    "editadoEm": "2026-12-01T05:15:28.877Z"
+    "editadoEm": "2026-12-01T05:15:28.877Z",
+    "lote": {
+     "id": "0712-outros",
+     "item": 97,
+     "autos": 0
+    }
    }
   },
   {
@@ -5891,7 +5948,8 @@
      },
      "adm": {
       "prot": "2025-04-15"
-     }
+     },
+     "pendencias": []
     },
     "preparo": "Não se aplica",
     "repres": "Dispensada (procurador público)",
@@ -5905,7 +5963,12 @@
     "mpf": "Mandado de segurança",
     "prelim": "Há preliminares",
     "tempest": "Tempestivo",
-    "midias": "Não se aplica"
+    "midias": "Não se aplica",
+    "lote": {
+     "id": "0712-outros",
+     "item": 98,
+     "autos": 0
+    }
    }
   },
   {
@@ -5944,9 +6007,9 @@
     "editadoPor": "Planilha Google",
     "editadoEm": "2026-12-01T05:15:29.283Z",
     "lote": {
-     "id": "0712-concurso",
+     "id": "0712-outros",
      "item": 99,
-     "autos": 1
+     "autos": 0
     },
     "planilhaEtapa": "A fazer",
     "planilhaOrigem": "Pauta_Sessao_07-12-2026 (2).xlsx",
@@ -5975,14 +6038,22 @@
      "papeis": [
       "Réu/ré",
       "Autor(a)"
-     ]
+     ],
+     "tipoJ": "Apelação",
+     "obsGeral": "2 VERSÕES",
+     "pendencias": []
     },
     "planilhaEtapa": "Minutado",
     "planilhaOrigem": "Pauta_Sessao_07-12-2026 (2).xlsx",
     "planilhaReferencia": "2026-11-24",
     "planilhaDataMinuta": "2026-11-23",
     "editadoPor": "Planilha Google",
-    "editadoEm": "2026-12-01T05:15:29.709Z"
+    "editadoEm": "2026-12-01T05:15:29.709Z",
+    "lote": {
+     "id": "0712-outros",
+     "item": 100,
+     "autos": 0
+    }
    }
   },
   {
@@ -6021,7 +6092,9 @@
      },
      "adm": {
       "prot": "2024-08-20"
-     }
+     },
+     "obsGeral": "Perdimento veiculo",
+     "pendencias": []
     },
     "planilhaEtapa": "A fazer",
     "planilhaOrigem": "Pauta_Sessao_07-12-2026 (2).xlsx",
@@ -6031,7 +6104,12 @@
     "editadoEm": "2026-12-01T05:15:29.714Z",
     "tempest": "Tempestivo",
     "repres": "Dispensada (procurador público)",
-    "parecer": "Com parecer"
+    "parecer": "Com parecer",
+    "lote": {
+     "id": "0712-outros",
+     "item": 101,
+     "autos": 0
+    }
    }
   },
   {
@@ -6064,14 +6142,20 @@
        "por": "Bruno · revisão das pautas",
        "obs": "Movida de Intercorrência em 20/11/2026: alerta a conferir, não processo retirado ou adiado."
       }
-     ]
+     ],
+     "tipoJ": "Apelação"
     },
     "editadoPor": "Planilha Google",
     "editadoEm": "2026-12-01T05:15:29.718Z",
     "planilhaEtapa": "A fazer",
     "planilhaOrigem": "Pauta_Sessao_07-12-2026 (2).xlsx",
     "planilhaReferencia": "2026-11-24",
-    "planilhaDataMinuta": ""
+    "planilhaDataMinuta": "",
+    "lote": {
+     "id": "0712-outros",
+     "item": 102,
+     "autos": 0
+    }
    }
   },
   {
@@ -6100,7 +6184,8 @@
      "tipoJ": "Apelação",
      "adm": {
       "prot": "2026-03-04"
-     }
+     },
+     "pendencias": []
     },
     "tempest": "Tempestivo",
     "preparo": "Isento (ente público/MP)",
@@ -6110,7 +6195,12 @@
     "planilhaEtapa": "Minutado",
     "planilhaOrigem": "Pauta_Sessao_07-12-2026 (2).xlsx",
     "planilhaReferencia": "2026-11-24",
-    "planilhaDataMinuta": "2026-11-24"
+    "planilhaDataMinuta": "2026-11-24",
+    "lote": {
+     "id": "0712-outros",
+     "item": 103,
+     "autos": 0
+    }
    }
   },
   {
@@ -6134,14 +6224,21 @@
      "papeis": [
       "Réu/ré",
       "Autor(a)"
-     ]
+     ],
+     "tipoJ": "Apelação",
+     "pendencias": []
     },
     "planilhaEtapa": "A fazer",
     "planilhaOrigem": "Pauta_Sessao_07-12-2026 (2).xlsx",
     "planilhaReferencia": "2026-11-24",
     "planilhaDataMinuta": "",
     "editadoPor": "Bruno",
-    "editadoEm": "2026-11-26T21:56:14.149Z"
+    "editadoEm": "2026-11-26T21:56:14.149Z",
+    "lote": {
+     "id": "0712-outros",
+     "item": 104,
+     "autos": 0
+    }
    }
   },
   {
@@ -6165,14 +6262,21 @@
      "papeis": [
       "Autor(a)",
       "Réu/ré"
-     ]
+     ],
+     "tipoJ": "Apelação",
+     "pendencias": []
     },
     "planilhaEtapa": "A fazer",
     "planilhaOrigem": "Pauta_Sessao_07-12-2026 (2).xlsx",
     "planilhaReferencia": "2026-11-24",
     "planilhaDataMinuta": "",
     "editadoPor": "Bruno",
-    "editadoEm": "2026-11-26T21:56:23.272Z"
+    "editadoEm": "2026-11-26T21:56:23.272Z",
+    "lote": {
+     "id": "0712-outros",
+     "item": 105,
+     "autos": 0
+    }
    }
   },
   {
@@ -6196,14 +6300,21 @@
      "papeis": [
       "Autor(a)",
       "Réu/ré"
-     ]
+     ],
+     "tipoJ": "Apelação",
+     "pendencias": []
     },
     "planilhaEtapa": "A fazer",
     "planilhaOrigem": "Pauta_Sessao_07-12-2026 (2).xlsx",
     "planilhaReferencia": "2026-11-24",
     "planilhaDataMinuta": "",
     "editadoPor": "Planilha Google",
-    "editadoEm": "2026-12-01T05:15:30.132Z"
+    "editadoEm": "2026-12-01T05:15:30.132Z",
+    "lote": {
+     "id": "0712-outros",
+     "item": 106,
+     "autos": 0
+    }
    }
   },
   {
@@ -6227,14 +6338,21 @@
      "papeis": [
       "Autor(a)",
       "Réu/ré"
-     ]
+     ],
+     "tipoJ": "Apelação",
+     "pendencias": []
     },
     "planilhaEtapa": "A fazer",
     "planilhaOrigem": "Pauta_Sessao_07-12-2026 (2).xlsx",
     "planilhaReferencia": "2026-11-24",
     "planilhaDataMinuta": "",
     "editadoPor": "Planilha Google",
-    "editadoEm": "2026-12-01T05:15:30.585Z"
+    "editadoEm": "2026-12-01T05:15:30.585Z",
+    "lote": {
+     "id": "0712-outros",
+     "item": 107,
+     "autos": 0
+    }
    }
   },
   {
@@ -6259,12 +6377,20 @@
      "papeis": [
       "Autor(a)",
       "Réu/ré"
-     ]
+     ],
+     "tipoJ": "Apelação",
+     "pendencias": []
     },
     "planilhaEtapa": "A fazer",
     "planilhaOrigem": "Pauta_Sessao_07-12-2026 (2).xlsx",
     "planilhaReferencia": "2026-11-24",
-    "planilhaDataMinuta": ""
+    "planilhaDataMinuta": "",
+    "lote": {
+     "id": "0712-outros",
+     "item": 108,
+     "autos": 0
+    },
+    "editadoPor": "Index"
    }
   },
   {
@@ -6296,7 +6422,8 @@
      "adm": {
       "prot": "2026-04-29"
      },
-     "tipoJ": "Apelação"
+     "tipoJ": "Apelação",
+     "pendencias": []
     },
     "tempest": "Tempestivo",
     "preparo": "Justiça gratuita",
@@ -6307,7 +6434,12 @@
     "planilhaEtapa": "Minutado",
     "planilhaOrigem": "Pauta_Sessao_07-12-2026 (2).xlsx",
     "planilhaReferencia": "2026-11-24",
-    "planilhaDataMinuta": "2026-11-23"
+    "planilhaDataMinuta": "2026-11-23",
+    "lote": {
+     "id": "0712-outros",
+     "item": 109,
+     "autos": 0
+    }
    }
   },
   {
@@ -6345,7 +6477,8 @@
      },
      "adm": {
       "prot": "2026-05-18"
-     }
+     },
+     "pendencias": []
     },
     "editadoPor": "Bruno",
     "editadoEm": "2026-11-26T21:56:32.482Z",
@@ -6369,7 +6502,12 @@
     "tempest": "Tempestivo",
     "preparo": "Justiça gratuita",
     "repres": "Regular",
-    "parecer": "Com parecer"
+    "parecer": "Com parecer",
+    "lote": {
+     "id": "0712-outros",
+     "item": 110,
+     "autos": 0
+    }
    }
   },
   {
@@ -6402,7 +6540,8 @@
        "por": "Bruno · revisão das pautas",
        "obs": "Movida de Intercorrência em 20/11/2026: alerta a conferir, não processo retirado ou adiado."
       }
-     ]
+     ],
+     "tipoJ": "Apelação"
     },
     "editadoPor": "Bruno",
     "editadoEm": "2026-11-21T03:35:44.656Z",
@@ -6415,7 +6554,12 @@
     "tempest": "Tempestivo",
     "preparo": "Isento (ente público/MP)",
     "repres": "Dispensada (procurador público)",
-    "midias": "Não se aplica"
+    "midias": "Não se aplica",
+    "lote": {
+     "id": "0712-outros",
+     "item": 111,
+     "autos": 0
+    }
    }
   },
   {
@@ -6440,7 +6584,16 @@
     "planilhaReferencia": "2026-11-24",
     "planilhaDataMinuta": "",
     "editadoPor": "Bruno",
-    "editadoEm": "2026-11-26T21:56:51.083Z"
+    "editadoEm": "2026-11-26T21:56:51.083Z",
+    "cartao": {
+     "tipoJ": "Apelação",
+     "pendencias": []
+    },
+    "lote": {
+     "id": "0712-outros",
+     "item": 112,
+     "autos": 0
+    }
    }
   },
   {
@@ -6473,9 +6626,9 @@
     "editadoPor": "Planilha Google",
     "editadoEm": "2026-12-01T05:15:30.985Z",
     "lote": {
-     "id": "0712-concurso",
+     "id": "0712-outros",
      "item": 113,
-     "autos": 6
+     "autos": 0
     },
     "planilhaEtapa": "A fazer",
     "planilhaOrigem": "Pauta_Sessao_07-12-2026 (2).xlsx",
@@ -6521,7 +6674,12 @@
     "planilhaEtapa": "Minutado",
     "planilhaOrigem": "Pauta_Sessao_07-12-2026 (2).xlsx",
     "planilhaReferencia": "2026-11-24",
-    "planilhaDataMinuta": "2026-11-24"
+    "planilhaDataMinuta": "2026-11-24",
+    "lote": {
+     "id": "0712-outros",
+     "item": 114,
+     "autos": 0
+    }
    }
   },
   {
@@ -6545,12 +6703,20 @@
      "papeis": [
       "Autor(a)",
       "Réu/ré"
-     ]
+     ],
+     "tipoJ": "Apelação",
+     "pendencias": []
     },
     "planilhaEtapa": "Minutado",
     "planilhaOrigem": "Pauta_Sessao_07-12-2026 (2).xlsx",
     "planilhaReferencia": "2026-11-24",
-    "planilhaDataMinuta": "2026-11-24"
+    "planilhaDataMinuta": "2026-11-24",
+    "lote": {
+     "id": "0712-outros",
+     "item": 115,
+     "autos": 0
+    },
+    "editadoPor": "Index"
    }
   },
   {
@@ -6574,7 +6740,9 @@
      "papeis": [
       "Réu/ré",
       "Autor(a)"
-     ]
+     ],
+     "tipoJ": "Apelação",
+     "pendencias": []
     },
     "planilhaEtapa": "A fazer",
     "planilhaOrigem": "Pauta_Sessao_07-12-2026 (2).xlsx",
@@ -6591,7 +6759,12 @@
     "resJulg": "Provido",
     "consect": "Não",
     "honor": "Sem honorários recursais",
-    "topico": "Não"
+    "topico": "Não",
+    "lote": {
+     "id": "0712-outros",
+     "item": 116,
+     "autos": 0
+    }
    }
   },
   {
@@ -6615,12 +6788,20 @@
      "papeis": [
       "Autor(a)",
       "Réu/ré"
-     ]
+     ],
+     "tipoJ": "Apelação",
+     "pendencias": []
     },
     "planilhaEtapa": "Minutado",
     "planilhaOrigem": "Pauta_Sessao_07-12-2026 (2).xlsx",
     "planilhaReferencia": "2026-11-24",
-    "planilhaDataMinuta": "2026-11-24"
+    "planilhaDataMinuta": "2026-11-24",
+    "lote": {
+     "id": "0712-outros",
+     "item": 117,
+     "autos": 0
+    },
+    "editadoPor": "Index"
    }
   },
   {
@@ -6644,14 +6825,21 @@
      "papeis": [
       "Autor(a)",
       "Réu/ré"
-     ]
+     ],
+     "tipoJ": "Apelação",
+     "pendencias": []
     },
     "planilhaEtapa": "A fazer",
     "planilhaOrigem": "Pauta_Sessao_07-12-2026 (2).xlsx",
     "planilhaReferencia": "2026-11-24",
     "planilhaDataMinuta": "",
     "editadoPor": "Bruno",
-    "editadoEm": "2026-11-26T21:57:10.124Z"
+    "editadoEm": "2026-11-26T21:57:10.124Z",
+    "lote": {
+     "id": "0712-outros",
+     "item": 118,
+     "autos": 0
+    }
    }
   },
   {
@@ -6675,12 +6863,20 @@
      "papeis": [
       "Autor(a)",
       "Réu/ré"
-     ]
+     ],
+     "tipoJ": "Apelação",
+     "pendencias": []
     },
     "planilhaEtapa": "Minutado",
     "planilhaOrigem": "Pauta_Sessao_07-12-2026 (2).xlsx",
     "planilhaReferencia": "2026-11-24",
-    "planilhaDataMinuta": "2026-11-24"
+    "planilhaDataMinuta": "2026-11-24",
+    "lote": {
+     "id": "0712-outros",
+     "item": 119,
+     "autos": 0
+    },
+    "editadoPor": "Index"
    }
   },
   {
@@ -6785,9 +6981,9 @@
     "editadoPor": "Bruno",
     "editadoEm": "2026-11-21T01:36:02.391Z",
     "lote": {
-     "id": "0712-avulsos",
+     "id": "0712-outros",
      "item": 121,
-     "autos": 10
+     "autos": 0
     },
     "planilhaEtapa": "Minutado",
     "planilhaOrigem": "Pauta_Sessao_07-12-2026 (2).xlsx",
@@ -6837,9 +7033,9 @@
     "editadoPor": "Bruno",
     "editadoEm": "2026-11-21T01:36:06.323Z",
     "lote": {
-     "id": "0712-avulsos",
+     "id": "0712-outros",
      "item": 122,
-     "autos": 5
+     "autos": 0
     },
     "planilhaEtapa": "Minutado",
     "planilhaOrigem": "Pauta_Sessao_07-12-2026 (2).xlsx",
@@ -6868,12 +7064,20 @@
      "papeis": [
       "Réu/ré",
       "Autor(a)"
-     ]
+     ],
+     "tipoJ": "Apelação",
+     "pendencias": []
     },
     "planilhaEtapa": "Minutado",
     "planilhaOrigem": "Pauta_Sessao_07-12-2026 (2).xlsx",
     "planilhaReferencia": "2026-11-24",
-    "planilhaDataMinuta": "2026-11-24"
+    "planilhaDataMinuta": "2026-11-24",
+    "lote": {
+     "id": "0712-outros",
+     "item": 123,
+     "autos": 0
+    },
+    "editadoPor": "Index"
    }
   },
   {
@@ -6921,9 +7125,9 @@
     "editadoPor": "Bruno",
     "editadoEm": "2026-11-26T21:57:19.019Z",
     "lote": {
-     "id": "0712-avulsos",
+     "id": "0712-outros",
      "item": 124,
-     "autos": 8
+     "autos": 0
     },
     "planilhaEtapa": "A fazer",
     "planilhaOrigem": "Pauta_Sessao_07-12-2026 (2).xlsx",
@@ -6972,9 +7176,9 @@
     "editadoPor": "Planilha Google",
     "editadoEm": "2026-12-01T05:15:31.808Z",
     "lote": {
-     "id": "0712-med-entes",
+     "id": "0712-outros",
      "item": 125,
-     "autos": 6
+     "autos": 0
     },
     "planilhaEtapa": "A fazer",
     "planilhaOrigem": "Pauta_Sessao_07-12-2026 (2).xlsx",
@@ -7016,9 +7220,9 @@
     "editadoPor": "Bruno",
     "editadoEm": "2026-11-26T21:57:43.537Z",
     "lote": {
-     "id": "0712-avulsos",
+     "id": "0712-outros",
      "item": 126,
-     "autos": 5
+     "autos": 0
     },
     "planilhaEtapa": "A fazer",
     "planilhaOrigem": "Pauta_Sessao_07-12-2026 (2).xlsx",
@@ -7068,9 +7272,9 @@
     "editadoPor": "Planilha Google",
     "editadoEm": "2026-12-01T05:15:31.812Z",
     "lote": {
-     "id": "0712-avulsos",
+     "id": "0712-outros",
      "item": 127,
-     "autos": 7
+     "autos": 0
     },
     "planilhaEtapa": "A fazer",
     "planilhaOrigem": "Pauta_Sessao_07-12-2026 (2).xlsx",
@@ -7119,9 +7323,9 @@
     "editadoPor": "Planilha Google",
     "editadoEm": "2026-12-01T05:15:32.287Z",
     "lote": {
-     "id": "0712-med-entes",
+     "id": "0712-outros",
      "item": 128,
-     "autos": 6
+     "autos": 0
     },
     "planilhaEtapa": "A fazer",
     "planilhaOrigem": "Pauta_Sessao_07-12-2026 (2).xlsx",
@@ -7174,9 +7378,9 @@
     "editadoPor": "Planilha Google",
     "editadoEm": "2026-12-01T05:15:32.720Z",
     "lote": {
-     "id": "0712-avulsos",
+     "id": "0712-outros",
      "item": 129,
-     "autos": 8
+     "autos": 0
     },
     "planilhaEtapa": "A fazer",
     "planilhaOrigem": "Pauta_Sessao_07-12-2026 (2).xlsx",
@@ -7229,9 +7433,9 @@
     "editadoPor": "Planilha Google",
     "editadoEm": "2026-12-01T05:15:33.121Z",
     "lote": {
-     "id": "0712-avulsos",
+     "id": "0712-outros",
      "item": 130,
-     "autos": 6
+     "autos": 0
     },
     "planilhaEtapa": "A fazer",
     "planilhaOrigem": "Pauta_Sessao_07-12-2026 (2).xlsx",
@@ -7274,11 +7478,18 @@
      },
      "adm": {
       "prot": "2024-10-14"
-     }
+     },
+     "obsGeral": "provido- ACP e liquidação individual",
+     "pendencias": []
     },
     "editadoPor": "Planilha Google",
     "editadoEm": "2026-12-01T05:15:33.495Z",
-    "tempest": "Tempestivo"
+    "tempest": "Tempestivo",
+    "lote": {
+     "id": "0712-outros",
+     "item": 131,
+     "autos": 0
+    }
    }
   },
   {
@@ -7302,12 +7513,20 @@
      "papeis": [
       "Réu/ré",
       "Autor(a)"
-     ]
+     ],
+     "tipoJ": "Apelação",
+     "pendencias": []
     },
     "planilhaEtapa": "A fazer",
     "planilhaOrigem": "Pauta_Sessao_07-12-2026 (2).xlsx",
     "planilhaReferencia": "2026-11-24",
-    "planilhaDataMinuta": ""
+    "planilhaDataMinuta": "",
+    "lote": {
+     "id": "0712-outros",
+     "item": 132,
+     "autos": 0
+    },
+    "editadoPor": "Index"
    }
   },
   {
@@ -7532,7 +7751,8 @@
        "por": "Bruno · revisão das pautas",
        "obs": "Movida de Intercorrência em 20/11/2026: alerta a conferir, não processo retirado ou adiado."
       }
-     ]
+     ],
+     "tipoJ": "Apelação"
     },
     "editadoPor": "Planilha Google",
     "editadoEm": "2026-12-01T05:15:33.499Z",
@@ -7549,7 +7769,12 @@
     "resJulg": "Desprovido",
     "consect": "Não",
     "honor": "Majorados",
-    "topico": "Não"
+    "topico": "Não",
+    "lote": {
+     "id": "0712-outros",
+     "item": 136,
+     "autos": 0
+    }
    }
   },
   {
@@ -8000,12 +8225,20 @@
      "papeis": [
       "Réu/ré",
       "Autor(a)"
-     ]
+     ],
+     "tipoJ": "Apelação",
+     "pendencias": []
     },
     "planilhaEtapa": "Minutado",
     "planilhaOrigem": "Pauta_Sessao_07-12-2026 (2).xlsx",
     "planilhaReferencia": "2026-11-24",
-    "planilhaDataMinuta": "2026-11-23"
+    "planilhaDataMinuta": "2026-11-23",
+    "lote": {
+     "id": "0712-outros",
+     "item": 144,
+     "autos": 0
+    },
+    "editadoPor": "Index"
    }
   },
   {
@@ -8030,14 +8263,21 @@
      "papeis": [
       "Réu/ré",
       "Autor(a)"
-     ]
+     ],
+     "tipoJ": "Apelação",
+     "pendencias": []
     },
     "planilhaEtapa": "A fazer",
     "planilhaOrigem": "Pauta_Sessao_07-12-2026 (2).xlsx",
     "planilhaReferencia": "2026-11-24",
     "planilhaDataMinuta": "",
     "editadoPor": "Planilha Google",
-    "editadoEm": "2026-12-01T05:15:33.855Z"
+    "editadoEm": "2026-12-01T05:15:33.855Z",
+    "lote": {
+     "id": "0712-outros",
+     "item": 145,
+     "autos": 0
+    }
    }
   },
   {
@@ -8063,7 +8303,16 @@
     "planilhaReferencia": "2026-11-24",
     "planilhaDataMinuta": "",
     "editadoPor": "Planilha Google",
-    "editadoEm": "2026-12-01T05:15:34.307Z"
+    "editadoEm": "2026-12-01T05:15:34.307Z",
+    "cartao": {
+     "tipoJ": "Apelação",
+     "pendencias": []
+    },
+    "lote": {
+     "id": "0712-outros",
+     "item": 146,
+     "autos": 0
+    }
    }
   },
   {
@@ -8088,12 +8337,20 @@
      "papeis": [
       "Réu/ré",
       "Autor(a)"
-     ]
+     ],
+     "tipoJ": "Apelação",
+     "pendencias": []
     },
     "planilhaEtapa": "A fazer",
     "planilhaOrigem": "Pauta_Sessao_07-12-2026 (2).xlsx",
     "planilhaReferencia": "2026-11-24",
-    "planilhaDataMinuta": ""
+    "planilhaDataMinuta": "",
+    "lote": {
+     "id": "0712-outros",
+     "item": 147,
+     "autos": 0
+    },
+    "editadoPor": "Index"
    }
   },
   {
@@ -8119,7 +8376,16 @@
     "planilhaReferencia": "2026-11-24",
     "planilhaDataMinuta": "",
     "editadoPor": "Bruno",
-    "editadoEm": "2026-11-26T21:58:00.010Z"
+    "editadoEm": "2026-11-26T21:58:00.010Z",
+    "cartao": {
+     "tipoJ": "Apelação",
+     "pendencias": []
+    },
+    "lote": {
+     "id": "0712-outros",
+     "item": 148,
+     "autos": 0
+    }
    }
   },
   {
@@ -8144,7 +8410,17 @@
     "planilhaReferencia": "2026-11-24",
     "planilhaDataMinuta": "",
     "editadoPor": "Planilha Google",
-    "editadoEm": "2026-12-01T05:15:34.725Z"
+    "editadoEm": "2026-12-01T05:15:34.725Z",
+    "cartao": {
+     "tipoJ": "Apelação",
+     "obsGeral": "Orçamento- provido",
+     "pendencias": []
+    },
+    "lote": {
+     "id": "0712-outros",
+     "item": 149,
+     "autos": 0
+    }
    }
   },
   {
@@ -8204,14 +8480,22 @@
      "papeis": [
       "Autor(a)",
       "Réu/ré"
-     ]
+     ],
+     "tipoJ": "Agravo de Instrumento",
+     "obsGeral": "AI tutela",
+     "pendencias": []
     },
     "planilhaEtapa": "A fazer",
     "planilhaOrigem": "Pauta_Sessao_07-12-2026 (2).xlsx",
     "planilhaReferencia": "2026-11-24",
     "planilhaDataMinuta": "",
     "editadoPor": "Planilha Google",
-    "editadoEm": "2026-12-01T05:15:35.157Z"
+    "editadoEm": "2026-12-01T05:15:35.157Z",
+    "lote": {
+     "id": "0712-outros",
+     "item": 151,
+     "autos": 0
+    }
    }
   },
   {
@@ -9028,7 +9312,9 @@
      "papeis": [
       "Réu/ré",
       "Autor(a)"
-     ]
+     ],
+     "tipoJ": "Apelação",
+     "pendencias": []
     },
     "editadoPor": "Bruno",
     "editadoEm": "2026-11-26T22:00:07.327Z",
@@ -9048,7 +9334,12 @@
     "planilhaEtapa": "A fazer",
     "planilhaOrigem": "Pauta_Sessao_07-12-2026 (2).xlsx",
     "planilhaReferencia": "2026-11-24",
-    "planilhaDataMinuta": ""
+    "planilhaDataMinuta": "",
+    "lote": {
+     "id": "0712-outros",
+     "item": 164,
+     "autos": 0
+    }
    }
   },
   {
@@ -9816,7 +10107,10 @@
      "papeis": [
       "Réu/ré",
       "Autor(a)"
-     ]
+     ],
+     "tipoJ": "Apelação",
+     "obsGeral": "ED",
+     "pendencias": []
     },
     "editadoPor": "Planilha Google",
     "editadoEm": "2026-12-01T05:15:41.632Z",
@@ -9845,7 +10139,12 @@
     "resJulg": "Rejeitados",
     "consect": "Não",
     "honor": "Sem honorários recursais",
-    "topico": "Não"
+    "topico": "Não",
+    "lote": {
+     "id": "0712-outros",
+     "item": 181,
+     "autos": 0
+    }
    }
   },
   {

@@ -187,15 +187,6 @@
   ],
   "avulsos": [
    {
-    "id": "0712-outros",
-    "titulo": "07/12 · Minutas de colegas a corrigir",
-    "subtitulo": "",
-    "cor": "",
-    "bilhete": "",
-    "escaninho": false,
-    "n": 56
-   },
-   {
     "id": "0712-avulsos",
     "titulo": "07/12 · Avulsos — sem modelo compartilhado",
     "subtitulo": "",
@@ -239,6 +230,15 @@
     "bilhete": "",
     "escaninho": false,
     "n": 2
+   },
+   {
+    "id": "0712-outros",
+    "titulo": "07/12 · Minutas de colegas a corrigir",
+    "subtitulo": "",
+    "cor": "",
+    "bilhete": "",
+    "escaninho": false,
+    "n": 56
    },
    {
     "id": "0712-rev",
@@ -461,5 +461,5 @@
    }
   ]
  },
- "atualizado_em": "2026-11-30T23:22:17Z"
+ "atualizado_em": "2026-12-02T07:55:11Z"
 }
