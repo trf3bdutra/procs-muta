@@ -1,12 +1,12 @@
 {
   "schema": "gabcmt.minuta",
-  "versao": "6",
+  "versao": "7",
   "lote": "0712-imo",
   "processo": "5000915-60.2023.4.03.6006",
   "sessao": "2026-12-07",
   "item": "19",
-  "origem": "01/12/2026 (v4, decisão do dutra \"defina 14 a 19 e fundamente devidamente\"): acrescidos ao voto e à ementa os trechos do Muta nas ApCiv 5006798-65.2021 e 5002087-95.2018 (CEF executora e fiscalizadora responde; falta de entrega no prazo é descumprimento também da CEF); dano moral de R$ 5.000,00 em todos.",
-  "atualizado_em": "2026-12-01T17:01:51Z",
+  "origem": "02/12/2026 (pedido do dutra, urgente): acrescidos ao voto, após o fortuito interno, os fundamentos da decisão da Juíza Fed. Conv. Eliana Marcelo na ApCiv 0002492-86.2014.4.03.6132 (CDC, responsabilidade objetiva e solidária, ineficácia de cláusula exoneratória, entidade organizadora não é terceiro), redigidos no estilo do Muta; ementa item 4, dispositivos e jurisprudência atualizados. Resultado e valores mantidos.",
+  "atualizado_em": "2026-12-02T21:16:00Z",
   "secoes": {
     "relatorio": [
       "Trata-se de apelação contra a sentença (ID 310207646) que julgou improcedentes os pedidos de indenização por lucros cessantes, devolução em dobro dos juros e encargos pagos no período do atraso e indenização por danos morais, formulados em razão do atraso na entrega de imóvel adquirido no Programa Minha Casa Minha Vida – Entidades, no Residencial Jardim Alvorada, em Jateí/MS, por reconhecer que o atraso decorreu de circunstâncias extraordinárias verificadas durante a construção. Condenou a parte autora ao pagamento de honorários advocatícios de 10% sobre o valor atualizado da causa, observada a gratuidade da justiça (artigo 98, § 3º, do CPC).",
@@ -21,6 +21,8 @@
       "No mérito, a parte autora firmou, em 10/09/2013, contrato de compra e venda de terreno e mútuo para construção com alienação fiduciária em garantia, no Programa Minha Casa Minha Vida – Entidades, com recursos do Fundo de Desenvolvimento Social (FDS), para aquisição de unidade no Residencial Jardim Alvorada, em Jateí/MS, com prazo de doze meses para a construção, cujo termo final ocorreu em 10/09/2014, conforme assentado na sentença (ID 310207646), tendo a inicial apontado a entrega das chaves somente em setembro de 2015.",
       "A sentença reconheceu que a CEF, ao assumir o controle técnico da construção, responde pelos prejuízos decorrentes do atraso, mas afastou o dever de indenizar por considerar demonstrada a ocorrência de circunstâncias extraordinárias, consistentes em distrato com o primeiro empreiteiro, dificuldade de contratação de mão de obra qualificada, demora no fornecimento de materiais e na ligação de energia no canteiro de obras e dias chuvosos, com reprogramação do cronograma aceita pela área técnica da CEF.",
       "Todavia, tais fatos inserem-se no risco da atividade de construção e de execução do empreendimento, constituindo fortuito interno, que não exclui a responsabilidade pelo descumprimento do prazo contratual.",
+      "Cabe destacar que, aplicado o Código de Defesa do Consumidor às instituições financeiras (Súmula 297/STJ), a responsabilidade pelos danos causados por defeitos na prestação dos serviços é objetiva (artigo 14) e, havendo mais de um responsável pela causação do dano, todos respondem solidariamente pela reparação (artigos 7º, parágrafo único, e 25, § 1º), sendo vedada a estipulação contratual de cláusula que impossibilite, exonere ou atenue a obrigação de indenizar (artigo 25, caput), e nulas as que exonerem o fornecedor de responsabilidade (artigo 51, I).",
+      "Tampouco incide a excludente do artigo 14, § 3º, II, do CDC, pois o fato exclusivo de terceiro pressupõe pessoa alheia à relação de consumo, o que não é o caso da entidade organizadora, que integra a estrutura contratual do programa. O risco de desvios na atuação da entidade organizadora é inerente à modalidade Entidades, e é justamente para mitigá-lo que se atribuem à CEF as funções de verificação e monitoramento, não sendo a entidade organizadora, portanto, terceiro em relação ao sistema em que a CEF atua (ApCiv 0002492-86.2014.4.03.6132, Rel. Juíza Fed. Conv. ELIANA MARCELO, DJEN 03/11/2026).",
       "Com efeito, o atraso na entrega do imóvel além do prazo contratual é fato incontestável e, especialmente em relação à CEF, sua atuação no projeto não se limitou à de mero agente financiador para aquisição de imóvel, tendo, ao revés, agido como verdadeiro executor de política federal de promoção de moradia popular e fiscalizador da execução da obra, inclusive com controle técnico, financeiro e operacional sobre o curso da construção, assim respondendo por danos suportados pela parte autora (ApCiv 5006798-65.2021.4.03.6100, Rel. Des. Fed. CARLOS MUTA, j. 14/11/2023).",
       "A falta de entrega da obra na data estabelecida configurou descumprimento do respectivo cronograma e contrato, e a inércia da CEF em, diante de tal situação, adotar as providências para garantir o cumprimento do prazo final de conclusão do empreendimento também importou descumprimento contratual por parte da instituição financeira, pois prorrogações que ultrapassam a tolerância permitida configuram “flagrante descumprimento contratual” (ApCiv 5002087-95.2018.4.03.6108, Rel. Des. Fed. CARLOS MUTA, j. 08/06/2023).",
       "A reprogramação do cronograma, aceita pela CEF na relação com a entidade organizadora, não é oponível à parte autora, que dela não participou, pois o Superior Tribunal de Justiça, no Tema 996, firmou a tese de que “Na aquisição de unidades autônomas em construção, o contrato deverá estabelecer, de forma clara, expressa e inteligível, o prazo certo para a entrega do imóvel, o qual não poderá estar vinculado à concessão do financiamento, ou a nenhum outro negócio jurídico, exceto o acréscimo do prazo de tolerância” (REsp 1.729.593, Rel. Min. MARCO AURÉLIO BELLIZZE, DJe 27/09/2019).",
@@ -44,7 +46,7 @@
       "2. A discussão consiste em saber: (i) se as causas do atraso configuram caso fortuito ou força maior aptos a excluir a responsabilidade da CEF; (ii) se são devidos lucros cessantes e a devolução dos juros e encargos do período do atraso; e (iii) se o atraso gera dano moral indenizável.",
       "III. Razões de decidir",
       "3. O recurso dirigido à Turma Recursal e denominado recurso inominado, interposto no prazo e com os requisitos da apelação em processo de procedimento comum, é recebido como apelação. Não se conhece do pedido de multa compensatória (Tema 971/STJ), por inovação recursal.",
-      "4. Dificuldades na execução da obra, como rescisão com empreiteiro, escassez de mão de obra e de materiais, demora na ligação de energia e chuvas, inserem-se no risco da atividade de construção e constituem fortuito interno, que não exclui a responsabilidade pelo descumprimento do prazo de entrega.",
+      "4. Dificuldades na execução da obra, como rescisão com empreiteiro, escassez de mão de obra e de materiais, demora na ligação de energia e chuvas, inserem-se no risco da atividade de construção e constituem fortuito interno, que não exclui a responsabilidade pelo descumprimento do prazo de entrega. Aplicado o CDC, a responsabilidade é objetiva e solidária entre os causadores do dano (artigos 7º, parágrafo único, 14 e 25, § 1º), e a entidade organizadora, que integra a estrutura contratual do PMCMV – Entidades, não é terceiro para fins da excludente do artigo 14, § 3º, II, do CDC.",
       "5. A CEF, que atuou como executora da política habitacional e fiscalizadora da obra, com controle técnico, financeiro e operacional sobre a construção, responde pelos danos decorrentes do atraso, e a falta de entrega na data estabelecida configura descumprimento contratual também por parte da instituição financeira.",
       "6. A reprogramação do cronograma aceita pela CEF perante a entidade organizadora não é oponível ao adquirente, pois o prazo de entrega deve ser certo e só admite o acréscimo de tolerância expressamente pactuada (Tema 996/STJ).",
       "7. Descumprido o prazo de entrega, o prejuízo do adquirente é presumido (Tema 996/STJ). Os lucros cessantes são fixados em 0,5% do valor do imóvel por mês de atraso, tendo como referência o valor locatício de imóvel assemelhado, conforme esclarecido por esta Turma nos embargos de declaração na ApCiv 5003937-23.2018.4.03.6000.",
@@ -53,16 +55,20 @@
       "IV. Dispositivo",
       "10. Apelação parcialmente conhecida e, na parte conhecida, parcialmente provida.",
       "__________",
-      "Dispositivos relevantes citados: CC, artigos 393, 402 e 405; e CPC, artigos 85, § 2º, 86, parágrafo único, 329, 373, I, 1.003, § 5º, 1.010 e 1.013.",
-      "Jurisprudência relevante citada: STJ, REsp 1.729.593, Rel. Min. MARCO AURÉLIO BELLIZZE, DJe 27/09/2019 (Tema 996); STJ, Súmula 362; e TRF3, EDcl na ApCiv 5003937-23.2018.4.03.6000, Rel. Des. Fed. CARLOS MUTA, j. 12/05/2026, DJEN 21/05/2026; e TRF3, ApCiv 0008188-48.2013.4.03.6000, Rel. Des. Fed. CARLOS MUTA, DJEN 02/09/2026; TRF3, ApCiv 5006798-65.2021.4.03.6100, Rel. Des. Fed. CARLOS MUTA, j. 14/11/2023; TRF3, ApCiv 5002087-95.2018.4.03.6108, Rel. Des. Fed. CARLOS MUTA, j. 08/06/2023."
+      "Dispositivos relevantes citados: CC, artigos 393, 402 e 405; e CPC, artigos 85, § 2º, 86, parágrafo único, 329, 373, I, 1.003, § 5º, 1.010 e 1.013; e CDC, artigos 7º, parágrafo único, 14, § 3º, II, 25, § 1º, e 51, I.",
+      "Jurisprudência relevante citada: STJ, REsp 1.729.593, Rel. Min. MARCO AURÉLIO BELLIZZE, DJe 27/09/2019 (Tema 996); STJ, Súmula 362; e TRF3, EDcl na ApCiv 5003937-23.2018.4.03.6000, Rel. Des. Fed. CARLOS MUTA, j. 12/05/2026, DJEN 21/05/2026; e TRF3, ApCiv 0008188-48.2013.4.03.6000, Rel. Des. Fed. CARLOS MUTA, DJEN 02/09/2026; TRF3, ApCiv 5006798-65.2021.4.03.6100, Rel. Des. Fed. CARLOS MUTA, j. 14/11/2023; TRF3, ApCiv 5002087-95.2018.4.03.6108, Rel. Des. Fed. CARLOS MUTA, j. 08/06/2023; TRF3, ApCiv 0002492-86.2014.4.03.6132, Rel. Juíza Fed. Conv. ELIANA MARCELO, DJEN 03/11/2026."
     ],
     "acordao": [
       "Vistos e relatados estes autos em que são partes as acima indicadas, a Turma Regional de Mato Grosso do Sul, por unanimidade, conheceu em parte da apelação e, na parte conhecida, deu-lhe parcial provimento, nos termos do relatório e voto que ficam fazendo parte integrante do presente julgado."
     ]
   },
-  "versao_id": "v4",
-  "rotulo": "Dano moral: critério da proporção com o valor do contrato (ApCiv 0008188-48, Muta)",
+  "versao_id": "v7",
+  "rotulo": "CDC, solidariedade e entidade organizadora não é terceiro (Eliana, ApCiv 0002492-86.2014) · 02/12/2026",
   "registrado_por": "Claude",
-  "registrado_em": "2026-12-01",
-  "pendencias": []
+  "registrado_em": "2026-12-02",
+  "pendencias": [],
+  "fontes": {
+    "Cabe destacar que, aplicado": "~ ApCiv 0002492-86.2014.4.03.6132, Rel. Juíza Fed. Conv. ELIANA MARCELO, DJEN 03/11/2026 (Eliana), seção \"Do PMCMV, modalidade Entidades\": parágrafos \"Aplicado o Código de Defesa do Consumidor...\" e \"É vedada a estipulação contratual...\" unidos; abertura no estilo do Muta",
+    "Tampouco incide a excludente": "~ ApCiv 0002492-86.2014.4.03.6132, Rel. Juíza Fed. Conv. ELIANA MARCELO, DJEN 03/11/2026 (Eliana), seção \"Da solidariedade e do nexo de causalidade\": \"Não incide, por fim, a excludente...\", \"O fato exclusivo de terceiro pressupõe...\" e \"O risco de desvios na atuação da entidade organizadora é inerente à modalidade Entidades...\""
+  }
 }
