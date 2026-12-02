@@ -10,7 +10,7 @@
  "secoes": {
   "relatorio": [
    "Vistos.",
-   "Trata-se de apelação (ID 361435204) à sentença (ID 361435195), integrada pela rejeição de embargos de declaração (ID 361435201), que denegou a ordem em mandado de segurança impetrado para excluir da base de cálculo da contribuição previdenciária patronal, da contribuição ao SAT/RAT e das contribuições destinadas a terceiros os valores retidos dos empregados a título de imposto de renda na fonte (IRRF) e de contribuição previdenciária, com compensação do indébito, sem honorários advocatícios.",
+   "Trata-se de apelação (ID 361435204) à sentença (ID 361435195), integrada pela rejeição de embargos de declaração (ID 361435201), que denegou mandado de segurança impetrado para excluir da base de cálculo da contribuição previdenciária patronal, da contribuição ao SAT/RAT e das contribuições destinadas a terceiros os valores retidos dos empregados a título de imposto de renda na fonte (IRRF) e de contribuição previdenciária, com compensação do indébito, sem honorários advocatícios.",
    "Alegou a apelante, em suma, que: (1) a sentença é nula, por adotar motivação per relationem, ratificando a decisão liminar sem enfrentar os argumentos deduzidos (artigo 489, § 1º, IV, do CPC; Tema 1.306/STJ), e por julgar prejudicada, na rejeição dos embargos de declaração, a preliminar de inadequação da via eleita arguida pela autoridade impetrada; (2) é necessário distinguir o caso do Tema 1.174/STJ, pois as retenções de IRRF e da contribuição do empregado, diversamente do desconto de benefícios, não representam utilidade ou acréscimo patrimonial ao trabalhador; e (3) subsidiariamente, deve ser sobrestado o feito até o trânsito em julgado do Tema 1.174/STJ, que tem recurso extraordinário pendente, ou o julgamento do Tema 1.415/STF.",
    "Houve contrarrazões (ID 361435208).",
    "O Ministério Público Federal deixou de opinar sobre o mérito, por ausência de interesse que justifique sua intervenção (ID 362240392)."
@@ -22,7 +22,9 @@
    "A hipótese comporta julgamento sob tais parâmetros.",
    "Com efeito, sobre o ponto específico, pacificou a Corte Superior a jurisprudência no julgamento do Tema 1.174 dos recursos repetitivos (REsp 2.005.029, Rel. Min. HERMAN BENJAMIN, DJe 26/08/2024), em que firmada a seguinte tese:",
    "“As parcelas relativas ao vale-transporte, vale-refeição/alimentação, plano de assistência à saúde (auxílio-saúde, odontológico e farmácia), ao Imposto de Renda retido na fonte (IRRF) dos empregados e à contribuição previdenciária dos empregados, descontadas na folha de pagamento do trabalhador, constituem simples técnica de arrecadação ou de garantia para recebimento do credor, e não modificam o conceito de salário ou de salário contribuição, e, portanto, não modificam a base de cálculo da contribuição previdenciária patronal, do SAT e da contribuição de terceiros.”",
+   "Na espécie, o pedido pretende a não inclusão de valores descontados das folhas salariais a título de INSS e IRRF na base de cálculo da contribuição previdenciária patronal, contribuições a terceiros e contribuição SAT/RAT.",
    "A tese repetitiva abrange expressamente o IRRF e a contribuição previdenciária dos empregados, o que afasta a distinção pretendida, cujo fundamento, de resto, foi enfrentado no próprio precedente vinculante, ao qualificar a retenção como simples técnica de arrecadação, que não altera o conceito de salário de contribuição.",
+   "Evidencia-se, pois, que já foi assentada pela Corte Superior a legalidade da inclusão da verba destinada a INSS e IRRF na base de cálculo da contribuição previdenciária patronal e da contribuição destinada a terceiros, não havendo nenhuma regra isentiva que possa ser estendida à espécie.",
    "Não há, de outro lado, nulidade da sentença. A decisão fundada em tese firmada em julgamento de recursos repetitivos não está obrigada a refutar, um a um, os argumentos deduzidos em sentido contrário, que, por definição, não são capazes de infirmar a conclusão adotada (artigos 489, § 1º, IV, e 927, III, do CPC). Tampouco há prejuízo à impetrante na falta de exame da preliminar de inadequação da via eleita, deduzida pela autoridade impetrada contra o pedido de restituição e que, por isso, apenas a ela poderia aproveitar. Ainda que assim não fosse, eventual vício de fundamentação não conduziria à anulação da sentença, pois, estando a causa em condições de imediato julgamento, cabe ao Tribunal decidir desde logo o mérito (artigo 1.013, § 3º, IV, do CPC).",
    "Por fim, a pendência de recurso extraordinário contra o acórdão paradigma não impede a aplicação da tese repetitiva, que se impõe a partir da publicação do acórdão (artigo 1.040 do CPC), e o Tema 1.415/STF, invocado pela apelante, não versa sobre a retenção do imposto de renda e da contribuição previdenciária do empregado, nem determinou a suspensão dos processos que tratam da matéria, inexistindo fundamento para o sobrestamento.",
    "Vale notar que o artigo 926, CPC, impõe aos tribunais a preservação de jurisprudência estável e coerente, de modo que, amparado o entendimento deste Tribunal em decantada e reafirmada posição da Corte Superior, sem que exista controvérsia constitucional a ser dirimida e, tampouco, orientação de mérito neste âmbito contrária à apontada na fundamentação do presente julgamento, não se verifica, dos elementos constantes dos autos, razão para aplicação de outra solução.",
@@ -34,10 +36,10 @@
   "ementa": [],
   "acordao": []
  },
- "vigente": "v2",
+ "vigente": "v3",
  "rotulo": "Decisão monocrática · nega provimento (Tema 1.174/STJ)",
  "registrado_por": "Bruno",
- "atualizado_em": "2026-12-01",
+ "atualizado_em": "2026-12-02",
  "edicoes_na_versao": "0",
  "versoes": [
   {
@@ -62,6 +64,19 @@
    "paragrafos": {
     "relatorio": 5,
     "voto": 14,
+    "ementa": 0,
+    "acordao": 0
+   }
+  },
+  {
+   "id": "v3",
+   "rotulo": "Decisão monocrática · nega provimento (Tema 1.174/STJ)",
+   "por": "Bruno",
+   "em": "2026-12-02",
+   "origem": "Melhorada em 02/12/2026 (pedido do dutra) com as lições da 5010988 editada pelo Relator (\"denegou mandado de segurança\") e parágrafos do Relator no AI 5027336-63.2023.4.03.0000 (acórdão de 09/02/2024, IRRF e contribuição do empregado na base da patronal).",
+   "paragrafos": {
+    "relatorio": 5,
+    "voto": 16,
     "ementa": 0,
     "acordao": 0
    }
