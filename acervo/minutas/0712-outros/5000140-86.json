@@ -6,7 +6,7 @@
  "sessao": "2026-12-07",
  "item": "123",
  "padrao": "ApCiv 5004846-89.2023 (30/11/2026), ApCiv 5000062-92.2026 (15/09/2026), AI 5000629-50.2026 (01/10/2026), AI 5001004-54.2026 (30/11/2026), ApCiv 5000102-61.2017 (14/11/2026), Muta relator",
- "origem": "Correção do Bruno sobre a v2, 03/12/2026: efeito suspensivo, cerceamento, interesse/UNACON, requisitos do Tema 6 (transcrição da AI 5000629), Rcl 84.111, item 5.4 do Tema 1.234, multa e dispositivo pelo texto do Muta; relatório no molde da 5004846; ementa no molde da 5004846; acórdão incluído. Fatos do caso mantidos da Débora.",
+ "origem": "03/12/2026: §§ 1-5 do voto da v3 enxugados para 4 parágrafos, a pedido do dutra; restante igual à v3.",
  "secoes": {
   "relatorio": [
    "Trata-se de apelação à sentença (ID 392352863) que, em ação de fornecimento do medicamento trastuzumabe deruxtecana (Enhertu®) para tratamento de neoplasia maligna de mama metastática (CID C50), julgou procedente o pedido para condenar a União ao fornecimento do medicamento, na dosagem de 300 mg, por via endovenosa, a cada 21 dias, enquanto perdurar a necessidade clínica, ratificando a tutela de urgência anteriormente concedida. Considerou preenchidos os requisitos dos Temas 6 e 1.234/STF, diante da imprescindibilidade clínica, da ausência de alternativa terapêutica adequada no SUS e das evidências científicas favoráveis, conforme avaliação do NatJus, rejeitou a preliminar de ausência de interesse processual e indeferiu a produção de prova pericial médica. Condenou a União ao pagamento de honorários advocatícios de R$ 10.000,00, por apreciação equitativa (Tema 1.313/STJ).",
@@ -16,11 +16,10 @@
   ],
   "voto": [
    "O Desembargador Federal Carlos Muta (Relator):",
-   "Senhores Desembargadores, discute-se o fornecimento do medicamento trastuzumabe deruxtecana a paciente com neoplasia maligna de mama metastática HER2-low, as contracautelas e os parâmetros de aquisição judicial do fármaco e o valor dos honorários advocatícios fixados por apreciação equitativa.",
+   "Senhores Desembargadores, discute-se o fornecimento do medicamento trastuzumabe deruxtecana a paciente com neoplasia maligna de mama metastática HER2-low, as contracautelas e o valor dos honorários advocatícios.",
    "Quanto ao efeito suspensivo requerido pela União, a apelação não o possui, no tocante ao capítulo que confirmou a tutela provisória (artigo 1.012, § 1º, V, do CPC), e a questão resta, de toda forma, superada pelo julgamento do próprio recurso.",
-   "Preliminarmente, não houve cerceamento probatório pelo indeferimento da perícia médica, pois foram apresentados aos autos os relatórios médicos com o histórico das terapias utilizadas pela autora e a Nota Técnica NATJUS 542598, que examinou a indicação do trastuzumabe deruxtecana para tratamento de câncer de mama metastático HER2-low, as alternativas terapêuticas previstas no SUS e as evidências científicas disponíveis, com conclusão favorável ao fornecimento (ID’s 392352838 e 392352863), conferindo suficiência ao exame do ponto objeto da controvérsia, independentemente do resultado de mérito. Ao juiz incumbe determinar as provas necessárias ao julgamento do mérito e indeferir as diligências inúteis ou meramente protelatórias (artigo 370 do CPC).",
-   "Embora a nota técnica não tenha respondido especificamente aos quesitos relativos ao acompanhamento em CACON/UNACON e às etapas do tratamento realizadas no SUS, a documentação médica contém o histórico das terapias utilizadas pela autora, inclusive quimioterapia, hormonioterapia e tratamento após progressão metastática, e o parecer técnico identificou as alternativas previstas no protocolo do SUS. A controvérsia quanto à suficiência das provas para demonstrar a impossibilidade de substituição terapêutica constitui, assim, matéria de mérito, que não impõe, necessariamente, a realização de perícia médica judicial.",
-   "Igualmente, não prospera a alegação de ausência de interesse processual. O acompanhamento da autora em unidade habilitada como UNACON não encontra amparo nos requisitos fixados pelos Temas 6 e 1.234/STF, os quais, em síntese, condicionam o fornecimento judicial de medicamento não incorporado ao SUS, mas registrado na ANVISA, à comprovação cumulativa da negativa administrativa de fornecimento, da imprescindibilidade clínica do fármaco frente às alternativas terapêuticas já ofertadas pela rede pública, da incapacidade financeira do paciente e do registro do medicamento perante a ANVISA, nada constando, em tais teses vinculantes, que condicione a pretensão à dispensação do fármaco pela unidade habilitada em oncologia na qual o paciente é acompanhado.",
+   "Preliminarmente, não houve cerceamento probatório pelo indeferimento da perícia médica, pois foram apresentados aos autos os relatórios médicos com o histórico das terapias da autora e a Nota Técnica NATJUS 542598, que examinou as alternativas terapêuticas do SUS e as evidências científicas (ID’s 392352838 e 392352863), conferindo suficiência ao exame do ponto objeto da controvérsia, independentemente do resultado de mérito (artigo 370 do CPC). A suficiência de tais provas para demonstrar a impossibilidade de substituição terapêutica é, assim, matéria de mérito.",
+   "Igualmente, não prospera a alegação de ausência de interesse processual, pois o acompanhamento da autora em unidade habilitada como UNACON não figura entre os requisitos fixados pelos Temas 6 e 1.234/STF para o fornecimento judicial de medicamento não incorporado ao SUS.",
    "Com efeito, a propósito do ponto, assim decidiu a Corte:",
    "ApCiv 5003072-64.2024.4.03.6331, Rel. Des. Fed. CARLOS EDUARDO DELGADO, j. em 08/09/2026: “AGRAVO INTERNO. CONSTITUCIONAL. PROCESSUAL CIVIL. ADMINISTRATIVO. JULGAMENTO POR DECISÃO MONOCRÁTICA. POSSIBILIDADE. FORNECIMENTO DE MEDICAMENTO DE ALTO CUSTO. PEMBROLIZUMABE. TEMAS Nº 06/STF E Nº 1.234/STF. REQUISITOS NÃO PREENCHIDOS. AGRAVO INTERNO OPOSTO PELO AUTOR DESPROVIDO. 3 – Trata-se a presente demanda de fornecimento de medicamento de alto custo não incorporado à RENAME para dispensação pelo SUS, do que decorre presente o interesse da parte autora em judicializar a controvérsia. À míngua de ato administrativo de incorporação do fármaco para dispensação, aplicam-se, precipuamente, as diretrizes contempladas nos Temas nº 6 e nº 1.234/STF, dentre as quais não se inclui a indispensabilidade, para casos oncológicos, de tratamento junto à Centros ou Unidades de Alta Complexidade em Oncologia – CACON/UNACON. 4 - Conquanto se atribua a tais instituições hospitalares o tratamento do câncer no âmbito do SUS, oferecendo assistência integral e especializada, tal fato não tem o condão de constituir óbice a pacientes oncológicos que realizam tratamento particular, o direito de postularem o fornecimento dos medicamentos necessários ao seu tratamento, em face do Poder Público. 5 - Nessa ordem de ideias, reconhecida a desnecessidade de juntada de histórico de tratamento junto ao CACON/UNACON, descabido o decreto de extinção da demanda, merecendo prosperar o recurso, no particular, passando-se ao julgamento do mérito da controvérsia, porquanto instruídos os autos com documentação suficiente a tanto, na exata compreensão do disposto no art. 1.013, §3º, I, do Código de Processo Civil.\"",
    "Superadas tais questões, cabe destacar que a legitimidade passiva para ações de prestação de saúde, firmada na jurisprudência a partir do princípio da solidariedade dos entes federados, foi reapreciada no julgamento do Tema 793/STF, com tese jurídica assim aprovada:",
@@ -100,8 +99,8 @@
    "Vistos e relatados estes autos em que são partes as acima indicadas, a Turma Regional de Mato Grosso do Sul, por unanimidade, deu parcial provimento à apelação da União, nos termos do relatório e voto que ficam fazendo parte integrante do presente julgado."
   ]
  },
- "vigente": "v3",
- "rotulo": "Correção: voto, relatório e ementa no texto do Muta (5004846, 5000062, 5000629, 5001004, 5000102)",
+ "vigente": "v4",
+ "rotulo": "Abertura do voto compactada (pedido do dutra)",
  "registrado_por": "Bruno",
  "atualizado_em": "2026-12-03",
  "edicoes_na_versao": 0,
@@ -141,6 +140,19 @@
    "paragrafos": {
     "relatorio": 4,
     "voto": 56,
+    "ementa": 22,
+    "acordao": 1
+   }
+  },
+  {
+   "id": "v4",
+   "rotulo": "Abertura do voto compactada (pedido do dutra)",
+   "por": "Bruno",
+   "em": "2026-12-03",
+   "origem": "03/12/2026: §§ 1-5 do voto da v3 enxugados para 4 parágrafos, a pedido do dutra; restante igual à v3.",
+   "paragrafos": {
+    "relatorio": 4,
+    "voto": 55,
     "ementa": 22,
     "acordao": 1
    }
