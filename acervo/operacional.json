@@ -6,7 +6,7 @@
   "arquivo": "acervo/fonte.json",
   "chave": "processo"
  },
- "atualizado_em": "2026-12-03T12:33:49.033Z",
+ "atualizado_em": "2026-12-03T19:48:33.057Z",
  "registros": [
   {
    "processo": "0000008-23.2025.4.03.6000",
@@ -383447,7 +383447,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-03T12:33:48.889Z",
+    "atualizado_em": "2026-12-03T19:48:33.057Z",
     "Sentença - Data": "05/02/2025",
     "Autos - Inteiro teor": "Peça essencial sem texto",
     "Autos - Peças essenciais sem texto": "316930497 (Procuração/substabelecimento com reserva de poderes)",
@@ -383466,7 +383466,7 @@
     "Tempest - Prazo legal": "15",
     "Tempest - Dobro": "2",
     "Tempest - Suspensões": "Apelação cinco dias após a sentença (05/02/2025).",
-    "Tipo de Julgamento": "Primeiro julgamento",
+    "Tipo de Julgamento": "Apelação",
     "Hipóteses Monocrática": "Não se aplica",
     "Tempestividade": "Tempestivo",
     "Preparo": "Isento (ente público/MP)",
