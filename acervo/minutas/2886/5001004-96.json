@@ -6,7 +6,7 @@
  "sessao": "2026-12-07",
  "item": "44",
  "padrao": "",
- "origem": "Atualizada em 30/11/2026 ao texto vigente dos acórdãos de 28,86% de 14/11 e 30/11/2026: acrescentado o bloco \"Tampouco procedem os demais fundamentos…\" (art. 293 do CPC/1973, item II do Tema 1.075, Tema 480/STJ). Relatório sem alteração.",
+ "origem": "Tirada a abertura \"A controvérsia envolve discutir…\", que o Relator não usa mais no grupo 1 (votos de 14/11 e 30/11/2026), a pedido do dutra em 04/12/2026. Relatório e ementa sem alteração.",
  "secoes": {
   "relatorio": [
    "Trata-se de apelação à sentença que, em cumprimento de sentença na ACP 0005019-15.1997.4.03.6000 para incorporação, a partir de janeiro de 1993, do reajuste de 28,86% (Leis 8.622/1993 e 8.627/1993) às remunerações de servidores públicos civis federais, ativos, inativos e pensionistas, extinguiu liminarmente o processo sem resolução mérito, por não possuir a parte exequente vínculo com os limites territoriais de competência do órgão prolator da condenação, inexistindo título executivo judicial que sustente a pretensão, deferida gratuidade de justiça, sem custas e sem fixação de honorários advocatícios (ID 366488723).",
@@ -19,7 +19,6 @@
    "O Desembargador Federal Carlos Muta (Relator):",
    "Senhores Desembargadores, cabe observar, inicialmente, que não se cogita de sobrestamento do feito, por afetação do Tema 1.433/STJ, pois tal providência somente foi determinada em relação aos casos de recurso especial ou agravo em recurso especial em tramitação na Vice-Presidência da Corte ou no próprio Superior Tribunal de Justiça (ProAfR no REsp 2.234.888, Rel. Min. AFRÂNIO VILELA, j. em 05/05/2026), não obstando, portanto, o julgamento do presente recurso.",
    "Sobre a preliminar de ilegitimidade ativa, alegada em contrarrazões, diz com o próprio objeto do recurso interposto, adiante apreciado.",
-   "A controvérsia envolve discutir: (1) se a sentença coletiva proferida na Ação Civil Pública 0005019-15.1997.4.03.6000, ajuizada pelo Ministério Público Federal contra União “e suas administrações indiretas”, possui abrangência nacional ou está limitada a servidores com lotação geográfica no Estado de Mato Grosso do Sul; e (2) se houve prescrição para o exercício da pretensão de cumprimento do julgado, pelo decurso do prazo quinquenal do Decreto 20.910/1932 e Súmula 150/STF.",
    "Para elucidação da controvérsia cabe, inicialmente, destacar os pedidos formulado pelo Ministério Público Federal na ação civil pública em referência:",
    "“Em termos definitivos, REQUER que seja reconhecido o direito dos servidores ativos e inativos e dos pensionistas que lhe são vinculados - com exceção dos que sejam parte em outra demanda com idêntico objeto e não tenham requerido a suspensão da ação individual no prazo de trinta dias, contado da ciência da presente ação coletiva (art. 104, do Código de Defesa do Consumidor) - ao reajuste de 28,86%, decorrente da aplicação das Leis nºs 8.622 e 8.627, de 1993, condenando os réus a implantar dito índice em caráter definitivo e a pagar as diferenças incidentes a partir de JANEIRO de 1993, incluindo gratificações, férias e 13º salário, com acréscimos legais, afora os encargos decorrentes do ônus da sucumbência.",
    "Ainda, REQUER que seja reconhecido o direito dos ex-servidores públicos civis federais quais sejam, os exonerados e demitidos que pertenciam ao quadro de pessoal da demandada União Federal, onde mantinham vínculo legal, no período compreendido entre janeiro de 1993 até a data da desinvestidura do cargo, os quais fazem jus ao que está sendo pleiteado nesta ação - com exceção dos que já sejam parte em outra demanda com idêntico objeto e não tenham requerido a suspensão da ação individual no prazo de trinta dias, contado da ciência da presente ação coletiva (art. 104 do Código de Defesa do Consumidor) - ao reajuste de 28,86%, decorrente da aplicação das Leis nºs 8.622 e 8.627, de 1993, condenando os réus a pagar as diferenças incidentes a partir de JANEIRO de 1993 até a data da desinvestidura do cargo, incluindo gratificações, férias e 13º salário, com acréscimos legais, afora os encargos decorrentes do ônus da sucumbência. REQUER a exclusão das pessoas, funcionários públicos federais, que já receberam o percentual, conforme relação.",
@@ -105,11 +104,24 @@
     "ementa": 20,
     "acordao": 1
    }
+  },
+  {
+   "id": "v3",
+   "rotulo": "Modelo do Muta completado (04/12/2026)",
+   "por": "Claude",
+   "em": "2026-12-04",
+   "origem": "Tirada a abertura \"A controvérsia envolve discutir…\", que o Relator não usa mais no grupo 1 (votos de 14/11 e 30/11/2026), a pedido do dutra em 04/12/2026. Relatório e ementa sem alteração.",
+   "paragrafos": {
+    "relatorio": 5,
+    "voto": 36,
+    "ementa": 20,
+    "acordao": 1
+   }
   }
  ],
- "vigente": "v2",
- "rotulo": "Atualizada ao texto de 14/11 e 30/11",
+ "vigente": "v3",
+ "rotulo": "Modelo do Muta completado (04/12/2026)",
  "registrado_por": "Claude",
- "atualizado_em": "2026-11-30",
+ "atualizado_em": "2026-12-04",
  "edicoes_na_versao": 0
 }
