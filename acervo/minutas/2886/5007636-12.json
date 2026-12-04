@@ -5,8 +5,8 @@
  "processo": "5007636-12.2024.4.03.6000",
  "sessao": "2026-12-07",
  "item": 64,
- "origem": "Retoques de redação revertidos ao texto literal do Relator (ApCiv 5007502-82, 14/11/2026), a pedido do dutra em 04/12/2026: 2 parágrafo(s) do voto. Relatório e ementa sem alteração.",
- "atualizado_em": "2026-12-04",
+ "origem": "Item 2 da ementa no padrão \"A discussão consiste em\", a pedido do gestor (01/12/2026); texto lançado no PJe",
+ "atualizado_em": "2026-12-01",
  "secoes": {
   "relatorio": [
    "Trata-se de apelações à sentença (ID 355866288) que, em cumprimento de sentença proferida na ACP 0005019-15.1997.4.03.6000 para incorporação, a partir de janeiro de 1993, do reajuste de 28,86% (Leis 8.622/1993 e 8.627/1993) às remunerações de servidores públicos civis federais, ativos, inativos e pensionistas, extinguiu o processo sem resolução do mérito, por ilegitimidade passiva da União e do BACEN e ilegitimidade ativa da exequente, diante da ausência de comprovação de vínculo com os entes abrangidos pelo título coletivo, deferida a gratuidade da justiça em embargos de declaração (ID 355866293), sem condenação em custas ou honorários advocatícios.",
@@ -27,7 +27,7 @@
    "Não obstante, após exclusão de determinados réus, o feito teve regular tramitação apenas contra as seguintes pessoas jurídicas, que foram citadas e apresentaram defesa: 1) União; 2) IBAMA; 3) INCRA; 4) INSS; 5) DNER; 6) UFMS; 7) FNS; 8) IBGE; e 9) FUNAI.",
    "Logo, o Banco Central não participou da lide originária, sequer tendo sido citado ou intimado.",
    "Nem se alegue eventual inexistência de limitação expressa na inicial ou no respectivo título executivo judicial, ou ainda que, apenas por integrar a Administração Pública Indireta, a coisa julgada atingiria o BACEN pelo efeito erga omnes da sentença coletiva, sob pena de violação à isonomia ou aos artigos 103, §§ 3º e 4º, e 104, CDC, pois é inequívoco que na relação de entidades apresentadas pelo Ministério Público Federal o próprio autor da ACP 0005019-15.1997.4.03.6000 consignou expressamente que são tais pessoas jurídicas “que deverão integrar a lide” e que, portanto, sujeitam-se ao título judicial.",
-   "Enfim, não tendo o BACEN figurado na inicial da ação, nem nas listagens juntadas pelo Ministério Público Federal e sequer participado, a qualquer momento e a qualquer título, da ação originária para exercer direito de defesa e recurso, os efeitos da coisa julgada na ACP 0005019-15.1997.4.03.6000, que tampouco fizeram referência ao ente autárquico dotado de personalidade jurídica própria e distinta de todos os demais, não podem atingir o respectivo patrimônio jurídico.",
+   "Enfim, não tendo o BACEN figurado na inicial da ação, nem nas listagens juntadas pelo Ministério Público Federal e sequer participado, a qualquer momento e a qualquer título, da ação originária para exercer direito de defesa e recurso, os efeitos da coisa julgada na ACP 0005019-15.1997.4.03.6000, que tampouco fizerem referência ao ente autárquico dotado de personalidade jurídica própria e distinta de todos os demais, não podem atingir o respectivo patrimônio jurídico.",
    "Assim, afigura-se flagrante a ilegitimidade passiva do BACEN para o presente cumprimento de sentença.",
    "Quanto à União, não existe legitimidade passiva para integrar a lide, pois a relação funcional da parte exequente, no período do reajuste discutido, era somente e exclusivamente com o BACEN, inexistindo responsabilidade solidária ou subsidiária do ente político, dada a autonomia e personalidade jurídica própria das autarquias no plano da Administração Pública.",
    "O fato de o BACEN integrar a Administração Pública Federal Indireta não torna a União interessada nem parte legítima para as demandas propostas contra as entidades autárquicas federais, por vínculos ou relações jurídicas próprias firmadas com base na personalidade jurídica própria e na respectiva autonomia administrativa, financeira e orçamentária.",
@@ -39,7 +39,7 @@
    "Logo, cabível, no caso concreto, a imposição de condenação sucumbencial à parte exequente, cujo apelo foi desprovido, tratando-se não de honorários recursais, mas honorários pela sucumbência na relação processual de origem, ainda que resolvida em sede recursal.",
    "Considerando os critérios da legislação processual, arbitra-se, em face da sucumbência da parte exequente, honorários advocatícios calculados sobre o valor atualizado da causa com aplicação do percentual mínimo da faixa de enquadramento para o caso concreto, considerados os incisos do § 3º do artigo 85, CPC, rateados os valores entre as partes requeridas, que ofertaram contrarrazões à apelação interposta.",
    "A execução da condenação fica suspensa diante do requerimento de justiça gratuita, nos termos do artigo 98, § 3º, do CPC, rejeitando-se a pretensão deduzida pelo BACEN, em contrarrazões, de indeferimento do benefício.",
-   "Com efeito, discute-se, sob prisma objetivo, a invalidade da presunção de hipossuficiência declarada pela pessoa natural, alegando-se que a parte exequente percebe remuneração mensal superior a parâmetros objetivos indicados, o que afastaria o cabimento do benefício.",
+   "Com efeito, discute-se, sob prisma objetivo, a invalidade da presunção de hipossuficiência declarada pela pessoa natural, alegando-se na apelação que a parte exequente percebe remuneração mensal superior a parâmetros objetivos indicados, o que afastaria o cabimento do benefício.",
    "Sucede, porém, que, na atualidade, prevalece o entendimento do Tema 1.178/STJ que, além de procedimento específico, não permite, de qualquer modo, seja adotado critério estritamente objetivo para indeferimento da gratuidade judiciária.",
    "A propósito, eis o teor das teses aprovadas:",
    "\"i) É vedado o uso de critérios objetivos para o indeferimento imediato da gratuidade judiciária requerida por pessoa natural.",
@@ -112,23 +112,10 @@
     "ementa": 15,
     "acordao": 1
    }
-  },
-  {
-   "id": "v4",
-   "rotulo": "Texto literal do Muta (04/12/2026)",
-   "por": "Claude",
-   "em": "2026-12-04",
-   "origem": "Retoques de redação revertidos ao texto literal do Relator (ApCiv 5007502-82, 14/11/2026), a pedido do dutra em 04/12/2026: 2 parágrafo(s) do voto. Relatório e ementa sem alteração.",
-   "paragrafos": {
-    "relatorio": 5,
-    "voto": 35,
-    "ementa": 15,
-    "acordao": 1
-   }
   }
  ],
- "vigente": "v4",
- "rotulo": "Texto literal do Muta (04/12/2026)",
+ "vigente": "v3",
+ "rotulo": "Padrão da ementa de 01/12/2026",
  "registrado_por": "Claude",
  "edicoes_na_versao": 0
 }

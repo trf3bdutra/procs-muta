@@ -5,8 +5,8 @@
  "processo": "5001281-15.2026.4.03.6000",
  "sessao": "2026-12-07",
  "item": 38,
- "origem": "Retoques de redação revertidos ao texto literal do Relator (votos de 30/11/2026), a pedido do dutra em 04/12/2026: 3 parágrafo(s) do voto. Mantidas as correções de português \"pedidos formulados\" e \"igualmente a sentença\". Relatório e ementa sem alteração.",
- "atualizado_em": "2026-12-04",
+ "origem": "Item 2 da ementa no padrão \"A discussão consiste em\", a pedido do gestor (01/12/2026); texto lançado no PJe",
+ "atualizado_em": "2026-12-01",
  "secoes": {
   "relatorio": [
    "Trata-se de apelação à sentença (ID 396555413) que, em cumprimento de sentença proferida na ACP 0005019-15.1997.4.03.6000 para incorporação, a partir de janeiro de 1993, do reajuste de 28,86% (Leis 8.622/1993 e 8.627/1993) às remunerações de servidores públicos civis federais, ativos, inativos e pensionistas, extinguiu o processo, sem resolução do mérito, por ilegitimidade ativa, ante a ausência de comprovação de vínculo funcional com órgão situado no Estado de Mato Grosso do Sul, sem fixação de honorários advocatícios.",
@@ -17,7 +17,7 @@
   ],
   "voto": [
    "O Desembargador Federal Carlos Muta (Relator):",
-   "Senhores Desembargadores, cabe observar, inicialmente, que não se cogita de sobrestamento do feito, por afetação do Tema 1.433/STJ, pois tal providência somente foi determinada em relação aos casos de recurso especial ou agravo em recurso especial em tramitação na Vice-Presidência da Corte ou no próprio Superior Tribunal de Justiça (ProAfR no REsp 2.234.888, Rel. Min. AFRÂNIO VILELA, julgado em 05/05/2026), não obstando, portanto, o julgamento do presente recurso.",
+   "Senhores Desembargadores, cabe observar, inicialmente, que não se cogita de sobrestamento do feito, por afetação do Tema 1.433/STJ, pois tal providência somente foi determinada em relação aos casos de recurso especial ou agravo em recurso especial em tramitação na Vice-Presidência da Corte ou no próprio Superior Tribunal de Justiça (ProAfR no REsp 2.234.888, Rel. Min. AFRÂNIO VILELA, j. em 05/05/2026), não obstando, portanto, o julgamento do presente recurso.",
    "Sobre a preliminar de ilegitimidade ativa, acolhida na sentença e reiterada em contrarrazões, diz com o próprio objeto do recurso interposto, adiante apreciado.",
    "Para elucidação da controvérsia cabe, inicialmente, destacar os pedidos formulados pelo Ministério Público Federal na ação civil pública em referência:",
    "“Em termos definitivos, REQUER que seja reconhecido o direito dos servidores ativos e inativos e dos pensionistas que lhe são vinculados - com exceção dos que sejam parte em outra demanda com idêntico objeto e não tenham requerido a suspensão da ação individual no prazo de trinta dias, contado da ciência da presente ação coletiva (art. 104, do Código de Defesa do Consumidor) - ao reajuste de 28,86%, decorrente da aplicação das Leis nºs 8.622 e 8.627, de 1993, condenando os réus a implantar dito índice em caráter definitivo e a pagar as diferenças incidentes a partir de JANEIRO de 1993, incluindo gratificações, férias e 13º salário, com acréscimos legais, afora os encargos decorrentes do ônus da sucumbência.",
@@ -70,8 +70,8 @@
    "Deu provimento à apelação."
   ]
  },
- "vigente": "v6",
- "rotulo": "Texto literal do Muta (04/12/2026)",
+ "vigente": "v5",
+ "rotulo": "Padrão da ementa de 01/12/2026",
  "registrado_por": "Claude",
  "padrao": "",
  "edicoes_na_versao": 0,
@@ -134,19 +134,6 @@
    "por": "Claude",
    "em": "2026-12-01",
    "origem": "Item 2 da ementa no padrão \"A discussão consiste em\", a pedido do gestor (01/12/2026); texto lançado no PJe",
-   "paragrafos": {
-    "relatorio": 5,
-    "voto": 30,
-    "ementa": 17,
-    "acordao": 1
-   }
-  },
-  {
-   "id": "v6",
-   "rotulo": "Texto literal do Muta (04/12/2026)",
-   "por": "Claude",
-   "em": "2026-12-04",
-   "origem": "Retoques de redação revertidos ao texto literal do Relator (votos de 30/11/2026), a pedido do dutra em 04/12/2026: 3 parágrafo(s) do voto. Mantidas as correções de português \"pedidos formulados\" e \"igualmente a sentença\". Relatório e ementa sem alteração.",
    "paragrafos": {
     "relatorio": 5,
     "voto": 30,
