@@ -1,6 +1,6 @@
 # Ementário · Administrativo · servidor público
 
-Gerado do índice dos julgados do Relator (293 julgados, 271 assuntos). Teses resumidas pelo modelo a partir da ementa: conferir no inteiro teor antes de citar.
+Gerado do índice dos julgados do Relator (305 julgados, 283 assuntos). Teses resumidas pelo modelo a partir da ementa: conferir no inteiro teor antes de citar.
 
 ## Cumprimento individual de sentença coletiva. Vantagem de 28,86%. Acordo individual ou transação administrativa (6)
 - Registro de pagamentos da vantagem nas fichas financeiras comprova acordo individual e impede nova cobrança em cumprimento individual. Pagamentos presumem-se regulares, e a parte não provou ação judicial prévia. Honorários recursais fixados em 1% sobre a sucumbência. — ApCiv 5006719-90.2024.4.03.6000, 05/10/2026 · Desprovido · Tema 550/STJ, Tema 1.102/STJ
@@ -895,3 +895,40 @@ Gerado do índice dos julgados do Relator (293 julgados, 271 assuntos). Teses re
 ## Litispendência entre mandado de segurança e ação ordinária em processo ético disciplinar (1)
 - Há litispendência quando a ação ordinária repete pedido, partes e causa de pedir de mandado de segurança anterior, mudando apenas a via processual. A alegação de nulidade já analisada no mandamus não pode ser renovada com provas novas em outra ação. Honorários recursais fixados com base no artigo 85, §11, do CPC.</tessubjacente>
 <parameter name="resultado">Desprovido — ApCiv 5001378-08.2019.4.03.6114, 20/03/2023 · 
+
+## Homologação de acordo sobre juros e correção monetária em pagamentos administrativos a auditores-fiscais (1)
+- Homologa-se a transação que extingue o processo com resolução de mérito, com cálculo de correção monetária e juros sobre pagamentos administrativos, aplicado deságio acordado. Exclui-se do cálculo quem não tem pagamento administrativo no período ou tem lotação fora de São Paulo. — ApelRemNec 0029652-03.2005.4.03.6100, 15/03/2023 · Outro
+
+## Suspensão de concurso para médico veterinário com vencimento abaixo do piso federal (1)
+- A União tem competência privativa para regular condições de exercício de profissões, inclusive no serviço público, não cabendo ao Município fixar regime diferenciado por ser o vínculo estatutário. Presentes o periculum in mora e a necessidade de manter o certame suspenso até o mérito.</tese>
+<parameter name="resultado">Desprovido — AI 5012094-35.2021.4.03.0000, 06/03/2023 · 
+
+## Reembolso de remuneração de servidor cedido ao ente cessionário (1)
+- O reembolso de remuneração e encargos de servidor cedido só é devido a partir do efetivo exercício no cargo do cessionário, publicado o ato de designação. Período anterior, decorrente de liberalidade do cedente, não gera direito ao reembolso. — ApCiv 0021320-95.2015.4.03.6100, 03/02/2023 · Desprovido
+
+## Concurso público, convocação fora das vagas do edital, mandado de segurança (1)
+-  — ApCiv 5010681-20.2021.4.03.6100, 26/01/2023 ·  · Tema 784/STF
+
+## Embargos de declaração rejeitados em nomeação de candidato aprovado fora das vagas (1)
+- Embargos de declaração não servem para rediscutir a causa nem para corrigir suposto error in judicando. Não havendo omissão, contradição ou obscuridade, o recurso é rejeitado. — ApCiv 5006261-06.2020.4.03.6100, 20/01/2023 · Embargos rejeitados · Tema 784/STF
+
+## Concurso para professor adjunto; nomeação suspensa por diploma de doutorado não validado (1)
+-  — AI 5024125-24.2020.4.03.0000, 09/01/2023 · 
+
+## Concurso público. Expectativa de nomeação. Novo edital para cargo distinto (1)
+- Aprovação fora do número de vagas não gera direito subjetivo à nomeação, salvo preterição arbitrária ou abertura de novo certame para o mesmo cargo. Cargos com classe, titulação e programas distintos não configuram preterição. — ApCiv 5001184-78.2018.4.03.6005, 02/12/2022 · Desprovido · Tema 784/STF
+
+## Concurso público de Polícia Federal. Vaga para pessoa com deficiência. Visão monocular. Inaptidão em perícia médica (1)
+- Não é válida a declaração de inaptidão na perícia médica que se apoia em critério de acuidade visual incompatível com a vaga reservada à visão monocular. A compatibilidade entre deficiência e atribuições do cargo deve ser avaliada durante o estágio probatório, conforme o artigo 43, § 2º, do Decreto 3.298/1999. — ApCiv 5003257-92.2019.4.03.6100, 02/12/2022 · Desprovido · Tema 1.075/STF
+
+## Nomeação em concurso público dentro da validade; nota técnica do INSS (1)
+- A emissão de nota técnica que reconhece necessidade de reposição de quadro não gera automaticamente direito à nomeação fora das vagas do edital. Não há preterição arbitrária e imotivada comprovada nos autos. — ApCiv 5006261-06.2020.4.03.6100, 04/11/2022 · Desprovido · Tema 784/STF
+
+## Improbidade de gerente da CEF por uso indevido de veículo e passagens em destacamentos (1)
+-  — ApCiv 0002895-30.2014.4.03.6108, 10/10/2022 ·  · Tema 1.199/STF
+
+## Improbidade por desvio de valores de contas na CEF com senhas funcionais (1)
+-  — ApCiv 5001242-33.2018.4.03.6118, 15/09/2022 ·  · Tema 1.199/STF
+
+## Concurso público. Vaga reservada a deficiente físico. Indeferimento pela comissão avaliadora (1)
+- A comissão avaliadora prevista em edital pode negar o enquadramento como deficiente. O Judiciário não substitui essa avaliação, salvo violação à legalidade, à razoabilidade ou à proporcionalidade. Outro reconhecimento de deficiência para outros fins não vincula o certame. — ApCiv 5000540-53.2018.4.03.6000, 27/08/2022 · Desprovido

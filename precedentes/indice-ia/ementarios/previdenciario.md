@@ -1,6 +1,6 @@
 # Ementário · Previdenciário
 
-Gerado do índice dos julgados do Relator (1638 julgados, 1536 assuntos). Teses resumidas pelo modelo a partir da ementa: conferir no inteiro teor antes de citar.
+Gerado do índice dos julgados do Relator (1752 julgados, 1629 assuntos). Teses resumidas pelo modelo a partir da ementa: conferir no inteiro teor antes de citar.
 
 ## Homologação de acordo sobre correção monetária em cumprimento de sentença (18)
 -  — ApCiv 5108431-86.2026.4.03.9999, 29/10/2026 · 
@@ -21,6 +21,25 @@ Gerado do índice dos julgados do Relator (1638 julgados, 1536 assuntos). Teses 
 - Havendo concordância expressa da parte autora, o acordo sobre correção monetária é homologado como título executivo judicial, com prejuízo dos embargos de declaração. Julgado monocrático. — ApCiv 5000810-32.2022.4.03.6002, 03/07/2026 · Outro
 - Havendo concordância expressa da parte autora, homologa-se o acordo sobre correção monetária, com força de título executivo judicial. Os embargos de declaração opostos pela autarquia ficam prejudicados. — ApCiv 5144718-48.2026.4.03.9999, 24/06/2026 · Outro
 - Havendo concordância expressa da parte autora, homologa-se o acordo sobre correção monetária e julgam-se prejudicados os embargos de declaração. A decisão homologatória vale como título executivo judicial. — ApCiv 5087384-56.2026.4.03.9999, 08/06/2026 · Prejudicado
+
+## Mora administrativa em recurso previdenciário; prazo legal em mandado de segurança (15)
+- A demora da Administração em decidir recurso administrativo, além do prazo legal, viola a razoável duração do processo. A remessa necessária não foi conhecida, com base no artigo 496, § 4º, do CPC, e no artigo 932 do CPC. — RemNecCiv 5031628-61.2022.4.03.6100, 31/03/2023 · Não conhecido
+- A Administração deve decidir recurso administrativo dentro do prazo legal. A demora injustificada viola a razoável duração do processo e o direito de petição. Remessa necessária não conhecida com base no artigo 496, § 4º, CPC. — RemNecCiv 5024340-62.2022.4.03.6100, 29/03/2023 · Não conhecido
+- A Administração deve decidir recurso administrativo dentro do prazo legal, sob pena de violação da razoável duração do processo. A remessa necessária não foi conhecida, com base no artigo 496, § 4º, do CPC, e na decisão monocrática do relator. — RemNecCiv 5010515-51.2022.4.03.6100, 20/03/2023 · Não conhecido
+- A Administração deve decidir recurso administrativo dentro do prazo legal, sob pena de violação da razoável duração do processo. Remessa necessária não conhecida com base no artigo 496, § 4º, CPC, e no artigo 932, CPC. — RemNecCiv 5004481-60.2022.4.03.6100, 17/03/2023 · Não conhecido
+- A Administração deve decidir o recurso administrativo dentro do prazo legal, sob pena de violação à duração razoável do processo. Remessa oficial não conhecida com base no artigo 496, § 4º, CPC. — RemNecCiv 5023946-55.2022.4.03.6100, 16/03/2023 · Não conhecido
+- A Administração deve decidir recurso administrativo dentro do prazo legal, sob pena de violação à razoável duração do processo. Remessa oficial não conhecida, com decisão monocrática com base no art. 932 do CPC. — RemNecCiv 5025978-33.2022.4.03.6100, 16/03/2023 · Não conhecido
+- A demora administrativa em observar prazo legal viola a razoável duração do processo e o dever de resposta da Administração. Na remessa oficial, aplica-se o artigo 496, § 4º, do CPC, com julgamento monocrático pelo relator.</tese>
+<parameter name="resultado">Não conhecido — RemNecCiv 5013090-17.2022.4.03.6105, 15/03/2023 · 
+- A demora excessiva da Administração em decidir processo administrativo viola a razoável duração do processo e a Lei 9.784/1999. Julgamento monocrático com base no artigo 932 do CPC; remessa oficial não conhecida.</tese>
+<parameter name="resultado">Não conhecido — RemNecCiv 5001660-51.2022.4.03.6143, 27/02/2023 · 
+- A mora administrativa em observar prazo legal para decidir recurso administrativo viola a Lei 9.784/1999 e a duração razoável do processo. Não se conhece da remessa oficial quando a sentença concessiva da segurança segue jurisprudência consolidada. — RemNecCiv 5017401-66.2022.4.03.6100, 17/02/2023 · Não conhecido
+- A demora da Administração em decidir recurso administrativo, além do prazo fixado em lei, viola a razoável duração do processo e o dever de decidir. Remessa necessária não conhecida, com base no artigo 496 do CPC e no artigo 932 do CPC. — RemNecCiv 5013022-82.2022.4.03.6100, 17/02/2023 · Não conhecido
+- A mora administrativa em observar prazo legal para decidir recurso viola a Lei 9.784/1999 e a razoável duração do processo. Remessa necessária não conhecida, com base no artigo 496, § 4º, do CPC, por decisão monocrática. — RemNecCiv 5006120-58.2022.4.03.6183, 17/02/2023 · Não conhecido
+- A Administração deve observar o prazo legal para decidir recurso administrativo, sob pena de violação da razoável duração do processo. Remessa necessária não conhecida, com base no artigo 496, § 4º, do CPC, e decisão monocrática do relator. — RemNecCiv 5005560-83.2022.4.03.6000, 16/02/2023 · Não conhecido
+- A mora da Administração em observar prazo legal para decidir recurso administrativo viola a razoável duração do processo e a Lei 9.784/1999. Não se conhece da remessa oficial por decisão monocrática, nos termos do art. 496, § 4º, do CPC. — RemNecCiv 5002266-12.2022.4.03.6133, 16/02/2023 · Não conhecido
+- Não se conhece da remessa necessária quando o mandado de segurança já assegurou a apreciação tempestiva do recurso administrativo. A demora administrativa injustificada viola a razoável duração do processo e o dever de resposta da Administração. — RemNecCiv 5008809-33.2022.4.03.6100, 15/02/2023 · Não conhecido
+- A demora da Administração em observar prazo legal para decidir recurso administrativo viola a razoável duração do processo. A remessa oficial não foi conhecida, com base no artigo 496 do CPC. — RemNecCiv 5002144-63.2022.4.03.6144, 15/02/2023 · Não conhecido
 
 ## Aposentadoria por idade rural; segurada especial; ausência de início de prova material (8)
 -  — ApCiv 5353066-71.2026.4.03.9999, 26/10/2026 · Parcialmente provido · Tema 629/STJ, Tema 692/STJ, Tema 642/STJ
@@ -51,14 +70,6 @@ Gerado do índice dos julgados do Relator (1638 julgados, 1536 assuntos). Teses 
 <parameter name="resultado">Desprovido — AI 5028288-37.2026.4.03.0000, 15/09/2026 ·  · Tema 988/STJ
 - Não cabe agravo de instrumento contra decisão que defere perícia técnica, por não constar do rol do artigo 1.015 do CPC e por inexistir urgência que justifique a mitigação da taxatividade. Demais questões do agravo foram rejeitadas, com negativa de provimento ao recurso. — AI 5000484-91.2026.4.03.0001, 31/08/2026 · Não conhecido · Tema 988/STJ
 - Não cabe agravo de instrumento contra decisão que defere perícia técnica, pois a hipótese não consta do rol do artigo 1.015 do CPC e não há urgência ou risco de inutilidade do julgamento na apelação. As demais questões foram desprovidas. — AI 5000403-45.2026.4.03.0001, 31/08/2026 · Parcialmente provido · Tema 988/STJ
-
-## Mora administrativa em recurso previdenciário; prazo legal em mandado de segurança (6)
-- A demora da Administração em decidir recurso administrativo, além do prazo legal, viola a razoável duração do processo. A remessa necessária não foi conhecida, com base no artigo 496, § 4º, do CPC, e no artigo 932 do CPC. — RemNecCiv 5031628-61.2022.4.03.6100, 31/03/2023 · Não conhecido
-- A Administração deve decidir recurso administrativo dentro do prazo legal. A demora injustificada viola a razoável duração do processo e o direito de petição. Remessa necessária não conhecida com base no artigo 496, § 4º, CPC. — RemNecCiv 5024340-62.2022.4.03.6100, 29/03/2023 · Não conhecido
-- A Administração deve decidir recurso administrativo dentro do prazo legal, sob pena de violação da razoável duração do processo. A remessa necessária não foi conhecida, com base no artigo 496, § 4º, do CPC, e na decisão monocrática do relator. — RemNecCiv 5010515-51.2022.4.03.6100, 20/03/2023 · Não conhecido
-- A Administração deve decidir recurso administrativo dentro do prazo legal, sob pena de violação da razoável duração do processo. Remessa necessária não conhecida com base no artigo 496, § 4º, CPC, e no artigo 932, CPC. — RemNecCiv 5004481-60.2022.4.03.6100, 17/03/2023 · Não conhecido
-- A Administração deve decidir o recurso administrativo dentro do prazo legal, sob pena de violação à duração razoável do processo. Remessa oficial não conhecida com base no artigo 496, § 4º, CPC. — RemNecCiv 5023946-55.2022.4.03.6100, 16/03/2023 · Não conhecido
-- A Administração deve decidir recurso administrativo dentro do prazo legal, sob pena de violação à razoável duração do processo. Remessa oficial não conhecida, com decisão monocrática com base no art. 932 do CPC. — RemNecCiv 5025978-33.2022.4.03.6100, 16/03/2023 · Não conhecido
 
 ## Aposentadoria por idade híbrida; segurado especial rural; ausência de início de prova material (5)
 -  — ApCiv 5265688-77.2026.4.03.9999, 15/09/2026 ·  · Tema 629/STJ
@@ -93,6 +104,12 @@ Gerado do índice dos julgados do Relator (1638 julgados, 1536 assuntos). Teses 
 - Início de prova material corroborado por prova testemunhal unânime e detalhada comprova o trabalho rural em regime de economia familiar. Preenchidos o requisito etário e a carência, mantém-se a aposentadoria por idade rural. — ApCiv 5002198-36.2024.4.03.9999, 31/03/2026 · Desprovido
 - Início de prova material corroborado por prova testemunhal idônea comprova atividade rural em regime de economia familiar. Preenchidos os requisitos etário e de carência, mantém-se a concessão do benefício. — ApCiv 5004644-46.2023.4.03.9999, 31/03/2026 · Desprovido · Tema 638/STJ, Tema 810/STF
 
+## Desistência de apelação do INSS homologada (4)
+- Homologada a desistência do recurso de apelação apresentada pela autarquia, com fundamento no art. 998 do CPC. Trânsito em julgado certificado e autos devolvidos à Vara de origem. — ApelRemNec 5901633-23.2019.4.03.9999, 23/08/2023 · Outro
+- Havendo pedido de desistência do recurso, ele é homologado nos termos do art. 998 do CPC, com certificação do trânsito em julgado. — ApCiv 5044333-34.2022.4.03.9999, 14/10/2022 · Outro
+- A desistência do recurso, formulada antes do julgamento, é homologada nos termos do art. 998 do CPC. Com a homologação, transita em julgado a decisão recorrida. — ApCiv 5001626-85.2021.4.03.9999, 11/10/2022 · Outro
+- Homologada a desistência do recurso de apelação, com fundamento no art. 998 do CPC. Determinado o trânsito em julgado e a devolução dos autos à Vara de origem. — ApCiv 6119988-97.2019.4.03.9999, 26/09/2022 · Outro
+
 ## Revisão de RMI de aposentadoria por tempo de contribuição com totalização Brasil-Portugal e piso do salário mínimo (3)
 - O benefício não pode ser fixado em valor inferior ao salário mínimo. A renda pode ser inferior ao mínimo apenas quando o segurado recebe benefício português e a soma ultrapassa o piso, o que não ocorreu no caso. — ApCiv 5003615-40.2022.4.03.6201, 28/09/2026 · Desprovido
 - O piso do salário mínimo previsto na Constituição prevalece sobre o acordo internacional e o regulamento de totalização. A renda inferior ao mínimo só se admite quando o segurado recebe benefício português e a soma ultrapassa o mínimo, o que não ocorre quando não há benefício português. — ApCiv 5009890-05.2022.4.03.6201, 28/09/2026 · Desprovido
@@ -120,6 +137,16 @@ Gerado do índice dos julgados do Relator (1638 julgados, 1536 assuntos). Teses 
 <parameter name="resultado">Provido — ApelRemNec 5002376-95.2022.4.03.6105, 15/09/2023 · 
 - Não há previsão legal para transformar remuneração integral de gestante afastada na pandemia em salário-maternidade para compensação. As Leis 14.151/2021 e 14.311/2022 não criam responsabilidade patrimonial da União, e a pretensão exigiria lei e fonte de custeio específicas.</tese>
 <parameter name="resultado">Desprovido — ApCiv 5004705-05.2021.4.03.6109, 03/08/2023 · 
+
+## Mora administrativa em revisão de benefício assistencial à pessoa com deficiência (3)
+- A mora administrativa em decidir pedido dentro do prazo legal viola a razoável duração do processo. Remessa oficial não conhecida, com base no artigo 496, § 4º, do CPC, e decisão monocrática do relator. — RemNecCiv 5001340-65.2021.4.03.6133, 22/03/2023 · Não conhecido
+- Há mora administrativa quando o requerimento não é apreciado no prazo legal, violando a razoável duração do processo. A remessa oficial não foi conhecida, com fundamento no artigo 496, §4º, do CPC, e aplicação monocrática do artigo 932 do CPC. — RemNecCiv 5026680-76.2022.4.03.6100, 10/03/2023 · Não conhecido
+- Não se conhece da remessa oficial, por decisão monocrática, em hipótese de mora administrativa em observar prazo legal de procedimento administrativo. A jurisprudência é consolidada no sentido de que a razoável duração do processo impõe à Administração resposta em tempo adequado. — RemNecCiv 5000300-93.2022.4.03.6139, 17/02/2023 · Não conhecido
+
+## Mora administrativa em aposentadoria por idade; prazo em processo administrativo (3)
+- A demora da Administração em cumprir diligência e decidir pedido administrativo viola a razoável duração do processo. Remessa necessária não conhecida por decisão monocrática, com base no artigo 496, § 4º, do CPC. — RemNecCiv 5001564-36.2022.4.03.6143, 17/02/2023 · Não conhecido
+- Remessa oficial não conhecida por decisão monocrática, nos termos do artigo 496, § 4º, do CPC, com base no artigo 932 do CPC. A jurisprudência consolidada reconhece a violação à razoável duração do processo administrativo. — RemNecCiv 5013181-25.2022.4.03.6100, 17/02/2023 · Não conhecido
+- Remessa oficial não conhecida por decisão monocrática, com base no artigo 496, § 4º, do CPC e no artigo 932 do CPC. A jurisprudência é consolidada sobre a razoável duração do processo administrativo. — RemNecCiv 5001312-60.2022.4.03.6134, 17/02/2023 · Não conhecido
 
 ## Aposentadoria por idade rural; juízo de retratação; consectários legais; correção monetária e juros de mora (2)
 - Os consectários devem seguir o Tema 810/STF até a EC 113/2021, a taxa Selic exclusiva até a EC 136/2025 e, depois, os artigos 389, parágrafo único, e 406 do Código Civil. O Tema 1.419/STF não se projeta automaticamente sobre o regime da EC 136/2025. — ApCiv 5005049-82.2023.4.03.9999, 26/10/2026 · Retratação exercida · Tema 810/STF, Tema 1.419/STF
@@ -265,6 +292,27 @@ Gerado do índice dos julgados do Relator (1638 julgados, 1536 assuntos). Teses 
 ## Mora administrativa em requerimento de benefício previdenciário (2)
 - A demora da Administração em decidir requerimento, além do prazo legal, viola a duração razoável do processo e o direito de petição. A remessa oficial não foi conhecida, com base no artigo 496, CPC. — RemNecCiv 5013597-90.2022.4.03.6100, 11/04/2023 · Não conhecido
 - A Administração deve decidir o requerimento administrativo dentro do prazo legal, sob pena de violação da razoável duração do processo. A remessa necessária não foi conhecida, com base no artigo 496, § 4º, do CPC, e no artigo 932 do CPC. — RemNecCiv 5001626-63.2022.4.03.6115, 28/03/2023 · Não conhecido
+
+## Indenização por danos morais por cessação de auxílio-doença após perícia administrativa (2)
+-  — ApCiv 5002596-19.2019.4.03.6002, 20/03/2023 · 
+- A cessação de auxílio-doença por perícia administrativa, sem conduta particularmente gravosa, não gera dano moral indenizável. O indeferimento insere-se no regular exercício do poder-dever da Administração. — ApCiv 5004594-70.2020.4.03.6104, 23/09/2022 · Desprovido
+
+## Mora administrativa em recurso sobre benefício previdenciário; multa diária em mandado de segurança (2)
+- Reconhece-se o dever da Administração de decidir recurso no prazo legal, mas a multa diária não se mantém. Remessa necessária conhecida em parte e provida parcialmente, nos termos do artigo 932 do CPC. — RemNecCiv 5000516-54.2022.4.03.6139, 17/02/2023 · Parcialmente provido
+-  — RemNecCiv 5000552-65.2022.4.03.6117, 17/02/2023 · 
+
+## Ação civil pública contra alteração de indexador de plano de previdência complementar (2)
+- A declaração incidental de inconstitucionalidade em ação civil pública não usurpa competência do STF. A modificação do indexador de atualização monetária é legítima se preservar adequadamente o valor do benefício, pois não há direito adquirido ao índice aplicável. — AI 5007025-85.2022.4.03.0000, 03/02/2023 · Provido
+-  — AI 5031933-46.2021.4.03.0000, 03/02/2023 · Provido
+
+## Mandado de segurança para apreciação de requerimento administrativo de benefício previdenciário; perda de objeto (2)
+- Praticado o ato cuja omissão motivou a impetração, o mandado de segurança perde o objeto e deve ser extinto sem resolução do mérito. A remessa necessária foi provida com base no artigo 932 do CPC. — RemNecCiv 5000257-50.2022.4.03.6142, 30/11/2022 · Provido
+- Praticado o ato cuja omissão motivou a impetração, há perda superveniente do objeto do mandado de segurança. Extingue-se o processo sem resolução do mérito. — RemNecCiv 5000634-11.2022.4.03.6113, 30/11/2022 · Provido
+
+## Mandado de segurança. Mora em recurso administrativo previdenciário. Ilegitimidade passiva do INSS (2)
+- A autarquia é parte ilegítima quando o recurso administrativo está sob julgamento de órgão vinculado a outro ministério. Reconhecida a ilegitimidade, a União é integrada ao polo passivo, sem anulação dos atos anteriores.</tese>
+<parameter name="resultado">Provido — ApCiv 5003042-21.2021.4.03.6109, 24/11/2022 · 
+- O recurso pendente de julgamento no Conselho de Recursos da Previdência Social, órgão vinculado ao Ministério da Economia, afasta a legitimidade passiva do INSS. Por isso, a autarquia deve ser excluída da lide. — ApCiv 5016419-71.2021.4.03.6105, 26/09/2022 · Provido
 
 ## Mora do INSS em revisão de Certidão de Tempo de Contribuição (1)
 -  — RemNecCiv 5010986-71.2025.4.03.6000, 19/11/2026 · 
@@ -4733,9 +4781,6 @@ Gerado do índice dos julgados do Relator (1638 julgados, 1536 assuntos). Teses 
 ## Embargos de declaração; contribuições previdenciárias sobre horas extras, abono de faltas e adicionais (1)
 -  — ApelRemNec 5015932-19.2021.4.03.6100, 31/08/2023 · 
 
-## Desistência de apelação do INSS homologada (1)
-- Homologada a desistência do recurso de apelação apresentada pela autarquia, com fundamento no art. 998 do CPC. Trânsito em julgado certificado e autos devolvidos à Vara de origem. — ApelRemNec 5901633-23.2019.4.03.9999, 23/08/2023 · Outro
-
 ## Contribuição previdenciária patronal e RAT sobre verbas pagas ao empregado; exclusões de auxílio-doença, aviso prévio e salário-maternidade (1)
 - Não incide contribuição previdenciária sobre valores pagos a título de aviso prévio indenizado, por não se tratar de verba salarial. As verbas de quinze dias anteriores a auxílio-doença ou acidente, salário-maternidade e salário-família podem ser excluídas da base de cálculo. A compensação do indébito segue o regime legal vigente na propositura da ação, com juros pela Taxa SELIC.</tese>
 <parameter name="resultado">Parcialmente provido — ApelRemNec 5026729-54.2021.4.03.6100, 21/08/2023 ·  · Tema 20/STF, Tema 265/STJ
@@ -4986,20 +5031,284 @@ Gerado do índice dos julgados do Relator (1638 julgados, 1536 assuntos). Teses 
 ## Mora administrativa em cumprir acórdão sobre aposentadoria por tempo de contribuição (1)
 - A demora excessiva e injustificada da Administração em cumprir decisão administrativa viola a razoável duração do processo. Apelação provida para reformar a sentença que denegou a segurança. — ApCiv 5013387-39.2022.4.03.6100, 22/03/2023 · Provido
 
-## Mora administrativa em revisão de benefício assistencial à pessoa com deficiência (1)
-- A mora administrativa em decidir pedido dentro do prazo legal viola a razoável duração do processo. Remessa oficial não conhecida, com base no artigo 496, § 4º, do CPC, e decisão monocrática do relator. — RemNecCiv 5001340-65.2021.4.03.6133, 22/03/2023 · Não conhecido
-
 ## Mora administrativa em aposentadoria por tempo de contribuição; prazo legal em processo administrativo (1)
 -  — RemNecCiv 5012056-07.2022.4.03.6105, 22/03/2023 · 
 
 ## Responsabilidade civil do INSS por demora na implantação de benefício (1)
 - Atraso na prática de ato administrativo não gera responsabilidade civil do Estado sem conduta particularmente gravosa. A demora, por falta de pessoal, é compensada pelos juros e pela correção monetária. — ApCiv 5001768-62.2020.4.03.6107, 20/03/2023 · Desprovido
 
-## Indenização por danos morais por cessação de auxílio-doença após perícia administrativa (1)
--  — ApCiv 5002596-19.2019.4.03.6002, 20/03/2023 · 
-
 ## Reativação de benefício previdenciário cessado por não atendimento à convocação (1)
 - Mandado de segurança exige prova pré-constituída de direito líquido e certo. Benefício cessado com base em norma vigente à época, sem pedido de reativação em tempo hábil, não gera direito à reativação; cabe novo requerimento. — ApCiv 5010496-30.2022.4.03.6105, 20/03/2023 · Segurança denegada
 
 ## Mandado de segurança contra omissão do INSS em recurso de benefício acidentário (1)
 - Não há perda de objeto quando o ato omissivo persiste após a impetração. O processo deve ser extinto sem resolução do mérito quando a autoridade informa que aguarda decisão de órgão externo. Apelação desprovida por decisão monocrática. — ApCiv 5001873-05.2022.4.03.6128, 15/03/2023 · Desprovido
+
+## Mora administrativa em decidir recurso previdenciário; prazo legal da Lei 9.784/1999 (1)
+- A administração deve decidir o recurso administrativo no prazo legal, sob pena de violação da razoável duração do processo. Remessa necessária não conhecida, com base no artigo 496, CPC, por decisão monocrática do relator. — RemNecCiv 5012029-39.2022.4.03.6100, 15/03/2023 · Não conhecido
+
+## Mora administrativa em aposentadoria por idade; remessa oficial em mandado de segurança (1)
+-  — RemNecCiv 5025506-32.2022.4.03.6100, 10/03/2023 · 
+
+## Mora administrativa em recurso previdenciário; prazo legal para decisão (1)
+- A administração deve decidir o recurso administrativo no prazo legal, sob pena de violação à razoável duração do processo. A remessa oficial não foi conhecida, com base no artigo 496, § 4º, do CPC e no artigo 932 do CPC. — RemNecCiv 5008608-83.2022.4.03.6183, 10/03/2023 · Não conhecido
+
+## Perda de objeto de agravo de instrumento em mandado de segurança sobre análise de DCTF retificadora (1)
+- Com a análise requerida e a expedição da certidão, perde o objeto o agravo contra decisão que indeferiu liminar. A agravante não manifestou interesse no prosseguimento do recurso. — AI 5028234-13.2022.4.03.0000, 09/03/2023 · Prejudicado
+
+## Limite de 20 salários mínimos na base de cálculo de contribuições ao INCRA, FNDE e Sistema S (1)
+-  — AI 5001728-63.2023.4.03.0000, 07/03/2023 · Desprovido
+
+## Contribuições a terceiros (INCRA, FNDE, Sistema S) e limite de vinte salários-mínimos (1)
+-  — AI 5023502-86.2022.4.03.0000, 07/03/2023 · 
+
+## Contribuições ao INCRA, SESC e SENAC; limite de 20 salários-mínimos na base de cálculo (1)
+-  — AI 5033976-19.2022.4.03.0000, 07/03/2023 · Desprovido
+
+## Contribuições a terceiros sobre folha de salários, limite de 20 salários mínimos (1)
+- Decisão monocrática do relator, com base no artigo 932 do CPC, é admissível quando amparada em jurisprudência dominante. A tutela de urgência exige demonstração mínima e concreta de fumus boni iuris e periculum in mora. — AI 5002676-05.2023.4.03.0000, 07/03/2023 · Desprovido
+
+## Imposto de renda pessoa física, omissão de rendimentos, glosa de pensão alimentícia (1)
+-  — AI 5004663-76.2023.4.03.0000, 07/03/2023 · 
+
+## Mora administrativa na apreciação de recurso previdenciário em mandado de segurança (1)
+- A demora excessiva da Administração em decidir processo administrativo viola a razoável duração do processo e os prazos da Lei 9.784/1999. Remessa necessária não conhecida, com base no artigo 496 do CPC e no julgamento monocrático do artigo 932 do CPC. — RemNecCiv 5007566-88.2021.4.03.6100, 07/03/2023 · Não conhecido
+
+## Mora administrativa em aposentadoria por idade urbana; prazo em processo administrativo (1)
+-  — RemNecCiv 5016665-48.2022.4.03.6100, 07/03/2023 · 
+
+## Mora administrativa em pensão por morte; prazo em processo administrativo (1)
+- A demora da Administração em decidir processo administrativo, além do prazo legal, viola a razoável duração do processo e o direito de petição. Remessa necessária não conhecida com base no artigo 932 do CPC. — RemNecCiv 5003109-76.2022.4.03.6100, 17/02/2023 · Não conhecido
+
+## Mora da Administração em recurso administrativo de benefício previdenciário; multa diária (1)
+- A demora injustificada na apreciação de recurso administrativo viola a razoável duração do processo e o dever de eficiência. A imposição de multa diária, contudo, deve ser afastada. — RemNecCiv 5021119-71.2022.4.03.6100, 17/02/2023 · Parcialmente provido
+
+## Mora administrativa em requerimento de benefício previdenciário; prazo legal de decisão (1)
+- A Administração deve decidir requerimento administrativo dentro do prazo legal, em observância à razoável duração do processo. A mora administrativa injustificada enseja a concessão da segurança para fixar a apreciação. — RemNecCiv 5002712-17.2022.4.03.6100, 17/02/2023 · Não conhecido
+
+## Mora administrativa em recurso previdenciário; prazo legal de decisão (1)
+- A demora excessiva da Administração em decidir processo administrativo viola a razoável duração do processo e os prazos da Lei 9.784/1999. Mantém-se a concessão da segurança para garantir o andamento do recurso. — RemNecCiv 5004484-91.2021.4.03.6183, 17/02/2023 · Não conhecido
+
+## Mora administrativa em pensão por morte urbana; diligência em processo administrativo (1)
+- A mora administrativa em observar prazo legal e a razoável duração do processo justificam a concessão da segurança. Na remessa necessária, aplica-se o artigo 496, § 4º, do CPC, com julgamento monocrático segundo o artigo 932 do CPC. — RemNecCiv 5018422-77.2022.4.03.6100, 17/02/2023 · Não conhecido
+
+## Mora administrativa em apreciar recurso sobre benefício previdenciário (1)
+- A demora da Administração em observar o prazo legal para decidir processo administrativo viola a razoável duração do processo. A remessa necessária não foi conhecida, com base no artigo 496 do CPC. — RemNecCiv 5027831-14.2021.4.03.6100, 17/02/2023 · Não conhecido
+
+## Mandado de segurança contra demora em cumprimento de acórdão administrativo pelo INSS (1)
+- A autoridade vinculada ao INSS que deixa de implementar acórdão no prazo legal responde pela omissão e tem legitimidade passiva. A alegação de que o recurso foi remetido ao CRPS não afasta essa legitimidade. — ApelRemNec 5000762-84.2021.4.03.6139, 16/02/2023 · Acórdão mantido
+
+## Contribuição previdenciária de servidor sobre proventos; redução da base de cálculo do art. 40, § 21, CF (1)
+- A limitação do art. 40, § 21, da CF não é autoaplicável e depende de lei regulamentadora. Sem lei da União, a contribuição incide sobre o total dos rendimentos. — ApCiv 0006689-88.2011.4.03.6100, 16/02/2023 · Desprovido · Tema 317/STF
+
+## Mora administrativa do INSS na implantação de benefício; processo concluído sem implantação (1)
+-  — ApelRemNec 5007862-55.2021.4.03.6183, 16/02/2023 · Acórdão mantido
+
+## Isenção de imposto de renda sobre aposentadoria por doença de Parkinson (1)
+- A lei garante a isenção a portador de moléstia grave sem exigir contemporaneidade dos sintomas, recidiva ou gravidade específica. A alegação de situação atual leve ou moderada não justifica o indeferimento. — RemNecCiv 5004264-51.2021.4.03.6100, 16/02/2023 · Desprovido
+
+## Mora administrativa em processo de aposentadoria por idade urbana (1)
+- A mora administrativa em observar prazo legal, em violação à razoável duração do processo, justifica a concessão da segurança. Com base no artigo 496, § 4º, CPC, não se conhece da remessa oficial. — RemNecCiv 5013130-14.2022.4.03.6100, 16/02/2023 · Não conhecido
+
+## Mora administrativa em aposentadoria por tempo de contribuição; remessa necessária em mandado de segurança (1)
+- Não cabe remessa necessária quando a decisão monocrática do relator se ampara em súmula ou jurisprudência dominante, nos termos do artigo 496, § 4º, CPC. Há jurisprudência consolidada sobre a mora administrativa em observar prazo legal. — RemNecCiv 5003832-74.2021.4.03.6183, 15/02/2023 · Outro
+
+## Mora administrativa em aposentadoria por tempo de contribuição; remessa necessária (1)
+- Não cabe remessa necessária quando a decisão monocrática se fundamenta no artigo 932 do CPC, conforme o § 4º do artigo 496. A demora administrativa além do prazo legal viola a razoável duração do processo.</tese>
+<parameter name="resultado">Não conhecido — RemNecCiv 5003681-87.2022.4.03.6114, 15/02/2023 · 
+
+## Mora administrativa em recurso sobre benefício previdenciário; prazo legal (1)
+- Não se conhece da remessa necessária, com base no artigo 496 do CPC, em caso de mora administrativa em observar prazo legal. A jurisprudência sobre a matéria é consolidada. — RemNecCiv 5012835-74.2022.4.03.6100, 15/02/2023 · Não conhecido
+
+## Mora administrativa em recurso sobre benefício previdenciário; prazo legal em mandado de segurança (1)
+- A Administração deve apreciar recurso administrativo dentro do prazo legal, sob pena de violação da razoável duração do processo. Remessa necessária não conhecida, com base no artigo 496 do CPC. — RemNecCiv 5012628-75.2022.4.03.6100, 15/02/2023 · Não conhecido
+
+## Mora administrativa em recurso sobre benefício previdenciário; remessa necessária não conhecida (1)
+- A demora injustificada da Administração em decidir processo administrativo viola a razoável duração do processo e o prazo legal. O reexame necessário não foi conhecido, nos termos do artigo 496 do CPC. — RemNecCiv 5000188-12.2021.4.03.6123, 15/02/2023 · Não conhecido
+
+## Mora administrativa em implementar benefício de pensão por morte; razoável duração do processo (1)
+- A demora da Administração em cumprir decisão que concedeu benefício, sem justificativa, viola o prazo legal e a duração razoável do processo. Julgamento monocrático com base em jurisprudência consolidada dispensa remessa oficial, nos termos do artigo 496, § 4º, do CPC.</tese>
+<parameter name="resultado">Outro — RemNecCiv 5008864-81.2022.4.03.6100, 15/02/2023 · 
+
+## Mora administrativa em aposentadoria por tempo de contribuição; remessa oficial não conhecida (1)
+- Não cabe remessa oficial quando o julgamento se dá monocraticamente com base no art. 932 do CPC, conforme o § 4º do art. 496. A demora em cumprir prazo legal para implementar benefício já concedido viola a razoável duração do processo administrativo. — RemNecCiv 5000559-11.2022.4.03.6100, 15/02/2023 · Não conhecido
+
+## Mora administrativa em apreciar recurso previdenciário em mandado de segurança (1)
+- Não se conhece da remessa necessária. A mora administrativa em observar prazo legal viola a razoável duração do processo e o direito de petição. — RemNecCiv 5017127-05.2022.4.03.6100, 15/02/2023 · Não conhecido
+
+## Mora administrativa em recurso sobre benefício previdenciário (1)
+- Não se conhece da remessa necessária em mandado de segurança contra mora administrativa em observar prazo legal. A jurisprudência do STJ admite julgamento monocrático com base no art. 932, IV e V, do CPC. — RemNecCiv 5017759-31.2022.4.03.6100, 15/02/2023 · Não conhecido
+
+## Mandado de segurança para reabertura de processo administrativo e reafirmação da DER (1)
+- Controvérsia sobre direito previdenciário, com pedido de revisão e concessão de benefício, é de competência das Turmas da 3ª Seção. A Súmula 38 não se aplica quando há discussão de direito previdenciário e não mera mora administrativa. — CCCiv 5029007-58.2022.4.03.0000, 09/02/2023 · Procedente
+
+## Ação civil pública de associação; substituição processual; alteração de índice de correção monetária de plano de previdência complementar (1)
+- Associação atua como substituta processual em ação civil pública quando a pretensão está entre seus objetivos institucionais, dispensando autorização individual ou assemblear. Não há direito adquirido a determinado índice de correção monetária, desde que o novo indexador preserve o valor do benefício. — AI 5007671-95.2022.4.03.0000, 03/02/2023 · Provido
+
+## Ação civil pública de associação; alteração de indexador de plano de previdência complementar (1)
+- A associação atua como substituta processual na defesa de direitos individuais homogêneos de seus associados, dispensada autorização individual ou assemblear quando a pretensão está nos seus objetivos institucionais. A alteração do indexador de correção monetária de benefício complementar é legítima desde que preserve o valor real da prestação, pois não há direito adquirido ao índice aplicável. — AI 5007024-03.2022.4.03.0000, 03/02/2023 · Provido
+
+## Ação civil pública de sindicato sobre alteração de indexador em previdência complementar (1)
+- A alteração de indexador é legítima desde que preserve a recomposição monetária dos valores. Não há direito adquirido a índice específico de atualização, e não há ofensa à legalidade na norma regulamentar. — AI 5007667-58.2022.4.03.0000, 03/02/2023 · Provido
+
+## Plano de previdência complementar. Alteração de índice de atualização monetária. Ação civil pública. Controle incidental de constitucionalidade (1)
+- A declaração incidental de inconstitucionalidade em ação civil pública não usurpa a competência do STF. Não há direito adquirido ao índice de atualização monetária, desde que o novo indexador preserve o valor do benefício. — AI 5007674-50.2022.4.03.0000, 03/02/2023 · Provido
+
+## Contribuições ao Sistema S e salário-educação; limite de 20 salários-mínimos por empregado (1)
+-  — AI 5029490-88.2022.4.03.0000, 26/01/2023 · 
+
+## Mandado de segurança; demora em recurso administrativo; ilegitimidade passiva da autoridade coatora (1)
+-  — ApCiv 5000627-22.2022.4.03.6112, 09/01/2023 · 
+
+## Mandado de segurança contra demora na conclusão de recurso administrativo previdenciário; ilegitimidade passiva da autoridade coatora (1)
+- Somente pode ser apontada como coatora a autoridade que, comprovadamente, praticou ou está em vias de praticar o ato ilegal, mediante prova pré-constituída. Ausente essa prova, reconhece-se a ilegitimidade passiva e o mandado de segurança é denegado. — ApelRemNec 5002206-23.2022.4.03.6106, 09/01/2023 · Provido
+
+## Desbloqueio de ativos em recuperação judicial; honorários sucumbenciais posteriores ao pedido (1)
+- Créditos constituídos após o pedido de recuperação judicial são extraconcursais e não se sujeitam ao plano. A execução pode prosseguir sem habilitação no juízo recuperacional. — AI 5022285-76.2020.4.03.0000, 09/01/2023 · Desprovido
+
+## Pensão especial da Lei 7.070/1982 para portadores da síndrome de talidomida; ausência de prova do nexo com o uso do medicamento (1)
+- A concessão da pensão especial da Lei 7.070/1982 exige prova do nascimento no período de comercialização da droga e da deficiência típica associada ao uso gestacional. Não havendo prova do uso do medicamento pela mãe nem do nexo causal, o pedido é improcedente, cabendo ao autor o ônus da prova do fato constitutivo. — ApCiv 5191803-40.2020.4.03.9999, 16/12/2022 · Desprovido
+
+## Homologação de transação em apelação do INSS com concordância da parte autora (1)
+- Havendo concordância da parte autora com os termos do recurso, homologa-se a transação com resolução do mérito, prejudicado o recurso interposto. — ApelRemNec 0040331-19.2016.4.03.9999, 15/12/2022 · Prejudicado
+
+## Mora do INSS em processo administrativo previdenciário; prazo e multa em mandado de segurança (1)
+- A alegação de ilegitimidade passiva não prospera, pois a demora ocorreu antes da fase recursal. A mora administrativa viola a duração razoável do processo, mas o prazo e a multa devem ser ajustados para patamar razoável. — ApelRemNec 5018734-87.2021.4.03.6100, 13/12/2022 · Parcialmente provido
+
+## Embargos de declaração intempestivos contra homologação de acordo previdenciário (1)
+- Embargos de declaração intempestivos não são conhecidos. A certidão da serventia que atesta a intempestividade basta para o não conhecimento. — ApelRemNec 0003933-62.2009.4.03.6105, 13/12/2022 · Não conhecido
+
+## Mandado de segurança coletivo; alcance subjetivo da coisa julgada; filiação (1)
+- Em mandado de segurança coletivo impetrado por entidade sindical, não se exige identificação nominal dos filiados nem comprovação da data de filiação ao tempo da impetração. A apelação foi desprovida com base no artigo 932 do CPC. — ApelRemNec 5006008-81.2021.4.03.6100, 13/12/2022 · Desprovido · Tema 1.119/STF
+
+## Mandado de segurança para cumprimento de acórdão de aposentadoria por tempo de contribuição com prazo para análise administrativa (1)
+- A demora da autarquia em apreciar requerimento previdenciário viola a duração razoável do processo e os princípios da eficiência e da razoabilidade. Cabe ao Judiciário determinar a análise dentro de prazo legal, em mandado de segurança. — ApCiv 5004934-95.2022.4.03.6119, 09/12/2022 · Acórdão mantido
+
+## Competência delegada da Justiça Estadual em ação previdenciária; comarca a menos de 70 km de Vara Federal (1)
+-  — ApCiv 5180188-19.2021.4.03.9999, 02/12/2022 · 
+
+## Agravo interno. Multa diária excessiva em mandado de segurança. Prazo exíguo para análise de requerimento administrativo pelo INSS (1)
+- Multa diária fixada conforme critérios de razoabilidade e entendimento da Turma, com finalidade de garantir o cumprimento da ordem judicial. Prazo de dez dias é adequado quando excedido o prazo legal para decidir o requerimento administrativo. — AI 5012586-90.2022.4.03.0000, 02/12/2022 · Desprovido
+
+## Mandado de segurança. Demora na análise de recurso administrativo. Perda de objeto após prática do ato (1)
+-  — ApCiv 5008620-40.2022.4.03.6105, 24/11/2022 · 
+
+## Indenização por cessação de auxílio-doença; responsabilidade civil do INSS (1)
+- A cessação de auxílio-doença após perícias administrativas motivadas não gera dever de indenizar. Não há conduta administrativa particularmente gravosa nem nexo causal demonstrado com o evento danoso. — ApCiv 0000221-15.2015.4.03.6118, 07/11/2022 · Desprovido
+
+## Indenização por danos morais por inclusão indevida de óbito em cadastro do INSS (1)
+- O INSS deve conferir os dados antes de inseri-los em seu sistema, pois a informação gera repercussão em consultas e em órgãos terceiros. Comprovado o dano, a responsabilidade civil objetiva enseja indenização por dano moral, fixada conforme as circunstâncias do caso. — ApCiv 0004022-09.2014.4.03.6106, 07/11/2022 · Provido
+
+## Demora na implementação de benefício previdenciário; dano moral; INSS (1)
+- Não há dever de indenizar por demora na implementação de benefício decorrente de trâmites administrativos necessários à lisura da concessão, quando os retroativos são pagos desde o requerimento. Só a conduta administrativa particularmente gravosa, como erro grosseiro, gera dano indenizável. — ApCiv 5000242-72.2020.4.03.6006, 07/11/2022 · Desprovido
+
+## Indenização por danos morais contra o INSS por cessação de auxílio-doença (1)
+- A cessação de auxílio-doença após perícia administrativa, sem demonstração de extrapolação de atribuições, não gera dever de indenizar. A prescrição aplicável é a quinquenal do Decreto 20.910/1932, e não a trienal do Código Civil. — ApCiv 5002220-61.2020.4.03.6143, 07/11/2022 · Parcialmente provido
+
+## Mora administrativa do INSS na implantação de benefício já concedido (1)
+-  — ApCiv 5000555-29.2022.4.03.6114, 03/11/2022 · 
+
+## Mandado de segurança. Omissão em julgar recurso administrativo previdenciário. Perda de objeto após prática do ato (1)
+- Praticado o ato cuja omissão motivou a impetração, o mandado de segurança perde o objeto. A apelação é desprovida por decisão monocrática, nos termos do artigo 932 do CPC. — ApCiv 5001379-59.2021.4.03.6134, 28/10/2022 · Desprovido
+
+## Mora administrativa na análise de requerimento de benefício previdenciário (1)
+- A administração deve decidir os processos administrativos dentro do prazo legal, em respeito à razoável duração do processo e à eficiência. A demora injustificada autoriza a concessão da ordem para que o pedido seja apreciado. — ApCiv 5004242-63.2021.4.03.6109, 28/10/2022 · Desprovido
+
+## Mora administrativa em pedido de benefício; diligência cumprida; perda de objeto (1)
+- Cumprida a diligência pela administração no curso do processo, sem determinação judicial, há perda superveniente do objeto da impetração e do recurso. Recurso não conhecido. — ApCiv 5014007-30.2021.4.03.6183, 28/10/2022 · Não conhecido
+
+## IRPJ e CSLL sobre SELIC em repetição de indébito tributário (1)
+- Não incide IRPJ e CSLL sobre a SELIC em repetição de indébito, judicial ou administrativa, observada a prescrição quinquenal. A compensação somente após o trânsito em julgado, conforme o artigo 170-A do CTN. — ApCiv 5007079-61.2021.4.03.6119, 21/10/2022 · Parcialmente provido
+
+## Mandado de segurança para apreciação de recurso administrativo previdenciário pendente; ilegitimidade passiva do INSS (1)
+- O INSS é ilegitimo passivo quando o recurso administrativo está com o CRPS, órgão vinculado ao Ministério, devendo a União ser substituída no polo passivo e intimada pelo órgão de representação judicial. Com a prática do ato omitido, há perda de objeto da impetração.</tese>
+<parameter name="resultado">Parcialmente provido — ApelRemNec 5002194-59.2021.4.03.6133, 17/10/2022 · 
+
+## ACP sobre prazo para agendamento de perícias médicas do INSS; acordo homologado no RE 1.171.152 (1)
+-  — ApelRemNec 0002794-17.2014.4.03.6003, 10/10/2022 ·  · Tema 1.066/STF
+
+## Mora administrativa do INSS em pedido de benefício; prazo para decisão (1)
+- Há mora administrativa quando o INSS não decide pedido no prazo legal, violando o dever de eficiência e razoável duração do processo. Cumprida a obrigação antes da apelação, o recurso fica prejudicado e a remessa necessária se limita à multa fixada. — ApelRemNec 5000819-31.2022.4.03.6119, 10/10/2022 · Parcialmente provido
+
+## Ação rescisória contra acórdão sobre imunidade do PIS de entidade beneficente (CEBAS); erro de fato (1)
+- Ação rescisória fundada em erro de fato não é admissível quando busca rever a valoração de prova já examinada no acórdão rescindendo. A inicial foi indeferida e o processo extinto sem resolução de mérito. — AR 5025995-36.2022.4.03.0000, 10/10/2022 · Não conhecido
+
+## Multa diária por descumprimento de acórdão em aposentadoria por tempo de contribuição, em mandado de segurança (1)
+- A cominação de multa diária é meio executivo válido para garantir o cumprimento de obrigação de fazer pela Administração. O valor deve observar razoabilidade, podendo ser reduzido para cem reais diários, até o limite de dez mil reais.</tese>
+<parameter name="resultado">Parcialmente provido — RemNecCiv 5002225-57.2021.4.03.6108, 10/10/2022 · 
+
+## Mandado de segurança. Demora na análise de recurso administrativo. Perda de objeto por ato superveniente (1)
+- A ilegitimidade passiva não foi acolhida, pois o expediente estava na fase recursal. Praticado o ato omitido após a impetração, há perda de objeto do mandado de segurança, com extinção sem resolução do mérito. — ApelRemNec 5009346-29.2022.4.03.6100, 10/10/2022 · Prejudicado
+
+## Mora administrativa em recurso de pensão por morte; prazo da Lei 9.784/1999 (1)
+- A duração razoável do processo administrativo impõe à Administração decidir em prazo adequado, sendo irrelevante a alegação de volume de recursos. Apelação desprovida, com decisão monocrática do relator. — ApCiv 5005878-13.2021.4.03.6126, 10/10/2022 · Desprovido
+
+## Mandado de segurança contra omissão do INSS em recurso administrativo ao CRPS (1)
+- Praticado o ato cuja omissão motivou a impetração, há perda de objeto do mandado de segurança. Apelação desprovida por decisão monocrática. — ApCiv 5001057-81.2022.4.03.6141, 26/09/2022 · Desprovido
+
+## Indenização por danos morais por demora na concessão de aposentadoria (1)
+- A demora decorrente de trâmites administrativos necessários à lisura da concessão não gera dano moral indenizável. Só a conduta administrativa particularmente gravosa, como erro grosseiro, justifica reparação. — ApCiv 5002343-34.2021.4.03.6140, 23/09/2022 · Desprovido
+
+## Mandado de segurança coletivo de associação sem associados vinculados à DRF Osasco (1)
+- Em mandado de segurança coletivo, a associação precisa demonstrar associados sujeitos à exigência tributária perante a autoridade impetrada. Sem essa comprovação, falta legitimidade ativa e a extinção sem resolução do mérito é adequada. — ApCiv 5003371-72.2018.4.03.6130, 23/09/2022 · Prejudicado
+
+## Mora administrativa em recurso previdenciário pendente há mais de trinta dias (1)
+-  — ApCiv 5000490-22.2022.4.03.6118, 21/09/2022 · 
+
+## Mora administrativa em benefício previdenciário; prazo e multa diária em mandado de segurança (1)
+-  — AI 5016862-67.2022.4.03.0000, 20/09/2022 · 
+
+## Mandado de segurança. Mora na análise de revisão de benefício. Prazo e multa diária (1)
+-  — ApelRemNec 5003954-52.2020.4.03.6109, 15/09/2022 · 
+
+## Homologação de desistência de apelação do INSS (1)
+- A desistência do recurso pode ser homologada nos termos do art. 998 do CPC, com trânsito em julgado e restituição dos autos à origem. — ApCiv 5355994-05.2020.4.03.9999, 09/09/2022 · Outro
+
+## IRPJ/CSL sobre SELIC em repetição de indébito fiscal (1)
+- Julgamento independe de trânsito em julgado do RE 1.063.187, pois não houve suspensão nacional. A incidência de IRPJ/CSL sobre a SELIC na repetição de indébito segue a tese fixada pela Suprema Corte. — ApelRemNec 5004358-06.2021.4.03.6130, 08/09/2022 · Parcialmente provido · Tema 962/STF
+
+## Mora administrativa em recurso previdenciário; mandado de segurança (1)
+-  — ApCiv 5002396-66.2021.4.03.6123, 08/09/2022 · 
+
+## Mora administrativa em benefício assistencial; prazo para análise de pedido; multa diária (1)
+-  — ApelRemNec 5000477-44.2022.4.03.6111, 06/09/2022 · 
+
+## Indenização por danos morais após cessação de auxílio-doença (1)
+- A cessação de benefício por perícia administrativa, sem conduta particularmente gravosa, não gera dano moral indenizável. O auxílio-doença é temporário e a alta programada faz parte do poder-dever regular da Administração. — ApCiv 5001661-07.2020.4.03.6143, 27/08/2022 · Desprovido
+
+## Isenção de imposto de renda para portador de moléstia grave; rol taxativo; tutela de urgência (1)
+- A lista de moléstias do artigo 6º, XIV, da Lei 7.713/1988 é taxativa. Não basta o diagnóstico de doença não listada, nem a indicação de CID, quando não há certeza, em exame perfunctório, de que a moléstia se enquadra na hipótese legal.</tese>
+<parameter name="resultado">Desprovido — AI 5008078-38.2021.4.03.0000, 27/08/2022 · 
+
+## Mora em recurso administrativo previdenciário; prazo para conclusão de julgamento pelo conselho (1)
+- A mora administrativa em observar prazo legal de procedimento administrativo viola a razoável duração do processo e a eficiência. Dá-se provimento à apelação para excluir o INSS da lide, e não se conhece da remessa oficial por conformidade com a jurisprudência consolidada. — ApCiv 5012295-45.2021.4.03.6105, 23/08/2022 · Provido
+
+## Mandado de segurança contra INSS para julgamento de recurso administrativo; prazo razoável (1)
+- A demora da Administração em decidir recurso administrativo, além do prazo legal, viola o princípio da duração razoável do processo. Por isso, é cabível a determinação para julgamento. — AI 5000465-30.2022.4.03.0000, 18/08/2022 · Desprovido
+
+## Mora administrativa em requerimento previdenciário sem andamento; duração razoável do processo (1)
+- A demora excessiva na análise de pedido administrativo viola a Lei 9.784/1999 e o princípio da duração razoável do processo. Cabe ao Poder Público dar andamento ao procedimento de forma célere e eficiente. — ApelRemNec 5015342-42.2021.4.03.6100, 04/08/2022 · Acórdão mantido
+
+## Mora do INSS em requerimento administrativo; prazo para perícia; multa diária (1)
+-  — AI 5019201-96.2022.4.03.0000, 04/08/2022 · 
+
+## Mora administrativa em recurso do CRPS; prazo para julgamento; ilegitimidade do INSS (1)
+- A demora em julgar recurso administrativo viola o prazo legal e a duração razoável do processo. Dá-se provimento à apelação para excluir o INSS da lide, e não se conhece da remessa oficial por conformidade com a jurisprudência consolidada. — ApelRemNec 5035044-71.2021.4.03.6100, 04/08/2022 · Parcialmente provido
+
+## Mora em recurso administrativo previdenciário; mandado de segurança; ilegitimidade passiva do INSS (1)
+- A alegação de ilegitimidade passiva se confunde com o mérito quando a ilegalidade é imputada à autoridade competente para o ato omitido. A decisão monocrática com base no artigo 932 do CPC dispensa remessa oficial, conforme o artigo 496, § 4º, do CPC. — ApelRemNec 5002224-20.2022.4.03.6114, 01/08/2022 · Parcialmente provido
+
+## Mandado de segurança. Erro na indicação da autoridade coatora. Indeferimento da inicial reformado (1)
+- Não é adequado extinguir o mandado de segurança por erro na indicação da autoridade coatora quando o juízo pode identificar corretamente a autoridade no caso concreto, nos termos do artigo 6º, §3º, da Lei 12.016/2009. Precedentes do STJ fundamentam a decisão monocrática.</tese>
+<parameter name="resultado">Provido — ApCiv 5035463-91.2021.4.03.6100, 25/07/2022 · 
+
+## Agravo interno em mandado de segurança contra omissão em recurso administrativo previdenciário; legitimidade passiva da autoridade do INSS (1)
+-  — ApCiv 5001152-20.2021.4.03.6118, 22/07/2022 · 
+
+## Mandado de segurança contra mora em recurso administrativo previdenciário; ilegitimidade passiva da autoridade impetrada (1)
+- A autoridade vinculada ao INSS é parte legítima para responder por mora na tramitação de recurso administrativo que ocorreu no âmbito da autarquia. Não se acolhe a alegação de ilegitimidade passiva quando o expediente só foi movimentado após a impetração. — ApCiv 5000916-68.2021.4.03.6118, 22/07/2022 · Desprovido
+
+## Mandado de segurança. Recurso administrativo previdenciário sem decisão há mais de trinta dias. Mora administrativa (1)
+- A alegação de ilegitimidade passiva se confunde com o mérito quando a ilegalidade é imputada à autoridade competente para o ato omitido. Reconhecida a relevância da duração razoável do processo, a decisão concluiu pela denegação da segurança. — ApCiv 5007983-41.2021.4.03.6100, 22/07/2022 · Parcialmente provido
+
+## Mandado de segurança. Omissão do INSS em decidir recurso administrativo. Benefício assistencial a pessoa idosa. Perda de objeto (1)
+- Praticado o ato cuja omissão motivou a impetração, o mandado de segurança perde o objeto e a extinção sem resolução de mérito é mantida. A apelação foi desprovida por decisão monocrática. — ApCiv 5002405-71.2021.4.03.6141, 20/07/2022 · Desprovido

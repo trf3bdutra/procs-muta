@@ -1,6 +1,6 @@
 # Ementário · Ambiental
 
-Gerado do índice dos julgados do Relator (28 julgados, 28 assuntos). Teses resumidas pelo modelo a partir da ementa: conferir no inteiro teor antes de citar.
+Gerado do índice dos julgados do Relator (35 julgados, 35 assuntos). Teses resumidas pelo modelo a partir da ementa: conferir no inteiro teor antes de citar.
 
 ## Homologação de desistência de agravo de instrumento contra decisão de origem (1)
 - Homologada a desistência do recurso, nos termos do artigo 998 do CPC, com comunicação ao Juízo de origem e arquivamento oportuno dos autos. — AI 5000830-42.2026.4.03.0001, 24/11/2026 · Outro
@@ -88,3 +88,24 @@ Gerado do índice dos julgados do Relator (28 julgados, 28 assuntos). Teses resu
 
 ## Ocupação irregular de praia em Parque Estadual; demolição e reparação de dano ambiental (1)
 - A obrigação de reparar dano ambiental é propter rem e recai sobre o atual proprietário ou possuidor, não se aplicando prescrição ou direito adquirido a construção irregular em área de preservação permanente. Extinção sem exame de mérito de ação anterior não gera coisa julgada. — ApCiv 0001135-12.2011.4.03.6121, 14/04/2023 · Desprovido
+
+## Embargos de declaração rejeitados em ação civil pública sobre ocupação de APP em loteamento (1)
+-  — ApCiv 0007381-41.2012.4.03.6104, 03/02/2023 · 
+
+## Tutela de urgência em ação civil pública ambiental; obrigações de não fazer e de fazer em área de preservação permanente (1)
+- Tutela de urgência exige demonstração mínima e concreta de fumus boni iuris e periculum in mora. Recurso negado monocraticamente com base no artigo 932 do CPC e em jurisprudência dominante do STJ. — AI 5032928-25.2022.4.03.0000, 15/12/2022 · Desprovido
+
+## Ação civil pública ambiental. Descumprimento de TAC sobre reflorestamento. Dano moral coletivo cumulado com obrigação de fazer (1)
+- O descumprimento prolongado de obrigação de compensação ambiental perpetua dano ao meio ambiente e autoriza condenação por dano moral coletivo, cumulada com a obrigação de fazer. O valor deve ser fixado conforme as circunstâncias do caso e a condição financeira do ofensor, não por critério de dano material. — ApelRemNec 0001432-75.2017.4.03.6002, 02/12/2022 · Parcialmente provido
+
+## Embargos de declaração rejeitados em ação civil pública por dano em APP (1)
+-  — ApCiv 0011422-85.2016.4.03.6112, 23/09/2022 · Embargos rejeitados
+
+## Ação civil pública. Loteamento. Ocupação de área de preservação permanente em restinga e manguezal (1)
+- Intervenção antrópica em área de preservação permanente gera dano ambiental presumido, com obrigação propter rem do atual proprietário ou possuidor. Não há utilidade pública, interesse social ou baixo impacto que justifique a supressão de vegetação para acesso a um único lote. — ApCiv 0007381-41.2012.4.03.6104, 15/09/2022 · Desprovido
+
+## Embargos de declaração rejeitados; extração mineral; prazo de documentação do DNPM (1)
+- Embargos de declaração não servem para rediscutir a causa ou inovar a lide quando o acórdão enfrentou os pontos devolvidos na apelação. A suspensão de sessão por portaria da Turma não gera nulidade nem cerceamento de defesa. — ApCiv 5000192-24.2018.4.03.6133, 27/08/2022 · Embargos rejeitados
+
+## Embargos de declaração rejeitados; inspeção sanitária animal; abate de ruminantes; multa diária (1)
+-  — ApelRemNec 0000933-97.2014.4.03.6131, 22/07/2022 · 

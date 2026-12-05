@@ -1,6 +1,6 @@
 # Ementário · Assistencial (BPC/LOAS)
 
-Gerado do índice dos julgados do Relator (269 julgados, 244 assuntos). Teses resumidas pelo modelo a partir da ementa: conferir no inteiro teor antes de citar.
+Gerado do índice dos julgados do Relator (277 julgados, 252 assuntos). Teses resumidas pelo modelo a partir da ementa: conferir no inteiro teor antes de citar.
 
 ## Mora administrativa na análise de benefício assistencial à pessoa com deficiência (6)
 - Configura-se mora ilegal quando o requerimento administrativo permanece sem apreciação além do prazo legal, sem motivo que justifique a demora. Viola a razoável duração do processo administrativo e os prazos da Lei 9.784/1999. — RemNecCiv 5000218-52.2026.4.03.6000, 21/07/2026 · Desprovido
@@ -797,3 +797,27 @@ Gerado do índice dos julgados do Relator (269 julgados, 244 assuntos). Teses re
 
 ## ação monitória contrato bancário crédito rotativo cheque especial (1)
 - Não ocorre prescrição quando não decorrido o prazo quinquenal até a citação, retroativa à propositura. Juros capitalizados previstos expressamente em contrato não são abusivos, e a comissão de permanência, sem cumulação com outros encargos, é válida. — ApCiv 5019647-11.2017.4.03.6100, 25/05/2023 · Desprovido
+
+## Bolsa Família, fila de pedidos e medidas emergenciais na pandemia de COVID-19 (1)
+- O Judiciário não deve substituir a Administração na gestão do Bolsa Família sem dimensionamento claro da fila e do orçamento. Medidas emergenciais já adotadas pelo Executivo tornam desnecessárias as providências pleiteadas. — ApCiv 5004575-76.2020.4.03.6100, 06/03/2023 · Desprovido
+
+## PERSE. Exigência de cadastro no Cadastrur. Tutela recursal (1)
+- Não se demonstrou, de forma mínima e concreta, o fumus boni iuris e o periculum in mora necessários à tutela de urgência. O recurso foi julgado monocraticamente com base no artigo 932 do CPC, por contrariedade a entendimento consolidado. — AI 5023915-02.2022.4.03.0000, 24/02/2023 · Desprovido
+
+## Mora administrativa em revisão de benefício assistencial à pessoa com deficiência (1)
+- Havendo mora administrativa em apreciar pedido de revisão, a concessão de segurança para garantir a análise do pedido é mantida. A remessa oficial não foi conhecida, com fundamento no artigo 496 do CPC. — RemNecCiv 5009679-23.2022.4.03.6183, 17/02/2023 · Não conhecido
+
+## Auxílio emergencial. Concessão. Reexame necessário em mandado de segurança (1)
+- A concessão do auxílio emergencial tem base legal e observa os requisitos da Lei 13.982/2020. A ausência de recurso voluntário da União reforça o acerto da sentença. — RemNecCiv 5014459-32.2020.4.03.6100, 16/12/2022 · Desprovido
+
+## Auxílio emergencial concedido em mandado de segurança; remessa necessária (1)
+- A sentença que concede a ordem em mandado de segurança está sujeita ao reexame necessário, pois não há hipótese legal que afaste o cabimento. A concessão do benefício tem base legal e observa os requisitos da Lei 13.982/2020. — RemNecCiv 5000818-26.2021.4.03.6137, 16/12/2022 · Desprovido
+
+## Saque de auxílio emergencial na CEF e demais bancos durante a pandemia de Covid-19 (1)
+- Não cabe ao Judiciário alterar, de forma exógena e sem estudos prévios, a estrutura de pagamento de política pública já definida pela União. A CEF adotou as medidas sanitárias pertinentes e otimizou o atendimento, o que afasta a condenação por danos morais coletivos. — RemNecCiv 5003149-38.2020.4.03.6000, 10/10/2022 · Desprovido
+
+## Saque de auxílio emergencial na Caixa durante a pandemia de Covid-19 (1)
+- A diluição do pagamento do auxílio emergencial entre outros bancos não se mostrou medida apta a prevenir o risco sanitário. A alteração judicial de política pública sem estudos prévios de seus efeitos não se justifica, sobretudo após a superação da situação narrada. Sentença mantida. — RemNecCiv 5003266-29.2020.4.03.6000, 10/10/2022 · Desprovido
+
+## Multa por falta de farmacêutico em dispensário de medicamentos (1)
+- Dispensário de medicamentos em clínica ou pequena unidade hospitalar não está sujeito à exigência de farmacêutico durante o funcionamento. Aplica-se a Súmula 140/TFR e o precedente repetitivo do STJ. — ApCiv 0022945-44.2017.4.03.6182, 04/08/2022 · Desprovido

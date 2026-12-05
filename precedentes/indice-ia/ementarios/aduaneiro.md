@@ -1,6 +1,6 @@
 # Ementário · Aduaneiro
 
-Gerado do índice dos julgados do Relator (55 julgados, 54 assuntos). Teses resumidas pelo modelo a partir da ementa: conferir no inteiro teor antes de citar.
+Gerado do índice dos julgados do Relator (78 julgados, 77 assuntos). Teses resumidas pelo modelo a partir da ementa: conferir no inteiro teor antes de citar.
 
 ## Perdimento de veículo transportador de mercadorias estrangeiras sem entrada regular; proprietário não condutor (2)
 - A pena de perdimento do veículo exige avaliação de aspectos objetivos e subjetivos, como boa-fé, reincidência e proporcionalidade. O proprietário responde se concorreu, ao menos com culpa, para a infração, e a desproporção de valores não é fator único para afastar o perdimento.</tese>
@@ -177,3 +177,79 @@ Gerado do índice dos julgados do Relator (55 julgados, 54 assuntos). Teses resu
 
 ## Advertência por atraso reiterado em informações de carga ao SISCOMEX (1)
 -  — ApelRemNec 5024032-94.2020.4.03.6100, 20/03/2023 · 
+
+## Leilão de mercadorias apreendidas; alegada falsificação; vinculação ao edital; danos morais (1)
+- Mercadorias leiloadas no estado em que se encontram vinculam o arrematante às regras do edital, que vedam reclamação posterior ao leilão. Não havendo ato ilegal da Administração, não cabe anulação nem indenização. Indeferimento de perícia sem cerceamento de defesa, por se tratar de questão de direito. — ApCiv 5000645-06.2019.4.03.6126, 06/03/2023 · Desprovido
+
+## Conflito de competência entre mandados de segurança com objetos conexos sobre importação (1)
+- Havendo identidade de fatos e de resultado prático pretendido entre mandados de segurança distribuídos em momentos diferentes, reconhece-se a continência e fixa-se a competência do juízo prevento. A distribuição fracionada para burlar a prevenção não é admitida. — CCCiv 5033994-40.2022.4.03.0000, 06/02/2023 · Provido
+
+## Importação por interposição fraudulenta de terceiro; perdimento; prazo impróprio do processo administrativo (1)
+-  — ApCiv 5009902-70.2018.4.03.6100, 03/02/2023 · 
+
+## Agravo de instrumento contra postergação de tutela de urgência em apreensão de veículo locado (1)
+- A tutela de urgência exige demonstração mínima e concreta de fumus boni iuris e periculum in mora. Não havendo essa demonstração, nega-se provimento ao agravo, com base no art. 932 do CPC. — AI 5030830-67.2022.4.03.0000, 23/01/2023 · Desprovido
+
+## Pena de perdimento de veículo transportador em infração aduaneira (1)
+- Veículo transportador apreendido por infração aduaneira está sujeito à pena de perdimento se o proprietário participar ou se beneficiar da conduta. A proporcionalidade com as mercadorias pode ser afastada se houver reiteração da conduta ilícita ou conduta dolosa do transportador. — AI 5025457-26.2020.4.03.0000, 09/01/2023 · Desprovido
+
+## Perdimento de veículo transportador por infração aduaneira; proporcionalidade e insignificância (1)
+-  — AI 5034241-21.2022.4.03.0000, 09/01/2023 · Desprovido
+
+## Embargos de declaração rejeitados; reclassificação fiscal de polietileno e drawback na modalidade suspensão (1)
+- Embargos de declaração não servem para rediscutir o mérito. Não há vício quando o acórdão enfrenta expressamente os pontos suscitados e mantém a reclassificação fiscal baseada em laudo técnico.</tese>
+<parameter name="resultado">Embargos rejeitados — ApCiv 0000999-23.2013.4.03.6128, 16/12/2022 · 
+
+## Retenção de máquinas de jogos importadas; embargos de declaração rejeitados (1)
+- Embargos de declaração não servem para rediscutir o mérito. Não há vício quando o acórdão enfrenta expressamente os pontos suscitados. A absolvição penal por dúvida não faz coisa julgada no cível. — ApCiv 5012250-90.2020.4.03.6100, 16/12/2022 · Embargos rejeitados
+
+## Liberação de veículo apreendido com pena de perdimento por infração aduaneira (1)
+-  — AI 5033197-64.2022.4.03.0000, 15/12/2022 · 
+
+## Embargos de declaração parcialmente acolhidos; multa por informação intempestiva de carga; honorários recursais (1)
+- Embargos não servem para rediscutir o mérito, mas podem ser acolhidos para acrescer fundamentação, sem efeitos infringentes. Honorários recursais são arbitrados mesmo sem contrarrazões, por remunerarem o trabalho adicional em grau recursal. — ApCiv 5002628-43.2018.4.03.6104, 02/12/2022 · Embargos rejeitados
+
+## Interrupção de despacho aduaneiro por suspeita de subfaturamento e exigência de caução (1)
+-  — AI 5022975-37.2022.4.03.0000, 02/12/2022 ·  · Tema 1.042/STF
+
+## Responsabilidade do adquirente no mercado interno por importação irregular de mercadoria estrangeira (1)
+- A responsabilidade do comerciante por importação irregular é afastada quando comprovado que o produto foi adquirido no mercado interno mediante nota fiscal. O adquirente não responde pela infração cometida por terceiro. — AI 5009851-55.2020.4.03.0000, 13/10/2022 · Parcialmente provido
+
+## Agravo de instrumento contra antecipação de tutela para liberação de mercadorias; reprodução de outro agravo (1)
+- Agravo de instrumento que reproduz outro já apreciado não é conhecido, nos termos do artigo 932 do CPC. A regra é aplicada mesmo quando o recurso foi interposto depois do outro.</tese>
+<parameter name="resultado">Não conhecido — AI 5022891-36.2022.4.03.0000, 13/10/2022 · 
+
+## Infração por atraso na prestação de informações de carga; advertência (1)
+- A conduta de atrasar, por mais de três vezes no mesmo mês, a prestação de informações sobre carga é infração própria, prevista em lei, e não se confunde com a infração de prestação intempestiva de informações de comércio exterior. Por isso, a advertência pode ser aplicada mesmo sem definitividade da multa, podendo ser desconstituída apenas se anulada a autuação anterior.</tese>
+<parameter name="resultado">Desprovido — ApCiv 5017057-61.2017.4.03.6100, 10/10/2022 · 
+
+## Taxa SISCOMEX; majoração por portaria; limite de reajuste; compensação (1)
+- A majoração da taxa SISCOMEX por portaria ofende a legalidade tributária. Admite-se apenas atualização em percentual não superior aos índices oficiais de correção monetária. A compensação fica sujeita a controle posterior da Fiscalização e só pode ocorrer após o trânsito em julgado.</tese>
+<parameter name="resultado">Parcialmente provido — ApCiv 5005819-46.2021.4.03.6119, 06/10/2022 · 
+
+## Taxa Siscomex majorada por portaria; limite da atualização monetária (1)
+-  — ApelRemNec 5005300-84.2019.4.03.6105, 06/10/2022 · 
+
+## Taxa do Siscomex majorada por portaria; compensação em mandado de segurança (1)
+- A majoração da Taxa do Siscomex por portaria ofende a legalidade tributária, admitindo-se apenas atualização monetária. A compensação dos valores pagos a maior foi reconhecida, mas a sentença foi reformada quanto à forma de compensação. — ApelRemNec 5003245-32.2020.4.03.6104, 06/10/2022 · Parcialmente provido
+
+## Desunitização de carga e devolução de contêiner em infração aduaneira (1)
+- As unidades de carga não se confundem com o objeto transportado, por serem acessórios do veículo transportador. Por isso, a infração relativa aos bens importados não atinge o contêiner, que deve ser desunitizado e devolvido a quem de direito.</tese>
+<parameter name="resultado">Provido — ApCiv 5007946-70.2019.4.03.6104, 30/09/2022 · 
+
+## Drawback na modalidade suspensão; reclassificação fiscal de polietileno; multa de ofício 75% (1)
+- Laudo técnico oficial de reclassificação aduaneira tem presunção de legitimidade e veracidade e só é afastado por prova pericial judicial que demonstre erro técnico. A multa punitiva de 75% prevista em lei não é confiscatória e a Selic é aplicável aos débitos, inclusive sobre acessórios. Depósito judicial suficiente faz cessar a incidência de correção e juros.</tese>
+<parameter name="resultado">Desprovido — ApCiv 0000999-23.2013.4.03.6128, 23/09/2022 · 
+
+## Retenção de máquinas importadas com potencial para jogos de azar; laudo da Polícia Federal (1)
+- Não há nulidade quando o juízo motiva o indeferimento de prova pericial considerada desnecessária. Laudo da Polícia Federal é válido, e máquinas programáveis que tornam o resultado dependente de sorte ou azar são vedadas pela legislação aduaneira. — ApCiv 5012250-90.2020.4.03.6100, 23/09/2022 · Desprovido
+
+## Embargos de declaração rejeitados; perdimento de joias não declaradas em bagagem acompanhada (1)
+- Bens com intuito comercial, não registrados em declaração aduaneira, não se enquadram na isenção de bagagem nem na exportação temporária. A aplicação da pena de perdimento é legal, e embargos que apenas rediscutem o mérito são rejeitados. — ApCiv 5008037-60.2019.4.03.6105, 23/09/2022 · Embargos rejeitados
+
+## Mandado de segurança coletivo contra greve de servidores da Receita Federal; ilegitimidade passiva do Superintendente Regional (1)
+- O Superintendente Regional da Receita Federal exerce apenas supervisão administrativa e não tem poder de revisão sobre atos de Delegados, que cuidam do despacho aduaneiro. Por isso não se aplica a teoria da encampação, pois faltam os requisitos cumulativos da Súmula 628/STJ.</tese>
+<parameter name="resultado">Desprovido — ApCiv 5001029-42.2022.4.03.6100, 15/09/2022 · 
+
+## Multa por prestação intempestiva de informações de carga no SISCOMEX (1)
+- A prestação de informações aduaneiras fora do prazo mínimo configura infração, mesmo quando apenas retificada a destempo. Não se exige dano material específico, e a denúncia espontânea não se aplica à própria ação extemporânea. — ApCiv 5002628-43.2018.4.03.6104, 27/08/2022 · Desprovido

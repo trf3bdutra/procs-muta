@@ -1,6 +1,6 @@
 # Ementário · Saúde
 
-Gerado do índice dos julgados do Relator (28 julgados, 28 assuntos). Teses resumidas pelo modelo a partir da ementa: conferir no inteiro teor antes de citar.
+Gerado do índice dos julgados do Relator (53 julgados, 53 assuntos). Teses resumidas pelo modelo a partir da ementa: conferir no inteiro teor antes de citar.
 
 ## Fornecimento de água potável a comunidade indígena; legitimidade passiva da União (1)
 - A União responde pelo acesso à água potável de povos indígenas, por dever de financiar e gerir o Subsistema de Atenção à Saúde Indígena. A pendência de demarcação não afasta esse direito fundamental à vida e à saúde. A ordem judicial que fixa o resultado a ser alcançado, deixando à Administração a escolha dos meios, não viola a separação dos Poderes nem o Tema 698/STF. — ApCiv 5000863-35.2021.4.03.6006, 14/11/2026 · Desprovido · Tema 698/STF
@@ -92,3 +92,86 @@ Gerado do índice dos julgados do Relator (28 julgados, 28 assuntos). Teses resu
 
 ## Fornecimento de medicamento de alto custo; incapacidade financeira; registro na Anvisa; indicação clínica; e-NATJUS (1)
 - Em demandas de saúde, a União responde pela prestação específica quando lhe cabe, segundo a repartição de competências. O fornecimento de medicamento de alto custo exige laudo médico, incapacidade financeira e registro na Anvisa. A eficácia do fármaco deve ser aferida também pelo e-NATJUS. — AI 5026976-65.2022.4.03.0000, 20/03/2023 · Outro · Tema 793/STF, Tema 106/STJ, Tema 6/STF
+
+## Bloqueio de ativos do Município para fornecimento de medicamento; perda de objeto (1)
+- Havendo perda superveniente de objeto, não subsiste utilidade do recurso para reformar a decisão de bloqueio, impondo-se o julgamento como prejudicado. O fornecimento do medicamento e a determinação de transferência dos valores afastaram o interesse recursal. — AI 5018573-10.2022.4.03.0000, 27/02/2023 · Prejudicado
+
+## Fornecimento de medicamento fora da RENAME; legitimidade passiva da União (1)
+- A solidariedade entre os entes federados na saúde não afasta a identificação da responsabilidade própria de cada ente para a prestação específica. Quando couber à União responder pela prestação, sua integração à lide é necessária e fixa a competência federal. — AI 5027336-68.2020.4.03.0000, 16/02/2023 · Provido
+
+## Fornecimento de medicamento de alto custo por hipossuficiente; solidariedade dos entes federados; incorporação posterior ao SUS (1)
+- A tutela à saúde de paciente hipossuficiente prevalece sobre o custo financeiro ao Poder Público, devendo o SUS fornecer medicamento prescrito necessário. A incorporação posterior do fármaco ao SUS, com protocolo clínico que reconhece sua eficácia, reforça a necessidade do tratamento.</tese>
+<parameter name="resultado">Desprovido — AI 5024041-23.2020.4.03.0000, 16/02/2023 ·  · Tema 793/STF
+
+## Fornecimento de medicamento de alto custo com laudo médico do assistente (1)
+- Embargos de declaração são rejeitados quando não há omissão, contradição, obscuridade ou erro material, servindo apenas para rediscutir a causa. Mantém-se o fornecimento de medicamento a paciente hipossuficiente, com laudo médico fundamentado e registro na Anvisa. — AI 5020872-91.2021.4.03.0000, 16/02/2023 · Embargos rejeitados · Tema 106/STJ
+
+## Ingresso de estrangeiro sem teste RT-PCR negativo para covid-19 em habeas corpus (1)
+- A exigência de teste negativo no embarque, prevista em portaria, não foi cumprida, mas não há ilegalidade no ato. A posterior realização do exame com resultado negativo, em cumprimento de liminar, regularizou o ingresso e prejudicou o recurso em sentido estrito. — RemNecCiv 5007050-11.2021.4.03.6119, 16/02/2023 · Desprovido
+
+## Bloqueio de verbas para aquisição de medicamento; perda de objeto do agravo (1)
+- Com a reconsideração da decisão agravada, não subsiste a utilidade do recurso, que fica prejudicado. A decisão foi proferida com base no artigo 932, III, e no artigo 1.018, § 1º, do CPC. — AI 5018850-26.2022.4.03.0000, 24/01/2023 · Prejudicado
+
+## Fornecimento de medicamento de alto custo não incorporado ao SUS, com registro na Anvisa (1)
+- Cabe ao Poder Público fornecer medicamento não incorporado ao SUS, com registro na Anvisa, quando comprovada a imprescindibilidade por laudo médico, a ineficácia dos fármacos do SUS e a incapacidade financeira do paciente. O fornecimento liminar não depende de perícia judicial prévia.</tese>
+<parameter name="resultado">Provido — AI 5012759-17.2022.4.03.0000, 16/12/2022 ·  · Tema 793/STF, Tema 106/STJ, Tema 6/STF
+
+## Fornecimento de medicamento Evrysdi (risdiplam) para AME tipo III; tutela de urgência (1)
+- A obrigação de fornecer medicamento não incorporado ao SUS exige comprovação técnica de sua necessidade para o quadro clínico do paciente, à luz da medicina baseada em evidências. Sem essa prova, e diante de parecer contrário da CONITEC, não se reconhece a obrigação em tutela de urgência.</tese>
+<parameter name="resultado">Provido — AI 5014199-48.2022.4.03.0000, 16/12/2022 ·  · Tema 793/STF
+
+## Fornecimento de medicamento de alto custo; imprescindibilidade não comprovada; laudo médico insuficiente (1)
+- A prescrição médica isolada, sem comprovação de ineficácia de alternativas disponíveis no SUS e com parecer técnico em sentido contrário, não basta para impor o fornecimento de medicamento pelo Poder Público. A decisão deve observar a medicina baseada em evidências e as decisões do STF sobre a responsabilidade dos entes federados.</tese>
+<parameter name="resultado">Provido — AI 5010349-83.2022.4.03.0000, 16/12/2022 ·  · Tema 793/STF
+
+## Fornecimento de medicamento sem registro na Anvisa (cisteamina) em juízo de retratação (1)
+- Presentes os requisitos do Tema 500/STF, mantém-se a concessão judicial excepcional de medicamento sem registro na Anvisa. A comprovada eficácia, a ausência de equivalente terapêutico, a hipossuficiência e a autorização excepcional de importação pela Anvisa justificam a medida. — ApelRemNec 0008753-43.2013.4.03.6119, 02/12/2022 · Acórdão mantido · Tema 500/STF
+
+## Embargos de declaração rejeitados. Ressarcimento ao SUS por operadora de plano de saúde (1)
+- Embargos de declaração não servem para rediscutir o mérito ou alegar error in judicando. Não há vício quando o acórdão enfrenta expressamente os pontos suscitados, ainda que para fins de prequestionamento. — ApCiv 5002680-80.2020.4.03.6100, 02/12/2022 · Embargos rejeitados
+
+## Fornecimento de medicamento Firazyr (icatibanto); eficácia não comprovada e polo passivo (1)
+- A integração da União ao polo passivo é válida em demandas de saúde, conforme o Tema 793. O fornecimento de medicamento exige análise técnica da eficácia, com base em pareceres do e-NATJUS e em evidências científicas, não bastando laudo médico particular. — ApCiv 0000130-67.2016.4.03.6124, 02/12/2022 · Outro · Tema 793/STF
+
+## Fornecimento de medicamento de alto custo; efetividade não comprovada diante do quadro clínico (1)
+- O fornecimento de medicamento de alto custo exige comprovação técnica de imprescindibilidade e adequação ao quadro clínico do paciente, além de incapacidade financeira e registro na Anvisa. Sem essa prova, não se reconhece a obrigação em tutela de urgência. — AI 5015200-68.2022.4.03.0000, 02/12/2022 · Desprovido · Tema 793/STF, Tema 106/STJ, Tema 6/STF
+
+## Fornecimento de eritropoetina (alfapoetina) pelo SUS; ausência de hipossuficiência (1)
+- O fornecimento de medicamento não incorporado ao SUS exige laudo fundamentado, incapacidade financeira e registro na ANVISA. Não comprovada a hipossuficiência, o pedido não pode ser atendido. — ApCiv 5003441-90.2021.4.03.6128, 07/11/2022 · Desprovido · Tema 106/STJ
+
+## Embargos de declaração. Fornecimento de medicamento Myozyme. Manutenção da tutela antecipada (1)
+- Os embargos de declaração podem ser acolhidos para explicitar que o fornecimento do medicamento segue até a prolação de nova sentença, por força de decisão anterior em agravo de instrumento. O acolhimento se dá sem efeito modificativo. — ApelRemNec 5004327-18.2017.4.03.6100, 07/11/2022 · Embargos acolhidos
+
+## Fornecimento de medicamento fora da RENAME, brentuximabe vedotina, linfoma de Hodgkin refratário (1)
+- O fornecimento de medicamento não incorporado ao SUS é devido quando comprovada a necessidade por laudo médico fundamentado, a incapacidade financeira e o registro na Anvisa. A responsabilidade dos entes federativos é solidária e a tutela à saúde prevalece sobre o custo ao Poder Público.</tese>
+<parameter name="resultado">Desprovido — AI 5013343-21.2021.4.03.0000, 23/09/2022 ·  · Tema 106/STJ
+
+## Fornecimento de medicamento (Adcetris) com laudo médico e incapacidade financeira (1)
+- O fornecimento de medicamento, ainda que não incorporado ao SUS, é obrigação do Poder Público quando há laudo médico fundamentado sobre a imprescindibilidade e a ineficácia das alternativas do SUS, incapacidade financeira do paciente e registro na Anvisa. O direcionamento do cumprimento entre os entes da federação, quando todos compõem o polo passivo, fica para a fase de cumprimento.</tese>
+<parameter name="resultado">Desprovido — AI 5000209-87.2022.4.03.0000, 23/09/2022 ·  · Tema 793/STF, Tema 106/STJ
+
+## Fornecimento de medicamento de alto custo sem registro na ANVISA; imprescindibilidade não demonstrada (1)
+- O fornecimento de medicamento sem registro na ANVISA exige prova de imprescindibilidade, ineficácia dos fármacos do SUS e incapacidade financeira. Não havendo prova documental desses requisitos, e com dúvidas sobre o tratamento convencional, o pedido não é acolhido. — AI 5026801-08.2021.4.03.0000, 23/09/2022 · Desprovido · Tema 106/STJ, Tema 6/STF
+
+## Fornecimento de canabidiol a paciente hipossuficiente com Alzheimer e Parkinson (1)
+-  — ApelRemNec 5004767-64.2020.4.03.6114, 23/09/2022 ·  · Tema 106/STJ
+
+## Fornecimento de medicamento de alto custo a paciente hipossuficiente (1)
+- O fornecimento de medicamento é devido quando há laudo fundamentado de imprescindibilidade, incapacidade financeira e registro na Anvisa. Os limites orçamentários não afastam o direito à saúde, mas a necessidade do tratamento pode ser reavaliada na fase de cumprimento. — ApelRemNec 5004833-44.2020.4.03.6114, 23/09/2022 · Desprovido · Tema 106/STJ
+
+## Fornecimento de medicamento de alto custo por paciente hipossuficiente com laudo médico (1)
+- O fornecimento de medicamento é obrigação do Poder Público quando há laudo médico fundamentado sobre a imprescindibilidade e a ineficácia dos fármacos do SUS, incapacidade financeira do paciente e registro na Anvisa. Os limites orçamentários não afastam esse dever, e a perícia judicial pode ser feita no curso do processo. — AI 5020872-91.2021.4.03.0000, 23/09/2022 · Desprovido · Tema 106/STJ
+
+## Multa por falta de farmacêutico em dispensário de medicamentos (1)
+- Dispensário de medicamentos, em clínica ou pequena unidade hospitalar, não se sujeita à exigência de farmacêutico durante o funcionamento, conforme precedente do STJ sob o regime de recursos repetitivos. Apelação desprovida por decisão monocrática. — ApCiv 0006782-52.2018.4.03.6182, 04/08/2022 · Desprovido
+
+## Fornecimento de medicamento de alto custo (Soliris/eculizumabe) por paciente hipossuficiente com laudo pericial favorável (1)
+- O Poder Público deve fornecer medicamento registrado na Anvisa, não incorporado ao SUS, quando há laudo fundamentado, incapacidade financeira e ausência de alternativa terapêutica eficaz. Os limites orçamentários não afastam a tutela à saúde, mas a execução pode ser revista conforme fatos novos.</tese>
+<parameter name="resultado">Acórdão mantido — ApelRemNec 0002713-92.2015.4.03.6113, 22/07/2022 ·  · Tema 106/STJ
+
+## Fornecimento de medicamento Myozyme (alfaglicosidase); necessidade de perícia para avaliar eficácia (1)
+-  — ApelRemNec 5004327-18.2017.4.03.6100, 22/07/2022 · Outro · Tema 106/STJ
+
+## Fornecimento de medicamento de alto custo (alfaglicosidase) a paciente hipossuficiente com doença de Pompe (1)
+- Os entes públicos são solidariamente responsáveis pelo fornecimento de medicamento a paciente hipossuficiente, desde que comprovados laudo médico fundamentado, incapacidade financeira e registro na Anvisa. A ausência de perícia judicial não impõe anulação do processo quando o laudo médico particular é suficiente.</tese>
+<parameter name="resultado">Desprovido — ApCiv 5015444-35.2019.4.03.6100, 22/07/2022 ·  · Tema 793/STF, Tema 106/STJ

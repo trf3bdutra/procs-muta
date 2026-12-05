@@ -1,6 +1,6 @@
 # Ementário · Civil e consumidor
 
-Gerado do índice dos julgados do Relator (85 julgados, 76 assuntos). Teses resumidas pelo modelo a partir da ementa: conferir no inteiro teor antes de citar.
+Gerado do índice dos julgados do Relator (86 julgados, 77 assuntos). Teses resumidas pelo modelo a partir da ementa: conferir no inteiro teor antes de citar.
 
 ## Vícios de construção; prazo prescricional de pretensão indenizatória (4)
 - Não se aplica a decadência do CDC ou do Código Civil ao caso. A pretensão indenizatória por inadimplemento contratual sujeita-se a prazo prescricional de dez anos, contado da ciência do vício ou da recusa de reparação pelo responsável notificado. — AI 5013767-92.2023.4.03.0000, 15/09/2023 · Desprovido
@@ -266,3 +266,6 @@ Gerado do índice dos julgados do Relator (85 julgados, 76 assuntos). Teses resu
 
 ## Ação monitória sobre cédula de crédito bancário de pessoa jurídica; revisão por pandemia (1)
 - A pandemia não autoriza revisão contratual genérica e indiscriminada, por ser matéria tratada pelo legislador. Juros remuneratórios capitalizados são válidos quando expressamente pactuados. — ApCiv 5004700-06.2018.4.03.6103, 25/05/2023 · Desprovido
+
+## Extravio de SEDEX pelos Correios; responsabilidade objetiva e dano moral in re ipsa (1)
+-  — ApCiv 5008742-80.2018.4.03.6109, 07/11/2022 · 
