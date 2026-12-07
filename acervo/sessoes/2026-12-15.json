@@ -3,7 +3,7 @@
  "versao": 1,
  "nome": "15/12/2026",
  "date": "2026-12-15",
- "atualizadoEm": "2026-12-07T16:47:55.184Z",
+ "atualizadoEm": "2026-12-07T16:58:54.506Z",
  "itens": [
   {
    "cnj": "5007018-67.2024.4.03.6000",
@@ -24,7 +24,7 @@
    "ctl": {
     "midias": "Não se aplica",
     "editadoPor": "Claude",
-    "editadoEm": "2026-12-07T16:45:36.136Z",
+    "editadoEm": "2026-12-07T16:58:54.506Z",
     "cartao": {
      "notas": [],
      "pendencias": [
@@ -48,7 +48,7 @@
       }
      ],
      "tipoJ": "Apelação",
-     "obsGeral": "Sentença (ID 404532860) extinguiu por ilegitimidade ativa (limitação territorial), com custas e honorários no mínimo legal, suspensos pela gratuidade. Apelação do exequente (ID 404532861). Contrarrazões da União (ID 404532863)."
+     "obsGeral": "Sentença (ID 404532860) extinguiu por ilegitimidade ativa (limitação territorial), com custas e honorários no mínimo legal, suspensos pela gratuidade. Apelação do exequente (ID 404532861). Contrarrazões da União (ID 404532863). Preliminares — Apelação: sem preliminar; preparo dispensado (gratuidade deferida na sentença). Contrarrazões da União: \"preliminarmente\", limitação territorial (art. 16 da Lei 7.347/1985) e Tema 1.075 (matéria de mérito do recurso). Não alegam sindicato nem pedem honorários recursais."
     },
     "resJulg": "Proposta: dar provimento à apelação, com retorno à origem (grupo 1) · ref.: ApCiv 5001322-16 (14/11/2026)",
     "lote": {
@@ -77,13 +77,19 @@
    "ctl": {
     "midias": "Não se aplica",
     "editadoPor": "Claude",
-    "editadoEm": "2026-12-07T16:45:36.136Z",
+    "editadoEm": "2026-12-07T16:58:54.506Z",
     "cartao": {
      "tipoJ": "Apelação",
-     "obsGeral": "Sentença (ID 404072631) acolheu a ilegitimidade ativa e a ausência de título pelo acordo administrativo; custas e honorários de 10%. Apelação do exequente (ID 404072632), com pedido de gratuidade. Contrarrazões da FUNASA (ID 404072634): acordo comprovado por fichas financeiras e SIAPE.",
+     "obsGeral": "Sentença (ID 404072631) acolheu a ilegitimidade ativa e a ausência de título pelo acordo administrativo; custas e honorários de 10%. Apelação do exequente (ID 404072632), com pedido de gratuidade. Contrarrazões da FUNASA (ID 404072634): acordo comprovado por fichas financeiras e SIAPE. Preliminares — Apelação: pede o restabelecimento da gratuidade, revogada na sentença porque o exequente recolheu custas, ou o preparo ao final. Contrarrazões da FUNASA: limitação territorial e Tema 1.075; acordo como fundamento autônomo; menciona a afetação do Tema 1.433 sem pedir sobrestamento.",
      "pendencias": [
       {
        "desc": "[VALIDAR] gratuidade pedida na apelação e preparo",
+       "ok": false,
+       "em": "2026-12-07",
+       "por": "Claude · leitura dos autos"
+      },
+      {
+       "desc": "[VALIDAR] gratuidade revogada na sentença: preparo da apelação",
        "ok": false,
        "em": "2026-12-07",
        "por": "Claude · leitura dos autos"
@@ -117,7 +123,7 @@
    "ctl": {
     "cartao": {
      "tipoJ": "Apelação",
-     "obsGeral": "Sentença (ID 402924865) extinguiu por ilegitimidade ativa (limitação territorial), sem honorários. Apelação da exequente, pensionista (ID 402924866). Contrarrazões da União (ID 402924869).",
+     "obsGeral": "Sentença (ID 402924865) extinguiu por ilegitimidade ativa (limitação territorial), sem honorários. Apelação da exequente, pensionista (ID 402924866). Contrarrazões da União (ID 402924869). Preliminares — Apelação: sem preliminar; gratuidade deferida (despacho ID 402924862). Contrarrazões da União: limitação territorial e Tema 1.075; pedem honorários a favor da União (sentença sem honorários).",
      "pendencias": [
       {
        "desc": "Exequente pensionista",
@@ -134,7 +140,7 @@
      "autos": 0
     },
     "editadoPor": "Claude",
-    "editadoEm": "2026-12-07T16:45:36.136Z"
+    "editadoEm": "2026-12-07T16:58:54.506Z"
    }
   },
   {
@@ -156,7 +162,7 @@
    "ctl": {
     "cartao": {
      "tipoJ": "Apelação",
-     "obsGeral": "Sentença (ID 402966864) extinguiu por ilegitimidade ativa (limitação territorial; servidor falecido), sem honorários. Apelação dos sucessores (ID 402966865). Contrarrazões do INSS (ID 402966875, PDF sem texto, lido no PJe): limitação territorial do título e Temas 1.075 e 733/STF; pedem desprovimento, multa por litigância de má-fé (\"dívida paga\", Tema 550/STJ), subsidiariamente excesso de execução, e honorários recursais.",
+     "obsGeral": "Sentença (ID 402966864) extinguiu por ilegitimidade ativa (limitação territorial; servidor falecido), sem honorários. Apelação dos sucessores (ID 402966865). Contrarrazões do INSS (ID 402966875, PDF sem texto, lido no PJe): limitação territorial do título e Temas 1.075 e 733/STF; pedem desprovimento, multa por litigância de má-fé (\"dívida paga\", Tema 550/STJ), subsidiariamente excesso de execução, e honorários recursais. Preliminares — Apelação: \"preliminar\" só de preparo (gratuidade). Contrarrazões do INSS: \"preliminarmente\", ilegitimidade ativa (limitação territorial) e Tema 1.075; multa por má-fé; excesso de execução (subsidiário); honorários recursais.",
      "pendencias": [
       {
        "desc": "Sucessores do servidor no polo ativo",
@@ -175,6 +181,12 @@
        "ok": false,
        "em": "2026-12-07",
        "por": "Claude · leitura dos autos"
+      },
+      {
+       "desc": "[VALIDAR] gratuidade: não há decisão sobre ela nos autos extraídos",
+       "ok": false,
+       "em": "2026-12-07",
+       "por": "Claude · leitura dos autos"
       }
      ]
     },
@@ -185,7 +197,7 @@
      "autos": 0
     },
     "editadoPor": "Claude",
-    "editadoEm": "2026-12-07T16:47:55.184Z"
+    "editadoEm": "2026-12-07T16:58:54.506Z"
    }
   },
   {
@@ -207,7 +219,7 @@
    "ctl": {
     "cartao": {
      "tipoJ": "Apelação",
-     "obsGeral": "Sentença (ID 402967745) extinguiu por ilegitimidade ativa (limitação territorial), sem honorários; embargos de declaração rejeitados (ID 402967749). Apelação da exequente (ID 402967750). Contrarrazões da União (IDs 402967748 e 402967753).",
+     "obsGeral": "Sentença (ID 402967745) extinguiu por ilegitimidade ativa (limitação territorial), sem honorários; embargos de declaração rejeitados (ID 402967749). Apelação da exequente (ID 402967750). Contrarrazões da União (IDs 402967748 e 402967753). Preliminares — Apelação: sem preliminar; preparo recolhido (GRU ID 402967751); sustenta que a afetação do Tema 1.433 não justifica a extinção. Contrarrazões da União: limitação territorial e Tema 1.075; pedem honorários a favor da União.",
      "pendencias": []
     },
     "resJulg": "Proposta: dar provimento à apelação, com retorno à origem (grupo 1) · ref.: ApCiv 5001322-16 (14/11/2026)",
@@ -217,7 +229,7 @@
      "autos": 0
     },
     "editadoPor": "Claude",
-    "editadoEm": "2026-12-07T16:45:36.136Z"
+    "editadoEm": "2026-12-07T16:58:54.506Z"
    }
   },
   {
@@ -239,7 +251,7 @@
    "ctl": {
     "cartao": {
      "tipoJ": "Apelação",
-     "obsGeral": "Sentença (ID 407294606) extinguiu por ilegitimidade ativa (limitação territorial), com custas e honorários. Apelação do exequente (ID 407294607), advogado do SINDSPREV/RJ. Contrarrazões da União (ID 407294609) alegam a ação coletiva 0023278-37.1995.4.02.5101 do SINDSPREV/RJ.",
+     "obsGeral": "Sentença (ID 407294606) extinguiu por ilegitimidade ativa (limitação territorial), com custas e honorários. Apelação do exequente (ID 407294607), advogado do SINDSPREV/RJ. Contrarrazões da União (ID 407294609) alegam a ação coletiva 0023278-37.1995.4.02.5101 do SINDSPREV/RJ. Preliminares — Apelação: sem preliminar; gratuidade mantida na sentença. Contrarrazões da União: \"preliminarmente\", ilegitimidade ativa por existir ação coletiva do SINDSPREV/RJ (0023278-37.1995.4.02.5101); depois limitação territorial e Tema 1.075.",
      "pendencias": [
       {
        "desc": "[VALIDAR] ação coletiva 0023278-37.1995 do SINDSPREV/RJ: grupo 1 ou grupo 4",
@@ -249,6 +261,12 @@
       },
       {
        "desc": "Reformada a sentença: afastar a condenação em custas e honorários",
+       "ok": false,
+       "em": "2026-12-07",
+       "por": "Claude · leitura dos autos"
+      },
+      {
+       "desc": "Preliminar de ilegitimidade pela ação coletiva do sindicato: enfrentar no voto",
        "ok": false,
        "em": "2026-12-07",
        "por": "Claude · leitura dos autos"
@@ -262,7 +280,7 @@
      "autos": 0
     },
     "editadoPor": "Claude",
-    "editadoEm": "2026-12-07T16:45:36.136Z"
+    "editadoEm": "2026-12-07T16:58:54.506Z"
    }
   },
   {
@@ -284,7 +302,7 @@
    "ctl": {
     "midias": "Não se aplica",
     "editadoPor": "Claude",
-    "editadoEm": "2026-12-07T16:45:36.136Z",
+    "editadoEm": "2026-12-07T16:58:54.506Z",
     "historicoDesignacoes": [
      {
       "em": "2026-11-23T21:04:50.377Z",
@@ -300,7 +318,7 @@
     ],
     "cartao": {
      "tipoJ": "Apelação",
-     "obsGeral": "Sentença (ID 403138679) extinguiu por falta de título: ingresso na Polícia Federal em 2003 e absorção do reajuste pela reestruturação (Tema 549/STJ); honorários de 10%; gratuidade indeferida. Apelação do exequente (ID 403138680). Contrarrazões da União (ID 403138734).",
+     "obsGeral": "Sentença (ID 403138679) extinguiu por falta de título: ingresso na Polícia Federal em 2003 e absorção do reajuste pela reestruturação (Tema 549/STJ); honorários de 10%; gratuidade indeferida. Apelação do exequente (ID 403138680). Contrarrazões da União (ID 403138734). Preliminares — Apelação: \"preliminar\" só de preparo (recolhido; gratuidade indeferida na sentença). Contrarrazões da União: sem preliminar; pedem majoração dos honorários (art. 85, § 11).",
      "pendencias": [
       {
        "desc": "Assunto autuado como \"Abono pecuniário\" está errado: é 28,86%",
@@ -343,7 +361,7 @@
    "ctl": {
     "cartao": {
      "tipoJ": "Apelação",
-     "obsGeral": "Sentença (ID 366441412) extinguiu (art. 485, IV, do CPC) por falta de comprovação de residência em MS, sem honorários; embargos de declaração rejeitados (ID 366441416). Apelação da exequente, pensionista (ID 366441417). Contrarrazões da União (IDs 366441415 e 366441419).",
+     "obsGeral": "Sentença (ID 366441412) extinguiu (art. 485, IV, do CPC) por falta de comprovação de residência em MS, sem honorários; embargos de declaração rejeitados (ID 366441416). Apelação da exequente, pensionista (ID 366441417). Contrarrazões da União (IDs 366441415 e 366441419). Preliminares — Apelação: pede gratuidade, alegando deferimento tácito (o pedido da inicial não foi apreciado) e conhecimento sem preparo. Contrarrazões da União: limitação territorial e Tema 1.075. Parecer do MPF (ID 371195346): desprovimento.",
      "pendencias": [
       {
        "desc": "Triagem de 27/11/2026: Apreciar a gratuidade (tácita ou pedida no recurso) como questão preliminar do voto.",
@@ -362,6 +380,12 @@
        "ok": false,
        "em": "2026-12-07",
        "por": "Claude · leitura dos autos"
+      },
+      {
+       "desc": "Gratuidade não apreciada na origem: enfrentar antes do mérito (preparo)",
+       "ok": false,
+       "em": "2026-12-07",
+       "por": "Claude · leitura dos autos"
       }
      ]
     },
@@ -372,7 +396,7 @@
      "autos": 0
     },
     "editadoPor": "Claude",
-    "editadoEm": "2026-12-07T16:45:36.136Z"
+    "editadoEm": "2026-12-07T16:58:54.506Z"
    }
   },
   {
@@ -394,7 +418,7 @@
    "ctl": {
     "cartao": {
      "tipoJ": "Apelação",
-     "obsGeral": "Sentença acolheu as impugnações: ilegitimidade passiva da União e do BACEN e ilegitimidade ativa; gratuidade deferida; honorários de 10% suspensos. Apelação só do BACEN, para revogar a gratuidade. Contrarrazões do exequente. O exequente não apelou.",
+     "obsGeral": "Sentença acolheu as impugnações: ilegitimidade passiva da União e do BACEN e ilegitimidade ativa; gratuidade deferida; honorários de 10% suspensos. Apelação só do BACEN, para revogar a gratuidade. Contrarrazões do exequente. O exequente não apelou. Preliminares — Apelação do BACEN: sem preliminar; só o mérito da gratuidade. Contrarrazões do exequente: sem preliminar contra o recurso.",
      "pendencias": []
     },
     "resJulg": "Proposta: negar provimento à apelação do BACEN: gratuidade mantida (Tema 1.178/STJ e ADC 80) (grupo 5) · ref.: minutas de 07/12 (5006631-52, 5006849-80, 5007255-04)",
@@ -404,7 +428,7 @@
      "autos": 0
     },
     "editadoPor": "Claude",
-    "editadoEm": "2026-12-07T16:45:36.136Z"
+    "editadoEm": "2026-12-07T16:58:54.506Z"
    }
   },
   {
@@ -426,7 +450,7 @@
    "ctl": {
     "cartao": {
      "tipoJ": "Apelação",
-     "obsGeral": "Sentença acolheu as impugnações: ilegitimidade passiva da União e do BACEN e ilegitimidade ativa; gratuidade deferida; honorários de 10% suspensos. Apelação só do BACEN, para revogar a gratuidade. Contrarrazões do exequente. O exequente não apelou.",
+     "obsGeral": "Sentença acolheu as impugnações: ilegitimidade passiva da União e do BACEN e ilegitimidade ativa; gratuidade deferida; honorários de 10% suspensos. Apelação só do BACEN, para revogar a gratuidade. Contrarrazões do exequente. O exequente não apelou. Preliminares — Apelação do BACEN: sem preliminar; só o mérito da gratuidade. Contrarrazões do exequente: sem preliminar contra o recurso.",
      "pendencias": []
     },
     "resJulg": "Proposta: negar provimento à apelação do BACEN: gratuidade mantida (Tema 1.178/STJ e ADC 80) (grupo 5) · ref.: minutas de 07/12 (5006631-52, 5006849-80, 5007255-04)",
@@ -436,7 +460,7 @@
      "autos": 0
     },
     "editadoPor": "Claude",
-    "editadoEm": "2026-12-07T16:45:36.136Z"
+    "editadoEm": "2026-12-07T16:58:54.506Z"
    }
   },
   {
@@ -458,7 +482,7 @@
    "ctl": {
     "cartao": {
      "tipoJ": "Apelação",
-     "obsGeral": "Sentença acolheu as impugnações: ilegitimidade passiva da União e do BACEN e ilegitimidade ativa; gratuidade deferida; honorários de 10% suspensos. Apelação só do BACEN, para revogar a gratuidade. Contrarrazões do exequente. O exequente não apelou.",
+     "obsGeral": "Sentença acolheu as impugnações: ilegitimidade passiva da União e do BACEN e ilegitimidade ativa; gratuidade deferida; honorários de 10% suspensos. Apelação só do BACEN, para revogar a gratuidade. Contrarrazões do exequente. O exequente não apelou. Preliminares — Apelação do BACEN: sem preliminar; só o mérito da gratuidade. Contrarrazões do exequente: sem preliminar contra o recurso.",
      "pendencias": []
     },
     "resJulg": "Proposta: negar provimento à apelação do BACEN: gratuidade mantida (Tema 1.178/STJ e ADC 80) (grupo 5) · ref.: minutas de 07/12 (5006631-52, 5006849-80, 5007255-04)",
@@ -468,7 +492,7 @@
      "autos": 0
     },
     "editadoPor": "Claude",
-    "editadoEm": "2026-12-07T16:45:36.136Z"
+    "editadoEm": "2026-12-07T16:58:54.506Z"
    }
   },
   {
@@ -490,7 +514,7 @@
    "ctl": {
     "cartao": {
      "tipoJ": "Apelação",
-     "obsGeral": "Sentença acolheu as impugnações: ilegitimidade passiva da União e do BACEN e ilegitimidade ativa; gratuidade deferida; honorários de 10% suspensos. Apelação só do BACEN, para revogar a gratuidade. Contrarrazões do exequente. O exequente não apelou.",
+     "obsGeral": "Sentença acolheu as impugnações: ilegitimidade passiva da União e do BACEN e ilegitimidade ativa; gratuidade deferida; honorários de 10% suspensos. Apelação só do BACEN, para revogar a gratuidade. Contrarrazões do exequente. O exequente não apelou. Preliminares — Apelação do BACEN: sem preliminar; só o mérito da gratuidade. Contrarrazões do exequente: sem preliminar contra o recurso.",
      "pendencias": []
     },
     "resJulg": "Proposta: negar provimento à apelação do BACEN: gratuidade mantida (Tema 1.178/STJ e ADC 80) (grupo 5) · ref.: minutas de 07/12 (5006631-52, 5006849-80, 5007255-04)",
@@ -500,7 +524,7 @@
      "autos": 0
     },
     "editadoPor": "Claude",
-    "editadoEm": "2026-12-07T16:45:36.136Z"
+    "editadoEm": "2026-12-07T16:58:54.506Z"
    }
   },
   {
@@ -522,7 +546,7 @@
    "ctl": {
     "cartao": {
      "tipoJ": "Apelação",
-     "obsGeral": "Sentença (ID 392611940) homologou a desistência e fixou honorários de 10%, suspensos pela gratuidade. Apelação do exequente (ID 392611941): afastar os honorários, porque a desistência (ID 392611827, 14/03/2025) antecedeu a impugnação do BACEN (ID 392611828, 19/03/2025); subsidiariamente, equidade. Contrarrazões do BACEN (ID 392611943).",
+     "obsGeral": "Sentença (ID 392611940) homologou a desistência e fixou honorários de 10%, suspensos pela gratuidade. Apelação do exequente (ID 392611941): afastar os honorários, porque a desistência (ID 392611827, 14/03/2025) antecedeu a impugnação do BACEN (ID 392611828, 19/03/2025); subsidiariamente, equidade. Contrarrazões do BACEN (ID 392611943). Preliminares — Apelação: sem preliminar; gratuidade deferida. Contrarrazões do BACEN: sem preliminar; pedem a manutenção da sentença.",
      "pendencias": [
       {
        "desc": "[VALIDAR] data da intimação do BACEN para impugnar",
@@ -539,7 +563,7 @@
      "autos": 0
     },
     "editadoPor": "Claude",
-    "editadoEm": "2026-12-07T16:45:36.136Z"
+    "editadoEm": "2026-12-07T16:58:54.506Z"
    }
   },
   {
@@ -561,7 +585,7 @@
    "ctl": {
     "cartao": {
      "tipoJ": "Apelação",
-     "obsGeral": "Sentença acolheu as impugnações: ilegitimidade passiva da União e do BACEN e ilegitimidade ativa; gratuidade deferida; honorários de 10% suspensos. Apelação só do BACEN, para revogar a gratuidade. Contrarrazões do exequente. O exequente não apelou.",
+     "obsGeral": "Sentença acolheu as impugnações: ilegitimidade passiva da União e do BACEN e ilegitimidade ativa; gratuidade deferida; honorários de 10% suspensos. Apelação só do BACEN, para revogar a gratuidade. Contrarrazões do exequente. O exequente não apelou. Preliminares — Apelação do BACEN: sem preliminar; só o mérito da gratuidade. Contrarrazões do exequente: sem preliminar contra o recurso.",
      "pendencias": []
     },
     "resJulg": "Proposta: negar provimento à apelação do BACEN: gratuidade mantida (Tema 1.178/STJ e ADC 80) (grupo 5) · ref.: minutas de 07/12 (5006631-52, 5006849-80, 5007255-04)",
@@ -571,7 +595,7 @@
      "autos": 0
     },
     "editadoPor": "Claude",
-    "editadoEm": "2026-12-07T16:45:36.136Z"
+    "editadoEm": "2026-12-07T16:58:54.506Z"
    }
   },
   {
@@ -593,7 +617,7 @@
    "ctl": {
     "cartao": {
      "tipoJ": "Apelação",
-     "obsGeral": "Sentença acolheu as impugnações: ilegitimidade passiva da União e do BACEN e ilegitimidade ativa; gratuidade deferida; honorários de 10% suspensos. Apelação só do BACEN, para revogar a gratuidade. Contrarrazões do exequente. O exequente não apelou.",
+     "obsGeral": "Sentença acolheu as impugnações: ilegitimidade passiva da União e do BACEN e ilegitimidade ativa; gratuidade deferida; honorários de 10% suspensos. Apelação só do BACEN, para revogar a gratuidade. Contrarrazões do exequente. O exequente não apelou. Preliminares — Apelação do BACEN: sem preliminar; só o mérito da gratuidade. Contrarrazões do exequente: sem preliminar contra o recurso.",
      "pendencias": []
     },
     "resJulg": "Proposta: negar provimento à apelação do BACEN: gratuidade mantida (Tema 1.178/STJ e ADC 80) (grupo 5) · ref.: minutas de 07/12 (5006631-52, 5006849-80, 5007255-04)",
@@ -603,7 +627,7 @@
      "autos": 0
     },
     "editadoPor": "Claude",
-    "editadoEm": "2026-12-07T16:45:36.136Z"
+    "editadoEm": "2026-12-07T16:58:54.506Z"
    }
   },
   {
@@ -625,7 +649,7 @@
    "ctl": {
     "cartao": {
      "tipoJ": "Apelação",
-     "obsGeral": "Sentença acolheu as impugnações: ilegitimidade passiva da União e do BACEN e ilegitimidade ativa; gratuidade deferida; honorários de 10% suspensos. Apelação só do BACEN, para revogar a gratuidade. Contrarrazões do exequente. O exequente não apelou.",
+     "obsGeral": "Sentença acolheu as impugnações: ilegitimidade passiva da União e do BACEN e ilegitimidade ativa; gratuidade deferida; honorários de 10% suspensos. Apelação só do BACEN, para revogar a gratuidade. Contrarrazões do exequente. O exequente não apelou. Preliminares — Apelação do BACEN: sem preliminar; só o mérito da gratuidade. Contrarrazões do exequente: sem preliminar contra o recurso.",
      "pendencias": []
     },
     "resJulg": "Proposta: negar provimento à apelação do BACEN: gratuidade mantida (Tema 1.178/STJ e ADC 80) (grupo 5) · ref.: minutas de 07/12 (5006631-52, 5006849-80, 5007255-04)",
@@ -635,7 +659,7 @@
      "autos": 0
     },
     "editadoPor": "Claude",
-    "editadoEm": "2026-12-07T16:45:36.136Z"
+    "editadoEm": "2026-12-07T16:58:54.506Z"
    }
   },
   {
@@ -657,7 +681,7 @@
    "ctl": {
     "cartao": {
      "tipoJ": "Apelação",
-     "obsGeral": "Sentença acolheu as impugnações: ilegitimidade passiva da União e do BACEN e ilegitimidade ativa; gratuidade deferida; honorários de 10% suspensos. Apelação só do BACEN, para revogar a gratuidade. Contrarrazões do exequente. O exequente não apelou.",
+     "obsGeral": "Sentença acolheu as impugnações: ilegitimidade passiva da União e do BACEN e ilegitimidade ativa; gratuidade deferida; honorários de 10% suspensos. Apelação só do BACEN, para revogar a gratuidade. Contrarrazões do exequente. O exequente não apelou. Preliminares — Apelação do BACEN: sem preliminar; só o mérito da gratuidade. Contrarrazões do exequente: sem preliminar contra o recurso.",
      "pendencias": []
     },
     "resJulg": "Proposta: negar provimento à apelação do BACEN: gratuidade mantida (Tema 1.178/STJ e ADC 80) (grupo 5) · ref.: minutas de 07/12 (5006631-52, 5006849-80, 5007255-04)",
@@ -667,7 +691,7 @@
      "autos": 0
     },
     "editadoPor": "Claude",
-    "editadoEm": "2026-12-07T16:45:36.136Z"
+    "editadoEm": "2026-12-07T16:58:54.506Z"
    }
   },
   {
@@ -689,7 +713,7 @@
    "ctl": {
     "cartao": {
      "tipoJ": "Apelação",
-     "obsGeral": "Sentença acolheu as impugnações: ilegitimidade passiva da União e do BACEN e ilegitimidade ativa; gratuidade deferida; honorários de 10% suspensos. Apelação só do BACEN, para revogar a gratuidade. Contrarrazões do exequente. O exequente não apelou.",
+     "obsGeral": "Sentença acolheu as impugnações: ilegitimidade passiva da União e do BACEN e ilegitimidade ativa; gratuidade deferida; honorários de 10% suspensos. Apelação só do BACEN, para revogar a gratuidade. Contrarrazões do exequente. O exequente não apelou. Preliminares — Apelação do BACEN: sem preliminar; só o mérito da gratuidade. Contrarrazões do exequente: sem preliminar contra o recurso.",
      "pendencias": []
     },
     "resJulg": "Proposta: negar provimento à apelação do BACEN: gratuidade mantida (Tema 1.178/STJ e ADC 80) (grupo 5) · ref.: minutas de 07/12 (5006631-52, 5006849-80, 5007255-04)",
@@ -699,7 +723,7 @@
      "autos": 0
     },
     "editadoPor": "Claude",
-    "editadoEm": "2026-12-07T16:45:36.136Z"
+    "editadoEm": "2026-12-07T16:58:54.506Z"
    }
   },
   {
@@ -721,7 +745,7 @@
    "ctl": {
     "cartao": {
      "tipoJ": "Apelação",
-     "obsGeral": "Sentença (ID 362807334) indeferiu a inicial: ilegitimidade passiva da União e do BACEN; sem honorários. Apelação da exequente (ID 362807335), com pedido de gratuidade. Contrarrazões da União (ID 362807337) e do BACEN (ID 362807338).",
+     "obsGeral": "Sentença (ID 362807334) indeferiu a inicial: ilegitimidade passiva da União e do BACEN; sem honorários. Apelação da exequente (ID 362807335), com pedido de gratuidade. Contrarrazões da União (ID 362807337) e do BACEN (ID 362807338). Preliminares — Apelação: preliminar de nulidade por decisão-surpresa (art. 10 do CPC: inicial indeferida sem ouvir a exequente); pede gratuidade. Contrarrazões do BACEN: deserção (gratuidade não concedida), litispendência com o processo 0009083-60.2000.4.01.3400, prescrição e coisa julgada. Contrarrazões da União: ilegitimidade passiva e honorários. MPF: sem interesse.",
      "pendencias": [
       {
        "desc": "Triagem de 27/11/2026: Apreciar a gratuidade pedida na apelação (artigo 99, § 7º, do CPC), como preliminar do voto.",
@@ -731,6 +755,12 @@
       },
       {
        "desc": "[VALIDAR] gratuidade pedida na apelação",
+       "ok": false,
+       "em": "2026-12-07",
+       "por": "Claude · leitura dos autos"
+      },
+      {
+       "desc": "Preliminares: nulidade (art. 10 do CPC), deserção/gratuidade e litispendência",
        "ok": false,
        "em": "2026-12-07",
        "por": "Claude · leitura dos autos"
@@ -744,7 +774,7 @@
      "autos": 0
     },
     "editadoPor": "Claude",
-    "editadoEm": "2026-12-07T16:45:36.136Z"
+    "editadoEm": "2026-12-07T16:58:54.506Z"
    }
   },
   {
@@ -766,7 +796,7 @@
    "ctl": {
     "cartao": {
      "tipoJ": "Apelação",
-     "obsGeral": "Sentença (ID 364731558) extinguiu só pelo acordo administrativo (fichas IDs 453451526 e 453451527), sem honorários. Apelação do exequente (ID 364731559), advogado do SINDSPREV/RJ, trata só da limitação territorial. Contrarrazões da União (ID 364731561): dialeticidade e acordo.",
+     "obsGeral": "Sentença (ID 364731558) extinguiu só pelo acordo administrativo (fichas IDs 453451526 e 453451527), sem honorários. Apelação do exequente (ID 364731559), advogado do SINDSPREV/RJ, trata só da limitação territorial. Contrarrazões da União (ID 364731561): dialeticidade e acordo. Preliminares — Apelação: sem preliminar; preparo dispensado. Contrarrazões da União: preliminar de não conhecimento (razões dissociadas); no mérito, acordo. Parecer do MPF (ID 371195446): não conhecimento e, se conhecido, desprovimento.",
      "pendencias": []
     },
     "resJulg": "Proposta: não conhecer da apelação: razões dissociadas (grupo 7) · ref.: minutas de 07/12 (5007033-36, 5008343-77, 5008465-90)",
@@ -776,7 +806,7 @@
      "autos": 0
     },
     "editadoPor": "Claude",
-    "editadoEm": "2026-12-07T16:45:36.136Z"
+    "editadoEm": "2026-12-07T16:58:54.506Z"
    }
   },
   {
@@ -798,10 +828,16 @@
    "ctl": {
     "cartao": {
      "tipoJ": "Apelação",
-     "obsGeral": "Sentença (ID 392472172) afastou a limitação territorial e extinguiu pelo acordo administrativo (fichas financeiras e SIAPE); honorários de 10% suspensos. Apelação da exequente (ID 392472173): nulidade por violação ao artigo 1.037, II, do CPC (Tema 1.433/STJ) e mérito. Contrarrazões da União (ID 392472176): acordo, prescrição e litigância de má-fé.",
+     "obsGeral": "Sentença (ID 392472172) afastou a limitação territorial e extinguiu pelo acordo administrativo (fichas financeiras e SIAPE); honorários de 10% suspensos. Apelação da exequente (ID 392472173): nulidade por violação ao artigo 1.037, II, do CPC (Tema 1.433/STJ) e mérito. Contrarrazões da União (ID 392472176): acordo, prescrição e litigância de má-fé. Preliminares — Apelação: preliminar de nulidade (error in procedendo: o art. 1.037, II, do CPC exigiria suspensão, não extinção, pelo Tema 1.433). Contrarrazões da União: pelo art. 1.009, § 1º, do CPC, pedem que se reexamine a limitação territorial rejeitada na sentença; acordo (Tema 1.102); majoração dos honorários.",
      "pendencias": [
       {
        "desc": "Contrarrazões pedem multa por litigância de má-fé",
+       "ok": false,
+       "em": "2026-12-07",
+       "por": "Claude · leitura dos autos"
+      },
+      {
+       "desc": "Preliminares: nulidade por falta de sobrestamento (Tema 1.433) e limitação territorial devolvida nas contrarrazões",
        "ok": false,
        "em": "2026-12-07",
        "por": "Claude · leitura dos autos"
@@ -815,7 +851,7 @@
      "autos": 0
     },
     "editadoPor": "Claude",
-    "editadoEm": "2026-12-07T16:45:36.136Z"
+    "editadoEm": "2026-12-07T16:58:54.506Z"
    }
   },
   {
@@ -837,7 +873,7 @@
    "ctl": {
     "cartao": {
      "tipoJ": "Apelação",
-     "obsGeral": "Sentença (ID 363341492) extinguiu (art. 485, IV, do CPC) porque a exequente não reside em MS; gratuidade deferida; sem honorários. Apelação (ID 363341493). Contrarrazões da União (ID 363341495).",
+     "obsGeral": "Sentença (ID 363341492) extinguiu (art. 485, IV, do CPC) porque a exequente não reside em MS; gratuidade deferida; sem honorários. Apelação (ID 363341493). Contrarrazões da União (ID 363341495). Preliminares — Apelação: sem preliminar; gratuidade deferida na sentença. Contrarrazões da União: limitação territorial e Tema 1.075; pedem honorários a favor da União. MPF: sem interesse.",
      "pendencias": [
       {
        "desc": "[VALIDAR] classe ApRemNec: a sentença é contra a exequente, não há remessa",
@@ -854,7 +890,7 @@
      "autos": 0
     },
     "editadoPor": "Claude",
-    "editadoEm": "2026-12-07T16:45:36.136Z"
+    "editadoEm": "2026-12-07T16:58:54.506Z"
    }
   },
   {
@@ -876,13 +912,19 @@
    "ctl": {
     "cartao": {
      "tipoJ": "Apelação",
-     "obsGeral": "Sentença (ID 391302877) extinguiu por ilegitimidade ativa (limitação territorial), sem honorários. Apelação (ID 391302878). Contrarrazões da União (ID 391303883).",
+     "obsGeral": "Sentença (ID 391302877) extinguiu por ilegitimidade ativa (limitação territorial), sem honorários. Apelação (ID 391302878). Contrarrazões da União (ID 391303883). Preliminares — Apelação: alega nulidade da sentença (no fundo, a limitação territorial); pede julgamento imediato do mérito (causa madura, art. 1.013, § 3º) e, ao menos, a suspensão pelo Tema 1.433; preparo recolhido (GRU). Contrarrazões da União: limitação territorial e Tema 1.075; pedem honorários a favor da União.",
      "pendencias": [
       {
        "desc": "Triagem de 27/11/2026: Conferir no PJe o comprovante do preparo (ID 391302879, imagem) e decidir o critério da GRU paga após 03/04/2026.",
        "ok": false,
        "em": "2026-11-27",
        "por": "Bruno · triagem (autos)"
+      },
+      {
+       "desc": "Pedidos de julgamento imediato do mérito (art. 1.013, § 3º) e de suspensão (Tema 1.433): enfrentar no voto",
+       "ok": false,
+       "em": "2026-12-07",
+       "por": "Claude · leitura dos autos"
       }
      ]
     },
@@ -893,7 +935,7 @@
      "autos": 0
     },
     "editadoPor": "Claude",
-    "editadoEm": "2026-12-07T16:45:36.136Z"
+    "editadoEm": "2026-12-07T16:58:54.506Z"
    }
   },
   {
@@ -915,7 +957,7 @@
    "ctl": {
     "cartao": {
      "tipoJ": "Apelação",
-     "obsGeral": "Sentença (ID 393949389) extinguiu por ilegitimidade ativa (limitação territorial); gratuidade deferida; sem honorários. Apelação dos herdeiros (ID 393949390). Contrarrazões da União (ID 393949392).",
+     "obsGeral": "Sentença (ID 393949389) extinguiu por ilegitimidade ativa (limitação territorial); gratuidade deferida; sem honorários. Apelação dos herdeiros (ID 393949390). Contrarrazões da União (ID 393949392). Preliminares — Apelação: sem preliminar; gratuidade deferida na sentença. Contrarrazões da União: limitação territorial e Tema 1.075; pedem honorários a favor da União.",
      "pendencias": [
       {
        "desc": "Herdeiros do servidor no polo ativo",
@@ -932,7 +974,7 @@
      "autos": 0
     },
     "editadoPor": "Claude",
-    "editadoEm": "2026-12-07T16:45:36.136Z"
+    "editadoEm": "2026-12-07T16:58:54.506Z"
    }
   },
   {
@@ -954,8 +996,15 @@
    "ctl": {
     "cartao": {
      "tipoJ": "Apelação",
-     "obsGeral": "Sentença (ID 365641473) extinguiu pelo acordo administrativo; custas e honorários. Apelação da exequente (ID 365641474): nega o acordo. Contrarrazões (ID 365641476): fichas financeiras com pagamentos de 1999 a 2006.",
-     "pendencias": []
+     "obsGeral": "Sentença (ID 365641473) extinguiu pelo acordo administrativo; custas e honorários. Apelação da exequente (ID 365641474): nega o acordo. Contrarrazões (ID 365641476): fichas financeiras com pagamentos de 1999 a 2006. Preliminares — Apelação: sem preliminar; gratuidade deferida. Contrarrazões da FUNASA: \"preliminarmente\", ilegitimidade ativa (limitação territorial, não decidida na sentença); excesso de execução (subsidiário); honorários recursais. Parecer do MPF (ID 371251496): desprovimento.",
+     "pendencias": [
+      {
+       "desc": "Limitação territorial suscitada só nas contrarrazões: enfrentar no voto",
+       "ok": false,
+       "em": "2026-12-07",
+       "por": "Claude · leitura dos autos"
+      }
+     ]
     },
     "resJulg": "Proposta: negar provimento à apelação: acordo administrativo (Temas 550 e 1.102/STJ) (grupo 3) · ref.: ApCiv 5005972-43 (14/11/2026)",
     "lote": {
@@ -964,7 +1013,7 @@
      "autos": 0
     },
     "editadoPor": "Claude",
-    "editadoEm": "2026-12-07T16:45:36.136Z",
+    "editadoEm": "2026-12-07T16:58:54.506Z",
     "historicoDesignacoes": [
      {
       "em": "2026-12-01T05:15:44.074Z",
