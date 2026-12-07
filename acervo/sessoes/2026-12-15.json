@@ -3,7 +3,7 @@
  "versao": 1,
  "nome": "15/12/2026",
  "date": "2026-12-15",
- "atualizadoEm": "2026-12-07T16:58:54.506Z",
+ "atualizadoEm": "2026-12-07T23:47:38.309Z",
  "itens": [
   {
    "cnj": "5007018-67.2024.4.03.6000",
@@ -45,6 +45,12 @@
        "ok": false,
        "em": "2026-12-07",
        "por": "Claude · leitura dos autos"
+      },
+      {
+       "desc": "[VALIDAR] vínculo com o SINDSPREV/RJ: se a União alegou a ação coletiva 0023278-37.1995, o caso é do grupo 4",
+       "ok": false,
+       "em": "2026-12-07",
+       "por": "Index · lote 1512-2886"
       }
      ],
      "tipoJ": "Apelação",
@@ -93,6 +99,12 @@
        "ok": false,
        "em": "2026-12-07",
        "por": "Claude · leitura dos autos"
+      },
+      {
+       "desc": "[VALIDAR] gratuidade pedida na apelação × custas recolhidas: conferir preparo",
+       "ok": false,
+       "em": "2026-12-07",
+       "por": "Index · lote 1512-2886"
       }
      ]
     },
@@ -130,6 +142,12 @@
        "ok": false,
        "em": "2026-12-07",
        "por": "Claude · leitura dos autos"
+      },
+      {
+       "desc": "[VALIDAR] contrarrazões alegam acordo: módulo TRANS se só nas contrarrazões",
+       "ok": false,
+       "em": "2026-12-07",
+       "por": "Index · lote 1512-2886"
       }
      ]
     },
@@ -187,6 +205,24 @@
        "ok": false,
        "em": "2026-12-07",
        "por": "Claude · leitura dos autos"
+      },
+      {
+       "desc": "[VALIDAR] herdeiros/sucessores no polo? (módulo PENS/SUC)",
+       "ok": false,
+       "em": "2026-12-07",
+       "por": "Index · lote 1512-2886"
+      },
+      {
+       "desc": "[VALIDAR] peça sem texto extraído: ID 402966875",
+       "ok": false,
+       "em": "2026-12-07",
+       "por": "Index · lote 1512-2886"
+      },
+      {
+       "desc": "[PRONTIDÃO] peça central sem texto extraído: ID 402966875 (contrarrazões)",
+       "ok": false,
+       "em": "2026-12-07",
+       "por": "Index · lote 1512-2886"
       }
      ]
     },
@@ -220,7 +256,14 @@
     "cartao": {
      "tipoJ": "Apelação",
      "obsGeral": "Sentença (ID 402967745) extinguiu por ilegitimidade ativa (limitação territorial), sem honorários; embargos de declaração rejeitados (ID 402967749). Apelação da exequente (ID 402967750). Contrarrazões da União (IDs 402967748 e 402967753). Preliminares — Apelação: sem preliminar; preparo recolhido (GRU ID 402967751); sustenta que a afetação do Tema 1.433 não justifica a extinção. Contrarrazões da União: limitação territorial e Tema 1.075; pedem honorários a favor da União.",
-     "pendencias": []
+     "pendencias": [
+      {
+       "desc": "[VALIDAR] GRU com a apelação (ID 402967751): conferir preparo",
+       "ok": false,
+       "em": "2026-12-07",
+       "por": "Index · lote 1512-2886"
+      }
+     ]
     },
     "resJulg": "Proposta: dar provimento à apelação, com retorno à origem (grupo 1) · ref.: ApCiv 5001322-16 (14/11/2026)",
     "lote": {
@@ -270,6 +313,12 @@
        "ok": false,
        "em": "2026-12-07",
        "por": "Claude · leitura dos autos"
+      },
+      {
+       "desc": "[VALIDAR] contrarrazões citam sindicato e litispendência: módulos SIND/LITISP (grupo 4?)",
+       "ok": false,
+       "em": "2026-12-07",
+       "por": "Index · lote 1512-2886"
       }
      ]
     },
@@ -331,6 +380,30 @@
        "ok": false,
        "em": "2026-12-07",
        "por": "Claude · leitura dos autos"
+      },
+      {
+       "desc": "[VALIDAR] tese de absorção por reestruturação de carreira: sem modelo direto",
+       "ok": false,
+       "em": "2026-12-07",
+       "por": "Index · lote 1512-2886"
+      },
+      {
+       "desc": "[PRONTIDÃO · conferir] memoriais da União após a pauta (ID 414621639, 26/11/2026): exequente fora do universo subjetivo do título",
+       "ok": false,
+       "em": "2026-12-07",
+       "por": "Index · lote 1512-2886"
+      },
+      {
+       "desc": "[PRONTIDÃO · conferir] memoriais da União após a pauta (ID 414621639, 26/11/2026): exequente fora do universo subjetivo do título",
+       "ok": false,
+       "em": "2026-12-07",
+       "por": "Index · lote 1512-2886"
+      },
+      {
+       "desc": "[PRONTIDÃO · conferir] memoriais após a pauta (União, ID 414621639): não impedem o julgamento",
+       "ok": false,
+       "em": "2026-12-07",
+       "por": "Index · lote 1512-2886"
       }
      ]
     },
@@ -386,6 +459,12 @@
        "ok": false,
        "em": "2026-12-07",
        "por": "Claude · leitura dos autos"
+      },
+      {
+       "desc": "[VALIDAR] fundamento da sentença ID 366441412 (lotação fora de MS?)",
+       "ok": false,
+       "em": "2026-12-07",
+       "por": "Index · lote 1512-2886"
       }
      ]
     },
@@ -419,7 +498,14 @@
     "cartao": {
      "tipoJ": "Apelação",
      "obsGeral": "Sentença acolheu as impugnações: ilegitimidade passiva da União e do BACEN e ilegitimidade ativa; gratuidade deferida; honorários de 10% suspensos. Apelação só do BACEN, para revogar a gratuidade. Contrarrazões do exequente. O exequente não apelou. Preliminares — Apelação do BACEN: sem preliminar; só o mérito da gratuidade. Contrarrazões do exequente: sem preliminar contra o recurso.",
-     "pendencias": []
+     "pendencias": [
+      {
+       "desc": "[VALIDAR] honorários da sentença e gratuidade: módulos H-331/GRAT",
+       "ok": false,
+       "em": "2026-12-07",
+       "por": "Index · lote 1512-2886"
+      }
+     ]
     },
     "resJulg": "Proposta: negar provimento à apelação do BACEN: gratuidade mantida (Tema 1.178/STJ e ADC 80) (grupo 5) · ref.: minutas de 07/12 (5006631-52, 5006849-80, 5007255-04)",
     "lote": {
@@ -451,7 +537,14 @@
     "cartao": {
      "tipoJ": "Apelação",
      "obsGeral": "Sentença acolheu as impugnações: ilegitimidade passiva da União e do BACEN e ilegitimidade ativa; gratuidade deferida; honorários de 10% suspensos. Apelação só do BACEN, para revogar a gratuidade. Contrarrazões do exequente. O exequente não apelou. Preliminares — Apelação do BACEN: sem preliminar; só o mérito da gratuidade. Contrarrazões do exequente: sem preliminar contra o recurso.",
-     "pendencias": []
+     "pendencias": [
+      {
+       "desc": "[VALIDAR] honorários da sentença e gratuidade: módulos H-331/GRAT",
+       "ok": false,
+       "em": "2026-12-07",
+       "por": "Index · lote 1512-2886"
+      }
+     ]
     },
     "resJulg": "Proposta: negar provimento à apelação do BACEN: gratuidade mantida (Tema 1.178/STJ e ADC 80) (grupo 5) · ref.: minutas de 07/12 (5006631-52, 5006849-80, 5007255-04)",
     "lote": {
@@ -483,7 +576,14 @@
     "cartao": {
      "tipoJ": "Apelação",
      "obsGeral": "Sentença acolheu as impugnações: ilegitimidade passiva da União e do BACEN e ilegitimidade ativa; gratuidade deferida; honorários de 10% suspensos. Apelação só do BACEN, para revogar a gratuidade. Contrarrazões do exequente. O exequente não apelou. Preliminares — Apelação do BACEN: sem preliminar; só o mérito da gratuidade. Contrarrazões do exequente: sem preliminar contra o recurso.",
-     "pendencias": []
+     "pendencias": [
+      {
+       "desc": "[VALIDAR] honorários da sentença e gratuidade: módulos H-331/GRAT",
+       "ok": false,
+       "em": "2026-12-07",
+       "por": "Index · lote 1512-2886"
+      }
+     ]
     },
     "resJulg": "Proposta: negar provimento à apelação do BACEN: gratuidade mantida (Tema 1.178/STJ e ADC 80) (grupo 5) · ref.: minutas de 07/12 (5006631-52, 5006849-80, 5007255-04)",
     "lote": {
@@ -515,7 +615,14 @@
     "cartao": {
      "tipoJ": "Apelação",
      "obsGeral": "Sentença acolheu as impugnações: ilegitimidade passiva da União e do BACEN e ilegitimidade ativa; gratuidade deferida; honorários de 10% suspensos. Apelação só do BACEN, para revogar a gratuidade. Contrarrazões do exequente. O exequente não apelou. Preliminares — Apelação do BACEN: sem preliminar; só o mérito da gratuidade. Contrarrazões do exequente: sem preliminar contra o recurso.",
-     "pendencias": []
+     "pendencias": [
+      {
+       "desc": "[VALIDAR] honorários da sentença e gratuidade: módulos H-331/GRAT",
+       "ok": false,
+       "em": "2026-12-07",
+       "por": "Index · lote 1512-2886"
+      }
+     ]
     },
     "resJulg": "Proposta: negar provimento à apelação do BACEN: gratuidade mantida (Tema 1.178/STJ e ADC 80) (grupo 5) · ref.: minutas de 07/12 (5006631-52, 5006849-80, 5007255-04)",
     "lote": {
@@ -553,6 +660,12 @@
        "ok": false,
        "em": "2026-12-07",
        "por": "Claude · leitura dos autos"
+      },
+      {
+       "desc": "[VALIDAR] sem modelo no lote",
+       "ok": false,
+       "em": "2026-12-07",
+       "por": "Index · lote 1512-2886"
       }
      ]
     },
@@ -586,7 +699,14 @@
     "cartao": {
      "tipoJ": "Apelação",
      "obsGeral": "Sentença acolheu as impugnações: ilegitimidade passiva da União e do BACEN e ilegitimidade ativa; gratuidade deferida; honorários de 10% suspensos. Apelação só do BACEN, para revogar a gratuidade. Contrarrazões do exequente. O exequente não apelou. Preliminares — Apelação do BACEN: sem preliminar; só o mérito da gratuidade. Contrarrazões do exequente: sem preliminar contra o recurso.",
-     "pendencias": []
+     "pendencias": [
+      {
+       "desc": "[VALIDAR] honorários da sentença e gratuidade: módulos H-331/GRAT",
+       "ok": false,
+       "em": "2026-12-07",
+       "por": "Index · lote 1512-2886"
+      }
+     ]
     },
     "resJulg": "Proposta: negar provimento à apelação do BACEN: gratuidade mantida (Tema 1.178/STJ e ADC 80) (grupo 5) · ref.: minutas de 07/12 (5006631-52, 5006849-80, 5007255-04)",
     "lote": {
@@ -618,7 +738,14 @@
     "cartao": {
      "tipoJ": "Apelação",
      "obsGeral": "Sentença acolheu as impugnações: ilegitimidade passiva da União e do BACEN e ilegitimidade ativa; gratuidade deferida; honorários de 10% suspensos. Apelação só do BACEN, para revogar a gratuidade. Contrarrazões do exequente. O exequente não apelou. Preliminares — Apelação do BACEN: sem preliminar; só o mérito da gratuidade. Contrarrazões do exequente: sem preliminar contra o recurso.",
-     "pendencias": []
+     "pendencias": [
+      {
+       "desc": "[VALIDAR] honorários da sentença e gratuidade: módulos H-331/GRAT",
+       "ok": false,
+       "em": "2026-12-07",
+       "por": "Index · lote 1512-2886"
+      }
+     ]
     },
     "resJulg": "Proposta: negar provimento à apelação do BACEN: gratuidade mantida (Tema 1.178/STJ e ADC 80) (grupo 5) · ref.: minutas de 07/12 (5006631-52, 5006849-80, 5007255-04)",
     "lote": {
@@ -650,7 +777,14 @@
     "cartao": {
      "tipoJ": "Apelação",
      "obsGeral": "Sentença acolheu as impugnações: ilegitimidade passiva da União e do BACEN e ilegitimidade ativa; gratuidade deferida; honorários de 10% suspensos. Apelação só do BACEN, para revogar a gratuidade. Contrarrazões do exequente. O exequente não apelou. Preliminares — Apelação do BACEN: sem preliminar; só o mérito da gratuidade. Contrarrazões do exequente: sem preliminar contra o recurso.",
-     "pendencias": []
+     "pendencias": [
+      {
+       "desc": "[VALIDAR] honorários da sentença e gratuidade: módulos H-331/GRAT",
+       "ok": false,
+       "em": "2026-12-07",
+       "por": "Index · lote 1512-2886"
+      }
+     ]
     },
     "resJulg": "Proposta: negar provimento à apelação do BACEN: gratuidade mantida (Tema 1.178/STJ e ADC 80) (grupo 5) · ref.: minutas de 07/12 (5006631-52, 5006849-80, 5007255-04)",
     "lote": {
@@ -682,7 +816,14 @@
     "cartao": {
      "tipoJ": "Apelação",
      "obsGeral": "Sentença acolheu as impugnações: ilegitimidade passiva da União e do BACEN e ilegitimidade ativa; gratuidade deferida; honorários de 10% suspensos. Apelação só do BACEN, para revogar a gratuidade. Contrarrazões do exequente. O exequente não apelou. Preliminares — Apelação do BACEN: sem preliminar; só o mérito da gratuidade. Contrarrazões do exequente: sem preliminar contra o recurso.",
-     "pendencias": []
+     "pendencias": [
+      {
+       "desc": "[VALIDAR] honorários da sentença e gratuidade: módulos H-331/GRAT",
+       "ok": false,
+       "em": "2026-12-07",
+       "por": "Index · lote 1512-2886"
+      }
+     ]
     },
     "resJulg": "Proposta: negar provimento à apelação do BACEN: gratuidade mantida (Tema 1.178/STJ e ADC 80) (grupo 5) · ref.: minutas de 07/12 (5006631-52, 5006849-80, 5007255-04)",
     "lote": {
@@ -714,7 +855,14 @@
     "cartao": {
      "tipoJ": "Apelação",
      "obsGeral": "Sentença acolheu as impugnações: ilegitimidade passiva da União e do BACEN e ilegitimidade ativa; gratuidade deferida; honorários de 10% suspensos. Apelação só do BACEN, para revogar a gratuidade. Contrarrazões do exequente. O exequente não apelou. Preliminares — Apelação do BACEN: sem preliminar; só o mérito da gratuidade. Contrarrazões do exequente: sem preliminar contra o recurso.",
-     "pendencias": []
+     "pendencias": [
+      {
+       "desc": "[VALIDAR] honorários da sentença e gratuidade: módulos H-331/GRAT",
+       "ok": false,
+       "em": "2026-12-07",
+       "por": "Index · lote 1512-2886"
+      }
+     ]
     },
     "resJulg": "Proposta: negar provimento à apelação do BACEN: gratuidade mantida (Tema 1.178/STJ e ADC 80) (grupo 5) · ref.: minutas de 07/12 (5006631-52, 5006849-80, 5007255-04)",
     "lote": {
@@ -764,6 +912,12 @@
        "ok": false,
        "em": "2026-12-07",
        "por": "Claude · leitura dos autos"
+      },
+      {
+       "desc": "[VALIDAR] fundamento da sentença (BACEN fora do polo × legitimidade ativa)",
+       "ok": false,
+       "em": "2026-12-07",
+       "por": "Index · lote 1512-2886"
       }
      ]
     },
@@ -797,7 +951,14 @@
     "cartao": {
      "tipoJ": "Apelação",
      "obsGeral": "Sentença (ID 364731558) extinguiu só pelo acordo administrativo (fichas IDs 453451526 e 453451527), sem honorários. Apelação do exequente (ID 364731559), advogado do SINDSPREV/RJ, trata só da limitação territorial. Contrarrazões da União (ID 364731561): dialeticidade e acordo. Preliminares — Apelação: sem preliminar; preparo dispensado. Contrarrazões da União: preliminar de não conhecimento (razões dissociadas); no mérito, acordo. Parecer do MPF (ID 371195446): não conhecimento e, se conhecido, desprovimento.",
-     "pendencias": []
+     "pendencias": [
+      {
+       "desc": "[VALIDAR] preliminar de dialeticidade nas contrarrazões (grupo 7?)",
+       "ok": false,
+       "em": "2026-12-07",
+       "por": "Index · lote 1512-2886"
+      }
+     ]
     },
     "resJulg": "Proposta: não conhecer da apelação: razões dissociadas (grupo 7) · ref.: minutas de 07/12 (5007033-36, 5008343-77, 5008465-90)",
     "lote": {
@@ -841,6 +1002,12 @@
        "ok": false,
        "em": "2026-12-07",
        "por": "Claude · leitura dos autos"
+      },
+      {
+       "desc": "[VALIDAR] fundamento da sentença: territorial + acordo (grupo 2) ou só acordo (grupo 3)",
+       "ok": false,
+       "em": "2026-12-07",
+       "por": "Index · lote 1512-2886"
       }
      ]
     },
@@ -880,6 +1047,12 @@
        "ok": false,
        "em": "2026-12-07",
        "por": "Claude · leitura dos autos"
+      },
+      {
+       "desc": "[VALIDAR] sentido do parecer do MPF",
+       "ok": false,
+       "em": "2026-12-07",
+       "por": "Index · lote 1512-2886"
       }
      ]
     },
@@ -964,6 +1137,12 @@
        "ok": false,
        "em": "2026-12-07",
        "por": "Claude · leitura dos autos"
+      },
+      {
+       "desc": "[VALIDAR] herdeiros/pensionista no polo: módulo PENS ou SUC",
+       "ok": false,
+       "em": "2026-12-07",
+       "por": "Index · lote 1512-2886"
       }
      ]
     },
