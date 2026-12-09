@@ -6,7 +6,7 @@
   "arquivo": "acervo/fonte.json",
   "chave": "processo"
  },
- "atualizado_em": "2026-12-09T10:57:53.240Z",
+ "atualizado_em": "2026-12-09T21:31:06.434Z",
  "registros": [
   {
    "processo": "0000008-23.2025.4.03.6000",
@@ -172406,12 +172406,13 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-27T19:26:41.472Z",
+    "atualizado_em": "2026-12-09T21:31:06.433Z",
     "Sentença - Data": "26/11/2025",
     "Autos - Inteiro teor": "Lacunas em peças secundárias",
     "Autos - Peças essenciais sem texto": "",
     "Autos - Extraído em": "2026-11-26",
-    "Autos - Total": "213"
+    "Autos - Total": "213",
+    "Origem - Juízo": "1ª Vara Federal de Ponta Porã Rua Baltazar"
    },
    "triagem": {
     "Urgência": "Efeito suspensivo",
@@ -172527,7 +172528,8 @@
       "resultado": ""
      }
     ]
-   }
+   },
+   "controles": {}
   },
   {
    "processo": "5001026-76.2025.4.03.6005",

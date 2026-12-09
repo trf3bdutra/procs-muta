@@ -3,7 +3,7 @@
  "versao": 1,
  "nome": "15/12/2026",
  "date": "2026-12-15",
- "atualizadoEm": "2026-12-09T10:57:53.760Z",
+ "atualizadoEm": "2026-12-09T21:31:09.449Z",
  "itens": [
   {
    "cnj": "5007018-67.2024.4.03.6000",
@@ -4342,15 +4342,19 @@
        "por": "Bruno · triagem (autos)"
       }
      ],
-     "obsGeral": "Sentença improcedente (ID 367066375)."
+     "obsGeral": "Sentença improcedente (ID 367066375).",
+     "orig": {
+      "juizo": "1ª Vara Federal de Ponta Porã Rua Baltazar"
+     }
     },
     "lote": {
      "id": "1512-2s",
      "item": 86,
      "autos": 0
     },
-    "editadoPor": "Index",
-    "resJulg": "Proposta: apelação do Município contra a improcedência (manutenção dos autos de infração). Paradigma: não há precedente direto do Relator; aplicar os temas indicados."
+    "editadoPor": "José",
+    "resJulg": "Proposta: apelação do Município contra a improcedência (manutenção dos autos de infração). Paradigma: não há precedente direto do Relator; aplicar os temas indicados.",
+    "editadoEm": "2026-12-09T21:31:09.449Z"
    }
   },
   {
