@@ -6,7 +6,7 @@
   "arquivo": "acervo/fonte.json",
   "chave": "processo"
  },
- "atualizado_em": "2026-12-11T20:37:29.091Z",
+ "atualizado_em": "2026-12-11T20:40:59.562Z",
  "registros": [
   {
    "processo": "0000011-75.2025.4.03.6000",
@@ -281577,12 +281577,13 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-11T19:34:00.524Z",
+    "atualizado_em": "2026-12-11T20:40:59.562Z",
     "Sentença - Data": "31/03/2026",
     "Autos - Inteiro teor": "Peça essencial sem texto",
     "Autos - Peças essenciais sem texto": "392708061 (Procuração/substabelecimento com reserva de poderes)",
     "Autos - Extraído em": "2026-11-21",
-    "Autos - Total": "38"
+    "Autos - Total": "38",
+    "Origem - Juízo": "2ª Vara Federal de Campo Grande Rua Delegado"
    },
    "triagem": {
     "Urgência": "",
@@ -281603,7 +281604,7 @@
     "AJG": "Exequente: deferida ou mantida na sentença",
     "DPU (controle)": "",
     "Representação": "Dispensada (procurador público)",
-    "ID da Procuração": "",
+    "ID da Procuração": "392708061",
     "Impedimento / Suspeição": "",
     "Observação do Impedimento": "",
     "Regularidade": "Representação ainda não verificada.",
@@ -281611,7 +281612,7 @@
     "Observação da Representação": "Procuradoria-Geral do Banco Central.",
     "MPF": "Não se aplica",
     "MPF - Custos Legis": "Sem hipótese",
-    "ID do Parecer MPF": "",
+    "ID do Parecer MPF": "392708072",
     "Parecer - Sentido": "",
     "MPF - Info adicional": "",
     "Observação MPF": "",
@@ -281644,7 +281645,8 @@
     "Proposta de julgamento": "Julgamento colegiado da apelação do BACEN (gratuidade), com o modelo vigente A5.",
     "Status da triagem": "Triado",
     "Destino - Confirmado em": "2026-11-27",
-    "Destino - Confirmado por": "Bruno"
+    "Destino - Confirmado por": "Bruno",
+    "MPF - Data": "2025-01-24"
    },
    "producao": {
     "Destino": "Sessão",

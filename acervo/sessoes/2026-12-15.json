@@ -3,7 +3,7 @@
  "versao": 1,
  "nome": "15/12/2026",
  "date": "2026-12-15",
- "atualizadoEm": "2026-12-11T20:37:28.770Z",
+ "atualizadoEm": "2026-12-11T20:41:02.219Z",
  "itens": [
   {
    "cnj": "5007018-67.2024.4.03.6000",
@@ -509,7 +509,13 @@
        "em": "2026-12-07",
        "por": "Index · lote 1512-2886"
       }
-     ]
+     ],
+     "orig": {
+      "juizo": "2ª Vara Federal de Campo Grande Rua Delegado"
+     },
+     "mpfx": {
+      "id": "392708072"
+     }
     },
     "resJulg": "Proposta: negar provimento à apelação do BACEN: gratuidade mantida (Tema 1.178/STJ e ADC 80) (grupo 5) · ref.: minutas de 07/12 (5006631-52, 5006849-80, 5007255-04)",
     "lote": {
@@ -517,8 +523,8 @@
      "item": 9,
      "autos": 0
     },
-    "editadoPor": "Claude",
-    "editadoEm": "2026-12-07T16:58:54.506Z"
+    "editadoPor": "Bruno",
+    "editadoEm": "2026-12-11T20:41:02.219Z"
    }
   },
   {
