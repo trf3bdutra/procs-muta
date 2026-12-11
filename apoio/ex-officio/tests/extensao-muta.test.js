@@ -458,7 +458,7 @@ test('extensão 0.36: fora do prontuário só as sinalizações; cartões, etiqu
   assert.match(c, /if \(dev\) html = selosHtml/); assert.match(c, /if \(etq\) C\.forEach\(function \(c\) \{ try \{ estilizarEtiquetas/); /* 0.48: etiquetas personalizadas ligadas por usuário (etqLigadas) */
   assert.match(c, /!emDesenvolvimento\(\) \|\| \(ENR\.cfg && ENR\.cfg\.cmtPje === false\)/);
   assert.match(read('extensao/tarefas-pje.js'), /!window\.MutaModo\.dev\(\)/);
-  assert.match(read('extensao/alertas.js'), /data-pz="dev"' \+ \(c\.dev === true \? ' checked' : ''\)/);
+  assert.match(read('extensao/alertas.js'), /ck\('dev', c\.dev === true, 'Recursos em teste'/); /* 0.73.5: a opção passou para os Ajustes (ck) */
   assert.match(read('extensao/fundo.js'), /chrome\.runtime\.getURL\('cmt\.html'\)/);
   ['cmt.html', 'cmt-janela.js'].forEach(f => assert.ok(fs.existsSync(path.join(ext, f)), f));
   assert.match(read('extensao/cmt.js'), /op\.foco/);
@@ -604,7 +604,7 @@ test('extensão 0.43: Gerador só com relatório e ementa (dispositivo, acórdã
   const g = read('extensao/gerador.js');
   assert.match(g, /var PECAS = \{ rel: true, em: true, disp: false, ac: false, pr: false \};/);
   assert.match(g, /\(PECAS\.disp \? bloco\('disp'/); assert.match(g, /\(PECAS\.ac \? bloco\('ac'/); assert.match(g, /\(PECAS\.pr \? bloco\('pr'/);
-  assert.match(read('extensao/painel.html'), /<b>Corretor /); const gab = read('extensao/gabinete.js'); assert.match(gab, /gerDock\.id='hero-ger-dock'/); assert.match(gab, /gerHost\.id='ger-app'/); assert.match(gab, /\['tri','pro'\]\.indexOf\(G\.rot\)>=0/);
+  assert.match(read('extensao/painel.html'), /<b>Corretor /); const gab = read('extensao/gabinete.js'); assert.match(gab, /gerDock\.id='hero-ger-dock'/); assert.match(gab, /gerHost\.id='ger-app'/); assert.match(gab, /\['tri','pro'\]\.indexOf\(G\.rot\)<0\)return/); /* filtros dos roteiros só em Triagem e Produção */
   assert.doesNotMatch(read('extensao/comparar.js'), />Localizar no Collectio<|>Mandar ao Collectio</, 'sem os botões do Collectio no texto do editor');
 });
 
@@ -654,7 +654,7 @@ test('extensão 0.48: abas Diligências e Deliberações (Desembargador e gestor
   ['tab-dil', 'tab-del', 'tab-ctl'].forEach(id => assert.match(h, new RegExp('id="' + id + '"[^>]*hidden')));
   assert.match(h, /<div id="dil-app"/); assert.match(h, /<div id="del-app"/); assert.match(h, /<div id="ctl-app"/); assert.match(h, /<script src="gestao\.js"><\/script>/);
   /* 0.58: aba Pauta no fim; Controle segue como aba escondida, aberta pelo ícone da faixa do topo */
-  assert.match(p, /var NOMES=\['pront','min','ementario','par','ajuda','dil','del','ctl','pauta','modelos','processo','urg'\];/);
+  assert.match(p, /var NOMES=\['pront','min','ementario','par','ajuda','dil','del','ctl','pauta','modelos','urg'\]/); /* a aba Processo virou face do prontuário */
   assert.match(x, /ses\.api\('\/api\/pendencias'\)/); assert.match(x, /method: 'PUT', body: JSON\.stringify\(\{ id: id, _rev: t\._rev, stage: st \}\)/);
   assert.match(x, /ses\.api\('\/api\/painel\?cmt=1'\)/); assert.match(x, /acao: 'situacao'/); assert.match(x, /acao: 'responder'/); assert.match(x, /n\.tipo === 'sustentacao'/);
   assert.match(x, /ctl: q\.on && q\.gestor, pauta: q\.on/); assert.match(x, /function pode\(q\) \{ return q\.on && \(q\.gestor \|\| q\.des\); \}/);
