@@ -6,7 +6,7 @@
   "arquivo": "acervo/fonte.json",
   "chave": "processo"
  },
- "atualizado_em": "2026-12-11T20:03:21.327Z",
+ "atualizado_em": "2026-12-11T20:03:32.783Z",
  "registros": [
   {
    "processo": "0000011-75.2025.4.03.6000",
@@ -79193,7 +79193,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-11T14:47:42.998Z",
+    "atualizado_em": "2026-12-11T20:03:32.783Z",
     "Autos - Inteiro teor": "Peça essencial sem texto",
     "Autos - Peças essenciais sem texto": "304966302 (Documento Comprobatório); 304966304 (Outros Documentos)",
     "Autos - Extraído em": "2026-11-26",
@@ -79211,7 +79211,7 @@
     "Tempest - Prazo legal": "15",
     "Tempest - Dobro": "1",
     "Tempest - Suspensões": "Apelação três dias após a sentença dos embargos de declaração (08 e 09/08/2024).",
-    "Tipo de Julgamento": "Primeiro julgamento",
+    "Tipo de Julgamento": "Apelação",
     "Hipóteses Monocrática": "Não se aplica",
     "Tempestividade": "Tempestivo",
     "Preparo": "Justiça gratuita",
@@ -79316,7 +79316,8 @@
       "resultado": ""
      }
     ]
-   }
+   },
+   "controles": {}
   },
   {
    "processo": "5000196-46.2026.4.03.0001",
