@@ -93,8 +93,6 @@ test('HERO18810 0.61: dados da decisão monocrática pela cronologia dos autos',
 test('HERO18810 0.64: sigla da classe, Síntese e questões acima dos roteiros, pedidos por processo e por sessão', () => {
   const fs = require('node:fs'), R = f => fs.readFileSync(path.resolve(__dirname, '../../..', f), 'utf8');
   assert.equal(R('padrao/classes-cnj.js'), R('extensao/padrao-classes-cnj.js'), 'cópia da extensão igual');
-  assert.equal(R('padrao/ficha-dialogo.js'), R('extensao/padrao-ficha-dialogo.js'), 'cópia do diálogo da ficha igual');
-  assert.equal(R('padrao/ficha-dialogo.css'), R('extensao/padrao-ficha-dialogo.css'), 'cópia do estilo da ficha igual');
   require(path.resolve(__dirname, '../../../padrao/classes-cnj.js'));
   const C = globalThis.ClassesCNJ;
   assert.equal(C.etiqueta('ApCiv - APELAÇÃO CÍVEL', { ed: 1 }).t, 'ApCiv · ED');

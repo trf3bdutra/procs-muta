@@ -2205,14 +2205,11 @@ function hpAbas(){return '<div class="hp-tabs" role="tablist" aria-label="Partes
     else{var c=hpConta(a[0]);sub=c.ch+'/'+c.n;}
     var nome=a[1];
     return '<button type="button" role="tab" data-hp="'+a[0]+'" aria-selected="'+on+'"><span>'+nome+'</span><small>'+esc(sub||'')+'</small></button>';}).join('')+'</div>';}
-/* 0.82.16: o botão Ficha abre o diálogo padrão da ficha do processo (padrao/ficha-dialogo.js, o mesmo do Ex Officio e do Caput);
-   grava pelo mesmo POST /api/pauta?ficha=1 e o painel relê ao gravar. Sem o módulo, cai na ficha por cima do painel. */
-function hpFichaDialogo(){if(!window.CMTFicha||!CMTFicha.abrir){G.hpFicha=true;render();return;}var c=G.cnj;
-  /* grava antes o que estiver na fila; se não gravar (sem conexão, prévia), a fila segue guardada e a ficha abre assim mesmo */
-  var abre=function(){CMTFicha.abrir(c,{avisar:function(t){try{status(t);}catch(e){}},
-    carregar:function(n){return ses.api('/api/pauta?ficha='+encodeURIComponent(n));},
-    gravar:function(n,campos){return ses.api('/api/pauta?ficha=1',{method:'POST',body:JSON.stringify({cnj:n,campos:campos})});}});};gravarJa().then(abre,abre);}
-document.addEventListener('cmt:ficha-gravada',function(){if(hpAtivo())try{carregar(true);}catch(e){}});
+/* 0.82.16: o botão Ficha abre o site (Ex Officio) com o diálogo padrão da ficha do processo (gabinete-cmt.com/?ficha=<CNJ>, padrao/ficha-dialogo.js);
+   antes grava o que estiver na fila do painel. Sem número de processo, cai na ficha por cima do painel. */
+function hpFichaDialogo(){var c=S(G.cnj);if(!c){G.hpFicha=true;render();return;}var u=SITE+'/?ficha='+encodeURIComponent(c);
+  var abre=function(){try{if(window.chrome&&chrome.tabs&&chrome.tabs.create){chrome.tabs.create({url:u});return;}}catch(e){}window.open(u,'_blank','noopener');};
+  gravarJa().then(abre,abre);}
 function hpFicha(){if(!G.hpFicha)return '';var A=((G.F&&G.F.abas)||[]).map(function(a){var g=grupos(a.aba,null,function(){return false;});return g?'<h3 class="hp-fa">'+esc(a.aba)+'</h3>'+g:'';}).join('');
   return '<div class="hp-ficha" role="dialog" aria-label="Ficha completa do processo"><div class="hp-fh"><b>Ficha completa</b><small>tudo o que não cabe no painel; os campos gravam na ficha do processo</small><button type="button" class="btn line sm" data-hp-ficha-x>Fechar</button></div><div class="hp-fb">'+A+'</div></div>';}
 /* 0.82.2 · Gerador no Corretor: barra Corretor | Gerador no alto da aba (panel-min); o Gerador pinta em #ger-app ali dentro.

@@ -3612,7 +3612,7 @@ function iniciar(nome,gestor){
   marcaSeg('#esc',S.escopo);
   sessoesEquipe(true);
   if(PAINEL_GAB){document.body.classList.add('painel-gab');var ot=$('#hc-over-t');if(ot)ot.textContent='Todo o gabinete';var os=ot&&ot.nextElementSibling;if(os)os.textContent='Etapas ainda em aberto em todas as frentes · dados consolidados das fontes oficiais';P.dados=null;vista('inicio');return;}
-  P.dados=null;vista(rotaHash());
+  P.dados=null;vista(rotaHash());fichaPorEndereco();
   notificacoes().then(function(){if(h0==='#notificacoes'){abrePainel('#p-not');setTimeout(marcarLido,1500);}});pendencias().then(function(){if(h0==='#pendencias')abrePainel('#p-pen');});
   clearInterval(S.tCal);S.tCal=setInterval(function(){if(!document.hidden)sessoesEquipe(false);},30000);
   if(!S.visOk){S.visOk=1;document.addEventListener('visibilitychange',function(){if(!document.hidden&&U.eu)sessoesEquipe(false);});}
@@ -4140,6 +4140,14 @@ document.addEventListener('click',function(e){var b=e.target.closest&&e.target.c
   var p=e.target.closest&&e.target.closest('[data-fd-aba]');if(p&&p.closest('#fd')){FD.aba=p.getAttribute('data-fd-aba');fdRender();}});
 function fdPills(){var s=$('#fd .fd-pl');if(s)s.innerHTML=fdCtlPills();var t=$('#fd [data-fda="'+CE_ABA+'"]');if(t){var n=fdCtlAtivos().length;t.innerHTML=CE_ABA+(n?' <i class="fdn">'+n+'</i>':'');}}
 /* ficha única do processo: diálogo padrão (padrao/ficha-dialogo.js, o mesmo do Caput), lido e gravado pela API */
+/* ?ficha=<CNJ> (botão Ficha da HERO): abre o diálogo padrão da ficha do processo, editável, e tira o parâmetro do endereço */
+function fichaPorEndereco(){var q;try{q=new URLSearchParams(location.search).get('ficha');}catch(e){}q=String(q||'').trim();if(!q)return;
+  try{var u=new URL(location.href);u.searchParams.delete('ficha');history.replaceState(null,'',u.pathname+(u.search||'')+u.hash);}catch(e){}
+  if(!window.CMTFicha){toast('Ficha indisponível nesta página.');return;}
+  CMTFicha.abrir(q,{lista:[],teor:true,avisar:function(t){toast(t);},
+    carregar:function(c){return api('/api/pauta?ficha='+encodeURIComponent(c)).then(function(d){d.expediente=S.exp||null;return d;});},
+    gravar:function(c,campos){return api('/api/pauta?ficha=1',{method:'POST',body:JSON.stringify({cnj:c,campos:campos})});},
+    irPara:function(g){vista(CE_VW[g]);}});}
 function fichaDialogo(cnj,lst,aba,tentou){
   /* alteração do painel ainda não salva neste processo: grava antes de abrir a ficha, para o Salvar não sobrescrever depois o que se mudar nela */
   var k0=dg(cnj);if(PEND.has(k0)){if(tentou){toast('Não consegui gravar as alterações deste processo. Salve antes de abrir a ficha.');return;}gravar().then(function(){fichaDialogo(cnj,lst,aba,true);});return;}
