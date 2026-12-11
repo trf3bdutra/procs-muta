@@ -70,3 +70,24 @@ test('Triagem do menu abre a página Triagem; Acervo, Seleção prévia e Monocr
   assert.match(c, /html\.cog-embed #top\{position:absolute!important;/, 'no Ex Officio as ferramentas do Cognitio ficam soltas, sem barra');
   assert.match(c, /html\.cog-embed #top::before\{display:none!important\}/);
 });
+
+test('Triagem no Ex Officio: o Cognitio segue o tema do Ex Officio (claro ou noturno) e não pinta fundo próprio', () => {
+  const c = ler('cognitio/index.html');
+  assert.match(c, /window\.parent\.document\.documentElement/, 'lê o tema da página de fora');
+  assert.match(c, /new MutationObserver\(sinc\)\.observe\(F,\{attributes:true,attributeFilter:\['data-theme'\]\}\)/, 'acompanha a troca de tema');
+  assert.match(c, /html\.cog-embed,html\.cog-embed body\{background:transparent!important\}/);
+  const i = c.indexOf('<style id="cog-tema-escuro">'), f = c.indexOf('</style><!-- /cog-tema-escuro -->');
+  assert.ok(i > 0 && f > i, 'bloco do tema escuro gerado');
+  const bloco = c.slice(i, f);
+  assert.match(bloco, /:root\[data-theme=dark\]\{--bg:#0a1821;--p:#10222e;--w:#132835;--tx:#ebeff1;/);
+  assert.ok(!/:is\([^)]*html\[data-theme=dark\]/.test(bloco), 'vírgulas dentro de :is() não viram seletores soltos');
+  // o bloco está em dia com o CSS da página
+  const { execFileSync } = require('node:child_process'), fs = require('node:fs'), os = require('node:os'), path = require('node:path');
+  const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'cog-')), raiz = path.resolve(__dirname, '../../..');
+  fs.mkdirSync(path.join(tmp, 'cognitio')); fs.mkdirSync(path.join(tmp, 'scripts/cognitio'), { recursive: true });
+  fs.copyFileSync(path.join(raiz, 'cognitio/index.html'), path.join(tmp, 'cognitio/index.html'));
+  fs.copyFileSync(path.join(raiz, 'scripts/cognitio/tema_escuro.py'), path.join(tmp, 'scripts/cognitio/tema_escuro.py'));
+  try { execFileSync('python3', [path.join(tmp, 'scripts/cognitio/tema_escuro.py')], { stdio: 'pipe' }); }
+  catch (e) { return; } // sem python3 no ambiente
+  assert.equal(fs.readFileSync(path.join(tmp, 'cognitio/index.html'), 'utf8'), c, 'rode python3 scripts/cognitio/tema_escuro.py depois de mexer no CSS do Cognitio');
+});
