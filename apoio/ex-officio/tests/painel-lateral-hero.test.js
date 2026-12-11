@@ -20,6 +20,9 @@ test('busca de precedentes, sem indicador no cabeçalho', () => {
   assert.ok(require('../api/_ficha.js').doCartao({}, { sinteseProc: 'Sentença de improcedência' }).triagem['Síntese Processual'] === 'Sentença de improcedência');
 });
 test('Triagem e Produção mantêm a linha nos campos curtos', () => {
-  assert.match(h, /\.prt-p:is\(\[data-prt-p="2"\],\[data-prt-p="3"\]\) \.f:has\(>\.v\):not\(:has\(textarea,\.lvw,\.sgx>button:nth-child\(4\)/);
+  assert.match(h, /\.prt-p:is\(\[data-prt-p="2"\],\[data-prt-p="3"\]\) \.f:has\(>\.v\):not\(:has\(textarea,\.lvw,\.sgx>button:nth-child\(3\)/);
   assert.match(h, /grid-template-columns:112px minmax\(0,1fr\);align-items:start/);
+});
+test('Triagem e Produção: mais de 4 opções viram menu', () => {
+  assert.match(h, /lim=pn&&\/\^\[23\]\$\/\.test\(pn\.getAttribute\('data-prt-p'\)\|\|''\)\?4:8;\n  if\(!O\.length\|\|O\.length>lim\)return;/);
 });
