@@ -3,7 +3,7 @@
  "versao": 1,
  "nome": "15/12/2026",
  "date": "2026-12-15",
- "atualizadoEm": "2026-12-11T23:05:54.441Z",
+ "atualizadoEm": "2026-12-11T23:06:07.746Z",
  "itens": [
   {
    "cnj": "5007018-67.2024.4.03.6000",
@@ -6150,7 +6150,7 @@
    "criterioCorrecao": "regra · seção (correção)",
    "julgamento": "",
    "resultado": "",
-   "dataMinuta": "",
+   "dataMinuta": "2026-12-04",
    "dataCorrecao": "",
    "dataLiberacao": "",
    "obs": "",
@@ -6165,8 +6165,9 @@
      "item": 123,
      "autos": 0
     },
-    "editadoPor": "Index",
-    "resJulg": "Proposta: apelação da impetrante contra a denegação (crédito de PIS/COFINS sobre o ICMS incidente nas aquisições, afastada a Lei 14.592/2023, conversão da MP 1.159/2023; subsidiariamente, anterioridade nonagesimal até 28/08/2023). Paradigma: não há precedente direto do Relator."
+    "editadoPor": "Bruno",
+    "resJulg": "Proposta: apelação da impetrante contra a denegação (crédito de PIS/COFINS sobre o ICMS incidente nas aquisições, afastada a Lei 14.592/2023, conversão da MP 1.159/2023; subsidiariamente, anterioridade nonagesimal até 28/08/2023). Paradigma: não há precedente direto do Relator.",
+    "editadoEm": "2026-12-11T23:06:07.746Z"
    }
   },
   {
