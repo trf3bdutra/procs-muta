@@ -1272,4 +1272,7 @@ html[data-tema=escuro] #gab .hp-cs-t{color:#dfe6e8}
 #gab .hp-prec .prec-l li{border:0!important;border-bottom:1.25px dotted var(--hp-pont)!important;border-radius:0!important;padding:8px 0!important;margin:0!important;background:none!important;box-shadow:none!important}
 #gab .hp-prec .prec-l li:last-child{border-bottom:0!important}
 #gab .hp-prec .prec-l p{text-align:left!important;hyphens:none!important}
+#gab .hp-comp{display:flex;align-items:center;gap:10px;margin:4px 0 8px}
+#gab .hp-comp small{font-size:11px;color:var(--hp-rot)}
+#gab .hp-comp a{text-decoration:none}
 /* fim do bloco 0.82 */

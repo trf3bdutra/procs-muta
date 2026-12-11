@@ -214,7 +214,7 @@ test('painel 0.82: padrão da Pauta — abas, sigilo no cartão, gravação na f
   const P = await abrir({ processo: CNJ, origem: {}, triagem: { 'Tipo de Julgamento': 'Apelação' }, producao: {}, pauta: {}, controles: {} }, { sigilo: 'Segredo de Justiça', liberado: false, porque: '' }, 'pauta');
   try {
     const { pg } = P;
-    assert.deepEqual(await pg.$$eval('#gab .hp-tabs [data-hp]', L => L.map(x => x.dataset.hp)), ['aco', 'tri', 'pro']);
+    assert.deepEqual(await pg.$$eval('#gab .hp-tabs [data-hp]', L => L.map(x => x.dataset.hp)), ['aco', 'caso', 'tri', 'pro']);
     /* 0.82.5: sem destino, as etapas são as da triagem (Autos · Análise · Destino) */
     assert.deepEqual(await pg.$$eval('#gab .hp-steps .hp-e b', L => L.map(x => x.textContent)), ['Autos', 'Análise', 'Destino']);
     /* 0.82.11: na triagem o Encaminhamento traz destino e providência ou ato (opções de um toque); o responsável fica só no cabeçalho */
@@ -236,6 +236,7 @@ test('painel 0.82: padrão da Pauta — abas, sigilo no cartão, gravação na f
     assert.equal(await pg.$('#gab .hp-body [data-fk="triagem.Preparo - ID comprovante"]'), null, 'sem preparo comprovado, o comprovante fica fora');
     await pg.fill(adv, 'Advogada X'); await pg.dispatchEvent(adv, 'change');
     await pg.waitForFunction(() => window.MutaGabinete.V('triagem', 'Representação - Advogado') === 'Advogada X', null, { timeout: 5000 });
+    await pg.click('#gab [data-hp="caso"]');
     await pg.click('#gab .hp-mais[data-hp-ver="triagem.Recurso relacionado"]');
     await pg.waitForSelector('#gab .hp-body [data-fk="triagem.Recurso relacionado"]', { timeout: 15000 });
     await pg.click('#gab [data-hp-ficha]');
@@ -268,6 +269,8 @@ test('painel 0.82.1: sugestões por regra, "usar" grava e lista de valores de co
     await pg.waitForFunction(() => String(window.MutaGabinete.V('triagem', 'Tempest - Prazo legal')) === '5', null, { timeout: 5000 });
     assert.equal(await pg.$(usa), null, 'campo preenchido deixa de sugerir');
     assert.equal(await pg.getAttribute('#gab .hp-usa[data-hp-usa="triagem.Preparo"]', 'data-v'), 'Não se aplica');
+    await pg.click('#gab [data-hp="caso"]');
+    await pg.waitForSelector('#gab .hp-body[data-hp-aba="caso"]', { timeout: 15000 });
     assert.ok(await pg.$('#gab .hp-body input[data-fk="triagem.Tipo de Julgamento"][list] + datalist option[value="Agravo Interno"]'), 'tipo de julgamento com valores de costume');
     /* Gerador no Corretor */
     await pg.evaluate(() => window.MutaGabinete.irGerador());
@@ -283,10 +286,10 @@ test('painel 0.82.5: etapas da triagem até o destino; depois, as do colegiado o
   const P = await abrir({ processo: CNJ, origem: {}, triagem: { 'Tipo de Julgamento': 'Apelação', 'Status da triagem': 'Triado', 'Destino - Confirmado em': '2026-12-10' }, producao: { Destino: 'Monocrática', MINUTADO: '2026-12-11' }, pauta: {}, controles: {} }, { sigilo: '', liberado: true, porque: 'gestor' }, 'pauta');
   try {
     const { pg } = P;
-    assert.deepEqual(await pg.$$eval('#gab .hp-steps .hp-e b', L => L.map(x => x.textContent)), ['Triagem', 'Minuta', 'Revisão', 'Enviada', 'Assinada']);
-    assert.match(await pg.textContent('#gab .hp-steps .hp-e[data-hp-et="0"] small'), /Monocrática/);
+    assert.deepEqual(await pg.$$eval('#gab .hp-steps .hp-e b', L => L.map(x => x.textContent)), ['Minuta', 'Revisão', 'Enviada', 'Assinada']);
+    assert.match(await pg.textContent('#gab .hp-eth small'), /monocrática/);
     assert.deepEqual(await pg.$$eval('#gab .hp-pess [data-fk]', L => L.map(x => x.dataset.fk)), ['producao.SERVIDOR', 'producao.CORRETOR']);
-    assert.ok(await pg.$('#gab .hp-steps .hp-e[data-hp-et="2"].at'), 'parou na revisão');
+    assert.ok(await pg.$('#gab .hp-steps .hp-e[data-hp-et="1"].at'), 'parou na revisão');
     assert.deepEqual(P.erros, []);
   } finally { await P.fim(); }
 });
@@ -298,7 +301,13 @@ test('painel 0.82.8: Acompanhamento com sinalizações, notas e solicitações; 
     const { pg } = P;
     await pg.click('#gab [data-hp="aco"]');
     await pg.waitForSelector('#gab .hp-sinal .hp-sn.pd', { timeout: 15000 });
-    assert.deepEqual(await pg.$$eval('#gab .hp-body > .hp-sec > h3, #gab .hp-body > .hp-sec > summary > h3', L => L.map(x => x.childNodes[1].textContent.trim())), ['Sinalizações', 'Precedentes relacionados']);
+    assert.deepEqual(await pg.$$eval('#gab .hp-body > .hp-sec > h3, #gab .hp-body > .hp-sec > summary > h3', L => L.map(x => x.childNodes[1].textContent.trim())), ['Sinalizações']);
+    /* 0.82.14: Caso é a 2ª aba — caracterização, processo e origem, recursos e os precedentes com a consulta ao Compendium */
+    await pg.click('#gab [data-hp="caso"]');
+    await pg.waitForSelector('#gab .hp-body[data-hp-aba="caso"] #hp-prec', { timeout: 15000 });
+    assert.deepEqual(await pg.$$eval('#gab .hp-body > .hp-sec > h3', L => L.map(x => x.childNodes[1].textContent.trim())), ['Caracterização do caso', 'Processo e origem', 'Recursos e peças', 'Precedentes relacionados']);
+    assert.ok(await pg.$('#gab .hp-comp a[href*="/amicus/compendium/"]'));
+    await pg.click('#gab [data-hp="aco"]');
     await pg.selectOption('#gab #sn-tp', 'av'); await pg.fill('#gab #sn-tx', 'Parte idosa'); await pg.press('#gab #sn-tx', 'Enter');
     await pg.waitForSelector('#gab .hp-sinal .hp-sn.av', { timeout: 5000 });
     await pg.check('#gab .hp-sinal .hp-sn.pd input[type=checkbox]');
@@ -318,7 +327,7 @@ test('painel 0.82.8: Acompanhamento com sinalizações, notas e solicitações; 
     assert.equal(await pg.$('#gab .hp-mon'), null);
     await pg.click('#gab [data-hp="tri"]');
     await pg.waitForSelector('#gab .hp-body[data-hp-aba="tri"]', { timeout: 15000 });
-    assert.deepEqual(await pg.$$eval('#gab .hp-body > .hp-sec > h3', L => L.slice(0, 3).map(x => x.childNodes[1].textContent.trim())), ['Encaminhamento', 'Autos · inteiro teor', 'Caracterização do caso']);
+    assert.deepEqual(await pg.$$eval('#gab .hp-body > .hp-sec > h3', L => L.slice(0, 3).map(x => x.childNodes[1].textContent.trim())), ['Encaminhamento', 'Autos · inteiro teor', 'Regularidade e admissibilidade']);
     assert.deepEqual(P.erros, []);
   } finally { await P.fim(); }
 });
