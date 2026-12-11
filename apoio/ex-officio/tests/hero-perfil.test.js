@@ -64,3 +64,16 @@ test('versão simples: liberação por apoio/acessos.json › perfis.versaoSimpl
   assert.equal((ler('apoio/ex-officio/api/login.js').match(/versaoSimples: !!a?c?\.versaoSimples/g) || []).length, 2);
   assert.match(ler('extensao/sessao.js'), /S\.versaoSimples = !!j\.versaoSimples/);
 });
+
+test('0.81 · visual enxuto só na versão simples', () => {
+  const css = ler('extensao/hero-design.css'), i = css.indexOf('0.81 · versão simples · visual enxuto');
+  assert.ok(i > 0);
+  css.slice(i).split('\n').filter(l => /\{/.test(l) && !/^\s*\/\*/.test(l)).forEach(l => {
+    if (/^html\[data-hero-simples\]\{/.test(l)) return;
+    const partes = [], sel0 = l.split('{')[0]; let d = 0, ini = 0;
+    for (let k = 0; k < sel0.length; k++) { const ch = sel0[k]; if (ch === '(') d++; else if (ch === ')') d--; else if (ch === ',' && !d) { partes.push(sel0.slice(ini, k)); ini = k + 1; } }
+    partes.push(sel0.slice(ini));
+    partes.forEach(sel => assert.match(sel.trim(), /^html\[data-hero-simples\]/, 'seletor fora da versão simples: ' + sel));
+  });
+  assert.match(ler('extensao/gabinete.js'), /MutaPerfil\.simples\(\)\)\{st\.s81=1;/);
+});

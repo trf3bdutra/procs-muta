@@ -787,3 +787,111 @@ html[data-tema=escuro] #mon-app .mo-h h3{color:#e6c27a}
 html[data-tema=escuro] #mon-app .mo-chip.mo-urg{background:#3a1d1a;color:#f2a397;border-color:#6b2f28}
 html[data-tema=escuro] #mon-app .mo-ok,html[data-tema=escuro] #mon-app .mo-dec-af{color:#6eba8a}
 html[data-tema=escuro] #mon-app .mo-dec-ok{color:#f2a397}
+
+/* ===== 0.81 · versão simples · visual enxuto (html[data-hero-simples]) =====
+   Mesmas funções e integrações; só menos caixa, faixa e cor. Princípios: fundo de papel, filete no lugar de cartão,
+   rótulo dourado pequeno no lugar de faixa bege, sem cor por item no roteiro, sem bolha numerada, controles baixos.
+   A versão completa (desenvolvedor e desembargador) não muda. */
+html[data-hero-simples]{--s81-l:var(--p53-line,#d8d3c6);--s81-m:var(--p53-muted,#6b6a62);--s81-g:var(--p53-gold,#a57829);--s81-i:var(--p53-ink,#203b39);--s81-a:var(--p53-accent,#235a55)}
+/* comandos (Encaminhamento, Indexação): links discretos */
+html[data-hero-simples] body #gab#gab .hero-pront-commands{gap:12px!important;padding:2px 0!important;background:transparent!important;border:0!important;min-height:0!important}
+html[data-hero-simples] body #gab#gab .hero-pront-command{background:transparent!important;border:0!important;box-shadow:none!important;padding:0!important;height:auto!important;min-height:0!important;color:var(--s81-a)!important;font-size:11px!important;font-weight:600!important;text-decoration:underline;text-underline-offset:2px}
+/* cabeçalho do caso */
+html[data-hero-simples] body #gab#gab .hero-top-classif:has(.dashed,[data-secao="?"]){display:none}
+html[data-hero-simples] body #gab#gab .hero-v53-highlights{margin:2px 0 6px!important}
+/* Etapas: sem cartão; seletor como texto sublinhado; fluxo numa linha, sem ícones em círculo */
+html[data-hero-simples] body #gab#gab section.hero-steps{border:0!important;background:transparent!important;box-shadow:none!important;padding:8px 0 4px!important;border-top:1px solid var(--s81-l)!important;border-radius:0!important;margin-top:6px!important}
+html[data-hero-simples] body #gab#gab .hero-steps-head{min-height:0!important;padding:0 0 4px!important}
+html[data-hero-simples] body #gab#gab .hero-v53-dock-tabs button{background:transparent!important;border:0!important;border-bottom:2px solid transparent!important;border-radius:0!important;padding:2px 0!important;margin-right:12px!important;font-size:11px!important;box-shadow:none!important}
+html[data-hero-simples] body #gab#gab .hero-v53-dock-tabs button[aria-selected=true],html[data-hero-simples] body #gab#gab .hero-v53-dock-tabs button.on{border-bottom-color:var(--s81-g)!important;color:var(--s81-i)!important}
+html[data-hero-simples] body #gab#gab .hero-sn-ind :is(button,span){border:0!important;background:transparent!important;padding:0 3px!important;box-shadow:none!important}
+html[data-hero-simples] body #gab#gab .pv-flowbox{border:0!important;background:transparent!important;padding:2px 0!important;margin:0!important}
+html[data-hero-simples] body #gab#gab .pv-flow{border:0!important;gap:0!important;min-height:0!important;background:transparent!important}
+html[data-hero-simples] body #gab#gab .pv-flow>*{border:0!important;background:transparent!important;padding:2px 4px!important;min-height:0!important;box-shadow:none!important}
+html[data-hero-simples] body #gab#gab .pv-flow svg,html[data-hero-simples] body #gab#gab .pv-flow :is(.pv-ic,.pv-flow-ic,i){display:none!important}
+html[data-hero-simples] body #gab#gab .pv-flow>*+*{border-left:1px solid var(--s81-l)!important}
+html[data-hero-simples] body #gab#gab .pv-flow :is(b,strong){font-size:11.5px!important}
+html[data-hero-simples] body #gab#gab .pv-flow :is(small,span){font-size:10.5px!important}
+/* designações: rótulo pequeno, campo baixo e sem caixa até o foco */
+html[data-hero-simples] body #gab#gab .hero-designacoes{gap:8px!important;padding:4px 0!important;border:0!important}
+html[data-hero-simples] body #gab#gab .hero-design-cell{font-size:10.5px!important;color:var(--s81-m)!important}
+html[data-hero-simples] body #gab#gab .hero-design-cell :is(input,select){height:24px!important;min-height:0!important;padding:0 2px!important;border:0!important;border-bottom:1px solid var(--s81-l)!important;border-radius:0!important;background:transparent!important;font-size:12px!important;box-shadow:none!important}
+html[data-hero-simples] body #gab#gab .hero-design-cell :is(input,select):focus{border-bottom-color:var(--s81-a)!important;outline:0}
+html[data-hero-simples] body #gab#gab .hero-v53-next{border:0!important;background:transparent!important;padding:0!important;min-height:0!important;justify-content:flex-end!important}
+html[data-hero-simples] body #gab#gab .hero-v53-next>:not(button){display:none!important}
+html[data-hero-simples] body #gab#gab .hero-v53-next button{border:0!important;background:transparent!important;height:auto!important;padding:2px 0!important;font-size:11px!important;color:var(--s81-a)!important}
+/* seções (Caso, Anotações, Questões, Etiquetas, Perfil, Pauta): sem faixa bege; título com filete */
+html[data-hero-simples] body #gab#gab :is(.hero-summary-complement,.hero-v53-painel)>h4.hero-editorial-heading-main,html[data-hero-simples] body #gab#gab .hero-summary-complement>h4.pm-mer-h{display:none!important}
+html[data-hero-simples] body #gab#gab :is(.hero-summary-complement,.hero-v53-painel,.hero-v53-painel-body,.hero-v53-profile){background:transparent!important;border:0!important;box-shadow:none!important;padding-left:0!important;padding-right:0!important;margin-top:0!important}
+html[data-hero-simples] body #gab#gab :is(.hero-summary-complement,.hero-v53-painel) :is(summary.hero-editorial-heading,h4.hero-editorial-heading){background:transparent!important;border:0!important;border-top:1px solid var(--s81-l)!important;border-radius:0!important;padding:8px 0!important;min-height:0!important;color:var(--s81-i)!important;font-size:12.5px!important;font-weight:650!important}
+html[data-hero-simples] body #gab#gab :is(.hero-summary-complement,.hero-v53-painel) details{border:0!important;background:transparent!important;box-shadow:none!important;margin:0!important;border-radius:0!important}
+html[data-hero-simples] body #gab#gab :is(.hero-summary-complement,.hero-v53-painel) :is(.hero-ann-panel,.hero-primary-note,.hero-primary-note>*,.hero-case-field,.gf,.pc-dl,.hero-tag-section){border-color:var(--s81-l)!important;box-shadow:none!important;background:transparent!important;border-radius:4px!important}
+html[data-hero-simples] body #gab#gab .hero-ann-notes .hero-primary-note>*{border:0!important;border-left:2px solid var(--s81-l)!important;padding:4px 0 4px 8px!important;margin:2px 0!important;border-radius:0!important}
+html[data-hero-simples] body #gab#gab :is(.hero-summary-complement,.hero-v53-painel) summary .btn{height:22px!important;min-height:0!important;padding:0 6px!important;font-size:10.5px!important;border-color:var(--s81-l)!important}
+html[data-hero-simples] body #gab#gab .hero-profile-panel :is(.pc-sh,.hero-v53-sec-h,[class*="-sh"]){background:transparent!important;border:0!important}
+html[data-hero-simples] body #gab#gab .hero-profile-panel table,html[data-hero-simples] body #gab#gab .hero-profile-panel :is(.hero-top-page,section,div){box-shadow:none!important}
+/* roteiro da Triagem: fases como rótulo, passos sem cor nem bolha, documentos em linhas */
+html[data-hero-simples] body #gab#gab :is(.hero-tri-with-dock,.hero-route-production) ol.rt{padding-left:0!important;margin-left:0!important}
+html[data-hero-simples] body #gab#gab :is(.hero-tri-with-dock,.hero-route-production) ol.rt::before{display:none!important}
+html[data-hero-simples] body #gab#gab :is(.hero-tri-with-dock,.hero-route-production) ol.rt>li.rt-f{background:transparent!important;border:0!important;border-bottom:1px solid var(--s81-l)!important;border-radius:0!important;padding:14px 0 4px!important;margin:0!important;min-height:0!important;color:var(--s81-g)!important;font-size:9.5px!important;letter-spacing:.12em;text-transform:uppercase;box-shadow:none!important}
+html[data-hero-simples] body #gab#gab :is(.hero-tri-with-dock,.hero-route-production) ol.rt>li.rt-f::before{display:none!important}
+html[data-hero-simples] body #gab#gab :is(.hero-tri-with-dock,.hero-route-production) ol.rt>li.rt-f .rt-phase-toggle{height:18px!important;border:0!important;background:transparent!important}
+html[data-hero-simples] body #gab#gab :is(.hero-tri-with-dock,.hero-route-production) ol.rt>li.rt-p{padding-left:0!important;margin:0!important;border:0!important}
+html[data-hero-simples] body #gab#gab :is(.hero-tri-with-dock,.hero-route-production) ol.rt>li.rt-p::before,html[data-hero-simples] body #gab#gab :is(.hero-tri-with-dock,.hero-route-production) ol.rt>li.rt-p::after{display:none!important}
+html[data-hero-simples] body #gab#gab :is(.hero-tri-with-dock,.hero-route-production) .rt-i{display:none!important}
+html[data-hero-simples] body #gab#gab :is(.hero-tri-with-dock,.hero-route-production) .rt-c{background:transparent!important;border:0!important;border-bottom:1px solid var(--s81-l)!important;border-radius:0!important;box-shadow:none!important;margin:0!important;padding:0!important}
+html[data-hero-simples] body #gab#gab :is(.hero-tri-with-dock,.hero-route-production) .rt-h{background:transparent!important;border:0!important;border-radius:0!important;padding:8px 0 2px!important;min-height:0!important;box-shadow:none!important}
+html[data-hero-simples] body #gab#gab :is(.hero-tri-with-dock,.hero-route-production) .rt-h b{font-size:12.5px!important;font-weight:650!important;color:var(--s81-i)!important}
+html[data-hero-simples] body #gab#gab :is(.hero-tri-with-dock,.hero-route-production) .rt-step-strip{background:transparent!important;border:0!important;padding:0 0 4px!important;min-height:0!important;font-size:10.5px!important;color:var(--s81-m)!important}
+html[data-hero-simples] body #gab#gab :is(.hero-tri-with-dock,.hero-route-production) .rt-b{background:transparent!important;border:0!important;padding:4px 0 10px!important}
+html[data-hero-simples] body #gab#gab :is(.hero-tri-with-dock,.hero-route-production) .rt-b .gr{background:transparent!important;border:0!important;box-shadow:none!important;padding:0!important}
+html[data-hero-simples] body #gab#gab .pv-docrefs{gap:0!important;margin:0 0 4px!important}
+html[data-hero-simples] body #gab#gab .pv-docref{background:transparent!important;border:0!important;border-left:2px solid var(--s81-l)!important;border-radius:0!important;box-shadow:none!important;padding:2px 0 2px 8px!important;margin:2px 0!important;font-size:11px!important}
+html[data-hero-simples] body #gab#gab .pv-docref :is(b,strong,h5){font-size:11px!important}
+html[data-hero-simples] body #gab#gab .pv-docref :is(p,small){font-size:10.5px!important;margin:0!important}
+/* opções (Tempestivo, Intempestivo...) e campos: mais baixos */
+html[data-hero-simples] body #gab#gab :is(.rt-b,.hero-case-grid) :is(.chip,.opt,label.op,button.op,.seg button){padding:1px 8px!important;min-height:0!important;height:auto!important;font-size:11px!important}
+html[data-hero-simples] body #gab#gab :is(.rt-b,.hero-case-grid) :is(input:not([type=checkbox]):not([type=radio]),select){height:26px!important;min-height:0!important;font-size:12px!important}
+/* rodapé da Triagem (Em foco | Lista, navegação): uma linha fina */
+html[data-hero-simples] body #gab#gab .hero-route-footer-tools{padding:4px 0!important;border:0!important;border-top:1px solid var(--s81-l)!important;box-shadow:none!important;background:var(--p53-surface,#fbfaf5)!important}
+html[data-hero-simples] body #gab#gab .hero-route-modes button{height:24px!important;min-height:0!important;padding:0 8px!important;font-size:11px!important}
+/* Autos: o índice sem cartão e os seletores em texto */
+html[data-hero-simples] body #gab#gab :is(.au-idx,.hero-doc-index,.pc.au,.au-card){border:0!important;box-shadow:none!important;background:transparent!important;padding-left:0!important;padding-right:0!important}
+/* cores por passo e faixas do Resumo vêm de variáveis: na versão simples, todas neutras (o #gab#gab vence as regras do desenho v53) */
+html[data-hero-simples] body #gab#gab ol.rt>li.hero-route-step,html[data-hero-simples] body #gab#gab ol.rt>li.hero-route-step[data-route-tone]{--rs-head:transparent!important;--rs-body:transparent!important;--rs-edge:transparent!important;--rs-ink:var(--s81-m)!important}
+html[data-hero-simples] body #gab#gab{--sum-head:transparent;--sum-sub:transparent;--sum-edge:var(--s81-l);--sum-paper:transparent}
+/* etapas: o marcador vira um ponto pequeno (o clique para marcar continua) */
+html[data-hero-simples] body #gab#gab .pv-stage-btn{width:12px!important;height:12px!important;min-width:0!important;min-height:0!important;padding:0!important;border-width:1.5px!important;margin:0 auto 3px!important;box-shadow:none!important}
+html[data-hero-simples] body #gab#gab .pv-stage-btn svg{display:none!important}
+html[data-hero-simples] body #gab#gab .pv-stage{padding:4px 2px!important;gap:1px!important}
+html[data-hero-simples] body #gab#gab .hero-secao-vazia{display:none!important}
+/* anotações: notas sem caixa, com filete; botões sem contorno */
+html[data-hero-simples] body #gab#gab :is(.hero-case-annotations,.hero-ann-group,.hero-ann-unified){border:0!important;box-shadow:none!important;background:transparent!important;padding-left:0!important;padding-right:0!important}
+html[data-hero-simples] body #gab#gab .hero-ann-card{border:0!important;border-left:2px solid var(--s81-l)!important;border-radius:0!important;background:transparent!important;box-shadow:none!important;padding:4px 0 4px 10px!important;margin:4px 0!important}
+html[data-hero-simples] body #gab#gab .hero-ann-card.hero-ann-detail-featured{border-left-color:var(--s81-g)!important}
+html[data-hero-simples] body #gab#gab :is(.hero-ann-action,.hero-note-pin){border:0!important;background:transparent!important;box-shadow:none!important;min-height:0!important;height:20px!important;padding:0 4px!important}
+html[data-hero-simples] body #gab#gab .hero-summary-complement :is(h5,.hero-ann-panel>header,.hero-ann-panel>h4){background:transparent!important;border:0!important;padding:6px 0 2px!important}
+/* perfil do processo: blocos sem cartão */
+html[data-hero-simples] body #gab#gab .hero-v53-painel :is(.card.pc-sec,.hero-profile-band,.pc-ps){border:0!important;border-top:1px solid var(--s81-l)!important;border-radius:0!important;box-shadow:none!important;background:transparent!important;padding-left:0!important;padding-right:0!important}
+html[data-hero-simples] body #gab#gab .hero-v53-painel .hero-profile-band>:first-child{background:transparent!important;border:0!important}
+/* Pauta: números da sessão numa linha só, sem cartão nem barra; busca sem moldura; itens com filete */
+html[data-hero-simples] body #panel-pauta#panel-pauta .hero-v53-pa-metrics{display:grid!important;grid-template-columns:repeat(4,1fr)!important;gap:0!important;border:0!important;border-top:1px solid var(--s81-l)!important;border-bottom:1px solid var(--s81-l)!important;margin:6px 0!important;background:transparent!important}
+html[data-hero-simples] body #panel-pauta#panel-pauta .hero-v53-pa-metric{border:0!important;border-radius:0!important;background:transparent!important;box-shadow:none!important;padding:6px 4px!important;min-height:0!important;text-align:center}
+html[data-hero-simples] body #panel-pauta#panel-pauta .hero-v53-pa-metric+.hero-v53-pa-metric{border-left:1px solid var(--s81-l)!important}
+html[data-hero-simples] body #panel-pauta#panel-pauta .hero-v53-pa-metric::before,html[data-hero-simples] body #panel-pauta#panel-pauta .hero-v53-pa-metric::after{display:none!important}
+html[data-hero-simples] body #panel-pauta#panel-pauta .hero-v53-pa-metric>:not(.pa-m-value):not(:first-child){display:none!important}
+html[data-hero-simples] body #panel-pauta#panel-pauta .hero-v53-pa-metric>:first-child{font-size:9px!important;letter-spacing:.08em}
+html[data-hero-simples] body #panel-pauta#panel-pauta .pa-m-value{font-size:15px!important;justify-content:center}
+html[data-hero-simples] body #panel-pauta#panel-pauta .pa-m-value :is(small,span:not(:first-child),em){display:none!important}
+html[data-hero-simples] body #panel-pauta#panel-pauta .pa-busca{border:0!important;box-shadow:none!important;background:transparent!important;padding-left:0!important;padding-right:0!important}
+html[data-hero-simples] body #panel-pauta#panel-pauta .pa-busca .hero-rep-search-head{display:none!important}
+html[data-hero-simples] body #panel-pauta#panel-pauta .pa-it{border:0!important;border-left:2px solid var(--s81-l)!important;border-bottom:1px solid var(--s81-l)!important;border-radius:0!important;box-shadow:none!important;background:transparent!important}
+html[data-hero-simples] body #panel-pauta#panel-pauta .pa-it .pa-b{background:transparent!important;border:0!important;box-shadow:none!important}
+/* Repertório: a mesma moldura da busca, mais leve */
+html[data-hero-simples] body #panel-acervo#panel-acervo .hero-rep-search{border:0!important;box-shadow:none!important;background:transparent!important;padding-left:0!important;padding-right:0!important}
+html[data-hero-simples] body #panel-acervo#panel-acervo .hero-rep-search-head{display:none!important}
+/* Notificações: grupos de origem sem caixa */
+html[data-hero-simples] body #panel-del#panel-del :is(details,section,.ap-box,.hero-not-group){box-shadow:none!important}
+html[data-hero-simples] body #panel-del#panel-del details{border:0!important;border-top:1px solid var(--s81-l)!important;border-radius:0!important;background:transparent!important}
+html[data-hero-simples] body #panel-del#panel-del details>summary{background:transparent!important;border:0!important;padding:6px 0!important}
+html[data-hero-simples] body #gab#gab .hero-route-modes button{white-space:nowrap!important;line-height:22px!important}
