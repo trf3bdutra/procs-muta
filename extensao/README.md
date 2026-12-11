@@ -5,6 +5,13 @@ Nome desde a 0.19.3 (antes: Muta). Os identificadores internos (`window.Muta*`, 
 Extensão do Chrome/Edge (Manifest V3) que abre o **Muta** num painel lateral, ao lado dos autos e das tarefas do PJe 2º grau do TRF-3.
 Base: o HTML independente *muta-independente-prontuario-completo* (Prontuário + Acervo).
 
+## O que muda na 0.80.3 · Cortex desativado
+O Cortex (correção e comparação de minutas em /amicus/cortex/) saiu do sistema em 11/12/2026, a pedido do gestor. Na extensão:
+- sai a aba Lote (`lote.js`) e a fonte "Cortex" do Comparar, que já estavam fora da navegação desde a 0.45;
+- sai o selo **= Cortex** / **≠ Cortex** dos cartões da lista do PJe; ao atualizar, a extensão apaga o último confronto guardado (`muta-collectio-conf`), para o selo antigo não voltar;
+- sai o botão "Transferir texto do PJe ao Cortex" da Triagem.
+As seções abaixo são o histórico de cada versão: as que citam o Cortex descrevem como ele funcionava.
+
 ## O que muda na 0.70 · prontuário ampliado
 - Mantém os roteiros, a extração, OCR, seleção, gravação e exportação dos autos originais.
 - Classificação funcional multivalorada por ID, sugestões revisáveis e filtros sem alterar a cronologia; referências classificadas na produção. Não grava trechos de autos sigilosos na ficha compartilhada.

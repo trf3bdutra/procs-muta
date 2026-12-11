@@ -55,15 +55,8 @@ apoio/                         recursos de apoio à redação
   enciclopedia.json            Enciclopédia do modo avançado (servida só pelo /api/compendio, após o login): recursos, guias, rotina, PJe, competência, matérias, léxico
   usos-repertorio.json · .csv  em quais precedentes cada item do Vade Mecum é citado (gerado)
   ex-officio/                Ex Officio (/equipe/ na Vercel): login de cada servidor, cartões da pauta e das monocráticas e a ficha do processo;
-                               lotes/index.html: painel de lotes (/lotes/), página independente da navegação do Ex Officio, no mesmo padrão
-                               visual e com o mesmo login: matriz do lote, perfil de cada processo (prontuário da sessão) e minuta copiável;
-                               liga-se ao Ex Officio (/equipe/) e à Consulta do Modus Operandi (/modus/#consulta=AAAA-MM-DD/ITEM);
-                               lotes/previa.html: o Cortex (/amicus/cortex/; o anterior segue em /amicus/cortex/classico/):
-                               coleções Pauta (sessões ativas e lotes da pauta), Monocrática, Interlocutória e Despacho (monocráticas do
-                               Ex Officio, /api/pauta?mono=1, pelo tipo de ato) e Avulsas; fluxo da minuta, matriz padrão e própria
-                               (acervo/matrizes/ para a pauta e as decisões) e processo com versões e comparação, no layout da mesa de
-                               trabalho (coluna esquerda minimizável; ?layout=antigo volta ao anterior). Sem versão final
-                               importada, vale o acórdão ou a decisão publicada no Ementário (/jurisprudencia/indice.json.gz);
+                               o Cortex (correção e comparação de minutas, antes em lotes/ e /amicus/cortex/) foi desativado em 11/12/2026;
+                               as coleções de acervo/lotes seguem pela API (api/_lote.js) para a triagem do Caput e do Cognitio;
                                api/ grava em acervo/sessoes e, no mesmo commit, na ficha do processo em acervo/operacional.json (GH_TOKEN da Vercel)
   modus-operandi/               Modus Operandi: seções Ementário (precedentes), Editorial (Peças, Modelos, Parágrafos), Diretrizes e Consulta, numa pill própria ao lado da pill Início · Pauta (barra comum com a Ex Officio); modus-operandi.html (um só código; o que cada pessoa vê e edita depende do perfil em apoio/acessos.json) e modus-operandi-editor.html (/editor/: edita modelos, parágrafos, peças, diretrizes e normas e grava no procs-muta pelo servidor), com os usos automáticos embutidos
 
@@ -129,11 +122,11 @@ O **Caput** (`cmt-monitor.html`, antigo Painel Central) lê e grava nesta base, 
 `construtor.html` e `index.html` ainda leem e gravam no repositório `brndutra/gabcmt`, com a estrutura antiga de pastas.
 
 ### Amicus Curiae — separação das ferramentas
-- **Cortex** (`/amicus/cortex/`): lotes, coleções, versões e controle da produção; preserva a base `acervo/lotes`.
+- **Cortex**: desativado em 11/12/2026 (as correções ficam fora do sistema); `/amicus/cortex/` redireciona ao Ex Officio. A base `acervo/lotes` segue para a triagem.
 - **Collectio** (`/amicus/collectio/`): consulta, curadoria e edição dos bancos `modelos/modelos.json` e `modelos/paragrafos.json`.
 - **Compendium** (`/amicus/compendium/`): Minutário e elaboração de minutas, além dos referenciais jurídicos. Os bancos são compartilhados como fontes canônicas, sem duplicação.
 
 ### Barras por família (`apoio/amicus/header.py`)
 - **Amicus Curiae (equipe):** portal `/amicus/`, Compendium, Collectio e Collegium; a barra mostra a ferramenta e o atalho do Ex Officio, sem as ferramentas do gestor.
-- **Caput (gestor):** Caput (`/caput/`), Cognitio (`/cognitio/`) e Cortex (`/amicus/cortex/`); a marca leva ao Caput e cada página mostra Ex Officio e as outras duas.
+- **Caput (gestor):** Caput (`/caput/`) e Cognitio (`/cognitio/`); a marca leva ao Caput e cada página mostra Ex Officio e a outra.
 - **Ex Officio:** barra própria, porta de entrada do trabalho diário.
