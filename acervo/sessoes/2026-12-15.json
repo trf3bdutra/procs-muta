@@ -3,7 +3,7 @@
  "versao": 1,
  "nome": "15/12/2026",
  "date": "2026-12-15",
- "atualizadoEm": "2026-12-11T22:56:44.296Z",
+ "atualizadoEm": "2026-12-11T22:56:55.763Z",
  "itens": [
   {
    "cnj": "5007018-67.2024.4.03.6000",
@@ -3731,7 +3731,7 @@
    "criterioCorrecao": "regra · seção (correção)",
    "julgamento": "",
    "resultado": "",
-   "dataMinuta": "",
+   "dataMinuta": "2026-12-11",
    "dataCorrecao": "",
    "dataLiberacao": "",
    "obs": "",
@@ -3772,7 +3772,8 @@
      "item": 72,
      "autos": 0
     },
-    "editadoPor": "Index"
+    "editadoPor": "Bruno",
+    "editadoEm": "2026-12-11T22:56:55.763Z"
    }
   },
   {
