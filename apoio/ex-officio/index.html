@@ -77,6 +77,8 @@
   return { dados: D, lista: lista, norm: norm, classe: classe, eh: eh, recorrente: recorrente, coerente: coerente, rotulo: function (c) { var f = campo(c); return f ? f.rotulo : c; } };
 });
 </script><!-- voc:fim -->
+<script>/* 0.82 · o Ex Officio mora na raiz do site: aberto por /office/ ou /exofficio/ (sem parâmetros), o endereço vira /#… sem recarregar */
+try{if(/^\/(?:office|exofficio)\/?(?:index\.html)?$/.test(location.pathname)&&!location.search&&window.top===window)history.replaceState(null,'','/'+location.hash);}catch(e){}</script>
 <script>/^\/cmt(\/|$)/.test(location.pathname)&&document.querySelectorAll('link[data-cmt-rel]').forEach(function(l){l.href=l.getAttribute('data-cmt-rel')})</script>
 <!-- /favicon:cmt -->
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -5581,7 +5583,7 @@ function ppMarca(id){Array.prototype.forEach.call(document.querySelectorAll('#pp
 /* 01 Controle abre o Mural; as pautas ficam nas subabas */
 document.querySelector('.tabs').addEventListener('click',function(e){var a=e.target.closest('[data-vw]');if(!a)return;e.preventDefault();var v=a.getAttribute('data-vw');vista(v==='pauta'?'inicio':v);});
 /* a página inicial (Mural) não tem aba: abre pela marca e pelo nome "Ex Officio." no canto esquerdo */
-document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('[data-home]');if(!a)return;e.preventDefault();if(document.body.classList.contains('cmt-pg')&&/\/cmt\/?$/.test(location.pathname)){location.href='/office/#inicio';return;}vista('inicio');window.scrollTo(0,0);});
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('[data-home]');if(!a)return;e.preventDefault();if(document.body.classList.contains('cmt-pg')&&/\/cmt\/?$/.test(location.pathname)){location.href='/#inicio';return;}vista('inicio');window.scrollTo(0,0);});
 function painel(){$('#hist').innerHTML='<div class="empty">Lendo…</div>';
   return Promise.all([api('/api/painel?entregas=1'),api('/api/ausencias').catch(function(){return {registros:[],tipos:[]};})]).then(function(r){P.dados=r[0];P.aus=r[1].registros||[];P.perfil=r[1].perfil||{};P.tipos=r[1].tipos||[];P.atualizado=Date.now();inicio();hcAtualizar();if(!PAINEL_GAB)try{MU.montar(P.dados,{eu:U.eu,papel:U.gestor?'Gestão':U.assessoria?'Assessoria':'Equipe',minhas:hcMinhas,ordem:hcOrdemData,abrir:muAbrir,entrega:hcAbrir,meta:muMeta,etapa:muEtapa});}catch(e){console.error(e);}}).catch(falha);}
 
@@ -7598,7 +7600,7 @@ function cmtFicha(c,box){if(!c)return;if(!window.CMTFicha){toast('Ficha indispon
   CMTFicha.abrir(c,{lista:L.length?L:[c],leitura:true,teor:true,avisar:function(t){toast(t);},
     carregar:function(n){return api('/api/pauta?ficha='+encodeURIComponent(n));},
     gravar:function(){return Promise.reject(new Error('O painel do Desembargador abre a ficha só para leitura.'));},
-    irPara:link?null:function(g){location.href='/office/#'+((typeof CE_VW!=='undefined'&&CE_VW[g])||'pauta');}});}
+    irPara:link?null:function(g){location.href='/#'+((typeof CE_VW!=='undefined'&&CE_VW[g])||'pauta');}});}
 document.addEventListener('keydown',function(e){if((e.key==='Enter'||e.key===' ')&&e.target&&e.target.classList&&e.target.classList.contains('cmt-cnjf')){e.preventDefault();e.target.click();}});
 function cmtEndereco(){return /^#cmt/.test(location.hash)||/\/cmt\/?$/.test(location.pathname);}
 /* o endereço próprio do painel abre direto, sem entrada e sem perfil: a chave do link é a credencial */

@@ -12,7 +12,7 @@
  var p=location.pathname.replace(/\/index\.html$/,'').replace(/\/+$/,''),h=location.hash.slice(1),m=/^\/(?:caput|monitor)\/([a-z]+)/.exec(p)||/^\/(triagem|pautas)$/.exec(p);
  var pg=(h&&/^(pautas|coordenacao|comunicacao|chefia|fila)$/.test(h))?h:m?m[1]:'chefia';if(pg==='fila')pg='triagem';if(pg==='pautas')pg='pautamento';if(pg==='inteligencia'||pg==='escaninhos')pg='chefia';
  /* triagem unificada: a do Caput aberta direto vai para a 03 Triagem do Ex Officio */
- var destino=pg==='triagem'?'/office/#triagem':'/office/#caput'+(pg==='chefia'?'':':'+pg);
+ var destino=pg==='triagem'?'/#triagem':'/#caput'+(pg==='chefia'?'':':'+pg);
  R.classList.add('cap-redir');var mostra=function(){R.classList.remove('cap-redir');};setTimeout(mostra,4000);
  fetch('/api/acesso',{cache:'no-store',credentials:'same-origin'}).then(function(r){return r.ok?r.json():{};}).catch(function(){return {};}).then(function(a){
   if(a&&a.soTriagem){mostra();return;}location.replace(destino);});})();</script>
@@ -2295,7 +2295,7 @@ const voPrazo = (x) => x.prazo || '';
 const voBr = (d) => d ? d.slice(8, 10) + '/' + d.slice(5, 7) : '';
 function voSit(x) { const p = voPrazo(x); if (x.origem === 'urgencia') return ['ur', 'urgente']; if (!p) return ['sp', 'sem prazo']; if (p < HOJE) return ['at', 'atrasada · ' + voBr(p)]; if (p === HOJE) return ['hj', 'hoje']; return ['fu', voBr(p)]; }
 function voPinta(soLista) { const el = $('#cg-vo'); if (!el) return; const st = $('#vo-st');
-  if (VO.err === 'login') { if (st) st.textContent = ''; el.innerHTML = '<p class="cg-status">Entre no <a href="/office/" target="_blank" rel="noopener">Ex Officio</a> neste navegador para ver as entregas do gabinete; depois clique em ↻ Atualizar.</p>'; return; }
+  if (VO.err === 'login') { if (st) st.textContent = ''; el.innerHTML = '<p class="cg-status">Entre no <a href="/" target="_blank" rel="noopener">Ex Officio</a> neste navegador para ver as entregas do gabinete; depois clique em ↻ Atualizar.</p>'; return; }
   if (VO.err && !VO.d) { if (st) st.textContent = ''; el.innerHTML = '<p class="cg-status">As entregas não carregaram (' + esc(VO.err) + '). Clique em ↻ Atualizar.</p>'; return; }
   if (!VO.d) return;
   if (st) st.textContent = 'atualizado ' + new Date(VO.t).toLocaleTimeString('pt-BR', { hour: '2-digit', minute: '2-digit' });
@@ -2493,7 +2493,7 @@ function vChefia(){
     '<div class="cg-faixa">'+kpi(nP(ALL.length),'processos na fonte')+kpi(nP(U.length),'em triagem')+kpi(nP(apt),'aptos sem pendência')+kpi(nf(sessoes().length),'sessões futuras')+'</div>'+
     '<div class="cg-acv"><button class="btn pri" data-cg-acervo="1" title="Planilhas do PJe e do Power BI → carga → fonte no GitHub, com complementação pelo DataJud">Importar / atualizar acervo</button><a class="btn" href="/extensao/muta-pje.zip" download="muta-pje.zip" title="Extensão HERO18810 (assistente do Gab. Muta) para o Chrome (painel lateral no PJe: prontuário, triagem, comparativo, conformidade e transferência do texto para o Collectio). Instalar: descompacte o .zip, abra chrome://extensions, ative o Modo do desenvolvedor e clique em Carregar sem compactação, apontando a pasta descompactada.">⬇ HERO18810 (extensão do PJe)</a></div></div>'+
     /* Visão operacional: entregas e providências em aberto de todo o gabinete, lidas da mesma API do Mural do Ex Officio (mesmo login) e desenhadas aqui */
-    cx('Visão operacional','Todo o gabinete · entregas e providências em aberto','<span class="cg-tb"><span class="cg-status" id="vo-st"></span><button class="btn" type="button" data-vo-at="1">↻ Atualizar</button><a class="btn" href="/office/" target="_blank" rel="noopener">Ex Officio ↗</a></span>','<div id="cg-vo"><p class="cg-status">Lendo as entregas…</p></div>','cg-vop')+
+    cx('Visão operacional','Todo o gabinete · entregas e providências em aberto','<span class="cg-tb"><span class="cg-status" id="vo-st"></span><button class="btn" type="button" data-vo-at="1">↻ Atualizar</button><a class="btn" href="/" target="_blank" rel="noopener">Ex Officio ↗</a></span>','<div id="cg-vo"><p class="cg-status">Lendo as entregas…</p></div>','cg-vop')+
     /* Registro de atividades: quem fez o quê, em todos os apps e no painel do Desembargador (api/_atividades.js) */
     '<section class="cg-px cg-atvp'+(LS.get('cg_atv_ab',false)?'':' cg-min')+'"><header><button type="button" class="cg-atv-tg" data-atv-min="1" aria-expanded="'+!!LS.get('cg_atv_ab',false)+'" title="Mostrar ou recolher o registro"><i>▸</i><b>Registro de atividades</b></button><span class="cg-tb"><span class="cg-status" id="atv-st"></span><button class="btn" type="button" data-atv-at="1">↻ Atualizar</button></span></header><div id="cg-atv"><p class="cg-status">Lendo o registro…</p></div></section>'+
     cx('Calendário do gabinete','Sessões, marcos, afazeres e dias sem expediente','','<div id="cg-cal"><p class="cg-status">Calendário carregando…</p></div><div id="cg-forense">'+calForense()+'</div><div id="cg-aus"><p class="cg-status" style="padding:12px 14px">Lendo as ausências da equipe…</p></div>','cg-cal')+
@@ -2727,7 +2727,7 @@ function vComunicacao(){
   const tile=(ic,t,sub,attr,bt)=>'<button type="button" class="cm-tile" '+attr+'><span class="cm-ic">'+ic+'</span><span><b>'+t+'</b><small>'+sub+'</small></span><em>'+bt+'</em></button>';
   return '<div class="wrap cg-chefia cg-com"><div class="cg-top"><div><p class="k">Canais do gabinete</p><h1>Comunicação.</h1></div>'+
     '<div class="cg-faixa">'+kpi('cm-k-tot','avisos publicados')+kpi('cm-k-vig','em vigor')+kpi('cm-k-fix','fixados no topo')+kpi('cm-k-urg','urgentes em vigor')+'</div>'+
-    '<div class="cg-acv"><a class="btn" href="/office/" target="_blank" rel="noopener">Abrir o Ex Officio ↗</a></div></div>'+
+    '<div class="cg-acv"><a class="btn" href="/" target="_blank" rel="noopener">Abrir o Ex Officio ↗</a></div></div>'+
     '<div class="cm-grid">'+cx('Publicar','Aviso ou notificação para a equipe','',form,'cm-pub')+
     cx('Histórico','Avisos recentes','<span class="cg-tb"><span class="cg-status" id="cm-h-st"></span></span>','<div id="cg-com-hist" class="cm-hist"><p class="cg-status" style="padding:12px 14px">Carregando…</p></div>','cm-his')+'</div>'+
     cx('WhatsApp do Dr.','Mensagem ao desembargador pelo Zernio','<span class="cg-tb"><span class="cg-status" id="wa-cfg"></span></span>',
@@ -2736,8 +2736,8 @@ function vComunicacao(){
       '<div class="cm-ft"><p id="wa-st" class="cg-status"></p><button class="btn pri" type="submit">Enviar ao WhatsApp</button></div></form>'+
       '<div class="wa-h"><span class="cm-k">Últimos envios</span><div id="wa-hist"><p class="cg-status">Carregando…</p></div></div></div>','cm-wa')+
     cx('Canais','Onde a comunicação continua','','<div class="cm-tiles">'+
-      tile('✉','Comunicações do gabinete','notificações, diligências e painel do gabinete no Ex Officio','data-cg-url="/office/#cmt"','Abrir ↗')+
-      tile('⚑','Preferências e sustentações','pedidos vinculados à pauta e fechamento diário','data-cg-url="/office/#controle"','Abrir ↗')+
+      tile('✉','Comunicações do gabinete','notificações, diligências e painel do gabinete no Ex Officio','data-cg-url="/#cmt"','Abrir ↗')+
+      tile('⚑','Preferências e sustentações','pedidos vinculados à pauta e fechamento diário','data-cg-url="/#controle"','Abrir ↗')+
       tile('▤','Pautas','sessões, esteira e publicação da pauta','data-cg-go="pautas"','Ir →')+'</div>'+
       '<p class="cm-nota">O envio e o histórico usam o mesmo endpoint de notificações do Ex Officio. Sem login no Ex Officio neste navegador, o histórico não carrega e a publicação avisa; entre por “Abrir o Ex Officio”.</p>')+
   '</div>';
@@ -2779,7 +2779,7 @@ async function cgComCarregar(){ waCarregar();
     const vig=R.filter((a)=>!a.ate||String(a.ate).slice(0,10)>=HOJE), k=(id,v)=>{const el=$('#'+id);if(el)el.textContent=nf(v);};
     k('cm-k-tot',R.length);k('cm-k-vig',vig.length);k('cm-k-fix',vig.filter((a)=>a.fixo).length);k('cm-k-urg',vig.filter((a)=>a.nivel==='urgente').length);
     h.innerHTML=L.length?L.map((a)=>cmCartao(a)).join(''):'<p class="cg-status" style="padding:12px 14px">Nenhum aviso publicado.</p>';if(st)st.textContent=L.length?L.length+' mais recentes':'';}
-  catch(e){cmEquipe([]);h.innerHTML='<p class="cg-status" style="padding:12px 14px">O histórico não carregou nesta sessão ('+esc(e.message)+'). Entre no <a href="/office/" target="_blank" rel="noopener">Ex Officio</a> e volte a esta página.</p>';if(st)st.textContent='';}
+  catch(e){cmEquipe([]);h.innerHTML='<p class="cg-status" style="padding:12px 14px">O histórico não carregou nesta sessão ('+esc(e.message)+'). Entre no <a href="/" target="_blank" rel="noopener">Ex Officio</a> e volte a esta página.</p>';if(st)st.textContent='';}
 }
 /* ---------- Início (painel incorporado à Inteligência) ---------- */
 function matrizTriagem() {
@@ -4002,7 +4002,7 @@ D.addEventListener('click', (e) => {
  const regra=e.target.closest('[data-cg-regra]'); if(regra){abrirRegras(regra.dataset.cgRegra);return;}
  const ch=e.target.closest('[data-cg-chefia]'); if(ch){const k=ch.dataset.cgChefia||'escopo'; if(/^(equipe|designacao|produtividade)$/.test(k)){CG_COORD_ABA=k;ir('coordenacao');} else {CG_CHEFIA_ABA=k;ir('chefia');} return;}
  const go=e.target.closest('[data-cg-go]'); if(go){ir(go.dataset.cgGo);return;}
- const url=e.target.closest('[data-cg-url]'); if(url){ /* dentro do Ex Officio, o endereço do Ex Officio abre na página de fora (não um Ex Officio dentro do Caput) */ const alvo=url.dataset.cgUrl; if(W.parent!==W&&/^\/(?:office|exofficio)\//.test(alvo)){ try{ W.top.location.hash=alvo.split('#')[1]||''; return; }catch(x){} } W.location.href=alvo;return;}
+ const url=e.target.closest('[data-cg-url]'); if(url){ /* dentro do Ex Officio, o endereço do Ex Officio abre na página de fora (não um Ex Officio dentro do Caput) */ const alvo=url.dataset.cgUrl; if(W.parent!==W&&/^\/(?:(?:office|exofficio)\/)?#/.test(alvo)){ try{ W.top.location.hash=alvo.split('#')[1]||''; return; }catch(x){} } W.location.href=alvo;return;}
  if(e.target.closest('[data-cg-acervo]')){$('#bt-acervo').click();return;}
  const rm=e.target.closest('[data-cg-rmodel]'); if(rm){CG_REL.id=rm.dataset.cgRmodel;CG_REL.titulo='';CG_REL.sub='';render();return;}
  const cap=e.target.closest('[data-cg-cap]'); if(cap){CG_REL.caps[cap.dataset.cgCap]=cap.checked;cgRelAtualizar();return;}

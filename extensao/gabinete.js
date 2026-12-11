@@ -240,7 +240,7 @@ function cartao(s) {
     (dl ? '<dl class="pc-dl">' + dl + '</dl>' : '') +
     (partes ? '<div class="pc-ps">' + partes + '</div>' : '') +
     (etq.length ? '<div class="pc-etq">' + etq.map(function (e) { return '<span class="chip">' + esc(e) + '</span>'; }).join('') + '</div>' : '') +
-    '<div class="pc-u"><span>' + esc(s.usuario) + (s.gestor ? ' · gestor' : '') + '</span><button type="button" class="lnk" data-g="atualizar">Atualizar</button><a class="lnk" target="_blank" rel="noopener noreferrer" href="' + SITE + '/exofficio/">Ex Officio</a><button type="button" class="lnk" data-sair>Sair</button></div>' +
+    '<div class="pc-u"><span>' + esc(s.usuario) + (s.gestor ? ' · gestor' : '') + '</span><button type="button" class="lnk" data-g="atualizar">Atualizar</button><a class="lnk" target="_blank" rel="noopener noreferrer" href="' + SITE + '/">Ex Officio</a><button type="button" class="lnk" data-sair>Sair</button></div>' +
     '</section>';
 }
 

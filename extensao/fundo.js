@@ -249,7 +249,7 @@ chrome.notifications.onClicked.addListener(function (id) {
   if (/^(rel|cheg):/.test(id)) return abrir(chrome.runtime.getURL('relatorio.html') + (/^rel:/.test(id) ? '#' + id.slice(4) : ''));
   if (/^app:/.test(id)) return chrome.storage.session.get('muta-app').then(function (o) {
     var e = ((o['muta-app'] || {}).eventos || []).filter(function (x) { return 'app:' + x.id === id; })[0] || {};
-    abrir(e.link && /^https:\/\//.test(e.link) ? e.link : SITE + '/exofficio/');
+    abrir(e.link && /^https:\/\//.test(e.link) ? e.link : SITE + '/');
   });
   chrome.notifications.clear(id);
 });

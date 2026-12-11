@@ -17,7 +17,7 @@ test('Ex Officio: página Triagem só para "tria" (e gestor), com o Cognitio por
 
 test('Cognitio: aberto direto vai ao Ex Officio; dentro dele sem cabeçalho; sem "tria" não entra; consulta segue', () => {
   const c = ler('cognitio/index.html');
-  assert.match(c, /location\.replace\('\/office\/#triagem'/);
+  assert.match(c, /location\.replace\('\/#triagem'/);
   assert.match(c, /!q\.has\('consulta'\)/);
   assert.match(c, /html\.cog-embed #marca/);
   assert.match(c, /!COG_SESSAO\.gestor&&!COG_SESSAO\.tria&&!chaveCons/);
@@ -88,7 +88,7 @@ test('0.82 · Caput dentro do Ex Officio, só do gestor, com as páginas como su
   /* balão: surge no mouseover/foco do item do menu e some ao sair; em tela de toque, fica sob o item ativo */
   assert.match(h, /t\.addEventListener\('mouseover'/); assert.match(h, /function nxSubEsconde\(/); assert.match(h, /matchMedia\('\(hover: none\)'\)/);
   const c = ler('caput/triagem/index.html');
-  assert.match(c, /var destino=pg==='triagem'\?'\/office\/#triagem':'\/office\/#caput'\+\(pg==='chefia'\?'':':'\+pg\);/); assert.match(c, /location\.replace\(destino\)/); assert.match(c, /<h1>Caput\.<\/h1>/);
+  assert.match(c, /var destino=pg==='triagem'\?'\/#triagem':'\/#caput'\+\(pg==='chefia'\?'':':'\+pg\);/); assert.match(c, /location\.replace\(destino\)/); assert.match(c, /<h1>Caput\.<\/h1>/);
   assert.match(c, /q\.has\('acesso'\)/); assert.match(c, /a&&a\.soTriagem/);
   assert.match(c, /html\.cap-embed #marca\{display:none/); assert.match(c, /html\.cap-embed:not\(\.cap-escuro\),html\.cap-embed:not\(\.cap-escuro\) body\{background:transparent/); assert.match(c, /cap-escuro/); assert.match(c, /html\.cap-embed:not\(\.cap-escuro\) #top\{background:var\(--cap-fundo/);
   assert.match(c, /tipo: 'caput-aba'/); assert.match(c, /W\.__caputIr =/);
@@ -181,4 +181,12 @@ test('0.82 · Monocráticas é a 1ª subaba do 01 Controle, separada das pautas;
   assert.match(h, /<b class="sub-ex-g sub-ex-sep">Pautas ativas<\/b>/);
   assert.match(h, /function nxSubAlvo\(v\)\{return \(v==='pauta'\|\|v==='inicio'\|\|v==='mono'\)\?'ses-tabs'/);
   assert.match(h, /01 \/ Controle · Monocráticas/);
+});
+
+test('0.82 · Ex Officio na raiz do site (sem /office nos endereços); /office/ e /exofficio/ seguem abrindo e o endereço vira a raiz', () => {
+  const h = ler('apoio/ex-officio/index.html'), wf = ler('.github/workflows/vercel-caput.yml');
+  assert.match(wf, /cp apoio\/ex-officio\/index\.html site\/public\/index\.html/);
+  assert.ok(!wf.includes('{"source":"/","destination":"/monitor/index.html"'));
+  assert.match(h, /history\.replaceState\(null,'','\/'\+location\.hash\)/);
+  assert.ok(!/'\/office\/#/.test(ler('cognitio/index.html')) && !/'\/office\/#/.test(ler('caput/triagem/index.html')));
 });
