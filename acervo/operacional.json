@@ -6,7 +6,7 @@
   "arquivo": "acervo/fonte.json",
   "chave": "processo"
  },
- "atualizado_em": "2026-12-11T23:03:31.484Z",
+ "atualizado_em": "2026-12-11T23:03:40.742Z",
  "registros": [
   {
    "processo": "0000011-75.2025.4.03.6000",
@@ -240692,7 +240692,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-11T14:47:43.129Z",
+    "atualizado_em": "2026-12-11T23:03:40.742Z",
     "Sentença - Data": "26/11/2024",
     "Autos - Inteiro teor": "Peça essencial sem texto",
     "Autos - Peças essenciais sem texto": "322585261 (Procuração/substabelecimento com reserva de poderes); 322585259 (Outras peças); 322584377 (Procuração/Habilitação); 322585238 (Outros Documentos)",
@@ -240768,7 +240768,7 @@
    "producao": {
     "Destino": "Sessão",
     "SERVIDOR": "José",
-    "MINUTADO": "",
+    "MINUTADO": "2026-12-11",
     "Refinado": "",
     "CORRETOR": "Bruno",
     "CORRIGIDO": "",
@@ -240819,7 +240819,8 @@
       "resultado": ""
      }
     ]
-   }
+   },
+   "controles": {}
   },
   {
    "processo": "5003367-14.2026.4.03.0000",
