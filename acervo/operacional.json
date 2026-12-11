@@ -6,7 +6,7 @@
   "arquivo": "acervo/fonte.json",
   "chave": "processo"
  },
- "atualizado_em": "2026-12-11T21:45:08.937Z",
+ "atualizado_em": "2026-12-11T22:17:22.198Z",
  "registros": [
   {
    "processo": "0000011-75.2025.4.03.6000",
@@ -294629,7 +294629,7 @@
   {
    "processo": "5007018-67.2024.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-11T20:17:21.867Z",
+    "atualizado_em": "2026-12-11T22:17:22.198Z",
     "Autos - Inteiro teor": "Peça essencial sem texto",
     "Autos - Peças essenciais sem texto": "404532831 (Procuração/substabelecimento sem reserva de poderes)",
     "Autos - Extraído em": "2026-11-21",
@@ -294643,6 +294643,211 @@
      {
       "tipo": "Memoriais — P memoriais 3480750654",
       "ids": "414621695"
+     },
+     {
+      "tipo": "Intimação de Pauta",
+      "ids": "413773532",
+      "data": "2026-11-19"
+     },
+     {
+      "tipo": "Intimação de Pauta",
+      "ids": "413773522",
+      "data": "2026-11-19"
+     },
+     {
+      "tipo": "Intimação de Pauta",
+      "ids": "413773505",
+      "data": "2026-11-19"
+     },
+     {
+      "tipo": "Intimação de Pauta",
+      "ids": "413709630",
+      "data": "2026-11-19"
+     },
+     {
+      "tipo": "Intimação de Pauta",
+      "ids": "413709618",
+      "data": "2026-11-19"
+     },
+     {
+      "tipo": "Intimação de Pauta",
+      "ids": "413709604",
+      "data": "2026-11-19"
+     },
+     {
+      "tipo": "Informação",
+      "ids": "404532866",
+      "data": "2026-10-15"
+     },
+     {
+      "tipo": "Contrarrazões (P CONTRARRAZÕES 3352950505 EM 27/08/2026 17:19:01)",
+      "ids": "404532863",
+      "data": "2026-08-27"
+     },
+     {
+      "tipo": "Documentos Diversos (A ANEXO 3352950507 EM 27/08/2026 17:19:03)",
+      "ids": "404532864",
+      "data": "2026-08-27"
+     },
+     {
+      "tipo": "Documentos Diversos (A ANEXO 3352950509 EM 27/08/2026 17:19:05)",
+      "ids": "404532865",
+      "data": "2026-08-27"
+     },
+     {
+      "tipo": "Ato ordinatório",
+      "ids": "404532862",
+      "data": "2026-08-19"
+     },
+     {
+      "tipo": "Apelação",
+      "ids": "404532861",
+      "data": "2026-07-15"
+     },
+     {
+      "tipo": "Petição intercorrente",
+      "ids": "404532859",
+      "data": "2025-12-11"
+     },
+     {
+      "tipo": "Ato ordinatório",
+      "ids": "404532858",
+      "data": "2025-12-03"
+     },
+     {
+      "tipo": "Petição intercorrente (P PETIÇÃO (OUTRAS) 3034329901 EM 03/12/2025 09:31:41)",
+      "ids": "404532854",
+      "data": "2025-12-03"
+     },
+     {
+      "tipo": "Petição intercorrente (A OUTROS 3034338653 EM 03/12/2025 09:31:42)",
+      "ids": "404532855",
+      "data": "2025-12-03"
+     },
+     {
+      "tipo": "Petição intercorrente (A OUTROS 3034332973 EM 03/12/2025 09:31:44)",
+      "ids": "404532856",
+      "data": "2025-12-03"
+     },
+     {
+      "tipo": "Petição intercorrente (A PROCESSO JUDICIAL 3034332974 EM 03/12/2025 09:31:46)",
+      "ids": "404532857",
+      "data": "2025-12-03"
+     },
+     {
+      "tipo": "Despacho",
+      "ids": "404532853",
+      "data": "2025-10-10"
+     },
+     {
+      "tipo": "Resposta",
+      "ids": "404532851",
+      "data": "2025-02-28"
+     },
+     {
+      "tipo": "Outros Documentos (projefweb celia das merces pereira)",
+      "ids": "404532852",
+      "data": "2025-02-28"
+     },
+     {
+      "tipo": "Ato ordinatório",
+      "ids": "404532850",
+      "data": "2025-02-05"
+     },
+     {
+      "tipo": "Petição intercorrente",
+      "ids": "404532844",
+      "data": "2025-02-04"
+     },
+     {
+      "tipo": "Petição intercorrente",
+      "ids": "404532845",
+      "data": "2025-02-04"
+     },
+     {
+      "tipo": "Petição intercorrente",
+      "ids": "404532847",
+      "data": "2025-02-04"
+     },
+     {
+      "tipo": "Petição intercorrente",
+      "ids": "404532848",
+      "data": "2025-02-04"
+     },
+     {
+      "tipo": "Petição intercorrente",
+      "ids": "404532849",
+      "data": "2025-02-04"
+     },
+     {
+      "tipo": "Emenda à Inicial",
+      "ids": "404532841",
+      "data": "2024-09-20"
+     },
+     {
+      "tipo": "Outros Documentos (projefweb celia das merces pereira)",
+      "ids": "404532842",
+      "data": "2024-09-20"
+     },
+     {
+      "tipo": "Outros Documentos (FICHA FINANCEIRA 1999)",
+      "ids": "404532843",
+      "data": "2024-09-20"
+     },
+     {
+      "tipo": "Despacho",
+      "ids": "404532840",
+      "data": "2024-08-01"
+     },
+     {
+      "tipo": "Certidão",
+      "ids": "404532839",
+      "data": "2024-08-01"
+     },
+     {
+      "tipo": "Certidão",
+      "ids": "404532838",
+      "data": "2024-07-29"
+     },
+     {
+      "tipo": "Petição Inicial",
+      "ids": "404532829",
+      "data": "2024-07-29"
+     },
+     {
+      "tipo": "Outros Documentos (01 Título executivo PROCESSO 0005019 15.1997.4.03.6000 PROCEDIMENTO COMUM CÍVEL)",
+      "ids": "404532830",
+      "data": "2024-07-29"
+     },
+     {
+      "tipo": "Procuração/substabelecimento sem reserva de poderes (3 PROCURACAO)",
+      "ids": "404532831",
+      "data": "2024-07-29"
+     },
+     {
+      "tipo": "Documento de Identificação (4 IDENTIDADE)",
+      "ids": "404532832",
+      "data": "2024-07-29"
+     },
+     {
+      "tipo": "Documento Comprobatório (5 COMPROVANTE DE RESIDENCIA)",
+      "ids": "404532833",
+      "data": "2024-07-29"
+     },
+     {
+      "tipo": "Outros Documentos (6 DECLARACAO DE HIPOSSUFICIENCIA)",
+      "ids": "404532834",
+      "data": "2024-07-29"
+     },
+     {
+      "tipo": "Documento Comprobatório (7 CONTRACHEQUE)",
+      "ids": "404532835",
+      "data": "2024-07-29"
+     },
+     {
+      "tipo": "Outros Documentos (10 CONTRATO DE HONORÁRIOS)",
+      "ids": "404532837",
+      "data": "2024-07-29"
      }
     ],
     "Sentença - Reexame": "Sim"
