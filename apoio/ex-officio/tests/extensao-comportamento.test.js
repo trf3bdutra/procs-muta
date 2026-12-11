@@ -284,3 +284,20 @@ test('painel 0.82.5: etapas da triagem até o destino; depois, as do colegiado o
     assert.deepEqual(P.erros, []);
   } finally { await P.fim(); }
 });
+
+/* 0.82.7 · Acompanhamento como a aba do painel da Pauta: sinalizações no alto, encaminhamento, monitoramento, notas e solicitações */
+test('painel 0.82.7: Acompanhamento integra sinalizações, encaminhamento e monitoramento', { skip: pular, timeout: 90000 }, async () => {
+  const P = await abrir({ processo: CNJ, origem: {}, triagem: { 'Tipo de Julgamento': 'Apelação', 'O que falta sanar': 'Juntar comprovante · Bruno · 10/12' }, producao: {}, pauta: {}, controles: {} }, { sigilo: '', liberado: true, porque: 'gestor' }, 'pauta');
+  try {
+    const { pg } = P;
+    await pg.click('#gab [data-hp="aco"]');
+    await pg.waitForSelector('#gab .hp-sinal .hp-sn.pd', { timeout: 15000 });
+    assert.deepEqual(await pg.$$eval('#gab .hp-body > .hp-sec > h3, #gab .hp-body > .hp-sec > summary > h3', L => L.map(x => x.childNodes[1].textContent.trim())), ['Sinalizações', 'Encaminhamento', 'Monitoramento', 'Notas sobre o caso', 'Solicitações']);
+    await pg.selectOption('#gab #sn-tp', 'av'); await pg.fill('#gab #sn-tx', 'Parte idosa'); await pg.press('#gab #sn-tx', 'Enter');
+    await pg.waitForSelector('#gab .hp-sinal .hp-sn.av', { timeout: 5000 });
+    await pg.check('#gab .hp-sinal .hp-sn.pd input[type=checkbox]');
+    await pg.waitForFunction(() => /^✓/.test(String(window.MutaGabinete.V('triagem', 'O que falta sanar'))), null, { timeout: 5000 });
+    assert.ok(await pg.$('#gab .hp-mon [data-ct="urgencia:1"]'), 'urgência no monitoramento');
+    assert.deepEqual(P.erros, []);
+  } finally { await P.fim(); }
+});
