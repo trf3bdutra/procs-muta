@@ -441,6 +441,12 @@
    "em": "2026-12-11T17:03:03.051Z",
    "quem": "Bruno",
    "onde": "Ex Officio"
+  },
+  {
+   "em": "2026-12-11T17:12:04.187Z",
+   "quem": "José",
+   "onde": "Ex Officio",
+   "falha": true
   }
  ]
 }
