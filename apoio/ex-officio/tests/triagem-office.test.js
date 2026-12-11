@@ -83,6 +83,6 @@ test('0.82 · Caput dentro do Ex Officio, só do gestor, com as páginas como su
   const c = ler('caput/triagem/index.html');
   assert.match(c, /location\.replace\('\/office\/#caput:'\+pg\)/);
   assert.match(c, /q\.has\('acesso'\)/); assert.match(c, /a&&a\.soTriagem/);
-  assert.match(c, /html\.cap-embed #marca\{display:none/);
+  assert.match(c, /html\.cap-embed #marca\{display:none/); assert.match(c, /html\.cap-embed,html\.cap-embed body\{background:transparent/);
   assert.match(c, /tipo: 'caput-aba'/); assert.match(c, /W\.__caputIr =/);
 });
