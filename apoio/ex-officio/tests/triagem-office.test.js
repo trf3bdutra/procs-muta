@@ -74,14 +74,17 @@ test('0.82 · Caput dentro do Ex Officio, só do gestor, com as páginas como su
   assert.match(h, /data-vw="caput" id="nx-cap" hidden/);
   assert.match(h, /nxC\.hidden=!U\.gestor/);
   assert.match(h, /if\(v==='caput'&&!U\.gestor\)/);
-  for (const p of ['chefia', 'triagem', 'pautas', 'coordenacao', 'comunicacao']) assert.match(h, new RegExp('data-cap="' + p + '"'));
+  /* o item do menu abre o Caput (a antiga Chefia, renomeada); Triagem, Pautas, Coordenação e Comunicação são as subabas */
+  const nav = h.match(/<nav class="sub-ex cap-sub" id="cap-sub"[^>]*>([\s\S]*?)<\/nav>/)[1];
+  assert.deepEqual([...nav.matchAll(/data-cap="(\w+)"/g)].map(m => m[1]), ['triagem', 'pautas', 'coordenacao', 'comunicacao']);
+  assert.match(h, /var CAPT=\{chefia:'Caput',/); assert.match(h, /function capHash\(m\)\{return '#caput'\+/);
   assert.match(h, /'\/caput\/'\+sub\+'\?embed=1'/);
   assert.match(h, /e\.data\.tipo!=='caput-aba'/);
   assert.match(h, /\/\^#caput\/\.test\(location\.hash\)/);
   /* balão: surge no mouseover/foco do item do menu e some ao sair; em tela de toque, fica sob o item ativo */
   assert.match(h, /t\.addEventListener\('mouseover'/); assert.match(h, /function nxSubEsconde\(/); assert.match(h, /matchMedia\('\(hover: none\)'\)/);
   const c = ler('caput/triagem/index.html');
-  assert.match(c, /location\.replace\('\/office\/#caput:'\+pg\)/);
+  assert.match(c, /location\.replace\('\/office\/#caput'\+\(pg==='chefia'\?'':':'\+pg\)\)/); assert.match(c, /<h1>Caput\.<\/h1>/);
   assert.match(c, /q\.has\('acesso'\)/); assert.match(c, /a&&a\.soTriagem/);
   assert.match(c, /html\.cap-embed #marca\{display:none/); assert.match(c, /html\.cap-embed:not\(\.cap-escuro\),html\.cap-embed:not\(\.cap-escuro\) body\{background:transparent/); assert.match(c, /cap-escuro/);
   assert.match(c, /tipo: 'caput-aba'/); assert.match(c, /W\.__caputIr =/);
