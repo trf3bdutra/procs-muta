@@ -6,7 +6,7 @@
   "arquivo": "acervo/fonte.json",
   "chave": "processo"
  },
- "atualizado_em": "2026-12-11T18:39:01.956Z",
+ "atualizado_em": "2026-12-11T18:39:52.088Z",
  "registros": [
   {
    "processo": "0000008-23.2025.4.03.6000",
@@ -333562,7 +333562,7 @@
   {
    "processo": "5007018-67.2024.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-11T18:39:01.956Z",
+    "atualizado_em": "2026-12-11T18:39:52.088Z",
     "Autos - Inteiro teor": "Peça essencial sem texto",
     "Autos - Peças essenciais sem texto": "404532831 (Procuração/substabelecimento sem reserva de poderes)",
     "Autos - Extraído em": "2026-11-21",
@@ -333589,7 +333589,8 @@
     "ID do Parecer MPF": "404532846",
     "MPF - Data": "2025-02-04",
     "ID da Procuração": "404532836",
-    "Tipo de Julgamento": "Apelação"
+    "Tipo de Julgamento": "Apelação",
+    "Tipo de Voto": "Apelação · desprovimento · voto (matriz por tipo de julgamento)"
    },
    "producao": {
     "SERVIDOR": "Bruno",
