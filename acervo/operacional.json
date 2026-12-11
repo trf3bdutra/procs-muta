@@ -6,7 +6,7 @@
   "arquivo": "acervo/fonte.json",
   "chave": "processo"
  },
- "atualizado_em": "2026-12-11T22:17:48.000Z",
+ "atualizado_em": "2026-12-11T22:47:25.886Z",
  "registros": [
   {
    "processo": "0000011-75.2025.4.03.6000",
@@ -292804,7 +292804,7 @@
   {
    "processo": "5006915-60.2024.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-11-27T02:48:31.678Z",
+    "atualizado_em": "2026-12-11T22:47:25.886Z",
     "Autos - Inteiro teor": "Lacunas em peças secundárias",
     "Autos - Peças essenciais sem texto": "",
     "Autos - Extraído em": "2026-11-26",
@@ -292829,7 +292829,8 @@
     "Lote - Pendências": "[VALIDAR] tese de absorção por reestruturação de carreira: sem modelo direto\n[PRONTIDÃO · conferir] memoriais da União após a pauta (ID 414621639, 26/11/2026): exequente fora do universo subjetivo do título\n[PRONTIDÃO · conferir] memoriais da União após a pauta (ID 414621639, 26/11/2026): exequente fora do universo subjetivo do título\n[PRONTIDÃO · conferir] memoriais após a pauta (União, ID 414621639): não impedem o julgamento",
     "Lote - Minuta": "sem minuta no lote",
     "Voto - Resultado": "Proposta: negar provimento à apelação: acordo administrativo (MP 2.169-43/2001, Tema 550/STJ) (grupo 3) [VALIDAR: tese de absorção por reestruturação de carreira: sem modelo direto]",
-    "Destino": "Sessão"
+    "Destino": "Sessão",
+    "MINUTADO": "2026-12-07"
    },
    "pauta": {
     "sessoes": [
