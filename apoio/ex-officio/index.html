@@ -4233,7 +4233,6 @@ function acompHtml(it){var c=it.ctl||{},so=c.sopref||'',PL=(((c.cartao||{}).pend
     /* sustentação oral · preferência no próprio prontuário (o mesmo conteúdo do diálogo): recolhida quando não há pedido;
        abre sozinha se houver pedido marcado ou pedido recebido por e-mail vinculado ao processo */
     sinalizacoes(it,c,PL,auto)+
-    notasBloco(it)+
     '<details class="ac-s ac-det" id="ac-so"'+(so?' open':'')+'><summary><h4>Solicitações'+(so?'<em class="ac-st so">'+esc(SOROT[soTipo(so)])+'</em>':'<em class="ac-st">sem pedido</em>')+'</h4></summary>'+
       '<label class="ac-sf ac-sotp"><span>Pedido</span><select data-ac-sosel aria-label="Pedido de sustentação oral ou preferência">'+SOB.map(function(x){return '<option value="'+x[0]+'"'+(so===x[0]?' selected':'')+'>'+x[1]+'</option>';}).join('')+(so&&!SOB.some(function(x){return x[0]===so;})?'<option selected>'+esc(so)+'</option>':'')+'</select></label>'+
       (function(){var D=((c.cartao||{}).so)||{},fl=function(r,k,ph,t){return '<label class="ac-sf"><span>'+r+'</span><input data-p="so.'+k+'" type="'+(t||'text')+'" value="'+esc(D[k]||'')+'"'+(ph?' placeholder="'+esc(ph)+'"':'')+'></label>';};
@@ -4574,10 +4573,22 @@ var PM2_RES=[['Provido','Provido','pv'],['Parcialmente provido','Parcial','pp'],
 function pm2Sv(d,n){return '<svg viewBox="0 0 24 24" width="'+(n||13)+'" height="'+(n||13)+'" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+d+'</svg>';}
 var PM2_CL={'apelação cível':'ApCiv','apelação criminal':'ApCrim','agravo de instrumento':'AI','remessa necessária cível':'RemNecCiv','remessa necessária':'RemNec','agravo interno':'AgInt','embargos de declaração':'ED','mandado de segurança':'MS','conflito de competência':'CC','apelação / remessa necessária':'ApReeNec'};
 function pm2Cl(c){var k=String(c||'').toLowerCase().trim();return PM2_CL[k]||c;}
+/* etiqueta dupla, como na HERO: classe (azul) | tipo de julgamento (roxo) */
+function pm2Tg2(cl,tj){if(!cl&&!tj)return '';return '<span class="pm-tg2" title="'+esc([cl,tj].filter(Boolean).join(' · '))+'">'+(cl?'<b>'+esc(String(pm2Cl(cl)).split(/\s+-\s+/)[0])+'</b>':'')+(tj?'<i>'+esc(tj)+'</i>':'')+'</span>';}
 function pm2Ini(n){n=String(n||'').trim();if(!n||n==='—')return '—';var p=n.split(/[\s\/]+/).filter(Boolean);return (p.length>1?p[0][0]+p[1][0]:n.slice(0,2)).toUpperCase();}
 /* Pauta: prontuário com o visual das Monocráticas. Troca só o alto (faixa da fase e cartão do processo, com etapas e responsáveis);
    a barra de botões, as abas, os campos e as gravações continuam os mesmos */
 var PA2_ET=[['Minuta','m','<path d="M4 20h4l10-10-4-4L4 16z"/>','dataMinuta'],['Correção','r','<path d="M5 12.5l4.5 4.5L19 7.5"/>','dataCorrecao'],['Liberação','e','<path d="M4 12l15-7-5 15-3-6z"/>','dataLiberacao']];
+/* Notas sobre o caso no rodapé recolhível do cartão, como na HERO: detalhamento do caso, síntese fática e síntese processual
+   (texto à vista; um clique edita) e as anotações gerais; aberto ou fechado fica lembrado */
+try{S.rodAb=localStorage.getItem('prt-notas-ab')==='1';}catch(e){}
+document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('#prq [data-pm-prec]');if(!b)return;var t=document.querySelector('#prq [data-prt-aba="1"]');if(t)t.click();setTimeout(function(){var p=document.querySelector('#prq .prt-prec');if(p)p.scrollIntoView({block:'start',behavior:'smooth'});},60);});
+document.addEventListener('toggle',function(e){var d=e.target;if(d&&d.classList&&d.classList.contains('pm-rod')){S.rodAb=d.open;try{localStorage.setItem('prt-notas-ab',d.open?'1':'0');}catch(x){}}},true);
+function pm2Rod(it){var C=(it.ctl||{}).cartao||{},N=notasDe(it),nC=['detalhamento','sintese','sinteseProc'].filter(function(k){return String(getP(it,k)||'').trim();}).length;
+  var bl=function(p,rot,ph,cls){var v=getP(it,p);return '<div class="pm-cs '+cls+(v?'':' vz')+'"><span class="pm-cs-r">'+rot+'</span><div class="lvw'+(v?'':' ed')+'" data-lv="txt"><div class="lv" tabindex="0" role="button" title="Clique para editar">'+lvHtml(v,'txt')+'</div><textarea rows="2" data-p="'+p+'" placeholder="'+esc(ph)+'">'+esc(v)+'</textarea></div></div>';};
+  return '<details class="pm-rod"'+(S.rodAb?' open':'')+'><summary><span class="pm-chv">›</span><span class="pm-rod-t">Notas sobre o caso</span><i>'+nC+'/3 sínteses</i><i>'+(N.length?N.length+' anotaç'+(N.length>1?'ões':'ão'):'sem anotação')+'</i></summary><div class="pm-rod-b">'+
+    bl('detalhamento','Detalhamento do caso','matéria · tipo · aspecto distintivo','dc')+bl('sintese','Síntese fática','fatos relevantes do caso, em poucas linhas','sf')+bl('sinteseProc','Síntese processual','sentença, recurso e o que veio depois, com os IDs','sp')+
+    notasBloco(it).replace('<span>Notas sobre o caso</span>','<span>Anotações gerais</span>')+'</div></details>';}
 function prtPauta2(el,it,o3,ix,V){var P=el.querySelector('.prt'),h=el.querySelector('.prt-h'),id=el.querySelector('.prt-id'),tb=el.querySelector('.prt-tb');if(!P||!h||!id||!tb)return;
   var n=o3||0,A=alertas(it),ssx=(S.cal||[]).filter(function(s){return s.date===S.ses;})[0]||{},pz=(ssx.marcos||{}).entregaMinutas||'',dd=pz?dias(hoje(),pz):null;
   var et=PA2_ET.map(function(x,i){var ok=i<n,at=i===n,lst=i===n-1,d=it[x[3]];
@@ -4587,12 +4598,12 @@ function prtPauta2(el,it,o3,ix,V){var P=el.querySelector('.prt'),h=el.querySelec
   /* o cartão do caso é um .pc com data-k: as etapas (data-a="et") e a designação acham o processo por ele */
   var cx=document.createElement('div');cx.className='pm-caso pc prt-pc';cx.setAttribute('data-k',S.prt);
   cx.innerHTML='<div class="pm-top"><span class="pm-fase">'+['Para minuta','Para correção','Para liberação','Liberado'][Math.min(n,3)]+'</span><span class="pm-dt'+(dd!=null&&dd<0&&n===0?' al':'')+'" title="Item '+esc(it.item||'—')+' · sessão de '+esc(br(S.ses))+(pz?' · entrega das minutas '+esc(br(pz)):'')+'">Item '+esc(it.item||'—')+' · '+esc(br(S.ses).slice(0,5))+'</span><span class="pm-tb prt-tb"></span></div>'+
-    '<div class="pm-cd"><div class="pm-l1 prt-id"><b class="pm-cnj">'+esc(it.cnj)+'</b>'+(it.classe?'<span class="pm-cl" title="'+esc(it.classe)+'">'+esc(pm2Cl(it.classe))+'</span>':'')+(A.length?'<span class="pm-al" title="'+esc(A.join(' · '))+'">'+A.length+' alerta'+(A.length>1?'s':'')+'</span>':'')+'</div>'+
-    '<p class="pm-as">'+(it.assunto?'<b>'+esc(it.assunto)+'</b>':'')+(tipoJ(it)?'<span>'+esc(tipoJ(it))+'</span>':'')+'</p>'+
+    '<div class="pm-cd"><div class="pm-l1 prt-id"><b class="pm-cnj">'+esc(it.cnj)+'</b>'+pm2Tg2(it.classe,tipoJ(it))+'<button type="button" class="pm-prc" data-pm-prec hidden title="Precedentes relacionados no Ementário"></button>'+(A.length?'<span class="pm-al" title="'+esc(A.join(' · '))+'">'+A.length+' alerta'+(A.length>1?'s':'')+'</span>':'')+'</div>'+
+    '<p class="pm-as">'+(it.assunto?'<b>'+esc(it.assunto)+'</b>':'')+'</p>'+
     (it.partes?'<p class="pm-pt" title="'+esc(it.partes)+'">'+pm2Sv('<circle cx="9" cy="8" r="3"/><path d="M3 20c0-3 3-5 6-5s6 2 6 5"/><circle cx="17" cy="9" r="2.5"/><path d="M15 15c3 0 6 1.5 6 4"/>',14)+'<span class="pm-ptx">'+esc(it.partes)+'</span></p>':'')+
     '<p class="pm-sh pm-sh0"><span class="pm-ic">'+pm2Sv('<path d="M4 12h4l3-8 4 16 3-8h2"/>')+'</span>Etapas<i>toque para marcar hoje</i></p>'+
     '<div class="pm-et pa-et"><i class="pm-ln"><i style="width:'+(Math.min(n,2)/2*100)+'%"></i></i>'+et+'</div>'+
-    '<div class="pm-resp">'+pill('servidor','Minuta')+pill('corretor','Correção')+'</div></div>';
+    '<div class="pm-resp">'+pill('servidor','Minuta')+pill('corretor','Correção')+'</div>'+pm2Rod(it)+'</div>';
   /* a mesma barra de botões (modo, ficha, LIA, navegação, fechar) passa para a faixa da fase */
   var ntb=cx.querySelector('.pm-tb');while(tb.firstChild)ntb.appendChild(tb.firstChild);
   P.insertBefore(cx,h);h.remove();id.remove();P.classList.add('pmn2','pa2');}
@@ -4625,7 +4636,7 @@ function prtMono2(it,secs,o3,ix,V){var c=it.ctl||{},k=S.prt,uon=!!urgDe(it),du=d
      '<span class="pm-tb"><button type="button" data-a="ficha" title="Ficha completa do processo" aria-label="Ficha completa do processo">'+pm2Sv('<rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/>',15)+'</button>'+
      '<button type="button" data-prt="ant" aria-label="Processo anterior" title="Processo anterior"'+(ix>0?'':' disabled')+'>‹</button><button type="button" data-prt="prox" aria-label="Próximo processo" title="Próximo processo"'+(ix>=0&&ix<V.length-1?'':' disabled')+'>›</button><button type="button" data-prt="x" class="prt-x" aria-label="Fechar o prontuário" title="Fechar (Esc)">×</button></span></div>'+
     '<div class="pm-cd">'+
-     '<div class="pm-l1"><b class="pm-cnj">'+esc(it.cnj)+'</b>'+(it.classe?'<span class="pm-cl" title="'+esc(it.classe)+'">'+esc(pm2Cl(it.classe))+'</span>':'')+
+     '<div class="pm-l1"><b class="pm-cnj">'+esc(it.cnj)+'</b>'+pm2Tg2(it.classe,tipoJ(it))+
       '<label class="pm-urg'+(uon?' on':'')+'" title="'+(uon?'Desmarque para desligar o pedido urgente':'Marque para registrar liminar, tutela ou efeito suspensivo')+'"><input type="checkbox" data-urg-sw'+(uon?' checked':'')+'><i class="pm-sw"></i>Urgente</label></div>'+
      /* indicadores do topo: urgência com a medida e a hipótese do art. 932 (30/11/2026) */
      (function(){var hOk=hipV&&hipV!=='Não se aplica',hc=hOk?(/^Linha do gabinete/.test(hipV)?'Art. 932, <b>linha do gabinete</b>':hipV.indexOf(' · ')>0?'Art. 932, <b>'+esc(hipV.split(' · ')[0].replace(/^(I{0,3}V?) ([abc])$/,'$1, $2'))+'</b>':'<b>'+esc(hipV)+'</b>'):'',x='';
@@ -4637,7 +4648,7 @@ function prtMono2(it,secs,o3,ix,V){var c=it.ctl||{},k=S.prt,uon=!!urgDe(it),du=d
      (tit?'<p class="pm-tit-ro" title="Título do caso (painel do Desembargador)">'+esc(tit)+'</p>':'')+
     '<p class="pm-sh pm-sh0"><span class="pm-ic">'+pm2Sv('<path d="M4 12h4l3-8 4 16 3-8h2"/>')+'</span>Etapas<i>toque para marcar hoje</i></p>'+
     '<div class="pm-et" style="--pm-p:'+(Math.min(n,3)/3*75)+'%"><i class="pm-ln"><i></i></i>'+et+'</div>'+
-    '<div class="pm-resp">'+pill('servidor','Minuta')+pill('corretor','Revisão')+'</div></div></div>'+
+    '<div class="pm-resp">'+pill('servidor','Minuta')+pill('corretor','Revisão')+'</div>'+pm2Rod(it)+'</div></div>'+
    '<div class="pc prt-pc prt-body pm-bd" data-k="'+k+'">'+
     /* abas do corpo: Produção (pedido urgente e decisão) e Acompanhamento (sinalizações e notas); o cabeçalho fica com a identificação, os indicadores e as etapas */
     (function(){var ab=S.prtAbaM===1?1:0,/* 0 = Acompanhamento (primeira), 1 = Produção */nS=(c.intercor&&!c.intercorOk?1:0)+PL.filter(function(p){return p&&p.desc&&!p.ok;}).length+((((c.cartao||{}).avisos)||[]).filter(function(a){return a&&a.desc&&!a.ok;}).length),nN=notasDe(it).filter(function(x){return x.i!=null;}).length;
@@ -4663,7 +4674,7 @@ function prtMono2(it,secs,o3,ix,V){var c=it.ctl||{},k=S.prt,uon=!!urgDe(it),du=d
     '</div></section>'+
     /* assinatura e publicação (ID, prazo, datas) ficam só na ficha do processo; no prontuário basta a etapa Assinada (30/11/2026) */
     '</div><div class="pm-ab" data-pm-ab="0"'+(S.prtAbaM===1?' hidden':'')+'>'+
-    '<div class="ac pm-ac">'+pm2Sinal(it,c,PL)+'</div>'+pm2Notas(it)+'</div>'+
+    '<div class="ac pm-ac">'+pm2Sinal(it,c,PL)+'</div></div>'+
    '</div></section>';}
 /* sinalizações como na prévia: contadores no alto, cartões com resolução e a linha de inclusão (os mesmos campos da Pauta) */
 function pm2Sinal(it,c,PL){var AV=(((c.cartao||{}).avisos)||[]),ti=c.intercorTipo==='Chamado ao TI',I=[];
@@ -4698,7 +4709,8 @@ document.addEventListener('change',function(e){var t=e.target;if(!t||!t.closest|
   if(t.matches('.pm-pp select')){var pp=t.closest('.pm-pp');pp.querySelector('.pm-av').textContent=pm2Ini(t.value);pp.querySelector('.pm-pn').lastChild.textContent=t.value||'não designado';pp.classList.toggle('vz',!t.value);}});
 document.addEventListener('input',function(e){var t=e.target;if(!t||!t.matches||!t.matches('#prq .pmn2 [data-c="titulo"]'))return;var n=t.closest('.pm-card,.pm-caso').querySelector('.pm-tn');if(n)n.textContent=t.value.length+'/90';});
 document.addEventListener('input',function(e){var t=e.target;if(!t||!t.matches||!t.matches('#prq .pmn2 .pm-ft textarea'))return;var s2=t.closest('.pm-ft').querySelector('summary small');if(s2)s2.textContent=t.value.trim()?'preenchido':'vazio';});
-var PRT_ABAS=[['Caso',/Caracteriza|Processo e origem|Recursos/],['Admissibilidade',/Regularidade/],['Julgamento',/Julgamento/]];
+/* 0.82 · como a HERO: Acompanhamento · Caso · Triagem (admissibilidade) · Produção (julgamento) */
+var PRT_ABAS=[['Caso',/Caracteriza|Processo e origem|Recursos/],['Triagem',/Regularidade/],['Produção',/Julgamento/]];
 var PRT_ABAS_MONO=[['Produção',null],['Ato e fundamento',/Ato e fundamento/]];
 /* Pauta e Monocráticas: o painel lateral é o prontuário do próprio Office (não embute a HERO); o Prontuário Universal abre pelo botão Ficha (fichaDialogo) */
 function prontLateral(){var r=prontLateralLegado();prtMini();return r;}
@@ -5286,7 +5298,9 @@ var JURC={p:null};
 function jurGz(u){return fetch(u,{cache:'default'}).then(function(r){if(!r.ok)throw new Error('HTTP '+r.status);return r.arrayBuffer();})
   .then(function(b){var a=new Uint8Array(b);if(a[0]===0x1f&&a[1]===0x8b){if(typeof DecompressionStream==='undefined')throw new Error('navegador sem descompressão');return new Response(new Blob([a]).stream().pipeThrough(new DecompressionStream('gzip'))).text();}return new TextDecoder().decode(a);})
   .then(JSON.parse);}
-function precTxt(a){return ' '+nq(a.join(' ')).replace(/[^a-z0-9 ]+/g,' ').replace(/\s+/g,' ')+' ';}
+/* a mesma busca da HERO (extensao/precedentes.js): percentual, lei e súmula como palavras próprias (28,86% → p28x86; Lei 8.622 → lei8622; Súmula 111 → sum111) */
+function precMarcas(t){return String(t||'').replace(/(\d{1,3}),(\d{1,2})\s*%/g,' p$1x$2 ').replace(/\blei\s*(?:n[ºo°.]*\s*)?(\d{1,2})\.?(\d{3})\b/gi,' lei$1$2 ').replace(/\bs[úu]mula\s*(?:n[ºo°.]*\s*)?(\d{1,4})\b/gi,' sum$1 ');}
+function precTxt(a){return ' '+nq(precMarcas(a.join(' '))).replace(/[^a-z0-9 ]+/g,' ').replace(/\s+/g,' ')+' ';}
 function corpusJur(){if(JURC.p)return JURC.p;
   JURC.p=Promise.all([jurGz('/jurisprudencia/curados.json.gz').then(function(o){return (o&&o.registros)||[];}).catch(function(){return [];}),
       jurGz('/jurisprudencia/indice.json.gz').catch(function(){return [];})]).then(function(v){
@@ -5302,10 +5316,10 @@ function corpusJur(){if(JURC.p)return JURC.p;
     .catch(function(e){JURC.p=null;throw e;});
   return JURC.p;}
 var PREC_STOP={};('para pela pelo pelos pelas como sobre entre contra quando sendo apenas caso parte partes artigo artigos processo recurso pedido acordo sentenca apelacao agravo honorarios decisao autos tema temas uniao inss federal acao direito direitos fazenda nacional instituto seguro social conforme forma razao termos prazo ainda tambem assim desde mesmo outro outra outros outras cujo cuja qualquer dessa desse deste desta nesse nessa neste nesta aqueles quanto quais juizo exequente executado impetrante autora autor apelante apelado recorrente recorrido instancia primeiro grau provimento desprovimento negado mantida reforma reformada julgado julgada embargos declaracao civel').split(' ').forEach(function(w){PREC_STOP[w]=1;});
-function precTemas(t){var o={};String(t||'').replace(/Tema\s+(\d[\d.]*)\s*\/?\s*(STF|STJ)?/gi,function(_,n,c){o[n.replace(/\./g,'')+'/'+(c||'').toUpperCase()]=1;});return o;}
-function precPal(t){var o={};nq(t).replace(/[^a-z0-9 ]+/g,' ').split(/\s+/).forEach(function(w){if(w.length>=5&&!PREC_STOP[w]&&!/^\d+$/.test(w))o[w]=1;});return o;}
+function precTemas(t){var o={};String(t||'').replace(/Tema\s+(\d[\d.]*)\s*\/?\s*(STF|STJ)?/gi,function(_,n,c){o[n.replace(/\./g,'')+'/'+(c||'').toUpperCase()]=1;});String(t||'').replace(/S[úu]mula\s+(?:n[ºo°.]*\s*)?(\d{1,4})\s*\/?\s*(STF|STJ|TRF3|TFR)?/gi,function(_,n,c){o['S'+n+'/'+(c||'').toUpperCase()]=1;});return o;}
+function precPal(t){var o={};nq(precMarcas(t)).replace(/[^a-z0-9 ]+/g,' ').split(/\s+/).forEach(function(w){if(w.length>=5&&!PREC_STOP[w]&&!/^\d+$/.test(w))o[w]=1;});return o;}
 function precRelacionados(it,C){var K=(it.ctl||{}).cartao||{};
-  var TM=Object.keys(precTemas([K.subassuntos,K.questoes,K.sintese,K.especificidades].join(' '))),PW=precPal([K.subassuntos,K.questoes].join(' ')),AW=precPal(it.assunto||'');
+  var TM=Object.keys(precTemas([K.subassuntos,K.questoes,K.sintese,K.especificidades,K.detalhamento,K.sinteseProc].join(' '))),PW=precPal([K.subassuntos,K.questoes,K.especificidades,K.detalhamento].join(' ')),AW=precPal(it.assunto||''),CLs=nq(it.classe||'').split(/[\s-]/)[0],IDF={};
   /* prontuário ainda sem subassunto nem questões: busca pelo assunto do PJe */
   var fraco=!TM.length&&Object.keys(PW).length<2;Object.keys(AW).forEach(function(w){PW[w]=1;});
   var W=Object.keys(PW),nW=W.length,as=nq(it.assunto||''),eu=dg(it.cnj),N=C.length,IX=C.ix||{};if(!nW&&!TM.length&&!as)return [];
@@ -5313,18 +5327,22 @@ function precRelacionados(it,C){var K=(it.ctl||{}).cartao||{};
   var hit={},sc=new Float64Array(N),mw=new Uint16Array(N);
   W.forEach(function(w){var v=[w,w+'s',w+'es'];if(/ao$/.test(w))v.push(w.slice(0,-2)+'oes',w.slice(0,-2)+'aes');if(/l$/.test(w))v.push(w.slice(0,-1)+'is');
     var m={},k=0;v.forEach(function(z){(IX[z]||[]).forEach(function(i){if(!m[i]){m[i]=1;k++;}});});hit[w]=m;
-    var p=k?Math.log(N/k):0;Object.keys(m).forEach(function(i){sc[i]+=p;mw[i]++;});});
+    var p=k?Math.log(N/k):0;IDF[w]=p;Object.keys(m).forEach(function(i){sc[i]+=p;mw[i]++;});});
   /* só o assunto: com uma palavra vale apenas o mesmo assunto; com mais, todas menos uma, sempre com a principal (a primeira: Isenção, Indenização…) */
   var corte=fraco?(nW<2?99:nW<=2?nW:nW-1):(nW>=6?3:2),cab=fraco?Object.keys(AW)[0]:null,L=[];
   for(var i=0;i<N;i++){var x=C[i],mot=[],s=sc[i],tm=0;
-    for(var j=0;j<TM.length;j++)if(x.t[TM[j]]){s+=6;tm++;mot.push('Tema '+TM[j].replace('/',' /'));}
+    for(var j=0;j<TM.length;j++)if(x.t[TM[j]]){s+=6;tm++;mot.push((TM[j][0]==='S'?'Súmula '+TM[j].slice(1):'Tema '+TM[j]).replace(/\/$/,'').replace('/',' /'));}
     var mesmo=as&&x.as&&nq(x.as)===as;if(mesmo){s+=3;mot.push('mesmo assunto');}
     if(!(tm||mesmo||(mw[i]>=corte&&(!cab||hit[cab][i]))))continue;
-    if(dg(x.n)===eu)continue;L.push({r:x,sc:s,mot:mot});}
+    if(dg(x.n)===eu)continue;
+    var tw=W.filter(function(w){return hit[w][i]&&!/^(p\d|lei\d|sum\d)/.test(w);}).sort(function(a,b){return IDF[b]-IDF[a];}).slice(0,3);if(tw.length)mot.push('em comum: '+tw.join(', '));
+    /* desempate: mesma classe, curado do gabinete e julgado recente pesam um pouco mais */
+    if(CLs&&nq(x.c).split(/[\s-]/)[0]===CLs){s+=1;mot.push('mesma classe');}if(x.cur)s+=1.5;if(String(x.d||'')>=String(new Date().getFullYear()-4))s+=0.5;
+    L.push({r:x,sc:s,mot:mot});}
   var vist={};/* um julgado por processo (o mais semelhante; o link abre todos os do processo) */
   return L.sort(function(a,b){return b.sc-a.sc||String(b.r.d||'').localeCompare(String(a.r.d||''));}).filter(function(o){var k=dg(o.r.n);if(vist[k])return false;vist[k]=1;return true;}).slice(0,6);}
 function precPinta(it){var el=document.getElementById('prec-'+dg(it.cnj));if(!el)return;
-  corpusJur().then(function(C){var L=precRelacionados(it,C);
+  corpusJur().then(function(C){var L=precRelacionados(it,C);var pl=document.querySelector('#prq .pm-prc');if(pl){pl.hidden=!L.length;pl.textContent=L.length+' precedente'+(L.length>1?'s':'');}
     var bq=it.assunto?'<a class="prec-todos" href="/amicus/compendium/#v=ement&q='+encodeURIComponent(it.assunto)+'" target="_blank" rel="noopener">Buscar “'+esc(it.assunto)+'” em todo o Ementário ↗</a>':'';
     if(!L.length){el.innerHTML='<p class="mut">Nenhum julgado do Ementário com temas, questões ou assunto em comum. Preencha subassuntos e questões no Caso para afinar.</p>'+bq;return;}
     var lnk=function(ns,lab){return '/amicus/compendium/#v=ement&proc='+encodeURIComponent(ns.join(','))+'&lab='+encodeURIComponent(lab);};
@@ -5415,8 +5433,8 @@ function corpo(it,tj){
   var h='<div class="pn">'+
    '<section class="w"><h3><em>1</em>Caracterização do caso <small>· alimenta a pesquisa no Compendium</small></h3><div class="grid">'+
      f('Tipo de julgamento','<select data-p="tipoJ"><option value="">auto: '+esc(tipoJ({classe:it.classe,julgamento:it.julgamento}))+'</option>'+TJ.map(function(x){return '<option'+(x===C.tipoJ?' selected':'')+'>'+x+'</option>';}).join('')+'</select>')+
-     f('Recurso relacionado',inp('relacionado','ex.: Apelação relacionada nº …'))+f('Assunto detalhado',inp('assuntoDet','assunto do PJe corrigido e preciso (ex.: Execução fiscal · anuidade de conselho)'))+f('Tipo de caso',tl('subassuntos','tipo de caso (matéria · tipo · aspecto distintivo)','chips'))+f('Especificidades',tl('especificidades','peculiaridades do caso, distinções','lista'))+
-     f('Questões controvertidas',tl('questoes','o que o recurso discute, ponto a ponto','num'))+f('Síntese fática',tl('sintese','fatos relevantes do caso, em poucas linhas','txt'))+f('Observação',tl('obsGeral','observação geral sobre o processo','txt'))+f('Detalhes da pauta','<textarea rows="2" data-d="obs" placeholder="anotações (coluna Detalhes)">'+esc(it.obs||'')+'</textarea>')+'</div></section>'+
+     f('Recurso relacionado',inp('relacionado','ex.: Apelação relacionada nº …'))+f('Assunto detalhado',inp('assuntoDet','assunto do PJe corrigido e preciso (ex.: Execução fiscal · anuidade de conselho)'))+
+     f('Questões controvertidas',tl('questoes','o que o recurso discute, ponto a ponto','num'))+f('Detalhes da pauta','<textarea rows="2" data-d="obs" placeholder="anotações (coluna Detalhes)">'+esc(it.obs||'')+'</textarea>')+'</div></section>'+
    '<section><h3><em>2</em>Processo e origem</h3>'+
      f('Partes e papéis',pts.length?pts.map(function(p,i){return '<div class="row"><span style="flex:1 1 140px;font-size:11.5px">'+esc(p)+'</span>'+sx('papeis.'+i,typeof VOC!=='undefined'?VOC.lista('papel'):['Autor(a)','Réu/ré','Terceiro'])+'</div>';}).join(''):'—')+
      f('Decisão na origem · ID · data','<div class="row orig-ln">'+sx('orig.tipo',['Decisão interlocutória','Sentença','Decisão monocrática','Acórdão'])+inp('orig.id','ID')+inp('orig.data','','date')+'</div>')+
@@ -13903,6 +13921,35 @@ html body #v-cmt #cmt-pauta .cmt-pauta-assunto{display:none}
  html body #v-cmt #cmt-pauta #cmt-rows td.cnj{flex-wrap:wrap!important}
  html body #v-cmt #cmt-pauta #cmt-rows td.cnj .cmt-pt{flex:1 0 100%;max-width:none!important;-webkit-line-clamp:unset!important}
 }
+/* 0.82 · painel lateral como a HERO: Notas sobre o caso no rodapé do cartão, título em Georgia, indicador de precedentes */
+html body #prq#prq .pmn2 .pm-l1.prt-id,html body #prq#prq .pmn2 .pm-l1{flex-wrap:wrap!important;row-gap:4px}
+html body #prq .pmn2 .pm-tg2{display:inline-flex;align-items:stretch;flex:none;border-radius:4px;overflow:hidden;font:600 10.5px ui-monospace,SFMono-Regular,Consolas,monospace;line-height:1}
+html body #prq .pmn2 .pm-tg2 b{background:#e5edf3;color:#1b5878;padding:3px 6px;font-weight:600;white-space:nowrap}
+html body #prq .pmn2 .pm-tg2 i{background:#ece6f3;color:#5b3f86;padding:3px 6px;font-style:normal;font-family:Inter,system-ui,sans-serif;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+html[data-theme=dark] body #prq .pmn2 .pm-tg2 b{background:#1e3747;color:#9fc3dd}html[data-theme=dark] body #prq .pmn2 .pm-tg2 i{background:#2e2742;color:#c8b6e6}
+html body #prq .pmn2 .pm-as b{font:700 16px/1.3 Georgia,'Times New Roman',serif!important;color:var(--ei,#1c3344)}
+html body #prq .pmn2 .pm-prc{white-space:nowrap;flex:none;margin-left:auto;border:0;border-radius:999px;background:#e5edf3;color:#1b5878;font:600 11px Inter,system-ui,sans-serif;padding:1px 8px;cursor:pointer}
+html body #prq .pmn2 .pm-prc+.pm-al{margin-left:4px!important}
+html body #prq .pmn2 .pm-rod{margin:10px -12px -11px;border-top:1px dashed #e2ddd0;background:#fbfaf6}
+html body #prq .pmn2 .pm-rod>summary{display:flex;align-items:center;gap:6px;padding:8px 12px;cursor:pointer;list-style:none}
+html body #prq .pmn2 .pm-rod>summary::-webkit-details-marker{display:none}
+html body #prq .pmn2 .pm-rod .pm-chv{font:400 15px/1 Inter,sans-serif;color:#617570;transition:transform .15s}
+html body #prq .pmn2 .pm-rod[open] .pm-chv{transform:rotate(90deg)}
+html body #prq .pmn2 .pm-rod-t{font:700 10px ui-monospace,SFMono-Regular,Consolas,monospace;letter-spacing:.16em;text-transform:uppercase;color:#8a6a1f}
+html body #prq .pmn2 .pm-rod>summary i{font:600 10px Inter,system-ui,sans-serif;font-style:normal;border-radius:999px;padding:1px 7px;background:#eef0ef;color:#5d6b72}
+html body #prq .pmn2 .pm-rod>summary i:first-of-type{margin-left:auto}
+html body #prq .pmn2 .pm-rod-b{padding:0 12px 12px}
+html body #prq .pmn2 .pm-cs{border-left:3px solid #b79a59;padding:2px 0 2px 12px;margin:10px 0}
+html body #prq .pmn2 .pm-cs.sf{border-left-color:#d1b06c}html body #prq .pmn2 .pm-cs.sp{border-left-color:#235a55}
+html body #prq .pmn2 .pm-cs.vz{border-left-style:dashed;border-left-color:#d8d3c6}
+html body #prq .pmn2 .pm-cs-r{display:block;font:700 9px ui-monospace,SFMono-Regular,Consolas,monospace;letter-spacing:.14em;text-transform:uppercase;color:#617570;margin-bottom:3px}
+html body #prq .pmn2 .pm-cs .lv{font:13.5px/1.5 Georgia,'Times New Roman',serif;color:#2f3e3c;cursor:text}
+html body #prq .pmn2 .pm-cs textarea{width:100%;min-height:44px;border:1.25px solid #c8c3b6;border-radius:0;background:#fff;font:12px Inter,system-ui,sans-serif;padding:6px 8px;field-sizing:content}
+html body #prq .pmn2 .pm-rod .prt-nt{margin-top:10px;padding-top:8px;border-top:1px solid #e2ddd0}
+html[data-theme=dark] body #prq .pmn2 .pm-rod{background:#132835;border-top-color:#1e3747}
+html[data-theme=dark] body #prq .pmn2 .pm-cs .lv{color:#dfe6e8}
+html[data-theme=dark] body #prq .pmn2 .pm-cs textarea{background:#10222e;border-color:#2c4d61;color:#ebeff1}
+html[data-theme=dark] body #prq .pmn2 .pm-rod>summary i{background:#1e3747;color:#a7b3b9}
 </style>
 </body>
 </html>

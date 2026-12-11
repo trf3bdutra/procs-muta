@@ -416,7 +416,7 @@ test('Prontuário: etapas dentro do cartão do processo (Monocráticas e Pauta, 
   /* a etapa Assinada marca e desfaz a assinatura */
   assert.match(h, /if\(i===3\)ac='data-a="'\+\(ass\?'desassinar':'assinar'\)/);
   assert.match(h, /if\(a==='desassinar'\)\{/);
-  assert.match(h, /pill\('corretor','Revisão'\)\+'<\/div><\/div><\/div>'\+/);
+  assert.match(h, /pill\('corretor','Revisão'\)\+'<\/div>'\+pm2Rod\(it\)\+'<\/div><\/div>'\+/);
   assert.match(h, /if\(!mono&&vp\._ed\)prtPauta2\(el,it,o3,ix,V\);/);
   assert.match(h, /function prtPauta2\(el,it,o3,ix,V\)\{/);
   assert.match(h, /html body #prq \.pmn2 \.pm-caso\{flex:none;max-height:58vh;overflow-y:auto/);
