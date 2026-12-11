@@ -6,7 +6,7 @@
 - **app → planilha**: a cada minuto, todos os dias, o script pergunta ao app se o repositório mudou; se mudou, grava só as células diferentes. Célula editada há menos de 2,5 minutos não é sobrescrita.
 
 Arquivos ligados: pautas (um por bimestre na pasta *CMT - Pautas de Julgamento*, uma aba por sessão, molde Controle de Pauta),
-*Monocráticas — Gabinete CMT* (uma aba por mês) e *Controles especiais — Gabinete CMT* (Metas, Sobrestados, Casos sensíveis).
+*Monocráticas — Gabinete CMT* (uma aba por mês) e *Controles especiais — Gabinete CMT* (Metas, Sobrestados, Casos sensíveis e Triagem: a triar e triados em 15 dias; Situação, Destino, Responsável e Observações voltam para a ficha).
 Sessão nova ganha aba no arquivo do bimestre; bimestre novo ganha arquivo (cópia do modelo) e o gatilho de edição dele.
 
 O que volta ao app (cabeçalho → campo): na pauta, Detalhes (com `#SO`/`#Pref`), Etapa, Minutado em, Servidor, Revisor, admissibilidade

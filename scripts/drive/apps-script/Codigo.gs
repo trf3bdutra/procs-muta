@@ -4,7 +4,7 @@
  * Um único projeto do Apps Script (script.google.com), fora das planilhas, cuida de todas:
  *   - Pautas: um arquivo por bimestre na pasta "CMT - Pautas de Julgamento", uma aba por sessão, no molde Controle de Pauta;
  *   - Monocráticas — Gabinete CMT: uma aba por mês de registro;
- *   - Controles especiais — Gabinete CMT: Metas, Sobrestados, Casos sensíveis.
+ *   - Controles especiais — Gabinete CMT: Metas, Sobrestados, Casos sensíveis, Triagem (a triar e triados em 15 dias).
  * Edição numa planilha → vai ao app na hora (gatilho "ao editar" de cada arquivo).
  * Mudança no app → o app avisa (doPost) e a planilha se atualiza na hora; o gatilho de cada minuto cobre avisos perdidos.
  * Colunas sem campo no app (processo, classe, assunto, tarefa, pendências, apreciação…) voltam ao valor do app na sincronização seguinte.
@@ -23,7 +23,7 @@ var CFG = {
 var PAUTA_CAB_LINHA = 20, PAUTA_INI = 21, PAUTA_MAX = 300;
 var COLS_DATA = { 'Minutado em': 1, 'Na tarefa desde': 1, 'Revisado em': 1, 'Para assinatura em': 1, 'Registrada em': 1, 'Distribuído': 1, 'Prazo': 1,
   'Desde': 1, 'Previsão de retirada': 1, 'Última verificação': 1, 'Próxima verificação': 1 };
-var ABA_TIPO = { 'Metas': 'metas', 'Sobrestados': 'sobr', 'Casos sensíveis': 'sens' };
+var ABA_TIPO = { 'Metas': 'metas', 'Sobrestados': 'sobr', 'Casos sensíveis': 'sens', 'Triagem': 'tri' };
 var PEND_SEG = 150;   // célula editada há menos disso não é sobrescrita pela sincronização
 
 /* ============================ instalação ============================ */

@@ -4,9 +4,10 @@
    GET  /api/pauta?planilha=1&v=<commit>   se o repositório não mudou desde <commit>: {igual:true}; senão, tudo o que as planilhas mostram:
         pautas      [{data, arquivo, bimestre, aba, r1, e3, k3, linhas}]  linhas no molde Controle de Pauta (colunas A..Y, a partir da linha 21)
         mono        {cab, abas: {'nov-2026': [linhas]}}                    uma aba por mês de registro
-        controles   {Metas: {cab, linhas}, Sobrestados: {...}, 'Casos sensíveis': {...}}
+        controles   {Metas: {cab, linhas}, Sobrestados: {...}, 'Casos sensíveis': {...}, Triagem: {...}}
         Células como texto de exibição (datas dd/mm/aaaa). Na pauta, F (Pendências) é fórmula do molde e vai vazia.
-   POST /api/pauta?planilha=1 {edicoes: [{tipo: pauta|mono|metas|sobr|sens, data?, cnj, coluna, valor}]}
+   POST /api/pauta?planilha=1 {edicoes: [{tipo: pauta|mono|metas|sobr|sens|tri, data?, cnj, coluna, valor}]}
+        Triagem (0.80): processos a triar e os triados nos últimos 15 dias; editáveis Situação, Destino, Responsável e Observações (gravarTri).
         cada célula editada vira o campo correspondente do app; colunas sem campo (processo, classe, fórmulas…) são ignoradas. */
 const crypto = require('crypto');
 const L = require('./_lib'), FICHA = require('./_ficha'), AC = require('./_acomp');
@@ -104,15 +105,46 @@ async function lerMono() {
   const out = {}; Object.keys(abas).sort((a, b) => ordem[a].localeCompare(ordem[b])).forEach(a => { out[a] = abas[a]; });
   return { cab: MONO_CAB, abas: out };
 }
+/* ---------- Triagem (0.80): o acervo ativo a triar, com o que a ficha já sabe; a urgência só se lê (decide-se no app ou na HERO) ---------- */
+const TRI_CAB = ['Processo', 'Partes', 'Classe', 'Assunto', 'Tarefa no PJe', 'Na tarefa desde', 'Situação', 'Destino', 'Urgência', 'Responsável', 'Observações'];
+const TRI_ED = { 'Situação': ['triagem', 'Status da triagem', ['A triar', 'Triado']], 'Destino': ['producao', 'Destino', ['Sessão', 'Monocrática', 'Outro destino']], 'Responsável': ['origem', 'Responsável'], 'Observações': ['origem', 'Observações'] };
+async function lerTriagem() {
+  const [{ txt }, op] = await Promise.all([L.lerGrande('acervo/fonte.json'), L.lerGrande('acervo/operacional.json').catch(() => ({ txt: '{}' }))]);
+  const O = {}; (JSON.parse(op.txt).registros || []).forEach(r => { O[dg(r.processo)] = r; });
+  const corte = new Date(Date.now() - 15 * 864e5).toISOString().slice(0, 10), L2 = [];
+  (JSON.parse(txt).registros || []).forEach(r => {
+    const cnj = r.processo || r.Processo; if (!cnj || /Sobrestad|\[SU\]/i.test(r.tarefa_atual || '')) return;
+    const o = O[dg(cnj)] || {}, t = o.triagem || {}, p = o.producao || {}, g = o.origem || {}, st = s(t['Status da triagem']);
+    if (st === 'Triado' && !(s(t['Destino - Confirmado em']) >= corte)) return;
+    const urg = s(t['Urgência']) ? [t['Urgência'], t['Urgência - Apreciação']].filter(Boolean).join(' · ') : '';
+    L2.push({ ativa: !!urg && !/^(Apreciada|Afastada)/.test(s(t['Urgência - Apreciação'])), desde: iso(r.data_entrada_tarefa),
+      linha: [cnj, [r.polo_ativo || r.Polo_Ativo, r.polo_passivo || r.Polo_Passivo].filter(Boolean).join(' x '), r.classe_judicial || r.Classe || '', r.Assunto || r.Assunto_Principal || r.assunto_judicial || '',
+        r.tarefa_atual || '', br(iso(r.data_entrada_tarefa)), st || 'A triar', s(p.Destino), urg, s(g['Responsável']), s(g['Observações'])] });
+  });
+  L2.sort((a, b) => (b.ativa - a.ativa) || String(a.desde || '9').localeCompare(String(b.desde || '9')));
+  return { cab: TRI_CAB, linhas: L2.map(x => x.linha) };
+}
+async function gravarTri(cnj, cels) {
+  const mud = {}, recusa = [];
+  Object.keys(cels).forEach(col => {
+    const d = TRI_ED[col]; if (!d) return;
+    const v = s(cels[col]).trim(); if (d[2] && v && d[2].indexOf(v) < 0) { recusa.push(col + ': use ' + d[2].join(', ')); return; }
+    (mud[d[0]] = mud[d[0]] || {})[d[1]] = v;
+  });
+  if (!Object.keys(mud).length) return recusa.length ? { erro: recusa.join('; ') } : { ignorado: true };
+  const { out } = await FICHA.gravar(cnj, mud, 'Triagem (' + QUEM + '): ' + cnj, null, QUEM);
+  return Object.assign({ ok: true, semMudanca: !out.length }, recusa.length ? { aviso: recusa.join('; ') } : {});
+}
 async function lerControles() {
-  const [m, sb, sn] = await Promise.all([chama(require('./_metas'), { metas: '1' }), chama(require('./_sobr'), { sobr: '1' }), chama(require('./_sens'), { sens: '1' })]);
+  const [m, sb, sn, tri] = await Promise.all([chama(require('./_metas'), { metas: '1' }), chama(require('./_sobr'), { sobr: '1' }), chama(require('./_sens'), { sens: '1' }), lerTriagem()]);
   const M = (m.itens || []).slice().sort((a, b) => (+a.metas[0] - +b.metas[0]) || String(a.dist).localeCompare(String(b.dist)));
   const SB = (sb.itens || []).slice().sort((a, b) => String(a.desde).localeCompare(String(b.desde)));
   const SN = (sn.itens || []).slice().sort((a, b) => { const u = snAlerta(b).length - snAlerta(a).length; return u || String(a.acomp.proxVer || '9').localeCompare(String(b.acomp.proxVer || '9')); });
   return {
     'Metas': { cab: CTRL.metas.cab, linhas: M.map(x => { const z = x.sessoes[x.sessoes.length - 1], a = x.acomp; return [x.metas.map(n => 'Meta ' + n).join(', '), x.cnj, x.partes, x.classe, x.assunto, br(x.dist), x.fase, x.tarefa, br(x.desde), z ? br(z.data) + (z.item ? ' · item ' + z.item : '') : '', s(x.servidor), metasPend(x).join(' · '), s(a.ctrl), s(a.prox), br(a.prazo), s(a.resp), s(a.obs)]; }) },
     'Sobrestados': { cab: CTRL.sobr.cab, linhas: SB.map(x => { const a = x.acomp; return [x.cnj, x.partes, x.classe, x.assunto, x.tarefa, br(x.desde), sbMotivo(x), sbTema(x), s(a.sitPrec), br(a.previsao), s(a.semPrev), sbAlerta(x).join(' · '), s(a.prox), s(a.resp), s(a.obs)]; }) },
-    'Casos sensíveis': { cab: CTRL.sens.cab, linhas: SN.map(x => { const a = x.acomp; return [x.cnj, x.partes, snCat(x), x.assunto, x.tarefa, s(a.quadro), s(a.decisao), s(a.cumprimento), br(a.ultimo), br(a.proxVer), snAlerta(x).join(' · '), s(a.prox), s(a.resp), s(a.obs)]; }) }
+    'Casos sensíveis': { cab: CTRL.sens.cab, linhas: SN.map(x => { const a = x.acomp; return [x.cnj, x.partes, snCat(x), x.assunto, x.tarefa, s(a.quadro), s(a.decisao), s(a.cumprimento), br(a.ultimo), br(a.proxVer), snAlerta(x).join(' · '), s(a.prox), s(a.resp), s(a.obs)]; }) },
+    'Triagem': tri
   };
 }
 
@@ -185,6 +217,7 @@ module.exports = async (req, res) => {
       try {
         if (g.tipo === 'pauta') r = L.dataOk(g.data) ? await gravarPauta(g.data, g.cnj, g.cels) : { erro: 'data da sessão inválida' };
         else if (g.tipo === 'mono') r = await gravarMono(g.cnj, g.cels);
+        else if (g.tipo === 'tri') r = await gravarTri(g.cnj, g.cels);
         else if (CTRL[g.tipo]) r = await gravarCtrl(g.tipo, g.cnj, g.cels);
         else r = { erro: 'tipo desconhecido' };
       } catch (e) { r = { erro: e.message }; }
@@ -194,3 +227,5 @@ module.exports = async (req, res) => {
   } catch (e) { res.status(500).json({ erro: e.message }); }
 };
 module.exports.datasDaEtapa = datasDaEtapa;
+module.exports.lerTriagem = lerTriagem;
+module.exports.gravarTri = gravarTri;
