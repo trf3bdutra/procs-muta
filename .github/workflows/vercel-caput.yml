@@ -112,6 +112,7 @@ jobs:
           # Em 11/12/2026 saíram o Cortex (endereços → Ex Officio), o portal das Referências (agora na Enciclopédia do Compendium,
           # restrita ao acesso avançado; as âncoras antigas do /amicus/ levam à seção certa pelo header.py) e a Collectio
           # (Modelos e Parágrafos ficam no Editorial do Compendium; /amicus/collectio/ → /compendio/).
+          mkdir -p site/public/amicus
           cp apoio/modus-operandi/collegium.html site/public/amicus/index.html
           cp apoio/enciclopedia.json site/api/_enciclopedia.json
           # A aplicação modular precisa manter todos os assets e o motor sob o mesmo prefixo.
