@@ -6,7 +6,7 @@
   "arquivo": "acervo/fonte.json",
   "chave": "processo"
  },
- "atualizado_em": "2026-12-11T23:09:14.700Z",
+ "atualizado_em": "2026-12-11T23:09:25.217Z",
  "registros": [
   {
    "processo": "0000011-75.2025.4.03.6000",
@@ -216031,7 +216031,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-27T02:48:31.944Z",
+    "atualizado_em": "2026-12-11T23:09:25.216Z",
     "Autos - Inteiro teor": "Peça essencial sem texto",
     "Autos - Peças essenciais sem texto": "393606230 (Documento Comprobatório); 393606231 (Documento Comprobatório); 393606232 (Documento Comprobatório); 393606233 (Documento Comprobatório); 393606234 (Documento Comprobatório); 393606160 (Procuração)",
     "Autos - Extraído em": "2026-11-26",
@@ -216087,7 +216087,7 @@
    "producao": {
     "Destino": "Sessão",
     "SERVIDOR": "Victor",
-    "MINUTADO": "",
+    "MINUTADO": "2026-12-11",
     "Refinado": "",
     "CORRETOR": "Vanilda",
     "CORRIGIDO": "",
@@ -216137,7 +216137,8 @@
       "resultado": ""
      }
     ]
-   }
+   },
+   "controles": {}
   },
   {
    "processo": "5002409-89.2025.4.03.6005",
