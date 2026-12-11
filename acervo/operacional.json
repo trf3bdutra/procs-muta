@@ -6,7 +6,7 @@
   "arquivo": "acervo/fonte.json",
   "chave": "processo"
  },
- "atualizado_em": "2026-12-11T23:36:37.224Z",
+ "atualizado_em": "2026-12-11T23:36:47.165Z",
  "registros": [
   {
    "processo": "0000011-75.2025.4.03.6000",
@@ -292846,7 +292846,7 @@
   {
    "processo": "5006915-60.2024.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-11T22:47:25.886Z",
+    "atualizado_em": "2026-12-11T23:36:47.165Z",
     "Autos - Inteiro teor": "Lacunas em peças secundárias",
     "Autos - Peças essenciais sem texto": "",
     "Autos - Extraído em": "2026-11-26",
@@ -292872,7 +292872,9 @@
     "Lote - Minuta": "sem minuta no lote",
     "Voto - Resultado": "Proposta: negar provimento à apelação: acordo administrativo (MP 2.169-43/2001, Tema 550/STJ) (grupo 3) [VALIDAR: tese de absorção por reestruturação de carreira: sem modelo direto]",
     "Destino": "Sessão",
-    "MINUTADO": "2026-12-07"
+    "MINUTADO": "2026-12-07",
+    "Data da Revisão": "2026-12-11",
+    "CORRIGIDO": "Sim"
    },
    "pauta": {
     "sessoes": [
