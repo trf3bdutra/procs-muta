@@ -238,3 +238,11 @@ test('0.82 · Acervo no Caput (só gestor, #caput:acervo); Triagem só com o que
   assert.match(c, /if\(COG==='triagem'&&TRI_CONJ&&!TRI_CONJ\.ids\.has\(o\.d\)\)return false;/);
   assert.match(c, /Filtrado pela Visão geral/);
 });
+
+test('0.82 · Triagem no desenho aberto do Ex Officio (sem caixas umas dentro das outras), como o Controle de pauta e o de decisões', () => {
+  const c = ler('cognitio/index.html');
+  assert.match(c, /<style id="cog-embed-aberto">/);
+  assert.match(c, /html\.cog-embed \.cog-workspace,html\.cog-embed \.tri-em-corpo,html\.cog-embed \.cog-list-header,html\.cog-embed \.tri-vg,html\.cog-embed \.sp-fx\{background:transparent!important;border:0!important/);
+  assert.match(c, /html\.cog-embed \.at-h em\{font-family:Georgia/);
+  assert.match(c, /esc\(p\[0\]\)\+' <em>'\+esc\(p\.slice\(1\)\.join\(' '\)\)\+'\.<\/em>'/);
+});
