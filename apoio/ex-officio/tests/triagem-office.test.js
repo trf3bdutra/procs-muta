@@ -65,8 +65,11 @@ test('0.81 · pautas: subabas verticais só com as pautas ativas e endereço pr�
   assert.match(h, /href="#controle:'\+esc\(x\.date\)/);
   assert.match(h, /function sesUrl\(\)/);
   assert.match(h, /\/\^\(\?:pauta\|controle\):\(\\d\{4\}-\\d\{2\}-\\d\{2\}\)\$\/\.exec\(v\|\|''\)/);
-  /* só as pautas ativas no balão; o seletor da coluna volta para as demais sessões */
-  assert.match(h, /A=\(S\.calP\|\|\[\]\)\.filter\(function\(x\)\{return x\.date>=h&&\(x\.processos\|\|x\.previa\);\}\)/);
+  /* balão: as pautas ativas pela lista do Caput › Pautamento (toda sessão de hoje em diante; ao gestor, também as não publicadas) */
+  assert.match(h, /\(S\.cal\|\|\[\]\)\.concat\(S\.calF\|\|\[\]\)\.forEach\(function\(x\)\{if\(x\.date>=h/);
+  assert.match(h, /if\(b\.getAttribute\('data-ses-sem'\)\)\{if\(U\.gestor\)vista\('caput:pautamento'\)/);
+  assert.match(ler('apoio/ex-officio/api/sessoes.js'), /const futuras = L\.gestor\(u\) \? \(dados\.sessoes \|\| \[\]\)\.filter\(s => s\.date >= hoje && !s\.publicada\)/);
+  assert.match(ler('caput/triagem/index.html'), /W\.top\.location\.hash=alvo\.split\('#'\)\[1\]/);
   assert.ok(!h.includes('#v-pauta .pp-ses label.trb-sl[for=ses]'));
   assert.match(h, /\.sub-ex\{display:flex;flex-direction:column/);
 });

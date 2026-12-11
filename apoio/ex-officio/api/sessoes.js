@@ -1,4 +1,5 @@
-/* GET  /api/sessoes                 sessões publicadas para a equipe (marcos e, se liberada, a listagem) (acervo/sessoes/calendario.json) e o expediente
+/* GET  /api/sessoes                 sessões publicadas para a equipe (marcos e, se liberada, a listagem) (acervo/sessoes/calendario.json) e o expediente;
+                                     ao gestor, também as futuras ainda não publicadas (futuras), as mesmas da lista do Caput › Pautamento
    GET  /api/sessoes?agenda=1        agenda do calendário (acervo/sessoes/agenda.json: afazeres, alertas, eventos, prazos-limite, datas e ausências)
                                      e as ausências pedidas pela equipe (apoio/equipe-solicitacoes.json: aprovadas = confirmadas, pendentes = previstas)
    POST /api/sessoes?agenda=1 {itens, feitos}   grava a agenda (a mesma do Caput). O gestor grava tudo; os demais gravam só os itens
@@ -44,6 +45,9 @@ module.exports = async (req, res) => {
     }
     const { dados } = await L.lerJson('acervo/sessoes/calendario.json');
     /* publicação em duas partes, feita no Caput: marcosPublicados mostra a sessão e os marcos à equipe; publicada libera a listagem da pauta */
-    res.status(200).json({ sessoes: (dados.sessoes || []).filter(s => s.publicada || s.marcosPublicados).map(s => ({ date: s.date, nome: s.nome, hora: s.hora || '', pauta: !!s.publicada, processos: s.publicada ? (s.processos || 0) : 0, previa: s.publicada && !s.processos ? (s.previa || 0) : 0, cor: s.cor || '', marcos: s.marcos || {} })), expediente: dados.expediente || null })
+    /* 0.82 · o gestor recebe também as sessões futuras ainda não publicadas (futuras), para o balão do 01 Controle seguir a lista de sessões do Caput › Pautamento */
+    const hoje = new Date(Date.now() - 4 * 3600e3).toISOString().slice(0, 10);
+    const futuras = L.gestor(u) ? (dados.sessoes || []).filter(s => s.date >= hoje && !s.publicada).map(s => ({ date: s.date, hora: s.hora || '', processos: s.processos || 0, previa: s.previa || 0, publicada: false })) : undefined;
+    res.status(200).json({ sessoes: (dados.sessoes || []).filter(s => s.publicada || s.marcosPublicados).map(s => ({ date: s.date, nome: s.nome, hora: s.hora || '', pauta: !!s.publicada, processos: s.publicada ? (s.processos || 0) : 0, previa: s.publicada && !s.processos ? (s.previa || 0) : 0, cor: s.cor || '', marcos: s.marcos || {} })), futuras, expediente: dados.expediente || null })
   } catch (e) { res.status(e.status === 404 ? 404 : 500).json({ erro: e.message }); }
 };

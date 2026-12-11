@@ -2737,7 +2737,7 @@ function vComunicacao(){
       '<div class="wa-h"><span class="cm-k">Últimos envios</span><div id="wa-hist"><p class="cg-status">Carregando…</p></div></div></div>','cm-wa')+
     cx('Canais','Onde a comunicação continua','','<div class="cm-tiles">'+
       tile('✉','Comunicações do gabinete','notificações, diligências e painel do gabinete no Ex Officio','data-cg-url="/office/#cmt"','Abrir ↗')+
-      tile('⚑','Preferências e sustentações','pedidos vinculados à pauta e fechamento diário','data-cg-url="/office/#pauta"','Abrir ↗')+
+      tile('⚑','Preferências e sustentações','pedidos vinculados à pauta e fechamento diário','data-cg-url="/office/#controle"','Abrir ↗')+
       tile('▤','Pautas','sessões, esteira e publicação da pauta','data-cg-go="pautas"','Ir →')+'</div>'+
       '<p class="cm-nota">O envio e o histórico usam o mesmo endpoint de notificações do Ex Officio. Sem login no Ex Officio neste navegador, o histórico não carrega e a publicação avisa; entre por “Abrir o Ex Officio”.</p>')+
   '</div>';
@@ -4002,7 +4002,7 @@ D.addEventListener('click', (e) => {
  const regra=e.target.closest('[data-cg-regra]'); if(regra){abrirRegras(regra.dataset.cgRegra);return;}
  const ch=e.target.closest('[data-cg-chefia]'); if(ch){const k=ch.dataset.cgChefia||'escopo'; if(/^(equipe|designacao|produtividade)$/.test(k)){CG_COORD_ABA=k;ir('coordenacao');} else {CG_CHEFIA_ABA=k;ir('chefia');} return;}
  const go=e.target.closest('[data-cg-go]'); if(go){ir(go.dataset.cgGo);return;}
- const url=e.target.closest('[data-cg-url]'); if(url){W.location.href=url.dataset.cgUrl;return;}
+ const url=e.target.closest('[data-cg-url]'); if(url){ /* dentro do Ex Officio, o endereço do Ex Officio abre na página de fora (não um Ex Officio dentro do Caput) */ const alvo=url.dataset.cgUrl; if(W.parent!==W&&/^\/(?:office|exofficio)\//.test(alvo)){ try{ W.top.location.hash=alvo.split('#')[1]||''; return; }catch(x){} } W.location.href=alvo;return;}
  if(e.target.closest('[data-cg-acervo]')){$('#bt-acervo').click();return;}
  const rm=e.target.closest('[data-cg-rmodel]'); if(rm){CG_REL.id=rm.dataset.cgRmodel;CG_REL.titulo='';CG_REL.sub='';render();return;}
  const cap=e.target.closest('[data-cg-cap]'); if(cap){CG_REL.caps[cap.dataset.cgCap]=cap.checked;cgRelAtualizar();return;}
