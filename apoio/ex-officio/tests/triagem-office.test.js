@@ -66,7 +66,7 @@ test('0.81 · pautas: subabas verticais só com as pautas ativas e endereço pr�
   assert.match(h, /function sesUrl\(\)/);
   assert.match(h, /\/\^\(\?:pauta\|controle\):\(\\d\{4\}-\\d\{2\}-\\d\{2\}\)\$\/\.exec\(v\|\|''\)/);
   /* balão: as pautas ativas pela lista do Caput › Pautamento (toda sessão de hoje em diante; ao gestor, também as não publicadas) */
-  assert.match(h, /\(S\.cal\|\|\[\]\)\.concat\(S\.calF\|\|\[\]\)\.forEach\(function\(x\)\{if\(x\.date>=h/);
+  assert.match(h, /\(S\.cal\|\|\[\]\)\.concat\(S\.calF\|\|\[\]\)\.forEach\(function\(x\)\{if\(x\.date>=h&&\(x\.processos\|\|x\.previa\)/);
   assert.match(h, /if\(b\.getAttribute\('data-ses-sem'\)\)\{if\(U\.gestor\)vista\('caput:pautamento'\)/);
   assert.match(ler('apoio/ex-officio/api/sessoes.js'), /const futuras = L\.gestor\(u\) \? \(dados\.sessoes \|\| \[\]\)\.filter\(s => s\.date >= hoje && !s\.publicada\)/);
   assert.match(ler('caput/triagem/index.html'), /W\.top\.location\.hash=alvo\.split\('#'\)\[1\]/);
@@ -150,9 +150,18 @@ test('0.82 · página Triagem com a Visão geral da triagem do Caput no alto (fu
 
 test('0.82 · 01 Controle (Controle de pauta), em #controle e #controle:AAAA-MM-DD (os #pauta antigos seguem); Pautas do Caput em pautamento', () => {
   const h = ler('apoio/ex-officio/index.html'), c = ler('caput/triagem/index.html'), wf = ler('.github/workflows/vercel-caput.yml');
-  assert.match(h, /<a href="#controle" data-vw="pauta" title="Controle de pauta"><i class="nx-n">01<\/i>Controle<\/a>/);
+  assert.match(h, /<a href="#inicio" data-vw="pauta" title="Controle de pauta[^"]*"><i class="nx-n">01<\/i>Controle<\/a>/);
   assert.match(h, /'#controle:'\+S\.ses/); assert.match(h, /\/\^#\(\?:pauta\|controle\):/);
   assert.match(h, /data-cap="pautamento"/); assert.match(h, /if\(capSub==='pautas'\)capSub='pautamento';/);
   assert.match(c, /pautas: 'pautamento'/); assert.match(c, /m\[1\] === 'pautamento' \|\| m\[1\] === 'pautas'/);
   assert.ok(wf.includes('triagem|pautas|pautamento|coordenacao'));
+});
+
+test('0.82 · 01 Controle abre o Mural; as subabas abrem a página direto (pauta, Triagem e Caput)', () => {
+  const h = ler('apoio/ex-officio/index.html');
+  assert.match(h, /vista\(v==='pauta'\?'inicio':v\)/);
+  assert.match(h, /function nxSubAlvo\(v\)\{return \(v==='pauta'\|\|v==='inicio'\)\?'ses-tabs'/);
+  assert.match(h, /vista\('pauta:'\+b\.getAttribute\('data-ses'\)\)/);
+  assert.match(h, /var m=t\.getAttribute\('data-tri'\);vista\('triagem:'\+m\);/);
+  assert.match(h, /var m=t\.getAttribute\('data-cap'\);vista\('caput:'\+m\);/);
 });
