@@ -134,7 +134,7 @@ main{max-width:1320px;margin:0 auto;padding:18px 22px 60px}
 #v-pauta .ctl-sub{display:none}
 .ctl-sub button{border:0;background:transparent;border-radius:999px;padding:7px 16px;font:700 13px var(--font);color:var(--mut);cursor:pointer}.ctl-sub button[aria-selected=true]{background:var(--navy);color:#fff}
 #v-pauta.sens #sens{display:block}
-#v-tri,#v-cap{padding:0}#cap-fr{display:block;width:100%;height:calc(100vh - 66px);min-height:560px;border:0;background:transparent}#tri-fr{display:block;width:100%;height:calc(100vh - 66px);min-height:560px;border:0;background:transparent}
+#v-tri,#v-cap{padding:0}#cap-fr{display:block;width:100%;height:calc(100vh - 66px);min-height:560px;border:0;background:transparent}#tri-fr{display:block;width:100%;height:calc(100vh - 66px);min-height:560px;border:0;background:transparent}#tri-fr[hidden]{display:none}#tri-host{display:block;min-height:60vh}.tri-st{margin:18px 22px;font:500 12px/1.4 'JetBrains Mono',monospace;letter-spacing:.08em;text-transform:uppercase;color:#6b6a62}
 .nx-sub{position:absolute;z-index:60;background:#f4f1ea;border:1px solid #d8d3c6;border-top:0;border-radius:0 0 6px 6px;box-shadow:0 6px 14px rgba(16,34,46,.10);max-width:calc(100vw - 16px)}
 .nx-sub[hidden]{display:none}
 .nx-sub-in{display:block;padding:4px 0;max-height:min(70vh,520px);overflow-y:auto}
@@ -2441,7 +2441,7 @@ html[data-theme=dark] #urg.urg-col .pc.ux{background:#132835!important;border-co
 
 <div id="app" hidden>
   <header class="nx"><div class="nx1"><a class="br nx-home" href="#inicio" data-home title="Página inicial do Ex Officio" aria-label="Página inicial do Ex Officio"><i class="star" aria-hidden="true"></i></a><button class="nx-nav" id="nx-nav" type="button" aria-expanded="false" aria-controls="nx-tabs" title="Seções (Esc fecha)"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg><span id="nx-nav-t">Pautas</span></button><div class="nx-bc"><span class="nx-ey">Gabinete CMT</span><div class="nx-cad"><a class="nx-on nx-home" href="#inicio" data-home title="Página inicial do Ex Officio">Ex Officio<em>.</em></a><span class="nx-sl" aria-hidden="true">/</span><span class="eq-grp"><a class="eq-cmp" href="/amicus/compendium/" title="Abrir o Compendium (referenciais do gabinete)">Compendium</a></span></div></div><nav class="tabs" id="nx-tabs" aria-label="Seções"><a href="#inicio" data-vw="pauta" title="Controle de pauta · abre o Mural; as pautas ficam nas subabas"><i class="nx-n">01</i>Controle<i class="bdg nx-bdg" id="c-mono" hidden title="Monocráticas em andamento (minutadas, ainda não assinadas)"></i></a><a href="#controles" data-vw="ctrl"><i class="nx-n">02</i>Monitoramento</a><a href="#triagem" data-vw="triagem" id="nx-tri" hidden><i class="nx-n">03</i>Triagem</a><a href="#caput" data-vw="caput" id="nx-cap" hidden title="Caput · só do gestor"><i class="nx-n">04</i>Caput</a><span id="salvo"></span></nav><span class="sp"></span><div class="nx-ut"><button class="hb hbx nx-tx" id="b-not" title="Notificações" aria-label="Notificações"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg><span>Notificações</span><i class="bdg" id="c-not" hidden></i></button><div class="nx-mn" id="nx-mn"><button class="hb hbx nx-tx" id="b-pen" title="Diligências" aria-label="Diligências"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M8 2v4M16 2v4M3 10h18M8 15l2 2 4-4"/></svg><span>Diligências</span><i class="bdg" id="c-pen" hidden></i></button><button class="hb ic" id="b-atu" title="Atualizar tudo (pauta, avisos, diligências e calendário)" aria-label="Atualizar"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 11a8 8 0 1 0-2.34 5.66"/><path d="M20 4v7h-7"/></svg></button><button class="hb ic" id="tema" title="Tema claro ou escuro" aria-label="Tema claro ou escuro"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg></button><span class="chip-u"><b id="u-ini"></b><span id="u-nome"></span></span><button class="hb ic" id="u-prod" type="button" title="Baixar o meu histórico de atividades (.xlsx)" aria-label="Baixar o meu histórico de atividades"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5"/><path d="M4 16v3a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-3"/></svg></button><button class="hb ic" id="sair" title="Sair" aria-label="Sair"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4H6a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h3"/><path d="M14 8l4 4-4 4M18 12H9"/></svg></button></div><button class="hb ic" id="nx-mais" type="button" title="Mais opções" aria-label="Mais opções" aria-expanded="false" aria-controls="nx-mn"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button></div></div></header>
-  <div class="nx-sub" id="nx-sub" hidden><i class="nx-sub-car" id="nx-sub-car" aria-hidden="true"></i><div class="nx-sub-in" id="nx-sub-in"><nav class="sub-ex tri-sub" id="tri-sub" aria-label="Triagem"><button type="button" data-tri="acervo">Acervo</button><button type="button" data-tri="selecao">Seleção prévia</button><button type="button" data-tri="mono">Monocráticas</button></nav><nav class="sub-ex cap-sub" id="cap-sub" aria-label="Caput"><button type="button" data-cap="pautamento">Pautas</button><button type="button" data-cap="coordenacao">Coordenação</button><button type="button" data-cap="comunicacao">Comunicação</button></nav></div></div>
+  <div class="nx-sub" id="nx-sub" hidden><i class="nx-sub-car" id="nx-sub-car" aria-hidden="true"></i><div class="nx-sub-in" id="nx-sub-in"><nav class="sub-ex tri-sub" id="tri-sub" aria-label="Triagem"><button type="button" data-tri="acervo">Acervo</button><button type="button" data-tri="selecao">Seleção prévia</button><button type="button" data-tri="mono">Fila monocrática</button></nav><nav class="sub-ex cap-sub" id="cap-sub" aria-label="Caput"><button type="button" data-cap="pautamento">Pautas</button><button type="button" data-cap="coordenacao">Coordenação</button><button type="button" data-cap="comunicacao">Comunicação</button></nav></div></div>
   <main id="v-inicio" class="home-v2">
     <div id="mu-host" aria-label="Mural do servidor"></div>
     <section class="hc-hero" aria-label="Central de Entregas"><div class="hc-watermark" aria-hidden="true"></div>
@@ -3236,7 +3236,7 @@ return {montar:montar,atrasadas:atrasadas};
 })();
 </script>
 
-  <main id="v-tri" hidden><iframe id="tri-fr" title="Triagem do acervo" loading="lazy"></iframe></main>
+  <main id="v-tri" hidden><p id="tri-st" class="tri-st" role="status" hidden></p><div id="tri-host" aria-label="Triagem do acervo"></div><iframe id="tri-fr" title="Triagem do acervo" loading="lazy" hidden></iframe></main>
   <main id="v-cap" hidden><iframe id="cap-fr" title="Caput · central do gabinete"></iframe></main>
   <main id="v-cmt" hidden>
   <div class="cmt-load" id="cmt-load" data-cmt-loader="legacy" data-cmt-loader-family="office">
@@ -3453,7 +3453,7 @@ return {montar:montar,atrasadas:atrasadas};
       <div class="trb-p" id="trb-p"></div></div>
       <div class="trb-fil" aria-hidden="true"><i></i><i></i></div></section>
     <section class="trb trm" id="trm" aria-labelledby="trm-t"><div class="trb-in">
-      <div class="trb-h"><div><small class="trb-ey trm-ey">01 / Controle · Monocráticas</small><h1 id="trm-t">Decisões <em class="trm-em">monocráticas.</em></h1><p class="trb-d">Do registro à assinatura.</p></div>
+      <div class="trb-h"><div><small class="trb-ey trm-ey">01 / Controle · Monocráticas minutadas</small><h1 id="trm-t">Decisões <em class="trm-em">monocráticas.</em></h1><p class="trb-d">Do registro à assinatura.</p></div>
         <div class="trb-c trm-c"><div class="trm-sel"><small class="trm-st" id="trm-st"></small><span class="seg" id="trm-per"><button data-v="tudo" aria-pressed="false">Todo o período</button><button data-v="mes" aria-pressed="true">Mês</button><button data-v="sem" aria-pressed="false">Semana</button></span><button class="b ic2" id="trm-ant" aria-label="Período anterior" title="Período anterior">‹</button><span class="trb-sl trm-lb" id="trm-lb"></span><button class="b ic2" id="trm-prox" aria-label="Próximo período" title="Próximo período">›</button><button class="b" id="trm-hoje" title="Voltar ao período atual: o mês ou a semana de hoje">Hoje</button><button class="b trm-reg" id="trm-reg" aria-expanded="false" aria-label="Registrar monocrática" title="Registrar monocrática">+ Registrar</button></div><div class="trm-k" id="trm-k" role="group" aria-label="Estatísticas das monocráticas: semana, mês e total" title="Contagem pela data de cada etapa"></div></div></div></div>
       <div class="trb-fil" aria-hidden="true"><i></i><i></i></div></section>
     <div class="trm-urq" id="trm-urq"></div><nav class="pp-sub" id="pp-sub" aria-label="Seções da página"><p class="ctl-nk">Nesta página</p><button type="button" data-pp="pp-and" data-m="pauta"><i>01</i><span>Andamento da sessão</span><small id="pp-and-n"></small></button><button type="button" data-pp="pp-num" data-m="pauta"><i>02</i><span>Números da sessão</span><small id="pp-num-n"></small></button><button type="button" data-pp="pp-lst" data-m="pauta"><i>03</i><span>Processos da pauta</span><small id="pp-lst-n"></small></button><div class="pp-ses"><div class="pp-ses-h"><small class="pp-ses-k">Sessão</small><span class="pp-ses-nav"><button class="b ic2" id="ses-ant" aria-label="Sessão anterior" title="Sessão anterior">‹</button><button class="b ic2" id="ses-prox" aria-label="Próxima sessão" title="Próxima sessão">›</button></span></div><p class="pp-ses-d"><b id="ses-dia">—</b><i id="ses-sem"></i></p><small id="ses-sub"></small><label class="trb-sl" for="ses"><span class="vh">Trocar de sessão</span><select id="ses" aria-label="Sessão"></select></label><span class="seg" id="ver" hidden><button data-v="itens" aria-pressed="true">Pauta</button><button data-v="previa" aria-pressed="false">Pré-pauta</button></span></div><div class="pp-num-rail"><div class="pp-sec pp-vazio" id="pp-num" data-m="pauta" aria-hidden="true"></div><p class="pp-num-k">Números da sessão</p><div class="pt-top trb-rd"><div class="pt-k" id="pt-k"></div></div></div><p class="ctl-nota">Clique numa seção para ir até ela.</p></nav>
@@ -3662,7 +3662,7 @@ function sesTabs(){var n=$('#ses-tabs');if(!n)return;var h=hoje(),vis={},A=[];
   (S.cal||[]).concat(S.calF||[]).forEach(function(x){if(x.date>=h&&(x.processos||x.previa)&&!vis[x.date]){vis[x.date]=1;A.push(x);}});A.sort(function(a,b){return String(a.date).localeCompare(String(b.date));});
   var lista=function(x){return (S.calP||[]).some(function(c){return c.date===x.date;});};
   /* 1ª subaba: Monocráticas (a página Mono), separada das pautas por um rótulo de grupo */
-  var mono='<button type="button" data-vw="mono" class="sub-ex-mono" aria-current="'+(S.fonte==='mono')+'">Monocráticas <i class="bdg" id="c-mono2"'+(S.monoN?'':' hidden')+'>'+(S.monoN||'')+'</i></button><b class="sub-ex-g sub-ex-sep">Pautas ativas</b>';
+  var mono='<button type="button" data-vw="mono" class="sub-ex-mono" aria-current="'+(S.fonte==='mono')+'">Monocráticas minutadas <i class="bdg" id="c-mono2"'+(S.monoN?'':' hidden')+'>'+(S.monoN||'')+'</i></button><b class="sub-ex-g sub-ex-sep">Pautas ativas</b>';
   n.innerHTML=mono+(A.length?A.map(function(x){var ok=lista(x),sub=ok?(x.processos?x.processos+' itens':x.previa?x.previa+' na seleção prévia':'sem pauta'):(x.publicada===false?(x.processos?x.processos+' itens · ':x.previa?x.previa+' na seleção prévia · ':'')+'não publicada':'sem pauta');
     return '<a href="#controle:'+esc(x.date)+'" data-ses="'+esc(x.date)+'"'+(ok?'':' data-ses-sem="1"')+' aria-current="'+(S.fonte==='pauta'&&!$('#v-pauta').hidden&&x.date===S.ses)+'">'+esc(br(x.date))+(x.hora?' · '+esc(x.hora):'')+'<small>'+esc(sub)+'</small></a>';}).join(''):'<span class="sub-ex-v">Nenhuma pauta ativa. As realizadas ficam no seletor.</span>');}
 /* endereço próprio de cada pauta: #controle:AAAA-MM-DD (01 Controle, o Controle de pauta; #pauta e #pauta:AAAA-MM-DD, os endereços antigos, seguem abrindo) */
@@ -5508,7 +5508,107 @@ var CTRLV=['ctrl','urgencias','metas','sobr','sens'],CTRLT=['urgencias','metas',
 var INICIO_DESLIGADO=false;var capAtual='';
 function capAbrir(sub){var fr=$('#cap-fr');if(!fr)return;sub=CAPT[sub]?sub:'chefia';if(!fr.getAttribute('src')){fr.setAttribute('src','/caput/'+sub+'?embed=1');return;}try{if(fr.contentWindow.__caputIr){fr.contentWindow.__caputIr(sub);return;}}catch(e){}fr.setAttribute('src','/caput/'+sub+'?embed=1');}
 /* a Triagem do menu é a página Triagem do antigo Cognitio; Acervo, Seleção prévia e Monocráticas são as subabas */
-function triAbrir(sub){var fr=$('#tri-fr');if(!fr)return;sub=sub||'triagem';var alvo='/cognitio/?embed=1#'+sub;if(!fr.getAttribute('src')){fr.addEventListener('load',function(){try{fr.contentWindow.addEventListener('hashchange',function(){var m=fr.contentWindow.location.hash.slice(1);if(!$('#v-tri').hidden){history.replaceState(null,'','#triagem'+(m&&m!=='triagem'?':'+m:''));triSubMarca(m);}});}catch(e){}});fr.setAttribute('src',alvo);}else if(sub){try{fr.contentWindow.location.hash=sub;}catch(e){fr.setAttribute('src',alvo);}}}
+/* 0.82 · Triagem montada no Ex Officio, sem iframe: a página da Triagem (o antigo Cognitio, /cognitio/) é lida e montada num shadow root
+   dentro de #tri-host. CSS isolado (html/body/:root viram .tg-html/.tg-body); os scripts rodam com document, window, location e history
+   apontados para a montagem (globais próprios, sem colidir com os do Ex Officio); a rolagem é a da página; #triagem:<módulo> é o endereço.
+   Se a montagem falhar, volta ao modo antigo (iframe). */
+var TRIM=(function(){var D=document,W=window,S0={fase:0,raiz:null,html:null,corpo:null,DOC:null,WIN:null,mod:'triagem',over:Object.create(null),ativo:false,erro:''};
+ function visivel(){var v=D.getElementById('v-tri');return !!(v&&!v.hidden);}
+ /* endereço: o Ex Officio guarda #triagem ou #triagem:<módulo>; a Triagem lê #<módulo> */
+ function hashTri(){var m=/^#triagem(?::([a-z]+))?$/.exec(location.hash||'');return m?(m[1]||'triagem'):null;}
+ function gravaHash(x){x=String(x||'').replace(/^#/,'')||'triagem';S0.mod=x;try{history.replaceState(history.state,'','#triagem'+(x==='triagem'?'':':'+x));}catch(e){}try{triSubMarca(x);}catch(e){}
+  setTimeout(function(){try{W.dispatchEvent(new HashChangeEvent('hashchange'));}catch(e){}},0);}
+ var LOC={get hash(){var h=hashTri();return '#'+(h||S0.mod);},set hash(v){gravaHash(v);},
+  get href(){return location.origin+'/cognitio/?embed=1'+LOC.hash;},set href(v){var s=String(v);if(s.charAt(0)==='#')gravaHash(s.slice(1));else location.href=s;},
+  get protocol(){return location.protocol;},get host(){return location.host;},get hostname(){return location.hostname;},get origin(){return location.origin;},
+  get port(){return location.port;},get pathname(){return '/cognitio/';},get search(){return '?embed=1';},
+  reload:function(){location.reload();},assign:function(u){LOC.href=u;},replace:function(u){var s=String(u);if(s.indexOf('#')>=0&&!/^https?:/.test(s)&&!/^\/(?!cognitio)/.test(s.split('#')[0]))gravaHash(s.split('#')[1]);else location.replace(s);},toString:function(){return LOC.href;}};
+ function urlTri(u){if(u==null)return null;var s=String(u),i=s.indexOf('#');return i<0?null:s.slice(i+1);}
+ var HIST={replaceState:function(st,t,u){var h=urlTri(u);if(h!=null){S0.mod=h||'triagem';try{history.replaceState(history.state,'','#triagem'+(!h||h==='triagem'?'':':'+h));}catch(e){}try{triSubMarca(S0.mod);}catch(e){}}},
+  pushState:function(st,t,u){HIST.replaceState(st,t,u);},back:function(){history.back();},forward:function(){history.forward();},go:function(n){history.go(n);},get length(){return history.length;},get state(){return history.state;}};
+ /* seletores: html/body/:root da Triagem apontam para as camadas da montagem */
+ function sel(s){return String(s).replace(/:root\b/g,'.tg-html').replace(/(^|[\s,>+~(])(html|body)(?![\w-])/g,function(m,a,b){return a+(b==='html'?'.tg-html':'.tg-body');});}
+ function cssPainel(css){var out='',i=0,n=css.length;
+  function bloco(j){var d=0,q=null;for(;j<n;j++){var c=css[j];if(q){if(c==='\\'){j++;continue;}if(c===q)q=null;continue;}if(c==='"'||c==="'"){q=c;continue;}if(c==='/'&&css[j+1]==='*'){j=css.indexOf('*/',j+2);if(j<0)return n;j++;continue;}if(c==='{')d++;else if(c==='}'){d--;if(d===0)return j;}}return n;}
+  while(i<n){if(css.substr(i,2)==='/*'){var e=css.indexOf('*/',i+2);i=e<0?n:e+2;continue;}var a=css.indexOf('{',i),f=css.indexOf('}',i);if(a<0){out+=css.slice(i);break;}
+   if(f>=0&&f<a){out+=css.slice(i,f+1);i=f+1;continue;}var pre=css.slice(i,a),p=pre.trim();
+   if(p.charAt(0)==='@'){if(/^@(media|supports|layer|container|document|scope)\b/i.test(p)){out+=pre+'{';i=a+1;continue;}var j=bloco(a);out+=css.slice(i,j+1);i=j+1;continue;}
+   var k=bloco(a);out+=sel(pre)+css.slice(a,k+1);i=k+1;}return out;}
+ var TECLAS={keydown:1,keyup:1,keypress:1},PRONTO={DOMContentLoaded:1,load:1,readystatechange:1},DOC_EV={visibilitychange:1,selectionchange:1,copy:1,paste:1,fullscreenchange:1};
+ var embrulhos=new WeakMap();
+ function soNaTriagem(f){if(typeof f!=='function'&&!(f&&f.handleEvent))return f;var g=embrulhos.get(f);if(!g){g=function(e){if(!visivel())return;return typeof f==='function'?f.call(this,e):f.handleEvent(e);};embrulhos.set(f,g);}return g;}
+ function docProxy(){var raiz=S0.raiz,html=S0.html,corpo=S0.corpo;
+  var M={getElementById:function(id){return raiz.getElementById(id);},querySelector:function(s){return raiz.querySelector(sel(s));},querySelectorAll:function(s){return raiz.querySelectorAll(sel(s));},
+   getElementsByClassName:function(c){return html.getElementsByClassName(c);},getElementsByTagName:function(t){return /^(html|body|head)$/i.test(t)?[t.toLowerCase()==='html'?html:corpo]:html.getElementsByTagName(t);},
+   getElementsByName:function(n){return raiz.querySelectorAll('[name="'+String(n).replace(/"/g,'\\"')+'"]');},
+   addEventListener:function(t,f,o){if(PRONTO[t]){setTimeout(function(){try{typeof f==='function'?f.call(S0.DOC,new Event(t)):f.handleEvent(new Event(t));}catch(e){console.error(e);}},0);return;}if(TECLAS[t]){D.addEventListener(t,soNaTriagem(f),o);return;}(DOC_EV[t]?D:raiz).addEventListener(t,f,o);},
+   removeEventListener:function(t,f,o){if(TECLAS[t]){D.removeEventListener(t,soNaTriagem(f),o);return;}(DOC_EV[t]?D:raiz).removeEventListener(t,f,o);},
+   dispatchEvent:function(e){return (DOC_EV[e.type]?D:raiz).dispatchEvent(e);},
+   elementFromPoint:function(x,y){return raiz.elementFromPoint(x,y);},elementsFromPoint:function(x,y){return raiz.elementsFromPoint(x,y);},
+   getSelection:function(){return raiz.getSelection?raiz.getSelection():D.getSelection();}};
+  return new Proxy(D,{get:function(t,k){if(Object.prototype.hasOwnProperty.call(M,k))return M[k];
+    if(k==='body')return corpo;if(k==='documentElement')return html;if(k==='head')return raiz;if(k==='readyState')return 'complete';if(k==='title')return D.title;
+    if(k==='activeElement')return raiz.activeElement||D.activeElement;if(k==='location')return LOC;if(k==='defaultView')return S0.WIN;
+    var v=Reflect.get(t,k);return typeof v==='function'?v.bind(t):v;},
+   set:function(t,k,v){if(k==='title')return true;t[k]=v;return true;}});}
+ function winProxy(){var over=S0.over;
+  var M={addEventListener:function(t,f,o){if(TECLAS[t]){D.addEventListener(t,soNaTriagem(f),o);return;}if(PRONTO[t]&&t==='load'){setTimeout(function(){try{typeof f==='function'?f(new Event('load')):f.handleEvent(new Event('load'));}catch(e){console.error(e);}},0);return;}W.addEventListener(t,f,o);},
+   removeEventListener:function(t,f,o){if(TECLAS[t]){D.removeEventListener(t,soNaTriagem(f),o);return;}W.removeEventListener(t,f,o);}};
+  /* alvo próprio (não a janela): o proxy pode dizer que só conhece os globais da Triagem; o resto vem da janela */
+  return new Proxy(Object.create(null),{get:function(t,k){if(k in over)return over[k];if(Object.prototype.hasOwnProperty.call(M,k))return M[k];
+    if(k==='document')return S0.DOC;if(k==='location')return LOC;if(k==='history')return HIST;if(k==='window'||k==='self'||k==='globalThis'||k==='frames')return S0.WIN;
+    var v=W[k];return typeof v==='function'&&!/^[A-Z]/.test(String(k))?v.bind(W):v;},
+   set:function(t,k,v){over[k]=v;return true;},has:function(t,k){return k in over;},
+   deleteProperty:function(t,k){delete over[k];return true;}});}
+ function status(t,erro){var s=D.getElementById('tri-st');if(!s)return;s.hidden=!t;s.textContent=t||'';s.classList.toggle('erro',!!erro);}
+ function tema(){if(S0.html)S0.html.setAttribute('data-theme',D.documentElement.getAttribute('data-theme')||'light');}
+ function scriptExterno(src){return new Promise(function(ok,er){if(D.querySelector('script[data-tg-src="'+src+'"]'))return ok();var s=D.createElement('script');s.src=src;s.setAttribute('data-tg-src',src);s.onload=function(){ok();};s.onerror=function(){er(Error('não carregou '+src));};D.head.appendChild(s);});}
+ async function montar(){
+  var r=await fetch('/cognitio/?embed=1',{cache:'no-cache',credentials:'same-origin'});if(!r.ok)throw Error('HTTP '+r.status);
+  var doc=new DOMParser().parseFromString(await r.text(),'text/html');
+  var host=D.getElementById('tri-host');var raiz=host.shadowRoot||host.attachShadow({mode:'open'});raiz.replaceChildren();S0.raiz=raiz;
+  /* fontes no documento; folhas de estilo ligadas dentro da montagem; <style> com os seletores adaptados */
+  doc.querySelectorAll('head link[href*="fonts.googleapis"],head link[rel=preconnect]').forEach(function(l){if(!D.head.querySelector('link[href="'+l.getAttribute('href')+'"]'))D.head.appendChild(l.cloneNode());});
+  var cssLinks=[].slice.call(doc.querySelectorAll('link[rel=stylesheet]')).filter(function(l){return !/fonts\.googleapis/.test(l.getAttribute('href')||'');});
+  var leituras=await Promise.all(cssLinks.map(function(l){return fetch(l.getAttribute('href'),{cache:'no-cache'}).then(function(x){return x.ok?x.text():'';}).catch(function(){return '';});}));
+  var st=D.createElement('style');
+  st.textContent=leituras.map(cssPainel).join('\n')+'\n'+[].slice.call(doc.querySelectorAll('style')).map(function(s){return cssPainel(s.textContent);}).join('\n')+
+   '\n:host{display:block}.tg-html{color-scheme:light;min-height:60vh}.tg-html[data-theme=dark]{color-scheme:dark}.tg-body{margin:0;position:relative;min-height:60vh}';
+  raiz.appendChild(st);
+  var html=D.createElement('div');html.className='tg-html';[].slice.call(doc.documentElement.attributes).forEach(function(a){if(a.name!=='lang')html.setAttribute(a.name,a.value);});
+  var corpo=D.createElement('div');corpo.className='tg-body';[].slice.call(doc.body.attributes).forEach(function(a){if(a.name!=='class')corpo.setAttribute(a.name,a.value);});if(doc.body.className)corpo.className+=' '+doc.body.className;
+  html.appendChild(corpo);raiz.appendChild(html);S0.html=html;S0.corpo=corpo;tema();
+  /* scripts na ordem do documento: os do próprio site rodam na montagem; os de outro endereço (biblioteca do Excel) entram na página */
+  var partes=[],todos=[].slice.call(doc.querySelectorAll('script'));
+  for(var i=0;i<todos.length;i++){var sc=todos[i],ty=(sc.getAttribute('type')||'').trim(),src=sc.getAttribute('src');
+   if(ty&&!/javascript|module/i.test(ty)){var cp=D.importNode(sc,true);corpo.appendChild(cp);continue;}
+   if(src){if(/^https?:/.test(src)&&src.indexOf(location.origin)!==0){await scriptExterno(src);continue;}
+    var t=await fetch(src,{cache:'no-cache'});if(!t.ok)throw Error('não li '+src+' (HTTP '+t.status+')');partes.push('/* '+src+' */\n'+(await t.text()));continue;}
+   partes.push(sc.textContent);}
+  [].slice.call(doc.body.childNodes).forEach(function(nd){if(nd.nodeName==='SCRIPT')return;corpo.appendChild(D.importNode(nd,true));});
+  S0.DOC=docProxy();S0.WIN=winProxy();S0.mod=hashTri()||'triagem';
+  var codigo='with(__W){\n'+partes.join('\n;\n')+'\n}\n//# sourceURL=triagem-no-ex-officio.js';
+  new Function('__W','document','window','self','globalThis','location','history',codigo).call(S0.WIN,S0.WIN,S0.DOC,S0.WIN,S0.WIN,S0.WIN,LOC,HIST);
+  tema();}
+ new MutationObserver(tema).observe(D.documentElement,{attributes:true,attributeFilter:['data-theme']});
+ D.addEventListener('pointerdown',function(e){S0.ativo=!!(S0.raiz&&e.composedPath().indexOf(S0.raiz.host)>=0);},true);
+ return {
+  abrir:function(sub){sub=sub||'triagem';
+   /* liberação gradual: por ora só o gestor abre a Triagem montada (os demais seguem no quadro); localStorage tri-modo = quadro volta ao quadro, = montada força a montagem */
+   var modo='';try{modo=localStorage.getItem('tri-modo')||'';}catch(e){}if(modo==='quadro'||(modo!=='montada'&&!(typeof U!=='undefined'&&U.gestor)))return false;
+   if(S0.fase===2){if(sub!==S0.mod){gravaHash(sub);}return true;}
+   if(S0.fase===3)return false;
+   if(S0.fase===0){S0.fase=1;S0.mod=sub;status('Carregando a Triagem…');
+    montar().then(function(){S0.fase=2;status('');}).catch(function(e){console.error('Triagem:',e);S0.fase=3;S0.erro=e.message;status('');try{triAbrirIframe(S0.mod);}catch(x){}});}
+   return true;},
+  estado:function(){return {fase:S0.fase,mod:S0.mod,erro:S0.erro};},
+  _s:S0};
+})();
+
+/* a Triagem abre montada na página (TRIM); o quadro (iframe) fica só como plano B, se a montagem falhar */
+function triAbrir(sub){if(typeof TRIM!=='undefined'&&TRIM.abrir(sub))return;triAbrirIframe(sub);}
+window.TRIM=TRIM;
+function triAbrirIframe(sub){var fr=$('#tri-fr');if(!fr)return;fr.hidden=false;var th=$('#tri-host');if(th)th.hidden=true;sub=sub||'triagem';var alvo='/cognitio/?embed=1#'+sub;if(!fr.getAttribute('src')){fr.addEventListener('load',function(){try{fr.contentWindow.addEventListener('hashchange',function(){var m=fr.contentWindow.location.hash.slice(1);if(!$('#v-tri').hidden){history.replaceState(null,'','#triagem'+(m&&m!=='triagem'?':'+m:''));triSubMarca(m);}});}catch(e){}});fr.setAttribute('src',alvo);}else if(sub){try{fr.contentWindow.location.hash=sub;}catch(e){fr.setAttribute('src',alvo);}}}
 function vista(v, documentosProntos){if(v==='controles'||v==='monitoramento')v='ctrl';
   /* 0.81 · Triagem: #triagem (a página Triagem) ou #triagem:<subaba> (acervo, selecao, mono); sem a marca "tria", volta à Pauta */
   if(v==='controle')v='pauta';var pm=/^(?:pauta|controle):(\d{4}-\d{2}-\d{2})$/.exec(v||'');if(pm){v='pauta';if(S.ses!==pm[1]){S.ses=pm[1];S.aberto={};try{localStorage.setItem('eq_ses',S.ses);}catch(e){}if(S.fonte==='pauta'&&U.eu){var se=$('#ses');if(se)se.value=S.ses;S.doc=null;sesTabs();carregar();}}}
@@ -6389,7 +6489,7 @@ document.addEventListener('visibilitychange',function(){if(!document.hidden&&U.e
 
 
 /* ===== Barra de seções oculta por padrão: o botão do cabeçalho abre e fecha ===== */
-var NXT={inicio:'Mural',pauta:'Controle',mono:'Controle · Monocráticas',ctrl:'Monitoramento',cmt:'Gabinete',triagem:'Triagem',caput:'Caput'};
+var NXT={inicio:'Mural',pauta:'Controle',mono:'Controle · Monocráticas minutadas',ctrl:'Monitoramento',cmt:'Gabinete',triagem:'Triagem',caput:'Caput'};
 function nxNav(abrir){var h=document.querySelector('#app header.nx'),b=$('#nx-nav');if(!h||!b)return;
   var on=abrir==null?!h.classList.contains('navab'):!!abrir;
   h.classList.toggle('navab',on);b.setAttribute('aria-expanded',String(on));

@@ -2717,7 +2717,7 @@ function abaDaRota() {
 }
 function caminhoDaAba(a) { if (a === 'inteligencia') a = 'chefia'; return '/caput/' + (ROTA_SLUG[a] || 'triagem'); }
 /* Cognitio · apenas a frente de Triagem; todas as dependências do Caput continuam comuns. */
-const COG_PAGES={acervo:'Acervo',triagem:'Triagem',selecao:'Seleção Prévia',mono:'Monocráticas'};
+const COG_PAGES={acervo:'Acervo',triagem:'Triagem',selecao:'Seleção Prévia',mono:'Fila monocrática'};
 let COG='acervo',COG_SUB='todos',COG_SESSAO=null,COG_STATUS='ativos',COG_TRANSFER=false;
 function rotear(){
  if(!COG_SESSAO)return;

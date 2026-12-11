@@ -98,7 +98,7 @@ test('Triagem do menu abre a página Triagem; Acervo, Seleção prévia e Monocr
   const h = ler('apoio/ex-officio/index.html'), c = ler('cognitio/index.html');
   const nav = h.match(/<nav class="sub-ex tri-sub" id="tri-sub"[^>]*>([\s\S]*?)<\/nav>/)[1];
   assert.deepEqual([...nav.matchAll(/data-tri="(\w+)"/g)].map(m => m[1]), ['acervo', 'selecao', 'mono']);
-  assert.match(h, /function triAbrir\(sub\)\{var fr=\$\('#tri-fr'\);if\(!fr\)return;sub=sub\|\|'triagem';/);
+  assert.match(h, /function triAbrirIframe\(sub\)\{var fr=\$\('#tri-fr'\);if\(!fr\)return;fr\.hidden=false;[^]*?sub=sub\|\|'triagem';/);
   assert.ok(!h.includes('class="tri-h"'), 'sem a linha "03 / Triagem" acima do conteúdo');
   assert.match(h, /#tri-fr\{display:block;width:100%;height:calc\(100vh - 66px\);min-height:560px;border:0;background:transparent\}/);
   assert.match(c, /html\.cog-embed #top\{position:absolute!important;/, 'no Ex Officio as ferramentas do Cognitio ficam soltas, sem barra');
@@ -180,7 +180,7 @@ test('0.82 · Monocráticas é a 1ª subaba do 01 Controle, separada das pautas;
   assert.match(h, /<button type="button" data-vw="mono" class="sub-ex-mono"[^']*'\+\(S\.fonte==='mono'\)/);
   assert.match(h, /<b class="sub-ex-g sub-ex-sep">Pautas ativas<\/b>/);
   assert.match(h, /function nxSubAlvo\(v\)\{return \(v==='pauta'\|\|v==='inicio'\|\|v==='mono'\)\?'ses-tabs'/);
-  assert.match(h, /01 \/ Controle · Monocráticas/);
+  assert.match(h, /01 \/ Controle · Monocráticas minutadas/);
 });
 
 test('0.82 · Ex Officio na raiz do site (sem /office nos endereços); /office/ e /exofficio/ seguem abrindo e o endereço vira a raiz', () => {
@@ -189,4 +189,17 @@ test('0.82 · Ex Officio na raiz do site (sem /office nos endereços); /office/ 
   assert.ok(!wf.includes('{"source":"/","destination":"/monitor/index.html"'));
   assert.match(h, /history\.replaceState\(null,'','\/'\+location\.hash\)/);
   assert.ok(!/'\/office\/#/.test(ler('cognitio/index.html')) && !/'\/office\/#/.test(ler('caput/triagem/index.html')));
+});
+
+test('0.82 · Triagem montada na página do Ex Officio, sem iframe (quadro só como plano B); Fila monocrática × Monocráticas minutadas', () => {
+  const h = ler('apoio/ex-officio/index.html');
+  assert.match(h, /var TRIM=\(function\(\)\{/);
+  assert.match(h, /host\.attachShadow\(\{mode:'open'\}\)/);
+  assert.match(h, /fetch\('\/cognitio\/\?embed=1'/);
+  assert.match(h, /'with\(__W\)\{\\n'\+partes\.join/);
+  assert.match(h, /function triAbrir\(sub\)\{if\(typeof TRIM!=='undefined'&&TRIM\.abrir\(sub\)\)return;triAbrirIframe\(sub\);\}/);
+  assert.match(h, /modo==='quadro'\|\|\(modo!=='montada'&&!\(typeof U!=='undefined'&&U\.gestor\)\)/);
+  assert.match(h, /data-tri="mono">Fila monocrática</);
+  assert.match(h, />Monocráticas minutadas <i class="bdg" id="c-mono2"/);
+  assert.match(ler('cognitio/index.html'), /mono:'Fila monocrática'\}/);
 });
