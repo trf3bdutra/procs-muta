@@ -357,7 +357,7 @@ function calcular() {
    Desliga em Autos › "Preencher sozinho" (localStorage hero18810:autoPreencher = '0'). */
 var AUTO_K = 'hero18810:autoPreencher';
 var AUTO_AL = /^(triagem\.Tipo de Julgamento|origem\.Sentença - Reexame)$/;
-function autoLigado() { try { return localStorage.getItem(AUTO_K) !== '0'; } catch (e) { return true; } }
+function autoLigado() { if (window.MutaPerfil && MutaPerfil.simples()) return true; /* 0.81: na versão simples o preenchimento automático fica sempre ligado */ try { return localStorage.getItem(AUTO_K) !== '0'; } catch (e) { return true; } }
 function autoLigar(on) { try { localStorage.setItem(AUTO_K, on ? '1' : '0'); } catch (e) {} if (on) { A.autoSig = {}; agendarAuto(); } redesenhar(); }
 /* 0.77.58: Perfil › Ajustes › Preencher a ficha sozinho */
 document.addEventListener('hero:ajuste', function (e) { var d = e.detail || {}; if (d.k === 'autoPreencher') autoLigar(!!d.v); });

@@ -930,6 +930,12 @@ html[data-hero-simples] body #gab#gab .hero-tri-autos-tg .lnk{font-size:11px;fon
 html[data-hero-simples] body #gab#gab .hero-pront-command.hero-res-autos{margin-right:auto!important;color:var(--s81-m)!important;text-decoration:none!important;font-weight:500!important}
 html[data-hero-simples] body #gab#gab .hero-pront-command.hero-res-autos::before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;margin-right:5px;background:#c9a227;vertical-align:1px}
 html[data-hero-simples] body #gab#gab .hero-pront-command.hero-res-autos.lido::before{background:var(--s81-a)}
+/* depois da leitura: sem marcar e gravar à mão, filtro funcional, JSON e o interruptor do preenchimento (sempre ligado) */
+html[data-hero-simples] body #gab#gab#gab :is(.au-gv,.au-class-filter,label.au-sw,.au-regravar,[data-au^="js:"]){display:none!important}
+html[data-hero-simples] body #gab#gab .au-metr{display:flex!important;gap:14px!important;border:0!important;background:transparent!important;padding:2px 0!important}
+html[data-hero-simples] body #gab#gab .au-metr>*{border:0!important;background:transparent!important;box-shadow:none!important;padding:0!important;min-height:0!important;display:flex!important;align-items:baseline;gap:4px}
+html[data-hero-simples] body #gab#gab .au-metr>* :is(b,strong,span:first-child){font-size:14px!important}
+html[data-hero-simples] body #gab#gab .au-metr small{font-size:10.5px!important}
 /* ===== fim do bloco 0.81 da versão simples ===== */
 /* 0.81 · destino provável no alto da Triagem (as duas versões): uma linha de rótulo, o porquê e o que falta conferir */
 body #gab .hero-dest-prov{margin:4px 0 10px;padding:8px 0 8px 10px;border-left:3px solid var(--p53-gold,#a57829);font-size:12px;line-height:1.45}
