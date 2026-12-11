@@ -6,7 +6,7 @@
   "arquivo": "acervo/fonte.json",
   "chave": "processo"
  },
- "atualizado_em": "2026-12-11T23:58:31.526Z",
+ "atualizado_em": "2026-12-11T23:58:40.121Z",
  "registros": [
   {
    "processo": "0000011-75.2025.4.03.6000",
@@ -419444,7 +419444,7 @@
   {
    "processo": "5465866-42.2026.4.03.9999",
    "origem": {
-    "atualizado_em": "2026-12-11T23:11:11.502Z",
+    "atualizado_em": "2026-12-11T23:58:40.121Z",
     "Autos - Inteiro teor": "Lacunas em peças secundárias",
     "Autos - Peças essenciais sem texto": "",
     "Autos - Extraído em": "2026-11-26",
@@ -419469,7 +419469,9 @@
     "Lote - Minuta": "sem minuta no lote",
     "Voto - Resultado": "Proposta: [VALIDAR] apelação do INSS contra a aposentadoria rural por idade (início de prova material, Súmula 149/STJ); a autora pede negar o efeito suspensivo [VALIDAR: autos migrados do TJMS: peças sem tipo; conferir sentença e apelação no PJe]",
     "Destino": "Sessão",
-    "MINUTADO": "2026-12-02"
+    "MINUTADO": "2026-12-02",
+    "Data da Liberação": "2026-12-11",
+    "LIBERADO": "Sim"
    },
    "pauta": {
     "sessoes": [
