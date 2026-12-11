@@ -133,13 +133,13 @@ main{max-width:1320px;margin:0 auto;padding:18px 22px 60px}
 .ctl-sub button{border:0;background:transparent;border-radius:999px;padding:7px 16px;font:700 13px var(--font);color:var(--mut);cursor:pointer}.ctl-sub button[aria-selected=true]{background:var(--navy);color:#fff}
 #v-pauta.sens #sens{display:block}
 #v-tri{padding:8px 0 0}#v-tri .tri-h{padding:0 22px 6px}#tri-fr{display:block;width:100%;height:calc(100vh - 96px);min-height:560px;border:0;border-top:1px solid var(--ln,#d8d3c6);background:transparent}
-.nx-sub{position:sticky;z-index:40;background:#f4f1ea;border-bottom:1px solid #d8d3c6;box-shadow:0 1px 0 rgba(0,0,0,.02)}
+.nx-sub{position:absolute;z-index:60;background:#f4f1ea;border:1px solid #d8d3c6;border-top:0;border-radius:0 0 6px 6px;box-shadow:0 6px 14px rgba(16,34,46,.10);max-width:calc(100vw - 16px)}
 .nx-sub[hidden]{display:none}
-.nx-sub-in{display:flex;align-items:stretch;padding:0 22px;overflow-x:auto}
-.nx-sub-car{position:absolute;top:0;width:0;height:0;border:6px solid transparent;border-top-color:#203b39;border-bottom:0;pointer-events:none}
+.nx-sub-in{display:flex;align-items:stretch;padding:0 6px;overflow-x:auto}
+.nx-sub-car{position:absolute;top:-1px;width:0;height:0;border:6px solid transparent;border-top-color:#203b39;border-bottom:0;pointer-events:none}
 .sub-ex{display:flex;gap:0;margin:0;flex-wrap:nowrap}.sub-ex[hidden]{display:none}
 .sub-ex button{background:none;border:0;border-right:1px solid #d8d3c6;padding:7px 14px 6px;font:500 10.5px/1.2 'JetBrains Mono',monospace;letter-spacing:.12em;text-transform:uppercase;color:#6b6a62;cursor:pointer;display:flex;gap:7px;align-items:baseline;white-space:nowrap}
-.sub-ex button:first-child{padding-left:0}
+.sub-ex button:last-child{border-right:0}
 .sub-ex button small{font:inherit;letter-spacing:.04em;color:inherit;opacity:.8}
 .sub-ex button[aria-current=true]{color:#203b39;font-weight:700}
 .sub-ex button[aria-current=true] small{opacity:1}
@@ -3439,7 +3439,7 @@ return {montar:montar,atrasadas:atrasadas};
 </main>
 
   <main id="v-pauta" class="pt2" hidden>
-    <nav class="sub-ex ses-tabs" id="ses-tabs" aria-label="Pautas ativas"></nav><nav class="sub-ex mon-sub" id="mon-sub" aria-label="Monitoramento"><button type="button" data-vw="ctrl">Monitoramento especial</button><button type="button" data-vw="mono">Monocráticas <i class="bdg" id="c-mono2" hidden></i></button></nav>
+    <nav class="sub-ex ses-tabs" id="ses-tabs" aria-label="Pautas ativas"></nav><nav class="sub-ex mon-sub" id="mon-sub" aria-label="Monitoramento"><button type="button" data-vw="mono">Monocráticas <i class="bdg" id="c-mono2" hidden></i></button></nav>
     <section class="trb" id="trb" aria-labelledby="trb-t"><div class="trb-in">
       <div class="trb-h"><div><div class="trb-eyr"><small class="trb-ey">01 / Produção</small><span class="trb-tag" id="ses-tag"></span></div><h1 id="trb-t">Pauta <em class="trb-em">de julgamento.</em></h1><p class="trb-d" id="trb-d"></p></div>
         </div>
@@ -3616,8 +3616,10 @@ function iniciar(nome,gestor){
 function nxSub(v){var b=$('#nx-sub'),inn=$('#nx-sub-in');if(!b||!inn)return;['ses-tabs','mon-sub'].forEach(function(id){var e=document.getElementById(id);if(e&&e.parentNode!==inn)inn.appendChild(e);});
   var alvo=v==='pauta'?'ses-tabs':(v==='ctrl'||v==='mono')?'mon-sub':v==='triagem'?'tri-sub':'';
   ['ses-tabs','mon-sub','tri-sub'].forEach(function(id){var e=document.getElementById(id);if(e)e.hidden=id!==alvo;});b.hidden=!alvo;
-  var hd=document.querySelector('#app header.nx');if(hd)b.style.top=hd.offsetHeight+'px';
-  requestAnimationFrame(function(){var a=document.querySelector('.tabs [data-vw][aria-current=page]'),c=$('#nx-sub-car');if(!a||!c)return;var r=a.getBoundingClientRect(),rb=b.getBoundingClientRect();c.style.left=Math.round(r.left-rb.left+r.width/2-6)+'px';});}
+  requestAnimationFrame(function(){var a=document.querySelector('.tabs [data-vw][aria-current=page]'),c=$('#nx-sub-car'),hd=document.querySelector('#app header.nx');if(!a||!c||!hd)return;
+    var fixo=/sticky|fixed/.test(getComputedStyle(hd).position),r=a.getBoundingClientRect(),hb=hd.getBoundingClientRect().bottom;b.style.position=fixo?'fixed':'absolute';
+    b.style.top=Math.round(hb+(fixo?0:window.scrollY)-1)+'px';b.style.left=Math.round(Math.max(8,r.left)+(fixo?0:window.scrollX))+'px';
+    c.style.left=Math.round(r.width/2-6)+'px';});}
 window.addEventListener('resize',function(){var v=document.querySelector('.tabs [data-vw][aria-current=page]');if(v)nxSub(v.getAttribute('data-vw')==='ctrl'&&!$('#v-pauta').classList.contains('ctl')?'mono':v.getAttribute('data-vw'));});
 document.addEventListener('click',function(e){var t=e.target.closest&&e.target.closest('#tri-sub [data-tri]');if(!t)return;var m=t.getAttribute('data-tri');triAbrir(m);triSubMarca(m);try{history.replaceState(null,'','#triagem:'+m);}catch(x){}});
 function triSubMarca(m){Array.prototype.forEach.call(document.querySelectorAll('#tri-sub [data-tri]'),function(b){b.setAttribute('aria-current',String(b.getAttribute('data-tri')===(m||'acervo')));});}
