@@ -3,7 +3,7 @@
  "versao": 1,
  "nome": "15/12/2026",
  "date": "2026-12-15",
- "atualizadoEm": "2026-12-11T23:47:04.785Z",
+ "atualizadoEm": "2026-12-11T23:47:19.364Z",
  "itens": [
   {
    "cnj": "5007018-67.2024.4.03.6000",
@@ -1252,7 +1252,12 @@
        "em": "2026-11-26",
        "por": "Index · lote 1512-1s"
       }
-     ]
+     ],
+     "orig": {
+      "id": "388928929",
+      "data": "2026-03-10",
+      "tipo": "Sentença"
+     }
     },
     "resJulg": "Proposta: [VALIDAR paradigma] apelações do autor (majoração do dano moral para R$ 15.000,00) e da CEF (afastar lucros cessantes; redução e base de cálculo); seguir a linha IMO da sessão de 07/12/2026 (5003937-23.2018; 0008188-48.2013) [VALIDAR: valor do dano moral fixado na sentença; empreendimento e programa (PMCMV-FAR ou Entidades)]",
     "lote": {
@@ -1261,7 +1266,7 @@
      "autos": 0
     },
     "editadoPor": "Bruno",
-    "editadoEm": "2026-12-11T22:48:50.090Z"
+    "editadoEm": "2026-12-11T23:47:19.364Z"
    }
   },
   {
@@ -9826,7 +9831,18 @@
    "dataCorrecao": "",
    "dataLiberacao": "",
    "obs": "",
-   "ctl": {}
+   "ctl": {
+    "cartao": {
+     "tipoJ": "Apelação",
+     "orig": {
+      "id": "388928929",
+      "data": "2026-03-10",
+      "tipo": "Sentença"
+     }
+    },
+    "editadoPor": "Bruno",
+    "editadoEm": "2026-12-11T23:47:19.364Z"
+   }
   },
   {
    "cnj": "5013451-74.2026.4.03.0000",

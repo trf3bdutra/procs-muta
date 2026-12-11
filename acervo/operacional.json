@@ -6,7 +6,7 @@
   "arquivo": "acervo/fonte.json",
   "chave": "processo"
  },
- "atualizado_em": "2026-12-11T23:47:06.004Z",
+ "atualizado_em": "2026-12-11T23:47:16.497Z",
  "registros": [
   {
    "processo": "0000011-75.2025.4.03.6000",
@@ -230001,21 +230001,22 @@
    "processo": "5003008-08.2023.4.03.6002",
    "origem": {
     "Sentença - Decisão": "",
-    "Sentença - ID": "",
+    "Sentença - ID": "388928929",
     "Sentença - Honorários": "",
     "Sentença - Custas": "",
     "Sentença - Resultado": "",
     "Sentença - Fundamento": "",
     "Sentença - Providências": "",
-    "Contrarrazões - Situação": "",
+    "Contrarrazões - Situação": "apresentadas",
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-11T22:48:51.326Z",
+    "atualizado_em": "2026-12-11T23:47:16.497Z",
     "Autos - Inteiro teor": "Peça essencial sem texto",
     "Autos - Peças essenciais sem texto": "388928912 (Procuração/substabelecimento com reserva de poderes); 388928901 (Procuração/substabelecimento com reserva de poderes)",
     "Autos - Extraído em": "2026-11-26",
-    "Autos - Total": "47"
+    "Autos - Total": "47",
+    "Sentença - Data": "2026-03-10"
    },
    "triagem": {
     "Urgência": "",
@@ -230029,7 +230030,7 @@
     "Tempest - Prazo legal": "",
     "Tempest - Dobro": "",
     "Tempest - Suspensões": "",
-    "Tipo de Julgamento": "",
+    "Tipo de Julgamento": "Apelação",
     "Hipóteses Monocrática": "",
     "Tempestividade": "",
     "Preparo": "",
