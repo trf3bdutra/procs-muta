@@ -71,3 +71,8 @@ test('Mural: Meu histórico como aba de Minhas designações e Ausências como a
  assert.match(script,/function abaTrabalho\(v\)/);assert.match(script,/function ladoAus\(cal\)/);assert.match(script,/fixarAlturaAgenda\(cal\);ladoAus\(cal\);/);
  assert.match(script,/bt\.textContent='Ausências'/);assert.doesNotMatch(html,/#mu-host>#aus-box/);
 });
+
+test('Mural: a caixa de ausências não se perde quando a agenda se redesenha',()=>{
+ assert.match(script,/function ausBox\(\)\{return AU\|\|\(AU=document\.getElementById\('aus-box'\)\);\}/);
+ assert.match(script,/au=ausBox\(\);/);assert.match(script,/LA=a;if\(!a\)ausVolta\(\);/);
+});
