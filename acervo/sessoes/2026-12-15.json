@@ -3,7 +3,7 @@
  "versao": 1,
  "nome": "15/12/2026",
  "date": "2026-12-15",
- "atualizadoEm": "2026-12-11T22:59:40.203Z",
+ "atualizadoEm": "2026-12-11T22:59:49.734Z",
  "itens": [
   {
    "cnj": "5007018-67.2024.4.03.6000",
@@ -4484,13 +4484,13 @@
    "criterioCorrecao": "regra · seção (correção)",
    "julgamento": "",
    "resultado": "",
-   "dataMinuta": "",
+   "dataMinuta": "2026-12-09",
    "dataCorrecao": "",
    "dataLiberacao": "",
    "obs": "Senac tema 1079 STJ",
    "ctl": {
-    "editadoPor": "Planilha Google",
-    "editadoEm": "2026-12-01T05:15:49.230Z",
+    "editadoPor": "Bruno",
+    "editadoEm": "2026-12-11T22:59:49.734Z",
     "historicoDesignacoes": [
      {
       "em": "2026-11-23T21:04:48.103Z",
