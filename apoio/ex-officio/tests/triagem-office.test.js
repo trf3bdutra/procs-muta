@@ -62,9 +62,9 @@ test('0.81 · subabas sob o menu e Urgências como 01 do Monitoramento', () => {
 
 test('0.81 · pautas: subabas verticais só com as pautas ativas e endereço próprio por pauta', () => {
   const h = ler('apoio/ex-officio/index.html');
-  assert.match(h, /href="#pauta:'\+esc\(x\.date\)/);
+  assert.match(h, /href="#controle:'\+esc\(x\.date\)/);
   assert.match(h, /function sesUrl\(\)/);
-  assert.match(h, /\/\^pauta:\(\\d\{4\}-\\d\{2\}-\\d\{2\}\)\$\/\.exec\(v\|\|''\)/);
+  assert.match(h, /\/\^\(\?:pauta\|controle\):\(\\d\{4\}-\\d\{2\}-\\d\{2\}\)\$\/\.exec\(v\|\|''\)/);
   /* só as pautas ativas no balão; o seletor da coluna volta para as demais sessões */
   assert.match(h, /A=\(S\.calP\|\|\[\]\)\.filter\(function\(x\)\{return x\.date>=h&&\(x\.processos\|\|x\.previa\);\}\)/);
   assert.ok(!h.includes('#v-pauta .pp-ses label.trb-sl[for=ses]'));
@@ -78,7 +78,7 @@ test('0.82 · Caput dentro do Ex Officio, só do gestor, com as páginas como su
   assert.match(h, /if\(v==='caput'&&!U\.gestor\)/);
   /* o item do menu abre o Caput (a antiga Chefia, renomeada); Pautas, Coordenação e Comunicação são as subabas (a Triagem é a 03 Triagem) */
   const nav = h.match(/<nav class="sub-ex cap-sub" id="cap-sub"[^>]*>([\s\S]*?)<\/nav>/)[1];
-  assert.deepEqual([...nav.matchAll(/data-cap="(\w+)"/g)].map(m => m[1]), ['pautas', 'coordenacao', 'comunicacao']);
+  assert.deepEqual([...nav.matchAll(/data-cap="(\w+)"/g)].map(m => m[1]), ['pautamento', 'coordenacao', 'comunicacao']);
   assert.match(h, /var CAPT=\{chefia:'Caput',/); assert.match(h, /function capHash\(m\)\{return '#caput'\+/);
   assert.match(h, /'\/caput\/'\+sub\+'\?embed=1'/);
   assert.match(h, /e\.data\.tipo!=='caput-aba'/);
@@ -143,4 +143,13 @@ test('0.82 · página Triagem com a Visão geral da triagem do Caput no alto (fu
   assert.match(c, /function cogVgTopo\(\)/);
   assert.match(c, /return \(k==='triagem'\?cogVgTopo\(\):''\)\+/);
   assert.match(c, /selecoesPrevias\(prC,prM\)/); assert.match(c, /LS\.set\('cog_vg'/);
+});
+
+test('0.82 · 01 Controle (Controle de pauta), em #controle e #controle:AAAA-MM-DD (os #pauta antigos seguem); Pautas do Caput em pautamento', () => {
+  const h = ler('apoio/ex-officio/index.html'), c = ler('caput/triagem/index.html'), wf = ler('.github/workflows/vercel-caput.yml');
+  assert.match(h, /<a href="#controle" data-vw="pauta" title="Controle de pauta"><i class="nx-n">01<\/i>Controle<\/a>/);
+  assert.match(h, /'#controle:'\+S\.ses/); assert.match(h, /\/\^#\(\?:pauta\|controle\):/);
+  assert.match(h, /data-cap="pautamento"/); assert.match(h, /if\(capSub==='pautas'\)capSub='pautamento';/);
+  assert.match(c, /pautas: 'pautamento'/); assert.match(c, /m\[1\] === 'pautamento' \|\| m\[1\] === 'pautas'/);
+  assert.ok(wf.includes('triagem|pautas|pautamento|coordenacao'));
 });

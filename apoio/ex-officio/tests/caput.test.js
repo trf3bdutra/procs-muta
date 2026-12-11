@@ -16,20 +16,20 @@ test('Caput é a central principal e preserva módulos existentes',()=>{
 test('A entrada Caput abre a Chefia (com os relatórios da antiga Inteligência) e cada aba tem caminho próprio em /caput/',()=>{
   assert.ok(page.includes("if (/^\\/caput$/.test(p)) return 'chefia';"),'/caput abre a Chefia');
   assert.ok(page.includes('function vRelatorios()')&&page.includes("abas:['escopo','destino','acervo','etiquetas']")&&page.includes('function calForense()')&&page.includes("abas:['equipe','designacao','produtividade']"),'Inteligência na Chefia; equipe e regras na Coordenação');
-  assert.ok(page.includes("fila: 'triagem'")&&page.includes("pautas: 'pautas'"),'abas mapeadas a caminhos');
+  assert.ok(page.includes("fila: 'triagem'")&&page.includes("pautas: 'pautamento'"),'abas mapeadas a caminhos');
   assert.ok(page.includes("history.pushState(null, '', alvo + location.search)"),'troca de aba muda o caminho');
   assert.ok(page.includes("location.hash"),'endereços antigos com # continuam valendo');
 });
 
 test('Caput é servido sem duplicar APIs ou motor',()=>{
   for(const x of ['site/public/caput/index.html','site/public/monitor/triagem/index.html'])assert.ok(wf.includes(x),x);
-  assert.ok(wf.includes('{"source":"/caput/:aba(triagem|pautas|coordenacao|comunicacao|inteligencia|chefia|escaninhos)","destination":"/caput/index.html"}'),'abas do Caput por caminho');
+  assert.ok(wf.includes('{"source":"/caput/:aba(triagem|pautas|pautamento|coordenacao|comunicacao|inteligencia|chefia|escaninhos)","destination":"/caput/index.html"}'),'abas do Caput por caminho');
   for(const x of ['/init/assets/js/regras-gerais.js','/init/assets/js/gh-ponte.js'])assert.ok(page.includes(x),x);
   assert.ok(legacy.includes("location.replace('/caput/' + location.hash)"));
 });
 
 test('Rotas históricas redirecionam à central sem alterar os dados',()=>{
-  for(const x of ['"/triagem","destination":"/caput/triagem"','"/pautas","destination":"/caput/pautas"'])assert.ok(wf.includes(x),x);
+  for(const x of ['"/triagem","destination":"/caput/triagem"','"/pautas","destination":"/caput/pautamento"'])assert.ok(wf.includes(x),x);
   const script=[...page.matchAll(/<script(?:\s[^>]*)?>([\s\S]*?)<\/script>/g)];
   assert.ok(script.length>0);
   script.forEach((m,i)=>new vm.Script(m[1],{filename:'caput-script-'+i+'.js'}));
