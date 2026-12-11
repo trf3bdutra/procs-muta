@@ -6,7 +6,7 @@
   "arquivo": "acervo/fonte.json",
   "chave": "processo"
  },
- "atualizado_em": "2026-12-11T20:16:49.466Z",
+ "atualizado_em": "2026-12-11T20:17:01.359Z",
  "registros": [
   {
    "processo": "0000011-75.2025.4.03.6000",
@@ -294626,7 +294626,7 @@
   {
    "processo": "5007018-67.2024.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-11T20:16:49.465Z",
+    "atualizado_em": "2026-12-11T20:17:01.359Z",
     "Autos - Inteiro teor": "Peça essencial sem texto",
     "Autos - Peças essenciais sem texto": "404532831 (Procuração/substabelecimento sem reserva de poderes)",
     "Autos - Extraído em": "2026-11-21",
@@ -294671,8 +294671,10 @@
     "Voto - Resultado": "Proposta: dar provimento à apelação, com retorno à origem (grupo 1) [VALIDAR: vínculo com o SINDSPREV/RJ: se a União alegou a ação coletiva 0023278-37.1995, o caso é do grupo 4]",
     "Destino": "Sessão",
     "MINUTADO": "2026-12-11",
-    "Data da Revisão": "",
-    "CORRIGIDO": ""
+    "Data da Revisão": "2026-12-11",
+    "CORRIGIDO": "Sim",
+    "Data da Liberação": "2026-12-11",
+    "LIBERADO": "Sim"
    },
    "pauta": {
     "sessoes": [
