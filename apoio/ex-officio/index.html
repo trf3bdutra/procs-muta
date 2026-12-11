@@ -4337,7 +4337,7 @@ function sinalizacoes(it,c,PL,auto){var AV=(((c.cartao||{}).avisos)||[]),rtM=/^(
     '<small class="ac-h">Intercorrência retém a liberação e abre diligência; pendência e aviso, não.'+(c.intercor?' Já há intercorrência: edite a existente.':'')+'</small>'+
     (auto.length?'<p class="ac-h2">Alertas automáticos de admissibilidade</p><ul class="ac-al">'+auto.map(function(a){return '<li>'+esc(a)+'</li>';}).join('')+'</ul><button type="button" class="ac-lk" data-ac-aba="2">Corrigir na aba Admissibilidade ›</button>':'')+'</section>';
   return h;}
-function acompSalvar(it,m,msg){var sc=[].map.call(document.querySelectorAll('#prq,#prq .prt-body,#prq .prt-p'),function(x){return [x,x.scrollTop];});
+function acompSalvar(it,m,msg){var sc=[].map.call(document.querySelectorAll('#prq,#prq .prt,#prq .prt-body,#prq .prt-p'),function(x){return [x,x.scrollTop];});
   marcar(it,m);var a=document.activeElement;if(a&&a.blur&&a.closest&&a.closest('#prq'))a.blur();render();gravar();
   [].forEach.call(document.querySelectorAll('#prq,#prq .prt-body,#prq .prt-p:not([hidden])'),function(x){var o=sc.filter(function(y){return y[0].className===x.className&&y[0].id===x.id;})[0];if(o)x.scrollTop=o[1];});if(msg)toast(msg);}
 document.addEventListener('toggle',function(e){var d=e.target;if(d&&d.classList&&d.classList.contains('sg-res'))S.sgRes=d.open;},true);
@@ -4817,7 +4817,7 @@ function prontLateralLegado(){var vp=$('#v-pauta'),el=$('#prq');if(!el)return;
   var V0=filtrar(),ix0=V0.findIndex(function(i){return dg(i.cnj)===S.prt;}),ss0=(S.cal||[]).filter(function(s){return s.date===S.ses;})[0]||{};
   var sig=[S.prt,S.ses,S.fonte,!!vp._ed,S.prtModo,ix0,V0.length,(ss0.marcos||{}).entregaMinutas||'',JSON.stringify((S.doc&&S.doc.julgadores)||null),JSON.stringify(it)].join('|');
   if(el._sig===sig&&el.getAttribute('data-k')===S.prt&&el.querySelector('.prt')){prtPos();return;}
-  var bd0=el.getAttribute('data-k')===S.prt&&el.querySelector('.prt-body'),sc0=bd0?bd0.scrollTop:0;
+  var bd0=el.getAttribute('data-k')===S.prt&&el.querySelector('.prt.pmn2,.prt-body'),sc0=bd0?bd0.scrollTop:0;
   var tmp=document.createElement('div');tmp.innerHTML=mono?corpoMono(it):corpo(it,tipoJ(it));var secs=[].slice.call(tmp.querySelectorAll('.pn > section'));
   /* Monocráticas: produção (minutado, revisado, para assinatura, assinada), ato e fundamento, pedido urgente */
   var abas=(mono?PRT_ABAS_MONO:PRT_ABAS).map(function(a){var ss=secs.filter(function(s){var h=s.querySelector('h3');return h&&a[1]&&a[1].test(h.textContent);});
@@ -4854,7 +4854,7 @@ function prontLateralLegado(){var vp=$('#v-pauta'),el=$('#prq');if(!el)return;
   if(!mono&&vp._ed)prtPauta2(el,it,o3,ix,V);
   if(!mono)prtBotoes(el,tipoJ(it));
   if(!mono)prtEssencial(el,it);
-  el._sig=sig;if(sc0){var bd1=el.querySelector('.prt-body');if(bd1)bd1.scrollTop=sc0;}
+  el._sig=sig;if(sc0){var bd1=el.querySelector('.prt.pmn2,.prt-body');if(bd1)bd1.scrollTop=sc0;}
   prtPos();}
 /* prontuário: modo essencial (só os campos que decidem o caso) e modo completo; a escolha fica neste navegador */
 var PRT_ESS=['[data-p="tipoJ"]','[data-p="subassuntos"]','[data-p="questoes"]','[data-p="sintese"]','[data-p^="papeis."]','[data-p="orig.tipo"]','[data-p="orig.id"]','[data-c="tempest"]','[data-c="preparo"]','[data-c="repres"]','[data-c="prelim"]','[data-c="mpf"]','[data-c="parecer"]','[data-c="resJulg"]','[data-c="honor"]','[data-c="consect"]','[data-p="jul.remessa"]','[data-p="jul.multa"]','[data-p="jul.fund"]','[data-c="topico"]'].join(',');
@@ -14030,6 +14030,18 @@ html[data-theme=dark] body #prq .pmn2 .pm-rod{background:#132835;border-top-colo
 html[data-theme=dark] body #prq .pmn2 .pm-cs .lv{color:#dfe6e8}
 html[data-theme=dark] body #prq .pmn2 .pm-cs textarea{background:#10222e;border-color:#2c4d61;color:#ebeff1}
 html[data-theme=dark] body #prq .pmn2 .pm-rod>summary i{background:#1e3747;color:#a7b3b9}
+</style>
+<style id="prt-rolagem">
+/* 11/12/2026 · painel lateral da Pauta e das Monocráticas: uma rolagem só, a do painel. O cartão do processo rola junto;
+   a barra do topo (fila, ‹ › ×) e as abas ficam presas. Antes, só o corpo das abas rolava, num espaço curto, e o cartão
+   que encolhia ao rolar (pm-mini) fazia a rolagem voltar ao começo quando faltava pouco para caber. */
+html body #v-pauta#v-pauta#v-pauta #prq#prq#prq .prt.pmn2{overflow-y:auto!important;overflow-x:hidden!important;overscroll-behavior:contain;scrollbar-width:thin;scrollbar-gutter:stable;--prt-topo:38px}
+html body #v-pauta#v-pauta#v-pauta #prq#prq#prq .prt.pmn2>.pm-caso.pm-caso{display:contents!important}
+html body #v-pauta#v-pauta#v-pauta #prq#prq#prq .prt.pmn2 .pm-caso>.pm-top{position:sticky!important;top:0!important;z-index:6!important;flex:none!important;margin:0 -14px!important;padding-left:14px!important;padding-right:14px!important;background:var(--ep,#fbfaf5)!important}
+html body #v-pauta#v-pauta#v-pauta #prq#prq#prq .prt.pmn2 .pm-caso>.pm-cd{flex:none!important}
+html body #v-pauta#v-pauta#v-pauta #prq#prq#prq .prt.pmn2>.prt-tabs{position:sticky!important;top:var(--prt-topo)!important;z-index:5!important;flex:none!important;margin:14px -14px 0!important;padding-left:28px!important;padding-right:28px!important;background:var(--ep,#fbfaf5)!important;box-shadow:0 1px 0 var(--el,#d8d3c6)}
+html body #v-pauta#v-pauta#v-pauta #prq#prq#prq .prt.pmn2>.prt-body.prt-body{flex:none!important;min-height:auto!important;max-height:none!important;height:auto!important;overflow:visible!important}
+html[data-theme=dark] body #v-pauta#v-pauta#v-pauta #prq#prq#prq .prt.pmn2 .pm-caso>.pm-top,html[data-theme=dark] body #v-pauta#v-pauta#v-pauta #prq#prq#prq .prt.pmn2>.prt-tabs{background:var(--ep,#10222e)!important}
 </style>
 </body>
 </html>
