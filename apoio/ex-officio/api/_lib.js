@@ -93,10 +93,10 @@ async function acessos(usuario) {
   }
   const u = norm(usuario), reg = ACC.eq.find(r => [r.nome].concat(r.aliases || []).some(n => norm(n) === u));
   const nomes = new Set([u].concat(reg ? [reg.nome].concat(reg.aliases || []).map(norm) : []));
-  const tem = lista => (lista || []).some(n => nomes.has(norm(n)));
+  const tem = lista => (lista || []).some(n => n === '*' || nomes.has(norm(n)));
   const P = ACC.a.perfis || { avancado: ACC.a.compendioAvancado, editor: ACC.a.editor };
   const desembargador = tem(P.desembargador), editor = desembargador || tem(P.editor), avancado = editor || tem(P.avancado);
-  return { perfil: desembargador ? 'desembargador' : editor ? 'editor' : avancado ? 'avancado' : 'equipe', avancado, editor, desembargador, assessoria: !!(reg && reg.papel === 'assessoria'), monitoramento: tem(P.monitoramento) };
+  return { perfil: desembargador ? 'desembargador' : editor ? 'editor' : avancado ? 'avancado' : 'equipe', avancado, editor, desembargador, assessoria: !!(reg && reg.papel === 'assessoria'), monitoramento: tem(P.monitoramento), versaoSimples: tem(P.versaoSimples) };
 }
 /* arquivos grandes (mais de 1 MB) vêm pelo blob. O texto fica guardado nesta instância do servidor e só é baixado
    de novo quando o arquivo muda no GitHub (a conferência do sha é uma consulta leve). */

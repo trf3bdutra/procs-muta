@@ -20,8 +20,11 @@ test('perfil: quatro versões pelo login', () => {
   assert.equal(perfilCom(on({ gestor: true })).P.nivel(), 'desenvolvedor');
   assert.equal(perfilCom(on({ desembargador: true })).P.nivel(), 'desembargador');
   assert.equal(perfilCom(on({ assessoria: true })).P.nivel(), 'assessor');
-  const s = perfilCom(on({ perfil: 'equipe' }));
+  const s = perfilCom(on({ perfil: 'equipe', versaoSimples: true }));
   assert.equal(s.P.nivel(), 'servidor'); assert.equal(s.P.simples(), true); assert.equal(s.html.dataset.heroSimples, '1');
+  const fora = perfilCom(on({ perfil: 'equipe' }));
+  assert.equal(fora.P.simples(), false, 'fora de perfis.versaoSimples, a versão completa'); assert.equal(fora.html.dataset.heroSimples, undefined);
+  assert.equal(perfilCom(on({ gestor: true }), 'assessor').P.simples(), true, 'o desenvolvedor vê a versão simples sem liberação');
   assert.equal(perfilCom(on({ desembargador: true })).P.simples(), false);
   assert.equal(perfilCom(on({ gestor: true }), 'servidor').P.nivel(), 'servidor', 'o desenvolvedor vê como servidor');
   assert.equal(perfilCom(on({ perfil: 'equipe' }), 'desembargador').P.nivel(), 'servidor', 'só o desenvolvedor troca de visão');
@@ -51,4 +54,13 @@ test('Monitoramento: gestor e designados; urgência afastada encerra o aviso', (
   assert.ok(ler('padrao/ficha.json').includes('"Afastada · sem urgência"'));
   assert.match(ler('extensao/ronda-fundo.js'), /gerarChaveAcessoProcesso/);
   assert.match(ler('extensao/autos.js'), /function lerAoAbrir\(n\)/);
+});
+
+test('versão simples: liberação por apoio/acessos.json › perfis.versaoSimples ("*" = todos)', () => {
+  const ac = JSON.parse(ler('apoio/acessos.json'));
+  assert.ok(Array.isArray(ac.perfis.versaoSimples));
+  assert.match(ler('apoio/ex-officio/api/_lib.js'), /n === '\*' \|\| nomes\.has/);
+  assert.match(ler('apoio/ex-officio/api/_lib.js'), /versaoSimples: tem\(P\.versaoSimples\)/);
+  assert.equal((ler('apoio/ex-officio/api/login.js').match(/versaoSimples: !!a?c?\.versaoSimples/g) || []).length, 2);
+  assert.match(ler('extensao/sessao.js'), /S\.versaoSimples = !!j\.versaoSimples/);
 });

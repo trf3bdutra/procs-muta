@@ -4,7 +4,9 @@
    Servidor e assessor usam a versão simples: no prontuário, Resumo, Autos e Triagem (sem Produção e Gerador);
    na barra, Prontuário, Produção (o Corretor só com a Conformidade), Repertório e Pauta; Diligências e Notificações ficam; nos Autos, sem escolher o que gravar: a leitura grava
    sozinha no acervo (autos.js › gravarSozinho). Desembargador e desenvolvedor seguem com a versão completa.
-   O desenvolvedor pode ver como outro perfil: localStorage "hero-ver-como" = servidor | assessor | desembargador. */
+   O desenvolvedor pode ver como outro perfil: localStorage "hero-ver-como" = servidor | assessor | desembargador.
+   Liberação: a versão simples só vale para quem está em apoio/acessos.json › perfis.versaoSimples ("*" = todos);
+   fora da lista, servidor e assessor seguem com a versão completa. O desenvolvedor vê sempre, pelo "ver como". */
 (function () {
   'use strict';
   var NIVEIS = ['servidor', 'assessor', 'desembargador', 'desenvolvedor'];
@@ -21,6 +23,11 @@
   /* Monitoramento: o desenvolvedor (salvo quando vê como outro perfil) e quem ele designar (api/acesso.js › monitoramento) */
   function monitor() { var S = window.MutaSessao && MutaSessao.estado ? MutaSessao.estado() : null; if (!S || S.estado !== 'on') return false; return (real() === 'desenvolvedor' && !verComo()) || !!S.monitoramento; }
   function nivel() { var r = real(); return r === 'desenvolvedor' && verComo() ? verComo() : r; }
+  function simples() {
+    var n = nivel(); if (n !== 'servidor' && n !== 'assessor') return false;
+    if (real() === 'desenvolvedor') return true;
+    var S = window.MutaSessao && MutaSessao.estado ? MutaSessao.estado() : null; return !!(S && S.versaoSimples);
+  }
   function rotular(id, novo) {
     var t = document.getElementById(id); if (!t) return;
     var b = t.querySelector('b'), sm = t.querySelector('small');
@@ -30,11 +37,11 @@
     if (sm) sm.textContent = novo ? novo[1] : sm.dataset.orig;
   }
   function aplicar() {
-    var n = nivel() + (monitor() ? '+mon' : ''); if (n === atual) return;
+    var n = nivel() + (monitor() ? '+mon' : '') + (simples() ? '+s' : ''); if (n === atual) return;
     atual = n; n = nivel();
     var h = document.documentElement;
     if (n) h.dataset.heroPerfil = n; else delete h.dataset.heroPerfil;
-    if (n === 'servidor' || n === 'assessor') h.dataset.heroSimples = '1'; else delete h.dataset.heroSimples;
+    if (simples()) h.dataset.heroSimples = '1'; else delete h.dataset.heroSimples;
     /* as abas da barra têm regras próprias de exibição: o estilo em linha com !important vence todas */
     /* o Corretor vira "Produção" e mostra só a Conformidade da minuta (acórdão ou monocrática) */
     rotular('tab-min', h.dataset.heroSimples ? ['Produção', 'Conformidade da minuta'] : null);
@@ -49,7 +56,7 @@
   window.MutaPerfil = {
     nivel: nivel, real: real,
     monitor: monitor,
-    simples: function () { var n = nivel(); return n === 'servidor' || n === 'assessor'; },
+    simples: simples,
     verComo: function (v) { try { if (v && NIVEIS.indexOf(v) >= 0) localStorage.setItem('hero-ver-como', v); else localStorage.removeItem('hero-ver-como'); } catch (e) {} aplicar(); }
   };
   if (window.MutaSessao && MutaSessao.ouvir) MutaSessao.ouvir(aplicar);
