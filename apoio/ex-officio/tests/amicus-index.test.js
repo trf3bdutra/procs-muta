@@ -9,7 +9,7 @@ test('API das coleções possui JavaScript sintaticamente válido',()=>{
  new vm.Script(api,{filename:'_lote.js'});
 });
 
-test('Amicus é o Collegium; Compendium canônico; Cortex, Referências e Collectio fora da publicação',()=>{
+test('Amicus (antes Collegium) é página independente com os julgados da Turma; Compendium canônico; Cortex, Referências e Collectio fora da publicação',()=>{
  assert.ok(workflow.includes('cp apoio/modus-operandi/collegium.html site/public/amicus/index.html'),'o /amicus/ publica o Collegium');
  assert.ok(workflow.includes('site/public/amicus/compendium/index.html'));
  for(const x of ['site/public/amicus/cortex','site/public/amicus/collectio','amicus/collegium/fonte.html','apoio/amicus/index.html','references.py','material.py'])assert.ok(!workflow.includes(x),x);
@@ -57,32 +57,40 @@ test('Referências do Amicus na Enciclopédia do Compendium (acesso avançado): 
  assert.ok(read('apoio/modus-operandi/fonte/ementario.js').includes('window.VDM_regArtigo=function(n)'),'artigo do Regimento abre no Repertório');
 });
 
-test('Âncoras antigas do /amicus/ levam à seção certa da Enciclopédia; o resto do endereço segue no Collegium',()=>{
+test('Âncoras antigas do /amicus/ levam à seção certa da Enciclopédia; o resto do endereço segue no Amicus',()=>{
  const shared=read('apoio/amicus/header.py');
  for(const x of ["operacional:'mapa'","fluxos:'mapa'","'guia-pje':'pje'","'temas-proc':'guias'",'assuntos:\'mat\'',"impedimentos:'comp'","regimento:'reg'","location.replace('/amicus/compendium/#v=enc&s='+ENC[ant])","location.replace('/amicus/compendium/#v=temas')","location.replace('/amicus/compendium/#v=edit&s=mod')"])assert.ok(shared.includes(x),x);
  const enc=read('apoio/modus-operandi/fonte/enciclopedia.js');
  for(const s of ['mapa','rotina','pje','vias','guias','mat','lex','comp','reg'])assert.ok(new RegExp("\\['"+s+"','").test(enc),'subseção '+s);
 });
 
-test('Collectio desfeita: Modelos e Parágrafos ficam no Editorial do Compendium; Compendium e Collegium apontam um para o outro',()=>{
+test('Collectio desfeita: Modelos e Parágrafos ficam no Editorial do Compendium; Compendium e Amicus apontam um para o outro',()=>{
  const b=read('apoio/modus-operandi/fonte/build.py'),nav=read('apoio/modus-operandi/fonte/editorial_d.js');
  assert.ok(!b.includes("gerar_html('collectio')")&&!/collectio\.(js|css)/.test(b),'sem a variante Collectio');
  assert.match(nav,/\['mod','Modelos'\],\['par','Parágrafos'\]/);
- assert.ok(b.includes('<a class="eq-cmp" href="/amicus/" title="Julgados da Turma Regional de MS">Collegium</a>'));
- assert.ok(b.includes('<a class="eq-cmp nx-on" href="/amicus/" aria-current="page">Collegium<em>.</em></a>'));
+ assert.ok(b.includes('<a class="eq-cmp" href="/amicus/" title="Julgados da Turma Regional de MS">Amicus</a>'));
+ assert.ok(b.includes('<a class="eq-cmp nx-on" href="/amicus/" aria-current="page">Amicus<em>.</em></a>'));
  for(const f of ['editor.js','acesso.js'])assert.ok(!read('apoio/modus-operandi/fonte/'+f).includes('VDM_COLLECTIO'),f);
 });
 
-test('Barras por família: Compendium e Collegium (equipe) e Caput (gestor: Caput e Cognitio)',()=>{
+test('Barras por família: Compendium e Amicus (equipe) e Caput (gestor: Caput e Cognitio)',()=>{
  const shared=read('apoio/amicus/header.py');
  assert.match(shared,/'caput\/index\.html'/,'a barra também entra no Caput');
- assert.match(shared,/'amicus\/index\.html'/,'e no Collegium (/amicus/)');
+ assert.match(shared,/'amicus\/index\.html'/,'e no Amicus (/amicus/)');
  assert.ok(!shared.includes("'amicus/collectio/index.html'"));
  assert.ok(shared.includes("gestor=cognitio||caput"),'família do gestor');
- assert.ok(shared.includes("[['Caput','/caput/',caput],['Cognitio','/cognitio/',cognitio]]"),'atalhos da família do gestor');assert.ok(shared.includes("[['Compendium','/amicus/compendium/',name==='Compendium'],['Collegium','/amicus/',name==='Collegium']]"),'Compendium e Collegium com atalho um para o outro');
+ assert.ok(shared.includes("[['Caput','/caput/',caput],['Cognitio','/cognitio/',cognitio]]"),'atalhos da família do gestor');assert.ok(shared.includes("[['Compendium','/amicus/compendium/',name==='Compendium'],['Amicus','/amicus/',name==='Amicus']]"),'Compendium e Amicus com atalho um para o outro');
  assert.ok(!/amicus\/cortex/.test(shared),'o Cortex saiu da barra e das rotas do cabeçalho');
  assert.ok(!/am-home-header|am-nav-apps|Amicus Curiae'/.test(shared),'sem o cabeçalho do antigo portal');
- assert.ok(shared.includes("const name=caput?'Caput':cognitio?'Cognitio':(amicusRaiz||"),'/amicus/ leva o nome Collegium');
+ assert.ok(shared.includes("/.test(path))?'Amicus':'Compendium';"),'/amicus/ leva o nome Amicus');
  assert.ok(shared.includes("if(!gestor)for(const a of h.querySelectorAll('a[href]'))"),'só a família da equipe omite o Caput');
  assert.ok(read('cognitio/index.html').includes('CMT · Caput'),'cognitio/index.html');
+});
+
+test('Amicus acessível pelo botão Turma do Ementário, com o título próprio',()=>{
+ const pp=read('apoio/modus-operandi/fonte/padrao_paginas.js'),b=read('apoio/modus-operandi/fonte/build.py');
+ assert.ok(pp.includes('<a href="/amicus/" target="_top" data-fonte="turma"'),'botão Turma leva ao /amicus/');
+ assert.ok(pp.includes("dest=hr.split('#')[0]+'#'+h.join('&')"),'a busca segue no endereço');
+ assert.ok(b.includes("'<title>Amicus · Turma Regional de MS · Gabinete CMT</title>'"));
+ assert.ok(!/>Collegium</.test(b+read('apoio/amicus/header.py')+read('padrao/loading/gabinete-loader.js')),'o nome visível é Amicus');
 });

@@ -188,7 +188,7 @@ if _M28.exists():
     except Exception as _ex:
         print('matriz 28,86%: conferência não rodou:', _ex)
 gz = base64.b64encode(gzip.compress(json.dumps(pacote, ensure_ascii=False, separators=(',', ':')).encode(), 9, mtime=0)).decode()
-# Collegium (publicado como /amicus/, a página do Amicus desde 11/12/2026): o mesmo ementário com os julgados da Turma Regional de MS — os dos Gabs. B e C (precedentes/collegium)
+# Amicus (/amicus/, página independente; antes Collegium, renomeado em 11/12/2026): o mesmo ementário com os julgados da Turma Regional de MS — os dos Gabs. B e C (precedentes/collegium)
 # e a série do Relator, juntados na publicação por scripts/jurisprudencia/collegium_turma.py
 gz_col = base64.b64encode(gzip.compress(json.dumps(dict(pacote, prec=[], it={}), ensure_ascii=False, separators=(',', ':')).encode(), 9, mtime=0)).decode()
 
@@ -271,10 +271,10 @@ def montar(var):
         l = l.strip(); lin[l.split('data-v="')[1].split('"')[0]] = l
     abas = ''.join(lin[v] for v in ordem if v in lin)
     SL = '<span class="nx-sl" aria-hidden="true">/</span>'
-    # Compendium e Collegium (o /amicus/) apontam um para o outro; a Collectio foi desfeita em 11/12/2026 (Modelos e Parágrafos ficam no Editorial do Compendium)
-    COL = '<a class="eq-cmp" href="/amicus/" title="Julgados da Turma Regional de MS">Collegium</a>'
+    # Compendium e Amicus (/amicus/, antes Collegium) apontam um para o outro; a Collectio foi desfeita em 11/12/2026 (Modelos e Parágrafos ficam no Editorial do Compendium)
+    COL = '<a class="eq-cmp" href="/amicus/" title="Julgados da Turma Regional de MS">Amicus</a>'
     rotulo = ('<a class="eq-cmp" href="/amicus/compendium/">Compendium</a>' + SL + '<span class="eq-cmp eq-ed nx-on" aria-current="page">Editor<em>.</em></span>' if var == 'editor'
-              else '<a class="eq-cmp" href="/amicus/compendium/">Compendium</a>' + SL + '<a class="eq-cmp nx-on" href="/amicus/" aria-current="page">Collegium<em>.</em></a>' if var == 'collegium'
+              else '<a class="eq-cmp" href="/amicus/compendium/">Compendium</a>' + SL + '<a class="eq-cmp nx-on" href="/amicus/" aria-current="page">Amicus<em>.</em></a>' if var == 'collegium'
               else '<a class="eq-cmp nx-on" href="/amicus/compendium/" aria-current="page">Compendium<em>.</em></a>' + SL + COL)
     k = t.index('<div class="brand tw"><i></i></div>\n') + len('<div class="brand tw"><i></i></div>\n')
     # barra editorial (Expediente), gêmea do Ex Officio: cadernos no título; as abas (.tab) seguem no cabeçalho, ocultas, e a faixa #cmp-nav as aciona
@@ -304,7 +304,7 @@ def montar(var):
         js = 'window.VDM_EDITOR=true;window.VDM_PAGINA_EDITOR=true;\n' + js
         t = t.replace('<title>Modus Operandi</title>', '<title>Editor · Compendium · Gabinete CMT</title>', 1)
     elif var == 'collegium':
-        t = t.replace('<title>Modus Operandi</title>', '<title>Collegium · Turma Regional de MS · Gabinete CMT</title>', 1)
+        t = t.replace('<title>Modus Operandi</title>', '<title>Amicus · Turma Regional de MS · Gabinete CMT</title>', 1)
         # só o Ementário: as demais seções (Editorial, Diretrizes, Enunciados, Repertório, Enciclopédia) ficam fora da página
         for v in ('temas', 'rep', 'edit', 'dir', 'enc'):
             t = re.sub(r'<button class="tab" role="tab" data-v="' + v + r'" aria-selected="(true|false)"([^>]*)>', r'<button class="tab" role="tab" data-v="' + v + r'" aria-selected="false"\2 hidden data-collegium-fora>', t)
