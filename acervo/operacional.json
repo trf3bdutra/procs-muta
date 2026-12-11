@@ -6,7 +6,7 @@
   "arquivo": "acervo/fonte.json",
   "chave": "processo"
  },
- "atualizado_em": "2026-12-11T22:53:37.452Z",
+ "atualizado_em": "2026-12-11T22:53:47.188Z",
  "registros": [
   {
    "processo": "0000011-75.2025.4.03.6000",
@@ -44427,7 +44427,7 @@
     "Responsável": "",
     "Próxima ação": "Aguardar cumprimento do despacho ID 414461592",
     "Observações": "",
-    "atualizado_em": "2026-11-27T19:26:41.425Z",
+    "atualizado_em": "2026-12-11T22:53:47.188Z",
     "Sentença - Data": "06/02/2026",
     "Autos - Inteiro teor": "Completo",
     "Autos - Peças essenciais sem texto": "",
@@ -44505,7 +44505,7 @@
    "producao": {
     "Destino": "Sessão",
     "SERVIDOR": "José",
-    "MINUTADO": "",
+    "MINUTADO": "2026-12-07",
     "Refinado": "",
     "CORRETOR": "Bruno",
     "CORRIGIDO": "",
@@ -44556,7 +44556,8 @@
       "resultado": ""
      }
     ]
-   }
+   },
+   "controles": {}
   },
   {
    "processo": "0008864-25.2015.4.03.6000",
