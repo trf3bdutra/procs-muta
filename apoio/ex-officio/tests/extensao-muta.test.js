@@ -730,9 +730,9 @@ test('tipo de ato sugerido dentro da opção, sem seleção automática',()=>{
 
 test('HERO: faixas compactas, notificações em aba única e Pauta integrada', () => {
   const x=read('extensao/gestao.js'), a=read('extensao/alertas.js'), p=read('extensao/pauta.js'), h=read('extensao/painel.html'), css=read('extensao/hero-design.css'), api=read('apoio/ex-officio/api/_cmt.js');
-  assert.match(x,/hero-gestao-strip/);assert.match(x,/painelGestao\('Diligências'[^\n]*atualizaBtn\('ler-dil'/);
+  assert.match(x,/hero-gestao-strip/);/* 0.83.4: Diligências no padrão do quadro do Ex Officio */assert.match(x,/class="hd-s"/);assert.match(x,/data-gx-so/);assert.match(x,/atualizaBtn\('ler-dil', D\.lendo\)/);
   assert.match(x,/painelGestao\('Notificações'[^\n]*atualizaBtn\('ler-del'/);
-  assert.match(x,/tab\('cronologia','Cronologia'\)\+tab\('categorias','Categorias'\)/);
+  assert.match(x,/ic\('cronologia','Ordem de chegada'/);assert.match(x,/ic\('categorias','Por tipo'/);
   assert.match(a,/data-ap-not/);assert.match(a,/window\.MutaAbas\.ir\('del'\)/);assert.match(h,/<b>Notificações <i class="conf-badge" id="del-badge"/);
   /* 0.83: a leitura vai pela API das notificações do app (o mesmo registro de _cmt.js) */
   assert.match(x,/\/api\/notificacoes\?lida=1/);assert.match(api,/b\.acao==='notificacao-lida'/);assert.match(api,/module\.exports\.gravarLeitura = gravarLeitura/);

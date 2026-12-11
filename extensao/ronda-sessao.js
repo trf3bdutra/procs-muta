@@ -11,7 +11,8 @@
   if (!/colegiado-frontend\.trf3\.jus\.br$/.test(location.hostname)) return;
 
   var Q = new URLSearchParams(location.search);
-  var ID_SESSAO = Q.get('idSessao') || '', ORGAO = Q.get('idOrgaoJulgador') || '';
+  var H = new URLSearchParams(String(location.hash || '').replace(/^#\/?[^?]*\??/, ''));
+  var ID_SESSAO = Q.get('idSessao') || H.get('idSessao') || Q.get('idsess_') || '', ORGAO = Q.get('idOrgaoJulgador') || H.get('idOrgaoJulgador') || '';
   var RE_CNJ = /\d{7}-\d{2}\.\d{4}\.\d\.\d{2}\.\d{4}/;
   var LEGENDA = 'Votos Pendentes de Liberação';
 
@@ -134,10 +135,26 @@
     });
   }
 
+  /* 0.83.4 · processo em tela: ao clicar (ou abrir pelo teclado) um processo da pauta no Painel do magistrado, a HERO abre o
+     prontuário dele, como faz nos autos do PJe (mensagem "muta-processo" ao service worker, ctx "sessao"). Só lê o clique; não aciona nada. */
+  var emTela = '';
+  function informarProcesso(el) {
+    var d = dadosItem(el); if (!d.numero || d.numero === emTela) return; emTela = d.numero;
+    var L = String(el.innerText || el.textContent || '').split('\n').map(function (x) { return x.trim(); }).filter(Boolean);
+    var i = L.findIndex(function (x) { return RE_CNJ.test(x); }), cl = i >= 0 ? (L[i + 1] || '') : '';
+    try { chrome.runtime.sendMessage({ tipo: 'muta-processo', numero: d.numero, classe: '', forca: 3, via: 'sessao', ctx: 'sessao', ed: false, tarefa: '', lib: '', classeJudicial: /^#\d+$/.test(cl) ? '' : cl.slice(0, 200), assuntoCNJ: '', host: location.hostname }); } catch (e) {}
+  }
+  function aoEscolher(e) {
+    var p = (e.composedPath ? e.composedPath() : [e.target]).find(function (n) { return n && n.classList && n.classList.contains('processoPauta'); });
+    if (p) informarProcesso(p);
+  }
+  document.addEventListener('click', aoEscolher, true);
+  document.addEventListener('keyup', function (e) { if (e.key === 'Enter' || e.key === ' ') aoEscolher(e); }, true);
+
   var emCurso = null;
   chrome.runtime.onMessage.addListener(function (msg, _s, responder) {
     if (!msg || msg.tipo !== 'hero-ronda-ler') return;
-    if (msg.idSessao && String(msg.idSessao) !== String(ID_SESSAO)) return;
+    if (msg.idSessao && ID_SESSAO && String(msg.idSessao) !== String(ID_SESSAO)) return;
     if (!emCurso) emCurso = ler().catch(function (e) { return { ok: false, erro: e.message || String(e) }; }).then(function (r) { emCurso = null; return r; });
     emCurso.then(responder);
     return true;

@@ -241,6 +241,8 @@ const CART_FICHA = {
   'ai.hip': ['triagem', 'AI - Hipótese'], 'ai.efeito': ['triagem', 'AI - Efeito suspensivo'],
   'rem.hip': ['triagem', 'Reexame - Hipótese'], 'rem.proveito': ['triagem', 'Reexame - Proveito econômico'],
   'jul.coment': ['producao', 'Rev - Nota de atenção'],
+  /* acessórios do julgamento no painel da Pauta */
+  'jul.custas': ['producao', 'Custas no julgamento'], 'jul.gratuidade': ['producao', 'Gratuidade no julgamento'],
   /* 0.82: síntese processual nas Notas sobre o caso do painel */
   sinteseProc: ['triagem', 'Síntese Processual']
 };

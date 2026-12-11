@@ -5531,9 +5531,10 @@ function corpo(it,tj){
    /* remessa necessária logo após o resultado, só quando o caso é de remessa; tópico-síntese só com o INSS entre as partes */
    '<section class="w"><h3><em>1</em>Julgamento · minuta</h3><div class="grid">'+f('Resultado',sc('resJulg',CP.resJulg))+
      (RN||/remessa/.test(nq(it.classe||''))?f('Remessa necessária',ck('jul.remessa','Configurada')):'')+
-     f('Consectários',sc('consect',CP.simnao))+f('Honorários',sc('honor',CP.honor))+
      (tj==='Embargos de Declaração'||tj==='Agravo Interno'?f('Multa',sx('jul.multa',['Sem multa','Protelatórios · art. 1.026, § 2º','Reiteração · art. 1.026, § 3º','Art. 1.021, § 4º'])):'')+
      (inssParte(it)?f('Tópico-síntese',sc('topico',CP.simnao)+tl('jul.topico','texto do tópico-síntese','txt')):'')+f('Fundamentos',tl('jul.fund','um fundamento por questão (Q1, Q2…)','num'))+f('Comentário ao corretor',tl('jul.coment','observação ao corretor','txt'))+'</div>'+
+     /* acessórios do julgamento (ficha › Sucumbência e consectários do julgamento) */
+     '<div class="sub">Acessórios</div><div class="grid">'+f('Honorários',sc('honor',CP.honor))+f('Consectários',sc('consect',CP.simnao))+f('Custas',inp('jul.custas','custas e despesas no julgamento'))+f('Gratuidade',inp('jul.gratuidade','justiça gratuita e exigibilidade'))+'</div>'+
      ((GUIA[tj]||[]).length?'<div class="sub">Análise guiada · '+esc(tj)+'</div>'+GUIA[tj].map(function(qq,i){var p='guia.'+tj.replace(/\W+/g,'')+'.'+i,v=G(p);return '<div class="q"><span>'+esc(qq)+'</span><span>'+['Sim','Não'].map(function(x){return '<label><input type="radio" name="'+esc(it.cnj+p)+'" data-p="'+p+'" value="'+x+'"'+(v===x?' checked':'')+'> '+x+'</label>';}).join('')+'</span></div>';}).join(''):'')+
    '</section></div>';
   return h;

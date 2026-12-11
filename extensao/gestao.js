@@ -89,20 +89,24 @@
       String(a.dueDate || '9999').localeCompare(String(b.dueDate || '9999')) || String(b.atualizadoEm || b.criadoEm || '').localeCompare(String(a.atualizadoEm || a.criadoEm || ''));
   }
   function abertasComigo() { var u = quem().usuario; return (D.lista || []).filter(function (t) { return t.stage !== 'done' && filtro(t, 'comigo', u); }); }
+  /* 0.83.4 · cartão no padrão do quadro do Ex Officio (.tk): título, origem, prioridade · responsável, prazo, processo e "mover para";
+     responder, editar e excluir ficam numa linha discreta abaixo */
+  var ORIG_DIL = { intercor: 'Intercorrência da pauta', retido: 'Processo retido', urgencia: 'Urgência da monocrática' };
   function itemDil(t) {
     if (D.ed[t.id]) return '<article class="gx-it" data-id="' + esc(t.id) + '">' + formDil(t) + '</article>';
     var u = quem().usuario, minha = norm(t.assignee) === norm(u), criei = norm(t.creator) === norm(u);
     var venc = t.stage !== 'done' && t.dueDate && t.dueDate < hoje();
-    var desc = String(t.description || ''), longa = desc.length > 220, ab = D.abertos[t.id];
-    return '<article class="gx-it hero-gx-row' + (venc ? ' venc' : '') + (t.stage === 'done' ? ' feita' : '') + '" data-id="' + esc(t.id) + '" data-stage="'+esc(t.stage||'todo')+'">' +
-      '<div class="gx-h"><b class="gx-t">' + esc(t.title || 'Diligência') + '</b>' +
-      (t.urgency && t.urgency !== 'Média' ? '<span class="gx-c u-' + esc(norm(t.urgency)) + '">' + esc(t.urgency) + '</span>' : '') +
-      (t.dueDate ? '<span class="gx-c' + (venc ? ' venc' : '') + '" title="Prazo">até ' + esc(data(t.dueDate)) + '</span>' : '') + '</div>' +
-      '<div class="hero-board-meta"><div><small>Responsável</small><b>'+esc(t.assignee||'Sem destinatário')+'</b></div><div><small>Solicitante</small><b>'+esc(t.creator||'Não informado')+'</b></div></div>'+(t.numero||t.sessao?'<p class="gx-m hero-board-process">'+[t.numero?copiaBtn(t.numero):'',t.sessao?'Sessão '+esc(data(t.sessao)):''].filter(Boolean).join(' · ')+'</p>':'')+
-      (desc ? '<p class="gx-tx">' + esc(longa && !ab ? desc.slice(0, 220) + '…' : desc) + (longa ? ' <button type="button" class="lnk" data-gx-mais="' + esc(t.id) + '">' + (ab ? 'menos' : 'ler tudo') + '</button>' : '') + '</p>' : '') +
-      (t.resposta ? '<p class="gx-ob">Resposta' + (t.respondidoPor ? ' de ' + esc(t.respondidoPor) : '') + ': ' + esc(t.resposta) + '</p>' : '') +
-      '<div class="gx-ac hero-gx-state"><label class="gx-et">Etapa <select data-gx-etapa="' + esc(t.id) + '">' + ETAPAS.map(function (e) { return '<option value="' + e[0] + '"' + (e[0] === (t.stage || 'todo') ? ' selected' : '') + '>' + e[1] + '</option>'; }).join('') + '</select></label>' +
-      '<span class="gx-bt">' + (minha && t.stage !== 'done' ? '<button type="button" class="lnk" data-gx-dr="' + esc(t.id) + '">responder</button>' : '') + '<button type="button" class="lnk" data-gx-ed="' + esc(t.id) + '">editar</button>' + (criei ? '<button type="button" class="lnk gx-del" data-gx-exc="' + esc(t.id) + '">excluir</button>' : '') + '</span>' +
+    var desc = String(t.description || ''), longa = desc.length > 140, ab = D.abertos[t.id];
+    return '<article class="hd-tk u-' + esc(norm(t.urgency || 'Média')) + (t.stage === 'done' ? ' feita' : '') + '" data-id="' + esc(t.id) + '" data-stage="' + esc(t.stage || 'todo') + '">' +
+      '<b>' + esc(t.title || 'Diligência') + '</b>' +
+      (t.origem && ORIG_DIL[t.origem] ? '<small class="hd-or">' + ORIG_DIL[t.origem] + '</small>' : '') +
+      '<small>' + esc([t.urgency || 'Média', t.assignee || 'sem responsável'].join(' · ')) + (t.creator && !criei ? ' <span class="muted">· de ' + esc(t.creator) + '</span>' : '') + '</small>' +
+      (t.dueDate ? '<small class="' + (venc ? 'hd-venc' : '') + '">prazo ' + esc(data(t.dueDate)) + (venc ? ' · vencida' : '') + '</small>' : '') +
+      (t.numero ? '<small>' + copiaBtn(t.numero) + (t.sessao ? ' · sessão ' + esc(data(t.sessao)) : '') + '</small>' : '') +
+      (desc ? '<p class="hd-d">' + esc(longa && !ab ? desc.slice(0, 140) + '…' : desc) + (longa ? ' <button type="button" class="lnk" data-gx-mais="' + esc(t.id) + '">' + (ab ? 'menos' : 'ler tudo') + '</button>' : '') + '</p>' : '') +
+      (t.resposta ? '<p class="hd-r">Resposta' + (t.respondidoPor ? ' de ' + esc(t.respondidoPor) : '') + ': ' + esc(t.resposta) + '</p>' : '') +
+      '<label class="hd-mv"><span class="sr">Mover para</span><select data-gx-etapa="' + esc(t.id) + '" aria-label="Mover para">' + ETAPAS.map(function (e) { return '<option value="' + e[0] + '"' + (e[0] === (t.stage || 'todo') ? ' selected' : '') + '>' + e[1] + '</option>'; }).join('') + '</select></label>' +
+      '<div class="hd-ac">' + (minha && t.stage !== 'done' ? '<button type="button" class="lnk" data-gx-dr="' + esc(t.id) + '">responder</button>' : '') + '<button type="button" class="lnk" data-gx-ed="' + esc(t.id) + '">editar</button>' + (criei ? '<button type="button" class="lnk gx-del" data-gx-exc="' + esc(t.id) + '">excluir</button>' : '') +
       '<small class="muted">' + esc(diaMes(t.atualizadoEm || t.criadoEm)) + (t.atualizadoPor ? ' · ' + esc(t.atualizadoPor) : '') + '</small></div>' +
       (D.exc[t.id] ? '<div class="gx-ac gx-cf"><span>Excluir a diligência "' + esc(t.title || '') + '"? Ela sai do quadro da equipe.</span><span><button type="button" class="lnk" data-gx-exc="' + esc(t.id) + '">cancelar</button><button type="button" class="btn solid sm" data-gx-excok="' + esc(t.id) + '">Excluir</button></span></div>' : '') +
       (D.resp[t.id] ? '<form class="gx-f" data-gx-form="dresp" data-id="' + esc(t.id) + '"><textarea name="texto" rows="3" maxlength="2000" placeholder="Resposta a ' + esc(t.creator || 'quem criou') + ' (conclui a diligência)" required></textarea><label class="gx-conc"><input type="checkbox" name="manter"> manter aberta</label><span class="gx-fb"><button type="button" class="lnk" data-gx-dr="' + esc(t.id) + '">cancelar</button><button type="submit" class="btn solid sm">Responder</button></span></form>' : '') +
@@ -128,27 +132,35 @@
     var tabs=[['todas','Todas',grupos.reduce(function(n,g){return n+g[2].length;},0)]].concat(grupos.map(function(g){return [g[0],g[1],g[2].length];}));
     return '<div class="hero-kanban hero-board-refined" data-board="'+esc(acao)+'" data-mode="'+esc(modo)+'"><nav class="hero-kanban-nav" aria-label="Filtrar por etapa">'+tabs.map(function(g){return '<button type="button" data-gx-board="'+acao+':'+g[0]+'" data-tone="'+g[0]+'" aria-pressed="'+(modo===g[0])+'">'+esc(g[1])+' <b>'+g[2]+'</b></button>';}).join('')+'</nav><div class="hero-kanban-board">'+grupos.filter(function(g){return modo==='todas'||g[0]===modo;}).map(function(g){return '<section class="hero-kanban-col" data-tone="'+g[0]+'" data-empty="'+(!g[2].length)+'"><header><b>'+esc(g[1])+'</b><span>'+g[2].length+'</span></header><div class="hero-kanban-cards">'+(g[2].length?g[2].map(render).join(''):'<p class="muted gx-v hero-board-empty">Sem registros</p>')+'</div></section>';}).join('')+'</div></div>';
   }
+  /* 0.83.4 · como o quadro do Ex Officio (#p-pen): números no alto (em aberto · suas · prioritárias · sem responsável), "+ Nova diligência",
+     busca, responsável, prioridade e "Só as minhas" (atribuídas a mim ou criadas por mim) sempre à vista, e as colunas A fazer · Em andamento ·
+     Em revisão · Concluída, empilhadas (a Concluída começa recolhida). */
   function pintarDil() {
     var c = $('dil-app'); if (!c) return;
     var q = quem();
     if (!q.on) { c.innerHTML = '<p class="muted gx-v">Entre no painel para ver as diligências.</p>'; return; }
-    /* 0.48.2: seções por fase do andamento, como as colunas do quadro do Ex Officio; os contadores dos filtros são das abertas */
-    var L = D.lista || [];
-    var n = { comigo: 0, criei: 0, todas: 0 };
-    L.forEach(function (t) { if (t.stage === 'done') return; n.todas++; if (filtro(t, 'comigo', q.usuario)) n.comigo++; if (filtro(t, 'criei', q.usuario)) n.criei++; });
-    var V = L.filter(function(t){return filtro(t,D.f,q.usuario)&&(!D.responsavel||norm(t.assignee)===norm(D.responsavel))&&(!D.prioridade||t.urgency===D.prioridade)&&(!D.busca||norm([t.title,t.description,t.numero,t.assignee,t.creator].join(' ')).includes(norm(D.busca)));}).sort(ordem);
-    var abertas=L.filter(function(t){return t.stage!=='done';});
-    var metricas=metricasCmt([['total','Em aberto',abertas.length,n.comigo+' suas'],['priority','Prioritárias',abertas.filter(function(t){return /^(Alta|Urgente)$/.test(t.urgency);}).length],['sem','Sem responsável',abertas.filter(function(t){return !t.assignee;}).length]]);
-    var eq=Array.from(new Set(D.equipe.concat(L.map(function(t){return t.assignee;}).filter(Boolean)))).sort();
-    var filtros='<div class="hero-cmt-gestion-filters"><input type="search" data-gx-filter="busca" placeholder="Buscar diligência ou processo" aria-label="Buscar diligência" value="'+esc(D.busca)+'"><label>Responsável<select data-gx-filter="responsavel"><option value="">Todos os responsáveis</option>'+eq.map(function(n){return '<option value="'+esc(n)+'"'+(n===D.responsavel?' selected':'')+'>'+esc(n)+'</option>';}).join('')+'</select></label><label>Prioridade<select data-gx-filter="prioridade"><option value="">Todas as prioridades</option>'+URG.map(function(n){return '<option value="'+esc(n)+'"'+(n===D.prioridade?' selected':'')+'>'+esc(n)+'</option>';}).join('')+'</select></label></div>';
-    var fases=kanban(ETAPAS.map(function(e){return [e[0],e[1],V.filter(function(t){return (STAGE_OK[t.stage]?t.stage:'todo')===e[0];})];}),D.quadro,'dil',itemDil);
-    var tab = function (k, r) { return '<button type="button" role="tab" data-gx-f="' + k + '" aria-selected="' + (D.f === k) + '">' + r + ' <i>' + n[k] + '</i></button>'; };
-    var acesso='<a class="gx-nav-action" target="_blank" rel="noopener" title="Abrir o mesmo quadro no Ex Officio" aria-label="Abrir o mesmo quadro no Ex Officio" href="'+esc(site())+(q.des&&!q.gestor?'/cmt/':'/#pendencias')+'"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 5h6v6M19 5l-9 9M19 13v6H5V5h6"/></svg></a>';
-    c.innerHTML = painelGestao('Diligências','Quadro da equipe', '<button type="button" class="btn sm" data-gx="nova"'+(D.nova?' hidden':'')+'>+ Nova</button>'+atualizaBtn('ler-dil',D.lendo)+acesso,metricas,filtros)+faixaGestao('Filtro das diligências',tab('comigo','Comigo')+tab('criei','Que criei')+tab('todas','Todas'),'',D.lendo) +
+    if (D.so === undefined) { try { D.so = localStorage.getItem('hero-dil-so') !== '0'; } catch (e) { D.so = true; } }
+    var L = D.lista || [], eu = norm(q.usuario);
+    var abertas = L.filter(function (t) { return t.stage !== 'done'; }), minhas = abertas.filter(function (t) { return norm(t.assignee) === eu; });
+    var V = L.filter(function (t) { return (!D.so || norm(t.assignee) === eu || norm(t.creator) === eu) && (!D.responsavel || norm(t.assignee) === norm(D.responsavel)) && (!D.prioridade || t.urgency === D.prioridade) && (!D.busca || norm([t.title, t.description, t.numero, t.assignee, t.creator].join(' ')).includes(norm(D.busca))); }).sort(ordem);
+    var eq = Array.from(new Set(D.equipe.concat(L.map(function (t) { return t.assignee; }).filter(Boolean)))).sort();
+    var acesso = '<a class="gx-nav-action" target="_blank" rel="noopener" title="Abrir o mesmo quadro no Ex Officio" aria-label="Abrir o mesmo quadro no Ex Officio" href="' + esc(site()) + (q.des && !q.gestor ? '/cmt/' : '/#pendencias') + '"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 5h6v6M19 5l-9 9M19 13v6H5V5h6"/></svg></a>';
+    var resumo = '<div class="hd-s"><span><b>' + abertas.length + '</b> em aberto</span><span><b>' + minhas.length + '</b> suas</span><span><b>' + abertas.filter(function (t) { return /^(Alta|Urgente)$/.test(t.urgency); }).length + '</b> prioritárias</span><span><b>' + abertas.filter(function (t) { return !t.assignee; }).length + '</b> sem responsável</span></div>';
+    var ferr = '<div class="hd-tools"><button type="button" class="btn solid sm" data-gx="nova"' + (D.nova ? ' hidden' : '') + '>+ Nova diligência</button>' + atualizaBtn('ler-dil', D.lendo) + acesso + '</div>';
+    var filtros = '<div class="hd-f"><input type="search" data-gx-filter="busca" placeholder="Buscar…" aria-label="Buscar diligência" value="' + esc(D.busca) + '">' +
+      '<select data-gx-filter="responsavel" aria-label="Responsável"><option value="">Todos os responsáveis</option>' + eq.map(function (n) { return '<option value="' + esc(n) + '"' + (n === D.responsavel ? ' selected' : '') + '>' + esc(n) + '</option>'; }).join('') + '</select>' +
+      '<select data-gx-filter="prioridade" aria-label="Prioridade"><option value="">Todas as prioridades</option>' + URG.map(function (n) { return '<option value="' + esc(n) + '"' + (n === D.prioridade ? ' selected' : '') + '>' + esc(n) + '</option>'; }).join('') + '</select>' +
+      '<label class="hd-so"><input type="checkbox" data-gx-so' + (D.so ? ' checked' : '') + '> Só as minhas</label></div>';
+    D.min = D.min || { done: true };
+    var colunas = ETAPAS.map(function (e) {
+      var G = V.filter(function (t) { return (STAGE_OK[t.stage] ? t.stage : 'todo') === e[0]; }), min = !!D.min[e[0]];
+      return '<section class="hd-lane" data-st="' + e[0] + '"><h3><button type="button" data-gx-lane="' + e[0] + '" aria-expanded="' + !min + '"><span>' + esc(e[1]) + '</span><span>' + G.length + '</span></button></h3>' +
+        (min ? '' : G.length ? G.map(itemDil).join('') : '<p class="hd-vz">Sem registros</p>') + '</section>';
+    }).join('');
+    c.innerHTML = '<section class="hd-top" aria-label="Diligências">' + resumo + ferr + '</section>' + filtros +
       (D.nova ? formDil() : '') +
       (D.msg ? '<p class="gx-msg' + (/^Não|erro/i.test(D.msg) ? ' err' : '') + '">' + esc(D.msg) + '</p>' : '') +
-      (D.erro ? '<p class="gx-v err">' + esc(D.erro) + '</p>' : !D.lista ? '<p class="muted gx-v">Lendo o quadro…</p>' :
-        fases);
+      (D.erro ? '<p class="gx-v err">' + esc(D.erro) + '</p>' : !D.lista ? '<p class="muted gx-v">Lendo o quadro…</p>' : '<div class="hd-board">' + colunas + '</div>');
   }
   function etapa(id, st, sel) {
     var t = (D.lista || []).filter(function (x) { return x.id === id; })[0]; if (!t) return;
@@ -268,7 +280,7 @@
   /* 0.83: as notificações são as do app; dúvidas, pedidos e assinaturas ficam em paraDecidir */
   var TIPO_APP={comunicado:'comunicado','aviso-geral':'aviso',pauta:'pauta',processos:'pauta',prazo:'pauta',pendencia:'diligencia',ausencia:'ausencia','pedido-sessao':'sustentacao',chegada:'chegada',chegadas:'chegada'};
   function notificacoes(){
-    return (X.app||[]).map(function(e){return {id:e.id,tipo:TIPO_APP[e.action]||'aviso',em:e.time,titulo:e.title||'',texto:e.message||'',de:e.user||'',numero:e.numero||'',sessao:e.sessao||'',link:e.link||'',linkTxt:e.linkTxt||'',nivel:e.nivel||''};});
+    return (X.app||[]).map(function(e){return {id:e.id,acao:e.action||'',pedidoId:e.pedidoId||'',tipo:TIPO_APP[e.action]||'aviso',em:e.time,titulo:e.title||'',texto:e.message||'',de:e.user||'',numero:e.numero||'',sessao:e.sessao||'',link:e.link||'',linkTxt:e.linkTxt||'',nivel:e.nivel||''};});
   }
   function paraDecidir(L){
     var as=(((X.dados||{}).notificacoes)||[]).filter(function(n){return n&&(n.tipo==='assinatura'||n.tipo==='liberacao');});
@@ -302,7 +314,20 @@
     var titulo={diligencia:'Diligência',ausencia:'Ausência',chegada:'Chegada do PJe',comunicado:'Comunicado',aviso:'Aviso',sustentacao:'Sustentação / preferência',assinatura:'Assinatura',urgencia:'Urgência',sessao:'Sessão',pauta:'Pauta'}[n.tipo]||'Aviso';
     var cnj=n.numero||n.cnj||(n.registro||{}).numero||'';
     var acao='<div class="hero-not-actions">'+(cnj?'<button type="button" class="lnk" data-gx-open="'+esc(cnj)+'" title="Abrir prontuário" aria-label="Abrir prontuário">↗</button>':'')+(lidas[k]?'<small>Lida</small>':'<button type="button" class="lnk" data-gx-read="'+esc(k)+'">Marcar lida</button>')+'</div>';
+    if(!pend)return notLinha(n,lidas,k,cnj);
     return '<div class="hero-not-entry'+(lidas[k]?' is-read':'')+'">'+(pend?base:'<article class="gx-it hero-not-item"><div class="hero-not-meta"><span>'+esc(titulo)+'</span><small>'+esc(diaMes(n.em))+'</small></div><b>'+esc(n.titulo||titulo)+'</b><p class="gx-m">'+[n.de?esc(n.de):'',copiaBtn(cnj),n.sessao?'Sessão '+esc(data(n.sessao)):'',n.item?'Item '+esc(n.item):'',n.aVincular?'A vincular':''].filter(Boolean).join(' · ')+'</p>'+(n.texto?'<details class="hero-not-detail"><summary>Detalhes</summary><p class="gx-tx">'+esc(n.texto)+'</p></details>':'')+(n.link?'<p class="gx-m"><a href="'+esc(/^https?:/.test(n.link)?n.link:site()+n.link)+'" target="_blank" rel="noopener">'+esc(n.linkTxt||'Abrir link')+' ↗</a></p>':'')+((n.advogado||n.parte)?'<p class="gx-m">'+esc([n.advogado,n.oab?'OAB '+n.oab:'',n.parte].filter(Boolean).join(' · '))+'</p>':'')+'</article>')+acao+'</div>';
+  }
+  /* 0.83.4 · linha de notificação no padrão do sino do Ex Officio (.nt): ícone, título, texto, hora à direita e a ação
+     (Abrir item / Abrir sessão / Abrir); não lida destacada, com ✓ para marcar lida */
+  var NIC_HERO={'pedido-sessao':'▤','aviso-geral':'📣',processos:'✎',pendencia:'☑',ausencia:'⌂',pauta:'▤',prazo:'◷',chegada:'↘',chegadas:'↘'};
+  function tempoNot(t){var d=new Date(t);if(isNaN(d))return '';var m=Math.round((Date.now()-d)/6e4);return m<1?'agora':m<60?'há '+m+' min':m<1440?'há '+Math.round(m/60)+' h':d.toLocaleDateString('pt-BR',{day:'2-digit',month:'2-digit'})+' '+d.toLocaleTimeString('pt-BR',{hour:'2-digit',minute:'2-digit'});}
+  function notLinha(n,lidas,k,cnj){
+    var lida=!!lidas[k],ico=NIC_HERO[n.acao]||({assinatura:'✎',urgencia:'!',sessao:'▤',pauta:'▤',diligencia:'☑',sustentacao:'▤'}[n.tipo])||'•';
+    var acao=n.sessao?(cnj?'<button type="button" class="btn line sm" data-gx-open="'+esc(cnj)+'">Abrir item</button>':'<a class="btn line sm" target="_blank" rel="noopener" href="'+esc(site()+'/#controle:'+String(n.sessao).slice(0,10))+'">Abrir sessão</a>'):cnj?'<button type="button" class="btn line sm" data-gx-open="'+esc(cnj)+'">Abrir</button>':'';
+    var txt=[n.de,n.texto].filter(Boolean).join(' · ');
+    return '<div class="hn'+(lida?' lida':' novo')+(n.nivel&&n.nivel!=='info'?' hn-'+esc(n.nivel):'')+'"><span class="hn-i" aria-hidden="true">'+ico+'</span><div class="hn-x"><b>'+esc(n.titulo||'Aviso')+'</b>'+(txt?'<p>'+esc(txt)+'</p>':'')+
+      (n.link?'<a class="hn-lk" href="'+esc(/^https?:/.test(n.link)?n.link:site()+n.link)+'" target="_blank" rel="noopener">'+esc(n.linkTxt||'Abrir link')+' ↗</a>':'')+'</div>'+
+      '<div class="hn-a"><time>'+esc(tempoNot(n.em))+'</time>'+acao+(lida?'':'<button type="button" class="lnk hn-ok" data-gx-read="'+esc(k)+'" title="Marcar lida" aria-label="Marcar lida">✓ lida</button>')+'</div></div>';
   }
   function categoriaNot(n){
     if(n.tipo==='duvida')return 'duvida';
@@ -339,9 +364,15 @@
     var decidir=PD&&PD.n?'<details class="hero-not-group hero-gx-group hero-not-decidir" data-not-group="decidir"'+(!X.categoriasFechadas.decidir?' open':'')+'><summary><b>Para decidir</b><small>'+PD.n+'</small></summary>'+PD.du.map(itemDu).join('')+PD.pe.map(itemPe).join('')+PD.as.map(function(n){return itemNot(n,lidas);}).join('')+'</details>':'';
     if(!['cronologia','categorias'].includes(X.aba))X.aba='cronologia';
     var tab=function(k,r){return '<button type="button" role="tab" data-gx-a="'+k+'" aria-selected="'+(X.aba===k)+'">'+esc(r)+'</button>';};
-    var m=X.app?metricasCmt([['total','Não lidas',N.filter(function(n){return !lidas[chaveLida(n)];}).length],['priority',pode(q)?'Para decidir':'Diligências',pode(q)?pend:N.filter(function(n){return n.tipo==='diligencia'&&!lidas[chaveLida(n)];}).length],['lib','Hoje',N.filter(function(n){return String(n.em||'').slice(0,10)===hoje();}).length]]):'';
+    var nNl=N.filter(function(n){return !lidas[chaveLida(n)];}).length,nHj=N.filter(function(n){return String(n.em||'').slice(0,10)===hoje();}).length;
+    var m=X.app?'<div class="hd-s"><span><b>'+nNl+'</b> não lidas</span>'+(pode(q)?'<span><b>'+pend+'</b> para decidir</span>':'')+'<span><b>'+nHj+'</b> hoje</span></div>':'';
+    var m0=X.app?metricasCmt([['total','Não lidas',N.filter(function(n){return !lidas[chaveLida(n)];}).length],['priority',pode(q)?'Para decidir':'Diligências',pode(q)?pend:N.filter(function(n){return n.tipo==='diligencia'&&!lidas[chaveLida(n)];}).length],['lib','Hoje',N.filter(function(n){return String(n.em||'').slice(0,10)===hoje();}).length]]):'';
     var dia=null,corpo=X.aba==='categorias'?agruparNot(N,lidas):N.map(function(n){var d=String(n.em||'').slice(0,10),h='';if(d!==dia){dia=d;h='<h4 class="hero-not-dia">'+esc(d===hoje()?'Hoje':data(d)||'Sem data')+'</h4>';}return h+itemNot(n,lidas);}).join('');
-    var fontes=c.querySelector('#hero-not-local');if(fontes)fontes.remove();c.innerHTML=painelGestao('Notificações','', atualizaBtn('ler-del',X.lendo),m,'')+faixaGestao('Notificações',tab('cronologia','Cronologia')+tab('categorias','Categorias'),'',X.lendo||X.lendoApp,X.app&&N.some(function(n){return !lidas[chaveLida(n)];})?'<button type="button" class="lnk gx-ler-todas" data-gx="ler-todas" title="Marcar todas as notificações como lidas">Marcar todas como lidas</button>':'')+(X.msg?'<p class="gx-msg">'+esc(X.msg)+'</p>':'')+(X.erro&&pode(q)?'<p class="gx-v err">'+esc(X.erro)+'</p>':'')+decidir+(X.erroApp?'<p class="gx-v err">'+esc(X.erroApp)+'</p>':!X.app?'<p class="muted gx-v">Lendo…</p>':corpo||'<p class="muted gx-v">Nenhuma notificação'+(X.aba==='categorias'?' nesta categoria':'')+'.</p>');if(hero){if(!fontes){fontes=document.createElement('section');fontes.id='hero-not-local';}c.append(fontes);if(window.MutaAlertas&&window.MutaAlertas.montarFontesNot)window.MutaAlertas.montarFontesNot(fontes);pintarRevisoes(c);}
+    var fontes=c.querySelector('#hero-not-local');if(fontes)fontes.remove();/* 0.83.4: ordem de chegada | por tipo em ícones, na linha dos números, como no sino do Ex Officio */
+    var ic=function(k,r,svg){return '<button type="button" class="hn-v" data-gx-a="'+k+'" aria-pressed="'+(X.aba===k)+'" title="'+r+'" aria-label="'+r+'"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+svg+'</svg></button>';};
+    var vis='<span class="hn-vis" role="group" aria-label="Ordem das notificações">'+ic('cronologia','Ordem de chegada','<circle cx="12" cy="12" r="8"/><path d="M12 8v4l3 2"/>')+ic('categorias','Por tipo','<rect x="4" y="4" width="7" height="7" rx="1"/><rect x="13" y="4" width="7" height="7" rx="1"/><rect x="4" y="13" width="7" height="7" rx="1"/><rect x="13" y="13" width="7" height="7" rx="1"/>')+'</span>';
+    var todas=X.app&&N.some(function(n){return !lidas[chaveLida(n)];})?'<p class="hn-todas"><button type="button" class="lnk gx-ler-todas" data-gx="ler-todas" title="Marcar todas as notificações como lidas">Marcar todas como lidas</button></p>':'';
+    c.innerHTML=painelGestao('Notificações','', vis+atualizaBtn('ler-del',X.lendo),m,'')+todas+(X.msg?'<p class="gx-msg">'+esc(X.msg)+'</p>':'')+(X.erro&&pode(q)?'<p class="gx-v err">'+esc(X.erro)+'</p>':'')+decidir+(X.erroApp?'<p class="gx-v err">'+esc(X.erroApp)+'</p>':!X.app?'<p class="muted gx-v">Lendo…</p>':corpo||'<p class="muted gx-v">Nenhuma notificação'+(X.aba==='categorias'?' nesta categoria':'')+'.</p>');if(hero){if(!fontes){fontes=document.createElement('section');fontes.id='hero-not-local';}c.append(fontes);if(window.MutaAlertas&&window.MutaAlertas.montarFontesNot)window.MutaAlertas.montarFontesNot(fontes);pintarRevisoes(c);}
     marcarVistas();badges();
   }
   function urgEtapa(a){
@@ -453,10 +484,12 @@
         if (x.dataset.gxExcok) return excluir(x.dataset.gxExcok, x);
         if (x.dataset.gxDr) { D.resp[x.dataset.gxDr] = !D.resp[x.dataset.gxDr]; pintarDil(); var ta = cd.querySelector('[data-gx-form="dresp"][data-id="' + x.dataset.gxDr + '"] textarea'); if (ta) ta.focus(); return; }
         if (x.dataset.gx === 'ler-dil') { D.msg = ''; return lerDil(); }
+        if (x.dataset.gxLane) { D.min = D.min || {}; D.min[x.dataset.gxLane] = !D.min[x.dataset.gxLane]; return pintarDil(); }
       });
       cd.addEventListener('change', function (e) {
         var i = e.target;
         if(i.dataset.gxFilter){D[i.dataset.gxFilter]=i.value;return pintarDil();}
+        if (i.hasAttribute('data-gx-so')) { D.so = i.checked; try { localStorage.setItem('hero-dil-so', i.checked ? '1' : '0'); } catch (er) {} return pintarDil(); }
         if (i.dataset.gxEtapa) return etapa(i.dataset.gxEtapa, i.value, i);
       });
       /* seção aberta ou fechada: a escolha sobrevive ao redesenho */

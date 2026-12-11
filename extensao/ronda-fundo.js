@@ -23,10 +23,21 @@
     return { desde: ant.lidoEm, novosLiberados: novosLiberados, novosComVoto: novosComVoto, liberacaoDesfeita: liberacaoDesfeita, saiuDaPauta: saiu };
   }
 
+  /* 0.83.4: o pedido vai só ao quadro do Painel do magistrado (colegiado-frontend). Mandado à aba inteira, um quadro do PJe
+     que segura a resposta deixava a ronda em "Rondando…" sem fim. Cada tentativa tem prazo próprio. */
+  function quadroSessao(tabId) {
+    return chrome.scripting.executeScript({ target: { tabId: tabId, allFrames: true }, func: function () { return location.hostname + ' ' + location.search; } })
+      .then(function (R) { var C = (R || []).filter(function (x) { return /^colegiado-frontend\.trf3\.jus\.br /.test(String(x.result || '')); });
+        var q = C.find(function (x) { return /idSess/i.test(String(x.result)); }) || C[0]; return q ? q.frameId : null; }, function () { return null; });
+  }
+  function comPrazo(p, ms) { return Promise.race([p, esperar(ms).then(function () { return undefined; })]); }
   function pedirLeitura(tabId, id) {
     var fim = Date.now() + LIMITE_MS;
     return (function passo() {
-      return chrome.tabs.sendMessage(tabId, { tipo: 'hero-ronda-ler', idSessao: id }).catch(function () { return undefined; }).then(function (r) {
+      return quadroSessao(tabId).then(function (fr) {
+        if (fr === null) return undefined;
+        return comPrazo(chrome.tabs.sendMessage(tabId, { tipo: 'hero-ronda-ler', idSessao: id }, { frameId: fr }).catch(function () { return undefined; }), 150000);
+      }).then(function (r) {
         if (r && (r.ok || r.erro)) return r;
         if (Date.now() > fim) return { ok: false, erro: 'o painel da sessão não respondeu a tempo (PJe deslogado?)' };
         return esperar(2500).then(passo);

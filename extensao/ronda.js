@@ -87,7 +87,9 @@
   function rondar(id) {
     id = digitos(id); if (!id || R.rodando[id]) return Promise.resolve();
     R.rodando[id] = true; delete R.erro[id]; pintar();
-    return chrome.runtime.sendMessage({ tipo: 'hero-ronda', idSessao: id }).then(function (r) {
+    /* o service worker responde em até ~3 min; passado isso, a tela não fica presa em "Rondando…" */
+    var limite = new Promise(function (r) { setTimeout(function () { r({ ok: false, erro: 'a ronda passou de 4 minutos sem resposta; confira se o PJe está aberto e logado e tente de novo' }); }, 240000); });
+    return Promise.race([chrome.runtime.sendMessage({ tipo: 'hero-ronda', idSessao: id }), limite]).then(function (r) {
       if (r && r.ok) R.res[id] = r;
       else { R.erro[id] = (r && r.erro) || 'sem resposta da extensão'; if (r && r.anterior) R.res[id] = r.anterior; }
     }).catch(function (e) { R.erro[id] = e.message || String(e); })
