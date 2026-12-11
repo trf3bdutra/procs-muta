@@ -123,10 +123,11 @@ O **Caput** (`cmt-monitor.html`, antigo Painel Central) lê e grava nesta base, 
 
 ### Amicus Curiae — separação das ferramentas
 - **Cortex**: desativado em 11/12/2026 (as correções ficam fora do sistema); `/amicus/cortex/` redireciona ao Ex Officio. A base `acervo/lotes` segue para a triagem.
-- **Collectio** (`/amicus/collectio/`): consulta, curadoria e edição dos bancos `modelos/modelos.json` e `modelos/paragrafos.json`.
-- **Compendium** (`/amicus/compendium/`): Minutário e elaboração de minutas, além dos referenciais jurídicos. Os bancos são compartilhados como fontes canônicas, sem duplicação.
+- **Collegium** (`/amicus/`): julgados da Turma Regional de MS (Relator e Gabs. B e C), só consulta. Desde 11/12/2026 é o próprio Amicus: o portal das Referências saiu.
+- **Compendium** (`/amicus/compendium/`): Ementário, Editorial (Minutário, Modelos e Parágrafos, que absorveram a Collectio em 11/12/2026), Diretrizes, Enunciados, Repertório e Enciclopédia. A Enciclopédia (acesso avançado) reúne o que eram as Referências do Amicus: mapa de tarefas, rotina com caixas do PJe e metas do CNJ, Guia do PJe, recursos, guias, competência com o cadastro de impedimentos e suspeições, matérias, léxico e Regimento.
+- **Collectio**: desfeita em 11/12/2026; `/amicus/collectio/` redireciona ao Compendium.
 
 ### Barras por família (`apoio/amicus/header.py`)
-- **Amicus Curiae (equipe):** portal `/amicus/`, Compendium, Collectio e Collegium; a barra mostra a ferramenta e o atalho do Ex Officio, sem as ferramentas do gestor.
+- **Amicus Curiae (equipe):** Compendium e Collegium (`/amicus/`), que apontam um para o outro; a barra mostra a ferramenta e o atalho do Ex Officio, sem as ferramentas do gestor.
 - **Caput (gestor):** Caput (`/caput/`) e Cognitio (`/cognitio/`); a marca leva ao Caput e cada página mostra Ex Officio e a outra.
 - **Ex Officio:** barra própria, porta de entrada do trabalho diário.

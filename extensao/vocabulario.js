@@ -1,4 +1,4 @@
-/* Vocabulário único do gabinete (padrao/vocabulario.json): ficha do processo, prontuário das pautas, Collectio e Caput
+/* Vocabulário único do gabinete (padrao/vocabulario.json): ficha do processo, prontuário das pautas, coleções da triagem e Caput
    falam a mesma língua. Use VOC.lista(campo) para montar as opções, VOC.norm(campo, valor, ctx) para converter valores
    antigos e VOC.classe(campo, valor) nas regras ('regular', 'pendente', 'irregular', 'na'), no lugar de comparar o texto.
    ctx (opcional): { ajg, dpu, obs, recorrente, advogado } resolve os genéricos antigos ('Dispensado', 'Isento (DPU/ente público)',

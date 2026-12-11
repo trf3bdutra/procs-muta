@@ -1,11 +1,11 @@
 name: Lotes · alimentar ficha e prontuários
-# Cada edição das tabelas de um lote no Collectio (/amicus/collectio/) grava acervo/lotes/<id>.json na main.
+# Cada edição das coleções da triagem (Caput e Cognitio, pela API das coleções) grava acervo/lotes/<id>.json na main.
 # Este fluxo leva essas informações à ficha única (acervo/operacional.json) e aos cartões das pautas
 # (acervo/sessoes/*.json) com scripts/lotes/alimentar.py. Campos do lote são sobrescritos; campos que a
 # equipe já preencheu na ficha ou no prontuário não são tocados. Se a main andar no meio, refaz (até 3 vezes).
 # Economia de minutos do GitHub Actions: em vez de um job por gravação (centenas por dia), roda de hora em hora
 # das 06h às 23h (Cuiabá) e no botão; o mesmo job recalcula a matriz de minutas da equipe (antes, outro fluxo a cada gravação).
-# Antes de alimentar, scripts/lotes/colecoes.py põe em dia as coleções do Collectio ligadas ao Caput: escaninhos da
+# Antes de alimentar, scripts/lotes/colecoes.py põe em dia as coleções da triagem ligadas ao Caput: escaninhos da
 # triagem (lotes avulsos esc-*), Seleção prévia (um lote selecao-AAAA-MM-DD por sessão futura sem pauta oficial; arquivado
 # quando a pauta oficial entra) e o índice acervo/lotes/colecoes.json.
 on:

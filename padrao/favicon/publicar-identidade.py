@@ -6,15 +6,14 @@ import sys
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[1]
-VERSION = "20261126f"
+VERSION = "20261211a"
 FAMILIES = {
     "monitor": "caput", "caput": "caput", "office": "office",
     "equipe": "office", "exofficio": "office", "cmt": "office",
-    "amicus": "amicus",
-    "amicus/collectio": "collectio", "amicus/compendium": "compendium",
+    "amicus": "collegium", "amicus/compendium": "compendium",
     "amicus/collegium": "collegium", "cognitio": "cognitio",
     "modus": "compendium", "compendio": "compendium", "editor": "compendium",
-    "collegium": "collegium", "collectio": "collectio", "compendium": "compendium",
+    "collegium": "collegium", "compendium": "compendium",
 }
 MARKS = re.compile(r"<!-- favicon:cmt\b.*?<!-- /favicon:cmt -->", re.S)
 ICONS = re.compile(r"<link\b[^>]*\brel=[\"'][^\"']*\b(?:icon|apple-touch-icon)\b[^\"']*[\"'][^>]*>", re.I)
