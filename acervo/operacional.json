@@ -6,7 +6,7 @@
   "arquivo": "acervo/fonte.json",
   "chave": "processo"
  },
- "atualizado_em": "2026-12-11T19:19:43.000Z",
+ "atualizado_em": "2026-12-11T19:22:01.966Z",
  "registros": [
   {
    "processo": "0000011-75.2025.4.03.6000",
@@ -336254,11 +336254,68 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-27T02:48:31.904Z",
+    "atualizado_em": "2026-12-11T19:22:01.966Z",
     "Autos - Inteiro teor": "Peça essencial sem texto",
     "Autos - Peças essenciais sem texto": "395562200 (Procuração/substabelecimento com reserva de poderes)",
     "Autos - Extraído em": "2026-11-26",
-    "Autos - Total": "73"
+    "Autos - Total": "73",
+    "Outras peças": [
+     {
+      "tipo": "Parecer de Mérito (MP)",
+      "ids": "401682342",
+      "data": "2026-09-30"
+     },
+     {
+      "tipo": "Contrarrazões",
+      "ids": "395562228",
+      "data": "2026-08-17"
+     },
+     {
+      "tipo": "Contrarrazões",
+      "ids": "395562227",
+      "data": "2026-08-10"
+     },
+     {
+      "tipo": "Recurso inominado",
+      "ids": "395562223",
+      "data": "2026-08-06"
+     },
+     {
+      "tipo": "Contrarrazões",
+      "ids": "395562222",
+      "data": "2026-07-29"
+     },
+     {
+      "tipo": "Recurso inominado (P RECURSO INOMINADO 3286558278 EM 09/07/2026 13:27:51)",
+      "ids": "395562218",
+      "data": "2026-07-09"
+     },
+     {
+      "tipo": "Sentença",
+      "ids": "395562213",
+      "data": "2026-07-06"
+     },
+     {
+      "tipo": "Parecer \"Falta de Interesse\" (MP)",
+      "ids": "395562212",
+      "data": "2026-06-16"
+     },
+     {
+      "tipo": "Procuração/substabelecimento com reserva de poderes (Habilitação nos autos)",
+      "ids": "395562199",
+      "data": "2026-03-25"
+     },
+     {
+      "tipo": "Decisão",
+      "ids": "395562193",
+      "data": "2026-03-19"
+     },
+     {
+      "tipo": "Petição Inicial",
+      "ids": "395561873",
+      "data": "2025-10-07"
+     }
+    ]
    },
    "triagem": {
     "Urgência": "",
