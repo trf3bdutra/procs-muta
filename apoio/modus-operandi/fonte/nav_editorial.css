@@ -132,3 +132,28 @@ header.top.nx .right{flex:none!important}
 .rep-nexus-modelos button{width:100%;text-align:left;display:grid;gap:4px;padding:7px 3px;border:0;border-bottom:1px solid #8793a344;background:transparent;color:inherit;font:inherit;cursor:pointer;overflow-wrap:anywhere}
 .rep-nexus-modelos button small{opacity:.75;font-size:10px}
 .rep-nexus-modelos button:hover{background:#8793a318}
+
+/* 11/12/2026 · abas restritas num balão que surge do cadeado (estilo das subabas do Ex Officio, #nx-sub) */
+#cmp-nav .cn-lkw{display:flex;align-items:stretch}
+#cmp-nav .cn-lkw[hidden]{display:none}
+#cmp-nav .cn-lk{display:inline-flex;align-items:center;gap:7px;padding:0 13px;margin:0;border:0;border-right:1px solid var(--el);border-radius:0;background:var(--ep2);color:var(--em2);font:650 12.5px Figtree,"Segoe UI",system-ui,sans-serif;white-space:nowrap;cursor:pointer}
+#cmp-nav .cn-lk svg{width:13px;height:13px;fill:none;stroke:currentColor;stroke-width:2.1;stroke-linecap:round;stroke-linejoin:round;flex:none}
+#cmp-nav .cn-lk .cn-lk-t:empty{display:none}
+#cmp-nav .cn-lk .cn-lk-c{width:0;height:0;border:4px solid transparent;border-top-color:currentColor;border-bottom:0;margin-top:2px;opacity:.7}
+#cmp-nav .cn-lk:hover,#cmp-nav .cn-lk[aria-expanded="true"]{color:var(--ei)}
+#cmp-nav .cn-lk.on{background:var(--ew);color:var(--ei);font-weight:750;box-shadow:inset 0 3px 0 var(--eo)}
+#cmp-nav .cn-lk:focus-visible{outline:2px solid var(--eo);outline-offset:-2px}
+.cn-sub{--sb-bg:#f4f1ea;--sb-ln:#d8d3c6;--sb-ln2:#e6e1d6;--sb-tx:#6b6a62;--sb-on:#203b39;--sb-gd:#a57829;position:absolute;z-index:80;min-width:210px;max-width:calc(100vw - 16px);background:var(--sb-bg);border:1px solid var(--sb-ln);border-top:0;border-radius:0 0 6px 6px;box-shadow:0 6px 14px rgba(16,34,46,.10)}
+.cn-sub[hidden]{display:none}
+.cn-sub-car{position:absolute;top:-1px;width:0;height:0;border:6px solid transparent;border-top-color:var(--sb-on);border-bottom:0;pointer-events:none}
+.cn-sub-in{display:flex;flex-direction:column;padding:4px 0}
+.cn-sub-g{display:block;padding:8px 14px 4px;font:700 9px/1 SFMono-Regular,Consolas,"Liberation Mono",ui-monospace,monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--sb-gd)}
+.cn-sub .cn-b{display:flex;align-items:baseline;justify-content:space-between;gap:7px;margin:0;padding:8px 14px 7px;background:none;border:0;border-bottom:1px solid var(--sb-ln2);border-radius:0;font:500 10.5px/1.2 SFMono-Regular,Consolas,"Liberation Mono",ui-monospace,monospace;letter-spacing:.12em;text-transform:uppercase;color:var(--sb-tx);text-align:left;white-space:nowrap;cursor:pointer}
+.cn-sub .cn-b:last-child{border-bottom:0}
+.cn-sub .cn-b:hover,.cn-sub .cn-b:focus-visible{color:var(--sb-on);background:rgba(255,255,255,.55);outline:0}
+.cn-sub .cn-b[aria-current="true"]{color:var(--sb-on);background:#fff;box-shadow:inset 3px 0 0 var(--sb-gd)}
+:root:not([data-theme="light"]) .cn-sub{--sb-bg:#132835;--sb-ln:#1e3747;--sb-ln2:#1e3747;--sb-tx:#a7a8a9;--sb-on:#e6c27a;--sb-gd:#e6c27a}
+:root:not([data-theme="light"]) .cn-sub .cn-b:hover,:root:not([data-theme="light"]) .cn-sub .cn-b:focus-visible{color:#ebeff1;background:#10222e}
+:root:not([data-theme="light"]) .cn-sub .cn-b[aria-current="true"]{color:#ebeff1;background:#10222e}
+@media (max-width:1320px){#cmp-nav .cn-lk{padding:0 10px}}
+@media (max-width:760px){#cmp-nav .cn-lkw{flex:1 1 0}#cmp-nav .cn-lk{flex:1;justify-content:center;min-height:50px}}

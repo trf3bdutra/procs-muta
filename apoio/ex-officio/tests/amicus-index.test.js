@@ -11,7 +11,8 @@ test('API das coleções possui JavaScript sintaticamente válido',()=>{
 
 test('Amicus (antes Collegium) é página independente com os julgados da Turma; Compendium canônico; Cortex, Referências e Collectio fora da publicação',()=>{
  assert.ok(workflow.includes('cp apoio/modus-operandi/collegium.html site/public/amicus/index.html'),'o /amicus/ publica o Collegium');
- assert.ok(workflow.includes('site/public/amicus/compendium/index.html'));
+ assert.ok(workflow.includes('site/public/compendio/index.html'));
+ assert.ok(!workflow.includes('site/public/amicus/compendium'),'o Compendium sai do caminho do Amicus');
  for(const x of ['site/public/amicus/cortex','site/public/amicus/collectio','amicus/collegium/fonte.html','apoio/amicus/index.html','references.py','material.py'])assert.ok(!workflow.includes(x),x);
  for(const f of ['apoio/amicus/index.html','apoio/amicus/material.json','apoio/amicus/material.py','apoio/amicus/references.py','apoio/modus-operandi/collectio.html','apoio/modus-operandi/fonte/collectio.js'])
   assert.ok(!fs.existsSync(path.join(root,f)),f+' removido');
@@ -22,7 +23,7 @@ test('Amicus (antes Collegium) é página independente com os julgados da Turma;
   for(const suffix of ['','/']) assert.equal(routes.get(old+suffix),'/exofficio/',old+suffix);
  }
  for(const x of ['/collegium','/collegium/','/amicus/collegium','/amicus/collegium/','/amicus/collegium/index.html'])assert.equal(routes.get(x),'/amicus/',x);
- for(const x of ['/amicus/collectio','/amicus/collectio/','/amicus/collectio/index.html'])assert.equal(routes.get(x),'/amicus/compendium/',x);
+ for(const x of ['/amicus/collectio','/amicus/collectio/','/amicus/collectio/index.html','/amicus/compendium','/amicus/compendium/','/amicus/compendium/index.html'])assert.equal(routes.get(x),'/compendio/',x);
  assert.ok(![...routes.values()].some(d=>/#collegium|\/amicus\/collectio/.test(d)),'nenhum destino leva ao painel ou à Collectio antigos');
 });
 
@@ -59,7 +60,7 @@ test('Referências do Amicus na Enciclopédia do Compendium (acesso avançado): 
 
 test('Âncoras antigas do /amicus/ levam à seção certa da Enciclopédia; o resto do endereço segue no Amicus',()=>{
  const shared=read('apoio/amicus/header.py');
- for(const x of ["operacional:'mapa'","fluxos:'mapa'","'guia-pje':'pje'","'temas-proc':'guias'",'assuntos:\'mat\'',"impedimentos:'comp'","regimento:'reg'","location.replace('/amicus/compendium/#v=enc&s='+ENC[ant])","location.replace('/amicus/compendium/#v=temas')","location.replace('/amicus/compendium/#v=edit&s=mod')"])assert.ok(shared.includes(x),x);
+ for(const x of ["operacional:'mapa'","fluxos:'mapa'","'guia-pje':'pje'","'temas-proc':'guias'",'assuntos:\'mat\'',"impedimentos:'comp'","regimento:'reg'","location.replace('/compendio/#v=enc&s='+ENC[ant])","location.replace('/compendio/#v=temas')","location.replace('/compendio/#v=edit&s=mod')"])assert.ok(shared.includes(x),x);
  const enc=read('apoio/modus-operandi/fonte/enciclopedia.js');
  for(const s of ['mapa','rotina','pje','vias','guias','mat','lex','comp','reg'])assert.ok(new RegExp("\\['"+s+"','").test(enc),'subseção '+s);
 });

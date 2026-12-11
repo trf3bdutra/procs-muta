@@ -2175,7 +2175,7 @@ try{G.hpNotasAb=localStorage.getItem('hero-notas-ab')==='1';}catch(x){}
 function hpPrec(num){var P=window.MutaPrecedentes;if(!P||!P.html)return '';var k=casoPrec(),x=P.html(k),m=x.match(/<div id="prec-x"[\s\S]*<\/div>(?=<\/section>$)/),n=P.qtd?P.qtd(k):null;
   return '<section class="hp-sec hp-prec" id="hp-prec"><h3><em>'+num+'</em>Precedentes relacionados'+(n!=null?'<i class="hp-st'+(n?' on':'')+'">'+(n||'nenhum')+'</i>':'')+'</h3>'+(m?m[0]:'')+'</section>';}
 /* consulta ao Compendium, como o botão do painel da Pauta: o Ementário com o assunto do caso e o Repertório */
-function hpPrecComp(){var q=S(V('triagem','Assunto detalhado'))||assuntoCNJ(),B=SITE+'/amicus/compendium/';
+function hpPrecComp(){var q=S(V('triagem','Assunto detalhado'))||assuntoCNJ(),B=SITE+'/compendio/';
   return '<div class="hp-comp"><a class="btn solid sm" href="'+esc(B+(q?'#v=ement&q='+encodeURIComponent(q):'#v=ement'))+'" target="_blank" rel="noopener">Consultar no Compendium ↗</a><small>Ementário, modelos e parágrafos do gabinete</small></div>';}
 function hpPrecQtd(){var P=window.MutaPrecedentes;if(!P||!P.qtd)return null;try{return P.qtd(casoPrec());}catch(e){return null;}}
 document.addEventListener('muta:prec',function(){if(hpAtivo()&&caixa&&caixa.querySelector('.hp'))render();});

@@ -9,7 +9,7 @@ Junta, já montados em texto, os materiais com que a extensão compara o editor 
   modelos/paragrafos.json            parágrafos-padrão do gabinete
   apoio/diretrizes.json              alertas e correções de redação do Compendium (expressões regulares)
   apoio/vade-mecum.json              Diretrizes do Manual CMT (regras, preferências e alertas)
-O mesmo conteúdo já é público no Compendium (/amicus/compendium/); aqui vai só o que a extensão usa.
+O mesmo conteúdo já é público no Compendium (/compendio/); aqui vai só o que a extensão usa.
 
 Uso: python3 scripts/extensao/dados.py --saida site/public/extensao/dados
 """

@@ -72,9 +72,9 @@
   var CACHE = {};
   function chave(k) { return [k.cnj, k.assunto, k.subassuntos, k.questoes, k.sintese, k.especificidades, k.temasCitados, k.classe].join('¦'); }
   var QTD = {};
-  var lnk = function (ns, lab) { return SITE + '/amicus/compendium/#v=ement&proc=' + encodeURIComponent(ns.join(',')) + '&lab=' + encodeURIComponent(lab); };
+  var lnk = function (ns, lab) { return SITE + '/compendio/#v=ement&proc=' + encodeURIComponent(ns.join(',')) + '&lab=' + encodeURIComponent(lab); };
   function lista(k, L) {
-    var bq = k.assunto ? '<a class="prec-todos" href="' + SITE + '/amicus/compendium/#v=ement&q=' + encodeURIComponent(k.assunto) + '" target="_blank" rel="noopener">Buscar “' + esc(k.assunto) + '” em todo o Ementário ↗</a>' : '';
+    var bq = k.assunto ? '<a class="prec-todos" href="' + SITE + '/compendio/#v=ement&q=' + encodeURIComponent(k.assunto) + '" target="_blank" rel="noopener">Buscar “' + esc(k.assunto) + '” em todo o Ementário ↗</a>' : '';
     if (!L.length) return '<p class="muted">Nenhum julgado do Ementário com temas, questões ou assunto em comum. Preencha o assunto detalhado e as questões para afinar.</p>' + bq;
     return '<ol class="prec-l">' + L.map(function (x) { var r = x.r, res = r.r ? S(r.r).replace(/\.$/, '') : '';
       return '<li><div class="prec-h"><a class="mono" href="' + lnk([r.n], r.n) + '" target="_blank" rel="noopener" title="Abrir no Ementário do Compendium">' + esc(r.n) + '</a><span>' + esc([r.c, r.d ? br(r.d) : '', res].filter(Boolean).join(' · ')) + '</span></div>' +

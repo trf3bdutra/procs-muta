@@ -27,7 +27,7 @@
   function fonteSel(){var t=!!window.EMENT_FONTE;
     /* no Amicus (consulta aberta a outros gabinetes, página independente) não há o seletor que leva ao Compendium */
     if(t)return '';
-    return '<div class="pa-fonte" role="group" aria-label="Base do ementário"><a href="/amicus/compendium/#v=ement" target="_top" data-fonte="relator"'+(t?'':' aria-current="page"')+' title="Julgados do Relator (Des. Fed. Carlos Muta): curados e série histórica — base dos padrões do gabinete">Relator</a>'+
+    return '<div class="pa-fonte" role="group" aria-label="Base do ementário"><a href="/compendio/#v=ement" target="_top" data-fonte="relator"'+(t?'':' aria-current="page"')+' title="Julgados do Relator (Des. Fed. Carlos Muta): curados e série histórica — base dos padrões do gabinete">Relator</a>'+
       '<a href="/amicus/" target="_top" data-fonte="turma"'+(t?' aria-current="page"':'')+' title="Julgados da Turma Regional de MS (Relator e demais gabinetes) — consulta, não é padrão do gabinete">Turma</a></div>';}
   D.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('.pa-fonte a[data-fonte]');if(!a||a.getAttribute('aria-current')==='page'){if(a)e.preventDefault();return;}
     e.preventDefault();var q=D.getElementById('e-q'),qm=D.querySelector('input[name="e-qm"]:checked'),tp=D.querySelector('#e-tipo button[aria-pressed="true"]');

@@ -290,7 +290,7 @@ function render() {
   }
   mais();
 }
-function compendio(x) { return SITE + '/amicus/compendium/#v=ement&proc=' + encodeURIComponent(x.n || x.id) + '&lab=' + encodeURIComponent(x.n || x.id); }
+function compendio(x) { return SITE + '/compendio/#v=ement&proc=' + encodeURIComponent(x.n || x.id) + '&lab=' + encodeURIComponent(x.n || x.id); }
 function mais() {
   var list = $('acv-list');
   V.res.slice(V.shown, V.shown + PAGE).forEach(function (x) {
@@ -413,7 +413,7 @@ $('acv-clear').addEventListener('click', function () { $('acv-q').value = ''; $(
 $('acv-more').addEventListener('click', mais);
 $('acv-tipo').addEventListener('change', function () { if (B.ok && $('acv-modo').value !== 'ft') buscar(); });
 $('btn-refresh').addEventListener('click', function () { B.ok = false; FT.cache = {}; FT.ordem = []; B.textosCur = null; carregar(true); });
-$('acv-compendio').href = SITE + '/amicus/compendium/#v=ement';
+$('acv-compendio').href = SITE + '/compendio/#v=ement';
 
 /* para a aba Comparar: o julgado (ementa e inteiro teor) pelo id do índice */
 function julgado(id) {

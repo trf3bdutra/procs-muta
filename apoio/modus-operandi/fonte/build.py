@@ -273,15 +273,15 @@ def montar(var):
     SL = '<span class="nx-sl" aria-hidden="true">/</span>'
     # Compendium e Amicus (/amicus/, antes Collegium) apontam um para o outro; a Collectio foi desfeita em 11/12/2026 (Modelos e Parágrafos ficam no Editorial do Compendium)
     COL = '<a class="eq-cmp" href="/amicus/" title="Julgados da Turma Regional de MS">Amicus</a>'
-    rotulo = ('<a class="eq-cmp" href="/amicus/compendium/">Compendium</a>' + SL + '<span class="eq-cmp eq-ed nx-on" aria-current="page">Editor<em>.</em></span>' if var == 'editor'
-              else '<a class="eq-cmp" href="/amicus/compendium/">Compendium</a>' + SL + '<a class="eq-cmp nx-on" href="/amicus/" aria-current="page">Amicus<em>.</em></a>' if var == 'collegium'
-              else '<a class="eq-cmp nx-on" href="/amicus/compendium/" aria-current="page">Compendium<em>.</em></a>' + SL + COL)
+    rotulo = ('<a class="eq-cmp" href="/compendio/">Compendium</a>' + SL + '<span class="eq-cmp eq-ed nx-on" aria-current="page">Editor<em>.</em></span>' if var == 'editor'
+              else '<a class="eq-cmp" href="/compendio/">Compendium</a>' + SL + '<a class="eq-cmp nx-on" href="/amicus/" aria-current="page">Amicus<em>.</em></a>' if var == 'collegium'
+              else '<a class="eq-cmp nx-on" href="/compendio/" aria-current="page">Compendium<em>.</em></a>')  # 11/12/2026: sem o Amicus no caminho do Compendium
     k = t.index('<div class="brand tw"><i></i></div>\n') + len('<div class="brand tw"><i></i></div>\n')
     # barra editorial (Expediente), gêmea do Ex Officio: cadernos no título; as abas (.tab) seguem no cabeçalho, ocultas, e a faixa #cmp-nav as aciona
     # barra do Amicus Curiae: marca "CMT · Amicus Curiae", título da ferramenta e, à direita dele, o atalho do Ex Officio.
     EXO = ('<nav class="nx-ir" aria-label="Outras ferramentas"><a class="nx-irl" href="/#inicio" data-eqlink title="Ex Officio: pautas, cartões e ficha do processo">'
            + SV('<path d="M3 7h18M3 12h18M3 17h18"/>') + '<span>Ex Officio</span></a></nav>')
-    t = t[:k] + ('  <div class="nx-bc"><span class="nx-ey">CMT · Amicus Curiae</span><nav class="nx-cad" aria-label="Amicus Curiae">' + rotulo + '</nav></div>' + EXO +
+    t = t[:k] + ('  <div class="nx-bc"><span class="nx-ey">' + ('CMT · Amicus Curiae' if var == 'collegium' else 'Gab.18810') + '</span><nav class="nx-cad" aria-label="' + ('Amicus Curiae' if var == 'collegium' else 'Compendium') + '">' + rotulo + '</nav></div>' + EXO +
                  '<nav class="eqtabs eq-cpn" aria-label="Seções do Compendium"><span class="eq-grp"><span class="tabs eq-sec" role="tablist" aria-label="Seções do Compendium">' + abas + '</span></span></nav><span class="eqsp"></span>\n') + t[k:]
     a = '  </div>\n</header>\n'
     t = troca(t, a, '    <span id="ac-chip" class="ac-chip"></span>\n' + a)

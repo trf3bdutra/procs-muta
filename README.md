@@ -124,7 +124,7 @@ O **Caput** (`cmt-monitor.html`, antigo Painel Central) lê e grava nesta base, 
 ### Amicus Curiae — separação das ferramentas
 - **Cortex**: desativado em 11/12/2026 (as correções ficam fora do sistema); `/amicus/cortex/` redireciona ao Ex Officio. A base `acervo/lotes` segue para a triagem.
 - **Amicus** (`/amicus/`, antes Collegium): página independente com os julgados da Turma Regional de MS (Relator e Gabs. B e C), só consulta; abre também pelo botão Turma do Ementário. O antigo portal das Referências saiu em 11/12/2026.
-- **Compendium** (`/amicus/compendium/`): Ementário, Editorial (Minutário, Modelos e Parágrafos, que absorveram a Collectio em 11/12/2026), Diretrizes, Enunciados, Repertório e Enciclopédia. A Enciclopédia (acesso avançado) reúne o que eram as Referências do Amicus: mapa de tarefas, rotina com caixas do PJe e metas do CNJ, Guia do PJe, recursos, guias, competência com o cadastro de impedimentos e suspeições, matérias, léxico e Regimento.
+- **Compendium** (`/compendio/`; `/amicus/compendium/` redireciona): Ementário, Editorial (Minutário, Modelos e Parágrafos, que absorveram a Collectio em 11/12/2026), Diretrizes, Enunciados, Repertório e Enciclopédia. A Enciclopédia (acesso avançado) reúne o que eram as Referências do Amicus: mapa de tarefas, rotina com caixas do PJe e metas do CNJ, Guia do PJe, recursos, guias, competência com o cadastro de impedimentos e suspeições, matérias, léxico e Regimento.
 - **Collectio**: desfeita em 11/12/2026; `/amicus/collectio/` redireciona ao Compendium.
 
 ### Barras por família (`apoio/amicus/header.py`)

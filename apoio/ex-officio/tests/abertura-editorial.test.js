@@ -61,7 +61,9 @@ test('Compendium: Modelos e Parágrafos públicos; Minutário restrito; Padrões
  const tpl=read('apoio/modus-operandi/fonte/template.html');
  const editorial=read('apoio/modus-operandi/fonte/ementario.js');
  assert.match(nav,/\['mod','Modelos'\],\['par','Parágrafos'\],\['\|\|'\],\['pecas','Minutário','Acesso avançado'\]/);
- assert.match(nav,/var av=\['pecas','temas','rep','enc'\]/);
+ assert.match(nav,/var AV=\['pecas','temas','rep','enc'\]/);
+ assert.match(nav,/class="cn-lkw" data-av hidden/,'as abas restritas surgem do cadeado (balão)');
+ assert.match(nav,/bal\.className='cn-sub'/);
  assert.match(access,/Ementário, Diretrizes, Modelos e Parágrafos, só leitura/);
  assert.match(access,/if\(!av&&q\('#v-edit'\).*xRender\(\)/);
  assert.match(build,/data-v="edit" aria-selected="false" hidden aria-hidden="true"/);

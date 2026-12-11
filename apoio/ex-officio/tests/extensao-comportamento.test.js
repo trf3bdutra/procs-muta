@@ -307,7 +307,7 @@ test('painel 0.82.8: Acompanhamento com sinalizações, notas e solicitações; 
     await pg.click('#gab [data-hp="caso"]');
     await pg.waitForSelector('#gab .hp-body[data-hp-aba="caso"] #hp-prec', { timeout: 15000 });
     assert.deepEqual(await pg.$$eval('#gab .hp-body > .hp-sec > h3', L => L.map(x => x.childNodes[1].textContent.trim())), ['Caracterização do caso', 'Processo e origem', 'Recursos e peças', 'Precedentes relacionados']);
-    assert.ok(await pg.$('#gab .hp-comp a[href*="/amicus/compendium/"]'));
+    assert.ok(await pg.$('#gab .hp-comp a[href*="/compendio/"]'));
     await pg.click('#gab [data-hp="aco"]');
     await pg.selectOption('#gab #sn-tp', 'av'); await pg.fill('#gab #sn-tx', 'Parte idosa'); await pg.press('#gab #sn-tx', 'Enter');
     await pg.waitForSelector('#gab .hp-sinal .hp-sn.av', { timeout: 5000 });

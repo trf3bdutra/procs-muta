@@ -10,7 +10,7 @@ VERSION = "20261211a"
 FAMILIES = {
     "monitor": "caput", "caput": "caput", "office": "office",
     "equipe": "office", "exofficio": "office", "cmt": "office",
-    "amicus": "amicus", "amicus/compendium": "compendium",
+    "amicus": "amicus",
     "amicus/collegium": "collegium", "cognitio": "cognitio",
     "modus": "compendium", "compendio": "compendium", "editor": "compendium",
     "collegium": "collegium", "compendium": "compendium",

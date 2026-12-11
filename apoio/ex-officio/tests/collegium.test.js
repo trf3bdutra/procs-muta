@@ -55,7 +55,7 @@ test('Ementário do Collegium abre com termos e filtros pelo endereço',()=>{
 
 test('Ementário tem o seletor Relator / Turma, que troca de página levando a busca (bases separadas)',()=>{
   const pp=read('apoio/modus-operandi/fonte/padrao_paginas.js');
-  for(const x of ['function fonteSel()','data-fonte="relator"','data-fonte="turma"','/amicus/compendium/#v=ement','<a href="/amicus/" target="_top" data-fonte="turma"',"por(slot(he),fonteSel()+"])
+  for(const x of ['function fonteSel()','data-fonte="relator"','data-fonte="turma"','/compendio/#v=ement','<a href="/amicus/" target="_top" data-fonte="turma"',"por(slot(he),fonteSel()+"])
     assert.ok(pp.includes(x),x);
   assert.ok(read('apoio/modus-operandi/fonte/padrao_paginas.css').includes('.pa-fonte'));
 });
