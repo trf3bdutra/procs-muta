@@ -1318,4 +1318,11 @@ html[data-tema=escuro] #mon-app .mo-vistas button[aria-selected=true]{color:#ebe
 html[data-tema=escuro] #ronda-app .rd-eb{color:#e6c27a}
 html[data-tema=escuro] #ronda-app .rd-tit b,html[data-tema=escuro] #ronda-app .rd-p>summary b{color:#6eba8a}
 html[data-tema=escuro] #mon-app .mo-n-urg{background:#3a1d1a;color:#f2a397;border-color:#6b2f28}
+/* 0.83.1 · Solicitações e Sustentações no Monitoramento › Pautas (pauta.js, #pauta-app) */
+#panel-mon[data-mon=chegadas] #pauta-app,#panel-mon:not([data-mon]) #pauta-app{display:none}
+#panel-mon #pauta-app{margin-top:12px;padding-top:10px;border-top:1px solid var(--line)}
+#pauta-app .mo-pa-h{display:flex;align-items:baseline;justify-content:space-between;gap:8px;margin:0 0 6px}
+#pauta-app .mo-pa-h .rd-eb{display:block;font-size:9.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--cmt-gold,#a57829);font-weight:700}
+#pauta-app .mo-pa-h a{font-size:11px}
+html[data-tema=escuro] #pauta-app .mo-pa-h .rd-eb{color:#e6c27a}
 /* fim do bloco 0.83 · Monitoramento */

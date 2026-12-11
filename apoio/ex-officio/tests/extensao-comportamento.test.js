@@ -332,3 +332,25 @@ test('painel 0.82.8: Acompanhamento com sinalizações, notas e solicitações; 
     assert.deepEqual(P.erros, []);
   } finally { await P.fim(); }
 });
+
+/* 0.83.1 · o botão Pauta da barra abre o Controle de pauta do site; Solicitações e Sustentações ficam no Monitoramento › Pautas */
+test('Pauta abre o Controle de pauta do site; Solicitações e Sustentações no Monitoramento › Pautas', { skip: pular, timeout: 90000 }, async () => {
+  const P = await abrir({ processo: CNJ, origem: {}, triagem: {}, producao: {}, pauta: {}, controles: {} }, { sigilo: '', liberado: true, porque: '' });
+  try {
+    const { pg } = P;
+    await pg.evaluate(() => { localStorage.setItem('hero-mon-vista', 'chegadas'); document.getElementById('tab-pauta').hidden = false; document.getElementById('tab-pauta').click(); });
+    await pg.waitForFunction(() => (window.__abertas || []).some(u => /\/#controle$/.test(u)), null, { timeout: 10000 });
+    assert.equal(await pg.$eval('#panel-pauta', p => p.hidden), true, 'a aba Pauta não abre no painel');
+    assert.equal(await pg.$('#panel-pauta #pauta-app'), null);
+    await pg.waitForFunction(() => window.MutaPerfil && MutaPerfil.monitor(), null, { timeout: 10000 });
+    await pg.evaluate(() => { const t = document.getElementById('tab-mon'); t.hidden = false; t.click(); });
+    await pg.waitForSelector('#mon-app [data-mo="vista:pautas"]', { timeout: 10000 });
+    assert.equal(await pg.$eval('#pauta-app', e => getComputedStyle(e).display), 'none', 'em Chegadas, sem os pedidos da pauta');
+    await pg.click('#mon-app [data-mo="vista:pautas"]');
+    await pg.waitForSelector('#pauta-app [data-pa="aba:sol"]', { state: 'visible', timeout: 15000 });
+    assert.deepEqual(await pg.$$eval('#pauta-app [data-pa^="aba:"]', L => L.map(b => b.textContent)), ['Solicitações', 'Sustentações']);
+    await pg.click('#pauta-app [data-pa="aba:so"]');
+    await pg.waitForFunction(() => /Sustenta/.test(document.querySelector('#pauta-app').textContent), null, { timeout: 10000 });
+    assert.deepEqual(P.erros, []);
+  } finally { await P.fim(); }
+});

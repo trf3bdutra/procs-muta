@@ -6,6 +6,8 @@
    - 0.83 · duas vistas no alto (Chegadas | Pautas, localStorage "hero-mon-vista"): Chegadas são as entradas acima;
      Pautas é o monitoramento das pautas ativas do app (ronda.js, #ronda-app), com a ronda de cada sessão do PJe.
      "Quem vê" vira botão do cabeçalho (só o gestor).
+   - 0.83.1 · em Pautas, abaixo da ronda, as Solicitações e as Sustentações (pauta.js, #pauta-app), que saíram da aba Pauta:
+     o botão Pauta da barra abre o Controle de pauta do site (prontuario.js › abrirAba).
    - Quem vê: só o gestor designa (GET/PUT /api/acesso?monitoramento=1); os designados também recebem os avisos das entradas. */
 (function () {
   'use strict';
@@ -102,7 +104,7 @@
     if (/^dias:/.test(a)) { M.dias = Number(k) || 1; pintar(); }
     else if (/^vista:/.test(a)) {
       M.vista = k === 'pautas' ? 'pautas' : 'chegadas'; try { localStorage.setItem('hero-mon-vista', M.vista); } catch (er) {}
-      pintar(); if (M.vista === 'pautas' && window.MutaRonda) MutaRonda.abrir();
+      pintar(); if (M.vista === 'pautas' && window.MutaRonda) MutaRonda.abrir(); if (M.vista === 'pautas' && window.MutaPauta) MutaPauta.abrir();
     }
     else if (a === 'quem') { M.quemAberto = !M.quemAberto; if (M.quemAberto) lerQuem(); pintar(); }
     else if (/^ler:/.test(a)) {
@@ -143,5 +145,5 @@
     if (!gestorReal() || M.equipe || !ses() || !ses().api) return;
     ses().api('/api/acesso?monitoramento=1').then(function (j) { M.equipe = j.equipe || []; M.quem = j.nomes || []; }, function () { M.equipe = []; M.quem = []; }).then(pintar);
   }
-  window.MutaMonitor = { abrir: function () { carregar(); if (M.quemAberto) lerQuem(); if (window.MutaRonda) MutaRonda.abrir(); }, pintar: pintar, vista: function () { return M.vista; } };
+  window.MutaMonitor = { abrir: function () { carregar(); if (M.quemAberto) lerQuem(); if (window.MutaRonda) MutaRonda.abrir(); if (M.vista === 'pautas' && window.MutaPauta) setTimeout(function () { MutaPauta.abrir(); }, 0); }, pintar: pintar, vista: function () { return M.vista; } };
 })();
