@@ -6,7 +6,7 @@
   "arquivo": "acervo/fonte.json",
   "chave": "processo"
  },
- "atualizado_em": "2026-12-11T22:52:48.554Z",
+ "atualizado_em": "2026-12-11T22:52:57.971Z",
  "registros": [
   {
    "processo": "0000011-75.2025.4.03.6000",
@@ -233449,7 +233449,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-27T19:26:41.419Z",
+    "atualizado_em": "2026-12-11T22:52:57.971Z",
     "Sentença - Data": "18/02/2025",
     "Origem - Juízo": "4ª Vara Federal de Campo Grande",
     "Origem - Valor da causa": "R$ 1.000,00",
@@ -233562,7 +233562,7 @@
    "producao": {
     "Destino": "Sessão",
     "SERVIDOR": "Rodrigo",
-    "MINUTADO": "",
+    "MINUTADO": "2026-12-10",
     "Refinado": "",
     "CORRETOR": "Bruno",
     "CORRIGIDO": "",
