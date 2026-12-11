@@ -145,6 +145,7 @@ main{max-width:1320px;margin:0 auto;padding:18px 22px 60px}
 #v-pauta.ctl[data-ctl=geral] :is(#ctl-urgencias,#ctl-metas),#v-pauta.ctl[data-ctl=geral] #ctl-sub [data-sub=urgencias],#v-pauta.ctl[data-ctl=geral] #ctl-sub [data-sub=metas]{display:none!important}
 #v-pauta.ctl[data-ctl=urgencias] :is(#ctl-metas,#ctl-sobr,#ctl-sens,#ctl-sub),#v-pauta.ctl[data-ctl=metas] :is(#ctl-urgencias,#ctl-sobr,#ctl-sens,#ctl-sub){display:none!important}
 .sub-ex small{font:inherit;letter-spacing:.04em;color:inherit;opacity:.8}
+#urgencias .ut-vis{margin:0 0 12px}#urgencias .ut-vis b{font-family:'JetBrains Mono',monospace;font-weight:500;margin-left:4px}#urgencias .ut-nota{margin:0 0 12px;max-width:760px;font-size:13px;color:#5d6b72}
 .sub-ex .sub-ex-mono{border-bottom:2px solid #d8d3c6!important}.sub-ex .sub-ex-sep{padding-top:10px}html[data-theme=dark] .sub-ex .sub-ex-mono{border-bottom-color:#1e3747!important}
 .sub-ex button[aria-current=true],.sub-ex a[aria-current=true]{color:#203b39;font-weight:700;background:#fff;box-shadow:inset 3px 0 0 #a57829}
 .sub-ex [aria-current=true] small{opacity:1}.sub-ex a:hover,.sub-ex button:hover{background:#fbfaf5}
@@ -3447,13 +3448,13 @@ return {montar:montar,atrasadas:atrasadas};
   <main id="v-pauta" class="pt2" hidden>
     <nav class="sub-ex ses-tabs" id="ses-tabs" aria-label="Controle de pauta · pautas ativas"></nav><nav class="sub-ex mon-sub" id="mon-sub" aria-label="Monitoramento"><button type="button" data-vw="urgencias">Urgências <i class="bdg" id="c-urg2" hidden></i></button><button type="button" data-vw="metas">Metas do CNJ</button></nav>
     <section class="trb" id="trb" aria-labelledby="trb-t"><div class="trb-in">
-      <div class="trb-h"><div><div class="trb-eyr"><small class="trb-ey">01 / Controle de pauta</small><span class="trb-tag" id="ses-tag"></span></div><h1 id="trb-t">Pauta <em class="trb-em">de julgamento.</em></h1><p class="trb-d" id="trb-d"></p></div>
+      <div class="trb-h"><div><div class="trb-eyr"><small class="trb-ey">01 / Controle · Sessão de julgamento</small><span class="trb-tag" id="ses-tag"></span></div><h1 id="trb-t">Controle <em class="trb-em">de pauta.</em></h1><p class="trb-d" id="trb-d"></p></div>
         </div>
       <div class="pp-sec pp-vazio" id="pp-and" data-m="pauta" aria-hidden="true"></div><ol class="trb-mk" id="trb-mk" aria-label="Marcos da sessão"></ol>
       <div class="trb-p" id="trb-p"></div></div>
       <div class="trb-fil" aria-hidden="true"><i></i><i></i></div></section>
     <section class="trb trm" id="trm" aria-labelledby="trm-t"><div class="trb-in">
-      <div class="trb-h"><div><small class="trb-ey trm-ey">01 / Controle · Monocráticas minutadas</small><h1 id="trm-t">Decisões <em class="trm-em">monocráticas.</em></h1><p class="trb-d">Do registro à assinatura.</p></div>
+      <div class="trb-h"><div><small class="trb-ey trm-ey">01 / Controle · Decisões monocráticas</small><h1 id="trm-t">Controle <em class="trm-em">de decisões.</em></h1><p class="trb-d">Do registro à assinatura.</p></div>
         <div class="trb-c trm-c"><div class="trm-sel"><small class="trm-st" id="trm-st"></small><span class="seg" id="trm-per"><button data-v="tudo" aria-pressed="false">Todo o período</button><button data-v="mes" aria-pressed="true">Mês</button><button data-v="sem" aria-pressed="false">Semana</button></span><button class="b ic2" id="trm-ant" aria-label="Período anterior" title="Período anterior">‹</button><span class="trb-sl trm-lb" id="trm-lb"></span><button class="b ic2" id="trm-prox" aria-label="Próximo período" title="Próximo período">›</button><button class="b" id="trm-hoje" title="Voltar ao período atual: o mês ou a semana de hoje">Hoje</button><button class="b trm-reg" id="trm-reg" aria-expanded="false" aria-label="Registrar monocrática" title="Registrar monocrática">+ Registrar</button></div><div class="trm-k" id="trm-k" role="group" aria-label="Estatísticas das monocráticas: semana, mês e total" title="Contagem pela data de cada etapa"></div></div></div></div>
       <div class="trb-fil" aria-hidden="true"><i></i><i></i></div></section>
     <div class="trm-urq" id="trm-urq"></div><nav class="pp-sub" id="pp-sub" aria-label="Seções da página"><p class="ctl-nk">Nesta página</p><button type="button" data-pp="pp-and" data-m="pauta"><i>01</i><span>Andamento da sessão</span><small id="pp-and-n"></small></button><button type="button" data-pp="pp-num" data-m="pauta"><i>02</i><span>Números da sessão</span><small id="pp-num-n"></small></button><button type="button" data-pp="pp-lst" data-m="pauta"><i>03</i><span>Processos da pauta</span><small id="pp-lst-n"></small></button><div class="pp-ses"><div class="pp-ses-h"><small class="pp-ses-k">Sessão</small><span class="pp-ses-nav"><button class="b ic2" id="ses-ant" aria-label="Sessão anterior" title="Sessão anterior">‹</button><button class="b ic2" id="ses-prox" aria-label="Próxima sessão" title="Próxima sessão">›</button></span></div><p class="pp-ses-d"><b id="ses-dia">—</b><i id="ses-sem"></i></p><small id="ses-sub"></small><label class="trb-sl" for="ses"><span class="vh">Trocar de sessão</span><select id="ses" aria-label="Sessão"></select></label><span class="seg" id="ver" hidden><button data-v="itens" aria-pressed="true">Pauta</button><button data-v="previa" aria-pressed="false">Pré-pauta</button></span></div><div class="pp-num-rail"><div class="pp-sec pp-vazio" id="pp-num" data-m="pauta" aria-hidden="true"></div><p class="pp-num-k">Números da sessão</p><div class="pt-top trb-rd"><div class="pt-k" id="pt-k"></div></div></div><p class="ctl-nota">Clique numa seção para ir até ela.</p></nav>
@@ -3638,6 +3639,8 @@ function nxSub(v){NXS.ativa=v;var b=$('#nx-sub');if(!b)return;
   var sob=document.querySelector('.tabs [data-vw][aria-current=page]:hover');if(sob&&nxSubAlvo(v)){nxSubMostra(sob);return;}
   b.hidden=true;}
 (function(){var t=document.querySelector('.tabs'),b=document.getElementById('nx-sub');if(!t||!b)return;
+  /* as listas de subabas moram no balão desde o início (antes, até a primeira passada do cursor, apareciam soltas no alto da página) */
+  var inn=document.getElementById('nx-sub-in');['ses-tabs','mon-sub'].forEach(function(id){var e=document.getElementById(id);if(e&&inn&&e.parentNode!==inn){inn.appendChild(e);e.hidden=true;}});
   t.addEventListener('mouseover',function(e){var a=e.target.closest&&e.target.closest('[data-vw]');if(a&&!NXS.toque)nxSubMostra(a);});
   t.addEventListener('mouseleave',function(){if(!NXS.toque)nxSubEsconde();});
   t.addEventListener('focusin',function(e){var a=e.target.closest&&e.target.closest('[data-vw]');if(a&&!NXS.toque)nxSubMostra(a);});
@@ -3662,7 +3665,7 @@ function sesTabs(){var n=$('#ses-tabs');if(!n)return;var h=hoje(),vis={},A=[];
   (S.cal||[]).concat(S.calF||[]).forEach(function(x){if(x.date>=h&&(x.processos||x.previa)&&!vis[x.date]){vis[x.date]=1;A.push(x);}});A.sort(function(a,b){return String(a.date).localeCompare(String(b.date));});
   var lista=function(x){return (S.calP||[]).some(function(c){return c.date===x.date;});};
   /* 1ª subaba: Monocráticas (a página Mono), separada das pautas por um rótulo de grupo */
-  var mono='<button type="button" data-vw="mono" class="sub-ex-mono" aria-current="'+(S.fonte==='mono')+'">Monocráticas minutadas <i class="bdg" id="c-mono2"'+(S.monoN?'':' hidden')+'>'+(S.monoN||'')+'</i></button><b class="sub-ex-g sub-ex-sep">Pautas ativas</b>';
+  var mono='<button type="button" data-vw="mono" class="sub-ex-mono" aria-current="'+(S.fonte==='mono')+'">Controle de decisões <i class="bdg" id="c-mono2"'+(S.monoN?'':' hidden')+'>'+(S.monoN||'')+'</i></button><b class="sub-ex-g sub-ex-sep">Pautas ativas</b>';
   n.innerHTML=mono+(A.length?A.map(function(x){var ok=lista(x),sub=ok?(x.processos?x.processos+' itens':x.previa?x.previa+' na seleção prévia':'sem pauta'):(x.publicada===false?(x.processos?x.processos+' itens · ':x.previa?x.previa+' na seleção prévia · ':'')+'não publicada':'sem pauta');
     return '<a href="#controle:'+esc(x.date)+'" data-ses="'+esc(x.date)+'"'+(ok?'':' data-ses-sem="1"')+' aria-current="'+(S.fonte==='pauta'&&!$('#v-pauta').hidden&&x.date===S.ses)+'">'+esc(br(x.date))+(x.hora?' · '+esc(x.hora):'')+'<small>'+esc(sub)+'</small></a>';}).join(''):'<span class="sub-ex-v">Nenhuma pauta ativa. As realizadas ficam no seletor.</span>');}
 /* endereço próprio de cada pauta: #controle:AAAA-MM-DD (01 Controle, o Controle de pauta; #pauta e #pauta:AAAA-MM-DD, os endereços antigos, seguem abrindo) */
@@ -3712,7 +3715,7 @@ function carregar(silencioso){
       .catch(function(e){atualizando(false);if(cm&&e.status!==401){toast('Lista guardada: não consegui atualizar ('+(e.message||e.erro||'erro')+').');return;}falha(e);});}
   if(!S.ses){var mq=(S.cal||[]).filter(function(s){return s.pauta===false&&s.date>=hoje();});
     /* sem pauta publicada: limpa o que a página anterior (Monocráticas) deixou no cabeçalho, nos números e no contador */
-    $('#pt-ey').textContent='01 / Controle de pauta';$('#pt-t').textContent='Pauta de Julgamento';$('#pt-st').textContent='';$('#pt-k').innerHTML='';$('#mk').innerHTML='';$('#pt-n').textContent='';$('#ses-tag').textContent='';$('#ses-sub').textContent='';var vpp=$('#v-pauta');vpp.classList.remove('mono');var hdz=vpp.querySelector('.pt-hd');if(hdz)hdz.hidden=true;var mnz=$('#mono-n');if(mnz)mnz.hidden=true;
+    $('#pt-ey').textContent='01 / Controle · Sessão de julgamento';$('#pt-t').textContent='Controle de pauta';$('#pt-st').textContent='';$('#pt-k').innerHTML='';$('#mk').innerHTML='';$('#pt-n').textContent='';$('#ses-tag').textContent='';$('#ses-sub').textContent='';var vpp=$('#v-pauta');vpp.classList.remove('mono');var hdz=vpp.querySelector('.pt-hd');if(hdz)hdz.hidden=true;var mnz=$('#mono-n');if(mnz)mnz.hidden=true;
     $('#lst').innerHTML='<div class="empty">Nenhuma pauta publicada para a equipe ainda. O responsável publica cada pauta na página Pautas (/pautas).'+(mq.length?'<br>Marcos já publicados: '+mq.map(function(s){return 'sessão de '+esc(br(s.date));}).join(', ')+' (veja o calendário na página inicial).':'')+'</div>';return;}
   var ck='p_'+S.ses,cp=cacheLer(ck);if(cp&&!silencioso){aplicarPauta(JSON.parse(cp._t));render();atualizando(true);}else if(!silencioso)$('#lst').innerHTML='<div class="empty">Lendo a pauta…</div>';
   return api('/api/pauta?data='+S.ses).then(function(d){if(!vigente(nReq,fReq,sReq))return;var mud=cacheGravar(ck,d);atualizando(false);if((cp&&!mud&&!silencioso)||(silencioso&&!mud&&S.doc)||(S.doc&&editandoLista()))return;aplicarPauta(d);render();pedContar();})
@@ -4005,7 +4008,7 @@ function render(){
   var hdz=document.querySelector('#v-pauta .pt-hd');if(hdz)hdz.hidden=false;
   edLayout(S.fonte!=='urg'&&CTRLV.indexOf(S.fonte)<0);var ED=$('#v-pauta')._ed;
   var L=lista(),V=filtrar(),ss=S.cal.filter(function(s){return s.date===S.ses;})[0]||{},m=ss.marcos||{},h=hoje(),MO=S.fonte==='mono',UR=S.fonte==='urg';
-  $('#pt-ey').textContent=UR?'Gabinete / Liminares e tutelas':MO?'Produção / Decisões monocráticas':'Produção / Pauta de julgamento';$('#pt-t').textContent=UR?'Urgências':MO?'Monocráticas':'Pauta de Julgamento';if(ED&&!MO){$('#pt-ey').textContent='Produzir';$('#pt-t').innerHTML='Processos <em>da pauta.</em>';}$('#f-pri').textContent=MO?'Urgências':'Prioridades';$('#f-pri').title=MO?'Só as decisões com pedido urgente':'Sustentação oral ou preferência';painelUrg();$('#pt-nota').textContent=MO?'A monocrática é registrada quando a minuta é feita ou pode ser feita. O pedido urgente se registra no cartão ou na fila de urgências ao lado.':'A composição da pauta e os marcos são definidos na página Pautas.';$('#mono-n').hidden=!(MO&&S.monoForm);if(MO&&$('#mono-n').elements.tipo.options.length<2)$('#mono-n').elements.tipo.innerHTML='<option value="">pronunciamento…</option>'+CPM.tipoAto.map(function(x){return '<option>'+x+'</option>';}).join('');
+  $('#pt-ey').textContent=UR?'Gabinete / Liminares e tutelas':MO?'Produção / Decisões monocráticas':'Produção / Pauta de julgamento';$('#pt-t').textContent=UR?'Urgências':MO?'Controle de decisões':'Controle de pauta';if(ED&&!MO){$('#pt-ey').textContent='Produzir';$('#pt-t').innerHTML='Processos <em>da pauta.</em>';}$('#f-pri').textContent=MO?'Urgências':'Prioridades';$('#f-pri').title=MO?'Só as decisões com pedido urgente':'Sustentação oral ou preferência';painelUrg();$('#pt-nota').textContent=MO?'A monocrática é registrada quando a minuta é feita ou pode ser feita. O pedido urgente se registra no cartão ou na fila de urgências ao lado.':'A composição da pauta e os marcos são definidos na página Pautas.';$('#mono-n').hidden=!(MO&&S.monoForm);if(MO&&$('#mono-n').elements.tipo.options.length<2)$('#mono-n').elements.tipo.innerHTML='<option value="">pronunciamento…</option>'+CPM.tipoAto.map(function(x){return '<option>'+x+'</option>';}).join('');
   /* cabeçalho: sessão e números da sessão inteira */
   var fut=S.cal.filter(function(s){return s.date>=h;}).sort(function(a,b){return a.date.localeCompare(b.date);});
   $('#ses-tag').textContent=!S.ses?'':fut[0]&&fut[0].date===S.ses?'sessão mais próxima':S.ses<h?'sessão realizada':'sessão futura';
@@ -4059,7 +4062,7 @@ var TRI={pautarAte:'<path d="M5 21V4h11l-2 4 2 4H5"/>',inicioPreparacao:'<rect x
 function trilhoSessao(ss,L,h,mi,co,li){
   if(!$('#trb'))return;var m=ss.marcos||{},ses=S.ses,tot=L.length,pl=function(n,s,p){return n+' '+(n===1?s:p);};
   var dS=ses?dias(h,ses):0,dE=m.entregaMinutas?dias(h,m.entregaMinutas):-1,txt='';
-  $('#trb-t').innerHTML='Pauta <em class="trb-em">de julgamento.</em>';
+  $('#trb-t').innerHTML='Controle <em class="trb-em">de pauta.</em>';
   if(!ses)txt='Nenhuma pauta liberada.';
   if(ses){txt='Sessão de '+br(ses)+(ss.hora?' · '+ss.hora:'')+' · '+pl(tot,'processo','processos')+(S.lista==='previa'?' na pré-pauta':'')+' · ';
     txt+=dS<0?'sessão realizada.':dS===0?'a sessão é hoje.':dE>0?'faltam '+pl(dE,'dia','dias')+' para a entrega das minutas e '+dS+' para a sessão.':dE===0?'a entrega das minutas é hoje; faltam '+pl(dS,'dia','dias')+' para a sessão.':'faltam '+pl(dS,'dia','dias')+' para a sessão.';}
@@ -5654,24 +5657,29 @@ var UT={dados:null,f:'',q:''};
 var UT_NIV={'Urgentíssima (mesmo dia)':0,'Urgente (24 h)':1,'Prioritária (48 h)':2,'Ordinária (5 dias)':3};
 function carregarUrgT(sil){if(!sil&&$('#urgencias'))$('#urgencias').innerHTML='<div class="empty">Lendo as urgências…</div>';
   return api('/api/pauta?mono=1').then(function(d){UT.dados=(d.itens||[]).filter(function(i){var c=i.ctl||{};return c.urgTipo&&!/^(Apreciada|Afastada)/.test(c.urgSit||'');});renderUrgT();ctlConta();},function(e){if($('#urgencias'))$('#urgencias').innerHTML='<div class="empty">Não foi possível ler as urgências: '+esc(e.message)+'</div>';});}
+/* urgências: atuais (chegaram com urgência ativa desde 11/12/2026) × históricas (já registradas na ficha antes disso, apoio/urgencias-base.json);
+   os indicadores, a contagem da subaba e o selo valem só para as atuais; as históricas ficam numa vista à parte, sem indicadores */
+function utAtuais(){return (UT.dados||[]).filter(function(x){return x.urgNova!==false;});}
+function utHist(){return (UT.dados||[]).filter(function(x){return x.urgNova===false;});}
 function renderUrgT(){var el=$('#urgencias');if(!el)return;if(!UT.dados){carregarUrgT();return;}
-  var T=UT.dados,nN=T.filter(function(x){return x.urgNova!==false;}).length,nA=T.filter(function(x){var n=UT_NIV[(x.ctl||{}).urgNivel];return n===0||n===1;}).length,nS=T.filter(function(x){return !x.servidor;}).length,nM=T.filter(function(x){return /Minuta pronta/.test((x.ctl||{}).urgSit||'');}).length;
-  var q=String(UT.q||'').toLowerCase(),V=T.filter(function(x){if(UT.f==='nova'&&x.urgNova===false)return false;if(UT.f==='alta'){var n=UT_NIV[(x.ctl||{}).urgNivel];if(!(n===0||n===1))return false;}if(UT.f==='sem'&&x.servidor)return false;if(UT.f==='pronta'&&!/Minuta pronta/.test((x.ctl||{}).urgSit||''))return false;
+  var A=utAtuais(),H=utHist(),hist=!!UT.h,T=hist?H:A,nA=A.filter(function(x){var n=UT_NIV[(x.ctl||{}).urgNivel];return n===0||n===1;}).length,nS=A.filter(function(x){return !x.servidor;}).length,nM=A.filter(function(x){return /Minuta pronta/.test((x.ctl||{}).urgSit||'');}).length;
+  var q=String(UT.q||'').toLowerCase(),V=T.filter(function(x){if(!hist){if(UT.f==='alta'){var n=UT_NIV[(x.ctl||{}).urgNivel];if(!(n===0||n===1))return false;}if(UT.f==='sem'&&x.servidor)return false;if(UT.f==='pronta'&&!/Minuta pronta/.test((x.ctl||{}).urgSit||''))return false;}
     return !q||[x.cnj,x.partes,x.assunto,x.classe,(x.ctl||{}).urgTipo,(x.ctl||{}).urgObs,x.servidor].join(' ').toLowerCase().indexOf(q)>=0;});
   V.sort(function(a,b){var na=UT_NIV[(a.ctl||{}).urgNivel],nb=UT_NIV[(b.ctl||{}).urgNivel];na=na==null?9:na;nb=nb==null?9:nb;return na-nb||String((a.ctl||{}).urgEm||a.desde||'9').localeCompare(String((b.ctl||{}).urgEm||b.desde||'9'));});
-  var cards=ctCard('data-ut-f','',!UT.f,'Em aberto',T.length,'não apreciadas')+ctCard('data-ut-f','nova',UT.f==='nova','Novas',nN,'chegaram com urgência desde 11/12','pd')+ctCard('data-ut-f','alta',UT.f==='alta','Mesmo dia ou 24 h',nA,'urgentíssima ou urgente')+ctCard('data-ut-f','sem',UT.f==='sem','Sem minutante',nS,'designar')+ctCard('data-ut-f','pronta',UT.f==='pronta','Minuta pronta',nM,'aguardando apreciação');
-  var rows=V.map(function(x){var c=x.ctl||{},k=dg(x.cnj),esp=diasDesde(c.urgEm||''),dt=diasDesde(x.desde),alta=UT_NIV[c.urgNivel]===0||UT_NIV[c.urgNivel]===1;
-    return '<tr class="mtr ct-r'+(alta?' mpd':'')+'" data-k="'+k+'"><td><span class="cnj">'+esc(x.cnj)+'<button class="fdb-b" data-fd-cnj="'+k+'" title="Ficha completa do processo">▤</button></span><small class="pt">'+esc([clSig(x.classe),x.urgNova===false?'anterior a 11/12':'nova'].filter(Boolean).join(' · '))+'</small><small class="pt">'+esc(x.partes||'')+'</small></td>'+
+  var abas='<div class="seg ut-vis" role="group" aria-label="Urgências"><button type="button" data-ut-h="0" aria-pressed="'+(!hist)+'">Atuais <b>'+A.length+'</b></button><button type="button" data-ut-h="1" aria-pressed="'+hist+'">Históricas <b>'+H.length+'</b></button></div>';
+  var cards=hist?'':ctCard('data-ut-f','',!UT.f,'Atuais',A.length,'chegaram com urgência desde 11/12, não apreciadas')+ctCard('data-ut-f','alta',UT.f==='alta','Mesmo dia ou 24 h',nA,'urgentíssima ou urgente')+ctCard('data-ut-f','sem',UT.f==='sem','Sem minutante',nS,'designar')+ctCard('data-ut-f','pronta',UT.f==='pronta','Minuta pronta',nM,'aguardando apreciação');
+  var rows=V.map(function(x){var c=x.ctl||{},k=dg(x.cnj),esp=diasDesde(c.urgEm||''),dt=diasDesde(x.desde),alta=!hist&&(UT_NIV[c.urgNivel]===0||UT_NIV[c.urgNivel]===1);
+    return '<tr class="mtr ct-r'+(alta?' mpd':'')+'" data-k="'+k+'"><td><span class="cnj">'+esc(x.cnj)+'<button class="fdb-b" data-fd-cnj="'+k+'" title="Ficha completa do processo">▤</button></span><small class="pt">'+esc([clSig(x.classe),hist?'histórica · anterior a 11/12':''].filter(Boolean).join(' · '))+'</small><small class="pt">'+esc(x.partes||'')+'</small></td>'+
       '<td><span class="tg sn">'+esc(c.urgTipo)+'</span>'+(c.urgNivel?'<small class="pt'+(alta?' pd':'')+'">'+esc(c.urgNivel)+'</small>':'')+(c.urgObs?'<small class="pt">'+esc(String(c.urgObs).slice(0,120))+'</small>':'')+'</td>'+
-      '<td>'+(c.urgEm?'<span class="mono">'+esc(br(c.urgEm))+'</span>':'<span class="mut">—</span>')+(esp!=null?'<small class="pt'+(esp>2?' pd':'')+'">há '+esp+' dia(s)</small>':'')+'</td>'+
+      '<td>'+(c.urgEm?'<span class="mono">'+esc(br(c.urgEm))+'</span>':'<span class="mut">—</span>')+(!hist&&esp!=null?'<small class="pt'+(esp>2?' pd':'')+'">há '+esp+' dia(s)</small>':'')+'</td>'+
       '<td>'+esc(c.urgSit||'Pendente · não apreciada')+'</td>'+
-      '<td>'+(x.servidor?esc(x.servidor):'<span class="mut pd">sem minutante</span>')+(x.mono?'<small class="pt">monocrática</small>':'')+'</td>'+
+      '<td>'+(x.servidor?esc(x.servidor):(hist?'<span class="mut">—</span>':'<span class="mut pd">sem minutante</span>'))+(x.mono?'<small class="pt">monocrática</small>':'')+'</td>'+
       '<td><div class="wr">'+esc(String(x.tarefa||'').replace(/^\[[^\]]*\]\s*/,''))+'</div>'+(dt!=null?'<small class="pt">há '+dt+' dias</small>':'')+'</td></tr>';}).join('');
-  el.innerHTML=ctPainel(cards,'')+'<div class="ct-box"><div class="ct-fb"><label class="ct-fl ct-q">Buscar<input type="search" id="ut-q" placeholder="Processo, partes, assunto, medida, minutante" value="'+esc(UT.q)+'"></label><span class="ct-n"><b>'+V.length+'</b> de '+T.length+' visíveis</span></div>'+
-    ctTabela([['Processo',200],['Medida e nível',180],['Pedido em',110],['Apreciação',160],['Minutante',130],['Na tarefa',190]],rows,'Nenhuma urgência neste filtro.',UT)+'</div>';}
-$('#urgencias').addEventListener('click',function(e){var b=e.target.closest('[data-ut-f]');if(b){UT.f=b.getAttribute('data-ut-f');renderUrgT();}});
+  el.innerHTML=abas+(hist?'<p class="ut-nota">Históricas: urgências já registradas na ficha antes de 11/12/2026. Não avisam nem entram nos indicadores; ficam aqui para consulta e para encerrar (apreciar ou afastar) pela ficha ▤.</p>':ctPainel(cards,''))+'<div class="ct-box"><div class="ct-fb"><label class="ct-fl ct-q">Buscar<input type="search" id="ut-q" placeholder="Processo, partes, assunto, medida, minutante" value="'+esc(UT.q)+'"></label><span class="ct-n"><b>'+V.length+'</b> de '+T.length+' visíveis</span></div>'+
+    ctTabela([['Processo',200],['Medida e nível',180],['Pedido em',110],['Apreciação',160],['Minutante',130],['Na tarefa',190]],rows,hist?'Nenhuma urgência histórica em aberto.':'Nenhuma urgência atual neste filtro.',UT)+'</div>';}
+$('#urgencias').addEventListener('click',function(e){var h=e.target.closest('[data-ut-h]');if(h){UT.h=h.getAttribute('data-ut-h')==='1';UT.f='';renderUrgT();return;}var b=e.target.closest('[data-ut-f]');if(b){UT.f=b.getAttribute('data-ut-f');renderUrgT();}});
 $('#urgencias').addEventListener('input',function(e){if(e.target.id!=='ut-q')return;var v=e.target.value;clearTimeout(UT.t);UT.t=setTimeout(function(){UT.q=v;renderUrgT();var q=$('#ut-q');if(q){q.focus();q.setSelectionRange(v.length,v.length);}},250);});
-function ctlConta(){var n={metas:(MT.dados||[]).filter(function(x){return x.fase!=='Encerrado';}).length,sobr:(SB.dados||[]).length,sens:(SN.dados||[]).length,urgencias:(UT.dados||[]).length};
+function ctlConta(){var n={metas:(MT.dados||[]).filter(function(x){return x.fase!=='Encerrado';}).length,sobr:(SB.dados||[]).length,sens:(SN.dados||[]).length,urgencias:utAtuais().length};
   CTRLT.forEach(function(k){var e=$('#ctl-n-'+k);if(e)e.textContent=n[k]?String(n[k]):'';});var u2=$('#c-urg2');if(u2){u2.hidden=!n.urgencias;u2.textContent=n.urgencias?String(n.urgencias):'';}}
 $('#ctl-sub').addEventListener('click',function(e){var b=e.target.closest('[data-sub]');if(!b)return;var k=b.getAttribute('data-sub');ctlMarca(k);try{history.replaceState(null,'','#'+k);}catch(x){}var h=$('#ctl-'+k);if(h)h.scrollIntoView({behavior:'smooth',block:'start'});});
 /* sumário das Pautas e das Monocráticas: leva à seção e marca a atual */
@@ -6489,7 +6497,7 @@ document.addEventListener('visibilitychange',function(){if(!document.hidden&&U.e
 
 
 /* ===== Barra de seções oculta por padrão: o botão do cabeçalho abre e fecha ===== */
-var NXT={inicio:'Mural',pauta:'Controle',mono:'Controle · Monocráticas minutadas',ctrl:'Monitoramento',cmt:'Gabinete',triagem:'Triagem',caput:'Caput'};
+var NXT={inicio:'Mural',pauta:'Controle de pauta',mono:'Controle de decisões',ctrl:'Monitoramento',cmt:'Gabinete',triagem:'Triagem',caput:'Caput'};
 function nxNav(abrir){var h=document.querySelector('#app header.nx'),b=$('#nx-nav');if(!h||!b)return;
   var on=abrir==null?!h.classList.contains('navab'):!!abrir;
   h.classList.toggle('navab',on);b.setAttribute('aria-expanded',String(on));

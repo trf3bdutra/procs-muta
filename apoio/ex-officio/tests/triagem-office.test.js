@@ -180,7 +180,7 @@ test('0.82 · Monocráticas é a 1ª subaba do 01 Controle, separada das pautas;
   assert.match(h, /<button type="button" data-vw="mono" class="sub-ex-mono"[^']*'\+\(S\.fonte==='mono'\)/);
   assert.match(h, /<b class="sub-ex-g sub-ex-sep">Pautas ativas<\/b>/);
   assert.match(h, /function nxSubAlvo\(v\)\{return \(v==='pauta'\|\|v==='inicio'\|\|v==='mono'\)\?'ses-tabs'/);
-  assert.match(h, /01 \/ Controle · Monocráticas minutadas/);
+  assert.match(h, /01 \/ Controle · Decisões monocráticas/); assert.match(h, /Controle <em class="trm-em">de decisões\.<\/em>/);
 });
 
 test('0.82 · Ex Officio na raiz do site (sem /office nos endereços); /office/ e /exofficio/ seguem abrindo e o endereço vira a raiz', () => {
@@ -200,6 +200,19 @@ test('0.82 · Triagem montada na página do Ex Officio, sem iframe (quadro só c
   assert.match(h, /function triAbrir\(sub\)\{if\(typeof TRIM!=='undefined'&&TRIM\.abrir\(sub\)\)return;triAbrirIframe\(sub\);\}/);
   assert.match(h, /modo==='quadro'\|\|\(modo!=='montada'&&!\(typeof U!=='undefined'&&U\.gestor\)\)/);
   assert.match(h, /data-tri="mono">Fila monocrática</);
-  assert.match(h, />Monocráticas minutadas <i class="bdg" id="c-mono2"/);
+  assert.match(h, />Controle de decisões <i class="bdg" id="c-mono2"/);
   assert.match(ler('cognitio/index.html'), /mono:'Fila monocrática'\}/);
+});
+
+test('0.82 · Urgências atuais × históricas (indicadores e selo só das atuais); Controle de pauta e Controle de decisões', () => {
+  const h = ler('apoio/ex-officio/index.html');
+  assert.match(h, /function utAtuais\(\)\{return \(UT\.dados\|\|\[\]\)\.filter\(function\(x\)\{return x\.urgNova!==false;\}\);\}/);
+  assert.match(h, /urgencias:utAtuais\(\)\.length\}/);
+  assert.match(h, /data-ut-h="1"[^>]*>Históricas/);
+  assert.match(h, /<h1 id="trb-t">Controle <em class="trb-em">de pauta\.<\/em><\/h1>/);
+  assert.ok(!h.includes('>Pauta <em class="trb-em">de julgamento.</em>'));
+});
+
+test('0.82 · as listas de subabas ficam no balão desde o carregamento (não aparecem soltas na página)', () => {
+  assert.match(ler('apoio/ex-officio/index.html'), /\['ses-tabs','mon-sub'\]\.forEach\(function\(id\)\{var e=document\.getElementById\(id\);if\(e&&inn&&e\.parentNode!==inn\)\{inn\.appendChild\(e\);e\.hidden=true;\}\}\);/);
 });
