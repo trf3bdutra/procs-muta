@@ -92,6 +92,8 @@ async function ghFetch(url, init = {}) {
   const buf = Buffer.from(await r.arrayBuffer()), tipo = r.headers.get('content-type') || '';
   if (cotaLer(r, buf.toString('utf8', 0, 400), q)) return cotaErro(c, q);
   cotaRegistrar(r, q);
+  /* diagnóstico temporário (11/12/2026): cada chamada que gasta cota, com o que resta, para achar quem consome a cota */
+  if (r.status !== 304) console.log('[github-uso] ' + q + ' resta=' + r.headers.get('x-ratelimit-remaining') + ' ' + metodo + ' ' + r.status + ' ' + String(url).replace('https://api.github.com/repos/', '').split('?')[0].slice(0, 120));
   if (!le) etagLimpar();
   else if (r.ok && r.headers.get('etag')) etagGuardar(k, { etag: r.headers.get('etag'), buf, tipo });
   return { status: r.status, ok: r.ok, tipo, buf };
