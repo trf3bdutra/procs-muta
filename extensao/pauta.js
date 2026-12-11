@@ -14,12 +14,13 @@
   var dg = function (s) { return S(s).replace(/\D/g, ''); };
   var br = function (d) { var m = /^(\d{4})-(\d{2})-(\d{2})/.exec(S(d)); return m ? m[3] + '/' + m[2] + '/' + m[1] : S(d); };
   var hoje = function () { return new Date(Date.now() - 4 * 3600e3).toISOString().slice(0, 10); };
-  var P = { cal: null, data: '', doc: null, ped: null, pedPauta: null, pedErro: false, erro: '', lendo: false, f: 'todos', tipoProcSol: '', aba: 'itens', solFiltro: 'todas', solTipo: 'todas', qItens:'', qSol:'', qSo:'', soModal:'todas', soEstado:'todas', soSessao:'todas', modalidade:'todas', filtros:{}, aberto: false, seq: 0 };
+  var P = { cal: null, data: '', doc: null, ped: null, pedPauta: null, pedErro: false, erro: '', lendo: false, f: 'todos', tipoProcSol: '', aba: 'sol', solFiltro: 'todas', solTipo: 'todas', qItens:'', qSol:'', qSo:'', soModal:'todas', soEstado:'todas', soSessao:'todas', modalidade:'todas', filtros:{}, aberto: false, seq: 0 };
 
   var solEditor=null,solCnj='',solEditOpen=false;
   function GB() { return window.MutaGabinete || {}; }
   function app() { return $('pauta-app'); }
-  function visivel() { var p = $('panel-pauta'); return !!(p && !p.hidden); }
+  /* 0.83.1: Solicitações e Sustentações ficam no Monitoramento › Pautas (#pauta-app em #panel-mon, abaixo da ronda das pautas); a lista da sessão é o Controle de pauta do site */
+  function visivel() { var p = $('panel-mon'); return !!(p && !p.hidden && p.dataset.mon === 'pautas'); }
 
   /* ---------- leitura ---------- */
   function ler() {
@@ -214,7 +215,8 @@
     return h+(!L.length&&!P.pedErro?'<p class="muted">Nenhum pedido recebido.</p>':'')+'</section>';
   }
   function abasPauta(){
-    return '<div class="seg pmodos gx-modos" role="tablist" aria-label="Áreas da pauta">'+[['itens','Sessão'],['sol','Solicitações'],['so','Sustentações']].map(function(x){return '<button type="button" role="tab" data-pa="aba:'+x[0]+'" aria-selected="'+(P.aba===x[0])+'">'+x[1]+'</button>';}).join('')+'</div>';
+    if(P.aba==='itens')P.aba='sol';
+    return '<div class="mo-pa-h"><span class="rd-eb">Solicitações e sustentações</span><a href="'+esc(((window.Muta&&Muta.SITE)||'https://gabinete-cmt.com')+'/#controle')+'" target="_blank" rel="noopener">Controle de pauta ↗</a></div><div class="seg pmodos gx-modos" role="tablist" aria-label="Pauta">'+[['sol','Solicitações'],['so','Sustentações']].map(function(x){return '<button type="button" role="tab" data-pa="aba:'+x[0]+'" aria-selected="'+(P.aba===x[0])+'">'+x[1]+'</button>';}).join('')+'</div>';
   }
   function pintar() {
     var c = app(); if (!c || !visivel()) return;

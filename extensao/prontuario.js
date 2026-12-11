@@ -178,6 +178,8 @@ function abrirAba(i,escolha){
     if(!u||u.estado!=='on'||(NOMES[i]!=='del'&&!(u.gestor||u.perfil==='desembargador'||(NOMES[i]==='dil'&&window.MutaPerfil&&MutaPerfil.simples()))))return;
   }
   if(NOMES[i]==='mon'&&!(window.MutaPerfil&&MutaPerfil.monitor()))return;
+  /* 0.82.17: o botão Pauta abre o Controle de pauta do site (gabinete-cmt.com/#controle); Solicitações e Sustentações ficam no Monitoramento */
+  if(NOMES[i]==='pauta'){var up=((window.Muta&&Muta.SITE)||'https://gabinete-cmt.com')+'/#controle';try{if(window.chrome&&chrome.tabs&&chrome.tabs.create){chrome.tabs.create({url:up});return;}}catch(e){}window.open(up,'_blank','noopener');return;}
   selectTab(mainTabs,i);var n=NOMES[i];
   var repTabs=$('hero-rep-header-tabs'),repOn=n==='ementario'||n==='par'||n==='modelos';
   if(repTabs){repTabs.hidden=!repOn;repTabs.querySelectorAll('[data-emd]').forEach(function(b){b.setAttribute('aria-selected',String(repOn&&b.dataset.emd===n));});if(repOn&&window.MutaFontes&&window.MutaFontes.pintarTabs)window.MutaFontes.pintarTabs();}
