@@ -616,9 +616,9 @@ test('extensão 0.44: Ler/Reler sempre a íntegra; documentos do Roteiro em Auto
   assert.match(r, /var DOC_RT = \{/); assert.match(r, /data-aba="Autos" title="Editar em Autos › Peças e documentos"/);
 });
 
-test('extensão 0.45: Comparar só com modelos, precedentes, texto colado e 28,86%; minuta-matriz na Conformidade; Corretor com subabas e Cortex fora da navegação', () => {
+test('extensão 0.45: Comparar só com modelos, precedentes, texto colado e 28,86%; minuta-matriz na Conformidade; Corretor com subabas; Cortex desativado em 11/12/2026', () => {
   const c = read('extensao/comparar.js'), h = read('extensao/painel.html'), g = read('extensao/gerador.js');
-  assert.match(c, /var FORA_CMP = \{ matriz: 1, lote: 1, tri: 1, par: 1 \};/); assert.match(c,/f\[0\] !== 'm2886'/); assert.match(c, /function estruturaConformidade\(aoBaixar\)/);
+  assert.match(c, /var FORA_CMP = \{ matriz: 1, tri: 1, par: 1 \};/); assert.doesNotMatch(c, /MutaLote|\['lote', 'Cortex'\]/); assert.match(c,/f\[0\] !== 'm2886'/); assert.match(c, /function estruturaConformidade\(aoBaixar\)/);
   /* 0.78: a minuta-matriz parágrafo a parágrafo saiu da Conformidade (falsos erros); fica o atalho para os precedentes */
   assert.match(read('extensao/conformidade.js'), /window\.MutaComparar\.abrirPrecedentes\(\)/);
   assert.doesNotMatch(h, /data-mm="lote"|id="panel-lote"|id="lote-app"/);
@@ -626,9 +626,8 @@ test('extensão 0.45: Comparar só com modelos, precedentes, texto colado e 28,8
   assert.match(h, /id="cmp-app"/); assert.match(c,/hero-v53-review-actions/);
   assert.match(h, /id="min-conf"/); assert.doesNotMatch(h,/data-mm="(?:cmp|conf)"/);
   assert.match(g, /m === 'ger' \|\| m === 'conf' \|\| m === 'dir' \? m : 'cmp'/);
-  const lote = read('extensao/lote.js');
-  assert.equal((lote.match(/if \(caixa\) caixa\.addEventListener\(/g) || []).length, 3);
-  assert.match(lote, /minutasDoProcesso: minutasDoProcesso/);
+  /* o motor segue exportando o cabeçalho do PJe para o Comparar */
+  assert.match(read('extensao/conformidade-motor.js'), /cabecalhoPje: cabecalhoPje/);
 });
 
 test('extensão 0.46: 2ª seta do cartão com síntese, questões, mérito e encaminhamento (fora do Roteiro e da aba Processo)', () => {
@@ -713,16 +712,6 @@ test('extensão 0.50: 2ª seta sem duplicados; situação calculada pelas sinali
   assert.match(g, /function derivados\(\)/); assert.match(g, /function hipotese932\(\)/); assert.match(g, /data-autog="desfazer"/); assert.match(g, /function situacaoSync\(\)/);
   assert.match(a, /function derivAutos\(\)/); assert.match(a, /alvo: 'triagem\.Alegações'/); assert.match(a, /alvo: 'triagem\.Síntese Processual'/);
   assert.match(c, /matriz: function \(\) \{ try \{ return C\.dados \? matrizDoProcesso\(\) : null;/);
-});
-
-test('extensão 0.51: Cortex com o PJe aberto — referência na versão final, versões, confronto por seção, veredito, PJe conferido e tag nos cartões', () => {
-  const l = read('extensao/lote.js'), c = read('extensao/conteudo-pje.js');
-  assert.match(l, /function refPadrao\(\)/); assert.match(l, /a\.it\.final && a\.it\.final\.versao/); assert.match(l, /&versoes=1/); assert.match(l, /&versao=/);
-  assert.match(l, /function confrontar\(\)/); assert.match(l, /function qualVersao\(ed, ref\)/); assert.match(l, /acao: 'minuta-pje'/);
-  assert.match(l, /'muta-collectio-conf'/); assert.match(l, /function autoAba\(\)/); assert.match(l, /window\.MutaGerador\.modo\('lote'\)/);
-  assert.match(l, /\[\['cmp', 'Editor × Cortex'/); assert.match(l, /function confVersao\(m\)/);
-  assert.match(c, /function colTag\(k, r, texto\)/); assert.match(c, /'= Cortex' : '≠ Cortex'/);
-  assert.match(read('extensao/conformidade-motor.js'), /cabecalhoPje: cabecalhoPje/); assert.match(read('extensao/conformidade.js'), /contexto: function \(\)/);
 });
 
 test('tipo de ato sugerido dentro da opção, sem seleção automática',()=>{

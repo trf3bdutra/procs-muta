@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Coleções do Cortex ligadas à triagem do Caput.
+"""Coleções ligadas à triagem do Caput.
 
 1. Avulsos = escaninhos personalizáveis. Os escaninhos antigos (acervo/triagem/escaninhos.json) viram lotes
    tipo 'avulso' (acervo/lotes/esc-<id>.json), com título, subtítulo, cor e bilhete. Depois da migração o arquivo
@@ -60,7 +60,7 @@ def lote_novo(id_, tipo, titulo, **extra):
     d = {'schema': 'gabcmt.lote', 'versao': 1, 'tipo': tipo, 'origem': extra.pop('origem', 'caput'), 'id': id_, 'titulo': titulo,
          'descricao': extra.pop('descricao', ''), 'sessoes': extra.pop('sessoes', []), 'filtro': {}, 'criado_por': 'colecoes',
          'atualizado_em': HOJE, 'colunas': [], 'grupos': [], 'grupo_outros': {'rotulo': 'A triar', 'cor': '#9aa0a8'},
-         'minutas': 'acervo/minutas/' + id_ + '/<processo>.json', 'itens': []}
+         'itens': []}
     d.update(extra)
     return d
 
@@ -98,7 +98,7 @@ if ESC.get('escaninhos') and not ESC.get('migrado'):
         sincroniza(L, e.get('processos') or [])
         grava(p, L); ids.append(id_)
     grava(ESC_P, {'schema': ESC.get('schema', 'gabcmt.escaninhos'), 'versao': 2, 'atualizadoEm': AGORA,
-                  'migrado': 'acervo/lotes (coleção Avulsos do Cortex)', 'lotes': ids, 'escaninhos': []})
+                  'migrado': 'acervo/lotes (coleção Avulsos)', 'lotes': ids, 'escaninhos': []})
 
 # 2. seleção prévia por sessão futura
 CAL = (ler(R / 'acervo/sessoes/calendario.json', {}) or {}).get('sessoes', [])

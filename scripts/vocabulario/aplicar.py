@@ -83,7 +83,7 @@ grava(pm, m1, m0)
 # 5. módulo VOC nas páginas e na extensão
 mod = (R / 'padrao/vocabulario.js').read_text(encoding='utf-8')
 tag = '<!-- voc:inicio --><script>\n' + mod + '</script><!-- voc:fim -->\n'
-for rel in ['apoio/ex-officio/index.html', 'apoio/ex-officio/lotes/index.html', 'caput/triagem/index.html', 'caput/motor/index.html']:
+for rel in ['apoio/ex-officio/index.html', 'caput/triagem/index.html', 'caput/motor/index.html']:
     p = R / rel; t0 = p.read_text(encoding='utf-8')
     if '<!-- voc:inicio -->' in t0:
         t = re.sub(r'<!-- voc:inicio -->.*?<!-- voc:fim -->\n', lambda m: tag, t0, count=1, flags=re.S)

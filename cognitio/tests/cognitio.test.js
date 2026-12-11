@@ -291,7 +291,7 @@ test('Monocráticas separa os controles do prontuário e discrimina os destinos 
  assert.ok(resumo.includes('class="cog-mono-summary"'));
  assert.ok(resumo.includes('total_outros_destinos'));
  assert.ok(resumo.includes('fora da fila/colegiado'));
- assert.ok(w.includes(`cogLoteBar()+'</div>'+(k==='mono'?cogMonoProntuarioResumo():'')+'<div class="cog-list-header-actions">`));
+ assert.ok(w.includes(`cogLoteBar()+'</div>'+(k==='mono'?cogMonoProntuarioResumo()+cogTriarQuadro()+cogMonoQuadros():'')+'<div class="cog-list-header-actions">`));
  assert.ok(html.includes('.cog-mono-summary{display:grid;grid-template-columns:minmax(0,1fr) auto'));
  assert.ok(w.includes('acervo processual de '),'a data do acervo deve ser distinguida da data da matriz');
 });
@@ -378,3 +378,25 @@ test('indicadores da triagem acompanham a subaba e os filtros da lista (Triados 
  const out=f('triagem',[{st:'A triar'},{st:'Triado'},{st:'Triado'}],'',visiveis);
  assert.match(out,/\[A triar:0\]/);assert.match(out,/\[Triados:2\]/);
 });
+
+test('Monocráticas traz da planilha a etapa, as exceções, as pendências no PJe, o lote PJe e o painel',()=>{
+ const lote=JSON.parse(fs.readFileSync(path.join(__dirname,'../../acervo/lotes/monocraticas-planilha.json'),'utf8'));
+ assert.ok(lote.itens.every(x=>x.etapa),'toda linha ativa tem a etapa operacional');
+ assert.ok(lote.itens.every(x=>x.inteiro_teor_extraido),'coluna vazia na planilha é completada pela ficha');
+ assert.equal([...lote.itens,...lote.fora_fila].filter(x=>x.excecao).length,lote.apoio.excecao);
+ assert.equal(lote.lote_pje.length,lote.apoio.lote_pje);
+ assert.ok(Array.isArray(lote.painel)&&lote.painel.length>10);
+ assert.ok(html.includes('function cogMonoFiltrosExtras(')&&html.includes("['tarefa','Tarefa no PJe'"));
+ assert.ok(html.includes('function cogMonoQuadros(')&&html.includes('function cogMonoChipsPlanilha('));
+});
+
+test('Mesa de triagem por tarefa: proposta pela ficha, planilha e etiquetas; decisão grava pelo acao',()=>{
+ const i=html.indexOf('function cogTriarProposta('),j=html.indexOf('function cogTriarQuadro(');
+ const f=new Function('COG_MONO_BY_ID','COG_MONO_LOTE','dg',html.slice(i,j)+';return cogTriarProposta;')(new Map(),{itens:[{processo:'1',certeza:'1 · Alta',proposta:'P'}],fora_fila:[]},x=>String(x));
+ assert.equal(f({d:'1',row:{Destino:'Monocrática'},etq:[]}).cert,'Alta');
+ assert.equal(f({d:'2',row:{Destino:'Sessão','O que falta sanar':'habilitar'},etq:[]}).t,'Pauta, depois de ato prévio');
+ assert.equal(f({d:'3',row:{},etq:['MONOCRÁTICA TERMINATIVA']}).t,'Monocrática (provável)');
+ assert.equal(f({d:'4',row:{},etq:[]}).t,'A triar');
+ assert.ok(html.includes("acao('Triagem da tarefa · '"));
+});
+

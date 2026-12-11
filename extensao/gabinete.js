@@ -2324,7 +2324,7 @@ function trazer() {
 }
 
 /* ---------- ligações ---------- */
-ses.ouvir(function () { if (modo === 'ficha') carregar(false); retomarFilas();if (window.MutaLote) window.MutaLote.sessao(); });
+ses.ouvir(function () { if (modo === 'ficha') carregar(false); retomarFilas(); });
 window.addEventListener('online',retomarFilas);
 document.addEventListener('muta:sigilo',function(){var f=filaAtual();if(f){recuperarFila(f);persistirFila(f);}});
 document.addEventListener('muta:autuacao',function(e){if(modo==='ficha'&&G.F&&e.detail&&Muta.chaveProcesso(e.detail.numero)===Muta.chaveProcesso(G.cnj))render();});

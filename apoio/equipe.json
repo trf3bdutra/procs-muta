@@ -1,7 +1,7 @@
 {
  "schema": "gabcmt.equipe",
  "versao": 1,
- "atualizadoEm": "2026-11-20T20:20:51.000Z",
+ "atualizadoEm": "2026-12-11T18:24:18.790Z",
  "registros": [
   {
    "id": "m-alexander",
@@ -52,7 +52,7 @@
    "cargo": "CJ2",
    "minuta": true,
    "correcao": true,
-   "auto": true,
+   "auto": false,
    "papel": "assessoria",
    "atribuicoes": [
     "Elaboração de minutas"
@@ -129,7 +129,7 @@
    "cargo": "FC4",
    "minuta": false,
    "correcao": false,
-   "auto": true,
+   "auto": false,
    "papel": "equipe",
    "atribuicoes": [],
    "escopos": [],
@@ -152,7 +152,7 @@
    "cargo": "",
    "minuta": true,
    "correcao": false,
-   "auto": true,
+   "auto": false,
    "papel": "equipe",
    "atribuicoes": [
     "Elaboração de minutas"
@@ -192,7 +192,7 @@
    "cargo": "",
    "minuta": true,
    "correcao": false,
-   "auto": true,
+   "auto": false,
    "papel": "equipe",
    "atribuicoes": [
     "Elaboração de minutas"
@@ -227,7 +227,7 @@
    "cargo": "",
    "minuta": true,
    "correcao": false,
-   "auto": true,
+   "auto": false,
    "papel": "equipe",
    "atribuicoes": [
     "Elaboração de minutas",
@@ -265,7 +265,7 @@
    "cargo": "",
    "minuta": true,
    "correcao": false,
-   "auto": true,
+   "auto": false,
    "papel": "equipe",
    "atribuicoes": [
     "Elaboração de minutas"
@@ -321,7 +321,7 @@
    "cargo": "",
    "minuta": true,
    "correcao": false,
-   "auto": true,
+   "auto": false,
    "papel": "equipe",
    "atribuicoes": [
     "Elaboração de minutas"
@@ -350,7 +350,7 @@
    "cargo": "",
    "minuta": true,
    "correcao": false,
-   "auto": true,
+   "auto": false,
    "papel": "equipe",
    "atribuicoes": [],
    "escopos": [],
@@ -374,7 +374,7 @@
    "cargo": "FC3",
    "minuta": true,
    "correcao": false,
-   "auto": true,
+   "auto": false,
    "papel": "equipe",
    "atribuicoes": [
     "Elaboração de minutas"
@@ -410,7 +410,7 @@
    "cargo": "FC4",
    "minuta": true,
    "correcao": false,
-   "auto": true,
+   "auto": false,
    "papel": "equipe",
    "atribuicoes": [],
    "escopos": [],

@@ -96,7 +96,7 @@ const vale = r => (r.producao || {}).Destino === 'Monocrática' || !!(r.triagem 
 module.exports = async (req, res, u) => {
   try {
     if (req.method === 'GET') {
-      const [A, { doc }] = await Promise.all([acervo(), FICHA.lerOpLeitura()]);
+      const [A, { doc }, urgAnt] = await Promise.all([acervo(), FICHA.lerOpLeitura(), require('./_urgbase').anteriores().catch(() => new Set())]);
       const registros = doc.registros || [];
       if (req.query.integracao) {
         const itens = registros.filter(r => (r.producao || {}).Destino === 'Monocrática')
@@ -107,7 +107,7 @@ module.exports = async (req, res, u) => {
         }).map(r => itemIntegracao(r, A.base[dg(r.processo)] || {}));
         return res.status(200).json({ mono: true, itens, retiradas, atualizadoEm: doc.atualizado_em || '' });
       }
-      const itens = registros.filter(vale).map(r => { const k = dg(r.processo); return Object.assign({}, A.base[k] || { cnj: r.processo, tarefa: 'fora do acervo' }, item(r), { noAcervo: !!A.base[k] }); });
+      const itens = registros.filter(vale).map(r => { const k = dg(r.processo); return Object.assign({}, A.base[k] || { cnj: r.processo, tarefa: 'fora do acervo' }, item(r), { noAcervo: !!A.base[k], urgNova: !urgAnt.has(k) }); });
       const tem = {}; itens.forEach(i => { if (i.ctl.urgTipo) tem[dg(i.cnj)] = 1; });
       return res.status(200).json({ mono: true, itens, sugestoes: A.sug.filter(b => !tem[dg(b.cnj)]), previa: [], atualizadoEm: doc.atualizado_em || '' });
     }
@@ -135,7 +135,13 @@ module.exports = async (req, res, u) => {
 /* grava o registro de monocrática/urgência; gestorOk: pode designar */
 async function gravarMono(cnj, campos, u, gestorOk) {
     const C = Object.assign({}, campos || {});
-    if (!gestorOk) GESTOR.forEach(k => delete C[k]);
+    /* 0.81 · registro da minuta feita (Monocráticas = controle de produtividade): vincula ao processo triado para monocrática
+       ou, se o destino era outro, move o processo para monocrática e guarda o destino anterior; quem registra é o minutante,
+       salvo designação do gestor */
+    const regMin = !!C.registroMinuta; delete C.registroMinuta;
+    if (regMin) { C.mono = true; if (!C.dataMinuta) C.dataMinuta = new Date(Date.now() - 4 * 3600e3).toISOString().slice(0, 10); if (!gestorOk || !C.servidor) C.servidor = C.servidor && gestorOk ? C.servidor : u; }
+    if (!gestorOk) GESTOR.forEach(k => { if (!(regMin && k === 'servidor')) delete C[k]; });
+    let antesDestino = '';
     /* campos do cartão → ficha (mesmo mapa da pauta); destino e observação da monocrática; urgência retirada limpa o grupo inteiro */
     const baseMud = FICHA.doCartao(C, C.cartao);
     if ('obs' in C) (baseMud.controles = baseMud.controles || {})['Monocrática - Observação'] = String(C.obs || '');
@@ -144,7 +150,9 @@ async function gravarMono(cnj, campos, u, gestorOk) {
     /* O patch é calculado sobre a ficha mais recente: retirar a monocrática restaura o destino anterior,
        e a exclusão de uma urgência não apaga uma destinação de Sessão. */
     const mud = atual => {
-      const M = JSON.parse(JSON.stringify(baseMud));
+      const M = JSON.parse(JSON.stringify(baseMud)); antesDestino = (atual.producao || {}).Destino || '';
+      if (regMin && (atual.producao || {}).SERVIDOR && !gestorOk) delete (M.producao || {}).SERVIDOR; /* não troca o minutante já designado */
+      if (regMin && antesDestino !== 'Monocrática') (M.controles = M.controles || {})['Monocrática - Origem da indicação'] = 'Registro de minuta';
       if ('mono' in C) {
         const destino = (atual.producao || {}).Destino || '';
         if (C.mono === true || /^(1|true|sim)$/i.test(String(C.mono || ''))) {
@@ -167,7 +175,7 @@ async function gravarMono(cnj, campos, u, gestorOk) {
       if (mx) { c[EXTRA] = JSON.stringify(x); out.push('controles.Monocrática - ' + EXTRA); }
       if ('mono' in C) registrarRastro(r, C, out, antes, u, new Date().toISOString());
     }, u);
-    return { ok: true, item: item(r), semMudanca: !out.length, novaUrgencia: !!C.urgTipo && out.includes('triagem.Urgência'),
+    return { ok: true, item: item(r), semMudanca: !out.length, vinculo: regMin ? (antesDestino === 'Monocrática' ? 'triado' : 'movido') : '', destinoAntes: regMin ? antesDestino : '', novaUrgencia: !!C.urgTipo && out.includes('triagem.Urgência'),
       paraAssinatura: !!C.dataLiberacao && out.includes('producao.Data da Liberação') && item(r).mono && !item(r).assinado };
 }
 module.exports.gravarMono = gravarMono;

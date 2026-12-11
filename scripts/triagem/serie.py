@@ -20,7 +20,7 @@ base = json.loads((R / 'acervo/lotes/adp-serie-perdimento.json').read_text(encod
 L = json.loads(p.read_text(encoding='utf-8')) if p.exists() else {
     'schema': 'gabcmt.lote', 'versao': 1, 'tipo': 'triagem', 'tarefa': 'Analisar tipo de decisão a proferir', 'origem': 'Triagem · séries entre lotes',
     'id': lid, 'sessoes': [], 'filtro': {}, 'criado_por': 'Bruno', 'colunas': base.get('colunas', []), 'grupo_outros': {'rotulo': 'A triar', 'cor': '#9aa0a8'},
-    'minutas': 'acervo/minutas/' + lid + '/<processo>.json', 'itens': []}
+    'itens': []}
 L['titulo'] = spec['titulo']; L['descricao'] = spec.get('descricao', L.get('descricao', ''))
 L['grupos'] = spec['grupos']; L['atualizado_em'] = HOJE
 fontes = {}

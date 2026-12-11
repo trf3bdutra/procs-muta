@@ -91,7 +91,7 @@ test('coleções: banco reserva (seleção prévia sem sessão) agrupado pela tr
   assert.match(roda(T), /nada a mudar/, 'segunda rodada não muda nada');
 });
 
-test('coleções: Caput, Cortex, alimentar e fluxo usam a mesma fonte', () => {
+test('coleções: Caput, Cognitio, alimentar e fluxo usam a mesma fonte', () => {
   const tri = read('caput/triagem/index.html');
   assert.ok(tri.includes("const ESC_IDX = 'acervo/lotes/colecoes.json'"), 'Caput lê o índice das coleções');
   /* o escaninho vira lote avulso em scripts/lotes/colecoes.py (fonte única), não mais no próprio Caput */
@@ -102,9 +102,8 @@ test('coleções: Caput, Cortex, alimentar e fluxo usam a mesma fonte', () => {
   assert.ok(api.includes("if (l.tipo === 'selecao') return 'selecao'"));
   assert.ok(api.includes("selecao:lotes.filter(l=>l.tipo==='selecao'&&!l.arquivado)"));
   assert.ok(api.includes("dados.schema !== 'gabcmt.lote'"), 'colecoes.json não aparece como lote');
-  const pg = read('apoio/ex-officio/lotes/index.html');
-  /* Triagem (tarefas, séries e escaninhos) e Seleção prévia foram integradas à aba de triagem do Caput: o Cortex só avisa */
-  assert.ok(pg.includes('Seleção prévia') && /lotes das tarefas, séries e escaninhos/.test(pg));
+  /* Triagem (tarefas, séries e escaninhos) e Seleção prévia ficam na aba de triagem do Caput e do Cognitio (o Cortex saiu em 11/12/2026) */
+  assert.ok(read('cognitio/index.html').includes('window.CaputColecoes'), 'o Cognitio desenha as coleções');
   const al = read('scripts/lotes/alimentar.py');
   assert.ok(al.includes("L.get('arquivado')") && al.includes('sorted(todos, key=prioridade)'));
   const wf = read('.github/workflows/lotes-alimentar.yml');

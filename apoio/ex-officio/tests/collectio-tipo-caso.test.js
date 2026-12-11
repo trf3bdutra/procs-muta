@@ -11,15 +11,6 @@ const { execFileSync } = require('child_process');
 const raiz = path.join(__dirname, '..', '..', '..');
 const ler = p => fs.readFileSync(path.join(raiz, p), 'utf8');
 
-test('Collectio mostra assunto do PJe, assunto detalhado e tipo de caso, sem subassunto', () => {
-  const h = ler('apoio/ex-officio/lotes/index.html');
-  assert.ok(h.includes("'Assunto (PJe)':esc(it.assunto)"));
-  assert.ok(h.includes("'Assunto detalhado':esc(it.assunto_detalhado)"));
-  assert.ok(h.includes("'Tipo de caso':SEG(it.tipo_caso)"));
-  assert.ok(!/Subassunto/.test(h), 'rótulo "Subassunto" ainda aparece no Collectio');
-  assert.ok(!/it\.subassunto/.test(h), 'o Collectio ainda lê it.subassunto');
-});
-
 test('API do lote grava assunto_detalhado e converte subassunto em tipo_caso', () => {
   const s = ler('apoio/ex-officio/api/_lote.js');
   const txt = s.match(/const TXT = \[([^\]]+)\]/)[1];
