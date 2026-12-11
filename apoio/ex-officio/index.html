@@ -144,6 +144,8 @@ main{max-width:1320px;margin:0 auto;padding:18px 22px 60px}
 .sub-ex>:last-child{border-bottom:0}.sub-ex .sub-ex-g{display:block;padding:8px 14px 3px;font:700 9px/1 'JetBrains Mono',monospace;letter-spacing:.14em;text-transform:uppercase;color:#a57829}.sub-ex .sub-ex-mais{color:#235a55;text-decoration:underline}
 #v-pauta.ctl[data-ctl=geral] :is(#ctl-urgencias,#ctl-metas),#v-pauta.ctl[data-ctl=geral] #ctl-sub [data-sub=urgencias],#v-pauta.ctl[data-ctl=geral] #ctl-sub [data-sub=metas]{display:none!important}
 #v-pauta.ctl[data-ctl=urgencias] :is(#ctl-metas,#ctl-sobr,#ctl-sens,#ctl-sub),#v-pauta.ctl[data-ctl=metas] :is(#ctl-urgencias,#ctl-sobr,#ctl-sens,#ctl-sub){display:none!important}
+/* cada página do Monitoramento mostra só o corpo da própria seção (o corpo fica fora do .ctl-sec do título) */
+#v-pauta.ctl[data-ctl=geral] :is(#urgencias,#metas),#v-pauta.ctl[data-ctl=urgencias] :is(#metas,#sobr,#sens),#v-pauta.ctl[data-ctl=metas] :is(#urgencias,#sobr,#sens){display:none!important}
 .sub-ex small{font:inherit;letter-spacing:.04em;color:inherit;opacity:.8}
 #urgencias .ut-vis{margin:0 0 12px}#urgencias .ut-vis b{font-family:'JetBrains Mono',monospace;font-weight:500;margin-left:4px}#urgencias .ut-nota{margin:0 0 12px;max-width:760px;font-size:13px;color:#5d6b72}
 .sub-ex .sub-ex-mono{border-bottom:2px solid #d8d3c6!important}.sub-ex .sub-ex-sep{padding-top:10px}html[data-theme=dark] .sub-ex .sub-ex-mono{border-bottom-color:#1e3747!important}

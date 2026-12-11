@@ -246,3 +246,9 @@ test('0.82 · Triagem no desenho aberto do Ex Officio (sem caixas umas dentro da
   assert.match(c, /html\.cog-embed \.at-h em\{font-family:Georgia/);
   assert.match(c, /esc\(p\[0\]\)\+' <em>'\+esc\(p\.slice\(1\)\.join\(' '\)\)\+'\.<\/em>'/);
 });
+
+test('Monitoramento: Urgências (Atuais | Históricas) só na própria página; Metas e a página geral sem o corpo das urgências', () => {
+  const fs = require('fs'), path = require('path'), assert = require('assert');
+  const h = fs.readFileSync(path.join(__dirname, '..', 'index.html'), 'utf8');
+  assert.match(h, /#v-pauta\.ctl\[data-ctl=geral\] :is\(#urgencias,#metas\),#v-pauta\.ctl\[data-ctl=urgencias\] :is\(#metas,#sobr,#sens\),#v-pauta\.ctl\[data-ctl=metas\] :is\(#urgencias,#sobr,#sens\)\{display:none!important\}/);
+});
