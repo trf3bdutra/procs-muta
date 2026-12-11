@@ -6,7 +6,7 @@
   "arquivo": "acervo/fonte.json",
   "chave": "processo"
  },
- "atualizado_em": "2026-12-11T18:35:29.295Z",
+ "atualizado_em": "2026-12-11T18:38:16.223Z",
  "registros": [
   {
    "processo": "0000008-23.2025.4.03.6000",
@@ -333562,18 +333562,33 @@
   {
    "processo": "5007018-67.2024.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-01T05:15:43.857Z",
+    "atualizado_em": "2026-12-11T18:38:16.222Z",
     "Autos - Inteiro teor": "Peça essencial sem texto",
     "Autos - Peças essenciais sem texto": "404532831 (Procuração/substabelecimento sem reserva de poderes)",
     "Autos - Extraído em": "2026-11-21",
-    "Autos - Total": "44"
+    "Autos - Total": "44",
+    "Sentença - ID": "404532860",
+    "Sentença - Data": "2026-06-25",
+    "Origem - Juízo": "2ª Vara Federal de Campo Grande Rua Delegado",
+    "Origem - Valor da causa": "R$ 1.000,00",
+    "Contrarrazões - Situação": "apresentadas",
+    "Outras peças": [
+     {
+      "tipo": "Memoriais — P memoriais 3480750654",
+      "ids": "414621695"
+     }
+    ]
    },
    "triagem": {
     "Mídias": "Não se aplica",
     "Intercorrências": "",
     "O que falta sanar": "[VALIDAR] vínculo com o SINDSPREV/RJ: se a União alegou a ação coletiva 0023278-37.1995, o caso é do grupo 4",
     "Tema": "1 · Limitação territorial afastada",
-    "Status da triagem": "Triado"
+    "Status da triagem": "Triado",
+    "ID do Parecer MPF": "404532846",
+    "MPF - Data": "2025-02-04",
+    "ID da Procuração": "404532836",
+    "Tipo de Julgamento": "Apelação"
    },
    "producao": {
     "SERVIDOR": "Bruno",
