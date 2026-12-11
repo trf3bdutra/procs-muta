@@ -6,7 +6,7 @@
   "arquivo": "acervo/fonte.json",
   "chave": "processo"
  },
- "atualizado_em": "2026-12-11T22:52:15.808Z",
+ "atualizado_em": "2026-12-11T22:52:26.788Z",
  "registros": [
   {
    "processo": "0000011-75.2025.4.03.6000",
@@ -93161,7 +93161,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-27T19:26:41.414Z",
+    "atualizado_em": "2026-12-11T22:52:26.788Z",
     "Sentença - Data": "28/06/2023",
     "Autos - Inteiro teor": "Peça essencial sem texto",
     "Autos - Peças essenciais sem texto": "282149915 (Outros Documentos)",
@@ -93234,7 +93234,7 @@
    "producao": {
     "Destino": "Sessão",
     "SERVIDOR": "Maria Eduarda",
-    "MINUTADO": "",
+    "MINUTADO": "2026-12-09",
     "Refinado": "",
     "CORRETOR": "Bruno",
     "CORRIGIDO": "",
@@ -93285,7 +93285,8 @@
       "resultado": ""
      }
     ]
-   }
+   },
+   "controles": {}
   },
   {
    "processo": "5000303-40.2024.4.03.9999",
