@@ -222,3 +222,9 @@ test('0.82 · leitura que falha sem cópia guardada deixa a página limpa (sem n
   assert.match(h, /function falhaLimpa\(e,k\)\{if\(e\.status!==401\)\{try\{if\(k==='mono'\)aplicarMono\(\{itens:\[\]\}\);else aplicarPauta\(\{itens:\[\],previa:\[\]\}\);render\(\);\}catch\(x\)\{\}\}falha\(e\);\}/);
   assert.match(h, /falhaLimpa\(e,'mono'\)/); assert.match(h, /falhaLimpa\(e,'pauta'\)/);
 });
+
+test('0.82 · o # do endereço troca a página (voltar/avançar, link colado), só para nomes de página conhecidos', () => {
+  const h = ler('apoio/ex-officio/index.html');
+  assert.match(h, /function rotaHash\(\)\{return /); assert.match(h, /vista\(rotaHash\(\)\)/);
+  assert.match(h, /if\(!U\.eu\|\|!\/\^#\(cmt\|triagem\|caput\|pauta\|controle\|urgencias/);
+});
