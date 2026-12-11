@@ -3,7 +3,7 @@
  "versao": 1,
  "nome": "15/12/2026",
  "date": "2026-12-15",
- "atualizadoEm": "2026-12-11T23:12:38.686Z",
+ "atualizadoEm": "2026-12-11T23:12:50.293Z",
  "itens": [
   {
    "cnj": "5007018-67.2024.4.03.6000",
@@ -9049,7 +9049,7 @@
    "obs": "",
    "ctl": {
     "editadoPor": "Bruno",
-    "editadoEm": "2026-11-23T21:05:04.822Z",
+    "editadoEm": "2026-12-11T23:12:50.293Z",
     "historicoDesignacoes": [
      {
       "em": "2026-11-23T21:05:04.822Z",
@@ -9110,7 +9110,9 @@
      "id": "1512-1s",
      "item": 169,
      "autos": 0
-    }
+    },
+    "intercor": "Retirado de pauta, conforme o Controle de Pauta",
+    "intercorTipo": "Retirado de pauta"
    }
   },
   {

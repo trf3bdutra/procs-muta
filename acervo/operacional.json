@@ -6,7 +6,7 @@
   "arquivo": "acervo/fonte.json",
   "chave": "processo"
  },
- "atualizado_em": "2026-12-11T23:12:40.600Z",
+ "atualizado_em": "2026-12-11T23:12:51.587Z",
  "registros": [
   {
    "processo": "0000011-75.2025.4.03.6000",
@@ -397199,7 +397199,7 @@
   {
    "processo": "5033088-11.2026.4.03.0000",
    "origem": {
-    "atualizado_em": "2026-11-27T02:48:31.665Z",
+    "atualizado_em": "2026-12-11T23:12:51.587Z",
     "Autos - Inteiro teor": "Peça essencial sem texto",
     "Autos - Peças essenciais sem texto": "409855682 (Procuração/substabelecimento com reserva de poderes)",
     "Autos - Extraído em": "2026-11-26",
@@ -397208,7 +397208,8 @@
    "triagem": {
     "O que falta sanar": "[VALIDAR] decisão agravada do 1º grau (ID e data)\n[VALIDAR] resposta do agravado\n[PRONTIDÃO] agravo interno do agravado (ID 409854279) sem contrarrazões nem certidão de decurso: conferir intimação (artigo 1.021, § 2º, do CPC) ou julgá-lo prejudicado com o mérito do agravo de instrumento",
     "Tema": "Agravo de instrumento · remoção de servidor (UFMS × UNIFESP)",
-    "Status da triagem": "Triado"
+    "Status da triagem": "Triado",
+    "Intercorrências": "Retirado de pauta, conforme o Controle de Pauta"
    },
    "producao": {
     "SERVIDOR": "Victor",
