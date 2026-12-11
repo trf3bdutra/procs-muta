@@ -6,7 +6,7 @@
   "arquivo": "acervo/fonte.json",
   "chave": "processo"
  },
- "atualizado_em": "2026-12-11T23:02:48.702Z",
+ "atualizado_em": "2026-12-11T23:02:58.849Z",
  "registros": [
   {
    "processo": "0000011-75.2025.4.03.6000",
@@ -217572,7 +217572,7 @@
     "Responsável": "",
     "Próxima ação": "Despacho de intimação para comprovar o preparo",
     "Observações": "",
-    "atualizado_em": "2026-11-27T19:26:41.496Z",
+    "atualizado_em": "2026-12-11T23:02:58.849Z",
     "Sentença - Data": "30/04/2024",
     "Autos - Inteiro teor": "Peça essencial sem texto",
     "Autos - Peças essenciais sem texto": "292041356 (Procuração/substabelecimento com reserva de poderes)",
@@ -217651,7 +217651,7 @@
    "producao": {
     "Destino": "Sessão",
     "SERVIDOR": "Maria Eduarda",
-    "MINUTADO": "",
+    "MINUTADO": "2026-12-02",
     "Refinado": "",
     "CORRETOR": "Bruno",
     "CORRIGIDO": "",
@@ -217702,7 +217702,8 @@
       "resultado": ""
      }
     ]
-   }
+   },
+   "controles": {}
   },
   {
    "processo": "5002455-59.2026.4.03.6000",
