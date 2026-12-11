@@ -6,7 +6,7 @@
   "arquivo": "acervo/fonte.json",
   "chave": "processo"
  },
- "atualizado_em": "2026-12-11T23:11:50.777Z",
+ "atualizado_em": "2026-12-11T23:12:00.210Z",
  "registros": [
   {
    "processo": "0000011-75.2025.4.03.6000",
@@ -421297,7 +421297,7 @@
   {
    "processo": "5469681-47.2026.4.03.9999",
    "origem": {
-    "atualizado_em": "2026-11-27T02:48:31.982Z",
+    "atualizado_em": "2026-12-11T23:12:00.210Z",
     "Autos - Inteiro teor": "Lacunas em peças secundárias",
     "Autos - Peças essenciais sem texto": "",
     "Autos - Extraído em": "2026-11-26",
@@ -421321,7 +421321,8 @@
     "Lote - Pendências": "[PRONTIDÃO] aguarda parecer da PRR: despacho de 24/11/2026 (ID 414321175) com intimação expedida em 25/11/2026; sem manifestação até 26/11/2026\n[PRONTIDÃO · conferir] o parecer não é obrigatório (sem hipótese do artigo 178 do CPC); para julgar em 15/12/2026, o Relator reconsidera a vista; do contrário, retirar de pauta\nApelação da autora (ID 407639834, 26/03/2025); intimações da sentença nos IDs 407639835 a 407639837\n[PRAZO] Parecer pendente: intimação da PRR expedida em 25/11/2026; ciência tácita em 07/12/2026 (10º dia em 05/12/2026, sábado); 30 dias úteis a partir de 09/12/2026 (08/12 é feriado), com a suspensão de 20/12/2026 a 20/01/2027 (artigo 220 do CPC): fim previsto em 23 ou 24/02/2027, conforme o expediente da quarta-feira de cinzas; sem manifestação do MPF até 26/11/2026",
     "Lote - Minuta": "sem minuta no lote",
     "Voto - Resultado": "Proposta: [VALIDAR] apelação da autora contra a improcedência (sentença de 04/03/2025, Bela Vista-MS) [VALIDAR: autos migrados do TJMS: peças sem tipo; conferir sentença e apelação no PJe; tempestividade: sentença de 04/03/2025]",
-    "Destino": "Sessão"
+    "Destino": "Sessão",
+    "MINUTADO": "2026-12-02"
    },
    "pauta": {
     "sessoes": [
@@ -421331,7 +421332,8 @@
       "resultado": ""
      }
     ]
-   }
+   },
+   "controles": {}
   },
   {
    "processo": "5478643-59.2026.4.03.9999",
