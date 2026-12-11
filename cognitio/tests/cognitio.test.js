@@ -291,9 +291,11 @@ test('Monocráticas separa os controles do prontuário e discrimina os destinos 
  assert.ok(resumo.includes('class="cog-mono-summary"'));
  assert.ok(resumo.includes('total_outros_destinos'));
  assert.ok(resumo.includes('fora da fila/colegiado'));
- assert.ok(w.includes(`cogLoteBar()+'</div>'+(k==='mono'?cogMonoProntuarioResumo()+cogTriarQuadro()+cogMonoQuadros():'')+'<div class="cog-list-header-actions">`));
+ /* 0.82: fonte da planilha e ferramentas da fila num bloco recolhível */
+ assert.ok(w.includes("cogLoteBar()+'</div>'+(k==='mono'?'<details class=\"cog-mono-ferr\" data-cog-mono-ferr'"));
+ assert.ok(w.includes("'+cogMonoProntuarioResumo()+cogTriarQuadro()+cogMonoQuadros()+'</details>':'')+'<div class=\"cog-list-header-actions\">"));
  assert.ok(html.includes('.cog-mono-summary{display:grid;grid-template-columns:minmax(0,1fr) auto'));
- assert.ok(w.includes('acervo processual de '),'a data do acervo deve ser distinguida da data da matriz');
+ assert.ok(w.includes("' · acervo de '"),'a data do acervo deve ser distinguida da data da matriz');
 });
 
 
