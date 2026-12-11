@@ -3,7 +3,7 @@
  "versao": 1,
  "nome": "15/12/2026",
  "date": "2026-12-15",
- "atualizadoEm": "2026-12-11T23:12:19.387Z",
+ "atualizadoEm": "2026-12-11T23:12:28.728Z",
  "itens": [
   {
    "cnj": "5007018-67.2024.4.03.6000",
@@ -8751,7 +8751,7 @@
    "criterioCorrecao": "regra · seção (correção)",
    "julgamento": "AgInt",
    "resultado": "",
-   "dataMinuta": "",
+   "dataMinuta": "2026-12-01",
    "dataCorrecao": "",
    "dataLiberacao": "",
    "obs": "",
@@ -8785,9 +8785,9 @@
      "item": 165,
      "autos": 0
     },
-    "editadoPor": "Planilha Google",
+    "editadoPor": "Bruno",
     "resJulg": "Proposta: agravo interno da UFMS (ID 274249232) contra a antecipação da tutela recursal (ID 273797065); a apelação do autor (ID 271133141) contra a improcedência está pendente; alternativas: julgar a apelação, com o agravo interno prejudicado, ou julgar só o agravo interno; há registros de inclusão em pauta em 19/11/2026, e os autos não indicam se a pauta abrange a apelação ‖ Paradigma do Relator: ApCiv 0001221-64.2025.4.03.6000 (acórdão do Relator, TRF-3, Turma Regional de MS, 09/06/2026); ApCiv 5001089-97.2017.4.03.6000 (acórdão do Relator, TRF-3, Turma Regional de MS, 28/09/2026)",
-    "editadoEm": "2026-12-01T05:15:53.135Z"
+    "editadoEm": "2026-12-11T23:12:28.728Z"
    }
   },
   {
