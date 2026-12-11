@@ -6,7 +6,7 @@
   "arquivo": "acervo/fonte.json",
   "chave": "processo"
  },
- "atualizado_em": "2026-12-11T19:23:13.000Z",
+ "atualizado_em": "2026-12-11T19:34:00.524Z",
  "registros": [
   {
    "processo": "0000011-75.2025.4.03.6000",
@@ -281576,7 +281576,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-11T14:47:42.937Z",
+    "atualizado_em": "2026-12-11T19:34:00.524Z",
     "Sentença - Data": "31/03/2026",
     "Autos - Inteiro teor": "Peça essencial sem texto",
     "Autos - Peças essenciais sem texto": "392708061 (Procuração/substabelecimento com reserva de poderes)",
@@ -281616,7 +281616,7 @@
     "Observação MPF": "",
     "Tema": "28,86% · cumprimento individual da ACP 0005019-15.1997.4.03.6000 · extinção por ilegitimidade · apelação do BACEN só sobre a gratuidade (arquétipo A5).",
     "COMPLEXIDADE": "",
-    "Tipo de Voto": "",
+    "Tipo de Voto": "Apelação · prejudicado · voto (matriz por tipo de julgamento)",
     "Prelim.": "Sem preliminares",
     "Descrição da Preliminar": "",
     "META": "",
@@ -281699,7 +281699,8 @@
       "resultado": ""
      }
     ]
-   }
+   },
+   "controles": {}
   },
   {
    "processo": "5006214-75.2019.4.03.6000",
