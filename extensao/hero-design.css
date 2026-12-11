@@ -753,7 +753,6 @@ html[data-tema=escuro] #ronda-app .rd-num .rd-sem b{color:#f2a397}
 html[data-tema=escuro] #ronda-app .rd-dif{border-left-color:#e6c27a}
 
 /* Versão simples (0.80.0, perfil.js): servidor e assessor */
-html[data-hero-simples] #tab-acervo{display:none!important}
 html[data-hero-simples] #cmp-app{display:none!important}
 html[data-hero-simples] .au-gv,html[data-hero-simples] .au-js,html[data-hero-simples] .au-g,html[data-hero-simples] .au-regravar,html[data-hero-simples] [data-au="docaba:ficha"],html[data-hero-simples] .hero-dados-matriz{display:none!important}
 html[data-hero-simples] body.hero-redesign-v53 #panel-min .hero-conf-dock{position:static!important;inset:auto!important;max-height:none!important;box-shadow:none!important;border-radius:8px!important}

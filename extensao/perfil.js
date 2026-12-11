@@ -2,7 +2,7 @@
    Quatro versões, pelo login do Ex Officio (api/login.js: gestor, desembargador, assessoria):
      desenvolvedor (gestor) · desembargador · assessor · servidor (os demais).
    Servidor e assessor usam a versão simples: no prontuário, Resumo, Autos e Triagem (sem Produção e Gerador);
-   na barra, Prontuário, Produção (o Corretor só com a Conformidade) e Pauta (sem Repertório); Diligências e Notificações ficam; nos Autos, sem escolher o que gravar: a leitura grava
+   na barra, Prontuário, Produção (o Corretor só com a Conformidade), Repertório e Pauta; Diligências e Notificações ficam; nos Autos, sem escolher o que gravar: a leitura grava
    sozinha no acervo (autos.js › gravarSozinho). Desembargador e desenvolvedor seguem com a versão completa.
    O desenvolvedor pode ver como outro perfil: localStorage "hero-ver-como" = servidor | assessor | desembargador. */
 (function () {
@@ -34,13 +34,12 @@
     if (n) h.dataset.heroPerfil = n; else delete h.dataset.heroPerfil;
     if (n === 'servidor' || n === 'assessor') h.dataset.heroSimples = '1'; else delete h.dataset.heroSimples;
     /* as abas da barra têm regras próprias de exibição: o estilo em linha com !important vence todas */
-    ['tab-acervo'].forEach(function (id) { var b = document.getElementById(id); if (!b) return; if (h.dataset.heroSimples) b.style.setProperty('display', 'none', 'important'); else b.style.removeProperty('display'); });
     /* o Corretor vira "Produção" e mostra só a Conformidade da minuta (acórdão ou monocrática) */
     rotular('tab-min', h.dataset.heroSimples ? ['Produção', 'Conformidade da minuta'] : null);
     var tit = document.querySelector('#panel-min .hero-v53-page-title'); if (tit) { if (!tit.dataset.orig) tit.dataset.orig = tit.textContent; tit.textContent = h.dataset.heroSimples ? 'Produção' : tit.dataset.orig; }
     var conf = document.getElementById('min-conf'); if (conf && h.dataset.heroSimples) { conf.open = true; conf.dataset.aberto = '1'; }
     var aberta = document.querySelector('.nav [role=tab][aria-selected=true]');
-    if (h.dataset.heroSimples && aberta && /^tab-(min|acervo)$/.test(aberta.id) && window.MutaAbas) window.MutaAbas.ir('pront');
+    if (h.dataset.heroSimples && aberta && false && window.MutaAbas) window.MutaAbas.ir('pront');
     try { document.dispatchEvent(new Event('hero:perfil')); } catch (e) {}
   }
   window.MutaPerfil = {
