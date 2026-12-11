@@ -1,11 +1,8 @@
-/* Muta · aba Minuta (0.11: Lote, Comparar e Conformidade numa aba só)
-   No topo, o tipo de pronunciamento (sugerido pela tarefa do PJe e pelo destino do prontuário) e o texto do editor do PJe,
-   minimizável, com os botões do Cortex (localizar o processo nos lotes e mandar o texto do editor para lá).
-   Embaixo, "Comparar com": a minuta-matriz do tipo de julgamento (padrão: confere a estrutura, bloco a bloco), a minuta do
-   Cortex (por seção), os modelos, os precedentes, o texto colado, a triagem, o 28,86% e os parágrafos-padrão.
+/* Muta · aba Minuta (0.11: Comparar e Conformidade numa aba só; o Cortex, que também ficava aqui, foi desativado em 11/12/2026)
+   No topo, o tipo de pronunciamento (sugerido pela tarefa do PJe e pelo destino do prontuário) e o texto do editor do PJe, minimizável.
+   Embaixo, "Comparar com": a minuta-matriz do tipo de julgamento (padrão: confere a estrutura, bloco a bloco), os modelos, os precedentes, o texto colado, a triagem, o 28,86% e os parágrafos-padrão.
    A conformidade fica na sua própria aba da Minuta (conformidade.js; até a 0.41, no rodapé). A minuta-matriz é a do processo, sem lista para escolher (0.42). Texto original:
    compara o texto do editor da minuta no PJe (ou um texto colado) com:
-   - a minuta do processo registrada nos lotes do Amicus Curiae · Cortex;
    - os modelos do banco do gabinete (sugeridos pela semelhança com o editor);
    - as minutas-matriz por recurso e resultado;
    - a matriz modular do 28,86% (minuta-base de cada grupo) e os acórdãos-modelo na íntegra;
@@ -18,11 +15,11 @@
 var $ = function (id) { return document.getElementById(id); };
 var CX = window.MutaComparador, FT = window.MutaFontes, ED = window.MutaEditor, br = window.MutaProntuarioBridge, esc = CX.esc;
 var caixa = $('cmp-app');
-var FONTES = [['matriz', 'Minuta-matriz'], ['lote', 'Cortex'], ['modelo', 'Modelos'], ['ement', 'Precedentes'], ['colar', 'Texto colado'], ['tri', 'Triagem'], ['m2886', '28,86%'], ['par', 'Parágrafos-padrão']];
+var FONTES = [['matriz', 'Minuta-matriz'], ['modelo', 'Modelos'], ['ement', 'Precedentes'], ['colar', 'Texto colado'], ['tri', 'Triagem'], ['m2886', '28,86%'], ['par', 'Parágrafos-padrão']];
 /* tipo de pronunciamento: os mesmos rótulos do banco de modelos e das minutas-matriz */
 var PRONS = [['Voto', 'Acórdão (voto)'], ['Decisão monocrática terminativa', 'Decisão monocrática'], ['Decisão interlocutória', 'Decisão interlocutória'], ['Despacho', 'Despacho']];
 var PARTES = [['tudo', 'Tudo'], ['relatorio', 'Relatório'], ['voto', 'Voto'], ['ementa', 'Ementa'], ['acordao', 'Acórdão']];
-var C = { fontePx:11.5, refAberto:true, compareEdMin:true, compareRefMin:true, pron: '', pronAuto: '', pronChave: '', edAberto: !!(typeof document!=='undefined'&&document.body&&document.body.classList.contains('hero-redesign-v53')), estrutura: true, fonte: 'modelo', sel: {}, parteEd: 'tudo', parteFonte: 'inteira', ws: true, sd: true, q: '', ref: '', lotes: null, loteErro: '', loteChave: '', ement: {}, tri: null, triErro: '', triChave: '', dados: null, dadosErro: '', ranking: null, rankTxt: '' };
+var C = { fontePx:11.5, refAberto:true, compareEdMin:true, compareRefMin:true, pron: '', pronAuto: '', pronChave: '', edAberto: !!(typeof document!=='undefined'&&document.body&&document.body.classList.contains('hero-redesign-v53')), estrutura: true, fonte: 'modelo', sel: {}, parteEd: 'tudo', parteFonte: 'inteira', ws: true, sd: true, q: '', ref: '', ement: {}, tri: null, triErro: '', triChave: '', dados: null, dadosErro: '', ranking: null, rankTxt: '' };
 try { var g = JSON.parse(localStorage.getItem('muta-pje:comparar') || '{}'); ['parteEd', 'ws', 'sd', 'edAberto', 'fontePx'].forEach(function (k) { if (g[k] != null) C[k] = g[k]; }); } catch (e) {}
 function guarda() { try { localStorage.setItem('muta-pje:comparar', JSON.stringify({ parteEd: C.parteEd, ws: C.ws, sd: C.sd, edAberto: C.edAberto, fontePx: C.fontePx })); } catch (e) {} }
 function tamanhoFonte(v){v=Number(v);return Number.isFinite(v)?Math.max(10,Math.min(16,Math.round(v*2)/2)):11.5;}
@@ -51,8 +48,8 @@ function eh2886() {
   var t = [f('Assunto'), f('Etiquetas Originais'), f('Processo de referência'), v('triagem', 'Registro - Lote'), v('triagem', 'Tema'), v('triagem', 'Etiquetas'), v('producao', 'Lote'), v('producao', 'Lote - Tipo de caso')].join(' ');
   return /28[,.]86|2886|0005019-15\.1997/.test(t);
 }
-/* 0.45 (pedido do gestor): Comparar só com modelos, precedentes, texto colado e 28,86%; a minuta-matriz foi para a Conformidade; Cortex, triagem e parágrafos-padrão saíram da lista (o código fica) */
-var FORA_CMP = { matriz: 1, lote: 1, tri: 1, par: 1 };
+/* 0.45 (pedido do gestor): Comparar só com modelos, precedentes, texto colado e 28,86%; a minuta-matriz foi para a Conformidade; triagem e parágrafos-padrão saíram da lista (o código fica) */
+var FORA_CMP = { matriz: 1, tri: 1, par: 1 };
 function fontes() { var ok = eh2886(); if (FORA_CMP[C.fonte] || C.fonte === 'm2886') C.fonte = 'modelo'; return FONTES.filter(function (f) { return !FORA_CMP[f[0]] && f[0] !== 'm2886'; }); }
 function processo() {
   var k = chave();
@@ -115,15 +112,6 @@ function dados() {
   if (C.dados || C.dadosErro) return Promise.resolve(C.dados);
   return FT.base().then(function (d) { C.dados = d; return d; }, function (e) { C.dadosErro = 'Não foi possível baixar os modelos do gabinete: ' + e.message; return null; });
 }
-function lotes() {
-  var k = chave();
-  if (!k) return Promise.resolve([]);
-  if (C.lotes && C.loteChave === k) return Promise.resolve(C.lotes);
-  if (!window.MutaLote || !window.MutaLote.minutasDoProcesso) return Promise.resolve([]);
-  if (window.MutaSessao.estado().estado !== 'on') { C.loteErro = 'Entre no Ex Officio (Prontuário › Ficha do gabinete) para ler os lotes.'; return Promise.resolve([]); }
-  C.loteErro = '';
-  return window.MutaLote.minutasDoProcesso(k).then(function (L) { C.lotes = L; C.loteChave = k; return L; }, function (e) { C.loteErro = e.message; C.lotes = []; C.loteChave = k; return []; });
-}
 /* fonte Triagem: proposta, modelo e precedentes citados no registro da triagem (ficha do processo) */
 function triagem() {
   var k = chave();
@@ -163,7 +151,6 @@ function filtra(lista, campos) {
 }
 function itemAtual() {
   var d = C.dados, s = C.sel[C.fonte];
-  if (C.fonte === 'lote') return (C.lotes || []).filter(function (x) { return x.id === s; })[0] || (C.lotes || [])[0] || null;
   if (C.fonte === 'colar') return C.ref.trim() ? { rotulo: 'Texto colado', secoes: [{ t: 'Texto colado', ps: FT.porLinhas(C.ref) }] } : null;
   if (C.fonte === 'ement') { var e = C.ement[s]; return e && !e.erro ? e : null; }
   if (C.fonte === 'tri') { var L = (C.tri || []), x = L.filter(function (y) { return y.id === s; })[0] || L[0]; if (x && x.ement) { var j = C.ement[x.ement]; return j && !j.erro && j.secoes && j.secoes.length ? j : null; } return x || null; }
@@ -185,13 +172,6 @@ function itens(lista, rot, sub, val, atual) {
 function seletor() {
   var d = C.dados, s = C.sel[C.fonte], h = '';
   var busca = '<div class="hero-rep-query cx-query-row"><input type="search" class="cx-q" data-c="q" aria-label="Filtrar referências disponíveis" placeholder="Filtrar nome, assunto, classe…" value="' + esc(C.q) + '"><button type="button" data-c="buscar-ref" class="btn line sm" title="Buscar" aria-label="Buscar">⌕</button><button type="button" data-c="limpar-ref" class="btn line sm" title="Limpar busca" aria-label="Limpar busca">×</button></div>';
-  if (C.fonte === 'lote') {
-    if (!chave()) return '<p class="muted">Abra os autos no PJe (ou um prontuário com número) para ver a minuta do lote.</p>';
-    if (C.lotes == null) return '<p class="muted">Procurando o processo nos lotes…</p>';
-    if (C.loteErro) return '<p class="status err">' + esc(C.loteErro) + '</p>';
-    if (!C.lotes.length) return '<p class="muted">' + esc(Muta.formatarCnj(chave())) + ' não está em nenhum lote visível à equipe.</p>';
-    return itens(C.lotes, function (x) { return x.rotulo; }, function (x) { return x.erro || (x.atualizado ? 'minuta de ' + x.atualizado.slice(0, 10).split('-').reverse().join('/') : 'minuta do lote'); }, function (x) { return x.id; }, s || C.lotes[0].id);
-  }
   if (C.fonte === 'tri') {
     if (!chave()) return '<p class="muted">Abra os autos no PJe para comparar com a triagem do processo.</p>';
     if (C.tri == null) return '<p class="muted">Lendo a triagem do processo…</p>';
@@ -472,7 +452,6 @@ function render() {
 }
 function preparar() {
   if (C.fonte === 'tri') triagem().then(render);
-  else if (C.fonte === 'lote') lotes().then(render);
   else if (C.fonte === 'modelo' || C.fonte === 'matriz' || C.fonte === 'm2886' || C.fonte === 'par') dados().then(render);
   else if (C.fonte === 'ement' && C.sel.ement && !C.ement[C.sel.ement]) carregarJulgado(C.sel.ement);
   render();
@@ -520,8 +499,6 @@ caixa.addEventListener('click', function (e) {
   if (b.dataset.pron != null) { C.pron = b.dataset.pron; C.sel.matriz = ''; render(); return; }
   if (b.dataset.c === 'edtg') { C.edAberto=!C.edAberto;guarda();render();return; }
   if (b.dataset.c === 'reftg') { C.refAberto=!C.refAberto;sincronizarFusao();return; }
-  if (b.dataset.c === 'col-loc') { var d = $('panel-lote'); if (d) { d.open = true; if (window.MutaLote) window.MutaLote.abrir(); d.scrollIntoView({ block: 'start' }); } return; }
-  if (b.dataset.c === 'col-env') { if (window.MutaLote && window.MutaLote.transferir) window.MutaLote.transferir(); return; }
   if (b.dataset.f) { C.fusao=false; C.refAberto=true; C.fonte = b.dataset.f; C.q = ''; C.parteFonte = 'inteira'; guarda(); preparar(); return; }
   if (b.dataset.s != null) {
     C.fusao=false; C.refAberto=true; C.sel[C.fonte] = b.dataset.s; C.parteFonte = 'inteira';
@@ -546,7 +523,7 @@ caixa.addEventListener('input', function (e) {
   }, 350);
 });
 ED.ouvir(function () { if (aberta()) render(); });
-document.addEventListener('muta:prontuario', function () { C.lotes = null; C.loteChave = ''; C.tri = null; C.triChave = ''; if (aberta()) preparar(); });
+document.addEventListener('muta:prontuario', function () { C.tri = null; C.triChave = ''; if (aberta()) preparar(); });
 window.MutaComparar = {
   estruturaConformidade: estruturaConformidade,
   /* 0.50: a minuta-matriz do processo (para o tipo de voto no cartão), só se os modelos já foram lidos */

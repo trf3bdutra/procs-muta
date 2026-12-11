@@ -23,6 +23,8 @@ function injetarNasAbasAbertas() {
 chrome.runtime.onInstalled.addListener(function () {
   chrome.sidePanel.setPanelBehavior({ openPanelOnActionClick: true }).catch(function () {});
   injetarNasAbasAbertas();
+  /* o Cortex foi desativado (11/12/2026): apaga o último confronto editor × Cortex que a aba Lote guardava, para o selo antigo não voltar */
+  chrome.storage.local.remove('muta-collectio-conf').catch(function () {});
 });
 chrome.runtime.onStartup.addListener(function () {
   chrome.sidePanel.setPanelBehavior({ openPanelOnActionClick: true }).catch(function () {});

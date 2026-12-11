@@ -588,8 +588,6 @@
   /* ---------- 0.38: a casa do Gerador é a aba Minuta (Comparar | Gerador) ---------- */
   var MM_K = 'hero18810:minModo';
   function $(id) { return typeof document !== 'undefined' ? document.getElementById(id) : null; }
-  /* 0.45: a aba Cortex da Minuta é só do gestor */
-  function gestor() { var x = window.MutaSessao && window.MutaSessao.estado ? window.MutaSessao.estado() : {}; return x.estado === 'on' && !!x.gestor; }
   function novoHero(){return typeof document!=='undefined'&&document.body&&document.body.classList.contains('hero-redesign-v53');}
   function modoMin() { if(novoHero())return 'cmp';try { var m = localStorage.getItem(MM_K); return m === 'ger' || m === 'conf' || m === 'dir' ? m : 'cmp'; } catch (e) { return 'cmp'; } }
   function visivel() { var p = $(novoHero()?'panel-pront':'panel-min'), g = $('ger-app'); return !!(p && !p.hidden && g && !g.hidden); }
@@ -675,7 +673,7 @@
     if(ger)pintar(true);
   }
   function abrir() { modo(modoMin()); }
-  try { if (window.MutaSessao && window.MutaSessao.ouvir) window.MutaSessao.ouvir(function () { var p = $('panel-min'); if (p && !p.hidden) modo(modoMin()); else { var b = typeof document !== 'undefined' ? document.querySelector('[data-mm="lote"]') : null; if (b) b.hidden = !gestor(); } }); } catch (e) {}
+  try { if (window.MutaSessao && window.MutaSessao.ouvir) window.MutaSessao.ouvir(function () { var p = $('panel-min'); if (p && !p.hidden) modo(modoMin()); }); } catch (e) {}
   if (typeof document !== 'undefined' && document.addEventListener) document.addEventListener('click', function (e) {
     var t = e.target && e.target.closest ? e.target.closest('[data-mm]') : null;
     if (t) { modo(t.dataset.mm); return; }

@@ -31,7 +31,7 @@ test('vocabulário: ficha, prontuário, Ex Officio e motor do Caput listam as me
   L.pauta.filter(e => Array.isArray(e[3]) && D.campos[e[0].split(':')[1]]).forEach(e => assert.deepEqual(e[3], VOC.lista(e[0].split(':')[1]), 'prontuário · ' + e[0]));
   const m = read('caput/motor/index.html');
   assert.ok(m.includes('"Preparo": ' + JSON.stringify(VOC.lista('preparo'))), 'DROPDOWNS do motor');
-  for (const p of ['apoio/ex-officio/index.html', 'apoio/ex-officio/lotes/index.html', 'caput/triagem/index.html', 'caput/motor/index.html'])
+  for (const p of ['apoio/ex-officio/index.html', 'caput/triagem/index.html', 'caput/motor/index.html'])
     assert.ok(read(p).includes('<!-- voc:inicio -->'), 'VOC embutido em ' + p);
   assert.equal(read('extensao/vocabulario.js'), read('padrao/vocabulario.js'));
   assert.equal(read('apoio/ex-officio/api/_vocabulario.js'), read('padrao/vocabulario.js'));

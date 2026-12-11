@@ -28,16 +28,17 @@ test('ficha monocrática: painel completo aparece no Resumo apenas para destino 
   assert.match(source, /col\('Processo', 'Processo', 'processo', pr \+ fx2RodProc\(mono, pau, t\)\) \+ \(mono \? fx2DecisaoMinuta\(\) : ''\)/);
 });
 
-test('minutas: painel permite incorporação no resumo sem perder histórico e comparação', () => {
-  assert.match(source, /function minutasFicha\(inline\)/);
-  assert.match(source, /var wrap = function \(body, nota\) \{ return inline \? body : card\('Minutas do processo'/);
-  assert.match(source, /data-fx-minuta-comp=/);
-  assert.match(source, /data-fx-minuta-copy=/);
-  assert.match(source, /Comparação de versões/);
+test('ficha sem o cartão de minutas do Cortex (desativado em 11/12/2026): nem busca, nem versões, nem comparação', () => {
+  assert.doesNotMatch(source, /function minutasFicha/);
+  assert.doesNotMatch(source, /data-fx-minuta-/);
+  assert.doesNotMatch(source, /Comparação de versões/);
+  assert.doesNotMatch(source, /Minuta localizada no Cortex/);
+  assert.doesNotMatch(source, /&minuta=/);
 });
 
-test('Produção mantém o painel de minutas para colegiado e evita duplicá-lo na monocrática', () => {
-  assert.match(source, /abaGruposCorpo\(A\) \+ \(mono \? '' : '<h3 class="fx-sub">Minutas<\/h3>' \+ minutasFicha\(\)\)/);
+test('Produção: grupos da aba e, na monocrática, o bloco Monocrática; sem bloco de minutas do Cortex', () => {
+  assert.match(source, /abaGruposCorpo\(A\) \+ \(mono \? '<h3 class="fx-sub">Monocrática<\/h3>' \+ fx2Mono\(\)/);
+  assert.doesNotMatch(source, /<h3 class="fx-sub">Minutas<\/h3>/);
 });
 
 test('ficha-dialogo.js permanece sintaticamente válido', () => {

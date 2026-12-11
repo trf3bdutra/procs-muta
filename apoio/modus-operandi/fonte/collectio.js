@@ -1,7 +1,6 @@
 /* Collectio: gestão dos bancos; Minutário e redação de casos continuam no Compendium. */
 (function(){
  if(!window.VDM_COLLECTIO)return;
- var qs=new URLSearchParams(location.search);if(qs.has('id')||qs.has('k')||qs.has('lote')||/[?&#]k=/.test(location.hash)){location.replace('/amicus/cortex/'+location.search+location.hash);return;}
  var D=document, nav=D.getElementById('cmp-nav');
  if(nav){
   nav.setAttribute('aria-label','Seções do Collectio');

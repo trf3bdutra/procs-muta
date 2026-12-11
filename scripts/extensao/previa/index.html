@@ -13,8 +13,8 @@
 <script>try{document.documentElement.setAttribute('data-theme',localStorage.getItem('cmt-eq-tema')||'light')}catch(e){}</script>
 <!-- Prévia do painel da extensão Muta (/extensao/previa/). À direita, o painel de verdade (mesmos arquivos da extensão,
      montados por scripts/extensao/previa.py); à esquerda, um PJe simulado: a sessão e o processo, a tela (lista de tarefas,
-     autos digitais ou editor da minuta) e o texto do editor (a minuta vigente no Cortex ou um texto colado).
-     Lê /api/painel?lote=1 (sessões e minutas) e /api/pauta?data= (pauta da sessão), com o login do Ex Officio.
+     autos digitais ou editor da minuta) e o texto do editor (um texto colado).
+     Lê /api/painel?lote=1 (sessões) e /api/pauta?data= (pauta da sessão), com o login do Ex Officio.
      Por padrão, nada é gravado: o painel tenta gravar e a prévia lista o que seria gravado. -->
 <style>
 :root{--font:Figtree,"Segoe UI",system-ui,sans-serif;--bg:#eef2f4}
@@ -123,7 +123,7 @@ html[data-theme=dark] .side-h{border-color:#1e3747;color:#a7a8a9}
  <nav class="ut" aria-label="Ferramentas">
   <span class="hb" id="ver">versão —</span>
   <a class="hb" href="/extensao/muta-pje.zip" title="Pacote da extensão para instalar no Chrome"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M4 21h16"/></svg><span>Baixar a extensão</span></a>
-  <a class="hb" href="/amicus/cortex/"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/></svg><span>Cortex</span></a>
+  
   <button type="button" class="hb" id="tema" title="Tema claro ou escuro" aria-label="Tema claro ou escuro"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg></button>
  </nav>
 </div></header>
@@ -135,12 +135,12 @@ html[data-theme=dark] .side-h{border-color:#1e3747;color:#a7a8a9}
   <button type="button" class="b" id="recarregar-sessoes">Recarregar sessões</button>
   <label class="f"><span>Processo</span><input id="cnj" list="cnjs" placeholder="0000000-00.0000.4.03.0000" autocomplete="off"><datalist id="cnjs"></datalist></label>
   <div class="f"><span>Tela do PJe</span><span class="seg w" role="group" aria-label="Tela do PJe" id="telas"><button type="button" data-tela="lista" aria-pressed="true">Lista de tarefas</button><button type="button" data-tela="autos" aria-pressed="false">Autos</button><button type="button" data-tela="editor" aria-pressed="false">Editor</button></span></div>
-  <label class="f"><span>Texto do editor</span><select id="fonte"><option value="collectio">Minuta vigente no Cortex</option><option value="colar">Colar um texto</option><option value="vazio">Sem editor aberto</option></select></label>
-  <label class="f" id="colar-w" hidden><span>Texto colado</span><textarea id="colar" placeholder="Cole aqui o texto da minuta (relatório, voto, ementa e acórdão)."></textarea></label>
+  <label class="f"><span>Texto do editor</span><select id="fonte"><option value="colar">Colar um texto</option><option value="vazio">Sem editor aberto</option></select></label>
+  <label class="f" id="colar-w"><span>Texto colado</span><textarea id="colar" placeholder="Cole aqui o texto da minuta (relatório, voto, ementa e acórdão)."></textarea></label>
   <div class="f"><span>Largura do painel</span><span class="seg w" role="group" aria-label="Largura do painel" id="larg"><button type="button" data-w="360" aria-pressed="false">360</button><button type="button" data-w="420" aria-pressed="true">420</button><button type="button" data-w="520" aria-pressed="false">520</button></span></div>
   <label class="ck"><input type="checkbox" id="grava"><span>Gravar de verdade<small>Desligado, nada vai ao GitHub: o painel tenta gravar e a prévia lista abaixo o que seria gravado. Na versão atual, Diligências e Deliberações gravam sempre. No modo Universal, as gravações são bloqueadas.</small></span></label>
   <div class="blq" id="blq" hidden><b>Não gravado na prévia</b><ol id="blq-l"></ol></div>
-  <p class="nota">Fora do PJe não há autos digitais: a leitura da cronologia volta vazia. O resto do painel (prontuário, ficha, triagem, Cortex, ementário, comparação e conformidade) usa os dados reais, com o seu login do Ex Officio.</p>
+  <p class="nota">Fora do PJe não há autos digitais: a leitura da cronologia volta vazia. O resto do painel (prontuário, ficha, triagem, ementário, comparação e conformidade) usa os dados reais, com o seu login do Ex Officio.</p>
  </aside>
  <section class="cr" aria-label="Chrome com o PJe e o painel HERO18810">
   <div class="cr-top"><i></i><i></i><i></i><span class="cr-url" id="url">pje2g.trf3.jus.br/pje/Painel/painel_usuario/advogado.seam</span><span class="cr-ext"><img src="painel/icones/32.png" alt="">HERO18810</span></div>
@@ -159,7 +159,7 @@ const hoje=()=>new Date(Date.now()-4*3600e3).toISOString().slice(0,10);
 const br=d=>d?String(d).slice(0,10).split('-').reverse().join('/'):'';
 const REC={'APELAÇÃO CÍVEL':'ApCiv','AGRAVO DE INSTRUMENTO':'AI','APELAÇÃO / REMESSA NECESSÁRIA':'ApRemNec','REMESSA NECESSÁRIA CÍVEL':'RemNec','AGRAVO INTERNO CÍVEL':'AgInt','EMBARGOS DE DECLARAÇÃO CÍVEL':'EDCiv','MANDADO DE SEGURANÇA CÍVEL':'MS'};
 const rec=c=>REC[String(c||'').toUpperCase()]||String(c||'').split(/[\s\/]+/).filter(Boolean).map(w=>w[0]).join('').toUpperCase().slice(0,6);
-const S={sessoes:[],data:'',itens:[],cnj:'',tela:'lista',fonte:'collectio',texto:null,larg:420,grava:false,bloq:[],etq:{}};
+const S={sessoes:[],data:'',itens:[],cnj:'',tela:'lista',fonte:'colar',larg:420,grava:false,bloq:[],etq:{}};
 /* o conteudo-pje.js da lista grava sinalizações só com "Gravar de verdade" (pje-shim.js) */
 window.__previaGrava=()=>S.grava;
 function posBotoes(){const r=$('#pje-b').getBoundingClientRect();document.documentElement.style.setProperty('--pje-x',Math.round(r.left+12)+'px')}
@@ -176,19 +176,12 @@ function reg(){
 }
 function mandar(){try{pn.contentWindow.postMessage({tipo:'previa-aba',reg:reg()},'*');pn.contentWindow.postMessage({tipo:'previa-grava',on:S.grava},'*')}catch(e){}}
 
-/* texto do editor: a minuta vigente do processo no Cortex (lote da pauta) ou o texto colado */
+/* texto do editor: o texto colado (ou nenhum) */
 const SECS=[['relatorio','RELATÓRIO'],['voto','VOTO'],['ementa','EMENTA'],['acordao','ACÓRDÃO']];
 async function textoEditor(){
   if(S.fonte==='vazio')return null;
   if(S.fonte==='colar'){const t=$('#colar').value.trim();return t?t.split(/\n+/).map(l=>l.trim()).filter(Boolean).map(l=>({t:l,tag:'p',cls:'',recuo:/^[A-ZÁÉÍÓÚÂÊÔÃÕÇ .]{4,}$/.test(l)?0:1,alinha:/^[A-ZÁÉÍÓÚÂÊÔÃÕÇ .]{4,}$/.test(l)?'center':'',neg:/^[A-ZÁÉÍÓÚÂÊÔÃÕÇ .]{4,}$/.test(l)?1:0,ita:0,cita:false})):null}
-  if(S.texto&&S.texto.cnj===S.cnj)return S.texto.ps;
-  const x=item(), lote=x&&x.ctl&&x.ctl.lote&&x.ctl.lote.id;
-  if(!lote)return null;
-  try{const j=await get('/api/painel?lote=1&id='+encodeURIComponent(lote)+'&minuta='+encodeURIComponent(S.cnj.slice(0,10)));
-    const sec=j.secoes||(j.minuta&&j.minuta.secoes)||{};const ps=[];
-    SECS.forEach(([k,t])=>{const l=(sec[k]||[]).filter(Boolean);if(!l.length)return;ps.push({t,tag:'p',cls:'',recuo:0,alinha:'center',neg:1,ita:0,cita:false});l.forEach(p=>ps.push({t:String(p),tag:'p',cls:'',recuo:1,alinha:'',neg:0,ita:0,cita:false}))});
-    S.texto={cnj:S.cnj,ps:ps.length?ps:null};return S.texto.ps}
-  catch(e){S.texto={cnj:S.cnj,ps:null};return null}
+  return null;
 }
 
 /* pedidos do painel à "aba do PJe", como o conteudo-pje.js responderia */
@@ -232,12 +225,12 @@ async function desenharPje(){
   $('#pje-t').textContent='Tarefa · Minutar · '+(x?rec(x.classe)+' ':'')+(S.cnj||'—');
   b.innerHTML='<p class="vz">Lendo o texto do editor…</p>';
   const ps=S.cnj?await textoEditor():null;
-  b.innerHTML=ps?'<div class="doc">'+ps.map(p=>`<p class="${p.neg&&p.alinha==='center'?'t':''}">${esc(p.t)}</p>`).join('')+'</div>':`<p class="vz">${S.fonte==='vazio'?'Sem editor aberto.':S.cnj?'Este processo não tem minuta no Cortex: cole um texto para simular o editor.':'Escolha um processo.'}</p>`;
+  b.innerHTML=ps?'<div class="doc">'+ps.map(p=>`<p class="${p.neg&&p.alinha==='center'?'t':''}">${esc(p.t)}</p>`).join('')+'</div>':`<p class="vz">${S.fonte==='vazio'?'Sem editor aberto.':S.cnj?'Cole um texto para simular o editor.':'Escolha um processo.'}</p>`;
 }
-function escolher(cnj){S.texto=null;S.cnj=cnj||'';$('#cnj').value=S.cnj;desenharPje();mandar()}
+function escolher(cnj){S.cnj=cnj||'';$('#cnj').value=S.cnj;desenharPje();mandar()}
 
 async function carregarSessao(d){
-  S.data=d;S.itens=[];S.texto=null;S.etq={};desenharPje();$('#pje-b').innerHTML='<p class="vz">Lendo a pauta e as fichas…</p>';
+  S.data=d;S.itens=[];S.etq={};desenharPje();$('#pje-b').innerHTML='<p class="vz">Lendo a pauta e as fichas…</p>';
   try{const j=await get('/api/pauta?data='+d);S.itens=(j.itens||[]).slice().sort((a,b)=>(Number(a.item)||0)-(Number(b.item)||0))
     /* etiquetas do PJe registradas na ficha, para o cartão simulado */
     const ks=S.itens.map(i=>String(i.cnj).replace(/\D/g,'')).filter(k=>k.length===20);
@@ -261,7 +254,7 @@ $('#recarregar-sessoes').onclick=()=>iniciar();
 function confirmarCnj(){const el=$('#cnj'),v=el.value.trim(),k=v.replace(/\D/g,'');if(!v){el.setCustomValidity('');escolher('');return;}if(k.length===20&&/^[\d.\-\s]+$/.test(v)){el.setCustomValidity('');escolher(k.replace(/^(\d{7})(\d{2})(\d{4})(\d)(\d{2})(\d{4})$/,'$1-$2.$3.$4.$5.$6'));}else{el.setCustomValidity('Informe os 20 dígitos do número CNJ.');el.reportValidity();}}
 $('#cnj').oninput=()=>$('#cnj').setCustomValidity('');$('#cnj').onchange=confirmarCnj;$('#cnj').onkeydown=e=>{if(e.key==='Enter'){e.preventDefault();confirmarCnj();}};
 $$('#telas button').forEach(b=>b.onclick=()=>{S.tela=b.dataset.tela;$$('#telas button').forEach(x=>x.setAttribute('aria-pressed',x===b));desenharPje();mandar()});
-$('#fonte').onchange=e=>{S.fonte=e.target.value;$('#colar-w').hidden=S.fonte!=='colar';S.texto=null;desenharPje();mandar()};
+$('#fonte').onchange=e=>{S.fonte=e.target.value;$('#colar-w').hidden=S.fonte!=='colar';desenharPje();mandar()};
 $('#colar').oninput=()=>{if(S.tela==='editor')desenharPje()};
 $$('#larg button').forEach(b=>b.onclick=()=>{S.larg=+b.dataset.w;$('#side').style.width=S.larg+'px';$$('#larg button').forEach(x=>x.setAttribute('aria-pressed',x===b))});
 $('#grava').onchange=e=>{S.grava=e.target.checked;mandar()};

@@ -186,7 +186,7 @@ function abrirAba(i,escolha){
   if(n==='par'||n==='modelos'){var te=$('tab-acervo');if(te)te.setAttribute('aria-selected','true');}
   if(n==='pront'&&window.MutaGabinete){var g=window.MutaGabinete;g.render();}
   if(n==='ementario'&&window.MutaEmentario)window.MutaEmentario.abrir();
-  if(n==='min'){if(window.MutaGerador&&window.MutaGerador.abrir)window.MutaGerador.abrir();if(window.MutaComparar)window.MutaComparar.abrir();if(window.MutaConformidade)window.MutaConformidade.abrir();if(window.MutaLote)window.MutaLote.sessao();}
+  if(n==='min'){if(window.MutaGerador&&window.MutaGerador.abrir)window.MutaGerador.abrir();if(window.MutaComparar)window.MutaComparar.abrir();if(window.MutaConformidade)window.MutaConformidade.abrir();}
   if(n==='modelos'&&window.MutaModelosHero)window.MutaModelosHero.abrir();
   if(n==='par'&&window.MutaParagrafos)window.MutaParagrafos.abrir();
   /* 0.48: Diligências e Deliberações (Desembargador e gestor); Controle — prazos e etiquetas — só do gestor */
@@ -200,7 +200,7 @@ function abrirAba(i,escolha){
 wireTabs(mainTabs,function(i){abrirAba(i,true);});
 document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('[data-emd]');if(!b)return;var i=NOMES.indexOf(b.dataset.emd);if(i>=0)abrirAba(i);});
 window.MutaAbas={sincronizarProntuario:function(grupo){var p=$('panel-pront');if(!p||p.hidden)return;var i=NOMES.indexOf('pront');if(i>=0)selectTab(mainTabs,i);},ir:function(nome){if(nome==='ger'&&document.body.classList.contains('hero-redesign-v53')){abrirAba(NOMES.indexOf('pront'));if(window.MutaGabinete){if(window.MutaGabinete.irGerador)window.MutaGabinete.irGerador();else window.MutaGabinete.ir('Produção');}return;}var alvo=ALIAS[nome]||nome,i=NOMES.indexOf(alvo);if(i<0)return;abrirAba(i);if((nome==='tri'||nome==='processo')&&window.MutaGabinete&&window.MutaGabinete.ir)window.MutaGabinete.ir(nome==='tri'?'Triagem':'Resumo');if((nome==='ger'||nome==='cmp'||nome==='conf')&&window.MutaGerador&&window.MutaGerador.modo)window.MutaGerador.modo(nome);}};
-(function(){var d=$('panel-lote');if(d)d.addEventListener('toggle',function(){if(d.open&&window.MutaLote)window.MutaLote.abrir();});var v=$('aj-volta');if(v)v.addEventListener('click',function(){abrirAba(0);});})();
+(function(){var v=$('aj-volta');if(v)v.addEventListener('click',function(){abrirAba(0);});})();
 document.addEventListener('DOMContentLoaded',function(){var h=location.hash.replace('#','');var i=NOMES.indexOf(ALIAS[h]||h);if(i>0)abrirAba(i);});
 var modeTabs=[$('mode-tri'),$('mode-pro')];
 function setMode(m,save){selectTab(modeTabs,m==='producao'?1:0);if(save){state.etapa=m;persist();}}

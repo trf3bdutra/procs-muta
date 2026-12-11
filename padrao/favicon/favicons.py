@@ -55,7 +55,6 @@ PAGINAS = {
     'apoio/cmt-calendario.html': ('gabinete', None),
     'acervo/blocos-destinos.html': ('gabinete', None),
     'apoio/ex-officio/index.html': ('office', 'relator'),
-    'apoio/ex-officio/lotes/index.html': ('compendium', None),
     'caput/index.html': ('abinitio', None),
     'caput/motor/index.html': ('abinitio', None),
     'caput/triagem/index.html': ('abinitio', None),

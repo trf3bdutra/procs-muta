@@ -518,7 +518,7 @@ module.exports = async (req, res, u) => {
   } catch (e) { res.status([400,403,404,409].includes(e.status)?e.status:500).json({ erro: e.message }); }
 };
 /* ---------- 0.38 · inteiro teor dos documentos, gravado pela extensão ----------
-   acervo/autos/<CNJ>.json.gz, no formato do scripts/autos/registrar.py e da ação "autos" do Cortex
+   acervo/autos/<CNJ>.json.gz, no formato do scripts/autos/registrar.py e da ação "autos" das coleções (api/_lote.js)
    ({cnj, extraido_em, lista, docs, faltam, texto}). Junta com o que já existe: o documento enviado substitui o de mesmo ID;
    os demais ficam. a = {lista:[[id,tipo,desc,'',data,hora,anexo]], docs:[{id,…}], secoes:[{id, sec}], mov} */
 const CNJ_FMT = /^\d{7}-\d{2}\.\d{4}\.\d\.\d{2}\.\d{4}$/;

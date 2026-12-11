@@ -6,9 +6,9 @@ const fs = require('node:fs');
 const path = require('node:path');
 
 const ROOT = path.resolve(__dirname, '../../..');
+/* a página do Cortex (lotes/index.html), que repetia o bloco comum, saiu com o Cortex em 11/12/2026 */
 const pages = [
-  'apoio/ex-officio/index.html',
-  'apoio/ex-officio/lotes/index.html'
+  'apoio/ex-officio/index.html'
 ];
 function styleOf(file) {
   const html = fs.readFileSync(path.join(ROOT, file), 'utf8');
@@ -38,20 +38,9 @@ test('CSS de refinamento presente e estruturalmente válido', () => {
     assert.match(css, /max-width:620px/);
   });
 });
-test('regras comuns idênticas nas páginas', () => {
-  const main = styleOf(pages[0]).css;
-  const lotes = styleOf(pages[1]).css;
-  const common = main.split('/* Painel do desembargador:')[0].trim();
-  assert.ok(lotes.includes(common), 'padrão comum deve ser idêntico nas duas páginas');
-});
 test('áreas centrais usam colunas flexíveis e mantêm navegação responsiva', () => {
   const main = styleOf(pages[0]).css;
-  const lotes = styleOf(pages[1]).css;
   assert.match(main, /grid-template-columns:clamp\(190px,17vw,232px\) minmax\(0,1fr\)/);
-  assert.match(lotes, /@media\(max-width:900px\)/);
-  assert.match(lotes, /body\.cx-on\{padding-right:440px\}/);
-  assert.match(lotes, /@media\(max-width:1300px\)/);
-  assert.match(lotes, /overscroll-behavior-x:contain/);
 });
 test('relator com painéis de notificações e diligências adaptativos', () => {
   const main = styleOf(pages[0]).css;
@@ -62,8 +51,5 @@ test('relator com painéis de notificações e diligências adaptativos', () => 
 });
 test('fluxos operacionais mantidos nos HTML', () => {
   const app = styleOf(pages[0]).html;
-  const lotes = styleOf(pages[1]).html;
   ['id="v-pauta"', 'id="v-cmt"', 'id="p-not"'].forEach(x => assert.ok(app.includes(x), x));
-  assert.ok(lotes.includes('id="app"'));
-  assert.ok(lotes.includes('/api/painel?lote=1'));
 });

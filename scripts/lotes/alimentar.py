@@ -132,12 +132,8 @@ def main(lotes):
             aj = [x for x in (it.get('ajustes') or []) if isinstance(x, list) and len(x) >= 3 and x[0] != 'Seção']
             pr['Lote - Ajustes da correção'] = [{'secao': x[0], 'ajuste': x[1], 'tipo': x[2]} for x in aj]
             pr['Lote - Pendências'] = '\n'.join(it.get('pendencias') or [])
-            mp = os.path.join(RAIZ, 'acervo/minutas', lote_id, cnj[:10] + '.json')
-            if os.path.exists(mp):
-                m = carrega_json(mp)
-                pr['Lote - Minuta'] = f"versão {m.get('versao', '')} · {m.get('atualizado_em', '')} · {m.get('origem', '')}".strip()
-            else:
-                pr['Lote - Minuta'] = 'sem minuta no lote'
+            # 'Lote - Minuta' vinha de acervo/minutas (Cortex, desativado em 11/12/2026). Não se escreve mais: o último valor
+            # fica na ficha como registro histórico, em vez de virar 'sem minuta no lote' quando a pasta deixou de existir.
             if docs:
                 o['Autos - Extraído em'] = a.get('extraido_em', '')
                 o['Autos - Total'] = str(len(docs))
