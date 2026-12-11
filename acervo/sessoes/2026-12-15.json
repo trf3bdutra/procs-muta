@@ -3,7 +3,7 @@
  "versao": 1,
  "nome": "15/12/2026",
  "date": "2026-12-15",
- "atualizadoEm": "2026-12-11T23:46:44.008Z",
+ "atualizadoEm": "2026-12-11T23:46:55.047Z",
  "itens": [
   {
    "cnj": "5007018-67.2024.4.03.6000",
@@ -2487,7 +2487,7 @@
    "julgamento": "",
    "resultado": "",
    "dataMinuta": "2026-11-25",
-   "dataCorrecao": "",
+   "dataCorrecao": "2026-12-11",
    "dataLiberacao": "",
    "obs": "Execução Fiscal ANS",
    "ctl": {
@@ -2520,8 +2520,8 @@
       }
      ]
     },
-    "editadoPor": "Planilha Google",
-    "editadoEm": "2026-12-01T05:15:44.872Z",
+    "editadoPor": "Bruno",
+    "editadoEm": "2026-12-11T23:46:55.047Z",
     "preparo": "Não se aplica",
     "resJulg": "Proposta: negar provimento à apelação da ANS [VALIDAR paradigma]: extinção após embargos gera honorários contra a exequente (Súmula 153/STJ), sem equidade quando o valor não é irrisório (Tema 1.076/STJ) [VALIDAR: valor da causa; Tema 1.229/STJ (honorários e artigo 26 da LEF)]",
     "lote": {
