@@ -512,7 +512,12 @@ async function minutaPje(req, res, u, gestor) {
 }
 async function gravar(req, res, u, gestor) {
   if ((req.body || {}).acao === 'minuta-pje') return minutaPje(req, res, u, gestor);
-  if (!gestor) return res.status(403).json({ erro: 'Só o gestor cria lotes e associa sessões.' });
+  /* criar-lista: lista de trabalho própria, aberta a quem tem login do Office. Não é pauta oficial — não grava em
+     acervo/sessoes/, não associa sessão (sessoes: [], filtro: {}) e não designa (equipe fica fora da whitelist "limpo").
+     Só cria: identificador reservado é barrado e lote existente devolve 409, então não sobrescreve trabalho de ninguém.
+     Sem login não passa (o link do relator e o de consulta não gravam). Todo o resto da gestão segue só com o gestor. */
+  if (!gestor && !(u && (req.body || {}).acao === 'criar-lista'))
+    return res.status(403).json({ erro: 'Só o gestor cria lotes e associa sessões.' });
   const b = req.body || {}, id = String(b.id || '').toLowerCase();
   if (!ID.test(id)) return res.status(400).json({ erro: 'Identificador inválido: use letras, números e hífen (até 40).' });
   const ss = [...new Set((Array.isArray(b.sessoes) ? b.sessoes : []).filter(s => DATA.test(s)))].sort();
