@@ -889,7 +889,7 @@ function resumoLeitura() {
 }
 function htmlLeitura() {
   var tela = window.MutaPje && window.MutaPje.tela ? window.MutaPje.tela() : '';
-  var h = '<section class="card pc-sec cf" id="g-lei"><div class="pc-sh"><h3>Leitura dos autos</h3><small class="muted">' + (A.itens && lidoDoProcesso() ? 'lidos às ' + hora() : 'cronologia do PJe') + '</small><div class="au-leitura-actions">'+botaoLer()+'</div></div>';
+  var h = '<section class="card pc-sec cf" id="g-lei"><div class="pc-sh"><h3>Leitura dos autos</h3><small class="muted">' + (A.itens && lidoDoProcesso() ? 'lidos às ' + hora() : window.MutaPerfil && MutaPerfil.simples() ? '' : 'cronologia do PJe') + '</small><div class="au-leitura-actions">'+botaoLer()+'</div></div>';
   var chk = '<label class="au-sw" title="Lidos os autos, lê as peças principais e põe nos campos vazios da ficha o que achou (nunca troca o que já está gravado)"><input type="checkbox" data-au-auto' + (autoLigado() ? ' checked' : '') + '> Preencher sozinho</label>';
   if (A.erro) return h + '<p class="status err">' + esc(A.erro) + '</p></section>';
   if (!A.itens) return h + '<p class="muted">' + (tela === 'autos' ? 'Leia os autos: o Roteiro se preenche com o que for achado.' : 'Abra os autos digitais no PJe.') + '</p></section>';

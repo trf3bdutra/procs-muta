@@ -908,6 +908,16 @@ html[data-hero-simples] body #gab#gab .hero-autos-workspace .pv2-search{height:2
 html[data-hero-simples] body #gab#gab .hero-autos-workspace .pv2-head :is(button,.btn){height:22px!important;min-height:0!important;padding:0 6px!important;font-size:10.5px!important}
 html[data-hero-simples] body #gab#gab .hero-autos-workspace :is(.au-group-head,.pv2-cat){background:transparent!important;border:0!important;border-top:1px solid var(--s81-l)!important;padding:6px 0 2px!important}
 html[data-hero-simples] body #gab#gab .hero-autos-workspace :is(.au-group-row,.au-it,.au-doc,.au-review-row){background:transparent!important;border:0!important;border-bottom:1px dotted var(--s81-l)!important;border-radius:0!important;box-shadow:none!important;padding:4px 0!important}
+/* Autos na versão simples: só "Ler os autos" com a situação da leitura e uma lista de peças (principais | cronologia).
+   Sai o Índice documental integrado (+ Peça, Em apreciação, ordem, por categoria), que repete os mesmos documentos,
+   e a escolha Documentos | Dados. A leitura grava sozinha no acervo (autos.js › gravarSozinho). */
+html[data-hero-simples] body #gab#gab .hero-autos-workspace #pv2-index,html[data-hero-simples] body #gab#gab .hero-autos-workspace .hero-doc-tabs{display:none!important}
+html[data-hero-simples] body #gab#gab .hero-autos-workspace .hero-doc-overview{border:0!important;background:transparent!important;padding:2px 0!important;gap:12px!important;font-size:11px!important}
+html[data-hero-simples] body #gab#gab .hero-autos-workspace #g-docs .pc-sh h3{font-size:0!important}
+html[data-hero-simples] body #gab#gab .hero-autos-workspace #g-docs .pc-sh h3::after{content:"Peças";font-size:9.5px}
+html[data-hero-simples] body #gab#gab #g-lei>.pc-sh>small{font-family:inherit!important;font-style:normal!important;font-size:10.5px!important}
+html[data-hero-simples] body #gab#gab #g-lei>.pc-sh>small:not(:empty){visibility:visible}
+html[data-hero-simples] body #gab#gab #g-docs>.au-nl~.hero-doc-panel-body .au-nl{display:none!important}
 /* ===== fim do bloco 0.81 da versão simples ===== */
 /* 0.81 · destino provável no alto da Triagem (as duas versões): uma linha de rótulo, o porquê e o que falta conferir */
 body #gab .hero-dest-prov{margin:4px 0 10px;padding:8px 0 8px 10px;border-left:3px solid var(--p53-gold,#a57829);font-size:12px;line-height:1.45}
