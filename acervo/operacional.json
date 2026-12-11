@@ -6,7 +6,7 @@
   "arquivo": "acervo/fonte.json",
   "chave": "processo"
  },
- "atualizado_em": "2026-12-11T22:49:45.896Z",
+ "atualizado_em": "2026-12-11T22:49:55.590Z",
  "registros": [
   {
    "processo": "0000011-75.2025.4.03.6000",
@@ -53510,7 +53510,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-11T14:47:42.856Z",
+    "atualizado_em": "2026-12-11T22:49:55.590Z",
     "Autos - Inteiro teor": "Completo",
     "Autos - Peças essenciais sem texto": "",
     "Autos - Extraído em": "2026-11-26",
@@ -53558,7 +53558,7 @@
     "Etiquetas": "voltou da CECON de MS, 1ª Seção, Prevenção, Desapropriação",
     "Alegações": "União: afastar ou limitar a indenização pela ocupação indígena do imóvel (indenização só de benfeitorias, artigo 231, § 6º, da Constituição Federal).",
     "O que falta sanar": "[VALIDAR] sentença e apelação são de autos digitalizados (sem texto)\n[VALIDAR] há determinação nova de suspensão no STF?\n[PRONTIDÃO] sobrestamento pelo Tema 1.031/STF (ID 133042693): conferir levantamento\n[PRONTIDÃO] sentença e apelação digitalizadas sem tipo",
-    "Intercorrências": "Processos conexos 0000760-78.2014.4.03.6000 e 0000577-39.2016.4.03.6000: julgar em conjunto. Sobrestamento pelo Tema 1.031/STF: tema julgado (RE 1.017.365, 2023) e ADC 87 julgada em 19/12/2025 (acórdão publicado em 18/03/2026); conferir antes da sessão se há embargos pendentes na ADC 87 com efeito suspensivo.",
+    "Intercorrências": "Retirado de pauta: Pedido de audiência de conciliação pendente. Processo conexo",
     "Síntese Processual": "Sentença conjunta com os autos 0000760-78.2014 e 0000577-39.2016. Apelação da União (2019). Parecer da PRR pela reforma parcial (ID 122783872). Suspensão pelo Tema 1.031/STF (ID 133042693, 29/05/2020); conciliação sem acordo. Incluído em pauta em 19/11/2026 (sessão de 15/12/2026).",
     "Especificidades": "Desapropriação indireta/indenização · ocupação indígena (Terena, Miranda/MS) · julgamento conjunto de três ações · Tema 1.031/STF · apelação da União.",
     "Cabimento recursal": "Cabível",
@@ -53632,7 +53632,8 @@
       "resultado": ""
      }
     ]
-   }
+   },
+   "controles": {}
   },
   {
    "processo": "0014734-85.2014.4.03.6000",
