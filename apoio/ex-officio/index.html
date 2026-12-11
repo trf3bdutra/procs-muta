@@ -135,15 +135,16 @@ main{max-width:1320px;margin:0 auto;padding:18px 22px 60px}
 #v-tri{padding:8px 0 0}#v-tri .tri-h{padding:0 22px 6px}#tri-fr{display:block;width:100%;height:calc(100vh - 96px);min-height:560px;border:0;border-top:1px solid var(--ln,#d8d3c6);background:transparent}
 .nx-sub{position:absolute;z-index:60;background:#f4f1ea;border:1px solid #d8d3c6;border-top:0;border-radius:0 0 6px 6px;box-shadow:0 6px 14px rgba(16,34,46,.10);max-width:calc(100vw - 16px)}
 .nx-sub[hidden]{display:none}
-.nx-sub-in{display:flex;align-items:stretch;padding:0 6px;overflow-x:auto}
+.nx-sub-in{display:block;padding:4px 0;max-height:min(70vh,520px);overflow-y:auto}
 .nx-sub-car{position:absolute;top:-1px;width:0;height:0;border:6px solid transparent;border-top-color:#203b39;border-bottom:0;pointer-events:none}
-.sub-ex{display:flex;gap:0;margin:0;flex-wrap:nowrap}.sub-ex[hidden]{display:none}
-.sub-ex button{background:none;border:0;border-right:1px solid #d8d3c6;padding:7px 14px 6px;font:500 10.5px/1.2 'JetBrains Mono',monospace;letter-spacing:.12em;text-transform:uppercase;color:#6b6a62;cursor:pointer;display:flex;gap:7px;align-items:baseline;white-space:nowrap}
-.sub-ex button:last-child{border-right:0}
-.sub-ex button small{font:inherit;letter-spacing:.04em;color:inherit;opacity:.8}
-.sub-ex button[aria-current=true]{color:#203b39;font-weight:700}
-.sub-ex button[aria-current=true] small{opacity:1}
-html[data-theme=dark] .nx-sub{background:#132835;border-color:#1e3747}html[data-theme=dark] .sub-ex button{color:#a7a8a9;border-color:#1e3747}html[data-theme=dark] .sub-ex button[aria-current=true]{color:#ebeff1}html[data-theme=dark] .nx-sub-car{border-top-color:#e6c27a}
+.sub-ex{display:flex;flex-direction:column;gap:0;margin:0;min-width:200px}.sub-ex[hidden]{display:none}
+.sub-ex button,.sub-ex a{background:none;border:0;border-bottom:1px solid #e6e1d6;padding:8px 14px 7px;text-decoration:none;justify-content:space-between;font:500 10.5px/1.2 'JetBrains Mono',monospace;letter-spacing:.12em;text-transform:uppercase;color:#6b6a62;cursor:pointer;display:flex;gap:7px;align-items:baseline;white-space:nowrap}
+.sub-ex>:last-child{border-bottom:0}.sub-ex .sub-ex-g{display:block;padding:8px 14px 3px;font:700 9px/1 'JetBrains Mono',monospace;letter-spacing:.14em;text-transform:uppercase;color:#a57829}.sub-ex .sub-ex-mais{color:#235a55;text-decoration:underline}
+#v-pauta .pp-ses label.trb-sl[for=ses],#v-pauta .pp-ses .pp-ses-nav{display:none!important}#v-pauta.pt2 .pp-ses .pp-ses-d::after,#v-pauta.pt2 .pp-sub .pp-ses::before{display:none!important}
+.sub-ex small{font:inherit;letter-spacing:.04em;color:inherit;opacity:.8}
+.sub-ex button[aria-current=true],.sub-ex a[aria-current=true]{color:#203b39;font-weight:700;background:#fff;box-shadow:inset 3px 0 0 #a57829}
+.sub-ex [aria-current=true] small{opacity:1}.sub-ex a:hover,.sub-ex button:hover{background:#fbfaf5}
+html[data-theme=dark] .nx-sub{background:#132835;border-color:#1e3747}html[data-theme=dark] .sub-ex :is(button,a){color:#a7a8a9;border-color:#1e3747}html[data-theme=dark] .sub-ex [aria-current=true]{color:#ebeff1;background:#10222e}html[data-theme=dark] .nx-sub-car{border-top-color:#e6c27a}
 .sub-ex .sub-ex-v{padding:8px 4px;font-size:12px;color:var(--em,#6b6a62)}
 .sub-ex button{position:relative}.sub-ex .bdg,.nx-bdg{position:static!important;transform:none!important;display:inline-block;min-width:16px;padding:0 4px;margin-left:5px;border-radius:8px;background:#a5402f;color:#fff;font:700 10px/16px inherit;text-align:center;font-style:normal}
 #v-pauta.urgencias #urgencias{display:block}
@@ -3605,7 +3606,7 @@ function iniciar(nome,gestor){
   marcaSeg('#esc',S.escopo);
   sessoesEquipe(true);
   if(PAINEL_GAB){document.body.classList.add('painel-gab');var ot=$('#hc-over-t');if(ot)ot.textContent='Todo o gabinete';var os=ot&&ot.nextElementSibling;if(os)os.textContent='Etapas ainda em aberto em todas as frentes · dados consolidados das fontes oficiais';P.dados=null;vista('inicio');return;}
-  P.dados=null;vista((/^#cmt/.test(location.hash)||/\/cmt\/?$/.test(location.pathname))?'cmt':/^#triagem/.test(location.hash)?location.hash.slice(1):/mono|urg/.test(location.hash)?'mono':/metas/.test(location.hash)?'metas':/sobr/.test(location.hash)?'sobr':/sens/.test(location.hash)?'sens':/controles|monitoramento/.test(location.hash)?'ctrl':/pauta/.test(location.hash)?'pauta':'inicio');
+  P.dados=null;vista((/^#cmt/.test(location.hash)||/\/cmt\/?$/.test(location.pathname))?'cmt':/^#triagem/.test(location.hash)?location.hash.slice(1):/^#pauta:\d{4}-\d{2}-\d{2}$/.test(location.hash)?location.hash.slice(1):/urgencias/.test(location.hash)?'urgencias':/mono|urg/.test(location.hash)?'mono':/metas/.test(location.hash)?'metas':/sobr/.test(location.hash)?'sobr':/sens/.test(location.hash)?'sens':/controles|monitoramento/.test(location.hash)?'ctrl':/pauta/.test(location.hash)?'pauta':'inicio');
   notificacoes().then(function(){if(h0==='#notificacoes'){abrePainel('#p-not');setTimeout(marcarLido,1500);}});pendencias().then(function(){if(h0==='#pendencias')abrePainel('#p-pen');});
   clearInterval(S.tCal);S.tCal=setInterval(function(){if(!document.hidden)sessoesEquipe(false);},30000);
   if(!S.visOk){S.visOk=1;document.addEventListener('visibilitychange',function(){if(!document.hidden&&U.eu)sessoesEquipe(false);});}
@@ -3623,10 +3624,14 @@ function nxSub(v){var b=$('#nx-sub'),inn=$('#nx-sub-in');if(!b||!inn)return;['se
 window.addEventListener('resize',function(){var v=document.querySelector('.tabs [data-vw][aria-current=page]');if(v)nxSub(v.getAttribute('data-vw')==='ctrl'&&!$('#v-pauta').classList.contains('ctl')?'mono':v.getAttribute('data-vw'));});
 document.addEventListener('click',function(e){var t=e.target.closest&&e.target.closest('#tri-sub [data-tri]');if(!t)return;var m=t.getAttribute('data-tri');triAbrir(m);triSubMarca(m);try{history.replaceState(null,'','#triagem:'+m);}catch(x){}});
 function triSubMarca(m){Array.prototype.forEach.call(document.querySelectorAll('#tri-sub [data-tri]'),function(b){b.setAttribute('aria-current',String(b.getAttribute('data-tri')===(m||'acervo')));});}
-function sesTabs(){var n=$('#ses-tabs');if(!n)return;var h=hoje(),L=(S.calP||[]).filter(function(x){return x.date>=h&&(x.processos||x.previa);});
-  if(S.ses&&!L.some(function(x){return x.date===S.ses;})){var cur=(S.calP||[]).filter(function(x){return x.date===S.ses;})[0];if(cur)L=[cur].concat(L);}
-  n.innerHTML=L.map(function(x){return '<button type="button" data-ses="'+esc(x.date)+'" aria-current="'+(x.date===S.ses)+'">'+esc(br(x.date))+'<small>'+(x.processos?x.processos+' itens':x.previa?'pré-pauta '+x.previa:'sem pauta')+(x.date<h?' · realizada':'')+'</small></button>';}).join('')+(L.length?'':'<span class="sub-ex-v">Nenhuma pauta ativa. As anteriores ficam no seletor de sessão.</span>');}
-document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('#ses-tabs [data-ses]');if(b){var sel=$('#ses');if(sel&&sel.value!==b.getAttribute('data-ses')){sel.value=b.getAttribute('data-ses');sel.onchange&&sel.onchange.call(sel);}sesTabs();return;}
+function sesTabs(){var n=$('#ses-tabs');if(!n)return;var h=hoje(),C=(S.calP||[]),A=C.filter(function(x){return x.date>=h;}),R=C.filter(function(x){return x.date<h;}).reverse(),todas=!!S.sesTodas;
+  var item=function(x){return '<a href="#pauta:'+esc(x.date)+'" data-ses="'+esc(x.date)+'" aria-current="'+(x.date===S.ses)+'">'+esc(br(x.date))+(x.hora?' · '+esc(x.hora):'')+'<small>'+(x.processos?x.processos+' itens':x.previa?'pré-pauta '+x.previa:'sem pauta')+'</small></a>';};
+  var Rv=todas?R:R.slice(0,6);if(!todas&&S.ses&&R.some(function(x){return x.date===S.ses;})&&!Rv.some(function(x){return x.date===S.ses;}))Rv=Rv.concat(R.filter(function(x){return x.date===S.ses;}));
+  n.innerHTML=(A.length?'<b class="sub-ex-g">Pautas ativas</b>'+A.map(item).join(''):'<span class="sub-ex-v">Nenhuma pauta ativa.</span>')+(R.length?'<b class="sub-ex-g">Realizadas</b>'+Rv.map(item).join('')+(R.length>6?'<button type="button" class="sub-ex-mais" data-ses-todas>'+(todas?'mostrar menos':'todas as realizadas ('+R.length+')')+'</button>':''):'');}
+/* endereço próprio de cada pauta: #pauta:AAAA-MM-DD */
+function sesUrl(){if(S.fonte==='pauta'&&S.ses&&!$('#v-pauta').hidden){try{history.replaceState(null,'','#pauta:'+S.ses);}catch(e){}}}
+window.addEventListener('hashchange',function(){var m=/^#pauta:(\d{4}-\d{2}-\d{2})$/.exec(location.hash);if(m&&m[1]!==S.ses)vista('pauta:'+m[1]);});
+document.addEventListener('click',function(e){var tm=e.target.closest&&e.target.closest('[data-ses-todas]');if(tm){S.sesTodas=!S.sesTodas;sesTabs();nxSub('pauta');return;}var b=e.target.closest&&e.target.closest('#ses-tabs [data-ses]');if(b){if(e.ctrlKey||e.metaKey||e.shiftKey||e.button===1)return;e.preventDefault();var sel=$('#ses');if(sel&&sel.value!==b.getAttribute('data-ses')){sel.value=b.getAttribute('data-ses');sel.onchange&&sel.onchange.call(sel);}sesTabs();return;}
   var m=e.target.closest&&e.target.closest('#mon-sub [data-vw]');if(m){e.preventDefault();vista(m.getAttribute('data-vw'));}});
 function monoBalao(){if(!U.eu)return;api('/api/pauta?mono=1').then(function(d){var n=(d.itens||[]).filter(function(i){return i.mono&&i.dataMinuta&&!(i.assinado||i.dataAssinatura);}).length;
   ['#c-mono','#c-mono2'].forEach(function(id){var e=$(id);if(e){e.hidden=!n;e.textContent=n?String(n):'';}});}).catch(function(){});}
@@ -3637,7 +3642,7 @@ function sessoesEquipe(primeira){
     var h=hoje(),fut=S.calP.filter(function(s){return s.date>=h&&(s.processos||s.previa);}),pref=S.ses||null;if(!pref)try{pref=localStorage.getItem('eq_ses');}catch(e){}
     S.ses=(pref&&S.calP.some(function(s){return s.date===pref;}))?pref:(fut[0]||S.calP.filter(function(s){return s.processos;}).slice(-1)[0]||S.calP.slice(-1)[0]||{}).date||'';
     $('#ses').innerHTML=S.calP.slice().reverse().map(function(s){return '<option value="'+esc(s.date)+'"'+(s.date===S.ses?' selected':'')+'>'+esc(br(s.date))+(s.hora?' · '+esc(s.hora):'')+(s.processos?' · '+s.processos+' itens':s.previa?' · pré-pauta '+s.previa:' · sem pauta')+'</option>';}).join('');
-    sesTabs();var mesma=!primeira&&S.ses===S.sesAnt,editando=nPend()||(document.activeElement&&$('#lst').contains(document.activeElement)&&/INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName));if(!mesma)S.doc=null;if(!(mesma&&editando))carregar(!primeira);S.sesAnt=S.ses;if(!primeira&&!S.calP.length)toast('Nenhuma pauta liberada para a equipe no momento.');if(!primeira&&!$('#v-inicio').hidden){P.dados=null;painel();}
+    sesTabs();sesUrl();var mesma=!primeira&&S.ses===S.sesAnt,editando=nPend()||(document.activeElement&&$('#lst').contains(document.activeElement)&&/INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName));if(!mesma)S.doc=null;if(!(mesma&&editando))carregar(!primeira);S.sesAnt=S.ses;if(!primeira&&!S.calP.length)toast('Nenhuma pauta liberada para a equipe no momento.');if(!primeira&&!$('#v-inicio').hidden){P.dados=null;painel();}
   }).catch(function(e){if(primeira)falha(e);});
 }
 function falha(e){if(e.status===401){entrada();return;}toast(e.message);$('#lst').innerHTML='<div class="empty">'+esc(e.message)+'</div>';}
@@ -3674,7 +3679,7 @@ function carregar(silencioso){
     .catch(function(e){atualizando(false);if(!vigente(nReq,fReq,sReq))return;if(e.status===404){S.doc={itens:[],previa:[]};render();return;}if(cp&&e.status!==401){toast('Pauta guardada: não consegui atualizar ('+(e.message||e.erro||'erro')+').');return;}falha(e);});
 }
 function marcaSeg(sel,v){Array.prototype.forEach.call(document.querySelectorAll(sel+' button'),function(b){b.setAttribute('aria-pressed',String(b.getAttribute('data-v')===v));});}
-$('#ses').onchange=function(){if(nPend()||gravando){pedeSalvar('Salve ou descarte as alterações antes de trocar de sessão.');this.value=S.ses;sesTabs();return;}S.ses=this.value;S.aberto={};try{localStorage.setItem('eq_ses',S.ses);}catch(e){}sesTabs();carregar();};
+$('#ses').onchange=function(){if(nPend()||gravando){pedeSalvar('Salve ou descarte as alterações antes de trocar de sessão.');this.value=S.ses;sesTabs();return;}S.ses=this.value;S.aberto={};try{localStorage.setItem('eq_ses',S.ses);}catch(e){}sesTabs();sesUrl();carregar();};
 $('#ver').onclick=function(e){var b=e.target.closest('button');if(!b)return;S.lista=b.getAttribute('data-v');marcaSeg('#ver',S.lista);render();};
 /* Monocráticas (editorial): as abas são por situação. Para minuta = ainda com o gabinete (sem minuta, minutada ou revisada); aguardando assinatura = enviada; concluídos = assinada */
 /* sigla da classe para a linha (o nome completo fica na dica); classe fora da lista aparece por extenso */
@@ -5464,6 +5469,7 @@ var INICIO_DESLIGADO=false;
 function triAbrir(sub){var fr=$('#tri-fr');if(!fr)return;var alvo='/cognitio/?embed=1#'+(sub||'acervo');if(!fr.getAttribute('src')){fr.addEventListener('load',function(){try{fr.contentWindow.addEventListener('hashchange',function(){var m=fr.contentWindow.location.hash.slice(1);if(!$('#v-tri').hidden){history.replaceState(null,'','#triagem'+(m?':'+m:''));triSubMarca(m);}});}catch(e){}});fr.setAttribute('src',alvo);}else if(sub){try{fr.contentWindow.location.hash=sub;}catch(e){fr.setAttribute('src',alvo);}}}
 function vista(v, documentosProntos){if(v==='controles'||v==='monitoramento')v='ctrl';
   /* 0.81 · Triagem: #triagem ou #triagem:<módulo> (acervo, triagem, selecao, mono); sem a marca "tria", volta à Pauta */
+  var pm=/^pauta:(\d{4}-\d{2}-\d{2})$/.exec(v||'');if(pm){v='pauta';if(S.ses!==pm[1]){S.ses=pm[1];S.aberto={};try{localStorage.setItem('eq_ses',S.ses);}catch(e){}if(S.fonte==='pauta'&&U.eu){var se=$('#ses');if(se)se.value=S.ses;S.doc=null;sesTabs();carregar();}}}
   var triSub='';if(/^triagem(:|$)/.test(v||'')){triSub=String(v).split(':')[1]||'';v='triagem';}
   if(v==='triagem'&&!(U.tria||U.gestor)){toast('A Triagem é de quem tem a marca "tria" no cadastro da equipe.');v='pauta';}
   $('#v-tri').hidden=v!=='triagem';
@@ -5487,7 +5493,7 @@ function vista(v, documentosProntos){if(v==='controles'||v==='monitoramento')v='
   nxSub(v);
   nxRotulo(v);var hdr=document.querySelector('#app header.nx');if(hdr)hdr.classList.toggle('navcmt',v==='cmt');
   ctlMarca(alvo);
-  try{history.replaceState(null,'','#'+(v==='ctrl'?(alvo||'monitoramento'):v));}catch(e){}if(v==='inicio'&&(!P.dados||!P.dados.entregas||Date.now()-(P.atualizado||0)>30000))painel();
+  try{history.replaceState(null,'','#'+(v==='ctrl'?(alvo||'monitoramento'):v==='pauta'&&S.ses?'pauta:'+S.ses:v));}catch(e){}if(v==='inicio'&&(!P.dados||!P.dados.entregas||Date.now()-(P.atualizado||0)>30000))painel();
   if(alvo)setTimeout(function(){var h=$('#ctl-'+alvo);if(h)h.scrollIntoView({behavior:'smooth',block:'start'});},S.fonte==='ctrl'?60:400);}
 function ctlMarca(a){Array.prototype.forEach.call(document.querySelectorAll('#ctl-sub [data-sub]'),function(b){b.setAttribute('aria-current',String(b.getAttribute('data-sub')===a));});}
 /* ===== 0.81 · Monitoramento › 04 Urgências: a antiga fila das Monocráticas, como tabela (lê /api/pauta?mono=1; edição pela ficha ▤) ===== */

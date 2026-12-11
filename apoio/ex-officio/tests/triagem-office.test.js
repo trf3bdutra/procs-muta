@@ -59,3 +59,12 @@ test('0.81 · subabas sob o menu e Urgências como 01 do Monitoramento', () => {
   assert.match(h, /<p class="ctl-k">01 \/ Atender as urgências<\/p>/);
   assert.match(ler('cognitio/index.html'), /html\.cog-embed #modulos \.cn-b/);
 });
+
+test('0.81 · pautas: subabas verticais no lugar do seletor e endereço próprio por pauta', () => {
+  const h = ler('apoio/ex-officio/index.html');
+  assert.match(h, /href="#pauta:'\+esc\(x\.date\)/);
+  assert.match(h, /function sesUrl\(\)/);
+  assert.match(h, /\/\^pauta:\(\\d\{4\}-\\d\{2\}-\\d\{2\}\)\$\/\.exec\(v\|\|''\)/);
+  assert.match(h, /#v-pauta \.pp-ses label\.trb-sl\[for=ses\]/);
+  assert.match(h, /\.sub-ex\{display:flex;flex-direction:column/);
+});
