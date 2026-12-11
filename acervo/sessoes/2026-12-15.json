@@ -3,7 +3,7 @@
  "versao": 1,
  "nome": "15/12/2026",
  "date": "2026-12-15",
- "atualizadoEm": "2026-12-11T18:38:19.146Z",
+ "atualizadoEm": "2026-12-11T19:22:27.352Z",
  "itens": [
   {
    "cnj": "5007018-67.2024.4.03.6000",
@@ -2837,7 +2837,7 @@
    "obs": "",
    "ctl": {
     "editadoPor": "Bruno",
-    "editadoEm": "2026-11-23T21:05:01.800Z",
+    "editadoEm": "2026-12-11T19:22:27.352Z",
     "historicoDesignacoes": [
      {
       "em": "2026-11-23T21:05:01.800Z",
@@ -2872,7 +2872,17 @@
        "em": "2026-11-26",
        "por": "Index · lote 1512-3s"
       }
-     ]
+     ],
+     "orig": {
+      "juizo": "3ª Vara Federal de Presidente Prudente",
+      "valor": "R$ 1.518,00",
+      "id": "395562213",
+      "data": "2026-07-06",
+      "tipo": "Sentença"
+     },
+     "mpfx": {
+      "id": "401682342"
+     }
     },
     "resJulg": "Proposta: [VALIDAR paradigma] recursos dos réus (FNDE/FUNASA e CAIXA: ilegitimidade passiva, requerimento administrativo prévio) e remessa contra a concessão do abatimento de 26% do saldo devedor (artigo 6º-B da Lei 10.260/2001) [VALIDAR: quem são os recorrentes (IDs 395562218 e 395562223); sentido do parecer ID 401682342]",
     "lote": {
