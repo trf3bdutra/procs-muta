@@ -3,7 +3,7 @@
  "versao": 1,
  "nome": "15/12/2026",
  "date": "2026-12-15",
- "atualizadoEm": "2026-12-11T23:35:49.540Z",
+ "atualizadoEm": "2026-12-11T23:35:58.295Z",
  "itens": [
   {
    "cnj": "5007018-67.2024.4.03.6000",
@@ -80,14 +80,14 @@
    "criterioCorrecao": "escolha manual",
    "julgamento": "",
    "resultado": "",
-   "dataMinuta": "",
+   "dataMinuta": "2026-12-11",
    "dataCorrecao": "",
-   "dataLiberacao": "",
+   "dataLiberacao": "2026-12-11",
    "obs": "",
    "ctl": {
     "midias": "Não se aplica",
-    "editadoPor": "Claude",
-    "editadoEm": "2026-12-07T16:58:54.506Z",
+    "editadoPor": "Bruno",
+    "editadoEm": "2026-12-11T23:35:58.295Z",
     "cartao": {
      "tipoJ": "Apelação",
      "obsGeral": "Sentença (ID 404072631) acolheu a ilegitimidade ativa e a ausência de título pelo acordo administrativo; custas e honorários de 10%. Apelação do exequente (ID 404072632), com pedido de gratuidade. Contrarrazões da FUNASA (ID 404072634): acordo comprovado por fichas financeiras e SIAPE. Preliminares — Apelação: pede o restabelecimento da gratuidade, revogada na sentença porque o exequente recolheu custas, ou o preparo ao final. Contrarrazões da FUNASA: limitação territorial e Tema 1.075; acordo como fundamento autônomo; menciona a afetação do Tema 1.433 sem pedir sobrestamento.",

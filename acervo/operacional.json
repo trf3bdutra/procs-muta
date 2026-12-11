@@ -6,7 +6,7 @@
   "arquivo": "acervo/fonte.json",
   "chave": "processo"
  },
- "atualizado_em": "2026-12-11T23:35:49.897Z",
+ "atualizado_em": "2026-12-11T23:35:59.524Z",
  "registros": [
   {
    "processo": "0000011-75.2025.4.03.6000",
@@ -288601,7 +288601,7 @@
   {
    "processo": "5006692-10.2024.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-11-26T19:35:01.531Z",
+    "atualizado_em": "2026-12-11T23:35:59.524Z",
     "Autos - Inteiro teor": "Peça essencial sem texto",
     "Autos - Peças essenciais sem texto": "404072583 (Procuração/substabelecimento com reserva de poderes)",
     "Autos - Extraído em": "2026-11-21",
@@ -288626,7 +288626,10 @@
     "Lote - Pendências": "[VALIDAR] gratuidade pedida na apelação × custas recolhidas: conferir preparo",
     "Lote - Minuta": "sem minuta no lote",
     "Voto - Resultado": "Proposta: negar provimento à apelação: afastada a limitação territorial, mantida a extinção pelo acordo administrativo (grupo 2) [VALIDAR: gratuidade pedida na apelação × custas recolhidas: conferir preparo]",
-    "Destino": "Sessão"
+    "Destino": "Sessão",
+    "MINUTADO": "2026-12-11",
+    "Data da Liberação": "2026-12-11",
+    "LIBERADO": "Sim"
    },
    "pauta": {
     "sessoes": [
