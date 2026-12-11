@@ -1,7 +1,7 @@
 {
  "schema": "gabcmt.equipe",
  "versao": 1,
- "atualizadoEm": "2026-12-11T18:24:09.985Z",
+ "atualizadoEm": "2026-12-11T18:24:18.790Z",
  "registros": [
   {
    "id": "m-alexander",
@@ -350,7 +350,7 @@
    "cargo": "",
    "minuta": true,
    "correcao": false,
-   "auto": true,
+   "auto": false,
    "papel": "equipe",
    "atribuicoes": [],
    "escopos": [],
@@ -374,7 +374,7 @@
    "cargo": "FC3",
    "minuta": true,
    "correcao": false,
-   "auto": true,
+   "auto": false,
    "papel": "equipe",
    "atribuicoes": [
     "Elaboração de minutas"
@@ -410,7 +410,7 @@
    "cargo": "FC4",
    "minuta": true,
    "correcao": false,
-   "auto": true,
+   "auto": false,
    "papel": "equipe",
    "atribuicoes": [],
    "escopos": [],
