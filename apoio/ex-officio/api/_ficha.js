@@ -228,6 +228,32 @@ const VC = {
   'orig.valor': v => ({ origem: { 'Origem - Valor da causa': v } }), 'orig.custas': v => ({ origem: { 'Sentença - Custas': v } }),
   'orig.honor': v => ({ origem: { 'Sentença - Honorários': v } })
 };
+/* 0.82 · painel da Pauta = prontuário da HERO: o que o painel registrava só no cartão passa a morar na ficha
+   (o painel lê e grava estes campos nela; a HERO mostra os mesmos). [seção, chave, 1 = marca Sim/vazio] */
+const CART_FICHA = {
+  relacionado: ['triagem', 'Recurso relacionado'], 'orig.tutela': ['origem', 'Sentença - Tutela'],
+  'adm.dpu': ['triagem', 'DPU (controle)', 1], 'adm.compId': ['triagem', 'Preparo - ID comprovante'], 'adm.guiaId': ['triagem', 'Preparo - ID guia'],
+  'adm.recolhido': ['triagem', 'Preparo - Valor recolhido'], 'adm.req': ['triagem', 'Regularidade'], 'adm.reqObs': ['triagem', 'Regularidade Manual'],
+  'adm.adv': ['triagem', 'Representação - Advogado'], 'adm.oab': ['triagem', 'Representação - OAB'], 'adm.procId': ['triagem', 'ID da Procuração'], 'adm.subId': ['triagem', 'Representação - Substabelecimento'],
+  'ed.vicio': ['triagem', 'ED - Vício'], 'ed.ponto': ['triagem', 'ED - Ponto'],
+  'agint.sintese': ['triagem', 'Impugnada - Síntese'], 'agint.fund': ['triagem', 'AgInt - Fundamentos'], 'jr.tema': ['triagem', 'Retratação - Tema'], 'jr.trib': ['triagem', 'Retratação - Tribunal'],
+  'jr.ed': ['triagem', 'Retratação - ED'], 'jr.questao': ['triagem', 'Retratação - Síntese'],
+  'ai.hip': ['triagem', 'AI - Hipótese'], 'ai.efeito': ['triagem', 'AI - Efeito suspensivo'],
+  'rem.hip': ['triagem', 'Reexame - Hipótese'], 'rem.proveito': ['triagem', 'Reexame - Proveito econômico'],
+  'jul.coment': ['producao', 'Rev - Nota de atenção']
+};
+/* ID e data da decisão impugnada: ED, agravo interno e retratação usam o mesmo par da ficha, e o agravo de instrumento usa o da decisão
+   do 1º grau. O cartão pode guardar blocos de outras espécies, então vale o bloco da espécie do julgamento (ou o primeiro preenchido). */
+const IMPUG = { ed: ['triagem', 'Impugnada'], agint: ['triagem', 'Impugnada'], jr: ['triagem', 'Impugnada'], ai: ['origem', '1G - Decisão'] };
+const especieCartao = t => { t = String(t || '').toLowerCase(); return /embargos de declar/.test(t) ? 'ed' : /agravo interno/.test(t) ? 'agint' : /retrata/.test(t) ? 'jr' : /agravo de instrumento/.test(t) ? 'ai' : ''; };
+function impugnadaDoCartao(c, tj) {
+  const e = especieCartao(tj) || Object.keys(IMPUG).find(k => c[k] && typeof c[k] === 'object' && (c[k].id || c[k].data));
+  const b = e && c[e] && typeof c[e] === 'object' ? c[e] : null; if (!b) return null;
+  const [s, pre] = IMPUG[e], sep = pre === 'Impugnada' ? ' - ' : ' ', o = {};
+  if (b.id !== undefined) o[pre + sep + 'ID'] = String(b.id == null ? '' : b.id);
+  if (b.data !== undefined) o[pre + sep + 'Data'] = String(b.data == null ? '' : b.data);
+  return Object.keys(o).length ? { [s]: o } : null;
+}
 /* ID e data da decisão de origem: na sentença, os campos da sentença; nas demais decisões (interlocutória, monocrática, acórdão), os da decisão recorrida */
 const VC_SENT = { 'orig.id': 'Sentença - ID', 'orig.data': 'Sentença - Data' };
 const VC_DEC = { 'orig.id': '1G - Decisão ID', 'orig.data': '1G - Decisão Data' };
@@ -278,6 +304,9 @@ const VCI = { tipoJ: ['triagem', 'Tipo de Julgamento'], especificidades: ['triag
   'jul.fund': ['producao', 'Voto - Descrição'], 'jul.topico': ['producao', 'Tópico-síntese'],
   subassuntos: ['triagem', 'Tema'], assuntoDet: ['triagem', 'Assunto detalhado'], 'orig.juizo': ['origem', 'Origem - Juízo'], 'orig.julgador': ['origem', 'Origem - Julgador'],
   'orig.valor': ['origem', 'Origem - Valor da causa'], 'orig.custas': ['origem', 'Sentença - Custas'], 'orig.honor': ['origem', 'Sentença - Honorários'] };
+/* campos do painel que moram só na ficha (CART_FICHA, acima): valem nos dois sentidos */
+Object.keys(CART_FICHA).forEach(p => { const [s, k, b] = CART_FICHA[p];
+  VC[p] = v => ({ [s]: { [k]: b ? (v === true || v === 'true' ? 'Sim' : '') : String(v == null ? '' : v) } }); VCI[p] = [s, k, b]; });
 /* ficha → decisão de origem do cartão: ID e data da sentença, quando o cartão não registra outro tipo de decisão */
 function origDaFicha(r, orig) {
   const g = (r && r.origem) || {}, o = Object.assign({}, orig || {});
@@ -293,6 +322,9 @@ function cartaoDaFicha(r, base) {
   Object.keys(VCI).forEach(p => { const [s, k, b] = VCI[p], v = ((r && r[s]) || {})[k]; if (!v) return;
     const ks = p.split('.'); let o = c; ks.slice(0, -1).forEach(x => { o = o[x] = (o[x] && typeof o[x] === 'object') ? o[x] : {}; }); o[ks[ks.length - 1]] = b ? (v === 'Sim' || v === '2') : v; });
   c.detalhamento=detalhamento(r&&r.triagem);
+  { const tr0 = (r && r.triagem) || {}, og0 = (r && r.origem) || {}, e = especieCartao(c.tipoJ || tr0['Tipo de Julgamento']);
+    if (e) { const [sx, pre] = IMPUG[e], sep = pre === 'Impugnada' ? ' - ' : ' ', fo = sx === 'origem' ? og0 : tr0, id = fo[pre + sep + 'ID'], dt = fo[pre + sep + 'Data'];
+      if (id || dt) { c[e] = c[e] && typeof c[e] === 'object' ? c[e] : {}; if (id) c[e].id = id; if (dt) c[e].data = dt; } } }
   const og = origDaFicha(r, c.orig); if (og) c.orig = og;
   /* remessa necessária e multa do julgamento, de volta ao painel */
   const tr = (r && r.triagem) || {}, pr = (r && r.producao) || {}, rc = tr['Reexame - Cabimento'], tj = c.tipoJ || tr['Tipo de Julgamento'] || '';
@@ -356,6 +388,7 @@ function doCartao(campos, cartao) {
   if (o && (!o.tipo || o.tipo === 'Sentença')) Object.keys(VC_SENT).forEach(p => { const v = o[p.slice(5)]; if (v !== undefined) junta(m, { origem: { [VC_SENT[p]]: String(v == null ? '' : v) } }); });
   if (o && o.tipo && o.tipo !== 'Sentença') Object.keys(VC_DEC).forEach(p => { const v = o[p.slice(5)]; if (v !== undefined) junta(m, { origem: { [VC_DEC[p]]: String(v == null ? '' : v) } }); });
   if (o && 'tipo' in o) junta(m, { origem: { 'Decisão recorrida - Tipo': String(o.tipo || '') } });
+  { const im = impugnadaDoCartao(c, c.tipoJ || (m.triagem || {})['Tipo de Julgamento']); if (im) junta(m, im); }
   if (o && o.tipo) junta(m, { origem: o.tipo === 'Sentença' ? { '1G - Sentença recorrida': 'Sim', '1G - Decisão recorrida': '' } : { '1G - Decisão recorrida': 'Sim', '1G - Sentença recorrida': '' } });
   const jl = c.jul && typeof c.jul === 'object' ? c.jul : null;
   if (jl && ('remessa' in jl || 'multa' in jl)) m[RES] = { remessa: 'remessa' in jl ? (jl.remessa === true || jl.remessa === 'true') : null, multa: 'multa' in jl ? String(jl.multa == null ? '' : jl.multa) : null, tipoJ: String(c.tipoJ || '') };

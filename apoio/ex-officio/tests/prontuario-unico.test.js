@@ -128,3 +128,20 @@ test('painel do Office → ficha: decisão de origem, remessa necessária e mult
   const c=F.cartaoDaFicha(r,{orig:{tipo:'Sentença'},tipoJ:'Agravo Interno'});
   assert.equal(c.orig.tipo,'Acórdão');assert.equal(c.orig.id,'777');assert.equal(c.jul.multa,'Sem multa');
 });
+
+/* 0.82: o que o painel da Pauta guardava só no cartão mora na ficha, nos dois sentidos */
+test('cartão ↔ ficha 0.82: campos antes só do cartão, decisão impugnada pela espécie', () => {
+  const m = FICHA.doCartao({}, { tipoJ: 'Agravo Interno', relacionado: '5000001-00.2025.4.03.6000', adm: { dpu: true, compId: '11', guiaId: '12', adv: 'Advogada X', oab: 'MS 1', procId: '13', subId: '14' }, ed: { id: '' }, agint: { id: '21', data: '2026-03-04', fund: 'Ausência de impugnação' }, jul: { coment: 'Conferir honorários' } });
+  assert.equal(m.triagem['Recurso relacionado'], '5000001-00.2025.4.03.6000');
+  assert.equal(m.triagem['DPU (controle)'], 'Sim');
+  assert.equal(m.triagem['Preparo - ID comprovante'], '11');
+  assert.equal(m.triagem['Representação - Advogado'], 'Advogada X');
+  assert.equal(m.triagem['Representação - Substabelecimento'], '14');
+  assert.equal(m.triagem['Impugnada - ID'], '21', 'bloco vazio de outra espécie não apaga');
+  assert.equal(m.triagem['AgInt - Fundamentos'], 'Ausência de impugnação');
+  assert.equal(m.producao['Rev - Nota de atenção'], 'Conferir honorários');
+  const c = FICHA.cartaoDaFicha({ triagem: { 'Tipo de Julgamento': 'Embargos de Declaração', 'Impugnada - ID': '31', 'ED - Vício': 'Omissão', 'DPU (controle)': 'Sim', 'Representação - OAB': 'MS 2' } }, {});
+  assert.equal(c.ed.id, '31'); assert.equal(c.ed.vicio, 'Omissão'); assert.equal(c.adm.dpu, true); assert.equal(c.adm.oab, 'MS 2');
+  const ai = FICHA.doCartao({}, { tipoJ: 'Agravo de instrumento', ai: { id: '41', hip: 'Tutela provisória' } });
+  assert.equal(ai.origem['1G - Decisão ID'], '41'); assert.equal(ai.triagem['AI - Hipótese'], 'Tutela provisória');
+});

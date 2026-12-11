@@ -16,7 +16,21 @@
        "tipo": "texto",
        "secao": "origem",
        "apelido": "juizo_origem",
-       "subgrupo": "Origem e dados do processo"
+       "subgrupo": "Origem e dados do processo",
+       "sugestoes": [
+        "1ª Vara Federal de Campo Grande",
+        "2ª Vara Federal de Campo Grande",
+        "4ª Vara Federal de Campo Grande",
+        "6ª Vara Federal de Campo Grande",
+        "1ª Vara Federal de Dourados",
+        "2ª Vara Federal de Dourados",
+        "1ª Vara Federal de Três Lagoas",
+        "1ª Vara Federal de Naviraí",
+        "1ª Vara Federal de Ponta Porã",
+        "2ª Vara Federal de Ponta Porã",
+        "1ª Vara Federal de Corumbá",
+        "1ª Vara Federal de Coxim"
+       ]
       },
       {
        "rotulo": "Julgador(a) de origem",
@@ -153,7 +167,16 @@
        "tipo": "texto",
        "secao": "origem",
        "apelido": "sentenca_honorarios",
-       "subgrupo": "Sentença"
+       "subgrupo": "Sentença",
+       "sugestoes": [
+        "10% sobre o valor da causa",
+        "10% sobre o valor da condenação",
+        "Percentuais mínimos do CPC, art. 85, § 3º",
+        "Sucumbência recíproca",
+        "Exigibilidade suspensa (CPC, art. 98, § 3º)",
+        "Sem honorários (mandado de segurança: Lei 12.016/2009, art. 25)",
+        "Sem condenação em honorários"
+       ]
       },
       {
        "rotulo": "Custas / gratuidade",
@@ -161,7 +184,14 @@
        "tipo": "texto",
        "secao": "origem",
        "apelido": "sentenca_custas",
-       "subgrupo": "Sentença"
+       "subgrupo": "Sentença",
+       "sugestoes": [
+        "Isenção · ente público (Lei 9.289/1996, art. 4º, I)",
+        "Isenção · justiça gratuita (Lei 9.289/1996, art. 4º, II)",
+        "Custas recolhidas",
+        "Custas na forma da lei",
+        "Sem condenação em custas"
+       ]
       },
       {
        "rotulo": "Resultado",
@@ -1457,6 +1487,14 @@
        "apelido": "assunto_detalhado"
       },
       {
+       "rotulo": "Recurso relacionado",
+       "chave": "Recurso relacionado",
+       "tipo": "texto",
+       "secao": "triagem",
+       "regra": "outro recurso do mesmo caso julgado em conjunto ou já julgado (ex.: Apelação relacionada nº …); vem do painel da Pauta",
+       "apelido": "recurso_relacionado"
+      },
+      {
        "rotulo": "Outros assuntos",
        "chave": "Outros assuntos",
        "tipo": "texto-longo",
@@ -1841,7 +1879,18 @@
        "tipo": "texto",
        "secao": "triagem",
        "apelido": "tipo_julgamento",
-       "regra": "Campo único de tipos de julgamento; seleção múltipla conforme vocabulário da HERO18810, preservando formato de armazenamento existente."
+       "regra": "Campo único de tipos de julgamento; seleção múltipla conforme vocabulário da HERO18810, preservando formato de armazenamento existente.",
+       "sugestoes": [
+        "Primeiro julgamento",
+        "Apelação",
+        "Remessa Necessária",
+        "Agravo de Instrumento",
+        "Embargos de Declaração",
+        "Agravo Interno",
+        "Juízo de retratação",
+        "Primeiro julgamento + Embargos de declaração",
+        "Primeiro julgamento + Agravo interno"
+       ]
       },
       {
        "rotulo": "Situação da triagem",
@@ -1861,7 +1910,10 @@
        "tipo": "texto",
        "secao": "triagem",
        "apelido": "selecao_previa",
-       "regra": "Banco de reserva ou sessão disponível cadastrada; não equivale à inclusão formal em pauta. Destino final Colegiado e pronunciamento Acórdão."
+       "regra": "Banco de reserva ou sessão disponível cadastrada; não equivale à inclusão formal em pauta. Destino final Colegiado e pronunciamento Acórdão.",
+       "sugestoes": [
+        "SELECIONADO PREVIAMENTE"
+       ]
       },
       {
        "rotulo": "Situação para julgar",
@@ -2125,7 +2177,16 @@
        "tipo": "texto",
        "secao": "origem",
        "apelido": "proxima_acao",
-       "regra": "Etapa intermediária: vista ao MPF, diligência, intimação, sobrestamento ou verificação de prevenção, entre outras. Não altera o destino final."
+       "regra": "Etapa intermediária: vista ao MPF, diligência, intimação, sobrestamento ou verificação de prevenção, entre outras. Não altera o destino final.",
+       "sugestoes": [
+        "Conferir a tempestividade",
+        "Conferir o comprovante do preparo",
+        "Conferir a intimação da sentença",
+        "Conferir a gratuidade na origem",
+        "Despacho de intimação para o preparo em dobro",
+        "Decisão monocrática no agravo",
+        "Despacho: resposta ao agravo interno"
+       ]
       },
       {
        "rotulo": "Conferência dos autos",
@@ -2691,7 +2752,10 @@
        "chave": "DPU (controle)",
        "tipo": "texto",
        "secao": "triagem",
-       "apelido": "dpu_controle"
+       "apelido": "dpu_controle",
+       "sugestoes": [
+        "Sim"
+       ]
       },
       {
        "rotulo": "Representação",
@@ -2716,6 +2780,27 @@
        "apelido": "procuracao_id"
       },
       {
+       "rotulo": "Advogado(a) do recorrente",
+       "chave": "Representação - Advogado",
+       "tipo": "texto",
+       "secao": "triagem",
+       "apelido": "representacao_advogado"
+      },
+      {
+       "rotulo": "OAB",
+       "chave": "Representação - OAB",
+       "tipo": "texto",
+       "secao": "triagem",
+       "apelido": "representacao_oab"
+      },
+      {
+       "rotulo": "ID do substabelecimento",
+       "chave": "Representação - Substabelecimento",
+       "tipo": "texto",
+       "secao": "triagem",
+       "apelido": "substabelecimento_id"
+      },
+      {
        "rotulo": "Observação do impedimento",
        "chave": "Observação do Impedimento",
        "tipo": "texto",
@@ -2729,7 +2814,12 @@
        "secao": "triagem",
        "calculado": true,
        "regra": "calculada pelo app a partir de tempestividade, preparo e representação",
-       "apelido": "regularidade"
+       "apelido": "regularidade",
+       "sugestoes": [
+        "Regular",
+        "Representação ainda não verificada.",
+        "Pendência a sanar"
+       ]
       },
       {
        "rotulo": "Regularidade · observação",
@@ -2844,7 +2934,17 @@
        "tipo": "texto",
        "secao": "triagem",
        "apelido": "ajg",
-       "subgrupo": "Preparo · gratuidade"
+       "subgrupo": "Preparo · gratuidade",
+       "sugestoes": [
+        "Sim",
+        "Deferida",
+        "Deferida na sentença",
+        "Deferida e mantida na sentença",
+        "Pedida no recurso",
+        "Indeferida",
+        "Não requerida",
+        "A conferir"
+       ]
       },
       {
        "rotulo": "Impedimento / suspeição",
@@ -2983,6 +3083,29 @@
        "secao": "triagem",
        "tipo": "texto-longo",
        "apelido": "reexame_fundamento"
+      },
+      {
+       "rotulo": "Hipótese da remessa (art. 496)",
+       "chave": "Reexame - Hipótese",
+       "tipo": "lista",
+       "secao": "triagem",
+       "opcoes": [
+        "Contra ente público",
+        "Embargos à execução fiscal"
+       ],
+       "apelido": "reexame_hipotese"
+      },
+      {
+       "rotulo": "Proveito econômico (remessa)",
+       "chave": "Reexame - Proveito econômico",
+       "tipo": "texto",
+       "secao": "triagem",
+       "apelido": "reexame_proveito",
+       "sugestoes": [
+        "Inferior a 1.000 salários mínimos (CPC, art. 496, § 3º, I)",
+        "Superior a 1.000 salários mínimos",
+        "Ilíquido"
+       ]
       },
       {
        "chave": "AgInt - Impugnação específica",
@@ -3249,7 +3372,14 @@
        "chave": "ED - Vício",
        "tipo": "texto",
        "secao": "triagem",
-       "apelido": "ed_vicio"
+       "apelido": "ed_vicio",
+       "sugestoes": [
+        "Omissão",
+        "Contradição",
+        "Obscuridade",
+        "Erro material",
+        "Omissão e contradição"
+       ]
       },
       {
        "rotulo": "Ponto dos embargos",
@@ -3257,6 +3387,45 @@
        "tipo": "texto-longo",
        "secao": "triagem",
        "apelido": "ed_ponto"
+      }
+     ]
+    },
+    {
+     "grupo": "Agravo de instrumento",
+     "quando": {
+      "campo": "triagem.Tipo de Julgamento",
+      "valor": "Agravo de instrumento",
+      "operador": "contem_tipo"
+     },
+     "campos": [
+      {
+       "rotulo": "Hipótese de cabimento (art. 1.015)",
+       "chave": "AI - Hipótese",
+       "tipo": "lista",
+       "secao": "triagem",
+       "opcoes": [
+        "Tutela provisória",
+        "Mérito do processo",
+        "Exibição de documento",
+        "Intervenção de terceiros",
+        "Execução / cumprimento",
+        "Tema 988 · urgência",
+        "Outra"
+       ],
+       "apelido": "ai_hipotese"
+      },
+      {
+       "rotulo": "Efeito suspensivo / tutela recursal",
+       "chave": "AI - Efeito suspensivo",
+       "tipo": "lista",
+       "secao": "triagem",
+       "opcoes": [
+        "Não requerido",
+        "Deferido",
+        "Indeferido",
+        "Pendente de análise"
+       ],
+       "apelido": "ai_efeito"
       }
      ]
     },
@@ -3628,14 +3797,25 @@
        "chave": "Voto - Honorários",
        "tipo": "texto",
        "secao": "producao",
-       "apelido": "honorarios_julgamento"
+       "apelido": "honorarios_julgamento",
+       "sugestoes": [
+        "Majorados (CPC, art. 85, § 11)",
+        "Mantidos",
+        "Invertidos",
+        "Fixados",
+        "Redistribuídos",
+        "Sem honorários recursais"
+       ]
       },
       {
        "rotulo": "Tópico-síntese",
        "chave": "Tópico-síntese",
        "tipo": "texto",
        "secao": "producao",
-       "apelido": "topico_sintese"
+       "apelido": "topico_sintese",
+       "sugestoes": [
+        "Não"
+       ]
       },
       {
        "rotulo": "Mídias necessárias",
@@ -3793,7 +3973,10 @@
        "chave": "Tópico-síntese",
        "tipo": "texto",
        "secao": "producao",
-       "apelido": "topico_sintese"
+       "apelido": "topico_sintese",
+       "sugestoes": [
+        "Não"
+       ]
       },
       {
        "rotulo": "Fundamentos da decisão",
