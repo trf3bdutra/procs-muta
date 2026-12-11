@@ -6296,7 +6296,10 @@ var PN={t:[],equipe:[],ed:null};
 var ETAPAS=[['todo','A fazer'],['doing','Em andamento'],['review','Em revisão'],['done','Concluída']],URK={Urgente:0,Alta:1,'Média':2,Baixa:3};
 function pendencias(sync){var r=sync?api('/api/pendencias?sync=1',{method:'POST',body:'{}'}):api('/api/pendencias');
   return r.then(function(j){PN.t=j.tasks||[];PN.equipe=j.equipe||[];if(j.travas)PN.travas=j.travas;quadro();})
-   .catch(function(e){if(sync&&e.status!==401)return pendencias(false);if(e.status!==401)$('#board').innerHTML='<p class="mut">Não foi possível carregar o quadro: '+esc(e.message)+'</p>';});}
+   .catch(function(e){if(sync&&e.status!==401)return pendencias(false);if(e.status===401)return;
+     /* falha numa renovação (ex.: cota do GitHub esgotada): o quadro já carregado fica na tela, com aviso */
+     if(PN.t.length){toast('Quadro não atualizado agora: '+e.message+'. Mostrando a última versão carregada.');return;}
+     $('#board').innerHTML='<p class="mut">Não foi possível carregar o quadro: '+esc(e.message)+'</p>';});}
 function quadro(){
   var eu=nq(U.eu),abertas=PN.t.filter(function(t){return t.stage!=='done';}),minhas=eu?abertas.filter(function(t){return nq(t.assignee)===eu;}):[];
   var b=$('#c-pen');b.hidden=!minhas.length;b.textContent=minhas.length;

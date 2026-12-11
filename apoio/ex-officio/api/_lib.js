@@ -47,14 +47,44 @@ function etagGuardar(k, v) { const a = ETAG.get(k); if (a) { ETAG_BYTES -= a.buf
   ETAG.set(k, v); ETAG_BYTES += v.buf.length;
   for (const [kk, vv] of ETAG) { if (ETAG_BYTES <= ETAG_MAX || kk === k) break; ETAG.delete(kk); ETAG_BYTES -= vv.buf.length; } }
 function etagLimpar() { ETAG.clear(); ETAG_BYTES = 0; }
+/* Cota esgotada (11/12/2026): a cota de 5.000 chamadas por hora é do usuário trf3bdutra, somando todos os tokens dele
+   (Vercel, Ab Initio, planilhas, scripts). Quando o GitHub responde "rate limit" (403/429), esta instância:
+   - para de chamar o GitHub até o horário de renovação informado (x-ratelimit-reset ou retry-after), sem gastar mais;
+   - nas leituras, devolve a última cópia guardada do arquivo (pode estar alguns minutos atrasada), com cabeçalho de aviso;
+   - sem cópia, responde 503 com a hora em que a cota volta.
+   Gravações não usam cópia: falham com a mesma mensagem e nada se perde no repositório. */
+let COTA_ATE = 0, COTA_AVISO = 0;
+const horaMS = t => new Date(t - FUSO).toISOString().slice(11, 16);
+function cotaErro(c) {
+  const buf = Buffer.from(JSON.stringify({ message: 'cota da API do GitHub esgotada; volta às ' + horaMS(COTA_ATE) + ' (horário de MS)' }));
+  if (c) return { status: 200, ok: true, tipo: c.tipo, buf: c.buf, cache: true, atrasada: true };
+  return { status: 503, ok: false, tipo: 'application/json', buf, cota: true };
+}
+function cotaLer(r, txt) {
+  if (r.status !== 403 && r.status !== 429) return false;
+  const resta = r.headers.get('x-ratelimit-remaining'), depois = Number(r.headers.get('retry-after') || 0);
+  if (resta !== '0' && !depois && !/rate limit/i.test(txt)) return false;
+  const reset = Number(r.headers.get('x-ratelimit-reset') || 0) * 1000;
+  COTA_ATE = Math.max(COTA_ATE, depois ? Date.now() + depois * 1000 : reset > Date.now() ? reset : Date.now() + 60e3);
+  console.warn('[github] cota esgotada até ' + new Date(COTA_ATE).toISOString());
+  return true;
+}
+/* registra no log da Vercel a cota que resta, para achar quem gasta (no máximo um aviso a cada 5 minutos, só abaixo de 1.500) */
+function cotaRegistrar(r) {
+  const resta = Number(r.headers.get('x-ratelimit-remaining')), lim = r.headers.get('x-ratelimit-limit');
+  if (!isNaN(resta) && resta < 1500 && Date.now() - COTA_AVISO > 300e3) { COTA_AVISO = Date.now(); console.warn('[github] cota restante ' + resta + '/' + lim); }
+}
 /* fetch para a API do GitHub com o cache acima; devolve {status, ok, tipo, buf} (buf: Buffer) */
 async function ghFetch(url, init = {}) {
   const metodo = String(init.method || 'GET').toUpperCase(), le = metodo === 'GET', h = Object.assign({}, init.headers || {});
   const k = url + '|' + (h.Accept || h.accept || ''), c = le ? ETAG.get(k) : null;
+  if (Date.now() < COTA_ATE) return cotaErro(c);
   if (c && c.etag) h['If-None-Match'] = c.etag;
   const r = await fetch(url, Object.assign({}, init, { headers: h }));
   if (le && r.status === 304 && c) { ETAG.delete(k); ETAG.set(k, c); return { status: 200, ok: true, tipo: c.tipo, buf: c.buf, cache: true }; }
   const buf = Buffer.from(await r.arrayBuffer()), tipo = r.headers.get('content-type') || '';
+  if (cotaLer(r, buf.toString('utf8', 0, 400))) return cotaErro(c);
+  cotaRegistrar(r);
   if (!le) etagLimpar();
   else if (r.ok && r.headers.get('etag')) etagGuardar(k, { etag: r.headers.get('etag'), buf, tipo });
   return { status: r.status, ok: r.ok, tipo, buf };
