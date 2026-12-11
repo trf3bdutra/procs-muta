@@ -147,6 +147,17 @@ main{max-width:1320px;margin:0 auto;padding:18px 22px 60px}
 /* cada página do Monitoramento mostra só o corpo da própria seção (o corpo fica fora do .ctl-sec do título) */
 #v-pauta.ctl[data-ctl=geral] :is(#urgencias,#metas),#v-pauta.ctl[data-ctl=urgencias] :is(#metas,#sobr,#sens),#v-pauta.ctl[data-ctl=metas] :is(#urgencias,#sobr,#sens){display:none!important}
 .sub-ex small{font:inherit;letter-spacing:.04em;color:inherit;opacity:.8}
+#urgencias .ut-vf{flex:0 0 auto}
+#urgencias .ut-seg{display:inline-flex;height:34px;border:1px solid var(--el2);background:var(--ew)}
+#urgencias .ut-seg button{display:inline-flex;align-items:center;gap:6px;padding:0 12px;border:0;border-right:1px solid var(--el);background:transparent;font:600 12.5px var(--font);color:var(--em);cursor:pointer;white-space:nowrap}
+#urgencias .ut-seg button:last-child{border-right:0}
+#urgencias .ut-seg button:hover{color:var(--eg)}
+#urgencias .ut-seg button[aria-pressed=true]{background:color-mix(in srgb,var(--eg) 13%,var(--ew));color:var(--eg);box-shadow:inset 0 -2px 0 var(--eo)}
+#urgencias .ut-seg b{font:500 11px var(--emono,monospace);color:inherit}
+#urgencias .ut-hist .ut-nota{margin:0;max-width:none;padding:8px 12px;border-bottom:1px solid var(--el);background:color-mix(in srgb,var(--eo) 8%,var(--ew));font-size:12px;color:var(--em)}
+#urgencias .ut-hist .ut-nota b{color:var(--ei)}
+#urgencias:has(.ut-hist) .ct-cards{opacity:.55}
+#urgencias .ut-ir{margin-left:8px;border:0;background:none;padding:0;font:600 12px var(--font);color:var(--eg);cursor:pointer;text-decoration:underline}
 #urgencias .ut-vis{margin:0 0 12px}#urgencias .ut-vis b{font-family:'JetBrains Mono',monospace;font-weight:500;margin-left:4px}#urgencias .ut-nota{margin:0 0 12px;max-width:760px;font-size:13px;color:#5d6b72}
 .sub-ex .sub-ex-mono{border-bottom:2px solid #d8d3c6!important}.sub-ex .sub-ex-sep{padding-top:10px}html[data-theme=dark] .sub-ex .sub-ex-mono{border-bottom-color:#1e3747!important}
 .sub-ex button[aria-current=true],.sub-ex a[aria-current=true]{color:#203b39;font-weight:700;background:#fff;box-shadow:inset 3px 0 0 #a57829}
@@ -5734,8 +5745,8 @@ function renderUrgT(){var el=$('#urgencias');if(!el)return;if(!UT.dados){carrega
   var q=String(UT.q||'').toLowerCase(),V=T.filter(function(x){if(!hist){if(UT.f==='alta'){var n=UT_NIV[(x.ctl||{}).urgNivel];if(!(n===0||n===1))return false;}if(UT.f==='sem'&&x.servidor)return false;if(UT.f==='pronta'&&!/Minuta pronta/.test((x.ctl||{}).urgSit||''))return false;}
     return !q||[x.cnj,x.partes,x.assunto,x.classe,(x.ctl||{}).urgTipo,(x.ctl||{}).urgObs,x.servidor].join(' ').toLowerCase().indexOf(q)>=0;});
   V.sort(function(a,b){var na=UT_NIV[(a.ctl||{}).urgNivel],nb=UT_NIV[(b.ctl||{}).urgNivel];na=na==null?9:na;nb=nb==null?9:nb;return na-nb||String((a.ctl||{}).urgEm||a.desde||'9').localeCompare(String((b.ctl||{}).urgEm||b.desde||'9'));});
-  var abas='<div class="seg ut-vis" role="group" aria-label="Urgências"><button type="button" data-ut-h="0" aria-pressed="'+(!hist)+'">Atuais <b>'+A.length+'</b></button><button type="button" data-ut-h="1" aria-pressed="'+hist+'">Históricas <b>'+H.length+'</b></button></div>';
-  var cards=hist?'':ctCard('data-ut-f','',!UT.f,'Atuais',A.length,'chegaram com urgência desde 11/12, não apreciadas')+ctCard('data-ut-f','alta',UT.f==='alta','Mesmo dia ou 24 h',nA,'urgentíssima ou urgente')+ctCard('data-ut-f','sem',UT.f==='sem','Sem minutante',nS,'designar')+ctCard('data-ut-f','pronta',UT.f==='pronta','Minuta pronta',nM,'aguardando apreciação');
+  var abas='<div class="ct-fl ut-vf"><span>Vista</span><div class="ut-seg" role="group" aria-label="Urgências atuais ou históricas"><button type="button" data-ut-h="0" aria-pressed="'+(!hist)+'">Atuais <b>'+A.length+'</b></button><button type="button" data-ut-h="1" aria-pressed="'+hist+'" title="Registradas antes de 11/12/2026: não avisam nem entram nos indicadores">Históricas <b>'+H.length+'</b></button></div></div>';
+  var cards=ctCard('data-ut-f','',!hist&&!UT.f,'Atuais',A.length,'chegaram com urgência desde 11/12, não apreciadas')+ctCard('data-ut-f','alta',!hist&&UT.f==='alta','Mesmo dia ou 24 h',nA,'urgentíssima ou urgente')+ctCard('data-ut-f','sem',!hist&&UT.f==='sem','Sem minutante',nS,'designar')+ctCard('data-ut-f','pronta',!hist&&UT.f==='pronta','Minuta pronta',nM,'aguardando apreciação');
   var rows=V.map(function(x){var c=x.ctl||{},k=dg(x.cnj),esp=diasDesde(c.urgEm||''),dt=diasDesde(x.desde),alta=!hist&&(UT_NIV[c.urgNivel]===0||UT_NIV[c.urgNivel]===1);
     return '<tr class="mtr ct-r'+(alta?' mpd':'')+'" data-k="'+k+'"><td><span class="cnj">'+esc(x.cnj)+'<button class="fdb-b" data-fd-cnj="'+k+'" title="Ficha completa do processo">▤</button></span><small class="pt">'+esc([clSig(x.classe),hist?'histórica · anterior a 11/12':''].filter(Boolean).join(' · '))+'</small><small class="pt">'+esc(x.partes||'')+'</small></td>'+
       '<td><span class="tg sn">'+esc(c.urgTipo)+'</span>'+(c.urgNivel?'<small class="pt'+(alta?' pd':'')+'">'+esc(c.urgNivel)+'</small>':'')+(c.urgObs?'<small class="pt">'+esc(String(c.urgObs).slice(0,120))+'</small>':'')+'</td>'+
@@ -5743,9 +5754,10 @@ function renderUrgT(){var el=$('#urgencias');if(!el)return;if(!UT.dados){carrega
       '<td>'+esc(c.urgSit||'Pendente · não apreciada')+'</td>'+
       '<td>'+(x.servidor?esc(x.servidor):(hist?'<span class="mut">—</span>':'<span class="mut pd">sem minutante</span>'))+(x.mono?'<small class="pt">monocrática</small>':'')+'</td>'+
       '<td><div class="wr">'+esc(String(x.tarefa||'').replace(/^\[[^\]]*\]\s*/,''))+'</div>'+(dt!=null?'<small class="pt">há '+dt+' dias</small>':'')+'</td></tr>';}).join('');
-  el.innerHTML=abas+(hist?'<p class="ut-nota">Históricas: urgências já registradas na ficha antes de 11/12/2026. Não avisam nem entram nos indicadores; ficam aqui para consulta e para encerrar (apreciar ou afastar) pela ficha ▤.</p>':ctPainel(cards,''))+'<div class="ct-box"><div class="ct-fb"><label class="ct-fl ct-q">Buscar<input type="search" id="ut-q" placeholder="Processo, partes, assunto, medida, minutante" value="'+esc(UT.q)+'"></label><span class="ct-n"><b>'+V.length+'</b> de '+T.length+' visíveis</span></div>'+
-    ctTabela([['Processo',200],['Medida e nível',180],['Pedido em',110],['Apreciação',160],['Minutante',130],['Na tarefa',190]],rows,hist?'Nenhuma urgência histórica em aberto.':'Nenhuma urgência atual neste filtro.',UT)+'</div>';}
-$('#urgencias').addEventListener('click',function(e){var h=e.target.closest('[data-ut-h]');if(h){UT.h=h.getAttribute('data-ut-h')==='1';UT.f='';renderUrgT();return;}var b=e.target.closest('[data-ut-f]');if(b){UT.f=b.getAttribute('data-ut-f');renderUrgT();}});
+  var vazio=hist?'Nenhuma urgência histórica em aberto.':'Nenhuma urgência atual neste filtro.'+(H.length&&!UT.f&&!q?' <button type="button" class="ut-ir" data-ut-h="1">Ver as '+H.length+' históricas →</button>':'');
+  el.innerHTML=ctPainel(cards,'')+'<div class="ct-box'+(hist?' ut-hist':'')+'"><div class="ct-fb">'+abas+'<label class="ct-fl ct-q">Buscar<input type="search" id="ut-q" placeholder="Processo, partes, assunto, medida, minutante" value="'+esc(UT.q)+'"></label><span class="ct-n"><b>'+V.length+'</b> de '+T.length+' visíveis</span></div>'+(hist?'<p class="ut-nota"><b>Históricas</b> · registradas na ficha antes de 11/12/2026. Não avisam nem entram nos indicadores; encerre (aprecie ou afaste) pela ficha ▤.</p>':'')+
+    ctTabela([['Processo',200],['Medida e nível',180],['Pedido em',110],['Apreciação',160],['Minutante',130],['Na tarefa',190]],rows,vazio,UT)+'</div>';}
+$('#urgencias').addEventListener('click',function(e){var h=e.target.closest('[data-ut-h]');if(h){UT.h=h.getAttribute('data-ut-h')==='1';UT.f='';renderUrgT();return;}var b=e.target.closest('[data-ut-f]');if(b){UT.h=false;UT.f=b.getAttribute('data-ut-f');renderUrgT();}});
 $('#urgencias').addEventListener('input',function(e){if(e.target.id!=='ut-q')return;var v=e.target.value;clearTimeout(UT.t);UT.t=setTimeout(function(){UT.q=v;renderUrgT();var q=$('#ut-q');if(q){q.focus();q.setSelectionRange(v.length,v.length);}},250);});
 function ctlConta(){var n={metas:(MT.dados||[]).filter(function(x){return x.fase!=='Encerrado';}).length,sobr:(SB.dados||[]).length,sens:(SN.dados||[]).length,urgencias:utAtuais().length};
   CTRLT.forEach(function(k){var e=$('#ctl-n-'+k);if(e)e.textContent=n[k]?String(n[k]):'';});var u2=$('#c-urg2');if(u2){u2.hidden=!n.urgencias;u2.textContent=n.urgencias?String(n.urgencias):'';}}

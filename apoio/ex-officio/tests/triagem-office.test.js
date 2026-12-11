@@ -252,3 +252,11 @@ test('Monitoramento: Urgências (Atuais | Históricas) só na própria página; 
   const h = fs.readFileSync(path.join(__dirname, '..', 'index.html'), 'utf8');
   assert.match(h, /#v-pauta\.ctl\[data-ctl=geral\] :is\(#urgencias,#metas\),#v-pauta\.ctl\[data-ctl=urgencias\] :is\(#metas,#sobr,#sens\),#v-pauta\.ctl\[data-ctl=metas\] :is\(#urgencias,#sobr,#sens\)\{display:none!important\}/);
 });
+
+test('Urgências: Atuais | Históricas na barra de filtros da tabela, indicadores sempre visíveis e atalho às históricas', () => {
+  const fs = require('fs'), path = require('path'), assert = require('assert');
+  const h = fs.readFileSync(path.join(__dirname, '..', 'index.html'), 'utf8');
+  assert.match(h, /<div class="ct-fb">'\+abas\+'<label class="ct-fl ct-q">Buscar/);
+  assert.match(h, /class="ut-ir" data-ut-h="1">Ver as '\+H\.length\+' históricas/);
+  assert.match(h, /if\(b\)\{UT\.h=false;UT\.f=b\.getAttribute\('data-ut-f'\)/);
+});
