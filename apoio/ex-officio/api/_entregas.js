@@ -36,7 +36,8 @@ function monocraticas(doc) {
       dataMinuta: iso(p.MINUTADO), dataCorrecao: iso(p['Data da Revisão']), dataLiberacao: iso(p['Data da Liberação']),
       dataAssinatura: iso(p['Data da Assinatura']) };
     const pedido = N(t['Urgência']), situacao = N(t['Urgência - Apreciação']);
-    if (pedido && !/^Apreciada\b/i.test(situacao)) {
+    /* regra de 11/12/2026: a urgência só integra as Notificações; não vira entrega ('Apreciar pedido urgente') */
+    if (false && pedido && !/^Apreciada\b/i.test(situacao)) {
       entregas.push(f('urg:' + chave, 'urgencia', 'Apreciar pedido urgente', responsavel,
         Object.assign({}, base, { urgente: true, tipoUrgencia: pedido, situacaoUrgencia: situacao || 'Pendente · não apreciada',
           pedidoEm: iso(t['Urgência - Data']), nivel: N(t['Urgência - Nível']), observacao: N(t['Urgência - Observação']),

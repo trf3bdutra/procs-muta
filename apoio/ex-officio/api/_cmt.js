@@ -332,14 +332,16 @@ async function painel(req, res, u) {
   let ACV = {};
   if (regs.some(r => { const i = MONO.item(r); return i.mono && i.dataLiberacao && !i.assinado; })) { try { ACV = (await MONO.acervo()).base || {}; } catch (e) {} }
   const dgs0 = x => String(x || '').replace(/\D/g, '');
+  /* regra de 11/12/2026: só a urgência de processo que chega com ela ativa daí em diante avisa (_urgbase.js) */
+  const urgAvisa = await require('./_urgbase').filtro().catch(() => () => true);
   regs.forEach(r => {
-    const i = MONO.item(r), c = i.ctl || {};
+    const i = MONO.item(r), c0 = i.ctl || {}, c = urgAvisa(i.cnj) ? c0 : Object.assign({}, c0, { urgTipo: '' });
     const base = { cnj: i.cnj, servidor: i.servidor || '', corretor: i.corretor || '', obs: i.obs || '' };
     if (i.mono && i.dataLiberacao && !i.assinado) {
       /* o cartão de assinatura traz o necessário para decidir sem abrir a ficha: ato, etapas, prazo e a urgência, se houver */
       const pr = r.producao || {}, tr = r.triagem || {}, ct = r.controles || {}, pa = r.pauta || {}, d10 = v => String(v || '').slice(0, 10);
       const ok = v => /^\d{4}-\d{2}-\d{2}$/.test(d10(v));
-      const urg = c.urgTipo && !/^Apreciada/.test(String(c.urgSit || '')) ? { tipo: c.urgTipo, nivel: c.urgNivel || '', pedidoEm: c.urgEm || '',
+      const urg = c.urgTipo && !/^(Apreciada|Afastada)/.test(String(c.urgSit || '')) ? { tipo: c.urgTipo, nivel: c.urgNivel || '', pedidoEm: c.urgEm || '',
         espera: ok(c.urgEm) ? dias(hj, d10(c.urgEm)) : null, situacao: c.urgSit || '', obs: c.urgObs || '' } : null;
       assinar.assinatura.push(Object.assign({ desde: i.dataLiberacao, aguarda: ok(i.dataLiberacao) ? dias(hj, d10(i.dataLiberacao)) : null,
         dataMinuta: i.dataMinuta || '', dataCorrecao: i.dataCorrecao || '', tipoAto: pr['Mono - Tipo de ato'] || '', julgamento: tr['Tipo de Julgamento'] || '',
@@ -349,7 +351,7 @@ async function painel(req, res, u) {
         titulo: (i.ctl || {}).titulo || '', assunto: (ACV[dgs0(i.cnj)] || {}).assunto || '', classe: (ACV[dgs0(i.cnj)] || {}).classe || '', partes: (ACV[dgs0(i.cnj)] || {}).partes || '' }, base));
     }
     else if (i.mono && i.dataCorrecao && !i.dataLiberacao) assinar.liberacao.push(Object.assign({ desde: i.dataCorrecao }, base));
-    if (c.urgTipo && !/^Apreciada/.test(String(c.urgSit || ''))) urgencias.push(Object.assign({
+    if (c.urgTipo && !/^(Apreciada|Afastada)/.test(String(c.urgSit || ''))) urgencias.push(Object.assign({
       tipo: c.urgTipo || '', nivel: c.urgNivel || '', pedidoEm: c.urgEm || '', situacao: c.urgSit || '',
       espera: c.urgEm ? dias(hj, String(c.urgEm).slice(0, 10)) : null,
       dataMinuta: i.dataMinuta || '', dataCorrecao: i.dataCorrecao || '', dataLiberacao: i.dataLiberacao || '', assinado: !!i.assinado

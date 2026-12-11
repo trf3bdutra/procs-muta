@@ -170,8 +170,9 @@ function selectTab(tabs,idx){var active=tabs[idx],target=active.getAttribute('ar
 /* 0.11: Prontuário (com a triagem), Minuta (lote, comparar e conformidade), Ementário, Parágrafos-padrão e Diretrizes; a Ajuda abre pelo "?" */
 var mainTabs=[$('tab-pront'),$('tab-min'),$('tab-acervo'),$('tab-par'),$('tab-ajuda'),$('tab-dil'),$('tab-del'),$('tab-ctl'),$('tab-pauta'),$('tab-modelos'),$('tab-urg'),$('tab-mon')];
 var NOMES=['pront','min','ementario','par','ajuda','dil','del','ctl','pauta','modelos','urg','mon'];
-var ALIAS={processo:'pront',tri:'pront',lote:'min',cmp:'min',conf:'min',ger:'min',acervo:'ementario',diligencias:'dil',deliberacoes:'del',urgencias:'urg',gabinete:'gab',controle:'ctl'};
+var ALIAS={processo:'pront',tri:'pront',lote:'min',cmp:'min',conf:'min',ger:'min',acervo:'ementario',diligencias:'dil',deliberacoes:'del',urgencias:'del',gabinete:'gab',controle:'ctl'};
 function abrirAba(i,escolha){
+  if(NOMES[i]==='urg')i=NOMES.indexOf('del'); /* 0.80.1: urgências só nas Notificações */
   if(['dil','del','urg','gab'].includes(NOMES[i])){
     var ses=window.MutaSessao,u=ses&&ses.estado?ses.estado():null;
     if(!u||u.estado!=='on'||(NOMES[i]!=='del'&&!(u.gestor||u.perfil==='desembargador'||(NOMES[i]==='dil'&&window.MutaPerfil&&MutaPerfil.simples()))))return;

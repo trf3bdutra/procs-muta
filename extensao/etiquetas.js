@@ -18,7 +18,8 @@
     if (r._p) return r;
     r.pend = Array.isArray(r.pend) ? r.pend : []; r.ic = Array.isArray(r.ic) ? r.ic : [];
     r.pendN = r.pend.length; r.icN = r.ic.length;
-    r.urgPend = !!S(r.urg) && !S(r.urgAprEm) && !/^(apreciad|deferid|indeferid|prejudicad|parcialmente)/.test(N(r.urgApr));
+    /* 0.80.1: urgência registrada antes de 11/12/2026 (r.urgAnterior, api/_urgbase.js) não alerta nem vira selo */
+    r.urgPend = !r.urgAnterior && !!S(r.urg) && !S(r.urgAprEm) && !/^(apreciad|deferid|indeferid|prejudicad|parcialmente)/.test(N(r.urgApr));
     r.urgDias = dias(r.urgData); r.dias = dias(r.desde);
     r._p = 1; return r;
   }

@@ -16,7 +16,8 @@ const dg = s => String(s || '').replace(/\D/g, '');
 const hojeISO = () => new Date().toISOString().slice(0, 10);
 const ARQ = 'apoio/equipe-pendencias.json', STAGES = ['todo', 'doing', 'review', 'done'], URG = ['Urgente', 'Alta', 'Média', 'Baixa'];
 const CAMPOS = ['title', 'description', 'assignee', 'urgency', 'dueDate', 'numero', 'sessao', 'stage', 'razao'];
-const APRECIADA = /^(Apreciada|Afastada) · /; /* 0.80: urgência afastada com fundamento também encerra o aviso */
+const APRECIADA = /^(Apreciada|Afastada) · /;
+const SEM_CARTAO_URG = true; /* 0.80: urgência afastada com fundamento também encerra o aviso */
 /* origens automáticas abertas agora, e as urgências travadas (decisão já liberada ou assinada) */
 async function origens() {
   const abertas = new Map(), travas = {}, completas={intercor:true,retido:true,urgencia:true};
@@ -50,6 +51,8 @@ async function origens() {
       const saiu = p.Assinado === 'Sim' || !!p['Data da Assinatura'] || !!p['Data da Liberação'];
       if (saiu) { travas[chave] = true; return; }
       if (APRECIADA.test(String(t['Urgência - Apreciação'] || ''))) return;
+      /* regra de 11/12/2026: a urgência só integra as Notificações; não há mais cartão de diligência */
+      if (SEM_CARTAO_URG) return;
       abertas.set(chave, { origem: 'urgencia', origemChave: chave,
         title: ('Urgência · ' + pedido + ' · ' + (r.processo || '')).slice(0, 200),
         description: [String(t['Urgência - Nível'] || ''), String(t['Urgência - Observação'] || '')].filter(Boolean).join(' · ').slice(0, 2000),
@@ -156,6 +159,7 @@ module.exports = async (req, res) => {
           if (m) { t._rev = Number(t._rev || 0) + 1; t.atualizadoEm = agora; }
         });
         por.forEach((t, chave) => {
+          if (SEM_CARTAO_URG && t.origem === 'urgencia' && !t.excluida) { t.excluida = true; t.excluidaPor = 'regra de 11/12/2026: urgência só nas Notificações'; t._rev = Number(t._rev || 0) + 1; t.atualizadoEm = agora; mud.push('retirada ' + chave); return; }
           if (!completas[t.origem] || abertas.has(chave) || t.stage === 'done') return;
           t.stage = 'done'; t.concluidaEm = agora; t._rev = Number(t._rev || 0) + 1; t.atualizadoEm = agora; mud.push('concluída ' + chave);
         });
