@@ -720,3 +720,34 @@ html[data-tema=escuro] body.hero-redesign-v53 #gab :is(.hero-tri-with-dock,.hero
 html[data-tema=escuro] body.hero-redesign-v53 #gab :is(.hero-tri-with-dock,.hero-route-production) ol.rt>li.hero-route-step.is-al[data-route-tone]{--rs-head:#41321a;--rs-body:#302616;--rs-edge:#6b5323}
 /* PJe: o botão ◐ dentro das opções do PJe repete o do cabeçalho (que o aciona); fica oculto */
 html body.hero-redesign-v53 #pje-bar #pje-tema{display:none!important}
+
+/* Ronda da sessão · PJe (0.79.0, ronda.js) — cartão acima da Pauta */
+#ronda-app{margin:0 0 10px}
+#ronda-app .rd{padding:12px}
+#ronda-app .rd-h{display:flex;align-items:baseline;justify-content:space-between;gap:8px;margin:0 0 8px}
+#ronda-app .rd-h h3{margin:0;font-size:9.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--cmt-gold,#a57829);font-weight:700}
+#ronda-app .rd-h span{font-size:10.5px}
+#ronda-app .rd-c{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+#ronda-app .rd-c select{flex:1 1 160px;min-width:0;font-size:11.5px}
+#ronda-app .rd-c input{flex:0 1 110px;min-width:0;font-size:11.5px}
+#ronda-app .rd-dica,#ronda-app .rd-meta{font-size:11px;margin:6px 0 0}
+#ronda-app .rd-num{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin:10px 0 4px}
+#ronda-app .rd-num>div{border:1px solid var(--line);border-radius:6px;padding:6px 8px;display:flex;flex-direction:column}
+#ronda-app .rd-num b{font-family:Georgia,serif;font-size:20px;line-height:1.1;color:var(--cmt-green,#235a55)}
+#ronda-app .rd-num .rd-pen b{color:var(--cmt-gold,#a57829)}
+#ronda-app .rd-num .rd-sem b{color:var(--danger,#b4442f)}
+#ronda-app .rd-num span{font-size:10.5px;color:var(--muted-fg)}
+#ronda-app .rd-dif{font-size:11.5px;margin:6px 0;padding:6px 8px;border-left:3px solid var(--cmt-gold,#a57829);border-radius:0}
+#ronda-app .rd-dif ul{margin:4px 0 0;padding-left:16px}
+#ronda-app .rd-l{margin:6px 0 0;font-size:12px}
+#ronda-app .rd-l summary{cursor:pointer;font-size:12.5px}
+#ronda-app .rd-l ol{margin:4px 0 0;padding-left:0;list-style:none;max-height:260px;overflow:auto}
+#ronda-app .rd-l li{padding:2px 0;border-bottom:1px dotted var(--line)}
+#ronda-app .rd-o{display:inline-block;min-width:34px;color:var(--muted-fg);font-size:10.5px}
+#ronda-app .rd-n{font-size:9.5px;color:var(--muted-fg);font-family:ui-monospace,monospace}
+#ronda-app .rd-tag{font-size:9.5px;border:1px solid var(--line);border-radius:4px;padding:0 4px;margin-left:4px}
+#ronda-app .rd-vazio{font-size:11px;margin:4px 0 0}
+html[data-tema=escuro] #ronda-app .rd-num b{color:#6eba8a}
+html[data-tema=escuro] #ronda-app .rd-num .rd-pen b,html[data-tema=escuro] #ronda-app .rd-h h3{color:#e6c27a}
+html[data-tema=escuro] #ronda-app .rd-num .rd-sem b{color:#f2a397}
+html[data-tema=escuro] #ronda-app .rd-dif{border-left-color:#e6c27a}

@@ -173,6 +173,9 @@ A frente 3 aparece só como quadro, sem aviso.
 
 ## 8. Ordem do protótipo
 
+**Situação em 11/12/2026:** item 1 entregue na versão 0.79.0 (`ronda.js`, `ronda-fundo.js`, `ronda-sessao.js`), visível só para o gestor na aba Pauta. Leitura testada no painel real da sessão de 15/12: 9,6 s, 193 processos do Gab. A, contagem igual à do Resumo de pauta. Diferença do desenho da seção 2.1: os rótulos "Relator", "Voto" e "Assunto" da lista são desenhados por CSS, então o leitor pega relator e voto pela posição das linhas depois de "#ordem". O token da URL do painel vale uma vez: a ronda sempre abre pelo `sessao.seam`.
+
+
 1. Integral manual numa sessão real, só com voto e liberação do Gab. A, exibida numa lista simples. Serve para resolver os itens [VALIDAR] da seção 2.3.
 2. Horários automáticos, checagem leve e `pje_eventos`.
 3. Placar e linha do tempo no Ex Officio, e avisos no sino.
