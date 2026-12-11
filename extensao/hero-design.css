@@ -1151,4 +1151,9 @@ html[data-tema=escuro] #gab .hp-eti{background:#2a3b33;color:#e6c27a}
 #gab .hp-au-d{flex:none;width:8px;height:8px;border-radius:50%;background:#b07d20}
 #gab .hp-au-d.ok{background:#2f7a5f}#gab .hp-au-d.sg{background:#a8322a}
 #gab .hp-au-al{color:#a7433d;font-weight:600;white-space:nowrap}
+/* 0.82.5 · etapas: passo automático (autos) ou já fechado (triagem com o destino) não se clica */
+#gab .hp-e.fx{cursor:default}
+#gab .hp-e.fx:not(.ok) .hp-o{border-style:dashed}
+#gab .hp-e small{max-width:84px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#gab .hp-e.ok.fx small{color:var(--hp-pet);font-weight:600}
 /* fim do bloco 0.82 */
