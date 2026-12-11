@@ -47,7 +47,7 @@ test('Mural: indicadores e controles no cabeçalho de designações à esquerda 
 });
 
 test('Mural: colunas com altura comum, atalhos retirados e painéis pessoais refinados',()=>{
- assert.doesNotMatch(script,/class="fx-command-links"/);assert.match(script,/--fx-oper-height:clamp/);assert.match(script,/grid-template-rows:minmax\(0,2fr\) minmax\(0,1fr\)/);assert.match(html,/class="mu-date-editor"/);assert.match(html,/data-hview="registros"/);assert.match(html,/data-hpanel="registros" hidden/);assert.match(html,/id="aus-perfil"/);assert.match(html,/<h2>Minhas atividades<\/h2>/);assert.match(html,/id="xlsx"/);
+ assert.doesNotMatch(script,/class="fx-command-links"/);assert.match(script,/--fx-oper-height:clamp/);assert.match(script,/grid-template-rows:minmax\(0,2fr\) minmax\(0,1fr\)/);assert.match(html,/class="mu-date-editor"/);assert.match(html,/data-hview="registros"/);assert.match(html,/data-hpanel="registros" hidden/);assert.match(html,/id="aus-perfil"/);assert.match(html,/<h2>Meu histórico<\/h2>/);assert.match(html,/id="xlsx"/);
 });
 
 test('Agenda Mural: um cartão por sessão futura, com totais e marco inconsistente',()=>{
@@ -62,4 +62,12 @@ test('Agenda Mural: um cartão por sessão futura, com totais e marco inconsiste
   const [,cards]=vm.runInNewContext(cal.slice(cal.indexOf('  function lateral(){'),cal.indexOf('  function dialogo(){'))+';lateral()',ctx);
   assert.deepEqual([...cards.matchAll(/class="cc-sb-s" data-ses="([^"]+)"/g)].map(m=>m[1]),[d1,d2]);
   assert.match(cards,/132\/151/);assert.match(cards,/05\/11 · conferir/);assert.doesNotMatch(cards,/cc-dir|01\/11/);
+});
+
+test('Mural: Meu histórico como aba de Minhas designações e Ausências como aba da agenda',()=>{
+ assert.match(script,/data-fx-wt="des"[^>]*>Minhas designações<\/button><button[^>]*data-fx-wt="hist"[^>]*>Meu histórico<\/button>/);
+ assert.match(script,/<div class="fx-bd"><\/div><div class="fx-history" role="tabpanel" aria-label="Meu histórico" hidden><\/div>/);
+ assert.match(script,/class="fx-personal" aria-label="Ausências e datas pessoais" hidden/);
+ assert.match(script,/function abaTrabalho\(v\)/);assert.match(script,/function ladoAus\(cal\)/);assert.match(script,/fixarAlturaAgenda\(cal\);ladoAus\(cal\);/);
+ assert.match(script,/bt\.textContent='Ausências'/);assert.doesNotMatch(html,/#mu-host>#aus-box/);
 });

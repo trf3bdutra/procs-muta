@@ -233,7 +233,7 @@ test('Mural: calendário sem os botões Dia/Semana/Mês, sempre no mês', () => 
   assert.match(h, /if\(!PAINEL_GAB\)try\{localStorage\.setItem\('cc_passo',JSON\.stringify\('mes'\)\);/);
 });
 
-test('Mural: registros da Assessoria fora do calendário de quem não é da assessoria; meta do dia no canhoto; Minhas atividades', () => {
+test('Mural: registros da Assessoria fora do calendário de quem não é da assessoria; meta do dia no canhoto; Meu histórico', () => {
   const fs = require('fs'), path = require('path');
   const h = fs.readFileSync(path.join(__dirname, '..', 'index.html'), 'utf8');
   const cal = fs.readFileSync(path.join(__dirname, '..', '..', '..', 'caput', 'motor', 'assets', 'js', '11-calendario.js'), 'utf8');
@@ -245,7 +245,7 @@ test('Mural: registros da Assessoria fora do calendário de quem não é da asse
   assert.match(cal, /\$\{dia===hoje&&ex\.hojeHtml\?ex\.hojeHtml:''\}/);
   assert.match(pn, /minutasDia \|\| 3/);
   assert.match(h, /function calHoje\(D\)/);
-  assert.match(h, /<b>Minhas atividades<\/b>/);
+  assert.match(h, /<b>Meu histórico<\/b>/);
   assert.ok(!/>Minha produtividade</.test(h));
 });
 
