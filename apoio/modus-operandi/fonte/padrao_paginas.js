@@ -21,18 +21,18 @@
   /* data da última coleta na Base de Jurisprudência do TRF-3 (precedentes/jurisprudencia/MANIFESTO.json, gravada pelo build) */
   function coleta(){var m=/^(\d{4})-(\d{2})-(\d{2})/.exec(window.EMENT_COLETA||'');
     return m?'<p class="pa-c" title="'+(window.EMENT_COLETA_FONTE||'Base de Jurisprudência do TRF-3 (web.trf3.jus.br/jurisprudencia)')+'">'+(window.EMENT_COLETA_ROT||'Última coleta no TRF-3')+': <b>'+m[3]+'/'+m[2]+'/'+m[1]+'</b></p>':'';}
-  /* seletor Relator / Turma do Ementário: o Compendium (julgados do Relator, os únicos usados como padrão) e o Collegium
+  /* seletor Relator / Turma do Ementário: o Compendium (julgados do Relator, os únicos usados como padrão) e o Amicus (/amicus/, antes Collegium)
      (demais gabinetes da Turma Regional de MS, só consulta) são páginas separadas, com bases separadas; o seletor troca de
      uma para a outra levando a busca, o modo (índice ou texto integral) e o tipo */
   function fonteSel(){var t=!!window.EMENT_FONTE;
     return '<div class="pa-fonte" role="group" aria-label="Base do ementário"><a href="/amicus/compendium/#v=ement" target="_top" data-fonte="relator"'+(t?'':' aria-current="page"')+' title="Julgados do Relator (Des. Fed. Carlos Muta): curados e série histórica — base dos padrões do gabinete">Relator</a>'+
-      '<a href="/amicus/#collegium" target="_top" data-fonte="turma"'+(t?' aria-current="page"':'')+' title="Julgados da Turma Regional de MS (Relator e demais gabinetes) — consulta, não é padrão do gabinete">Turma</a></div>';}
+      '<a href="/amicus/" target="_top" data-fonte="turma"'+(t?' aria-current="page"':'')+' title="Julgados da Turma Regional de MS (Relator e demais gabinetes) — consulta, não é padrão do gabinete">Turma</a></div>';}
   D.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('.pa-fonte a[data-fonte]');if(!a||a.getAttribute('aria-current')==='page'){if(a)e.preventDefault();return;}
     e.preventDefault();var q=D.getElementById('e-q'),qm=D.querySelector('input[name="e-qm"]:checked'),tp=D.querySelector('#e-tipo button[aria-pressed="true"]');
     var parts=window.VDM_ementQueryParts?window.VDM_ementQueryParts():null;var h=['v=ement'],v=parts?parts.join(' '):q&&q.value.trim(),t=tp&&tp.getAttribute('data-v');if(parts&&parts.length)h.push('qt='+encodeURIComponent(JSON.stringify(parts)));
     if(v)h.push('q='+encodeURIComponent(v));if(v&&qm&&qm.value==='ft')h.push('qm=ft');if(t==='Acórdão')h.push('t=A');else if(t==='Monocrática')h.push('t=M');
-    /* a Turma (Collegium) é aba do /amicus: o recorte segue no endereço da aba; fora de iframe, a navegação é na própria janela */
-    var hr=a.getAttribute('href'),dest=hr.split('#')[0]+'#'+(a.getAttribute('data-fonte')==='turma'?'collegium&':'')+h.join('&');try{(window.top||window).location.href=dest;}catch(er){location.href=dest;}});
+    /* a Turma é o Amicus (/amicus/): o recorte segue no endereço; fora de iframe, a navegação é na própria janela */
+    var hr=a.getAttribute('href'),dest=hr.split('#')[0]+'#'+h.join('&');try{(window.top||window).location.href=dest;}catch(er){location.href=dest;}});
   /* seletor de modo do Minutário (Minutário · Modelos · Parágrafos), no desenho do Relator/Turma do Ementário */
   function modoSel(){if(!window.VDM_minAtual)return '';var a=window.VDM_minAtual();if(['pecas','mod','par'].indexOf(a)<0)return '';
     return '<div class="pa-fonte pa-modo" role="group" aria-label="Modo do Minutário">'+[['pecas','Minutário','Estrutura da peça e folha de trabalho'],['mod','Modelos','Modelos do gabinete, matrizes incluídas'],['par','Parágrafos','Banco de parágrafos-padrão']].map(function(x){

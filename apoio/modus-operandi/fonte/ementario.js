@@ -2382,6 +2382,8 @@ function repAbrirUnificado(grupo,k){
  if(window.VDM_repSync)window.VDM_repSync();if(window.VDM_cnSync)window.VDM_cnSync();return true;
 }
 window.VDM_repertorioAbrir=repAbrirUnificado;window.VDM_repertorioBusca=repBuscaTransversal;
+/* artigo do Regimento pelo número (Enciclopédia › Regimento › No dia a dia do gabinete) */
+window.VDM_regArtigo=function(n){var r=rgArtPorNum(n);return !!(r&&repAbrirUnificado('reg',r['Código']));};
 document.addEventListener('click',function(ev){var b=ev.target.closest&&ev.target.closest('[data-rep-link]');if(!b)return;ev.preventDefault();ev.stopImmediatePropagation();repAbrirUnificado(b.dataset.repGrupo,b.dataset.repLink);},true);
 
 function citados(t){

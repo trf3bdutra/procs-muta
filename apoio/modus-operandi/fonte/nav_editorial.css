@@ -77,7 +77,7 @@ aside{top:77px!important}
   aside{top:12px!important}
 }
 
-/* ===== Barra do Amicus Curiae (20/11/2026): a mesma do Collectio (/amicus/collectio/).
+/* ===== Barra do Amicus Curiae (20/11/2026): a do Compendium e do Amicus (/amicus/, julgados da Turma).
    Paleta e filete azuis do Amicus; título "Compendium." com o atalho do Ex Officio logo à direita; as seções encolhem e rolam
    em vez de passar por cima do título ou dos utilitários. ===== */
 header.top.nx,#cmp-nav{--ep2:#f3f1e8;--el:#ded9cc;--ei:#1c3344;--ei2:#2b4556;--em:#5d6b72;--eg:#1b5878;--eg2:#2f7ba3}
