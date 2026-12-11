@@ -143,9 +143,9 @@ main{max-width:1320px;margin:0 auto;padding:18px 22px 60px}
 .sub-ex button,.sub-ex a{background:none;border:0;border-bottom:1px solid #e6e1d6;padding:8px 14px 7px;text-decoration:none;justify-content:space-between;font:500 10.5px/1.2 'JetBrains Mono',monospace;letter-spacing:.12em;text-transform:uppercase;color:#6b6a62;cursor:pointer;display:flex;gap:7px;align-items:baseline;white-space:nowrap}
 .sub-ex>:last-child{border-bottom:0}.sub-ex .sub-ex-g{display:block;padding:8px 14px 3px;font:700 9px/1 'JetBrains Mono',monospace;letter-spacing:.14em;text-transform:uppercase;color:#a57829}.sub-ex .sub-ex-mais{color:#235a55;text-decoration:underline}
 #v-pauta.ctl[data-ctl=geral] :is(#ctl-urgencias,#ctl-metas),#v-pauta.ctl[data-ctl=geral] #ctl-sub [data-sub=urgencias],#v-pauta.ctl[data-ctl=geral] #ctl-sub [data-sub=metas]{display:none!important}
-#v-pauta.ctl[data-ctl=urgencias] :is(#ctl-metas,#ctl-sobr,#ctl-sens,#ctl-sub),#v-pauta.ctl[data-ctl=metas] :is(#ctl-urgencias,#ctl-sobr,#ctl-sens,#ctl-sub){display:none!important}
-/* cada página do Monitoramento mostra só o corpo da própria seção (o corpo fica fora do .ctl-sec do título) */
-#v-pauta.ctl[data-ctl=geral] :is(#urgencias,#metas),#v-pauta.ctl[data-ctl=urgencias] :is(#metas,#sobr,#sens),#v-pauta.ctl[data-ctl=metas] :is(#urgencias,#sobr,#sens){display:none!important}
+/* Monitoramento em três páginas próprias (subabas): Urgências com Casos sensíveis; Metas do CNJ; Sobrestados e suspensos.
+   O corpo de cada seção fica fora do .ctl-sec do título: os dois saem juntos. */
+#v-pauta.ctl[data-ctl=urgencias] :is(#ctl-metas,#metas,#ctl-sobr,#sobr,#ctl-sub),#v-pauta.ctl[data-ctl=metas] :is(#ctl-urgencias,#urgencias,#ctl-sobr,#sobr,#ctl-sens,#sens,#ctl-sub),#v-pauta.ctl[data-ctl=sobr] :is(#ctl-urgencias,#urgencias,#ctl-metas,#metas,#ctl-sens,#sens,#ctl-sub){display:none!important}
 .sub-ex small{font:inherit;letter-spacing:.04em;color:inherit;opacity:.8}
 #urgencias .ut-vf{flex:0 0 auto}
 #urgencias .ut-seg{display:inline-flex;height:34px;border:1px solid var(--el2);background:var(--ew)}
@@ -3488,7 +3488,7 @@ return {montar:montar,atrasadas:atrasadas};
 </main>
 
   <main id="v-pauta" class="pt2" hidden>
-    <nav class="sub-ex ses-tabs" id="ses-tabs" aria-label="Controle de pauta · pautas ativas"></nav><nav class="sub-ex mon-sub" id="mon-sub" aria-label="Monitoramento"><button type="button" data-vw="urgencias">Urgências <i class="bdg" id="c-urg2" hidden></i></button><button type="button" data-vw="metas">Metas do CNJ</button></nav>
+    <nav class="sub-ex ses-tabs" id="ses-tabs" aria-label="Controle de Pautas"></nav><nav class="sub-ex mon-sub" id="mon-sub" aria-label="Monitoramento"><button type="button" data-vw="urgencias">Urgências <i class="bdg" id="c-urg2" hidden></i></button><button type="button" data-vw="metas">Metas do CNJ</button><button type="button" data-vw="sobr">Sobrestados e suspensos</button></nav>
     <section class="trb" id="trb" aria-labelledby="trb-t"><div class="trb-in">
       <div class="trb-h"><div><div class="trb-eyr"><small class="trb-ey">01 / Controle · Sessão de julgamento</small><span class="trb-tag" id="ses-tag"></span></div><h1 id="trb-t">Controle <em class="trb-em">de pauta.</em></h1><p class="trb-d" id="trb-d"></p></div>
         </div>
@@ -3508,9 +3508,9 @@ return {montar:montar,atrasadas:atrasadas};
     <section class="metas" id="urgencias"></section>
     <div class="ctl-sec" id="ctl-metas"><div class="ctl-hd"><div><p class="ctl-k">Acompanhar as metas</p><h2>Metas do CNJ</h2><p class="ctl-d">Processos de meta até o fim definitivo, com a fase no PJe, a pauta e o acompanhamento de cada um.</p></div><span class="pil" id="pil-metas" role="group" aria-label="Ações da seção"></span></div></div>
     <section class="metas" id="metas"></section>
-    <div class="ctl-sec" id="ctl-sobr"><div class="ctl-hd"><div><p class="ctl-k">01 / Vigiar o sobrestamento</p><h2>Sobrestados e suspensos</h2><p class="ctl-d">Processos parados por tribunal superior, IRDR, IAC ou outro motivo, com o tema, a situação do precedente e a previsão de retirada.</p></div><span class="pil" id="pil-sobr" role="group" aria-label="Ações da seção"></span></div></div>
+    <div class="ctl-sec" id="ctl-sobr"><div class="ctl-hd"><div><p class="ctl-k">Vigiar o sobrestamento</p><h2>Sobrestados e suspensos</h2><p class="ctl-d">Processos parados por tribunal superior, IRDR, IAC ou outro motivo, com o tema, a situação do precedente e a previsão de retirada.</p></div><span class="pil" id="pil-sobr" role="group" aria-label="Ações da seção"></span></div></div>
     <section class="metas" id="sobr"></section>
-    <div class="ctl-sec" id="ctl-sens"><div class="ctl-hd"><div><p class="ctl-k">02 / Cuidar dos casos sensíveis</p><h2>Casos sensíveis</h2><p class="ctl-d">Saúde e outros casos que pedem acompanhamento mais próximo, pelo assunto, pelas etiquetas ou incluídos pela equipe.</p></div><span class="pil" id="pil-sens" role="group" aria-label="Ações da seção"></span></div></div>
+    <div class="ctl-sec" id="ctl-sens"><div class="ctl-hd"><div><p class="ctl-k">Cuidar dos casos sensíveis</p><h2>Casos sensíveis</h2><p class="ctl-d">Saúde e outros casos que pedem acompanhamento mais próximo, pelo assunto, pelas etiquetas ou incluídos pela equipe.</p></div><span class="pil" id="pil-sens" role="group" aria-label="Ações da seção"></span></div></div>
     <section class="metas" id="sens"></section>
 
     <div class="pt-mk" id="mk"></div>
@@ -3707,7 +3707,7 @@ function sesTabs(){var n=$('#ses-tabs');if(!n)return;var h=hoje(),vis={},A=[];
   (S.cal||[]).concat(S.calF||[]).forEach(function(x){if(x.date>=h&&(x.processos||x.previa)&&!vis[x.date]){vis[x.date]=1;A.push(x);}});A.sort(function(a,b){return String(a.date).localeCompare(String(b.date));});
   var lista=function(x){return (S.calP||[]).some(function(c){return c.date===x.date;});};
   /* 1ª subaba: Monocráticas (a página Mono), separada das pautas por um rótulo de grupo */
-  var mono='<button type="button" data-vw="mono" class="sub-ex-mono" aria-current="'+(S.fonte==='mono')+'">Controle de decisões <i class="bdg" id="c-mono2"'+(S.monoN?'':' hidden')+'>'+(S.monoN||'')+'</i></button><b class="sub-ex-g sub-ex-sep">Pautas ativas</b>';
+  var mono='<button type="button" data-vw="mono" class="sub-ex-mono" aria-current="'+(S.fonte==='mono')+'">Controle de decisões <i class="bdg" id="c-mono2"'+(S.monoN?'':' hidden')+'>'+(S.monoN||'')+'</i></button><b class="sub-ex-g sub-ex-sep">Controle de Pautas</b>';
   n.innerHTML=mono+(A.length?A.map(function(x){var ok=lista(x),sub=ok?(x.processos?x.processos+' itens':x.previa?x.previa+' na seleção prévia':'sem pauta'):(x.publicada===false?(x.processos?x.processos+' itens · ':x.previa?x.previa+' na seleção prévia · ':'')+'não publicada':'sem pauta');
     return '<a href="#controle:'+esc(x.date)+'" data-ses="'+esc(x.date)+'"'+(ok?'':' data-ses-sem="1"')+' aria-current="'+(S.fonte==='pauta'&&!$('#v-pauta').hidden&&x.date===S.ses)+'">'+esc(br(x.date))+(x.hora?' · '+esc(x.hora):'')+'<small>'+esc(sub)+'</small></a>';}).join(''):'<span class="sub-ex-v">Nenhuma pauta ativa. As realizadas ficam no seletor.</span>');}
 /* endereço próprio de cada pauta: #controle:AAAA-MM-DD (01 Controle, o Controle de pauta; #pauta e #pauta:AAAA-MM-DD, os endereços antigos, seguem abrindo) */
@@ -5707,7 +5707,7 @@ function vista(v, documentosProntos){if(v==='controles'||v==='monitoramento')v='
     try{history.replaceState(null,'','#triagem'+(triSub&&triSub!=='triagem'?':'+triSub:''));}catch(e){}nxSub('triagem');triSubMarca(triSub);return;}if(v==='urg')v='urgencias';if(v==='mural')v='inicio';var alvo='';if(v==='inicio'&&INICIO_DESLIGADO&&!PAINEL_GAB)v='pauta';
   document.title=v==='cmt'?'Painel do Desembargador · Gabinete CMT':'Ex Officio · Gabinete CMT';try{document.documentElement.setAttribute('data-theme',v==='cmt'?(localStorage.getItem('cmt-dr-tema')||'light'):(localStorage.getItem('cmt-eq-tema')||'light'));}catch(e){}if(v==='cmt'&&window.cmtTemaSync)cmtTemaSync();
   /* Controles especiais: Metas, Sobrestados e Casos sensíveis numa só página; o endereço de cada um leva à sua seção */
-  if(CTRLT.indexOf(v)>=0){alvo=v;v='ctrl';}
+  if(CTRLT.indexOf(v)>=0){alvo=v;v='ctrl';}var rola='';if(v==='ctrl'&&!CTL_PROPRIA[alvo]){rola=alvo==='sens'?'sens':'';alvo='urgencias';}
   
   v=['inicio','pauta','mono','ctrl','cmt'].indexOf(v)>=0?v:'pauta';
   if(S.prt&&(v==='inicio'||v!==S.fonte)){S.prt=null;S.prtAba=0;try{prontLateral();}catch(e){}}
@@ -5724,10 +5724,10 @@ function vista(v, documentosProntos){if(v==='controles'||v==='monitoramento')v='
   nxSub(v);
   nxRotulo(v);var hdr=document.querySelector('#app header.nx');if(hdr)hdr.classList.toggle('navcmt',v==='cmt');
   ctlMarca(alvo);
-  try{history.replaceState(null,'',v==='inicio'?location.pathname+location.search:'#'+(v==='ctrl'?(alvo||'monitoramento'):v==='pauta'?(S.ses?'controle:'+S.ses:'controle'):v));}catch(e){}if(v==='inicio'&&(!P.dados||!P.dados.entregas||Date.now()-(P.atualizado||0)>30000))painel();
-  if(alvo&&!CTL_PROPRIA[alvo])setTimeout(function(){var h=$('#ctl-'+alvo);if(h)h.scrollIntoView({behavior:'smooth',block:'start'});},S.fonte==='ctrl'?60:400);else if(alvo)window.scrollTo(0,0);}
+  try{history.replaceState(null,'',v==='inicio'?location.pathname+location.search:'#'+(v==='ctrl'?(rola||alvo||'urgencias'):v==='pauta'?(S.ses?'controle:'+S.ses:'controle'):v));}catch(e){}if(v==='inicio'&&(!P.dados||!P.dados.entregas||Date.now()-(P.atualizado||0)>30000))painel();
+  if(rola)setTimeout(function(){var h=$('#ctl-'+rola);if(h)h.scrollIntoView({behavior:'smooth',block:'start'});},S.fonte==='ctrl'?60:400);else if(alvo&&!CTL_PROPRIA[alvo])setTimeout(function(){var h=$('#ctl-'+alvo);if(h)h.scrollIntoView({behavior:'smooth',block:'start'});},S.fonte==='ctrl'?60:400);else if(alvo)window.scrollTo(0,0);}
 /* 0.82 · Urgências e Metas do CNJ são páginas próprias, subabas do Monitoramento (#urgencias, #metas); o Monitoramento especial fica com Sobrestados e Casos sensíveis */
-var CTL_PROPRIA={urgencias:['02 / Monitoramento · Urgências','Urgências <em>a apreciar.</em>'],metas:['02 / Monitoramento · Metas do CNJ','Metas <em>do CNJ.</em>']};
+var CTL_PROPRIA={urgencias:['02 / Monitoramento · Urgências','Urgências <em>e casos sensíveis.</em>'],metas:['02 / Monitoramento · Metas do CNJ','Metas <em>do CNJ.</em>'],sobr:['02 / Monitoramento · Sobrestados','Sobrestados <em>e suspensos.</em>']};
 function ctlPagina(a){var vp=$('#v-pauta');if(!vp)return;var p=CTL_PROPRIA[a]?a:'geral';vp.setAttribute('data-ctl',p);if(S.fonte!=='ctrl')return;var t=CTL_PROPRIA[a];
   $('#pt-ey').textContent=t?t[0]:'02 / Monitoramento';$('#pt-t').innerHTML=t?t[1]:'Monitoramento <em>especial.</em>';var ld=document.querySelector('.ctl-lead');if(ld)ld.textContent=t?'Cada linha lê e grava a ficha do processo, a mesma do Caput.':'Sobrestados e casos sensíveis numa só página. Urgências e Metas do CNJ têm página própria, nas subabas do Monitoramento. Cada linha lê e grava a ficha do processo, a mesma do Caput.';}
 function ctlMarca(a){Array.prototype.forEach.call(document.querySelectorAll('#ctl-sub [data-sub]'),function(b){b.setAttribute('aria-current',String(b.getAttribute('data-sub')===a));});}

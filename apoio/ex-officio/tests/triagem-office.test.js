@@ -168,17 +168,19 @@ test('0.82 · 01 Controle abre o Mural; as subabas abrem a página direto (pauta
 test('0.82 · Urgências e Metas do CNJ como páginas próprias, subabas do Monitoramento', () => {
   const h = ler('apoio/ex-officio/index.html');
   const nav = h.match(/<nav class="sub-ex mon-sub" id="mon-sub"[^>]*>([\s\S]*?)<\/nav>/)[1];
-  assert.deepEqual([...nav.matchAll(/data-vw="(\w+)"/g)].map(m => m[1]), ['urgencias', 'metas']);
+  assert.deepEqual([...nav.matchAll(/data-vw="(\w+)"/g)].map(m => m[1]), ['urgencias', 'metas', 'sobr']);
   assert.match(h, /function ctlPagina\(a\)/);
-  assert.match(h, /#v-pauta\.ctl\[data-ctl=geral\] :is\(#ctl-urgencias,#ctl-metas\)/);
-  assert.match(h, /#v-pauta\.ctl\[data-ctl=urgencias\] :is\(#ctl-metas,#ctl-sobr,#ctl-sens,#ctl-sub\)/);
+  assert.match(h, /#v-pauta\.ctl\[data-ctl=urgencias\] :is\(#ctl-metas,#metas,#ctl-sobr,#sobr,#ctl-sub\)/);
+  assert.match(h, /#v-pauta\.ctl\[data-ctl=sobr\] :is\(#ctl-urgencias,#urgencias,#ctl-metas,#metas,#ctl-sens,#sens,#ctl-sub\)/);
+  assert.match(h, /sobr:\['02 \/ Monitoramento · Sobrestados','Sobrestados <em>e suspensos\.<\/em>'\]/);
+  assert.match(h, /if\(v==='ctrl'&&!CTL_PROPRIA\[alvo\]\)\{rola=alvo==='sens'\?'sens':'';alvo='urgencias';\}/);
 });
 
 test('0.82 · Monocráticas é a 1ª subaba do 01 Controle, separada das pautas; o selo das monocráticas vai para o Controle', () => {
   const h = ler('apoio/ex-officio/index.html');
   assert.match(h, /data-vw="pauta"[^>]*><i class="nx-n">01<\/i>Controle<i class="bdg nx-bdg" id="c-mono"/);
   assert.match(h, /<button type="button" data-vw="mono" class="sub-ex-mono"[^']*'\+\(S\.fonte==='mono'\)/);
-  assert.match(h, /<b class="sub-ex-g sub-ex-sep">Pautas ativas<\/b>/);
+  assert.match(h, /<b class="sub-ex-g sub-ex-sep">Controle de Pautas<\/b>/);
   assert.match(h, /function nxSubAlvo\(v\)\{return \(v==='pauta'\|\|v==='inicio'\|\|v==='mono'\)\?'ses-tabs'/);
   assert.match(h, /01 \/ Controle · Decisões monocráticas/); assert.match(h, /Controle <em class="trm-em">de decisões\.<\/em>/);
 });
@@ -247,10 +249,10 @@ test('0.82 · Triagem no desenho aberto do Ex Officio (sem caixas umas dentro da
   assert.match(c, /esc\(p\[0\]\)\+' <em>'\+esc\(p\.slice\(1\)\.join\(' '\)\)\+'\.<\/em>'/);
 });
 
-test('Monitoramento: Urgências (Atuais | Históricas) só na própria página; Metas e a página geral sem o corpo das urgências', () => {
+test('Monitoramento: Urgências com Casos sensíveis, Metas e Sobrestados, cada um só na própria página', () => {
   const fs = require('fs'), path = require('path'), assert = require('assert');
   const h = fs.readFileSync(path.join(__dirname, '..', 'index.html'), 'utf8');
-  assert.match(h, /#v-pauta\.ctl\[data-ctl=geral\] :is\(#urgencias,#metas\),#v-pauta\.ctl\[data-ctl=urgencias\] :is\(#metas,#sobr,#sens\),#v-pauta\.ctl\[data-ctl=metas\] :is\(#urgencias,#sobr,#sens\)\{display:none!important\}/);
+  assert.match(h, /#v-pauta\.ctl\[data-ctl=metas\] :is\(#ctl-urgencias,#urgencias,#ctl-sobr,#sobr,#ctl-sens,#sens,#ctl-sub\),/);
 });
 
 test('Urgências: Atuais | Históricas na barra de filtros da tabela, indicadores sempre visíveis e atalho às históricas', () => {
