@@ -6,7 +6,7 @@
   "arquivo": "acervo/fonte.json",
   "chave": "processo"
  },
- "atualizado_em": "2026-12-11T22:47:25.886Z",
+ "atualizado_em": "2026-12-11T22:48:40.591Z",
  "registros": [
   {
    "processo": "0000011-75.2025.4.03.6000",
@@ -310983,7 +310983,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-11T14:47:42.978Z",
+    "atualizado_em": "2026-12-11T22:48:40.590Z",
     "Sentença - Data": "29/01/2026",
     "Autos - Inteiro teor": "Peça essencial sem texto",
     "Autos - Peças essenciais sem texto": "365641448 (Documento Comprobatório)",
@@ -311058,7 +311058,7 @@
    "producao": {
     "Destino": "Sessão",
     "SERVIDOR": "Rodrigo",
-    "MINUTADO": "",
+    "MINUTADO": "2026-12-03",
     "Refinado": "",
     "CORRETOR": "Bruno",
     "CORRIGIDO": "",
