@@ -42,7 +42,7 @@ test('ficha: monocrática ganha o prazo de 30 dias em qualquer porta', () => {
   assert.equal((new Date(pz) - new Date(reg)) / 864e5, 30);
 });
 
-test('0.81 · Monocráticas como subaba do Monitoramento, com balão; uma subaba por pauta ativa; Triagem sem o login do Cognitio', () => {
+test('0.81 · Monitoramento com balão; uma subaba por pauta ativa; Triagem sem o login do Cognitio', () => {
   const h = ler('apoio/ex-officio/index.html'), c = ler('cognitio/index.html');
   assert.doesNotMatch(h, /<a href="#mono" data-vw="mono">/);
   assert.match(h, /id="c-mono"/); assert.match(h, /function monoBalao\(/);
@@ -150,9 +150,28 @@ test('0.82 · página Triagem com a Visão geral da triagem do Caput no alto (fu
 
 test('0.82 · 01 Controle (Controle de pauta), em #controle e #controle:AAAA-MM-DD (os #pauta antigos seguem); Pautas do Caput em pautamento', () => {
   const h = ler('apoio/ex-officio/index.html'), c = ler('caput/triagem/index.html'), wf = ler('.github/workflows/vercel-caput.yml');
-  assert.match(h, /<a href="#controle" data-vw="pauta" title="Controle de pauta"><i class="nx-n">01<\/i>Controle<\/a>/);
+  assert.match(h, /<a href="#controle" data-vw="pauta" title="Controle de pauta"><i class="nx-n">01<\/i>Controle<i class="bdg nx-bdg" id="c-mono"/);
   assert.match(h, /'#controle:'\+S\.ses/); assert.match(h, /\/\^#\(\?:pauta\|controle\):/);
   assert.match(h, /data-cap="pautamento"/); assert.match(h, /if\(capSub==='pautas'\)capSub='pautamento';/);
   assert.match(c, /pautas: 'pautamento'/); assert.match(c, /m\[1\] === 'pautamento' \|\| m\[1\] === 'pautas'/);
   assert.ok(wf.includes('triagem|pautas|pautamento|coordenacao'));
+});
+
+test('0.82 · Monocráticas é a 1ª subaba do 01 Controle; Urgências e Metas do CNJ são subabas do Monitoramento', () => {
+  const h = ler('apoio/ex-officio/index.html');
+  /* menu: o selo das monocráticas em andamento fica no 01 Controle */
+  assert.match(h, /data-vw="pauta" title="Controle de pauta"><i class="nx-n">01<\/i>Controle<i class="bdg nx-bdg" id="c-mono"/);
+  assert.match(h, /data-vw="ctrl"><i class="nx-n">02<\/i>Monitoramento<\/a>/);
+  /* Monitoramento: Urgências e Metas do CNJ; Monocráticas saiu */
+  const mon = h.slice(h.indexOf('<nav class="sub-ex mon-sub" id="mon-sub"'), h.indexOf('</nav>', h.indexOf('id="mon-sub"')));
+  assert.match(mon, /data-vw="urgencias">Urgências</); assert.match(mon, /data-vw="metas">Metas do CNJ</); assert.doesNotMatch(mon, /data-vw="mono"/);
+  /* balão do Controle: Monocráticas antes das pautas, com o rótulo do grupo entre eles */
+  const st = h.slice(h.indexOf('function sesTabs()'), h.indexOf('function sesUrl()'));
+  assert.ok(st.indexOf('data-vw="mono"') >= 0 && st.indexOf('data-vw="mono"') < st.indexOf('Pautas ativas') && st.indexOf('Pautas ativas') < st.indexOf('href="#controle:'));
+  assert.match(st, /id="c-mono2"/);
+  assert.match(h, /function nxSubAlvo\(v\)\{return \(v==='pauta'\|\|v==='mono'\)\?'ses-tabs':v==='ctrl'\?'mon-sub'/);
+  /* a Mono marca o 01 Controle e a subaba; #mono e #monocraticas seguem abrindo a Mono */
+  assert.match(h, /a\.getAttribute\('data-vw'\)===\(v==='mono'\?'pauta':v\)/);
+  assert.match(h, /if\(v==='monocraticas'\)v='mono';/); assert.match(h, /\/mono\|urg\/\.test\(location\.hash\)\?'mono'/);
+  assert.match(h, /<small class="trb-ey trm-ey">01 \/ Controle · Monocráticas<\/small>/); assert.doesNotMatch(h, /02 \/ Monitoramento · Monocráticas/);
 });
