@@ -68,3 +68,21 @@ test('0.81 · pautas: subabas verticais no lugar do seletor e endereço próprio
   assert.match(h, /#v-pauta \.pp-ses label\.trb-sl\[for=ses\]/);
   assert.match(h, /\.sub-ex\{display:flex;flex-direction:column/);
 });
+
+test('0.82 · Caput dentro do Ex Officio, só do gestor, com as páginas como subabas; balão das subabas ao passar o cursor', () => {
+  const h = ler('apoio/ex-officio/index.html');
+  assert.match(h, /data-vw="caput" id="nx-cap" hidden/);
+  assert.match(h, /nxC\.hidden=!U\.gestor/);
+  assert.match(h, /if\(v==='caput'&&!U\.gestor\)/);
+  for (const p of ['chefia', 'triagem', 'pautas', 'coordenacao', 'comunicacao']) assert.match(h, new RegExp('data-cap="' + p + '"'));
+  assert.match(h, /'\/caput\/'\+sub\+'\?embed=1'/);
+  assert.match(h, /e\.data\.tipo!=='caput-aba'/);
+  assert.match(h, /\/\^#caput\/\.test\(location\.hash\)/);
+  /* balão: surge no mouseover/foco do item do menu e some ao sair; em tela de toque, fica sob o item ativo */
+  assert.match(h, /t\.addEventListener\('mouseover'/); assert.match(h, /function nxSubEsconde\(/); assert.match(h, /matchMedia\('\(hover: none\)'\)/);
+  const c = ler('caput/triagem/index.html');
+  assert.match(c, /location\.replace\('\/office\/#caput:'\+pg\)/);
+  assert.match(c, /q\.has\('acesso'\)/); assert.match(c, /a&&a\.soTriagem/);
+  assert.match(c, /html\.cap-embed #marca\{display:none/);
+  assert.match(c, /tipo: 'caput-aba'/); assert.match(c, /W\.__caputIr =/);
+});
