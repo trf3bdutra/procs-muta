@@ -6,7 +6,7 @@
   "arquivo": "acervo/fonte.json",
   "chave": "processo"
  },
- "atualizado_em": "2026-12-11T19:22:01.966Z",
+ "atualizado_em": "2026-12-11T19:22:24.029Z",
  "registros": [
   {
    "processo": "0000011-75.2025.4.03.6000",
@@ -336244,17 +336244,17 @@
    "processo": "5010068-67.2025.4.03.6000",
    "origem": {
     "Sentença - Decisão": "",
-    "Sentença - ID": "",
+    "Sentença - ID": "395562213",
     "Sentença - Honorários": "",
     "Sentença - Custas": "",
     "Sentença - Resultado": "",
     "Sentença - Fundamento": "",
     "Sentença - Providências": "",
-    "Contrarrazões - Situação": "",
+    "Contrarrazões - Situação": "apresentadas",
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-11T19:22:01.966Z",
+    "atualizado_em": "2026-12-11T19:22:24.029Z",
     "Autos - Inteiro teor": "Peça essencial sem texto",
     "Autos - Peças essenciais sem texto": "395562200 (Procuração/substabelecimento com reserva de poderes)",
     "Autos - Extraído em": "2026-11-26",
@@ -336315,7 +336315,10 @@
       "ids": "395561873",
       "data": "2025-10-07"
      }
-    ]
+    ],
+    "Sentença - Data": "2026-07-06",
+    "Origem - Juízo": "3ª Vara Federal de Presidente Prudente",
+    "Origem - Valor da causa": "R$ 1.518,00"
    },
    "triagem": {
     "Urgência": "",
@@ -336329,14 +336332,14 @@
     "Tempest - Prazo legal": "",
     "Tempest - Dobro": "",
     "Tempest - Suspensões": "",
-    "Tipo de Julgamento": "",
+    "Tipo de Julgamento": "Apelação",
     "Hipóteses Monocrática": "",
     "Tempestividade": "",
     "Preparo": "",
     "AJG": "",
     "DPU (controle)": "",
     "Representação": "",
-    "ID da Procuração": "",
+    "ID da Procuração": "395562201",
     "Impedimento / Suspeição": "",
     "Observação do Impedimento": "",
     "Regularidade": "Representação ainda não verificada.",
@@ -336344,7 +336347,7 @@
     "Observação da Representação": "",
     "MPF": "",
     "MPF - Custos Legis": "",
-    "ID do Parecer MPF": "",
+    "ID do Parecer MPF": "401682342",
     "Parecer - Sentido": "",
     "MPF - Info adicional": "",
     "Observação MPF": "",
@@ -336362,7 +336365,8 @@
     "Intercorrências": "",
     "Síntese Processual": "",
     "Especificidades": "",
-    "Status da triagem": "Triado"
+    "Status da triagem": "Triado",
+    "MPF - Data": "2026-09-30"
    },
    "producao": {
     "Destino": "Sessão",
