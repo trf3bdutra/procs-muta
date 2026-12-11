@@ -6,7 +6,7 @@
   "arquivo": "acervo/fonte.json",
   "chave": "processo"
  },
- "atualizado_em": "2026-12-11T22:49:55.590Z",
+ "atualizado_em": "2026-12-11T22:50:05.276Z",
  "registros": [
   {
    "processo": "0000011-75.2025.4.03.6000",
@@ -11652,7 +11652,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-11T14:47:42.858Z",
+    "atualizado_em": "2026-12-11T22:50:05.276Z",
     "Autos - Inteiro teor": "Completo",
     "Autos - Peças essenciais sem texto": "",
     "Autos - Extraído em": "2026-11-26",
@@ -11700,7 +11700,7 @@
     "Etiquetas": "voltou da CECON de MS, 1ª Seção, Prevenção, Reintegração de posse",
     "Alegações": "União e FUNAI: afastar a condenação em honorários (causalidade) e questões possessórias sobre a Chácara 2K/Santo Antônio (Miranda/MS), ocupada por indígenas Terena.",
     "O que falta sanar": "[VALIDAR] sentença e apelação são de autos digitalizados (sem texto)\n[VALIDAR] há determinação nova de suspensão no STF?\n[PRONTIDÃO] sobrestamento pelo Tema 1.031/STF (ID 133043705): conferir levantamento\n[PRONTIDÃO] sentença e apelação digitalizadas sem tipo",
-    "Intercorrências": "Processos conexos 0014701-27.2016.4.03.6000 e 0000577-39.2016.4.03.6000 (sentença conjunta): julgar em conjunto. Sobrestamento pelo Tema 1.031/STF: tema julgado (RE 1.017.365, 2023) e ADC 87 julgada em 19/12/2025 (acórdão publicado em 18/03/2026); conferir antes da sessão se há embargos pendentes na ADC 87 com efeito suspensivo.",
+    "Intercorrências": "Retirado de pauta: Pedido de audiência de conciliação pendente. Processo conexo",
     "Síntese Processual": "Sentença conjunta (ID 107637024, p. 3/67) julgou improcedente a reintegração de posse de Fátima Aparecida Gama dos Reis e condenou as rés em honorários. Apelações da União e da FUNAI (2019). Parecer da PRR (ID 122783869). Suspensão pelo Tema 1.031/STF (ID 133043705, 29/05/2020); conciliação indígena sem acordo (ID 283969211). Incluído em pauta em 19/11/2026 (sessão de 15/12/2026); União ciente da pauta (ID 414181118).",
     "Especificidades": "Possessório · ocupação indígena (Terena, Miranda/MS) · julgamento conjunto de três ações · Tema 1.031/STF · apelações da União e da FUNAI.",
     "Cabimento recursal": "Cabível",
@@ -11774,7 +11774,8 @@
       "resultado": ""
      }
     ]
-   }
+   },
+   "controles": {}
   },
   {
    "processo": "0000761-24.2018.4.03.6000",
