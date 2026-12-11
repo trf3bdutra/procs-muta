@@ -3,7 +3,7 @@
  "versao": 1,
  "nome": "15/12/2026",
  "date": "2026-12-15",
- "atualizadoEm": "2026-12-11T23:04:14.171Z",
+ "atualizadoEm": "2026-12-11T23:04:25.166Z",
  "itens": [
   {
    "cnj": "5007018-67.2024.4.03.6000",
@@ -5473,7 +5473,7 @@
    "criterioCorrecao": "regra · seção (correção)",
    "julgamento": "",
    "resultado": "",
-   "dataMinuta": "",
+   "dataMinuta": "2026-12-03",
    "dataCorrecao": "",
    "dataLiberacao": "",
    "obs": "",
@@ -5488,8 +5488,9 @@
      "item": 109,
      "autos": 0
     },
-    "editadoPor": "Index",
-    "resJulg": "Proposta: apelação do DNIT contra a nulidade dos autos de infração e penalidades. Precedente próximo do Relator: ApCiv 0000861-17.2011.4.03.6002 (aderência parcial: anula auto por falta de notificação do proprietário; o caso trata da identificação dos reais condutores). Fundamento da sentença (ID 379303867): identificação dos reais condutores; anulou as infrações de 14/10/2017 a 16/09/2021 em relação ao autor, excluiu 66 pontos e transferiu multas e pontuação aos condutores indicados."
+    "editadoPor": "Bruno",
+    "resJulg": "Proposta: apelação do DNIT contra a nulidade dos autos de infração e penalidades. Precedente próximo do Relator: ApCiv 0000861-17.2011.4.03.6002 (aderência parcial: anula auto por falta de notificação do proprietário; o caso trata da identificação dos reais condutores). Fundamento da sentença (ID 379303867): identificação dos reais condutores; anulou as infrações de 14/10/2017 a 16/09/2021 em relação ao autor, excluiu 66 pontos e transferiu multas e pontuação aos condutores indicados.",
+    "editadoEm": "2026-12-11T23:04:25.166Z"
    }
   },
   {
