@@ -215,7 +215,10 @@ test('painel 0.82: padrão da Pauta — abas, sigilo no cartão, gravação na f
   try {
     const { pg } = P;
     assert.deepEqual(await pg.$$eval('#gab .hp-tabs [data-hp]', L => L.map(x => x.dataset.hp)), ['aco', 'tri', 'pro']);
-    assert.ok(await pg.$('#gab .hp-steps .hp-e[data-et]'), 'etapas clicáveis no cabeçalho');
+    /* 0.82.5: sem destino, as etapas são as da triagem (Autos · Análise · Destino) */
+    assert.deepEqual(await pg.$$eval('#gab .hp-steps .hp-e b', L => L.map(x => x.textContent)), ['Autos', 'Análise', 'Destino']);
+    await pg.click('#gab .hp-steps .hp-e[data-hp-et="1"]');
+    await pg.waitForFunction(() => window.MutaGabinete.V('triagem', 'Status da triagem') === 'Triado', null, { timeout: 5000 });
     await pg.waitForFunction(() => /Segredo de Justiça/.test((document.querySelector('#gab .hp-card') || {}).textContent || ''), null, { timeout: 15000 });
     assert.equal(await pg.evaluate(() => window.MutaSigilo.bloqueado()), true);
     await pg.click('#gab [data-hp="tri"]');
@@ -263,6 +266,18 @@ test('painel 0.82.1: sugestões por regra, "usar" grava e lista de valores de co
     await pg.waitForSelector('#panel-min #cor-modos [data-cor-modo="ger"][aria-selected="true"]', { state: 'attached', timeout: 15000 });
     assert.ok(await pg.$('#panel-min #ger-app:not([hidden])'), 'Gerador dentro do Corretor');
     assert.equal(await pg.$$eval('#ger-app', L => L.length), 1);
+    assert.deepEqual(P.erros, []);
+  } finally { await P.fim(); }
+});
+
+/* 0.82.5 · destinado, a triagem vira um passo feito com o destino e seguem as etapas do destino, de onde parou */
+test('painel 0.82.5: etapas da triagem até o destino; depois, as do colegiado ou da monocrática', { skip: pular, timeout: 90000 }, async () => {
+  const P = await abrir({ processo: CNJ, origem: {}, triagem: { 'Tipo de Julgamento': 'Apelação', 'Status da triagem': 'Triado', 'Destino - Confirmado em': '2026-12-10' }, producao: { Destino: 'Monocrática', MINUTADO: '2026-12-11' }, pauta: {}, controles: {} }, { sigilo: '', liberado: true, porque: 'gestor' }, 'pauta');
+  try {
+    const { pg } = P;
+    assert.deepEqual(await pg.$$eval('#gab .hp-steps .hp-e b', L => L.map(x => x.textContent)), ['Triagem', 'Minuta', 'Revisão', 'Enviada', 'Assinada']);
+    assert.match(await pg.textContent('#gab .hp-steps .hp-e[data-hp-et="0"] small'), /Monocrática/);
+    assert.ok(await pg.$('#gab .hp-steps .hp-e[data-hp-et="2"].at'), 'parou na revisão');
     assert.deepEqual(P.erros, []);
   } finally { await P.fim(); }
 });
