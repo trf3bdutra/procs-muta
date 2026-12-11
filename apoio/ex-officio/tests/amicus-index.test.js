@@ -73,13 +73,13 @@ test('Collectio desfeita: Modelos e Parágrafos ficam no Editorial do Compendium
  for(const f of ['editor.js','acesso.js'])assert.ok(!read('apoio/modus-operandi/fonte/'+f).includes('VDM_COLLECTIO'),f);
 });
 
-test('Barras por família: Compendium e Amicus (equipe) e Caput (gestor: Caput e Cognitio)',()=>{
+test('Barras por família: Compendium (equipe), Amicus independente e Caput (gestor: Caput e Cognitio)',()=>{
  const shared=read('apoio/amicus/header.py');
  assert.match(shared,/'caput\/index\.html'/,'a barra também entra no Caput');
  assert.match(shared,/'amicus\/index\.html'/,'e no Amicus (/amicus/)');
  assert.ok(!shared.includes("'amicus/collectio/index.html'"));
  assert.ok(shared.includes("gestor=cognitio||caput"),'família do gestor');
- assert.ok(shared.includes("[['Caput','/caput/',caput],['Cognitio','/cognitio/',cognitio]]"),'atalhos da família do gestor');assert.ok(shared.includes("[['Compendium','/amicus/compendium/',name==='Compendium'],['Amicus','/amicus/',name==='Amicus']]"),'Compendium e Amicus com atalho um para o outro');
+ assert.ok(shared.includes("[['Caput','/caput/',caput],['Cognitio','/cognitio/',cognitio]]"),'atalhos da família do gestor');assert.ok(shared.includes("const fam=gestor?[['Caput','/caput/',caput],['Cognitio','/cognitio/',cognitio]]:[];"),'Amicus independente: sem atalho pela barra com o Compendium (consulta aberta a outros gabinetes)');assert.ok(shared.includes("(name==='Amicus'?'':'<a class"),'o Amicus não leva ao Ex Officio');assert.match(read('apoio/modus-operandi/fonte/padrao_paginas.js'),/if\(t\)return '';/,'no Amicus, sem o seletor Relator/Turma que leva ao Compendium');
  assert.ok(!/amicus\/cortex/.test(shared),'o Cortex saiu da barra e das rotas do cabeçalho');
  assert.ok(!/am-home-header|am-nav-apps|Amicus Curiae'/.test(shared),'sem o cabeçalho do antigo portal');
  assert.ok(shared.includes("/.test(path))?'Amicus':'Compendium';"),'/amicus/ leva o nome Amicus');
