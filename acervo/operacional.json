@@ -6,7 +6,7 @@
   "arquivo": "acervo/fonte.json",
   "chave": "processo"
  },
- "atualizado_em": "2026-12-11T23:11:21.050Z",
+ "atualizado_em": "2026-12-11T23:11:31.782Z",
  "registros": [
   {
    "processo": "0000011-75.2025.4.03.6000",
@@ -419642,7 +419642,7 @@
   {
    "processo": "5466065-64.2026.4.03.9999",
    "origem": {
-    "atualizado_em": "2026-11-27T02:48:31.971Z",
+    "atualizado_em": "2026-12-11T23:11:31.782Z",
     "Autos - Inteiro teor": "Lacunas em peças secundárias",
     "Autos - Peças essenciais sem texto": "",
     "Autos - Extraído em": "2026-11-26",
@@ -419666,7 +419666,8 @@
     "Lote - Pendências": "[PRONTIDÃO · conferir] menores no polo\n[PRONTIDÃO] parecer do MPF obrigatório (artigo 178, II, do CPC: autores menores A. K. M., M. V. K. M., D. K. M. e E. K. M.); vista aberta em 24/11/2026 (despacho ID 414321163); prazo de 30 dias úteis vence em fevereiro de 2027: só julga em 15/12 se o parecer chegar antes\n[PRAZO] parecer do MPF obrigatório (artigo 178, II, do CPC: autores menores A. K. M., M. V. K. M., D. K. M. e E. K. M.); vista aberta em 24/11/2026 (despacho ID 414321163); prazo de 30 dias úteis vence em fevereiro de 2027: só julga em 15/12 se o parecer chegar antes",
     "Lote - Minuta": "sem minuta no lote",
     "Voto - Resultado": "Proposta: [VALIDAR] apelação dos autores pela pensão por morte desde o óbito (qualidade de segurado e dependência) [VALIDAR: autos migrados do TJMS: peças sem tipo; conferir sentença e apelação no PJe]",
-    "Destino": "Sessão"
+    "Destino": "Sessão",
+    "MINUTADO": "2026-12-01"
    },
    "pauta": {
     "sessoes": [
@@ -419676,7 +419677,8 @@
       "resultado": ""
      }
     ]
-   }
+   },
+   "controles": {}
   },
   {
    "processo": "5466067-34.2026.4.03.9999",

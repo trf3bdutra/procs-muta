@@ -3,7 +3,7 @@
  "versao": 1,
  "nome": "15/12/2026",
  "date": "2026-12-15",
- "atualizadoEm": "2026-12-11T23:11:19.979Z",
+ "atualizadoEm": "2026-12-11T23:11:30.625Z",
  "itens": [
   {
    "cnj": "5007018-67.2024.4.03.6000",
@@ -8092,7 +8092,7 @@
    "criterioCorrecao": "regra · tema",
    "julgamento": "",
    "resultado": "",
-   "dataMinuta": "",
+   "dataMinuta": "2026-12-01",
    "dataCorrecao": "",
    "dataLiberacao": "",
    "obs": "sentença trabalhista",
@@ -8145,8 +8145,8 @@
      "item": 156,
      "autos": 0
     },
-    "editadoPor": "Planilha Google",
-    "editadoEm": "2026-12-01T05:15:52.333Z"
+    "editadoPor": "Bruno",
+    "editadoEm": "2026-12-11T23:11:30.625Z"
    }
   },
   {
