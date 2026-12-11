@@ -11,9 +11,11 @@
  if(q.has('acesso')||q.has('direto'))return;
  var p=location.pathname.replace(/\/index\.html$/,'').replace(/\/+$/,''),h=location.hash.slice(1),m=/^\/(?:caput|monitor)\/([a-z]+)/.exec(p)||/^\/(triagem|pautas)$/.exec(p);
  var pg=(h&&/^(pautas|coordenacao|comunicacao|chefia|fila)$/.test(h))?h:m?m[1]:'chefia';if(pg==='fila')pg='triagem';if(pg==='inteligencia'||pg==='escaninhos')pg='chefia';
+ /* triagem unificada: a do Caput aberta direto vai para a 03 Triagem do Ex Officio */
+ var destino=pg==='triagem'?'/office/#triagem':'/office/#caput'+(pg==='chefia'?'':':'+pg);
  R.classList.add('cap-redir');var mostra=function(){R.classList.remove('cap-redir');};setTimeout(mostra,4000);
  fetch('/api/acesso',{cache:'no-store',credentials:'same-origin'}).then(function(r){return r.ok?r.json():{};}).catch(function(){return {};}).then(function(a){
-  if(a&&a.soTriagem){mostra();return;}location.replace('/office/#caput'+(pg==='chefia'?'':':'+pg));});})();</script>
+  if(a&&a.soTriagem){mostra();return;}location.replace(destino);});})();</script>
 <style>html.cap-redir body{visibility:hidden}
 html.cap-embed #marca{display:none!important}html.cap-embed #top{min-height:0!important;height:auto!important;padding:4px 16px!important;justify-content:flex-end;box-shadow:none!important;border-bottom:1px solid var(--b)!important}html.cap-embed #estado{margin-left:auto}
 /* sem o fundo próprio (cor, textura e filete do topo): por dentro do Ex Officio, vale o fundo da página de fora */
@@ -2217,6 +2219,8 @@ function rotear() {
 W.addEventListener('hashchange', rotear);
 W.addEventListener('popstate', rotear);
 const ir = (h) => { const a = h === 'inicio' ? 'inteligencia' : h, alvo = caminhoDaAba(a);
+  /* 0.82 · triagem unificada: dentro do Ex Officio, a Triagem é a 03 Triagem dele (o antigo Cognitio); só a lista aberta por um número da Chefia (F.conj) e o link de colaborador seguem aqui */
+  if (a === 'fila' && W.parent !== W && !SO_TRI && !(typeof F !== 'undefined' && F && F.conj)) { try { W.parent.postMessage({ tipo: 'caput-aba', aba: 'triagem' }, location.origin); } catch (e) {} return; }
   if (location.pathname !== alvo || location.hash) { try { history.pushState(null, '', alvo + location.search); } catch (e) { location.hash = h; return; } } rotear(); };
 W.__caputIr = (slug) => ir(slug === 'triagem' ? 'fila' : slug);
 function pintaAbas() {

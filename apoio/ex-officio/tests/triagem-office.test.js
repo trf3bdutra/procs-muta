@@ -76,9 +76,9 @@ test('0.82 · Caput dentro do Ex Officio, só do gestor, com as páginas como su
   assert.match(h, /data-vw="caput" id="nx-cap" hidden/);
   assert.match(h, /nxC\.hidden=!U\.gestor/);
   assert.match(h, /if\(v==='caput'&&!U\.gestor\)/);
-  /* o item do menu abre o Caput (a antiga Chefia, renomeada); Triagem, Pautas, Coordenação e Comunicação são as subabas */
+  /* o item do menu abre o Caput (a antiga Chefia, renomeada); Pautas, Coordenação e Comunicação são as subabas (a Triagem é a 03 Triagem) */
   const nav = h.match(/<nav class="sub-ex cap-sub" id="cap-sub"[^>]*>([\s\S]*?)<\/nav>/)[1];
-  assert.deepEqual([...nav.matchAll(/data-cap="(\w+)"/g)].map(m => m[1]), ['triagem', 'pautas', 'coordenacao', 'comunicacao']);
+  assert.deepEqual([...nav.matchAll(/data-cap="(\w+)"/g)].map(m => m[1]), ['pautas', 'coordenacao', 'comunicacao']);
   assert.match(h, /var CAPT=\{chefia:'Caput',/); assert.match(h, /function capHash\(m\)\{return '#caput'\+/);
   assert.match(h, /'\/caput\/'\+sub\+'\?embed=1'/);
   assert.match(h, /e\.data\.tipo!=='caput-aba'/);
@@ -86,7 +86,7 @@ test('0.82 · Caput dentro do Ex Officio, só do gestor, com as páginas como su
   /* balão: surge no mouseover/foco do item do menu e some ao sair; em tela de toque, fica sob o item ativo */
   assert.match(h, /t\.addEventListener\('mouseover'/); assert.match(h, /function nxSubEsconde\(/); assert.match(h, /matchMedia\('\(hover: none\)'\)/);
   const c = ler('caput/triagem/index.html');
-  assert.match(c, /location\.replace\('\/office\/#caput'\+\(pg==='chefia'\?'':':'\+pg\)\)/); assert.match(c, /<h1>Caput\.<\/h1>/);
+  assert.match(c, /var destino=pg==='triagem'\?'\/office\/#triagem':'\/office\/#caput'\+\(pg==='chefia'\?'':':'\+pg\);/); assert.match(c, /location\.replace\(destino\)/); assert.match(c, /<h1>Caput\.<\/h1>/);
   assert.match(c, /q\.has\('acesso'\)/); assert.match(c, /a&&a\.soTriagem/);
   assert.match(c, /html\.cap-embed #marca\{display:none/); assert.match(c, /html\.cap-embed:not\(\.cap-escuro\),html\.cap-embed:not\(\.cap-escuro\) body\{background:transparent/); assert.match(c, /cap-escuro/); assert.match(c, /html\.cap-embed:not\(\.cap-escuro\) #top\{background:var\(--cap-fundo/);
   assert.match(c, /tipo: 'caput-aba'/); assert.match(c, /W\.__caputIr =/);
@@ -128,4 +128,19 @@ test('0.82 · Triagem, Seleção prévia e Monocráticas no Ex Officio com uma r
   const c = ler('cognitio/index.html');
   assert.match(c, /html\.cog-embed \.tri-em2 \.tri-lado\{position:static!important;max-height:none!important;overflow:visible!important\}/);
   assert.match(c, /html\.cog-embed \.cog-unified-scroll\{max-height:calc\(100vh - 16px\)\}/);
+});
+
+test('0.82 · triagem unificada: a do Caput leva à 03 Triagem do Ex Officio; ficam a lista aberta por um número da Chefia e o link de colaborador', () => {
+  const h = ler('apoio/ex-officio/index.html'), c = ler('caput/triagem/index.html');
+  assert.ok(!h.includes('data-cap="triagem"'));
+  assert.match(h, /if\(m==='triagem'\)\{if\(!\$\('#v-cap'\)\.hidden\)vista\('triagem'\);return;\}/);
+  assert.match(h, /if\(capSub==='triagem'\)\{v='triagem';capSub='';\}/);
+  assert.match(c, /if \(a === 'fila' && W\.parent !== W && !SO_TRI && !\(typeof F !== 'undefined' && F && F\.conj\)\)/);
+});
+
+test('0.82 · página Triagem com a Visão geral da triagem do Caput no alto (funil e seleções prévias), recolhível', () => {
+  const c = ler('cognitio/index.html');
+  assert.match(c, /function cogVgTopo\(\)/);
+  assert.match(c, /return \(k==='triagem'\?cogVgTopo\(\):''\)\+/);
+  assert.match(c, /selecoesPrevias\(prC,prM\)/); assert.match(c, /LS\.set\('cog_vg'/);
 });
