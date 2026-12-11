@@ -51,12 +51,11 @@ test('0.81 · Monocráticas como subaba do Monitoramento, com balão; uma subaba
   assert.match(c, /html\.cog-embed \.amicus-brand,html\.cog-embed \.amicus-actions,html\.cog-embed #cog-chip/);
 });
 
-test('0.81 · subabas sob o menu e Urgências como 01 do Monitoramento', () => {
+test('0.81 · subabas sob o menu; Urgências antes de Metas', () => {
   const h = ler('apoio/ex-officio/index.html');
   assert.match(h, /<div class="nx-sub" id="nx-sub" hidden>/); assert.match(h, /function nxSub\(v\)/);
   assert.match(h, /<nav class="sub-ex tri-sub" id="tri-sub"/);
   assert.ok(h.indexOf('id="ctl-urgencias"') < h.indexOf('id="ctl-metas"'));
-  assert.match(h, /<p class="ctl-k">01 \/ Atender as urgências<\/p>/);
   assert.match(ler('cognitio/index.html'), /html\.cog-embed #modulos \.cn-b/);
 });
 
@@ -150,7 +149,7 @@ test('0.82 · página Triagem com a Visão geral da triagem do Caput no alto (fu
 
 test('0.82 · 01 Controle (Controle de pauta), em #controle e #controle:AAAA-MM-DD (os #pauta antigos seguem); Pautas do Caput em pautamento', () => {
   const h = ler('apoio/ex-officio/index.html'), c = ler('caput/triagem/index.html'), wf = ler('.github/workflows/vercel-caput.yml');
-  assert.match(h, /<a href="#inicio" data-vw="pauta" title="Controle de pauta[^"]*"><i class="nx-n">01<\/i>Controle<\/a>/);
+  assert.match(h, /<a href="#inicio" data-vw="pauta" title="Controle de pauta[^"]*"><i class="nx-n">01<\/i>Controle<i class="bdg nx-bdg" id="c-mono"/);
   assert.match(h, /'#controle:'\+S\.ses/); assert.match(h, /\/\^#\(\?:pauta\|controle\):/);
   assert.match(h, /data-cap="pautamento"/); assert.match(h, /if\(capSub==='pautas'\)capSub='pautamento';/);
   assert.match(c, /pautas: 'pautamento'/); assert.match(c, /m\[1\] === 'pautamento' \|\| m\[1\] === 'pautas'/);
@@ -160,8 +159,26 @@ test('0.82 · 01 Controle (Controle de pauta), em #controle e #controle:AAAA-MM-
 test('0.82 · 01 Controle abre o Mural; as subabas abrem a página direto (pauta, Triagem e Caput)', () => {
   const h = ler('apoio/ex-officio/index.html');
   assert.match(h, /vista\(v==='pauta'\?'inicio':v\)/);
-  assert.match(h, /function nxSubAlvo\(v\)\{return \(v==='pauta'\|\|v==='inicio'\)\?'ses-tabs'/);
+  assert.match(h, /function nxSubAlvo\(v\)\{return \(v==='pauta'\|\|v==='inicio'/);
   assert.match(h, /vista\('pauta:'\+b\.getAttribute\('data-ses'\)\)/);
   assert.match(h, /var m=t\.getAttribute\('data-tri'\);vista\('triagem:'\+m\);/);
   assert.match(h, /var m=t\.getAttribute\('data-cap'\);vista\('caput:'\+m\);/);
+});
+
+test('0.82 · Urgências e Metas do CNJ como páginas próprias, subabas do Monitoramento', () => {
+  const h = ler('apoio/ex-officio/index.html');
+  const nav = h.match(/<nav class="sub-ex mon-sub" id="mon-sub"[^>]*>([\s\S]*?)<\/nav>/)[1];
+  assert.deepEqual([...nav.matchAll(/data-vw="(\w+)"/g)].map(m => m[1]), ['urgencias', 'metas']);
+  assert.match(h, /function ctlPagina\(a\)/);
+  assert.match(h, /#v-pauta\.ctl\[data-ctl=geral\] :is\(#ctl-urgencias,#ctl-metas\)/);
+  assert.match(h, /#v-pauta\.ctl\[data-ctl=urgencias\] :is\(#ctl-metas,#ctl-sobr,#ctl-sens,#ctl-sub\)/);
+});
+
+test('0.82 · Monocráticas é a 1ª subaba do 01 Controle, separada das pautas; o selo das monocráticas vai para o Controle', () => {
+  const h = ler('apoio/ex-officio/index.html');
+  assert.match(h, /data-vw="pauta"[^>]*><i class="nx-n">01<\/i>Controle<i class="bdg nx-bdg" id="c-mono"/);
+  assert.match(h, /<button type="button" data-vw="mono" class="sub-ex-mono"[^']*'\+\(S\.fonte==='mono'\)/);
+  assert.match(h, /<b class="sub-ex-g sub-ex-sep">Pautas ativas<\/b>/);
+  assert.match(h, /function nxSubAlvo\(v\)\{return \(v==='pauta'\|\|v==='inicio'\|\|v==='mono'\)\?'ses-tabs'/);
+  assert.match(h, /01 \/ Controle · Monocráticas/);
 });
