@@ -44,3 +44,33 @@ test('ronda da sessão: diferença entre duas rondas', () => {
   assert.deepEqual([...r.saiuDaPauta], ['D']);
   assert.equal(d(null, atual), null, 'primeira ronda não tem comparação');
 });
+
+/* 0.83 · Monitoramento em duas vistas: Chegadas | Pautas; as pautas ativas do app, cada uma ligada à sessão do PJe */
+test('Monitoramento › Pautas: pautas ativas do app e ligação com a sessão do PJe', async () => {
+  const host = { hidden: false, innerHTML: '', addEventListener() {}, querySelector() { return null; } };
+  const ST = { 'hero-ronda-vinculos': { '2027-01-29': '7001' }, 'hero-ronda-sessoes': { 5240: { id: '5240', data: '2027-02-12', visto: 1 } } };
+  const hoje = new Date(Date.now() - 4 * 3600e3).toISOString().slice(0, 10), mais = n => new Date(Date.parse(hoje) + n * 864e5).toISOString().slice(0, 10);
+  const ctx = {
+    document: { getElementById: id => id === 'ronda-app' ? host : null, addEventListener() {}, dispatchEvent() {} }, CustomEvent: function () {},
+    chrome: { runtime: {}, storage: { local: { get: () => Promise.resolve(ST), set: () => Promise.resolve() }, onChanged: { addListener() {} } } },
+    MutaPerfil: { monitor: () => true },
+    MutaSessao: { estado: () => ({ estado: 'on' }), api: () => Promise.resolve({
+      sessoes: [{ date: mais(-7), pauta: true, processos: 150 }, { date: hoje, pauta: true, processos: 179, numeroPje: '5123' }, { date: mais(49), pauta: true, previa: 12 }, { date: mais(60), pauta: false }],
+      futuras: [{ date: mais(63), processos: 31, publicada: false }, { date: mais(70), processos: 0, previa: 0, publicada: false }] }) }
+  };
+  ctx.window = ctx; vm.createContext(ctx); vm.runInContext(ler('extensao/ronda.js'), ctx);
+  await ctx.MutaRonda.abrir();
+  const A = ctx.MutaRonda.ativas();
+  assert.deepEqual([...A.map(s => s.date)], [hoje, mais(49), mais(63)], 'de hoje em diante, com pauta ou prévia; não publicadas do gestor entram');
+  assert.equal(A[2].naoPublicada, true);
+  assert.deepEqual({ ...ctx.MutaRonda.vinculo(A[0]) }, { id: '5123', origem: 'app' }, 'o id gravado na pauta vale primeiro');
+  assert.deepEqual({ ...ctx.MutaRonda.vinculo(A[1]) }, { id: '7001', origem: 'local' });
+  assert.deepEqual({ ...ctx.MutaRonda.vinculo(A[2]) }, { id: '5240', origem: 'visto' }, 'sessão aberta no Painel do magistrado com a mesma data');
+  assert.match(host.innerHTML, /Pauta atual/); assert.match(host.innerHTML, /Pautas seguintes/);
+  const mon = ler('extensao/monitor.js');
+  assert.match(mon, /data-mo="vista:' \+ v/); assert.match(mon, /seg\('chegadas', 'Chegadas'/); assert.match(mon, /seg\('pautas', 'Pautas'/);
+  assert.match(ler('extensao/hero-design.css'), /#panel-mon\[data-mon=chegadas\] #ronda-app\{display:none\}/);
+  const api = ler('apoio/ex-officio/api/sessoes.js');
+  assert.match(api, /if \(req\.query\.pje\)/); assert.match(api, /!L\.gestor\(u\) && !ac\.monitoramento/);
+  assert.equal((api.match(/numeroPje: s\.numeroPje \|\| ''/g) || []).length, 2, 'publicadas e futuras levam o id do PJe');
+});
