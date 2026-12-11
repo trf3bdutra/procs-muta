@@ -1281,6 +1281,11 @@ html[data-tema=escuro] #gab .hp-cs-t{color:#dfe6e8}
 #gab .hp-tg2 i{background:#ece6f3;color:#5b3f86;padding:3px 6px;font-style:normal;font-family:Inter,system-ui,sans-serif;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 html[data-tema=escuro] #gab .hp-tg2 b{background:#1e3747;color:#9fc3dd}html[data-tema=escuro] #gab .hp-tg2 i{background:#2e2742;color:#c8b6e6}
 /* fim do bloco 0.82 */
+/* 0.83.2 · Triagem e Produção mantêm a linha: rótulo à esquerda e controle à direita nos campos curtos (menu, texto curto, data, valor só leitura);
+   linhas combinadas, opções em pílulas e textos longos seguem com o rótulo em cima */
+#gab .hp-body:is([data-hp-aba=tri],[data-hp-aba=pro]) .hp-sec .gf:has(>.gl):is(:has(>select),:has(>input:not([type=checkbox])),:has(>.ro)){display:grid!important;grid-template-columns:104px minmax(0,1fr);align-items:center;gap:2px 8px}
+#gab .hp-body:is([data-hp-aba=tri],[data-hp-aba=pro]) .hp-sec .gf:has(>.gl):is(:has(>select),:has(>input:not([type=checkbox])),:has(>.ro))>.gl{grid-column:1;line-height:1.25;overflow-wrap:anywhere}
+#gab .hp-body:is([data-hp-aba=tri],[data-hp-aba=pro]) .hp-sec .gf:has(>.gl):is(:has(>select),:has(>input:not([type=checkbox])),:has(>.ro))>:not(.gl){grid-column:2;min-width:0}
 /* 0.83 · Monitoramento em duas vistas: Chegadas | Pautas (monitor.js, ronda.js) */
 #panel-mon[data-mon=chegadas] #ronda-app{display:none}
 #mon-app .mo-top{display:flex;align-items:baseline;justify-content:space-between;gap:8px}
