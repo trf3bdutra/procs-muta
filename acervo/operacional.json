@@ -6,7 +6,7 @@
   "arquivo": "acervo/fonte.json",
   "chave": "processo"
  },
- "atualizado_em": "2026-12-11T22:59:05.825Z",
+ "atualizado_em": "2026-12-11T22:59:16.747Z",
  "registros": [
   {
    "processo": "0000011-75.2025.4.03.6000",
@@ -12496,7 +12496,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-11T14:47:43.075Z",
+    "atualizado_em": "2026-12-11T22:59:16.747Z",
     "Sentença - Data": "07/07/2025",
     "Autos - Inteiro teor": "Lacunas em peças secundárias",
     "Autos - Peças essenciais sem texto": "",
@@ -12545,7 +12545,7 @@
     "Etiquetas": "2ª Seção, Execução Fiscal, triagem de gabinete",
     "Alegações": "Executados: honorários advocatícios na execução fiscal extinta, autônomos e cumulativos em relação aos fixados nos embargos (Tema 587/STJ), com julgamento imediato (artigo 1.013, § 3º, IV, do CPC).",
     "O que falta sanar": "",
-    "Intercorrências": "",
+    "Intercorrências": "Retirado de pauta: Sem procuração",
     "Síntese Processual": "Sentença (ID 368180168, 07/07/2025) extinguiu a execução fiscal sem honorários; embargos de declaração rejeitados (ID 368180172). Apelação dos executados (ID 368180175, 04/03/2026), contrarrazões da União (ID 368180171 e 368180181). Despacho do Relator para comprovar o preparo (ID 381994824); recolhimento em dobro juntado (ID 385995637). Incluído em pauta em 19/11/2026 (sessão de 15/12/2026).",
     "Especificidades": "Execução fiscal · extinção por perda do objeto · honorários na execução além dos fixados nos embargos (Tema 587/STJ) · apelação dos executados.",
     "Cabimento recursal": "Cabível",
@@ -12630,7 +12630,8 @@
       "resultado": ""
      }
     ]
-   }
+   },
+   "controles": {}
   },
   {
    "processo": "0000855-31.2016.4.03.6003",
