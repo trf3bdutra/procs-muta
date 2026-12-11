@@ -6,7 +6,7 @@
   "arquivo": "acervo/fonte.json",
   "chave": "processo"
  },
- "atualizado_em": "2026-12-11T23:57:34.582Z",
+ "atualizado_em": "2026-12-11T23:57:44.244Z",
  "registros": [
   {
    "processo": "0000011-75.2025.4.03.6000",
@@ -163884,7 +163884,7 @@
   {
    "processo": "5001028-46.2025.4.03.6005",
    "origem": {
-    "atualizado_em": "2026-12-11T23:10:08.087Z",
+    "atualizado_em": "2026-12-11T23:57:44.244Z",
     "Autos - Inteiro teor": "Lacunas em peças secundárias",
     "Autos - Peças essenciais sem texto": "",
     "Autos - Extraído em": "2026-11-26",
@@ -163910,7 +163910,9 @@
     "Lote - Minuta": "sem minuta no lote",
     "Voto - Resultado": "Proposta: a apelação e a remessa já foram julgadas em 05/10/2026 (provimento para denegar a segurança: voto ID 401687052, acórdão ID 402487252); depois vieram \"embargos infringentes\" (ID 404532117, 15/10/2026) e, após a pauta, tutela cautelar incidental urgente (ID 413927232, 21/11/2026: protesto de CDA de R$ 6.992.119,04); definir o objeto do julgamento: julgamento ampliado (artigo 942 do CPC) ou exame dos \"embargos infringentes\", recurso não previsto no CPC; a tutela cautelar incidental (ID 413927232) aguarda apreciação urgente",
     "Destino": "Sessão",
-    "MINUTADO": "2026-12-10"
+    "MINUTADO": "2026-12-10",
+    "Data da Revisão": "2026-12-11",
+    "CORRIGIDO": "Sim"
    },
    "pauta": {
     "sessoes": [
