@@ -3,7 +3,7 @@
  "versao": 1,
  "nome": "15/12/2026",
  "date": "2026-12-15",
- "atualizadoEm": "2026-12-11T23:01:57.735Z",
+ "atualizadoEm": "2026-12-11T23:02:15.354Z",
  "itens": [
   {
    "cnj": "5007018-67.2024.4.03.6000",
@@ -5081,7 +5081,7 @@
    "criterioCorrecao": "regra · seção (correção)",
    "julgamento": "—",
    "resultado": "",
-   "dataMinuta": "",
+   "dataMinuta": "2026-12-01",
    "dataCorrecao": "",
    "dataLiberacao": "",
    "obs": "",
@@ -5097,8 +5097,9 @@
      "item": 100,
      "autos": 0
     },
-    "editadoPor": "Index",
-    "resJulg": "Proposta: apelação da União contra a transferência da pontuação da infração R419913629 ao real condutor. Paradigma: não há precedente direto do Relator; julgar em série com 5001612-30.2022 (item 103) e 5007385-28.2023 (item 107)."
+    "editadoPor": "Bruno",
+    "resJulg": "Proposta: apelação da União contra a transferência da pontuação da infração R419913629 ao real condutor. Paradigma: não há precedente direto do Relator; julgar em série com 5001612-30.2022 (item 103) e 5007385-28.2023 (item 107).",
+    "editadoEm": "2026-12-11T23:02:15.354Z"
    }
   },
   {

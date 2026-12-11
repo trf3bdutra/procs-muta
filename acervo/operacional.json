@@ -6,7 +6,7 @@
   "arquivo": "acervo/fonte.json",
   "chave": "processo"
  },
- "atualizado_em": "2026-12-11T23:01:58.814Z",
+ "atualizado_em": "2026-12-11T23:02:15.553Z",
  "registros": [
   {
    "processo": "0000011-75.2025.4.03.6000",
@@ -85576,7 +85576,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-11T14:47:43.113Z",
+    "atualizado_em": "2026-12-11T23:02:15.553Z",
     "Sentença - Data": "31/07/2023",
     "Autos - Inteiro teor": "Lacunas em peças secundárias",
     "Autos - Peças essenciais sem texto": "",
@@ -85650,7 +85650,7 @@
    "producao": {
     "Destino": "Sessão",
     "SERVIDOR": "Maria Eduarda",
-    "MINUTADO": "",
+    "MINUTADO": "2026-12-01",
     "Refinado": "",
     "CORRETOR": "Bruno",
     "CORRIGIDO": "",
@@ -85701,7 +85701,8 @@
       "resultado": ""
      }
     ]
-   }
+   },
+   "controles": {}
   },
   {
    "processo": "5000244-42.2020.4.03.6006",
