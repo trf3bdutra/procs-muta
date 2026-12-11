@@ -6,7 +6,7 @@
   "arquivo": "acervo/fonte.json",
   "chave": "processo"
  },
- "atualizado_em": "2026-12-11T23:01:37.228Z",
+ "atualizado_em": "2026-12-11T23:01:49.060Z",
  "registros": [
   {
    "processo": "0000011-75.2025.4.03.6000",
@@ -247977,7 +247977,7 @@
     "Responsável": "",
     "Próxima ação": "Conferir o preparo no PJe",
     "Observações": "",
-    "atualizado_em": "2026-11-27T19:26:41.564Z",
+    "atualizado_em": "2026-12-11T23:01:49.060Z",
     "Sentença - Data": "27/03/2026",
     "Autos - Inteiro teor": "Lacunas em peças secundárias",
     "Autos - Peças essenciais sem texto": "",
@@ -248055,7 +248055,7 @@
    "producao": {
     "Destino": "Sessão",
     "SERVIDOR": "Rodrigo",
-    "MINUTADO": "",
+    "MINUTADO": "2026-12-09",
     "Refinado": "",
     "CORRETOR": "Bruno",
     "CORRIGIDO": "",
