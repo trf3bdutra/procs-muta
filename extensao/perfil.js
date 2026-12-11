@@ -1,0 +1,53 @@
+/* HERO · perfil de uso (0.80.0)
+   Quatro versões, pelo login do Ex Officio (api/login.js: gestor, desembargador, assessoria):
+     desenvolvedor (gestor) · desembargador · assessor · servidor (os demais).
+   Servidor e assessor usam a versão simples: no prontuário, Resumo, Autos e Triagem (sem Produção e Gerador);
+   na barra, Prontuário, Produção (o Corretor só com a Conformidade) e Pauta (sem Repertório); Diligências e Notificações ficam; nos Autos, sem escolher o que gravar: a leitura grava
+   sozinha no acervo (autos.js › gravarSozinho). Desembargador e desenvolvedor seguem com a versão completa.
+   O desenvolvedor pode ver como outro perfil: localStorage "hero-ver-como" = servidor | assessor | desembargador. */
+(function () {
+  'use strict';
+  var NIVEIS = ['servidor', 'assessor', 'desembargador', 'desenvolvedor'];
+  var atual = '';
+  function real() {
+    var S = window.MutaSessao && MutaSessao.estado ? MutaSessao.estado() : null;
+    if (!S || S.estado !== 'on') return '';
+    if (S.gestor) return 'desenvolvedor';
+    if (S.desembargador || S.perfil === 'desembargador') return 'desembargador';
+    if (S.assessoria || S.perfil === 'assessoria' || S.perfil === 'assessor') return 'assessor';
+    return 'servidor';
+  }
+  function verComo() { try { var v = localStorage.getItem('hero-ver-como') || ''; return NIVEIS.indexOf(v) >= 0 ? v : ''; } catch (e) { return ''; } }
+  function nivel() { var r = real(); return r === 'desenvolvedor' && verComo() ? verComo() : r; }
+  function rotular(id, novo) {
+    var t = document.getElementById(id); if (!t) return;
+    var b = t.querySelector('b'), sm = t.querySelector('small');
+    if (b && !('orig' in b.dataset)) b.dataset.orig = b.textContent;
+    if (sm && !('orig' in sm.dataset)) sm.dataset.orig = sm.textContent;
+    if (b) b.textContent = novo ? novo[0] + ' ' : b.dataset.orig;
+    if (sm) sm.textContent = novo ? novo[1] : sm.dataset.orig;
+  }
+  function aplicar() {
+    var n = nivel(); if (n === atual) return;
+    atual = n;
+    var h = document.documentElement;
+    if (n) h.dataset.heroPerfil = n; else delete h.dataset.heroPerfil;
+    if (n === 'servidor' || n === 'assessor') h.dataset.heroSimples = '1'; else delete h.dataset.heroSimples;
+    /* as abas da barra têm regras próprias de exibição: o estilo em linha com !important vence todas */
+    ['tab-acervo'].forEach(function (id) { var b = document.getElementById(id); if (!b) return; if (h.dataset.heroSimples) b.style.setProperty('display', 'none', 'important'); else b.style.removeProperty('display'); });
+    /* o Corretor vira "Produção" e mostra só a Conformidade da minuta (acórdão ou monocrática) */
+    rotular('tab-min', h.dataset.heroSimples ? ['Produção', 'Conformidade da minuta'] : null);
+    var tit = document.querySelector('#panel-min .hero-v53-page-title'); if (tit) { if (!tit.dataset.orig) tit.dataset.orig = tit.textContent; tit.textContent = h.dataset.heroSimples ? 'Produção' : tit.dataset.orig; }
+    var conf = document.getElementById('min-conf'); if (conf && h.dataset.heroSimples) { conf.open = true; conf.dataset.aberto = '1'; }
+    var aberta = document.querySelector('.nav [role=tab][aria-selected=true]');
+    if (h.dataset.heroSimples && aberta && /^tab-(min|acervo)$/.test(aberta.id) && window.MutaAbas) window.MutaAbas.ir('pront');
+    try { document.dispatchEvent(new Event('hero:perfil')); } catch (e) {}
+  }
+  window.MutaPerfil = {
+    nivel: nivel, real: real,
+    simples: function () { var n = nivel(); return n === 'servidor' || n === 'assessor'; },
+    verComo: function (v) { try { if (v && NIVEIS.indexOf(v) >= 0) localStorage.setItem('hero-ver-como', v); else localStorage.removeItem('hero-ver-como'); } catch (e) {} aplicar(); }
+  };
+  if (window.MutaSessao && MutaSessao.ouvir) MutaSessao.ouvir(aplicar);
+  aplicar();
+})();

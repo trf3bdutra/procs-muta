@@ -36,14 +36,14 @@
       var b=$(x[0]);if(!b)return;slot.appendChild(b);
       b.title=x[1];b.setAttribute('aria-label',x[1]);
     });
-    slot.hidden=!(pode(q)||(q.on&&document.body.classList.contains('hero-redesign-v53')));
+    slot.hidden=!(pode(q)||(q.on&&!!window.MutaPerfil&&MutaPerfil.simples())||(q.on&&document.body.classList.contains('hero-redesign-v53')));
     document.body.classList.remove('hero-gestao-rodape');
   }
 
   /* ---------- visibilidade das abas ---------- */
   function mostrar() {
     var q = quem(), dil = $('tab-dil'), del = $('tab-del'), urg = $('tab-urg'), ctl = $('tab-ctl'), pa = $('tab-pauta');
-    var ver = { dil: pode(q), del: pode(q)||(q.on&&document.body.classList.contains('hero-redesign-v53')), ctl: q.on && q.gestor, pauta: q.on };
+    var ver = { dil: pode(q)||(q.on&&!!window.MutaPerfil&&MutaPerfil.simples()), del: pode(q)||(q.on&&document.body.classList.contains('hero-redesign-v53')), ctl: q.on && q.gestor, pauta: q.on };
     /* 0.58: Controle vira ícone na faixa do topo (gabinete.js › faixaUsuario); a aba fica escondida na barra */
     [[dil, ver.dil], [del, ver.del], [urg, pode(q)], [ctl, ver.ctl, true], [pa, ver.pauta]].forEach(function (p) {
       if (!p[0]) return;
@@ -52,6 +52,7 @@
     });
     gestaoNaFaixa(q);
     if (pode(q)) { if (!D.lista && !D.lendo) lerDil(); if (!X.dados && !X.lendo) lerDel(); }
+    else if (ver.dil && !D.lista && !D.lendo) lerDil(); /* 0.80: Diligências também na versão simples */
   }
 
   /* Uma faixa única de navegação: ações fora do tablist, na mesma linha visual. */
@@ -482,6 +483,7 @@
   }
   function iniciar() {
     ligar(); mostrar();
+    document.addEventListener('hero:perfil', function () { mostrar(); });
     if (ses && ses.ouvir) ses.ouvir(function () { D.lista = null; X.dados = null;REV.seq++;REV.u='';REV.lista=null;REV.erro=''; mostrar(); badges(); pintarDil(); pintarGestao(); });
     document.addEventListener('muta:revisao-operacional',function(){lerRevisoes();if(pode(quem()))lerDil();});
     /* a cada 3 minutos, enquanto o painel está aberto, os contadores se renovam */

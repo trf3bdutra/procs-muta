@@ -7,7 +7,7 @@
   var specs=[
     ['panel-pront','.hero-v53-tabs','Prontuário'],
     ['panel-pauta','.gx-modos','Pauta'],
-    ['panel-min','.hero-review-view-tabs','Corretor'],
+    ['panel-min','.hero-review-view-tabs','Corretor',function(){return !(window.MutaPerfil&&MutaPerfil.simples());}],
     ['panel-dil','.gx-modos','Diligências'],
     ['panel-del','.gx-modos','Notificações']
   ],source=null,signature='',queued=false;

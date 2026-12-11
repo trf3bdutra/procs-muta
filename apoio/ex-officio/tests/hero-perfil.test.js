@@ -1,0 +1,38 @@
+'use strict';
+/* HERO 0.80.0 · perfis (servidor, assessor, desembargador, desenvolvedor) e versão simples */
+const test = require('node:test');
+const assert = require('node:assert/strict');
+const fs = require('fs'), path = require('path'), vm = require('vm');
+const raiz = path.resolve(__dirname, '../../..');
+const ler = f => fs.readFileSync(path.join(raiz, f), 'utf8');
+
+function perfilCom(sessao, verComo) {
+  const html = { dataset: {} };
+  const ctx = { window: {}, document: { documentElement: html, querySelector: () => null, getElementById: () => null, dispatchEvent() {} }, Event: function () {},
+    localStorage: { getItem: () => verComo || null, setItem() {}, removeItem() {} } };
+  ctx.window.MutaSessao = ctx.MutaSessao = { estado: () => sessao, ouvir() {} };
+  vm.createContext(ctx); vm.runInContext(ler('extensao/perfil.js'), ctx);
+  return { P: ctx.window.MutaPerfil, html };
+}
+
+test('perfil: quatro versões pelo login', () => {
+  const on = o => Object.assign({ estado: 'on', usuario: 'X' }, o);
+  assert.equal(perfilCom(on({ gestor: true })).P.nivel(), 'desenvolvedor');
+  assert.equal(perfilCom(on({ desembargador: true })).P.nivel(), 'desembargador');
+  assert.equal(perfilCom(on({ assessoria: true })).P.nivel(), 'assessor');
+  const s = perfilCom(on({ perfil: 'equipe' }));
+  assert.equal(s.P.nivel(), 'servidor'); assert.equal(s.P.simples(), true); assert.equal(s.html.dataset.heroSimples, '1');
+  assert.equal(perfilCom(on({ desembargador: true })).P.simples(), false);
+  assert.equal(perfilCom(on({ gestor: true }), 'servidor').P.nivel(), 'servidor', 'o desenvolvedor vê como servidor');
+  assert.equal(perfilCom(on({ perfil: 'equipe' }), 'desembargador').P.nivel(), 'servidor', 'só o desenvolvedor troca de visão');
+});
+
+test('versão simples: ligações no painel, prontuário, autos e diligências', () => {
+  const html = ler('extensao/painel.html'), ordem = [...html.matchAll(/<script src="([^"]+)"/g)].map(m => m[1]);
+  assert.ok(ordem.indexOf('sessao.js') < ordem.indexOf('perfil.js') && ordem.indexOf('perfil.js') < ordem.indexOf('gabinete.js'));
+  assert.match(ler('extensao/sessao.js'), /S\.desembargador = !!j\.desembargador; S\.assessoria = !!j\.assessoria;/);
+  assert.match(ler('extensao/gabinete.js'), /MutaPerfil\.simples\(\)&&\(x\[0\]==='pro'\|\|x\[0\]==='ger'\)/);
+  assert.match(ler('extensao/autos.js'), /function gravarSozinho\(\)/);
+  assert.match(ler('extensao/gestao.js'), /dil: pode\(q\)\|\|\(q\.on&&!!window\.MutaPerfil&&MutaPerfil\.simples\(\)\)/);
+  assert.match(ler('extensao/hero-design.css'), /html\[data-hero-simples\] #cmp-app\{display:none!important\}/);
+});

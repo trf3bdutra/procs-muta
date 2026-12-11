@@ -200,7 +200,14 @@ function extrairIntegra() {
   A.fila = L.length; A.integra = { feitos: 0, total: L.length }; A.msg = ''; redesenhar();
   var i = 0;
   function trab() { if (i >= L.length) return Promise.resolve(); var d = L[i++]; return extrair(d.id).then(null, function () {}).then(function () { A.fila--; A.integra.feitos++; }).then(trab); }
-  return Promise.all([trab(), trab(), trab()]).then(function () { A.fila = 0; A.integra = null; A.sug = null; redesenhar(); agendarAuto(); try { document.dispatchEvent(new Event('muta:autos')); } catch (e) {} });
+  return Promise.all([trab(), trab(), trab()]).then(function () { A.fila = 0; A.integra = null; A.sug = null; redesenhar(); agendarAuto(); try { document.dispatchEvent(new Event('muta:autos')); } catch (e) {} gravarSozinho(); });
+}
+/* versão simples (servidor e assessor): lidos os autos, grava sem perguntar o que ainda não está no acervo;
+   a gravação junta por documento (api/_ficha.js › juntarAutos), então uma leitura nova só acrescenta o que mudou */
+function gravarSozinho() {
+  if (!(window.MutaPerfil && MutaPerfil.simples()) || !lidoDoProcesso() || sigBloq() || A.grav) return;
+  lista().forEach(function (d) { if (!docBloq(d) && !A.gravados[d.id]) A.sel[d.id] = true; });
+  if (marcados().length) gravarMarcados();
 }
 function abrirPdf(id) {
   if (!A.idp) return;
