@@ -6,7 +6,7 @@
   "arquivo": "acervo/fonte.json",
   "chave": "processo"
  },
- "atualizado_em": "2026-12-11T23:59:23.000Z",
+ "atualizado_em": "2026-12-11T23:59:34.418Z",
  "registros": [
   {
    "processo": "0000011-75.2025.4.03.6000",
@@ -414394,12 +414394,314 @@
     "Responsável": "",
     "Próxima ação": "Decisão sobre a implantação do benefício; conferir a inclusão em pauta",
     "Observações": "",
-    "atualizado_em": "2026-11-27T19:26:41.596Z",
+    "atualizado_em": "2026-12-11T23:59:34.418Z",
     "Sentença - Data": "28/09/2026",
     "Autos - Inteiro teor": "Lacunas em peças secundárias",
     "Autos - Peças essenciais sem texto": "",
     "Autos - Extraído em": "2026-11-26",
-    "Autos - Total": "85"
+    "Autos - Total": "85",
+    "Outras peças": [
+     {
+      "tipo": "Ciência",
+      "ids": "414056263",
+      "data": "2026-11-23"
+     },
+     {
+      "tipo": "Intimação de Pauta",
+      "ids": "413777267",
+      "data": "2026-11-19"
+     },
+     {
+      "tipo": "Intimação de Pauta",
+      "ids": "413777235",
+      "data": "2026-11-19"
+     },
+     {
+      "tipo": "Intimação de Pauta",
+      "ids": "413724568",
+      "data": "2026-11-19"
+     },
+     {
+      "tipo": "Intimação de Pauta",
+      "ids": "413710421",
+      "data": "2026-11-19"
+     },
+     {
+      "tipo": "Intimação de Pauta",
+      "ids": "413710387",
+      "data": "2026-11-19"
+     },
+     {
+      "tipo": "Intimação de Pauta",
+      "ids": "413710371",
+      "data": "2026-11-19"
+     },
+     {
+      "tipo": "Pedido de liminar/Antecipação de tutela",
+      "ids": "412071436",
+      "data": "2026-11-16"
+     },
+     {
+      "tipo": "Pedido de liminar/Antecipação de tutela",
+      "ids": "402402506",
+      "data": "2026-10-05"
+     },
+     {
+      "tipo": "Ementa",
+      "ids": "393961737",
+      "data": "2026-09-28"
+     },
+     {
+      "tipo": "Voto",
+      "ids": "393961747",
+      "data": "2026-09-28"
+     },
+     {
+      "tipo": "Relatório",
+      "ids": "393961740",
+      "data": "2026-09-28"
+     },
+     {
+      "tipo": "Quadro-Resumo Estruturado (Tópico Síntese)",
+      "ids": "400965837",
+      "data": "2026-09-28"
+     },
+     {
+      "tipo": "Certidão de Julgamento",
+      "ids": "400589135",
+      "data": "2026-09-25"
+     },
+     {
+      "tipo": "Ciência",
+      "ids": "395307167",
+      "data": "2026-09-02"
+     },
+     {
+      "tipo": "Intimação de Pauta",
+      "ids": "394975148",
+      "data": "2026-08-31"
+     },
+     {
+      "tipo": "Intimação de Pauta",
+      "ids": "394975129",
+      "data": "2026-08-31"
+     },
+     {
+      "tipo": "Intimação de Pauta",
+      "ids": "394975109",
+      "data": "2026-08-31"
+     },
+     {
+      "tipo": "Certidão",
+      "ids": "393080471",
+      "data": "2026-08-21"
+     },
+     {
+      "tipo": "Outros Documentos (audiencia 150855968 1 V)",
+      "ids": "393082284",
+      "data": "2026-08-21"
+     },
+     {
+      "tipo": "Outros Documentos (audiencia 150855968 2 V)",
+      "ids": "393082287",
+      "data": "2026-08-21"
+     },
+     {
+      "tipo": "Despacho",
+      "ids": "392666552",
+      "data": "2026-08-20"
+     },
+     {
+      "tipo": "Informação",
+      "ids": "391263967",
+      "data": "2026-08-10"
+     },
+     {
+      "tipo": "Certidão",
+      "ids": "386718058",
+      "data": "2026-07-16"
+     },
+     {
+      "tipo": "Certidão",
+      "ids": "386718057",
+      "data": "2026-07-16"
+     },
+     {
+      "tipo": "Certidão",
+      "ids": "386718056",
+      "data": "2026-07-16"
+     },
+     {
+      "tipo": "Outros Documentos",
+      "ids": "386718055",
+      "data": "2026-07-16"
+     },
+     {
+      "tipo": "Outros Documentos",
+      "ids": "386718054",
+      "data": "2026-07-16"
+     },
+     {
+      "tipo": "Outros Documentos",
+      "ids": "386718053",
+      "data": "2026-07-16"
+     },
+     {
+      "tipo": "Outros Documentos",
+      "ids": "386718052",
+      "data": "2026-07-16"
+     },
+     {
+      "tipo": "Outros Documentos",
+      "ids": "386718051",
+      "data": "2026-07-16"
+     },
+     {
+      "tipo": "Outros Documentos",
+      "ids": "386718050",
+      "data": "2026-07-16"
+     },
+     {
+      "tipo": "Outros Documentos",
+      "ids": "386718049",
+      "data": "2026-07-16"
+     },
+     {
+      "tipo": "Outros Documentos",
+      "ids": "386718048",
+      "data": "2026-07-16"
+     },
+     {
+      "tipo": "Outros Documentos",
+      "ids": "386718047",
+      "data": "2026-07-16"
+     },
+     {
+      "tipo": "Outros Documentos",
+      "ids": "386718046",
+      "data": "2026-07-16"
+     },
+     {
+      "tipo": "Outros Documentos",
+      "ids": "386718045",
+      "data": "2026-07-16"
+     },
+     {
+      "tipo": "Outros Documentos",
+      "ids": "386718044",
+      "data": "2026-07-16"
+     },
+     {
+      "tipo": "Outros Documentos",
+      "ids": "386718043",
+      "data": "2026-07-16"
+     },
+     {
+      "tipo": "Outros Documentos",
+      "ids": "386718042",
+      "data": "2026-07-16"
+     },
+     {
+      "tipo": "Petição Inicial",
+      "ids": "386718041",
+      "data": "2026-07-16"
+     },
+     {
+      "tipo": "Outros Documentos",
+      "ids": "386718040",
+      "data": "2026-07-16"
+     },
+     {
+      "tipo": "Certidão",
+      "ids": "386718039",
+      "data": "2026-07-16"
+     },
+     {
+      "tipo": "Certidão",
+      "ids": "386718038",
+      "data": "2026-07-16"
+     },
+     {
+      "tipo": "Outros Documentos",
+      "ids": "386718037",
+      "data": "2026-07-16"
+     },
+     {
+      "tipo": "Certidão",
+      "ids": "386718036",
+      "data": "2026-07-16"
+     },
+     {
+      "tipo": "Certidão",
+      "ids": "386718035",
+      "data": "2026-07-16"
+     },
+     {
+      "tipo": "Outros Documentos",
+      "ids": "386718034",
+      "data": "2026-07-16"
+     },
+     {
+      "tipo": "Outros Documentos",
+      "ids": "386718033",
+      "data": "2026-07-16"
+     },
+     {
+      "tipo": "Certidão",
+      "ids": "386718032",
+      "data": "2026-07-16"
+     },
+     {
+      "tipo": "Petição Inicial",
+      "ids": "386717981",
+      "data": "2026-07-16"
+     },
+     {
+      "tipo": "Petição Inicial",
+      "ids": "386717980",
+      "data": "2026-07-16"
+     },
+     {
+      "tipo": "Outros Documentos",
+      "ids": "386717979",
+      "data": "2026-07-16"
+     },
+     {
+      "tipo": "Outros Documentos",
+      "ids": "386717978",
+      "data": "2026-07-16"
+     },
+     {
+      "tipo": "Petição Inicial",
+      "ids": "386717977",
+      "data": "2026-07-16"
+     },
+     {
+      "tipo": "Certidão",
+      "ids": "386717976",
+      "data": "2026-07-16"
+     },
+     {
+      "tipo": "Certidão",
+      "ids": "386717975",
+      "data": "2026-07-16"
+     },
+     {
+      "tipo": "Outros Documentos",
+      "ids": "386717974",
+      "data": "2026-07-16"
+     },
+     {
+      "tipo": "Petição intercorrente",
+      "ids": "386717973",
+      "data": "2026-07-16"
+     },
+     {
+      "tipo": "Outros Documentos",
+      "ids": "386717972",
+      "data": "2026-07-16"
+     }
+    ]
    },
    "triagem": {
     "Urgência": "Tutela de urgência",
@@ -414517,7 +414819,8 @@
       "resultado": ""
      }
     ]
-   }
+   },
+   "controles": {}
   },
   {
    "processo": "5313106-11.2026.4.03.9999",
