@@ -89,3 +89,17 @@ test('GitHub App: a chave colada numa linha só, com \\n, entre aspas ou em base
     }
   } finally { global.fetch = orig; delete process.env.GH_APP_ID; delete process.env.GH_APP_KEY; delete process.env.GH_APP_INSTALL; }
 });
+
+test('404 guardado por 2 minutos; gravação limpa', async () => {
+  const L = carregar(), chamadas = [];
+  const orig = global.fetch; global.fetch = async (u, i) => { chamadas.push((i && i.method) || 'GET'); return (i && i.method === 'PUT') ? resp(201, {}) : resp(404, { message: 'Not Found' }, { 'x-ratelimit-remaining': '4000' }); };
+  try {
+    const u = 'https://api.github.com/repos/x/y/contents/acervo/sessoes/2027-01-01.json', h = { headers: { Authorization: 'Bearer ghp_x' } };
+    assert.equal((await L.ghFetch(u, h)).status, 404);
+    assert.equal((await L.ghFetch(u, h)).status, 404);
+    assert.equal(chamadas.length, 1, 'o segundo 404 vem do cache');
+    await L.ghFetch(u, { method: 'PUT', headers: h.headers, body: '{}' });
+    await L.ghFetch(u, h);
+    assert.equal(chamadas.length, 3, 'depois de gravar, pergunta de novo');
+  } finally { global.fetch = orig; }
+});

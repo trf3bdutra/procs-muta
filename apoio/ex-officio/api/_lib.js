@@ -50,7 +50,11 @@ const ETAG = new Map(); let ETAG_BYTES = 0; const ETAG_MAX = 80e6;
 function etagGuardar(k, v) { const a = ETAG.get(k); if (a) { ETAG_BYTES -= a.buf.length; ETAG.delete(k); }
   ETAG.set(k, v); ETAG_BYTES += v.buf.length;
   for (const [kk, vv] of ETAG) { if (ETAG_BYTES <= ETAG_MAX || kk === k) break; ETAG.delete(kk); ETAG_BYTES -= vv.buf.length; } }
-function etagLimpar() { ETAG.clear(); ETAG_BYTES = 0; }
+function etagLimpar() { ETAG.clear(); ETAG_BYTES = 0; NEG.clear(); }
+/* 404 guardado por 2 minutos (11/12/2026): o GitHub não manda ETag no 404, e arquivos que ainda não existem (pautas futuras do
+   calendário, equipe-solicitacoes.json, chegadas.json…) eram pedidos de novo a cada acesso, gastando a cota. Qualquer gravação
+   desta instância limpa este cache junto com o das ETags. */
+const NEG = new Map(), NEG_MS = 120e3;
 /* Cota esgotada (11/12/2026): a cota de 5.000 chamadas por hora é do usuário trf3bdutra, somando todos os tokens dele
    (Vercel, Ab Initio, planilhas, scripts). Quando o GitHub responde "rate limit" (403/429), esta instância:
    - para de chamar o GitHub até o horário de renovação informado (x-ratelimit-reset ou retry-after), sem gastar mais;
@@ -86,6 +90,7 @@ async function ghFetch(url, init = {}) {
   const k = url + '|' + (h.Accept || h.accept || ''), c = le ? ETAG.get(k) : null;
   const q = cotaDe(h);
   if (Date.now() < COTA_ATE[q]) return cotaErro(c, q);
+  if (le) { const n = NEG.get(k); if (n && Date.now() - n.t < NEG_MS) return { status: 404, ok: false, tipo: n.tipo, buf: n.buf, cache: true }; }
   if (c && c.etag) h['If-None-Match'] = c.etag;
   const r = await fetch(url, Object.assign({}, init, { headers: h }));
   if (le && r.status === 304 && c) { ETAG.delete(k); ETAG.set(k, c); return { status: 200, ok: true, tipo: c.tipo, buf: c.buf, cache: true }; }
@@ -96,6 +101,7 @@ async function ghFetch(url, init = {}) {
   if (r.status !== 304) console.log('[github-uso] ' + q + ' resta=' + r.headers.get('x-ratelimit-remaining') + ' ' + metodo + ' ' + r.status + ' ' + String(url).replace('https://api.github.com/repos/', '').split('?')[0].slice(0, 120));
   if (!le) etagLimpar();
   else if (r.ok && r.headers.get('etag')) etagGuardar(k, { etag: r.headers.get('etag'), buf, tipo });
+  else if (r.status === 404) { NEG.set(k, { t: Date.now(), buf, tipo }); if (NEG.size > 2000) NEG.delete(NEG.keys().next().value); }
   return { status: r.status, ok: r.ok, tipo, buf };
 }
 /* Token do GitHub (11/12/2026): o do GitHub App do gabinete, que tem cota própria; o token pessoal GH_TOKEN fica de reserva.
