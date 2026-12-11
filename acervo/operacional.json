@@ -6,7 +6,7 @@
   "arquivo": "acervo/fonte.json",
   "chave": "processo"
  },
- "atualizado_em": "2026-12-11T22:57:07.226Z",
+ "atualizado_em": "2026-12-11T22:57:16.536Z",
  "registros": [
   {
    "processo": "0000011-75.2025.4.03.6000",
@@ -331004,7 +331004,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-27T02:48:31.763Z",
+    "atualizado_em": "2026-12-11T22:57:16.536Z",
     "Autos - Inteiro teor": "Peça essencial sem texto",
     "Autos - Peças essenciais sem texto": "337282475 (Procuração/substabelecimento com reserva de poderes)",
     "Autos - Extraído em": "2026-11-26",
@@ -331060,7 +331060,7 @@
    "producao": {
     "Destino": "Sessão",
     "SERVIDOR": "José",
-    "MINUTADO": "",
+    "MINUTADO": "2026-12-01",
     "Refinado": "",
     "CORRETOR": "Bruno",
     "CORRIGIDO": "",
@@ -331110,7 +331110,8 @@
       "resultado": ""
      }
     ]
-   }
+   },
+   "controles": {}
   },
   {
    "processo": "5009462-44.2022.4.03.6000",
