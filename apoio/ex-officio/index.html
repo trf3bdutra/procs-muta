@@ -132,6 +132,9 @@ main{max-width:1320px;margin:0 auto;padding:18px 22px 60px}
 #v-pauta .ctl-sub{display:none}
 .ctl-sub button{border:0;background:transparent;border-radius:999px;padding:7px 16px;font:700 13px var(--font);color:var(--mut);cursor:pointer}.ctl-sub button[aria-selected=true]{background:var(--navy);color:#fff}
 #v-pauta.sens #sens{display:block}
+#v-pauta.urgencias #urgencias{display:block}
+#v-pauta.mono #trm-urq,#v-pauta.mono #urq{display:none!important}
+.mono-n .mono-n-d{flex-basis:100%;font-size:11.5px;color:var(--em,#6b6a62)}
 #v-pauta.ctl .pt-top,#v-pauta.ctl .pt-mk,#v-pauta.ctl .pt-bar,#v-pauta.ctl .pt-sel,#v-pauta.ctl #lst,#v-pauta.ctl #mono-n,#v-pauta.ctl .urg{display:none!important}
 #v-pauta.mono .urg{margin:0 0 12px}
 #app header .br{white-space:nowrap}#app header{gap:10px!important}@media (max-width:1250px){#app header .br>span{display:none}}.fdb-b{border:1px solid var(--line);background:var(--card);border-radius:6px;font-size:11px;padding:0 5px;margin-left:6px;cursor:pointer;color:var(--navy);vertical-align:1px}.fdb-b:hover{background:var(--navy);color:#fff}
@@ -3434,16 +3437,18 @@ return {montar:montar,atrasadas:atrasadas};
     <div class="pt-h"><div><small class="ola-ey" id="pt-ey">Produção / Pauta de julgamento</small><h1 id="pt-t">Pauta de Julgamento</h1></div><span class="pt-st" id="pt-st"></span></div>
     <section class="urg" id="urg" hidden></section>
     <p class="ctl-lead">Metas do CNJ, sobrestados e casos sensíveis numa só página. Cada linha lê e grava a ficha do processo, a mesma do Caput.</p>
-    <nav class="ctl-sub" id="ctl-sub" aria-label="Seções do Monitoramento"><p class="ctl-nk">Nesta página</p><button type="button" data-sub="metas"><i>01</i><span>Metas do CNJ</span><small id="ctl-n-metas"></small></button><button type="button" data-sub="sobr"><i>02</i><span>Sobrestados e suspensos</span><small id="ctl-n-sobr"></small></button><button type="button" data-sub="sens"><i>03</i><span>Casos sensíveis</span><small id="ctl-n-sens"></small></button><p class="ctl-nota">Clique numa seção para ir até ela. Alterações das três listas são salvas juntas.</p></nav>
+    <nav class="ctl-sub" id="ctl-sub" aria-label="Seções do Monitoramento"><p class="ctl-nk">Nesta página</p><button type="button" data-sub="metas"><i>01</i><span>Metas do CNJ</span><small id="ctl-n-metas"></small></button><button type="button" data-sub="sobr"><i>02</i><span>Sobrestados e suspensos</span><small id="ctl-n-sobr"></small></button><button type="button" data-sub="sens"><i>03</i><span>Casos sensíveis</span><small id="ctl-n-sens"></small></button><button type="button" data-sub="urgencias"><i>04</i><span>Urgências</span><small id="ctl-n-urgencias"></small></button><p class="ctl-nota">Clique numa seção para ir até ela. Alterações das três listas são salvas juntas.</p></nav>
     <div class="ctl-sec" id="ctl-metas"><div class="ctl-hd"><div><p class="ctl-k">01 / Acompanhar as metas</p><h2>Metas do CNJ</h2><p class="ctl-d">Processos de meta até o fim definitivo, com a fase no PJe, a pauta e o acompanhamento de cada um.</p></div><span class="pil" id="pil-metas" role="group" aria-label="Ações da seção"></span></div></div>
     <section class="metas" id="metas"></section>
     <div class="ctl-sec" id="ctl-sobr"><div class="ctl-hd"><div><p class="ctl-k">02 / Vigiar o sobrestamento</p><h2>Sobrestados e suspensos</h2><p class="ctl-d">Processos parados por tribunal superior, IRDR, IAC ou outro motivo, com o tema, a situação do precedente e a previsão de retirada.</p></div><span class="pil" id="pil-sobr" role="group" aria-label="Ações da seção"></span></div></div>
     <section class="metas" id="sobr"></section>
     <div class="ctl-sec" id="ctl-sens"><div class="ctl-hd"><div><p class="ctl-k">03 / Cuidar dos casos sensíveis</p><h2>Casos sensíveis</h2><p class="ctl-d">Saúde e outros casos que pedem acompanhamento mais próximo, pelo assunto, pelas etiquetas ou incluídos pela equipe.</p></div><span class="pil" id="pil-sens" role="group" aria-label="Ações da seção"></span></div></div>
     <section class="metas" id="sens"></section>
+    <div class="ctl-sec" id="ctl-urgencias"><div class="ctl-hd"><div><p class="ctl-k">04 / Atender as urgências</p><h2>Urgências</h2><p class="ctl-d">Tutelas, liminares e efeito suspensivo ainda não apreciados, com o pedido, o nível, quem minuta e o tempo de espera. Para confirmar, afastar ou apreciar, abra a ficha do processo (▤).</p></div><span class="pil" id="pil-urgencias" role="group" aria-label="Ações da seção"></span></div></div>
+    <section class="metas" id="urgencias"></section>
     <div class="pt-mk" id="mk"></div>
     <div class="pp-sec" id="pp-lst" data-m="pauta"><p class="ctl-k">03 / Preparar os votos</p><h2>Processos da pauta</h2><p class="ctl-d">Cada processo com minuta, correção e liberação, os controles do cartão e o prontuário ao lado.</p></div><div class="pt-corpo"><div class="pt-lista">
-    <form class="urg-n mono-n" id="mono-n" hidden><b>Registrar monocrática</b><input name="cnj" placeholder="nº CNJ do processo" required><select name="tipo"><option value="">pronunciamento…</option></select><button class="b pri">Registrar</button></form>
+    <form class="urg-n mono-n" id="mono-n" hidden><b>Registrar minuta</b><input name="cnj" placeholder="nº CNJ do processo" required><select name="tipo"><option value="">pronunciamento…</option></select><input name="data" type="date" aria-label="Data da minuta" title="Data da minuta (hoje, se vazio)"><button class="b pri">Registrar</button><small class="mono-n-d">Se o processo estiver triado para monocrática, a minuta se vincula a ele; se não, o processo passa a monocrática e o destino anterior fica guardado.</small></form>
     <section class="pt-hd" aria-label="Filtros e seleção da lista">
     <div class="ed-tabs" id="ed-tabs" hidden><div class="ed-tags" id="ed-tags" role="group" aria-label="Filtros por tema" hidden></div><div class="ed-tg" id="ed-tl" role="group" aria-label="Escopo e exportação"></div><span class="sp"></span><div class="ed-tg" id="ed-tr"></div></div>
     <div class="ed-strip" id="ed-strip" role="group" aria-label="Busca, filtros e seleção" hidden></div>
@@ -3451,7 +3456,7 @@ return {montar:montar,atrasadas:atrasadas};
       <span class="pt-c"><b id="pt-n"></b> <small id="pt-f"></small><button class="b lk" id="f-limpa" title="Limpar filtros" aria-label="Limpar filtros"><svg class="ed-i" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg><span class="ed-t">Limpar filtros</span></button></span>
       <span class="sp"></span>
       <span class="seg hb-seg" id="esc" role="group" aria-label="Escopo"><button data-v="meus" aria-pressed="true">Meus</button><button data-v="todos" aria-pressed="false">Todos</button></span>
-      <span class="seg hb-seg" id="msit" role="group" aria-label="Situação das decisões" hidden><button data-v="minuta" aria-pressed="true">Para minuta <small></small></button><button data-v="assin" aria-pressed="false">Aguardando assinatura <small></small></button><button data-v="conc" aria-pressed="false">Concluídos <small></small></button><button data-v="todos" aria-pressed="false">Todos <small></small></button></span>
+      <span class="seg hb-seg" id="msit" role="group" aria-label="Situação das decisões" hidden><button data-v="minuta" aria-pressed="true">Em produção <small></small></button><button data-v="assin" aria-pressed="false">Aguardando assinatura <small></small></button><button data-v="conc" aria-pressed="false">Concluídos <small></small></button><button data-v="todos" aria-pressed="false">Todos <small></small></button></span>
       <span class="seg hb-seg" id="modo"><button data-v="cards" aria-pressed="true" title="Cartões compactos">▤ Cartões</button><button data-v="planilha" aria-pressed="false" title="Planilha no padrão do Controle de Pauta">▦ Planilha</button></span>
       <span class="exb" role="group" aria-label="Exportar e importar"><button class="b ic3" id="exp-xlsx"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5"/><path d="M4 16v3a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-3"/></svg></button><button class="b ic3" id="exp-meus" aria-label="Exportar só as minhas designações" title="Exportar só as minhas designações"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M3.5 19.5a5.5 5.5 0 0 1 11 0"/><path d="M18.5 7v9M15.5 13l3 3 3-3"/></svg></button><button class="b ic3" id="exp-mes" hidden><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M8 3v4M16 3v4M3 10h18M12 12.5v5.5M9.5 15.5 12 18l2.5-2.5"/></svg></button><button class="b ic3" id="imp-xlsx" hidden aria-label="Importar monocráticas" title="Importar monocráticas (planilha no padrão da exportação)"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 16V5M7 10l5-5 5 5"/><path d="M4 16v3a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-3"/></svg></button><button class="b ic3" id="exp-csv" hidden aria-label="Exportar em CSV os processos filtrados (sem filtro, toda a pauta)" title="Exportar em CSV os processos filtrados (sem filtro, toda a pauta)"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3h7l4 4v14H7z"/><path d="M14 3v4h4M10 13h5M10 17h5"/></svg></button><button class="b ic3" id="exp-copia" hidden aria-label="Copiar os processos: selecionados, filtrados ou toda a pauta" title="Copiar os processos: selecionados, filtrados ou toda a pauta"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg></button><input type="file" id="imp-arq" accept=".xlsx" hidden></span>
     </div>
@@ -3606,14 +3611,14 @@ function cacheLer(k){if(CACHE[k])return CACHE[k];try{var x=localStorage.getItem(
 function cacheGravar(k,d){var t=JSON.stringify(d),mud=!CACHE[k]||CACHE[k]._t!==t;CACHE[k]={d:d,_t:t};try{localStorage.setItem('eq_cache_'+k,JSON.stringify({d:d,_t:t}));}catch(e){try{localStorage.removeItem('eq_cache_'+k);}catch(x){}}return mud;}
 function editandoLista(){return nPend()||(document.activeElement&&$('#lst').contains(document.activeElement)&&/INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName));}
 function atualizando(on){var e=$('#pt-atu');if(!e){var st=$('#pt-st');if(!st||!st.parentNode)return;e=document.createElement('span');e.id='pt-atu';e.setAttribute('role','status');e.style.cssText='font:500 10.5px var(--emono,monospace);color:var(--em,#6b7b88);margin-left:10px;white-space:nowrap';st.parentNode.insertBefore(e,st.nextSibling);}e.textContent=on?'● atualizando…':'';}
-function aplicarMono(d){var T=d.itens||[];var L=T.filter(function(i){return i.mono;}).sort(function(a,b){return String(a.monoEm).localeCompare(String(b.monoEm));});
+function aplicarMono(d){var T=d.itens||[];/* 0.81: Monocráticas = registro do efetivamente feito (minuta registrada), controle de produtividade; o triado sem minuta fica no Cognitio */var L=T.filter(function(i){return i.mono&&!!i.dataMinuta;}).sort(function(a,b){return String(a.monoEm).localeCompare(String(b.monoEm));});
   L.forEach(function(i,n){i.item=String(n+1);});var U2=T.filter(function(i){return (i.ctl||{}).urgTipo;});
   S.doc={itens:L,urgs:U2,todos:T,sugestoes:d.sugestoes||[],previa:[]};S.lista='itens';}
 function aplicarPauta(d){S.doc=d;var tem=(d.previa||[]).length&&(d.itens||[]).length;$('#ver').hidden=!tem;if(!tem)S.lista=(d.itens||[]).length?'itens':'previa';marcaSeg('#ver',S.lista);}
 function carregar(silencioso){
   var nReq=S.req=(S.req||0)+1,fReq=S.fonte,sReq=S.ses;
   if(S.fonte==='ctrl'){$('#pt-ey').textContent='03 / Acompanhamento';$('#pt-t').innerHTML='Monitoramento <em>especial.</em>';$('#pt-st').textContent='';
-    return Promise.all([carregarMetas(silencioso),carregarSobr(silencioso),carregarSens(silencioso)]).then(ctlConta,ctlConta);}
+    return Promise.all([carregarMetas(silencioso),carregarSobr(silencioso),carregarSens(silencioso),carregarUrgT(silencioso)]).then(ctlConta,ctlConta);}
   if(S.fonte==='sobr'){$('#pt-ey').textContent='Monitoramento / Sobrestados e suspensos';$('#pt-t').textContent='Sobrestados';$('#pt-st').textContent='';return carregarSobr(silencioso);}
   if(S.fonte==='metas'){$('#pt-ey').textContent='Monitoramento / Metas do CNJ';$('#pt-t').textContent='Metas';$('#pt-st').textContent='';return carregarMetas(silencioso);}
   if(S.fonte==='sens'){$('#pt-ey').textContent='Monitoramento / Casos sensíveis';$('#pt-t').textContent='Casos sensíveis';$('#pt-st').textContent='';return carregarSens(silencioso);}
@@ -3677,7 +3682,11 @@ $('#sens').addEventListener('submit',function(e){if(e.target.id!=='sn-n')return;
 $('#urg').addEventListener('toggle',function(e){if(e.target.classList&&e.target.classList.contains('urg-sg'))S.sgAb=e.target.open;},true);
 $('#urg').addEventListener('input',function(e){if(e.target.id!=='urg-q')return;var v=e.target.value;clearTimeout(S.tuq);S.tuq=setTimeout(function(){S.uq=v;painelUrg();var q=$('#urg-q');if(q){q.focus();q.setSelectionRange(v.length,v.length);}},250);});
 $('#urg').addEventListener('submit',function(e){if(e.target.id!=='urg-n')return;e.preventDefault();var E=e.target.elements;regMono(fmtCnjDig(E.cnj.value),{urgTipo:E.tipo.value,urgNivel:E.niv.value,urgSit:'Pendente · não apreciada',urgPedido:E.ped.value,urgObs:E.obs.value},'Urgência registrada.');});
-$('#mono-n').addEventListener('submit',function(e){e.preventDefault();var E=e.target.elements;regMono(fmtCnjDig(E.cnj.value),{mono:true,tipoAto:E.tipo.value},'Monocrática registrada.').then(function(){E.cnj.value='';});});
+$('#mono-n').addEventListener('submit',function(e){e.preventDefault();var E=e.target.elements,cnj=fmtCnjDig(E.cnj.value);if(dg(cnj).length!==20){toast('Informe os 20 dígitos do número CNJ.');return;}
+  /* 0.81: registro da minuta feita — vincula ao processo triado para monocrática ou move o processo para monocrática */
+  estado('Gravando…','pend');api('/api/pauta?mono=1',{method:'POST',body:JSON.stringify({cnj:cnj,campos:{registroMinuta:true,tipoAto:E.tipo.value,dataMinuta:E.data.value||''}})}).then(function(r){estado('✓ gravado');
+    toast(r&&r.vinculo==='movido'?'Minuta registrada. O processo passou a monocrática'+(r.destinoAntes?' (antes: '+r.destinoAntes+')':' (estava sem destino)')+'.':'Minuta registrada e vinculada ao processo triado para monocrática.');
+    e.target.reset();return carregar(true);}).catch(function(er){estado('✕ '+er.message,'er');toast(er.message);});});
 
 $('#pt-k').onclick=function(e){var b=e.target.closest('[data-kx]');if(!b)return;var k=b.getAttribute('data-kx');S.kx[k]=!S.kx[k];render();};
 /* buscador rápido: o rótulo é um botão que alterna item ↔ processo (sem lista de opções) */
@@ -4721,6 +4730,8 @@ function urgColuna(){var vp=$('#v-pauta'),u=$('#urg'),t=$('#trm-urq');if(!vp||!u
 $('#urg').addEventListener('click',function(e){var u=$('#urg');if(!u.classList.contains('urg-col'))return;var a=e.target.closest('.pc.ux');if(!a||e.target.closest('button,input,select,label,a,.ro'))return;
   var k=a.getAttribute('data-k');S.uxAb=S.uxAb||{};S.uxAb[k]=!S.uxAb[k];a.classList.toggle('aberto',S.uxAb[k]);});
 function urqLat(){var vp=$('#v-pauta'),u=$('#trm-urq');if(!vp||!u)return;
+  /* 0.81: a fila de urgências saiu das Monocráticas e virou a tabela 04 do Monitoramento */
+  if(vp.classList.contains('mono')){vp.classList.remove('urq-col','urq-lat');u.style.left=u.style.top=u.style.width='';return;}
   /* Monocráticas na estrutura do Monitoramento: a fila de urgências é o painel da coluna da esquerda, no lugar do sumário */
   var col=vp.classList.contains('pt2')&&vp.classList.contains('mono')&&window.innerWidth>980;vp.classList.toggle('urq-col',col);urgColuna();if(col){vp.classList.add('urq-lat');u.style.left=u.style.top=u.style.width='';return;}var W=300,on=vp.classList.contains('mono')&&vp.classList.contains('ed')&&window.innerWidth>=1181;
   var r=vp.getBoundingClientRect(),gl=r.left+(parseFloat(getComputedStyle(vp).paddingLeft)||0);
@@ -5406,11 +5417,11 @@ document.addEventListener('click',function(e){var b=e.target.closest('[data-a]')
 var P={dados:null,mes:'',aus:[],tipos:[]};
 var MK=[['pautarAte','Peço dia','#2d6fa8'],['inicioPreparacao','Início da preparação','#7352a5'],['entregaMinutas','Entrega das minutas','#c46a1f'],['liberacao','Liberação','#28744b']];
 var SCOR=['#1f6f8b','#8a5cb8','#1a8a6a','#c46a1f','#b0406a','#3e72ad'];
-var CTRLV=['ctrl','metas','sobr','sens'],CTRLT=['metas','sobr','sens'];
+var CTRLV=['ctrl','metas','sobr','sens','urgencias'],CTRLT=['metas','sobr','sens','urgencias'];
 /* página inicial (Início/mural): religada em 23/11/2026, com o layout do crachá. true = desligada (quem abriria o Início cai na Pauta).
    O painel de todo o gabinete (?painel=gabinete) não depende desta chave. */
 var INICIO_DESLIGADO=false;
-function vista(v, documentosProntos){if(v==='controles'||v==='monitoramento')v='ctrl';if(v==='urg')v='mono';if(v==='mural')v='inicio';var alvo='';if(v==='inicio'&&INICIO_DESLIGADO&&!PAINEL_GAB)v='pauta';
+function vista(v, documentosProntos){if(v==='controles'||v==='monitoramento')v='ctrl';if(v==='urg')v='urgencias';if(v==='mural')v='inicio';var alvo='';if(v==='inicio'&&INICIO_DESLIGADO&&!PAINEL_GAB)v='pauta';
   document.title=v==='cmt'?'Painel do Desembargador · Gabinete CMT':'Ex Officio · Gabinete CMT';try{document.documentElement.setAttribute('data-theme',v==='cmt'?(localStorage.getItem('cmt-dr-tema')||'light'):(localStorage.getItem('cmt-eq-tema')||'light'));}catch(e){}if(v==='cmt'&&window.cmtTemaSync)cmtTemaSync();
   /* Controles especiais: Metas, Sobrestados e Casos sensíveis numa só página; o endereço de cada um leva à sua seção */
   if(CTRLT.indexOf(v)>=0){alvo=v;v='ctrl';}
@@ -5429,7 +5440,29 @@ function vista(v, documentosProntos){if(v==='controles'||v==='monitoramento')v='
   try{history.replaceState(null,'','#'+(v==='ctrl'?(alvo||'monitoramento'):v));}catch(e){}if(v==='inicio'&&(!P.dados||!P.dados.entregas||Date.now()-(P.atualizado||0)>30000))painel();
   if(alvo)setTimeout(function(){var h=$('#ctl-'+alvo);if(h)h.scrollIntoView({behavior:'smooth',block:'start'});},S.fonte==='ctrl'?60:400);}
 function ctlMarca(a){Array.prototype.forEach.call(document.querySelectorAll('#ctl-sub [data-sub]'),function(b){b.setAttribute('aria-current',String(b.getAttribute('data-sub')===a));});}
-function ctlConta(){var n={metas:(MT.dados||[]).filter(function(x){return x.fase!=='Encerrado';}).length,sobr:(SB.dados||[]).length,sens:(SN.dados||[]).length};
+/* ===== 0.81 · Monitoramento › 04 Urgências: a antiga fila das Monocráticas, como tabela (lê /api/pauta?mono=1; edição pela ficha ▤) ===== */
+var UT={dados:null,f:'',q:''};
+var UT_NIV={'Urgentíssima (mesmo dia)':0,'Urgente (24 h)':1,'Prioritária (48 h)':2,'Ordinária (5 dias)':3};
+function carregarUrgT(sil){if(!sil&&$('#urgencias'))$('#urgencias').innerHTML='<div class="empty">Lendo as urgências…</div>';
+  return api('/api/pauta?mono=1').then(function(d){UT.dados=(d.itens||[]).filter(function(i){var c=i.ctl||{};return c.urgTipo&&!/^(Apreciada|Afastada)/.test(c.urgSit||'');});renderUrgT();ctlConta();},function(e){if($('#urgencias'))$('#urgencias').innerHTML='<div class="empty">Não foi possível ler as urgências: '+esc(e.message)+'</div>';});}
+function renderUrgT(){var el=$('#urgencias');if(!el)return;if(!UT.dados){carregarUrgT();return;}
+  var T=UT.dados,nN=T.filter(function(x){return x.urgNova!==false;}).length,nA=T.filter(function(x){var n=UT_NIV[(x.ctl||{}).urgNivel];return n===0||n===1;}).length,nS=T.filter(function(x){return !x.servidor;}).length,nM=T.filter(function(x){return /Minuta pronta/.test((x.ctl||{}).urgSit||'');}).length;
+  var q=String(UT.q||'').toLowerCase(),V=T.filter(function(x){if(UT.f==='nova'&&x.urgNova===false)return false;if(UT.f==='alta'){var n=UT_NIV[(x.ctl||{}).urgNivel];if(!(n===0||n===1))return false;}if(UT.f==='sem'&&x.servidor)return false;if(UT.f==='pronta'&&!/Minuta pronta/.test((x.ctl||{}).urgSit||''))return false;
+    return !q||[x.cnj,x.partes,x.assunto,x.classe,(x.ctl||{}).urgTipo,(x.ctl||{}).urgObs,x.servidor].join(' ').toLowerCase().indexOf(q)>=0;});
+  V.sort(function(a,b){var na=UT_NIV[(a.ctl||{}).urgNivel],nb=UT_NIV[(b.ctl||{}).urgNivel];na=na==null?9:na;nb=nb==null?9:nb;return na-nb||String((a.ctl||{}).urgEm||a.desde||'9').localeCompare(String((b.ctl||{}).urgEm||b.desde||'9'));});
+  var cards=ctCard('data-ut-f','',!UT.f,'Em aberto',T.length,'não apreciadas')+ctCard('data-ut-f','nova',UT.f==='nova','Novas',nN,'chegaram com urgência desde 11/12','pd')+ctCard('data-ut-f','alta',UT.f==='alta','Mesmo dia ou 24 h',nA,'urgentíssima ou urgente')+ctCard('data-ut-f','sem',UT.f==='sem','Sem minutante',nS,'designar')+ctCard('data-ut-f','pronta',UT.f==='pronta','Minuta pronta',nM,'aguardando apreciação');
+  var rows=V.map(function(x){var c=x.ctl||{},k=dg(x.cnj),esp=diasDesde(c.urgEm||''),dt=diasDesde(x.desde),alta=UT_NIV[c.urgNivel]===0||UT_NIV[c.urgNivel]===1;
+    return '<tr class="mtr ct-r'+(alta?' mpd':'')+'" data-k="'+k+'"><td><span class="cnj">'+esc(x.cnj)+'<button class="fdb-b" data-fd-cnj="'+k+'" title="Ficha completa do processo">▤</button></span><small class="pt">'+esc([clSig(x.classe),x.urgNova===false?'anterior a 11/12':'nova'].filter(Boolean).join(' · '))+'</small><small class="pt">'+esc(x.partes||'')+'</small></td>'+
+      '<td><span class="tg sn">'+esc(c.urgTipo)+'</span>'+(c.urgNivel?'<small class="pt'+(alta?' pd':'')+'">'+esc(c.urgNivel)+'</small>':'')+(c.urgObs?'<small class="pt">'+esc(String(c.urgObs).slice(0,120))+'</small>':'')+'</td>'+
+      '<td>'+(c.urgEm?'<span class="mono">'+esc(br(c.urgEm))+'</span>':'<span class="mut">—</span>')+(esp!=null?'<small class="pt'+(esp>2?' pd':'')+'">há '+esp+' dia(s)</small>':'')+'</td>'+
+      '<td>'+esc(c.urgSit||'Pendente · não apreciada')+'</td>'+
+      '<td>'+(x.servidor?esc(x.servidor):'<span class="mut pd">sem minutante</span>')+(x.mono?'<small class="pt">monocrática</small>':'')+'</td>'+
+      '<td><div class="wr">'+esc(String(x.tarefa||'').replace(/^\[[^\]]*\]\s*/,''))+'</div>'+(dt!=null?'<small class="pt">há '+dt+' dias</small>':'')+'</td></tr>';}).join('');
+  el.innerHTML=ctPainel(cards,'')+'<div class="ct-box"><div class="ct-fb"><label class="ct-fl ct-q">Buscar<input type="search" id="ut-q" placeholder="Processo, partes, assunto, medida, minutante" value="'+esc(UT.q)+'"></label><span class="ct-n"><b>'+V.length+'</b> de '+T.length+' visíveis</span></div>'+
+    ctTabela([['Processo',200],['Medida e nível',180],['Pedido em',110],['Apreciação',160],['Minutante',130],['Na tarefa',190]],rows,'Nenhuma urgência neste filtro.',UT)+'</div>';}
+$('#urgencias').addEventListener('click',function(e){var b=e.target.closest('[data-ut-f]');if(b){UT.f=b.getAttribute('data-ut-f');renderUrgT();}});
+$('#urgencias').addEventListener('input',function(e){if(e.target.id!=='ut-q')return;var v=e.target.value;clearTimeout(UT.t);UT.t=setTimeout(function(){UT.q=v;renderUrgT();var q=$('#ut-q');if(q){q.focus();q.setSelectionRange(v.length,v.length);}},250);});
+function ctlConta(){var n={metas:(MT.dados||[]).filter(function(x){return x.fase!=='Encerrado';}).length,sobr:(SB.dados||[]).length,sens:(SN.dados||[]).length,urgencias:(UT.dados||[]).length};
   CTRLT.forEach(function(k){var e=$('#ctl-n-'+k);if(e)e.textContent=n[k]?String(n[k]):'';});}
 $('#ctl-sub').addEventListener('click',function(e){var b=e.target.closest('[data-sub]');if(!b)return;var k=b.getAttribute('data-sub');ctlMarca(k);try{history.replaceState(null,'','#'+k);}catch(x){}var h=$('#ctl-'+k);if(h)h.scrollIntoView({behavior:'smooth',block:'start'});});
 /* sumário das Pautas e das Monocráticas: leva à seção e marca a atual */
