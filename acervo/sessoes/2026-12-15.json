@@ -3,7 +3,7 @@
  "versao": 1,
  "nome": "15/12/2026",
  "date": "2026-12-15",
- "atualizadoEm": "2026-12-11T19:22:27.352Z",
+ "atualizadoEm": "2026-12-11T20:05:48.571Z",
  "itens": [
   {
    "cnj": "5007018-67.2024.4.03.6000",
@@ -24,16 +24,10 @@
    "ctl": {
     "midias": "Não se aplica",
     "editadoPor": "Bruno",
-    "editadoEm": "2026-12-11T18:38:19.146Z",
+    "editadoEm": "2026-12-11T20:05:48.571Z",
     "cartao": {
      "notas": [],
      "pendencias": [
-      {
-       "desc": "SDFSD",
-       "ok": false,
-       "em": "2026-11-24",
-       "por": "Bruno"
-      },
       {
        "desc": "Reformada a sentença: afastar a condenação em custas e honorários (módulo da sentença com honorários)",
        "ok": false,
