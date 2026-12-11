@@ -1156,4 +1156,5 @@ html[data-tema=escuro] #gab .hp-eti{background:#2a3b33;color:#e6c27a}
 #gab .hp-e.fx:not(.ok) .hp-o{border-style:dashed}
 #gab .hp-e small{max-width:84px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 #gab .hp-e.ok.fx small{color:var(--hp-pet);font-weight:600}
+#gab .hp-pess.hp-pess1{grid-template-columns:1fr}
 /* fim do bloco 0.82 */
