@@ -126,6 +126,17 @@
     /* abre um endereço numa aba nova (o PDF do documento, no próprio PJe) */
     abrir: function (url) { try { if (temChrome && chrome.tabs.create) return chrome.tabs.create({ url: url }); } catch (e) {} window.open(url, '_blank', 'noopener'); },
     /* texto do editor da minuta na aba do PJe (todas as molduras respondem; vale a primeira que achar um editor) */
+    /* 0.83.9: minuta do acórdão (relatório, voto, ementa) lida dos Autos digitais › Documentos da aba ativa */
+    lerMinutasAutos: function () {
+      if (!temChrome) return Promise.reject(new Error('Fora da extensão: sem acesso ao PJe.'));
+      return chrome.tabs.query({ active: true, lastFocusedWindow: true }).then(function (t) {
+        var id = t && t[0] ? t[0].id : abaAtiva; if (id == null) throw new Error('Nenhuma aba ativa.');
+        return chrome.tabs.sendMessage(id, { tipo: 'muta-minutas-autos' });
+      }).then(function (r) {
+        if (!r) throw new Error('Abra os Autos digitais do processo na aba do PJe.');
+        if (r.erro) throw new Error(r.erro); return r;
+      }, function (e) { throw new Error(/Receiving end|port closed|No tab/i.test(String(e && e.message)) ? 'Abra os Autos digitais do processo na aba do PJe (e recarregue a página se a extensão foi atualizada).' : (e && e.message) || String(e)); });
+    },
     lerEditor: function () {
       if (!temChrome) return Promise.reject(new Error('Fora da extensão: sem acesso ao PJe.'));
       return chrome.tabs.query({ active: true, lastFocusedWindow: true }).then(function (t) {

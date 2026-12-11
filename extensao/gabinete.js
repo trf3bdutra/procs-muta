@@ -2235,7 +2235,24 @@ document.addEventListener('click',function(e){var t=e.target&&e.target.closest?e
 document.addEventListener('click',function(e){var t=e.target&&e.target.closest?e.target.closest('#tab-min'):null;if(t)setTimeout(function(){hpCorretor();},0);});
 function hpRender(st0){if(!G.hp||!HP_ABAS.some(function(a){return a[0]===G.hp;}))G.hp='tri';var corpo=hpCorpo(G.hp);
   return '<div class="hp">'+hpCabeca()+hpAbas()+st0+'<div class="gbody hp-body" data-hp-aba="'+G.hp+'">'+corpo+'</div>'+hpFicha()+'</div>';}
+/* 0.83.11 · liberação registrada sozinha: com o editor da tarefa "[Sessão] Aguardando a sessão" aberto e as caixas
+   Liberar relatório, Liberar voto e Liberar ementa todas marcadas (conteudo-pje.js › liberacaoEditor → MutaPje.liberacao),
+   a etapa Liberação vira feita na ficha (producao.LIBERADO = Sim e Data da Liberação = hoje), o que também marca a liberação na pauta
+   do Ex Officio (_ficha.js › dataLiberacao). Só registra; nunca desmarca. Uma vez por processo aberto. Monocrática não entra. */
+function autoLiberacao(){
+  try{
+    if(!G.cnj||!G.op||!pjeDoProcesso()||!window.MutaPje.liberacao||destino()==='monocratica')return;
+    var l=window.MutaPje.liberacao();if(!l||!l.tot||l.ok!==l.tot)return;
+    var d=function(k){return S(V('producao',k));};if(sim(d('LIBERADO'))||d('Data da Liberação'))return;
+    if(G.autoLib===G.cnj)return;G.autoLib=G.cnj;
+    marcar('producao.LIBERADO','Sim');marcar('producao.Data da Liberação',hojeIso());agendar(300);
+    try{var st=document.getElementById('status')||document.querySelector('#gab .status');if(st){st.textContent='Liberação registrada: relatório, voto e ementa liberados no editor do PJe.';st.className='status ok';}}catch(x){}
+  }catch(e){}
+}
+/* o PJe avisou mudança (outro processo, outra tarefa ou as caixas do editor): confere a liberação na hora */
+document.addEventListener('muta:pje',function(){var a=G.autoLib;autoLiberacao();if(G.autoLib!==a)render();});
 function render() {
+  autoLiberacao();
   var old=caixa&&caixa.querySelector('.hero-pront-dialog[open]');
   if(old&&heroTopo.dialog===old.dataset.heroDialog&&heroTopo.cnj===G.cnj){var scroll=old.querySelector('.hero-pront-dialog-body'),a=document.activeElement;heroTopo.dialogScroll=scroll?scroll.scrollTop:0;heroTopo.dialogFocus=a&&old.contains(a)&&a.dataset.fk?{key:a.dataset.fk,start:a.selectionStart,end:a.selectionEnd}:null;}
   render0(); if(!(hpAtivo()&&caixa&&caixa.querySelector('.hp'))){heroOrganizarProntuario(); heroDadosFiltros(); heroRoteiroFiltros();} if (window.MutaGerador && window.MutaGerador.pintar) window.MutaGerador.pintar();estadoFila(filaAtual());

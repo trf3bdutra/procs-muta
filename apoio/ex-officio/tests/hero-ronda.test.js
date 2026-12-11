@@ -112,3 +112,14 @@ test('Comunicação › Para deliberar em três grupos', () => {
   assert.match(src, /it\.etapa==='corrigido'/); assert.match(src, /post\(\{ acao: 'liberar', cnj: cnj, sessao: sessao \}\)/);
   assert.match(src, /'<div id="hn-cheg-slot"><\/div>'\+decidir\+/, 'Recém-chegados antes do Para deliberar');
 });
+test('0.83.10: minuta do acórdão lida dos Autos digitais › Documentos, só leitura', () => {
+  const c = ler('extensao/conteudo-pje.js'), e = ler('extensao/editor.js'), p = ler('extensao/pje.js'), cmp = ler('extensao/comparar.js');
+  assert.match(c, /muta-minutas-autos/); assert.match(c, /ainda n\[ãa\]o juntado/); assert.match(c, /#bdInnerContent/);
+  assert.match(p, /lerMinutasAutos/); assert.match(e, /deAutos: deAutos/); assert.match(e, /E\.colado \|\| E\.autos/); assert.match(cmp, /data-c="lerAutos"/);
+});
+test('0.83.11: liberação registrada sozinha com as caixas do editor todas marcadas', () => {
+  const g = ler('extensao/gabinete.js');
+  assert.match(g, /function autoLiberacao\(\)/); assert.match(g, /l\.ok!==l\.tot/); assert.match(g, /destino\(\)==='monocratica'/);
+  assert.match(g, /marcar\('producao\.LIBERADO','Sim'\);marcar\('producao\.Data da Liberação',hojeIso\(\)\)/);
+  assert.match(g, /addEventListener\('muta:pje'/);
+});

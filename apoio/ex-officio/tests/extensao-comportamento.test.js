@@ -357,3 +357,14 @@ test('Pauta abre o Controle de pauta do site; Solicitações e Sustentações no
     assert.deepEqual(P.erros, []);
   } finally { await P.fim(); }
 });
+
+/* 0.83.11 · caixas Liberar relatório/voto/ementa marcadas no editor da tarefa Aguardando a sessão: a liberação se registra sozinha */
+test('liberação registrada sozinha com as três caixas marcadas no editor', { skip: pular, timeout: 90000 }, async () => {
+  const P = await abrir({ processo: CNJ, origem: {}, triagem: { 'Tipo de Julgamento': 'Apelação' }, producao: { Destino: 'Sessão', MINUTADO: '2026-12-10', CORRIGIDO: 'Sim', 'Data da Revisão': '2026-12-11' }, pauta: {}, controles: {} }, { sigilo: '', liberado: true, porque: '' }, 'pauta');
+  try {
+    const { pg } = P;
+    await pg.evaluate(cnj => { window.chrome.storage.session.set({ 'aba:1': { numero: cnj, classe: 'ApCiv', tarefa: '[Sessão] Aguardando a sessão', ctx: '', ed: true, lib: '3/3' } }); }, CNJ);
+    await pg.waitForFunction(() => window.MutaGabinete.V('producao', 'LIBERADO') === 'Sim' && !!window.MutaGabinete.V('producao', 'Data da Liberação'), null, { timeout: 15000 });
+    assert.deepEqual(P.erros, []);
+  } finally { await P.fim(); }
+});

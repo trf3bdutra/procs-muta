@@ -442,6 +442,43 @@
     });
   } catch (e) {}
 
+  /* ---------- 0.83.9 · minuta do acórdão nos Autos digitais › Documentos ----------
+     As peças ainda não juntadas (Relatório, Voto, Ementa) aparecem na aba Documentos com o botão Visualizar
+     (popup visualizarExpediente.seam); o texto fica em #bdInnerContent. Só lê: GET da página de visualização.
+     Sem a aba Documentos aberta, abre a aba (navbar:linkAbaDocumentos, só troca a vista) e espera a tabela. */
+  function minutasNaTela() {
+    var R = [];
+    Array.prototype.forEach.call(document.querySelectorAll('table tr'), function (tr) {
+      if (!/ainda n[ãa]o juntado/i.test(tr.textContent || '')) return;
+      var a = tr.querySelector('a[title="Visualizar"]'); if (!a || !a.getAttribute('href')) return;
+      var tipo = Array.prototype.map.call(tr.cells || [], function (c) { return (c.textContent || '').trim(); }).filter(function (t) { return /^(Relat[óo]rio|Voto|Ementa)$/i.test(t); })[0];
+      if (tipo) R.push({ tipo: tipo, href: a.getAttribute('href') });
+    });
+    return R;
+  }
+  function esperarMinutas() {
+    var L = minutasNaTela(); if (L.length) return Promise.resolve(L);
+    var b = document.getElementById('navbar:linkAbaDocumentos'); if (!b) return Promise.reject(new Error('abra os Autos digitais do processo (aba Documentos)'));
+    b.click();
+    return new Promise(function (ok, nao) { var n = 0; (function passo() { var L2 = minutasNaTela(); if (L2.length) return ok(L2); if (++n > 30) return nao(new Error('nenhuma minuta (relatório, voto ou ementa) não juntada em Documentos')); setTimeout(passo, 500); })(); });
+  }
+  try {
+    chrome.runtime.onMessage.addListener(function (msg, sender, responder) {
+      if (!msg || msg.tipo !== 'muta-minutas-autos') return;
+      if (!/listAutosDigitais\.seam/.test(location.pathname)) return;
+      esperarMinutas().then(function (L) {
+        return Promise.all(L.map(function (m) {
+          return fetch(new URL(m.href, location.href), { credentials: 'include' }).then(function (r) { return r.text(); }).then(function (h) {
+            var d = new DOMParser().parseFromString(h, 'text/html'), c = d.querySelector('#bdInnerContent') || d.querySelector('.ProseMirror');
+            var ps = c ? Array.prototype.map.call(c.querySelectorAll('p,h1,h2,h3,h4,li'), function (p) { return (p.textContent || '').replace(/\s+/g, ' ').trim(); }).filter(Boolean) : [];
+            return { tipo: m.tipo, paragrafos: ps };
+          });
+        }));
+      }).then(function (docs) { var d = detectar() || {}; responder({ docs: docs, numero: d.numero || '' }); }, function (e) { responder({ erro: e.message || String(e) }); });
+      return true;
+    });
+  } catch (e) {}
+
   /* ---------- 0.25 · inserir no editor do PJe (parágrafo-padrão, citação de precedente) na posição do cursor ----------
      Cola como colagem comum (o editor converte o HTML no formato dele); sem cursor no editor, vai para o fim. */
   function editorAlvo() { return editoresEditaveis()[0] || null; }
