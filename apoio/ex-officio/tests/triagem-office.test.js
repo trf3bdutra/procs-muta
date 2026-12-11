@@ -60,12 +60,14 @@ test('0.81 · subabas sob o menu e Urgências como 01 do Monitoramento', () => {
   assert.match(ler('cognitio/index.html'), /html\.cog-embed #modulos \.cn-b/);
 });
 
-test('0.81 · pautas: subabas verticais no lugar do seletor e endereço próprio por pauta', () => {
+test('0.81 · pautas: subabas verticais só com as pautas ativas e endereço próprio por pauta', () => {
   const h = ler('apoio/ex-officio/index.html');
   assert.match(h, /href="#pauta:'\+esc\(x\.date\)/);
   assert.match(h, /function sesUrl\(\)/);
   assert.match(h, /\/\^pauta:\(\\d\{4\}-\\d\{2\}-\\d\{2\}\)\$\/\.exec\(v\|\|''\)/);
-  assert.match(h, /#v-pauta \.pp-ses label\.trb-sl\[for=ses\]/);
+  /* só as pautas ativas no balão; o seletor da coluna volta para as demais sessões */
+  assert.match(h, /A=\(S\.calP\|\|\[\]\)\.filter\(function\(x\)\{return x\.date>=h&&\(x\.processos\|\|x\.previa\);\}\)/);
+  assert.ok(!h.includes('#v-pauta .pp-ses label.trb-sl[for=ses]'));
   assert.match(h, /\.sub-ex\{display:flex;flex-direction:column/);
 });
 

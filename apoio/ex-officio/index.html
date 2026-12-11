@@ -140,7 +140,6 @@ main{max-width:1320px;margin:0 auto;padding:18px 22px 60px}
 .sub-ex{display:flex;flex-direction:column;gap:0;margin:0;min-width:200px}.sub-ex[hidden]{display:none}
 .sub-ex button,.sub-ex a{background:none;border:0;border-bottom:1px solid #e6e1d6;padding:8px 14px 7px;text-decoration:none;justify-content:space-between;font:500 10.5px/1.2 'JetBrains Mono',monospace;letter-spacing:.12em;text-transform:uppercase;color:#6b6a62;cursor:pointer;display:flex;gap:7px;align-items:baseline;white-space:nowrap}
 .sub-ex>:last-child{border-bottom:0}.sub-ex .sub-ex-g{display:block;padding:8px 14px 3px;font:700 9px/1 'JetBrains Mono',monospace;letter-spacing:.14em;text-transform:uppercase;color:#a57829}.sub-ex .sub-ex-mais{color:#235a55;text-decoration:underline}
-#v-pauta .pp-ses label.trb-sl[for=ses],#v-pauta .pp-ses .pp-ses-nav{display:none!important}#v-pauta.pt2 .pp-ses .pp-ses-d::after,#v-pauta.pt2 .pp-sub .pp-ses::before{display:none!important}
 .sub-ex small{font:inherit;letter-spacing:.04em;color:inherit;opacity:.8}
 .sub-ex button[aria-current=true],.sub-ex a[aria-current=true]{color:#203b39;font-weight:700;background:#fff;box-shadow:inset 3px 0 0 #a57829}
 .sub-ex [aria-current=true] small{opacity:1}.sub-ex a:hover,.sub-ex button:hover{background:#fbfaf5}
@@ -3650,10 +3649,9 @@ function capHash(m){return '#caput'+(m&&m!=='chefia'&&CAPT[m]?':'+m:'');}
 var CAPT={chefia:'Caput',triagem:'Triagem',pautas:'Pautas',coordenacao:'Coordenação',comunicacao:'Comunicação'};
 function capSubMarca(m){m=CAPT[m]?m:'chefia';Array.prototype.forEach.call(document.querySelectorAll('#cap-sub [data-cap]'),function(b){b.setAttribute('aria-current',String(b.getAttribute('data-cap')===m));});var ey=$('#cap-ey');if(ey)ey.textContent='04 / Caput · '+CAPT[m];}
 function triSubMarca(m){Array.prototype.forEach.call(document.querySelectorAll('#tri-sub [data-tri]'),function(b){b.setAttribute('aria-current',String(b.getAttribute('data-tri')===(m||'triagem')));});}
-function sesTabs(){var n=$('#ses-tabs');if(!n)return;var h=hoje(),C=(S.calP||[]),A=C.filter(function(x){return x.date>=h;}),R=C.filter(function(x){return x.date<h;}).reverse(),todas=!!S.sesTodas;
-  var item=function(x){return '<a href="#pauta:'+esc(x.date)+'" data-ses="'+esc(x.date)+'" aria-current="'+(x.date===S.ses)+'">'+esc(br(x.date))+(x.hora?' · '+esc(x.hora):'')+'<small>'+(x.processos?x.processos+' itens':x.previa?'pré-pauta '+x.previa:'sem pauta')+'</small></a>';};
-  var Rv=todas?R:R.slice(0,6);if(!todas&&S.ses&&R.some(function(x){return x.date===S.ses;})&&!Rv.some(function(x){return x.date===S.ses;}))Rv=Rv.concat(R.filter(function(x){return x.date===S.ses;}));
-  n.innerHTML=(A.length?'<b class="sub-ex-g">Pautas ativas</b>'+A.map(item).join(''):'<span class="sub-ex-v">Nenhuma pauta ativa.</span>')+(R.length?'<b class="sub-ex-g">Realizadas</b>'+Rv.map(item).join('')+(R.length>6?'<button type="button" class="sub-ex-mais" data-ses-todas>'+(todas?'mostrar menos':'todas as realizadas ('+R.length+')')+'</button>':''):'');}
+/* subabas de 01 Pautas: só as pautas ativas (sessão de hoje em diante com pauta ou pré-pauta); as demais sessões ficam no seletor da coluna */
+function sesTabs(){var n=$('#ses-tabs');if(!n)return;var h=hoje(),A=(S.calP||[]).filter(function(x){return x.date>=h&&(x.processos||x.previa);});
+  n.innerHTML=A.length?A.map(function(x){return '<a href="#pauta:'+esc(x.date)+'" data-ses="'+esc(x.date)+'" aria-current="'+(x.date===S.ses)+'">'+esc(br(x.date))+(x.hora?' · '+esc(x.hora):'')+'<small>'+(x.processos?x.processos+' itens':'pré-pauta '+x.previa)+'</small></a>';}).join(''):'<span class="sub-ex-v">Nenhuma pauta ativa. As demais sessões ficam no seletor.</span>';}
 /* endereço próprio de cada pauta: #pauta:AAAA-MM-DD */
 function sesUrl(){if(S.fonte==='pauta'&&S.ses&&!$('#v-pauta').hidden){try{history.replaceState(null,'','#pauta:'+S.ses);}catch(e){}}}
 window.addEventListener('hashchange',function(){var m=/^#pauta:(\d{4}-\d{2}-\d{2})$/.exec(location.hash);if(m&&m[1]!==S.ses)vista('pauta:'+m[1]);if(/^#caput(:|$)/.test(location.hash))vista(location.hash.slice(1));});
