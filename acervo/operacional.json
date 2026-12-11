@@ -6,7 +6,7 @@
   "arquivo": "acervo/fonte.json",
   "chave": "processo"
  },
- "atualizado_em": "2026-12-11T18:38:16.223Z",
+ "atualizado_em": "2026-12-11T18:39:01.956Z",
  "registros": [
   {
    "processo": "0000008-23.2025.4.03.6000",
@@ -333562,7 +333562,7 @@
   {
    "processo": "5007018-67.2024.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-11T18:38:16.222Z",
+    "atualizado_em": "2026-12-11T18:39:01.956Z",
     "Autos - Inteiro teor": "Peça essencial sem texto",
     "Autos - Peças essenciais sem texto": "404532831 (Procuração/substabelecimento sem reserva de poderes)",
     "Autos - Extraído em": "2026-11-21",
@@ -333577,7 +333577,8 @@
       "tipo": "Memoriais — P memoriais 3480750654",
       "ids": "414621695"
      }
-    ]
+    ],
+    "Sentença - Reexame": "Sim"
    },
    "triagem": {
     "Mídias": "Não se aplica",
