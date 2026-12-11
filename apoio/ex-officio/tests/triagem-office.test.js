@@ -123,3 +123,9 @@ test('Triagem no Ex Officio: o Cognitio segue o tema do Ex Officio (claro ou not
   catch (e) { return; } // sem python3 no ambiente
   assert.equal(fs.readFileSync(path.join(tmp, 'cognitio/index.html'), 'utf8'), c, 'rode python3 scripts/cognitio/tema_escuro.py depois de mexer no CSS do Cognitio');
 });
+
+test('0.82 · Triagem, Seleção prévia e Monocráticas no Ex Officio com uma rolagem só, como o Acervo', () => {
+  const c = ler('cognitio/index.html');
+  assert.match(c, /html\.cog-embed \.tri-em2 \.tri-lado\{position:static!important;max-height:none!important;overflow:visible!important\}/);
+  assert.match(c, /html\.cog-embed \.cog-unified-scroll\{max-height:calc\(100vh - 16px\)\}/);
+});
