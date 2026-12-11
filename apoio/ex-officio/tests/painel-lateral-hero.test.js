@@ -1,6 +1,6 @@
 'use strict';
 /* 0.82 · painel lateral da Pauta e das Monocráticas como a HERO: abas Acompanhamento · Caso · Triagem · Produção, Notas sobre o caso no
-   rodapé do cartão (detalhamento, síntese fática, síntese processual e anotações), indicador de precedentes e a mesma busca de precedentes */
+   rodapé do cartão (detalhamento, síntese fática, síntese processual e anotações) e a mesma busca de precedentes (na aba Caso) */
 const { test } = require('node:test'), assert = require('node:assert/strict'), fs = require('node:fs'), path = require('node:path');
 const h = fs.readFileSync(path.resolve(__dirname, '../index.html'), 'utf8');
 test('abas e rodapé das notas', () => {
@@ -11,8 +11,10 @@ test('abas e rodapé das notas', () => {
   assert.doesNotMatch(h, /sinalizacoes\(it,c,PL,auto\)\+\n\s*notasBloco\(it\)\+/);
   assert.doesNotMatch(h, /f\('Síntese fática',tl\('sintese'/);
 });
-test('indicador e busca de precedentes', () => {
-  assert.match(h, /class="pm-prc" data-pm-prec hidden/);
+test('busca de precedentes, sem indicador no cabeçalho', () => {
+  /* precedentes só na aba Caso, sem indicador no cabeçalho; tipo de julgamento abreviado na etiqueta dupla */
+  assert.doesNotMatch(h, /data-pm-prec/);
+  assert.match(h, /function pm2TjAbrev\(t\)/);
   assert.match(h, /function precMarcas\(t\)/);
   assert.match(h, /mot\.push\('em comum: '\+tw\.join\(', '\)\)/);
   assert.ok(require('../api/_ficha.js').doCartao({}, { sinteseProc: 'Sentença de improcedência' }).triagem['Síntese Processual'] === 'Sentença de improcedência');

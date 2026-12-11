@@ -4574,7 +4574,9 @@ function pm2Sv(d,n){return '<svg viewBox="0 0 24 24" width="'+(n||13)+'" height=
 var PM2_CL={'apelação cível':'ApCiv','apelação criminal':'ApCrim','agravo de instrumento':'AI','remessa necessária cível':'RemNecCiv','remessa necessária':'RemNec','agravo interno':'AgInt','embargos de declaração':'ED','mandado de segurança':'MS','conflito de competência':'CC','apelação / remessa necessária':'ApReeNec'};
 function pm2Cl(c){var k=String(c||'').toLowerCase().trim();return PM2_CL[k]||c;}
 /* etiqueta dupla, como na HERO: classe (azul) | tipo de julgamento (roxo) */
-function pm2Tg2(cl,tj){if(!cl&&!tj)return '';return '<span class="pm-tg2" title="'+esc([cl,tj].filter(Boolean).join(' · '))+'">'+(cl?'<b>'+esc(String(pm2Cl(cl)).split(/\s+-\s+/)[0])+'</b>':'')+(tj?'<i>'+esc(tj)+'</i>':'')+'</span>';}
+function pm2Tg2(cl,tj){if(!cl&&!tj)return '';return '<span class="pm-tg2" title="'+esc([cl,tj].filter(Boolean).join(' · '))+'">'+(cl?'<b>'+esc(String(pm2Cl(cl)).split(/\s+-\s+/)[0])+'</b>':'')+(tj?'<i>'+esc(pm2TjAbrev(tj))+'</i>':'')+'</span>';}
+/* tipo de julgamento abreviado, como na HERO (gabinete.js › hpTjAbrev) */
+function pm2TjAbrev(t){return String(t||'').replace(/Primeiro julgamento/gi,'1º julg').replace(/Agravo de instrumento/gi,'AI').replace(/Agravo interno/gi,'AgInt').replace(/Embargos de declara[çc][ãa]o/gi,'ED').replace(/Remessa necess[áa]ria/gi,'RemNec').replace(/Ju[íi]zo de retrata[çc][ãa]o/gi,'JR').replace(/Apela[çc][ãa]o/gi,'Ap');}
 function pm2Ini(n){n=String(n||'').trim();if(!n||n==='—')return '—';var p=n.split(/[\s\/]+/).filter(Boolean);return (p.length>1?p[0][0]+p[1][0]:n.slice(0,2)).toUpperCase();}
 /* Pauta: prontuário com o visual das Monocráticas. Troca só o alto (faixa da fase e cartão do processo, com etapas e responsáveis);
    a barra de botões, as abas, os campos e as gravações continuam os mesmos */
@@ -4582,7 +4584,6 @@ var PA2_ET=[['Minuta','m','<path d="M4 20h4l10-10-4-4L4 16z"/>','dataMinuta'],['
 /* Notas sobre o caso no rodapé recolhível do cartão, como na HERO: detalhamento do caso, síntese fática e síntese processual
    (texto à vista; um clique edita) e as anotações gerais; aberto ou fechado fica lembrado */
 try{S.rodAb=localStorage.getItem('prt-notas-ab')==='1';}catch(e){}
-document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('#prq [data-pm-prec]');if(!b)return;var t=document.querySelector('#prq [data-prt-aba="1"]');if(t)t.click();setTimeout(function(){var p=document.querySelector('#prq .prt-prec');if(p)p.scrollIntoView({block:'start',behavior:'smooth'});},60);});
 document.addEventListener('toggle',function(e){var d=e.target;if(d&&d.classList&&d.classList.contains('pm-rod')){S.rodAb=d.open;try{localStorage.setItem('prt-notas-ab',d.open?'1':'0');}catch(x){}}},true);
 function pm2Rod(it){var C=(it.ctl||{}).cartao||{},N=notasDe(it),nC=['detalhamento','sintese','sinteseProc'].filter(function(k){return String(getP(it,k)||'').trim();}).length;
   var bl=function(p,rot,ph,cls){var v=getP(it,p);return '<div class="pm-cs '+cls+(v?'':' vz')+'"><span class="pm-cs-r">'+rot+'</span><div class="lvw'+(v?'':' ed')+'" data-lv="txt"><div class="lv" tabindex="0" role="button" title="Clique para editar">'+lvHtml(v,'txt')+'</div><textarea rows="2" data-p="'+p+'" placeholder="'+esc(ph)+'">'+esc(v)+'</textarea></div></div>';};
@@ -4598,7 +4599,7 @@ function prtPauta2(el,it,o3,ix,V){var P=el.querySelector('.prt'),h=el.querySelec
   /* o cartão do caso é um .pc com data-k: as etapas (data-a="et") e a designação acham o processo por ele */
   var cx=document.createElement('div');cx.className='pm-caso pc prt-pc';cx.setAttribute('data-k',S.prt);
   cx.innerHTML='<div class="pm-top"><span class="pm-fase">'+['Para minuta','Para correção','Para liberação','Liberado'][Math.min(n,3)]+'</span><span class="pm-dt'+(dd!=null&&dd<0&&n===0?' al':'')+'" title="Item '+esc(it.item||'—')+' · sessão de '+esc(br(S.ses))+(pz?' · entrega das minutas '+esc(br(pz)):'')+'">Item '+esc(it.item||'—')+' · '+esc(br(S.ses).slice(0,5))+'</span><span class="pm-tb prt-tb"></span></div>'+
-    '<div class="pm-cd"><div class="pm-l1 prt-id"><b class="pm-cnj">'+esc(it.cnj)+'</b>'+pm2Tg2(it.classe,tipoJ(it))+'<button type="button" class="pm-prc" data-pm-prec hidden title="Precedentes relacionados no Ementário"></button>'+(A.length?'<span class="pm-al" title="'+esc(A.join(' · '))+'">'+A.length+' alerta'+(A.length>1?'s':'')+'</span>':'')+'</div>'+
+    '<div class="pm-cd"><div class="pm-l1 prt-id"><b class="pm-cnj">'+esc(it.cnj)+'</b>'+pm2Tg2(it.classe,tipoJ(it))+''+(A.length?'<span class="pm-al" title="'+esc(A.join(' · '))+'">'+A.length+' alerta'+(A.length>1?'s':'')+'</span>':'')+'</div>'+
     '<p class="pm-as">'+(it.assunto?'<b>'+esc(it.assunto)+'</b>':'')+'</p>'+
     (it.partes?'<p class="pm-pt" title="'+esc(it.partes)+'">'+pm2Sv('<circle cx="9" cy="8" r="3"/><path d="M3 20c0-3 3-5 6-5s6 2 6 5"/><circle cx="17" cy="9" r="2.5"/><path d="M15 15c3 0 6 1.5 6 4"/>',14)+'<span class="pm-ptx">'+esc(it.partes)+'</span></p>':'')+
     '<p class="pm-sh pm-sh0"><span class="pm-ic">'+pm2Sv('<path d="M4 12h4l3-8 4 16 3-8h2"/>')+'</span>Etapas<i>toque para marcar hoje</i></p>'+
@@ -4775,7 +4776,7 @@ function prontLateralLegado(){var vp=$('#v-pauta'),el=$('#prq');if(!el)return;
   var chip=function(tx,c){return '<span class="prt-ch'+(c?' '+c:'')+'">'+tx+'</span>';};
   el.innerHTML='<section class="prt" aria-labelledby="prt-t"><div class="prt-h"><span class="prt-ic" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 8h6M9 12h6M9 16h4"/></svg></span>'+
     '<div><h2 id="prt-t">'+($('#v-pauta')._ed?'Prontuário <em>de produção.</em>':'Prontuário de produção')+'</h2><small>'+(mono?'Monocrática'+(((it.ctl||{}).tipoAto)?' · '+esc(it.ctl.tipoAto):''):'Item '+esc(it.item||'—')+' · sessão de '+esc(br(S.ses)))+'</small></div><div class="prt-tb">'+
-    (mono?'':'<button type="button" class="prt-modo" data-prt-modo="'+(S.prtModo==='ess'?'comp':'ess')+'" aria-pressed="'+(S.prtModo==='ess')+'" aria-label="'+(S.prtModo==='ess'?'Mostrar todos os campos':'Mostrar só os campos essenciais')+'" title="'+(S.prtModo==='ess'?'Modo essencial · clique para ver todos os campos':'Modo completo · clique para ver só os essenciais')+'">'+(S.prtModo==='ess'?'<svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 9h14M5 15h9"/></svg>':'<svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 6h14M5 10h14M5 14h14M5 18h9"/></svg>')+'</button>')+'<span class="pc prt-pc prt-hb" data-k="'+S.prt+'"><button data-a="ficha" aria-label="Ficha completa do processo" title="Ficha completa do processo"><i aria-hidden="true">▤</i><span class="tl">Ficha</span></button><button data-a="comp" aria-label="Consultar no Compendium" title="Consultar no Compendium com os dados deste processo"><i aria-hidden="true">◈</i><span class="tl">Compendium</span></button><button data-a="lia" class="prt-lia" aria-label="Preencher com a LIA" title="Preencher o prontuário com a LIA (assistente do PJe)">LIA</button></span><span class="sp"></span>'+
+    '<span class="pc prt-pc prt-hb" data-k="'+S.prt+'"><button data-a="ficha" aria-label="Ficha completa do processo" title="Ficha completa do processo"><i aria-hidden="true">▤</i><span class="tl">Ficha</span></button></span><span class="sp"></span>'+
     '<span class="prt-nv"><button data-prt="ant" aria-label="Processo anterior" title="Processo anterior"'+(ix>0?'':' disabled')+'>‹</button><button data-prt="prox" aria-label="Próximo processo" title="Próximo processo"'+(ix>=0&&ix<V.length-1?'':' disabled')+'>›</button></span><button data-prt="x" class="prt-x" aria-label="Fechar o prontuário" title="Fechar (Esc)">×</button></div></div>'+
     '<div class="prt-id"><b>'+esc(it.cnj)+'</b><small>'+esc([it.assunto,it.classe].filter(Boolean).join(' · '))+'</small><small class="prt-pt" title="'+esc(it.partes||'')+'">'+esc(it.partes||'')+'</small>'+
     (mono?'<div class="prt-chs">'+chip('Minutante <b>'+esc(mins)+'</b>')+chip('Corretor <b>'+esc(cor)+'</b>')+chip('Etapa <b>'+esc(etLbl(et))+'</b>')+chip('Entrega <b>'+(pz?esc(br(pz).slice(0,5))+' · '+esc(quando(pz)):'—')+'</b>',dd!=null&&dd<0&&et==='A fazer'?'al':'')+chip('<b>'+A.length+'</b> alerta'+(A.length===1?'':'s'),A.length?'al':'')+'</div>':'')+'</div>'+
@@ -4791,7 +4792,8 @@ function prontLateralLegado(){var vp=$('#v-pauta'),el=$('#prq');if(!el)return;
   prtPos();}
 /* prontuário: modo essencial (só os campos que decidem o caso) e modo completo; a escolha fica neste navegador */
 var PRT_ESS=['[data-p="tipoJ"]','[data-p="subassuntos"]','[data-p="questoes"]','[data-p="sintese"]','[data-p^="papeis."]','[data-p="orig.tipo"]','[data-p="orig.id"]','[data-c="tempest"]','[data-c="preparo"]','[data-c="repres"]','[data-c="prelim"]','[data-c="mpf"]','[data-c="parecer"]','[data-c="resJulg"]','[data-c="honor"]','[data-c="consect"]','[data-p="jul.remessa"]','[data-p="jul.multa"]','[data-p="jul.fund"]','[data-c="topico"]'].join(',');
-try{S.prtModo=localStorage.getItem('eq_prt_modo')||'comp';}catch(e){S.prtModo='comp';}
+/* 0.82: o botão do modo essencial saiu da barra do cabeçalho (em desuso); o painel abre sempre completo */
+S.prtModo='comp';
 /* previdenciário (tópico-síntese entra no modo essencial): INSS como parte ou assunto de benefício (aposentadoria, auxílio, pensão, BPC/LOAS, tempo especial…) */
 /* INSS entre as partes: só então o prontuário mostra o tópico-síntese */
 function inssParte(it){return /instituto nacional do seguro social|\binss\b/.test(nq(it.partes||''));}
@@ -5342,7 +5344,7 @@ function precRelacionados(it,C){var K=(it.ctl||{}).cartao||{};
   var vist={};/* um julgado por processo (o mais semelhante; o link abre todos os do processo) */
   return L.sort(function(a,b){return b.sc-a.sc||String(b.r.d||'').localeCompare(String(a.r.d||''));}).filter(function(o){var k=dg(o.r.n);if(vist[k])return false;vist[k]=1;return true;}).slice(0,6);}
 function precPinta(it){var el=document.getElementById('prec-'+dg(it.cnj));if(!el)return;
-  corpusJur().then(function(C){var L=precRelacionados(it,C);var pl=document.querySelector('#prq .pm-prc');if(pl){pl.hidden=!L.length;pl.textContent=L.length+' precedente'+(L.length>1?'s':'');}
+  corpusJur().then(function(C){var L=precRelacionados(it,C);
     var bq=it.assunto?'<a class="prec-todos" href="/amicus/compendium/#v=ement&q='+encodeURIComponent(it.assunto)+'" target="_blank" rel="noopener">Buscar “'+esc(it.assunto)+'” em todo o Ementário ↗</a>':'';
     if(!L.length){el.innerHTML='<p class="mut">Nenhum julgado do Ementário com temas, questões ou assunto em comum. Preencha subassuntos e questões no Caso para afinar.</p>'+bq;return;}
     var lnk=function(ns,lab){return '/amicus/compendium/#v=ement&proc='+encodeURIComponent(ns.join(','))+'&lab='+encodeURIComponent(lab);};
