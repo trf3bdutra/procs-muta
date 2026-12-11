@@ -217,6 +217,8 @@ test('painel 0.82: padrão da Pauta — abas, sigilo no cartão, gravação na f
     assert.deepEqual(await pg.$$eval('#gab .hp-tabs [data-hp]', L => L.map(x => x.dataset.hp)), ['aco', 'tri', 'pro']);
     /* 0.82.5: sem destino, as etapas são as da triagem (Autos · Análise · Destino) */
     assert.deepEqual(await pg.$$eval('#gab .hp-steps .hp-e b', L => L.map(x => x.textContent)), ['Autos', 'Análise', 'Destino']);
+    /* na triagem, a pílula é a do responsável (sem minuta nem correção) */
+    assert.deepEqual(await pg.$$eval('#gab .hp-pess [data-fk]', L => L.map(x => x.dataset.fk)), ['origem.Responsável']);
     await pg.click('#gab .hp-steps .hp-e[data-hp-et="1"]');
     await pg.waitForFunction(() => window.MutaGabinete.V('triagem', 'Status da triagem') === 'Triado', null, { timeout: 5000 });
     await pg.waitForFunction(() => /Segredo de Justiça/.test((document.querySelector('#gab .hp-card') || {}).textContent || ''), null, { timeout: 15000 });
@@ -277,6 +279,7 @@ test('painel 0.82.5: etapas da triagem até o destino; depois, as do colegiado o
     const { pg } = P;
     assert.deepEqual(await pg.$$eval('#gab .hp-steps .hp-e b', L => L.map(x => x.textContent)), ['Triagem', 'Minuta', 'Revisão', 'Enviada', 'Assinada']);
     assert.match(await pg.textContent('#gab .hp-steps .hp-e[data-hp-et="0"] small'), /Monocrática/);
+    assert.deepEqual(await pg.$$eval('#gab .hp-pess [data-fk]', L => L.map(x => x.dataset.fk)), ['producao.SERVIDOR', 'producao.CORRETOR']);
     assert.ok(await pg.$('#gab .hp-steps .hp-e[data-hp-et="2"].at'), 'parou na revisão');
     assert.deepEqual(P.erros, []);
   } finally { await P.fim(); }
