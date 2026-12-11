@@ -216,3 +216,9 @@ test('0.82 · Urgências atuais × históricas (indicadores e selo só das atuai
 test('0.82 · as listas de subabas ficam no balão desde o carregamento (não aparecem soltas na página)', () => {
   assert.match(ler('apoio/ex-officio/index.html'), /\['ses-tabs','mon-sub'\]\.forEach\(function\(id\)\{var e=document\.getElementById\(id\);if\(e&&inn&&e\.parentNode!==inn\)\{inn\.appendChild\(e\);e\.hidden=true;\}\}\);/);
 });
+
+test('0.82 · leitura que falha sem cópia guardada deixa a página limpa (sem números e barra da página anterior)', () => {
+  const h = ler('apoio/ex-officio/index.html');
+  assert.match(h, /function falhaLimpa\(e,k\)\{if\(e\.status!==401\)\{try\{if\(k==='mono'\)aplicarMono\(\{itens:\[\]\}\);else aplicarPauta\(\{itens:\[\],previa:\[\]\}\);render\(\);\}catch\(x\)\{\}\}falha\(e\);\}/);
+  assert.match(h, /falhaLimpa\(e,'mono'\)/); assert.match(h, /falhaLimpa\(e,'pauta'\)/);
+});

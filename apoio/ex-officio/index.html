@@ -3689,6 +3689,8 @@ function sessoesEquipe(primeira){
   }).catch(function(e){if(primeira)falha(e);});
 }
 function falha(e){if(e.status===401){entrada();return;}toast(e.message);$('#lst').innerHTML='<div class="empty">'+esc(e.message)+'</div>';}
+/* leitura falhou sem cópia guardada: a página fica limpa (cabeçalho, números e barra da página certa, lista vazia) com o aviso; antes ficavam os da página anterior (ex.: a pauta de 179 itens no Controle de decisões) */
+function falhaLimpa(e,k){if(e.status!==401){try{if(k==='mono')aplicarMono({itens:[]});else aplicarPauta({itens:[],previa:[]});render();}catch(x){}}falha(e);}
 /* cada leitura leva um número; resposta que chega depois de trocar de página ou de sessão é descartada
    (sem isso, a resposta atrasada das Monocráticas podia ocupar a lista da Pauta, e vice-versa) */
 function vigente(n,f,ses){return n===S.req&&S.fonte===f&&(f==='mono'||S.ses===ses);}
@@ -3712,14 +3714,14 @@ function carregar(silencioso){
   if(S.fonte==='sens'){$('#pt-ey').textContent='Monitoramento / Casos sensíveis';$('#pt-t').textContent='Casos sensíveis';$('#pt-st').textContent='';return carregarSens(silencioso);}
   if(S.fonte==='mono'){var cm=cacheLer('mono');if(cm&&!silencioso){aplicarMono(JSON.parse(cm._t));render();atualizando(true);}else if(!silencioso)$('#lst').innerHTML='<div class="empty">Lendo…</div>';
     return api('/api/pauta?mono=1').then(function(d){if(!vigente(nReq,fReq,sReq))return;var mud=cacheGravar('mono',d);atualizando(false);if((cm&&!mud&&!silencioso)||(silencioso&&!mud&&S.doc)||(S.doc&&editandoLista()))return;aplicarMono(d);render();})
-      .catch(function(e){atualizando(false);if(cm&&e.status!==401){toast('Lista guardada: não consegui atualizar ('+(e.message||e.erro||'erro')+').');return;}falha(e);});}
+      .catch(function(e){atualizando(false);if(cm&&e.status!==401){toast('Lista guardada: não consegui atualizar ('+(e.message||e.erro||'erro')+').');return;}falhaLimpa(e,'mono');});}
   if(!S.ses){var mq=(S.cal||[]).filter(function(s){return s.pauta===false&&s.date>=hoje();});
     /* sem pauta publicada: limpa o que a página anterior (Monocráticas) deixou no cabeçalho, nos números e no contador */
     $('#pt-ey').textContent='01 / Controle · Sessão de julgamento';$('#pt-t').textContent='Controle de pauta';$('#pt-st').textContent='';$('#pt-k').innerHTML='';$('#mk').innerHTML='';$('#pt-n').textContent='';$('#ses-tag').textContent='';$('#ses-sub').textContent='';var vpp=$('#v-pauta');vpp.classList.remove('mono');var hdz=vpp.querySelector('.pt-hd');if(hdz)hdz.hidden=true;var mnz=$('#mono-n');if(mnz)mnz.hidden=true;
     $('#lst').innerHTML='<div class="empty">Nenhuma pauta publicada para a equipe ainda. O responsável publica cada pauta na página Pautas (/pautas).'+(mq.length?'<br>Marcos já publicados: '+mq.map(function(s){return 'sessão de '+esc(br(s.date));}).join(', ')+' (veja o calendário na página inicial).':'')+'</div>';return;}
   var ck='p_'+S.ses,cp=cacheLer(ck);if(cp&&!silencioso){aplicarPauta(JSON.parse(cp._t));render();atualizando(true);}else if(!silencioso)$('#lst').innerHTML='<div class="empty">Lendo a pauta…</div>';
   return api('/api/pauta?data='+S.ses).then(function(d){if(!vigente(nReq,fReq,sReq))return;var mud=cacheGravar(ck,d);atualizando(false);if((cp&&!mud&&!silencioso)||(silencioso&&!mud&&S.doc)||(S.doc&&editandoLista()))return;aplicarPauta(d);render();pedContar();})
-    .catch(function(e){atualizando(false);if(!vigente(nReq,fReq,sReq))return;if(e.status===404){S.doc={itens:[],previa:[]};render();return;}if(cp&&e.status!==401){toast('Pauta guardada: não consegui atualizar ('+(e.message||e.erro||'erro')+').');return;}falha(e);});
+    .catch(function(e){atualizando(false);if(!vigente(nReq,fReq,sReq))return;if(e.status===404){S.doc={itens:[],previa:[]};render();return;}if(cp&&e.status!==401){toast('Pauta guardada: não consegui atualizar ('+(e.message||e.erro||'erro')+').');return;}falhaLimpa(e,'pauta');});
 }
 function marcaSeg(sel,v){Array.prototype.forEach.call(document.querySelectorAll(sel+' button'),function(b){b.setAttribute('aria-pressed',String(b.getAttribute('data-v')===v));});}
 $('#ses').onchange=function(){if(nPend()||gravando){pedeSalvar('Salve ou descarte as alterações antes de trocar de sessão.');this.value=S.ses;sesTabs();return;}S.ses=this.value;S.aberto={};try{localStorage.setItem('eq_ses',S.ses);}catch(e){}sesTabs();sesUrl();carregar();};
