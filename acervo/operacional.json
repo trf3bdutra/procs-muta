@@ -6,7 +6,7 @@
   "arquivo": "acervo/fonte.json",
   "chave": "processo"
  },
- "atualizado_em": "2026-12-11T23:13:02.130Z",
+ "atualizado_em": "2026-12-11T23:13:16.232Z",
  "registros": [
   {
    "processo": "0000011-75.2025.4.03.6000",
@@ -408547,7 +408547,7 @@
     "Responsável": "",
     "Próxima ação": "Conferir a tempestividade dos embargos no PJe",
     "Observações": "",
-    "atualizado_em": "2026-11-27T19:26:41.603Z",
+    "atualizado_em": "2026-12-11T23:13:16.232Z",
     "Sentença - Data": "15/09/2026",
     "Autos - Inteiro teor": "Lacunas em peças secundárias",
     "Autos - Peças essenciais sem texto": "",
@@ -408619,7 +408619,7 @@
    "producao": {
     "Destino": "Sessão",
     "SERVIDOR": "Dalete",
-    "MINUTADO": "",
+    "MINUTADO": "2026-12-02",
     "Refinado": "",
     "CORRETOR": "Alexander",
     "CORRIGIDO": "",
@@ -408679,7 +408679,8 @@
       "resultado": ""
      }
     ]
-   }
+   },
+   "controles": {}
   },
   {
    "processo": "5186342-14.2025.4.03.9999",
