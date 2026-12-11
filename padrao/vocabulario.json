@@ -1,7 +1,7 @@
 {
   "schema": "vocabulario-gabinete",
   "versao": "1.0.0",
-  "descricao": "Vocabulário único do gabinete para os campos de triagem que aparecem em mais de uma tela: ficha do processo (operacional), prontuário das pautas (cartões), lotes do Collectio e triagem do Caput. Cada valor tem uma classe (regular, pendente, irregular, na) que as regras leem no lugar do texto. 'sinonimos' converte valores antigos; 'contexto' resolve os genéricos antigos ('Dispensado', 'Isento (DPU/ente público)', 'Dispensada (proc. público/DPU)') pelos campos AJG e DPU. Gerado e aplicado por scripts/vocabulario/aplicar.py.",
+  "descricao": "Vocabulário único do gabinete para os campos de triagem que aparecem em mais de uma tela: ficha do processo (operacional), prontuário das pautas (cartões), coleções e triagem do Caput. Cada valor tem uma classe (regular, pendente, irregular, na) que as regras leem no lugar do texto. 'sinonimos' converte valores antigos; 'contexto' resolve os genéricos antigos ('Dispensado', 'Isento (DPU/ente público)', 'Dispensada (proc. público/DPU)') pelos campos AJG e DPU. Gerado e aplicado por scripts/vocabulario/aplicar.py.",
   "campos": {
     "tempest": {
       "rotulo": "Tempestividade",

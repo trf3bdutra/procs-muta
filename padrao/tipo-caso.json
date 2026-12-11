@@ -2,7 +2,7 @@
   "schema": "gabA.tipoCaso",
   "versao": "1.0.0",
   "atualizado_em": "2026-11-20",
-  "descricao": "Tipo de caso: cadeia \"Matéria · tipo · aspecto distintivo\", com segmentos separados por \" · \". Substitui o antigo \"subassunto\" nos processos (Collectio, prontuário, ficha, pauta) e nos precedentes do Compêndio (Ementário e Repositório). A matéria é o primeiro segmento e é a chave da interconexão: processos e precedentes usam o mesmo nome canônico, e a busca de precedentes compara primeiro a matéria e depois os demais segmentos.",
+  "descricao": "Tipo de caso: cadeia \"Matéria · tipo · aspecto distintivo\", com segmentos separados por \" · \". Substitui o antigo \"subassunto\" nos processos (coleções da triagem, prontuário, ficha, pauta) e nos precedentes do Compêndio (Ementário e Repositório). A matéria é o primeiro segmento e é a chave da interconexão: processos e precedentes usam o mesmo nome canônico, e a busca de precedentes compara primeiro a matéria e depois os demais segmentos.",
   "regras": [
     "Matéria: nome canônico desta lista; formas alternativas ficam em \"aliases\" e são reconhecidas na busca.",
     "Tipo: a espécie dentro da matéria (no precedente, o assunto do catálogo quando não repete a matéria).",

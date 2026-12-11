@@ -1,5 +1,5 @@
 # Leva os dados ao vocabulário único (padrao/vocabulario.json): ficha do processo (acervo/operacional.json),
-# cartões das pautas (acervo/sessoes) e lotes do Collectio (acervo/lotes), com scripts/vocabulario/migrar.py.
+# cartões das pautas (acervo/sessoes) e coleções da triagem (acervo/lotes), com scripts/vocabulario/migrar.py.
 # Roda quando o vocabulário ou o script mudam no main e pode ser disparado à mão. Rodar de novo não muda o que já
 # está no vocabulário. Se o main andar no meio, refaz (até 3 vezes).
 name: Vocabulário único · migrar dados
