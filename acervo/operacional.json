@@ -6,7 +6,7 @@
   "arquivo": "acervo/fonte.json",
   "chave": "processo"
  },
- "atualizado_em": "2026-12-11T20:40:59.562Z",
+ "atualizado_em": "2026-12-11T21:07:16.567Z",
  "registros": [
   {
    "processo": "0000011-75.2025.4.03.6000",
@@ -76482,7 +76482,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-11T14:47:42.535Z",
+    "atualizado_em": "2026-12-11T21:07:16.567Z",
     "Sentença - Data": "20/03/2026",
     "Origem - Juízo": "Procedimento comum 5000168-24.2025.4.03.6206 ([VALIDAR vara])",
     "Recursos": [
@@ -76610,7 +76610,7 @@
    },
    "producao": {
     "Destino": "Sessão",
-    "SERVIDOR": "",
+    "SERVIDOR": "Bruno",
     "MINUTADO": "",
     "Refinado": "",
     "CORRETOR": "",
@@ -76656,7 +76656,8 @@
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
     "sessoes": []
-   }
+   },
+   "controles": {}
   },
   {
    "processo": "5000172-28.2024.4.03.6002",
