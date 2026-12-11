@@ -6,7 +6,7 @@
   "arquivo": "acervo/fonte.json",
   "chave": "processo"
  },
- "atualizado_em": "2026-12-11T23:59:34.418Z",
+ "atualizado_em": "2026-12-11T23:59:51.745Z",
  "registros": [
   {
    "processo": "0000011-75.2025.4.03.6000",
@@ -44430,12 +44430,314 @@
     "Responsável": "",
     "Próxima ação": "Aguardar cumprimento do despacho ID 414461592",
     "Observações": "",
-    "atualizado_em": "2026-12-11T22:53:47.188Z",
+    "atualizado_em": "2026-12-11T23:59:51.745Z",
     "Sentença - Data": "06/02/2026",
     "Autos - Inteiro teor": "Completo",
     "Autos - Peças essenciais sem texto": "",
     "Autos - Extraído em": "2026-11-26",
-    "Autos - Total": "42"
+    "Autos - Total": "42",
+    "Outras peças": [
+     {
+      "tipo": "Petição intercorrente",
+      "ids": "416587707",
+      "data": "2026-12-11"
+     },
+     {
+      "tipo": "Documento Comprobatório (LAUDO OFTALMOLÓGICO ATUALIZADO)",
+      "ids": "416587712",
+      "data": "2026-12-11"
+     },
+     {
+      "tipo": "Ciência",
+      "ids": "415701569",
+      "data": "2026-12-03"
+     },
+     {
+      "tipo": "Parecer de Mérito (MP)",
+      "ids": "415700093",
+      "data": "2026-12-03"
+     },
+     {
+      "tipo": "Despacho",
+      "ids": "414714861",
+      "data": "2026-11-27"
+     },
+     {
+      "tipo": "Intimação de Pauta",
+      "ids": "414146265",
+      "data": "2026-11-23"
+     },
+     {
+      "tipo": "Intimação de Pauta",
+      "ids": "413772495",
+      "data": "2026-11-19"
+     },
+     {
+      "tipo": "Intimação de Pauta",
+      "ids": "413772479",
+      "data": "2026-11-19"
+     },
+     {
+      "tipo": "Intimação de Pauta",
+      "ids": "413728494",
+      "data": "2026-11-19"
+     },
+     {
+      "tipo": "Intimação de Pauta",
+      "ids": "413709565",
+      "data": "2026-11-19"
+     },
+     {
+      "tipo": "Intimação de Pauta",
+      "ids": "413709545",
+      "data": "2026-11-19"
+     },
+     {
+      "tipo": "Informação",
+      "ids": "408530543",
+      "data": "2026-11-03"
+     },
+     {
+      "tipo": "Contrarrazões (P CONTRARRAZÕES 3380838952 EM 30/10/2026 11:37:41)",
+      "ids": "408530542",
+      "data": "2026-10-30"
+     },
+     {
+      "tipo": "Despacho",
+      "ids": "408530541",
+      "data": "2026-09-10"
+     },
+     {
+      "tipo": "Recurso Ordinário",
+      "ids": "408530539",
+      "data": "2026-09-10"
+     },
+     {
+      "tipo": "Comprovante de Recolhimento de Preparo (CUSTAS E COMPROVANTE DE QUITAÇÃO RECURSO ORDINÁRIO 500165 02.2026.4.03.6702)",
+      "ids": "408530540",
+      "data": "2026-09-10"
+     },
+     {
+      "tipo": "Ciência",
+      "ids": "408530538",
+      "data": "2026-09-04"
+     },
+     {
+      "tipo": "Sentença",
+      "ids": "408530537",
+      "data": "2026-09-03"
+     },
+     {
+      "tipo": "Manifestação (Manifestação Impugnação à Contestação)",
+      "ids": "408530536",
+      "data": "2026-09-02"
+     },
+     {
+      "tipo": "Ato ordinatório",
+      "ids": "408530535",
+      "data": "2026-08-31"
+     },
+     {
+      "tipo": "Contestação (P CONTESTAÇÃO 3353025173 EM 31/08/2026 10:14:56)",
+      "ids": "408530534",
+      "data": "2026-08-31"
+     },
+     {
+      "tipo": "Decisão",
+      "ids": "408530533",
+      "data": "2026-08-20"
+     },
+     {
+      "tipo": "Certidão",
+      "ids": "408530531",
+      "data": "2026-08-19"
+     },
+     {
+      "tipo": "Outros Documentos (notaTecnica 558870)",
+      "ids": "408530532",
+      "data": "2026-08-19"
+     },
+     {
+      "tipo": "Certidão",
+      "ids": "408530530",
+      "data": "2026-08-12"
+     },
+     {
+      "tipo": "Decisão",
+      "ids": "408530529",
+      "data": "2026-08-12"
+     },
+     {
+      "tipo": "Certidão",
+      "ids": "408530527",
+      "data": "2026-08-10"
+     },
+     {
+      "tipo": "Outros Documentos (notaTecnica 556355)",
+      "ids": "408530528",
+      "data": "2026-08-10"
+     },
+     {
+      "tipo": "Certidão",
+      "ids": "408530526",
+      "data": "2026-08-06"
+     },
+     {
+      "tipo": "Manifestação (Manifestação Juntada de Exames Laboratoriais)",
+      "ids": "408530511",
+      "data": "2026-08-06"
+     },
+     {
+      "tipo": "Documento Comprobatório (Exames laboratoriais Consolidados 22 de Junho a 09 de Julho de 2025 1ª internação UTI)",
+      "ids": "408530512",
+      "data": "2026-08-06"
+     },
+     {
+      "tipo": "Documento Comprobatório (Exames laboratorias 01 de Outubro de 2025)",
+      "ids": "408530513",
+      "data": "2026-08-06"
+     },
+     {
+      "tipo": "Documento Comprobatório (Exames laboratorias 06 de Novembro de 2025)",
+      "ids": "408530514",
+      "data": "2026-08-06"
+     },
+     {
+      "tipo": "Documento Comprobatório (Exames laboratorias 08 de Agosto de 2025)",
+      "ids": "408530515",
+      "data": "2026-08-06"
+     },
+     {
+      "tipo": "Documento Comprobatório (Exames laboratorias 11 de Maio de 2026)",
+      "ids": "408530516",
+      "data": "2026-08-06"
+     },
+     {
+      "tipo": "Documento Comprobatório (Exames laboratorias 14 de Julho de 2025 completo)",
+      "ids": "408530517",
+      "data": "2026-08-06"
+     },
+     {
+      "tipo": "Documento Comprobatório (Exames laboratorias 14 de Julho de 2025)",
+      "ids": "408530518",
+      "data": "2026-08-06"
+     },
+     {
+      "tipo": "Documento Comprobatório (Exames laboratorias 15 de Janeiro de 2026)",
+      "ids": "408530519",
+      "data": "2026-08-06"
+     },
+     {
+      "tipo": "Documento Comprobatório (Exames laboratorias 17 de Abril de 2026)",
+      "ids": "408530520",
+      "data": "2026-08-06"
+     },
+     {
+      "tipo": "Documento Comprobatório (Exames laboratorias 19 de Dezembro de 2025)",
+      "ids": "408530521",
+      "data": "2026-08-06"
+     },
+     {
+      "tipo": "Documento Comprobatório (Exames laboratorias 19 de Fevereiro de 2026)",
+      "ids": "408530522",
+      "data": "2026-08-06"
+     },
+     {
+      "tipo": "Documento Comprobatório (Exames laboratorias 24 de Março de 2026)",
+      "ids": "408530523",
+      "data": "2026-08-06"
+     },
+     {
+      "tipo": "Documento Comprobatório (Exames laboratorias 25 de Maio de 2026)",
+      "ids": "408530524",
+      "data": "2026-08-06"
+     },
+     {
+      "tipo": "Documento Comprobatório (Exames laboratorias 29 de Setembro de 2025)",
+      "ids": "408530525",
+      "data": "2026-08-06"
+     },
+     {
+      "tipo": "Decisão",
+      "ids": "408530510",
+      "data": "2026-08-04"
+     },
+     {
+      "tipo": "Certidão",
+      "ids": "408530508",
+      "data": "2026-08-04"
+     },
+     {
+      "tipo": "Outros Documentos (notaTecnica 552477)",
+      "ids": "408530509",
+      "data": "2026-08-04"
+     },
+     {
+      "tipo": "Certidão",
+      "ids": "408530506",
+      "data": "2026-07-30"
+     },
+     {
+      "tipo": "Outros Documentos (Sistema e NatJus)",
+      "ids": "408530507",
+      "data": "2026-07-30"
+     },
+     {
+      "tipo": "Ato ordinatório",
+      "ids": "408530505",
+      "data": "2026-07-30"
+     },
+     {
+      "tipo": "Certidão",
+      "ids": "408530504",
+      "data": "2026-07-30"
+     },
+     {
+      "tipo": "Decisão",
+      "ids": "408530503",
+      "data": "2026-07-29"
+     },
+     {
+      "tipo": "Emenda à Inicial",
+      "ids": "408530489",
+      "data": "2026-07-29"
+     },
+     {
+      "tipo": "Custas (COMPROVANTE DE PAGAMENTO DE CUSTAS PROCESSUAIS)",
+      "ids": "408530490",
+      "data": "2026-07-29"
+     },
+     {
+      "tipo": "Documento Comprobatório (Novo Relatório Médico Atualizado.)",
+      "ids": "408530491",
+      "data": "2026-07-29"
+     },
+     {
+      "tipo": "Documento Comprobatório (CARTA DE ALTA UTI 18 DIAS)",
+      "ids": "408530492",
+      "data": "2026-07-29"
+     },
+     {
+      "tipo": "Documento Comprobatório (CARTA DE ALTA UTI 04 DIAS)",
+      "ids": "408530493",
+      "data": "2026-07-29"
+     },
+     {
+      "tipo": "Documento Comprobatório (CARTA DE ALTA UTI 04 DIAS II)",
+      "ids": "408530494",
+      "data": "2026-07-29"
+     },
+     {
+      "tipo": "Documento Comprobatório (APROVAÇÃO E VIGÊNCIA REGULATÓRIA PROCYSBI.)",
+      "ids": "408530495",
+      "data": "2026-07-29"
+     },
+     {
+      "tipo": "Documento Comprobatório (VALIDAÇÃO E VIGÊNCIA CYSTAGON E PROCISBY)",
+      "ids": "408530496",
+      "data": "2026-07-29"
+     }
+    ]
    },
    "triagem": {
     "Urgência": "",
