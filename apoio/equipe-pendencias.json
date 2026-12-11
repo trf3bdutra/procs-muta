@@ -148,8 +148,8 @@
    "id": "pen-mwpiuxf22u9o",
    "creator": "",
    "criadoEm": "2026-11-20T21:59:35.342Z",
-   "_rev": 2,
-   "atualizadoEm": "2026-11-27T23:10:35.135Z",
+   "_rev": 3,
+   "atualizadoEm": "2026-12-11T18:15:59.487Z",
    "atualizadoPor": "",
    "origem": "urgencia",
    "origemChave": "urg:50000059820264030001",
@@ -160,14 +160,16 @@
    "dueDate": "",
    "numero": "5000005-98.2026.4.03.0001",
    "sessao": "",
-   "stage": "todo"
+   "stage": "todo",
+   "excluida": true,
+   "excluidaPor": "regra de 11/12/2026: urgência só nas Notificações"
   },
   {
    "id": "pen-mwpiuxf2orx3",
    "creator": "",
    "criadoEm": "2026-11-20T21:59:35.342Z",
-   "_rev": 3,
-   "atualizadoEm": "2026-11-27T23:10:35.135Z",
+   "_rev": 4,
+   "atualizadoEm": "2026-12-11T18:15:59.487Z",
    "atualizadoPor": "",
    "origem": "urgencia",
    "origemChave": "urg:50072012520264030000",
@@ -178,14 +180,16 @@
    "dueDate": "",
    "numero": "5007201-25.2026.4.03.0000",
    "sessao": "",
-   "stage": "todo"
+   "stage": "todo",
+   "excluida": true,
+   "excluidaPor": "regra de 11/12/2026: urgência só nas Notificações"
   },
   {
    "id": "pen-mwpiuxf2aq6z",
    "creator": "",
    "criadoEm": "2026-11-20T21:59:35.342Z",
-   "_rev": 2,
-   "atualizadoEm": "2026-11-27T23:10:35.135Z",
+   "_rev": 3,
+   "atualizadoEm": "2026-12-11T18:15:59.487Z",
    "atualizadoPor": "",
    "origem": "urgencia",
    "origemChave": "urg:50246733920264030000",
@@ -196,14 +200,16 @@
    "dueDate": "",
    "numero": "5024673-39.2026.4.03.0000",
    "sessao": "",
-   "stage": "todo"
+   "stage": "todo",
+   "excluida": true,
+   "excluidaPor": "regra de 11/12/2026: urgência só nas Notificações"
   },
   {
    "id": "pen-mwpiuxf2cjf0",
    "creator": "",
    "criadoEm": "2026-11-20T21:59:35.342Z",
-   "_rev": 2,
-   "atualizadoEm": "2026-11-27T23:10:35.135Z",
+   "_rev": 3,
+   "atualizadoEm": "2026-12-11T18:15:59.487Z",
    "atualizadoPor": "",
    "origem": "urgencia",
    "origemChave": "urg:50279518220254030000",
@@ -214,14 +220,16 @@
    "dueDate": "",
    "numero": "5027951-82.2025.4.03.0000",
    "sessao": "",
-   "stage": "todo"
+   "stage": "todo",
+   "excluida": true,
+   "excluidaPor": "regra de 11/12/2026: urgência só nas Notificações"
   },
   {
    "id": "pen-mwpiuxf2b7n2",
    "creator": "",
    "criadoEm": "2026-11-20T21:59:35.342Z",
-   "_rev": 2,
-   "atualizadoEm": "2026-11-27T23:10:35.135Z",
+   "_rev": 3,
+   "atualizadoEm": "2026-12-11T18:15:59.487Z",
    "atualizadoPor": "",
    "origem": "urgencia",
    "origemChave": "urg:50303167520264030000",
@@ -232,14 +240,16 @@
    "dueDate": "",
    "numero": "5030316-75.2026.4.03.0000",
    "sessao": "",
-   "stage": "todo"
+   "stage": "todo",
+   "excluida": true,
+   "excluidaPor": "regra de 11/12/2026: urgência só nas Notificações"
   },
   {
    "id": "pen-mwpj2dkjk69h",
    "creator": "",
    "criadoEm": "2026-11-20T22:05:22.867Z",
-   "_rev": 2,
-   "atualizadoEm": "2026-11-27T23:10:35.135Z",
+   "_rev": 3,
+   "atualizadoEm": "2026-12-11T18:15:59.487Z",
    "atualizadoPor": "",
    "origem": "urgencia",
    "origemChave": "urg:50002398020264030001",
@@ -250,14 +260,16 @@
    "dueDate": "",
    "numero": "5000239-80.2026.4.03.0001",
    "sessao": "",
-   "stage": "todo"
+   "stage": "todo",
+   "excluida": true,
+   "excluidaPor": "regra de 11/12/2026: urgência só nas Notificações"
   },
   {
    "id": "pen-mwpjhvaoh276",
    "creator": "",
    "criadoEm": "2026-11-20T22:17:25.680Z",
-   "_rev": 2,
-   "atualizadoEm": "2026-11-27T23:10:35.135Z",
+   "_rev": 3,
+   "atualizadoEm": "2026-12-11T18:15:59.487Z",
    "atualizadoPor": "",
    "origem": "urgencia",
    "origemChave": "urg:50005645520264030001",
@@ -268,14 +280,16 @@
    "dueDate": "",
    "numero": "5000564-55.2026.4.03.0001",
    "sessao": "",
-   "stage": "todo"
+   "stage": "todo",
+   "excluida": true,
+   "excluidaPor": "regra de 11/12/2026: urgência só nas Notificações"
   },
   {
    "id": "pen-mwpjhvaoc4t5",
    "creator": "",
    "criadoEm": "2026-11-20T22:17:25.680Z",
-   "_rev": 2,
-   "atualizadoEm": "2026-11-27T23:10:35.135Z",
+   "_rev": 3,
+   "atualizadoEm": "2026-12-11T18:15:59.487Z",
    "atualizadoPor": "",
    "origem": "urgencia",
    "origemChave": "urg:50006060720264030001",
@@ -286,7 +300,9 @@
    "dueDate": "",
    "numero": "5000606-07.2026.4.03.0001",
    "sessao": "",
-   "stage": "todo"
+   "stage": "todo",
+   "excluida": true,
+   "excluidaPor": "regra de 11/12/2026: urgência só nas Notificações"
   },
   {
    "id": "pen-mwpt6fyikioz",
@@ -612,8 +628,8 @@
    "id": "pen-mwpt6fyiuouc",
    "creator": "",
    "criadoEm": "2026-11-21T02:48:28.745Z",
-   "_rev": 2,
-   "atualizadoEm": "2026-11-27T23:10:35.135Z",
+   "_rev": 3,
+   "atualizadoEm": "2026-12-11T18:15:59.487Z",
    "atualizadoPor": "",
    "origem": "urgencia",
    "origemChave": "urg:50000033120264030001",
@@ -624,14 +640,16 @@
    "dueDate": "",
    "numero": "5000003-31.2026.4.03.0001",
    "sessao": "",
-   "stage": "todo"
+   "stage": "todo",
+   "excluida": true,
+   "excluidaPor": "regra de 11/12/2026: urgência só nas Notificações"
   },
   {
    "id": "pen-mwpt6fyilnpi",
    "creator": "",
    "criadoEm": "2026-11-21T02:48:28.745Z",
-   "_rev": 2,
-   "atualizadoEm": "2026-11-27T23:10:35.135Z",
+   "_rev": 3,
+   "atualizadoEm": "2026-12-11T18:15:59.487Z",
    "atualizadoPor": "",
    "origem": "urgencia",
    "origemChave": "urg:50000093820264030001",
@@ -642,14 +660,16 @@
    "dueDate": "",
    "numero": "5000009-38.2026.4.03.0001",
    "sessao": "",
-   "stage": "todo"
+   "stage": "todo",
+   "excluida": true,
+   "excluidaPor": "regra de 11/12/2026: urgência só nas Notificações"
   },
   {
    "id": "pen-mwpt6fyif38b",
    "creator": "",
    "criadoEm": "2026-11-21T02:48:28.745Z",
-   "_rev": 2,
-   "atualizadoEm": "2026-11-27T23:10:35.135Z",
+   "_rev": 3,
+   "atualizadoEm": "2026-12-11T18:15:59.487Z",
    "atualizadoPor": "",
    "origem": "urgencia",
    "origemChave": "urg:50047919120264030000",
@@ -660,14 +680,16 @@
    "dueDate": "",
    "numero": "5004791-91.2026.4.03.0000",
    "sessao": "",
-   "stage": "todo"
+   "stage": "todo",
+   "excluida": true,
+   "excluidaPor": "regra de 11/12/2026: urgência só nas Notificações"
   },
   {
    "id": "pen-mwpt6fyiqykg",
    "creator": "",
    "criadoEm": "2026-11-21T02:48:28.745Z",
-   "_rev": 2,
-   "atualizadoEm": "2026-11-27T23:10:35.135Z",
+   "_rev": 3,
+   "atualizadoEm": "2026-12-11T18:15:59.487Z",
    "atualizadoPor": "",
    "origem": "urgencia",
    "origemChave": "urg:50071089620254030000",
@@ -678,14 +700,16 @@
    "dueDate": "",
    "numero": "5007108-96.2025.4.03.0000",
    "sessao": "",
-   "stage": "todo"
+   "stage": "todo",
+   "excluida": true,
+   "excluidaPor": "regra de 11/12/2026: urgência só nas Notificações"
   },
   {
    "id": "pen-mwpt6fyi2enp",
    "creator": "",
    "criadoEm": "2026-11-21T02:48:28.745Z",
-   "_rev": 2,
-   "atualizadoEm": "2026-11-27T23:10:35.135Z",
+   "_rev": 3,
+   "atualizadoEm": "2026-12-11T18:15:59.487Z",
    "atualizadoPor": "",
    "origem": "urgencia",
    "origemChave": "urg:50085151120234030000",
@@ -696,14 +720,16 @@
    "dueDate": "",
    "numero": "5008515-11.2023.4.03.0000",
    "sessao": "",
-   "stage": "todo"
+   "stage": "todo",
+   "excluida": true,
+   "excluidaPor": "regra de 11/12/2026: urgência só nas Notificações"
   },
   {
    "id": "pen-mwpt6fyiubqn",
    "creator": "",
    "criadoEm": "2026-11-21T02:48:28.745Z",
-   "_rev": 2,
-   "atualizadoEm": "2026-11-27T23:10:35.135Z",
+   "_rev": 3,
+   "atualizadoEm": "2026-12-11T18:15:59.487Z",
    "atualizadoPor": "",
    "origem": "urgencia",
    "origemChave": "urg:50114866120264030000",
@@ -714,14 +740,16 @@
    "dueDate": "",
    "numero": "5011486-61.2026.4.03.0000",
    "sessao": "",
-   "stage": "todo"
+   "stage": "todo",
+   "excluida": true,
+   "excluidaPor": "regra de 11/12/2026: urgência só nas Notificações"
   },
   {
    "id": "pen-mwpt6fyimoaf",
    "creator": "",
    "criadoEm": "2026-11-21T02:48:28.745Z",
-   "_rev": 2,
-   "atualizadoEm": "2026-11-27T23:10:35.135Z",
+   "_rev": 3,
+   "atualizadoEm": "2026-12-11T18:15:59.487Z",
    "atualizadoPor": "",
    "origem": "urgencia",
    "origemChave": "urg:50126185620264030000",
@@ -732,14 +760,16 @@
    "dueDate": "",
    "numero": "5012618-56.2026.4.03.0000",
    "sessao": "",
-   "stage": "todo"
+   "stage": "todo",
+   "excluida": true,
+   "excluidaPor": "regra de 11/12/2026: urgência só nas Notificações"
   },
   {
    "id": "pen-mwpt6fyiqdfs",
    "creator": "",
    "criadoEm": "2026-11-21T02:48:28.745Z",
-   "_rev": 2,
-   "atualizadoEm": "2026-11-27T23:10:35.135Z",
+   "_rev": 3,
+   "atualizadoEm": "2026-12-11T18:15:59.487Z",
    "atualizadoPor": "",
    "origem": "urgencia",
    "origemChave": "urg:50138239120244030000",
@@ -750,14 +780,16 @@
    "dueDate": "",
    "numero": "5013823-91.2024.4.03.0000",
    "sessao": "",
-   "stage": "todo"
+   "stage": "todo",
+   "excluida": true,
+   "excluidaPor": "regra de 11/12/2026: urgência só nas Notificações"
   },
   {
    "id": "pen-mwpt6fyippzq",
    "creator": "",
    "criadoEm": "2026-11-21T02:48:28.745Z",
-   "_rev": 2,
-   "atualizadoEm": "2026-11-27T23:10:35.135Z",
+   "_rev": 3,
+   "atualizadoEm": "2026-12-11T18:15:59.487Z",
    "atualizadoPor": "",
    "origem": "urgencia",
    "origemChave": "urg:50241190720264030000",
@@ -768,14 +800,16 @@
    "dueDate": "",
    "numero": "5024119-07.2026.4.03.0000",
    "sessao": "",
-   "stage": "todo"
+   "stage": "todo",
+   "excluida": true,
+   "excluidaPor": "regra de 11/12/2026: urgência só nas Notificações"
   },
   {
    "id": "pen-mwpt6fyicmd2",
    "creator": "",
    "criadoEm": "2026-11-21T02:48:28.745Z",
-   "_rev": 2,
-   "atualizadoEm": "2026-11-27T23:10:35.135Z",
+   "_rev": 3,
+   "atualizadoEm": "2026-12-11T18:15:59.487Z",
    "atualizadoPor": "",
    "origem": "urgencia",
    "origemChave": "urg:50274641520254030000",
@@ -786,14 +820,16 @@
    "dueDate": "",
    "numero": "5027464-15.2025.4.03.0000",
    "sessao": "",
-   "stage": "todo"
+   "stage": "todo",
+   "excluida": true,
+   "excluidaPor": "regra de 11/12/2026: urgência só nas Notificações"
   },
   {
    "id": "pen-mwq1dtmp9ykv",
    "creator": "",
    "criadoEm": "2026-11-21T06:38:09.984Z",
-   "_rev": 3,
-   "atualizadoEm": "2026-11-27T23:10:35.135Z",
+   "_rev": 4,
+   "atualizadoEm": "2026-12-11T18:15:59.487Z",
    "atualizadoPor": "",
    "origem": "urgencia",
    "origemChave": "urg:50163057520254030000",
@@ -804,14 +840,16 @@
    "dueDate": "",
    "numero": "5016305-75.2025.4.03.0000",
    "sessao": "",
-   "stage": "todo"
+   "stage": "todo",
+   "excluida": true,
+   "excluidaPor": "regra de 11/12/2026: urgência só nas Notificações"
   },
   {
    "id": "pen-mwq1xtb3fwzo",
    "creator": "",
    "criadoEm": "2026-11-21T06:53:42.687Z",
-   "_rev": 3,
-   "atualizadoEm": "2026-11-27T23:10:35.135Z",
+   "_rev": 4,
+   "atualizadoEm": "2026-12-11T18:15:59.487Z",
    "atualizadoPor": "",
    "origem": "urgencia",
    "origemChave": "urg:50049746220264030000",
@@ -822,14 +860,16 @@
    "dueDate": "",
    "numero": "5004974-62.2026.4.03.0000",
    "sessao": "",
-   "stage": "todo"
+   "stage": "todo",
+   "excluida": true,
+   "excluidaPor": "regra de 11/12/2026: urgência só nas Notificações"
   },
   {
    "id": "pen-mwq1xtb3ywaa",
    "creator": "",
    "criadoEm": "2026-11-21T06:53:42.687Z",
-   "_rev": 3,
-   "atualizadoEm": "2026-11-27T23:10:35.135Z",
+   "_rev": 4,
+   "atualizadoEm": "2026-12-11T18:15:59.487Z",
    "atualizadoPor": "",
    "origem": "urgencia",
    "origemChave": "urg:50199642920244030000",
@@ -840,7 +880,9 @@
    "dueDate": "",
    "numero": "5019964-29.2024.4.03.0000",
    "sessao": "",
-   "stage": "todo"
+   "stage": "todo",
+   "excluida": true,
+   "excluidaPor": "regra de 11/12/2026: urgência só nas Notificações"
   },
   {
    "id": "pen-mwqr1i619kpa",
@@ -918,8 +960,8 @@
    "id": "pen-mwqr1i628pb7",
    "creator": "",
    "criadoEm": "2026-11-21T18:36:25.273Z",
-   "_rev": 2,
-   "atualizadoEm": "2026-11-27T23:10:35.135Z",
+   "_rev": 3,
+   "atualizadoEm": "2026-12-11T18:15:59.487Z",
    "atualizadoPor": "",
    "origem": "urgencia",
    "origemChave": "urg:50000908420264030001",
@@ -930,14 +972,16 @@
    "dueDate": "",
    "numero": "5000090-84.2026.4.03.0001",
    "sessao": "",
-   "stage": "todo"
+   "stage": "todo",
+   "excluida": true,
+   "excluidaPor": "regra de 11/12/2026: urgência só nas Notificações"
   },
   {
    "id": "pen-mwqr1i62b2hx",
    "creator": "",
    "criadoEm": "2026-11-21T18:36:25.273Z",
-   "_rev": 2,
-   "atualizadoEm": "2026-11-27T23:10:35.135Z",
+   "_rev": 3,
+   "atualizadoEm": "2026-12-11T18:15:59.487Z",
    "atualizadoPor": "",
    "origem": "urgencia",
    "origemChave": "urg:50003039020264030001",
@@ -948,14 +992,16 @@
    "dueDate": "",
    "numero": "5000303-90.2026.4.03.0001",
    "sessao": "",
-   "stage": "todo"
+   "stage": "todo",
+   "excluida": true,
+   "excluidaPor": "regra de 11/12/2026: urgência só nas Notificações"
   },
   {
    "id": "pen-mwqr1i62na4o",
    "creator": "",
    "criadoEm": "2026-11-21T18:36:25.273Z",
-   "_rev": 2,
-   "atualizadoEm": "2026-11-27T23:10:35.135Z",
+   "_rev": 3,
+   "atualizadoEm": "2026-12-11T18:15:59.487Z",
    "atualizadoPor": "",
    "origem": "urgencia",
    "origemChave": "urg:50052546720254030000",
@@ -966,14 +1012,16 @@
    "dueDate": "",
    "numero": "5005254-67.2025.4.03.0000",
    "sessao": "",
-   "stage": "todo"
+   "stage": "todo",
+   "excluida": true,
+   "excluidaPor": "regra de 11/12/2026: urgência só nas Notificações"
   },
   {
    "id": "pen-mwqr1i6226s9",
    "creator": "",
    "criadoEm": "2026-11-21T18:36:25.273Z",
-   "_rev": 2,
-   "atualizadoEm": "2026-11-27T23:10:35.135Z",
+   "_rev": 3,
+   "atualizadoEm": "2026-12-11T18:15:59.487Z",
    "atualizadoPor": "",
    "origem": "urgencia",
    "origemChave": "urg:50124222320254030000",
@@ -984,14 +1032,16 @@
    "dueDate": "",
    "numero": "5012422-23.2025.4.03.0000",
    "sessao": "",
-   "stage": "todo"
+   "stage": "todo",
+   "excluida": true,
+   "excluidaPor": "regra de 11/12/2026: urgência só nas Notificações"
   },
   {
    "id": "pen-mwqr1i62hhjs",
    "creator": "",
    "criadoEm": "2026-11-21T18:36:25.273Z",
-   "_rev": 2,
-   "atualizadoEm": "2026-11-27T23:10:35.135Z",
+   "_rev": 3,
+   "atualizadoEm": "2026-12-11T18:15:59.487Z",
    "atualizadoPor": "",
    "origem": "urgencia",
    "origemChave": "urg:50163675220244030000",
@@ -1002,14 +1052,16 @@
    "dueDate": "",
    "numero": "5016367-52.2024.4.03.0000",
    "sessao": "",
-   "stage": "todo"
+   "stage": "todo",
+   "excluida": true,
+   "excluidaPor": "regra de 11/12/2026: urgência só nas Notificações"
   },
   {
    "id": "pen-mwqr1i628tw7",
    "creator": "",
    "criadoEm": "2026-11-21T18:36:25.273Z",
-   "_rev": 2,
-   "atualizadoEm": "2026-11-27T23:10:35.135Z",
+   "_rev": 3,
+   "atualizadoEm": "2026-12-11T18:15:59.487Z",
    "atualizadoPor": "",
    "origem": "urgencia",
    "origemChave": "urg:50199628820264030000",
@@ -1020,14 +1072,16 @@
    "dueDate": "",
    "numero": "5019962-88.2026.4.03.0000",
    "sessao": "",
-   "stage": "todo"
+   "stage": "todo",
+   "excluida": true,
+   "excluidaPor": "regra de 11/12/2026: urgência só nas Notificações"
   },
   {
    "id": "pen-mwqr1i62losw",
    "creator": "",
    "criadoEm": "2026-11-21T18:36:25.273Z",
-   "_rev": 2,
-   "atualizadoEm": "2026-11-27T23:10:35.135Z",
+   "_rev": 3,
+   "atualizadoEm": "2026-12-11T18:15:59.487Z",
    "atualizadoPor": "",
    "origem": "urgencia",
    "origemChave": "urg:50269211220254030000",
@@ -1038,14 +1092,16 @@
    "dueDate": "",
    "numero": "5026921-12.2025.4.03.0000",
    "sessao": "",
-   "stage": "todo"
+   "stage": "todo",
+   "excluida": true,
+   "excluidaPor": "regra de 11/12/2026: urgência só nas Notificações"
   },
   {
    "id": "pen-mwqr1i62rudu",
    "creator": "",
    "criadoEm": "2026-11-21T18:36:25.273Z",
-   "_rev": 2,
-   "atualizadoEm": "2026-11-27T23:10:35.135Z",
+   "_rev": 3,
+   "atualizadoEm": "2026-12-11T18:15:59.487Z",
    "atualizadoPor": "",
    "origem": "urgencia",
    "origemChave": "urg:50288325920254030000",
@@ -1056,14 +1112,16 @@
    "dueDate": "",
    "numero": "5028832-59.2025.4.03.0000",
    "sessao": "",
-   "stage": "todo"
+   "stage": "todo",
+   "excluida": true,
+   "excluidaPor": "regra de 11/12/2026: urgência só nas Notificações"
   },
   {
    "id": "pen-mwqr1i628jz5",
    "creator": "",
    "criadoEm": "2026-11-21T18:36:25.273Z",
-   "_rev": 2,
-   "atualizadoEm": "2026-11-27T23:10:35.135Z",
+   "_rev": 3,
+   "atualizadoEm": "2026-12-11T18:15:59.487Z",
    "atualizadoPor": "",
    "origem": "urgencia",
    "origemChave": "urg:50328278020254030000",
@@ -1074,7 +1132,9 @@
    "dueDate": "",
    "numero": "5032827-80.2025.4.03.0000",
    "sessao": "",
-   "stage": "todo"
+   "stage": "todo",
+   "excluida": true,
+   "excluidaPor": "regra de 11/12/2026: urgência só nas Notificações"
   },
   {
    "id": "pen-mwtoy5fd6klw",
@@ -1419,8 +1479,8 @@
    "id": "pen-mwy0bxldx88j",
    "creator": "",
    "criadoEm": "2026-11-26T20:30:51.600Z",
-   "_rev": 1,
-   "atualizadoEm": "2026-11-26T20:30:51.600Z",
+   "_rev": 2,
+   "atualizadoEm": "2026-12-11T18:15:59.487Z",
    "atualizadoPor": "",
    "origem": "urgencia",
    "origemChave": "urg:00001737120194036003",
@@ -1431,14 +1491,16 @@
    "dueDate": "",
    "numero": "0000173-71.2019.4.03.6003",
    "sessao": "",
-   "stage": "todo"
+   "stage": "todo",
+   "excluida": true,
+   "excluidaPor": "regra de 11/12/2026: urgência só nas Notificações"
   },
   {
    "id": "pen-mwy0bxldo6k7",
    "creator": "",
    "criadoEm": "2026-11-26T20:30:51.600Z",
-   "_rev": 1,
-   "atualizadoEm": "2026-11-26T20:30:51.600Z",
+   "_rev": 2,
+   "atualizadoEm": "2026-12-11T18:15:59.487Z",
    "atualizadoPor": "",
    "origem": "urgencia",
    "origemChave": "urg:00002455820194036003",
@@ -1449,14 +1511,16 @@
    "dueDate": "",
    "numero": "0000245-58.2019.4.03.6003",
    "sessao": "",
-   "stage": "todo"
+   "stage": "todo",
+   "excluida": true,
+   "excluidaPor": "regra de 11/12/2026: urgência só nas Notificações"
   },
   {
    "id": "pen-mwy0bxld7sdy",
    "creator": "",
    "criadoEm": "2026-11-26T20:30:51.600Z",
-   "_rev": 2,
-   "atualizadoEm": "2026-11-27T23:10:35.135Z",
+   "_rev": 3,
+   "atualizadoEm": "2026-12-11T18:15:59.487Z",
    "atualizadoPor": "",
    "origem": "urgencia",
    "origemChave": "urg:00004820220134036004",
@@ -1467,14 +1531,16 @@
    "dueDate": "",
    "numero": "0000482-02.2013.4.03.6004",
    "sessao": "",
-   "stage": "todo"
+   "stage": "todo",
+   "excluida": true,
+   "excluidaPor": "regra de 11/12/2026: urgência só nas Notificações"
   },
   {
    "id": "pen-mwy0bxldd8pe",
    "creator": "",
    "criadoEm": "2026-11-26T20:30:51.600Z",
-   "_rev": 1,
-   "atualizadoEm": "2026-11-26T20:30:51.600Z",
+   "_rev": 2,
+   "atualizadoEm": "2026-12-11T18:15:59.487Z",
    "atualizadoPor": "",
    "origem": "urgencia",
    "origemChave": "urg:00006170620254036000",
@@ -1485,14 +1551,16 @@
    "dueDate": "",
    "numero": "0000617-06.2025.4.03.6000",
    "sessao": "",
-   "stage": "todo"
+   "stage": "todo",
+   "excluida": true,
+   "excluidaPor": "regra de 11/12/2026: urgência só nas Notificações"
   },
   {
    "id": "pen-mwy0bxlds6ji",
    "creator": "",
    "criadoEm": "2026-11-26T20:30:51.600Z",
-   "_rev": 1,
-   "atualizadoEm": "2026-11-26T20:30:51.600Z",
+   "_rev": 2,
+   "atualizadoEm": "2026-12-11T18:15:59.487Z",
    "atualizadoPor": "",
    "origem": "urgencia",
    "origemChave": "urg:00007960920174036003",
@@ -1503,14 +1571,16 @@
    "dueDate": "",
    "numero": "0000796-09.2017.4.03.6003",
    "sessao": "",
-   "stage": "todo"
+   "stage": "todo",
+   "excluida": true,
+   "excluidaPor": "regra de 11/12/2026: urgência só nas Notificações"
   },
   {
    "id": "pen-mwy0bxld6375",
    "creator": "",
    "criadoEm": "2026-11-26T20:30:51.600Z",
-   "_rev": 1,
-   "atualizadoEm": "2026-11-26T20:30:51.600Z",
+   "_rev": 2,
+   "atualizadoEm": "2026-12-11T18:15:59.487Z",
    "atualizadoPor": "",
    "origem": "urgencia",
    "origemChave": "urg:00053774720154036000",
@@ -1521,14 +1591,16 @@
    "dueDate": "",
    "numero": "0005377-47.2015.4.03.6000",
    "sessao": "",
-   "stage": "todo"
+   "stage": "todo",
+   "excluida": true,
+   "excluidaPor": "regra de 11/12/2026: urgência só nas Notificações"
   },
   {
    "id": "pen-mwy0bxld4w56",
    "creator": "",
    "criadoEm": "2026-11-26T20:30:51.600Z",
-   "_rev": 2,
-   "atualizadoEm": "2026-11-27T23:10:35.135Z",
+   "_rev": 3,
+   "atualizadoEm": "2026-12-11T18:15:59.487Z",
    "atualizadoPor": "",
    "origem": "urgencia",
    "origemChave": "urg:00073527020164036000",
@@ -1539,14 +1611,16 @@
    "dueDate": "",
    "numero": "0007352-70.2016.4.03.6000",
    "sessao": "",
-   "stage": "todo"
+   "stage": "todo",
+   "excluida": true,
+   "excluidaPor": "regra de 11/12/2026: urgência só nas Notificações"
   },
   {
    "id": "pen-mwy0bxldyukj",
    "creator": "",
    "criadoEm": "2026-11-26T20:30:51.600Z",
-   "_rev": 1,
-   "atualizadoEm": "2026-11-26T20:30:51.600Z",
+   "_rev": 2,
+   "atualizadoEm": "2026-12-11T18:15:59.487Z",
    "atualizadoPor": "",
    "origem": "urgencia",
    "origemChave": "urg:00114231820164036000",
@@ -1557,14 +1631,16 @@
    "dueDate": "",
    "numero": "0011423-18.2016.4.03.6000",
    "sessao": "",
-   "stage": "todo"
+   "stage": "todo",
+   "excluida": true,
+   "excluidaPor": "regra de 11/12/2026: urgência só nas Notificações"
   },
   {
    "id": "pen-mwy0bxld63iz",
    "creator": "",
    "criadoEm": "2026-11-26T20:30:51.600Z",
-   "_rev": 1,
-   "atualizadoEm": "2026-11-26T20:30:51.600Z",
+   "_rev": 2,
+   "atualizadoEm": "2026-12-11T18:15:59.487Z",
    "atualizadoPor": "",
    "origem": "urgencia",
    "origemChave": "urg:00122104720164036000",
@@ -1575,14 +1651,16 @@
    "dueDate": "",
    "numero": "0012210-47.2016.4.03.6000",
    "sessao": "",
-   "stage": "todo"
+   "stage": "todo",
+   "excluida": true,
+   "excluidaPor": "regra de 11/12/2026: urgência só nas Notificações"
   },
   {
    "id": "pen-mwy0bxldvpuj",
    "creator": "",
    "criadoEm": "2026-11-26T20:30:51.600Z",
-   "_rev": 1,
-   "atualizadoEm": "2026-11-26T20:30:51.600Z",
+   "_rev": 2,
+   "atualizadoEm": "2026-12-11T18:15:59.487Z",
    "atualizadoPor": "",
    "origem": "urgencia",
    "origemChave": "urg:00140327120164036000",
@@ -1593,14 +1671,16 @@
    "dueDate": "",
    "numero": "0014032-71.2016.4.03.6000",
    "sessao": "",
-   "stage": "todo"
+   "stage": "todo",
+   "excluida": true,
+   "excluidaPor": "regra de 11/12/2026: urgência só nas Notificações"
   },
   {
    "id": "pen-mwy0bxld1b16",
    "creator": "",
    "criadoEm": "2026-11-26T20:30:51.600Z",
-   "_rev": 1,
-   "atualizadoEm": "2026-11-26T20:30:51.600Z",
+   "_rev": 2,
+   "atualizadoEm": "2026-12-11T18:15:59.487Z",
    "atualizadoPor": "",
    "origem": "urgencia",
    "origemChave": "urg:50000431720244036004",
@@ -1611,14 +1691,16 @@
    "dueDate": "",
    "numero": "5000043-17.2024.4.03.6004",
    "sessao": "",
-   "stage": "todo"
+   "stage": "todo",
+   "excluida": true,
+   "excluidaPor": "regra de 11/12/2026: urgência só nas Notificações"
   },
   {
    "id": "pen-mwy0bxldg99p",
    "creator": "",
    "criadoEm": "2026-11-26T20:30:51.600Z",
-   "_rev": 1,
-   "atualizadoEm": "2026-11-26T20:30:51.600Z",
+   "_rev": 2,
+   "atualizadoEm": "2026-12-11T18:15:59.487Z",
    "atualizadoPor": "",
    "origem": "urgencia",
    "origemChave": "urg:50000740320254036004",
@@ -1629,14 +1711,16 @@
    "dueDate": "",
    "numero": "5000074-03.2025.4.03.6004",
    "sessao": "",
-   "stage": "todo"
+   "stage": "todo",
+   "excluida": true,
+   "excluidaPor": "regra de 11/12/2026: urgência só nas Notificações"
   },
   {
    "id": "pen-mwy0bxldx27o",
    "creator": "",
    "criadoEm": "2026-11-26T20:30:51.600Z",
-   "_rev": 1,
-   "atualizadoEm": "2026-11-26T20:30:51.600Z",
+   "_rev": 2,
+   "atualizadoEm": "2026-12-11T18:15:59.487Z",
    "atualizadoPor": "",
    "origem": "urgencia",
    "origemChave": "urg:50000991320254036005",
@@ -1647,14 +1731,16 @@
    "dueDate": "",
    "numero": "5000099-13.2025.4.03.6005",
    "sessao": "",
-   "stage": "todo"
+   "stage": "todo",
+   "excluida": true,
+   "excluidaPor": "regra de 11/12/2026: urgência só nas Notificações"
   },
   {
    "id": "pen-mwy0bxlduguu",
    "creator": "",
    "criadoEm": "2026-11-26T20:30:51.600Z",
-   "_rev": 1,
-   "atualizadoEm": "2026-11-26T20:30:51.600Z",
+   "_rev": 2,
+   "atualizadoEm": "2026-12-11T18:15:59.487Z",
    "atualizadoPor": "",
    "origem": "urgencia",
    "origemChave": "urg:50001116020214036007",
@@ -1665,14 +1751,16 @@
    "dueDate": "",
    "numero": "5000111-60.2021.4.03.6007",
    "sessao": "",
-   "stage": "todo"
+   "stage": "todo",
+   "excluida": true,
+   "excluidaPor": "regra de 11/12/2026: urgência só nas Notificações"
   },
   {
    "id": "pen-mwy0bxldvl21",
    "creator": "",
    "criadoEm": "2026-11-26T20:30:51.600Z",
-   "_rev": 2,
-   "atualizadoEm": "2026-11-27T23:10:35.135Z",
+   "_rev": 3,
+   "atualizadoEm": "2026-12-11T18:15:59.487Z",
    "atualizadoPor": "",
    "origem": "urgencia",
    "origemChave": "urg:50001255120244036003",
@@ -1683,14 +1771,16 @@
    "dueDate": "",
    "numero": "5000125-51.2024.4.03.6003",
    "sessao": "",
-   "stage": "todo"
+   "stage": "todo",
+   "excluida": true,
+   "excluidaPor": "regra de 11/12/2026: urgência só nas Notificações"
   },
   {
    "id": "pen-mwy0bxldim3v",
    "creator": "",
    "criadoEm": "2026-11-26T20:30:51.600Z",
-   "_rev": 2,
-   "atualizadoEm": "2026-11-27T23:10:35.135Z",
+   "_rev": 3,
+   "atualizadoEm": "2026-12-11T18:15:59.487Z",
    "atualizadoPor": "",
    "origem": "urgencia",
    "origemChave": "urg:50001295920224036003",
@@ -1701,14 +1791,16 @@
    "dueDate": "",
    "numero": "5000129-59.2022.4.03.6003",
    "sessao": "",
-   "stage": "todo"
+   "stage": "todo",
+   "excluida": true,
+   "excluidaPor": "regra de 11/12/2026: urgência só nas Notificações"
   },
   {
    "id": "pen-mwy0bxldrsio",
    "creator": "",
    "criadoEm": "2026-11-26T20:30:51.600Z",
-   "_rev": 2,
-   "atualizadoEm": "2026-11-27T23:10:35.135Z",
+   "_rev": 3,
+   "atualizadoEm": "2026-12-11T18:15:59.487Z",
    "atualizadoPor": "",
    "origem": "urgencia",
    "origemChave": "urg:50001464920234036007",
@@ -1719,14 +1811,16 @@
    "dueDate": "",
    "numero": "5000146-49.2023.4.03.6007",
    "sessao": "",
-   "stage": "todo"
+   "stage": "todo",
+   "excluida": true,
+   "excluidaPor": "regra de 11/12/2026: urgência só nas Notificações"
   },
   {
    "id": "pen-mwy0bxldyr5v",
    "creator": "",
    "criadoEm": "2026-11-26T20:30:51.600Z",
-   "_rev": 1,
-   "atualizadoEm": "2026-11-26T20:30:51.600Z",
+   "_rev": 2,
+   "atualizadoEm": "2026-12-11T18:15:59.487Z",
    "atualizadoPor": "",
    "origem": "urgencia",
    "origemChave": "urg:50001682420254036206",
@@ -1737,14 +1831,16 @@
    "dueDate": "",
    "numero": "5000168-24.2025.4.03.6206",
    "sessao": "",
-   "stage": "todo"
+   "stage": "todo",
+   "excluida": true,
+   "excluidaPor": "regra de 11/12/2026: urgência só nas Notificações"
   },
   {
    "id": "pen-mwy0bxldsk2t",
    "creator": "",
    "criadoEm": "2026-11-26T20:30:51.600Z",
-   "_rev": 1,
-   "atualizadoEm": "2026-11-26T20:30:51.600Z",
+   "_rev": 2,
+   "atualizadoEm": "2026-12-11T18:15:59.487Z",
    "atualizadoPor": "",
    "origem": "urgencia",
    "origemChave": "urg:50002081320234036000",
@@ -1755,14 +1851,16 @@
    "dueDate": "",
    "numero": "5000208-13.2023.4.03.6000",
    "sessao": "",
-   "stage": "todo"
+   "stage": "todo",
+   "excluida": true,
+   "excluidaPor": "regra de 11/12/2026: urgência só nas Notificações"
   },
   {
    "id": "pen-mwy0bxlddo48",
    "creator": "",
    "criadoEm": "2026-11-26T20:30:51.600Z",
-   "_rev": 1,
-   "atualizadoEm": "2026-11-26T20:30:51.600Z",
+   "_rev": 2,
+   "atualizadoEm": "2026-12-11T18:15:59.487Z",
    "atualizadoPor": "",
    "origem": "urgencia",
    "origemChave": "urg:50002153220194036004",
@@ -1773,14 +1871,16 @@
    "dueDate": "",
    "numero": "5000215-32.2019.4.03.6004",
    "sessao": "",
-   "stage": "todo"
+   "stage": "todo",
+   "excluida": true,
+   "excluidaPor": "regra de 11/12/2026: urgência só nas Notificações"
   },
   {
    "id": "pen-mwy0bxldqmu2",
    "creator": "",
    "criadoEm": "2026-11-26T20:30:51.600Z",
-   "_rev": 1,
-   "atualizadoEm": "2026-11-26T20:30:51.600Z",
+   "_rev": 2,
+   "atualizadoEm": "2026-12-11T18:15:59.487Z",
    "atualizadoPor": "",
    "origem": "urgencia",
    "origemChave": "urg:50002949520254036005",
@@ -1791,14 +1891,16 @@
    "dueDate": "",
    "numero": "5000294-95.2025.4.03.6005",
    "sessao": "",
-   "stage": "todo"
+   "stage": "todo",
+   "excluida": true,
+   "excluidaPor": "regra de 11/12/2026: urgência só nas Notificações"
   },
   {
    "id": "pen-mwy0bxldrcaz",
    "creator": "",
    "criadoEm": "2026-11-26T20:30:51.600Z",
-   "_rev": 1,
-   "atualizadoEm": "2026-11-26T20:30:51.600Z",
+   "_rev": 2,
+   "atualizadoEm": "2026-12-11T18:15:59.487Z",
    "atualizadoPor": "",
    "origem": "urgencia",
    "origemChave": "urg:50003716720264036006",
@@ -1809,14 +1911,16 @@
    "dueDate": "",
    "numero": "5000371-67.2026.4.03.6006",
    "sessao": "",
-   "stage": "todo"
+   "stage": "todo",
+   "excluida": true,
+   "excluidaPor": "regra de 11/12/2026: urgência só nas Notificações"
   },
   {
    "id": "pen-mwy0bxldpobh",
    "creator": "",
    "criadoEm": "2026-11-26T20:30:51.600Z",
-   "_rev": 1,
-   "atualizadoEm": "2026-11-26T20:30:51.600Z",
+   "_rev": 2,
+   "atualizadoEm": "2026-12-11T18:15:59.487Z",
    "atualizadoPor": "",
    "origem": "urgencia",
    "origemChave": "urg:50004148120244036003",
@@ -1827,14 +1931,16 @@
    "dueDate": "",
    "numero": "5000414-81.2024.4.03.6003",
    "sessao": "",
-   "stage": "todo"
+   "stage": "todo",
+   "excluida": true,
+   "excluidaPor": "regra de 11/12/2026: urgência só nas Notificações"
   },
   {
    "id": "pen-mwy0bxldnu82",
    "creator": "",
    "criadoEm": "2026-11-26T20:30:51.600Z",
-   "_rev": 1,
-   "atualizadoEm": "2026-11-26T20:30:51.600Z",
+   "_rev": 2,
+   "atualizadoEm": "2026-12-11T18:15:59.487Z",
    "atualizadoPor": "",
    "origem": "urgencia",
    "origemChave": "urg:50004527820194036000",
@@ -1845,14 +1951,16 @@
    "dueDate": "",
    "numero": "5000452-78.2019.4.03.6000",
    "sessao": "",
-   "stage": "todo"
+   "stage": "todo",
+   "excluida": true,
+   "excluidaPor": "regra de 11/12/2026: urgência só nas Notificações"
   },
   {
    "id": "pen-mwy0bxld70kn",
    "creator": "",
    "criadoEm": "2026-11-26T20:30:51.600Z",
-   "_rev": 1,
-   "atualizadoEm": "2026-11-26T20:30:51.600Z",
+   "_rev": 2,
+   "atualizadoEm": "2026-12-11T18:15:59.487Z",
    "atualizadoPor": "",
    "origem": "urgencia",
    "origemChave": "urg:50005888620214036006",
@@ -1863,14 +1971,16 @@
    "dueDate": "",
    "numero": "5000588-86.2021.4.03.6006",
    "sessao": "",
-   "stage": "todo"
+   "stage": "todo",
+   "excluida": true,
+   "excluidaPor": "regra de 11/12/2026: urgência só nas Notificações"
   },
   {
    "id": "pen-mwy0bxlde4ov",
    "creator": "",
    "criadoEm": "2026-11-26T20:30:51.600Z",
-   "_rev": 1,
-   "atualizadoEm": "2026-11-26T20:30:51.600Z",
+   "_rev": 2,
+   "atualizadoEm": "2026-12-11T18:15:59.487Z",
    "atualizadoPor": "",
    "origem": "urgencia",
    "origemChave": "urg:50005917320234036005",
@@ -1881,14 +1991,16 @@
    "dueDate": "",
    "numero": "5000591-73.2023.4.03.6005",
    "sessao": "",
-   "stage": "todo"
+   "stage": "todo",
+   "excluida": true,
+   "excluidaPor": "regra de 11/12/2026: urgência só nas Notificações"
   },
   {
    "id": "pen-mwy0bxldg0wa",
    "creator": "",
    "criadoEm": "2026-11-26T20:30:51.600Z",
-   "_rev": 1,
-   "atualizadoEm": "2026-11-26T20:30:51.600Z",
+   "_rev": 2,
+   "atualizadoEm": "2026-12-11T18:15:59.487Z",
    "atualizadoPor": "",
    "origem": "urgencia",
    "origemChave": "urg:50007979120264036002",
@@ -1899,14 +2011,16 @@
    "dueDate": "",
    "numero": "5000797-91.2026.4.03.6002",
    "sessao": "",
-   "stage": "todo"
+   "stage": "todo",
+   "excluida": true,
+   "excluidaPor": "regra de 11/12/2026: urgência só nas Notificações"
   },
   {
    "id": "pen-mwy0bxlddi4g",
    "creator": "",
    "criadoEm": "2026-11-26T20:30:51.600Z",
-   "_rev": 1,
-   "atualizadoEm": "2026-11-26T20:30:51.600Z",
+   "_rev": 2,
+   "atualizadoEm": "2026-12-11T18:15:59.487Z",
    "atualizadoPor": "",
    "origem": "urgencia",
    "origemChave": "urg:50008530520184036003",
@@ -1917,14 +2031,16 @@
    "dueDate": "",
    "numero": "5000853-05.2018.4.03.6003",
    "sessao": "",
-   "stage": "todo"
+   "stage": "todo",
+   "excluida": true,
+   "excluidaPor": "regra de 11/12/2026: urgência só nas Notificações"
   },
   {
    "id": "pen-mwy0bxldoqrv",
    "creator": "",
    "criadoEm": "2026-11-26T20:30:51.600Z",
-   "_rev": 1,
-   "atualizadoEm": "2026-11-26T20:30:51.600Z",
+   "_rev": 2,
+   "atualizadoEm": "2026-12-11T18:15:59.487Z",
    "atualizadoPor": "",
    "origem": "urgencia",
    "origemChave": "urg:50009941120244036004",
@@ -1935,14 +2051,16 @@
    "dueDate": "",
    "numero": "5000994-11.2024.4.03.6004",
    "sessao": "",
-   "stage": "todo"
+   "stage": "todo",
+   "excluida": true,
+   "excluidaPor": "regra de 11/12/2026: urgência só nas Notificações"
   },
   {
    "id": "pen-mwy0bxldpkx2",
    "creator": "",
    "criadoEm": "2026-11-26T20:30:51.600Z",
-   "_rev": 1,
-   "atualizadoEm": "2026-11-26T20:30:51.600Z",
+   "_rev": 2,
+   "atualizadoEm": "2026-12-11T18:15:59.487Z",
    "atualizadoPor": "",
    "origem": "urgencia",
    "origemChave": "urg:50011202620224036006",
@@ -1953,14 +2071,16 @@
    "dueDate": "",
    "numero": "5001120-26.2022.4.03.6006",
    "sessao": "",
-   "stage": "todo"
+   "stage": "todo",
+   "excluida": true,
+   "excluidaPor": "regra de 11/12/2026: urgência só nas Notificações"
   },
   {
    "id": "pen-mwy0bxld7ez3",
    "creator": "",
    "criadoEm": "2026-11-26T20:30:51.600Z",
-   "_rev": 1,
-   "atualizadoEm": "2026-11-26T20:30:51.600Z",
+   "_rev": 2,
+   "atualizadoEm": "2026-12-11T18:15:59.487Z",
    "atualizadoPor": "",
    "origem": "urgencia",
    "origemChave": "urg:50011455320194036003",
@@ -1971,14 +2091,16 @@
    "dueDate": "",
    "numero": "5001145-53.2019.4.03.6003",
    "sessao": "",
-   "stage": "todo"
+   "stage": "todo",
+   "excluida": true,
+   "excluidaPor": "regra de 11/12/2026: urgência só nas Notificações"
   },
   {
    "id": "pen-mwy0bxldqc3i",
    "creator": "",
    "criadoEm": "2026-11-26T20:30:51.600Z",
-   "_rev": 1,
-   "atualizadoEm": "2026-11-26T20:30:51.600Z",
+   "_rev": 2,
+   "atualizadoEm": "2026-12-11T18:15:59.487Z",
    "atualizadoPor": "",
    "origem": "urgencia",
    "origemChave": "urg:50011543320244036005",
@@ -1989,14 +2111,16 @@
    "dueDate": "",
    "numero": "5001154-33.2024.4.03.6005",
    "sessao": "",
-   "stage": "todo"
+   "stage": "todo",
+   "excluida": true,
+   "excluidaPor": "regra de 11/12/2026: urgência só nas Notificações"
   },
   {
    "id": "pen-mwy0bxldmjwe",
    "creator": "",
    "criadoEm": "2026-11-26T20:30:51.600Z",
-   "_rev": 1,
-   "atualizadoEm": "2026-11-26T20:30:51.600Z",
+   "_rev": 2,
+   "atualizadoEm": "2026-12-11T18:15:59.487Z",
    "atualizadoPor": "",
    "origem": "urgencia",
    "origemChave": "urg:50011910920244039999",
@@ -2007,14 +2131,16 @@
    "dueDate": "",
    "numero": "5001191-09.2024.4.03.9999",
    "sessao": "",
-   "stage": "todo"
+   "stage": "todo",
+   "excluida": true,
+   "excluidaPor": "regra de 11/12/2026: urgência só nas Notificações"
   },
   {
    "id": "pen-mwy0bxldytba",
    "creator": "",
    "criadoEm": "2026-11-26T20:30:51.600Z",
-   "_rev": 2,
-   "atualizadoEm": "2026-11-27T23:10:35.135Z",
+   "_rev": 3,
+   "atualizadoEm": "2026-12-11T18:15:59.487Z",
    "atualizadoPor": "",
    "origem": "urgencia",
    "origemChave": "urg:50012410420244036000",
@@ -2025,14 +2151,16 @@
    "dueDate": "",
    "numero": "5001241-04.2024.4.03.6000",
    "sessao": "",
-   "stage": "todo"
+   "stage": "todo",
+   "excluida": true,
+   "excluidaPor": "regra de 11/12/2026: urgência só nas Notificações"
   },
   {
    "id": "pen-mwy0bxldnlyz",
    "creator": "",
    "criadoEm": "2026-11-26T20:30:51.600Z",
-   "_rev": 1,
-   "atualizadoEm": "2026-11-26T20:30:51.600Z",
+   "_rev": 2,
+   "atualizadoEm": "2026-12-11T18:15:59.487Z",
    "atualizadoPor": "",
    "origem": "urgencia",
    "origemChave": "urg:50012535320224036205",
@@ -2043,14 +2171,16 @@
    "dueDate": "",
    "numero": "5001253-53.2022.4.03.6205",
    "sessao": "",
-   "stage": "todo"
+   "stage": "todo",
+   "excluida": true,
+   "excluidaPor": "regra de 11/12/2026: urgência só nas Notificações"
   },
   {
    "id": "pen-mwy0bxldrp7j",
    "creator": "",
    "criadoEm": "2026-11-26T20:30:51.600Z",
-   "_rev": 1,
-   "atualizadoEm": "2026-11-26T20:30:51.600Z",
+   "_rev": 2,
+   "atualizadoEm": "2026-12-11T18:15:59.487Z",
    "atualizadoPor": "",
    "origem": "urgencia",
    "origemChave": "urg:50013083720224036000",
@@ -2061,14 +2191,16 @@
    "dueDate": "",
    "numero": "5001308-37.2022.4.03.6000",
    "sessao": "",
-   "stage": "todo"
+   "stage": "todo",
+   "excluida": true,
+   "excluidaPor": "regra de 11/12/2026: urgência só nas Notificações"
   },
   {
    "id": "pen-mwy0bxldmp0d",
    "creator": "",
    "criadoEm": "2026-11-26T20:30:51.600Z",
-   "_rev": 1,
-   "atualizadoEm": "2026-11-26T20:30:51.600Z",
+   "_rev": 2,
+   "atualizadoEm": "2026-12-11T18:15:59.487Z",
    "atualizadoPor": "",
    "origem": "urgencia",
    "origemChave": "urg:50013250920184036002",
@@ -2079,14 +2211,16 @@
    "dueDate": "",
    "numero": "5001325-09.2018.4.03.6002",
    "sessao": "",
-   "stage": "todo"
+   "stage": "todo",
+   "excluida": true,
+   "excluidaPor": "regra de 11/12/2026: urgência só nas Notificações"
   },
   {
    "id": "pen-mwy0bxld8ah7",
    "creator": "",
    "criadoEm": "2026-11-26T20:30:51.600Z",
-   "_rev": 1,
-   "atualizadoEm": "2026-11-26T20:30:51.600Z",
+   "_rev": 2,
+   "atualizadoEm": "2026-12-11T18:15:59.487Z",
    "atualizadoPor": "",
    "origem": "urgencia",
    "origemChave": "urg:50013796220244036002",
@@ -2097,14 +2231,16 @@
    "dueDate": "",
    "numero": "5001379-62.2024.4.03.6002",
    "sessao": "",
-   "stage": "todo"
+   "stage": "todo",
+   "excluida": true,
+   "excluidaPor": "regra de 11/12/2026: urgência só nas Notificações"
   },
   {
    "id": "pen-mwy0bxldrhyx",
    "creator": "",
    "criadoEm": "2026-11-26T20:30:51.600Z",
-   "_rev": 1,
-   "atualizadoEm": "2026-11-26T20:30:51.600Z",
+   "_rev": 2,
+   "atualizadoEm": "2026-12-11T18:15:59.487Z",
    "atualizadoPor": "",
    "origem": "urgencia",
    "origemChave": "urg:50016723220244036002",
@@ -2115,14 +2251,16 @@
    "dueDate": "",
    "numero": "5001672-32.2024.4.03.6002",
    "sessao": "",
-   "stage": "todo"
+   "stage": "todo",
+   "excluida": true,
+   "excluidaPor": "regra de 11/12/2026: urgência só nas Notificações"
   },
   {
    "id": "pen-mwy0bxldt7qb",
    "creator": "",
    "criadoEm": "2026-11-26T20:30:51.600Z",
-   "_rev": 1,
-   "atualizadoEm": "2026-11-26T20:30:51.600Z",
+   "_rev": 2,
+   "atualizadoEm": "2026-12-11T18:15:59.487Z",
    "atualizadoPor": "",
    "origem": "urgencia",
    "origemChave": "urg:50017241020194036000",
@@ -2133,14 +2271,16 @@
    "dueDate": "",
    "numero": "5001724-10.2019.4.03.6000",
    "sessao": "",
-   "stage": "todo"
+   "stage": "todo",
+   "excluida": true,
+   "excluidaPor": "regra de 11/12/2026: urgência só nas Notificações"
   },
   {
    "id": "pen-mwy0bxldrvoq",
    "creator": "",
    "criadoEm": "2026-11-26T20:30:51.600Z",
-   "_rev": 1,
-   "atualizadoEm": "2026-11-26T20:30:51.600Z",
+   "_rev": 2,
+   "atualizadoEm": "2026-12-11T18:15:59.487Z",
    "atualizadoPor": "",
    "origem": "urgencia",
    "origemChave": "urg:50017621120224036002",
@@ -2151,14 +2291,16 @@
    "dueDate": "",
    "numero": "5001762-11.2022.4.03.6002",
    "sessao": "",
-   "stage": "todo"
+   "stage": "todo",
+   "excluida": true,
+   "excluidaPor": "regra de 11/12/2026: urgência só nas Notificações"
   },
   {
    "id": "pen-mwy0bxlddhek",
    "creator": "",
    "criadoEm": "2026-11-26T20:30:51.600Z",
-   "_rev": 1,
-   "atualizadoEm": "2026-11-26T20:30:51.600Z",
+   "_rev": 2,
+   "atualizadoEm": "2026-12-11T18:15:59.487Z",
    "atualizadoPor": "",
    "origem": "urgencia",
    "origemChave": "urg:50018302420234036002",
@@ -2169,14 +2311,16 @@
    "dueDate": "",
    "numero": "5001830-24.2023.4.03.6002",
    "sessao": "",
-   "stage": "todo"
+   "stage": "todo",
+   "excluida": true,
+   "excluidaPor": "regra de 11/12/2026: urgência só nas Notificações"
   },
   {
    "id": "pen-mwy0bxld2uwb",
    "creator": "",
    "criadoEm": "2026-11-26T20:30:51.600Z",
-   "_rev": 1,
-   "atualizadoEm": "2026-11-26T20:30:51.600Z",
+   "_rev": 2,
+   "atualizadoEm": "2026-12-11T18:15:59.487Z",
    "atualizadoPor": "",
    "origem": "urgencia",
    "origemChave": "urg:50019263920234036002",
@@ -2187,14 +2331,16 @@
    "dueDate": "",
    "numero": "5001926-39.2023.4.03.6002",
    "sessao": "",
-   "stage": "todo"
+   "stage": "todo",
+   "excluida": true,
+   "excluidaPor": "regra de 11/12/2026: urgência só nas Notificações"
   },
   {
    "id": "pen-mwy0bxld4b3y",
    "creator": "",
    "criadoEm": "2026-11-26T20:30:51.600Z",
-   "_rev": 1,
-   "atualizadoEm": "2026-11-26T20:30:51.600Z",
+   "_rev": 2,
+   "atualizadoEm": "2026-12-11T18:15:59.487Z",
    "atualizadoPor": "",
    "origem": "urgencia",
    "origemChave": "urg:50019936920214036003",
@@ -2205,14 +2351,16 @@
    "dueDate": "",
    "numero": "5001993-69.2021.4.03.6003",
    "sessao": "",
-   "stage": "todo"
+   "stage": "todo",
+   "excluida": true,
+   "excluidaPor": "regra de 11/12/2026: urgência só nas Notificações"
   },
   {
    "id": "pen-mwy0bxld2lrw",
    "creator": "",
    "criadoEm": "2026-11-26T20:30:51.600Z",
-   "_rev": 1,
-   "atualizadoEm": "2026-11-26T20:30:51.600Z",
+   "_rev": 2,
+   "atualizadoEm": "2026-12-11T18:15:59.487Z",
    "atualizadoPor": "",
    "origem": "urgencia",
    "origemChave": "urg:50020209520254036202",
@@ -2223,14 +2371,16 @@
    "dueDate": "",
    "numero": "5002020-95.2025.4.03.6202",
    "sessao": "",
-   "stage": "todo"
+   "stage": "todo",
+   "excluida": true,
+   "excluidaPor": "regra de 11/12/2026: urgência só nas Notificações"
   },
   {
    "id": "pen-mwy0bxldwae1",
    "creator": "",
    "criadoEm": "2026-11-26T20:30:51.600Z",
-   "_rev": 1,
-   "atualizadoEm": "2026-11-26T20:30:51.600Z",
+   "_rev": 2,
+   "atualizadoEm": "2026-12-11T18:15:59.487Z",
    "atualizadoPor": "",
    "origem": "urgencia",
    "origemChave": "urg:50021886220184036002",
@@ -2241,14 +2391,16 @@
    "dueDate": "",
    "numero": "5002188-62.2018.4.03.6002",
    "sessao": "",
-   "stage": "todo"
+   "stage": "todo",
+   "excluida": true,
+   "excluidaPor": "regra de 11/12/2026: urgência só nas Notificações"
   },
   {
    "id": "pen-mwy0bxld0ov8",
    "creator": "",
    "criadoEm": "2026-11-26T20:30:51.600Z",
-   "_rev": 1,
-   "atualizadoEm": "2026-11-26T20:30:51.600Z",
+   "_rev": 2,
+   "atualizadoEm": "2026-12-11T18:15:59.487Z",
    "atualizadoPor": "",
    "origem": "urgencia",
    "origemChave": "urg:50023169720234036005",
@@ -2259,14 +2411,16 @@
    "dueDate": "",
    "numero": "5002316-97.2023.4.03.6005",
    "sessao": "",
-   "stage": "todo"
+   "stage": "todo",
+   "excluida": true,
+   "excluidaPor": "regra de 11/12/2026: urgência só nas Notificações"
   },
   {
    "id": "pen-mwy0bxldl2qx",
    "creator": "",
    "criadoEm": "2026-11-26T20:30:51.600Z",
-   "_rev": 1,
-   "atualizadoEm": "2026-11-26T20:30:51.600Z",
+   "_rev": 2,
+   "atualizadoEm": "2026-12-11T18:15:59.487Z",
    "atualizadoPor": "",
    "origem": "urgencia",
    "origemChave": "urg:50027130520224036002",
@@ -2277,14 +2431,16 @@
    "dueDate": "",
    "numero": "5002713-05.2022.4.03.6002",
    "sessao": "",
-   "stage": "todo"
+   "stage": "todo",
+   "excluida": true,
+   "excluidaPor": "regra de 11/12/2026: urgência só nas Notificações"
   },
   {
    "id": "pen-mwy0bxldc9kk",
    "creator": "",
    "criadoEm": "2026-11-26T20:30:51.600Z",
-   "_rev": 1,
-   "atualizadoEm": "2026-11-26T20:30:51.600Z",
+   "_rev": 2,
+   "atualizadoEm": "2026-12-11T18:15:59.487Z",
    "atualizadoPor": "",
    "origem": "urgencia",
    "origemChave": "urg:50027900920254036002",
@@ -2295,14 +2451,16 @@
    "dueDate": "",
    "numero": "5002790-09.2025.4.03.6002",
    "sessao": "",
-   "stage": "todo"
+   "stage": "todo",
+   "excluida": true,
+   "excluidaPor": "regra de 11/12/2026: urgência só nas Notificações"
   },
   {
    "id": "pen-mwy0bxldabm0",
    "creator": "",
    "criadoEm": "2026-11-26T20:30:51.600Z",
-   "_rev": 1,
-   "atualizadoEm": "2026-11-26T20:30:51.600Z",
+   "_rev": 2,
+   "atualizadoEm": "2026-12-11T18:15:59.487Z",
    "atualizadoPor": "",
    "origem": "urgencia",
    "origemChave": "urg:50032317420174036000",
@@ -2313,14 +2471,16 @@
    "dueDate": "",
    "numero": "5003231-74.2017.4.03.6000",
    "sessao": "",
-   "stage": "todo"
+   "stage": "todo",
+   "excluida": true,
+   "excluidaPor": "regra de 11/12/2026: urgência só nas Notificações"
   },
   {
    "id": "pen-mwy0bxldqf9y",
    "creator": "",
    "criadoEm": "2026-11-26T20:30:51.600Z",
-   "_rev": 2,
-   "atualizadoEm": "2026-11-27T23:10:35.135Z",
+   "_rev": 3,
+   "atualizadoEm": "2026-12-11T18:15:59.487Z",
    "atualizadoPor": "",
    "origem": "urgencia",
    "origemChave": "urg:50034135020234036000",
@@ -2331,14 +2491,16 @@
    "dueDate": "",
    "numero": "5003413-50.2023.4.03.6000",
    "sessao": "",
-   "stage": "todo"
+   "stage": "todo",
+   "excluida": true,
+   "excluidaPor": "regra de 11/12/2026: urgência só nas Notificações"
   },
   {
    "id": "pen-mwy0bxld316l",
    "creator": "",
    "criadoEm": "2026-11-26T20:30:51.600Z",
-   "_rev": 2,
-   "atualizadoEm": "2026-11-27T23:10:35.135Z",
+   "_rev": 3,
+   "atualizadoEm": "2026-12-11T18:15:59.487Z",
    "atualizadoPor": "",
    "origem": "urgencia",
    "origemChave": "urg:50038484720254036002",
@@ -2349,14 +2511,16 @@
    "dueDate": "",
    "numero": "5003848-47.2025.4.03.6002",
    "sessao": "",
-   "stage": "todo"
+   "stage": "todo",
+   "excluida": true,
+   "excluidaPor": "regra de 11/12/2026: urgência só nas Notificações"
   },
   {
    "id": "pen-mwy0bxldqzga",
    "creator": "",
    "criadoEm": "2026-11-26T20:30:51.600Z",
-   "_rev": 1,
-   "atualizadoEm": "2026-11-26T20:30:51.600Z",
+   "_rev": 2,
+   "atualizadoEm": "2026-12-11T18:15:59.487Z",
    "atualizadoPor": "",
    "origem": "urgencia",
    "origemChave": "urg:50049940320234036000",
@@ -2367,14 +2531,16 @@
    "dueDate": "",
    "numero": "5004994-03.2023.4.03.6000",
    "sessao": "",
-   "stage": "todo"
+   "stage": "todo",
+   "excluida": true,
+   "excluidaPor": "regra de 11/12/2026: urgência só nas Notificações"
   },
   {
    "id": "pen-mwy0bxld5tpo",
    "creator": "",
    "criadoEm": "2026-11-26T20:30:51.600Z",
-   "_rev": 1,
-   "atualizadoEm": "2026-11-26T20:30:51.600Z",
+   "_rev": 2,
+   "atualizadoEm": "2026-12-11T18:15:59.487Z",
    "atualizadoPor": "",
    "origem": "urgencia",
    "origemChave": "urg:50052221720194036000",
@@ -2385,14 +2551,16 @@
    "dueDate": "",
    "numero": "5005222-17.2019.4.03.6000",
    "sessao": "",
-   "stage": "todo"
+   "stage": "todo",
+   "excluida": true,
+   "excluidaPor": "regra de 11/12/2026: urgência só nas Notificações"
   },
   {
    "id": "pen-mwy0bxld6x3c",
    "creator": "",
    "criadoEm": "2026-11-26T20:30:51.600Z",
-   "_rev": 1,
-   "atualizadoEm": "2026-11-26T20:30:51.600Z",
+   "_rev": 2,
+   "atualizadoEm": "2026-12-11T18:15:59.487Z",
    "atualizadoPor": "",
    "origem": "urgencia",
    "origemChave": "urg:50055365520224036000",
@@ -2403,14 +2571,16 @@
    "dueDate": "",
    "numero": "5005536-55.2022.4.03.6000",
    "sessao": "",
-   "stage": "todo"
+   "stage": "todo",
+   "excluida": true,
+   "excluidaPor": "regra de 11/12/2026: urgência só nas Notificações"
   },
   {
    "id": "pen-mwy0bxld44jm",
    "creator": "",
    "criadoEm": "2026-11-26T20:30:51.600Z",
-   "_rev": 2,
-   "atualizadoEm": "2026-11-27T23:10:35.135Z",
+   "_rev": 3,
+   "atualizadoEm": "2026-12-11T18:15:59.487Z",
    "atualizadoPor": "",
    "origem": "urgencia",
    "origemChave": "urg:50056078620244036000",
@@ -2421,14 +2591,16 @@
    "dueDate": "",
    "numero": "5005607-86.2024.4.03.6000",
    "sessao": "",
-   "stage": "todo"
+   "stage": "todo",
+   "excluida": true,
+   "excluidaPor": "regra de 11/12/2026: urgência só nas Notificações"
   },
   {
    "id": "pen-mwy0bxldqczw",
    "creator": "",
    "criadoEm": "2026-11-26T20:30:51.600Z",
-   "_rev": 1,
-   "atualizadoEm": "2026-11-26T20:30:51.600Z",
+   "_rev": 2,
+   "atualizadoEm": "2026-12-11T18:15:59.487Z",
    "atualizadoPor": "",
    "origem": "urgencia",
    "origemChave": "urg:50070472520214036000",
@@ -2439,14 +2611,16 @@
    "dueDate": "",
    "numero": "5007047-25.2021.4.03.6000",
    "sessao": "",
-   "stage": "todo"
+   "stage": "todo",
+   "excluida": true,
+   "excluidaPor": "regra de 11/12/2026: urgência só nas Notificações"
   },
   {
    "id": "pen-mwy0bxldnrsw",
    "creator": "",
    "criadoEm": "2026-11-26T20:30:51.600Z",
-   "_rev": 1,
-   "atualizadoEm": "2026-11-26T20:30:51.600Z",
+   "_rev": 2,
+   "atualizadoEm": "2026-12-11T18:15:59.487Z",
    "atualizadoPor": "",
    "origem": "urgencia",
    "origemChave": "urg:50077979020224036000",
@@ -2457,14 +2631,16 @@
    "dueDate": "",
    "numero": "5007797-90.2022.4.03.6000",
    "sessao": "",
-   "stage": "todo"
+   "stage": "todo",
+   "excluida": true,
+   "excluidaPor": "regra de 11/12/2026: urgência só nas Notificações"
   },
   {
    "id": "pen-mwy0bxld5san",
    "creator": "",
    "criadoEm": "2026-11-26T20:30:51.600Z",
-   "_rev": 1,
-   "atualizadoEm": "2026-11-26T20:30:51.600Z",
+   "_rev": 2,
+   "atualizadoEm": "2026-12-11T18:15:59.487Z",
    "atualizadoPor": "",
    "origem": "urgencia",
    "origemChave": "urg:50078608620204036000",
@@ -2475,14 +2651,16 @@
    "dueDate": "",
    "numero": "5007860-86.2020.4.03.6000",
    "sessao": "",
-   "stage": "todo"
+   "stage": "todo",
+   "excluida": true,
+   "excluidaPor": "regra de 11/12/2026: urgência só nas Notificações"
   },
   {
    "id": "pen-mwy0bxldtlf5",
    "creator": "",
    "criadoEm": "2026-11-26T20:30:51.600Z",
-   "_rev": 1,
-   "atualizadoEm": "2026-11-26T20:30:51.600Z",
+   "_rev": 2,
+   "atualizadoEm": "2026-12-11T18:15:59.487Z",
    "atualizadoPor": "",
    "origem": "urgencia",
    "origemChave": "urg:50081612820234036000",
@@ -2493,14 +2671,16 @@
    "dueDate": "",
    "numero": "5008161-28.2023.4.03.6000",
    "sessao": "",
-   "stage": "todo"
+   "stage": "todo",
+   "excluida": true,
+   "excluidaPor": "regra de 11/12/2026: urgência só nas Notificações"
   },
   {
    "id": "pen-mwy0bxldbrt2",
    "creator": "",
    "criadoEm": "2026-11-26T20:30:51.600Z",
-   "_rev": 1,
-   "atualizadoEm": "2026-11-26T20:30:51.600Z",
+   "_rev": 2,
+   "atualizadoEm": "2026-12-11T18:15:59.487Z",
    "atualizadoPor": "",
    "origem": "urgencia",
    "origemChave": "urg:50085050920234036000",
@@ -2511,14 +2691,16 @@
    "dueDate": "",
    "numero": "5008505-09.2023.4.03.6000",
    "sessao": "",
-   "stage": "todo"
+   "stage": "todo",
+   "excluida": true,
+   "excluidaPor": "regra de 11/12/2026: urgência só nas Notificações"
   },
   {
    "id": "pen-mwy0bxldlua2",
    "creator": "",
    "criadoEm": "2026-11-26T20:30:51.600Z",
-   "_rev": 1,
-   "atualizadoEm": "2026-11-26T20:30:51.600Z",
+   "_rev": 2,
+   "atualizadoEm": "2026-12-11T18:15:59.487Z",
    "atualizadoPor": "",
    "origem": "urgencia",
    "origemChave": "urg:50087029020254036000",
@@ -2529,14 +2711,16 @@
    "dueDate": "",
    "numero": "5008702-90.2025.4.03.6000",
    "sessao": "",
-   "stage": "todo"
+   "stage": "todo",
+   "excluida": true,
+   "excluidaPor": "regra de 11/12/2026: urgência só nas Notificações"
   },
   {
    "id": "pen-mwy0bxldl6v9",
    "creator": "",
    "criadoEm": "2026-11-26T20:30:51.600Z",
-   "_rev": 1,
-   "atualizadoEm": "2026-11-26T20:30:51.600Z",
+   "_rev": 2,
+   "atualizadoEm": "2026-12-11T18:15:59.487Z",
    "atualizadoPor": "",
    "origem": "urgencia",
    "origemChave": "urg:50090208320194036000",
@@ -2547,14 +2731,16 @@
    "dueDate": "",
    "numero": "5009020-83.2019.4.03.6000",
    "sessao": "",
-   "stage": "todo"
+   "stage": "todo",
+   "excluida": true,
+   "excluidaPor": "regra de 11/12/2026: urgência só nas Notificações"
   },
   {
    "id": "pen-mwy0bxld8ide",
    "creator": "",
    "criadoEm": "2026-11-26T20:30:51.600Z",
-   "_rev": 2,
-   "atualizadoEm": "2026-11-27T23:10:35.135Z",
+   "_rev": 3,
+   "atualizadoEm": "2026-12-11T18:15:59.487Z",
    "atualizadoPor": "",
    "origem": "urgencia",
    "origemChave": "urg:50094300520234036000",
@@ -2565,14 +2751,16 @@
    "dueDate": "",
    "numero": "5009430-05.2023.4.03.6000",
    "sessao": "",
-   "stage": "todo"
+   "stage": "todo",
+   "excluida": true,
+   "excluidaPor": "regra de 11/12/2026: urgência só nas Notificações"
   },
   {
    "id": "pen-mwy0bxld13tv",
    "creator": "",
    "criadoEm": "2026-11-26T20:30:51.600Z",
-   "_rev": 1,
-   "atualizadoEm": "2026-11-26T20:30:51.600Z",
+   "_rev": 2,
+   "atualizadoEm": "2026-12-11T18:15:59.487Z",
    "atualizadoPor": "",
    "origem": "urgencia",
    "origemChave": "urg:50109669020194036000",
@@ -2583,7 +2771,9 @@
    "dueDate": "",
    "numero": "5010966-90.2019.4.03.6000",
    "sessao": "",
-   "stage": "todo"
+   "stage": "todo",
+   "excluida": true,
+   "excluidaPor": "regra de 11/12/2026: urgência só nas Notificações"
   },
   {
    "id": "pen-mwzlh6ynen46",
@@ -2607,8 +2797,8 @@
    "id": "pen-mwzlh6ynemas",
    "creator": "",
    "criadoEm": "2026-11-27T23:10:35.135Z",
-   "_rev": 1,
-   "atualizadoEm": "2026-11-27T23:10:35.135Z",
+   "_rev": 2,
+   "atualizadoEm": "2026-12-11T18:15:59.487Z",
    "atualizadoPor": "",
    "origem": "urgencia",
    "origemChave": "urg:00001362420174036000",
@@ -2619,14 +2809,16 @@
    "dueDate": "",
    "numero": "0000136-24.2017.4.03.6000",
    "sessao": "",
-   "stage": "todo"
+   "stage": "todo",
+   "excluida": true,
+   "excluidaPor": "regra de 11/12/2026: urgência só nas Notificações"
   },
   {
    "id": "pen-mwzlh6ynrf5a",
    "creator": "",
    "criadoEm": "2026-11-27T23:10:35.135Z",
-   "_rev": 1,
-   "atualizadoEm": "2026-11-27T23:10:35.135Z",
+   "_rev": 2,
+   "atualizadoEm": "2026-12-11T18:15:59.487Z",
    "atualizadoPor": "",
    "origem": "urgencia",
    "origemChave": "urg:50000013720254036002",
@@ -2637,14 +2829,16 @@
    "dueDate": "",
    "numero": "5000001-37.2025.4.03.6002",
    "sessao": "",
-   "stage": "todo"
+   "stage": "todo",
+   "excluida": true,
+   "excluidaPor": "regra de 11/12/2026: urgência só nas Notificações"
   },
   {
    "id": "pen-mwzlh6ynq1bc",
    "creator": "",
    "criadoEm": "2026-11-27T23:10:35.135Z",
-   "_rev": 1,
-   "atualizadoEm": "2026-11-27T23:10:35.135Z",
+   "_rev": 2,
+   "atualizadoEm": "2026-12-11T18:15:59.487Z",
    "atualizadoPor": "",
    "origem": "urgencia",
    "origemChave": "urg:50000654720254036002",
@@ -2655,14 +2849,16 @@
    "dueDate": "",
    "numero": "5000065-47.2025.4.03.6002",
    "sessao": "",
-   "stage": "todo"
+   "stage": "todo",
+   "excluida": true,
+   "excluidaPor": "regra de 11/12/2026: urgência só nas Notificações"
   },
   {
    "id": "pen-mwzlh6ynoi1v",
    "creator": "",
    "criadoEm": "2026-11-27T23:10:35.135Z",
-   "_rev": 1,
-   "atualizadoEm": "2026-11-27T23:10:35.135Z",
+   "_rev": 2,
+   "atualizadoEm": "2026-12-11T18:15:59.487Z",
    "atualizadoPor": "",
    "origem": "urgencia",
    "origemChave": "urg:50000732520244036207",
@@ -2673,14 +2869,16 @@
    "dueDate": "",
    "numero": "5000073-25.2024.4.03.6207",
    "sessao": "",
-   "stage": "todo"
+   "stage": "todo",
+   "excluida": true,
+   "excluidaPor": "regra de 11/12/2026: urgência só nas Notificações"
   },
   {
    "id": "pen-mwzlh6yna18j",
    "creator": "",
    "criadoEm": "2026-11-27T23:10:35.135Z",
-   "_rev": 1,
-   "atualizadoEm": "2026-11-27T23:10:35.135Z",
+   "_rev": 2,
+   "atualizadoEm": "2026-12-11T18:15:59.487Z",
    "atualizadoPor": "",
    "origem": "urgencia",
    "origemChave": "urg:50000789720264036006",
@@ -2691,14 +2889,16 @@
    "dueDate": "",
    "numero": "5000078-97.2026.4.03.6006",
    "sessao": "",
-   "stage": "todo"
+   "stage": "todo",
+   "excluida": true,
+   "excluidaPor": "regra de 11/12/2026: urgência só nas Notificações"
   },
   {
    "id": "pen-mwzlh6yn82pf",
    "creator": "",
    "criadoEm": "2026-11-27T23:10:35.135Z",
-   "_rev": 1,
-   "atualizadoEm": "2026-11-27T23:10:35.135Z",
+   "_rev": 2,
+   "atualizadoEm": "2026-12-11T18:15:59.487Z",
    "atualizadoPor": "",
    "origem": "urgencia",
    "origemChave": "urg:50001390820194036004",
@@ -2709,14 +2909,16 @@
    "dueDate": "",
    "numero": "5000139-08.2019.4.03.6004",
    "sessao": "",
-   "stage": "todo"
+   "stage": "todo",
+   "excluida": true,
+   "excluidaPor": "regra de 11/12/2026: urgência só nas Notificações"
   },
   {
    "id": "pen-mwzlh6yndj6w",
    "creator": "",
    "criadoEm": "2026-11-27T23:10:35.135Z",
-   "_rev": 1,
-   "atualizadoEm": "2026-11-27T23:10:35.135Z",
+   "_rev": 2,
+   "atualizadoEm": "2026-12-11T18:15:59.487Z",
    "atualizadoPor": "",
    "origem": "urgencia",
    "origemChave": "urg:50001727620254036007",
@@ -2727,14 +2929,16 @@
    "dueDate": "",
    "numero": "5000172-76.2025.4.03.6007",
    "sessao": "",
-   "stage": "todo"
+   "stage": "todo",
+   "excluida": true,
+   "excluidaPor": "regra de 11/12/2026: urgência só nas Notificações"
   },
   {
    "id": "pen-mwzlh6ynpj7l",
    "creator": "",
    "criadoEm": "2026-11-27T23:10:35.135Z",
-   "_rev": 1,
-   "atualizadoEm": "2026-11-27T23:10:35.135Z",
+   "_rev": 2,
+   "atualizadoEm": "2026-12-11T18:15:59.487Z",
    "atualizadoPor": "",
    "origem": "urgencia",
    "origemChave": "urg:50002527420244036007",
@@ -2745,14 +2949,16 @@
    "dueDate": "",
    "numero": "5000252-74.2024.4.03.6007",
    "sessao": "",
-   "stage": "todo"
+   "stage": "todo",
+   "excluida": true,
+   "excluidaPor": "regra de 11/12/2026: urgência só nas Notificações"
   },
   {
    "id": "pen-mwzlh6yno70v",
    "creator": "",
    "criadoEm": "2026-11-27T23:10:35.135Z",
-   "_rev": 1,
-   "atualizadoEm": "2026-11-27T23:10:35.135Z",
+   "_rev": 2,
+   "atualizadoEm": "2026-12-11T18:15:59.487Z",
    "atualizadoPor": "",
    "origem": "urgencia",
    "origemChave": "urg:50003287020254036005",
@@ -2763,14 +2969,16 @@
    "dueDate": "",
    "numero": "5000328-70.2025.4.03.6005",
    "sessao": "",
-   "stage": "todo"
+   "stage": "todo",
+   "excluida": true,
+   "excluidaPor": "regra de 11/12/2026: urgência só nas Notificações"
   },
   {
    "id": "pen-mwzlh6ynznla",
    "creator": "",
    "criadoEm": "2026-11-27T23:10:35.135Z",
-   "_rev": 1,
-   "atualizadoEm": "2026-11-27T23:10:35.135Z",
+   "_rev": 2,
+   "atualizadoEm": "2026-12-11T18:15:59.487Z",
    "atualizadoPor": "",
    "origem": "urgencia",
    "origemChave": "urg:50003525020244036000",
@@ -2781,14 +2989,16 @@
    "dueDate": "",
    "numero": "5000352-50.2024.4.03.6000",
    "sessao": "",
-   "stage": "todo"
+   "stage": "todo",
+   "excluida": true,
+   "excluidaPor": "regra de 11/12/2026: urgência só nas Notificações"
   },
   {
    "id": "pen-mwzlh6yn007v",
    "creator": "",
    "criadoEm": "2026-11-27T23:10:35.135Z",
-   "_rev": 1,
-   "atualizadoEm": "2026-11-27T23:10:35.135Z",
+   "_rev": 2,
+   "atualizadoEm": "2026-12-11T18:15:59.487Z",
    "atualizadoPor": "",
    "origem": "urgencia",
    "origemChave": "urg:50003757820244036005",
@@ -2799,14 +3009,16 @@
    "dueDate": "",
    "numero": "5000375-78.2024.4.03.6005",
    "sessao": "",
-   "stage": "todo"
+   "stage": "todo",
+   "excluida": true,
+   "excluidaPor": "regra de 11/12/2026: urgência só nas Notificações"
   },
   {
    "id": "pen-mwzlh6yn42x9",
    "creator": "",
    "criadoEm": "2026-11-27T23:10:35.135Z",
-   "_rev": 1,
-   "atualizadoEm": "2026-11-27T23:10:35.135Z",
+   "_rev": 2,
+   "atualizadoEm": "2026-12-11T18:15:59.487Z",
    "atualizadoPor": "",
    "origem": "urgencia",
    "origemChave": "urg:50005154620234036006",
@@ -2817,14 +3029,16 @@
    "dueDate": "",
    "numero": "5000515-46.2023.4.03.6006",
    "sessao": "",
-   "stage": "todo"
+   "stage": "todo",
+   "excluida": true,
+   "excluidaPor": "regra de 11/12/2026: urgência só nas Notificações"
   },
   {
    "id": "pen-mwzlh6ynwz9e",
    "creator": "",
    "criadoEm": "2026-11-27T23:10:35.135Z",
-   "_rev": 1,
-   "atualizadoEm": "2026-11-27T23:10:35.135Z",
+   "_rev": 2,
+   "atualizadoEm": "2026-12-11T18:15:59.487Z",
    "atualizadoPor": "",
    "origem": "urgencia",
    "origemChave": "urg:50005215320234036006",
@@ -2835,14 +3049,16 @@
    "dueDate": "",
    "numero": "5000521-53.2023.4.03.6006",
    "sessao": "",
-   "stage": "todo"
+   "stage": "todo",
+   "excluida": true,
+   "excluidaPor": "regra de 11/12/2026: urgência só nas Notificações"
   },
   {
    "id": "pen-mwzlh6yn4kzv",
    "creator": "",
    "criadoEm": "2026-11-27T23:10:35.135Z",
-   "_rev": 1,
-   "atualizadoEm": "2026-11-27T23:10:35.135Z",
+   "_rev": 2,
+   "atualizadoEm": "2026-12-11T18:15:59.487Z",
    "atualizadoPor": "",
    "origem": "urgencia",
    "origemChave": "urg:50005267520234036006",
@@ -2853,14 +3069,16 @@
    "dueDate": "",
    "numero": "5000526-75.2023.4.03.6006",
    "sessao": "",
-   "stage": "todo"
+   "stage": "todo",
+   "excluida": true,
+   "excluidaPor": "regra de 11/12/2026: urgência só nas Notificações"
   },
   {
    "id": "pen-mwzlh6ynt97v",
    "creator": "",
    "criadoEm": "2026-11-27T23:10:35.135Z",
-   "_rev": 1,
-   "atualizadoEm": "2026-11-27T23:10:35.135Z",
+   "_rev": 2,
+   "atualizadoEm": "2026-12-11T18:15:59.487Z",
    "atualizadoPor": "",
    "origem": "urgencia",
    "origemChave": "urg:50005403720244036002",
@@ -2871,14 +3089,16 @@
    "dueDate": "",
    "numero": "5000540-37.2024.4.03.6002",
    "sessao": "",
-   "stage": "todo"
+   "stage": "todo",
+   "excluida": true,
+   "excluidaPor": "regra de 11/12/2026: urgência só nas Notificações"
   },
   {
    "id": "pen-mwzlh6yn2f58",
    "creator": "",
    "criadoEm": "2026-11-27T23:10:35.135Z",
-   "_rev": 1,
-   "atualizadoEm": "2026-11-27T23:10:35.135Z",
+   "_rev": 2,
+   "atualizadoEm": "2026-12-11T18:15:59.487Z",
    "atualizadoPor": "",
    "origem": "urgencia",
    "origemChave": "urg:50005674220234036006",
@@ -2889,14 +3109,16 @@
    "dueDate": "",
    "numero": "5000567-42.2023.4.03.6006",
    "sessao": "",
-   "stage": "todo"
+   "stage": "todo",
+   "excluida": true,
+   "excluidaPor": "regra de 11/12/2026: urgência só nas Notificações"
   },
   {
    "id": "pen-mwzlh6ynswi1",
    "creator": "",
    "criadoEm": "2026-11-27T23:10:35.135Z",
-   "_rev": 1,
-   "atualizadoEm": "2026-11-27T23:10:35.135Z",
+   "_rev": 2,
+   "atualizadoEm": "2026-12-11T18:15:59.487Z",
    "atualizadoPor": "",
    "origem": "urgencia",
    "origemChave": "urg:50005691220234036006",
@@ -2907,14 +3129,16 @@
    "dueDate": "",
    "numero": "5000569-12.2023.4.03.6006",
    "sessao": "",
-   "stage": "todo"
+   "stage": "todo",
+   "excluida": true,
+   "excluidaPor": "regra de 11/12/2026: urgência só nas Notificações"
   },
   {
    "id": "pen-mwzlh6ynouj1",
    "creator": "",
    "criadoEm": "2026-11-27T23:10:35.135Z",
-   "_rev": 1,
-   "atualizadoEm": "2026-11-27T23:10:35.135Z",
+   "_rev": 2,
+   "atualizadoEm": "2026-12-11T18:15:59.487Z",
    "atualizadoPor": "",
    "origem": "urgencia",
    "origemChave": "urg:50007111420264036005",
@@ -2925,14 +3149,16 @@
    "dueDate": "",
    "numero": "5000711-14.2026.4.03.6005",
    "sessao": "",
-   "stage": "todo"
+   "stage": "todo",
+   "excluida": true,
+   "excluidaPor": "regra de 11/12/2026: urgência só nas Notificações"
   },
   {
    "id": "pen-mwzlh6ynqi8q",
    "creator": "",
    "criadoEm": "2026-11-27T23:10:35.135Z",
-   "_rev": 1,
-   "atualizadoEm": "2026-11-27T23:10:35.135Z",
+   "_rev": 2,
+   "atualizadoEm": "2026-12-11T18:15:59.487Z",
    "atualizadoPor": "",
    "origem": "urgencia",
    "origemChave": "urg:50007273920244036004",
@@ -2943,14 +3169,16 @@
    "dueDate": "",
    "numero": "5000727-39.2024.4.03.6004",
    "sessao": "",
-   "stage": "todo"
+   "stage": "todo",
+   "excluida": true,
+   "excluidaPor": "regra de 11/12/2026: urgência só nas Notificações"
   },
   {
    "id": "pen-mwzlh6yn0c6k",
    "creator": "",
    "criadoEm": "2026-11-27T23:10:35.135Z",
-   "_rev": 1,
-   "atualizadoEm": "2026-11-27T23:10:35.135Z",
+   "_rev": 2,
+   "atualizadoEm": "2026-12-11T18:15:59.487Z",
    "atualizadoPor": "",
    "origem": "urgencia",
    "origemChave": "urg:50008533220234036002",
@@ -2961,14 +3189,16 @@
    "dueDate": "",
    "numero": "5000853-32.2023.4.03.6002",
    "sessao": "",
-   "stage": "todo"
+   "stage": "todo",
+   "excluida": true,
+   "excluidaPor": "regra de 11/12/2026: urgência só nas Notificações"
   },
   {
    "id": "pen-mwzlh6ynj6yu",
    "creator": "",
    "criadoEm": "2026-11-27T23:10:35.135Z",
-   "_rev": 1,
-   "atualizadoEm": "2026-11-27T23:10:35.135Z",
+   "_rev": 2,
+   "atualizadoEm": "2026-12-11T18:15:59.487Z",
    "atualizadoPor": "",
    "origem": "urgencia",
    "origemChave": "urg:50008711320244036004",
@@ -2979,14 +3209,16 @@
    "dueDate": "",
    "numero": "5000871-13.2024.4.03.6004",
    "sessao": "",
-   "stage": "todo"
+   "stage": "todo",
+   "excluida": true,
+   "excluidaPor": "regra de 11/12/2026: urgência só nas Notificações"
   },
   {
    "id": "pen-mwzlh6ynz8f4",
    "creator": "",
    "criadoEm": "2026-11-27T23:10:35.135Z",
-   "_rev": 1,
-   "atualizadoEm": "2026-11-27T23:10:35.135Z",
+   "_rev": 2,
+   "atualizadoEm": "2026-12-11T18:15:59.487Z",
    "atualizadoPor": "",
    "origem": "urgencia",
    "origemChave": "urg:50009026720234036004",
@@ -2997,14 +3229,16 @@
    "dueDate": "",
    "numero": "5000902-67.2023.4.03.6004",
    "sessao": "",
-   "stage": "todo"
+   "stage": "todo",
+   "excluida": true,
+   "excluidaPor": "regra de 11/12/2026: urgência só nas Notificações"
   },
   {
    "id": "pen-mwzlh6ynnwrs",
    "creator": "",
    "criadoEm": "2026-11-27T23:10:35.135Z",
-   "_rev": 1,
-   "atualizadoEm": "2026-11-27T23:10:35.135Z",
+   "_rev": 2,
+   "atualizadoEm": "2026-12-11T18:15:59.487Z",
    "atualizadoPor": "",
    "origem": "urgencia",
    "origemChave": "urg:50009035220234036004",
@@ -3015,14 +3249,16 @@
    "dueDate": "",
    "numero": "5000903-52.2023.4.03.6004",
    "sessao": "",
-   "stage": "todo"
+   "stage": "todo",
+   "excluida": true,
+   "excluidaPor": "regra de 11/12/2026: urgência só nas Notificações"
   },
   {
    "id": "pen-mwzlh6yns7e5",
    "creator": "",
    "criadoEm": "2026-11-27T23:10:35.135Z",
-   "_rev": 1,
-   "atualizadoEm": "2026-11-27T23:10:35.135Z",
+   "_rev": 2,
+   "atualizadoEm": "2026-12-11T18:15:59.487Z",
    "atualizadoPor": "",
    "origem": "urgencia",
    "origemChave": "urg:50009366520254036006",
@@ -3033,14 +3269,16 @@
    "dueDate": "",
    "numero": "5000936-65.2025.4.03.6006",
    "sessao": "",
-   "stage": "todo"
+   "stage": "todo",
+   "excluida": true,
+   "excluidaPor": "regra de 11/12/2026: urgência só nas Notificações"
   },
   {
    "id": "pen-mwzlh6ynbdv1",
    "creator": "",
    "criadoEm": "2026-11-27T23:10:35.135Z",
-   "_rev": 1,
-   "atualizadoEm": "2026-11-27T23:10:35.135Z",
+   "_rev": 2,
+   "atualizadoEm": "2026-12-11T18:15:59.487Z",
    "atualizadoPor": "",
    "origem": "urgencia",
    "origemChave": "urg:50009972620254036005",
@@ -3051,14 +3289,16 @@
    "dueDate": "",
    "numero": "5000997-26.2025.4.03.6005",
    "sessao": "",
-   "stage": "todo"
+   "stage": "todo",
+   "excluida": true,
+   "excluidaPor": "regra de 11/12/2026: urgência só nas Notificações"
   },
   {
    "id": "pen-mwzlh6yn4aa8",
    "creator": "",
    "criadoEm": "2026-11-27T23:10:35.135Z",
-   "_rev": 1,
-   "atualizadoEm": "2026-11-27T23:10:35.135Z",
+   "_rev": 2,
+   "atualizadoEm": "2026-12-11T18:15:59.487Z",
    "atualizadoPor": "",
    "origem": "urgencia",
    "origemChave": "urg:50010256220234036005",
@@ -3069,14 +3309,16 @@
    "dueDate": "",
    "numero": "5001025-62.2023.4.03.6005",
    "sessao": "",
-   "stage": "todo"
+   "stage": "todo",
+   "excluida": true,
+   "excluidaPor": "regra de 11/12/2026: urgência só nas Notificações"
   },
   {
    "id": "pen-mwzlh6ynga1z",
    "creator": "",
    "criadoEm": "2026-11-27T23:10:35.135Z",
-   "_rev": 1,
-   "atualizadoEm": "2026-11-27T23:10:35.135Z",
+   "_rev": 2,
+   "atualizadoEm": "2026-12-11T18:15:59.487Z",
    "atualizadoPor": "",
    "origem": "urgencia",
    "origemChave": "urg:50011385120254036003",
@@ -3087,14 +3329,16 @@
    "dueDate": "",
    "numero": "5001138-51.2025.4.03.6003",
    "sessao": "",
-   "stage": "todo"
+   "stage": "todo",
+   "excluida": true,
+   "excluidaPor": "regra de 11/12/2026: urgência só nas Notificações"
   },
   {
    "id": "pen-mwzlh6yng18w",
    "creator": "",
    "criadoEm": "2026-11-27T23:10:35.135Z",
-   "_rev": 1,
-   "atualizadoEm": "2026-11-27T23:10:35.135Z",
+   "_rev": 2,
+   "atualizadoEm": "2026-12-11T18:15:59.487Z",
    "atualizadoPor": "",
    "origem": "urgencia",
    "origemChave": "urg:50013338920184036000",
@@ -3105,14 +3349,16 @@
    "dueDate": "",
    "numero": "5001333-89.2018.4.03.6000",
    "sessao": "",
-   "stage": "todo"
+   "stage": "todo",
+   "excluida": true,
+   "excluidaPor": "regra de 11/12/2026: urgência só nas Notificações"
   },
   {
    "id": "pen-mwzlh6ynx4e5",
    "creator": "",
    "criadoEm": "2026-11-27T23:10:35.135Z",
-   "_rev": 1,
-   "atualizadoEm": "2026-11-27T23:10:35.135Z",
+   "_rev": 2,
+   "atualizadoEm": "2026-12-11T18:15:59.487Z",
    "atualizadoPor": "",
    "origem": "urgencia",
    "origemChave": "urg:50014686220224036000",
@@ -3123,14 +3369,16 @@
    "dueDate": "",
    "numero": "5001468-62.2022.4.03.6000",
    "sessao": "",
-   "stage": "todo"
+   "stage": "todo",
+   "excluida": true,
+   "excluidaPor": "regra de 11/12/2026: urgência só nas Notificações"
   },
   {
    "id": "pen-mwzlh6ynak73",
    "creator": "",
    "criadoEm": "2026-11-27T23:10:35.135Z",
-   "_rev": 1,
-   "atualizadoEm": "2026-11-27T23:10:35.135Z",
+   "_rev": 2,
+   "atualizadoEm": "2026-12-11T18:15:59.487Z",
    "atualizadoPor": "",
    "origem": "urgencia",
    "origemChave": "urg:50014690320204036005",
@@ -3141,14 +3389,16 @@
    "dueDate": "",
    "numero": "5001469-03.2020.4.03.6005",
    "sessao": "",
-   "stage": "todo"
+   "stage": "todo",
+   "excluida": true,
+   "excluidaPor": "regra de 11/12/2026: urgência só nas Notificações"
   },
   {
    "id": "pen-mwzlh6ynzvgg",
    "creator": "",
    "criadoEm": "2026-11-27T23:10:35.135Z",
-   "_rev": 1,
-   "atualizadoEm": "2026-11-27T23:10:35.135Z",
+   "_rev": 2,
+   "atualizadoEm": "2026-12-11T18:15:59.487Z",
    "atualizadoPor": "",
    "origem": "urgencia",
    "origemChave": "urg:50015286420244036000",
@@ -3159,14 +3409,16 @@
    "dueDate": "",
    "numero": "5001528-64.2024.4.03.6000",
    "sessao": "",
-   "stage": "todo"
+   "stage": "todo",
+   "excluida": true,
+   "excluidaPor": "regra de 11/12/2026: urgência só nas Notificações"
   },
   {
    "id": "pen-mwzlh6yn04z6",
    "creator": "",
    "criadoEm": "2026-11-27T23:10:35.135Z",
-   "_rev": 1,
-   "atualizadoEm": "2026-11-27T23:10:35.135Z",
+   "_rev": 2,
+   "atualizadoEm": "2026-12-11T18:15:59.487Z",
    "atualizadoPor": "",
    "origem": "urgencia",
    "origemChave": "urg:50016285320234036000",
@@ -3177,14 +3429,16 @@
    "dueDate": "",
    "numero": "5001628-53.2023.4.03.6000",
    "sessao": "",
-   "stage": "todo"
+   "stage": "todo",
+   "excluida": true,
+   "excluidaPor": "regra de 11/12/2026: urgência só nas Notificações"
   },
   {
    "id": "pen-mwzlh6ynkdx6",
    "creator": "",
    "criadoEm": "2026-11-27T23:10:35.135Z",
-   "_rev": 1,
-   "atualizadoEm": "2026-11-27T23:10:35.135Z",
+   "_rev": 2,
+   "atualizadoEm": "2026-12-11T18:15:59.487Z",
    "atualizadoPor": "",
    "origem": "urgencia",
    "origemChave": "urg:50019170920254036002",
@@ -3195,14 +3449,16 @@
    "dueDate": "",
    "numero": "5001917-09.2025.4.03.6002",
    "sessao": "",
-   "stage": "todo"
+   "stage": "todo",
+   "excluida": true,
+   "excluidaPor": "regra de 11/12/2026: urgência só nas Notificações"
   },
   {
    "id": "pen-mwzlh6ynl6sl",
    "creator": "",
    "criadoEm": "2026-11-27T23:10:35.135Z",
-   "_rev": 1,
-   "atualizadoEm": "2026-11-27T23:10:35.135Z",
+   "_rev": 2,
+   "atualizadoEm": "2026-12-11T18:15:59.487Z",
    "atualizadoPor": "",
    "origem": "urgencia",
    "origemChave": "urg:50021226320244036005",
@@ -3213,14 +3469,16 @@
    "dueDate": "",
    "numero": "5002122-63.2024.4.03.6005",
    "sessao": "",
-   "stage": "todo"
+   "stage": "todo",
+   "excluida": true,
+   "excluidaPor": "regra de 11/12/2026: urgência só nas Notificações"
   },
   {
    "id": "pen-mwzlh6ynx671",
    "creator": "",
    "criadoEm": "2026-11-27T23:10:35.135Z",
-   "_rev": 1,
-   "atualizadoEm": "2026-11-27T23:10:35.135Z",
+   "_rev": 2,
+   "atualizadoEm": "2026-12-11T18:15:59.487Z",
    "atualizadoPor": "",
    "origem": "urgencia",
    "origemChave": "urg:50022275520244036000",
@@ -3231,14 +3489,16 @@
    "dueDate": "",
    "numero": "5002227-55.2024.4.03.6000",
    "sessao": "",
-   "stage": "todo"
+   "stage": "todo",
+   "excluida": true,
+   "excluidaPor": "regra de 11/12/2026: urgência só nas Notificações"
   },
   {
    "id": "pen-mwzlh6ynj70e",
    "creator": "",
    "criadoEm": "2026-11-27T23:10:35.135Z",
-   "_rev": 1,
-   "atualizadoEm": "2026-11-27T23:10:35.135Z",
+   "_rev": 2,
+   "atualizadoEm": "2026-12-11T18:15:59.487Z",
    "atualizadoPor": "",
    "origem": "urgencia",
    "origemChave": "urg:50023414220254036005",
@@ -3249,14 +3509,16 @@
    "dueDate": "",
    "numero": "5002341-42.2025.4.03.6005",
    "sessao": "",
-   "stage": "todo"
+   "stage": "todo",
+   "excluida": true,
+   "excluidaPor": "regra de 11/12/2026: urgência só nas Notificações"
   },
   {
    "id": "pen-mwzlh6ynsoa7",
    "creator": "",
    "criadoEm": "2026-11-27T23:10:35.135Z",
-   "_rev": 1,
-   "atualizadoEm": "2026-11-27T23:10:35.135Z",
+   "_rev": 2,
+   "atualizadoEm": "2026-12-11T18:15:59.487Z",
    "atualizadoPor": "",
    "origem": "urgencia",
    "origemChave": "urg:50027308120214036000",
@@ -3267,14 +3529,16 @@
    "dueDate": "",
    "numero": "5002730-81.2021.4.03.6000",
    "sessao": "",
-   "stage": "todo"
+   "stage": "todo",
+   "excluida": true,
+   "excluidaPor": "regra de 11/12/2026: urgência só nas Notificações"
   },
   {
    "id": "pen-mwzlh6yngwmz",
    "creator": "",
    "criadoEm": "2026-11-27T23:10:35.135Z",
-   "_rev": 1,
-   "atualizadoEm": "2026-11-27T23:10:35.135Z",
+   "_rev": 2,
+   "atualizadoEm": "2026-12-11T18:15:59.487Z",
    "atualizadoPor": "",
    "origem": "urgencia",
    "origemChave": "urg:50027458420204036000",
@@ -3285,14 +3549,16 @@
    "dueDate": "",
    "numero": "5002745-84.2020.4.03.6000",
    "sessao": "",
-   "stage": "todo"
+   "stage": "todo",
+   "excluida": true,
+   "excluidaPor": "regra de 11/12/2026: urgência só nas Notificações"
   },
   {
    "id": "pen-mwzlh6yn6qxd",
    "creator": "",
    "criadoEm": "2026-11-27T23:10:35.135Z",
-   "_rev": 1,
-   "atualizadoEm": "2026-11-27T23:10:35.135Z",
+   "_rev": 2,
+   "atualizadoEm": "2026-12-11T18:15:59.487Z",
    "atualizadoPor": "",
    "origem": "urgencia",
    "origemChave": "urg:50031323120224036000",
@@ -3303,14 +3569,16 @@
    "dueDate": "",
    "numero": "5003132-31.2022.4.03.6000",
    "sessao": "",
-   "stage": "todo"
+   "stage": "todo",
+   "excluida": true,
+   "excluidaPor": "regra de 11/12/2026: urgência só nas Notificações"
   },
   {
    "id": "pen-mwzlh6yntdih",
    "creator": "",
    "criadoEm": "2026-11-27T23:10:35.135Z",
-   "_rev": 1,
-   "atualizadoEm": "2026-11-27T23:10:35.135Z",
+   "_rev": 2,
+   "atualizadoEm": "2026-12-11T18:15:59.487Z",
    "atualizadoPor": "",
    "origem": "urgencia",
    "origemChave": "urg:50031842220254036000",
@@ -3321,14 +3589,16 @@
    "dueDate": "",
    "numero": "5003184-22.2025.4.03.6000",
    "sessao": "",
-   "stage": "todo"
+   "stage": "todo",
+   "excluida": true,
+   "excluidaPor": "regra de 11/12/2026: urgência só nas Notificações"
   },
   {
    "id": "pen-mwzlh6yngzxf",
    "creator": "",
    "criadoEm": "2026-11-27T23:10:35.135Z",
-   "_rev": 1,
-   "atualizadoEm": "2026-11-27T23:10:35.135Z",
+   "_rev": 2,
+   "atualizadoEm": "2026-12-11T18:15:59.487Z",
    "atualizadoPor": "",
    "origem": "urgencia",
    "origemChave": "urg:50032041820224036000",
@@ -3339,14 +3609,16 @@
    "dueDate": "",
    "numero": "5003204-18.2022.4.03.6000",
    "sessao": "",
-   "stage": "todo"
+   "stage": "todo",
+   "excluida": true,
+   "excluidaPor": "regra de 11/12/2026: urgência só nas Notificações"
   },
   {
    "id": "pen-mwzlh6yn5u8h",
    "creator": "",
    "criadoEm": "2026-11-27T23:10:35.135Z",
-   "_rev": 1,
-   "atualizadoEm": "2026-11-27T23:10:35.135Z",
+   "_rev": 2,
+   "atualizadoEm": "2026-12-11T18:15:59.487Z",
    "atualizadoPor": "",
    "origem": "urgencia",
    "origemChave": "urg:50032737920244036000",
@@ -3357,14 +3629,16 @@
    "dueDate": "",
    "numero": "5003273-79.2024.4.03.6000",
    "sessao": "",
-   "stage": "todo"
+   "stage": "todo",
+   "excluida": true,
+   "excluidaPor": "regra de 11/12/2026: urgência só nas Notificações"
   },
   {
    "id": "pen-mwzlh6ynb2si",
    "creator": "",
    "criadoEm": "2026-11-27T23:10:35.135Z",
-   "_rev": 1,
-   "atualizadoEm": "2026-11-27T23:10:35.135Z",
+   "_rev": 2,
+   "atualizadoEm": "2026-12-11T18:15:59.487Z",
    "atualizadoPor": "",
    "origem": "urgencia",
    "origemChave": "urg:50033603520244036000",
@@ -3375,14 +3649,16 @@
    "dueDate": "",
    "numero": "5003360-35.2024.4.03.6000",
    "sessao": "",
-   "stage": "todo"
+   "stage": "todo",
+   "excluida": true,
+   "excluidaPor": "regra de 11/12/2026: urgência só nas Notificações"
   },
   {
    "id": "pen-mwzlh6yn4eci",
    "creator": "",
    "criadoEm": "2026-11-27T23:10:35.135Z",
-   "_rev": 1,
-   "atualizadoEm": "2026-11-27T23:10:35.135Z",
+   "_rev": 2,
+   "atualizadoEm": "2026-12-11T18:15:59.487Z",
    "atualizadoPor": "",
    "origem": "urgencia",
    "origemChave": "urg:50038465420234036000",
@@ -3393,14 +3669,16 @@
    "dueDate": "",
    "numero": "5003846-54.2023.4.03.6000",
    "sessao": "",
-   "stage": "todo"
+   "stage": "todo",
+   "excluida": true,
+   "excluidaPor": "regra de 11/12/2026: urgência só nas Notificações"
   },
   {
    "id": "pen-mwzlh6ynj1no",
    "creator": "",
    "criadoEm": "2026-11-27T23:10:35.135Z",
-   "_rev": 1,
-   "atualizadoEm": "2026-11-27T23:10:35.135Z",
+   "_rev": 2,
+   "atualizadoEm": "2026-12-11T18:15:59.487Z",
    "atualizadoPor": "",
    "origem": "urgencia",
    "origemChave": "urg:50041537120244036000",
@@ -3411,14 +3689,16 @@
    "dueDate": "",
    "numero": "5004153-71.2024.4.03.6000",
    "sessao": "",
-   "stage": "todo"
+   "stage": "todo",
+   "excluida": true,
+   "excluidaPor": "regra de 11/12/2026: urgência só nas Notificações"
   },
   {
    "id": "pen-mwzlh6yn532m",
    "creator": "",
    "criadoEm": "2026-11-27T23:10:35.135Z",
-   "_rev": 1,
-   "atualizadoEm": "2026-11-27T23:10:35.135Z",
+   "_rev": 2,
+   "atualizadoEm": "2026-12-11T18:15:59.487Z",
    "atualizadoPor": "",
    "origem": "urgencia",
    "origemChave": "urg:50043927520244036000",
@@ -3429,14 +3709,16 @@
    "dueDate": "",
    "numero": "5004392-75.2024.4.03.6000",
    "sessao": "",
-   "stage": "todo"
+   "stage": "todo",
+   "excluida": true,
+   "excluidaPor": "regra de 11/12/2026: urgência só nas Notificações"
   },
   {
    "id": "pen-mwzlh6yniiol",
    "creator": "",
    "criadoEm": "2026-11-27T23:10:35.135Z",
-   "_rev": 1,
-   "atualizadoEm": "2026-11-27T23:10:35.135Z",
+   "_rev": 2,
+   "atualizadoEm": "2026-12-11T18:15:59.487Z",
    "atualizadoPor": "",
    "origem": "urgencia",
    "origemChave": "urg:50053818120244036000",
@@ -3447,14 +3729,16 @@
    "dueDate": "",
    "numero": "5005381-81.2024.4.03.6000",
    "sessao": "",
-   "stage": "todo"
+   "stage": "todo",
+   "excluida": true,
+   "excluidaPor": "regra de 11/12/2026: urgência só nas Notificações"
   },
   {
    "id": "pen-mwzlh6ynj73r",
    "creator": "",
    "criadoEm": "2026-11-27T23:10:35.135Z",
-   "_rev": 1,
-   "atualizadoEm": "2026-11-27T23:10:35.135Z",
+   "_rev": 2,
+   "atualizadoEm": "2026-12-11T18:15:59.487Z",
    "atualizadoPor": "",
    "origem": "urgencia",
    "origemChave": "urg:50056774520204036000",
@@ -3465,14 +3749,16 @@
    "dueDate": "",
    "numero": "5005677-45.2020.4.03.6000",
    "sessao": "",
-   "stage": "todo"
+   "stage": "todo",
+   "excluida": true,
+   "excluidaPor": "regra de 11/12/2026: urgência só nas Notificações"
   },
   {
    "id": "pen-mwzlh6yn4u8c",
    "creator": "",
    "criadoEm": "2026-11-27T23:10:35.135Z",
-   "_rev": 1,
-   "atualizadoEm": "2026-11-27T23:10:35.135Z",
+   "_rev": 2,
+   "atualizadoEm": "2026-12-11T18:15:59.487Z",
    "atualizadoPor": "",
    "origem": "urgencia",
    "origemChave": "urg:50060568320204036000",
@@ -3483,14 +3769,16 @@
    "dueDate": "",
    "numero": "5006056-83.2020.4.03.6000",
    "sessao": "",
-   "stage": "todo"
+   "stage": "todo",
+   "excluida": true,
+   "excluidaPor": "regra de 11/12/2026: urgência só nas Notificações"
   },
   {
    "id": "pen-mwzlh6ynddz7",
    "creator": "",
    "criadoEm": "2026-11-27T23:10:35.135Z",
-   "_rev": 1,
-   "atualizadoEm": "2026-11-27T23:10:35.135Z",
+   "_rev": 2,
+   "atualizadoEm": "2026-12-11T18:15:59.487Z",
    "atualizadoPor": "",
    "origem": "urgencia",
    "origemChave": "urg:50064291220234036000",
@@ -3501,14 +3789,16 @@
    "dueDate": "",
    "numero": "5006429-12.2023.4.03.6000",
    "sessao": "",
-   "stage": "todo"
+   "stage": "todo",
+   "excluida": true,
+   "excluidaPor": "regra de 11/12/2026: urgência só nas Notificações"
   },
   {
    "id": "pen-mwzlh6ynvtk2",
    "creator": "",
    "criadoEm": "2026-11-27T23:10:35.135Z",
-   "_rev": 1,
-   "atualizadoEm": "2026-11-27T23:10:35.135Z",
+   "_rev": 2,
+   "atualizadoEm": "2026-12-11T18:15:59.487Z",
    "atualizadoPor": "",
    "origem": "urgencia",
    "origemChave": "urg:50064330220264030000",
@@ -3519,14 +3809,16 @@
    "dueDate": "",
    "numero": "5006433-02.2026.4.03.0000",
    "sessao": "",
-   "stage": "todo"
+   "stage": "todo",
+   "excluida": true,
+   "excluidaPor": "regra de 11/12/2026: urgência só nas Notificações"
   },
   {
    "id": "pen-mwzlh6ync33s",
    "creator": "",
    "criadoEm": "2026-11-27T23:10:35.135Z",
-   "_rev": 1,
-   "atualizadoEm": "2026-11-27T23:10:35.135Z",
+   "_rev": 2,
+   "atualizadoEm": "2026-12-11T18:15:59.487Z",
    "atualizadoPor": "",
    "origem": "urgencia",
    "origemChave": "urg:50066688420214036000",
@@ -3537,14 +3829,16 @@
    "dueDate": "",
    "numero": "5006668-84.2021.4.03.6000",
    "sessao": "",
-   "stage": "todo"
+   "stage": "todo",
+   "excluida": true,
+   "excluidaPor": "regra de 11/12/2026: urgência só nas Notificações"
   },
   {
    "id": "pen-mwzlh6yn0cnv",
    "creator": "",
    "criadoEm": "2026-11-27T23:10:35.135Z",
-   "_rev": 1,
-   "atualizadoEm": "2026-11-27T23:10:35.135Z",
+   "_rev": 2,
+   "atualizadoEm": "2026-12-11T18:15:59.487Z",
    "atualizadoPor": "",
    "origem": "urgencia",
    "origemChave": "urg:50073169320234036000",
@@ -3555,14 +3849,16 @@
    "dueDate": "",
    "numero": "5007316-93.2023.4.03.6000",
    "sessao": "",
-   "stage": "todo"
+   "stage": "todo",
+   "excluida": true,
+   "excluidaPor": "regra de 11/12/2026: urgência só nas Notificações"
   },
   {
    "id": "pen-mwzlh6ynv5v7",
    "creator": "",
    "criadoEm": "2026-11-27T23:10:35.135Z",
-   "_rev": 1,
-   "atualizadoEm": "2026-11-27T23:10:35.135Z",
+   "_rev": 2,
+   "atualizadoEm": "2026-12-11T18:15:59.487Z",
    "atualizadoPor": "",
    "origem": "urgencia",
    "origemChave": "urg:50074551620214036000",
@@ -3573,14 +3869,16 @@
    "dueDate": "",
    "numero": "5007455-16.2021.4.03.6000",
    "sessao": "",
-   "stage": "todo"
+   "stage": "todo",
+   "excluida": true,
+   "excluidaPor": "regra de 11/12/2026: urgência só nas Notificações"
   },
   {
    "id": "pen-mwzlh6ynquqj",
    "creator": "",
    "criadoEm": "2026-11-27T23:10:35.135Z",
-   "_rev": 1,
-   "atualizadoEm": "2026-11-27T23:10:35.135Z",
+   "_rev": 2,
+   "atualizadoEm": "2026-12-11T18:15:59.487Z",
    "atualizadoPor": "",
    "origem": "urgencia",
    "origemChave": "urg:50078036320234036000",
@@ -3591,14 +3889,16 @@
    "dueDate": "",
    "numero": "5007803-63.2023.4.03.6000",
    "sessao": "",
-   "stage": "todo"
+   "stage": "todo",
+   "excluida": true,
+   "excluidaPor": "regra de 11/12/2026: urgência só nas Notificações"
   },
   {
    "id": "pen-mwzlh6yn001y",
    "creator": "",
    "criadoEm": "2026-11-27T23:10:35.135Z",
-   "_rev": 1,
-   "atualizadoEm": "2026-11-27T23:10:35.135Z",
+   "_rev": 2,
+   "atualizadoEm": "2026-12-11T18:15:59.487Z",
    "atualizadoPor": "",
    "origem": "urgencia",
    "origemChave": "urg:50083504020224036000",
@@ -3609,14 +3909,16 @@
    "dueDate": "",
    "numero": "5008350-40.2022.4.03.6000",
    "sessao": "",
-   "stage": "todo"
+   "stage": "todo",
+   "excluida": true,
+   "excluidaPor": "regra de 11/12/2026: urgência só nas Notificações"
   },
   {
    "id": "pen-mwzlh6ynueme",
    "creator": "",
    "criadoEm": "2026-11-27T23:10:35.135Z",
-   "_rev": 1,
-   "atualizadoEm": "2026-11-27T23:10:35.135Z",
+   "_rev": 2,
+   "atualizadoEm": "2026-12-11T18:15:59.487Z",
    "atualizadoPor": "",
    "origem": "urgencia",
    "origemChave": "urg:50084748620234036000",
@@ -3627,14 +3929,16 @@
    "dueDate": "",
    "numero": "5008474-86.2023.4.03.6000",
    "sessao": "",
-   "stage": "todo"
+   "stage": "todo",
+   "excluida": true,
+   "excluidaPor": "regra de 11/12/2026: urgência só nas Notificações"
   },
   {
    "id": "pen-mwzlh6yn0be4",
    "creator": "",
    "criadoEm": "2026-11-27T23:10:35.135Z",
-   "_rev": 1,
-   "atualizadoEm": "2026-11-27T23:10:35.135Z",
+   "_rev": 2,
+   "atualizadoEm": "2026-12-11T18:15:59.487Z",
    "atualizadoPor": "",
    "origem": "urgencia",
    "origemChave": "urg:50092159220244036000",
@@ -3645,14 +3949,16 @@
    "dueDate": "",
    "numero": "5009215-92.2024.4.03.6000",
    "sessao": "",
-   "stage": "todo"
+   "stage": "todo",
+   "excluida": true,
+   "excluidaPor": "regra de 11/12/2026: urgência só nas Notificações"
   },
   {
    "id": "pen-mwzlh6ynfuq4",
    "creator": "",
    "criadoEm": "2026-11-27T23:10:35.135Z",
-   "_rev": 1,
-   "atualizadoEm": "2026-11-27T23:10:35.135Z",
+   "_rev": 2,
+   "atualizadoEm": "2026-12-11T18:15:59.487Z",
    "atualizadoPor": "",
    "origem": "urgencia",
    "origemChave": "urg:50093517620264030000",
@@ -3663,14 +3969,16 @@
    "dueDate": "",
    "numero": "5009351-76.2026.4.03.0000",
    "sessao": "",
-   "stage": "todo"
+   "stage": "todo",
+   "excluida": true,
+   "excluidaPor": "regra de 11/12/2026: urgência só nas Notificações"
   },
   {
    "id": "pen-mwzlh6ynniqc",
    "creator": "",
    "criadoEm": "2026-11-27T23:10:35.135Z",
-   "_rev": 1,
-   "atualizadoEm": "2026-11-27T23:10:35.135Z",
+   "_rev": 2,
+   "atualizadoEm": "2026-12-11T18:15:59.487Z",
    "atualizadoPor": "",
    "origem": "urgencia",
    "origemChave": "urg:50093870520224036000",
@@ -3681,14 +3989,16 @@
    "dueDate": "",
    "numero": "5009387-05.2022.4.03.6000",
    "sessao": "",
-   "stage": "todo"
+   "stage": "todo",
+   "excluida": true,
+   "excluidaPor": "regra de 11/12/2026: urgência só nas Notificações"
   },
   {
    "id": "pen-mwzlh6ynobrx",
    "creator": "",
    "criadoEm": "2026-11-27T23:10:35.135Z",
-   "_rev": 1,
-   "atualizadoEm": "2026-11-27T23:10:35.135Z",
+   "_rev": 2,
+   "atualizadoEm": "2026-12-11T18:15:59.487Z",
    "atualizadoPor": "",
    "origem": "urgencia",
    "origemChave": "urg:50097381720184036000",
@@ -3699,14 +4009,16 @@
    "dueDate": "",
    "numero": "5009738-17.2018.4.03.6000",
    "sessao": "",
-   "stage": "todo"
+   "stage": "todo",
+   "excluida": true,
+   "excluidaPor": "regra de 11/12/2026: urgência só nas Notificações"
   },
   {
    "id": "pen-mwzlh6ynpyo6",
    "creator": "",
    "criadoEm": "2026-11-27T23:10:35.135Z",
-   "_rev": 1,
-   "atualizadoEm": "2026-11-27T23:10:35.135Z",
+   "_rev": 2,
+   "atualizadoEm": "2026-12-11T18:15:59.487Z",
    "atualizadoPor": "",
    "origem": "urgencia",
    "origemChave": "urg:50102853420264030000",
@@ -3717,14 +4029,16 @@
    "dueDate": "",
    "numero": "5010285-34.2026.4.03.0000",
    "sessao": "",
-   "stage": "todo"
+   "stage": "todo",
+   "excluida": true,
+   "excluidaPor": "regra de 11/12/2026: urgência só nas Notificações"
   },
   {
    "id": "pen-mwzlh6ynuw92",
    "creator": "",
    "criadoEm": "2026-11-27T23:10:35.135Z",
-   "_rev": 1,
-   "atualizadoEm": "2026-11-27T23:10:35.135Z",
+   "_rev": 2,
+   "atualizadoEm": "2026-12-11T18:15:59.487Z",
    "atualizadoPor": "",
    "origem": "urgencia",
    "origemChave": "urg:50106941020264030000",
@@ -3735,14 +4049,16 @@
    "dueDate": "",
    "numero": "5010694-10.2026.4.03.0000",
    "sessao": "",
-   "stage": "todo"
+   "stage": "todo",
+   "excluida": true,
+   "excluidaPor": "regra de 11/12/2026: urgência só nas Notificações"
   },
   {
    "id": "pen-mwzlh6yncjsa",
    "creator": "",
    "criadoEm": "2026-11-27T23:10:35.135Z",
-   "_rev": 1,
-   "atualizadoEm": "2026-11-27T23:10:35.135Z",
+   "_rev": 2,
+   "atualizadoEm": "2026-12-11T18:15:59.487Z",
    "atualizadoPor": "",
    "origem": "urgencia",
    "origemChave": "urg:50116033120254036000",
@@ -3753,14 +4069,16 @@
    "dueDate": "",
    "numero": "5011603-31.2025.4.03.6000",
    "sessao": "",
-   "stage": "todo"
+   "stage": "todo",
+   "excluida": true,
+   "excluidaPor": "regra de 11/12/2026: urgência só nas Notificações"
   },
   {
    "id": "pen-mwzlh6ynezlp",
    "creator": "",
    "criadoEm": "2026-11-27T23:10:35.135Z",
-   "_rev": 1,
-   "atualizadoEm": "2026-11-27T23:10:35.135Z",
+   "_rev": 2,
+   "atualizadoEm": "2026-12-11T18:15:59.487Z",
    "atualizadoPor": "",
    "origem": "urgencia",
    "origemChave": "urg:50119725920244036000",
@@ -3771,14 +4089,16 @@
    "dueDate": "",
    "numero": "5011972-59.2024.4.03.6000",
    "sessao": "",
-   "stage": "todo"
+   "stage": "todo",
+   "excluida": true,
+   "excluidaPor": "regra de 11/12/2026: urgência só nas Notificações"
   },
   {
    "id": "pen-mwzlh6ynhltm",
    "creator": "",
    "criadoEm": "2026-11-27T23:10:35.135Z",
-   "_rev": 1,
-   "atualizadoEm": "2026-11-27T23:10:35.135Z",
+   "_rev": 2,
+   "atualizadoEm": "2026-12-11T18:15:59.487Z",
    "atualizadoPor": "",
    "origem": "urgencia",
    "origemChave": "urg:53130845020264039999",
@@ -3789,14 +4109,16 @@
    "dueDate": "",
    "numero": "5313084-50.2026.4.03.9999",
    "sessao": "",
-   "stage": "todo"
+   "stage": "todo",
+   "excluida": true,
+   "excluidaPor": "regra de 11/12/2026: urgência só nas Notificações"
   },
   {
    "id": "pen-mwzlh6yndztk",
    "creator": "",
    "criadoEm": "2026-11-27T23:10:35.135Z",
-   "_rev": 1,
-   "atualizadoEm": "2026-11-27T23:10:35.135Z",
+   "_rev": 2,
+   "atualizadoEm": "2026-12-11T18:15:59.487Z",
    "atualizadoPor": "",
    "origem": "urgencia",
    "origemChave": "urg:54827427220264039999",
@@ -3807,14 +4129,16 @@
    "dueDate": "",
    "numero": "5482742-72.2026.4.03.9999",
    "sessao": "",
-   "stage": "todo"
+   "stage": "todo",
+   "excluida": true,
+   "excluidaPor": "regra de 11/12/2026: urgência só nas Notificações"
   },
   {
    "id": "pen-mwzlh6ynlh8t",
    "creator": "",
    "criadoEm": "2026-11-27T23:10:35.135Z",
-   "_rev": 1,
-   "atualizadoEm": "2026-11-27T23:10:35.135Z",
+   "_rev": 2,
+   "atualizadoEm": "2026-12-11T18:15:59.487Z",
    "atualizadoPor": "",
    "origem": "urgencia",
    "origemChave": "urg:54839222620264039999",
@@ -3825,14 +4149,16 @@
    "dueDate": "",
    "numero": "5483922-26.2026.4.03.9999",
    "sessao": "",
-   "stage": "todo"
+   "stage": "todo",
+   "excluida": true,
+   "excluidaPor": "regra de 11/12/2026: urgência só nas Notificações"
   },
   {
    "id": "pen-mwzlh6ynyn2a",
    "creator": "",
    "criadoEm": "2026-11-27T23:10:35.135Z",
-   "_rev": 1,
-   "atualizadoEm": "2026-11-27T23:10:35.135Z",
+   "_rev": 2,
+   "atualizadoEm": "2026-12-11T18:15:59.487Z",
    "atualizadoPor": "",
    "origem": "urgencia",
    "origemChave": "urg:54889559420264039999",
@@ -3843,14 +4169,16 @@
    "dueDate": "",
    "numero": "5488955-94.2026.4.03.9999",
    "sessao": "",
-   "stage": "todo"
+   "stage": "todo",
+   "excluida": true,
+   "excluidaPor": "regra de 11/12/2026: urgência só nas Notificações"
   },
   {
    "id": "pen-mwzlh6yn7lly",
    "creator": "",
    "criadoEm": "2026-11-27T23:10:35.135Z",
-   "_rev": 1,
-   "atualizadoEm": "2026-11-27T23:10:35.135Z",
+   "_rev": 2,
+   "atualizadoEm": "2026-12-11T18:15:59.487Z",
    "atualizadoPor": "",
    "origem": "urgencia",
    "origemChave": "urg:54907426120264039999",
@@ -3861,14 +4189,16 @@
    "dueDate": "",
    "numero": "5490742-61.2026.4.03.9999",
    "sessao": "",
-   "stage": "todo"
+   "stage": "todo",
+   "excluida": true,
+   "excluidaPor": "regra de 11/12/2026: urgência só nas Notificações"
   },
   {
    "id": "pen-mwzlh6yncccj",
    "creator": "",
    "criadoEm": "2026-11-27T23:10:35.135Z",
-   "_rev": 1,
-   "atualizadoEm": "2026-11-27T23:10:35.135Z",
+   "_rev": 2,
+   "atualizadoEm": "2026-12-11T18:15:59.487Z",
    "atualizadoPor": "",
    "origem": "urgencia",
    "origemChave": "urg:54918372920264039999",
@@ -3879,14 +4209,16 @@
    "dueDate": "",
    "numero": "5491837-29.2026.4.03.9999",
    "sessao": "",
-   "stage": "todo"
+   "stage": "todo",
+   "excluida": true,
+   "excluidaPor": "regra de 11/12/2026: urgência só nas Notificações"
   },
   {
    "id": "pen-mwzlh6yn1lvh",
    "creator": "",
    "criadoEm": "2026-11-27T23:10:35.135Z",
-   "_rev": 1,
-   "atualizadoEm": "2026-11-27T23:10:35.135Z",
+   "_rev": 2,
+   "atualizadoEm": "2026-12-11T18:15:59.487Z",
    "atualizadoPor": "",
    "origem": "urgencia",
    "origemChave": "urg:54827392020264039999",
@@ -3897,14 +4229,16 @@
    "dueDate": "",
    "numero": "5482739-20.2026.4.03.9999",
    "sessao": "",
-   "stage": "todo"
+   "stage": "todo",
+   "excluida": true,
+   "excluidaPor": "regra de 11/12/2026: urgência só nas Notificações"
   },
   {
    "id": "pen-mwzlh6yntq8q",
    "creator": "",
    "criadoEm": "2026-11-27T23:10:35.135Z",
-   "_rev": 1,
-   "atualizadoEm": "2026-11-27T23:10:35.135Z",
+   "_rev": 2,
+   "atualizadoEm": "2026-12-11T18:15:59.487Z",
    "atualizadoPor": "",
    "origem": "urgencia",
    "origemChave": "urg:54918502820264039999",
@@ -3915,8 +4249,10 @@
    "dueDate": "",
    "numero": "5491850-28.2026.4.03.9999",
    "sessao": "",
-   "stage": "todo"
+   "stage": "todo",
+   "excluida": true,
+   "excluidaPor": "regra de 11/12/2026: urgência só nas Notificações"
   }
  ],
- "atualizadoEm": "2026-12-01T15:29:32.800Z"
+ "atualizadoEm": "2026-12-11T18:15:59.487Z"
 }
