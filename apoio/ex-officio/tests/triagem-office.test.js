@@ -80,7 +80,7 @@ test('0.82 · Caput dentro do Ex Officio, só do gestor, com as páginas como su
   assert.match(h, /if\(v==='caput'&&!U\.gestor\)/);
   /* o item do menu abre o Caput (a antiga Chefia, renomeada); Pautas, Coordenação e Comunicação são as subabas (a Triagem é a 03 Triagem) */
   const nav = h.match(/<nav class="sub-ex cap-sub" id="cap-sub"[^>]*>([\s\S]*?)<\/nav>/)[1];
-  assert.deepEqual([...nav.matchAll(/data-cap="(\w+)"/g)].map(m => m[1]), ['pautamento', 'coordenacao', 'comunicacao']);
+  assert.deepEqual([...nav.matchAll(/data-cap="(\w+)"/g)].map(m => m[1]), ['acervo', 'pautamento', 'coordenacao', 'comunicacao']);
   assert.match(h, /var CAPT=\{chefia:'Caput',/); assert.match(h, /function capHash\(m\)\{return '#caput'\+/);
   assert.match(h, /'\/caput\/'\+sub\+'\?embed=1'/);
   assert.match(h, /e\.data\.tipo!=='caput-aba'/);
@@ -97,7 +97,7 @@ test('0.82 · Caput dentro do Ex Officio, só do gestor, com as páginas como su
 test('Triagem do menu abre a página Triagem; Acervo, Seleção prévia e Monocráticas são as subabas; sem barra abaixo do menu', () => {
   const h = ler('apoio/ex-officio/index.html'), c = ler('cognitio/index.html');
   const nav = h.match(/<nav class="sub-ex tri-sub" id="tri-sub"[^>]*>([\s\S]*?)<\/nav>/)[1];
-  assert.deepEqual([...nav.matchAll(/data-tri="(\w+)"/g)].map(m => m[1]), ['acervo', 'selecao', 'mono']);
+  assert.deepEqual([...nav.matchAll(/data-tri="(\w+)"/g)].map(m => m[1]), ['selecao', 'mono']);
   assert.match(h, /function triAbrirIframe\(sub\)\{var fr=\$\('#tri-fr'\);if\(!fr\)return;fr\.hidden=false;[^]*?sub=sub\|\|'triagem';/);
   assert.ok(!h.includes('class="tri-h"'), 'sem a linha "03 / Triagem" acima do conteúdo');
   assert.match(h, /#tri-fr\{display:block;width:100%;height:calc\(100vh - 66px\);min-height:560px;border:0;background:transparent\}/);
@@ -143,7 +143,7 @@ test('0.82 · triagem unificada: a do Caput leva à 03 Triagem do Ex Officio; fi
 test('0.82 · página Triagem com a Visão geral da triagem do Caput no alto (funil e seleções prévias), recolhível', () => {
   const c = ler('cognitio/index.html');
   assert.match(c, /function cogVgTopo\(\)/);
-  assert.match(c, /return \(k==='triagem'\?cogVgTopo\(\):''\)\+/);
+  assert.match(c, /return \(k==='triagem'\?cogVgTopo\(\)\+/);
   assert.match(c, /selecoesPrevias\(prC,prM\)/); assert.match(c, /LS\.set\('cog_vg'/);
 });
 
@@ -227,4 +227,14 @@ test('0.82 · o # do endereço troca a página (voltar/avançar, link colado), s
   const h = ler('apoio/ex-officio/index.html');
   assert.match(h, /function rotaHash\(\)\{return /); assert.match(h, /vista\(rotaHash\(\)\)/);
   assert.match(h, /if\(!U\.eu\|\|!\/\^#\(cmt\|triagem\|caput\|pauta\|controle\|urgencias/);
+});
+
+test('0.82 · Acervo no Caput (só gestor, #caput:acervo); Triagem só com o que é dela; totais da Visão geral filtram a própria lista', () => {
+  const h = ler('apoio/ex-officio/index.html'), c = ler('cognitio/index.html');
+  assert.match(h, /if\(v==='caput'&&capSub==='acervo'\)\{/); assert.match(h, /triAbrir\('acervo'\)/);
+  assert.match(h, /if\(triSub==='acervo'\)\{if\(U\.gestor\)return vista\('caput:acervo'\);triSub='';\}/);
+  assert.match(h, /function enderecoTri\(x\)\{return x==='acervo'\?'#caput:acervo'/);
+  assert.match(c, /if\(next==='acervo'&&!\(COG_SESSAO&&COG_SESSAO\.gestor\)\)next='triagem';/);
+  assert.match(c, /if\(COG==='triagem'&&TRI_CONJ&&!TRI_CONJ\.ids\.has\(o\.d\)\)return false;/);
+  assert.match(c, /Filtrado pela Visão geral/);
 });
