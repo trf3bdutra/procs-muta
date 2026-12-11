@@ -59,3 +59,14 @@ test('0.81 · subabas sob o menu e Urgências como 01 do Monitoramento', () => {
   assert.match(h, /<p class="ctl-k">01 \/ Atender as urgências<\/p>/);
   assert.match(ler('cognitio/index.html'), /html\.cog-embed #modulos \.cn-b/);
 });
+
+test('Triagem do menu abre a página Triagem; Acervo, Seleção prévia e Monocráticas são as subabas; sem barra abaixo do menu', () => {
+  const h = ler('apoio/ex-officio/index.html'), c = ler('cognitio/index.html');
+  const nav = h.match(/<nav class="sub-ex tri-sub" id="tri-sub"[^>]*>([\s\S]*?)<\/nav>/)[1];
+  assert.deepEqual([...nav.matchAll(/data-tri="(\w+)"/g)].map(m => m[1]), ['acervo', 'selecao', 'mono']);
+  assert.match(h, /function triAbrir\(sub\)\{var fr=\$\('#tri-fr'\);if\(!fr\)return;sub=sub\|\|'triagem';/);
+  assert.ok(!h.includes('class="tri-h"'), 'sem a linha "03 / Triagem" acima do conteúdo');
+  assert.match(h, /#tri-fr\{display:block;width:100%;height:calc\(100vh - 66px\);min-height:560px;border:0;background:transparent\}/);
+  assert.match(c, /html\.cog-embed #top\{position:absolute!important;/, 'no Ex Officio as ferramentas do Cognitio ficam soltas, sem barra');
+  assert.match(c, /html\.cog-embed #top::before\{display:none!important\}/);
+});
