@@ -4777,7 +4777,7 @@ document.addEventListener('change',function(e){var t=e.target;if(!t||!t.closest|
 document.addEventListener('input',function(e){var t=e.target;if(!t||!t.matches||!t.matches('#prq .pmn2 [data-c="titulo"]'))return;var n=t.closest('.pm-card,.pm-caso').querySelector('.pm-tn');if(n)n.textContent=t.value.length+'/90';});
 document.addEventListener('input',function(e){var t=e.target;if(!t||!t.matches||!t.matches('#prq .pmn2 .pm-ft textarea'))return;var s2=t.closest('.pm-ft').querySelector('summary small');if(s2)s2.textContent=t.value.trim()?'preenchido':'vazio';});
 /* 0.82 · como a HERO: Acompanhamento · Caso · Triagem (admissibilidade) · Produção (julgamento) */
-var PRT_ABAS=[['Caso',/Caracteriza|Processo e origem|Recursos/],['Triagem',/Regularidade/],['Produção',/Julgamento/]];
+var PRT_ABAS=[['Caso',/Caracteriza|Processo e origem|Recursos/],['Triagem',/Regularidade/],['Julgamento',/Julgamento/]];
 var PRT_ABAS_MONO=[['Produção',null],['Ato e fundamento',/Ato e fundamento/]];
 /* Pauta e Monocráticas: o painel lateral é o prontuário do próprio Office (não embute a HERO); o Prontuário Universal abre pelo botão Ficha (fichaDialogo) */
 function prontLateral(){var r=prontLateralLegado();prtMini();return r;}

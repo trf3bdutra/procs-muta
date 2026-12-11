@@ -1985,7 +1985,8 @@ function hpAtivo(){try{return localStorage.getItem('hero-painel')!=='v53';}catch
 /* 0.82.2: Triagem reúne caso e admissibilidade; Produção é o julgamento; o Gerador fica no Corretor (hpCorretor) */
 /* 0.82.4: sem a aba Autos — o inteiro teor é lido e gravado sozinho; na Triagem fica só o cartão com a situação (hpAutosCard) */
 /* 0.82.14: Caso é a 2ª aba, separada da Triagem — caracterização, processo e origem, recursos e os precedentes relacionados com a consulta ao Compendium */
-var HP_ABAS=[['aco','Acompanhamento'],['caso','Caso'],['tri','Triagem'],['pro','Produção']],HP_PARTES={tri:['enc','adm'],pro:['jul']};
+/* 0.83.5: a aba do julgamento se chama Julgamento (a Produção é a aba da barra, antes Corretor) */
+var HP_ABAS=[['aco','Acompanhamento'],['caso','Caso'],['tri','Triagem'],['pro','Julgamento']],HP_PARTES={tri:['enc','adm'],pro:['jul']};
 function hpTipo(){var t=N(S(V('triagem','Tipo de Julgamento'))||S(V('triagem','Padrão - Espécie')));
   return /embargos de declar/.test(t)?'ed':/agravo interno/.test(t)?'agint':/retrata/.test(t)?'jr':/agravo de instrumento/.test(t)?'ai':/remessa/.test(t)?'rn':'';}
 function hpRemessa(){return hpTipo()==='rn'||/remessa/i.test(classeAutuacao()||'')||!!S(V('triagem','Reexame - Cabimento'));}
@@ -2215,8 +2216,8 @@ function hpFicha(){if(!G.hpFicha)return '';var A=((G.F&&G.F.abas)||[]).map(funct
 /* 0.82.2 · Gerador no Corretor: barra Corretor | Gerador no alto da aba (panel-min); o Gerador pinta em #ger-app ali dentro.
    Só no painel no padrão da Pauta; no desenho anterior o Gerador segue no prontuário. */
 function hpCorretor(modo){var p=$('panel-min');if(!p||!hpAtivo())return;var w=p.querySelector('.wrap')||p,simples=window.MutaPerfil&&MutaPerfil.simples&&MutaPerfil.simples();
-  var bar=$('cor-modos');if(!bar){bar=document.createElement('div');bar.id='cor-modos';bar.className='hp-cor seg';bar.setAttribute('role','tablist');bar.setAttribute('aria-label','Corretor ou Gerador');
-    bar.innerHTML='<button type="button" role="tab" data-cor-modo="cor">Corretor</button><button type="button" role="tab" data-cor-modo="ger">Gerador</button>';
+  var bar=$('cor-modos');if(!bar){bar=document.createElement('div');bar.id='cor-modos';bar.className='hp-cor seg';bar.setAttribute('role','tablist');bar.setAttribute('aria-label','Revisão ou Gerador');
+    bar.innerHTML='<button type="button" role="tab" data-cor-modo="cor">Revisão</button><button type="button" role="tab" data-cor-modo="ger">Gerador</button>';
     var head=w.querySelector('.hero-v53-page-head');if(head)head.after(bar);else w.prepend(bar);}
   /* mesmo invólucro do Gerador no prontuário (#hero-ger-dock), para valer o desenho dele */
   var dk=$('hero-ger-dock');if(!dk||!p.contains(dk)){dk=document.createElement('section');dk.id='hero-ger-dock';dk.className='hero-ger-dock hero-ger-page hp-ger';dk.setAttribute('aria-label','Gerador');dk.innerHTML='<div class="hero-ger-dock-body gbody"><div class="hero-ger-dock-content" id="ger-app"></div></div>';bar.after(dk);}

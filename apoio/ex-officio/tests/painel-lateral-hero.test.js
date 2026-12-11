@@ -4,7 +4,7 @@
 const { test } = require('node:test'), assert = require('node:assert/strict'), fs = require('node:fs'), path = require('node:path');
 const h = fs.readFileSync(path.resolve(__dirname, '../index.html'), 'utf8');
 test('abas e rodapé das notas', () => {
-  assert.match(h, /var PRT_ABAS=\[\['Caso',[^\]]*\],\['Triagem',\/Regularidade\/\],\['Produção',\/Julgamento\/\]\];/);
+  assert.match(h, /var PRT_ABAS=\[\['Caso',[^\]]*\],\['Triagem',\/Regularidade\/\],\['Julgamento',\/Julgamento\/\]\];/);
   assert.match(h, /function pm2Rod\(it\)\{/);
   assert.match(h, /bl\('detalhamento','Detalhamento do caso'[\s\S]*bl\('sintese','Síntese fática'[\s\S]*bl\('sinteseProc','Síntese processual'[\s\S]*notasBloco\(it\)/);
   assert.match(h, /pill\('corretor','Correção'\)\+'<\/div>'\+pm2Rod\(it\)/);

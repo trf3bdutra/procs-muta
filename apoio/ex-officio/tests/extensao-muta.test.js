@@ -604,7 +604,7 @@ test('extensão 0.43: Gerador só com relatório e ementa (dispositivo, acórdã
   const g = read('extensao/gerador.js');
   assert.match(g, /var PECAS = \{ rel: true, em: true, disp: false, ac: false, pr: false \};/);
   assert.match(g, /\(PECAS\.disp \? bloco\('disp'/); assert.match(g, /\(PECAS\.ac \? bloco\('ac'/); assert.match(g, /\(PECAS\.pr \? bloco\('pr'/);
-  assert.match(read('extensao/painel.html'), /<b>Corretor /); const gab = read('extensao/gabinete.js'); assert.match(gab, /gerDock\.id='hero-ger-dock'/); assert.match(gab, /gerHost\.id='ger-app'/); assert.match(gab, /\['tri','pro'\]\.indexOf\(G\.rot\)<0\)return/); /* filtros dos roteiros só em Triagem e Produção */
+  assert.match(read('extensao/painel.html'), /<b>Produção /); const gab = read('extensao/gabinete.js'); assert.match(gab, /gerDock\.id='hero-ger-dock'/); assert.match(gab, /gerHost\.id='ger-app'/); assert.match(gab, /\['tri','pro'\]\.indexOf\(G\.rot\)<0\)return/); /* filtros dos roteiros só em Triagem e Produção */
   assert.doesNotMatch(read('extensao/comparar.js'), />Localizar no Collectio<|>Mandar ao Collectio</, 'sem os botões do Collectio no texto do editor');
 });
 
@@ -622,7 +622,7 @@ test('extensão 0.45: Comparar só com modelos, precedentes, texto colado e 28,8
   /* 0.78: a minuta-matriz parágrafo a parágrafo saiu da Conformidade (falsos erros); fica o atalho para os precedentes */
   assert.match(read('extensao/conformidade.js'), /window\.MutaComparar\.abrirPrecedentes\(\)/);
   assert.doesNotMatch(h, /data-mm="lote"|id="panel-lote"|id="lote-app"/);
-  assert.match(h, /hero-v53-page-title">Corretor</);
+  assert.match(h, /hero-v53-page-title">Produção</);
   assert.match(h, /id="cmp-app"/); assert.match(c,/hero-v53-review-actions/);
   assert.match(h, /id="min-conf"/); assert.doesNotMatch(h,/data-mm="(?:cmp|conf)"/);
   assert.match(g, /m === 'ger' \|\| m === 'conf' \|\| m === 'dir' \? m : 'cmp'/);

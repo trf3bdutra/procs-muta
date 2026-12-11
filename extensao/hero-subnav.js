@@ -7,9 +7,8 @@
   var specs=[
     ['panel-pront','.hero-v53-tabs','Prontuário'],
     ['panel-pauta','.gx-modos','Pauta'],
-    /* 0.82.2: com o Gerador no Corretor, o cabeçalho mostra Corretor | Gerador; Textos | Comparação ficam dentro da página */
-    ['panel-min','#cor-modos','Corretor',function(){var b=document.getElementById('cor-modos');return !!b&&!b.hidden;}],
-    ['panel-min','.hero-review-view-tabs','Corretor',function(){return !(window.MutaPerfil&&MutaPerfil.simples());}],
+    /* 0.83.5: a Produção (antes Corretor) mostra Revisão | Gerador; a comparação abre pelo botão "Comparar textos" (sem aba própria) */
+    ['panel-min','#cor-modos','Produção',function(){var b=document.getElementById('cor-modos');return !!b&&!b.hidden;}],
     ['panel-dil','.gx-modos','Diligências'],
     ['panel-del','.gx-modos','Notificações']
   ],source=null,signature='',queued=false;

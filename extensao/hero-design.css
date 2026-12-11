@@ -1426,4 +1426,6 @@ html[data-tema=escuro] #del-app .hn-i{background:#1e3747}
 .hn-vis .hn-v:focus-visible{outline:2px solid var(--cmt-gold,#a57829);outline-offset:-2px}
 #del-app .hero-gestao-tools{display:flex;align-items:center;gap:6px}
 #del-app .hn-todas{margin:-2px 0 4px;text-align:right;font-size:11px}
+/* 0.83.5 · Produção (antes Corretor): o cabeçalho já mostra Revisão | Gerador, sem título repetido na página */
+html:not([data-hero-simples]) #panel-min .hero-v53-page-head{display:none}
 /* fim do bloco 0.83.4 */

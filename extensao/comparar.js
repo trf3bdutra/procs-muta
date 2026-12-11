@@ -444,7 +444,7 @@ function render() {
       grid.id='hero-review-texts';grid.setAttribute('role','tabpanel');grid.setAttribute('aria-labelledby','hero-review-tab-texts');middle.id='hero-review-compare';middle.setAttribute('role','tabpanel');middle.setAttribute('aria-labelledby','hero-review-tab-compare');
       var tabs=document.createElement('div');tabs.className='seg pmodos hero-review-view-tabs';tabs.setAttribute('role','tablist');tabs.setAttribute('aria-label','Visualização do Corretor');
       [['texts','Textos'],['compare','Comparação']].forEach(function(x){var b=document.createElement('button');b.type='button';b.dataset.reviewView=x[0];b.id='hero-review-tab-'+x[0];b.setAttribute('role','tab');b.setAttribute('aria-controls',x[0]==='texts'?grid.id:middle.id);b.textContent=x[1];tabs.append(b);});
-      middle.append(result);grid.append(ed,divider,ref);work.append(tabs,grid,middle);sincronizarFusao();
+      middle.append(result);grid.append(ed,divider,ref);/* 0.83.5: sem a barra Textos | Comparação — a folha comparativa abre e fecha pelo botão "Comparar textos" / "Voltar aos textos" */work.append(grid,middle);sincronizarFusao();
     }
   }
   aplicarFonte();$('panel-min').scrollTop = y;Array.from(caixa.querySelectorAll('.mn-tx,.hero-v53-ref-text')).forEach(function(e,i){if(scrolls[i]!=null)e.scrollTop=scrolls[i];});var newSheet=caixa.querySelector('.hero-review-fused-content .folha,.hero-review-fused-content .cx-out');if(newSheet)newSheet.scrollTop=sheetScroll;
