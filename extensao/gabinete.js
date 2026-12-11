@@ -2179,6 +2179,8 @@ function hpPrecComp(){var q=S(V('triagem','Assunto detalhado'))||assuntoCNJ(),B=
   return '<div class="hp-comp"><a class="btn solid sm" href="'+esc(B+(q?'#v=ement&q='+encodeURIComponent(q):'#v=ement'))+'" target="_blank" rel="noopener">Consultar no Compendium ↗</a><small>Ementário, modelos e parágrafos do gabinete</small></div>';}
 function hpPrecQtd(){var P=window.MutaPrecedentes;if(!P||!P.qtd)return null;try{return P.qtd(casoPrec());}catch(e){return null;}}
 document.addEventListener('muta:prec',function(){if(hpAtivo()&&caixa&&caixa.querySelector('.hp'))render();});
+/* tipo de julgamento abreviado, como na lista da Pauta (Ap, AI, AgInt, ED, RemNec, JR, 1º julg) */
+function hpTjAbrev(t){return String(t||'').replace(/Primeiro julgamento/gi,'1º julg').replace(/Agravo de instrumento/gi,'AI').replace(/Agravo interno/gi,'AgInt').replace(/Embargos de declara[çc][ãa]o/gi,'ED').replace(/Remessa necess[áa]ria/gi,'RemNec').replace(/Ju[íi]zo de retrata[çc][ãa]o/gi,'JR').replace(/Apela[çc][ãa]o/gi,'Ap');}
 function hpCabeca(){
   var E=hpEtapas(),FASE=E.fase==='tri'?['Para triagem','Em análise','Para destinar']:E.mono?['Para minuta','Para revisão','Para envio','Para assinatura','Assinada']:['Para minuta','Para correção','Para liberação','Liberado'];
   var classe=fonteVal({fonte:['classe_judicial','Classe']}),abrev=(pjeDoProcesso()?window.MutaPje.classe():'')||S(classe).split(/\s*[\/(-]/)[0];
@@ -2191,7 +2193,7 @@ function hpCabeca(){
   var et=E.L.map(function(x,i){var cls=(x.ok?'ok':i===E.n?'at':'')+(x.fixo?' fx':''),t=x.t||(i===E.n?(x.precisa?'Escolher o destino':'Marcar hoje'):i===E.n-1?'Desfazer':x.ok?'Feita':'Depois da etapa anterior');
     return '<button type="button" class="hp-e '+cls+'" data-hp-et="'+i+'" title="'+esc(t)+'">'+(i===E.n?'<em>agora</em>':'')+'<span class="hp-o">'+SV(IC[x.ic],14)+'</span><b>'+esc(x.r)+'</b><small>'+(x.sub?esc(x.sub):x.dt?esc(brD(x.dt).slice(0,5)):'—')+'</small></button>';}).join('<i class="hp-ln"></i>');
   return '<section class="hp-cab"><div class="hp-top"><span class="hp-fase">'+FASE[Math.min(E.n,FASE.length-1)]+'</span>'+(item?'<span class="hp-item">Item '+esc(item)+(ses0?' · '+esc(brD(ses0).slice(0,5)):'')+'</span>':'')+'<span class="sp"></span><button type="button" class="btn line sm hp-fbtn" data-hp-ficha title="Abrir a ficha completa do processo">Ficha</button></div>'+
-    '<div class="hp-card"><div class="hp-l1"><button type="button" class="mono pc-cnj" data-copia="'+esc(G.cnj)+'" title="Copiar o número">'+esc(G.cnj)+'</button>'+(abrev||tj?'<span class="hp-tg2" title="'+esc([classe,tj].filter(Boolean).join(' · '))+'">'+(abrev?'<b>'+esc(abrev)+'</b>':'')+(tj?'<i>'+esc(tj)+'</i>':'')+'</span>':'')+(function(){var q=hpPrecQtd();return q?'<button type="button" class="hp-prc" data-hp-prec title="Precedentes relacionados no Ementário">'+q+' precedente'+(q>1?'s':'')+'</button>':'';})()+(nAl?'<button type="button" class="hp-al" data-hp="aco" title="Ver sinalizações e alertas">'+nAl+' alerta'+(nAl>1?'s':'')+'</button>':'')+'</div>'+
+    '<div class="hp-card"><div class="hp-l1"><button type="button" class="mono pc-cnj" data-copia="'+esc(G.cnj)+'" title="Copiar o número">'+esc(G.cnj)+'</button>'+(abrev||tj?'<span class="hp-tg2" title="'+esc([classe,tj].filter(Boolean).join(' · '))+'">'+(abrev?'<b>'+esc(abrev)+'</b>':'')+(tj?'<i>'+esc(hpTjAbrev(tj))+'</i>':'')+'</span>':'')+(nAl?'<button type="button" class="hp-al" data-hp="aco" title="Ver sinalizações e alertas">'+nAl+' alerta'+(nAl>1?'s':'')+'</button>':'')+'</div>'+
     (tit?'<p class="hp-tit">'+hpSecao()+'<span>'+esc(tit)+'</span></p>':'')+(partes?'<p class="hp-pt">'+SV(IC.pt,12)+'<span>'+esc(partes)+'</span></p>':'')+
     '<div class="hp-et"><div class="hp-eth"><span><i class="hp-eti" aria-hidden="true">'+SV(IC.et,11)+'</i>Etapas</span><small>'+(E.fase==='tri'?'até o destino':E.mono?'monocrática':'colegiado')+'</small></div><div class="hp-steps">'+et+'</div></div>'+
     /* 0.82.6: na triagem ainda não há minuta nem correção; a pílula é a do responsável pela triagem */
@@ -2203,6 +2205,14 @@ function hpAbas(){return '<div class="hp-tabs" role="tablist" aria-label="Partes
     else{var c=hpConta(a[0]);sub=c.ch+'/'+c.n;}
     var nome=a[1];
     return '<button type="button" role="tab" data-hp="'+a[0]+'" aria-selected="'+on+'"><span>'+nome+'</span><small>'+esc(sub||'')+'</small></button>';}).join('')+'</div>';}
+/* 0.82.16: o botão Ficha abre o diálogo padrão da ficha do processo (padrao/ficha-dialogo.js, o mesmo do Ex Officio e do Caput);
+   grava pelo mesmo POST /api/pauta?ficha=1 e o painel relê ao gravar. Sem o módulo, cai na ficha por cima do painel. */
+function hpFichaDialogo(){if(!window.CMTFicha||!CMTFicha.abrir){G.hpFicha=true;render();return;}var c=G.cnj;
+  /* grava antes o que estiver na fila; se não gravar (sem conexão, prévia), a fila segue guardada e a ficha abre assim mesmo */
+  var abre=function(){CMTFicha.abrir(c,{avisar:function(t){try{status(t);}catch(e){}},
+    carregar:function(n){return ses.api('/api/pauta?ficha='+encodeURIComponent(n));},
+    gravar:function(n,campos){return ses.api('/api/pauta?ficha=1',{method:'POST',body:JSON.stringify({cnj:n,campos:campos})});}});};gravarJa().then(abre,abre);}
+document.addEventListener('cmt:ficha-gravada',function(){if(hpAtivo())try{carregar(true);}catch(e){}});
 function hpFicha(){if(!G.hpFicha)return '';var A=((G.F&&G.F.abas)||[]).map(function(a){var g=grupos(a.aba,null,function(){return false;});return g?'<h3 class="hp-fa">'+esc(a.aba)+'</h3>'+g:'';}).join('');
   return '<div class="hp-ficha" role="dialog" aria-label="Ficha completa do processo"><div class="hp-fh"><b>Ficha completa</b><small>tudo o que não cabe no painel; os campos gravam na ficha do processo</small><button type="button" class="btn line sm" data-hp-ficha-x>Fechar</button></div><div class="hp-fb">'+A+'</div></div>';}
 /* 0.82.2 · Gerador no Corretor: barra Corretor | Gerador no alto da aba (panel-min); o Gerador pinta em #ger-app ali dentro.
@@ -2425,7 +2435,7 @@ caixa.addEventListener('click', function (e) {
   if (b.dataset.hpUsa) { marcar(b.dataset.hpUsa, b.dataset.v); agendar(900); render(); return; }
   if (b.dataset.hpUsaTodas) { try { JSON.parse(b.dataset.hpUsaTodas).forEach(function (u) { marcar(u[0], u[1]); }); } catch (e) {} agendar(900); render(); return; }
   if (b.dataset.hp) { G.hp = b.dataset.hp === 'autos' ? 'tri' : b.dataset.hp; G.aba = 'Processo'; render(); var pph = $('panel-pront'); if (pph) pph.scrollTop = 0; return; }
-  if (b.hasAttribute('data-hp-ficha')) { G.hpFicha = true; render(); return; }
+  if (b.hasAttribute('data-hp-ficha')) { hpFichaDialogo(); return; }
   if (b.hasAttribute('data-hp-ficha-x')) { G.hpFicha = false; render(); return; }
   if (b.dataset.copia) { copiar(b.dataset.copia, b); return; }
   if (b.dataset.pecApl != null) { pecaPreencher(b.dataset.pecApl); return; }

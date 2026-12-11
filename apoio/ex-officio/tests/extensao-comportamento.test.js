@@ -240,9 +240,11 @@ test('painel 0.82: padrão da Pauta — abas, sigilo no cartão, gravação na f
     await pg.click('#gab .hp-mais[data-hp-ver="triagem.Recurso relacionado"]');
     await pg.waitForSelector('#gab .hp-body [data-fk="triagem.Recurso relacionado"]', { timeout: 15000 });
     await pg.click('#gab [data-hp-ficha]');
-    await pg.waitForSelector('#gab .hp-ficha .hp-fb', { timeout: 15000 });
-    await pg.click('#gab [data-hp-ficha-x]');
-    await pg.waitForSelector('#gab .hp-ficha', { state: 'detached', timeout: 15000 });
+    /* 0.82.16: o botão Ficha abre o diálogo padrão da ficha do processo (padrao/ficha-dialogo.js) */
+    await pg.waitForSelector('#cmt-fx', { state: 'visible', timeout: 15000 });
+    assert.equal(await pg.$('#gab .hp-ficha'), null);
+    await pg.click('#cmt-fx [data-fx="fechar"] >> nth=0');
+    await pg.waitForSelector('#cmt-fx', { state: 'hidden', timeout: 15000 });
     /* 0.82.4: sem aba Autos; na Triagem só o cartão do inteiro teor (sigiloso: não lê nem grava, sem botão de ler) */
     await pg.click('#gab [data-hp="tri"]');
     await pg.waitForSelector('#gab .hp-autos .hp-au-d.sg', { timeout: 15000 });
