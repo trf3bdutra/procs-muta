@@ -15,7 +15,8 @@ const DIA=864e5, P=s=>new Date(s+'T12:00:00'), F=s=>s.slice(8,10)+'/'+s.slice(5,
 const ls={get(k,d){try{const v=localStorage.getItem(k);return v==null?d:JSON.parse(v)}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
 function montar(el,cal,ex){
   ex=ex||{}; const hoje=ex.hoje||iso(new Date());
-  const st={vista:ls.get('cc_vista2','ambos'),semRef:null,foco:null,passo:ls.get('cc_passo','mes'),alx:false,dia:null,tl:ls.get('cc_tl',false),off:ls.get('cc_off',[]),min:ls.get('cc_min',false),lado:ls.get(ex.sessoesLateral?'cc_lado_mural':'cc_lado','hoje'),ini:null,mes:null};
+  const st={vista:ls.get('cc_vista2','ambos'),semRef:null,foco:null,passo:ls.get('cc_passo','mes'),alx:false,dia:null,tl:ls.get('cc_tl',false),off:ls.get('cc_off',[]),min:ls.get('cc_min',false),lado:ls.get(ex.sessoesLateral?'cc_lado_mural':'cc_lado','hoje'),ini:null,mes:null,semAb:ls.get('cc_semab',false)};
+  let semEv='',semEvN=0;
   const ses=cal.sessoes.map((s,i)=>({...s,corFixa:s.cor||'',cor:s.cor||CORES[i%CORES.length]}))
     .filter(s=>s.date>=iso(new Date(P(hoje)-45*DIA)));
   ses.forEach((s,i)=>s.cor=s.corFixa||(s.date<hoje?'#8a98a3':CORES[i%CORES.length]));
@@ -111,8 +112,8 @@ function montar(el,cal,ex){
       /* o cartão fica numa coluna só (a última do mês); as outras sobras continuam vazias */
       if(fim>0) h+='<div class="cc-c cc-o"></div>'.repeat(fim-1)+`<div class="cc-c cc-canto fim">${ex.canto}</div>`;
       else if(pad>0) h=h.replace('<div class="cc-c cc-o"></div>',`<div class="cc-c cc-canto ini">${ex.canto}</div>`);}
-    const leg=ex.chips?`<div class="cc-leg">${vis.filter(s=>s.date>=hoje).map(s=>`<span><i style="background:${s.cor}"></i>Sessão ${F(s.date)}</span>`).join('')}<span><i class="o"></i>marco a cumprir</span><span><i class="r"></i>seu prazo</span><span><i class="h"></i>feriado</span></div>`:'';
-    return `<div class="cc-g">${h}</div>${leg}`;
+    const leg=legHtml(vis);
+    return `<div class="cc-g">${h}</div>${ex.semanaNaGrade?'':leg}`;
   }
   /* ex.semanaRecolhida: com o calendário recolhido, fica uma faixa com a semana atual (seg a sex), linhas e marcos das sessões */
   function faixaSemana(vis){
@@ -127,6 +128,17 @@ function montar(el,cal,ex){
         lanes+=`<div class="cc-lane">${l}${dot}</div>`;});
       h+=`<div class="cc-c${fer[d]?' cc-fe':''}${d===hoje?' cc-hoje':''}" data-d="${d}"><span class="cc-n"><b>${P(d).getDate()}</b>${fer[d]?` <small title="${fer[d]}">${fer[d]}</small>`:''}</span>${lanes}${doDia(d,'evento').map(x=>`<div class="cc-evt" style="--c:${x.s.cor}">${x.hora?x.hora+' ':''}${x.o}</div>`).join('')}</div>`; });
     return `<div class="cc-mini"><div class="cc-g">${h}</div></div>`;
+  }
+  function legHtml(vis){return ex.chips?`<div class="cc-leg">${vis.filter(s=>s.date>=hoje).map(s=>`<span><i style="background:${s.cor}"></i>Sessão ${F(s.date)}</span>`).join('')}<span><i class="o"></i>marco a cumprir</span><span><i class="r"></i>seu prazo</span><span><i class="h"></i>feriado</span></div>`:'';}
+  /* ex.semanaNaGrade: a semana sai do painel "Hoje" e vira uma faixa recolhível colada à legenda, sob o calendário (Ex Officio) */
+  function semanaBanda(vis){
+    const r0=P(st.semRef||st.dia||hoje), ref=r0.getDay()%6?r0:new Date(+r0+(r0.getDay()===6?2:1)*DIA), seg=new Date(+ref-((ref.getDay()+6)%7)*DIA);
+    const dias=[...Array(5)].map((_,i)=>iso(new Date(+seg+i*DIA))), fer=Object.fromEntries(ex.feriados||[]);
+    let nM=0,nF=0;const hj=[];
+    dias.forEach(d=>{const it=[];vis.forEach(sx=>marcos(sx).forEach(m=>{if(m.d===d){nM++;it.push(m.n+' · '+F(sx.date));}}));doDia(d,'evento').forEach(x=>{nM++;it.push(x.o);});if(fer[d]){nF++;it.unshift(fer[d]);}if(d===hoje)hj.push(...it);});
+    const res=[nM?nM+(nM===1?' marco':' marcos'):'sem marcos',nF?nF+(nF===1?' feriado':' feriados'):'',hj.length?'hoje: '+hj.join(' · '):'',semEvN?semEvN+(semEvN===1?' outro evento no dia':' outros eventos no dia'):''].filter(Boolean).join(' · ');
+    const tt=`${P(dias[0]).getDate()}${dias[0].slice(5,7)!==dias[4].slice(5,7)?' de '+MESL(dias[0]):''} a ${P(dias[4]).getDate()} de ${MESL(dias[4])}`;
+    return `<div class="cc-semg${st.semAb?' ab':''}">${legHtml(vis)}<div class="cc-semg-bar"><button type="button" class="cc-semg-tg" data-a="semab" aria-expanded="${!!st.semAb}" aria-controls="cc-semg-c" title="${st.semAb?'Recolher a semana':'Expandir a semana'}"><span class="k">Semana</span><b>${tt}</b><em>${res}</em><i class="ti ti-chevron-down ch" aria-hidden="true"></i></button><span class="nav"><button class="cc-ib" data-a="wprev" title="Semana anterior"><i class="ti ti-chevron-left"></i></button><button class="cc-ib" data-a="wnext" title="Próxima semana"><i class="ti ti-chevron-right"></i></button></span></div><div class="cc-semg-c" id="cc-semg-c" role="region" aria-label="Visão da semana"><div>${semanaLista(vis)}${semEv}</div></div></div>`;
   }
   /* ex.semanaLateral: a semana em lista compacta dentro do painel "Hoje", no lugar da faixa sob o calendário */
   function semanaLista(vis){
@@ -238,8 +250,10 @@ function montar(el,cal,ex){
     const muralEsc=v=>String(v==null?'':v).replace(/[&<>"']/g,ch=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
     const muralPrazos=muralDia?doDia(dia,'prazo'):[];
     const muralPrazoHtml=muralPrazos.map(x=>'<div class="cc-td-i cc-mural-prazo"><span><i class="cc-tag" style="background:#a57829">Prazo-limite</i> '+muralEsc((x.hora?x.hora+' · ':'')+(x.quem?x.quem+': ':'')+x.o)+'</span></div>').join('');
-    const muralEventos=muralDia?[...doDia(dia,'evento').map(x=>({tipo:'Evento',o:x.o,hora:x.hora})),...doDia(dia,'data').map(x=>({tipo:'Data institucional',o:x.o,hora:x.hora})),...ausDia(dia).map(x=>({tipo:x.sub||'Ausência',o:x.quem}))]:[];
-    const muralEventosHtml=muralDia?'<section class="cc-mural-events" aria-label="Outros eventos"><h3>Outros eventos</h3>'+(muralEventos.length?muralEventos.map(x=>'<p><small>'+muralEsc(x.tipo)+(x.hora?' · '+muralEsc(x.hora):'')+'</small>'+muralEsc(x.o)+'</p>').join(''):'<small>Nenhum outro evento neste dia.</small>')+'</section>':'';
+    const evDia=ex.semanaNaGrade?!!ex.sessoesLateral:muralDia;
+    const muralEventos=evDia?[...doDia(dia,'evento').map(x=>({tipo:'Evento',o:x.o,hora:x.hora})),...doDia(dia,'data').map(x=>({tipo:'Data institucional',o:x.o,hora:x.hora})),...ausDia(dia).map(x=>({tipo:x.sub||'Ausência',o:x.quem}))]:[];
+    const muralEventosHtml=ex.semanaNaGrade?'':muralDia?'<section class="cc-mural-events" aria-label="Outros eventos"><h3>Outros eventos</h3>'+(muralEventos.length?muralEventos.map(x=>'<p><small>'+muralEsc(x.tipo)+(x.hora?' · '+muralEsc(x.hora):'')+'</small>'+muralEsc(x.o)+'</p>').join(''):'<small>Nenhum outro evento neste dia.</small>')+'</section>':'';
+    semEvN=ex.semanaNaGrade?muralEventos.length:0;semEv=semEvN?'<section class="cc-mural-events" aria-label="Outros eventos"><h3>Outros eventos <small>'+muralEsc(FD(dia,{day:'numeric',month:'long'}))+'</small></h3>'+muralEventos.map(x=>'<p><small>'+muralEsc(x.tipo)+(x.hora?' · '+muralEsc(x.hora):'')+'</small>'+muralEsc(x.o)+'</p>').join('')+'</section>':'';
     const esq=`<div class="cc-sb cc-esq"><div class="cc-sb-t">${dia===hoje?'Hoje':cap0(FD(dia,{weekday:'long'}))}<span class="cc-dd">${FD(dia,{day:'numeric',month:'long'})}</span><small>${dia===hoje&&!ex.alertasNoTopo?'alertas e afazeres':'afazeres do dia'}</small><span class="cc-esq-b"><button class="cc-ib cc-tx" data-a="novo" title="Cadastrar afazer, alerta, evento, prazo-limite, data ou ausência" aria-label="Cadastrar">+</button><button class="cc-ib cc-tx" data-a="lista" title="Gerenciar cadastrados" aria-label="Gerenciar">☰</button></span></div>
       ${dia!==hoje?`<button type="button" class="cc-volta" data-a="hoje" title="Voltar para o dia de hoje">← Voltar para hoje</button>`:''}
       ${dia===hoje&&!ex.alertasNoTopo?alertasHtml():''}${dia===hoje&&ex.hojeHtml?ex.hojeHtml:''}
@@ -327,9 +341,9 @@ function montar(el,cal,ex){
       
       ${st.min&&ex.semanaRecolhida?faixaSemana(ses):''}
       <div class="cc-body">${(()=>{const [e2,d2,refCards]=lateral();const b=st.mes||hoje.slice(0,7),[y,m]=b.split('-').map(Number),n2=iso(new Date(y,m,15)).slice(0,7),ML=x=>cap(new Date(+P(x+'-15')).toLocaleDateString('pt-BR',{month:'long'}));const grade=ex.meses===2&&st.passo==='mes'?`<div class="cc-2m"><div><b class="cc-mt">${ML(b)}</b>${mes(vis,b)}</div><div><b class="cc-mt">${ML(n2)}</b>${mes(vis,n2)}</div></div>`:mes(vis);const abas=`<div class="cc-lado" role="tablist" aria-label="Agenda pessoal"><button role="tab" class="${st.lado==='hoje'||ex.sessoesLateral&&st.lado!=='ses'?'on':''}" data-a="lado-hoje" aria-selected="${st.lado==='hoje'||ex.sessoesLateral&&st.lado!=='ses'}">${ex.sessoesLateral?'Hoje e semana':'Hoje'}</button>${ex.sessoesLateral?'':`<button role="tab" class="${st.lado==='sem'?'on':''}" data-a="lado-sem" aria-selected="${st.lado==='sem'}">Semana</button>`}${ex.sessoesLateral?`<button role="tab" class="${st.lado==='ses'?'on':''}" data-a="lado-ses" aria-selected="${st.lado==='ses'}">Sessões</button>`:''}</div>`;
-      const e3=!ex.semanaLateral?e2:ex.sessoesLateral&&st.lado==='ses'?`<div class="cc-sb cc-esq">${abas}<div class="cc-session-host" role="tabpanel" aria-label="Sessões e marcos">${d2}</div></div>`:ex.sessoesLateral?e2.replace('<div class="cc-sb cc-esq">','<div class="cc-sb cc-esq">'+abas).replace(/<\/div>$/,'<section class="cc-mural-week" aria-label="Visão da semana">'+semanaLista(vis)+'</section></div>'):st.lado==='sem'?`<div class="cc-sb cc-esq">${abas}${semanaLista(vis)}</div>`:e2.replace('<div class="cc-sb cc-esq">','<div class="cc-sb cc-esq">'+abas);
+      const e3=!ex.semanaLateral?e2:ex.sessoesLateral&&st.lado==='ses'?`<div class="cc-sb cc-esq">${abas}<div class="cc-session-host" role="tabpanel" aria-label="Sessões e marcos">${d2}</div></div>`:ex.sessoesLateral?e2.replace('<div class="cc-sb cc-esq">','<div class="cc-sb cc-esq">'+abas).replace(/<\/div>$/,ex.semanaNaGrade?'</div>':'<section class="cc-mural-week" aria-label="Visão da semana">'+semanaLista(vis)+'</section></div>'):st.lado==='sem'?`<div class="cc-sb cc-esq">${abas}${semanaLista(vis)}</div>`:e2.replace('<div class="cc-sb cc-esq">','<div class="cc-sb cc-esq">'+abas);
       const ref=refCards?`<div class="cc-mural-reference-wrap" aria-hidden="true" inert><div class="cc-sb cc-esq cc-mural-reference">${abas}<div class="cc-session-host"><div class="cc-sess-head"><b>Sessões e marcos</b><button type="button" tabindex="-1">Todas as designações</button></div>${refCards}</div></div></div>`:'';
-      return ex.ordemVertical?`<div class="cc-top cc-vertical"><div class="cc-grade">${grade}</div>${e3}${st.lado==='ses'&&ex.sessoesLateral?'':d2}${ref}</div>`:`<div class="cc-top">${e3}<div>${grade}</div>${st.lado==='ses'&&ex.sessoesLateral?'':d2}</div>`})()}${ex.semanaLateral?'':semanaFaixa(vis)}</div>
+      return ex.ordemVertical?`<div class="cc-top cc-vertical"><div class="cc-grade">${grade}</div>${ex.semanaNaGrade?semanaBanda(vis):''}${e3}${st.lado==='ses'&&ex.sessoesLateral?'':d2}${ref}</div>`:`<div class="cc-top">${e3}<div>${grade}</div>${st.lado==='ses'&&ex.sessoesLateral?'':d2}</div>`})()}${ex.semanaLateral?'':semanaFaixa(vis)}</div>
       <div class="cc-lg" hidden>${MK.map(m=>`<span><i class="ti ${m[2]}"></i>${m[1]}</span>`).join('')}<span style="margin-left:auto">cheio = cumprido · pulsando = próximo · vermelho = vencido sem cumprir · tracejado = datas a definir · teclas ← → H A S M</span></div>
       ${ex.alertasNoTopo?`<div class="cc-alertas-fonte" hidden>${alertasHtml()}</div>`:''}<div class="cc-tip" hidden></div>${dialogo()}</div>`;
     t=el.querySelector('.cc-tip'); ajustaForm(); const f1=el.querySelector('form.cc-dl [name=titulo]'); if(f1&&!f1.value) f1.focus();
@@ -337,6 +351,7 @@ function montar(el,cal,ex){
   el.addEventListener('click',e=>{
     const a=e.target.closest('[data-a]'), sc=e.target.closest('[data-ses]'), m=e.target.closest('.cc-m,.cc-chip'), go=e.target.closest('[data-go]');
     if(a){const k=a.dataset.a;
+      if(k==='semab'){st.semAb=!st.semAb;ls.set('cc_semab',st.semAb);const bd=a.closest('.cc-semg');if(bd){bd.classList.toggle('ab',st.semAb);a.setAttribute('aria-expanded',String(st.semAb));a.title=st.semAb?'Recolher a semana':'Expandir a semana';}if(ex.aoSemana)ex.aoSemana(st.semAb);return;}
       if(k==='alx'){st.alx=!st.alx;}
       else if(k==='novo'){st.dlg={modo:'form',it:{tipo:'afazer',freq:'unica'}};}
       else if(k==='lista'){st.dlg={modo:'lista'};}
