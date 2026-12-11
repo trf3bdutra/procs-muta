@@ -6,7 +6,7 @@
   "arquivo": "acervo/fonte.json",
   "chave": "processo"
  },
- "atualizado_em": "2026-12-11T22:54:10.068Z",
+ "atualizado_em": "2026-12-11T22:54:19.846Z",
  "registros": [
   {
    "processo": "0000011-75.2025.4.03.6000",
@@ -131289,7 +131289,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-27T02:48:31.906Z",
+    "atualizado_em": "2026-12-11T22:54:19.846Z",
     "Autos - Inteiro teor": "Lacunas em peças secundárias",
     "Autos - Peças essenciais sem texto": "",
     "Autos - Extraído em": "2026-11-26",
@@ -131337,7 +131337,7 @@
     "Etiquetas": "",
     "Alegações": "",
     "O que falta sanar": "[VALIDAR] apelantes de cada recurso (IDs 401803620, 401803624, 401803629)\n[PRONTIDÃO] intimação do FNDE e da CAIXA para contrarrazões à apelação da União ID 401803629 (despacho ID 414541399, 25/11/2026) — prazo em curso",
-    "Intercorrências": "",
+    "Intercorrências": "Retirado de pauta, conforme o Controle de Pauta",
     "Síntese Processual": "",
     "Especificidades": "",
     "Status da triagem": "Triado"
@@ -131345,7 +131345,7 @@
    "producao": {
     "Destino": "Sessão",
     "SERVIDOR": "Victor",
-    "MINUTADO": "",
+    "MINUTADO": "2026-12-07",
     "Refinado": "",
     "CORRETOR": "Vanilda",
     "CORRIGIDO": "",
