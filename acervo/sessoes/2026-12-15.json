@@ -3,7 +3,7 @@
  "versao": 1,
  "nome": "15/12/2026",
  "date": "2026-12-15",
- "atualizadoEm": "2026-12-11T23:48:13.037Z",
+ "atualizadoEm": "2026-12-11T23:48:22.625Z",
  "itens": [
   {
    "cnj": "5007018-67.2024.4.03.6000",
@@ -3471,7 +3471,7 @@
    "julgamento": "",
    "resultado": "",
    "dataMinuta": "2026-11-30",
-   "dataCorrecao": "",
+   "dataCorrecao": "2026-12-11",
    "dataLiberacao": "",
    "obs": "Provimento",
    "ctl": {
@@ -3505,11 +3505,11 @@
      "item": 67,
      "autos": 0
     },
-    "editadoPor": "Planilha Google",
+    "editadoPor": "Bruno",
     "mpf": "Sem hipótese",
     "parecer": "Com parecer",
     "prelim": "Sem preliminares",
-    "editadoEm": "2026-12-01T05:15:47.880Z",
+    "editadoEm": "2026-12-11T23:48:22.625Z",
     "historicoDesignacoes": [
      {
       "em": "2026-12-01T05:15:47.880Z",
