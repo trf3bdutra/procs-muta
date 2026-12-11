@@ -3,7 +3,7 @@
  "versao": 1,
  "nome": "15/12/2026",
  "date": "2026-12-15",
- "atualizadoEm": "2026-12-11T22:49:09.719Z",
+ "atualizadoEm": "2026-12-11T22:49:31.397Z",
  "itens": [
   {
    "cnj": "5007018-67.2024.4.03.6000",
@@ -1404,13 +1404,13 @@
    "criterioCorrecao": "mesa de designação",
    "julgamento": "",
    "resultado": "",
-   "dataMinuta": "",
+   "dataMinuta": "2026-12-11",
    "dataCorrecao": "",
    "dataLiberacao": "",
    "obs": "",
    "ctl": {
     "editadoPor": "Bruno",
-    "editadoEm": "2026-11-23T21:05:01.036Z",
+    "editadoEm": "2026-12-11T22:49:31.397Z",
     "historicoDesignacoes": [
      {
       "em": "2026-11-23T21:05:01.036Z",
