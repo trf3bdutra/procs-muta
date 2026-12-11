@@ -41,3 +41,12 @@ test('ficha: monocrática ganha o prazo de 30 dias em qualquer porta', () => {
   assert.match(reg, /^\d{4}-\d{2}-\d{2}$/);
   assert.equal((new Date(pz) - new Date(reg)) / 864e5, 30);
 });
+
+test('0.81 · Monocráticas como subaba do Monitoramento, com balão; uma subaba por pauta ativa; Triagem sem o login do Cognitio', () => {
+  const h = ler('apoio/ex-officio/index.html'), c = ler('cognitio/index.html');
+  assert.doesNotMatch(h, /<a href="#mono" data-vw="mono">/);
+  assert.match(h, /id="c-mono"/); assert.match(h, /function monoBalao\(/);
+  assert.match(h, /<nav class="sub-ex mon-sub" id="mon-sub"/);
+  assert.match(h, /<nav class="sub-ex ses-tabs" id="ses-tabs"/); assert.match(h, /function sesTabs\(/);
+  assert.match(c, /html\.cog-embed \.amicus-brand,html\.cog-embed \.amicus-actions,html\.cog-embed #cog-chip/);
+});
