@@ -16,6 +16,12 @@ FIM = '</style><!-- /cog-tema-escuro -->'
 PALETA = (':root[data-theme=dark]{--bg:#0a1821;--p:#10222e;--w:#132835;--tx:#ebeff1;--m:#a7b3b9;--m2:#c5d2d8;--b:#2c4a5c;--b2:#3b5d71;'
           '--l:#1e3747;--l2:#16303e;--v:#e8eef0;--v2:#7cc6b0;--vb:#2c6a62;--g:#e6c27a;--g2:#e6c27a;--g3:#e6c27a;--ok:#7fcfa3;--ok2:#6eba8a;'
           '--az:#8fb7e3;--az2:#76bae6;--r:#f2a397;--r2:#6b3a33;--cz:#7f8f96;--t:#7cc6b0;--mut:#a7b3b9;--lin:#1e3747;--sup:#132835}')
+# ajustes que o CSS não alcança: controles sem fundo próprio (cor padrão do navegador), cores postas pelo JavaScript no atributo style
+EXTRA = ('html[data-theme=dark] :is(button,input,select,textarea){color-scheme:dark}'
+         'html[data-theme=dark] .cog-xls-icon{background:var(--w);color:var(--tx);border-color:var(--b)}'
+         'html[data-theme=dark] .mp-ob{background:var(--l2)!important}html[data-theme=dark] .mp-ob em{filter:invert(.8) hue-rotate(180deg)}'
+         'html[data-theme=dark] [style*="background:#e3ecf2"]{background:color-mix(in srgb,#e3ecf2 16%,var(--p))!important}'
+         'html[data-theme=dark] [style*="border-top:1px solid #ece8de"]{border-top-color:var(--b)!important}')
 PULA = re.compile(r'data-theme|\.cwe|#cog-over-panel|\.cpx|:host|data-tema-escuro|#top\b')
 HEX = re.compile(r'#(?:[0-9a-fA-F]{8}|[0-9a-fA-F]{6}|[0-9a-fA-F]{3})\b')
 
@@ -117,7 +123,7 @@ def gerar(html):
             if nv: novas.append(f'{p}:{nv}')
         if novas:
             blocos.setdefault(media, []).append(prefixo(sel) + '{' + ';'.join(novas) + '}')
-    out = [PALETA, ':root[data-theme=dark] body{color:var(--tx)}']
+    out = [PALETA, ':root[data-theme=dark] body{color:var(--tx)}', EXTRA]
     for media, L in blocos.items():
         out.append((media + '{' + ''.join(L) + '}') if media else ''.join(L))
     return '\n'.join(out)
