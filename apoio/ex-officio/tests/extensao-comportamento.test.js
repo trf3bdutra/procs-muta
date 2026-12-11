@@ -298,7 +298,7 @@ test('painel 0.82.8: Acompanhamento com sinalizações, notas e solicitações; 
     const { pg } = P;
     await pg.click('#gab [data-hp="aco"]');
     await pg.waitForSelector('#gab .hp-sinal .hp-sn.pd', { timeout: 15000 });
-    assert.deepEqual(await pg.$$eval('#gab .hp-body > .hp-sec > h3, #gab .hp-body > .hp-sec > summary > h3', L => L.map(x => x.childNodes[1].textContent.trim())), ['Sinalizações', 'Notas sobre o caso']);
+    assert.deepEqual(await pg.$$eval('#gab .hp-body > .hp-sec > h3, #gab .hp-body > .hp-sec > summary > h3', L => L.map(x => x.childNodes[1].textContent.trim())), ['Sinalizações', 'Precedentes relacionados']);
     await pg.selectOption('#gab #sn-tp', 'av'); await pg.fill('#gab #sn-tx', 'Parte idosa'); await pg.press('#gab #sn-tx', 'Enter');
     await pg.waitForSelector('#gab .hp-sinal .hp-sn.av', { timeout: 5000 });
     await pg.check('#gab .hp-sinal .hp-sn.pd input[type=checkbox]');
@@ -308,6 +308,8 @@ test('painel 0.82.8: Acompanhamento com sinalizações, notas e solicitações; 
     await pg.waitForSelector('#gab .hp-sinal .hp-sn.so', { timeout: 5000 });
     assert.equal(await pg.evaluate(() => window.MutaGabinete.V('pauta', 'Sustentação oral')), 'Preferência');
     /* 0.82.9: notas sobre o caso unificadas — síntese fática por "+ registrar", texto à vista depois de concluir */
+    /* 0.82.12: as notas ficam no rodapé recolhível do cartão do cabeçalho */
+    if (!(await pg.$('#gab .hp-card .hp-rod[open]'))) await pg.click('#gab .hp-card .hp-rod > summary');
     await pg.click('#gab .hp-cs [data-hp-ed="triagem.Síntese Fática"]');
     await pg.fill('#gab .hp-cs [data-fk="triagem.Síntese Fática"]', 'Fatos do caso'); await pg.dispatchEvent('#gab .hp-cs [data-fk="triagem.Síntese Fática"]', 'change');
     await pg.click('#gab .hp-cs [data-hp-ed="triagem.Síntese Fática"]');
