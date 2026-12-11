@@ -1428,4 +1428,26 @@ html[data-tema=escuro] #del-app .hn-i{background:#1e3747}
 #del-app .hn-todas{margin:-2px 0 4px;text-align:right;font-size:11px}
 /* 0.83.5 · Produção (antes Corretor): o cabeçalho já mostra Revisão | Gerador, sem título repetido na página */
 html:not([data-hero-simples]) #panel-min .hero-v53-page-head{display:none}
+/* 0.83.6 · Comunicação: Chegadas abaixo do Para decidir, PDF, ícone "abrir no PJe" */
+.pje-abrir{all:unset;cursor:pointer;display:inline-grid;place-items:center;width:20px;height:20px;margin:0 2px;border-radius:4px;color:var(--cmt-green,#235a55);vertical-align:middle}
+.pje-abrir:hover{background:var(--hover,#efece3)}.pje-abrir:focus-visible{outline:2px solid var(--cmt-gold,#a57829)}
+.pje-abrir.on{opacity:.5;cursor:progress}.pje-abrir.err{color:#a7433d}
+.hn-pdf{all:unset;cursor:pointer;height:26px;padding:0 8px;border:1px solid var(--line,#d8d3c6);border-radius:6px;font:700 10px ui-monospace,monospace;letter-spacing:.08em;color:var(--muted-fg)}
+.hn-pdf:hover{color:var(--fg);border-color:var(--muted-fg)}
+#panel-del #mon-app{margin:0 0 10px}
+#panel-del .hn-sec{border:1px solid var(--line,#d8d3c6);border-radius:8px;background:var(--card,#fff);padding:0 10px;margin:0 0 10px}
+#panel-del .hn-sec>summary{display:flex;align-items:center;gap:8px;padding:8px 0;cursor:pointer;list-style:none}
+#panel-del .hn-sec>summary::-webkit-details-marker{display:none}
+#panel-del .hn-sec>summary b{font-size:12.5px}
+#panel-del .hn-n{font:600 9.5px ui-monospace,monospace;border:1px solid var(--line);border-radius:8px;padding:0 6px;color:var(--muted-fg)}
+#panel-del .hn-n-urg{border-color:#ecbab2;background:#fbe4e1;color:#8a2a1f}
+#panel-del .hn-sec>summary .mo-quem-b{margin-left:auto;font-size:11px}
+#panel-del .hn-sec[open]{padding-bottom:10px}
+#panel-del .mo-cheg .mo-h{margin:0 0 6px}
+#panel-del .mo-cheg .mo-l{margin:0;padding:0;list-style:none}
+#panel-del .mo-cheg .mo-vz{margin:4px 0;font-size:11.5px}
+html[data-tema=escuro] #panel-del .hn-sec{background:#132835}
+#del-app .hero-gestao-inline{flex-wrap:nowrap!important;align-items:center}
+#del-app .hero-gestao-inline .hd-s{flex:1 1 auto;min-width:0;gap:2px 8px}
+#del-app .hero-gestao-tools{flex:none;gap:4px!important}
 /* fim do bloco 0.83.4 */

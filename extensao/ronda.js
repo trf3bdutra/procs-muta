@@ -97,10 +97,11 @@
   }
 
   /* ---------- desenho ---------- */
+  function pjeBtn(n) { return window.MutaPjeAbrir ? MutaPjeAbrir.botao(n) : ''; }
   function lista(t, itens, aberto) {
     if (!itens || !itens.length) return '<p class="muted rd-vazio">' + esc(t) + ': nenhum.</p>';
     return '<details class="rd-l"' + (aberto ? ' open' : '') + '><summary><b>' + esc(t) + '</b> <span class="rd-n">' + itens.length + '</span></summary><ol>' +
-      itens.map(function (d) { return '<li><span class="rd-o">' + (d.ordem ? '#' + d.ordem : '') + '</span> <code>' + esc(d.numero) + '</code>' + (d.voto ? ' <span class="muted">· ' + esc(d.voto) + '</span>' : '') + (d.adiado ? ' <span class="rd-tag">adiado</span>' : '') + (d.vista ? ' <span class="rd-tag">vista</span>' : '') + '</li>'; }).join('') + '</ol></details>';
+      itens.map(function (d) { return '<li><span class="rd-o">' + (d.ordem ? '#' + d.ordem : '') + '</span> <code>' + esc(d.numero) + '</code>' + pjeBtn(d.numero) + (d.voto ? ' <span class="muted">· ' + esc(d.voto) + '</span>' : '') + (d.adiado ? ' <span class="rd-tag">adiado</span>' : '') + (d.vista ? ' <span class="rd-tag">vista</span>' : '') + '</li>'; }).join('') + '</ol></details>';
   }
   function mudancas(df) {
     if (!df) return '<p class="muted rd-dif">Primeira ronda desta sessão: a próxima mostra o que mudou.</p>';
@@ -121,7 +122,8 @@
   }
   function resultado(id) {
     var r = R.res[id], h = '';
-    if (R.rodando[id]) return '<p class="status" role="status">Rondando… o PJe abre o painel da sessão numa aba ao lado e fecha ao terminar (até 2 minutos).</p>';
+    /* 0.83.6: durante a ronda, a última leitura segue na tela, com o aviso no alto */
+    if (R.rodando[id]) h += '<p class="status" role="status">Rondando… o PJe abre o painel da sessão numa aba ao lado e fecha ao terminar (até 2 minutos).' + (r && r.ok ? ' Abaixo, a última ronda.' : '') + '</p>';
     if (R.erro[id]) h += '<p class="status err" role="status">Ronda não concluída: ' + esc(R.erro[id]) + '</p>';
     if (!r || !r.ok) return h || '<p class="muted rd-dica">Ainda sem ronda desta sessão.</p>';
     if (r.vazio) return h + '<p class="muted">Nenhum processo relatado pelo gabinete nesta sessão (' + r.total + ' na pauta do PJe).</p>';
@@ -132,7 +134,7 @@
   }
   function resumoCurto(id) {
     var r = id && R.res[id];
-    if (id && R.rodando[id]) return '<span class="rd-sum">rondando…</span>';
+    if (id && R.rodando[id] && !(R.res[id] && R.res[id].ok)) return '<span class="rd-sum">rondando…</span>';
     if (!r || !r.ok) return '<span class="rd-sum muted">' + (id ? 'sem ronda' : 'sem sessão do PJe') + '</span>';
     if (r.vazio) return '<span class="rd-sum muted">nenhum do gabinete</span>';
     return '<span class="rd-sum"><b>' + r.liberados.length + '</b> lib · <b class="rd-pen">' + r.pendentes.length + '</b> pend · <b class="rd-sem">' + r.semVoto.length + '</b> sem voto</span>';

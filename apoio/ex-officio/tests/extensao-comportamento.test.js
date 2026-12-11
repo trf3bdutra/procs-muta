@@ -344,13 +344,15 @@ test('Pauta abre o Controle de pauta do site; Solicitações e Sustentações no
     assert.equal(await pg.$('#panel-pauta #pauta-app'), null);
     await pg.waitForFunction(() => window.MutaPerfil && MutaPerfil.monitor(), null, { timeout: 10000 });
     await pg.evaluate(() => { const t = document.getElementById('tab-mon'); t.hidden = false; t.click(); });
-    await pg.waitForSelector('#mon-app [data-mo="vista:pautas"]', { timeout: 10000 });
-    assert.equal(await pg.$eval('#pauta-app', e => getComputedStyle(e).display), 'none', 'em Chegadas, sem os pedidos da pauta');
-    await pg.click('#mon-app [data-mo="vista:pautas"]');
+    /* 0.83.6: o Monitoramento abre direto nas pautas (as Chegadas ficam na Comunicação) */
     await pg.waitForSelector('#pauta-app [data-pa="aba:sol"]', { state: 'visible', timeout: 15000 });
     assert.deepEqual(await pg.$$eval('#pauta-app [data-pa^="aba:"]', L => L.map(b => b.textContent)), ['Solicitações', 'Sustentações']);
     await pg.click('#pauta-app [data-pa="aba:so"]');
     await pg.waitForFunction(() => /Sustenta/.test(document.querySelector('#pauta-app').textContent), null, { timeout: 10000 });
+    /* 0.83.6: a Comunicação (antes Notificações) traz as Chegadas e o PDF */
+    await pg.evaluate(() => { const t = document.getElementById('tab-del'); t.hidden = false; t.click(); });
+    await pg.waitForSelector('#panel-del #mon-app .mo-cheg', { timeout: 15000 });
+    assert.ok(await pg.$('#del-app [data-gx="relatorio"]'), 'botão do PDF');
     assert.deepEqual(P.erros, []);
   } finally { await P.fim(); }
 });

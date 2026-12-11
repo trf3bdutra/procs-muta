@@ -77,7 +77,7 @@
 
   /* 0.80 · Monitoramento › "Ler e preencher": acha o processo pela tarefa (painel de tarefas do PJe), gera a chave de acesso
      dos autos e abre a página dos autos numa aba nova; o painel lê ao chegar (autos.js › lerAoAbrir). Tudo pela sessão do PJe. */
-  function abrirAutos(numero, tarefa) {
+  function abrirAutos(numero, tarefa, ler) {
     var chave = String(numero || '').replace(/\D/g, '');
     if (chave.length !== 20) return Promise.resolve({ ok: false, erro: 'número do processo inválido' });
     return chrome.tabs.query({ url: 'https://pje2g.trf3.jus.br/*' }).then(function (abas) {
@@ -101,7 +101,8 @@
     }).then(function (res) {
       var r = res && res[0] && res[0].result;
       if (!r || r.erro) throw new Error((r && r.erro) || 'o PJe não respondeu');
-      return chrome.storage.session.set({ 'hero-ler-ao-abrir': { chave: chave, em: Date.now() } }).then(function () {
+      /* 0.83.6: ler === false só abre os autos (ícone "abrir no PJe"), sem a leitura automática do Ler e preencher */
+      return (ler === false ? Promise.resolve() : chrome.storage.session.set({ 'hero-ler-ao-abrir': { chave: chave, em: Date.now() } })).then(function () {
         return chrome.tabs.create({ url: 'https://pje2g.trf3.jus.br/pje/Processo/ConsultaProcesso/Detalhe/listAutosDigitais.seam?idProcesso=' + r.id + '&ca=' + encodeURIComponent(String(r.ca).trim()), active: true });
       }).then(function () { return { ok: true }; });
     }).catch(function (e) { return { ok: false, erro: e.message || String(e) }; });
@@ -109,7 +110,7 @@
   function fmt(k) { return k.slice(0, 7) + '-' + k.slice(7, 9) + '.' + k.slice(9, 13) + '.' + k.slice(13, 14) + '.' + k.slice(14, 16) + '.' + k.slice(16); }
   chrome.runtime.onMessage.addListener(function (msg, _s, responder) {
     if (!msg || msg.tipo !== 'hero-abrir-autos') return;
-    abrirAutos(msg.numero, msg.tarefa).then(responder);
+    abrirAutos(msg.numero, msg.tarefa, msg.ler).then(responder);
     return true;
   });
 

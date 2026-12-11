@@ -196,7 +196,9 @@ function abrirAba(i,escolha){
   /* 0.58: aba Pauta (sessões do Ex Officio, etapas, alertas e sustentações por sessão) */
   if(n==='pauta'&&window.MutaPauta)window.MutaPauta.abrir();
   /* 0.80: Monitoramento (entradas nas tarefas e ronda da sessão), do gestor e de quem ele designar */
-  if(n==='mon'&&window.MutaMonitor)window.MutaMonitor.abrir();
+  /* 0.83.6: o Monitoramento mostra as pautas; as Chegadas ficam na Comunicação (aba del) */
+  if(n==='mon'&&window.MutaMonitor&&window.MutaMonitor.pautas)window.MutaMonitor.pautas();
+  if(n==='del'&&window.MutaMonitor)window.MutaMonitor.abrir();
   if(n==='ctl'&&window.MutaAlertas&&window.MutaAlertas.controle)window.MutaAlertas.controle();
 }
 wireTabs(mainTabs,function(i){abrirAba(i,true);});

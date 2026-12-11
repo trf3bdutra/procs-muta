@@ -68,8 +68,9 @@ test('Monitoramento › Pautas: pautas ativas do app e ligação com a sessão d
   assert.deepEqual({ ...ctx.MutaRonda.vinculo(A[2]) }, { id: '5240', origem: 'visto' }, 'sessão aberta no Painel do magistrado com a mesma data');
   assert.match(host.innerHTML, /Pauta atual/); assert.match(host.innerHTML, /Pautas seguintes/);
   const mon = ler('extensao/monitor.js');
-  assert.match(mon, /data-mo="vista:' \+ v/); assert.match(mon, /seg\('chegadas', 'Chegadas'/); assert.match(mon, /seg\('pautas', 'Pautas'/);
-  assert.match(ler('extensao/hero-design.css'), /#panel-mon\[data-mon=chegadas\] #ronda-app\{display:none\}/);
+  /* 0.83.6: o Monitoramento mostra só as pautas; as Chegadas vão para a Comunicação (#hn-cheg-slot em gestao.js) */
+  assert.match(mon, /Chegadas nas tarefas/); assert.match(ler('extensao/gestao.js'), /hn-cheg-slot/);
+  assert.match(ler('extensao/ronda.js'), /Abaixo, a última ronda/);
   const api = ler('apoio/ex-officio/api/sessoes.js');
   assert.match(api, /if \(req\.query\.pje\)/); assert.match(api, /!L\.gestor\(u\) && !ac\.monitoramento/);
   assert.equal((api.match(/numeroPje: s\.numeroPje \|\| ''/g) || []).length, 2, 'publicadas e futuras levam o id do PJe');
