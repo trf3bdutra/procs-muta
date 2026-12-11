@@ -217,6 +217,12 @@ test('painel 0.82: padrão da Pauta — abas, sigilo no cartão, gravação na f
     assert.deepEqual(await pg.$$eval('#gab .hp-tabs [data-hp]', L => L.map(x => x.dataset.hp)), ['aco', 'tri', 'pro']);
     /* 0.82.5: sem destino, as etapas são as da triagem (Autos · Análise · Destino) */
     assert.deepEqual(await pg.$$eval('#gab .hp-steps .hp-e b', L => L.map(x => x.textContent)), ['Autos', 'Análise', 'Destino']);
+    /* 0.82.11: na triagem o Encaminhamento traz destino e providência ou ato (opções de um toque); o responsável fica só no cabeçalho */
+    await pg.click('#gab [data-hp="tri"]');
+    await pg.waitForSelector('#gab .hp-prov [data-ch="origem.Próxima ação"][data-v="Despacho"]', { timeout: 15000 });
+    assert.equal(await pg.$('#gab .hp-body [data-fk="origem.Responsável"]'), null);
+    await pg.click('#gab .hp-prov [data-v="Despacho"]');
+    await pg.waitForFunction(() => window.MutaGabinete.V('origem', 'Próxima ação') === 'Despacho', null, { timeout: 5000 });
     /* na triagem, a pílula é a do responsável (sem minuta nem correção) */
     assert.deepEqual(await pg.$$eval('#gab .hp-pess [data-fk]', L => L.map(x => x.dataset.fk)), ['origem.Responsável']);
     await pg.click('#gab .hp-steps .hp-e[data-hp-et="1"]');
@@ -286,18 +292,31 @@ test('painel 0.82.5: etapas da triagem até o destino; depois, as do colegiado o
 });
 
 /* 0.82.7 · Acompanhamento como a aba do painel da Pauta: sinalizações no alto, encaminhamento, monitoramento, notas e solicitações */
-test('painel 0.82.7: Acompanhamento integra sinalizações, encaminhamento e monitoramento', { skip: pular, timeout: 90000 }, async () => {
+test('painel 0.82.8: Acompanhamento com sinalizações, notas e solicitações; Encaminhamento no alto da Triagem', { skip: pular, timeout: 90000 }, async () => {
   const P = await abrir({ processo: CNJ, origem: {}, triagem: { 'Tipo de Julgamento': 'Apelação', 'O que falta sanar': 'Juntar comprovante · Bruno · 10/12' }, producao: {}, pauta: {}, controles: {} }, { sigilo: '', liberado: true, porque: 'gestor' }, 'pauta');
   try {
     const { pg } = P;
     await pg.click('#gab [data-hp="aco"]');
     await pg.waitForSelector('#gab .hp-sinal .hp-sn.pd', { timeout: 15000 });
-    assert.deepEqual(await pg.$$eval('#gab .hp-body > .hp-sec > h3, #gab .hp-body > .hp-sec > summary > h3', L => L.map(x => x.childNodes[1].textContent.trim())), ['Sinalizações', 'Encaminhamento', 'Monitoramento', 'Notas sobre o caso', 'Solicitações']);
+    assert.deepEqual(await pg.$$eval('#gab .hp-body > .hp-sec > h3, #gab .hp-body > .hp-sec > summary > h3', L => L.map(x => x.childNodes[1].textContent.trim())), ['Sinalizações', 'Notas sobre o caso']);
     await pg.selectOption('#gab #sn-tp', 'av'); await pg.fill('#gab #sn-tx', 'Parte idosa'); await pg.press('#gab #sn-tx', 'Enter');
     await pg.waitForSelector('#gab .hp-sinal .hp-sn.av', { timeout: 5000 });
     await pg.check('#gab .hp-sinal .hp-sn.pd input[type=checkbox]');
     await pg.waitForFunction(() => /^✓/.test(String(window.MutaGabinete.V('triagem', 'O que falta sanar'))), null, { timeout: 5000 });
-    assert.ok(await pg.$('#gab .hp-mon [data-ct="urgencia:1"]'), 'urgência no monitoramento');
+    /* 0.82.10: solicitação entra pelas sinalizações e grava o pedido */
+    await pg.selectOption('#gab #sn-tp', 'so:Preferência'); await pg.click('#gab [data-sn-inc]');
+    await pg.waitForSelector('#gab .hp-sinal .hp-sn.so', { timeout: 5000 });
+    assert.equal(await pg.evaluate(() => window.MutaGabinete.V('pauta', 'Sustentação oral')), 'Preferência');
+    /* 0.82.9: notas sobre o caso unificadas — síntese fática por "+ registrar", texto à vista depois de concluir */
+    await pg.click('#gab .hp-cs [data-hp-ed="triagem.Síntese Fática"]');
+    await pg.fill('#gab .hp-cs [data-fk="triagem.Síntese Fática"]', 'Fatos do caso'); await pg.dispatchEvent('#gab .hp-cs [data-fk="triagem.Síntese Fática"]', 'change');
+    await pg.click('#gab .hp-cs [data-hp-ed="triagem.Síntese Fática"]');
+    await pg.waitForFunction(() => /Fatos do caso/.test([...document.querySelectorAll('#gab .hp-cs-t')].map(x => x.textContent).join(' ')), null, { timeout: 5000 });
+    /* monitoramento só na página Monitoramento e na ficha; o Encaminhamento abre a Triagem, seguido do cartão dos autos */
+    assert.equal(await pg.$('#gab .hp-mon'), null);
+    await pg.click('#gab [data-hp="tri"]');
+    await pg.waitForSelector('#gab .hp-body[data-hp-aba="tri"]', { timeout: 15000 });
+    assert.deepEqual(await pg.$$eval('#gab .hp-body > .hp-sec > h3', L => L.slice(0, 3).map(x => x.childNodes[1].textContent.trim())), ['Encaminhamento', 'Autos · inteiro teor', 'Caracterização do caso']);
     assert.deepEqual(P.erros, []);
   } finally { await P.fim(); }
 });
