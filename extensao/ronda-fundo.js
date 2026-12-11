@@ -123,7 +123,9 @@
     if (!alvo.length) return Promise.resolve({ ok: false, erro: 'a pauta do aplicativo não tem processos' });
     return chrome.tabs.query({ url: 'https://pje2g.trf3.jus.br/*' }).then(function (abas) {
       if (!abas || !abas.length) throw new Error('abra o PJe numa aba e entre com o seu login');
-      return chrome.scripting.executeScript({ target: { tabId: abas[0].id }, args: [TAREFA_SESSAO, alvo], func: function (tarefa, alvo) {
+      return chrome.scripting.executeScript({ target: { tabId: abas[0].id }, args: [TAREFA_SESSAO, alvo, data], func: function (tarefa, alvo, data) {
+        /* 0.83.8: cada processo lido vai na hora ao painel (hero-ronda-tarefa-item), para a tela mostrar o andamento */
+        var avisar = function (m) { try { chrome.runtime.sendMessage(m).catch(function () {}); } catch (e) {} };
         var base = '/pje/seam/resource/rest/pje-legacy/painelUsuario/', quer = {}; alvo.forEach(function (n) { quer[n] = 1; });
         var dg = function (s) { return String(s || '').replace(/\D/g, ''); };
         function pagina(p) {
@@ -147,7 +149,8 @@
         return todas().then(function (L) {
           var meus = L.filter(function (e) { return quer[dg(e.numeroProcesso)]; }), achados = {}, R = [], i = 0;
           meus.forEach(function (e) { achados[dg(e.numeroProcesso)] = 1; });
-          function trab() { if (i >= meus.length) return Promise.resolve(); var e = meus[i++]; return caixas(e).then(function (o) { R.push(o); return trab(); }); }
+          avisar({ tipo: 'hero-ronda-tarefa-ini', data: data, total: meus.length, fora: alvo.filter(function (n) { return !achados[n]; }), naTarefa: L.length });
+          function trab() { if (i >= meus.length) return Promise.resolve(); var e = meus[i++]; return caixas(e).then(function (o) { R.push(o); avisar({ tipo: 'hero-ronda-tarefa-item', data: data, item: o, feitos: R.length, total: meus.length }); return trab(); }); }
           return Promise.all([trab(), trab(), trab(), trab()]).then(function () {
             return { ok: true, tarefa: tarefa, naTarefa: L.length, lidos: R, fora: alvo.filter(function (n) { return !achados[n]; }) };
           });

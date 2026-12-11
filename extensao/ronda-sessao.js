@@ -99,6 +99,8 @@
       if (!meus.length) return { ok: true, vazio: true, sessao: { id: ID_SESSAO, titulo: titulo(), data: dataSessao(titulo()) }, orgao: ORGAO, total: lista.length, lidoEm: new Date().toISOString() };
       var base = meus.map(dadosItem);
       var gab = (base.find(function (d) { return d.relator; }) || {}).relator || '';
+      /* 0.83.8: a contagem de votos já vai ao painel antes do filtro de liberação */
+      try { chrome.runtime.sendMessage({ tipo: 'hero-ronda-prog', idSessao: ID_SESSAO, gabinete: gab, total: base.length, comVoto: base.filter(function (d) { return d.julgou; }).length, semVoto: base.filter(function (d) { return !d.julgou; }).map(function (d) { return d.numero; }) }).catch(function () {}); } catch (e) {}
       var link = linkPendentes(gab);
       var abrir = link ? Promise.resolve() : (function () { var b = botaoResumo(); if (!b) return Promise.reject(new Error('botão "Resumo de pauta" não encontrado')); b.click(); return esperar(2500); })();
       return abrir.then(function () {

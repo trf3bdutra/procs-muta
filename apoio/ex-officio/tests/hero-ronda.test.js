@@ -96,3 +96,9 @@ test('ronda 0.83.7: frente da tarefa só lê as caixas de liberação', () => {
   assert.doesNotMatch(f.slice(f.indexOf('function rondarTarefa')), /method: 'POST'[^\n]*movimentar|\.click\(\)|checked = true/);
   assert.match(r, /data-rd="rondar2:/); assert.match(r, /hero-ronda-tarefa/);
 });
+
+test('ronda 0.83.8: andamento ao vivo', () => {
+  const f = ler('extensao/ronda-fundo.js'), r = ler('extensao/ronda.js'), l = ler('extensao/ronda-sessao.js');
+  assert.match(f, /hero-ronda-tarefa-item/); assert.match(f, /hero-ronda-tarefa-ini/); assert.match(l, /hero-ronda-prog/);
+  assert.match(r, /R\.parcial\[m\.data\]\.itens\.push/); assert.match(r, /Lendo na tarefa/);
+});

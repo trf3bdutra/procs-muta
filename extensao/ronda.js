@@ -12,7 +12,7 @@
   var host = document.getElementById('ronda-app');
   if (!host || !window.chrome || !chrome.runtime || !chrome.storage) return;
   var URL_SESSAO = 'https://pje2g.trf3.jus.br/pje/Painel/painel_usuario/sessao.seam?idsess_=';
-  var R = { tar: {}, rodTar: {}, erroTar: {}, cal: null, lendo: false, erroCal: '', sessoes: {}, vinc: {}, res: {}, rodando: {}, erro: {}, msg: {}, editar: '', abertas: {}, outro: '' };
+  var R = { parcial: {}, prog: {}, tar: {}, rodTar: {}, erroTar: {}, cal: null, lendo: false, erroCal: '', sessoes: {}, vinc: {}, res: {}, rodando: {}, erro: {}, msg: {}, editar: '', abertas: {}, outro: '' };
 
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
   function hora(iso) { if (!iso) return ''; var d = new Date(iso); return isNaN(d) ? '' : d.toLocaleString('pt-BR', { day: '2-digit', month: '2-digit', hour: '2-digit', minute: '2-digit' }); }
@@ -70,15 +70,28 @@
   /* 0.83.7 · 2ª frente: as caixas de liberação na tarefa "[Sessão] Aguardando a sessão", para os processos da pauta do app */
   function rondarTarefa(date) {
     if (R.rodTar[date] || !on()) return Promise.resolve();
-    R.rodTar[date] = true; delete R.erroTar[date]; pintar();
+    R.rodTar[date] = true; delete R.erroTar[date]; delete R.parcial[date]; pintar();
     var limite = new Promise(function (r) { setTimeout(function () { r({ ok: false, erro: 'a leitura da tarefa passou de 8 minutos; tente de novo' }); }, 480000); });
     return ses().api('/api/pauta?data=' + encodeURIComponent(date)).then(function (j) {
       var L = ((j && j.itens) || []).length ? j.itens : ((j && j.previa) || []);
       return Promise.race([chrome.runtime.sendMessage({ tipo: 'hero-ronda-tarefa', data: date, cnjs: L.map(function (i) { return i.cnj; }) }), limite]);
     }).then(function (r) { if (r && r.ok) R.tar[date] = r; else R.erroTar[date] = (r && r.erro) || 'sem resposta da extensão'; },
       function (e) { R.erroTar[date] = e.message || String(e); })
-      .then(function () { delete R.rodTar[date]; pintar(); });
+      .then(function () { delete R.rodTar[date]; delete R.parcial[date]; pintar(); });
   }
+  function classificar(L) {
+    var o = { tres: [], parcial: [], nada: [], semCaixas: [], erros: [] };
+    (L || []).forEach(function (x) { if (x.erro) { o.erros.push(x.numero); return; } if (x.semCaixas) { o.semCaixas.push(x.numero); return; } var n = (x.rel ? 1 : 0) + (x.voto ? 1 : 0) + (x.ementa ? 1 : 0); (n === 3 ? o.tres : n ? o.parcial : o.nada).push(x); });
+    return o;
+  }
+  var pintando = null;
+  function pintarLogo() { if (!pintando) pintando = setTimeout(function () { pintando = null; pintar(); }, 250); }
+  if (chrome.runtime.onMessage) chrome.runtime.onMessage.addListener(function (m) {
+    if (!m || !m.tipo) return;
+    if (m.tipo === 'hero-ronda-tarefa-ini' && R.rodTar[m.data]) { R.parcial[m.data] = { total: m.total || 0, fora: m.fora || [], itens: [] }; pintarLogo(); }
+    else if (m.tipo === 'hero-ronda-tarefa-item' && R.parcial[m.data] && m.item) { R.parcial[m.data].itens.push(m.item); pintarLogo(); }
+    else if (m.tipo === 'hero-ronda-prog' && m.idSessao && R.rodando[m.idSessao]) { R.prog[m.idSessao] = m; pintarLogo(); }
+  });
   function fmtN(n) { var d = String(n || '').replace(/\D/g, ''); return d.length === 20 ? d.slice(0, 7) + '-' + d.slice(7, 9) + '.' + d.slice(9, 13) + '.' + d[13] + '.' + d.slice(14, 16) + '.' + d.slice(16) : String(n || ''); }
   function listaTar(t, L, aberto, rot) {
     if (!L || !L.length) return '';
@@ -87,7 +100,14 @@
   }
   function tarefaHtml(d) {
     var t = R.tar[d], h = '<div class="rd-tar"><span class="rd-eb">Na tarefa · Aguardando a sessão</span>';
-    if (R.rodTar[d]) h += '<p class="status" role="status">Lendo as caixas de liberação na tarefa (uns 2 a 3 minutos)…' + (t && t.ok ? ' Abaixo, a última leitura.' : '') + '</p>';
+    var pr = R.rodTar[d] && R.parcial[d];
+    if (R.rodTar[d] && !pr) h += '<p class="status" role="status">Buscando os processos da pauta na tarefa…' + (t && t.ok ? ' Abaixo, a última leitura.' : '') + '</p>';
+    /* 0.83.8: durante a leitura, cada processo entra na hora no placar e nas listas */
+    if (pr) {
+      var pc = pr.total ? Math.round(pr.itens.length * 100 / pr.total) : 100, cl = classificar(pr.itens);
+      h += '<p class="status" role="status">Lendo na tarefa: <b>' + pr.itens.length + '</b> de ' + pr.total + '…</p><progress class="rd-prog" max="' + Math.max(1, pr.total) + '" value="' + pr.itens.length + '" aria-label="Andamento da leitura">' + pc + '%</progress>';
+      t = { ok: true, parcial: true, total: pr.total, lidoEm: '', fora: pr.fora || [], liberados: cl.tres, parciais: cl.parcial, semLiberar: cl.nada, semCaixas: cl.semCaixas, erros: cl.erros };
+    }
     if (R.erroTar[d]) h += '<p class="status err" role="status">Leitura da tarefa não concluída: ' + esc(R.erroTar[d]) + '</p>';
     if (!t || !t.ok) return h + (R.rodTar[d] ? '' : '<p class="muted rd-dica">Ainda sem leitura da tarefa. "Rondar agora" lê o painel e a tarefa.</p>') + '</div>';
     var falta = function (o) { return ['relatório', 'voto', 'ementa'].filter(function (x, i) { return !o[['rel', 'voto', 'ementa'][i]]; }).join(', ') + ' sem liberar'; };
@@ -95,7 +115,7 @@
       '<div><b>' + t.liberados.length + '</b><span>Relatório, voto e ementa liberados</span></div>' +
       '<div class="rd-pen"><b>' + t.parciais.length + '</b><span>Liberação parcial</span></div>' +
       '<div class="rd-sem"><b>' + t.semLiberar.length + '</b><span>Nada liberado</span></div></div>' +
-      '<p class="muted rd-meta">' + t.total + ' processos na pauta do app · leitura de ' + esc(hora(t.lidoEm)) + (t.fora.length ? ' · ' + t.fora.length + ' fora da tarefa' : '') + '</p>' +
+      '<p class="muted rd-meta">' + (t.parcial ? 'parcial · ' + (t.liberados.length + t.parciais.length + t.semLiberar.length) + ' lidos' : t.total + ' processos na pauta do app · leitura de ' + esc(hora(t.lidoEm))) + (t.fora.length ? ' · ' + t.fora.length + ' fora da tarefa' : '') + '</p>' +
       listaTar('Nada liberado', t.semLiberar, true) + listaTar('Liberação parcial', t.parciais, false, falta) + listaTar('Liberados', t.liberados, false) +
       listaTar('Fora da tarefa Aguardando a sessão', t.fora, false) + listaTar('Sem as caixas de liberação na página', t.semCaixas, false) + listaTar('Não lidos (erro)', t.erros, false) + '</div>';
   }
@@ -126,7 +146,7 @@
       if (r && r.ok) R.res[id] = r;
       else { R.erro[id] = (r && r.erro) || 'sem resposta da extensão'; if (r && r.anterior) R.res[id] = r.anterior; }
     }).catch(function (e) { R.erro[id] = e.message || String(e); })
-      .then(function () { delete R.rodando[id]; return lerLocal(); }).then(pintar);
+      .then(function () { delete R.rodando[id]; delete R.prog[id]; return lerLocal(); }).then(pintar);
   }
 
   /* ---------- desenho ---------- */
@@ -156,7 +176,8 @@
   function resultado(id) {
     var r = R.res[id], h = '';
     /* 0.83.6: durante a ronda, a última leitura segue na tela, com o aviso no alto */
-    if (R.rodando[id]) h += '<p class="status" role="status">Rondando… o PJe abre o painel da sessão numa aba ao lado e fecha ao terminar (até 2 minutos).' + (r && r.ok ? ' Abaixo, a última ronda.' : '') + '</p>';
+    var pg = R.rodando[id] && R.prog[id];
+    if (R.rodando[id]) h += '<p class="status" role="status">' + (pg ? 'Lido no painel: <b>' + pg.total + '</b> processos do gabinete · <b>' + pg.comVoto + '</b> com voto · <b>' + pg.semVoto.length + '</b> sem voto. Conferindo a liberação no Resumo de pauta…' : 'Rondando… o PJe abre o painel da sessão numa aba ao lado e fecha ao terminar (até 2 minutos).') + (r && r.ok ? ' Abaixo, a última ronda.' : '') + '</p>';
     if (R.erro[id]) h += '<p class="status err" role="status">Ronda não concluída: ' + esc(R.erro[id]) + '</p>';
     if (!r || !r.ok) return h || '<p class="muted rd-dica">Ainda sem ronda desta sessão.</p>';
     if (r.vazio) return h + '<p class="muted">Nenhum processo relatado pelo gabinete nesta sessão (' + r.total + ' na pauta do PJe).</p>';
