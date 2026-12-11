@@ -69,7 +69,7 @@ test('Monitoramento › Pautas: pautas ativas do app e ligação com a sessão d
   assert.match(host.innerHTML, /Pauta atual/); assert.match(host.innerHTML, /Pautas seguintes/);
   const mon = ler('extensao/monitor.js');
   /* 0.83.6: o Monitoramento mostra só as pautas; as Chegadas vão para a Comunicação (#hn-cheg-slot em gestao.js) */
-  assert.match(mon, /Chegadas nas tarefas/); assert.match(ler('extensao/gestao.js'), /hn-cheg-slot/);
+  assert.match(mon, /Recém-chegados ao gabinete/); assert.match(mon, /hn-ind/); assert.match(ler('extensao/gestao.js'), /hn-cheg-slot/);
   assert.match(ler('extensao/ronda.js'), /Abaixo, a última ronda/);
   const api = ler('apoio/ex-officio/api/sessoes.js');
   assert.match(api, /if \(req\.query\.pje\)/); assert.match(api, /!L\.gestor\(u\) && !ac\.monitoramento/);
@@ -84,7 +84,7 @@ test('Notificações: uma lista e um lido no app e na extensão', () => {
   assert.match(app, /function ntChave\(e\)\{return e\.id\+'\|'\+e\.time;\}/); assert.match(app, /api\('\/api\/notificacoes\?lida=1'/);
   assert.match(g, /ses\.api\('\/api\/notificacoes'\)/); assert.match(g, /ses\.api\('\/api\/notificacoes\?lida=1'/);
   assert.match(g, /function chaveLida\(n\)\{return String\(n\.id/, 'a chave da extensão é a mesma do app: <id>|<time>');
-  assert.match(g, /<b>Para decidir<\/b>/); assert.match(g, /Abrir o mesmo quadro no Ex Officio/);
+  assert.match(g, /<b>Para deliberar<\/b>/); ['Dúvidas e solicitações', 'Decisões terminativas para assinar e votos para liberar', 'Decisões interlocutórias e despachos'].forEach(t => assert.ok(g.includes("'" + t + "'"), t)); assert.doesNotMatch(g, /data-gx="relatorio"|function relatorio/); assert.match(g, /Abrir o mesmo quadro no Ex Officio/);
   assert.match(f, /lidas\[e\.id \+ '\|' \+ e\.time\]/);
 });
 
@@ -101,4 +101,14 @@ test('ronda 0.83.8: andamento ao vivo', () => {
   const f = ler('extensao/ronda-fundo.js'), r = ler('extensao/ronda.js'), l = ler('extensao/ronda-sessao.js');
   assert.match(f, /hero-ronda-tarefa-item/); assert.match(f, /hero-ronda-tarefa-ini/); assert.match(l, /hero-ronda-prog/);
   assert.match(r, /R\.parcial\[m\.data\]\.itens\.push/); assert.match(r, /Lendo na tarefa/);
+});
+
+/* 0.83.9 · Para deliberar: o pronunciamento separa as terminativas das interlocutórias e despachos; votos corrigidos da próxima pauta */
+test('Comunicação › Para deliberar em três grupos', () => {
+  const src = ler('extensao/gestao.js');
+  const f = new Function(src.match(/function grupoAto\(t\)\{[^\n]*\}/)[0] + '; return grupoAto;')();
+  assert.equal(f('Decisão interlocutória'), 'inter'); assert.equal(f('Despacho'), 'inter'); assert.equal(f('Decisão de urgência'), 'inter');
+  ['Decisão monocrática (art. 932)', 'Decisão de admissibilidade', 'Juízo de retratação', 'Homologação / extinção', ''].forEach(t => assert.equal(f(t), 'term', t));
+  assert.match(src, /it\.etapa==='corrigido'/); assert.match(src, /post\(\{ acao: 'liberar', cnj: cnj, sessao: sessao \}\)/);
+  assert.match(src, /'<div id="hn-cheg-slot"><\/div>'\+decidir\+/, 'Recém-chegados antes do Para deliberar');
 });

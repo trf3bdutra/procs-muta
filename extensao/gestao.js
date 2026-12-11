@@ -282,9 +282,28 @@
   function notificacoes(){
     return (X.app||[]).map(function(e){return {id:e.id,acao:e.action||'',pedidoId:e.pedidoId||'',tipo:TIPO_APP[e.action]||'aviso',em:e.time,titulo:e.title||'',texto:e.message||'',de:e.user||'',numero:e.numero||'',sessao:e.sessao||'',link:e.link||'',linkTxt:e.linkTxt||'',nivel:e.nivel||''};});
   }
+  /* 0.83.9 · Para deliberar: (1) dúvidas e solicitações; (2) decisões terminativas para assinar e votos para liberar;
+     (3) decisões interlocutórias e despachos. O pronunciamento (Mono - Tipo de ato) separa (2) de (3): interlocutória,
+     despacho e decisão de urgência vão para (3); as demais (art. 932, admissibilidade, retratação, homologação) e o sem
+     pronunciamento, para (2). Votos para liberar: itens corrigidos e ainda não liberados da próxima pauta (/api/painel › pauta). */
+  function grupoAto(t){return /interlocut|despacho|urg[eê]ncia/i.test(String(t||''))?'inter':'term';}
   function paraDecidir(L){
-    var as=(((X.dados||{}).notificacoes)||[]).filter(function(n){return n&&(n.tipo==='assinatura'||n.tipo==='liberacao');});
-    return {du:L.du,pe:L.pe,as:as,n:L.du.length+L.pe.length+as.length};
+    var j=X.dados||{},as=((j.assinar||{}).assinatura)||[],pa=j.pauta||{};
+    var vo=(pa.itens||[]).filter(function(it){return it&&it.etapa==='corrigido';}).map(function(it){return Object.assign({sessao:pa.date},it);});
+    var term=as.filter(function(a){return grupoAto(a.tipoAto)==='term';}),inter=as.filter(function(a){return grupoAto(a.tipoAto)==='inter';});
+    return {du:L.du,pe:L.pe,term:term,vo:vo,inter:inter,n:L.du.length+L.pe.length+as.length+vo.length};
+  }
+  function itemVoto(it){
+    var ch=[it.item?'<span class="gx-c">item '+esc(it.item)+'</span>':'',it.sessao?'<span class="gx-c">sessão '+esc(data(it.sessao))+'</span>':'',it.classe?'<span class="gx-c gx-tp">'+esc(it.classe)+'</span>':'',it.meta?'<span class="gx-c">Meta</span>':''].join('');
+    var av=(it.pendencias||[]).concat(it.avisos||[]).filter(Boolean).slice(0,3);
+    return '<article class="gx-it" data-cnj="'+esc(it.cnj)+'"><div class="gx-h">'+copiaBtn(it.cnj)+ch+'</div>'+(it.assunto?'<p class="gx-m">'+esc(it.assunto)+'</p>':'')+
+      (av.length?'<p class="gx-at">'+av.map(function(x){return esc(typeof x==='string'?x:(x.texto||x.titulo||''));}).join(' · ')+'</p>':'')+
+      '<p class="gx-m">'+[it.servidor?'Minuta: <b>'+esc(it.servidor)+'</b>':'',it.corretor?'Correção: <b>'+esc(it.corretor)+'</b>':'',it.dataCorrecao?'corrigido em '+esc(data(it.dataCorrecao)):''].filter(Boolean).join(' · ')+'</p>'+
+      '<div class="gx-ac"><span class="gx-bt"><button type="button" class="btn sm ok" data-gx-lib="'+esc(it.cnj)+'" data-ses="'+esc(it.sessao||'')+'" title="Registra no app do gabinete que o voto foi liberado (a liberação em si é no PJe)">Marcar liberado</button></span></div></article>';
+  }
+  function secDelib(k,t,n,html){
+    var aberto=X.categoriasFechadas[k]!=null?!X.categoriasFechadas[k]:n>0;
+    return '<details class="hn-sub" data-not-group="'+k+'"'+(aberto?' open':'')+'><summary><b>'+esc(t)+'</b><span class="hn-n">'+n+'</span></summary>'+(n?html:'<p class="muted hn-vz">Nada pendente.</p>')+'</details>';
   }
   function chaveLida(n){return String(n.id||[n.tipo,n.numero,n.titulo].join('|'))+'|'+String(n.em||'');}
   function leituraLocal(u){try{var v=JSON.parse(localStorage.getItem('hero-not-lidas:'+norm(u))||'{}');return v&&typeof v==='object'&&!Array.isArray(v)?v:{};}catch(e){return {};}}
@@ -362,36 +381,26 @@
     var L=pode(q)?listas():{du:[],pe:[]},N=notificacoes(),lidas=leituraNot(),PD=pode(q)&&X.dados?paraDecidir(L):null;
     var pend=PD?PD.n:0;
     /* 0.83: o que pede decisão fica no alto, à parte da lista (que é a mesma do sino do app) */
-    var decidir=PD&&PD.n?'<details class="hero-not-group hero-gx-group hero-not-decidir" data-not-group="decidir"'+(!X.categoriasFechadas.decidir?' open':'')+'><summary><b>Para decidir</b><small>'+PD.n+'</small></summary>'+PD.du.map(itemDu).join('')+PD.pe.map(itemPe).join('')+PD.as.map(function(n){return itemNot(n,lidas);}).join('')+'</details>':'';
+    /* 0.83.9: painéis expansíveis no mesmo padrão (details.hn-sec): Recém-chegados ao gabinete (monitor.js) e Para deliberar */
+    var decidir=PD?'<details class="hn-sec hn-delib" data-not-group="decidir"'+(X.categoriasFechadas.decidir?'':' open')+'><summary><b>Para deliberar</b><span class="hn-n">'+PD.n+'</span></summary>'+
+      secDelib('d-du','Dúvidas e solicitações',PD.du.length+PD.pe.length,PD.du.map(itemDu).join('')+PD.pe.map(itemPe).join(''))+
+      secDelib('d-term','Decisões terminativas para assinar e votos para liberar',PD.term.length+PD.vo.length,PD.term.map(itemAs).join('')+PD.vo.map(itemVoto).join(''))+
+      secDelib('d-inter','Decisões interlocutórias e despachos',PD.inter.length,PD.inter.map(itemAs).join(''))+'</details>':'';
     if(!['cronologia','categorias'].includes(X.aba))X.aba='cronologia';
     var tab=function(k,r){return '<button type="button" role="tab" data-gx-a="'+k+'" aria-selected="'+(X.aba===k)+'">'+esc(r)+'</button>';};
     var nNl=N.filter(function(n){return !lidas[chaveLida(n)];}).length,nHj=N.filter(function(n){return String(n.em||'').slice(0,10)===hoje();}).length;
-    var m=X.app?'<div class="hd-s"><span><b>'+nNl+'</b> não lidas</span>'+(pode(q)?'<span><b>'+pend+'</b> para decidir</span>':'')+'<span><b>'+nHj+'</b> hoje</span></div>':'';
-    var m0=X.app?metricasCmt([['total','Não lidas',N.filter(function(n){return !lidas[chaveLida(n)];}).length],['priority',pode(q)?'Para decidir':'Diligências',pode(q)?pend:N.filter(function(n){return n.tipo==='diligencia'&&!lidas[chaveLida(n)];}).length],['lib','Hoje',N.filter(function(n){return String(n.em||'').slice(0,10)===hoje();}).length]]):'';
+    var m=X.app?'<div class="hd-s"><span><b>'+nNl+'</b> não lidas</span>'+(pode(q)?'<span><b>'+pend+'</b> para deliberar</span>':'')+'<span><b>'+nHj+'</b> hoje</span></div>':'';
+    var m0=X.app?metricasCmt([['total','Não lidas',N.filter(function(n){return !lidas[chaveLida(n)];}).length],['priority',pode(q)?'Para deliberar':'Diligências',pode(q)?pend:N.filter(function(n){return n.tipo==='diligencia'&&!lidas[chaveLida(n)];}).length],['lib','Hoje',N.filter(function(n){return String(n.em||'').slice(0,10)===hoje();}).length]]):'';
     var dia=null,corpo=X.aba==='categorias'?agruparNot(N,lidas):N.map(function(n){var d=String(n.em||'').slice(0,10),h='';if(d!==dia){dia=d;h='<h4 class="hero-not-dia">'+esc(d===hoje()?'Hoje':data(d)||'Sem data')+'</h4>';}return h+itemNot(n,lidas);}).join('');
     var monApp=$('mon-app')||MON_APP;if(monApp){MON_APP=monApp;if(monApp.parentNode)monApp.remove();}
     var fontes=c.querySelector('#hero-not-local');if(fontes)fontes.remove();/* 0.83.4: ordem de chegada | por tipo em ícones, na linha dos números, como no sino do Ex Officio */
     var ic=function(k,r,svg){return '<button type="button" class="hn-v" data-gx-a="'+k+'" aria-pressed="'+(X.aba===k)+'" title="'+r+'" aria-label="'+r+'"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+svg+'</svg></button>';};
     var vis='<span class="hn-vis" role="group" aria-label="Ordem das notificações">'+ic('cronologia','Ordem de chegada','<circle cx="12" cy="12" r="8"/><path d="M12 8v4l3 2"/>')+ic('categorias','Por tipo','<rect x="4" y="4" width="7" height="7" rx="1"/><rect x="13" y="4" width="7" height="7" rx="1"/><rect x="4" y="13" width="7" height="7" rx="1"/><rect x="13" y="13" width="7" height="7" rx="1"/>')+'</span>';
     var todas=X.app&&N.some(function(n){return !lidas[chaveLida(n)];})?'<p class="hn-todas"><button type="button" class="lnk gx-ler-todas" data-gx="ler-todas" title="Marcar todas as notificações como lidas">Marcar todas como lidas</button></p>':'';
-    c.innerHTML=painelGestao('Comunicação','', vis+'<button type="button" class="hn-pdf" data-gx="relatorio" title="Baixar relatório em PDF" aria-label="Baixar relatório em PDF">PDF</button>'+atualizaBtn('ler-del',X.lendo),m,'')+todas+(X.msg?'<p class="gx-msg">'+esc(X.msg)+'</p>':'')+(X.erro&&pode(q)?'<p class="gx-v err">'+esc(X.erro)+'</p>':'')+decidir+'<div id="hn-cheg-slot"></div>'+(X.erroApp?'<p class="gx-v err">'+esc(X.erroApp)+'</p>':!X.app?'<p class="muted gx-v">Lendo…</p>':corpo||'<p class="muted gx-v">Nenhuma notificação'+(X.aba==='categorias'?' nesta categoria':'')+'.</p>');if(hero){if(!fontes){fontes=document.createElement('section');fontes.id='hero-not-local';}c.append(fontes);if(window.MutaAlertas&&window.MutaAlertas.montarFontesNot)window.MutaAlertas.montarFontesNot(fontes);pintarRevisoes(c);}
+    c.innerHTML=painelGestao('Comunicação','', vis+atualizaBtn('ler-del',X.lendo),m,'')+todas+(X.msg?'<p class="gx-msg">'+esc(X.msg)+'</p>':'')+(X.erro&&pode(q)?'<p class="gx-v err">'+esc(X.erro)+'</p>':'')+'<div id="hn-cheg-slot"></div>'+decidir+(X.erroApp?'<p class="gx-v err">'+esc(X.erroApp)+'</p>':!X.app?'<p class="muted gx-v">Lendo…</p>':corpo||'<p class="muted gx-v">Nenhuma notificação'+(X.aba==='categorias'?' nesta categoria':'')+'.</p>');if(hero){if(!fontes){fontes=document.createElement('section');fontes.id='hero-not-local';}c.append(fontes);if(window.MutaAlertas&&window.MutaAlertas.montarFontesNot)window.MutaAlertas.montarFontesNot(fontes);pintarRevisoes(c);}
     /* 0.83.6: as Chegadas (monitor.js, #mon-app) entram aqui, abaixo do Para decidir, para quem vê o Monitoramento */
     var slot=c.querySelector('#hn-cheg-slot'),ma=MON_APP;if(slot&&ma){slot.appendChild(ma);if(window.MutaMonitor&&window.MutaMonitor.pintar)window.MutaMonitor.pintar();}
     marcarVistas();badges();
-  }
-  /* 0.83.6 · relatório da Comunicação em PDF: abre uma página de impressão (Salvar como PDF) com o Para decidir, as chegadas e as notificações */
-  function relatorio(){
-    var q=quem(),N=notificacoes(),lidas=leituraNot(),L=pode(q)?listas():{du:[],pe:[]},C=window.MutaMonitor&&MutaMonitor.lista?MutaMonitor.lista():[];
-    var e=function(v){return esc(v==null?'':v);},agora=new Date().toLocaleString('pt-BR');
-    var sec=function(t,linhas){return '<h2>'+e(t)+' <small>'+linhas.length+'</small></h2>'+(linhas.length?'<table><tbody>'+linhas.join('')+'</tbody></table>':'<p class="vz">Nada a registrar.</p>');};
-    var dec=L.du.map(function(d){return '<tr><td>Dúvida</td><td>'+e(d.numero||'')+'</td><td>'+e(d.texto||d.pergunta||'')+'</td><td>'+e(d.de||'')+'</td></tr>';}).concat(L.pe.map(function(p){return '<tr><td>'+e(p.tipo==='retirada'?'Retirada de pauta':'Adiamento')+'</td><td>'+e(p.numero||'')+'</td><td>'+e(p.motivo||p.texto||'')+'</td><td>'+e(p.de||'')+'</td></tr>';}));
-    var ch=C.map(function(x){return '<tr><td>'+e(String(x.em||'').slice(0,16).replace('T',' '))+'</td><td>'+e(x.k||'')+'</td><td>'+e(x.tarefa||'')+'</td><td>'+e((x.motivos||[]).join(', '))+'</td></tr>';});
-    var nt=N.map(function(n){return '<tr><td>'+e(String(n.em||'').slice(0,16).replace('T',' '))+'</td><td>'+e(n.titulo)+'</td><td>'+e([n.de,n.texto].filter(Boolean).join(' · '))+'</td><td>'+(lidas[chaveLida(n)]?'lida':'não lida')+'</td></tr>';});
-    var html='<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><title>Comunicação · '+e(agora)+'</title><style>body{font:12px/1.45 Georgia,serif;color:#203b39;margin:24px}h1{font-size:20px;margin:0}p.sub{color:#5c6b67;margin:2px 0 16px;font:11px system-ui}h2{font:700 11px system-ui;letter-spacing:.12em;text-transform:uppercase;color:#a57829;border-bottom:1px solid #d8d3c6;padding-bottom:4px;margin:18px 0 6px}h2 small{color:#5c6b67}table{width:100%;border-collapse:collapse;font:11px system-ui}td{border-bottom:1px solid #eee;padding:4px 6px;vertical-align:top}td:first-child{white-space:nowrap;color:#5c6b67}.vz{color:#5c6b67;font:11px system-ui}@media print{body{margin:12mm}}</style></head><body>'+
-      '<h1>Comunicação · Gab. A</h1><p class="sub">Gerado em '+e(agora)+' por '+e(q.usuario||'')+'</p>'+
-      (pode(q)?sec('Para decidir',dec):'')+(C.length||(window.MutaPerfil&&MutaPerfil.monitor())?sec('Chegadas nas tarefas',ch):'')+sec('Notificações',nt)+'</body></html>';
-    try{var w=window.open('','_blank');if(!w)throw 0;w.document.open();w.document.write(html);w.document.close();setTimeout(function(){try{w.focus();w.print();}catch(x){}},400);}
-    catch(er){var a=document.createElement('a');a.href=URL.createObjectURL(new Blob([html],{type:'text/html'}));a.download='comunicacao.html';a.click();}
   }
   function urgEtapa(a){
     return a.assinado?'conferir':a.dataLiberacao?'assinar':a.dataCorrecao?'liberar':a.dataMinuta?'corrigir':a.servidor?'minuta':'designar';
@@ -454,6 +463,11 @@
       .then(function () { return post({ acao: 'responder', id: id, texto: texto }); })
       .then(function () { delete X.conf[id]; delete X.nota[id]; X.msg = defere ? 'Pedido deferido e registrado na pauta. Cópia ao gestor.' : 'Pedido indeferido.'; if(window.MutaPauta&&window.MutaPauta.relerGestao)window.MutaPauta.relerGestao(); return lerDel(); })
       .catch(function (e) { if (bt) bt.disabled = false; X.msg = 'Não concluiu: ' + (e.message || 'erro'); pintarGestao(); });
+  }
+  function liberarVoto(cnj, sessao, bt) {
+    if (bt) bt.disabled = true;
+    post({ acao: 'liberar', cnj: cnj, sessao: sessao }).then(function () { X.msg = 'Liberação registrada no app · ' + cnj + '.'; return lerDel(); })
+      .catch(function (e) { if (bt) bt.disabled = false; X.msg = 'Não registrou: ' + (e.message || 'erro'); pintarGestao(); });
   }
   function assinar(cnj, bt) {
     if (bt) bt.disabled = true;
@@ -523,12 +537,13 @@
         if (x.hasAttribute('data-gx-copia')) return copiar(x);
         if(x.dataset.gxBoard){X.quadro=x.dataset.gxBoard.split(':')[1];return pintarUrg();}
         if(x.dataset.gxRead)return marcarNot(x.dataset.gxRead);
-        if(x.dataset.gx==='ler-todas')return marcarTodas();if(x.dataset.gx==='relatorio')return relatorio();
+        if(x.dataset.gx==='ler-todas')return marcarTodas();
         if(x.dataset.gxOpen){var BR=window.MutaProntuarioBridge;if(window.MutaAbas)window.MutaAbas.ir('pront');if(BR&&BR.abrirProcesso)BR.abrirProcesso(x.dataset.gxOpen);return;}
         if (x.dataset.gxA) { X.aba = x.dataset.gxA; X.msg = ''; return pintarGestao(); }
         if (x.dataset.gx === 'ler-del') { X.msg = '';if(cx.id==='del-app')lerRevisoes(); if(window.MutaAlertas&&window.MutaAlertas.lerFontesNot)window.MutaAlertas.lerFontesNot();return lerDel(); }
         if (x.dataset.gxResp) { X.resp[x.dataset.gxResp] = !X.resp[x.dataset.gxResp]; pintarGestao(); var ta = cx.querySelector('[data-gx-form="responder"][data-id="' + x.dataset.gxResp + '"] textarea'); if (ta) ta.focus(); return; }
         if (x.dataset.gxAss) return assinar(x.dataset.gxAss, x);
+        if (x.dataset.gxLib) return liberarVoto(x.dataset.gxLib, x.dataset.ses || '', x);
         if (x.dataset.gxDev) { X.dev[x.dataset.gxDev] = !X.dev[x.dataset.gxDev]; pintarGestao(); var td = cx.querySelector('[data-gx-form="devolver"] textarea'); if (td) td.focus(); return; }
         var pe = x.dataset.gxPe, id = x.dataset.id;
         if (pe === 'defere' || pe === 'indefere') { X.conf[id] = pe; return pintarGestao(); }

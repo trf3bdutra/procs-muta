@@ -1428,12 +1428,10 @@ html[data-tema=escuro] #del-app .hn-i{background:#1e3747}
 #del-app .hn-todas{margin:-2px 0 4px;text-align:right;font-size:11px}
 /* 0.83.5 · Produção (antes Corretor): o cabeçalho já mostra Revisão | Gerador, sem título repetido na página */
 html:not([data-hero-simples]) #panel-min .hero-v53-page-head{display:none}
-/* 0.83.6 · Comunicação: Chegadas abaixo do Para decidir, PDF, ícone "abrir no PJe" */
+/* 0.83.6 · Comunicação: Chegadas, ícone "abrir no PJe" (o PDF saiu na 0.83.9) */
 .pje-abrir{all:unset;cursor:pointer;display:inline-grid;place-items:center;width:20px;height:20px;margin:0 2px;border-radius:4px;color:var(--cmt-green,#235a55);vertical-align:middle}
 .pje-abrir:hover{background:var(--hover,#efece3)}.pje-abrir:focus-visible{outline:2px solid var(--cmt-gold,#a57829)}
 .pje-abrir.on{opacity:.5;cursor:progress}.pje-abrir.err{color:#a7433d}
-.hn-pdf{all:unset;cursor:pointer;height:26px;padding:0 8px;border:1px solid var(--line,#d8d3c6);border-radius:6px;font:700 10px ui-monospace,monospace;letter-spacing:.08em;color:var(--muted-fg)}
-.hn-pdf:hover{color:var(--fg);border-color:var(--muted-fg)}
 #panel-del #mon-app{margin:0 0 10px}
 #panel-del .hn-sec{border:1px solid var(--line,#d8d3c6);border-radius:8px;background:var(--card,#fff);padding:0 10px;margin:0 0 10px}
 #panel-del .hn-sec>summary{display:flex;align-items:center;gap:8px;padding:8px 0;cursor:pointer;list-style:none}
@@ -1455,3 +1453,17 @@ html[data-tema=escuro] #panel-del .hn-sec{background:#132835}
 #ronda-app .rd-tar{margin-top:12px;padding-top:10px;border-top:1px dashed var(--line,#d8d3c6)}
 #ronda-app .rd-prog{display:block;width:100%;height:6px;margin:2px 0 8px;accent-color:var(--cmt-green,#235a55)}
 /* fim do bloco 0.83.4 */
+/* 0.83.9 · Comunicação: dois painéis expansíveis no mesmo padrão (.hn-sec) — Recém-chegados ao gabinete e Para deliberar —
+   e, dentro do Para deliberar, três subpainéis (.hn-sub) com a mesma linha de título, um nível abaixo */
+#panel-del .hn-sec>summary .hn-ind{font-family:inherit;font-size:10px;font-weight:600}
+#panel-del .hn-sec>summary .hn-ind:not(.hn-n-urg){border-style:dashed}
+#panel-del .hn-sub{border-top:1px solid var(--line,#d8d3c6)}
+#panel-del .hn-sub>summary{display:flex;align-items:center;gap:8px;padding:7px 0;cursor:pointer;list-style:none}
+#panel-del .hn-sub>summary::-webkit-details-marker{display:none}
+#panel-del .hn-sub>summary::before,#panel-del .hn-sec>summary::before{content:'▸';font-size:9px;color:var(--muted-fg);transition:transform .15s}
+#panel-del :is(.hn-sub,.hn-sec)[open]>summary::before{transform:rotate(90deg)}
+#panel-del .hn-sub>summary b{font-size:11.5px;font-weight:650}
+#panel-del .hn-sub[open]{padding-bottom:6px}
+#panel-del .hn-sub .gx-it{margin:0 0 6px}
+#panel-del .hn-vz{margin:0 0 6px 15px;font-size:11px}
+/* fim do bloco 0.83.9 */

@@ -349,10 +349,11 @@ test('Pauta abre o Controle de pauta do site; Solicitações e Sustentações no
     assert.deepEqual(await pg.$$eval('#pauta-app [data-pa^="aba:"]', L => L.map(b => b.textContent)), ['Solicitações', 'Sustentações']);
     await pg.click('#pauta-app [data-pa="aba:so"]');
     await pg.waitForFunction(() => /Sustenta/.test(document.querySelector('#pauta-app').textContent), null, { timeout: 10000 });
-    /* 0.83.6: a Comunicação (antes Notificações) traz as Chegadas e o PDF */
+    /* 0.83.6: a Comunicação (antes Notificações) traz as Chegadas (0.83.9: Recém-chegados ao gabinete; sem o PDF) */
     await pg.evaluate(() => { const t = document.getElementById('tab-del'); t.hidden = false; t.click(); });
     await pg.waitForSelector('#panel-del #mon-app .mo-cheg', { timeout: 15000 });
-    assert.ok(await pg.$('#del-app [data-gx="relatorio"]'), 'botão do PDF');
+    assert.equal(await pg.$('#del-app [data-gx="relatorio"]'), null, '0.83.9: o PDF saiu da Comunicação');
+    assert.match(await pg.$eval('#panel-del .mo-cheg>summary', e => e.textContent), /Recém-chegados ao gabinete/);
     assert.deepEqual(P.erros, []);
   } finally { await P.fim(); }
 });

@@ -65,8 +65,13 @@
   function pintar() {
     vistaAplicar();
     if (!(window.MutaPerfil && MutaPerfil.monitor())) { host.innerHTML = ''; return; }
-    var L = lista(), urg = L.filter(function (x) { return x.urg; }).length;
-    host.innerHTML = '<details class="hn-sec mo-cheg"' + (M.fechado ? '' : ' open') + '><summary><b>Chegadas nas tarefas</b><span class="hn-n' + (urg ? ' hn-n-urg' : '') + '">' + L.length + (urg ? ' · ' + urg + ' urgentes' : '') + '</span>' +
+    var L = lista(), urg = L.filter(function (x) { return x.urg; });
+    /* 0.83.9 · Recém-chegados ao gabinete, no padrão dos painéis da Comunicação: total e o indicador de urgências, liminares e tutelas */
+    var ind = { lim: 0, tut: 0, urg: 0 };
+    urg.forEach(function (x) { var m = (x.motivos || []).join(' ').toLowerCase(); if (/liminar/.test(m)) ind.lim++; else if (/tutela/.test(m)) ind.tut++; else ind.urg++; });
+    var partes = [ind.urg ? ind.urg + (ind.urg > 1 ? ' urgências' : ' urgência') : '', ind.lim ? ind.lim + (ind.lim > 1 ? ' liminares' : ' liminar') : '', ind.tut ? ind.tut + (ind.tut > 1 ? ' tutelas' : ' tutela') : ''].filter(Boolean);
+    host.innerHTML = '<details class="hn-sec mo-cheg"' + (M.fechado ? '' : ' open') + '><summary><b>Recém-chegados ao gabinete</b><span class="hn-n">' + L.length + '</span>' +
+      '<span class="hn-n hn-ind' + (urg.length ? ' hn-n-urg' : '') + '" title="Urgências, liminares e tutelas entre os recém-chegados">' + (partes.length ? partes.join(' · ') : 'sem urgências, liminares ou tutelas') + '</span>' +
       (gestorReal() ? '<button type="button" class="lnk mo-quem-b" data-mo="quem" aria-expanded="' + M.quemAberto + '">Quem vê</button>' : '') + '</summary>' +
       (M.quemAberto ? quemHtml() : '') +
       '<div class="mo-h"><span class="seg mo-seg" role="group" aria-label="Período"><button type="button" data-mo="dias:1" aria-pressed="' + (M.dias === 1) + '">Hoje</button><button type="button" data-mo="dias:3" aria-pressed="' + (M.dias === 3) + '">3 dias</button><button type="button" data-mo="dias:7" aria-pressed="' + (M.dias === 7) + '">7 dias</button></span></div>' +
