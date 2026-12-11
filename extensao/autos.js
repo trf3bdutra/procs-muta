@@ -205,7 +205,8 @@ function extrairIntegra() {
 /* versão simples (servidor e assessor): lidos os autos, grava sem perguntar o que ainda não está no acervo;
    a gravação junta por documento (api/_ficha.js › juntarAutos), então uma leitura nova só acrescenta o que mudou */
 function gravarSozinho() {
-  if (!((window.MutaPerfil && MutaPerfil.simples()) || A.forcar) || !lidoDoProcesso() || sigBloq() || A.grav) return;
+  /* 0.82.4: no painel no padrão da Pauta o inteiro teor também é gravado sozinho (não há aba Autos) */
+  if (!((window.MutaPerfil && MutaPerfil.simples()) || A.forcar || (window.MutaGabinete && MutaGabinete.hpAtivo && MutaGabinete.hpAtivo())) || !lidoDoProcesso() || sigBloq() || A.grav) return;
   /* só o que ainda não foi gravado nesta leitura; o já gravado fica desmarcado (0.81) */
   lista().forEach(function (d) { if (!docBloq(d)) A.sel[d.id] = !A.gravados[d.id]; });
   var fim = function () { if (!A.forcar) return; var k = Muta.chaveProcesso(A.cnj); A.forcar = false;

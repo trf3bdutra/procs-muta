@@ -214,7 +214,7 @@ test('painel 0.82: padrão da Pauta — abas, sigilo no cartão, gravação na f
   const P = await abrir({ processo: CNJ, origem: {}, triagem: { 'Tipo de Julgamento': 'Apelação' }, producao: {}, pauta: {}, controles: {} }, { sigilo: 'Segredo de Justiça', liberado: false, porque: '' }, 'pauta');
   try {
     const { pg } = P;
-    assert.deepEqual(await pg.$$eval('#gab .hp-tabs [data-hp]', L => L.map(x => x.dataset.hp)), ['aco', 'tri', 'pro', 'autos']);
+    assert.deepEqual(await pg.$$eval('#gab .hp-tabs [data-hp]', L => L.map(x => x.dataset.hp)), ['aco', 'tri', 'pro']);
     assert.ok(await pg.$('#gab .hp-steps .hp-e[data-et]'), 'etapas clicáveis no cabeçalho');
     await pg.waitForFunction(() => /Segredo de Justiça/.test((document.querySelector('#gab .hp-card') || {}).textContent || ''), null, { timeout: 15000 });
     assert.equal(await pg.evaluate(() => window.MutaSigilo.bloqueado()), true);
@@ -225,14 +225,19 @@ test('painel 0.82: padrão da Pauta — abas, sigilo no cartão, gravação na f
     assert.equal(await pg.$('#gab .hp-body [data-fk="triagem.Preparo - ID comprovante"]'), null, 'sem preparo comprovado, o comprovante fica fora');
     await pg.fill(adv, 'Advogada X'); await pg.dispatchEvent(adv, 'change');
     await pg.waitForFunction(() => window.MutaGabinete.V('triagem', 'Representação - Advogado') === 'Advogada X', null, { timeout: 5000 });
-    await pg.click('#gab .hp-mais[data-hp-mais="tri:0"]');
+    await pg.click('#gab .hp-mais[data-hp-ver="triagem.Recurso relacionado"]');
     await pg.waitForSelector('#gab .hp-body [data-fk="triagem.Recurso relacionado"]', { timeout: 15000 });
     await pg.click('#gab [data-hp-ficha]');
     await pg.waitForSelector('#gab .hp-ficha .hp-fb', { timeout: 15000 });
     await pg.click('#gab [data-hp-ficha-x]');
     await pg.waitForSelector('#gab .hp-ficha', { state: 'detached', timeout: 15000 });
-    await pg.click('#gab [data-hp="autos"]');
-    await pg.waitForSelector('#gab .hp-body[data-hp-aba="autos"]', { timeout: 15000 });
+    /* 0.82.4: sem aba Autos; na Triagem só o cartão do inteiro teor (sigiloso: não lê nem grava, sem botão de ler) */
+    await pg.click('#gab [data-hp="tri"]');
+    await pg.waitForSelector('#gab .hp-autos .hp-au-d.sg', { timeout: 15000 });
+    assert.equal(await pg.$('#gab .hp-autos [data-au="ler"]'), null);
+    /* Em dobro e Dispensa DPU são caixas de marcar, como na Pauta */
+    await pg.check('#gab [data-hp-ck="triagem.Tempest - Dobro"]');
+    await pg.waitForFunction(() => String(window.MutaGabinete.V('triagem', 'Tempest - Dobro')) === '2', null, { timeout: 5000 });
     assert.equal(await pg.evaluate(() => window.MutaSigilo.bloqueado()), true);
     assert.deepEqual(P.erros, []);
   } finally { await P.fim(); }
