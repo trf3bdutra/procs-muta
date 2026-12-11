@@ -81,3 +81,8 @@ test('Mural: endereço limpo na raiz (gabinete-cmt.com, sem #inicio)',()=>{
  assert.match(html,/history\.replaceState\(null,'',v==='inicio'\?location\.pathname\+location\.search:'#'\+/);
  assert.match(html,/history\.replaceState\(null,'','\/'\+\(\/\^#\(\?:inicio\|mural\)\$\/\.test\(location\.hash\)\?'':location\.hash\)\)/);
 });
+
+test('Publicação: vocabulário e ida para a raiz ficam fora do bloco do favicon (que a publicação substitui)',()=>{
+ const fav=html.slice(html.indexOf('<!-- favicon:cmt'),html.indexOf('<!-- /favicon:cmt -->'));
+ assert.doesNotMatch(fav,/voc:inicio|mora na raiz/);assert.match(html,/<!-- voc:fim -->/);assert.match(html,/mora na raiz do site/);
+});
