@@ -1275,4 +1275,9 @@ html[data-tema=escuro] #gab .hp-cs-t{color:#dfe6e8}
 #gab .hp-comp{display:flex;align-items:center;gap:10px;margin:4px 0 8px}
 #gab .hp-comp small{font-size:11px;color:var(--hp-rot)}
 #gab .hp-comp a{text-decoration:none}
+/* 0.82.15 · etiqueta dupla: classe (azul) | tipo de julgamento (roxo) */
+#gab .hp-tg2{display:inline-flex;align-items:stretch;border-radius:4px;overflow:hidden;font:600 10.5px ui-monospace,SFMono-Regular,Consolas,monospace;line-height:1;max-width:62%}
+#gab .hp-tg2 b{background:#e5edf3;color:#1b5878;padding:3px 6px;font-weight:600;white-space:nowrap}
+#gab .hp-tg2 i{background:#ece6f3;color:#5b3f86;padding:3px 6px;font-style:normal;font-family:Inter,system-ui,sans-serif;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+html[data-tema=escuro] #gab .hp-tg2 b{background:#1e3747;color:#9fc3dd}html[data-tema=escuro] #gab .hp-tg2 i{background:#2e2742;color:#c8b6e6}
 /* fim do bloco 0.82 */
