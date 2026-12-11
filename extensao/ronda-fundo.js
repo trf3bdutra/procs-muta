@@ -114,5 +114,61 @@
     return true;
   });
 
-  self.HeroRonda = { rondar: rondar, diferenca: diferenca, abrirAutos: abrirAutos };
+  /* 0.83.7 · ronda, 2ª frente: a tarefa "[Sessão] Aguardando a sessão". Para cada processo da pauta do app (os CNJ vêm do painel),
+     abre a página da tarefa (movimentar.seam, como quem clica no processo) e lê as caixas "Liberar relatório", "Liberar voto" e
+     "Liberar ementa". Só lê: não marca, não salva, não movimenta. Roda dentro de uma aba do PJe já logada. */
+  var TAREFA_SESSAO = '[Sessão] Aguardando a sessão';
+  function rondarTarefa(data, cnjs) {
+    var alvo = (cnjs || []).map(function (n) { return String(n || '').replace(/\D/g, ''); }).filter(function (n) { return n.length === 20; });
+    if (!alvo.length) return Promise.resolve({ ok: false, erro: 'a pauta do aplicativo não tem processos' });
+    return chrome.tabs.query({ url: 'https://pje2g.trf3.jus.br/*' }).then(function (abas) {
+      if (!abas || !abas.length) throw new Error('abra o PJe numa aba e entre com o seu login');
+      return chrome.scripting.executeScript({ target: { tabId: abas[0].id }, args: [TAREFA_SESSAO, alvo], func: function (tarefa, alvo) {
+        var base = '/pje/seam/resource/rest/pje-legacy/painelUsuario/', quer = {}; alvo.forEach(function (n) { quer[n] = 1; });
+        var dg = function (s) { return String(s || '').replace(/\D/g, ''); };
+        function pagina(p) {
+          return fetch(base + 'recuperarProcessosTarefaPendenteComCriterios/' + encodeURIComponent(tarefa) + '/false', { method: 'POST', credentials: 'include', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ numeroProcesso: '', competencia: '', etiquetas: [], page: p, maxResults: 100 }) })
+            .then(function (r) { if (!r.ok) throw new Error('o PJe recusou a lista da tarefa (' + r.status + ')'); return r.json(); });
+        }
+        function todas() {
+          var L = [];
+          return (function passo(p) { return pagina(p).then(function (j) { L = L.concat(j.entities || []); return (j.entities || []).length === 100 && L.length < (j.count || 0) && p < 20 ? passo(p + 1) : L; }); })(0);
+        }
+        function caixas(e) {
+          return fetch('/pje/Processo/movimentar.seam?idProcesso=' + e.idProcesso + '&newTaskId=' + e.idTaskInstance, { credentials: 'include' }).then(function (r) { return r.text(); }).then(function (h) {
+            var d = new DOMParser().parseFromString(h, 'text/html'), o = { numero: e.numeroProcesso };
+            Array.prototype.forEach.call(d.querySelectorAll('input[type=checkbox]'), function (c) {
+              var nm = String(c.name || c.id || ''); if (/checkLiberarRelatorio$/.test(nm)) o.rel = c.checked; else if (/checkLiberarVoto$/.test(nm)) o.voto = c.checked; else if (/checkLiberarEmenta$/.test(nm)) o.ementa = c.checked;
+            });
+            if (o.rel === undefined && o.voto === undefined && o.ementa === undefined) o.semCaixas = true;
+            return o;
+          }, function () { return { numero: e.numeroProcesso, erro: true }; });
+        }
+        return todas().then(function (L) {
+          var meus = L.filter(function (e) { return quer[dg(e.numeroProcesso)]; }), achados = {}, R = [], i = 0;
+          meus.forEach(function (e) { achados[dg(e.numeroProcesso)] = 1; });
+          function trab() { if (i >= meus.length) return Promise.resolve(); var e = meus[i++]; return caixas(e).then(function (o) { R.push(o); return trab(); }); }
+          return Promise.all([trab(), trab(), trab(), trab()]).then(function () {
+            return { ok: true, tarefa: tarefa, naTarefa: L.length, lidos: R, fora: alvo.filter(function (n) { return !achados[n]; }) };
+          });
+        });
+      } });
+    }).then(function (res) {
+      var r = res && res[0] && res[0].result;
+      if (!r || !r.ok) return { ok: false, erro: (r && r.erro) || 'o PJe não respondeu' };
+      var tres = [], parcial = [], nada = [];
+      r.lidos.forEach(function (o) { if (o.erro || o.semCaixas) return; var n = (o.rel ? 1 : 0) + (o.voto ? 1 : 0) + (o.ementa ? 1 : 0); (n === 3 ? tres : n ? parcial : nada).push(o); });
+      var out = { ok: true, data: data, tarefa: r.tarefa, lidoEm: new Date().toISOString(), total: alvo.length, liberados: tres, parciais: parcial, semLiberar: nada,
+        semCaixas: r.lidos.filter(function (o) { return o.semCaixas; }).map(function (o) { return o.numero; }), erros: r.lidos.filter(function (o) { return o.erro; }).map(function (o) { return o.numero; }), fora: r.fora };
+      var g = {}; g['hero-ronda-tarefa:' + data] = out;
+      return chrome.storage.local.set(g).then(function () { return out; });
+    }).catch(function (e) { return { ok: false, erro: e.message || String(e) }; });
+  }
+  chrome.runtime.onMessage.addListener(function (msg, _s, responder) {
+    if (!msg || msg.tipo !== 'hero-ronda-tarefa') return;
+    rondarTarefa(msg.data, msg.cnjs).then(responder);
+    return true;
+  });
+
+  self.HeroRonda = { rondar: rondar, diferenca: diferenca, abrirAutos: abrirAutos, rondarTarefa: rondarTarefa };
 })();

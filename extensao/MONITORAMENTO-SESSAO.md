@@ -86,6 +86,15 @@ Não é a fonte de minuta nem de liberação. Fica disponível para cruzamentos.
 - A ronda da sessão completa isso em bloco, sem abrir processo. Quando a pessoa abre o processo, a leitura do editor continua valendo e deve bater com a da ronda. Se divergir, prevalece a mais recente.
 - `sessao.js` existe na extensão: conferir o que já faz antes de criar módulo novo. [VALIDAR]
 
+### 2.6 Segunda frente da ronda: a tarefa (0.83.7)
+
+Autorizada pelo gestor em 11/12/2026, só para os processos da pauta do app.
+
+- Lista: `recuperarProcessosTarefaPendenteComCriterios/[Sessão] Aguardando a sessão/false`, paginada de 100 em 100; fica só o que está na pauta do app (`/api/pauta?data=`).
+- Caixas: a página da tarefa de cada processo (`/pje/Processo/movimentar.seam?idProcesso=<id>&newTaskId=<idTaskInstance>`), lida por GET, traz `…:checkLiberarRelatorio`, `…:checkLiberarVoto` e `…:checkLiberarEmenta` com o estado marcado. Quatro leituras por vez; nada é marcado, salvo nem movimentado. Para o PJe, equivale a abrir cada tarefa.
+- O texto da minuta não vem nessa página (o editor carrega à parte).
+- Resultado em `chrome.storage.local "hero-ronda-tarefa:<data>"`: liberados (as três caixas), parciais, nada liberado, fora da tarefa, sem caixas e erros (`ronda-fundo.js › rondarTarefa`, `ronda.js › tarefaHtml`).
+
 ## 3. Frentes acompanhadas
 
 1. **Processos relatados pelo Gab. A.** Para cada processo: voto lançado, liberação, posição dos demais gabinetes, vista, destaque, sustentação oral, preferência, adiado ou retirado (ligado aos "Retidos" do Ex Officio), notas novas e proclamação pendente de revisão.

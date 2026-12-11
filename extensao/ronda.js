@@ -12,7 +12,7 @@
   var host = document.getElementById('ronda-app');
   if (!host || !window.chrome || !chrome.runtime || !chrome.storage) return;
   var URL_SESSAO = 'https://pje2g.trf3.jus.br/pje/Painel/painel_usuario/sessao.seam?idsess_=';
-  var R = { cal: null, lendo: false, erroCal: '', sessoes: {}, vinc: {}, res: {}, rodando: {}, erro: {}, msg: {}, editar: '', abertas: {}, outro: '' };
+  var R = { tar: {}, rodTar: {}, erroTar: {}, cal: null, lendo: false, erroCal: '', sessoes: {}, vinc: {}, res: {}, rodando: {}, erro: {}, msg: {}, editar: '', abertas: {}, outro: '' };
 
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
   function hora(iso) { if (!iso) return ''; var d = new Date(iso); return isNaN(d) ? '' : d.toLocaleString('pt-BR', { day: '2-digit', month: '2-digit', hour: '2-digit', minute: '2-digit' }); }
@@ -59,12 +59,45 @@
     }).catch(function () {});
   }
   function lerResultados() {
-    var ids = ativas().map(vinculo).filter(Boolean).map(function (v) { return v.id; });
+    var ids = ativas().map(vinculo).filter(Boolean).map(function (v) { return v.id; }), datas = ativas().map(function (s) { return s.date; });
     if (R.outro) ids.push(R.outro);
-    if (!ids.length) return Promise.resolve();
-    return chrome.storage.local.get(ids.map(function (k) { return 'hero-ronda:' + k; })).then(function (o) {
+    if (!ids.length && !datas.length) return Promise.resolve();
+    return chrome.storage.local.get(ids.map(function (k) { return 'hero-ronda:' + k; }).concat(datas.map(function (d) { return 'hero-ronda-tarefa:' + d; }))).then(function (o) {
       ids.forEach(function (k) { if (o['hero-ronda:' + k]) R.res[k] = o['hero-ronda:' + k]; });
+      datas.forEach(function (d) { if (o['hero-ronda-tarefa:' + d]) R.tar[d] = o['hero-ronda-tarefa:' + d]; });
     }).catch(function () {});
+  }
+  /* 0.83.7 · 2ª frente: as caixas de liberação na tarefa "[Sessão] Aguardando a sessão", para os processos da pauta do app */
+  function rondarTarefa(date) {
+    if (R.rodTar[date] || !on()) return Promise.resolve();
+    R.rodTar[date] = true; delete R.erroTar[date]; pintar();
+    var limite = new Promise(function (r) { setTimeout(function () { r({ ok: false, erro: 'a leitura da tarefa passou de 8 minutos; tente de novo' }); }, 480000); });
+    return ses().api('/api/pauta?data=' + encodeURIComponent(date)).then(function (j) {
+      var L = ((j && j.itens) || []).length ? j.itens : ((j && j.previa) || []);
+      return Promise.race([chrome.runtime.sendMessage({ tipo: 'hero-ronda-tarefa', data: date, cnjs: L.map(function (i) { return i.cnj; }) }), limite]);
+    }).then(function (r) { if (r && r.ok) R.tar[date] = r; else R.erroTar[date] = (r && r.erro) || 'sem resposta da extensão'; },
+      function (e) { R.erroTar[date] = e.message || String(e); })
+      .then(function () { delete R.rodTar[date]; pintar(); });
+  }
+  function fmtN(n) { var d = String(n || '').replace(/\D/g, ''); return d.length === 20 ? d.slice(0, 7) + '-' + d.slice(7, 9) + '.' + d.slice(9, 13) + '.' + d[13] + '.' + d.slice(14, 16) + '.' + d.slice(16) : String(n || ''); }
+  function listaTar(t, L, aberto, rot) {
+    if (!L || !L.length) return '';
+    return '<details class="rd-l"' + (aberto ? ' open' : '') + '><summary><b>' + esc(t) + '</b> <span class="rd-n">' + L.length + '</span></summary><ol>' +
+      L.map(function (o) { var n = typeof o === 'string' ? fmtN(o) : o.numero; return '<li><code>' + esc(n) + '</code>' + pjeBtn(n) + (rot && typeof o !== 'string' ? ' <span class="muted">· ' + esc(rot(o)) + '</span>' : '') + '</li>'; }).join('') + '</ol></details>';
+  }
+  function tarefaHtml(d) {
+    var t = R.tar[d], h = '<div class="rd-tar"><span class="rd-eb">Na tarefa · Aguardando a sessão</span>';
+    if (R.rodTar[d]) h += '<p class="status" role="status">Lendo as caixas de liberação na tarefa (uns 2 a 3 minutos)…' + (t && t.ok ? ' Abaixo, a última leitura.' : '') + '</p>';
+    if (R.erroTar[d]) h += '<p class="status err" role="status">Leitura da tarefa não concluída: ' + esc(R.erroTar[d]) + '</p>';
+    if (!t || !t.ok) return h + (R.rodTar[d] ? '' : '<p class="muted rd-dica">Ainda sem leitura da tarefa. "Rondar agora" lê o painel e a tarefa.</p>') + '</div>';
+    var falta = function (o) { return ['relatório', 'voto', 'ementa'].filter(function (x, i) { return !o[['rel', 'voto', 'ementa'][i]]; }).join(', ') + ' sem liberar'; };
+    return h + '<div class="rd-num">' +
+      '<div><b>' + t.liberados.length + '</b><span>Relatório, voto e ementa liberados</span></div>' +
+      '<div class="rd-pen"><b>' + t.parciais.length + '</b><span>Liberação parcial</span></div>' +
+      '<div class="rd-sem"><b>' + t.semLiberar.length + '</b><span>Nada liberado</span></div></div>' +
+      '<p class="muted rd-meta">' + t.total + ' processos na pauta do app · leitura de ' + esc(hora(t.lidoEm)) + (t.fora.length ? ' · ' + t.fora.length + ' fora da tarefa' : '') + '</p>' +
+      listaTar('Nada liberado', t.semLiberar, true) + listaTar('Liberação parcial', t.parciais, false, falta) + listaTar('Liberados', t.liberados, false) +
+      listaTar('Fora da tarefa Aguardando a sessão', t.fora, false) + listaTar('Sem as caixas de liberação na página', t.semCaixas, false) + listaTar('Não lidos (erro)', t.erros, false) + '</div>';
   }
 
   /* ---------- ligação da pauta com a sessão do PJe ---------- */
@@ -152,10 +185,12 @@
       (v ? '' : '<p class="muted rd-dica">Abra a sessão uma vez no Painel do magistrado na sessão e ela se liga sozinha pela data, ou digite o id (o número depois de "ID #" no cabeçalho do painel).</p>');
   }
   function corpoPauta(s) {
-    var v = vinculo(s), d = s.date;
+    var v = vinculo(s), d = s.date, ocupado = (v && R.rodando[v.id]) || R.rodTar[d];
+    /* 0.83.7: "Rondar agora" lê as duas frentes — o Painel do magistrado (voto e liberação pelo resumo) e a tarefa (caixas de liberação) */
     return ligacao(s, v) + (R.msg[d] ? '<p class="status" role="status">' + esc(R.msg[d]) + '</p>' : '') +
-      (v ? '<div class="rd-c"><button type="button" class="btn solid sm" data-rd="rondar:' + esc(v.id) + '"' + (R.rodando[v.id] ? ' disabled' : '') + '>Rondar agora</button>' +
-        (R.res[v.id] && R.res[v.id].lidoEm ? '<span class="muted">última ronda ' + esc(hora(R.res[v.id].lidoEm)) + '</span>' : '') + '</div>' + resultado(v.id) : '');
+      '<div class="rd-c"><button type="button" class="btn solid sm" data-rd="rondar2:' + esc(d) + '"' + (ocupado ? ' disabled' : '') + '>Rondar agora</button>' +
+        (v && R.res[v.id] && R.res[v.id].lidoEm ? '<span class="muted">última ronda ' + esc(hora(R.res[v.id].lidoEm)) + '</span>' : '') + '</div>' +
+      (v ? '<span class="rd-eb rd-eb2">No Painel do magistrado</span>' + resultado(v.id) : '') + tarefaHtml(d);
   }
   function infoPauta(s) {
     var n = s.processos ? s.processos + ' processos na pauta' : s.previa ? s.previa + ' na prévia' : '';
@@ -186,7 +221,7 @@
     h += '<details class="rd-outra"' + (R.outro ? ' open' : '') + '><summary>Rondar outra sessão do PJe pelo id</summary>' +
       '<form class="rd-c" data-rd-outra><input name="id" inputmode="numeric" placeholder="id da sessão" aria-label="Id da sessão" value="' + esc(R.outro) + '">' +
       '<button type="submit" class="btn line sm"' + (R.outro && R.rodando[R.outro] ? ' disabled' : '') + '>Rondar agora</button></form>' + (R.outro ? resultado(R.outro) : '') + '</details>';
-    host.innerHTML = h + '<p class="muted rd-rod">Só leitura do PJe: a ronda abre o painel da sessão numa aba de fundo, conta os votos do gabinete e fecha.</p></section>';
+    host.innerHTML = h + '<p class="muted rd-rod">Só leitura do PJe: a ronda abre o painel da sessão numa aba de fundo e conta os votos do gabinete; depois abre, um a um, os processos da pauta na tarefa Aguardando a sessão e lê as caixas de liberação. Nada é marcado nem salvo.</p></section>';
     document.dispatchEvent(new CustomEvent('hero:pautas', { detail: { n: A.length } }));
   }
 
@@ -194,6 +229,7 @@
     var b = e.target.closest && e.target.closest('[data-rd]'); if (!b) return;
     var a = b.dataset.rd, k = a.slice(a.indexOf(':') + 1);
     if (/^rondar:/.test(a)) rondar(k);
+    else if (/^rondar2:/.test(a)) { var s2 = (R.cal || []).find(function (x) { return x.date === k; }), v2 = s2 && vinculo(s2); if (v2) rondar(v2.id); rondarTarefa(k); }
     else if (/^editar:/.test(a)) { R.editar = k; pintar(); var i = host.querySelector('[data-rd-vinc="' + k + '"] input'); if (i) i.focus(); }
     else if (a === 'cancelar') { R.editar = ''; pintar(); }
   });

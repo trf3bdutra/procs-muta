@@ -1450,4 +1450,7 @@ html[data-tema=escuro] #panel-del .hn-sec{background:#132835}
 #del-app .hero-gestao-inline{flex-wrap:nowrap!important;align-items:center}
 #del-app .hero-gestao-inline .hd-s{flex:1 1 auto;min-width:0;gap:2px 8px}
 #del-app .hero-gestao-tools{flex:none;gap:4px!important}
+/* 0.83.7 · ronda em duas frentes */
+#ronda-app .rd-eb2{margin:10px 0 4px}
+#ronda-app .rd-tar{margin-top:12px;padding-top:10px;border-top:1px dashed var(--line,#d8d3c6)}
 /* fim do bloco 0.83.4 */

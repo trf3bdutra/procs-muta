@@ -87,3 +87,12 @@ test('Notificações: uma lista e um lido no app e na extensão', () => {
   assert.match(g, /<b>Para decidir<\/b>/); assert.match(g, /Abrir o mesmo quadro no Ex Officio/);
   assert.match(f, /lidas\[e\.id \+ '\|' \+ e\.time\]/);
 });
+
+/* 0.83.7 · 2ª frente: caixas de liberação na tarefa Aguardando a sessão, só leitura */
+test('ronda 0.83.7: frente da tarefa só lê as caixas de liberação', () => {
+  const f = ler('extensao/ronda-fundo.js'), r = ler('extensao/ronda.js');
+  assert.match(f, /\[Sessão\] Aguardando a sessão/); assert.match(f, /checkLiberarRelatorio\$/); assert.match(f, /checkLiberarVoto\$/); assert.match(f, /checkLiberarEmenta\$/);
+  assert.match(f, /movimentar\.seam\?idProcesso=/);
+  assert.doesNotMatch(f.slice(f.indexOf('function rondarTarefa')), /method: 'POST'[^\n]*movimentar|\.click\(\)|checked = true/);
+  assert.match(r, /data-rd="rondar2:/); assert.match(r, /hero-ronda-tarefa/);
+});
