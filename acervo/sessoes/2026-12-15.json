@@ -3,7 +3,7 @@
  "versao": 1,
  "nome": "15/12/2026",
  "date": "2026-12-15",
- "atualizadoEm": "2026-12-11T23:00:49.746Z",
+ "atualizadoEm": "2026-12-11T23:01:04.272Z",
  "itens": [
   {
    "cnj": "5007018-67.2024.4.03.6000",
@@ -4800,7 +4800,7 @@
    "criterioCorrecao": "regra · tema",
    "julgamento": "",
    "resultado": "",
-   "dataMinuta": "",
+   "dataMinuta": "2026-12-11",
    "dataCorrecao": "",
    "dataLiberacao": "",
    "obs": "",
@@ -4852,8 +4852,9 @@
      "item": 94,
      "autos": 0
     },
-    "editadoPor": "Index",
-    "resJulg": "Proposta: recurso inominado (ID 367257782) recebido como apelação contra a improcedência; pede gratuidade para dispensa do preparo. Não há decisão sobre a gratuidade pedida no recurso; o autor recolheu as custas iniciais (IDs 367257566 e 367257567): apreciar no voto (artigo 99, § 7º, do CPC). A informação de irregularidade (ID 367257562) é formulário padrão; o juízo só exigiu comprovante de endereço (despacho ID 367257569), sem determinação sobre a procuração. Paradigma: não há precedente direto do Relator; aplicar os temas indicados."
+    "editadoPor": "Bruno",
+    "resJulg": "Proposta: recurso inominado (ID 367257782) recebido como apelação contra a improcedência; pede gratuidade para dispensa do preparo. Não há decisão sobre a gratuidade pedida no recurso; o autor recolheu as custas iniciais (IDs 367257566 e 367257567): apreciar no voto (artigo 99, § 7º, do CPC). A informação de irregularidade (ID 367257562) é formulário padrão; o juízo só exigiu comprovante de endereço (despacho ID 367257569), sem determinação sobre a procuração. Paradigma: não há precedente direto do Relator; aplicar os temas indicados.",
+    "editadoEm": "2026-12-11T23:01:04.272Z"
    }
   },
   {
