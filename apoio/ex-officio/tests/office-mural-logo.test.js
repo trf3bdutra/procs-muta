@@ -37,8 +37,10 @@ test('Prontuário: precedentes relacionados vêm do Ementário, com link para o 
 
 test('prontuário: botões do topo numa linha de pills; painel esquerdo com buscador rápido no rodapé; sem contador solto', () => {
   const app = require('fs').readFileSync(require('path').join(__dirname, '..', 'index.html'), 'utf8');
-  for (const x of ['<div class="prt-tb">', '<span class="prt-nv">', 'class="prt-x"', '<span class="tl">Ficha</span>', '<span class="tl">Compendium</span>', '#prq .prt-tb .prt-hb,#prq .prt-tb .prt-nv{display:inline-flex','#prq .prt-tb{flex:0 0 auto;margin-left:auto;display:grid', 'function ppSubAltura()', ".pp-sub{height:auto;max-height:calc(100vh - 84px - var(--qf-h", '.pp-sub>.pp-num-rail{order:1;flex:1 1 auto;min-height:0;overflow-y:auto']) assert.ok(app.includes(x), x);
+  for (const x of ['<div class="prt-tb">', '<span class="prt-nv">', 'class="prt-x"', '<span class="tl">Ficha</span>', '#prq .prt-tb .prt-hb,#prq .prt-tb .prt-nv{display:inline-flex','#prq .prt-tb{flex:0 0 auto;margin-left:auto;display:grid', 'function ppSubAltura()', ".pp-sub{height:auto;max-height:calc(100vh - 84px - var(--qf-h", '.pp-sub>.pp-num-rail{order:1;flex:1 1 auto;min-height:0;overflow-y:auto']) assert.ok(app.includes(x), x);
   assert.ok(!app.includes("' intercorrência'+(ic===1?'':'s')+' · '+mt+' meta'"));
+  /* 0.82: sem os itens em desuso na barra do cabeçalho (modo essencial, Compendium e LIA) */
+  for (const x of ['<span class="tl">Compendium</span>', 'class="prt-lia"', 'class="prt-modo" data-prt-modo=']) assert.ok(!app.includes(x), x);
 });
 
 test('prontuário: modo essencial aplicado sem redesenhar, com aviso; decisão na origem numa linha', () => {
