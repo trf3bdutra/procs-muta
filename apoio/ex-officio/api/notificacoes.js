@@ -1,6 +1,9 @@
 /* GET /api/notificacoes  avisos do servidor, montados do que já está no procs-muta (sem arquivo próprio de eventos):
    avisos gerais do responsável (apoio/equipe-avisos.json), processos seus alterados por outra pessoa nas pautas publicadas,
-   pendências atribuídas a você ou criadas por você e alteradas por outra pessoa, e decisões sobre as suas ausências. */
+   pendências atribuídas a você ou criadas por você e alteradas por outra pessoa, e decisões sobre as suas ausências.
+   0.83 · a mesma lista no sino do app, na aba Notificações da HERO e nos avisos do Chrome; o "lido" é um só, no servidor
+   (apoio/notificacoes-leitura/<hash>.json, o registro de _cmt.js), com a chave "<id>|<time>":
+   GET devolve também lidas; POST /api/notificacoes?lida=1 {chaves} marca como lidas. */
 const L = require('./_lib');
 const PEDIDOS = require('./_pedidos');
 const opc = rel => L.lerJson(rel).then(x => x.dados).catch(() => null);
@@ -9,6 +12,14 @@ module.exports = async (req, res) => {
   if (req.query && req.query.wa) return require('./_wa-gabinete')(req, res);
   res.setHeader('Cache-Control', 'no-store');
   const u = L.exigir(req, res); if (!u) return;
+  const CMT = require('./_cmt');
+  if (req.query && req.query.lida) {
+    if (req.method !== 'POST') return res.status(405).json({ erro: 'método não aceito' });
+    const ch = (req.body || {}).chaves;
+    if (!Array.isArray(ch) || !ch.length || ch.length > 200 || ch.some(k => typeof k !== 'string' || !k || k.length > 512)) return res.status(400).json({ erro: 'Chaves de leitura inválidas.' });
+    try { return res.status(200).json({ ok: true, lidas: await CMT.gravarLeitura(u, ch) }); }
+    catch (e) { return res.status(e.status || 500).json({ erro: 'Não foi possível registrar a leitura.' }); }
+  }
   try {
     const eu = L.norm(u), ev = [];
     const [cal, avisos, pend, aus, com, pedidos] = await Promise.all([opc('acervo/sessoes/calendario.json'), opc('apoio/equipe-avisos.json'), opc('apoio/equipe-pendencias.json'), opc('apoio/equipe-solicitacoes.json'), opc('apoio/equipe-comunicados.json'), PEDIDOS.lerRegistros()]);
@@ -126,6 +137,9 @@ module.exports = async (req, res) => {
     /* chegadas ao gabinete vistas pela extensão na lista do PJe (só o gestor): urgências e relatório do dia */
     try { (await require('./_chegadas').eventos(u)).forEach(e => ev.push(e)); } catch (e) { /* registro ilegível: segue sem ele */ }
     ev.sort((a, b) => String(b.time).localeCompare(String(a.time)));
-    res.status(200).json({ events: ev.slice(0, 60) });
+    let lidas = [];
+    try { lidas = ((await CMT.lerLeitura(u)).dados || {}).registros || []; } catch (e) { /* leitura ilegível: tudo aparece como não lido */ }
+    const lista = ev.slice(0, 60), chaves = new Set(lista.map(e => e.id + '|' + e.time));
+    res.status(200).json({ events: lista, lidas: lidas.filter(k => chaves.has(k)) });
   } catch (e) { res.status(500).json({ erro: e.message }); }
 };

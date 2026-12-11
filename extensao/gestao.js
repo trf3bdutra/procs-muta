@@ -6,6 +6,10 @@
      adiamento de pauta (deferir ou indeferir, como no painel /cmt) e pedidos de sustentação oral e de preferência
      recebidos. Fonte: /api/painel?cmt=1. Visível ao Desembargador e ao gestor.
    - Visibilidade das abas Diligências, Deliberações e Controle (este só do gestor; o conteúdo é de alertas.js).
+   - 0.83 · Notificações = a mesma lista do sino do app (/api/notificacoes), para todos que entram, com o "lido" do servidor
+     (o mesmo do app: chave <id>|<time>, POST /api/notificacoes?lida=1); dúvidas, pedidos de retirada/adiamento e
+     assinaturas pedem decisão e ficam no bloco "Para decidir", no alto, só do Desembargador e do gestor.
+     Diligências para todos que entram, como no app (o ícone ↗ abre o mesmo quadro no Ex Officio).
    Nada é gravado no PJe. */
 (function () {
   'use strict';
@@ -36,14 +40,14 @@
       var b=$(x[0]);if(!b)return;slot.appendChild(b);
       b.title=x[1];b.setAttribute('aria-label',x[1]);
     });
-    slot.hidden=!(pode(q)||(q.on&&!!window.MutaPerfil&&MutaPerfil.simples())||(q.on&&document.body.classList.contains('hero-redesign-v53')));
+    slot.hidden=!q.on;
     document.body.classList.remove('hero-gestao-rodape');
   }
 
   /* ---------- visibilidade das abas ---------- */
   function mostrar() {
     var q = quem(), dil = $('tab-dil'), del = $('tab-del'), urg = $('tab-urg'), ctl = $('tab-ctl'), pa = $('tab-pauta');
-    var ver = { dil: pode(q)||(q.on&&!!window.MutaPerfil&&MutaPerfil.simples()), del: pode(q)||(q.on&&document.body.classList.contains('hero-redesign-v53')), ctl: q.on && q.gestor, pauta: q.on };
+    var ver = { dil: q.on, del: q.on, ctl: q.on && q.gestor, pauta: q.on }; /* 0.83: Diligências e Notificações para todos que entram, como no app */
     /* 0.58: Controle vira ícone na faixa do topo (gabinete.js › faixaUsuario); a aba fica escondida na barra */
     [[dil, ver.dil], [del, ver.del], [urg, false], /* 0.80.1: urgência só nas Notificações */ [ctl, ver.ctl, true], [pa, ver.pauta]].forEach(function (p) {
       if (!p[0]) return;
@@ -51,8 +55,7 @@
       if (!p[1] && p[0].getAttribute('aria-selected') === 'true' && window.MutaAbas) window.MutaAbas.ir('pront');
     });
     gestaoNaFaixa(q);
-    if (pode(q)) { if (!D.lista && !D.lendo) lerDil(); if (!X.dados && !X.lendo) lerDel(); }
-    else if (ver.dil && !D.lista && !D.lendo) lerDil(); /* 0.80: Diligências também na versão simples */
+    if (q.on) { if (!D.lista && !D.lendo) lerDil(); if (!X.app && !X.lendoApp) lerDel(); }
   }
 
   /* Uma faixa única de navegação: ações fora do tablist, na mesma linha visual. */
@@ -69,7 +72,7 @@
   var URG = ['Urgente', 'Alta', 'Média', 'Baixa'];
   var D = { quadro:'todas', filtrosAbertos:false, busca:'', responsavel:'', prioridade:'', f: 'comigo', nova: false, lista: null, equipe: [], erro: '', msg: '', lendo: false, abertos: {}, ed: {}, exc: {}, resp: {}, fase: { todo: true, doing: true, review: true, done: false } };
   function lerDil() {
-    if (!ses || !pode(quem())) return Promise.resolve();
+    if (!ses || !quem().on) return Promise.resolve();
     D.lendo = true; pintarDil();
     return ses.api('/api/pendencias').then(function (j) {
       D.lista = (j.tasks || []); D.equipe = j.equipe || []; D.erro = ''; D.lendo = false; badges(); pintarDil();
@@ -128,7 +131,7 @@
   function pintarDil() {
     var c = $('dil-app'); if (!c) return;
     var q = quem();
-    if (!pode(q)) { c.innerHTML = '<p class="muted gx-v">' + (q.on ? 'As Diligências são do Desembargador e do gestor.' : 'Entre no painel para ver as diligências.') + '</p>'; return; }
+    if (!q.on) { c.innerHTML = '<p class="muted gx-v">Entre no painel para ver as diligências.</p>'; return; }
     /* 0.48.2: seções por fase do andamento, como as colunas do quadro do Ex Officio; os contadores dos filtros são das abertas */
     var L = D.lista || [];
     var n = { comigo: 0, criei: 0, todas: 0 };
@@ -140,7 +143,7 @@
     var filtros='<div class="hero-cmt-gestion-filters"><input type="search" data-gx-filter="busca" placeholder="Buscar diligência ou processo" aria-label="Buscar diligência" value="'+esc(D.busca)+'"><label>Responsável<select data-gx-filter="responsavel"><option value="">Todos os responsáveis</option>'+eq.map(function(n){return '<option value="'+esc(n)+'"'+(n===D.responsavel?' selected':'')+'>'+esc(n)+'</option>';}).join('')+'</select></label><label>Prioridade<select data-gx-filter="prioridade"><option value="">Todas as prioridades</option>'+URG.map(function(n){return '<option value="'+esc(n)+'"'+(n===D.prioridade?' selected':'')+'>'+esc(n)+'</option>';}).join('')+'</select></label></div>';
     var fases=kanban(ETAPAS.map(function(e){return [e[0],e[1],V.filter(function(t){return (STAGE_OK[t.stage]?t.stage:'todo')===e[0];})];}),D.quadro,'dil',itemDil);
     var tab = function (k, r) { return '<button type="button" role="tab" data-gx-f="' + k + '" aria-selected="' + (D.f === k) + '">' + r + ' <i>' + n[k] + '</i></button>'; };
-    var acesso='<a class="gx-nav-action" target="_blank" rel="noopener" title="Abrir no Ex Officio" aria-label="Abrir no Ex Officio" href="'+esc(site())+(q.des&&!q.gestor?'/cmt/':'/#pendencias')+'"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 5h6v6M19 5l-9 9M19 13v6H5V5h6"/></svg></a>';
+    var acesso='<a class="gx-nav-action" target="_blank" rel="noopener" title="Abrir o mesmo quadro no Ex Officio" aria-label="Abrir o mesmo quadro no Ex Officio" href="'+esc(site())+(q.des&&!q.gestor?'/cmt/':'/#pendencias')+'"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 5h6v6M19 5l-9 9M19 13v6H5V5h6"/></svg></a>';
     c.innerHTML = painelGestao('Diligências','Quadro da equipe', '<button type="button" class="btn sm" data-gx="nova"'+(D.nova?' hidden':'')+'>+ Nova</button>'+atualizaBtn('ler-dil',D.lendo)+acesso,metricas,filtros)+faixaGestao('Filtro das diligências',tab('comigo','Comigo')+tab('criei','Que criei')+tab('todas','Todas'),'',D.lendo) +
       (D.nova ? formDil() : '') +
       (D.msg ? '<p class="gx-msg' + (/^Não|erro/i.test(D.msg) ? ' err' : '') + '">' + esc(D.msg) + '</p>' : '') +
@@ -190,9 +193,17 @@
   }
 
   /* ---------- Deliberações ---------- */
-  var X = { quadro:'todas', aba: 'cronologia', categoriasFechadas:{}, dev: {}, dados: null, erro: '', msg: '', lendo: false, resp: {}, conf: {}, nota: {} };
+  var X = { quadro:'todas', aba: 'cronologia', categoriasFechadas:{}, dev: {}, dados: null, erro: '', msg: '', lendo: false, resp: {}, conf: {}, nota: {}, app: null, appLidas: null, lendoApp: false, erroApp: '' };
+  /* 0.83 · a lista do sino do app */
+  function lerApp() {
+    var q = quem(); if (!ses || !q.on) return Promise.resolve();
+    var usuario = q.usuario; X.lendoApp = true;
+    return ses.api('/api/notificacoes').then(function (j) { if (usuario !== quem().usuario) return; X.app = j.events || []; X.appLidas = j.lidas || []; X.erroApp = ''; X.lendoApp = false; sincronizarLeitura(); badges(); pintarGestao(); })
+      .catch(function (e) { if (usuario !== quem().usuario) return; X.erroApp = e.message || 'Não foi possível ler as notificações.'; X.lendoApp = false; pintarGestao(); });
+  }
   function lerDel() {
-    if (!ses || !pode(quem())) return Promise.resolve();
+    var pa = lerApp();
+    if (!ses || !pode(quem())) return pa;
     var usuario=quem().usuario;
     X.lendo = true; pintarGestao();
     return ses.api('/api/painel?cmt=1').then(function (j) { if(usuario!==quem().usuario||!pode(quem()))return; X.dados = j || {}; X.erro = ''; X.lendo = false; sincronizarLeitura(); badges(); pintarGestao(); })
@@ -254,41 +265,44 @@
       ((s.advogado || s.parte) ? '<p class="gx-tx">' + [s.advogado ? esc(s.advogado) + (s.oab ? ' (OAB ' + esc(s.oab) + ')' : '') : '', s.parte ? 'por ' + esc(s.parte) : ''].filter(Boolean).join(', ') + '</p>' : '') + '</article>';
   }
   function grupoDel(t,L,fn,empty,tone){return '<section class="hero-gx-group" data-tone="'+esc(tone||'neutro')+'"><header><b>'+esc(t)+'</b><small>'+L.length+'</small></header>'+(L.length?L.map(fn).join(''):'<p class="muted gx-v">'+esc(empty)+'</p>')+'</section>';}
-  function notificacoes(L){
-    var pend=L.du.map(function(d){return {id:'du-'+d.id,tipo:'duvida',em:d.em,registro:d};})
-      .concat(L.pe.map(function(p){return {id:'pe-'+p.id,tipo:'pedido',em:p.em,registro:p};}));
-    var info=(((X.dados||{}).notificacoes)||[]).filter(function(n){return n&&n.tipo!=='duvida'&&n.tipo!=='pedido';});
-    return pend.concat(info).sort(function(a,b){return String(b.em||'').localeCompare(String(a.em||''));});
+  /* 0.83: as notificações são as do app; dúvidas, pedidos e assinaturas ficam em paraDecidir */
+  var TIPO_APP={comunicado:'comunicado','aviso-geral':'aviso',pauta:'pauta',processos:'pauta',prazo:'pauta',pendencia:'diligencia',ausencia:'ausencia','pedido-sessao':'sustentacao',chegada:'chegada',chegadas:'chegada'};
+  function notificacoes(){
+    return (X.app||[]).map(function(e){return {id:e.id,tipo:TIPO_APP[e.action]||'aviso',em:e.time,titulo:e.title||'',texto:e.message||'',de:e.user||'',numero:e.numero||'',sessao:e.sessao||'',link:e.link||'',linkTxt:e.linkTxt||'',nivel:e.nivel||''};});
+  }
+  function paraDecidir(L){
+    var as=(((X.dados||{}).notificacoes)||[]).filter(function(n){return n&&(n.tipo==='assinatura'||n.tipo==='liberacao');});
+    return {du:L.du,pe:L.pe,as:as,n:L.du.length+L.pe.length+as.length};
   }
   function chaveLida(n){return String(n.id||[n.tipo,n.numero,n.titulo].join('|'))+'|'+String(n.em||'');}
   function leituraLocal(u){try{var v=JSON.parse(localStorage.getItem('hero-not-lidas:'+norm(u))||'{}');return v&&typeof v==='object'&&!Array.isArray(v)?v:{};}catch(e){return {};}}
-  function leituraNot(){var m=Object.assign(Object.create(null),leituraLocal(quem().usuario));((X.dados||{}).notificacoesLidas||[]).forEach(function(k){m[k]=true;});return m;}
+  function leituraNot(){var m=Object.assign(Object.create(null),leituraLocal(quem().usuario));((X.dados||{}).notificacoesLidas||[]).concat(X.appLidas||[]).forEach(function(k){m[k]=true;});return m;}
   var syncLeitura=false;
   function sincronizarLeitura(){
-    var u=quem().usuario,rem=(X.dados||{}).notificacoesLidas;if(!Array.isArray(rem)||syncLeitura)return;
+    var u=quem().usuario,rem=X.appLidas;if(!Array.isArray(rem)||syncLeitura)return;
     var conhecidos=new Set(rem),local=leituraLocal(u),chaves=Object.keys(local).filter(function(k){return local[k]===true&&!conhecidos.has(k)&&k.length<=512;}).slice(0,200);
     if(!chaves.length)return;syncLeitura=true;
-    post({acao:'notificacao-lida',chaves:chaves}).then(function(j){
-      if(u!==quem().usuario||!X.dados)return;
-      X.dados.notificacoesLidas=Array.from(new Set((X.dados.notificacoesLidas||[]).concat(j.lidas||[])));
+    ses.api('/api/notificacoes?lida=1',{method:'POST',body:JSON.stringify({chaves:chaves})}).then(function(j){
+      if(u!==quem().usuario)return;
+      X.appLidas=Array.from(new Set((X.appLidas||[]).concat(j.lidas||chaves)));
       var m=leituraLocal(u);chaves.forEach(function(k){delete m[k];});try{localStorage.setItem('hero-not-lidas:'+norm(u),JSON.stringify(m));}catch(e){}
       badges();pintarDel();
     }).catch(function(){if(u===quem().usuario){X.msg='Leitura salva neste dispositivo; sincronização pendente.';pintarDel();}}).finally(function(){syncLeitura=false;});
   }
   /* 0.77.58: abrir Notificações conta como visto — o número da aba e o do ícone se limpam; os itens seguem destacados como não lidos até "Marcar lida" ou "Marcar todas como lidas" */
   function vistasLocal(u){try{var v=JSON.parse(localStorage.getItem('hero-not-vistas:'+norm(u))||'{}');return v&&typeof v==='object'&&!Array.isArray(v)?v:{};}catch(e){return {};}}
-  function naoVistas(){if(!X.dados)return 0;var lidas=leituraNot(),v=vistasLocal(quem().usuario);return notificacoes(listas()).filter(function(n){var k=chaveLida(n);return !lidas[k]&&!v[k];}).length;}
+  function naoVistas(){if(!X.app)return 0;var lidas=leituraNot(),v=vistasLocal(quem().usuario);return notificacoes().filter(function(n){var k=chaveLida(n);return !lidas[k]&&!v[k];}).length;}
   function avisarFundo(){try{chrome.runtime.sendMessage({tipo:'muta-app-visto'}).catch(function(){});}catch(e){}}
-  function marcarVistas(){var c=$('del-app');if(!X.dados||!c||!c.offsetParent||document.visibilityState==='hidden')return;var u=quem().usuario,m={};notificacoes(listas()).forEach(function(n){m[chaveLida(n)]=true;});try{localStorage.setItem('hero-not-vistas:'+norm(u),JSON.stringify(m));}catch(e){}avisarFundo();}
-  function marcarTodas(){var u=quem().usuario,m=leituraLocal(u),lidas=leituraNot(),n=0;notificacoes(listas()).forEach(function(x){var k=chaveLida(x);if(!lidas[k]){m[k]=true;n++;}});try{localStorage.setItem('hero-not-lidas:'+norm(u),JSON.stringify(m));X.msg=n?(n===1?'1 notificação marcada como lida.':n+' notificações marcadas como lidas.'):'';}catch(e){X.msg='Não foi possível registrar a leitura neste dispositivo.';}avisarFundo();badges();pintarDel();sincronizarLeitura();}
+  function marcarVistas(){var c=$('del-app');if(!X.app||!c||!c.offsetParent||document.visibilityState==='hidden')return;var u=quem().usuario,m={};notificacoes().forEach(function(n){m[chaveLida(n)]=true;});try{localStorage.setItem('hero-not-vistas:'+norm(u),JSON.stringify(m));}catch(e){}avisarFundo();}
+  function marcarTodas(){var u=quem().usuario,m=leituraLocal(u),lidas=leituraNot(),n=0;notificacoes().forEach(function(x){var k=chaveLida(x);if(!lidas[k]){m[k]=true;n++;}});try{localStorage.setItem('hero-not-lidas:'+norm(u),JSON.stringify(m));X.msg=n?(n===1?'1 notificação marcada como lida.':n+' notificações marcadas como lidas.'):'';}catch(e){X.msg='Não foi possível registrar a leitura neste dispositivo.';}avisarFundo();badges();pintarDel();sincronizarLeitura();}
   function marcarNot(k){var u=quem().usuario,m=leituraLocal(u);m[k]=true;try{localStorage.setItem('hero-not-lidas:'+norm(u),JSON.stringify(m));}catch(e){X.msg='Não foi possível registrar a leitura neste dispositivo.';}badges();pintarDel();sincronizarLeitura();}
   function itemNot(n,lidas){
     var pend=n.tipo==='duvida'||n.tipo==='pedido',k=chaveLida(n);
     var base=pend?(n.tipo==='duvida'?itemDu(n.registro):itemPe(n.registro)):'';
-    var titulo={comunicado:'Comunicado',aviso:'Aviso',sustentacao:'Sustentação / preferência',assinatura:'Assinatura',urgencia:'Urgência',sessao:'Sessão',pauta:'Pauta'}[n.tipo]||'Aviso';
+    var titulo={diligencia:'Diligência',ausencia:'Ausência',chegada:'Chegada do PJe',comunicado:'Comunicado',aviso:'Aviso',sustentacao:'Sustentação / preferência',assinatura:'Assinatura',urgencia:'Urgência',sessao:'Sessão',pauta:'Pauta'}[n.tipo]||'Aviso';
     var cnj=n.numero||n.cnj||(n.registro||{}).numero||'';
     var acao='<div class="hero-not-actions">'+(cnj?'<button type="button" class="lnk" data-gx-open="'+esc(cnj)+'" title="Abrir prontuário" aria-label="Abrir prontuário">↗</button>':'')+(lidas[k]?'<small>Lida</small>':'<button type="button" class="lnk" data-gx-read="'+esc(k)+'">Marcar lida</button>')+'</div>';
-    return '<div class="hero-not-entry'+(lidas[k]?' is-read':'')+'">'+(pend?base:'<article class="gx-it hero-not-item"><div class="hero-not-meta"><span>'+esc(titulo)+'</span><small>'+esc(diaMes(n.em))+'</small></div><b>'+esc(n.titulo||titulo)+'</b><p class="gx-m">'+[n.de?esc(n.de):'',copiaBtn(cnj),n.sessao?'Sessão '+esc(data(n.sessao)):'',n.item?'Item '+esc(n.item):'',n.aVincular?'A vincular':''].filter(Boolean).join(' · ')+'</p>'+(n.texto?'<details class="hero-not-detail"><summary>Detalhes</summary><p class="gx-tx">'+esc(n.texto)+'</p></details>':'')+((n.advogado||n.parte)?'<p class="gx-m">'+esc([n.advogado,n.oab?'OAB '+n.oab:'',n.parte].filter(Boolean).join(' · '))+'</p>':'')+'</article>')+acao+'</div>';
+    return '<div class="hero-not-entry'+(lidas[k]?' is-read':'')+'">'+(pend?base:'<article class="gx-it hero-not-item"><div class="hero-not-meta"><span>'+esc(titulo)+'</span><small>'+esc(diaMes(n.em))+'</small></div><b>'+esc(n.titulo||titulo)+'</b><p class="gx-m">'+[n.de?esc(n.de):'',copiaBtn(cnj),n.sessao?'Sessão '+esc(data(n.sessao)):'',n.item?'Item '+esc(n.item):'',n.aVincular?'A vincular':''].filter(Boolean).join(' · ')+'</p>'+(n.texto?'<details class="hero-not-detail"><summary>Detalhes</summary><p class="gx-tx">'+esc(n.texto)+'</p></details>':'')+(n.link?'<p class="gx-m"><a href="'+esc(/^https?:/.test(n.link)?n.link:site()+n.link)+'" target="_blank" rel="noopener">'+esc(n.linkTxt||'Abrir link')+' ↗</a></p>':'')+((n.advogado||n.parte)?'<p class="gx-m">'+esc([n.advogado,n.oab?'OAB '+n.oab:'',n.parte].filter(Boolean).join(' · '))+'</p>':'')+'</article>')+acao+'</div>';
   }
   function categoriaNot(n){
     if(n.tipo==='duvida')return 'duvida';
@@ -298,9 +312,10 @@
     if(n.tipo==='urgencia')return 'urgencia';
     if(n.tipo==='sessao'||n.tipo==='pauta')return 'pauta';
     if(n.tipo==='comunicado'||n.tipo==='equipe')return 'comunicado';
+    if(n.tipo==='diligencia'||n.tipo==='ausencia'||n.tipo==='chegada')return n.tipo;
     return 'aviso';
   }
-  var NOT_CATS=[['duvida','Dúvidas'],['pedido','Solicitações'],['sustentacao','Sustentações e preferências'],['assinatura','Assinaturas e liberações'],['urgencia','Urgências'],['pauta','Pauta e sessões'],['comunicado','Comunicados'],['aviso','Outros avisos']];
+  var NOT_CATS=[['duvida','Dúvidas'],['pedido','Solicitações'],['sustentacao','Sustentações e preferências'],['assinatura','Assinaturas e liberações'],['urgencia','Urgências'],['pauta','Pauta e sessões'],['diligencia','Diligências'],['chegada','Chegadas do PJe'],['comunicado','Comunicados'],['ausencia','Ausências'],['aviso','Avisos do gabinete']];
   function agruparNot(N,lidas){
     return NOT_CATS.map(function(g){
       var V=N.filter(function(n){return categoriaNot(n)===g[0];});
@@ -317,14 +332,16 @@
   function lerRevisoes(){var q=quem(),u=q.usuario,seq=++REV.seq;if(!q.on){REV.u='';REV.lista=null;REV.erro='';pintarRevisoes($('del-app'));return Promise.resolve();}if(REV.u!==u){REV.u=u;REV.lista=null;REV.erro='';}return ses.api('/api/pendencias?revisao=1').then(function(r){if(seq!==REV.seq||quem().usuario!==u)return;REV.lista=r.tasks||[];REV.erro='';pintarRevisoes($('del-app'));},function(e){if(seq!==REV.seq||quem().usuario!==u)return;REV.erro=e.message||'Falha ao consultar revisões.';pintarRevisoes($('del-app'));});}
   function pintarDel() {
     var c=$('del-app');if(!c)return;var q=quem();
-    var hero=document.body.classList.contains('hero-redesign-v53');if(!pode(q)&&!(hero&&q.on)){c.innerHTML='<p class="muted gx-v">Entre na sua conta para consultar notificações.</p>';return;}
-    var L=pode(q)?listas():{du:[],pe:[]},N=pode(q)?notificacoes(L):[],lidas=leituraNot();
-    var pend=L.du.length+L.pe.length;
+    var hero=document.body.classList.contains('hero-redesign-v53');if(!q.on){c.innerHTML='<p class="muted gx-v">Entre na sua conta para consultar notificações.</p>';return;}
+    var L=pode(q)?listas():{du:[],pe:[]},N=notificacoes(),lidas=leituraNot(),PD=pode(q)&&X.dados?paraDecidir(L):null;
+    var pend=PD?PD.n:0;
+    /* 0.83: o que pede decisão fica no alto, à parte da lista (que é a mesma do sino do app) */
+    var decidir=PD&&PD.n?'<details class="hero-not-group hero-gx-group hero-not-decidir" data-not-group="decidir"'+(!X.categoriasFechadas.decidir?' open':'')+'><summary><b>Para decidir</b><small>'+PD.n+'</small></summary>'+PD.du.map(itemDu).join('')+PD.pe.map(itemPe).join('')+PD.as.map(function(n){return itemNot(n,lidas);}).join('')+'</details>':'';
     if(!['cronologia','categorias'].includes(X.aba))X.aba='cronologia';
     var tab=function(k,r){return '<button type="button" role="tab" data-gx-a="'+k+'" aria-selected="'+(X.aba===k)+'">'+esc(r)+'</button>';};
-    var m=pode(q)&&X.dados?metricasCmt([['total','Não lidas',N.filter(function(n){return !lidas[chaveLida(n)];}).length],['priority','A deliberar',pend],['lib','Hoje',N.filter(function(n){return String(n.em||'').slice(0,10)===hoje();}).length]]):'';
+    var m=X.app?metricasCmt([['total','Não lidas',N.filter(function(n){return !lidas[chaveLida(n)];}).length],['priority',pode(q)?'Para decidir':'Diligências',pode(q)?pend:N.filter(function(n){return n.tipo==='diligencia'&&!lidas[chaveLida(n)];}).length],['lib','Hoje',N.filter(function(n){return String(n.em||'').slice(0,10)===hoje();}).length]]):'';
     var dia=null,corpo=X.aba==='categorias'?agruparNot(N,lidas):N.map(function(n){var d=String(n.em||'').slice(0,10),h='';if(d!==dia){dia=d;h='<h4 class="hero-not-dia">'+esc(d===hoje()?'Hoje':data(d)||'Sem data')+'</h4>';}return h+itemNot(n,lidas);}).join('');
-    var fontes=c.querySelector('#hero-not-local');if(fontes)fontes.remove();c.innerHTML=painelGestao('Notificações','', atualizaBtn('ler-del',X.lendo),m,'')+(pode(q)?faixaGestao('Notificações',tab('cronologia','Cronologia')+tab('categorias','Categorias'),'',X.lendo,X.dados&&N.some(function(n){return !lidas[chaveLida(n)];})?'<button type="button" class="lnk gx-ler-todas" data-gx="ler-todas" title="Marcar todas as notificações como lidas">Marcar todas como lidas</button>':'')+(X.msg?'<p class="gx-msg">'+esc(X.msg)+'</p>':'')+(X.erro?'<p class="gx-v err">'+esc(X.erro)+'</p>':!X.dados?'<p class="muted gx-v">Lendo…</p>':corpo||'<p class="muted gx-v">Nenhuma notificação nesta categoria.</p>'):'');if(hero){if(!fontes){fontes=document.createElement('section');fontes.id='hero-not-local';}c.append(fontes);if(window.MutaAlertas&&window.MutaAlertas.montarFontesNot)window.MutaAlertas.montarFontesNot(fontes);pintarRevisoes(c);}
+    var fontes=c.querySelector('#hero-not-local');if(fontes)fontes.remove();c.innerHTML=painelGestao('Notificações','', atualizaBtn('ler-del',X.lendo),m,'')+faixaGestao('Notificações',tab('cronologia','Cronologia')+tab('categorias','Categorias'),'',X.lendo||X.lendoApp,X.app&&N.some(function(n){return !lidas[chaveLida(n)];})?'<button type="button" class="lnk gx-ler-todas" data-gx="ler-todas" title="Marcar todas as notificações como lidas">Marcar todas como lidas</button>':'')+(X.msg?'<p class="gx-msg">'+esc(X.msg)+'</p>':'')+(X.erro&&pode(q)?'<p class="gx-v err">'+esc(X.erro)+'</p>':'')+decidir+(X.erroApp?'<p class="gx-v err">'+esc(X.erroApp)+'</p>':!X.app?'<p class="muted gx-v">Lendo…</p>':corpo||'<p class="muted gx-v">Nenhuma notificação'+(X.aba==='categorias'?' nesta categoria':'')+'.</p>');if(hero){if(!fontes){fontes=document.createElement('section');fontes.id='hero-not-local';}c.append(fontes);if(window.MutaAlertas&&window.MutaAlertas.montarFontesNot)window.MutaAlertas.montarFontesNot(fontes);pintarRevisoes(c);}
     marcarVistas();badges();
   }
   function urgEtapa(a){
@@ -485,10 +502,10 @@
     ligar(); mostrar();
     document.addEventListener('hero:perfil', function () { mostrar(); });
     if (ses && ses.ouvir) ses.ouvir(function () { D.lista = null; X.dados = null;REV.seq++;REV.u='';REV.lista=null;REV.erro=''; mostrar(); badges(); pintarDil(); pintarGestao(); });
-    document.addEventListener('muta:revisao-operacional',function(){lerRevisoes();if(pode(quem()))lerDil();});
+    document.addEventListener('muta:revisao-operacional',function(){lerRevisoes();if(quem().on)lerDil();});
     /* a cada 3 minutos, enquanto o painel está aberto, os contadores se renovam */
-    setInterval(function () { if (pode(quem()) && document.visibilityState === 'visible') { lerDil(); lerDel(); } }, 3 * 60e3);
+    setInterval(function () { if (quem().on && document.visibilityState === 'visible') { lerDil(); lerDel(); } }, 3 * 60e3);
   }
-  window.MutaGestao = { naoLidas:function(){var m=leituraNot();return X.dados?notificacoes(listas()).filter(function(n){return !m[chaveLida(n)];}).length:null;}, abrir: abrir, mostrar: mostrar, pautaPendencias:pautaPendencias,pautaCard:pautaCard, _D: D, _X: X };
+  window.MutaGestao = { naoLidas:function(){var m=leituraNot();return X.app?notificacoes().filter(function(n){return !m[chaveLida(n)];}).length:null;}, abrir: abrir, mostrar: mostrar, pautaPendencias:pautaPendencias,pautaCard:pautaCard, _D: D, _X: X };
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', iniciar); else iniciar();
 })();

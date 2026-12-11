@@ -74,3 +74,15 @@ test('Monitoramento › Pautas: pautas ativas do app e ligação com a sessão d
   assert.match(api, /if \(req\.query\.pje\)/); assert.match(api, /!L\.gestor\(u\) && !ac\.monitoramento/);
   assert.equal((api.match(/numeroPje: s\.numeroPje \|\| ''/g) || []).length, 2, 'publicadas e futuras levam o id do PJe');
 });
+
+/* 0.83 · notificações unificadas: a mesma lista e o mesmo "lido" no sino do app, na aba Notificações da HERO e nos avisos do Chrome */
+test('Notificações: uma lista e um lido no app e na extensão', () => {
+  const api = ler('apoio/ex-officio/api/notificacoes.js'), app = ler('apoio/ex-officio/index.html'), g = ler('extensao/gestao.js'), f = ler('extensao/fundo.js');
+  assert.match(api, /req\.query\.lida/); assert.match(api, /CMT\.gravarLeitura\(u, ch\)/); assert.match(api, /lidas: lidas\.filter\(k => chaves\.has\(k\)\)/);
+  assert.match(api, /e\.id \+ '\|' \+ e\.time/);
+  assert.match(app, /function ntChave\(e\)\{return e\.id\+'\|'\+e\.time;\}/); assert.match(app, /api\('\/api\/notificacoes\?lida=1'/);
+  assert.match(g, /ses\.api\('\/api\/notificacoes'\)/); assert.match(g, /ses\.api\('\/api\/notificacoes\?lida=1'/);
+  assert.match(g, /function chaveLida\(n\)\{return String\(n\.id/, 'a chave da extensão é a mesma do app: <id>|<time>');
+  assert.match(g, /<b>Para decidir<\/b>/); assert.match(g, /Abrir o mesmo quadro no Ex Officio/);
+  assert.match(f, /lidas\[e\.id \+ '\|' \+ e\.time\]/);
+});

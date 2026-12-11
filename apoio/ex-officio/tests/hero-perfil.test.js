@@ -36,7 +36,7 @@ test('versão simples: ligações no painel, prontuário, autos e diligências',
   assert.match(ler('extensao/sessao.js'), /S\.desembargador = !!j\.desembargador; S\.assessoria = !!j\.assessoria;/);
   assert.match(ler('extensao/gabinete.js'), /MutaPerfil\.simples\(\)&&\(x\[0\]==='pro'\|\|x\[0\]==='ger'\|\|x\[0\]==='autos'\)/);
   assert.match(ler('extensao/autos.js'), /function gravarSozinho\(\)/);
-  assert.match(ler('extensao/gestao.js'), /dil: pode\(q\)\|\|\(q\.on&&!!window\.MutaPerfil&&MutaPerfil\.simples\(\)\)/);
+  assert.match(ler('extensao/gestao.js'), /var ver = \{ dil: q\.on, del: q\.on,/); /* 0.83: Diligências e Notificações para todos que entram, como no app */
   assert.match(ler('extensao/hero-design.css'), /html\[data-hero-simples\] #cmp-app\{display:none!important\}/);
 });
 

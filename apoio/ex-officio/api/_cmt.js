@@ -135,6 +135,9 @@ module.exports = async (req, res, u) => {
 };
 /* depois da atribuição de module.exports: antes ficava acima e se perdia (CMT.porChave chegava undefined no painel.js) */
 module.exports.porChave = porChave;
+/* 0.83 · leitura das notificações num lugar só: o sino do app e a aba Notificações da HERO usam o mesmo registro (notificacoes.js) */
+module.exports.lerLeitura = lerLeitura;
+module.exports.gravarLeitura = gravarLeitura;
 async function painel(req, res, u) {
   res.setHeader('Cache-Control', 'no-store');
   const a = await L.acessos(u);

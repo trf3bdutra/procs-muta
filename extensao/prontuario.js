@@ -175,7 +175,7 @@ function abrirAba(i,escolha){
   if(NOMES[i]==='urg')i=NOMES.indexOf('del'); /* 0.80.1: urgências só nas Notificações */
   if(['dil','del','urg','gab'].includes(NOMES[i])){
     var ses=window.MutaSessao,u=ses&&ses.estado?ses.estado():null;
-    if(!u||u.estado!=='on'||(NOMES[i]!=='del'&&!(u.gestor||u.perfil==='desembargador'||(NOMES[i]==='dil'&&window.MutaPerfil&&MutaPerfil.simples()))))return;
+    if(!u||u.estado!=='on'||(NOMES[i]!=='del'&&NOMES[i]!=='dil'&&!(u.gestor||u.perfil==='desembargador')))return; /* 0.83: Diligências para todos que entram, como no app */
   }
   if(NOMES[i]==='mon'&&!(window.MutaPerfil&&MutaPerfil.monitor()))return;
   /* 0.82.17: o botão Pauta abre o Controle de pauta do site (gabinete-cmt.com/#controle); Solicitações e Sustentações ficam no Monitoramento */

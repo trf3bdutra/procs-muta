@@ -734,7 +734,8 @@ test('HERO: faixas compactas, notificações em aba única e Pauta integrada', (
   assert.match(x,/painelGestao\('Notificações'[^\n]*atualizaBtn\('ler-del'/);
   assert.match(x,/tab\('cronologia','Cronologia'\)\+tab\('categorias','Categorias'\)/);
   assert.match(a,/data-ap-not/);assert.match(a,/window\.MutaAbas\.ir\('del'\)/);assert.match(h,/<b>Notificações <i class="conf-badge" id="del-badge"/);
-  assert.match(x,/acao:'notificacao-lida'/);assert.match(api,/b\.acao==='notificacao-lida'/);
+  /* 0.83: a leitura vai pela API das notificações do app (o mesmo registro de _cmt.js) */
+  assert.match(x,/\/api\/notificacoes\?lida=1/);assert.match(api,/b\.acao==='notificacao-lida'/);assert.match(api,/module\.exports\.gravarLeitura = gravarLeitura/);
   assert.match(p,/MG\.pautaPendencias/);assert.match(p,/MG\.pautaCard/);assert.match(p,/hero-pa-balanced/);assert.match(css,/\.pa-card-people/);
 });
 

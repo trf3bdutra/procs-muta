@@ -208,17 +208,18 @@ function relatorio() {
 function lerApp() {
   return fetch(SITE + '/api/notificacoes', { credentials: 'include', cache: 'no-store' }).then(function (r) { if (r.status === 401) return null; return r.ok ? r.json() : null; }).then(function (j) {
     if (!j) return;
-    var ev = (j.events || []).slice(0, 60);
+    var ev = (j.events || []).slice(0, 60), lidas = {}; (j.lidas || []).forEach(function (k) { lidas[k] = 1; });   /* 0.83: o lido do servidor, o mesmo do app */
+    var lida = function (e) { return !!lidas[e.id + '|' + e.time]; };
     return chrome.storage.local.get(['muta-app-vistos', 'muta-prazos', 'muta-app-badge-vistos']).then(function (o) {
       var vistos = o['muta-app-vistos'], cfg = Object.assign({ avisosApp: true }, o['muta-prazos'] || {}), primeira = !vistos; vistos = vistos || {};
       var novos = ev.filter(function (e) { return !vistos[e.id]; });
       novos.forEach(function (e) { vistos[e.id] = Date.now(); });
       Object.keys(vistos).forEach(function (k) { if (Date.now() - vistos[k] > 30 * 864e5) delete vistos[k]; });
       var bv = o['muta-app-badge-vistos'] || {};
-      var naoLidos = ev.filter(function (e) { return !e.resolved && !bv[e.id] && (e.nivel === 'urgente' || e.nivel === 'importante'); });
+      var naoLidos = ev.filter(function (e) { return !e.resolved && !bv[e.id] && !lida(e) && (e.nivel === 'urgente' || e.nivel === 'importante'); });
       BADGE.app = naoLidos.length > 9 ? 9 : naoLidos.length; badge();
-      var p = chrome.storage.session.set({ 'muta-app': { em: new Date().toISOString(), eventos: ev } });
-      if (!primeira && cfg.avisosApp !== false) novos.filter(function (e) { return e.origem !== 'pje' && e.nivel !== 'info'; }).slice(0, 3).forEach(function (e) {
+      var p = chrome.storage.session.set({ 'muta-app': { em: new Date().toISOString(), eventos: ev, lidas: j.lidas || [] } });
+      if (!primeira && cfg.avisosApp !== false) novos.filter(function (e) { return e.origem !== 'pje' && e.nivel !== 'info' && !lida(e); }).slice(0, 3).forEach(function (e) {
         chrome.notifications.create('app:' + e.id, { type: 'basic', iconUrl: 'icones/app-128.png', title: 'Gabinete · ' + (e.title || 'aviso'), message: e.message || '', contextMessage: 'App do gabinete' + (e.user ? ' · ' + e.user : ''), priority: e.nivel === 'urgente' ? 2 : 1 });
       });
       return Promise.all([p, chrome.storage.local.set({ 'muta-app-vistos': vistos })]);

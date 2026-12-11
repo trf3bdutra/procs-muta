@@ -6140,7 +6140,10 @@ document.addEventListener('click',function(e){
 
 
 /* ================= notificações (montadas no servidor a partir do procs-muta) ================= */
-var NT={ev:[],lido:''};
+var NT={ev:[],lido:'',lidas:{}};
+/* 0.83 · o "lido" é o do servidor (o mesmo da aba Notificações da HERO): chave <id>|<time>; a marca antiga deste navegador (eq_not_lido_) ainda vale para o que veio antes dela */
+function ntChave(e){return e.id+'|'+e.time;}
+function ntNovo(e){return !NT.lidas[ntChave(e)]&&e.time>NT.lido;}
 var NIC={'pedido-sessao':'▤','aviso-geral':'📣',processos:'✎',pendencia:'☑',ausencia:'⌂',pauta:'▤',prazo:'◷'};
 function tempo(t){var d=new Date(t);if(isNaN(d))return '';var m=Math.round((Date.now()-d)/6e4);return m<1?'agora':m<60?'há '+m+' min':m<1440?'há '+Math.round(m/60)+' h':d.toLocaleDateString('pt-BR',{day:'2-digit',month:'2-digit'})+' '+d.toLocaleTimeString('pt-BR',{hour:'2-digit',minute:'2-digit'});}
 function chaveLido(){return 'eq_not_lido_'+nq(U.eu);}
@@ -6152,12 +6155,12 @@ function acaoNot(e){
   return e.pedidoId?'<button type="button" class="b nt-abrir" data-ped-ver="'+esc(e.pedidoId)+'">Ver pedido</button>':'';
 }
 function itemNot(e,lim){var lk=e.link?'<a class="lk" href="'+esc(e.link)+'"'+(/^https?:/.test(e.link)?' target="_blank" rel="noopener"':'')+'>'+esc(e.linkTxt||'Abrir link')+' ↗</a>':'',dst=U.gestor&&e.action==='aviso-geral'?'<span class="dst">'+[(e.para||[]).length?'para '+e.para.join(', '):'toda a equipe',e.painel===false?'só notificação':e.notificacao===false?'só painel inicial':'painel e notificação',e.ate?'até '+br(e.ate):''].filter(Boolean).join(' · ')+'</span>':'';
-  return '<div class="nt '+esc(e.action)+(e.nivel&&e.nivel!=='info'?' '+esc(e.nivel):'')+(e.time>NT.lido?' novo':'')+'"><span class="ico2">'+(NIC[e.action]||'•')+'</span><div class="tx2"><b>'+esc(e.title||'')+'</b>'+(e.fixo?'<span class="pin">FIXADO</span>':'')+'<p>'+fmtMsg((e.action==='aviso-geral'?e.message:[e.user,e.message].filter(Boolean).join(' · '))||'')+'</p>'+lk+dst+'</div><time>'+esc(tempo(e.time))+'</time>'+acaoNot(e)+(U.gestor&&e.avId?'<button class="x" data-av-del="'+esc(e.avId)+'" title="Excluir este aviso (sai do painel inicial e das notificações)">×</button>':'')+'</div>';}
+  return '<div class="nt '+esc(e.action)+(e.nivel&&e.nivel!=='info'?' '+esc(e.nivel):'')+(ntNovo(e)?' novo':'')+'"><span class="ico2">'+(NIC[e.action]||'•')+'</span><div class="tx2"><b>'+esc(e.title||'')+'</b>'+(e.fixo?'<span class="pin">FIXADO</span>':'')+'<p>'+fmtMsg((e.action==='aviso-geral'?e.message:[e.user,e.message].filter(Boolean).join(' · '))||'')+'</p>'+lk+dst+'</div><time>'+esc(tempo(e.time))+'</time>'+acaoNot(e)+(U.gestor&&e.avId?'<button class="x" data-av-del="'+esc(e.avId)+'" title="Excluir este aviso (sai do painel inicial e das notificações)">×</button>':'')+'</div>';}
 function fmtMsg(s){return esc(s).replace(/\*\*([^*]+)\*\*/g,'<b style="display:inline;font-size:inherit">$1</b>');}
-function notificacoes(){return api('/api/notificacoes').then(function(j){var tudo=j.events||[];try{NT.lido=localStorage.getItem(chaveLido())||'';}catch(e){}
+function notificacoes(){return api('/api/notificacoes').then(function(j){var tudo=j.events||[];try{NT.lido=localStorage.getItem(chaveLido())||'';}catch(e){}NT.lidas={};(j.lidas||[]).forEach(function(k){NT.lidas[k]=true;});
   /* sininho: tudo, menos o aviso marcado só para o painel inicial; painel inicial: avisos marcados para ele (fixados primeiro) e as atualizações */
   NT.ev=tudo.filter(function(e){return e.action!=='aviso-geral'||e.notificacao!==false;});
-  var n=NT.ev.filter(function(e){return e.time>NT.lido;}).length,b=$('#c-not');
+  var n=NT.ev.filter(ntNovo).length,b=$('#c-not');
   $('#ped-list').hidden=!U.gestor&&!U.des&&!NT.ev.some(function(e){return e.pedidoId;});
   $('#ped-fech').hidden=!U.gestor;
   if($('#ped-list').open&&!$('#p-not').hidden&&!$('#ped-reg').contains(document.activeElement))pedCarregar(pedFoco);
@@ -6177,7 +6180,8 @@ function destPinta(){var dd=$('#av-dest'),L=DG.L;if(!dd||!L.length)return;dd.cla
 function destGira(L){var dd=$('#av-dest');if(!dd)return;DG.L=L;if(DG.i>=L.length)DG.i=0;dd.hidden=!L.length;clearInterval(DG.t);destPinta();
   if(L.length>1)DG.t=setInterval(function(){if(dd.matches(':hover')||dd.contains(document.activeElement)||document.hidden)return;DG.i=(DG.i+1)%DG.L.length;destPinta();},8000);}
 document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('[data-dg]');if(!b)return;DG.i=+b.getAttribute('data-dg');destPinta();});
-function marcarLido(){if(!NT.ev.length)return;NT.lido=NT.ev[0].time;try{localStorage.setItem(chaveLido(),NT.lido);}catch(e){}$('#c-not').hidden=true;}
+function marcarLido(){if(!NT.ev.length)return;var ch=NT.ev.filter(ntNovo).map(ntChave).slice(0,200);NT.lido=NT.ev[0].time;try{localStorage.setItem(chaveLido(),NT.lido);}catch(e){}$('#c-not').hidden=true;
+  if(ch.length)api('/api/notificacoes?lida=1',{method:'POST',body:JSON.stringify({chaves:ch})}).then(function(j){(j.lidas||ch).forEach(function(k){NT.lidas[k]=true;});}).catch(function(){});}
 var GAT={'#p-not':'#b-not','#p-pen':'#b-pen'};
 function abrePainel(id){hh();['#p-not','#p-pen'].forEach(function(x){if(x!==id)$(x).hidden=true;});var p=$(id);p.hidden=!p.hidden;
   Object.keys(GAT).forEach(function(k){var b=$(GAT[k]);if(b)b.classList.toggle('ap',!$(k).hidden);});if(!p.hidden)mirar(p,$(GAT[id]));return !p.hidden;}

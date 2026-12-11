@@ -17,7 +17,7 @@
   function lerAlertas() {
     if (!temChrome || !chrome.storage.session) return Promise.resolve();
     return Promise.all([chrome.storage.session.get(['muta-alertas', 'muta-app']), chrome.storage.local.get(['muta-chegadas', 'muta-gestor'])]).then(function (v) {
-      var o = v[0], a = o['muta-alertas'] || {}, ap = o['muta-app'] || {}; A.itens = a.itens || []; A.em = a.em || ''; A.app = ap.eventos || []; A.appEm = ap.em || '';
+      var o = v[0], a = o['muta-alertas'] || {}, ap = o['muta-app'] || {}; A.itens = a.itens || []; A.em = a.em || ''; A.app = ap.eventos || []; A.appEm = ap.em || ''; A.appLidas = {}; (ap.lidas || []).forEach(function (k) { A.appLidas[k] = 1; });
       var hoje = new Date(Date.now() - 4 * 3600e3).toISOString().slice(0, 10);
       A.gestor0 = !!v[1]['muta-gestor']; A.cheg = (v[1]['muta-chegadas'] || []).filter(function (x) { return new Date(Date.parse(x.em) - 4 * 3600e3).toISOString().slice(0, 10) === hoje; });
       sino(); if (aberto()) pintar(); atualizarFontesNot();
@@ -210,7 +210,7 @@
     if (!A.app.length) return '<p class="muted ap-v">Sem avisos do app do gabinete' + (A.appEm ? '' : ' (entre no painel para recebê-los)') + '.</p>';
     return '<small class="muted ap-em">App do gabinete · ' + esc(quando(A.appEm)) + '</small><ul class="ap-l">' + A.app.slice(0, 40).map(function (e) {
       var pje = e.origem === 'pje';
-      return '<li class="org-' + (pje ? 'pje' : 'app') + (e.resolved ? ' lido' : '') + '"><div class="ap-h"><i class="ap-org ' + (pje ? 'pje' : 'app') + '">' + (pje ? 'PJe' : 'App') + '</i><b class="ap-ti">' + esc(e.title || '') + '</b></div>' +
+      return '<li class="org-' + (pje ? 'pje' : 'app') + (e.resolved || (A.appLidas && A.appLidas[e.id + '|' + e.time]) ? ' lido' : '') + '"><div class="ap-h"><i class="ap-org ' + (pje ? 'pje' : 'app') + '">' + (pje ? 'PJe' : 'App') + '</i><b class="ap-ti">' + esc(e.title || '') + '</b></div>' +
         '<div class="ap-ms">' + esc(e.message || '') + '</div><small class="muted">' + esc(quando(e.time)) + (e.user ? ' · ' + esc(e.user) : '') + (e.nivel && e.nivel !== 'info' ? ' · <span class="ap-nv ' + esc(e.nivel) + '">' + esc(e.nivel) + '</span>' : '') +
         (e.numero ? ' · <button type="button" class="ap-k" data-ap-cnj="' + esc(e.numero) + '">' + esc(e.numero) + '</button>' : '') + '</small></li>';
     }).join('') + '</ul><a class="lnk" target="_blank" rel="noopener" href="https://www.gabinete-cmt.com/">Abrir o app</a>';
@@ -467,7 +467,7 @@
     olharSite(); setInterval(olharSite, 30 * 60e3);
   }
 
-  function atualizarFontesNot(){var host=$('hero-not-local');if(!host||!novoHeroPerfil())return;var q=ses&&ses.estado?ses.estado():{};if(q.estado!=='on'){host.replaceChildren();return;}A.gst=!!q.gestor;var ab=Array.from(host.querySelectorAll('details[data-not-local]')).filter(function(d){return d.open;}).map(function(d){return d.dataset.notLocal;});if(!host.dataset.initialized){ab=['pje','app'];host.dataset.initialized='1';}host.innerHTML='<div class="hero-not-local-head"><b>Alertas e avisos de origem</b><button type="button" class="lnk" data-local-refresh>Atualizar</button></div>'+[['pje','PJe',pAlertas()],['app','Gabinete',pApp()]].map(function(x){return '<details class="hero-not-local-group" data-not-local="'+x[0]+'"'+(ab.includes(x[0])?' open':'')+'><summary>'+x[1]+'</summary><div>'+x[2]+'</div></details>';}).join('');}
+  function atualizarFontesNot(){var host=$('hero-not-local');if(!host||!novoHeroPerfil())return;var q=ses&&ses.estado?ses.estado():{};if(q.estado!=='on'){host.replaceChildren();return;}A.gst=!!q.gestor;var ab=Array.from(host.querySelectorAll('details[data-not-local]')).filter(function(d){return d.open;}).map(function(d){return d.dataset.notLocal;});if(!host.dataset.initialized){ab=['pje'];host.dataset.initialized='1';}host.innerHTML='<div class="hero-not-local-head"><b>Alertas do PJe</b><button type="button" class="lnk" data-local-refresh>Atualizar</button></div>'+[['pje','PJe',pAlertas()]]/* 0.83: os avisos do Gabinete são a própria lista de Notificações, acima */.map(function(x){return '<details class="hero-not-local-group" data-not-local="'+x[0]+'"'+(ab.includes(x[0])?' open':'')+'><summary>'+x[1]+'</summary><div>'+x[2]+'</div></details>';}).join('');}
   function montarFontesNot(host){if(!host||!novoHeroPerfil())return;if(!host.dataset.bound){host.dataset.bound='1';host.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;if(b.hasAttribute('data-local-refresh')){e.stopPropagation();lerFontesNot();return;}if(b.dataset.apFl||b.dataset.apAbrir||b.dataset.apCnj){clique(e);if(b.dataset.apFl)atualizarFontesNot();}});}atualizarFontesNot();}
   function lerFontesNot(){try{chrome.runtime.sendMessage({tipo:'muta-app-ler'}).catch(function(){});}catch(e){}return lerAlertas();}
   window.MutaAlertas = { montarFontesNot:montarFontesNot,lerFontesNot:lerFontesNot, controle: controle, resumoJa: resumoJa, esquecer: esquecer, htmlRoteiro: htmlRoteiro, catalogo: lerCatalogo, montar: montar, sincronizarPerfil: sino, _A: A };
