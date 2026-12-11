@@ -6,7 +6,7 @@
   "arquivo": "acervo/fonte.json",
   "chave": "processo"
  },
- "atualizado_em": "2026-12-11T23:11:11.503Z",
+ "atualizado_em": "2026-12-11T23:11:21.050Z",
  "registros": [
   {
    "processo": "0000011-75.2025.4.03.6000",
@@ -419452,7 +419452,7 @@
   {
    "processo": "5465945-21.2026.4.03.9999",
    "origem": {
-    "atualizado_em": "2026-11-27T02:48:31.969Z",
+    "atualizado_em": "2026-12-11T23:11:21.050Z",
     "Autos - Inteiro teor": "Peça essencial sem texto",
     "Autos - Peças essenciais sem texto": "407079167 (Petição Inicial)",
     "Autos - Extraído em": "2026-11-26",
@@ -419476,7 +419476,8 @@
     "Lote - Pendências": "[PRONTIDÃO · conferir] menores no polo (B. C. F. D. S., K. F. D. S.)\n[PRONTIDÃO] parecer do MPF obrigatório (artigo 178, II, do CPC: autores menores B. C. F. D. S. e K. F. D. S.); vista aberta em 24/11/2026 (despacho ID 414321162); prazo de 30 dias úteis vence em fevereiro de 2027: só julga em 15/12 se o parecer chegar antes\n[PRAZO] parecer do MPF obrigatório (artigo 178, II, do CPC: autores menores B. C. F. D. S. e K. F. D. S.); vista aberta em 24/11/2026 (despacho ID 414321162); prazo de 30 dias úteis vence em fevereiro de 2027: só julga em 15/12 se o parecer chegar antes",
     "Lote - Minuta": "sem minuta no lote",
     "Voto - Resultado": "Proposta: [VALIDAR] apelação da autora pela concessão desde o requerimento ou, subsidiariamente, anulação da sentença (baixa renda do segurado, Tema 896/STJ) [VALIDAR: autos migrados do TJMS: peças sem tipo; conferir sentença e apelação no PJe]",
-    "Destino": "Sessão"
+    "Destino": "Sessão",
+    "MINUTADO": "2026-12-02"
    },
    "pauta": {
     "sessoes": [
