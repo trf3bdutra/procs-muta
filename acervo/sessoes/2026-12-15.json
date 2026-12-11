@@ -3,7 +3,7 @@
  "versao": 1,
  "nome": "15/12/2026",
  "date": "2026-12-15",
- "atualizadoEm": "2026-12-11T23:02:23.562Z",
+ "atualizadoEm": "2026-12-11T23:02:38.090Z",
  "itens": [
   {
    "cnj": "5007018-67.2024.4.03.6000",
@@ -5159,7 +5159,7 @@
    "criterioCorrecao": "regra · seção (correção)",
    "julgamento": "",
    "resultado": "",
-   "dataMinuta": "",
+   "dataMinuta": "2026-12-01",
    "dataCorrecao": "",
    "dataLiberacao": "",
    "obs": "",
@@ -5199,8 +5199,9 @@
      "item": 102,
      "autos": 0
     },
-    "editadoPor": "Index",
-    "resJulg": "Proposta: apelação da autora contra a ilegitimidade passiva da União (débitos do veículo após o perdimento penal) e por dano moral; não há contrarrazões nem certidão de decurso do prazo da União (intimada em 26/02/2026, ID 373675003). Não há contrarrazões nos autos; a intimação para resposta consta do ato ordinatório ID 373675003 (26/02/2026); o decurso do prazo não consta dos autos do 2º grau, e os autos foram recebidos no Tribunal em 15/05/2026."
+    "editadoPor": "Bruno",
+    "resJulg": "Proposta: apelação da autora contra a ilegitimidade passiva da União (débitos do veículo após o perdimento penal) e por dano moral; não há contrarrazões nem certidão de decurso do prazo da União (intimada em 26/02/2026, ID 373675003). Não há contrarrazões nos autos; a intimação para resposta consta do ato ordinatório ID 373675003 (26/02/2026); o decurso do prazo não consta dos autos do 2º grau, e os autos foram recebidos no Tribunal em 15/05/2026.",
+    "editadoEm": "2026-12-11T23:02:38.090Z"
    }
   },
   {
