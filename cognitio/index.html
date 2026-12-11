@@ -1493,6 +1493,9 @@ header#top::before{background:linear-gradient(90deg,var(--eg) 0 50%,var(--eg2) 5
 .cog-route-top{display:flex;align-items:center;justify-content:space-between;gap:3px}.cog-route-cell>.cog-matrix-icon{font-size:10px;text-align:left;font-weight:500}
 .cog-workspace.cog-full{position:fixed!important;inset:0!important;z-index:1000!important;background:var(--p,#f6f8f6);padding:16px!important;overflow:auto!important;box-sizing:border-box;max-width:none!important;width:100vw!important;height:100dvh!important}
 .cog-workspace.cog-full .cog-unified-scroll{max-height:calc(100dvh - 180px)!important}
+/* dentro do Ex Officio o fundo da área de trabalho é transparente; em tela cheia ela cobre a página (menu e conteúdo de trás não aparecem) */
+html.cog-embed .cog-workspace.cog-full{background:var(--p,#fbfaf5)!important;z-index:10000!important;isolation:isolate}
+html[data-theme=dark].cog-embed .cog-workspace.cog-full{background:var(--p,#10222e)!important}
 </style>
 <style id="cog-shared-list-v3">
 .cog-unified-scroll,.cog-unified-scroll.cog-context-compact{--cog-cnj:258px}

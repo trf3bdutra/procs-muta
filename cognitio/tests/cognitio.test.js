@@ -402,3 +402,9 @@ test('Mesa de triagem por tarefa: proposta pela ficha, planilha e etiquetas; dec
  assert.ok(html.includes("acao('Triagem da tarefa · '"));
 });
 
+
+test('Tela cheia dentro do Ex Officio: fundo próprio e acima do menu', () => {
+  const fs = require('fs'), path = require('path'), assert = require('assert');
+  const h = fs.readFileSync(path.join(__dirname, '..', 'index.html'), 'utf8');
+  assert.match(h, /html\.cog-embed \.cog-workspace\.cog-full\{background:var\(--p,#fbfaf5\)!important;z-index:10000!important/);
+});
