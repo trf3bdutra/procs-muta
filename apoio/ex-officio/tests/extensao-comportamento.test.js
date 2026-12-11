@@ -214,17 +214,18 @@ test('painel 0.82: padrão da Pauta — abas, sigilo no cartão, gravação na f
   const P = await abrir({ processo: CNJ, origem: {}, triagem: { 'Tipo de Julgamento': 'Apelação' }, producao: {}, pauta: {}, controles: {} }, { sigilo: 'Segredo de Justiça', liberado: false, porque: '' }, 'pauta');
   try {
     const { pg } = P;
-    assert.deepEqual(await pg.$$eval('#gab .hp-tabs [data-hp]', L => L.map(x => x.dataset.hp)), ['aco', 'caso', 'adm', 'jul', 'autos', 'ger']);
+    assert.deepEqual(await pg.$$eval('#gab .hp-tabs [data-hp]', L => L.map(x => x.dataset.hp)), ['aco', 'tri', 'pro', 'autos']);
     assert.ok(await pg.$('#gab .hp-steps .hp-e[data-et]'), 'etapas clicáveis no cabeçalho');
     await pg.waitForFunction(() => /Segredo de Justiça/.test((document.querySelector('#gab .hp-card') || {}).textContent || ''), null, { timeout: 15000 });
     assert.equal(await pg.evaluate(() => window.MutaSigilo.bloqueado()), true);
-    await pg.click('#gab [data-hp="adm"]');
+    await pg.click('#gab [data-hp="tri"]');
+    await pg.click('#gab .hp-body [data-ch="triagem.Representação"][data-v="Irregular – intimar"]').catch(async () => { await pg.selectOption('#gab .hp-body [data-fk="triagem.Representação"]', 'Irregular – intimar'); });
     const adv = '#gab .hp-body [data-fk="triagem.Representação - Advogado"]';
     await pg.waitForSelector(adv, { timeout: 15000 });
-    assert.ok(await pg.$('#gab .hp-body [data-fk="triagem.Preparo - ID comprovante"]'), 'comprovante do preparo na ficha');
+    assert.equal(await pg.$('#gab .hp-body [data-fk="triagem.Preparo - ID comprovante"]'), null, 'sem preparo comprovado, o comprovante fica fora');
     await pg.fill(adv, 'Advogada X'); await pg.dispatchEvent(adv, 'change');
     await pg.waitForFunction(() => window.MutaGabinete.V('triagem', 'Representação - Advogado') === 'Advogada X', null, { timeout: 5000 });
-    await pg.click('#gab [data-hp="caso"]');
+    await pg.click('#gab .hp-mais[data-hp-mais="tri:0"]');
     await pg.waitForSelector('#gab .hp-body [data-fk="triagem.Recurso relacionado"]', { timeout: 15000 });
     await pg.click('#gab [data-hp-ficha]');
     await pg.waitForSelector('#gab .hp-ficha .hp-fb', { timeout: 15000 });
@@ -242,7 +243,7 @@ test('painel 0.82.1: sugestões por regra, "usar" grava e lista de valores de co
   const P = await abrir({ processo: CNJ, origem: {}, triagem: { 'Tipo de Julgamento': 'Embargos de Declaração' }, producao: {}, pauta: {}, controles: {} }, { sigilo: '', liberado: true, porque: 'gestor' }, 'pauta');
   try {
     const { pg } = P;
-    await pg.click('#gab [data-hp="adm"]');
+    await pg.click('#gab [data-hp="tri"]');
     const usa = '#gab .hp-usa[data-hp-usa="triagem.Tempest - Prazo legal"]';
     await pg.waitForSelector(usa, { timeout: 15000 });
     assert.equal(await pg.getAttribute(usa, 'data-v'), '5', 'embargos de declaração: 5 dias');
@@ -251,7 +252,12 @@ test('painel 0.82.1: sugestões por regra, "usar" grava e lista de valores de co
     await pg.waitForFunction(() => String(window.MutaGabinete.V('triagem', 'Tempest - Prazo legal')) === '5', null, { timeout: 5000 });
     assert.equal(await pg.$(usa), null, 'campo preenchido deixa de sugerir');
     assert.equal(await pg.getAttribute('#gab .hp-usa[data-hp-usa="triagem.Preparo"]', 'data-v'), 'Não se aplica');
-    assert.ok(await pg.$('#gab .hp-body input[data-fk="triagem.AJG"][list] + datalist option[value="Pedida no recurso"]'), 'AJG com valores de costume');
+    assert.ok(await pg.$('#gab .hp-body input[data-fk="triagem.Tipo de Julgamento"][list] + datalist option[value="Agravo Interno"]'), 'tipo de julgamento com valores de costume');
+    /* Gerador no Corretor */
+    await pg.evaluate(() => window.MutaGabinete.irGerador());
+    await pg.waitForSelector('#panel-min #cor-modos [data-cor-modo="ger"][aria-selected="true"]', { state: 'attached', timeout: 15000 });
+    assert.ok(await pg.$('#panel-min #ger-app:not([hidden])'), 'Gerador dentro do Corretor');
+    assert.equal(await pg.$$eval('#ger-app', L => L.length), 1);
     assert.deepEqual(P.erros, []);
   } finally { await P.fim(); }
 });

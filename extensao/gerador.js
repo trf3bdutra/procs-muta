@@ -590,7 +590,7 @@
   function $(id) { return typeof document !== 'undefined' ? document.getElementById(id) : null; }
   function novoHero(){return typeof document!=='undefined'&&document.body&&document.body.classList.contains('hero-redesign-v53');}
   function modoMin() { if(novoHero())return 'cmp';try { var m = localStorage.getItem(MM_K); return m === 'ger' || m === 'conf' || m === 'dir' ? m : 'cmp'; } catch (e) { return 'cmp'; } }
-  function visivel() { var p = $(novoHero()?'panel-pront':'panel-min'), g = $('ger-app'); return !!(p && !p.hidden && g && !g.hidden); }
+  function visivel() { var g = $('ger-app'), p = g && g.closest ? g.closest('section[role="tabpanel"]') : null; if (!p) p = $(novoHero()?'panel-pront':'panel-min'); return !!(p && !p.hidden && g && !g.hidden); }
   /* Consulta contextual explícita, somente sobre os bancos existentes. Não grava
      sugestões na ficha, não altera a minuta-matriz e não envia contexto à rede. */
   function montarRepertorioContextual(host){
@@ -654,7 +654,7 @@
   }
   function pintar(forca) {
     var g = $('ger-app');if(!g&&fundListener){document.removeEventListener('muta:fund-vinculos',fundListener);fundListener=null;} if (!g || (!forca && !visivel())) return;
-    var p = $(novoHero()?'panel-pront':'panel-min'), y = p ? p.scrollTop : 0;
+    var p = (g.closest && g.closest('section[role="tabpanel"]')) || $(novoHero()?'panel-pront':'panel-min'), y = p ? p.scrollTop : 0;
     try { g.innerHTML = html(); if(novoHero()){g.querySelectorAll('.gr-l').forEach(function(l){if(l.querySelector('[data-gr-tipo],[data-gr-res]'))l.remove();});g.querySelectorAll('.gr-av').forEach(function(p){if(/^Sem resultado do voto na ficha/.test(p.textContent.trim()))p.textContent='Registre o resultado em Produção para completar a ementa.';});} if(window.MutaModelosHero)window.MutaModelosHero.montarGerador(g); if(novoHero()){montarRepertorioContextual(g);montarVinculosFundamentacao(g);montarConformidadeFluxo(g);} } catch (e) { g.innerHTML = '<div class="empty">Gerador indisponível: ' + esc(e && e.message || e) + '</div>'; }
     if (p) p.scrollTop = y;
   }
