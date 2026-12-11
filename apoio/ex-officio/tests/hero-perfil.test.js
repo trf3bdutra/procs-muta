@@ -34,7 +34,7 @@ test('versão simples: ligações no painel, prontuário, autos e diligências',
   const html = ler('extensao/painel.html'), ordem = [...html.matchAll(/<script src="([^"]+)"/g)].map(m => m[1]);
   assert.ok(ordem.indexOf('sessao.js') < ordem.indexOf('perfil.js') && ordem.indexOf('perfil.js') < ordem.indexOf('gabinete.js'));
   assert.match(ler('extensao/sessao.js'), /S\.desembargador = !!j\.desembargador; S\.assessoria = !!j\.assessoria;/);
-  assert.match(ler('extensao/gabinete.js'), /MutaPerfil\.simples\(\)&&\(x\[0\]==='pro'\|\|x\[0\]==='ger'\)/);
+  assert.match(ler('extensao/gabinete.js'), /MutaPerfil\.simples\(\)&&\(x\[0\]==='pro'\|\|x\[0\]==='ger'\|\|x\[0\]==='autos'\)/);
   assert.match(ler('extensao/autos.js'), /function gravarSozinho\(\)/);
   assert.match(ler('extensao/gestao.js'), /dil: pode\(q\)\|\|\(q\.on&&!!window\.MutaPerfil&&MutaPerfil\.simples\(\)\)/);
   assert.match(ler('extensao/hero-design.css'), /html\[data-hero-simples\] #cmp-app\{display:none!important\}/);
@@ -84,4 +84,19 @@ test('0.81 · destino provável na Triagem', () => {
   assert.match(g, /art\. 932, III/);
   assert.match(g, /insertAdjacentHTML\('beforebegin',destinoProvavelHtml\(root\)\)/);
   assert.match(g, /data-pv-abrir-enc>confirmar/);
+});
+
+test('0.81 · Autos na Triagem da versão simples e leitura que só grava o que mudou', () => {
+  const g = ler('extensao/gabinete.js'), a = ler('extensao/autos.js'), f = ler('apoio/ex-officio/api/_ficha.js');
+  assert.match(g, /x\[0\]==='pro'\|\|x\[0\]==='ger'\|\|x\[0\]==='autos'/);
+  assert.match(g, /G\.aba==='Autos'\)\{G\.aba='Processo';G\.rot='tri';G\.triAutos=true;\}/);
+  assert.match(g, /corpo=triAutosHtml\(\)\+corpo/);
+  assert.match(g, /data-tri-autos/);
+  assert.match(a, /A\.sel\[d\.id\] = !A\.gravados\[d\.id\]/);
+  assert.match(f, /semMudanca: true/);
+  const { juntarAutos } = require(path.join(raiz, 'apoio/ex-officio/api/_ficha'));
+  const env = { lista: JSON.stringify([['300100200', 'Sentença', 'Sentença', '', '10/12/2026', '', '']]), docs: JSON.stringify([{ id: '300100200', tipo: 'Sentença' }]),
+    secoes: [{ id: '300100200', sec: '===== ID 300100200 | Sentença\nJulgo procedente.' }], mov: '' };
+  const v = juntarAutos(null, env, '5000001-11.2024.4.03.6000'), n = juntarAutos(v, env, '5000001-11.2024.4.03.6000');
+  ['texto', 'lista', 'docs'].forEach(k => assert.equal(n[k], v[k], 'a mesma leitura não muda ' + k));
 });

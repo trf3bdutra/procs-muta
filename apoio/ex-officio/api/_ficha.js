@@ -553,6 +553,8 @@ async function gravarAutos(cnj, a, u) {
     try { const o = await L.gh('/contents/' + rel + '?ref=' + ref.object.sha); const b64 = o.content && o.encoding === 'base64' ? o.content : (await L.gh('/git/blobs/' + o.sha)).content;
       velho = JSON.parse(zlib.gunzipSync(Buffer.from(b64, 'base64')).toString('utf8')); } catch (e) { if (e.status !== 404) throw e; }
     const novo = juntarAutos(velho, a, cnj), n = (Array.isArray(a.secoes) ? a.secoes : []).length;
+    /* 0.81: leitura nova sem nada diferente não gera commit (o acervo só muda quando muda o teor, a lista ou os documentos) */
+    if (velho && ['texto', 'lista', 'docs'].every(k => String(velho[k] || '') === String(novo[k] || ''))) return { ok: true, semMudanca: true, autos: { gravados: 0, documentos: secoesAutos(novo.texto).docs.size, caminho: rel } };
     const blob = await L.gh('/git/blobs', { method: 'POST', body: JSON.stringify({ content: zlib.gzipSync(Buffer.from(JSON.stringify(novo))).toString('base64'), encoding: 'base64' }) });
     const tr = await L.gh('/git/trees', { method: 'POST', body: JSON.stringify({ base_tree: base.tree.sha, tree: [{ path: rel, mode: '100644', type: 'blob', sha: blob.sha }] }) });
     const c = await L.gh('/git/commits', { method: 'POST', body: JSON.stringify({ message: 'Autos (' + u + '): inteiro teor de ' + n + ' documento(s) · ' + cnj, tree: tr.sha, parents: [ref.object.sha] }) });

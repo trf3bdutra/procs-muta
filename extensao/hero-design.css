@@ -918,6 +918,18 @@ html[data-hero-simples] body #gab#gab .hero-autos-workspace #g-docs .pc-sh h3::a
 html[data-hero-simples] body #gab#gab #g-lei>.pc-sh>small{font-family:inherit!important;font-style:normal!important;font-size:10.5px!important}
 html[data-hero-simples] body #gab#gab #g-lei>.pc-sh>small:not(:empty){visibility:visible}
 html[data-hero-simples] body #gab#gab #g-docs>.au-nl~.hero-doc-panel-body .au-nl{display:none!important}
+/* Autos no alto da Triagem (0.81): a lista de peças só aparece com "ver peças" */
+html[data-hero-simples] body #gab#gab .hero-tri-autos{margin:0 0 6px;border-bottom:1px solid var(--s81-l)}
+html[data-hero-simples] body #gab#gab .hero-tri-autos:not(.aberto) #g-docs{display:none!important}
+html[data-hero-simples] body #gab#gab .hero-tri-autos .hero-autos-workspace{padding:0!important;margin:0!important;gap:0!important}
+html[data-hero-simples] body #gab#gab .hero-tri-autos #g-lei{margin:0!important;padding-top:0!important}
+html[data-hero-simples] body #gab#gab .hero-tri-autos #g-lei>.pc-sh h3{font-size:0!important}
+html[data-hero-simples] body #gab#gab .hero-tri-autos #g-lei>.pc-sh h3::after{content:"Autos";font-size:9.5px}
+html[data-hero-simples] body #gab#gab .hero-tri-autos-tg{display:flex;justify-content:flex-end;padding:2px 0 6px}
+html[data-hero-simples] body #gab#gab .hero-tri-autos-tg .lnk{font-size:11px;font-weight:600;color:var(--s81-a)}
+html[data-hero-simples] body #gab#gab .hero-pront-command.hero-res-autos{margin-right:auto!important;color:var(--s81-m)!important;text-decoration:none!important;font-weight:500!important}
+html[data-hero-simples] body #gab#gab .hero-pront-command.hero-res-autos::before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;margin-right:5px;background:#c9a227;vertical-align:1px}
+html[data-hero-simples] body #gab#gab .hero-pront-command.hero-res-autos.lido::before{background:var(--s81-a)}
 /* ===== fim do bloco 0.81 da versão simples ===== */
 /* 0.81 · destino provável no alto da Triagem (as duas versões): uma linha de rótulo, o porquê e o que falta conferir */
 body #gab .hero-dest-prov{margin:4px 0 10px;padding:8px 0 8px 10px;border-left:3px solid var(--p53-gold,#a57829);font-size:12px;line-height:1.45}

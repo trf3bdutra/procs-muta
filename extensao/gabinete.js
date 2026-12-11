@@ -1200,6 +1200,14 @@ var FORA_ROT = { 'Avisos': 1, 'Síntese Processual': 1, 'Alegações': 1, 'O que
 /* 0.38: Leitura dos autos (o que achou e o que pôs na ficha) → A conferir (alertas e divergências) → Peças e documentos */
 /* 0.52.2 · A conferir dentro de Peças e documentos: um só painel para conferir, editar e gravar na ficha */
 var CF_ABERTO = false, AU_SECOES = {matriz:false,localizados:false};
+/* 0.81 · versão simples: Autos no alto da Triagem — "Ler os autos", a situação da leitura e "ver peças" (abre a lista ali mesmo) */
+function triAutosHtml() {
+  var AU = window.MutaAutos, st = AU && AU.estado ? AU.estado() : {}, n = 0;
+  try { n = st.itens && st.cnj && String(st.cnj).replace(/\D/g, '') === String(G.cnj || '').replace(/\D/g, '') ? (st.itens.length || Object.keys(st.docs || {}).length) : 0; } catch (e) {}
+  var tg = '<div class="hero-tri-autos-tg"><button type="button" class="lnk" data-tri-autos aria-expanded="' + !!G.triAutos + '">' + (G.triAutos ? 'ocultar peças' : 'ver peças' + (n ? ' (' + n + ')' : '')) + '</button></div>';
+  var w = corpoAutos().replace('<section class="card pc-sec pecas hero-doc-panel" id="g-docs">', tg + '<section class="card pc-sec pecas hero-doc-panel" id="g-docs">');
+  return '<section class="hero-tri-autos' + (G.triAutos ? ' aberto' : '') + '" aria-label="Autos">' + w + '</section>';
+}
 function corpoAutos() {
   var AU = window.MutaAutos; if (!AU || !AU.htmlLeitura) return pecasCartao();
   var cf = AU.htmlConferir(), dc = AU.htmlDocs(function () { return pecasCartao(true); });
@@ -1915,6 +1923,8 @@ function heroOrganizarProntuario(){
       var trigger=el('button','hero-pront-command',t);trigger.type='button';trigger.dataset.heroDialogOpen=k;trigger.setAttribute('aria-haspopup','dialog');trigger.setAttribute('aria-controls',dlg.id);trigger.onclick=function(){abrirDialogHero(k);};commands.append(trigger);cmds[k]=dlg;
       return dlg;
     }
+    /* 0.81 · versão simples: sem aba Autos; a situação da leitura fica nos comandos e leva aos Autos no alto da Triagem */
+    if(window.MutaPerfil&&MutaPerfil.simples()){var stA=window.MutaAutos&&window.MutaAutos.estado?window.MutaAutos.estado():{},lidoA=stA.itens&&stA.em&&String(stA.cnj||'').replace(/\D/g,'')===String(G.cnj||'').replace(/\D/g,''),auR=el('button','hero-pront-command hero-res-autos'+(lidoA?' lido':''),lidoA?'Autos lidos às '+new Date(stA.em).toLocaleTimeString('pt-BR',{hour:'2-digit',minute:'2-digit'}):'Autos não lidos');auR.type='button';auR.title='Abrir os autos na Triagem';auR.onclick=function(){G.aba='Processo';G.rot='tri';render();};commands.prepend(auR);}
     var av=el('button','lnk hero-v53-autos-link','Conferir documentos em Autos');av.type='button';av.onclick=function(){heroTopo.dialog='';heroTopo.dialogFocus=null;G.aba='Autos';render();};encHd.append(av);
     encTr.classList.remove('card');encTitle.hidden=true;
     dialogHero('enc','Encaminhamento','Julgamento · destino · enquadramento',encTr);
@@ -1994,11 +2004,14 @@ function render0() {
     '<button type="button" role="tab" data-aba="Autos" aria-selected="'+(G.aba==='Autos')+'"><span>Autos'+(nAl?' <i class="gnum">'+nAl+'</i>':'')+'</span><small>'+esc(contaModo('Autos'))+'</small></button>'+
     [['tri','Triagem'],['pro','Produção'],['sol','Solicitações']].map(function(x){var on=G.aba==='Processo'&&(G.rot||'tri')===x[0];return '<button type="button" role="tab" data-rot="'+x[0]+'" data-pv-tab="'+x[0]+'" aria-selected="'+on+'"><span>'+x[1]+'</span></button>';}).join('')+'</div>';
   if(heroV53()&&window.MutaPerfil&&MutaPerfil.simples()&&G.aba==='Processo'&&(G.rot==='pro'||G.rot==='ger'))G.rot='res';
-  if(heroV53())tabs='<div class="seg gtabs pmodos hero-main-tabs hero-v53-tabs" role="tablist" aria-label="Parte do prontuário">'+([['res','Resumo'],['autos','Autos'],['tri','Triagem'],['pro','Produção'],['ger','Gerador']]).filter(function(x){return !(window.MutaPerfil&&MutaPerfil.simples()&&(x[0]==='pro'||x[0]==='ger'));}).map(function(x){var on=x[0]==='autos'?G.aba==='Autos':G.aba==='Processo'&&G.rot===x[0];return '<button type="button" role="tab" '+(x[0]==='autos'?'data-aba="Autos"':'data-rot="'+x[0]+'"')+' aria-selected="'+on+'">'+(x[0]==='pro'?'Produção':x[1])+(x[0]==='autos'&&nAl?' <i class="gnum">'+nAl+'</i>':'')+'</button>';}).join('')+'</div>';
+  /* 0.81: na versão simples os Autos moram no alto da Triagem; quem pede a aba Autos ("Ver em Autos", um ID) vai para lá, com as peças abertas */
+  if(heroV53()&&window.MutaPerfil&&MutaPerfil.simples()&&G.aba==='Autos'){G.aba='Processo';G.rot='tri';G.triAutos=true;}
+  if(heroV53())tabs='<div class="seg gtabs pmodos hero-main-tabs hero-v53-tabs" role="tablist" aria-label="Parte do prontuário">'+([['res','Resumo'],['autos','Autos'],['tri','Triagem'],['pro','Produção'],['ger','Gerador']]).filter(function(x){return !(window.MutaPerfil&&MutaPerfil.simples()&&(x[0]==='pro'||x[0]==='ger'||x[0]==='autos'));}).map(function(x){var on=x[0]==='autos'?G.aba==='Autos':G.aba==='Processo'&&G.rot===x[0];return '<button type="button" role="tab" '+(x[0]==='autos'?'data-aba="Autos"':'data-rot="'+x[0]+'"')+' aria-selected="'+on+'">'+(x[0]==='pro'?'Produção':x[1])+(x[0]==='autos'&&nAl?' <i class="gnum">'+nAl+'</i>':'')+'</button>';}).join('')+'</div>';
   var snc = snCard(), cab = cabeca(s); CAB_HTML = cab;
   /* 0.69: aviso de sigilo no alto do cartão (processo sigiloso ou documento sigiloso nos autos) */
   if (window.MutaSigilo) { window.MutaSigilo.consultar(G.cnj); var sgh = window.MutaSigilo.html(); if (sgh) cab = cab.replace('<section class="pc pm">', '<section class="pc pm">' + sgh); }
   var corpo = G.aba === 'Autos' ? corpoAutos() : G.aba === 'Produção' ? corpoProducao() : corpoProcesso();
+  if(heroV53()&&window.MutaPerfil&&MutaPerfil.simples()&&G.aba==='Processo'&&G.rot==='tri')corpo=triAutosHtml()+corpo;
   var ab = document.activeElement && document.activeElement.dataset ? (document.activeElement.dataset.fk || (document.activeElement.dataset.esp ? 'esp:' + document.activeElement.dataset.esp : '') || (document.activeElement.dataset.q != null ? 'q:' + document.activeElement.dataset.q : '')) : '';
   var y = window.scrollY, pp = $('panel-pront'), yp = pp ? pp.scrollTop : 0;
   precEmentario(casoPrec());
@@ -2135,6 +2148,7 @@ caixa.addEventListener('click', function (e) {
   if (b.dataset.snX) { var px = b.dataset.snX.split(':'), Lx = snLinhas(px[0]); Lx.splice(Number(px[1]), 1); snGravar(px[0], Lx); return; }
   if (b.hasAttribute('data-nt-add')) { notaIncluir(); return; }
   if (b.dataset.autog === 'desfazer') { autoGabDesfazer(); return; }
+  if (b.hasAttribute('data-tri-autos')) { G.triAutos = !G.triAutos; render(); return; }
   if (b.dataset.sitman) { sitManualSet(b.dataset.sitman === '1'); if (b.dataset.sitman === '0') { if(window.MUTA_WEB){marcar('producao.Destino - Situação',situacaoCalc().v);agendar(400);}else situacaoSync(); } render(); return; }
   if (b.hasAttribute('data-sn-add')) { G.snAb = !G.snAb; render(); var sx = $('sn-tx'); if (sx) sx.focus(); return; }
   if (b.hasAttribute('data-sn-inc')) { snIncluir(); return; }
