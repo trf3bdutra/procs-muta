@@ -3,7 +3,7 @@
  "versao": 1,
  "nome": "15/12/2026",
  "date": "2026-12-15",
- "atualizadoEm": "2026-12-11T14:47:44.041Z",
+ "atualizadoEm": "2026-12-11T18:38:19.146Z",
  "itens": [
   {
    "cnj": "5007018-67.2024.4.03.6000",
@@ -23,8 +23,8 @@
    "obs": "",
    "ctl": {
     "midias": "Não se aplica",
-    "editadoPor": "Claude",
-    "editadoEm": "2026-12-07T16:58:54.506Z",
+    "editadoPor": "Bruno",
+    "editadoEm": "2026-12-11T18:38:19.146Z",
     "cartao": {
      "notas": [],
      "pendencias": [
@@ -54,7 +54,17 @@
       }
      ],
      "tipoJ": "Apelação",
-     "obsGeral": "Sentença (ID 404532860) extinguiu por ilegitimidade ativa (limitação territorial), com custas e honorários no mínimo legal, suspensos pela gratuidade. Apelação do exequente (ID 404532861). Contrarrazões da União (ID 404532863). Preliminares — Apelação: sem preliminar; preparo dispensado (gratuidade deferida na sentença). Contrarrazões da União: \"preliminarmente\", limitação territorial (art. 16 da Lei 7.347/1985) e Tema 1.075 (matéria de mérito do recurso). Não alegam sindicato nem pedem honorários recursais."
+     "obsGeral": "Sentença (ID 404532860) extinguiu por ilegitimidade ativa (limitação territorial), com custas e honorários no mínimo legal, suspensos pela gratuidade. Apelação do exequente (ID 404532861). Contrarrazões da União (ID 404532863). Preliminares — Apelação: sem preliminar; preparo dispensado (gratuidade deferida na sentença). Contrarrazões da União: \"preliminarmente\", limitação territorial (art. 16 da Lei 7.347/1985) e Tema 1.075 (matéria de mérito do recurso). Não alegam sindicato nem pedem honorários recursais.",
+     "orig": {
+      "juizo": "2ª Vara Federal de Campo Grande Rua Delegado",
+      "valor": "R$ 1.000,00",
+      "id": "404532860",
+      "data": "2026-06-25",
+      "tipo": "Sentença"
+     },
+     "mpfx": {
+      "id": "404532846"
+     }
     },
     "resJulg": "Proposta: não conhecer da apelação, razões dissociadas (grupo 7) · ref.: item 67 de 07/12/2026 (ApCiv 5008343-77)",
     "lote": {
