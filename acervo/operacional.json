@@ -6,7 +6,7 @@
   "arquivo": "acervo/fonte.json",
   "chave": "processo"
  },
- "atualizado_em": "2026-12-11T14:47:43.375Z",
+ "atualizado_em": "2026-12-11T17:39:16.276Z",
  "registros": [
   {
    "processo": "0000008-23.2025.4.03.6000",
@@ -149036,21 +149036,22 @@
    "processo": "5000753-93.2017.4.03.6000",
    "origem": {
     "Sentença - Decisão": "",
-    "Sentença - ID": "",
+    "Sentença - ID": "277479769",
     "Sentença - Honorários": "",
     "Sentença - Custas": "",
     "Sentença - Resultado": "",
     "Sentença - Fundamento": "",
     "Sentença - Providências": "",
-    "Contrarrazões - Situação": "",
+    "Contrarrazões - Situação": "apresentadas",
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-16T18:02:28.528Z",
+    "atualizado_em": "2026-12-11T17:39:16.276Z",
     "Autos - Inteiro teor": "Lacunas em peças secundárias",
     "Autos - Peças essenciais sem texto": "",
     "Autos - Extraído em": "2026-11-30",
-    "Autos - Total": "109"
+    "Autos - Total": "109",
+    "Sentença - Data": "2023-06-19"
    },
    "triagem": {
     "Urgência": "",
@@ -149071,7 +149072,7 @@
     "AJG": "",
     "DPU (controle)": "",
     "Representação": "Regular",
-    "ID da Procuração": "",
+    "ID da Procuração": "277479776",
     "Impedimento / Suspeição": "",
     "Observação do Impedimento": "",
     "Regularidade": "Conferido no PJe em 30/11/2026: duas apelações, tempestividade não conferida; preparo da ré a confirmar; contrarrazões da associação autora (24/07/2023) e parecer do MPF (27/07/2023). Pedido de ingresso de ABIA e ABIMAPI como amici curiae (10/02/2026 e 21/05/2026) pendente.",
@@ -149079,7 +149080,7 @@
     "Observação da Representação": "Conferência no PJe em 30/11/2026: ré representada por advogados (procuração não conferida); ANVISA pela PGF.",
     "MPF": "Com parecer",
     "MPF - Custos Legis": "",
-    "ID do Parecer MPF": "",
+    "ID do Parecer MPF": "277720213",
     "Parecer - Sentido": "",
     "MPF - Info adicional": "",
     "Observação MPF": "",
@@ -149100,7 +149101,8 @@
     "Preparo - Conferência": "Conferência no PJe em 30/11/2026: GRU Judicial (código 18710-0) juntada com a apelação da ré (ID 277479777), sem a autenticação do pagamento no texto; a ANVISA é isenta.",
     "Art. 932 - Nota de enquadramento": "Triagem de 30/11/2026 (leitura dos autos extraídos do PJe): Ação coletiva da ABRACON - Saúde contra fabricante de alimentos para incluir nas embalagens a advertência \"CONTÉM GLÚTEN: O GLÚTEN É PREJUDICIAL À SAÚDE DOS DOENTES CELÍACOS\"; procedente. A questão foi afetada pelo STJ como repetitivo (Tema 1.343, REsp 2.147.209/MS). Houve várias consultas de prevenção, todas negadas. Colegiado, mas conferir se o Tema 1.343 tem ordem de suspensão. Etiqueta: Glúten.",
     "Status da triagem": "Triado",
-    "_triagem_pje": "2026-11-30"
+    "_triagem_pje": "2026-11-30",
+    "MPF - Data": "2023-07-27"
    },
    "producao": {
     "Destino": "Sessão",
