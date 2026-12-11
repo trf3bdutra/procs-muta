@@ -1006,4 +1006,13 @@ html[data-tema=escuro] #gab .hp{--hp-papel:#10222e;--hp-card:#132835;--hp-linha:
 #gab .hp-fh small{flex:1;color:var(--hp-apag)}
 #gab .hp-fb{flex:1;overflow:auto;padding:10px 12px}
 #gab .hp-fa{margin:14px 0 6px;font:600 10px "JetBrains Mono",ui-monospace,monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--hp-ouro)}
+/* 0.82.1 · sugestões: campo vazio com valor sugerido pelos autos ou pela regra, "usar" grava */
+#gab .hp-f{display:flex;flex-direction:column;gap:4px}
+#gab .hp-sug{display:flex;align-items:baseline;gap:6px;padding:4px 8px;border:1px dashed color-mix(in srgb,var(--hp-ouro) 55%,var(--hp-linha));border-radius:5px;background:color-mix(in srgb,var(--hp-ouro) 7%,var(--hp-card));font-size:11px;color:var(--hp-apag)}
+#gab .hp-sug b{color:var(--hp-tinta);font-weight:650}
+#gab .hp-sug small{font-size:10.5px}
+#gab .hp-usa,#gab .hp-usa-t{flex:0 0 auto;border:1px solid var(--hp-pet);background:var(--hp-card);color:var(--hp-pet);border-radius:999px;padding:1px 8px;font:600 10.5px Figtree,system-ui,sans-serif;cursor:pointer;min-height:0}
+#gab .hp-usa:hover,#gab .hp-usa-t:hover{background:var(--hp-pet);color:#fff}
+#gab .hp-sec>h3 .hp-usa-t{margin-left:auto;text-transform:none;letter-spacing:0}
+#gab .hp-dica{margin:0 0 10px;padding:6px 10px;border-left:2px solid var(--hp-ouro);background:var(--hp-card);font-size:11px;color:var(--hp-apag)}
 /* fim do bloco 0.82 */

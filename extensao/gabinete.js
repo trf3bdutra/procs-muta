@@ -171,6 +171,8 @@ function campo0(c) {
   else if (c.tipo === 'data' && (!v || /^\d{4}-\d{2}-\d{2}$/.test(v))) h = '<input type="date"' + at + ' value="' + esc(v) + '">';
   else if (c.tipo === 'numero') h = '<input type="number"' + at + ' value="' + esc(v) + '">';
   else if (c.tipo === 'texto-longo') h = '<textarea rows="3"' + at + '>' + esc(v) + '</textarea>';
+  /* 0.82.1: texto com valores de costume (ficha.json › sugestoes) vira caixa com lista, sem impedir outro valor */
+  else if (c.tipo === 'texto' && c.sugestoes && c.sugestoes.length) { var dl0 = 'dl-' + id.replace(/[^a-zA-Z0-9_-]/g, '-'); h = '<input type="text"' + at + ' list="' + esc(dl0) + '" value="' + esc(v) + '" placeholder="Selecione ou digite"><datalist id="' + esc(dl0) + '">' + c.sugestoes.map(function (o) { return '<option value="' + esc(o) + '"></option>'; }).join('') + '</datalist>'; }
   else h = '<input type="text"' + at + ' value="' + esc(v) + '">';
   return '<label class="' + cls + (id in G.pend ? ' mud' : '') + '" title="' + esc(dicaCampo(c)) + '"><span class="gl">' + rotuloDe(c) + '</span>' + h + '</label>';
 }
@@ -2005,12 +2007,42 @@ function hpSecoes(aba){var tp=hpTipo(),mono=destino()==='monocratica',int1=/inte
 function hpConta(aba){var n=0,ch=0;hpSecoes(aba).forEach(function(s){s[2].forEach(function(f){if(typeof f==='string'||!campoModelo(f[0],f[1]))return;n++;var v=V(f[0],f[1]);if(S(typeof v==='object'?JSON.stringify(v&&v.length?v:''):v))ch++;});});return {n:n,ch:ch};}
 function hpPrazo(){var F=window.CMTForense;if(!F||!F.quadro||!F.daFicha)return '';var t={};['Tempest - Publicação','Tempest - Protocolo','Tempest - Prazo legal','Tempest - Dobro','Tempest - Meio','Tempest - Disponibilização','Tempest - Envio','Tempest - Ciência','Tempest - Hora protocolo','Tempest - Limite PJe','Tipo de Julgamento'].forEach(function(k){t[k]=V('triagem',k);});
   try{var c=F.daFicha(t);return c?'<div class="gf w hp-prazo"><span class="gl">Prévia do prazo</span>'+F.quadro(c)+'</div>':'';}catch(e){return '';}}
+/* 0.82.1 · sugestões no painel: o que a leitura dos autos achou e regras pelo tipo de julgamento, pela classe e pelas partes.
+   Só para campo vazio; nada grava sem "usar" (ou "usar todas" da seção). */
+var HP_PUB=/\b(uni[aã]o|fazenda nacional|fazenda p[uú]blica|inss|instituto nacional|ibama|funai|incra|icmbio|anatel|anvisa|ancine|antt|anp|aneel|dnit|banco central|ag[eê]ncia nacional|universidade federal|funda[cç][aã]o nacional|caixa de assist|minist[eé]rio p[uú]blico|mpf)\b/i;
+function hpPartes(){return S(fonteVal({fonte:['Polo Ativo','polo_ativo']}))+' | '+S(fonteVal({fonte:['Polo Passivo','polo_passivo']}))+' | '+S(fonteVal({fonte:['Partes']}));}
+function hpRegra(id){
+  var t=hpTipo(),tj=N(S(V('triagem','Tipo de Julgamento'))),cl=N(S(classeAutuacao()||'')+' '+S(fonteVal({fonte:['classe_judicial','Classe']}))),pt=hpPartes(),pub=HP_PUB.test(pt),
+    dpu=/defensoria/i.test(pt)||/^(sim|assist)/i.test(S(V('triagem','DPU (controle)'))),ajg=N(S(V('triagem','AJG'))),apel=!t&&/apela|primeiro julgamento/.test(tj+' '+cl),ms=/mandado de seguran/.test(N(assuntoCNJ()+' '+cl));
+  switch(id){
+    case 'triagem.Tempest - Prazo legal':return t==='ed'?['5','embargos de declaração (CPC, art. 1.023)']:t==='rn'?null:(t||apel)?['15','CPC, art. 1.003, § 5º']:null;
+    case 'triagem.Tempest - Dobro':return t==='rn'?null:dpu?['2','DPU nas partes (CPC, art. 186) · conferir se é o recorrente']:pub?['2','ente público nas partes (CPC, arts. 180 e 183) · conferir se é o recorrente']:pt.replace(/[| ]/g,'')?['1','sem ente público nem DPU nas partes']:null;
+    case 'triagem.Tempestividade':if(!window.CMTForense||!CMTForense.daFicha)return null;try{var q=CMTForense.prazo(CMTForense.daFicha(function(k){return V('triagem',k);}));if(q&&!q.falta&&q.ok!=null)return [q.ok?'Tempestivo':'Intempestivo','limite '+brD(q.limite)+' · protocolo '+brD(q.protocolo)];}catch(e){}return null;
+    case 'triagem.Preparo':return t==='ed'||t==='agint'?['Não se aplica',t==='ed'?'embargos de declaração dispensam preparo (CPC, art. 1.023)':'agravo interno']:t==='rn'?['Não se aplica','remessa necessária']:dpu?['Assistência da DPU','DPU nas partes']:/indefer/.test(ajg)?null:/pedid/.test(ajg)?['Gratuidade pedida no recurso','AJG: '+S(V('triagem','AJG'))]:/sim|deferid|mantid/.test(ajg)?['Justiça gratuita','AJG: '+S(V('triagem','AJG'))]:pub?['Isento (ente público/MP)','ente público nas partes · conferir se é o recorrente']:null;
+    case 'triagem.Representação':return dpu?['Dispensada (DPU)','DPU nas partes · conferir se é o recorrente']:pub?['Dispensada (procurador público)','ente público nas partes · conferir se é o recorrente']:null;
+    case 'triagem.DPU (controle)':return /defensoria/i.test(pt)?['Sim','Defensoria nas partes']:null;
+    case 'origem.Decisão recorrida - Tipo':return t==='ai'?['Decisão interlocutória','agravo de instrumento']:t==='agint'?['Decisão monocrática','agravo interno']:t==='ed'?['Acórdão','embargos de declaração · conferir se a embargada é monocrática']:(apel||t==='rn')?['Sentença',t==='rn'?'remessa necessária':'apelação']:null;
+    case 'triagem.Reexame - Cabimento':return t==='rn'||/remnec|remessa/.test(cl)?['Cabível','classe com remessa necessária']:null;
+    case 'producao.Tópico-síntese':return pt.replace(/[| ]/g,'')&&!/\binss\b|instituto nacional do seguro/i.test(pt)?['Não','sem o INSS nas partes']:null;
+    case 'producao.Voto - Honorários':return t==='ed'?['Sem honorários recursais','embargos de declaração']:ms?['Sem honorários recursais','mandado de segurança (Lei 12.016/2009, art. 25)']:null;
+    case 'origem.Responsável':var u=window.MutaSessao&&MutaSessao.estado().usuario;return u?[u,'você']:null;
+  }
+  return null;}
+function hpAutosSug(id){var A=window.MutaAutos;if(!A||!A.sugestoes)return null;var L=[];try{L=A.sugestoes()||[];}catch(e){}
+  for(var i=0;i<L.length;i++){var x=L[i];if(x&&x.alvo===id&&x.kind!=='tabela'&&(typeof x.value==='string'||typeof x.value==='number')&&S(x.value))return [S(x.value),'autos'+(x.doc?' · ID '+x.doc:'')];}return null;}
+function hpSug(sec,ch){var id=sec+'.'+ch;if(S(V(sec,ch)))return null;var r=hpAutosSug(id)||hpRegra(id);if(!r)return null;
+  var c=campoModelo(sec,ch);if(c&&c.tipo==='lista'&&c.opcoes&&c.opcoes.length&&!c.opcoes.some(function(o){return (typeof o==='string'?o:o.valor)===r[0];}))return null;
+  return {id:id,v:r[0],por:r[1]};}
+function hpSugHtml(x){return '<div class="hp-sug"><button type="button" class="hp-usa" data-hp-usa="'+esc(x.id)+'" data-v="'+esc(x.v)+'">usar</button><span><b>'+esc(x.v)+'</b> <small>· '+esc(x.por)+'</small></span></div>';}
 function hpCorpo(aba){
   if(aba==='autos')return corpoAutos();
   if(aba==='ger'){var r0=G.rot;G.rot='ger';var h=corpoProcesso();G.rot=r0;return h;}
   var h='';if(aba==='aco')h+='<section class="hp-sec"><h3><em>!</em>Sinalizações e notas</h3>'+sinalizacoes()+notas()+'</section>';
-  hpSecoes(aba).forEach(function(s,i){var c=s[2].map(function(f){return f==='@prazo'?hpPrazo():campoRot(f[0],f[1],f[2]);}).join('');if(!c)return;
-    h+='<section class="hp-sec"><h3><em>'+(i+1)+'</em>'+esc(s[0])+(s[1]?' <small>· '+esc(s[1])+'</small>':'')+'</h3><div class="gr">'+c+'</div></section>';});
+  var AU=window.MutaAutos,lido=!AU||!AU.estado||!!(AU.estado().itens);
+  if(!lido&&(aba==='caso'||aba==='adm'))h+='<p class="hp-dica">IDs, datas e advogado podem vir dos autos: <button type="button" class="lnk" data-hp="autos">ler os autos</button></p>';
+  hpSecoes(aba).forEach(function(s,i){var sg=[],c=s[2].map(function(f){if(f==='@prazo')return hpPrazo();var x=campoRot(f[0],f[1],f[2]);if(!x)return '';var u=hpSug(f[0],f[1]);if(u){sg.push(u);x+=hpSugHtml(u);}return '<div class="hp-f">'+x+'</div>';}).join('');if(!c)return;
+    var todas=sg.length>1?'<button type="button" class="hp-usa-t" data-hp-usa-todas="'+esc(JSON.stringify(sg.map(function(u){return [u.id,u.v];})))+'">usar as '+sg.length+' sugestões</button>':'';
+    h+='<section class="hp-sec"><h3><em>'+(i+1)+'</em>'+esc(s[0])+todas+(s[1]?' <small>· '+esc(s[1])+'</small>':'')+'</h3><div class="gr">'+c+'</div></section>';});
   return h||'<div class="empty">Nada a mostrar nesta aba.</div>';}
 function hpCabeca(){
   var E=etapas(),FASE=E.mono?['Para triagem','Para minuta','Para revisão','Para envio','Para assinatura','Assinada']:['Para triagem','Para minuta','Para correção','Para liberação','Liberado'];
@@ -2227,6 +2259,8 @@ caixa.addEventListener('click', function (e) {
   if (b.dataset.ntX != null) { var Ln = notasL(); Ln.splice(Number(b.dataset.ntX), 1); marcar('origem.Observações', Ln.join('\n')); agendar(500); render(); return; }
   if (b.dataset.ch) { var cv = S(V.apply(null, [b.dataset.ch.slice(0, b.dataset.ch.indexOf('.')), b.dataset.ch.slice(b.dataset.ch.indexOf('.') + 1)])); marcar(b.dataset.ch, cv === b.dataset.v ? '' : b.dataset.v); agendar(500); render(); return; }
   if (b.dataset.rt != null) { if (window.MutaRoteiro && window.MutaRoteiro.clique(b, gRot())) render(); return; }
+  if (b.dataset.hpUsa) { marcar(b.dataset.hpUsa, b.dataset.v); agendar(900); render(); return; }
+  if (b.dataset.hpUsaTodas) { try { JSON.parse(b.dataset.hpUsaTodas).forEach(function (u) { marcar(u[0], u[1]); }); } catch (e) {} agendar(900); render(); return; }
   if (b.dataset.hp) { G.hp = b.dataset.hp; G.aba = b.dataset.hp === 'autos' ? 'Autos' : 'Processo'; render(); var pph = $('panel-pront'); if (pph) pph.scrollTop = 0; return; }
   if (b.hasAttribute('data-hp-ficha')) { G.hpFicha = true; render(); return; }
   if (b.hasAttribute('data-hp-ficha-x')) { G.hpFicha = false; render(); return; }

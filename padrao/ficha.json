@@ -16,7 +16,21 @@
        "tipo": "texto",
        "secao": "origem",
        "apelido": "juizo_origem",
-       "subgrupo": "Origem e dados do processo"
+       "subgrupo": "Origem e dados do processo",
+       "sugestoes": [
+        "1ª Vara Federal de Campo Grande",
+        "2ª Vara Federal de Campo Grande",
+        "4ª Vara Federal de Campo Grande",
+        "6ª Vara Federal de Campo Grande",
+        "1ª Vara Federal de Dourados",
+        "2ª Vara Federal de Dourados",
+        "1ª Vara Federal de Três Lagoas",
+        "1ª Vara Federal de Naviraí",
+        "1ª Vara Federal de Ponta Porã",
+        "2ª Vara Federal de Ponta Porã",
+        "1ª Vara Federal de Corumbá",
+        "1ª Vara Federal de Coxim"
+       ]
       },
       {
        "rotulo": "Julgador(a) de origem",
@@ -153,7 +167,16 @@
        "tipo": "texto",
        "secao": "origem",
        "apelido": "sentenca_honorarios",
-       "subgrupo": "Sentença"
+       "subgrupo": "Sentença",
+       "sugestoes": [
+        "10% sobre o valor da causa",
+        "10% sobre o valor da condenação",
+        "Percentuais mínimos do CPC, art. 85, § 3º",
+        "Sucumbência recíproca",
+        "Exigibilidade suspensa (CPC, art. 98, § 3º)",
+        "Sem honorários (mandado de segurança: Lei 12.016/2009, art. 25)",
+        "Sem condenação em honorários"
+       ]
       },
       {
        "rotulo": "Custas / gratuidade",
@@ -161,7 +184,14 @@
        "tipo": "texto",
        "secao": "origem",
        "apelido": "sentenca_custas",
-       "subgrupo": "Sentença"
+       "subgrupo": "Sentença",
+       "sugestoes": [
+        "Isenção · ente público (Lei 9.289/1996, art. 4º, I)",
+        "Isenção · justiça gratuita (Lei 9.289/1996, art. 4º, II)",
+        "Custas recolhidas",
+        "Custas na forma da lei",
+        "Sem condenação em custas"
+       ]
       },
       {
        "rotulo": "Resultado",
@@ -1849,7 +1879,18 @@
        "tipo": "texto",
        "secao": "triagem",
        "apelido": "tipo_julgamento",
-       "regra": "Campo único de tipos de julgamento; seleção múltipla conforme vocabulário da HERO18810, preservando formato de armazenamento existente."
+       "regra": "Campo único de tipos de julgamento; seleção múltipla conforme vocabulário da HERO18810, preservando formato de armazenamento existente.",
+       "sugestoes": [
+        "Primeiro julgamento",
+        "Apelação",
+        "Remessa Necessária",
+        "Agravo de Instrumento",
+        "Embargos de Declaração",
+        "Agravo Interno",
+        "Juízo de retratação",
+        "Primeiro julgamento + Embargos de declaração",
+        "Primeiro julgamento + Agravo interno"
+       ]
       },
       {
        "rotulo": "Situação da triagem",
@@ -1869,7 +1910,10 @@
        "tipo": "texto",
        "secao": "triagem",
        "apelido": "selecao_previa",
-       "regra": "Banco de reserva ou sessão disponível cadastrada; não equivale à inclusão formal em pauta. Destino final Colegiado e pronunciamento Acórdão."
+       "regra": "Banco de reserva ou sessão disponível cadastrada; não equivale à inclusão formal em pauta. Destino final Colegiado e pronunciamento Acórdão.",
+       "sugestoes": [
+        "SELECIONADO PREVIAMENTE"
+       ]
       },
       {
        "rotulo": "Situação para julgar",
@@ -2133,7 +2177,16 @@
        "tipo": "texto",
        "secao": "origem",
        "apelido": "proxima_acao",
-       "regra": "Etapa intermediária: vista ao MPF, diligência, intimação, sobrestamento ou verificação de prevenção, entre outras. Não altera o destino final."
+       "regra": "Etapa intermediária: vista ao MPF, diligência, intimação, sobrestamento ou verificação de prevenção, entre outras. Não altera o destino final.",
+       "sugestoes": [
+        "Conferir a tempestividade",
+        "Conferir o comprovante do preparo",
+        "Conferir a intimação da sentença",
+        "Conferir a gratuidade na origem",
+        "Despacho de intimação para o preparo em dobro",
+        "Decisão monocrática no agravo",
+        "Despacho: resposta ao agravo interno"
+       ]
       },
       {
        "rotulo": "Conferência dos autos",
@@ -2699,7 +2752,10 @@
        "chave": "DPU (controle)",
        "tipo": "texto",
        "secao": "triagem",
-       "apelido": "dpu_controle"
+       "apelido": "dpu_controle",
+       "sugestoes": [
+        "Sim"
+       ]
       },
       {
        "rotulo": "Representação",
@@ -2758,7 +2814,12 @@
        "secao": "triagem",
        "calculado": true,
        "regra": "calculada pelo app a partir de tempestividade, preparo e representação",
-       "apelido": "regularidade"
+       "apelido": "regularidade",
+       "sugestoes": [
+        "Regular",
+        "Representação ainda não verificada.",
+        "Pendência a sanar"
+       ]
       },
       {
        "rotulo": "Regularidade · observação",
@@ -2873,7 +2934,17 @@
        "tipo": "texto",
        "secao": "triagem",
        "apelido": "ajg",
-       "subgrupo": "Preparo · gratuidade"
+       "subgrupo": "Preparo · gratuidade",
+       "sugestoes": [
+        "Sim",
+        "Deferida",
+        "Deferida na sentença",
+        "Deferida e mantida na sentença",
+        "Pedida no recurso",
+        "Indeferida",
+        "Não requerida",
+        "A conferir"
+       ]
       },
       {
        "rotulo": "Impedimento / suspeição",
@@ -3029,7 +3100,12 @@
        "chave": "Reexame - Proveito econômico",
        "tipo": "texto",
        "secao": "triagem",
-       "apelido": "reexame_proveito"
+       "apelido": "reexame_proveito",
+       "sugestoes": [
+        "Inferior a 1.000 salários mínimos (CPC, art. 496, § 3º, I)",
+        "Superior a 1.000 salários mínimos",
+        "Ilíquido"
+       ]
       },
       {
        "chave": "AgInt - Impugnação específica",
@@ -3296,7 +3372,14 @@
        "chave": "ED - Vício",
        "tipo": "texto",
        "secao": "triagem",
-       "apelido": "ed_vicio"
+       "apelido": "ed_vicio",
+       "sugestoes": [
+        "Omissão",
+        "Contradição",
+        "Obscuridade",
+        "Erro material",
+        "Omissão e contradição"
+       ]
       },
       {
        "rotulo": "Ponto dos embargos",
@@ -3714,14 +3797,25 @@
        "chave": "Voto - Honorários",
        "tipo": "texto",
        "secao": "producao",
-       "apelido": "honorarios_julgamento"
+       "apelido": "honorarios_julgamento",
+       "sugestoes": [
+        "Majorados (CPC, art. 85, § 11)",
+        "Mantidos",
+        "Invertidos",
+        "Fixados",
+        "Redistribuídos",
+        "Sem honorários recursais"
+       ]
       },
       {
        "rotulo": "Tópico-síntese",
        "chave": "Tópico-síntese",
        "tipo": "texto",
        "secao": "producao",
-       "apelido": "topico_sintese"
+       "apelido": "topico_sintese",
+       "sugestoes": [
+        "Não"
+       ]
       },
       {
        "rotulo": "Mídias necessárias",
@@ -3879,7 +3973,10 @@
        "chave": "Tópico-síntese",
        "tipo": "texto",
        "secao": "producao",
-       "apelido": "topico_sintese"
+       "apelido": "topico_sintese",
+       "sugestoes": [
+        "Não"
+       ]
       },
       {
        "rotulo": "Fundamentos da decisão",

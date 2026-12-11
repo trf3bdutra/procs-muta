@@ -236,3 +236,22 @@ test('painel 0.82: padrão da Pauta — abas, sigilo no cartão, gravação na f
     assert.deepEqual(P.erros, []);
   } finally { await P.fim(); }
 });
+
+/* 0.82.1 · sugestões no painel: regra pelo tipo de julgamento e pelas partes; só grava com "usar" */
+test('painel 0.82.1: sugestões por regra, "usar" grava e lista de valores de costume', { skip: pular, timeout: 90000 }, async () => {
+  const P = await abrir({ processo: CNJ, origem: {}, triagem: { 'Tipo de Julgamento': 'Embargos de Declaração' }, producao: {}, pauta: {}, controles: {} }, { sigilo: '', liberado: true, porque: 'gestor' }, 'pauta');
+  try {
+    const { pg } = P;
+    await pg.click('#gab [data-hp="adm"]');
+    const usa = '#gab .hp-usa[data-hp-usa="triagem.Tempest - Prazo legal"]';
+    await pg.waitForSelector(usa, { timeout: 15000 });
+    assert.equal(await pg.getAttribute(usa, 'data-v'), '5', 'embargos de declaração: 5 dias');
+    assert.equal(await pg.evaluate(() => window.MutaGabinete.V('triagem', 'Tempest - Prazo legal')), '', 'sugestão não grava sozinha');
+    await pg.click(usa);
+    await pg.waitForFunction(() => String(window.MutaGabinete.V('triagem', 'Tempest - Prazo legal')) === '5', null, { timeout: 5000 });
+    assert.equal(await pg.$(usa), null, 'campo preenchido deixa de sugerir');
+    assert.equal(await pg.getAttribute('#gab .hp-usa[data-hp-usa="triagem.Preparo"]', 'data-v'), 'Não se aplica');
+    assert.ok(await pg.$('#gab .hp-body input[data-fk="triagem.AJG"][list] + datalist option[value="Pedida no recurso"]'), 'AJG com valores de costume');
+    assert.deepEqual(P.erros, []);
+  } finally { await P.fim(); }
+});
