@@ -61,7 +61,7 @@ module.exports = async (req, res) => {
     if (!ok && !tri && !cons) return res.status(403).json({ message: 'Sem permissão para o acervo do gabinete (' + u + ').' });
     const p = String((req.query && req.query.p) || '').replace(/^\/+/, '');
     if (p.indexOf('..') >= 0 || !PERMITIDO.test(p)) return res.status(400).json({ message: 'caminho não permitido: ' + p });
-    const t = process.env.GH_TOKEN; if (!t) return res.status(500).json({ message: 'GH_TOKEN ausente na Vercel' });
+    let t; try { t = await L.token(); } catch (e) { return res.status(500).json({ message: e.message }); }
     const metodo = String(req.method || 'GET').toUpperCase();
     let corpo;
     if (!['GET', 'HEAD'].includes(metodo)) { corpo = await lerCorpo(req); if (req.headers['x-ponte-gz'] === '1') corpo = zlib.gunzipSync(corpo); }

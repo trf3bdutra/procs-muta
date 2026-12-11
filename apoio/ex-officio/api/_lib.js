@@ -1,5 +1,9 @@
 /* Ex Officio · funções do servidor (Vercel). O token do GitHub e as senhas ficam só nas variáveis de ambiente da Vercel:
-   GH_TOKEN            token com permissão Contents (leitura e gravação) no trf3bdutra/procs-muta
+   GH_APP_ID           número do GitHub App do gabinete (cota própria, separada da do usuário trf3bdutra)
+   GH_APP_KEY          chave privada do app (.pem inteiro, com quebras de linha reais, com \n ou em base64)
+   GH_APP_INSTALL      número da instalação do app (opcional: sem ele, é buscado no repositório)
+   GH_TOKEN            token pessoal com permissão Contents (leitura e gravação) no trf3bdutra/procs-muta;
+                       reserva: só é usado sem o app configurado ou quando o app falha
    CMT_USERS_JSON      {"BRUNO":"senha","VICTOR":"outra",...}  (nome de login = nome do servidor na pauta)
    TEAM_LOGIN_PASSWORD senha comum, opcional, para quem não estiver em CMT_USERS_JSON (só nomes de CMT_EQUIPE)
    CMT_EQUIPE          lista de nomes separados por vírgula, opcional (aparece na tela de entrada)
@@ -53,44 +57,83 @@ function etagLimpar() { ETAG.clear(); ETAG_BYTES = 0; }
    - nas leituras, devolve a última cópia guardada do arquivo (pode estar alguns minutos atrasada), com cabeçalho de aviso;
    - sem cópia, responde 503 com a hora em que a cota volta.
    Gravações não usam cópia: falham com a mesma mensagem e nada se perde no repositório. */
-let COTA_ATE = 0, COTA_AVISO = 0;
+let COTA_ATE = { app: 0, pat: 0 }, COTA_AVISO = 0;
+/* qual cota o pedido gasta: a do GitHub App (token ghs_…) ou a do usuário (token pessoal) */
+const cotaDe = h => /^Bearer ghs_/.test(String(h.Authorization || h.authorization || '')) ? 'app' : 'pat';
 const horaMS = t => new Date(t - FUSO).toISOString().slice(11, 16);
-function cotaErro(c) {
-  const buf = Buffer.from(JSON.stringify({ message: 'cota da API do GitHub esgotada; volta às ' + horaMS(COTA_ATE) + ' (horário de MS)' }));
+function cotaErro(c, q) {
+  const buf = Buffer.from(JSON.stringify({ message: 'cota da API do GitHub esgotada; volta às ' + horaMS(COTA_ATE[q]) + ' (horário de MS)' }));
   if (c) return { status: 200, ok: true, tipo: c.tipo, buf: c.buf, cache: true, atrasada: true };
   return { status: 503, ok: false, tipo: 'application/json', buf, cota: true };
 }
-function cotaLer(r, txt) {
+function cotaLer(r, txt, q) {
   if (r.status !== 403 && r.status !== 429) return false;
   const resta = r.headers.get('x-ratelimit-remaining'), depois = Number(r.headers.get('retry-after') || 0);
   if (resta !== '0' && !depois && !/rate limit/i.test(txt)) return false;
   const reset = Number(r.headers.get('x-ratelimit-reset') || 0) * 1000;
-  COTA_ATE = Math.max(COTA_ATE, depois ? Date.now() + depois * 1000 : reset > Date.now() ? reset : Date.now() + 60e3);
-  console.warn('[github] cota esgotada até ' + new Date(COTA_ATE).toISOString());
+  COTA_ATE[q] = Math.max(COTA_ATE[q], depois ? Date.now() + depois * 1000 : reset > Date.now() ? reset : Date.now() + 60e3);
+  console.warn('[github] cota ' + (q === 'app' ? 'do GitHub App' : 'do token pessoal') + ' esgotada até ' + new Date(COTA_ATE[q]).toISOString());
   return true;
 }
 /* registra no log da Vercel a cota que resta, para achar quem gasta (no máximo um aviso a cada 5 minutos, só abaixo de 1.500) */
-function cotaRegistrar(r) {
-  const resta = Number(r.headers.get('x-ratelimit-remaining')), lim = r.headers.get('x-ratelimit-limit');
-  if (!isNaN(resta) && resta < 1500 && Date.now() - COTA_AVISO > 300e3) { COTA_AVISO = Date.now(); console.warn('[github] cota restante ' + resta + '/' + lim); }
+function cotaRegistrar(r, q) {
+  const cab = r.headers.get('x-ratelimit-remaining'), resta = Number(cab), lim = r.headers.get('x-ratelimit-limit');
+  if (cab != null && !isNaN(resta) && resta < 1500 && Date.now() - COTA_AVISO > 300e3) { COTA_AVISO = Date.now(); console.warn('[github] cota restante (' + q + ') ' + resta + '/' + lim); }
 }
 /* fetch para a API do GitHub com o cache acima; devolve {status, ok, tipo, buf} (buf: Buffer) */
 async function ghFetch(url, init = {}) {
   const metodo = String(init.method || 'GET').toUpperCase(), le = metodo === 'GET', h = Object.assign({}, init.headers || {});
   const k = url + '|' + (h.Accept || h.accept || ''), c = le ? ETAG.get(k) : null;
-  if (Date.now() < COTA_ATE) return cotaErro(c);
+  const q = cotaDe(h);
+  if (Date.now() < COTA_ATE[q]) return cotaErro(c, q);
   if (c && c.etag) h['If-None-Match'] = c.etag;
   const r = await fetch(url, Object.assign({}, init, { headers: h }));
   if (le && r.status === 304 && c) { ETAG.delete(k); ETAG.set(k, c); return { status: 200, ok: true, tipo: c.tipo, buf: c.buf, cache: true }; }
   const buf = Buffer.from(await r.arrayBuffer()), tipo = r.headers.get('content-type') || '';
-  if (cotaLer(r, buf.toString('utf8', 0, 400))) return cotaErro(c);
-  cotaRegistrar(r);
+  if (cotaLer(r, buf.toString('utf8', 0, 400), q)) return cotaErro(c, q);
+  cotaRegistrar(r, q);
   if (!le) etagLimpar();
   else if (r.ok && r.headers.get('etag')) etagGuardar(k, { etag: r.headers.get('etag'), buf, tipo });
   return { status: r.status, ok: r.ok, tipo, buf };
 }
+/* Token do GitHub (11/12/2026): o do GitHub App do gabinete, que tem cota própria; o token pessoal GH_TOKEN fica de reserva.
+   O token do app vale 1 hora: é pedido com um JWT assinado pela chave do app e guardado até 5 minutos antes de vencer.
+   Pedir o token não gasta a cota de ninguém. Se o app falhar (chave errada, app sem acesso), usa GH_TOKEN e tenta o app de novo em 1 minuto. */
+let APP = { tok: '', ate: 0, voo: null, falha: 0 };
+function chaveApp() { const k = String(process.env.GH_APP_KEY || '').trim(); return /BEGIN/.test(k) ? k.replace(/\\n/g, '\n') : Buffer.from(k, 'base64').toString('utf8'); }
+function jwtApp() {
+  const t = Math.floor(Date.now() / 1000), b = o => Buffer.from(JSON.stringify(o)).toString('base64url');
+  const corpo = b({ alg: 'RS256', typ: 'JWT' }) + '.' + b({ iat: t - 60, exp: t + 540, iss: String(process.env.GH_APP_ID).trim() });
+  return corpo + '.' + crypto.createSign('RSA-SHA256').update(corpo).sign(chaveApp(), 'base64url');
+}
+async function tokenApp() {
+  if (APP.tok && Date.now() < APP.ate) return APP.tok;
+  if (APP.voo) return APP.voo;
+  APP.voo = (async () => {
+    const h = { Accept: 'application/vnd.github+json', Authorization: 'Bearer ' + jwtApp(), 'X-GitHub-Api-Version': '2022-11-28' };
+    let inst = String(process.env.GH_APP_INSTALL || '').trim();
+    if (!inst) {
+      const r = await fetch('https://api.github.com/repos/' + REPO + '/installation', { headers: h }), j = await r.json().catch(() => ({}));
+      if (!r.ok) throw new Error('GitHub App sem instalação em ' + REPO + ' (HTTP ' + r.status + (j.message ? ' · ' + j.message : '') + ')');
+      inst = j.id;
+    }
+    const r = await fetch('https://api.github.com/app/installations/' + inst + '/access_tokens', { method: 'POST', headers: h }), j = await r.json().catch(() => ({}));
+    if (!r.ok || !j.token) throw new Error('GitHub App: token recusado (HTTP ' + r.status + (j.message ? ' · ' + j.message : '') + ')');
+    APP.tok = j.token; APP.ate = (Date.parse(j.expires_at) || Date.now() + 3600e3) - 5 * 60e3;
+    return APP.tok;
+  })();
+  try { return await APP.voo; } finally { APP.voo = null; }
+}
+async function token() {
+  if (process.env.GH_APP_ID && process.env.GH_APP_KEY && Date.now() > APP.falha) {
+    try { return await tokenApp(); }
+    catch (e) { APP.falha = Date.now() + 60e3; console.error('[github] ' + e.message + (process.env.GH_TOKEN ? '; usando o token pessoal' : '')); if (!process.env.GH_TOKEN) throw e; }
+  }
+  const t = process.env.GH_TOKEN; if (!t) throw new Error('GH_TOKEN ausente na Vercel (e GitHub App não configurado)');
+  return t;
+}
 async function gh(caminho, op = {}) {
-  const t = process.env.GH_TOKEN; if (!t) throw new Error('GH_TOKEN ausente na Vercel');
+  const t = await token();
   const r = await ghFetch('https://api.github.com/repos/' + REPO + caminho, { ...op, headers: { Accept: 'application/vnd.github+json', Authorization: 'Bearer ' + t, 'X-GitHub-Api-Version': '2022-11-28', 'Content-Type': 'application/json', ...(op.headers || {}) } });
   if (!r.ok) { let m = ''; try { m = JSON.parse(r.buf.toString('utf8')).message || ''; } catch (e) {} const er = new Error('GitHub HTTP ' + r.status + (m ? ' · ' + m : '')); er.status = r.status; throw er; }
   return JSON.parse(r.buf.toString('utf8'));
@@ -144,7 +187,7 @@ async function lerGrande(rel) {
     if (o.content && o.encoding === 'base64') txt = Buffer.from(o.content, 'base64').toString('utf8');
     else {
       /* arquivo grande: texto cru (sem base64), mais leve que o blob */
-      const t = process.env.GH_TOKEN, r = await ghFetch('https://api.github.com/repos/' + REPO + '/contents/' + rel + '?ref=' + RAMO, { headers: { Accept: 'application/vnd.github.raw+json', Authorization: 'Bearer ' + t, 'X-GitHub-Api-Version': '2022-11-28' } });
+      const t = await token(), r = await ghFetch('https://api.github.com/repos/' + REPO + '/contents/' + rel + '?ref=' + RAMO, { headers: { Accept: 'application/vnd.github.raw+json', Authorization: 'Bearer ' + t, 'X-GitHub-Api-Version': '2022-11-28' } });
       if (r.ok) txt = r.buf.toString('utf8'); else txt = Buffer.from((await gh('/git/blobs/' + o.sha)).content, 'base64').toString('utf8');
     }
     GRANDE.set(rel, { sha: o.sha, txt });
@@ -226,6 +269,6 @@ async function quemConsulta(req) {
     return { nome: o.n || 'consulta', versao: o.v, usuario: 'Consulta · ' + (o.n || 'sem nome') };
   } catch (e) { return null; }
 }
-module.exports = { diaLocal, fimDoDia, ghFetch, gh, gestor, norm, equipe, conferir, emitir, sair, quem, exigir, lerJson, gravarJson, dataOk, acessos, lerGrande, commitArquivos,
+module.exports = { diaLocal, fimDoDia, ghFetch, gh, token, gestor, norm, equipe, conferir, emitir, sair, quem, exigir, lerJson, gravarJson, dataOk, acessos, lerGrande, commitArquivos,
   cfgTriagem, chaveTriagem, confereChaveTriagem, emitirTriagem, sairTriagem, quemTriagem,
   cfgConsulta, chaveConsulta, confereChaveConsulta, emitirConsulta, sairConsulta, quemConsulta };

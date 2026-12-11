@@ -7,7 +7,8 @@ process.env.GH_TOKEN = process.env.GH_TOKEN || 'teste';
 function carregar() { delete require.cache[require.resolve(path.join(__dirname, '../api/_lib.js'))]; return require('../api/_lib.js'); }
 function resp(status, corpo, h = {}) {
   return { status, ok: status >= 200 && status < 300, headers: { get: k => (h[k.toLowerCase()] != null ? String(h[k.toLowerCase()]) : null) },
-    arrayBuffer: async () => Buffer.from(typeof corpo === 'string' ? corpo : JSON.stringify(corpo)) };
+    arrayBuffer: async () => Buffer.from(typeof corpo === 'string' ? corpo : JSON.stringify(corpo)),
+    json: async () => (typeof corpo === 'string' ? JSON.parse(corpo) : corpo) };
 }
 
 test('cota esgotada: serve a cópia guardada e não chama mais o GitHub até a renovação', async () => {
@@ -35,6 +36,41 @@ test('403 que não é de cota segue como erro comum', async () => {
   try {
     const a = await L.ghFetch('https://api.github.com/repos/x/y/contents/c.json'); assert.equal(a.status, 403);
     const b = await L.ghFetch('https://api.github.com/repos/x/y/contents/c.json'); assert.equal(b.status, 403);
+    assert.equal(chamadas.length, 2);
+  } finally { global.fetch = orig; }
+});
+
+test('GitHub App: token da instalação pelo JWT, guardado até vencer; falha volta ao token pessoal', async () => {
+  const crypto = require('crypto'), { privateKey, publicKey } = crypto.generateKeyPairSync('rsa', { modulusLength: 2048 });
+  const pem = privateKey.export({ type: 'pkcs1', format: 'pem' });
+  process.env.GH_APP_ID = '123'; process.env.GH_APP_KEY = Buffer.from(pem).toString('base64'); delete process.env.GH_APP_INSTALL;
+  const L = carregar(), chamadas = [];
+  const orig = global.fetch;
+  global.fetch = async (u, i) => {
+    chamadas.push(u); const jwt = String(i.headers.Authorization).slice(7).split('.');
+    assert.equal(JSON.parse(Buffer.from(jwt[1], 'base64url')).iss, '123');
+    assert.ok(crypto.verify('RSA-SHA256', Buffer.from(jwt[0] + '.' + jwt[1]), publicKey, Buffer.from(jwt[2], 'base64url')));
+    if (/\/installation$/.test(u)) return resp(200, { id: 77 });
+    if (/\/app\/installations\/77\/access_tokens$/.test(u)) return resp(201, { token: 'ghs_abc', expires_at: new Date(Date.now() + 3600e3).toISOString() });
+    return resp(404, {});
+  };
+  try {
+    assert.equal(await L.token(), 'ghs_abc');
+    assert.equal(await L.token(), 'ghs_abc');
+    assert.equal(chamadas.length, 2, 'token guardado: não pede de novo');
+    const L2 = carregar(); global.fetch = async () => resp(401, { message: 'A JSON web token could not be decoded' });
+    assert.equal(await L2.token(), process.env.GH_TOKEN, 'falha do app usa o token pessoal');
+  } finally { global.fetch = orig; delete process.env.GH_APP_ID; delete process.env.GH_APP_KEY; }
+});
+
+test('cota do app e cota pessoal são separadas', async () => {
+  const L = carregar(), reset = Math.floor(Date.now() / 1000) + 1800, chamadas = [];
+  const orig = global.fetch;
+  global.fetch = async (u, i) => { chamadas.push(i.headers.Authorization);
+    return /ghp_/.test(i.headers.Authorization) ? resp(403, { message: 'API rate limit exceeded' }, { 'x-ratelimit-remaining': '0', 'x-ratelimit-reset': reset }) : resp(200, {}, {}); };
+  try {
+    const a = await L.ghFetch('https://api.github.com/x', { headers: { Authorization: 'Bearer ghp_pessoal' } }); assert.equal(a.status, 503);
+    const b = await L.ghFetch('https://api.github.com/x', { headers: { Authorization: 'Bearer ghs_app' } }); assert.equal(b.status, 200);
     assert.equal(chamadas.length, 2);
   } finally { global.fetch = orig; }
 });
