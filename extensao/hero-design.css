@@ -1281,3 +1281,41 @@ html[data-tema=escuro] #gab .hp-cs-t{color:#dfe6e8}
 #gab .hp-tg2 i{background:#ece6f3;color:#5b3f86;padding:3px 6px;font-style:normal;font-family:Inter,system-ui,sans-serif;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 html[data-tema=escuro] #gab .hp-tg2 b{background:#1e3747;color:#9fc3dd}html[data-tema=escuro] #gab .hp-tg2 i{background:#2e2742;color:#c8b6e6}
 /* fim do bloco 0.82 */
+/* 0.83 · Monitoramento em duas vistas: Chegadas | Pautas (monitor.js, ronda.js) */
+#panel-mon[data-mon=chegadas] #ronda-app{display:none}
+#mon-app .mo-top{display:flex;align-items:baseline;justify-content:space-between;gap:8px}
+#mon-app .mo-quem-b{font-size:11px}
+#mon-app .mo-vistas{display:flex;gap:0;margin:0 0 10px;border-bottom:1px solid var(--line)}
+#mon-app .mo-vistas button{all:unset;cursor:pointer;flex:1 1 0;text-align:center;padding:7px 8px 6px;font-size:12px;font-weight:600;color:var(--muted-fg);border-bottom:2px solid transparent;margin-bottom:-1px}
+#mon-app .mo-vistas button[aria-selected=true]{color:var(--fg,#203b39);border-bottom-color:var(--cmt-gold,#a57829)}
+#mon-app .mo-vistas button:focus-visible{outline:2px solid var(--cmt-gold,#a57829);outline-offset:-2px}
+#mon-app .mo-n{font-family:ui-monospace,monospace;font-size:9.5px;font-weight:600;border:1px solid var(--line);border-radius:8px;padding:0 5px;margin-left:3px}
+#mon-app .mo-n-urg{border-color:#ecbab2;background:#fbe4e1;color:#8a2a1f}
+#ronda-app .rd-eb{display:block;font-size:9.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--cmt-gold,#a57829);font-weight:700;margin:0 0 4px}
+#ronda-app .rd-atual{padding:0 0 10px;margin:0 0 10px;border-bottom:1px solid var(--line)}
+#ronda-app .rd-tit{display:flex;flex-direction:column;gap:1px;margin:0 0 8px}
+#ronda-app .rd-tit b{font-family:Georgia,serif;font-size:20px;font-weight:400;color:var(--cmt-green,#235a55);line-height:1.15}
+#ronda-app .rd-tit .muted{font-size:11px}
+#ronda-app .rd-pje{font-size:11.5px;margin:0 0 6px}#ronda-app .rd-pje code{font-size:11px;font-weight:700}
+#ronda-app .rd-pje a,#ronda-app .rd-pje .lnk{font-size:11px;margin-left:4px}
+#ronda-app .rd-vinc{display:flex;flex-wrap:wrap;gap:6px;align-items:flex-end;margin:0 0 4px}
+#ronda-app .rd-vinc label{display:flex;flex-direction:column;gap:2px;font-size:11px;font-weight:600;color:var(--muted-fg)}
+#ronda-app .rd-vinc input{width:120px;font-size:11.5px}
+#ronda-app .rd-c .muted{font-size:10.5px}
+#ronda-app .rd-seg{margin:0 0 8px}
+#ronda-app .rd-p{border-top:1px solid var(--line)}#ronda-app .rd-p:last-child{border-bottom:1px solid var(--line)}
+#ronda-app .rd-p>summary{cursor:pointer;display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 8px;padding:7px 0;font-size:12px}
+#ronda-app .rd-p>summary b{font-family:Georgia,serif;font-weight:400;font-size:14px;color:var(--cmt-green,#235a55)}
+#ronda-app .rd-p>summary .muted{font-size:11px}
+#ronda-app .rd-sum{margin-left:auto;font-size:11px}#ronda-app .rd-sum b{font-family:ui-monospace,monospace;font-size:11px}
+#ronda-app .rd-sum .rd-pen{color:var(--cmt-gold,#a57829)}#ronda-app .rd-sum .rd-sem{color:var(--danger,#b4442f)}
+#ronda-app .rd-p[open]{padding-bottom:8px}
+#ronda-app .rd-tag{font-size:9.5px;border:1px solid var(--line);border-radius:4px;padding:0 4px;color:var(--muted-fg)}
+#ronda-app .rd-outra{margin:10px 0 0;font-size:11.5px}#ronda-app .rd-outra>summary{cursor:pointer;color:var(--muted-fg)}
+#ronda-app .rd-outra .rd-c{margin-top:6px}
+#ronda-app .rd-rod{font-size:10.5px;margin:10px 0 0}
+html[data-tema=escuro] #mon-app .mo-vistas button[aria-selected=true]{color:#ebeff1;border-bottom-color:#e6c27a}
+html[data-tema=escuro] #ronda-app .rd-eb{color:#e6c27a}
+html[data-tema=escuro] #ronda-app .rd-tit b,html[data-tema=escuro] #ronda-app .rd-p>summary b{color:#6eba8a}
+html[data-tema=escuro] #mon-app .mo-n-urg{background:#3a1d1a;color:#f2a397;border-color:#6b2f28}
+/* fim do bloco 0.83 · Monitoramento */

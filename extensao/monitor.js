@@ -3,13 +3,16 @@
      Em cada um, "Ler e preencher" abre os autos e a HERO lê tudo, preenche a ficha e grava o inteiro teor no acervo
      (ronda-fundo.js › abrirAutos, autos.js › lerAoAbrir); a urgência pode ser confirmada ou afastada com fundamento
      (ficha: triagem.Urgência - Apreciação "Afastada · sem urgência" e Urgência - Observação; api/pendencias.js encerra o aviso).
-   - Sessão: a ronda da sessão (ronda.js), logo abaixo.
+   - 0.83 · duas vistas no alto (Chegadas | Pautas, localStorage "hero-mon-vista"): Chegadas são as entradas acima;
+     Pautas é o monitoramento das pautas ativas do app (ronda.js, #ronda-app), com a ronda de cada sessão do PJe.
+     "Quem vê" vira botão do cabeçalho (só o gestor).
    - Quem vê: só o gestor designa (GET/PUT /api/acesso?monitoramento=1); os designados também recebem os avisos das entradas. */
 (function () {
   'use strict';
   var host = document.getElementById('mon-app');
   if (!host || !window.chrome || !chrome.storage) return;
-  var M = { cheg: [], lidos: {}, dec: {}, dias: 1, abrindo: {}, erro: {}, afastar: '', equipe: null, quem: null, salvando: false, msgQuem: '' };
+  var M = { cheg: [], lidos: {}, dec: {}, dias: 1, abrindo: {}, erro: {}, afastar: '', equipe: null, quem: null, salvando: false, msgQuem: '', vista: 'chegadas', quemAberto: false, nPautas: null };
+  try { if (localStorage.getItem('hero-mon-vista') === 'pautas') M.vista = 'pautas'; } catch (e) {}
 
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
   function fmt(k) { return window.Muta && Muta.formatarCnj ? Muta.formatarCnj(k) : k; }
@@ -52,15 +55,26 @@
       '<div class="mo-act"><button type="button" class="btn solid sm" data-mo="salvar-quem"' + (M.salvando ? ' disabled' : '') + '>' + (M.salvando ? 'Gravando…' : 'Gravar') + '</button>' + (M.msgQuem ? '<span class="status' + (/Não/.test(M.msgQuem) ? ' err' : ' ok') + '">' + esc(M.msgQuem) + '</span>' : '') + '</div></section>';
   }
 
+  function vistaAplicar() {
+    var p = document.getElementById('panel-mon'); if (p) p.dataset.mon = M.vista;
+    var r = document.getElementById('ronda-app'); if (r && window.MutaPerfil && MutaPerfil.monitor()) r.hidden = M.vista !== 'pautas';
+  }
   function pintar() {
     if (!(window.MutaPerfil && MutaPerfil.monitor())) { host.innerHTML = ''; return; }
     var L = lista(), urg = L.filter(function (x) { return x.urg; }).length;
-    host.innerHTML = '<div class="hero-v53-page-head"><b class="hero-v53-page-title">Monitoramento</b></div>' +
-      '<section class="card mo-card" aria-label="Entradas nas tarefas"><div class="mo-h"><h3>Entradas nas tarefas</h3>' +
+    var seg = function (v, rot, n, cls) {
+      return '<button type="button" role="tab" data-mo="vista:' + v + '" aria-selected="' + (M.vista === v) + '">' + rot + (n == null ? '' : ' <span class="mo-n' + (cls || '') + '">' + n + '</span>') + '</button>';
+    };
+    var h = '<div class="hero-v53-page-head mo-top"><b class="hero-v53-page-title">Monitoramento</b>' +
+      (gestorReal() ? '<button type="button" class="lnk mo-quem-b" data-mo="quem" aria-expanded="' + M.quemAberto + '">Quem vê</button>' : '') + '</div>' +
+      '<div class="mo-vistas" role="tablist" aria-label="O que monitorar">' + seg('chegadas', 'Chegadas', L.length, urg ? ' mo-n-urg' : '') + seg('pautas', 'Pautas', M.nPautas) + '</div>' +
+      (M.quemAberto ? quemHtml() : '');
+    if (M.vista === 'chegadas') h += '<section class="card mo-card" aria-label="Entradas nas tarefas"><div class="mo-h"><h3>Entradas nas tarefas</h3>' +
       '<span class="seg mo-seg" role="group" aria-label="Período"><button type="button" data-mo="dias:1" aria-pressed="' + (M.dias === 1) + '">Hoje</button><button type="button" data-mo="dias:3" aria-pressed="' + (M.dias === 3) + '">3 dias</button><button type="button" data-mo="dias:7" aria-pressed="' + (M.dias === 7) + '">7 dias</button></span></div>' +
       '<p class="mo-res"><b>' + L.length + '</b> chegaram' + (urg ? ' · <b class="mo-urg-n">' + urg + '</b> com urgência ou liminar' : '') + '</p>' +
-      (L.length ? '<ol class="mo-l">' + L.map(item).join('') + '</ol>' : '<p class="muted">Nenhuma entrada no período. As chegadas aparecem quando a lista de tarefas do PJe é aberta.</p>') + '</section>' +
-      quemHtml();
+      (L.length ? '<ol class="mo-l">' + L.map(item).join('') + '</ol>' : '<p class="muted">Nenhuma entrada no período. As chegadas aparecem quando a lista de tarefas do PJe é aberta.</p>') + '</section>';
+    host.innerHTML = h;
+    vistaAplicar();
   }
 
   function decidir(k, tipo, fundamento) {
@@ -86,6 +100,11 @@
     var b = e.target.closest && e.target.closest('[data-mo]'); if (!b) return;
     var a = b.dataset.mo, k = a.slice(a.indexOf(':') + 1);
     if (/^dias:/.test(a)) { M.dias = Number(k) || 1; pintar(); }
+    else if (/^vista:/.test(a)) {
+      M.vista = k === 'pautas' ? 'pautas' : 'chegadas'; try { localStorage.setItem('hero-mon-vista', M.vista); } catch (er) {}
+      pintar(); if (M.vista === 'pautas' && window.MutaRonda) MutaRonda.abrir();
+    }
+    else if (a === 'quem') { M.quemAberto = !M.quemAberto; if (M.quemAberto) lerQuem(); pintar(); }
     else if (/^ler:/.test(a)) {
       M.abrindo[k] = true; delete M.erro[k]; pintar();
       chrome.runtime.sendMessage({ tipo: 'hero-abrir-autos', numero: k, tarefa: b.dataset.tarefa || '' }).then(function (r) {
@@ -115,10 +134,14 @@
     if (visivel()) pintar();
   });
   document.addEventListener('hero:perfil', pintar);
+  document.addEventListener('hero:pautas', function (e) {
+    var n = e.detail && e.detail.n; if (n === M.nPautas) return; M.nPautas = n;
+    var b = host.querySelector('[data-mo="vista:pautas"]'); if (b) b.innerHTML = 'Pautas <span class="mo-n">' + n + '</span>';
+  });
 
   function lerQuem() {
     if (!gestorReal() || M.equipe || !ses() || !ses().api) return;
     ses().api('/api/acesso?monitoramento=1').then(function (j) { M.equipe = j.equipe || []; M.quem = j.nomes || []; }, function () { M.equipe = []; M.quem = []; }).then(pintar);
   }
-  window.MutaMonitor = { abrir: function () { carregar(); lerQuem(); }, pintar: pintar };
+  window.MutaMonitor = { abrir: function () { carregar(); if (M.quemAberto) lerQuem(); if (window.MutaRonda) MutaRonda.abrir(); }, pintar: pintar, vista: function () { return M.vista; } };
 })();

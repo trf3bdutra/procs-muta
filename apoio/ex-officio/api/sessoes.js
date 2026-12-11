@@ -4,6 +4,8 @@
                                      e as ausências pedidas pela equipe (apoio/equipe-solicitacoes.json: aprovadas = confirmadas, pendentes = previstas)
    POST /api/sessoes?agenda=1 {itens, feitos}   grava a agenda (a mesma do Caput). O gestor grava tudo; os demais gravam só os itens
      que criaram, marcados como privados: aparecem só no calendário de quem criou e no da chefia (gestor)
+   POST /api/sessoes?pje=1 {date, numeroPje}   liga a pauta à sessão do PJe (id do Painel do magistrado, idsess_), para a ronda
+     do Monitoramento da HERO; só o gestor e quem vê o Monitoramento. numeroPje vazio desfaz a ligação
    /api/sessoes?pedidos=1            pedidos de sustentação oral e preferência recebidos por e-mail (ver _pedidos.js) */
 const L = require('./_lib');
 const AG = 'acervo/sessoes/agenda.json', SOL = 'apoio/equipe-solicitacoes.json';
@@ -43,11 +45,29 @@ module.exports = async (req, res) => {
       }
       return res.status(409).json({ erro: 'A agenda mudou várias vezes seguidas; tente de novo.' });
     }
+    /* HERO 0.83 · Monitoramento › Pautas: id da sessão no PJe gravado na pauta (calendario.json › numeroPje) */
+    if (req.query.pje) {
+      if (req.method !== 'POST') return res.status(405).json({ erro: 'método não aceito' });
+      const ac = await L.acessos(u).catch(() => ({}));
+      if (!L.gestor(u) && !ac.monitoramento) return res.status(403).json({ erro: 'só quem vê o Monitoramento' });
+      const b = req.body || {}, date = String(b.date || ''), id = String(b.numeroPje || '').replace(/\D/g, '').slice(0, 12);
+      if (!/^\d{4}-\d{2}-\d{2}$/.test(date)) return res.status(400).json({ erro: 'data inválida' });
+      for (let t = 0; t < 4; t++) {
+        const { dados: cal, sha } = await L.lerJson('acervo/sessoes/calendario.json');
+        const s = (cal.sessoes || []).find(x => x.date === date);
+        if (!s) return res.status(404).json({ erro: 'sessão não encontrada' });
+        if ((s.numeroPje || '') === id) return res.status(200).json({ ok: true, date, numeroPje: id });
+        s.numeroPje = id; cal.atualizadoEm = new Date().toISOString();
+        try { await L.gravarJson('acervo/sessoes/calendario.json', cal, sha, 'HERO (' + u + '): sessão do PJe da pauta de ' + date); return res.status(200).json({ ok: true, date, numeroPje: id }); }
+        catch (e) { if (e.status !== 409 && e.status !== 422) throw e; }
+      }
+      return res.status(409).json({ erro: 'O calendário mudou várias vezes seguidas; tente de novo.' });
+    }
     const { dados } = await L.lerJson('acervo/sessoes/calendario.json');
     /* publicação em duas partes, feita no Caput: marcosPublicados mostra a sessão e os marcos à equipe; publicada libera a listagem da pauta */
     /* 0.82 · o gestor recebe também as sessões futuras ainda não publicadas (futuras), para o balão do 01 Controle seguir a lista de sessões do Caput › Pautamento */
     const hoje = new Date(Date.now() - 4 * 3600e3).toISOString().slice(0, 10);
-    const futuras = L.gestor(u) ? (dados.sessoes || []).filter(s => s.date >= hoje && !s.publicada).map(s => ({ date: s.date, hora: s.hora || '', processos: s.processos || 0, previa: s.previa || 0, publicada: false })) : undefined;
-    res.status(200).json({ sessoes: (dados.sessoes || []).filter(s => s.publicada || s.marcosPublicados).map(s => ({ date: s.date, nome: s.nome, hora: s.hora || '', pauta: !!s.publicada, processos: s.publicada ? (s.processos || 0) : 0, previa: s.publicada && !s.processos ? (s.previa || 0) : 0, cor: s.cor || '', marcos: s.marcos || {} })), futuras, expediente: dados.expediente || null })
+    const futuras = L.gestor(u) ? (dados.sessoes || []).filter(s => s.date >= hoje && !s.publicada).map(s => ({ date: s.date, hora: s.hora || '', processos: s.processos || 0, previa: s.previa || 0, publicada: false, numeroPje: s.numeroPje || '' })) : undefined;
+    res.status(200).json({ sessoes: (dados.sessoes || []).filter(s => s.publicada || s.marcosPublicados).map(s => ({ date: s.date, nome: s.nome, hora: s.hora || '', pauta: !!s.publicada, processos: s.publicada ? (s.processos || 0) : 0, previa: s.publicada && !s.processos ? (s.previa || 0) : 0, cor: s.cor || '', marcos: s.marcos || {}, numeroPje: s.numeroPje || '' })), futuras, expediente: dados.expediente || null })
   } catch (e) { res.status(e.status === 404 ? 404 : 500).json({ erro: e.message }); }
 };
