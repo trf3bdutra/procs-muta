@@ -6,7 +6,7 @@
   "arquivo": "acervo/fonte.json",
   "chave": "processo"
  },
- "atualizado_em": "2026-12-11T23:52:39.976Z",
+ "atualizado_em": "2026-12-11T23:52:49.588Z",
  "registros": [
   {
    "processo": "0000011-75.2025.4.03.6000",
@@ -217577,7 +217577,7 @@
     "Responsável": "",
     "Próxima ação": "Despacho de intimação para comprovar o preparo",
     "Observações": "",
-    "atualizado_em": "2026-12-11T23:02:58.849Z",
+    "atualizado_em": "2026-12-11T23:52:49.588Z",
     "Sentença - Data": "30/04/2024",
     "Autos - Inteiro teor": "Peça essencial sem texto",
     "Autos - Peças essenciais sem texto": "292041356 (Procuração/substabelecimento com reserva de poderes)",
@@ -217659,8 +217659,8 @@
     "MINUTADO": "2026-12-02",
     "Refinado": "",
     "CORRETOR": "Bruno",
-    "CORRIGIDO": "",
-    "Data da Revisão": "",
+    "CORRIGIDO": "Sim",
+    "Data da Revisão": "2026-12-11",
     "LIBERADO": "",
     "Data da Liberação": "",
     "Rev - Atenção": "",
