@@ -212,7 +212,16 @@ header.amicus-shell .amicus-brand,header#top #marca,header.top.nx .brand.tw{over
 .cmtl-full[data-cmt-loader-family],.cmt-load[data-cmt-loader="legacy"][data-cmt-loader-family]{--cmtl-a:#1f4b46!important;--cmtl-b:#12303a!important;--cmtl-accent:#d6b25e!important}
 .cmtl-full,.cmt-load[data-cmt-loader="legacy"]{background:radial-gradient(120% 90% at 50% 38%,#245650 0%,#1a3f44 48%,#10282f 100%)!important;color:#eef1ea!important}
 .cmtl-full::before,.cmtl-full::after,.cmt-load[data-cmt-loader="legacy"]::before,.cmt-load[data-cmt-loader="legacy"]::after{content:none!important;display:none!important;background:none!important}
-.cmtl-watermark,.cmtl-mark,.cmtl-mini,.cmtl-brand,.cmtl-local-brand,.cmt-load[data-cmt-loader="legacy"] .cmt-ld-mk{display:none!important}
+.cmtl-watermark{display:none!important}
+/* a estrela do Tribunal fica, no círculo de contorno dourado (visual aprovado em 26/11) */
+.cmtl-full .cmtl-mark,.cmtl-overlay .cmtl-mark,.cmt-load[data-cmt-loader="legacy"] .cmt-ld-mk{display:grid!important;place-items:center!important;width:64px!important;height:64px!important;margin:0 auto 18px!important;border:1px solid color-mix(in srgb,#d6b25e 70%,transparent)!important;border-radius:50%!important;background:none!important;box-shadow:none!important}
+.cmtl-full .cmtl-mark .cmtl-brand,.cmtl-overlay .cmtl-mark .cmtl-brand,.cmt-load[data-cmt-loader="legacy"] .cmt-ld-mk .cmtl-brand{display:block!important;width:44px!important;height:44px!important}
+.cmtl-overlay .cmtl-mark{width:52px!important;height:52px!important;margin-bottom:14px!important}.cmtl-overlay .cmtl-mark .cmtl-brand{width:30px!important;height:30px!important}
+.cmtl-inline .cmtl-mini{display:grid!important;place-items:center;flex:none;margin-right:12px}.cmtl-inline .cmtl-mini .cmtl-brand{display:block!important;width:22px!important;height:22px!important}
+.cmtl-local-brand{display:block!important;width:26px!important;height:26px!important;margin:0 auto 8px!important}
+/* entrada (login) e boas-vindas do Amicus: sem os grafismos de fundo; fundo verde liso */
+#entrada:not([hidden]),.cmt-entry{background:radial-gradient(120% 90% at 30% 40%,#1f4d3c 0%,#173f3c 50%,#0f2c33 100%)!important}
+#entrada:not([hidden])::before,#entrada:not([hidden])::after,.cmt-entry::before,.cmt-entry::after{background-image:none!important}
 .cmtl-full .cmtl-content,.cmtl-overlay .cmtl-content{display:flex!important;flex-direction:column!important;align-items:center!important;gap:0!important;max-width:560px;margin:auto!important;padding:0 24px!important;text-align:center!important;animation:cmtl-enter .32s ease-out both}
 .cmtl-identity,.cmt-load[data-cmt-loader="legacy"] .cmt-ld-k{margin:0 0 14px!important;font:500 10.5px/1.4 SFMono-Regular,Consolas,"Liberation Mono",ui-monospace,monospace!important;letter-spacing:.16em!important;text-transform:uppercase!important;color:color-mix(in srgb,#eef1ea 62%,transparent)!important}
 .cmtl-identity b{font-weight:600;color:var(--cmtl-accent)}
