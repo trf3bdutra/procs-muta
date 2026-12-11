@@ -443,6 +443,37 @@ function sitManual() { try { return !!JSON.parse(localStorage.getItem(SIT_M) || 
 function sitManualSet(on) { try { var o = JSON.parse(localStorage.getItem(SIT_M) || '{}'), k = Muta.chaveProcesso(G.cnj); if (on) o[k] = 1; else delete o[k]; localStorage.setItem(SIT_M, JSON.stringify(o)); } catch (e) {} }
 function abertas(t) { return snLinhas(t).filter(function (l) { return !/^✓/.test(l); }).length; }
 function situacaoCalc() { var pd = abertas('pd'), ic = abertas('ic'); return { v: pd || ic ? 'Pendente' : 'Pronto para julgar', pd: pd, ic: ic }; }
+/* 0.81 · destino provável na Triagem: sugestão pela ficha (não grava). Hipótese do art. 932, intempestividade,
+   classe (agravo interno, embargos de declaração), sobrestamento, temas e súmulas citados; e o que falta conferir. */
+function destinoProvavel(root) {
+  var dest = S(V('producao', 'Destino')), conf = S(V('triagem', 'Destino - Confirmado em')), hip = S(V('triagem', 'Hipóteses Monocrática'));
+  var tem = S(V('triagem', 'Tempestividade')), temas = S(V('triagem', 'Temas e súmulas citados')), sob = S(V('controles', 'Sobrestamento - Motivo')) || S(V('controles', 'Sobrestamento - Tema'));
+  var cl = N(typeof classeAutuacao === 'function' ? classeAutuacao() : ''), mono = [], ses = [], conf2 = [], d;
+  if (hip && !/nao se aplica/.test(N(hip))) mono.push('hipótese do art. 932 anotada: ' + hip);
+  if (/^intempestiv/.test(N(tem))) mono.push('recurso intempestivo (art. 932, III)');
+  if (/agravo interno|agint/.test(cl)) ses.push('agravo interno: sem retratação, vai ao colegiado (art. 1.021, § 2º, do CPC)');
+  if (/embargos de declara|edcl/.test(cl)) conf2.push('embargos de declaração: contra acórdão, sessão; contra decisão do relator, monocrática (art. 1.024, § 2º)');
+  if (temas && !mono.length) conf2.push('temas ou súmulas citados (' + temas.split(/\n|;/).slice(0, 3).join('; ') + '): conferir se permitem monocrática (art. 932, IV e V)');
+  if (sob) d = { t: 'Sobrestamento', c: 'sob', por: ['sobrestamento registrado: ' + sob] };
+  else if (mono.length) d = { t: 'Monocrática', c: 'mono', por: mono };
+  else if (ses.length) d = { t: 'Sessão', c: 'ses', por: ses };
+  else d = { t: 'Sessão', c: 'ses', por: ['nenhuma hipótese do art. 932 anotada na triagem'], padrao: true };
+  var falta = [];
+  if (root) Array.prototype.forEach.call(root.querySelectorAll('.hero-route-step'), function (x) { if (x.dataset.routeStatus !== 'ok') { var b = x.querySelector('.rt-h b'); if (b && S(b.textContent)) falta.push(S(b.textContent)); } });
+  var sit = situacaoCalc();
+  if ((!tem || /^nao verificado/.test(N(tem))) && falta.indexOf('Tempestividade') < 0) falta.unshift('Tempestividade');
+  return { d: d, conf: conf2, falta: falta, pend: sit.pd + sit.ic, dest: dest, confirmado: dest && conf ? conf : '' };
+}
+function destinoProvavelHtml(root) {
+  var x = destinoProvavel(root), h = '<section class="hero-dest-prov" aria-label="Destino provável">';
+  if (x.confirmado) h += '<div class="hdp-l"><span class="hdp-k">Destino</span><b class="hdp-v">' + esc(x.dest) + '</b><small class="muted">confirmado em ' + esc(x.confirmado.slice(0, 10).split('-').reverse().join('/')) + '</small></div>';
+  else h += '<div class="hdp-l"><span class="hdp-k">Destino provável</span><b class="hdp-v hdp-' + x.d.c + '">' + esc(x.d.t) + (x.d.padrao ? ' <small class="muted">(padrão)</small>' : '') + '</b><button type="button" class="lnk" data-pv-abrir-enc>confirmar</button></div>' +
+    '<p class="hdp-por">Por quê: ' + esc(x.d.por.join('; ')) + '.</p>';
+  if (x.conf.length) h += '<p class="hdp-conf">Conferir: ' + esc(x.conf.join('; ')) + '.</p>';
+  var f = x.falta.slice(0, 5);
+  h += '<p class="hdp-falta">' + (f.length ? 'Falta conferir: ' + esc(f.join(', ')) + (x.falta.length > 5 ? ' e mais ' + (x.falta.length - 5) : '') + '.' : 'Roteiro da triagem conferido.') + (x.pend ? ' · ' + x.pend + ' pendência(s) ou intercorrência(s) em aberto.' : '') + '</p>';
+  return h + '<small class="hdp-nota muted">Sugestão pela ficha; não grava. O destino vale quando confirmado no Encaminhamento.</small></section>';
+}
 function situacaoSync() { if (window.MUTA_WEB || !G.cnj || !G.op || sitManual()) return; var c = situacaoCalc(); if (S(V('producao', 'Destino - Situação')) !== c.v) { marcar('producao.Destino - Situação', c.v); agendar(800); } }
 function situacaoHtml() {
   var c = situacaoCalc(), man = sitManual() || !!S(V('producao','Destino - Situação')), motivo = [c.pd ? c.pd + (c.pd > 1 ? ' pendências' : ' pendência') : '', c.ic ? c.ic + (c.ic > 1 ? ' intercorrências' : ' intercorrência') : ''].filter(Boolean).join(' e ');
@@ -1922,7 +1953,7 @@ function heroOrganizarProntuario(){
 var HERO_ROUTE_FILTER={cnj:'',tri:{q:'',status:'all'},pro:{q:'',status:'all'}};
 function heroRoteiroFiltros(){
  if(G.aba!=='Processo'||['tri','pro'].indexOf(G.rot)<0)return;
- var root=caixa.querySelector(G.rot==='tri'?'.hero-tri-with-dock:not(.hero-production-route)':'.hero-production-route');if(!root)return;
+ var root=caixa.querySelector(G.rot==='tri'?'.hero-tri-with-dock:not(.hero-production-route)':'.hero-production-route');if(!root)return;if(G.rot==='tri'){var dpOld=root.querySelector('.hero-dest-prov');if(dpOld)dpOld.remove();var dpRt=root.querySelector('ol.rt');if(dpRt)dpRt.insertAdjacentHTML('beforebegin',destinoProvavelHtml(root));}
  if(HERO_ROUTE_FILTER.cnj!==G.cnj)HERO_ROUTE_FILTER={cnj:G.cnj,tri:{q:'',status:'all'},pro:{q:'',status:'all'}};
  var st=HERO_ROUTE_FILTER[G.rot],overview=root.querySelector('.hero-route-overview');if(overview){if(heroV53()){var tools=overview.querySelector('.hero-route-tools'),route=root.querySelector('ol.rt');if(tools&&route){tools.classList.add('hero-route-footer-tools');tools.setAttribute('aria-label','Comandos do roteiro');route.after(tools);overview.remove();st.status='all';}}else{overview.open=st.overview!==false;overview.addEventListener('toggle',function(){if(overview.isConnected)st.overview=overview.open;});}}
  var input=root.querySelector('[data-route-search]'),steps=Array.from(root.querySelectorAll('.hero-route-step')),buttons=Array.from(root.querySelectorAll('[data-route-filter]')),next=root.querySelector('[data-route-next]');if(!input)return;

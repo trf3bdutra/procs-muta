@@ -895,3 +895,30 @@ html[data-hero-simples] body #panel-del#panel-del :is(details,section,.ap-box,.h
 html[data-hero-simples] body #panel-del#panel-del details{border:0!important;border-top:1px solid var(--s81-l)!important;border-radius:0!important;background:transparent!important}
 html[data-hero-simples] body #panel-del#panel-del details>summary{background:transparent!important;border:0!important;padding:6px 0!important}
 html[data-hero-simples] body #gab#gab .hero-route-modes button{white-space:nowrap!important;line-height:22px!important}
+/* Autos: leitura e teor sem cartão; seletores como abas de texto; grupos e documentos em linhas */
+html[data-hero-simples] body #gab#gab .hero-autos-workspace :is(#g-lei,#g-docs,.au-coverage-card,#pv2-index,.au-doc-toolbar,.au-group-card,.pv2-doc,.pv2-inventory,.au-docs){border:0!important;border-radius:0!important;box-shadow:none!important;background:transparent!important;padding-left:0!important;padding-right:0!important}
+html[data-hero-simples] body #gab#gab .hero-autos-workspace .au-coverage-card:empty{display:none!important}
+html[data-hero-simples] body #gab#gab .hero-autos-workspace .au-leitura-actions :is(i,em,small){display:none!important}
+html[data-hero-simples] body #gab#gab .hero-autos-workspace .au-leitura-actions button{height:24px!important;min-height:0!important;padding:0 10px!important;font-size:11px!important}
+html[data-hero-simples] body #gab#gab .hero-autos-workspace .hero-doc-tabs button{background:transparent!important;color:var(--s81-a)!important;border:0!important;height:auto!important;padding:0!important;font-size:11px!important;text-decoration:underline;text-underline-offset:2px;box-shadow:none!important}
+html[data-hero-simples] body #gab#gab .hero-autos-workspace .seg:not(.hero-doc-tabs){background:transparent!important;border:0!important;border-bottom:1px solid var(--s81-l)!important;border-radius:0!important;padding:0!important;gap:14px!important;box-shadow:none!important}
+html[data-hero-simples] body #gab#gab .hero-autos-workspace .seg:not(.hero-doc-tabs) button{background:transparent!important;border:0!important;border-bottom:2px solid transparent!important;border-radius:0!important;box-shadow:none!important;height:auto!important;min-height:0!important;padding:4px 0!important;font-size:11.5px!important;flex:0 0 auto!important;color:var(--s81-m)!important}
+html[data-hero-simples] body #gab#gab .hero-autos-workspace .seg:not(.hero-doc-tabs) button:is([aria-pressed=true],[aria-selected=true],.on,.ativo){border-bottom-color:var(--s81-g)!important;color:var(--s81-i)!important}
+html[data-hero-simples] body #gab#gab .hero-autos-workspace .pv2-search{height:28px!important;border:0!important;border-bottom:1px solid var(--s81-l)!important;border-radius:0!important;background:transparent!important;padding:0 2px!important}
+html[data-hero-simples] body #gab#gab .hero-autos-workspace .pv2-head :is(button,.btn){height:22px!important;min-height:0!important;padding:0 6px!important;font-size:10.5px!important}
+html[data-hero-simples] body #gab#gab .hero-autos-workspace :is(.au-group-head,.pv2-cat){background:transparent!important;border:0!important;border-top:1px solid var(--s81-l)!important;padding:6px 0 2px!important}
+html[data-hero-simples] body #gab#gab .hero-autos-workspace :is(.au-group-row,.au-it,.au-doc,.au-review-row){background:transparent!important;border:0!important;border-bottom:1px dotted var(--s81-l)!important;border-radius:0!important;box-shadow:none!important;padding:4px 0!important}
+/* ===== fim do bloco 0.81 da versão simples ===== */
+/* 0.81 · destino provável no alto da Triagem (as duas versões): uma linha de rótulo, o porquê e o que falta conferir */
+body #gab .hero-dest-prov{margin:4px 0 10px;padding:8px 0 8px 10px;border-left:3px solid var(--p53-gold,#a57829);font-size:12px;line-height:1.45}
+body #gab .hero-dest-prov .hdp-l{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
+body #gab .hero-dest-prov .hdp-k{font-size:9.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--p53-gold,#a57829);font-weight:700}
+body #gab .hero-dest-prov .hdp-v{font-family:var(--p53-serif,Georgia,serif);font-size:15px;color:var(--p53-ink,#203b39)}
+body #gab .hero-dest-prov .hdp-mono{color:#6b3f8f}
+body #gab .hero-dest-prov .hdp-sob{color:#8a5a00}
+body #gab .hero-dest-prov p{margin:3px 0 0}
+body #gab .hero-dest-prov .hdp-conf{color:#8a5a00}
+body #gab .hero-dest-prov .hdp-falta{color:var(--p53-muted,#6b6a62)}
+body #gab .hero-dest-prov .hdp-nota{display:block;margin-top:3px;font-size:10.5px}
+html[data-tema=escuro] body #gab .hero-dest-prov .hdp-mono{color:#c8a6e6}
+html[data-tema=escuro] body #gab .hero-dest-prov :is(.hdp-sob,.hdp-conf){color:#e6c27a}

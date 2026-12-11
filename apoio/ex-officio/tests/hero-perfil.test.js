@@ -68,7 +68,7 @@ test('versão simples: liberação por apoio/acessos.json › perfis.versaoSimpl
 test('0.81 · visual enxuto só na versão simples', () => {
   const css = ler('extensao/hero-design.css'), i = css.indexOf('0.81 · versão simples · visual enxuto');
   assert.ok(i > 0);
-  css.slice(i).split('\n').filter(l => /\{/.test(l) && !/^\s*\/\*/.test(l)).forEach(l => {
+  css.slice(i, css.indexOf('fim do bloco 0.81 da versão simples')).split('\n').filter(l => /\{/.test(l) && !/^\s*\/\*/.test(l)).forEach(l => {
     if (/^html\[data-hero-simples\]\{/.test(l)) return;
     const partes = [], sel0 = l.split('{')[0]; let d = 0, ini = 0;
     for (let k = 0; k < sel0.length; k++) { const ch = sel0[k]; if (ch === '(') d++; else if (ch === ')') d--; else if (ch === ',' && !d) { partes.push(sel0.slice(ini, k)); ini = k + 1; } }
@@ -76,4 +76,12 @@ test('0.81 · visual enxuto só na versão simples', () => {
     partes.forEach(sel => assert.match(sel.trim(), /^html\[data-hero-simples\]/, 'seletor fora da versão simples: ' + sel));
   });
   assert.match(ler('extensao/gabinete.js'), /MutaPerfil\.simples\(\)\)\{st\.s81=1;/);
+});
+
+test('0.81 · destino provável na Triagem', () => {
+  const g = ler('extensao/gabinete.js');
+  assert.match(g, /function destinoProvavel\(root\)/);
+  assert.match(g, /art\. 932, III/);
+  assert.match(g, /insertAdjacentHTML\('beforebegin',destinoProvavelHtml\(root\)\)/);
+  assert.match(g, /data-pv-abrir-enc>confirmar/);
 });
