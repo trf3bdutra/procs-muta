@@ -16,7 +16,7 @@ const dg = s => String(s || '').replace(/\D/g, '');
 const hojeISO = () => new Date().toISOString().slice(0, 10);
 const ARQ = 'apoio/equipe-pendencias.json', STAGES = ['todo', 'doing', 'review', 'done'], URG = ['Urgente', 'Alta', 'Média', 'Baixa'];
 const CAMPOS = ['title', 'description', 'assignee', 'urgency', 'dueDate', 'numero', 'sessao', 'stage', 'razao'];
-const APRECIADA = /^Apreciada · /;
+const APRECIADA = /^(Apreciada|Afastada) · /; /* 0.80: urgência afastada com fundamento também encerra o aviso */
 /* origens automáticas abertas agora, e as urgências travadas (decisão já liberada ou assinada) */
 async function origens() {
   const abertas = new Map(), travas = {}, completas={intercor:true,retido:true,urgencia:true};

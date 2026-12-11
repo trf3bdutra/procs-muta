@@ -17,7 +17,7 @@ test('ronda da sessão: manifesto, service worker e painel ligados', () => {
   assert.equal(man.content_scripts[0].js[0], 'etiquetas.js', 'o primeiro bloco de scripts do PJe não muda');
   assert.match(ler('extensao/fundo.js'), /importScripts\('ronda-fundo\.js'\)/);
   const html = ler('extensao/painel.html');
-  assert.match(html, /<div id="ronda-app"><\/div><div id="pauta-app"/);
+  assert.match(html, /<div id="mon-app" class="gx-app"><\/div><div id="ronda-app"><\/div>/); /* 0.80: a ronda fica no Monitoramento */
   const ordem = [...html.matchAll(/<script src="([^"]+)"/g)].map(m => m[1]);
   assert.ok(ordem.indexOf('sessao.js') < ordem.indexOf('ronda.js') && ordem.indexOf('pauta.js') < ordem.indexOf('ronda.js'), 'ronda.js depois de sessao.js e pauta.js');
 });

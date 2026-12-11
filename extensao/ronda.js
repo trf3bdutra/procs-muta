@@ -41,7 +41,7 @@
   }
 
   /* protótipo: só o gestor vê o cartão (MutaSessao, mesmo login do Ex Officio) */
-  function permitido() { var S = window.MutaSessao && MutaSessao.estado && MutaSessao.estado(); return !!(S && S.estado === 'on' && S.gestor); }
+  function permitido() { return !!(window.MutaPerfil && MutaPerfil.monitor()); }
 
   function pintar() {
     if (!permitido()) { host.hidden = true; host.innerHTML = ''; return; }
@@ -93,6 +93,7 @@
   chrome.storage.onChanged.addListener(function (ch, area) { if (area === 'local' && ch['hero-ronda-sessoes'] && !R.rodando) { R.sessoes = ch['hero-ronda-sessoes'].newValue || {}; pintar(); } });
 
   if (window.MutaSessao && MutaSessao.ouvir) MutaSessao.ouvir(function () { pintar(); });
+  document.addEventListener('hero:perfil', function () { pintar(); });
 
   window.MutaRonda = { rondar: rondar, pintar: pintar, estado: function () { return R; } };
   carregar();

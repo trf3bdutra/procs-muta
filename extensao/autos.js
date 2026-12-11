@@ -205,10 +205,25 @@ function extrairIntegra() {
 /* versão simples (servidor e assessor): lidos os autos, grava sem perguntar o que ainda não está no acervo;
    a gravação junta por documento (api/_ficha.js › juntarAutos), então uma leitura nova só acrescenta o que mudou */
 function gravarSozinho() {
-  if (!(window.MutaPerfil && MutaPerfil.simples()) || !lidoDoProcesso() || sigBloq() || A.grav) return;
+  if (!((window.MutaPerfil && MutaPerfil.simples()) || A.forcar) || !lidoDoProcesso() || sigBloq() || A.grav) return;
   lista().forEach(function (d) { if (!docBloq(d) && !A.gravados[d.id]) A.sel[d.id] = true; });
-  if (marcados().length) gravarMarcados();
+  var fim = function () { if (!A.forcar) return; var k = Muta.chaveProcesso(A.cnj); A.forcar = false;
+    try { chrome.storage.local.get('hero-lidos').then(function (o) { var L = o['hero-lidos'] || {}; L[k] = { em: new Date().toISOString(), msg: A.gravMsg || '' }; return chrome.storage.local.set({ 'hero-lidos': L }); }); chrome.storage.session.remove('hero-ler-ao-abrir'); } catch (e) {} };
+  if (marcados().length) gravarMarcados().then(fim); else fim();
 }
+/* 0.80 · Monitoramento › "Ler e preencher": o service worker abre os autos do processo (ronda-fundo.js › abrirAutos) e marca
+   em storage.session "hero-ler-ao-abrir"; quando o painel chega a esse processo, lê os autos inteiros (com novas tentativas
+   enquanto a página carrega), o preenchimento automático põe nos campos vazios o que achou e tudo se grava no acervo. */
+function lerAoAbrir(n) {
+  if (!window.chrome || !chrome.storage || !chrome.storage.session) return;
+  chrome.storage.session.get('hero-ler-ao-abrir').then(function (o) {
+    var f = o['hero-ler-ao-abrir'], c = cnjAtual();
+    if (!f || !c || f.chave !== Muta.chaveProcesso(c) || A.lendo || A.fila) return;
+    A.forcar = true;
+    ler().then(function () { if (!lidoDoProcesso() && (n || 0) < 8) setTimeout(function () { lerAoAbrir((n || 0) + 1); }, 2500); });
+  }).catch(function () {});
+}
+document.addEventListener('muta:prontuario', function () { setTimeout(lerAoAbrir, 800); });
 function abrirPdf(id) {
   if (!A.idp) return;
   var url = 'https://' + (A.host || 'pje2g.trf3.jus.br') + '/pje/seam/resource/rest/pje-legacy/documento/download/TRF3/2g/' + A.idp + '/' + id;

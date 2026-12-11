@@ -757,3 +757,33 @@ html[data-hero-simples] #cmp-app{display:none!important}
 html[data-hero-simples] .au-gv,html[data-hero-simples] .au-js,html[data-hero-simples] .au-g,html[data-hero-simples] .au-regravar,html[data-hero-simples] [data-au="docaba:ficha"],html[data-hero-simples] .hero-dados-matriz{display:none!important}
 html[data-hero-simples] body.hero-redesign-v53 #panel-min .hero-conf-dock{position:static!important;inset:auto!important;max-height:none!important;box-shadow:none!important;border-radius:8px!important}
 html[data-hero-simples] body.hero-redesign-v53 #panel-min .hero-v53-page-head{margin-bottom:10px}
+
+/* Monitoramento (0.80.0, monitor.js): entradas nas tarefas e quem vê */
+#mon-app .mo-card{padding:12px;margin:0 0 10px}
+#mon-app .mo-h{display:flex;align-items:baseline;justify-content:space-between;gap:8px;flex-wrap:wrap;margin:0 0 8px}
+#mon-app .mo-h h3{margin:0;font-size:9.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--cmt-gold,#a57829);font-weight:700}
+#mon-app .mo-h>span{font-size:10.5px}
+#mon-app .mo-seg button{font-size:11px;min-height:28px}
+#mon-app .mo-seg button[aria-pressed=true]{font-weight:700;box-shadow:inset 0 2px 0 var(--cmt-gold,#a57829)}
+#mon-app .mo-res{margin:0 0 8px;font-size:12px}#mon-app .mo-res b{font-family:Georgia,serif;font-size:15px;font-weight:400}
+#mon-app .mo-urg-n{color:var(--danger,#b4442f)}
+#mon-app .mo-l{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px}
+#mon-app .mo-it{border:1px solid var(--line);border-radius:6px;padding:8px 10px;background:var(--card,#fff);display:flex;flex-direction:column;gap:5px}
+#mon-app .mo-it-urg{border-left:3px solid var(--danger,#b4442f);border-radius:0 6px 6px 0}
+#mon-app .mo-l1{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap}#mon-app .mo-l1 code{font-size:11.5px;color:var(--cmt-green,#235a55);font-weight:700}
+#mon-app .mo-l1 .muted,#mon-app .mo-tar{font-size:11px}
+#mon-app .mo-chips{display:flex;flex-wrap:wrap;gap:4px}
+#mon-app .mo-chip{font-size:10.5px;border:1px solid var(--line);border-radius:4px;padding:0 6px}
+#mon-app .mo-chip.mo-urg{border-color:#ecbab2;background:#fbe4e1;color:#8a2a1f;font-weight:600}
+#mon-app .mo-act{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+#mon-app .mo-ok{font-size:11.5px;color:#1f5a37;font-weight:600}
+#mon-app .mo-dec{margin:0;font-size:11.5px;font-weight:600}#mon-app .mo-dec span{font-weight:400;color:var(--muted-fg)}
+#mon-app .mo-dec-ok{color:#8a2a1f}#mon-app .mo-dec-af{color:#1f5a37}
+#mon-app .mo-afa{display:flex;flex-direction:column;gap:6px}#mon-app .mo-afa label{font-size:11px;font-weight:600;display:flex;flex-direction:column;gap:3px}
+#mon-app .mo-afa textarea{font:inherit;font-size:12px;padding:6px;border:1px solid var(--line);border-radius:6px;resize:vertical}
+#mon-app .mo-quem{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 10px;margin:0 0 8px;font-size:12px}
+#mon-app .mo-quem label{display:flex;align-items:center;gap:6px;min-height:28px}
+html[data-tema=escuro] #mon-app .mo-h h3{color:#e6c27a}
+html[data-tema=escuro] #mon-app .mo-chip.mo-urg{background:#3a1d1a;color:#f2a397;border-color:#6b2f28}
+html[data-tema=escuro] #mon-app .mo-ok,html[data-tema=escuro] #mon-app .mo-dec-af{color:#6eba8a}
+html[data-tema=escuro] #mon-app .mo-dec-ok{color:#f2a397}

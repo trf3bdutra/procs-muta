@@ -15,6 +15,22 @@ module.exports = async (req, res) => {
   if (req.query && req.query.gh !== undefined) return require('./_gh')(req, res);
   res.setHeader('Cache-Control', 'no-store');
   try {
+    /* HERO 0.80 · Monitoramento: quem vê a aba (além do gestor) e recebe os avisos dela — apoio/acessos.json › perfis.monitoramento
+       GET  /api/acesso?monitoramento=1            {nomes, equipe}  (só o gestor)
+       PUT  /api/acesso?monitoramento=1 {nomes}    grava a lista      (só o gestor) */
+    if (req.query && req.query.monitoramento !== undefined) {
+      const u = L.quem(req); if (!u || !L.gestor(u)) return res.status(403).json({ erro: 'Só o gestor designa o Monitoramento.' });
+      const arq = await L.lerJson('apoio/acessos.json'), d = arq.dados || {}; d.perfis = d.perfis || {};
+      if (req.method === 'GET') {
+        const eq = await L.lerJson('apoio/equipe.json').then(o => (o.dados.registros || []).map(r => r.nome).filter(Boolean)).catch(() => []);
+        return res.status(200).json({ nomes: d.perfis.monitoramento || [], equipe: eq });
+      }
+      if (req.method !== 'PUT') return res.status(405).json({ erro: 'método não aceito' });
+      const nomes = Array.from(new Set(((req.body || {}).nomes || []).map(n => String(n || '').trim().slice(0, 40)).filter(Boolean))).slice(0, 40);
+      d.perfis.monitoramento = nomes; d.atualizadoEm = new Date().toISOString();
+      await L.gravarJson('apoio/acessos.json', d, arq.sha, 'Monitoramento da HERO (' + u + '): ' + (nomes.join(', ') || 'só o gestor'));
+      return res.status(200).json({ ok: true, nomes });
+    }
     if (req.query && req.query.triagemLink !== undefined) {
       const u = L.quem(req); if (!u || !L.gestor(u)) return res.status(403).json({ erro: 'Só o gestor vê o link da Triagem.' });
       const c = await L.cfgTriagem();

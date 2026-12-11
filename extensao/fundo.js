@@ -159,8 +159,8 @@ function motivosDe(texto, r) {
 function diasDoCartao(t) { var D = [], m, re = /\b\d{2}-\d{2}-\d{2}\s*\((\d{1,4})\)/g; while ((m = re.exec(t))) D.push(Number(m[1])); return D; }
 function urgente(M) { return M.some(function (m) { return !/^(pessoa idosa|prioridade legal|reconsideração)$/.test(m); }); }
 function chegadas(cnjs, textos, tarefa, R) {
-  return chrome.storage.local.get(['muta-gestor', 'muta-vistos', 'muta-chegadas', 'muta-prazos']).then(function (o) {
-    if (!o['muta-gestor']) return;
+  return chrome.storage.local.get(['muta-gestor', 'muta-monitor', 'muta-vistos', 'muta-chegadas', 'muta-prazos']).then(function (o) {
+    if (!o['muta-gestor'] && !o['muta-monitor']) return;
     var cfg = Object.assign({ chegadas: true }, o['muta-prazos'] || {}); if (cfg.chegadas === false) return;
     var V = o['muta-vistos'] || {}, agora = new Date().toISOString(), L = o['muta-chegadas'] || [], novos = [];
     cnjs.forEach(function (k) {

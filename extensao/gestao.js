@@ -29,7 +29,7 @@
     if(!faixa){faixa=document.createElement('div');faixa.id='pv-nav-main';faixa.className='pv-nav-row';}
     faixa.setAttribute('role','tablist');faixa.setAttribute('aria-label','Ferramentas processuais');
     if(faixa.parentNode!==aside)aside.appendChild(faixa);
-    ['tab-pront','tab-min','tab-acervo','tab-pauta'].forEach(function(id){var b=$(id);if(b)faixa.appendChild(b);});
+    ['tab-pront','tab-min','tab-acervo','tab-pauta','tab-mon'].forEach(function(id){var b=$(id);if(b)faixa.appendChild(b);});
     var divisor=faixa.querySelector('.pv-nav-divider');if(divisor)divisor.remove();
     if(slot.parentNode!==topo)topo.appendChild(slot);
     [['tab-del','Notificações'],['tab-dil','Diligências'],['tab-urg','Urgências']].forEach(function(x){

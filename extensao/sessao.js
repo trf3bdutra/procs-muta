@@ -21,7 +21,7 @@
         });
       });
   }
-  function aplicar(j) { S.usuario = j.usuario || ''; S.gestor = !!j.gestor; S.perfil = j.perfil || ''; S.desembargador = !!j.desembargador; S.assessoria = !!j.assessoria; S.estado = S.usuario ? 'on' : 'off'; S.erro = ''; avisar(); }
+  function aplicar(j) { S.usuario = j.usuario || ''; S.gestor = !!j.gestor; S.perfil = j.perfil || ''; S.desembargador = !!j.desembargador; S.assessoria = !!j.assessoria; S.monitoramento = !!j.monitoramento; S.estado = S.usuario ? 'on' : 'off'; S.erro = ''; avisar(); }
   function verificar() {
     if (voo) return voo;
     voo = api('/api/login').then(aplicar).catch(function (e) {

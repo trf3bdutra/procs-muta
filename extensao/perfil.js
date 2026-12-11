@@ -18,6 +18,8 @@
     return 'servidor';
   }
   function verComo() { try { var v = localStorage.getItem('hero-ver-como') || ''; return NIVEIS.indexOf(v) >= 0 ? v : ''; } catch (e) { return ''; } }
+  /* Monitoramento: o desenvolvedor (salvo quando vê como outro perfil) e quem ele designar (api/acesso.js › monitoramento) */
+  function monitor() { var S = window.MutaSessao && MutaSessao.estado ? MutaSessao.estado() : null; if (!S || S.estado !== 'on') return false; return (real() === 'desenvolvedor' && !verComo()) || !!S.monitoramento; }
   function nivel() { var r = real(); return r === 'desenvolvedor' && verComo() ? verComo() : r; }
   function rotular(id, novo) {
     var t = document.getElementById(id); if (!t) return;
@@ -28,8 +30,8 @@
     if (sm) sm.textContent = novo ? novo[1] : sm.dataset.orig;
   }
   function aplicar() {
-    var n = nivel(); if (n === atual) return;
-    atual = n;
+    var n = nivel() + (monitor() ? '+mon' : ''); if (n === atual) return;
+    atual = n; n = nivel();
     var h = document.documentElement;
     if (n) h.dataset.heroPerfil = n; else delete h.dataset.heroPerfil;
     if (n === 'servidor' || n === 'assessor') h.dataset.heroSimples = '1'; else delete h.dataset.heroSimples;
@@ -38,12 +40,15 @@
     rotular('tab-min', h.dataset.heroSimples ? ['Produção', 'Conformidade da minuta'] : null);
     var tit = document.querySelector('#panel-min .hero-v53-page-title'); if (tit) { if (!tit.dataset.orig) tit.dataset.orig = tit.textContent; tit.textContent = h.dataset.heroSimples ? 'Produção' : tit.dataset.orig; }
     var conf = document.getElementById('min-conf'); if (conf && h.dataset.heroSimples) { conf.open = true; conf.dataset.aberto = '1'; }
+    var tm = document.getElementById('tab-mon'); if (tm) tm.hidden = !monitor();
+    try { if (window.chrome && chrome.storage) chrome.storage.local.set({ 'muta-monitor': monitor() }); } catch (e) {}
     var aberta = document.querySelector('.nav [role=tab][aria-selected=true]');
     if (h.dataset.heroSimples && aberta && false && window.MutaAbas) window.MutaAbas.ir('pront');
     try { document.dispatchEvent(new Event('hero:perfil')); } catch (e) {}
   }
   window.MutaPerfil = {
     nivel: nivel, real: real,
+    monitor: monitor,
     simples: function () { var n = nivel(); return n === 'servidor' || n === 'assessor'; },
     verComo: function (v) { try { if (v && NIVEIS.indexOf(v) >= 0) localStorage.setItem('hero-ver-como', v); else localStorage.removeItem('hero-ver-como'); } catch (e) {} aplicar(); }
   };

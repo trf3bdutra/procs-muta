@@ -36,3 +36,19 @@ test('versão simples: ligações no painel, prontuário, autos e diligências',
   assert.match(ler('extensao/gestao.js'), /dil: pode\(q\)\|\|\(q\.on&&!!window\.MutaPerfil&&MutaPerfil\.simples\(\)\)/);
   assert.match(ler('extensao/hero-design.css'), /html\[data-hero-simples\] #cmp-app\{display:none!important\}/);
 });
+
+test('Monitoramento: gestor e designados; urgência afastada encerra o aviso', () => {
+  const on = o => Object.assign({ estado: 'on', usuario: 'X' }, o);
+  assert.equal(perfilCom(on({ gestor: true })).P.monitor(), true);
+  assert.equal(perfilCom(on({ gestor: true }), 'servidor').P.monitor(), false, 'vendo como servidor, sem Monitoramento');
+  assert.equal(perfilCom(on({ perfil: 'equipe', monitoramento: true })).P.monitor(), true, 'designado');
+  assert.equal(perfilCom(on({ perfil: 'equipe' })).P.monitor(), false);
+  assert.match(ler('extensao/prontuario.js'), /if\(NOMES\[i\]==='mon'&&!\(window\.MutaPerfil&&MutaPerfil\.monitor\(\)\)\)return;/);
+  assert.match(ler('extensao/painel.html'), /<section id="panel-mon"[^>]*><div class="wrap"><div id="mon-app" class="gx-app"><\/div><div id="ronda-app"><\/div>/);
+  assert.match(ler('apoio/ex-officio/api/login.js'), /monitoramento: L\.gestor\(u\) \|\| !!a\.monitoramento/);
+  assert.match(ler('apoio/ex-officio/api/acesso.js'), /req\.query\.monitoramento !== undefined/);
+  assert.match(ler('apoio/ex-officio/api/pendencias.js'), /const APRECIADA = \/\^\(Apreciada\|Afastada\) · \//);
+  assert.ok(ler('padrao/ficha.json').includes('"Afastada · sem urgência"'));
+  assert.match(ler('extensao/ronda-fundo.js'), /gerarChaveAcessoProcesso/);
+  assert.match(ler('extensao/autos.js'), /function lerAoAbrir\(n\)/);
+});
