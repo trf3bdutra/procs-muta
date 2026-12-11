@@ -1,0 +1,43 @@
+'use strict';
+/* 0.81 · Triagem no Ex Officio (Cognitio aposentado como app à parte), marcas "tria" e "edita" da Coordenação,
+   prazo de 30 dias da monocrática em qualquer porta e aviso de conflito seleção prévia × monocrática */
+const test = require('node:test');
+const assert = require('node:assert/strict');
+const fs = require('fs'), path = require('path');
+const raiz = path.resolve(__dirname, '../../..'), ler = f => fs.readFileSync(path.join(raiz, f), 'utf8');
+
+test('Ex Officio: página Triagem só para "tria" (e gestor), com o Cognitio por dentro', () => {
+  const h = ler('apoio/ex-officio/index.html');
+  assert.match(h, /data-vw="triagem" id="nx-tri" hidden/);
+  assert.match(h, /nxT\.hidden=!\(U\.tria\|\|U\.gestor\)/);
+  assert.match(h, /\/cognitio\/\?embed=1#/);
+  assert.match(h, /if\(v==='triagem'&&!\(U\.tria\|\|U\.gestor\)\)/);
+  assert.match(h, /\/\^#triagem\/\.test\(location\.hash\)/);
+});
+
+test('Cognitio: aberto direto vai ao Ex Officio; dentro dele sem cabeçalho; sem "tria" não entra; consulta segue', () => {
+  const c = ler('cognitio/index.html');
+  assert.match(c, /location\.replace\('\/office\/#triagem'/);
+  assert.match(c, /!q\.has\('consulta'\)/);
+  assert.match(c, /html\.cog-embed #marca/);
+  assert.match(c, /!COG_SESSAO\.gestor&&!COG_SESSAO\.tria&&!chaveCons/);
+  assert.match(c, /também na seleção prévia/);
+});
+
+test('Coordenação › Equipe: marcas tria e edita; acesso e login', () => {
+  assert.match(ler('caput/assets/js/regras-gerais.js'), /\['tria', 'tria', m\.tria === true/);
+  assert.match(ler('caput/assets/js/regras-gerais.js'), /\['edita', 'edita', m\.edita === true/);
+  const lib = ler('apoio/ex-officio/api/_lib.js');
+  assert.match(lib, /editor = desembargador \|\| tem\(P\.editor\) \|\| !!\(reg && reg\.edita === true\)/);
+  assert.match(lib, /tria: !!\(reg && reg\.tria === true\)/);
+  assert.equal((ler('apoio/ex-officio/api/login.js').match(/tria: L\.gestor\((u|nome)\) \|\| !!a?c?\.tria/g) || []).length, 2);
+});
+
+test('ficha: monocrática ganha o prazo de 30 dias em qualquer porta', () => {
+  const F = require(path.join(raiz, 'apoio/ex-officio/api/_ficha'));
+  const r = { processo: '5000001-11.2024.4.03.6000', triagem: {}, producao: { Destino: 'Monocrática' }, controles: {} }, out = ['producao.Destino'];
+  F.regras(r, out, 'X');
+  const reg = r.controles['Monocrática - Registrada em'], pz = r.controles['Monocrática - Prazo'];
+  assert.match(reg, /^\d{4}-\d{2}-\d{2}$/);
+  assert.equal((new Date(pz) - new Date(reg)) / 864e5, 30);
+});

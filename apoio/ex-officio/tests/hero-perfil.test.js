@@ -109,7 +109,7 @@ test('0.81 · perfis pelo cadastro da equipe (Coordenação › Equipe)', () => 
   assert.match(lib, /\/\^desembargador\/i\.test\(String\(reg\.cargo/);
   assert.match(ler('caput/assets/js/regras-gerais.js'), /\['heroSimples', 'HERO simples'/);
   assert.match(ler('caput/assets/js/regras-gerais.js'), /\['monitora', 'monitora'/);
-  assert.match(ler('caput/motor/assets/js/21-sessoes-equipe.js'), /'heroSimples', 'monitora'\]\.indexOf\(campo\)/);
+  assert.match(ler('caput/motor/assets/js/21-sessoes-equipe.js'), /'heroSimples', 'monitora', 'tria', 'edita'\]\.indexOf\(campo\)/);
   assert.match(ler('apoio/ex-officio/api/acesso.js'), /r\.monitora = true/);
   const on = o => Object.assign({ estado: 'on', usuario: 'X' }, o);
   assert.equal(perfilCom(on({ papel: 'Assessoria' })).P.rotulo(), 'Assessoria');

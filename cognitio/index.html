@@ -1,7 +1,14 @@
 <!doctype html>
 <html lang="pt-BR">
 <head>
+
 <meta charset="utf-8">
+<script>/* 0.81 · Cognitio aposentado como app à parte: a Triagem mora no Ex Officio (/office/#triagem), que abre esta página por dentro (?embed=1).
+   Aberto direto (sem embed nem link de consulta), vai para o Ex Officio no mesmo módulo. */
+(function(){var q=new URLSearchParams(location.search),dentro=q.has('embed')||window.top!==window;
+ if(!dentro&&!q.has('consulta')&&!q.has('direto')){location.replace('/office/#triagem'+(location.hash&&location.hash.length>1?':'+location.hash.slice(1):''));return;}
+ if(dentro)document.documentElement.classList.add('cog-embed');})();</script>
+<style>html.cog-embed #marca,html.cog-embed .cog-office-text{display:none!important}html.cog-embed body{padding-top:0!important}</style>
 <!-- favicon:cmt · abinitio · gerado por padrao/favicon/favicons.py; não editar à mão -->
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ctitle%3EGabinete CMT %C2%B7 Ab Initio%3C/title%3E%3Cdefs%3E%3ClinearGradient id='p' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%2317506f'/%3E%3Cstop offset='1' stop-color='%230a2232'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='14' fill='url(%23p)'/%3E%3Crect x='1.5' y='1.5' width='61' height='61' rx='12.5' fill='none' stroke='%23e6c27a' stroke-opacity='.4' stroke-width='1.2'/%3E%3Cg transform='translate(32,29.5) scale(.53) translate(-351.19,-269.375)' fill='%23e6c27a'%3E%3Cpath d='M349.96 304.90L349.96 287.14C349.96 280.71 344.75 275.50 338.33 275.50L319.34 275.50L327.63 283.46L336.49 283.46C342.58 283.46 347.51 288.40 347.51 294.49L347.51 302.55L349.96 304.90'/%3E%3Cpath d='M352.41 233.85L352.41 251.61C352.41 258.04 357.62 263.25 364.05 263.25L383.04 263.25L374.74 255.29L365.89 255.29C359.80 255.29 354.86 250.35 354.86 244.26L354.86 236.20L352.41 233.85'/%3E%3Cpath d='M349.96 261.41L349.96 243.65L341.39 251.88L341.39 259.58C341.39 266.00 336.18 271.21 329.75 271.21L321.25 271.21L319.34 273.05L338.33 273.05C344.75 273.05 349.96 267.84 349.96 261.41'/%3E%3Cpath d='M352.41 277.34L352.41 295.10L360.99 286.87L360.99 279.18C360.99 272.75 366.20 267.54 372.63 267.54L381.12 267.54L383.04 265.70L364.05 265.70C357.62 265.70 352.41 270.91 352.41 277.34'/%3E%3C/g%3E%3Crect x='20' y='52.4' width='24' height='3.6' rx='1.8' fill='%233fae84'/%3E%3C/svg%3E">
 <link rel="icon" type="image/png" sizes="32x32" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAABmJLR0QA/wD/AP+gvaeTAAAEiUlEQVRYhb2XTWwbRRTH/zu73sQbf+TLH0mUkCilpI0qkYiW9IAUEPRSqTSqmpYLRFSo4UCknrihnhDiQBESCJAKFQgEhwAqiAg4EIkSVNRWIIJi8p2mJnFrmzheO/Z6dx4He22HJI7XURl5pZl5M/Obmf2/97wCiopvYNhrB7vgdwlP22WhXeBkByhrJABEIBBAuSdnoOJ2rk7ZCdkf52pCM2buRPQrISX+HsbG0iZTMCv+kyODBz30oY2RElzjiKU4DM5zC24Hz4E2tbHFDiKIjFCnMLTW23B3PTO/GMocj/wyGshvwH9yZLC3iT5biHIhohrZRfMLlAsv6vvP2Pw4InR6ZMg2ITa5rB1evz46I/gGhr3dDbaFlThX7jc82wb2eWVkDB74Xb13iNnBLthE+t/gIMJsKIUmt9Tl0V3PMr+LnQyu8YrhPa2yJbg5LhjV0OyUXmCKjdpiG7zik5854rQMBxHuxTU47KxbEkCKQVbVXlQvcr1y4UQEXQckAU6psIA1eL3CMHjECRsT4JQFxNO8bHixy7JK4I0OhsvP+7HfZ4MgEI4dcliEF8axStQ+/Hgt9nllAEA4ruPl4404fdgNVzWzBCciSJW4Wj58Avh+UsXZR2txccCHiwO+fP9PARUjHy0hre0Ez3axLaIqw89r7QwAYHDCr3MJvDK6grWkUZxW8FiXA++ea4ddFkp6iZQ3lgl3ygIeaa8GAMyF0gARvrixhu/+WMfDbXbIUrGmAGc1QzKlbwPPJjLJrJQDr68R8eopL+odEu7GdHw68Q8AwvATjXjxyUYQBz6ZiODGXAJJjUDEEY1ndnBRcwO7qP1EjwMggrtaxIM+G4gI7/8YxcfXIlhL6ug/4MBLxzwgAs5fWcS1QLysyGiapVInNzjB75IgCdkdr8Z0cCJE1Qw2NA4ioL/LCQD4bSlpAZ4TIQhSqWuPqjp+nlbxxjNNkCVhk8jO9NVh8K15uBWW00PKArwQQaX8350d/HU8kMC5D+6gpy0rvEaHiP4DDnR4ZJw9WpsPxwaHBXhBqFIpuLnIrYUkbs0n8v57aSyEt4dacbDZnr+RqWDSArzgBWw3+HbhNZ3heP3qKkQxO+W1q3/j84mwBTjl3VSyCjfHzYY2YBiEd34IYXZloyI4yBRhBfnc4ATOqUK4qQGAVZrPAcJqbKcgsxu8IEJWKRxEuPR1cE9wgMAMTqrEUFE+N6hyuCQCGU4JSdWMyQaH2JeMGCXhzU89gJoWp+n2KKoUSi7AJJZjWP42UPLkLsWGtGYsScGocbm3Te5bDqdLnlzx1UDx12yFblMMTS8JJyK0NFThr6X4lwL6+6Vet29SZHhoZlXb9dr3+s6JCB6XDH+drP65GO1gGB/Xb0e0EzZRiHV65fsPd9rQ4a+mqdvrQ/Hpm+F8hmk4eqqrzcO+8TmlzuVwGhFVL/o43RtcZAJcioiWhipomqFOLceHYoHroyj+OgYAdJ+Wfe7U+ea6queUKuxngNOM2ZtAOcFt27cp1mfncs6TG2l9YTWc+iqppd+MT98Mm9Z/AXGmxRf9X5C2AAAAAElFTkSuQmCC">
@@ -2570,7 +2577,7 @@ const FE = { q: '', lim: 100, ver: 'lista' };
 function destinoAtual(o){const r=o.row||{},d=nz(r.Destino||''),a=String(r['Mono - Tipo de ato']||''),s=String(r['Nova sessão de destino']||r['Sessão Destino']||'');
  if(r['Seleção Prévia']==='SELECIONADO PREVIAMENTE'&&(!d||d==='sessao'))return {k:'pauta',t:s?'seleção prévia '+s:'banco reserva',s};
  if(d==='sessao')return {k:'sessao',t:'colegiado · a selecionar'};
- if(d==='monocratica'){if(/despacho|urg[eê]ncia|interlocut/i.test(a))return {k:'outro',t:a};return {k:'mono',t:a||'monocrática · tipo a confirmar'};}
+ if(d==='monocratica'){if(/despacho|urg[eê]ncia|interlocut/i.test(a))return {k:'outro',t:a};/* 0.81: monocrática prevalece; aviso quando também está na seleção prévia */const cf=r['Seleção Prévia']==='SELECIONADO PREVIAMENTE';return {k:'mono',t:(a||'monocrática · tipo a confirmar')+(cf?' · ⚠ também na seleção prévia':''),conflito:cf};}
  if(d==='outro destino'||d==='despacho'||d==='interlocutoria')return {k:'outro',t:r['Destino - Outro']||r.Destino};
  return {k:'',t:'sem destino'};
 }
@@ -5727,6 +5734,8 @@ var SO_TRI='';
     /* a chave sai do endereço; ?consulta=1 mantém o modo ao recarregar */
     if(chaveCons){try{history.replaceState(null,'',location.pathname+'?consulta=1'+(location.hash||'#mono'));}catch(e){}}
     if(!COG_SESSAO)COG_SESSAO=await portaOffice();
+    /* 0.81: a Triagem do Ex Officio é para quem tem a marca "tria" no cadastro da equipe (Coordenação › Equipe); o link de consulta segue valendo */
+    if(COG_SESSAO&&!COG_SESSAO.leitura&&!COG_SESSAO.gestor&&!COG_SESSAO.tria&&!chaveCons){msg('A Triagem é de quem tem a marca "tria" no cadastro da equipe (Caput › Coordenação › Equipe). Peça ao gestor.');return;}
     /* pelo link de consulta, mesmo quem tem login do Office vê o modo resumido, só leitura */
     if(chaveCons&&!COG_SESSAO.leitura)COG_SESSAO=cogComoConsulta(COG_SESSAO);
     if(COG_SESSAO.leitura)cogModoLeitura();

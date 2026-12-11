@@ -257,6 +257,8 @@ function paraCtl(r) {
 function regras(r, out, u) {
   const t = r.triagem = r.triagem || {}, p = r.producao = r.producao || {}, c = r.controles = r.controles || {}, hj = agora().slice(0, 10), mud = new Set(out);
   if (mud.has('producao.Destino') && p.Destino === 'Monocrática' && !c['Monocrática - Registrada em']) { c['Monocrática - Registrada em'] = hj; out.push('controles.Monocrática - Registrada em'); }
+  /* 0.81: o prazo de 30 dias da monocrática nasce em qualquer porta (antes, só pelo Cognitio) */
+  if (mud.has('producao.Destino') && p.Destino === 'Monocrática' && !c['Monocrática - Prazo']) { const b = new Date((c['Monocrática - Registrada em'] || hj) + 'T12:00:00Z'); b.setUTCDate(b.getUTCDate() + 30); c['Monocrática - Prazo'] = b.toISOString().slice(0, 10); out.push('controles.Monocrática - Prazo'); }
   /* destino confirmado (Sessão ou Monocrática): data e autor da confirmação; vazio volta a "a definir na triagem" */
   if (mud.has('producao.Destino')) { const cf = ['Sessão','Monocrática','Outro destino'].includes(p.Destino); t['Destino - Confirmado em'] = cf ? hj : ''; t['Destino - Confirmado por'] = cf ? (u || '') : ''; out.push('triagem.Destino - Confirmado em', 'triagem.Destino - Confirmado por'); }
   if (mud.has('triagem.Urgência') && t['Urgência']) {
