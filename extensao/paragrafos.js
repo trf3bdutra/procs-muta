@@ -25,7 +25,7 @@ function filtrados() {
     var h = N(p.cat + ' ' + p.titulo + ' ' + p.texto);
     return window.MutaEmentario&&window.MutaEmentario.matches?window.MutaEmentario.matches(P.q,h):t.every(function (w) { return h.indexOf(w) >= 0; });
   });
-  return FT.rank(L,P.modo,function(p){return [p.cat,p.titulo,p.texto].join(' ');});
+  return FT.rank(L,P.modo,function(p){return [p.cat,p.titulo,p.texto].join(' ');},P.q);
 }
 function render() {
   if (!caixa || !aberta()) return;

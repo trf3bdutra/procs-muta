@@ -148,7 +148,7 @@ function buscar() {
   var q = $('acv-q').value.trim(), F = filtros(), d = dig(q);window.MutaFontes.atualizarPesquisa({q:q,modo:R.modo});
   var base = B.idx.filter(function (x) { return passa(x, F); });
   V.rel = false;
-  if(R.modo!=='todos'){base=window.MutaFontes.rank(base.filter(function(x){return !R.caso||dig(x.n)!==dig(R.caso.cnj);}),R.modo,function(x){return [x.e,x.tese,x.ass,x.temas,x.tc,x.mat].join(' ');});V.rel=true;}
+  if(R.modo!=='todos'){base=window.MutaFontes.rank(base.filter(function(x){return !R.caso||dig(x.n)!==dig(R.caso.cnj);}),R.modo,function(x){return [x.e,x.tese,x.ass,x.temas,x.tc,x.mat].join(' ');},q);V.rel=true;}
   if (!q) { V.qp = null;
     V.res = base; render(); return; }
   /* número de processo: casa pelos dígitos, com ou sem pontuação */
@@ -251,7 +251,7 @@ function pintarCombinados(list){
   if(!host.isConnected||!FT.estadoPesquisa().all)return;host.replaceChildren();
   var groups=[{titulo:'Modelos',tipo:'Modelo',items:D.modelos||[],tx:function(x){return [x.nome,x.assunto,x.classe,(x.secoes||[]).map(function(s){return [s.t].concat((s.ps||[]).map(function(p){return typeof p==='string'?p:p&&p.t||p&&p.texto||'';})).join('\n');}).join('\n\n')].join(' ');},body:function(x){return (x.secoes||[]).map(function(s){return [s.t].concat((s.ps||[]).map(function(p){return typeof p==='string'?p:p&&p.t||p&&p.texto||'';})).join('\n');}).join('\n\n');},name:function(x){return x.nome||x.id;}},{titulo:'Parágrafos-padrão',tipo:'Parágrafo',items:D.paragrafos||[],tx:function(x){return [x.cat,x.titulo,x.texto].join(' ');},body:function(x){return String(x.texto||'');},name:function(x){return x.titulo||x.id;}}];
   groups.forEach(function(gr){
-   var L=FT.rank(gr.items.filter(function(x){return matches(gr.tx(x));}),modo,gr.tx),group=el('details','hero-rep-group');group.open=true;
+   var L=FT.rank(gr.items.filter(function(x){return matches(gr.tx(x));}),modo,gr.tx,q),group=el('details','hero-rep-group');group.open=true;
    var head=el('summary','hero-rep-group-head',gr.titulo+' · '+n0(L.length));group.append(head);
    L.slice(0,5).forEach(function(x){var c=el('article','hero-rep-card hero-rep-'+(gr.tipo==='Modelo'?'model':'para')),body=gr.body(x),h=el('div','hero-rep-card-head'),title=el('b','',gr.name(x)),tag=el('span','hero-rep-kind',gr.tipo);h.append(title,tag);c.append(h,el('p','hero-rep-preview',body.slice(0,180)+(body.length>180?'…':'')));
     var det=el('details','hero-rep-details hero-cortex-reading');det.append(el('summary','','Ver conteúdo'),el('pre','gr-tx hero-cortex-sheet',body));c.append(det);

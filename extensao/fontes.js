@@ -61,7 +61,9 @@ function rankDetalhado(L,modo,extrair,questao){
  var nomes=F.filter(function(f){return a.hit.some(function(w){return f.ts.has(w);})||a.rr.some(function(w){return f.rs.has(w);});}).map(function(f){return f.nome;});
  return {x:a.x,i:a.i,score:score,termos:a.hit.slice(0,8),fontes:nomes,referencias:a.rr};}).sort(function(a,b){return b.score-a.score||a.i-b.i;});
 }
-function rank(L,modo,extrair){return rankDetalhado(L,modo,extrair).map(function(a){return a.x;});}
+/* Com busca digitada (q), o universo "relacionados" só ordena: os relacionados vêm primeiro e os demais achados seguem
+   abaixo (sem isso, a busca devolvia zero quando o processo não tinha contexto ou o termo não estava entre os relacionados). */
+function rank(L,modo,extrair,q){var R=rankDetalhado(L,modo,extrair).map(function(a){return a.x;});if(modo==='todos'||!String(q||'').trim())return R;var ja=new Set(R);return R.concat(L.filter(function(x){return !ja.has(x);}));}
 function scopeHTML(m){return '<div class="rep-scope"><label class="sr">Universo de pesquisa</label><select data-rep-scope aria-label="Universo de pesquisa">'+[['todos','Banco inteiro'],['proc','Relacionados ao processo'],['editor','Relacionados ao editor']].map(function(x){return '<option value="'+x[0]+'"'+(m===x[0]?' selected':'')+'>'+x[1]+'</option>';}).join('')+'</select>'+(m==='editor'?'<button type="button" class="tu-b" data-rep-read title="Ler editor do PJe" aria-label="Ler editor do PJe">↻</button>':'')+(m!=='todos'&&!contexto(m)?'<small class="muted rep-context">'+(m==='editor'?'Leia o editor do processo atual.':'Preencha o caso no prontuário.')+'</small>':'')+'</div>';}
 function lerEditor(){return window.MutaEditor?window.MutaEditor.ler():Promise.reject(new Error('Editor indisponível'));}
 
