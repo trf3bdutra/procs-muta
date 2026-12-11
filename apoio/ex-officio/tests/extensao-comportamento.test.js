@@ -45,6 +45,7 @@ async function abrir(op, sig, painel) {
   b = await pw.chromium.launch({ executablePath: CHROME, args: ['--no-sandbox'] });
   const pg = await b.newPage({ viewport: { width: 520, height: 1400 } });
   const erros = []; pg.on('pageerror', e => erros.push(e.stack || e.message));
+  await pg.addInitScript(() => { window.__abertas = []; const reg = u => { window.__abertas.push(String(u)); return null; }; window.open = reg; const t = () => { try { if (window.chrome && chrome.tabs) chrome.tabs.create = o => reg(o && o.url); } catch (e) {} }; t(); document.addEventListener('DOMContentLoaded', t); });
   await pg.addInitScript(v => { try { if (v) localStorage.setItem('hero-painel', v); else localStorage.removeItem('hero-painel'); } catch (e) {} }, painel === 'pauta' ? '' : 'v53');
   await pg.goto('http://127.0.0.1:' + srv.address().port + '/painel/painel.html');
   await pg.waitForFunction(() => window.MutaSessao && window.MutaSessao.estado().estado === 'on', null, { timeout: 15000 });
@@ -240,11 +241,9 @@ test('painel 0.82: padrão da Pauta — abas, sigilo no cartão, gravação na f
     await pg.click('#gab .hp-mais[data-hp-ver="triagem.Recurso relacionado"]');
     await pg.waitForSelector('#gab .hp-body [data-fk="triagem.Recurso relacionado"]', { timeout: 15000 });
     await pg.click('#gab [data-hp-ficha]');
-    /* 0.82.16: o botão Ficha abre o diálogo padrão da ficha do processo (padrao/ficha-dialogo.js) */
-    await pg.waitForSelector('#cmt-fx', { state: 'visible', timeout: 15000 });
+    /* 0.82.16: o botão Ficha abre o site com o diálogo padrão da ficha do processo (?ficha=<CNJ>), sem ficha por cima do painel */
+    await pg.waitForFunction(() => (window.__abertas || []).some(u => /\/\?ficha=/.test(u)), null, { timeout: 15000 });
     assert.equal(await pg.$('#gab .hp-ficha'), null);
-    await pg.click('#cmt-fx [data-fx="fechar"] >> nth=0');
-    await pg.waitForSelector('#cmt-fx', { state: 'hidden', timeout: 15000 });
     /* 0.82.4: sem aba Autos; na Triagem só o cartão do inteiro teor (sigiloso: não lê nem grava, sem botão de ler) */
     await pg.click('#gab [data-hp="tri"]');
     await pg.waitForSelector('#gab .hp-autos .hp-au-d.sg', { timeout: 15000 });
