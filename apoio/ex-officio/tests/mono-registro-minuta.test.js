@@ -48,12 +48,12 @@ test('minutante já designado não é trocado por quem registra (só o gestor de
   } finally { volta(); }
 });
 
-test('página: Monocráticas só com minuta registrada; fila de urgências virou a seção 04 do Monitoramento', () => {
+test('página: Monocráticas só com minuta registrada; fila de urgências virou a seção 01 do Monitoramento', () => {
   const h = fs.readFileSync(path.resolve(__dirname, '../index.html'), 'utf8');
   assert.match(h, /T\.filter\(function\(i\)\{return i\.mono&&!!i\.dataMinuta;\}\)/);
   assert.match(h, /<b>Registrar minuta<\/b>/);
   assert.match(h, /registroMinuta:true/);
-  assert.match(h, /CTRLT=\['metas','sobr','sens','urgencias'\]/);
+  assert.match(h, /CTRLT=\['urgencias','metas','sobr','sens'\]/);
   assert.match(h, /id="ctl-urgencias"/);
   assert.match(h, /function carregarUrgT\(/);
   assert.match(h, /if\(v==='urg'\)v='urgencias';/);

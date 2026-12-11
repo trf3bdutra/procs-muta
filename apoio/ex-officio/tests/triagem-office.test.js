@@ -50,3 +50,12 @@ test('0.81 · Monocráticas como subaba do Monitoramento, com balão; uma subaba
   assert.match(h, /<nav class="sub-ex ses-tabs" id="ses-tabs"/); assert.match(h, /function sesTabs\(/);
   assert.match(c, /html\.cog-embed \.amicus-brand,html\.cog-embed \.amicus-actions,html\.cog-embed #cog-chip/);
 });
+
+test('0.81 · subabas sob o menu e Urgências como 01 do Monitoramento', () => {
+  const h = ler('apoio/ex-officio/index.html');
+  assert.match(h, /<div class="nx-sub" id="nx-sub" hidden>/); assert.match(h, /function nxSub\(v\)/);
+  assert.match(h, /<nav class="sub-ex tri-sub" id="tri-sub"/);
+  assert.ok(h.indexOf('id="ctl-urgencias"') < h.indexOf('id="ctl-metas"'));
+  assert.match(h, /<p class="ctl-k">01 \/ Atender as urgências<\/p>/);
+  assert.match(ler('cognitio/index.html'), /html\.cog-embed #modulos \.cn-b/);
+});
