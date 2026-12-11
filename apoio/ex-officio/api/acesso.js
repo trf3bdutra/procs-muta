@@ -20,16 +20,18 @@ module.exports = async (req, res) => {
        PUT  /api/acesso?monitoramento=1 {nomes}    grava a lista      (só o gestor) */
     if (req.query && req.query.monitoramento !== undefined) {
       const u = L.quem(req); if (!u || !L.gestor(u)) return res.status(403).json({ erro: 'Só o gestor designa o Monitoramento.' });
+      /* 0.81: uma só fonte — a marca "monitora" do cadastro da equipe (Coordenação › Equipe); a lista antiga de acessos.json é migrada */
       const arq = await L.lerJson('apoio/acessos.json'), d = arq.dados || {}; d.perfis = d.perfis || {};
-      if (req.method === 'GET') {
-        const eq = await L.lerJson('apoio/equipe.json').then(o => (o.dados.registros || []).map(r => r.nome).filter(Boolean)).catch(() => []);
-        return res.status(200).json({ nomes: d.perfis.monitoramento || [], equipe: eq });
-      }
+      const eqArq = await L.lerJson('apoio/equipe.json'), eqD = eqArq.dados || {}, R = eqD.registros || [], nz = s => L.norm(s);
+      const marcados = () => Array.from(new Set(R.filter(r => r.monitora === true).map(r => r.nome).concat(d.perfis.monitoramento || [])));
+      if (req.method === 'GET') return res.status(200).json({ nomes: marcados(), equipe: R.map(r => r.nome).filter(Boolean) });
       if (req.method !== 'PUT') return res.status(405).json({ erro: 'método não aceito' });
-      const nomes = Array.from(new Set(((req.body || {}).nomes || []).map(n => String(n || '').trim().slice(0, 40)).filter(Boolean))).slice(0, 40);
-      d.perfis.monitoramento = nomes; d.atualizadoEm = new Date().toISOString();
-      await L.gravarJson('apoio/acessos.json', d, arq.sha, 'Monitoramento da HERO (' + u + '): ' + (nomes.join(', ') || 'só o gestor'));
-      return res.status(200).json({ ok: true, nomes });
+      const nomes = Array.from(new Set(((req.body || {}).nomes || []).map(n => String(n || '').trim().slice(0, 40)).filter(Boolean))).slice(0, 40), quer = new Set(nomes.map(nz));
+      R.forEach(r => { const on = [r.nome].concat(r.aliases || []).some(n => quer.has(nz(n))); if (on) r.monitora = true; else delete r.monitora; });
+      eqD.atualizadoEm = new Date().toISOString();
+      await L.gravarJson('apoio/equipe.json', eqD, eqArq.sha, 'Monitoramento da HERO (' + u + '): ' + (nomes.join(', ') || 'só o gestor'));
+      if ((d.perfis.monitoramento || []).length) { d.perfis.monitoramento = []; d.atualizadoEm = eqD.atualizadoEm; await L.gravarJson('apoio/acessos.json', d, arq.sha, 'Monitoramento da HERO: lista migrada para o cadastro da equipe').catch(() => {}); }
+      return res.status(200).json({ ok: true, nomes: R.filter(r => r.monitora === true).map(r => r.nome) });
     }
     if (req.query && req.query.triagemLink !== undefined) {
       const u = L.quem(req); if (!u || !L.gestor(u)) return res.status(403).json({ erro: 'Só o gestor vê o link da Triagem.' });

@@ -2051,7 +2051,7 @@ html[data-theme=dark] .pc-s.inc{background:#2a1c1f;border-color:#6b3a36}html[dat
     ausenciaPoe: function (nome, de, ate) { var m = membro(nome), d = /^\d{4}-\d{2}-\d{2}$/; ate = ate || de; if (!m || !d.test(de || '') || !d.test(ate) || ate < de) return false;
       m.aus = m.aus || []; if (!m.aus.some(function (a) { return a.de === de && a.ate === ate; })) m.aus.push({ de: de, ate: ate }); HIST = null; salvar(); return true; },
     ausenciaTira: function (nome, i) { var m = membro(nome); if (!m || !m.aus || !m.aus[i]) return false; m.aus.splice(i, 1); HIST = null; salvar(); return true; },
-    equipeDefinir: function (nome, campo, valor) { var m = membro(nome); if (!m || ['minuta', 'correcao', 'auto', 'minutaEventual', 'indisp'].indexOf(campo) < 0) return false;
+    equipeDefinir: function (nome, campo, valor) { var m = membro(nome); if (!m || ['minuta', 'correcao', 'auto', 'minutaEventual', 'indisp', 'heroSimples', 'monitora'].indexOf(campo) < 0) return false;
       if (campo === 'indisp') { if (valor) { m.indisp = true; m.indispEm = hoje(); } else { delete m.indisp; delete m.indispEm; } } else m[campo] = !!valor; HIST = null; salvar(); return true; },
     /* situação de hoje: indisponível à mão, ausência lançada (aprovada) cobrindo hoje, ou disponível; e a próxima ausência */
     situacao: function (nome) { var m = membro(nome); if (!m) return null; var hj = hoje(), A = (m.aus || []).filter(function (a) { return a && a.de; }),

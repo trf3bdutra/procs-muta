@@ -100,3 +100,18 @@ test('0.81 · Autos na Triagem da versão simples e leitura que só grava o que 
   const v = juntarAutos(null, env, '5000001-11.2024.4.03.6000'), n = juntarAutos(v, env, '5000001-11.2024.4.03.6000');
   ['texto', 'lista', 'docs'].forEach(k => assert.equal(n[k], v[k], 'a mesma leitura não muda ' + k));
 });
+
+test('0.81 · perfis pelo cadastro da equipe (Coordenação › Equipe)', () => {
+  const lib = ler('apoio/ex-officio/api/_lib.js');
+  assert.match(lib, /monitoramento: tem\(P\.monitoramento\) \|\| !!\(reg && reg\.monitora === true\)/);
+  assert.match(lib, /versaoSimples: tem\(P\.versaoSimples\) \|\| !!\(reg && reg\.heroSimples === true\)/);
+  assert.match(lib, /papel: reg \? \(reg\.papel === 'assessoria' \? 'Assessoria' : 'Equipe'\)/);
+  assert.match(lib, /\/\^desembargador\/i\.test\(String\(reg\.cargo/);
+  assert.match(ler('caput/assets/js/regras-gerais.js'), /\['heroSimples', 'HERO simples'/);
+  assert.match(ler('caput/assets/js/regras-gerais.js'), /\['monitora', 'monitora'/);
+  assert.match(ler('caput/motor/assets/js/21-sessoes-equipe.js'), /'heroSimples', 'monitora'\]\.indexOf\(campo\)/);
+  assert.match(ler('apoio/ex-officio/api/acesso.js'), /r\.monitora = true/);
+  const on = o => Object.assign({ estado: 'on', usuario: 'X' }, o);
+  assert.equal(perfilCom(on({ papel: 'Assessoria' })).P.rotulo(), 'Assessoria');
+  assert.equal(perfilCom(on({ papel: 'Equipe' })).P.rotulo(), 'Equipe');
+});

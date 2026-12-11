@@ -95,8 +95,11 @@ async function acessos(usuario) {
   const nomes = new Set([u].concat(reg ? [reg.nome].concat(reg.aliases || []).map(norm) : []));
   const tem = lista => (lista || []).some(n => n === '*' || nomes.has(norm(n)));
   const P = ACC.a.perfis || { avancado: ACC.a.compendioAvancado, editor: ACC.a.editor };
-  const desembargador = tem(P.desembargador), editor = desembargador || tem(P.editor), avancado = editor || tem(P.avancado);
-  return { perfil: desembargador ? 'desembargador' : editor ? 'editor' : avancado ? 'avancado' : 'equipe', avancado, editor, desembargador, assessoria: !!(reg && reg.papel === 'assessoria'), monitoramento: tem(P.monitoramento), versaoSimples: tem(P.versaoSimples) };
+  /* 0.81 · perfis da HERO pelo cadastro da equipe (apoio/equipe.json, o da Coordenação › Equipe): papel Assessoria/Equipe,
+     cargo Desembargador, "corrige", e as marcas heroSimples (versão simples) e monitora (Monitoramento); as listas antigas de acessos.json ainda valem */
+  const desembargador = tem(P.desembargador) || !!(reg && /^desembargador/i.test(String(reg.cargo || ''))), editor = desembargador || tem(P.editor), avancado = editor || tem(P.avancado);
+  return { perfil: desembargador ? 'desembargador' : editor ? 'editor' : avancado ? 'avancado' : 'equipe', avancado, editor, desembargador, assessoria: !!(reg && reg.papel === 'assessoria'), monitoramento: tem(P.monitoramento) || !!(reg && reg.monitora === true), versaoSimples: tem(P.versaoSimples) || !!(reg && reg.heroSimples === true),
+    papel: reg ? (reg.papel === 'assessoria' ? 'Assessoria' : 'Equipe') : '', cargo: reg ? String(reg.cargo || '') : '', corrige: !!(reg && (reg.correcao != null ? reg.correcao : reg.papel === 'assessoria')), minuta: !!(reg && (reg.minuta != null ? reg.minuta : reg.papel === 'equipe')) };
 }
 /* arquivos grandes (mais de 1 MB) vêm pelo blob. O texto fica guardado nesta instância do servidor e só é baixado
    de novo quando o arquivo muda no GitHub (a conferência do sha é uma consulta leve). */

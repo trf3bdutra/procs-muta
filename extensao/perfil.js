@@ -16,7 +16,8 @@
     if (!S || S.estado !== 'on') return '';
     if (S.gestor) return 'desenvolvedor';
     if (S.desembargador || S.perfil === 'desembargador') return 'desembargador';
-    if (S.assessoria || S.perfil === 'assessoria' || S.perfil === 'assessor') return 'assessor';
+    /* 0.81: o papel vem do cadastro da equipe (Coordenação › Equipe): Assessoria ou Equipe */
+    if (S.assessoria || S.papel === 'Assessoria' || S.perfil === 'assessoria' || S.perfil === 'assessor') return 'assessor';
     return 'servidor';
   }
   function verComo() { try { var v = localStorage.getItem('hero-ver-como') || ''; return NIVEIS.indexOf(v) >= 0 ? v : ''; } catch (e) { return ''; } }
@@ -57,6 +58,9 @@
     nivel: nivel, real: real,
     monitor: monitor,
     simples: simples,
+    /* rótulo igual ao da Coordenação › Equipe */
+    rotulo: function () { return { desenvolvedor: 'Desenvolvedor', desembargador: 'Desembargador', assessor: 'Assessoria', servidor: 'Equipe' }[nivel()] || ''; },
+    corrige: function () { var S = window.MutaSessao && MutaSessao.estado ? MutaSessao.estado() : null; return !!(S && S.corrige); },
     verComo: function (v) { try { if (v && NIVEIS.indexOf(v) >= 0) localStorage.setItem('hero-ver-como', v); else localStorage.removeItem('hero-ver-como'); } catch (e) {} aplicar(); }
   };
   if (window.MutaSessao && MutaSessao.ouvir) MutaSessao.ouvir(aplicar);
