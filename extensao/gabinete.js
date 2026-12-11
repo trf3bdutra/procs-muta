@@ -1984,7 +1984,8 @@ var ultimoContextoConformidade=null;
 function hpAtivo(){try{return localStorage.getItem('hero-painel')!=='v53';}catch(e){return true;}}
 /* 0.82.2: Triagem reúne caso e admissibilidade; Produção é o julgamento; o Gerador fica no Corretor (hpCorretor) */
 /* 0.82.4: sem a aba Autos — o inteiro teor é lido e gravado sozinho; na Triagem fica só o cartão com a situação (hpAutosCard) */
-var HP_ABAS=[['aco','Acompanhamento'],['tri','Triagem'],['pro','Produção']],HP_PARTES={tri:['enc','caso','adm'],pro:['jul']};
+/* 0.82.14: Caso é a 2ª aba, separada da Triagem — caracterização, processo e origem, recursos e os precedentes relacionados com a consulta ao Compendium */
+var HP_ABAS=[['aco','Acompanhamento'],['caso','Caso'],['tri','Triagem'],['pro','Produção']],HP_PARTES={tri:['enc','adm'],pro:['jul']};
 function hpTipo(){var t=N(S(V('triagem','Tipo de Julgamento'))||S(V('triagem','Padrão - Espécie')));
   return /embargos de declar/.test(t)?'ed':/agravo interno/.test(t)?'agint':/retrata/.test(t)?'jr':/agravo de instrumento/.test(t)?'ai':/remessa/.test(t)?'rn':'';}
 function hpRemessa(){return hpTipo()==='rn'||/remessa/i.test(classeAutuacao()||'')||!!S(V('triagem','Reexame - Cabimento'));}
@@ -2135,7 +2136,8 @@ function hpCorpo(aba){
     NS++;h+='<section class="hp-sec"><h3><em>'+NS+'</em>'+esc(s[0])+todas+'</h3><div class="gr">'+c+'</div>'+bt+'</section>';if(aba==='tri'&&s[0]==='Encaminhamento')h+=hpAutosCard();});}finally{HP_CHIP=0;}
   /* os controles de monitoramento (urgência, meta, sobrestamento, caso sensível) ficam na página Monitoramento do Ex Officio e na ficha */
   /* 0.82.12: as notas sobre o caso ficam no rodapé recolhível do cartão do cabeçalho; as solicitações entram pelas sinalizações */
-  if(aba==='aco')h+=hpPrec(++NS);
+  /* 0.82.14: precedentes relacionados na 4ª aba, com a consulta ao Compendium, como no painel da Pauta */
+  if(aba==='caso')h+=hpPrec(++NS)+hpPrecComp();
   return h||'<div class="empty">Nada a mostrar nesta aba.</div>';}
 /* 0.82.5 · etapas em duas fases. Até o destino (colegiado ou monocrática): Autos · Análise · Destino. Destinado, a triagem vira um passo feito
    (com o destino) e seguem as etapas do destino — Minuta · Correção · Liberação, ou Minuta · Revisão · Envio · Assinatura —, de onde o processo parou.
@@ -2149,7 +2151,8 @@ function hpEtapas(){var E=etapas(),dest=S(V('producao','Destino')),conf=S(V('tri
       {r:'Destino',ic:'et',ok:false,sub:temDest?dest:'',on:{'triagem.Destino - Confirmado em':1,'triagem.Destino - Confirmado por':'U'},precisa:!temDest}];
     /* a leitura dos autos é automática e não trava a análise: a etapa atual é a primeira não feita que se marca à mão */
     var n=L.findIndex(function(x){return !x.ok&&!x.fixo;});if(n<0)n=L.length;return {fase:'tri',L:L,n:n,mono:E.mono};}
-  var M=E.L.map(function(x,i){return i?x:{r:'Triagem',ic:'tri',ok:true,fixo:true,dt:conf,sub:E.mono?'Monocrática':'Colegiado',t:'Triado · destino '+(E.mono?'monocrática':'colegiado')};});
+  /* 0.82.14: destinado, o passo da triagem sai (o destino já aparece no cabeçalho das etapas) */
+  var M=E.L.slice(1);
   var k=0;M.forEach(function(x,i){if(x.ok)k=i+1;});return {fase:E.mono?'mono':'ses',L:M,n:k,mono:E.mono};}
 function hpMarcarEtapa(i){var E=hpEtapas(),x=E.L[i];if(!x||x.fixo)return;
   if(x.precisa&&i===E.n){G.hp='aco';G.aba='Processo';render();return;}
@@ -2171,10 +2174,13 @@ try{G.hpNotasAb=localStorage.getItem('hero-notas-ab')==='1';}catch(x){}
 /* 0.82.13 · precedentes relacionados (Ementário do Compendium), como no fim do Acompanhamento do painel da Pauta, com busca mais fina (precedentes.js) */
 function hpPrec(num){var P=window.MutaPrecedentes;if(!P||!P.html)return '';var k=casoPrec(),x=P.html(k),m=x.match(/<div id="prec-x"[\s\S]*<\/div>(?=<\/section>$)/),n=P.qtd?P.qtd(k):null;
   return '<section class="hp-sec hp-prec" id="hp-prec"><h3><em>'+num+'</em>Precedentes relacionados'+(n!=null?'<i class="hp-st'+(n?' on':'')+'">'+(n||'nenhum')+'</i>':'')+'</h3>'+(m?m[0]:'')+'</section>';}
+/* consulta ao Compendium, como o botão do painel da Pauta: o Ementário com o assunto do caso e o Repertório */
+function hpPrecComp(){var q=S(V('triagem','Assunto detalhado'))||assuntoCNJ(),B=SITE+'/amicus/compendium/';
+  return '<div class="hp-comp"><a class="btn solid sm" href="'+esc(B+(q?'#v=ement&q='+encodeURIComponent(q):'#v=ement'))+'" target="_blank" rel="noopener">Consultar no Compendium ↗</a><small>Ementário, modelos e parágrafos do gabinete</small></div>';}
 function hpPrecQtd(){var P=window.MutaPrecedentes;if(!P||!P.qtd)return null;try{return P.qtd(casoPrec());}catch(e){return null;}}
 document.addEventListener('muta:prec',function(){if(hpAtivo()&&caixa&&caixa.querySelector('.hp'))render();});
 function hpCabeca(){
-  var E=hpEtapas(),FASE=E.fase==='tri'?['Para triagem','Em análise','Para destinar']:E.mono?['Triado','Para minuta','Para revisão','Para envio','Para assinatura','Assinada']:['Triado','Para minuta','Para correção','Para liberação','Liberado'];
+  var E=hpEtapas(),FASE=E.fase==='tri'?['Para triagem','Em análise','Para destinar']:E.mono?['Para minuta','Para revisão','Para envio','Para assinatura','Assinada']:['Para minuta','Para correção','Para liberação','Liberado'];
   var classe=fonteVal({fonte:['classe_judicial','Classe']}),abrev=(pjeDoProcesso()?window.MutaPje.classe():'')||S(classe).split(/\s*[\/(-]/)[0];
   var AL=window.MutaAutos&&window.MutaAutos.estado().itens?window.MutaAutos.alertas().filter(function(a){return a.nivel==='al';}):[];
   var nSin=hpSnAbertas(),nAl=AL.length+nSin;
@@ -2411,7 +2417,7 @@ caixa.addEventListener('click', function (e) {
   if (b.dataset.ntX != null) { var Ln = notasL(); Ln.splice(Number(b.dataset.ntX), 1); marcar('origem.Observações', Ln.join('\n')); agendar(500); render(); return; }
   if (b.dataset.ch) { var cv = S(V.apply(null, [b.dataset.ch.slice(0, b.dataset.ch.indexOf('.')), b.dataset.ch.slice(b.dataset.ch.indexOf('.') + 1)])); marcar(b.dataset.ch, cv === b.dataset.v ? '' : b.dataset.v); agendar(500); render(); return; }
   if (b.dataset.rt != null) { if (window.MutaRoteiro && window.MutaRoteiro.clique(b, gRot())) render(); return; }
-  if (b.hasAttribute('data-hp-prec')) { G.hp = 'aco'; G.aba = 'Processo'; render(); var pr = $('hp-prec'); if (pr) pr.scrollIntoView({ block: 'start', behavior: 'smooth' }); return; }
+  if (b.hasAttribute('data-hp-prec')) { G.hp = 'caso'; G.aba = 'Processo'; render(); var pr = $('hp-prec'); if (pr) pr.scrollIntoView({ block: 'start', behavior: 'smooth' }); return; }
   if (b.hasAttribute('data-hp-so-x')) { marcar('pauta.Sustentação oral', ''); agendar(500); render(); return; }
   if (b.dataset.hpEd) { G.hpEd = G.hpEd || {}; G.hpEd[b.dataset.hpEd] = !G.hpEd[b.dataset.hpEd]; if (!G.hpEd[b.dataset.hpEd]) agendar(300); render(); if (G.hpEd[b.dataset.hpEd]) { var te = Array.prototype.find.call(document.querySelectorAll('#gab .hp-cs [data-fk]'), function (x) { return x.dataset.fk === b.dataset.hpEd; }); if (te) te.focus(); } return; }
   if (b.dataset.hpVer) { G.hpVer = G.hpVer || {}; G.hpVer[b.dataset.hpVer] = 1; render(); return; }
