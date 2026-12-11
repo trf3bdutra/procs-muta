@@ -27,7 +27,8 @@ function apiFalsa(op, sig) {
     return {};
   };
 }
-async function abrir(op, sig) {
+/* painel: 'v53' (padrão destes casos) liga o layout anterior; 'pauta' usa o padrão do painel da Pauta (0.82) */
+async function abrir(op, sig, painel) {
   const saida = fs.mkdtempSync(path.join(os.tmpdir(), 'hero-comp-'));
   execFileSync('python3', [path.join(ROOT, 'scripts/extensao/previa.py'), '--saida', saida]);
   const responder = apiFalsa(op, sig);
@@ -44,11 +45,12 @@ async function abrir(op, sig) {
   b = await pw.chromium.launch({ executablePath: CHROME, args: ['--no-sandbox'] });
   const pg = await b.newPage({ viewport: { width: 520, height: 1400 } });
   const erros = []; pg.on('pageerror', e => erros.push(e.stack || e.message));
+  await pg.addInitScript(v => { try { if (v) localStorage.setItem('hero-painel', v); else localStorage.removeItem('hero-painel'); } catch (e) {} }, painel === 'pauta' ? '' : 'v53');
   await pg.goto('http://127.0.0.1:' + srv.address().port + '/painel/painel.html');
   await pg.waitForFunction(() => window.MutaSessao && window.MutaSessao.estado().estado === 'on', null, { timeout: 15000 });
   /* o "PJe" informa o processo aberto, como o conteudo-pje.js faria */
   await pg.evaluate(cnj => { var reg = { numero: cnj, classe: 'ApCiv', tarefa: '[Sessão] Aguardando a sessão', ctx: '', ed: false, lib: '' }; window.chrome.storage.session.set({ 'aba:1': reg }); }, CNJ);
-  await pg.waitForSelector('.pm-pills', { timeout: 15000 });
+  await pg.waitForSelector(painel === 'pauta' ? '#gab .hp' : '.pm-pills', { timeout: 15000 });
   return { pg, erros, fim };
   } catch (e) { await fim(); throw e; }
 }
@@ -203,5 +205,34 @@ test('conformidade 0.78: cinco blocos, nota única, sem interruptor nem prontuá
     assert.equal(await pg.evaluate(() => window.__trocas[0][0].novo), 'recurso');
     await pg.screenshot({ path: process.env.HERO_SHOT || path.join(os.tmpdir(), 'hero-conformidade.png'), fullPage: false });
     assert.deepEqual(erros, []);
+  } finally { await P.fim(); }
+});
+
+/* 0.82 · prontuário no padrão do painel da Pauta: cabeçalho com etapas e pessoas, abas Acompanhamento · Caso · Admissibilidade · Julgamento · Autos · Gerador,
+   campos gravados direto na ficha e a ficha completa por cima do painel */
+test('painel 0.82: padrão da Pauta — abas, sigilo no cartão, gravação na ficha e botão Ficha', { skip: pular, timeout: 90000 }, async () => {
+  const P = await abrir({ processo: CNJ, origem: {}, triagem: { 'Tipo de Julgamento': 'Apelação' }, producao: {}, pauta: {}, controles: {} }, { sigilo: 'Segredo de Justiça', liberado: false, porque: '' }, 'pauta');
+  try {
+    const { pg } = P;
+    assert.deepEqual(await pg.$$eval('#gab .hp-tabs [data-hp]', L => L.map(x => x.dataset.hp)), ['aco', 'caso', 'adm', 'jul', 'autos', 'ger']);
+    assert.ok(await pg.$('#gab .hp-steps .hp-e[data-et]'), 'etapas clicáveis no cabeçalho');
+    await pg.waitForFunction(() => /Segredo de Justiça/.test((document.querySelector('#gab .hp-card') || {}).textContent || ''), null, { timeout: 15000 });
+    assert.equal(await pg.evaluate(() => window.MutaSigilo.bloqueado()), true);
+    await pg.click('#gab [data-hp="adm"]');
+    const adv = '#gab .hp-body [data-fk="triagem.Representação - Advogado"]';
+    await pg.waitForSelector(adv, { timeout: 15000 });
+    assert.ok(await pg.$('#gab .hp-body [data-fk="triagem.Preparo - ID comprovante"]'), 'comprovante do preparo na ficha');
+    await pg.fill(adv, 'Advogada X'); await pg.dispatchEvent(adv, 'change');
+    await pg.waitForFunction(() => window.MutaGabinete.V('triagem', 'Representação - Advogado') === 'Advogada X', null, { timeout: 5000 });
+    await pg.click('#gab [data-hp="caso"]');
+    await pg.waitForSelector('#gab .hp-body [data-fk="triagem.Recurso relacionado"]', { timeout: 15000 });
+    await pg.click('#gab [data-hp-ficha]');
+    await pg.waitForSelector('#gab .hp-ficha .hp-fb', { timeout: 15000 });
+    await pg.click('#gab [data-hp-ficha-x]');
+    await pg.waitForSelector('#gab .hp-ficha', { state: 'detached', timeout: 15000 });
+    await pg.click('#gab [data-hp="autos"]');
+    await pg.waitForSelector('#gab .hp-body[data-hp-aba="autos"]', { timeout: 15000 });
+    assert.equal(await pg.evaluate(() => window.MutaSigilo.bloqueado()), true);
+    assert.deepEqual(P.erros, []);
   } finally { await P.fim(); }
 });

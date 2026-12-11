@@ -1457,6 +1457,14 @@
        "apelido": "assunto_detalhado"
       },
       {
+       "rotulo": "Recurso relacionado",
+       "chave": "Recurso relacionado",
+       "tipo": "texto",
+       "secao": "triagem",
+       "regra": "outro recurso do mesmo caso julgado em conjunto ou já julgado (ex.: Apelação relacionada nº …); vem do painel da Pauta",
+       "apelido": "recurso_relacionado"
+      },
+      {
        "rotulo": "Outros assuntos",
        "chave": "Outros assuntos",
        "tipo": "texto-longo",
@@ -2716,6 +2724,27 @@
        "apelido": "procuracao_id"
       },
       {
+       "rotulo": "Advogado(a) do recorrente",
+       "chave": "Representação - Advogado",
+       "tipo": "texto",
+       "secao": "triagem",
+       "apelido": "representacao_advogado"
+      },
+      {
+       "rotulo": "OAB",
+       "chave": "Representação - OAB",
+       "tipo": "texto",
+       "secao": "triagem",
+       "apelido": "representacao_oab"
+      },
+      {
+       "rotulo": "ID do substabelecimento",
+       "chave": "Representação - Substabelecimento",
+       "tipo": "texto",
+       "secao": "triagem",
+       "apelido": "substabelecimento_id"
+      },
+      {
        "rotulo": "Observação do impedimento",
        "chave": "Observação do Impedimento",
        "tipo": "texto",
@@ -2983,6 +3012,24 @@
        "secao": "triagem",
        "tipo": "texto-longo",
        "apelido": "reexame_fundamento"
+      },
+      {
+       "rotulo": "Hipótese da remessa (art. 496)",
+       "chave": "Reexame - Hipótese",
+       "tipo": "lista",
+       "secao": "triagem",
+       "opcoes": [
+        "Contra ente público",
+        "Embargos à execução fiscal"
+       ],
+       "apelido": "reexame_hipotese"
+      },
+      {
+       "rotulo": "Proveito econômico (remessa)",
+       "chave": "Reexame - Proveito econômico",
+       "tipo": "texto",
+       "secao": "triagem",
+       "apelido": "reexame_proveito"
       },
       {
        "chave": "AgInt - Impugnação específica",
@@ -3257,6 +3304,45 @@
        "tipo": "texto-longo",
        "secao": "triagem",
        "apelido": "ed_ponto"
+      }
+     ]
+    },
+    {
+     "grupo": "Agravo de instrumento",
+     "quando": {
+      "campo": "triagem.Tipo de Julgamento",
+      "valor": "Agravo de instrumento",
+      "operador": "contem_tipo"
+     },
+     "campos": [
+      {
+       "rotulo": "Hipótese de cabimento (art. 1.015)",
+       "chave": "AI - Hipótese",
+       "tipo": "lista",
+       "secao": "triagem",
+       "opcoes": [
+        "Tutela provisória",
+        "Mérito do processo",
+        "Exibição de documento",
+        "Intervenção de terceiros",
+        "Execução / cumprimento",
+        "Tema 988 · urgência",
+        "Outra"
+       ],
+       "apelido": "ai_hipotese"
+      },
+      {
+       "rotulo": "Efeito suspensivo / tutela recursal",
+       "chave": "AI - Efeito suspensivo",
+       "tipo": "lista",
+       "secao": "triagem",
+       "opcoes": [
+        "Não requerido",
+        "Deferido",
+        "Indeferido",
+        "Pendente de análise"
+       ],
+       "apelido": "ai_efeito"
       }
      ]
     },

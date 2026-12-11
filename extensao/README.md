@@ -5,6 +5,14 @@ Nome desde a 0.19.3 (antes: Muta). Os identificadores internos (`window.Muta*`, 
 Extensão do Chrome/Edge (Manifest V3) que abre o **Muta** num painel lateral, ao lado dos autos e das tarefas do PJe 2º grau do TRF-3.
 Base: o HTML independente *muta-independente-prontuario-completo* (Prontuário + Acervo).
 
+## O que muda na 0.82 · prontuário no padrão do painel da Pauta
+O painel lateral passa a seguir o painel do processo da Pauta do Ex Officio (`gabinete.js › hpRender`; estilo no bloco 0.82 do fim de `hero-design.css`):
+- cabeçalho com a fase, o item e a sessão, o cartão do processo (número, classe, alertas, assunto, tipo de julgamento e partes), as etapas Minuta · Correção · Liberação (toque marca hoje) e quem minuta e quem corrige;
+- abas Acompanhamento (encaminhamento, solicitações, sinalizações e notas) · Caso · Admissibilidade · Julgamento (na monocrática, "Ato e decisão") · Autos · Gerador, cada uma com a contagem do que está preenchido;
+- todos os campos são da ficha (`campoRot`) e gravam nela; o que o painel da Pauta guardava só no cartão — recurso relacionado, tutela, DPU, IDs do comprovante e da guia, valor recolhido, outro requisito, advogado, OAB, procuração, substabelecimento, ED, agravo interno, retratação, agravo de instrumento e remessa necessária, comentário ao corretor — passou a morar na ficha (`_ficha.js › CART_FICHA`), e a Pauta e a HERO leem o mesmo dado;
+- botão **Ficha** no cabeçalho abre a ficha completa por cima do painel.
+O desenho anterior (faces Resumo · Encaminhamento · Autuação · Caso e os roteiros) volta com `localStorage.setItem('hero-painel','v53')`. Ficam só no painel da Pauta: papéis das partes, análise guiada, alíquota da calculadora do preparo e especificação das peças.
+
 ## O que muda na 0.80.3 · Cortex desativado
 O Cortex (correção e comparação de minutas em /amicus/cortex/) saiu do sistema em 11/12/2026, a pedido do gestor. Na extensão:
 - sai a aba Lote (`lote.js`) e a fonte "Cortex" do Comparar, que já estavam fora da navegação desde a 0.45;
