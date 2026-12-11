@@ -78,7 +78,7 @@
 });
 </script><!-- voc:fim -->
 <script>/* 0.82 · o Ex Officio mora na raiz do site: aberto por /office/ ou /exofficio/ (sem parâmetros), o endereço vira /#… sem recarregar */
-try{if(/^\/(?:office|exofficio)\/?(?:index\.html)?$/.test(location.pathname)&&!location.search&&window.top===window)history.replaceState(null,'','/'+location.hash);}catch(e){}</script>
+try{if(/^\/(?:office|exofficio)\/?(?:index\.html)?$/.test(location.pathname)&&!location.search&&window.top===window)history.replaceState(null,'','/'+(/^#(?:inicio|mural)$/.test(location.hash)?'':location.hash));}catch(e){}</script>
 <script>/^\/cmt(\/|$)/.test(location.pathname)&&document.querySelectorAll('link[data-cmt-rel]').forEach(function(l){l.href=l.getAttribute('data-cmt-rel')})</script>
 <!-- /favicon:cmt -->
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -5683,7 +5683,7 @@ function vista(v, documentosProntos){if(v==='controles'||v==='monitoramento')v='
   nxSub(v);
   nxRotulo(v);var hdr=document.querySelector('#app header.nx');if(hdr)hdr.classList.toggle('navcmt',v==='cmt');
   ctlMarca(alvo);
-  try{history.replaceState(null,'','#'+(v==='ctrl'?(alvo||'monitoramento'):v==='pauta'?(S.ses?'controle:'+S.ses:'controle'):v));}catch(e){}if(v==='inicio'&&(!P.dados||!P.dados.entregas||Date.now()-(P.atualizado||0)>30000))painel();
+  try{history.replaceState(null,'',v==='inicio'?location.pathname+location.search:'#'+(v==='ctrl'?(alvo||'monitoramento'):v==='pauta'?(S.ses?'controle:'+S.ses:'controle'):v));}catch(e){}if(v==='inicio'&&(!P.dados||!P.dados.entregas||Date.now()-(P.atualizado||0)>30000))painel();
   if(alvo&&!CTL_PROPRIA[alvo])setTimeout(function(){var h=$('#ctl-'+alvo);if(h)h.scrollIntoView({behavior:'smooth',block:'start'});},S.fonte==='ctrl'?60:400);else if(alvo)window.scrollTo(0,0);}
 /* 0.82 · Urgências e Metas do CNJ são páginas próprias, subabas do Monitoramento (#urgencias, #metas); o Monitoramento especial fica com Sobrestados e Casos sensíveis */
 var CTL_PROPRIA={urgencias:['02 / Monitoramento · Urgências','Urgências <em>a apreciar.</em>'],metas:['02 / Monitoramento · Metas do CNJ','Metas <em>do CNJ.</em>']};

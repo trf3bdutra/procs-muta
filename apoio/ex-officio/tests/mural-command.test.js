@@ -76,3 +76,8 @@ test('Mural: a caixa de ausências não se perde quando a agenda se redesenha',(
  assert.match(script,/function ausBox\(\)\{return AU\|\|\(AU=document\.getElementById\('aus-box'\)\);\}/);
  assert.match(script,/au=ausBox\(\);/);assert.match(script,/LA=a;if\(!a\)ausVolta\(\);/);
 });
+
+test('Mural: endereço limpo na raiz (gabinete-cmt.com, sem #inicio)',()=>{
+ assert.match(html,/history\.replaceState\(null,'',v==='inicio'\?location\.pathname\+location\.search:'#'\+/);
+ assert.match(html,/history\.replaceState\(null,'','\/'\+\(\/\^#\(\?:inicio\|mural\)\$\/\.test\(location\.hash\)\?'':location\.hash\)\)/);
+});

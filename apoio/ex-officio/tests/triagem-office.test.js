@@ -187,7 +187,7 @@ test('0.82 · Ex Officio na raiz do site (sem /office nos endereços); /office/ 
   const h = ler('apoio/ex-officio/index.html'), wf = ler('.github/workflows/vercel-caput.yml');
   assert.match(wf, /cp apoio\/ex-officio\/index\.html site\/public\/index\.html/);
   assert.ok(!wf.includes('{"source":"/","destination":"/monitor/index.html"'));
-  assert.match(h, /history\.replaceState\(null,'','\/'\+location\.hash\)/);
+  assert.match(h, /history\.replaceState\(null,'','\/'\+\(\/\^#\(\?:inicio\|mural\)\$\/\.test\(location\.hash\)\?'':location\.hash\)\)/);
   assert.ok(!/'\/office\/#/.test(ler('cognitio/index.html')) && !/'\/office\/#/.test(ler('caput/triagem/index.html')));
 });
 
