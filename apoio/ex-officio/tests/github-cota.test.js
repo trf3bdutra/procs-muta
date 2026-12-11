@@ -74,3 +74,18 @@ test('cota do app e cota pessoal são separadas', async () => {
     assert.equal(chamadas.length, 2);
   } finally { global.fetch = orig; }
 });
+
+test('GitHub App: a chave colada numa linha só, com \\n, entre aspas ou em base64 é aceita', async () => {
+  const crypto = require('crypto'), { privateKey } = crypto.generateKeyPairSync('rsa', { modulusLength: 2048 });
+  const pem = privateKey.export({ type: 'pkcs1', format: 'pem' });
+  const formas = [pem, pem.replace(/\n/g, ' '), pem.replace(/\n/g, '\\n'), '"' + pem.trim() + '"', pem.replace(/\n/g, '\r\n'), Buffer.from(pem).toString('base64')];
+  const orig = global.fetch;
+  try {
+    for (const f of formas) {
+      process.env.GH_APP_ID = '1'; process.env.GH_APP_KEY = f; process.env.GH_APP_INSTALL = '9';
+      const L = carregar();
+      global.fetch = async () => resp(201, { token: 'ghs_ok', expires_at: new Date(Date.now() + 3600e3).toISOString() });
+      assert.equal(await L.token(), 'ghs_ok', JSON.stringify(f.slice(0, 40)));
+    }
+  } finally { global.fetch = orig; delete process.env.GH_APP_ID; delete process.env.GH_APP_KEY; delete process.env.GH_APP_INSTALL; }
+});

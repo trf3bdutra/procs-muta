@@ -100,7 +100,16 @@ async function ghFetch(url, init = {}) {
    O token do app vale 1 hora: é pedido com um JWT assinado pela chave do app e guardado até 5 minutos antes de vencer.
    Pedir o token não gasta a cota de ninguém. Se o app falhar (chave errada, app sem acesso), usa GH_TOKEN e tenta o app de novo em 1 minuto. */
 let APP = { tok: '', ate: 0, voo: null, falha: 0 };
-function chaveApp() { const k = String(process.env.GH_APP_KEY || '').trim(); return /BEGIN/.test(k) ? k.replace(/\\n/g, '\n') : Buffer.from(k, 'base64').toString('utf8'); }
+/* chave do app: aceita o .pem colado de qualquer jeito (com quebras de linha reais, com \n, numa linha só com espaços,
+   entre aspas, com \r) ou o .pem inteiro em base64; remonta o PEM com linhas de 64 caracteres */
+function chaveApp() {
+  let k = String(process.env.GH_APP_KEY || '').trim().replace(/^["']+|["']+$/g, '').replace(/\\r/g, '').replace(/\\n/g, '\n');
+  if (!/-----BEGIN/.test(k)) k = Buffer.from(k.replace(/\s+/g, ''), 'base64').toString('utf8');
+  const m = /-----BEGIN ([A-Z ]+)-----([\s\S]*?)-----END \1-----/.exec(k);
+  if (!m) throw new Error('GH_APP_KEY não parece uma chave .pem (falta a linha -----BEGIN … PRIVATE KEY-----)');
+  const corpo = m[2].replace(/[^A-Za-z0-9+/=]/g, '');
+  return crypto.createPrivateKey('-----BEGIN ' + m[1] + '-----\n' + corpo.replace(/(.{64})/g, '$1\n').replace(/\n$/, '') + '\n-----END ' + m[1] + '-----\n');
+}
 function jwtApp() {
   const t = Math.floor(Date.now() / 1000), b = o => Buffer.from(JSON.stringify(o)).toString('base64url');
   const corpo = b({ alg: 'RS256', typ: 'JWT' }) + '.' + b({ iat: t - 60, exp: t + 540, iss: String(process.env.GH_APP_ID).trim() });
