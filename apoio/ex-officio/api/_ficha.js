@@ -240,7 +240,9 @@ const CART_FICHA = {
   'jr.ed': ['triagem', 'Retratação - ED'], 'jr.questao': ['triagem', 'Retratação - Síntese'],
   'ai.hip': ['triagem', 'AI - Hipótese'], 'ai.efeito': ['triagem', 'AI - Efeito suspensivo'],
   'rem.hip': ['triagem', 'Reexame - Hipótese'], 'rem.proveito': ['triagem', 'Reexame - Proveito econômico'],
-  'jul.coment': ['producao', 'Rev - Nota de atenção']
+  'jul.coment': ['producao', 'Rev - Nota de atenção'],
+  /* 0.82: síntese processual nas Notas sobre o caso do painel */
+  sinteseProc: ['triagem', 'Síntese Processual']
 };
 /* ID e data da decisão impugnada: ED, agravo interno e retratação usam o mesmo par da ficha, e o agravo de instrumento usa o da decisão
    do 1º grau. O cartão pode guardar blocos de outras espécies, então vale o bloco da espécie do julgamento (ou o primeiro preenchido). */

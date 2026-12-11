@@ -24,7 +24,8 @@ test('Ex Officio: campo "Assunto detalhado" e rótulo "Tipo de caso" no prontuá
   const h = ler('apoio/ex-officio/index.html');
   assert.ok(h.includes('["p:assuntoDet", "Assunto detalhado", "texto"], ["p:subassuntos", "Tipo de caso", "texto"]'));
   assert.ok(h.includes("f('Assunto detalhado',inp('assuntoDet'"));
-  assert.ok(h.includes("f('Tipo de caso',tl('subassuntos'"));
+  /* 0.82: tipo de caso e especificidades viraram o Detalhamento do caso, nas Notas sobre o caso do rodapé do cartão */
+  assert.ok(h.includes("bl('detalhamento','Detalhamento do caso'"));
   assert.ok(!/['"]Subassuntos?['"]/.test(h), 'rótulo "Subassunto(s)" ainda aparece no Ex Officio');
   assert.ok(ler('apoio/ex-officio/api/_prontuario.js').includes("'assuntoDet'"));
 });

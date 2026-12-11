@@ -1,0 +1,19 @@
+'use strict';
+/* 0.82 · painel lateral da Pauta e das Monocráticas como a HERO: abas Acompanhamento · Caso · Triagem · Produção, Notas sobre o caso no
+   rodapé do cartão (detalhamento, síntese fática, síntese processual e anotações), indicador de precedentes e a mesma busca de precedentes */
+const { test } = require('node:test'), assert = require('node:assert/strict'), fs = require('node:fs'), path = require('node:path');
+const h = fs.readFileSync(path.resolve(__dirname, '../index.html'), 'utf8');
+test('abas e rodapé das notas', () => {
+  assert.match(h, /var PRT_ABAS=\[\['Caso',[^\]]*\],\['Triagem',\/Regularidade\/\],\['Produção',\/Julgamento\/\]\];/);
+  assert.match(h, /function pm2Rod\(it\)\{/);
+  assert.match(h, /bl\('detalhamento','Detalhamento do caso'[\s\S]*bl\('sintese','Síntese fática'[\s\S]*bl\('sinteseProc','Síntese processual'[\s\S]*notasBloco\(it\)/);
+  assert.match(h, /pill\('corretor','Correção'\)\+'<\/div>'\+pm2Rod\(it\)/);
+  assert.doesNotMatch(h, /sinalizacoes\(it,c,PL,auto\)\+\n\s*notasBloco\(it\)\+/);
+  assert.doesNotMatch(h, /f\('Síntese fática',tl\('sintese'/);
+});
+test('indicador e busca de precedentes', () => {
+  assert.match(h, /class="pm-prc" data-pm-prec hidden/);
+  assert.match(h, /function precMarcas\(t\)/);
+  assert.match(h, /mot\.push\('em comum: '\+tw\.join\(', '\)\)/);
+  assert.ok(require('../api/_ficha.js').doCartao({}, { sinteseProc: 'Sentença de improcedência' }).triagem['Síntese Processual'] === 'Sentença de improcedência');
+});
