@@ -51,7 +51,8 @@
     if (pode(q)) CL.push(['del', 'Deliberações' + (nd.n ? ' ' + nd.n : ''), 'Deliberações da pauta e decisões a assinar' + (nd.u ? ', ' + nd.u + ' com urgência' : '')]);
     if (mon()) MO = MV.slice(1);
     var QV = { gab: 'o Calendário', del: 'as Deliberações', chegadas: 'as Chegadas', sens: 'os Casos sensíveis', metas: 'as Metas', sobr: 'os Sobrestados', mono: 'as Monocráticas', pautas: 'os Votos e acórdãos' };
-    var B = gr === 'cl' ? CL : gr === 'mon' ? MO : [];
+    /* 0.88.25 (pedido do gestor): uma faixa só com todas as subabas do Gabinete, como a do Repertório */
+    var B = gr ? (pode(q) ? [['gab', 'Calendário', 'Calendário do gabinete, marcos e equipe']] : []).concat(CL, MO) : [];
     var html = '';
     if (B.length) {
       var emMon = aberto('panel-mon'), qOn = emMon ? !!(window.MutaMonitor && MutaMonitor.quemAberto && MutaMonitor.quemAberto()) : !!G.quem;
@@ -60,7 +61,7 @@
     }
     ['gb-modos', 'gb-modos-m'].forEach(function (id) { var n = $(id); if (n && n.innerHTML !== html) n.innerHTML = html; });
     /* o botão do rodapé marcado é o do grupo */
-    if (gr) { var T = { cal: 'tab-gab', cl: 'tab-cl', mon: 'tab-mon' }; ['tab-gab', 'tab-cl', 'tab-mon'].forEach(function (id) { var t = $(id); if (t) { t.setAttribute('aria-selected', String(T[gr] === id)); t.tabIndex = T[gr] === id ? 0 : -1; } });
+    if (gr) { var T = { cal: 'tab-gab', cl: 'tab-gab', mon: 'tab-gab' }; ['tab-gab', 'tab-cl', 'tab-mon'].forEach(function (id) { var t = $(id); if (t) { t.setAttribute('aria-selected', String(T[gr] === id)); t.tabIndex = T[gr] === id ? 0 : -1; } });
       try { localStorage.setItem('hero-modo-gab-ult', gr); } catch (e) {}
       if (gr === 'cl') G.clUlt = v; if (gr === 'mon') G.monUlt = v; }
     else { var tc = $('tab-cl'); if (tc) tc.setAttribute('aria-selected', 'false'); }
@@ -68,8 +69,8 @@
   }
   /* número no botão Gabinete do cabeçalho: as chegadas (vermelho com urgência), para quem vê o Monitoramento */
   function badge() {
-    var g0 = $('gab-badge'); if (g0) g0.hidden = true; /* 0.87: o número das chegadas fica em Chegadas e liberações */
-    var b = $('cl-badge'); if (!b) return;
+    /* 0.88.25: o número das chegadas volta ao botão Gabinete (Chegadas e liberações saiu do rodapé) */
+    var b = $('gab-badge'); if (!b) return;
     var c = chegadas(), n = c.urg || c.n;
     b.hidden = !n; b.textContent = n ? String(n) : ''; b.classList.toggle('tu-urg', !!c.urg);
     b.title = n ? (c.urg ? c.urg + ' chegada(s) com urgência' : c.n + ' chegada(s) hoje') : '';

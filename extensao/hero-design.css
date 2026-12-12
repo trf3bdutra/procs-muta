@@ -2969,8 +2969,8 @@ html body.hero-redesign-v53 #topo-u .hero-header-utilities>#tab-dil .nav-text b 
 html body.hero-redesign-v53 #topo-u .hero-header-utilities>#tab-dil{padding:0 6px!important}
 /* 0.87 · modos Processo | Gabinete (gestao.js › modo): a chave no cabeçalho e os botões do rodapé por modo; sem o nome no botão do perfil */
 html body.hero-redesign-v53 #topo-u .hero-header-utilities>#tab-dil{margin-right:-2px}
-html body:not(.hero-modo-gab) #pv-nav-main>button:is(#tab-gab,#tab-cl,#tab-mon):not([hidden]),
-html body.hero-modo-gab #pv-nav-main>button:is(#tab-pront,#tab-min,#tab-acervo):not([hidden]){display:none!important}
+/* 0.88.25: sem modos; o rodapé é Prontuário · Produção · Repertório · Gabinete (Chegadas e liberações e Monitoramento viraram subabas) */
+html body #pv-nav-main>button:is(#tab-cl,#tab-mon){display:none!important}
 html body #pv-nav-main>#hero-modo{display:flex!important;flex-direction:column;flex:0 0 auto!important;align-self:center;width:auto!important;min-width:max-content;border:1px solid var(--ex-l,#d8d3c6);border-radius:2px;overflow:hidden;background:var(--ex-w,#fff);margin:0 4px 0 6px}
 html body #pv-nav-main>#hero-modo[hidden]{display:none!important}
 html body #pv-nav-main>#hero-modo>button{all:unset;display:block;cursor:pointer;padding:0 7px;font:600 8.5px/17px ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.1em;text-transform:uppercase;white-space:nowrap;text-align:center;color:var(--ex-m,#5b666a)}
@@ -3616,3 +3616,9 @@ html body :is(#del-app,#dil-app) .hc .hn-ok{font-size:10.5px}
 html body :is(#del-app,#dil-app) .hn2-dia{margin:6px 0 0;font:600 9px/1 var(--cmt-mono,ui-monospace,monospace);letter-spacing:.12em;text-transform:uppercase;color:var(--cmt-muted,#5b666a)}
 html body #dil-app .hc.dq-av{cursor:pointer}
 html body #dil-app .hc .dq-mv select{height:24px;max-width:120px;font:500 10.5px Inter,system-ui,sans-serif}
+/* 0.88.25 (pedido do gestor) · a faixa da Etapa igual à de Triagem | Julgamento: mesmas bordas laterais, mesma altura, o mesmo quadro do símbolo */
+html body #gab#gab .hp-cab2 .hp-card>.hp-et>.hp-eth.hp-eth-b{margin-left:-16px!important;margin-right:-16px!important;min-height:38px!important;padding-left:46px!important}
+html body #gab#gab .hp-cab2 .hp-card>.hp-et>.hp-eth.hp-eth-b>.hp-eti-b,html body #gab#gab .hp-tabs>.hp-tab2.hp-tab2-b>.hp-eti-b{position:absolute;left:0;top:0;bottom:0;width:34px!important;height:auto!important;margin:0!important;border:0!important;border-right:1px solid var(--hp-faixa-l)!important;border-radius:0!important;display:grid!important;place-items:center;background:color-mix(in srgb,var(--p53-gold,#a57829) 9%,var(--hp-faixa))!important;color:var(--p53-gold,#a57829)!important}
+html body #gab#gab .hp-tabs>.hp-tab2.hp-tab2-b{min-height:38px!important}
+html body #gab#gab .hp-dock-bar>.hp-dock-t2{min-height:38px}
+html body #gab#gab .hp-dock-bar{min-height:38px!important}

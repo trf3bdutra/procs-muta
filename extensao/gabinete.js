@@ -2267,11 +2267,12 @@ function hpMonit(num){var x=controlesProcesso(true)||'',n=(x.match(/class="ct-i 
   return '<section class="hp-sec hp-mon"><h3><em>'+num+'</em>Monitoramento'+(n?'<i class="hp-st on">'+n+' em vigor</i>':'<i class="hp-st">nenhum em vigor</i>')+'</h3>'+(sg?'<div class="hp-mon-sg">'+sg+'</div>':'')+x+'</section>';}
 /* notas sobre o caso: o mesmo registro de origem.Observações ("DD/MM/AAAA HH:MM · autor · texto") */
 /* campos de uma seção (só os da ficha; os vazios de pouco uso ficam em "+ campo"); null se nada a mostrar */
+var HP_TUDO=true;
 function hpSecPinta(s){
 var sg=[],ocultos=[],c=s[2].map(function(f){if(f==='@prazo')return hpPrazo();if(f==='@prov')return hpProv();if(f==='@sel')return hpSel();if(f==='@pre')return hpPre();
       var L=f[0]==='@row'?f[2]:[f],chave=L.map(function(x){return x[0]+'.'+x[1];}).join('|'),rot=f[0]==='@row'?f[1]:(f[2]||(campoModelo(f[0],f[1])||{}).rotulo||f[1]);
       var vis='nao',us=[];L.forEach(function(x){if(!campoModelo(x[0],x[1]))return;var v=hpCheio(x[0],x[1])?'sim':hpVis(x[0],x[1]);var u=v!=='nao'&&hpSug(x[0],x[1]);if(u){us.push(u);v='sim';}vis=v==='sim'||vis==='sim'?'sim':v==='mais'||vis==='mais'?'mais':vis;});
-      if(vis==='nao')return '';if(vis==='mais'&&!G.hpVer[chave]){ocultos.push([chave,rot]);return '';}
+      if(vis==='nao')return '';/* 0.88.25 (pedido do gestor): sem "+ Adicionar campo" — todo campo aplicável fica à vista no seu cartão ou seção */if(vis==='mais'&&!G.hpVer[chave]&&!HP_TUDO){ocultos.push([chave,rot]);return '';}
       var x;if(f[0]==='@row'){x=hpLinha(rot,L);}else if(f[3]&&f[3].ck){x='<div class="gf">'+hpCk(f)+'</div>';}else{x=campoRot(f[0],f[1],f[2]);if(!x)return '';}
       us.forEach(function(u){sg.push(u);x+=hpSugHtml(u);});
       var alto=/<textarea|<table|data-hp-tab|hp-prazo/.test(x);

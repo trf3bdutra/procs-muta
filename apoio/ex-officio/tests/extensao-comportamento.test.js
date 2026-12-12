@@ -412,31 +412,30 @@ test('Pauta abre o Controle de pauta do site; Solicitações e Sustentações no
     assert.equal(await pg.$eval('#panel-pauta', p => p.hidden), true, 'a aba Pauta não abre no painel');
     assert.equal(await pg.$('#panel-pauta #pauta-app'), null);
     await pg.waitForFunction(() => window.MutaPerfil && MutaPerfil.monitor(), null, { timeout: 10000 });
-    /* 0.87: no cabeçalho, a chave Processo | Gabinete; no rodapé, os botões do modo. Gabinete: Calendário · Chegadas e liberações · Monitoramento */
-    await pg.waitForSelector('#pv-nav-main #hero-modo', { state: 'visible', timeout: 15000 });
+    /* 0.88.25: sem a chave Processo | Gabinete; no rodapé, Prontuário · Produção · Repertório · Gabinete; as subabas do Gabinete numa faixa só */
+    assert.equal(await pg.$('#pv-nav-main #hero-modo:not([hidden])'), null, 'sem a chave Processo | Gabinete');
     assert.equal(await pg.$('#tu-gestao #tab-gab, #tu-gestao #tab-mon'), null, 'Gabinete e Monitoramento saíram do cabeçalho');
     assert.ok(await pg.$('#tu-main .hero-header-utilities #tab-dil'), 'Diligências no cabeçalho, junto do sino');
-    const rodape = () => pg.$$eval('.layout>aside>.nav>#pv-nav-main>button', L => L.filter(b => getComputedStyle(b).display !== 'none').map(b => b.querySelector('.nav-text b').childNodes[0].textContent.trim()));
-    assert.deepEqual(await rodape(), ['Prontuário', 'Produção', 'Repertório']);
+    const rodape = () => pg.$$eval('.layout>aside>.nav>#pv-nav-main>button', L => L.filter(b => !b.hidden && getComputedStyle(b).display !== 'none').map(b => b.querySelector('.nav-text b').childNodes[0].textContent.trim()));
+    assert.deepEqual(await rodape(), ['Prontuário', 'Produção', 'Repertório', 'Gabinete']);
     /* o balão da bolinha do PJe fecha ao clicar fora */
     await pg.evaluate(() => { const d = document.querySelector('#topo-u .hero-pje-details'); if (d) d.open = true; });
     if (await pg.$('#topo-u .hero-pje-details[open]')) { await pg.mouse.click(5, 700); assert.equal(await pg.$('#topo-u .hero-pje-details[open]'), null, 'o balão do PJe fecha ao clicar fora'); }
-    await pg.click('#hero-modo [data-hero-modo="gab"]');
-    await pg.waitForFunction(() => document.body.classList.contains('hero-modo-gab') && !document.getElementById('panel-gab').hidden && !!document.querySelector('#gbn-app .gbn-cal'), null, { timeout: 15000 });
-    assert.deepEqual(await rodape(), ['Calendário', 'Chegadas e liberações', 'Monitoramento']);
+    await pg.click('#tab-gab');
+    await pg.waitForFunction(() => !document.getElementById('panel-gab').hidden && !!document.querySelector('#gbn-app .gbn-cal'), null, { timeout: 15000 });
+    assert.deepEqual(await rodape(), ['Prontuário', 'Produção', 'Repertório', 'Gabinete'], 'o rodapé não muda');
     assert.equal(await pg.$eval('#tab-gab', e => e.getAttribute('aria-selected')), 'true');
-    await pg.click('#tab-cl');
+    const faixa = () => pg.$$eval('#hero-area-header-tabs button:not(.hero-sub-ic)', L => L.map(b => b.textContent.replace(/\s+\d+$/, '')));
+    assert.deepEqual(await faixa(), ['Calendário', 'Chegadas', 'Deliberações', 'Sensíveis', 'Metas', 'Sobrestados', 'Monocráticas', 'Votos e acórdãos']);
+    await pg.click('#hero-area-header-tabs [data-gb="chegadas"]');
     await pg.waitForFunction(() => !document.getElementById('panel-mon').hidden && /Tarefas de chegada/.test(document.getElementById('mon-app').textContent), null, { timeout: 15000 });
-    assert.equal(await pg.$eval('#tab-cl', e => e.getAttribute('aria-selected')), 'true', 'Chegadas e liberações fica marcado');
-    assert.deepEqual(await pg.$$eval('#hero-area-header-tabs button:not(.hero-sub-ic)', L => L.map(b => b.textContent.replace(/\s+\d+$/, ''))), ['Chegadas', 'Deliberações']);
+    assert.equal(await pg.$eval('#tab-gab', e => e.getAttribute('aria-selected')), 'true', 'o Gabinete fica marcado');
     await pg.click('#hero-area-header-tabs [data-gb="del"]');
     await pg.waitForFunction(() => !document.getElementById('panel-gab').hidden && !!document.querySelector('#gbn-app .gbn-dec'), null, { timeout: 15000 });
     assert.deepEqual(await pg.$$eval('#gbn-app .gbn-dh', L => L.map(h => h.textContent)), ['Pauta', 'Decisões']);
-    assert.equal(await pg.$eval('#tab-cl', e => e.getAttribute('aria-selected')), 'true', 'Deliberações também é Chegadas e liberações');
-    await pg.click('#tab-mon');
+    await pg.click('#hero-area-header-tabs [data-gb="sens"]');
     await pg.waitForFunction(() => !document.getElementById('panel-mon').hidden && document.getElementById('panel-mon').dataset.mon === 'sens', null, { timeout: 15000 });
-    assert.equal(await pg.$eval('#tab-mon', e => e.getAttribute('aria-selected')), 'true', 'o Monitoramento fica marcado');
-    assert.deepEqual(await pg.$$eval('#hero-area-header-tabs button:not(.hero-sub-ic)', L => L.map(b => b.textContent.replace(/\s+\d+$/, ''))), ['Sensíveis', 'Metas', 'Sobrestados', 'Monocráticas', 'Votos e acórdãos']);
+    assert.deepEqual(await faixa(), ['Calendário', 'Chegadas', 'Deliberações', 'Sensíveis', 'Metas', 'Sobrestados', 'Monocráticas', 'Votos e acórdãos']);
     assert.equal(await pg.$('#mon-vistas [data-mo-v]'), null, 'as abas Chegadas | Pautas saíram do painel');
     await pg.click('#hero-area-header-tabs [data-gb="metas"]');
     await pg.waitForFunction(() => document.getElementById('panel-mon').dataset.mon === 'metas' && !document.getElementById('mon-lista').hidden && /Metas do CNJ/.test(document.getElementById('mon-lista').textContent), null, { timeout: 15000 });
@@ -489,8 +488,8 @@ test('Gabinete com calendário, marcos e equipe; Notificações por recorte como
   const P = await abrir({ processo: CNJ, origem: {}, triagem: {}, producao: {}, pauta: {}, controles: {} }, { sigilo: '', liberado: true, porque: '' }, undefined, extra);
   try {
     const { pg } = P;
-    await pg.waitForSelector('#hero-modo [data-hero-modo="gab"]', { state: 'visible', timeout: 15000 });
-    await pg.click('#hero-modo [data-hero-modo="gab"]');
+    await pg.waitForSelector('#tab-gab', { state: 'visible', timeout: 15000 });
+    await pg.click('#tab-gab');
     await pg.waitForSelector('#gbn-app .gbn-cal .gbn-d.hoje', { timeout: 15000 });
     assert.ok(await pg.$('#gbn-app .gbn-d.hoje .gbn-mk'), 'marco de hoje no calendário');
     assert.match(await pg.$eval('#gbn-app .gbn-tot', e => e.textContent), /3 minutas de voto no mês/);
@@ -502,11 +501,10 @@ test('Gabinete com calendário, marcos e equipe; Notificações por recorte como
     assert.equal(await pg.$('#gbn-app .gbn-eq'), null);
     assert.ok(await pg.$('#gbn-app .gbn-cal details.gbn-aus'), 'ausências no rodapé do calendário');
     assert.equal(await pg.$('#gbn-app .hn-delib'), null, 'sem Para deliberar no Gabinete');
-    await pg.click('#tab-cl');
-    if (await pg.$('#hero-area-header-tabs [data-gb="del"]')) await pg.click('#hero-area-header-tabs [data-gb="del"]');
+    await pg.click('#hero-area-header-tabs [data-gb="del"]'); /* 0.88.25: Deliberações na faixa de subabas do Gabinete */
     await pg.waitForSelector('#gbn-app .gbn-dec', { state: 'attached', timeout: 15000 });
-    assert.equal(await pg.$eval('#tab-cl', e => e.getAttribute('aria-selected')), 'true');
-    await pg.click('#tab-gab');
+    assert.equal(await pg.$eval('#tab-gab', e => e.getAttribute('aria-selected')), 'true');
+    await pg.click('#hero-area-header-tabs [data-gb="gab"]');
     await pg.waitForSelector('#gbn-app .gbn-cal', { timeout: 15000 });
     /* Notificações completas: os sete recortes do /cmt, com contagem; Sustentações agrupadas por sessão */
     await pg.evaluate(() => MutaAbas.comunicacao());

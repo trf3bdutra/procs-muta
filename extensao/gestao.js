@@ -42,7 +42,10 @@
     MODO=m;try{localStorage.setItem('hero-modo',m);}catch(e){}
     document.body.classList.toggle('hero-modo-gab',m==='gab');
     /* os botões do outro modo saem do rodapé (estilo na linha: o rodapé tem regras de exibição fortes) */
-    ['tab-pront','tab-min','tab-acervo','tab-gab','tab-cl','tab-mon'].forEach(function(id,k){var b=$(id);if(!b)return;if((k<3)===(m==='gab'))b.style.setProperty('display','none','important');else b.style.removeProperty('display');});
+    /* 0.88.25 (pedido do gestor): sem modo Gabinete no rodapé — Prontuário · Produção · Repertório · Gabinete, e as subabas do Gabinete
+       (Calendário, Chegadas, Deliberações e as do Monitoramento) numa faixa como a do Repertório (painel-gabinete.js › modos) */
+    ['tab-cl','tab-mon'].forEach(function(id){var b=$(id);if(b)b.style.setProperty('display','none','important');});
+    ['tab-pront','tab-min','tab-acervo','tab-gab'].forEach(function(id){var b=$(id);if(b)b.style.removeProperty('display');});
     var sw=$('hero-modo');if(sw)sw.querySelectorAll('[data-hero-modo]').forEach(function(b){b.setAttribute('aria-pressed',String(b.dataset.heroModo===m));});
     return m;
   }
@@ -69,12 +72,12 @@
       sw.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('[data-hero-modo]');if(b)trocarModo(b.dataset.heroModo);});}
     /* 0.87 (pedido do gestor): a chave fica no rodapé, no começo da linha dos botões */
     if(sw.parentNode!==faixa||faixa.firstChild!==sw)faixa.insertBefore(sw,faixa.firstChild);
-    sw.hidden=!gab;
+    sw.hidden=true; /* 0.88.25: a chave Processo | Gabinete saiu */
     ['tab-pauta','tab-urg'].forEach(function(id){var b=$(id);if(b&&b.parentNode!==slot)slot.appendChild(b);});
     var pa=$('tab-pauta'),lb=pa&&pa.querySelector('.nav-text b');if(pa)pa.hidden=!q.on||mon;if(lb)lb.textContent='Controle de pauta';
     if(mon){var cb=window.MutaMonitor&&MutaMonitor.cabecalho&&MutaMonitor.cabecalho();if(cb&&cb.parentNode)cb.parentNode.removeChild(cb);}
     /* botões do modo Gabinete, no rodapé */
-    var gb=$('tab-gab');if(gb){gb.title='Calendário do gabinete';gb.setAttribute('aria-label','Calendário');gb.hidden=!(q.on&&pode(q))||!!window.MUTA_WEB;}
+    var gb=$('tab-gab');if(gb){gb.title='Gabinete: calendário, chegadas, deliberações e monitoramento';gb.setAttribute('aria-label','Gabinete');gb.hidden=!gab;}
     var cl=$('tab-cl');if(cl){cl.title='Chegadas e liberações';cl.setAttribute('aria-label','Chegadas e liberações');cl.hidden=!gab;}
     var tm=$('tab-mon');if(tm){tm.classList.remove('tu-oculto');tm.hidden=!(q.on&&mon)||!!window.MUTA_WEB;tm.title='Monitoramento';tm.setAttribute('aria-label','Monitoramento');}
     var dil=$('tab-dil');if(dil){dil.title='Diligências';dil.setAttribute('aria-label','Diligências');}
