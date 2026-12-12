@@ -2694,11 +2694,18 @@ function hpAbas(){return '<div class="hp-tabs" role="tablist" aria-label="Partes
     var est=a[0]==='tri'?hpEstTri():a[0]==='pro'?hpEstJul():null;
     if(!est)return '<button type="button" role="tab" data-hp="'+a[0]+'" aria-selected="'+on+'"><span>'+nome+'</span><small>'+esc(sub||'')+'</small></button>';
     return '<button type="button" role="tab" class="hp-tab2" data-hp="'+a[0]+'" aria-selected="'+on+'" title="'+esc(est.tt)+'"><span class="hp-tab2-h"><i class="hp-eti" aria-hidden="true">'+SV(est.ic,11)+'</i><span class="hp-tab2-n">'+nome+':</span><b class="hp-tab2-e e-'+est.k+'">'+esc(est.e)+'</b></span><small>'+(est.soSub?est.sub:(est.sub?est.sub+' · ':'')+esc(sub||''))+'</small></button>';}).join('')+'</div>';}
-function hpEstTri(){var pd=snLinhas('pd').filter(function(l){return !/^✓/.test(l);}).length,at=tramiteMapa().passos.filter(function(p){return p.tipo==='ato'&&p.previo&&!p.feito;}).length,pend=/^pendente/i.test(S(V('producao','Destino - Situação'))),E=hpEtapas(),dg=S(V('producao','Destino'));
+/* 0.88.6 (pedido do gestor): embaixo da aba Triagem, o próximo ato que resolve a pendência — "instrução: despacho · intime-se…"
+   ou "apreciação: decisão interlocutória · …" —, ou o que falta ("definir o ato"); sem pendência, "sem pendência" (o destino fica na aba Julgamento) */
+function hpEstTri(){var Lp=snLinhas('pd').filter(function(l){return !/^✓/.test(l);}),pd=Lp.length,map=tramiteMapa(),atos=map.passos.filter(function(p){return p.tipo==='ato'&&p.previo&&!p.feito;}),at=atos.length,pend=/^pendente/i.test(S(V('producao','Destino - Situação'))),E=hpEtapas(),dg=S(V('producao','Destino'));
   var dest=E.mono?'Monocrática':dg==='Sessão'?'Colegiado':dg||'destino a definir',ic='<path d="M4 5h16l-6 7v6l-4 2v-8z"/>';
-  if(pd||at||pend){var t=[pd?pd+' pendência'+(pd>1?'s':''):'',at?at+' ato'+(at>1?'s':'')+' prévio'+(at>1?'s':''):'',pend&&!pd&&!at?'situação pendente':''].filter(Boolean).join(' · ');return {k:'pd',e:'Pendente',ic:ic,sub:esc(dest),tt:'Triagem pendente: '+t+' · destino: '+dest};}
-  if(E.fase==='tri'||!dg)return {k:'tr',e:'A triar',ic:ic,sub:esc(dest),tt:'Triagem em curso · destino: '+dest};
-  return {k:'ok',e:'Apto',ic:ic,sub:esc(dest),tt:'Apto para julgar · destino: '+dest};}
+  var curto=function(t){t=S(t);return t.length>60?t.slice(0,58)+'…':t;};
+  var sub;
+  if(at){var a=atos[0],tp=a.pendencia?hpPd(tramiteDescricao(a.pendencia)).t:'';sub='<i class="hp-disp-k">'+(tp==='apr'?'apreciação':'instrução')+':</i> '+esc(S(a.pronunciamento||'ato').toLowerCase()+(a.teor?' · '+curto(a.teor):''))+(at>1?' <i class="hp-disp-k">+'+(at-1)+'</i>':'');}
+  else if(pd){var tp2=hpPd(tramiteDescricao(Lp[0])).t;sub='<i class="hp-disp-k">'+(tp2==='apr'?'apreciação':'instrução')+':</i> definir o ato · '+pd+' pendência'+(pd>1?'s':'');}
+  else sub=pend?'situação pendente':'sem pendência';
+  if(pd||at||pend){var t=[pd?pd+' pendência'+(pd>1?'s':''):'',at?at+' ato'+(at>1?'s':'')+' prévio'+(at>1?'s':''):'',pend&&!pd&&!at?'situação pendente':''].filter(Boolean).join(' · ');return {k:'pd',e:'Pendente',ic:ic,sub:sub,soSub:true,tt:'Triagem pendente: '+t+' · destino: '+dest};}
+  if(E.fase==='tri'||!dg)return {k:'tr',e:'A triar',ic:ic,sub:sub,soSub:true,tt:'Triagem em curso · destino: '+dest};
+  return {k:'ok',e:'Apto',ic:ic,sub:sub,soSub:true,tt:'Apto para julgar · destino: '+dest};}
 /* 0.87.1: só valor do vocabulário (resJulg) vira etiqueta; texto livre no Resultado (ex.: teor de ato prévio) não entra na aba —
    aparece "A julgar" com o aviso, e o texto segue no campo (o botão "levar ao ato prévio" o move para o Trâmite) */
 function hpResVoc(res){var V0=window.VOC;if(!res)return '';var n=V0&&typeof V0.norm==='function'?V0.norm('resJulg',res):res;var L=V0&&typeof V0.lista==='function'?V0.lista('resJulg'):null;L=(L||[]).map(function(o){return Array.isArray(o)?o[0]:typeof o==='string'?o:(o&&o.valor)||'';});if(!L.length)L=['Provido','Parcialmente provido','Desprovido','Não conhecido','Prejudicado','Rejeitados','Acolhidos sem efeito infringente','Acolhidos com efeito infringente','Retratação exercida','Acórdão mantido','Deferido','Parcialmente deferido','Indeferido','Homologado','Extinto','Anulado','Sentença confirmada'];return L.indexOf(n)>=0?n:'';}

@@ -299,7 +299,8 @@ test('painel 0.82.5: etapas da triagem até o destino; depois, as do colegiado o
   try {
     const { pg } = P;
     assert.deepEqual(await pg.$$eval('#gab .hp-steps .hp-e b', L => L.map(x => x.textContent)), ['Minuta', 'Revisão', 'Enviada', 'Assinada']);
-    assert.match(await pg.textContent('#gab .hp-tabs [data-hp="tri"]'), /Monocrática/); /* 12/12/2026: o destino fica na aba Triagem, com o estado */
+    assert.match(await pg.textContent('#gab .hp-tabs [data-hp="pro"]'), /Monocrática/); /* 0.88.3: o destino fica na aba Julgamento */
+    assert.doesNotMatch(await pg.textContent('#gab .hp-tabs [data-hp="tri"] small'), /destino a definir/); /* 0.88.6: embaixo da Triagem, o próximo ato ou "sem pendência" */
     assert.deepEqual(await pg.$$eval('#gab .hp-pess [data-fk]', L => L.map(x => x.dataset.fk)), ['producao.SERVIDOR', 'producao.CORRETOR']);
     assert.ok(await pg.$('#gab .hp-steps .hp-e[data-hp-et="1"].at'), 'parou na revisão');
     assert.deepEqual(P.erros, []);
@@ -631,6 +632,7 @@ test('painel 0.86.5: pendências prévias e ato prévio no Encaminhamento; sele�
     await pg.selectOption('#gab .hp-pre [data-pre-tipo-set="0"]', 'inst');
     await pg.waitForFunction(() => /^\[Instrução\] Conferir o preparo/.test(window.MutaGabinete.V('triagem', 'O que falta sanar')), null, { timeout: 5000 });
     await pg.waitForSelector('#gab .hp-pre .hp-pdc.pd-inst .hp-pdc-at', { timeout: 5000 });
+    assert.match(await pg.textContent('#gab .hp-tabs [data-hp="tri"] small'), /instrução:\s*despacho · Intime-se/); /* 0.88.6: o próximo ato embaixo da aba Triagem */
     /* 0.88.6: a pendência e o seu ato integram o Trâmite (passo "pendência" ligado à sinalização, antes do ato) */
     await pg.waitForFunction(() => { const m = JSON.parse(window.MutaGabinete.V('origem', 'Mapa de próximos passos') || '{}'), P = m.passos || [], i = P.findIndex(p => p.tipo === 'pendencia' && /^\[Instrução\] Conferir o preparo/.test(p.vinculo) && p.pendTipo === 'inst'), j = P.findIndex(p => p.tipo === 'ato' && /Instrução\] Conferir o preparo/.test(p.pendencia || '')); return i >= 0 && j > i; }, null, { timeout: 5000 });
     /* 0.86.13: o teor que ficou no Resultado do Julgamento vai ao ato prévio */

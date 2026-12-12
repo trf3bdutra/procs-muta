@@ -3184,3 +3184,7 @@ html body #gab#gab .hp-dock-b .hp-dock-nt :is(textarea,input[type=text]):focus{o
 #gab .hp-dock-nt .hp-nt-caso .hp-qn{display:grid;gap:3px}
 #gab .hp-dock-nt .hp-nt-caso .hp-qn>span{font:600 9.5px/1.2 var(--ex-mono,ui-monospace,monospace);letter-spacing:.12em;text-transform:uppercase;color:var(--hp-ouro2,#967022)}
 #gab .hp-dock-nt .hp-nt-caso :is(input,textarea){width:100%;box-sizing:border-box;font:400 12px Inter,system-ui,sans-serif;color:var(--hp-tinta,#203b39)}
+/* 0.88.6 · as duas abas sempre do mesmo tamanho; a linha de baixo corta com reticências */
+#gab#gab .hp-tabs{display:grid!important;grid-template-columns:1fr 1fr}
+#gab#gab .hp-tabs>.hp-tab2{min-width:0;overflow:hidden}
+#gab#gab .hp-tab2 small{display:block;max-width:100%;box-sizing:border-box;padding:0 4px;text-align:center}
