@@ -963,7 +963,7 @@
     if (r.meta) av.push('Meta do CNJ'); if (r.sobr) av.push('Sobrestado'); if (r.sens) av.push('Caso sensível');
     (r._falta || []).forEach(function (x) { av.push('Etiqueta a incluir no PJe: ' + x.nome + (x.descricao ? ' (' + x.descricao + ')' : '')); });
     /* 0.49: avisos incluídos pela equipe (triagem.Avisos), os em aberto */
-    (r.avM || []).forEach(function (l) { av.push(String(l).replace(/\s*·\s*[^·]{2,40}\s*·\s*\d{2}\/\d{2}(?:\/\d{4})?$/, '')); });
+    (r.avM || []).forEach(function (l) { av.push(String(l).replace(/\s*·\s*[^·]{2,40}?\s*·\s*\d{2}\/\d{2}(?:\/\d{4})?(?: \d{2}:\d{2})?(?:\s*·\s*tr-[a-z0-9-]+)?(?:\s*·\s*ed\. [^·]{2,40}? \d{2}\/\d{2}\/\d{4}(?: \d{2}:\d{2})?)?$/, '')); });
     return { r: r, urg: r.urgPend ? ['Urgência não apreciada' + (r.urg ? ': ' + r.urg : '') + (r.urgDias != null ? ' · há ' + r.urgDias + ' dia(s)' : '') + (r.urgNivel ? ' · ' + r.urgNivel : '')] : [],
       av: av, ic: r.ic || [], pd: r.pend || [], nt: r.notas || [] };
   }

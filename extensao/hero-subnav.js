@@ -30,7 +30,7 @@
     if(!source){host.hidden=true;host.replaceChildren();signature='';return;}
     /* 0.86.3: o seletor ao lado de um botão (ex.: a pauta, junto de Pautas) sobe com ele; data-gb e data-urg vão ao proxy */
     var selDe=function(b){var n=b.nextElementSibling;return n&&n.tagName==='SELECT'?n:null;};
-    var key=JSON.stringify([label,bs.map(function(b){var s=selDe(b);return [b.textContent,b.getAttribute('aria-selected'),b.disabled,b.title,b.getAttribute('aria-controls'),b.dataset.urg||'',s?s.innerHTML+'|'+s.value:''];})]);
+    var key=JSON.stringify([label,bs.map(function(b){var s=selDe(b);return [b.textContent,b.getAttribute('aria-selected'),b.disabled,b.title,b.getAttribute('aria-controls'),b.dataset.urg||'',b.getAttribute('aria-pressed')||'',s?s.innerHTML+'|'+s.value:''];})]);
     if(key!==signature){
       var focus=host.contains(document.activeElement)?Number(document.activeElement.dataset.heroSubtab):-1;
       host.replaceChildren();
@@ -40,7 +40,7 @@
         if(b.hasAttribute('aria-controls'))proxy.setAttribute('aria-controls',b.getAttribute('aria-controls'));
         proxy.textContent=b.textContent;proxy.disabled=b.disabled;proxy.title=b.title;
         proxy.tabIndex=proxy.getAttribute('aria-selected')==='true'?0:-1;
-        if(b.dataset.gb)proxy.dataset.gb=b.dataset.gb;if(b.dataset.urg)proxy.dataset.urg=b.dataset.urg;
+        if(b.dataset.ic){proxy.innerHTML=b.innerHTML;proxy.className='hero-sub-ic';proxy.setAttribute('aria-label',b.title);if(b.hasAttribute('aria-pressed'))proxy.setAttribute('aria-pressed',b.getAttribute('aria-pressed'));}if(b.dataset.gb)proxy.dataset.gb=b.dataset.gb;if(b.dataset.urg)proxy.dataset.urg=b.dataset.urg;
         host.appendChild(proxy);
         var rs=selDe(b);if(rs){var cs=rs.cloneNode(true);cs.value=rs.value;cs.dataset.heroSel=String(i);cs.addEventListener('change',function(){rs.value=cs.value;rs.dispatchEvent(new Event('change',{bubbles:true}));});proxy.classList.add('hero-sub-comsel');if(proxy.getAttribute('aria-selected')==='true')cs.classList.add('on');host.appendChild(cs);}
       });

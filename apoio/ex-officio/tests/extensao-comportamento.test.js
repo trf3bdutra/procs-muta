@@ -372,7 +372,9 @@ test('Pauta abre o Controle de pauta do site; Solicitações e Sustentações no
     assert.equal(await pg.$eval('#tab-mon', e => getComputedStyle(e).display), 'none', 'o botão Monitoramento segue fora do cabeçalho');
     await pg.click('#tab-gab');
     await pg.waitForFunction(() => !document.getElementById('panel-gab').hidden && !!document.querySelector('#gbn-app .gbn-cal'), null, { timeout: 15000 });
-    assert.deepEqual(await pg.$$eval('#hero-area-header-tabs button', L => L.map(b => b.textContent.replace(/\s+\d+$/, ''))), ['Gabinete', 'Chegadas', 'Decisões', 'Pautas']); /* 0.86.3 */
+    assert.deepEqual(await pg.$$eval('#hero-area-header-tabs button:not(.hero-sub-ic)', L => L.map(b => b.textContent.replace(/\s+\d+$/, ''))), ['Gabinete', 'Chegadas', 'Decisões', 'Pautas']); /* 0.86.3 */
+    /* 0.86.6: quem vê a subaba, num ícone no fim da linha, com o título da subaba aberta */
+    assert.equal(await pg.$eval('#hero-area-header-tabs .hero-sub-ic', b => b.title), 'Quem vê o Gabinete');
     await pg.click('#hero-area-header-tabs button:nth-child(2)');
     await pg.waitForFunction(() => !document.getElementById('panel-mon').hidden && /Tarefas de chegada/.test(document.getElementById('mon-app').textContent), null, { timeout: 15000 });
     assert.equal(await pg.$eval('#tab-gab', e => e.getAttribute('aria-selected')), 'true', 'o Gabinete segue marcado nas Chegadas');
@@ -533,7 +535,7 @@ test('painel 0.84.8: Decisão da monocrática (título, pronunciamento, hipótes
   const P = await abrir({ processo: CNJ, origem: {}, triagem: { 'Tipo de Julgamento': 'Apelação', 'Status da triagem': 'Triado', 'Destino - Confirmado em': '2026-12-10', 'Hipóteses Monocrática': 'III · recurso inadmissível, prejudicado ou sem impugnação específica' }, producao: { Destino: 'Monocrática', MINUTADO: '2026-12-11', SERVIDOR: 'Renato', CORRETOR: 'Vanilda' }, pauta: {}, controles: {} }, { sigilo: '', liberado: true }, 'pauta');
   try {
     const { pg } = P, foto = n => process.env.HERO_FOTO ? pg.$('#gab .hp').then(e => e && e.screenshot({ path: path.join(process.env.HERO_FOTO, n) })) : null;
-    assert.match(await pg.textContent('#gab .hp-h932b'), /Art\. 932\s*III/);
+    assert.match(await pg.textContent('#gab .hp-h932b'), /932 · III/); /* 0.86.6: etiqueta compacta */
     await pg.click('#gab [data-hp="pro"]');
     await pg.waitForSelector('#gab .hp-dec', { timeout: 15000 });
     assert.equal(await pg.$('#gab .hp-dec .hp-dtit'), null, '0.85.8: o título do caso foi para o cabeçalho');
@@ -571,7 +573,8 @@ test('painel 0.86.5: pendências prévias e ato prévio no Encaminhamento; sele�
     await pg.waitForFunction(() => /Juntar a procuração/.test(window.MutaGabinete.V('triagem', 'O que falta sanar')), null, { timeout: 5000 });
     if (process.env.HERO_FOTO) { await pg.waitForTimeout(300); await (await pg.$('#gab .hp-body > .hp-sec')).screenshot({ path: path.join(process.env.HERO_FOTO, 'tri-enc.png') }); }
     await pg.click('#gab [data-hp="pro"]');
-    await pg.waitForSelector('#gab .hp-body[data-hp-aba="pro"] [data-fk="producao.Mono - Tipo de ato"]', { timeout: 15000 });
+    await pg.waitForSelector('#gab .hp-body[data-hp-aba="pro"] .hp-dec', { timeout: 15000 });
+    assert.equal(await pg.$('#gab .hp-body [data-fk="producao.Mono - Tipo de ato"]'), null, '0.86.6: sem Pronunciamento no Julgamento');
     assert.deepEqual(P.erros, []);
   } finally { await P.fim(); }
   P = await abrir({ processo: CNJ, origem: {}, triagem: { 'Tipo de Julgamento': 'Apelação', 'Status da triagem': 'Triado' }, producao: { Destino: 'Sessão' }, pauta: {}, controles: {} }, { sigilo: '', liberado: true }, 'pauta');

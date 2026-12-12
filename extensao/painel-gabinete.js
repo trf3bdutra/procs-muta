@@ -36,7 +36,11 @@
     if (mon()) B.push(['chegadas', 'Chegadas' + (c.n ? ' ' + c.n : ''), c.n ? c.n + (c.n === 1 ? ' chegada' : ' chegadas') + (c.urg ? ', ' + c.urg + ' com urgência' : '') : 'Chegadas nas tarefas']);
     if (pode(q)) { var nd = decN(); B.push(['dec', 'Decisões' + (nd.n ? ' ' + nd.n : ''), 'Decisões a assinar' + (nd.u ? ', ' + nd.u + ' com urgência' : '')]); }
     if (mon()) B.push(['pautas', 'Pautas' + pautaRef(), 'Deliberações, solicitações e votos das pautas']);
-    var html = B.length > 1 ? B.map(function (b) { var bt = '<button type="button" role="tab" data-gb="' + b[0] + '" aria-selected="' + (v === b[0]) + '" title="' + esc(b[2]) + '"' + ((b[0] === 'chegadas' && c.urg) || (b[0] === 'dec' && decN().u) ? ' data-urg="1"' : '') + '>' + esc(b[1]) + '</button>'; return b[0] === 'pautas' ? bt + pautaSel() : bt; }).join('') : '';
+    /* 0.86.6 (pedido do gestor): quem vê cada subaba, num ícone padrão no fim da linha das subabas, que muda com a subaba */
+    var QV = { gab: 'o Gabinete', dec: 'as Decisões', chegadas: 'as Chegadas', pautas: 'as Pautas' };
+    var qOn = (v === 'chegadas' || v === 'pautas') ? !!(window.MutaMonitor && MutaMonitor.quemAberto && MutaMonitor.quemAberto()) : !!G.quem;
+    var qb = q.gestor && B.length > 1 ? '<button type="button" role="tab" class="gb-ic" data-gb="quem" data-ic="1" aria-selected="false" aria-pressed="' + qOn + '" title="Quem vê ' + QV[v] + '">' + svg('<path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/>', 15) + '</button>' : '';
+    var html = B.length > 1 ? B.map(function (b) { var bt = '<button type="button" role="tab" data-gb="' + b[0] + '" aria-selected="' + (v === b[0]) + '" title="' + esc(b[2]) + '"' + ((b[0] === 'chegadas' && c.urg) || (b[0] === 'dec' && decN().u) ? ' data-urg="1"' : '') + '>' + esc(b[1]) + '</button>'; return b[0] === 'pautas' ? bt + pautaSel() : bt; }).join('') + qb : '';
     ['gb-modos', 'gb-modos-m'].forEach(function (id) { var n = $(id); if (n && n.innerHTML !== html) n.innerHTML = html; });
     badge();
   }
@@ -53,6 +57,7 @@
   function pautaSel() { var M = window.MutaMonitor; if (!M || !M.ativas) return ''; var A = M.ativas(), r = M.ref ? M.ref() : ''; if (!A.length) return '';
     return '<select class="gb-ref" data-gb-ref aria-label="Pauta" title="Pauta de referência">' + A.map(function (x) { return '<option value="' + esc(x.date) + '"' + (x.date === r ? ' selected' : '') + '>' + esc(ddmm(x.date)) + (x.naoPublicada ? '*' : '') + '</option>'; }).join('') + '</select>'; }
   function ir(v) {
+    if (v === 'quem') { var vv = vista(); if (vv === 'chegadas' || vv === 'pautas') { if (MutaMonitor.quem) MutaMonitor.quem(); } else { G.quem = !G.quem; pintar(); } modos(); return; }
     if (v === 'gab' || v === 'dec') { G.dec = v === 'dec'; if (window.MutaAbas) MutaAbas.ir('gab'); pintar(); modos(); return; }
     if (!mon()) return;
     if (!aberto('panel-mon') && window.MutaAbas) MutaAbas.ir('mon');
@@ -156,6 +161,8 @@
       '<a class="gbn-ac" href="' + esc(site()) + '/cmt/" target="_blank" rel="noopener" title="Abrir o Painel do Desembargador no site" aria-label="Abrir o Painel do Desembargador no site">' + svg('<path d="M14 4h6v6"/><path d="M20 4 10 14"/><path d="M19 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1h5"/>') + '</a></div>';
     if (x.erro && !j) { app.innerHTML = topo + '<p class="gbn-vz err">' + esc(x.erro) + '</p>'; return; }
     if (!j) { app.innerHTML = topo + '<p class="gbn-vz">Lendo o painel…</p>'; return; }
+    /* 0.86.6: quem vê o Gabinete e as Decisões — regra fixa (Desembargador e gestor) */
+    if (G.quem) topo += '<div class="gbn-quem"><b>Quem vê ' + (G.dec ? 'as Decisões' : 'o Gabinete') + '</b><span>Desembargador e gestor. A regra é fixa, sem designação.</span></div>';
     var S = sessoes3(j), au = (j.ausencias || []).length;
     /* 0.86.3 (pedido do gestor): Decisões (subaba): as decisões a assinar, com urgência primeiro; o Para deliberar saiu do Gabinete */
     if (G.dec) { app.innerHTML = topo + '<div class="gbn-delib gbn-dec">' + (window.MutaGestao && MutaGestao.decisoesHtml ? MutaGestao.decisoesHtml() : '') + '</div>'; return; }

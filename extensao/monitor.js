@@ -303,7 +303,8 @@
     if (!(window.MutaPerfil && MutaPerfil.monitor())) { tabs.innerHTML = ''; return; }
     var A = window.MutaRonda && MutaRonda.ativas ? MutaRonda.ativas() : [], ref = refAtual(A);
     var atalho = M.vista === 'pautas' && ref ? '<a class="mo-ref-a" href="https://www.gabinete-cmt.com/#controle:' + esc(ref) + '" target="_blank" rel="noopener" title="Abrir esta pauta no Controle de pauta do Ex Officio">Pauta de ' + esc(ddmm(ref)) + ' no Controle de pauta <svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4l-9 9"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a>' : '';
-    var quem = gestorReal() ? '<button type="button" class="lnk mo-quem-b" data-mo-q aria-expanded="' + M.quemAberto + '">Quem vê</button>' : '';
+    /* 0.86.6 (pedido do gestor): o "Quem vê" virou ícone na linha das subabas (painel-gabinete.js › modos) */
+    var quem = '';
     /* 0.86.3: o seletor da pauta foi para o botão Pautas da linha das subabas */
     var sel = false && M.vista === 'pautas' && A.length ? '<label class="mo-ref"><span>Pauta</span><select data-tu-ref aria-label="Sessão da pauta" title="Sessão da pauta">' + A.map(function (x) {
       return '<option value="' + esc(x.date) + '"' + (x.date === ref ? ' selected' : '') + (x.naoPublicada ? ' title="Pauta ainda não publicada à equipe"' : '') + '>' + esc(ddmm(x.date)) + (x.naoPublicada ? '*' : '') + '</option>'; }).join('') + '</select></label>' : '';
@@ -402,6 +403,7 @@
   }
   document.addEventListener('toggle', function (e) { if (e.target && e.target.classList && e.target.classList.contains('mo-cheg')) M.fechado = !e.target.open; }, true);
   window.MutaMonitor = { abrir: function () { carregar(); if (M.quemAberto) lerQuem(); },
+    quem: function () { if (!gestorReal()) return; M.quemAberto = !M.quemAberto; if (M.quemAberto) lerQuem(); pintarAbas(); }, quemAberto: function () { return !!M.quemAberto; },
     pautas: function () { carregar(); if (M.vista === 'pautas') { if (window.MutaRonda) MutaRonda.abrir(); if (window.MutaPauta) setTimeout(function () { MutaPauta.abrir(); }, 0); lerDuvidas(); } },
     pintar: pintar, lista: function () { return listaTodas(); },
     /* 0.86.3: a pauta de referência e a troca, para o seletor no botão Pautas (painel-gabinete.js) */
