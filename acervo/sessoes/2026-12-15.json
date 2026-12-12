@@ -3,7 +3,7 @@
  "versao": 1,
  "nome": "15/12/2026",
  "date": "2026-12-15",
- "atualizadoEm": "2026-12-12T00:45:51.717Z",
+ "atualizadoEm": "2026-12-12T00:46:14.065Z",
  "itens": [
   {
    "cnj": "5007018-67.2024.4.03.6000",
@@ -679,7 +679,8 @@
       }
      ],
      "orig": {
-      "juizo": "2ª Vara Federal de Campo Grande Rua Delegado"
+      "juizo": "2ª Vara Federal de Campo Grande Rua Delegado",
+      "valor": "R$ 232.038,34"
      },
      "mpfx": {
       "id": "392611813"
@@ -692,7 +693,7 @@
      "autos": 0
     },
     "editadoPor": "Bruno",
-    "editadoEm": "2026-12-12T00:45:51.717Z"
+    "editadoEm": "2026-12-12T00:46:14.065Z"
    }
   },
   {

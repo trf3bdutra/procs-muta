@@ -6,7 +6,7 @@
   "arquivo": "acervo/fonte.json",
   "chave": "processo"
  },
- "atualizado_em": "2026-12-12T00:45:51.311Z",
+ "atualizado_em": "2026-12-12T00:46:11.107Z",
  "registros": [
   {
    "processo": "0000011-75.2025.4.03.6000",
@@ -287755,7 +287755,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-12T00:45:51.310Z",
+    "atualizado_em": "2026-12-12T00:46:11.106Z",
     "Sentença - Data": "13/02/2026",
     "Autos - Inteiro teor": "Peça essencial sem texto",
     "Autos - Peças essenciais sem texto": "392611815 (Outras peças)",
@@ -288063,7 +288063,8 @@
       "data": "2026-08-19"
      }
     ],
-    "Origem - Juízo": "2ª Vara Federal de Campo Grande Rua Delegado"
+    "Origem - Juízo": "2ª Vara Federal de Campo Grande Rua Delegado",
+    "Origem - Valor da causa": "R$ 232.038,34"
    },
    "triagem": {
     "Urgência": "",
