@@ -2604,3 +2604,5 @@ html[data-tema=escuro] #gab .hp-body>.hp-sec>h3{color:#e6c27a!important}
 #gab #hp-aco .hp-sg-ck input{margin:2px 0 0}
 #gab #hp-aco .hp-sg-x{font-size:13px;padding:0 1px}
 #gab #hp-aco .hp-sg-sec{margin:6px 0 3px!important}
+#gab #hp-aco .hp-sg:has(>.hp-sg-ck:empty){grid-template-columns:minmax(0,1fr) auto!important}
+#gab #hp-aco .hp-sg-ck:empty{display:none!important}
