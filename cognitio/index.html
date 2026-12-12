@@ -1845,6 +1845,19 @@ html.cog-embed .lst .row:not(.hd){padding-top:3px!important;padding-bottom:3px!i
 html.cog-embed .lst .row:not(.hd) *{line-height:1.25!important}
 @media (max-width:1100px){.cog-work-title.cog-work-title-faixa{flex-wrap:wrap}.cog-funil,.cog-spf{flex-wrap:wrap}}
 </style>
+<style id="cog-padrao-paginas">
+/* 11/12/2026: Seleção prévia e Fila monocrática no mesmo padrão da Triagem */
+.tri-cx-c[hidden]{display:none!important}
+.cog-funil-i{cursor:default}
+.cog-funil-i:hover{background:none}
+.cog-funil-b b small{font-size:11px;opacity:.6;font-weight:400}
+.tri-lado .cog-mono-filters{display:flex!important;flex-direction:column;align-items:stretch;gap:6px;border:0!important;background:none!important;padding:8px 0!important;margin:0!important}
+.tri-lado .cog-mono-filters label{display:flex;flex-direction:column;align-items:stretch;gap:3px;min-width:0!important;font-size:11px;white-space:normal}
+.tri-lado .cog-mono-filters select{width:100%;min-width:0}
+.cog-mono-group-filter small{display:none}
+html.cog-embed .cog-mono-workspace .cog-list-header-main{display:flex!important;flex-wrap:nowrap!important;align-items:center;gap:12px}
+html.cog-embed .cog-mono-workspace .cog-list-header-main>.cog-lotbar{flex:1 1 0;min-width:0;margin:0;padding:0;border:0;background:none}
+</style>
 </head>
 <body>
 <header id="top">
@@ -3951,6 +3964,7 @@ const COG_MONO_FX=[
  ['lotepje','Lote PJe · 34',o=>o.monoLote?(/^sim/i.test(String(o.monoLote.conferido||''))?'No lote · conferido':'No lote · a conferir'):'Fora do lote'],
  ['tarefa','Tarefa no PJe',o=>o.tarefa||'Sem tarefa na ficha'],
 ];
+function cogMonoFiltrosHtml(){if(COG!=='mono'||!COG_MONO_LOTE)return '';return '<div class="cog-lotbar cog-lot-groups cog-mono-filters" aria-label="Filtros da mesa monocrática"><label>Grau de certeza <select data-cog-mono-cert><option value="">Todos os níveis</option><option value="ALTA"'+(LS.get('cog_mono_cert','')==='ALTA'?' selected':'')+'>Alta</option><option value="MEDIA"'+(LS.get('cog_mono_cert','')==='MEDIA'?' selected':'')+'>Média</option><option value="BAIXA"'+(LS.get('cog_mono_cert','')==='BAIXA'?' selected':'')+'>Baixa</option><option value="SEM"'+(LS.get('cog_mono_cert','')==='SEM'?' selected':'')+'>Não classificada</option></select></label><label>Situação da minuta <select data-cog-mono-minuta><option value="">Todas as situações</option><option value="COM"'+(LS.get('cog_mono_minuta','')==='COM'?' selected':'')+'>No acervo</option><option value="PJE"'+(LS.get('cog_mono_minuta','')==='PJE'?' selected':'')+'>No PJe</option><option value="SEM"'+(LS.get('cog_mono_minuta','')==='SEM'?' selected':'')+'>Sem indicação</option></select></label><label>Aptidão indicada <select data-cog-mono-pronto><option value="">Todas</option><option value="SIM"'+(LS.get('cog_mono_pronto','')==='SIM'?' selected':'')+'>Sim</option><option value="NAO"'+(LS.get('cog_mono_pronto','')==='NAO'?' selected':'')+'>Não / não informada</option></select></label><label>Inclusão no PJe <select data-cog-mono-pje><option value="">Todas</option><option value="SIM"'+(LS.get('cog_mono_pje','')==='SIM'?' selected':'')+'>Incluída</option><option value="CONFERIR"'+(LS.get('cog_mono_pje','')==='CONFERIR'?' selected':'')+'>Conferir no PJe</option><option value="NAO"'+(LS.get('cog_mono_pje','')==='NAO'?' selected':'')+'>Não incluída</option></select></label>'+cogMonoFiltrosExtrasHtml()+'</div>';}
 function cogMonoFiltrosExtras(L){
  for(const [k,,fn] of COG_MONO_FX){const v=LS.get('cog_mono_f_'+k,'');if(v)L=L.filter(o=>fn(o)===v);}
  return L;
@@ -4047,7 +4061,7 @@ function cogLoteBar(){
   const group=(key,nome,count)=>'<option value="'+esc(key)+'"'+(COG_GRUPO===key?' selected':'')+'>'+esc(nome)+' · '+nf(count)+'</option>';
   groups='<div class="cog-lotbar cog-lot-groups"><label>'+ (cogSerie(COG_LOTE)?'Grupos da série':'Grupos do lote')+' <select data-cog-grupo><option value="">Todos os grupos · '+nf(I.length)+'</option>'+G.map(g=>group(g.id,g.rotulo,I.filter(it=>(it.grupo||'__')===g.id).length)).join('')+group('__','Sem grupo',I.filter(it=>!it.grupo).length)+'</select></label><small>'+nf(G.length)+' grupos · '+nf(I.length)+' processos na coleção</small></div>';
  }
- const monoFilters=isMono?'<div class="cog-lotbar cog-lot-groups cog-mono-filters" aria-label="Filtros da mesa monocrática"><label>Grau de certeza <select data-cog-mono-cert><option value="">Todos os níveis</option><option value="ALTA"'+(LS.get('cog_mono_cert','')==='ALTA'?' selected':'')+'>Alta</option><option value="MEDIA"'+(LS.get('cog_mono_cert','')==='MEDIA'?' selected':'')+'>Média</option><option value="BAIXA"'+(LS.get('cog_mono_cert','')==='BAIXA'?' selected':'')+'>Baixa</option><option value="SEM"'+(LS.get('cog_mono_cert','')==='SEM'?' selected':'')+'>Não classificada</option></select></label><label>Situação da minuta <select data-cog-mono-minuta><option value="">Todas as situações</option><option value="COM"'+(LS.get('cog_mono_minuta','')==='COM'?' selected':'')+'>No acervo</option><option value="PJE"'+(LS.get('cog_mono_minuta','')==='PJE'?' selected':'')+'>No PJe</option><option value="SEM"'+(LS.get('cog_mono_minuta','')==='SEM'?' selected':'')+'>Sem indicação</option></select></label><label>Aptidão indicada <select data-cog-mono-pronto><option value="">Todas</option><option value="SIM"'+(LS.get('cog_mono_pronto','')==='SIM'?' selected':'')+'>Sim</option><option value="NAO"'+(LS.get('cog_mono_pronto','')==='NAO'?' selected':'')+'>Não / não informada</option></select></label><label>Inclusão no PJe <select data-cog-mono-pje><option value="">Todas</option><option value="SIM"'+(LS.get('cog_mono_pje','')==='SIM'?' selected':'')+'>Incluída</option><option value="CONFERIR"'+(LS.get('cog_mono_pje','')==='CONFERIR'?' selected':'')+'>Conferir no PJe</option><option value="NAO"'+(LS.get('cog_mono_pje','')==='NAO'?' selected':'')+'>Não incluída</option></select></label>'+cogMonoFiltrosExtrasHtml()+'</div>':'';
+ const monoFilters='';/* 11/12/2026: os filtros da Fila monocrática ficam na coluna de filtros (cogMonoFiltrosHtml em cogDestinoSidebar) */
  return source+groups+monoFilters;
 }
 D.addEventListener('change',e=>{if(e.target.matches('[data-cog-lote-select]')){COG_GRUPO='';cogLoteAbrir(e.target.value);}if(e.target.matches('[data-cog-grupo]')){if(COG==='mono')COG_MONO_GRUPO=e.target.value;else COG_GRUPO=e.target.value;SEL.clear();refazTriEm();pintaRodape();}if(e.target.matches('[data-cog-mono-cert]')){LS.set('cog_mono_cert',e.target.value);SEL.clear();refazTriEm();pintaRodape();}if(e.target.matches('[data-cog-mono-minuta]')){LS.set('cog_mono_minuta',e.target.value);SEL.clear();refazTriEm();pintaRodape();}if(e.target.matches('[data-cog-mono-pronto]')){LS.set('cog_mono_pronto',e.target.value);SEL.clear();refazTriEm();pintaRodape();}if(e.target.matches('[data-cog-mono-pje]')){LS.set('cog_mono_pje',e.target.value);SEL.clear();refazTriEm();pintaRodape();}},true);
@@ -4887,8 +4901,8 @@ document.addEventListener('click', (e) => { const t = e.target.closest && e.targ
 function cogDestinoSidebar(){
  const opt=(v,t,on)=>'<option value="'+esc(v)+'"'+(on?' selected':'')+'>'+esc(t)+'</option>',P=COG==='selecao'?cogSelecaoData():[],mono=COG==='mono';
  const status=(v,t)=>'<button type="button" data-cog-status="'+v+'" role="tab" aria-selected="'+(COG_STATUS===v)+'">'+t+'<small>'+nf(cogRecorte('mono',v,ALL||[]).length)+'</small></button>';
- if(mono)return '<div class="at-abas" role="tablist">'+status('ativos','Ativos')+status('concluidos','Assinados')+'</div>';
- return '<div class="tri-cx-c"><label class="tri-sel"><span>Sessões e banco de reserva</span><select data-cog-sessao-filtro>'+opt('','Todas · '+nf(P.length),!COG_SES_FILTRO)+opt('reserva','Banco de reserva · '+nf(P.filter(x=>x.sess==='reserva').length),COG_SES_FILTRO==='reserva')+sessoesPrevia().map(ss=>opt(ss.data,'Sessão de '+nomeSes(ss)+' · '+nf(P.filter(x=>x.sess===ss.data).length),COG_SES_FILTRO===ss.data)).join('')+'</select></label></div>';
+ if(mono)return '<div class="at-abas" role="tablist">'+status('ativos','Ativos')+status('concluidos','Assinados')+'</div>'+cogMonoFiltrosHtml();
+ return '<div class="tri-cx-c" hidden><label class="tri-sel"><span>Sessões e banco de reserva</span><select data-cog-sessao-filtro>'+opt('','Todas · '+nf(P.length),!COG_SES_FILTRO)+opt('reserva','Banco de reserva · '+nf(P.filter(x=>x.sess==='reserva').length),COG_SES_FILTRO==='reserva')+sessoesPrevia().map(ss=>opt(ss.data,'Sessão de '+nomeSes(ss)+' · '+nf(P.filter(x=>x.sess===ss.data).length),COG_SES_FILTRO===ss.data)).join('')+'</select></label></div>';
 }
 D.addEventListener('click',e=>{if(e.target.closest?.('[data-cog-mono-refresh]')){e.preventDefault();cogMonoLoteCarregar(true);}},true);
 D.addEventListener('visibilitychange',()=>{if(!D.hidden&&COG==='mono'&&COG_MONO_LOTE&&!COG_MONO_LOTE_LOADING&&!COG_MONO_SYNC_LOADING&&!PEND.size&&!SEL.size)cogMonoFichaAtualizar(true);});
@@ -5038,6 +5052,16 @@ D.addEventListener('keydown',e=>{if(e.key!=='Escape'||D.querySelector('dialog[op
 function cogWorkspaceMetric(label,value,detail){
  return '<article class="cog-work-metric" title="'+esc(detail)+'"><span>'+esc(label)+'</span><b>'+nf(value)+'</b><small>'+esc(detail)+'</small></article>';
 }
+/* Fila monocrática: a conferência da planilha (aptidão, reconferência, PJe e inteiro teor) como segundo grupo de números da linha do título, no padrão do funil da Triagem */
+function cogMonoConferencia(ready,revalidar,incluidosPje,conferirPje,extraidos,total){
+ const x=(cor,rot,v,dica)=>'<span class="cog-funil-b cog-funil-i" style="color:'+cor+'" title="'+esc(dica)+'"><span>'+rot+'</span><b>'+v+'</b></span>';
+ return '<div class="cog-funil" role="group" aria-label="Conferência da fila" title="A indicação de aptidão não substitui a conferência individual dos autos.">'+
+  x('#235a55','Aptidão indicada',nf(ready),'Aptidão indicada na planilha')+
+  x('#805b18','Reconferir autos',nf(revalidar),'Reconferência atual pendente')+
+  x('#3f6f94','Incluído no PJe',nf(incluidosPje),'Incluído no PJe')+
+  x('#8a2f22','Conferir no PJe',nf(conferirPje),'Conferir no PJe')+
+  x('#5c6b67','Inteiro teor',nf(extraidos)+'<small>/'+nf(total)+'</small>','Inteiro teor integralmente comprovado')+'</div>';
+}
 function cogWorkspaceMetrics(k,base,task,visiveis){
  if(k==='mono'){
   if(!COG_MONO_LOTE)return '';
@@ -5052,7 +5076,7 @@ function cogWorkspaceMetrics(k,base,task,visiveis){
    cogWorkspaceMetric('Minuta no acervo',com,'identificada na planilha')+
    cogWorkspaceMetric('Minuta no PJe',pje,'registrada na planilha')+
    cogWorkspaceMetric('Sem indicação de minuta',sem,'conferir na ficha do processo')+
-   '</section><p class="cog-work-metrics-note">Aptidão indicada na planilha: <b>'+nf(ready)+'</b> · Reconferência atual pendente: <b>'+nf(revalidar)+'</b> · Incluído no PJe: <b>'+nf(incluidosPje)+'</b> · Conferir no PJe: <b>'+nf(conferirPje)+'</b> · Inteiro teor integralmente comprovado: <b>'+nf(extraidos)+'/'+nf(A.length)+'</b>. A indicação de aptidão não substitui a conferência individual dos autos.</p>';
+   '</section>'+cogMonoConferencia(ready,revalidar,incluidosPje,conferirPje,extraidos,A.length);
  }
  if(k==='selecao'){
   const L=visiveis||[],ids=new Set(L.map(o=>o.d)),S=cogSelecaoData().filter(x=>ids.has(x.o.d));

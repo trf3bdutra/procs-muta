@@ -2436,14 +2436,15 @@ html[data-theme=dark] #urg.urg-col .pc.ux{background:#132835!important;border-co
 <style id="tri-pill-css">
 /* Triagem (11/12/2026, a pedido do gestor): ferramentas da Triagem numa pílula do cabeçalho, à esquerda de Notificações; a Triagem ocupa a largura toda */
 #v-tri{max-width:none}
-#app header.nx .tri-pill{display:flex;align-items:center;gap:1px;height:30px;padding:0 4px;margin-right:8px;border-radius:999px;background:color-mix(in srgb,var(--eg,#235a55) 8%,transparent);border:1px solid color-mix(in srgb,var(--eg,#235a55) 18%,transparent);position:relative}
+#app header.nx .tri-pill{display:flex;align-items:center;gap:0;height:26px;padding:0 2px;margin-right:6px;border-radius:999px;background:color-mix(in srgb,var(--eg,#235a55) 8%,transparent);border:1px solid color-mix(in srgb,var(--eg,#235a55) 18%,transparent);position:relative}
 #app header.nx .tri-pill[hidden]{display:none}
-#app header.nx .tri-pill .tp-b{display:inline-flex;align-items:center;justify-content:center;width:28px;height:26px;border:0;border-radius:999px;background:transparent;color:var(--ei,#203b39);cursor:pointer;padding:0}
+#app header.nx .tri-pill .tp-b{display:inline-flex;align-items:center;justify-content:center;width:24px;height:22px;border:0;border-radius:999px;background:transparent;color:var(--ei,#203b39);cursor:pointer;padding:0}
 #app header.nx .tri-pill .tp-b:hover,#app header.nx .tri-pill .tp-g:hover{background:color-mix(in srgb,var(--eg,#235a55) 16%,transparent)}
-#app header.nx .tri-pill .tp-b svg{width:15px;height:15px}
-#app header.nx .tri-pill .tp-sep{width:1px;height:16px;background:color-mix(in srgb,var(--eg,#235a55) 26%,transparent);margin:0 5px}
+#app header.nx .tri-pill .tp-b svg{width:14px;height:14px}
+#app header.nx .tri-pill .tp-sep{width:1px;height:14px;background:color-mix(in srgb,var(--eg,#235a55) 26%,transparent);margin:0 3px}
 #app header.nx .tri-pill .tp-t{font-family:var(--emono,monospace);font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--ei,#203b39);white-space:nowrap;padding:0 6px;border:0;background:none}
-#app header.nx .tri-pill .tp-g{cursor:pointer;border-radius:999px;height:26px;display:inline-flex;align-items:center;gap:5px}
+#app header.nx .tri-pill .tp-g{cursor:pointer;border-radius:999px;height:22px;width:22px;padding:0!important;display:inline-flex;align-items:center;justify-content:center}
+#app header.nx .tri-pill .tp-g span,#app header.nx .tri-pill [data-tp=acervo]{display:none!important}
 #app header.nx .tri-pill .tp-g i{width:7px;height:7px;border-radius:50%;background:#3c9a6a;display:inline-block}
 #app header.nx .tri-pill .tp-g.pend i{background:#c08a2a}
 #app header.nx .tri-pill .tp-g.err i{background:#b3402e}
@@ -2456,7 +2457,7 @@ html[data-theme=dark] #urg.urg-col .pc.ux{background:#132835!important;border-co
 #app header.nx .tri-pill .tp-menu button:hover{background:color-mix(in srgb,var(--eg,#235a55) 12%,transparent)}
 #app header.nx .tri-pill .tp-menu button[aria-pressed=true]{background:var(--eg,#235a55);color:var(--ep,#fff)}
 @media (min-width:761px){#app header.nx nav.tabs{flex-wrap:nowrap!important}}
-@media (max-width:1480px){#app header.nx .tri-pill .tp-t:not(.tp-g),#app header.nx .tri-pill .tp-g span{display:none}#app header.nx .tri-pill .tp-g{padding:0 8px}}
+
 </style>
 </head>
 <body>
@@ -5756,7 +5757,7 @@ var triPilula=(function(){var D=document,P=null;
  function sync(){var p=monta();if(!p)return;var R=raiz();p.hidden=!R;if(!R)return;
   var ac=R.querySelector('#st-acervo'),at=p.querySelector('[data-tp=acervo]');at.textContent=ac?ac.textContent.trim():'';at.title=ac?(ac.title||''):'';at.hidden=!ac;
   var g=R.querySelector('#st-grava'),gb=p.querySelector('[data-tp=grava]');gb.hidden=!g;
-  if(g){gb.querySelector('span').textContent=g.textContent.trim();gb.title=g.title||'';gb.setAttribute('aria-label',g.title||g.textContent.trim());gb.className='tp-t tp-g'+(g.classList.contains('ok')?'':/erro|falh/i.test(g.className+' '+g.textContent)?' err':' pend');}
+  if(g){var ga=(ac?(ac.textContent.trim()+(ac.title?' ('+ac.title+')':'')+' · '):'')+(g.title||g.textContent.trim());gb.querySelector('span').textContent=g.textContent.trim();gb.title=ga;gb.setAttribute('aria-label',ga);gb.className='tp-t tp-g'+(g.classList.contains('ok')?'':/erro|falh/i.test(g.className+' '+g.textContent)?' err':' pend');}
   p.querySelector('[data-tp=link]').hidden=!R.querySelector('#cog-cons');
   p.querySelector('[data-tp=vg]').hidden=!R.querySelector('#cog-over-toggle');p.querySelector('[data-tp=rel]').hidden=!R.querySelector('#cog-report-toggle');
   var f=R.querySelector('[data-cog-full]'),fb=p.querySelector('[data-tp=full]');fb.hidden=!f;if(f){var ft=f.getAttribute('title')||'Tela cheia';if(fb.title!==ft){fb.title=ft;fb.setAttribute('aria-label',f.getAttribute('aria-label')||ft);var sv=f.querySelector('svg');fb.innerHTML=sv?sv.outerHTML:IC.full;}}

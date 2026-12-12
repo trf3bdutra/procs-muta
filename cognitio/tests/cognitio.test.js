@@ -304,7 +304,7 @@ test('mesa de trabalho: Monocráticas distingue produção, aptidão e revalida�
  assert.match(html,/Minuta no acervo/);
  assert.match(html,/Minuta no PJe/);
  assert.match(html,/Sem indicação de minuta/);
- assert.match(html,/Aptidão indicada na planilha/);
+ assert.match(html,/'Aptidão indicada na planilha'\)/);
  assert.match(html,/Inteiro teor integralmente comprovado/);
  assert.match(html,/Reconferência atual pendente/);
  assert.match(html,/function cogMonoRowMeta\(o\)/);
