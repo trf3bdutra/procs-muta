@@ -3,7 +3,7 @@
  "versao": 1,
  "nome": "15/12/2026",
  "date": "2026-12-15",
- "atualizadoEm": "2026-12-12T11:46:39.677Z",
+ "atualizadoEm": "2026-12-12T11:46:47.820Z",
  "itens": [
   {
    "cnj": "5007018-67.2024.4.03.6000",
@@ -2715,7 +2715,7 @@
    "resultado": "",
    "dataMinuta": "2026-12-09",
    "dataCorrecao": "2026-12-11",
-   "dataLiberacao": "",
+   "dataLiberacao": "2026-12-12",
    "obs": "",
    "ctl": {
     "resJulg": "Proposta: [VALIDAR paradigma] apelação da OAB/MS pela condenação do Município em honorários (causalidade) após a homologação do acordo (artigo 487, III, b, do CPC) [VALIDAR: competência federal (OAB como autora)]",
@@ -2737,8 +2737,8 @@
       }
      ]
     },
-    "editadoPor": "Bruno",
-    "editadoEm": "2026-12-11T23:47:25.913Z",
+    "editadoPor": "Bruno · painel CMT",
+    "editadoEm": "2026-12-12T11:46:47.820Z",
     "lote": {
      "id": "1512-2s",
      "item": 53,
