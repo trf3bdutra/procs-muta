@@ -906,8 +906,8 @@
    "id": "pen-mwqr1i62knn1",
    "creator": "",
    "criadoEm": "2026-11-21T18:36:25.273Z",
-   "_rev": 1,
-   "atualizadoEm": "2026-11-21T18:36:25.273Z",
+   "_rev": 2,
+   "atualizadoEm": "2026-12-12T03:19:29.444Z",
    "atualizadoPor": "",
    "origem": "intercor",
    "origemChave": "int:2026-11-30:00059600320134036000",
@@ -918,7 +918,8 @@
    "dueDate": "",
    "numero": "0005960-03.2013.4.03.6000",
    "sessao": "2026-11-30",
-   "stage": "todo"
+   "stage": "done",
+   "concluidaEm": "2026-12-12T03:19:29.444Z"
   },
   {
    "id": "pen-mwqr1i623ezh",
@@ -4412,5 +4413,5 @@
    "stage": "todo"
   }
  ],
- "atualizadoEm": "2026-12-12T01:22:40.641Z"
+ "atualizadoEm": "2026-12-12T03:19:29.444Z"
 }
