@@ -6,7 +6,7 @@
   "arquivo": "acervo/fonte.json",
   "chave": "processo"
  },
- "atualizado_em": "2026-12-12T00:13:15.000Z",
+ "atualizado_em": "2026-12-12T00:15:07.410Z",
  "registros": [
   {
    "processo": "0000011-75.2025.4.03.6000",
@@ -287755,7 +287755,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-12T00:12:15.431Z",
+    "atualizado_em": "2026-12-12T00:15:07.410Z",
     "Sentença - Data": "13/02/2026",
     "Autos - Inteiro teor": "Peça essencial sem texto",
     "Autos - Peças essenciais sem texto": "392611815 (Outras peças)",
@@ -287941,6 +287941,126 @@
       "tipo": "Outras peças (7 Planilha de Cálculo FLAVIO COSTA DA ROSA)",
       "ids": "392611821",
       "data": "2024-07-26"
+     },
+     {
+      "tipo": "Petição intercorrente",
+      "ids": "416587707",
+      "data": "2026-12-11"
+     },
+     {
+      "tipo": "Documento Comprobatório (LAUDO OFTALMOLÓGICO ATUALIZADO)",
+      "ids": "416587712",
+      "data": "2026-12-11"
+     },
+     {
+      "tipo": "Ciência",
+      "ids": "415701569",
+      "data": "2026-12-03"
+     },
+     {
+      "tipo": "Parecer de Mérito (MP)",
+      "ids": "415700093",
+      "data": "2026-12-03"
+     },
+     {
+      "tipo": "Despacho",
+      "ids": "414714861",
+      "data": "2026-11-27"
+     },
+     {
+      "tipo": "Intimação de Pauta",
+      "ids": "414146265",
+      "data": "2026-11-23"
+     },
+     {
+      "tipo": "Intimação de Pauta",
+      "ids": "413772495",
+      "data": "2026-11-19"
+     },
+     {
+      "tipo": "Intimação de Pauta",
+      "ids": "413772479",
+      "data": "2026-11-19"
+     },
+     {
+      "tipo": "Intimação de Pauta",
+      "ids": "413728494",
+      "data": "2026-11-19"
+     },
+     {
+      "tipo": "Intimação de Pauta",
+      "ids": "413709565",
+      "data": "2026-11-19"
+     },
+     {
+      "tipo": "Intimação de Pauta",
+      "ids": "413709545",
+      "data": "2026-11-19"
+     },
+     {
+      "tipo": "Informação",
+      "ids": "408530543",
+      "data": "2026-11-03"
+     },
+     {
+      "tipo": "Contrarrazões (P CONTRARRAZÕES 3380838952 EM 30/10/2026 11:37:41)",
+      "ids": "408530542",
+      "data": "2026-10-30"
+     },
+     {
+      "tipo": "Despacho",
+      "ids": "408530541",
+      "data": "2026-09-10"
+     },
+     {
+      "tipo": "Recurso Ordinário",
+      "ids": "408530539",
+      "data": "2026-09-10"
+     },
+     {
+      "tipo": "Comprovante de Recolhimento de Preparo (CUSTAS E COMPROVANTE DE QUITAÇÃO RECURSO ORDINÁRIO 500165 02.2026.4.03.6702)",
+      "ids": "408530540",
+      "data": "2026-09-10"
+     },
+     {
+      "tipo": "Ciência",
+      "ids": "408530538",
+      "data": "2026-09-04"
+     },
+     {
+      "tipo": "Sentença",
+      "ids": "408530537",
+      "data": "2026-09-03"
+     },
+     {
+      "tipo": "Manifestação (Manifestação Impugnação à Contestação)",
+      "ids": "408530536",
+      "data": "2026-09-02"
+     },
+     {
+      "tipo": "Ato ordinatório",
+      "ids": "408530535",
+      "data": "2026-08-31"
+     },
+     {
+      "tipo": "Contestação (P CONTESTAÇÃO 3353025173 EM 31/08/2026 10:14:56)",
+      "ids": "408530534",
+      "data": "2026-08-31"
+     },
+     {
+      "tipo": "Decisão",
+      "ids": "408530533",
+      "data": "2026-08-20"
+     },
+     {
+      "tipo": "Certidão",
+      "ids": "408530531",
+      "data": "2026-08-19"
+     },
+     {
+      "tipo": "Outros Documentos (notaTecnica 558870)",
+      "ids": "408530532",
+      "data": "2026-08-19"
      }
     ]
    },
