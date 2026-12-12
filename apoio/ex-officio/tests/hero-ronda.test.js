@@ -84,7 +84,7 @@ test('Notificações: uma lista e um lido no app e na extensão', () => {
   assert.match(app, /function ntChave\(e\)\{return e\.id\+'\|'\+e\.time;\}/); assert.match(app, /api\('\/api\/notificacoes\?lida=1'/);
   assert.match(g, /ses\.api\('\/api\/notificacoes'\)/); assert.match(g, /ses\.api\('\/api\/notificacoes\?lida=1'/);
   assert.match(g, /function chaveLida\(n\)\{return String\(n\.id/, 'a chave da extensão é a mesma do app: <id>|<time>');
-  assert.match(g, /<b>Para deliberar<\/b>/); ['Dúvidas e solicitações', 'Decisões terminativas para assinar e votos para liberar', 'Decisões interlocutórias e despachos'].forEach(t => assert.ok(g.includes("'" + t + "'"), t)); assert.doesNotMatch(g, /data-gx="relatorio"|function relatorio/); assert.match(g, /Abrir o mesmo quadro no Ex Officio/);
+  assert.match(g, /<b>Para deliberar<\/b>/); ['Dúvidas e solicitações', 'Decisões terminativas para assinar e votos para liberar', 'Decisões interlocutórias e despachos'].forEach(t => assert.ok(g.includes("'" + t + "'"), t)); assert.doesNotMatch(g, /data-gx="relatorio"|function relatorio/); assert.doesNotMatch(g, /Abrir o mesmo quadro no Ex Officio/, "0.84.2: sem o atalho do quadro do Ex Officio"); assert.match(g, /class="dq-ic pri" data-gx="nova"/);
   assert.match(f, /lidas\[e\.id \+ '\|' \+ e\.time\]/);
 });
 

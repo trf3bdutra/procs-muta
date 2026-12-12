@@ -1905,7 +1905,12 @@ html[data-tema=escuro] #dil-app,html[data-tema=escuro] #dq-dlg{--gb-tx:rgba(235,
 :is(#dil-app,#dq-dlg) .dq-b:hover{border-color:var(--gb-i)}:is(#dil-app,#dq-dlg) .dq-b.pri:hover{filter:brightness(1.08)}
 #dil-app .dq-ic{display:inline-grid;place-items:center;width:30px;height:30px;border:1px solid var(--gb-l);background:var(--gb-w);color:var(--gb-m);cursor:pointer;text-decoration:none}
 #dil-app .dq-ic:hover{border-color:var(--gb-i);color:var(--gb-i)}#dil-app .dq-ic[disabled]{opacity:.5}
-#dil-app .dq-s{display:flex;flex-wrap:wrap;gap:4px 0;padding:6px 12px;border-bottom:1px solid var(--gb-l)}
+#dil-app .dq-h{min-height:36px}
+#dil-app .dq-sr{display:flex;align-items:center;gap:10px;padding:6px 12px;border-bottom:1px solid var(--gb-l)}
+#dil-app .dq-s{flex:1 1 auto;min-width:0;display:flex;flex-wrap:wrap;gap:4px 0}
+#dil-app .dq-acs{flex:none;display:flex;gap:6px}
+#dil-app .dq-ic.pri{background:var(--gb-g);border-color:var(--gb-g);color:var(--gb-p)}
+#dil-app .dq-ic.pri:hover{filter:brightness(1.08);color:var(--gb-p)}
 #dil-app .dq-s span{flex:1 1 42%;display:flex;align-items:baseline;justify-content:space-between;gap:6px;padding:0 10px 0 0;font:400 9.5px var(--gb-mono);letter-spacing:.12em;text-transform:uppercase;color:var(--gb-m);white-space:nowrap}
 #dil-app .dq-s span b{order:2;font:400 13px var(--gb-mono);letter-spacing:0;color:var(--gb-o2)}
 #dil-app .dq-f{display:flex;flex-wrap:wrap;border-bottom:1px solid var(--gb-l)}
