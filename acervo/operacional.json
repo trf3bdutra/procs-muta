@@ -6,7 +6,7 @@
   "arquivo": "acervo/fonte.json",
   "chave": "processo"
  },
- "atualizado_em": "2026-12-12T10:01:32.047Z",
+ "atualizado_em": "2026-12-12T10:05:58.240Z",
  "registros": [
   {
    "processo": "0000011-75.2025.4.03.6000",
@@ -341337,7 +341337,7 @@
     "Responsável": "",
     "Próxima ação": "Decisão monocrática do agravo",
     "Observações": "",
-    "atualizado_em": "2026-12-12T03:17:48.811Z",
+    "atualizado_em": "2026-12-12T10:05:58.239Z",
     "Origem - Juízo": "1ª Vara Federal de Campo Grande",
     "Recursos": [
      {
@@ -341365,11 +341365,11 @@
     "Autos - Peças essenciais sem texto": ""
    },
    "triagem": {
-    "Urgência": "Antecipação da tutela recursal",
-    "Urgência - Observação": "Decisão ID 368742649 (27/04/2026): tutela negada antes do contraditório.",
+    "Urgência": "",
+    "Urgência - Observação": "",
     "Urgência - Nível": "",
-    "Urgência - Apreciação": "Apreciada · indeferida",
-    "Urgência - Data": "2026-04-15",
+    "Urgência - Apreciação": "",
+    "Urgência - Data": "",
     "Urgência - Painel": "",
     "Tempest - Publicação": "2026-03-24",
     "Tempest - Protocolo": "2026-04-15",
@@ -341412,7 +341412,7 @@
     "Síntese Fática": "Servidora pública federal aposentada por incapacidade pediu, em tutela antecedente, a readaptação funcional e o retorno ao serviço ativo, alegando capacidade residual; o juízo indeferiu a tutela de urgência.",
     "Destino - Confirmado em": "",
     "Destino - Confirmado por": "",
-    "Urgência - Apreciada em": "2026-04-27",
+    "Urgência - Apreciada em": "",
     "Registro - Lote": "Analisar decisão · Agravos de instrumento (adp-ai) · item 198",
     "Registro - Assunto detalhado": "Administrativo — servidora aposentada por incapacidade; readaptação funcional",
     "Registro - Grupo": "Grupo: Ação · Voto individual (pauta)\nResultado do grupo: Voto conforme a proposta do cartão",
