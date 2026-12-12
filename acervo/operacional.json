@@ -6,7 +6,7 @@
   "arquivo": "acervo/fonte.json",
   "chave": "processo"
  },
- "atualizado_em": "2026-12-12T08:46:38.510Z",
+ "atualizado_em": "2026-12-12T08:46:52.076Z",
  "registros": [
   {
    "processo": "0000011-75.2025.4.03.6000",
@@ -94853,7 +94853,44 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-12T08:46:38.509Z"
+    "atualizado_em": "2026-12-12T08:46:52.076Z",
+    "Outras peças": [
+     {
+      "tipo": "Contrarrazões (P CONTRARRAZÕES 3445364820 EM 03/11/2026 14:32:03)",
+      "ids": "408467637",
+      "data": "2026-11-03"
+     },
+     {
+      "tipo": "Despacho (Decisão Monocrática Terminativa Com Resolução de Mérito)",
+      "ids": "392819993",
+      "data": "2026-10-22"
+     },
+     {
+      "tipo": "Agravo Interno",
+      "ids": "391961725",
+      "data": "2026-08-14"
+     },
+     {
+      "tipo": "Manifestação",
+      "ids": "390601859",
+      "data": "2026-08-04"
+     },
+     {
+      "tipo": "Decisão",
+      "ids": "388362566",
+      "data": "2026-07-24"
+     },
+     {
+      "tipo": "Certidão",
+      "ids": "388290763",
+      "data": "2026-07-24"
+     },
+     {
+      "tipo": "Petição Inicial",
+      "ids": "388197367",
+      "data": "2026-07-23"
+     }
+    ]
    },
    "triagem": {
     "Urgência": "",
