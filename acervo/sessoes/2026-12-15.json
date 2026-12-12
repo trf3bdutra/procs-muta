@@ -3,7 +3,7 @@
  "versao": 1,
  "nome": "15/12/2026",
  "date": "2026-12-15",
- "atualizadoEm": "2026-12-12T11:47:51.796Z",
+ "atualizadoEm": "2026-12-12T11:48:00.618Z",
  "itens": [
   {
    "cnj": "5007018-67.2024.4.03.6000",
@@ -3849,7 +3849,7 @@
    "resultado": "",
    "dataMinuta": "2026-12-01",
    "dataCorrecao": "2026-12-11",
-   "dataLiberacao": "",
+   "dataLiberacao": "2026-12-12",
    "obs": "",
    "ctl": {
     "resJulg": "Proposta: [VALIDAR paradigma] apelação da autora pela indenização compensatória, mantida a nulidade do auto de infração 13364/2022 e da multa 85/2020",
@@ -3858,8 +3858,8 @@
      "obsGeral": "Sentença parcialmente procedente, confirmando a tutela (ID 337282701); redistribuição (ID 337900314).",
      "pendencias": []
     },
-    "editadoPor": "Bruno",
-    "editadoEm": "2026-12-11T23:48:59.651Z",
+    "editadoPor": "Bruno · painel CMT",
+    "editadoEm": "2026-12-12T11:48:00.618Z",
     "lote": {
      "id": "1512-2s",
      "item": 74,
