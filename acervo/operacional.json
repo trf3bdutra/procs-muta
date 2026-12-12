@@ -6,7 +6,7 @@
   "arquivo": "acervo/fonte.json",
   "chave": "processo"
  },
- "atualizado_em": "2026-12-12T04:45:08.759148+00:00",
+ "atualizado_em": "2026-12-12T04:50:39.862Z",
  "registros": [
   {
    "processo": "0000011-75.2025.4.03.6000",
@@ -397597,7 +397597,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-12T04:31:21.702Z",
+    "atualizado_em": "2026-12-12T04:50:39.862Z",
     "Autos - Inteiro teor": "Peça essencial sem texto",
     "Autos - Peças essenciais sem texto": "404554060 (Documento Comprobatório)",
     "Autos - Extraído em": "2026-11-27",
@@ -397655,11 +397655,11 @@
     "Dialeticidade": "Presente",
     "Dialeticidade - Fundamento": "Sem apontamento de razões dissociadas na triagem dos autos.",
     "Inovação recursal": "Não identificada",
-    "Destino - Confirmado em": "2026-11-27",
+    "Destino - Confirmado em": "2026-12-12",
     "Destino - Confirmado por": "Bruno"
    },
    "producao": {
-    "Destino": "Monocrática",
+    "Destino": "Outro destino",
     "SERVIDOR": "Wellington",
     "MINUTADO": "2026-10-26",
     "Refinado": "",
@@ -397687,7 +397687,7 @@
     "Voto - Honorários": "Sem honorários recursais",
     "Mídias Necessárias": "",
     "Voto - Descrição": "",
-    "Mono - Tipo de ato": "Decisão monocrática (art. 932)",
+    "Mono - Tipo de ato": "",
     "Mono - Título": "CRM-MS · inscrição provisória · Revalida 2ª etapa · liminar mantida",
     "Lote": "Monocráticas · triagem · item 207",
     "Lote - Tipo de caso": "Mandado de segurança (5002718-85.2026.4.03.6002, 1ª Vara Federal de Dourados) · médico formado no exterior aprovado na 2ª etapa do Revalida 2025/2 · liminar de inscrição provisória no CRM-MS",
@@ -397716,8 +397716,8 @@
     "Monocrática - Registrada em": "2026-10-19",
     "Monocrática - Prazo": "2026-11-18",
     "Monocrática - Observação": "[VALIDAR] enviada para assinatura em 26/10/2026: a planilha não traz a data de envio; usada a data da minuta",
-    "Monocrática - Atualizado por": "Planilha de monocráticas de 09/11/2026",
-    "Monocrática - Atualizado em": "2026-11-15"
+    "Monocrática - Atualizado por": "Bruno",
+    "Monocrática - Atualizado em": "2026-12-12"
    }
   },
   {
