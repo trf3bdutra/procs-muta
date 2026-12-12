@@ -235,7 +235,7 @@
       '. "Fora das tarefas de sessão" = saiu delas (acórdão assinado ou movimentado). Resultado: Controle de pauta do Ex Officio.');
   }
 
-  var COR = { votos: '#0b4552', minutas: '#162f6b', combinado: '#3d2a57', acordaos: '#5a1f2b' }; /* a faixa do alto das páginas, na cor do relatório */
+  var COR = { votos: '#0b4552', minutas: '#162f6b', combinado: '#173f3d', acordaos: '#174e7f' }; /* a faixa do alto das páginas, na cor do relatório */
   function desenhar() {
     pintarOpcoes();
     var band = 'data:image/svg+xml,' + encodeURIComponent(ARTE.band || '<svg xmlns="http://www.w3.org/2000/svg"/>');

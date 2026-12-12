@@ -40,11 +40,11 @@ body{font:13px/1.4 var(--fonte);color:var(--ink);background:#e7ebec;display:grid
 .rm-papel{width:210mm;min-height:297mm;margin:0 auto;background:#fff;box-shadow:0 4px 18px rgba(0,0,0,.12);padding:12mm 14mm 14mm}
 
 /* ---------- documento (tela e impressão) ---------- */
-/* uma variação de cor por relatório, nas famílias dos relatórios do Cognitio (paleta do app e da JF); o dourado é comum a todas */
+/* uma variação de azul ou verde por relatório (paleta do app e da JF): verdes do Ex Officio e azul-petróleo; azuis da JF; o dourado é comum a todos */
 .doc[data-f=votos]{--deep:#0b4552;--mid:#0f6e80;--tint:#e9f2f4;--rowt:#f6f9fa}
 .doc[data-f=minutas]{--deep:#162f6b;--mid:#2a4f9e;--tint:#ecf0f6;--rowt:#f6f8fb}
-.doc[data-f=combinado]{--deep:#3d2a57;--mid:#5b3f78;--tint:#f0eef3;--rowt:#f8f6fa}
-.doc[data-f=acordaos]{--deep:#5a1f2b;--mid:#8c2f47;--tint:#f5ecef;--rowt:#fbf6f7}
+.doc[data-f=combinado]{--deep:#173f3d;--mid:#235a55;--tint:#e4efeb;--rowt:#f5f9f7}
+.doc[data-f=acordaos]{--deep:#174e7f;--mid:#2a6fa8;--tint:#e8f0f7;--rowt:#f6f9fc}
 .doc{font:8.4pt/1.35 var(--fonte);color:var(--ink);-webkit-print-color-adjust:exact;print-color-adjust:exact}
 .doc *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
 .hero{position:relative;isolation:isolate;overflow:hidden;background:var(--deep);color:#fff;margin:0 0 6mm;padding:8mm 8mm 6mm;border-radius:2.2mm}
