@@ -4470,7 +4470,43 @@
    "razao": "jkjk",
    "atualizadoEm": "2026-12-12T12:39:22.965Z",
    "atualizadoPor": "Bruno"
+  },
+  {
+   "id": "pen-mxkfqrtia7b6",
+   "creator": "",
+   "criadoEm": "2026-12-12T13:13:14.069Z",
+   "_rev": 1,
+   "atualizadoEm": "2026-12-12T13:13:14.069Z",
+   "atualizadoPor": "",
+   "origem": "intercor",
+   "origemChave": "int:2026-12-15:50011277020214036000",
+   "title": "Intercorrência · 5001127-70.2021.4.03.6000 · item 37",
+   "description": "Pedido de adiamento: jkjk · Bruno · 12/12/2026 08:39",
+   "assignee": "Maria Eduarda",
+   "urgency": "Alta",
+   "dueDate": "",
+   "numero": "5001127-70.2021.4.03.6000",
+   "sessao": "2026-12-15",
+   "stage": "todo"
+  },
+  {
+   "id": "pen-mxkfqrtioz2s",
+   "creator": "",
+   "criadoEm": "2026-12-12T13:13:14.069Z",
+   "_rev": 1,
+   "atualizadoEm": "2026-12-12T13:13:14.069Z",
+   "atualizadoPor": "",
+   "origem": "intercor",
+   "origemChave": "int:2026-12-15:50085830320234036000",
+   "title": "Intercorrência (adiado) · 5008583-03.2023.4.03.6000 · item 88",
+   "description": "Adiado: incluir em nova sessão ou retirar.",
+   "assignee": "Dalete",
+   "urgency": "Alta",
+   "dueDate": "",
+   "numero": "5008583-03.2023.4.03.6000",
+   "sessao": "2026-12-15",
+   "stage": "todo"
   }
  ],
- "atualizadoEm": "2026-12-12T12:39:22.965Z"
+ "atualizadoEm": "2026-12-12T13:13:14.069Z"
 }
