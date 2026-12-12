@@ -36,7 +36,7 @@ jobs:
       - name: Testes do DataJud, do DJEN e das movimentações de tarefa
         run: |
           python3 -m unittest discover -s scripts/datajud -p 'test_sincronizar_banco.py' -v
-          python3 -m unittest scripts/painel/test_movimentos_tarefa.py scripts/djen/test_fonte_djen.py -v
+          python3 -m unittest scripts/painel/test_movimentos_tarefa.py scripts/painel/test_enxugar_arquivo.py scripts/djen/test_fonte_djen.py -v
       - name: Regra do acervo (cargas pendentes, em ordem) e gravação
         run: |
           git config user.name 'acervo-fonte[bot]'
@@ -88,5 +88,19 @@ jobs:
             git add -A acervo/fonte.json acervo/fonte.csv acervo/datajud
             if git diff --cached --quiet; then echo 'DataJud: nada mudou.'; exit 0; fi
             git commit -q -m "Acervo fonte: DataJud ($(TZ=America/Cuiaba date +%d/%m/%Y\ %H:%M))"
+            if git push -q origin HEAD:main; then exit 0; fi
+          done
+      - name: Arquivo enxuto (quem saiu do gabinete há mais de 90 dias) e relatórios do DataJud com mais de 30 dias
+        # 12/12/2026, pedido do gestor: fica o histórico (pauta, recursos, destino, datas e pessoas, resultado); saem textos
+        # livres, dados de parte e o inteiro teor dos autos e o prontuário completo. scripts/painel/enxugar_arquivo.py
+        continue-on-error: true
+        run: |
+          for tentativa in 1 2 3; do
+            git fetch -q origin main && git reset -q --hard origin/main
+            python3 scripts/painel/enxugar_arquivo.py --aplicar > /tmp/enx.log || { cat /tmp/enx.log; exit 1; }
+            cat /tmp/enx.log
+            git add -A acervo/operacional-arquivo.json acervo/autos acervo/prontuarios acervo/datajud/relatorios
+            if git diff --cached --quiet; then echo 'Arquivo: nada a enxugar.'; exit 0; fi
+            git commit -q -m "Acervo fonte: arquivo enxuto e relatórios antigos do DataJud ($(TZ=America/Cuiaba date +%d/%m/%Y\ %H:%M)) · $(cat /tmp/enx.log)"
             if git push -q origin HEAD:main; then exit 0; fi
           done
