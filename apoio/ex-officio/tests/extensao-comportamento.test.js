@@ -561,7 +561,7 @@ test('painel 0.84.8: Decisão da monocrática (título, pronunciamento, hipótes
 
 /* 0.86.5: Encaminhamento com pendências prévias e ato prévio vinculado à pendência; seleção prévia só no colegiado */
 test('painel 0.86.5: pendências prévias e ato prévio no Encaminhamento; seleção prévia só no colegiado', { skip: pular, timeout: 120000 }, async () => {
-  let P = await abrir({ processo: CNJ, origem: {}, triagem: { 'Tipo de Julgamento': 'Apelação', 'O que falta sanar': 'Conferir o preparo · Bruno · 11/12/2026 10:00' }, producao: { Destino: 'Monocrática' }, pauta: {}, controles: {} }, { sigilo: '', liberado: true }, 'pauta');
+  let P = await abrir({ processo: CNJ, origem: {}, triagem: { 'Tipo de Julgamento': 'Apelação', 'O que falta sanar': 'Conferir o preparo · Bruno · 11/12/2026 10:00' }, producao: { Destino: 'Monocrática', 'Voto - Resultado': 'Ato a proferir: intimar a CEF para regularizar a representação ‖ Proposta: voto' }, pauta: {}, controles: {} }, { sigilo: '', liberado: true }, 'pauta');
   try {
     const { pg } = P;
     await pg.click('#gab [data-hp="tri"]');
@@ -570,10 +570,14 @@ test('painel 0.86.5: pendências prévias e ato prévio no Encaminhamento; sele�
     assert.equal(await pg.$('#gab .hp-body [data-fk="producao.Mono - Tipo de ato"]'), null, 'o ato da monocrática terminativa fica no Julgamento');
     assert.equal(await pg.$$eval('#gab .hp-pre .hp-pre-l li', L => L.length), 1);
     await pg.selectOption('#gab .hp-pre [data-pre-ato]', 'Despacho');
-    await pg.fill('#gab .hp-pre [data-pre-fund]', 'intimar para comprovar o preparo');
+    await pg.fill('#gab .hp-pre [data-pre-teor]', 'Intime-se a apelante para comprovar o preparo em 5 dias'); /* 0.86.13: teor do ato */
+    await pg.fill('#gab .hp-pre [data-pre-fund]', 'art. 1.007, § 4º, do CPC');
     await pg.click('#gab .hp-pre [data-pre-aadd]');
-    await pg.waitForFunction(() => { const m = JSON.parse(window.MutaGabinete.V('origem', 'Mapa de próximos passos') || '{}'); const p = (m.passos || [])[0]; return p && p.previo && p.pronunciamento === 'Despacho' && /Conferir o preparo/.test(p.pendencia || ''); }, null, { timeout: 5000 });
+    await pg.waitForFunction(() => { const m = JSON.parse(window.MutaGabinete.V('origem', 'Mapa de próximos passos') || '{}'); const p = (m.passos || [])[0]; return p && p.previo && p.pronunciamento === 'Despacho' && /^Intime-se/.test(p.teor) && /1\.007/.test(p.fundamento) && /Conferir o preparo/.test(p.pendencia || ''); }, null, { timeout: 5000 });
     await pg.waitForSelector('#gab .hp-pre .hp-pre-at li', { timeout: 5000 });
+    /* 0.86.13: o teor que ficou no Resultado do Julgamento vai ao ato prévio */
+    await pg.click('#gab .hp-pre [data-pre-mover]');
+    await pg.waitForFunction(() => !window.MutaGabinete.V('producao', 'Voto - Resultado') && /intimar a CEF/.test(window.MutaGabinete.V('origem', 'Mapa de próximos passos')), null, { timeout: 5000 });
     await pg.fill('#gab .hp-pre [data-pre-nova]', 'Juntar a procuração'); await pg.press('#gab .hp-pre [data-pre-nova]', 'Enter');
     await pg.waitForFunction(() => /Juntar a procuração/.test(window.MutaGabinete.V('triagem', 'O que falta sanar')), null, { timeout: 5000 });
     if (process.env.HERO_FOTO) { await pg.waitForTimeout(300); await (await pg.$('#gab .hp-body > .hp-sec')).screenshot({ path: path.join(process.env.HERO_FOTO, 'tri-enc.png') }); }

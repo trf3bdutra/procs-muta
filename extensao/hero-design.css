@@ -2732,3 +2732,8 @@ html[data-tema=escuro] body.hero-redesign-v53 #gab .hp-sg-sec{color:#e6c27a!impo
 #gab .hp-mesa-n{display:flex;gap:6px}#gab .hp-mesa-n input{flex:1;min-width:0}
 #gab .hp-mesa-ok p{margin:0;font-size:12px}#gab .hp-mesa-ok small{display:block;color:#5b666a;font-size:11px;margin-top:2px}
 #gab .hp-mesa-f small{color:#a8322a;font-size:11px}
+/* 0.86.13 · ato prévio com teor e fundamento */
+#gab .hp-pre-f textarea{flex:1 1 100%;min-width:0;resize:vertical;padding:6px 8px;border:1px solid #d8d3c6;border-radius:6px;font:400 12px Inter,system-ui,sans-serif}
+#gab .hp-pre-l small.hp-pre-fu{color:#5b666a;font-style:italic}
+#gab .hp-pre-mv{grid-column:1/-1;display:flex;flex-wrap:wrap;align-items:baseline;gap:6px;padding:6px 8px;border:1px dashed #dcc08a;background:#fbf3e0;font-size:11px}
+#gab .hp-pre-mv small{flex:1 1 220px;color:#7a5a16}
