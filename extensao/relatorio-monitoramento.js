@@ -235,18 +235,19 @@
       '. "Fora das tarefas de sessão" = saiu delas (acórdão assinado ou movimentado). Resultado: Controle de pauta do Ex Officio.');
   }
 
+  var COR = { votos: '#0b4552', minutas: '#162f6b', combinado: '#3d2a57', acordaos: '#5a1f2b' }; /* a faixa do alto das páginas, na cor do relatório */
   function desenhar() {
     pintarOpcoes();
     var band = 'data:image/svg+xml,' + encodeURIComponent(ARTE.band || '<svg xmlns="http://www.w3.org/2000/svg"/>');
     var tit = { votos: 'SITUAÇÃO DOS VOTOS', minutas: 'MINUTAS', combinado: 'VOTOS E MINUTAS', acordaos: 'ACÓRDÃOS' }[S.tipo];
-    $('rm-page').textContent = '@page{size:A4;margin:19mm 14mm 13mm;@top-center{content:"PAUTA DE ' + dataBr(S.data) + ' · ' + tit + ' · GAB. A";background-color:#0b4552;background-image:url("' + band + '");background-size:100% 100%;color:#fff;font:600 6.8pt "Fira Sans","Segoe UI",Calibri,Arial,sans-serif;letter-spacing:.14em;height:9mm;vertical-align:middle}' +
+    $('rm-page').textContent = '@page{size:A4;margin:19mm 14mm 13mm;@top-center{content:"PAUTA DE ' + dataBr(S.data) + ' · ' + tit + ' · GAB. A";background-color:' + COR[S.tipo] + ';background-image:url("' + band + '");background-size:100% 100%;color:#fff;font:600 6.8pt "Fira Sans","Segoe UI",Calibri,Arial,sans-serif;letter-spacing:.14em;height:9mm;vertical-align:middle}' +
       '@bottom-left{content:"Gab. A – Turma Regional de MS · HERO18810";font:7pt "Fira Sans","Segoe UI",Calibri,Arial,sans-serif;color:#8a9498}@bottom-right{content:counter(page) " / " counter(pages);font:600 7pt "Fira Sans","Segoe UI",Calibri,Arial,sans-serif;color:#5b666a}}' +
       '@page:first{margin-top:12mm;@top-center{content:none;background:none}}';
     document.title = 'Pauta de ' + dataBr(S.data) + ' – ' + { votos: 'Situação dos votos', minutas: 'Minutas', combinado: 'Votos e minutas', acordaos: 'Acórdãos' }[S.tipo];
     var p = $('rm-papel');
     if (!S.itens) { p.innerHTML = '<div class="doc"><p class="vz">Lendo a pauta do aplicativo…</p></div>'; return; }
     if (!S.itens.length) { p.innerHTML = '<div class="doc"><p class="vz">A pauta de ' + esc(dataBr(S.data)) + ' não tem processos no aplicativo.</p></div>'; return; }
-    p.innerHTML = '<div class="doc' + (S.tipo === 'combinado' ? ' cmp' : '') + '">' + (S.tipo === 'minutas' ? docMinutas() : S.tipo === 'acordaos' ? docAcordaos() : S.tipo === 'combinado' ? docCombinado() : docVotos()) + '</div>';
+    p.innerHTML = '<div class="doc' + (S.tipo === 'combinado' ? ' cmp' : '') + '" data-f="' + S.tipo + '">' + (S.tipo === 'minutas' ? docMinutas() : S.tipo === 'acordaos' ? docAcordaos() : S.tipo === 'combinado' ? docCombinado() : docVotos()) + '</div>';
     try { history.replaceState(null, '', '?tipo=' + S.tipo + '&data=' + S.data); } catch (e) {}
   }
 
