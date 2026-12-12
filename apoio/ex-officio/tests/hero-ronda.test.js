@@ -48,8 +48,9 @@ test('ronda da sessão: diferença entre duas rondas', () => {
 /* 0.83 · Monitoramento em duas vistas: Chegadas | Pautas; as pautas ativas do app, cada uma ligada à sessão do PJe */
 test('Monitoramento › Pautas: pautas ativas do app e ligação com a sessão do PJe', async () => {
   const host = { hidden: false, innerHTML: '', addEventListener() {}, querySelector() { return null; } };
-  const ST = { 'hero-ronda-vinculos': { '2027-01-29': '7001' }, 'hero-ronda-sessoes': { 5240: { id: '5240', data: '2027-02-12', visto: 1 } } };
   const hoje = new Date(Date.now() - 4 * 3600e3).toISOString().slice(0, 10), mais = n => new Date(Date.parse(hoje) + n * 864e5).toISOString().slice(0, 10);
+  /* datas relativas a hoje (antes fixas em 2027-01-29 e 2027-02-12, que só valiam no dia em que o teste foi escrito) */
+  const ST = { 'hero-ronda-vinculos': { [mais(49)]: '7001' }, 'hero-ronda-sessoes': { 5240: { id: '5240', data: mais(63), visto: 1 } } };
   const ctx = {
     document: { getElementById: id => id === 'ronda-app' ? host : null, addEventListener() {}, dispatchEvent() {} }, CustomEvent: function () {},
     chrome: { runtime: {}, storage: { local: { get: () => Promise.resolve(ST), set: () => Promise.resolve() }, onChanged: { addListener() {} } } },
