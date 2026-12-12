@@ -6,7 +6,7 @@
   "arquivo": "acervo/fonte.json",
   "chave": "processo"
  },
- "atualizado_em": "2026-12-12T05:47:28.541Z",
+ "atualizado_em": "2026-12-12T05:50:09.050Z",
  "registros": [
   {
    "processo": "0000011-75.2025.4.03.6000",
@@ -19279,7 +19279,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-12T05:47:28.540Z",
+    "atualizado_em": "2026-12-12T05:50:09.050Z",
     "Autos - Inteiro teor": "Completo",
     "Autos - Peças essenciais sem texto": "",
     "Autos - Extraído em": "2026-12-12",
@@ -19419,6 +19419,46 @@
       "tipo": "Documento Digitalizado (Volume 02 parte D)",
       "ids": "102933657",
       "data": "2019-10-15"
+     },
+     {
+      "tipo": "Documento Digitalizado (Volume 02 parte C)",
+      "ids": "102933656",
+      "data": "2019-10-15"
+     },
+     {
+      "tipo": "Documento Digitalizado (Volume 02 parte B)",
+      "ids": "102933655",
+      "data": "2019-10-15"
+     },
+     {
+      "tipo": "Documento Digitalizado (Volume 02 parte A)",
+      "ids": "102933654",
+      "data": "2019-10-15"
+     },
+     {
+      "tipo": "Documento Digitalizado (Volume 01)",
+      "ids": "102935495",
+      "data": "2019-10-15"
+     },
+     {
+      "tipo": "Certidão",
+      "ids": "95747177",
+      "data": "2019-10-11"
+     },
+     {
+      "tipo": "Petição Inicial (0001665 48.2012.4.03.6002 VOL 001 1.pdf)",
+      "ids": "95747176",
+      "data": "2019-10-11"
+     },
+     {
+      "tipo": "Diligência (Documento nº 6748937 publicado no sistema gedpro em 20/02/2018 00:00:00)",
+      "ids": "301818667",
+      "data": "2018-02-22"
+     },
+     {
+      "tipo": "Despacho de mero expediente (Documento nº 6521438 publicado no sistema gedpro em 20/10/2017 00:00:00)",
+      "ids": "301818666",
+      "data": "2017-10-25"
      }
     ]
    },
