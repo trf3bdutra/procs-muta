@@ -307,8 +307,9 @@ test('painel 0.82.8: Acompanhamento com sinalizações, notas e solicitações; 
   try {
     const { pg } = P;
     /* 0.84.3: o Acompanhamento fica no cartão do cabeçalho, depois das Anotações gerais; abre sozinho com sinalização em aberto */
-    await pg.waitForSelector('#gab .hp-card #hp-aco[open] .hp-sg.pd', { timeout: 15000 });
-    assert.deepEqual(await pg.$$eval('#gab .hp-card .hp-rod .hp-rod-t', L => L.map(x => x.textContent)), ['Acompanhamento']);
+    /* 0.85.6: o Acompanhamento é uma seção como a Etapa, sempre à vista */
+    await pg.waitForSelector('#gab .hp-card #hp-aco.hp-aco2 .hp-sg.pd', { timeout: 15000 });
+    assert.equal(await pg.$('#gab .hp-card details.hp-rod'), null);
     /* 0.82.14: Caso é a 1ª aba — caracterização, processo e origem, recursos e os precedentes com a consulta ao Compendium */
     await pg.click('#gab [data-hp="caso"]');
     await pg.waitForSelector('#gab .hp-body[data-hp-aba="caso"] .hp-autos [data-hp-ficha]', { timeout: 15000 });

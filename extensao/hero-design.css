@@ -2505,3 +2505,10 @@ html[data-tema=escuro] #gab .hp-body>.hp-sec .hp-f .gl,html[data-tema=escuro] #g
 #gab #hp-aco .hp-sg-nova textarea{flex:1 1 0!important;width:auto!important;min-width:0!important;min-height:30px;font-size:12.5px;box-sizing:border-box}
 #gab #hp-aco .hp-sg-nova .hp-sn-add{flex:0 0 30px}
 #gab #hp-aco .hp-sg-sec{margin:8px 0 5px}
+/* 0.85.6 · Acompanhamento como seção, igual à Etapa */
+#gab .hp-cab2 .hp-card>.hp-aco2{padding:10px 12px 12px;border-top:1px solid var(--c2-l)}
+#gab .hp-cab2 .hp-aco2>.hp-eth{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:0 0 6px}
+#gab .hp-cab2 .hp-aco2 .hp-aco-p{display:flex;flex-wrap:wrap;gap:4px;justify-content:flex-end}
+#gab .hp-cab2 .hp-aco2 .hp-aco-p i{font-style:normal}
+#gab .hp-cab2 .hp-aco2>.hp-rod-b{padding:0}
+#gab .hp-cab2 .hp-aco2 .hp-aco-p .hp-st{display:inline-block;padding:2px 7px;border-radius:2px;background:#ece9df;color:#5c6b67;font:600 10px Figtree,Inter,system-ui,sans-serif}#gab .hp-cab2 .hp-aco2 .hp-aco-p .hp-st.on{background:#fbe4e1;color:#9b3a2e}#gab .hp-cab2 .hp-aco2 .hp-aco-p .hp-st.so{background:#f0eaf8;color:#5b3f86}

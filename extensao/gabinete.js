@@ -2261,7 +2261,8 @@ function hpAcompRod(){var X=hpCtxPauta(),n=hpSnAbertas();
   /* 0.85.2 (pedido do gestor): as Anotações gerais entram no Acompanhamento, com as sinalizações */
   var L=notasL();
   var pil=(n?'<i class="hp-st on">'+n+' em aberto</i>':'<i class="hp-st">nada em aberto</i>')+(L.length?'<i class="hp-st">'+L.length+' anotaç'+(L.length>1?'ões':'ão')+'</i>':'')+(X.so?'<i class="hp-st so">sustentação</i>':'');
-  return '<details class="hp-rod hp-aco" id="hp-aco" data-hp-rod="aco"'+(ab?' open':'')+'><summary><span class="hp-rod-t">Acompanhamento</span>'+pil+'</summary><div class="hp-rod-b">'+(ctx?'<div class="hp-cxs">'+ctx+'</div>':'')+(function(){var sg=hpSinal(0,true),an=hpAnotCards(L),k=sg.indexOf('<div class="hp-sg-nova"');return k>=0?sg.slice(0,k)+an+sg.slice(k):sg+an;})()+'</div></details>';}
+  /* 0.85.6 (pedido do gestor): o Acompanhamento é uma seção como a Etapa (cabeçalho com ícone e rótulo), sempre à vista, sem caixa */
+  return '<div class="hp-bx hp-aco2" id="hp-aco"><div class="hp-eth"><span><i class="hp-eti" aria-hidden="true">'+SV('<path d="M4 6h16M4 12h16M4 18h10"/>',11)+'</i>Acompanhamento</span><small class="hp-aco-p">'+pil+'</small></div><div class="hp-rod-b">'+(ctx?'<div class="hp-cxs">'+ctx+'</div>':'')+(function(){var sg=hpSinal(0,true),an=hpAnotCards(L),k=sg.indexOf('<div class="hp-sg-nova"');return k>=0?sg.slice(0,k)+an+sg.slice(k):sg+an;})()+'</div></div>';}
 function hpAnotCards(L){if(!L.length)return '';
   return '<p class="hp-sg-sec"><span>Anotações</span><i>'+L.length+'</i></p>'+L.map(function(l,i){var m=/^(\d{2}\/\d{2}\/\d{4}(?: \d{2}:\d{2})?)\s*·\s*(?:([^·]{2,40}?)\s*·\s*)?(.+)$/.exec(l);
     return '<div class="hp-sg nt"><span class="hp-sg-ck"></span><div class="hp-sg-c"><span class="hp-sg-tp nt">Anotação</span><p>'+esc(m?m[3]:l)+'</p><small>'+esc(m?[m[2],m[1]].filter(Boolean).join(' · '):'')+'</small></div><button type="button" class="hp-sg-x" data-nt-x="'+i+'" title="Excluir esta anotação" aria-label="Excluir">×</button></div>';}).join('');}
@@ -2330,7 +2331,7 @@ var hpAt;function hpCabeca(){
     '<div class="hp-bx hp-et"><div class="hp-eth"><span><i class="hp-eti" aria-hidden="true">'+SV(IC.et,11)+'</i>Etapa:<b class="hp-fase">'+FASE[Math.min(E.n,FASE.length-1)]+'</b></span><small>'+(E.fase==='tri'?'até o destino':E.mono?'monocrática':'colegiado')+'</small></div><div class="hp-steps">'+et+'</div>'+hpAcPainel()+
     /* 0.82.6: na triagem ainda não há minuta nem correção; a pílula é a do responsável pela triagem */
     (E.fase==='tri'?'<div class="hp-pess hp-pess1">'+hpPessoa('Responsável','Responsável','m','origem')+'</div>':'<div class="hp-pess">'+hpPessoa('SERVIDOR','Minuta','m')+hpPessoa('CORRETOR',E.mono?'Revisão':'Correção','c')+'</div>')+'</div>'+
-    '<div class="hp-box"><div class="hp-bx hp-bx-r">'+hpAcompRod()+'</div></div></div></section>';}
+    hpAcompRod()+'</div></section>';}
 /* 0.84.8 (pedido do gestor) · Julgamento da monocrática (art. 932) e da decisão de urgência (tutela, liminar, efeito
    suspensivo) no desenho do prontuário das Monocráticas do Ex Officio: Pedido urgente (quando ligado) e Decisão — título do
    caso para o Desembargador, pronunciamento, hipótese do art. 932 em botões com a descrição, detalhamento do caso,
