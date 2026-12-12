@@ -204,7 +204,6 @@ test('conformidade 0.78: cinco blocos, nota única, sem interruptor nem prontuá
     await pg.locator('#conf-app [data-troca]').first().click();
     await pg.waitForFunction(() => window.__trocas.length === 1);
     assert.equal(await pg.evaluate(() => window.__trocas[0][0].novo), 'recurso');
-    await pg.screenshot({ path: process.env.HERO_SHOT || path.join(os.tmpdir(), 'hero-conformidade.png'), fullPage: false });
     assert.deepEqual(erros, []);
   } finally { await P.fim(); }
 });
@@ -343,11 +342,15 @@ test('Pauta abre o Controle de pauta do site; Solicitações e Sustentações no
     assert.equal(await pg.$eval('#panel-pauta', p => p.hidden), true, 'a aba Pauta não abre no painel');
     assert.equal(await pg.$('#panel-pauta #pauta-app'), null);
     await pg.waitForFunction(() => window.MutaPerfil && MutaPerfil.monitor(), null, { timeout: 10000 });
-    await pg.evaluate(() => { const t = document.getElementById('tab-mon'); t.hidden = false; t.click(); });
-    /* 0.83.12: o Monitoramento tem duas abas, Chegadas e Pautas; as Solicitações e Sustentações ficam em Pautas */
-    await pg.waitForSelector('#mon-vistas [data-mo-v="chegadas"]', { state: 'visible', timeout: 15000 });
-    assert.match(await pg.$eval('#mon-app', e => e.textContent), /Tarefas de chegada/);
-    await pg.click('#mon-vistas [data-mo-v="pautas"]');
+    /* 0.83.17: no cabeçalho, Chegadas e Pauta no lugar do botão Monitoramento; a Pauta traz o seletor da sessão */
+    await pg.waitForSelector('#tu-gestao #tu-mon [data-tu-mon="chegadas"]', { state: 'visible', timeout: 15000 });
+    assert.equal(await pg.$eval('#tab-mon', e => getComputedStyle(e).display), 'none', 'o botão Monitoramento saiu do cabeçalho');
+    await pg.click('#tu-mon [data-tu-mon="chegadas"]');
+    await pg.waitForFunction(() => !document.getElementById('panel-mon').hidden && /Tarefas de chegada/.test(document.getElementById('mon-app').textContent), null, { timeout: 15000 });
+    assert.equal(await pg.$eval('#tu-mon [data-tu-mon="chegadas"]', e => e.getAttribute('aria-selected')), 'true');
+    assert.equal(await pg.$('#mon-vistas [data-mo-v]'), null, 'as abas Chegadas | Pautas saíram do painel');
+    await pg.click('#tu-mon [data-tu-mon="pautas"]');
+    await pg.waitForFunction(() => document.querySelector('#tu-mon .tu-pauta').getAttribute('aria-selected') === 'true', null, { timeout: 15000 });
     /* 0.83.13: em Pautas, a faixa Deliberações | Solicitações e a lista enxuta; a lista completa com as ações fica recolhida; os votos, na faixa do pé */
     await pg.waitForSelector('#mon-delib', { state: 'attached', timeout: 15000 });
     assert.ok(await pg.$('#mon-radar #ronda-app'), 'a ronda fica na faixa do pé');
@@ -358,7 +361,14 @@ test('Pauta abre o Controle de pauta do site; Solicitações e Sustentações no
     await pg.click('#pauta-app [data-pa="aba:so"]');
     await pg.waitForFunction(() => /Sustenta/.test(document.querySelector('#pauta-app').textContent), null, { timeout: 10000 });
     /* 0.83.6: a Comunicação (antes Notificações) traz as Chegadas (0.83.9: Recém-chegados ao gabinete; sem o PDF) */
+    /* 0.83.17: o botão Comunicação abre um balão (só avisos, cada um leva à aba devida) e não troca o painel */
+    const antes = await pg.evaluate(() => [...document.querySelectorAll('section[role=tabpanel]')].filter(p => !p.hidden).map(p => p.id).join());
     await pg.evaluate(() => { const t = document.getElementById('tab-del'); t.hidden = false; t.click(); });
+    await pg.waitForSelector('#tu-com-pop:not([hidden]) .tc-tudo', { timeout: 15000 });
+    assert.equal(await pg.evaluate(() => [...document.querySelectorAll('section[role=tabpanel]')].filter(p => !p.hidden).map(p => p.id).join()), antes, 'o balão não troca o painel');
+    assert.equal(await pg.$('#tu-com-pop button[data-gx-lib], #tu-com-pop button[data-gx-dec]'), null, 'nada se responde no balão');
+    await pg.click('#tu-com-pop .tc-tudo');
+    await pg.waitForSelector('#tu-com-pop', { state: 'hidden', timeout: 5000 });
     await pg.waitForSelector('#panel-del #hn-cheg-slot .mo-cheg [data-mo-ir="chegadas"]', { timeout: 15000 });
     assert.equal(await pg.$('#del-app [data-gx="relatorio"]'), null, '0.83.9: o PDF saiu da Comunicação');
     assert.match(await pg.$eval('#panel-del .mo-cheg>summary', e => e.textContent), /Recém-chegados ao gabinete/);
