@@ -36,9 +36,60 @@ function nomeCarga(t) {
 const COLS = ['Número do Processo', 'Classe', 'Assunto', 'Tarefa', 'Etiquetas', 'Prioridade', 'Data de Chegada', 'Polo Ativo', 'Polo Passivo',
   'Órgão Julgador', 'Colegiado', 'Sigiloso', 'Liminar Pendente', 'Cargo Judicial', 'Peso Prioridade', 'Data Último Movimento'];
 
+/* 0.88.35 (pedido do gestor): o Monitoramento separado pelo objeto — Saídas do gabinete (votos liberados, decisões e acórdãos
+   assinados, publicações e quem saiu do gabinete) no período, e os processos não triados (urgência ativa primeiro, depois os
+   mais antigos na tarefa). Lê a fonte, a ficha (operacional) e o arquivo; só leitura. */
+const DT = v => { const m = /^(\d{4}-\d{2}-\d{2})/.exec(String(v || '')); return m ? m[1] : ''; };
+const S = v => (v == null ? '' : String(v)).trim();
+async function objetos(dias) {
+  dias = Math.max(1, Math.min(60, dias || 7));
+  const hoje = L.diaLocal ? L.diaLocal(Date.now()) : new Date(Date.now() - 4 * 3600e3).toISOString().slice(0, 10);
+  const corte = new Date(Date.parse(hoje + 'T12:00:00Z') - (dias - 1) * 864e5).toISOString().slice(0, 10);
+  const [esc, fo, op, ar] = await Promise.all([L.lerJson('apoio/regras/escopo-triagem.json').then(r => r.dados).catch(() => null), L.lerGrande('acervo/fonte.json'), L.lerGrande('acervo/operacional.json').catch(() => ({ txt: '{}' })), L.lerGrande('acervo/operacional-arquivo.json').catch(() => ({ txt: '{}' }))]);
+  const F = JSON.parse(fo.txt).registros || [], O = {}, FX = {};
+  (JSON.parse(op.txt).registros || []).forEach(r => { O[dg(r.processo)] = r; });
+  F.forEach(r => { FX[dg(r.processo || r.Processo)] = r; });
+  const caso = (k, r) => { const f = FX[k] || {}; return { classe: S(f.classe_judicial || f.Classe), assunto: S(f.Assunto || f.assunto_judicial || f.Assunto_Principal), tarefa: S(f.tarefa_atual) }; };
+  /* saídas no período */
+  const said = [], noP = d => d && d >= corte && d <= hoje;
+  Object.keys(O).forEach(k => { const r = O[k], p = r.producao || {}, c = caso(k, r), dest = S(p.Destino);
+    const add = (tipo, d) => { if (noP(d)) said.push(Object.assign({ cnj: r.processo, tipo, data: d, destino: dest }, c)); };
+    add('liberacao', DT(p['Data da Liberação']));
+    add('assinatura', DT(p['Data da Assinatura']));
+    add('acordao', DT(p['Acórdão - Assinado']));
+    add('publicacao', DT(p['Mono - Data da publicação']) || '');
+    add('publicacao', DT(p['Acórdão - Data da publicação']));
+  });
+  (JSON.parse(ar.txt).registros || []).forEach(r => { const d = DT((r.origem || {}).saiu_do_gabinete); if (noP(d)) said.push({ cnj: r.processo, tipo: 'saiu', data: d, destino: S((r.producao || {}).Destino), classe: S((r.origem || {}).classe_anterior || ''), assunto: '', tarefa: S((r.origem || {}).tarefa_anterior || '') }); });
+  said.sort((a, b) => b.data.localeCompare(a.data) || a.tipo.localeCompare(b.tipo));
+  const cont = {}; said.forEach(x => { cont[x.tipo] = (cont[x.tipo] || 0) + 1; });
+  /* não triados: nas tarefas do escopo da triagem (Regras gerais › Escopo, apoio/regras/escopo-triagem.json › triar), sem "Triado" na ficha */
+  const semPref = t => S(t).replace(/^\[[^\]]+\]\s*/, '');
+  const TRIAR = new Set(((esc && esc.triar) || []).map(x => S(x.tarefa)));
+  const noEscopo = t => !TRIAR.size ? !/Sobrestad|\[SU\]/i.test(t) : TRIAR.has(S(t)) || TRIAR.has(semPref(t));
+  const nt = [], porT = {};
+  F.forEach(f => { const cnj = f.processo || f.Processo, k = dg(cnj); if (!cnj || !noEscopo(f.tarefa_atual || '')) return;
+    const o = O[k] || {}, t = o.triagem || {}; if (S(t['Status da triagem']) === 'Triado') return;
+    const urg = !!S(t['Urgência']) && !/^(Apreciada|Afastada)/.test(S(t['Urgência - Apreciação']));
+    const tf = S(f.tarefa_atual); porT[tf || '—'] = (porT[tf || '—'] || 0) + 1;
+    nt.push({ cnj, urg, urgencia: urg ? S(t['Urgência']) : '', classe: S(f.classe_judicial || f.Classe), assunto: S(f.Assunto || f.assunto_judicial || f.Assunto_Principal), tarefa: tf, desde: DT(f.data_entrada_tarefa), responsavel: S((o.origem || {})['Responsável']), status: S(t['Status da triagem']) || 'A triar' });
+  });
+  nt.sort((a, b) => (b.urg - a.urg) || String(a.desde || '9').localeCompare(String(b.desde || '9')));
+  /* atualizações projetadas pelo DJEN (última disponibilização no período) e pelo DataJud (último movimento no período), por processo da fonte */
+  const dje = [], dju = [];
+  F.forEach(f => { const cnj = f.processo || f.Processo; if (!cnj) return; const c = { classe: S(f.classe_judicial || f.Classe), assunto: S(f.Assunto || f.assunto_judicial || f.Assunto_Principal), tarefa: S(f.tarefa_atual) };
+    const d1 = DT(f['DJEN · Última disponibilização']); if (noP(d1)) dje.push(Object.assign({ cnj, data: d1, doc: S(f['DJEN · Último documento']), com: S(f['DJEN · Última comunicação']), link: /^https:\/\/pje2g\.trf3\.jus\.br/.test(S(f['DJEN · Último link'])) ? S(f['DJEN · Último link']) : '' }, c));
+    const d2 = DT(f['DataJud · Data movimento']); if (noP(d2)) dju.push(Object.assign({ cnj, data: d2, mov: S(f['DataJud · Último movimento']) }, c)); });
+  dje.sort((a, b) => b.data.localeCompare(a.data)); dju.sort((a, b) => b.data.localeCompare(a.data));
+  return { hoje, dias, de: corte, saidas: { cont, itens: said.slice(0, 600) }, atualizacoes: { djen: { n: dje.length, itens: dje.slice(0, 400) }, datajud: { n: dju.length, itens: dju.slice(0, 400) } }, naoTriados: { n: nt.length, urg: nt.filter(x => x.urg).length, porTarefa: porT, itens: nt.slice(0, 600) } };
+}
 async function handler(req, res, u) {
   res.setHeader('Cache-Control', 'no-store');
   try {
+    if (req.method === 'GET' && req.query.objetos) {
+      if (!L.gestor(u) && !(await L.acessos(u).catch(() => ({}))).monitoramento) return res.status(403).json({ erro: 'O Monitoramento é do gestor e de quem ele designar.' });
+      return res.status(200).json(await objetos(Number((req.query || {}).dias) || 7));
+    }
     if (req.method === 'GET') {
       const [fonteEm, djen, djuEm, reg] = await Promise.all([ultimoCommit('acervo/fonte.json'),
         L.lerJson('acervo/djen/ultimo-relatorio.json').then(r => r.dados).catch(() => null), ultimoCommit('acervo/datajud/ultimo-relatorio.json'), lerRegistro().catch(() => ({ dados: {} }))]);
@@ -77,3 +128,4 @@ async function handler(req, res, u) {
 module.exports = handler;
 module.exports.proxDatajud = proxDatajud;
 module.exports.nomeCarga = nomeCarga;
+module.exports.objetos = objetos;

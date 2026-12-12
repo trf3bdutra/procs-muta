@@ -39,7 +39,11 @@
      Chegadas (com as urgências) · Sensíveis · Metas · Sobrestados · Monocráticas · Votos e acórdãos, cada uma com o seu relatório */
   /* 0.88.34 (pedido do gestor): o Monitoramento rastreia o PJe — Entradas · Tarefas · Sessões · Vigiados (Sensíveis, Metas e
      Sobrestados como filtros); as Monocráticas (controle da produção) vão às Deliberações */
-  var MV = [['chegadas', 'Entradas', 'Entradas nas tarefas do PJe, com as urgências (tutelas e liminares)'], ['tarefas', 'Tarefas', 'Tarefas do PJe: quantos em cada uma, quem entrou e quem saiu desde a leitura anterior'], ['pautas', 'Sessões', 'Sessões: a ronda do Painel do magistrado, o estado de cada voto no PJe e as deliberações da pauta'], ['vig', 'Vigiados', 'Vigiados: casos sensíveis, Metas do CNJ e sobrestados'], ['mono', 'Monocráticas', 'Monocráticas terminativas: minutadas, assinadas e publicadas']];
+  /* 0.88.35 (pedido do gestor): separado pelo objeto monitorado — Acervo (entradas, com as urgências, e saídas do gabinete — votos
+     liberados, decisões assinadas, publicações e quem deixou as tarefas —, com o painel das atualizações do DataJud e do DJEN) ·
+     Não triados · Minutas e votos (estado das minutas e liberação dos votos das pautas ativas, app e PJe) · Vigiados */
+  var MV = [['acervo', 'Acervo', 'Acervo: entradas (com as urgências) e saídas do gabinete, e as atualizações do DataJud e do DJEN'], ['ntri', 'Não triados', 'Processos nas tarefas da triagem ainda não triados, urgências primeiro'], ['pautas', 'Minutas e votos', 'Estado das minutas e liberação dos votos das pautas ativas (app e PJe), com as deliberações da pauta'], ['vig', 'Vigiados', 'Vigiados: casos sensíveis, Metas do CNJ e sobrestados'], ['mono', 'Monocráticas', 'Monocráticas terminativas: minutadas, assinadas e publicadas']];
+  var ACK = { chegadas: 1, tarefas: 1, saidas: 1, atual: 1 };
   var VIGK = { sens: 1, metas: 1, sobr: 1 };
   function vista() { return aberto('panel-mon') ? ((window.MutaMonitor && MutaMonitor.vista && MutaMonitor.vista()) || 'chegadas') : G.dec ? 'del' : 'gab'; }
   function chegadas() { var L = mon() && MutaMonitor.lista ? MutaMonitor.lista() || [] : []; return { n: L.length, urg: L.filter(function (x) { return x.urg; }).length }; }
@@ -51,19 +55,19 @@
   function modos() {
     var q = quem(), v = vista(), c = chegadas(), nd = decN(), gr = grupo();
     var CL = [], MO = [];
-    if (mon()) CL.push(['chegadas', 'Entradas' + (c.n ? ' ' + c.n : ''), c.n ? c.n + (c.n === 1 ? ' entrada' : ' entradas') + (c.urg ? ', ' + c.urg + ' com urgência' : '') : MV[0][2]]);
+
     if (pode(q)) CL.push(['del', 'Deliberações' + (nd.n ? ' ' + nd.n : ''), 'Deliberações da pauta e decisões a assinar' + (nd.u ? ', ' + nd.u + ' com urgência' : '')]);
-    if (mon()) MO = MV.filter(function (b) { return b[0] !== 'chegadas' && b[0] !== 'mono'; });
+    if (mon()) MO = MV.filter(function (b) { return b[0] !== 'mono'; }).map(function (b) { return b[0] === 'acervo' ? ['acervo', 'Acervo' + (c.n ? ' ' + c.n : ''), c.n ? c.n + (c.n === 1 ? ' chegada' : ' chegadas') + (c.urg ? ', ' + c.urg + ' com urgência' : '') + ' · ' + b[2] : b[2]] : b; });
     if (mon()) CL.push(MV[4]); /* 0.88.34: Monocráticas nas Deliberações */
-    var QV = { gab: 'o Calendário', del: 'as Deliberações', chegadas: 'as Entradas', tarefas: 'as Tarefas', vig: 'os Vigiados', sens: 'os Vigiados', metas: 'os Vigiados', sobr: 'os Vigiados', mono: 'as Monocráticas', pautas: 'as Sessões' };
+    var QV = { gab: 'o Calendário', del: 'as Deliberações', acervo: 'o Acervo', chegadas: 'o Acervo', tarefas: 'o Acervo', saidas: 'o Acervo', atual: 'o Acervo', ntri: 'os Não triados', vig: 'os Vigiados', sens: 'os Vigiados', metas: 'os Vigiados', sobr: 'os Vigiados', mono: 'as Monocráticas', pautas: 'as Minutas e votos' };
     /* 0.88.25 (pedido do gestor): uma faixa só com todas as subabas do Gabinete, como a do Repertório */
-    var B = gr === 'mon' ? CL.filter(function (b) { return b[0] === 'chegadas'; }).concat(MO) : gr === 'cl' ? CL.filter(function (b) { return b[0] === 'del' || b[0] === 'mono'; }) : [];
-    var vs = VIGK[v] ? 'vig' : v;
+    var B = gr === 'mon' ? MO : gr === 'cl' ? CL.filter(function (b) { return b[0] === 'del' || b[0] === 'mono'; }) : [];
+    var vs = VIGK[v] ? 'vig' : ACK[v] ? 'acervo' : v;
     var html = '';
     if (B.length) {
       var emMon = aberto('panel-mon'), qOn = emMon ? !!(window.MutaMonitor && MutaMonitor.quemAberto && MutaMonitor.quemAberto()) : !!G.quem;
       var qb = q.gestor ? '<button type="button" role="tab" class="gb-ic" data-gb="quem" data-ic="1" aria-selected="false" aria-pressed="' + qOn + '" title="Quem vê ' + (QV[v] || 'esta subaba') + '">' + svg('<path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/>', 15) + '</button>' : '';
-      html = B.map(function (b) { var bt = '<button type="button" role="tab" data-gb="' + b[0] + '" aria-selected="' + (vs === b[0]) + '" title="' + esc(b[2]) + '"' + ((b[0] === 'chegadas' && c.urg) || (b[0] === 'del' && nd.u) ? ' data-urg="1"' : '') + '>' + esc(b[1]) + '</button>'; return (b[0] === 'pautas' || b[0] === 'del') ? bt + pautaSel() : bt; }).join('') + qb;
+      html = B.map(function (b) { var bt = '<button type="button" role="tab" data-gb="' + b[0] + '" aria-selected="' + (vs === b[0]) + '" title="' + esc(b[2]) + '"' + ((b[0] === 'acervo' && c.urg) || (b[0] === 'del' && nd.u) ? ' data-urg="1"' : '') + '>' + esc(b[1]) + '</button>'; return (b[0] === 'pautas' || b[0] === 'del') ? bt + pautaSel() : bt; }).join('') + qb;
     }
     ['gb-modos', 'gb-modos-m'].forEach(function (id) { var n = $(id); if (n && n.innerHTML !== html) n.innerHTML = html; });
     /* o botão do rodapé marcado é o do grupo */

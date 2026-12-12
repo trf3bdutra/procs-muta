@@ -66,7 +66,25 @@ test('leitura automática: alarme de 2 h, dias úteis das 7h às 19h, só o gest
 
 test('painel: Monitoramento = Entradas · Tarefas · Sessões · Vigiados; Monocráticas nas Deliberações; faixa das Fontes', () => {
   const g = ler('extensao/painel-gabinete.js'), m = ler('extensao/monitor.js');
-  assert.ok(g.includes("['tarefas', 'Tarefas'") && g.includes("['vig', 'Vigiados'") && g.includes("return vista() === 'mono' ? 'cl' : 'mon'"));
+  assert.ok(g.includes("['acervo', 'Acervo'") && g.includes("['ntri', 'Não triados'") && g.includes("['pautas', 'Minutas e votos'") && g.includes("['vig', 'Vigiados'") && g.includes("return vista() === 'mono' ? 'cl' : 'mon'"));
   assert.ok(m.includes("fontesHost.id = 'mon-fontes'") && m.includes("tipo: 'hero-mon-ler'") && m.includes("'/api/pauta?fontes=1'"));
   assert.ok(ler('apoio/ex-officio/api/pauta.js').includes("if (req.query.fontes) return require('./_fontes')(req, res, u);"));
+});
+
+test('objetos: saídas no período (liberação, assinatura, acórdão, publicação, saiu) e não triados pelo escopo da triagem', async () => {
+  const op = { registros: [
+    { processo: '11', producao: { 'Data da Liberação': '2026-12-12', Destino: 'Sessão' }, triagem: { 'Status da triagem': 'Triado' } },
+    { processo: '22', producao: { 'Data da Assinatura': '2026-12-10', 'Mono - Data da publicação': '2026-12-11', Destino: 'Monocrática' }, triagem: {} },
+    { processo: '33', producao: { 'Data da Liberação': '2026-10-01' }, triagem: { 'Urgência': 'Liminar', 'Urgência - Apreciação': 'Pendente · não apreciada' } } ] };
+  const fonte = { registros: [{ processo: '11', tarefa_atual: 'Triagem de Gabinete', 'DJEN · Última disponibilização': '2026-12-11', 'DJEN · Último documento': 'Acórdão', 'DataJud · Data movimento': '2026-10-01T00:00:00Z' }, { processo: '33', tarefa_atual: 'Triagem de Gabinete', data_entrada_tarefa: '2026-12-01' }, { processo: '44', tarefa_atual: 'Processo com prazo em curso' }, { processo: '55', tarefa_atual: '[ED] Minutar ato judicial' }] };
+  const arq = { registros: [{ processo: '99', origem: { saiu_do_gabinete: '2026-12-09' } }] };
+  const G = { 'acervo/fonte.json': fonte, 'acervo/operacional.json': op, 'acervo/operacional-arquivo.json': arq };
+  const lib = { diaLocal: () => '2026-12-12', lerGrande: async (r) => ({ txt: JSON.stringify(G[r]) }), lerJson: async () => ({ dados: { triar: [{ tarefa: 'Triagem de Gabinete' }, { tarefa: 'Minutar ato judicial' }] } }) };
+  await comLib(lib, async (H) => {
+    const o = await H.objetos(7);
+    assert.deepEqual(o.saidas.cont, { liberacao: 1, assinatura: 1, publicacao: 1, saiu: 1 });
+    assert.deepEqual(o.naoTriados.itens.map((x) => x.cnj), ['33', '55'], 'urgência primeiro; fora do escopo e triado ficam fora');
+    assert.equal(o.naoTriados.urg, 1);
+    assert.equal(o.atualizacoes.djen.n, 1); assert.equal(o.atualizacoes.datajud.n, 0, 'movimento fora do período');
+  });
 });

@@ -4005,3 +4005,52 @@ html[data-tema=escuro] #mon-fontes .mf-ic{background:#0d1d27;border-color:#24404
 html[data-tema=escuro] #mon-fontes .mf-r{border-top-color:#1e3747}
 html[data-tema=escuro] #mon-fontes .mf-msg{background:#16303f;color:#ebeff1}
 html[data-tema=escuro] :is(#mon-fontes .mf-b>b,#mon-tarefas .mt-t,#mon-tarefas .mt-n){color:#ebeff1}
+/* 0.88.35 (pedido do gestor) · Monitoramento pelo objeto: Saídas e Não triados */
+#mon-obj .mo-h{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+#mon-obj .mo-h .mo-eb{margin-right:auto}
+#mon-obj .mo-per{display:inline-flex;border:1px solid var(--p53-line,#d8d3c6);border-radius:6px;overflow:hidden}
+#mon-obj .mo-per button{all:unset;cursor:pointer;padding:3px 8px;font:600 10.5px/1.3 var(--cmt-font,Inter,system-ui,sans-serif);color:var(--cmt-muted,#5b666a);border-left:1px solid var(--p53-line,#d8d3c6)}
+#mon-obj .mo-per button:first-child{border-left:0}
+#mon-obj .mo-per button[aria-pressed=true]{color:var(--cmt-ink,#203b39);background:#faf8f2;box-shadow:inset 0 -2px 0 var(--p53-gold,#a57829)}
+#mon-obj .mo-num{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));margin:8px 0 10px;border:1px solid var(--p53-line,#d8d3c6);border-radius:8px;overflow:hidden;background:var(--card,#fff)}
+#mon-obj .mo-n{all:unset;box-sizing:border-box;cursor:pointer;display:flex;flex-direction:column;gap:2px;padding:7px 6px;border-left:1px solid var(--p53-line,#d8d3c6);--k:#5b666a}
+#mon-obj .mo-n:first-child{border-left:0}
+#mon-obj .mo-n:disabled{cursor:default;opacity:.55}
+#mon-obj .mo-n b{font:400 18px/1 var(--p53-serif,Georgia,serif);color:var(--k)}
+#mon-obj .mo-n span{font:600 8.5px/1.25 var(--cmt-mono,ui-monospace,monospace);letter-spacing:.06em;text-transform:uppercase;color:var(--cmt-muted,#5b666a)}
+#mon-obj .mo-n[aria-pressed=true]{background:#faf8f2;box-shadow:inset 0 -2px 0 var(--k)}
+#mon-obj :is(.mo-n,.mo-sd).lib{--k:#33b46d}#mon-obj :is(.mo-n,.mo-sd).ass{--k:#3360b4}#mon-obj :is(.mo-n,.mo-sd).pub{--k:#a57829}#mon-obj :is(.mo-n,.mo-sd).sai{--k:#6b7479}
+#mon-obj ol.mo-sl{list-style:none;margin:0;padding:0;border:1px solid var(--p53-line,#d8d3c6);border-radius:8px;background:var(--card,#fff)}
+#mon-obj .mo-dia{padding:4px 10px;font:600 9px/1.4 var(--cmt-mono,ui-monospace,monospace);letter-spacing:.1em;color:var(--p53-gold,#a57829);background:#faf8f2;border-top:1px solid #efece4}
+#mon-obj .mo-dia:first-child{border-top:0}
+#mon-obj :is(.mo-sd,.mo-nt){display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:1px 8px;align-items:center;padding:5px 10px;border-top:1px solid #efece4}
+#mon-obj :is(.mo-sd,.mo-nt) small{grid-column:1/-1;font-size:10.5px;color:var(--cmt-muted,#5b666a);overflow-wrap:anywhere}
+#mon-obj .mo-sd .mo-tg{grid-column:1}
+#mon-obj .mo-sd .mo-cnj{grid-column:2}
+#mon-obj .mo-tg{font:600 8.5px/1.6 var(--cmt-mono,ui-monospace,monospace);letter-spacing:.06em;text-transform:uppercase;padding:0 5px;border-radius:3px;color:var(--k,#5b666a);background:color-mix(in srgb,var(--k,#5b666a) 10%,#fff);white-space:nowrap}
+#mon-obj .mo-tg.urg{--k:#a8322a}
+#mon-obj .mo-nt.urg{box-shadow:inset 3px 0 0 #a8322a}
+#mon-obj .mo-nt .mo-d{font:700 10.5px var(--cmt-mono,ui-monospace,monospace);color:var(--cmt-muted,#5b666a);justify-self:end}
+#mon-obj .mo-nt .mo-cnj{grid-column:1}
+#mon-obj .mo-tfs{display:flex;gap:4px;flex-wrap:wrap;margin:8px 0 10px}
+#mon-obj .mo-tfs button{all:unset;cursor:pointer;padding:3px 8px;border:1px solid var(--p53-line,#d8d3c6);border-radius:12px;font:500 10.5px/1.3 var(--cmt-font,Inter,system-ui,sans-serif);color:var(--cmt-muted,#5b666a);background:var(--card,#fff)}
+#mon-obj .mo-tfs button i{font:700 10px var(--cmt-mono,ui-monospace,monospace);font-style:normal;color:var(--p53-gold,#a57829)}
+#mon-obj .mo-tfs button[aria-pressed=true]{color:var(--cmt-ink,#203b39);border-color:var(--p53-gold,#a57829);background:#faf8f2}
+#mon-obj .mo-cnj{font-size:11px}
+html[data-tema=escuro] #mon-obj :is(.mo-num,ol.mo-sl,.mo-tfs button){background:#10222e;border-color:#24404f}
+html[data-tema=escuro] #mon-obj .mo-dia{background:#16303f}
+/* Acervo: Entradas | Saídas | Atualizações · DataJud e DJEN */
+#mon-acsub.mo-acsub{display:flex;margin:0 0 10px;border:1px solid var(--p53-line,#d8d3c6);border-radius:6px;overflow:hidden;background:var(--card,#fff)}
+#mon-acsub.mo-acsub[hidden]{display:none}
+#mon-acsub button{all:unset;box-sizing:border-box;flex:1 1 auto;text-align:center;padding:6px 6px;font:600 11px/1.2 var(--cmt-font,Inter,system-ui,sans-serif);color:var(--cmt-muted,#5b666a);cursor:pointer;border-left:1px solid var(--p53-line,#d8d3c6)}
+#mon-acsub button:first-child{border-left:0}
+#mon-acsub button[aria-selected=true]{color:var(--cmt-ink,#203b39);box-shadow:inset 0 -2px 0 var(--p53-gold,#a57829);background:#faf8f2}
+#mon-acsub button i{font:700 10px var(--cmt-mono,ui-monospace,monospace);font-style:normal;color:var(--p53-gold,#a57829)}
+#mon-obj .mo-num.mo-num2{grid-template-columns:repeat(2,minmax(0,1fr))}
+#mon-obj .mo-num2 .mo-n span{text-transform:none;letter-spacing:.02em;font-size:9.5px}
+#mon-obj .mo-lk{font-size:10.5px;justify-self:end}
+html[data-tema=escuro] #mon-acsub.mo-acsub{background:#10222e;border-color:#24404f}
+#mon-obj .mo-sd{grid-template-columns:minmax(0,1fr) auto}
+#mon-obj .mo-sd .mo-tg{grid-column:1/-1;justify-self:start;white-space:normal}
+#mon-obj .mo-sd .mo-cnj{grid-column:1;justify-self:start}
+#mon-obj .mo-sd .mo-lk{grid-column:2}

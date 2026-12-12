@@ -27,7 +27,10 @@
       porT[t] = { n: Object.keys(n).length, antes: Object.keys(a).length, entraram: e, sairam: s };
       ent += e.length; sai += s.length;
     });
-    return { em: novo.em, de: ant ? ant.em : '', porT: porT, entraram: ent, sairam: sai, base: !ant };
+    /* 0.88.35: saíram do gabinete = estavam numa tarefa e não estão em nenhuma agora; chegaram = não estavam em nenhuma antes */
+    var tudoA = {}, tudoN = {}; Object.keys(A).forEach(function (t) { (A[t] || []).forEach(function (k) { tudoA[k] = 1; }); }); Object.keys(N).forEach(function (t) { (N[t] || []).forEach(function (k) { tudoN[k] = 1; }); });
+    var saiuGab = ant ? Object.keys(tudoA).filter(function (k) { return !tudoN[k]; }) : [], chegouGab = ant ? Object.keys(tudoN).filter(function (k) { return !tudoA[k]; }) : [];
+    return { em: novo.em, de: ant ? ant.em : '', porT: porT, entraram: ent, sairam: sai, base: !ant, saiuGab: saiuGab, chegouGab: chegouGab };
   }
   function enviar(r, origem) {
     var corpo = JSON.stringify({ linhas: r.linhas, tarefas: r.tarefas, lidoEm: r.lidoEm, origem: origem, incompleto: !!r.incompleto });

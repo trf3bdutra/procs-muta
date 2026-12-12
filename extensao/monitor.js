@@ -20,7 +20,7 @@
   var host = document.getElementById('mon-app');
   if (!host || !window.chrome || !chrome.storage) return;
   var M = { ref: '', fDel: '', sol: null, ped: null, cheg: [], lidos: {}, dec: {}, dias: 1, abrindo: {}, erro: {}, afastar: '', equipe: null, quem: null, salvando: false, msgQuem: '', vista: 'chegadas', quemAberto: false, nPautas: null, fechado: false, fichas: {}, lendoFichas: false, tarefa: '', duv: null, erroDuv: '' };
-  var VISTAS = ['chegadas', 'tarefas', 'sens', 'metas', 'sobr', 'mono', 'pautas']; /* 0.88.34: Tarefas; Vigiados = sens | metas | sobr */
+  var VISTAS = ['chegadas', 'tarefas', 'saidas', 'atual', 'ntri', 'sens', 'metas', 'sobr', 'mono', 'pautas']; /* 0.88.34: Vigiados = sens | metas | sobr · 0.88.35: Saídas, Não triados; Tarefas dentro das Chegadas */
   try { var v0 = localStorage.getItem('hero-mon-vista'); if (VISTAS.indexOf(v0) >= 0) M.vista = v0; } catch (e) {}
 
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
@@ -255,7 +255,9 @@
     var r = document.getElementById('ronda-app'); if (r && window.MutaPerfil && MutaPerfil.monitor()) r.hidden = M.vista !== 'pautas';
     host.hidden = M.vista !== 'chegadas';
     listHost.hidden = !LISTAS[M.vista];
-    if (tarHost) tarHost.hidden = M.vista !== 'tarefas';
+    if (tarHost) tarHost.hidden = M.vista !== 'tarefas' && M.vista !== 'chegadas';
+    if (objHost) objHost.hidden = M.vista !== 'saidas' && M.vista !== 'ntri' && M.vista !== 'atual';
+    if (acSub) { acSub.hidden = !ACV[M.vista]; pintarAcSub(); }
     if (fontesHost) fontesHost.hidden = M.vista === 'mono'; /* 0.88.34: a Monocráticas é das Deliberações */
     [duvHost, gerir, radar].forEach(function (x) { if (x) x.hidden = M.vista !== 'pautas'; });
   }
@@ -397,6 +399,8 @@
   }
   listHost.addEventListener('click', function (e) { var b = e.target.closest && e.target.closest('[data-ml]'); if (!b) return; var k = b.dataset.ml; if (k === 'ler') lerLista(M.vista, true); else relatorio(M.vista, k); });
   function irVista(v) {
+    if (v === 'acervo') v = M.acUlt || 'chegadas'; /* 0.88.35: Acervo = Entradas | Saídas | Atualizações (DataJud e DJEN) */
+    if (ACV[v]) { M.acUlt = v === 'tarefas' ? 'chegadas' : v; try { localStorage.setItem('hero-mon-ac', M.acUlt); } catch (er) {} }
     if (v === 'vig') v = M.vigUlt || 'sens'; /* 0.88.34: Vigiados abre o último filtro (Sensíveis, Metas ou Sobrestados) */
     if (VIG[v]) { M.vigUlt = v; try { localStorage.setItem('hero-mon-vig', v); } catch (er) {} }
     M.vista = VISTAS.indexOf(v) >= 0 ? v : 'chegadas'; try { localStorage.setItem('hero-mon-vista', M.vista); } catch (er) {}
@@ -404,7 +408,8 @@
     if (M.vista === 'pautas') { if (window.MutaRonda) MutaRonda.abrir(); if (window.MutaPauta) setTimeout(function () { MutaPauta.abrir(); }, 0); lerDuvidas(); }
     else if (LISTAS[M.vista]) { lerLista(M.vista); }
     else if (M.vista === 'tarefas') { pintarTarefas(); }
-    else { carregar(); }
+    else if (M.vista === 'saidas' || M.vista === 'ntri' || M.vista === 'atual') { lerObjetos(); }
+    else { carregar(); pintarTarefas(); if (M.vista === 'chegadas') lerObjetos(); }
     if (M.vista !== 'mono') lerFontes();
   }
   tabs.addEventListener('click', function (e) {
@@ -471,8 +476,12 @@
      Painel gerencial (carga completa, no Caput). Tarefas: o retrato da última leitura e a diferença para a anterior. Só lê. */
   var fontesHost = document.createElement('details'); fontesHost.id = 'mon-fontes'; fontesHost.className = 'mon-fontes';
   var tarHost = document.createElement('div'); tarHost.id = 'mon-tarefas'; tarHost.className = 'gx-app mon-tar'; tarHost.hidden = true;
-  (function () { var w = host.parentNode; if (!w) return; w.insertBefore(fontesHost, host); w.insertBefore(tarHost, host);
-    try { fontesHost.open = localStorage.getItem('hero-mon-fontes') !== '0'; } catch (e) { fontesHost.open = true; }
+  var acSub = document.createElement('div'); acSub.id = 'mon-acsub'; acSub.className = 'mo-vig mo-acsub'; acSub.setAttribute('role', 'tablist'); acSub.setAttribute('aria-label', 'Acervo'); acSub.hidden = true;
+  var ACV = { chegadas: 1, tarefas: 1, saidas: 1, atual: 1 };
+  try { var ac0 = localStorage.getItem('hero-mon-ac'); if (ACV[ac0]) M.acUlt = ac0; } catch (e) {}
+  var objHost = document.createElement('div'); objHost.id = 'mon-obj'; objHost.className = 'gx-app mon-obj'; objHost.hidden = true;
+  (function () { var w = host.parentNode; if (!w) return; w.insertBefore(fontesHost, host); w.insertBefore(acSub, host); w.insertBefore(tarHost, host.nextSibling); w.insertBefore(objHost, host);
+    try { fontesHost.open = localStorage.getItem('hero-mon-fontes') === '1'; } catch (e) { fontesHost.open = false; } /* recolhida por padrão: o resumo fica na linha do título */
     fontesHost.addEventListener('toggle', function () { try { localStorage.setItem('hero-mon-fontes', fontesHost.open ? '1' : '0'); } catch (e) {} }); })();
   var FT = { api: null, apiT: 0, st: {}, lendo: false, prog: '', msg: '', aberta: {} };
   var CH_ST = ['hero-mon-ultima', 'hero-mon-retrato', 'hero-mon-dif', 'hero-mon-hist', 'hero-mon-envio', 'hero-mon-pulada', 'hero-ronda-ultima'];
@@ -488,7 +497,7 @@
     chrome.storage.local.get(ks).then(function (o) {
       FT.st = o || {}; var id = FT.st['hero-ronda-ultima'];
       return id ? chrome.storage.local.get('hero-ronda:' + id).then(function (x) { FT.st.ronda = x['hero-ronda:' + id] || null; }) : null;
-    }).then(function () { pintarFontes(); if (M.vista === 'tarefas') pintarTarefas(); }).catch(function () {});
+    }).then(function () { pintarFontes(); if (M.vista === 'tarefas' || M.vista === 'chegadas') pintarTarefas(); if (M.vista === 'saidas') pintarObjetos(); }).catch(function () {});
     var S = ses(); if (!S || !S.api || (!forca && FT.api && Date.now() - FT.apiT < 120e3)) return;
     FT.apiT = Date.now();
     S.api('/api/pauta?fontes=1').then(function (j) { FT.api = j || {}; pintarFontes(); }, function () { FT.api = FT.api || { erro: true }; pintarFontes(); });
@@ -536,10 +545,10 @@
   /* Tarefas: o retrato da última leitura e a diferença para a anterior, por tarefa (entradas primeiro) */
   var ENTRADA = /^\s*(recebidos da unidade|recebidos com (ed|embargos)|triagem de gabinete|analisar tipo de decis)/i;
   function pintarTarefas() {
-    if (M.vista !== 'tarefas') return;
+    if (M.vista !== 'tarefas' && M.vista !== 'chegadas') return;
     var st = FT.st || {}, R = st['hero-mon-retrato'], D = st['hero-mon-dif'], H = st['hero-mon-hist'] || [], g = gestorReal();
     var bt = g ? '<button type="button" class="btn line sm" data-mf="ler"' + (FT.lendo ? ' disabled' : '') + '>' + (FT.lendo ? 'Lendo…' : 'Ler agora') + '</button>' : '';
-    if (!R) { tarHost.innerHTML = '<section class="mo-sec"><div class="mo-h"><p class="mo-eb">Tarefas do PJe</p>' + bt + '</div><p class="muted mo-vz">' + (g ? 'Ainda não há leitura. A leitura automática roda a cada 2 horas, das 7h às 19h, em dias úteis, com o PJe 2º grau aberto neste Chrome; ou use "Ler agora".' : 'A leitura das tarefas é feita no Chrome do gestor.') + '</p></section>'; return; }
+    if (!R) { tarHost.innerHTML = '<section class="mo-sec"><div class="mo-h"><p class="mo-eb">Movimento nas tarefas do PJe</p>' + bt + '</div><p class="muted mo-vz">' + (g ? 'Ainda não há leitura. A leitura automática roda a cada 2 horas, das 7h às 19h, em dias úteis, com o PJe 2º grau aberto neste Chrome; ou use "Ler agora".' : 'A leitura das tarefas é feita no Chrome do gestor.') + '</p></section>'; return; }
     var P = (D && D.porT) || {}, nomes = Object.keys(R.tarefas || {}).concat(Object.keys(P).filter(function (t) { return !(R.tarefas || {})[t]; }));
     nomes.sort(function (a, b) { var ea = ENTRADA.test(a) ? 1 : 0, eb = ENTRADA.test(b) ? 1 : 0, da = P[a] ? P[a].entraram.length + P[a].sairam.length : 0, db = P[b] ? P[b].entraram.length + P[b].sairam.length : 0;
       return eb - ea || db - da || ((R.tarefas[b] || []).length - (R.tarefas[a] || []).length) || a.localeCompare(b); });
@@ -548,17 +557,82 @@
       return '<li class="mt-i' + (ENTRADA.test(t) ? ' ent' : '') + (n ? '' : ' vz') + '"><button type="button" class="mt-b" data-mt="' + esc(t) + '" aria-expanded="' + ab + '"' + (mexeu ? '' : ' disabled') + '><span class="mt-t">' + esc(String(t).replace(/^\[[^\]]+\]\s*/, '')) + (/^\[/.test(t) ? ' <small>' + esc(/^\[([^\]]+)\]/.exec(t)[1]) + '</small>' : '') + '</span><b class="mt-n">' + n + '</b><span class="mt-d">' + (D && !D.base ? (p.entraram.length ? '<i class="mf-mais">+' + p.entraram.length + '</i>' : '') + (p.sairam.length ? '<i class="mf-menos">−' + p.sairam.length + '</i>' : '') : '') + '</span></button>' +
         (ab ? '<div class="mt-x">' + lista(p.entraram, 'entraram') + lista(p.sairam, 'saíram') + '</div>' : '') + '</li>'; }).join('');
     var spark = H.slice(-12).map(function (x) { return '<i title="' + esc(hm(x.em) + ' · ' + x.total + ' processos' + (x.base ? ' (base)' : ' · +' + x.entraram + ' −' + x.sairam) + (x.origem === 'auto' ? ' · automática' : ' · sob pedido')) + '" class="' + (x.incompleto ? 'inc' : '') + '" style="--h:' + Math.min(100, 12 + 8 * ((x.entraram || 0) + (x.sairam || 0))) + '%"></i>'; }).join('');
-    tarHost.innerHTML = '<section class="mo-sec"><div class="mo-h"><p class="mo-eb">Tarefas do PJe · ' + R.total + ' processos em ' + Object.keys(R.tarefas || {}).length + ' tarefas</p>' + bt + '</div>' +
+    tarHost.innerHTML = '<section class="mo-sec"><div class="mo-h"><p class="mo-eb">Movimento nas tarefas do PJe · ' + R.total + ' processos em ' + Object.keys(R.tarefas || {}).length + ' tarefas</p>' + bt + '</div>' +
       '<p class="mo-res">Lido ' + esc(hm(R.em)) + (R.origem === 'auto' ? ' (automática)' : ' (sob pedido)') + (D && !D.base && D.de ? ' · desde ' + esc(hm(D.de)) + ': <b class="mf-mais">+' + D.entraram + '</b> <b class="mf-menos">−' + D.sairam + '</b>' : ' · primeira leitura: vira a base') + (R.incompleto ? ' · <b class="mf-al">leitura incompleta</b>' : '') + '</p>' +
       (spark ? '<div class="mt-sp" aria-label="Últimas leituras">' + spark + '</div>' : '') +
       '<ol class="mt-l">' + linhas + '</ol>' + ((R.avisos || []).length ? '<p class="muted mo-vz">' + esc(R.avisos.join(' ')) + '</p>' : '') + '</section>';
   }
+  /* 0.88.35 (pedido do gestor) · Saídas do gabinete e Não triados (GET /api/pauta?fontes=1&objetos=1&dias=N; api/_fontes.js › objetos) */
+  var OB = { j: null, t: 0, dias: 7, lendo: false, erro: '', tf: '', so: '' };
+  try { var od = +localStorage.getItem('hero-mon-sdias'); if (od === 1 || od === 7 || od === 30) OB.dias = od; } catch (e) {}
+  function lerObjetos(forca) {
+    var S = ses(); pintarObjetos();
+    if (!S || !S.api) { OB.erro = 'Entre no Ex Officio para ver esta subaba.'; pintarObjetos(); return; }
+    if (!forca && OB.j && OB.j.dias === OB.dias && Date.now() - OB.t < 120e3) return;
+    OB.lendo = true; pintarObjetos();
+    S.api('/api/pauta?fontes=1&objetos=1&dias=' + OB.dias).then(function (j) { OB.j = j; OB.t = Date.now(); OB.erro = ''; OB.lendo = false; pintarObjetos(); }, function (e) { OB.lendo = false; OB.erro = (e && e.message) || String(e); pintarObjetos(); });
+  }
+  var SAI = { liberacao: ['Voto liberado', 'lib'], assinatura: ['Decisão assinada', 'ass'], acordao: ['Acórdão assinado', 'ass'], publicacao: ['Publicação', 'pub'], saiu: ['Saiu do gabinete', 'sai'] };
+  function dmy2(d) { var m = /^(\d{4})-(\d{2})-(\d{2})/.exec(d || ''); return m ? m[3] + '/' + m[2] : ''; }
+  function diasDe(d) { var m = /^(\d{4})-(\d{2})-(\d{2})/.exec(d || ''); if (!m) return ''; var n = Math.floor((Date.now() - Date.parse(m[0] + 'T12:00:00Z')) / 864e5); return n >= 0 ? n + ' d' : ''; }
+  function cnjBt(c) { return '<button type="button" class="lnk mono mo-cnj" data-mo-abrir="' + esc(dg(c)) + '" title="Abrir o prontuário">' + esc(fmt(dg(c))) + '</button>'; }
+  function pintarObjetos() {
+    if (M.vista !== 'saidas' && M.vista !== 'ntri' && M.vista !== 'atual') return;
+    pintarAcSub();
+    var j = OB.j, at = '<button type="button" class="btn line sm" data-ob="ler"' + (OB.lendo ? ' disabled' : '') + '>' + (OB.lendo ? 'Lendo…' : 'Atualizar') + '</button>';
+    if (!j) { objHost.innerHTML = '<p class="muted mo-vz">' + esc(OB.erro || 'Lendo…') + '</p>'; return; }
+    if (M.vista === 'atual') {
+      var A2 = j.atualizacoes || { djen: { n: 0, itens: [] }, datajud: { n: 0, itens: [] } }, fo = OB.fo === 'datajud' ? 'datajud' : 'djen', X2 = A2[fo] || { n: 0, itens: [] }, st = FT.api || {};
+      var per2 = '<span class="mo-per" role="group" aria-label="Período">' + [[1, 'Hoje'], [7, '7 dias'], [30, '30 dias']].map(function (p) { return '<button type="button" data-ob-dias="' + p[0] + '" aria-pressed="' + (OB.dias === p[0]) + '">' + p[1] + '</button>'; }).join('') + '</span>';
+      var cab2 = '<div class="mo-num mo-num2"><button type="button" class="mo-n pub" data-ob-fo="djen" aria-pressed="' + (fo === 'djen') + '"><b>' + A2.djen.n + '</b><span>DJEN · publicações<br>' + esc((st.djen || {}).em ? 'junção ' + hm(st.djen.em) : 'diária, 6h40') + '</span></button><button type="button" class="mo-n ass" data-ob-fo="datajud" aria-pressed="' + (fo === 'datajud') + '"><b>' + A2.datajud.n + '</b><span>DataJud · movimentos<br>' + esc((st.datajud || {}).prox ? 'próxima ' + hm(st.datajud.prox) : 'de 6 em 6 h') + '</span></button></div>';
+      var dia2 = '', h2 = '';
+      X2.itens.slice(0, 300).forEach(function (x) { if (x.data !== dia2) { dia2 = x.data; h2 += '<li class="mo-dia">' + esc(dmy2(dia2)) + '</li>'; }
+        h2 += '<li class="mo-sd ' + (fo === 'djen' ? 'pub' : 'ass') + '"><span class="mo-tg">' + esc(fo === 'djen' ? [x.com, x.doc].filter(Boolean).join(' · ') || 'publicação' : x.mov || 'movimento') + '</span>' + cnjBt(x.cnj) + (x.link ? '<a class="mo-lk" href="' + esc(x.link) + '" target="_blank" rel="noopener" title="Abrir o documento no PJe">doc ↗</a>' : '') + '<small>' + esc([x.classe, x.assunto, x.tarefa].filter(Boolean).join(' · ')) + '</small></li>'; });
+      objHost.innerHTML = '<section class="mo-sec"><div class="mo-h"><p class="mo-eb">Atualizações</p>' + per2 + at + '</div>' + cab2 +
+        (X2.itens.length ? '<ol class="mo-sl">' + h2 + '</ol>' : '<p class="muted mo-vz">' + (fo === 'djen' ? 'Nenhuma publicação no DJEN' : 'Nenhum movimento no DataJud') + ' no período, para os processos do acervo.</p>') + '</section>';
+      return;
+    }
+    if (M.vista === 'saidas') {
+      var Sd = j.saidas || { cont: {}, itens: [] }, D = (FT.st || {})['hero-mon-dif'], pj = D && !D.base ? (D.saiuGab || []) : [];
+      var per = '<span class="mo-per" role="group" aria-label="Período">' + [[1, 'Hoje'], [7, '7 dias'], [30, '30 dias']].map(function (p) { return '<button type="button" data-ob-dias="' + p[0] + '" aria-pressed="' + (OB.dias === p[0]) + '">' + p[1] + '</button>'; }).join('') + '</span>';
+      var tipos = ['liberacao', 'assinatura', 'acordao', 'publicacao', 'saiu'];
+      var faixa = '<div class="mo-num">' + tipos.map(function (t) { var n = (Sd.cont || {})[t] || 0; return '<button type="button" class="mo-n ' + SAI[t][1] + '" data-ob-so="' + t + '" aria-pressed="' + (OB.so === t) + '"' + (n ? '' : ' disabled') + '><b>' + n + '</b><span>' + SAI[t][0].replace(/^(\S+)\s/, '$1<br>') + '</span></button>'; }).join('') + '</div>';
+      var L = (Sd.itens || []).filter(function (x) { return !OB.so || x.tipo === OB.so; }), dia = '', h = '';
+      L.slice(0, 300).forEach(function (x) { if (x.data !== dia) { dia = x.data; h += '<li class="mo-dia">' + esc(dmy2(dia)) + '</li>'; }
+        h += '<li class="mo-sd ' + SAI[x.tipo][1] + '"><span class="mo-tg">' + esc(SAI[x.tipo][0]) + '</span>' + cnjBt(x.cnj) + '<small>' + esc([x.destino, x.classe, x.assunto].filter(Boolean).join(' · ')) + '</small></li>'; });
+      objHost.innerHTML = '<section class="mo-sec"><div class="mo-h"><p class="mo-eb">Saídas do gabinete</p>' + per + at + '</div>' + faixa +
+        (pj.length ? '<p class="mo-res">Na leitura do PJe de ' + esc(hm(D.em)) + ', <b>' + pj.length + '</b> deixaram as tarefas do gabinete: ' + pj.slice(0, 20).map(cnjBt).join(' ') + (pj.length > 20 ? ' +' + (pj.length - 20) : '') + '</p>' : '') +
+        (L.length ? '<ol class="mo-sl">' + h + '</ol>' + (L.length > 300 ? '<p class="muted mo-vz">+' + (L.length - 300) + ' no período</p>' : '') : '<p class="muted mo-vz">Nenhuma saída no período.</p>') + '</section>';
+      return;
+    }
+    var N = j.naoTriados || { itens: [], porTarefa: {} }, T = Object.keys(N.porTarefa || {}).sort(function (a, b) { return N.porTarefa[b] - N.porTarefa[a]; });
+    var I = (N.itens || []).filter(function (x) { return !OB.tf || (x.tarefa || '—') === OB.tf; });
+    objHost.innerHTML = '<section class="mo-sec"><div class="mo-h"><p class="mo-eb">Não triados · ' + N.n + (N.urg ? ' · <b class="mf-al">' + N.urg + ' com urgência</b>' : '') + '</p>' + at + '</div>' +
+      '<div class="mo-tfs"><button type="button" data-ob-tf="" aria-pressed="' + !OB.tf + '">Todas <i>' + N.n + '</i></button>' + T.map(function (t) { return '<button type="button" data-ob-tf="' + esc(t) + '" aria-pressed="' + (OB.tf === t) + '">' + esc(String(t).replace(/^\[[^\]]+\]\s*/, '')) + ' <i>' + N.porTarefa[t] + '</i></button>'; }).join('') + '</div>' +
+      (I.length ? '<ol class="mo-sl">' + I.slice(0, 300).map(function (x) { return '<li class="mo-nt' + (x.urg ? ' urg' : '') + '">' + cnjBt(x.cnj) + (x.urg ? '<span class="mo-tg urg">' + esc(x.urgencia || 'urgência') + '</span>' : '') + '<span class="mo-d">' + esc(diasDe(x.desde)) + '</span><small>' + esc([x.classe, x.assunto].filter(Boolean).join(' · ')) + '</small><small class="mo-tf">' + esc(x.tarefa || 'sem tarefa') + (x.responsavel ? ' · ' + esc(x.responsavel) : '') + '</small></li>'; }).join('') + '</ol>' + (I.length > 300 ? '<p class="muted mo-vz">+' + (I.length - 300) + '</p>' : '') : '<p class="muted mo-vz">Nenhum processo a triar.</p>') + '</section>';
+  }
+  function pintarAcSub() {
+    if (!acSub || !ACV[M.vista]) return;
+    var nE = listaTodas().length, j = OB.j, nS = j && j.saidas ? Object.keys(j.saidas.cont || {}).reduce(function (a, k) { return a + j.saidas.cont[k]; }, 0) : null, nA = j && j.atualizacoes ? j.atualizacoes.djen.n + j.atualizacoes.datajud.n : null;
+    var v = M.vista === 'tarefas' ? 'chegadas' : M.vista, B = [['chegadas', 'Entradas', nE], ['saidas', 'Saídas', nS], ['atual', 'Atualizações · DataJud e DJEN', nA]];
+    var h = B.map(function (b) { return '<button type="button" role="tab" data-mo-ac="' + b[0] + '" aria-selected="' + (v === b[0]) + '">' + b[1] + (b[2] != null ? ' <i>' + b[2] + '</i>' : '') + '</button>'; }).join('');
+    if (acSub.innerHTML !== h) acSub.innerHTML = h;
+  }
+  acSub.addEventListener('click', function (e) { var b = e.target.closest && e.target.closest('[data-mo-ac]'); if (b) irVista(b.dataset.moAc); });
+  objHost.addEventListener('click', function (e) {
+    var b = e.target.closest && e.target.closest('[data-ob],[data-ob-dias],[data-ob-so],[data-ob-tf],[data-ob-fo]'); if (!b) return;
+    if (b.dataset.ob === 'ler') return lerObjetos(true);
+    if (b.dataset.obDias) { OB.dias = +b.dataset.obDias; try { localStorage.setItem('hero-mon-sdias', String(OB.dias)); } catch (x) {} return lerObjetos(true); }
+    if (b.dataset.obSo != null) { OB.so = OB.so === b.dataset.obSo ? '' : b.dataset.obSo; return pintarObjetos(); }
+    if (b.dataset.obTf != null) { OB.tf = b.dataset.obTf; return pintarObjetos(); }
+    if (b.dataset.obFo) { OB.fo = b.dataset.obFo; return pintarObjetos(); }
+  });
   tarHost.addEventListener('click', function (e) {
     var b = e.target.closest && e.target.closest('[data-mt],[data-mf]'); if (!b) return;
     if (b.dataset.mf === 'ler') { lerPjeAgora(); return; }
     var t = b.dataset.mt; FT.aberta[t] = !FT.aberta[t]; pintarTarefas();
   });
-  window.MutaMonitor = { abrir: function () { carregar(); if (LISTAS[M.vista]) lerLista(M.vista); if (M.quemAberto) lerQuem(); if (M.vista !== 'mono') lerFontes(); if (M.vista === 'tarefas') pintarTarefas(); },
+  window.MutaMonitor = { abrir: function () { carregar(); if (LISTAS[M.vista]) lerLista(M.vista); if (M.quemAberto) lerQuem(); if (M.vista !== 'mono') lerFontes(); if (M.vista === 'tarefas' || M.vista === 'chegadas') pintarTarefas(); if (M.vista === 'saidas' || M.vista === 'ntri' || M.vista === 'atual') lerObjetos(); },
     quem: function () { if (!gestorReal()) return; M.quemAberto = !M.quemAberto; if (M.quemAberto) lerQuem(); pintarAbas(); }, quemAberto: function () { return !!M.quemAberto; },
     pautas: function () { carregar(); if (M.vista === 'pautas') { if (window.MutaRonda) MutaRonda.abrir(); if (window.MutaPauta) setTimeout(function () { MutaPauta.abrir(); }, 0); lerDuvidas(); } },
     pintar: pintar, lista: function () { return listaTodas(); },
