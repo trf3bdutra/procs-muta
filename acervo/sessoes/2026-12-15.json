@@ -3,7 +3,7 @@
  "versao": 1,
  "nome": "15/12/2026",
  "date": "2026-12-15",
- "atualizadoEm": "2026-12-12T11:50:32.474Z",
+ "atualizadoEm": "2026-12-12T11:50:39.544Z",
  "itens": [
   {
    "cnj": "5007018-67.2024.4.03.6000",
@@ -5286,7 +5286,7 @@
    "resultado": "",
    "dataMinuta": "2026-12-02",
    "dataCorrecao": "2026-12-11",
-   "dataLiberacao": "",
+   "dataLiberacao": "2026-12-12",
    "obs": "",
    "ctl": {
     "resJulg": "Proposta: apelação do autor: falta de notificação da autuação e da penalidade do AIT E002605112 e do processo 014770/2015; honorários de R$ 9.000,00 por equidade. Os IDs 292041679 e 292041681 têm o mesmo teor (juntada em duplicidade em 30/04/2024). ‖ Paradigma do Relator: ApCiv 0000861-17.2011.4.03.6002 (acórdão do Relator, TRF-3, Turma Regional de MS, 09/06/2026)",
@@ -5302,8 +5302,8 @@
      ],
      "obsGeral": "Sentença improcedente (ID 292041649), integrada após embargos (ID 292041679); apelação (ID 292041733); contrarrazões (ID 292041743); houve agravo de instrumento anterior (voto ID 292041662)."
     },
-    "editadoPor": "Bruno",
-    "editadoEm": "2026-12-11T23:52:48.311Z",
+    "editadoPor": "Bruno · painel CMT",
+    "editadoEm": "2026-12-12T11:50:39.544Z",
     "lote": {
      "id": "1512-2s",
      "item": 104,
