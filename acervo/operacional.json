@@ -6,7 +6,7 @@
   "arquivo": "acervo/fonte.json",
   "chave": "processo"
  },
- "atualizado_em": "2026-12-12T05:59:15.000Z",
+ "atualizado_em": "2026-12-12T06:03:17.446Z",
  "registros": [
   {
    "processo": "0000011-75.2025.4.03.6000",
@@ -78689,7 +78689,7 @@
     "Responsável": "",
     "Próxima ação": "Definir a suficiência da intimação sobre o preparo",
     "Observações": "",
-    "atualizado_em": "2026-12-12T05:51:44.344Z",
+    "atualizado_em": "2026-12-12T06:03:17.446Z",
     "Origem - Juízo": "Vara Federal de Dourados",
     "Recursos": [
      {
@@ -78746,11 +78746,11 @@
     ]
    },
    "triagem": {
-    "Urgência": "Antecipação da tutela recursal",
-    "Urgência - Observação": "Decisão ID 385908755 (13/07/2026).",
+    "Urgência": "",
+    "Urgência - Observação": "",
     "Urgência - Nível": "",
-    "Urgência - Apreciação": "Apreciada · indeferida",
-    "Urgência - Data": "2026-06-12",
+    "Urgência - Apreciação": "",
+    "Urgência - Data": "",
     "Urgência - Painel": "",
     "Tempest - Publicação": "2026-05-20",
     "Tempest - Protocolo": "2026-06-12",
@@ -78793,7 +78793,7 @@
     "Síntese Fática": "Proprietários da Fazenda Conchita-Cuê (Caarapó/MS), atingida pelo RICD da FUNAI que delimitou cerca de 55.000 hectares como terra de ocupação tradicional indígena, pediram a suspensão dos efeitos do relatório e do processo demarcatório; o juízo indeferiu a tutela de urgência.",
     "Destino - Confirmado em": "",
     "Destino - Confirmado por": "",
-    "Urgência - Apreciada em": "2026-07-13",
+    "Urgência - Apreciada em": "",
     "Registro - Lote": "Analisar decisão · Agravos de instrumento (adp-ai) · item 101",
     "Registro - Assunto detalhado": "Indígena — demarcação de terra indígena; suspensão dos efeitos do RICD sobre imóvel rural",
     "Registro - Grupo": "Grupo: Ação · Preparo ou admissibilidade antes do mérito (despacho STN ou deserção)\nResultado do grupo: Sem comprovante do Tesouro: despacho de intimação (artigo 2º, § 2º, III, da Resolução PRES 138/2017) ou, se já intimado, deserção por monocrática",
