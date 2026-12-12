@@ -66,18 +66,19 @@ async function objetos(dias, per) {
   (JSON.parse(ar.txt).registros || []).forEach(r => { const d = DT((r.origem || {}).saiu_do_gabinete); if (noP(d)) said.push({ cnj: r.processo, tipo: 'saiu', data: d, destino: S((r.producao || {}).Destino), classe: S((r.origem || {}).classe_anterior || ''), assunto: '', tarefa: S((r.origem || {}).tarefa_anterior || '') }); });
   said.sort((a, b) => b.data.localeCompare(a.data) || a.tipo.localeCompare(b.tipo));
   const cont = {}; said.forEach(x => { cont[x.tipo] = (cont[x.tipo] || 0) + 1; });
-  /* não triados: nas tarefas do escopo da triagem (Regras gerais › Escopo, apoio/regras/escopo-triagem.json › triar), sem "Triado" na ficha */
-  const semPref = t => S(t).replace(/^\[[^\]]+\]\s*/, '');
-  const TRIAR = new Set(((esc && esc.triar) || []).map(x => S(x.tarefa)));
-  const noEscopo = t => !TRIAR.size ? !/Sobrestad|\[SU\]/i.test(t) : TRIAR.has(S(t)) || TRIAR.has(semPref(t));
-  const nt = [], porT = {};
+  /* 0.88.39 (pedido do gestor): a triagem com o funil da Triagem do Ex Officio (as mesmas regras do Cognitio, padrao/triagem-funil.js):
+     nas tarefas do escopo da triagem (apoio/regras/escopo-triagem.json › triar), Não triados · Com pendência · Prontos · monocrática ·
+     Prontos · sessão; "nt" (Não triados) segue como antes para o painel e os relatórios */
+  const FUN = require('../../../padrao/triagem-funil.js'), noEscopo = FUN.escopo(esc), U = [], porT = {};
   F.forEach(f => { const cnj = f.processo || f.Processo, k = dg(cnj); if (!cnj || !noEscopo(f.tarefa_atual || '')) return;
-    const o = O[k] || {}, t = o.triagem || {}; if (S(t['Status da triagem']) === 'Triado') return;
-    const urg = !!S(t['Urgência']) && !/^(Apreciada|Afastada)/.test(S(t['Urgência - Apreciação']));
-    const tf = S(f.tarefa_atual); porT[tf || '—'] = (porT[tf || '—'] || 0) + 1;
-    nt.push({ cnj, urg, urgencia: urg ? S(t['Urgência']) : '', classe: S(f.classe_judicial || f.Classe), assunto: S(f.Assunto || f.assunto_judicial || f.Assunto_Principal), tarefa: tf, desde: DT(f.data_entrada_tarefa), responsavel: S((o.origem || {})['Responsável']), status: S(t['Status da triagem']) || 'A triar' });
-  });
-  nt.sort((a, b) => (b.urg - a.urg) || String(a.desde || '9').localeCompare(String(b.desde || '9')));
+    const o0 = O[k] || {}, row = Object.assign({}, o0.origem || {}, o0.triagem || {}, o0.pauta || {}, o0.producao || {}), t = o0.triagem || {}, o = FUN.proc(f, row);
+    o.urg = !!S(t['Urgência']) && !/^(Apreciada|Afastada)/.test(S(t['Urgência - Apreciação'])); o.urgencia = o.urg ? S(t['Urgência']) : '';
+    o.responsavel = S((o0.origem || {})['Responsável']); o.status = S(t['Status da triagem']) || 'A triar'; o.inteiroTeor = S((o0.origem || {})['Autos - Inteiro teor']);
+    U.push(o); });
+  const FN = FUN.funil(U), ord = (a, b) => (b.urg - a.urg) || String(a.desde || '9').localeCompare(String(b.desde || '9'));
+  const enx = o => ({ cnj: o.cnj, urg: o.urg, urgencia: o.urgencia, classe: o.classe, cl: o.cl, assunto: o.assunto, tarefa: o.tarefa, desde: o.desde, responsavel: o.responsavel, status: o.status, inteiroTeor: o.inteiroTeor, dest: o.dest.t, pend: o.pend, cand: o.candT || '', apto: o.apto });
+  const triagem = {}; ['nao', 'pend', 'mono', 'ses'].forEach(c => { const L = FN[c].sort(ord); triagem[c] = { n: L.length, urg: L.filter(x => x.urg).length, itens: L.slice(0, 500).map(enx) }; });
+  const nt = FN.nao.slice().sort(ord).map(enx); nt.forEach(x => { porT[x.tarefa || '—'] = (porT[x.tarefa || '—'] || 0) + 1; });
   /* entradas no período: as chegadas registradas pela HERO (apoio/chegadas.json), só as das tarefas de entrada (como _chegadas.js › deEntrada) */
   const ENT = /^\s*(recebidos da unidade|recebidos com (ed|embargos)|triagem de gabinete|analisar tipo de decis)/i, ent = [];
   ((chg && chg.registros) || []).forEach(r => { const d = DT(r.dia || r.em); if (!noP(d) || (r.tarefa && !ENT.test(r.tarefa))) return; ent.push({ cnj: r.cnj || r.k, data: d, urg: !!r.urg, motivos: r.motivos || [], tarefa: S(r.tarefa) }); });
@@ -88,7 +89,7 @@ async function objetos(dias, per) {
     const d1 = DT(f['DJEN · Última disponibilização']); if (noP(d1)) dje.push(Object.assign({ cnj, data: d1, doc: S(f['DJEN · Último documento']), com: S(f['DJEN · Última comunicação']), link: /^https:\/\/pje2g\.trf3\.jus\.br/.test(S(f['DJEN · Último link'])) ? S(f['DJEN · Último link']) : '' }, c));
     const d2 = DT(f['DataJud · Data movimento']); if (noP(d2)) dju.push(Object.assign({ cnj, data: d2, mov: S(f['DataJud · Último movimento']) }, c)); });
   dje.sort((a, b) => b.data.localeCompare(a.data)); dju.sort((a, b) => b.data.localeCompare(a.data));
-  return { hoje, dias, de: corte, entradas: { n: ent.length, urg: ent.filter(x => x.urg).length, itens: ent.slice(0, 400) }, saidas: { cont, itens: said.slice(0, 1500) }, atualizacoes: { djen: { n: dje.length, itens: dje.slice(0, 400) }, datajud: { n: dju.length, itens: dju.slice(0, 400) } }, naoTriados: { n: nt.length, urg: nt.filter(x => x.urg).length, porTarefa: porT, itens: nt.slice(0, 600) } };
+  return { hoje, dias, de: corte, entradas: { n: ent.length, urg: ent.filter(x => x.urg).length, itens: ent.slice(0, 400) }, saidas: { cont, itens: said.slice(0, 1500) }, atualizacoes: { djen: { n: dje.length, itens: dje.slice(0, 400) }, datajud: { n: dju.length, itens: dju.slice(0, 400) } }, naoTriados: { n: nt.length, urg: nt.filter(x => x.urg).length, porTarefa: porT, itens: nt.slice(0, 600) }, triagem };
 }
 async function handler(req, res, u) {
   res.setHeader('Cache-Control', 'no-store');

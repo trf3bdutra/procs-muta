@@ -66,7 +66,7 @@ test('leitura automática: alarme de 2 h, dias úteis das 7h às 19h, só o gest
 
 test('painel: Monitoramento = Entradas · Tarefas · Sessões · Vigiados; Monocráticas nas Deliberações; faixa das Fontes', () => {
   const g = ler('extensao/painel-gabinete.js'), m = ler('extensao/monitor.js');
-  assert.ok(g.includes("['acervo', 'Acervo'") && g.includes("['ntri', 'Não triados'") && g.includes("['pautas', 'Minutas e votos'") && g.includes("['vig', 'Vigiados'") && g.includes("return vista() === 'mono' ? 'cl' : 'mon'"));
+  assert.ok(g.includes("['acervo', 'Acervo'") && g.includes("['ntri', 'Triagem'") && g.includes("['pautas', 'Minutas e votos'") && g.includes("['vig', 'Vigiados'") && g.includes("return vista() === 'mono' ? 'cl' : 'mon'"));
   assert.ok(m.includes("fontesHost.id = 'mon-fontes'") && m.includes("tipo: 'hero-mon-ler'") && m.includes("'/api/pauta?fontes=1'"));
   assert.ok(ler('apoio/ex-officio/api/pauta.js').includes("if (req.query.fontes) return require('./_fontes')(req, res, u);"));
 });
@@ -83,7 +83,8 @@ test('objetos: saídas no período (liberação, assinatura, acórdão, publica�
   await comLib(lib, async (H) => {
     const o = await H.objetos(7);
     assert.deepEqual(o.saidas.cont, { liberacao: 1, assinatura: 1, publicacao: 1, saiu: 1 });
-    assert.deepEqual(o.naoTriados.itens.map((x) => x.cnj), ['33', '55'], 'urgência primeiro; fora do escopo e triado ficam fora');
+    assert.deepEqual(o.naoTriados.itens.map((x) => x.cnj), ['33'], 'urgência primeiro; fora do escopo e triado ficam fora; a tarefa casa por inteiro, como na Triagem do Ex Officio (0.88.39)');
+    assert.deepEqual(['nao', 'pend', 'mono', 'ses'].map((c) => o.triagem[c].n), [1, 0, 0, 1], 'o funil da Triagem (o 11, triado para sessão, é pronto · sessão)');
     assert.equal(o.naoTriados.urg, 1);
     assert.deepEqual([o.entradas.n, o.entradas.urg], [1, 1], 'entradas do período só nas tarefas de entrada');
     assert.equal(o.atualizacoes.djen.n, 1); assert.equal(o.atualizacoes.datajud.n, 0, 'movimento fora do período');
@@ -109,4 +110,17 @@ test('relatórios: Saídas, Atualizações (DataJud e DJEN) e Não triados no ge
     const o = await H.objetos(7, { de: '2026-11-01', ate: '2026-11-30' });
     assert.deepEqual([o.de, o.hoje, o.saidas.cont.liberacao], ['2026-11-01', '2026-11-30', 1], 'período escolhido');
   });
+});
+
+test('Triagem: o funil da Triagem do Ex Officio (padrao/triagem-funil.js) com as mesmas regras do Cognitio', () => {
+  const F = require(path.join(root, 'padrao/triagem-funil.js')), cog = ler('cognitio/index.html'), src = ler('padrao/triagem-funil.js');
+  /* as expressões das regras são as mesmas nos dois (se mudar no Cognitio, mude no módulo) */
+  for (const rx of ['/ag\\. parecer|aguardando parecer|intimar mpf/', '/ag\\. contrarraz|ag\\. contraminuta/', '/aguardar novos precedentes|tema 1433/', '/\\bapto(s)?\\b|apto para julgamento/i', '/retirados e adiados/i', "'SELECIONADO PREVIAMENTE'", '/despacho|urg[eê]ncia|interlocut/i', '/^(PESAp|Pet|TutCautAnt|RestAut)$/', '/apenas remessa/i', '/Recebidos com Embargos/i'])
+    assert.ok(src.includes(rx) && cog.includes(rx), 'regra igual nos dois: ' + rx);
+  const p = (etq, row, extra) => F.proc(Object.assign({ processo: '1', classe_judicial: 'APELAÇÃO CÍVEL', tarefa_atual: 'Triagem de Gabinete', Etiquetas: etq }, extra || {}), row || {});
+  const R = F.funil([p(''), p('Ag. parecer do MPF'), p('Apto para julgamento'), p('', { Destino: 'Monocrática' }), p('', { Destino: 'Sessão' }), p('', { Destino: 'Outro destino' }), p('', {}, { classe_judicial: 'EMBARGOS DE DECLARAÇÃO' })]);
+  assert.deepEqual([R.nao.length, R.pend.length, R.mono.length, R.ses.length], [1, 1, 2, 2]);
+  assert.equal(F.escopo({ triar: [{ tarefa: 'Triagem de Gabinete' }] })('Triagem  de   Gabinete'), true);
+  assert.ok(ler('apoio/ex-officio/api/_fontes.js').includes("require('../../../padrao/triagem-funil.js')"));
+  const m = ler('extensao/monitor.js'); assert.ok(m.includes('Triagem inicial das chegadas') && m.includes('data-ob-fn') && m.includes('#triagem'));
 });

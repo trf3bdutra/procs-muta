@@ -332,6 +332,7 @@
       '<p class="mo-res"><b>' + T.length + '</b> chegaram ' + indicador(T) + '</p>' + tarefasHtml() + '</section>' +
       '<section class="mo-sec"><p class="mo-eb">Triagem das chegadas · inteiro teor, categorização e ficha</p>' +
       (L.length ? '<ol class="mo-l">' + L.map(item).join('') + '</ol>' : '<p class="muted mo-vz">Nenhuma entrada no período. As chegadas aparecem quando a lista de tarefas do PJe é aberta.</p>') + '</section>';
+    if (M.vista === 'ntri' && typeof pintarObjetos === 'function') pintarObjetos(); /* 0.88.39: a triagem inicial das chegadas também na Triagem */
   }
 
   function decidir(k, tipo, fundamento) {
@@ -413,7 +414,7 @@
     if (M.vista === 'pautas') { if (window.MutaRonda) MutaRonda.abrir(); if (window.MutaPauta) setTimeout(function () { MutaPauta.abrir(); }, 0); lerDuvidas(); }
     else if (LISTAS[M.vista]) { lerLista(M.vista); }
     else if (M.vista === 'tarefas') { pintarTarefas(); }
-    else if (M.vista === 'saidas' || M.vista === 'ntri' || M.vista === 'atual') { lerObjetos(); }
+    else if (M.vista === 'saidas' || M.vista === 'ntri' || M.vista === 'atual') { lerObjetos(); if (M.vista === 'ntri') carregar(); }
     else { carregar(); pintarTarefas(); if (M.vista === 'chegadas') lerObjetos(); }
     if (M.vista !== 'mono') lerFontes();
   }
@@ -611,12 +612,24 @@
         (L.length ? '<ol class="mo-sl">' + h + '</ol>' + (L.length > 300 ? '<p class="muted mo-vz">+' + (L.length - 300) + ' no período</p>' : '') : '<p class="muted mo-vz">Nenhuma saída no período.</p>') + '</section>';
       return;
     }
-    var N = j.naoTriados || { itens: [], porTarefa: {} }, T = Object.keys(N.porTarefa || {}).sort(function (a, b) { return N.porTarefa[b] - N.porTarefa[a]; });
-    var I = (N.itens || []).filter(function (x) { return !OB.tf || (x.tarefa || '—') === OB.tf; });
-    objHost.innerHTML = '<section class="mo-sec"><div class="mo-h"><p class="mo-eb">Não triados · ' + N.n + (N.urg ? ' · <b class="mf-al">' + N.urg + ' com urgência</b>' : '') + '</p>' + at + '</div>' +
-      '<div class="mo-tfs"><button type="button" data-ob-tf="" aria-pressed="' + !OB.tf + '">Todas <i>' + N.n + '</i></button>' + T.map(function (t) { return '<button type="button" data-ob-tf="' + esc(t) + '" aria-pressed="' + (OB.tf === t) + '">' + esc(String(t).replace(/^\[[^\]]+\]\s*/, '')) + ' <i>' + N.porTarefa[t] + '</i></button>'; }).join('') + '</div>' +
-      (I.length ? '<ol class="mo-sl">' + I.slice(0, 300).map(function (x) { return '<li class="mo-nt' + (x.urg ? ' urg' : '') + '">' + cnjBt(x.cnj) + (x.urg ? '<span class="mo-tg urg">' + esc(x.urgencia || 'urgência') + '</span>' : '') + '<span class="mo-d">' + esc(diasDe(x.desde)) + '</span><small>' + esc([x.classe, x.assunto].filter(Boolean).join(' · ')) + '</small><small class="mo-tf">' + esc(x.tarefa || 'sem tarefa') + (x.responsavel ? ' · ' + esc(x.responsavel) : '') + '</small></li>'; }).join('') + '</ol>' + (I.length > 300 ? '<p class="muted mo-vz">+' + (I.length - 300) + '</p>' : '') : '<p class="muted mo-vz">Nenhum processo a triar.</p>') + '</section>';
+    /* 0.88.39 (pedido do gestor): a Triagem integrada à do Ex Officio — o mesmo funil (padrao/triagem-funil.js) e, no alto, a triagem
+       inicial das chegadas (inteiro teor · categoria · ficha, "Ler e preencher", confirmar ou afastar a urgência) */
+    var TG = j.triagem || {}, fn = OB.fn || 'nao', CAT = [['nao', 'Não triados', '#5c6b67'], ['pend', 'Com pendência', '#8a2f22'], ['mono', 'Prontos · monocrática', '#3f6f94'], ['ses', 'Prontos · sessão', '#235a55']];
+    var X = TG[fn] || { n: 0, itens: [] }, nT = {}; (X.itens || []).forEach(function (x) { nT[x.tarefa || '—'] = (nT[x.tarefa || '—'] || 0) + 1; });
+    var T = Object.keys(nT).sort(function (a, b) { return nT[b] - nT[a]; }), I = (X.itens || []).filter(function (x) { return !OB.tf || (x.tarefa || '—') === OB.tf; });
+    var cheg = listaTodas().filter(function (x) { var f = M.fichas[dg(x.k)] || {}; return !f.triado; });
+    var exo = '<a class="btn line sm" href="https://www.gabinete-cmt.com/#triagem" target="_blank" rel="noopener" title="Abrir a Triagem do Ex Officio (o mesmo funil)">Triagem ↗</a>';
+    objHost.innerHTML = '<section class="mo-sec"><div class="mo-h"><p class="mo-eb">Triagem</p>' + exo + at + '</div>' +
+      '<div class="mo-num mo-fun">' + CAT.map(function (c) { var t = TG[c[0]] || { n: 0, urg: 0 }; return '<button type="button" class="mo-n" style="--k:' + c[2] + '" data-ob-fn="' + c[0] + '" aria-pressed="' + (fn === c[0]) + '"><b>' + t.n + '</b><span>' + c[1] + (t.urg ? ' · <i>' + t.urg + ' urg.</i>' : '') + '</span></button>'; }).join('') + '</div>' +
+      (cheg.length ? '<details class="mo-tri0" open><summary><span>Triagem inicial das chegadas</span><i>' + cheg.length + '</i><small>inteiro teor · categoria · ficha</small></summary><ol class="mo-l">' + cheg.map(item).join('') + '</ol></details>' : '') +
+      '<p class="mo-eb mo-eb2">' + esc((CAT.find(function (c) { return c[0] === fn; }) || CAT[0])[1]) + ' · ' + X.n + '</p>' +
+      '<div class="mo-tfs"><button type="button" data-ob-tf="" aria-pressed="' + !OB.tf + '">Todas <i>' + (X.itens || []).length + '</i></button>' + T.map(function (t) { return '<button type="button" data-ob-tf="' + esc(t) + '" aria-pressed="' + (OB.tf === t) + '">' + esc(String(t).replace(/^\[[^\]]+\]\s*/, '')) + ' <i>' + nT[t] + '</i></button>'; }).join('') + '</div>' +
+      (I.length ? '<ol class="mo-sl">' + I.slice(0, 300).map(function (x) { var it = x.inteiroTeor, ok = it && !/sem texto/i.test(it);
+        return '<li class="mo-nt mo-nt2' + (x.urg ? ' urg' : '') + '"><div class="mo-nt-h">' + cnjBt(x.cnj) + '<span class="mo-tg mo-cl">' + esc(x.cl || '') + '</span>' + (x.urg ? '<span class="mo-tg urg">' + esc(x.urgencia || 'urgência') + '</span>' : '') + '<span class="mo-d">' + esc(diasDe(x.desde)) + '</span></div>' +
+          '<small>' + esc([x.assunto, x.dest !== 'sem destino' ? x.dest : '', (x.pend || []).length ? 'pendência: ' + x.pend.join(', ') : '', x.cand ? 'candidato: ' + x.cand : '', x.apto ? 'apto' : ''].filter(Boolean).join(' · ')) + '</small>' +
+          '<small class="mo-tf"><i class="mo-itx ' + (ok ? 'ok' : 'pend') + '" title="Inteiro teor: ' + esc(it || 'não lido') + '">I</i> ' + esc(x.tarefa || 'sem tarefa') + (x.responsavel ? ' · ' + esc(x.responsavel) : '') + '</small></li>'; }).join('') + '</ol>' + (I.length > 300 ? '<p class="muted mo-vz">+' + (I.length - 300) + '</p>' : '') : '<p class="muted mo-vz">Nenhum processo nesta parte do funil.</p>') + '</section>';
   }
+  acSub.addEventListener('click', function (e) { var b = e.target.closest && e.target.closest('[data-mo-ac]'); if (b) irVista(b.dataset.moAc); });
   function pintarAcSub() {
     if (!acSub || !ACV[M.vista]) return;
     var nE = listaTodas().length, j = OB.j, nS = j && j.saidas ? Object.keys(j.saidas.cont || {}).reduce(function (a, k) { return a + j.saidas.cont[k]; }, 0) : null, nA = j && j.atualizacoes ? j.atualizacoes.djen.n + j.atualizacoes.datajud.n : null;
@@ -624,15 +637,23 @@
     var h = B.map(function (b) { return '<button type="button" role="tab" data-mo-ac="' + b[0] + '" aria-selected="' + (v === b[0]) + '">' + b[1] + (b[2] != null ? ' <i>' + b[2] + '</i>' : '') + '</button>'; }).join('');
     if (acSub.innerHTML !== h) acSub.innerHTML = h;
   }
-  acSub.addEventListener('click', function (e) { var b = e.target.closest && e.target.closest('[data-mo-ac]'); if (b) irVista(b.dataset.moAc); });
+  /* 0.88.39: as ações da triagem inicial das chegadas (Ler e preencher, confirmar, afastar) também aqui */
+  objHost.addEventListener('click', function (e) { var b = e.target.closest && e.target.closest('[data-mo]'); if (b && objHost.contains(b)) clique(b, e); });
+  objHost.addEventListener('submit', function (e) {
+    var f = e.target.closest && e.target.closest('[data-mo-form]'); if (!f) return;
+    e.preventDefault();
+    var k = f.dataset.moForm, fund = String(f.f.value || '').trim(); if (!fund) return;
+    decidir(k, 'afastada', fund).then(function () { M.afastar = ''; pintar(); }, function (er) { M.erro[k] = 'Não gravou: ' + er.message; pintar(); });
+  });
   objHost.addEventListener('click', function (e) {
-    var b = e.target.closest && e.target.closest('[data-ob],[data-ob-dias],[data-ob-so],[data-ob-tf],[data-ob-fo]'); if (!b) return;
+    var b = e.target.closest && e.target.closest('[data-ob],[data-ob-dias],[data-ob-so],[data-ob-tf],[data-ob-fo],[data-ob-fn]'); if (!b) return;
     if (b.dataset.ob === 'ler') return lerObjetos(true);
     if (b.dataset.ob === 'rel') { var tp = M.vista === 'atual' ? 'atualizacoes' : M.vista, pr = OB.dias === 1 ? 'dia' : OB.dias === 30 ? 'mes' : 'semana';
       chrome.tabs.create({ url: chrome.runtime.getURL('relatorio-monitoramento.html') + '?tipo=' + tp + (tp === 'ntri' ? '' : '&per=' + pr) }); return; }
     if (b.dataset.obDias) { OB.dias = +b.dataset.obDias; try { localStorage.setItem('hero-mon-sdias', String(OB.dias)); } catch (x) {} return lerObjetos(true); }
     if (b.dataset.obSo != null) { OB.so = OB.so === b.dataset.obSo ? '' : b.dataset.obSo; return pintarObjetos(); }
     if (b.dataset.obTf != null) { OB.tf = b.dataset.obTf; return pintarObjetos(); }
+    if (b.dataset.obFn) { OB.fn = b.dataset.obFn; OB.tf = ''; return pintarObjetos(); }
     if (b.dataset.obFo) { OB.fo = b.dataset.obFo; return pintarObjetos(); }
   });
   tarHost.addEventListener('click', function (e) {

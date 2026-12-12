@@ -4081,3 +4081,27 @@ html[data-tema=escuro] #gbn-app .gbn-es-t b,html[data-tema=escuro] #gbn-app .gbn
 #panel-mon #mon-delib-d>#mon-delib{padding:0 12px 10px}
 #panel-mon[data-mon]:not([data-mon="pautas"]) #mon-delib-d{display:none!important}
 html[data-tema=escuro] #panel-mon :is(#mon-radar.mon-radar,#mon-delib-d,#mon-gerir){background:#10222e;border-color:#24404f}
+/* 0.88.39 (pedido do gestor) · Monitoramento › Triagem: o funil da Triagem do Ex Officio e a triagem inicial das chegadas */
+#mon-obj .mo-num.mo-fun{grid-template-columns:repeat(4,minmax(0,1fr))}
+#mon-obj .mo-fun .mo-n span i{font-style:normal;color:#a8322a}
+#mon-obj .mo-tri0{margin:0 0 10px;border:1px solid var(--p53-line,#d8d3c6);border-left:3px solid var(--p53-gold,#a57829);border-radius:8px;background:var(--card,#fff)}
+#mon-obj .mo-tri0>summary{list-style:none;cursor:pointer;display:flex;align-items:baseline;gap:6px;padding:7px 10px}
+#mon-obj .mo-tri0>summary::-webkit-details-marker{display:none}
+#mon-obj .mo-tri0>summary span{font:600 9.5px/1.3 var(--cmt-mono,ui-monospace,monospace);letter-spacing:.12em;text-transform:uppercase;color:var(--p53-gold,#a57829)}
+#mon-obj .mo-tri0>summary i{font:700 10.5px var(--cmt-mono,ui-monospace,monospace);font-style:normal;color:var(--cmt-ink,#203b39)}
+#mon-obj .mo-tri0>summary small{margin-left:auto;font-size:10px;color:var(--cmt-muted,#5b666a)}
+#mon-obj .mo-tri0>ol.mo-l{margin:0;padding:0 10px 8px}
+#mon-obj .mo-eb2{margin:12px 0 0}
+#mon-obj .mo-itx{display:inline-grid;place-items:center;width:14px;height:14px;border-radius:3px;font:700 8.5px/1 var(--cmt-mono,ui-monospace,monospace);font-style:normal;vertical-align:1px}
+#mon-obj .mo-itx.ok{background:#e3f0ea;color:#2e7d55}#mon-obj .mo-itx.pend{background:#f3f1ea;color:#8a8474}
+#mon-obj .mo-nt .mo-tg:not(.urg){--k:#4f5d5a}
+html[data-tema=escuro] #mon-obj .mo-tri0{background:#10222e;border-color:#24404f;border-left-color:#e6c27a}
+#mon-obj .mo-nt.mo-nt2{display:block}
+#mon-obj .mo-nt2 .mo-nt-h{display:flex;align-items:center;gap:6px;min-width:0}
+#mon-obj .mo-nt2 .mo-nt-h .mo-tg{flex:none;width:auto;max-width:48%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#mon-obj .mo-nt2 .mo-nt-h .mo-d{margin-left:auto;flex:none}
+#mon-obj .mo-nt2 small{display:block;margin-top:1px}
+#mon-obj .mo-nt2 .mo-nt-h .mo-cnj{flex:none;white-space:nowrap}
+#mon-obj .mo-nt2 .mo-nt-h .mo-tg.urg{flex:0 1 auto;min-width:0;max-width:none}
+#mon-obj .mo-tri0 .mo-l{list-style:none;margin:0;padding:0 10px 8px;display:flex;flex-direction:column;gap:0}
+#mon-obj .mo-tri0 .mo-it{display:flex;flex-direction:column;gap:3px}

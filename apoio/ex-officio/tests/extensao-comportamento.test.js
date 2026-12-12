@@ -455,7 +455,7 @@ test('Pauta abre o Controle de pauta do site; Solicitações e Sustentações no
     await pg.waitForFunction(() => !document.getElementById('panel-mon').hidden, null, { timeout: 15000 });
     await pg.waitForFunction(() => document.querySelectorAll('#hero-area-header-tabs [data-gb="vig"]').length === 1, null, { timeout: 15000 });
     /* 0.88.35: o Monitoramento separado pelo objeto — Acervo (entradas, saídas, atualizações do DataJud e do DJEN) · Não triados · Minutas e votos · Vigiados */
-    assert.deepEqual(await faixa(), ['Acervo', 'Não triados', 'Minutas e votos', 'Vigiados']);
+    assert.deepEqual(await faixa(), ['Acervo', 'Triagem', 'Minutas e votos', 'Vigiados']);
     await pg.click('#hero-area-header-tabs [data-gb="acervo"]'); await pg.click('#mon-acsub [data-mo-ac="chegadas"]');
     await pg.waitForFunction(() => !document.getElementById('panel-mon').hidden && /Tarefas de chegada/.test(document.getElementById('mon-app').textContent), null, { timeout: 15000 });
     assert.equal(await pg.$eval('#tab-mon', e => e.getAttribute('aria-selected')), 'true', 'o Monitoramento fica marcado');
@@ -468,9 +468,13 @@ test('Pauta abre o Controle de pauta do site; Solicitações e Sustentações no
       await pg.waitForFunction((v) => document.getElementById('panel-mon').dataset.mon === v && !document.getElementById('mon-obj').hidden && document.getElementById('mon-tarefas').hidden, v, { timeout: 15000 }); }
     for (const v of ['ntri']) { await pg.click('#hero-area-header-tabs [data-gb="' + v + '"]');
       await pg.waitForFunction((v) => document.getElementById('panel-mon').dataset.mon === v && !document.getElementById('mon-obj').hidden && document.getElementById('mon-tarefas').hidden, v, { timeout: 15000 }); }
+    /* 0.88.39: a Triagem com o funil da Triagem do Ex Officio e o atalho para ela */
+    await pg.waitForFunction(() => document.querySelectorAll('#mon-obj [data-ob-fn]').length === 4, null, { timeout: 15000 });
+    assert.deepEqual(await pg.$$eval('#mon-obj [data-ob-fn] span', L => L.map(e => e.textContent.replace(/ ·.*/, ''))), ['Não triados', 'Com pendência', 'Prontos · monocrática'.replace(/ ·.*/, ''), 'Prontos · sessão'.replace(/ ·.*/, '')]);
+    assert.ok(await pg.$('#mon-obj a[href$="/#triagem"]'), 'atalho para a Triagem do Ex Officio');
     await pg.click('#hero-area-header-tabs [data-gb="vig"]');
     await pg.waitForFunction(() => !document.getElementById('panel-mon').hidden && document.getElementById('panel-mon').dataset.mon === 'sens', null, { timeout: 15000 });
-    assert.deepEqual(await faixa(), ['Acervo', 'Não triados', 'Minutas e votos', 'Vigiados']);
+    assert.deepEqual(await faixa(), ['Acervo', 'Triagem', 'Minutas e votos', 'Vigiados']);
     await pg.waitForSelector('#mon-lista .mo-vig [data-mo-vig="metas"]', { timeout: 15000 });
     assert.equal(await pg.$('#mon-vistas [data-mo-v]'), null, 'as abas Chegadas | Pautas saíram do painel');
     await pg.click('#mon-lista .mo-vig [data-mo-vig="metas"]');

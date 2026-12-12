@@ -42,7 +42,7 @@
   /* 0.88.35 (pedido do gestor): separado pelo objeto monitorado — Acervo (entradas, com as urgências, e saídas do gabinete — votos
      liberados, decisões assinadas, publicações e quem deixou as tarefas —, com o painel das atualizações do DataJud e do DJEN) ·
      Não triados · Minutas e votos (estado das minutas e liberação dos votos das pautas ativas, app e PJe) · Vigiados */
-  var MV = [['acervo', 'Acervo', 'Acervo: entradas (com as urgências) e saídas do gabinete, e as atualizações do DataJud e do DJEN'], ['ntri', 'Não triados', 'Processos nas tarefas da triagem ainda não triados, urgências primeiro'], ['pautas', 'Minutas e votos', 'Estado das minutas e liberação dos votos das pautas ativas (app e PJe), com as deliberações da pauta'], ['vig', 'Vigiados', 'Vigiados: casos sensíveis, Metas do CNJ e sobrestados'], ['mono', 'Monocráticas', 'Monocráticas terminativas: minutadas, assinadas e publicadas']];
+  var MV = [['acervo', 'Acervo', 'Acervo: entradas (com as urgências) e saídas do gabinete, e as atualizações do DataJud e do DJEN'], ['ntri', 'Triagem', 'Triagem: o funil da Triagem do Ex Officio (não triados, com pendência, prontos para monocrática e para sessão) e a triagem inicial das chegadas'], ['pautas', 'Minutas e votos', 'Estado das minutas e liberação dos votos das pautas ativas (app e PJe), com as deliberações da pauta'], ['vig', 'Vigiados', 'Vigiados: casos sensíveis, Metas do CNJ e sobrestados'], ['mono', 'Monocráticas', 'Monocráticas terminativas: minutadas, assinadas e publicadas']];
   var ACK = { chegadas: 1, tarefas: 1, saidas: 1, atual: 1 };
   var VIGK = { sens: 1, metas: 1, sobr: 1 };
   function vista() { return aberto('panel-mon') ? ((window.MutaMonitor && MutaMonitor.vista && MutaMonitor.vista()) || 'chegadas') : G.dec ? 'del' : 'gab'; }
@@ -59,7 +59,7 @@
     if (pode(q)) CL.push(['del', 'Deliberações' + (nd.n ? ' ' + nd.n : ''), 'Deliberações da pauta e decisões a assinar' + (nd.u ? ', ' + nd.u + ' com urgência' : '')]);
     if (mon()) MO = MV.filter(function (b) { return b[0] !== 'mono'; }).map(function (b) { return b[0] === 'acervo' ? ['acervo', 'Acervo' + (c.n ? ' ' + c.n : ''), c.n ? c.n + (c.n === 1 ? ' chegada' : ' chegadas') + (c.urg ? ', ' + c.urg + ' com urgência' : '') + ' · ' + b[2] : b[2]] : b; });
     if (mon()) CL.push(MV[4]); /* 0.88.34: Monocráticas nas Deliberações */
-    var QV = { gab: 'o Calendário', del: 'as Deliberações', acervo: 'o Acervo', chegadas: 'o Acervo', tarefas: 'o Acervo', saidas: 'o Acervo', atual: 'o Acervo', ntri: 'os Não triados', vig: 'os Vigiados', sens: 'os Vigiados', metas: 'os Vigiados', sobr: 'os Vigiados', mono: 'as Monocráticas', pautas: 'as Minutas e votos' };
+    var QV = { gab: 'o Calendário', del: 'as Deliberações', acervo: 'o Acervo', chegadas: 'o Acervo', tarefas: 'o Acervo', saidas: 'o Acervo', atual: 'o Acervo', ntri: 'a Triagem', vig: 'os Vigiados', sens: 'os Vigiados', metas: 'os Vigiados', sobr: 'os Vigiados', mono: 'as Monocráticas', pautas: 'as Minutas e votos' };
     /* 0.88.25 (pedido do gestor): uma faixa só com todas as subabas do Gabinete, como a do Repertório */
     var B = gr === 'mon' ? MO : gr === 'cl' ? CL.filter(function (b) { return b[0] === 'del' || b[0] === 'mono'; }) : [];
     var vs = VIGK[v] ? 'vig' : ACK[v] ? 'acervo' : v;
