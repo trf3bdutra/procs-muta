@@ -6,7 +6,7 @@
   "arquivo": "acervo/fonte.json",
   "chave": "processo"
  },
- "atualizado_em": "2026-12-12T08:46:52.076Z",
+ "atualizado_em": "2026-12-12T08:47:04.220Z",
  "registros": [
   {
    "processo": "0000011-75.2025.4.03.6000",
@@ -94849,11 +94849,11 @@
     "Sentença - Resultado": "",
     "Sentença - Fundamento": "",
     "Sentença - Providências": "",
-    "Contrarrazões - Situação": "",
+    "Contrarrazões - Situação": "apresentadas",
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-12T08:46:52.076Z",
+    "atualizado_em": "2026-12-12T08:47:04.220Z",
     "Outras peças": [
      {
       "tipo": "Contrarrazões (P CONTRARRAZÕES 3445364820 EM 03/11/2026 14:32:03)",
@@ -94889,6 +94889,24 @@
       "tipo": "Petição Inicial",
       "ids": "388197367",
       "data": "2026-07-23"
+     }
+    ],
+    "Recursos": [
+     {
+      "parte": "agravante",
+      "ids": "391961725",
+      "data": "2026-08-14",
+      "teses": "o ponto central do recurso\nnulidade da decisão monocrática por fundamentação deficiente – art. 489, § 1º, do CPC\ndecisão anulada\na probabilidade do direito decorre da ausência de responsabilização pessoal individualizada\no parecer da serur torna objetivamente controvertida a condenação integral\na prova complementar e o pedido de diligência exigiam exame substancial\no controle judicial pretendido é de legalidade, não de substituição técnica do tcu\no perigo de dano deixou de ser",
+      "pedidos": "o conhecimento do presente Agravo Interno , por ser cabível e tempestivo\na intimação da Agravada para apresentar manifestação, nos termos do art. 1.021, § 2º, do CPC\nem juízo de retratação , a reforma da decisão de ID 388362566, para conceder a tutela recursal requerida no Agravo de Instrumento\na suspensão imediata dos efeitos dos Acórdãos nº 2.142/2018, 4.445/2018 e 1.607/2022, todos da 1ª Câmara do Tribunal de Contas da União, até o julgamento do Agravo de Instrumento ou ulterior deliberação judicial\nque a medida alcance a suspensão da exigibilidade do débito , dos efeitos do protesto, de qualquer cobrança judicial ou extrajudicial e de inscrições restritivas vinculadas aos acórdãos impugnados\no reconhecimento da suspensão da exigibilidade do título executado nos autos nº 5001031-79.2026.4.03.6000 , com comunicação urgente ao Juízo da 1ª Vara Federal de Campo Grande/MS para suspensão do curso da execução e de atos executivos, constritivos ou expropriatórios\nque a União se abstenha de promover ou manter inscrição do nome do Agravante em CADIN, SIAFI, CAUC, CEIS, CNEP ou outros cadastros restritivos relacionados ao débito, bem como de promover nova inscrição em dívida ativa ou nova cobrança fundada nos acórdãos impugnados\nnão havendo retratação, a submissão do recurso ao julgamento colegiado , para que a Turma Regional de Mato Grosso do Sul lhe dê integral provimento e conceda o efeito suspensivo pleiteado"
+     }
+    ],
+    "Contrarrazões": [
+     {
+      "parte": "União",
+      "ids": "408467637",
+      "data": "2026-11-03",
+      "teses": "caráter meramente opinativo dos pareceres da unidade técnica e do princípio do livre convencimento; inocorrência de cerceamento de defesa no processo de controle externo; limites do controle judicial dos atos do tribunal de contas da união e da fundamentação legal e constitucional aplicável; inexistência dos requisitos autorizadores da tutela provisória e do exercício regular de direito",
+      "pedidos": "27 . Ante todo o exposto, pugna a União Federal pelo total conhecimento e desprovimento do agravo de instrumento, bem como do agravo interno, mantendo-se integralmente a respeitável decisão original agravada, bem assim a monocrática proferida pelo ilustre Desembargador Federal Relator, que…"
      }
     ]
    },
