@@ -2750,7 +2750,8 @@ document.addEventListener('click',function(e){var b=e.target&&e.target.closest?e
 document.addEventListener('click',function(e){var t=e.target&&e.target.closest?e.target.closest('[data-pv-abrir-enc]'):null;if(!t||!hpAtivo())return;e.preventDefault();e.stopImmediatePropagation();if(window.MutaAbas)window.MutaAbas.ir('pront');G.hp='tri';G.aba='Processo';render();},true);
 document.addEventListener('click',function(e){var t=e.target&&e.target.closest?e.target.closest('#tab-min'):null;if(t)setTimeout(function(){hpCorretor();},0);});
 function hpRender(st0){if(G.hp==='caso'){G.hpVerso=true;G.hp='tri';}if(!G.hp||!HP_ABAS.some(function(a){return a[0]===G.hp;}))G.hp='tri';var corpo=hpCorpo(G.hp);
-  return '<div class="hp">'+hpCabeca()+hpAbas()+st0+'<div class="gbody hp-body" data-hp-aba="'+G.hp+'">'+corpo+'</div>'+hpFicha()+hpDock()+'</div>';}
+  /* 0.88.7 (pedido do gestor): a cor da Minuta muda com o destino — acórdão em lilás, monocrática em roxo azulado (.hp-mono) */
+  return '<div class="hp'+(destino()==='monocratica'?' hp-mono':'')+'">'+hpCabeca()+hpAbas()+st0+'<div class="gbody hp-body" data-hp-aba="'+G.hp+'">'+corpo+'</div>'+hpFicha()+hpDock()+'</div>';}
 /* 0.86.7 (pedido do gestor) · faixa do pé do Prontuário no padrão da faixa da Conformidade (Produção): Acompanhamento
    (sinalizações) | Anotações (questões, sínteses e notas), cada uma expande o seu painel; abrir uma fecha a outra. */
 function hpDockAb(){if(G.hpDock==null){try{G.hpDock=localStorage.getItem('hero-pront-dock')||'';}catch(e){G.hpDock='';}}return G.hpDock;}

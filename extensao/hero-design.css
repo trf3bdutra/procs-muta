@@ -3188,3 +3188,15 @@ html body #gab#gab .hp-dock-b .hp-dock-nt :is(textarea,input[type=text]):focus{o
 #gab#gab .hp-tabs{display:grid!important;grid-template-columns:1fr 1fr}
 #gab#gab .hp-tabs>.hp-tab2{min-width:0;overflow:hidden}
 #gab#gab .hp-tab2 small{display:block;max-width:100%;box-sizing:border-box;padding:0 4px;text-align:center}
+/* 0.88.7 (pedido do gestor) · Minuta em roxo azulado: lilás no acórdão (colegiado), roxo mais azulado na monocrática */
+#gab{--k-min:hsl(262 42% 54%)!important;--k-min-c:hsl(262 55% 95%)!important}
+#gab .hp.hp-mono{--k-min:hsl(244 46% 52%)!important;--k-min-c:hsl(244 60% 95%)!important}
+html[data-tema=escuro] #gab{--k-min:hsl(262 55% 74%)!important;--k-min-c:hsl(262 28% 21%)!important}
+html[data-tema=escuro] #gab .hp.hp-mono{--k-min:hsl(244 60% 74%)!important;--k-min-c:hsl(244 28% 21%)!important}
+/* 0.88.7 (pedido do gestor) · dúvida e devolutiva no fluxo das etapas: forma cinza, no tom da linha; só o símbolo acende na cor; aberto, a borda ganha a cor */
+#gab#gab#gab .hp-ac[data-hp-ac]{background:var(--hp-card,#fff)!important;border:1px solid var(--hp-linha,#d8d3c6)!important}
+#gab#gab#gab .hp-ac[data-hp-ac=duv]{color:var(--k-duv)!important}
+#gab#gab#gab .hp-ac[data-hp-ac=dev]{color:var(--k-dev)!important}
+#gab#gab#gab .hp-ac[data-hp-ac=duv]:is(.on,:hover){border-color:var(--k-duv)!important;background:var(--k-duv-c)!important;color:var(--k-duv)!important}
+#gab#gab#gab .hp-ac[data-hp-ac=dev]:is(.on,:hover){border-color:var(--k-dev)!important;background:var(--k-dev-c)!important;color:var(--k-dev)!important}
+html[data-tema=escuro] #gab#gab#gab .hp-ac[data-hp-ac]{background:transparent!important;border-color:#1e3747!important}
