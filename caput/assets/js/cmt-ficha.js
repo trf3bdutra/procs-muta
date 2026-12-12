@@ -1432,6 +1432,8 @@ function pendencias() {
 function ensureHost() {
   if (host && doc.body.contains(host)) return host;
   host = doc.createElement('div'); host.id = 'cmt-fx'; host.setAttribute('aria-hidden', 'true');
+  /* menu do tipo de julgamento no cabeçalho: o quadro abre fixo, logo abaixo da pílula (a coluna do caso corta o que transborda) */
+  host.addEventListener('toggle', function (e) { var d = e.target; if (!d.classList || !d.classList.contains('fx-tj-menu') || !d.open) return; var s = d.querySelector('summary'), p = d.querySelector('.fx-tj-pop'); if (!s || !p) return; var r = s.getBoundingClientRect(); p.style.top = Math.round(r.bottom + 4) + 'px'; p.style.left = Math.round(Math.min(r.left, innerWidth - 240)) + 'px'; }, true);
   host.addEventListener('click', onClick); host.addEventListener('change', onChange); host.addEventListener('input', onInput); host.addEventListener('paste', onPastePostit);
   host.addEventListener('dragover', function (ev) { if (!ST.teor || ST.view !== 'ficha') return; if ([].slice.call((ev.dataTransfer && ev.dataTransfer.types) || []).indexOf('Files') >= 0) { ev.preventDefault(); host.classList.add('is-drop'); } });
   host.addEventListener('dragleave', function (ev) { if (ev.target === host || !host.contains(ev.relatedTarget)) host.classList.remove('is-drop'); });
@@ -1481,6 +1483,8 @@ function render() {
   var b2 = host.querySelector('.fx2-body'), nv = host.querySelector('.fx2-nav'), sel = host.querySelector('.fx2-nav [aria-selected="true"]');
   if (b2) { b2.scrollTop = tb !== undefined && tb !== ST.tab && nv ? Math.min(yb, nv.offsetTop - b2.offsetTop) : yb; }
   if (sel && sel.parentNode.scrollWidth > sel.parentNode.clientWidth) sel.parentNode.scrollLeft = sel.offsetLeft - (sel.parentNode.clientWidth - sel.offsetWidth) / 2;
+  /* linha única das Etapas: se não couber, rola até deixar o "agora" à vista */
+  var tr1 = host.querySelector('.fx2-tr1'), ag = tr1 && tr1.querySelector('li[aria-current]'); if (tr1 && ag && tr1.scrollWidth > tr1.clientWidth) tr1.scrollLeft = Math.max(0, ag.offsetLeft - tr1.clientWidth / 2 + ag.offsetWidth / 2);
   render._tab = ST.tab;
 }
 /* 12/12/2026 (pedido do gestor): o pronunciamento do processo com a cor registrada no vocabulário único (vocabulario.json › cores),
@@ -1511,7 +1515,7 @@ function faixa() {
 }
 function abas() {
   var P = pendencias(), L = [['resumo', 'Resumo', 0]];
-  (F().abas || []).forEach(function (a) { if (a.aba === PAUTA) return; var n = a.aba === CE ? (ST.v2 ? ativos().filter(function (g) { return g !== 'monocratica'; }).length : ativos().length + P.filter(function (p) { return p[1] === PAUTA; }).length) : P.filter(function (p) { return p[1] === a.aba || (ST.v2 && a.aba === 'Produção' && p[1] === PAUTA); }).length; L.push([a.aba, a.aba === CE ? ROT_CE : a.aba, n, a.aba === CE]); });
+  (F().abas || []).forEach(function (a) { if (a.aba === PAUTA) return; var n = a.aba === CE ? (ST.v2 ? ativos().filter(function (g) { return g !== 'monocratica'; }).length : ativos().length + P.filter(function (p) { return p[1] === PAUTA; }).length) : P.filter(function (p) { return p[1] === a.aba || (ST.v2 && a.aba === 'Produção' && p[1] === PAUTA); }).length; if (a.aba === 'Produção') L.push(['Julgamento', 'Julgamento', 0]); L.push([a.aba, a.aba === CE ? (ST.v2 ? 'Monitoramento' : ROT_CE) : a.aba, n, a.aba === CE]); if (a.aba === 'Processo') L.push(['Autos', 'Autos', 0]); });
   if(!L.some(function(a){return a[0]==='Histórico';}))L.push(['Histórico','Histórico',0]);
   return L;
 }
@@ -1520,6 +1524,64 @@ function abas() {
 var FX2_SO_LADO = ['Liberação para a sessão'];
 var FX2_COR = { Pautado: 'p', Minutado: 'm', Corrigido: 'c', Liberado: 'l', 'Sessão': 's', Assinado: 'a', Publicada: 's' };
 var FX2_IC = { Pautado: '<rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M9 3v4M15 3v4"/>', Minutado: '<path d="M4 20h4L19 9l-4-4L4 16v4z"/>', Corrigido: '<path d="M5 12.5l4.5 4.5L19 7.5"/>', Liberado: '<path d="M4 12l15-7-5 15-3-6z"/>', 'Sessão': '<path d="M12 3v18M5 7h14M7 7l-3 7h6zM17 7l-3 7h6z"/>', Assinado: '<path d="M4 17c3-6 5-9 7-9s0 8 2 8 2-4 4-4 2 3 4 3M4 21h16"/>', Publicada: '<path d="M6 3h9l4 4v14H6z"/><path d="M9 12h7M9 16h5"/>' };
+/* paleta das fases e destinos (12/12/2026, pedido do gestor): destinos pela cor do pronunciamento final — colegiado = acórdão #33b46d, monocrática = monocrática terminativa #3360b4 —, outro destino azul-aço;
+   entrada ouro, triagem petróleo, pendência âmbar, sobrestamento ameixa, ED terracota, recursos internos tijolo, prazos e expedientes cinza.
+   As etapas da produção seguem as cores e os símbolos das Etapas da HERO (--k-*): minuta, dúvida, correção, devolutiva, liberação. Variáveis --fl-* e --k-* em ficha-dialogo.css. */
+var FX_FL = { ic: '#b23a2e', desp: 'var(--pr-desp)', int: 'var(--pr-int)', ent: 'var(--fl-ent)', tri: 'var(--fl-tri)', pen: 'var(--fl-pen)', ok: 'var(--k-lib)', sessao: 'var(--fl-ses)', monocratica: 'var(--fl-mon)', outro: 'var(--fl-out)', sob: 'var(--fl-sob)', ed: 'var(--fl-ed)', ai: 'var(--fl-ai)',
+  min: 'var(--k-min)', duv: 'var(--k-duv)', rev: 'var(--k-rev)', dev: 'var(--k-dev)', lib: 'var(--k-lib)' };
+/* 12/12/2026 (pedido do gestor): símbolos do destino — colegiado (o tribunal: frontão e três colunas) e monocrática terminativa (a coluna com a pena) */
+var FX_IC = { col: '<path d="M3 9 12 4l9 5z"/><path d="M4.5 11h15"/><path d="M7 13v5M12 13v5M17 13v5"/><path d="M4 20h16"/>', mono: '<path d="M5 3.5h14"/><circle cx="5.5" cy="5" r="1.5"/><circle cx="18.5" cy="5" r="1.5"/><path d="M8 7h8"/><path d="M9 9v4M12 9v4M15 9v4"/><path d="M8.5 14.5h7l1 2.5L12 22l-4.5-5z"/><path d="M12 18.2V22"/><circle cx="12" cy="17.3" r=".7"/>', ato: '<path d="M7 4h10M7 20h10M9 8h6M9 12h6M9 16h4"/>', ic: '<path d="M12 3 2 20h20z" stroke="#a9a293"/><path d="M12 10v4M12 17h.01"/>', ent: '<path d="M3 12h11"/><path d="M10 8l4 4-4 4"/><path d="M15 4h4a1 1 0 0 1 1 1v14a1 1 0 0 1-1 1h-4"/>', dc: '<path d="M7 3h8l4 4v14H7z"/><path d="M15 3v4h4M10 12h6M10 16h6"/>', tri: '<path d="M3 5h18l-7 8v6l-4 2v-8z"/>',
+  ins: '<path d="M12 8v5M12 16.5v.5"/><path d="M10.3 3.9 2.6 17.5A2 2 0 0 0 4.3 20.5h15.4a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/>', apr: '<path d="M12 3v18M5 7h14M7 7l-3 7h6zM17 7l-3 7h6z"/>', sob: '<rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/>',
+  et: '<path d="M4 12h4l3-8 4 16 3-8h2"/>', min: '<path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/>', rev: '<path d="M20 6 9 17l-5-5"/>', env: '<path d="M22 2 11 13"/><path d="M22 2 15 22l-4-9-9-4z"/>',
+  ass: '<path d="M3 21c3-1 5-4 6-7l3 3c-3 1-6 3-7 6z"/><path d="M14 4l6 6-5 5-6-6z"/>', pau: '<rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M9 3v4M15 3v4"/>', pub: '<path d="M6 3h9l4 4v14H6z"/><path d="M9 12h7M9 16h5"/>', ok: '<path d="M5 12.5l4.5 4.5L19 7.5"/>' };
+var FX_ETK = { Pautado: ['pau', 'sessao'], Minutado: ['min', 'min'], Corrigido: ['rev', 'rev'], Liberado: ['env', 'lib'], 'Sessão': ['col', 'sessao'], Assinado: ['ass', 'lib'], Publicada: ['mono', 'monocratica'] };
+var FX_DEST_ROT = { sessao: 'Colegiado', monocratica: 'Monocrática', outro: 'Outro destino' };
+/* fase recursal atual pelo tipo de julgamento: ED (terracota) e recursos internos — agravo interno, juízo de retratação — (tijolo) */
+function fxFaseRec() { var j = N(val('triagem', 'Tipo de Julgamento') || val('triagem', 'Padrão - Espécie'));
+  return /embargos de declara|\bed\b/.test(j) ? ['ed', 'Embargos de declaração'] : /agravo interno|agint|retratac/.test(j) ? ['ai', /retratac/.test(j) ? 'Juízo de retratação' : 'Agravo interno'] : null; }
+/* linha da triagem: chegada, autos, análise, pendências (instrução e apreciação, com a resolução), sobrestamento e o destino definido */
+function fluxoTri() { var f = fo(), t = function (k) { return val('triagem', k); }, ent = /recebidos da unidade|triagem de gabinete|analisar tipo de decis|recebidos com ed|recebidos com embargos/i.test(S(f.tarefa_atual));
+  var cheg = iso(ent ? f.data_entrada_tarefa : (f['data_distribuição'] || f.data_distribuicao || f.Data_Distribuicao || f.data_entrada_tarefa));
+  var dd = destinoDef(), conf = iso(t('Destino - Confirmado em')), triado = S(t('Status da triagem')) === 'Triado', item = !!(sessoes()[0] || {}).item, destinado = !!conf || (!!dd && triado) || item || !!iso(val('producao', 'MINUTADO'));
+  var lido = !!S(val('origem', 'Autos - Inteiro teor'));
+  var L = [{ etapa: 'Chegada', k: 'ent', ic: 'ent', feito: true, quando: brD(cheg) || '—', quem: ent ? 'tarefa de entrada' : 'distribuição' },
+    { etapa: 'Autos', k: 'tri', ic: 'dc', feito: lido, quando: lido ? S(val('origem', 'Autos - Inteiro teor')).replace(/ em peças secundárias| sem texto/, '') : 'a ler', fixo: true },
+    { etapa: 'Análise', k: 'tri', ic: 'tri', feito: triado || destinado, quando: triado || destinado ? 'feita' : 'a triar', quem: t('Destino - Confirmado por') }];
+  /* 12/12/2026 (pedido do gestor): cada pendência (quadrado) seguida dos atos ligados a ela (quadrado tracejado); atos sem pendência depois */
+  var RAW = S(t('O que falta sanar')).split(/\n+/).map(function (x) { return x.trim(); }).filter(Boolean), TR = (fxTrMap() || { passos: [] }).passos.filter(function (p) { return p && p.tipo === 'ato' && p.previo; }), usados = [];
+  var atoNo = function (p) { var pr = N(p.pronunciamento || p.texto), k = /interloc|urgenc/.test(pr) ? 'int' : /despacho/.test(pr) ? 'desp' : 'tri';
+    return { etapa: k === 'int' ? 'Interloc.' : k === 'desp' ? 'Despacho' : 'Ato gab.', k: k, ic: 'ato', feito: !!p.feito, quando: p.feito ? 'proferido' : 'a proferir', quem: [p.pronunciamento, p.teor || p.texto, p.fundamento].filter(Boolean).join(' · '), pend: true, ato: true }; };
+  RAW.slice(0, 3).forEach(function (l) { var p = fxPd(l), ap = p.t === 'apr', base = l.replace(/^✓\s*/, '');
+    L.push({ etapa: ap ? 'Apreciação' : p.t === 'inst' ? 'Instrução' : 'Pendência', k: p.ok ? 'ok' : 'pen', ic: p.ok ? 'ok' : ap ? 'apr' : 'ins', feito: p.ok, quando: p.ok ? (ap ? 'apreciada' : 'sanada') : 'aberta', quem: (p.obj ? p.obj + ' · ' : '') + p.txt, pend: true });
+    TR.forEach(function (a, j) { if (usados.indexOf(j) < 0 && S(a.pendencia).replace(/^✓\s*/, '') === base) { usados.push(j); L.push(atoNo(a)); } }); });
+  if (RAW.length > 3) { var R3 = RAW.slice(3).map(fxPd); L.push({ etapa: '+' + (RAW.length - 3), k: 'pen', ic: 'ins', feito: R3.every(function (p) { return p.ok; }), quando: 'pendências', quem: R3.map(function (p) { return p.txt; }).join(' · '), pend: true }); }
+  TR.forEach(function (a, j) { if (usados.indexOf(j) < 0 && (RAW.length <= 3 || !S(a.pendencia))) L.push(atoNo(a)); });
+  var P = RAW.map(fxPd);
+  if (vale('sobrestamento')) L.push({ etapa: 'Sobrestado', k: 'sob', ic: 'sob', feito: false, quando: S(val('controles', 'Sobrestamento - Tema')) || 'suspenso', quem: val('controles', 'Sobrestamento - Motivo'), sob: true });
+  L.push({ etapa: 'Destino', k: dd || 'sessao', ic: dd === 'monocratica' ? 'mono' : dd === 'sessao' ? 'col' : 'et', feito: destinado, quando: dd ? FX_DEST_ROT[dd] : 'a definir', quem: brD(conf), destino: true, semCor: !dd });
+  var k = -1; L.forEach(function (s, j) { if (k < 0 && !s.feito && !s.fixo && !s.pend) k = j; s.atual = j === k; });
+  return { L: L, destinado: destinado, abertas: P.filter(function (p) { return !p.ok; }).length }; }
+function fxTrilha(L, rot, cor, sub) { var n = L.length, iCur = L.findIndex(function (x) { return !x.feito && !x.fixo; }), p = n > 1 ? Math.round(Math.max(0, iCur < 0 ? n - 1 : iCur) / (n - 1) * 100) : 0;
+  return '<div class="fx2-tr" style="--T:' + cor + '"><p class="fx2-trh"><b>' + E(rot) + '</b>' + (sub ? '<span>' + sub + '</span>' : '') + '</p><ol class="fx2-et" style="--n:' + n + ';--p:' + p + '%" aria-label="' + E(rot) + '"><i class="fx2-ln"><i></i></i>' +
+    L.map(function (x) { var c = x.semCor ? '#9aa3a8' : FX_FL[x.k] || '#9aa3a8', q = S(x.quando);
+      return '<li class="' + (x.pend ? 'is-pd ' + (x.feito ? '' : 'is-open ') : '') + (x.feito ? 'is-done' : x.atual ? 'is-cur' : '') + (x.sob ? ' is-sob' : '') + '" style="--C:' + c + '"' + (x.atual ? ' aria-current="step"' : '') + ' title="' + E([x.etapa, x.quem, x.quando].filter(Boolean).join(' · ')) + '">' + (x.atual ? '<em class="fx2-ag">agora</em>' : '') + '<span class="fx2-c">' + fx2Sv(x.feito && !x.pend && x.ic !== 'ent' ? FX_IC.ok : FX_IC[x.ic] || '', 14) + '</span><b>' + E(x.etapa) + '</b><small>' + E(/^\d{2}\/\d{2}\/\d{4}$/.test(q) ? q.slice(0, 5) : q && !/^(sem data|pendente|aguardando|sem sessão)$/.test(q) ? q : '—') + '</small></li>'; }).join('') + '</ol></div>'; }
+/* 12/12/2026 (pedido do gestor): uma linha só, da chegada ao destino final — entrada e triagem, pendências e resoluções, destino definido e as etapas do julgamento —,
+   com as faixas de cada fase em cima (cor da fase) e um só "agora" */
+function fxEtCont(FL) { var T = fluxoTri().L.filter(function (x) { return !x.pend && !x.sob; }), L = T.concat(FL); return L.filter(function (x) { return x.feito; }).length + ' de ' + L.length; }
+function fxTrilhas(FL) { var T = fluxoTri(), dd = destinoDef(), d = destino(), fr = fxFaseRec(), cor = FX_FL[d] || FX_FL.sessao;
+  var P = FL.map(function (x) { var m = FX_ETK[x.etapa] || ['et', d]; return { etapa: x.etapa === 'Minutado' ? 'Minuta' : x.etapa === 'Corrigido' ? (d === 'monocratica' ? 'Revisão' : 'Correção') : x.etapa === 'Liberado' ? 'Liberação' : x.etapa === 'Assinado' ? 'Assinada' : x.etapa, ic: m[0], k: x.destino ? d : m[1], feito: x.feito, quando: x.quando, quem: x.quem, semCor: !dd && !x.feito, fim: !!x.destino }; });
+  var L = T.L.concat(P), n = L.length, nT = T.L.length, cur = -1;
+  L.forEach(function (x, j) { x.atual = false; if (cur < 0 && !x.feito && !x.fixo && !x.pend && (j < nT || T.destinado)) cur = j; });
+  /* intercorrências em aberto (moldura triangular) entram no ponto do "agora": retêm o andamento */
+  var IC = S(val('triagem', 'Intercorrências')).split(/\n+/).map(function (x) { return x.trim(); }).filter(function (x) { return x && !/^✓/.test(x); }).map(function (x) { return { etapa: 'Intercorr.', k: 'ic', ic: 'ic', feito: false, quando: 'em aberto', quem: x, pend: true, icor: true }; });
+  if (IC.length) { var at = cur >= 0 ? cur : L.length; L.splice.apply(L, [at, 0].concat(IC)); if (cur >= 0) cur += IC.length; if (at < nT) nT += IC.length; n = L.length; }
+  if (cur >= 0) L[cur].atual = true;
+  var p = n > 1 ? Math.round(Math.max(0, cur < 0 ? n - 1 : cur) / (n - 1) * 100) : 0, b = n > 1 ? Math.round((nT - 1) / (n - 1) * 100) : 100;
+  var corJ = dd ? cor : '#9aa3a8', rot2 = (dd ? FX_DEST_ROT[dd] : 'Julgamento · destino a definir');
+  var seg = '<div class="fx2-segs" style="--n:' + n + '"><span style="grid-column:1/span ' + nT + ';--T:var(--fl-tri)"><b>Entrada e triagem</b>' + (T.abertas ? '<small>' + T.abertas + ' pend.</small>' : '') + '</span><span style="grid-column:' + (nT + 1) + '/span ' + (n - nT) + ';--T:' + corJ + '">' + (dd === 'sessao' || dd === 'monocratica' ? fx2Sv(dd === 'sessao' ? FX_IC.col : FX_IC.mono, 11) : '') + '<b>' + E(dd ? 'Julgamento · ' + rot2 : rot2) + '</b>' + (fr ? '<i style="--F:' + FX_FL[fr[0]] + '">' + E(fr[0] === 'ed' ? 'ED' : fr[1] === 'Agravo interno' ? 'AgInt' : 'JR') + '</i>' : '') + '</span></div>';
+  return '<div class="fx2-tr fx2-tr1" style="--T:var(--fl-tri);--T2:' + corJ + ';--b:' + b + '%">' + seg + '<ol class="fx2-et" style="--n:' + n + ';--p:' + p + '%;--bb:' + (p > 0 ? Math.round(b / p * 1000) / 10 : 100) + '%" aria-label="Etapas do processo"><i class="fx2-ln"><i></i></i>' +
+    L.map(function (x, j) { var c = x.semCor ? '#9aa3a8' : FX_FL[x.k] || '#9aa3a8', q = S(x.quando);
+      return '<li class="' + (x.pend ? 'is-pd ' + (x.feito ? '' : 'is-open ') : '') + (x.ato ? 'is-ato ' : '') + (x.icor ? 'is-ic ' : '') + (x.feito ? 'is-done' : x.atual ? 'is-cur' : '') + (x.sob ? ' is-sob' : '') + (j === nT ? ' is-j0' : '') + '" style="--C:' + c + '"' + (x.atual ? ' aria-current="step"' : '') + ' title="' + E([x.etapa, x.quem, x.quando].filter(Boolean).join(' · ')) + '">' + (x.atual ? '<em class="fx2-ag">agora</em>' : '') + '<span class="fx2-c">' + fx2Sv(x.feito && (!x.pend || x.ato) && !/^(ent|col|mono)$/.test(x.ic) ? FX_IC.ok : FX_IC[x.ic] || '', x.icor ? 26 : 13) + '</span><b>' + E(x.etapa) + '</b><small>' + E(/^\d{2}\/\d{2}\/\d{4}$/.test(q) ? q.slice(0, 5) : q && !/^(sem data|pendente|aguardando|sem sessão)$/.test(q) ? q : '—') + '</small></li>'; }).join('') + '</ol></div>'; }
 function fx2Sv(d, n) { return '<svg viewBox="0 0 24 24" width="' + (n || 13) + '" height="' + (n || 13) + '" aria-hidden="true">' + d + '</svg>'; }
 function fx2Cl(c) { var k = N(c), M = { 'apelacao civel': 'ApCiv', 'apelacao criminal': 'ApCrim', 'agravo de instrumento': 'AI', 'remessa necessaria civel': 'RemNecCiv', 'remessa necessaria': 'RemNec', 'agravo interno': 'AgInt', 'embargos de declaracao': 'ED', 'mandado de seguranca': 'MS', 'conflito de competencia': 'CC' }; return M[k] || c; }
 /* bloco Monocrática (fim da Produção, quando o destino é monocrática): o título do caso, como no prontuário das monocráticas */
@@ -1550,7 +1612,7 @@ function fx2Sinais() {
     (ab.length ? ab.map(li).join('') : '<p class="fx2-ok">' + svg('ok') + 'Nenhuma sinalização em aberto</p>') + (rs.length ? '<details class="fx2-rs"><summary>' + rs.length + (rs.length > 1 ? ' resolvidas' : ' resolvida') + '</summary>' + rs.map(li).join('') + '</details>' : '') + (ST.edit&&!ST.ad.leitura?'<details class="fx2-rs"><summary>Editar sinalizações da ficha</summary>'+sf.map(function(z){return '<label style="display:block;margin:8px 0"><span class="fx-lab">'+E(z[1])+'</span><textarea style="width:100%;box-sizing:border-box" rows="3" data-fx-k="'+E('triagem.'+z[2])+'" aria-label="'+E(z[1])+'">'+E(val('triagem',z[2]))+'</textarea></label>';}).join('')+'</details>':'') + '</section>';
 }
 /* anotações dos prontuários (Notas sobre o caso), como mensagens */
-function fx2Anot() {
+function fx2Anot(dentro) {
   var L = []; ((ST.d && ST.d.sinais) || []).forEach(function (o) { (o.notas || []).forEach(function (n) { if (n && n.tx) L.push({ tx: n.tx, por: n.por || '', em: n.em || '', o: o.origem }); }); });
   var log=S(val('origem','Observações'));
   log.split(/\n+/).filter(Boolean).forEach(function(l){var m=/^(\d{2}\/\d{2}\/\d{4}(?: \d{2}:\d{2})?)\s*·\s*(?:([^·]+?)\s*·\s*)?(.+)$/.exec(l),tx=m?m[3]:l;if(!L.some(function(n){return n.tx===tx&&(!m||!m[2]||n.por===m[2]);}))L.push({tx:tx,por:m&&m[2]||'',em:'',data:m&&m[1]||'',o:'Ficha / HERO'});});
@@ -1560,7 +1622,41 @@ function fx2Anot() {
   if(ST.edit&&!ST.ad.leitura)notas+='<details style="margin:8px 0"><summary>Editar notas compartilhadas com a HERO</summary>'+campo({secao:'origem',chave:'Observações',rotulo:'Notas sobre o caso',tipo:'texto-longo'})+'</details>';
   var ini = function (n) { n = S(n); var p = n.split(/[\s\/]+/).filter(Boolean); return n ? (p.length > 1 ? p[0][0] + p[1][0] : n.slice(0, 2)).toUpperCase() : '—'; };
   var hr = function (v) { var d = new Date(v); return isNaN(d) ? '' : brD(iso(v)).slice(0, 5) + ' ' + String(d.getHours()).padStart(2, '0') + ':' + String(d.getMinutes()).padStart(2, '0'); };
-  return card('Anotações', notas+(L.length ? '<div class="fx2-nts">' + L.map(function (n) { return '<div class="fx2-nt"><span class="fx2-av">' + E(ini(n.por)) + '</span><div><p>' + E(n.tx) + '</p><small>' + E([n.por, n.data||hr(n.em), n.o].filter(Boolean).join(' · ')) + '</small></div></div>'; }).join('') + '</div>' : '<p class="fx-dim">Sem anotações. As notas escritas nos prontuários da Pauta e das Monocráticas aparecem aqui.</p>'), { cls: 'fx2-anot', nota: L.length ? L.length + (L.length > 1 ? ' notas' : ' nota') : '' });
+  var corpoAn = notas+(L.length ? '<div class="fx2-nts">' + L.map(function (n) { return '<div class="fx2-nt"><span class="fx2-av">' + E(ini(n.por)) + '</span><div><p>' + E(n.tx) + '</p><small>' + E([n.por, n.data||hr(n.em), n.o].filter(Boolean).join(' · ')) + '</small></div></div>'; }).join('') + '</div>' : '<p class="fx-dim">Sem anotações. As notas escritas nos prontuários da Pauta e das Monocráticas aparecem aqui.</p>');
+  if (dentro) return '<div class="fx2-anot-in"><h4 style="margin:12px 0 4px">Anotações · questões, sínteses e notas (as mesmas da HERO)</h4>' + corpoAn + '</div>';
+  return card('Anotações', corpoAn, { cls: 'fx2-anot', nota: L.length ? L.length + (L.length > 1 ? ' notas' : ' nota') : '' });
+}
+/* 12/12/2026 (pedido do gestor): Acompanhamento no Resumo, como o painel Acompanhamento da HERO — responsável, sinalizações
+   (pendências, intercorrências, avisos) e as pendências calculadas pela ficha; as Anotações (questões, sínteses, notas) ficam em Processo › 02 */
+/* pronunciamentos e pendências (regra do gestor, Regras gerais › Pronunciamentos e pendências): pendência de instrução → despacho
+   (providência às partes ou à secretaria) ou ato do gabinete; pendência de apreciação (tutela, liminar e afins) → decisão interlocutória;
+   nenhuma muda o destino. Usa os campos que já existem: Pendências (O que falta sanar), Próxima ação, Urgência e Urgência - Apreciação. */
+/* pendências no mesmo registro da HERO (0.88.0): linhas de triagem.O que falta sanar, "[Instrução] …" ou "[Apreciação · pedido] …"; "✓ " = sanada */
+function fxPd(l) { var t = S(l).trim(), ok = /^✓\s*/.test(t); t = t.replace(/^✓\s*/, ''); var m = /^\[(Instrução|Apreciação)(?:\s*·\s*([^\]]+))?\]\s*/.exec(t); return { ok: ok, t: m ? (m[1] === 'Instrução' ? 'inst' : 'apr') : '', obj: m && m[2] ? m[2] : '', txt: m ? t.slice(m[0].length) : t }; }
+function fxPds() { return S(val('triagem', 'O que falta sanar')).split(/\n+/).map(function (x) { return x.trim(); }).filter(Boolean).map(fxPd); }
+/* apreciação pendente: pendências de apreciação abertas e o pedido urgente ainda não apreciado (afastado = postergado, segue pendente), como o quadro Apreciação da HERO */
+function fxApreciacao() {
+  var O = fxPds().filter(function (x) { return !x.ok && x.t === 'apr'; }).map(function (x) { return x.obj || 'pedido'; });
+  var u = S(val('triagem', 'Urgência')), ap = S(val('triagem', 'Urgência - Apreciação'));
+  if (u && !/^Apreciada/i.test(ap)) { var ou = /liminar/i.test(u) ? 'Liminar' : /suspensivo/i.test(u) ? 'Efeito suspensivo' : /tutela|antecipa/i.test(u) ? 'Tutela de urgência' : u; if (O.indexOf(ou) < 0) O.unshift(ou); }
+  return O.length ? { pend: true, txt: 'pendente · ' + O.join(', ') } : { pend: false, txt: u ? 'apreciada' + (ap ? ' · ' + ap.replace(/^Apreciada\s*·\s*/i, '') : '') : 'sem pedido a apreciar' };
+}
+function fxPronPend(ed) {
+  var ap = fxApreciacao(), PD = fxPds(), ins = PD.filter(function (x) { return !x.ok && x.t === 'inst'; }), apr = PD.filter(function (x) { return !x.ok && x.t === 'apr'; }), sem = PD.filter(function (x) { return !x.ok && !x.t; });
+  var lst = function (L) { return L.length ? '<ul style="margin:0 0 6px;padding-left:18px;font-size:12.5px">' + L.map(function (x) { return '<li>' + E(x.txt) + (x.obj ? ' <small class="fx-dim">· ' + E(x.obj) + '</small>' : '') + '</li>'; }).join('') + '</ul>' : ''; };
+  var col = function (t, sub, ato, lista, corpo) { return '<div style="flex:1 1 240px;min-width:0;border:1px solid #d8d3c6;border-radius:8px;padding:10px 12px;background:#fff"><p style="margin:0 0 4px;font:600 9.5px SFMono-Regular,Consolas,monospace;letter-spacing:.1em;text-transform:uppercase;color:#805b18">' + E(t) + '</p><p class="fx-dim" style="margin:0 0 6px;font-size:12px">' + E(sub) + ' <b>Ato: ' + E(ato) + '.</b></p>' + (lista || '') + '<div class="fx-grid">' + corpo + '</div></div>'; };
+  return '<div style="display:flex;flex-wrap:wrap;gap:10px">' +
+    col('Pendência de instrução' + (ins.length ? ' · ' + ins.length + ' aberta' + (ins.length > 1 ? 's' : '') : ''), 'Falta providência para julgar.', 'despacho às partes ou à secretaria, ou ato do próprio gabinete', lst(ins), fxCampo('origem', 'Próxima ação', 'Providência')) +
+    col('Pendência de apreciação · ' + ap.txt, 'Pedido ainda não apreciado (tutela, liminar e afins).', 'decisão interlocutória (ou de urgência)', lst(apr), fxCampo('triagem', 'Urgência', 'Pedido urgente') + fxCampo('triagem', 'Urgência - Apreciação', 'Situação')) +
+    col('Pronunciamento prévio', 'O ato que resolve a pendência, antes do julgamento.', 'despacho ou decisão interlocutória', '', fxCampo('origem', 'Próximo pronunciamento') + fxCampo('origem', 'Ato a proferir')) +
+    '</div>' + (sem.length ? '<p style="margin:8px 0 0;font-size:12.5px"><b>Pendências a definir o tipo:</b></p>' + lst(sem) : '') + (ST.edit && !ST.ad.leitura ? '<div class="fx-grid" style="margin-top:8px">' + fxCampo('triagem', 'O que falta sanar', 'Pendências (uma por linha: "[Instrução] …" ou "[Apreciação · pedido] …"; "✓ " no começo = sanada)') + '</div>' : '') + '<p class="fx-dim" style="margin:6px 0 0;font-size:12px">Pendência não muda o destino: o pronunciamento final segue o destino (acórdão ou monocrática terminativa). Regra em Regras gerais › Pronunciamentos e pendências.</p>';
+}
+function fx2Acomp() {
+  var P = pendencias(), g = '<div class="fx-grid">' + fxCampo('origem', 'Responsável', 'Responsável pelo acompanhamento') + fxCampo('triagem', 'O que falta sanar', 'Pendências') + fxCampo('triagem', 'Intercorrências') + fxCampo('triagem', 'Avisos') + '</div>';
+  var calc = P.length ? '<div class="rs-pend">' + svg('warn') + '<b>' + P.length + (P.length > 1 ? ' pendências calculadas' : ' pendência calculada') + '</b>' + P.map(function (p) { return '<button type="button" class="fx-pend" data-fx-tab="' + E(p[1]) + '"><span>' + E(S(p[0]).replace(/\[(Instrução|Apreciação)(?:\s*·\s*([^\]]+))?\]\s*/g, function (_, t, o) { return t + (o ? ' · ' + o : '') + ': '; })) + '</span></button>'; }).join('<i>·</i>') + '</div>' : '';
+  var ap = fxApreciacao(), PD = fxPds(), ins = PD.filter(function (x) { return !x.ok && x.t === 'inst'; }).length, adef = PD.filter(function (x) { return !x.ok && !x.t; }).length, pp = val('origem', 'Próximo pronunciamento');
+  var q = '<div class="rs-tiles" style="margin-bottom:8px"><div class="rs-t' + (ins ? ' is-warn' : '') + '"><span>Instrução</span><b>' + E((ins ? ins + (ins > 1 ? ' pendentes' : ' pendente') + ' · despacho ou ato do gabinete' : 'sem pendência') + (adef ? ' · ' + adef + ' a definir o tipo' : '')) + '</b></div><div class="rs-t' + (ap.pend ? ' is-warn' : '') + '"><span>Apreciação</span><b>' + E(ap.txt) + '</b></div><div class="rs-t"><span>Pronunciamento prévio</span><b>' + E(pp || '—') + '</b></div></div>';
+  return card('Acompanhamento', calc + q + g, { cls: 'fx2-acomp' });
 }
 /* Resumo · rodapé do cartão Processo: a Pauta (no colegiado) ou a Urgência (na monocrática) */
 function fx2RodProc(mono, pau, t) {
@@ -1584,16 +1680,16 @@ function fx2Topo() {
     (ST.d && !ST.err ? '<button type="button" class="fx-pill" data-fx="doc" title="Ficha completa · ler, imprimir ou salvar em PDF">' + svg('print') + 'Ficha completa</button>' : '') + nav + '</div>' +
     '<button type="button" class="fx-sq fx-x" data-fx="fechar" aria-label="Fechar" title="Fechar (Esc)">' + svg('x') + '</button></header>';
 }
+/* seção do processo, numerada na cor da seção (12/12/2026, pedido do gestor: 1ª azulada, 2ª arroxeada, 3ª rosa-púrpura) */
+function fxSecChip(f) { var t = [f['Seção competente'], f.secao, f['Seção'], f.Etiquetas, f.etiquetas, f['Etiquetas Originais']].map(S).join(' '), m = /([1-4])ª\s*Seç/i.exec(t); return m ? '<i class="fx2-sxn s' + m[1] + '" title="' + m[1] + 'ª Seção">' + m[1] + '</i>' : ''; }
 function fx2Lado() {
   var f = fo(), cl = S(f.classe_judicial || f.Classe || f['Descrição da Classe']), as = S(f.Assunto || f.Assunto_Principal || f.assunto_judicial), ta = S(f.tarefa_atual);
   var partes = [S(f.polo_ativo || f.Polo_Ativo || f['Polo Ativo']), S(f.polo_passivo || f.Polo_Passivo || f['Polo Passivo'])].filter(Boolean).join(' × ');
-  var caso = '<section class="fx2-cd"><div class="fx2-l1"><h2 id="fx-titulo">' + E(ST.cnj) + '</h2>' + (cl ? '<span class="fx2-cl" title="' + E(cl) + '">' + E(fx2Cl(cl)) + '</span>' : '') + fxTipoHeader() + '<button type="button" class="fx-sq fx2-cp" data-fx="copiar-num" aria-label="Copiar número do processo" title="Copiar número">' + svg('copy') + '</button></div>' +
+  var caso = '<section class="fx2-cd"><div class="fx2-l1">' + fxSecChip(f) + '<h2 id="fx-titulo">' + E(ST.cnj) + '</h2>' + (cl ? '<span class="fx2-cl" title="' + E(cl) + '">' + E(fx2Cl(cl)) + '</span>' : '') + fxTipoHeader() + '<button type="button" class="fx-sq fx2-cp" data-fx="copiar-num" aria-label="Copiar número do processo" title="Copiar número">' + svg('copy') + '</button></div>' +
     (as || ta ? '<p class="fx2-as">' + (as ? '<b>' + E(as) + '</b>' : '') + (ta ? '<span>' + E(ta) + '</span>' : '') + '</p>' : '') +
     (partes ? '<p class="fx2-pt" title="' + E(partes) + '">' + fx2Sv('<circle cx="9" cy="8" r="3"/><path d="M3 20c0-3 3-5 6-5s6 2 6 5"/><circle cx="17" cy="9" r="2.5"/><path d="M15 15c3 0 6 1.5 6 4"/>', 14) + E(partes) + '</p>' : '') + '</section>';
   var FL = fluxo(), nOk = FL.filter(function (x) { return x.feito; }).length, dest = FL.filter(function (x) { return x.destino; })[0];
-  var et = '<section class="fx2-m"><p class="fx2-sh"><span class="fx2-ic">' + fx2Sv('<path d="M4 12h4l3-8 4 16 3-8h2"/>') + '</span>Etapas<i>' + nOk + ' de ' + FL.length + '</i></p><ol class="fx2-et" style="--n:' + FL.length + ';--p:' + (FL.length > 1 ? Math.round(Math.max(0, FL.findIndex(function (x) { return !x.feito; }) < 0 ? FL.length - 1 : FL.findIndex(function (x) { return !x.feito; })) / (FL.length - 1) * 100) : 0) + '%" aria-label="Fluxo do processo"><i class="fx2-ln"><i></i></i>' +
-    FL.map(function (x) { return '<li class="c-' + (FX2_COR[x.etapa] || 'p') + (x.feito ? ' is-done' : x.atual ? ' is-cur' : '') + '"' + (x.atual ? ' aria-current="step"' : '') + ' title="' + E([x.etapa, x.quem, x.quando].filter(Boolean).join(' · ')) + '">' + (x.atual ? '<em class="fx2-ag">agora</em>' : '') + '<span class="fx2-c">' + fx2Sv(x.feito ? '<path d="M5 12.5l4.5 4.5L19 7.5"/>' : FX2_IC[x.etapa] || '', 14) + '</span><b>' + E(x.etapa) + '</b><small>' + E(x.quando && x.quando !== 'sem data' && x.quando !== 'pendente' && x.quando !== 'aguardando' && x.quando !== 'sem sessão' ? String(x.quando).replace(/^(\d{2}\/\d{2})\/\d{4}$/, '$1') : '—') + '</small></li>'; }).join('') + '</ol>' +
-    fx2Prod() + '</section>';
+  var et = '<section class="fx2-m"><p class="fx2-sh"><span class="fx2-ic">' + fx2Sv('<path d="M4 12h4l3-8 4 16 3-8h2"/>') + '</span>Etapas<i>' + fxEtCont(FL) + '</i></p>' + fxTrilhas(FL) + fx2Prod() + '</section>';
   var rg = fxHistLado();
   var pd = fx2Sinais();
   return '<aside class="fx2-side" aria-label="O processo">' + caso + et + rg + pd + '</aside>';
@@ -1605,7 +1701,7 @@ function fichaView() {
   var corpo, nav = '', pode = !!ST.d && !ST.err;
   if (ST.err) corpo = '<section class="fx-card fx-alert"><h4>' + svg('warn') + 'Não foi possível ler a ficha</h4><p>' + E(ST.err) + '</p></section>';
   else if (!ST.d) corpo = '<section class="fx-card"><p class="fx-lead">Lendo a ficha do processo…</p><p>Modelo (padrao/ficha.json), registro do gabinete (operacional) e dados do acervo (fonte).</p></section>';
-  else corpo = ST.tab === 'resumo' ? abaResumo() : ST.tab === 'Histórico' ? fxHistAba() : abaGrupos(abaDe(ST.tab) || F().abas[0]);
+  else corpo = ST.tab === 'resumo' ? abaResumo() : ST.tab === 'Histórico' ? fxHistAba() : ST.tab === 'Autos' ? fxAutosAba() : ST.tab === 'Julgamento' ? fxJulgAba() : abaGrupos(abaDe(ST.tab) || F().abas[0]);
   if (pode) nav = '<nav class="fx-nav" aria-label="Seções da ficha"><div class="fx-seg" role="tablist">' + abas().map(function (a) {
     return '<button type="button" role="tab" data-fx-tab="' + E(a[0]) + '" aria-selected="' + (ST.tab === a[0]) + '">' + E(a[1]) + (a[2] ? '<span class="fx-badge' + (a[3] ? ' is-ce' : '') + '">' + a[2] + '</span>' : '') + '</button>';
   }).join('') + '</div><span class="fx-grow"></span><div class="fx-seg fx-acts2" role="group" aria-label="Ficha completa e edição"><button type="button" data-fx="doc" aria-label="Ficha completa" title="Ficha completa · ler, imprimir ou salvar em PDF">' + svg('print') + '</button>' +
@@ -1619,7 +1715,7 @@ function fichaView() {
     '</footer></section>';
 }
 function fichaView2() {
-  var corpo = ST.tab === 'resumo' ? abaResumo() : ST.tab === 'Histórico' ? fxHistAba() : abaGrupos(abaDe(ST.tab) || F().abas[0]);
+  var corpo = ST.tab === 'resumo' ? abaResumo() : ST.tab === 'Histórico' ? fxHistAba() : ST.tab === 'Autos' ? fxAutosAba() : ST.tab === 'Julgamento' ? fxJulgAba() : abaGrupos(abaDe(ST.tab) || F().abas[0]);
   var nav = '<nav class="fx-nav fx2-nav" aria-label="Seções da ficha"><div class="fx-seg" role="tablist">' + abas().map(function (a) {
     return '<button type="button" role="tab" data-fx-tab="' + E(a[0]) + '" aria-selected="' + (ST.tab === a[0]) + '">' + E(a[1]) + (a[2] ? '<span class="fx-badge' + (a[3] ? ' is-ce' : '') + '">' + a[2] + '</span>' : '') + '</button>';
   }).join('') + '</div><span class="fx-grow"></span>' + (ST.ad.leitura ? '' : '<div class="fx-seg fx-acts2" role="group" aria-label="Edição"><button type="button" data-fx="editar" aria-pressed="' + ST.edit + '" title="Liberar a edição dos campos do gabinete">' + svg('edit') + (ST.edit ? 'Editando' : 'Editar') + '</button></div>') + '</nav>';
@@ -1735,6 +1831,7 @@ function abaGrupos(A) {
     var mn = ((abaDe(CE) || {}).grupos || []).filter(function (g) { return g.controle === 'monocratica'; });
     if (A.aba === CE) return abaControles({ grupos: (A.grupos || []).filter(function (g) { return g.controle !== 'monocratica'; }) });
     var AP2 = abaDe(PAUTA), mono = destino() === 'monocratica';
+    A = Object.assign({}, A, { grupos: (A.grupos || []).filter(function (g) { return FX_JULG.indexOf(g.grupo) < 0; }) });
     return abaGruposCorpo(A) + (mono ? '<h3 class="fx-sub">Monocrática</h3>' + fx2Mono() + abaControles({ grupos: mn }, true) : AP2 ? '<h3 class="fx-sub">Pauta</h3>' + abaGruposCorpo(AP2) : '');
   }
   if (A.aba === CE) { var AP = abaDe(PAUTA); return abaControles(A) + (AP ? '<h3 class="fx-sub">' + E(PAUTA) + '</h3>' + abaGruposCorpo(AP) : ''); }
@@ -1780,16 +1877,50 @@ function fxHistHtml(ed){
  return '<div><b>Registros da pauta e dos autos</b>'+(auto+rec||'<p class="fx-dim">Sem registros disponíveis.</p>')+'</div><div><b>Eventos e justificativas</b>'+L.map(function(x,i){return '<details class="fx-subgrupo" '+(ed?'open':'')+' style="padding:8px 0;border-bottom:1px solid #dce4df"><summary>'+E([x.data,x.evento,x.tipo_julgamento,x.sessao].filter(Boolean).join(' · ')||'Novo evento')+'</summary>'+(ed?'<div class="fx-grid">'+cols.map(function(k){var v=S(x[k.chave]),at=' data-fx-tb="'+FX_HJ+'" data-fx-i="'+i+'" data-fx-c="'+E(k.chave)+'" aria-label="'+E(k.rotulo)+'"';return '<div class="fx-f s'+(k.tipo==='texto-longo'?4:2)+'"><span class="fx-lab">'+E(k.rotulo)+'</span>'+(k.opcoes?'<select'+at+'>'+fxOpt(k.opcoes,v)+'</select>':k.tipo==='texto-longo'?'<textarea rows="2"'+at+'>'+E(v)+'</textarea>':'<input type="'+(k.tipo==='data'?'date':'text')+'"'+at+' value="'+E(v)+'">')+'</div>';}).join('')+'</div><button type="button" class="fx-pill fx-mini" data-fx="hj-remove" data-fx-i="'+i+'">Remover evento</button>':cols.filter(function(k){return x[k.chave];}).map(function(k){return '<p><b>'+E(k.rotulo)+':</b> '+E(x[k.chave])+'</p>';}).join(''))+'</details>';}).join('')+(ed&&c?'<button type="button" class="fx-pill" data-fx="hj-add">+ Evento de julgamento</button>':'')+'</div>';
 }
 
+/* 12/12/2026 (pedido do gestor): fluxo recursal do processo, integrado ao tipo de julgamento atual — da decisão de origem ao julgamento
+   no tribunal e aos recursos internos; o tipo atual (triagem.Tipo de Julgamento) fica em destaque, os já julgados (Histórico de julgamento,
+   sessões) aparecem como feitos e os recursos que ainda cabem ficam tracejados */
+/* 12/12/2026 (pedido do gestor): a Produção se divide em Julgamento (o conteúdo da decisão) e Produção (gestão: designação, revisão,
+   lote, liberação, pauta ou monocrática). Julgamento abre com o julgamento atual — tipo de julgamento e a minuta destinada (acórdão ou
+   monocrática terminativa) —, o fluxo recursal e o histórico de julgamento (que saíram da aba Histórico) */
+var FX_JULG = ['Relatório, voto e ementa', 'Ato e fundamento', 'Decisão monocrática', 'Plano do pronunciamento', 'Solução processual', 'Fundamentação e dispositivo', 'Sucumbência e consectários do julgamento', 'Resultado individualizado', 'Questões específicas da espécie'];
+function fxJulgAba() {
+  var A = abaDe('Produção') || { grupos: [] }, d = destino(), p = op().producao || {}, ed = ST.edit && !ST.ad.leitura;
+  var minuta = d === 'monocratica' ? 'Decisão monocrática terminativa (art. 932)' : destinoDef() ? 'Acórdão · voto, relatório e ementa (sessão)' : 'A definir na triagem';
+  var st = [p.MINUTADO ? 'minutada em ' + (brD(iso(p.MINUTADO)) || p.MINUTADO) + (p.SERVIDOR ? ' por ' + p.SERVIDOR : '') : 'não minutada', p['Data da Revisão'] ? 'revisada em ' + brD(iso(p['Data da Revisão'])) : '', d === 'monocratica' ? (p['Data da Assinatura'] ? 'assinada em ' + brD(iso(p['Data da Assinatura'])) : '') : (p['Data da Liberação'] ? 'liberada em ' + brD(iso(p['Data da Liberação'])) : '')].filter(Boolean).join(' · ');
+  var atual = '<div class="fx-grid">' + (ed ? '' : fxCampo('triagem', 'Tipo de Julgamento', 'Tipo de julgamento atual')) + '<div class="fx-f s2"><span class="fx-lab">Pronunciamento final · minuta destinada</span><span class="fx-v">' + E(minuta) + '</span></div><div class="fx-f s2"><span class="fx-lab">Situação da minuta</span><span class="fx-v">' + E(st) + '</span></div>' + fxCampo('producao', 'Voto - Resultado', 'Resultado') + '</div>' +
+    (ed ? '<p class="fx-dim" style="margin:4px 0 0">Tipo de julgamento: no menu ao lado do número do processo.</p>' : '') + '<p class="fx-dim" style="margin:6px 0 0">Gestão da minuta (designação, revisão, liberação, pauta): <button type="button" class="fx-pill fx-mini" data-fx-tab="Produção">Produção ›</button></p>';
+  var J = Object.assign({}, A, { aba: 'Produção', n0: 3, grupos: (A.grupos || []).filter(function (g) { return FX_JULG.indexOf(g.grupo) >= 0; }) });
+  return card('Julgamento atual', atual, { n: '01' }) + card('Fluxo recursal', fxFluxoRecursal(), { n: '02' }) + card('Histórico de julgamento', fxHistHtml(ed), { n: '03' }) + abaGruposCorpo(J);
+}
+function fxFluxoRecursal(compacto){
+ var j=val('triagem','Tipo de Julgamento')||val('triagem','Padrão - Espécie'),jt=S(j).split(/\s*(?:\+|;|,|·)\s*/).filter(Boolean).map(N);
+ var L=linhas('triagem','Histórico de julgamento'),ss=sessoes(),d=N(val('producao','Destino')),res=val('producao','Resultado do Julgamento')||val('producao','Voto - Resultado');
+ var hist=function(re){return L.filter(function(x){return re.test(N([x.tipo_julgamento,x.evento].join(' ')));});};
+ var orig=val('origem','Decisão recorrida - Tipo')||(val('origem','Sentença - ID')?'Sentença':''),origD=val('origem','Sentença - Data')||val('origem','1G - Decisão Data');
+ var inaug=[['Apelação',/apelac/],['Remessa necessária',/remessa/],['Agravo de instrumento',/agravo de instrumento/],['Mandado de segurança',/mandado de seguranca/],['Primeiro julgamento',/primeiro julgamento/]];
+ var tem=function(re){return jt.some(function(t){return re.test(t);});};
+ var ini=inaug.filter(function(x){return tem(x[1])||hist(x[1]).length;});
+ var interno=tem(/embargos de declaracao/)||tem(/agravo interno/)||tem(/retratacao/),julgado=interno||ss.some(function(x){return /julgad|proclamad/i.test(S(x.status||x.resultado));})||L.some(function(x){return /julgad|acordao|monocratic/.test(N(x.evento));});
+ var passos=[{t:'Origem',sub:orig?orig+(origD?' · '+(brD(iso(origD))||origD):''):'decisão recorrida não registrada',st:orig?'feito':'vazio'}];
+ (ini.length?ini:[['Recurso ou ação no tribunal',/$^/]]).forEach(function(x){var h=hist(x[1]);passos.push({t:x[0],sub:h.length?h.map(function(y){return [brD(iso(y.data))||y.data,y.evento].filter(Boolean).join(' · ');}).join('; '):'',st:tem(x[1])&&!interno?'atual':h.length||julgado||tem(x[1])?'feito':'vazio'});});
+ passos.push({t:d==='monocratica'?'Decisão monocrática':d==='sessao'||!d?'Acórdão (sessão)':'Julgamento',sub:res?res:(d?'':'destino a definir'),st:res||julgado?'feito':'prox'});
+ [['Embargos de declaração',/embargos de declaracao/],['Agravo interno',/agravo interno/],['Juízo de retratação',/retratacao/]].forEach(function(x){var h=hist(x[1]),cur=tem(x[1]);if(!cur&&!h.length&&x[0]!=='Embargos de declaração'&&!(x[0]==='Agravo interno'&&d==='monocratica'))return;passos.push({t:x[0],sub:h.map(function(y){return [brD(iso(y.data))||y.data,y.evento].filter(Boolean).join(' · ');}).join('; ')||(cur?'em julgamento agora':'cabível'),st:cur?'atual':h.length?'feito':'possivel'});});
+ var cor={feito:'#235a55',atual:'#a57829',prox:'#55584f',possivel:'#8a8d86',vazio:'#b7b3a8'},rot={feito:'feito',atual:'atual',prox:'a seguir',possivel:'cabível',vazio:'sem registro'};
+ if(compacto)return '<p style="margin:0 0 6px;font-size:12px">Tipo atual: <b>'+E(j||'a definir')+'</b></p><ol style="list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:3px">'+passos.map(function(x){var c=cor[x.st];return '<li style="display:flex;align-items:baseline;gap:6px;padding:3px 0 3px 8px;border-left:3px '+(x.st==='possivel'||x.st==='vazio'?'dotted':'solid')+' '+c+';font-size:11.5px'+(x.st==='atual'?';background:#f8eed5':'')+'"><b style="flex:1;min-width:0">'+E(x.t)+'</b><span style="font:600 9px SFMono-Regular,Consolas,monospace;letter-spacing:.08em;text-transform:uppercase;color:'+c+'">'+rot[x.st]+'</span></li>';}).join('')+'</ol>';
+ return '<p class="fx-info-p">'+svg('rule')+'<span>Tipo de julgamento atual: <b>'+E(j||'a definir')+'</b>. O caminho do processo, da origem aos recursos internos; o tipo atual fica em destaque.</span></p>'+
+  '<ol style="list-style:none;margin:8px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:6px;align-items:stretch">'+passos.map(function(x,i){var c=cor[x.st];return (i?'<li aria-hidden="true" style="align-self:center;color:#8a8d86">→</li>':'')+'<li style="min-width:130px;max-width:220px;padding:7px 10px;border:1px '+(x.st==='possivel'||x.st==='vazio'?'dashed':'solid')+' '+c+';border-left:3px solid '+c+';border-radius:6px;background:'+(x.st==='atual'?'#f8eed5':'#fff')+'"><span style="display:block;font:600 9.5px SFMono-Regular,Consolas,monospace;letter-spacing:.1em;text-transform:uppercase;color:'+c+'">'+rot[x.st]+'</span><b style="display:block;font-size:12.5px">'+E(x.t)+'</b>'+(x.sub?'<small style="display:block;color:#55584f;font-size:11px">'+E(x.sub)+'</small>':'')+'</li>';}).join('')+'</ol>';
+}
 function fxHistAba(){
  var ed=ST.edit&&!ST.ad.leitura,m=fxTrMap(),h=m&&m.historico||[],p=op().producao||{},prod=[['MINUTADO','Minuta elaborada','SERVIDOR'],['Data da Revisão','Revisão','CORRETOR'],['Data da Liberação','Liberação / envio à assinatura',''],['Data da Assinatura','Assinatura',''],['Mono - Data da publicação','Publicação','']].filter(function(x){return p[x[0]];}).map(function(x){return {data:p[x[0]],evento:x[1],autor:p[x[2]]||''};}).sort(function(a,b){return (iso(a.data)||S(a.data)).localeCompare(iso(b.data)||S(b.data));});
  var list=function(L){return L.length?'<ol style="padding-left:20px;margin:8px 0">'+L.map(function(x){return '<li style="padding:5px 0"><b>'+E(brD(iso(x.data))||S(x.data)||'Sem data')+'</b> · '+E(x.evento||x.acao||'Registro')+(x.texto?'<p style="margin:2px 0;white-space:pre-wrap">'+E(x.texto)+'</p>':'')+(x.autor?'<small class="fx-dim">'+E(x.autor)+'</small>':'')+'</li>';}).join('')+'</ol>':'<p class="fx-dim">Sem registros disponíveis.</p>';};
  var leg=['Registro - Triagem','Registro - Proposta','Registro - Situação atual','Registro - Lote','Registro - Grupo','Registro - Modelo','Registro - Variações'].filter(function(k){return val('triagem',k);}).map(function(k){return fxCampo('triagem',k);}).join('');
- return card('Histórico de julgamento',fxHistHtml(ed),{n:'01'})+card('Histórico do trâmite',list(h.slice().sort(function(a,b){return S(a.data).localeCompare(S(b.data));})),{n:'02'})+card('Histórico da produção',list(prod),{n:'03'})+card('Registros históricos da análise e indexação',leg?'<div class="fx-grid">'+leg+'</div>':'<p class="fx-dim">Sem registros históricos.</p>',{n:'04'});
+ return '<p class="fx-info-p">'+svg('rule')+'<span>Fluxo recursal e histórico de julgamento: <button type="button" class="fx-pill fx-mini" data-fx-tab="Julgamento">aba Julgamento ›</button></span></p>'+card('Histórico do trâmite',list(h.slice().sort(function(a,b){return S(a.data).localeCompare(S(b.data));})),{n:'01'})+card('Histórico da produção',list(prod),{n:'02'})+card('Registros históricos da análise e indexação',leg?'<div class="fx-grid">'+leg+'</div>':'<p class="fx-dim">Sem registros históricos.</p>',{n:'03'});
 }
 function fxHistLado(){
  var L=linhas('triagem','Histórico de julgamento'),ss=sessoes(),m=fxTrMap(),events=L.map(function(x){return {data:x.data,texto:[x.evento,x.tipo_julgamento,x.sessao].filter(Boolean).join(' · ')};}).concat(ss.map(function(x){return {data:x.sessao||x.data,texto:['Sessão',x.item?'Item '+x.item:'',x.resultado||x.status].filter(Boolean).join(' · ')};})),seen={};
  events=events.filter(function(x){var k=[x.data,x.texto].join('|');if(seen[k])return false;seen[k]=true;return true;}).sort(function(a,b){return (iso(b.data)||S(b.data)).localeCompare(iso(a.data)||S(a.data));});
- return '<section class="fx2-m"><p class="fx2-sh"><span class="fx2-ic">'+fx2Sv('<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>')+'</span>Histórico<button type="button" class="fx-pill fx-mini" style="margin-left:auto" data-fx-tab="Histórico">Abrir ›</button></p>'+ (events.length?events.slice(0,3).map(function(x){return '<div style="padding:5px 0;font-size:11px;border-bottom:1px solid #dce4df"><b>'+E(brD(iso(x.data))||S(x.data)||'Sem data')+'</b> · '+E(x.texto)+'</div>';}).join(''):'<p class="fx-dim">Sem eventos de julgamento registrados.</p>')+'<small class="fx-dim">'+events.length+' registro(s) de julgamento · '+(m&&m.historico?m.historico.length:0)+' de trâmite</small></section>';
+ return '<section class="fx2-m"><p class="fx2-sh"><span class="fx2-ic">'+fx2Sv('<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>')+'</span>Histórico<button type="button" class="fx-pill fx-mini" style="margin-left:auto" data-fx-tab="Julgamento" title="Histórico de julgamento e fluxo recursal, na aba Julgamento">Abrir ›</button></p>'+fxFluxoRecursal(true)+'<p style="margin:8px 0 2px;font:600 9.5px SFMono-Regular,Consolas,monospace;letter-spacing:.1em;text-transform:uppercase;color:#55584f">Eventos de julgamento</p>'+ (events.length?events.slice(0,3).map(function(x){return '<div style="padding:5px 0;font-size:11px;border-bottom:1px solid #dce4df"><b>'+E(brD(iso(x.data))||S(x.data)||'Sem data')+'</b> · '+E(x.texto)+'</div>';}).join(''):'<p class="fx-dim">Sem eventos de julgamento registrados.</p>')+'<small class="fx-dim">'+events.length+' registro(s) de julgamento · '+(m&&m.historico?m.historico.length:0)+' de trâmite</small></section>';
 }
 
 function fxAcomp(g){
@@ -1804,11 +1935,11 @@ function fxAcomp(g){
  }else if(d==='Monocrática')sub=fxCampo('triagem','Hipóteses Monocrática','Hipótese do artigo 932')+fxCampo('triagem','Art. 932 - Nota de enquadramento','Nota de enquadramento');
  else if(d==='Outro destino')sub=fxCampo('producao','Destino - Outro')+fxCampo('triagem','Destino - Outro Nota','Nota de enquadramento');
  var final=d==='Sessão'?'Colegiado · Acórdão':d==='Monocrática'?'Relator · Monocrática terminativa':d==='Outro destino'?'Conforme destino indicado':'A definir';
- return '<div class="fx-grid">'+fxCampo('triagem','Status da triagem')+fxCampo('producao','Destino - Situação')+fxCampo('origem','Responsável')+'</div>'+fxSubcard('Encaminhamento','<div class="fx-grid">'+sel+sub+'</div><p><b>Destino e pronunciamento final:</b> '+E(final)+'</p>')+fxSubcard('Trâmite','<div class="fx-grid">'+fxCampo('origem','Próxima ação','Próxima providência')+fxCampo('origem','Próximo pronunciamento')+fxCampo('origem','Ato a proferir')+'</div>'+fxTrHtml(ed))+fxSubcard('Conferência, notas e solicitações','<div class="fx-grid">'+['Conferência dos autos','Notas fixadas','Solicitações manuais','Solicitações de despacho'].map(function(k){return fxCampo('origem',k);}).join('')+'</div>')+'<div class="fx-acts"><button type="button" class="fx-pill fx-mini" data-fx-tab="Histórico">Consultar histórico de julgamento ›</button></div>';
+ return '<div class="fx-grid">'+fxCampo('triagem','Status da triagem')+fxCampo('producao','Destino - Situação')+'</div><p class="fx-dim" style="margin:4px 0 0">Responsável e sinalizações do acompanhamento: <button type="button" class="fx-pill fx-mini" data-fx-tab="resumo">Resumo ›</button></p>'+fxSubcard('Encaminhamento','<div class="fx-grid">'+sel+sub+'</div><p><b>Destino e pronunciamento final:</b> '+E(final)+'</p>')+fxSubcard('Pendências prévias e pronunciamento',fxPronPend(ed))+fxSubcard('Trâmite',fxTrHtml(ed))+fxSubcard('Conferência, notas e solicitações','<div class="fx-grid">'+['Conferência dos autos','Notas fixadas','Solicitações manuais','Solicitações de despacho'].map(function(k){return fxCampo('origem',k);}).join('')+'</div>')+'<div class="fx-acts"><button type="button" class="fx-pill fx-mini" data-fx-tab="Julgamento">Consultar histórico de julgamento ›</button></div>';
 }
 function fxAcompChange(t){
  if(!ST.edit||ST.ad.leitura)return false;
- if(t.hasAttribute('data-fx-jtipo')){ST.draft['triagem.Tipo de Julgamento']=Array.from(host.querySelectorAll('[data-fx-jtipo]:checked')).map(function(x){return x.value;}).join(' + ');render();return true;}
+ if(t.hasAttribute('data-fx-jtipo')){var box=t.closest('.fx-acts')||host;ST.draft['triagem.Tipo de Julgamento']=Array.from(new Set(Array.from(box.querySelectorAll('[data-fx-jtipo]:checked')).map(function(x){return x.value;}))).join(' + ');ST.tjAb=!!t.closest('.fx-tj-menu');render();return true;}
  if(t.hasAttribute('data-fx-ac-dest')){ST.draft['producao.Destino']=t.value;if(t.value==='Monocrática')ST.draft['producao.Mono - Tipo de ato']='Decisão monocrática (art. 932)';render();return true;}
  if(t.hasAttribute('data-fx-ac-sess')){ST.draft['triagem.Seleção Prévia']=t.value?'SELECIONADO PREVIAMENTE':'';ST.draft['pauta.Nova sessão de destino']=t.value==='__reserva'?'':t.value;render();return true;}
  return false;
@@ -1848,9 +1979,13 @@ function fxProcDetalhe(t,html,ab){return '<details class="fx-subgrupo" style="pa
 function fxTipoHeader(){
  var j=val('triagem','Tipo de Julgamento')||val('triagem','Padrão - Espécie'),jt=S(j).split(/\s*(?:\+|;|,|·)\s*/).filter(Boolean),types=['Primeiro julgamento','Apelação','Remessa necessária','Agravo de instrumento','Mandado de segurança','Embargos de declaração','Agravo interno','Juízo de retratação'];
  if(!ST.edit||ST.ad.leitura)return ST.ad.leitura?'<span class="fx2-cl" title="Tipo de julgamento">'+E(j||'A definir')+'</span>':'<button type="button" class="fx-pill fx-mini" data-fx="editar" title="Editar tipo de julgamento">'+E(j||'Tipo de julgamento')+'</button>';
- return '<details class="fx-subgrupo" open><summary class="fx-pill fx-mini" style="cursor:pointer">'+E(j||'Tipo de julgamento')+'</summary><div class="fx-acts" style="padding:6px;flex-wrap:wrap">'+Array.from(new Set(types.concat(jt))).map(function(x){return '<label><input type="checkbox" data-fx-jtipo value="'+E(x)+'"'+(jt.indexOf(x)>=0?' checked':'')+'> '+E(x)+'</label>';}).join('')+'</div></details>';
+ /* 12/12/2026: em edição, o tipo de julgamento é um menu fechado (pílula) que abre por cima, sem empurrar o cabeçalho */
+ var ab=ST.tjAb;ST.tjAb=false;return '<details class="fx-subgrupo fx-tj-menu"'+(ab?' open':'')+'><summary class="fx-pill fx-mini" style="cursor:pointer" title="Tipo de julgamento">'+E(j||'Tipo de julgamento')+' ▾</summary><div class="fx-acts fx-tj-pop">'+Array.from(new Set(types.concat(jt))).map(function(x){return '<label><input type="checkbox" data-fx-jtipo value="'+E(x)+'"'+(jt.indexOf(x)>=0?' checked':'')+'> '+E(x)+'</label>';}).join('')+'</div></details>';
 }
-function fxProcesso(A){
+/* 12/12/2026 (pedido do gestor): Teor dos autos · Documentos e peças em aba própria, Autos, ao lado de Processo (antes de Triagem e Produção),
+   com todos os campos que ficavam no bloco 03 da aba Processo (atos e peças do 1º e do 2º grau, registros especializados, pareceres, procurações) */
+function fxAutosAba(){ var A=abaDe('Processo')||{grupos:[]}; return fxProcesso(A,'autos'); }
+function fxProcesso(A,modo){
  var gs=A.grupos||[],ident=[],caso=[],docs=[],docg=null;
  gs.forEach(function(g){
   if(g.grupo==='Teor dos autos · Documentos e peças'){docg=g;return;}
@@ -1861,7 +1996,7 @@ function fxProcesso(A){
   }
   if(g.grupo==='2º grau'){docs.push(fxProcDetalhe('Atos e peças · 2º grau',fxGrau(g),false));return;}
   if(/^(Identificação e Autuação|Autuação|Partes|Tramitação|Registro no acervo)$/.test(g.grupo)){ident.push(g.grupo==='Identificação e Autuação'||g.grupo==='Autuação'?grade(g.campos):fxProcDetalhe(g.grupo,grade(g.campos),g.grupo==='Partes'));return;}
-  if(/^(Caso, Conteúdo e Questões|Matéria)$/.test(g.grupo)){caso.push(grade(g.campos));return;}
+  if(/^(Caso, Conteúdo e Questões|Matéria)$/.test(g.grupo)){caso.push(grade(ST.v2?g.campos.filter(function(c){return ['Detalhamento do caso','Síntese Processual','Síntese Fática','Alegações'].indexOf(c.chave)<0;}):g.campos));return;}
   docs.push(fxProcDetalhe(g.grupo,grade(g.campos),false));
  });
  var parecer=(abaDe('Triagem')||{grupos:[]}).grupos.find(function(g){return g.grupo==='Ministério Público';});
@@ -1869,7 +2004,8 @@ function fxProcesso(A){
  var pr=fxModelo('triagem','Procurações');if(pr)docs.push(fxProcDetalhe('Representação processual · instrumentos',grade([pr]),false));
  var subs={};(docg?docg.campos:[]).forEach(function(c){var k=c.subgrupo||'Outros registros';(subs[k]||(subs[k]=[])).push(c);});
  Object.keys(subs).forEach(function(k){docs.push(fxProcDetalhe(k,grade(subs[k]),false));});
- return card('Identificação e Autuação',ident.join(''),{n:'01'})+card('Caso, Conteúdo e Questões',caso.join(''),{n:'02'})+cardDocumental('03','<h4 style="margin:12px 0 4px">Registros especializados e fontes documentais</h4>'+docs.join(''));
+ if(modo==='autos')return cardDocumental('01','<h4 style="margin:12px 0 4px">Registros especializados e fontes documentais</h4>'+docs.join(''));
+ return card('Identificação e Autuação',ident.join(''),{n:'01'})+card('Caso, Conteúdo e Questões',caso.join('')+(ST.v2?fx2Anot(true):''),{n:'02'})+'<p class="fx-info-p">'+svg('rule')+'<span>Teor dos autos, documentos e peças: <button type="button" class="fx-pill fx-mini" data-fx-tab="Autos">aba Autos ›</button></span></p>';
 }
 var FX_DOC_CATS=['Decisões e atos judiciais','Recursos e respostas','Pareceres e manifestações','Representação processual','Peças postulatórias','Documentos e provas','Certidões e expedientes','Outras peças e ocorrências'];
 function fxDocCat(r){
@@ -1907,7 +2043,7 @@ function fxDocGrupo(g,n){
 }
 function abaGruposCorpo(A) {
   if(A.aba==='Processo')return fxProcesso(A);
-  var dn = destino(), h = '', n = 0;
+  var dn = destino(), h = '', n = A.n0 || 0;
   if (A.destino && A.destino !== dn) return card('Não se aplica a este processo', '<p>' + (A.destino === 'sessao' ? 'O destino do julgamento é decisão monocrática: o processo não vai à pauta. A decisão fica em Produção › Decisão monocrática.' : 'Esta parte só vale para a decisão monocrática.') + '</p><p>Para mudar, use o destino no fim do fluxo, acima.</p>');
   if (A.seletor) h += '<p class="fx-info-p">' + svg('rule') + '<span><b>' + E(A.seletor.rotulo) + ':</b> ' + (dn === 'monocratica' ? 'decisão monocrática' : destinoDef() ? 'sessão (acórdão)' : 'a definir na triagem (o fluxo mostra o da sessão)') + '. ' + E(A.seletor.regra || '') + '</span></p>';
   var analiseStatus='', registrosHtml='';
@@ -2033,7 +2169,7 @@ function abaResumo() {
     return '<div class="rs-t ' + (g === 'urgencia' && !/^Apreciada/.test(t('Urgência - Apreciação')) ? 'is-warn' : '') + '"><span>' + E({ urgencia: 'Urgência', monocratica: 'Monocrática', meta: 'Meta', sobrestamento: 'Sobrestamento', sensivel: 'Caso sensível' }[g]) + '</span><b>' + E(v || 'sim') + '</b></div>';
   }).join('') + '</div>' : '<p class="rs-empty">Nenhum controle especial vale para este processo.</p>';
   var pr = kv([['Partes', [S(f.polo_ativo || f.Polo_Ativo), S(f.polo_passivo || f.Polo_Passivo)].filter(Boolean).join(' × ')], ['Seção', S(f['Seção Competente'])], ['Distribuição', brD(iso(f['data_distribuição'] || f['Data_Distribuição']))], ['Última movimentação', [S(f.ultimo_movimento || f['Última_Movimentação']), brD(iso(f['Data Último Movimento'] || f['Data_Última_Movimentação']) || S(f['Data Último Movimento']))].filter(Boolean).join(' · ')], ['Sentença', [val('origem', 'Sentença - Decisão'), val('origem', 'Sentença - ID') ? 'ID ' + val('origem', 'Sentença - ID') : ''].filter(Boolean).join(' · ')], ['Responsável', val('origem', 'Responsável')], ['Próxima ação', val('origem', 'Próxima ação')]]);
-  return top + (ST.v2 ? '' : pend) + (ST.v2 ? fx2Anot() : resumoObs()) + '<div class="rs-grid"><div class="rs-stack">' + col('Triagem', 'Triagem', 'tri', tri) + col(ST.v2 ? ROT_CE : CE, CE, 'ce', ce) + '</div><div class="rs-stack">' + (ST.v2 ? col('Processo', 'Processo', 'processo', pr + fx2RodProc(mono, pau, t)) + (mono ? fx2DecisaoMinuta() : '') : col(mono ? 'Pauta' : 'Pauta', 'Pauta', 'jul', pau) + col('Processo', 'Processo', 'processo', pr)) + (ST.v2 ? '' : '</div><div class="rs-stack">' + col('Produção · ' + (mono ? 'monocrática' : 'acórdão'), 'Produção', 'pro', pro)) + '</div></div>';
+  return top + (ST.v2 ? '' : pend) + (ST.v2 ? fx2Acomp() : resumoObs()) + '<div class="rs-grid"><div class="rs-stack">' + col('Triagem', 'Triagem', 'tri', tri) + col(ST.v2 ? ROT_CE : CE, CE, 'ce', ce) + '</div><div class="rs-stack">' + (ST.v2 ? col('Processo', 'Processo', 'processo', pr + fx2RodProc(mono, pau, t)) + (mono ? fx2DecisaoMinuta() : '') : col(mono ? 'Pauta' : 'Pauta', 'Pauta', 'jul', pau) + col('Processo', 'Processo', 'processo', pr)) + (ST.v2 ? '' : '</div><div class="rs-stack">' + col('Produção · ' + (mono ? 'monocrática' : 'acórdão'), 'Produção', 'pro', pro)) + '</div></div>';
 }
 
 /* Observações no Resumo: o texto formatado à vista; "Colar resumo" abre o campo ali mesmo (colar já padroniza) e grava só ele */

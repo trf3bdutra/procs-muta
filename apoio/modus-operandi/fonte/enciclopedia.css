@@ -127,8 +127,8 @@ td .enc-lk{border:0;background:transparent;padding:0;font-weight:700;color:var(-
 #v-enc .layout.enc-full #enc-aside{display:none}
 
 /* ===== Enciclopédia · o que veio das Referências do Amicus (11/12/2026): mapa de tarefas, caixas por fase, metas, impedimentos ===== */
-#v-enc{--af-wait:#a9b6bd;--af-entry:#8fb7e3;--af-mono:#dcae58;--af-susp:#b8a8ea;--af-session:#7fd0a1;--af-appeal:#ef8f8f;--af-ed:#6fcad6;--af-return:#ff8f9b}
-:root[data-theme="light"] #v-enc{--af-wait:#5d6b73;--af-entry:#1f4e79;--af-mono:#a8761c;--af-susp:#5b4b8a;--af-session:#207242;--af-appeal:#a23b3b;--af-ed:#0f7a86;--af-return:#d1495b}
+#v-enc{--af-wait:#9db0be;--af-entry:#e7bd74;--af-mono:#86a5e3;--af-susp:#cb90b9;--af-session:#6fd39b;--af-appeal:#e07e7b;--af-ed:#e79374;--af-return:#ff8f9b}
+:root[data-theme="light"] #v-enc{--af-wait:#65727b;--af-entry:#a17221;--af-mono:#3360b4;--af-susp:#814b71;--af-session:#33b46d;--af-appeal:#9b3431;--af-ed:#ae4c29;--af-return:#d1495b}
 .enc-af-it{border-left:3px solid var(--fc)!important;border-radius:0 8px 8px 0}
 .enc-af-it.on{background:color-mix(in srgb,var(--fc) 14%,transparent);border-color:var(--fc)}
 .enc-af-it.on b{color:var(--fc)}

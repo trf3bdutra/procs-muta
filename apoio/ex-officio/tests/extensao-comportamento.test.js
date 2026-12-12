@@ -324,7 +324,7 @@ test('painel 0.82.8: Acompanhamento com sinalizações, notas e solicitações; 
     await pg.click('#gab [data-hp="caso"]');
     await pg.waitForSelector('#gab .hp-verso .hp-sl-nav [data-hp-ficha]', { timeout: 15000 });
     /* 0.85.3: ficha completa no cartão dos autos; os precedentes relacionados saíram da aba Caso (Gerador e Repertório) */
-    assert.deepEqual(await pg.$$eval('#gab .hp-sl-nav .hp-sl-d', L => L.map(x => x.title)), ['Origem e 1º grau', 'Recursos e peças', 'Matéria e indexação'] /* 0.88.2: verso unificado e ordenado */); /* 12/12/2026: o inteiro teor entra em Recursos e peças; campos do Roteiro antigo (0.73) recolhidos */
+    assert.deepEqual(await pg.$$eval('#gab .hp-sl-nav .hp-sl-d', L => L.map(x => x.title)), ['Origem e 1º grau', 'Recursos e peças'] /* 0.88.2: verso unificado e ordenado; 12/12/2026: Matéria e indexação foi para o Detalhamento da faixa do pé */); /* 12/12/2026: o inteiro teor entra em Recursos e peças; campos do Roteiro antigo (0.73) recolhidos */
     assert.ok(await pg.$('#gab .hp-verso .hp-au-bx .hp-au'), '0.88.4: a leitura dos autos no lugar das Etapas');
     /* 0.88.11: as peças principais em lista; expedientes e movimentações numa linha só, ao fim, cada um abre a lista abaixo */
     await pg.evaluate(() => { const c = window.MutaGabinete.cnj(); window.MutaAutos._carregar({ numero: c, itens: [
@@ -360,7 +360,7 @@ test('painel 0.82.8: Acompanhamento com sinalizações, notas e solicitações; 
     /* 0.85.4: a anotação entra pelo seletor das sinalizações e aparece no Acompanhamento */
     await pg.selectOption('#gab #sn-tp', 'nt'); await pg.fill('#gab #sn-tx', 'Lembrar do laudo'); await pg.press('#gab #sn-tx', 'Enter');
     await pg.waitForFunction(() => /Lembrar do laudo/.test(String(window.MutaGabinete.V('origem', 'Observações'))), null, { timeout: 5000 });
-    await dock(pg, 'nt'); await pg.waitForSelector('#gab .hp-dock .hp-sg.nt', { state: 'attached', timeout: 5000 });
+    await dock(pg, 'aco'); await pg.waitForSelector('#gab .hp-dock .hp-sg.nt', { state: 'attached', timeout: 5000 }); /* 12/12/2026: as notas voltaram ao Acompanhamento */
     assert.equal(await pg.evaluate(() => window.MutaGabinete.V('pauta', 'Sustentação oral')), 'Preferência');
     /* 0.84.3: as sínteses ficam na faixa recolhível abaixo do detalhamento (que vai sem título, logo abaixo das partes) */
     /* 0.85.2: a síntese fática é um quadro abrível no cabeçalho; vazia, abre já para escrever */
@@ -581,7 +581,7 @@ test('painel 0.84.8: Decisão da monocrática (título, pronunciamento, hipótes
     assert.equal(await pg.$('#gab .hp-dec .hp-dtit'), null, '0.85.8: o título do caso foi para o cabeçalho');
     /* 0.87.3: faixa do pé — a aba abre; a seta minimiza e reabre a última; Esc minimiza; Anotações sem cartão em volta */
     await pg.click('#gab [data-hp-dock="nt"]'); await pg.waitForFunction(() => document.querySelector('#gab .hp-dock').dataset.ab === 'nt', null, { timeout: 5000 });
-    assert.ok(await pg.$('#gab .hp-dock-b .hp-nt-eth [data-nt-foco]')); assert.equal(await pg.$eval('#gab .hp-dock-b .hp-qs', e => getComputedStyle(e).borderTopWidth), '0px', 'Anotações sem cartão em volta');
+    assert.ok(await pg.$('#gab .hp-dock-b .hp-nt-sub [data-hp-ntsub="idx"]')) /* 12/12/2026: Detalhamento com as subabas Principal | Indexação */; assert.equal(await pg.$eval('#gab .hp-dock-b .hp-qs', e => getComputedStyle(e).borderTopWidth), '0px', 'Anotações sem cartão em volta');
     await pg.click('#gab [data-hp-dock-tg]'); await pg.waitForFunction(() => document.querySelector('#gab .hp-dock').dataset.ab === '', null, { timeout: 5000 });
     await pg.click('#gab [data-hp-dock-tg]'); await pg.waitForFunction(() => document.querySelector('#gab .hp-dock').dataset.ab === 'nt', null, { timeout: 5000 });
     await pg.keyboard.press('Escape'); await pg.waitForFunction(() => document.querySelector('#gab .hp-dock').dataset.ab === '', null, { timeout: 5000 });
@@ -603,10 +603,12 @@ test('painel 0.84.8: Decisão da monocrática (título, pronunciamento, hipótes
     /* 12/12/2026: na monocrática, a urgência é um quadro do cabeçalho (sem a chave) */
     assert.equal(await pg.$('#gab .hp-urgsw'), null);
     /* 0.88: o quadro é Apreciação; leva às pendências do Encaminhamento com o tipo Apreciação; "urgente" liga a urgência da triagem */
-    assert.match(await pg.textContent('#gab .hp-urgq'), /Apreciação\s*nenhuma/);
-    await pg.click('#gab .hp-urgq');
+    /* 12/12/2026 (pedido do gestor): sem pedido a apreciar, sem o quadro Apreciação; as pendências ficam no Encaminhamento da Triagem */
+    assert.equal(await pg.$('#gab .hp-urgq'), null, 'sem apreciação pendente, sem quadro');
+    await pg.click('#gab [data-hp="tri"]');
     await pg.waitForSelector('#gab .hp-pre [data-pre-tipo]', { timeout: 15000 });
-    assert.equal(await pg.$eval('#gab .hp-pre [data-pre-tipo]', e => e.value), 'apr');
+    await pg.selectOption('#gab .hp-pre [data-pre-tipo]', 'apr');
+    await pg.waitForSelector('#gab .hp-pre [data-pre-obj]', { timeout: 5000 });
     await pg.selectOption('#gab .hp-pre [data-pre-obj]', 'Efeito suspensivo');
     await pg.check('#gab .hp-pre [data-pre-urg]');
     await pg.fill('#gab .hp-pre [data-pre-nova]', 'pedido de efeito suspensivo na petição');
@@ -700,7 +702,10 @@ test('painel 0.86.7: faixas do pé — Conformidade | Gerador e Acompanhamento |
     if (process.env.HERO_FOTO) await (await pg.$('#gab .hp-dock')).screenshot({ path: path.join(process.env.HERO_FOTO, 'dock-ic.png') });
     await dock(pg, 'nt');
     await pg.waitForSelector('#gab .hp-dock .hp-qs', { timeout: 5000 });
-    assert.ok(await pg.$('#gab .hp-dock .hp-sg.nt'));
+    assert.ok(!(await pg.$('#gab .hp-dock .hp-sg.nt')), 'as notas ficam no Acompanhamento, não no Detalhamento');
+    await pg.click('#gab [data-hp-ntsub="idx"]'); await pg.waitForSelector('#gab .hp-nt-idx', { timeout: 5000 });
+    assert.match(await pg.$eval('#gab .hp-nt-idx', e => e.textContent), /Ramo do direito/);
+    await pg.click('#gab [data-hp-ntsub="pri"]');
     if (process.env.HERO_FOTO) await pg.screenshot({ path: path.join(process.env.HERO_FOTO, 'dock-nt.png') });
     await pg.click('#tab-min');
     await pg.waitForSelector('#min-conf [data-dock-ger]', { state: 'visible', timeout: 15000 });

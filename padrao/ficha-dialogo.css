@@ -619,3 +619,76 @@ html.cmt-fx-open{overflow:hidden!important}
 
 /* tempestividade: avisos e conferência do calendário forense (CMTForense.quadro) */
 .cf-avisos{margin:4px 0 0;padding-left:16px}.cf-avisos li{margin:2px 0}.cf-conferir{margin-top:4px;font-size:11.5px}.cf-conferir summary{cursor:pointer}.cf-conferir ul{margin:4px 0 0;padding-left:16px}
+
+/* tipo de julgamento no cabeçalho em edição: menu suspenso (12/12/2026) */
+.fx-tj-menu{position:relative;display:inline-block;flex:0 0 auto}
+.fx-tj-menu>summary{list-style:none;white-space:nowrap;max-width:180px;overflow:hidden;text-overflow:ellipsis}
+.fx-tj-menu>summary::-webkit-details-marker{display:none}
+.fx-tj-pop{position:fixed;z-index:2147483000;top:0;left:0;display:flex;flex-direction:column;gap:2px;flex-wrap:nowrap!important;min-width:220px;padding:8px 10px!important;background:#fff;border:1px solid #d8d3c6;border-radius:8px;box-shadow:0 10px 24px rgba(16,34,46,.18)}
+.fx-tj-pop label{display:flex!important;align-items:center;justify-content:flex-start!important;text-align:left;width:100%;margin:0!important;gap:6px;white-space:nowrap;font-size:12.5px;padding:3px 2px}
+.fx-tj-pop label input{margin:0;flex:0 0 auto}
+/* abas da ficha com Autos e Julgamento (12/12/2026): cabem sem cortar o botão Editar; se faltar espaço, a faixa rola de lado */
+#cmt-fx .fx-v2 .fx2-nav{display:flex;align-items:center;gap:8px}
+#cmt-fx .fx-v2 .fx2-nav>.fx-seg[role=tablist]{flex:1 1 auto;min-width:0;overflow-x:auto;scrollbar-width:thin}
+#cmt-fx .fx-v2 .fx2-nav>.fx-seg[role=tablist] button{padding-left:8px!important;padding-right:8px!important;white-space:nowrap;font-size:12.5px!important}
+#cmt-fx .fx-v2 .fx2-nav>:not([role=tablist]){flex:0 0 auto}
+/* paleta das fases e destinos (12/12/2026, pedido do gestor): destinos em variações do azul; etapas da produção com as cores da HERO (--k-*) */
+#cmt-fx{--fl-ent:hsl(38 66% 38%);--fl-tri:hsl(174 44% 28%);--fl-pen:hsl(42 72% 40%);--fl-ses:hsl(216 62% 32%);--fl-mon:hsl(240 46% 50%);--fl-out:hsl(200 34% 42%);--fl-sob:hsl(318 26% 40%);--fl-ed:hsl(16 62% 42%);--fl-ai:hsl(2 52% 40%);--fl-esp:hsl(205 10% 44%);
+  --k-min:hsl(186 62% 34%);--k-duv:hsl(268 45% 52%);--k-rev:hsl(212 55% 46%);--k-dev:hsl(42 70% 42%);--k-lib:hsl(145 45% 36%)}
+#cmt-fx .fx-v2 .fx2-tr{--T:var(--fl-tri)}
+#cmt-fx .fx-v2 .fx2-tr+.fx2-tr{margin-top:8px!important;padding-top:8px!important;border-top:1px dashed var(--cx-line,#d8d3c6)!important}
+#cmt-fx .fx-v2 .fx2-trh{display:flex!important;align-items:baseline!important;gap:8px!important;margin:6px 0 0!important;font:700 9.5px ui-monospace,monospace!important;letter-spacing:.1em!important;text-transform:uppercase!important;color:var(--T)!important}
+#cmt-fx .fx-v2 .fx2-trh b{display:inline-flex!important;align-items:center!important;gap:6px!important}#cmt-fx .fx-v2 .fx2-trh b:before{content:""!important;width:8px!important;height:8px!important;border-radius:2px!important;background:var(--T)!important}
+#cmt-fx .fx-v2 .fx2-trh span{font-weight:400!important;color:#7a837f!important;letter-spacing:.06em!important}#cmt-fx .fx-v2 .fx2-trh span i{font-style:normal!important;font-weight:700!important;color:#fff!important;background:var(--F)!important;padding:1px 6px!important;border-radius:3px!important;letter-spacing:.04em!important}
+#cmt-fx .fx-v2 .fx2-tr .fx2-et{padding-top:12px!important}
+#cmt-fx .fx-v2 .fx2-tr .fx2-ln i{background:var(--T)!important}
+#cmt-fx .fx-v2 .fx2-tr .fx2-et li.is-pd .fx2-c{width:26px!important;height:26px!important;margin-top:3px!important;border-radius:6px!important}
+#cmt-fx .fx-v2 .fx2-tr .fx2-et li.is-pd b{font-size:8.5px!important}
+#cmt-fx .fx-v2 .fx2-tr .fx2-et li.is-sob .fx2-c{border-style:dashed!important;border-color:var(--C)!important;color:var(--C)!important}
+#cmt-fx .fx-v2 .fx2-tr .fx2-et li.is-sob b{color:var(--C)!important}
+#cmt-fx .fx-v2 .fx2-tr .fx2-ag{background:var(--C)!important}
+#cmt-fx .fx-v2 .fx2-tr .fx2-et li b{font-size:9px!important;letter-spacing:.03em!important}
+#cmt-fx .fx-v2 .fx2-trh{flex-wrap:wrap!important;row-gap:3px!important}#cmt-fx .fx-v2 .fx2-trh b{white-space:nowrap!important}#cmt-fx .fx-v2 .fx2-trh span i{white-space:nowrap!important;font-size:8.5px!important}
+#cmt-fx .fx-v2 .fx2-tr .fx2-et li.is-pd b{font-size:8px!important;letter-spacing:0!important;max-width:100%!important;overflow:hidden!important;text-overflow:ellipsis!important}
+#cmt-fx .fx-v2 .fx2-tr .fx2-et li small{max-width:100%!important;overflow:hidden!important;text-overflow:ellipsis!important;white-space:nowrap!important}
+#cmt-fx .fx-v2 .fx2-tr .fx2-et li.is-open .fx2-c{border-color:var(--C)!important;color:var(--C)!important;background:color-mix(in srgb,var(--C) 10%,#fff)!important}#cmt-fx .fx-v2 .fx2-tr .fx2-et li.is-open b{color:var(--C)!important}
+/* linha única das Etapas (12/12/2026): faixas das fases em cima; a linha muda de cor na passagem para o julgamento; rola na horizontal se faltar espaço */
+#cmt-fx .fx-v2 .fx2-tr1{overflow-x:auto!important;overflow-y:visible!important;padding-bottom:2px!important}
+#cmt-fx .fx-v2 .fx2-tr1>.fx2-segs,#cmt-fx .fx-v2 .fx2-tr1>.fx2-et{min-width:calc(var(--n) * 50px)!important}
+#cmt-fx .fx-v2 .fx2-segs{display:grid!important;grid-template-columns:repeat(var(--n),minmax(50px,1fr))!important;gap:0 4px!important;margin:4px 0 0!important}
+#cmt-fx .fx-v2 .fx2-segs>span{display:flex!important;align-items:center!important;gap:5px!important;min-width:0!important;padding:3px 0 0!important;border-top:3px solid var(--T)!important;font:700 8.5px ui-monospace,monospace!important;letter-spacing:.08em!important;text-transform:uppercase!important;color:var(--T)!important;white-space:nowrap!important;overflow:hidden!important}
+#cmt-fx .fx-v2 .fx2-segs>span b{overflow:hidden!important;text-overflow:ellipsis!important}#cmt-fx .fx-v2 .fx2-segs small{font-weight:400!important;color:var(--fl-pen)!important;letter-spacing:.02em!important}
+#cmt-fx .fx-v2 .fx2-segs i{font-style:normal!important;color:#fff!important;background:var(--F)!important;padding:0 5px!important;border-radius:3px!important;letter-spacing:.03em!important}
+#cmt-fx .fx-v2 .fx2-tr1 .fx2-et{grid-template-columns:repeat(var(--n),minmax(50px,1fr))!important;padding-top:16px!important}
+#cmt-fx .fx-v2 .fx2-tr1 .fx2-ln{top:32px!important;background:linear-gradient(90deg,color-mix(in srgb,var(--T) 22%,#e8e3d6) 0 var(--b),color-mix(in srgb,var(--T2) 22%,#e8e3d6) var(--b) 100%)!important}
+#cmt-fx .fx-v2 .fx2-tr1 .fx2-ln i{background:linear-gradient(90deg,var(--T) 0 var(--bb),var(--T2) var(--bb) 100%)!important}
+#cmt-fx .fx-v2 .fx2-tr1 .fx2-c{width:28px!important;height:28px!important}
+#cmt-fx .fx-v2 .fx2-tr1 li.is-j0:before{content:""!important;position:absolute!important;left:-3px!important;top:4px!important;bottom:6px!important;border-left:1px dashed #cfc8b8!important}
+#cmt-fx .fx-v2 .fx2-tr1>.fx2-segs,#cmt-fx .fx-v2 .fx2-tr1>.fx2-et{min-width:calc(var(--n) * 44px)!important}
+#cmt-fx .fx-v2 .fx2-tr1 .fx2-segs,#cmt-fx .fx-v2 .fx2-tr1 .fx2-et{grid-template-columns:repeat(var(--n),minmax(44px,1fr))!important}
+#cmt-fx .fx-v2 .fx2-tr1 .fx2-c{width:26px!important;height:26px!important}#cmt-fx .fx-v2 .fx2-tr1 .fx2-ln{top:30px!important}
+#cmt-fx .fx-v2 .fx2-tr1 li b{font-size:8px!important;letter-spacing:0!important}#cmt-fx .fx-v2 .fx2-tr1 li small{font-size:9.5px!important}
+#cmt-fx .fx-v2 .fx2-tr1{scrollbar-width:thin}
+/* 12/12/2026 (pedido do gestor): cores definitivas — etapas minuta #6c66d8 e revisão #6687d8; pronunciamentos: despacho #33b4a3, decisão interlocutória #3391b4,
+   monocrática terminativa #3360b4, acórdão #33b46d (destinos: colegiado = acórdão, monocrática = monocrática terminativa) */
+#cmt-fx{--k-min:#6c66d8;--k-rev:#6687d8;--pr-desp:#33b4a3;--pr-int:#3391b4;--pr-mono:#3360b4;--pr-acord:#33b46d;--fl-ses:var(--pr-acord);--fl-mon:var(--pr-mono)}
+/* seções (12/12/2026, pedido do gestor): 1ª azulada, 2ª arroxeada, 3ª rosa-púrpura, 4ª ouro */
+#cmt-fx{--sec-1:#3a73a8;--sec-2:#7451b0;--sec-3:#b04585;--sec-4:#85601d}
+#cmt-fx .fx-v2 .fx2-sxn{flex:none!important;display:inline-grid!important;place-items:center!important;min-width:18px!important;height:18px!important;padding:0 4px!important;border-radius:3px!important;font:700 10.5px/1 Inter,system-ui,sans-serif!important;font-style:normal!important;color:#fff!important;background:#5d6b72!important}
+#cmt-fx .fx-v2 .fx2-sxn.s1{background:var(--sec-1)!important}#cmt-fx .fx-v2 .fx2-sxn.s2{background:var(--sec-2)!important}#cmt-fx .fx-v2 .fx2-sxn.s3{background:var(--sec-3)!important}#cmt-fx .fx-v2 .fx2-sxn.s4{background:var(--sec-4)!important}
+/* formas no fluxo das Etapas (12/12/2026, pedido do gestor): etapa = círculo; entre etapas (sobrestamento e o que acontece no meio) = círculo tracejado;
+   pendência de instrução ou apreciação = quadrado; o ato ligado a ela = quadrado tracejado; intercorrência = moldura triangular */
+#cmt-fx .fx-v2 .fx2-tr1 li.is-pd .fx2-c{border-radius:2px!important;width:24px!important;height:24px!important;margin-top:1px!important}
+#cmt-fx .fx-v2 .fx2-tr1 li.is-ato .fx2-c{border-style:dashed!important;border-color:var(--C)!important;color:var(--C)!important;background:#fff!important}
+#cmt-fx .fx-v2 .fx2-tr1 li.is-ato.is-done .fx2-c{background:color-mix(in srgb,var(--C) 14%,#fff)!important}
+#cmt-fx .fx-v2 .fx2-tr1 li.is-ato b{color:var(--C)!important}
+#cmt-fx .fx-v2 .fx2-tr1 li.is-ic .fx2-c{width:30px!important;height:28px!important;border:0!important;border-radius:0!important;background:#fff!important;color:var(--C)!important;box-shadow:none!important}
+#cmt-fx .fx-v2 .fx2-tr1 li.is-ic .fx2-c svg{stroke-width:2!important}
+#cmt-fx .fx-v2 .fx2-tr1 li.is-ic b{color:var(--C)!important}
+#cmt-fx .fx-v2 .fx2-tr1 li.is-sob .fx2-c{border-radius:50%!important}
+#cmt-fx .fx-v2 .fx2-tr1 .fx2-et li.is-ic.is-pd.is-open .fx2-c,#cmt-fx .fx-v2 .fx2-tr1 .fx2-et li.is-ic .fx2-c{border:0!important;border-radius:0!important;background:var(--cx-paper,#fff)!important;width:30px!important;height:28px!important}
+#cmt-fx .fx-v2 .fx2-segs>span svg{flex:none}
+/* 12/12/2026 (pedido do gestor): o que não é etapa (pendência, ato, intercorrência, sobrestamento) não tem cor na forma — a moldura fica neutra e só o símbolo leva a cor */
+#cmt-fx .fx-v2 .fx2-tr1 .fx2-et li:is(.is-pd,.is-ato,.is-sob,.is-ic) .fx2-c,#cmt-fx .fx-v2 .fx2-tr1 .fx2-et li:is(.is-pd,.is-ato,.is-sob,.is-ic).is-done .fx2-c,#cmt-fx .fx-v2 .fx2-tr .fx2-et li.is-open .fx2-c{border-color:#bdb6a6!important;background:#fff!important;color:var(--C)!important;box-shadow:none!important}
+#cmt-fx .fx-v2 .fx2-tr1 .fx2-et li.is-ic .fx2-c{border:0!important;background:transparent!important}
+#cmt-fx .fx-v2 .fx2-tr1 .fx2-et li:is(.is-pd,.is-ato,.is-sob,.is-ic) b{color:#5b666a!important}

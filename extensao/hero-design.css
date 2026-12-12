@@ -3247,3 +3247,62 @@ html[data-tema=escuro] #gab .hp.hp-pr .hp-cab2 .hp-tg2 b{background:var(--hp-acc
 #gab .hp-au-in .hp-au-ls ol{margin:0;padding-left:18px;font:11.5px/1.4 Inter,system-ui,sans-serif;color:var(--hp-tinta,#203b39)}
 #gab .hp-au-in .hp-au-ls li b{font:600 10.5px ui-monospace,Menlo,monospace;color:var(--hp-rot,#5b666a)}
 html[data-tema=escuro] #gab .hp-au-in .hp-au-st{color:var(--p53-gold,#e6c27a)}
+/* 12/12/2026 (pedido do gestor) · paleta das fases e destinos (a mesma de padrao/ficha-dialogo.css › --fl-*): destinos em variações do azul
+   (colegiado azul-marinho, monocrática azul-violeta, outro destino azul-aço); entrada ouro, triagem petróleo, pendência âmbar, sobrestamento ameixa,
+   ED terracota, recursos internos tijolo, prazos e expedientes cinza */
+#gab{--fl-ent:hsl(38 66% 38%);--fl-tri:hsl(174 44% 28%);--fl-pen:hsl(42 72% 40%);--fl-ses:hsl(216 62% 32%);--fl-mon:hsl(240 46% 50%);--fl-out:hsl(200 34% 42%);--fl-sob:hsl(318 26% 40%);--fl-ed:hsl(16 62% 42%);--fl-ai:hsl(2 52% 40%);--fl-esp:hsl(205 10% 44%)}
+html[data-tema=escuro] #gab{--fl-ent:hsl(38 72% 68%);--fl-tri:hsl(174 45% 62%);--fl-pen:hsl(42 80% 64%);--fl-ses:hsl(216 70% 72%);--fl-mon:hsl(240 60% 76%);--fl-out:hsl(200 45% 68%);--fl-sob:hsl(318 36% 72%);--fl-ed:hsl(16 72% 70%);--fl-ai:hsl(2 62% 70%);--fl-esp:hsl(205 18% 68%)}
+#gab#gab .hp-at:is(.fl-pen,.fl-ses,.fl-mon,.fl-sob){--flc:var(--fl-ses)}#gab#gab .hp-at.fl-pen{--flc:var(--fl-pen)}#gab#gab .hp-at.fl-mon{--flc:var(--fl-mon)}#gab#gab .hp-at.fl-sob{--flc:var(--fl-sob)}
+#gab#gab .hp-at:is(.fl-pen,.fl-ses,.fl-mon,.fl-sob) .hp-at-i{color:var(--flc)!important;background:color-mix(in srgb,var(--flc) 12%,transparent)!important;border-color:color-mix(in srgb,var(--flc) 35%,transparent)!important}
+#gab#gab .hp-at:is(.fl-pen,.fl-ses,.fl-mon,.fl-sob) small{color:var(--flc)!important}
+#gab#gab .hp-at.fl-pen.urg{--flc:#b23a2e}
+/* etiqueta da classe | fase do julgamento */
+#gab#gab .hp-tg2 i.hp-tg-f{color:#fff!important;background:var(--fl-ses)!important}#gab#gab .hp-tg2 i.hp-tg-f.fl-ed{background:var(--fl-ed)!important}#gab#gab .hp-tg2 i.hp-tg-f.fl-ai{background:var(--fl-ai)!important}
+#gab#gab .hp-tg2 i.hp-tg-f.pres{background:transparent!important;color:var(--fl-ses)!important;outline:1px dashed var(--fl-ses);outline-offset:-1px}
+/* pendência com o tipo no Acompanhamento */
+#gab#gab .hp-sg-tp.pd-inst{color:var(--fl-pen)!important}#gab#gab .hp-sg-tp.pd-apr{color:var(--fl-pen)!important}#gab#gab .hp-sg-tp.pd-def{color:var(--hp-mut,#7a837f)!important;font-style:italic}
+/* Detalhamento: duas subabas (Principal | Indexação) */
+#gab .hp-nt-sub{display:flex;gap:16px;border-bottom:1px solid var(--hp-linha,#d8d3c6);margin:0 0 8px}
+#gab .hp-nt-sub button{border:0;background:none;padding:4px 0 6px;font:700 9.5px ui-monospace,monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--hp-mut,#7a837f);border-bottom:2px solid transparent;margin-bottom:-1px;cursor:pointer;display:inline-flex;gap:6px;align-items:baseline}
+#gab .hp-nt-sub button small{font-weight:400;letter-spacing:.04em;text-transform:none;font-size:10px}
+#gab .hp-nt-sub button[aria-selected=true]{color:var(--p53-ouro,#a57829);border-bottom-color:var(--p53-ouro,#a57829)}
+#gab .hp-nt-idx>.hp-sec{margin:0!important;border:0!important;padding:0!important;background:transparent!important;box-shadow:none!important}
+#gab .hp-nt-idx>.hp-sec>h3{display:none!important}
+/* a faixa do pé aberta encosta na base da faixa da Etapa ou da Leitura dos autos */
+#gab .hp-dock-b{height:var(--hp-dock-h,auto);max-height:none!important}
+/* 12/12/2026 (pedido do gestor): cores definitivas — etapas minuta #6c66d8 e revisão/correção #6687d8; pronunciamentos: despacho #33b4a3,
+   decisão interlocutória #3391b4, monocrática terminativa #3360b4, acórdão #33b46d (destinos: colegiado = acórdão, monocrática = monocrática terminativa) */
+#gab{--pr-desp:#33b4a3;--pr-int:#3391b4;--pr-mono:#3360b4;--pr-acord:#33b46d;--fl-ses:var(--pr-acord);--fl-mon:var(--pr-mono)}
+html[data-tema=escuro] #gab{--pr-desp:#6fd3c5;--pr-int:#6fbfdb;--pr-mono:#86a5e3;--pr-acord:#6fd39b}
+/* art. 932 no tom da monocrática terminativa; a etiqueta "1º julg" em tinta (a fase não é destino) */
+#gab#gab .hp-cab2 .hp-at.hp-h932b.fl-mon{background:color-mix(in srgb,var(--pr-mono) 9%,#fff)!important;border-color:color-mix(in srgb,var(--pr-mono) 35%,#fff)!important}
+#gab#gab .hp-cab2 .hp-at.hp-h932b.fl-mon .hp-at-i,#gab#gab .hp-cab2 .hp-at.hp-h932b.fl-mon b,#gab#gab .hp-cab2 .hp-at.hp-h932b.fl-mon small{color:var(--pr-mono)!important}
+html[data-tema=escuro] #gab#gab .hp-cab2 .hp-at.hp-h932b.fl-mon{background:color-mix(in srgb,var(--pr-mono) 16%,#10222e)!important}
+#gab#gab .hp-tg2 i.hp-tg-f.fl-1j{background:#4f6470!important}#gab#gab .hp-tg2 i.hp-tg-f.fl-1j.pres{background:transparent!important;color:#4f6470!important;outline-color:#4f6470}
+/* seções (12/12/2026, pedido do gestor): 1ª azulada, 2ª arroxeada, 3ª rosa-púrpura, 4ª ouro — a mesma de padrao/ficha-dialogo.css › --sec-* */
+#gab{--sec-1:#3a73a8;--sec-2:#7451b0;--sec-3:#b04585;--sec-4:#85601d}
+html[data-tema=escuro] #gab{--sec-1:#7eaad6;--sec-2:#ad91dc;--sec-3:#dc8dbd;--sec-4:#e0bb73}
+#gab#gab .hp-cab2 .hp-sxn.s1{background:var(--sec-1)}#gab#gab .hp-cab2 .hp-sxn.s2{background:var(--sec-2)}#gab#gab .hp-cab2 .hp-sxn.s3{background:var(--sec-3)}#gab#gab .hp-cab2 .hp-sxn.s4{background:var(--sec-4)}
+#gab#gab .hp-sx.s1{background:color-mix(in srgb,var(--sec-1) 12%,#fff);color:var(--sec-1)}#gab#gab .hp-sx.s2{background:color-mix(in srgb,var(--sec-2) 12%,#fff);color:var(--sec-2)}#gab#gab .hp-sx.s3{background:color-mix(in srgb,var(--sec-3) 12%,#fff);color:var(--sec-3)}#gab#gab .hp-sx.s4{background:color-mix(in srgb,var(--sec-4) 12%,#fff);color:var(--sec-4)}
+/* 12/12/2026 (pedido do gestor) · faixa na linha do título da Etapa, replicada nas abas Triagem e Julgamento: as três com a mesma altura,
+   o mesmo recuo, o mesmo símbolo em quadro e o rótulo em mono, alinhadas à esquerda; o estado e o complemento na mesma linha */
+#gab{--hp-faixa:#f2eee3;--hp-faixa-l:#e2dccd}html[data-tema=escuro] #gab{--hp-faixa:#16303d;--hp-faixa-l:#244252}
+#gab#gab .hp-cab2 .hp-card>.hp-et>.hp-eth{display:flex!important;align-items:center!important;justify-content:space-between!important;gap:8px;min-height:34px;margin:-10px -12px 8px!important;padding:0 12px!important;background:var(--hp-faixa);border-bottom:1px solid var(--hp-faixa-l)}
+#gab#gab .hp-cab2 .hp-card>.hp-et>.hp-eth>span:first-child{display:inline-flex;align-items:center;gap:5px;font:600 9px/1.2 var(--c2-mono,ui-monospace,SFMono-Regular,Consolas,monospace)!important;letter-spacing:.14em!important;text-transform:uppercase;color:var(--hp-ouro2,#8a6a2a)}
+#gab#gab .hp-cab2 .hp-card>.hp-et>.hp-eth .hp-eti{display:inline-grid;place-items:center;width:18px;height:18px;margin:0;border:1px solid #e3d6b8;border-radius:2px;background:#fbf3e0;color:#a57829;font-style:normal}
+#gab#gab .hp-cab2 .hp-card>.hp-et>.hp-eth .hp-eti svg{width:11px;height:11px}
+#gab#gab .hp-cab2 .hp-card>.hp-et>.hp-eth .hp-fase{margin-left:1px;font:600 9px/1.2 var(--c2-mono,ui-monospace,monospace)!important;letter-spacing:.12em!important;padding:1px 4px;border-radius:2px;background:color-mix(in srgb,var(--c2-g,#235a55) 10%,transparent)}
+#gab#gab .hp-tabs{gap:0!important;border-top:0!important;background:var(--hp-faixa);border-bottom:1px solid var(--hp-faixa-l)}
+#gab#gab .hp-tabs>.hp-tab2{flex-direction:row!important;align-items:center!important;justify-content:flex-start!important;gap:6px!important;min-height:34px;padding:0 12px!important;text-align:left;background:var(--hp-faixa);border:0!important;border-bottom:2px solid transparent!important;border-radius:0!important;min-width:0}
+#gab#gab .hp-tabs>.hp-tab2+.hp-tab2{border-left:1px solid var(--hp-faixa-l)!important}
+#gab#gab .hp-tabs>.hp-tab2[aria-selected=true]{background:var(--c2-w,#fff);border-bottom-color:var(--p53-ouro,#a57829)!important}
+#gab#gab .hp-tab2 .hp-tab2-h{flex:none}
+#gab#gab .hp-tab2 small{flex:1;min-width:0;text-align:left}
+#gab#gab .hp-tab2 small:not(:empty):before{content:"· ";color:var(--hp-faixa-l)}
+/* 12/12/2026 (pedido do gestor): o tipo da sinalização com o seu símbolo (HP_SNI) na etiqueta e no subtítulo da categoria */
+#gab .hp-sg-tp{display:inline-flex!important;align-items:center;gap:4px}#gab .hp-sg-tp svg{flex:none;width:11px;height:11px}
+#gab .hp-sg-sec>span{display:inline-flex;align-items:center;gap:5px}#gab .hp-sg-sec>span svg{flex:none;width:11px;height:11px}
+/* 12/12/2026 (pedido do gestor): o que acontece entre as etapas (dúvida, devolutiva) em círculo tracejado */
+#gab#gab .hp-ac{border-style:dashed!important;border-radius:50%!important}
+/* 12/12/2026 (pedido do gestor): o que acontece entre as etapas (dúvida, devolutiva) em círculo tracejado; a forma neutra e só o símbolo na cor (0.88.7) */
+#gab#gab#gab .hp-ac[data-hp-ac]{border-style:dashed!important}
