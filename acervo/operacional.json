@@ -6,7 +6,7 @@
   "arquivo": "acervo/fonte.json",
   "chave": "processo"
  },
- "atualizado_em": "2026-12-12T14:01:50.000Z",
+ "atualizado_em": "2026-12-12T14:03:03.000Z",
  "registros": [
   {
    "processo": "0000011-75.2025.4.03.6000",
@@ -69475,7 +69475,11 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-16T18:02:28.528Z"
+    "atualizado_em": "2026-11-16T18:02:28.528Z",
+    "Autos - Inteiro teor": "Completo",
+    "Autos - Peças essenciais sem texto": "",
+    "Autos - Extraído em": "2026-12-12",
+    "Autos - Total": "9"
    },
    "triagem": {
     "Urgência": "",
@@ -225838,7 +225842,11 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-16T18:02:28.528Z"
+    "atualizado_em": "2026-11-16T18:02:28.528Z",
+    "Autos - Inteiro teor": "Peça essencial sem texto",
+    "Autos - Peças essenciais sem texto": "397858719 (Procuração)",
+    "Autos - Extraído em": "2026-12-12",
+    "Autos - Total": "79"
    },
    "triagem": {
     "Urgência": "",
@@ -237080,7 +237088,11 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-16T18:02:28.528Z"
+    "atualizado_em": "2026-11-16T18:02:28.528Z",
+    "Autos - Inteiro teor": "Completo",
+    "Autos - Peças essenciais sem texto": "",
+    "Autos - Extraído em": "2026-12-12",
+    "Autos - Total": "5"
    },
    "triagem": {
     "Urgência": "",
