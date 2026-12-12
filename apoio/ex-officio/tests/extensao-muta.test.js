@@ -273,9 +273,9 @@ test('extensão 0.22: chegadas do PJe (só gestor; pelas datas do cartão; só u
   const ctx = { self: {}, chrome, console, importScripts() {}, fetch: (u, o) => { posts.push([u, o && o.body]); return Promise.resolve({ ok: true, status: 200, json: () => Promise.resolve({}) }); }, setTimeout, Date, Promise, JSON, Object, Array, String, Number, isFinite };
   vm.createContext(ctx); try { vm.runInContext(read('extensao/fundo.js'), ctx); } catch (e) { /* listeners do navegador ausentes no teste */ }
   const K1 = '50000000020264030000', K2 = '50000000120264030000';
-  await ctx.chegadas([K1], { [K1]: '06-11-26 (15) 16-11-26 (05) 06-11-26 (15) AI LIMINAR PENDENTE' }, 'Triagem', {});
+  await ctx.chegadas([K1], { [K1]: '06-11-26 (15) 16-11-26 (05) 06-11-26 (15) AI LIMINAR PENDENTE' }, 'Triagem de Gabinete', {});
   assert.equal(notas.length, 0, 'processo antigo na lista não é chegada, mesmo com liminar');
-  await ctx.chegadas([K1, K2], { [K2]: '21-11-26 (0) 21-11-26 (0) 21-11-26 (0) AGRAVO DE INSTRUMENTO · pedido de LIMINAR · medicamento' }, 'Analisar pedido', {});
+  await ctx.chegadas([K1, K2], { [K2]: '21-11-26 (0) 21-11-26 (0) 21-11-26 (0) AGRAVO DE INSTRUMENTO · pedido de LIMINAR · medicamento' }, 'Analisar tipo de decisão a proferir', {}); /* 0.86.22: só tarefa de entrada conta */
   assert.equal(notas.length, 1); assert.match(notas[0][0], /^cheg:/); assert.match(notas[0][1].title, /^Chegada urgente · /); assert.equal(notas[0][1].iconUrl, 'icones/pje-128.png');
   assert.ok(posts.some(p => /chegadas=1/.test(p[0]) && /"urg":true/.test(p[1])));
   assert.equal(store['muta-chegadas'].length, 1);
@@ -782,4 +782,12 @@ test('leitura dos autos 0.77.60: temas e súmulas citados, benefício (NB, DER, 
   assert.equal(T.buildSuggestions({ docs: [doc('1', 'sentenca', 'Sentença', 'Processo nº 5001234-55.2025.4.03.6000', { target: 'sentenca' })], polos: {} }, {}, null).find(i => i.key === 'Benefício - NB'), undefined, 'número do processo não é NB');
   const F = JSON.parse(read('padrao/ficha.json')), chaves = new Set(F.abas.flatMap(a => a.grupos.flatMap(g => g.campos.map(c => c.chave))));
   for (const k of ['Benefício - NB', 'Benefício - DER', 'Benefício - DIB', 'Benefício - DCB', 'Perícia - Laudo ID', 'Perícia - Laudo data', 'Perícia - Conclusão', 'Perícia - DII', 'Perícia - CID', 'Perícia - Impugnada no recurso', 'Temas e súmulas citados']) assert.ok(chaves.has(k), 'campo na ficha: ' + k);
+});
+
+test('extensão 0.87.4: volume digitalizado é peça principal e o PDF é lido em todas as páginas (camada de texto)', () => {
+  const s = read('extensao/autos.js');
+  assert.match(s, /\['digitalizado', \/\^documento digitalizado/);
+  assert.match(s, /var PRINC = \{ digitalizado: 1,/);
+  assert.match(s, /textoPdf\(r\.b64, PAG_MAX, modo, aviso\)/, 'sem o corte de 25/60 páginas');
+  assert.match(s, /alvo = alvo\.slice\(0, OCR_MAX\)/, 'OCR automático segue limitado às páginas sem texto');
 });

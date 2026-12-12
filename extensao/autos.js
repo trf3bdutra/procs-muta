@@ -24,6 +24,8 @@ var A = { sel: {}, gravados: {}, grav: null, mostrados: {}, auto: null, autoSig:
 
 /* ---------- categorias pelo tipo do documento no PJe: [chave, padrão, rótulo, grupo] ---------- */
 var CAT = [
+  /* 0.87.4: volume do processo físico convertido ("Documento Digitalizado (Volume 01 parte A)"): é peça principal e lido por inteiro */
+  ['digitalizado', /^documento digitalizado|^(autos|processo) f[íi]sicos? digitaliz|^volume\b/i, 'Autos digitalizados', 'Provas e documentos'],
   ['sentenca', /^senten[çc]a/i, 'Sentença', 'Decisões'],
   ['acordao', /^ac[óo]rd[ãa]o/i, 'Acórdão', 'Decisões'],
   ['decisao', /^decis[ãa]o/i, 'Decisão', 'Decisões'],
@@ -48,7 +50,7 @@ var CAT = [
   ['transito', /tr[âa]nsito em julgado/i, 'Certidão de trânsito', 'Andamento']
 ];
 /* peças cujo texto alimenta a leitura automática (as mesmas do extrator do Caput) */
-var PRINC = { sentenca: 1, acordao: 1, decisao: 1, apelacao: 1, adesivo: 1, ed: 1, agint: 1, agravo: 1, recurso: 1, contrarrazoes: 1, parecer: 1, procuracao: 1, custas: 1, inicial: 1, intimacao: 1 };
+var PRINC = { digitalizado: 1, sentenca: 1, acordao: 1, decisao: 1, apelacao: 1, adesivo: 1, ed: 1, agint: 1, agravo: 1, recurso: 1, contrarrazoes: 1, parecer: 1, procuracao: 1, custas: 1, inicial: 1, intimacao: 1 };
 function categoria(tipo) {
   for (var i = 0; i < CAT.length; i++) if (CAT[i][1].test(tipo)) return { k: CAT[i][0], rot: CAT[i][2], g: CAT[i][3] };
   return { k: 'outro', rot: 'Documento', g: 'Outros' };
@@ -106,6 +108,10 @@ function b64bytes(b64) { var s = atob(b64), u = new Uint8Array(s.length); for (v
 /* texto do PDF: camada de texto de cada página; a página sem texto (digitalizada) vai ao OCR local (ocr.js).
    modo 'ocr' passa todas as páginas pelo OCR (camada de texto ruim ou ausente). */
 var OCR_MAX = 30;
+/* 0.87.4: a camada de texto (inclusive a de OCR que vem no PDF digitalizado, como a dos volumes convertidos) é lida em todas as páginas
+   — antes, só as 25 primeiras (60 nas peças principais), e o volume de 150 páginas ficava sem o resto; o OCR local segue só nas páginas
+   sem texto (até OCR_MAX na leitura automática; no botão OCR, até OCR_TODO) */
+var PAG_MAX = 1500, OCR_TODO = 400;
 /* só deixa passar <b>, <i>, <u> e <br> do HTML leve que o leitor do PJe monta */
 function limpaH(h) { return String(h || '').replace(/<(?!\/?(b|i|u)>|br>)[^>]*>/g, ''); }
 var SVGDL = '<svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg> ';
@@ -121,7 +127,8 @@ function textoPdf(b64, max, modo, aviso) {
     })(i);
     return p.then(function () {
       var alvo = [];
-      for (var k = 1; k <= Math.min(ate, OCR_MAX); k++) if (modo === 'ocr' || semTexto(partes[k - 1])) alvo.push(k);
+      for (var k = 1; k <= Math.min(ate, modo === 'ocr' ? OCR_TODO : ate); k++) if (modo === 'ocr' || semTexto(partes[k - 1])) alvo.push(k);
+      if (modo !== 'ocr') alvo = alvo.slice(0, OCR_MAX);
       if (!alvo.length || !window.MutaOcr || !MutaOcr.disponivel()) return { ocr: 0 };
       return MutaOcr.paginas(pdf, alvo, aviso).then(function (o) {
         alvo.forEach(function (k) { if (!semTexto(o[k]) || semTexto(partes[k - 1])) partes[k - 1] = o[k]; });
@@ -142,7 +149,7 @@ function extrair(id, modo) {
   A.docs[id] = { estado: 'lendo', modo: modo || '' }; redesenhar();
   var aviso = function (f, t) { if(A.docs!==origemLeitura||A.cnj!==cnjLeitura||!lidoDoProcesso())return; var x = A.docs[id]; if (x && x.estado === 'lendo') { x.prog = 'OCR ' + f + '/' + t; redesenhar(); } };
   return window.MutaPje.lerDocumento(A.idp, id).then(function (r) {
-    if (r.fmt === 'pdf') return textoPdf(r.b64, doc && PRINC[doc.k] ? 60 : 25, modo, aviso).then(function (t) { return { fmt: 'pdf', texto: t.texto, pags: t.pags, lidas: t.lidas, ocr: t.ocr, url: r.url }; });
+    if (r.fmt === 'pdf') return textoPdf(r.b64, PAG_MAX, modo, aviso).then(function (t) { return { fmt: 'pdf', texto: t.texto, pags: t.pags, lidas: t.lidas, ocr: t.ocr, url: r.url }; });
     return { fmt: 'html', texto: r.texto, html: r.html || null, pags: 0, url: r.url };
   }).then(function (x) {
     if(A.docs!==origemLeitura||A.cnj!==cnjLeitura||!lidoDoProcesso()||sigBloq()||docBloq(dl))return {estado:'erro',erro:'Leitura descartada: processo alterado ou acesso restrito'};
@@ -684,7 +691,7 @@ function linhaDoc(d) {
         (hero&&ab?'<div class="hero-doc-extra">'+extrasDoc(d)+'</div>':'')+
         (!ab ? '' : !dd || dd.estado === 'lendo' ? '<p class="muted au-tx">' + (dd && dd.prog ? esc(dd.prog) : 'Lendo o documento…') + '</p>' :
           dd.estado === 'erro' ? '<p class="status err au-tx">Não leu: ' + esc(dd.erro || '') + ' <button type="button" class="lnk" data-au="ext:' + esc(d.id) + '">tentar de novo</button></p>' :
-          dd.estado === 'sem' ? '<p class="status err au-tx">Sem texto legível, nem pelo OCR' + (dd.pags > OCR_MAX ? ' (o OCR lê até ' + OCR_MAX + ' páginas)' : '') + ': abra o PDF (↗).</p>' :
+          dd.estado === 'sem' ? '<p class="status err au-tx">Sem texto legível, nem pelo OCR' + (dd.pags > OCR_MAX ? ' (na leitura automática o OCR lê até ' + OCR_MAX + ' páginas sem texto; no botão OCR, até ' + OCR_TODO + ')' : '') + ': abra o PDF (↗).</p>' :
           '<div class="au-tx"><div class="bar"><button type="button" class="lnk" data-au="cp:' + esc(d.id) + '">Copiar o texto</button><small class="muted">' + (dd.fmt === 'pdf' ? dd.pags + ' página(s)' + (dd.lidas < dd.pags ? ', lidas ' + dd.lidas : '') : 'HTML') + '</small></div>' + (dd.html ? '<div class="tx-j">' + dd.html.slice(0, 1500).map(function (h) { return '<p>' + limpaH(h) + '</p>'; }).join('') + '</div>' : '<div class="tx-j">' + esc(dd.texto.slice(0, 60000)).split(/\n+/).map(function (l) { return '<p>' + l + '</p>'; }).join('') + '</div>') + '</div>') +
         '</details></div>';
     }
