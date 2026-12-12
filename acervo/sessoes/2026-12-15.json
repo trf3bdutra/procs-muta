@@ -3,7 +3,7 @@
  "versao": 1,
  "nome": "15/12/2026",
  "date": "2026-12-15",
- "atualizadoEm": "2026-12-12T00:00:40.491Z",
+ "atualizadoEm": "2026-12-12T00:12:03.006Z",
  "itens": [
   {
    "cnj": "5007018-67.2024.4.03.6000",
@@ -663,7 +663,7 @@
    "ctl": {
     "cartao": {
      "tipoJ": "Apelação",
-     "obsGeral": "Sentença (ID 392611940) homologou a desistência e fixou honorários de 10%, suspensos pela gratuidade. Apelação do exequente (ID 392611941): afastar os honorários, porque a desistência (ID 392611827, 14/03/2025) antecedeu a impugnação do BACEN (ID 392611828, 19/03/2025); subsidiariamente, equidade. Contrarrazões do BACEN (ID 392611943). Preliminares — Apelação: sem preliminar; gratuidade deferida. Contrarrazões do BACEN: sem preliminar; pedem a manutenção da sentença.",
+     "obsGeral": "11/12/2026 20:11 · Bruno · ok",
      "pendencias": [
       {
        "desc": "[VALIDAR] data da intimação do BACEN para impugnar",
@@ -685,8 +685,8 @@
      "item": 13,
      "autos": 0
     },
-    "editadoPor": "Claude",
-    "editadoEm": "2026-12-07T16:58:54.506Z"
+    "editadoPor": "Bruno",
+    "editadoEm": "2026-12-12T00:12:03.006Z"
    }
   },
   {
