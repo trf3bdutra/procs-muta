@@ -2720,3 +2720,8 @@ html body.hero-redesign-v53 #panel-min #min-conf[open]:not([data-modo=ger])>summ
 html body.hero-redesign-v53 .hero-header-utilities .tu-exo,html body.hero-redesign-v53 .hero-header-utilities .tu-sair{display:inline-grid;place-items:center;width:28px;height:28px;padding:0;border:0;background:transparent;color:var(--cmt-muted,#5d6b72);cursor:pointer;text-decoration:none}
 html body.hero-redesign-v53 .hero-header-utilities .tu-exo:hover,html body.hero-redesign-v53 .hero-header-utilities .tu-sair:hover{color:var(--cmt-ink,#1c3344)}
 html body.hero-redesign-v53 .hero-header-utilities .tu-sair:hover{color:var(--cmt-red,#a7433d)}
+/* 0.86.10 (pedido do gestor) · subtítulo das sinalizações por categoria, minimalista: rótulo, número e um fio até a borda */
+html body.hero-redesign-v53 #gab .hp-sg-sec{gap:6px!important;margin:8px 0 4px!important;font:600 9.5px/1.2 var(--ex-mono,ui-monospace,monospace)!important;letter-spacing:.14em!important;color:#a57829!important}
+html body.hero-redesign-v53 #gab .hp-sg-sec i{min-width:0!important;padding:0!important;border:0!important;line-height:inherit!important;font-weight:600;color:inherit}
+html body.hero-redesign-v53 #gab .hp-sg-sec::after{content:"";flex:1;border-top:1px solid #e3d6b8}
+html[data-tema=escuro] body.hero-redesign-v53 #gab .hp-sg-sec{color:#e6c27a!important}html[data-tema=escuro] body.hero-redesign-v53 #gab .hp-sg-sec::after{border-color:#6b5a2c}
