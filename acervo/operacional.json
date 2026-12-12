@@ -6,7 +6,7 @@
   "arquivo": "acervo/fonte.json",
   "chave": "processo"
  },
- "atualizado_em": "2026-12-12T08:48:00.944Z",
+ "atualizado_em": "2026-12-12T08:48:13.762Z",
  "registros": [
   {
    "processo": "0000011-75.2025.4.03.6000",
@@ -94853,7 +94853,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-12T08:48:00.944Z",
+    "atualizado_em": "2026-12-12T08:48:13.761Z",
     "Outras peças": [
      {
       "tipo": "Contrarrazões (P CONTRARRAZÕES 3445364820 EM 03/11/2026 14:32:03)",
@@ -94974,10 +94974,10 @@
     "MINUTADO": "2026-12-12",
     "Refinado": "",
     "CORRETOR": "",
-    "CORRIGIDO": "",
-    "Data da Revisão": "",
-    "LIBERADO": "",
-    "Data da Liberação": "",
+    "CORRIGIDO": "Sim",
+    "Data da Revisão": "2026-12-12",
+    "LIBERADO": "Sim",
+    "Data da Liberação": "2026-12-12",
     "Rev - Atenção": "",
     "Tópico-síntese": "",
     "Rev - Ementa": "",
