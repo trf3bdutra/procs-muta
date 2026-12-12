@@ -6,7 +6,7 @@
   "arquivo": "acervo/fonte.json",
   "chave": "processo"
  },
- "atualizado_em": "2026-12-12T12:04:57.772Z",
+ "atualizado_em": "2026-12-12T12:05:24.100Z",
  "registros": [
   {
    "processo": "0000011-75.2025.4.03.6000",
@@ -172251,11 +172251,43 @@
     "Sentença - Resultado": "",
     "Sentença - Fundamento": "",
     "Sentença - Providências": "",
-    "Contrarrazões - Situação": "",
+    "Contrarrazões - Situação": "apresentadas",
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-16T18:02:28.528Z"
+    "atualizado_em": "2026-12-12T12:05:24.099Z",
+    "Sentença - Data": "2026-01-02",
+    "Origem - Juízo": "2ª Vara Federal de Ponta Porã Rua Baltazar",
+    "Recursos": [
+     {
+      "parte": "União",
+      "ids": "402375473",
+      "data": "2026-01-22"
+     },
+     {
+      "parte": "ODILON BATISTA CARRAPATEIRA",
+      "ids": "402375478",
+      "data": "2026-08-19",
+      "teses": "inexistência de coisa julgada material por ausência de tríplice identidade entre as ações\nApelaç ão provida\nimpossibilidade de coisa julgada material em mandado de segurança quanto à especificação do cargo\nnulidade do ato administrativo de enquadramento (portaria nº 7.626/2018) por violação à primazia da realidade e isonomia",
+      "pedidos": "a parte requer o conhecimento e o provimento do presente recurso de apelação, a fim de que seja reformada integralmente a r. sentença proferida. Pretende-se, com a consequente análise do mérito, o afastamento da preliminar de coisa julga da, o reconhecimento da nulidade do ato administrativo que…"
+     }
+    ],
+    "Contrarrazões": [
+     {
+      "parte": "ODILON BATISTA CARRAPATEIRA",
+      "ids": "402375475",
+      "data": "2026-05-05",
+      "teses": "aus ência de cabimento; inexistência de erro material ou vício sanável",
+      "pedidos": "requer a parte embargada o conhecimento das presentes contrarrazões, por serem tempestivas e adequadas à forma e ao prazo estipulados na legislação processual vigente. A interposição tempestiva, conforme detalhado no capítulo anterior, assegura a regularidade formal e o direito à análise do mérito…"
+     },
+     {
+      "parte": "União",
+      "ids": "402375481",
+      "data": "2026-10-05",
+      "teses": "Quanto ao mérito, no qual diretamente adentramos por não constatarmos alegações preliminares ou prejudiciais a si que antes do mesmo merecessem ser abordadas, melhor sorte não assiste à parte autora, consoante será demonstrado.…",
+      "pedidos": "espera e confia a União que a Apelação apresentada pela parte contrária não seja provida - de modo que se mantenha o feito extinto sem exame do seu mérito"
+     }
+    ]
    },
    "triagem": {
     "Urgência": "",
@@ -172269,14 +172301,14 @@
     "Tempest - Prazo legal": "",
     "Tempest - Dobro": "",
     "Tempest - Suspensões": "",
-    "Tipo de Julgamento": "",
+    "Tipo de Julgamento": "Apelação",
     "Hipóteses Monocrática": "",
     "Tempestividade": "",
     "Preparo": "",
     "AJG": "",
     "DPU (controle)": "",
     "Representação": "",
-    "ID da Procuração": "",
+    "ID da Procuração": "402375442",
     "Impedimento / Suspeição": "",
     "Observação do Impedimento": "",
     "Regularidade": "Representação ainda não verificada.",
@@ -172301,7 +172333,15 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Procurações": [
+     {
+      "id": "402375442",
+      "data": "2024-05-21",
+      "validade": "Válida",
+      "advogados": "MARCO AURÉLIO CLARO (OAB/MS 4.637) · OAB/MS 23.167"
+     }
+    ]
    },
    "producao": {
     "Destino": "",
@@ -172341,7 +172381,8 @@
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
     "sessoes": []
-   }
+   },
+   "controles": {}
   },
   {
    "processo": "5001173-21.2019.4.03.6003",
