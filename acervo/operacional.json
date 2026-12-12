@@ -6,7 +6,7 @@
   "arquivo": "acervo/fonte.json",
   "chave": "processo"
  },
- "atualizado_em": "2026-12-12T08:45:20.988Z",
+ "atualizado_em": "2026-12-12T08:45:33.868Z",
  "registros": [
   {
    "processo": "0000011-75.2025.4.03.6000",
@@ -59546,7 +59546,7 @@
     "Responsável": "",
     "Próxima ação": "Conferir a tempestividade no PJe de 1º grau",
     "Observações": "",
-    "atualizado_em": "2026-12-12T08:45:20.988Z",
+    "atualizado_em": "2026-12-12T08:45:33.867Z",
     "Origem - Juízo": "Justiça Federal em Campo Grande [VALIDAR vara]",
     "Recursos": [
      {
@@ -59728,7 +59728,7 @@
    "producao": {
     "Destino": "Monocrática",
     "SERVIDOR": "Estela",
-    "MINUTADO": "2026-12-12",
+    "MINUTADO": "",
     "Refinado": "",
     "CORRETOR": "Bruno",
     "CORRIGIDO": "",
