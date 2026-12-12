@@ -151,7 +151,7 @@ test('11/12/2026 · Triagem sem a faixa Visão geral: funil na linha do título,
   assert.match(c, /\+cogSideIcone\(k\)\+cogFullButton\(k\)\+/);
   assert.match(c, /\+cogGruposIcone\(soTarefa\)/);
   assert.match(c, /html\.cog-embed #cog-over-toggle,html\.cog-embed #cog-report-toggle,html\.cog-embed #estado/);
-  assert.match(h, /<div id="tri-pill" class="tri-pill" role="toolbar" aria-label="Ferramentas da triagem" hidden><\/div><button class="hb hbx nx-tx" id="b-not"/);
+  assert.match(h, /<div id="tri-pill" class="tri-pill" role="toolbar" aria-label="Ferramentas da triagem" hidden><\/div><div id="cap-pill" class="tri-pill" role="toolbar" aria-label="Ferramentas do Caput" hidden><\/div><button class="hb hbx nx-tx" id="b-not"/);
   assert.match(h, /var triPilula=\(function\(\)\{/);
   assert.match(h, /R\.querySelector\('\[data-cog-lotes-refresh\]'\)/);
 });
@@ -270,4 +270,14 @@ test('Urgências: Atuais | Históricas na barra de filtros da tabela, indicadore
   assert.match(h, /<div class="ct-fb">'\+abas\+'<label class="ct-fl ct-q">Buscar/);
   assert.match(h, /class="ut-ir" data-ut-h="1">Ver as '\+H\.length\+' históricas/);
   assert.match(h, /if\(b\)\{UT\.h=false;UT\.f=b\.getAttribute\('data-ut-f'\)/);
+});
+
+test('12/12/2026 · Caput: a faixa do topo vira a pílula do cabeçalho do Ex Officio', () => {
+ const fs = require('fs'), path = require('path');
+ const h = fs.readFileSync(path.join(__dirname, '..', 'index.html'), 'utf8');
+ const c = fs.readFileSync(path.join(__dirname, '..', '..', '..', 'caput', 'triagem', 'index.html'), 'utf8');
+ assert.match(h, /var capPilula=\(function\(\)/);
+ assert.match(h, /ALVO=\{atu:'#bt-acervo',reg:'#bt-regras',grava:'#st-grava'\}/);
+ assert.match(h, /de\.classList\.add\('cap-pilula'\)/);
+ assert.match(c, /html\.cap-embed\.cap-pilula #top\{display:none!important\}/);
 });
