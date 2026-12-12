@@ -3,7 +3,7 @@
  "versao": 1,
  "nome": "15/12/2026",
  "date": "2026-12-15",
- "atualizadoEm": "2026-12-12T12:40:02.541Z",
+ "atualizadoEm": "2026-12-12T12:59:36.348Z",
  "itens": [
   {
    "cnj": "5007018-67.2024.4.03.6000",
@@ -495,7 +495,7 @@
    "criterioCorrecao": "escolha manual",
    "julgamento": "",
    "resultado": "",
-   "dataMinuta": "",
+   "dataMinuta": "2026-12-12",
    "dataCorrecao": "",
    "dataLiberacao": "2026-12-12",
    "obs": "",
@@ -519,8 +519,8 @@
       "id": "392708072"
      }
     },
-    "editadoPor": "Bruno · painel CMT",
-    "editadoEm": "2026-12-12T11:43:25.949Z",
+    "editadoPor": "Bruno",
+    "editadoEm": "2026-12-12T12:59:36.348Z",
     "lote": {
      "id": "1512-2886",
      "item": 9,
