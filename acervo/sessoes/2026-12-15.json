@@ -3,7 +3,7 @@
  "versao": 1,
  "nome": "15/12/2026",
  "date": "2026-12-15",
- "atualizadoEm": "2026-12-12T11:52:19.596Z",
+ "atualizadoEm": "2026-12-12T11:52:29.292Z",
  "itens": [
   {
    "cnj": "5007018-67.2024.4.03.6000",
@@ -6208,7 +6208,7 @@
    "resultado": "",
    "dataMinuta": "2026-12-11",
    "dataCorrecao": "2026-12-11",
-   "dataLiberacao": "",
+   "dataLiberacao": "2026-12-12",
    "obs": "",
    "ctl": {
     "resJulg": "Proposta: apelação da impetrante contra a denegação (crédito de PIS/COFINS sobre o ICMS incidente nas aquisições, afastada a MP 1.159/2023). Paradigma: não há precedente direto do Relator.",
@@ -6217,8 +6217,8 @@
      "pendencias": [],
      "obsGeral": "Sentença denegou a segurança (ID 309827909); apelação (ID 309827915); contrarrazões (ID 309827919); MPF sem manifestação de mérito (ID 310137854)."
     },
-    "editadoPor": "Bruno",
-    "editadoEm": "2026-12-11T23:55:26.348Z",
+    "editadoPor": "Bruno · painel CMT",
+    "editadoEm": "2026-12-12T11:52:29.292Z",
     "lote": {
      "id": "1512-2s",
      "item": 124,
