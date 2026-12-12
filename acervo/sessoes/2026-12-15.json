@@ -3,7 +3,7 @@
  "versao": 1,
  "nome": "15/12/2026",
  "date": "2026-12-15",
- "atualizadoEm": "2026-12-12T11:51:05.501Z",
+ "atualizadoEm": "2026-12-12T11:51:12.712Z",
  "itens": [
   {
    "cnj": "5007018-67.2024.4.03.6000",
@@ -5583,7 +5583,7 @@
    "resultado": "",
    "dataMinuta": "2026-12-03",
    "dataCorrecao": "2026-12-11",
-   "dataLiberacao": "",
+   "dataLiberacao": "2026-12-12",
    "obs": "",
    "ctl": {
     "resJulg": "Proposta: apelação do DNIT contra a nulidade dos AIT E0284899545 e E028488324 (processos 014747/2017 e 014748/2017); notificações regulares (artigos 282 e 282-A do CTB; Resolução CONTRAN 619/2016). Paradigma: não há precedente direto do Relator; aplicar os temas indicados.",
@@ -5592,8 +5592,8 @@
      "pendencias": [],
      "obsGeral": "Sentença procedente (ID 307332358); embargos do DNIT rejeitados (ID 307332364); apelação (ID 307332365); contrarrazões (ID 307332368)."
     },
-    "editadoPor": "Bruno",
-    "editadoEm": "2026-12-11T23:53:44.967Z",
+    "editadoPor": "Bruno · painel CMT",
+    "editadoEm": "2026-12-12T11:51:12.712Z",
     "lote": {
      "id": "1512-2s",
      "item": 111,
