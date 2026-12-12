@@ -9,7 +9,7 @@
  "sessoes": [],
  "filtro": {},
  "criado_por": "colecoes",
- "atualizado_em": "2026-11-27",
+ "atualizado_em": "2026-12-11",
  "colunas": [],
  "grupos": [
   {
@@ -6115,6 +6115,37 @@
   {
    "sessao": "",
    "item": 173,
+   "processo": "5000619-79.2025.4.03.6002",
+   "recurso": "",
+   "partes": "",
+   "exequente": "",
+   "executado": "",
+   "assunto": "",
+   "assunto_detalhado": "",
+   "grupo": null,
+   "tipo_caso": "Previdenciário · benefício por incapacidade de trabalhador rural com neoplasia (2ª Vara Federal de Dourados) · laudo sem incapacidade · improcedência · apelação do autor.",
+   "resultado": "",
+   "modelo": "",
+   "variacoes": [],
+   "observacao": "",
+   "peculiaridades": "",
+   "peculiaridades_relator": "",
+   "orientacao": "",
+   "equipe": {
+    "minuta": "",
+    "correcao": "",
+    "situacao": "A minutar"
+   },
+   "pecas": [],
+   "mpf": "",
+   "triagem": {},
+   "ajustes": [],
+   "pendencias": [],
+   "minuta": false
+  },
+  {
+   "sessao": "",
+   "item": 174,
    "processo": "5000641-62.2024.4.03.6006",
    "recurso": "",
    "partes": "ANTONIO FRANCISCO DA SILVA x Chefe da Agencia da Previdencia Social de Navirai-MS",
@@ -6145,7 +6176,7 @@
   },
   {
    "sessao": "",
-   "item": 174,
+   "item": 175,
    "processo": "5000645-59.2020.4.03.6000",
    "recurso": "",
    "partes": "RENATO PAES x UNIÃO FEDERAL",
@@ -6176,7 +6207,7 @@
   },
   {
    "sessao": "",
-   "item": 175,
+   "item": 176,
    "processo": "5000655-80.2023.4.03.6006",
    "recurso": "",
    "partes": "ELAINE PEREIRA DA SILVA x CAIXA ECONÔMICA FEDERAL",
@@ -6207,7 +6238,7 @@
   },
   {
    "sessao": "",
-   "item": 176,
+   "item": 177,
    "processo": "5000660-05.2023.4.03.6006",
    "recurso": "",
    "partes": "CAIXA ECONÔMICA FEDERAL x FERNANDA CORREIA BRAGA",
@@ -6238,7 +6269,7 @@
   },
   {
    "sessao": "",
-   "item": 177,
+   "item": 178,
    "processo": "5000663-57.2023.4.03.6006",
    "recurso": "",
    "partes": "GLEICY HELEN PEREIRA DA SILVA x CAIXA ECONÔMICA FEDERAL",
@@ -6269,7 +6300,7 @@
   },
   {
    "sessao": "",
-   "item": 178,
+   "item": 179,
    "processo": "5000666-12.2023.4.03.6006",
    "recurso": "",
    "partes": "ILMA MARIA DA SILVA x CAIXA ECONÔMICA FEDERAL",
@@ -6300,7 +6331,7 @@
   },
   {
    "sessao": "",
-   "item": 179,
+   "item": 180,
    "processo": "5000666-41.2025.4.03.6006",
    "recurso": "",
    "partes": "AUDENIR FILIPE DE AQUINO SILVA x UNIÃO FEDERAL",
@@ -6331,7 +6362,7 @@
   },
   {
    "sessao": "",
-   "item": 180,
+   "item": 181,
    "processo": "5000677-41.2023.4.03.6006",
    "recurso": "",
    "partes": "JULIO FERNANDO DA SILVA x CAIXA ECONÔMICA FEDERAL",
@@ -6362,7 +6393,7 @@
   },
   {
    "sessao": "",
-   "item": 181,
+   "item": 182,
    "processo": "5000686-32.2025.4.03.6006",
    "recurso": "",
    "partes": "OZIMAR DENI CONFESSOR x CAIXA ECONÔMICA FEDERAL",
@@ -6393,7 +6424,7 @@
   },
   {
    "sessao": "",
-   "item": 182,
+   "item": 183,
    "processo": "5000688-70.2023.4.03.6006",
    "recurso": "",
    "partes": "MARIA DA SILVA BARBOSA x CAIXA ECONÔMICA FEDERAL",
@@ -6424,7 +6455,7 @@
   },
   {
    "sessao": "",
-   "item": 183,
+   "item": 184,
    "processo": "5000688-98.2017.4.03.6000",
    "recurso": "",
    "partes": "DENIS HENRIQUE ROSA FERREIRA x PROJETO HMX 3 PARTICIPACOES LTDA.",
@@ -6455,7 +6486,7 @@
   },
   {
    "sessao": "",
-   "item": 184,
+   "item": 185,
    "processo": "5000692-39.2025.4.03.6006",
    "recurso": "",
    "partes": "NICOLAS EMANUEL DE SOUZA NEVES x ANDERSON BEM",
@@ -6486,7 +6517,7 @@
   },
   {
    "sessao": "",
-   "item": 185,
+   "item": 186,
    "processo": "5000693-92.2023.4.03.6006",
    "recurso": "",
    "partes": "MARTA HELENA DE AVILA x CAIXA ECONÔMICA FEDERAL",
@@ -6517,7 +6548,7 @@
   },
   {
    "sessao": "",
-   "item": 186,
+   "item": 187,
    "processo": "5000694-77.2023.4.03.6006",
    "recurso": "",
    "partes": "MICHELE DIAS DE SOUZA SOARES x CAIXA ECONÔMICA FEDERAL",
@@ -6548,7 +6579,7 @@
   },
   {
    "sessao": "",
-   "item": 187,
+   "item": 188,
    "processo": "5000714-68.2023.4.03.6006",
    "recurso": "",
    "partes": "VANESSA DANTAS DOS SANTOS x CAIXA ECONÔMICA FEDERAL",
@@ -6579,7 +6610,7 @@
   },
   {
    "sessao": "",
-   "item": 188,
+   "item": 189,
    "processo": "5000715-76.2020.4.03.6000",
    "recurso": "",
    "partes": "DHARA MARIA SOUSA DE OLIVEIRA x UNIÃO FEDERAL",
@@ -6610,7 +6641,7 @@
   },
   {
    "sessao": "",
-   "item": 189,
+   "item": 190,
    "processo": "5000726-14.2025.4.03.6006",
    "recurso": "",
    "partes": "TRANS CARVALHO LTDA x UNIAO FEDERAL - FAZENDA NACIONAL",
@@ -6641,7 +6672,7 @@
   },
   {
    "sessao": "",
-   "item": 190,
+   "item": 191,
    "processo": "5000727-39.2024.4.03.6004",
    "recurso": "",
    "partes": "UNIÃO FEDERAL x SILVIO CARLOS RONDON DA SILVA",
@@ -6672,7 +6703,7 @@
   },
   {
    "sessao": "",
-   "item": 191,
+   "item": 192,
    "processo": "5000729-09.2024.4.03.6004",
    "recurso": "",
    "partes": "KLEBSON CLAYTON CUELLAR x UNIÃO FEDERAL",
@@ -6703,7 +6734,7 @@
   },
   {
    "sessao": "",
-   "item": 192,
+   "item": 193,
    "processo": "5000737-80.2024.4.03.6005",
    "recurso": "",
    "partes": "UNIÃO FEDERAL x DAICIR GUTIERRES DE OLIVEIRA",
@@ -6734,7 +6765,7 @@
   },
   {
    "sessao": "",
-   "item": 193,
+   "item": 194,
    "processo": "5000739-16.2025.4.03.6005",
    "recurso": "",
    "partes": "RENATO FIORAVANTE DAMETTO x UNIÃO FEDERAL",
@@ -6765,7 +6796,7 @@
   },
   {
    "sessao": "",
-   "item": 194,
+   "item": 195,
    "processo": "5000739-47.2024.4.03.6006",
    "recurso": "",
    "partes": "LESANDRA AMORIM DE SOUZA x UNIÃO FEDERAL",
@@ -6796,7 +6827,7 @@
   },
   {
    "sessao": "",
-   "item": 195,
+   "item": 196,
    "processo": "5000752-80.2023.4.03.6006",
    "recurso": "",
    "partes": "LUIS FERNANDO AMARILLA TEIXEIRA x UNIÃO FEDERAL",
@@ -6827,7 +6858,7 @@
   },
   {
    "sessao": "",
-   "item": 196,
+   "item": 197,
    "processo": "5000778-04.2020.4.03.6000",
    "recurso": "",
    "partes": "UNIÃO FEDERAL x BRUNO DE SOUZA DO NASCIMENTO",
@@ -6858,7 +6889,7 @@
   },
   {
    "sessao": "",
-   "item": 197,
+   "item": 198,
    "processo": "5000780-20.2024.4.03.6004",
    "recurso": "",
    "partes": "KLEBER DE CARVALHO JARES x CAIXA ECONÔMICA FEDERAL",
@@ -6889,7 +6920,7 @@
   },
   {
    "sessao": "",
-   "item": 198,
+   "item": 199,
    "processo": "5000793-75.2017.4.03.6000",
    "recurso": "",
    "partes": "EMPRESA BRASILEIRA DE CORREIOS E TELEGRAFOS x ZILMA CAMARGO CASTRO",
@@ -6920,7 +6951,7 @@
   },
   {
    "sessao": "",
-   "item": 199,
+   "item": 200,
    "processo": "5000794-60.2017.4.03.6000",
    "recurso": "",
    "partes": "MEYER OSTROWSKY x UNIAO FEDERAL - FAZENDA NACIONAL",
@@ -6951,7 +6982,7 @@
   },
   {
    "sessao": "",
-   "item": 200,
+   "item": 201,
    "processo": "5000807-37.2023.4.03.6004",
    "recurso": "",
    "partes": "UNIÃO FEDERAL x DOILSON NASCIMENTO PINHEIRO",
@@ -6982,7 +7013,7 @@
   },
   {
    "sessao": "",
-   "item": 201,
+   "item": 202,
    "processo": "5000809-82.2024.4.03.6000",
    "recurso": "",
    "partes": "DELEGADO DA DELEGACIA DA RECEITA FEDERAL EM CAMPO GRANDE/MS x JF TRANSPORTES E LOGISTICA LTDA",
@@ -7013,7 +7044,7 @@
   },
   {
    "sessao": "",
-   "item": 202,
+   "item": 203,
    "processo": "5000810-77.2018.4.03.6000",
    "recurso": "",
    "partes": "ALZIMEIRE DE FATIMA SOUZA x ZANETTI & RODRIGUES LTDA",
@@ -7044,7 +7075,7 @@
   },
   {
    "sessao": "",
-   "item": 203,
+   "item": 204,
    "processo": "5000811-97.2025.4.03.6006",
    "recurso": "",
    "partes": "MARIA APARECIDA DOS SANTOS x UNIAO FEDERAL - FAZENDA NACIONAL",
@@ -7075,7 +7106,7 @@
   },
   {
    "sessao": "",
-   "item": 204,
+   "item": 205,
    "processo": "5000812-67.2020.4.03.6003",
    "recurso": "",
    "partes": "PRISCILA AFONSO VIDAL x ERBE INCORPORADORA 037 S.A.",
@@ -7106,7 +7137,7 @@
   },
   {
    "sessao": "",
-   "item": 205,
+   "item": 206,
    "processo": "5000817-44.2024.4.03.6005",
    "recurso": "",
    "partes": "WALBBER WALESSA DO REGO BARROS x REGINA AUDE LEITE DE ARAUJO SILVA",
@@ -7137,7 +7168,7 @@
   },
   {
    "sessao": "",
-   "item": 206,
+   "item": 207,
    "processo": "5000840-93.2024.4.03.6003",
    "recurso": "",
    "partes": "MARISTELA DO NASCIMENTO ATALAIA UEITE x CAIXA ECONÔMICA FEDERAL",
@@ -7168,7 +7199,7 @@
   },
   {
    "sessao": "",
-   "item": 207,
+   "item": 208,
    "processo": "5000844-93.2025.4.03.6004",
    "recurso": "",
    "partes": "CAMSA INDUSTRIA Y COMÉRCIO S.A x UNIAO FEDERAL - FAZENDA NACIONAL",
@@ -7199,7 +7230,7 @@
   },
   {
    "sessao": "",
-   "item": 208,
+   "item": 209,
    "processo": "5000845-81.2025.4.03.6003",
    "recurso": "",
    "partes": "INSTITUTO FEDERAL DE EDUCACAO, CIENCIA E TECNOLOGIA DE MATO GROSSO DO SUL x PEDRO HENRIQUE DE ARAUJO SIQUEIRA",
@@ -7230,7 +7261,7 @@
   },
   {
    "sessao": "",
-   "item": 209,
+   "item": 210,
    "processo": "5000853-32.2023.4.03.6002",
    "recurso": "",
    "partes": "DELEGADO DA DELEGACIA ESPECIAL DA RECEITA FEDERAL DO BRASIL DE MAIORES CONTRIBUINTES NO RIO DE JANEIRO - DEMAC-RJ¹ x TAURUS DISTRIBUIDORA DE PETROLEO LTDA",
@@ -7261,7 +7292,7 @@
   },
   {
    "sessao": "",
-   "item": 210,
+   "item": 211,
    "processo": "5000871-13.2024.4.03.6004",
    "recurso": "",
    "partes": "EMILIA SILVA DA SILVA x UNIÃO FEDERAL",
@@ -7292,7 +7323,7 @@
   },
   {
    "sessao": "",
-   "item": 211,
+   "item": 212,
    "processo": "5000887-63.2021.4.03.6006",
    "recurso": "",
    "partes": "RICARDO FERNANDO VERAS VIEIRA x INSTITUTO BRASILEIRO DO MEIO AMBIENTE E DOS RECURSOS NATURAIS RENOVAVEIS",
@@ -7323,7 +7354,7 @@
   },
   {
    "sessao": "",
-   "item": 212,
+   "item": 213,
    "processo": "5000892-85.2021.4.03.6006",
    "recurso": "",
    "partes": "EVANDRO DE ASSIS FURTADO x BANCO DO BRASIL SA",
@@ -7354,7 +7385,7 @@
   },
   {
    "sessao": "",
-   "item": 213,
+   "item": 214,
    "processo": "5000892-92.2024.4.03.6002",
    "recurso": "",
    "partes": "DOUGLAS POLICARPO x UNIÃO FEDERAL",
@@ -7385,7 +7416,7 @@
   },
   {
    "sessao": "",
-   "item": 214,
+   "item": 215,
    "processo": "5000902-67.2023.4.03.6004",
    "recurso": "",
    "partes": "SOLOMAR BENIGNO DE SALES x CAIXA ECONÔMICA FEDERAL",
@@ -7416,7 +7447,7 @@
   },
   {
    "sessao": "",
-   "item": 215,
+   "item": 216,
    "processo": "5000903-52.2023.4.03.6004",
    "recurso": "",
    "partes": "RODRIGO RAFAEL CAIBRO x CAIXA ECONÔMICA FEDERAL",
@@ -7447,7 +7478,7 @@
   },
   {
    "sessao": "",
-   "item": 216,
+   "item": 217,
    "processo": "5000915-66.2023.4.03.6004",
    "recurso": "",
    "partes": "VALQUIRIA DIAS DE BRITO x UNIÃO FEDERAL",
@@ -7478,7 +7509,7 @@
   },
   {
    "sessao": "",
-   "item": 217,
+   "item": 218,
    "processo": "5000936-65.2025.4.03.6006",
    "recurso": "",
    "partes": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS x LAIZAMINELY NOGUEIRA LOBO",
@@ -7509,7 +7540,7 @@
   },
   {
    "sessao": "",
-   "item": 218,
+   "item": 219,
    "processo": "5000962-17.2021.4.03.6002",
    "recurso": "",
    "partes": "IMESUL METALURGICA LTDA x UNIAO FEDERAL - FAZENDA NACIONAL",
@@ -7540,7 +7571,7 @@
   },
   {
    "sessao": "",
-   "item": 219,
+   "item": 220,
    "processo": "5000972-90.2023.4.03.6002",
    "recurso": "",
    "partes": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS x ADUBOS FERTIPOL INDUSTRIA E COMERCIO LTDA",
@@ -7571,7 +7602,7 @@
   },
   {
    "sessao": "",
-   "item": 220,
+   "item": 221,
    "processo": "5000984-32.2022.4.03.6005",
    "recurso": "",
    "partes": "RUBENS DARIO PAREDES JARA x UNIÃO FEDERAL",
@@ -7602,7 +7633,7 @@
   },
   {
    "sessao": "",
-   "item": 221,
+   "item": 222,
    "processo": "5000997-26.2025.4.03.6005",
    "recurso": "",
    "partes": "CRISTIANO JOSE ZAMPIERI x SSP DEPARTAMENTO ESTADUAL DE TRANSITO DE MS",
@@ -7633,7 +7664,7 @@
   },
   {
    "sessao": "",
-   "item": 222,
+   "item": 223,
    "processo": "5001006-72.2022.4.03.6205",
    "recurso": "",
    "partes": "DIEGO DO PRADO DA SILVA x UNIÃO FEDERAL",
@@ -7664,7 +7695,7 @@
   },
   {
    "sessao": "",
-   "item": 223,
+   "item": 224,
    "processo": "5001008-42.2022.4.03.6205",
    "recurso": "",
    "partes": "GEAN RODRIGO KOLLE x UNIÃO FEDERAL",
@@ -7695,7 +7726,7 @@
   },
   {
    "sessao": "",
-   "item": 224,
+   "item": 225,
    "processo": "5001017-66.2024.4.03.6000",
    "recurso": "",
    "partes": "UNIÃO FEDERAL x MARFRIG GLOBAL FOODS S.A.",
@@ -7726,7 +7757,7 @@
   },
   {
    "sessao": "",
-   "item": 225,
+   "item": 226,
    "processo": "5001026-76.2025.4.03.6005",
    "recurso": "",
    "partes": "INSPETOR DA ALFÂNDEGA DA RECEITA FEDERAL DE PONTA PORÃ-MS x ADIR RODRIGUES DE ARAUJO",
@@ -7757,7 +7788,7 @@
   },
   {
    "sessao": "",
-   "item": 226,
+   "item": 227,
    "processo": "5001029-40.2025.4.03.6002",
    "recurso": "",
    "partes": "AMANDA DE LIMA x CAIXA ECONÔMICA FEDERAL",
@@ -7788,7 +7819,7 @@
   },
   {
    "sessao": "",
-   "item": 227,
+   "item": 228,
    "processo": "5001033-54.2023.4.03.6000",
    "recurso": "",
    "partes": "FUNDAÇÃO UNIVERSIDADE FEDERAL DE MATO GROSSO DO SUL x NELSON MARISCO",
@@ -7819,7 +7850,7 @@
   },
   {
    "sessao": "",
-   "item": 228,
+   "item": 229,
    "processo": "5001036-25.2022.4.03.6006",
    "recurso": "",
    "partes": "UNIÃO FEDERAL x GRACIELA CAMPOS DE OLIVEIRA",
@@ -7850,7 +7881,7 @@
   },
   {
    "sessao": "",
-   "item": 229,
+   "item": 230,
    "processo": "5001045-69.2022.4.03.6205",
    "recurso": "",
    "partes": "WELSON SOUZA SILVA x UNIÃO FEDERAL",
@@ -7881,7 +7912,7 @@
   },
   {
    "sessao": "",
-   "item": 230,
+   "item": 231,
    "processo": "5001051-40.2021.4.03.6002",
    "recurso": "",
    "partes": "JOSE HORACIO NANTES x INSTITUTO FEDERAL DE EDUCACAO, CIENCIA E TECNOLOGIA DE MATO GROSSO DO SUL",
@@ -7912,7 +7943,7 @@
   },
   {
    "sessao": "",
-   "item": 231,
+   "item": 232,
    "processo": "5001054-30.2023.4.03.6000",
    "recurso": "",
    "partes": "HENRIQUE SOUZA RODRIGUES DE MORAES x UNIÃO FEDERAL",
@@ -7943,7 +7974,7 @@
   },
   {
    "sessao": "",
-   "item": 232,
+   "item": 233,
    "processo": "5001089-49.2021.4.03.6003",
    "recurso": "",
    "partes": "SIMONE GOMES DE MELO x ERBE INCORPORADORA 037 S.A.",
@@ -7974,7 +8005,7 @@
   },
   {
    "sessao": "",
-   "item": 233,
+   "item": 234,
    "processo": "5001115-55.2018.4.03.6002",
    "recurso": "",
    "partes": "INSTITUTO NACIONAL DE METROLOGIA, QUALIDADE E TECNOLOGIA - INMETRO x LL EXTINTORES LTDA",
@@ -8005,7 +8036,7 @@
   },
   {
    "sessao": "",
-   "item": 234,
+   "item": 235,
    "processo": "5001120-26.2022.4.03.6006",
    "recurso": "",
    "partes": "MARCELL STEIGER ROMIE JARDIM COMERCIO DE RECICLAGEM LTDA x DELEGADO DA RECEITA FEDERAL - MUNDO NOVO/MS",
@@ -8036,7 +8067,7 @@
   },
   {
    "sessao": "",
-   "item": 235,
+   "item": 236,
    "processo": "5001127-70.2021.4.03.6000",
    "recurso": "",
    "partes": "UNIÃO FEDERAL x CARLOS HENRIQUE DE CASTRO",
@@ -8067,7 +8098,7 @@
   },
   {
    "sessao": "",
-   "item": 236,
+   "item": 237,
    "processo": "5001137-85.2019.4.03.6000",
    "recurso": "",
    "partes": "FERNANDO JORGE ALVARENGA RIBEIRO x UNIÃO FEDERAL",
@@ -8098,7 +8129,7 @@
   },
   {
    "sessao": "",
-   "item": 237,
+   "item": 238,
    "processo": "5001140-92.2023.4.03.6002",
    "recurso": "",
    "partes": "JEAN BARTH HOSTYN LIMA x UNIAO FEDERAL - FAZENDA NACIONAL",
@@ -8129,7 +8160,7 @@
   },
   {
    "sessao": "",
-   "item": 238,
+   "item": 239,
    "processo": "5001154-33.2024.4.03.6005",
    "recurso": "",
    "partes": "UNIAO FEDERAL - FAZENDA NACIONAL x COOPERATIVA DE CREDITO DE LIVRE ADMISSAO DE ASSOCIADOS DO CENTRO SUL DO MATO GROSSO DO SUL - SICREDI CENTRO-SUL MS",
@@ -8160,7 +8191,7 @@
   },
   {
    "sessao": "",
-   "item": 239,
+   "item": 240,
    "processo": "5001156-80.2022.4.03.6002",
    "recurso": "",
    "partes": "UNIÃO FEDERAL x LUZIA GOMES DE OLIVEIRA GONCALVES",
@@ -8191,7 +8222,7 @@
   },
   {
    "sessao": "",
-   "item": 240,
+   "item": 241,
    "processo": "5001204-79.2021.4.03.6000",
    "recurso": "",
    "partes": "UNIÃO FEDERAL x ZILMA PIRES DA ROSA",
@@ -8222,7 +8253,7 @@
   },
   {
    "sessao": "",
-   "item": 241,
+   "item": 242,
    "processo": "5001212-45.2024.4.03.6002",
    "recurso": "",
    "partes": "INSTITUTO BRASILEIRO DO MEIO AMBIENTE E DOS RECURSOS NATURAIS RENOVAVEIS x VIA MAX CAMINHOES LTDA",
@@ -8253,7 +8284,7 @@
   },
   {
    "sessao": "",
-   "item": 242,
+   "item": 243,
    "processo": "5001230-77.2021.4.03.6000",
    "recurso": "",
    "partes": "CONSELHO REGIONAL DE ENFERMAGEM DE MATO GROSSO DO SUL x RODOLPHO CAETANO PIMENTA",
@@ -8284,7 +8315,7 @@
   },
   {
    "sessao": "",
-   "item": 243,
+   "item": 244,
    "processo": "5001241-04.2024.4.03.6000",
    "recurso": "",
    "partes": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS x JOSE GREGORIO ROJAS BALBAS",
@@ -8315,7 +8346,7 @@
   },
   {
    "sessao": "",
-   "item": 244,
+   "item": 245,
    "processo": "5001246-90.2019.4.03.6003",
    "recurso": "",
    "partes": "INSTITUTO BRASILEIRO DO MEIO AMBIENTE E DOS RECURSOS NATURAIS RENOVAVEIS x REGINALDO DA SILVA MARTELO",
@@ -8346,7 +8377,7 @@
   },
   {
    "sessao": "",
-   "item": 245,
+   "item": 246,
    "processo": "5001253-53.2022.4.03.6205",
    "recurso": "",
    "partes": "ESTADO DE MATO GROSSO DO SUL x LOURDES DA CRUZ BALTA LOURENCO",
@@ -8377,7 +8408,7 @@
   },
   {
    "sessao": "",
-   "item": 246,
+   "item": 247,
    "processo": "5001266-02.2024.4.03.6005",
    "recurso": "",
    "partes": "UNIÃO FEDERAL x MARIA AMALIA BENTOS",
@@ -8408,7 +8439,7 @@
   },
   {
    "sessao": "",
-   "item": 247,
+   "item": 248,
    "processo": "5001292-68.2022.4.03.6005",
    "recurso": "",
    "partes": "ALAN FELIPE DA SILVA FERREIRA x MOISES REINALDO PIOLOGO",
@@ -8439,7 +8470,7 @@
   },
   {
    "sessao": "",
-   "item": 248,
+   "item": 249,
    "processo": "5001301-40.2025.4.03.6000",
    "recurso": "",
    "partes": "FUNDAÇÃO UNIVERSIDADE FEDERAL DE MATO GROSSO DO SUL x MARIA MARIZETE SANTOS BELCHIOR DOS REIS",
@@ -8470,7 +8501,7 @@
   },
   {
    "sessao": "",
-   "item": 249,
+   "item": 250,
    "processo": "5001308-37.2022.4.03.6000",
    "recurso": "",
    "partes": "MARCOS FEITOSA ALVARES MACIEL x UNIÃO FEDERAL",
@@ -8501,7 +8532,7 @@
   },
   {
    "sessao": "",
-   "item": 250,
+   "item": 251,
    "processo": "5001324-21.2023.4.03.6205",
    "recurso": "",
    "partes": "FRANCISCA GONZALEZ DUARTE CHAGAS x CAIXA ECONÔMICA FEDERAL",
@@ -8532,7 +8563,7 @@
   },
   {
    "sessao": "",
-   "item": 251,
+   "item": 252,
    "processo": "5001357-69.2022.4.03.6003",
    "recurso": "",
    "partes": "RUMO MALHA OESTE S.A. x AGENCIA NACIONAL DE TRANSPORTES TERRESTRES - ANTT",
@@ -8563,7 +8594,7 @@
   },
   {
    "sessao": "",
-   "item": 252,
+   "item": 253,
    "processo": "5001369-52.2023.4.03.6002",
    "recurso": "",
    "partes": "DOUGLAS POLICARPO x UNIÃO FEDERAL",
@@ -8594,7 +8625,7 @@
   },
   {
    "sessao": "",
-   "item": 253,
+   "item": 254,
    "processo": "5001374-31.2024.4.03.6005",
    "recurso": "",
    "partes": "LUIS CARLOS MARTINEZ OLMEDO x INSTITUTO NACIONAL DE COLONIZACAO E REFORMA AGRARIA - INCRA",
@@ -8625,7 +8656,7 @@
   },
   {
    "sessao": "",
-   "item": 254,
+   "item": 255,
    "processo": "5001375-50.2023.4.03.6005",
    "recurso": "",
    "partes": "RAFAEL SILVA ARAUJO x UNIÃO FEDERAL",
@@ -8656,7 +8687,7 @@
   },
   {
    "sessao": "",
-   "item": 255,
+   "item": 256,
    "processo": "5001379-62.2024.4.03.6002",
    "recurso": "",
    "partes": "ESTADO DE MATO GROSSO DO SUL x UNIÃO FEDERAL",
@@ -8687,7 +8718,7 @@
   },
   {
    "sessao": "",
-   "item": 256,
+   "item": 257,
    "processo": "5001412-92.2023.4.03.6000",
    "recurso": "",
    "partes": "ATVOS BIOENERGIA SANTA LUZIA S.A. x DELEGADO DA RECEITA FEDERAL EM CAMPO GRANDE",
@@ -8718,7 +8749,7 @@
   },
   {
    "sessao": "",
-   "item": 257,
+   "item": 258,
    "processo": "5001432-34.2024.4.03.6005",
    "recurso": "",
    "partes": "CARLOS RIQUELME x UNIÃO FEDERAL",
@@ -8749,7 +8780,7 @@
   },
   {
    "sessao": "",
-   "item": 258,
+   "item": 259,
    "processo": "5001438-32.2019.4.03.6000",
    "recurso": "",
    "partes": "FUNDAÇÃO UNIVERSIDADE FEDERAL DE MATO GROSSO DO SUL x DANIELA PENO PAIVA",
@@ -8780,7 +8811,7 @@
   },
   {
    "sessao": "",
-   "item": 259,
+   "item": 260,
    "processo": "5001462-34.2022.4.03.6201",
    "recurso": "",
    "partes": "VICENTE GOMES DE ALMEIDA x UNIÃO FEDERAL",
@@ -8811,7 +8842,7 @@
   },
   {
    "sessao": "",
-   "item": 260,
+   "item": 261,
    "processo": "5001468-62.2022.4.03.6000",
    "recurso": "",
    "partes": "DELEGADO DA DELEGACIA DA RECEITA FEDERAL DE CAMPO GRANDE x CONSVANM CONSTRUTORA E INCORPORADORA LTDA",
@@ -8842,7 +8873,7 @@
   },
   {
    "sessao": "",
-   "item": 261,
+   "item": 262,
    "processo": "5001487-84.2026.4.03.0000",
    "recurso": "",
    "partes": "INSTITUTO NACIONAL DE COLONIZACAO E REFORMA AGRARIA - INCRA x ZORAIDE PIRES JARA",
@@ -8873,7 +8904,7 @@
   },
   {
    "sessao": "",
-   "item": 262,
+   "item": 263,
    "processo": "5001528-64.2024.4.03.6000",
    "recurso": "",
    "partes": "JOAQUIM AUGUSTO MACEDO FILHO x UNIÃO FEDERAL",
@@ -8904,7 +8935,7 @@
   },
   {
    "sessao": "",
-   "item": 263,
+   "item": 264,
    "processo": "5001534-08.2023.4.03.6000",
    "recurso": "",
    "partes": "MUNICIPIO DE CAMPO GRANDE x UNIAO FEDERAL - FAZENDA NACIONAL",
@@ -8935,7 +8966,7 @@
   },
   {
    "sessao": "",
-   "item": 264,
+   "item": 265,
    "processo": "5001544-14.2021.4.03.6003",
    "recurso": "",
    "partes": "REGINA APARECIDA MARQUES DE SOUZA x FUNDACAO UNIVERSIDADE FEDERAL DE MATO GROSSO DO SUL",
@@ -8966,7 +8997,7 @@
   },
   {
    "sessao": "",
-   "item": 265,
+   "item": 266,
    "processo": "5001550-24.2021.4.03.6002",
    "recurso": "",
    "partes": "MINISTERIO PUBLICO FEDERAL - PR/MS x ESTADO DE MATO GROSSO DO SUL",
@@ -8997,7 +9028,7 @@
   },
   {
    "sessao": "",
-   "item": 266,
+   "item": 267,
    "processo": "5001550-73.2025.4.03.6005",
    "recurso": "",
    "partes": "JOAO SIDNEI MIRANDA DE ALMEIDA x UNIAO FEDERAL - FAZENDA NACIONAL",
@@ -9028,7 +9059,7 @@
   },
   {
    "sessao": "",
-   "item": 267,
+   "item": 268,
    "processo": "5001566-76.2024.4.03.6000",
    "recurso": "",
    "partes": "CARLOS EDUARDO CABRAL MARTINS x REITOR DA UNIDERP - CAMPO GRANDE",
@@ -9059,7 +9090,7 @@
   },
   {
    "sessao": "",
-   "item": 268,
+   "item": 269,
    "processo": "5001576-57.2023.4.03.6000",
    "recurso": "",
    "partes": "UNIÃO FEDERAL x MARIA LUIZA TENENTE PIRES",
@@ -9090,7 +9121,7 @@
   },
   {
    "sessao": "",
-   "item": 269,
+   "item": 270,
    "processo": "5001590-89.2024.4.03.6005",
    "recurso": "",
    "partes": "UNIAO FEDERAL - FAZENDA NACIONAL x VIA PREMIUM MOTORS EIRELI - ME",
@@ -9121,7 +9152,7 @@
   },
   {
    "sessao": "",
-   "item": 270,
+   "item": 271,
    "processo": "5001612-30.2022.4.03.6002",
    "recurso": "",
    "partes": "UNIÃO FEDERAL x SSP DEPARTAMENTO ESTADUAL DE TRANSITO DE MS",
@@ -9152,7 +9183,7 @@
   },
   {
    "sessao": "",
-   "item": 271,
+   "item": 272,
    "processo": "5001635-16.2021.4.03.6000",
    "recurso": "",
    "partes": "3ª Superintendência Regional da Polícia Rodoviária Federal x MAIKON FRANCESCHINA CERVINSKI",
@@ -9183,7 +9214,7 @@
   },
   {
    "sessao": "",
-   "item": 272,
+   "item": 273,
    "processo": "5001661-08.2021.4.03.6002",
    "recurso": "",
    "partes": "INSTITUTO NACIONAL DE METROLOGIA, QUALIDADE E TECNOLOGIA - INMETRO. x C A DE OLIVEIRA & CIA LTDA",
@@ -9214,7 +9245,7 @@
   },
   {
    "sessao": "",
-   "item": 273,
+   "item": 274,
    "processo": "5001672-32.2024.4.03.6002",
    "recurso": "",
    "partes": "UNIÃO FEDERAL x ALEX OLIVEIRA DA SILVA",
@@ -9245,7 +9276,7 @@
   },
   {
    "sessao": "",
-   "item": 274,
+   "item": 275,
    "processo": "5001687-35.2023.4.03.6002",
    "recurso": "",
    "partes": "CAROLINE DE SOUZA PESSOA x ORDEM DOS ADVOGADOS DO BRASIL SECAO MATO GROSSO DO SUL",
@@ -9276,7 +9307,7 @@
   },
   {
    "sessao": "",
-   "item": 275,
+   "item": 276,
    "processo": "5001697-51.2024.4.03.6000",
    "recurso": "",
    "partes": "HAMANDA DINIZ CAMPOS CARVALHO x UNIÃO FEDERAL",
@@ -9307,7 +9338,7 @@
   },
   {
    "sessao": "",
-   "item": 276,
+   "item": 277,
    "processo": "5001699-83.2022.4.03.6002",
    "recurso": "",
    "partes": "CAIXA VIDA E PREVIDENCIA S/A x ALAIDE RIBEIRO DOS SANTOS",
@@ -9338,7 +9369,7 @@
   },
   {
    "sessao": "",
-   "item": 277,
+   "item": 278,
    "processo": "5001731-85.2022.4.03.6003",
    "recurso": "",
    "partes": "UNIAO FEDERAL - FAZENDA NACIONAL x MARIA SALETE VIEIRA MISSIATO",
@@ -9369,7 +9400,7 @@
   },
   {
    "sessao": "",
-   "item": 278,
+   "item": 279,
    "processo": "5001762-11.2022.4.03.6002",
    "recurso": "",
    "partes": "UNIÃO FEDERAL x FERNANDO JOSE BARAUNA RECALDE",
@@ -9400,7 +9431,7 @@
   },
   {
    "sessao": "",
-   "item": 279,
+   "item": 280,
    "processo": "5001772-32.2020.4.03.6000",
    "recurso": "",
    "partes": "UNIAO FEDERAL - FAZENDA NACIONAL x MUNICIPIO DE MIRANDA",
@@ -9431,7 +9462,7 @@
   },
   {
    "sessao": "",
-   "item": 280,
+   "item": 281,
    "processo": "5001791-86.2021.4.03.6005",
    "recurso": "",
    "partes": "MINERACAO BODOQUENA S/A x DNIT-DEPARTAMENTO NACIONAL DE INFRAEST DE TRANSPORTES",
@@ -9462,7 +9493,7 @@
   },
   {
    "sessao": "",
-   "item": 281,
+   "item": 282,
    "processo": "5001801-30.2026.4.03.0000",
    "recurso": "",
    "partes": "SILVANA DE CONTO GOMES x UNIAO FEDERAL - FAZENDA NACIONAL",
@@ -9495,7 +9526,7 @@
   },
   {
    "sessao": "",
-   "item": 282,
+   "item": 283,
    "processo": "5001803-41.2023.4.03.6002",
    "recurso": "",
    "partes": "AVELINO ANTONIO DONATTI x UNIAO FEDERAL - FAZENDA NACIONAL",
@@ -9526,7 +9557,7 @@
   },
   {
    "sessao": "",
-   "item": 283,
+   "item": 284,
    "processo": "5001805-67.2026.4.03.0000",
    "recurso": "",
    "partes": "LUCIA HELENA DE ARRUDA MESQUITA x CAIXA ECONÔMICA FEDERAL",
@@ -9562,7 +9593,7 @@
   },
   {
    "sessao": "",
-   "item": 284,
+   "item": 285,
    "processo": "5001818-35.2022.4.03.6005",
    "recurso": "",
    "partes": "GLEISON WILSON ESCOBAR BLAN x UNIÃO FEDERAL",
@@ -9593,7 +9624,7 @@
   },
   {
    "sessao": "",
-   "item": 285,
+   "item": 286,
    "processo": "5001830-24.2023.4.03.6002",
    "recurso": "",
    "partes": "UNIAO FEDERAL - FAZENDA NACIONAL x ANDERSON ALVES DE LIMA",
@@ -9624,7 +9655,7 @@
   },
   {
    "sessao": "",
-   "item": 286,
+   "item": 287,
    "processo": "5001840-25.2024.4.03.6005",
    "recurso": "",
    "partes": "BRUNNO SCUDELLER x DIRETOR DO INSTITUTO NACIONAL DE ESTUDOS E PESQUISAS EDUCACIONAIS ANISIO TEIXEIRA - INEP",
@@ -9655,7 +9686,7 @@
   },
   {
    "sessao": "",
-   "item": 287,
+   "item": 288,
    "processo": "5001860-94.2025.4.03.6000",
    "recurso": "",
    "partes": "Diretor de Ensino do Instituto Federal de Mato Grosso do Sul (IFMS) x JOAO GUILHERME GAMARRA MIYAZAKI DE SOUZA",
@@ -9686,7 +9717,7 @@
   },
   {
    "sessao": "",
-   "item": 288,
+   "item": 289,
    "processo": "5001871-60.2024.4.03.6000",
    "recurso": "",
    "partes": "ANTNIO CESAR JESUINO x ORDEM DOS ADVOGADOS DO BRASIL SECAO MATO GROSSO DO SUL 03.983.509/0001-90",
@@ -9717,7 +9748,7 @@
   },
   {
    "sessao": "",
-   "item": 289,
+   "item": 290,
    "processo": "5001893-11.2021.4.03.6005",
    "recurso": "",
    "partes": "OELTON SANCHES CABREIRA x UNIÃO FEDERAL",
@@ -9748,7 +9779,7 @@
   },
   {
    "sessao": "",
-   "item": 290,
+   "item": 291,
    "processo": "5001898-71.2023.4.03.6002",
    "recurso": "",
    "partes": "MARIA APARECIDA DE SOUZA x UNIÃO FEDERAL",
@@ -9779,7 +9810,7 @@
   },
   {
    "sessao": "",
-   "item": 291,
+   "item": 292,
    "processo": "5001917-09.2025.4.03.6002",
    "recurso": "",
    "partes": "METALFER TRANSPORTES LTDA x UNIAO FEDERAL - FAZENDA NACIONAL",
@@ -9810,7 +9841,7 @@
   },
   {
    "sessao": "",
-   "item": 292,
+   "item": 293,
    "processo": "5001926-39.2023.4.03.6002",
    "recurso": "",
    "partes": "UNIÃO FEDERAL x ASSOCIACAO BENEFICENTE DOURADENSE",
@@ -9841,7 +9872,7 @@
   },
   {
    "sessao": "",
-   "item": 293,
+   "item": 294,
    "processo": "5001943-80.2020.4.03.6002",
    "recurso": "",
    "partes": "UNIAO FEDERAL - FAZENDA NACIONAL x ELIO TOYOSHIGUE TANAKA",
@@ -9872,7 +9903,7 @@
   },
   {
    "sessao": "",
-   "item": 294,
+   "item": 295,
    "processo": "5001947-60.2019.4.03.6000",
    "recurso": "",
    "partes": "FABIANA ARTIGAS GONCALVES x UNIÃO FEDERAL",
@@ -9903,7 +9934,7 @@
   },
   {
    "sessao": "",
-   "item": 295,
+   "item": 296,
    "processo": "5001955-46.2024.4.03.6005",
    "recurso": "",
    "partes": "WENDEL INFANTE FERNANDES DA FONSECA x UNIÃO FEDERAL",
@@ -9934,7 +9965,7 @@
   },
   {
    "sessao": "",
-   "item": 296,
+   "item": 297,
    "processo": "5001958-55.2020.4.03.6000",
    "recurso": "",
    "partes": "RONEU MOREIRA BRUM x UNIÃO FEDERAL",
@@ -9965,7 +9996,7 @@
   },
   {
    "sessao": "",
-   "item": 297,
+   "item": 298,
    "processo": "5001961-62.2024.4.03.6002",
    "recurso": "",
    "partes": "FUNDACAO UNIVERSIDADE FEDERAL DA GRANDE DOURADOS x WANDERLEY PEREIRA DA SILVA NETO",
@@ -9996,7 +10027,7 @@
   },
   {
    "sessao": "",
-   "item": 298,
+   "item": 299,
    "processo": "5001970-93.2025.4.03.6000",
    "recurso": "",
    "partes": "HELEN MARILIA MACHADO RIBAS CASIMIRO x EMPRESA BRASILEIRA DE SERVICOS HOSPITALARES - EBSERH",
@@ -10027,7 +10058,7 @@
   },
   {
    "sessao": "",
-   "item": 299,
+   "item": 300,
    "processo": "5001973-47.2022.4.03.6002",
    "recurso": "",
    "partes": "UNIÃO FEDERAL x ILDETE DA SILVA",
@@ -10058,7 +10089,7 @@
   },
   {
    "sessao": "",
-   "item": 300,
+   "item": 301,
    "processo": "5001977-12.2021.4.03.6005",
    "recurso": "",
    "partes": "ALANA CRISTINA RIBEIRO DA SILVA x UNIAO FEDERAL - FAZENDA NACIONAL",
@@ -10089,7 +10120,7 @@
   },
   {
    "sessao": "",
-   "item": 301,
+   "item": 302,
    "processo": "5001993-33.2025.4.03.6002",
    "recurso": "",
    "partes": "MARCELO DE SOUZA PINTO x UNIÃO FEDERAL",
@@ -10120,7 +10151,7 @@
   },
   {
    "sessao": "",
-   "item": 302,
+   "item": 303,
    "processo": "5002020-95.2025.4.03.6202",
    "recurso": "",
    "partes": "LUIZ DE ALMEIDA MIRANDA x UNIÃO FEDERAL",
@@ -10151,7 +10182,7 @@
   },
   {
    "sessao": "",
-   "item": 303,
+   "item": 304,
    "processo": "5002022-74.2025.4.03.6005",
    "recurso": "",
    "partes": "UNIAO FEDERAL - FAZENDA NACIONAL x WESLEY CARDOSO FREITAS",
@@ -10182,7 +10213,7 @@
   },
   {
    "sessao": "",
-   "item": 304,
+   "item": 305,
    "processo": "5002028-09.2019.4.03.6000",
    "recurso": "",
    "partes": "UNIÃO FEDERAL x FRANCISCO MARCELINO BORGES JUNIOR",
@@ -10213,7 +10244,7 @@
   },
   {
    "sessao": "",
-   "item": 305,
+   "item": 306,
    "processo": "5002036-10.2024.4.03.6000",
    "recurso": "",
    "partes": "EMPRESA BRASILEIRA DE SERVICOS HOSPITALARES - EBSERH x CARLOS HENRIQUE ALVES DOS SANTOS",
@@ -10244,7 +10275,7 @@
   },
   {
    "sessao": "",
-   "item": 306,
+   "item": 307,
    "processo": "5002052-46.2024.4.03.6005",
    "recurso": "",
    "partes": "ALISON DA SILVA ARAUJO x UNIÃO FEDERAL",
@@ -10277,7 +10308,7 @@
   },
   {
    "sessao": "",
-   "item": 307,
+   "item": 308,
    "processo": "5002054-18.2026.4.03.0000",
    "recurso": "",
    "partes": "MIGUEL XIMENES x CAIXA ECONÔMICA FEDERAL",
@@ -10310,7 +10341,7 @@
   },
   {
    "sessao": "",
-   "item": 308,
+   "item": 309,
    "processo": "5002067-64.2023.4.03.6000",
    "recurso": "",
    "partes": "IPC ADMINISTRADORA DE BENS LTDA x DNIT-DEPARTAMENTO NACIONAL DE INFRAEST DE TRANSPORTES",
@@ -10341,7 +10372,7 @@
   },
   {
    "sessao": "",
-   "item": 309,
+   "item": 310,
    "processo": "5002096-22.2020.4.03.6000",
    "recurso": "",
    "partes": "JOELCIO APARECIDO BARBOSA x UNIÃO FEDERAL",
@@ -10372,7 +10403,7 @@
   },
   {
    "sessao": "",
-   "item": 310,
+   "item": 311,
    "processo": "5002104-51.2024.4.03.6002",
    "recurso": "",
    "partes": "ROSENILDA PEREIRA DA SILVA x CAIXA ECONÔMICA FEDERAL",
@@ -10403,7 +10434,7 @@
   },
   {
    "sessao": "",
-   "item": 311,
+   "item": 312,
    "processo": "5002131-40.2024.4.03.6000",
    "recurso": "",
    "partes": "CELSO JANDREY x INSTITUTO NACIONAL DE COLONIZACAO E REFORMA AGRARIA - INCRA",
@@ -10434,7 +10465,7 @@
   },
   {
    "sessao": "",
-   "item": 312,
+   "item": 313,
    "processo": "5002135-87.2018.4.03.6000",
    "recurso": "",
    "partes": "DOUGLAS MARTINS VIEIRA x UNIÃO FEDERAL",
@@ -10465,7 +10496,7 @@
   },
   {
    "sessao": "",
-   "item": 313,
+   "item": 314,
    "processo": "5002157-86.2025.4.03.6005",
    "recurso": "",
    "partes": "AILTON MARTINEZ DOS SANTOS x UNIAO FEDERAL - FAZENDA NACIONAL",
@@ -10496,7 +10527,7 @@
   },
   {
    "sessao": "",
-   "item": 314,
+   "item": 315,
    "processo": "5002166-68.2022.4.03.6000",
    "recurso": "",
    "partes": "PAULO NEVES DE ALMEIDA x MRV PRIME PARQUE CASTELO DE GIBRALTAR INCORPORACOES SPE LTDA",
@@ -10527,7 +10558,7 @@
   },
   {
    "sessao": "",
-   "item": 315,
+   "item": 316,
    "processo": "5002167-48.2025.4.03.6000",
    "recurso": "",
    "partes": "ISADORA RODRIGUES MASCARENHAS x SECRETÁRIO DE ATENÇÃO PRIMÁRIA A SAUDE DO MINISTÉRIO DA SAUDE",
@@ -10558,7 +10589,7 @@
   },
   {
    "sessao": "",
-   "item": 316,
+   "item": 317,
    "processo": "5002178-53.2020.4.03.6000",
    "recurso": "",
    "partes": "UNIÃO FEDERAL x ASSOCIACAO DOS CENTROS DE FORMACAO DE CONDUTORES",
@@ -10589,7 +10620,7 @@
   },
   {
    "sessao": "",
-   "item": 317,
+   "item": 318,
    "processo": "5002188-62.2018.4.03.6002",
    "recurso": "",
    "partes": "MARIA APARECIDA SILVA MIGUEL x UNIÃO FEDERAL",
@@ -10620,7 +10651,7 @@
   },
   {
    "sessao": "",
-   "item": 318,
+   "item": 319,
    "processo": "5002204-46.2023.4.03.6000",
    "recurso": "",
    "partes": "UNIAO FEDERAL - FAZENDA NACIONAL x NASCENTE AZUL EMPREENDIMENTOS TURISTICOS LTDA",
@@ -10651,7 +10682,7 @@
   },
   {
    "sessao": "",
-   "item": 319,
+   "item": 320,
    "processo": "5002213-58.2026.4.03.0000",
    "recurso": "",
    "partes": "CAIXA ECONÔMICA FEDERAL x NIVALDO ALVES",
@@ -10686,7 +10717,7 @@
   },
   {
    "sessao": "",
-   "item": 320,
+   "item": 321,
    "processo": "5002221-96.2025.4.03.6005",
    "recurso": "",
    "partes": "JOZIELE DOS SANTOS ARAUJO x Presidente do Conselho Regional de Medicina do Estado do Mato Grosso do Sul",
@@ -10717,7 +10748,7 @@
   },
   {
    "sessao": "",
-   "item": 321,
+   "item": 322,
    "processo": "5002227-55.2024.4.03.6000",
    "recurso": "",
    "partes": "LENILSON DANTAS BARBOSA x CAIXA ECONÔMICA FEDERAL",
@@ -10748,7 +10779,7 @@
   },
   {
    "sessao": "",
-   "item": 322,
+   "item": 323,
    "processo": "5002228-69.2026.4.03.6000",
    "recurso": "",
    "partes": "ONIREVES MONTEIRO DE CASTRO x UNIAO FEDERAL - FAZENDA NACIONAL",
@@ -10779,7 +10810,7 @@
   },
   {
    "sessao": "",
-   "item": 323,
+   "item": 324,
    "processo": "5002267-92.2024.4.03.0000",
    "recurso": "",
    "partes": "CONSUELO VIEIRA NASCIMENTO MIGUEIS x UNIÃO FEDERAL",
@@ -10812,7 +10843,7 @@
   },
   {
    "sessao": "",
-   "item": 324,
+   "item": 325,
    "processo": "5002279-56.2021.4.03.6000",
    "recurso": "",
    "partes": "ARTUR JOSE VIEIRA JUNIOR x UNIAO FEDERAL - FAZENDA NACIONAL",
@@ -10843,7 +10874,7 @@
   },
   {
    "sessao": "",
-   "item": 325,
+   "item": 326,
    "processo": "5002314-39.2023.4.03.6002",
    "recurso": "",
    "partes": "MS CEREAIS LTDA x DELEGADO DA RECEITA FEDERAL DE CAMPO GRANDE - MS",
@@ -10874,7 +10905,7 @@
   },
   {
    "sessao": "",
-   "item": 326,
+   "item": 327,
    "processo": "5002314-55.2022.4.03.6202",
    "recurso": "",
    "partes": "JOSE RICARDO PATELLI JUNIOR x FUNDACAO UNIVERSIDADE FEDERAL DA GRANDE DOURADOS",
@@ -10905,7 +10936,7 @@
   },
   {
    "sessao": "",
-   "item": 327,
+   "item": 328,
    "processo": "5002316-97.2023.4.03.6005",
    "recurso": "",
    "partes": "UNIAO FEDERAL - FAZENDA NACIONAL x LOCALIZA RENT A CAR SA",
@@ -10936,7 +10967,7 @@
   },
   {
    "sessao": "",
-   "item": 328,
+   "item": 329,
    "processo": "5002367-59.2019.4.03.6002",
    "recurso": "",
    "partes": "MINISTERIO PUBLICO FEDERAL - PR/MS x TELEFONICA BRASIL S.A.",
@@ -10967,7 +10998,7 @@
   },
   {
    "sessao": "",
-   "item": 329,
+   "item": 330,
    "processo": "5002399-36.2020.4.03.6000",
    "recurso": "",
    "partes": "HELIO DA SILVA RIBEIRO x UNIÃO FEDERAL",
@@ -10998,7 +11029,7 @@
   },
   {
    "sessao": "",
-   "item": 330,
+   "item": 331,
    "processo": "5002402-14.2022.4.03.6002",
    "recurso": "",
    "partes": "SIMONE DA SILVA x UNIÃO FEDERAL",
@@ -11029,7 +11060,7 @@
   },
   {
    "sessao": "",
-   "item": 331,
+   "item": 332,
    "processo": "5002451-03.2018.4.03.6000",
    "recurso": "",
    "partes": "DEILER SAMPAIO COSTA x MARCELO AUGUSTO SANTOS TURINE",
@@ -11060,7 +11091,7 @@
   },
   {
    "sessao": "",
-   "item": 332,
+   "item": 333,
    "processo": "5002459-43.2019.4.03.6000",
    "recurso": "",
    "partes": "DIEGO LEAL ARISTIMUNHO x PROJETO HMX 3 PARTICIPACOES LTDA.",
@@ -11091,7 +11122,7 @@
   },
   {
    "sessao": "",
-   "item": 333,
+   "item": 334,
    "processo": "5002497-15.2020.4.03.6002",
    "recurso": "",
    "partes": "UNIÃO FEDERAL x LUIZ JOSE DA CONCEICAO",
@@ -11122,7 +11153,7 @@
   },
   {
    "sessao": "",
-   "item": 334,
+   "item": 335,
    "processo": "5002514-23.2021.4.03.6000",
    "recurso": "",
    "partes": "GUSTAVO SOUZA PUGA x UNIÃO FEDERAL",
@@ -11153,7 +11184,7 @@
   },
   {
    "sessao": "",
-   "item": 335,
+   "item": 336,
    "processo": "5002534-09.2024.4.03.6000",
    "recurso": "",
    "partes": "UNIÃO FEDERAL x SAIAQUE ROCHA ALMEIDA",
@@ -11184,7 +11215,7 @@
   },
   {
    "sessao": "",
-   "item": 336,
+   "item": 337,
    "processo": "5002538-90.2022.4.03.6202",
    "recurso": "",
    "partes": "FUNDACAO UNIVERSIDADE FEDERAL DA GRANDE DOURADOS x ENRICO JOSE LORO URIO",
@@ -11215,7 +11246,7 @@
   },
   {
    "sessao": "",
-   "item": 337,
+   "item": 338,
    "processo": "5002563-92.2020.4.03.6002",
    "recurso": "",
    "partes": "RODIMEIRE FRANCELINO DA SILVA LIMA x ENGEPAR - ENGENHARIA E PARTICIPACOES LTDA",
@@ -11246,7 +11277,7 @@
   },
   {
    "sessao": "",
-   "item": 338,
+   "item": 339,
    "processo": "5002680-37.2026.4.03.0000",
    "recurso": "",
    "partes": "SEIVA PRODUTOS E SERVICOS LTDA x INSTITUTO BRASILEIRO DO MEIO AMBIENTE E DOS RECURSOS NATURAIS RENOVAVEIS",
@@ -11279,7 +11310,7 @@
   },
   {
    "sessao": "",
-   "item": 339,
+   "item": 340,
    "processo": "5002681-06.2022.4.03.6000",
    "recurso": "",
    "partes": "COMISSÃO DE VALORES MOBILIÁRIOS - CVM x EDSON PEREIRA DA COSTA",
@@ -11310,7 +11341,7 @@
   },
   {
    "sessao": "",
-   "item": 340,
+   "item": 341,
    "processo": "5002689-12.2024.4.03.6000",
    "recurso": "",
    "partes": "FERNANDO DE SOUZA COLAFERRO x SUPERINTENDENTE REGIONAL DO IBAMA EM MATO GROSSO DO SUL",
@@ -11341,7 +11372,7 @@
   },
   {
    "sessao": "",
-   "item": 341,
+   "item": 342,
    "processo": "5002713-05.2022.4.03.6002",
    "recurso": "",
    "partes": "CONSELHO REGIONAL DE ENGENHARIA, ARQUITETURA E AGRONOMIA DE MATO GROSSO DO SUL x EXTINCENDIO SOLUCOES CONTRA INCENDIO E PANICO LTDA",
@@ -11372,7 +11403,7 @@
   },
   {
    "sessao": "",
-   "item": 342,
+   "item": 343,
    "processo": "5002716-58.2025.4.03.6000",
    "recurso": "",
    "partes": "ALEXANDRE PREGENTINO DOS SANTOS x CENTRO DE ENSINO SUPERIOR DE CAMPO GRANDE LTDA",
@@ -11403,7 +11434,7 @@
   },
   {
    "sessao": "",
-   "item": 343,
+   "item": 344,
    "processo": "5002730-81.2021.4.03.6000",
    "recurso": "",
    "partes": "JEAN KLEBER PAIVA BARBOZA x CAIXA ECONÔMICA FEDERAL",
@@ -11434,7 +11465,7 @@
   },
   {
    "sessao": "",
-   "item": 344,
+   "item": 345,
    "processo": "5002732-46.2024.4.03.6000",
    "recurso": "",
    "partes": "FUNDAÇÃO UNIVERSIDADE FEDERAL DE MATO GROSSO DO SUL x VICTOR AUGUSTO ALVES BENTO",
@@ -11465,7 +11496,7 @@
   },
   {
    "sessao": "",
-   "item": 345,
+   "item": 346,
    "processo": "5002739-17.2024.4.03.6201",
    "recurso": "",
    "partes": "FUNDAÇÃO UNIVERSIDADE FEDERAL DE MATO GROSSO DO SUL x NATALIA SANTANA FERRARETO",
@@ -11496,7 +11527,7 @@
   },
   {
    "sessao": "",
-   "item": 346,
+   "item": 347,
    "processo": "5002743-75.2024.4.03.6000",
    "recurso": "",
    "partes": "JULIO CESAR VENENO x CAIXA ECONÔMICA FEDERAL",
@@ -11527,7 +11558,7 @@
   },
   {
    "sessao": "",
-   "item": 347,
+   "item": 348,
    "processo": "5002747-72.2025.4.03.6002",
    "recurso": "",
    "partes": "CARLOS ALEXSANDER SIMAO NARCISO JUNIOR x FUNDACAO CESGRANRIO",
@@ -11558,7 +11589,7 @@
   },
   {
    "sessao": "",
-   "item": 348,
+   "item": 349,
    "processo": "5002790-09.2025.4.03.6002",
    "recurso": "",
    "partes": "UNIAO FEDERAL - FAZENDA NACIONAL x DM TUR TURISMO LTDA",
@@ -11589,7 +11620,7 @@
   },
   {
    "sessao": "",
-   "item": 349,
+   "item": 350,
    "processo": "5002814-47.2019.4.03.6002",
    "recurso": "",
    "partes": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS x DANIEL INACIO DE ALMEIDA NETO",
@@ -11620,7 +11651,7 @@
   },
   {
    "sessao": "",
-   "item": 350,
+   "item": 351,
    "processo": "5002907-73.2020.4.03.6002",
    "recurso": "",
    "partes": "SIMONE BISPO DE SOUZA x ENGEPAR - ENGENHARIA E PARTICIPACOES LTDA",
@@ -11651,7 +11682,7 @@
   },
   {
    "sessao": "",
-   "item": 351,
+   "item": 352,
    "processo": "5002915-51.2023.4.03.6000",
    "recurso": "",
    "partes": "DNIT-DEPARTAMENTO NACIONAL DE INFRAEST DE TRANSPORTES x IVORI GIACOMIN",
@@ -11682,7 +11713,7 @@
   },
   {
    "sessao": "",
-   "item": 352,
+   "item": 353,
    "processo": "5002918-74.2021.4.03.6000",
    "recurso": "",
    "partes": "JOAO VITOR SILVA DOS SANTOS x FUNDAÇÃO UNIVERSIDADE FEDERAL DE MATO GROSSO DO SUL",
@@ -11713,7 +11744,7 @@
   },
   {
    "sessao": "",
-   "item": 353,
+   "item": 354,
    "processo": "5002983-58.2024.4.03.6002",
    "recurso": "",
    "partes": "ROGERIO DA COSTA PEREIRA x UNIÃO FEDERAL",
@@ -11744,7 +11775,7 @@
   },
   {
    "sessao": "",
-   "item": 354,
+   "item": 355,
    "processo": "5003002-69.2021.4.03.6002",
    "recurso": "",
    "partes": "TIAGO CUNHA DA SILVA x UNIÃO FEDERAL",
@@ -11775,7 +11806,7 @@
   },
   {
    "sessao": "",
-   "item": 355,
+   "item": 356,
    "processo": "5003037-87.2025.4.03.6002",
    "recurso": "",
    "partes": "DENNYS RODRIGUES DA SILVA x CAIXA ECONÔMICA FEDERAL",
@@ -11806,7 +11837,7 @@
   },
   {
    "sessao": "",
-   "item": 356,
+   "item": 357,
    "processo": "5003062-82.2020.4.03.6000",
    "recurso": "",
    "partes": "UNIÃO FEDERAL x GABRIEL LIMA CALVIS",
@@ -11837,7 +11868,7 @@
   },
   {
    "sessao": "",
-   "item": 357,
+   "item": 358,
    "processo": "5003077-74.2022.4.03.6002",
    "recurso": "",
    "partes": "MARCEL GUARIZO DA SILVA x CAIXA ECONÔMICA FEDERAL",
@@ -11868,7 +11899,7 @@
   },
   {
    "sessao": "",
-   "item": 358,
+   "item": 359,
    "processo": "5003088-69.2023.4.03.6002",
    "recurso": "",
    "partes": "FUNDAÇÃO UNIVERSIDADE FEDERAL DA GRANDE DOURADOS x FABIO GOZZI",
@@ -11899,7 +11930,7 @@
   },
   {
    "sessao": "",
-   "item": 359,
+   "item": 360,
    "processo": "5003131-41.2025.4.03.6000",
    "recurso": "",
    "partes": "UNIAO FEDERAL - FAZENDA NACIONAL x ATVOS BIOENERGIA SANTA LUZIA S.A.",
@@ -11930,7 +11961,7 @@
   },
   {
    "sessao": "",
-   "item": 360,
+   "item": 361,
    "processo": "5003132-31.2022.4.03.6000",
    "recurso": "",
    "partes": "ILSON ALVES DE SOUZA JUNIOR x UNIAO FEDERAL - FAZENDA NACIONAL",
@@ -11961,7 +11992,7 @@
   },
   {
    "sessao": "",
-   "item": 361,
+   "item": 362,
    "processo": "5003184-22.2025.4.03.6000",
    "recurso": "",
    "partes": "HOTEL FENIX LTDA x DELEGADO DA RECEITA FEDERAL DO BRASIL EM CAMPO GRANDE",
@@ -11992,7 +12023,7 @@
   },
   {
    "sessao": "",
-   "item": 362,
+   "item": 363,
    "processo": "5003186-89.2025.4.03.6000",
    "recurso": "",
    "partes": "WF ADMINISTRACAO DE HOTEIS LTDA x DELEGADO DA RECEITA FEDERAL EM CAMPO GRANDE",
@@ -12023,7 +12054,7 @@
   },
   {
    "sessao": "",
-   "item": 363,
+   "item": 364,
    "processo": "5003187-74.2025.4.03.6000",
    "recurso": "",
    "partes": "MARLY FONSECA NUNES x FUNDAÇÃO UNIVERSIDADE FEDERAL DE MATO GROSSO DO SUL",
@@ -12054,7 +12085,7 @@
   },
   {
    "sessao": "",
-   "item": 364,
+   "item": 365,
    "processo": "5003206-74.2025.4.03.6002",
    "recurso": "",
    "partes": "MISRAEL PEREIRA DA SILVA & CIA. LTDA x DELEGADO DA RECEITA FEDERAL NO MATO GROSSO DO SUL",
@@ -12085,7 +12116,7 @@
   },
   {
    "sessao": "",
-   "item": 365,
+   "item": 366,
    "processo": "5003231-74.2017.4.03.6000",
    "recurso": "",
    "partes": "VANILTON SILVA DE ARAUJO x FUNDACAO UNIVERSIDADE FEDERAL DE MATO GROSSO DO SUL",
@@ -12116,7 +12147,7 @@
   },
   {
    "sessao": "",
-   "item": 366,
+   "item": 367,
    "processo": "5003236-23.2022.4.03.6000",
    "recurso": "",
    "partes": "MARCIANO CANDIA x UNIÃO FEDERAL",
@@ -12147,7 +12178,7 @@
   },
   {
    "sessao": "",
-   "item": 367,
+   "item": 368,
    "processo": "5003240-55.2025.4.03.6000",
    "recurso": "",
    "partes": "ARMAZEM CARAN VIZCAINO LTDA x DELEGADO DA RECEITA FEDERAL DO BRASIL EM CAMPO GRANDE",
@@ -12178,7 +12209,7 @@
   },
   {
    "sessao": "",
-   "item": 368,
+   "item": 369,
    "processo": "5003244-58.2026.4.03.6000",
    "recurso": "",
    "partes": "UNIAO FEDERAL - FAZENDA NACIONAL x FRANCISCO PAZ ARECO",
@@ -12209,7 +12240,7 @@
   },
   {
    "sessao": "",
-   "item": 369,
+   "item": 370,
    "processo": "5003261-07.2020.4.03.6000",
    "recurso": "",
    "partes": "RITA MARTINEZ NOGUEIRA x UNIÃO FEDERAL",
@@ -12240,7 +12271,7 @@
   },
   {
    "sessao": "",
-   "item": 370,
+   "item": 371,
    "processo": "5003263-35.2024.4.03.6000",
    "recurso": "",
    "partes": "DELEGADO DA RECEITA FEDERAL DO BRASIL EM CAMPO GRANDE x INFLEX INDUSTRIA E COMERCIO DE EMBALAGENS LTDA",
@@ -12271,7 +12302,7 @@
   },
   {
    "sessao": "",
-   "item": 371,
+   "item": 372,
    "processo": "5003267-43.2022.4.03.6000",
    "recurso": "",
    "partes": "NEIFE LIMA JARCEM x UNIÃO FEDERAL",
@@ -12302,7 +12333,7 @@
   },
   {
    "sessao": "",
-   "item": 372,
+   "item": 373,
    "processo": "5003272-07.2023.4.03.6202",
    "recurso": "",
    "partes": "DNIT-DEPARTAMENTO NACIONAL DE INFRAEST DE TRANSPORTES x THIAGO MOREIRA MARIA",
@@ -12333,7 +12364,7 @@
   },
   {
    "sessao": "",
-   "item": 373,
+   "item": 374,
    "processo": "5003273-21.2020.4.03.6000",
    "recurso": "",
    "partes": "UNIÃO FEDERAL x MARLENE MARTINS RODRIGUES",
@@ -12364,7 +12395,7 @@
   },
   {
    "sessao": "",
-   "item": 374,
+   "item": 375,
    "processo": "5003274-98.2023.4.03.6000",
    "recurso": "",
    "partes": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS x JOEL MELGAREJO",
@@ -12398,7 +12429,7 @@
   },
   {
    "sessao": "",
-   "item": 375,
+   "item": 376,
    "processo": "5003282-51.2018.4.03.6000",
    "recurso": "",
    "partes": "MICROHOUSE LTDA x UNIAO FEDERAL - FAZENDA NACIONAL",
@@ -12429,7 +12460,7 @@
   },
   {
    "sessao": "",
-   "item": 376,
+   "item": 377,
    "processo": "5003341-34.2021.4.03.6000",
    "recurso": "",
    "partes": "JOAO FRANCISCO DA SILVA x UNIÃO FEDERAL",
@@ -12460,7 +12491,7 @@
   },
   {
    "sessao": "",
-   "item": 377,
+   "item": 378,
    "processo": "5003360-35.2024.4.03.6000",
    "recurso": "",
    "partes": "FUNDAÇÃO UNIVERSIDADE FEDERAL DE MATO GROSSO DO SUL x ALESSANDRA PUCCI MANTELLI GALHARDO",
@@ -12491,7 +12522,7 @@
   },
   {
    "sessao": "",
-   "item": 378,
+   "item": 379,
    "processo": "5003364-71.2021.4.03.6002",
    "recurso": "",
    "partes": "GENIVALDO SEVERINO DA SILVA x UNIÃO FEDERAL",
@@ -12522,7 +12553,7 @@
   },
   {
    "sessao": "",
-   "item": 379,
+   "item": 380,
    "processo": "5003377-08.2023.4.03.6000",
    "recurso": "",
    "partes": "RODOBELO TRANSPORTES RODOVIARIOS LTDA x Delegado da Receita Federal do Brasil de Campo Grande/MS",
@@ -12553,7 +12584,7 @@
   },
   {
    "sessao": "",
-   "item": 380,
+   "item": 381,
    "processo": "5003379-51.2018.4.03.6000",
    "recurso": "",
    "partes": "MINISTERIO PUBLICO FEDERAL - PR/MS x CARLINHO DOS SANTOS",
@@ -12584,7 +12615,7 @@
   },
   {
    "sessao": "",
-   "item": 381,
+   "item": 382,
    "processo": "5003386-04.2022.4.03.6000",
    "recurso": "",
    "partes": "GABRIEL LEME MEDEIROS x FUNDAÇÃO UNIVERSIDADE FEDERAL DE MATO GROSSO DO SUL",
@@ -12617,7 +12648,7 @@
   },
   {
    "sessao": "",
-   "item": 382,
+   "item": 383,
    "processo": "5003454-80.2024.4.03.6000",
    "recurso": "",
    "partes": "PREGOEIRO DO INSTITUTO FEDERAL DE EDUCAÇÃO, TECNOLOGIA E CIENCIA DE MATO GROSSO DO SUL x DMX MOVEIS LTDA",
@@ -12648,7 +12679,7 @@
   },
   {
    "sessao": "",
-   "item": 383,
+   "item": 384,
    "processo": "5003465-17.2021.4.03.6000",
    "recurso": "",
    "partes": "MINISTERIO PUBLICO FEDERAL - PR/MS x PIETRA HERRADON PAMPLONA FONSECA",
@@ -12679,7 +12710,7 @@
   },
   {
    "sessao": "",
-   "item": 384,
+   "item": 385,
    "processo": "5003477-89.2025.4.03.6000",
    "recurso": "",
    "partes": "CAIXA ECONÔMICA FEDERAL x CICERA FERREIRA DA SILVA",
@@ -12710,7 +12741,7 @@
   },
   {
    "sessao": "",
-   "item": 385,
+   "item": 386,
    "processo": "5003499-26.2020.4.03.6000",
    "recurso": "",
    "partes": "SINDICATO DOS TRABALHADORES EM EDUCACAO DA FUNDACAO UNIVERSIDADE FEDERAL DE MATO GROSSO DO SUL x FUNDAÇÃO UNIVERSIDADE FEDERAL DE MATO GROSSO DO SUL",
@@ -12741,7 +12772,7 @@
   },
   {
    "sessao": "",
-   "item": 386,
+   "item": 387,
    "processo": "5003521-45.2024.4.03.6000",
    "recurso": "",
    "partes": "AURIZETE DA SILVA x GERENTE DO INSTITUTO NACIONAL DO SEGURO SOCIAL EM CAMPO GRANDE/MS",
@@ -12772,7 +12803,7 @@
   },
   {
    "sessao": "",
-   "item": 387,
+   "item": 388,
    "processo": "5003530-51.2022.4.03.6202",
    "recurso": "",
    "partes": "ESTADO DE MATO GROSSO DO SUL x UNIÃO FEDERAL",
@@ -12803,7 +12834,7 @@
   },
   {
    "sessao": "",
-   "item": 388,
+   "item": 389,
    "processo": "5003550-37.2020.4.03.6000",
    "recurso": "",
    "partes": "AMIDES GARCIA ELIAS x UNIÃO FEDERAL",
@@ -12834,7 +12865,7 @@
   },
   {
    "sessao": "",
-   "item": 389,
+   "item": 390,
    "processo": "5003558-72.2024.4.03.6000",
    "recurso": "",
    "partes": "DELEGADO DA DELEGACIA DA RECEITA FEDERAL DO BRASIL EM CAMPO GRANDE/MS x ALCOOLVALE S/A ALCOOL E ACUCAR",
@@ -12865,7 +12896,7 @@
   },
   {
    "sessao": "",
-   "item": 390,
+   "item": 391,
    "processo": "5003589-29.2023.4.03.6000",
    "recurso": "",
    "partes": "ANS AGENCIA NACIONAL DE SAUDE SUPLEMENTAR x CAIXA DE ASSISTENCIA DOS SERVIDORES DO ESTADO DE MATO GROSSO DO SUL",
@@ -12896,7 +12927,7 @@
   },
   {
    "sessao": "",
-   "item": 391,
+   "item": 392,
    "processo": "5003606-94.2025.4.03.6000",
    "recurso": "",
    "partes": "DELEGADO DA DELEGACIA DA RECEITA FEDERAL DO BRASIL EM CAMPO GRANDE x AVANTI INDUSTRIA, COMERCIO, IMPORTACAO E EXPORTACAO LTDA",
@@ -12927,7 +12958,7 @@
   },
   {
    "sessao": "",
-   "item": 392,
+   "item": 393,
    "processo": "5003619-06.2024.4.03.6202",
    "recurso": "",
    "partes": "UNIÃO FEDERAL x JULYANE LAINE GOMES DA SILVA",
@@ -12958,7 +12989,7 @@
   },
   {
    "sessao": "",
-   "item": 393,
+   "item": 394,
    "processo": "5003663-15.2025.4.03.6000",
    "recurso": "",
    "partes": "SUN INVEST III S/A x DELEGADO DA RECEITA FEDERAL DA DELEGACIA DA RECEITA FEDERAL DO BRASIL DE CAMPO GRANDE/MS",
@@ -12989,7 +13020,7 @@
   },
   {
    "sessao": "",
-   "item": 394,
+   "item": 395,
    "processo": "5003717-80.2023.4.03.9999",
    "recurso": "",
    "partes": "LUZIA ARANTES DE MOURA x INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
@@ -13020,7 +13051,7 @@
   },
   {
    "sessao": "",
-   "item": 395,
+   "item": 396,
    "processo": "5003742-15.2026.4.03.0000",
    "recurso": "",
    "partes": "GERMANO FRANCISCO BELLAN x UNIAO FEDERAL - FAZENDA NACIONAL",
@@ -13051,7 +13082,7 @@
   },
   {
    "sessao": "",
-   "item": 396,
+   "item": 397,
    "processo": "5003846-54.2023.4.03.6000",
    "recurso": "",
    "partes": "GLAUBER FONSECA DE CARVALHO ARAUJO x UNIAO FEDERAL - FAZENDA NACIONAL",
@@ -13082,7 +13113,7 @@
   },
   {
    "sessao": "",
-   "item": 397,
+   "item": 398,
    "processo": "5003848-47.2025.4.03.6002",
    "recurso": "",
    "partes": "TAMER AUGUSTO LEMOS HAJJ x UNIÃO FEDERAL",
@@ -13113,7 +13144,7 @@
   },
   {
    "sessao": "",
-   "item": 398,
+   "item": 399,
    "processo": "5003872-23.2021.4.03.6000",
    "recurso": "",
    "partes": "FUNDAÇÃO UNIVERSIDADE FEDERAL DE MATO GROSSO DO SUL x TAYNA ARAUJO NAVES",
@@ -13144,7 +13175,7 @@
   },
   {
    "sessao": "",
-   "item": 399,
+   "item": 400,
    "processo": "5003907-85.2018.4.03.6000",
    "recurso": "",
    "partes": "ANTONIO LIBER DE GODOY x CAIXA ECONÔMICA FEDERAL",
@@ -13175,7 +13206,7 @@
   },
   {
    "sessao": "",
-   "item": 400,
+   "item": 401,
    "processo": "5003964-06.2018.4.03.6000",
    "recurso": "",
    "partes": "GUSTAVO FELIPE MOTA DE SOUZA x ENGEPAR - ENGENHARIA E PARTICIPACOES LTDA",
@@ -13206,7 +13237,7 @@
   },
   {
    "sessao": "",
-   "item": 401,
+   "item": 402,
    "processo": "5003985-35.2025.4.03.6000",
    "recurso": "",
    "partes": "PRESIDENTE DA COMISSÃO DE SELEÇÃO INTERNA - CSI QSCON 1/2025 DO COMANDO DA AERONÁUTICA x UALISON FERREIRA SANTANA",
@@ -13237,7 +13268,7 @@
   },
   {
    "sessao": "",
-   "item": 402,
+   "item": 403,
    "processo": "5004012-91.2020.4.03.6000",
    "recurso": "",
    "partes": "ELAINE CRISTINA DOS SANTOS OLIVEIRA x CAIXA ECONÔMICA FEDERAL",
@@ -13268,7 +13299,7 @@
   },
   {
    "sessao": "",
-   "item": 403,
+   "item": 404,
    "processo": "5004028-45.2020.4.03.6000",
    "recurso": "",
    "partes": "DIEGO ROGERIO GONZALEZ FERREIRA x UNIÃO FEDERAL",
@@ -13299,7 +13330,7 @@
   },
   {
    "sessao": "",
-   "item": 404,
+   "item": 405,
    "processo": "5004050-06.2020.4.03.6000",
    "recurso": "",
    "partes": "UNIÃO FEDERAL x TIAGO RAFAEL CLARO",
@@ -13330,7 +13361,7 @@
   },
   {
    "sessao": "",
-   "item": 405,
+   "item": 406,
    "processo": "5004077-47.2024.4.03.6000",
    "recurso": "",
    "partes": "IVO JOSE DOS SANTOS NETO x UNIÃO FEDERAL",
@@ -13361,7 +13392,7 @@
   },
   {
    "sessao": "",
-   "item": 406,
+   "item": 407,
    "processo": "5004086-77.2022.4.03.6000",
    "recurso": "",
    "partes": "ROOSEVELT FABRINI JUNIOR x CENTRO BRASILEIRO DE PESQUISA EM AVALIACAO E SELECAO E DE PROMOCAO DE EVENTOS - CEBRASPE",
@@ -13392,7 +13423,7 @@
   },
   {
    "sessao": "",
-   "item": 407,
+   "item": 408,
    "processo": "5004153-71.2024.4.03.6000",
    "recurso": "",
    "partes": "UNIÃO FEDERAL x ROSANGELA RODRIGUES NOGUEIRA",
@@ -13423,7 +13454,7 @@
   },
   {
    "sessao": "",
-   "item": 408,
+   "item": 409,
    "processo": "5004162-43.2018.4.03.6000",
    "recurso": "",
    "partes": "HELANO BALDUINO RODRIGUES x UNIÃO FEDERAL",
@@ -13454,7 +13485,7 @@
   },
   {
    "sessao": "",
-   "item": 409,
+   "item": 410,
    "processo": "5004168-45.2021.4.03.6000",
    "recurso": "",
    "partes": "ALEX SAMUEL PIO GREGORIO x UNIÃO FEDERAL",
@@ -13485,7 +13516,7 @@
   },
   {
    "sessao": "",
-   "item": 410,
+   "item": 411,
    "processo": "5004196-08.2024.4.03.6000",
    "recurso": "",
    "partes": "NEOVIA INFRAESTRUTURA RODOVIARIA LTDA x DNIT-DEPARTAMENTO NACIONAL DE INFRAEST DE TRANSPORTES",
@@ -13516,7 +13547,7 @@
   },
   {
    "sessao": "",
-   "item": 411,
+   "item": 412,
    "processo": "5004239-42.2024.4.03.6000",
    "recurso": "",
    "partes": "CAIXA ECONÔMICA FEDERAL x ROSENIR DE MORAES SILVEIRA",
@@ -13547,7 +13578,7 @@
   },
   {
    "sessao": "",
-   "item": 412,
+   "item": 413,
    "processo": "5004246-39.2021.4.03.6000",
    "recurso": "",
    "partes": "INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS x SANDEY ANDRADE PEREIRA ALVES",
@@ -13578,7 +13609,7 @@
   },
   {
    "sessao": "",
-   "item": 413,
+   "item": 414,
    "processo": "5004322-97.2020.4.03.6000",
    "recurso": "",
    "partes": "ANS AGENCIA NACIONAL DE SAUDE SUPLEMENTAR x UNIMED CAMPO GRANDE MS COOPERATIVA DE TRABALHO MEDICO",
@@ -13609,7 +13640,7 @@
   },
   {
    "sessao": "",
-   "item": 414,
+   "item": 415,
    "processo": "5004384-40.2020.4.03.6000",
    "recurso": "",
    "partes": "ESTADO DE MATO GROSSO DO SUL x FUNDACAO NACIONAL DE SAUDE",
@@ -13640,7 +13671,7 @@
   },
   {
    "sessao": "",
-   "item": 415,
+   "item": 416,
    "processo": "5004392-75.2024.4.03.6000",
    "recurso": "",
    "partes": "FUNDAÇÃO UNIVERSIDADE FEDERAL DE MATO GROSSO DO SUL x PRÓ-REITOR DE GESTÃO DE PESSOAS DA FUFMS",
@@ -13671,7 +13702,7 @@
   },
   {
    "sessao": "",
-   "item": 416,
+   "item": 417,
    "processo": "5004407-83.2020.4.03.6000",
    "recurso": "",
    "partes": "CATIVA MS TEXTIL LTDA x UNIAO FEDERAL - FAZENDA NACIONAL",
@@ -13702,7 +13733,7 @@
   },
   {
    "sessao": "",
-   "item": 417,
+   "item": 418,
    "processo": "5004515-23.2022.4.03.6201",
    "recurso": "",
    "partes": "FUNDACAO UNIVERSIDADE FEDERAL DE MATO GROSSO DO SUL x ALMIR MENDES MARQUES",
@@ -13733,7 +13764,7 @@
   },
   {
    "sessao": "",
-   "item": 418,
+   "item": 419,
    "processo": "5004630-31.2023.4.03.6000",
    "recurso": "",
    "partes": "IZOLINA DELFINA RIBAS DOS REIS x UNIÃO FEDERAL",
@@ -13764,7 +13795,7 @@
   },
   {
    "sessao": "",
-   "item": 419,
+   "item": 420,
    "processo": "5004651-46.2019.4.03.6000",
    "recurso": "",
    "partes": "HELDER DE BRITO LIMA x UNIÃO FEDERAL",
@@ -13795,7 +13826,7 @@
   },
   {
    "sessao": "",
-   "item": 420,
+   "item": 421,
    "processo": "5004665-64.2018.4.03.6000",
    "recurso": "",
    "partes": "UNIÃO FEDERAL x REGINALDO SILVA DOS SANTOS",
@@ -13826,7 +13857,7 @@
   },
   {
    "sessao": "",
-   "item": 421,
+   "item": 422,
    "processo": "5004715-17.2023.4.03.6000",
    "recurso": "",
    "partes": "UNIAO FEDERAL - FAZENDA NACIONAL x AGROPECUARIA PRIMAVERA LTDA",
@@ -13857,7 +13888,7 @@
   },
   {
    "sessao": "",
-   "item": 422,
+   "item": 423,
    "processo": "5004734-28.2020.4.03.6000",
    "recurso": "",
    "partes": "PRESIDENTE DO INSTITUTO NACIONAL DE PROPRIEDADE INDUSTRIAL x K. L. A. MAIA",
@@ -13888,7 +13919,7 @@
   },
   {
    "sessao": "",
-   "item": 423,
+   "item": 424,
    "processo": "5004770-65.2023.4.03.6000",
    "recurso": "",
    "partes": "GUILHERME HENRIQUE DA SILVA x UNIÃO FEDERAL",
@@ -13919,7 +13950,7 @@
   },
   {
    "sessao": "",
-   "item": 424,
+   "item": 425,
    "processo": "5004776-09.2022.4.03.6000",
    "recurso": "",
    "partes": "ELISMAR BERTOLUCI DE ARAUJO ANASTACIO x INSTITUTO FEDERAL DE EDUCACAO, CIENCIA E TECNOLOGIA DE MATO GROSSO DO SUL",
@@ -13950,7 +13981,7 @@
   },
   {
    "sessao": "",
-   "item": 425,
+   "item": 426,
    "processo": "5004777-23.2024.4.03.6000",
    "recurso": "",
    "partes": "SINDICATO DOS SERVIDORES E EMPREGADOS PUBLICOS FEDERAIS DO RIO GRANDE DO SUL - SINDISERF/RS x INSTITUTO BRASILEIRO DO MEIO AMBIENTE E DOS RECURSOS NATURAIS RENOVAVEIS",
@@ -13981,7 +14012,7 @@
   },
   {
    "sessao": "",
-   "item": 426,
+   "item": 427,
    "processo": "5004782-45.2024.4.03.6000",
    "recurso": "",
    "partes": "SINDICATO DOS SERVIDORES E EMPREGADOS PUBLICOS FEDERAIS DO RIO GRANDE DO SUL - SINDISERF/RS x FUNDACAO INSTIT BRAS DE GEOGRAFIA E ESTATISTICA IBGE",
@@ -14012,7 +14043,7 @@
   },
   {
    "sessao": "",
-   "item": 427,
+   "item": 428,
    "processo": "5004795-15.2022.4.03.6000",
    "recurso": "",
    "partes": "PABLO POLESE DE QUEIROZ x INSTITUTO FEDERAL DE EDUCACAO, CIENCIA E TECNOLOGIA DE MATO GROSSO DO SUL",
@@ -14043,7 +14074,7 @@
   },
   {
    "sessao": "",
-   "item": 428,
+   "item": 429,
    "processo": "5004840-53.2021.4.03.6000",
    "recurso": "",
    "partes": "UNIÃO FEDERAL x GUILHERME HENRIQUE CELESTINO MENDES",
@@ -14074,7 +14105,7 @@
   },
   {
    "sessao": "",
-   "item": 429,
+   "item": 430,
    "processo": "5004848-93.2022.4.03.6000",
    "recurso": "",
    "partes": "ALLAN VICTOR BARROS DA SILVA x UNIÃO FEDERAL",
@@ -14105,7 +14136,7 @@
   },
   {
    "sessao": "",
-   "item": 430,
+   "item": 431,
    "processo": "5004858-11.2020.4.03.6000",
    "recurso": "",
    "partes": "RITA DE CASSIA OLIVEIRA EVANGELISTA COSTA x INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS",
@@ -14136,7 +14167,7 @@
   },
   {
    "sessao": "",
-   "item": 431,
+   "item": 432,
    "processo": "5004909-80.2024.4.03.6000",
    "recurso": "",
    "partes": "DELEGADO DA DELEGACIA DA RECEITA FEDERAL DO BRASIL EM CAMPO GRANDE x ATVOS BIOENERGIA SANTA LUZIA S.A.",
@@ -14167,7 +14198,7 @@
   },
   {
    "sessao": "",
-   "item": 432,
+   "item": 433,
    "processo": "5004918-52.2023.4.03.6202",
    "recurso": "",
    "partes": "CLAUDEMIR MOREIRA DA SILVA x DNIT-DEPARTAMENTO NACIONAL DE INFRAEST DE TRANSPORTES",
@@ -14198,7 +14229,7 @@
   },
   {
    "sessao": "",
-   "item": 433,
+   "item": 434,
    "processo": "5004937-58.2018.4.03.6000",
    "recurso": "",
    "partes": "UNIMED CAMPO GRANDE MS COOPERATIVA DE TRABALHO MEDICO x ANS AGENCIA NACIONAL DE SAUDE SUPLEMENTAR",
@@ -14229,7 +14260,7 @@
   },
   {
    "sessao": "",
-   "item": 434,
+   "item": 435,
    "processo": "5004942-41.2022.4.03.6000",
    "recurso": "",
    "partes": "AGENCIA NACIONAL DO PETROLEO, GAS NATURAL E BIOCOMBUSTIVEIS x FENNER POSTO DE ABASTECIMENTO E SERVICOS LTDA",
@@ -14260,7 +14291,7 @@
   },
   {
    "sessao": "",
-   "item": 435,
+   "item": 436,
    "processo": "5004961-47.2022.4.03.6000",
    "recurso": "",
    "partes": "IGOR SILVA DAS NEVES x UNIÃO FEDERAL",
@@ -14291,7 +14322,7 @@
   },
   {
    "sessao": "",
-   "item": 436,
+   "item": 437,
    "processo": "5004981-09.2020.4.03.6000",
    "recurso": "",
    "partes": "INSTITUTO NACIONAL DE METROLOGIA, QUALIDADE E TECNOLOGIA - INMETRO x MARILENE FERREIRA BELTRAO",
@@ -14322,7 +14353,7 @@
   },
   {
    "sessao": "",
-   "item": 437,
+   "item": 438,
    "processo": "5004994-03.2023.4.03.6000",
    "recurso": "",
    "partes": "ZANIN & VIEIRA LTDA x UNIAO FEDERAL - FAZENDA NACIONAL",
@@ -14353,7 +14384,7 @@
   },
   {
    "sessao": "",
-   "item": 438,
+   "item": 439,
    "processo": "5005012-58.2022.4.03.6000",
    "recurso": "",
    "partes": "UNIÃO FEDERAL x ESTADO DE MATO GROSSO DO SUL",
@@ -14384,7 +14415,7 @@
   },
   {
    "sessao": "",
-   "item": 439,
+   "item": 440,
    "processo": "5005056-43.2023.4.03.6000",
    "recurso": "",
    "partes": "ESTADO DE MATO GROSSO DO SUL x CONSELHO REGIONAL DE MEDICINA EST DE MATO GROSSO DO SUL",
@@ -14415,7 +14446,7 @@
   },
   {
    "sessao": "",
-   "item": 440,
+   "item": 441,
    "processo": "5005063-40.2020.4.03.6000",
    "recurso": "",
    "partes": "EMERSON ANDRADE ALENCAR DE MENEZES x UNIÃO FEDERAL",
@@ -14446,7 +14477,7 @@
   },
   {
    "sessao": "",
-   "item": 441,
+   "item": 442,
    "processo": "5005090-52.2022.4.03.6000",
    "recurso": "",
    "partes": "PAULO SERGIO DE SOUZA GONCALVES x CAIXA ECONÔMICA FEDERAL",
@@ -14477,7 +14508,7 @@
   },
   {
    "sessao": "",
-   "item": 442,
+   "item": 443,
    "processo": "5005118-54.2021.4.03.6000",
    "recurso": "",
    "partes": "UNIÃO FEDERAL x ANGELICA GONCALVES PICASSO",
@@ -14508,7 +14539,7 @@
   },
   {
    "sessao": "",
-   "item": 443,
+   "item": 444,
    "processo": "5005184-68.2020.4.03.6000",
    "recurso": "",
    "partes": "JOAO PAULO DA COSTA SIEBRA x UNIÃO FEDERAL",
@@ -14539,7 +14570,7 @@
   },
   {
    "sessao": "",
-   "item": 444,
+   "item": 445,
    "processo": "5005188-45.2024.4.03.6201",
    "recurso": "",
    "partes": "CELIO DE OLIVEIRA FURTADO x UNIÃO FEDERAL",
@@ -14570,7 +14601,7 @@
   },
   {
    "sessao": "",
-   "item": 445,
+   "item": 446,
    "processo": "5005206-58.2022.4.03.6000",
    "recurso": "",
    "partes": "APARECIDA RODRIGUES x UNIAO FEDERAL - FAZENDA NACIONAL",
@@ -14601,7 +14632,7 @@
   },
   {
    "sessao": "",
-   "item": 446,
+   "item": 447,
    "processo": "5005222-17.2019.4.03.6000",
    "recurso": "",
    "partes": "ROGERIO ROSA DE OLIVEIRA - ME x UNIAO FEDERAL - FAZENDA NACIONAL",
@@ -14632,7 +14663,7 @@
   },
   {
    "sessao": "",
-   "item": 447,
+   "item": 448,
    "processo": "5005254-67.2025.4.03.0000",
    "recurso": "",
    "partes": "OSVALDO FIRMINO DE SOUZA x INSTITUTO BRASILEIRO DO MEIO AMBIENTE E DOS RECURSOS NATURAIS RENOVAVEIS",
@@ -14667,7 +14698,7 @@
   },
   {
    "sessao": "",
-   "item": 448,
+   "item": 449,
    "processo": "5005369-38.2022.4.03.6000",
    "recurso": "",
    "partes": "UNIMED CAMPO GRANDE MS COOPERATIVA DE TRABALHO MEDICO x ANS AGENCIA NACIONAL DE SAUDE SUPLEMENTAR",
@@ -14698,7 +14729,7 @@
   },
   {
    "sessao": "",
-   "item": 449,
+   "item": 450,
    "processo": "5005377-31.2026.4.03.0000",
    "recurso": "",
    "partes": "UNIÃO FEDERAL x SINDICATO DOS SERVIDORES PUBLICOS FEDERAIS ESTADO DE MS",
@@ -14729,7 +14760,7 @@
   },
   {
    "sessao": "",
-   "item": 450,
+   "item": 451,
    "processo": "5005381-81.2024.4.03.6000",
    "recurso": "",
    "partes": "ALBERTO NANTES CORREA x UNIÃO FEDERAL",
@@ -14760,7 +14791,7 @@
   },
   {
    "sessao": "",
-   "item": 451,
+   "item": 452,
    "processo": "5005416-41.2024.4.03.6000",
    "recurso": "",
    "partes": "FUNDAÇÃO UNIVERSIDADE FEDERAL DE MATO GROSSO DO SUL x ROGERIO PALES QUARESMA",
@@ -14791,7 +14822,7 @@
   },
   {
    "sessao": "",
-   "item": 452,
+   "item": 453,
    "processo": "5005417-94.2022.4.03.6000",
    "recurso": "",
    "partes": "RUBENS VIEIRA BORGES JUNIOR x CAIXA ECONÔMICA FEDERAL",
@@ -14822,7 +14853,7 @@
   },
   {
    "sessao": "",
-   "item": 453,
+   "item": 454,
    "processo": "5005536-55.2022.4.03.6000",
    "recurso": "",
    "partes": "KELEN RIBEIRO x UNIÃO FEDERAL",
@@ -14853,7 +14884,7 @@
   },
   {
    "sessao": "",
-   "item": 454,
+   "item": 455,
    "processo": "5005562-19.2023.4.03.6000",
    "recurso": "",
    "partes": "SINDICATO DOS POLICIAIS FEDERAIS EM MATO GROSSO DO SUL x UNIÃO FEDERAL",
@@ -14884,7 +14915,7 @@
   },
   {
    "sessao": "",
-   "item": 455,
+   "item": 456,
    "processo": "5005577-22.2022.4.03.6000",
    "recurso": "",
    "partes": "DELEGADO DA DELEGACIA DA RECEITA FEDERAL DE CAMPO GRANDE x MARIA TEREZA JUNQUEIRA DE CARVALHO FILHA",
@@ -14915,7 +14946,7 @@
   },
   {
    "sessao": "",
-   "item": 456,
+   "item": 457,
    "processo": "5005578-41.2021.4.03.6000",
    "recurso": "",
    "partes": "CHARLES DANIEL OLIVEIRA FLORENCIANO x UNIÃO FEDERAL",
@@ -14946,7 +14977,7 @@
   },
   {
    "sessao": "",
-   "item": 457,
+   "item": 458,
    "processo": "5005632-70.2022.4.03.6000",
    "recurso": "",
    "partes": "UNIÃO FEDERAL x HEITOR CORREA RIBEIRO",
@@ -14977,7 +15008,7 @@
   },
   {
    "sessao": "",
-   "item": 458,
+   "item": 459,
    "processo": "5005677-45.2020.4.03.6000",
    "recurso": "",
    "partes": "UNIÃO FEDERAL x DENISE BALDANCA CALDAS MOREIRA",
@@ -15008,7 +15039,7 @@
   },
   {
    "sessao": "",
-   "item": 459,
+   "item": 460,
    "processo": "5005763-40.2025.4.03.6000",
    "recurso": "",
    "partes": "HOTEL E TURISMO POUSADA DO BOSQUE LTDA x DELEGADO DA RECEITA FEDERAL DO BRASIL EM CAMPO GRANDE",
@@ -15039,7 +15070,7 @@
   },
   {
    "sessao": "",
-   "item": 460,
+   "item": 461,
    "processo": "5005913-94.2020.4.03.6000",
    "recurso": "",
    "partes": "AGENCIA NACIONAL DO PETROLEO, GAS NATURAL E BIOCOMBUSTIVEIS x AUTO POSTO FENNER LTDA",
@@ -15070,7 +15101,7 @@
   },
   {
    "sessao": "",
-   "item": 461,
+   "item": 462,
    "processo": "5005959-54.2018.4.03.6000",
    "recurso": "",
    "partes": "MARCELO MARTINI DA FONSECA x UNIÃO FEDERAL",
@@ -15101,7 +15132,7 @@
   },
   {
    "sessao": "",
-   "item": 462,
+   "item": 463,
    "processo": "5005993-82.2025.4.03.6000",
    "recurso": "",
    "partes": "UNIAO FEDERAL - FAZENDA NACIONAL x ASSOCIACAO DOS ANGLICANOS SOLIDARIOS DE CAMPO GRANDE",
@@ -15132,7 +15163,7 @@
   },
   {
    "sessao": "",
-   "item": 463,
+   "item": 464,
    "processo": "5006100-29.2025.4.03.6000",
    "recurso": "",
    "partes": "RAQUEL DE ARAUJO x UNIAO FEDERAL - FAZENDA NACIONAL",
@@ -15163,7 +15194,7 @@
   },
   {
    "sessao": "",
-   "item": 464,
+   "item": 465,
    "processo": "5006101-19.2022.4.03.6000",
    "recurso": "",
    "partes": "MATHEUS PINHEIRO DA SILVA TEIXEIRA x UNIÃO FEDERAL",
@@ -15194,7 +15225,7 @@
   },
   {
    "sessao": "",
-   "item": 465,
+   "item": 466,
    "processo": "5006128-65.2023.4.03.6000",
    "recurso": "",
    "partes": "OSWALDO PEREIRA DE BARROS NETO x DELEGADO DA DELEGACIA DA RECEITA FEDERAL DE CAMPO GRANDE",
@@ -15225,7 +15256,7 @@
   },
   {
    "sessao": "",
-   "item": 466,
+   "item": 467,
    "processo": "5006136-47.2020.4.03.6000",
    "recurso": "",
    "partes": "ROGERIO MIRANDA DE OLIVEIRA x UNIÃO FEDERAL",
@@ -15256,7 +15287,7 @@
   },
   {
    "sessao": "",
-   "item": 467,
+   "item": 468,
    "processo": "5006148-32.2018.4.03.6000",
    "recurso": "",
    "partes": "JEAN GUSTAVO CUELLAR SILVA x UNIÃO FEDERAL",
@@ -15287,7 +15318,7 @@
   },
   {
    "sessao": "",
-   "item": 468,
+   "item": 469,
    "processo": "5006187-24.2021.4.03.6000",
    "recurso": "",
    "partes": "FUNDAÇÃO UNIVERSIDADE FEDERAL DE MATO GROSSO DO SUL x SANDRA MARA PORCINGULA DE SOUZA",
@@ -15318,7 +15349,7 @@
   },
   {
    "sessao": "",
-   "item": 469,
+   "item": 470,
    "processo": "5006189-52.2025.4.03.6000",
    "recurso": "",
    "partes": "TETI A TETI CONSULTORIA LTDA x CONSELHO REGIONAL DE ADMINISTRACAO DO MATO GROSSO DO SUL",
@@ -15349,7 +15380,7 @@
   },
   {
    "sessao": "",
-   "item": 470,
+   "item": 471,
    "processo": "5006190-37.2025.4.03.6000",
    "recurso": "",
    "partes": "ANA CLAUDIA PERNOMIAN MARTINS DA SILVA x UNIÃO FEDERAL",
@@ -15380,7 +15411,7 @@
   },
   {
    "sessao": "",
-   "item": 471,
+   "item": 472,
    "processo": "5006208-92.2024.4.03.6000",
    "recurso": "",
    "partes": "BANCO CENTRAL DO BRASIL x ALOISIO ALVES CAMELO",
@@ -15411,7 +15442,7 @@
   },
   {
    "sessao": "",
-   "item": 472,
+   "item": 473,
    "processo": "5006216-35.2025.4.03.6000",
    "recurso": "",
    "partes": "ROSANGELA DA FONSECA SANDIM x CAIXA ECONÔMICA FEDERAL",
@@ -15442,7 +15473,7 @@
   },
   {
    "sessao": "",
-   "item": 473,
+   "item": 474,
    "processo": "5006285-72.2022.4.03.6000",
    "recurso": "",
    "partes": "UNIÃO FEDERAL x REGINA QUINTANA ZERIAL",
@@ -15473,7 +15504,7 @@
   },
   {
    "sessao": "",
-   "item": 474,
+   "item": 475,
    "processo": "5006322-31.2024.4.03.6000",
    "recurso": "",
    "partes": "BANCO CENTRAL DO BRASIL x ANA LUCIA ANTUNES",
@@ -15504,7 +15535,7 @@
   },
   {
    "sessao": "",
-   "item": 475,
+   "item": 476,
    "processo": "5006329-57.2023.4.03.6000",
    "recurso": "",
    "partes": "SERTAO COMERCIAL DE EQUIPAMENTOS LTDA x DELEGADO DA DELEGACIA DA RECEITA FEDERAL EM CAMPO GRANDE/MS",
@@ -15535,7 +15566,7 @@
   },
   {
    "sessao": "",
-   "item": 476,
+   "item": 477,
    "processo": "5006349-48.2023.4.03.6000",
    "recurso": "",
    "partes": "MARIA ESTELA FONSECA x UNIÃO FEDERAL",
@@ -15566,7 +15597,7 @@
   },
   {
    "sessao": "",
-   "item": 477,
+   "item": 478,
    "processo": "5006360-14.2022.4.03.6000",
    "recurso": "",
    "partes": "UNIÃO FEDERAL x EMPRESA DE SANEAMENTO DE MATO GROSSO DO SUL S.A.",
@@ -15597,7 +15628,7 @@
   },
   {
    "sessao": "",
-   "item": 478,
+   "item": 479,
    "processo": "5006395-08.2021.4.03.6000",
    "recurso": "",
    "partes": "UNIÃO FEDERAL x MAYCON DE SOUZA DOS SANTOS",
@@ -15628,7 +15659,7 @@
   },
   {
    "sessao": "",
-   "item": 479,
+   "item": 480,
    "processo": "5006402-92.2024.4.03.6000",
    "recurso": "",
    "partes": "BANCO CENTRAL DO BRASIL x HEITOR INVERNIZZI",
@@ -15659,7 +15690,7 @@
   },
   {
    "sessao": "",
-   "item": 480,
+   "item": 481,
    "processo": "5006452-89.2022.4.03.6000",
    "recurso": "",
    "partes": "COSAMA ENGENHARIA LTDA x FUNDAÇÃO UNIVERSIDADE FEDERAL DE MATO GROSSO DO SUL",
@@ -15690,7 +15721,7 @@
   },
   {
    "sessao": "",
-   "item": 481,
+   "item": 482,
    "processo": "5006516-31.2024.4.03.6000",
    "recurso": "",
    "partes": "BANCO CENTRAL DO BRASIL x MIRANICE DO VALE RIBEIRO",
@@ -15721,7 +15752,7 @@
   },
   {
    "sessao": "",
-   "item": 482,
+   "item": 483,
    "processo": "5006632-08.2022.4.03.6000",
    "recurso": "",
    "partes": "UNIÃO FEDERAL x BIOMARIN BRASIL FARMACEUTICA LTDA",
@@ -15752,7 +15783,7 @@
   },
   {
    "sessao": "",
-   "item": 483,
+   "item": 484,
    "processo": "5006646-26.2021.4.03.6000",
    "recurso": "",
    "partes": "LUIZ ALMERINDO CAVALLI x UNIAO FEDERAL - FAZENDA NACIONAL",
@@ -15766,37 +15797,6 @@
    "modelo": "",
    "variacoes": [],
    "observacao": "Apelação de Luiz Almerindo Cavalli contra sentença (improcedência) da 4ª Vara Federal de Campo Grande em procedimento comum: Ante o exposto, JULGO IMPROCEDENTES, com fulcro no art. 487, inciso I, do Código de Processo Civil, nos termos da fundamentação.A parte sucumbente será responsável pelos honorários de sucumbência, que determino em 10% sobre o valor da condenação, conforme o art. 85, §§ 2º e 3º, inciso I, do Código de Processo Civil. Caso haja isenção de pagamento concedida, esta seguirá a condição de suspensão de cobrança estabelecid",
-   "peculiaridades": "",
-   "peculiaridades_relator": "",
-   "orientacao": "",
-   "equipe": {
-    "minuta": "",
-    "correcao": "",
-    "situacao": "A minutar"
-   },
-   "pecas": [],
-   "mpf": "",
-   "triagem": {},
-   "ajustes": [],
-   "pendencias": [],
-   "minuta": false
-  },
-  {
-   "sessao": "",
-   "item": 484,
-   "processo": "5006647-06.2024.4.03.6000",
-   "recurso": "",
-   "partes": "FLAVIO COSTA DA ROSA x BANCO CENTRAL DO BRASIL",
-   "exequente": "",
-   "executado": "",
-   "assunto": "Índice de 28,86% Lei 8.622/1993 e 8.627/1993",
-   "assunto_detalhado": "",
-   "grupo": null,
-   "tipo_caso": "28,86% · cumprimento individual da ACP 0005019-15.1997.4.03.6000 · extinção · apelação do exequente.",
-   "resultado": "",
-   "modelo": "",
-   "variacoes": [],
-   "observacao": "",
    "peculiaridades": "",
    "peculiaridades_relator": "",
    "orientacao": "",
@@ -16032,6 +16032,37 @@
   {
    "sessao": "",
    "item": 492,
+   "processo": "5006781-04.2022.4.03.6000",
+   "recurso": "",
+   "partes": "",
+   "exequente": "",
+   "executado": "",
+   "assunto": "",
+   "assunto_detalhado": "",
+   "grupo": null,
+   "tipo_caso": "Previdenciário · auxílio-doença desde 2014 e conversão em aposentadoria por invalidez · coisa julgada de ação anterior e termo inicial · apelação do INSS.",
+   "resultado": "",
+   "modelo": "",
+   "variacoes": [],
+   "observacao": "",
+   "peculiaridades": "",
+   "peculiaridades_relator": "",
+   "orientacao": "",
+   "equipe": {
+    "minuta": "",
+    "correcao": "",
+    "situacao": "A minutar"
+   },
+   "pecas": [],
+   "mpf": "",
+   "triagem": {},
+   "ajustes": [],
+   "pendencias": [],
+   "minuta": false
+  },
+  {
+   "sessao": "",
+   "item": 493,
    "processo": "5006785-07.2023.4.03.6000",
    "recurso": "",
    "partes": "RENATO DE ANDRADE CARDOSO x CAIXA ECONÔMICA FEDERAL",
@@ -16062,7 +16093,7 @@
   },
   {
    "sessao": "",
-   "item": 493,
+   "item": 494,
    "processo": "5006799-59.2021.4.03.6000",
    "recurso": "",
    "partes": "UNIMED CAMPO GRANDE MS COOPERATIVA DE TRABALHO MEDICO x ANS AGENCIA NACIONAL DE SAUDE SUPLEMENTAR",
@@ -16093,7 +16124,7 @@
   },
   {
    "sessao": "",
-   "item": 494,
+   "item": 495,
    "processo": "5006807-31.2024.4.03.6000",
    "recurso": "",
    "partes": "BANCO CENTRAL DO BRASIL x CARLOS EDUARDO REGINATO SE",
@@ -16124,7 +16155,7 @@
   },
   {
    "sessao": "",
-   "item": 495,
+   "item": 496,
    "processo": "5006830-40.2025.4.03.6000",
    "recurso": "",
    "partes": "ELIANE APARECIDA DA SILVA ROSA x CAIXA ECONÔMICA FEDERAL",
@@ -16155,7 +16186,7 @@
   },
   {
    "sessao": "",
-   "item": 496,
+   "item": 497,
    "processo": "5006859-61.2023.4.03.6000",
    "recurso": "",
    "partes": "PREGOEIROS DO COMANDO DA 9ª REGIÃO MILITAR DO EXÉRCITO x BRILHAR SERVICOS TERCEIRIZADOS LTDA",
@@ -16186,7 +16217,7 @@
   },
   {
    "sessao": "",
-   "item": 497,
+   "item": 498,
    "processo": "5006871-80.2020.4.03.6000",
    "recurso": "",
    "partes": "FERNANDO AUGUSTO ESCOBAR TRINDADE VIEIRA x UNIÃO FEDERAL",
@@ -16217,7 +16248,7 @@
   },
   {
    "sessao": "",
-   "item": 498,
+   "item": 499,
    "processo": "5006887-92.2024.4.03.6000",
    "recurso": "",
    "partes": "BANCO CENTRAL DO BRASIL x SEVERINA SILVIA MARIA OLIVEIRA FERREIRA",
@@ -16248,7 +16279,7 @@
   },
   {
    "sessao": "",
-   "item": 499,
+   "item": 500,
    "processo": "5006916-79.2023.4.03.6000",
    "recurso": "",
    "partes": "CLOVIS JOSE POLETTO x CAIXA ECONÔMICA FEDERAL",
@@ -16279,7 +16310,7 @@
   },
   {
    "sessao": "",
-   "item": 500,
+   "item": 501,
    "processo": "5006956-27.2024.4.03.6000",
    "recurso": "",
    "partes": "BANCO CENTRAL DO BRASIL x JUSSARA GORDIN CORREA",
@@ -16310,7 +16341,7 @@
   },
   {
    "sessao": "",
-   "item": 501,
+   "item": 502,
    "processo": "5006960-64.2024.4.03.6000",
    "recurso": "",
    "partes": "KATLIN SILVIA DUARTE x CRISTIANO MIRANDA CUPERTINO - REITOR DA UNIVERSIDADE ANHAGUERA/UNIDERP",
@@ -16341,7 +16372,7 @@
   },
   {
    "sessao": "",
-   "item": 502,
+   "item": 503,
    "processo": "5007004-25.2020.4.03.6000",
    "recurso": "",
    "partes": "NIVALDO SILVA FERREIRA x UNIÃO FEDERAL",
@@ -16372,7 +16403,7 @@
   },
   {
    "sessao": "",
-   "item": 503,
+   "item": 504,
    "processo": "5007037-73.2024.4.03.6000",
    "recurso": "",
    "partes": "BANCO CENTRAL DO BRASIL x TUFIC COHEN",
@@ -16403,7 +16434,7 @@
   },
   {
    "sessao": "",
-   "item": 504,
+   "item": 505,
    "processo": "5007047-25.2021.4.03.6000",
    "recurso": "",
    "partes": "KAREN OLIVEIRA DA SILVA x UNIAO FEDERAL - FAZENDA NACIONAL",
@@ -16434,7 +16465,7 @@
   },
   {
    "sessao": "",
-   "item": 505,
+   "item": 506,
    "processo": "5007047-49.2026.4.03.6000",
    "recurso": "",
    "partes": "ADILSON ROZENDO DE OLIVEIRA x Reitora da Universidade Federal de Mato Grosso do Sul",
@@ -16465,7 +16496,7 @@
   },
   {
    "sessao": "",
-   "item": 506,
+   "item": 507,
    "processo": "5007057-74.2018.4.03.6000",
    "recurso": "",
    "partes": "CONSELHO REGIONAL DE ENGENHARIA, ARQUITETURA E AGRONOMIA DE MATO GROSSO DO SUL x FRANCISCO DE ASSIS SILVA 61375853104",
@@ -16496,7 +16527,7 @@
   },
   {
    "sessao": "",
-   "item": 507,
+   "item": 508,
    "processo": "5007108-96.2025.4.03.0000",
    "recurso": "",
    "partes": "WALDYR CASTRO PEREIRA x UNIAO FEDERAL - FAZENDA NACIONAL",
@@ -16527,7 +16558,7 @@
   },
   {
    "sessao": "",
-   "item": 508,
+   "item": 509,
    "processo": "5007117-03.2025.4.03.6000",
    "recurso": "",
    "partes": "NATHALIA FERNANDA ARGUELHO PRUDENCIO DA SILVA x Sr. GERENTE EXECUTIVO DA GERÊNCIA EXECUTIVA DO INSTITUTO NACIONAL DA SEGURIDADE SOCIAL - AGÊNCIA DA 7 de setembro",
@@ -16558,7 +16589,7 @@
   },
   {
    "sessao": "",
-   "item": 509,
+   "item": 510,
    "processo": "5007131-89.2022.4.03.6000",
    "recurso": "",
    "partes": "UNIAO FEDERAL - FAZENDA NACIONAL x ZILA ALVES DE SOUSA",
@@ -16589,7 +16620,7 @@
   },
   {
    "sessao": "",
-   "item": 510,
+   "item": 511,
    "processo": "5007161-90.2023.4.03.6000",
    "recurso": "",
    "partes": "JAIRO FERNANDES MAZETTO x UNIÃO FEDERAL",
@@ -16620,7 +16651,7 @@
   },
   {
    "sessao": "",
-   "item": 511,
+   "item": 512,
    "processo": "5007236-82.2026.4.03.0000",
    "recurso": "",
    "partes": "GERRI ADRIANE DE CARVALHO x CAIXA ECONÔMICA FEDERAL",
@@ -16651,7 +16682,7 @@
   },
   {
    "sessao": "",
-   "item": 512,
+   "item": 513,
    "processo": "5007283-06.2023.4.03.6000",
    "recurso": "",
    "partes": "AGROINDUSTRIAL SAO FRANCISCO LTDA x DELEGADO DA DELEGACIA DA RECEITA FEDERAL DO BRASIL EM CAMPO GRANDE",
@@ -16682,7 +16713,7 @@
   },
   {
    "sessao": "",
-   "item": 513,
+   "item": 514,
    "processo": "5007297-19.2025.4.03.6000",
    "recurso": "",
    "partes": "PRIME CLEAN COMERCIO, LOCACAO E SERVICOS TERCEIRIZADOS LTDA x REITORA DA FUNDAÇÃO UNIVERSIDADE FEDERAL DE MATO GROSSO DO SUL - UFMS",
@@ -16713,7 +16744,7 @@
   },
   {
    "sessao": "",
-   "item": 514,
+   "item": 515,
    "processo": "5007306-83.2022.4.03.6000",
    "recurso": "",
    "partes": "AUGUSTO MACEDO DE CARVALHO x CAIXA ECONÔMICA FEDERAL",
@@ -16744,7 +16775,7 @@
   },
   {
    "sessao": "",
-   "item": 515,
+   "item": 516,
    "processo": "5007338-83.2025.4.03.6000",
    "recurso": "",
    "partes": "IGOR VINICIUS BAIS NUNES x UNIÃO FEDERAL",
@@ -16775,7 +16806,7 @@
   },
   {
    "sessao": "",
-   "item": 516,
+   "item": 517,
    "processo": "5007385-28.2023.4.03.6000",
    "recurso": "",
    "partes": "ADJALMO PEREIRA DA SILVA x UNIÃO FEDERAL",
@@ -16806,7 +16837,7 @@
   },
   {
    "sessao": "",
-   "item": 517,
+   "item": 518,
    "processo": "5007427-82.2020.4.03.6000",
    "recurso": "",
    "partes": "UNIAO FEDERAL - FAZENDA NACIONAL x FEDERACAO DOS EMPREGADOS NO COMERCIO E SERVICOS DO ESTADO DE MATO GROSSO DO SUL",
@@ -16837,7 +16868,7 @@
   },
   {
    "sessao": "",
-   "item": 518,
+   "item": 519,
    "processo": "5007442-51.2020.4.03.6000",
    "recurso": "",
    "partes": "UNIAO FEDERAL - FAZENDA NACIONAL x SINDICATO TRAB IND CARNESE DERIVADOS DE CAMPO GRANDE MS",
@@ -16868,7 +16899,7 @@
   },
   {
    "sessao": "",
-   "item": 519,
+   "item": 520,
    "processo": "5007449-14.2018.4.03.6000",
    "recurso": "",
    "partes": "ANA PAULA SQUINELO x UNIÃO FEDERAL",
@@ -16899,7 +16930,7 @@
   },
   {
    "sessao": "",
-   "item": 520,
+   "item": 521,
    "processo": "5007455-16.2021.4.03.6000",
    "recurso": "",
    "partes": "MARCONDES GOMES DE MEDEIROS ALVES x UNIÃO FEDERAL",
@@ -16930,7 +16961,7 @@
   },
   {
    "sessao": "",
-   "item": 521,
+   "item": 522,
    "processo": "5007458-97.2023.4.03.6000",
    "recurso": "",
    "partes": "UNIAO FEDERAL - FAZENDA NACIONAL x ANTONIO JAJAH NOGUEIRA",
@@ -16961,7 +16992,7 @@
   },
   {
    "sessao": "",
-   "item": 522,
+   "item": 523,
    "processo": "5007460-33.2024.4.03.6000",
    "recurso": "",
    "partes": "HELIO DE SOUZA BARROS x UNIÃO FEDERAL",
@@ -16992,7 +17023,7 @@
   },
   {
    "sessao": "",
-   "item": 523,
+   "item": 524,
    "processo": "5007473-66.2023.4.03.6000",
    "recurso": "",
    "partes": "PAF UTILIDADES E PRESENTES LTDA x DELEGADO DA RECEITA FEDERAL DO BRASIL EM CAMPO GRANDE/MS",
@@ -17023,7 +17054,7 @@
   },
   {
    "sessao": "",
-   "item": 524,
+   "item": 525,
    "processo": "5007484-32.2022.4.03.6000",
    "recurso": "",
    "partes": "DNIT-DEPARTAMENTO NACIONAL DE INFRAEST DE TRANSPORTES x MARIO ISAMU TERUYA",
@@ -17054,7 +17085,7 @@
   },
   {
    "sessao": "",
-   "item": 525,
+   "item": 526,
    "processo": "5007512-63.2023.4.03.6000",
    "recurso": "",
    "partes": "UNIÃO FEDERAL x ANDERSON CARVALHO DE OLIVEIRA",
@@ -17085,7 +17116,7 @@
   },
   {
    "sessao": "",
-   "item": 526,
+   "item": 527,
    "processo": "5007562-26.2022.4.03.6000",
    "recurso": "",
    "partes": "HELOILDO OLIVEIRA DE ALMEIDA x UNIÃO FEDERAL",
@@ -17116,7 +17147,7 @@
   },
   {
    "sessao": "",
-   "item": 527,
+   "item": 528,
    "processo": "5007571-56.2020.4.03.6000",
    "recurso": "",
    "partes": "UNIAO FEDERAL - FAZENDA NACIONAL x DEBORAH TOLEDO DE REZENDE ALMEIDA",
@@ -17147,7 +17178,7 @@
   },
   {
    "sessao": "",
-   "item": 528,
+   "item": 529,
    "processo": "5007581-95.2023.4.03.6000",
    "recurso": "",
    "partes": "RUI ANTONIO BORTOLLI x SSP DEPARTAMENTO ESTADUAL DE TRANSITO DE MS",
@@ -17178,7 +17209,7 @@
   },
   {
    "sessao": "",
-   "item": 529,
+   "item": 530,
    "processo": "5007601-86.2023.4.03.6000",
    "recurso": "",
    "partes": "UNIÃO FEDERAL x RAMONA MACIEL GOMES",
@@ -17209,7 +17240,7 @@
   },
   {
    "sessao": "",
-   "item": 530,
+   "item": 531,
    "processo": "5007735-84.2021.4.03.6000",
    "recurso": "",
    "partes": "DALE SORVETES LTDA - EPP x DELEGADO DA RECEITA FEDERAL EM CAMPO GRANDE",
@@ -17240,7 +17271,7 @@
   },
   {
    "sessao": "",
-   "item": 531,
+   "item": 532,
    "processo": "5007797-90.2022.4.03.6000",
    "recurso": "",
    "partes": "UNIÃO FEDERAL x MARCIA LOPES DE SOUZA",
@@ -17271,7 +17302,7 @@
   },
   {
    "sessao": "",
-   "item": 532,
+   "item": 533,
    "processo": "5007803-63.2023.4.03.6000",
    "recurso": "",
    "partes": "MARIA LIGIA DE ALMEIDA MARTINS x UNIÃO FEDERAL",
@@ -17302,7 +17333,7 @@
   },
   {
    "sessao": "",
-   "item": 533,
+   "item": 534,
    "processo": "5007849-52.2023.4.03.6000",
    "recurso": "",
    "partes": "MARIA JOSE MARQUES DE SOUZA x UNIAO FEDERAL - FAZENDA NACIONAL",
@@ -17333,7 +17364,7 @@
   },
   {
    "sessao": "",
-   "item": 534,
+   "item": 535,
    "processo": "5007860-86.2020.4.03.6000",
    "recurso": "",
    "partes": "MATO GROSSO DO SUL TAXI AEREO LTDA x EMPRESA BRASILEIRA DE INFRAESTRUTURA AEROPORTUARIA - INFRAERO",
@@ -17347,37 +17378,6 @@
    "modelo": "",
    "variacoes": [],
    "observacao": "Apelação de Mato Grosso do Sul Táxi Aéreo Ltda. contra sentença (improcedência) da 4ª Vara Federal de Campo Grande em embargos à execução fiscal: Diante do exposto, julgo improcedentes os embargos, condenando a embargante a pagar honorários aos advogados da INFRAERO, no percentual de 10% sobre o valor atualizado da causa. Sem custas. P.R.I. Junte-se cópia desta sentença nos autos principais (50067753620184036000).Se interposto recurso, intime-se a parte contrária para apresentar contrarrazões. Em seguida, remetam-se os autos ao Egrégio TRF da 3ª Região. Não ha",
-   "peculiaridades": "",
-   "peculiaridades_relator": "",
-   "orientacao": "",
-   "equipe": {
-    "minuta": "",
-    "correcao": "",
-    "situacao": "A minutar"
-   },
-   "pecas": [],
-   "mpf": "",
-   "triagem": {},
-   "ajustes": [],
-   "pendencias": [],
-   "minuta": false
-  },
-  {
-   "sessao": "",
-   "item": 535,
-   "processo": "5008008-29.2022.4.03.6000",
-   "recurso": "",
-   "partes": "UNIÃO FEDERAL x MARINA FARO BURALI",
-   "exequente": "",
-   "executado": "",
-   "assunto": "Registrado na ANVISA",
-   "assunto_detalhado": "Saúde — vosoritida (Voxzogo) para acondroplasia; não incorporação pela Conitec",
-   "grupo": "R18",
-   "tipo_caso": "Apelação da União e remessa necessária em ação de obrigação de fazer · fornecimento de VOXZOGO (vosoritida) para acondroplasia · autora menor · tutela antecipada com sequestro e multa · pedido julgado procedente (30/06/2026)",
-   "resultado": "Ato a proferir: apelação da União (ID 389815539) e remessa necessária da sentença ID 389815530; contrarrazões (ID 389815549); MPF pelo desprovimento (ID 393056398) ‖ Proposta pelos precedentes: Voto conforme os Temas 6 e 1.234/STF, considerada a decisão de não incorporação da Conitec, a perícia e a situação das epífises [VALIDAR] [VALIDAR: Razões da União (PDF sem texto); Perícia e situação das epífises]",
-   "modelo": "",
-   "variacoes": [],
-   "observacao": "Apelação da União e remessa necessária da sentença que condenou a União a fornecer vosoritida a criança com acondroplasia. A sentença é posterior à deliberação de não incorporação da Conitec (18/06/2026); o MPF opinou pelo desprovimento.",
    "peculiaridades": "",
    "peculiaridades_relator": "",
    "orientacao": "",
@@ -21353,7 +21353,7 @@
   {
    "sessao": "",
    "item": 661,
-   "processo": "5006781-04.2022.4.03.6000",
+   "processo": "5467865-30.2026.4.03.9999",
    "recurso": "",
    "partes": "",
    "exequente": "",
@@ -21361,7 +21361,7 @@
    "assunto": "",
    "assunto_detalhado": "",
    "grupo": null,
-   "tipo_caso": "Previdenciário · auxílio-doença desde 2014 e conversão em aposentadoria por invalidez · coisa julgada de ação anterior e termo inicial · apelação do INSS.",
+   "tipo_caso": "Previdenciário · aposentadoria por idade rural (competência delegada, 1ª Vara de Camapuã, processo 0801545-73.2025.8.12.0006) · segurado especial × produtor rural · improcedência · apelação do autor.",
    "resultado": "",
    "modelo": "",
    "variacoes": [],
@@ -21384,7 +21384,7 @@
   {
    "sessao": "",
    "item": 662,
-   "processo": "5467865-30.2026.4.03.9999",
+   "processo": "5468064-52.2026.4.03.9999",
    "recurso": "",
    "partes": "",
    "exequente": "",
@@ -21392,7 +21392,7 @@
    "assunto": "",
    "assunto_detalhado": "",
    "grupo": null,
-   "tipo_caso": "Previdenciário · aposentadoria por idade rural (competência delegada, 1ª Vara de Camapuã, processo 0801545-73.2025.8.12.0006) · segurado especial × produtor rural · improcedência · apelação do autor.",
+   "tipo_caso": "Previdenciário · aposentadoria por tempo de contribuição proporcional com tempo rural (competência delegada, 1ª Vara de São Gabriel do Oeste, processo 0800173-75.2025.8.12.0043) · apelação do INSS só sobre consectários (SELIC).",
    "resultado": "",
    "modelo": "",
    "variacoes": [],
@@ -21570,347 +21570,6 @@
   {
    "sessao": "",
    "item": 668,
-   "processo": "5482742-72.2026.4.03.9999",
-   "recurso": "",
-   "partes": "",
-   "exequente": "",
-   "executado": "",
-   "assunto": "",
-   "assunto_detalhado": "",
-   "grupo": null,
-   "tipo_caso": "Previdenciário · aposentadoria por idade rural (competência delegada, Vara Única de Coronel Sapucaia, processo 0800092-81.2025.8.12.0058) · atividade rural no período imediatamente anterior · procedência · apelação do INSS.",
-   "resultado": "",
-   "modelo": "",
-   "variacoes": [],
-   "observacao": "",
-   "peculiaridades": "",
-   "peculiaridades_relator": "",
-   "orientacao": "",
-   "equipe": {
-    "minuta": "",
-    "correcao": "",
-    "situacao": "A minutar"
-   },
-   "pecas": [],
-   "mpf": "",
-   "triagem": {},
-   "ajustes": [],
-   "pendencias": [],
-   "minuta": false
-  },
-  {
-   "sessao": "",
-   "item": 669,
-   "processo": "5483298-74.2026.4.03.9999",
-   "recurso": "",
-   "partes": "",
-   "exequente": "",
-   "executado": "",
-   "assunto": "",
-   "assunto_detalhado": "",
-   "grupo": null,
-   "tipo_caso": "Previdenciário/responsabilidade civil · danos morais por falha na implantação da aposentadoria por incapacidade permanente (competência delegada, Vara Única de Nioaque, processo 0800590-77.2024.8.12.0038) · improcedência · apelação da autora.",
-   "resultado": "",
-   "modelo": "",
-   "variacoes": [],
-   "observacao": "",
-   "peculiaridades": "",
-   "peculiaridades_relator": "",
-   "orientacao": "",
-   "equipe": {
-    "minuta": "",
-    "correcao": "",
-    "situacao": "A minutar"
-   },
-   "pecas": [],
-   "mpf": "",
-   "triagem": {},
-   "ajustes": [],
-   "pendencias": [],
-   "minuta": false
-  },
-  {
-   "sessao": "",
-   "item": 670,
-   "processo": "5483400-96.2026.4.03.9999",
-   "recurso": "",
-   "partes": "",
-   "exequente": "",
-   "executado": "",
-   "assunto": "",
-   "assunto_detalhado": "",
-   "grupo": null,
-   "tipo_caso": "Previdenciário · auxílio-doença e aposentadoria por invalidez (competência delegada, 2ª Vara de Aparecida do Taboado, processo 0801853-55.2025.8.12.0024) · laudo sem incapacidade · improcedência · apelação do autor.",
-   "resultado": "",
-   "modelo": "",
-   "variacoes": [],
-   "observacao": "",
-   "peculiaridades": "",
-   "peculiaridades_relator": "",
-   "orientacao": "",
-   "equipe": {
-    "minuta": "",
-    "correcao": "",
-    "situacao": "A minutar"
-   },
-   "pecas": [],
-   "mpf": "",
-   "triagem": {},
-   "ajustes": [],
-   "pendencias": [],
-   "minuta": false
-  },
-  {
-   "sessao": "",
-   "item": 671,
-   "processo": "5483922-26.2026.4.03.9999",
-   "recurso": "",
-   "partes": "",
-   "exequente": "",
-   "executado": "",
-   "assunto": "",
-   "assunto_detalhado": "",
-   "grupo": null,
-   "tipo_caso": "Previdenciário · auxílio-doença × aposentadoria por incapacidade permanente (competência delegada, 1ª Vara de Ribas do Rio Pardo, processo 0802224-07.2021.8.12.0041) · procedência parcial na prática · apelação da autora.",
-   "resultado": "",
-   "modelo": "",
-   "variacoes": [],
-   "observacao": "",
-   "peculiaridades": "",
-   "peculiaridades_relator": "",
-   "orientacao": "",
-   "equipe": {
-    "minuta": "",
-    "correcao": "",
-    "situacao": "A minutar"
-   },
-   "pecas": [],
-   "mpf": "",
-   "triagem": {},
-   "ajustes": [],
-   "pendencias": [],
-   "minuta": false
-  },
-  {
-   "sessao": "",
-   "item": 672,
-   "processo": "5488955-94.2026.4.03.9999",
-   "recurso": "",
-   "partes": "",
-   "exequente": "",
-   "executado": "",
-   "assunto": "",
-   "assunto_detalhado": "",
-   "grupo": null,
-   "tipo_caso": "Previdenciário · tempo especial (ruído) e aposentadoria por tempo de contribuição (competência delegada, Vara Única de Batayporã, processo 0800966-43.2017.8.12.0027) · procedência · apelação do INSS.",
-   "resultado": "",
-   "modelo": "",
-   "variacoes": [],
-   "observacao": "",
-   "peculiaridades": "",
-   "peculiaridades_relator": "",
-   "orientacao": "",
-   "equipe": {
-    "minuta": "",
-    "correcao": "",
-    "situacao": "A minutar"
-   },
-   "pecas": [],
-   "mpf": "",
-   "triagem": {},
-   "ajustes": [],
-   "pendencias": [],
-   "minuta": false
-  },
-  {
-   "sessao": "",
-   "item": 673,
-   "processo": "5489053-79.2026.4.03.9999",
-   "recurso": "",
-   "partes": "",
-   "exequente": "",
-   "executado": "",
-   "assunto": "",
-   "assunto_detalhado": "",
-   "grupo": null,
-   "tipo_caso": "Assistencial · BPC à pessoa com deficiência (competência delegada, 1ª Vara Cível de Nova Andradina, processo 0805436-06.2024.8.12.0017) · improcedência por ausência de deficiência · apelação do autor.",
-   "resultado": "",
-   "modelo": "",
-   "variacoes": [],
-   "observacao": "",
-   "peculiaridades": "",
-   "peculiaridades_relator": "",
-   "orientacao": "",
-   "equipe": {
-    "minuta": "",
-    "correcao": "",
-    "situacao": "A minutar"
-   },
-   "pecas": [],
-   "mpf": "",
-   "triagem": {},
-   "ajustes": [],
-   "pendencias": [],
-   "minuta": false
-  },
-  {
-   "sessao": "",
-   "item": 674,
-   "processo": "5490742-61.2026.4.03.9999",
-   "recurso": "",
-   "partes": "",
-   "exequente": "",
-   "executado": "",
-   "assunto": "",
-   "assunto_detalhado": "",
-   "grupo": null,
-   "tipo_caso": "Previdenciário · aposentadoria por idade rural de empregado rural (operador de máquinas) (competência delegada, 2ª Vara de Chapadão do Sul, eproc 5000127-88.2026.8.12.0046) · procedência · apelação do INSS.",
-   "resultado": "",
-   "modelo": "",
-   "variacoes": [],
-   "observacao": "",
-   "peculiaridades": "",
-   "peculiaridades_relator": "",
-   "orientacao": "",
-   "equipe": {
-    "minuta": "",
-    "correcao": "",
-    "situacao": "A minutar"
-   },
-   "pecas": [],
-   "mpf": "",
-   "triagem": {},
-   "ajustes": [],
-   "pendencias": [],
-   "minuta": false
-  },
-  {
-   "sessao": "",
-   "item": 675,
-   "processo": "5491837-29.2026.4.03.9999",
-   "recurso": "",
-   "partes": "",
-   "exequente": "",
-   "executado": "",
-   "assunto": "",
-   "assunto_detalhado": "",
-   "grupo": null,
-   "tipo_caso": "Previdenciário · aposentadoria por idade rural (competência delegada, 1ª Vara de Chapadão do Sul, eproc 5000131-28.2026.8.12.0046) · segurado especial e vínculos rurais · procedência · apelação do INSS.",
-   "resultado": "",
-   "modelo": "",
-   "variacoes": [],
-   "observacao": "",
-   "peculiaridades": "",
-   "peculiaridades_relator": "",
-   "orientacao": "",
-   "equipe": {
-    "minuta": "",
-    "correcao": "",
-    "situacao": "A minutar"
-   },
-   "pecas": [],
-   "mpf": "",
-   "triagem": {},
-   "ajustes": [],
-   "pendencias": [],
-   "minuta": false
-  },
-  {
-   "sessao": "",
-   "item": 676,
-   "processo": "5492027-89.2026.4.03.9999",
-   "recurso": "",
-   "partes": "",
-   "exequente": "",
-   "executado": "",
-   "assunto": "",
-   "assunto_detalhado": "",
-   "grupo": null,
-   "tipo_caso": "Assistencial · BPC à pessoa com deficiência (competência delegada, 1ª Vara de Maracaju, processo 0800926-90.2023.8.12.0014) · procedência desde a DER · apelação do INSS só quanto ao termo inicial.",
-   "resultado": "",
-   "modelo": "",
-   "variacoes": [],
-   "observacao": "",
-   "peculiaridades": "",
-   "peculiaridades_relator": "",
-   "orientacao": "",
-   "equipe": {
-    "minuta": "",
-    "correcao": "",
-    "situacao": "A minutar"
-   },
-   "pecas": [],
-   "mpf": "",
-   "triagem": {},
-   "ajustes": [],
-   "pendencias": [],
-   "minuta": false
-  },
-  {
-   "sessao": "",
-   "item": 677,
-   "processo": "5000619-79.2025.4.03.6002",
-   "recurso": "",
-   "partes": "",
-   "exequente": "",
-   "executado": "",
-   "assunto": "",
-   "assunto_detalhado": "",
-   "grupo": null,
-   "tipo_caso": "Previdenciário · benefício por incapacidade de trabalhador rural com neoplasia (2ª Vara Federal de Dourados) · laudo sem incapacidade · improcedência · apelação do autor.",
-   "resultado": "",
-   "modelo": "",
-   "variacoes": [],
-   "observacao": "",
-   "peculiaridades": "",
-   "peculiaridades_relator": "",
-   "orientacao": "",
-   "equipe": {
-    "minuta": "",
-    "correcao": "",
-    "situacao": "A minutar"
-   },
-   "pecas": [],
-   "mpf": "",
-   "triagem": {},
-   "ajustes": [],
-   "pendencias": [],
-   "minuta": false
-  },
-  {
-   "sessao": "",
-   "item": 678,
-   "processo": "5468064-52.2026.4.03.9999",
-   "recurso": "",
-   "partes": "",
-   "exequente": "",
-   "executado": "",
-   "assunto": "",
-   "assunto_detalhado": "",
-   "grupo": null,
-   "tipo_caso": "Previdenciário · aposentadoria por tempo de contribuição proporcional com tempo rural (competência delegada, 1ª Vara de São Gabriel do Oeste, processo 0800173-75.2025.8.12.0043) · apelação do INSS só sobre consectários (SELIC).",
-   "resultado": "",
-   "modelo": "",
-   "variacoes": [],
-   "observacao": "",
-   "peculiaridades": "",
-   "peculiaridades_relator": "",
-   "orientacao": "",
-   "equipe": {
-    "minuta": "",
-    "correcao": "",
-    "situacao": "A minutar"
-   },
-   "pecas": [],
-   "mpf": "",
-   "triagem": {},
-   "ajustes": [],
-   "pendencias": [],
-   "minuta": false
-  },
-  {
-   "sessao": "",
-   "item": 679,
    "processo": "5482454-27.2026.4.03.9999",
    "recurso": "",
    "partes": "",
@@ -21941,7 +21600,7 @@
   },
   {
    "sessao": "",
-   "item": 680,
+   "item": 669,
    "processo": "5482739-20.2026.4.03.9999",
    "recurso": "",
    "partes": "",
@@ -21972,7 +21631,255 @@
   },
   {
    "sessao": "",
-   "item": 681,
+   "item": 670,
+   "processo": "5482742-72.2026.4.03.9999",
+   "recurso": "",
+   "partes": "",
+   "exequente": "",
+   "executado": "",
+   "assunto": "",
+   "assunto_detalhado": "",
+   "grupo": null,
+   "tipo_caso": "Previdenciário · aposentadoria por idade rural (competência delegada, Vara Única de Coronel Sapucaia, processo 0800092-81.2025.8.12.0058) · atividade rural no período imediatamente anterior · procedência · apelação do INSS.",
+   "resultado": "",
+   "modelo": "",
+   "variacoes": [],
+   "observacao": "",
+   "peculiaridades": "",
+   "peculiaridades_relator": "",
+   "orientacao": "",
+   "equipe": {
+    "minuta": "",
+    "correcao": "",
+    "situacao": "A minutar"
+   },
+   "pecas": [],
+   "mpf": "",
+   "triagem": {},
+   "ajustes": [],
+   "pendencias": [],
+   "minuta": false
+  },
+  {
+   "sessao": "",
+   "item": 671,
+   "processo": "5483298-74.2026.4.03.9999",
+   "recurso": "",
+   "partes": "",
+   "exequente": "",
+   "executado": "",
+   "assunto": "",
+   "assunto_detalhado": "",
+   "grupo": null,
+   "tipo_caso": "Previdenciário/responsabilidade civil · danos morais por falha na implantação da aposentadoria por incapacidade permanente (competência delegada, Vara Única de Nioaque, processo 0800590-77.2024.8.12.0038) · improcedência · apelação da autora.",
+   "resultado": "",
+   "modelo": "",
+   "variacoes": [],
+   "observacao": "",
+   "peculiaridades": "",
+   "peculiaridades_relator": "",
+   "orientacao": "",
+   "equipe": {
+    "minuta": "",
+    "correcao": "",
+    "situacao": "A minutar"
+   },
+   "pecas": [],
+   "mpf": "",
+   "triagem": {},
+   "ajustes": [],
+   "pendencias": [],
+   "minuta": false
+  },
+  {
+   "sessao": "",
+   "item": 672,
+   "processo": "5483400-96.2026.4.03.9999",
+   "recurso": "",
+   "partes": "",
+   "exequente": "",
+   "executado": "",
+   "assunto": "",
+   "assunto_detalhado": "",
+   "grupo": null,
+   "tipo_caso": "Previdenciário · auxílio-doença e aposentadoria por invalidez (competência delegada, 2ª Vara de Aparecida do Taboado, processo 0801853-55.2025.8.12.0024) · laudo sem incapacidade · improcedência · apelação do autor.",
+   "resultado": "",
+   "modelo": "",
+   "variacoes": [],
+   "observacao": "",
+   "peculiaridades": "",
+   "peculiaridades_relator": "",
+   "orientacao": "",
+   "equipe": {
+    "minuta": "",
+    "correcao": "",
+    "situacao": "A minutar"
+   },
+   "pecas": [],
+   "mpf": "",
+   "triagem": {},
+   "ajustes": [],
+   "pendencias": [],
+   "minuta": false
+  },
+  {
+   "sessao": "",
+   "item": 673,
+   "processo": "5483922-26.2026.4.03.9999",
+   "recurso": "",
+   "partes": "",
+   "exequente": "",
+   "executado": "",
+   "assunto": "",
+   "assunto_detalhado": "",
+   "grupo": null,
+   "tipo_caso": "Previdenciário · auxílio-doença × aposentadoria por incapacidade permanente (competência delegada, 1ª Vara de Ribas do Rio Pardo, processo 0802224-07.2021.8.12.0041) · procedência parcial na prática · apelação da autora.",
+   "resultado": "",
+   "modelo": "",
+   "variacoes": [],
+   "observacao": "",
+   "peculiaridades": "",
+   "peculiaridades_relator": "",
+   "orientacao": "",
+   "equipe": {
+    "minuta": "",
+    "correcao": "",
+    "situacao": "A minutar"
+   },
+   "pecas": [],
+   "mpf": "",
+   "triagem": {},
+   "ajustes": [],
+   "pendencias": [],
+   "minuta": false
+  },
+  {
+   "sessao": "",
+   "item": 674,
+   "processo": "5488955-94.2026.4.03.9999",
+   "recurso": "",
+   "partes": "",
+   "exequente": "",
+   "executado": "",
+   "assunto": "",
+   "assunto_detalhado": "",
+   "grupo": null,
+   "tipo_caso": "Previdenciário · tempo especial (ruído) e aposentadoria por tempo de contribuição (competência delegada, Vara Única de Batayporã, processo 0800966-43.2017.8.12.0027) · procedência · apelação do INSS.",
+   "resultado": "",
+   "modelo": "",
+   "variacoes": [],
+   "observacao": "",
+   "peculiaridades": "",
+   "peculiaridades_relator": "",
+   "orientacao": "",
+   "equipe": {
+    "minuta": "",
+    "correcao": "",
+    "situacao": "A minutar"
+   },
+   "pecas": [],
+   "mpf": "",
+   "triagem": {},
+   "ajustes": [],
+   "pendencias": [],
+   "minuta": false
+  },
+  {
+   "sessao": "",
+   "item": 675,
+   "processo": "5489053-79.2026.4.03.9999",
+   "recurso": "",
+   "partes": "",
+   "exequente": "",
+   "executado": "",
+   "assunto": "",
+   "assunto_detalhado": "",
+   "grupo": null,
+   "tipo_caso": "Assistencial · BPC à pessoa com deficiência (competência delegada, 1ª Vara Cível de Nova Andradina, processo 0805436-06.2024.8.12.0017) · improcedência por ausência de deficiência · apelação do autor.",
+   "resultado": "",
+   "modelo": "",
+   "variacoes": [],
+   "observacao": "",
+   "peculiaridades": "",
+   "peculiaridades_relator": "",
+   "orientacao": "",
+   "equipe": {
+    "minuta": "",
+    "correcao": "",
+    "situacao": "A minutar"
+   },
+   "pecas": [],
+   "mpf": "",
+   "triagem": {},
+   "ajustes": [],
+   "pendencias": [],
+   "minuta": false
+  },
+  {
+   "sessao": "",
+   "item": 676,
+   "processo": "5490742-61.2026.4.03.9999",
+   "recurso": "",
+   "partes": "",
+   "exequente": "",
+   "executado": "",
+   "assunto": "",
+   "assunto_detalhado": "",
+   "grupo": null,
+   "tipo_caso": "Previdenciário · aposentadoria por idade rural de empregado rural (operador de máquinas) (competência delegada, 2ª Vara de Chapadão do Sul, eproc 5000127-88.2026.8.12.0046) · procedência · apelação do INSS.",
+   "resultado": "",
+   "modelo": "",
+   "variacoes": [],
+   "observacao": "",
+   "peculiaridades": "",
+   "peculiaridades_relator": "",
+   "orientacao": "",
+   "equipe": {
+    "minuta": "",
+    "correcao": "",
+    "situacao": "A minutar"
+   },
+   "pecas": [],
+   "mpf": "",
+   "triagem": {},
+   "ajustes": [],
+   "pendencias": [],
+   "minuta": false
+  },
+  {
+   "sessao": "",
+   "item": 677,
+   "processo": "5491837-29.2026.4.03.9999",
+   "recurso": "",
+   "partes": "",
+   "exequente": "",
+   "executado": "",
+   "assunto": "",
+   "assunto_detalhado": "",
+   "grupo": null,
+   "tipo_caso": "Previdenciário · aposentadoria por idade rural (competência delegada, 1ª Vara de Chapadão do Sul, eproc 5000131-28.2026.8.12.0046) · segurado especial e vínculos rurais · procedência · apelação do INSS.",
+   "resultado": "",
+   "modelo": "",
+   "variacoes": [],
+   "observacao": "",
+   "peculiaridades": "",
+   "peculiaridades_relator": "",
+   "orientacao": "",
+   "equipe": {
+    "minuta": "",
+    "correcao": "",
+    "situacao": "A minutar"
+   },
+   "pecas": [],
+   "mpf": "",
+   "triagem": {},
+   "ajustes": [],
+   "pendencias": [],
+   "minuta": false
+  },
+  {
+   "sessao": "",
+   "item": 678,
    "processo": "5491850-28.2026.4.03.9999",
    "recurso": "",
    "partes": "",
@@ -21982,6 +21889,37 @@
    "assunto_detalhado": "",
    "grupo": null,
    "tipo_caso": "Previdenciário · aposentadoria por idade rural (competência delegada, 1ª Vara de Chapadão do Sul, eproc 5000136-50.2026.8.12.0046) · repropositura após ação anterior · procedência · apelação do INSS.",
+   "resultado": "",
+   "modelo": "",
+   "variacoes": [],
+   "observacao": "",
+   "peculiaridades": "",
+   "peculiaridades_relator": "",
+   "orientacao": "",
+   "equipe": {
+    "minuta": "",
+    "correcao": "",
+    "situacao": "A minutar"
+   },
+   "pecas": [],
+   "mpf": "",
+   "triagem": {},
+   "ajustes": [],
+   "pendencias": [],
+   "minuta": false
+  },
+  {
+   "sessao": "",
+   "item": 679,
+   "processo": "5492027-89.2026.4.03.9999",
+   "recurso": "",
+   "partes": "",
+   "exequente": "",
+   "executado": "",
+   "assunto": "",
+   "assunto_detalhado": "",
+   "grupo": null,
+   "tipo_caso": "Assistencial · BPC à pessoa com deficiência (competência delegada, 1ª Vara de Maracaju, processo 0800926-90.2023.8.12.0014) · procedência desde a DER · apelação do INSS só quanto ao termo inicial.",
    "resultado": "",
    "modelo": "",
    "variacoes": [],
@@ -29268,6 +29206,68 @@
    "modelo": "",
    "variacoes": [],
    "observacao": "Os Pareceres SEI 268/2023 e 1506/2024 da PGFN estão juntados (IDs 366681336 e 366681337), o que sustenta o artigo 496, § 4º, IV, do CPC; conferir se a apelação é dissociada.",
+   "peculiaridades": "",
+   "peculiaridades_relator": "",
+   "orientacao": "",
+   "equipe": {
+    "minuta": "",
+    "correcao": "",
+    "situacao": "A minutar"
+   },
+   "pecas": [],
+   "mpf": "",
+   "triagem": {},
+   "ajustes": [],
+   "pendencias": [],
+   "minuta": false
+  },
+  {
+   "sessao": "",
+   "item": 484,
+   "processo": "5006647-06.2024.4.03.6000",
+   "recurso": "",
+   "partes": "FLAVIO COSTA DA ROSA x BANCO CENTRAL DO BRASIL",
+   "exequente": "",
+   "executado": "",
+   "assunto": "Índice de 28,86% Lei 8.622/1993 e 8.627/1993",
+   "assunto_detalhado": "",
+   "grupo": null,
+   "tipo_caso": "28,86% · cumprimento individual da ACP 0005019-15.1997.4.03.6000 · extinção · apelação do exequente.",
+   "resultado": "",
+   "modelo": "",
+   "variacoes": [],
+   "observacao": "",
+   "peculiaridades": "",
+   "peculiaridades_relator": "",
+   "orientacao": "",
+   "equipe": {
+    "minuta": "",
+    "correcao": "",
+    "situacao": "A minutar"
+   },
+   "pecas": [],
+   "mpf": "",
+   "triagem": {},
+   "ajustes": [],
+   "pendencias": [],
+   "minuta": false
+  },
+  {
+   "sessao": "",
+   "item": 535,
+   "processo": "5008008-29.2022.4.03.6000",
+   "recurso": "",
+   "partes": "UNIÃO FEDERAL x MARINA FARO BURALI",
+   "exequente": "",
+   "executado": "",
+   "assunto": "Registrado na ANVISA",
+   "assunto_detalhado": "Saúde — vosoritida (Voxzogo) para acondroplasia; não incorporação pela Conitec",
+   "grupo": "R18",
+   "tipo_caso": "Apelação da União e remessa necessária em ação de obrigação de fazer · fornecimento de VOXZOGO (vosoritida) para acondroplasia · autora menor · tutela antecipada com sequestro e multa · pedido julgado procedente (30/06/2026)",
+   "resultado": "Ato a proferir: apelação da União (ID 389815539) e remessa necessária da sentença ID 389815530; contrarrazões (ID 389815549); MPF pelo desprovimento (ID 393056398) ‖ Proposta pelos precedentes: Voto conforme os Temas 6 e 1.234/STF, considerada a decisão de não incorporação da Conitec, a perícia e a situação das epífises [VALIDAR] [VALIDAR: Razões da União (PDF sem texto); Perícia e situação das epífises]",
+   "modelo": "",
+   "variacoes": [],
+   "observacao": "Apelação da União e remessa necessária da sentença que condenou a União a fornecer vosoritida a criança com acondroplasia. A sentença é posterior à deliberação de não incorporação da Conitec (18/06/2026); o MPF opinou pelo desprovimento.",
    "peculiaridades": "",
    "peculiaridades_relator": "",
    "orientacao": "",

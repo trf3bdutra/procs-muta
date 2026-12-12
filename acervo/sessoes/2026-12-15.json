@@ -3,7 +3,7 @@
  "versao": 1,
  "nome": "15/12/2026",
  "date": "2026-12-15",
- "atualizadoEm": "2026-12-12T03:10:42.182Z",
+ "atualizadoEm": "2026-12-12T03:17:50.615Z",
  "itens": [
   {
    "cnj": "5007018-67.2024.4.03.6000",
@@ -663,7 +663,7 @@
    "ctl": {
     "cartao": {
      "tipoJ": "Apelação",
-     "obsGeral": "",
+     "obsGeral": "Sentença homologou a desistência e condenou em honorários; apelação contra a verba; BACEN apelado.",
      "pendencias": [
       {
        "desc": "[VALIDAR] data da intimação do BACEN para impugnar",
