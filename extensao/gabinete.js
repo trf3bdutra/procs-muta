@@ -615,8 +615,21 @@ function snIncluir() {
   if (tp0 === 'nt') { var it = $('sn-tx'), vt = it ? S(it.value).replace(/\s*\n+\s*/g, ' ') : ''; if (!vt) return; var LN = notasL(); LN.push(agoraBr() + ' · ' + (ses.estado().usuario || 'equipe') + ' · ' + vt); marcar('origem.Observações', LN.join('\n')); G.snTp = 'nt'; agendar(500); render(); return; }
   if (/^so:/.test(tp0)) { marcar('pauta.Sustentação oral', tp0.slice(3)); G.snTp = 'pd'; var ix0 = $('sn-tx'); if (ix0) ix0.value = ''; agendar(500); render(); return; }
   var i = $('sn-tx'), t = ($('sn-tp') || {}).value || 'pd', v = i ? S(i.value) : ''; if (!v) return;
-  var u = ses.estado().usuario || '', d = new Date(), L = snLinhas(t);
-  L.push(v.replace(/\s*\n+\s*/g, ' ') + ' · ' + (u || 'equipe') + ' · ' + agoraBr()); G.snTp = t; G.snAb = false; snGravar(t, L);
+  /* 0.86.11 (pedido do gestor): intercorrência pré-sessão (pedido de adiamento ou de retirada) vai à Deliberação do
+     Desembargador como intercorrência levantada pela equipe; pós-sessão é, em regra, chamado (que também pode vir antes),
+     e registrar o chamado abre a diligência. A linha fica nas Intercorrências, com o tipo no começo. */
+  var sub = ''; if (/^ic:/.test(t)) { sub = t.slice(3); t = 'ic'; }
+  var u = ses.estado().usuario || '', d = new Date(), L = snLinhas(t), txt = v.replace(/\s*\n+\s*/g, ' ');
+  var PRE = { ad: 'Pedido de adiamento', rt: 'Pedido de retirada', ti: 'Chamado ao TI' };
+  L.push((PRE[sub] ? PRE[sub] + ': ' : '') + txt + ' · ' + (u || 'equipe') + ' · ' + agoraBr()); G.snTp = sub ? 'ic:' + sub : t; G.snAb = false; G.snMsg = ''; snGravar(t, L);
+  if (sub) snDiligencia(sub, txt, u);
+}
+function snDiligencia(sub, txt, u) {
+  if (!ses.api) return;
+  var item = S(V('pauta', 'Item (Pauta de Julgamento)')), sessao = S(V('pauta', 'Sessão original')), ped = sub === 'ad' || sub === 'rt';
+  var corpo = ped ? { title: ((sub === 'rt' ? 'Pedido de retirada · ' : 'Pedido de adiamento · ') + G.cnj + (item ? ' · item ' + item : '') + ' · ' + txt).slice(0, 200), razao: txt.slice(0, 90), description: 'Intercorrência pré-sessão levantada por ' + (u || 'equipe') + ': ' + txt, assignee: '', urgency: 'Alta', numero: G.cnj, sessao: sessao, stage: 'todo' }
+    : { title: ('Chamado ao TI · ' + G.cnj + (item ? ' · item ' + item : '')).slice(0, 200), description: 'Intercorrência registrada por ' + (u || 'equipe') + ': ' + txt, assignee: u || '', urgency: 'Alta', numero: G.cnj, sessao: sessao, stage: 'todo' };
+  ses.api('/api/pendencias', { method: 'POST', body: JSON.stringify(corpo) }).then(function () { G.snMsg = ped ? 'Pedido enviado à Deliberação do Desembargador.' : 'Diligência do chamado aberta.'; render(); }, function (e) { G.snMsg = 'A intercorrência ficou registrada, mas ' + (ped ? 'o pedido' : 'a diligência') + ' não gravou: ' + (e && e.message || e); render(); });
 }
 /* notas sobre o caso: log em origem.Observações ("DD/MM/AAAA HH:MM · autor · texto"), a nova no fim */
 function notasL() { return S(V('origem', 'Observações')).split(/\n+/).map(S).filter(Boolean); }
@@ -2128,10 +2141,10 @@ function hpSinal(num,faixa){if(faixa)return hpSinalFaixa();var NOM={ic:['Interco
   if(!corpo)corpo='<p class="hp-vz">'+(R.length?'Nada em aberto.':'Nenhuma sinalização.')+'</p>';
   if(R.length)corpo+='<details class="hp-sn-r"><summary>Resolvidas ('+R.length+')</summary>'+R.join('')+'</details>';
   return '<section class="hp-sec hp-sinal"><h3><em>'+num+'</em>Sinalizações'+pil+'<span class="hp-sn-hb"><select id="sn-tp" aria-label="Tipo da sinalização">'+SN.map(function(q){return '<option value="'+q[0]+'"'+((G.snTp||'pd')===q[0]?' selected':'')+'>'+q[1]+'</option>';}).join('')+'<optgroup label="Solicitação">'+Object.keys(SOR).map(function(k){return '<option value="so:'+esc(k)+'"'+(G.snTp==='so:'+k?' selected':'')+'>'+esc(SOR[k])+'</option>';}).join('')+'</optgroup></select><button type="button" class="hp-sn-add" data-sn-inc title="Incluir a sinalização descrita abaixo" aria-label="Incluir a sinalização">+</button></span></h3>'+
-    corpo+'<textarea id="sn-tx" class="hp-sn-n" rows="1" placeholder="Nova sinalização: descreva e tecle Enter (o tipo fica no alto)"></textarea><small class="hp-h">Intercorrência retém a liberação e abre diligência; pendência é o que falta sanar; aviso é só para ciência.</small></section>';}
+    corpo+'<textarea id="sn-tx" class="hp-sn-n" rows="1" placeholder="Nova sinalização: descreva e tecle Enter (o tipo fica no alto)"></textarea><small class="hp-h">Intercorrência: pré-sessão (pedido de adiamento ou de retirada) vai à Deliberação do Desembargador; pós-sessão, em regra chamado, abre diligência; pendência é o que falta sanar; aviso é só para ciência.</small></section>';}
 /* 0.84.3 · sinalizações no Acompanhamento do cartão, como no quadro do /cmt: grupos com contador em quadro; cada uma com caixa
    de resolvida, etiqueta do tipo (o tipo da intercorrência quando o texto começa por ele), texto, rodapé e ×; resolvidas recolhidas */
-var HP_ICT=/^(Retirado de pauta|Adiado|Chamado ao TI)\s*[:·—-]\s*/i;
+var HP_ICT=/^(Retirado de pauta|Adiado|Chamado ao TI|Pedido de adiamento|Pedido de retirada)\s*[:·—-]\s*/i;
 function hpSinalFaixa(){var NOM={ic:['Intercorrência','Intercorrências'],pd:['Pendência','Pendências'],av:['Aviso','Avisos']},GR={ic:[],pd:[],av:[]},R=[];
   SN.forEach(function(q){snLinhas(q[0]).forEach(function(l,i){var ok=/^✓\s*/.test(l),tx=l.replace(/^✓\s*/,''),mx=snMeta(tx),corpo=mx.corpo,tp=NOM[q[0]][0],mt=q[0]==='ic'&&HP_ICT.exec(corpo);
     if(mt){tp=mt[1];corpo=corpo.slice(mt[0].length);}
@@ -2143,12 +2156,14 @@ function hpSinalFaixa(){var NOM={ic:['Intercorrência','Intercorrências'],pd:['
   /* 0.85.7 (pedido do gestor): as resolvidas aparecem pelo ícone ao lado do título do Acompanhamento */
   if(R.length&&G.hpSnRes)lista+='<p class="hp-sg-sec"><span>Resolvidas</span><i>'+R.length+'</i></p>'+R.join('');
   var SOR={Presencial:'Sustentação oral presencial','Videoconferência':'Sustentação oral por videoconferência','Preferência':'Preferência'};
-  var nova='<div class="hp-sg-nova"><select id="sn-tp" aria-label="Tipo da sinalização">'+SN.map(function(q){return '<option value="'+q[0]+'"'+((G.snTp||'pd')===q[0]?' selected':'')+'>'+q[1]+'</option>';}).join('')+'<option value="nt"'+(G.snTp==='nt'?' selected':'')+'>Anotação</option>'+'<optgroup label="Solicitação">'+Object.keys(SOR).map(function(k){return '<option value="so:'+esc(k)+'"'+(G.snTp==='so:'+k?' selected':'')+'>'+esc(SOR[k])+'</option>';}).join('')+'</optgroup></select>'+
+  var nova='<div class="hp-sg-nova"><select id="sn-tp" aria-label="Tipo da sinalização">'+SN.filter(function(q){return q[0]!=='ic';}).map(function(q){return '<option value="'+q[0]+'"'+((G.snTp||'pd')===q[0]?' selected':'')+'>'+q[1]+'</option>';}).join('')+
+    '<optgroup label="Intercorrência">'+[['ic:ad','Pré-sessão · pedido de adiamento'],['ic:rt','Pré-sessão · pedido de retirada'],['ic:ti','Pós-sessão · chamado'],['ic','Outra intercorrência']].map(function(o){return '<option value="'+o[0]+'"'+(G.snTp===o[0]?' selected':'')+'>'+o[1]+'</option>';}).join('')+'</optgroup>'+'<option value="nt"'+(G.snTp==='nt'?' selected':'')+'>Anotação</option>'+'<optgroup label="Solicitação">'+Object.keys(SOR).map(function(k){return '<option value="so:'+esc(k)+'"'+(G.snTp==='so:'+k?' selected':'')+'>'+esc(SOR[k])+'</option>';}).join('')+'</optgroup></select>'+
     '<textarea id="sn-tx" rows="1" placeholder="Descreva a nova sinalização (Enter inclui)"></textarea><button type="button" class="hp-sn-add" data-sn-inc title="Incluir a sinalização" aria-label="Incluir a sinalização">+</button></div>'+
     (S(V('pauta','Sustentação oral'))?'<button type="button" class="lnk hp-sg-sox" data-hp-so-x>Retirar o pedido de sustentação ou preferência</button>':'')+
     '';
   /* 0.85.8: o criador fica no alto (aberto pelo + do título) e a explicação vai no título do seletor */
-  return '<div class="hp-sgs">'+(G.hpSnNovo?nova.replace('<select id="sn-tp"','<select id="sn-tp" title="Intercorrência retém a liberação e abre diligência; pendência é o que falta sanar; aviso é só para ciência; anotação é registro livre."'):(S(V('pauta','Sustentação oral'))?'<button type="button" class="lnk hp-sg-sox" data-hp-so-x>Retirar o pedido de sustentação ou preferência</button>':''))+lista+'</div>';}
+  if(G.snMsg)nova+='<p class="hp-sg-msg" role="status">'+esc(G.snMsg)+'</p>';
+  return '<div class="hp-sgs">'+(G.hpSnNovo?nova.replace('<select id="sn-tp"','<select id="sn-tp" title="Intercorrência: pré-sessão (pedido de adiamento ou de retirada) vai à Deliberação do Desembargador; pós-sessão, em regra chamado, abre diligência; pendência é o que falta sanar; aviso é só para ciência; anotação é registro livre."'):(S(V('pauta','Sustentação oral'))?'<button type="button" class="lnk hp-sg-sox" data-hp-so-x>Retirar o pedido de sustentação ou preferência</button>':''))+lista+'</div>';}
 /* Monitoramento: urgência, meta, sobrestamento e caso sensível (os controles da ficha), mais o sigilo */
 function hpMonit(num){var x=controlesProcesso(true)||'',n=(x.match(/class="ct-i [a-z]+ on/g)||[]).length,sg=window.MutaSigilo&&window.MutaSigilo.html?window.MutaSigilo.html():'';
   x=x.replace(/<h4 class="pm-mer-h">[\s\S]*?<\/h4>/,'');
@@ -2261,11 +2276,20 @@ function hpPreAcao(b){if(!hpPreOk())return false;var L=snLinhas('pd'),map=tramit
 function hpSesFut(){if(G.hpSes||G.hpSesLendo||!ses||!ses.api)return G.hpSes||[];G.hpSesLendo=true;
   ses.api('/api/sessoes').then(function(j){var h=hojeIso();G.hpSes=((j&&j.sessoes)||[]).map(function(x){return x.date;}).filter(function(d){return d&&d>=h;}).sort();},function(){G.hpSes=[];}).then(function(){G.hpSesLendo=false;if(G.aba)render();});
   return [];}
+/* 0.86.12 (pedido do gestor): inclusão em mesa junto, como alternativa à seleção prévia; as duas somem quando o processo
+   entra em pauta oficial. A mesa grava a solicitação em origem.Solicitações manuais (a mesma do "?" das Etapas e do
+   Monitoramento › Pauta); a seleção prévia, os campos da Seleção prévia do Ex Officio. */
+function hpMesas(){var L=[];try{L=JSON.parse(S(V('origem','Solicitações manuais'))||'[]');}catch(e){}return Array.isArray(L)?L:[];}
+function hpMesaAb(){return hpMesas().filter(function(x){return x&&x.tipo==='Inclusão em mesa'&&!/Cancelad|Atendid|Recusad|Indeferid/i.test(S(x.estado));}).pop()||null;}
 function hpSel(){var fl=pautaAtualFluxo();if(fl&&fl.estado==='oficial')return '';
   var on=S(V('triagem','Seleção Prévia'))==='SELECIONADO PREVIAMENTE',alvo=S(V('pauta','Nova sessão de destino')),L=hpSesFut().slice();if(alvo&&L.indexOf(alvo)<0)L.push(alvo);L.sort();
-  var ro=!!(window.MUTA_WEB&&window.MUTA_WEB.leitura)?' disabled':'';
-  return '<div class="hp-f hp-sel"><label class="gf"><span class="gl">Seleção prévia</span><select data-fk="triagem.Seleção Prévia" aria-label="Seleção prévia"'+ro+'><option value="">Não selecionado</option><option value="SELECIONADO PREVIAMENTE"'+(on?' selected':'')+'>Selecionado previamente</option></select></label>'+
-    (on?'<label class="gf"><span class="gl">Sessão pretendida</span><select data-fk="pauta.Nova sessão de destino" aria-label="Sessão pretendida"'+ro+'><option value="">Banco de reserva</option>'+L.map(function(d){return '<option value="'+esc(d)+'"'+(d===alvo?' selected':'')+'>'+esc(brD(d))+'</option>';}).join('')+'</select></label>':'')+'</div>';}
+  var ro=!!(window.MUTA_WEB&&window.MUTA_WEB.leitura)?' disabled':'',ms=hpMesaAb(),modo=ms?'mesa':on?'sel':G.hpPv||'';
+  var ses=function(at,val){return '<select '+at+ro+'><option value="">'+(at.indexOf('data-fk')>=0?'Banco de reserva':'próxima sessão')+'</option>'+L.map(function(d){return '<option value="'+esc(d)+'"'+(d===val?' selected':'')+'>'+esc(brD(d))+'</option>';}).join('')+'</select>';};
+  var h='<div class="hp-f hp-sel"><label class="gf"><span class="gl">Caminho para a pauta</span><select data-hp-pv aria-label="Seleção prévia ou inclusão em mesa"'+ro+(ms?' disabled title="Há solicitação de inclusão em mesa pendente"':'')+'><option value="">—</option><option value="sel"'+(modo==='sel'?' selected':'')+'>Seleção prévia</option><option value="mesa"'+(modo==='mesa'?' selected':'')+'>Inclusão em mesa</option></select></label>';
+  if(modo==='sel')h+='<label class="gf"><span class="gl">Sessão pretendida</span>'+ses('data-fk="pauta.Nova sessão de destino" aria-label="Sessão pretendida"',alvo)+'</label>';
+  if(modo==='mesa'&&ms)h+='<div class="gf hp-mesa-ok"><span class="gl">Inclusão em mesa</span><p>solicitada'+(ms.data?' em '+esc(brD(ms.data).slice(0,5)):'')+(ms.sessaoPretendida?' · sessão de '+esc(brD(ms.sessaoPretendida).slice(0,5)):'')+' · '+esc(S(ms.estado)||'Pendente').toLowerCase()+(ro?'':' <button type="button" class="lnk" data-hp-mesa-x="'+esc(ms.id||'')+'">cancelar</button>')+'</p>'+(ms.justificativa?'<small>'+esc(ms.justificativa)+'</small>':'')+'</div>';
+  if(modo==='mesa'&&!ms)h+='<label class="gf"><span class="gl">Sessão pretendida</span>'+ses('data-hp-mesa-ses aria-label="Sessão pretendida para a mesa"','')+'</label><div class="gf hp-mesa-f"><span class="gl">Por que levar em mesa</span><div class="hp-mesa-n"><input type="text" data-hp-mesa-tx placeholder="ex.: urgência, liminar"'+ro+'><button type="button" class="btn solid sm" data-hp-mesa-add'+ro+'>Solicitar</button></div>'+(G.hpMesaMsg?'<small>'+esc(G.hpMesaMsg)+'</small>':'')+'</div>';
+  return h+'</div>';}
 function hpProv(){var v=S(V('origem','Próxima ação'));if(!campoModelo('origem','Próxima ação'))return '';
   /* 0.86.1 (pedido do gestor): menu no lugar dos botões; "outra" fica no campo de texto */
   var tem=HP_PROV.some(function(g){return g[1].indexOf(v)>=0;});
@@ -2712,6 +2736,9 @@ caixa.addEventListener('change', function (e) {
   if (t.closest('.hero-acomp') || /^(triagem\.(Urgência|Padrão - Espécie)|producao\.Destino|controles\.Sensível - (In|Ex)cluído)$/.test(t.dataset.fk) || G.aba === 'Processo') render();
 });
 caixa.addEventListener('toggle', function (e) { var c = e.target.classList; if (!c) return; if (c.contains('pm-sn')) { SN_AB = e.target.open; return; } if (c.contains('sq-card')) { SQ_AB = e.target.open; return; } if (c.contains('pm-mer')) { if (G.merAb !== e.target.open) { G.merAb = e.target.open; render(); } return; } if (c.contains('pm-aut')) { if (G.autAb !== e.target.open) { G.autAb = e.target.open; render(); } return; } if (c.contains('au-it') && window.MutaAutos) { window.MutaAutos.abrirTexto(e.target.dataset.auIt, e.target.open); return; } if (c.contains('au-auto-d') && window.MutaAutos) window.MutaAutos.estado().autoAb = e.target.open; if (c.contains('pc-s')) { G.pecAb = G.pecAb || {}; G.pecAb[e.target.dataset.grupo] = e.target.open; } }, true);
+caixa.addEventListener('change', function (e) { var t = e.target; if (!t || !t.matches || !t.matches('[data-hp-pv]')) return; var v = t.value; G.hpPv = v; G.hpMesaMsg = '';
+  if (v === 'sel') marcar('triagem.Seleção Prévia', 'SELECIONADO PREVIAMENTE'); else if (S(V('triagem', 'Seleção Prévia'))) { marcar('triagem.Seleção Prévia', ''); marcar('pauta.Nova sessão de destino', ''); }
+  agendar(400); render(); });
 caixa.addEventListener('keydown', function (e) {
   if (e.key === 'Enter' && e.target.matches && e.target.matches('[data-pre-nova],[data-pre-fund]')) { e.preventDefault(); var bt = caixa.querySelector(e.target.matches('[data-pre-nova]') ? '[data-pre-padd]' : '[data-pre-aadd]'); if (bt) hpPreAcao(bt); return; }
   if (e.target.dataset && e.target.dataset.qsI != null && e.key === 'Enter') { e.preventDefault(); hpQsGrava(); G.hpQsNova = true; render(); var qn = caixa.querySelectorAll('.hp-qsl [data-qs-i]'); if (qn.length) qn[qn.length - 1].focus(); return; }
@@ -2752,6 +2779,10 @@ caixa.addEventListener('click', function (e) {
   if (b.dataset.pron != null) { var x = PRON[Number(b.dataset.pron)]; if (x) { marcar('producao.Destino', x[1]); marcar('producao.Mono - Tipo de ato', x[2]); G.dest = null; agendar(400); render(); } return; }
   if ((b.dataset.preRes != null || b.hasAttribute('data-pre-padd') || b.hasAttribute('data-pre-aadd') || b.dataset.preFeito || b.dataset.preX) && hpPreAcao(b)) return;
   if (b.dataset.hpDock) { var kd = b.dataset.hpDock; G.hpDock = hpDockAb() === kd ? '' : kd; try { localStorage.setItem('hero-pront-dock', G.hpDock); } catch (x) {} render(); return; }
+  if (b.hasAttribute('data-hp-mesa-add')) { var mt = caixa.querySelector('[data-hp-mesa-tx]'), mtx = mt ? S(mt.value) : '', msv = (caixa.querySelector('[data-hp-mesa-ses]') || {}).value || ''; if (!mtx) { G.hpMesaMsg = 'Escreva por que levar em mesa.'; render(); return; }
+    var ML = hpMesas(), mu = ses.estado().usuario || ''; ML.push({ id: Date.now().toString(36) + '-' + Math.random().toString(36).slice(2, 8), tipo: 'Inclusão em mesa', solicitante: mu, descricao: mtx, justificativa: mtx, data: hojeIso(), sessaoPretendida: msv, autor: mu, estado: 'Pendente', criadoEm: new Date().toISOString() });
+    if (S(V('triagem', 'Seleção Prévia'))) marcar('triagem.Seleção Prévia', ''); marcar('origem.Solicitações manuais', JSON.stringify(ML)); G.hpMesaMsg = ''; G.hpPv = ''; agendar(400); render(); return; }
+  if (b.dataset.hpMesaX != null) { var MX = hpMesas(); MX.forEach(function (x) { if (x && x.tipo === 'Inclusão em mesa' && (x.id || '') === b.dataset.hpMesaX) { x.estado = 'Cancelada'; x.canceladaEm = new Date().toISOString(); } }); marcar('origem.Solicitações manuais', JSON.stringify(MX)); G.hpPv = ''; agendar(400); render(); return; }
   if (b.hasAttribute('data-qs-add')) { hpQsGrava(); G.hpQsNova = true; render(); var qi = caixa.querySelectorAll('.hp-qsl [data-qs-i]'); if (qi.length) qi[qi.length - 1].focus(); return; }
   if (b.dataset.qsX != null) { var qx = caixa.querySelector('.hp-qsl [data-qs-i="' + b.dataset.qsX + '"]'); if (qx) qx.value = ''; hpQsGrava(); render(); return; }
   if (b.hasAttribute('data-hp-snnovo')) { G.hpSnNovo = !G.hpSnNovo; render(); var sx2 = $('sn-tx'); if (sx2 && G.hpSnNovo) sx2.focus(); return; }

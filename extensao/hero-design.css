@@ -2725,3 +2725,10 @@ html body.hero-redesign-v53 #gab .hp-sg-sec{gap:6px!important;margin:8px 0 4px!i
 html body.hero-redesign-v53 #gab .hp-sg-sec i{min-width:0!important;padding:0!important;border:0!important;line-height:inherit!important;font-weight:600;color:inherit}
 html body.hero-redesign-v53 #gab .hp-sg-sec::after{content:"";flex:1;border-top:1px solid #e3d6b8}
 html[data-tema=escuro] body.hero-redesign-v53 #gab .hp-sg-sec{color:#e6c27a!important}html[data-tema=escuro] body.hero-redesign-v53 #gab .hp-sg-sec::after{border-color:#6b5a2c}
+/* 0.86.11 · aviso do envio da intercorrência (Deliberação ou diligência do chamado) */
+#gab .hp-sg-msg{margin:4px 0 0;font:400 11px Inter,system-ui,sans-serif;color:#235a55}
+/* 0.86.12 · inclusão em mesa como alternativa à seleção prévia */
+#gab .hp-body .hp-f.hp-sel .hp-mesa-f,#gab .hp-body .hp-f.hp-sel .hp-mesa-ok{grid-column:1/-1}
+#gab .hp-mesa-n{display:flex;gap:6px}#gab .hp-mesa-n input{flex:1;min-width:0}
+#gab .hp-mesa-ok p{margin:0;font-size:12px}#gab .hp-mesa-ok small{display:block;color:#5b666a;font-size:11px;margin-top:2px}
+#gab .hp-mesa-f small{color:#a8322a;font-size:11px}

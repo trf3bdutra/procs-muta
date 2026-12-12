@@ -586,8 +586,15 @@ test('painel 0.86.5: pendências prévias e ato prévio no Encaminhamento; sele�
   try {
     const { pg } = P;
     await pg.click('#gab [data-hp="tri"]');
-    await pg.waitForSelector('#gab .hp-body[data-hp-aba="tri"] .hp-sel [data-fk="triagem.Seleção Prévia"]', { timeout: 15000 });
-    await pg.selectOption('#gab .hp-sel [data-fk="triagem.Seleção Prévia"]', 'SELECIONADO PREVIAMENTE');
+    /* 0.86.12: seleção prévia ou inclusão em mesa, num só menu */
+    await pg.waitForSelector('#gab .hp-body[data-hp-aba="tri"] .hp-sel [data-hp-pv]', { timeout: 15000 });
+    await pg.selectOption('#gab .hp-sel [data-hp-pv]', 'mesa');
+    await pg.fill('#gab .hp-sel [data-hp-mesa-tx]', 'liminar'); await pg.click('#gab .hp-sel [data-hp-mesa-add]');
+    await pg.waitForFunction(() => /Inclusão em mesa[\s\S]*liminar/.test(String(window.MutaGabinete.V('origem', 'Solicitações manuais'))), null, { timeout: 5000 });
+    await pg.waitForSelector('#gab .hp-sel .hp-mesa-ok', { timeout: 5000 });
+    await pg.click('#gab .hp-sel [data-hp-mesa-x]');
+    await pg.waitForFunction(() => /Cancelada/.test(String(window.MutaGabinete.V('origem', 'Solicitações manuais'))), null, { timeout: 5000 });
+    await pg.selectOption('#gab .hp-sel [data-hp-pv]', 'sel');
     await pg.waitForFunction(() => window.MutaGabinete.V('triagem', 'Seleção Prévia') === 'SELECIONADO PREVIAMENTE', null, { timeout: 5000 });
     await pg.waitForSelector('#gab .hp-sel [data-fk="pauta.Nova sessão de destino"]', { timeout: 5000 });
     if (process.env.HERO_FOTO) { await pg.waitForTimeout(300); await (await pg.$('#gab .hp-body > .hp-sec')).screenshot({ path: path.join(process.env.HERO_FOTO, 'tri-coleg.png') }); }
@@ -604,6 +611,17 @@ test('painel 0.86.7: faixas do pé — Conformidade | Gerador e Acompanhamento |
     await pg.waitForSelector('#gab .hp-dock #hp-aco .hp-sg.pd', { timeout: 5000 });
     assert.match(await pg.$eval('#gab .hp-dock #hp-aco .hp-sg.pd', e => e.title), /Criada por Bruno em 11\/12\/2026 09:00/);
     if (process.env.HERO_FOTO) await pg.screenshot({ path: path.join(process.env.HERO_FOTO, 'dock-aco.png') });
+    /* 0.86.11: intercorrência pré-sessão vai à Deliberação (pedido no quadro); pós-sessão (chamado) abre diligência */
+    await pg.click('#gab [data-hp-snnovo]');
+    const rq = pg.waitForRequest(r => r.url().includes('/api/pendencias') && r.method() === 'POST' && /Pedido de adiamento · /.test(r.postData() || ''), { timeout: 5000 });
+    await pg.selectOption('#gab #sn-tp', 'ic:ad'); await pg.fill('#gab #sn-tx', 'aguardar o parecer do MPF'); await pg.press('#gab #sn-tx', 'Enter');
+    const corpo = JSON.parse((await rq).postData()); assert.match(corpo.description, /Intercorrência pré-sessão levantada por/); assert.equal(corpo.razao, 'aguardar o parecer do MPF');
+    await pg.waitForFunction(() => /^Pedido de adiamento: aguardar o parecer do MPF · /.test(String(window.MutaGabinete.V('triagem', 'Intercorrências'))), null, { timeout: 5000 });
+    const rq2 = pg.waitForRequest(r => r.url().includes('/api/pendencias') && r.method() === 'POST' && /Chamado ao TI · /.test(r.postData() || ''), { timeout: 5000 });
+    await pg.selectOption('#gab #sn-tp', 'ic:ti'); await pg.fill('#gab #sn-tx', 'nº 4821 · editor não abre'); await pg.press('#gab #sn-tx', 'Enter');
+    await rq2;
+    await pg.waitForSelector('#gab .hp-dock .hp-sg.ic', { timeout: 5000 });
+    if (process.env.HERO_FOTO) await (await pg.$('#gab .hp-dock')).screenshot({ path: path.join(process.env.HERO_FOTO, 'dock-ic.png') });
     await dock(pg, 'nt');
     await pg.waitForSelector('#gab .hp-dock .hp-qs', { timeout: 5000 });
     assert.ok(await pg.$('#gab .hp-dock .hp-sg.nt'));
