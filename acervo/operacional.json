@@ -6,7 +6,7 @@
   "arquivo": "acervo/fonte.json",
   "chave": "processo"
  },
- "atualizado_em": "2026-12-12T05:35:12.337Z",
+ "atualizado_em": "2026-12-12T05:40:06.891Z",
  "registros": [
   {
    "processo": "0000025-84.2010.4.03.6000",
@@ -81004,7 +81004,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-12T05:31:04.900Z",
+    "atualizado_em": "2026-12-12T05:40:06.891Z",
     "Origem - Juízo": "Procedimento comum 5008008-29.2022.4.03.6000 (2ª Vara Federal de Campo Grande)",
     "Sentença - Data": "30/06/2026",
     "Recursos": [
@@ -81188,7 +81188,7 @@
    "producao": {
     "Destino": "Sessão",
     "SERVIDOR": "",
-    "MINUTADO": "2026-12-12",
+    "MINUTADO": "",
     "Refinado": "",
     "CORRETOR": "",
     "CORRIGIDO": "",
