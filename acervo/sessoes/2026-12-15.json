@@ -3,7 +3,7 @@
  "versao": 1,
  "nome": "15/12/2026",
  "date": "2026-12-15",
- "atualizadoEm": "2026-12-12T11:45:28.406Z",
+ "atualizadoEm": "2026-12-12T11:45:36.193Z",
  "itens": [
   {
    "cnj": "5007018-67.2024.4.03.6000",
@@ -1735,7 +1735,7 @@
    "resultado": "",
    "dataMinuta": "2026-12-04",
    "dataCorrecao": "2026-12-11",
-   "dataLiberacao": "",
+   "dataLiberacao": "2026-12-12",
    "obs": "",
    "ctl": {
     "resJulg": "Proposta: [VALIDAR paradigma] apelação da União contra o restabelecimento da pensão por morte de militar desde a cessação; conferir o fundamento da cessação (filha, Lei 3.765/1960; TCU?) [VALIDAR: contrarrazões ID 380568451 com texto ilegível; consectários: EC 113/2021 (Tema 810/STF)]",
@@ -1757,8 +1757,8 @@
       }
      ]
     },
-    "editadoPor": "Bruno",
-    "editadoEm": "2026-12-11T23:45:03.980Z",
+    "editadoPor": "Bruno · painel CMT",
+    "editadoEm": "2026-12-12T11:45:36.193Z",
     "lote": {
      "id": "1512-1s",
      "item": 35,
