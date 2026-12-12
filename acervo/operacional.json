@@ -6,7 +6,7 @@
   "arquivo": "acervo/fonte.json",
   "chave": "processo"
  },
- "atualizado_em": "2026-12-12T10:53:59.882Z",
+ "atualizado_em": "2026-12-12T10:54:58.000Z",
  "registros": [
   {
    "processo": "0000011-75.2025.4.03.6000",
@@ -435748,7 +435748,11 @@
   {
    "processo": "0001006-60.2017.4.03.6003",
    "origem": {
-    "atualizado_em": "2026-12-12T10:53:59.882Z"
+    "atualizado_em": "2026-12-12T10:53:59.882Z",
+    "Autos - Inteiro teor": "Completo",
+    "Autos - Peças essenciais sem texto": "",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "19"
    },
    "triagem": {},
    "producao": {},
@@ -435770,7 +435774,11 @@
   {
    "processo": "0001088-94.2017.4.03.6002",
    "origem": {
-    "atualizado_em": "2026-12-12T10:53:59.882Z"
+    "atualizado_em": "2026-12-12T10:53:59.882Z",
+    "Autos - Inteiro teor": "Completo",
+    "Autos - Peças essenciais sem texto": "",
+    "Autos - Extraído em": "2026-11-26",
+    "Autos - Total": "46"
    },
    "triagem": {},
    "producao": {},
@@ -435865,7 +435873,11 @@
   {
    "processo": "0001751-10.2012.4.03.6005",
    "origem": {
-    "atualizado_em": "2026-12-12T10:53:59.882Z"
+    "atualizado_em": "2026-12-12T10:53:59.882Z",
+    "Autos - Inteiro teor": "Completo",
+    "Autos - Peças essenciais sem texto": "",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "27"
    },
    "triagem": {},
    "producao": {},
@@ -435887,7 +435899,11 @@
   {
    "processo": "0003232-75.2016.4.03.6002",
    "origem": {
-    "atualizado_em": "2026-12-12T10:53:59.882Z"
+    "atualizado_em": "2026-12-12T10:53:59.882Z",
+    "Autos - Inteiro teor": "Completo",
+    "Autos - Peças essenciais sem texto": "",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "19"
    },
    "triagem": {},
    "producao": {},
@@ -435926,7 +435942,11 @@
   {
    "processo": "0004189-82.2016.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T10:53:59.882Z"
+    "atualizado_em": "2026-12-12T10:53:59.882Z",
+    "Autos - Inteiro teor": "Completo",
+    "Autos - Peças essenciais sem texto": "",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "20"
    },
    "triagem": {},
    "producao": {},
@@ -435948,7 +435968,11 @@
   {
    "processo": "0004423-79.2007.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T10:53:59.882Z"
+    "atualizado_em": "2026-12-12T10:53:59.882Z",
+    "Autos - Inteiro teor": "Peça essencial sem texto",
+    "Autos - Peças essenciais sem texto": "345672424 (Procuração/substabelecimento com reserva de poderes)",
+    "Autos - Extraído em": "2026-11-26",
+    "Autos - Total": "79"
    },
    "triagem": {},
    "producao": {},
@@ -435992,7 +436016,11 @@
   {
    "processo": "0007645-03.2018.4.03.9999",
    "origem": {
-    "atualizado_em": "2026-12-12T10:53:59.882Z"
+    "atualizado_em": "2026-12-12T10:53:59.882Z",
+    "Autos - Inteiro teor": "Completo",
+    "Autos - Peças essenciais sem texto": "",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "20"
    },
    "triagem": {},
    "producao": {},
@@ -436014,7 +436042,11 @@
   {
    "processo": "0008052-22.2011.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T10:53:59.882Z"
+    "atualizado_em": "2026-12-12T10:53:59.882Z",
+    "Autos - Inteiro teor": "Completo",
+    "Autos - Peças essenciais sem texto": "",
+    "Autos - Extraído em": "2026-11-19",
+    "Autos - Total": "38"
    },
    "triagem": {},
    "producao": {},
@@ -436092,7 +436124,11 @@
   {
    "processo": "5000004-33.2018.4.03.6003",
    "origem": {
-    "atualizado_em": "2026-12-12T10:53:59.882Z"
+    "atualizado_em": "2026-12-12T10:53:59.882Z",
+    "Autos - Inteiro teor": "Completo",
+    "Autos - Peças essenciais sem texto": "",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "24"
    },
    "triagem": {},
    "producao": {},
@@ -436136,7 +436172,11 @@
   {
    "processo": "5000043-40.2026.4.03.6006",
    "origem": {
-    "atualizado_em": "2026-12-12T10:53:59.882Z"
+    "atualizado_em": "2026-12-12T10:53:59.882Z",
+    "Autos - Inteiro teor": "Completo",
+    "Autos - Peças essenciais sem texto": "",
+    "Autos - Extraído em": "2026-11-19",
+    "Autos - Total": "42"
    },
    "triagem": {},
    "producao": {},
@@ -436219,7 +436259,11 @@
   {
    "processo": "5000135-89.2024.4.03.6005",
    "origem": {
-    "atualizado_em": "2026-12-12T10:53:59.882Z"
+    "atualizado_em": "2026-12-12T10:53:59.882Z",
+    "Autos - Inteiro teor": "Completo",
+    "Autos - Peças essenciais sem texto": "",
+    "Autos - Extraído em": "2026-11-19",
+    "Autos - Total": "55"
    },
    "triagem": {},
    "producao": {},
@@ -436241,7 +436285,11 @@
   {
    "processo": "5000140-58.2026.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T10:53:59.882Z"
+    "atualizado_em": "2026-12-12T10:53:59.882Z",
+    "Autos - Inteiro teor": "Completo",
+    "Autos - Peças essenciais sem texto": "",
+    "Autos - Extraído em": "2026-11-19",
+    "Autos - Total": "52"
    },
    "triagem": {},
    "producao": {},
@@ -436263,7 +436311,11 @@
   {
    "processo": "5000142-80.2026.4.03.0001",
    "origem": {
-    "atualizado_em": "2026-12-12T10:53:59.882Z"
+    "atualizado_em": "2026-12-12T10:53:59.882Z",
+    "Autos - Inteiro teor": "Completo",
+    "Autos - Peças essenciais sem texto": "",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "19"
    },
    "triagem": {},
    "producao": {},
@@ -436302,7 +436354,11 @@
   {
    "processo": "5000168-26.2026.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T10:53:59.882Z"
+    "atualizado_em": "2026-12-12T10:53:59.882Z",
+    "Autos - Inteiro teor": "Completo",
+    "Autos - Peças essenciais sem texto": "",
+    "Autos - Extraído em": "2026-11-19",
+    "Autos - Total": "59"
    },
    "triagem": {},
    "producao": {},
@@ -436341,7 +436397,11 @@
   {
    "processo": "5000188-70.2024.4.03.6005",
    "origem": {
-    "atualizado_em": "2026-12-12T10:53:59.882Z"
+    "atualizado_em": "2026-12-12T10:53:59.882Z",
+    "Autos - Inteiro teor": "Completo",
+    "Autos - Peças essenciais sem texto": "",
+    "Autos - Extraído em": "2026-11-19",
+    "Autos - Total": "39"
    },
    "triagem": {},
    "producao": {},
@@ -436524,7 +436584,11 @@
   {
    "processo": "5000336-80.2026.4.03.0001",
    "origem": {
-    "atualizado_em": "2026-12-12T10:53:59.882Z"
+    "atualizado_em": "2026-12-12T10:53:59.882Z",
+    "Autos - Inteiro teor": "Completo",
+    "Autos - Peças essenciais sem texto": "",
+    "Autos - Extraído em": "2026-11-19",
+    "Autos - Total": "21"
    },
    "triagem": {},
    "producao": {},
@@ -436580,7 +436644,11 @@
   {
    "processo": "5000467-18.2017.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T10:53:59.882Z"
+    "atualizado_em": "2026-12-12T10:53:59.882Z",
+    "Autos - Inteiro teor": "Completo",
+    "Autos - Peças essenciais sem texto": "",
+    "Autos - Extraído em": "2026-11-19",
+    "Autos - Total": "143"
    },
    "triagem": {},
    "producao": {},
@@ -436763,7 +436831,11 @@
   {
    "processo": "5000791-85.2025.4.03.6207",
    "origem": {
-    "atualizado_em": "2026-12-12T10:53:59.882Z"
+    "atualizado_em": "2026-12-12T10:53:59.882Z",
+    "Autos - Inteiro teor": "Completo",
+    "Autos - Peças essenciais sem texto": "",
+    "Autos - Extraído em": "2026-11-19",
+    "Autos - Total": "97"
    },
    "triagem": {},
    "producao": {},
@@ -436819,7 +436891,11 @@
   {
    "processo": "5000868-62.2018.4.03.6006",
    "origem": {
-    "atualizado_em": "2026-12-12T10:53:59.882Z"
+    "atualizado_em": "2026-12-12T10:53:59.882Z",
+    "Autos - Inteiro teor": "Completo",
+    "Autos - Peças essenciais sem texto": "",
+    "Autos - Extraído em": "2026-11-19",
+    "Autos - Total": "83"
    },
    "triagem": {},
    "producao": {},
@@ -436858,7 +436934,11 @@
   {
    "processo": "5000919-57.2019.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T10:53:59.882Z"
+    "atualizado_em": "2026-12-12T10:53:59.882Z",
+    "Autos - Inteiro teor": "Completo",
+    "Autos - Peças essenciais sem texto": "",
+    "Autos - Extraído em": "2026-11-19",
+    "Autos - Total": "84"
    },
    "triagem": {},
    "producao": {},
@@ -436902,7 +436982,11 @@
   {
    "processo": "5001004-54.2026.4.03.0000",
    "origem": {
-    "atualizado_em": "2026-12-12T10:53:59.882Z"
+    "atualizado_em": "2026-12-12T10:53:59.882Z",
+    "Autos - Inteiro teor": "Completo",
+    "Autos - Peças essenciais sem texto": "",
+    "Autos - Extraído em": "2026-11-19",
+    "Autos - Total": "40"
    },
    "triagem": {},
    "producao": {},
@@ -437024,7 +437108,11 @@
   {
    "processo": "5001255-79.2024.4.03.6002",
    "origem": {
-    "atualizado_em": "2026-12-12T10:53:59.882Z"
+    "atualizado_em": "2026-12-12T10:53:59.882Z",
+    "Autos - Inteiro teor": "Completo",
+    "Autos - Peças essenciais sem texto": "",
+    "Autos - Extraído em": "2026-11-19",
+    "Autos - Total": "47"
    },
    "triagem": {},
    "producao": {},
@@ -437063,7 +437151,11 @@
   {
    "processo": "5001389-97.2024.4.03.6005",
    "origem": {
-    "atualizado_em": "2026-12-12T10:53:59.882Z"
+    "atualizado_em": "2026-12-12T10:53:59.882Z",
+    "Autos - Inteiro teor": "Completo",
+    "Autos - Peças essenciais sem texto": "",
+    "Autos - Extraído em": "2026-11-19",
+    "Autos - Total": "75"
    },
    "triagem": {},
    "producao": {},
@@ -437146,7 +437238,11 @@
   {
    "processo": "5001473-64.2025.4.03.6005",
    "origem": {
-    "atualizado_em": "2026-12-12T10:53:59.882Z"
+    "atualizado_em": "2026-12-12T10:53:59.882Z",
+    "Autos - Inteiro teor": "Completo",
+    "Autos - Peças essenciais sem texto": "",
+    "Autos - Extraído em": "2026-11-19",
+    "Autos - Total": "75"
    },
    "triagem": {},
    "producao": {},
@@ -437207,7 +437303,11 @@
   {
    "processo": "5001550-53.2023.4.03.6002",
    "origem": {
-    "atualizado_em": "2026-12-12T10:53:59.882Z"
+    "atualizado_em": "2026-12-12T10:53:59.882Z",
+    "Autos - Inteiro teor": "Completo",
+    "Autos - Peças essenciais sem texto": "",
+    "Autos - Extraído em": "2026-11-19",
+    "Autos - Total": "64"
    },
    "triagem": {},
    "producao": {},
@@ -437251,7 +437351,11 @@
   {
    "processo": "5001604-87.2021.4.03.6002",
    "origem": {
-    "atualizado_em": "2026-12-12T10:53:59.882Z"
+    "atualizado_em": "2026-12-12T10:53:59.882Z",
+    "Autos - Inteiro teor": "Completo",
+    "Autos - Peças essenciais sem texto": "",
+    "Autos - Extraído em": "2026-11-19",
+    "Autos - Total": "85"
    },
    "triagem": {},
    "producao": {},
@@ -437312,7 +437416,11 @@
   {
    "processo": "5001655-65.2025.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T10:53:59.882Z"
+    "atualizado_em": "2026-12-12T10:53:59.882Z",
+    "Autos - Inteiro teor": "Completo",
+    "Autos - Peças essenciais sem texto": "",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "33"
    },
    "triagem": {},
    "producao": {},
@@ -437456,7 +437564,11 @@
   {
    "processo": "5001999-40.2025.4.03.6002",
    "origem": {
-    "atualizado_em": "2026-12-12T10:53:59.882Z"
+    "atualizado_em": "2026-12-12T10:53:59.882Z",
+    "Autos - Inteiro teor": "Completo",
+    "Autos - Peças essenciais sem texto": "",
+    "Autos - Extraído em": "2026-11-19",
+    "Autos - Total": "88"
    },
    "triagem": {},
    "producao": {},
@@ -437517,7 +437629,11 @@
   {
    "processo": "5002192-32.2023.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T10:53:59.882Z"
+    "atualizado_em": "2026-12-12T10:53:59.882Z",
+    "Autos - Inteiro teor": "Completo",
+    "Autos - Peças essenciais sem texto": "",
+    "Autos - Extraído em": "2026-11-19",
+    "Autos - Total": "54"
    },
    "triagem": {},
    "producao": {},
@@ -437561,7 +437677,11 @@
   {
    "processo": "5002294-20.2024.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T10:53:59.882Z"
+    "atualizado_em": "2026-12-12T10:53:59.882Z",
+    "Autos - Inteiro teor": "Completo",
+    "Autos - Peças essenciais sem texto": "",
+    "Autos - Extraído em": "2026-11-19",
+    "Autos - Total": "72"
    },
    "triagem": {},
    "producao": {},
@@ -437583,7 +437703,11 @@
   {
    "processo": "5002330-62.2024.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T10:53:59.882Z"
+    "atualizado_em": "2026-12-12T10:53:59.882Z",
+    "Autos - Inteiro teor": "Completo",
+    "Autos - Peças essenciais sem texto": "",
+    "Autos - Extraído em": "2026-11-19",
+    "Autos - Total": "45"
    },
    "triagem": {},
    "producao": {},
@@ -437605,7 +437729,11 @@
   {
    "processo": "5002405-04.2024.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T10:53:59.882Z"
+    "atualizado_em": "2026-12-12T10:53:59.882Z",
+    "Autos - Inteiro teor": "Completo",
+    "Autos - Peças essenciais sem texto": "",
+    "Autos - Extraído em": "2026-11-19",
+    "Autos - Total": "55"
    },
    "triagem": {},
    "producao": {},
@@ -437661,7 +437789,11 @@
   {
    "processo": "5002604-11.2024.4.03.6005",
    "origem": {
-    "atualizado_em": "2026-12-12T10:53:59.882Z"
+    "atualizado_em": "2026-12-12T10:53:59.882Z",
+    "Autos - Inteiro teor": "Completo",
+    "Autos - Peças essenciais sem texto": "",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "41"
    },
    "triagem": {},
    "producao": {},
@@ -437705,7 +437837,11 @@
   {
    "processo": "5002692-64.2024.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T10:53:59.882Z"
+    "atualizado_em": "2026-12-12T10:53:59.882Z",
+    "Autos - Inteiro teor": "Completo",
+    "Autos - Peças essenciais sem texto": "",
+    "Autos - Extraído em": "2026-11-19",
+    "Autos - Total": "60"
    },
    "triagem": {},
    "producao": {},
@@ -437727,7 +437863,11 @@
   {
    "processo": "5002736-93.2018.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T10:53:59.882Z"
+    "atualizado_em": "2026-12-12T10:53:59.882Z",
+    "Autos - Inteiro teor": "Completo",
+    "Autos - Peças essenciais sem texto": "",
+    "Autos - Extraído em": "2026-11-19",
+    "Autos - Total": "80"
    },
    "triagem": {},
    "producao": {},
@@ -437917,7 +438057,11 @@
   {
    "processo": "5003166-35.2024.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T10:53:59.882Z"
+    "atualizado_em": "2026-12-12T10:53:59.882Z",
+    "Autos - Inteiro teor": "Completo",
+    "Autos - Peças essenciais sem texto": "",
+    "Autos - Extraído em": "2026-11-19",
+    "Autos - Total": "61"
    },
    "triagem": {},
    "producao": {},
@@ -437939,7 +438083,11 @@
   {
    "processo": "5003301-81.2023.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T10:53:59.882Z"
+    "atualizado_em": "2026-12-12T10:53:59.882Z",
+    "Autos - Inteiro teor": "Completo",
+    "Autos - Peças essenciais sem texto": "",
+    "Autos - Extraído em": "2026-11-18",
+    "Autos - Total": "84"
    },
    "triagem": {},
    "producao": {},
@@ -437978,7 +438126,11 @@
   {
    "processo": "5003449-87.2026.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T10:53:59.882Z"
+    "atualizado_em": "2026-12-12T10:53:59.882Z",
+    "Autos - Inteiro teor": "Completo",
+    "Autos - Peças essenciais sem texto": "",
+    "Autos - Extraído em": "2026-11-19",
+    "Autos - Total": "67"
    },
    "triagem": {},
    "producao": {},
@@ -438000,7 +438152,11 @@
   {
    "processo": "5003563-54.2025.4.03.6002",
    "origem": {
-    "atualizado_em": "2026-12-12T10:53:59.882Z"
+    "atualizado_em": "2026-12-12T10:53:59.882Z",
+    "Autos - Inteiro teor": "Completo",
+    "Autos - Peças essenciais sem texto": "",
+    "Autos - Extraído em": "2026-11-19",
+    "Autos - Total": "77"
    },
    "triagem": {},
    "producao": {},
@@ -438061,7 +438217,11 @@
   {
    "processo": "5003867-30.2023.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T10:53:59.882Z"
+    "atualizado_em": "2026-12-12T10:53:59.882Z",
+    "Autos - Inteiro teor": "Completo",
+    "Autos - Peças essenciais sem texto": "",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "31"
    },
    "triagem": {},
    "producao": {},
@@ -438149,7 +438309,11 @@
   {
    "processo": "5004672-46.2024.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T10:53:59.882Z"
+    "atualizado_em": "2026-12-12T10:53:59.882Z",
+    "Autos - Inteiro teor": "Completo",
+    "Autos - Peças essenciais sem texto": "",
+    "Autos - Extraído em": "2026-11-19",
+    "Autos - Total": "55"
    },
    "triagem": {},
    "producao": {},
@@ -438210,7 +438374,11 @@
   {
    "processo": "5004776-38.2024.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T10:53:59.882Z"
+    "atualizado_em": "2026-12-12T10:53:59.882Z",
+    "Autos - Inteiro teor": "Completo",
+    "Autos - Peças essenciais sem texto": "",
+    "Autos - Extraído em": "2026-11-18",
+    "Autos - Total": "62"
    },
    "triagem": {},
    "producao": {},
@@ -438254,7 +438422,11 @@
   {
    "processo": "5004846-89.2023.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T10:53:59.882Z"
+    "atualizado_em": "2026-12-12T10:53:59.882Z",
+    "Autos - Inteiro teor": "Completo",
+    "Autos - Peças essenciais sem texto": "",
+    "Autos - Extraído em": "2026-11-19",
+    "Autos - Total": "256"
    },
    "triagem": {},
    "producao": {},
@@ -438293,7 +438465,11 @@
   {
    "processo": "5004985-07.2024.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T10:53:59.882Z"
+    "atualizado_em": "2026-12-12T10:53:59.882Z",
+    "Autos - Inteiro teor": "Completo",
+    "Autos - Peças essenciais sem texto": "",
+    "Autos - Extraído em": "2026-11-19",
+    "Autos - Total": "44"
    },
    "triagem": {},
    "producao": {},
@@ -438388,7 +438564,11 @@
   {
    "processo": "5005384-36.2024.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T10:53:59.882Z"
+    "atualizado_em": "2026-12-12T10:53:59.882Z",
+    "Autos - Inteiro teor": "Completo",
+    "Autos - Peças essenciais sem texto": "",
+    "Autos - Extraído em": "2026-11-19",
+    "Autos - Total": "51"
    },
    "triagem": {},
    "producao": {},
@@ -438483,7 +438663,11 @@
   {
    "processo": "5006474-84.2021.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T10:53:59.882Z"
+    "atualizado_em": "2026-12-12T10:53:59.882Z",
+    "Autos - Inteiro teor": "Completo",
+    "Autos - Peças essenciais sem texto": "",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "14"
    },
    "triagem": {},
    "producao": {},
@@ -438595,7 +438779,11 @@
   {
    "processo": "5007207-45.2024.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T10:53:59.882Z"
+    "atualizado_em": "2026-12-12T10:53:59.882Z",
+    "Autos - Inteiro teor": "Completo",
+    "Autos - Peças essenciais sem texto": "",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "41"
    },
    "triagem": {},
    "producao": {},
@@ -438809,7 +438997,11 @@
   {
    "processo": "5007934-04.2024.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T10:53:59.882Z"
+    "atualizado_em": "2026-12-12T10:53:59.882Z",
+    "Autos - Inteiro teor": "Completo",
+    "Autos - Peças essenciais sem texto": "",
+    "Autos - Extraído em": "2026-11-19",
+    "Autos - Total": "50"
    },
    "triagem": {},
    "producao": {},
@@ -438865,7 +439057,11 @@
   {
    "processo": "5008045-72.2026.4.03.0000",
    "origem": {
-    "atualizado_em": "2026-12-12T10:53:59.882Z"
+    "atualizado_em": "2026-12-12T10:53:59.882Z",
+    "Autos - Inteiro teor": "Completo",
+    "Autos - Peças essenciais sem texto": "",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "20"
    },
    "triagem": {},
    "producao": {},
@@ -438887,7 +439083,11 @@
   {
    "processo": "5008113-74.2020.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T10:53:59.882Z"
+    "atualizado_em": "2026-12-12T10:53:59.882Z",
+    "Autos - Inteiro teor": "Completo",
+    "Autos - Peças essenciais sem texto": "",
+    "Autos - Extraído em": "2026-11-19",
+    "Autos - Total": "68"
    },
    "triagem": {},
    "producao": {},
@@ -438909,7 +439109,11 @@
   {
    "processo": "5008148-92.2024.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T10:53:59.882Z"
+    "atualizado_em": "2026-12-12T10:53:59.882Z",
+    "Autos - Inteiro teor": "Completo",
+    "Autos - Peças essenciais sem texto": "",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "25"
    },
    "triagem": {},
    "producao": {},
@@ -438931,7 +439135,11 @@
   {
    "processo": "5008171-38.2024.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T10:53:59.882Z"
+    "atualizado_em": "2026-12-12T10:53:59.882Z",
+    "Autos - Inteiro teor": "Completo",
+    "Autos - Peças essenciais sem texto": "",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "22"
    },
    "triagem": {},
    "producao": {},
@@ -438953,7 +439161,11 @@
   {
    "processo": "5008175-75.2024.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T10:53:59.882Z"
+    "atualizado_em": "2026-12-12T10:53:59.882Z",
+    "Autos - Inteiro teor": "Completo",
+    "Autos - Peças essenciais sem texto": "",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "22"
    },
    "triagem": {},
    "producao": {},
@@ -439031,7 +439243,11 @@
   {
    "processo": "5009018-03.2021.4.03.0000",
    "origem": {
-    "atualizado_em": "2026-12-12T10:53:59.882Z"
+    "atualizado_em": "2026-12-12T10:53:59.882Z",
+    "Autos - Inteiro teor": "Completo",
+    "Autos - Peças essenciais sem texto": "",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "16"
    },
    "triagem": {},
    "producao": {},
@@ -439053,7 +439269,11 @@
   {
    "processo": "5009283-76.2023.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T10:53:59.882Z"
+    "atualizado_em": "2026-12-12T10:53:59.882Z",
+    "Autos - Inteiro teor": "Completo",
+    "Autos - Peças essenciais sem texto": "",
+    "Autos - Extraído em": "2026-11-18",
+    "Autos - Total": "80"
    },
    "triagem": {},
    "producao": {},
@@ -439075,7 +439295,11 @@
   {
    "processo": "5009388-53.2023.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T10:53:59.882Z"
+    "atualizado_em": "2026-12-12T10:53:59.882Z",
+    "Autos - Inteiro teor": "Completo",
+    "Autos - Peças essenciais sem texto": "",
+    "Autos - Extraído em": "2026-11-19",
+    "Autos - Total": "56"
    },
    "triagem": {},
    "producao": {},
@@ -439136,7 +439360,11 @@
   {
    "processo": "5010147-90.2018.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T10:53:59.882Z"
+    "atualizado_em": "2026-12-12T10:53:59.882Z",
+    "Autos - Inteiro teor": "Completo",
+    "Autos - Peças essenciais sem texto": "",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "36"
    },
    "triagem": {},
    "producao": {},
@@ -439331,7 +439559,11 @@
   {
    "processo": "5020220-40.2022.4.03.0000",
    "origem": {
-    "atualizado_em": "2026-12-12T10:53:59.882Z"
+    "atualizado_em": "2026-12-12T10:53:59.882Z",
+    "Autos - Inteiro teor": "Completo",
+    "Autos - Peças essenciais sem texto": "",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "19"
    },
    "triagem": {},
    "producao": {},
@@ -439819,7 +440051,11 @@
   {
    "processo": "5225833-91.2026.4.03.9999",
    "origem": {
-    "atualizado_em": "2026-12-12T10:53:59.882Z"
+    "atualizado_em": "2026-12-12T10:53:59.882Z",
+    "Autos - Inteiro teor": "Completo",
+    "Autos - Peças essenciais sem texto": "",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "27"
    },
    "triagem": {},
    "producao": {},
@@ -442277,7 +442513,11 @@
   {
    "processo": "5000899-21.2023.4.03.6002",
    "origem": {
-    "atualizado_em": "2026-12-12T10:53:59.882Z"
+    "atualizado_em": "2026-12-12T10:53:59.882Z",
+    "Autos - Inteiro teor": "Completo",
+    "Autos - Peças essenciais sem texto": "",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "42"
    },
    "triagem": {},
    "producao": {},
@@ -442294,7 +442534,11 @@
   {
    "processo": "5000895-81.2023.4.03.6002",
    "origem": {
-    "atualizado_em": "2026-12-12T10:53:59.882Z"
+    "atualizado_em": "2026-12-12T10:53:59.882Z",
+    "Autos - Inteiro teor": "Completo",
+    "Autos - Peças essenciais sem texto": "",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "42"
    },
    "triagem": {},
    "producao": {},
@@ -442311,7 +442555,11 @@
   {
    "processo": "5001649-23.2023.4.03.6002",
    "origem": {
-    "atualizado_em": "2026-12-12T10:53:59.882Z"
+    "atualizado_em": "2026-12-12T10:53:59.882Z",
+    "Autos - Inteiro teor": "Completo",
+    "Autos - Peças essenciais sem texto": "",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "39"
    },
    "triagem": {},
    "producao": {},
@@ -442328,7 +442576,11 @@
   {
    "processo": "5002889-47.2023.4.03.6002",
    "origem": {
-    "atualizado_em": "2026-12-12T10:53:59.882Z"
+    "atualizado_em": "2026-12-12T10:53:59.882Z",
+    "Autos - Inteiro teor": "Completo",
+    "Autos - Peças essenciais sem texto": "",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "42"
    },
    "triagem": {},
    "producao": {},
@@ -442345,7 +442597,11 @@
   {
    "processo": "5001034-33.2023.4.03.6002",
    "origem": {
-    "atualizado_em": "2026-12-12T10:53:59.882Z"
+    "atualizado_em": "2026-12-12T10:53:59.882Z",
+    "Autos - Inteiro teor": "Completo",
+    "Autos - Peças essenciais sem texto": "",
+    "Autos - Extraído em": "2026-11-24",
+    "Autos - Total": "44"
    },
    "triagem": {},
    "producao": {},
@@ -442362,7 +442618,11 @@
   {
    "processo": "5001714-18.2023.4.03.6002",
    "origem": {
-    "atualizado_em": "2026-12-12T10:53:59.882Z"
+    "atualizado_em": "2026-12-12T10:53:59.882Z",
+    "Autos - Inteiro teor": "Completo",
+    "Autos - Peças essenciais sem texto": "",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "39"
    },
    "triagem": {},
    "producao": {},
@@ -442379,7 +442639,11 @@
   {
    "processo": "5000907-95.2023.4.03.6002",
    "origem": {
-    "atualizado_em": "2026-12-12T10:53:59.882Z"
+    "atualizado_em": "2026-12-12T10:53:59.882Z",
+    "Autos - Inteiro teor": "Completo",
+    "Autos - Peças essenciais sem texto": "",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "32"
    },
    "triagem": {},
    "producao": {},
@@ -442396,7 +442660,11 @@
   {
    "processo": "5001626-77.2023.4.03.6002",
    "origem": {
-    "atualizado_em": "2026-12-12T10:53:59.882Z"
+    "atualizado_em": "2026-12-12T10:53:59.882Z",
+    "Autos - Inteiro teor": "Completo",
+    "Autos - Peças essenciais sem texto": "",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "39"
    },
    "triagem": {},
    "producao": {},
@@ -442413,7 +442681,11 @@
   {
    "processo": "5001632-84.2023.4.03.6002",
    "origem": {
-    "atualizado_em": "2026-12-12T10:53:59.882Z"
+    "atualizado_em": "2026-12-12T10:53:59.882Z",
+    "Autos - Inteiro teor": "Completo",
+    "Autos - Peças essenciais sem texto": "",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "32"
    },
    "triagem": {},
    "producao": {},
@@ -442430,7 +442702,11 @@
   {
    "processo": "5001072-45.2023.4.03.6002",
    "origem": {
-    "atualizado_em": "2026-12-12T10:53:59.882Z"
+    "atualizado_em": "2026-12-12T10:53:59.882Z",
+    "Autos - Inteiro teor": "Peça essencial sem texto",
+    "Autos - Peças essenciais sem texto": "341257025 (Procuração/substabelecimento com reserva de poderes); 341257014 (Procuração/substabelecimento com reserva de poderes)",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "65"
    },
    "triagem": {},
    "producao": {},
@@ -442447,7 +442723,11 @@
   {
    "processo": "5001038-70.2023.4.03.6002",
    "origem": {
-    "atualizado_em": "2026-12-12T10:53:59.882Z"
+    "atualizado_em": "2026-12-12T10:53:59.882Z",
+    "Autos - Inteiro teor": "Peça essencial sem texto",
+    "Autos - Peças essenciais sem texto": "340137851 (Procuração/substabelecimento com reserva de poderes); 340137838 (Procuração/substabelecimento com reserva de poderes); 340137425 (Procuração/substabelecimento com reserva de poderes)",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "39"
    },
    "triagem": {},
    "producao": {},
@@ -442464,7 +442744,11 @@
   {
    "processo": "5000923-37.2023.4.03.6006",
    "origem": {
-    "atualizado_em": "2026-12-12T10:53:59.882Z"
+    "atualizado_em": "2026-12-12T10:53:59.882Z",
+    "Autos - Inteiro teor": "Peça essencial sem texto",
+    "Autos - Peças essenciais sem texto": "333227755 (Procuração/substabelecimento com reserva de poderes)",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "36"
    },
    "triagem": {},
    "producao": {},
@@ -442481,7 +442765,11 @@
   {
    "processo": "5000821-15.2023.4.03.6006",
    "origem": {
-    "atualizado_em": "2026-12-12T10:53:59.882Z"
+    "atualizado_em": "2026-12-12T10:53:59.882Z",
+    "Autos - Inteiro teor": "Peça essencial sem texto",
+    "Autos - Peças essenciais sem texto": "310245653 (Procuração/substabelecimento com reserva de poderes)",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "38"
    },
    "triagem": {},
    "producao": {},
@@ -442498,7 +442786,11 @@
   {
    "processo": "5000908-68.2023.4.03.6006",
    "origem": {
-    "atualizado_em": "2026-12-12T10:53:59.882Z"
+    "atualizado_em": "2026-12-12T10:53:59.882Z",
+    "Autos - Inteiro teor": "Peça essencial sem texto",
+    "Autos - Peças essenciais sem texto": "310223926 (Procuração/substabelecimento com reserva de poderes); 310223885 (Procuração/substabelecimento com reserva de poderes)",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "39"
    },
    "triagem": {},
    "producao": {},
@@ -442515,7 +442807,11 @@
   {
    "processo": "5000910-38.2023.4.03.6006",
    "origem": {
-    "atualizado_em": "2026-12-12T10:53:59.882Z"
+    "atualizado_em": "2026-12-12T10:53:59.882Z",
+    "Autos - Inteiro teor": "Peça essencial sem texto",
+    "Autos - Peças essenciais sem texto": "310223696 (Procuração/substabelecimento com reserva de poderes); 310223631 (Procuração/substabelecimento com reserva de poderes)",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "37"
    },
    "triagem": {},
    "producao": {},
@@ -442532,7 +442828,11 @@
   {
    "processo": "5000938-06.2023.4.03.6006",
    "origem": {
-    "atualizado_em": "2026-12-12T10:53:59.882Z"
+    "atualizado_em": "2026-12-12T10:53:59.882Z",
+    "Autos - Inteiro teor": "Peça essencial sem texto",
+    "Autos - Peças essenciais sem texto": "310223199 (Procuração/substabelecimento com reserva de poderes); 310223123 (Procuração/substabelecimento com reserva de poderes)",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "38"
    },
    "triagem": {},
    "producao": {},
@@ -442549,7 +442849,11 @@
   {
    "processo": "5000915-60.2023.4.03.6006",
    "origem": {
-    "atualizado_em": "2026-12-12T10:53:59.882Z"
+    "atualizado_em": "2026-12-12T10:53:59.882Z",
+    "Autos - Inteiro teor": "Peça essencial sem texto",
+    "Autos - Peças essenciais sem texto": "320034743 (Procuração/substabelecimento com reserva de poderes); 310207639 (Documento Comprobatório); 310207568 (Procuração/substabelecimento com reserva de poderes); 310207557 (Procuração/substabelecimento com reserva de poderes)",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "56"
    },
    "triagem": {},
    "producao": {},
@@ -442566,7 +442870,11 @@
   {
    "processo": "5001648-38.2023.4.03.6002",
    "origem": {
-    "atualizado_em": "2026-12-12T10:53:59.882Z"
+    "atualizado_em": "2026-12-12T10:53:59.882Z",
+    "Autos - Inteiro teor": "Peça essencial sem texto",
+    "Autos - Peças essenciais sem texto": "300636099 (Procuração/substabelecimento com reserva de poderes); 300636084 (Procuração/substabelecimento com reserva de poderes)",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "35"
    },
    "triagem": {},
    "producao": {},
@@ -442583,7 +442891,11 @@
   {
    "processo": "5001883-05.2023.4.03.6002",
    "origem": {
-    "atualizado_em": "2026-12-12T10:53:59.882Z"
+    "atualizado_em": "2026-12-12T10:53:59.882Z",
+    "Autos - Inteiro teor": "Peça essencial sem texto",
+    "Autos - Peças essenciais sem texto": "300632789 (Procuração/substabelecimento com reserva de poderes); 300632222 (Procuração/substabelecimento com reserva de poderes)",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "34"
    },
    "triagem": {},
    "producao": {},
@@ -442600,7 +442912,11 @@
   {
    "processo": "5000889-74.2023.4.03.6002",
    "origem": {
-    "atualizado_em": "2026-12-12T10:53:59.882Z"
+    "atualizado_em": "2026-12-12T10:53:59.882Z",
+    "Autos - Inteiro teor": "Peça essencial sem texto",
+    "Autos - Peças essenciais sem texto": "300630342 (Procuração/substabelecimento com reserva de poderes); 300630332 (Procuração/substabelecimento com reserva de poderes)",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "31"
    },
    "triagem": {},
    "producao": {},
@@ -442617,7 +442933,11 @@
   {
    "processo": "5003000-31.2023.4.03.6002",
    "origem": {
-    "atualizado_em": "2026-12-12T10:53:59.882Z"
+    "atualizado_em": "2026-12-12T10:53:59.882Z",
+    "Autos - Inteiro teor": "Peça essencial sem texto",
+    "Autos - Peças essenciais sem texto": "300626104 (Contrarrazões de Recurso); 300626086 (Procuração/substabelecimento com reserva de poderes)",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "28"
    },
    "triagem": {},
    "producao": {},
@@ -442634,7 +442954,11 @@
   {
    "processo": "5001710-78.2023.4.03.6002",
    "origem": {
-    "atualizado_em": "2026-12-12T10:53:59.882Z"
+    "atualizado_em": "2026-12-12T10:53:59.882Z",
+    "Autos - Inteiro teor": "Peça essencial sem texto",
+    "Autos - Peças essenciais sem texto": "300625789 (Procuração/substabelecimento com reserva de poderes); 300625326 (Procuração/substabelecimento com reserva de poderes); 300625314 (Procuração/substabelecimento com reserva de poderes)",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "41"
    },
    "triagem": {},
    "producao": {},
@@ -442668,7 +442992,11 @@
   {
    "processo": "5001185-16.2025.4.03.6006",
    "origem": {
-    "atualizado_em": "2026-12-12T10:53:59.882Z"
+    "atualizado_em": "2026-12-12T10:53:59.882Z",
+    "Autos - Inteiro teor": "Completo",
+    "Autos - Peças essenciais sem texto": "",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "42"
    },
    "triagem": {},
    "producao": {},
@@ -442821,7 +443149,11 @@
   {
    "processo": "0008660-49.2013.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T10:53:59.882Z"
+    "atualizado_em": "2026-12-12T10:53:59.882Z",
+    "Autos - Inteiro teor": "Completo",
+    "Autos - Peças essenciais sem texto": "",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "35"
    },
    "triagem": {},
    "producao": {},
@@ -442838,7 +443170,11 @@
   {
    "processo": "5001008-36.2026.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T10:53:59.882Z"
+    "atualizado_em": "2026-12-12T10:53:59.882Z",
+    "Autos - Inteiro teor": "Peça essencial sem texto",
+    "Autos - Peças essenciais sem texto": "398744448 (Outros Documentos)",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "54"
    },
    "triagem": {},
    "producao": {},
@@ -442855,7 +443191,11 @@
   {
    "processo": "5001281-15.2026.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T10:53:59.882Z"
+    "atualizado_em": "2026-12-12T10:53:59.882Z",
+    "Autos - Inteiro teor": "Lacunas em peças secundárias",
+    "Autos - Peças essenciais sem texto": "",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "29"
    },
    "triagem": {},
    "producao": {},
@@ -442872,7 +443212,11 @@
   {
    "processo": "5001686-90.2022.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T10:53:59.882Z"
+    "atualizado_em": "2026-12-12T10:53:59.882Z",
+    "Autos - Inteiro teor": "Peça essencial sem texto",
+    "Autos - Peças essenciais sem texto": "358530481 (Procuração/Habilitação)",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "34"
    },
    "triagem": {},
    "producao": {},
@@ -442889,7 +443233,11 @@
   {
    "processo": "5002473-80.2026.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T10:53:59.882Z"
+    "atualizado_em": "2026-12-12T10:53:59.882Z",
+    "Autos - Inteiro teor": "Peça essencial sem texto",
+    "Autos - Peças essenciais sem texto": "399614734 (Outros Documentos); 399614768 (Outros Documentos)",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "79"
    },
    "triagem": {},
    "producao": {},
@@ -442906,7 +443254,11 @@
   {
    "processo": "5002966-91.2025.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T10:53:59.882Z"
+    "atualizado_em": "2026-12-12T10:53:59.882Z",
+    "Autos - Inteiro teor": "Lacunas em peças secundárias",
+    "Autos - Peças essenciais sem texto": "",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "82"
    },
    "triagem": {},
    "producao": {},
@@ -442923,7 +443275,11 @@
   {
    "processo": "5004770-31.2024.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T10:53:59.882Z"
+    "atualizado_em": "2026-12-12T10:53:59.882Z",
+    "Autos - Inteiro teor": "Peça essencial sem texto",
+    "Autos - Peças essenciais sem texto": "313209596 (Procuração/substabelecimento sem reserva de poderes); 313209616 (Documento Comprobatório); 313209701 (Documento Comprobatório)",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "50"
    },
    "triagem": {},
    "producao": {},
@@ -442940,7 +443296,11 @@
   {
    "processo": "5005888-42.2024.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T10:53:59.882Z"
+    "atualizado_em": "2026-12-12T10:53:59.882Z",
+    "Autos - Inteiro teor": "Peça essencial sem texto",
+    "Autos - Peças essenciais sem texto": "392347501 (Outros Documentos); 392347077 (Documento Comprobatório)",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "101"
    },
    "triagem": {},
    "producao": {},
@@ -442957,7 +443317,11 @@
   {
    "processo": "5001004-96.2026.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T10:53:59.882Z"
+    "atualizado_em": "2026-12-12T10:53:59.882Z",
+    "Autos - Inteiro teor": "Peça essencial sem texto",
+    "Autos - Peças essenciais sem texto": "366488700 (Outros Documentos)",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "43"
    },
    "triagem": {},
    "producao": {},
@@ -442974,7 +443338,11 @@
   {
    "processo": "5001616-34.2026.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T10:53:59.882Z"
+    "atualizado_em": "2026-12-12T10:53:59.882Z",
+    "Autos - Inteiro teor": "Lacunas em peças secundárias",
+    "Autos - Peças essenciais sem texto": "",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "37"
    },
    "triagem": {},
    "producao": {},
@@ -442991,7 +443359,11 @@
   {
    "processo": "5003125-68.2024.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T10:53:59.882Z"
+    "atualizado_em": "2026-12-12T10:53:59.882Z",
+    "Autos - Inteiro teor": "Peça essencial sem texto",
+    "Autos - Peças essenciais sem texto": "359542416 (Apelação); 359542420 (Documento Comprobatório); 359542330 (Procuração/substabelecimento com reserva de poderes)",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "51"
    },
    "triagem": {},
    "producao": {},
@@ -443008,7 +443380,11 @@
   {
    "processo": "5003957-67.2025.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T10:53:59.882Z"
+    "atualizado_em": "2026-12-12T10:53:59.882Z",
+    "Autos - Inteiro teor": "Completo",
+    "Autos - Peças essenciais sem texto": "",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "28"
    },
    "triagem": {},
    "producao": {},
@@ -443025,7 +443401,11 @@
   {
    "processo": "5005000-05.2026.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T10:53:59.882Z"
+    "atualizado_em": "2026-12-12T10:53:59.882Z",
+    "Autos - Inteiro teor": "Lacunas em peças secundárias",
+    "Autos - Peças essenciais sem texto": "",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "61"
    },
    "triagem": {},
    "producao": {},
@@ -443042,7 +443422,11 @@
   {
    "processo": "5005200-80.2024.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T10:53:59.882Z"
+    "atualizado_em": "2026-12-12T10:53:59.882Z",
+    "Autos - Inteiro teor": "Lacunas em peças secundárias",
+    "Autos - Peças essenciais sem texto": "",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "54"
    },
    "triagem": {},
    "producao": {},
@@ -443059,7 +443443,11 @@
   {
    "processo": "5005412-04.2024.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T10:53:59.882Z"
+    "atualizado_em": "2026-12-12T10:53:59.882Z",
+    "Autos - Inteiro teor": "Peça essencial sem texto",
+    "Autos - Peças essenciais sem texto": "388393720 (Procuração/substabelecimento com reserva de poderes)",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "57"
    },
    "triagem": {},
    "producao": {},
@@ -443076,7 +443464,11 @@
   {
    "processo": "5005469-85.2025.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T10:53:59.882Z"
+    "atualizado_em": "2026-12-12T10:53:59.882Z",
+    "Autos - Inteiro teor": "Peça essencial sem texto",
+    "Autos - Peças essenciais sem texto": "399627246 (Outros Documentos); 399627254 (Outros Documentos); 399627257 (Outros Documentos); 399627265 (Outros Documentos)",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "76"
    },
    "triagem": {},
    "producao": {},
@@ -443093,7 +443485,11 @@
   {
    "processo": "5005634-69.2024.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T10:53:59.882Z"
+    "atualizado_em": "2026-12-12T10:53:59.882Z",
+    "Autos - Inteiro teor": "Peça essencial sem texto",
+    "Autos - Peças essenciais sem texto": "369654695 (Documento Comprobatório)",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "35"
    },
    "triagem": {},
    "producao": {},
@@ -443110,7 +443506,11 @@
   {
    "processo": "5005760-22.2024.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T10:53:59.882Z"
+    "atualizado_em": "2026-12-12T10:53:59.882Z",
+    "Autos - Inteiro teor": "Peça essencial sem texto",
+    "Autos - Peças essenciais sem texto": "394845890 (Documento Comprobatório)",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "41"
    },
    "triagem": {},
    "producao": {},
@@ -443127,7 +443527,11 @@
   {
    "processo": "5006039-08.2024.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T10:53:59.882Z"
+    "atualizado_em": "2026-12-12T10:53:59.882Z",
+    "Autos - Inteiro teor": "Peça essencial sem texto",
+    "Autos - Peças essenciais sem texto": "397913764 (Outros Documentos)",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "45"
    },
    "triagem": {},
    "producao": {},
@@ -443144,7 +443548,11 @@
   {
    "processo": "5006220-09.2024.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T10:53:59.882Z"
+    "atualizado_em": "2026-12-12T10:53:59.882Z",
+    "Autos - Inteiro teor": "Peça essencial sem texto",
+    "Autos - Peças essenciais sem texto": "395645397 (Procuração/substabelecimento sem reserva de poderes)",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "56"
    },
    "triagem": {},
    "producao": {},
@@ -443161,7 +443569,11 @@
   {
    "processo": "5006240-97.2024.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T10:53:59.882Z"
+    "atualizado_em": "2026-12-12T10:53:59.882Z",
+    "Autos - Inteiro teor": "Peça essencial sem texto",
+    "Autos - Peças essenciais sem texto": "399017003 (Procuração/substabelecimento sem reserva de poderes)",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "53"
    },
    "triagem": {},
    "producao": {},
@@ -443178,7 +443590,11 @@
   {
    "processo": "5006631-52.2024.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T10:53:59.882Z"
+    "atualizado_em": "2026-12-12T10:53:59.882Z",
+    "Autos - Inteiro teor": "Peça essencial sem texto",
+    "Autos - Peças essenciais sem texto": "382548717 (Procuração/substabelecimento com reserva de poderes)",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "33"
    },
    "triagem": {},
    "producao": {},
@@ -443195,7 +443611,11 @@
   {
    "processo": "5006767-49.2024.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T10:53:59.882Z"
+    "atualizado_em": "2026-12-12T10:53:59.882Z",
+    "Autos - Inteiro teor": "Lacunas em peças secundárias",
+    "Autos - Peças essenciais sem texto": "",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "37"
    },
    "triagem": {},
    "producao": {},
@@ -443212,7 +443632,11 @@
   {
    "processo": "5006983-10.2024.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T10:53:59.882Z"
+    "atualizado_em": "2026-12-12T10:53:59.882Z",
+    "Autos - Inteiro teor": "Peça essencial sem texto",
+    "Autos - Peças essenciais sem texto": "355767553 (Procuração/substabelecimento com reserva de poderes)",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "32"
    },
    "triagem": {},
    "producao": {},
@@ -443229,7 +443653,11 @@
   {
    "processo": "5007033-36.2024.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T10:53:59.882Z"
+    "atualizado_em": "2026-12-12T10:53:59.882Z",
+    "Autos - Inteiro teor": "Peça essencial sem texto",
+    "Autos - Peças essenciais sem texto": "344181582 (Procuração/substabelecimento com reserva de poderes)",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "49"
    },
    "triagem": {},
    "producao": {},
@@ -443246,7 +443674,11 @@
   {
    "processo": "5007279-32.2024.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T10:53:59.882Z"
+    "atualizado_em": "2026-12-12T10:53:59.882Z",
+    "Autos - Inteiro teor": "Peça essencial sem texto",
+    "Autos - Peças essenciais sem texto": "399536839 (Procuração/substabelecimento sem reserva de poderes)",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "43"
    },
    "triagem": {},
    "producao": {},
@@ -443263,7 +443695,11 @@
   {
    "processo": "5007584-16.2024.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T10:53:59.882Z"
+    "atualizado_em": "2026-12-12T10:53:59.882Z",
+    "Autos - Inteiro teor": "Peça essencial sem texto",
+    "Autos - Peças essenciais sem texto": "355866479 (Documento Comprobatório)",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "30"
    },
    "triagem": {},
    "producao": {},
@@ -443280,7 +443716,11 @@
   {
    "processo": "5007600-67.2024.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T10:53:59.882Z"
+    "atualizado_em": "2026-12-12T10:53:59.882Z",
+    "Autos - Inteiro teor": "Peça essencial sem texto",
+    "Autos - Peças essenciais sem texto": "333220416 (Documento Comprobatório)",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "35"
    },
    "triagem": {},
    "producao": {},
@@ -443297,7 +443737,11 @@
   {
    "processo": "5007636-12.2024.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T10:53:59.882Z"
+    "atualizado_em": "2026-12-12T10:53:59.882Z",
+    "Autos - Inteiro teor": "Peça essencial sem texto",
+    "Autos - Peças essenciais sem texto": "355866128 (Procuração/substabelecimento com reserva de poderes)",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "33"
    },
    "triagem": {},
    "producao": {},
@@ -443314,7 +443758,11 @@
   {
    "processo": "5007772-09.2024.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T10:53:59.882Z"
+    "atualizado_em": "2026-12-12T10:53:59.882Z",
+    "Autos - Inteiro teor": "Peça essencial sem texto",
+    "Autos - Peças essenciais sem texto": "399051235 (Outros Documentos)",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "35"
    },
    "triagem": {},
    "producao": {},
@@ -443331,7 +443779,11 @@
   {
    "processo": "5007817-13.2024.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T10:53:59.882Z"
+    "atualizado_em": "2026-12-12T10:53:59.882Z",
+    "Autos - Inteiro teor": "Peça essencial sem texto",
+    "Autos - Peças essenciais sem texto": "395124026 (Procuração/substabelecimento com reserva de poderes)",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "31"
    },
    "triagem": {},
    "producao": {},
@@ -443348,7 +443800,11 @@
   {
    "processo": "5008343-77.2024.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T10:53:59.882Z"
+    "atualizado_em": "2026-12-12T10:53:59.882Z",
+    "Autos - Inteiro teor": "Peça essencial sem texto",
+    "Autos - Peças essenciais sem texto": "399509263 (Procuração/substabelecimento com reserva de poderes)",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "46"
    },
    "triagem": {},
    "producao": {},
@@ -443365,7 +443821,11 @@
   {
    "processo": "5008348-65.2025.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T10:53:59.882Z"
+    "atualizado_em": "2026-12-12T10:53:59.882Z",
+    "Autos - Inteiro teor": "Lacunas em peças secundárias",
+    "Autos - Peças essenciais sem texto": "",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "36"
    },
    "triagem": {},
    "producao": {},
@@ -443382,7 +443842,11 @@
   {
    "processo": "5008413-94.2024.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T10:53:59.882Z"
+    "atualizado_em": "2026-12-12T10:53:59.882Z",
+    "Autos - Inteiro teor": "Peça essencial sem texto",
+    "Autos - Peças essenciais sem texto": "395123342 (Procuração/substabelecimento com reserva de poderes)",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "45"
    },
    "triagem": {},
    "producao": {},
@@ -443399,7 +443863,11 @@
   {
    "processo": "5010122-04.2023.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T10:53:59.882Z"
+    "atualizado_em": "2026-12-12T10:53:59.882Z",
+    "Autos - Inteiro teor": "Lacunas em peças secundárias",
+    "Autos - Peças essenciais sem texto": "",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "41"
    },
    "triagem": {},
    "producao": {},
@@ -443416,7 +443884,11 @@
   {
    "processo": "5010305-04.2025.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T10:53:59.882Z"
+    "atualizado_em": "2026-12-12T10:53:59.882Z",
+    "Autos - Inteiro teor": "Peça essencial sem texto",
+    "Autos - Peças essenciais sem texto": "399625214 (Documento Comprobatório); 399625219 (Documento Comprobatório)",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "40"
    },
    "triagem": {},
    "producao": {},
@@ -443433,7 +443905,11 @@
   {
    "processo": "5012133-69.2024.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T10:53:59.882Z"
+    "atualizado_em": "2026-12-12T10:53:59.882Z",
+    "Autos - Inteiro teor": "Peça essencial sem texto",
+    "Autos - Peças essenciais sem texto": "400335341 (Outros Documentos)",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "63"
    },
    "triagem": {},
    "producao": {},
@@ -443450,7 +443926,11 @@
   {
    "processo": "5012695-44.2025.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T10:53:59.882Z"
+    "atualizado_em": "2026-12-12T10:53:59.882Z",
+    "Autos - Inteiro teor": "Peça essencial sem texto",
+    "Autos - Peças essenciais sem texto": "399061715 (Documento Comprobatório)",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "25"
    },
    "triagem": {},
    "producao": {},
@@ -443467,7 +443947,11 @@
   {
    "processo": "5013642-35.2024.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T10:53:59.882Z"
+    "atualizado_em": "2026-12-12T10:53:59.882Z",
+    "Autos - Inteiro teor": "Lacunas em peças secundárias",
+    "Autos - Peças essenciais sem texto": "",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "73"
    },
    "triagem": {},
    "producao": {},
@@ -443484,7 +443968,11 @@
   {
    "processo": "5013215-38.2024.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T10:53:59.882Z"
+    "atualizado_em": "2026-12-12T10:53:59.882Z",
+    "Autos - Inteiro teor": "Lacunas em peças secundárias",
+    "Autos - Peças essenciais sem texto": "",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "48"
    },
    "triagem": {},
    "producao": {},
@@ -443501,7 +443989,11 @@
   {
    "processo": "5007060-19.2024.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T10:53:59.882Z"
+    "atualizado_em": "2026-12-12T10:53:59.882Z",
+    "Autos - Inteiro teor": "Peça essencial sem texto",
+    "Autos - Peças essenciais sem texto": "307095165 (Procuração/substabelecimento com reserva de poderes); 307095172 (Procuração/substabelecimento com reserva de poderes); 307095179 (Procuração/substabelecimento com reserva de poderes); 307095349 (Documento Comprobatório); 307095352 (Documento Comprobatório); 307095353 (Documento Comprobatório); 307095354 (Documento Comprobatório); 307095355 (Documento Comprobatório)",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "73"
    },
    "triagem": {},
    "producao": {},
@@ -443518,7 +444010,11 @@
   {
    "processo": "5007255-04.2024.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T10:53:59.882Z"
+    "atualizado_em": "2026-12-12T10:53:59.882Z",
+    "Autos - Inteiro teor": "Completo",
+    "Autos - Peças essenciais sem texto": "",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "35"
    },
    "triagem": {},
    "producao": {},
@@ -443535,7 +444031,11 @@
   {
    "processo": "5008046-70.2024.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T10:53:59.882Z"
+    "atualizado_em": "2026-12-12T10:53:59.882Z",
+    "Autos - Inteiro teor": "Peça essencial sem texto",
+    "Autos - Peças essenciais sem texto": "395121925 (Procuração/substabelecimento sem reserva de poderes)",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "40"
    },
    "triagem": {},
    "producao": {},
@@ -443552,7 +444052,11 @@
   {
    "processo": "5006231-38.2024.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T10:53:59.882Z"
+    "atualizado_em": "2026-12-12T10:53:59.882Z",
+    "Autos - Inteiro teor": "Peça essencial sem texto",
+    "Autos - Peças essenciais sem texto": "400316196 (Procuração/substabelecimento sem reserva de poderes)",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "55"
    },
    "triagem": {},
    "producao": {},
@@ -443569,7 +444073,11 @@
   {
    "processo": "5008465-90.2024.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T10:53:59.882Z"
+    "atualizado_em": "2026-12-12T10:53:59.882Z",
+    "Autos - Inteiro teor": "Peça essencial sem texto",
+    "Autos - Peças essenciais sem texto": "400306842 (Procuração/substabelecimento com reserva de poderes)",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "54"
    },
    "triagem": {},
    "producao": {},
@@ -443586,7 +444094,11 @@
   {
    "processo": "5004001-23.2024.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T10:53:59.882Z"
+    "atualizado_em": "2026-12-12T10:53:59.882Z",
+    "Autos - Inteiro teor": "Peça essencial sem texto",
+    "Autos - Peças essenciais sem texto": "395915669 (Custas); 395915325 (Documento Comprobatório)",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "52"
    },
    "triagem": {},
    "producao": {},
@@ -443603,7 +444115,11 @@
   {
    "processo": "5006849-80.2024.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T10:53:59.882Z"
+    "atualizado_em": "2026-12-12T10:53:59.882Z",
+    "Autos - Inteiro teor": "Peça essencial sem texto",
+    "Autos - Peças essenciais sem texto": "394829669 (Documento Comprobatório)",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "45"
    },
    "triagem": {},
    "producao": {},
@@ -443620,7 +444136,11 @@
   {
    "processo": "0000249-94.2025.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T10:53:59.882Z"
+    "atualizado_em": "2026-12-12T10:53:59.882Z",
+    "Autos - Inteiro teor": "Lacunas em peças secundárias",
+    "Autos - Peças essenciais sem texto": "",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "42"
    },
    "triagem": {},
    "producao": {},
@@ -443637,7 +444157,11 @@
   {
    "processo": "0000101-83.2025.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T10:53:59.882Z"
+    "atualizado_em": "2026-12-12T10:53:59.882Z",
+    "Autos - Inteiro teor": "Completo",
+    "Autos - Peças essenciais sem texto": "",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "19"
    },
    "triagem": {},
    "producao": {},
@@ -443807,7 +444331,11 @@
   {
    "processo": "5000744-40.2022.4.03.6006",
    "origem": {
-    "atualizado_em": "2026-12-12T10:53:59.882Z"
+    "atualizado_em": "2026-12-12T10:53:59.882Z",
+    "Autos - Inteiro teor": "Completo",
+    "Autos - Peças essenciais sem texto": "",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "43"
    },
    "triagem": {},
    "producao": {},
@@ -443841,7 +444369,11 @@
   {
    "processo": "5000101-80.2025.4.03.6005",
    "origem": {
-    "atualizado_em": "2026-12-12T10:53:59.882Z"
+    "atualizado_em": "2026-12-12T10:53:59.882Z",
+    "Autos - Inteiro teor": "Completo",
+    "Autos - Peças essenciais sem texto": "",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "39"
    },
    "triagem": {},
    "producao": {},
@@ -443858,7 +444390,11 @@
   {
    "processo": "0000084-81.2024.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T10:53:59.882Z"
+    "atualizado_em": "2026-12-12T10:53:59.882Z",
+    "Autos - Inteiro teor": "Completo",
+    "Autos - Peças essenciais sem texto": "",
+    "Autos - Extraído em": "2026-11-24",
+    "Autos - Total": "62"
    },
    "triagem": {},
    "producao": {},
@@ -444011,7 +444547,11 @@
   {
    "processo": "5000064-62.2026.4.03.6702",
    "origem": {
-    "atualizado_em": "2026-12-12T10:53:59.882Z"
+    "atualizado_em": "2026-12-12T10:53:59.882Z",
+    "Autos - Inteiro teor": "Completo",
+    "Autos - Peças essenciais sem texto": "",
+    "Autos - Extraído em": "2026-11-23",
+    "Autos - Total": "29"
    },
    "triagem": {},
    "producao": {},
@@ -444045,7 +444585,11 @@
   {
    "processo": "5000113-42.2021.4.03.6003",
    "origem": {
-    "atualizado_em": "2026-12-12T10:53:59.882Z"
+    "atualizado_em": "2026-12-12T10:53:59.882Z",
+    "Autos - Inteiro teor": "Completo",
+    "Autos - Peças essenciais sem texto": "",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "44"
    },
    "triagem": {},
    "producao": {},
@@ -444062,7 +444606,11 @@
   {
    "processo": "5000371-52.2021.4.03.6003",
    "origem": {
-    "atualizado_em": "2026-12-12T10:53:59.882Z"
+    "atualizado_em": "2026-12-12T10:53:59.882Z",
+    "Autos - Inteiro teor": "Lacunas em peças secundárias",
+    "Autos - Peças essenciais sem texto": "",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "42"
    },
    "triagem": {},
    "producao": {},
@@ -444164,7 +444712,11 @@
   {
    "processo": "5002638-20.2023.4.03.6005",
    "origem": {
-    "atualizado_em": "2026-12-12T10:53:59.882Z"
+    "atualizado_em": "2026-12-12T10:53:59.882Z",
+    "Autos - Inteiro teor": "Peça essencial sem texto",
+    "Autos - Peças essenciais sem texto": "302665030 (Procuração/substabelecimento sem reserva de poderes)",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "39"
    },
    "triagem": {},
    "producao": {},
@@ -444249,7 +444801,11 @@
   {
    "processo": "5009186-42.2024.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T10:53:59.882Z"
+    "atualizado_em": "2026-12-12T10:53:59.882Z",
+    "Autos - Inteiro teor": "Lacunas em peças secundárias",
+    "Autos - Peças essenciais sem texto": "",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "37"
    },
    "triagem": {},
    "producao": {},
@@ -444300,7 +444856,11 @@
   {
    "processo": "5008042-33.2024.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T10:53:59.882Z"
+    "atualizado_em": "2026-12-12T10:53:59.882Z",
+    "Autos - Inteiro teor": "Completo",
+    "Autos - Peças essenciais sem texto": "",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "36"
    },
    "triagem": {},
    "producao": {},
@@ -444351,7 +444911,11 @@
   {
    "processo": "5000466-10.2020.4.03.6006",
    "origem": {
-    "atualizado_em": "2026-12-12T10:53:59.882Z"
+    "atualizado_em": "2026-12-12T10:53:59.882Z",
+    "Autos - Inteiro teor": "Completo",
+    "Autos - Peças essenciais sem texto": "",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "30"
    },
    "triagem": {},
    "producao": {},
@@ -444385,7 +444949,11 @@
   {
    "processo": "5001908-38.2025.4.03.6005",
    "origem": {
-    "atualizado_em": "2026-12-12T10:53:59.882Z"
+    "atualizado_em": "2026-12-12T10:53:59.882Z",
+    "Autos - Inteiro teor": "Peça essencial sem texto",
+    "Autos - Peças essenciais sem texto": "383340907 (Procuração/substabelecimento com reserva de poderes)",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "39"
    },
    "triagem": {},
    "producao": {},
@@ -444402,7 +444970,11 @@
   {
    "processo": "5001022-39.2025.4.03.6005",
    "origem": {
-    "atualizado_em": "2026-12-12T10:53:59.882Z"
+    "atualizado_em": "2026-12-12T10:53:59.882Z",
+    "Autos - Inteiro teor": "Lacunas em peças secundárias",
+    "Autos - Peças essenciais sem texto": "",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "37"
    },
    "triagem": {},
    "producao": {},
@@ -444419,7 +444991,11 @@
   {
    "processo": "5000523-55.2025.4.03.6005",
    "origem": {
-    "atualizado_em": "2026-12-12T10:53:59.882Z"
+    "atualizado_em": "2026-12-12T10:53:59.882Z",
+    "Autos - Inteiro teor": "Peça essencial sem texto",
+    "Autos - Peças essenciais sem texto": "361141537 (Procuração/substabelecimento com reserva de poderes)",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "47"
    },
    "triagem": {},
    "producao": {},
@@ -444453,7 +445029,11 @@
   {
    "processo": "5001528-83.2023.4.03.6005",
    "origem": {
-    "atualizado_em": "2026-12-12T10:53:59.882Z"
+    "atualizado_em": "2026-12-12T10:53:59.882Z",
+    "Autos - Inteiro teor": "Lacunas em peças secundárias",
+    "Autos - Peças essenciais sem texto": "",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "49"
    },
    "triagem": {},
    "producao": {},
@@ -444470,7 +445050,11 @@
   {
    "processo": "5000228-52.2024.4.03.6005",
    "origem": {
-    "atualizado_em": "2026-12-12T10:53:59.882Z"
+    "atualizado_em": "2026-12-12T10:53:59.882Z",
+    "Autos - Inteiro teor": "Peça essencial sem texto",
+    "Autos - Peças essenciais sem texto": "311854962 (Procuração/substabelecimento com reserva de poderes)",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "40"
    },
    "triagem": {},
    "producao": {},
@@ -444487,7 +445071,11 @@
   {
    "processo": "5001762-31.2024.4.03.6005",
    "origem": {
-    "atualizado_em": "2026-12-12T10:53:59.882Z"
+    "atualizado_em": "2026-12-12T10:53:59.882Z",
+    "Autos - Inteiro teor": "Lacunas em peças secundárias",
+    "Autos - Peças essenciais sem texto": "",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "33"
    },
    "triagem": {},
    "producao": {},
@@ -444504,7 +445092,11 @@
   {
    "processo": "5001716-42.2024.4.03.6005",
    "origem": {
-    "atualizado_em": "2026-12-12T10:53:59.882Z"
+    "atualizado_em": "2026-12-12T10:53:59.882Z",
+    "Autos - Inteiro teor": "Lacunas em peças secundárias",
+    "Autos - Peças essenciais sem texto": "",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "37"
    },
    "triagem": {},
    "producao": {},
@@ -444521,7 +445113,11 @@
   {
    "processo": "5000219-90.2024.4.03.6005",
    "origem": {
-    "atualizado_em": "2026-12-12T10:53:59.882Z"
+    "atualizado_em": "2026-12-12T10:53:59.882Z",
+    "Autos - Inteiro teor": "Peça essencial sem texto",
+    "Autos - Peças essenciais sem texto": "306635811 (Documento Comprobatório); 306635823 (Documento Comprobatório)",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "55"
    },
    "triagem": {},
    "producao": {},
@@ -444538,7 +445134,11 @@
   {
    "processo": "5000070-31.2023.4.03.6005",
    "origem": {
-    "atualizado_em": "2026-12-12T10:53:59.882Z"
+    "atualizado_em": "2026-12-12T10:53:59.882Z",
+    "Autos - Inteiro teor": "Peça essencial sem texto",
+    "Autos - Peças essenciais sem texto": "303291079 (Procuração/substabelecimento com reserva de poderes)",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "54"
    },
    "triagem": {},
    "producao": {},
@@ -444606,7 +445206,11 @@
   {
    "processo": "0000910-84.2013.4.03.6003",
    "origem": {
-    "atualizado_em": "2026-12-12T10:53:59.882Z"
+    "atualizado_em": "2026-12-12T10:53:59.882Z",
+    "Autos - Inteiro teor": "Completo",
+    "Autos - Peças essenciais sem texto": "",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "40"
    },
    "triagem": {},
    "producao": {},
@@ -444623,7 +445227,11 @@
   {
    "processo": "5000229-53.2018.4.03.6003",
    "origem": {
-    "atualizado_em": "2026-12-12T10:53:59.882Z"
+    "atualizado_em": "2026-12-12T10:53:59.882Z",
+    "Autos - Inteiro teor": "Completo",
+    "Autos - Peças essenciais sem texto": "",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "41"
    },
    "triagem": {},
    "producao": {},
@@ -444640,7 +445248,11 @@
   {
    "processo": "5006120-88.2023.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T10:53:59.882Z"
+    "atualizado_em": "2026-12-12T10:53:59.882Z",
+    "Autos - Inteiro teor": "Completo",
+    "Autos - Peças essenciais sem texto": "",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "42"
    },
    "triagem": {},
    "producao": {},
@@ -444810,7 +445422,11 @@
   {
    "processo": "5007705-31.2026.4.03.0000",
    "origem": {
-    "atualizado_em": "2026-12-12T10:53:59.882Z"
+    "atualizado_em": "2026-12-12T10:53:59.882Z",
+    "Autos - Inteiro teor": "Completo",
+    "Autos - Peças essenciais sem texto": "",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "21"
    },
    "triagem": {},
    "producao": {},
@@ -445133,7 +445749,11 @@
   {
    "processo": "5000162-71.2026.4.03.0001",
    "origem": {
-    "atualizado_em": "2026-12-12T10:53:59.882Z"
+    "atualizado_em": "2026-12-12T10:53:59.882Z",
+    "Autos - Inteiro teor": "Peça essencial sem texto",
+    "Autos - Peças essenciais sem texto": "378800244 (Petição Inicial)",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "30"
    },
    "triagem": {},
    "producao": {},
@@ -445150,7 +445770,11 @@
   {
    "processo": "0000750-85.2015.4.03.6004",
    "origem": {
-    "atualizado_em": "2026-12-12T10:53:59.882Z"
+    "atualizado_em": "2026-12-12T10:53:59.882Z",
+    "Autos - Inteiro teor": "Completo",
+    "Autos - Peças essenciais sem texto": "",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "19"
    },
    "triagem": {},
    "producao": {},
@@ -445218,7 +445842,11 @@
   {
    "processo": "5024625-17.2025.4.03.0000",
    "origem": {
-    "atualizado_em": "2026-12-12T10:53:59.882Z"
+    "atualizado_em": "2026-12-12T10:53:59.882Z",
+    "Autos - Inteiro teor": "Lacunas em peças secundárias",
+    "Autos - Peças essenciais sem texto": "",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "27"
    },
    "triagem": {},
    "producao": {},
@@ -445269,7 +445897,11 @@
   {
    "processo": "5008082-15.2024.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T10:53:59.882Z"
+    "atualizado_em": "2026-12-12T10:53:59.882Z",
+    "Autos - Inteiro teor": "Completo",
+    "Autos - Peças essenciais sem texto": "",
+    "Autos - Extraído em": "2026-11-24",
+    "Autos - Total": "75"
    },
    "triagem": {},
    "producao": {},
