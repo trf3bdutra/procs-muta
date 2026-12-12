@@ -3,7 +3,7 @@
  "versao": 1,
  "nome": "15/12/2026",
  "date": "2026-12-15",
- "atualizadoEm": "2026-12-12T06:30:48.290Z",
+ "atualizadoEm": "2026-12-12T10:23:58.957Z",
  "itens": [
   {
    "cnj": "5007018-67.2024.4.03.6000",
@@ -1581,7 +1581,7 @@
    "resultado": "",
    "dataMinuta": "",
    "dataCorrecao": "",
-   "dataLiberacao": "",
+   "dataLiberacao": "2026-12-12",
    "obs": "",
    "ctl": {
     "meta": "M2",
@@ -1627,10 +1627,10 @@
      "item": 32,
      "autos": 0
     },
-    "editadoPor": "Bruno",
+    "editadoPor": "Bruno · painel CMT",
     "intercor": "Retirado de pauta: Pedido de audiência de conciliação pendente. Processo conexo",
     "intercorTipo": "Retirado de pauta",
-    "editadoEm": "2026-12-12T03:10:42.182Z",
+    "editadoEm": "2026-12-12T10:23:58.957Z",
     "sopref": "Presencial"
    }
   },
