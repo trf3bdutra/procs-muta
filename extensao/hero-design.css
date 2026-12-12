@@ -2460,3 +2460,15 @@ html[data-tema=escuro] #gab .hp-cab2 .hp-tg2 i{background:#2e2742;color:#c8b6e6}
 #gab .hp-autos>h3 .hp-fbtn{margin-left:auto;height:24px;font-size:11px;letter-spacing:0;text-transform:none}
 #gab .hp-dres2{display:block}#gab .hp-dres2 select{font-weight:600}
 #gab .hp-dres2.r-ok select{color:#2f7340;border-color:#9cc9a6}#gab .hp-dres2.r-pa select{color:#9a6514;border-color:#dcc08a}#gab .hp-dres2.r-no select{color:#a8322a;border-color:#e3a59c}
+#gab .hp-cab2 .hp-car-add{margin-left:auto;font-size:11px}#gab .hp-cab2 .hp-car-add+small{margin-left:8px}
+/* 0.85.4 (pedido do gestor) · cores das etapas: minuta azul-claro, dúvida amarela, correção azul-forte, devolutiva amarela,
+   liberação (e envio/assinatura da monocrática) verde */
+#gab .hp-e.k-min{--hp-pet:#3f8fcc}#gab .hp-e.k-rev{--hp-pet:#1f4e8c}#gab .hp-e.k-env{--hp-pet:#2f7340}#gab .hp-e.k-ass{--hp-pet:#24613a}
+#gab .hp-ac[data-hp-ac=duv]{color:#9a6514;border-color:#e3cd94}#gab .hp-ac[data-hp-ac=duv].on{background:#c79a2b;border-color:#c79a2b;color:#fff}
+#gab .hp-ac[data-hp-ac=dev]{color:#9a6514;border-color:#e3cd94}#gab .hp-ac[data-hp-ac=dev].on{background:#c79a2b;border-color:#c79a2b;color:#fff}
+html[data-tema=escuro] #gab .hp-e.k-min{--hp-pet:#7cb8e6}html[data-tema=escuro] #gab .hp-e.k-rev{--hp-pet:#5b8fd6}html[data-tema=escuro] #gab .hp-e.k-env,html[data-tema=escuro] #gab .hp-e.k-ass{--hp-pet:#6eba8a}
+/* 0.85.4 · anotações no Acompanhamento como cartões das sinalizações; quadros de monitoramento especial */
+#gab .hp-sg.nt{border-left-color:#5c6b67}#gab .hp-sg-tp.nt{color:#3c4f4c;background:#ece9df}
+#gab .hp-cab2 .hp-at.hp-mn{background:#eef4f2;border-color:#bcd3ce}#gab .hp-cab2 .hp-at.hp-mn .hp-at-i{color:#235a55}
+#gab .hp-cab2 .hp-at.hp-mn-so{background:#f0eaf8;border-color:#cdbde6}#gab .hp-cab2 .hp-at.hp-mn-so .hp-at-i,#gab .hp-cab2 .hp-at.hp-mn-so b{color:#5b3f86}
+#gab .hp-cab2 .hp-at.hp-mn-sv{background:#fdf1ef;border-color:#ecbab2}#gab .hp-cab2 .hp-at.hp-mn-sv .hp-at-i,#gab .hp-cab2 .hp-at.hp-mn-sv b{color:#9b3a2e}

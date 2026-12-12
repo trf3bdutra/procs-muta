@@ -321,12 +321,17 @@ test('painel 0.82.8: Acompanhamento com sinalizações, notas e solicitações; 
     await pg.waitForFunction(() => /^✓/.test(String(window.MutaGabinete.V('triagem', 'O que falta sanar'))), null, { timeout: 5000 });
     /* 0.82.10: solicitação entra pelas sinalizações e grava o pedido; 0.84.3: aparece como cartão de contexto */
     await pg.selectOption('#gab #sn-tp', 'so:Preferência'); await pg.click('#gab [data-sn-inc]');
-    await pg.waitForFunction(() => /Sustentação oral ou preferência/i.test((document.querySelector('#gab #hp-aco .hp-cxs') || {}).textContent || ''), null, { timeout: 5000 });
+    /* 0.85.4: a sustentação ou preferência vira quadro no cabeçalho */
+    await pg.waitForFunction(() => /Sustentação[\s\S]*Preferência/i.test((document.querySelector('#gab .hp-cab2 .hp-mn-so') || {}).textContent || ''), null, { timeout: 5000 });
+    /* 0.85.4: a anotação entra pelo seletor das sinalizações e aparece no Acompanhamento */
+    await pg.selectOption('#gab #sn-tp', 'nt'); await pg.fill('#gab #sn-tx', 'Lembrar do laudo'); await pg.press('#gab #sn-tx', 'Enter');
+    await pg.waitForSelector('#gab #hp-aco .hp-sg.nt', { state: 'attached', timeout: 5000 });
+    assert.match(String(await pg.evaluate(() => window.MutaGabinete.V('origem', 'Observações'))), /Lembrar do laudo/);
     assert.equal(await pg.evaluate(() => window.MutaGabinete.V('pauta', 'Sustentação oral')), 'Preferência');
     /* 0.84.3: as sínteses ficam na faixa recolhível abaixo do detalhamento (que vai sem título, logo abaixo das partes) */
     /* 0.85.2: a síntese fática é um quadro abrível no cabeçalho; vazia, abre já para escrever */
     await pg.click('#gab .hp-car [data-hp-car-i="1"]'); /* 0.85.3: no bloco de questões e sínteses, a síntese fática */
-    await pg.click('#gab .hp-car .hp-cs [data-hp-ed="triagem.Síntese Fática"]');
+    await pg.click('#gab .hp-car .hp-car-add[data-hp-ed="triagem.Síntese Fática"]'); /* 0.85.4: vazia, o registrar fica na linha do alternador */
     await pg.fill('#gab .hp-cs [data-fk="triagem.Síntese Fática"]', 'Fatos do caso'); await pg.dispatchEvent('#gab .hp-cs [data-fk="triagem.Síntese Fática"]', 'change');
     await pg.click('#gab .hp-cs [data-hp-ed="triagem.Síntese Fática"]');
     await pg.waitForFunction(() => /Fatos do caso/.test([...document.querySelectorAll('#gab .hp-cs-t')].map(x => x.textContent).join(' ')), null, { timeout: 5000 });
