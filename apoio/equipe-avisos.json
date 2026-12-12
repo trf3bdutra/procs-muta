@@ -33,23 +33,6 @@
    "fixo": false
   },
   {
-   "id": "av-cmt-acesso-mxk2rkvr",
-   "time": "2026-12-12T07:09:56.727Z",
-   "user": "Painel do relator",
-   "title": "O relator entrou no painel",
-   "message": "Entrada em 12/12/2026, às 03:09.",
-   "link": "/cmt/",
-   "linkTxt": "Abrir o painel do relator",
-   "nivel": "info",
-   "painel": false,
-   "notificacao": true,
-   "para": [
-    "Bruno"
-   ],
-   "ate": "2026-12-19",
-   "fixo": false
-  },
-  {
    "id": "av-cmt-acesso-mxk41vml",
    "time": "2026-12-12T07:45:56.829Z",
    "user": "Painel do relator",
@@ -116,7 +99,24 @@
    ],
    "ate": "2026-12-19",
    "fixo": false
+  },
+  {
+   "id": "av-cmt-acesso-mxkfpkxw",
+   "time": "2026-12-12T13:12:18.500Z",
+   "user": "Painel do relator",
+   "title": "O relator entrou no painel",
+   "message": "Entrada em 12/12/2026, às 09:12.",
+   "link": "/cmt/",
+   "linkTxt": "Abrir o painel do relator",
+   "nivel": "info",
+   "painel": false,
+   "notificacao": true,
+   "para": [
+    "Bruno"
+   ],
+   "ate": "2026-12-19",
+   "fixo": false
   }
  ],
- "atualizadoEm": "2026-12-12T10:23:07.932Z"
+ "atualizadoEm": "2026-12-12T13:12:18.500Z"
 }
