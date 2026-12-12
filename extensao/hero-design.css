@@ -3230,3 +3230,20 @@ html[data-tema=escuro] #gab .hp.hp-pr .hp-cab2 .hp-tg2 b{background:var(--hp-acc
 #gab .hp.hp-pr .hp-mais-l .hp-mais-sel{color:var(--hp-verde,var(--hp-acc))}
 #gab#gab .hp.hp-pr .hp-pre2 .hp-pdc-tp{color:var(--hp-verde,var(--hp-acc))}
 #gab .hp.hp-pr .hp-pre2 .hp-pdc-at b{color:var(--hp-pet,var(--hp-acc))}
+/* 0.88.11 (pedido do gestor) · Leitura dos autos: as peças principais em lista; expedientes e movimentações numa linha só, ao fim */
+#gab .hp-au-in .hp-au-pc{margin:8px 0 0}
+#gab .hp-au-in .hp-au-st{margin:0 0 4px;font:600 9.5px/1.2 Inter,system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--p53-gold,#a57829)}
+#gab .hp-au-in .hp-au-st i,#gab .hp-au-in .hp-au-tg i{font:600 9.5px ui-monospace,Menlo,monospace;font-style:normal;color:var(--hp-rot,#5b666a);margin-left:3px}
+#gab .hp-au-in .hp-au-pl{list-style:none;margin:0;padding:0;display:grid;gap:2px}
+#gab .hp-au-in .hp-au-pl li{display:flex;align-items:baseline;gap:6px;min-width:0;font:12px/1.35 Inter,system-ui,sans-serif;color:var(--hp-tinta,#203b39)}
+#gab .hp-au-in .hp-au-pl li .hp-au-d{flex:none;width:6px;height:6px;border-radius:50%;transform:translateY(-1px)}
+#gab .hp-au-in .hp-au-pl li b{font-weight:600;white-space:nowrap}
+#gab .hp-au-in .hp-au-pl li small{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:10.5px;color:var(--hp-rot,#5b666a)}
+#gab .hp-au-in .hp-au-mais{margin-top:3px;font:600 11px Inter,system-ui,sans-serif}
+#gab .hp-au-in .hp-au-ft{display:flex;gap:6px;margin:10px 0 0;padding-top:8px;border-top:1px dashed var(--hp-linha,#d8d3c6)}
+#gab .hp-au-in .hp-au-tg{flex:1;display:flex;align-items:center;justify-content:space-between;gap:6px;height:26px;padding:0 9px;border:1px solid var(--hp-linha,#d8d3c6);border-radius:6px;background:transparent;font:600 11px Inter,system-ui,sans-serif;color:var(--hp-tinta,#203b39);cursor:pointer}
+#gab .hp-au-in .hp-au-tg[aria-expanded=true]{border-color:var(--p53-gold,#a57829);box-shadow:inset 0 -2px 0 var(--p53-gold,#a57829)}
+#gab .hp-au-in .hp-au-ls{margin-top:6px;max-height:220px;overflow:auto}
+#gab .hp-au-in .hp-au-ls ol{margin:0;padding-left:18px;font:11.5px/1.4 Inter,system-ui,sans-serif;color:var(--hp-tinta,#203b39)}
+#gab .hp-au-in .hp-au-ls li b{font:600 10.5px ui-monospace,Menlo,monospace;color:var(--hp-rot,#5b666a)}
+html[data-tema=escuro] #gab .hp-au-in .hp-au-st{color:var(--p53-gold,#e6c27a)}

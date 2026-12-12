@@ -326,6 +326,18 @@ test('painel 0.82.8: Acompanhamento com sinalizações, notas e solicitações; 
     /* 0.85.3: ficha completa no cartão dos autos; os precedentes relacionados saíram da aba Caso (Gerador e Repertório) */
     assert.deepEqual(await pg.$$eval('#gab .hp-sl-nav .hp-sl-d', L => L.map(x => x.title)), ['Origem e 1º grau', 'Recursos e peças', 'Matéria e indexação'] /* 0.88.2: verso unificado e ordenado */); /* 12/12/2026: o inteiro teor entra em Recursos e peças; campos do Roteiro antigo (0.73) recolhidos */
     assert.ok(await pg.$('#gab .hp-verso .hp-au-bx .hp-au'), '0.88.4: a leitura dos autos no lugar das Etapas');
+    /* 0.88.11: as peças principais em lista; expedientes e movimentações numa linha só, ao fim, cada um abre a lista abaixo */
+    await pg.evaluate(() => { const c = window.MutaGabinete.cnj(); window.MutaAutos._carregar({ numero: c, itens: [
+      { data: '10/03/2026', docs: [{ id: '300000001', tipo: 'Apelação' }, { id: '300000002', tipo: 'Procuração' }], movs: ['Juntada de petição'] },
+      { data: '01/02/2026', docs: [{ id: '200000001', tipo: 'Sentença' }], movs: ['Expedida intimação', 'Decorrido prazo'] },
+      { data: '05/01/2026', docs: [{ id: '100000001', tipo: 'Petição Inicial' }], movs: [] }] }, {}); window.MutaGabinete.render(); });
+    await pg.waitForSelector('#gab .hp-verso .hp-au-bx .hp-au-pl li', { timeout: 5000 });
+    assert.deepEqual(await pg.$$eval('#gab .hp-verso .hp-au-pl li b', L => L.map(x => x.textContent)), ['Petição inicial', 'Sentença', 'Apelação']);
+    assert.deepEqual(await pg.$$eval('#gab .hp-verso .hp-au-ft .hp-au-tg', L => L.map(x => x.textContent.replace(/\s+/g, ' ').trim())), ['Expedientes 2', 'Movimentações 3']);
+    assert.equal(await pg.$('#gab .hp-verso .hp-au-ls'), null);
+    await pg.click('#gab .hp-verso [data-hp-aumv="ex"]');
+    await pg.waitForSelector('#gab .hp-verso .hp-au-ls li', { timeout: 5000 });
+    assert.equal(await pg.$$eval('#gab .hp-verso .hp-au-ls li', L => L.length), 2);
     assert.equal(await pg.$('#gab #hp-prec'), null);
     await pg.click('#gab .hp-vira'); /* volta à frente do painel do objeto */
     await pg.click('#gab [data-hp-snnovo]'); /* 0.85.8: o criador abre pelo + do título */ await pg.selectOption('#gab #sn-tp', 'av'); await pg.fill('#gab #sn-tx', 'Parte idosa'); await pg.press('#gab #sn-tx', 'Enter');

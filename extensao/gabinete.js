@@ -255,7 +255,7 @@ function agoraBr() { var d = new Date(); return pad2(d.getDate()) + '/' + pad2(d
 function sim(v) { return /^(sim|s|true)$/i.test(S(v)); }
 var SV = function (d, n) { return '<svg viewBox="0 0 24 24" width="' + (n || 16) + '" height="' + (n || 16) + '" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + d + '</svg>'; };
 var IC = { tri: '<path d="M3 5h18l-7 8v6l-4 2v-8z"/>', min: '<path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/>', rev: '<path d="M20 6 9 17l-5-5"/>', env: '<path d="M22 2 11 13"/><path d="M22 2 15 22l-4-9-9-4z"/>',
-  ass: '<path d="M3 21c3-1 5-4 6-7l3 3c-3 1-6 3-7 6z"/><path d="M14 4l6 6-5 5-6-6z"/>', et: '<path d="M4 12h4l3-8 4 16 3-8h2"/>', pt: '<circle cx="9" cy="8" r="3"/><path d="M3 20c0-3 3-5 6-5s6 2 6 5"/><circle cx="17" cy="9" r="2.5"/><path d="M15 15c3 0 6 1.5 6 4"/>',
+  ass: '<path d="M4 17c3-1 4-6 7-6s2 4 5 4 3-3 4-4"/><path d="M4 21h16"/>', et: '<path d="M4 12h4l3-8 4 16 3-8h2"/>', pt: '<circle cx="9" cy="8" r="3"/><path d="M3 20c0-3 3-5 6-5s6 2 6 5"/><circle cx="17" cy="9" r="2.5"/><path d="M15 15c3 0 6 1.5 6 4"/>',
   sn: '<path d="M5 21V4h11l-1.5 4L16 12H5"/>', nt: '<path d="M5 4h14v16H5z"/><path d="M9 9h6M9 13h6M9 17h3"/>', dc: '<path d="M12 3v18M5 7h14M7 7l-3 7h6zM17 7l-3 7h6z"/>' };
 function etapas() {
   var mono = destino() === 'monocratica', d = function (k) { return S(V('producao', k)); };
@@ -2199,7 +2199,12 @@ function hpAutosCard(fic,dentro){var AU=window.MutaAutos,A=AU&&AU.estado?AU.esta
   /* 12/12/2026 (pedido do gestor): movimentações e expedientes da linha do tempo do PJe, gravados com o inteiro teor */
   var MV=meu&&AU.movimentos?AU.movimentos():[],EXP=/EXPEDI|INTIMA|CITA[ÇC]|DECORRID|PUBLICAD|DISPONIBILIZAD|CI[ÊE]NCIA|PRAZO|CARTA|MANDADO|OF[ÍI]CIO|NOTIFICA/i,EX=MV.filter(function(m){return EXP.test(m.t);});
   var li=function(m){return '<li><b>'+esc(m.data+(m.hora?' '+m.hora:''))+'</b> '+esc(m.t)+'</li>';};
-  var mvH=MV.length?'<details class="hp-au-mv"><summary>Expedientes <i>'+EX.length+'</i></summary>'+(EX.length?'<ol>'+EX.map(li).join('')+'</ol>':'<p class="hp-vz">Nenhum na linha do tempo.</p>')+'</details><details class="hp-au-mv"><summary>Movimentações <i>'+MV.length+'</i></summary><ol>'+MV.map(li).join('')+'</ol></details>':'';
+  /* 0.88.11 (pedido do gestor): primeiro as peças principais; expedientes e movimentações numa linha só, ao fim (cada um abre a lista abaixo) */
+  var PP=meu&&AU.pecasPrincipais?AU.pecasPrincipais():[],ppH='';
+  if(PP.length){var lim=G.hpAuPpTodas?PP.length:10;ppH='<div class="hp-au-pc"><p class="hp-au-st">Peças principais <i>'+PP.length+'</i></p><ol class="hp-au-pl">'+PP.slice(0,lim).map(function(d){return '<li title="'+esc(d.tipo+(d.lido?' · texto lido':' · texto ainda não lido'))+'"><span class="hp-au-d '+(d.lido?'ok':'pd')+'" aria-hidden="true"></span><b>'+esc(d.rot)+'</b><small>'+esc([brD(d.data),d.id?'ID '+d.id:''].filter(Boolean).join(' · '))+'</small></li>';}).join('')+'</ol>'+(PP.length>lim?'<button type="button" class="lnk hp-au-mais" data-hp-aupp>+ '+(PP.length-lim)+' peça'+(PP.length-lim===1?'':'s')+'</button>':'')+'</div>';}
+  var ab=G.hpAuMv==='ex'||G.hpAuMv==='mv'?G.hpAuMv:'',LS=ab==='ex'?EX:MV;
+  var mvH=MV.length?'<div class="hp-au-ft" role="group" aria-label="Linha do tempo do PJe"><button type="button" class="hp-au-tg" data-hp-aumv="ex" aria-expanded="'+(ab==='ex')+'">Expedientes <i>'+EX.length+'</i></button><button type="button" class="hp-au-tg" data-hp-aumv="mv" aria-expanded="'+(ab==='mv')+'">Movimentações <i>'+MV.length+'</i></button></div>'+(ab?'<div class="hp-au-ls">'+(LS.length?'<ol>'+LS.map(li).join('')+'</ol>':'<p class="hp-vz">Nenhum na linha do tempo.</p>')+'</div>':''):'';
+  mvH=ppH+mvH;
   if(dentro)return '<div class="hp-au-in"><p class="hp-au-t">Autos · inteiro teor</p><div class="hp-au"><span class="hp-au-d '+(sig?'sg':meu?'ok':'pd')+'" aria-hidden="true"></span><p>'+esc(st)+(al?' <b class="hp-au-al">'+al+' a conferir</b>':'')+'</p>'+(sig||lendo?'':'<button type="button" class="btn line sm" data-au="ler">'+(meu?'Reler':'Ler agora')+'</button>')+'</div>'+mvH+'</div>';
   return '<section class="hp-sec hp-autos"><h3><em>▤</em>Autos · inteiro teor'+(fic?'<button type="button" class="btn line sm hp-fbtn" data-hp-ficha title="Abrir a ficha completa do processo no Ex Officio">Ficha completa ↗</button>':'')+'</h3><div class="hp-au"><span class="hp-au-d '+(sig?'sg':meu?'ok':'pd')+'" aria-hidden="true"></span><p>'+esc(st)+(al?' <b class="hp-au-al">'+al+' a conferir</b>':'')+'</p>'+(sig||lendo?'':'<button type="button" class="btn line sm" data-au="ler">'+(meu?'Reler':'Ler agora')+'</button>')+'</div></section>';}
 /* ícones das sinalizações, os mesmos do painel da Pauta: intercorrência (alerta), pendência (ampulheta), aviso (informação) */
@@ -2992,6 +2997,8 @@ caixa.addEventListener('click', function (e) {
   if (b.dataset.au != null) { if (window.MutaAutos) window.MutaAutos.clique(b); return; }
   if (b.dataset.hpEt != null) { hpMarcarEtapa(Number(b.dataset.hpEt)); return; }
   if (b.dataset.hpCar || b.dataset.hpCarI != null) { G.hpCarI = b.dataset.hpCarI != null ? Number(b.dataset.hpCarI) : Math.max(0, Math.min(2, (G.hpCarI || 0) + Number(b.dataset.hpCar))); render(); return; }
+  if (b.dataset.hpAumv) { G.hpAuMv = G.hpAuMv === b.dataset.hpAumv ? '' : b.dataset.hpAumv; render(); return; }
+  if (b.hasAttribute('data-hp-aupp')) { G.hpAuPpTodas = true; render(); return; }
   if (b.dataset.hpAtab) { var ka = b.dataset.hpAtab; G.hpAtAb = G.hpAtAb === ka ? '' : ka; if (G.hpAtAb && ka !== 'carac') { var fid = 'triagem.' + (ka === 'sf' ? 'Síntese Fática' : 'Síntese Processual'); G.hpEd = G.hpEd || {}; if (!S(V('triagem', ka === 'sf' ? 'Síntese Fática' : 'Síntese Processual'))) G.hpEd[fid] = true; } render(); var fa = caixa.querySelector('.hp-atp textarea,.hp-atp input'); if (fa) fa.focus(); return; }
   if (b.hasAttribute('data-hp-h932')) { G.hp = 'pro'; render(); var hh = caixa.querySelector('.hp-dhip'); if (hh) hh.scrollIntoView({ block: 'center' }); return; }
   if (b.dataset.hpAc != null) { G.hpAc = G.hpAc === b.dataset.hpAc ? '' : b.dataset.hpAc; G.hpAcEl = null; G.hpAcMsg = ''; render(); var fi = caixa.querySelector('#hp-acp textarea,#hp-acp select,#hp-acp input'); if (fi) fi.focus(); return; }
