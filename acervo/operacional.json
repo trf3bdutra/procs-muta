@@ -6,7 +6,7 @@
   "arquivo": "acervo/fonte.json",
   "chave": "processo"
  },
- "atualizado_em": "2026-12-12T12:07:30.936Z",
+ "atualizado_em": "2026-12-12T12:08:27.790Z",
  "registros": [
   {
    "processo": "0000011-75.2025.4.03.6000",
@@ -203242,17 +203242,38 @@
    "processo": "5001982-10.2025.4.03.6000",
    "origem": {
     "Sentença - Decisão": "",
-    "Sentença - ID": "",
+    "Sentença - ID": "404878192",
     "Sentença - Honorários": "",
     "Sentença - Custas": "",
     "Sentença - Resultado": "",
     "Sentença - Fundamento": "",
     "Sentença - Providências": "",
-    "Contrarrazões - Situação": "",
+    "Contrarrazões - Situação": "apresentadas",
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-16T18:02:28.528Z"
+    "atualizado_em": "2026-12-12T12:08:27.790Z",
+    "Sentença - Data": "2026-07-01",
+    "Origem - Juízo": "4ª Vara Federal de Campo Grande Rua Delegado",
+    "Recursos": [
+     {
+      "parte": "UP IDEIAS INTELIGENCIA URBANA LTDA",
+      "ids": "404878193",
+      "data": "2026-07-24",
+      "preliminares": "improcedência da preliminar de carência de ação",
+      "teses": "dissonância entre a premissa fática da sentença e os documentos oficiais do TRE/MS já constantes dos autos\nfato constitutivo superveniente: a efetiva liberação administrativa do sald o no curso do processo\ninversão dos ônus de sucumbência pelo princ ípio da causalidade\nmanutenção do pedido de indenização por danos materiais",
+      "pedidos": "o conhecimento e provimento do presente recurso, para reformar integralmente a r. sentença, e, em consequência: a.1) rejeitar a preliminar de carência de ação\na consideração do fato constitutivo superveniente e do documento novo juntado perante o Juízo a quo, nos termos do art. 493 c/c art. 1.014 do CPC\na produção de todas as provas em direito admitidas, caso necessário"
+     }
+    ],
+    "Contrarrazões": [
+     {
+      "parte": "União",
+      "ids": "404878198",
+      "data": "2026-09-24",
+      "teses": "impugnação às razões de apelação das informações prestadas pelo tribunal regional eleitoral do mato grosso do sul",
+      "pedidos": "Diante de todo o exposto, a União requer seja negado provimento ao recurso de apelação, mantendo-se na íntegra a r. Sentença de origem. São Paulo, 24 de setembro de 2026. CRISTIANE BLANES ADVOGADO DA UNIÃO"
+     }
+    ]
    },
    "triagem": {
     "Urgência": "",
@@ -203266,7 +203287,7 @@
     "Tempest - Prazo legal": "",
     "Tempest - Dobro": "",
     "Tempest - Suspensões": "",
-    "Tipo de Julgamento": "",
+    "Tipo de Julgamento": "Apelação",
     "Hipóteses Monocrática": "",
     "Tempestividade": "",
     "Preparo": "",
@@ -203338,7 +203359,8 @@
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
     "sessoes": []
-   }
+   },
+   "controles": {}
   },
   {
    "processo": "5001989-02.2025.4.03.6000",
