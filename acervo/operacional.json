@@ -6,7 +6,7 @@
   "arquivo": "acervo/fonte.json",
   "chave": "processo"
  },
- "atualizado_em": "2026-12-12T11:46:23.646Z",
+ "atualizado_em": "2026-12-12T11:46:32.650Z",
  "registros": [
   {
    "processo": "0000011-75.2025.4.03.6000",
@@ -18596,7 +18596,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-12T10:53:59.882Z",
+    "atualizado_em": "2026-12-12T11:46:32.650Z",
     "Sentença - Data": "02/06/2023",
     "Origem - Juízo": "1ª Vara Federal de Dourados",
     "Recursos": [
@@ -18710,8 +18710,8 @@
     "CORRETOR": "Bruno",
     "CORRIGIDO": "2026-12-11",
     "Data da Revisão": "2026-12-11",
-    "LIBERADO": "",
-    "Data da Liberação": "",
+    "LIBERADO": "Sim",
+    "Data da Liberação": "2026-12-12",
     "Rev - Atenção": "",
     "Tópico-síntese": "",
     "Rev - Ementa": "",
