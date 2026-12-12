@@ -6,7 +6,7 @@
   "arquivo": "acervo/fonte.json",
   "chave": "processo"
  },
- "atualizado_em": "2026-12-12T05:50:09.050Z",
+ "atualizado_em": "2026-12-12T05:51:44.345Z",
  "registros": [
   {
    "processo": "0000011-75.2025.4.03.6000",
@@ -78689,7 +78689,7 @@
     "Responsável": "",
     "Próxima ação": "Definir a suficiência da intimação sobre o preparo",
     "Observações": "",
-    "atualizado_em": "2026-12-12T03:17:48.760Z",
+    "atualizado_em": "2026-12-12T05:51:44.344Z",
     "Origem - Juízo": "Vara Federal de Dourados",
     "Recursos": [
      {
@@ -78721,7 +78721,29 @@
     "Autos - Extraído em": "2026-11-20",
     "Autos - Total": "11",
     "Autos - Inteiro teor": "Completo",
-    "Autos - Peças essenciais sem texto": ""
+    "Autos - Peças essenciais sem texto": "",
+    "Outras peças": [
+     {
+      "tipo": "Decisão",
+      "ids": "385908755",
+      "data": "2026-07-13"
+     },
+     {
+      "tipo": "Petição intercorrente",
+      "ids": "381203870",
+      "data": "2026-07-01"
+     },
+     {
+      "tipo": "Petição intercorrente",
+      "ids": "380881212",
+      "data": "2026-06-17"
+     },
+     {
+      "tipo": "Certidão",
+      "ids": "380428493",
+      "data": "2026-06-15"
+     }
+    ]
    },
    "triagem": {
     "Urgência": "Antecipação da tutela recursal",
