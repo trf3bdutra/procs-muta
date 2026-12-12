@@ -125,8 +125,62 @@ def _get(params, tentativas=3):
             time.sleep(3 * (k + 1))
 
 
-def ler(org, inicio, fim, texto_integral=False, pausa=1.0, log=print):
-    """Lê o DJEN dia a dia para um órgão, de inicio a fim (date), e devolve os registros compactos sem repetição."""
+def _iso(v):
+    """Data do DJEN (AAAA-MM-DD, DD/MM/AAAA ou com hora) → AAAA-MM-DD."""
+    v = str(v or "").strip()
+    m = re.match(r"(\d{4})-(\d{2})-(\d{2})", v)
+    if m:
+        return m.group(0)
+    m = re.match(r"(\d{2})/(\d{2})/(\d{4})", v)
+    return f"{m.group(3)}-{m.group(2)}-{m.group(1)}" if m else ""
+
+
+def assinatura_iso(link):
+    """Data da assinatura (AAAA-MM-DD) lida do número do documento no link do PJe (x=AAMMDD…)."""
+    m = re.search(r"x=(\d{6})", link or "")
+    return f"20{m.group(1)[:2]}-{m.group(1)[2:4]}-{m.group(1)[4:6]}" if m else ""
+
+
+RX_SANEIA = [(re.compile(r"\b\d{3}\.\d{3}\.\d{3}-\d{2}\b"), "[CPF]"),
+             (re.compile(r"[\w.+-]+@[\w-]+(?:\.[\w-]+)+"), "[e-mail]"),
+             (re.compile(r"\(\d{2}\)\s?9?\d{4}-?\d{4}"), "[telefone]")]
+
+
+def saneia(t):
+    """Tira CPF, e-mail e telefone (o procs-muta é público; mesma regra de acervo/fonte.json › saneamento)."""
+    for rx, sub in RX_SANEIA:
+        t = rx.sub(sub, t or "")
+    return t
+
+
+def bruto(item):
+    """Item do DJEN → comunicação para o acervo fonte (acervo/djen): todos os tipos, sem o texto integral.
+
+    Guarda o que a API traz de cada comunicação; o texto fica só no começo (400 caracteres), e o documento
+    inteiro segue no link do PJe. Campos ausentes na API ficam vazios."""
+    t = norm(item.get("texto"))
+    dest = [{"nome": norm(d.get("nome")), "polo": norm(d.get("polo"))}
+            for d in (item.get("destinatarios") or []) if isinstance(d, dict) and norm(d.get("nome"))]
+    adv = []
+    for a in (item.get("destinatarioadvogados") or []):
+        a = (a.get("advogado") if isinstance(a, dict) and isinstance(a.get("advogado"), dict) else a) or {}
+        if isinstance(a, dict) and norm(a.get("nome")):
+            adv.append({"nome": norm(a.get("nome")), "oab": norm(a.get("numero_oab")), "uf": norm(a.get("uf_oab"))})
+    return {"id": item.get("id"), "g": item.get("idOrgao"), "o": norm(item.get("nomeOrgao")),
+            "p": norm(item.get("numeroprocessocommascara") or item.get("numero_processo")),
+            "t": norm(item.get("tipoDocumento")), "tc": norm(item.get("tipoComunicacao")),
+            "d": _iso(item.get("data_disponibilizacao") or item.get("datadisponibilizacao")),
+            "a": assinatura_iso(item.get("link")), "c": norm(item.get("nomeClasse")), "cc": item.get("codigoClasse"),
+            "l": item.get("link") or "", "nc": item.get("numeroComunicacao"), "h": item.get("hash") or "",
+            "m": norm(item.get("meiocompleto") or item.get("meio")), "st": norm(item.get("status")),
+            "dest": dest, "adv": adv, "rel": relator(t) or relator_corpo(t), "n": len(t), "ini": saneia(t[:400])}
+
+
+def ler(org, inicio, fim, texto_integral=False, pausa=1.0, log=print, todos=None):
+    """Lê o DJEN dia a dia para um órgão, de inicio a fim (date), e devolve os registros compactos sem repetição.
+
+    Com uma lista em `todos`, acrescenta a ela, na mesma leitura, todas as comunicações do órgão (qualquer tipo,
+    formato de `bruto`), para o acervo fonte; a repetição por destinatário se resolve na junção."""
     vistos, out, erros = set(), [], []
     d = inicio
     while d <= fim:
@@ -140,6 +194,8 @@ def ler(org, inicio, fim, texto_integral=False, pausa=1.0, log=print):
                 break
             itens = j.get("items") or []
             for it in itens:
+                if todos is not None:
+                    todos.append(bruto(it))
                 if not interessa(it.get("tipoDocumento")):
                     continue
                 k = (it.get("numero_processo"), it.get("tipoDocumento"), len(norm(it.get("texto"))))

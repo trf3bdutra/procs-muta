@@ -3,7 +3,8 @@ name: Acervo fonte · atualizar
 # acervo/entrada/AAAAMMDD-HHMMSS-xxxx.json (planilhas do dia com o papel de cada uma). Processa TODAS as cargas
 # pendentes, na ordem de envio, com scripts/painel/atualizar_fonte.py, e grava num commit; se o repositório andar
 # no meio, relê e refaz (até 3 vezes). Carga que o script recusar vai para acervo/entrada/recusadas/ com o motivo.
-# Depois, num passo separado, o DataJud complementa quem já está na fonte (não acrescenta processos).
+# Depois, em passos separados, o histórico do DJEN (acervo/djen, scripts/djen/fonte_djen.py) e o DataJud complementam
+# quem já está na fonte (não acrescentam processos).
 on:
   push:
     branches: [main]
@@ -28,8 +29,10 @@ jobs:
         with: { ref: main }
       - uses: actions/setup-python@v5
         with: { python-version: '3.12' }
-      - name: Testes do DataJud
-        run: python3 -m unittest discover -s scripts/datajud -p 'test_sincronizar_banco.py' -v
+      - name: Testes do DataJud, do DJEN e das movimentações de tarefa
+        run: |
+          python3 -m unittest discover -s scripts/datajud -p 'test_sincronizar_banco.py' -v
+          python3 -m unittest scripts/painel/test_movimentos_tarefa.py scripts/djen/test_fonte_djen.py -v
       - name: Regra do acervo (cargas pendentes, em ordem) e gravação
         run: |
           git config user.name 'acervo-fonte[bot]'
@@ -38,6 +41,7 @@ jobs:
             git fetch -q origin main && git reset -q --hard origin/main
             CARGAS=$(ls acervo/entrada/*.json 2>/dev/null | sort)
             if [ -z "$CARGAS" ]; then echo 'Sem carga pendente.'; exit 0; fi
+            cp acervo/fonte.json /tmp/fonte-antes.json
             NOMES=""
             for f in $CARGAS; do
               n=$(basename "$f" .json)
@@ -48,12 +52,26 @@ jobs:
                 git mv "$f" "acervo/entrada/recusadas/$n.json"; tail -5 "/tmp/$n.log" > "acervo/entrada/recusadas/$n.txt"; NOMES="$NOMES $n(recusada)"
               fi
             done
+            # histórico das movimentações de tarefa (acervo/movimentos/tarefas.json.gz) e colunas "Tarefa · …"
+            python3 scripts/painel/movimentos_tarefa.py --antes /tmp/fonte-antes.json --aplicar || echo 'Movimentações de tarefa: falhou (a carga segue).'
             git add -A acervo
             git commit -q -m "Acervo fonte: regra do gabinete ($(TZ=America/Cuiaba date +%d/%m/%Y\ %H:%M)) · cargas:$NOMES"
             if git push -q origin HEAD:main; then exit 0; fi
             echo "O repositório andou durante o processamento; tentativa $tentativa refeita."
           done
           exit 1
+      - name: DJEN (reaplica o histórico guardado a quem entrou na fonte)
+        continue-on-error: true
+        run: |
+          for tentativa in 1 2 3; do
+            git fetch -q origin main && git reset -q --hard origin/main
+            [ -f acervo/djen/processos.json.gz ] || { echo 'Sem histórico do DJEN.'; exit 0; }
+            python3 scripts/djen/fonte_djen.py --so-fonte --aplicar > /tmp/djen.log || { cat /tmp/djen.log; exit 1; }
+            git add -A acervo/fonte.json acervo/fonte.csv acervo/operacional.json acervo/djen/ultimo-relatorio.json
+            if git diff --cached --quiet; then echo 'DJEN: nada mudou.'; exit 0; fi
+            git commit -q -m "Acervo fonte: DJEN para quem entrou ($(TZ=America/Cuiaba date +%d/%m/%Y\ %H:%M))"
+            if git push -q origin HEAD:main; then exit 0; fi
+          done
       - name: DataJud (só complementa quem já está na fonte)
         if: github.event_name == 'push' || inputs.datajud
         continue-on-error: true

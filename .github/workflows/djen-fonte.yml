@@ -1,0 +1,47 @@
+name: DJEN · acervo fonte
+# A coleta diária no computador do gabinete (scripts/jurisprudencia/coletar_djen.py) grava as comunicações do Gab. A
+# publicadas no DJEN em acervo/djen/entrada/*.json.gz. Este workflow junta os lotes pendentes no histórico
+# (acervo/djen/processos.json.gz) e completa as colunas "DJEN · …" de quem já está no acervo fonte
+# (scripts/djen/fonte_djen.py). Não acrescenta nem tira processos da fonte. Na ficha (acervo/operacional.json), registra
+# em campo vazio a assinatura e a publicação da monocrática e do acórdão achados no DJEN. Se o repositório andar no
+# meio, refaz (3x).
+on:
+  push:
+    branches: [main]
+    paths: ["acervo/djen/entrada/*.json.gz"]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: acervo-fonte
+  cancel-in-progress: false
+jobs:
+  juntar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v5
+        with: { ref: main }
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - uses: actions/setup-node@v4
+        with: { node-version: '20' }
+      - name: Testes
+        run: python3 -m unittest scripts/djen/test_fonte_djen.py -v
+      - name: Junção e gravação
+        run: |
+          git config user.name 'djen-fonte[bot]'
+          git config user.email 'djen-fonte[bot]@users.noreply.github.com'
+          for tentativa in 1 2 3; do
+            git fetch -q origin main && git reset -q --hard origin/main
+            if ! ls acervo/djen/entrada/*.json.gz >/dev/null 2>&1; then echo 'Sem lote pendente.'; exit 0; fi
+            python3 scripts/djen/fonte_djen.py --aplicar > /tmp/djen.log || { cat /tmp/djen.log; exit 1; }
+            cat /tmp/djen.log
+            git add -A acervo/djen acervo/fonte.json acervo/fonte.csv acervo/operacional.json
+            if git diff --cached --quiet; then echo 'Nada mudou.'; exit 0; fi
+            RES=$(python3 -c "import json;r=json.load(open('acervo/djen/ultimo-relatorio.json'));f=r['fonte'];print(f\"{r['documentos_novos']} documentos novos; fonte: {f['com_djen_novos']} com DJEN pela 1ª vez, {f['atualizados']} atualizados; ficha: {r['ficha']['registrados']} assinaturas ou publicações\")")
+            git commit -q -m "Acervo fonte: DJEN ($(TZ=America/Cuiaba date +%d/%m/%Y\ %H:%M)) · $RES"
+            if git push -q origin HEAD:main; then exit 0; fi
+            echo "O repositório andou durante a junção; tentativa $tentativa refeita."
+          done
+          exit 1

@@ -27,7 +27,7 @@ test('página gerada: Collegium com a fonte própria e sem os precedentes do Rel
   const p=path.join(root,'apoio/modus-operandi/collegium.html');
   if(!fs.existsSync(p))return; // gerada pelo build (CI e rotina de coleta)
   const h=fs.readFileSync(p,'utf8');
-  assert.ok(h.includes('<title>Collegium'));
+  assert.ok(h.includes('<title>Amicus'),'o Collegium publicado se chama Amicus desde 11/12/2026');
   assert.ok(h.includes('window.EMENT_FONTE="/collegium/"'));
   const m=h.match(/<script type="application\/octet-stream" id="base-gz">([^<]+)<\/script>/);
   assert.ok(m,'base embutida');

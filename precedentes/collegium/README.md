@@ -37,4 +37,5 @@ Diário de Justiça Eletrônico Nacional (DJEN, CNJ), API pública `comunicaapi.
 
 `scripts/jurisprudencia/coletar_djen.py` (rotina no computador do gabinete; o DJEN não responde do ambiente
 em nuvem) lê o DJEN dia a dia desde a última coleta menos 30 dias e chama `scripts/jurisprudencia/collegium.py`.
+Roteiro das rotinas agendadas (diária pelo DJEN, semanal pela Base do TRF-3): `scripts/jurisprudencia/ROTINA.md`.
 Para acrescentar um lote já colhido: `python3 scripts/jurisprudencia/collegium.py LOTE.json --coleta AAAA-MM-DD --criterio "…"`.
