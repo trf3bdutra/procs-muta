@@ -6,7 +6,7 @@
   "arquivo": "acervo/fonte.json",
   "chave": "processo"
  },
- "atualizado_em": "2026-12-12T00:00:37.371Z",
+ "atualizado_em": "2026-12-12T00:11:16.771Z",
  "registros": [
   {
    "processo": "0000011-75.2025.4.03.6000",
@@ -287453,7 +287453,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-11T14:47:42.947Z",
+    "atualizado_em": "2026-12-12T00:11:16.771Z",
     "Sentença - Data": "13/02/2026",
     "Autos - Inteiro teor": "Peça essencial sem texto",
     "Autos - Peças essenciais sem texto": "392611815 (Outras peças)",
@@ -287479,7 +287479,7 @@
     "AJG": "Deferida",
     "DPU (controle)": "",
     "Representação": "Regular",
-    "ID da Procuração": "",
+    "ID da Procuração": "392611815",
     "Impedimento / Suspeição": "",
     "Observação do Impedimento": "",
     "Regularidade": "Representação ainda não verificada.",
@@ -287576,7 +287576,8 @@
       "resultado": ""
      }
     ]
-   }
+   },
+   "controles": {}
   },
   {
    "processo": "5006654-32.2023.4.03.6000",
