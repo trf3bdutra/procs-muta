@@ -3,7 +3,7 @@
  "versao": 1,
  "nome": "15/12/2026",
  "date": "2026-12-15",
- "atualizadoEm": "2026-12-12T11:46:15.095Z",
+ "atualizadoEm": "2026-12-12T11:46:22.605Z",
  "itens": [
   {
    "cnj": "5007018-67.2024.4.03.6000",
@@ -2456,7 +2456,7 @@
    "resultado": "",
    "dataMinuta": "2026-12-08",
    "dataCorrecao": "2026-12-11",
-   "dataLiberacao": "",
+   "dataLiberacao": "2026-12-12",
    "obs": "",
    "ctl": {
     "resJulg": "Proposta: [VALIDAR paradigma] apelação do COREN/MS só quanto aos honorários fixados contra o conselho [VALIDAR: contrarrazões do Município não localizadas]",
@@ -2484,8 +2484,8 @@
       }
      ]
     },
-    "editadoPor": "Bruno",
-    "editadoEm": "2026-12-11T23:46:44.008Z",
+    "editadoPor": "Bruno · painel CMT",
+    "editadoEm": "2026-12-12T11:46:22.605Z",
     "lote": {
      "id": "1512-2s",
      "item": 49,
