@@ -3,7 +3,7 @@
  "versao": 1,
  "nome": "15/12/2026",
  "date": "2026-12-15",
- "atualizadoEm": "2026-12-12T11:48:18.115Z",
+ "atualizadoEm": "2026-12-12T11:48:26.914Z",
  "itens": [
   {
    "cnj": "5007018-67.2024.4.03.6000",
@@ -4284,7 +4284,7 @@
    "resultado": "",
    "dataMinuta": "2026-12-10",
    "dataCorrecao": "2026-12-11",
-   "dataLiberacao": "",
+   "dataLiberacao": "2026-12-12",
    "obs": "",
    "ctl": {
     "resJulg": "Proposta: [VALIDAR paradigma] apelação do impetrante contra a sentença (continência com outra ação); parecer do MPF (ID 383834737)",
@@ -4293,8 +4293,8 @@
      "obsGeral": "Sentença (ID 380398825).",
      "pendencias": []
     },
-    "editadoPor": "Bruno",
-    "editadoEm": "2026-12-11T23:49:53.891Z",
+    "editadoPor": "Bruno · painel CMT",
+    "editadoEm": "2026-12-12T11:48:26.914Z",
     "lote": {
      "id": "1512-2s",
      "item": 83,
