@@ -2812,3 +2812,8 @@ html[data-tema=escuro] #gab#gab .hp-cab2 .hp-bx.hp-et{--etb:#132835}
 #min-conf>#hero-ger-dock.mc-b{padding:8px 10px 12px!important}
 #min-conf>#hero-ger-dock .hero-ger-parts{display:flex;flex-direction:column;gap:6px}
 #min-conf>.mc-b .ger-prec>summary,#min-conf>.mc-b .ger-prec>summary *{font:600 9.5px/1.2 var(--ex-mono,ui-monospace,SFMono-Regular,Consolas,monospace)!important;letter-spacing:.14em!important}
+/* 12/12/2026 · urgência como quadro na monocrática */
+#gab .hp-cab2 .hp-at.hp-urgq .hp-at-i{color:#9b3a2e}
+#gab .hp-cab2 .hp-at.hp-urgq:not(.on) b{color:var(--c2-m,#5b666a);font-weight:500}
+#gab .hp-cab2 .hp-at.hp-urgq.on{background:#fdf1ef;border-color:#ecbab2}#gab .hp-cab2 .hp-at.hp-urgq.on b{color:#9b3a2e}
+#gab#gab .hp-body>.hp-sec.hp-urgb>h3 .hp-urgoff{margin-left:8px;font:500 10.5px Inter,system-ui,sans-serif;text-transform:none;letter-spacing:0;color:#9b3a2e}

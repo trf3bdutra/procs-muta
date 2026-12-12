@@ -553,8 +553,14 @@ test('painel 0.84.8: Decisão da monocrática (título, pronunciamento, hipótes
     await pg.waitForFunction(() => window.MutaGabinete.V('producao', 'Voto - Resultado') === 'Desprovido', null, { timeout: 5000 });
     await foto('jul-mono.png');
     assert.equal(await pg.$('#gab .hp-urgb'), null, 'sem urgência, sem o Pedido urgente');
-    await pg.click('#gab .hp-urgsw input');
+    /* 12/12/2026: na monocrática, a urgência é um quadro do cabeçalho (sem a chave) */
+    assert.equal(await pg.$('#gab .hp-urgsw'), null);
+    assert.match(await pg.textContent('#gab .hp-urgq'), /Urgência\s*não/);
+    await pg.click('#gab .hp-urgq');
     await pg.waitForSelector('#gab .hp-urgb [data-fk="triagem.Urgência"]', { timeout: 15000 });
+    await pg.selectOption('#gab .hp-urgb [data-fk="triagem.Urgência"]', { index: 1 });
+    await pg.waitForFunction(() => !!window.MutaGabinete.V('triagem', 'Urgência'), null, { timeout: 5000 });
+    await pg.waitForSelector('#gab .hp-urgq.on', { timeout: 5000 });
     await foto('jul-urg.png');
     assert.deepEqual(P.erros, []);
   } finally { await P.fim(); }
