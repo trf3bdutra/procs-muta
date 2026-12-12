@@ -2261,7 +2261,7 @@ function hpAcompRod(){var X=hpCtxPauta(),n=hpSnAbertas();
   /* 0.85.2 (pedido do gestor): as Anotações gerais entram no Acompanhamento, com as sinalizações */
   var L=notasL();
   var pil=(n?'<i class="hp-st on">'+n+' em aberto</i>':'<i class="hp-st">nada em aberto</i>')+(L.length?'<i class="hp-st">'+L.length+' anotaç'+(L.length>1?'ões':'ão')+'</i>':'')+(X.so?'<i class="hp-st so">sustentação</i>':'');
-  return '<details class="hp-rod hp-aco" id="hp-aco" data-hp-rod="aco"'+(ab?' open':'')+'><summary><span class="hp-rod-t">Acompanhamento</span>'+pil+'</summary><div class="hp-rod-b">'+(ctx?'<div class="hp-cxs">'+ctx+'</div>':'')+hpSinal(0,true)+hpAnotCards(L)+'</div></details>';}
+  return '<details class="hp-rod hp-aco" id="hp-aco" data-hp-rod="aco"'+(ab?' open':'')+'><summary><span class="hp-rod-t">Acompanhamento</span>'+pil+'</summary><div class="hp-rod-b">'+(ctx?'<div class="hp-cxs">'+ctx+'</div>':'')+(function(){var sg=hpSinal(0,true),an=hpAnotCards(L),k=sg.indexOf('<div class="hp-sg-nova"');return k>=0?sg.slice(0,k)+an+sg.slice(k):sg+an;})()+'</div></details>';}
 function hpAnotCards(L){if(!L.length)return '';
   return '<p class="hp-sg-sec"><span>Anotações</span><i>'+L.length+'</i></p>'+L.map(function(l,i){var m=/^(\d{2}\/\d{2}\/\d{4}(?: \d{2}:\d{2})?)\s*·\s*(?:([^·]{2,40}?)\s*·\s*)?(.+)$/.exec(l);
     return '<div class="hp-sg nt"><span class="hp-sg-ck"></span><div class="hp-sg-c"><span class="hp-sg-tp nt">Anotação</span><p>'+esc(m?m[3]:l)+'</p><small>'+esc(m?[m[2],m[1]].filter(Boolean).join(' · '):'')+'</small></div><button type="button" class="hp-sg-x" data-nt-x="'+i+'" title="Excluir esta anotação" aria-label="Excluir">×</button></div>';}).join('');}
