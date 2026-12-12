@@ -657,6 +657,7 @@ processo,inteiro_teor,extraido_em,documentos,pecas_essenciais_sem_texto
 5000952-95.2020.4.03.6005,Peça essencial sem texto,2026-11-30,59,332358371 (Procuração/Habilitação)
 5000953-70.2026.4.03.6005,Peça essencial sem texto,2026-11-26,28,392610985 (Procuração/substabelecimento com reserva de poderes)
 5000962-17.2021.4.03.6002,Lacunas em peças secundárias,2026-11-21,80,
+5000966-43.2024.4.03.6004,Peça essencial sem texto,2026-12-12,80,398715042 (Procuração/substabelecimento com reserva de poderes); 398715043 (Procuração/substabelecimento com reserva de poderes)
 5000972-90.2023.4.03.6002,Peça essencial sem texto,2026-11-21,74,340794077 (Procuração/substabelecimento com reserva de poderes)
 5000973-95.2025.4.03.6005,Lacunas em peças secundárias,2026-11-21,38,
 5000984-32.2022.4.03.6005,Peça essencial sem texto,2026-11-21,67,376547596 (Procuração/Habilitação)
@@ -709,7 +710,7 @@ processo,inteiro_teor,extraido_em,documentos,pecas_essenciais_sem_texto
 5001162-70.2025.4.03.6006,Peça essencial sem texto,2026-11-26,39,368798779 (Documento Comprobatório)
 5001170-31.2026.4.03.6000,Peça essencial sem texto,2026-11-26,40,398078970 (Procuração/substabelecimento com reserva de poderes)
 5001171-40.2022.4.03.6005,Peça essencial sem texto,2026-11-21,38,302872369 (Outros Documentos)
-5001171-69.2024.4.03.6005,Peça essencial sem texto,2026-12-12,42,402375442 (Procuração/substabelecimento com reserva de poderes)
+5001171-69.2024.4.03.6005,Peça essencial sem texto,2026-12-12,122,402375442 (Procuração/substabelecimento com reserva de poderes)
 5001185-16.2025.4.03.6006,Completo,2026-11-21,42,
 5001190-95.2021.4.03.6000,Peça essencial sem texto,2026-11-26,41,403305195 (Procuração/Habilitação)
 5001191-09.2024.4.03.9999,Completo,2026-11-21,8,
@@ -863,6 +864,7 @@ processo,inteiro_teor,extraido_em,documentos,pecas_essenciais_sem_texto
 5001970-93.2025.4.03.6000,Lacunas em peças secundárias,2026-11-26,26,
 5001973-47.2022.4.03.6002,Peça essencial sem texto,2026-11-21,43,295502872 (Procuração/substabelecimento com reserva de poderes)
 5001977-12.2021.4.03.6005,Peça essencial sem texto,2026-11-21,65,307136572 (Procuração/Habilitação)
+5001982-10.2025.4.03.6000,Lacunas em peças secundárias,2026-12-12,142,
 5001989-02.2025.4.03.6000,Lacunas em peças secundárias,2026-11-30,65,
 5001993-33.2025.4.03.6002,Lacunas em peças secundárias,2026-11-26,49,
 5001993-69.2021.4.03.6003,Peça essencial sem texto,2026-11-21,59,308626077 (Procuração/substabelecimento com reserva de poderes); 308626065 (Procuração/Habilitação); 308625982 (Procuração/Habilitação)
@@ -1080,6 +1082,7 @@ processo,inteiro_teor,extraido_em,documentos,pecas_essenciais_sem_texto
 5003719-92.2023.4.03.6202,Lacunas em peças secundárias,2026-11-21,67,
 5003742-15.2026.4.03.0000,Completo,2026-11-20,10,
 5003746-02.2023.4.03.6000,Lacunas em peças secundárias,2026-11-26,36,
+5003747-79.2026.4.03.6000,Peça essencial sem texto,2026-12-12,34,404833176 (Procuração/substabelecimento com reserva de poderes)
 5003800-65.2023.4.03.6000,Peça essencial sem texto,2026-11-30,75,323443649 (Sentença); 337178711 (Procuração/substabelecimento com reserva de poderes); 337178690 (Procuração/substabelecimento com reserva de poderes); 337178566 (Procuração/substabelecimento sem reserva de poderes)
 5003809-95.2021.4.03.6000,Peça essencial sem texto,2026-11-30,42,275918021 (Procuração/Habilitação); 275918001 (Procuração/Habilitação); 275918008 (Outros Documentos)
 5003846-54.2023.4.03.6000,Peça essencial sem texto,2026-11-21,35,313728989 (Comprovante de Recolhimento de Preparo); 313728560 (Procuração/substabelecimento com reserva de poderes)

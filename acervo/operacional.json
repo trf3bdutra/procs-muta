@@ -6,7 +6,7 @@
   "arquivo": "acervo/fonte.json",
   "chave": "processo"
  },
- "atualizado_em": "2026-12-12T12:09:02.492Z",
+ "atualizado_em": "2026-12-12T12:09:20.000Z",
  "registros": [
   {
    "processo": "0000011-75.2025.4.03.6000",
@@ -162372,7 +162372,11 @@
       "ids": "398715088",
       "data": "2026-09-12"
      }
-    ]
+    ],
+    "Autos - Inteiro teor": "Peça essencial sem texto",
+    "Autos - Peças essenciais sem texto": "398715042 (Procuração/substabelecimento com reserva de poderes); 398715043 (Procuração/substabelecimento com reserva de poderes)",
+    "Autos - Extraído em": "2026-12-12",
+    "Autos - Total": "80"
    },
    "triagem": {
     "Urgência": "",
@@ -203274,7 +203278,11 @@
       "pedidos": "Diante de todo o exposto, a União requer seja negado provimento ao recurso de apelação, mantendo-se na íntegra a r. Sentença de origem. São Paulo, 24 de setembro de 2026. CRISTIANE BLANES ADVOGADO DA UNIÃO"
      }
     ],
-    "Origem - Valor da causa": "R$ 109.882,52"
+    "Origem - Valor da causa": "R$ 109.882,52",
+    "Autos - Inteiro teor": "Lacunas em peças secundárias",
+    "Autos - Peças essenciais sem texto": "",
+    "Autos - Extraído em": "2026-12-12",
+    "Autos - Total": "142"
    },
    "triagem": {
     "Urgência": "",
@@ -250654,7 +250662,11 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-16T18:02:28.528Z"
+    "atualizado_em": "2026-11-16T18:02:28.528Z",
+    "Autos - Inteiro teor": "Peça essencial sem texto",
+    "Autos - Peças essenciais sem texto": "404833176 (Procuração/substabelecimento com reserva de poderes)",
+    "Autos - Extraído em": "2026-12-12",
+    "Autos - Total": "34"
    },
    "triagem": {
     "Urgência": "",
