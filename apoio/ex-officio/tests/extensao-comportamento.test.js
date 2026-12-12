@@ -475,6 +475,7 @@ test('Pauta abre o Controle de pauta do site; Solicitações e Sustentações no
     assert.equal(await pg.$('#mon-vistas [data-mo-v]'), null, 'as abas Chegadas | Pautas saíram do painel');
     await pg.click('#mon-lista .mo-vig [data-mo-vig="metas"]');
     await pg.waitForFunction(() => document.getElementById('panel-mon').dataset.mon === 'metas' && !document.getElementById('mon-lista').hidden && /Metas do CNJ/.test(document.getElementById('mon-lista').textContent), null, { timeout: 15000 });
+    await pg.waitForSelector('#mon-lista [data-ml="csv"]', { timeout: 15000 }); /* 0.88.35: o rótulo "Metas do CNJ" também está no filtro dos Vigiados; espera a lista */
     assert.ok(await pg.$('#mon-lista [data-ml="csv"]') && await pg.$('#mon-lista [data-ml="pdf"]'), 'cada subaba tem o seu relatório');
     await pg.click('#hero-area-header-tabs [data-gb="pautas"]');
     await pg.waitForFunction(() => document.getElementById('panel-mon').dataset.mon === 'pautas', null, { timeout: 15000 });
