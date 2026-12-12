@@ -6,7 +6,7 @@
   "arquivo": "acervo/fonte.json",
   "chave": "processo"
  },
- "atualizado_em": "2026-12-12T12:02:28.000Z",
+ "atualizado_em": "2026-12-12T12:04:33.735Z",
  "registros": [
   {
    "processo": "0000011-75.2025.4.03.6000",
@@ -169088,13 +169088,44 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-12T11:45:46.081Z",
+    "atualizado_em": "2026-12-12T12:04:33.735Z",
     "Sentença - Data": "16/04/2025",
     "Autos - Inteiro teor": "Peça essencial sem texto",
     "Autos - Peças essenciais sem texto": "379900216 (Procuração/Habilitação)",
     "Autos - Extraído em": "2026-11-26",
     "Autos - Total": "93",
-    "Decisão recorrida - Tipo": "Sentença"
+    "Decisão recorrida - Tipo": "Sentença",
+    "Origem - Juízo": "2ª Vara Federal de Campo Grande",
+    "Origem - Valor da causa": "R$ 2.000,00",
+    "Outras peças": [
+     {
+      "tipo": "Petição intercorrente — P petição (outras) 3190414849",
+      "ids": "379900277"
+     }
+    ],
+    "Recursos": [
+     {
+      "parte": "União",
+      "ids": "379900273",
+      "data": "2025-05-08",
+      "pedidos": "o embargante , respeitosamente , requer que os presentes embargos de declaração com efeitos infringentes , sejam recebidos e processados, e ao final, acolhidos, para sanar a omissão e contradição apontadas, com a consequente reforma do decisum quanto à distribuição dos ônus da sucumbência.…"
+     },
+     {
+      "parte": "União",
+      "ids": "379900274",
+      "data": "2025-06-19",
+      "pedidos": "DE NOVA DECISÃO Ante o estabelecido no artigo 1013 e parágrafos do CPC-2015, a apelante reitera todos os termos de sua contestação, de modo a fazerem parte integrante destas razões de apelação. EX POSITIS , requer a União:\nO recebimento deste apelo em seus regulares efeitos\nA reforma da r. sentença, julgando-se totalmente improcedente a ação com a condenação a parte autora, ora apelada, nas verbas da sucumbência, por ser medida de JUSTIÇA !"
+     }
+    ],
+    "Contrarrazões": [
+     {
+      "parte": "União",
+      "ids": "379900278",
+      "data": "2026-06-10",
+      "teses": "mérito refutação dos fundamentos da apelação a legalidade do ato de convocação não se sobrepõe ao direito fundamental à saúde",
+      "pedidos": "Diante de todo o exposto, o apelado , vem , sempre respeitosamente , requerer o integral desprovimento da apelação interposta pela UNIÃO, com a consequente manutenção da r. sentença de primeiro grau\nA condenação da apelante ao pagamento das custas e honorários recursais, n os termos do art. 85, §11, do CPC\nO indeferimento expresso do pedido subsidiário de comunicação à unidade de saúde, por flagrante violação aos princípios da razoabilidade, proporcionalidade e função social do direito. Por fim, requer que todas as publicações sejam feitas em nome do Advogado Dr. MARCIO GOMES RAMOS – OAB/MS 26.093 ,…"
+     }
+    ]
    },
    "triagem": {
     "Urgência": "",

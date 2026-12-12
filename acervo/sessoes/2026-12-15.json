@@ -3,7 +3,7 @@
  "versao": 1,
  "nome": "15/12/2026",
  "date": "2026-12-15",
- "atualizadoEm": "2026-12-12T11:54:09.268Z",
+ "atualizadoEm": "2026-12-12T12:04:36.612Z",
  "itens": [
   {
    "cnj": "5007018-67.2024.4.03.6000",
@@ -1846,10 +1846,14 @@
        "em": "2026-11-26",
        "por": "Index · lote 1512-1s"
       }
-     ]
+     ],
+     "orig": {
+      "juizo": "2ª Vara Federal de Campo Grande",
+      "valor": "R$ 2.000,00"
+     }
     },
-    "editadoPor": "Bruno · painel CMT",
-    "editadoEm": "2026-12-12T11:45:44.880Z",
+    "editadoPor": "Bruno",
+    "editadoEm": "2026-12-12T12:04:36.612Z",
     "lote": {
      "id": "1512-1s",
      "item": 37,
