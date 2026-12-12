@@ -2533,3 +2533,28 @@ html[data-tema=escuro] #gab .hp-body>.hp-sec .hp-f .gl,html[data-tema=escuro] #g
 #gab .hp-cab2 .hp-hd .hp-dc p .hp-dc-ad{font:700 13px/1.4 Figtree,Inter,system-ui,sans-serif;font-style:normal;color:var(--c2-i)}
 #gab .hp-cab2 .hp-hd .hp-dc2{display:grid;grid-template-columns:1fr;gap:6px;margin:6px 0 0;padding:8px;border:1px solid var(--c2-l);background:var(--c2-w)}
 #gab .hp-cab2 .hp-hd .hp-dc2>.hp-cs-b{justify-self:end}
+/* 0.86.0 (pedido do gestor) · abas Caso, Triagem e Julgamento no desenho das Monocráticas do Ex Officio (substitui a grade
+   da 0.85.5): cabeçalho da seção com o número num quadro bege, título em letra de máquina e caixa alta; os campos num cartão
+   branco de cantos arredondados, rótulo em negrito acima, controles de borda inteira e cantos arredondados, duas colunas */
+#gab .hp-body>.hp-sec:not(.hp-urgb){margin:0 0 14px!important}
+#gab .hp-body>.hp-sec>h3{display:flex!important;align-items:center;gap:8px!important;margin:0 0 7px!important;padding:0!important;border:0!important;font:700 10px/1.2 SFMono-Regular,Consolas,ui-monospace,monospace!important;letter-spacing:.16em!important;text-transform:uppercase;color:#8a6420!important}
+#gab .hp-body>.hp-sec>h3 em{display:grid!important;place-items:center;width:22px;height:22px;min-width:22px;border:1px solid #e3d6b8!important;border-radius:4px!important;background:#fbf3e0;font:700 10px/1 SFMono-Regular,Consolas,monospace;font-style:normal;letter-spacing:0;color:#8a6420!important}
+#gab .hp-body>.hp-sec .gr{display:grid!important;grid-template-columns:1fr 1fr!important;gap:10px 10px!important;padding:12px!important;border:1px solid var(--hp-linha)!important;border-radius:8px!important;background:var(--hp-card,#fff)!important}
+#gab .hp-body>.hp-sec .gr>.hp-f{padding:0!important;border:0!important;background:none!important}
+#gab .hp-body>.hp-sec .gr>.hp-f.hp-alto,#gab .hp-body>.hp-sec .gr>.hp-f:has(textarea),#gab .hp-body>.hp-sec .gr>.hp-f:has(.pm-seg),#gab .hp-body>.hp-sec .gr>.hp-f:has(.hp-prov),#gab .hp-body>.hp-sec .gr>.hp-f:has(table){grid-column:1/-1}
+#gab .hp-body>.hp-sec .hp-f .gl,#gab .hp-body>.hp-sec .hp-f>.gf>span:first-child{display:block;margin:0 0 4px!important;font:700 12px/1.3 Inter,Figtree,system-ui,sans-serif!important;letter-spacing:0!important;text-transform:none!important;color:var(--hp-tinta)!important}
+#gab .hp-body>.hp-sec .hp-f input:not([type=checkbox]):not([type=radio]),#gab .hp-body>.hp-sec .hp-f select{height:34px!important;padding:0 10px!important;border:1px solid var(--hp-linha)!important;border-radius:6px!important;background:#fff!important}
+#gab .hp-body>.hp-sec .hp-f textarea{min-height:56px!important;padding:8px 10px!important;border:1px solid var(--hp-linha)!important;border-radius:6px!important;background:#fff!important}
+#gab .hp-body>.hp-sec .hp-f input:focus,#gab .hp-body>.hp-sec .hp-f select:focus,#gab .hp-body>.hp-sec .hp-f textarea:focus{border-color:var(--hp-pet)!important;box-shadow:0 0 0 2px color-mix(in srgb,var(--hp-pet) 15%,transparent)!important}
+#gab .hp-body>.hp-sec .hp-f .pm-seg .pm-ch{border-radius:999px}
+#gab .hp-body>.hp-sec .hp-mais-l{padding:8px 2px 0}
+#gab .hp-body>.hp-sec.hp-autos .hp-au{padding:12px;border:1px solid var(--hp-linha);border-radius:8px;background:var(--hp-card,#fff)}
+#gab .hp-body>.hp-sec.hp-dec .hp-dec-c{padding:12px!important;border:1px solid var(--hp-linha);border-radius:8px;background:var(--hp-card,#fff)}
+html[data-tema=escuro] #gab .hp-body>.hp-sec>h3 em{background:#2c2614;border-color:#6b5a2c!important;color:#e6c27a!important}
+html[data-tema=escuro] #gab .hp-body>.hp-sec .hp-f input:not([type=checkbox]),html[data-tema=escuro] #gab .hp-body>.hp-sec .hp-f select,html[data-tema=escuro] #gab .hp-body>.hp-sec .hp-f textarea{background:#10222e!important}
+html[data-tema=escuro] #gab .hp-body>.hp-sec>h3{color:#e6c27a!important}
+/* 0.86.0: rótulo sempre acima do campo (vence a regra da 0.82 que punha rótulo e campo lado a lado em Triagem e Julgamento) */
+#gab .hp-body:is([data-hp-aba=tri],[data-hp-aba=pro],[data-hp-aba=caso])>.hp-sec .hp-f .gf:has(>.gl){display:flex!important;flex-direction:column;align-items:stretch!important;gap:0!important;grid-template-columns:none!important}
+#gab .hp-body>.hp-sec .hp-f .gf:has(>.gl)>.gl{width:auto!important}
+#gab#gab .hp-body>.hp-sec .hp-f .gf:has(>.gl){display:flex!important;flex-direction:column!important;align-items:stretch!important;gap:0!important}
+#gab#gab .hp-body>.hp-sec .hp-f .gf:has(>.gl)>select,#gab#gab .hp-body>.hp-sec .hp-f .gf:has(>.gl)>input:not([type=checkbox]){width:100%!important;max-width:none!important}

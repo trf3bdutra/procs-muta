@@ -2176,6 +2176,8 @@ function hpCorpo(aba){
   /* 0.84.7 (pedido do gestor): o inteiro teor dos autos e o botão da ficha completa ficam no alto da aba Caso (antes, na Triagem e no alto do cartão) */
   if(aba==='pro'){var dz=hpDecisao();if(dz){var rc=hpSecPinta(hpSecoes('jul')[0]);return hpUrgBloco()+dz+(rc?'<section class="hp-sec"><h3><em>'+SV(IC.dc,12)+'</em>Recursos</h3>'+rc.html+'</section>':'');}h+=hpUrgBloco();}
   if(aba==='caso')h+=hpAutosCard(true);
+  /* 0.86.0 (pedido do gestor): questões, síntese fática e síntese processual ficam na aba Caso, como campos (saíram do cabeçalho) */
+  if(aba==='caso'){var qs=hpSecPinta(['Questões e sínteses','',[['triagem','Alegações','Questões'],['triagem','Síntese Fática','Síntese fática'],['triagem','Síntese Processual','Síntese processual']]]);if(qs)h+='<section class="hp-sec hp-qs"><h3><em>¶</em>Questões e sínteses</h3>'+qs.html+'</section>';}
   var AU=window.MutaAutos,lido=!AU||!AU.estado||!!(AU.estado().itens);
   G.hpVer=G.hpVer||{};HP_CHIP=4;var NS=aba==='aco'?1:0;
   try{hpSecoes(aba).forEach(function(s,i){var r=hpSecPinta(s);if(!r)return;
@@ -2338,7 +2340,7 @@ var hpAt;function hpCabeca(){
       '<label class="hp-urgsw'+(hpUrgOn()?' on':'')+'" title="'+(hpUrgOn()?'Pedido urgente: '+esc(S(V('triagem','Urgência'))||'a indicar')+(S(V('triagem','Urgência - Apreciação'))?' · '+esc(S(V('triagem','Urgência - Apreciação'))):''):'Ligar o pedido urgente (liminar, tutela ou efeito suspensivo)')+'"><input type="checkbox" data-hp-urg'+(hpUrgOn()?' checked':'')+'><i aria-hidden="true"></i>Urgente</label></div>'+
       (sx?'<p class="hp-kick">'+esc(sx)+'</p>':'')+
       hpTitulo()+hpDetalhe()+(partes?'<p class="hp-pt">'+SV(IC.pt,12)+'<span>'+esc(partes)+'</span></p>':'')+
-      '<div class="hp-atr">'+ATR+'</div>'+hpCarrossel()+'</div>'+
+      '<div class="hp-atr">'+ATR+'</div></div>'+
     '<div class="hp-bx hp-et"><div class="hp-eth"><span><i class="hp-eti" aria-hidden="true">'+SV(IC.et,11)+'</i>Etapa:<b class="hp-fase">'+FASE[Math.min(E.n,FASE.length-1)]+'</b></span><small>'+(E.fase==='tri'?'até o destino':E.mono?'monocrática':'colegiado')+'</small></div><div class="hp-steps">'+et+'</div>'+hpAcPainel()+
     /* 0.82.6: na triagem ainda não há minuta nem correção; a pílula é a do responsável pela triagem */
     (E.fase==='tri'?'<div class="hp-pess hp-pess1">'+hpPessoa('Responsável','Responsável','m','origem')+'</div>':'<div class="hp-pess">'+hpPessoa('SERVIDOR','Minuta','m')+hpPessoa('CORRETOR',E.mono?'Revisão':'Correção','c')+'</div>')+'</div>'+

@@ -314,7 +314,7 @@ test('painel 0.82.8: Acompanhamento com sinalizações, notas e solicitações; 
     await pg.click('#gab [data-hp="caso"]');
     await pg.waitForSelector('#gab .hp-body[data-hp-aba="caso"] .hp-autos [data-hp-ficha]', { timeout: 15000 });
     /* 0.85.3: ficha completa no cartão dos autos; os precedentes relacionados saíram da aba Caso (Gerador e Repertório) */
-    assert.deepEqual(await pg.$$eval('#gab .hp-body > .hp-sec > h3', L => L.map(x => x.childNodes[1].textContent.trim())), ['Autos · inteiro teor', 'Processo e origem', 'Recursos e peças']);
+    assert.deepEqual(await pg.$$eval('#gab .hp-body > .hp-sec > h3', L => L.map(x => x.childNodes[1].textContent.trim())), ['Autos · inteiro teor', 'Questões e sínteses', 'Processo e origem', 'Recursos e peças']);
     assert.equal(await pg.$('#gab #hp-prec'), null);
     await pg.click('#gab [data-hp-snnovo]'); /* 0.85.8: o criador abre pelo + do título */ await pg.selectOption('#gab #sn-tp', 'av'); await pg.fill('#gab #sn-tx', 'Parte idosa'); await pg.press('#gab #sn-tx', 'Enter');
     await pg.waitForSelector('#gab #hp-aco .hp-sg.av', { timeout: 5000 });
@@ -340,11 +340,10 @@ test('painel 0.82.8: Acompanhamento com sinalizações, notas e solicitações; 
     assert.equal(await pg.evaluate(() => window.MutaGabinete.V('pauta', 'Sustentação oral')), 'Preferência');
     /* 0.84.3: as sínteses ficam na faixa recolhível abaixo do detalhamento (que vai sem título, logo abaixo das partes) */
     /* 0.85.2: a síntese fática é um quadro abrível no cabeçalho; vazia, abre já para escrever */
-    await pg.click('#gab .hp-car [data-hp-car-i="1"]'); /* 0.85.3: no bloco de questões e sínteses, a síntese fática */
-    await pg.click('#gab .hp-car .hp-car-add[data-hp-ed="triagem.Síntese Fática"]'); /* 0.85.4: vazia, o registrar fica na linha do alternador */
-    await pg.fill('#gab .hp-cs [data-fk="triagem.Síntese Fática"]', 'Fatos do caso'); await pg.dispatchEvent('#gab .hp-cs [data-fk="triagem.Síntese Fática"]', 'change');
-    await pg.click('#gab .hp-cs [data-hp-ed="triagem.Síntese Fática"]');
-    await pg.waitForFunction(() => /Fatos do caso/.test([...document.querySelectorAll('#gab .hp-cs-t')].map(x => x.textContent).join(' ')), null, { timeout: 5000 });
+    /* 0.86.0: a síntese fática se escreve na aba Caso */
+    await pg.click('#gab [data-hp="caso"]');
+    await pg.fill('#gab .hp-qs [data-fk="triagem.Síntese Fática"]', 'Fatos do caso'); await pg.dispatchEvent('#gab .hp-qs [data-fk="triagem.Síntese Fática"]', 'change');
+    await pg.waitForFunction(() => window.MutaGabinete.V('triagem', 'Síntese Fática') === 'Fatos do caso', null, { timeout: 5000 });
     /* monitoramento só na página Monitoramento e na ficha; o Encaminhamento abre a Triagem, seguido do cartão dos autos */
     assert.equal(await pg.$('#gab .hp-mon'), null);
     await pg.click('#gab [data-hp="tri"]');
@@ -506,9 +505,10 @@ test('painel 0.83.23: botões redondos nas Etapas (Minuta › Correção: revis�
     await pg.click('#gab #hp-acp [data-cf-fechar]');
     await pg.waitForFunction(() => !document.querySelector('#gab #hp-acp'), null, { timeout: 15000 });
     /* 0.85.3: questões, síntese fática e síntese processual num bloco com setas */
-    assert.deepEqual(await pg.$$eval('#gab .hp-car .hp-car-t', L => L.map(x => x.textContent)), ['Questões', 'Síntese fática', 'Síntese processual']);
-    await pg.click('#gab .hp-car [data-hp-car="1"]');
-    await pg.waitForSelector('#gab .hp-car .hp-car-t.on[data-hp-car-i="1"]', { timeout: 5000 });
+    /* 0.86.0: questões e sínteses na aba Caso, como campos */
+    assert.equal(await pg.$('#gab .hp-car'), null);
+    await pg.click('#gab [data-hp="caso"]');
+    await pg.waitForSelector('#gab .hp-body .hp-qs [data-fk="triagem.Alegações"]', { timeout: 5000 });
     await foto('etp-notas.png');
     assert.deepEqual(P.erros, []);
   } finally { await P.fim(); }
