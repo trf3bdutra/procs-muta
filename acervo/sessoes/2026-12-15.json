@@ -3,7 +3,7 @@
  "versao": 1,
  "nome": "15/12/2026",
  "date": "2026-12-15",
- "atualizadoEm": "2026-12-12T11:52:03.560Z",
+ "atualizadoEm": "2026-12-12T11:52:11.802Z",
  "itens": [
   {
    "cnj": "5007018-67.2024.4.03.6000",
@@ -6070,7 +6070,7 @@
    "resultado": "",
    "dataMinuta": "2026-12-11",
    "dataCorrecao": "2026-12-11",
-   "dataLiberacao": "",
+   "dataLiberacao": "2026-12-12",
    "obs": "",
    "ctl": {
     "resJulg": "Proposta: apelação da União (preliminar de sentença extra petita; mérito) e remessa contra a concessão da segurança, integrada nos embargos (ID 317852232). Após a integração da sentença (ID 317852232, 06/02/2025), a União interpôs nova apelação (ID 317852234, 18/02/2025), que substitui a anterior (ID 317852179, 19/12/2024). Paradigma: não há precedente direto do Relator; aplicar os temas indicados.",
@@ -6095,8 +6095,8 @@
      ],
      "obsGeral": "Sentença integrada (ID 317852232); apelações IDs 317852179 e 317852234; contrarrazões (ID 317852236); MPF sem manifestação de mérito."
     },
-    "editadoPor": "Bruno",
-    "editadoEm": "2026-12-11T23:55:07.355Z",
+    "editadoPor": "Bruno · painel CMT",
+    "editadoEm": "2026-12-12T11:52:11.802Z",
     "lote": {
      "id": "1512-2s",
      "item": 121,
