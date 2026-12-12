@@ -3106,3 +3106,6 @@ html body #topo-u #tu-sino .tu-pje-dot[data-estado=pausa]{background:#c9962e}
 #tu-dil-pop{z-index:1000!important;position:fixed;display:flex;flex-direction:column}
 #tu-dil-pop[hidden]{display:none!important}
 #tu-dil-pop>.tc-b{overflow:auto;min-height:0;flex:1 1 auto}
+/* 0.88.2 (pedido do gestor) · o verso do painel do objeto não tem limite de altura: cresce com a lâmina aberta (a rolagem é a da página) */
+#gab#gab#gab .hp-cab2.hp-verso .hp-hd{height:auto!important;max-height:none!important;overflow:visible!important}
+#gab#gab .hp-cab2.hp-verso .hp-verso-b{max-height:none!important;overflow:visible!important}

@@ -322,7 +322,7 @@ test('painel 0.82.8: Acompanhamento com sinalizações, notas e solicitações; 
     await pg.click('#gab [data-hp="caso"]');
     await pg.waitForSelector('#gab .hp-verso .hp-sl-nav [data-hp-ficha]', { timeout: 15000 });
     /* 0.85.3: ficha completa no cartão dos autos; os precedentes relacionados saíram da aba Caso (Gerador e Repertório) */
-    assert.deepEqual(await pg.$$eval('#gab .hp-sl-nav .hp-sl-d', L => L.map(x => x.title)), ['Processo e origem', 'Recursos e peças', 'Decisão recorrida e 1º grau', 'Recursos · mais dados', 'Matéria · indexação']); /* 12/12/2026: o inteiro teor entra em Recursos e peças; campos do Roteiro antigo (0.73) recolhidos */
+    assert.deepEqual(await pg.$$eval('#gab .hp-sl-nav .hp-sl-d', L => L.map(x => x.title)), ['Origem e 1º grau', 'Recursos e peças', 'Matéria e indexação'] /* 0.88.2: verso unificado e ordenado */); /* 12/12/2026: o inteiro teor entra em Recursos e peças; campos do Roteiro antigo (0.73) recolhidos */
     assert.ok(await pg.$('#gab .hp-verso-b > .hp-sec.hp-autos'));
     assert.equal(await pg.$('#gab #hp-prec'), null);
     await pg.click('#gab .hp-vira'); /* volta à frente do painel do objeto */

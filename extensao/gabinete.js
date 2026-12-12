@@ -2497,9 +2497,15 @@ function hpRumo(){var pd=snLinhas('pd').filter(function(l){return !/^✓/.test(l
   if(E.fase==='tri'||!S(V('producao','Destino')))return '<i class="hp-rumo2 tri" title="Em triagem: destino ainda a definir">Triagem</i>';
   return '<i class="hp-rumo2 jul" title="Sem pendência prévia nem ato prévio a proferir: a etapa leva ao julgamento">Julgamento</i>';}
 /* 12/12/2026 (pedido do gestor) · verso em lâminas: cada seção do caso numa lâmina (‹ ›, números), na mesma altura da frente */
+/* 0.88.2 (pedido do gestor) · verso unificado e ordenado, sem limite de altura: quatro lâminas na ordem do processo — Origem e 1º grau
+   (processo e origem + decisão recorrida), Recursos e peças (com o inteiro teor e os mais dados dos recursos), 2º grau (decisão
+   impugnada, quando há) e Matéria e indexação. Seções com o mesmo assunto viram uma lâmina só (os campos se juntam). */
+var HP_VERSO=[['Origem e 1º grau',/^(Processo e origem|Decisão recorrida e 1º grau)/],['Recursos e peças',/^Recursos (e peças|· mais dados)/],['2º grau',/^Decisão impugnada no 2º grau/],['Matéria e indexação',/^Matéria/]];
 function hpVersoSlides(){var L=[];G.hpVer=G.hpVer||{};var hc0=HP_CHIP;HP_CHIP=-1;
-  try{hpSecoes('caso').forEach(function(s){var r=hpSecPinta(s);if(!r)return;var au=/^Recursos e peças/.test(s[0])?hpAutosCard(true,true):'';
-    L.push({t:s[0],fic:!!au,todas:r.todas,h:'<section class="hp-sec'+(au?' hp-autos':'')+'">'+au+r.html+'</section>'});});}finally{HP_CHIP=hc0;}
+  try{var SC=hpSecoes('caso'),GR=HP_VERSO.map(function(v){return [v[0],'',[]];}),resto=[];
+    SC.forEach(function(s){var k=HP_VERSO.findIndex(function(v){return v[1].test(s[0]);});if(k<0)resto.push(s);else GR[k][2]=GR[k][2].concat(s[2]);});
+    GR.concat(resto).forEach(function(s){if(!s[2].length)return;var r=hpSecPinta(s);if(!r)return;var au=/^Recursos e peças/.test(s[0])?hpAutosCard(true,true):'';
+      L.push({t:s[0],fic:!!au,todas:r.todas,h:'<section class="hp-sec'+(au?' hp-autos':'')+'">'+au+r.html+'</section>'});});}finally{HP_CHIP=hc0;}
   if(!L.length)return '<div class="gbody hp-body hp-verso-b" data-hp-aba="caso"><p class="hp-vz">Sem dados do caso.</p></div>';
   if(G.hpSl==null){G.hpSl=Math.max(0,L.findIndex(function(x){return /^Recursos e peças/.test(x.t);}));} /* abre em Recursos e peças, com o inteiro teor */
   var i=Math.max(0,Math.min(L.length-1,G.hpSl||0));G.hpSl=i;
