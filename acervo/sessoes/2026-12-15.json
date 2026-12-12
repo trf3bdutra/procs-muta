@@ -3,7 +3,7 @@
  "versao": 1,
  "nome": "15/12/2026",
  "date": "2026-12-15",
- "atualizadoEm": "2026-12-12T11:47:33.521Z",
+ "atualizadoEm": "2026-12-12T11:47:42.902Z",
  "itens": [
   {
    "cnj": "5007018-67.2024.4.03.6000",
@@ -3447,7 +3447,7 @@
    "resultado": "",
    "dataMinuta": "2026-12-08",
    "dataCorrecao": "2026-12-11",
-   "dataLiberacao": "",
+   "dataLiberacao": "2026-12-12",
    "obs": "",
    "ctl": {
     "resJulg": "Proposta: [VALIDAR paradigma] apelação do COREN/MS contra a procedência dos embargos (inscrição/cancelamento e notificação administrativa) [VALIDAR: nome da embargante na sentença (Marlene Maria de Jesus Muniz Grieger) difere do polo (Denise da Silva Pereira)]",
@@ -3463,8 +3463,8 @@
       }
      ]
     },
-    "editadoPor": "Bruno",
-    "editadoEm": "2026-12-11T23:48:13.037Z",
+    "editadoPor": "Bruno · painel CMT",
+    "editadoEm": "2026-12-12T11:47:42.902Z",
     "lote": {
      "id": "1512-2s",
      "item": 66,
