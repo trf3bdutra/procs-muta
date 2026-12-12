@@ -19,7 +19,7 @@
   'use strict';
   var host = document.getElementById('mon-app');
   if (!host || !window.chrome || !chrome.storage) return;
-  var M = { cheg: [], lidos: {}, dec: {}, dias: 1, abrindo: {}, erro: {}, afastar: '', equipe: null, quem: null, salvando: false, msgQuem: '', vista: 'chegadas', quemAberto: false, nPautas: null, fechado: false, fichas: {}, lendoFichas: false, tarefa: '', duv: null, erroDuv: '' };
+  var M = { fDel: '', sol: null, ped: null, cheg: [], lidos: {}, dec: {}, dias: 1, abrindo: {}, erro: {}, afastar: '', equipe: null, quem: null, salvando: false, msgQuem: '', vista: 'chegadas', quemAberto: false, nPautas: null, fechado: false, fichas: {}, lendoFichas: false, tarefa: '', duv: null, erroDuv: '' };
   try { var v0 = localStorage.getItem('hero-mon-vista'); if (v0 === 'pautas' || v0 === 'chegadas') M.vista = v0; } catch (e) {}
 
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
@@ -31,16 +31,35 @@
   function dg(v) { return String(v || '').replace(/\D/g, ''); }
   /* ---------- estrutura da aba: abas no alto; Pautas = deliberações (Solicitações, Sustentações, dúvidas) e votos (ronda) ---------- */
   var tabs = document.createElement('div'); tabs.id = 'mon-vistas';
-  var duvHost = document.createElement('div'); duvHost.id = 'mon-duv'; duvHost.className = 'gx-app';
-  var hDel = document.createElement('p'); hDel.className = 'mo-eb mo-eb-pa'; hDel.textContent = 'Deliberações sobre a pauta';
-  var hVo = document.createElement('p'); hVo.className = 'mo-eb mo-eb-pa'; hVo.textContent = 'Votos e acórdãos · estado de cada processo';
+  /* 0.83.13 (revisto a pedido do gestor): Pautas = uma linha de contadores — Deliberações (retirada, adiamento, inclusão,
+     dúvidas) | Solicitações (sustentação oral, por videoconferência, preferência) — e a lista enxuta, uma linha por item,
+     como no Controle de pauta; a lista completa com as ações (pauta.js) fica recolhida abaixo. O estado dos votos vira uma
+     faixa no pé, expansível como a Conformidade (#mon-radar), com o radar da pauta atual no título e a ronda dentro. */
+  var duvHost = document.createElement('div'); duvHost.id = 'mon-delib'; duvHost.className = 'gx-app';
+  var gerir = document.createElement('details'); gerir.id = 'mon-gerir'; gerir.innerHTML = '<summary>Lista completa e ações (Solicitações | Sustentações)</summary>';
+  var radar = document.createElement('details'); radar.id = 'mon-radar'; radar.className = 'mon-radar';
+  radar.innerHTML = '<summary><span class="mr-t">Votos</span><span class="mr-s" id="mr-s"></span><span class="hero-conf-chevron" aria-hidden="true"></span></summary><div class="mr-b"></div>';
   (function montar() {
     var w = host.parentNode, ra = document.getElementById('ronda-app'), pa = document.getElementById('pauta-app');
     if (!w) return;
     w.insertBefore(tabs, host);
-    if (pa) { w.insertBefore(hDel, pa); w.insertBefore(duvHost, pa.nextSibling); }
-    if (ra) { w.appendChild(hVo); w.appendChild(ra); }
+    w.appendChild(duvHost);
+    if (pa) { gerir.appendChild(pa); w.appendChild(gerir); }
+    if (ra) radar.querySelector('.mr-b').appendChild(ra);
+    w.appendChild(radar);
+    try { radar.open = localStorage.getItem('hero-mon-radar') === '1'; } catch (e) {}
+    radar.addEventListener('toggle', function () { try { localStorage.setItem('hero-mon-radar', radar.open ? '1' : '0'); } catch (e) {} });
   })();
+  /* radar da pauta atual no título da faixa (ronda.js › radar) */
+  function pintarRadar() {
+    var el = document.getElementById('mr-s'); if (!el) return;
+    var r = window.MutaRonda && MutaRonda.radar ? MutaRonda.radar() : null;
+    if (!r) { el.innerHTML = '<span class="muted">nenhuma pauta ativa</span>'; return; }
+    var seg = function (n, rot, cls) { return n ? '<span class="mr-g ' + cls + '" title="' + rot + '"><b>' + n + '</b> ' + rot + '</span>' : ''; };
+    el.innerHTML = '<span class="mr-d">' + esc(String(r.date).split('-').reverse().slice(0, 2).join('/')) + '</span>' +
+      (r.ronda ? seg(r.sem, 'sem voto', 'sem') + seg(r.com, 'com voto', 'com') + seg(r.lib, 'liberados', 'lib') + seg(r.atu, 'a atualizar', 'atu') + seg(r.conf, 'a conferir', 'conf') + (r.sem + r.com + r.lib ? '' : '<span class="muted">sem processos do gabinete</span>')
+        : '<span class="muted">' + r.total + ' na pauta · sem ronda</span>') + (r.rodando ? '<span class="mr-rod">rondando…</span>' : '');
+  }
 
   function carregar() {
     return chrome.storage.local.get(['muta-chegadas', 'hero-lidos', 'hero-urg-decisoes']).then(function (o) {
@@ -69,26 +88,29 @@
   function item(x) {
     var lido = M.lidos[x.k], dec = M.dec[x.k], err = M.erro[x.k];
     var chips = (x.motivos || []).map(function (m) { return '<span class="mo-chip' + (x.urg ? ' mo-urg' : '') + '">' + esc(m) + '</span>'; }).join('');
+    var f = M.fichas[dg(x.k)] || {}, cat = [f.classe, f.assunto].filter(Boolean).join(' · ');
     var estadoUrg = dec ? '<p class="mo-dec ' + (dec.tipo === 'afastada' ? 'mo-dec-af' : 'mo-dec-ok') + '">' + (dec.tipo === 'afastada' ? 'Urgência afastada · ' + esc(dec.fundamento) : 'Urgência confirmada') + ' <span>' + esc(dec.por) + ', ' + esc(hora(dec.em)) + '</span></p>' : '';
-    var acoesUrg = x.urg && !dec ? '<button type="button" class="btn line sm" data-mo="conf:' + esc(x.k) + '">Confirmar urgência</button><button type="button" class="btn line sm" data-mo="afa:' + esc(x.k) + '">Afastar urgência</button>' : '';
+    var acoesUrg = x.urg && !dec ? '<button type="button" class="lnk" data-mo="conf:' + esc(x.k) + '">confirmar urgência</button><button type="button" class="lnk" data-mo="afa:' + esc(x.k) + '">afastar</button>' : '';
     var form = M.afastar === x.k ? '<form class="mo-afa" data-mo-form="' + esc(x.k) + '"><label>Por que não é urgente<textarea name="f" rows="2" required maxlength="600" placeholder="Fundamento do afastamento"></textarea></label><div class="mo-act"><button type="submit" class="btn solid sm">Registrar afastamento</button><button type="button" class="btn line sm" data-mo="cancelar">Cancelar</button></div></form>' : '';
-    var ler = lido ? '<span class="mo-ok">✓ Lido e gravado · ' + esc(hora(lido.em)) + '</span>'
-      : M.abrindo[x.k] ? '<span class="muted">Abrindo os autos…</span>'
-      : '<button type="button" class="btn solid sm" data-mo="ler:' + esc(x.k) + '" data-tarefa="' + esc(x.tarefa || '') + '">Ler e preencher</button>';
-    return '<li class="mo-it' + (x.urg ? ' mo-it-urg' : '') + '"><div class="mo-l1"><code>' + esc(fmt(x.k)) + '</code>' + (window.MutaPjeAbrir ? MutaPjeAbrir.botao(x.k, x.tarefa) : '') + '<span class="muted">' + esc(hora(x.em)) + '</span></div>' +
-      (x.tarefa ? '<div class="mo-tar muted">' + esc(x.tarefa) + '</div>' : '') + (chips ? '<div class="mo-chips">' + chips + '</div>' : '') + etapas(x) + estadoUrg +
-      '<div class="mo-act">' + ler + acoesUrg + '</div>' + form + (err ? '<p class="status err">' + esc(err) + '</p>' : '') + '</li>';
+    var ler = lido ? '<span class="mo-ok">✓ lido ' + esc(hora(lido.em).slice(-5)) + '</span>'
+      : M.abrindo[x.k] ? '<span class="muted">abrindo…</span>'
+      : '<button type="button" class="btn solid xs" data-mo="ler:' + esc(x.k) + '" data-tarefa="' + esc(x.tarefa || '') + '" title="Abre os autos, lê tudo, preenche a ficha e grava o inteiro teor">Ler e preencher</button>';
+    /* 0.83.13: linha enxuta, como no Controle de pauta — pontos das etapas, número, motivos e hora; abaixo, tarefa e categoria; ações em texto */
+    return '<li class="mo-it mo-row' + (x.urg ? ' mo-it-urg' : '') + '"><div class="mo-l1">' + etapas(x) + '<code>' + esc(fmt(x.k)) + '</code>' + (window.MutaPjeAbrir ? MutaPjeAbrir.botao(x.k, x.tarefa) : '') + chips + '<time class="muted">' + esc(hora(x.em).slice(-5)) + '</time></div>' +
+      '<div class="mo-l2"><span class="muted">' + esc([x.tarefa, cat].filter(Boolean).join(' · ')) + '</span><span class="mo-act">' + ler + acoesUrg + '</span></div>' + estadoUrg +
+      form + (err ? '<p class="status err">' + esc(err) + '</p>' : '') + '</li>';
   }
 
   /* 0.83.12 · o caminho da triagem de cada chegada: inteiro teor → categorização → ficha */
   function etapas(x) {
     var f = M.fichas[dg(x.k)], lido = M.lidos[x.k];
-    if (!f && !lido) return M.lendoFichas ? '<p class="muted mo-et-vz">Lendo a ficha…</p>' : '';
+    if (!f && !lido) return M.lendoFichas ? '<span class="mo-dots muted">…</span>' : '';
     f = f || {};
     var it = f.inteiroTeor || (lido ? 'Lido e gravado' : ''), cat = [f.classe, f.assunto, f.tipoCaso].filter(Boolean).join(' · ');
     var fic = !f.registrado ? 'Sem ficha' : f.triado ? 'Triado' + (f.destino ? ' · ' + f.destino : '') : f.destino ? 'A triar · destino ' + f.destino : 'A triar';
-    var p = function (rot, val, ok) { return '<li class="' + (ok ? 'ok' : 'pend') + '" title="' + esc(rot + ': ' + val) + '"><span>' + rot + '</span><b>' + esc(val) + '</b></li>'; };
-    return '<ol class="mo-et">' + p('Inteiro teor', it || 'não lido', !!it && !/sem texto/i.test(it)) + p('Categoria', cat || 'não categorizado', !!(f.classe && f.assunto)) + p('Ficha', fic, !!f.triado) + '</ol>';
+    var d = function (rot, val, ok) { return '<i class="' + (ok ? 'ok' : 'pend') + '" title="' + esc(rot + ': ' + val) + '">' + rot.charAt(0) + '</i>'; };
+    return '<span class="mo-dots" aria-label="' + esc('Inteiro teor: ' + (it || 'não lido') + '; categoria: ' + (cat || 'não categorizado') + '; ficha: ' + fic) + '">' +
+      d('Inteiro teor', it || 'não lido', !!it && !/sem texto/i.test(it)) + d('Categoria', cat || 'não categorizado', !!(f.classe && f.assunto)) + d('Ficha', fic, !!f.triado) + '</span>';
   }
   /* análise das tarefas: por onde os processos chegam */
   function tarefasHtml() {
@@ -122,27 +144,61 @@
   /* dúvidas e diligências em aberto sobre processos das pautas ativas */
   function lerDuvidas() {
     var S = ses(); if (!S || !S.api || !window.MutaRonda) return;
-    var A = MutaRonda.ativas(); if (!A.length) { M.duv = []; pintarDuv(); return; }
-    Promise.all([S.api('/api/pendencias')].concat(A.map(function (s) { return S.api('/api/pauta?data=' + s.date).catch(function () { return {}; }); }))).then(function (r) {
-      var mapa = {};
-      r.slice(1).forEach(function (d, i) { (((d && d.itens) || []).length ? d.itens : (d && d.previa) || []).forEach(function (it) { mapa[dg(it.cnj)] = { sessao: A[i].date, item: it.item || '' }; }); });
+    var A = MutaRonda.ativas(); if (!A.length) { M.duv = []; M.sol = []; M.ped = []; pintarDuv(); return; }
+    Promise.all([S.api('/api/pendencias'), S.api('/api/sessoes?pedidos=1').catch(function () { return {}; })].concat(A.map(function (s) { return S.api('/api/pauta?data=' + s.date + '&solicitacoes=1').catch(function () { return {}; }); }))).then(function (r) {
+      var mapa = {}, datas = {}, sol = [];
+      A.forEach(function (s) { datas[s.date] = 1; });
+      r.slice(2).forEach(function (d, i) {
+        (((d && d.itens) || []).length ? d.itens : (d && d.previa) || []).forEach(function (it) { mapa[dg(it.cnj)] = { sessao: A[i].date, item: it.item || '' }; });
+        ((d && d.solicitacoes) || []).forEach(function (x) { sol.push(Object.assign({ sessao: A[i].date }, x)); });
+      });
       M.duv = ((r[0] && r[0].tasks) || []).filter(function (t) { return t && !t.excluida && t.stage !== 'done' && mapa[dg(t.numero)] && !/^Pedido de (retirada|adiamento)\b/i.test(String(t.title || '')); })
-        .map(function (t) { return Object.assign({ sessao: mapa[dg(t.numero)].sessao, item: mapa[dg(t.numero)].item }, t); })
-        .sort(function (a, b) { return String(a.sessao).localeCompare(String(b.sessao)) || String(b.atualizadoEm || b.criadoEm || '').localeCompare(String(a.atualizadoEm || a.criadoEm || '')); });
+        .map(function (t) { return Object.assign({ sessao: mapa[dg(t.numero)].sessao, item: mapa[dg(t.numero)].item }, t); });
+      M.sol = sol;
+      M.ped = ((r[1] && r[1].registros) || []).filter(function (x) { return x && (datas[x.data] || !x.data || /vincular/i.test(String(x.estado || ''))); })
+        .map(function (x) { var m = mapa[dg(x.cnj)]; return Object.assign({ item: m ? m.item : '' }, x); });
       M.erroDuv = '';
-    }, function (e) { M.erroDuv = 'Não foi possível ler as dúvidas: ' + (e.message || e); }).then(pintarDuv);
+    }, function (e) { M.erroDuv = 'Não foi possível ler as deliberações: ' + (e.message || e); }).then(pintarDuv);
   }
   var ETAPA = { todo: 'A fazer', doing: 'Em andamento', review: 'Em revisão', done: 'Concluída' };
+  /* categorias da linha de contadores */
+  var CATS = [['ret', 'Retirada', 'd'], ['adi', 'Adiamento', 'd'], ['inc', 'Inclusão', 'd'], ['duv', 'Dúvidas', 'd'], ['so', 'Sust. oral', 's'], ['vid', 'Videoconf.', 's'], ['pref', 'Preferência', 's']];
+  var CURTO = { ret: 'Retirada', adi: 'Adiam.', inc: 'Inclusão', duv: 'Dúvidas', so: 'Sust. oral', vid: 'Videoconf.', pref: 'Prefer.' };
+  function linhasDelib() {
+    var L = [];
+    (M.sol || []).forEach(function (x) {
+      var t = String(x.tipo || ''), c = /retirada/i.test(t) ? 'ret' : /adiamento/i.test(t) ? 'adi' : /inclus/i.test(t) ? 'inc' : /videoconf/i.test(t) ? 'vid' : /presencial|sustenta/i.test(t) ? 'so' : /prefer/i.test(t) ? 'pref' : '';
+      if (!c) return;
+      L.push({ c: c, cnj: x.cnj, sessao: x.sessao, item: x.item, quem: x.solicitante || '', txt: x.justificativa || x.descricao || '', estado: x.estado || 'Pendente', pend: (x.estado || 'Pendente') === 'Pendente' });
+    });
+    (M.ped || []).forEach(function (x) {
+      var c = x.tipo === 'Preferência' ? 'pref' : x.tipo === 'Presencial' ? 'so' : 'vid';
+      L.push({ c: c, cnj: x.cnj, sessao: x.data, item: x.item, quem: [x.advogado, x.oab].filter(Boolean).join(' · '), txt: x.parte ? 'por ' + x.parte : '', estado: x.vinculo || x.estado || 'recebido', pend: /vincular/i.test(String(x.estado || x.vinculo || '')) });
+    });
+    (M.duv || []).forEach(function (t) { L.push({ c: 'duv', cnj: t.numero, sessao: t.sessao, item: t.item, quem: (t.creator || '') + (t.assignee ? ' → ' + t.assignee : ''), txt: t.title || '', estado: ETAPA[t.stage] || t.stage || '', pend: true }); });
+    return L.sort(function (a, b) { return (b.pend - a.pend) || String(a.sessao || '').localeCompare(String(b.sessao || '')) || (Number(a.item) || 0) - (Number(b.item) || 0); });
+  }
   function pintarDuv() {
     if (!(window.MutaPerfil && MutaPerfil.monitor())) { duvHost.innerHTML = ''; return; }
-    var D = M.duv;
-    duvHost.innerHTML = '<details class="hn-sec mo-duv" open><summary><b>Dúvidas e diligências sobre processos da pauta</b><span class="hn-n">' + (D ? D.length : '…') + '</span></summary>' +
-      (M.erroDuv ? '<p class="status err">' + esc(M.erroDuv) + '</p>' : !D ? '<p class="muted mo-vz">Lendo…</p>' : !D.length ? '<p class="muted mo-vz">Nenhuma em aberto.</p>' :
-        '<ol class="mo-lc">' + D.map(function (t) {
-          return '<li><b>' + esc(t.title || 'Diligência') + '</b><span class="muted">' + [fmt(dg(t.numero)), 'sessão ' + esc(String(t.sessao).split('-').reverse().join('/')) + (t.item ? ' · item ' + esc(t.item) : ''), esc((t.creator || '') + (t.assignee ? ' → ' + t.assignee : '')), esc(ETAPA[t.stage] || t.stage || '')].filter(Boolean).join(' · ') + '</span>' +
-            '<button type="button" class="lnk" data-mo-abrir="' + esc(dg(t.numero)) + '">abrir prontuário</button></li>';
-        }).join('') + '</ol>') + '</details>';
+    if (M.erroDuv) { duvHost.innerHTML = '<p class="status err">' + esc(M.erroDuv) + '</p>'; return; }
+    if (!M.duv) { duvHost.innerHTML = '<p class="muted mo-vz">Lendo as deliberações e solicitações das pautas ativas…</p>'; return; }
+    var L = linhasDelib(), n = {}; L.forEach(function (x) { n[x.c] = (n[x.c] || 0) + 1; });
+    var chip = function (c) { return '<button type="button" class="md-c md-c-' + c[2] + (n[c[0]] ? '' : ' z') + '" data-md="' + c[0] + '" aria-pressed="' + (M.fDel === c[0]) + '" title="' + c[1] + '"><b>' + (n[c[0]] || 0) + '</b><span>' + CURTO[c[0]] + '</span></button>'; };
+    var V = M.fDel ? L.filter(function (x) { return x.c === M.fDel; }) : L, ROT = {}; CATS.forEach(function (c) { ROT[c[0]] = c[1]; });
+    /* uma faixa só: os sete números lado a lado, Deliberações (4) | Solicitações (3), como a faixa de números do Controle de pauta */
+    duvHost.innerHTML = '<div class="md-linha" role="group" aria-label="Deliberações e solicitações">' +
+      '<span class="md-g md-gd">Deliberações</span><span class="md-g md-gs">Solicitações</span>' +
+      CATS.filter(function (c) { return c[2] === 'd'; }).map(chip).join('') + '<span class="md-sep" aria-hidden="true"></span>' + CATS.filter(function (c) { return c[2] === 's'; }).map(chip).join('') + '</div>' +
+      (M.fDel ? '<p class="md-f">Só <b>' + esc(ROT[M.fDel]) + '</b> · <button type="button" class="lnk" data-md="">ver todas</button></p>' : '') +
+      (V.length ? '<ol class="md-l">' + V.map(function (x) {
+        return '<li class="' + (x.pend ? 'pend' : 'ok') + '"><span class="md-t md-' + x.c + '">' + esc(ROT[x.c]) + '</span>' +
+          '<span class="md-it">' + (x.item ? '#' + esc(x.item) : '') + '</span><code>' + esc(fmt(dg(x.cnj))) + '</code>' +
+          '<span class="md-x">' + esc([x.quem, x.txt].filter(Boolean).join(' · ')) + '</span>' +
+          '<span class="md-s">' + esc(x.sessao ? String(x.sessao).split('-').reverse().slice(0, 2).join('/') : '') + '</span><span class="md-e">' + esc(x.estado) + '</span>' +
+          '<button type="button" class="lnk md-a" data-mo-abrir="' + esc(dg(x.cnj)) + '" title="Abrir o prontuário">abrir</button></li>';
+      }).join('') + '</ol>' : '<p class="muted mo-vz">Nada ' + (M.fDel ? 'nesta categoria' : 'nas pautas ativas') + '.</p>');
   }
+  duvHost.addEventListener('click', function (e) { var b = e.target.closest && e.target.closest('[data-md]'); if (!b) return; M.fDel = M.fDel === b.dataset.md ? '' : b.dataset.md; pintarDuv(); });
   function quemHtml() {
     if (!gestorReal()) return '';
     if (!M.equipe) return '<section class="card mo-card"><div class="mo-h"><h3>Quem vê o Monitoramento</h3></div><p class="muted">Carregando a equipe…</p></section>';
@@ -247,7 +303,7 @@
     avisar();
   });
   document.addEventListener('hero:perfil', function () { pintar(); pintarDuv(); });
-  document.addEventListener('hero:pautas', function (e) { var n = e.detail && e.detail.n; if (n === M.nPautas) return; M.nPautas = n; pintarAbas(); if (M.vista === 'pautas' && M.duv === null) lerDuvidas(); });
+  document.addEventListener('hero:pautas', function (e) { pintarRadar(); var n = e.detail && e.detail.n; if (n === M.nPautas) return; M.nPautas = n; pintarAbas(); if (M.vista === 'pautas' && M.duv === null) lerDuvidas(); });
 
   function lerQuem() {
     if (!gestorReal() || M.equipe || !ses() || !ses().api) return;

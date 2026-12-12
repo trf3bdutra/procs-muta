@@ -1468,7 +1468,7 @@ html[data-tema=escuro] #panel-del .hn-sec{background:#132835}
 #panel-del .hn-vz{margin:0 0 6px 15px;font-size:11px}
 /* fim do bloco 0.83.9 */
 /* 0.83.12 · Monitoramento em duas abas: Chegadas (tarefas de chegada e triagem) | Pautas (deliberações e estado de cada voto) */
-#panel-mon[data-mon=chegadas] :is(#ronda-app,#pauta-app,#mon-duv,.mo-eb-pa){display:none!important}
+#panel-mon[data-mon=chegadas] :is(#mon-delib,#mon-gerir,#mon-radar){display:none!important}
 #panel-mon[data-mon=pautas] #mon-app{display:none!important}
 #mon-vistas{display:flex;align-items:flex-end;gap:8px;flex-wrap:wrap;margin:0 0 10px;border-bottom:1px solid var(--line,#d8d3c6)}
 #mon-vistas .mo-vistas{display:flex;flex:1 1 auto}
@@ -1546,4 +1546,73 @@ html[data-hero-simples] body.hero-redesign-v53 #panel-min #cf-acao-pop{position:
 #cf-acao-pop .cf-acao-ok{margin:0;font-size:12px}
 html[data-tema=escuro] body.hero-redesign-v53 #panel-min #cf-acao-pop{background:#10222e}
 html[data-tema=escuro] #min-conf .cf-ac{color:#6eba8a}html[data-tema=escuro] #min-conf .cf-ac[aria-pressed=true]{background:#235a55;color:#fff}
+/* 0.83.13 (revisto) · Monitoramento enxuto: linhas como no Controle de pauta; Pautas com a linha de contadores e o radar dos votos no pé */
+#panel-mon .mo-l{list-style:none;margin:0;padding:0}
+#panel-mon .mo-row{border:0!important;border-top:1px solid var(--line,#d8d3c6)!important;border-radius:0!important;padding:6px 2px!important;margin:0!important;background:none!important;box-shadow:none!important}
+#panel-mon .mo-row.mo-it-urg{box-shadow:inset 3px 0 0 #b4442f!important;padding-left:8px!important}
+#panel-mon .mo-row .mo-l1{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin:0}
+#panel-mon .mo-row .mo-l1 code{font-size:11.5px;font-weight:700;color:var(--cmt-green,#235a55)}
+#panel-mon .mo-row .mo-l1 time{margin-left:auto;font-size:10.5px}
+#panel-mon .mo-row .mo-chip{font-size:10px;padding:0 5px;margin:0}
+#panel-mon .mo-row .mo-l2{display:flex;align-items:center;gap:8px;justify-content:space-between;margin:2px 0 0 0;font-size:11px}
+#panel-mon .mo-row .mo-l2>.muted{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#panel-mon .mo-row .mo-act{display:inline-flex;align-items:center;gap:8px;flex:none;margin:0}
+#panel-mon .mo-row .mo-act .lnk{font-size:11px}
+#panel-mon .btn.xs{height:22px;padding:0 8px;font-size:10.5px}
+#panel-mon .mo-row .mo-ok{font-size:10.5px}
+#panel-mon .mo-dots{display:inline-flex;gap:2px;flex:none}
+#panel-mon .mo-dots i{font-style:normal;display:inline-grid;place-items:center;width:15px;height:15px;border-radius:50%;font-size:8.5px;font-weight:800;color:#fff}
+#panel-mon .mo-dots i.ok{background:var(--cmt-green,#235a55)}#panel-mon .mo-dots i.pend{background:transparent;color:#a57829;border:1.5px solid #d9b25c}
+#panel-mon #mon-delib .md-linha{display:grid;grid-template-columns:repeat(4,minmax(0,1fr)) 1px repeat(3,minmax(0,1fr));grid-template-rows:auto auto;column-gap:0;row-gap:2px;padding:0 0 8px;margin:0 0 4px;border-bottom:1px solid var(--line,#d8d3c6);border-top:2px solid var(--fg,#203b39)}
+#panel-mon .md-g{font-size:8.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--cmt-gold,#a57829);font-weight:800;padding:4px 4px 0;grid-row:1}
+#panel-mon .md-gd{grid-column:1/5}#panel-mon .md-gs{grid-column:6/9;padding-left:8px}
+#panel-mon .md-sep{grid-row:2;grid-column:5;background:var(--line,#d8d3c6)}
+#panel-mon .md-c{all:unset;grid-row:2;cursor:pointer;display:flex;flex-direction:column;align-items:flex-start;gap:0;padding:2px 4px;min-width:0;border-bottom:2px solid transparent}
+#panel-mon .md-c-s:first-of-type{padding-left:8px}
+#panel-mon .md-c b{font:400 17px/1.1 Georgia,serif;color:var(--fg,#203b39)}
+#panel-mon .md-c span{font-size:9.5px;color:var(--muted-fg);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}
+#panel-mon .md-c.z b{color:var(--muted-fg);opacity:.55}
+#panel-mon .md-c:not(.z) b{color:var(--cmt-green,#235a55)}
+#panel-mon .md-c-d:not(.z) b{color:#8a2a1f}
+#panel-mon .md-c[aria-pressed=true]{border-bottom-color:var(--cmt-gold,#a57829);background:var(--hover,#efece3)}
+#panel-mon .md-c:hover{background:var(--hover,#efece3)}
+#panel-mon .md-c:focus-visible{outline:2px solid var(--cmt-gold,#a57829);outline-offset:-2px}
+#panel-mon .md-f{font-size:11px;margin:0 0 4px}
+#panel-mon .md-l{list-style:none;margin:0;padding:0}
+#panel-mon .md-l li{display:grid;grid-template-columns:auto auto 1fr auto auto;grid-template-areas:"t it cnj s a" "x x x e e";gap:1px 6px;align-items:baseline;padding:5px 2px;border-top:1px solid var(--line,#d8d3c6);font-size:11.5px}
+#panel-mon .md-l li.ok{opacity:.6}
+#panel-mon .md-t{grid-area:t;font-size:9.5px;font-weight:700;text-transform:uppercase;letter-spacing:.04em;padding:0 5px;border-radius:3px;border:1px solid var(--line)}
+#panel-mon .md-ret,#panel-mon .md-adi,#panel-mon .md-inc{color:#8a2a1f;border-color:#ecbab2;background:#fbe4e1}
+#panel-mon .md-duv{color:#7a5a12;border-color:#e3cf9a;background:#fbf3df}
+#panel-mon :is(.md-so,.md-vid,.md-pref){color:#235a55;border-color:#b9d3cc;background:#e8f2ef}
+#panel-mon .md-it{grid-area:it;font:600 10.5px ui-monospace,monospace;color:var(--muted-fg)}
+#panel-mon .md-l code{grid-area:cnj;font-size:11px;font-weight:700;color:var(--cmt-green,#235a55)}
+#panel-mon .md-s{grid-area:s;font:600 10.5px ui-monospace,monospace;color:var(--muted-fg)}
+#panel-mon .md-a{grid-area:a;font-size:11px}
+#panel-mon .md-x{grid-area:x;font-size:11px;color:var(--muted-fg);min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#panel-mon .md-e{grid-area:e;font-size:10.5px;color:var(--muted-fg);text-align:right}
+#panel-mon #mon-gerir{margin:10px 0 0;font-size:11.5px}#panel-mon #mon-gerir>summary{cursor:pointer;color:var(--muted-fg);padding:4px 0}
+#panel-mon[data-mon=pautas] .wrap{padding-bottom:56px}
+/* faixa do pé dos votos, no mesmo desenho da Conformidade */
+#panel-mon #mon-radar{position:fixed;left:0;right:0;bottom:var(--hero-review-nav-height,58px);z-index:44;margin:0;background:var(--hero-pront-paper,#fff);border-top:1px solid var(--line,#d8d3c6);box-shadow:0 -4px 14px rgba(0,0,0,.06)}
+#panel-mon #mon-radar>summary{display:flex;align-items:center;gap:8px;min-height:39px;box-sizing:border-box;padding:6px 12px;cursor:pointer;list-style:none}
+#panel-mon #mon-radar>summary::-webkit-details-marker{display:none}
+#panel-mon #mon-radar .mr-t{font-weight:700;font-size:12px}
+#panel-mon #mon-radar .mr-s{display:flex;align-items:center;gap:5px;flex:1 1 auto;min-width:0;overflow-x:auto;white-space:nowrap;scrollbar-width:none;font-size:10.5px}
+#panel-mon #mon-radar .mr-d{font:700 10.5px ui-monospace,monospace;color:var(--cmt-gold,#a57829)}
+#panel-mon #mon-radar .mr-g{border-radius:9px;padding:0 6px;border:1px solid var(--line)}#panel-mon #mon-radar .mr-g b{font-family:ui-monospace,monospace}
+#panel-mon #mon-radar .mr-g.sem{color:#8a2a1f;border-color:#ecbab2;background:#fbe4e1}
+#panel-mon #mon-radar .mr-g.com{color:#7a5a12;border-color:#e3cf9a;background:#fbf3df}
+#panel-mon #mon-radar .mr-g.lib{color:#fff;border-color:#235a55;background:#235a55}
+#panel-mon #mon-radar .mr-g.atu{color:#7a5a12;border-style:dashed;border-color:#d9b25c}
+#panel-mon #mon-radar .mr-g.conf{color:#8a2a1f;border-style:dashed;border-color:#ecbab2}
+#panel-mon #mon-radar .mr-rod{font-style:italic;color:var(--muted-fg)}
+#panel-mon #mon-radar .hero-conf-chevron{flex:none;width:8px;height:8px;border-right:1.6px solid currentColor;border-bottom:1.6px solid currentColor;transform:rotate(225deg);margin:4px 4px 0}
+#panel-mon #mon-radar[open] .hero-conf-chevron{transform:rotate(45deg);margin-top:-4px}
+#panel-mon #mon-radar>.mr-b{max-height:min(64dvh,calc(100dvh - var(--hero-review-nav-height,58px) - 116px));overflow:auto;overscroll-behavior:contain;padding:4px 12px 10px;border-top:1px solid var(--line,#d8d3c6)}
+#panel-mon #mon-radar #ronda-app .card{border:0;box-shadow:none;padding:0;background:none}
+html[data-tema=escuro] #panel-mon #mon-radar{background:#10222e}
+html[data-tema=escuro] #panel-mon .md-ret,html[data-tema=escuro] #panel-mon .md-adi,html[data-tema=escuro] #panel-mon .md-inc{background:#3a1d1a;color:#f2a397;border-color:#6b2f28}
+html[data-tema=escuro] #panel-mon .md-duv{background:#3a3220;color:#e6c27a;border-color:#6a5a30}
+html[data-tema=escuro] #panel-mon :is(.md-so,.md-vid,.md-pref){background:#16332c;color:#8fd0b5;border-color:#2c5a4e}
 /* fim do bloco 0.83.13 */

@@ -138,7 +138,9 @@ test('Monitoramento: abas Chegadas e Pautas; estado de cada voto app × PJe', ()
   const mon = ler('extensao/monitor.js'), r = ler('extensao/ronda.js'), g = ler('extensao/gestao.js'), css = ler('extensao/hero-design.css');
   assert.match(mon, /seg\('chegadas', 'Chegadas'/); assert.match(mon, /seg\('pautas', 'Pautas'/);
   assert.match(mon, /Tarefas de chegada/); assert.match(mon, /Triagem das chegadas · inteiro teor, categorização e ficha/);
-  assert.match(mon, /\/api\/pauta\?fichas='/); assert.match(mon, /Dúvidas e diligências sobre processos da pauta/);
+  assert.match(mon, /\/api\/pauta\?fichas='/); assert.match(mon, /'Deliberações'|>Deliberações</); assert.match(mon, />Solicitações</);
+  ['Retirada', 'Adiamento', 'Inclusão', 'Dúvidas', 'Sust. oral', 'Videoconf.', 'Preferência'].forEach(t => assert.ok(mon.includes("'" + t + "'"), t));
+  assert.match(mon, /radar\.id = 'mon-radar'/); assert.match(r, /function radar\(\)/);
   assert.match(mon, /compactoHtml: compactoHtml/); assert.match(g, /MutaMonitor\.compactoHtml\(\)/); assert.doesNotMatch(g, /MON_APP/);
   assert.match(css, /#panel-mon\[data-mon=pautas\] #mon-app\{display:none!important\}/);
   assert.match(ler('apoio/ex-officio/api/_ficha.js'), /inteiroTeor: \(r\.origem \|\| \{\}\)\['Autos - Inteiro teor'\]/);

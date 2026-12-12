@@ -348,6 +348,10 @@ test('Pauta abre o Controle de pauta do site; Solicitações e Sustentações no
     await pg.waitForSelector('#mon-vistas [data-mo-v="chegadas"]', { state: 'visible', timeout: 15000 });
     assert.match(await pg.$eval('#mon-app', e => e.textContent), /Tarefas de chegada/);
     await pg.click('#mon-vistas [data-mo-v="pautas"]');
+    /* 0.83.13: em Pautas, a faixa Deliberações | Solicitações e a lista enxuta; a lista completa com as ações fica recolhida; os votos, na faixa do pé */
+    await pg.waitForSelector('#mon-delib', { state: 'attached', timeout: 15000 });
+    assert.ok(await pg.$('#mon-radar #ronda-app'), 'a ronda fica na faixa do pé');
+    await pg.evaluate(() => { document.getElementById('mon-gerir').open = true; });
     await pg.waitForSelector('#pauta-app [data-pa="aba:sol"]', { state: 'visible', timeout: 15000 });
     assert.equal(await pg.$eval('#mon-app', e => getComputedStyle(e).display), 'none');
     assert.deepEqual(await pg.$$eval('#pauta-app [data-pa^="aba:"]', L => L.map(b => b.textContent)), ['Solicitações', 'Sustentações']);
