@@ -1,6 +1,6 @@
 {
   "schema": "gabcmt.djen.relatorio",
-  "em": "2026-12-12T05:33:55.213998+00:00",
+  "em": "2026-12-12T22:00:26.990261+00:00",
   "lotes": [],
   "recusados": [],
   "comunicacoes_lidas": 0,
@@ -10,14 +10,1025 @@
     "documentos": 2071
   },
   "fonte": {
-    "na_fonte": 814,
+    "na_fonte": 2682,
     "com_djen_novos": 0,
-    "atualizados": 2,
-    "iguais": 118,
-    "sem_publicacao": 694
+    "atualizados": 0,
+    "iguais": 499,
+    "sem_publicacao": 2183
   },
   "ficha": {
-    "registrados": 0,
-    "itens": []
+    "registrados": 101,
+    "itens": [
+      {
+        "processo": "0014547-14.2013.4.03.6000",
+        "tipo": "acordao",
+        "campos": {
+          "Acórdão - Assinado": "Sim",
+          "Acórdão - Data da publicação": "2026-12-03",
+          "Acórdão - Publicado": "Sim"
+        },
+        "documento": "https://pje2g.trf3.jus.br:443/pje/Processo/ConsultaDocumento/listView.seam?x=26113021345715000000411657488"
+      },
+      {
+        "processo": "5000123-38.2025.4.03.6006",
+        "tipo": "acordao",
+        "campos": {
+          "Acórdão - Assinado": "Sim",
+          "Acórdão - Data da publicação": "2026-12-03",
+          "Acórdão - Publicado": "Sim"
+        },
+        "documento": "https://pje2g.trf3.jus.br:443/pje/Processo/ConsultaDocumento/listView.seam?x=26113021352891700000411655998"
+      },
+      {
+        "processo": "5003019-82.2019.4.03.6000",
+        "tipo": "acordao",
+        "campos": {
+          "Acórdão - Assinado": "Sim",
+          "Acórdão - Data da publicação": "2026-12-03",
+          "Acórdão - Publicado": "Sim"
+        },
+        "documento": "https://pje2g.trf3.jus.br:443/pje/Processo/ConsultaDocumento/listView.seam?x=26113021370369600000411659689"
+      },
+      {
+        "processo": "5003118-76.2024.4.03.6000",
+        "tipo": "acordao",
+        "campos": {
+          "Acórdão - Assinado": "Sim",
+          "Acórdão - Data da publicação": "2026-12-03",
+          "Acórdão - Publicado": "Sim"
+        },
+        "documento": "https://pje2g.trf3.jus.br:443/pje/Processo/ConsultaDocumento/listView.seam?x=26113021350489600000411657494"
+      },
+      {
+        "processo": "5004504-44.2024.4.03.6000",
+        "tipo": "acordao",
+        "campos": {
+          "Acórdão - Assinado": "Sim",
+          "Acórdão - Data da publicação": "2026-12-03",
+          "Acórdão - Publicado": "Sim"
+        },
+        "documento": "https://pje2g.trf3.jus.br:443/pje/Processo/ConsultaDocumento/listView.seam?x=26113021371045200000411659691"
+      },
+      {
+        "processo": "0001718-44.2017.4.03.6005",
+        "tipo": "acordao",
+        "campos": {
+          "Acórdão - Assinado": "Sim",
+          "Acórdão - Data da publicação": "2026-12-03",
+          "Acórdão - Publicado": "Sim"
+        },
+        "documento": "https://pje2g.trf3.jus.br:443/pje/Processo/ConsultaDocumento/listView.seam?x=26113021355328800000411657509"
+      },
+      {
+        "processo": "0004189-82.2016.4.03.6000",
+        "tipo": "acordao",
+        "campos": {
+          "Acórdão - Assinado": "Sim",
+          "Acórdão - Data da publicação": "2026-12-03",
+          "Acórdão - Publicado": "Sim"
+        },
+        "documento": "https://pje2g.trf3.jus.br:443/pje/Processo/ConsultaDocumento/listView.seam?x=26113021345535900000411657487"
+      },
+      {
+        "processo": "0004423-79.2007.4.03.6000",
+        "tipo": "acordao",
+        "campos": {
+          "Acórdão - Assinado": "Sim",
+          "Acórdão - Data da publicação": "2026-12-03",
+          "Acórdão - Publicado": "Sim"
+        },
+        "documento": "https://pje2g.trf3.jus.br:443/pje/Processo/ConsultaDocumento/listView.seam?x=26113021353298600000411657495"
+      },
+      {
+        "processo": "0007645-03.2018.4.03.9999",
+        "tipo": "acordao",
+        "campos": {
+          "Acórdão - Assinado": "Sim",
+          "Acórdão - Data da publicação": "2026-12-03",
+          "Acórdão - Publicado": "Sim"
+        },
+        "documento": "https://pje2g.trf3.jus.br:443/pje/Processo/ConsultaDocumento/listView.seam?x=26113021373785800000411659765"
+      },
+      {
+        "processo": "5000004-33.2018.4.03.6003",
+        "tipo": "acordao",
+        "campos": {
+          "Acórdão - Assinado": "Sim",
+          "Acórdão - Data da publicação": "2026-12-03",
+          "Acórdão - Publicado": "Sim"
+        },
+        "documento": "https://pje2g.trf3.jus.br:443/pje/Processo/ConsultaDocumento/listView.seam?x=26113021364167700000411659734"
+      },
+      {
+        "processo": "5000031-68.2022.4.03.6005",
+        "tipo": "acordao",
+        "campos": {
+          "Acórdão - Assinado": "Sim",
+          "Acórdão - Data da publicação": "2026-12-03",
+          "Acórdão - Publicado": "Sim"
+        },
+        "documento": "https://pje2g.trf3.jus.br:443/pje/Processo/ConsultaDocumento/listView.seam?x=26113021362475100000411659676"
+      },
+      {
+        "processo": "5000043-40.2026.4.03.6006",
+        "tipo": "acordao",
+        "campos": {
+          "Acórdão - Assinado": "Sim",
+          "Acórdão - Data da publicação": "2026-12-03",
+          "Acórdão - Publicado": "Sim"
+        },
+        "documento": "https://pje2g.trf3.jus.br:443/pje/Processo/ConsultaDocumento/listView.seam?x=26113021360141400000411656015"
+      },
+      {
+        "processo": "5000084-53.2026.4.03.6702",
+        "tipo": "acordao",
+        "campos": {
+          "Acórdão - Assinado": "Sim",
+          "Acórdão - Data da publicação": "2026-12-03",
+          "Acórdão - Publicado": "Sim"
+        },
+        "documento": "https://pje2g.trf3.jus.br:443/pje/Processo/ConsultaDocumento/listView.seam?x=26113021370469700000411659746"
+      },
+      {
+        "processo": "5000135-89.2024.4.03.6005",
+        "tipo": "acordao",
+        "campos": {
+          "Acórdão - Assinado": "Sim",
+          "Acórdão - Data da publicação": "2026-12-03",
+          "Acórdão - Publicado": "Sim"
+        },
+        "documento": "https://pje2g.trf3.jus.br:443/pje/Processo/ConsultaDocumento/listView.seam?x=26113021370672200000411659747"
+      },
+      {
+        "processo": "5000168-26.2026.4.03.6000",
+        "tipo": "acordao",
+        "campos": {
+          "Acórdão - Assinado": "Sim",
+          "Acórdão - Data da publicação": "2026-12-03",
+          "Acórdão - Publicado": "Sim"
+        },
+        "documento": "https://pje2g.trf3.jus.br:443/pje/Processo/ConsultaDocumento/listView.seam?x=26113021371891100000411659693"
+      },
+      {
+        "processo": "5000188-70.2024.4.03.6005",
+        "tipo": "acordao",
+        "campos": {
+          "Acórdão - Assinado": "Sim",
+          "Acórdão - Data da publicação": "2026-12-03",
+          "Acórdão - Publicado": "Sim"
+        },
+        "documento": "https://pje2g.trf3.jus.br:443/pje/Processo/ConsultaDocumento/listView.seam?x=26113021362238500000411659675"
+      },
+      {
+        "processo": "5000223-78.2020.4.03.6002",
+        "tipo": "acordao",
+        "campos": {
+          "Acórdão - Assinado": "Sim",
+          "Acórdão - Data da publicação": "2026-12-03",
+          "Acórdão - Publicado": "Sim"
+        },
+        "documento": "https://pje2g.trf3.jus.br:443/pje/Processo/ConsultaDocumento/listView.seam?x=26113021373144300000411659698"
+      },
+      {
+        "processo": "5000227-95.2023.4.03.6007",
+        "tipo": "acordao",
+        "campos": {
+          "Acórdão - Assinado": "Sim",
+          "Acórdão - Data da publicação": "2026-12-03",
+          "Acórdão - Publicado": "Sim"
+        },
+        "documento": "https://pje2g.trf3.jus.br:443/pje/Processo/ConsultaDocumento/listView.seam?x=26113021365622600000411659683"
+      },
+      {
+        "processo": "5000250-42.2026.4.03.6005",
+        "tipo": "acordao",
+        "campos": {
+          "Acórdão - Assinado": "Sim",
+          "Acórdão - Data da publicação": "2026-12-03",
+          "Acórdão - Publicado": "Sim"
+        },
+        "documento": "https://pje2g.trf3.jus.br:443/pje/Processo/ConsultaDocumento/listView.seam?x=26113021370977000000411659748"
+      },
+      {
+        "processo": "5000316-90.2024.4.03.6005",
+        "tipo": "acordao",
+        "campos": {
+          "Acórdão - Assinado": "Sim",
+          "Acórdão - Data da publicação": "2026-12-03",
+          "Acórdão - Publicado": "Sim"
+        },
+        "documento": "https://pje2g.trf3.jus.br:443/pje/Processo/ConsultaDocumento/listView.seam?x=26113021355801700000411656013"
+      },
+      {
+        "processo": "5000336-80.2026.4.03.0001",
+        "tipo": "acordao",
+        "campos": {
+          "Acórdão - Assinado": "Sim",
+          "Acórdão - Data da publicação": "2026-12-03",
+          "Acórdão - Publicado": "Sim"
+        },
+        "documento": "https://pje2g.trf3.jus.br:443/pje/Processo/ConsultaDocumento/listView.seam?x=26113021372533800000411659756"
+      },
+      {
+        "processo": "5000572-67.2023.4.03.6005",
+        "tipo": "acordao",
+        "campos": {
+          "Acórdão - Assinado": "Sim",
+          "Acórdão - Data da publicação": "2026-12-03",
+          "Acórdão - Publicado": "Sim"
+        },
+        "documento": "https://pje2g.trf3.jus.br:443/pje/Processo/ConsultaDocumento/listView.seam?x=26113021371146900000411659749"
+      },
+      {
+        "processo": "5000596-26.2022.4.03.6201",
+        "tipo": "acordao",
+        "campos": {
+          "Acórdão - Assinado": "Sim",
+          "Acórdão - Data da publicação": "2026-12-03",
+          "Acórdão - Publicado": "Sim"
+        },
+        "documento": "https://pje2g.trf3.jus.br:443/pje/Processo/ConsultaDocumento/listView.seam?x=26113021365453500000411659740"
+      },
+      {
+        "processo": "5000731-22.2024.4.03.9999",
+        "tipo": "acordao",
+        "campos": {
+          "Acórdão - Assinado": "Sim",
+          "Acórdão - Data da publicação": "2026-12-03",
+          "Acórdão - Publicado": "Sim"
+        },
+        "documento": "https://pje2g.trf3.jus.br:443/pje/Processo/ConsultaDocumento/listView.seam?x=26113021364948300000411659738"
+      },
+      {
+        "processo": "5000791-85.2025.4.03.6207",
+        "tipo": "acordao",
+        "campos": {
+          "Acórdão - Assinado": "Sim",
+          "Acórdão - Data da publicação": "2026-12-03",
+          "Acórdão - Publicado": "Sim"
+        },
+        "documento": "https://pje2g.trf3.jus.br:443/pje/Processo/ConsultaDocumento/listView.seam?x=26113021344623200000411657478"
+      },
+      {
+        "processo": "5000868-62.2018.4.03.6006",
+        "tipo": "acordao",
+        "campos": {
+          "Acórdão - Assinado": "Sim",
+          "Acórdão - Data da publicação": "2026-12-03",
+          "Acórdão - Publicado": "Sim"
+        },
+        "documento": "https://pje2g.trf3.jus.br:443/pje/Processo/ConsultaDocumento/listView.seam?x=26113021371451200000411659751"
+      },
+      {
+        "processo": "5000972-13.2025.4.03.6005",
+        "tipo": "acordao",
+        "campos": {
+          "Acórdão - Assinado": "Sim",
+          "Acórdão - Data da publicação": "2026-12-03",
+          "Acórdão - Publicado": "Sim"
+        },
+        "documento": "https://pje2g.trf3.jus.br:443/pje/Processo/ConsultaDocumento/listView.seam?x=26113021353236300000411656002"
+      },
+      {
+        "processo": "5001033-68.2025.4.03.6005",
+        "tipo": "acordao",
+        "campos": {
+          "Acórdão - Assinado": "Sim",
+          "Acórdão - Data da publicação": "2026-12-03",
+          "Acórdão - Publicado": "Sim"
+        },
+        "documento": "https://pje2g.trf3.jus.br:443/pje/Processo/ConsultaDocumento/listView.seam?x=26113021371553100000411659752"
+      },
+      {
+        "processo": "5001255-79.2024.4.03.6002",
+        "tipo": "acordao",
+        "campos": {
+          "Acórdão - Assinado": "Sim",
+          "Acórdão - Data da publicação": "2026-12-09",
+          "Acórdão - Publicado": "Sim"
+        },
+        "documento": "https://pje2g.trf3.jus.br:443/pje/Processo/ConsultaDocumento/listView.seam?x=26120418252166400000411659757"
+      },
+      {
+        "processo": "5001389-97.2024.4.03.6005",
+        "tipo": "acordao",
+        "campos": {
+          "Acórdão - Assinado": "Sim",
+          "Acórdão - Data da publicação": "2026-12-03",
+          "Acórdão - Publicado": "Sim"
+        },
+        "documento": "https://pje2g.trf3.jus.br:443/pje/Processo/ConsultaDocumento/listView.seam?x=26113021373622900000411659699"
+      },
+      {
+        "processo": "5001432-05.2022.4.03.6005",
+        "tipo": "acordao",
+        "campos": {
+          "Acórdão - Assinado": "Sim",
+          "Acórdão - Data da publicação": "2026-12-03",
+          "Acórdão - Publicado": "Sim"
+        },
+        "documento": "https://pje2g.trf3.jus.br:443/pje/Processo/ConsultaDocumento/listView.seam?x=26113021371824400000411659753"
+      },
+      {
+        "processo": "5001463-88.2023.4.03.6005",
+        "tipo": "acordao",
+        "campos": {
+          "Acórdão - Assinado": "Sim",
+          "Acórdão - Data da publicação": "2026-12-03",
+          "Acórdão - Publicado": "Sim"
+        },
+        "documento": "https://pje2g.trf3.jus.br:443/pje/Processo/ConsultaDocumento/listView.seam?x=26113021354515800000411656006"
+      },
+      {
+        "processo": "5001507-56.2023.4.03.9999",
+        "tipo": "acordao",
+        "campos": {
+          "Acórdão - Assinado": "Sim",
+          "Acórdão - Data da publicação": "2026-12-03",
+          "Acórdão - Publicado": "Sim"
+        },
+        "documento": "https://pje2g.trf3.jus.br:443/pje/Processo/ConsultaDocumento/listView.seam?x=26113021350243500000411657492"
+      },
+      {
+        "processo": "5001550-53.2023.4.03.6002",
+        "tipo": "acordao",
+        "campos": {
+          "Acórdão - Assinado": "Sim",
+          "Acórdão - Data da publicação": "2026-12-03",
+          "Acórdão - Publicado": "Sim"
+        },
+        "documento": "https://pje2g.trf3.jus.br:443/pje/Processo/ConsultaDocumento/listView.seam?x=26113021353196600000411656001"
+      },
+      {
+        "processo": "5001568-02.2022.4.03.6005",
+        "tipo": "acordao",
+        "campos": {
+          "Acórdão - Assinado": "Sim",
+          "Acórdão - Data da publicação": "2026-12-03",
+          "Acórdão - Publicado": "Sim"
+        },
+        "documento": "https://pje2g.trf3.jus.br:443/pje/Processo/ConsultaDocumento/listView.seam?x=26113021351662500000411655990"
+      },
+      {
+        "processo": "5001655-65.2025.4.03.6000",
+        "tipo": "acordao",
+        "campos": {
+          "Acórdão - Assinado": "Sim",
+          "Acórdão - Data da publicação": "2026-12-03",
+          "Acórdão - Publicado": "Sim"
+        },
+        "documento": "https://pje2g.trf3.jus.br:443/pje/Processo/ConsultaDocumento/listView.seam?x=26113021344582200000411657479"
+      },
+      {
+        "processo": "5001714-72.2024.4.03.6005",
+        "tipo": "acordao",
+        "campos": {
+          "Acórdão - Assinado": "Sim",
+          "Acórdão - Data da publicação": "2026-12-03",
+          "Acórdão - Publicado": "Sim"
+        },
+        "documento": "https://pje2g.trf3.jus.br:443/pje/Processo/ConsultaDocumento/listView.seam?x=26113021372162400000411659754"
+      },
+      {
+        "processo": "5001988-11.2025.4.03.6002",
+        "tipo": "acordao",
+        "campos": {
+          "Acórdão - Assinado": "Sim",
+          "Acórdão - Data da publicação": "2026-12-03",
+          "Acórdão - Publicado": "Sim"
+        },
+        "documento": "https://pje2g.trf3.jus.br:443/pje/Processo/ConsultaDocumento/listView.seam?x=26113021363457200000411659678"
+      },
+      {
+        "processo": "5001999-40.2025.4.03.6002",
+        "tipo": "acordao",
+        "campos": {
+          "Acórdão - Assinado": "Sim",
+          "Acórdão - Data da publicação": "2026-12-03",
+          "Acórdão - Publicado": "Sim"
+        },
+        "documento": "https://pje2g.trf3.jus.br:443/pje/Processo/ConsultaDocumento/listView.seam?x=26113021361021400000411659717"
+      },
+      {
+        "processo": "5002033-55.2024.4.03.6000",
+        "tipo": "acordao",
+        "campos": {
+          "Acórdão - Assinado": "Sim",
+          "Acórdão - Data da publicação": "2026-12-03",
+          "Acórdão - Publicado": "Sim"
+        },
+        "documento": "https://pje2g.trf3.jus.br:443/pje/Processo/ConsultaDocumento/listView.seam?x=26113021350418800000411657493"
+      },
+      {
+        "processo": "5002192-32.2023.4.03.6000",
+        "tipo": "acordao",
+        "campos": {
+          "Acórdão - Assinado": "Sim",
+          "Acórdão - Data da publicação": "2026-12-03",
+          "Acórdão - Publicado": "Sim"
+        },
+        "documento": "https://pje2g.trf3.jus.br:443/pje/Processo/ConsultaDocumento/listView.seam?x=26113021371756000000411659692"
+      },
+      {
+        "processo": "5002246-21.2025.4.03.6002",
+        "tipo": "acordao",
+        "campos": {
+          "Acórdão - Assinado": "Sim",
+          "Acórdão - Data da publicação": "2026-12-03",
+          "Acórdão - Publicado": "Sim"
+        },
+        "documento": "https://pje2g.trf3.jus.br:443/pje/Processo/ConsultaDocumento/listView.seam?x=26113021354786500000411656007"
+      },
+      {
+        "processo": "5002330-62.2024.4.03.6000",
+        "tipo": "acordao",
+        "campos": {
+          "Acórdão - Assinado": "Sim",
+          "Acórdão - Data da publicação": "2026-12-03",
+          "Acórdão - Publicado": "Sim"
+        },
+        "documento": "https://pje2g.trf3.jus.br:443/pje/Processo/ConsultaDocumento/listView.seam?x=26113021373042400000411659758"
+      },
+      {
+        "processo": "5002405-04.2024.4.03.6000",
+        "tipo": "acordao",
+        "campos": {
+          "Acórdão - Assinado": "Sim",
+          "Acórdão - Data da publicação": "2026-12-09",
+          "Acórdão - Publicado": "Sim"
+        },
+        "documento": "https://pje2g.trf3.jus.br:443/pje/Processo/ConsultaDocumento/listView.seam?x=26120418252842700000411659759"
+      },
+      {
+        "processo": "5002604-11.2024.4.03.6005",
+        "tipo": "acordao",
+        "campos": {
+          "Acórdão - Assinado": "Sim",
+          "Acórdão - Data da publicação": "2026-12-03",
+          "Acórdão - Publicado": "Sim"
+        },
+        "documento": "https://pje2g.trf3.jus.br:443/pje/Processo/ConsultaDocumento/listView.seam?x=26113021351734100000411655991"
+      },
+      {
+        "processo": "5002646-41.2025.4.03.6000",
+        "tipo": "acordao",
+        "campos": {
+          "Acórdão - Assinado": "Sim",
+          "Acórdão - Data da publicação": "2026-12-03",
+          "Acórdão - Publicado": "Sim"
+        },
+        "documento": "https://pje2g.trf3.jus.br:443/pje/Processo/ConsultaDocumento/listView.seam?x=26113021365595400000411659741"
+      },
+      {
+        "processo": "5002692-64.2024.4.03.6000",
+        "tipo": "acordao",
+        "campos": {
+          "Acórdão - Assinado": "Sim",
+          "Acórdão - Data da publicação": "2026-12-03",
+          "Acórdão - Publicado": "Sim"
+        },
+        "documento": "https://pje2g.trf3.jus.br:443/pje/Processo/ConsultaDocumento/listView.seam?x=26113021354008100000411656004"
+      },
+      {
+        "processo": "5002736-93.2018.4.03.6000",
+        "tipo": "acordao",
+        "campos": {
+          "Acórdão - Assinado": "Sim",
+          "Acórdão - Data da publicação": "2026-12-03",
+          "Acórdão - Publicado": "Sim"
+        },
+        "documento": "https://pje2g.trf3.jus.br:443/pje/Processo/ConsultaDocumento/listView.seam?x=26113021361393700000411659718"
+      },
+      {
+        "processo": "5002769-39.2025.4.03.6000",
+        "tipo": "acordao",
+        "campos": {
+          "Acórdão - Assinado": "Sim",
+          "Acórdão - Data da publicação": "2026-12-03",
+          "Acórdão - Publicado": "Sim"
+        },
+        "documento": "https://pje2g.trf3.jus.br:443/pje/Processo/ConsultaDocumento/listView.seam?x=26113021372297700000411659755"
+      },
+      {
+        "processo": "5003013-75.2019.4.03.6000",
+        "tipo": "acordao",
+        "campos": {
+          "Acórdão - Assinado": "Sim",
+          "Acórdão - Data da publicação": "2026-12-03",
+          "Acórdão - Publicado": "Sim"
+        },
+        "documento": "https://pje2g.trf3.jus.br:443/pje/Processo/ConsultaDocumento/listView.seam?x=26113021353096000000411655999"
+      },
+      {
+        "processo": "5003018-81.2025.4.03.6002",
+        "tipo": "acordao",
+        "campos": {
+          "Acórdão - Assinado": "Sim",
+          "Acórdão - Data da publicação": "2026-12-03",
+          "Acórdão - Publicado": "Sim"
+        },
+        "documento": "https://pje2g.trf3.jus.br:443/pje/Processo/ConsultaDocumento/listView.seam?x=26113021354921100000411656008"
+      },
+      {
+        "processo": "5003166-35.2024.4.03.6000",
+        "tipo": "acordao",
+        "campos": {
+          "Acórdão - Assinado": "Sim",
+          "Acórdão - Data da publicação": "2026-12-03",
+          "Acórdão - Publicado": "Sim"
+        },
+        "documento": "https://pje2g.trf3.jus.br:443/pje/Processo/ConsultaDocumento/listView.seam?x=26113021364776400000411659681"
+      },
+      {
+        "processo": "5003301-81.2023.4.03.6000",
+        "tipo": "acordao",
+        "campos": {
+          "Acórdão - Assinado": "Sim",
+          "Acórdão - Data da publicação": "2026-12-09",
+          "Acórdão - Publicado": "Sim"
+        },
+        "documento": "https://pje2g.trf3.jus.br:443/pje/Processo/ConsultaDocumento/listView.seam?x=26120418252868000000411659687"
+      },
+      {
+        "processo": "5003449-87.2026.4.03.6000",
+        "tipo": "acordao",
+        "campos": {
+          "Acórdão - Assinado": "Sim",
+          "Acórdão - Data da publicação": "2026-12-03",
+          "Acórdão - Publicado": "Sim"
+        },
+        "documento": "https://pje2g.trf3.jus.br:443/pje/Processo/ConsultaDocumento/listView.seam?x=26113021365013800000411659682"
+      },
+      {
+        "processo": "5003840-70.2025.4.03.6002",
+        "tipo": "acordao",
+        "campos": {
+          "Acórdão - Assinado": "Sim",
+          "Acórdão - Data da publicação": "2026-12-03",
+          "Acórdão - Publicado": "Sim"
+        },
+        "documento": "https://pje2g.trf3.jus.br:443/pje/Processo/ConsultaDocumento/listView.seam?x=26113021373519100000411659762"
+      },
+      {
+        "processo": "5003988-58.2023.4.03.6000",
+        "tipo": "acordao",
+        "campos": {
+          "Acórdão - Assinado": "Sim",
+          "Acórdão - Data da publicação": "2026-12-03",
+          "Acórdão - Publicado": "Sim"
+        },
+        "documento": "https://pje2g.trf3.jus.br:443/pje/Processo/ConsultaDocumento/listView.seam?x=26113021361291900000411659671"
+      },
+      {
+        "processo": "5004187-93.2022.4.03.6201",
+        "tipo": "acordao",
+        "campos": {
+          "Acórdão - Assinado": "Sim",
+          "Acórdão - Data da publicação": "2026-12-03",
+          "Acórdão - Publicado": "Sim"
+        },
+        "documento": "https://pje2g.trf3.jus.br:443/pje/Processo/ConsultaDocumento/listView.seam?x=26113021353906600000411656003"
+      },
+      {
+        "processo": "5004672-46.2024.4.03.6000",
+        "tipo": "acordao",
+        "campos": {
+          "Acórdão - Assinado": "Sim",
+          "Acórdão - Data da publicação": "2026-12-03",
+          "Acórdão - Publicado": "Sim"
+        },
+        "documento": "https://pje2g.trf3.jus.br:443/pje/Processo/ConsultaDocumento/listView.seam?x=26113021364202300000411659680"
+      },
+      {
+        "processo": "5004774-97.2026.4.03.6000",
+        "tipo": "acordao",
+        "campos": {
+          "Acórdão - Assinado": "Sim",
+          "Acórdão - Data da publicação": "2026-12-03",
+          "Acórdão - Publicado": "Sim"
+        },
+        "documento": "https://pje2g.trf3.jus.br:443/pje/Processo/ConsultaDocumento/listView.seam?x=26113021345499600000411657485"
+      },
+      {
+        "processo": "5004776-38.2024.4.03.6000",
+        "tipo": "acordao",
+        "campos": {
+          "Acórdão - Assinado": "Sim",
+          "Acórdão - Data da publicação": "2026-12-03",
+          "Acórdão - Publicado": "Sim"
+        },
+        "documento": "https://pje2g.trf3.jus.br:443/pje/Processo/ConsultaDocumento/listView.seam?x=26113021352316300000411655994"
+      },
+      {
+        "processo": "5004797-79.2023.4.03.9999",
+        "tipo": "acordao",
+        "campos": {
+          "Acórdão - Assinado": "Sim",
+          "Acórdão - Data da publicação": "2026-12-03",
+          "Acórdão - Publicado": "Sim"
+        },
+        "documento": "https://pje2g.trf3.jus.br:443/pje/Processo/ConsultaDocumento/listView.seam?x=26113021372806400000411659696"
+      },
+      {
+        "processo": "5004846-89.2023.4.03.6000",
+        "tipo": "acordao",
+        "campos": {
+          "Acórdão - Assinado": "Sim",
+          "Acórdão - Data da publicação": "2026-12-03",
+          "Acórdão - Publicado": "Sim"
+        },
+        "documento": "https://pje2g.trf3.jus.br:443/pje/Processo/ConsultaDocumento/listView.seam?x=26113021350137300000411657490"
+      },
+      {
+        "processo": "5004985-07.2024.4.03.6000",
+        "tipo": "acordao",
+        "campos": {
+          "Acórdão - Assinado": "Sim",
+          "Acórdão - Data da publicação": "2026-12-09",
+          "Acórdão - Publicado": "Sim"
+        },
+        "documento": "https://pje2g.trf3.jus.br:443/pje/Processo/ConsultaDocumento/listView.seam?x=26120418252908500000411659688"
+      },
+      {
+        "processo": "5005377-44.2024.4.03.6000",
+        "tipo": "acordao",
+        "campos": {
+          "Acórdão - Assinado": "Sim",
+          "Acórdão - Data da publicação": "2026-12-03",
+          "Acórdão - Publicado": "Sim"
+        },
+        "documento": "https://pje2g.trf3.jus.br:443/pje/Processo/ConsultaDocumento/listView.seam?x=26113021353770900000411657496"
+      },
+      {
+        "processo": "5005384-36.2024.4.03.6000",
+        "tipo": "acordao",
+        "campos": {
+          "Acórdão - Assinado": "Sim",
+          "Acórdão - Data da publicação": "2026-12-03",
+          "Acórdão - Publicado": "Sim"
+        },
+        "documento": "https://pje2g.trf3.jus.br:443/pje/Processo/ConsultaDocumento/listView.seam?x=26113021370199600000411659743"
+      },
+      {
+        "processo": "5006111-29.2023.4.03.6000",
+        "tipo": "acordao",
+        "campos": {
+          "Acórdão - Assinado": "Sim",
+          "Acórdão - Data da publicação": "2026-12-03",
+          "Acórdão - Publicado": "Sim"
+        },
+        "documento": "https://pje2g.trf3.jus.br:443/pje/Processo/ConsultaDocumento/listView.seam?x=26113021344757700000411657476"
+      },
+      {
+        "processo": "5006474-84.2021.4.03.6000",
+        "tipo": "acordao",
+        "campos": {
+          "Acórdão - Assinado": "Sim",
+          "Acórdão - Data da publicação": "2026-12-03",
+          "Acórdão - Publicado": "Sim"
+        },
+        "documento": "https://pje2g.trf3.jus.br:443/pje/Processo/ConsultaDocumento/listView.seam?x=26113021372670800000411659695"
+      },
+      {
+        "processo": "5006705-72.2025.4.03.6000",
+        "tipo": "acordao",
+        "campos": {
+          "Acórdão - Assinado": "Sim",
+          "Acórdão - Data da publicação": "2026-12-03",
+          "Acórdão - Publicado": "Sim"
+        },
+        "documento": "https://pje2g.trf3.jus.br:443/pje/Processo/ConsultaDocumento/listView.seam?x=26113021361697800000411659720"
+      },
+      {
+        "processo": "5007207-45.2024.4.03.6000",
+        "tipo": "acordao",
+        "campos": {
+          "Acórdão - Assinado": "Sim",
+          "Acórdão - Data da publicação": "2026-12-03",
+          "Acórdão - Publicado": "Sim"
+        },
+        "documento": "https://pje2g.trf3.jus.br:443/pje/Processo/ConsultaDocumento/listView.seam?x=26113021344687800000411657480"
+      },
+      {
+        "processo": "5007270-41.2022.4.03.6000",
+        "tipo": "acordao",
+        "campos": {
+          "Acórdão - Assinado": "Sim",
+          "Acórdão - Data da publicação": "2026-12-03",
+          "Acórdão - Publicado": "Sim"
+        },
+        "documento": "https://pje2g.trf3.jus.br:443/pje/Processo/ConsultaDocumento/listView.seam?x=26113021350665900000411657500"
+      },
+      {
+        "processo": "5008045-72.2026.4.03.0000",
+        "tipo": "acordao",
+        "campos": {
+          "Acórdão - Assinado": "Sim",
+          "Acórdão - Data da publicação": "2026-12-03",
+          "Acórdão - Publicado": "Sim"
+        },
+        "documento": "https://pje2g.trf3.jus.br:443/pje/Processo/ConsultaDocumento/listView.seam?x=26113021361737000000411659721"
+      },
+      {
+        "processo": "5008148-92.2024.4.03.6000",
+        "tipo": "acordao",
+        "campos": {
+          "Acórdão - Assinado": "Sim",
+          "Acórdão - Data da publicação": "2026-12-03",
+          "Acórdão - Publicado": "Sim"
+        },
+        "documento": "https://pje2g.trf3.jus.br:443/pje/Processo/ConsultaDocumento/listView.seam?x=26113021344722900000411657481"
+      },
+      {
+        "processo": "5008171-38.2024.4.03.6000",
+        "tipo": "acordao",
+        "campos": {
+          "Acórdão - Assinado": "Sim",
+          "Acórdão - Data da publicação": "2026-12-03",
+          "Acórdão - Publicado": "Sim"
+        },
+        "documento": "https://pje2g.trf3.jus.br:443/pje/Processo/ConsultaDocumento/listView.seam?x=26113021353810500000411657497"
+      },
+      {
+        "processo": "5008175-75.2024.4.03.6000",
+        "tipo": "acordao",
+        "campos": {
+          "Acórdão - Assinado": "Sim",
+          "Acórdão - Data da publicação": "2026-12-03",
+          "Acórdão - Publicado": "Sim"
+        },
+        "documento": "https://pje2g.trf3.jus.br:443/pje/Processo/ConsultaDocumento/listView.seam?x=26113021345322900000411657482"
+      },
+      {
+        "processo": "5008201-39.2025.4.03.6000",
+        "tipo": "acordao",
+        "campos": {
+          "Acórdão - Assinado": "Sim",
+          "Acórdão - Data da publicação": "2026-12-03",
+          "Acórdão - Publicado": "Sim"
+        },
+        "documento": "https://pje2g.trf3.jus.br:443/pje/Processo/ConsultaDocumento/listView.seam?x=26113021345463800000411657483"
+      },
+      {
+        "processo": "5009018-03.2021.4.03.0000",
+        "tipo": "acordao",
+        "campos": {
+          "Acórdão - Assinado": "Sim",
+          "Acórdão - Data da publicação": "2026-12-03",
+          "Acórdão - Publicado": "Sim"
+        },
+        "documento": "https://pje2g.trf3.jus.br:443/pje/Processo/ConsultaDocumento/listView.seam?x=26113021365791700000411659742"
+      },
+      {
+        "processo": "5009283-76.2023.4.03.6000",
+        "tipo": "acordao",
+        "campos": {
+          "Acórdão - Assinado": "Sim",
+          "Acórdão - Data da publicação": "2026-12-03",
+          "Acórdão - Publicado": "Sim"
+        },
+        "documento": "https://pje2g.trf3.jus.br:443/pje/Processo/ConsultaDocumento/listView.seam?x=26113021373312500000411659760"
+      },
+      {
+        "processo": "5009388-53.2023.4.03.6000",
+        "tipo": "acordao",
+        "campos": {
+          "Acórdão - Assinado": "Sim",
+          "Acórdão - Data da publicação": "2026-12-03",
+          "Acórdão - Publicado": "Sim"
+        },
+        "documento": "https://pje2g.trf3.jus.br:443/pje/Processo/ConsultaDocumento/listView.seam?x=26113021352485000000411655996"
+      },
+      {
+        "processo": "5010073-13.2026.4.03.0000",
+        "tipo": "acordao",
+        "campos": {
+          "Acórdão - Assinado": "Sim",
+          "Acórdão - Data da publicação": "2026-12-03",
+          "Acórdão - Publicado": "Sim"
+        },
+        "documento": "https://pje2g.trf3.jus.br:443/pje/Processo/ConsultaDocumento/listView.seam?x=26113021363024300000411659677"
+      },
+      {
+        "processo": "5010147-90.2018.4.03.6000",
+        "tipo": "acordao",
+        "campos": {
+          "Acórdão - Assinado": "Sim",
+          "Acórdão - Data da publicação": "2026-12-03",
+          "Acórdão - Publicado": "Sim"
+        },
+        "documento": "https://pje2g.trf3.jus.br:443/pje/Processo/ConsultaDocumento/listView.seam?x=26113021354143400000411656005"
+      },
+      {
+        "processo": "5010393-76.2024.4.03.6000",
+        "tipo": "acordao",
+        "campos": {
+          "Acórdão - Assinado": "Sim",
+          "Acórdão - Data da publicação": "2026-12-03",
+          "Acórdão - Publicado": "Sim"
+        },
+        "documento": "https://pje2g.trf3.jus.br:443/pje/Processo/ConsultaDocumento/listView.seam?x=26113021371350400000411659679"
+      },
+      {
+        "processo": "5010453-54.2021.4.03.6000",
+        "tipo": "acordao",
+        "campos": {
+          "Acórdão - Assinado": "Sim",
+          "Acórdão - Data da publicação": "2026-12-03",
+          "Acórdão - Publicado": "Sim"
+        },
+        "documento": "https://pje2g.trf3.jus.br:443/pje/Processo/ConsultaDocumento/listView.seam?x=26113021361839200000411659722"
+      },
+      {
+        "processo": "5010498-58.2021.4.03.6000",
+        "tipo": "acordao",
+        "campos": {
+          "Acórdão - Assinado": "Sim",
+          "Acórdão - Data da publicação": "2026-12-03",
+          "Acórdão - Publicado": "Sim"
+        },
+        "documento": "https://pje2g.trf3.jus.br:443/pje/Processo/ConsultaDocumento/listView.seam?x=26113021362170600000411659723"
+      },
+      {
+        "processo": "5013201-54.2024.4.03.6000",
+        "tipo": "acordao",
+        "campos": {
+          "Acórdão - Assinado": "Sim",
+          "Acórdão - Data da publicação": "2026-12-03",
+          "Acórdão - Publicado": "Sim"
+        },
+        "documento": "https://pje2g.trf3.jus.br:443/pje/Processo/ConsultaDocumento/listView.seam?x=26113021354116000000411657498"
+      },
+      {
+        "processo": "5020220-40.2022.4.03.0000",
+        "tipo": "acordao",
+        "campos": {
+          "Acórdão - Assinado": "Sim",
+          "Acórdão - Data da publicação": "2026-12-03",
+          "Acórdão - Publicado": "Sim"
+        },
+        "documento": "https://pje2g.trf3.jus.br:443/pje/Processo/ConsultaDocumento/listView.seam?x=26113021350284100000411657491"
+      },
+      {
+        "processo": "5023091-14.2025.4.03.9999",
+        "tipo": "acordao",
+        "campos": {
+          "Acórdão - Assinado": "Sim",
+          "Acórdão - Data da publicação": "2026-12-03",
+          "Acórdão - Publicado": "Sim"
+        },
+        "documento": "https://pje2g.trf3.jus.br:443/pje/Processo/ConsultaDocumento/listView.seam?x=26113021362577500000411659724"
+      },
+      {
+        "processo": "5075860-96.2025.4.03.9999",
+        "tipo": "acordao",
+        "campos": {
+          "Acórdão - Assinado": "Sim",
+          "Acórdão - Data da publicação": "2026-12-03",
+          "Acórdão - Publicado": "Sim"
+        },
+        "documento": "https://pje2g.trf3.jus.br:443/pje/Processo/ConsultaDocumento/listView.seam?x=26113021350955000000411657501"
+      },
+      {
+        "processo": "5086877-32.2025.4.03.9999",
+        "tipo": "acordao",
+        "campos": {
+          "Acórdão - Assinado": "Sim",
+          "Acórdão - Data da publicação": "2026-12-03",
+          "Acórdão - Publicado": "Sim"
+        },
+        "documento": "https://pje2g.trf3.jus.br:443/pje/Processo/ConsultaDocumento/listView.seam?x=26113021362714900000411659725"
+      },
+      {
+        "processo": "5090112-70.2026.4.03.9999",
+        "tipo": "acordao",
+        "campos": {
+          "Acórdão - Assinado": "Sim",
+          "Acórdão - Data da publicação": "2026-12-03",
+          "Acórdão - Publicado": "Sim"
+        },
+        "documento": "https://pje2g.trf3.jus.br:443/pje/Processo/ConsultaDocumento/listView.seam?x=26113021362983700000411659726"
+      },
+      {
+        "processo": "5093016-63.2026.4.03.9999",
+        "tipo": "acordao",
+        "campos": {
+          "Acórdão - Assinado": "Sim",
+          "Acórdão - Data da publicação": "2026-12-03",
+          "Acórdão - Publicado": "Sim"
+        },
+        "documento": "https://pje2g.trf3.jus.br:443/pje/Processo/ConsultaDocumento/listView.seam?x=26113021363085300000411659727"
+      },
+      {
+        "processo": "5121619-83.2025.4.03.9999",
+        "tipo": "acordao",
+        "campos": {
+          "Acórdão - Assinado": "Sim",
+          "Acórdão - Data da publicação": "2026-12-03",
+          "Acórdão - Publicado": "Sim"
+        },
+        "documento": "https://pje2g.trf3.jus.br:443/pje/Processo/ConsultaDocumento/listView.seam?x=26113021350913600000411657503"
+      },
+      {
+        "processo": "5123254-02.2025.4.03.9999",
+        "tipo": "acordao",
+        "campos": {
+          "Acórdão - Assinado": "Sim",
+          "Acórdão - Data da publicação": "2026-12-03",
+          "Acórdão - Publicado": "Sim"
+        },
+        "documento": "https://pje2g.trf3.jus.br:443/pje/Processo/ConsultaDocumento/listView.seam?x=26113021363186900000411659728"
+      },
+      {
+        "processo": "5126597-06.2025.4.03.9999",
+        "tipo": "acordao",
+        "campos": {
+          "Acórdão - Assinado": "Sim",
+          "Acórdão - Data da publicação": "2026-12-03",
+          "Acórdão - Publicado": "Sim"
+        },
+        "documento": "https://pje2g.trf3.jus.br:443/pje/Processo/ConsultaDocumento/listView.seam?x=26113021351164000000411657504"
+      },
+      {
+        "processo": "5135340-68.2026.4.03.9999",
+        "tipo": "acordao",
+        "campos": {
+          "Acórdão - Assinado": "Sim",
+          "Acórdão - Data da publicação": "2026-12-03",
+          "Acórdão - Publicado": "Sim"
+        },
+        "documento": "https://pje2g.trf3.jus.br:443/pje/Processo/ConsultaDocumento/listView.seam?x=26113021363389300000411659729"
+      },
+      {
+        "processo": "5150370-46.2026.4.03.9999",
+        "tipo": "acordao",
+        "campos": {
+          "Acórdão - Assinado": "Sim",
+          "Acórdão - Data da publicação": "2026-12-03",
+          "Acórdão - Publicado": "Sim"
+        },
+        "documento": "https://pje2g.trf3.jus.br:443/pje/Processo/ConsultaDocumento/listView.seam?x=26113021351238600000411657506"
+      },
+      {
+        "processo": "5165936-35.2026.4.03.9999",
+        "tipo": "acordao",
+        "campos": {
+          "Acórdão - Assinado": "Sim",
+          "Acórdão - Data da publicação": "2026-12-03",
+          "Acórdão - Publicado": "Sim"
+        },
+        "documento": "https://pje2g.trf3.jus.br:443/pje/Processo/ConsultaDocumento/listView.seam?x=26113021363863100000411659730"
+      },
+      {
+        "processo": "5212860-07.2026.4.03.9999",
+        "tipo": "acordao",
+        "campos": {
+          "Acórdão - Assinado": "Sim",
+          "Acórdão - Data da publicação": "2026-12-03",
+          "Acórdão - Publicado": "Sim"
+        },
+        "documento": "https://pje2g.trf3.jus.br:443/pje/Processo/ConsultaDocumento/listView.seam?x=26113021364742100000411659736"
+      },
+      {
+        "processo": "5225833-91.2026.4.03.9999",
+        "tipo": "acordao",
+        "campos": {
+          "Acórdão - Assinado": "Sim",
+          "Acórdão - Data da publicação": "2026-12-03",
+          "Acórdão - Publicado": "Sim"
+        },
+        "documento": "https://pje2g.trf3.jus.br:443/pje/Processo/ConsultaDocumento/listView.seam?x=26113021363999100000411659732"
+      },
+      {
+        "processo": "5003061-86.2023.4.03.6002",
+        "tipo": "acordao",
+        "campos": {
+          "Acórdão - Assinado": "Sim",
+          "Acórdão - Data da publicação": "2026-12-03",
+          "Acórdão - Publicado": "Sim"
+        },
+        "documento": "https://pje2g.trf3.jus.br:443/pje/Processo/ConsultaDocumento/listView.seam?x=26113021373083300000411659697"
+      },
+      {
+        "processo": "5004484-21.2023.4.03.9999",
+        "tipo": "acordao",
+        "campos": {
+          "Acórdão - Assinado": "Sim",
+          "Acórdão - Data da publicação": "2026-12-03",
+          "Acórdão - Publicado": "Sim"
+        },
+        "documento": "https://pje2g.trf3.jus.br:443/pje/Processo/ConsultaDocumento/listView.seam?x=26113021373718500000411659700"
+      },
+      {
+        "processo": "5005215-17.2023.4.03.9999",
+        "tipo": "acordao",
+        "campos": {
+          "Acórdão - Assinado": "Sim",
+          "Acórdão - Data da publicação": "2026-12-03",
+          "Acórdão - Publicado": "Sim"
+        },
+        "documento": "https://pje2g.trf3.jus.br:443/pje/Processo/ConsultaDocumento/listView.seam?x=26113021373819400000411659702"
+      }
+    ]
   }
 }
