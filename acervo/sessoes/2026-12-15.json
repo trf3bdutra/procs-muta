@@ -3,7 +3,7 @@
  "versao": 1,
  "nome": "15/12/2026",
  "date": "2026-12-15",
- "atualizadoEm": "2026-12-12T11:51:20.740Z",
+ "atualizadoEm": "2026-12-12T11:51:29.938Z",
  "itens": [
   {
    "cnj": "5007018-67.2024.4.03.6000",
@@ -5788,7 +5788,7 @@
    "resultado": "",
    "dataMinuta": "2026-12-04",
    "dataCorrecao": "2026-12-11",
-   "dataLiberacao": "",
+   "dataLiberacao": "2026-12-12",
    "obs": "",
    "ctl": {
     "resJulg": "Proposta: apelação da impetrante contra a denegação (reprovação e colação de grau). Parecer do MPF (ID 312773087): prosseguimento do feito sem intervenção. Paradigma: não há precedente direto do Relator; aplicar os temas indicados.",
@@ -5797,8 +5797,8 @@
      "pendencias": [],
      "obsGeral": "Sentença denegou a segurança (ID 312563465); embargos decididos (ID 312563471); apelação (ID 312563473); contrarrazões (ID 312563478); parecer do MPF (ID 312773087)."
     },
-    "editadoPor": "Bruno",
-    "editadoEm": "2026-12-11T23:54:22.078Z",
+    "editadoPor": "Bruno · painel CMT",
+    "editadoEm": "2026-12-12T11:51:29.938Z",
     "lote": {
      "id": "1512-2s",
      "item": 116,
