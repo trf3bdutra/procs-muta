@@ -3,7 +3,7 @@
  "versao": 1,
  "nome": "15/12/2026",
  "date": "2026-12-15",
- "atualizadoEm": "2026-12-12T11:45:44.880Z",
+ "atualizadoEm": "2026-12-12T11:45:53.534Z",
  "itens": [
   {
    "cnj": "5007018-67.2024.4.03.6000",
@@ -2142,7 +2142,7 @@
    "resultado": "",
    "dataMinuta": "2026-12-08",
    "dataCorrecao": "2026-12-11",
-   "dataLiberacao": "",
+   "dataLiberacao": "2026-12-12",
    "obs": "",
    "ctl": {
     "resJulg": "Proposta: [VALIDAR paradigma] apelação da autora só quanto aos honorários (afastar a condenação ou reduzir pela metade, artigo 90, § 4º, do CPC)",
@@ -2151,8 +2151,8 @@
      "obsGeral": "Sentença parcialmente procedente, confirmando a tutela antecipada (ID 326508640).",
      "pendencias": []
     },
-    "editadoPor": "Bruno",
-    "editadoEm": "2026-12-11T23:46:15.415Z",
+    "editadoPor": "Bruno · painel CMT",
+    "editadoEm": "2026-12-12T11:45:53.534Z",
     "lote": {
      "id": "1512-2s",
      "item": 42,
