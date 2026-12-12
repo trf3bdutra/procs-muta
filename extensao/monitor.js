@@ -179,6 +179,7 @@
     return L.sort(function (a, b) { return (b.pend - a.pend) || String(a.sessao || '').localeCompare(String(b.sessao || '')) || (Number(a.item) || 0) - (Number(b.item) || 0); });
   }
   function pintarDuv() {
+    setTimeout(function () { document.dispatchEvent(new CustomEvent('hero:delib')); }, 0);
     if (!(window.MutaPerfil && MutaPerfil.monitor())) { duvHost.innerHTML = ''; return; }
     if (M.erroDuv) { duvHost.innerHTML = '<p class="status err">' + esc(M.erroDuv) + '</p>'; return; }
     if (!M.duv) { duvHost.innerHTML = '<p class="muted mo-vz">Lendo as deliberações e solicitações das pautas ativas…</p>'; return; }
@@ -191,14 +192,43 @@
       '<span class="md-g md-gd">Deliberações</span><span class="md-g md-gs">Solicitações</span>' +
       CATS.filter(function (c) { return c[2] === 'd'; }).map(chip).join('') + '<span class="md-sep" aria-hidden="true"></span>' + CATS.filter(function (c) { return c[2] === 's'; }).map(chip).join('') + '</div>' +
       (M.fDel ? '<p class="md-f">Só <b>' + esc(ROT[M.fDel]) + '</b> · <button type="button" class="lnk" data-md="">ver todas</button></p>' : '') +
-      (V.length ? '<ol class="md-l">' + V.map(function (x) {
-        return '<li class="' + (x.pend ? 'pend' : 'ok') + '"><span class="md-t md-' + x.c + '">' + esc(ROT[x.c]) + '</span>' +
-          '<span class="md-it">' + (x.item ? '#' + esc(x.item) : '') + '</span><code>' + esc(fmt(dg(x.cnj))) + '</code>' +
-          '<span class="md-x">' + esc([x.quem, x.txt].filter(Boolean).join(' · ')) + '</span>' +
-          '<span class="md-s">' + esc(x.sessao ? String(x.sessao).split('-').reverse().slice(0, 2).join('/') : '') + '</span><span class="md-e">' + esc(x.estado) + '</span>' +
-          '<button type="button" class="lnk md-a" data-mo-abrir="' + esc(dg(x.cnj)) + '" title="Abrir o prontuário">abrir</button></li>';
-      }).join('') + '</ol>' : '<p class="muted mo-vz">Nada ' + (M.fDel ? 'nesta categoria' : 'nas pautas ativas') + '.</p>');
+      (V.length ? '<ol class="mdk-l">' + V.map(function (x) { return cartaoDelib(x, ROT); }).join('') + '</ol>' : '<p class="muted mo-vz">Nada ' + (M.fDel ? 'nesta categoria' : 'nas pautas ativas') + '.</p>');
   }
+  /* 0.83.18 (pedido do gestor) · cada deliberação ou solicitação vira um cartão como o do painel do Desembargador (/cmt):
+     número (abre o prontuário) e copiar, caso (assunto e classe da pauta do app), minuta › correção e a trilha
+     Minutado › Corrigido (ou Sem correção) › Liberado, com o pedido como último passo (tracejado dourado), com o estado.
+     Só mostra: deferir, indeferir e vincular seguem na lista completa (Lista completa e ações) e no Controle de pauta. */
+  var MDK_IC = { m: '<path d="M4 20h4L19 9l-4-4L4 16z"/><path d="M13.5 6.5l4 4"/>', c: '<path d="M5 12.5l4.5 4.5L19 7"/>', l: '<path d="M4 12l16-8-6 16-2.5-6.5z"/>',
+    ret: '<path d="M6 6l12 12M18 6L6 18"/>', adi: '<circle cx="12" cy="12" r="8"/><path d="M12 8v4l3 2"/>', inc: '<path d="M12 5v14M5 12h14"/>', duv: '<path d="M9.5 9a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .9-1 1.6v.6"/><path d="M12 17h.01"/>',
+    so: '<path d="M12 4a3 3 0 0 1 3 3v4a3 3 0 0 1-6 0V7a3 3 0 0 1 3-3z"/><path d="M6 11a6 6 0 0 0 12 0M12 17v3"/>', vid: '<rect x="3" y="7" width="12" height="10" rx="1.5"/><path d="M15 11l6-3v8l-6-3z"/>', pref: '<path d="M12 4l2.4 5 5.6.6-4.2 3.8 1.2 5.6L12 16.3 7 19l1.2-5.6L4 9.6 9.6 9z"/>' };
+  function mdkSvg(k, n) { return '<svg viewBox="0 0 24 24" width="' + (n || 12) + '" height="' + (n || 12) + '" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + (MDK_IC[k] || '') + '</svg>'; }
+  function itemPauta(x) {
+    var R = window.MutaRonda && MutaRonda.estado ? MutaRonda.estado() : null, I = R && R.itens && R.itens[x.sessao], d = dg(x.cnj);
+    return ((I && I.lista) || []).find(function (i) { return dg(i.cnj) === d; }) || {};
+  }
+  function cartaoDelib(x, ROT) {
+    var it = itemPauta(x), dd = function (v) { return v ? esc(String(v).slice(0, 10).split('-').reverse().slice(0, 2).join('/')) : '—'; };
+    var lib = !!it.dataLiberacao || it.etapa === 'liberado', cor = !!it.dataCorrecao || lib, min = !!it.dataMinuta || cor;
+    var caso = [it.assunto, it.classe].filter(Boolean).join(' · '), pessoas = [it.servidor, it.corretor].filter(Boolean).join(' › ');
+    var p = function (cls, ic, rot, dt, tt) { return '<li class="' + cls + '" title="' + esc(tt) + '"><i>' + mdkSvg(ic) + '</i><b>' + rot + '</b><small>' + dt + '</small></li>'; };
+    var cnj = fmt(dg(x.cnj));
+    return '<li class="mdk ' + (x.pend ? 'pend' : 'ok') + '">' +
+      '<div class="mdk-h"><span class="md-t md-' + x.c + '">' + esc(x.c === 'duv' ? 'Dúvida' : ROT[x.c]) + '</span><span class="mdk-se">' + esc([x.sessao ? 'pauta ' + dd(x.sessao) : '', x.item ? 'item ' + x.item : ''].filter(Boolean).join(' · ')) + '</span></div>' +
+      '<div class="mdk-n"><b class="mdk-cnj" role="button" tabindex="0" data-mo-abrir="' + esc(dg(x.cnj)) + '" title="Abrir o prontuário">' + esc(cnj) + '</b>' +
+      '<button type="button" class="mdk-cp" data-mdk-cp="' + esc(cnj) + '" title="Copiar o número" aria-label="Copiar o número"><svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg></button></div>' +
+      (caso ? '<p class="mdk-a">' + esc(caso) + '</p>' : '') + '<p class="mdk-p">' + esc(pessoas || 'sem responsável registrado') + '</p>' +
+      '<ol class="mdk-stp" aria-label="Etapas do voto e o pedido">' +
+        p(min ? 's1' : 'sn', 'm', 'Minutado', dd(it.dataMinuta), min ? (it.dataMinuta ? 'Minutado em ' + dd(it.dataMinuta) : 'Minutado · data não registrada') : 'Ainda não minutado') +
+        p(cor ? 's2' : min ? 'sk' : 'sn', 'c', cor ? 'Corrigido' : 'Sem correção', dd(it.dataCorrecao), cor ? 'Corrigido' + (it.dataCorrecao ? ' em ' + dd(it.dataCorrecao) : '') : 'Correção não registrada') +
+        p(lib ? 's3' : 'sn', 'l', lib ? 'Liberado' : 'A liberar', dd(it.dataLiberacao), lib ? 'Voto liberado' + (it.dataLiberacao ? ' em ' + dd(it.dataLiberacao) : '') : 'Voto ainda não liberado') +
+        p('sp' + (x.pend ? '' : ' fe'), x.c, esc(x.c === 'duv' ? 'Dúvida' : (CURTO[x.c] || ROT[x.c])), esc(x.estado || ''), ROT[x.c] + ' · ' + (x.estado || '')) +
+      '</ol>' + ([x.quem, x.txt].filter(Boolean).length ? '<p class="mdk-x">' + esc([x.quem, x.txt].filter(Boolean).join(' · ')) + '</p>' : '') + '</li>';
+  }
+  duvHost.addEventListener('click', function (e) {
+    var cp = e.target.closest && e.target.closest('[data-mdk-cp]');
+    if (cp) { try { navigator.clipboard.writeText(cp.dataset.mdkCp); cp.classList.add('ok'); setTimeout(function () { cp.classList.remove('ok'); }, 900); } catch (er) {} return; }
+  });
+  duvHost.addEventListener('keydown', function (e) { if (e.key === 'Enter' && e.target.dataset && e.target.dataset.moAbrir) e.target.click(); });
   duvHost.addEventListener('click', function (e) { var b = e.target.closest && e.target.closest('[data-md]'); if (!b) return; M.fDel = M.fDel === b.dataset.md ? '' : b.dataset.md; pintarDuv(); });
   function quemHtml() {
     if (!gestorReal()) return '';
@@ -358,5 +388,7 @@
   document.addEventListener('toggle', function (e) { if (e.target && e.target.classList && e.target.classList.contains('mo-cheg')) M.fechado = !e.target.open; }, true);
   window.MutaMonitor = { abrir: function () { carregar(); if (M.quemAberto) lerQuem(); },
     pautas: function () { carregar(); if (M.vista === 'pautas') { if (window.MutaRonda) MutaRonda.abrir(); if (window.MutaPauta) setTimeout(function () { MutaPauta.abrir(); }, 0); lerDuvidas(); } },
-    pintar: pintar, lista: function () { return listaTodas(); }, compactoHtml: compactoHtml, vista: function () { return M.vista; }, ir: irVista, cabecalho: function () { pintarCab(); return cab; } };
+    pintar: pintar, lista: function () { return listaTodas(); }, compactoHtml: compactoHtml, vista: function () { return M.vista; }, ir: irVista, cabecalho: function () { pintarCab(); return cab; },
+    /* 0.83.18: o balão das Notificações conta as deliberações e solicitações pendentes das pautas ativas daqui */
+    delibPendentes: function () { if (!M.duv) { if (!M.pedidoDelib) { M.pedidoDelib = true; lerDuvidas(); } return null; } return linhasDelib().filter(function (x) { return x.pend; }).map(function (x) { return { c: x.c, rot: x.c === 'duv' ? 'Dúvida' : CURTO[x.c] }; }); } };
 })();
