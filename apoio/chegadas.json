@@ -1,0 +1,64 @@
+{
+ "schema": "gabcmt.chegadas",
+ "versao": 1,
+ "registros": [
+  {
+   "k": "00016654820124036002",
+   "cnj": "0001665-48.2012.4.03.6002",
+   "em": "2026-12-12T03:35:53.371Z",
+   "dia": "2026-12-11",
+   "urg": true,
+   "motivos": [
+    "liminar",
+    "urgência"
+   ],
+   "tarefa": "Assinar ato judicial",
+   "texto": "Tarefa bloqueada por Nível de sigilo 0 Processo pedido de liminar - vermelho Processo prioritário - azul Processo conferido - azul11-12-2611-12-2026029-07-20261356/14 ApelRemNec 0001665-48.2012.4.03.6002 COPIADO Restituição de área - FUNAI Turma Regional de Mato Grosso do Sul / Gab. A da Turma Regional de Mato Grosso do Sul / Desembargador Federal FUNDACAO NACIONAL DO INDIO FUNAI X LEONINO CUSTODIO PEREIRAÚltima movimentação: Juntada de Petição de petição intercorrente1ª SeçãoDemarcação de Terra",
+   "por": "Bruno"
+  },
+  {
+   "k": "50001886920264030001",
+   "cnj": "5000188-69.2026.4.03.0001",
+   "em": "2026-12-12T03:35:53.371Z",
+   "dia": "2026-12-11",
+   "urg": true,
+   "motivos": [
+    "antecipação da tutela recursal",
+    "liminar",
+    "urgência"
+   ],
+   "tarefa": "Assinar ato judicial",
+   "texto": "Tarefa bloqueada por Nível de sigilo 0 Processo pedido de liminar - vermelho Processo prioritário - azul Processo conferido - azul11-12-2611-12-2026004-08-20261297/14 AI 5000188-69.2026.4.03.0001 COPIADO Demarcação Turma Regional de Mato Grosso do Sul / Gab. A da Turma Regional de Mato Grosso do Sul / Desembargador Federal MARCELO WALTON X FUNDACAO NACIONAL DOS POVOS INDIGENAS - FUNAIÚltima movimentação: Conclusos para decisão1ª SeçãoURGENTE",
+   "por": "Bruno"
+  },
+  {
+   "k": "50056622420264030000",
+   "cnj": "5005662-24.2026.4.03.0000",
+   "em": "2026-12-12T03:35:53.371Z",
+   "dia": "2026-12-11",
+   "urg": true,
+   "motivos": [
+    "liminar",
+    "tutela de urgência",
+    "urgência"
+   ],
+   "tarefa": "Assinar ato judicial",
+   "texto": "Tarefa bloqueada por Nível de sigilo 0 Processo pedido de liminar - vermelho Processo prioritário - azul Processo conferido - azul11-12-2611-12-2026023-11-2026188/14 AI 5005662-24.2026.4.03.0000 COPIADO Direitos Indígenas Turma Regional de Mato Grosso do Sul / Gab. A da Turma Regional de Mato Grosso do Sul / Desembargador Federal MINISTERIO PUBLICO FEDERAL - PR/MS X ESTADO DE MATO GROSSO DO SULÚltima movimentação: Conclusos para julgamento2ª SeçãoACP indígenasAI - Tutela provisóriaURGENTEWelling",
+   "por": "Bruno"
+  },
+  {
+   "k": "50336814020264030000",
+   "cnj": "5033681-40.2026.4.03.0000",
+   "em": "2026-12-12T03:35:53.371Z",
+   "dia": "2026-12-11",
+   "urg": true,
+   "motivos": [
+    "liminar",
+    "urgência"
+   ],
+   "tarefa": "Assinar ato judicial",
+   "texto": "Tarefa bloqueada por Nível de sigilo 0 Processo pedido de liminar - vermelho Processo prioritário - azul Processo conferido - azul11-12-2611-12-2026026-10-2026469/14 AI 5033681-40.2026.4.03.0000 COPIADO Demarcação Turma Regional de Mato Grosso do Sul / Gab. A da Turma Regional de Mato Grosso do Sul / Desembargador Federal MINISTERIO PUBLICO FEDERAL - PR/MS X UNIÃO FEDERALÚltima movimentação: Conclusos para julgamentoAIURGENTE",
+   "por": "Bruno"
+  }
+ ]
+}
