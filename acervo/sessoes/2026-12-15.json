@@ -3,7 +3,7 @@
  "versao": 1,
  "nome": "15/12/2026",
  "date": "2026-12-15",
- "atualizadoEm": "2026-12-12T05:24:30.928Z",
+ "atualizadoEm": "2026-12-12T05:25:23.600Z",
  "itens": [
   {
    "cnj": "5007018-67.2024.4.03.6000",
@@ -9376,7 +9376,7 @@
    "obs": "ED",
    "ctl": {
     "editadoPor": "Bruno",
-    "editadoEm": "2026-12-12T05:24:30.928Z",
+    "editadoEm": "2026-12-12T05:25:23.600Z",
     "historicoDesignacoes": [
      {
       "em": "2026-11-23T21:04:59.848Z",
@@ -9406,7 +9406,13 @@
        "em": "2026-11-27",
        "por": "Index · lote 1512-3s"
       }
-     ]
+     ],
+     "so": {
+      "advogado": "dfgfgh",
+      "oab": "545645",
+      "parte": "dfgf",
+      "recebido": "2026-12-12"
+     }
     },
     "resJulg": "Proposta: rejeitar os embargos de declaração do INSS (ID 401370378) [VALIDAR]: rediscussão do termo inicial dos efeitos financeiros com documentos não apresentados na via administrativa (Tema 1.124/STJ) [VALIDAR: Tema 1.124/STJ: situação do julgamento e eventual sobrestamento]",
     "lote": {
@@ -9414,7 +9420,9 @@
      "item": 173,
      "autos": 0
     },
-    "sopref": "Presencial"
+    "sopref": "Presencial",
+    "intercor": "Adiado: incluir em nova sessão ou retirar.",
+    "intercorTipo": "Adiado"
    }
   },
   {
