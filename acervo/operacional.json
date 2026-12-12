@@ -6,7 +6,7 @@
   "arquivo": "acervo/fonte.json",
   "chave": "processo"
  },
- "atualizado_em": "2026-12-12T08:01:22.437Z",
+ "atualizado_em": "2026-12-12T08:06:49.933Z",
  "registros": [
   {
    "processo": "0000011-75.2025.4.03.6000",
@@ -59545,7 +59545,7 @@
     "Responsável": "",
     "Próxima ação": "Conferir a tempestividade no PJe de 1º grau",
     "Observações": "",
-    "atualizado_em": "2026-12-12T03:17:49.431Z",
+    "atualizado_em": "2026-12-12T08:06:49.932Z",
     "Origem - Juízo": "Justiça Federal em Campo Grande [VALIDAR vara]",
     "Recursos": [
      {
@@ -59573,11 +59573,11 @@
     "Autos - Peças essenciais sem texto": ""
    },
    "triagem": {
-    "Urgência": "Efeito suspensivo",
-    "Urgência - Observação": "Efeito suspensivo indeferido (ID 367175328, 27/04/2026).",
+    "Urgência": "",
+    "Urgência - Observação": "",
     "Urgência - Nível": "",
-    "Urgência - Apreciação": "Apreciada · indeferida",
-    "Urgência - Data": "2026-04-27",
+    "Urgência - Apreciação": "",
+    "Urgência - Data": "",
     "Urgência - Painel": "",
     "Tempest - Publicação": "",
     "Tempest - Protocolo": "2026-04-16",
@@ -59620,7 +59620,7 @@
     "Síntese Fática": "Beneficiária do FUSEx, de 83 anos, acamada após dois AVC isquêmicos e com alimentação por sonda, pediu atendimento domiciliar integral (24 horas); o FUSEx prestava 12 horas diárias; o juízo deferiu em parte a tutela de urgência para manter o home care 24 horas enquanto persistir a prescrição médica.",
     "Destino - Confirmado em": "",
     "Destino - Confirmado por": "",
-    "Urgência - Apreciada em": "2026-04-27",
+    "Urgência - Apreciada em": "",
     "Registro - Lote": "Analisar decisão · Agravos de instrumento (adp-ai) · item 240",
     "Registro - Assunto detalhado": "Saúde — atendimento domiciliar (home care) 24 horas a beneficiária do FUSEx",
     "Registro - Grupo": "Grupo: Ação · Voto individual (pauta)\nResultado do grupo: Voto conforme a proposta do cartão",
