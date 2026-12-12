@@ -4001,13 +4001,13 @@ function iaAba(a, rgAba) { if (!IMP) return; const irRg = a === 'rg'; if (irRg) 
    numa via (percurso), o destino provável e os pronunciamentos; numa tarefa, as regras dela — o escopo da triagem só das tarefas do PJe
    daquela estação e, nas tarefas de entrada e de triagem, também o destino provável e as regras de etiquetas (que saíram da Chefia).
    Calendário, equipe, designação, produtividade e sessão nova ficam onde estavam (Caput e Coordenação). */
-function iaRegras() { if (!IMP || !W.CMTRegrasGerais || !MAPA) return; const st = IMP.mapa || {}, id = st.sel, M = MAPA, via = st.path != null ? M.flows[st.path] : null;
-  const tri = id && (ESCOPO.triar || []).some((x) => mapaNo(x[0]) === id), entrada = id && mapaFaixa(M, id) === 0;
+function iaRegras() { if (!IMP || !W.CMTRegrasGerais || !MAPA) return; const st = IMP.mapa || {}, id = st.sel, MP = MAPA, via = st.path != null ? MP.flows[st.path] : null;
+  const tri = id && (ESCOPO.triar || []).some((x) => mapaNo(x[0]) === id), entrada = id && mapaFaixa(MP, id) === 0;
   /* tarefas de entrada e de triagem: escopo, destino provável e etiquetas; demais tarefas: escopo; vias (percursos): destino e pronunciamentos; visão geral: acervo */
   const abas = id ? (entrada || tri ? ['escopo', 'destino', 'etiquetas'] : ['escopo']) : via ? ['destino', 'pronunciamento'] : ['acervo', 'pronunciamento'];
   let aba = IMP.rgPref && abas.indexOf(IMP.rgPref) >= 0 ? IMP.rgPref : abas[0];
   const key = (id || '') + '|' + abas.join(',') + '|' + aba; if (IMP.rgKey === key && $('#ia-rg .rg')) return; IMP.rgKey = key;
-  const hh = $('#ia-rg-h'); if (hh) hh.innerHTML = id ? '<span class="k">Regras da tarefa</span><p><b>' + esc(M.nodes[id][2]) + '</b> — o escopo da triagem das tarefas do PJe desta estação' + (abas.length > 1 ? ', o destino provável e as regras de etiquetas' : '') + '. Volte à visão geral para as regras do acervo.</p>'
+  const hh = $('#ia-rg-h'); if (hh) hh.innerHTML = id ? '<span class="k">Regras da tarefa</span><p><b>' + esc(MP.nodes[id][2]) + '</b> — o escopo da triagem das tarefas do PJe desta estação' + (abas.length > 1 ? ', o destino provável e as regras de etiquetas' : '') + '. Volte à visão geral para as regras do acervo.</p>'
     : via ? '<span class="k">Regras da via</span><p><b>' + esc(via[0]) + '</b> — o destino provável (caminho, candidatos e prontos) e os pronunciamentos. As regras de cada tarefa aparecem ao escolhê-la no mapa.</p>'
     : '<span class="k">Regras do acervo</span><p>Acervo fonte (entrada, saída, arquivo e históricos) e pronunciamentos. As regras da triagem ficam nas tarefas de entrada e de triagem e nas vias, ao escolhê-las no mapa.</p>';
   W.CMTRegrasGerais.embutir($('#ia-rg'), { motor: M, abrirMotor: telaMotor, pagina: 'triagem', aba, abas, etiquetasAdmin: true,
