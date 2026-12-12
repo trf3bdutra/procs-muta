@@ -6,7 +6,7 @@
   "arquivo": "acervo/fonte.json",
   "chave": "processo"
  },
- "atualizado_em": "2026-12-12T12:08:49.004Z",
+ "atualizado_em": "2026-12-12T12:09:02.492Z",
  "registros": [
   {
    "processo": "0000011-75.2025.4.03.6000",
@@ -254457,7 +254457,7 @@
   {
    "processo": "5004056-76.2021.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-11-16T20:13:57.000Z",
+    "atualizado_em": "2026-12-12T12:09:02.492Z",
     "Sentença - Decisão": "",
     "Sentença - ID": "",
     "Sentença - Honorários": "",
@@ -254468,7 +254468,244 @@
     "Contrarrazões - Situação": "",
     "Responsável": "",
     "Próxima ação": "",
-    "Observações": ""
+    "Observações": "",
+    "Outras peças": [
+     {
+      "tipo": "Informação",
+      "ids": "404878200",
+      "data": "2026-10-16"
+     },
+     {
+      "tipo": "Informação",
+      "ids": "404878199",
+      "data": "2026-09-28"
+     },
+     {
+      "tipo": "Contrarrazões (P CONTRARRAZÕES 3391420474 EM 24/09/2026 20:18:23)",
+      "ids": "404878198",
+      "data": "2026-09-24"
+     },
+     {
+      "tipo": "Ato ordinatório",
+      "ids": "404878197",
+      "data": "2026-07-29"
+     },
+     {
+      "tipo": "Custas",
+      "ids": "404878195",
+      "data": "2026-07-24"
+     },
+     {
+      "tipo": "Comprovante de Recolhimento de Preparo (C175695)",
+      "ids": "404878196",
+      "data": "2026-07-24"
+     },
+     {
+      "tipo": "Apelação",
+      "ids": "404878193",
+      "data": "2026-07-24"
+     },
+     {
+      "tipo": "Outros Documentos (Extrato conta vinculada)",
+      "ids": "404878194",
+      "data": "2026-07-24"
+     },
+     {
+      "tipo": "Sentença",
+      "ids": "404878192",
+      "data": "2026-07-01"
+     },
+     {
+      "tipo": "Petição intercorrente (P PETIÇÃO (OUTRAS) 3120680692 EM 03/03/2026 16:24:12)",
+      "ids": "404878191",
+      "data": "2026-03-03"
+     },
+     {
+      "tipo": "Despacho",
+      "ids": "404878190",
+      "data": "2026-01-16"
+     },
+     {
+      "tipo": "Impugnação",
+      "ids": "404878189",
+      "data": "2025-05-29"
+     },
+     {
+      "tipo": "Ato ordinatório",
+      "ids": "404878188",
+      "data": "2025-05-23"
+     },
+     {
+      "tipo": "Contestação",
+      "ids": "404878182",
+      "data": "2025-05-18"
+     },
+     {
+      "tipo": "Resposta",
+      "ids": "404878183",
+      "data": "2025-05-18"
+     },
+     {
+      "tipo": "Resposta",
+      "ids": "404878184",
+      "data": "2025-05-18"
+     },
+     {
+      "tipo": "Resposta",
+      "ids": "404878185",
+      "data": "2025-05-18"
+     },
+     {
+      "tipo": "Resposta",
+      "ids": "404878186",
+      "data": "2025-05-18"
+     },
+     {
+      "tipo": "Resposta",
+      "ids": "404878187",
+      "data": "2025-05-18"
+     },
+     {
+      "tipo": "Emenda à Inicial",
+      "ids": "404877631",
+      "data": "2025-03-20"
+     },
+     {
+      "tipo": "Decisão",
+      "ids": "404877630",
+      "data": "2025-03-19"
+     },
+     {
+      "tipo": "Emenda à Inicial",
+      "ids": "404877629",
+      "data": "2025-03-19"
+     },
+     {
+      "tipo": "Despacho",
+      "ids": "404877628",
+      "data": "2025-03-18"
+     },
+     {
+      "tipo": "Decisão",
+      "ids": "404877627",
+      "data": "2025-03-06"
+     },
+     {
+      "tipo": "Custas",
+      "ids": "404877626",
+      "data": "2025-03-05"
+     },
+     {
+      "tipo": "Custas",
+      "ids": "404877623",
+      "data": "2025-03-05"
+     },
+     {
+      "tipo": "Custas (2025 03 05 182710)",
+      "ids": "404877624",
+      "data": "2025-03-05"
+     },
+     {
+      "tipo": "Custas (boleto gru)",
+      "ids": "404877625",
+      "data": "2025-03-05"
+     },
+     {
+      "tipo": "Certidão",
+      "ids": "404877622",
+      "data": "2025-03-05"
+     },
+     {
+      "tipo": "Petição Inicial",
+      "ids": "404877604",
+      "data": "2025-03-05"
+     },
+     {
+      "tipo": "Procuração/substabelecimento com reserva de poderes (2 procuracao up victor)",
+      "ids": "404877605",
+      "data": "2025-03-05"
+     },
+     {
+      "tipo": "Outros Documentos (3 19 Alteração.São Paulo registrado)",
+      "ids": "404877606",
+      "data": "2025-03-05"
+     },
+     {
+      "tipo": "Documento de Identificação (4 CNPJ SP)",
+      "ids": "404877607",
+      "data": "2025-03-05"
+     },
+     {
+      "tipo": "Outros Documentos (5 SOLICITAÇÃO DE LIBERAÇÃO DA CONTA VINCULADA)",
+      "ids": "404877608",
+      "data": "2025-03-05"
+     },
+     {
+      "tipo": "Outros Documentos (5.1 extrato 2)",
+      "ids": "404877609",
+      "data": "2025-03-05"
+     },
+     {
+      "tipo": "Outros Documentos (6 Edital de Licitação)",
+      "ids": "404877610",
+      "data": "2025-03-05"
+     },
+     {
+      "tipo": "Outros Documentos (7 Anexo I Termo de Referência)",
+      "ids": "404877611",
+      "data": "2025-03-05"
+     },
+     {
+      "tipo": "Outros Documentos (8 SEI TRE MS 0998989 Termo de Contrato Administrativo)",
+      "ids": "404877612",
+      "data": "2025-03-05"
+     },
+     {
+      "tipo": "Outros Documentos (8.1 aditivo SEI TRE MS 1065135 Termo de Alteração de Contrato Administrativo)",
+      "ids": "404877613",
+      "data": "2025-03-05"
+     },
+     {
+      "tipo": "Outros Documentos (9 aditivo SEI TRE MS 1043479 Termo de Alteração de Contrato Administrativo)",
+      "ids": "404877614",
+      "data": "2025-03-05"
+     },
+     {
+      "tipo": "Outros Documentos (10 Aditivo TRE MS falta até 5 dias glosa)",
+      "ids": "404877615",
+      "data": "2025-03-05"
+     },
+     {
+      "tipo": "Outros Documentos (11 Aditivo acrescimo x)",
+      "ids": "404877616",
+      "data": "2025-03-05"
+     },
+     {
+      "tipo": "Outros Documentos (12 Aditivo acrescimo jardineiro todos assinados)",
+      "ids": "404877617",
+      "data": "2025-03-05"
+     },
+     {
+      "tipo": "Outros Documentos (13 Aditivo TRE MS repactuação)",
+      "ids": "404877618",
+      "data": "2025-03-05"
+     },
+     {
+      "tipo": "Outros Documentos (14 Aditivo TRE MS repactuação)",
+      "ids": "404877619",
+      "data": "2025-03-05"
+     },
+     {
+      "tipo": "Outros Documentos (Docs rescisórios Abner)",
+      "ids": "404877620",
+      "data": "2025-03-05"
+     },
+     {
+      "tipo": "Outros Documentos (Termo de rescisão do contrato de trabalho andre)",
+      "ids": "404877621",
+      "data": "2025-03-05"
+     }
+    ]
    },
    "triagem": {
     "Urgência": "",
@@ -254554,7 +254791,8 @@
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
     "sessoes": []
-   }
+   },
+   "controles": {}
   },
   {
    "processo": "5004071-16.2019.4.03.6000",
