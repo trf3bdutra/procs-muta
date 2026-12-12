@@ -6,7 +6,7 @@
   "arquivo": "acervo/fonte.json",
   "chave": "processo"
  },
- "atualizado_em": "2026-12-12T08:06:49.933Z",
+ "atualizado_em": "2026-12-12T08:10:49.052Z",
  "registros": [
   {
    "processo": "0000011-75.2025.4.03.6000",
@@ -59545,7 +59545,7 @@
     "Responsável": "",
     "Próxima ação": "Conferir a tempestividade no PJe de 1º grau",
     "Observações": "",
-    "atualizado_em": "2026-12-12T08:06:49.932Z",
+    "atualizado_em": "2026-12-12T08:10:49.052Z",
     "Origem - Juízo": "Justiça Federal em Campo Grande [VALIDAR vara]",
     "Recursos": [
      {
@@ -59570,7 +59570,49 @@
     "Autos - Extraído em": "2026-11-20",
     "Autos - Total": "12",
     "Autos - Inteiro teor": "Completo",
-    "Autos - Peças essenciais sem texto": ""
+    "Autos - Peças essenciais sem texto": "",
+    "Outras peças": [
+     {
+      "tipo": "Intimação para Manifestação em Agravo de Instrumento",
+      "ids": "374312714",
+      "data": "2026-05-18"
+     },
+     {
+      "tipo": "Procuração/substabelecimento com reserva de poderes (Maria Angela Ortiz Dias Procuração Judicial)",
+      "ids": "374031595",
+      "data": "2026-05-17"
+     },
+     {
+      "tipo": "Documento Comprobatório (Maria Angela Ortiz Dias Declaração Hipossuficiencia)",
+      "ids": "374031594",
+      "data": "2026-05-17"
+     },
+     {
+      "tipo": "Documento de Identificação (Maria Angela Ortiz Dias Documento Pessoal)",
+      "ids": "374031592",
+      "data": "2026-05-17"
+     },
+     {
+      "tipo": "Documento Comprobatório (Maria Angela Ortiz Dias Curatela)",
+      "ids": "374031593",
+      "data": "2026-05-17"
+     },
+     {
+      "tipo": "Documento de Identificação (Adriana Draghichevich CNH (1))",
+      "ids": "374031591",
+      "data": "2026-05-17"
+     },
+     {
+      "tipo": "Decisão (Despacho)",
+      "ids": "367175328",
+      "data": "2026-04-27"
+     },
+     {
+      "tipo": "Documentos Diversos (Anexo Agravo Instrumento Documentos Médicos fornecidos pela Organização Militar Visita em 14.04.)",
+      "ids": "367013287",
+      "data": "2026-04-16"
+     }
+    ]
    },
    "triagem": {
     "Urgência": "",
