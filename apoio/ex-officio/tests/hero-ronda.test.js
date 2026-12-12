@@ -224,7 +224,7 @@ test('Etapas do prontuário: dúvida entre Minuta e Correção (registrar a Minu
   const g = ler('extensao/gabinete.js'), c = ler('extensao/conformidade.js'), css = ler('extensao/hero-design.css');
   assert.match(g, /x\.ic==='min'\?hpAcoes\('mc'\)/); assert.match(g, /x\.ic==='rev'\?hpAcoes\('cl'\)/);
   assert.ok(!g.includes("'nota','Ao corretor"), 'sem o ao corretor (o recado fica nas anotações)');
-  ["'rev','Encaminhar revisão'", "'duv','Dúvida ou pedido", "'dev','Devolutiva da revisão'"].forEach(k => assert.ok(g.includes(k), k));
+  ["'rev','Encaminhar revisão'", "'duv','Dúvida ou indicação", "'dev','Devolutiva da revisão'"].forEach(k => assert.ok(g.includes(k), k));
   assert.doesNotMatch(g, /\['producao','Rev - Nota de atenção','Ao corretor'\]\]\)\]\]/, 'ao corretor saiu do Julgamento');
   assert.match(g, /caixa\.innerHTML=hpRender\(st0\);hpAcMonta\(\);/); assert.match(g, /CF\.acaoEm\(k,w,/);
   assert.match(c, /acaoEm: function \(k, host, fim, info\)/); assert.match(c, /'Devolutiva da revisão · ' \+ c\.cnj/);

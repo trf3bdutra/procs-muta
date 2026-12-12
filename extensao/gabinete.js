@@ -2486,16 +2486,16 @@ var hpAt;function hpCabeca(){
   var vira='<button type="button" class="hp-vira'+(G.hpVerso?' on':'')+'" data-hp="caso" aria-pressed="'+!!G.hpVerso+'" title="'+(G.hpVerso?'Voltar à frente do painel do objeto':'Verso: o caso — processo e origem, recursos e peças, inteiro teor')+'">'+SV('<path d="M4 7h11a5 5 0 0 1 0 10H8"/><path d="M7 4 4 7l3 3"/>',12)+'<span>'+(G.hpVerso?'Frente':'Caso')+'</span></button>';
   if(G.hpVerso)return '<section class="hp-cab hp-cab2 hp-verso">'+
     '<div class="hp-card"><div class="hp-hd"><div class="hp-l1">'+(abrev?'<span class="hp-tg2"><b>'+esc(abrev)+'</b></span>':'')+'<button type="button" class="mono pc-cnj" data-copia="'+esc(G.cnj)+'" title="Copiar o número">'+esc(G.cnj)+'</button>'+vira+'</div>'+hpVersoSlides()+'</div>'+
-    '<div class="hp-bx hp-et"><div class="hp-eth"><span><i class="hp-eti" aria-hidden="true">'+SV(IC.et,11)+'</i>Etapa:<b class="hp-fase">'+FASE[Math.min(E.n,FASE.length-1)]+'</b></span><span class="hp-et-r"><span class="hp-et-dest'+(E.fase==='tri'&&!dg0?' vz':'')+'" title="Destino do julgamento">'+SV(IC.et,11)+'<small>Destino</small><b>'+esc(dest)+'</b>'+hpRumo()+'</span></span></div><div class="hp-steps">'+et+'</div>'+hpAcPainel()+(E.fase==='tri'?'<div class="hp-pess hp-pess1">'+hpPessoa('Responsável','Responsável','m','origem')+'</div>':'<div class="hp-pess">'+hpPessoa('SERVIDOR','Minuta','m')+hpPessoa('CORRETOR',E.mono?'Revisão':'Correção','c')+'</div>')+'</div></div></section>';
+    '<div class="hp-bx hp-et"><div class="hp-eth"><span><i class="hp-eti" aria-hidden="true">'+SV(IC.et,11)+'</i>Etapa:<b class="hp-fase">'+FASE[Math.min(E.n,FASE.length-1)]+'</b></span><small class="hp-et-mod">'+(E.fase==='tri'?'até o destino':E.mono?'monocrática':'colegiado')+'</small></div><div class="hp-steps">'+et+'</div>'+hpAcPainel()+(E.fase==='tri'?'<div class="hp-pess">'+hpPessoa('Destino - Confirmado por','Triagem','t','triagem')+hpPessoa('Responsável','Acompanhamento','a','origem')+'</div>':'<div class="hp-pess">'+hpPessoa('SERVIDOR','Minuta','m')+hpPessoa('CORRETOR',E.mono?'Revisão':'Correção','c')+'</div>')+'</div></div></section>';
   return '<section class="hp-cab hp-cab2">'+
     '<div class="hp-card"><div class="hp-hd"><div class="hp-l1">'+(abrev||tj?'<span class="hp-tg2" title="'+esc([classe,tj].filter(Boolean).join(' · '))+'">'+(abrev?'<b>'+esc(abrev)+'</b>':'')+(tj&&hpTjAbrev(tj)!==abrev&&!(abrev==='AI'&&/^AI$/.test(hpTjAbrev(tj)))?'<i>'+esc(hpTjAbrev(tj))+'</i>':'')+'</span>':'')+'<button type="button" class="mono pc-cnj" data-copia="'+esc(G.cnj)+'" title="Copiar o número">'+esc(G.cnj)+'</button>'+
       /* 0.84.8: interruptor da urgência (liga o Pedido urgente no Julgamento) */
       vira+(E.mono?'':'<label class="hp-urgsw'+(hpUrgOn()?' on':'')+'" title="'+(hpUrgOn()?'Pedido urgente: '+esc(S(V('triagem','Urgência'))||'a indicar')+(S(V('triagem','Urgência - Apreciação'))?' · '+esc(S(V('triagem','Urgência - Apreciação'))):''):'Ligar o pedido urgente (liminar, tutela ou efeito suspensivo)')+'"><input type="checkbox" data-hp-urg'+(hpUrgOn()?' checked':'')+'><i aria-hidden="true"></i>Urgente</label>')+'</div>'+
       hpTitulo()+hpDetalhe()+(partes?'<p class="hp-pt">'+SV(IC.pt,12)+'<span>'+esc(partes)+'</span></p>':'')+
       '<div class="hp-atr">'+ATR+'</div></div>'+
-    '<div class="hp-bx hp-et"><div class="hp-eth"><span><i class="hp-eti" aria-hidden="true">'+SV(IC.et,11)+'</i>Etapa:<b class="hp-fase">'+FASE[Math.min(E.n,FASE.length-1)]+'</b></span><span class="hp-et-r"><span class="hp-et-dest'+(E.fase==='tri'&&!dg0?' vz':'')+'" title="Destino do julgamento">'+SV(IC.et,11)+'<small>Destino</small><b>'+esc(dest)+'</b>'+hpRumo()+'</span></span></div><div class="hp-steps">'+et+'</div>'+hpAcPainel()+
+    '<div class="hp-bx hp-et"><div class="hp-eth"><span><i class="hp-eti" aria-hidden="true">'+SV(IC.et,11)+'</i>Etapa:<b class="hp-fase">'+FASE[Math.min(E.n,FASE.length-1)]+'</b></span><small class="hp-et-mod">'+(E.fase==='tri'?'até o destino':E.mono?'monocrática':'colegiado')+'</small></div><div class="hp-steps">'+et+'</div>'+hpAcPainel()+
     /* 0.82.6: na triagem ainda não há minuta nem correção; a pílula é a do responsável pela triagem */
-    (E.fase==='tri'?'<div class="hp-pess hp-pess1">'+hpPessoa('Responsável','Responsável','m','origem')+'</div>':'<div class="hp-pess">'+hpPessoa('SERVIDOR','Minuta','m')+hpPessoa('CORRETOR',E.mono?'Revisão':'Correção','c')+'</div>')+'</div>'+
+    (E.fase==='tri'?'<div class="hp-pess">'+hpPessoa('Destino - Confirmado por','Triagem','t','triagem')+hpPessoa('Responsável','Acompanhamento','a','origem')+'</div>':'<div class="hp-pess">'+hpPessoa('SERVIDOR','Minuta','m')+hpPessoa('CORRETOR',E.mono?'Revisão':'Correção','c')+'</div>')+'</div>'+
     /* 0.86.7 (pedido do gestor): o Acompanhamento saiu do cabeçalho; fica na faixa do pé (hpDock), com as Anotações */
     '</div></section>';}
 /* 0.84.8 (pedido do gestor) · Julgamento da monocrática (art. 932) e da decisão de urgência (tutela, liminar, efeito
@@ -2548,7 +2548,7 @@ function hpDecisao(){var esp=hpDecTipo();if(!esp)return '';
    entre Correção (Revisão) e Liberação (Enviada), a devolutiva da revisão; cada um abre o seu painel
    logo abaixo das etapas (os três últimos pelo MutaConformidade.acaoEm; o cartão aberto sobrevive às novas pinturas) */
 var HP_AC=[['rev','Encaminhar revisão','<path d="M4 12h12"/><path d="M12 6l6 6-6 6"/><path d="M20 5v14"/>'],
-  ['duv','Dúvida ou pedido (retirada, adiamento, inclusão em mesa)','<circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .9-1 1.6V14"/><path d="M12 17.5h.01"/>'],['dev','Devolutiva da revisão','<path d="M9 14L4 9l5-5"/><path d="M4 9h10a6 6 0 0 1 0 12h-3"/>']];
+  ['duv','Dúvida ou indicação (apontamento, retirada, adiamento, inclusão em mesa)','<circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .9-1 1.6V14"/><path d="M12 17.5h.01"/>'],['dev','Devolutiva da revisão','<path d="M9 14L4 9l5-5"/><path d="M4 9h10a6 6 0 0 1 0 12h-3"/>']];
 /* 0.84.3 (pedido do gestor): encaminhar revisão não é botão — registrar a Minuta (clicar na etapa) já abre o encaminhamento */
 function hpAcoes(tr){var L=HP_AC.filter(function(a){return tr==='cl'?a[0]==='dev':a[0]==='duv';});
   return '<span class="hp-acs hp-acs-'+tr+'" role="group" aria-label="'+(tr==='cl'?'Entre correção e liberação':'Entre minuta e correção')+'">'+L.map(function(a){var on=G.hpAc===a[0],tem=false;
@@ -2579,9 +2579,19 @@ function hpAbas(){return '<div class="hp-tabs" role="tablist" aria-label="Partes
     else if(a[0]==='autos'){var nA=window.MutaAutos&&window.MutaAutos.estado().itens?window.MutaAutos.alertas().filter(function(x){return x.nivel==='al';}).length:0;sub=nA?nA+' a conferir':contaModo('Autos');}
     else{var c=hpConta(a[0]);sub=c.ch+'/'+c.n;}
     var nome=a[1];
-    /* 12/12/2026 (pedido do gestor): o resultado, no padrão da pílula do destino, ao lado do botão da aba Julgamento */
-    var rs=a[0]==='pro'?hpResPill():'';
-    return '<button type="button" role="tab" data-hp="'+a[0]+'" aria-selected="'+on+'"><span>'+nome+'</span><small>'+esc(sub||'')+'</small></button>'+rs;}).join('')+'</div>';}
+    /* 12/12/2026 (pedido do gestor) · as abas no desenho do título da Etapa (símbolo, nome e o estado em mono): Triagem com
+       A TRIAR, PENDENTE ou APTO e o destino; Julgamento com o resultado (ou A JULGAR); os campos preenchidos embaixo */
+    var est=a[0]==='tri'?hpEstTri():a[0]==='pro'?hpEstJul():null;
+    if(!est)return '<button type="button" role="tab" data-hp="'+a[0]+'" aria-selected="'+on+'"><span>'+nome+'</span><small>'+esc(sub||'')+'</small></button>';
+    return '<button type="button" role="tab" class="hp-tab2" data-hp="'+a[0]+'" aria-selected="'+on+'" title="'+esc(est.tt)+'"><span class="hp-tab2-h"><i class="hp-eti" aria-hidden="true">'+SV(est.ic,11)+'</i><span class="hp-tab2-n">'+nome+':</span><b class="hp-tab2-e e-'+est.k+'">'+esc(est.e)+'</b></span><small>'+(est.sub?est.sub+' · ':'')+esc(sub||'')+'</small></button>';}).join('')+'</div>';}
+function hpEstTri(){var pd=snLinhas('pd').filter(function(l){return !/^✓/.test(l);}).length,at=tramiteMapa().passos.filter(function(p){return p.tipo==='ato'&&p.previo&&!p.feito;}).length,pend=/^pendente/i.test(S(V('producao','Destino - Situação'))),E=hpEtapas(),dg=S(V('producao','Destino'));
+  var dest=E.mono?'Monocrática':dg==='Sessão'?'Colegiado':dg||'destino a definir',ic='<path d="M4 5h16l-6 7v6l-4 2v-8z"/>';
+  if(pd||at||pend){var t=[pd?pd+' pendência'+(pd>1?'s':''):'',at?at+' ato'+(at>1?'s':'')+' prévio'+(at>1?'s':''):'',pend&&!pd&&!at?'situação pendente':''].filter(Boolean).join(' · ');return {k:'pd',e:'Pendente',ic:ic,sub:esc(dest),tt:'Triagem pendente: '+t+' · destino: '+dest};}
+  if(E.fase==='tri'||!dg)return {k:'tr',e:'A triar',ic:ic,sub:esc(dest),tt:'Triagem em curso · destino: '+dest};
+  return {k:'ok',e:'Apto',ic:ic,sub:esc(dest),tt:'Apto para julgar · destino: '+dest};}
+function hpEstJul(){var res=S(V('producao','Voto - Resultado')),cR=campoModelo('producao','Voto - Resultado'),OP=((cR&&cR.opcoes)||[]).map(function(o){return typeof o==='string'?o:o.valor;}),ic='<path d="M12 3v18M5 7h14M7 7l-3 7h6zM17 7l-3 7h6z"/>';
+  if(!res||(OP.length&&OP.indexOf(res)<0))return {k:'tr',e:'A julgar',ic:ic,sub:'',tt:'Sem resultado registrado'};
+  var k={Provido:'ok',Deferido:'ok',Desprovido:'no',Indeferido:'no'}[res]||(/^Parcial/.test(res)?'pd':'nc');return {k:k,e:hpResAbrev(res),ic:ic,sub:'',tt:'Resultado: '+res};}
 function hpResPill(){var res=S(V('producao','Voto - Resultado'));if(!res)return '';var cR=campoModelo('producao','Voto - Resultado'),OP=((cR&&cR.opcoes)||[]).map(function(o){return typeof o==='string'?o:o.valor;});if(OP.length&&OP.indexOf(res)<0)return '';
   var k={Provido:'ok',Deferido:'ok',Desprovido:'no',Indeferido:'no'}[res]||(/^Parcial/.test(res)?'pa':'nc');
   return '<span class="hp-res-pill r-'+k+'" title="Resultado: '+esc(res)+'">'+SV('<circle cx="12" cy="12" r="8"/><path d="M8.5 12h7"/>',11)+'<small>Resultado</small><b>'+esc(hpResAbrev(res))+'</b></span>';}

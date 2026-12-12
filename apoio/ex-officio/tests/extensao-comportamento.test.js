@@ -227,7 +227,7 @@ test('painel 0.82: padrão da Pauta — abas, sigilo no cartão, gravação na f
     await pg.selectOption('#gab .hp-prov select[data-fk="origem.Próxima ação"]', 'Despacho');
     await pg.waitForFunction(() => window.MutaGabinete.V('origem', 'Próxima ação') === 'Despacho', null, { timeout: 5000 });
     /* na triagem, a pílula é a do responsável (sem minuta nem correção) */
-    assert.deepEqual(await pg.$$eval('#gab .hp-pess [data-fk]', L => L.map(x => x.dataset.fk)), ['origem.Responsável']);
+    assert.deepEqual(await pg.$$eval('#gab .hp-pess [data-fk]', L => L.map(x => x.dataset.fk)), ['triagem.Destino - Confirmado por', 'origem.Responsável']); /* 12/12/2026: Triagem e Acompanhamento */
     await pg.click('#gab .hp-steps .hp-e[data-hp-et="1"]');
     await pg.waitForFunction(() => window.MutaGabinete.V('triagem', 'Status da triagem') === 'Triado', null, { timeout: 5000 });
     await pg.waitForFunction(() => /Segredo de Justiça/.test((document.querySelector('#gab .hp-card') || {}).textContent || ''), null, { timeout: 15000 });
@@ -298,7 +298,7 @@ test('painel 0.82.5: etapas da triagem até o destino; depois, as do colegiado o
   try {
     const { pg } = P;
     assert.deepEqual(await pg.$$eval('#gab .hp-steps .hp-e b', L => L.map(x => x.textContent)), ['Minuta', 'Revisão', 'Enviada', 'Assinada']);
-    assert.match(await pg.textContent('#gab .hp-et-dest'), /Destino\s*Monocrática/); /* 12/12/2026: o destino fica dentro da Etapa */
+    assert.match(await pg.textContent('#gab .hp-tabs [data-hp="tri"]'), /Monocrática/); /* 12/12/2026: o destino fica na aba Triagem, com o estado */
     assert.deepEqual(await pg.$$eval('#gab .hp-pess [data-fk]', L => L.map(x => x.dataset.fk)), ['producao.SERVIDOR', 'producao.CORRETOR']);
     assert.ok(await pg.$('#gab .hp-steps .hp-e[data-hp-et="1"].at'), 'parou na revisão');
     assert.deepEqual(P.erros, []);
@@ -554,8 +554,8 @@ test('painel 0.84.8: Decisão da monocrática (título, pronunciamento, hipótes
     await pg.click('#gab .hp-dres .pm-ch[data-v="Desprovido"]');
     await pg.waitForFunction(() => window.MutaGabinete.V('producao', 'Voto - Resultado') === 'Desprovido', null, { timeout: 5000 });
     /* 12/12/2026: o resultado fica ao lado da aba Julgamento, na forma da pílula do destino; dentro dela, TRIAGEM, INSTRUÇÃO ou JULGAMENTO */
-    await pg.waitForFunction(() => /Resultado\s*Desprovido/.test((document.querySelector('#gab .hp-tabs .hp-res-pill') || {}).textContent || ''), null, { timeout: 5000 });
-    assert.match(await pg.textContent('#gab .hp-et-dest .hp-rumo2'), /Julgamento|Instrução|Triagem/);
+    await pg.waitForFunction(() => /Desprovido/.test((document.querySelector('#gab .hp-tabs [data-hp="pro"] .hp-tab2-e') || {}).textContent || ''), null, { timeout: 5000 });
+    assert.match(await pg.textContent('#gab .hp-tabs [data-hp="tri"] .hp-tab2-e'), /Apto|Pendente|A triar/);
     await foto('jul-mono.png');
     assert.equal(await pg.$('#gab .hp-urgb'), null, 'sem urgência, sem o Pedido urgente');
     /* 12/12/2026: na monocrática, a urgência é um quadro do cabeçalho (sem a chave) */

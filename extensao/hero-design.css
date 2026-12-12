@@ -2865,3 +2865,35 @@ html[data-tema=escuro] #gab#gab .hp-body>.hp-sec.hp-urgb .gr{background:#2e1a18!
 #gab#gab .hp-cab2 .hp-l1 .pc-cnj{white-space:nowrap;flex:none}
 #gab#gab .hp-cab2 .hp-l1 .hp-tg2{flex:none}
 #gab#gab .hp-cab2 .hp-l1 .hp-tg2 i{white-space:nowrap;overflow:visible;text-overflow:clip;max-width:none}
+/* 12/12/2026 (pedido do gestor) · abas Triagem e Julgamento no desenho do título da Etapa */
+#gab .hp-tabs>.hp-tab2{display:flex!important;flex-direction:column;align-items:center;gap:3px;padding:7px 6px 6px!important}
+#gab .hp-tab2 .hp-tab2-h{display:inline-flex;align-items:center;gap:6px;font:700 10px/1.2 ui-monospace,SFMono-Regular,Consolas,monospace;letter-spacing:.16em;text-transform:uppercase;color:var(--hp-ouro2,#8a6a2a)}
+#gab .hp-tab2 .hp-eti{display:inline-grid;place-items:center;width:20px;height:20px;border:1px solid #e3d6b8;border-radius:2px;background:#fbf3e0;color:#a57829;font-style:normal}
+#gab .hp-tab2 .hp-tab2-e{font:600 9.5px/1.2 ui-monospace,SFMono-Regular,Consolas,monospace;letter-spacing:.12em;text-transform:uppercase;padding:1px 4px;border-radius:2px}
+#gab .hp-tab2 .e-tr{color:#5b666a;background:#eef0ef}#gab .hp-tab2 .e-pd{color:#7a5a16;background:#fbf3e0}#gab .hp-tab2 .e-ok{color:#2f7340;background:#eaf4ec}#gab .hp-tab2 .e-no{color:#a8322a;background:#fbecea}#gab .hp-tab2 .e-nc{color:#4f5d61;background:#eef0ef}
+#gab .hp-tab2 small{font:400 10px/1.2 Inter,system-ui,sans-serif;color:var(--hp-apag,#5b666a);letter-spacing:0;text-transform:none}
+#gab .hp-tab2[aria-selected=false] .hp-tab2-h{opacity:.75}
+/* 12/12/2026 (pedido do gestor) · cores das etapas no mesmo tom (mesma saturação e luminosidade, só muda o matiz):
+   Minuta rosa · Dúvida ou indicação lilás · Correção azul · Devolutiva amarelo · Liberação verde */
+#gab{--k-min:hsl(335 52% 48%);--k-duv:hsl(268 45% 52%);--k-rev:hsl(212 55% 46%);--k-dev:hsl(42 70% 42%);--k-lib:hsl(145 45% 36%);
+  --k-min-c:hsl(335 60% 95%);--k-duv-c:hsl(268 55% 95%);--k-rev-c:hsl(212 60% 95%);--k-dev-c:hsl(42 75% 93%);--k-lib-c:hsl(145 45% 93%)}
+html[data-tema=escuro] #gab{--k-min:hsl(335 60% 70%);--k-duv:hsl(268 55% 74%);--k-rev:hsl(212 65% 70%);--k-dev:hsl(42 75% 62%);--k-lib:hsl(145 45% 60%);
+  --k-min-c:hsl(335 30% 20%);--k-duv-c:hsl(268 25% 22%);--k-rev-c:hsl(212 30% 20%);--k-dev-c:hsl(42 35% 18%);--k-lib-c:hsl(145 25% 18%)}
+#gab#gab .hp-e.k-min{--hp-pet:var(--k-min)}#gab#gab .hp-e.k-rev{--hp-pet:var(--k-rev)}#gab#gab .hp-e.k-env,#gab#gab .hp-e.k-ass{--hp-pet:var(--k-lib)}
+#gab#gab .hp-ac[data-hp-ac=duv]{color:var(--k-duv)!important;border-color:var(--k-duv)!important;background:var(--k-duv-c)!important}
+#gab#gab .hp-ac[data-hp-ac=duv].on,#gab#gab .hp-ac[data-hp-ac=duv]:hover{background:var(--k-duv)!important;color:#fff!important}
+#gab#gab .hp-ac[data-hp-ac=dev]{color:var(--k-dev)!important;border-color:var(--k-dev)!important;background:var(--k-dev-c)!important}
+#gab#gab .hp-ac[data-hp-ac=dev].on,#gab#gab .hp-ac[data-hp-ac=dev]:hover{background:var(--k-dev)!important;color:#fff!important}
+#gab#gab .hp-pp.hp-m .hp-av{background:var(--k-min-c)!important;color:var(--k-min)!important}#gab#gab .hp-pp.hp-m small,#gab#gab .hp-pp.hp-m .hp-pp-r{color:var(--k-min)!important}
+#gab#gab .hp-pp.hp-c .hp-av{background:var(--k-rev-c)!important;color:var(--k-rev)!important}#gab#gab .hp-pp.hp-c small,#gab#gab .hp-pp.hp-c .hp-pp-r{color:var(--k-rev)!important}
+/* 12/12/2026 (pedido do gestor) · painel do objeto: altura máxima (não fixa); os quadros (urgência, caso sensível, meta…) numa
+   linha só, logo acima da divisória da Etapa */
+#gab#gab .hp-cab2 .hp-hd{height:auto!important;max-height:var(--hp-obj-h,250px);display:flex;flex-direction:column}
+#gab#gab .hp-cab2:not(.hp-verso) .hp-hd>.hp-atr{margin-top:auto!important;padding-top:8px;flex-wrap:nowrap!important;overflow-x:auto;overflow-y:hidden;scrollbar-width:thin;flex:none}
+#gab#gab .hp-cab2:not(.hp-verso) .hp-hd>.hp-atr>.hp-at{flex:none}
+#gab#gab .hp-cab2:not(.hp-verso) .hp-hd>:not(.hp-atr){flex:none}
+#gab#gab .hp-cab2.hp-verso .hp-verso-b{flex:1 1 auto;min-height:0}
+/* 12/12/2026 (pedido do gestor) · na triagem, as pessoas são Triagem (quem tria) e Acompanhamento (quem acompanha e designa) */
+#gab#gab .hp-pp.hp-t .hp-av{background:#eef0ef!important;color:#4f5d61!important}#gab#gab .hp-pp.hp-t small,#gab#gab .hp-pp.hp-t .gl{color:#4f5d61!important}
+#gab#gab .hp-pp.hp-a .hp-av{background:#fbf3e0!important;color:#7a5a16!important}#gab#gab .hp-pp.hp-a small,#gab#gab .hp-pp.hp-a .gl{color:#7a5a16!important}
+#gab#gab .hp-pp.hp-m .gl{color:var(--k-min)!important}#gab#gab .hp-pp.hp-c .gl{color:var(--k-rev)!important}
