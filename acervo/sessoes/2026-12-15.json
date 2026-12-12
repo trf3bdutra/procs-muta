@@ -3,7 +3,7 @@
  "versao": 1,
  "nome": "15/12/2026",
  "date": "2026-12-15",
- "atualizadoEm": "2026-12-12T11:52:53.383Z",
+ "atualizadoEm": "2026-12-12T11:53:02.096Z",
  "itens": [
   {
    "cnj": "5007018-67.2024.4.03.6000",
@@ -6681,7 +6681,7 @@
    "resultado": "",
    "dataMinuta": "2026-12-07",
    "dataCorrecao": "2026-12-11",
-   "dataLiberacao": "",
+   "dataLiberacao": "2026-12-12",
    "obs": "",
    "ctl": {
     "resJulg": "Proposta: apelação da UFGD (ID 328228519) e remessa contra a concessão parcial (matrícula da impetrante no curso de Medicina); parecer do MPF pelo desprovimento (ID 329041872) (a apelação da UFGD foi juntada como \"Petição intercorrente\" em 15/05/2025, ID 328228519) Paradigma: não há precedente direto do Relator; aplicar os temas indicados.",
@@ -6697,8 +6697,8 @@
      ],
      "obsGeral": "Sentença concedeu em parte (ID 328228516); contrarrazões (ID 328228524); efeito suspensivo indeferido (ID 334788459); decurso do prazo das partes registrado."
     },
-    "editadoPor": "Bruno",
-    "editadoEm": "2026-12-11T23:56:30.482Z",
+    "editadoPor": "Bruno · painel CMT",
+    "editadoEm": "2026-12-12T11:53:02.096Z",
     "lote": {
      "id": "1512-2s",
      "item": 132,
