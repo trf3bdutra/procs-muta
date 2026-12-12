@@ -625,12 +625,14 @@ test('painel 0.86.5: pendências prévias e ato prévio no Encaminhamento; sele�
     await pg.fill('#gab .hp-pre [data-pre-teor]', 'Intime-se a apelante para comprovar o preparo em 5 dias'); /* 0.86.13: teor do ato */
     await pg.fill('#gab .hp-pre [data-pre-fund]', 'art. 1.007, § 4º, do CPC');
     await pg.click('#gab .hp-pre [data-pre-aadd]');
-    await pg.waitForFunction(() => { const m = JSON.parse(window.MutaGabinete.V('origem', 'Mapa de próximos passos') || '{}'); const p = (m.passos || [])[0]; return p && p.previo && p.pronunciamento === 'Despacho' && /^Intime-se/.test(p.teor) && /1\.007/.test(p.fundamento) && /Conferir o preparo/.test(p.pendencia || ''); }, null, { timeout: 5000 });
+    await pg.waitForFunction(() => { const m = JSON.parse(window.MutaGabinete.V('origem', 'Mapa de próximos passos') || '{}'); const p = (m.passos || []).find(x => x.tipo === 'ato'); return p && p.previo && p.pronunciamento === 'Despacho' && /^Intime-se/.test(p.teor) && /1\.007/.test(p.fundamento) && /Conferir o preparo/.test(p.pendencia || ''); }, null, { timeout: 5000 });
     await pg.waitForSelector('#gab .hp-pre .hp-pdc .hp-pdc-at', { timeout: 5000 });
     /* o tipo da pendência "A definir" escolhido no próprio cartão; o ato segue ligado a ela */
     await pg.selectOption('#gab .hp-pre [data-pre-tipo-set="0"]', 'inst');
     await pg.waitForFunction(() => /^\[Instrução\] Conferir o preparo/.test(window.MutaGabinete.V('triagem', 'O que falta sanar')), null, { timeout: 5000 });
     await pg.waitForSelector('#gab .hp-pre .hp-pdc.pd-inst .hp-pdc-at', { timeout: 5000 });
+    /* 0.88.6: a pendência e o seu ato integram o Trâmite (passo "pendência" ligado à sinalização, antes do ato) */
+    await pg.waitForFunction(() => { const m = JSON.parse(window.MutaGabinete.V('origem', 'Mapa de próximos passos') || '{}'), P = m.passos || [], i = P.findIndex(p => p.tipo === 'pendencia' && /^\[Instrução\] Conferir o preparo/.test(p.vinculo) && p.pendTipo === 'inst'), j = P.findIndex(p => p.tipo === 'ato' && /Instrução\] Conferir o preparo/.test(p.pendencia || '')); return i >= 0 && j > i; }, null, { timeout: 5000 });
     /* 0.86.13: o teor que ficou no Resultado do Julgamento vai ao ato prévio */
     await pg.click('#gab .hp-pre [data-pre-mover]');
     await pg.waitForFunction(() => !window.MutaGabinete.V('producao', 'Voto - Resultado') && /intimar a CEF/.test(window.MutaGabinete.V('origem', 'Mapa de próximos passos')), null, { timeout: 5000 });
