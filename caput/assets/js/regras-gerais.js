@@ -74,6 +74,7 @@
     '.rg .rg-add{display:flex;gap:8px;padding:10px 14px;border-top:1px solid #e3ded2}.rg .rg-add input{flex:1;height:30px;border:1px solid #c8c3b6;border-radius:5px;padding:0 8px;font:13px Figtree,sans-serif}' +
     '.rg.embutida{position:relative;left:auto;top:auto;transform:none;width:100%;height:600px;min-height:0;box-shadow:none;z-index:auto;border-radius:0;border:0;background:#fff}' +
     '.rg.embutida nav{padding:10px;gap:0;background:#fbfaf5}.rg.embutida nav p{margin:12px 6px 8px;font:700 12px Figtree,system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#5c6b67}.rg.embutida nav p:first-child{margin-top:4px}.rg.embutida nav button{display:block;width:100%;padding:7px 8px;border-radius:5px;font:600 12px Figtree,sans-serif;color:#4f5a57;background:transparent}.rg.embutida nav button:hover{background:#f0ece2}.rg.embutida nav button[aria-current=true]{background:#173f3d;color:#fff}.rg.embutida nav button small{display:block;font-weight:400;font-size:10px;opacity:.8;margin-top:2px}' +'.rg.embutida main{background:#fbfaf5;min-height:0}.rg.embutida .rg-h{padding:9px 18px;background:#fbfaf5;border-bottom:1px solid #d8d3c6}.rg.embutida .rg-h h2{font-size:15px}.rg.embutida .rg-c{background:#fbfaf5;padding:16px 18px 18px}.rg.embutida .rg-c>p{color:#4f5a57}.rg.embutida .rg-f{background:#fbfaf5;padding:8px 18px;border-top:1px solid #d8d3c6}.rg.embutida .rg-x{display:none}.rg.embutida .rg-f:empty{display:none}' +
+    '.rg.embutida.integrada{display:block;height:auto;background:transparent;overflow:visible}.rg.integrada main{display:block;height:auto;background:transparent}.rg.integrada .rg-c{overflow:visible;padding:10px 0 0;background:transparent}.rg.integrada .rg-f{position:sticky;bottom:0;padding:8px 0;margin-top:8px;background:#fbfaf5;border-top:1px solid #e3ded2}' +
     '@media (max-width:760px){section.rg{grid-template-columns:minmax(0,1fr);top:0;height:100vh;width:100vw;border-radius:0}.rg.embutida{position:relative;top:auto;height:auto;min-height:720px;width:100%;grid-template-columns:minmax(0,1fr)}.rg nav{flex-direction:row;overflow-x:auto;border-right:0;border-bottom:1px solid #d8d3c6}.rg nav p{display:none}.rg .rg-li{grid-template-columns:minmax(0,1fr) 50px}.rg .rg-li select{grid-column:1/-1}.rg .rg-tl{grid-template-columns:minmax(0,1fr)}}';
   D.head.appendChild(css);
 
@@ -88,7 +89,7 @@
   function abrir(ctx) {
     fechar(); ctx = ctx || {}; var alvo = ctx.embutirEm ? (typeof ctx.embutirEm === 'string' ? D.querySelector(ctx.embutirEm) : ctx.embutirEm) : null;
     ST = { ctx: ctx, aba: ctx.aba || 'escopo', esc: null, orig: '', escErro: '', mud: {}, msg: '', bad: false, ocupado: false, des: null, fonte: null, prod: null, prodOrig: '', embutida: !!alvo };
-    var v = null, g = D.createElement('section'); g.className = 'rg' + (alvo ? ' embutida' : ''); g.id = 'rg'; g.setAttribute('role', alvo ? 'region' : 'dialog'); g.setAttribute('aria-label', 'Regras gerais');
+    var v = null, g = D.createElement('section'); g.className = 'rg' + (alvo ? ' embutida' : '') + (alvo && ctx.integrada ? ' integrada' : ''); g.id = 'rg'; g.setAttribute('role', alvo ? 'region' : 'dialog'); g.setAttribute('aria-label', 'Regras gerais');
     if (alvo) { alvo.innerHTML = ''; alvo.appendChild(g); }
     else { v = D.createElement('div'); v.className = 'rg-veu'; v.id = 'rg-veu'; v.onclick = fechar; D.body.append(v, g); }
     g.addEventListener('click', clique); g.addEventListener('change', muda);
@@ -157,7 +158,7 @@
     if (!ST.fonte) { ST.fonte = 'lendo'; fonteInfo().then(function (i) { if (ST) { ST.fonte = i || 'sem'; pintar(); } }); }
     var f = ST.fonte && ST.fonte.em ? 'Última gravação da fonte: <b>' + esc(new Date(ST.fonte.em).toLocaleString('pt-BR', { dateStyle: 'short', timeStyle: 'short' })) + '</b> · ' + esc(ST.fonte.msg) : ST.fonte === 'lendo' ? 'Consultando a última gravação da fonte…' : 'Não consegui consultar a última gravação da fonte.';
     var card = function (t, sub, L) { return '<div class="rg-card"><b>' + esc(t) + (sub ? '<small>' + esc(sub) + '</small>' : '') + '</b>' + tl(L) + '</div>'; };
-    return '<p>O acervo fonte (acervo/fonte.json, no procs-muta) reúne só os processos efetivamente no gabinete. Só o GitHub grava a fonte; as páginas leem. A base destas regras é o Mapa de tarefas da Enciclopédia (aba Mapa do acervo).</p><p class="rg-n">' + f + '</p>' +
+    return '<p>O acervo fonte (acervo/fonte.json, no procs-muta) reúne só os processos efetivamente no gabinete. Só o GitHub grava a fonte; as páginas leem. A base destas regras é o Mapa de tarefas da Enciclopédia (Mapa e regras, no diálogo Acervo fonte e regras).</p><p class="rg-n">' + f + '</p>' +
       card('Quem entra e quem sai da fonte', 'diálogo Acervo fonte e regras › Atualizar e importar', [
         ['Principal (em andamento)', 'o relatório do Painel gerencial do PJe, com a coluna Tarefa. É a única carga que tira da fonte: entra quem aparece, sai quem não aparece (baixado, arquivado ou redistribuído).'],
         ['Lista de tarefa', 'a busca no PJe pela HERO (as tarefas do seu painel) e as exportações de uma tarefa. Atualiza tarefa e chegada de quem veio e acrescenta quem chegou; ninguém sai.'],
@@ -369,6 +370,10 @@
   function abasVis() { var ok = ST && ST.ctx.abas, L = ABAS.filter(function (x) { return x.length === 1 || !ok || ok.indexOf(x[0]) >= 0; }); return L.filter(function (x, i) { return x.length > 1 || (L[i + 1] && L[i + 1].length > 1); }); }
   function pintar() { var g = D.getElementById('rg'); if (!g || !ST) return; if (ST.ctx.abas && ST.ctx.abas.indexOf(ST.aba) < 0) ST.aba = ST.ctx.abas[0]; var a = ST.aba, tit = (ABAS.find(function (x) { return x[0] === a; }) || [])[1] || '';
     var sc = g.querySelector('.rg-c'), top = sc ? sc.scrollTop : 0;
+    if (ST.ctx.integrada) { /* 12/12/2026: dentro do painel da seleção do Mapa e regras, sem menu, título nem rolagem própria (as abas são do painel) */
+      g.innerHTML = '<main>' + (ST.emb ? '<div class="rg-c emb">' + vEmb() + '</div>' : '<div class="rg-c">' + (ST.msg ? '<div class="rg-msg' + (ST.bad ? ' bad' : '') + '" role="status">' + esc(ST.msg) + '</div>' : '') + VIS[a]() + '</div>') +
+        (a === 'escopo' ? '<div class="rg-f"><span class="rg-n" style="margin-right:auto">' + (sujo() ? 'Alterações ainda não gravadas.' : 'Escopo igual ao gravado.') + '</span><button type="button" class="rg-btn" data-rg="desfazer"' + (sujo() && !ST.ocupado ? '' : ' disabled') + '>Desfazer</button><button type="button" class="rg-btn pri" data-rg="gravar"' + (sujo() && !ST.ocupado ? '' : ' disabled') + '>' + (ST.ocupado ? 'Gravando…' : 'Gravar escopo') + '</button></div>' : '') + '</main>';
+      if (ST.emb) posMotor(); if (a === 'art932' && !ST.emb) art932Monta(g.querySelector('#rg-art932')); return; }
     g.innerHTML = '<nav aria-label="Seções">' + abasVis().map(function (x) { return x.length === 1 ? '<p>' + x[0] + '</p>' : '<button type="button" data-rg-aba="' + x[0] + '" aria-current="' + (x[0] === a) + '">' + esc(x[1]) + (x[0] === 'escopo' && sujo() ? ' •' : '') + (ABAS_SUB[x[0]] ? '<small>' + esc(ABAS_SUB[x[0]]) + '</small>' : '') + '</button>'; }).join('') + '</nav>' +
       '<main><div class="rg-h"><h2>' + esc(tit) + '</h2><span class="rg-n" style="font:500 10px JetBrains Mono,monospace;letter-spacing:.14em;text-transform:uppercase;color:#805b18">Regras gerais</span>' + (ST.embutida ? '' : '<button type="button" class="rg-x" data-rg="fechar" aria-label="Fechar">×</button>') + '</div>' +
       (ST.emb ? '<div class="rg-c emb">' + vEmb() + '</div>' : '<div class="rg-c">' + (ST.msg ? '<div class="rg-msg' + (ST.bad ? ' bad' : '') + '" role="status">' + esc(ST.msg) + '</div>' : '') + VIS[a]() + '</div>') +
@@ -430,5 +435,5 @@
     } catch (e) { ST.msg = 'Não gravou: ' + (e.message || e); ST.bad = true; }
     ST.ocupado = false; pintar(); }
 
-  W.CMTRegrasGerais = { abrir: abrir, embutir: function (alvo, ctx) { ctx = Object.assign({}, ctx || {}, { embutirEm: alvo }); abrir(ctx); }, fechar: fechar, aberto: aberto };
+  W.CMTRegrasGerais = { abrir: abrir, embutir: function (alvo, ctx) { ctx = Object.assign({}, ctx || {}, { embutirEm: alvo }); abrir(ctx); }, fechar: fechar, aberto: aberto, pendente: function () { return !!(ST && (sujo() || sujoProd())); } };
 })(window, document);
