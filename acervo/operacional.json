@@ -6,7 +6,7 @@
   "arquivo": "acervo/fonte.json",
   "chave": "processo"
  },
- "atualizado_em": "2026-12-12T10:54:58.000Z",
+ "atualizado_em": "2026-12-12T10:55:06.420Z",
  "registros": [
   {
    "processo": "0000011-75.2025.4.03.6000",
@@ -168833,12 +168833,13 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-12T10:53:59.882Z",
+    "atualizado_em": "2026-12-12T10:55:06.420Z",
     "Sentença - Data": "16/04/2025",
     "Autos - Inteiro teor": "Peça essencial sem texto",
     "Autos - Peças essenciais sem texto": "379900216 (Procuração/Habilitação)",
     "Autos - Extraído em": "2026-11-26",
-    "Autos - Total": "93"
+    "Autos - Total": "93",
+    "Decisão recorrida - Tipo": "Sentença"
    },
    "triagem": {
     "Urgência": "",
