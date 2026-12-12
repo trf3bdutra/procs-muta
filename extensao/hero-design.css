@@ -1061,7 +1061,7 @@ html[data-tema=escuro] #gab .hp{--hp-papel:#10222e;--hp-card:#132835;--hp-linha:
 #cor-modos.hp-cor button{border:0;background:none;padding:5px 14px;font:600 12px Figtree,system-ui,sans-serif;color:var(--muted-fg,#5c6b67);cursor:pointer}
 #cor-modos.hp-cor button[aria-selected=true]{background:var(--p53-accent,#235a55);color:#fff}
 #cor-modos[hidden]{display:none}
-#panel-min.cor-ger #cmp-app,#panel-min.cor-ger #min-conf{display:none!important}
+#panel-min.cor-ger #cmp-app{display:none!important} /* 0.83.13: a Conformidade vale também no Gerador */
 #panel-min:not(.cor-ger) #hero-ger-dock{display:none!important}
 #panel-min #cmp-app .hero-review-view-tabs{display:flex}
 /* 0.82.3 · como o painel da Pauta: rótulo à esquerda e controle à direita, uma linha por campo, linhas combinadas (ID · data), filete tracejado entre elas */
@@ -1523,3 +1523,22 @@ html[data-tema=escuro] #ronda-app .rd-tab tr.atu td{background:#3a3220}html[data
 html[data-tema=escuro] #mon-vistas .mo-vistas button[aria-selected=true]{color:#ebeff1;border-bottom-color:#e6c27a}
 /* fim do bloco 0.83.12 */
 #ronda-app .rd-tab code{white-space:nowrap}#ronda-app .rd-tab td:nth-child(3),#ronda-app .rd-tab td:nth-child(4){white-space:nowrap}
+/* 0.83.13 · Produção: Conformidade em Revisão e Gerador; ações em ícone na faixa do título (conformidade.js › faixaAcoes) */
+body.hero-redesign-v53 #min-conf>summary>span:first-child{flex:1 1 auto;min-width:0}
+#min-conf .cf-acoes{display:inline-flex;gap:2px;margin:0 6px 0 auto;flex:none}
+#min-conf .cf-ac{all:unset;cursor:pointer;display:inline-grid;place-items:center;width:28px;height:26px;border-radius:5px;color:var(--cmt-green,#235a55);border:1px solid transparent}
+#min-conf .cf-ac:hover{background:var(--hover,#efece3);border-color:var(--line,#d8d3c6)}
+#min-conf .cf-ac[aria-pressed=true]{background:var(--cmt-green,#235a55);color:#fff}
+#min-conf .cf-ac:focus-visible{outline:2px solid var(--cmt-gold,#a57829);outline-offset:1px}
+#min-conf .cf-acao-card{border:1px solid var(--line,#d8d3c6);border-top:2px solid var(--cmt-gold,#a57829);border-radius:6px;padding:8px 10px;margin:0 0 8px;background:var(--card,#fff)}
+#min-conf .cf-acao-h{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:0 0 6px}
+#min-conf .cf-acao-h b{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;color:var(--cmt-green,#235a55)}
+#min-conf .cf-acao-x{font-size:11px}
+#min-conf .cf-acao-f{display:grid;gap:6px}#min-conf .cf-acao-f>p{margin:0;font-size:11px}
+#min-conf .cf-acao-f label{display:grid;gap:2px;font-size:11px;font-weight:600;color:var(--muted-fg)}
+#min-conf .cf-acao-f :is(select,input,textarea){font:inherit;font-size:12px;font-weight:400;color:var(--fg)}
+#min-conf .cf-acao-b{display:flex;align-items:center;gap:8px}#min-conf .cf-acao-b small{font-size:11px;color:var(--muted-fg)}
+#min-conf .cf-acao-card .hero-revisao-command>summary{display:none}
+html[data-tema=escuro] #min-conf .cf-acao-card{background:#132835}
+html[data-tema=escuro] #min-conf .cf-ac{color:#6eba8a}html[data-tema=escuro] #min-conf .cf-ac[aria-pressed=true]{background:#235a55;color:#fff}
+/* fim do bloco 0.83.13 */

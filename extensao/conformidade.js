@@ -3,13 +3,18 @@
    dados do caso, pendências, estilo do Relator) e uma nota única (100 − 15 por ponto grave − 5 por ponto a revisar).
    Sem interruptor: relê o editor ao abrir a aba e quando o texto muda. Sem avisos do prontuário nem frase longa.
    "Trocar" substitui no editor do PJe só o trecho apontado, quando a troca é certa; "Ir ao trecho" só o seleciona.
-   Nada se salva nem se assina: salvar continua com a pessoa. O motor está em conformidade-motor.js (enxuto). */
+   Nada se salva nem se assina: salvar continua com a pessoa. O motor está em conformidade-motor.js (enxuto).
+   0.83.13 (pedido do gestor): o painel expansível da Conformidade vale nas duas subabas da Produção (Revisão e Gerador)
+   e, na mesma faixa do título, três botões de ícone — Encaminhar revisão, Indicar dúvida e Solicitação (pedido de
+   retirada de pauta ou de adiamento) — abrem o formulário no alto do painel (K.acao). Dúvida e pedido seguem o padrão
+   do Ex Officio: diligência em /api/pendencias ("Dúvida · <CNJ>" para quem a pessoa escolher; "Pedido de retirada ·" ou
+   "Pedido de adiamento ·" com a razão, sem responsável, para a apreciação do relator). */
 (function () {
 'use strict';
 var $ = function (id) { return document.getElementById(id); };
 var MO = window.MutaConformidadeMotor, ED = window.MutaEditor, FT = window.MutaFontes, br = window.MutaProntuarioBridge, esc = window.MutaComparador.esc;
 var caixa = $('conf-app'), PREF = 'muta-pje:conformidade';
-var K = { ativa: true, fmt: true, grupo: '', r: null, dados: null, erroDados: '', em: 0, hash: 0 };
+var K = { acao: '', ativa: true, fmt: true, grupo: '', r: null, dados: null, erroDados: '', em: 0, hash: 0 };
 function aberta() { var p = $('panel-min'), w = $('min-conf'); return p && !p.hidden && !(w && w.hidden); }
 /* rodapé: aberto ou recolhido (lembrado neste navegador) */
 var ROD = 'muta-pje:conf-rodape';
@@ -101,6 +106,64 @@ function comandoRevisao(host,opcoes){
   b.disabled=true;msg.textContent='Gravando…';Promise.resolve(G.gravarPendente()).then(function(){var a=FT.conformidadeFicha();if(!a||a.cnj!==ctx.cnj||ss.estado().usuario!==u.usuario||JSON.stringify(a)!==JSON.stringify(ctx))throw Error('Contexto alterado após gravação. Confira novamente.');return G.api('/api/pendencias?revisao=1',{method:'POST',body:JSON.stringify({cnj:ctx.cnj,assignee:select.value,apontamentos:codigos})});}).then(function(r){if(!r||!r.ok||!r.task)throw Error('Servidor não confirmou a diligência.');if(ss.estado().usuario!==u.usuario)return;msg.textContent=r.existente?'Já existe revisão em aberto com '+(r.task.assignee||'responsável a conferir')+'.':'Diligência criada e atribuída a '+r.task.assignee+'.';document.dispatchEvent(new CustomEvent('muta:revisao-operacional'));},function(e){msg.textContent=e.message;}).finally(function(){b.disabled=false;});
  };
 }
+/* ---------- 0.83.13 · ações da faixa: Encaminhar revisão, Indicar dúvida, Solicitação ---------- */
+var ICO = {
+  rev: '<svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h12"/><path d="M12 6l6 6-6 6"/><path d="M20 5v14"/></svg>',
+  duv: '<svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .9-1 1.6V14"/><path d="M12 17.5h.01"/></svg>',
+  sol: '<svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 21V4"/><path d="M5 4h11l-2 4 2 4H5"/></svg>'
+};
+var ACAO_ROT = { rev: 'Encaminhar revisão', duv: 'Indicar dúvida', sol: 'Solicitação (retirada de pauta ou adiamento)' };
+function faixaAcoes() {
+  var w = $('min-conf'), sm = w && w.querySelector(':scope>summary'); if (!sm || sm.querySelector('.cf-acoes')) return;
+  var g = document.createElement('span'); g.className = 'cf-acoes'; g.setAttribute('role', 'group'); g.setAttribute('aria-label', 'Encaminhar, indicar dúvida ou solicitação');
+  g.innerHTML = ['rev', 'duv', 'sol'].map(function (k) { return '<button type="button" class="cf-ac" data-cf-acao="' + k + '" title="' + ACAO_ROT[k] + '" aria-label="' + ACAO_ROT[k] + '" aria-pressed="false">' + ICO[k] + '</button>'; }).join('');
+  var ch = sm.querySelector('.hero-conf-chevron'); if (ch) sm.insertBefore(g, ch); else sm.append(g);
+  g.addEventListener('click', function (e) {
+    var b = e.target.closest && e.target.closest('[data-cf-acao]'); e.preventDefault(); e.stopPropagation(); if (!b) return;
+    K.acao = K.acao === b.dataset.cfAcao ? '' : b.dataset.cfAcao;
+    g.querySelectorAll('[data-cf-acao]').forEach(function (x) { x.setAttribute('aria-pressed', String(x.dataset.cfAcao === K.acao)); });
+    if (K.acao) rodape(true);
+    render();
+    var c = caixa && caixa.querySelector('.cf-acao-card'); if (c) { c.scrollIntoView({ block: 'nearest' }); var i = c.querySelector('textarea,select,input'); if (i) i.focus(); }
+  });
+}
+function ctxProc() {
+  var Gb = window.MutaGabinete, op = Gb && Gb.op && Gb.op() || {}, cf = FT && FT.conformidadeFicha && FT.conformidadeFicha();
+  var gc = Gb && (typeof Gb.cnj === 'function' ? Gb.cnj() : Gb.cnj);
+  return { cnj: (cf && cf.cnj) || gc || '', prod: op.producao || {}, sessao: String((op.pauta || {})['Sessão original'] || '').slice(0, 10) };
+}
+function acaoCard(itens) {
+  if (!K.acao || !caixa) return;
+  var ss = window.MutaSessao, u = ss && ss.estado && ss.estado(), c = ctxProc();
+  var card = document.createElement('section'); card.className = 'cf-acao-card card';
+  var fechar = '<button type="button" class="lnk cf-acao-x" data-cf-fechar>fechar</button>';
+  if (!u || u.estado !== 'on' || (window.MUTA_WEB && window.MUTA_WEB.leitura)) { card.innerHTML = '<p class="muted">Entre no Ex Officio para encaminhar.</p>' + fechar; caixa.prepend(card); return; }
+  if (!c.cnj) { card.innerHTML = '<p class="muted">Abra um processo para ' + (K.acao === 'rev' ? 'encaminhar a revisão' : K.acao === 'duv' ? 'indicar a dúvida' : 'registrar a solicitação') + '.</p>' + fechar; caixa.prepend(card); return; }
+  if (K.acao === 'rev') {
+    card.innerHTML = '<div class="cf-acao-h"><b>' + ICO.rev + ' Encaminhar revisão</b>' + fechar + '</div>';
+    caixa.prepend(card); comandoRevisao(card, itens);
+    var d = card.querySelector('.hero-revisao-command'); if (d) d.open = true; else card.insertAdjacentHTML('beforeend', '<p class="muted">Sem o que encaminhar: confira a ficha do processo.</p>');
+    return;
+  }
+  var duv = K.acao === 'duv', nomes = [['CM', 'Desembargador'], [c.prod.CORRETOR, 'correção'], [c.prod.SERVIDOR, 'minuta']].filter(function (x) { return x[0] && x[0] !== u.usuario; });
+  card.innerHTML = '<div class="cf-acao-h"><b>' + (duv ? ICO.duv + ' Indicar dúvida' : ICO.sol + ' Solicitação') + '</b>' + fechar + '</div>' +
+    '<form class="cf-acao-f"><p class="muted">' + esc(c.cnj) + (c.sessao ? ' · sessão de ' + esc(c.sessao.split('-').reverse().join('/')) : '') + '</p>' +
+    (duv ? '<label>Para<select name="para">' + nomes.map(function (x) { return '<option value="' + esc(x[0]) + '">' + esc(x[0] === 'CM' ? 'Desembargador' : x[0] + ' (' + x[1] + ')') + '</option>'; }).join('') + '<option value="">equipe (sem responsável)</option></select></label>'
+      : '<label>Pedido<select name="tipo"><option value="retirada">Retirada de pauta</option><option value="adiamento">Adiamento</option></select></label><label>Razão (curta)<input name="razao" maxlength="90" required placeholder="ex.: aguardar parecer do MPF"></label>') +
+    '<label>' + (duv ? 'Dúvida' : 'Justificativa') + '<textarea name="tx" rows="3" maxlength="1800" required placeholder="' + (duv ? 'Descreva a dúvida de forma objetiva' : 'Justifique o pedido; ele vai à apreciação do relator') + '"></textarea></label>' +
+    '<div class="cf-acao-b"><button type="submit" class="btn solid sm">' + (duv ? 'Registrar dúvida' : 'Registrar pedido') + '</button><small role="status"></small></div></form>';
+  caixa.prepend(card);
+  card.querySelector('form').addEventListener('submit', function (e) {
+    e.preventDefault(); var f = e.target, tx = String(f.tx.value || '').trim(), msg = f.querySelector('[role=status]'), bt = f.querySelector('[type=submit]');
+    var rz = duv ? '' : String(f.razao.value || '').trim(); if (!tx || (!duv && !rz)) return;
+    var tit = (duv ? 'Dúvida · ' : f.tipo.value === 'retirada' ? 'Pedido de retirada · ' : 'Pedido de adiamento · ') + c.cnj + (rz ? ' · ' + rz : '');
+    bt.disabled = true; msg.textContent = 'Gravando…';
+    ss.api('/api/pendencias', { method: 'POST', body: JSON.stringify({ title: tit.slice(0, 200), razao: rz, description: tx, assignee: duv ? f.para.value : '', urgency: duv ? 'Média' : 'Alta', numero: c.cnj, sessao: duv ? '' : c.sessao, stage: 'todo' }) })
+      .then(function () { K.acao = ''; K.msg = duv ? 'Dúvida registrada' + (f.para.value ? ' para ' + (f.para.value === 'CM' ? 'o Desembargador' : f.para.value) : '') + '; está nas Diligências.' : 'Pedido registrado; vai à apreciação do relator.'; faixaSync(); render(); },
+        function (er) { bt.disabled = false; msg.textContent = 'Não gravou: ' + (er.message || er); });
+  });
+}
+function faixaSync() { var w = $('min-conf'); if (w) w.querySelectorAll('[data-cf-acao]').forEach(function (x) { x.setAttribute('aria-pressed', String(x.dataset.cfAcao === K.acao)); }); }
 function render() {
   if (!caixa || !aberta()) return;
   var E = ED.estado(), r = K.r, y = $('panel-conf').scrollTop;
@@ -110,7 +173,7 @@ function render() {
     (E.erro ? '<p class="status err">' + esc(E.erro) + '</p>' : '') +
     (K.msg ? '<p class="status" role="status">' + esc(K.msg) + '</p>' : '') +
     (E.texto ? '<p class="muted cf-fonte">Texto: ' + esc(E.fonte) + (K.em ? ' · analisado às ' + new Date(K.em).toLocaleTimeString('pt-BR', { hour: '2-digit', minute: '2-digit', second: '2-digit' }) : '') + '</p>' : '') + '</div>';
-  if (!r) { caixa.innerHTML = topo + '<div class="empty"><h3>Nada analisado</h3>Abra a minuta no editor do PJe: a análise começa sozinha.</div>'; return; }
+  if (!r) { caixa.innerHTML = topo + '<div class="empty"><h3>Nada analisado</h3>Abra a minuta no editor do PJe: a análise começa sozinha.</div>'; acaoCard([]); return; }
   var resumo = '<div class="cf-res card"><div class="cf-nota" data-n="' + (r.nota >= 85 ? 'ok' : r.nota >= 60 ? 'med' : 'mau') + '"><b>' + r.nota + '</b><small>de 100</small></div>' +
     '<div><p><b>' + esc(PECA[r.peca] || r.peca) + '</b>' + (r.resultado ? ' · resultado: ' + esc(MO.RES_TXT[r.resultado]) : '') + '</p>' +
     '<p class="cf-cont"><span data-sev="alta">' + r.resumo.alta + ' grave' + (r.resumo.alta === 1 ? '' : 's') + '</span><span data-sev="media">' + r.resumo.media + ' a revisar</span>' + (r.resumo.baixa ? '<span data-sev="baixa">' + r.resumo.baixa + ' sugest' + (r.resumo.baixa === 1 ? 'ão' : 'ões') + '</span>' : '') + '</p>' +
@@ -121,7 +184,7 @@ function render() {
   if (window.MutaJanela) window.MutaJanela.atualizar('conformidade', 'Conformidade da minuta', semBotoes);
   K.cheia = semBotoes;
   caixa.innerHTML = topo + corpoCf;
-  if (document.body.classList.contains('hero-redesign-v53')) comandoRevisao(caixa, r.itens);
+  acaoCard(r.itens);
   $('panel-conf').scrollTop = y;
 }
 function relatorioTexto() {
@@ -141,6 +204,7 @@ function measure(){if(nav){var r=nav.getBoundingClientRect();document.documentEl
 if(nav&&typeof ResizeObserver!=='undefined')new ResizeObserver(measure).observe(nav);measure();window.addEventListener('resize',measure);
 })();
 caixa.addEventListener('click', function (e) {
+  if (e.target.closest && e.target.closest('[data-cf-fechar]')) { K.acao = ''; faixaSync(); render(); return; }
   var b = e.target.closest('button'); if (!b) return;
   if (b.dataset.k === 'agora') { ED.ler().then(analisar, function () { render(); }); return; }
   if (b.dataset.k === 'copiar') { (navigator.clipboard ? navigator.clipboard.writeText(relatorioTexto()) : Promise.reject()).then(function () { b.textContent = 'Copiado'; setTimeout(function () { b.textContent = 'Copiar o relatório'; }, 1400); }, function () {}); return; }
@@ -169,6 +233,7 @@ document.addEventListener('muta:fund-vinculos',function(){if(ED.estado().texto)a
 document.addEventListener('muta:ficha-conformidade',function(){if(ED.estado().texto)analisar();});
 document.addEventListener('muta:autos', function () { if (ED.estado().texto) analisar(); }); /* 0.40: autos lidos → IDʼs conferidos */
 (function () { var t = $('mc-t'); if (t) t.addEventListener('click', function () { var w = $('min-conf'); rodape(!(w && w.dataset.aberto === '1')); render(); }); rodape(); })();
+faixaAcoes();
 window.MutaConformidade = { comandoRevisao:comandoRevisao,
   abrir: function () { if (!K.dados && !K.erroDados) carregarDados(); render(); var E = ED.estado(); if (!E.texto && !E.lendo) ED.ler().then(analisar, function () { render(); }); },
   ativa: function () { return true; }

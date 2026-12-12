@@ -146,3 +146,14 @@ test('Monitoramento: abas Chegadas e Pautas; estado de cada voto app × PJe', ()
   assert.match(r, /ses\(\)\.api\('\/api\/pauta\?data=' \+ encodeURIComponent\(d\), \{ method: 'POST'/);
   assert.match(r, /liberado no app e sem voto no PJe/);
 });
+
+/* 0.83.13 · Produção: Conformidade nas duas subabas e as ações em ícone na faixa do título */
+test('Produção: Conformidade em Revisão e Gerador; Encaminhar revisão, Indicar dúvida e Solicitação em ícones', () => {
+  const c = ler('extensao/conformidade.js'), css = ler('extensao/hero-design.css');
+  assert.doesNotMatch(css, /#panel-min\.cor-ger #min-conf\{display:none/);
+  assert.match(c, /function faixaAcoes\(\)/); ['rev', 'duv', 'sol'].forEach(k => assert.match(c, new RegExp("'" + k + "'")));
+  assert.match(c, /Encaminhar revisão/); assert.match(c, /Indicar dúvida/); assert.match(c, /Solicitação \(retirada de pauta ou adiamento\)/);
+  assert.match(c, /'Dúvida · ' : f\.tipo\.value === 'retirada' \? 'Pedido de retirada · ' : 'Pedido de adiamento · '/, 'mesmo padrão do Ex Officio');
+  assert.match(c, /ss\.api\('\/api\/pendencias', \{ method: 'POST'/);
+  assert.doesNotMatch(c, /comandoRevisao\(caixa, r\.itens\)/, 'o Encaminhar revisão saiu do pé do painel e abre pelo ícone');
+});
