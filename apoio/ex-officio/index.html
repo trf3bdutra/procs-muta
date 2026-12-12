@@ -1315,6 +1315,9 @@ html[data-theme=dark] #p-pen,html[data-theme=dark] #dlg-pen,html[data-theme=dark
 #p-pen .pen-f input[type=search]{border-left:0;flex:1 1 220px}
 #p-pen .pen-f .ck{display:inline-flex;align-items:center;gap:7px;min-height:32px;padding:0 14px;border-left:1px solid var(--el);font:400 10px var(--emono);letter-spacing:.1em;text-transform:uppercase;color:var(--em);white-space:nowrap}
 #p-pen .drw-h h2{flex:none}
+#p-pen .pen-modo{display:inline-flex;border:1px solid var(--el);flex:none}#p-pen .pen-modo button{border:0;background:transparent;color:var(--em);font:400 9.5px var(--emono);letter-spacing:.12em;text-transform:uppercase;padding:0 11px;min-height:28px;cursor:pointer}
+#p-pen .pen-modo button+button{border-left:1px solid var(--el)}#p-pen .pen-modo button[aria-pressed=true]{background:var(--ew);color:var(--eo2);box-shadow:inset 0 -2px 0 var(--eo)}
+#p-pen[data-modo=resumo] #pen-ow,#p-pen[data-modo=resumo] .pen-f .ck{display:none}
 #p-pen .pen-s{flex:1 1 auto;gap:0;margin:0 0 0 6px;padding:0;border:0;display:flex;flex-wrap:nowrap;min-width:0;overflow:hidden}
 #p-pen .pen-s span{flex:0 1 auto;white-space:nowrap;padding:0 0 0 14px;margin-left:14px;border-left:1px solid var(--el);font:400 9.5px var(--emono);letter-spacing:.12em;text-transform:uppercase;color:var(--em);display:flex;flex-direction:row-reverse;align-items:baseline;gap:7px}
 #p-pen .pen-s span:first-child{margin-left:0}
@@ -2482,7 +2485,7 @@ html[data-theme=dark] #urg.urg-col .pc.ux{background:#132835!important;border-co
 </div>
 
 <div id="app" hidden>
-  <header class="nx"><div class="nx1"><a class="br nx-home" href="#inicio" data-home title="Página inicial do Ex Officio" aria-label="Página inicial do Ex Officio"><i class="star" aria-hidden="true"></i></a><button class="nx-nav" id="nx-nav" type="button" aria-expanded="false" aria-controls="nx-tabs" title="Seções (Esc fecha)"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg><span id="nx-nav-t">Pautas</span></button><div class="nx-bc"><span class="nx-ey">Gab.18810</span><div class="nx-cad"><a class="nx-on nx-home" href="#inicio" data-home title="Página inicial do Ex Officio">Ex Officio<em>.</em></a><span class="nx-sl" aria-hidden="true">/</span><span class="eq-grp"><a class="eq-cmp" href="/compendio/" title="Abrir o Compendium (referenciais do gabinete)">Compendium</a></span></div></div><nav class="tabs" id="nx-tabs" aria-label="Seções"><a href="#inicio" data-vw="pauta" title="Controle de pauta · abre o Mural; as pautas ficam nas subabas"><i class="nx-n">01</i>Controle<i class="bdg nx-bdg" id="c-mono" hidden title="Monocráticas em andamento (minutadas, ainda não assinadas)"></i></a><a href="#controles" data-vw="ctrl"><i class="nx-n">02</i>Monitoramento</a><a href="#triagem" data-vw="triagem" id="nx-tri" hidden><i class="nx-n">03</i>Triagem</a><a href="#caput" data-vw="caput" id="nx-cap" hidden title="Caput · só do gestor"><i class="nx-n">04</i>Caput</a><span id="salvo"></span></nav><span class="sp"></span><div class="nx-ut"><div id="tri-pill" class="tri-pill" role="toolbar" aria-label="Ferramentas da triagem" hidden></div><div id="cap-pill" class="tri-pill" role="toolbar" aria-label="Ferramentas do Caput" hidden></div><button class="hb hbx nx-tx" id="b-not" title="Notificações" aria-label="Notificações"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg><span>Notificações</span><i class="bdg" id="c-not" hidden></i></button><div class="nx-mn" id="nx-mn"><button class="hb hbx nx-tx" id="b-pen" title="Diligências" aria-label="Diligências"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M8 2v4M16 2v4M3 10h18M8 15l2 2 4-4"/></svg><span>Diligências</span><i class="bdg" id="c-pen" hidden></i></button><button class="hb ic" id="b-atu" title="Atualizar tudo (pauta, avisos, diligências e calendário)" aria-label="Atualizar"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 11a8 8 0 1 0-2.34 5.66"/><path d="M20 4v7h-7"/></svg></button><button class="hb ic" id="tema" title="Tema claro ou escuro" aria-label="Tema claro ou escuro"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg></button><span class="chip-u"><b id="u-ini"></b><span id="u-nome"></span></span><button class="hb ic" id="u-prod" type="button" title="Baixar o meu histórico de atividades (.xlsx)" aria-label="Baixar o meu histórico de atividades"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5"/><path d="M4 16v3a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-3"/></svg></button><button class="hb ic" id="sair" title="Sair" aria-label="Sair"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4H6a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h3"/><path d="M14 8l4 4-4 4M18 12H9"/></svg></button></div><button class="hb ic" id="nx-mais" type="button" title="Mais opções" aria-label="Mais opções" aria-expanded="false" aria-controls="nx-mn"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button></div></div></header>
+  <header class="nx"><div class="nx1"><a class="br nx-home" href="#inicio" data-home title="Página inicial do Ex Officio" aria-label="Página inicial do Ex Officio"><i class="star" aria-hidden="true"></i></a><button class="nx-nav" id="nx-nav" type="button" aria-expanded="false" aria-controls="nx-tabs" title="Seções (Esc fecha)"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg><span id="nx-nav-t">Pautas</span></button><div class="nx-bc"><span class="nx-ey">Gab.18810</span><div class="nx-cad"><a class="nx-on nx-home" href="#inicio" data-home title="Página inicial do Ex Officio">Ex Officio<em>.</em></a><span class="nx-sl" aria-hidden="true">/</span><span class="eq-grp"><a class="eq-cmp" href="/compendio/" title="Abrir o Compendium (referenciais do gabinete)">Compendium</a></span></div></div><nav class="tabs" id="nx-tabs" aria-label="Seções"><a href="#inicio" data-vw="pauta" title="Controle de pauta · abre o Mural; as pautas ficam nas subabas"><i class="nx-n">01</i>Controle de pauta</a><a href="#mono" data-vw="mono" title="Controle de decisões · monocráticas, decisões de urgência e despachos"><i class="nx-n">02</i>Controle de decisões<i class="bdg nx-bdg" id="c-mono" hidden title="Monocráticas em andamento (minutadas, ainda não assinadas)"></i></a><a href="#controles" data-vw="ctrl"><i class="nx-n">03</i>Monitoramento</a><a href="#triagem" data-vw="triagem" id="nx-tri" hidden><i class="nx-n">04</i>Triagem</a><a href="#caput" data-vw="caput" id="nx-cap" hidden title="Caput · só do gestor"><i class="nx-n">05</i>Caput</a><span id="salvo"></span></nav><span class="sp"></span><div class="nx-ut"><div id="tri-pill" class="tri-pill" role="toolbar" aria-label="Ferramentas da triagem" hidden></div><div id="cap-pill" class="tri-pill" role="toolbar" aria-label="Ferramentas do Caput" hidden></div><button class="hb hbx nx-tx" id="b-not" title="Notificações" aria-label="Notificações"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg><span>Notificações</span><i class="bdg" id="c-not" hidden></i></button><div class="nx-mn" id="nx-mn"><button class="hb hbx nx-tx" id="b-pen" title="Diligências" aria-label="Diligências"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M8 2v4M16 2v4M3 10h18M8 15l2 2 4-4"/></svg><span>Diligências</span><i class="bdg" id="c-pen" hidden></i></button><button class="hb ic" id="b-atu" title="Atualizar tudo (pauta, avisos, diligências e calendário)" aria-label="Atualizar"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 11a8 8 0 1 0-2.34 5.66"/><path d="M20 4v7h-7"/></svg></button><button class="hb ic" id="tema" title="Tema claro ou escuro" aria-label="Tema claro ou escuro"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg></button><span class="chip-u"><b id="u-ini"></b><span id="u-nome"></span></span><button class="hb ic" id="u-prod" type="button" title="Baixar o meu histórico de atividades (.xlsx)" aria-label="Baixar o meu histórico de atividades"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5"/><path d="M4 16v3a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-3"/></svg></button><button class="hb ic" id="sair" title="Sair" aria-label="Sair"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4H6a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h3"/><path d="M14 8l4 4-4 4M18 12H9"/></svg></button></div><button class="hb ic" id="nx-mais" type="button" title="Mais opções" aria-label="Mais opções" aria-expanded="false" aria-controls="nx-mn"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button></div></div></header>
   <div class="nx-sub" id="nx-sub" hidden><i class="nx-sub-car" id="nx-sub-car" aria-hidden="true"></i><div class="nx-sub-in" id="nx-sub-in"><nav class="sub-ex tri-sub" id="tri-sub" aria-label="Triagem"><button type="button" data-tri="selecao">Seleção prévia</button><button type="button" data-tri="mono">Fila monocrática</button></nav><nav class="sub-ex cap-sub" id="cap-sub" aria-label="Caput"><button type="button" data-cap="acervo">Acervo</button><button type="button" data-cap="pautamento">Pautas</button><button type="button" data-cap="coordenacao">Coordenação</button><button type="button" data-cap="comunicacao">Comunicação</button></nav></div></div>
   <main id="v-inicio" class="home-v2">
     <div id="mu-host" aria-label="Mural do servidor"></div>
@@ -2914,7 +2917,7 @@ function atualiza(){if(!ON)return;
   var sesTx=dSes.length?(dSes.length>1?'nas sessões de '+jn(dSes.map(dm)):'na sessão de '+dm(dSes[0])):(/sessões/.test(carga)?'nas sessões abertas':'na sessão aberta');
   var hk=sr.querySelector('#hchips [data-k="atr"]'),atr=hk?(hk.textContent.match(/\d+/)||[''])[0]:'';
   /* cabeçalho no padrão das páginas: rótulo do menu, título com o nome em itálico dourado; à direita, o dia e a carga */
-  fh.innerHTML='<div class="fx-id"><p class="fx-ey">01 / Controle · Mural</p><h1 class="fx-h1">Meu trabalho, <em>'+esc(nome)+'.</em></h1></div><p class="fx-sub"><span class="fx-date">'+esc(dia)+'</span>'+(tot?'<span class="fx-load"><b>'+tot+'</b> '+(tot==='1'?'processo':'processos')+' sob a sua responsabilidade '+esc(sesTx)+'.</span>':'')+(atr?'<button type="button" class="fx-hk" data-fx-hk="atr" title="Mostrar só os de prazo vencido">'+atr+' com prazo vencido</button>':'')+'</p>';
+  fh.innerHTML='<div class="fx-id"><p class="fx-ey">01 / Controle de pauta · Mural</p><h1 class="fx-h1">Meu trabalho, <em>'+esc(nome)+'.</em></h1></div><p class="fx-sub"><span class="fx-date">'+esc(dia)+'</span>'+(tot?'<span class="fx-load"><b>'+tot+'</b> '+(tot==='1'?'processo':'processos')+' sob a sua responsabilidade '+esc(sesTx)+'.</span>':'')+(atr?'<button type="button" class="fx-hk" data-fx-hk="atr" title="Mostrar só os de prazo vencido">'+atr+' com prazo vencido</button>':'')+'</p>';
   /* faixa: Meta do dia (um segmento por minuta da meta) | Comunicados */
   var F=sr.querySelectorAll('#focus>div'),mt=(T('.rg b',F[0]||sr).match(/(\d+)\s*\/\s*(\d+)/))||[0,0,0],feitas=+mt[1],md=+mt[2],fl=Math.max(0,md-feitas);
   var pct=md?Math.min(100,Math.round(100*feitas/md)):0;
@@ -3534,13 +3537,13 @@ return {montar:montar,atrasadas:atrasadas};
   <main id="v-pauta" class="pt2" hidden>
     <nav class="sub-ex ses-tabs" id="ses-tabs" aria-label="Controle de Pautas"></nav><nav class="sub-ex mon-sub" id="mon-sub" aria-label="Monitoramento"><button type="button" data-vw="urgencias">Urgências <i class="bdg" id="c-urg2" hidden></i></button><button type="button" data-vw="metas">Metas do CNJ</button><button type="button" data-vw="sobr">Sobrestados e suspensos</button></nav>
     <section class="trb" id="trb" aria-labelledby="trb-t"><div class="trb-in">
-      <div class="trb-h"><div><div class="trb-eyr"><small class="trb-ey">01 / Controle · Sessão de julgamento</small><span class="trb-tag" id="ses-tag"></span></div><h1 id="trb-t">Controle <em class="trb-em">de pauta.</em></h1><p class="trb-d" id="trb-d"></p></div>
+      <div class="trb-h"><div><div class="trb-eyr"><small class="trb-ey">01 / Controle de pauta · Sessão de julgamento</small><span class="trb-tag" id="ses-tag"></span></div><h1 id="trb-t">Controle <em class="trb-em">de pauta.</em></h1><p class="trb-d" id="trb-d"></p></div>
         </div>
       <div class="pp-sec pp-vazio" id="pp-and" data-m="pauta" aria-hidden="true"></div><ol class="trb-mk" id="trb-mk" aria-label="Marcos da sessão"></ol>
       <div class="trb-p" id="trb-p"></div></div>
       <div class="trb-fil" aria-hidden="true"><i></i><i></i></div></section>
     <section class="trb trm" id="trm" aria-labelledby="trm-t"><div class="trb-in">
-      <div class="trb-h"><div><small class="trb-ey trm-ey">01 / Controle · Decisões monocráticas</small><div class="m932-tt"><h1 id="trm-t">Controle <em class="trm-em">de decisões.</em></h1><button type="button" class="m932-q" id="m932-q" aria-expanded="false" aria-controls="m932" aria-label="Hipóteses de decisão monocrática: lei, precedentes e linha do gabinete" title="Hipóteses de decisão monocrática">?</button></div><p class="trb-d">Do registro à assinatura.</p></div>
+      <div class="trb-h"><div><small class="trb-ey trm-ey">02 / Controle de decisões</small><div class="m932-tt"><h1 id="trm-t">Controle <em class="trm-em">de decisões.</em></h1><button type="button" class="m932-q" id="m932-q" aria-expanded="false" aria-controls="m932" aria-label="Hipóteses de decisão monocrática: lei, precedentes e linha do gabinete" title="Hipóteses de decisão monocrática">?</button></div><p class="trb-d">Do registro à assinatura.</p></div>
         <div class="trb-c trm-c"><div class="trm-sel"><small class="trm-st" id="trm-st"></small><span class="seg" id="trm-per"><button data-v="tudo" aria-pressed="false">Todo o período</button><button data-v="mes" aria-pressed="true">Mês</button><button data-v="sem" aria-pressed="false">Semana</button></span><button class="b ic2" id="trm-ant" aria-label="Período anterior" title="Período anterior">‹</button><span class="trb-sl trm-lb" id="trm-lb"></span><button class="b ic2" id="trm-prox" aria-label="Próximo período" title="Próximo período">›</button><button class="b" id="trm-hoje" title="Voltar ao período atual: o mês ou a semana de hoje">Hoje</button><button class="b trm-reg" id="trm-reg" aria-expanded="false" aria-label="Registrar monocrática" title="Registrar monocrática">+ Registrar</button></div><div class="trm-k" id="trm-k" role="group" aria-label="Estatísticas das monocráticas: semana, mês e total" title="Contagem pela data de cada etapa"></div></div></div></div>
       <div class="trb-fil" aria-hidden="true"><i></i><i></i></div></section>
     <div class="trm-urq" id="trm-urq"></div><nav class="pp-sub" id="pp-sub" aria-label="Seções da página"><p class="ctl-nk">Nesta página</p><button type="button" data-pp="pp-and" data-m="pauta"><i>01</i><span>Andamento da sessão</span><small id="pp-and-n"></small></button><button type="button" data-pp="pp-num" data-m="pauta"><i>02</i><span>Números da sessão</span><small id="pp-num-n"></small></button><button type="button" data-pp="pp-lst" data-m="pauta"><i>03</i><span>Processos da pauta</span><small id="pp-lst-n"></small></button><div class="pp-ses"><div class="pp-ses-h"><small class="pp-ses-k">Sessão</small><span class="pp-ses-nav"><button class="b ic2" id="ses-ant" aria-label="Sessão anterior" title="Sessão anterior">‹</button><button class="b ic2" id="ses-prox" aria-label="Próxima sessão" title="Próxima sessão">›</button></span></div><p class="pp-ses-d"><b id="ses-dia">—</b><i id="ses-sem"></i></p><small id="ses-sub"></small><label class="trb-sl" for="ses"><span class="vh">Trocar de sessão</span><select id="ses" aria-label="Sessão"></select></label><span class="seg" id="ver" hidden><button data-v="itens" aria-pressed="true">Pauta</button><button data-v="previa" aria-pressed="false">Pré-pauta</button></span></div><div class="pp-num-rail"><div class="pp-sec pp-vazio" id="pp-num" data-m="pauta" aria-hidden="true"></div><p class="pp-num-k">Números da sessão</p><div class="pt-top trb-rd"><div class="pt-k" id="pt-k"></div></div></div><p class="ctl-nota">Clique numa seção para ir até ela.</p></nav>
@@ -3618,7 +3621,7 @@ return {montar:montar,atrasadas:atrasadas};
     <p class="mut" id="ped-fech-status" role="status"></p>
   </details>
   <div id="l-not"></div></aside>
-<aside class="drw wide" id="p-pen" hidden><div class="drw-h"><h2>Diligências</h2><div class="pen-s" id="pen-s"></div><button class="b pri" id="pen-novo">+ Nova diligência</button><button class="b" data-fecha>×</button></div>
+<aside class="drw wide" id="p-pen" hidden><div class="drw-h"><h2>Diligências</h2><div class="pen-s" id="pen-s"></div><div class="pen-modo" id="pen-modo" role="group" aria-label="Vista das diligências"><button type="button" data-pen-modo="resumo" title="Só as suas, as urgentes e as recentes">Resumo</button><button type="button" data-pen-modo="completo" title="Todas as diligências, com filtros">Completo</button></div><button class="b pri" id="pen-novo">+ Nova diligência</button><button class="b" data-fecha>×</button></div>
   <div class="pen-f"><input type="search" id="pen-q" placeholder="Buscar…"><select id="pen-ow"></select><select id="pen-ur"><option value="">Todas as prioridades</option><option>Urgente</option><option>Alta</option><option>Média</option><option>Baixa</option></select><label class="ck"><input type="checkbox" id="pen-meu" checked> Só as minhas</label></div>
   <div class="board" id="board"></div></aside>
 <dialog id="dlg-pen"><form id="f-pen" method="dialog"><h2 id="dlg-pen-t">Nova diligência</h2><p class="pen-or" id="pen-or" hidden></p>
@@ -3709,7 +3712,7 @@ function iniciar(nome,gestor){
 /* 0.82 · o balão das subabas surge ao passar o cursor (ou o foco do teclado) no item do menu e some ao sair dele e do balão;
    em tela de toque (sem cursor), segue aberto sob o item ativo */
 var NXS={ativa:'',tm:0,toque:false};try{NXS.toque=window.matchMedia('(hover: none)').matches;}catch(e){}
-function nxSubAlvo(v){return (v==='pauta'||v==='inicio'||v==='mono')?'ses-tabs':v==='ctrl'?'mon-sub':v==='triagem'?'tri-sub':v==='caput'?'cap-sub':'';}
+function nxSubAlvo(v){return (v==='pauta'||v==='inicio')?'ses-tabs':v==='ctrl'?'mon-sub':v==='triagem'?'tri-sub':v==='caput'?'cap-sub':'';}
 function nxSubPos(a){var b=$('#nx-sub'),c=$('#nx-sub-car'),hd=document.querySelector('#app header.nx');if(!a||!b||!c||!hd)return;
   var fixo=/sticky|fixed/.test(getComputedStyle(hd).position),r=a.getBoundingClientRect(),hb=hd.getBoundingClientRect().bottom;b.style.position=fixo?'fixed':'absolute';
   b.style.top=Math.round(hb+(fixo?0:window.scrollY)-1)+'px';b.style.left=Math.round(Math.max(8,r.left)+(fixo?0:window.scrollX))+'px';
@@ -3743,16 +3746,15 @@ window.addEventListener('message',function(e){if(e.origin!==location.origin||!e.
   if(m==='triagem'){if(!$('#v-cap').hidden)vista('triagem');return;}capSubMarca(m);if(!$('#v-cap').hidden){try{history.replaceState(null,'',capHash(m));}catch(x){}}});
 function capHash(m){return '#caput'+(m&&m!=='chefia'&&CAPT[m]?':'+m:'');}
 var CAPT={chefia:'Caput',acervo:'Acervo',pautamento:'Pautas',coordenacao:'Coordenação',comunicacao:'Comunicação'};
-function capSubMarca(m){m=CAPT[m]?m:'chefia';Array.prototype.forEach.call(document.querySelectorAll('#cap-sub [data-cap]'),function(b){b.setAttribute('aria-current',String(b.getAttribute('data-cap')===m));});var ey=$('#cap-ey');if(ey)ey.textContent='04 / Caput · '+CAPT[m];}
+function capSubMarca(m){m=CAPT[m]?m:'chefia';Array.prototype.forEach.call(document.querySelectorAll('#cap-sub [data-cap]'),function(b){b.setAttribute('aria-current',String(b.getAttribute('data-cap')===m));});var ey=$('#cap-ey');if(ey)ey.textContent='05 / Caput · '+CAPT[m];}
 function triSubMarca(m){Array.prototype.forEach.call(document.querySelectorAll('#tri-sub [data-tri]'),function(b){b.setAttribute('aria-current',String(b.getAttribute('data-tri')===(m||'triagem')));});}
 /* subabas de 01 Controle: as pautas ativas — sessão de hoje em diante já publicada ou em formação (com itens ou seleção prévia); as datas vazias do calendário ficam de fora (ao gestor, também
    as ainda não publicadas à equipe, S.calF); a que não tem listagem publicada leva ao Pautamento do Caput (gestor) */
 function sesTabs(){var n=$('#ses-tabs');if(!n)return;var h=hoje(),vis={},A=[];
   (S.cal||[]).concat(S.calF||[]).forEach(function(x){if(x.date>=h&&(x.processos||x.previa)&&!vis[x.date]){vis[x.date]=1;A.push(x);}});A.sort(function(a,b){return String(a.date).localeCompare(String(b.date));});
   var lista=function(x){return (S.calP||[]).some(function(c){return c.date===x.date;});};
-  /* 1ª subaba: Monocráticas (a página Mono), separada das pautas por um rótulo de grupo */
-  var mono='<button type="button" data-vw="mono" class="sub-ex-mono" aria-current="'+(S.fonte==='mono')+'">Controle de decisões <i class="bdg" id="c-mono2"'+(S.monoN?'':' hidden')+'>'+(S.monoN||'')+'</i></button><b class="sub-ex-g sub-ex-sep">Controle de Pautas</b>';
-  n.innerHTML=mono+(A.length?A.map(function(x){var ok=lista(x),sub=ok?(x.processos?x.processos+' itens':x.previa?x.previa+' na seleção prévia':'sem pauta'):(x.publicada===false?(x.processos?x.processos+' itens · ':x.previa?x.previa+' na seleção prévia · ':'')+'não publicada':'sem pauta');
+  /* 12/12/2026: o Controle de decisões é item próprio do menu (02); as subabas do Controle de pauta são só as pautas */
+  n.innerHTML=(A.length?A.map(function(x){var ok=lista(x),sub=ok?(x.processos?x.processos+' itens':x.previa?x.previa+' na seleção prévia':'sem pauta'):(x.publicada===false?(x.processos?x.processos+' itens · ':x.previa?x.previa+' na seleção prévia · ':'')+'não publicada':'sem pauta');
     return '<a href="#controle:'+esc(x.date)+'" data-ses="'+esc(x.date)+'"'+(ok?'':' data-ses-sem="1"')+' aria-current="'+(S.fonte==='pauta'&&!$('#v-pauta').hidden&&x.date===S.ses)+'">'+esc(br(x.date))+(x.hora?' · '+esc(x.hora):'')+'<small>'+esc(sub)+'</small></a>';}).join(''):'<span class="sub-ex-v">Nenhuma pauta ativa. As realizadas ficam no seletor.</span>');}
 /* endereço próprio de cada pauta: #controle:AAAA-MM-DD (01 Controle, o Controle de pauta; #pauta e #pauta:AAAA-MM-DD, os endereços antigos, seguem abrindo) */
 function sesUrl(){if(S.fonte==='pauta'&&S.ses&&!$('#v-pauta').hidden){try{history.replaceState(null,'','#controle:'+S.ses);}catch(e){}}}
@@ -3795,7 +3797,7 @@ function aplicarMono(d){var T=d.itens||[];/* 0.81: Monocráticas = registro do e
 function aplicarPauta(d){S.doc=d;var tem=(d.previa||[]).length&&(d.itens||[]).length;$('#ver').hidden=!tem;if(!tem)S.lista=(d.itens||[]).length?'itens':'previa';marcaSeg('#ver',S.lista);}
 function carregar(silencioso){
   var nReq=S.req=(S.req||0)+1,fReq=S.fonte,sReq=S.ses;
-  if(S.fonte==='ctrl'){$('#pt-ey').textContent='02 / Monitoramento';$('#pt-t').innerHTML='Monitoramento <em>especial.</em>';$('#pt-st').textContent='';ctlPagina(($('#v-pauta').getAttribute('data-ctl')||''));
+  if(S.fonte==='ctrl'){$('#pt-ey').textContent='03 / Monitoramento';$('#pt-t').innerHTML='Monitoramento <em>especial.</em>';$('#pt-st').textContent='';ctlPagina(($('#v-pauta').getAttribute('data-ctl')||''));
     return Promise.all([carregarMetas(silencioso),carregarSobr(silencioso),carregarSens(silencioso),carregarUrgT(silencioso)]).then(ctlConta,ctlConta);}
   if(S.fonte==='sobr'){$('#pt-ey').textContent='Monitoramento / Sobrestados e suspensos';$('#pt-t').textContent='Sobrestados';$('#pt-st').textContent='';return carregarSobr(silencioso);}
   if(S.fonte==='metas'){$('#pt-ey').textContent='Monitoramento / Metas do CNJ';$('#pt-t').textContent='Metas';$('#pt-st').textContent='';return carregarMetas(silencioso);}
@@ -3805,7 +3807,7 @@ function carregar(silencioso){
       .catch(function(e){atualizando(false);if(cm&&e.status!==401){toast('Lista guardada: não consegui atualizar ('+(e.message||e.erro||'erro')+').');return;}falhaLimpa(e,'mono');});}
   if(!S.ses){var mq=(S.cal||[]).filter(function(s){return s.pauta===false&&s.date>=hoje();});
     /* sem pauta publicada: limpa o que a página anterior (Monocráticas) deixou no cabeçalho, nos números e no contador */
-    $('#pt-ey').textContent='01 / Controle · Sessão de julgamento';$('#pt-t').textContent='Controle de pauta';$('#pt-st').textContent='';$('#pt-k').innerHTML='';$('#mk').innerHTML='';$('#pt-n').textContent='';$('#ses-tag').textContent='';$('#ses-sub').textContent='';var vpp=$('#v-pauta');vpp.classList.remove('mono');var hdz=vpp.querySelector('.pt-hd');if(hdz)hdz.hidden=true;var mnz=$('#mono-n');if(mnz)mnz.hidden=true;
+    $('#pt-ey').textContent='01 / Controle de pauta · Sessão de julgamento';$('#pt-t').textContent='Controle de pauta';$('#pt-st').textContent='';$('#pt-k').innerHTML='';$('#mk').innerHTML='';$('#pt-n').textContent='';$('#ses-tag').textContent='';$('#ses-sub').textContent='';var vpp=$('#v-pauta');vpp.classList.remove('mono');var hdz=vpp.querySelector('.pt-hd');if(hdz)hdz.hidden=true;var mnz=$('#mono-n');if(mnz)mnz.hidden=true;
     $('#lst').innerHTML='<div class="empty">Nenhuma pauta publicada para a equipe ainda. O responsável publica cada pauta na página Pautas (/pautas).'+(mq.length?'<br>Marcos já publicados: '+mq.map(function(s){return 'sessão de '+esc(br(s.date));}).join(', ')+' (veja o calendário na página inicial).':'')+'</div>';return;}
   var ck='p_'+S.ses,cp=cacheLer(ck);if(cp&&!silencioso){aplicarPauta(JSON.parse(cp._t));render();atualizando(true);}else if(!silencioso)$('#lst').innerHTML='<div class="empty">Lendo a pauta…</div>';
   return api('/api/pauta?data='+S.ses).then(function(d){if(!vigente(nReq,fReq,sReq))return;var mud=cacheGravar(ck,d);atualizando(false);if((cp&&!mud&&!silencioso)||(silencioso&&!mud&&S.doc)||(S.doc&&editandoLista()))return;aplicarPauta(d);render();pedContar();})
@@ -4003,13 +4005,24 @@ function alertas(it){var c=it.ctl||{},A=[];if(c.tempest==='Intempestivo')A.push(
   if(c.prelim==='Preliminar de ofício')A.push('Preliminar de ofício a enfrentar');
   ((c.cartao||{}).pendencias||[]).forEach(function(p){if(p&&p.desc&&!p.ok)A.push(p.desc);});return A;}
 function fmtCnj(s){return esc(s||'');}
-/* etiquetas temáticas da pauta: dentro do mesmo tema somam (OU); entre temas restringem (E) */
-var TGS=[['Recurso',[['ed','ED','Embargos de declaração',function(i){return tipoJ(i)==='Embargos de Declaração';}],['ag','AgInt','Agravos internos',function(i){return tipoJ(i)==='Agravo Interno';}],
-    ['rn','RemNec','Remessas necessárias',function(i){return tipoJ(i)==='Remessa Necessária'||/remessa/.test(nq(i.classe));}],['jr','JR','Juízos de retratação',function(i){return tipoJ(i)==='Juízo de Retratação';}]]],
-  ['Prioridade',[['mt','Metas','Processos de meta',function(i){return !!metaDe(i);}],['so','Sustentação','Pedidos de sustentação oral (presencial ou por videoconferência)',function(i){var v=(i.ctl||{}).sopref||'';return !!v&&soTipo(v)!=='prf';}],
+/* etiquetas temáticas da pauta: dentro do mesmo tema somam (OU); entre temas restringem (E).
+   12/12/2026 (pedido do gestor): Classe e Julgamento com as mesmas siglas da etiqueta dupla do prontuário (classe | tipo de julgamento) e os recortes do Monitoramento
+   (urgência atual, caso sensível, meta, sobrestado; it.mon vem de /api/pauta › monIdx); a Classe só lista as siglas presentes na pauta */
+function clEtq(it){var c=it.classe||'',s=String(pm2Cl(c)).split(/\s+-\s+/)[0];return s===c?clSig(c):s;}
+function tjEtq(it){var t=tipoJ(it);return t==='Embargos de Declaração'?'ED':t==='Agravo Interno'?'AgInt':t==='Juízo de Retratação'?'JR':'1º julg';}
+function monDe(it){return it.mon||{};}
+var TGS_FIXO=[['Julgamento',[['j1','1º julg','Primeiro julgamento (apelação, agravo de instrumento, remessa necessária)',function(i){return tjEtq(i)==='1º julg';}],['ed','ED','Embargos de declaração',function(i){return tjEtq(i)==='ED';}],
+    ['ag','AgInt','Agravos internos',function(i){return tjEtq(i)==='AgInt';}],['jr','JR','Juízos de retratação',function(i){return tjEtq(i)==='JR';}]]],
+  ['Monitoramento',[['ur','Urgência','Urgência atual, não apreciada (como no Monitoramento › Urgências)',function(i){return !!monDe(i).urg;}],['se','Sensível','Casos sensíveis (como no Monitoramento)',function(i){return !!monDe(i).sens;}],
+    ['mt','Meta','Processos de meta do CNJ (como no Monitoramento › Metas)',function(i){return !!metaDe(i)||!!monDe(i).meta;}],['sb','Sobrestado','Sobrestados e suspensos (como no Monitoramento › Sobrestados)',function(i){return !!monDe(i).sobr;}]]],
+  ['Prioridade',[['so','Sustentação','Pedidos de sustentação oral (presencial ou por videoconferência)',function(i){var v=(i.ctl||{}).sopref||'';return !!v&&soTipo(v)!=='prf';}],
     ['pf','Preferência','Pedidos de preferência',function(i){var v=(i.ctl||{}).sopref||'';return !!v&&soTipo(v)==='prf';}]]],
   ['Atenção',[['pd','Pendências','Processos com pendências ou alertas',function(i){return alertas(i).length>0;}],['ic','Intercorrências','Processos com intercorrência em aberto (inclusive chamado ao TI e retidos)',function(i){return icAberta(i);}],['rt','Retidos','Adiados ou retirados de pauta (resultado da sessão ou intercorrência)',function(i){return !!retidoDe(i);}]]]];
-function tgOk(it){var T=S.tg||{};return TGS.every(function(g){var on=g[1].filter(function(x){return T[x[0]];});return !on.length||on.some(function(x){return x[3](it);});});}
+var TGS_C={L:null,G:null};
+function tgsDe(L){if(TGS_C.L===L&&TGS_C.G)return TGS_C.G;var n={};L.forEach(function(i){var k=clEtq(i);if(k)n[k]=(n[k]||0)+1;});
+  var cl=Object.keys(n).sort(function(a,b){return n[b]-n[a]||a.localeCompare(b);}).map(function(k){return ['c:'+k,k,'Classe: '+k,function(i){return clEtq(i)===k;}];});
+  TGS_C.L=L;TGS_C.G=(cl.length?[['Classe',cl]]:[]).concat(TGS_FIXO);return TGS_C.G;}
+function tgOk(it){var T=S.tg||{};return tgsDe(lista()).every(function(g){var on=g[1].filter(function(x){return T[x[0]];});return !on.length||on.some(function(x){return x[3](it);});});}
 var ETF={min:'dataMinuta',cor:'dataCorrecao',lib:'dataLiberacao'};
 function filtrar(){var L=lista(),q=nq(S.q),e=nq(U.eu),MS=S.fonte==='mono'&&!!$('#v-pauta')._ed,PA=S.fonte!=='mono';
   return L.filter(function(it){
@@ -4075,7 +4088,7 @@ function edPauta(on,L){var tl=$('#ed-tl'),tg=$('#ed-tags'),st=$('#ed-strip');if(
     st.appendChild(sp);X.forEach(function(e){if(e){e.classList.add('ed-exp');st.appendChild(e);}});
     var T=S.tg||{},nada=!(S.q||S.fResp||S.fEt||S.escopo==='meus'||Object.keys(T).length);
     tg.innerHTML='<div class="ed-tgp" role="group" aria-label="Pauta"><small>Pauta</small><div class="ed-tgb"><button type="button" data-tg="*" aria-pressed="'+nada+'" title="Mostrar todos os processos da pauta (limpa os filtros)">Todos <small>'+L.length+'</small></button>'+
-      '<button type="button" class="ed-xl" data-xall title="Baixar em Excel todos os processos da pauta, com assunto, classe, etapa e demais colunas" aria-label="Baixar em Excel todos os processos da pauta"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5"/><path d="M4 16v3a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-3"/></svg></button></div></div>'+TGS.map(function(g){return '<div class="ed-tgp" role="group" aria-label="'+esc(g[0])+'"><small>'+esc(g[0])+'</small><div class="ed-tgb">'+g[1].map(function(x){var n=L.filter(x[3]).length;
+      '<button type="button" class="ed-xl" data-xall title="Baixar em Excel todos os processos da pauta, com assunto, classe, etapa e demais colunas" aria-label="Baixar em Excel todos os processos da pauta"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5"/><path d="M4 16v3a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-3"/></svg></button></div></div>'+tgsDe(L).map(function(g){return '<div class="ed-tgp" role="group" aria-label="'+esc(g[0])+'"><small>'+esc(g[0])+'</small><div class="ed-tgb">'+g[1].map(function(x){var n=L.filter(x[3]).length;
       return '<button type="button" data-tg="'+x[0]+'" aria-pressed="'+!!T[x[0]]+'" title="'+esc(x[2])+'" aria-label="'+esc(x[2]+' · '+n)+'" class="'+(['so','pf','pd','ic'].indexOf(x[0])>=0?'ed-icon-tag ':'')+(n||T[x[0]]?'':'z')+'">'+edEtiqueta(x)+' <small>'+n+'</small></button>';}).join('')+'</div></div>';}).join('');}
   else{X.forEach(function(e){if(e&&e.parentNode===st){e.classList.remove('ed-exp');var ref=$('#exp-mes');if(e.id==='exp-copia')tl.appendChild(e);else tl.insertBefore(e,ref&&ref.parentNode===tl?ref:null);}});
     var s2=st.querySelector('.ed-sep2');if(s2)s2.remove();}}
@@ -5835,7 +5848,7 @@ function vista(v, documentosProntos){if(v==='controles'||v==='monitoramento')v='
   if(v==='cmt'){try{history.replaceState(null,'',/\/cmt\/?$/.test(location.pathname)?location.pathname+location.search:'#cmt');}catch(e){}nxRotulo('cmt');var h2=document.querySelector('#app header.nx');if(h2)h2.classList.add('navcmt');cmtAbrir();Array.prototype.forEach.call(document.querySelectorAll('.tabs [data-vw]'),function(a){if(a.getAttribute('data-vw')==='cmt')a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');});return;}
   var f=v==='inicio'?S.fonte:v;if(v!=='inicio'&&f!==S.fonte){if(nPend()){salvarTudo();toast('Alterações salvas ao trocar de página.');}S.fonte=f;S.doc=null;S.aberto={};S.sel={};
     var vp=$('#v-pauta');vp.classList.toggle('mono',f==='mono');vp.classList.toggle('pt2',f==='pauta'||f==='mono');CTRLT.forEach(function(c){vp.classList.toggle(c,f==='ctrl');});vp.classList.toggle('ctl',f==='ctrl');if(f!=='pauta'&&f!=='mono')edLayout(false);if(U.eu&&!documentosProntos)carregar();}
-  Array.prototype.forEach.call(document.querySelectorAll('.tabs [data-vw]'),function(a){if(a.getAttribute('data-vw')===((v==='mono'||v==='inicio')?'pauta':v))a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');});
+  Array.prototype.forEach.call(document.querySelectorAll('.tabs [data-vw]'),function(a){if(a.getAttribute('data-vw')===(v==='inicio'?'pauta':v))a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');});
   Array.prototype.forEach.call(document.querySelectorAll('#mon-sub [data-vw]'),function(a){a.setAttribute('aria-current',String(a.getAttribute('data-vw')===(v==='ctrl'?alvo:v)));});
   ctlPagina(v==='ctrl'?alvo:'');
   try{sesTabs();}catch(e){}
@@ -5845,9 +5858,9 @@ function vista(v, documentosProntos){if(v==='controles'||v==='monitoramento')v='
   try{history.replaceState(null,'',v==='inicio'?location.pathname+location.search:'#'+(v==='ctrl'?(rola||alvo||'urgencias'):v==='pauta'?(S.ses?'controle:'+S.ses:'controle'):v));}catch(e){}if(v==='inicio'&&(!P.dados||!P.dados.entregas||Date.now()-(P.atualizado||0)>30000))painel();
   if(rola)setTimeout(function(){var h=$('#ctl-'+rola);if(h)h.scrollIntoView({behavior:'smooth',block:'start'});},S.fonte==='ctrl'?60:400);else if(alvo&&!CTL_PROPRIA[alvo])setTimeout(function(){var h=$('#ctl-'+alvo);if(h)h.scrollIntoView({behavior:'smooth',block:'start'});},S.fonte==='ctrl'?60:400);else if(alvo)window.scrollTo(0,0);}
 /* 0.82 · Urgências e Metas do CNJ são páginas próprias, subabas do Monitoramento (#urgencias, #metas); o Monitoramento especial fica com Sobrestados e Casos sensíveis */
-var CTL_PROPRIA={urgencias:['02 / Monitoramento · Urgências','Urgências <em>e casos sensíveis.</em>'],metas:['02 / Monitoramento · Metas do CNJ','Metas <em>do CNJ.</em>'],sobr:['02 / Monitoramento · Sobrestados','Sobrestados <em>e suspensos.</em>']};
+var CTL_PROPRIA={urgencias:['03 / Monitoramento · Urgências','Urgências <em>e casos sensíveis.</em>'],metas:['03 / Monitoramento · Metas do CNJ','Metas <em>do CNJ.</em>'],sobr:['03 / Monitoramento · Sobrestados','Sobrestados <em>e suspensos.</em>']};
 function ctlPagina(a){var vp=$('#v-pauta');if(!vp)return;var p=CTL_PROPRIA[a]?a:'geral';vp.setAttribute('data-ctl',p);if(S.fonte!=='ctrl')return;var t=CTL_PROPRIA[a];
-  $('#pt-ey').textContent=t?t[0]:'02 / Monitoramento';$('#pt-t').innerHTML=t?t[1]:'Monitoramento <em>especial.</em>';var ld=document.querySelector('.ctl-lead');if(ld)ld.textContent=t?'Cada linha lê e grava a ficha do processo, a mesma do Caput.':'Sobrestados e casos sensíveis numa só página. Urgências e Metas do CNJ têm página própria, nas subabas do Monitoramento. Cada linha lê e grava a ficha do processo, a mesma do Caput.';}
+  $('#pt-ey').textContent=t?t[0]:'03 / Monitoramento';$('#pt-t').innerHTML=t?t[1]:'Monitoramento <em>especial.</em>';var ld=document.querySelector('.ctl-lead');if(ld)ld.textContent=t?'Cada linha lê e grava a ficha do processo, a mesma do Caput.':'Sobrestados e casos sensíveis numa só página. Urgências e Metas do CNJ têm página própria, nas subabas do Monitoramento. Cada linha lê e grava a ficha do processo, a mesma do Caput.';}
 function ctlMarca(a){Array.prototype.forEach.call(document.querySelectorAll('#ctl-sub [data-sub]'),function(b){b.setAttribute('aria-current',String(b.getAttribute('data-sub')===a));});}
 /* ===== 0.81 · Monitoramento › 04 Urgências: a antiga fila das Monocráticas, como tabela (lê /api/pauta?mono=1; edição pela ficha ▤) ===== */
 var UT={dados:null,f:'',q:''};
@@ -5886,7 +5899,7 @@ function ppMarca(id){Array.prototype.forEach.call(document.querySelectorAll('#pp
 (function(){var pend=0;window.addEventListener('scroll',function(){if(pend)return;pend=requestAnimationFrame(function(){pend=0;var vp=$('#v-pauta');if(!vp||vp.hidden||!vp.classList.contains('pt2'))return;var m=vp.classList.contains('mono')?'mono':'pauta',at='';
   Array.prototype.forEach.call(document.querySelectorAll('#v-pauta .pp-sec[data-m="'+m+'"]'),function(h){if(h.getBoundingClientRect().top<160)at=h.id;});
   if(!at){var f=document.querySelector('#v-pauta .pp-sec[data-m="'+m+'"]');at=f?f.id:'';}ppMarca(at);});},{passive:true});})();
-/* 01 Controle abre o Mural; as pautas ficam nas subabas */
+/* 01 Controle de pauta abre o Mural (as pautas ficam nas subabas); 02 Controle de decisões abre a página Mono (12/12/2026: os dois controles separados no menu, a pedido do gestor) */
 document.querySelector('.tabs').addEventListener('click',function(e){var a=e.target.closest('[data-vw]');if(!a)return;e.preventDefault();var v=a.getAttribute('data-vw');vista(v==='pauta'?'inicio':v);});
 /* a página inicial (Mural) não tem aba: abre pela marca e pelo nome "Ex Officio." no canto esquerdo */
 document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('[data-home]');if(!a)return;e.preventDefault();if(document.body.classList.contains('cmt-pg')&&/\/cmt\/?$/.test(location.pathname)){location.href='/#inicio';return;}vista('inicio');window.scrollTo(0,0);});
@@ -6623,7 +6636,12 @@ $('#f-av').addEventListener('submit',function(e){e.preventDefault();var f=e.targ
 document.addEventListener('click',function(e){var b=e.target.closest('[data-av-del]');if(!b||!U.gestor)return;e.preventDefault();e.stopPropagation();if(!confirm('Excluir este aviso? Ele sai do painel inicial e das notificações de todos.'))return;
   api('/api/notificacoes?gestao=1&id='+encodeURIComponent(b.dataset.avDel),{method:'DELETE'}).then(function(){toast('Aviso excluído: saiu do painel inicial e das notificações.');notificacoes();avCarregar();}).catch(function(x){toast(x.message);});},true);
 /* ================= diligências: quadro A fazer · Em andamento · Em revisão · Concluída ================= */
-var PN={t:[],equipe:[],ed:null};
+var PN={t:[],equipe:[],ed:null,modo:'resumo'};try{PN.modo=localStorage.getItem('eq-pen-modo')==='completo'?'completo':'resumo';}catch(x){}
+/* 12/12/2026 (pedido do gestor): no cabeçalho, as Diligências abrem no Resumo — as do usuário (dele ou criadas por ele), as urgentes e as recentes (criadas, mexidas
+   ou concluídas nos últimos 3 dias); "Completo" mostra o quadro inteiro, com os filtros */
+var PEN_REC=3;
+function penRecente(t){var lim=new Date(Date.now()-PEN_REC*864e5-4*3600e3).toISOString().slice(0,10);return [t.criadoEm,t.atualizadoEm,t.concluidaEm].some(function(d){return d&&String(d).slice(0,10)>=lim;});}
+function penResumo(t,eu){if(t.stage==='done')return penRecente(t)&&(nq(t.assignee)===eu||nq(t.creator)===eu||t.urgency==='Urgente');return nq(t.assignee)===eu||nq(t.creator)===eu||t.urgency==='Urgente'||penRecente(t);}
 var ETAPAS=[['todo','A fazer'],['doing','Em andamento'],['review','Em revisão'],['done','Concluída']],URK={Urgente:0,Alta:1,'Média':2,Baixa:3};
 function pendencias(sync){var r=sync?api('/api/pendencias?sync=1',{method:'POST',body:'{}'}):api('/api/pendencias');
   return r.then(function(j){PN.t=j.tasks||[];PN.equipe=j.equipe||[];if(j.travas)PN.travas=j.travas;quadro();})
@@ -6635,8 +6653,9 @@ function quadro(){
   var eu=nq(U.eu),abertas=PN.t.filter(function(t){return t.stage!=='done';}),minhas=eu?abertas.filter(function(t){return nq(t.assignee)===eu;}):[];
   var b=$('#c-pen');b.hidden=!minhas.length;b.textContent=minhas.length;
   var ow=$('#pen-ow'),v=ow.value;ow.innerHTML='<option value="">Todos os responsáveis</option>'+PN.equipe.map(function(n){return '<option'+(n===v?' selected':'')+'>'+esc(n)+'</option>';}).join('');
-  var q=nq($('#pen-q').value),ur=$('#pen-ur').value,so=$('#pen-meu').checked;
-  var F=PN.t.filter(function(t){return (!so||nq(t.assignee)===eu||nq(t.creator)===eu)&&(!ow.value||t.assignee===ow.value)&&(!ur||t.urgency===ur)&&(!q||nq([t.title,t.description,t.numero,t.assignee].join(' ')).indexOf(q)>=0);})
+  var q=nq($('#pen-q').value),ur=$('#pen-ur').value,RES=PN.modo!=='completo',so=!RES&&$('#pen-meu').checked;
+  var pp=$('#p-pen');if(pp)pp.setAttribute('data-modo',RES?'resumo':'completo');Array.prototype.forEach.call(document.querySelectorAll('#pen-modo [data-pen-modo]'),function(b){b.setAttribute('aria-pressed',String(b.getAttribute('data-pen-modo')===PN.modo));});
+  var F=PN.t.filter(function(t){return (!RES||penResumo(t,eu))&&(!so||nq(t.assignee)===eu||nq(t.creator)===eu)&&(!ow.value||t.assignee===ow.value)&&(!ur||t.urgency===ur)&&(!q||nq([t.title,t.description,t.numero,t.assignee].join(' ')).indexOf(q)>=0);})
     .sort(function(a,c){return (URK[a.urgency]-URK[c.urgency])||String(a.dueDate||'9999').localeCompare(String(c.dueDate||'9999'));});
   var h=hoje();
   $('#pen-s').innerHTML='<span><b>'+abertas.length+'</b> em aberto</span><span><b>'+minhas.length+'</b> suas</span><span><b>'+abertas.filter(function(t){return /Urgente|Alta/.test(t.urgency);}).length+'</b> prioritárias</span><span><b>'+abertas.filter(function(t){return !t.assignee;}).length+'</b> sem responsável</span>';
@@ -6650,6 +6669,7 @@ function quadro(){
         '<label class="tk-mv"><span class="vh">Mover para</span><select data-mv="'+esc(t.id)+'" aria-label="Mover para">'+ETAPAS.map(function(x){return '<option value="'+x[0]+'"'+(x[0]===st[0]?' selected':'')+'>'+x[1]+'</option>';}).join('')+'</select></label>'+'</article>';}).join('')+'</section>';}).join('');
 }
 ['#pen-q','#pen-ur','#pen-ow','#pen-meu'].forEach(function(id){$(id).addEventListener(id==='#pen-q'?'input':'change',quadro);});
+$('#pen-modo').addEventListener('click',function(e){var b=e.target.closest('[data-pen-modo]');if(!b)return;PN.modo=b.getAttribute('data-pen-modo');try{localStorage.setItem('eq-pen-modo',PN.modo);}catch(x){}quadro();});
 $('#b-pen').onclick=function(){if(abrePainel('#p-pen'))pendencias(true);};
 function salvarTk(dados){return api('/api/pendencias',{method:dados.id?'PUT':'POST',body:JSON.stringify(dados)}).then(function(){return pendencias();});}
 var arr=null;
@@ -12945,6 +12965,8 @@ html[data-theme=dark] #v-pauta.ed #lst .pc.edr.mrw.ee3,html[data-theme=dark] #v-
  #v-pauta.ed .ed-tgb button small{font-size:clamp(8px,.9cqw,10px)!important;margin-left:2px}
  #v-pauta.ed .ed-tgp>small{font-size:clamp(8px,.85cqw,9.5px)!important;letter-spacing:.1em}
 }
+/* 12/12/2026: com Classe, Julgamento e Monitoramento a faixa de etiquetas quebra em linhas (antes, uma linha só) */
+#v-pauta.ed .ed-tags{flex-wrap:wrap!important;row-gap:8px!important}
 /* buscador rápido logo abaixo do cartão da sessão: sempre à vista, sem rolar (antes ficava no pé da coluna, abaixo da dobra) */
 @media (min-width:981px){
  #v-pauta.pt2 .pp-sub{min-height:0}
@@ -14381,187 +14403,31 @@ html[data-theme=dark] #m932,html[data-theme=dark] .m932-q{--ep:#10222e;--ep2:#13
 #m932 h2 em{font-family:var(--eser);font-weight:400;font-style:italic;color:var(--eo)}
 #m932 .m9-ld{margin:0;color:var(--em);font-size:11.5px}
 #m932 .m9-x{flex:none;width:28px;height:28px;border:1px solid var(--el);border-radius:6px;background:var(--ew);color:var(--ei);font-size:16px;line-height:1;cursor:pointer}
-#m932 .m9-nav{display:flex;flex-wrap:wrap;gap:4px 14px;padding:9px 20px;border-bottom:1px solid var(--el);background:var(--ep2)}
-#m932 .m9-nav button{border:0;background:none;padding:2px 0;color:var(--ei);font:600 10px/1.4 var(--emono);letter-spacing:.06em;text-transform:uppercase;cursor:pointer}
-#m932 .m9-nav button i{font-style:normal;color:var(--eo2);margin-right:4px}
-#m932 .m9-nav button:hover{color:var(--eg)}
 #m932 .m9-bd{flex:1;overflow-y:auto;overscroll-behavior:contain;padding:4px 20px 24px;scrollbar-width:thin}
-#m932 section{padding:16px 0 6px;border-top:1px solid var(--el)}
-#m932 section:first-child{border-top:0}
-#m932 h3{margin:0 0 8px;font:600 9.5px/1.4 var(--emono);letter-spacing:.12em;text-transform:uppercase;color:var(--eo2)}
-#m932 h3 i{font-style:normal;color:var(--em);margin-right:6px}
-#m932 p{margin:0 0 8px}
-#m932 ul{margin:0 0 8px;padding-left:16px}
-#m932 li{margin:0 0 4px}
-#m932 b{font-weight:650}
-#m932 .m9-lei{border-left:2px solid var(--eg);padding:6px 0 6px 10px;margin:0 0 10px;font-family:var(--eser);font-size:12.5px}
-#m932 .m9-pad{position:relative;border:1px solid var(--el);background:var(--ew);border-radius:6px;padding:10px 12px 10px;margin:0 0 10px;font-family:var(--eser);font-size:12px}
-#m932 .m9-pad p:last-of-type{margin-bottom:0}
-#m932 .m9-cp{border:1px solid var(--el);background:var(--ew);color:var(--eg);border-radius:4px;font:600 9.5px/1 var(--emono);letter-spacing:.06em;text-transform:uppercase;padding:5px 8px;cursor:pointer}
-#m932 .m9-cp:hover{border-color:var(--eg)}
-#m932 .m9-pad .m9-cp{position:absolute;top:8px;right:8px}
-#m932 .m9-pad>p:first-child{padding-right:62px}
-#m932 details{border:1px solid var(--el);border-radius:6px;background:var(--ew);margin:0 0 8px}
-#m932 details[open]{border-color:var(--eo)}
-#m932 summary{list-style:none;cursor:pointer;padding:9px 12px;display:flex;gap:10px;align-items:baseline}
-#m932 summary::-webkit-details-marker{display:none}
-#m932 summary .m9-k{flex:none;min-width:58px;font:700 10px/1.4 var(--emono);letter-spacing:.04em;color:var(--eo2)}
-#m932 summary .m9-t{flex:1;font-weight:600}
-#m932 summary .m9-n{flex:none;font:400 10px/1.4 var(--emono);color:var(--em)}
-#m932 summary::after{content:"+";font:600 12px/1 var(--emono);color:var(--em)}
-#m932 details[open] summary::after{content:"−"}
-#m932 .m9-dc{padding:0 12px 10px;border-top:1px dashed var(--el)}
-#m932 .m9-dc>p:first-child,#m932 .m9-dc>.m9-lei:first-child{margin-top:10px}
-#m932 .m9-rt{display:block;margin:10px 0 4px;font:600 9.5px/1.4 var(--emono);letter-spacing:.1em;text-transform:uppercase;color:var(--em)}
-#m932 .m9-ex{list-style:none;padding:0}
-#m932 .m9-ex li{padding:5px 0;border-top:1px solid var(--el)}
-#m932 .m9-ex li:first-child{border-top:0}
-#m932 .m9-ex small{display:block;color:var(--em);font-size:11px}
-#m932 .m9-pj{font:500 11px/1.4 var(--emono);color:var(--eg);text-decoration:none;white-space:nowrap}
-#m932 .m9-pj:hover{text-decoration:underline}
-#m932 .m9-ds{display:flex;gap:8px;align-items:flex-start;font-family:var(--eser);font-size:12px;background:var(--ep);border:1px solid var(--el);border-radius:4px;padding:7px 9px;margin:4px 0 8px}
-#m932 .m9-ds span{flex:1}
-#m932 .m9-av{border-left:2px solid var(--eo);background:var(--eos);padding:6px 10px;margin:0 0 8px;font-size:12px}
-#m932 .m9-nt{color:var(--em);font-size:11px}
-#m932 .m9-num{display:grid;grid-template-columns:repeat(3,1fr);border-top:2px solid var(--ei);margin:4px 0 10px}
-#m932 .m9-num div{padding:8px 10px 6px;border-left:1px solid var(--el)}
-#m932 .m9-num div:first-child{border-left:0;padding-left:0}
-#m932 .m9-num b{display:block;font:400 20px/1.1 var(--eser);color:var(--eg)}
-#m932 .m9-num small{font:600 9px/1.3 var(--emono);letter-spacing:.06em;text-transform:uppercase;color:var(--em)}
-#m932 .m9-ft{padding:10px 20px;border-top:1px solid var(--el);color:var(--em);font-size:10.5px;background:var(--ep2)}
 @media (prefers-reduced-motion:no-preference){#m932:not([hidden]){animation:m932in .16s ease-out}@keyframes m932in{from{transform:translateX(-14px);opacity:.4}to{transform:none;opacity:1}}}
+#m932 .m9-g{flex:1;min-height:0;display:flex;flex-direction:column}
+#m932 .m9-g .m9-bd{flex:1;overflow-y:auto;overscroll-behavior:contain;padding:4px 20px 24px;scrollbar-width:thin}
 </style>
 <div id="m932-fd" hidden></div>
 <aside id="m932" role="dialog" aria-modal="true" aria-labelledby="m932-h" hidden>
   <div class="m9-hd"><div><small class="m9-ey">Art. 932 do CPC · Linha do gabinete</small><h2 id="m932-h">Hipóteses <em>de monocrática.</em></h2><p class="m9-ld">Quando o relator decide sozinho, com que fundamento e como o gabinete escreve. Base: CPC, súmulas do STJ e as monocráticas do Des. Muta na Turma Regional de MS.</p></div><button type="button" class="m9-x" data-m9-x aria-label="Fechar">×</button></div>
-  <nav class="m9-nav" aria-label="Seções do guia"><button type="button" data-m9-ir="m9-s1"><i>01</i>A regra</button><button type="button" data-m9-ir="m9-s2"><i>02</i>Hipóteses</button><button type="button" data-m9-ir="m9-s3"><i>03</i>Linha do gabinete</button><button type="button" data-m9-ir="m9-s4"><i>04</i>Na Turma</button><button type="button" data-m9-ir="m9-s5"><i>05</i>Quando levar à sessão</button></nav>
-  <div class="m9-bd">
-
-  <section id="m9-s1"><h3><i>01</i>A regra</h3>
-    <div class="m9-num"><div><b>832</b><small>monocráticas em 2026</small></div><div><b>354</b><small>dispositivo só com "artigo 932"</small></div><div><b>218</b><small>com o inciso III ou IV</small></div></div>
-    <p>O art. 932 do CPC lista o que o relator decide sozinho. Fora dessas hipóteses, o recurso vai à sessão.</p>
-    <p>O agravo interno (art. 1.021) leva a decisão ao colegiado. Por isso a Turma afasta a alegação de ofensa à colegialidade (item 04).</p>
-    <p>O gabinete abre o "DECIDO" com o parágrafo-padrão abaixo e fecha com "A hipótese comporta julgamento sob tais parâmetros."</p>
-    <div class="m9-pad" id="m9-padrao"><p>Nos termos do artigo 932 do CPC, incumbe ao relator, por decisão monocrática: não conhecer de recurso inadmissível, prejudicado ou não impugnado em específico quanto aos fundamentos da decisão recorrida (inciso III); negar provimento a recurso contrário a súmulas de Tribunais Superiores ou da própria Corte (inciso IV, a), a julgados repetitivos de Cortes Superiores (inciso IV, b) e a entendimento firmado em incidente de resolução de demandas repetitivas ou de assunção de competência (inciso IV, c); e, facultadas contrarrazões, dar provimento ao recurso se a decisão recorrida contrariar súmula de Tribunais Superiores ou da própria Corte (inciso V, a), julgado repetitivo de Cortes Superiores (inciso V, b), e entendimento firmado em incidente de resolução de demandas repetitivas ou de assunção de competência (inciso V, c).</p><p>Segundo a Corte Superior, a legislação processual também permite “ao relator decidir monocraticamente o recurso, quando amparado em jurisprudência dominante ou Súmula de Tribunal Superior, consoante exegese do art. 932, IV e V, do CPC/2015. Eventual mácula na deliberação unipessoal fica superada, em razão da apreciação da matéria pelo órgão colegiado na seara do agravo interno” (AgInt nos EDcl no CC 139.267, Rel. Min. MARCO BUZZI, DJe 18/11/2016; AINTARESP 1.524.177, Rel. Min. MARCO BELLIZZE, DJE 12/12/2019; AIRESP 1.807.225, Rel. Min. LUIS FELIPE SALOMÃO, DJE 26/11/2019; AIRESP 1.702.970, Rel. Min. PAULO SANSEVERINO, DJE 30/08/2019; AIRESP 1.365.096, Rel. Min. RAUL ARAÚJO, DJE 01/07/2019; e AIRESP 1.794.297, Rel. Min. OG FERNANDES, DJE 12/06/2019).</p><p>A hipótese comporta julgamento sob tais parâmetros.</p><button type="button" class="m9-cp" data-m9-cp="m9-padrao">Copiar</button></div>
-    <p class="m9-nt">Parágrafo usado em 529 das 832 monocráticas de 2026 (ex.: AI 5016789-56.2026.4.03.0000, 24/06/2026).</p>
-  </section>
-
-  <section id="m9-s2"><h3><i>02</i>Hipóteses · as pílulas do cartão</h3>
-    <details><summary><span class="m9-k">III</span><span class="m9-t">Inadmissível, prejudicado ou sem impugnação específica</span><span class="m9-n">111 citam o III</span></summary><div class="m9-dc">
-      <div class="m9-lei">Art. 932, III: não conhecer de recurso inadmissível, prejudicado ou que não tenha impugnado especificamente os fundamentos da decisão recorrida.</div>
-      <span class="m9-rt">Casos do gabinete</span>
-      <ul class="m9-ex">
-        <li><b>Perda do objeto do AI por sentença</b> (124 decisões). A sentença substitui a decisão provisória agravada.<br><a class="m9-pj" target="_blank" rel="noopener" href="https://pje2g.trf3.jus.br/pje/ConsultaPublica/listView.seam?numProcesso=50226294720264030000">AI 5022629-47.2026.4.03.0000</a> <small>12/11/2026</small></li>
-        <li><b>Deserção</b> (81). Só depois da intimação para comprovar o preparo; Pix sem o comprovante do Tesouro não basta (Res. PRES 138/2017, art. 2º, § 2º, III).<br><a class="m9-pj" target="_blank" rel="noopener" href="https://pje2g.trf3.jus.br/pje/ConsultaPublica/listView.seam?numProcesso=50028595220224036000">ApCiv 5002859-52.2022.4.03.6000</a> <small>12/11/2026</small></li>
-        <li><b>Dialeticidade · razões dissociadas</b> (15). Arts. 1.010, II e III, e 932, III.<br><a class="m9-pj" target="_blank" rel="noopener" href="https://pje2g.trf3.jus.br/pje/ConsultaPublica/listView.seam?numProcesso=50035280320254036000">ApCiv 5003528-03.2025.4.03.6000</a> <small>19/11/2026</small></li>
-        <li><b>AI interposto perante o 1º grau</b> (art. 1.016).<br><a class="m9-pj" target="_blank" rel="noopener" href="https://pje2g.trf3.jus.br/pje/ConsultaPublica/listView.seam?numProcesso=50002613620244036007">ApCiv 5000261-36.2024.4.03.6007</a> <small>12/11/2026</small></li>
-      </ul>
-      <span class="m9-rt">Dispositivo</span>
-      <div class="m9-ds"><span id="m9-d3">Ante o exposto, com esteio no artigo 932, III, do CPC, julgo prejudicado o agravo de instrumento.</span><button type="button" class="m9-cp" data-m9-cp="m9-d3">Copiar</button></div>
-      <div class="m9-av">Antes de inadmitir por vício sanável, intimar para sanar em 5 dias (art. 932, parágrafo único; preparo: art. 1.007, §§ 2º e 4º).</div>
-    </div></details>
-
-    <details><summary><span class="m9-k">IV a·b·c</span><span class="m9-t">Negar provimento: recurso contrário a súmula, repetitivo, IRDR ou IAC</span><span class="m9-n">106 citam o IV</span></summary><div class="m9-dc">
-      <div class="m9-lei">Art. 932, IV: negar provimento a recurso contrário a (a) súmula do STF, do STJ ou do próprio tribunal; (b) acórdão do STF ou do STJ em recursos repetitivos; (c) entendimento firmado em IRDR ou IAC.</div>
-      <span class="m9-rt">Casos do gabinete</span>
-      <ul class="m9-ex">
-        <li><b>IV b · Tema 1.193/STJ</b>: execução de conselho abaixo do piso do art. 8º da Lei 12.514/2011 (81).<br><a class="m9-pj" target="_blank" rel="noopener" href="https://pje2g.trf3.jus.br/pje/ConsultaPublica/listView.seam?numProcesso=00018208120174036000">ApCiv 0001820-81.2017.4.03.6000</a> <small>19/11/2026</small></li>
-        <li><b>IV b · Tema 1.184/STF</b> (RE 1.355.208): execução fiscal de baixo valor (42).<br><a class="m9-pj" target="_blank" rel="noopener" href="https://pje2g.trf3.jus.br/pje/ConsultaPublica/listView.seam?numProcesso=50004619320264036000">ApCiv 5000461-93.2026.4.03.6000</a> <small>19/11/2026</small></li>
-        <li><b>IV a · Súmula 673/STJ</b>: notificação do executado nas anuidades de conselho (18).<br><a class="m9-pj" target="_blank" rel="noopener" href="https://pje2g.trf3.jus.br/pje/ConsultaPublica/listView.seam?numProcesso=50052039820254036000">ApCiv 5005203-98.2025.4.03.6000</a> <small>19/11/2026</small></li>
-        <li><b>IV b · Tema 1.150/STJ</b>: PASEP, legitimidade do Banco do Brasil.<br><a class="m9-pj" target="_blank" rel="noopener" href="https://pje2g.trf3.jus.br/pje/ConsultaPublica/listView.seam?numProcesso=50077053120264030000">AI 5007705-31.2026.4.03.0000</a> <small>30/06/2026</small></li>
-        <li><b>IV b · ADI 5.090</b>: TR na correção do FGTS. O gabinete enquadra o julgado do controle concentrado no IV, b.<br><a class="m9-pj" target="_blank" rel="noopener" href="https://pje2g.trf3.jus.br/pje/ConsultaPublica/listView.seam?numProcesso=50012376020214036003">ApCiv 5001237-60.2021.4.03.6003</a> <small>28/08/2026</small></li>
-      </ul>
-      <span class="m9-rt">Dispositivo</span>
-      <div class="m9-ds"><span id="m9-d4">Ante o exposto, nego provimento ao recurso, nos termos do artigo 932, IV, b, do CPC.</span><button type="button" class="m9-cp" data-m9-cp="m9-d4">Copiar</button></div>
-    </div></details>
-
-    <details><summary><span class="m9-k">V a·b·c</span><span class="m9-t">Dar provimento: decisão recorrida contrária a súmula, repetitivo, IRDR ou IAC</span><span class="m9-n">62 com provimento</span></summary><div class="m9-dc">
-      <div class="m9-lei">Art. 932, V: depois de facultada a apresentação de contrarrazões, dar provimento ao recurso se a decisão recorrida for contrária às mesmas fontes do inciso IV.</div>
-      <div class="m9-av">Requisito próprio: contrarrazões facultadas. Sem intimação do recorrido, intimar antes de decidir.</div>
-      <span class="m9-rt">Casos do gabinete</span>
-      <ul class="m9-ex">
-        <li><b>V b · Tema 1.075/STF</b>: 28,86%, título coletivo sem limitação territorial.<br><a class="m9-pj" target="_blank" rel="noopener" href="https://pje2g.trf3.jus.br/pje/ConsultaPublica/listView.seam?numProcesso=50300768620264030000">AI 5030076-86.2026.4.03.0000</a> <small>07/10/2026</small></li>
-        <li><b>Sobrestamento indevido</b>: só o tribunal superior define a suspensão e seu alcance (art. 1.037, II).<br><a class="m9-pj" target="_blank" rel="noopener" href="https://pje2g.trf3.jus.br/pje/ConsultaPublica/listView.seam?numProcesso=50005758420264030001">AI 5000575-84.2026.4.03.0001</a> <small>27/10/2026</small></li>
-        <li><b>OAB fora da Lei 12.514/2011</b>: tema de repercussão geral do STF.<br><a class="m9-pj" target="_blank" rel="noopener" href="https://pje2g.trf3.jus.br/pje/ConsultaPublica/listView.seam?numProcesso=50022170520244036002">ApCiv 5002217-05.2024.4.03.6002</a> <small>31/07/2026</small></li>
-        <li><b>V b · Tema 1.129/STJ</b>: progressão funcional da carreira do Seguro Social.<br><a class="m9-pj" target="_blank" rel="noopener" href="https://pje2g.trf3.jus.br/pje/ConsultaPublica/listView.seam?numProcesso=50037452220204036000">ApCiv 5003745-22.2020.4.03.6000</a> <small>31/07/2026</small></li>
-      </ul>
-      <span class="m9-rt">Dispositivo</span>
-      <div class="m9-ds"><span id="m9-d5">Ante o exposto, com esteio no artigo 932 do CPC, dou provimento ao agravo de instrumento para reformar a decisão agravada, nos termos supracitados.</span><button type="button" class="m9-cp" data-m9-cp="m9-d5">Copiar</button></div>
-    </div></details>
-
-    <details><summary><span class="m9-k">Linha</span><span class="m9-t">Linha do gabinete ou da Turma Regional</span><span class="m9-n">ver 03</span></summary><div class="m9-dc">
-      <p>Jurisprudência dominante, sem súmula ou repetitivo exato. Fundamento: art. 932, IV e V, na leitura do STJ do parágrafo-padrão, e Súmula 568/STJ. Detalhes e casos na seção 03.</p>
-    </div></details>
-
-    <details><summary><span class="m9-k">I · II</span><span class="m9-t">Fora das pílulas: homologação e tutela provisória</span><span class="m9-n">pronunciamento próprio</span></summary><div class="m9-dc">
-      <div class="m9-lei">Art. 932, I: dirigir e ordenar o processo no tribunal e, quando for o caso, homologar autocomposição. Art. 932, II: apreciar tutela provisória nos recursos e nos processos de competência originária.</div>
-      <ul class="m9-ex">
-        <li><b>Acordo</b> (32): pronunciamento "Decisão monocrática (art. 932)" (homologação ou extinção).<br><a class="m9-pj" target="_blank" rel="noopener" href="https://pje2g.trf3.jus.br/pje/ConsultaPublica/listView.seam?numProcesso=51640908020264039999">ApCiv 5164090-80.2026.4.03.9999</a> <small>28/10/2026</small></li>
-        <li><b>Desistência do recurso</b> (23): art. 998, sem anuência do recorrido.<br><a class="m9-pj" target="_blank" rel="noopener" href="https://pje2g.trf3.jus.br/pje/ConsultaPublica/listView.seam?numProcesso=50011166420234036002">ApCiv 5001116-64.2023.4.03.6002</a> <small>18/11/2026</small></li>
-        <li><b>Tutela recursal</b>: pronunciamento "Decisão interlocutória", com o pedido urgente indicado na triagem (art. 1.019, I, com os requisitos do art. 300).</li>
-      </ul>
-      <div class="m9-ds"><span id="m9-d1">Ante o exposto, homologo o acordo, com fundamento nos artigos 932, I, e 487, III, b, ambos do CPC, valendo a presente decisão como título executivo judicial, nos termos do artigo 515, II, do mesmo diploma.</span><button type="button" class="m9-cp" data-m9-cp="m9-d1">Copiar</button></div>
-      <p class="m9-nt">Embargos de declaração contra monocrática: decididos monocraticamente (art. 1.024, § 2º).</p>
-    </div></details>
-  </section>
-
-  <section id="m9-s3"><h3><i>03</i>Linha do gabinete</h3>
-    <p>A pílula "Linha do gabinete ou da Turma Regional" marca o caso sem súmula ou repetitivo exato, decidido por jurisprudência consolidada.</p>
-    <p>O texto do gabinete abre com "Com efeito, resta consolidada a jurisprudência no sentido de…" e transcreve as ementas que sustentam a linha.</p>
-    <div class="m9-lei">Súmula 568/STJ: o relator, monocraticamente e no STJ, poderá dar ou negar provimento ao recurso quando houver entendimento dominante acerca do tema.</div>
-    <span class="m9-rt">Linhas recorrentes em 2026</span>
-    <ul class="m9-ex">
-      <li><b>Mora administrativa em mandado de segurança</b> · remessa necessária desprovida (109). Arts. 5º, LXXVIII, da CF, 49 da Lei 9.784/1999, 41-A, § 5º, da Lei 8.213/1991 e 24 da Lei 11.457/2007. A Súmula 253/STJ estende ao reexame necessário o poder do relator.<br><a class="m9-pj" target="_blank" rel="noopener" href="https://pje2g.trf3.jus.br/pje/ConsultaPublica/listView.seam?numProcesso=50004263620264036000">RemNecCiv 5000426-36.2026.4.03.6000</a> <small>19/11/2026</small></li>
-      <li><b>AI contra decisão que defere perícia</b>: fora do art. 1.015, sem a urgência do Tema 988/STJ (64). O dispositivo cita o art. 932, IV.<br><a class="m9-pj" target="_blank" rel="noopener" href="https://pje2g.trf3.jus.br/pje/ConsultaPublica/listView.seam?numProcesso=50282139520264030000">AI 5028213-95.2026.4.03.0000</a> <small>24/09/2026</small></li>
-      <li><b>Tutela de urgência sem os requisitos cumulativos do art. 300</b> (54).<br><a class="m9-pj" target="_blank" rel="noopener" href="https://pje2g.trf3.jus.br/pje/ConsultaPublica/listView.seam?numProcesso=50334874020264030000">AI 5033487-40.2026.4.03.0000</a> <small>18/11/2026</small></li>
-      <li><b>Competência absoluta do JEF</b> até 60 salários-mínimos (art. 3º, caput e § 3º, da Lei 10.259/2001) (25).<br><a class="m9-pj" target="_blank" rel="noopener" href="https://pje2g.trf3.jus.br/pje/ConsultaPublica/listView.seam?numProcesso=50041412320254036000">ApCiv 5004141-23.2025.4.03.6000</a> <small>13/10/2026</small></li>
-      <li><b>Liquidação e cumprimento não reabrem o título</b>.<br><a class="m9-pj" target="_blank" rel="noopener" href="https://pje2g.trf3.jus.br/pje/ConsultaPublica/listView.seam?numProcesso=50347553220264030000">AI 5034755-32.2026.4.03.0000</a></li>
-      <li><b>Exigibilidade não suspensa sem garantia integral</b> do débito.<br><a class="m9-pj" target="_blank" rel="noopener" href="https://pje2g.trf3.jus.br/pje/ConsultaPublica/listView.seam?numProcesso=50003766220264030001">AI 5000376-62.2026.4.03.0001</a></li>
-    </ul>
-    <div class="m9-ds"><span id="m9-dl">Ante o exposto, com esteio no artigo 932 do CPC, nego provimento ao agravo de instrumento.</span><button type="button" class="m9-cp" data-m9-cp="m9-dl">Copiar</button></div>
-    <p class="m9-nt">Indique a linha em "Precedente ou fundamento" do cartão: tema, súmula ou as ementas que a sustentam.</p>
-  </section>
-
-  <section id="m9-s4"><h3><i>04</i>Na Turma · agravo interno</h3>
-    <ul class="m9-ex">
-      <li><b>Colegialidade preservada.</b> O art. 932, IV, dá competência ao relator; o agravo interno leva a matéria ao colegiado e afasta o prejuízo.<br><a class="m9-pj" target="_blank" rel="noopener" href="https://pje2g.trf3.jus.br/pje/ConsultaPublica/listView.seam?numProcesso=50047338820264030000">AI 5004733-88.2026.4.03.0000</a> <small>j. 26/10/2026 · PASEP, Tema 1.150/STJ</small></li>
-      <li><b>Precedente vinculante autoriza a monocrática.</b> Capítulo sem impugnação específica: arts. 932, III, e 1.021, § 1º.<br><a class="m9-pj" target="_blank" rel="noopener" href="https://pje2g.trf3.jus.br/pje/ConsultaPublica/listView.seam?numProcesso=50166215420264030000">AI 5016621-54.2026.4.03.0000</a> <small>j. 26/10/2026 · 28,86%, Tema 1.075/STF</small></li>
-      <li><b>Multa do art. 1.021, § 4º</b>: 1% do valor da causa. O Tema 1.201/STJ afasta a multa só diante de distinção ou superação fundamentada.<br><a class="m9-pj" target="_blank" rel="noopener" href="https://pje2g.trf3.jus.br/pje/ConsultaPublica/listView.seam?numProcesso=50080457220264030000">AI 5008045-72.2026.4.03.0000</a> <small>j. 15/09/2026</small></li>
-      <li><b>Agravo interno não conhecido</b>: fundamento inatacado, razões dissociadas.<br><a class="m9-pj" target="_blank" rel="noopener" href="https://pje2g.trf3.jus.br/pje/ConsultaPublica/listView.seam?numProcesso=00023517020174036000">ApCiv 0002351-70.2017.4.03.6000</a> <small>j. 14/11/2026 · Tema 1.184/STF</small></li>
-    </ul>
-    <p class="m9-nt">No julgamento do agravo interno, é vedado só reproduzir os fundamentos da decisão agravada (art. 1.021, § 3º).</p>
-  </section>
-
-  <section id="m9-s5"><h3><i>05</i>Quando levar à sessão</h3>
-    <ul>
-      <li>Sem súmula, repetitivo, IRDR, IAC ou jurisprudência consolidada: o caso não cabe no art. 932.</li>
-      <li>Tese nova, distinção controvertida ou divergência entre os gabinetes da Turma.</li>
-      <li>Provimento sem contrarrazões facultadas: intimar o recorrido antes (art. 932, V).</li>
-      <li>Vício sanável não oportunizado: intimar antes de inadmitir (art. 932, parágrafo único).</li>
-    </ul>
-    <p class="m9-nt">O segundo item é critério de triagem, não regra legal. [VALIDAR com o Desembargador]</p>
-  </section>
-  </div>
-  <p class="m9-ft">Fonte: série de monocráticas do Relator no Compendium (Turma Regional de MS, 06/04 a 24/11/2026) e acórdãos do Ementário. Contagens por busca no texto: aproximadas.</p>
+  <div class="m9-g" id="m932-g"><p class="m9-nt" style="padding:16px 20px">Carregando o guia…</p></div>
 </aside>
+<script src="/caput/assets/js/art932.js" defer></script>
 <script id="m932-js">
 (function(){
   var A=document.getElementById('m932'),F=document.getElementById('m932-fd'),volta=null;
   if(!A)return;
   function bt(){return document.getElementById('m932-q');}
-  function abrir(){volta=document.activeElement;A.hidden=false;F.hidden=false;var b=bt();if(b)b.setAttribute('aria-expanded','true');var x=A.querySelector('[data-m9-x]');if(x)x.focus();}
+  /* o guia vem da fonte única (caput/assets/js/art932.js), a mesma das Regras gerais › Triagem › Monocrática · art. 932 */
+  function monta(){var g=document.getElementById('m932-g');if(g&&!g._m9&&window.CMTArt932)CMTArt932.montar(g);}
+  function abrir(){monta();volta=document.activeElement;A.hidden=false;F.hidden=false;var b=bt();if(b)b.setAttribute('aria-expanded','true');var x=A.querySelector('[data-m9-x]');if(x)x.focus();}
   function fechar(){if(A.hidden)return;A.hidden=true;F.hidden=true;var b=bt();if(b)b.setAttribute('aria-expanded','false');if(volta&&volta.focus)volta.focus();}
   window.m932Abrir=abrir;
   document.addEventListener('click',function(e){
     var t=e.target;if(!t.closest)return;
     if(t.closest('#m932-q')){e.preventDefault();A.hidden?abrir():fechar();return;}
     if(t===F||t.closest('[data-m9-x]')){fechar();return;}
-    var ir=t.closest('[data-m9-ir]');if(ir){var s=document.getElementById(ir.getAttribute('data-m9-ir'));if(s)s.scrollIntoView({block:'start',behavior:'smooth'});return;}
-    var cp=t.closest('[data-m9-cp]');if(cp){var o=document.getElementById(cp.getAttribute('data-m9-cp'));if(!o)return;
-      var tx=Array.prototype.map.call(o.querySelectorAll('p'),function(p){return p.textContent;}).join('\n')||o.textContent;
-      var ok=function(){var r=cp.textContent;cp.textContent='Copiado';setTimeout(function(){cp.textContent=r;},1400);};
-      if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(tx).then(ok,function(){});
-    }
   });
   document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!A.hidden){e.stopPropagation();fechar();}},true);
   window.addEventListener('hashchange',fechar);
