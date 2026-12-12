@@ -376,7 +376,7 @@ test('painel 0.82.8: Acompanhamento com sinalizações, notas e solicitações; 
     await pg.click('#gab .hp-cab2 [data-hp-detok]');
     await pg.waitForSelector('#gab .hp-cab2 .hp-obc', { timeout: 5000 });
     /* 0.88.31: a Etapa é o rodapé do painel do objeto (sem faixa de título); a faixinha do Acompanhamento, com os indicadores, expande */
-    assert.equal(await pg.$('#gab .hp-cab2 .hp-eth2'), null); assert.ok(await pg.$('#gab .hp-cab2 .hp-et-rod .hp-steps')); assert.ok(await pg.$('#gab .hp-cab2 .hp-et-pess2 .hp-sgf-pl[data-hp-ett="aco"]'));
+    assert.equal(await pg.$('#gab .hp-cab2 .hp-eth2'), null); assert.ok(await pg.$('#gab .hp-cab2 .hp-et-rod .hp-steps')); assert.ok(await pg.$('#gab .hp-cab2 .hp-et-abas .hp-tabs + .hp-sgf-pl[data-hp-ett="aco"]'));
     await dock(pg, 'aco');
     await pg.click('#gab [data-hp-snnovo]'); /* 0.85.8: o criador abre pelo + do título */ await pg.selectOption('#gab #sn-tp', 'av'); await pg.fill('#gab #sn-tx', 'Parte idosa'); await pg.press('#gab #sn-tx', 'Enter');
     await pg.waitForSelector('#gab #hp-aco .hp-sg.av', { timeout: 5000 });

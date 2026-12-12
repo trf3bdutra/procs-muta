@@ -2751,11 +2751,10 @@ var hpAt;function hpCabeca(){
        uma faixinha com os indicadores das sinalizações (intercorrências, pendências, avisos, anotações, solicitação) que expande o
        Acompanhamento. Clicar de novo recolhe. */
     (function(){var aco=G.hpEtAco===true;
-      return '<div class="hp-bx hp-et hp-et-rod"><div class="hp-steps">'+et+'</div>'+ /* 0.88.31: os responsáveis embaixo das etapas, numa faixa alinhada como a dos cartões, com o estado da etapa */
-        '<div class="hp-et-pess hp-et-pess2" title="Etapa: '+esc(FASE[Math.min(E.n,FASE.length-1)].toLowerCase())+'">'+hpPess(E)+ /* 0.88.32: sem o indicador da etapa (as etapas já mostram onde está) */
-        /* 0.88.31 (pedido do gestor): a pílula do Acompanhamento, com os ícones e os números, na mesma linha dos responsáveis; abre embaixo */
-        '<button type="button" class="hp-sgf-b hp-sgf-pl'+(aco?' on':'')+'" data-hp-ett="aco" aria-selected="'+aco+'" aria-expanded="'+aco+'" title="'+(aco?'Recolher':'Abrir')+' o acompanhamento: sinalizações e anotações" aria-label="Acompanhamento">'+hpSgfInd()+'<i class="hp-sgf-ch" aria-hidden="true">'+SV('<path d="m6 9 6 6 6-6"/>',12)+'</i></button></div>'+
-        /* 0.88.32 (pedido do gestor): aberto, a pílula vira a aba do painel das sinalizações, logo embaixo e ligado a ela */
+      /* 0.88.33 (pedido do gestor): os responsáveis em cima da linha das etapas; embaixo, as abas Triagem e Julgamento ao lado da
+         pílula do Acompanhamento (que abre o painel das sinalizações logo abaixo) */
+      return '<div class="hp-bx hp-et hp-et-rod"><div class="hp-et-pess hp-et-pess2 hp-et-pess-top" title="Etapa: '+esc(FASE[Math.min(E.n,FASE.length-1)].toLowerCase())+'">'+hpPess(E)+'</div><div class="hp-steps">'+et+'</div>'+
+        '<div class="hp-et-abas">'+hpAbas()+'<button type="button" class="hp-sgf-b hp-sgf-pl'+(aco?' on':'')+'" data-hp-ett="aco" aria-selected="'+aco+'" aria-expanded="'+aco+'" title="'+(aco?'Recolher':'Abrir')+' o acompanhamento: sinalizações e anotações" aria-label="Acompanhamento">'+hpSgfInd()+'<i class="hp-sgf-ch" aria-hidden="true">'+SV('<path d="m6 9 6 6 6-6"/>',12)+'</i></button>'+'</div>'+
         (aco?'<div class="hp-sgf on"><div class="hp-et-acob">'+hpAcompRod()+'</div></div>':'')+hpAcPainel()+'</div>';})()+
     /* 0.82.6: na triagem ainda não há minuta nem correção; a pílula é a do responsável pela triagem */
     '</div>'+
@@ -2932,7 +2931,7 @@ function hpAutosPg(){var cl=fonteVal({fonte:['classe_judicial','Classe']}),ab=(p
 function hpRender(st0){G.hpVerso=false;if(G.hp==='caso'){G.hp='tri';G.hpAutos=true;setTimeout(hpIrAutos,0);}if(G.hpAutos)return hpAutosPg();if(!G.hp||!HP_ABAS.some(function(a){return a[0]===G.hp;}))G.hp='tri';var corpo=hpCorpo(G.hp);
   /* 0.88.9 (pedido do gestor): o destaque do prontuário segue o pronunciamento (vocabulario.json › cores): acórdão, monocrática
      terminativa, interlocutória ou despacho; sem destino, fica o padrão */
-  return '<div class="hp'+hpPrClasse()+'">'+hpCabeca()+hpAbas()+st0+'<div class="gbody hp-body" data-hp-aba="'+G.hp+'">'+corpo+'</div>'+hpFicha()+'</div>';}
+  return '<div class="hp'+hpPrClasse()+'">'+hpCabeca()+st0+'<div class="gbody hp-body" data-hp-aba="'+G.hp+'">'+corpo+'</div>'+hpFicha()+'</div>';}
 /* 0.86.7 (pedido do gestor) · faixa do pé do Prontuário no padrão da faixa da Conformidade (Produção): Acompanhamento
    (sinalizações) | Anotações (questões, sínteses e notas), cada uma expande o seu painel; abrir uma fecha a outra. */
 /* 12/12/2026 (pedido do gestor): a faixa do pé aberta sobe até encostar na base da faixa da Etapa (ou da Leitura dos autos, no verso);

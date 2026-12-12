@@ -3930,3 +3930,31 @@ html body #gab#gab .hp-cab2 .hp-et-rod>.hp-sgf.on>.hp-et-acob{padding:8px 12px 1
 html body #gab#gab .hp-cab2 .hp-et-rod>.hp-sgf.on #hp-aco>.hp-eth{right:12px}
 html body #gab#gab .hp-cab2 .hp-et-rod>.hp-sgf.on #hp-aco:has(.hp-sg-nova)>.hp-eth{position:static!important;justify-content:flex-end;margin:0 0 4px!important}
 html[data-tema=escuro] body #gab#gab .hp-cab2 .hp-et-rod>.hp-sgf.on{border-top-color:#2f5266!important}
+
+/* 0.88.33 (pedido do gestor) · responsáveis em cima das etapas; embaixo, Triagem | Julgamento ao lado da pílula do Acompanhamento */
+html body #gab#gab .hp-cab2 .hp-et-abas>.hp-sgf-pl{all:unset;box-sizing:border-box;flex:0 0 auto;display:flex;align-items:center;gap:4px;min-height:30px;padding:3px 6px 3px 7px;border:1px solid var(--hp-linha,#e2ddd0);border-radius:15px;background:var(--card,#fff);cursor:pointer}
+html body #gab#gab .hp-cab2 .hp-et-abas>.hp-sgf-pl:hover{border-color:var(--hp-ctl,#c8c3b6)}
+html body #gab#gab .hp-cab2 .hp-et-abas>.hp-sgf-pl:focus-visible{outline:2px solid var(--p53-gold,#a57829);outline-offset:1px}
+html body #gab#gab .hp-cab2 .hp-et-abas>.hp-sgf-pl.on{border-color:var(--p53-gold,#a57829)}
+html[data-tema=escuro] body #gab#gab .hp-cab2 .hp-et-abas>.hp-sgf-pl{background:#10222e;border-color:#24404f}
+html body #gab#gab .hp-cab2 .hp-et-abas>.hp-sgf-pl.on{position:relative;z-index:2;align-self:stretch;margin-bottom:-9px!important;padding-bottom:11px!important;border-color:var(--hp-ctl,#c8c3b6)!important;border-bottom-color:transparent!important;border-radius:15px 15px 0 0!important;background:var(--card,#fff)!important}
+html body #gab#gab .hp-cab2 .hp-et-abas>.hp-sgf-pl.on::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:2px;background:var(--card,#fff)}
+html[data-tema=escuro] body #gab#gab .hp-cab2 .hp-et-abas>.hp-sgf-pl.on,html[data-tema=escuro] body #gab#gab .hp-cab2 .hp-et-rod>.hp-sgf.on{background:#10222e!important;border-color:#2f5266!important}
+html[data-tema=escuro] body #gab#gab .hp-cab2 .hp-et-abas>.hp-sgf-pl.on::after{background:#10222e}
+html body #gab#gab .hp-cab2 .hp-et-abas>.hp-sgf-pl.on{border-radius:8px 8px 0 0!important}
+html body #gab#gab .hp-cab2 .hp-et-pess2.hp-et-pess-top{margin:0 0 10px!important}
+html body #gab#gab .hp-cab2 .hp-et-abas{position:relative;display:flex;align-items:stretch;gap:6px;margin:10px 0 0}
+html body #gab#gab .hp-cab2 .hp-et-abas>.hp-tabs{flex:1 1 auto;min-width:0;margin:0!important;position:static!important;top:auto!important}
+html body #gab#gab .hp-cab2 .hp-et-abas>.hp-sgf-pl{align-self:stretch}
+/* 0.88.33 (pedido do gestor) · cartões das sinalizações com os cantos retos */
+html body #gab#gab .hc.hp-sgc{border-radius:0!important}
+html body #gab#gab .hc.hp-sgc .hc-ic{border-radius:0!important}
+/* abas na linha da pílula: compactas (sem o quadro do símbolo; nome e estado; a linha de baixo numa linha só) */
+html body #gab#gab .hp-cab2 .hp-et-abas>.hp-tabs>.hp-tab2>.hp-eti{display:none!important}
+html body #gab#gab .hp-cab2 .hp-et-abas>.hp-tabs>.hp-tab2{min-height:40px!important;padding:5px 8px!important;display:flex!important;flex-direction:column!important;align-items:flex-start!important;justify-content:center!important;gap:2px!important;min-width:0!important;text-align:left}
+html body #gab#gab .hp-cab2 .hp-et-abas>.hp-tabs>.hp-tab2 .hp-tab2-h{display:flex!important;align-items:center;gap:4px;min-width:0;max-width:100%;white-space:nowrap}
+html body #gab#gab .hp-cab2 .hp-et-abas>.hp-tabs>.hp-tab2 .hp-tab2-e{overflow:hidden;text-overflow:ellipsis;min-width:0}
+html body #gab#gab .hp-cab2 .hp-et-abas>.hp-tabs>.hp-tab2>small{display:block!important;max-width:100%;white-space:nowrap!important;overflow:hidden!important;text-overflow:ellipsis!important;-webkit-line-clamp:unset!important;font-size:10.5px!important}
+html body #gab#gab .hp-cab2 .hp-et-abas>.hp-tabs>.hp-tab2>small *{display:inline!important}
+html body #gab#gab .hp-cab2 .hp-et-abas>.hp-tabs>.hp-tab2 .hp-tab2-h{flex-wrap:nowrap!important}
+html body #gab#gab .hp-cab2 .hp-et-abas>.hp-tabs>.hp-tab2 .hp-tab2-n{letter-spacing:.06em!important;flex:none}
