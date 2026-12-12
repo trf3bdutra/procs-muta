@@ -6,7 +6,7 @@
   "arquivo": "acervo/fonte.json",
   "chave": "processo"
  },
- "atualizado_em": "2026-12-12T02:20:19.382Z",
+ "atualizado_em": "2026-12-12T02:30:46.046Z",
  "registros": [
   {
    "processo": "0000011-75.2025.4.03.6000",
@@ -137090,7 +137090,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-16T18:02:28.528Z",
+    "atualizado_em": "2026-12-12T02:30:46.045Z",
     "Autos - Inteiro teor": "Completo",
     "Autos - Peças essenciais sem texto": "",
     "Autos - Extraído em": "2026-11-30",
@@ -137150,8 +137150,8 @@
    },
    "producao": {
     "Destino": "Monocrática",
-    "SERVIDOR": "Wellington",
-    "MINUTADO": "2026-10-09",
+    "SERVIDOR": "Bruno",
+    "MINUTADO": "2026-12-11",
     "Refinado": "",
     "CORRETOR": "",
     "CORRIGIDO": "",
@@ -137177,7 +137177,7 @@
     "Voto - Honorários": "",
     "Mídias Necessárias": "",
     "Voto - Descrição": "",
-    "Mono - Tipo de ato": "Outra"
+    "Mono - Tipo de ato": ""
    },
    "pauta": {
     "Status de Julgamento": "",
@@ -137191,8 +137191,9 @@
    "controles": {
     "Monocrática - Registrada em": "2026-09-30",
     "Monocrática - Prazo": "2026-10-30",
-    "Monocrática - Atualizado por": "Planilha de monocráticas de 09/11/2026",
-    "Monocrática - Atualizado em": "2026-11-15"
+    "Monocrática - Atualizado por": "Bruno",
+    "Monocrática - Atualizado em": "2026-12-12",
+    "Monocrática - Origem da indicação": "Ex Officio"
    }
   },
   {
