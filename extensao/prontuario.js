@@ -192,7 +192,8 @@ function abrirAba(i,escolha){
   /* 0.47: Parágrafos-padrão é sub-aba do Ementário: a barra mantém o Ementário marcado */
   if(n==='par'||n==='modelos'){var te=$('tab-acervo');if(te)te.setAttribute('aria-selected','true');}
   /* 0.84: as Chegadas e a Pauta (#panel-mon) são subabas do Gabinete: o botão Gabinete fica marcado */
-  if(n==='mon'){var tg=$('tab-gab');if(tg)tg.setAttribute('aria-selected','true');}
+  /* 12/12/2026: o Monitoramento voltou a ser botão próprio do cabeçalho; só quem não o tem lá (fora do cabeçalho) marca o Gabinete */
+  if(n==='mon'){var tm=$('tab-mon'),tg=$('tab-gab');if(tg&&(!tm||tm.hidden||tm.classList.contains('tu-oculto')))tg.setAttribute('aria-selected','true');}
   if((n==='gab'||n==='mon')&&window.MutaPainelGab)window.MutaPainelGab.abrir(n);
   if(n==='pront'&&window.MutaGabinete){var g=window.MutaGabinete;g.render();}
   if(n==='ementario'&&window.MutaEmentario)window.MutaEmentario.abrir();

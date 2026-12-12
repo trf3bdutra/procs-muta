@@ -2914,3 +2914,17 @@ html body.hero-redesign-v53 #topo-u .hero-header-utilities>.tu-b{padding:0 5px!i
 #gbn-app .gbn-vc{display:inline-flex;align-items:center;gap:5px}
 #gbn-app .gbn-vc select{font:inherit;letter-spacing:inherit;text-transform:uppercase;color:inherit;border:1px solid var(--ex-l,#d8d3c6);border-radius:2px;background:var(--ex-w,#fff);padding:1px 4px;height:22px}
 #gbn-app .gbn-vc{white-space:nowrap}#gbn-app .gbn-vc select{width:auto;max-width:170px}
+
+/* 12/12/2026 · Monitoramento com subabas e relatório (monitor.js › LISTAS) e Gabinete › Deliberações (painel-gabinete.js) */
+#mon-lista .mo-h{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+#mon-lista .ml-ac{display:inline-flex;gap:4px}
+#mon-lista .ml-ac .btn{height:22px;padding:0 8px;font-size:11px;border-radius:2px}
+#mon-lista .ml-tw{overflow-x:auto;border:1px solid var(--p53-line,#d8d3c6);border-radius:2px;background:var(--p53-paper,#fbfaf5)}
+#mon-lista .ml-t{border-collapse:collapse;width:100%;font-size:11px}
+#mon-lista .ml-t th{text-align:left;font-size:9.5px;font-weight:650;letter-spacing:.06em;text-transform:uppercase;color:var(--p53-gold,#a57829);padding:5px 6px;border-bottom:1px solid var(--p53-line,#d8d3c6);white-space:nowrap}
+#mon-lista .ml-t td{padding:4px 6px;border-bottom:1px solid var(--p53-line,#d8d3c6);vertical-align:top;color:var(--p53-ink,#203b39)}
+#mon-lista .ml-t tr:last-child td{border-bottom:0}
+#mon-lista .ml-t td.ml-cnj{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:10.5px;white-space:nowrap}
+#panel-mon[data-mon]:not([data-mon="pautas"]) #mon-delib,#panel-mon[data-mon]:not([data-mon="pautas"]) #mon-gerir,#panel-mon[data-mon]:not([data-mon="pautas"]) #mon-radar{display:none!important}
+.gbn-dec .gbn-dh{margin:12px 0 4px;font-size:9.5px;font-weight:650;letter-spacing:.12em;text-transform:uppercase;color:var(--p53-gold,#a57829)}
+.gbn-dec .gbn-dh:first-child{margin-top:2px}

@@ -49,12 +49,13 @@
     /* no cabeçalho o rótulo é por extenso; no rodapé volta o curto */
     /* quem vê o Monitoramento chega ao Controle de pauta por ele (seletor da pauta e ↗ na aba Pautas): sem o botão Pauta */
     var pa=$('tab-pauta'),lb=pa&&pa.querySelector('.nav-text b');if(pa)pa.hidden=!q.on||mon;if(lb)lb.textContent='Controle de pauta';
-    if(mon){var tm=$('tab-mon');if(tm&&tm.parentNode!==slot)slot.insertBefore(tm,slot.firstChild);if(tm)tm.classList.add('tu-oculto');
+    /* 12/12/2026 (pedido do gestor): o Monitoramento volta a ser botão do cabeçalho, ao lado do Gabinete, para o desenvolvedor e os designados */
+    if(mon){var tm=$('tab-mon');if(tm){tm.classList.remove('tu-oculto');tm.hidden=!q.on||!!window.MUTA_WEB;tm.title='Monitoramento';tm.setAttribute('aria-label','Monitoramento');var lb2=tm.querySelector('.nav-text b');if(lb2&&!/Monitoramento/.test(lb2.textContent))lb2.firstChild.textContent='Monitoramento ';}
       /* 0.84 (pedido do gestor): Chegadas e Pauta saem do cabeçalho e viram subabas do Gabinete (painel-gabinete.js); o seletor da
          sessão fica no alto da Pauta (monitor.js). Os botões de monitor.js › cabecalho seguem montados, mas fora da faixa. */
       var cb=window.MutaMonitor&&MutaMonitor.cabecalho&&MutaMonitor.cabecalho();if(cb&&cb.parentNode)cb.parentNode.removeChild(cb);}
     /* 0.84: o Gabinete (Desembargador, gestor e quem vê o Monitoramento) é o primeiro botão da faixa do cabeçalho */
-    var gb=$('tab-gab');if(gb){if(gb.parentNode!==slot||slot.firstChild!==gb)slot.insertBefore(gb,slot.firstChild);gb.title='Gabinete';gb.setAttribute('aria-label','Gabinete');gb.hidden=!(q.on&&(pode(q)||mon))||!!window.MUTA_WEB;} /* 0.84.3: o prontuário do site (web.html, MUTA_WEB) não tem o Gabinete */
+    var gb=$('tab-gab');if(gb){if(gb.parentNode!==slot||slot.firstChild!==gb)slot.insertBefore(gb,slot.firstChild);gb.title='Gabinete';gb.setAttribute('aria-label','Gabinete');gb.hidden=!(q.on&&pode(q))||!!window.MUTA_WEB;var tm2=$('tab-mon');if(mon&&tm2&&(tm2.parentNode!==slot||gb.nextSibling!==tm2))slot.insertBefore(tm2,gb.nextSibling);} /* 0.84.3: o prontuário do site (web.html, MUTA_WEB) não tem o Gabinete */
     var dil=$('tab-dil');if(dil){dil.title='Diligências';dil.setAttribute('aria-label','Diligências');}
     var com=$('tab-del'),ut=document.querySelector('#tu-main .hero-header-utilities');
     if(com){com.title='Notificações';com.setAttribute('aria-label','Notificações');com.classList.add('tu-com');if(ut&&q.on){if(com.parentNode!==ut)ut.insertBefore(com,ut.firstChild&&ut.firstChild.classList&&ut.firstChild.classList.contains('hero-cmt-shortcut')?ut.firstChild.nextSibling:ut.firstChild);}else if(com.parentNode!==slot)slot.appendChild(com);}
@@ -602,7 +603,7 @@
       secDelib('d-vo','Votos para liberar',PD.vo.length,PD.vo.map(itemVoto).join(''));
   }
   function irDeliberar(gk){
-    if(window.MutaPainelGab&&MutaPainelGab.ir){MutaPainelGab.ir(gk==='d-du'||gk==='d-vo'?'pautas':'dec');return;}
+    if(window.MutaPainelGab&&MutaPainelGab.ir){MutaPainelGab.ir('del');return;}
     X.categoriasFechadas.decidir=false;if(gk)X.categoriasFechadas[gk]=false;
     if(window.MutaAbas)MutaAbas.ir('gab');if(window.MutaPainelGab&&MutaPainelGab.pintar)MutaPainelGab.pintar();
     setTimeout(function(){var el=document.querySelector('#gbn-app [data-not-group="'+(gk||'decidir')+'"]');if(el&&el.scrollIntoView)el.scrollIntoView({block:'start'});},60);

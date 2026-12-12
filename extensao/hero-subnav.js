@@ -11,7 +11,7 @@
     ['panel-min','#cor-modos','Produção',function(){var b=document.getElementById('cor-modos');return !!b&&!b.hidden;}],
     /* 0.84: Gabinete · Chegadas · Pauta (painel-gabinete.js); as Chegadas e a Pauta são o #panel-mon */
     ['panel-gab','#gb-modos','Gabinete'],
-    ['panel-mon','#gb-modos-m','Gabinete'],
+    ['panel-mon','#gb-modos-m','Monitoramento'],
     ['panel-dil','.gx-modos','Diligências'],
     ['panel-del','.gx-modos','Notificações']
   ],source=null,signature='',queued=false;

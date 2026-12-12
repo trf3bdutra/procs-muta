@@ -20,7 +20,8 @@
   var host = document.getElementById('mon-app');
   if (!host || !window.chrome || !chrome.storage) return;
   var M = { ref: '', fDel: '', sol: null, ped: null, cheg: [], lidos: {}, dec: {}, dias: 1, abrindo: {}, erro: {}, afastar: '', equipe: null, quem: null, salvando: false, msgQuem: '', vista: 'chegadas', quemAberto: false, nPautas: null, fechado: false, fichas: {}, lendoFichas: false, tarefa: '', duv: null, erroDuv: '' };
-  try { var v0 = localStorage.getItem('hero-mon-vista'); if (v0 === 'pautas' || v0 === 'chegadas') M.vista = v0; } catch (e) {}
+  var VISTAS = ['chegadas', 'sens', 'metas', 'sobr', 'mono', 'pautas'];
+  try { var v0 = localStorage.getItem('hero-mon-vista'); if (VISTAS.indexOf(v0) >= 0) M.vista = v0; } catch (e) {}
 
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
   function fmt(k) { return window.Muta && Muta.formatarCnj ? Muta.formatarCnj(k) : k; }
@@ -253,6 +254,8 @@
     var p = document.getElementById('panel-mon'); if (p) p.dataset.mon = M.vista;
     var r = document.getElementById('ronda-app'); if (r && window.MutaPerfil && MutaPerfil.monitor()) r.hidden = M.vista !== 'pautas';
     host.hidden = M.vista !== 'chegadas';
+    listHost.hidden = !LISTAS[M.vista];
+    [duvHost, gerir, radar].forEach(function (x) { if (x) x.hidden = M.vista !== 'pautas'; });
   }
   function refAtual(A) {
     /* 0.83.17: a pauta de referência sempre começa na imediatamente próxima (não se lembra a escolha entre aberturas) */
@@ -341,10 +344,51 @@
     });
   }
 
+  /* 12/12/2026 (pedido do gestor) · subabas do Monitoramento com listas e relatório: Casos sensíveis, Metas do CNJ, Sobrestados e
+     Monocráticas terminativas, lidos das mesmas rotas do Monitoramento do Ex Officio (/api/pauta?sens|metas|sobr|mono=1). Relatório:
+     planilha CSV (abre no Excel) ou impressão/PDF, com as colunas da lista. Só lê. */
+  var listHost = document.createElement('div'); listHost.id = 'mon-lista'; listHost.className = 'gx-app mon-lista'; listHost.hidden = true;
+  (function () { if (host.parentNode) host.parentNode.insertBefore(listHost, host.nextSibling); })();
+  var LST = {};
+  function dmy(v) { var m = /^(\d{4})-(\d{2})-(\d{2})/.exec(String(v || '')); return m ? m[3] + '/' + m[2] + '/' + m[1] : String(v || ''); }
+  function dias(v) { var m = /^(\d{4})-(\d{2})-(\d{2})/.exec(String(v || '')); if (!m) return ''; var d = Math.floor((Date.now() - Date.parse(m[0] + 'T12:00:00Z')) / 864e5); return d >= 0 ? d + ' d' : ''; }
+  var LISTAS = {
+    sens: { t: 'Casos sensíveis', q: 'sens=1', cols: [['Processo', function (x) { return x.cnj; }], ['Categoria', function (x) { return (x.acomp || {}).cat || x.catAuto || ''; }], ['Tarefa', function (x) { return x.tarefa || ''; }], ['Desde', function (x) { return dmy(x.desde) + (x.desde ? ' · ' + dias(x.desde) : ''); }], ['Cumprimento', function (x) { return (x.acomp || {}).cumprimento || ''; }], ['Próxima verificação', function (x) { return dmy((x.acomp || {}).proxVer || (x.acomp || {}).proxima || ''); }], ['Responsável', function (x) { return (x.acomp || {}).resp || ''; }]] },
+    metas: { t: 'Metas do CNJ', q: 'metas=1', cols: [['Processo', function (x) { return x.cnj; }], ['Meta', function (x) { return (x.metas || []).map(function (n) { return 'Meta ' + n; }).join(', '); }], ['Fase', function (x) { return x.fase || ''; }], ['Tarefa', function (x) { return x.tarefa || ''; }], ['Desde', function (x) { return dmy(x.desde) + (x.desde ? ' · ' + dias(x.desde) : ''); }], ['Situação', function (x) { return (x.acomp || {}).ctrl || ''; }], ['Próxima providência', function (x) { return (x.acomp || {}).prox || ''; }], ['Prazo', function (x) { return dmy((x.acomp || {}).prazo || ''); }], ['Responsável', function (x) { return (x.acomp || {}).resp || ''; }]] },
+    sobr: { t: 'Sobrestados e suspensos', q: 'sobr=1', cols: [['Processo', function (x) { return x.cnj; }], ['Motivo', function (x) { return (x.acomp || {}).motivo || x.motivoAuto || ''; }], ['Tema', function (x) { return (x.acomp || {}).tema || (x.temasAuto || []).join(', '); }], ['Situação do precedente', function (x) { return (x.acomp || {}).sitPrec || ''; }], ['Previsão de retirada', function (x) { return (x.acomp || {}).semPrev === 'Sim' ? 'sem previsão' : dmy((x.acomp || {}).previsao || ''); }], ['Desde', function (x) { return dmy(x.desde) + (x.desde ? ' · ' + dias(x.desde) : ''); }], ['Responsável', function (x) { return (x.acomp || {}).resp || ''; }]] },
+    mono: { t: 'Monocráticas terminativas', q: 'mono=1', filtro: function (x) { return x.mono; }, cols: [['Processo', function (x) { return x.cnj; }], ['Etapa', function (x) { return x.publicado ? 'Publicada' : x.assinado ? 'Assinada' : x.dataLiberacao ? 'Enviada' : x.dataCorrecao ? 'Revisada' : x.dataMinuta ? 'Minutada' : 'A minutar'; }], ['Minuta', function (x) { return [x.servidor, dmy(x.dataMinuta)].filter(Boolean).join(' · '); }], ['Revisão', function (x) { return [x.corretor, dmy(x.dataCorrecao)].filter(Boolean).join(' · '); }], ['Assinada em', function (x) { return dmy(x.dataAssinatura); }], ['Publicada em', function (x) { return dmy(x.dataPublicacao); }], ['Prazo', function (x) { return dmy(x.prazo); }]] }
+  };
+  function lerLista(v, forca) {
+    var L = LISTAS[v], S = ses(); if (!L) return;
+    if (LST[v] && !forca) { pintarLista(v); return; }
+    LST[v] = { lendo: true }; pintarLista(v);
+    if (!S || !S.api) { LST[v] = { erro: 'Entre no Ex Officio para ver esta lista.' }; pintarLista(v); return; }
+    S.api('/api/pauta?' + L.q).then(function (j) { var I = (j && j.itens) || []; if (L.filtro) I = I.filter(L.filtro); LST[v] = { itens: I, em: (j && j.atualizadoEm) || '' }; pintarLista(v); }, function (e) { LST[v] = { erro: (e && e.message) || String(e) }; pintarLista(v); });
+  }
+  function linhasLista(v) { var L = LISTAS[v], X = LST[v] || {}; return (X.itens || []).map(function (x) { return L.cols.map(function (c) { try { return String(c[1](x) || ''); } catch (e) { return ''; } }); }); }
+  function pintarLista(v) {
+    if (M.vista !== v) return;
+    var L = LISTAS[v], X = LST[v] || {};
+    if (X.lendo) { listHost.innerHTML = '<p class="muted mo-vz">Lendo ' + esc(L.t.toLowerCase()) + '…</p>'; return; }
+    if (X.erro) { listHost.innerHTML = '<p class="muted mo-vz">' + esc(X.erro) + '</p>'; return; }
+    var R = linhasLista(v);
+    listHost.innerHTML = '<section class="mo-sec"><div class="mo-h"><p class="mo-eb">' + esc(L.t) + ' · ' + R.length + '</p><span class="ml-ac"><button type="button" class="btn line sm" data-ml="csv" title="Baixar a lista em planilha (CSV, abre no Excel)">Planilha</button><button type="button" class="btn line sm" data-ml="pdf" title="Relatório para imprimir ou salvar em PDF">Relatório</button><button type="button" class="btn line sm" data-ml="ler" title="Ler de novo">Atualizar</button></span></div>' +
+      (R.length ? '<div class="ml-tw"><table class="ml-t"><thead><tr>' + L.cols.map(function (c) { return '<th>' + esc(c[0]) + '</th>'; }).join('') + '</tr></thead><tbody>' + R.map(function (r) { return '<tr>' + r.map(function (c, i) { return '<td' + (i ? '' : ' class="ml-cnj"') + '>' + esc(c) + '</td>'; }).join('') + '</tr>'; }).join('') + '</tbody></table></div>' : '<p class="muted mo-vz">Nenhum processo nesta lista.</p>') + '</section>';
+  }
+  function relatorio(v, modo) {
+    var L = LISTAS[v], R = linhasLista(v), cab = L.cols.map(function (c) { return c[0]; });
+    if (modo === 'csv') { var q = function (x) { return '"' + String(x).replace(/"/g, '""') + '"'; }; var txt = '﻿' + [cab].concat(R).map(function (r) { return r.map(q).join(';'); }).join('\r\n');
+      var a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([txt], { type: 'text/csv;charset=utf-8' })); a.download = L.t.replace(/\s+/g, '-').toLowerCase() + '-' + new Date().toISOString().slice(0, 10) + '.csv'; document.body.appendChild(a); a.click(); setTimeout(function () { URL.revokeObjectURL(a.href); a.remove(); }, 3000); return; }
+    var w = window.open('', '_blank'); if (!w) return;
+    w.document.write('<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><title>' + esc(L.t) + '</title><style>body{font:12px system-ui,sans-serif;margin:24px;color:#203b39}h1{font:600 16px Georgia,serif;margin:0 0 4px}p{margin:0 0 12px;color:#5b666a}table{border-collapse:collapse;width:100%}th,td{border:1px solid #d8d3c6;padding:4px 6px;text-align:left;vertical-align:top}th{background:#f3f1e8;font-size:11px}td:first-child{font-family:ui-monospace,monospace;white-space:nowrap}</style></head><body><h1>' + esc(L.t) + '</h1><p>Gabinete do Des. Fed. Carlos Muta · ' + R.length + ' processo(s) · ' + new Date().toLocaleString('pt-BR') + '</p><table><thead><tr>' + cab.map(function (c) { return '<th>' + esc(c) + '</th>'; }).join('') + '</tr></thead><tbody>' + R.map(function (r) { return '<tr>' + r.map(function (c) { return '<td>' + esc(c) + '</td>'; }).join('') + '</tr>'; }).join('') + '</tbody></table></body></html>');
+    w.document.close(); setTimeout(function () { try { w.print(); } catch (e) {} }, 300);
+  }
+  listHost.addEventListener('click', function (e) { var b = e.target.closest && e.target.closest('[data-ml]'); if (!b) return; var k = b.dataset.ml; if (k === 'ler') lerLista(M.vista, true); else relatorio(M.vista, k); });
   function irVista(v) {
-    M.vista = v === 'pautas' ? 'pautas' : 'chegadas'; try { localStorage.setItem('hero-mon-vista', M.vista); } catch (er) {}
+    M.vista = VISTAS.indexOf(v) >= 0 ? v : 'chegadas'; try { localStorage.setItem('hero-mon-vista', M.vista); } catch (er) {}
     pintar();
     if (M.vista === 'pautas') { if (window.MutaRonda) MutaRonda.abrir(); if (window.MutaPauta) setTimeout(function () { MutaPauta.abrir(); }, 0); lerDuvidas(); }
+    else if (LISTAS[M.vista]) { lerLista(M.vista); }
     else { carregar(); }
   }
   tabs.addEventListener('click', function (e) {
@@ -405,14 +449,14 @@
     ses().api('/api/acesso?monitoramento=1').then(function (j) { M.equipe = j.equipe || []; M.quem = j.nomes || []; }, function () { M.equipe = []; M.quem = []; }).then(pintarAbas);
   }
   document.addEventListener('toggle', function (e) { if (e.target && e.target.classList && e.target.classList.contains('mo-cheg')) M.fechado = !e.target.open; }, true);
-  window.MutaMonitor = { abrir: function () { carregar(); if (M.quemAberto) lerQuem(); },
+  window.MutaMonitor = { abrir: function () { carregar(); if (LISTAS[M.vista]) lerLista(M.vista); if (M.quemAberto) lerQuem(); },
     quem: function () { if (!gestorReal()) return; M.quemAberto = !M.quemAberto; if (M.quemAberto) lerQuem(); pintarAbas(); }, quemAberto: function () { return !!M.quemAberto; },
     pautas: function () { carregar(); if (M.vista === 'pautas') { if (window.MutaRonda) MutaRonda.abrir(); if (window.MutaPauta) setTimeout(function () { MutaPauta.abrir(); }, 0); lerDuvidas(); } },
     pintar: pintar, lista: function () { return listaTodas(); },
     /* 0.86.3: a pauta de referência e a troca, para o seletor no botão Pautas (painel-gabinete.js) */
     ref: function () { return refAtual(window.MutaRonda && MutaRonda.ativas ? MutaRonda.ativas() : []); },
     ativas: function () { return window.MutaRonda && MutaRonda.ativas ? MutaRonda.ativas() : []; },
-    trocarRef: function (d) { M.ref = d; if (window.MutaRonda && MutaRonda.ref) MutaRonda.ref(M.ref); abrirPainel('pautas'); pintarDuv(); pintarRadar(); pintarAbas(); }, compactoHtml: compactoHtml, vista: function () { return M.vista; }, ir: irVista, cabecalho: function () { pintarCab(); return cab; },
+    trocarRef: function (d) { M.ref = d; if (window.MutaRonda && MutaRonda.ref) MutaRonda.ref(M.ref); if (visivel()) abrirPainel('pautas'); else lerDuvidas(); pintarDuv(); pintarRadar(); pintarAbas(); }, compactoHtml: compactoHtml, vista: function () { return M.vista; }, ir: irVista, cabecalho: function () { pintarCab(); return cab; },
     /* 0.83.18: o balão das Notificações conta as deliberações e solicitações pendentes das pautas ativas daqui */
     delibPendentes: function () { if (!M.duv) { if (!M.pedidoDelib) { M.pedidoDelib = true; lerDuvidas(); } return null; } return linhasDelib().filter(function (x) { return x.pend; }).map(function (x) { return { c: x.c, rot: x.c === 'duv' ? 'Dúvida' : CURTO[x.c] }; }); } };
 })();

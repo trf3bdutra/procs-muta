@@ -35,21 +35,25 @@
   function svg(d, n) { return '<svg viewBox="0 0 24 24" width="' + (n || 14) + '" height="' + (n || 14) + '" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + d + '</svg>'; }
 
   /* ---------- subabas: Gabinete · Chegadas · Pauta ---------- */
-  function vista() { return aberto('panel-mon') ? ((window.MutaMonitor && MutaMonitor.vista && MutaMonitor.vista()) || 'chegadas') : G.dec ? 'dec' : 'gab'; }
+  /* 12/12/2026 (pedido do gestor) · Gabinete = Gabinete · Deliberações (pauta e decisões); Monitoramento é aba própria, com
+     Chegadas (com as urgências) · Sensíveis · Metas · Sobrestados · Monocráticas · Votos e acórdãos, cada uma com o seu relatório */
+  var MV = [['chegadas', 'Chegadas', 'Chegadas nas tarefas, com as urgências (tutelas e liminares)'], ['sens', 'Sensíveis', 'Casos sensíveis'], ['metas', 'Metas', 'Metas do CNJ'], ['sobr', 'Sobrestados', 'Sobrestados e suspensos'], ['mono', 'Monocráticas', 'Monocráticas terminativas: minutadas, assinadas e publicadas'], ['pautas', 'Votos e acórdãos', 'Votos e acórdãos: minutados, liberados e publicados, pela pauta']];
+  function vista() { return aberto('panel-mon') ? ((window.MutaMonitor && MutaMonitor.vista && MutaMonitor.vista()) || 'chegadas') : G.dec ? 'del' : 'gab'; }
   function chegadas() { var L = mon() && MutaMonitor.lista ? MutaMonitor.lista() || [] : []; return { n: L.length, urg: L.filter(function (x) { return x.urg; }).length }; }
   function modos() {
-    var q = quem(), v = vista(), B = [], c = chegadas();
-    /* 0.86.3 (pedido do gestor): Gabinete · Chegadas · Decisões (do Desembargador e do gestor) · Pautas, com a pauta no próprio botão */
-    if (pode(q)) B.push(['gab', 'Gabinete', 'Calendário, marcos e ausências']);
-    if (mon()) B.push(['chegadas', 'Chegadas' + (c.n ? ' ' + c.n : ''), c.n ? c.n + (c.n === 1 ? ' chegada' : ' chegadas') + (c.urg ? ', ' + c.urg + ' com urgência' : '') : 'Chegadas nas tarefas']);
-    if (pode(q)) { var nd = decN(); B.push(['dec', 'Decisões' + (nd.n ? ' ' + nd.n : ''), 'Decisões a assinar' + (nd.u ? ', ' + nd.u + ' com urgência' : '')]); }
-    if (mon()) B.push(['pautas', 'Pautas' + pautaRef(), 'Deliberações, solicitações e votos das pautas']);
-    /* 0.86.6 (pedido do gestor): quem vê cada subaba, num ícone padrão no fim da linha das subabas, que muda com a subaba */
-    var QV = { gab: 'o Gabinete', dec: 'as Decisões', chegadas: 'as Chegadas', pautas: 'as Pautas' };
-    var qOn = (v === 'chegadas' || v === 'pautas') ? !!(window.MutaMonitor && MutaMonitor.quemAberto && MutaMonitor.quemAberto()) : !!G.quem;
-    var qb = q.gestor && B.length > 1 ? '<button type="button" role="tab" class="gb-ic" data-gb="quem" data-ic="1" aria-selected="false" aria-pressed="' + qOn + '" title="Quem vê ' + QV[v] + '">' + svg('<path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/>', 15) + '</button>' : '';
-    var html = B.length > 1 ? B.map(function (b) { var bt = '<button type="button" role="tab" data-gb="' + b[0] + '" aria-selected="' + (v === b[0]) + '" title="' + esc(b[2]) + '"' + ((b[0] === 'chegadas' && c.urg) || (b[0] === 'dec' && decN().u) ? ' data-urg="1"' : '') + '>' + esc(b[1]) + '</button>'; return b[0] === 'pautas' ? bt + pautaSel() : bt; }).join('') + qb : '';
-    ['gb-modos', 'gb-modos-m'].forEach(function (id) { var n = $(id); if (n && n.innerHTML !== html) n.innerHTML = html; });
+    var q = quem(), v = vista(), c = chegadas(), nd = decN();
+    var G1 = pode(q) ? [['gab', 'Gabinete', 'Calendário, marcos e ausências'], ['del', 'Deliberações' + (nd.n ? ' ' + nd.n : ''), 'Deliberações da pauta e decisões a assinar' + (nd.u ? ', ' + nd.u + ' com urgência' : '')]] : [];
+    var G2 = mon() ? MV.map(function (x) { return x[0] === 'chegadas' ? [x[0], x[1] + (c.n ? ' ' + c.n : ''), c.n ? c.n + (c.n === 1 ? ' chegada' : ' chegadas') + (c.urg ? ', ' + c.urg + ' com urgência' : '') : x[2]] : x; }) : [];
+    var QV = { gab: 'o Gabinete', del: 'as Deliberações', chegadas: 'as Chegadas', sens: 'os Casos sensíveis', metas: 'as Metas', sobr: 'os Sobrestados', mono: 'as Monocráticas', pautas: 'os Votos e acórdãos' };
+    function linha(B, emMon) {
+      if (B.length < 2) return '';
+      var qOn = emMon ? !!(window.MutaMonitor && MutaMonitor.quemAberto && MutaMonitor.quemAberto()) : !!G.quem;
+      var qb = q.gestor ? '<button type="button" role="tab" class="gb-ic" data-gb="quem" data-ic="1" aria-selected="false" aria-pressed="' + qOn + '" title="Quem vê ' + (QV[v] || 'esta subaba') + '">' + svg('<path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/>', 15) + '</button>' : '';
+      return B.map(function (b) { var bt = '<button type="button" role="tab" data-gb="' + b[0] + '" aria-selected="' + (v === b[0]) + '" title="' + esc(b[2]) + '"' + ((b[0] === 'chegadas' && c.urg) || (b[0] === 'del' && nd.u) ? ' data-urg="1"' : '') + '>' + esc(b[1]) + '</button>'; return (b[0] === 'pautas' || b[0] === 'del') ? bt + pautaSel() : bt; }).join('') + qb;
+    }
+    var h1 = linha(G1, false), h2 = linha(G2, true);
+    var n1 = $('gb-modos'); if (n1 && n1.innerHTML !== h1) n1.innerHTML = h1;
+    var n2 = $('gb-modos-m'); if (n2 && n2.innerHTML !== h2) n2.innerHTML = h2;
     badge();
   }
   /* número no botão Gabinete do cabeçalho: as chegadas (vermelho com urgência), para quem vê o Monitoramento */
@@ -65,8 +69,9 @@
   function pautaSel() { var M = window.MutaMonitor; if (!M || !M.ativas) return ''; var A = M.ativas(), r = M.ref ? M.ref() : ''; if (!A.length) return '';
     return '<select class="gb-ref" data-gb-ref aria-label="Pauta" title="Pauta de referência">' + A.map(function (x) { return '<option value="' + esc(x.date) + '"' + (x.date === r ? ' selected' : '') + '>' + esc(ddmm(x.date)) + (x.naoPublicada ? '*' : '') + '</option>'; }).join('') + '</select>'; }
   function ir(v) {
-    if (v === 'quem') { var vv = vista(); if (vv === 'chegadas' || vv === 'pautas') { if (MutaMonitor.quem) MutaMonitor.quem(); } else { G.quem = !G.quem; pintar(); } modos(); return; }
-    if (v === 'gab' || v === 'dec') { G.dec = v === 'dec'; if (window.MutaAbas) MutaAbas.ir('gab'); pintar(); modos(); return; }
+    if (v === 'quem') { if (aberto('panel-mon')) { if (MutaMonitor.quem) MutaMonitor.quem(); } else { G.quem = !G.quem; pintar(); } modos(); return; }
+    if (v === 'dec') v = 'del';
+    if (v === 'gab' || v === 'del') { G.dec = v === 'del'; if (window.MutaAbas) MutaAbas.ir('gab'); pintar(); modos(); return; }
     if (!mon()) return;
     if (!aberto('panel-mon') && window.MutaAbas) MutaAbas.ir('mon');
     if (MutaMonitor.ir) MutaMonitor.ir(v);
@@ -75,7 +80,7 @@
   ['gb-modos', 'gb-modos-m'].forEach(function (id) {
     var n = $(id); if (!n) return;
     n.addEventListener('click', function (e) { var b = e.target.closest && e.target.closest('[data-gb]'); if (b) ir(b.dataset.gb); });
-    n.addEventListener('change', function (e) { var s = e.target.closest && e.target.closest('[data-gb-ref]'); if (s && window.MutaMonitor && MutaMonitor.trocarRef) { MutaMonitor.trocarRef(s.value); modos(); } });
+    n.addEventListener('change', function (e) { var s = e.target.closest && e.target.closest('[data-gb-ref]'); if (s && window.MutaMonitor && MutaMonitor.trocarRef) { MutaMonitor.trocarRef(s.value); modos(); if (G.dec) pintar(); } });
   });
   /* aberto pela navegação (prontuario.js › abrirAba): quem só vê o Monitoramento vai direto às Chegadas */
   function abrir(n) {
@@ -170,10 +175,11 @@
     if (x.erro && !j) { app.innerHTML = topo + '<p class="gbn-vz err">' + esc(x.erro) + '</p>'; return; }
     if (!j) { app.innerHTML = topo + '<p class="gbn-vz">Lendo o painel…</p>'; return; }
     /* 0.86.6: quem vê o Gabinete e as Decisões — regra fixa (Desembargador e gestor) */
-    if (G.quem) topo += '<div class="gbn-quem"><b>Quem vê ' + (G.dec ? 'as Decisões' : 'o Gabinete') + '</b><span>Desembargador e gestor. A regra é fixa, sem designação.</span></div>';
+    if (G.quem) topo += '<div class="gbn-quem"><b>Quem vê ' + (G.dec ? 'as Deliberações' : 'o Gabinete') + '</b><span>Desembargador e gestor. A regra é fixa, sem designação.</span></div>';
     var S = sessoes3(j), au = (j.ausencias || []).length;
     /* 0.86.3 (pedido do gestor): Decisões (subaba): as decisões a assinar, com urgência primeiro; o Para deliberar saiu do Gabinete */
-    if (G.dec) { app.innerHTML = topo + '<div class="gbn-delib gbn-dec">' + (window.MutaGestao && MutaGestao.decisoesHtml ? MutaGestao.decisoesHtml() : '') + '</div>'; return; }
+    /* 12/12/2026 (pedido do gestor): Deliberações = as da pauta (dúvidas, pedidos e votos para liberar, pela pauta escolhida no botão) e as decisões a assinar */
+    if (G.dec) { var MG = window.MutaGestao || {}; app.innerHTML = topo + '<div class="gbn-delib gbn-dec"><h3 class="gbn-dh">Pauta</h3>' + ((MG.pautaDelibHtml && MG.pautaDelibHtml()) || '<p class="muted">Nenhuma dúvida, pedido ou voto para liberar na pauta.</p>') + '<h3 class="gbn-dh">Decisões</h3>' + (MG.decisoesHtml ? MG.decisoesHtml() : '') + '</div>'; return; }
     app.innerHTML = topo +
       secao('gbn-cal', 'Calendário do <em>gabinete.</em>', 'produção por dia', calendario(j) +
         /* 0.86.3: as ausências num rodapé expansível do calendário, como eventos (Equipe e ausências saiu) */
