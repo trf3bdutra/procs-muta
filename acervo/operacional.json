@@ -6,7 +6,7 @@
   "arquivo": "acervo/fonte.json",
   "chave": "processo"
  },
- "atualizado_em": "2026-12-12T12:06:52.000Z",
+ "atualizado_em": "2026-12-12T12:07:17.913Z",
  "registros": [
   {
    "processo": "0000011-75.2025.4.03.6000",
@@ -162139,7 +162139,219 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-16T18:02:28.528Z"
+    "atualizado_em": "2026-12-12T12:07:17.913Z",
+    "Outras peças": [
+     {
+      "tipo": "Informação",
+      "ids": "402375782",
+      "data": "2026-10-05"
+     },
+     {
+      "tipo": "Contrarrazões (P CONTRARRAZÕES 3406283620 EM 05/10/2026 09:54:59)",
+      "ids": "402375481",
+      "data": "2026-10-05"
+     },
+     {
+      "tipo": "Ato ordinatório",
+      "ids": "402375480",
+      "data": "2026-09-25"
+     },
+     {
+      "tipo": "Apelação",
+      "ids": "402375478",
+      "data": "2026-08-19"
+     },
+     {
+      "tipo": "Custas (Comprovante de pagamento de Preparo)",
+      "ids": "402375479",
+      "data": "2026-08-19"
+     },
+     {
+      "tipo": "Sentença",
+      "ids": "402375477",
+      "data": "2026-08-01"
+     },
+     {
+      "tipo": "Despacho de Inspeção",
+      "ids": "402375476",
+      "data": "2026-05-22"
+     },
+     {
+      "tipo": "Contrarrazões",
+      "ids": "402375475",
+      "data": "2026-05-05"
+     },
+     {
+      "tipo": "Ato ordinatório",
+      "ids": "402375474",
+      "data": "2026-04-24"
+     },
+     {
+      "tipo": "Embargos de Declaração (P EMBARGOS DE DECLARAÇÃO 3069465972 EM 22/01/2026 17:10:30)",
+      "ids": "402375473",
+      "data": "2026-01-22"
+     },
+     {
+      "tipo": "Sentença",
+      "ids": "402375472",
+      "data": "2026-01-02"
+     },
+     {
+      "tipo": "Despacho de Inspeção",
+      "ids": "402375471",
+      "data": "2025-05-13"
+     },
+     {
+      "tipo": "Alegações Finais",
+      "ids": "402375470",
+      "data": "2025-02-03"
+     },
+     {
+      "tipo": "Petição intercorrente",
+      "ids": "402375469",
+      "data": "2024-12-17"
+     },
+     {
+      "tipo": "Petição intercorrente",
+      "ids": "402375468",
+      "data": "2024-12-17"
+     },
+     {
+      "tipo": "TERMO DE AUDIÊNCIA",
+      "ids": "402375464",
+      "data": "2024-12-11"
+     },
+     {
+      "tipo": "Outros Documentos (Parte 03 00h22m28s até 00h25m04s General 20241211 144335 Gravação de Reunião)",
+      "ids": "402375465",
+      "data": "2024-12-11"
+     },
+     {
+      "tipo": "Outros Documentos (Parte 01 00h00m00s até 00h11m14s General 20241211 144335 Gravação de Reunião)",
+      "ids": "402375466",
+      "data": "2024-12-11"
+     },
+     {
+      "tipo": "Outros Documentos (Parte 02 00h11m14s até 00h22m28s General 20241211 144335 Gravação de Reunião)",
+      "ids": "402375467",
+      "data": "2024-12-11"
+     },
+     {
+      "tipo": "Petição intercorrente",
+      "ids": "402375463",
+      "data": "2024-10-07"
+     },
+     {
+      "tipo": "Ato ordinatório",
+      "ids": "402375462",
+      "data": "2024-10-01"
+     },
+     {
+      "tipo": "Petição intercorrente",
+      "ids": "402375461",
+      "data": "2024-09-05"
+     },
+     {
+      "tipo": "Decisão",
+      "ids": "402375460",
+      "data": "2024-09-04"
+     },
+     {
+      "tipo": "Impugnação",
+      "ids": "402375458",
+      "data": "2024-08-26"
+     },
+     {
+      "tipo": "Documento Comprobatório (5001593 49.2021.4.03.6005 1717419736776 611800 Declaração Testemunhal)",
+      "ids": "402375459",
+      "data": "2024-08-26"
+     },
+     {
+      "tipo": "Ato ordinatório",
+      "ids": "402375457",
+      "data": "2024-08-01"
+     },
+     {
+      "tipo": "Contestação",
+      "ids": "402375454",
+      "data": "2024-07-19"
+     },
+     {
+      "tipo": "Documentos Diversos (sapiens.agu.gov.br documento 1564999488 a1)",
+      "ids": "402375455",
+      "data": "2024-07-19"
+     },
+     {
+      "tipo": "Documentos Diversos (60198db0c20f89ae4ee353b895ad17b2 a2)",
+      "ids": "402375456",
+      "data": "2024-07-19"
+     },
+     {
+      "tipo": "Comprovante de Recolhimento de Preparo",
+      "ids": "402375452",
+      "data": "2024-06-10"
+     },
+     {
+      "tipo": "Comprovante de Recolhimento de Preparo (CCF10062024)",
+      "ids": "402375453",
+      "data": "2024-06-10"
+     },
+     {
+      "tipo": "Despacho",
+      "ids": "402375451",
+      "data": "2024-06-04"
+     },
+     {
+      "tipo": "Certidão",
+      "ids": "402375450",
+      "data": "2024-06-04"
+     },
+     {
+      "tipo": "Petição Inicial",
+      "ids": "402375441",
+      "data": "2024-06-04"
+     },
+     {
+      "tipo": "Procuração/substabelecimento com reserva de poderes (ODILON PROC ATUAL)",
+      "ids": "402375442",
+      "data": "2024-06-04"
+     },
+     {
+      "tipo": "Documento Comprobatório (ODILON COMPROVANTES DE TELEFONIA, INTERNET E UNIMED)",
+      "ids": "402375443",
+      "data": "2024-06-04"
+     },
+     {
+      "tipo": "Documento Comprobatório (ODILON CERTIDÃO DE CASAMENTO)",
+      "ids": "402375444",
+      "data": "2024-06-04"
+     },
+     {
+      "tipo": "Documento Comprobatório (AUTOS N. 0002725 08.2016.403.6005 ODILON B. CARRAPATEIRA MANDADO DE SEGURANÇA)",
+      "ids": "402375445",
+      "data": "2024-06-04"
+     },
+     {
+      "tipo": "Documento Comprobatório (5001593 49.2021.4.03.6005 1717419736776 611800 processo integral até 03 06 2024)",
+      "ids": "402375446",
+      "data": "2024-06-04"
+     },
+     {
+      "tipo": "Documento Comprobatório (ODILON DOC. INCLUSÃO FP EXTERIOR)",
+      "ids": "402375447",
+      "data": "2024-06-04"
+     },
+     {
+      "tipo": "Outros Documentos (ODILON PORTARIA NOMEAÇÃO AG. ADMINIS)",
+      "ids": "402375448",
+      "data": "2024-06-04"
+     },
+     {
+      "tipo": "Outros Documentos (Odilon Reqto. Adm para reenquadramento Indeferimento)",
+      "ids": "402375449",
+      "data": "2024-06-04"
+     }
+    ]
    },
    "triagem": {
     "Urgência": "",
@@ -162225,7 +162437,8 @@
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
     "sessoes": []
-   }
+   },
+   "controles": {}
   },
   {
    "processo": "5000972-90.2023.4.03.6002",
