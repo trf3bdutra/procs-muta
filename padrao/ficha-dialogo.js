@@ -206,13 +206,19 @@ function render() {
   if (sel && sel.parentNode.scrollWidth > sel.parentNode.clientWidth) sel.parentNode.scrollLeft = sel.offsetLeft - (sel.parentNode.clientWidth - sel.offsetWidth) / 2;
   render._tab = ST.tab;
 }
+/* 12/12/2026 (pedido do gestor): o pronunciamento do processo com a cor registrada no vocabulário único (vocabulario.json › cores),
+   a mesma da HERO: acórdão, monocrática terminativa, interlocutória ou despacho */
+function fxPronCor(k) { var V0 = window.VOC, c = V0 && V0.cor ? V0.cor(k) : null; return c || { rotulo: k, cor: '#9aa3a6', texto: '#5b666a', claro: '#eef0ef' }; }
+function fxPron() { var d = S(val('producao', 'Destino')), t = S(val('producao', 'Mono - Tipo de ato')), k = d === 'Sessão' ? 'Acórdão' : d === 'Monocrática' ? (t || 'Decisão monocrática (art. 932)') : '';
+  if (!k) return ''; var c = fxPronCor(k);
+  return '<span class="fx-pron" title="Pronunciamento" style="display:inline-block;margin-left:8px;padding:1px 7px;border-radius:2px;border:1px solid ' + c.texto + ';background:' + c.claro + ';color:' + c.texto + ';font:600 10px/16px ui-monospace,SFMono-Regular,Consolas,monospace;letter-spacing:.08em;text-transform:uppercase;vertical-align:middle;white-space:nowrap">' + E(c.rotulo || k) + '</span>'; }
 function cabecalho() {
   var f = fo(), cl = S(f.classe_judicial || f.Classe || f['Descrição da Classe']), as = S(f.Assunto || f.Assunto_Principal || f.assunto_judicial);
   var partes = [S(f.polo_ativo || f.Polo_Ativo || f['Polo Ativo']), S(f.polo_passivo || f.Polo_Passivo || f['Polo Passivo'])].filter(Boolean).join(' × ');
   var L = ST.ad.lista || [], i = L.map(dg).indexOf(dg(ST.cnj));
   var nav = L.length > 1 && i >= 0 ? '<button type="button" class="fx-sq" data-fx="ant" title="Processo anterior (Alt+↑)">' + svg('back') + '</button><span class="fx-note">' + (i + 1) + ' de ' + L.length + '</span><button type="button" class="fx-sq" data-fx="prox" title="Próximo processo (Alt+↓)">' + svg('fwd') + '</button>' : '';
   return '<header class="fx-head"><span class="fx-ic">' + svg('ficha') + '</span>' +
-    '<div class="fx-tt"><span>' + E(['Ficha do processo', cl, as].filter(Boolean).join(' · ')) + '</span><div class="fx-num"><h2 id="fx-titulo">' + E(ST.cnj) + '</h2><button type="button" class="fx-sq" data-fx="copiar-num" aria-label="Copiar número do processo" title="Copiar número">' + svg('copy') + '</button></div>' + (partes ? '<small>' + E(partes) + '</small>' : '') + '</div>' +
+    '<div class="fx-tt"><span>' + E(['Ficha do processo', cl, as].filter(Boolean).join(' · ')) + '</span><div class="fx-num"><h2 id="fx-titulo">' + E(ST.cnj) + '</h2><button type="button" class="fx-sq" data-fx="copiar-num" aria-label="Copiar número do processo" title="Copiar número">' + svg('copy') + '</button>' + fxPron() + '</div>' + (partes ? '<small>' + E(partes) + '</small>' : '') + '</div>' +
     '<div class="fx-acts" role="group" aria-label="Ações da ficha">' + (window.CMTInteiroTeor && ST.d && !ST.err && (!ST.ad.leitura || ST.ad.teor) ? '<button type="button" class="fx-pill' + (ST.teor ? ' is-on' : '') + '" data-fx="teor" title="Importar o inteiro teor (.txt do PJe ou .md da extensão TecJustiça): lista os documentos e sugere os campos; grava só o que for confirmado">' + svg('txt') + 'Inteiro teor</button>' : '') + (ST.d && !ST.err ? '<button type="button" class="fx-pill" data-fx="teor-json" title="Baixar o inteiro teor extraído do PJe (.json): lista de peças com ID, tipo e data de juntada, e o texto de cada uma">' + svg('txt') + 'Baixar .json</button>' : '') + nav + '</div>' +
     '<button type="button" class="fx-sq fx-x" data-fx="fechar" aria-label="Fechar" title="Fechar (Esc)">' + svg('x') + '</button></header>';
 }
@@ -432,7 +438,7 @@ function campo(c) {
   if (ed) {
     var a = 'data-fx-k="' + E(id) + '" aria-label="' + E(c.rotulo) + '"';
     if (fxEquipeCampo(c)) body=fxEquipeInput(v,a,id);
-    else if (c.tipo === 'lista') { var O = c.opcoes || []; body = '<select ' + a + '><option value="">—</option>' + O.map(function (o) { return '<option' + (o === v ? ' selected' : '') + '>' + E(o) + '</option>'; }).join('') + (v && O.indexOf(v) < 0 ? '<option selected>' + E(v) + '</option>' : '') + '</select>'; }
+    else if (c.tipo === 'lista') { var O = c.opcoes || [], pc = id === 'producao.Mono - Tipo de ato' && v ? fxPronCor(v) : null; body = '<select ' + a + (pc ? ' style="border-left:4px solid ' + pc.cor + '"' : '') + '><option value="">—</option>' + O.map(function (o) { return '<option' + (o === v ? ' selected' : '') + '>' + E(o) + '</option>'; }).join('') + (v && O.indexOf(v) < 0 ? '<option selected>' + E(v) + '</option>' : '') + '</select>'; }
     else if (c.tipo === 'simnao') body = '<label class="fx-tg"><input type="checkbox" ' + a + (sim(v) ? ' checked' : '') + '><span>' + (sim(v) ? 'Sim' : 'Não') + '</span></label>';
     else if (c.tipo === 'data' && (!v || iso(v))) body = '<input type="date" ' + a + ' value="' + E(iso(v)) + '">';
     else if (c.tipo === 'numero') body = '<input type="number" ' + a + ' value="' + E(v) + '">';

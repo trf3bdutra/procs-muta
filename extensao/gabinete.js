@@ -2682,6 +2682,9 @@ function hpQuestoes(){var Q=hpQsLinhas();if(G.hpQsNova)Q=Q.concat(['']);if(!Q.le
     ta('triagem','Síntese Fática','Síntese fática','fatos relevantes do caso, em poucas linhas')+ta('triagem','Síntese Processual','Síntese processual','sentença, recurso e o que veio depois, com os IDs')+'</div></section>';}
 function hpQsGrava(){var L=Array.prototype.map.call(caixa.querySelectorAll('.hp-qsl [data-qs-i]'),function(x){return S(x.value);}).filter(Boolean);G.hpQsNova=false;marcar('triagem.Alegações',L.map(function(q,i){return (i+1)+'. '+q;}).join('\n'));agendar(800);}
 /* 0.88.3 (pedido do gestor): as pessoas (triagem e acompanhamento; minuta e correção/revisão) na linha do título da Etapa, à direita */
+function hpPrK(){var d=destGrav();if(d==='Sessão')return 'ac';if(d!=='Monocrática')return '';var t=pronNorm(V('producao','Mono - Tipo de ato'));
+  return t==='Decisão interlocutória'?'inter':t==='Despacho'?'desp':'term';}
+function hpPrClasse(){var k=hpPrK();return k?' hp-pr hp-pr-'+k:'';}
 function hpPess(E){return E.fase==='tri'?'<span class="hp-pess hp-pess2">'+hpPessoa('Destino - Confirmado por','Triagem','t','triagem')+hpPessoa('Responsável','Acompanhamento','a','origem')+'</span>':'<span class="hp-pess hp-pess2">'+hpPessoa('SERVIDOR','Minuta','m')+hpPessoa('CORRETOR',E.mono?'Revisão':'Correção','c')+'</span>';}
 function hpPessoa(k,rot,cl,sec){sec=sec||'producao';var n=S(V(sec,k)),ini=n.split(/\s+/).filter(Boolean).map(function(p){return p[0];}).join('').slice(0,2).toUpperCase()||'—';return '<div class="hp-pp hp-'+cl+'"><i class="hp-av" aria-hidden="true">'+esc(ini)+'</i>'+campoRot(sec,k,rot)+'</div>';}
 function hpAbas(){return '<div class="hp-tabs" role="tablist" aria-label="Partes do prontuário">'+HP_ABAS.map(function(a){var on=G.hp===a[0],sub='';
@@ -2750,8 +2753,9 @@ document.addEventListener('click',function(e){var b=e.target&&e.target.closest?e
 document.addEventListener('click',function(e){var t=e.target&&e.target.closest?e.target.closest('[data-pv-abrir-enc]'):null;if(!t||!hpAtivo())return;e.preventDefault();e.stopImmediatePropagation();if(window.MutaAbas)window.MutaAbas.ir('pront');G.hp='tri';G.aba='Processo';render();},true);
 document.addEventListener('click',function(e){var t=e.target&&e.target.closest?e.target.closest('#tab-min'):null;if(t)setTimeout(function(){hpCorretor();},0);});
 function hpRender(st0){if(G.hp==='caso'){G.hpVerso=true;G.hp='tri';}if(!G.hp||!HP_ABAS.some(function(a){return a[0]===G.hp;}))G.hp='tri';var corpo=hpCorpo(G.hp);
-  /* 0.88.7 (pedido do gestor): a cor da Minuta muda com o destino — acórdão em lilás, monocrática em roxo azulado (.hp-mono) */
-  return '<div class="hp'+(destino()==='monocratica'?' hp-mono':'')+'">'+hpCabeca()+hpAbas()+st0+'<div class="gbody hp-body" data-hp-aba="'+G.hp+'">'+corpo+'</div>'+hpFicha()+hpDock()+'</div>';}
+  /* 0.88.9 (pedido do gestor): o destaque do prontuário segue o pronunciamento (vocabulario.json › cores): acórdão, monocrática
+     terminativa, interlocutória ou despacho; sem destino, fica o padrão */
+  return '<div class="hp'+hpPrClasse()+'">'+hpCabeca()+hpAbas()+st0+'<div class="gbody hp-body" data-hp-aba="'+G.hp+'">'+corpo+'</div>'+hpFicha()+hpDock()+'</div>';}
 /* 0.86.7 (pedido do gestor) · faixa do pé do Prontuário no padrão da faixa da Conformidade (Produção): Acompanhamento
    (sinalizações) | Anotações (questões, sínteses e notas), cada uma expande o seu painel; abrir uma fecha a outra. */
 function hpDockAb(){if(G.hpDock==null){try{G.hpDock=localStorage.getItem('hero-pront-dock')||'';}catch(e){G.hpDock='';}}return G.hpDock;}

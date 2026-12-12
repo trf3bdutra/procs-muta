@@ -3188,11 +3188,6 @@ html body #gab#gab .hp-dock-b .hp-dock-nt :is(textarea,input[type=text]):focus{o
 #gab#gab .hp-tabs{display:grid!important;grid-template-columns:1fr 1fr}
 #gab#gab .hp-tabs>.hp-tab2{min-width:0;overflow:hidden}
 #gab#gab .hp-tab2 small{display:block;max-width:100%;box-sizing:border-box;padding:0 4px;text-align:center}
-/* 0.88.7 (pedido do gestor) · Minuta em roxo azulado: lilás no acórdão (colegiado), roxo mais azulado na monocrática */
-#gab{--k-min:hsl(262 42% 54%)!important;--k-min-c:hsl(262 55% 95%)!important}
-#gab .hp.hp-mono{--k-min:hsl(244 46% 52%)!important;--k-min-c:hsl(244 60% 95%)!important}
-html[data-tema=escuro] #gab{--k-min:hsl(262 55% 74%)!important;--k-min-c:hsl(262 28% 21%)!important}
-html[data-tema=escuro] #gab .hp.hp-mono{--k-min:hsl(244 60% 74%)!important;--k-min-c:hsl(244 28% 21%)!important}
 /* 0.88.7 (pedido do gestor) · dúvida e devolutiva no fluxo das etapas: forma cinza, no tom da linha; só o símbolo acende na cor; aberto, a borda ganha a cor */
 #gab#gab#gab .hp-ac[data-hp-ac]{background:var(--hp-card,#fff)!important;border:1px solid var(--hp-linha,#d8d3c6)!important}
 #gab#gab#gab .hp-ac[data-hp-ac=duv]{color:var(--k-duv)!important}
@@ -3200,46 +3195,38 @@ html[data-tema=escuro] #gab .hp.hp-mono{--k-min:hsl(244 60% 74%)!important;--k-m
 #gab#gab#gab .hp-ac[data-hp-ac=duv]:is(.on,:hover){border-color:var(--k-duv)!important;background:var(--k-duv-c)!important;color:var(--k-duv)!important}
 #gab#gab#gab .hp-ac[data-hp-ac=dev]:is(.on,:hover){border-color:var(--k-dev)!important;background:var(--k-dev-c)!important;color:var(--k-dev)!important}
 html[data-tema=escuro] #gab#gab#gab .hp-ac[data-hp-ac]{background:transparent!important;border-color:#1e3747!important}
-/* 0.88.7 (revisto, pedido do gestor) · Minuta num roxo opaco; Correção num azul próprio; na monocrática, o destaque do prontuário
-   (que é verde-petróleo, sobretudo no modo noturno) passa a azul forte, e a Revisão acompanha esse azul */
-#gab{--k-min:hsl(262 22% 52%)!important;--k-min-c:hsl(262 25% 95%)!important;--k-rev:hsl(200 52% 40%)!important;--k-rev-c:hsl(200 50% 94%)!important}
-#gab .hp.hp-mono{--k-min:hsl(262 22% 52%)!important;--k-min-c:hsl(262 25% 95%)!important;--k-rev:hsl(218 72% 44%)!important;--k-rev-c:hsl(218 70% 95%)!important;
- --hp-pet:#1d5fb4!important;--c2-g:#1d5fb4!important;--ex-g:#1d5fb4!important;--p53-accent:#1d5fb4!important;--p53-proc:#1d5fb4!important;--cmt-green:#1d5fb4!important;--hp-sel:#1d5fb4!important;--gb-g:#1d5fb4!important}
-html[data-tema=escuro] #gab{--k-min:hsl(262 26% 70%)!important;--k-min-c:hsl(262 16% 20%)!important;--k-rev:hsl(200 50% 64%)!important;--k-rev-c:hsl(200 30% 18%)!important}
-html[data-tema=escuro] #gab .hp.hp-mono{--k-min:hsl(262 26% 70%)!important;--k-min-c:hsl(262 16% 20%)!important;--k-rev:hsl(218 80% 70%)!important;--k-rev-c:hsl(218 35% 20%)!important;
- --hp-pet:#7fb0f2!important;--c2-g:#7fb0f2!important;--ex-g:#7fb0f2!important;--p53-accent:#7fb0f2!important;--p53-proc:#7fb0f2!important;--cmt-green:#7fb0f2!important;--hp-sel:#7fb0f2!important;--gb-g:#7fb0f2!important}
-
-/* 0.88.7 · monocrática: o verde-petróleo fixo do prontuário vira azul (cópias geradas das regras com a cor fixa, só dentro de .hp.hp-mono) */
-html body.hero-redesign-v53 #gab .hp.hp-mono .rt-b .pv-consulta-autos{display:inline-block;border:0!important;background:none!important;padding:0!important;color:var(--p53-accent,#1d5fb4)!important;text-decoration:underline;cursor:pointer;font-size:11px!important}
-#gab .hp.hp-mono{--hp-papel:#fbfaf5;--hp-card:#fff;--hp-linha:#d8d3c6;--hp-tinta:#203b39;--hp-apag:#5c6b67;--hp-pet:#1d5fb4;--hp-ouro:#a57829;--hp-verm:#a5382a;font-size:12px;color:var(--hp-tinta)}
-html[data-tema=escuro] #gab .hp.hp-mono{--hp-papel:#10222e;--hp-card:#132835;--hp-linha:#1e3747;--hp-tinta:#ebeff1;--hp-apag:#a7b3b9;--hp-pet:#7fb0f2;--hp-ouro:#e6c27a;--hp-verm:#f2a397}
-html[data-tema=escuro] #gab .hp.hp-mono{--hp-card:#132835;--hp-linha:#1e3747;--hp-pont:#25465a;--hp-ctl:#2c4d61;--hp-rot:#a7b3b9;--hp-ouro2:#e6c27a;--hp-sel:#7fb0f2;--hp-cnj:#ebeff1}
-#gab .hp.hp-mono .hp-cs.sp{border-left-color:#1d5fb4}
-html body.hero-redesign-v53 #gab .hp.hp-mono .hp-card{--ex-p:#fbfaf5;--ex-p2:#ece9df;--ex-l:#d8d3c6;--ex-l2:#c8c3b6;--ex-i:#203b39;--ex-m:#5d6b72;--ex-g:#1d5fb4;--ex-o:#a57829;--ex-o2:#805b18;--ex-w:#fff;--ex-r:#b3261e;--ex-mono:SFMono-Regular,Consolas,"Liberation Mono",ui-monospace,monospace}
-html[data-tema=escuro] body.hero-redesign-v53 #gab .hp.hp-mono .hp-card{--ex-p:#10222e;--ex-p2:#132835;--ex-l:#1e3747;--ex-l2:#2c4a5c;--ex-i:#ebeff1;--ex-m:#a7a8a9;--ex-g:#7fb0f2;--ex-o:#e6c27a;--ex-o2:#e6c27a;--ex-w:#0a1821;--ex-r:#f2a397}
-#gab .hp.hp-mono .hp-eth .hp-fase{margin-left:6px;letter-spacing:.12em;color:var(--hp-pet,#1d5fb4)}
-#gab .hp.hp-mono .cf-dq-ic{display:grid;place-items:center;width:32px;height:32px;box-sizing:border-box;border:1px solid var(--p53-line,#d8d3c6);border-radius:7px;color:var(--hp-pet,#1d5fb4)}
-#gab .hp.hp-mono .cf-dq-x:hover{color:var(--hp-tinta,#203b39);border-color:var(--hp-pet,#1d5fb4)}
-#gab .hp.hp-mono .cf-dq-f select:focus,#gab .hp.hp-mono .cf-dq-f input:focus,#gab .hp.hp-mono .cf-dq-f textarea:focus{outline:2px solid var(--hp-pet,#1d5fb4);outline-offset:-1px}
-#gab .hp.hp-mono .hp-acp .cf-acao-h b svg{color:var(--hp-pet,#1d5fb4)}
-#gab .hp.hp-mono .hp-acp>div>.cf-acao-card,#gab .hp.hp-mono .hp-acp>.cf-acao-card{background-color:#fbfaf5;background-image:radial-gradient(rgba(32,59,57,.085) 1px,transparent 1px);background-size:13px 13px;border:1px solid #d8d3c6;border-top:2px solid #1d5fb4;border-radius:3px;box-shadow:0 3px 10px rgba(32,59,57,.08)}
-#gab .hp.hp-mono .hp-acp>div>.cf-acao-card::before,#gab .hp.hp-mono .hp-acp>.cf-acao-card::before{background:#1d5fb4;border:0;top:-6px;width:10px;height:10px}
-#gab .hp.hp-mono .hp-acp .cf-acao-x:hover{color:#1d5fb4;text-decoration:underline}
-html[data-tema=escuro] #gab .hp.hp-mono .hp-acp>div>.cf-acao-card,html[data-tema=escuro] #gab .hp.hp-mono .hp-acp>.cf-acao-card{background-color:#10222e;background-image:radial-gradient(rgba(235,239,241,.075) 1px,transparent 1px);border-color:#1e3747;border-top-color:#7fb0f2}
-html[data-tema=escuro] #gab .hp.hp-mono .hp-acp>div>.cf-acao-card::before{background:#7fb0f2}
-#gab .hp.hp-mono .hp-dhip .pm-ch.on{background:#1d5fb4;border-color:#1d5fb4;color:#fff}
-#gab .hp.hp-mono .hp-cab2 .hp-card{--c2-l:var(--ex-l,#d8d3c6);--c2-i:var(--ex-i,#203b39);--c2-m:var(--ex-m,#5d6b72);--c2-g:var(--ex-g,#1d5fb4);--c2-o:var(--ex-o,#a57829);--c2-p:var(--ex-p,#fbfaf5);--c2-w:var(--ex-w,#fff);--c2-mono:SFMono-Regular,Consolas,"Liberation Mono",ui-monospace,monospace;padding:0;border:1px solid var(--c2-l);border-radius:3px;background:var(--c2-p);overflow:hidden}
-html[data-tema=escuro] #gab .hp.hp-mono .hp-cab2 .hp-tg2 b{background:#7fb0f2;color:#0a1821}
-html[data-tema=escuro] #gab .hp.hp-mono .hp-e.k-env,html[data-tema=escuro] #gab .hp.hp-mono .hp-e.k-ass{--hp-pet:#7fb0f2}
-#gab .hp.hp-mono .hp-cab2 .hp-at.hp-mn .hp-at-i{color:#1d5fb4}
-#gab .hp.hp-mono .hp-snres.on{background:#1d5fb4;border-color:#1d5fb4;color:#fff}
-#gab .hp.hp-mono .hp-sn-novo{all:unset;cursor:pointer;flex:none;display:grid;place-items:center;width:20px;height:20px;border-radius:2px;background:#1d5fb4;color:#fff;font:600 14px/1 Figtree,system-ui,sans-serif}
-#gab .hp.hp-mono .hp-pre-at li{border-left-color:#1d5fb4}
-#gab .hp.hp-mono .hp-pre-ok,#gab .hp.hp-mono .hp-pre-x{border:0;background:none;cursor:pointer;color:#1d5fb4;font-size:13px;padding:0 2px;line-height:1}
-#gab .hp.hp-mono .hp-sg-msg{margin:4px 0 0;font:400 11px Inter,system-ui,sans-serif;color:#1d5fb4}
-#gab#gab .hp.hp-mono .hp-cab2 .hp-vira{margin-left:auto;display:inline-flex;align-items:center;gap:4px;padding:2px 7px;border:1px solid var(--c2-l,#d8d3c6);border-radius:2px;background:var(--c2-w,#fff);font:600 10px/1.2 Inter,system-ui,sans-serif;color:var(--c2-g,#1d5fb4);cursor:pointer}
-#gab#gab .hp.hp-mono .hp-cab2 .hp-vira:hover,#gab#gab .hp.hp-mono .hp-cab2 .hp-vira.on{border-color:var(--c2-g,#1d5fb4)}
-#gab#gab .hp.hp-mono .hp-cab2 .hp-sl-a{all:unset;cursor:pointer;display:inline-grid;place-items:center;width:22px;height:22px;border:1px solid var(--c2-l,#d8d3c6);border-radius:2px;background:var(--c2-w,#fff);font:600 14px/1 Inter,system-ui,sans-serif;color:var(--c2-g,#1d5fb4)}
-#gab .hp.hp-mono .hp-mais-l .hp-mais-sel{height:24px;max-width:100%;padding:0 6px;border:1px dashed var(--hp-linha,#d8d3c6);border-radius:2px;background:transparent;font:500 11px Inter,system-ui,sans-serif;color:var(--hp-verde,#1d5fb4);cursor:pointer}
-#gab#gab .hp.hp-mono .hp-pre2 .hp-pdc-tp{height:24px;margin:4px 0 0;border:1px dashed var(--hp-linha,#d8d3c6);border-radius:2px;background:transparent;font:500 11px Inter,system-ui,sans-serif;color:var(--hp-verde,#1d5fb4)}
-#gab .hp.hp-mono .hp-pre2 .hp-pdc-at b{font-weight:650;color:var(--hp-pet,#1d5fb4)}
+/* 0.88.9 (pedido do gestor) · cores registradas no vocabulário único (padrao/vocabulario.json › cores): Minuta #6c66d8, Revisão
+   #6687d8 (texto #4a71d1); o destaque do prontuário segue o pronunciamento — monocrática terminativa #3360b4, interlocutória #3391b4
+   (texto #2c7e9c), despacho #33b4a3 (texto #258478), acórdão #33b46d (texto #258450); no modo noturno, as versões claras (.hp-pr-*) */
+#gab{--k-min:#6c66d8!important;--k-min-c:#ebebfa!important;--k-rev:#4a71d1!important;--k-rev-c:#ebeffa!important}
+html[data-tema=escuro] #gab{--k-min:#928de2!important;--k-min-c:#23223a!important;--k-rev:#8da6e2!important;--k-rev-c:#22293a!important}
+#gab .hp.hp-pr-term{--hp-acc:#3360b4;--hp-acc-c:#ebf0f9}#gab .hp.hp-pr-inter{--hp-acc:#2c7e9c;--hp-acc-c:#ebf6f9}#gab .hp.hp-pr-desp{--hp-acc:#258478;--hp-acc-c:#ebf9f7}#gab .hp.hp-pr-ac{--hp-acc:#258450;--hp-acc-c:#ebf9f2}
+html[data-tema=escuro] #gab .hp.hp-pr-term{--hp-acc:#90acdf;--hp-acc-c:#222a39}html[data-tema=escuro] #gab .hp.hp-pr-inter{--hp-acc:#90cadf;--hp-acc-c:#223339}html[data-tema=escuro] #gab .hp.hp-pr-desp{--hp-acc:#90dfd5;--hp-acc-c:#223936}html[data-tema=escuro] #gab .hp.hp-pr-ac{--hp-acc:#90dfb4;--hp-acc-c:#22392d}
+#gab .hp.hp-pr,html[data-tema=escuro] #gab .hp.hp-pr{--hp-pet:var(--hp-acc)!important;--c2-g:var(--hp-acc)!important;--ex-g:var(--hp-acc)!important;--p53-accent:var(--hp-acc)!important;--p53-proc:var(--hp-acc)!important;--cmt-green:var(--hp-acc)!important;--hp-sel:var(--hp-acc)!important;--gb-g:var(--hp-acc)!important}
+/* cópias geradas: as regras com o verde-petróleo fixo, só com a declaração da cor, passam à cor do pronunciamento dentro de .hp.hp-pr */
+html body.hero-redesign-v53 #gab .hp.hp-pr .rt-b .pv-consulta-autos{color:var(--p53-accent,var(--hp-acc))!important}
+#gab .hp.hp-pr .hp-cs.sp{border-left-color:var(--hp-acc)}
+#gab .hp.hp-pr .hp-eth .hp-fase{color:var(--hp-pet,var(--hp-acc))}
+#gab .hp.hp-pr .cf-dq-ic{color:var(--hp-pet,var(--hp-acc))}
+#gab .hp.hp-pr .cf-dq-x:hover{border-color:var(--hp-pet,var(--hp-acc))}
+#gab .hp.hp-pr .cf-dq-f select:focus,#gab .hp.hp-pr .cf-dq-f input:focus,#gab .hp.hp-pr .cf-dq-f textarea:focus{outline:2px solid var(--hp-pet,var(--hp-acc))}
+#gab .hp.hp-pr .hp-acp .cf-acao-h b svg{color:var(--hp-pet,var(--hp-acc))}
+#gab .hp.hp-pr .hp-acp>div>.cf-acao-card,#gab .hp.hp-pr .hp-acp>.cf-acao-card{border-top:2px solid var(--hp-acc)}
+#gab .hp.hp-pr .hp-acp>div>.cf-acao-card::before,#gab .hp.hp-pr .hp-acp>.cf-acao-card::before{background:var(--hp-acc)}
+#gab .hp.hp-pr .hp-acp .cf-acao-x:hover{color:var(--hp-acc)}
+html[data-tema=escuro] #gab .hp.hp-pr .hp-acp>div>.cf-acao-card,html[data-tema=escuro] #gab .hp.hp-pr .hp-acp>.cf-acao-card{border-top-color:var(--hp-acc)}
+html[data-tema=escuro] #gab .hp.hp-pr .hp-acp>div>.cf-acao-card::before{background:var(--hp-acc)}
+#gab .hp.hp-pr .hp-dhip .pm-ch.on{background:var(--hp-acc);border-color:var(--hp-acc)}
+html[data-tema=escuro] #gab .hp.hp-pr .hp-cab2 .hp-tg2 b{background:var(--hp-acc)}
+#gab .hp.hp-pr .hp-cab2 .hp-at.hp-mn .hp-at-i{color:var(--hp-acc)}
+#gab .hp.hp-pr .hp-snres.on{background:var(--hp-acc);border-color:var(--hp-acc)}
+#gab .hp.hp-pr .hp-sn-novo{background:var(--hp-acc)}
+#gab .hp.hp-pr .hp-pre-at li{border-left-color:var(--hp-acc)}
+#gab .hp.hp-pr .hp-pre-ok,#gab .hp.hp-pr .hp-pre-x{color:var(--hp-acc)}
+#gab .hp.hp-pr .hp-sg-msg{color:var(--hp-acc)}
+#gab#gab .hp.hp-pr .hp-cab2 .hp-vira{color:var(--c2-g,var(--hp-acc))}
+#gab#gab .hp.hp-pr .hp-cab2 .hp-vira:hover,#gab#gab .hp.hp-pr .hp-cab2 .hp-vira.on{border-color:var(--c2-g,var(--hp-acc))}
+#gab#gab .hp.hp-pr .hp-cab2 .hp-sl-a{color:var(--c2-g,var(--hp-acc))}
+#gab .hp.hp-pr .hp-mais-l .hp-mais-sel{color:var(--hp-verde,var(--hp-acc))}
+#gab#gab .hp.hp-pr .hp-pre2 .hp-pdc-tp{color:var(--hp-verde,var(--hp-acc))}
+#gab .hp.hp-pr .hp-pre2 .hp-pdc-at b{color:var(--hp-pet,var(--hp-acc))}

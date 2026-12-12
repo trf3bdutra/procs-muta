@@ -177,11 +177,20 @@
         ['Pendência de instrução', 'falta providência para julgar. Em regra, despacho determinando a providência às partes ou à secretaria; em alternativa, ato que o próprio gabinete faz em paralelo.'],
         ['Pendência de apreciação', 'pedido ainda não apreciado — em regra, tutela ou liminar (constam dos agrupadores do PJe). Pede decisão interlocutória; eventualmente, terminativa, quando o caso já permitir.'],
         ['Registro', 'tipo da pendência, do que se trata e situação (pendente ou apreciada). O ato prévio fica vinculado à pendência que resolve.']]) +
-      card('Onde aparece', 'em implantação', [
-        ['Cabeçalho do prontuário', 'quadro Apreciação ao lado do art. 932, conciso: "sem pendência" ou "pendente · tutela"; leva ao Encaminhamento. Não integra o quadro do destino.'],
+      card('Onde aparece', 'HERO 0.88', [
+        ['Cabeçalho do prontuário', 'quadro Apreciação ao lado do art. 932, conciso: "nenhuma" ou "pendente · tutela"; leva ao Encaminhamento. Não integra o quadro do destino.'],
         ['Encaminhamento', 'pendências de instrução e de apreciação, cada uma com o ato que a resolve.'],
         ['Ficha do processo', 'os mesmos campos, para o Ex Officio, o Caput, a planilha e os relatórios.'],
-        ['PJe', 'o agrupador de pedidos não apreciados sugere a pendência de apreciação, sem gravar sozinho [VALIDAR o nome do agrupador].']]); }
+        ['PJe', 'o agrupador de pedidos não apreciados sugere a pendência de apreciação, sem gravar sozinho [VALIDAR o nome do agrupador] (ainda não implantado).']]) + cores(); }
+  /* 12/12/2026 (pedido do gestor): cores das etapas e dos pronunciamentos, registradas no vocabulário único (padrao/vocabulario.json › cores)
+     e usadas na HERO (destaque do prontuário pelo pronunciamento), na ficha do processo e nas demais telas */
+  function cores() {
+    var C = (window.VOC && VOC.cores) || {}, E = C.etapas || {}, P = C.pronunciamentos || {};
+    var sw = function (x) { return '<span style="display:inline-block;width:14px;height:14px;border-radius:2px;background:' + esc(x.cor) + ';vertical-align:-2px;margin-right:6px"></span>'; };
+    var lin = function (x, d) { return '<div class="rg-tl"><b>' + sw(x) + esc(x.rotulo) + '</b><span>' + esc(d) + ' · cor ' + esc(x.cor) + (x.texto && x.texto !== x.cor ? ' · texto ' + esc(x.texto) : '') + ' · noturno ' + esc(x.noturno) + '</span></div>'; };
+    var h = Object.keys(E).map(function (k) { return lin(E[k], 'etapa'); }).join('') + Object.keys(P).map(function (k) { return lin(P[k], 'pronunciamento (' + k + ')'); }).join('');
+    return '<div class="rg-card"><b>Cores<small>as mesmas na HERO, na ficha do processo, no Ex Officio e no Caput</small></b>' + (h || '<p class="rg-n">Vocabulário único não carregado nesta página.</p>') +
+      '<p class="rg-n">A cor vale para preenchimentos, ícones e faixas; o "texto" é o tom para rótulos sobre fundo claro (contraste de pelo menos 4,5). No prontuário da HERO, o destaque segue o pronunciamento do processo.</p></div>'; }
   function tl(L) { return L.map(function (x) { return '<div class="rg-tl"><b>' + esc(x[0]) + '</b><span>' + esc(x[1]) + '</span></div>'; }).join(''); }
   /* telas do motor que abrem DENTRO do diálogo (no lugar do conteúdo da seção), sem fechar as regras gerais */
   var EMB = { desig: 'Quem recebe em cada critério' }, EMBF = null;

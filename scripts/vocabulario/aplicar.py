@@ -29,7 +29,7 @@ def grava(p, txt, antes):
 # 1. módulo JS com os dados
 pj = R / 'padrao/vocabulario.js'
 js0 = pj.read_text(encoding='utf-8')
-dados = json.dumps({'versao': D['versao'], 'campos': {k: {'rotulo': f['rotulo'], 'opcoes': f['opcoes'], 'sinonimos': f['sinonimos']}
+dados = json.dumps({'versao': D['versao'], 'cores': D.get('cores', {}), 'campos': {k: {'rotulo': f['rotulo'], 'opcoes': f['opcoes'], 'sinonimos': f['sinonimos']}
                                                      for k, f in D['campos'].items()}}, ensure_ascii=False, separators=(',', ':'))
 js = re.sub(r'/\*VOC-DADOS\*/.*?/\*VOC-FIM\*/', lambda m: '/*VOC-DADOS*/' + dados + '/*VOC-FIM*/', js0, flags=re.S)
 grava(pj, js, js0)

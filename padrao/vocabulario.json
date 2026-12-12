@@ -2,6 +2,59 @@
   "schema": "vocabulario-gabinete",
   "versao": "1.0.0",
   "descricao": "Vocabulário único do gabinete para os campos de triagem que aparecem em mais de uma tela: ficha do processo (operacional), prontuário das pautas (cartões), coleções e triagem do Caput. Cada valor tem uma classe (regular, pendente, irregular, na) que as regras leem no lugar do texto. 'sinonimos' converte valores antigos; 'contexto' resolve os genéricos antigos ('Dispensado', 'Isento (DPU/ente público)', 'Dispensada (proc. público/DPU)') pelos campos AJG e DPU. Gerado e aplicado por scripts/vocabulario/aplicar.py.",
+  "cores": {
+    "nota": "12/12/2026 (pedido do gestor) · cores das etapas e dos pronunciamentos, as mesmas na HERO, na ficha do processo, no Ex Officio e no Caput. cor: preenchimento, ícone e faixa; texto: rótulo sobre fundo claro (contraste de pelo menos 4,5); claro: fundo claro; noturno: no modo noturno.",
+    "etapas": {
+      "minuta": {
+        "rotulo": "Minuta",
+        "cor": "#6c66d8",
+        "texto": "#6c66d8",
+        "claro": "#ebebfa",
+        "noturno": "#928de2"
+      },
+      "revisao": {
+        "rotulo": "Revisão / correção",
+        "cor": "#6687d8",
+        "texto": "#4a71d1",
+        "claro": "#ebeffa",
+        "noturno": "#8da6e2"
+      }
+    },
+    "pronunciamentos": {
+      "Decisão monocrática (art. 932)": {
+        "k": "term",
+        "rotulo": "Decisão monocrática terminativa",
+        "cor": "#3360b4",
+        "texto": "#3360b4",
+        "claro": "#ebf0f9",
+        "noturno": "#90acdf"
+      },
+      "Decisão interlocutória": {
+        "k": "inter",
+        "rotulo": "Decisão interlocutória",
+        "cor": "#3391b4",
+        "texto": "#2c7e9c",
+        "claro": "#ebf6f9",
+        "noturno": "#90cadf"
+      },
+      "Despacho": {
+        "k": "desp",
+        "rotulo": "Despacho",
+        "cor": "#33b4a3",
+        "texto": "#258478",
+        "claro": "#ebf9f7",
+        "noturno": "#90dfd5"
+      },
+      "Acórdão": {
+        "k": "ac",
+        "rotulo": "Acórdão",
+        "cor": "#33b46d",
+        "texto": "#258450",
+        "claro": "#ebf9f2",
+        "noturno": "#90dfb4"
+      }
+    }
+  },
   "campos": {
     "tempest": {
       "rotulo": "Tempestividade",
