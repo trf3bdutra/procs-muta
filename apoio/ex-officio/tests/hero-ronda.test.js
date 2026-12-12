@@ -136,7 +136,8 @@ test('0.83.12: ronda integrada às etapas do Controle de pauta (só registra a l
 /* 0.83.12 · Monitoramento em duas abas: Chegadas (tarefas e triagem) | Pautas (deliberações e estado de cada voto) */
 test('Monitoramento: abas Chegadas e Pautas; estado de cada voto app × PJe', () => {
   const mon = ler('extensao/monitor.js'), r = ler('extensao/ronda.js'), g = ler('extensao/gestao.js'), css = ler('extensao/hero-design.css');
-  assert.match(mon, /seg\('chegadas', 'Chegadas'/); assert.match(mon, /seg\('pautas', 'Pautas'/);
+  /* 0.83.17: Chegadas e Pauta são botões do cabeçalho (#tu-mon), com o seletor da sessão no botão Pauta */
+  assert.match(mon, /data-tu-mon="chegadas"/); assert.match(mon, /data-tu-mon="pautas"/); assert.match(mon, /data-tu-ref aria-label="Sessão da pauta"/);
   assert.match(mon, /Tarefas de chegada/); assert.match(mon, /Triagem das chegadas · inteiro teor, categorização e ficha/);
   assert.match(mon, /\/api\/pauta\?fichas='/); assert.match(mon, /'Deliberações'|>Deliberações</); assert.match(mon, />Solicitações</);
   ['Retirada', 'Adiamento', 'Inclusão', 'Dúvidas', 'Sust. oral', 'Videoconf.', 'Preferência'].forEach(t => assert.ok(mon.includes("'" + t + "'"), t));
@@ -169,7 +170,9 @@ test('Cabeçalho e rodapé da HERO; pauta de referência no Monitoramento', () =
   assert.match(g, /var no=mon\?\['tab-mon','Monitoramento'\]:\['tab-pauta','Controle de pauta'\]/);
   assert.match(g, /\['tab-pront','tab-min','tab-acervo','tab-dil'\]/, 'Diligências no rodapé, sem Pauta'); assert.match(g, /pa\.hidden=!q\.on\|\|mon/, 'quem vê o Monitoramento não tem o botão Pauta');
   assert.match(g, /document\.querySelector\('#tu-main \.hero-header-utilities'\)/); assert.match(gb, /if\(comBtn&&on\)utils\.appendChild\(comBtn\)/);
-  assert.match(mon, /data-mo-ref aria-label="Pauta de referência"/); assert.match(mon, /https:\/\/www\.gabinete-cmt\.com\/#controle:' \+ esc\(ref\)/);
+  assert.match(mon, /https:\/\/www\.gabinete-cmt\.com\/#controle:' \+ esc\(ref\)/);
+  assert.doesNotMatch(mon, /localStorage\.getItem\('hero-mon-ref'\)/, 'a pauta de referência começa sempre na próxima');
+  assert.match(g, /MutaMonitor\.cabecalho\(\)/); assert.match(g, /function comPop\(s\)/); assert.match(ler('extensao/prontuario.js'), /NOMES\[i\]==='del'&&!comCompleta&&window\.MutaGestao&&MutaGestao\.comPop/);
   assert.match(r, /function refDe\(A\)/); assert.match(r, /'Pauta de referência'/);
 });
 

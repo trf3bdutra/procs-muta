@@ -171,6 +171,7 @@ function selectTab(tabs,idx){var active=tabs[idx],target=active.getAttribute('ar
 var mainTabs=[$('tab-pront'),$('tab-min'),$('tab-acervo'),$('tab-par'),$('tab-ajuda'),$('tab-dil'),$('tab-del'),$('tab-ctl'),$('tab-pauta'),$('tab-modelos'),$('tab-urg'),$('tab-mon')];
 var NOMES=['pront','min','ementario','par','ajuda','dil','del','ctl','pauta','modelos','urg','mon'];
 var ALIAS={processo:'pront',tri:'pront',lote:'min',cmp:'min',conf:'min',ger:'min',acervo:'ementario',diligencias:'dil',deliberacoes:'del',urgencias:'del',gabinete:'gab',controle:'ctl'};
+var comCompleta=false;
 function abrirAba(i,escolha){
   if(NOMES[i]==='urg')i=NOMES.indexOf('del'); /* 0.80.1: urgências só nas Notificações */
   if(['dil','del','urg','gab'].includes(NOMES[i])){
@@ -178,6 +179,8 @@ function abrirAba(i,escolha){
     if(!u||u.estado!=='on'||(NOMES[i]!=='del'&&NOMES[i]!=='dil'&&!(u.gestor||u.perfil==='desembargador')))return; /* 0.83: Diligências para todos que entram, como no app */
   }
   if(NOMES[i]==='mon'&&!(window.MutaPerfil&&MutaPerfil.monitor()))return;
+  /* 0.83.17: a Comunicação abre num balão sob o botão do cabeçalho (gestao.js › comPop); a completa, por MutaAbas.comunicacao */
+  if(NOMES[i]==='del'&&!comCompleta&&window.MutaGestao&&MutaGestao.comPop){MutaGestao.comPop();return;}
   /* 0.82.17: o botão Pauta abre o Controle de pauta do site (gabinete-cmt.com/#controle); Solicitações e Sustentações ficam no Monitoramento */
   if(NOMES[i]==='pauta'){var up=((window.Muta&&Muta.SITE)||'https://gabinete-cmt.com')+'/#controle';try{if(window.chrome&&chrome.tabs&&chrome.tabs.create){chrome.tabs.create({url:up});return;}}catch(e){}window.open(up,'_blank','noopener');return;}
   selectTab(mainTabs,i);var n=NOMES[i];
@@ -203,7 +206,7 @@ function abrirAba(i,escolha){
 }
 wireTabs(mainTabs,function(i){abrirAba(i,true);});
 document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('[data-emd]');if(!b)return;var i=NOMES.indexOf(b.dataset.emd);if(i>=0)abrirAba(i);});
-window.MutaAbas={sincronizarProntuario:function(grupo){var p=$('panel-pront');if(!p||p.hidden)return;var i=NOMES.indexOf('pront');if(i>=0)selectTab(mainTabs,i);},ir:function(nome){if(nome==='ger'&&document.body.classList.contains('hero-redesign-v53')){abrirAba(NOMES.indexOf('pront'));if(window.MutaGabinete){if(window.MutaGabinete.irGerador)window.MutaGabinete.irGerador();else window.MutaGabinete.ir('Produção');}return;}var alvo=ALIAS[nome]||nome,i=NOMES.indexOf(alvo);if(i<0)return;abrirAba(i);if((nome==='tri'||nome==='processo')&&window.MutaGabinete&&window.MutaGabinete.ir)window.MutaGabinete.ir(nome==='tri'?'Triagem':'Resumo');if((nome==='ger'||nome==='cmp'||nome==='conf')&&window.MutaGerador&&window.MutaGerador.modo)window.MutaGerador.modo(nome);}};
+window.MutaAbas={comunicacao:function(){comCompleta=true;try{abrirAba(NOMES.indexOf('del'));}finally{comCompleta=false;}},sincronizarProntuario:function(grupo){var p=$('panel-pront');if(!p||p.hidden)return;var i=NOMES.indexOf('pront');if(i>=0)selectTab(mainTabs,i);},ir:function(nome){if(nome==='ger'&&document.body.classList.contains('hero-redesign-v53')){abrirAba(NOMES.indexOf('pront'));if(window.MutaGabinete){if(window.MutaGabinete.irGerador)window.MutaGabinete.irGerador();else window.MutaGabinete.ir('Produção');}return;}var alvo=ALIAS[nome]||nome,i=NOMES.indexOf(alvo);if(i<0)return;abrirAba(i);if((nome==='tri'||nome==='processo')&&window.MutaGabinete&&window.MutaGabinete.ir)window.MutaGabinete.ir(nome==='tri'?'Triagem':'Resumo');if((nome==='ger'||nome==='cmp'||nome==='conf')&&window.MutaGerador&&window.MutaGerador.modo)window.MutaGerador.modo(nome);}};
 (function(){var v=$('aj-volta');if(v)v.addEventListener('click',function(){abrirAba(0);});})();
 document.addEventListener('DOMContentLoaded',function(){var h=location.hash.replace('#','');var i=NOMES.indexOf(ALIAS[h]||h);if(i>0)abrirAba(i);});
 var modeTabs=[$('mode-tri'),$('mode-pro')];

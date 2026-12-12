@@ -1641,3 +1641,51 @@ html[data-tema=escuro] #mon-vistas .mo-ref select{background:#132835;color:#e6c2
 /* fim do bloco 0.83.14 */
 /* 0.83.16 · seta da faixa dos votos igual à da Conformidade no painel universal */
 #panel-mon #mon-radar>summary .hero-conf-chevron{border-top:0!important;border-left:0!important;background:none!important}
+
+/* 0.83.17 · cabeçalho: Chegadas e Pauta (com o seletor da sessão) no lugar do botão Monitoramento (monitor.js › pintarCab) */
+html body #tu-gestao>#tab-mon.tu-oculto{display:none!important}
+html body #tu-gestao>#tu-mon{display:contents}
+html body.hero-redesign-v53 #topo-u>.tu-gestao .tu-mon-b{
+ flex:0 0 auto;display:inline-flex!important;flex-direction:row!important;align-items:center;gap:3px;min-height:26px;height:26px;
+ padding:2px 4px;border:0;border-radius:2px;background:transparent;color:var(--cmt-muted);font:500 10px/1.2 var(--cmt-font,system-ui);white-space:nowrap;cursor:pointer
+}
+html body.hero-redesign-v53 #topo-u>.tu-gestao .tu-mon-b[aria-selected=true]{background:var(--hero-nav-white,#fff);box-shadow:inset 0 -2px var(--cmt-gold);color:var(--cmt-ink)}
+html body.hero-redesign-v53 #topo-u>.tu-gestao .tu-mon-b .nav-icon{display:grid;place-items:center;width:13px;height:13px;flex:none}
+html body.hero-redesign-v53 #topo-u>.tu-gestao .tu-mon-b .nav-icon svg{width:13px;height:13px}
+html body.hero-redesign-v53 #topo-u>.tu-gestao .tu-mon-b .nav-text b{font-size:10px;font-weight:600}
+html body.hero-redesign-v53 #topo-u>.tu-gestao .tu-pauta{padding-right:2px}
+html body.hero-redesign-v53 #topo-u>.tu-gestao .tu-pauta>button{display:grid;place-items:center;border:0;background:none;color:inherit;padding:0;cursor:pointer}
+html body.hero-redesign-v53 #topo-u>.tu-gestao .tu-pauta select{
+ border:0;background-color:transparent;color:inherit;font:600 10px/1.2 var(--cmt-font,system-ui);padding:0 11px 0 1px;cursor:pointer;
+ appearance:none;-webkit-appearance:none;background-image:linear-gradient(45deg,transparent 50%,currentColor 50%),linear-gradient(135deg,currentColor 50%,transparent 50%);
+ background-position:calc(100% - 6px) 55%,calc(100% - 3px) 55%;background-size:3px 3px,3px 3px;background-repeat:no-repeat
+}
+html body.hero-redesign-v53 #topo-u>.tu-gestao .tu-pauta select:focus-visible{outline:2px solid var(--cmt-gold);outline-offset:1px}
+html body #tu-gestao .conf-badge.tu-urg{background:#b3261e;color:#fff}
+@media(max-width:540px){html body.hero-redesign-v53 #topo-u>.tu-gestao .tu-mon-b>.nav-icon{display:none}html body.hero-redesign-v53 #topo-u>.tu-gestao .tu-pauta>button .nav-icon{display:grid}}
+#mon-vistas .mo-topo{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:0 0 8px;font-size:11px}
+#mon-vistas .mo-topo .mo-ref-a{display:inline-flex;align-items:center;gap:4px;color:var(--p53-acc,#235a55);text-decoration:none}
+#mon-vistas .mo-topo .mo-ref-a:hover{text-decoration:underline}
+
+/* 0.83.17 · Notificações em balão (gestao.js › comPop), no padrão do balão do perfil (#tu-pop) */
+#tu-com-pop{position:fixed;z-index:1000;box-sizing:border-box;width:min(340px,calc(100vw - 12px));overflow:auto;overscroll-behavior:contain;
+ background:var(--cmt-paper,#fbfaf5);border:1px solid var(--cmt-line,#d8d3c6);border-radius:5px;box-shadow:0 8px 24px rgb(0 0 0/.13);font:12px/1.35 var(--cmt-font,system-ui);color:var(--cmt-ink,#203b39)}
+#tu-com-pop[hidden]{display:none!important}
+#tu-com-pop .tc-cab{padding:9px 12px 7px;border-bottom:1px solid var(--cmt-line,#d8d3c6);font:700 9.5px/1 var(--cmt-font,system-ui);letter-spacing:.12em;text-transform:uppercase;color:var(--cmt-gold,#a57829)}
+#tu-com-pop .tc-b{padding:4px 0}
+#tu-com-pop .tc-l{display:flex;align-items:center;gap:9px;width:100%;padding:7px 12px;border:0;background:none;color:inherit;text-align:left;font:inherit;cursor:pointer}
+#tu-com-pop .tc-l:hover,#tu-com-pop .tc-l:focus-visible{background:var(--cmt-pale,#f1ede2);outline:none}
+#tu-com-pop .tc-i{flex:none;width:18px;text-align:center;color:var(--cmt-muted,#5b666a)}
+#tu-com-pop .tc-x{flex:1;min-width:0;display:flex;flex-direction:column;gap:1px}
+#tu-com-pop .tc-x b{font-weight:600;font-size:12px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#tu-com-pop .tc-x small{font-size:10.5px;color:var(--cmt-muted,#5b666a);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#tu-com-pop .tc-n{flex:none;min-width:18px;padding:1px 5px;border-radius:9px;background:var(--cmt-pale,#efe9dc);font:600 10px/1.4 var(--cmt-mono,ui-monospace,monospace);text-align:center}
+#tu-com-pop .tc-urg .tc-n,#tu-com-pop .tc-urgente .tc-i{background:#b3261e;color:#fff}
+#tu-com-pop .tc-urgente .tc-i{border-radius:3px}
+#tu-com-pop .tc-s{flex:none;color:var(--cmt-muted,#5b666a)}
+#tu-com-pop .tc-h{display:flex;align-items:center;gap:6px;margin:6px 12px 2px;padding-top:6px;border-top:1px solid var(--cmt-line,#d8d3c6);font:700 9.5px/1 var(--cmt-font,system-ui);letter-spacing:.12em;text-transform:uppercase;color:var(--cmt-gold,#a57829)}
+#tu-com-pop .tc-vz{margin:8px 12px;color:var(--cmt-muted,#5b666a);font-size:11px}
+#tu-com-pop .tc-tudo{display:block;width:100%;padding:8px 12px;border:0;border-top:1px solid var(--cmt-line,#d8d3c6);background:none;color:var(--p53-acc,#235a55);font:600 11px/1.2 var(--cmt-font,system-ui);text-align:left;cursor:pointer}
+#tu-com-pop .tc-tudo:hover{text-decoration:underline}
+html[data-tema=escuro] #tu-com-pop{background:#10222e;border-color:#1e3747;color:#ebeff1}
+html[data-tema=escuro] #tu-com-pop .tc-l:hover,html[data-tema=escuro] #tu-com-pop .tc-n{background:#1e3747}

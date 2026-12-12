@@ -66,7 +66,7 @@
       M.cheg = o['muta-chegadas'] || []; M.lidos = o['hero-lidos'] || {}; M.dec = o['hero-urg-decisoes'] || {};
     }).catch(function () {}).then(function () { pintar(); lerFichas(); avisar(); });
   }
-  function avisar() { document.dispatchEvent(new CustomEvent('hero:chegadas')); }
+  function avisar() { pintarCab(); document.dispatchEvent(new CustomEvent('hero:chegadas')); }
   /* resumos da ficha de cada chegada: inteiro teor, categorização e triagem */
   function lerFichas() {
     var S = ses(); if (!S || !S.api || !S.estado || S.estado().estado !== 'on' || M.lendoFichas) return;
@@ -216,21 +216,53 @@
     host.hidden = M.vista !== 'chegadas';
   }
   function refAtual(A) {
-    if (!M.ref) { try { M.ref = localStorage.getItem('hero-mon-ref') || ''; } catch (e) {} }
+    /* 0.83.17: a pauta de referência sempre começa na imediatamente próxima (não se lembra a escolha entre aberturas) */
     var ok = A.some(function (x) { return x.date === M.ref; });
     return ok ? M.ref : (A[0] ? A[0].date : '');
   }
-  function pintarAbas() {
-    if (!(window.MutaPerfil && MutaPerfil.monitor())) { tabs.innerHTML = ''; return; }
-    var L = listaTodas(), urg = L.filter(function (x) { return x.urg; }).length;
-    var seg = function (v, rot, n, extra) { return '<button type="button" role="tab" data-mo-v="' + v + '" aria-selected="' + (M.vista === v) + '">' + rot + (n == null ? '' : ' <span class="mo-n">' + n + '</span>') + (extra || '') + '</button>'; };
-    /* 0.83.14: na aba Pautas, o seletor da pauta de referência e o atalho para ela no Controle de pauta do Ex Officio */
+  /* 0.83.17 (pedido do gestor): no cabeçalho, no lugar do botão Monitoramento, dois botões — Chegadas e Pauta — e, no
+     botão Pauta, o seletor da sessão (começa sempre na imediatamente próxima). As abas Chegadas | Pautas e o seletor que
+     ficavam no alto do painel saíram; ali fica só o atalho da pauta no Controle de pauta do Ex Officio e o "Quem vê". */
+  var ICO_CHEG = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 13h4l1.5 3h5L16 13h4"/><path d="M5.5 6h13L21 13v5a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1v-5z"/></svg>';
+  var ICO_PAUTA = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="5" width="16" height="15" rx="1.5"/><path d="M8 3v4M16 3v4M4 10h16M8 14h5M8 17h8"/></svg>';
+  var cab = document.createElement('span'); cab.id = 'tu-mon'; cab.className = 'tu-mon';
+  function ddmm(d) { return String(d || '').split('-').reverse().slice(0, 2).join('/'); }
+  function pintarCab() {
+    if (!(window.MutaPerfil && MutaPerfil.monitor())) { cab.innerHTML = ''; return; }
+    var aberto = visivel(), L = listaTodas(), urg = L.filter(function (x) { return x.urg; }).length;
     var A = window.MutaRonda && MutaRonda.ativas ? MutaRonda.ativas() : [], ref = refAtual(A);
-    var refHtml = M.vista === 'pautas' && A.length ? '<span class="mo-ref"><select data-mo-ref aria-label="Pauta de referência" title="Pauta de referência">' +
-      A.map(function (x) { return '<option value="' + esc(x.date) + '"' + (x.date === ref ? ' selected' : '') + '>' + esc(x.date.split('-').reverse().slice(0, 2).join('/')) + (x.naoPublicada ? ' · não publ.' : '') + '</option>'; }).join('') +
-      '</select><a class="mo-ref-a" href="https://www.gabinete-cmt.com/#controle:' + esc(ref) + '" target="_blank" rel="noopener" title="Abrir esta pauta no Controle de pauta do Ex Officio" aria-label="Abrir esta pauta no Controle de pauta do Ex Officio"><svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4l-9 9"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a></span>' : '';
-    tabs.innerHTML = '<div class="mo-vistas" role="tablist" aria-label="O que monitorar">' + seg('chegadas', 'Chegadas', L.length, urg ? ' <span class="mo-n mo-n-urg">' + urg + ' urg.</span>' : '') + '<div class="mo-tabc">' + seg('pautas', 'Pautas', M.nPautas) + refHtml + '</div></div>' +
-      (gestorReal() ? '<button type="button" class="lnk mo-quem-b" data-mo-q aria-expanded="' + M.quemAberto + '">Quem vê</button>' : '') + (M.quemAberto ? quemHtml() : '');
+    var selC = aberto && M.vista === 'chegadas', selP = aberto && M.vista === 'pautas';
+    var sel = A.length ? '<select data-tu-ref aria-label="Sessão da pauta" title="Sessão da pauta">' + A.map(function (x) {
+      return '<option value="' + esc(x.date) + '"' + (x.date === ref ? ' selected' : '') + (x.naoPublicada ? ' title="Pauta ainda não publicada à equipe"' : '') + '>Pauta ' + esc(ddmm(x.date)) + (x.naoPublicada ? '*' : '') + '</option>'; }).join('') + '</select>' : '<span class="nav-text"><b>Pauta</b></span>';
+    cab.innerHTML = '<button type="button" class="tu-mon-b" data-tu-mon="chegadas" aria-selected="' + selC + '" title="Chegadas nas tarefas" aria-label="Chegadas nas tarefas' + (L.length ? ': ' + L.length + (urg ? ', ' + urg + ' urgentes' : '') : '') + '">' +
+        '<span class="nav-icon" aria-hidden="true">' + ICO_CHEG + '</span><span class="nav-text"><b>Chegadas' + (L.length ? ' <span class="conf-badge' + (urg ? ' tu-urg' : '') + '">' + (urg || L.length) + '</span>' : '') + '</b></span></button>' +
+      '<span class="tu-mon-b tu-pauta" aria-selected="' + selP + '"><button type="button" data-tu-mon="pautas" title="Pauta: deliberações, solicitações e votos" aria-label="Abrir a pauta"><span class="nav-icon" aria-hidden="true">' + ICO_PAUTA + '</span></button>' + sel + '</span>';
+  }
+  cab.addEventListener('click', function (e) {
+    var b = e.target.closest && e.target.closest('[data-tu-mon]'); if (!b) return;
+    abrirPainel(b.dataset.tuMon);
+  });
+  cab.addEventListener('change', function (e) {
+    var sel = e.target.closest && e.target.closest('[data-tu-ref]'); if (!sel) return;
+    M.ref = sel.value;
+    if (window.MutaRonda && MutaRonda.ref) MutaRonda.ref(M.ref);
+    abrirPainel('pautas'); pintarDuv(); pintarRadar();
+  });
+  function abrirPainel(v) {
+    if (!visivel() && window.MutaAbas) MutaAbas.ir('mon');
+    irVista(v);
+  }
+  (function () {
+    var p = document.getElementById('panel-mon');
+    if (p && window.MutationObserver) new MutationObserver(pintarCab).observe(p, { attributes: true, attributeFilter: ['hidden'] });
+  })();
+  function pintarAbas() {
+    pintarCab();
+    if (!(window.MutaPerfil && MutaPerfil.monitor())) { tabs.innerHTML = ''; return; }
+    var A = window.MutaRonda && MutaRonda.ativas ? MutaRonda.ativas() : [], ref = refAtual(A);
+    var atalho = M.vista === 'pautas' && ref ? '<a class="mo-ref-a" href="https://www.gabinete-cmt.com/#controle:' + esc(ref) + '" target="_blank" rel="noopener" title="Abrir esta pauta no Controle de pauta do Ex Officio">Pauta de ' + esc(ddmm(ref)) + ' no Controle de pauta <svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4l-9 9"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a>' : '';
+    var quem = gestorReal() ? '<button type="button" class="lnk mo-quem-b" data-mo-q aria-expanded="' + M.quemAberto + '">Quem vê</button>' : '';
+    tabs.innerHTML = atalho || quem ? '<div class="mo-topo">' + atalho + quem + '</div>' + (M.quemAberto ? quemHtml() : '') : '';
   }
   function pintar() {
     vistaAplicar(); pintarAbas();
@@ -267,12 +299,6 @@
     if (M.vista === 'pautas') { if (window.MutaRonda) MutaRonda.abrir(); if (window.MutaPauta) setTimeout(function () { MutaPauta.abrir(); }, 0); lerDuvidas(); }
     else { carregar(); }
   }
-  tabs.addEventListener('change', function (e) {
-    var sel = e.target.closest && e.target.closest('[data-mo-ref]'); if (!sel) return;
-    M.ref = sel.value; try { localStorage.setItem('hero-mon-ref', M.ref); } catch (er) {}
-    if (window.MutaRonda && MutaRonda.ref) MutaRonda.ref(M.ref);
-    pintarAbas(); pintarDuv(); pintarRadar();
-  });
   tabs.addEventListener('click', function (e) {
     var b = e.target.closest && e.target.closest('[data-mo-v],[data-mo-q]'); if (!b) return;
     if (b.dataset.moV) return irVista(b.dataset.moV);
@@ -281,7 +307,7 @@
   tabs.addEventListener('click', function (e) { var b = e.target.closest && e.target.closest('[data-mo]'); if (b && b.dataset.mo === 'salvar-quem') clique(b, e); });
   document.addEventListener('click', function (e) {
     var b = e.target.closest && e.target.closest('[data-mo-ir],[data-mo-abrir]'); if (!b) return;
-    if (b.dataset.moIr) { var t = document.getElementById('tab-mon'); if (t) { t.hidden = false; t.click(); } irVista(b.dataset.moIr); return; }
+    if (b.dataset.moIr) { abrirPainel(b.dataset.moIr); return; }
     var BR = window.MutaProntuarioBridge; if (window.MutaAbas) MutaAbas.ir('pront'); if (BR && BR.abrirProcesso) BR.abrirProcesso(fmt(b.dataset.moAbrir));
   });
   host.addEventListener('keydown', function (e) { if (e.key === 'Enter' && e.target.dataset && /^tarefa:/.test(e.target.dataset.mo || '')) clique(e.target, e); });
@@ -321,6 +347,7 @@
   });
   document.addEventListener('hero:perfil', function () { pintar(); pintarDuv(); });
   document.addEventListener('hero:pautas', function (e) {
+    pintarCab();
     if (window.MutaRonda && MutaRonda.ref) { var A = MutaRonda.ativas(), r = refAtual(A); if (r && MutaRonda.ref() !== r) { MutaRonda.ref(r); return; } }
     pintarRadar(); if (M.vista === 'pautas') pintarAbas(); var n = e.detail && e.detail.n; if (n === M.nPautas) return; M.nPautas = n; pintarAbas(); if (M.vista === 'pautas' && M.duv === null) lerDuvidas(); });
 
@@ -331,5 +358,5 @@
   document.addEventListener('toggle', function (e) { if (e.target && e.target.classList && e.target.classList.contains('mo-cheg')) M.fechado = !e.target.open; }, true);
   window.MutaMonitor = { abrir: function () { carregar(); if (M.quemAberto) lerQuem(); },
     pautas: function () { carregar(); if (M.vista === 'pautas') { if (window.MutaRonda) MutaRonda.abrir(); if (window.MutaPauta) setTimeout(function () { MutaPauta.abrir(); }, 0); lerDuvidas(); } },
-    pintar: pintar, lista: function () { return listaTodas(); }, compactoHtml: compactoHtml, vista: function () { return M.vista; }, ir: irVista };
+    pintar: pintar, lista: function () { return listaTodas(); }, compactoHtml: compactoHtml, vista: function () { return M.vista; }, ir: irVista, cabecalho: function () { pintarCab(); return cab; } };
 })();
