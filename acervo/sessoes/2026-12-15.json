@@ -3,7 +3,7 @@
  "versao": 1,
  "nome": "15/12/2026",
  "date": "2026-12-15",
- "atualizadoEm": "2026-12-12T11:46:47.820Z",
+ "atualizadoEm": "2026-12-12T11:46:56.132Z",
  "itens": [
   {
    "cnj": "5007018-67.2024.4.03.6000",
@@ -2760,7 +2760,7 @@
    "resultado": "",
    "dataMinuta": "2026-12-07",
    "dataCorrecao": "",
-   "dataLiberacao": "",
+   "dataLiberacao": "2026-12-12",
    "obs": "",
    "ctl": {
     "resJulg": "Proposta: [VALIDAR paradigma] apelações sobre os honorários da extinção (artigo 26 da LEF e causalidade; Tema 1.076/STJ e artigo 19, § 1º, da Lei 10.522/2002) [VALIDAR: apelante de cada recurso]",
@@ -2794,8 +2794,8 @@
       }
      ]
     },
-    "editadoPor": "Bruno",
-    "editadoEm": "2026-12-11T22:53:46.040Z",
+    "editadoPor": "Bruno · painel CMT",
+    "editadoEm": "2026-12-12T11:46:56.132Z",
     "lote": {
      "id": "1512-2s",
      "item": 54,
