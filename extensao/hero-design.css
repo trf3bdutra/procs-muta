@@ -1639,3 +1639,5 @@ html[data-tema=escuro] body.hero-redesign-v53 #topo-u .hero-header-utilities>#ta
 #mon-vistas .mo-ref-a:hover{background:var(--hover,#efece3)}
 html[data-tema=escuro] #mon-vistas .mo-ref select{background:#132835;color:#e6c27a}html[data-tema=escuro] #mon-vistas .mo-ref-a{color:#6eba8a}
 /* fim do bloco 0.83.14 */
+/* 0.83.16 · seta da faixa dos votos igual à da Conformidade no painel universal */
+#panel-mon #mon-radar>summary .hero-conf-chevron{border-top:0!important;border-left:0!important;background:none!important}

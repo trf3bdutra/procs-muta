@@ -172,3 +172,9 @@ test('Cabeçalho e rodapé da HERO; pauta de referência no Monitoramento', () =
   assert.match(mon, /data-mo-ref aria-label="Pauta de referência"/); assert.match(mon, /https:\/\/www\.gabinete-cmt\.com\/#controle:' \+ esc\(ref\)/);
   assert.match(r, /function refDe\(A\)/); assert.match(r, /'Pauta de referência'/);
 });
+
+/* 0.83.16 · o painel universal (o que a extensão abre) não pode esconder as Diligências do rodapé */
+test('Painel universal: Diligências visíveis no rodapé', () => {
+  const u = ler('scripts/extensao/previa/universal-layout.css');
+  assert.doesNotMatch(u, /#pv-nav-main #tab-dil[^{]*\{display:none/);
+});

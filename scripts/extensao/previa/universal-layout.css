@@ -343,7 +343,7 @@ html[data-tema=escuro] .pv-universal-body{--pv-bg:#25282d;--pv-line:#444a52;--pv
 .pv-universal-body #pv-nav-main>button[aria-selected=true]{background:var(--pv-bg)!important;border-color:var(--pv-line)!important;color:var(--pv-ink)!important}
 .pv-universal-body #pv-nav-main>button[aria-selected=true] .nav-icon{color:var(--pv-ink)!important}
 .pv-universal-body #pv-nav-main .nav-text b{font-size:10.5px;font-weight:650;white-space:nowrap}
-.pv-universal-body #pv-nav-main #tab-dil,.pv-universal-body #pv-nav-main #tab-del{display:none!important}
+.pv-universal-body #pv-nav-main #tab-del{display:none!important} /* 0.83.14: as Diligências moram no rodapé (gestao.js › gestaoNaFaixa) */
 .pv-universal-body #pv-nav-main>button[hidden],.pv-universal-body .layout>aside .nav>button[hidden]{display:none!important}
 .pv-universal-body #gab .hero-header-nav .hero-face-label{display:none!important}
 .pv-universal-body main{scroll-padding-bottom:calc(var(--hero-dock-h) + 12px)}
