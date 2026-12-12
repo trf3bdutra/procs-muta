@@ -75,3 +75,36 @@ test('só do gestor: fora do pacote público, botão só para o gestor e com o g
   assert.match(ler('extensao/ronda.js'), /function relatoriosOk\(\) \{[^}]*e\.gestor/);
   assert.match(ler('extensao/relatorio-monitoramento.js'), /só do gestor/);
 });
+
+test('pacote público sem o Monitoramento: nada do gestor no zip nem referência a arquivo ausente (0.83.15)', () => {
+  const { execFileSync } = require('node:child_process');
+  const os = require('node:os');
+  const raiz = path.resolve(__dirname, '../../..');
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'hero-pac-'));
+  const pub = path.join(dir, 'pub.zip'), ges = path.join(dir, 'ges.zip');
+  try {
+    execFileSync('python3', ['scripts/extensao/pacote.py', '--saida', pub], { cwd: raiz, stdio: 'pipe' });
+    execFileSync('python3', ['scripts/extensao/pacote.py', '--gestor', '--saida', ges], { cwd: raiz, stdio: 'pipe' });
+  } catch (e) { if (/No module|not found|ENOENT/.test(String(e.stderr || e.message))) return; throw e; }
+  const lista = z => execFileSync('python3', ['-c', 'import sys,zipfile;print("\\n".join(zipfile.ZipFile(sys.argv[1]).namelist()))', z]).toString().split('\n');
+  const ler = (z, f) => execFileSync('python3', ['-c', 'import sys,zipfile;sys.stdout.write(zipfile.ZipFile(sys.argv[1]).read(sys.argv[2]).decode())', z, f]).toString();
+  const so = ['monitor.js', 'ronda.js', 'ronda-fundo.js', 'ronda-sessao.js', 'relatorio-monitoramento.html', 'relatorio-arte.js'];
+  const lp = lista(pub), lg = lista(ges);
+  so.forEach(f => { assert.ok(!lp.includes(f), f + ' no pacote público'); assert.ok(lg.includes(f), f + ' fora do pacote do gestor'); });
+  assert.ok(lp.includes('autos-fundo.js') && lp.includes('pje-abrir.js'));
+  const man = JSON.parse(ler(pub, 'manifest.json'));
+  assert.ok(!JSON.stringify(man).includes('colegiado-frontend'));
+  assert.ok(!/ronda-fundo/.test(ler(pub, 'fundo.js')));
+  lp.filter(f => /\.html$/.test(f) && !f.includes('/')).forEach(h => {
+    const t = ler(pub, h);
+    (t.match(/<script src="([^"]+)"/g) || []).map(s => s.slice(13, -1)).filter(s => !/^https?:/.test(s)).forEach(s => assert.ok(lp.includes(s), h + ' pede ' + s));
+  });
+  fs.rmSync(dir, { recursive: true, force: true });
+});
+
+test('nota metodológica só no painel do gerador, fora do relatório impresso (0.83.15)', () => {
+  const js = ler('extensao/relatorio-monitoramento.js'), html = ler('extensao/relatorio-monitoramento.html');
+  assert.match(js, /function nota\(t\) \{ NOTA = t \+ [^}]*return ''; \}/);
+  assert.match(html, /<aside class="rm-op"[\s\S]*<details id="rm-nota"[\s\S]*<\/aside>/);
+  assert.doesNotMatch(js, /class="nota"/);
+});

@@ -265,7 +265,8 @@ test('arquitetura HERO: ZIP, prévia e web partem da mesma interface canônica',
     const zip = path.join(dir, 'hero.zip');
     const pac = path.join(dir, 'pac');
     execFileSync('python3', [path.join(scripts, 'previa.py'), '--saida', preview]);
-    execFileSync('python3', [path.join(scripts, 'pacote.py'), '--saida', zip]);
+    // 0.83.15: o pacote do gestor é a interface canônica inteira; o público é ela sem o Monitoramento (hero-relatorios.test.js)
+    execFileSync('python3', [path.join(scripts, 'pacote.py'), '--gestor', '--saida', zip]);
     execFileSync('python3', ['-m', 'zipfile', '-e', zip, pac]);
     const pn = path.join(preview, 'painel');
     const ler = (base, nome) => fs.readFileSync(path.join(base, nome), 'utf8');

@@ -149,7 +149,9 @@
   }
   var DESLIGADOS = { acordaosconcluidos: 1 }; /* lista longa: começa fora do relatório */
   function cap(k) { var v = S.caps[S.tipo + k]; return v === undefined ? !DESLIGADOS[S.tipo + k] : v; }
-  function nota(t) { return '<div class="nota"><b>Nota metodológica · uso interno</b>' + t + ' Não é relatório oficial do PJe.</div>'; }
+  /* 0.83.15: a nota metodológica fica só no painel do gerador (#rm-nota), fora do relatório impresso */
+  var NOTA = '';
+  function nota(t) { NOTA = t + ' Não é relatório oficial do PJe.'; return ''; }
   function fonteTxt(F) {
     return 'Liberação: ' + (F.tarefa ? 'caixa "Liberar voto" conferida processo a processo nas tarefas "[Sessão] Aguardando a sessão" e "[Sessão - ED] Aguardando a sessão" em ' + hora(F.tarefa) : 'tarefa não conferida') + (F.painel ? '; Painel do magistrado lido em ' + hora(F.painel) : '') +
       ' (' + F.n.tarefa + ' pela tarefa, ' + F.n.painel + ' pelo painel, ' + F.n.app + ' pela pauta do app). Servidor e revisor: pauta do Ex Officio.';
@@ -247,7 +249,9 @@
     var p = $('rm-papel');
     if (!S.itens) { p.innerHTML = '<div class="doc"><p class="vz">Lendo a pauta do aplicativo…</p></div>'; return; }
     if (!S.itens.length) { p.innerHTML = '<div class="doc"><p class="vz">A pauta de ' + esc(dataBr(S.data)) + ' não tem processos no aplicativo.</p></div>'; return; }
+    NOTA = '';
     p.innerHTML = '<div class="doc' + (S.tipo === 'combinado' ? ' cmp' : '') + '" data-f="' + S.tipo + '">' + (S.tipo === 'minutas' ? docMinutas() : S.tipo === 'acordaos' ? docAcordaos() : S.tipo === 'combinado' ? docCombinado() : docVotos()) + '</div>';
+    var n = $('rm-nota'); if (n) { n.hidden = !NOTA; n.querySelector('div').innerHTML = NOTA; }
     try { history.replaceState(null, '', '?tipo=' + S.tipo + '&data=' + S.data); } catch (e) {}
   }
 

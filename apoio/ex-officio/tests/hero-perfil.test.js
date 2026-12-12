@@ -52,7 +52,7 @@ test('Monitoramento: gestor e designados; urgência afastada encerra o aviso', (
   assert.match(ler('apoio/ex-officio/api/acesso.js'), /req\.query\.monitoramento !== undefined/);
   assert.match(ler('apoio/ex-officio/api/pendencias.js'), /const APRECIADA = \/\^\(Apreciada\|Afastada\) · \//);
   assert.ok(ler('padrao/ficha.json').includes('"Afastada · sem urgência"'));
-  assert.match(ler('extensao/ronda-fundo.js'), /gerarChaveAcessoProcesso/);
+  assert.match(ler('extensao/autos-fundo.js'), /gerarChaveAcessoProcesso/);
   assert.match(ler('extensao/autos.js'), /function lerAoAbrir\(n\)/);
 });
 

@@ -30,6 +30,7 @@ body{font:13px/1.4 var(--fonte);color:var(--ink);background:#e7ebec;display:grid
 .rm-btn[disabled]{opacity:.55;cursor:progress}
 .rm-btn.solid{background:var(--deep);border-color:var(--deep);color:#fff;text-align:center;width:100%}
 .rm-btn.solid:hover{background:var(--mid)}
+.rm-nota{margin:12px 0 0;font-size:11px;color:var(--mut);line-height:1.45}.rm-nota summary{cursor:pointer;font-weight:600;color:var(--ink,#203b39)}.rm-nota>div{margin-top:6px}
 .rm-dica{font-size:11px;color:var(--mut);margin:8px 0 0}
 .rm-ac{margin-top:14px}
 .rm-status{font-size:12px;color:var(--mut);min-height:1.4em}

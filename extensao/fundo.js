@@ -7,7 +7,8 @@
    Nada sai do navegador: só o número do processo, e só dentro da extensão. */
 'use strict';
 try { importScripts('etiquetas.js'); } catch (e) {}
-try { importScripts('ronda-fundo.js'); } catch (e) {}
+try { importScripts('autos-fundo.js'); } catch (e) {}
+try { importScripts('ronda-fundo.js'); } catch (e) {} /* só no pacote do gestor (pacote.py › SO_GESTOR) */
 
 /* Depois de instalar ou atualizar a extensão, as abas do PJe já abertas ficam sem o leitor (o Chrome só o põe em páginas
    carregadas depois): injeta o conteudo-pje.js nelas, em todos os quadros, para o painel funcionar sem recarregar a página. */
