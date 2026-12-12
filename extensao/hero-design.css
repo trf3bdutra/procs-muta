@@ -1963,3 +1963,160 @@ html[data-tema=escuro] #dil-app .dq-tk.Média{--c:#6eba8a}html[data-tema=escuro]
 #dq-dlg .dq-er{margin:0 0 8px;color:var(--gb-r);font-size:12px}
 @media(max-width:360px){#dq-dlg .dq-r2{grid-template-columns:1fr}}
 /* ===== fim do bloco 0.84 ===== */
+
+/* ===== 0.84.3 · cabeçalho, balão do perfil e balão das Notificações no padrão do Ex Officio =====
+   Cores e medidas do cabeçalho do Ex Officio (apoio/ex-officio/index.html › header.nx, #p-not): rótulos em mono e caixa alta,
+   ícones sem moldura, divisória fina, avatar quadrado verde com duas letras; balões com borda superior verde, cantos retos
+   e fundo pontilhado; linhas com ícone em quadro, título, texto e número. */
+html body.hero-redesign-v53 #topo-u,html body #tu-pop.hero-balao,html body #tu-com-pop.hero-balao{
+ --ex-p:#fbfaf5;--ex-p2:#ece9df;--ex-l:#d8d3c6;--ex-l2:#c8c3b6;--ex-i:#203b39;--ex-i2:#45605d;--ex-m:#617570;--ex-g:#235a55;--ex-o:#a57829;--ex-o2:#805b18;--ex-w:#fff;--ex-bd:#fff;--ex-r:#a7433d;
+ --ex-tx:rgba(32,59,57,.085);--ex-mono:SFMono-Regular,Consolas,"Liberation Mono",ui-monospace,monospace}
+html[data-tema=escuro] body.hero-redesign-v53 #topo-u,html[data-tema=escuro] body #tu-pop.hero-balao,html[data-tema=escuro] body #tu-com-pop.hero-balao{
+ --ex-p:#10222e;--ex-p2:#132835;--ex-l:#1e3747;--ex-l2:#2c4a5c;--ex-i:#ebeff1;--ex-i2:#c5d2d8;--ex-m:#a7a8a9;--ex-g:#6eba8a;--ex-o:#e6c27a;--ex-o2:#e6c27a;--ex-w:#0a1821;--ex-bd:#10222e;--ex-r:#f2a397;--ex-tx:rgba(235,239,241,.075)}
+
+/* -- cabeçalho: utilidades sem a pílula -- */
+html body.hero-redesign-v53 #topo-u .hero-header-utilities{border:0!important;border-radius:0!important;background:transparent!important;padding:0!important;margin:0 6px 0 0!important;gap:0!important;min-height:34px}
+/* Notificações e Gabinete: rótulo em mono e caixa alta, número dourado em quadro; aberto/ativo = verde com filete embaixo */
+html body.hero-redesign-v53 #topo-u .hero-header-utilities>#tab-del,
+html body.hero-redesign-v53 #topo-u>#tu-gestao.tu-gestao>button:not([hidden]):not(.tu-oculto){
+ all:unset;box-sizing:border-box;cursor:pointer;position:relative;display:inline-flex!important;align-items:center;gap:6px;flex:none!important;
+ width:auto!important;height:34px!important;min-height:34px!important;padding:0 8px!important;border-radius:0!important;background:transparent!important;
+ color:var(--ex-i)!important;box-shadow:none!important}
+html body.hero-redesign-v53 #topo-u .hero-header-utilities>#tab-del[hidden],html body.hero-redesign-v53 #topo-u>#tu-gestao.tu-gestao>button[hidden]{display:none!important}
+html body.hero-redesign-v53 #topo-u .hero-header-utilities>#tab-del .nav-icon,
+html body.hero-redesign-v53 #topo-u>#tu-gestao.tu-gestao>button .nav-icon{display:none!important}
+html body.hero-redesign-v53 #topo-u .hero-header-utilities>#tab-del .nav-text,
+html body.hero-redesign-v53 #topo-u>#tu-gestao.tu-gestao>button .nav-text{display:block!important;position:static!important;width:auto!important;height:auto!important;overflow:visible!important}
+html body.hero-redesign-v53 #topo-u .hero-header-utilities>#tab-del .nav-text small,
+html body.hero-redesign-v53 #topo-u>#tu-gestao.tu-gestao>button .nav-text small{display:none!important}
+html body.hero-redesign-v53 #topo-u .hero-header-utilities>#tab-del .nav-text b,
+html body.hero-redesign-v53 #topo-u>#tu-gestao.tu-gestao>button .nav-text b{display:inline-flex!important;align-items:center;gap:6px;font:400 10.5px/1 var(--ex-mono)!important;letter-spacing:.1em!important;text-transform:uppercase;color:inherit!important;white-space:nowrap}
+html body.hero-redesign-v53 #topo-u .hero-header-utilities>#tab-del .nav-text b .conf-badge,
+html body.hero-redesign-v53 #topo-u>#tu-gestao.tu-gestao>button .nav-text b .conf-badge{position:static!important;min-width:0!important;height:auto!important;border-radius:0!important;background:var(--ex-o2)!important;color:var(--ex-bd)!important;font:400 10.5px/1.3 var(--ex-mono)!important;letter-spacing:0!important;padding:1px 5px!important;font-style:normal}
+html body.hero-redesign-v53 #topo-u .hero-header-utilities>#tab-del:hover,html body.hero-redesign-v53 #topo-u>#tu-gestao.tu-gestao>button:hover{color:var(--ex-o2)!important;background:transparent!important}
+html body.hero-redesign-v53 #topo-u .hero-header-utilities>#tab-del:is([aria-expanded=true],[aria-selected=true]),
+html body.hero-redesign-v53 #topo-u>#tu-gestao.tu-gestao>button[aria-selected=true]{color:var(--ex-g)!important;background:transparent!important;box-shadow:inset 0 -2px 0 var(--ex-g)!important}
+html body.hero-redesign-v53 #topo-u .hero-header-utilities>#tab-del:is([aria-expanded=true],[aria-selected=true]) .conf-badge,
+html body.hero-redesign-v53 #topo-u>#tu-gestao.tu-gestao>button[aria-selected=true] .conf-badge{background:var(--ex-g)!important;color:var(--ex-p)!important}
+html body.hero-redesign-v53 #topo-u>#tu-gestao.tu-gestao:not([hidden]){justify-content:safe flex-end!important;gap:0!important}
+html body.hero-redesign-v53 #topo-u>#tu-gestao.tu-gestao>button.tu-oculto{display:none!important}
+/* ↻ e tema: só o ícone, sem moldura */
+html body.hero-redesign-v53 #topo-u .hero-header-utilities>:is([data-tu-atu],[data-tema-tu]){
+ display:grid!important;place-items:center;flex:0 0 30px!important;width:30px!important;min-width:30px!important;height:34px!important;min-height:34px!important;
+ padding:0!important;border:0!important;border-radius:0!important;background:transparent!important;color:var(--ex-i2)!important;cursor:pointer}
+html body.hero-redesign-v53 #topo-u .hero-header-utilities>:is([data-tu-atu],[data-tema-tu]):hover{color:var(--ex-o2)!important}
+html body.hero-redesign-v53 #topo-u .hero-header-utilities>[data-tu-atu].girando svg{animation:hero-gira .8s linear}
+@keyframes hero-gira{to{transform:rotate(360deg)}}
+/* usuário: divisória, avatar quadrado verde e o primeiro nome; o clique abre o balão */
+html body.hero-redesign-v53 #topo-u .hero-header-utilities>#tu-sino{
+ display:inline-flex!important;align-items:center;gap:8px!important;min-height:30px!important;height:30px;padding:0 4px 0 12px!important;margin:0 0 0 6px!important;
+ border:0!important;border-left:1px solid var(--ex-l)!important;border-radius:0!important;background:transparent!important;color:var(--ex-i)!important;cursor:pointer}
+html body.hero-redesign-v53 #topo-u .hero-header-utilities>#tu-sino>.tu-av{display:grid!important;place-items:center;width:26px!important;height:26px!important;border-radius:0!important;background:var(--ex-g)!important;color:var(--ex-bd)!important;font:700 11px/1 var(--cmt-font,system-ui)!important;font-style:normal;letter-spacing:0}
+html body.hero-redesign-v53 #topo-u .hero-header-utilities>#tu-sino .tu-profile-name{display:block!important;max-width:96px;overflow:hidden;text-overflow:ellipsis;font:700 12.5px/1 var(--cmt-font,system-ui)!important;color:var(--ex-i)!important}
+html body.hero-redesign-v53 #topo-u .hero-header-utilities>#tu-sino:hover .tu-profile-name{color:var(--ex-o2)!important}
+html body.hero-redesign-v53 #topo-u .hero-header-utilities>#tu-sino[aria-expanded=true]>.tu-av{box-shadow:0 0 0 2px var(--ex-p),0 0 0 3px var(--ex-g)}
+html body.hero-redesign-v53 #topo-u .hero-header-utilities>#tu-sino>svg,html body.hero-redesign-v53 #topo-u .hero-header-utilities>#tu-sino .tu-profile-count{display:none!important}
+html body.hero-redesign-v53 #topo-u .hero-header-utilities>:is(#tab-del,[data-tu-atu],[data-tema-tu],#tu-sino):focus-visible,
+html body.hero-redesign-v53 #topo-u>#tu-gestao.tu-gestao>button:focus-visible{outline:2px solid var(--ex-g)!important;outline-offset:-2px}
+/* painel estreito: some o nome (fica o avatar); abaixo de 420 px, Notificações e Gabinete viram ícone com o número */
+@media(max-width:520px){html body.hero-redesign-v53 #topo-u .hero-header-utilities>#tu-sino .tu-profile-name{display:none!important}html body.hero-redesign-v53 #topo-u .hero-header-utilities>#tu-sino{padding-left:8px!important;margin-left:4px!important}}
+@media(max-width:420px){
+ html body.hero-redesign-v53 #topo-u .hero-header-utilities>#tab-del .nav-icon,html body.hero-redesign-v53 #topo-u>#tu-gestao.tu-gestao>button .nav-icon{display:grid!important;place-items:center;width:16px;height:16px;background:none!important;color:inherit}
+ html body.hero-redesign-v53 #topo-u .hero-header-utilities>#tab-del .nav-text b,html body.hero-redesign-v53 #topo-u>#tu-gestao.tu-gestao>button .nav-text b{font-size:0!important;letter-spacing:0!important;gap:0}
+ html body.hero-redesign-v53 #topo-u .hero-header-utilities>#tab-del .nav-text b .conf-badge,html body.hero-redesign-v53 #topo-u>#tu-gestao.tu-gestao>button .nav-text b .conf-badge{font-size:9.5px!important;padding:0 4px!important}
+ html body.hero-redesign-v53 #topo-u .hero-header-utilities>#tab-del,html body.hero-redesign-v53 #topo-u>#tu-gestao.tu-gestao>button:not([hidden]):not(.tu-oculto){padding:0 6px!important;gap:3px}
+}
+
+/* -- os dois balões: mesma moldura do painel de Notificações do Ex Officio -- */
+html body #tu-pop.hero-balao,html body #tu-com-pop.hero-balao{
+ position:fixed!important;z-index:1000!important;box-sizing:border-box;padding:0!important;margin:0!important;overflow:auto;overscroll-behavior:contain;
+ color:var(--ex-i);background-color:var(--ex-p)!important;background-image:radial-gradient(var(--ex-tx) 1px,transparent 1px)!important;background-size:13px 13px!important;
+ border:1px solid var(--ex-l)!important;border-top:2px solid var(--ex-g)!important;border-radius:0!important;box-shadow:0 24px 60px rgba(32,59,57,.18)!important;
+ font:400 12.5px/1.4 var(--cmt-font,system-ui)}
+html body #tu-pop.hero-balao{width:min(380px,calc(100vw - 12px))}
+html body #tu-com-pop.hero-balao{width:min(360px,calc(100vw - 12px))}
+html body :is(#tu-pop,#tu-com-pop).hero-balao[hidden]{display:none!important}
+html body :is(#tu-pop,#tu-com-pop).hero-balao:focus{outline:none}
+html body .hero-balao .hb-cab{position:sticky;top:0;z-index:2;display:flex;align-items:center;gap:10px;min-height:40px;padding:6px 10px 6px 16px!important;margin:0!important;
+ border:0!important;border-bottom:1px solid var(--ex-l)!important;background-color:var(--ex-p);background-image:radial-gradient(var(--ex-tx) 1px,transparent 1px);background-size:13px 13px;
+ font:inherit!important;letter-spacing:0!important;text-transform:none!important;color:var(--ex-i)!important}
+html body .hero-balao .hb-cab>b{font-size:15px;font-weight:700;color:var(--ex-i);white-space:nowrap}
+html body .hero-balao .hb-n{font:400 10.5px/1.3 var(--ex-mono);background:var(--ex-o2);color:var(--ex-bd);padding:1px 5px}
+html body .hero-balao .hb-sp{flex:1}
+html body .hero-balao .hb-x{display:grid;place-items:center;width:30px;height:30px;padding:0;border:1px solid var(--ex-l2);border-radius:0;background:var(--ex-w);color:var(--ex-i);font:400 17px/1 var(--cmt-font,system-ui);cursor:pointer}
+html body .hero-balao .hb-x:hover{border-color:var(--ex-g);color:var(--ex-g)}
+html body .hero-balao :is(.hb-x,.hb-b,button,a,input):focus-visible{outline:2px solid var(--ex-g);outline-offset:1px}
+html body .hero-balao .hb-av{display:grid;place-items:center;flex:none;width:34px;height:34px;background:var(--ex-g);color:var(--ex-bd);font:700 13px/1 var(--cmt-font,system-ui);font-style:normal}
+html body .hero-balao .hb-id{display:flex;flex-direction:column;gap:3px;min-width:0}
+html body .hero-balao .hb-id b{font-size:14px;font-weight:700;color:var(--ex-i);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+html body .hero-balao .hb-id small{font:400 9.5px/1.2 var(--ex-mono);letter-spacing:.12em;text-transform:uppercase;color:var(--ex-m)}
+/* botões dos balões: quadrados, borda fina, como os do painel do Ex Officio */
+html body .hero-balao .hb-b{display:inline-flex;align-items:center;gap:6px;min-height:30px;padding:0 11px;border:1px solid var(--ex-l2);border-radius:0;background:var(--ex-w);color:var(--ex-i);
+ font:400 10px/1 var(--ex-mono);letter-spacing:.1em;text-transform:uppercase;text-decoration:none;cursor:pointer;white-space:nowrap}
+html body .hero-balao .hb-b:hover{border-color:var(--ex-g);color:var(--ex-g)}
+html body .hero-balao .hb-b.hb-perigo{border-color:var(--ex-r);color:var(--ex-r)}
+html body .hero-balao .hb-acoes{display:flex;flex-wrap:wrap;gap:6px;padding:10px 16px;border-bottom:1px solid var(--ex-l)}
+html body .hero-balao .hb-rodape{padding:10px 16px 12px;border-top:1px solid var(--ex-l);color:var(--ex-m);font-size:11.5px}
+html body .hero-balao .hb-rodape .ap-v{margin:0 0 2px}
+html body .hero-balao .hb-rodape .ap-v b{color:var(--ex-i)}
+html body .hero-balao .hb-rodape small{font:400 9.5px/1.3 var(--ex-mono);letter-spacing:.12em;text-transform:uppercase;color:var(--ex-m)}
+html body .hero-balao .hb-rodape .ap-ol{margin:6px 0 4px;padding-left:18px}
+
+/* -- Ajustes: sempre à vista, uma opção por linha, com explicação -- */
+html body .hero-balao .aj{padding:0!important;border:0!important}
+html body .hero-balao .aj-cab{display:flex;flex-direction:column;gap:3px;padding:12px 16px 4px}
+html body .hero-balao .aj-cab b{font-size:13.5px;font-weight:700;color:var(--ex-i)}
+html body .hero-balao .aj-cab small{color:var(--ex-m);font-size:11.5px}
+html body .hero-balao .aj-sec{padding:4px 16px 8px}
+html body .hero-balao .aj-h{margin:12px 0 2px!important;padding:0;font:400 9.5px/1.2 var(--ex-mono)!important;letter-spacing:.14em;text-transform:uppercase;color:var(--ex-m)!important}
+html body .hero-balao .aj-op{display:flex;flex-direction:column;gap:3px;padding:9px 0;border-top:1px solid var(--ex-l)}
+html body .hero-balao .aj-h+.aj-op{border-top:0}
+html body .hero-balao .aj-op.aj-dep{margin-left:14px;padding:6px 0 6px 12px;border-top:0;border-left:2px solid var(--ex-l)}
+html body .hero-balao .aj-op.aj-dep+.aj-op.aj-dep{padding-top:2px}
+html body .hero-balao .aj-l{display:flex;align-items:center;gap:10px;cursor:pointer;margin:0}
+html body .hero-balao .aj-l input{position:absolute;opacity:0;width:1px;height:1px;margin:0}
+html body .hero-balao .aj-sw{position:relative;flex:none;width:30px;height:16px;background:var(--ex-l2);transition:background .15s}
+html body .hero-balao .aj-sw::after{content:"";position:absolute;top:2px;left:2px;width:12px;height:12px;background:var(--ex-w);transition:transform .15s}
+html body .hero-balao .aj-l input:checked+.aj-sw{background:var(--ex-g)}
+html body .hero-balao .aj-l input:checked+.aj-sw::after{transform:translateX(14px)}
+html body .hero-balao .aj-l input:focus-visible+.aj-sw{outline:2px solid var(--ex-g);outline-offset:2px}
+html body .hero-balao .aj-t{font-size:12.5px;font-weight:700;color:var(--ex-i)}
+html body .hero-balao .aj-d{margin:0 0 0 40px;font-size:11.5px;line-height:1.45;color:var(--ex-m)}
+html body .hero-balao .aj-req{display:block;margin-top:3px;font-style:normal;color:var(--ex-o2)}
+html body .hero-balao .aj-op.aj-off .aj-l{cursor:not-allowed}
+html body .hero-balao .aj-op.aj-off :is(.aj-t,.aj-sw){opacity:.45}
+html body .hero-balao .aj-nota{margin:6px 0 0;font-size:11px;color:var(--ex-m)}
+html body .hero-balao .aj-op:has(.aj-seg){flex-direction:row;align-items:center;justify-content:space-between}
+html body .hero-balao .aj-seg{display:inline-flex;border:1px solid var(--ex-l2)}
+html body .hero-balao .aj-seg label{display:block;margin:0;cursor:pointer}
+html body .hero-balao .aj-seg input{position:absolute;opacity:0;width:1px;height:1px}
+html body .hero-balao .aj-seg span{display:block;padding:6px 12px;font:400 10px/1 var(--ex-mono);letter-spacing:.1em;text-transform:uppercase;color:var(--ex-i);background:var(--ex-w)}
+html body .hero-balao .aj-seg label+label span{border-left:1px solid var(--ex-l2)}
+html body .hero-balao .aj-seg input:checked+span{background:var(--ex-g);color:var(--ex-p)}
+html body .hero-balao .aj-seg input:focus-visible+span{outline:2px solid var(--ex-g);outline-offset:-2px}
+html body .hero-balao .aj-pe{display:flex;flex-wrap:wrap;gap:6px;justify-content:flex-end;padding:10px 16px 12px;border-top:1px solid var(--ex-l)}
+
+/* -- Notificações: linhas como as do painel do Ex Officio -- */
+html body #tu-com-pop.hero-balao .tc-b{padding:2px 16px 8px}
+html body #tu-com-pop.hero-balao .tc-h{display:flex;align-items:center;gap:6px;margin:14px 0 2px!important;padding:0!important;border:0!important;font:400 9.5px/1.2 var(--ex-mono)!important;letter-spacing:.14em;text-transform:uppercase;color:var(--ex-m)!important}
+html body #tu-com-pop.hero-balao .tc-h .tc-n{background:var(--ex-o2);color:var(--ex-bd);border-radius:0}
+html body #tu-com-pop.hero-balao .tc-l{display:flex;align-items:center;gap:11px;width:100%;padding:10px 0!important;border:0;border-top:1px solid var(--ex-l);background:none;color:var(--ex-i);text-align:left;font:inherit;cursor:pointer}
+html body #tu-com-pop.hero-balao .tc-h+.tc-l{border-top:0}
+html body #tu-com-pop.hero-balao .tc-l:hover .tc-x b,html body #tu-com-pop.hero-balao .tc-l:focus-visible .tc-x b{color:var(--ex-g)}
+html body #tu-com-pop.hero-balao .tc-l:hover,html body #tu-com-pop.hero-balao .tc-l:focus-visible{background:none!important}
+html body #tu-com-pop.hero-balao .tc-l:focus-visible{outline:2px solid var(--ex-g);outline-offset:2px}
+html body #tu-com-pop.hero-balao .tc-i{display:grid;place-items:center;flex:0 0 28px;width:28px;height:28px;border-radius:0!important;background:var(--ex-p2)!important;color:var(--ex-m)!important;font-size:13px}
+html body #tu-com-pop.hero-balao .tc-x b{font-size:12.5px;font-weight:700;color:var(--ex-i)}
+html body #tu-com-pop.hero-balao .tc-x small{font-size:11.5px;color:var(--ex-m)}
+html body #tu-com-pop.hero-balao .tc-n{flex:none;min-width:0;padding:1px 5px;border-radius:0;background:var(--ex-p2);color:var(--ex-i);font:400 10.5px/1.3 var(--ex-mono)}
+html body #tu-com-pop.hero-balao .tc-s{color:var(--ex-m)}
+html body #tu-com-pop.hero-balao .tc-l:is(.tc-importante,.tc-urg,.tc-urgente){padding-left:11px!important;border-left:3px solid var(--ex-o)}
+html body #tu-com-pop.hero-balao .tc-l:is(.tc-urg,.tc-urgente){border-left-color:var(--ex-r)}
+html body #tu-com-pop.hero-balao .tc-l:is(.tc-urg,.tc-urgente) .tc-x b{color:var(--ex-r)}
+html body #tu-com-pop.hero-balao .tc-l.tc-urg .tc-n{background:var(--ex-r);color:var(--ex-bd)}
+html body #tu-com-pop.hero-balao .tc-l.tc-urgente .tc-i{background:var(--ex-p2)!important;color:var(--ex-r)!important}
+html body #tu-com-pop.hero-balao .tc-vz{margin:12px 0;color:var(--ex-m);font-size:11.5px}
+html body #tu-com-pop.hero-balao .tc-tudo{display:block;width:100%;padding:11px 16px;border:0;border-top:1px solid var(--ex-l);background:var(--ex-p);color:var(--ex-g);text-align:left;
+ font:400 10px/1 var(--ex-mono);letter-spacing:.1em;text-transform:uppercase;cursor:pointer;position:sticky;bottom:0}
+html body #tu-com-pop.hero-balao .tc-tudo:hover{text-decoration:underline}
+/* fim do bloco 0.84.3 */

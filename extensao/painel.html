@@ -42,8 +42,8 @@
       <div class="pje-bar" id="pje-bar">
         <span class="pje-dot" id="pje-dot" aria-hidden="true"></span>
         <span class="pje-txt" id="pje-status" role="status" aria-live="polite">Procurando o processo aberto no PJe…</span>
-        <label class="pje-seguir"><input type="checkbox" id="pje-seguir" checked> Acompanhar o PJe</label>
-        <label class="pje-seguir" title="Autos digitais abrem a Triagem (e leem o painel esquerdo dos autos); a tarefa com o editor abre o Comparar (e lê a minuta)"><input type="checkbox" id="pje-aba" checked> Trocar de aba</label>
+        <label class="pje-seguir" title="Ao abrir outro processo no PJe, o painel passa para ele"><input type="checkbox" id="pje-seguir" checked> Seguir o processo aberto no PJe</label>
+        <label class="pje-seguir" title="Nos autos digitais, abre o Prontuário › Autos (e lê a cronologia); na tarefa com o editor, abre a Produção (e lê a minuta). Só funciona seguindo o processo do PJe"><input type="checkbox" id="pje-aba" checked> Abrir a parte certa do painel</label>
         <!-- 0.48.1: sem o seletor "Prontuários salvos" (prontuário local antigo); o painel segue o processo do PJe -->
         <button type="button" id="pje-tema" class="pje-tema" aria-label="Alternar tema claro e escuro">◐</button>
         <button role="tab" type="button" id="tab-ajuda" class="pje-aj" aria-controls="panel-ajuda" aria-selected="false" tabindex="-1" title="Ajuda e instalação" hidden>?</button>
@@ -187,7 +187,7 @@
             <h2 class="display">Como usar</h2>
             <ol>
               <li>Entre no PJe 2º grau pelo acesso habitual e clique no ícone do HERO18810 na barra do Chrome: o painel abre ao lado da página.</li>
-              <li>Com <strong>Acompanhar o PJe</strong> ligado, o painel abre o processo que está na tela; com <strong>Trocar de aba</strong>, os autos digitais abrem o Prontuário e a tarefa com o editor abre a Minuta.</li>
+              <li>Com <strong>Seguir o processo aberto no PJe</strong> ligado, o painel abre o processo que está na tela; com <strong>Abrir a parte certa do painel</strong>, os autos digitais abrem o Prontuário › Autos e a tarefa com o editor abre a Produção.</li>
               <li><strong>Prontuário</strong>: a ficha do processo do Ex Officio, com o mesmo login. No topo, o cartão com a autuação e as partes. <em>Processo</em>: assunto, síntese e questões, situação atual, documentos dos autos (especificação e inteiro teor), sentença, origem, recursos, outras peças e os controles. <em>Triagem</em>: a conferência automática dos autos e o prontuário de triagem. <em>Produção</em>: destino, designação, revisão, pauta ou monocrática. O que você altera é gravado na ficha e a equipe vê.</li>
               <li><strong>Conferência automática</strong>: nos autos digitais, “Ler as peças principais” lê o texto das decisões, recursos, contrarrazões, pareceres, procurações e custas; o painel sugere os campos (tempestividade pelo calendário forense, preparo, procuração, MPF, contrarrazões, remessa necessária, tipo de julgamento) e só grava o que você marcar.</li>
               <li><strong>Minutário</strong>: Gerador e Corretor (Comparativo e Conformidade). Os lotes são geridos no Caput.</li>

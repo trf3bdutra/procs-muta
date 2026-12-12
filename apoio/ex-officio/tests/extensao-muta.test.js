@@ -458,7 +458,7 @@ test('extensão 0.36: fora do prontuário só as sinalizações; cartões, etiqu
   assert.match(c, /if \(dev\) html = selosHtml/); assert.match(c, /if \(etq\) C\.forEach\(function \(c\) \{ try \{ estilizarEtiquetas/); /* 0.48: etiquetas personalizadas ligadas por usuário (etqLigadas) */
   assert.match(c, /!emDesenvolvimento\(\) \|\| \(ENR\.cfg && ENR\.cfg\.cmtPje === false\)/);
   assert.match(read('extensao/tarefas-pje.js'), /!window\.MutaModo\.dev\(\)/);
-  assert.match(read('extensao/alertas.js'), /ck\('dev', c\.dev === true, 'Recursos em teste'/); /* 0.73.5: a opção passou para os Ajustes (ck) */
+  assert.match(read('extensao/alertas.js'), /op\('dev', dev, 'Recursos em teste'/); /* 0.73.5: a opção passou para os Ajustes; 0.84.3: interruptor com explicação (op) */
   assert.match(read('extensao/fundo.js'), /chrome\.runtime\.getURL\('cmt\.html'\)/);
   ['cmt.html', 'cmt-janela.js'].forEach(f => assert.ok(fs.existsSync(path.join(ext, f)), f));
   assert.match(read('extensao/cmt.js'), /op\.foco/);

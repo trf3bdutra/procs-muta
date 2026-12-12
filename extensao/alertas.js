@@ -119,7 +119,17 @@
     if (A.aba === 'pz' || A.aba === 'et') A.aba = 'al';
     var site=(window.Muta&&window.Muta.SITE)||'https://www.gabinete-cmt.com';
     var h='<header class="tu-profile-panel-head"><div class="tu-profile-panel-id"><b>'+esc(on?q.usuario:'HERO18810')+'</b><small>'+(novoHeroPerfil()?'Perfil':'Notificações')+(gst?' · Gestão':'')+'</small></div><div class="tu-profile-panel-actions">'+(on&&window.MutaGabinete&&window.MutaGabinete.cnj()?'<button type="button" data-ap-refresh title="Atualizar prontuário" aria-label="Atualizar prontuário">'+SVG('<path d="M20 11a8 8 0 1 0-2.3 5.7M20 4v7h-7"/>',14)+'</button>':'')+('<button type="button" data-ap-ajustes title="Configurações" aria-label="Configurações">'+SVG('<circle cx="12" cy="12" r="3"/><circle cx="12" cy="12" r="7"/><path d="M12 2v3m0 14v3M2 12h3m14 0h3M5 5l2 2m10 10 2 2M5 19l2-2M17 7l2-2"/>',14)+'</button>')+(on?'<a href="'+esc(site)+'/" target="_blank" rel="noopener noreferrer" title="Abrir Office">'+SVG('<path d="M14 4h6v6M20 4 10 14M19 14v5H5V5h5"/>',13)+'<span>Office</span></a><button type="button" data-ap-sair title="Sair da conta">'+SVG('<path d="M15 4h4v16h-4M10 17l-5-5 5-5M5 12h11"/>',13)+'<span>Sair</span></button>':'')+'<button type="button" class="ap-x" data-ap-x title="Fechar" aria-label="Fechar">×</button></div></header>';
-    if(novoHeroPerfil()){p.innerHTML=h+pAjustes()+'<div class="hero-profile-version">'+pVersao()+'</div>';posicionarPerfil();if(A.ajFoco){A.ajFoco=false;var sx=$('ap-aj');if(sx&&sx.scrollIntoView)sx.scrollIntoView({block:'start'});}return;}
+    /* 0.84.3 · balão do perfil no padrão do Ex Officio: avatar, nome e papel; Office e Sair; os Ajustes à vista, com explicação */
+    if(novoHeroPerfil()){
+      var foco=document.activeElement&&p.contains(document.activeElement)?document.activeElement:null,fsel='',rol=p.scrollTop;
+      if(foco&&foco.dataset&&foco.dataset.aj)fsel='[data-aj="'+foco.dataset.aj+'"]'+(foco.type==='radio'?'[value="'+foco.value+'"]':'');
+      else if(foco&&foco.attributes){['data-aj-reset','data-aj-ctl','data-ap-x','data-ap-sair'].forEach(function(k){if(!fsel&&foco.hasAttribute(k))fsel='['+k+']';});}
+      p.classList.add('hero-balao');
+      p.innerHTML=pCabecalho(q,on,gst,site)+'<div class="hb-corpo">'+pAjustes()+'</div><footer class="hb-rodape">'+pVersao()+'</footer>';
+      p.scrollTop=rol;posicionarPerfil();
+      if(fsel){var nf=p.querySelector(fsel);if(nf)try{nf.focus({preventScroll:true});}catch(e){}}
+      return;
+    }
     if(podeCmt()){var mg=window.MutaGestao,n=mg&&mg.naoLidas?mg.naoLidas():null;h+='<div class="hero-profile-not-link"><button type="button" data-ap-not>Notificações'+(n==null?'': ' · '+n+' não lidas')+' ↗</button></div>';}
     h += '<div class="ap-t" role="tablist">' + abas.map(function (a) { return '<button type="button" role="tab" class="ap-tab-' + a[0] + '" data-ap="' + a[0] + '" aria-selected="' + (A.aba === a[0]) + '">' + a[1] + (a[0] === 'al' && (A.itens.length + (gst ? A.cheg.length : 0)) ? ' <i>' + (A.itens.length + (gst ? A.cheg.length : 0)) + '</i>' : a[0] === 'app' && appPend().length ? ' <i>' + appPend().length + '</i>' : a[0] === 'ch' && A.cheg.length ? ' <i>' + A.cheg.length + '</i>' : a[0] === 'cm' && nCm ? ' <i>' + nCm + '</i>' : '') + '</button>'; }).join('') +
       '</div>';
@@ -433,31 +443,47 @@
     ajAvisar('autoPreencher', true); ajAvisar('confAtiva', false); ajAvisar('confFmt', true);
     pzSemChaves(AJ_PZ).then(pintar); pintar();
   }
+  /* 0.84.3 · cabeçalho do balão do perfil, como a área do usuário do Ex Officio (avatar quadrado com duas letras) */
+  function ini2(v){var w=String(v||'').trim().split(/\s+/).filter(Boolean);return w.length>1?(w[0][0]+w[w.length-1][0]).toUpperCase():w.length?w[0].slice(0,2).toUpperCase():'—';}
+  function papel(q,gst){var n=window.MutaPerfil&&MutaPerfil.nivel?MutaPerfil.nivel():'';var nome={desenvolvedor:'Desenvolvedor',desembargador:'Desembargador',assessor:'Assessoria',servidor:'Equipe'}[n]||'';return [nome,gst?'gestão':''].filter(Boolean).join(' · ')||'Perfil';}
+  function pCabecalho(q,on,gst,site){
+    var h='<header class="hb-cab hb-cab-perfil">'+(on?'<i class="hb-av" aria-hidden="true">'+esc(ini2(q.usuario))+'</i>':'')+'<div class="hb-id"><b>'+esc(on?q.usuario:'HERO18810')+'</b><small>'+esc(on?papel(q,gst):'Sem conta conectada')+'</small></div><span class="hb-sp"></span><button type="button" class="hb-x" data-ap-x title="Fechar (Esc)" aria-label="Fechar">×</button></header>';
+    if(on)h+='<nav class="hb-acoes" aria-label="Conta"><a class="hb-b" href="'+esc(site)+'/" target="_blank" rel="noopener noreferrer" title="Abrir o Ex Officio numa aba nova">'+SVG('<path d="M14 4h6v6M20 4 10 14M19 14v5H5V5h5"/>',12)+'<span>Ex Officio</span></a><button type="button" class="hb-b" data-ap-sair title="Grava o que estiver pendente e sai da conta">'+SVG('<path d="M15 4h4v16h-4M10 17l-5-5 5-5M5 12h11"/>',12)+'<span>Sair</span></button></nav>';
+    return h;
+  }
   function pAjustes() {
-    var c = A.cfg || {}, cf = confLer(), tela = c.telaPje === true, q = ses && ses.estado ? ses.estado() : {}, gst = q.estado === 'on' && q.gestor;
-    var ck = function (k, on, rot, d, off) { return '<label class="ap-f ap-s' + (off ? ' ap-off' : '') + '"><input type="checkbox" data-aj="' + k + '"' + (on ? ' checked' : '') + (off ? ' disabled' : '') + '><span>' + rot + '</span>' + (d ? '<small>' + d + '</small>' : '') + '</label>'; };
-    var sec = function (t, corpo, nota) { return '<div class="ap-ajs"><b class="ap-ti2">' + t + '</b>' + corpo + (nota ? '<small class="muted">' + nota + '</small>' : '') + '</div>'; };
+    var c = A.cfg || {}, tela = c.telaPje === true, q = ses && ses.estado ? ses.estado() : {}, gst = q.estado === 'on' && q.gestor;
+    var seguir = lsLer(AJ_LS.seguir, true), dev = c.dev === true;
+    /* uma opção: interruptor, título e o que ela faz; a dependente fica recuada e diz o que falta para usá-la */
+    var op = function (k, on, rot, d, o) {
+      o = o || {}; var id = 'aj-d-' + k;
+      return '<div class="aj-op' + (o.dep ? ' aj-dep' : '') + (o.off ? ' aj-off' : '') + '"><label class="aj-l"><input type="checkbox" role="switch" data-aj="' + k + '" aria-describedby="' + id + '"' + (on ? ' checked' : '') + (o.off ? ' disabled' : '') + '><span class="aj-sw" aria-hidden="true"></span><span class="aj-t">' + rot + '</span></label>' +
+        '<p class="aj-d" id="' + id + '">' + d + (o.req ? ' <em class="aj-req">' + o.req + '</em>' : '') + '</p></div>';
+    };
+    var sec = function (t, corpo, nota) { return '<section class="aj-sec"><h4 class="aj-h">' + t + '</h4>' + corpo + (nota ? '<p class="aj-nota">' + nota + '</p>' : '') + '</section>'; };
     var etq = c.etqPers === true || (c.etqPers !== false && c.dev === true && c.etqEstilo !== false);
-    var tm = temaAtual();
-    return '<details class="ap-aj" id="ap-aj"' + (A.ajAberto ? ' open' : '') + '><summary><b>Ajustes</b><small>só para você, neste navegador</small></summary>' +
-      sec('Painel',
-        ck('seguir', lsLer(AJ_LS.seguir, true), 'Acompanhar o PJe', 'o painel segue o processo aberto na aba do PJe') +
-        ck('abaAuto', lsLer(AJ_LS.abaAuto, true), 'Trocar de aba sozinho', 'autos digitais abrem a Triagem; a tarefa com o editor abre o Comparar') +
-        '<label class="ap-f"><span>Tema</span><select data-aj="tema"><option value="claro"' + (tm !== 'escuro' ? ' selected' : '') + '>Claro</option><option value="escuro"' + (tm === 'escuro' ? ' selected' : '') + '>Escuro</option></select></label>') +
-      sec('Na tela do PJe',
-        ck('telaPje', tela, 'Mostrar elementos do HERO no PJe', 'desligado, o HERO só lê o PJe e mostra tudo neste painel; ligado, a tela do PJe pode ficar mais lenta') +
-        ck('selos', c.selos !== false, 'Sinalizações nos cartões', 'urgência, avisos, intercorrências, pendências e notas; abrem o quadro de detalhes', !tela) +
-        ck('etqPers', etq, 'Etiquetas personalizadas', 'cada tipo de etiqueta com a cor, o estilo e o ícone do gabinete', !tela) +
-        ck('dev', c.dev === true, 'Recursos em teste', 'estado, designação e trilha nos cartões; tarefas agrupadas por etapa no painel do usuário', !tela) +
-        (A.cmt && !A.cmt.fora ? ck('cmtPje', c.cmtPje !== false, 'Quadro do Desembargador', 'decisões para assinatura e dúvidas no topo da coluna "Para assinatura"; depende de Recursos em teste', !tela || c.dev !== true) : ''),
-        tela ? 'Muda na hora; se algo ficar na tela, recarregue a aba do PJe.' : '') +
-      sec('Leitura e preenchimento',
-        ck('autoPreencher', lsLer(AJ_LS.autoPreencher, true), 'Preencher a ficha sozinho', 'lidas as peças, o que a leitura achou vai para os campos vazios; nunca troca o que já está gravado')) +
+    var tm = temaAtual(), PRE = 'Ligue “Mostrar o HERO dentro do PJe” para usar.';
+    return '<div class="ap-aj aj" id="ap-aj"><div class="aj-cab"><b>Ajustes</b><small>Valem só para você, neste navegador, e mudam na hora.</small></div>' +
+      sec('Painel ao lado do PJe',
+        op('seguir', seguir, 'Seguir o processo aberto no PJe', 'Ao abrir outro processo no PJe, o painel passa para ele. Desligado, o painel fica no processo atual e o ponto ao lado do nome fica laranja.') +
+        op('abaAuto', lsLer(AJ_LS.abaAuto, true), 'Abrir a parte certa do painel', 'Nos autos digitais, abre o Prontuário › Autos; na tarefa com o editor, abre a Produção.', { dep: true, req: seguir ? '' : 'Sem efeito enquanto “Seguir o processo aberto no PJe” estiver desligado.' }) +
+        '<div class="aj-op"><span class="aj-t" id="aj-tema-t">Tema</span><div class="aj-seg" role="radiogroup" aria-labelledby="aj-tema-t">' +
+          '<label><input type="radio" name="aj-tema" data-aj="tema" value="claro"' + (tm !== 'escuro' ? ' checked' : '') + '><span>Claro</span></label>' +
+          '<label><input type="radio" name="aj-tema" data-aj="tema" value="escuro"' + (tm === 'escuro' ? ' checked' : '') + '><span>Escuro</span></label></div></div>') +
+      sec('Dentro da tela do PJe',
+        op('telaPje', tela, 'Mostrar o HERO dentro do PJe', 'Desligado, o HERO só lê o PJe e mostra tudo aqui no painel. Ligado, acrescenta sinais aos cartões da lista de tarefas, e a tela do PJe pode ficar mais lenta.') +
+        op('selos', c.selos !== false, 'Sinais nos cartões', 'Ícones de urgência, avisos, intercorrências, pendências e notas em cada processo da lista. O clique abre os detalhes.', { dep: true, off: !tela, req: tela ? '' : PRE }) +
+        op('etqPers', etq, 'Etiquetas com as cores do gabinete', 'As etiquetas do PJe ganham a cor, o estilo e o ícone do catálogo do gabinete. Só muda a aparência.', { dep: true, off: !tela, req: tela ? '' : PRE }) +
+        op('dev', dev, 'Recursos em teste', 'Etapa, designação e trilha da minuta nos cartões, e tarefas agrupadas por etapa no painel do usuário.', { dep: true, off: !tela, req: tela ? '' : PRE }) +
+        (A.cmt && !A.cmt.fora ? op('cmtPje', c.cmtPje !== false, 'Quadro do Desembargador', 'Decisões para assinar e dúvidas no alto da coluna “Para assinatura”.', { dep: true, off: !tela || !dev, req: !tela ? PRE : !dev ? 'Ligue “Recursos em teste” para usar.' : '' }) : ''),
+        tela ? 'Se algo ficar na tela depois de mudar, recarregue a aba do PJe.' : '') +
+      sec('Leitura dos autos',
+        op('autoPreencher', lsLer(AJ_LS.autoPreencher, true), 'Preencher a ficha com a leitura dos autos', 'Depois de ler as peças, completa só os campos vazios. Nunca troca o que já está gravado, e dá para desfazer.')) +
       /* 0.78: a conformidade não tem mais interruptor nem caixa de formatação (relê sozinha; formatação sempre conferida) */
       sec('Avisos',
-        ck('avisosApp', c.avisosApp !== false, 'Avisos do app do gabinete', 'urgentes e importantes viram notificação do Chrome')) +
-      '<div class="ap-ajr">' + (gst ? '<button type="button" class="btn sm" data-aj-ctl>Controle do gabinete (gestor)</button>' : '') +
-      '<button type="button" class="btn sm' + (A.ajReset ? ' ap-perigo' : '') + '" data-aj-reset>' + (A.ajReset ? 'Confirmar: voltar ao padrão' : 'Restaurar o padrão') + '</button></div></details>';
+        op('avisosApp', c.avisosApp !== false, 'Avisos do gabinete no Chrome', 'Os avisos urgentes e importantes do app aparecem como notificação do Chrome, mesmo com o painel fechado.')) +
+      '<div class="aj-pe">' + (gst ? '<button type="button" class="hb-b" data-aj-ctl title="Prazos dos alertas e catálogo de etiquetas">Controle do gabinete</button>' : '') +
+      '<button type="button" class="hb-b' + (A.ajReset ? ' hb-perigo' : '') + '" data-aj-reset>' + (A.ajReset ? 'Confirmar: voltar tudo ao padrão' : 'Restaurar o padrão') + '</button></div></div>';
   }
   function pVersao() {
     return '<p class="ap-v">Instalada: <b>' + esc(VER.local) + '</b>' + (VER.tipo ? ' · pacote <b>' + (dev() ? 'do desenvolvedor' : 'padrão') + '</b>' : '') + (VER.site ? ' · no site: <b>' + esc(VER.site) + '</b>' : '') + '</p>' +
