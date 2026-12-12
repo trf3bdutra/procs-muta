@@ -6,7 +6,7 @@
   "arquivo": "acervo/fonte.json",
   "chave": "processo"
  },
- "atualizado_em": "2026-12-12T00:46:34.000Z",
+ "atualizado_em": "2026-12-12T00:48:17.591Z",
  "registros": [
   {
    "processo": "0000011-75.2025.4.03.6000",
@@ -287755,7 +287755,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-12T00:46:11.106Z",
+    "atualizado_em": "2026-12-12T00:48:17.590Z",
     "Sentença - Data": "13/02/2026",
     "Autos - Inteiro teor": "Completo",
     "Autos - Peças essenciais sem texto": "",
@@ -288103,7 +288103,7 @@
     "Prelim.": "Sem preliminares",
     "Descrição da Preliminar": "",
     "META": "",
-    "Seleção Prévia": "SELECIONADO PREVIAMENTE",
+    "Seleção Prévia": "",
     "Mídias": "Não se aplica",
     "Etiquetas": "recursos cumprimento de sentença",
     "Alegações": "Exequente (Flávio Costa da Rosa): prosseguimento do cumprimento de sentença da ACP 28,86% e afastamento da extinção e da sucumbência.",
@@ -288125,12 +288125,12 @@
     "Dialeticidade - Fundamento": "A apelação impugna a extinção.",
     "Proposta de julgamento": "Julgamento colegiado da apelação, com o modelo vigente do lote 28,86%.",
     "Status da triagem": "Triado",
-    "Destino - Confirmado em": "2026-11-27",
+    "Destino - Confirmado em": "2026-12-12",
     "Destino - Confirmado por": "Bruno",
     "MPF - Data": "2024-07-26"
    },
    "producao": {
-    "Destino": "Sessão",
+    "Destino": "Monocrática",
     "SERVIDOR": "Bruno",
     "MINUTADO": "",
     "Refinado": "",
@@ -288184,7 +288184,12 @@
      }
     ]
    },
-   "controles": {}
+   "controles": {
+    "Monocrática - Registrada em": "2026-12-12",
+    "Monocrática - Prazo": "2027-01-11",
+    "Monocrática - Atualizado por": "Bruno",
+    "Monocrática - Atualizado em": "2026-12-12"
+   }
   },
   {
    "processo": "5006654-32.2023.4.03.6000",
