@@ -38,9 +38,9 @@ function cartoesDe(locais) {
   const out = [];
   locais.forEach(a => a.its.forEach(it => {
     const c = it.ctl || {}, ctl = {};
-    ['mpf', 'parecer', 'prelim', 'tempest', 'preparo', 'repres', 'midias', 'resJulg', 'consect', 'honor', 'topico', 'intercor', 'sopref'].forEach(k => { if (c[k]) ctl[k] = c[k]; });
+    ['mpf', 'parecer', 'prelim', 'tempest', 'preparo', 'repres', 'midias', 'resJulg', 'consect', 'honor', 'topico', 'intercor', 'sopref', 'meta'].forEach(k => { if (c[k]) ctl[k] = c[k]; });
     out.push({ sessao: a.path.replace(/^.*\/(\d{4}-\d{2}-\d{2})\.json$/, '$1'), item: it.item || '', lista: (a.dados.itens || []).indexOf(it) >= 0 ? 'itens' : 'previa',
-      cartao: c.cartao || {}, ctl, servidor: it.servidor || '', corretor: it.corretor || '', resultado: it.resultado || '',
+      cartao: c.cartao || {}, ctl, servidor: it.servidor || '', corretor: it.corretor || '', resultado: it.resultado || '', obs: it.obs || '', /* 0.84.3: observação da equipe e meta, para o Acompanhamento da HERO */
       dataMinuta: it.dataMinuta || '', dataCorrecao: it.dataCorrecao || '', dataLiberacao: it.dataLiberacao || '', editadoEm: c.editadoEm || '', editadoPor: c.editadoPor || '' });
   }));
   return out;

@@ -215,7 +215,7 @@ test('painel 0.82: padrão da Pauta — abas, sigilo no cartão, gravação na f
   const P = await abrir({ processo: CNJ, origem: {}, triagem: { 'Tipo de Julgamento': 'Apelação' }, producao: {}, pauta: {}, controles: {} }, { sigilo: 'Segredo de Justiça', liberado: false, porque: '' }, 'pauta');
   try {
     const { pg } = P;
-    assert.deepEqual(await pg.$$eval('#gab .hp-tabs [data-hp]', L => L.map(x => x.dataset.hp)), ['aco', 'caso', 'tri', 'pro']);
+    assert.deepEqual(await pg.$$eval('#gab .hp-tabs [data-hp]', L => L.map(x => x.dataset.hp)), ['caso', 'tri', 'pro']); /* 0.84.3: o Acompanhamento está no cartão do cabeçalho */
     /* 0.82.5: sem destino, as etapas são as da triagem (Autos · Análise · Destino) */
     assert.deepEqual(await pg.$$eval('#gab .hp-steps .hp-e b', L => L.map(x => x.textContent)), ['Autos', 'Análise', 'Destino']);
     /* 0.82.11: na triagem o Encaminhamento traz destino e providência ou ato (opções de um toque); o responsável fica só no cabeçalho */
@@ -300,26 +300,24 @@ test('painel 0.82.8: Acompanhamento com sinalizações, notas e solicitações; 
   const P = await abrir({ processo: CNJ, origem: {}, triagem: { 'Tipo de Julgamento': 'Apelação', 'O que falta sanar': 'Juntar comprovante · Bruno · 10/12' }, producao: {}, pauta: {}, controles: {} }, { sigilo: '', liberado: true, porque: 'gestor' }, 'pauta');
   try {
     const { pg } = P;
-    await pg.click('#gab [data-hp="aco"]');
-    await pg.waitForSelector('#gab .hp-sinal .hp-sn.pd', { timeout: 15000 });
-    assert.deepEqual(await pg.$$eval('#gab .hp-body > .hp-sec > h3, #gab .hp-body > .hp-sec > summary > h3', L => L.map(x => x.childNodes[1].textContent.trim())), ['Sinalizações']);
-    /* 0.82.14: Caso é a 2ª aba — caracterização, processo e origem, recursos e os precedentes com a consulta ao Compendium */
+    /* 0.84.3: o Acompanhamento fica no cartão do cabeçalho, depois das Anotações gerais; abre sozinho com sinalização em aberto */
+    await pg.waitForSelector('#gab .hp-card #hp-aco[open] .hp-sg.pd', { timeout: 15000 });
+    assert.deepEqual(await pg.$$eval('#gab .hp-card .hp-rod .hp-rod-t', L => L.map(x => x.textContent)), ['Sínteses', 'Anotações gerais', 'Acompanhamento']);
+    /* 0.82.14: Caso é a 1ª aba — caracterização, processo e origem, recursos e os precedentes com a consulta ao Compendium */
     await pg.click('#gab [data-hp="caso"]');
     await pg.waitForSelector('#gab .hp-body[data-hp-aba="caso"] #hp-prec', { timeout: 15000 });
     assert.deepEqual(await pg.$$eval('#gab .hp-body > .hp-sec > h3', L => L.map(x => x.childNodes[1].textContent.trim())), ['Caracterização do caso', 'Processo e origem', 'Recursos e peças', 'Precedentes relacionados']);
     assert.ok(await pg.$('#gab .hp-comp a[href*="/compendio/"]'));
-    await pg.click('#gab [data-hp="aco"]');
     await pg.selectOption('#gab #sn-tp', 'av'); await pg.fill('#gab #sn-tx', 'Parte idosa'); await pg.press('#gab #sn-tx', 'Enter');
-    await pg.waitForSelector('#gab .hp-sinal .hp-sn.av', { timeout: 5000 });
-    await pg.check('#gab .hp-sinal .hp-sn.pd input[type=checkbox]');
+    await pg.waitForSelector('#gab #hp-aco .hp-sg.av', { timeout: 5000 });
+    await pg.check('#gab #hp-aco .hp-sg.pd input[type=checkbox]');
     await pg.waitForFunction(() => /^✓/.test(String(window.MutaGabinete.V('triagem', 'O que falta sanar'))), null, { timeout: 5000 });
-    /* 0.82.10: solicitação entra pelas sinalizações e grava o pedido */
+    /* 0.82.10: solicitação entra pelas sinalizações e grava o pedido; 0.84.3: aparece como cartão de contexto */
     await pg.selectOption('#gab #sn-tp', 'so:Preferência'); await pg.click('#gab [data-sn-inc]');
-    await pg.waitForSelector('#gab .hp-sinal .hp-sn.so', { timeout: 5000 });
+    await pg.waitForFunction(() => /Sustentação oral ou preferência/i.test((document.querySelector('#gab #hp-aco .hp-cxs') || {}).textContent || ''), null, { timeout: 5000 });
     assert.equal(await pg.evaluate(() => window.MutaGabinete.V('pauta', 'Sustentação oral')), 'Preferência');
-    /* 0.82.9: notas sobre o caso unificadas — síntese fática por "+ registrar", texto à vista depois de concluir */
-    /* 0.82.12: as notas ficam no rodapé recolhível do cartão do cabeçalho */
-    if (!(await pg.$('#gab .hp-card .hp-rod[open]'))) await pg.click('#gab .hp-card .hp-rod > summary');
+    /* 0.84.3: as sínteses ficam na faixa recolhível abaixo do detalhamento (que vai sem título, logo abaixo das partes) */
+    if (!(await pg.$('#gab .hp-card .hp-sint[open]'))) await pg.click('#gab .hp-card .hp-sint > summary');
     await pg.click('#gab .hp-cs [data-hp-ed="triagem.Síntese Fática"]');
     await pg.fill('#gab .hp-cs [data-fk="triagem.Síntese Fática"]', 'Fatos do caso'); await pg.dispatchEvent('#gab .hp-cs [data-fk="triagem.Síntese Fática"]', 'change');
     await pg.click('#gab .hp-cs [data-hp-ed="triagem.Síntese Fática"]');
