@@ -6,7 +6,7 @@
   "arquivo": "acervo/fonte.json",
   "chave": "processo"
  },
- "atualizado_em": "2026-12-12T11:35:23.376Z",
+ "atualizado_em": "2026-12-12T11:35:54.000Z",
  "registros": [
   {
    "processo": "0000011-75.2025.4.03.6000",
@@ -221606,7 +221606,11 @@
     "Contrarrazões - Situação": "",
     "Responsável": "",
     "Próxima ação": "",
-    "Observações": ""
+    "Observações": "",
+    "Autos - Inteiro teor": "Peça essencial sem texto",
+    "Autos - Peças essenciais sem texto": "402981802 (Outros Documentos); 402981799 (Procuração/substabelecimento com reserva de poderes)",
+    "Autos - Extraído em": "2026-12-12",
+    "Autos - Total": "55"
    },
    "triagem": {
     "Urgência": "",
@@ -339560,7 +339564,11 @@
     "Contrarrazões - Situação": "",
     "Responsável": "",
     "Próxima ação": "",
-    "Observações": ""
+    "Observações": "",
+    "Autos - Inteiro teor": "Peça essencial sem texto",
+    "Autos - Peças essenciais sem texto": "322642765 (Documento Comprobatório)",
+    "Autos - Extraído em": "2026-12-12",
+    "Autos - Total": "15"
    },
    "triagem": {
     "Urgência": "",
@@ -344316,7 +344324,11 @@
     "Contrarrazões - Situação": "",
     "Responsável": "",
     "Próxima ação": "",
-    "Observações": ""
+    "Observações": "",
+    "Autos - Inteiro teor": "Peça essencial sem texto",
+    "Autos - Peças essenciais sem texto": "323276601 (Procuração/substabelecimento com reserva de poderes)",
+    "Autos - Extraído em": "2026-12-12",
+    "Autos - Total": "18"
    },
    "triagem": {
     "Urgência": "",
