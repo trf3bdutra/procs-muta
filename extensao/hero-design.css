@@ -3908,3 +3908,25 @@ html body #gab#gab .hp-cab2 .hp-et-pess2>.hp-pess2 .hp-pp{padding:3px 6px!import
 html body #gab#gab .hp-cab2 .hp-et-pess2>.hp-pess2 .gf{display:flex!important;flex-direction:column!important;align-items:stretch!important;justify-content:center;gap:2px!important;width:100%;min-width:0}
 html body #gab#gab .hp-cab2 .hp-et-pess2>.hp-pess2 .gf .gl{display:block!important;position:static!important;transform:none!important}
 html body #gab#gab .hp-cab2 .hp-et-pess2>.hp-pess2 .gf :is(input,select){height:auto!important;padding:0!important;font:600 11px/1.2 Inter,system-ui,sans-serif!important;appearance:none;-webkit-appearance:none;background-image:none!important}
+/* 0.88.32 (pedido do gestor) · a pílula aberta vira a aba do painel das sinalizações: mesma borda e fundo, sem a borda de baixo, e o
+   painel logo embaixo, com o canto de cima à direita reto onde a aba encosta */
+html body #gab#gab .hp-cab2 .hp-et-pess2{position:relative}
+html body #gab#gab .hp-cab2 .hp-et-pess2>.hp-sgf-pl.on{position:relative;z-index:2;align-self:stretch;margin-bottom:-9px!important;padding-bottom:11px!important;border-color:var(--hp-ctl,#c8c3b6)!important;border-bottom-color:transparent!important;border-radius:15px 15px 0 0!important;background:var(--card,#fff)!important}
+html body #gab#gab .hp-cab2 .hp-et-pess2>.hp-sgf-pl.on::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:2px;background:var(--card,#fff)}
+html body #gab#gab .hp-cab2 .hp-et-rod>.hp-sgf.on{margin:8px 0 4px!important;border:1px solid var(--hp-ctl,#c8c3b6)!important;border-radius:8px 0 8px 8px!important;background:var(--card,#fff)!important;overflow:visible}
+html body #gab#gab .hp-cab2 .hp-et-rod>.hp-sgf.on>.hp-et-acob{padding:8px 8px 6px!important;border:0!important;background:transparent!important;border-radius:0 0 8px 8px}
+html[data-tema=escuro] body #gab#gab .hp-cab2 .hp-et-pess2>.hp-sgf-pl.on,html[data-tema=escuro] body #gab#gab .hp-cab2 .hp-et-rod>.hp-sgf.on{background:#10222e!important;border-color:#2f5266!important}
+html[data-tema=escuro] body #gab#gab .hp-cab2 .hp-et-pess2>.hp-sgf-pl.on::after{background:#10222e}
+/* 0.88.32 · aba com os cantos do painel (8 px) e o + no canto do painel, sem linha própria */
+html body #gab#gab .hp-cab2 .hp-et-pess2>.hp-sgf-pl.on{border-radius:8px 8px 0 0!important}
+html body #gab#gab .hp-cab2 .hp-et-rod>.hp-sgf.on{position:relative}
+html body #gab#gab .hp-cab2 .hp-et-rod>.hp-sgf.on #hp-aco>.hp-eth{position:absolute!important;top:7px;right:8px;z-index:1;padding:0!important;margin:0!important}
+html body #gab#gab .hp-cab2 .hp-et-rod>.hp-sgf.on #hp-aco>.hp-eth .hp-sn-novo{width:20px!important;height:20px!important;min-height:0!important;font-size:13px!important;line-height:1!important}
+html body #gab#gab .hp-cab2 .hp-et-rod>.hp-sgf.on #hp-aco .hp-sgs>:first-child,html body #gab#gab .hp-cab2 .hp-et-rod>.hp-sgf.on #hp-aco .hp-sgs>.hp-sg-nova+.hp-sg-sec{margin-right:28px!important}
+html body #gab#gab .hp-cab2 .hp-et-rod>.hp-sgf.on #hp-aco .hp-sgs>.hp-sg-sec:first-child{margin-top:2px!important}
+/* 0.88.32 · painel das sinalizações sem as linhas laterais: de borda a borda do painel do objeto, só a linha de cima ligada à aba */
+html body #gab#gab .hp-cab2 .hp-et-rod>.hp-sgf.on{margin:8px -12px 0!important;border:0!important;border-top:1px solid var(--hp-ctl,#c8c3b6)!important;border-radius:0!important}
+html body #gab#gab .hp-cab2 .hp-et-rod>.hp-sgf.on>.hp-et-acob{padding:8px 12px 10px!important}
+html body #gab#gab .hp-cab2 .hp-et-rod>.hp-sgf.on #hp-aco>.hp-eth{right:12px}
+html body #gab#gab .hp-cab2 .hp-et-rod>.hp-sgf.on #hp-aco:has(.hp-sg-nova)>.hp-eth{position:static!important;justify-content:flex-end;margin:0 0 4px!important}
+html[data-tema=escuro] body #gab#gab .hp-cab2 .hp-et-rod>.hp-sgf.on{border-top-color:#2f5266!important}

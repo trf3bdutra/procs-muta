@@ -577,7 +577,7 @@ test('painel 0.83.23: botões redondos nas Etapas (Minuta › Correção: revis�
     assert.deepEqual(await pg.$$eval('#gab .hp-steps > *', L => L.map(x => x.dataset.hpEt != null ? 'e' + x.dataset.hpEt : x.className)), ['e0', 'hp-acs hp-acs-mc', 'e1', 'hp-acs hp-acs-cl', 'e2']);
     assert.deepEqual(await pg.$$eval('#gab .hp-acs-mc [data-hp-ac]', L => L.map(x => x.dataset.hpAc)), ['duv'], 'entre Minuta e Correção, só a dúvida');
     assert.deepEqual(await pg.$$eval('#gab .hp-acs-cl [data-hp-ac]', L => L.map(x => x.dataset.hpAc)), ['dev'], 'devolutiva entre Correção e Liberação');
-    assert.match(await pg.textContent('#gab .hp-et-rod .hp-et-st'), /etapa\s*para correção/i, '0.88.31: a fase vem na faixa dos responsáveis, embaixo das etapas');
+    assert.match(await pg.getAttribute('#gab .hp-et-rod .hp-et-pess2', 'title'), /Etapa: para correção/i, '0.88.32: sem o indicador; a fase fica no título da faixa dos responsáveis'); assert.equal(await pg.$('#gab .hp-et-st'), null);
     assert.equal(await pg.$('#gab .hp-top .hp-fase'), null);
     assert.equal(await pg.$('#gab [data-hp-ac="nota"]'), null, 'sem o "ao corretor": o recado fica nas anotações');
     await foto('etp-0.png');

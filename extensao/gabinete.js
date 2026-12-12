@@ -2752,10 +2752,11 @@ var hpAt;function hpCabeca(){
        Acompanhamento. Clicar de novo recolhe. */
     (function(){var aco=G.hpEtAco===true;
       return '<div class="hp-bx hp-et hp-et-rod"><div class="hp-steps">'+et+'</div>'+ /* 0.88.31: os responsáveis embaixo das etapas, numa faixa alinhada como a dos cartões, com o estado da etapa */
-        '<div class="hp-et-pess hp-et-pess2"><span class="hp-et-st"><small>etapa</small><b class="hp-et-est">'+esc(FASE[Math.min(E.n,FASE.length-1)].toLowerCase())+'</b></span>'+hpPess(E)+
+        '<div class="hp-et-pess hp-et-pess2" title="Etapa: '+esc(FASE[Math.min(E.n,FASE.length-1)].toLowerCase())+'">'+hpPess(E)+ /* 0.88.32: sem o indicador da etapa (as etapas já mostram onde está) */
         /* 0.88.31 (pedido do gestor): a pílula do Acompanhamento, com os ícones e os números, na mesma linha dos responsáveis; abre embaixo */
-        '<button type="button" class="hp-sgf-b hp-sgf-pl'+(aco?' on':'')+'" data-hp-ett="aco" aria-selected="'+aco+'" aria-expanded="'+aco+'" title="'+(aco?'Recolher':'Abrir')+' o acompanhamento: sinalizações e anotações" aria-label="Acompanhamento">'+hpSgfInd()+'<i class="hp-sgf-ch" aria-hidden="true">'+SV('<path d="m6 9 6 6 6-6"/>',12)+'</i></button></div>'+hpAcPainel()+'</div>'+
-        (aco?'<div class="hp-sgf on"><div class="hp-et-acob">'+hpAcompRod()+'</div></div>':'');})()+
+        '<button type="button" class="hp-sgf-b hp-sgf-pl'+(aco?' on':'')+'" data-hp-ett="aco" aria-selected="'+aco+'" aria-expanded="'+aco+'" title="'+(aco?'Recolher':'Abrir')+' o acompanhamento: sinalizações e anotações" aria-label="Acompanhamento">'+hpSgfInd()+'<i class="hp-sgf-ch" aria-hidden="true">'+SV('<path d="m6 9 6 6 6-6"/>',12)+'</i></button></div>'+
+        /* 0.88.32 (pedido do gestor): aberto, a pílula vira a aba do painel das sinalizações, logo embaixo e ligado a ela */
+        (aco?'<div class="hp-sgf on"><div class="hp-et-acob">'+hpAcompRod()+'</div></div>':'')+hpAcPainel()+'</div>';})()+
     /* 0.82.6: na triagem ainda não há minuta nem correção; a pílula é a do responsável pela triagem */
     '</div>'+
     /* 0.86.7 (pedido do gestor): o Acompanhamento saiu do cabeçalho; fica na faixa do pé (hpDock), com as Anotações */
