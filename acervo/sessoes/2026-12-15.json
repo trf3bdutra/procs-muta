@@ -3,7 +3,7 @@
  "versao": 1,
  "nome": "15/12/2026",
  "date": "2026-12-15",
- "atualizadoEm": "2026-12-12T11:53:02.096Z",
+ "atualizadoEm": "2026-12-12T11:53:11.147Z",
  "itens": [
   {
    "cnj": "5007018-67.2024.4.03.6000",
@@ -6932,7 +6932,7 @@
    "resultado": "",
    "dataMinuta": "2026-12-04",
    "dataCorrecao": "2026-12-11",
-   "dataLiberacao": "",
+   "dataLiberacao": "2026-12-12",
    "obs": "",
    "ctl": {
     "resJulg": "Proposta: apelação da União (ilegitimidade: o MEC não expede nem registra diploma de IES privada) contra a procedência parcial, integrada nos embargos (ID 312748754) (o documento ID 312748757, juntado como apelação, são as contrarrazões da SESES/Estácio; não há apelação de outra parte) Paradigma: não há precedente direto do Relator; aplicar os temas indicados.",
@@ -6954,8 +6954,8 @@
      ],
      "obsGeral": "Sentença parcialmente procedente (ID 312748746), integrada (ID 312748754); apelação da União (ID 312748755); o documento ID 312748757, tipado como apelação, traz pedido de desprovimento (contrarrazões?); contrarrazões (ID 312748764)."
     },
-    "editadoPor": "Bruno",
-    "editadoEm": "2026-12-11T23:56:39.562Z",
+    "editadoPor": "Bruno · painel CMT",
+    "editadoEm": "2026-12-12T11:53:11.147Z",
     "lote": {
      "id": "1512-2s",
      "item": 137,
