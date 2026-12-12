@@ -2817,3 +2817,15 @@ html[data-tema=escuro] #gab#gab .hp-cab2 .hp-bx.hp-et{--etb:#132835}
 #gab .hp-cab2 .hp-at.hp-urgq:not(.on) b{color:var(--c2-m,#5b666a);font-weight:500}
 #gab .hp-cab2 .hp-at.hp-urgq.on{background:#fdf1ef;border-color:#ecbab2}#gab .hp-cab2 .hp-at.hp-urgq.on b{color:#9b3a2e}
 #gab#gab .hp-body>.hp-sec.hp-urgb>h3 .hp-urgoff{margin-left:8px;font:500 10.5px Inter,system-ui,sans-serif;text-transform:none;letter-spacing:0;color:#9b3a2e}
+/* 12/12/2026 · painel do objeto: frente e verso (o verso traz o caso) */
+#gab#gab .hp-cab2 .hp-vira{margin-left:auto;display:inline-flex;align-items:center;gap:4px;padding:2px 7px;border:1px solid var(--c2-l,#d8d3c6);border-radius:2px;background:var(--c2-w,#fff);font:600 10px/1.2 Inter,system-ui,sans-serif;color:var(--c2-g,#235a55);cursor:pointer}
+#gab#gab .hp-cab2 .hp-vira:hover,#gab#gab .hp-cab2 .hp-vira.on{border-color:var(--c2-g,#235a55)}
+#gab#gab .hp-cab2 .hp-vira+.hp-urgsw{margin-left:6px!important}
+#gab#gab .hp-cab2.hp-verso .hp-kick{margin:6px 0 8px!important}
+#gab#gab .hp-cab2 .hp-verso-b{padding:0!important;background:transparent!important}
+#gab#gab .hp-cab2 .hp-verso-b>.hp-sec{margin-bottom:10px!important}
+/* 12/12/2026 (pedido do gestor) · Pedido urgente: fundo rosado e filete vermelho só no cartão dos campos; a seção fica como as demais */
+#gab#gab .hp-body>.hp-sec.hp-urgb{padding:0!important;border:0!important;background:transparent!important}
+#gab#gab .hp-body>.hp-sec.hp-urgb .gr{background:#fdf1ef!important;border:1px solid #ecbab2!important;border-left:3px solid #b4442f!important;border-radius:6px!important;padding:9px 10px!important}
+html[data-tema=escuro] #gab#gab .hp-body>.hp-sec.hp-urgb{background:transparent!important}
+html[data-tema=escuro] #gab#gab .hp-body>.hp-sec.hp-urgb .gr{background:#2e1a18!important;border-color:#6b3a33!important;border-left-color:#e07a6a!important}

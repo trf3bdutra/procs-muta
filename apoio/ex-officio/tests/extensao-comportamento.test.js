@@ -215,7 +215,8 @@ test('painel 0.82: padrão da Pauta — abas, sigilo no cartão, gravação na f
   const P = await abrir({ processo: CNJ, origem: {}, triagem: { 'Tipo de Julgamento': 'Apelação' }, producao: {}, pauta: {}, controles: {} }, { sigilo: 'Segredo de Justiça', liberado: false, porque: '' }, 'pauta');
   try {
     const { pg } = P;
-    assert.deepEqual(await pg.$$eval('#gab .hp-tabs [data-hp]', L => L.map(x => x.dataset.hp)), ['caso', 'tri', 'pro']); /* 0.84.3: o Acompanhamento está no cartão do cabeçalho */
+    assert.deepEqual(await pg.$$eval('#gab .hp-tabs [data-hp]', L => L.map(x => x.dataset.hp)), ['tri', 'pro']); /* 12/12/2026: o Caso fica no verso do painel do objeto */
+    assert.ok(await pg.$('#gab .hp-cab2 .hp-vira[data-hp="caso"]')); /* 0.84.3: o Acompanhamento está no cartão do cabeçalho */
     /* 0.82.5: sem destino, as etapas são as da triagem (Autos · Análise · Destino) */
     assert.deepEqual(await pg.$$eval('#gab .hp-steps .hp-e b', L => L.map(x => x.textContent)), ['Autos', 'Análise', 'Destino']);
     /* 0.82.11: na triagem o Encaminhamento traz destino e providência ou ato (opções de um toque); o responsável fica só no cabeçalho */
@@ -243,7 +244,6 @@ test('painel 0.82: padrão da Pauta — abas, sigilo no cartão, gravação na f
     await pg.click('#gab [data-hp="caso"]');
     if (!(await pg.$('#gab .hp-body [data-fk="triagem.Recurso relacionado"]'))) await pg.click('#gab .hp-body .hp-mais[data-hp-ver="triagem.Recurso relacionado"]');
     await pg.waitForSelector('#gab .hp-body [data-fk="triagem.Recurso relacionado"]', { timeout: 15000 });
-    await pg.click('#gab [data-hp="caso"]');
     await pg.click('#gab .hp-body [data-hp-ficha]'); /* 0.84.7: o botão da ficha fica no alto da aba Caso */
     /* 0.82.16: o botão Ficha abre o site com o diálogo padrão da ficha do processo (?ficha=<CNJ>), sem ficha por cima do painel */
     await pg.waitForFunction(() => (window.__abertas || []).some(u => /\/\?ficha=/.test(u)), null, { timeout: 15000 });
@@ -251,8 +251,9 @@ test('painel 0.82: padrão da Pauta — abas, sigilo no cartão, gravação na f
     /* 0.82.4: sem aba Autos; o cartão do inteiro teor (sigiloso: não lê nem grava, sem botão de ler) — 0.84.7: no alto da aba Caso */
     await pg.waitForSelector('#gab .hp-body[data-hp-aba="caso"] .hp-autos .hp-au-d.sg', { timeout: 15000 });
     assert.equal(await pg.$('#gab .hp-autos [data-au="ler"]'), null);
+    await pg.click('#gab .hp-vira'); /* volta à frente */
     await pg.click('#gab [data-hp="tri"]');
-    assert.equal(await pg.$('#gab .hp-body .hp-autos'), null, 'a Triagem não traz mais o inteiro teor');
+    assert.equal(await pg.$('#gab .hp > .hp-body .hp-autos'), null, 'a Triagem não traz mais o inteiro teor');
     /* Em dobro e Dispensa DPU são caixas de marcar, como na Pauta */
     await pg.check('#gab [data-hp-ck="triagem.Tempest - Dobro"]');
     await pg.waitForFunction(() => String(window.MutaGabinete.V('triagem', 'Tempest - Dobro')) === '2', null, { timeout: 5000 });
@@ -321,9 +322,10 @@ test('painel 0.82.8: Acompanhamento com sinalizações, notas e solicitações; 
     await pg.click('#gab [data-hp="caso"]');
     await pg.waitForSelector('#gab .hp-body[data-hp-aba="caso"] .hp-autos [data-hp-ficha]', { timeout: 15000 });
     /* 0.85.3: ficha completa no cartão dos autos; os precedentes relacionados saíram da aba Caso (Gerador e Repertório) */
-    assert.deepEqual(await pg.$$eval('#gab .hp-body > .hp-sec > h3', L => L.map(x => x.childNodes[1].textContent.trim())), ['Processo e origem', 'Recursos e peças', 'Decisão recorrida e 1º grau', 'Recursos · mais dados', 'Matéria · indexação']); /* 12/12/2026: o inteiro teor entra em Recursos e peças; campos do Roteiro antigo (0.73) recolhidos */
-    assert.ok(await pg.$('#gab .hp-body > .hp-sec.hp-autos'));
+    assert.deepEqual(await pg.$$eval('#gab .hp-verso-b > .hp-sec > h3', L => L.map(x => x.childNodes[1].textContent.trim())), ['Processo e origem', 'Recursos e peças', 'Decisão recorrida e 1º grau', 'Recursos · mais dados', 'Matéria · indexação']); /* 12/12/2026: o inteiro teor entra em Recursos e peças; campos do Roteiro antigo (0.73) recolhidos */
+    assert.ok(await pg.$('#gab .hp-verso-b > .hp-sec.hp-autos'));
     assert.equal(await pg.$('#gab #hp-prec'), null);
+    await pg.click('#gab .hp-vira'); /* volta à frente do painel do objeto */
     await pg.click('#gab [data-hp-snnovo]'); /* 0.85.8: o criador abre pelo + do título */ await pg.selectOption('#gab #sn-tp', 'av'); await pg.fill('#gab #sn-tx', 'Parte idosa'); await pg.press('#gab #sn-tx', 'Enter');
     await pg.waitForSelector('#gab #hp-aco .hp-sg.av', { timeout: 5000 });
     await pg.click('#gab #hp-aco .hp-sg.pd input[type=checkbox]'); /* 0.85.7: resolvida some da lista (fica no ícone) */
