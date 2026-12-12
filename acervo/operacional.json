@@ -6,7 +6,7 @@
   "arquivo": "acervo/fonte.json",
   "chave": "processo"
  },
- "atualizado_em": "2026-12-12T05:41:15.697Z",
+ "atualizado_em": "2026-12-12T05:45:42.823Z",
  "registros": [
   {
    "processo": "0000011-75.2025.4.03.6000",
@@ -19279,11 +19279,148 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-12T05:03:55.590Z",
+    "atualizado_em": "2026-12-12T05:45:42.823Z",
     "Autos - Inteiro teor": "Completo",
     "Autos - Peças essenciais sem texto": "",
     "Autos - Extraído em": "2026-11-26",
-    "Autos - Total": "36"
+    "Autos - Total": "36",
+    "Outras peças": [
+     {
+      "tipo": "Petição intercorrente (P PETIÇÃO (OUTRAS) 3310992595 EM 29/07/2026 14:35:36)",
+      "ids": "389384294",
+      "data": "2026-07-29"
+     },
+     {
+      "tipo": "Documentos Diversos (A ANEXO 3312028630 EM 29/07/2026 14:36:01)",
+      "ids": "389384295",
+      "data": "2026-07-29"
+     },
+     {
+      "tipo": "Documentos Diversos (A ANEXO 3312402062 EM 29/07/2026 14:36:11)",
+      "ids": "389384296",
+      "data": "2026-07-29"
+     },
+     {
+      "tipo": "Despacho",
+      "ids": "368138330",
+      "data": "2026-04-27"
+     },
+     {
+      "tipo": "Petição intercorrente (P PETIÇÃO (OUTRAS) 3121196322 EM 03/03/2026 21:33:57)",
+      "ids": "357943094",
+      "data": "2026-03-03"
+     },
+     {
+      "tipo": "Petição intercorrente (P PETIÇÃO (OUTRAS) 3120461689 EM 03/03/2026 13:42:33)",
+      "ids": "357834299",
+      "data": "2026-03-03"
+     },
+     {
+      "tipo": "Petição intercorrente (P PETIÇÃO (OUTRAS) 3120456190 EM 03/03/2026 13:34:46)",
+      "ids": "357833395",
+      "data": "2026-03-03"
+     },
+     {
+      "tipo": "Decisão",
+      "ids": "355745466",
+      "data": "2026-02-27"
+     },
+     {
+      "tipo": "Manifestação",
+      "ids": "337918974",
+      "data": "2025-09-30"
+     },
+     {
+      "tipo": "Memoriais",
+      "ids": "333386394",
+      "data": "2025-08-14"
+     },
+     {
+      "tipo": "Petição intercorrente",
+      "ids": "306162762",
+      "data": "2024-10-02"
+     },
+     {
+      "tipo": "Petição intercorrente",
+      "ids": "305751731",
+      "data": "2024-10-01"
+     },
+     {
+      "tipo": "Decisão",
+      "ids": "304511392",
+      "data": "2024-09-23"
+     },
+     {
+      "tipo": "Petição intercorrente",
+      "ids": "294437857",
+      "data": "2024-07-25"
+     },
+     {
+      "tipo": "Certidão",
+      "ids": "283971996",
+      "data": "2023-12-19"
+     },
+     {
+      "tipo": "Outros Documentos (Relatório Indígena Campo Grande)",
+      "ids": "283971998",
+      "data": "2023-12-19"
+     },
+     {
+      "tipo": "Petição intercorrente",
+      "ids": "274292815",
+      "data": "2023-05-18"
+     },
+     {
+      "tipo": "Petição intercorrente",
+      "ids": "274199982",
+      "data": "2023-05-17"
+     },
+     {
+      "tipo": "Despacho",
+      "ids": "273775199",
+      "data": "2023-05-09"
+     },
+     {
+      "tipo": "Despacho",
+      "ids": "273715734",
+      "data": "2023-05-08"
+     },
+     {
+      "tipo": "Certidão (Juntada de ofício)",
+      "ids": "273445649",
+      "data": "2023-05-02"
+     },
+     {
+      "tipo": "Ofício",
+      "ids": "273445652",
+      "data": "2023-05-02"
+     },
+     {
+      "tipo": "Decisão",
+      "ids": "272057630",
+      "data": "2023-03-30"
+     },
+     {
+      "tipo": "Documento Digitalizado (Volume 04 parte B)",
+      "ids": "102934009",
+      "data": "2019-10-15"
+     },
+     {
+      "tipo": "Documento Digitalizado (Volume 04 parte A)",
+      "ids": "102934008",
+      "data": "2019-10-15"
+     },
+     {
+      "tipo": "Documento Digitalizado (Volume 03)",
+      "ids": "102933666",
+      "data": "2019-10-15"
+     },
+     {
+      "tipo": "Documento Digitalizado (Volume 02 parte D)",
+      "ids": "102933657",
+      "data": "2019-10-15"
+     }
+    ]
    },
    "triagem": {
     "Urgência": "",
