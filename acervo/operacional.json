@@ -6,7 +6,7 @@
   "arquivo": "acervo/fonte.json",
   "chave": "processo"
  },
- "atualizado_em": "2026-12-12T12:44:39.000Z",
+ "atualizado_em": "2026-12-12T12:45:00.000Z",
  "registros": [
   {
    "processo": "0000011-75.2025.4.03.6000",
@@ -44268,21 +44268,37 @@
    "processo": "0008532-10.2005.4.03.6000",
    "origem": {
     "Sentença - Decisão": "",
-    "Sentença - ID": "",
+    "Sentença - ID": "405815419",
     "Sentença - Honorários": "",
     "Sentença - Custas": "",
     "Sentença - Resultado": "",
     "Sentença - Fundamento": "",
     "Sentença - Providências": "",
-    "Contrarrazões - Situação": "",
+    "Contrarrazões - Situação": "apresentadas",
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-11T19:19:43.000Z",
+    "atualizado_em": "2026-12-12T12:45:00.000Z",
     "Autos - Inteiro teor": "Lacunas em peças secundárias",
     "Autos - Peças essenciais sem texto": "",
     "Autos - Extraído em": "2026-12-12",
-    "Autos - Total": "95"
+    "Autos - Total": "95",
+    "Sentença - Data": "2026-07-21",
+    "Origem - Juízo": "6ª Vara Federal de Campo Grande",
+    "Recursos": [
+     {
+      "ids": "405815420",
+      "data": "2026-09-14"
+     }
+    ],
+    "Contrarrazões": [
+     {
+      "ids": "405815423",
+      "data": "2026-10-05",
+      "parte": "FREDERICO MIGUEL DAMAS GARLIPP",
+      "teses": "a apelação parte de premissa fática inexistente nos autos; a própria união reconheceu a quitação da CDA efetivamente executada; é estranha à presente execução; a certidão negativa de débitos reforça a inexistência de crédito exigível"
+     }
+    ]
    },
    "triagem": {
     "Urgência": "",
@@ -44302,7 +44318,7 @@
     "Tempest - Ciência": "",
     "Tempest - Hora protocolo": "",
     "Tempest - Limite PJe": "",
-    "Tipo de Julgamento": "",
+    "Tipo de Julgamento": "Apelação",
     "Hipóteses Monocrática": "",
     "Tempestividade": "",
     "Preparo": "",
@@ -47071,7 +47087,7 @@
    "processo": "0010218-61.2010.4.03.6000",
    "origem": {
     "Sentença - Decisão": "",
-    "Sentença - ID": "",
+    "Sentença - ID": "413821908",
     "Sentença - Honorários": "",
     "Sentença - Custas": "",
     "Sentença - Resultado": "",
@@ -47081,11 +47097,21 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-11T19:19:43.000Z",
+    "atualizado_em": "2026-12-12T12:45:00.000Z",
     "Autos - Inteiro teor": "Peça essencial sem texto",
     "Autos - Peças essenciais sem texto": "413821883 (Outros Documentos)",
     "Autos - Extraído em": "2026-12-12",
-    "Autos - Total": "162"
+    "Autos - Total": "162",
+    "Sentença - Data": "2026-09-18",
+    "Origem - Juízo": "4ª Vara Federal de Campo Grande",
+    "Recursos": [
+     {
+      "ids": "413821909",
+      "data": "2026-10-15",
+      "teses": "razões para a reforma iii.1",
+      "pedidos": "o conhecimento e o provimento da presente apelação, para reformar a r. sentença e julgar totalmente improcedentes os pedidos iniciais, reconhecendo-se a legalidade da evolução contratual realizada pela credora, inclusive quanto à incorporação das amortizações negativas ao saldo devedor, e…\nsubsidiariamente, a reforma parcial da sentença para: b.1) declarar expressamente que os juros não amortizados, mantidos em conta apartada e corrigidos pelos índices contratuais, serão incorporados ao saldo devedor anualmente, passando a integrar a base de cálculo dos juros\na atribuição de efeito suspensivo ao recurso quanto ao item 2 do dispositivo (art. 1.012, § 4º, do CPC)\na majoração dos honorários advocatícios devidos pelos Apelados, nos termos do art. 85, § 11, do CPC\no expresso pronunciamento sobre a matéria prequestionada no item IV"
+     }
+    ]
    },
    "triagem": {
     "Urgência": "",
@@ -47105,14 +47131,14 @@
     "Tempest - Ciência": "",
     "Tempest - Hora protocolo": "",
     "Tempest - Limite PJe": "",
-    "Tipo de Julgamento": "",
+    "Tipo de Julgamento": "Apelação",
     "Hipóteses Monocrática": "",
     "Tempestividade": "",
     "Preparo": "",
     "AJG": "",
     "DPU (controle)": "",
     "Representação": "",
-    "ID da Procuração": "",
+    "ID da Procuração": "413821907",
     "Impedimento / Suspeição": "",
     "Observação do Impedimento": "",
     "Regularidade": "",
@@ -47137,7 +47163,27 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Procurações": [
+     {
+      "id": "413821846",
+      "data": "2019-05-20",
+      "validade": "Válida",
+      "advogados": "OAB/AP 2.742-A · OAB/RO 6.673 · OAB/AP 2.741 · OAB/PA 21.078-A · OAB/AC 4.275 · OAB/AM 1047-A · OAB/TO 6.513"
+     },
+     {
+      "id": "413821884",
+      "data": "2025-10-06",
+      "validade": "Válida",
+      "advogados": "OAB/SP 128.341 · OAB/SP 193.877 · OAB/MS 12.262 · OAB/MS 21.244 · OAB/MS 18.650 · OAB/MS 13.411 · OAB/MS 14.478 · LEANDRO ALBERTO RAMOS (OAB/DF 67.235)"
+     },
+     {
+      "id": "413821907",
+      "data": "2026-08-24",
+      "validade": "Válida",
+      "advogados": "LEONARDO MAZZILLO (OAB/SP 195.279) · FILIPPE CHEIDA VIEITES (OAB/SP 325.693)"
+     }
+    ]
    },
    "producao": {
     "Destino": "",
@@ -67689,7 +67735,7 @@
    "processo": "5000109-34.2023.4.03.6003",
    "origem": {
     "Sentença - Decisão": "",
-    "Sentença - ID": "",
+    "Sentença - ID": "407309289",
     "Sentença - Honorários": "",
     "Sentença - Custas": "",
     "Sentença - Resultado": "",
@@ -67699,11 +67745,21 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-11T19:19:43.000Z",
+    "atualizado_em": "2026-12-12T12:45:00.000Z",
     "Autos - Inteiro teor": "Peça essencial sem texto",
     "Autos - Peças essenciais sem texto": "407309164 (Procuração/substabelecimento com reserva de poderes)",
     "Autos - Extraído em": "2026-12-12",
-    "Autos - Total": "31"
+    "Autos - Total": "31",
+    "Sentença - Data": "2025-09-02",
+    "Origem - Juízo": "1ª Vara Federal de Três Lagoas",
+    "Recursos": [
+     {
+      "ids": "407309290",
+      "data": "2026-03-18",
+      "parte": "parte autora",
+      "pedidos": "Por estas razões REQUER : 1 - O recebimento do presente recurso nos seus efeitos ativo e suspensivo, nos termos do Art. 1.012 do CPC"
+     }
+    ]
    },
    "triagem": {
     "Urgência": "",
@@ -67723,7 +67779,7 @@
     "Tempest - Ciência": "",
     "Tempest - Hora protocolo": "",
     "Tempest - Limite PJe": "",
-    "Tipo de Julgamento": "",
+    "Tipo de Julgamento": "Apelação",
     "Hipóteses Monocrática": "",
     "Tempestividade": "",
     "Preparo": "",
@@ -159940,15 +159996,40 @@
     "Sentença - Resultado": "",
     "Sentença - Fundamento": "",
     "Sentença - Providências": "",
-    "Contrarrazões - Situação": "",
+    "Contrarrazões - Situação": "apresentadas",
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-11T19:19:43.000Z",
+    "atualizado_em": "2026-12-12T12:45:00.000Z",
     "Autos - Inteiro teor": "Completo",
     "Autos - Peças essenciais sem texto": "",
     "Autos - Extraído em": "2026-12-12",
-    "Autos - Total": "6"
+    "Autos - Total": "6",
+    "Outras peças": [
+     {
+      "tipo": "Manifestação",
+      "ids": "415715687",
+      "data": ""
+     }
+    ],
+    "Recursos": [
+     {
+      "ids": "415714500",
+      "data": "2026-12-03",
+      "parte": "agravado",
+      "teses": "distribuição por prevenção\nidentificação dos advogados (art. 1.016, IV, do CPC)\nconcessão de efeito suspensivo (art. 1.019, i, c/c art. 995, parágrafo único, do CPC)",
+      "pedidos": "Diante de todo o exposto, a UNIÃO (FAZENDA NACIONAL) requer a Vossa Excelência e a es s a Colenda Turma Regional de Mato Grosso do Sul: 1. A distribuição por prevenção à Colenda Turma Regional de Mato Grosso do Sul, em razão do Agravo de Instrumento nº 5000650 - 26.2026.4.03.0001 (art. 930,…"
+     }
+    ],
+    "Contrarrazões": [
+     {
+      "ids": "416296927",
+      "data": "2026-12-09",
+      "parte": "União",
+      "teses": "inovação; interesse processual e do proveito econômico; inaplicabilidade do art. 86, parágrafo único, do CPC; ausência dos requisitos do efeito suspensivo",
+      "pedidos": "requer-se que Vossa Excelência e essa Colenda Turma Regional se dignem em:\nINDEFERIR o efeito suspensivo pleiteado, diante da ausência dos requisitos dos arts. 995, parágrafo único, e 1.019, I, do CPC, ou, caso já deferido, REVOGÁ-LO\nREJEITAR, para fins de reforma da decisão agravada, o “Relatório Completo” do SIDA de Id. 415715696, emitido em 03/12/2026 e jamais submetido ao Juízo de origem, bem como as alegações fáticas nele exclusivamente apoiadas\nno mérito, NEGAR PROVIMENTO ao agravo de instrumento, mantendo-se integralmente o item 2.1 da r. decisão de Id. 602720439, que condenou a União ao pagamento de honorários advocatícios sobre o proveito econômico correspondente à diferença do decote da multa de 150% para 100%\nMAJORAR os honorários fixados na origem, nos termos do art. 85, § 11, do CPC, em razão do desprovimento do recurso. Por fim, requer-se que todas as intimações e publicações relativas ao Agravado sejam realizadas exclusivamente em nome da advogada NATÁLIA RIOS ESTENES NOGUEIRA , inscrita na OAB/MS…"
+     }
+    ]
    },
    "triagem": {
     "Urgência": "",
@@ -159968,7 +160049,7 @@
     "Tempest - Ciência": "",
     "Tempest - Hora protocolo": "",
     "Tempest - Limite PJe": "",
-    "Tipo de Julgamento": "",
+    "Tipo de Julgamento": "Agravo de Instrumento",
     "Hipóteses Monocrática": "",
     "Tempestividade": "",
     "Preparo": "",
@@ -160056,11 +160137,20 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-11T19:19:43.000Z",
+    "atualizado_em": "2026-12-12T12:45:00.000Z",
     "Autos - Inteiro teor": "Lacunas em peças secundárias",
     "Autos - Peças essenciais sem texto": "",
     "Autos - Extraído em": "2026-12-12",
-    "Autos - Total": "4"
+    "Autos - Total": "4",
+    "Recursos": [
+     {
+      "ids": "415719147",
+      "data": "2026-12-03",
+      "parte": "agravante",
+      "teses": "requisitos do art. 1.016 do CPC\ninstrução, tempestividade e preparo\nAs quatro competências ressalvadas pela União",
+      "pedidos": "o conhecimento do presente agravo de instrumento (art. 1.015, parágrafo único, do CPC)\na concessão liminar de efeito suspensivo e de tutela recursal (arts. 995, parágrafo único, e 1.019, I, do CPC), para sustar a eficácia das decisões de ID 611622795 e de ID 618463908 e vedar a expedição ou o cumprimento de Rua Estrela do Sul, nº 371 – Bairro Vilas Boas – CEP: 79051-260 – Campo…\nsubsidiariamente ao item “b”, a limitação de qualquer ato de constrição ao valor correspondente às competências 01/2020, 07/2020, 10/2020 e 11/2020 (principal de R$ 5.601,91, com os acréscimos proporcionais), únicas que a exequente não reconheceu prescritas\na comunicação urgente da decisão liminar ao Juízo da 6ª Vara Federal de Campo Grande/MS (art. 1.019, I, do CPC)\na intimação da agravada para, querendo, apresentar contrarrazões (art. 1.019, II, do CPC)\nno mérito, o provimento do recurso para reformar as decisões agravadas, acolher a exceção de pré-executividade e reconhecer a prescrição de todos os créditos da CDA nº 17.834.061-8 (competências 06/2019 a 11/2020), com a extinção da execução fiscal (art. 156, V, do CTN\nsubsidiariamente ao item “f”, o provimento parcial do recurso para reconhecer a prescrição das 14 competências que a própria exequente admitiu prescritas (06/2019 a 12/2019, 13/2019, 02/2020 a 05/2020, 08/2020 e 09/2020) e também das competências 01/2020 e 07/2020, prosseguindo a execução apenas…\nainda subsidiariamente, a cassação das decisões agravadas, por violação aos arts. 9º, 10, 437, § 1º, e 489, § 1º, IV e VI, do CPC, para que outra seja proferida após a manifestação do executado sobre os documentos de IDs 593477404, 594662428, 596556430, 615133978, 617718820, 617718821 e 617718822,…"
+     }
+    ]
    },
    "triagem": {
     "Urgência": "",
@@ -160080,7 +160170,7 @@
     "Tempest - Ciência": "",
     "Tempest - Hora protocolo": "",
     "Tempest - Limite PJe": "",
-    "Tipo de Julgamento": "",
+    "Tipo de Julgamento": "Agravo de Instrumento",
     "Hipóteses Monocrática": "",
     "Tempestividade": "",
     "Preparo": "",
@@ -160714,11 +160804,18 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-11T19:19:43.000Z",
+    "atualizado_em": "2026-12-12T12:45:00.000Z",
     "Autos - Inteiro teor": "Completo",
     "Autos - Peças essenciais sem texto": "",
     "Autos - Extraído em": "2026-12-12",
-    "Autos - Total": "1"
+    "Autos - Total": "1",
+    "Recursos": [
+     {
+      "ids": "415993399",
+      "data": "2026-12-06",
+      "pedidos": "a concessão de efeito suspensivo , nos termos do art. 1.019, I, do CPC, para suspender os efeitos da decisão agravada em relação ao Estado de Mato Grosso do Sul, especialmente a ordem de bloqueio de R$ 9.453,57 via SISBAJUD\na intimação da parte agravada para, querendo, apresentar contrarrazões no prazo legal\nao final, o conhecimento e o provimento do agravo de instrumento, para reformar a decisão agravada, afastando a inclusão e o redirecionamento das medidas executivas contra o Estado, bem como a ordem de bloqueio de valores públicos"
+     }
+    ]
    },
    "triagem": {
     "Urgência": "",
@@ -160738,7 +160835,7 @@
     "Tempest - Ciência": "",
     "Tempest - Hora protocolo": "",
     "Tempest - Limite PJe": "",
-    "Tipo de Julgamento": "",
+    "Tipo de Julgamento": "Agravo de Instrumento",
     "Hipóteses Monocrática": "",
     "Tempestividade": "",
     "Preparo": "",
@@ -160934,11 +161031,20 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-11T19:19:43.000Z",
+    "atualizado_em": "2026-12-12T12:45:00.000Z",
     "Autos - Inteiro teor": "Lacunas em peças secundárias",
     "Autos - Peças essenciais sem texto": "",
     "Autos - Extraído em": "2026-12-12",
-    "Autos - Total": "17"
+    "Autos - Total": "17",
+    "Recursos": [
+     {
+      "ids": "416211098",
+      "data": "2026-12-08",
+      "parte": "agravante",
+      "teses": "os fundamentos da decisão agravada\na propriedade ponto incontroverso. domínio útil inexistente\nposse. hipótese não alegada pela parte adversa, inexistente e juridicamente irrelevante\na ditr de 2022 não cria sujeição passiva e revela réplica cad astral\no dever de atualizar o cadastro não define o contribuinte\nos precedentes invocados não se\nnotificação por edital\nantecipação da tutela recursal e efeito suspensivo",
+      "pedidos": "O conhecimento do agravo de instrumento"
+     }
+    ]
    },
    "triagem": {
     "Urgência": "",
@@ -160958,7 +161064,7 @@
     "Tempest - Ciência": "",
     "Tempest - Hora protocolo": "",
     "Tempest - Limite PJe": "",
-    "Tipo de Julgamento": "",
+    "Tipo de Julgamento": "Agravo de Instrumento",
     "Hipóteses Monocrática": "",
     "Tempestividade": "",
     "Preparo": "",
@@ -278020,7 +278126,7 @@
    "processo": "5005650-62.2020.4.03.6000",
    "origem": {
     "Sentença - Decisão": "",
-    "Sentença - ID": "",
+    "Sentença - ID": "403299138",
     "Sentença - Honorários": "",
     "Sentença - Custas": "",
     "Sentença - Resultado": "",
@@ -278030,11 +278136,22 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-11T19:19:43.000Z",
+    "atualizado_em": "2026-12-12T12:45:00.000Z",
     "Autos - Inteiro teor": "Peça essencial sem texto",
     "Autos - Peças essenciais sem texto": "403299121 (Procuração)",
     "Autos - Extraído em": "2026-12-12",
-    "Autos - Total": "30"
+    "Autos - Total": "30",
+    "Sentença - Data": "2026-03-26",
+    "Origem - Juízo": "6ª Vara Federal de Campo Grande",
+    "Origem - Valor da causa": "R$ 3.132,99",
+    "Recursos": [
+     {
+      "ids": "403299139",
+      "data": "2026-08-10",
+      "teses": "d o mérit\nvalidade. endereço correto da impetrante. apelação desprovida.",
+      "pedidos": "E REQUERIMENTO Por todo o exposto, requer a esse Egrégio Tribunal seja o presente recurso CONHECIDO e, quando do seu julgamento, seja dado integral PROVIMENTO , para reformar a sentença recorrida, por ser medida de direito e de justiça"
+     }
+    ]
    },
    "triagem": {
     "Urgência": "",
@@ -278054,7 +278171,7 @@
     "Tempest - Ciência": "",
     "Tempest - Hora protocolo": "",
     "Tempest - Limite PJe": "",
-    "Tipo de Julgamento": "",
+    "Tipo de Julgamento": "Apelação",
     "Hipóteses Monocrática": "",
     "Tempestividade": "",
     "Preparo": "",
@@ -280295,21 +280412,49 @@
    "processo": "5005935-55.2020.4.03.6000",
    "origem": {
     "Sentença - Decisão": "",
-    "Sentença - ID": "",
+    "Sentença - ID": "413557413",
     "Sentença - Honorários": "",
     "Sentença - Custas": "",
     "Sentença - Resultado": "",
     "Sentença - Fundamento": "",
     "Sentença - Providências": "",
-    "Contrarrazões - Situação": "",
+    "Contrarrazões - Situação": "apresentadas",
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-11T19:19:43.000Z",
+    "atualizado_em": "2026-12-12T12:45:00.000Z",
     "Autos - Inteiro teor": "Peça essencial sem texto",
     "Autos - Peças essenciais sem texto": "413557216 (Procuração); 413557332 (Procuração)",
     "Autos - Extraído em": "2026-12-12",
-    "Autos - Total": "97"
+    "Autos - Total": "97",
+    "Sentença - Data": "2026-08-30",
+    "Origem - Juízo": "12ª Vara Cível de Campo Grande",
+    "Origem - Valor da causa": "R$ 363.020,00",
+    "Recursos": [
+     {
+      "ids": "413557414",
+      "data": "2026-09-08",
+      "parte": "LUKAS ANTONIO RUFINO",
+      "preliminares": "apelação 4. 1 3.1",
+      "pedidos": "E REQUERIMENTOS Ante todo o exposto, a UNIÃO requer a este Egrégio Tribunal Regional Federal da 3ª Região:\no conhecimento e regular processamento do presente recurso de apelação, com a concessão do efeito suspensivo ope legis (art. 1.012, caput, do CPC)\no acolhimento da preliminar recursal para revogar os benefícios da justiça gratuita concedidos aos autores, ante a comprovação cabal de sua capacidade socioeconômica\no acolhimento da preliminar de ilegitimidade passiva ad causam da União Federal, extinguindo-se o feito sem resolução do mérito em relação ao ente público federal, com fundamento no artigo 485, inciso VI, do Código de Processo Civil\nno mérito, o provimento integral do recurso de apelação para reformar a respeitável sentença de primeiro grau e julgar totalmente improcedentes os pedidos formulados pelos autores em face da União, em razão da inexistência de responsabilidade civil subjetiva estatal por omissão, da incidência de…\nsubsidiariamente, na remota hipótese de manutenção da procedência, o provimento parcial da apelação para reduzir o montante indenizatório fixado a título de danos morais para patamar condizente com a proporcionalidade e razoabilidade, bem como redimensionar o pensionamento mensal (lucros cessantes)…\na inversão dos ônus de sucumbência, condenando-se os autores ao pagamento das custas processuais e honorários advocatícios, com a majoração dos honorários recursais em favor da União na forma do artigo 85, § 11, do Código de Processo Civil. Nesses termos,"
+     },
+     {
+      "ids": "413557415",
+      "data": "2026-09-11",
+      "parte": "LUKAS ANTONIO RUFINO",
+      "teses": "a travessia súbita de animal silvestre (capivara) distingue o caso de precedentes envolvendo animais domésticos ou semoventes\nausência de nexo de causalidade entre eventual omissão estatal e o dano\nsubsidiariamente, da necessária revisão da condenação",
+      "pedidos": "o apelante requer o acolhimento da preliminar, para reconhecer a ilegitimidade passiva do DNIT e extinguir o processo em relação à autarquia. Caso assim não se entenda, requer-se, no mérito, a reforma integral da sentença para julgar improcedentes os pedidos formulados contra o DNIT.…"
+     }
+    ],
+    "Contrarrazões": [
+     {
+      "ids": "413557418",
+      "data": "2026-09-29",
+      "parte": "LUKAS ANTONIO RUFINO",
+      "teses": "manutenção da gratuidade da justiça aos autores; legitimidade passiva concorrente e solidária da união federal e do dnit; responsabilidade civil estatal e da omissão específica na fiscalização e sinalização da rodovia; higidez e adequação do quantum indenizatório a título de danos morais; justa fixação do pensionamento mensal ao menor; dedução do seguro obrigatório dpvat",
+      "pedidos": "pugnam os apelados pelo total DESPROVIMENTO dos recursos de apelação interpostos pela UNIÃO FEDERAL e pelo DEPARTAMENTO NACIONAL DE INFRAESTRUTURA DE TRANSPORTES - DNIT , mantendo-se integralmente a r. sentença de primeiro grau por seus próprios e jurídicos fundamentos. Requer-se, ainda, a…"
+     }
+    ]
    },
    "triagem": {
     "Urgência": "",
@@ -280329,7 +280474,7 @@
     "Tempest - Ciência": "",
     "Tempest - Hora protocolo": "",
     "Tempest - Limite PJe": "",
-    "Tipo de Julgamento": "",
+    "Tipo de Julgamento": "Apelação",
     "Hipóteses Monocrática": "",
     "Tempestividade": "",
     "Preparo": "",
@@ -280344,7 +280489,7 @@
     "Observação da Representação": "",
     "MPF": "",
     "MPF - Custos Legis": "",
-    "ID do Parecer MPF": "",
+    "ID do Parecer MPF": "413557408",
     "Parecer - Sentido": "",
     "MPF - Info adicional": "",
     "Observação MPF": "",
@@ -280361,7 +280506,8 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "MPF - Data": "2025-10-30"
    },
    "producao": {
     "Destino": "",
@@ -300547,7 +300693,7 @@
    "processo": "5007058-83.2023.4.03.6000",
    "origem": {
     "Sentença - Decisão": "",
-    "Sentença - ID": "",
+    "Sentença - ID": "406472404",
     "Sentença - Honorários": "",
     "Sentença - Custas": "",
     "Sentença - Resultado": "",
@@ -300557,11 +300703,23 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-11T19:19:43.000Z",
+    "atualizado_em": "2026-12-12T12:45:00.000Z",
     "Autos - Inteiro teor": "Lacunas em peças secundárias",
     "Autos - Peças essenciais sem texto": "",
     "Autos - Extraído em": "2026-12-12",
-    "Autos - Total": "25"
+    "Autos - Total": "25",
+    "Sentença - Data": "2026-06-30",
+    "Origem - Juízo": "2ª Vara Federal de Araçatuba",
+    "Origem - Valor da causa": "R$ 2.924,25",
+    "Recursos": [
+     {
+      "ids": "406472406",
+      "data": "2026-07-27",
+      "parte": "LUIZ CLAUDIO VALIM RODRIGUES",
+      "teses": "aplicação direta da Lei nº 9.784/99 e do dever de aproveitamento dos pedidos administrativos",
+      "pedidos": "seja reconhecida a tempestividade e recebido o presente recurso de apelação, determinando-se sua regular remessa ao Egrégio Tribunal Regional Federal da 3ª Região\nseja dado provimento ao recurso, para reformar integralmente a r. sentença recorrida e julgar procedentes os embargos à execução fiscal, declarando-se inexigível o débito exequendo e extinguindo-se a Execução Fiscal nº 0004637 - 21.2017.4.03.6000, com fundam ento em qualquer das teses expostas nos…\nsubsidiariamente, caso não acolhida a inexigibilidade total, seja dado parcial provimento ao recurso para reconhecer a inexigibilidade das anuidades a partir de 2010, primeira manifestação de vontade de desligamento posterior ao esgotamento das vias admini strativas então disponíveis\nseja condenado o Apelado ao pagamento das custas processuais e honorários advocatícios sucumbenciais, na hipótese de provimento do recurso, nos termos do art. 85 do CPC\nsejam mantidas as intimações e publicações exclusivamente em nome do Dr. Durval Antonio Sgarioni Júnior, OAB/PR 14.954, na Rua Piauí, nº 864, Londrina/PR, CEP 86.020 - 390"
+     }
+    ]
    },
    "triagem": {
     "Urgência": "",
@@ -300581,7 +300739,7 @@
     "Tempest - Ciência": "",
     "Tempest - Hora protocolo": "",
     "Tempest - Limite PJe": "",
-    "Tipo de Julgamento": "",
+    "Tipo de Julgamento": "Apelação",
     "Hipóteses Monocrática": "",
     "Tempestividade": "",
     "Preparo": "",
@@ -365485,21 +365643,41 @@
    "processo": "5013770-21.2025.4.03.6000",
    "origem": {
     "Sentença - Decisão": "",
-    "Sentença - ID": "",
+    "Sentença - ID": "413554778",
     "Sentença - Honorários": "",
     "Sentença - Custas": "",
     "Sentença - Resultado": "",
     "Sentença - Fundamento": "",
     "Sentença - Providências": "",
-    "Contrarrazões - Situação": "",
+    "Contrarrazões - Situação": "apresentadas",
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-11T19:19:43.000Z",
+    "atualizado_em": "2026-12-12T12:45:00.000Z",
     "Autos - Inteiro teor": "Peça essencial sem texto",
     "Autos - Peças essenciais sem texto": "413554671 (Procuração/substabelecimento sem reserva de poderes)",
     "Autos - Extraído em": "2026-12-12",
-    "Autos - Total": "85"
+    "Autos - Total": "85",
+    "Sentença - Data": "2026-09-08",
+    "Origem - Juízo": "2ª Vara Federal de Campo Grande",
+    "Origem - Valor da causa": "R$ 39.283,88",
+    "Recursos": [
+     {
+      "ids": "413554779",
+      "data": "2026-10-13",
+      "parte": "CONCEITO AUTOMOVEIS LTDA",
+      "teses": "a taxa de controle e fiscalização ambiental (tcfa) e seu escopo de fiscalização e de controle ambiental\no controle ambiental de atividade potencialmente poluidora e/ou utilizadora de óleo lubrificante usado ou contaminado (oluc)\na exigibilidade do controle ambiental do oluc\na avaliação do impacto ambiental do oluc\no enquadramento no cadastro técnico federal de atividades potencialmente poluidoras e/ou utilizadoras de recursos ambientais - ctf/app\no depósito de produtos químicos e perigosos - atividade potencialmente poluidora sujeita à tcfa (código 18)\ntaxa de controle e fiscalização ambiental - legalidade da cobrança das concessionárias/revendedoras de veículos"
+     }
+    ],
+    "Contrarrazões": [
+     {
+      "ids": "413554781",
+      "data": "2026-10-19",
+      "parte": "CONCEITO AUTOMOVEIS LTDA",
+      "preliminares": "– dialeticidade – inexistência",
+      "teses": "lei nº 6.938/81, com a redação dada pela lei nº 10.165/00. ati vidade de troca de óleo. atividade posteriormente retirada do rol das potencialmente poluidoras"
+     }
+    ]
    },
    "triagem": {
     "Urgência": "",
@@ -365519,7 +365697,7 @@
     "Tempest - Ciência": "",
     "Tempest - Hora protocolo": "",
     "Tempest - Limite PJe": "",
-    "Tipo de Julgamento": "",
+    "Tipo de Julgamento": "Apelação",
     "Hipóteses Monocrática": "",
     "Tempestividade": "",
     "Preparo": "",
@@ -382952,11 +383130,19 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-11T19:19:43.000Z",
+    "atualizado_em": "2026-12-12T12:45:00.000Z",
     "Autos - Inteiro teor": "Completo",
     "Autos - Peças essenciais sem texto": "",
     "Autos - Extraído em": "2026-12-12",
-    "Autos - Total": "4"
+    "Autos - Total": "4",
+    "Recursos": [
+     {
+      "ids": "335980674",
+      "data": "2025-09-11",
+      "parte": "agravado",
+      "pedidos": "a concessão do efeito suspensivo ao agravo de instrumento, nos termos do artigo 1.019, I, do CPC, comunicando ao juiz a decisão;b) a intimação da parte agravada para, querendo, responder ao presente recurso, nos termos do art. 1.019, II do CPC;c) ao final, o provimento do recurso, para reformar…"
+     }
+    ]
    },
    "triagem": {
     "Urgência": "",
@@ -382976,7 +383162,7 @@
     "Tempest - Ciência": "",
     "Tempest - Hora protocolo": "",
     "Tempest - Limite PJe": "",
-    "Tipo de Julgamento": "",
+    "Tipo de Julgamento": "Agravo de Instrumento",
     "Hipóteses Monocrática": "",
     "Tempestividade": "",
     "Preparo": "",
@@ -389328,15 +389514,42 @@
     "Sentença - Resultado": "",
     "Sentença - Fundamento": "",
     "Sentença - Providências": "",
-    "Contrarrazões - Situação": "",
+    "Contrarrazões - Situação": "apresentadas",
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-11T19:19:43.000Z",
+    "atualizado_em": "2026-12-12T12:45:00.000Z",
     "Autos - Inteiro teor": "Lacunas em peças secundárias",
     "Autos - Peças essenciais sem texto": "",
     "Autos - Extraído em": "2026-12-12",
-    "Autos - Total": "18"
+    "Autos - Total": "18",
+    "Outras peças": [
+     {
+      "tipo": "Petição intercorrente — 25120651 01dw 5028035 49.2026.4.03.0000",
+      "ids": "399021791",
+      "data": ""
+     },
+     {
+      "tipo": "Petição intercorrente — 26127864 01dw 5028035 49.2026.4.03.0000",
+      "ids": "405910259",
+      "data": ""
+     }
+    ],
+    "Recursos": [
+     {
+      "ids": "405910258",
+      "data": "2026-10-21"
+     }
+    ],
+    "Contrarrazões": [
+     {
+      "ids": "410040615",
+      "data": "2026-11-11",
+      "parte": "ERBE INCORPORADORA 037 S.A.",
+      "teses": "da taxatividade do art. 1.015",
+      "pedidos": "INÉPCIA DA INICIAL. INOCORRÊNCIA . INTERESSE DE AGIR.PRÉVIO REQUERIMENTO ADMINISTRATIVO. www.guerraeoliv eira.com.br ANULAÇÃO DA S ENTENÇA. 1. A presente ação objetiva a indenização por dano material e moral em razão de vícios de construção no imóvel adquirido , bem como a decretação da nulidade de…\nredibir o contrato ou pleitear abat imento no preço, no prazo decadencial de 180 dias\npleitear indenização por perdas e danos , no prazo prescricional de 10 anos.” No mesmo sentido: DIREITO CIVIL E DO CONSUMIDOR. RECURSO ESPECIAL. AÇÃO DE OBRIGAÇÃO DE FAZER CUMULADA COM REPARAÇÃO DE www.guerraeoliv eira.com.br DA NOS MORAIS E COMPENSAÇÃO DE DANOS MORAIS. PROMESSA DE COMPRA E VENDA…"
+     }
+    ]
    },
    "triagem": {
     "Urgência": "",
@@ -390412,15 +390625,42 @@
     "Sentença - Resultado": "",
     "Sentença - Fundamento": "",
     "Sentença - Providências": "",
-    "Contrarrazões - Situação": "",
+    "Contrarrazões - Situação": "apresentadas",
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-11T19:19:43.000Z",
+    "atualizado_em": "2026-12-12T12:45:00.000Z",
     "Autos - Inteiro teor": "Lacunas em peças secundárias",
     "Autos - Peças essenciais sem texto": "",
     "Autos - Extraído em": "2026-12-12",
-    "Autos - Total": "18"
+    "Autos - Total": "18",
+    "Outras peças": [
+     {
+      "tipo": "Petição intercorrente — 25120710 01dw 5028252 92.2026.4.03.0000",
+      "ids": "399034549",
+      "data": ""
+     },
+     {
+      "tipo": "Petição intercorrente — 26127876 01dw 5028252 92.2026.4.03.0000",
+      "ids": "405908757",
+      "data": ""
+     }
+    ],
+    "Recursos": [
+     {
+      "ids": "405908756",
+      "data": "2026-10-21"
+     }
+    ],
+    "Contrarrazões": [
+     {
+      "ids": "413682970",
+      "data": "2026-11-19",
+      "parte": "ERBE INCORPORADORA 037 S.A.",
+      "teses": "da impertinê ncia do pedido prelim inar de suspensão do feito ( tema repetitivo 1396 /STJ); inocorrência da prescrição/decadência; alegação de desnecessidade da perícia; não caracterização de litigância predatória e a correta decisão de primeiro grau; da alegação de que a decisão proferida é genérica; i i. conclusões",
+      "pedidos": "PRELIM INAR DE SUSPENSÃO DO FEITO ( TEMA REPETITIVO 1396 /STJ) A Agravante requer a suspensão do feito com base na Controvérsia nº 1396 /STJ, que v isa definir a prescindibilidade ou não da prévia www.guerraeoliveira.com.br tentativa de solução extrajudicial para a config uração do interesse d e…\nredibir o contrato ou pleitear abatimento no preço, no prazo decadencial de 180 dias\npleitear indenização por perdas e danos , no prazo prescricional de 10 anos.” No mesmo sentido: DIREITO CIVIL E DO CONSUMIDOR. RECURSO ESPECIAL. AÇÃO DE OBRIGAÇÃO DE FAZER CUMULADA COM REPARAÇÃO DE DANOS MORAIS E COMPENSAÇÃO DE DANOS MORAIS. PROMESSA DE COMPRA E VENDA DE IMÓVEL. DEFEITOS APARENTES…"
+     }
+    ]
    },
    "triagem": {
     "Urgência": "",
@@ -390938,15 +391178,43 @@
     "Sentença - Resultado": "",
     "Sentença - Fundamento": "",
     "Sentença - Providências": "",
-    "Contrarrazões - Situação": "",
+    "Contrarrazões - Situação": "apresentadas",
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-11T19:19:43.000Z",
+    "atualizado_em": "2026-12-12T12:45:00.000Z",
     "Autos - Inteiro teor": "Lacunas em peças secundárias",
     "Autos - Peças essenciais sem texto": "",
     "Autos - Extraído em": "2026-12-12",
-    "Autos - Total": "18"
+    "Autos - Total": "18",
+    "Outras peças": [
+     {
+      "tipo": "Petição intercorrente — 25120627 01dw 5028270 16.2026.4.03.0000",
+      "ids": "399013990",
+      "data": ""
+     },
+     {
+      "tipo": "Petição intercorrente — 26127880 01dw 5028270 16.2026.4.03.0000",
+      "ids": "405909650",
+      "data": ""
+     }
+    ],
+    "Recursos": [
+     {
+      "ids": "405909649",
+      "data": "2026-10-21"
+     }
+    ],
+    "Contrarrazões": [
+     {
+      "ids": "414499450",
+      "data": "2026-11-25",
+      "parte": "ERBE INCORPORADORA 037 S.A.",
+      "preliminares": "i. da impertinência do pedido preliminar de suspensão do feito (tema repetitivo 1396/stj)",
+      "teses": "inocorrência da prescrição/decadência; taxatividade mitigada do art. 1.015 do CPC e do tema 988/stj; não caracterização de litigância predatória e a correta decisão de primeiro grau; da suficiência da fundamentação das decisões agravadas; i i. conclusões",
+      "pedidos": "PRELIMINAR DE SUSPENSÃO DO FEITO (TEMA REPETITIVO 1396/STJ) A recorrente requer a suspensão do feito com base na Controvérsia nº 1396/STJ, que v isa definir a prescindibilidade ou não da prévia tentativa de solução extrajudicial para a configuração do interesse de agir nas ações de natureza…\nredibir o contrato ou pleitear abatimento no preço, no prazo decadencial de 180 dias\npleitear indenização por perdas e danos , no prazo prescricional de 10 anos.” No mesmo sentido: DIREITO CIVIL E DO CONSUMIDOR. RECURSO ESPECIAL. AÇÃO DE OBRIGAÇÃO DE FAZER CUMULADA COM REPARAÇÃO DE DANOS MORAIS E COMPENSAÇÃO DE DANOS MORAIS. PROMESSA DE COMPRA E VENDA DE IMÓVEL. DEFEITOS APARENTES…"
+     }
+    ]
    },
    "triagem": {
     "Urgência": "",
@@ -391050,15 +391318,43 @@
     "Sentença - Resultado": "",
     "Sentença - Fundamento": "",
     "Sentença - Providências": "",
-    "Contrarrazões - Situação": "",
+    "Contrarrazões - Situação": "apresentadas",
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-11T19:19:43.000Z",
+    "atualizado_em": "2026-12-12T12:45:00.000Z",
     "Autos - Inteiro teor": "Lacunas em peças secundárias",
     "Autos - Peças essenciais sem texto": "",
     "Autos - Extraído em": "2026-12-12",
-    "Autos - Total": "18"
+    "Autos - Total": "18",
+    "Outras peças": [
+     {
+      "tipo": "Petição intercorrente — 25120760 01dw 5028271 98.2026.4.03.0000",
+      "ids": "399036593",
+      "data": ""
+     },
+     {
+      "tipo": "Petição intercorrente — 26127883 01dw 5028271 98.2026.4.03.0000",
+      "ids": "405908775",
+      "data": ""
+     }
+    ],
+    "Recursos": [
+     {
+      "ids": "405908774",
+      "data": "2026-10-21"
+     }
+    ],
+    "Contrarrazões": [
+     {
+      "ids": "413840251",
+      "data": "2026-11-20",
+      "parte": "ANA LUCIA BARBOZA DA SILVA",
+      "preliminares": "impertinência do pedido preliminar de suspensão do feito (tema repetitivo 1396/stj)",
+      "teses": "correta aplicação da taxatividade mitigada do art. 1.015 do CPC e do tema 988 /STJ; da suficiência da fundamentação das decisões agravadas; i i. conclusões",
+      "pedidos": "PRELIMINAR DE SUSPENSÃO DO FEITO (TEMA REPETITIVO 1396/STJ) A Agravante requer a susp ensão do feito com base na Controvérsia nº 1396/STJ, que v isa definir a prescindibilidade ou não da prévia tentativa de solução extrajudicial para a configuração do interesse de agir nas ações de natureza…\nredibir o contrato ou pleitear abatimento no preço, no prazo decadencial de 180 dias\npleitear indenização por perdas e danos , no prazo prescricional de 10 anos.” No mesmo sentido: DIREITO CIVIL E DO CONSUMIDOR. RECURSO ESPECIAL. AÇÃO DE OBRIGAÇÃO DE FAZER CUMULADA COM REPARAÇÃO DE DANOS MORAIS E COMPENSAÇÃO DE DANOS MORAIS. www.guerraeoliveira.com.br PROMESSA DE COMPRA E VENDA DE…"
+     }
+    ]
    },
    "triagem": {
     "Urgência": "",
@@ -391906,15 +392202,42 @@
     "Sentença - Resultado": "",
     "Sentença - Fundamento": "",
     "Sentença - Providências": "",
-    "Contrarrazões - Situação": "",
+    "Contrarrazões - Situação": "apresentadas",
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-11T19:19:43.000Z",
+    "atualizado_em": "2026-12-12T12:45:00.000Z",
     "Autos - Inteiro teor": "Lacunas em peças secundárias",
     "Autos - Peças essenciais sem texto": "",
     "Autos - Extraído em": "2026-12-12",
-    "Autos - Total": "18"
+    "Autos - Total": "18",
+    "Outras peças": [
+     {
+      "tipo": "Petição intercorrente — 25120768 01dw 5028315 20.2026.4.03.0000",
+      "ids": "399025837",
+      "data": ""
+     },
+     {
+      "tipo": "Petição intercorrente — 26127892 01dw 5028315 20.2026.4.03.0000",
+      "ids": "405909679",
+      "data": ""
+     }
+    ],
+    "Recursos": [
+     {
+      "ids": "405909678",
+      "data": "2026-10-21"
+     }
+    ],
+    "Contrarrazões": [
+     {
+      "ids": "410040627",
+      "data": "2026-11-11",
+      "parte": "ERBE INCORPORADORA 037 S.A.",
+      "teses": "da taxatividade do art. 1.015",
+      "pedidos": "INÉPCIA DA INICIAL. INOCORRÊNCIA . INTERESSE DE AGIR.PRÉVIO REQUERIMENTO ADMINISTRATIVO. www.guerraeoliv eira.com.br ANULAÇÃO DA S ENTENÇA. 1. A presente ação objetiva a indenização por dano material e moral em razão de vícios de construção no imóvel adquirido , bem como a decretação da nulidade de…\nredibir o contrato ou pleitear abat imento no preço, no prazo decadencial de 180 dias\npleitear indenização por perdas e danos , no prazo prescricional de 10 anos.” No mesmo sentido: DIREITO CIVIL E DO CONSUMIDOR. RECURSO ESPECIAL. AÇÃO DE OBRIGAÇÃO DE FAZER CUMULADA COM REPARAÇÃO DE www.guerraeoliv eira.com.br DA NOS MORAIS E COMPENSAÇÃO DE DANOS MORAIS. PROMESSA DE COMPRA E VENDA…"
+     }
+    ]
    },
    "triagem": {
     "Urgência": "",
@@ -403981,11 +404304,31 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-11T19:19:43.000Z",
+    "atualizado_em": "2026-12-12T12:45:00.000Z",
     "Autos - Inteiro teor": "Completo",
     "Autos - Peças essenciais sem texto": "",
     "Autos - Extraído em": "2026-12-12",
-    "Autos - Total": "16"
+    "Autos - Total": "16",
+    "Outras peças": [
+     {
+      "tipo": "Petição intercorrente",
+      "ids": "353155603",
+      "data": ""
+     },
+     {
+      "tipo": "Manifestação",
+      "ids": "415795371",
+      "data": ""
+     }
+    ],
+    "Recursos": [
+     {
+      "ids": "352648393",
+      "data": "2026-01-30",
+      "parte": "parte autora",
+      "teses": "demonstração do cabimento do recurso interposto"
+     }
+    ]
    },
    "triagem": {
     "Urgência": "",
@@ -404005,14 +404348,14 @@
     "Tempest - Ciência": "",
     "Tempest - Hora protocolo": "",
     "Tempest - Limite PJe": "",
-    "Tipo de Julgamento": "",
+    "Tipo de Julgamento": "Agravo Interno",
     "Hipóteses Monocrática": "",
     "Tempestividade": "",
     "Preparo": "",
     "AJG": "",
     "DPU (controle)": "",
     "Representação": "",
-    "ID da Procuração": "",
+    "ID da Procuração": "347430084",
     "Impedimento / Suspeição": "",
     "Observação do Impedimento": "",
     "Regularidade": "",
@@ -404037,7 +404380,15 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Procurações": [
+     {
+      "id": "347430084",
+      "data": "2025-12-07",
+      "validade": "Válida",
+      "advogados": "OAB/MS 13.691"
+     }
+    ]
    },
    "producao": {
     "Destino": "",
@@ -437449,7 +437800,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-11T19:19:43.000Z",
+    "atualizado_em": "2026-12-12T12:45:00.000Z",
     "Autos - Inteiro teor": "Lacunas em peças secundárias",
     "Autos - Peças essenciais sem texto": "",
     "Autos - Extraído em": "2026-12-12",
@@ -437473,7 +437824,7 @@
     "Tempest - Ciência": "",
     "Tempest - Hora protocolo": "",
     "Tempest - Limite PJe": "",
-    "Tipo de Julgamento": "",
+    "Tipo de Julgamento": "Apelação",
     "Hipóteses Monocrática": "",
     "Tempestividade": "",
     "Preparo": "",
@@ -437777,7 +438128,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-11T19:19:43.000Z"
+    "atualizado_em": "2026-12-12T12:45:00.000Z"
    },
    "triagem": {
     "Urgência": "",
@@ -437797,7 +438148,7 @@
     "Tempest - Ciência": "",
     "Tempest - Hora protocolo": "",
     "Tempest - Limite PJe": "",
-    "Tipo de Julgamento": "",
+    "Tipo de Julgamento": "Apelação",
     "Hipóteses Monocrática": "",
     "Tempestividade": "",
     "Preparo": "",
