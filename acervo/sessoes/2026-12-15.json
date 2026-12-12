@@ -3,7 +3,7 @@
  "versao": 1,
  "nome": "15/12/2026",
  "date": "2026-12-15",
- "atualizadoEm": "2026-12-12T11:36:46.429Z",
+ "atualizadoEm": "2026-12-12T11:38:53.525Z",
  "itens": [
   {
    "cnj": "5007018-67.2024.4.03.6000",
@@ -4506,7 +4506,7 @@
    "julgamento": "",
    "resultado": "",
    "dataMinuta": "2026-12-09",
-   "dataCorrecao": "2026-12-11",
+   "dataCorrecao": "",
    "dataLiberacao": "",
    "obs": "Senac tema 1079 STJ",
    "ctl": {
@@ -4524,7 +4524,7 @@
      "obsGeral": "Sentença denegou a segurança (ID 373460232); MPF sem interesse (ID 375496137)."
     },
     "editadoPor": "Bruno",
-    "editadoEm": "2026-12-12T11:36:46.429Z",
+    "editadoEm": "2026-12-12T11:38:53.525Z",
     "lote": {
      "id": "1512-2s",
      "item": 88,
