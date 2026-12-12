@@ -2770,3 +2770,5 @@ html[data-tema=escuro] #gab#gab .hp-body>.hp-sec.hp-urgb{background:#2e1a18!impo
 html[data-tema=escuro] #gab#gab .hp-cab2 .hp-bx.hp-et{--etb:#132835}
 #gab#gab .hp-cab2 .hp-et-dest b{font:650 11px/1.1 Inter,system-ui,sans-serif!important;letter-spacing:0!important;text-transform:none!important;color:var(--c2-i,#203b39)!important}
 #gab#gab .hp-cab2 .hp-et-dest{text-transform:none!important;letter-spacing:0!important}
+/* 12/12/2026 (pedido do gestor): fora da Etapa, o cabeçalho mantém a cor que tinha (--c2-p), também de um lado a outro */
+#gab#gab .hp-cab2 .hp-card{background:var(--c2-p,#fbfaf5)!important;box-shadow:0 0 0 100vmax var(--c2-p,#fbfaf5)!important;clip-path:inset(0 -100vmax)}
