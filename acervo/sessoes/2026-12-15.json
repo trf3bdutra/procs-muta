@@ -3,7 +3,7 @@
  "versao": 1,
  "nome": "15/12/2026",
  "date": "2026-12-15",
- "atualizadoEm": "2026-12-12T05:25:23.600Z",
+ "atualizadoEm": "2026-12-12T05:32:30.188Z",
  "itens": [
   {
    "cnj": "5007018-67.2024.4.03.6000",
@@ -7729,7 +7729,7 @@
    "resultado": "",
    "dataMinuta": "2026-12-03",
    "dataCorrecao": "2026-12-11",
-   "dataLiberacao": "",
+   "dataLiberacao": "2026-12-12",
    "obs": "incapacidade antes da DER",
    "ctl": {
     "cartao": {
@@ -7786,8 +7786,8 @@
      "item": 151,
      "autos": 0
     },
-    "editadoPor": "Bruno",
-    "editadoEm": "2026-12-11T23:58:11.779Z"
+    "editadoPor": "Bruno · painel CMT",
+    "editadoEm": "2026-12-12T05:32:30.188Z"
    }
   },
   {
