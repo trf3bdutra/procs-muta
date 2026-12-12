@@ -3,7 +3,7 @@
  "versao": 1,
  "nome": "15/12/2026",
  "date": "2026-12-15",
- "atualizadoEm": "2026-12-12T11:48:51.197Z",
+ "atualizadoEm": "2026-12-12T11:48:59.914Z",
  "itens": [
   {
    "cnj": "5007018-67.2024.4.03.6000",
@@ -4561,7 +4561,7 @@
    "resultado": "",
    "dataMinuta": "2026-12-07",
    "dataCorrecao": "2026-12-11",
-   "dataLiberacao": "",
+   "dataLiberacao": "2026-12-12",
    "obs": "",
    "ctl": {
     "resJulg": "Proposta: apelação do autor contra a improcedência (reconhecimento do diploma e dano moral; inversão do ônus da prova). Réus: Centro de Ensino Superior de Campo Grande Ltda. e Anhanguera Educacional Participações S/A, sem União ou MEC no polo; a competência federal foi acolhida no declínio da Justiça Estadual (decisão ID 373233589), com base no Tema 1.154/STF (diploma de instituição privada do sistema federal de ensino). Paradigma: não há precedente direto do Relator; aplicar os temas indicados.",
@@ -4577,8 +4577,8 @@
      ],
      "obsGeral": "Sentença improcedente (ID 373233592); embargos acolhidos só para tratar do dano moral (ID 373233596)."
     },
-    "editadoPor": "Bruno",
-    "editadoEm": "2026-12-11T23:50:34.750Z",
+    "editadoPor": "Bruno · painel CMT",
+    "editadoEm": "2026-12-12T11:48:59.914Z",
     "lote": {
      "id": "1512-2s",
      "item": 89,
