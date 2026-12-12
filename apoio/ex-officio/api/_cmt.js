@@ -328,6 +328,8 @@ async function painel(req, res, u) {
     .sort((x, y) => String(y.em).localeCompare(String(x.em)))
     .slice(0, 60);
 
+  /* decisão com o teor registrado pelo minutante: minuta registrada (data da minuta) com o pronunciamento (tipo de ato) */
+  const teorRegistrado = (i, pr) => !!(i.dataMinuta && String((pr || {})['Mono - Tipo de ato'] || '').trim());
   /* monocráticas e urgências */
   const assinar = { assinatura: [], liberacao: [] }, urgencias = [];
   const regs = ((doc || {}).registros || []).filter(r => (r.producao || {}).Destino === 'Monocrática' || !!(r.triagem || {})['Urgência']);
@@ -350,7 +352,7 @@ async function painel(req, res, u) {
         dataMinuta: i.dataMinuta || '', dataCorrecao: i.dataCorrecao || '', tipoAto: pr['Mono - Tipo de ato'] || '', julgamento: tr['Tipo de Julgamento'] || '',
         meta: tr.META || '', prazo: ok(ct['Monocrática - Prazo']) ? d10(ct['Monocrática - Prazo']) : '', topico: pr['Tópico-síntese'] || '',
         atencao: pr['Rev - Atenção'] || '', notaAtencao: pr['Rev - Nota de atenção'] || '', sessao: pa['Sessão original'] || '',
-        item: pa['Item (Pauta de Julgamento)'] || '', urg,
+        item: pa['Item (Pauta de Julgamento)'] || '', urg, registrado: teorRegistrado(i, pr),
         titulo: (i.ctl || {}).titulo || '', assunto: (ACV[dgs0(i.cnj)] || {}).assunto || '', classe: (ACV[dgs0(i.cnj)] || {}).classe || '', partes: (ACV[dgs0(i.cnj)] || {}).partes || '' }, base));
     }
     else if (i.mono && i.dataCorrecao && !i.dataLiberacao) assinar.liberacao.push(Object.assign({ desde: i.dataCorrecao }, base));
@@ -374,7 +376,8 @@ async function painel(req, res, u) {
       de: d.de || '', numero: d.numero || '', em: d.em || '', prazo: d.prazo || '' })))
     .concat(pedidos.map(d => ({ id: 'pe-' + d.id, tipo: 'pedido', caso: d.tipo, titulo: d.titulo || (d.tipo === 'retirada' ? 'Pedido de retirada de pauta' : 'Pedido de adiamento'),
       texto: (d.razao ? 'Razão: ' + d.razao + (d.texto ? '\n' : '') : '') + (d.texto || ''), de: d.de || '', numero: d.numero || '', em: d.em || '', sessao: d.sessao || '' })))
-    .concat(assinar.assinatura.map(a => ({ id: 'as-' + a.cnj, tipo: 'assinatura', titulo: 'Decisão submetida à assinatura' + (a.tipoAto ? ' · ' + a.tipoAto : ''),
+    /* regra do gestor (11/12/2026): só vira aviso de assinatura a decisão (monocrática ou interlocutória, nunca acórdão) cujo teor o minutante registrou */
+    .concat(assinar.assinatura.filter(a => a.registrado).map(a => ({ id: 'as-' + a.cnj, tipo: 'assinatura', titulo: 'Decisão submetida à assinatura' + (a.tipoAto ? ' · ' + a.tipoAto : ''),
       texto: a.topico || '', de: a.servidor || '', numero: a.cnj, em: a.desde || '', urg: !!a.urg })))
     .concat(urgencias.map(x => ({ id: 'ur-' + x.cnj, tipo: 'urgencia', titulo: 'Urgência · ' + (x.tipo || 'pedido urgente') + (x.nivel ? ' (' + x.nivel + ')' : ''),
       texto: [x.situacao || 'pendente', x.obs || ''].filter(Boolean).join(' · '), de: x.servidor || '', numero: x.cnj, em: x.pedidoEm || '' })))

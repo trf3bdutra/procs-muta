@@ -176,7 +176,8 @@ async function gravarMono(cnj, campos, u, gestorOk) {
       if ('mono' in C) registrarRastro(r, C, out, antes, u, new Date().toISOString());
     }, u);
     return { ok: true, item: item(r), semMudanca: !out.length, vinculo: regMin ? (antesDestino === 'Monocrática' ? 'triado' : 'movido') : '', destinoAntes: regMin ? antesDestino : '', novaUrgencia: !!C.urgTipo && out.includes('triagem.Urgência'),
-      paraAssinatura: !!C.dataLiberacao && out.includes('producao.Data da Liberação') && item(r).mono && !item(r).assinado };
+      /* só a decisão cujo teor o minutante registrou (minuta registrada com o tipo de ato) avisa a assinatura (regra do gestor, 11/12/2026) */
+      paraAssinatura: !!C.dataLiberacao && out.includes('producao.Data da Liberação') && item(r).mono && !item(r).assinado && !!item(r).dataMinuta && !!String((r.producao || {})['Mono - Tipo de ato'] || '').trim() };
 }
 module.exports.gravarMono = gravarMono;
 module.exports.item = item;
