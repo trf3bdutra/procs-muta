@@ -6,7 +6,7 @@
   "arquivo": "acervo/fonte.json",
   "chave": "processo"
  },
- "atualizado_em": "2026-12-12T02:41:00.434Z",
+ "atualizado_em": "2026-12-12T02:41:12.517Z",
  "registros": [
   {
    "processo": "0000011-75.2025.4.03.6000",
@@ -310899,7 +310899,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-12T02:41:00.434Z",
+    "atualizado_em": "2026-12-12T02:41:12.517Z",
     "Origem - Juízo": "Procedimento comum 5008008-29.2022.4.03.6000 (2ª Vara Federal de Campo Grande)",
     "Sentença - Data": "30/06/2026",
     "Recursos": [
@@ -311081,7 +311081,7 @@
     "Proposta de julgamento": "Julgamento colegiado da apelação e da remessa (saúde; vosoritida; Súmulas Vinculantes 60 e 61), com o 5006632-08.2022.4.03.6000."
    },
    "producao": {
-    "Destino": "Outro destino",
+    "Destino": "Monocrática",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -311131,7 +311131,9 @@
    },
    "controles": {
     "Monocrática - Atualizado por": "Bruno",
-    "Monocrática - Atualizado em": "2026-12-12"
+    "Monocrática - Atualizado em": "2026-12-12",
+    "Monocrática - Registrada em": "2026-12-12",
+    "Monocrática - Prazo": "2027-01-11"
    }
   },
   {
