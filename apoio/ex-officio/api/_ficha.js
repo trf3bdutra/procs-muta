@@ -141,7 +141,7 @@ const V = {
   urgPainel: v => ({ triagem: { 'Urgência - Painel': v } }),
   /* Controles especiais · monocrática: destino e observação ficam a cargo de _mono.js (a pauta também tem 'obs') */
   hip932: v => ({ triagem: { 'Hipóteses Monocrática': v } }),
-  tipoAto: v => ({ producao: { 'Mono - Tipo de ato': v } }), fundamento: v => ({ producao: { 'Mono - Fundamento': v } }),
+  tipoAto: v => ({ producao: { 'Mono - Tipo de ato': v ? VOC.norm('pronunc', v) : v } }), fundamento: v => ({ producao: { 'Mono - Fundamento': v } }),
   /* registro da monocrática marca o destino na ficha; urgPedido é o nome usado pelo formulário de urgência */
   mono: v => ({ producao: { 'Destino': v && v !== 'false' ? 'Monocrática' : '' } })
 };
@@ -341,6 +341,8 @@ function destinoCoerente(r,m){
  const p=r.producao||{},t=r.triagem||{},P=m.producao||{},T=m.triagem||{},A=m.pauta||{},has=(o,k)=>Object.prototype.hasOwnProperty.call(o,k);
  if(!has(P,'Destino')&&!has(P,'Mono - Tipo de ato')&&!has(P,'Destino - Outro')&&!has(T,'Seleção Prévia')&&!has(A,'Nova sessão de destino'))return m;
  const set=(s,k,v)=>{(m[s]||(m[s]={}))[k]=v;};
+ /* 12/12/2026: quatro pronunciamentos (vocabulario.json › pronunc); valores antigos (decisão de urgência, homologação…) entram normalizados */
+ if(has(P,'Mono - Tipo de ato')&&P['Mono - Tipo de ato']&&typeof VOC!=='undefined')P['Mono - Tipo de ato']=VOC.norm('pronunc',P['Mono - Tipo de ato']);
  let d=has(P,'Destino')?P.Destino:p.Destino||'',sp=has(T,'Seleção Prévia')?T['Seleção Prévia']:t['Seleção Prévia']||'';
  if(has(T,'Seleção Prévia')&&sp==='SELECIONADO PREVIAMENTE'&&!has(P,'Destino')){d='Sessão';set('producao','Destino',d);}
  if(d!=='Sessão'&&(sp==='SELECIONADO PREVIAMENTE'||t['Seleção Prévia']==='SELECIONADO PREVIAMENTE')){set('triagem','Seleção Prévia','');set('pauta','Nova sessão de destino','');}

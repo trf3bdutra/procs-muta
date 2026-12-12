@@ -3591,7 +3591,7 @@
     "Lote - Ajustes da correção": [],
     "Lote - Pendências": "",
     "Lote - Minuta": "sem minuta no lote",
-    "Mono - Tipo de ato": "Homologação / extinção",
+    "Mono - Tipo de ato": "Decisão monocrática (art. 932)",
     "Mono - Fundamento": "Artigo 487, III, c, do CPC (renúncia à pretensão; dispensada a anuência do embargado); apelação prejudicada (artigo 932, III, do CPC).",
     "Mono - Título": "Embargos à execução fiscal INMETRO · homologação de renúncia para transação",
     "Destino - Situação": "Pronto para julgar"
@@ -39707,7 +39707,7 @@
     "Lote - Ajustes da correção": [],
     "Lote - Pendências": "[VALIDAR] Rito da restauração",
     "Lote - Minuta": "sem minuta no lote",
-    "Mono - Tipo de ato": "Homologação / extinção",
+    "Mono - Tipo de ato": "Decisão monocrática (art. 932)",
     "Mono - Título": "Restauração de autos · apelação do SFH (Stela Mari Pirez × CEF) · sem impugnação",
     "Destino - Situação": "Pronto para julgar",
     "Mono - Fundamento": "Artigos 714, § 1º, e 716 do CPC: restauração homologada à falta de impugnação; retorno à Vice-Presidência para o recurso especial sobrestado."
@@ -228011,7 +228011,7 @@
     "Lote - Minuta": "sem minuta no lote",
     "Mono - Fundamento": "Artigo 998 do CPC (desistência do recurso); artigo 105 do CPC (poderes especiais na procuração ID 408498235).",
     "Destino - Situação": "Pronto para julgar",
-    "Mono - Tipo de ato": "Homologação / extinção",
+    "Mono - Tipo de ato": "Decisão monocrática (art. 932)",
     "Mono - Título": "Crédito rural · prorrogação de cédulas · desistência por renegociação com a CEF"
    },
    "pauta": {
@@ -316025,7 +316025,7 @@
     "Lote - Pendências": "",
     "Lote - Minuta": "sem minuta no lote",
     "Destino - Situação": "Pronto para julgar",
-    "Mono - Tipo de ato": "Homologação / extinção",
+    "Mono - Tipo de ato": "Decisão monocrática (art. 932)",
     "Mono - Título": "MS: contribuições sobre remuneração de aprendizes - homologação de desistência da apelação",
     "Mono - Fundamento": "Artigos 998 e 932, I, do CPC: homologação da desistência do recurso."
    },
@@ -415489,7 +415489,7 @@
     "Voto - Honorários": "Sem honorários recursais",
     "Mídias Necessárias": "",
     "Voto - Descrição": "",
-    "Mono - Tipo de ato": "Homologação / extinção",
+    "Mono - Tipo de ato": "Decisão monocrática (art. 932)",
     "Mono - Título": "Embargos de declaração · acordo sobre consectários (Tema 1.457/STF)",
     "Mono - Fundamento": "Homologar o acordo proposto pelo INSS nos embargos de declaração (ID 403166191, 08/10/2026: consectários, Tema 1.457/STF) e aceito pelos autores (ID 410089666, 10/11/2026), julgando prejudicados os embargos (artigo 932, I, do CPC) [VALIDAR: poderes para transigir na procuração dos autores]"
    },
@@ -417014,7 +417014,7 @@
     "Lote - Ajustes da correção": [],
     "Lote - Pendências": "Apelação já julgada em 25/09/2026 (acórdão ID 400934448); pedidos de implantação imediata pendentes (IDs 402402506 e 412071436); não há recurso para o colegiado: conferir a inclusão em pauta\n[PRONTIDÃO] a apelação já foi julgada em 25/09/2026 (acórdão ID 400934448); restam pedidos de implantação imediata (IDs 402402506 e 412071436), sem recurso para o colegiado: conferir a inclusão em pauta",
     "Lote - Minuta": "sem minuta no lote",
-    "Mono - Tipo de ato": "Decisão de urgência",
+    "Mono - Tipo de ato": "Decisão interlocutória",
     "Mono - Título": "Pedido de implantação do benefício concedido no acórdão",
     "Mono - Fundamento": "Apreciação do pedido de implantação imediata da aposentadoria (IDs 402402506 e 412071436).",
     "Destino - Situação": "Pronto para julgar"
@@ -417466,7 +417466,7 @@
     "Voto - Honorários": "",
     "Mídias Necessárias": "",
     "Voto - Descrição": "",
-    "Mono - Tipo de ato": "Homologação / extinção"
+    "Mono - Tipo de ato": "Decisão monocrática (art. 932)"
    },
    "pauta": {
     "Status de Julgamento": "",

@@ -87,7 +87,8 @@ def _prod(a):
         return out
     NOVO = lambda rot, ch, tipo, sec='producao', op=None: dict({'rotulo': rot, 'chave': ch, 'tipo': tipo, 'secao': sec}, **({'opcoes': op} if op else {}))
     def com(k, **mud): c = dict(C[k]); c.update(mud); return c
-    TIPO_ATO = ['Decisão monocrática (art. 932)', 'Decisão de urgência', 'Despacho', 'Decisão de admissibilidade', 'Juízo de retratação', 'Homologação / extinção']
+    # 12/12/2026 (pedido do gestor): quatro pronunciamentos (padrao/vocabulario.json › pronunc); a urgência fica em triagem › Urgência
+    TIPO_ATO = ['Despacho', 'Decisão interlocutória', 'Decisão monocrática (art. 932)', 'Acórdão']
     HIP932 = ['III · recurso inadmissível, prejudicado ou sem impugnação específica', 'IV a · contrário a súmula do STF, STJ ou do TRF', 'IV b · contrário a repetitivo do STF ou STJ',
               'IV c · contrário a IRDR ou IAC', 'V a · decisão recorrida contrária a súmula', 'V b · decisão recorrida contrária a repetitivo', 'V c · decisão recorrida contrária a IRDR ou IAC', 'Linha do gabinete ou da Turma Regional (artigo 932 do CPC)', 'Não se aplica']
     RES_MONO = [o[0] for o in json.loads((R / 'padrao/vocabulario.json').read_text(encoding='utf-8'))['campos']['resJulg']['opcoes']]  # vocabulário único

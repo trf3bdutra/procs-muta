@@ -3872,14 +3872,12 @@
        "tipo": "lista",
        "secao": "producao",
        "opcoes": [
-        "Decisão monocrática (art. 932)",
-        "Decisão de urgência",
-        "Decisão interlocutória",
         "Despacho",
-        "Decisão de admissibilidade",
-        "Juízo de retratação",
-        "Homologação / extinção"
+        "Decisão interlocutória",
+        "Decisão monocrática (art. 932)",
+        "Acórdão"
        ],
+       "vocabulario": "pronunc",
        "apelido": "mono_tipo_ato"
       },
       {

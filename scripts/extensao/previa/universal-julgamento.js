@@ -18,7 +18,8 @@
   function especie(){
     var k=pronAtual(),d=destGrav();
     if(k===0||(k<0&&d==='Sessão'))return 'ac';
-    return ['ac','mono','urg','desp','adm','ret','hom','outro','inter'][k]||'indef';
+    /* 0.88: quatro pronunciamentos (PRON: acórdão, monocrática terminativa, interlocutória, despacho, outro destino); a interlocutória com pedido urgente é a de urgência */
+    var e=['ac','mono','inter','desp','outro'][k]||'indef';return e==='inter'&&S(V('triagem','Urgência'))?'urg':e;
   }
   function inss(){var f=G.fo||{};return /\bINSS\b|INSTITUTO NACIONAL DO SEGURO/i.test([f['Polo ativo'],f['Polo passivo'],f['Partes (texto da pauta)']].join(' '));}
   function variosRecursos(){var r=V('origem','Recursos');try{if(typeof r==='string')r=JSON.parse(r);}catch(e){r=null;}return Array.isArray(r)&&r.length>1;}
@@ -27,7 +28,7 @@
     if(e==='ret'||T.ret)return RES.ret;if(T.ed)return RES.ed;return RES.rec;
   }
   function campoDe(sec,k,rot,extra){var c=campoLista(sec,k);if(!c)return '';return campo(Object.assign({},c,{rotulo:rot||c.rotulo},extra||{}));}
-  var ROT={ac:'Acórdão',mono:'Decisão monocrática (art. 932)',urg:'Decisão de urgência',inter:'Decisão interlocutória',desp:'Despacho',adm:'Decisão de admissibilidade',ret:'Juízo de retratação',hom:'Homologação / extinção',outro:'Outro destino',indef:'A definir na Triagem'};
+  var ROT={ac:'Acórdão',mono:'Decisão monocrática terminativa (art. 932)',urg:'Decisão interlocutória · pedido urgente',inter:'Decisão interlocutória',desp:'Despacho',adm:'Decisão de admissibilidade',ret:'Juízo de retratação',hom:'Homologação / extinção',outro:'Outro destino',indef:'A definir na Triagem'};
   /* campos que só este painel mostra (o restante da produção não os repete) */
   var MEUS=['triagem.Hipóteses Monocrática','producao.Voto - Resultado','producao.Resultado por recurso','producao.Voto - Honorários','producao.Fundamento da sucumbência',
     'producao.Juros e correção monetária','producao.Natureza da condenação','producao.Mono - Título','producao.Tópico-síntese','producao.Mono - Fundamento','producao.Tese jurídica adotada','producao.Precedentes aplicáveis','producao.Voto - Descrição',

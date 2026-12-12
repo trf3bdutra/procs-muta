@@ -7,6 +7,9 @@
    (incompleto: alguma tarefa não foi lida inteira ou a lista de tarefas não veio; a página não envia sozinha). */
 (function () {
   'use strict';
+  /* 0.88 · pacote único (pedido do gestor): as ferramentas do gestor vão no pacote de todos, mas só respondem a quem entrou
+     como gestor (muta-gestor, gravado pelo fundo.js a partir do login do Ex Officio); os dados seguem protegidos no servidor */
+  function soGestor() { return chrome.storage.local.get(['muta-gestor']).then(function (o) { return !!o['muta-gestor']; }); }
   function lerPje(dicas) {
     return chrome.tabs.query({ url: 'https://pje2g.trf3.jus.br/*' }).then(function (abas) {
       if (!abas || !abas.length) throw new Error('abra o PJe (2º grau) numa aba deste Chrome e entre com o seu login');
@@ -85,7 +88,8 @@
     if (msg && msg.tipo === 'hero-acervo-pje-prog') { if (quemPediu != null && !(rem && rem.tab && rem.tab.id === quemPediu)) chrome.tabs.sendMessage(quemPediu, msg).catch(function () {}); return; }
     if (!msg || msg.tipo !== 'hero-acervo-pje') return;
     quemPediu = rem && rem.tab ? rem.tab.id : null;
-    lerPje(msg.tarefas).then(function (r) { quemPediu = null; responder(r); });
+    soGestor().then(function (ok) { if (!ok) { quemPediu = null; responder({ ok: false, erro: 'Buscar no PJe é ferramenta do gestor: entre na HERO com o login de gestor.' }); return; }
+      lerPje(msg.tarefas).then(function (r) { quemPediu = null; responder(r); }); });
     return true;
   });
   self.HeroAcervoPje = { lerPje: lerPje };

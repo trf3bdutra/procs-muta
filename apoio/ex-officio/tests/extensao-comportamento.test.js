@@ -582,12 +582,19 @@ test('painel 0.84.8: Decisão da monocrática (título, pronunciamento, hipótes
     assert.equal(await pg.$('#gab .hp-urgb'), null, 'sem urgência, sem o Pedido urgente');
     /* 12/12/2026: na monocrática, a urgência é um quadro do cabeçalho (sem a chave) */
     assert.equal(await pg.$('#gab .hp-urgsw'), null);
-    assert.match(await pg.textContent('#gab .hp-urgq'), /Urgência\s*não/);
+    /* 0.88: o quadro é Apreciação; leva às pendências do Encaminhamento com o tipo Apreciação; "urgente" liga a urgência da triagem */
+    assert.match(await pg.textContent('#gab .hp-urgq'), /Apreciação\s*nenhuma/);
     await pg.click('#gab .hp-urgq');
-    await pg.waitForSelector('#gab .hp-urgb [data-fk="triagem.Urgência"]', { timeout: 15000 });
-    await pg.selectOption('#gab .hp-urgb [data-fk="triagem.Urgência"]', { index: 1 });
-    await pg.waitForFunction(() => !!window.MutaGabinete.V('triagem', 'Urgência'), null, { timeout: 5000 });
-    await pg.waitForSelector('#gab .hp-urgq.on', { timeout: 5000 });
+    await pg.waitForSelector('#gab .hp-pre [data-pre-tipo]', { timeout: 15000 });
+    assert.equal(await pg.$eval('#gab .hp-pre [data-pre-tipo]', e => e.value), 'apr');
+    await pg.selectOption('#gab .hp-pre [data-pre-obj]', 'Efeito suspensivo');
+    await pg.check('#gab .hp-pre [data-pre-urg]');
+    await pg.fill('#gab .hp-pre [data-pre-nova]', 'pedido de efeito suspensivo na petição');
+    await pg.click('#gab .hp-pre [data-pre-padd]');
+    await pg.waitForFunction(() => window.MutaGabinete.V('triagem', 'Urgência') === 'Efeito suspensivo', null, { timeout: 5000 });
+    assert.match(String(await pg.evaluate(() => window.MutaGabinete.V('triagem', 'O que falta sanar'))), /\[Apreciação · Efeito suspensivo\] pedido de efeito suspensivo/);
+    await pg.waitForSelector('#gab .hp-urgq.on.urg', { timeout: 5000 });
+    assert.match(await pg.textContent('#gab .hp-urgq'), /pendente · efeito suspensivo/);
     await foto('jul-urg.png');
     assert.deepEqual(P.erros, []);
   } finally { await P.fim(); }

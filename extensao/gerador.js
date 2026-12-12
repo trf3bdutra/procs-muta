@@ -527,6 +527,8 @@
   }
   function folhaHtml(g,D){
     var pron=g.pronunciamento?g.pronunciamento():g.destino&&g.destino()==='monocratica'?'Decisão monocrática':g.destino&&g.destino()==='sessao'?'Acórdão (sessão)':'';
+    /* 0.88: rótulos novos dos pronunciamentos (Acórdão; Decisão monocrática terminativa) caem nas chaves do Gerador */
+    pron=/^Acórdão/.test(pron)?'Acórdão (sessão)':/^Decisão monocrática/.test(pron)?'Decisão monocrática':pron;
     /* 0.86.7 (pedido do gestor): por ora, o Gerador só monta acórdão ou monocrática terminativa */
     if(pron!=='Acórdão (sessão)'&&pron!=='Decisão monocrática'){FOLHA=[];return '<div class="hero-ger-sheet"><p class="gr-av">O Gerador monta, por ora, só acórdão ou decisão monocrática terminativa'+(pron?' (pronunciamento atual: '+esc(pron)+')':'')+'. Defina o destino em Triagem › Encaminhamento.</p></div>';}
     FOLHA=D.tipo?folhaPartes(pron,D):[];

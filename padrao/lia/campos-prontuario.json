@@ -502,15 +502,13 @@
  "mono": [
   [
    "c:tipoAto",
-   "Tipo de ato",
+   "Pronunciamento",
    "opcao",
    [
-    "Decisão monocrática (art. 932)",
-    "Decisão de urgência",
     "Despacho",
-    "Decisão de admissibilidade",
-    "Juízo de retratação",
-    "Homologação / extinção"
+    "Decisão interlocutória",
+    "Decisão monocrática (art. 932)",
+    "Acórdão"
    ]
   ],
   [

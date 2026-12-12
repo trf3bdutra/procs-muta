@@ -6,6 +6,9 @@
    Só lê: nada é gravado no PJe nem enviado ao app nesta versão. */
 (function () {
   'use strict';
+  /* 0.88 · pacote único: a ronda e a localização dos acórdãos só respondem ao gestor e a quem vê o Monitoramento */
+  function podeMonitor() { return chrome.storage.local.get(['muta-gestor', 'muta-monitor']).then(function (o) { return !!(o['muta-gestor'] || o['muta-monitor']); }); }
+  function negado() { return { ok: false, erro: 'Só para o gestor e quem vê o Monitoramento.' }; }
   var URL_SESSAO = 'https://pje2g.trf3.jus.br/pje/Painel/painel_usuario/sessao.seam?idsess_=';
   var LIMITE_MS = 180000;
   var emCurso = {};
@@ -71,7 +74,7 @@
 
   chrome.runtime.onMessage.addListener(function (msg, _s, responder) {
     if (!msg || msg.tipo !== 'hero-ronda') return;
-    rondar(msg.idSessao).then(responder);
+    podeMonitor().then(function (ok) { if (!ok) return responder(negado()); rondar(msg.idSessao).then(responder); });
     return true;
   });
 
@@ -133,7 +136,7 @@
   }
   chrome.runtime.onMessage.addListener(function (msg, _s, responder) {
     if (!msg || msg.tipo !== 'hero-ronda-tarefa') return;
-    rondarTarefa(msg.data, msg.cnjs).then(responder);
+    podeMonitor().then(function (ok) { if (!ok) return responder(negado()); rondarTarefa(msg.data, msg.cnjs).then(responder); });
     return true;
   });
 
@@ -176,7 +179,7 @@
   }
   chrome.runtime.onMessage.addListener(function (msg, _s, responder) {
     if (!msg || msg.tipo !== 'hero-acordaos') return;
-    localizarAcordaos(msg.data, msg.cnjs).then(responder);
+    podeMonitor().then(function (ok) { if (!ok) return responder(negado()); localizarAcordaos(msg.data, msg.cnjs).then(responder); });
     return true;
   });
 

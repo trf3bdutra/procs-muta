@@ -3011,3 +3011,17 @@ html body #gab#gab#gab .hp-dock-b .hp-dock-nt :is(.hp-qs,.hp-qs-b){border:0!impo
 /* 0.87.3 (pedido do gestor): a Minuta deixa o rosa e fica num azul puxado para o verde (petróleo claro), entre a Correção (azul) e a Liberação (verde) */
 #gab{--k-min:hsl(186 62% 34%)!important;--k-min-c:hsl(186 50% 93%)!important}
 html[data-tema=escuro] #gab{--k-min:hsl(186 55% 62%)!important;--k-min-c:hsl(186 30% 18%)!important}
+/* 0.88 · quadro Apreciação: âmbar com pedido não apreciado; vermelho só com urgência ativa; sem pedido, sem símbolo */
+#gab .hp-cab2 .hp-at.hp-urgq.on:not(.urg){background:#fbf4e4;border-color:#e6cf9c}
+#gab .hp-cab2 .hp-at.hp-urgq.on:not(.urg) b,#gab .hp-cab2 .hp-at.hp-urgq.on:not(.urg) .hp-at-i{color:#8a6114}
+html[data-tema=escuro] #gab .hp-cab2 .hp-at.hp-urgq.on:not(.urg){background:#2a2414;border-color:#5a4a22}
+html[data-tema=escuro] #gab .hp-cab2 .hp-at.hp-urgq.on:not(.urg) b{color:#e6c27a}
+/* 0.88 · pendências do Encaminhamento em Instrução | Apreciação */
+#gab .hp-pre .hp-pd-g{margin:4px 0 6px}
+#gab .hp-pre .hp-pd-h{display:flex;align-items:baseline;gap:6px;margin:6px 0 3px;font:600 9.5px/1.2 ui-monospace,SFMono-Regular,Consolas,monospace;letter-spacing:.12em;text-transform:uppercase;color:var(--hp-ouro2,#967022)}
+#gab .hp-pre .hp-pd-h i{font-style:normal;color:var(--hp-rot,#5b666a)}
+#gab .hp-pre .hp-pd-h small{font:400 10.5px Inter,system-ui,sans-serif;letter-spacing:0;text-transform:none;color:var(--hp-rot,#5b666a)}
+#gab .hp-pre .hp-pd-obj{display:inline-block;margin-right:5px;padding:0 5px;border:1px solid #e6cf9c;border-radius:2px;background:#fbf4e4;font:600 10px/16px Inter,system-ui,sans-serif;font-style:normal;color:#8a6114}
+#gab .hp-pre .hp-pd-n{display:flex;gap:6px;flex-wrap:wrap}
+#gab .hp-pre .hp-pd-n select{height:26px;border:1px solid var(--hp-linha,#d8d3c6);border-radius:2px;background:#fff;font:500 11.5px Inter,system-ui,sans-serif}
+#gab .hp-pre .hp-pd-n input{flex:1 1 180px;min-width:0}

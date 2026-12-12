@@ -503,6 +503,45 @@
         "Provida": "Provido",
         "Parcialmente provida": "Parcialmente provido"
       }
+    },
+    "pronunc": {
+      "rotulo": "Pronunciamento",
+      "ficha": "",
+      "secao": "producao",
+      "prontuario": "",
+      "motor": "",
+      "nota": "12/12/2026 (pedido do gestor): quatro tipos, sempre os mesmos — despacho, decisão interlocutória (a de urgência dentro dela; o pedido urgente fica na triagem › Urgência), decisão monocrática terminativa (art. 932) e acórdão. Na ficha, o valor da terminativa segue 'Decisão monocrática (art. 932)'.",
+      "opcoes": [
+        [
+          "Despacho",
+          "inter"
+        ],
+        [
+          "Decisão interlocutória",
+          "inter"
+        ],
+        [
+          "Decisão monocrática (art. 932)",
+          "term"
+        ],
+        [
+          "Acórdão",
+          "term"
+        ]
+      ],
+      "sinonimos": {
+        "Decisão de urgência": "Decisão interlocutória",
+        "Decisao de urgencia": "Decisão interlocutória",
+        "Tutela de Urgência": "Decisão interlocutória",
+        "Decisão monocrática terminativa": "Decisão monocrática (art. 932)",
+        "Decisão monocrática terminativa (art. 932)": "Decisão monocrática (art. 932)",
+        "Decisão monocrática": "Decisão monocrática (art. 932)",
+        "Homologação / extinção": "Decisão monocrática (art. 932)",
+        "Decisão de admissibilidade": "Decisão monocrática (art. 932)",
+        "Juízo de retratação": "Decisão monocrática (art. 932)",
+        "Acórdão (sessão)": "Acórdão",
+        "Interlocutória": "Decisão interlocutória"
+      }
     }
   }
 }
