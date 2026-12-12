@@ -3,7 +3,7 @@
  "versao": 1,
  "nome": "15/12/2026",
  "date": "2026-12-15",
- "atualizadoEm": "2026-12-12T11:48:43.784Z",
+ "atualizadoEm": "2026-12-12T11:48:51.197Z",
  "itens": [
   {
    "cnj": "5007018-67.2024.4.03.6000",
@@ -4507,7 +4507,7 @@
    "resultado": "",
    "dataMinuta": "2026-12-09",
    "dataCorrecao": "",
-   "dataLiberacao": "",
+   "dataLiberacao": "2026-12-12",
    "obs": "Senac tema 1079 STJ",
    "ctl": {
     "resJulg": "Proposta: negar provimento à apelação: Tema 1.079/STJ (limite revogado para as contribuições a terceiros, com modulação). Impetração em 24/10/2023 (ID 373459121), antes de 25/10/2023, mas sem pronunciamento favorável: a decisão ID 373459125 só sobrestou o feito; a modulação não aproveita à impetrante. Paradigma: não há precedente direto do Relator; aplicar os temas indicados.",
@@ -4523,8 +4523,8 @@
      ],
      "obsGeral": "Sentença denegou a segurança (ID 373460232); MPF sem interesse (ID 375496137)."
     },
-    "editadoPor": "Bruno",
-    "editadoEm": "2026-12-12T11:38:53.525Z",
+    "editadoPor": "Bruno · painel CMT",
+    "editadoEm": "2026-12-12T11:48:51.197Z",
     "lote": {
      "id": "1512-2s",
      "item": 88,
