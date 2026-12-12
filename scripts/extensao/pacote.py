@@ -64,6 +64,11 @@ def montar(zip_saida: pathlib.Path, gestor: bool = False) -> None:
         man.setdefault('side_panel', {})['default_path'] = 'universal.html'
         if not gestor:
             limpar_publico(pac, man)
+        else:
+            # 0.83.19: o atualizador do pacote do desenvolvedor baixa pelo navegador (login de gestor), não do endereço público
+            shutil.copyfile(pathlib.Path(__file__).resolve().parent / 'atualizar-dev.cmd', pac / 'atualizar-muta.cmd')
+        # 0.83.19: os dois pacotes saem do mesmo commit, com a mesma versão; pacote.json diz qual é (saude.js, alertas.js)
+        (pac / 'pacote.json').write_text(json.dumps({'tipo': 'desenvolvedor' if gestor else 'padrao', 'versao': man.get('version', '')}, ensure_ascii=False) + '\n', encoding='utf-8')
         (pac / 'manifest.json').write_text(json.dumps(man, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
         zip_saida.parent.mkdir(parents=True, exist_ok=True)
         if zip_saida.exists():

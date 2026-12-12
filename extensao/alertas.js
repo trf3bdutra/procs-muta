@@ -366,7 +366,9 @@
      - os arquivos da pasta mudaram (atualizar-muta.cmd, ou ZIP extraído por cima): o manifest em disco traz versão
        diferente da carregada → a extensão se recarrega sozinha;
      - o site publica versão mais nova (/extensao/versao.json) → aviso na faixa do topo com o caminho. */
-  var VER = { local: '', site: '' };
+  var VER = { local: '', site: '', tipo: '' };
+  /* 0.83.19: pacote.json (scripts/extensao/pacote.py) diz se é o pacote padrão ou o do desenvolvedor; os dois saem juntos, com a mesma versão */
+  function dev() { return VER.tipo === 'desenvolvedor'; }
   function cmpV(a, b) { a = String(a).split('.').map(Number); b = String(b).split('.').map(Number); for (var i = 0; i < 3; i++) { var d = (a[i] || 0) - (b[i] || 0); if (d) return d; } return 0; }
   function olharDisco() {
     if (!temChrome || !chrome.runtime || !chrome.runtime.getURL) return;
@@ -386,7 +388,7 @@
     if (!nova) { if (b) b.remove(); return; }
     if (!b) { b = document.createElement('button'); b.type = 'button'; b.id = 'tu-nova'; b.className = 'tu-nova'; t0.insertBefore(b, $('tu-st') || null);
       b.addEventListener('click', function (e) { e.stopPropagation(); A.aba = 'ver'; abrir(true); }); }
-    b.textContent = '↑ ' + VER.site; b.title = 'Versão nova do HERO18810 (' + VER.site + '; esta é ' + VER.local + '). Dê dois cliques em atualizar-muta.cmd, na pasta da extensão: o painel se recarrega sozinho.';
+    b.textContent = '↑ ' + VER.site; b.title = 'Versão nova do HERO18810 (' + VER.site + '; esta é ' + VER.local + '). Dê dois cliques em atualizar-muta.cmd, na pasta da extensão' + (dev() ? ' (pacote do desenvolvedor: o download abre no navegador, com o login de gestor)' : '') + ': o painel se recarrega sozinho.';
   }
   /* ---------- 0.77.58 · Perfil › Ajustes: todas as escolhas de cada pessoa num lugar só ----------
      Painel (acompanhar o PJe, trocar de aba, tema), Na tela do PJe (chave geral e o que ela liga), Leitura e preenchimento,
@@ -458,11 +460,12 @@
       '<button type="button" class="btn sm' + (A.ajReset ? ' ap-perigo' : '') + '" data-aj-reset>' + (A.ajReset ? 'Confirmar: voltar ao padrão' : 'Restaurar o padrão') + '</button></div></details>';
   }
   function pVersao() {
-    return '<p class="ap-v">Instalada: <b>' + esc(VER.local) + '</b>' + (VER.site ? ' · no site: <b>' + esc(VER.site) + '</b>' : '') + '</p>' +
-      (VER.site && cmpV(VER.site, VER.local) > 0 ? '<ol class="ap-ol"><li>Na pasta onde a extensão foi extraída, dê dois cliques em <b>atualizar-muta.cmd</b>.</li><li>Deixe este painel aberto: ele se recarrega sozinho em alguns segundos.</li><li>Recarregue a aba do PJe.</li></ol><small class="muted">Sem o arquivo (versões até 0.19.0): baixe o ZIP uma última vez e extraia sobre a mesma pasta.</small>' : '<small class="muted">Está em dia.</small>');
+    return '<p class="ap-v">Instalada: <b>' + esc(VER.local) + '</b>' + (VER.tipo ? ' · pacote <b>' + (dev() ? 'do desenvolvedor' : 'padrão') + '</b>' : '') + (VER.site ? ' · no site: <b>' + esc(VER.site) + '</b>' : '') + '</p>' +
+      (VER.site && cmpV(VER.site, VER.local) > 0 ? '<ol class="ap-ol"><li>Na pasta onde a extensão foi extraída, dê dois cliques em <b>atualizar-muta.cmd</b>' + (dev() ? ': o download do pacote do desenvolvedor abre no navegador (entre como gestor, se pedir) e o arquivo instala sozinho. Ou baixe no Caput, botão HERO18810, e extraia sobre a pasta' : '') + '.</li><li>Deixe este painel aberto: ele se recarrega sozinho em alguns segundos.</li><li>Recarregue a aba do PJe.</li></ol><small class="muted">Sem o arquivo (versões até 0.19.0): baixe o ZIP uma última vez e extraia sobre a mesma pasta.</small>' : '<small class="muted">Está em dia.</small>');
   }
   function iniciarVersao() {
     try { VER.local = chrome.runtime.getManifest().version; } catch (e) { return; }
+    try { fetch(chrome.runtime.getURL('pacote.json'), { cache: 'no-store' }).then(function (r) { return r.ok ? r.json() : null; }).then(function (j) { VER.tipo = (j && j.tipo) || ''; aviso(); }).catch(function () {}); } catch (e) {}
     setInterval(olharDisco, 8000);
     olharSite(); setInterval(olharSite, 30 * 60e3);
   }

@@ -108,3 +108,30 @@ test('nota metodológica só no painel do gerador, fora do relatório impresso (
   assert.match(html, /<aside class="rm-op"[\s\S]*<details id="rm-nota"[\s\S]*<\/aside>/);
   assert.doesNotMatch(js, /class="nota"/);
 });
+
+test('pacotes sincronizados: padrão e desenvolvedor do mesmo commit, download do desenvolvedor só ao gestor (0.83.19)', () => {
+  const { execFileSync } = require('node:child_process');
+  const os = require('node:os');
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'hero-sinc-'));
+  const pub = path.join(dir, 'pub.zip'), ges = path.join(dir, 'ges.zip');
+  try {
+    execFileSync('python3', ['scripts/extensao/pacote.py', '--saida', pub], { cwd: raiz, stdio: 'pipe' });
+    execFileSync('python3', ['scripts/extensao/pacote.py', '--gestor', '--saida', ges], { cwd: raiz, stdio: 'pipe' });
+  } catch (e) { if (/No module|not found|ENOENT/.test(String(e.stderr || e.message))) return; throw e; }
+  const lerZ = (z, f) => execFileSync('python3', ['-c', 'import sys,zipfile;sys.stdout.write(zipfile.ZipFile(sys.argv[1]).read(sys.argv[2]).decode())', z, f]).toString();
+  const v = JSON.parse(ler('extensao/manifest.json')).version;
+  assert.deepEqual(JSON.parse(lerZ(pub, 'pacote.json')), { tipo: 'padrao', versao: v });
+  assert.deepEqual(JSON.parse(lerZ(ges, 'pacote.json')), { tipo: 'desenvolvedor', versao: v });
+  assert.match(lerZ(ges, 'atualizar-muta.cmd'), /api\/acesso\?pacote=gestor/, 'o atualizador do desenvolvedor baixa pelo navegador, com login');
+  assert.match(lerZ(pub, 'atualizar-muta.cmd'), /extensao\/muta-pje\.zip/);
+  fs.rmSync(dir, { recursive: true, force: true });
+  const wf = ler('.github/workflows/vercel-caput.yml');
+  assert.match(wf, /pacote\.py --gestor --saida site\/api\/_hero-gestor\.zip/, 'o do desenvolvedor fica fora de site\/public');
+  assert.match(wf, /p\['versao'\]==g\['versao'\]==/, 'a publicação para se as versões não baterem');
+  assert.match(wf, /"api\/acesso\.js":\{"maxDuration":60,"includeFiles":"api\/_hero-gestor\.\*"\}/);
+  const ac = ler('apoio/ex-officio/api/acesso.js');
+  assert.match(ac, /req\.query\.pacote !== undefined\) \{\n\s+const u = L\.quem\(req\); if \(!u \|\| !L\.gestor\(u\)\) return res\.status\(403\)/);
+  const cap = ler('caput/triagem/index.html');
+  assert.match(cap, /function cgHeroDl\(\)/); assert.match(cap, /href="\/api\/acesso\?pacote=gestor"/); assert.match(cap, /href="\/extensao\/muta-pje\.zip"/);
+  assert.match(ler('extensao/alertas.js'), /getURL\('pacote\.json'\)/); assert.match(ler('extensao/saude.js'), /getURL\('pacote\.json'\)/);
+});

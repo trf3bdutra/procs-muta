@@ -995,7 +995,13 @@ html[data-theme="dark"] #tri-prontuario .tp-s h3{color:#e6e2d6;background:linear
 @media(max-width:1000px){.wa-g{grid-template-columns:1fr}.wa-form{border-right:0}}
 /* Comunicação */
 .cg-com .cg-top .cg-acv a.btn{text-decoration:none;display:inline-flex;align-items:center}
-.cg-chefia .cg-top .cg-acv{display:flex;gap:8px;flex-wrap:wrap;align-items:center}.cg-chefia .cg-top .cg-acv a.btn{text-decoration:none;display:inline-flex;align-items:center}
+.cg-chefia .cg-top .cg-acv{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.cg-hdl{position:relative}.cg-hdl>summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;gap:6px}.cg-hdl>summary::-webkit-details-marker{display:none}
+.cg-hdl-v{font:600 10px ui-monospace,monospace;color:var(--g2)}
+.cg-hdl-m{position:absolute;right:0;top:calc(100% + 6px);z-index:50;width:min(330px,calc(100vw - 24px));padding:6px 0;background:var(--w);border:1px solid var(--b);border-radius:6px;box-shadow:0 10px 26px rgb(0 0 0/.13)}
+.cg-hdl-m a{display:flex;flex-direction:column;gap:2px;padding:8px 14px;color:var(--tx);text-decoration:none}.cg-hdl-m a:hover,.cg-hdl-m a:focus-visible{background:var(--l2);outline:none}
+.cg-hdl-m a b{font-size:12.5px;font-weight:650}.cg-hdl-m a small{font-size:11px;color:var(--m)}
+.cg-hdl-m p{margin:4px 14px 6px;padding-top:8px;border-top:1px solid var(--l);font-size:10.5px;line-height:1.4;color:var(--m)}.cg-chefia .cg-top .cg-acv a.btn{text-decoration:none;display:inline-flex;align-items:center}
 .cm-grid{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(320px,1fr);gap:16px;align-items:start}.cm-grid>.cg-px{margin-bottom:16px}
 .cm-form{padding:14px 16px 12px;display:grid;gap:12px}.cm-f{display:grid;gap:5px;font:500 10px "JetBrains Mono",monospace;letter-spacing:.12em;text-transform:uppercase;color:var(--g);position:relative}.cm-f>span{display:block}
 .cm-form input[name=title],.cm-form textarea,.cm-form input[type=date]{width:100%;box-sizing:border-box;border:1px solid var(--b);border-radius:7px;padding:8px 10px;font:14px/1.45 Figtree,sans-serif;letter-spacing:0;text-transform:none;color:var(--tx);background:var(--w)}
@@ -2491,7 +2497,7 @@ function vChefia(){
   const cx=(k,t,extra,corpo,cls)=>'<section class="cg-px'+(cls?' '+cls:'')+'"><header><span><span class="k">'+k+'</span><b>'+t+'</b></span>'+(extra||'')+'</header>'+corpo+'</section>';
   return '<div class="wrap cg-chefia"><div class="cg-top"><div><p class="k">Central de gestão</p><h1>Caput.</h1></div>'+
     '<div class="cg-faixa">'+kpi(nP(ALL.length),'processos na fonte')+kpi(nP(U.length),'em triagem')+kpi(nP(apt),'aptos sem pendência')+kpi(nf(sessoes().length),'sessões futuras')+'</div>'+
-    '<div class="cg-acv"><button class="btn pri" data-cg-acervo="1" title="Planilhas do PJe e do Power BI → carga → fonte no GitHub, com complementação pelo DataJud">Importar / atualizar acervo</button><a class="btn" href="/extensao/muta-pje.zip" download="muta-pje.zip" title="Extensão HERO18810 (assistente do Gab. Muta) para o Chrome (painel lateral no PJe: prontuário, triagem, comparativo, conformidade e transferência do texto para o Collectio). Instalar: descompacte o .zip, abra chrome://extensions, ative o Modo do desenvolvedor e clique em Carregar sem compactação, apontando a pasta descompactada.">⬇ HERO18810 (extensão do PJe)</a></div></div>'+
+    '<div class="cg-acv"><button class="btn pri" data-cg-acervo="1" title="Planilhas do PJe e do Power BI → carga → fonte no GitHub, com complementação pelo DataJud">Importar / atualizar acervo</button>'+cgHeroDl()+'</div></div>'+
     /* Visão operacional: entregas e providências em aberto de todo o gabinete, lidas da mesma API do Mural do Ex Officio (mesmo login) e desenhadas aqui */
     cx('Visão operacional','Todo o gabinete · entregas e providências em aberto','<span class="cg-tb"><span class="cg-status" id="vo-st"></span><button class="btn" type="button" data-vo-at="1">↻ Atualizar</button><a class="btn" href="/" target="_blank" rel="noopener">Ex Officio ↗</a></span>','<div id="cg-vo"><p class="cg-status">Lendo as entregas…</p></div>','cg-vop')+
     /* Registro de atividades: quem fez o quê, em todos os apps e no painel do Desembargador (api/_atividades.js) */
@@ -2626,6 +2632,22 @@ function montarCoord(){
   const alvo=$('#cg-coord'); if(!alvo||!W.CMTRegrasGerais) return;
   W.CMTRegrasGerais.embutir(alvo,{ motor:M, abrirMotor:telaMotor, pagina:'coordenacao', aba:CG_COORD_ABA, abas:['equipe','designacao','produtividade'] });
 }
+/* HERO 0.83.19 · os dois pacotes da extensão, do mesmo commit e com a mesma versão (workflow vercel-caput.yml): o padrão
+   (/extensao/muta-pje.zip, da equipe) e o do desenvolvedor (/api/acesso?pacote=gestor, só do gestor: Monitoramento e relatórios). */
+let CG_HERO_V='';
+function cgHeroV(){
+  if(CG_HERO_V)return;CG_HERO_V='…';
+  fetch('/extensao/versao.json?t='+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():null).then(j=>{CG_HERO_V=(j&&j.versao)||'';document.querySelectorAll('[data-hero-v]').forEach(e=>{e.textContent=CG_HERO_V?'v'+CG_HERO_V:'';});}).catch(()=>{CG_HERO_V='';});
+}
+function cgHeroDl(){
+  setTimeout(cgHeroV,0);const v=CG_HERO_V&&CG_HERO_V!=='…'?'v'+CG_HERO_V:'';
+  return '<details class="cg-hdl"><summary class="btn" title="Extensão HERO18810 para o Chrome (painel lateral no PJe)">⬇ HERO18810 <span class="cg-hdl-v" data-hero-v>'+v+'</span></summary>'+
+    '<div class="cg-hdl-m" role="menu" aria-label="Pacotes da extensão HERO18810">'+
+    '<a role="menuitem" href="/extensao/muta-pje.zip" download="muta-pje.zip"><b>Pacote padrão</b><small>da equipe · endereço público · <span data-hero-v>'+v+'</span></small></a>'+
+    '<a role="menuitem" href="/api/acesso?pacote=gestor"><b>Pacote do desenvolvedor</b><small>só o gestor · com o Monitoramento e os relatórios · <span data-hero-v>'+v+'</span></small></a>'+
+    '<p>Os dois saem juntos, a cada publicação, com a mesma versão. Instalar: descompacte, abra chrome://extensions, ative o Modo do desenvolvedor e use Carregar sem compactação. Para atualizar, <b>atualizar-muta.cmd</b> na pasta da extensão (no pacote do desenvolvedor, o download abre no navegador, com o seu login).</p></div></details>';
+}
+document.addEventListener('click',e=>{document.querySelectorAll('details.cg-hdl[open]').forEach(d=>{if(!d.contains(e.target))d.open=false;});});
 function vCoordenacao(){
   let eq=[]; try { eq=(M()?.CMTSessao?.estado?.().equipe)||[]; } catch(e) { eq=[]; } if(!eq.length) eq=equipeAtual();
   const ativos=eq.filter(m=>m.auto!==false&&(m.minuta||m.correcao||m.papel)), serv=[...new Set(U.map(o=>o.minutante).filter(Boolean))];
@@ -2633,7 +2655,7 @@ function vCoordenacao(){
   const kpi=(v,t)=>'<div><b>'+v+'</b><span>'+t+'</span></div>';
   return '<div class="wrap cg-chefia co-cab"><div class="cg-top"><div><p class="k">Equipe e execução</p><h1>Coordenação.</h1></div>'+
     '<div class="cg-faixa">'+kpi(nP(eq.length||serv.length),'pessoas no cadastro')+kpi(nP(ativos.length),'na designação automática')+kpi(nP(U.filter(o=>o.pend.length).length),'processos com pendência')+kpi(nP(sessoes().length),'sessões futuras')+'</div>'+
-    '<div class="cg-acv"><button class="btn" data-cg-go="pautas">Ir para Pautas</button></div></div>'+
+    '<div class="cg-acv"><button class="btn" data-cg-go="pautas">Ir para Pautas</button>'+cgHeroDl()+'</div></div>'+
   '</div>';
 }
 

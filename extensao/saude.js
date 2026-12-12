@@ -7,6 +7,8 @@
   'use strict';
   var $ = function (id) { return document.getElementById(id); };
   var ESSENCIAIS = ['Muta', 'MutaSessao', 'MutaSigilo', 'MutaAbas', 'MutaGabinete', 'MutaRoteiro', 'MutaAutos', 'MutaSincronia', 'MutaPje', 'MutaPauta', 'MutaGestao'];
+  var TIPO = '';
+  try { fetch(chrome.runtime.getURL('pacote.json'), { cache: 'no-store' }).then(function (r) { return r.ok ? r.json() : null; }).then(function (j) { TIPO = (j && j.tipo) || ''; }).catch(function () {}); } catch (e) {}
   function instalada() { try { return chrome.runtime.getManifest().version; } catch (e) { return ''; } }
   function maior(a, b) { var x = String(a).split('.').map(Number), y = String(b).split('.').map(Number); for (var i = 0; i < 3; i++) { if ((x[i] || 0) !== (y[i] || 0)) return (x[i] || 0) > (y[i] || 0); } return false; }
   function faixa(id, html, cls) {
@@ -19,7 +21,9 @@
     if (!v) return;
     fetch(site + '/extensao/versao.json?t=' + Date.now(), { cache: 'no-store' }).then(function (r) { return r.ok ? r.json() : null; }).then(function (j) {
       if (!j || !j.versao) return;
-      faixa('hs-versao', maior(j.versao, v) ? '<b>Versão ' + j.versao + ' disponível</b> (instalada: ' + v + '). Feche o painel, rode <code>atualizar-muta.cmd</code> na pasta da extensão e abra de novo.' : '', 'hs-v');
+      /* 0.83.19: no pacote do desenvolvedor, o atualizar-muta.cmd baixa pelo navegador, com o login de gestor (pacote.json) */
+      var dev = TIPO === 'desenvolvedor';
+      faixa('hs-versao', maior(j.versao, v) ? '<b>Versão ' + j.versao + ' disponível</b> (instalada: ' + v + (dev ? ', pacote do desenvolvedor' : '') + '). Feche o painel, rode <code>atualizar-muta.cmd</code> na pasta da extensão' + (dev ? ' (o download abre no navegador, com o login de gestor; ou baixe no Caput, botão HERO18810)' : '') + ' e abra de novo.' : '', 'hs-v');
     }).catch(function () {});
   }
   function modulos() {
