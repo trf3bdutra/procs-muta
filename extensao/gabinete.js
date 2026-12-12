@@ -524,6 +524,9 @@ function faixaUsuario(s) {
   if(brand&&saveStatus)brand.appendChild(saveStatus);
   if(window.MutaAlertas&&window.MutaAlertas.sincronizarPerfil)window.MutaAlertas.sincronizarPerfil();
 }
+/* 12/12/2026 (pedido do gestor): o balão da bolinha do PJe, ao lado do título, fecha ao clicar fora dele (e com Esc) */
+document.addEventListener('click',function(e){var d=document.querySelector('#topo-u .hero-pje-details[open]');if(d&&!d.contains(e.target))d.open=false;},true);
+document.addEventListener('keydown',function(e){if(e.key!=='Escape')return;var d=document.querySelector('#topo-u .hero-pje-details[open]');if(d){d.open=false;var sm=d.querySelector('summary');if(sm)sm.focus();}});
 (function () { var t = $('topo-u'); if (!t) return;
   t.addEventListener('click', function (e) { var b=e.target.closest('button');if(!b)return;
   if (b.hasAttribute('data-sair')) { gravarJa().catch(function () {}).then(function () { ses.sair(); }); }

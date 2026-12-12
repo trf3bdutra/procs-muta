@@ -377,6 +377,9 @@ test('Pauta abre o Controle de pauta do site; Solicitações e Sustentações no
     await pg.waitForSelector('#tu-gestao #tab-gab', { state: 'visible', timeout: 15000 });
     assert.equal(await pg.$('#tu-gestao #tu-mon'), null, 'Chegadas e Pauta fora do cabeçalho');
     await pg.waitForSelector('#tu-gestao #tab-mon', { state: 'visible', timeout: 15000 });
+    /* 12/12/2026: o balão da bolinha do PJe fecha ao clicar fora */
+    await pg.evaluate(() => { const d = document.querySelector('#topo-u .hero-pje-details'); if (d) d.open = true; });
+    if (await pg.$('#topo-u .hero-pje-details[open]')) { await pg.mouse.click(5, 700); assert.equal(await pg.$('#topo-u .hero-pje-details[open]'), null, 'o balão do PJe fecha ao clicar fora'); }
     await pg.click('#tab-gab');
     await pg.waitForFunction(() => !document.getElementById('panel-gab').hidden && !!document.querySelector('#gbn-app .gbn-cal'), null, { timeout: 15000 });
     assert.deepEqual(await pg.$$eval('#hero-area-header-tabs button:not(.hero-sub-ic)', L => L.map(b => b.textContent.replace(/\s+\d+$/, ''))), ['Gabinete', 'Deliberações']);
