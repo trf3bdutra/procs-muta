@@ -4429,7 +4429,32 @@
    "numero": "0013871-95.2015.4.03.6000",
    "sessao": "2026-12-15",
    "stage": "todo"
+  },
+  {
+   "id": "pen-8817fb48-8925-4864-9418-23bf64810ac2",
+   "creator": "Bruno",
+   "criadoEm": "2026-12-12T05:41:04.051Z",
+   "_rev": 1,
+   "atualizadoEm": "2026-12-12T05:41:04.051Z",
+   "atualizadoPor": "Bruno",
+   "origem": "conformidade",
+   "origemChave": "rev:50080082920224036000",
+   "title": "Revisão de conformidade · 5008008-29.2022.4.03.6000",
+   "description": "Conferir os apontamentos encaminhados no Corretor/Gerador e a ficha do processo.\nReferências de conferência: elemento.\nPendências da ficha no encaminhamento: 0; intercorrências: 0.\nA conclusão da diligência não resolve automaticamente sinalizações nem autoriza liberação.",
+   "assignee": "Bruno",
+   "urgency": "Média",
+   "dueDate": "",
+   "numero": "5008008-29.2022.4.03.6000",
+   "sessao": "",
+   "stage": "todo",
+   "revisao": {
+    "codigos": [
+     "elemento"
+    ],
+    "pendencias": 0,
+    "intercorrencias": 0
+   }
   }
  ],
- "atualizadoEm": "2026-12-12T05:38:53.773Z"
+ "atualizadoEm": "2026-12-12T05:41:04.051Z"
 }
