@@ -6,7 +6,7 @@
   "arquivo": "acervo/fonte.json",
   "chave": "processo"
  },
- "atualizado_em": "2026-12-12T07:17:50.551Z",
+ "atualizado_em": "2026-12-12T07:52:41.141Z",
  "registros": [
   {
    "processo": "0000011-75.2025.4.03.6000",
@@ -32022,7 +32022,134 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-16T18:02:28.528Z"
+    "atualizado_em": "2026-12-12T07:52:41.141Z",
+    "Outras peças": [
+     {
+      "tipo": "Manifestação",
+      "ids": "400305168",
+      "data": "2026-09-24"
+     },
+     {
+      "tipo": "Manifestação (inapto poupança 81)",
+      "ids": "400305169",
+      "data": "2026-09-24"
+     },
+     {
+      "tipo": "Decisão",
+      "ids": "186492204",
+      "data": "2021-09-09"
+     },
+     {
+      "tipo": "Outras peças",
+      "ids": "160553116",
+      "data": "2021-05-27"
+     },
+     {
+      "tipo": "Outras peças (WILSON ZANON X CEF IMPUGNAÇÃO)",
+      "ids": "160553120",
+      "data": "2021-05-27"
+     },
+     {
+      "tipo": "Despacho",
+      "ids": "159278375",
+      "data": "2021-05-12"
+     },
+     {
+      "tipo": "Petição intercorrente",
+      "ids": "151882735",
+      "data": "2021-01-24"
+     },
+     {
+      "tipo": "Petição intercorrente (manifestacao)",
+      "ids": "151882737",
+      "data": "2021-01-24"
+     },
+     {
+      "tipo": "Outras peças",
+      "ids": "151722668",
+      "data": "2021-01-21"
+     },
+     {
+      "tipo": "Outras peças (PEDIDO DE PROSSEGUIMENTO)",
+      "ids": "151722669",
+      "data": "2021-01-21"
+     },
+     {
+      "tipo": "Despacho",
+      "ids": "151214251",
+      "data": "2021-01-14"
+     },
+     {
+      "tipo": "Petição intercorrente",
+      "ids": "150927399",
+      "data": "2021-01-08"
+     },
+     {
+      "tipo": "Procuração/Habilitação (PROCURACAO.CEF.NOVA)",
+      "ids": "150927400",
+      "data": "2021-01-08"
+     },
+     {
+      "tipo": "Resposta",
+      "ids": "107751316",
+      "data": "2019-12-06"
+     },
+     {
+      "tipo": "Resposta (WILSON ZAMON X CEF PROSSEGUIMENTO AÇÃO 2)",
+      "ids": "107751317",
+      "data": "2019-12-06"
+     },
+     {
+      "tipo": "Despacho",
+      "ids": "107459541",
+      "data": "2019-11-28"
+     },
+     {
+      "tipo": "Petição intercorrente (Manifestação Prosseguimento do feito)",
+      "ids": "103949432",
+      "data": "2019-11-04"
+     },
+     {
+      "tipo": "Petição intercorrente (WILSON ZAMON X CEF PROSSEGUIMENTO DO FEITO)",
+      "ids": "103949436",
+      "data": "2019-11-04"
+     },
+     {
+      "tipo": "Despacho",
+      "ids": "100111504",
+      "data": "2019-10-24"
+     },
+     {
+      "tipo": "Documento Digitalizado (Volume 01 parte B)",
+      "ids": "90437020",
+      "data": "2019-08-30"
+     },
+     {
+      "tipo": "Documento Digitalizado (Volume 01 parte A)",
+      "ids": "90437019",
+      "data": "2019-08-30"
+     },
+     {
+      "tipo": "Certidão",
+      "ids": "89892036",
+      "data": "2019-08-22"
+     },
+     {
+      "tipo": "Petição Inicial (0004424 64.2007.4.03.6000 VOL 001 1.pdf)",
+      "ids": "89892035",
+      "data": "2019-08-22"
+     },
+     {
+      "tipo": "Despacho de mero expediente (Documento nº 7724358 publicado no sistema gedpro em 13/08/2019 00:00:00)",
+      "ids": "410675013",
+      "data": "2019-08-16"
+     },
+     {
+      "tipo": "Interlocutória (Documento nº 6826022 publicado no sistema gedpro em 23/03/2018 00:00:00)",
+      "ids": "410675012",
+      "data": "2018-03-23"
+     }
+    ]
    },
    "triagem": {
     "Urgência": "",
@@ -32108,7 +32235,8 @@
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
     "sessoes": []
-   }
+   },
+   "controles": {}
   },
   {
    "processo": "0004457-78.2012.4.03.6000",
