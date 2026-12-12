@@ -3,7 +3,7 @@
  "versao": 1,
  "nome": "15/12/2026",
  "date": "2026-12-15",
- "atualizadoEm": "2026-12-12T11:50:06.803Z",
+ "atualizadoEm": "2026-12-12T11:50:14.965Z",
  "itens": [
   {
    "cnj": "5007018-67.2024.4.03.6000",
@@ -5106,7 +5106,7 @@
    "resultado": "",
    "dataMinuta": "2026-12-01",
    "dataCorrecao": "2026-12-11",
-   "dataLiberacao": "",
+   "dataLiberacao": "2026-12-12",
    "obs": "",
    "ctl": {
     "resJulg": "Proposta: apelação da União contra a transferência da pontuação da infração R419913629 ao real condutor. Paradigma: não há precedente direto do Relator; julgar em série com 5001612-30.2022 (item 103) e 5007385-28.2023 (item 107).",
@@ -5116,8 +5116,8 @@
      "pendencias": [],
      "obsGeral": "Sentença procedente (ID 283940551); apelação (ID 283940553); contrarrazões (ID 283940556); recebida sem efeito suspensivo."
     },
-    "editadoPor": "Bruno",
-    "editadoEm": "2026-12-11T23:52:17.105Z",
+    "editadoPor": "Bruno · painel CMT",
+    "editadoEm": "2026-12-12T11:50:14.965Z",
     "lote": {
      "id": "1512-2s",
      "item": 100,
