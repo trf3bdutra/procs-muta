@@ -1,5 +1,5 @@
 /* Art. 932 do CPC · linha do gabinete — hipóteses de monocrática.
-   Fonte única (12/12/2026, pedido do gestor): o mesmo guia aparece no Controle de decisões do Ex Officio (o diálogo #m932, botão "?") e em
+   Fonte única (12/12/2026, pedido do gestor): o guia aparece só em
    Acervo fonte e regras › Regras gerais › Triagem › Monocrática · art. 932 (regras-gerais.js › vArt932). Para mudar o texto, mude aqui. */
 (function(W){'use strict';
 var NAV="<nav class=\"m9-nav\" aria-label=\"Seções do guia\"><button type=\"button\" data-m9-ir=\"m9-s1\"><i>01</i>A regra</button><button type=\"button\" data-m9-ir=\"m9-s2\"><i>02</i>Hipóteses</button><button type=\"button\" data-m9-ir=\"m9-s3\"><i>03</i>Linha do gabinete</button><button type=\"button\" data-m9-ir=\"m9-s4\"><i>04</i>Na Turma</button><button type=\"button\" data-m9-ir=\"m9-s5\"><i>05</i>Quando levar à sessão</button></nav>";

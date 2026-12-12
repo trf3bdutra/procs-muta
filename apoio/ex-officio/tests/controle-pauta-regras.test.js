@@ -45,10 +45,9 @@ test('Diligências do cabeçalho: Resumo (do usuário, urgentes e recentes) e Co
   assert.equal(ctx.penResumo({ assignee: 'Bruno', stage: 'done', criadoEm: antigo, concluidaEm: antigo }, 'bruno'), false, 'concluída há tempos');
 });
 
-test('Art. 932 · linha do gabinete: fonte única no Controle de decisões e nas Regras gerais (Triagem)', () => {
+test('Art. 932 · linha do gabinete: só nas Regras gerais (Triagem), fora do Controle de decisões', () => {
   const h = ler('apoio/ex-officio/index.html'), rg = ler('caput/assets/js/regras-gerais.js'), g = ler('caput/assets/js/art932.js');
-  assert.match(h, /<div class="m9-g" id="m932-g">/);
-  assert.match(h, /<script src="\/caput\/assets\/js\/art932\.js" defer><\/script>/);
+  assert.ok(!h.includes('m932'), 'o painel das hipóteses saiu do Controle de decisões');
   assert.ok(!h.includes('<section id="m9-s1">'), 'o texto do guia saiu do Ex Officio');
   for (const x of ['m9-s1', 'm9-s2', 'm9-s3', 'm9-s4', 'm9-s5', 'Súmula 568/STJ', 'W.CMTArt932={montar:montar'])
     assert.ok(g.includes(x), x);
