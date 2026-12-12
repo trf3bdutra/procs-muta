@@ -6508,6 +6508,31 @@
     680,
     638,
     "[ED] Retirados e adiados"
+   ],
+   "prazo": [
+    330,
+    730,
+    "Prazo em curso"
+   ],
+   "determ": [
+    505,
+    730,
+    "Avaliar determinações"
+   ],
+   "exped": [
+    680,
+    730,
+    "Intimação e publicação"
+   ],
+   "concil": [
+    855,
+    730,
+    "Conciliação"
+   ],
+   "redist": [
+    330,
+    790,
+    "Redistribuir"
    ]
   },
   "edges": [
@@ -6634,6 +6659,21 @@
     "s_ret",
     "analisar",
     "Devolver à análise"
+   ],
+   [
+    "assinar",
+    "prazo",
+    "Intimação da decisão"
+   ],
+   [
+    "ed_ass",
+    "prazo",
+    "Intimação"
+   ],
+   [
+    "prazo",
+    "analisar",
+    "Prazo vencido ou manifestação"
    ]
   ],
   "lanes": [
@@ -6678,6 +6718,13 @@
     742,
     80,
     "Sessão dos ED"
+   ],
+   [
+    200,
+    684,
+    742,
+    140,
+    "Prazos e expedientes"
    ]
   ],
   "ghosts": [
@@ -6695,6 +6742,36 @@
     "assinar",
     "analisar",
     "Agravo interno interposto"
+   ],
+   [
+    "prazo",
+    "rec_ed",
+    "Embargos"
+   ],
+   [
+    "s_aguard",
+    "exped",
+    "Intimação de pauta"
+   ],
+   [
+    "analisar",
+    "concil",
+    "Remessa à conciliação"
+   ],
+   [
+    "concil",
+    "analisar",
+    "Sem acordo"
+   ],
+   [
+    "analisar",
+    "redist",
+    "Redistribuição"
+   ],
+   [
+    "determ",
+    "analisar",
+    "Volta ao gabinete"
    ]
   ],
   "flows": [
