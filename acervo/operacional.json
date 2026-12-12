@@ -6,7 +6,7 @@
   "arquivo": "acervo/fonte.json",
   "chave": "processo"
  },
- "atualizado_em": "2026-12-12T01:10:40.102Z",
+ "atualizado_em": "2026-12-12T01:10:49.674Z",
  "registros": [
   {
    "processo": "0000011-75.2025.4.03.6000",
@@ -293772,7 +293772,7 @@
   {
    "processo": "5006915-60.2024.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-11T23:36:47.165Z",
+    "atualizado_em": "2026-12-12T01:10:49.674Z",
     "Autos - Inteiro teor": "Lacunas em peças secundárias",
     "Autos - Peças essenciais sem texto": "",
     "Autos - Extraído em": "2026-11-26",
@@ -293800,7 +293800,9 @@
     "Destino": "Sessão",
     "MINUTADO": "2026-12-07",
     "Data da Revisão": "2026-12-11",
-    "CORRIGIDO": "Sim"
+    "CORRIGIDO": "Sim",
+    "Data da Liberação": "2026-12-11",
+    "LIBERADO": "Sim"
    },
    "pauta": {
     "sessoes": [
