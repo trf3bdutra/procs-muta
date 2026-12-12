@@ -6,7 +6,7 @@
   "arquivo": "acervo/fonte.json",
   "chave": "processo"
  },
- "atualizado_em": "2026-12-12T10:23:59.316Z",
+ "atualizado_em": "2026-12-12T10:45:36.613Z",
  "registros": [
   {
    "processo": "0000011-75.2025.4.03.6000",
@@ -270752,7 +270752,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-12T10:01:32.047Z",
+    "atualizado_em": "2026-12-12T10:45:36.613Z",
     "Autos - Inteiro teor": "Completo",
     "Autos - Peças essenciais sem texto": "",
     "Autos - Extraído em": "2026-12-12",
@@ -270918,7 +270918,8 @@
     "Art. 932 - Nota de enquadramento": "Triagem de 30/11/2026 (leitura dos autos extraídos do PJe): Pensão por morte (RMI). Antes do mérito, cabe ao Relator decidir a consequência da falta de regularização da representação do apelado, cujo prazo decorreu em 12/03/2026: o despacho ID 337301148 cominou extinção (artigo 485, IV, do CPC), mas para o recorrido o artigo 76, § 2º, II, do CPC prevê o desentranhamento das contrarrazões. Etiqueta NÃO PAUTAR - GIOVANA. Tempestividade da apelação do INSS não conferida (peças da origem em volumes digitalizados).",
     "Status da triagem": "Triado",
     "_triagem_pje": "2026-11-30",
-    "MPF - Data": "2026-02-13"
+    "MPF - Data": "2026-02-13",
+    "Preparo - Vinculação": "Conferida"
    },
    "producao": {
     "Destino": "Monocrática",
