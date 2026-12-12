@@ -6,7 +6,7 @@
   "arquivo": "acervo/fonte.json",
   "chave": "processo"
  },
- "atualizado_em": "2026-12-12T01:13:13.003Z",
+ "atualizado_em": "2026-12-12T01:13:23.204Z",
  "registros": [
   {
    "processo": "0000011-75.2025.4.03.6000",
@@ -332550,7 +332550,7 @@
   {
    "processo": "5009483-62.2023.4.03.6201",
    "origem": {
-    "atualizado_em": "2026-12-11T23:56:07.195Z",
+    "atualizado_em": "2026-12-12T01:13:23.204Z",
     "Sentença - Decisão": "",
     "Sentença - ID": "",
     "Sentença - Honorários": "",
@@ -332622,8 +332622,8 @@
     "CORRETOR": "Vanilda",
     "CORRIGIDO": "Sim",
     "Data da Revisão": "2026-12-11",
-    "LIBERADO": "",
-    "Data da Liberação": "",
+    "LIBERADO": "Sim",
+    "Data da Liberação": "2026-12-11",
     "Rev - Atenção": "",
     "Tópico-síntese": "",
     "Rev - Ementa": "",
