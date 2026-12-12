@@ -12,7 +12,7 @@
   var host = document.getElementById('ronda-app');
   if (!host || !window.chrome || !chrome.runtime || !chrome.storage) return;
   var URL_SESSAO = 'https://pje2g.trf3.jus.br/pje/Painel/painel_usuario/sessao.seam?idsess_=';
-  var R = { parcial: {}, prog: {}, tar: {}, rodTar: {}, erroTar: {}, cal: null, lendo: false, erroCal: '', sessoes: {}, vinc: {}, res: {}, rodando: {}, erro: {}, msg: {}, editar: '', abertas: {}, outro: '' };
+  var R = { diverg: {}, parcial: {}, prog: {}, tar: {}, rodTar: {}, erroTar: {}, cal: null, lendo: false, erroCal: '', sessoes: {}, vinc: {}, res: {}, rodando: {}, erro: {}, msg: {}, editar: '', abertas: {}, outro: '' };
 
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
   function hora(iso) { if (!iso) return ''; var d = new Date(iso); return isNaN(d) ? '' : d.toLocaleString('pt-BR', { day: '2-digit', month: '2-digit', hour: '2-digit', minute: '2-digit' }); }
@@ -77,7 +77,41 @@
       return Promise.race([chrome.runtime.sendMessage({ tipo: 'hero-ronda-tarefa', data: date, cnjs: L.map(function (i) { return i.cnj; }) }), limite]);
     }).then(function (r) { if (r && r.ok) R.tar[date] = r; else R.erroTar[date] = (r && r.erro) || 'sem resposta da extensão'; },
       function (e) { R.erroTar[date] = e.message || String(e); })
-      .then(function () { delete R.rodTar[date]; delete R.parcial[date]; pintar(); });
+      .then(function () { delete R.rodTar[date]; delete R.parcial[date]; pintar(); return integrar(date); });
+  }
+  /* 0.83.12 · ronda integrada às etapas do Controle de pauta: o processo que a ronda achou liberado no PJe
+     (tarefa com relatório, voto e ementa liberados, ou voto liberado no Painel do magistrado) e que no app ainda
+     não tem a liberação ganha a data de hoje no item da pauta (POST /api/painel › liberar, o mesmo do "Marcar liberado"),
+     o que espelha a etapa Liberação na ficha. Só registra: o que no app está liberado e no PJe não aparece como tal
+     fica listado como divergência, sem desfazer nada. */
+  function liberadosPje(date) {
+    var n = {}, add = function (x) { var k = digitos20(typeof x === 'string' ? x : x && x.numero); if (k) n[k] = 1; };
+    var t = R.tar[date]; if (t && t.ok && !t.parcial) (t.liberados || []).forEach(add);
+    var s = (R.cal || []).find(function (x) { return x.date === date; }), v = s && vinculo(s), r = v && R.res[v.id];
+    if (r && r.ok !== false && !(R.erro[v.id])) (r.liberados || []).forEach(add);
+    return n;
+  }
+  function semLiberarPje(date) {
+    var n = {}, add = function (x) { var k = digitos20(typeof x === 'string' ? x : x && x.numero); if (k) n[k] = 1; };
+    var t = R.tar[date]; if (t && t.ok && !t.parcial) (t.semLiberar || []).concat(t.parciais || []).forEach(add);
+    return n;
+  }
+  function digitos20(v) { var d = String(v || '').replace(/\D/g, ''); return d.length === 20 ? d : ''; }
+  function integrar(date) {
+    if (!on() || !permitido()) return Promise.resolve();
+    var lib = liberadosPje(date), sem = semLiberarPje(date);
+    if (!Object.keys(lib).length && !Object.keys(sem).length) return Promise.resolve();
+    return ses().api('/api/pauta?data=' + encodeURIComponent(date)).then(function (j) {
+      var itens = (j && j.itens) || [], novos = itens.filter(function (i) { return lib[digitos20(i.cnj)] && !i.dataLiberacao; });
+      R.diverg[date] = itens.filter(function (i) { return i.dataLiberacao && sem[digitos20(i.cnj)] && !lib[digitos20(i.cnj)]; }).map(function (i) { return i.cnj; });
+      var ok = 0, falhas = 0;
+      return novos.reduce(function (p, i) {
+        return p.then(function () { return ses().api('/api/painel?cmt=1', { method: 'POST', body: JSON.stringify({ origem: 'extensao', acao: 'liberar', cnj: i.cnj, sessao: date }) }).then(function () { ok++; }, function () { falhas++; }); });
+      }, Promise.resolve()).then(function () {
+        if (ok || falhas) R.msg[date] = (ok ? ok + (ok > 1 ? ' liberações registradas' : ' liberação registrada') + ' no Controle de pauta a partir do PJe.' : '') + (falhas ? ' ' + falhas + ' não gravou; tente de novo.' : '');
+        pintar();
+      });
+    }).catch(function () {});
   }
   function classificar(L) {
     var o = { tres: [], parcial: [], nada: [], semCaixas: [], erros: [] };
@@ -146,7 +180,9 @@
       if (r && r.ok) R.res[id] = r;
       else { R.erro[id] = (r && r.erro) || 'sem resposta da extensão'; if (r && r.anterior) R.res[id] = r.anterior; }
     }).catch(function (e) { R.erro[id] = e.message || String(e); })
-      .then(function () { delete R.rodando[id]; delete R.prog[id]; return lerLocal(); }).then(pintar);
+      .then(function () { delete R.rodando[id]; delete R.prog[id]; return lerLocal(); }).then(function () {
+        pintar(); var s = (R.cal || []).find(function (x) { var v = vinculo(x); return v && v.id === id; }); if (s) return integrar(s.date);
+      });
   }
 
   /* ---------- desenho ---------- */
@@ -211,7 +247,8 @@
     return ligacao(s, v) + (R.msg[d] ? '<p class="status" role="status">' + esc(R.msg[d]) + '</p>' : '') +
       '<div class="rd-c"><button type="button" class="btn solid sm" data-rd="rondar2:' + esc(d) + '"' + (ocupado ? ' disabled' : '') + '>Rondar agora</button>' +
         (v && R.res[v.id] && R.res[v.id].lidoEm ? '<span class="muted">última ronda ' + esc(hora(R.res[v.id].lidoEm)) + '</span>' : '') + '</div>' +
-      (v ? '<span class="rd-eb rd-eb2">No Painel do magistrado</span>' + resultado(v.id) : '') + tarefaHtml(d);
+      (v ? '<span class="rd-eb rd-eb2">No Painel do magistrado</span>' + resultado(v.id) : '') + tarefaHtml(d) +
+      (R.diverg[d] && R.diverg[d].length ? listaTar('Liberados no app, sem liberar no PJe', R.diverg[d], true) : '');
   }
   function infoPauta(s) {
     var n = s.processos ? s.processos + ' processos na pauta' : s.previa ? s.previa + ' na prévia' : '';

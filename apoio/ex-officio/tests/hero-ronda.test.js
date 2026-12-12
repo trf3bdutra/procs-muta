@@ -123,3 +123,12 @@ test('0.83.11: liberação registrada sozinha com as caixas do editor todas marc
   assert.match(g, /marcar\('producao\.LIBERADO','Sim'\);marcar\('producao\.Data da Liberação',hojeIso\(\)\)/);
   assert.match(g, /addEventListener\('muta:pje'/);
 });
+test('0.83.12: ronda integrada às etapas do Controle de pauta (só registra a liberação)', () => {
+  const r = ler('extensao/ronda.js');
+  assert.match(r, /function integrar\(date\)/);
+  assert.match(r, /acao: 'liberar', cnj: i\.cnj, sessao: date/);
+  assert.match(r, /lib\[digitos20\(i\.cnj\)\] && !i\.dataLiberacao/, 'só o que ainda não tem liberação no app');
+  assert.doesNotMatch(r, /desfazer: *true/, 'a ronda nunca desfaz liberação');
+  assert.match(r, /return integrar\(date\)/); assert.match(r, /if \(s\) return integrar\(s\.date\)/);
+  assert.match(r, /Liberados no app, sem liberar no PJe/);
+});
