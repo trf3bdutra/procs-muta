@@ -3,7 +3,7 @@
  "versao": 1,
  "nome": "15/12/2026",
  "date": "2026-12-15",
- "atualizadoEm": "2026-12-12T11:50:39.544Z",
+ "atualizadoEm": "2026-12-12T11:50:48.900Z",
  "itens": [
   {
    "cnj": "5007018-67.2024.4.03.6000",
@@ -5325,7 +5325,7 @@
    "resultado": "",
    "dataMinuta": "2026-12-10",
    "dataCorrecao": "2026-12-11",
-   "dataLiberacao": "",
+   "dataLiberacao": "2026-12-12",
    "obs": "",
    "ctl": {
     "resJulg": "Proposta: apelação do DNIT contra a transferência das penalidades dos AIT E028226643 e E028226605 (multas quitadas). Paradigma: não há precedente direto do Relator; aplicar os temas indicados.",
@@ -5334,8 +5334,8 @@
      "pendencias": [],
      "obsGeral": "Sentença procedente (ID 306623117; repetida no ID 306623118); apelação (ID 306623119); contrarrazões (ID 306623125)."
     },
-    "editadoPor": "Bruno",
-    "editadoEm": "2026-12-11T23:52:59.411Z",
+    "editadoPor": "Bruno · painel CMT",
+    "editadoEm": "2026-12-12T11:50:48.900Z",
     "lote": {
      "id": "1512-2s",
      "item": 105,
