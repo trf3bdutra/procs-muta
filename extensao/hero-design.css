@@ -2897,3 +2897,20 @@ html[data-tema=escuro] #gab{--k-min:hsl(335 60% 70%);--k-duv:hsl(268 55% 74%);--
 #gab#gab .hp-pp.hp-t .hp-av{background:#eef0ef!important;color:#4f5d61!important}#gab#gab .hp-pp.hp-t small,#gab#gab .hp-pp.hp-t .gl{color:#4f5d61!important}
 #gab#gab .hp-pp.hp-a .hp-av{background:#fbf3e0!important;color:#7a5a16!important}#gab#gab .hp-pp.hp-a small,#gab#gab .hp-pp.hp-a .gl{color:#7a5a16!important}
 #gab#gab .hp-pp.hp-m .gl{color:var(--k-min)!important}#gab#gab .hp-pp.hp-c .gl{color:var(--k-rev)!important}
+/* 12/12/2026 (pedido do gestor) · rosa da Minuta puxado para o lilás/azul; Notificações só no ícone (sino) com o número;
+   ícones da barra mais juntos; Ex Officio e Sair na linha do cabeçalho do balão do perfil */
+#gab{--k-min:hsl(318 48% 50%)!important;--k-min-c:hsl(318 55% 95%)!important}
+html[data-tema=escuro] #gab{--k-min:hsl(318 55% 72%)!important;--k-min-c:hsl(318 28% 21%)!important}
+html body.hero-redesign-v53 #topo-u .hero-header-utilities>#tab-del .nav-icon{display:grid!important;place-items:center;width:16px;height:16px}
+html body.hero-redesign-v53 #topo-u .hero-header-utilities>#tab-del .nav-icon svg{width:16px;height:16px}
+html body.hero-redesign-v53 #topo-u .hero-header-utilities>#tab-del .nav-text b{font-size:0!important;gap:0!important}
+html body.hero-redesign-v53 #topo-u .hero-header-utilities>#tab-del .nav-text b .conf-badge{position:absolute!important;top:4px;right:1px;font-size:8.5px!important;line-height:12px!important;padding:0 3px!important;border-radius:6px!important;min-width:12px!important;text-align:center}
+html body.hero-redesign-v53 #topo-u .hero-header-utilities>#tab-del{padding:0 6px!important}
+html body.hero-redesign-v53 #topo-u .hero-header-utilities{gap:0!important}
+html body.hero-redesign-v53 #topo-u .hero-header-utilities>*{margin-left:0!important;margin-right:0!important}
+html body.hero-redesign-v53 #topo-u .hero-header-utilities>.tu-b{padding:0 5px!important;min-width:26px!important}
+.hb-cab-perfil .hb-ic{display:inline-flex;align-items:center;gap:4px;height:24px;padding:0 7px;margin-left:4px;font-size:11px}
+/* 12/12/2026 · Painel do <perfil>; o desenvolvedor escolhe como ver o Gabinete */
+#gbn-app .gbn-vc{display:inline-flex;align-items:center;gap:5px}
+#gbn-app .gbn-vc select{font:inherit;letter-spacing:inherit;text-transform:uppercase;color:inherit;border:1px solid var(--ex-l,#d8d3c6);border-radius:2px;background:var(--ex-w,#fff);padding:1px 4px;height:22px}
+#gbn-app .gbn-vc{white-space:nowrap}#gbn-app .gbn-vc select{width:auto;max-width:170px}

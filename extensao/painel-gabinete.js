@@ -19,7 +19,15 @@
   function ddmm(d) { var m = /^(\d{4})-(\d{2})-(\d{2})/.exec(String(d || '')); return m ? m[3] + '/' + m[2] : ''; }
   function site() { return (window.Muta && window.Muta.SITE) || 'https://www.gabinete-cmt.com'; }
   function quem() { var S = window.MutaSessao, e = S && S.estado ? S.estado() : {}; return { on: e.estado === 'on', gestor: !!e.gestor, des: e.perfil === 'desembargador' }; }
-  function pode(q) { return q.on && (q.gestor || q.des); }
+  /* 12/12/2026 (pedido do gestor): o painel é do perfil — Desembargador, Servidor, Assessor ou Desenvolvedor; o desenvolvedor
+     escolhe num menu como ver as subabas (MutaPerfil.verComo, o mesmo "ver como" da HERO) */
+  function nivelP() { return window.MutaPerfil && MutaPerfil.nivel ? MutaPerfil.nivel() : ''; }
+  function devReal() { return !!(window.MutaPerfil && MutaPerfil.real && MutaPerfil.real() === 'desenvolvedor'); }
+  function pode(q) { var n = nivelP(); return q.on && (n ? (n === 'desenvolvedor' || n === 'desembargador') : (q.gestor || q.des)); }
+  var PNOME = { desenvolvedor: 'Desenvolvedor', desembargador: 'Desembargador', assessor: 'Assessor', servidor: 'Servidor' };
+  function rotuloP() { var n = nivelP() || 'desembargador';
+    if (!devReal()) return '<span class="gbn-ey">Painel do ' + (PNOME[n] || 'Desembargador') + '</span>';
+    return '<label class="gbn-ey gbn-vc">Painel do <select data-gbn-vc aria-label="Ver o Gabinete como">' + ['desenvolvedor', 'desembargador', 'assessor', 'servidor'].map(function (k) { return '<option value="' + k + '"' + (k === n ? ' selected' : '') + '>' + PNOME[k] + '</option>'; }).join('') + '</select></label>'; }
   function mon() { return !!(window.MutaPerfil && MutaPerfil.monitor && MutaPerfil.monitor() && window.MutaMonitor); }
   function X() { return (window.MutaGestao && MutaGestao._X) || {}; }
   function aberto(id) { var p = $(id); return !!(p && !p.hidden); }
@@ -154,9 +162,9 @@
   function pintar() {
     var q = quem();
     if (!q.on) { app.innerHTML = '<p class="gbn-vz">Entre na sua conta para ver o Gabinete.</p>'; return; }
-    if (!pode(q)) { app.innerHTML = mon() ? '' : '<p class="gbn-vz">O Gabinete é do Desembargador e do gestor.</p>'; return; }
+    if (!pode(q)) { app.innerHTML = (devReal() ? '<div class="gbn-topo">' + rotuloP() + '</div>' : '') + (mon() ? '' : '<p class="gbn-vz">Neste perfil, o Gabinete mostra só as subabas liberadas (Chegadas e Pautas para quem vê o Monitoramento).</p>'); return; }
     var x = X(), j = x.dados;
-    var topo = '<div class="gbn-topo"><span class="gbn-ey">Painel do Desembargador</span><span class="gbn-sp"></span>' +
+    var topo = '<div class="gbn-topo">' + rotuloP() + '<span class="gbn-sp"></span>' +
       '<button type="button" class="gbn-ac" data-gbn="ler" title="Atualizar" aria-label="Atualizar"' + (x.lendo ? ' disabled aria-busy="true"' : '') + '>' + svg('<path d="M20 7v5h-5M4 17v-5h5"/><path d="M5.5 9a7 7 0 0 1 11.7-3L20 9M4 15l2.8 3A7 7 0 0 0 18.5 15"/>') + '</button>' +
       '<a class="gbn-ac" href="' + esc(site()) + '/cmt/" target="_blank" rel="noopener" title="Abrir o Painel do Desembargador no site" aria-label="Abrir o Painel do Desembargador no site">' + svg('<path d="M14 4h6v6"/><path d="M20 4 10 14"/><path d="M19 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1h5"/>') + '</a></div>';
     if (x.erro && !j) { app.innerHTML = topo + '<p class="gbn-vz err">' + esc(x.erro) + '</p>'; return; }
@@ -187,6 +195,7 @@
   if (window.MutationObserver) ['panel-gab', 'panel-mon'].forEach(function (id) { var p = $(id); if (p) new MutationObserver(modos).observe(p, { attributes: true, attributeFilter: ['hidden', 'data-mon'] }); });
   document.addEventListener('hero:chegadas', modos);
   document.addEventListener('hero:perfil', function () { modos(); pintar(); });
+  app.addEventListener('change', function (e) { var s = e.target.closest && e.target.closest('[data-gbn-vc]'); if (!s || !window.MutaPerfil || !MutaPerfil.verComo) return; MutaPerfil.verComo(s.value === 'desenvolvedor' ? '' : s.value); modos(); pintar(); });
   if (window.MutaSessao && MutaSessao.ouvir) MutaSessao.ouvir(function () { G.mes = null; modos(); pintar(); });
   window.MutaPainelGab = { abrir: abrir, pintar: pintar, modos: modos, ir: ir };
   modos();

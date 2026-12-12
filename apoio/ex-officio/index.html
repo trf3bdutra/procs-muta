@@ -14344,5 +14344,48 @@ html[data-theme=dark] #m932,html[data-theme=dark] .m932-q{--ep:#10222e;--ep2:#13
   window.addEventListener('hashchange',fechar);
 })();
 </script>
+<!-- 12/12/2026 (pedido do gestor) · barra do Ex Officio: Notificações só no ícone (sino) com o número, ícones mais juntos e,
+     no clique do perfil, o balão com Baixar a extensão (o pacote padrão, para todos), o histórico de atividades e Sair -->
+<style id="nx-perfil-css">
+#app header.nx #b-not>span{display:none}
+#app header.nx #b-not{position:relative;padding:0 7px;min-width:30px}
+#app header.nx #b-not .bdg{position:absolute;top:2px;right:0;font-size:9px;line-height:13px;min-width:13px;height:13px;padding:0 3px}
+#app header.nx .nx-ut{gap:2px}
+#app header.nx .nx-ut .hb.ic{padding:0 6px;min-width:28px}
+#app header.nx .chip-u.nx-pf{cursor:pointer;background:transparent;border-top:0;border-right:0;border-bottom:0;font:inherit;color:inherit}
+#app header.nx .chip-u.nx-pf:hover b,#app header.nx .chip-u.nx-pf[aria-expanded=true] b{outline:2px solid var(--eo,#a57829);outline-offset:1px}
+#nx-pf-pop{position:fixed;z-index:9000;min-width:230px;background:var(--ep,#fbfaf5);border:1px solid var(--el,#d8d3c6);box-shadow:0 10px 30px #00000026;padding:6px 0;font-size:12.5px}
+#nx-pf-pop[hidden]{display:none}
+#nx-pf-pop .pf-h{display:flex;align-items:center;gap:8px;padding:8px 12px 10px;border-bottom:1px solid var(--el,#d8d3c6)}
+#nx-pf-pop .pf-h b{width:28px;height:28px;display:grid;place-items:center;background:var(--eg,#235a55);color:#fff;font-size:11px}
+#nx-pf-pop .pf-h span{display:flex;flex-direction:column;line-height:1.25}#nx-pf-pop .pf-h small{color:var(--em,#5b666a);font-size:11px}
+#nx-pf-pop .pf-i{all:unset;box-sizing:border-box;cursor:pointer;display:flex;align-items:center;gap:9px;width:100%;padding:8px 12px;color:var(--ei,#203b39)}
+#nx-pf-pop .pf-i:hover,#nx-pf-pop .pf-i:focus-visible{background:var(--eh,#efece3)}
+#nx-pf-pop .pf-i small{display:block;color:var(--em,#5b666a);font-size:10.5px}
+#nx-pf-pop .pf-sep{border-top:1px solid var(--el,#d8d3c6);margin:4px 0}
+</style>
+<script id="nx-perfil">
+(function(){
+  var chip=document.querySelector('#app header.nx .chip-u'),sair=document.getElementById('sair'),prod=document.getElementById('u-prod');
+  if(!chip||!sair)return;
+  var bt=document.createElement('button');bt.type='button';bt.className=chip.className+' nx-pf';bt.title='Perfil';bt.setAttribute('aria-haspopup','menu');bt.setAttribute('aria-expanded','false');
+  while(chip.firstChild)bt.appendChild(chip.firstChild);chip.parentNode.replaceChild(bt,chip);
+  var pop=document.createElement('div');pop.id='nx-pf-pop';pop.setAttribute('role','menu');pop.hidden=true;document.body.appendChild(pop);
+  var ico=function(d){return '<svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+d+'</svg>';};
+  function pintar(){var ini=(document.getElementById('u-ini')||{}).textContent||'',nome=(document.getElementById('u-nome')||{}).textContent||'';
+    pop.innerHTML='<div class="pf-h"><b>'+ini.replace(/[<>&]/g,'')+'</b><span><strong>'+nome.replace(/[<>&]/g,'')+'</strong><small>Ex Officio · Gab. 18810</small></span></div>'+
+      '<a class="pf-i" role="menuitem" href="/extensao/muta-pje.zip" download>'+ico('<path d="M12 4v11M7 10l5 5 5-5"/><path d="M4 16v3a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-3"/>')+'<span>Baixar a extensão HERO<small>pacote padrão para o Chrome</small></span></a>'+
+      (prod?'<button type="button" class="pf-i" role="menuitem" data-pf="prod">'+ico('<path d="M4 4h16v16H4z"/><path d="M8 9h8M8 13h8M8 17h5"/>')+'<span>Meu histórico de atividades<small>planilha .xlsx</small></span></button>':'')+
+      '<div class="pf-sep"></div><button type="button" class="pf-i" role="menuitem" data-pf="sair">'+ico('<path d="M9 4H6a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h3"/><path d="M14 8l4 4-4 4M18 12H9"/>')+'<span>Sair</span></button>';}
+  function abrir(on){if(on){pintar();var r=bt.getBoundingClientRect();pop.hidden=false;var w=pop.offsetWidth;pop.style.top=Math.round(r.bottom+6)+'px';pop.style.left=Math.max(8,Math.min(window.innerWidth-w-8,Math.round(r.right-w)))+'px';var f=pop.querySelector('.pf-i');if(f)f.focus();}else pop.hidden=true;bt.setAttribute('aria-expanded',String(!!on));}
+  bt.addEventListener('click',function(e){e.stopPropagation();abrir(pop.hidden);});
+  pop.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('[data-pf]');if(!b){if(e.target.closest('a'))abrir(false);return;}abrir(false);if(b.dataset.pf==='sair')sair.click();else if(b.dataset.pf==='prod'&&prod)prod.click();});
+  document.addEventListener('click',function(e){if(!pop.hidden&&!pop.contains(e.target)&&!bt.contains(e.target))abrir(false);});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!pop.hidden){abrir(false);bt.focus();}});
+  window.addEventListener('resize',function(){if(!pop.hidden)abrir(false);});
+  /* Sair e o histórico ficam só no balão */
+  sair.hidden=true;sair.style.display='none';if(prod){prod.hidden=true;prod.style.display='none';}
+})();
+</script>
 </body>
 </html>

@@ -447,9 +447,10 @@
   function ini2(v){var w=String(v||'').trim().split(/\s+/).filter(Boolean);return w.length>1?(w[0][0]+w[w.length-1][0]).toUpperCase():w.length?w[0].slice(0,2).toUpperCase():'—';}
   function papel(q,gst){var n=window.MutaPerfil&&MutaPerfil.nivel?MutaPerfil.nivel():'';var nome={desenvolvedor:'Desenvolvedor',desembargador:'Desembargador',assessor:'Assessoria',servidor:'Equipe'}[n]||'';return [nome,gst?'gestão':''].filter(Boolean).join(' · ')||'Perfil';}
   function pCabecalho(q,on,gst,site){
-    var h='<header class="hb-cab hb-cab-perfil">'+(on?'<i class="hb-av" aria-hidden="true">'+esc(ini2(q.usuario))+'</i>':'')+'<div class="hb-id"><b>'+esc(on?q.usuario:'HERO18810')+'</b><small>'+esc(on?papel(q,gst):'Sem conta conectada')+'</small></div><span class="hb-sp"></span><button type="button" class="hb-x" data-ap-x title="Fechar (Esc)" aria-label="Fechar">×</button></header>';
-    /* 0.86.9 (pedido do gestor): Ex Officio e Sair ficam no cabeçalho, em ícones (gabinete.js › faixaUsuario) */
-    if(false&&on)h+='<nav class="hb-acoes" aria-label="Conta"><a class="hb-b" href="'+esc(site)+'/" target="_blank" rel="noopener noreferrer" title="Abrir o Ex Officio numa aba nova">'+SVG('<path d="M14 4h6v6M20 4 10 14M19 14v5H5V5h5"/>',12)+'<span>Ex Officio</span></a><button type="button" class="hb-b" data-ap-sair title="Grava o que estiver pendente e sai da conta">'+SVG('<path d="M15 4h4v16h-4M10 17l-5-5 5-5M5 12h11"/>',12)+'<span>Sair</span></button></nav>';
+    var h='<header class="hb-cab hb-cab-perfil">'+(on?'<i class="hb-av" aria-hidden="true">'+esc(ini2(q.usuario))+'</i>':'')+'<div class="hb-id"><b>'+esc(on?q.usuario:'HERO18810')+'</b><small>'+esc(on?papel(q,gst):'Sem conta conectada')+'</small></div><span class="hb-sp"></span>'+
+      /* 12/12/2026 (pedido do gestor): Ex Officio e Sair na linha do cabeçalho do balão do perfil (saíram da barra do HERO) */
+      (on?'<a class="hb-b hb-ic" href="'+esc(site)+'/" target="_blank" rel="noopener noreferrer" title="Abrir o Ex Officio numa aba nova" aria-label="Abrir o Ex Officio">'+SVG('<path d="M14 4h6v6M20 4 10 14M19 14v5H5V5h5"/>',12)+'<span>Ex Officio</span></a><button type="button" class="hb-b hb-ic" data-ap-sair title="Grava o que estiver pendente e sai da conta" aria-label="Sair">'+SVG('<path d="M15 4h4v16h-4M10 17l-5-5 5-5M5 12h11"/>',12)+'<span>Sair</span></button>':'')+
+      '<button type="button" class="hb-x" data-ap-x title="Fechar (Esc)" aria-label="Fechar">×</button></header>';
     return h;
   }
   function pAjustes() {
