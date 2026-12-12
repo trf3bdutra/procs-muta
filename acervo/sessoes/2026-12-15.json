@@ -3,7 +3,7 @@
  "versao": 1,
  "nome": "15/12/2026",
  "date": "2026-12-15",
- "atualizadoEm": "2026-12-12T01:12:29.994Z",
+ "atualizadoEm": "2026-12-12T01:12:40.812Z",
  "itens": [
   {
    "cnj": "5007018-67.2024.4.03.6000",
@@ -5404,7 +5404,7 @@
    "resultado": "",
    "dataMinuta": "2026-12-02",
    "dataCorrecao": "2026-12-11",
-   "dataLiberacao": "",
+   "dataLiberacao": "2026-12-11",
    "obs": "",
    "ctl": {
     "cartao": {
@@ -5417,9 +5417,9 @@
      "item": 107,
      "autos": 0
     },
-    "editadoPor": "Bruno",
+    "editadoPor": "Bruno · painel CMT",
     "resJulg": "Proposta: apelação do autor: o decurso do prazo do artigo 257, § 7º, do CTB só gera preclusão administrativa e admite prova judicial do real condutor. Paradigma: não há precedente direto do Relator; julgar em série com 5000243-98.2022 (item 100) e 5001612-30.2022 (item 103).",
-    "editadoEm": "2026-12-11T23:53:09.136Z"
+    "editadoEm": "2026-12-12T01:12:40.812Z"
    }
   },
   {
