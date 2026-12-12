@@ -2779,3 +2779,8 @@ html[data-tema=escuro] #gab#gab .hp-cab2 .hp-bx.hp-et{--etb:#132835}
 #gab#gab .hp-cab2 .hp-rumo.ins{background:#fbf3e0;border:1px solid #dcc08a;color:#7a5a16}
 #gab#gab .hp-cab2 .hp-rumo.jul{background:#eaf4ec;border:1px solid #9cc9a6;color:#2f7340}
 @media (max-width:420px){#gab#gab .hp-cab2 .hp-rumo i{display:none}}
+/* 12/12/2026 (pedido do gestor) · chave Urgente ainda mais compacta */
+#gab#gab .hp-cab2 .hp-urgsw{gap:3px!important;padding:1px 5px 1px 2px!important;font:600 9.5px/1.2 Inter,system-ui,sans-serif!important;border-radius:999px!important}
+#gab#gab .hp-cab2 .hp-urgsw input{width:16px!important;height:9px!important}
+#gab#gab .hp-cab2 .hp-urgsw input::after{top:1px!important;left:1px!important;width:7px!important;height:7px!important}
+#gab#gab .hp-cab2 .hp-urgsw input:checked::after{left:8px!important}
