@@ -376,7 +376,12 @@ test('painel 0.82.8: Acompanhamento com sinalizações, notas e solicitações; 
     await pg.click('#gab .hp-cab2 [data-hp-detok]');
     await pg.waitForSelector('#gab .hp-cab2 .hp-obc', { timeout: 5000 });
     /* 0.88.31: a Etapa é o rodapé do painel do objeto (sem faixa de título); a faixinha do Acompanhamento, com os indicadores, expande */
-    assert.equal(await pg.$('#gab .hp-cab2 .hp-eth2'), null); assert.ok(await pg.$('#gab .hp-cab2 .hp-et-rod .hp-steps')); assert.ok(await pg.$('#gab .hp-cab2 .hp-et-abas .hp-tabs + .hp-sgf-pl[data-hp-ett="aco"]'));
+    assert.equal(await pg.$('#gab .hp-cab2 .hp-eth2'), null); assert.ok(await pg.$('#gab .hp-cab2 .hp-et-rod .hp-steps')); assert.ok(await pg.$('#gab .hp-acod > [data-hp-ett="aco"]'), '0.89.1: o Acompanhamento na faixa do pé'); assert.ok(await pg.$('#gab .hp-cab2 .hp-etf2 .hp-et-pess2'), '0.89.1: os responsáveis na faixa da Etapa'); assert.ok(await pg.$('#gab .hp-cab2 .hp-sint [data-hp-sab="sf"]'), '0.89.1: sínteses em abas');
+    await pg.click('#gab .hp-sint [data-hp-sab="sp"]'); await pg.waitForSelector('#gab .hp-sint [data-hp-sint-ed="sp"]', { timeout: 5000 });
+    await pg.focus('#gab [data-hp-sint-ed="sp"]'); await pg.keyboard.type('Apelação do INSS; contrarrazões juntadas.'); await pg.evaluate(() => document.activeElement.blur());
+    await pg.waitForFunction(() => window.MutaGabinete.V('triagem', 'Síntese Processual') === 'Apelação do INSS; contrarrazões juntadas.', null, { timeout: 5000 });
+    await pg.click('#gab .hp-sint [data-hp-sab="qs"]'); await pg.focus('#gab [data-hp-sint-ed="qs"]'); await pg.keyboard.type('Prescrição'); await pg.keyboard.press('Enter'); await pg.keyboard.type('Juros'); await pg.evaluate(() => document.activeElement.blur());
+    await pg.waitForFunction(() => /^1\. Prescrição\n2\. Juros$/.test(String(window.MutaGabinete.V('triagem', 'Alegações'))), null, { timeout: 5000 });
     await dock(pg, 'aco');
     await pg.click('#gab [data-hp-snnovo]'); /* 0.85.8: o criador abre pelo + do título */ await pg.selectOption('#gab #sn-tp', 'av'); await pg.fill('#gab #sn-tx', 'Parte idosa'); await pg.press('#gab #sn-tx', 'Enter');
     await pg.waitForSelector('#gab #hp-aco .hp-sg.av', { timeout: 5000 });
@@ -815,6 +820,7 @@ test('painel 0.86.7: faixas do pé — Conformidade | Gerador e Acompanhamento |
     assert.deepEqual(et.slice(0, 6), ['Objeto e limites', 'Admissibilidade', 'Mérito', 'Resultado', 'Sucumbência e consectários', 'Relatório']);
     assert.match(await pg.textContent('#gab .hp-dec-est .hp-dl'), /Roteiro · Apelação/);
     assert.equal(await pg.$('#gab .hp-dec-est [data-fk="producao.ED - Multa"]'), null, 'campo de outra espécie fica de fora');
+    if (await pg.$('#gab .hp-acod.ab')) await pg.click('#gab .hp-acod-t'); /* 0.89.1: a faixa do Acompanhamento aberta cobre o pé da página */
     await pg.waitForSelector('#gab .hp-body > .hp-gerx [data-hp-ger]', { timeout: 15000 });
     await pg.click('#gab .hp-body > .hp-gerx [data-hp-ger]');
     await pg.waitForFunction(() => /\S/.test((document.querySelector('#gab #hp-ger-slot #ger-app') || {}).textContent || ''), null, { timeout: 15000 });

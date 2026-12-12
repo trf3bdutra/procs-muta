@@ -2747,16 +2747,17 @@ var hpAt;function hpCabeca(){
       '</div>'+ /* 0.88.31: sem o verso (os complementares ficam na ficha do processo) · 0.88.18: o interruptor Urgente virou o quadrinho "!" dos cartões (urgK) */
 
       hpObjCompacto(partes)+
-      '</div>'+(G.hpDetEd?'<div class="hp-ob-det">'+hpFrenteDet()+(DT.qs||'')+(DT.pri||'')+'<button type="button" class="hp-ob-ok" data-hp-detok>concluir</button></div>':hpObjLeitura())+(S(ATR)?'<div class="hp-atr hp-atr-f">'+ATR+'</div>':'')+ /* 0.88.31: os cartões numa faixa acima da Etapa */
+      '</div>'+(G.hpDetEd?'<div class="hp-ob-det">'+hpFrenteDet()+(DT.qs||'')+(DT.pri||'')+'<button type="button" class="hp-ob-ok" data-hp-detok>concluir</button></div>':hpSint())+(S(ATR)?'<div class="hp-atr hp-atr-f">'+ATR+'</div>':'')+ /* 0.88.31: os cartões numa faixa acima da Etapa */
     /* 0.88.31 (pedido do gestor): o painel do objeto primeiro e, como o rodapé dele, a Etapa integrada (sem a faixa de título); embaixo,
        uma faixinha com os indicadores das sinalizações (intercorrências, pendências, avisos, anotações, solicitação) que expande o
        Acompanhamento. Clicar de novo recolhe. */
     (function(){var aco=G.hpEtAco===true;
       /* 0.88.33 (pedido do gestor): os responsáveis em cima da linha das etapas; embaixo, as abas Triagem e Julgamento ao lado da
          pílula do Acompanhamento (que abre o painel das sinalizações logo abaixo) */
-      return '<div class="hp-bx hp-et hp-et-rod"><div class="hp-et-pess hp-et-pess2 hp-et-pess-top" title="Etapa: '+esc(FASE[Math.min(E.n,FASE.length-1)].toLowerCase())+'">'+hpPess(E)+'</div><div class="hp-steps">'+et+'</div>'+
-        '<div class="hp-et-abas">'+hpAbas()+'<button type="button" class="hp-sgf-b hp-sgf-pl'+(aco?' on':'')+'" data-hp-ett="aco" aria-selected="'+aco+'" aria-expanded="'+aco+'" title="'+(aco?'Recolher':'Abrir')+' o acompanhamento: sinalizações e anotações" aria-label="Acompanhamento">'+hpSgfInd()+'<i class="hp-sgf-ch" aria-hidden="true">'+SV('<path d="m6 9 6 6 6-6"/>',12)+'</i></button>'+'</div>'+
-        (aco?'<div class="hp-sgf on"><div class="hp-et-acob">'+hpAcompRod()+'</div></div>':'')+hpAcPainel()+'</div>';})()+
+      /* 0.89.1 (pedido do gestor): a faixa "Etapa:" com o ícone num quadro e os responsáveis dentro dela; embaixo, só as abas Triagem e
+         Julgamento; o Acompanhamento desceu para a faixa do pé (hpAcoDock) */
+      return '<div class="hp-bx hp-et hp-et-rod"><div class="hp-etf2"><span class="hp-etf2-i" aria-hidden="true">'+SV('<path d="M3 12h4l3-7 4 14 3-7h4"/>',13)+'</span><b>Etapa:</b><span class="hp-etf2-s">'+esc(FASE[Math.min(E.n,FASE.length-1)].toLowerCase())+'</span><span class="hp-et-pess hp-et-pess2 hp-etf2-p" title="Etapa: '+esc(FASE[Math.min(E.n,FASE.length-1)].toLowerCase())+'">'+hpPess(E)+'</span></div><div class="hp-steps">'+et+'</div>'+
+        '<div class="hp-et-abas hp-et-abas2">'+hpAbas()+'</div>'+hpAcPainel()+'</div>';})()+
     /* 0.82.6: na triagem ainda não há minuta nem correção; a pílula é a do responsável pela triagem */
     '</div>'+
     /* 0.86.7 (pedido do gestor): o Acompanhamento saiu do cabeçalho; fica na faixa do pé (hpDock), com as Anotações */
@@ -2932,7 +2933,12 @@ function hpAutosPg(){var cl=fonteVal({fonte:['classe_judicial','Classe']}),ab=(p
 function hpRender(st0){G.hpVerso=false;if(G.hp==='caso'){G.hp='tri';G.hpAutos=true;setTimeout(hpIrAutos,0);}if(G.hpAutos)return hpAutosPg();if(!G.hp||!HP_ABAS.some(function(a){return a[0]===G.hp;}))G.hp='tri';var corpo=hpCorpo(G.hp);
   /* 0.88.9 (pedido do gestor): o destaque do prontuário segue o pronunciamento (vocabulario.json › cores): acórdão, monocrática
      terminativa, interlocutória ou despacho; sem destino, fica o padrão */
-  return '<div class="hp'+hpPrClasse()+'">'+hpCabeca()+st0+'<div class="gbody hp-body" data-hp-aba="'+G.hp+'">'+corpo+'</div>'+hpFicha()+'</div>';}
+  return '<div class="hp'+hpPrClasse()+'">'+hpCabeca()+st0+'<div class="gbody hp-body" data-hp-aba="'+G.hp+'">'+corpo+'</div>'+hpFicha()+hpAcoDock()+'</div>';}
+/* 0.89.1 (pedido do gestor) · o Acompanhamento numa faixa do pé, como a Conformidade: os números das sinalizações à direita; aberta,
+   as sinalizações e anotações (o mesmo hpAcompRod de antes, com as mesmas ações) */
+(function(){var set=function(){var a=document.querySelector('.layout>aside');if(a&&getComputedStyle(a).position==='fixed')document.documentElement.style.setProperty('--hero-aside-h',a.offsetHeight+'px');};
+  if(window.ResizeObserver){var ro=new ResizeObserver(set),tenta=function(){var a=document.querySelector('.layout>aside');if(a)ro.observe(a);else setTimeout(tenta,500);};tenta();}else window.addEventListener('resize',set);setTimeout(set,0);})();
+function hpAcoDock(){var ab=G.hpEtAco===true;return '<aside class="hp-acod'+(ab?' ab':'')+'"><button type="button" class="hp-acod-t" data-hp-ett="aco" aria-expanded="'+ab+'" aria-selected="'+ab+'" title="'+(ab?'Recolher':'Abrir')+' o acompanhamento: sinalizações e anotações"><span class="hp-acod-i" aria-hidden="true">'+SV('<path d="M5 21V4h11l-2 4 2 4H5"/>',13)+'</span><b>Acompanhamento:</b><span class="hp-acod-n">'+hpSgfInd()+'</span><i aria-hidden="true">'+(ab?'▾':'▴')+'</i></button>'+(ab?'<div class="hp-acod-b hp-et-acob">'+hpAcompRod()+'</div>':'')+'</aside>';}
 /* 0.86.7 (pedido do gestor) · faixa do pé do Prontuário no padrão da faixa da Conformidade (Produção): Acompanhamento
    (sinalizações) | Anotações (questões, sínteses e notas), cada uma expande o seu painel; abrir uma fecha a outra. */
 /* 12/12/2026 (pedido do gestor): a faixa do pé aberta sobe até encostar na base da faixa da Etapa (ou da Leitura dos autos, no verso);
@@ -2957,9 +2963,20 @@ function hpDockAb(){if(G.hpDock==null){try{G.hpDock=localStorage.getItem('hero-p
 function hpObjCompacto(partes){var a=S(assuntoCNJ()),ad=S(V('triagem','Assunto detalhado')),mono=destino()==='monocratica',dt=S(V(mono?'producao':'triagem',mono?'Mono - Título':'Detalhamento do caso'));
   var n=((hpSecao().match(/>([1-4])ª/)||[])[1]||''),tf=S((pjeDoProcesso()&&window.MutaPje.tarefa&&window.MutaPje.tarefa())||fonteVal({fonte:['tarefa_atual']})).replace(/^\[[^\]]+\]\s*/,'');
   var it=[ad,dt].filter(Boolean).join(' · ');
-  return '<div class="hp-obc"><p class="hp-obc-1">'+(n?'<i class="hp-sxq s'+n+'" title="'+n+'ª Seção">'+n+'</i>':'')+'<b>'+esc(a||ad||'Assunto não informado')+'</b>'+(tf?'<span> · '+esc(tf)+'</span>':'')+'</p>'+
-    (partes?'<p class="hp-obc-2">'+SV(IC.pt,12)+'<span>'+esc(partes)+'</span></p>':'')+
-    '<p class="hp-obc-3'+(it?'':' vz')+'">'+(it?'<em>'+esc(it)+'</em>':'<em>sem assunto detalhado nem detalhamento</em>')+'<button type="button" class="hp-obc-ed" data-hp-deted title="Editar o detalhamento e as sínteses" aria-label="Editar o detalhamento">✎</button></p></div>';}
+  /* 0.89.1 (pedido do gestor): a seção num quadrinho com "ª"; o detalhamento e as sínteses ficam nas abas logo abaixo (hpSint), editáveis no próprio texto */
+  return '<div class="hp-obc"><p class="hp-obc-1">'+(n?'<i class="hp-sxq s'+n+'" title="'+n+'ª Seção">'+n+'ª</i>':'')+'<b>'+esc(a||ad||'Assunto não informado')+'</b>'+(ad&&a&&ad!==a?'<span class="hp-obc-ad"> › '+esc(ad)+'</span>':'')+(tf?'<span> · '+esc(tf)+'</span>':'')+'</p>'+
+    (partes?'<p class="hp-obc-2">'+SV(IC.pt,12)+'<span>'+esc(partes)+'</span></p>':'')+'</div>';}
+/* 0.89.1 · sínteses em abas (Fática · Processual · Detalhamento · Questões), o texto editável no lugar, com a linha à esquerda;
+   grava no mesmo campo da ficha ao sair do texto (marcar + agendar), como os demais campos */
+function hpSintCampos(){var mono=destino()==='monocratica';return [['sf','Fática','triagem','Síntese Fática'],['sp','Processual','triagem','Síntese Processual'],['dt','Detalhamento',mono?'producao':'triagem',mono?'Mono - Título':'Detalhamento do caso'],['qs','Questões','triagem','Alegações']];}
+function hpSint(){var T=hpSintCampos(),k=G.hpSintK||'sf',c=T.filter(function(x){return x[0]===k;})[0]||T[0],v=S(V(c[2],c[3]));
+  if(c[0]==='qs')v=hpQsLinhas().map(function(q,i){return (i+1)+'. '+String(q).replace(/^\s*\d+[.)]\s*/,'');}).join('\n');
+  return '<div class="hp-sint"><div class="hp-sint-t" role="tablist">'+T.map(function(x){var cheio=x[0]==='qs'?hpQsLinhas().length:!!S(V(x[2],x[3]));return '<button type="button" role="tab" data-hp-sab="'+x[0]+'" aria-selected="'+(x[0]===c[0])+'" class="'+(x[0]===c[0]?'on':'')+(cheio?'':' vz')+'">'+x[1]+'</button>';}).join('<i aria-hidden="true">·</i>')+'<button type="button" class="hp-obc-ed hp-sint-ed" data-hp-deted title="Abrir todos os campos do detalhamento (assunto detalhado, questões, sínteses e complementares)" aria-label="Editar o detalhamento">✎</button></div>'+
+    '<p class="hp-sint-x'+(v?'':' vz')+'" contenteditable="true" spellcheck="true" data-hp-sint-ed="'+c[0]+'" data-ph="'+(c[0]==='qs'?'uma questão por linha':'registrar '+c[1].toLowerCase())+'" title="Clique para editar">'+esc(v).replace(/\n/g,'<br>')+'</p></div>';}
+function hpSintGrava(el){var T=hpSintCampos(),c=T.filter(function(x){return x[0]===el.dataset.hpSintEd;})[0];if(!c)return;var tx=S((el.innerText||'').replace(/\u00a0/g,' '));
+  if(c[0]==='qs'){var L=tx.split(/\n+/).map(function(q){return S(q.replace(/^\s*\d+[.)]\s*/,''));}).filter(Boolean);tx=L.map(function(q,i){return (i+1)+'. '+q;}).join('\n');}
+  if(tx===S(c[0]==='qs'?hpQsLinhas().map(function(q,i){return (i+1)+'. '+String(q).replace(/^\s*\d+[.)]\s*/,'');}).join('\n'):V(c[2],c[3])))return;
+  marcar(c[2]+'.'+c[3],tx);agendar(800);}
 function hpObjLeitura(){var Q=hpQsLinhas(),sf=S(V('triagem','Síntese Fática')),sp=S(V('triagem','Síntese Processual'));if(!Q.length&&!sf&&!sp)return '';
   var li=function(k,t){return '<li><small>'+k+'</small><span>'+esc(t)+'</span></li>';};
   return '<ul class="hp-obl">'+Q.map(function(q,i){return li((i+1)+'.',String(q).replace(/^\s*\d+[.)]\s*/,''));}).join('')+(sf?li('fática',sf):'')+(sp?li('processual',sp):'')+'</ul>';}
@@ -3179,6 +3196,7 @@ function questoesDe(sem) {
   return L.flatMap(questoesLista).join('\n');
 }
 
+caixa.addEventListener('focusout', function (e) { var t = e.target; if (t && t.matches && t.matches('[data-hp-sint-ed]')) hpSintGrava(t); });
 caixa.addEventListener('change', function (e) {
   var t = e.target;
   if (t.dataset && t.dataset.qsI != null) { hpQsGrava(); return; }
@@ -3235,6 +3253,7 @@ caixa.addEventListener('click', function (e) {
   if (b.dataset.hpEt != null) { hpMarcarEtapa(Number(b.dataset.hpEt)); return; }
   if (b.dataset.hpCar || b.dataset.hpCarI != null) { G.hpCarI = b.dataset.hpCarI != null ? Number(b.dataset.hpCarI) : Math.max(0, Math.min(2, (G.hpCarI || 0) + Number(b.dataset.hpCar))); render(); return; }
   if (b.dataset.hpCjReg) { var cr = b.dataset.hpCjReg.split('|'); marcar('triagem.Impedimento / Suspeição', cr[0]); if (!S(V('triagem', 'Observação do Impedimento'))) marcar('triagem.Observação do Impedimento', cr.slice(1).join('|')); agendar(400); render(); return; }
+  if (b.dataset.hpSab) { G.hpSintK = b.dataset.hpSab; render(); return; }
   if (b.dataset.hpSint) { G.hpSint = b.dataset.hpSint; render(); var ts = caixa.querySelector('.hp-fd-s textarea'); if (ts) ts.focus(); return; }
   if (b.hasAttribute('data-hp-ger')) { hpFixa('[data-hp-ger]', b, function () { G.hpGerAb = !G.hpGerAb; render(); }); return; }
   if (b.dataset.hpEtt) { var ek = b.dataset.hpEtt; hpFixa('[data-hp-ett="' + ek + '"]', b, function () { G.hpEtAco = ek === 'aco' ? !G.hpEtAco : false; render(); }); return; } /* 0.88.31: a faixinha abre e recolhe */

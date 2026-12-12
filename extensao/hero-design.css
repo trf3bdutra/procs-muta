@@ -4135,3 +4135,59 @@ html[data-tema=escuro] body #pv-nav-main#pv-nav-main#pv-nav-main{background:#102
 html[data-tema=escuro] body #pv-nav-main>.hc-gab{background:#16303f;border-color:#1e3747}
 html[data-tema=escuro] body #pv-nav-main>.hc-g>button[aria-selected=true] .nav-text b{color:#e6c27a!important}
 /* ===== fim do bloco 0.89.0 ===== */
+
+/* ===== 0.89.1 · prontuário (pedido do gestor): sínteses em abas, faixa "Etapa:" com os responsáveis, cartões compactos,
+   abas Triagem | Julgamento de ponta a ponta e o Acompanhamento na faixa do pé ===== */
+#gab .hp-sint{margin:6px 0 2px}
+#gab .hp-sint-t{display:flex;align-items:center;gap:6px;margin-bottom:3px}
+#gab .hp-sint-t button{border:0;background:none;padding:0;font:600 9px/1.4 SFMono-Regular,Consolas,"Liberation Mono",monospace;letter-spacing:.12em;text-transform:uppercase;color:#9aa3a0;cursor:pointer}
+#gab .hp-sint-t button.on{color:#162831}#gab .hp-sint-t button.vz:not(.on){opacity:.6}#gab .hp-sint-t i{font-style:normal;color:#c9c2b0;font-size:10px}
+#gab .hp-sint-x{margin:0;padding:2px 0 2px 10px;border-left:1px solid #d8cdb2;font:italic 13px/1.5 Georgia,serif;color:#3f4745;outline:0;cursor:text;min-height:1.5em;white-space:pre-wrap}
+#gab .hp-sint-x:focus{border-left-color:#a57829;background:#fffdf7}
+#gab .hp-sint-x.vz:empty::before{content:attr(data-ph);color:#a8a28f}
+#gab .hp-obc-ad{color:#55656d;font-weight:500}
+#gab .hp-sxq{min-width:17px;width:auto!important;padding:0 3px}
+/* cartões mais baixos */
+#gab .hp-atr.hp-atr-f{padding:5px 0 7px!important;gap:4px!important}
+#gab .hp-atr .hp-at{min-height:24px!important;padding-top:1px!important;padding-bottom:1px!important}
+/* faixa da Etapa */
+#gab .hp-etf2{display:flex;align-items:center;gap:8px;min-height:30px;background:#efe8d6;border-bottom:1px solid #e2d9c3;padding-right:8px;margin:0 0 4px}
+#gab .hp-etf2-i{width:30px;align-self:stretch;display:grid;place-items:center;border-right:1px solid #e2d9c3;background:#e9e0c9;color:#a57829}
+#gab .hp-etf2>b{font:600 9px SFMono-Regular,Consolas,"Liberation Mono",monospace;letter-spacing:.12em;text-transform:uppercase;color:#162831}
+#gab .hp-etf2-s{font-size:11.5px;color:#5e6563}
+#gab .hp-etf2-p{margin-left:auto;display:flex!important;gap:5px;padding:0!important;border:0!important;background:none!important}
+#gab .hp-etf2-p .hp-pess{display:flex;gap:5px}
+/* abas Triagem | Julgamento de ponta a ponta */
+#gab .hp-et-abas2{display:block!important}#gab .hp-et-abas2 .hp-tabs{display:grid!important;grid-template-columns:1fr 1fr!important;width:100%}
+#gab .hp-et-abas2 .hp-tab2{min-width:0;padding-top:4px!important;padding-bottom:4px!important}
+/* Acompanhamento: faixa do pé */
+#gab .hp-acod{position:sticky;bottom:0;z-index:4;margin-top:10px;background:#fff;border-top:1px solid #eee8db;box-shadow:0 -6px 18px -8px rgba(22,40,49,.25);border-radius:14px 14px 0 0;overflow:hidden}
+#gab .hp-acod-t{display:flex;align-items:center;gap:8px;width:100%;min-height:30px;border:0;padding:0 10px 0 0;cursor:pointer;background:#fff repeating-linear-gradient(135deg,rgba(120,95,40,.06) 0 1px,transparent 1px 6px);text-align:left}
+#gab .hp-acod-i{width:44px;align-self:stretch;display:grid;place-items:center;border-right:1px solid #eee8db;background:#f2ecdf;color:#a57829}
+#gab .hp-acod-t>b{font:600 9px SFMono-Regular,Consolas,"Liberation Mono",monospace;letter-spacing:.12em;text-transform:uppercase;color:#162831}
+#gab .hp-acod-n{margin-left:auto;display:flex;gap:4px}
+#gab .hp-acod-t>i{font-style:normal;color:#a57829;font-size:11px}
+#gab .hp-acod-b{max-height:55vh;overflow:auto;padding:8px 12px 12px;background:#fbfaf6;border-top:1px solid #eee8db}
+html[data-tema=escuro] #gab .hp-etf2{background:#16303f;border-color:#1e3747}html[data-tema=escuro] #gab .hp-etf2-i{background:#1e3747}
+html[data-tema=escuro] #gab .hp-acod,html[data-tema=escuro] #gab .hp-acod-t{background:#10222e}html[data-tema=escuro] #gab .hp-acod-b{background:#13283a}
+html[data-tema=escuro] #gab .hp-sint-x{color:#dfe5e8}html[data-tema=escuro] #gab .hp-sint-t button.on{color:#ebeff1}
+/* ===== fim do bloco 0.89.1 ===== */
+/* 0.89.1 · ajustes: faixa do Acompanhamento acima do rodapé fixo; responsáveis compactos na faixa da Etapa */
+#gab .hp-acod{bottom:var(--hero-aside-h,85px)}
+#gab .hp-etf2-s{white-space:nowrap}
+#gab .hp-etf2-p .hp-pp{display:flex!important;align-items:center;gap:4px;margin:0!important;background:#fff;border:1px solid #ddd3bd;border-radius:4px;padding:1px 6px 1px 2px!important;min-width:0;box-shadow:none!important}
+#gab .hp-etf2-p .hp-av{width:16px!important;height:16px!important;font-size:8.5px!important;border-radius:3px!important;flex:none}
+#gab .hp-etf2-p .gf{display:flex!important;align-items:center;gap:4px;margin:0!important;padding:0!important;min-width:0;border:0!important;background:none!important}
+#gab .hp-etf2-p .gl{font:600 8px SFMono-Regular,Consolas,"Liberation Mono",monospace!important;letter-spacing:.1em;text-transform:uppercase;margin:0!important;white-space:nowrap}
+#gab .hp-etf2-p input,#gab .hp-etf2-p select{border:0!important;background:none!important;padding:0!important;font:600 11.5px Figtree,"Segoe UI",system-ui,sans-serif!important;width:96px;min-width:0;height:auto!important;box-shadow:none!important}
+html body #gab .hp-acod{position:fixed!important;left:0;right:0;bottom:var(--hero-aside-h,85px);margin:0!important;z-index:6}
+html body #gab .hp:has(>.hp-acod){padding-bottom:40px}
+html body #gab .hp-etf2 .hp-etf2-p .hp-pp{display:flex!important;flex-direction:row!important;align-items:center!important;gap:4px!important;margin:0!important;background:#fff!important;border:1px solid #ddd3bd!important;border-radius:4px!important;padding:1px 6px 1px 2px!important;min-width:0!important;min-height:0!important;height:auto!important;box-shadow:none!important}
+html body #gab .hp-etf2 .hp-etf2-p .hp-pp .gf{display:flex!important;flex-direction:row!important;align-items:center!important;gap:4px!important;margin:0!important;padding:0!important}
+html body #gab .hp-etf2 .hp-etf2-p .hp-pp .gl{font:600 8px SFMono-Regular,Consolas,"Liberation Mono",monospace!important;letter-spacing:.1em!important;text-transform:uppercase!important;margin:0!important;padding:0!important}
+html body #gab .hp-etf2 .hp-etf2-p .hp-pp input{border:0!important;background:none!important;padding:0!important;font:600 11.5px Figtree,"Segoe UI",system-ui,sans-serif!important;width:92px!important;min-width:0!important;height:20px!important;box-shadow:none!important}
+html body #gab .hp-etf2 .hp-etf2-p .hp-av{width:16px!important;height:16px!important;min-width:16px!important;font-size:8.5px!important;border-radius:3px!important}
+html body #gab .hp-acod{top:auto!important;height:auto!important;min-height:0!important;max-height:none!important;width:auto!important;display:block!important;flex:none!important}
+/* 0.89.1 · sem o vão entre o cabeçalho e a primeira seção (o espaço era da faixa do pé antiga, que saiu na 0.88.29) */
+body.hero-redesign-v53 #panel-pront #gab>.hp:not(:has(.hp-dock)){padding-bottom:0}
+#gab .hp-sint-t .hp-sint-ed{margin-left:auto;font:12px/1 Figtree,"Segoe UI",sans-serif;letter-spacing:0;color:#a8a28f;opacity:.7}#gab .hp-sint-t .hp-sint-ed:hover{opacity:1;color:#a57829}
