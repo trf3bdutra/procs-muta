@@ -2649,11 +2649,49 @@ html[data-tema=escuro] #gab .hp-body>.hp-sec>h3{color:#e6c27a!important}
 #gab .hp-cab2 .hp-sxn.s1{background:#1b5878;color:#fff}#gab .hp-cab2 .hp-sxn.s2{background:#2e7d55;color:#fff}#gab .hp-cab2 .hp-sxn.s3{background:#a7433d;color:#fff}#gab .hp-cab2 .hp-sxn.s4{background:#85601d;color:#fff}
 #gab .hp-cab2 .hp-pt{font-size:10.5px!important;line-height:1.3;min-width:0}
 #gab .hp-cab2 .hp-pt span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
-#gab .hp-cab2 .hp-atr{gap:4px!important;margin-top:8px!important}
-#gab .hp-cab2 .hp-at{min-height:22px!important;padding:2px 7px 2px 5px!important;gap:4px!important;border-radius:3px!important}
-#gab .hp-cab2 .hp-at small{display:none!important}
-#gab .hp-cab2 .hp-at b{font:650 11px/1.1 Inter,system-ui,sans-serif!important;max-width:130px}
-#gab .hp-cab2 .hp-at .hp-at-i svg{width:11px;height:11px}
-#gab .hp-cab2 .hp-at.hp-res.r-ok{background:#eaf4ec;border-color:#9cc9a6}#gab .hp-cab2 .hp-at.hp-res.r-ok b,#gab .hp-cab2 .hp-at.hp-res.r-ok .hp-at-i{color:#2f7340}
-#gab .hp-cab2 .hp-at.hp-res.r-pa{background:#fbf3e0;border-color:#dcc08a}#gab .hp-cab2 .hp-at.hp-res.r-pa b,#gab .hp-cab2 .hp-at.hp-res.r-pa .hp-at-i{color:#9a6514}
-#gab .hp-cab2 .hp-at.hp-res.r-no{background:#fbecea;border-color:#e3a59c}#gab .hp-cab2 .hp-at.hp-res.r-no b,#gab .hp-cab2 .hp-at.hp-res.r-no .hp-at-i{color:#a8322a}
+/* 0.86.7 (pedido do gestor): volta o padrão dos quadros (rótulo em cima, pontas retas), só mais compacto e com o rótulo menor */
+#gab .hp-cab2 .hp-atr{gap:5px!important;margin-top:8px!important}
+#gab .hp-cab2 .hp-at{min-height:28px!important;padding:3px 8px 3px 5px!important;gap:5px!important}
+#gab .hp-cab2 .hp-at small{font-size:7px!important;letter-spacing:.1em!important}
+#gab .hp-cab2 .hp-at b{font-size:11px!important}
+#gab .hp-cab2 .hp-at .hp-at-i svg{width:12px;height:12px}
+/* 0.86.7 · número do processo um pouco maior; chave Urgente compacta */
+#gab .hp-cab2 .pc-cnj{font-size:14.5px!important}
+#gab .hp-cab2 .hp-urgsw{gap:4px;padding:2px 7px 2px 3px;font-size:10px}
+#gab .hp-cab2 .hp-urgsw input{width:20px;height:12px}
+#gab .hp-cab2 .hp-urgsw input::after{top:2px;left:2px;width:8px;height:8px}
+#gab .hp-cab2 .hp-urgsw input:checked::after{left:10px}
+#gab .hp-dec .hp-dtit2{width:100%;box-sizing:border-box;height:34px;padding:0 10px;border:1px solid #d8d3c6;border-radius:6px;background:#fff;font:400 12.5px Inter,system-ui,sans-serif}
+/* 0.86.7 · faixa do pé do Prontuário: Acompanhamento | Anotações (padrão da faixa da Conformidade) */
+body.hero-redesign-v53 #panel-pront .hp-dock{position:fixed;inset:auto 0 var(--hero-review-nav-height,58px) 0;z-index:44;background:var(--hero-pront-paper,#fff);border-top:1px solid var(--hero53-line,#d8d3c6);box-shadow:0 -3px 12px #0000000c}
+body.hero-redesign-v53 #panel-pront .hp{padding-bottom:52px}
+#gab .hp-dock-bar{display:flex;align-items:stretch;min-height:39px;padding:0 12px 0 4px}
+#gab .hp-dock-t{all:unset;cursor:pointer;display:inline-flex;align-items:center;gap:6px;padding:8px 10px;font:600 12px Inter,system-ui,sans-serif;color:var(--hp-tinta,#203b39);border-bottom:2px solid transparent;min-width:0}
+#gab .hp-dock-t+.hp-dock-t{border-left:1px solid var(--hp-linha,#d8d3c6)}
+#gab .hp-dock-t[aria-selected=true]{border-bottom-color:#a57829}
+#gab .hp-dock-t small{font:400 10px Inter,system-ui,sans-serif;color:var(--hp-rot,#5b666a);display:inline-flex;gap:3px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
+#gab .hp-dock-t small .hp-st{font-size:9.5px}
+#gab .hp-dock-t .conf-badge{font-style:normal}
+#gab .hp-dock-bar .hero-conf-chevron{align-self:center;transform:rotate(45deg);margin:4px 3px 0 auto}
+#gab .hp-dock[data-ab=aco] .hero-conf-chevron,#gab .hp-dock[data-ab=nt] .hero-conf-chevron{transform:rotate(225deg);margin-top:-4px}
+#gab .hp-dock-b{max-height:min(60dvh,calc(100dvh - var(--hero-review-nav-height,58px) - 130px));overflow:auto;overscroll-behavior:contain;padding:6px 11px 12px;border-top:1px solid var(--hp-linha,#d8d3c6)}
+#gab .hp-dock-b #hp-aco{margin:0;border:0;padding:0}
+#gab .hp-dock-nts{margin-top:10px}
+#gab .hp-dock-ntn{display:flex;gap:6px;margin-top:6px}
+#gab .hp-dock-ntn textarea{flex:1;min-width:0;resize:vertical;padding:6px 8px;border:1px solid #d8d3c6;border-radius:6px;font:400 12px Inter,system-ui,sans-serif}
+/* 0.86.7 · faixa da Produção: Conformidade | Gerador, cada um com o seu painel */
+body.hero-redesign-v53 #min-conf[data-modo=ger]>#panel-conf{display:none!important}
+body.hero-redesign-v53 #min-conf:not([data-modo=ger])>#hero-ger-dock{display:none!important}
+body.hero-redesign-v53 #min-conf[open][data-modo=ger]>#hero-ger-dock{display:block!important;max-height:min(64dvh,calc(100dvh - var(--hero-review-nav-height,58px) - 116px));overflow:auto;overscroll-behavior:contain;padding:8px 11px 12px}
+body.hero-redesign-v53 #min-conf>summary>span:first-child{padding-right:10px}
+body.hero-redesign-v53 #min-conf[open]:not([data-modo=ger])>summary>span:first-child{box-shadow:inset 0 -2px 0 #a57829}
+#min-conf .cf-gerb{all:unset;cursor:pointer;display:inline-flex;align-items:baseline;gap:6px;align-self:stretch;padding:0 10px;margin-left:auto;border-left:1px solid var(--hero53-line,#d8d3c6);font:600 12px Inter,system-ui,sans-serif;color:var(--hp-tinta,#203b39)}
+#min-conf .cf-gerb small{font:400 10px Inter,system-ui,sans-serif;color:var(--muted-fg,#5b666a)}
+#min-conf .cf-gerb[aria-pressed=true]{box-shadow:inset 0 -2px 0 #a57829}
+#min-conf .cf-gerb[hidden]{display:none}
+/* 0.86.7 · no painel do Acompanhamento da faixa, sem repetir o título (ficam os botões) */
+#gab .hp-dock #hp-aco>.hp-eth>span{font-size:0;gap:0}
+#gab .hp-dock #hp-aco>.hp-eth>span .hp-eti{display:none}
+#gab .hp-dock #hp-aco>.hp-eth>span>button{font-size:10px}
+#gab .hp-dock #hp-aco>.hp-eth .hp-aco-p>.hp-st{display:none}
+#gab .hp-dock #hp-aco>.hp-eth{min-height:0;margin:0 0 4px}

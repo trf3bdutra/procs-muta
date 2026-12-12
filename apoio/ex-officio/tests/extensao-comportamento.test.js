@@ -305,19 +305,23 @@ test('painel 0.82.5: etapas da triagem até o destino; depois, as do colegiado o
 });
 
 /* 0.82.7 · Acompanhamento como a aba do painel da Pauta: sinalizações no alto, encaminhamento, monitoramento, notas e solicitações */
+/* 0.86.7: faixa do pé do Prontuário (Acompanhamento | Anotações); abre a pedida, sem fechar se já aberta */
+async function dock(pg, k) { await pg.waitForSelector('#gab .hp-dock', { state: 'attached', timeout: 15000 }); if (await pg.$eval('#gab .hp-dock', (d, k) => d.dataset.ab !== k, k)) await pg.click('#gab [data-hp-dock="' + k + '"]'); await pg.waitForSelector('#gab .hp-dock[data-ab="' + k + '"] .hp-dock-b', { state: 'attached', timeout: 5000 }); }
 test('painel 0.82.8: Acompanhamento com sinalizações, notas e solicitações; Encaminhamento no alto da Triagem', { skip: pular, timeout: 90000 }, async () => {
   const P = await abrir({ processo: CNJ, origem: {}, triagem: { 'Tipo de Julgamento': 'Apelação', 'O que falta sanar': 'Juntar comprovante · Bruno · 10/12' }, producao: {}, pauta: {}, controles: {} }, { sigilo: '', liberado: true, porque: 'gestor' }, 'pauta');
   try {
     const { pg } = P;
     /* 0.84.3: o Acompanhamento fica no cartão do cabeçalho, depois das Anotações gerais; abre sozinho com sinalização em aberto */
     /* 0.85.6: o Acompanhamento é uma seção como a Etapa, sempre à vista */
-    await pg.waitForSelector('#gab .hp-card #hp-aco.hp-aco2 .hp-sg.pd', { timeout: 15000 });
-    assert.equal(await pg.$('#gab .hp-card details.hp-rod'), null);
+    /* 0.86.7: o Acompanhamento está na faixa do pé (Acompanhamento | Anotações) */
+    await dock(pg, 'aco');
+    await pg.waitForSelector('#gab .hp-dock #hp-aco.hp-aco2 .hp-sg.pd', { timeout: 15000 });
+    assert.equal(await pg.$('#gab .hp-card #hp-aco'), null);
     /* 0.82.14: Caso é a 1ª aba — caracterização, processo e origem, recursos e os precedentes com a consulta ao Compendium */
     await pg.click('#gab [data-hp="caso"]');
     await pg.waitForSelector('#gab .hp-body[data-hp-aba="caso"] .hp-autos [data-hp-ficha]', { timeout: 15000 });
     /* 0.85.3: ficha completa no cartão dos autos; os precedentes relacionados saíram da aba Caso (Gerador e Repertório) */
-    assert.deepEqual(await pg.$$eval('#gab .hp-body > .hp-sec > h3', L => L.map(x => x.childNodes[1].textContent.trim())), ['Autos · inteiro teor', 'Questões e sínteses', 'Processo e origem', 'Recursos e peças']);
+    assert.deepEqual(await pg.$$eval('#gab .hp-body > .hp-sec > h3', L => L.map(x => x.childNodes[1].textContent.trim())), ['Autos · inteiro teor', 'Processo e origem', 'Recursos e peças']);
     assert.equal(await pg.$('#gab #hp-prec'), null);
     await pg.click('#gab [data-hp-snnovo]'); /* 0.85.8: o criador abre pelo + do título */ await pg.selectOption('#gab #sn-tp', 'av'); await pg.fill('#gab #sn-tx', 'Parte idosa'); await pg.press('#gab #sn-tx', 'Enter');
     await pg.waitForSelector('#gab #hp-aco .hp-sg.av', { timeout: 5000 });
@@ -338,13 +342,13 @@ test('painel 0.82.8: Acompanhamento com sinalizações, notas e solicitações; 
     await pg.waitForFunction(() => /Sustentação[\s\S]*Preferência/i.test((document.querySelector('#gab .hp-cab2 .hp-mn-so') || {}).textContent || ''), null, { timeout: 5000 });
     /* 0.85.4: a anotação entra pelo seletor das sinalizações e aparece no Acompanhamento */
     await pg.selectOption('#gab #sn-tp', 'nt'); await pg.fill('#gab #sn-tx', 'Lembrar do laudo'); await pg.press('#gab #sn-tx', 'Enter');
-    await pg.waitForSelector('#gab #hp-aco .hp-sg.nt', { state: 'attached', timeout: 5000 });
-    assert.match(String(await pg.evaluate(() => window.MutaGabinete.V('origem', 'Observações'))), /Lembrar do laudo/);
+    await pg.waitForFunction(() => /Lembrar do laudo/.test(String(window.MutaGabinete.V('origem', 'Observações'))), null, { timeout: 5000 });
+    await dock(pg, 'nt'); await pg.waitForSelector('#gab .hp-dock .hp-sg.nt', { state: 'attached', timeout: 5000 });
     assert.equal(await pg.evaluate(() => window.MutaGabinete.V('pauta', 'Sustentação oral')), 'Preferência');
     /* 0.84.3: as sínteses ficam na faixa recolhível abaixo do detalhamento (que vai sem título, logo abaixo das partes) */
     /* 0.85.2: a síntese fática é um quadro abrível no cabeçalho; vazia, abre já para escrever */
     /* 0.86.0: a síntese fática se escreve na aba Caso */
-    await pg.click('#gab [data-hp="caso"]');
+    await dock(pg, 'nt');
     await pg.fill('#gab .hp-qs [data-fk="triagem.Síntese Fática"]', 'Fatos do caso'); await pg.dispatchEvent('#gab .hp-qs [data-fk="triagem.Síntese Fática"]', 'change');
     await pg.waitForFunction(() => window.MutaGabinete.V('triagem', 'Síntese Fática') === 'Fatos do caso', null, { timeout: 5000 });
     /* monitoramento só na página Monitoramento e na ficha; o Encaminhamento abre a Triagem, seguido do cartão dos autos */
@@ -519,12 +523,12 @@ test('painel 0.83.23: botões redondos nas Etapas (Minuta › Correção: revis�
     /* 0.85.3: questões, síntese fática e síntese processual num bloco com setas */
     /* 0.86.0: questões e sínteses na aba Caso, como campos */
     assert.equal(await pg.$('#gab .hp-car'), null);
-    await pg.click('#gab [data-hp="caso"]');
-    await pg.waitForSelector('#gab .hp-body .hp-qs .hp-qsl [data-qs-i]', { timeout: 5000 }); /* 0.86.1: questões enumeradas */
+    await dock(pg, 'nt'); /* 0.86.7: questões e sínteses nas Anotações da faixa do pé */
+    await pg.waitForSelector('#gab .hp-dock .hp-qs .hp-qsl [data-qs-i]', { timeout: 5000 }); /* 0.86.1: questões enumeradas */
     await pg.fill('#gab .hp-qsl [data-qs-i="0"]', 'Cabimento de lucros cessantes'); await pg.press('#gab .hp-qsl [data-qs-i="0"]', 'Enter');
     await pg.fill('#gab .hp-qsl [data-qs-i="1"]', 'Termo inicial'); await pg.dispatchEvent('#gab .hp-qsl [data-qs-i="1"]', 'change');
     await pg.waitForFunction(() => window.MutaGabinete.V('triagem', 'Alegações') === '1. Cabimento de lucros cessantes\n2. Termo inicial', null, { timeout: 5000 });
-    if (process.env.HERO_FOTO) await (await pg.$('#gab .hp-body')).screenshot({ path: path.join(process.env.HERO_FOTO, 'caso-qs.png') });
+    if (process.env.HERO_FOTO) await (await pg.$('#gab .hp-dock')).screenshot({ path: path.join(process.env.HERO_FOTO, 'dock-nt.png') });
     await foto('etp-notas.png');
     assert.deepEqual(P.erros, []);
   } finally { await P.fim(); }
@@ -535,11 +539,12 @@ test('painel 0.84.8: Decisão da monocrática (título, pronunciamento, hipótes
   const P = await abrir({ processo: CNJ, origem: {}, triagem: { 'Tipo de Julgamento': 'Apelação', 'Status da triagem': 'Triado', 'Destino - Confirmado em': '2026-12-10', 'Hipóteses Monocrática': 'III · recurso inadmissível, prejudicado ou sem impugnação específica' }, producao: { Destino: 'Monocrática', MINUTADO: '2026-12-11', SERVIDOR: 'Renato', CORRETOR: 'Vanilda' }, pauta: {}, controles: {} }, { sigilo: '', liberado: true }, 'pauta');
   try {
     const { pg } = P, foto = n => process.env.HERO_FOTO ? pg.$('#gab .hp').then(e => e && e.screenshot({ path: path.join(process.env.HERO_FOTO, n) })) : null;
-    assert.match(await pg.textContent('#gab .hp-h932b'), /932 · III/); /* 0.86.6: etiqueta compacta */
+    assert.match(await pg.textContent('#gab .hp-h932b'), /Art\. 932\s*III/);
     await pg.click('#gab [data-hp="pro"]');
     await pg.waitForSelector('#gab .hp-dec', { timeout: 15000 });
     assert.equal(await pg.$('#gab .hp-dec .hp-dtit'), null, '0.85.8: o título do caso foi para o cabeçalho');
-    assert.match(await pg.textContent('#gab .hp-cab2 .hp-dc-add'), /detalhamento da minuta/);
+    /* 0.86.7: vazio, nada no cabeçalho; o detalhamento da minuta se registra no Julgamento */
+    assert.equal(await pg.$('#gab .hp-cab2 .hp-dc-add'), null); assert.ok(await pg.$('#gab .hp-dec [data-fk="producao.Mono - Título"]'));
     /* 0.86.5: hipótese e resultado em botões, como na página Mono do Ex Officio */
     assert.match(await pg.$eval('#gab .hp-dhip .pm-ch.on', x => x.dataset.v), /^III/, 'hipótese marcada');
     assert.deepEqual(await pg.$$eval('#gab .hp-dres .pm-ch', L => L.map(x => x.dataset.v)), ['Provido', 'Parcialmente provido', 'Desprovido', 'Não conhecido']);
@@ -586,6 +591,31 @@ test('painel 0.86.5: pendências prévias e ato prévio no Encaminhamento; sele�
     await pg.waitForFunction(() => window.MutaGabinete.V('triagem', 'Seleção Prévia') === 'SELECIONADO PREVIAMENTE', null, { timeout: 5000 });
     await pg.waitForSelector('#gab .hp-sel [data-fk="pauta.Nova sessão de destino"]', { timeout: 5000 });
     if (process.env.HERO_FOTO) { await pg.waitForTimeout(300); await (await pg.$('#gab .hp-body > .hp-sec')).screenshot({ path: path.join(process.env.HERO_FOTO, 'tri-coleg.png') }); }
+    assert.deepEqual(P.erros, []);
+  } finally { await P.fim(); }
+});
+
+/* 0.86.7: Produção com a faixa Conformidade | Gerador (Gerador só para acórdão ou monocrática terminativa); Prontuário com Acompanhamento | Anotações */
+test('painel 0.86.7: faixas do pé — Conformidade | Gerador e Acompanhamento | Anotações', { skip: pular, timeout: 120000 }, async () => {
+  const P = await abrir({ processo: CNJ, origem: { 'Observações': '11/12/2026 10:00 · Bruno · Conferir o laudo' }, triagem: { 'Tipo de Julgamento': 'Apelação', 'Status da triagem': 'Triado', 'O que falta sanar': 'Juntar procuração · Bruno · 11/12/2026 09:00', 'Alegações': '1. Termo inicial' }, producao: { Destino: 'Sessão' }, pauta: {}, controles: {} }, { sigilo: '', liberado: true }, 'pauta');
+  try {
+    const { pg } = P;
+    await dock(pg, 'aco');
+    await pg.waitForSelector('#gab .hp-dock #hp-aco .hp-sg.pd', { timeout: 5000 });
+    assert.match(await pg.$eval('#gab .hp-dock #hp-aco .hp-sg.pd', e => e.title), /Criada por Bruno em 11\/12\/2026 09:00/);
+    if (process.env.HERO_FOTO) await pg.screenshot({ path: path.join(process.env.HERO_FOTO, 'dock-aco.png') });
+    await dock(pg, 'nt');
+    await pg.waitForSelector('#gab .hp-dock .hp-qs', { timeout: 5000 });
+    assert.ok(await pg.$('#gab .hp-dock .hp-sg.nt'));
+    if (process.env.HERO_FOTO) await pg.screenshot({ path: path.join(process.env.HERO_FOTO, 'dock-nt.png') });
+    await pg.click('#tab-min');
+    await pg.waitForSelector('#min-conf [data-dock-ger]', { state: 'visible', timeout: 15000 });
+    assert.equal(await pg.$eval('#cor-modos', e => e.hidden), true, 'a barra Revisão | Gerador saiu');
+    await pg.click('#min-conf [data-dock-ger]');
+    await pg.waitForFunction(() => { const w = document.getElementById('min-conf'); return w.open && w.dataset.modo === 'ger' && /\S/.test(document.getElementById('ger-app').textContent); }, null, { timeout: 15000 });
+    if (process.env.HERO_FOTO) await pg.screenshot({ path: path.join(process.env.HERO_FOTO, 'prod-ger.png') });
+    await pg.click('#min-conf>summary', { position: { x: 30, y: 15 } });
+    await pg.waitForFunction(() => { const w = document.getElementById('min-conf'); return w.open && w.dataset.modo === 'conf'; }, null, { timeout: 5000 });
     assert.deepEqual(P.erros, []);
   } finally { await P.fim(); }
 });

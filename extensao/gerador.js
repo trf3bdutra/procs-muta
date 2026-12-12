@@ -527,6 +527,8 @@
   }
   function folhaHtml(g,D){
     var pron=g.pronunciamento?g.pronunciamento():g.destino&&g.destino()==='monocratica'?'Decisão monocrática':g.destino&&g.destino()==='sessao'?'Acórdão (sessão)':'';
+    /* 0.86.7 (pedido do gestor): por ora, o Gerador só monta acórdão ou monocrática terminativa */
+    if(pron!=='Acórdão (sessão)'&&pron!=='Decisão monocrática'){FOLHA=[];return '<div class="hero-ger-sheet"><p class="gr-av">O Gerador monta, por ora, só acórdão ou decisão monocrática terminativa'+(pron?' (pronunciamento atual: '+esc(pron)+')':'')+'. Defina o destino em Triagem › Encaminhamento.</p></div>';}
     FOLHA=D.tipo?folhaPartes(pron,D):[];
     var cnj=g.cnj(),n=FOLHA.reduce(function(s,p){return s+conta(p.texto);},0);
     var sel='<label class="hero-ger-field"><span>Tipo de julgamento da prévia</span><select data-ger-tipo aria-label="Tipo de julgamento da prévia"><option value="">Da ficha / automático</option>'+TIPOS.map(function(t){return '<option value="'+esc(t)+'"'+(ST.tipo===t?' selected':'')+'>'+esc(t)+'</option>';}).join('')+'</select></label>';
