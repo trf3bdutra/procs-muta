@@ -3,7 +3,7 @@
  "versao": 1,
  "nome": "15/12/2026",
  "date": "2026-12-15",
- "atualizadoEm": "2026-12-12T11:48:35.162Z",
+ "atualizadoEm": "2026-12-12T11:48:43.784Z",
  "itens": [
   {
    "cnj": "5007018-67.2024.4.03.6000",
@@ -4455,7 +4455,7 @@
    "resultado": "",
    "dataMinuta": "2026-12-09",
    "dataCorrecao": "2026-12-11",
-   "dataLiberacao": "",
+   "dataLiberacao": "2026-12-12",
    "obs": "PIS/COFINS em IPVA- insumos",
    "ctl": {
     "resJulg": "Proposta: apelação da impetrante: creditamento de PIS/COFINS sobre combustíveis, manutenção, IPVA e licenciamento (essencialidade/relevância, Tema 779/STJ) ‖ Precedente próximo do Relator: ApelRemNec 5007942-83.2021.4.03.6000 (acórdão do Relator, TRF-3, Turma Regional de MS, 28/04/2026); ApelRemNec 5005209-08.2025.4.03.6000 (acórdão do Relator, TRF-3, Turma Regional de MS, 15/09/2026) (aderência parcial: o primeiro precedente aplica o Tema 779/STJ a insumos da fase agrícola; o segundo trata de revenda de combustíveis com incidência monofásica; o caso é de transportadora que pede créditos sobre IPVA e taxas de licenciamento)",
@@ -4471,8 +4471,8 @@
      ],
      "obsGeral": "Sentença denegou a segurança (ID 373729210); MPF sem manifestação de mérito."
     },
-    "editadoPor": "Bruno",
-    "editadoEm": "2026-12-11T23:50:12.337Z",
+    "editadoPor": "Bruno · painel CMT",
+    "editadoEm": "2026-12-12T11:48:43.784Z",
     "lote": {
      "id": "1512-2s",
      "item": 87,
