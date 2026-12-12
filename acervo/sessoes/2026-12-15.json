@@ -3,7 +3,7 @@
  "versao": 1,
  "nome": "15/12/2026",
  "date": "2026-12-15",
- "atualizadoEm": "2026-12-12T11:52:38.114Z",
+ "atualizadoEm": "2026-12-12T11:52:45.660Z",
  "itens": [
   {
    "cnj": "5007018-67.2024.4.03.6000",
@@ -6323,7 +6323,7 @@
    "resultado": "",
    "dataMinuta": "2026-12-04",
    "dataCorrecao": "2026-12-11",
-   "dataLiberacao": "",
+   "dataLiberacao": "2026-12-12",
    "obs": "",
    "ctl": {
     "resJulg": "Proposta: apelação da impetrante contra a denegação (artigos 6º e 7º da Lei 14.592/2023, oriundos da MP 1.159/2023); já foi retirado de pauta em 09/09/2025, antes da redistribuição (ID 369594887) (motivo da retirada de pauta de 09/09/2025 não consta dos autos; o MPF teve ciência da pauta da sessão de 04/09/2025 (ID 332273645) e não há petição posterior pendente) Paradigma: não há precedente direto do Relator; aplicar os temas indicados.",
@@ -6357,8 +6357,8 @@
      ],
      "obsGeral": "Sentença denegou a segurança (ID 314195829); apelação (ID 314195832); contrarrazões (ID 314195836); MPF sem manifestação de mérito."
     },
-    "editadoPor": "Bruno",
-    "editadoEm": "2026-12-11T23:55:45.549Z",
+    "editadoPor": "Bruno · painel CMT",
+    "editadoEm": "2026-12-12T11:52:45.660Z",
     "lote": {
      "id": "1512-2s",
      "item": 126,
