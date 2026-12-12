@@ -2695,3 +2695,20 @@ body.hero-redesign-v53 #min-conf[open]:not([data-modo=ger])>summary>span:first-c
 #gab .hp-dock #hp-aco>.hp-eth>span>button{font-size:10px}
 #gab .hp-dock #hp-aco>.hp-eth .hp-aco-p>.hp-st{display:none}
 #gab .hp-dock #hp-aco>.hp-eth{min-height:0;margin:0 0 4px}
+/* 0.86.8 (pedido do gestor) · faixas do pé (Conformidade | Gerador; Acompanhamento | Anotações): fundo numa variação do
+   fundo do rodapé (--cmt-beige), distinto do papel do painel; rótulos no estilo dos títulos da aba Revisão
+   (mono, caixa alta, espaçado; o aberto em ouro com filete) e os complementos em texto miúdo apagado */
+html body.hero-redesign-v53 #panel-min #min-conf.hero-conf-dock,html body.hero-redesign-v53 #panel-min #min-conf>summary,html body.hero-redesign-v53 #panel-min #min-conf>.mc-b,
+html body.hero-redesign-v53 #panel-pront .hp-dock,html body.hero-redesign-v53 #panel-pront .hp-dock-bar{background:color-mix(in srgb,var(--cmt-beige,#f3f1e8) 62%,var(--cmt-paper,#fff))!important}
+html body.hero-redesign-v53 #panel-min #min-conf.hero-conf-dock,html body.hero-redesign-v53 #panel-pront .hp-dock{border-top:1px solid var(--cmt-edge,#c8c3b6)!important;box-shadow:0 -4px 14px #0000000f!important}
+html body.hero-redesign-v53 #panel-min #min-conf[open]>summary,html body.hero-redesign-v53 #panel-pront .hp-dock:not([data-ab=""]) .hp-dock-bar{border-bottom:1px solid var(--cmt-line,#ded9cc)}
+html body.hero-redesign-v53 #panel-min #min-conf>summary>span:first-child,#min-conf .cf-gerb,#gab .hp-dock-t{font:650 9.5px/1.3 var(--mono,ui-monospace,SFMono-Regular,Consolas,monospace)!important;letter-spacing:.12em!important;text-transform:uppercase!important;color:var(--cmt-muted,#5d6b72)!important}
+html body.hero-redesign-v53 #panel-min #min-conf>summary>span:first-child small,#min-conf .cf-gerb small,#gab .hp-dock-t small{font:400 10px/1.3 Inter,system-ui,sans-serif!important;letter-spacing:0!important;text-transform:none!important;color:var(--cmt-muted,#5d6b72)!important}
+html body.hero-redesign-v53 #panel-min #min-conf[open]:not([data-modo=ger])>summary>span:first-child,#min-conf .cf-gerb[aria-pressed=true],#gab .hp-dock-t[aria-selected=true]{color:var(--cmt-gold,#a57829)!important}
+#gab .hp-dock-t::before,#min-conf .cf-gerb::before{content:'▸';font-size:9px;letter-spacing:0;margin-right:1px}
+#gab .hp-dock-t[aria-selected=true]::before,#min-conf .cf-gerb[aria-pressed=true]::before{content:'▾'}
+html body.hero-redesign-v53 #panel-min #min-conf>summary>span:first-child::before{content:'▸ ';letter-spacing:0}
+html body.hero-redesign-v53 #panel-min #min-conf[open]:not([data-modo=ger])>summary>span:first-child::before{content:'▾ '}
+#gab .hp-dock-t[aria-selected=true]{border-bottom-color:transparent;box-shadow:inset 0 -2px 0 var(--cmt-gold,#a57829)}
+#gab .hp-dock-t+.hp-dock-t,#min-conf .cf-gerb{border-left-color:var(--cmt-line,#ded9cc)!important}
+#gab .hp-dock-t .conf-badge{font:700 9px/1 Inter,system-ui,sans-serif!important;letter-spacing:0}
