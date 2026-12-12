@@ -3,7 +3,7 @@
  "versao": 1,
  "nome": "15/12/2026",
  "date": "2026-12-15",
- "atualizadoEm": "2026-12-12T01:53:59.911Z",
+ "atualizadoEm": "2026-12-12T03:10:42.182Z",
  "itens": [
   {
    "cnj": "5007018-67.2024.4.03.6000",
@@ -1627,7 +1627,8 @@
     "editadoPor": "Bruno",
     "intercor": "Retirado de pauta: Pedido de audiência de conciliação pendente. Processo conexo",
     "intercorTipo": "Retirado de pauta",
-    "editadoEm": "2026-12-11T22:50:03.950Z"
+    "editadoEm": "2026-12-12T03:10:42.182Z",
+    "sopref": "Presencial"
    }
   },
   {
