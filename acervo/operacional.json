@@ -6,7 +6,7 @@
   "arquivo": "acervo/fonte.json",
   "chave": "processo"
  },
- "atualizado_em": "2026-12-12T12:12:58.000Z",
+ "atualizado_em": "2026-12-12T12:13:46.000Z",
  "registros": [
   {
    "processo": "0000011-75.2025.4.03.6000",
@@ -217165,7 +217165,11 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-11T19:19:43.000Z"
+    "atualizado_em": "2026-12-11T19:19:43.000Z",
+    "Autos - Inteiro teor": "Peça essencial sem texto",
+    "Autos - Peças essenciais sem texto": "402353144 (Procuração); 402352977 (Procuração); 402352962 (Procuração)",
+    "Autos - Extraído em": "2026-12-12",
+    "Autos - Total": "72"
    },
    "triagem": {
     "Urgência": "",
@@ -254731,7 +254735,7 @@
      }
     ],
     "Autos - Inteiro teor": "Peça essencial sem texto",
-    "Autos - Peças essenciais sem texto": "405376411 (Procuração/Habilitação); 405376240 (Procuração/Habilitação); 405376291 (Outros Documentos); 405376292 (Outros Documentos); 405376293 (Outros Documentos); 405376294 (Outros Documentos); 405376295 (Outros Documentos); 405376296 (Outros Documentos); 405376297 (Outros Documentos); 405376298 (Outros Documentos); 405376299 (Outros Documentos); 405376300 (Outros Documentos); 405376301 (Outros Documentos); 405376302 (Outros Documentos); 405376303 (Outros Documentos); 405376304 (Outros Documentos); 405376305 (Outros Documentos); 405376306 (Outros Documentos); 405376307 (Outros Documentos); 405376308 (Outros Documentos); 405376309 (Outros Documentos); 405376310 (Outros Documentos); 405376311 (Outros Documentos); 405376330 (Outros Documentos); 405376331 (Outros Documentos)",
+    "Autos - Peças essenciais sem texto": "405376240 (Procuração/Habilitação); 405376291 (Outros Documentos); 405376292 (Outros Documentos); 405376293 (Outros Documentos); 405376294 (Outros Documentos); 405376295 (Outros Documentos); 405376296 (Outros Documentos); 405376297 (Outros Documentos); 405376298 (Outros Documentos); 405376299 (Outros Documentos); 405376300 (Outros Documentos); 405376301 (Outros Documentos); 405376302 (Outros Documentos); 405376303 (Outros Documentos); 405376304 (Outros Documentos); 405376305 (Outros Documentos); 405376306 (Outros Documentos); 405376307 (Outros Documentos); 405376308 (Outros Documentos); 405376309 (Outros Documentos); 405376310 (Outros Documentos); 405376311 (Outros Documentos); 405376330 (Outros Documentos); 405376331 (Outros Documentos)",
     "Autos - Extraído em": "2026-12-12",
     "Autos - Total": "208"
    },
@@ -301116,7 +301120,11 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-11T19:19:43.000Z"
+    "atualizado_em": "2026-12-11T19:19:43.000Z",
+    "Autos - Inteiro teor": "Peça essencial sem texto",
+    "Autos - Peças essenciais sem texto": "405882585 (Outros Documentos); 405882586 (Outros Documentos)",
+    "Autos - Extraído em": "2026-12-12",
+    "Autos - Total": "19"
    },
    "triagem": {
     "Urgência": "",
