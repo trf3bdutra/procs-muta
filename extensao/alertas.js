@@ -448,7 +448,8 @@
   function papel(q,gst){var n=window.MutaPerfil&&MutaPerfil.nivel?MutaPerfil.nivel():'';var nome={desenvolvedor:'Desenvolvedor',desembargador:'Desembargador',assessor:'Assessoria',servidor:'Equipe'}[n]||'';return [nome,gst?'gestão':''].filter(Boolean).join(' · ')||'Perfil';}
   function pCabecalho(q,on,gst,site){
     var h='<header class="hb-cab hb-cab-perfil">'+(on?'<i class="hb-av" aria-hidden="true">'+esc(ini2(q.usuario))+'</i>':'')+'<div class="hb-id"><b>'+esc(on?q.usuario:'HERO18810')+'</b><small>'+esc(on?papel(q,gst):'Sem conta conectada')+'</small></div><span class="hb-sp"></span><button type="button" class="hb-x" data-ap-x title="Fechar (Esc)" aria-label="Fechar">×</button></header>';
-    if(on)h+='<nav class="hb-acoes" aria-label="Conta"><a class="hb-b" href="'+esc(site)+'/" target="_blank" rel="noopener noreferrer" title="Abrir o Ex Officio numa aba nova">'+SVG('<path d="M14 4h6v6M20 4 10 14M19 14v5H5V5h5"/>',12)+'<span>Ex Officio</span></a><button type="button" class="hb-b" data-ap-sair title="Grava o que estiver pendente e sai da conta">'+SVG('<path d="M15 4h4v16h-4M10 17l-5-5 5-5M5 12h11"/>',12)+'<span>Sair</span></button></nav>';
+    /* 0.86.9 (pedido do gestor): Ex Officio e Sair ficam no cabeçalho, em ícones (gabinete.js › faixaUsuario) */
+    if(false&&on)h+='<nav class="hb-acoes" aria-label="Conta"><a class="hb-b" href="'+esc(site)+'/" target="_blank" rel="noopener noreferrer" title="Abrir o Ex Officio numa aba nova">'+SVG('<path d="M14 4h6v6M20 4 10 14M19 14v5H5V5h5"/>',12)+'<span>Ex Officio</span></a><button type="button" class="hb-b" data-ap-sair title="Grava o que estiver pendente e sai da conta">'+SVG('<path d="M15 4h4v16h-4M10 17l-5-5 5-5M5 12h11"/>',12)+'<span>Sair</span></button></nav>';
     return h;
   }
   function pAjustes() {
@@ -467,9 +468,8 @@
       sec('Painel ao lado do PJe',
         op('seguir', seguir, 'Seguir o processo aberto no PJe', 'Ao abrir outro processo no PJe, o painel passa para ele. Desligado, o painel fica no processo atual e o ponto ao lado do nome fica laranja.') +
         op('abaAuto', lsLer(AJ_LS.abaAuto, true), 'Abrir a parte certa do painel', 'Nos autos digitais, abre o Prontuário › Autos; na tarefa com o editor, abre a Produção.', { dep: true, req: seguir ? '' : 'Sem efeito enquanto “Seguir o processo aberto no PJe” estiver desligado.' }) +
-        '<div class="aj-op"><span class="aj-t" id="aj-tema-t">Tema</span><div class="aj-seg" role="radiogroup" aria-labelledby="aj-tema-t">' +
-          '<label><input type="radio" name="aj-tema" data-aj="tema" value="claro"' + (tm !== 'escuro' ? ' checked' : '') + '><span>Claro</span></label>' +
-          '<label><input type="radio" name="aj-tema" data-aj="tema" value="escuro"' + (tm === 'escuro' ? ' checked' : '') + '><span>Escuro</span></label></div></div>') +
+        /* 0.86.9 (pedido do gestor): o tema fica só no ícone do cabeçalho (sem duplicar aqui) */
+        '') +
       sec('Dentro da tela do PJe',
         op('telaPje', tela, 'Mostrar o HERO dentro do PJe', 'Desligado, o HERO só lê o PJe e mostra tudo aqui no painel. Ligado, acrescenta sinais aos cartões da lista de tarefas, e a tela do PJe pode ficar mais lenta.') +
         op('selos', c.selos !== false, 'Sinais nos cartões', 'Ícones de urgência, avisos, intercorrências, pendências e notas em cada processo da lista. O clique abre os detalhes.', { dep: true, off: !tela, req: tela ? '' : PRE }) +

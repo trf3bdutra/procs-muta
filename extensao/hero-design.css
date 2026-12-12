@@ -2712,3 +2712,11 @@ html body.hero-redesign-v53 #panel-min #min-conf[open]:not([data-modo=ger])>summ
 #gab .hp-dock-t[aria-selected=true]{border-bottom-color:transparent;box-shadow:inset 0 -2px 0 var(--cmt-gold,#a57829)}
 #gab .hp-dock-t+.hp-dock-t,#min-conf .cf-gerb{border-left-color:var(--cmt-line,#ded9cc)!important}
 #gab .hp-dock-t .conf-badge{font:700 9px/1 Inter,system-ui,sans-serif!important;letter-spacing:0}
+/* 0.86.9 (pedido do gestor) · dados da sinalização (situação, autor, data) à direita da etiqueta do tipo */
+#gab .hp-sg-hd{display:flex;align-items:center;gap:6px;min-width:0;flex-wrap:wrap}
+#gab .hp-sg-hd small{margin:0!important;font-size:9px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
+#gab #hp-aco .hp-sg-c>.hp-sg-hd+p,#gab #hp-aco .hp-sg-c>.hp-sg-hd+.hp-sg-ed,#gab .hp-dock .hp-sg-c>.hp-sg-hd+p{margin-top:3px}
+/* 0.86.9 · Ex Officio e Sair em ícones no cabeçalho, junto do usuário */
+html body.hero-redesign-v53 .hero-header-utilities .tu-exo,html body.hero-redesign-v53 .hero-header-utilities .tu-sair{display:inline-grid;place-items:center;width:28px;height:28px;padding:0;border:0;background:transparent;color:var(--cmt-muted,#5d6b72);cursor:pointer;text-decoration:none}
+html body.hero-redesign-v53 .hero-header-utilities .tu-exo:hover,html body.hero-redesign-v53 .hero-header-utilities .tu-sair:hover{color:var(--cmt-ink,#1c3344)}
+html body.hero-redesign-v53 .hero-header-utilities .tu-sair:hover{color:var(--cmt-red,#a7433d)}
