@@ -3,7 +3,7 @@
  "versao": 1,
  "nome": "15/12/2026",
  "date": "2026-12-15",
- "atualizadoEm": "2026-12-12T11:49:57.978Z",
+ "atualizadoEm": "2026-12-12T11:50:06.803Z",
  "itens": [
   {
    "cnj": "5007018-67.2024.4.03.6000",
@@ -5061,7 +5061,7 @@
    "resultado": "",
    "dataMinuta": "2026-12-04",
    "dataCorrecao": "2026-12-11",
-   "dataLiberacao": "",
+   "dataLiberacao": "2026-12-12",
    "obs": "",
    "ctl": {
     "resJulg": "Proposta: apelação do autor contra a improcedência (falta de notificação apta à indicação do real condutor; artigo 257, § 7º, do CTB). Polo passivo: DETRAN/MS e União. ‖ Precedente próximo do Relator: ApCiv 0000861-17.2011.4.03.6002 (acórdão do Relator, TRF-3, Turma Regional de MS, 09/06/2026) (aderência parcial: o precedente anula auto por falta de notificação do proprietário para defesa prévia, artigo 282, § 3º, do CTB; o caso trata da notificação apta à indicação do real condutor, artigo 257, § 7º)",
@@ -5070,8 +5070,8 @@
      "pendencias": [],
      "obsGeral": "Sentença improcedente, honorários de R$ 6.772,00 (ID 377927581); apelação (ID 377927883); contrarrazões (ID 377927887)."
     },
-    "editadoPor": "Bruno",
-    "editadoEm": "2026-12-11T23:52:07.441Z",
+    "editadoPor": "Bruno · painel CMT",
+    "editadoEm": "2026-12-12T11:50:06.803Z",
     "lote": {
      "id": "1512-2s",
      "item": 99,
