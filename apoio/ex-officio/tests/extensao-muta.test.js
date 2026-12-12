@@ -653,7 +653,7 @@ test('extensão 0.48: abas Diligências e Deliberações (Desembargador e gestor
   ['tab-dil', 'tab-del', 'tab-ctl'].forEach(id => assert.match(h, new RegExp('id="' + id + '"[^>]*hidden')));
   assert.match(h, /<div id="dil-app"/); assert.match(h, /<div id="del-app"/); assert.match(h, /<div id="ctl-app"/); assert.match(h, /<script src="gestao\.js"><\/script>/);
   /* 0.58: aba Pauta no fim; Controle segue como aba escondida, aberta pelo ícone da faixa do topo */
-  assert.match(p, /var NOMES=\['pront','min','ementario','par','ajuda','dil','del','ctl','pauta','modelos','urg','mon','gab'\]/); /* a aba Processo virou face do prontuário; 0.84: Gabinete */
+  assert.match(p, /var NOMES=\['pront','min','ementario','par','ajuda','dil','del','ctl','pauta','modelos','urg','mon','gab','autos'\]/); /* 12/12/2026: Autos ao lado do Prontuário */ /* a aba Processo virou face do prontuário; 0.84: Gabinete */
   assert.match(x, /ses\.api\('\/api\/pendencias'\)/); assert.match(x, /method: 'PUT', body: JSON\.stringify\(\{ id: id, _rev: t\._rev, stage: st \}\)/);
   assert.match(x, /ses\.api\('\/api\/painel\?cmt=1'\)/); assert.match(x, /acao: 'situacao'/); assert.match(x, /acao: 'responder'/); assert.match(x, /n\.tipo === 'sustentacao'/);
   assert.match(x, /ctl: q\.on && q\.gestor, pauta: q\.on/); assert.match(x, /function pode\(q\) \{ return q\.on && \(q\.gestor \|\| q\.des\); \}/);

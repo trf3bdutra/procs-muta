@@ -30,13 +30,14 @@ pessoa = lambda v: IDX.get(N(v), str(v or '').strip().title()) if str(v or '').s
 
 FONTE = {dg(r.get('processo')): r for r in ler('acervo/fonte.json')['registros']}
 
-def cxDe(v):   # complexidade do Caput: Ω (padrão) = 1, Α (intermediária) = 2, Σ (complexa) = 3; vazio conta como Ω
+def cxDe(v):   # complexidade do Caput: Ω (padrão) = 1, Α (intermediário) = 2, Σ (complexo) = 3, Ψ (excepcional, tempo variável) = 4; serial (Δ) conta pelo tipo; vazio conta como Ω
     t = N(v)
     if not t: return 1
     if re.search(r'OMEGA|PADRAO|BAIXA|Ω', t): return 1
     if re.search(r'ALFA|ALPHA|INTERMEDI|MEDIA|Α', t): return 2
+    if re.search(r'PSI|EXCEP|VARIAVEL|Ψ', t): return 4
     if re.search(r'SIGMA|COMPLEX|ALTA|Σ', t): return 3
-    try: n = round(float(str(v).replace(',', '.'))); return n if 1 <= n <= 3 else 1
+    try: n = round(float(str(v).replace(',', '.'))); return n if 1 <= n <= 4 else 1
     except ValueError: return 1
 
 def tipo(classe, aprec=''):

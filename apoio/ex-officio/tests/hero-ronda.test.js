@@ -172,7 +172,7 @@ test('Produção: Conformidade em Revisão e Gerador; Indicar dúvida e Encaminh
 test('Cabeçalho e rodapé da HERO; pauta de referência no Monitoramento', () => {
   const g = ler('extensao/gestao.js'), gb = ler('extensao/gabinete.js'), mon = ler('extensao/monitor.js'), r = ler('extensao/ronda.js');
   /* 0.87: rodapé por modo (Processo | Gabinete); Diligências no cabeçalho, junto do sino */
-  assert.match(g, /\['tab-pront','tab-min','tab-acervo','tab-gab','tab-cl','tab-mon'\]/, 'rodapé com os botões dos dois modos');
+  assert.match(g, /\['tab-pront','tab-autos','tab-min','tab-acervo','tab-gab','tab-cl','tab-mon'\]/, 'rodapé: Prontuário, Autos, Produção, Repertório, Calendário, Deliberações e Monitoramento');
   assert.match(g, /function modo\(m\)/); assert.match(gb, /if\(dilBtn&&on\)\{dilBtn\.classList\.add\('tu-dil'\);utils\.appendChild\(dilBtn\);\}/); assert.match(g, /pa\.hidden=!q\.on\|\|mon/, 'quem vê o Monitoramento não tem o botão Pauta');
   assert.match(g, /document\.querySelector\('#tu-main \.hero-header-utilities'\)/); assert.match(gb, /if\(comBtn&&on\)utils\.appendChild\(comBtn\)/);
   assert.match(mon, /https:\/\/www\.gabinete-cmt\.com\/#controle:' \+ esc\(ref\)/);

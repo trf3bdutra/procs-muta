@@ -168,8 +168,8 @@ function wireTabs(tabs,onSelect){
 }
 function selectTab(tabs,idx){var active=tabs[idx],target=active.getAttribute('aria-controls');tabs.forEach(function(t,i){var on=i===idx;t.setAttribute('aria-selected',on);t.tabIndex=on?0:-1;var p=$(t.getAttribute('aria-controls'));if(p)p.hidden=p.id!==target;});var p=$(target);if(p&&tabs.filter(function(t){return t.getAttribute('aria-controls')===target;}).length>1)p.setAttribute('aria-labelledby',active.id);}
 /* 0.11: Prontuário (com a triagem), Minuta (lote, comparar e conformidade), Ementário, Parágrafos-padrão e Diretrizes; a Ajuda abre pelo "?" */
-var mainTabs=[$('tab-pront'),$('tab-min'),$('tab-acervo'),$('tab-par'),$('tab-ajuda'),$('tab-dil'),$('tab-del'),$('tab-ctl'),$('tab-pauta'),$('tab-modelos'),$('tab-urg'),$('tab-mon'),$('tab-gab')];
-var NOMES=['pront','min','ementario','par','ajuda','dil','del','ctl','pauta','modelos','urg','mon','gab'];
+var mainTabs=[$('tab-pront'),$('tab-min'),$('tab-acervo'),$('tab-par'),$('tab-ajuda'),$('tab-dil'),$('tab-del'),$('tab-ctl'),$('tab-pauta'),$('tab-modelos'),$('tab-urg'),$('tab-mon'),$('tab-gab'),$('tab-autos')];
+var NOMES=['pront','min','ementario','par','ajuda','dil','del','ctl','pauta','modelos','urg','mon','gab','autos'];
 var ALIAS={processo:'pront',tri:'pront',lote:'min',cmp:'min',conf:'min',ger:'min',acervo:'ementario',diligencias:'dil',deliberacoes:'del',urgencias:'del',gabinete:'gab',controle:'ctl'};
 var comCompleta=false,dilCompleta=false;
 function abrirAba(i,escolha){
@@ -189,14 +189,15 @@ function abrirAba(i,escolha){
   if(NOMES[i]==='pauta'){var up=((window.Muta&&Muta.SITE)||'https://gabinete-cmt.com')+'/#controle';try{if(window.chrome&&chrome.tabs&&chrome.tabs.create){chrome.tabs.create({url:up});return;}}catch(e){}window.open(up,'_blank','noopener');return;}
   selectTab(mainTabs,i);var n=NOMES[i];
   /* 0.87: o modo (Processo | Gabinete) segue a aba aberta; Diligências e Notificações não mudam o modo */
-  if(window.MutaGestao&&MutaGestao.modo){if(n==='gab'||n==='mon')MutaGestao.modo('gab');else if(['pront','min','ementario','par','modelos'].includes(n))MutaGestao.modo('proc');}
+  if(window.MutaGestao&&MutaGestao.modo){if(n==='gab'||n==='mon')MutaGestao.modo('gab');else if(['pront','autos','min','ementario','par','modelos'].includes(n))MutaGestao.modo('proc');}
   var repTabs=$('hero-rep-header-tabs'),repOn=n==='ementario'||n==='par'||n==='modelos';
   if(repTabs){repTabs.hidden=!repOn;repTabs.querySelectorAll('[data-emd]').forEach(function(b){b.setAttribute('aria-selected',String(repOn&&b.dataset.emd===n));});if(repOn&&window.MutaFontes&&window.MutaFontes.pintarTabs)window.MutaFontes.pintarTabs();}
   document.body.classList.toggle('hero-gestao-ativa',['dil','del','urg','gab'].includes(n));
   /* 0.47: Parágrafos-padrão é sub-aba do Ementário: a barra mantém o Ementário marcado */
   if(n==='par'||n==='modelos'){var te=$('tab-acervo');if(te)te.setAttribute('aria-selected','true');}
   if((n==='gab'||n==='mon')&&window.MutaPainelGab)window.MutaPainelGab.abrir(n);
-  if(n==='pront'&&window.MutaGabinete){var g=window.MutaGabinete;g.render();}
+  /* 12/12/2026 (pedido do gestor): Autos (o antigo Caso da faixa do pé) é aba própria, ao lado do Prontuário, no mesmo painel */
+  if((n==='pront'||n==='autos')&&window.MutaGabinete){var g=window.MutaGabinete;if(g.autosPg)g.autosPg(n==='autos');g.render();}
   if(n==='ementario'&&window.MutaEmentario)window.MutaEmentario.abrir();
   if(n==='min'){if(window.MutaGerador&&window.MutaGerador.abrir)window.MutaGerador.abrir();if(window.MutaComparar)window.MutaComparar.abrir();if(window.MutaConformidade)window.MutaConformidade.abrir();}
   if(n==='modelos'&&window.MutaModelosHero)window.MutaModelosHero.abrir();
@@ -213,7 +214,7 @@ function abrirAba(i,escolha){
 }
 wireTabs(mainTabs,function(i){abrirAba(i,true);});
 document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('[data-emd]');if(!b)return;var i=NOMES.indexOf(b.dataset.emd);if(i>=0)abrirAba(i);});
-window.MutaAbas={comunicacao:function(){comCompleta=true;try{abrirAba(NOMES.indexOf('del'));}finally{comCompleta=false;}},diligencias:function(){dilCompleta=true;try{abrirAba(NOMES.indexOf('dil'));}finally{dilCompleta=false;}},sincronizarProntuario:function(grupo){var p=$('panel-pront');if(!p||p.hidden)return;var i=NOMES.indexOf('pront');if(i>=0)selectTab(mainTabs,i);},ir:function(nome){if(nome==='ger'&&document.body.classList.contains('hero-redesign-v53')){abrirAba(NOMES.indexOf('pront'));if(window.MutaGabinete){if(window.MutaGabinete.irGerador)window.MutaGabinete.irGerador();else window.MutaGabinete.ir('Produção');}return;}var alvo=ALIAS[nome]||nome,i=NOMES.indexOf(alvo);if(i<0)return;abrirAba(i);if((nome==='tri'||nome==='processo')&&window.MutaGabinete&&window.MutaGabinete.ir)window.MutaGabinete.ir(nome==='tri'?'Triagem':'Resumo');if((nome==='ger'||nome==='cmp'||nome==='conf')&&window.MutaGerador&&window.MutaGerador.modo)window.MutaGerador.modo(nome);}};
+window.MutaAbas={comunicacao:function(){comCompleta=true;try{abrirAba(NOMES.indexOf('del'));}finally{comCompleta=false;}},diligencias:function(){dilCompleta=true;try{abrirAba(NOMES.indexOf('dil'));}finally{dilCompleta=false;}},sincronizarProntuario:function(grupo){var p=$('panel-pront');if(!p||p.hidden)return;var i=NOMES.indexOf(window.MutaGabinete&&MutaGabinete.autosPg&&MutaGabinete.autosPg()?'autos':'pront');if(i>=0)selectTab(mainTabs,i);},ir:function(nome){if(nome==='ger'&&document.body.classList.contains('hero-redesign-v53')){abrirAba(NOMES.indexOf('pront'));if(window.MutaGabinete){if(window.MutaGabinete.irGerador)window.MutaGabinete.irGerador();else window.MutaGabinete.ir('Produção');}return;}var alvo=ALIAS[nome]||nome,i=NOMES.indexOf(alvo);if(i<0)return;abrirAba(i);if((nome==='tri'||nome==='processo')&&window.MutaGabinete&&window.MutaGabinete.ir)window.MutaGabinete.ir(nome==='tri'?'Triagem':'Resumo');if((nome==='ger'||nome==='cmp'||nome==='conf')&&window.MutaGerador&&window.MutaGerador.modo)window.MutaGerador.modo(nome);}};
 (function(){var v=$('aj-volta');if(v)v.addEventListener('click',function(){abrirAba(0);});})();
 document.addEventListener('DOMContentLoaded',function(){var h=location.hash.replace('#','');var i=NOMES.indexOf(ALIAS[h]||h);if(i>0)abrirAba(i);});
 var modeTabs=[$('mode-tri'),$('mode-pro')];

@@ -53,6 +53,59 @@
         "claro": "#ebf9f2",
         "noturno": "#90dfb4"
       }
+    },
+    "complexidade": {
+      "nota": "12/12/2026 (pedido do gestor) · níveis de complexidade da minuta, cada um com uma letra grega; os pontos ficam nas Regras de produtividade (apoio/regras/produtividade.json › pesos: serial = ed; os demais = voto × cx1…cx4).",
+      "serial": {
+        "letra": "Δ",
+        "rotulo": "Serial",
+        "n": "0.5",
+        "dica": "ED, agravo interno e lote: minuta em série, sobre modelo",
+        "cor": "#3e8fb0",
+        "texto": "#2c6f8a",
+        "claro": "#eaf3f7",
+        "noturno": "#8fc3d8"
+      },
+      "cx1": {
+        "letra": "Ω",
+        "rotulo": "Padrão",
+        "n": "1",
+        "dica": "voto e monocrática",
+        "cor": "#2f8a5e",
+        "texto": "#26734e",
+        "claro": "#eaf5ef",
+        "noturno": "#8fd0ae"
+      },
+      "cx2": {
+        "letra": "Α",
+        "rotulo": "Intermediário",
+        "n": "2",
+        "dica": "juízo de retratação e, em regra, META 2",
+        "cor": "#e3a21a",
+        "texto": "#94680c",
+        "claro": "#fcf4e3",
+        "noturno": "#f0c869"
+      },
+      "cx3": {
+        "letra": "Σ",
+        "rotulo": "Complexo",
+        "n": "3",
+        "dica": "META 7",
+        "cor": "#cf4b3b",
+        "texto": "#b23a2b",
+        "claro": "#fbecea",
+        "noturno": "#ec9a8f"
+      },
+      "cx4": {
+        "letra": "Ψ",
+        "rotulo": "Excepcional",
+        "n": "4",
+        "dica": "tempo variável, não definível de antemão",
+        "cor": "#7a4fa3",
+        "texto": "#6a3f94",
+        "claro": "#f2ecf8",
+        "noturno": "#c3a6e0"
+      }
     }
   },
   "campos": {
@@ -594,6 +647,61 @@
         "Juízo de retratação": "Decisão monocrática (art. 932)",
         "Acórdão (sessão)": "Acórdão",
         "Interlocutória": "Decisão interlocutória"
+      }
+    },
+    "complex": {
+      "rotulo": "Complexidade",
+      "ficha": "COMPLEXIDADE",
+      "secao": "triagem",
+      "prontuario": "",
+      "motor": "",
+      "nota": "12/12/2026 (pedido do gestor): cinco níveis, cada um com uma letra grega — serial (Δ), padrão (Ω), intermediário (Α), complexo (Σ) e excepcional (Ψ: tempo variável, não definível). Os pontos de cada nível ficam nas Regras de produtividade do Caput (apoio/regras/produtividade.json › pesos: ed = serial, voto × cx1/cx2/cx3/cx4). O nível fixado no processo prevalece sobre a regra.",
+      "opcoes": [
+        [
+          "Δ · Serial",
+          "serial"
+        ],
+        [
+          "Ω · Padrão",
+          "cx1"
+        ],
+        [
+          "Α · Intermediário",
+          "cx2"
+        ],
+        [
+          "Σ · Complexo",
+          "cx3"
+        ],
+        [
+          "Ψ · Excepcional",
+          "cx4"
+        ]
+      ],
+      "sinonimos": {
+        "0.5": "Δ · Serial",
+        "0,5": "Δ · Serial",
+        "½": "Δ · Serial",
+        "Serial": "Δ · Serial",
+        "Δ": "Δ · Serial",
+        "1": "Ω · Padrão",
+        "Ω": "Ω · Padrão",
+        "Padrão": "Ω · Padrão",
+        "Baixa": "Ω · Padrão",
+        "2": "Α · Intermediário",
+        "Α": "Α · Intermediário",
+        "A": "Α · Intermediário",
+        "Intermediário": "Α · Intermediário",
+        "Intermediária": "Α · Intermediário",
+        "Média": "Α · Intermediário",
+        "3": "Σ · Complexo",
+        "Σ": "Σ · Complexo",
+        "Complexo": "Σ · Complexo",
+        "Complexa": "Σ · Complexo",
+        "Alta": "Σ · Complexo",
+        "4": "Ψ · Excepcional",
+        "Ψ": "Ψ · Excepcional",
+        "Excepcional": "Ψ · Excepcional"
       }
     }
   }

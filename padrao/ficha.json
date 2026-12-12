@@ -1525,11 +1525,18 @@
       {
        "rotulo": "Complexidade",
        "chave": "COMPLEXIDADE",
-       "tipo": "texto",
+       "tipo": "lista",
        "secao": "triagem",
-       "calculado": true,
-       "regra": "lê COMPLEXIDADE ou Dificuldade; 1/2/3 → Ω/Α/Σ",
-       "apelido": "complexidade"
+       "regra": "Nível de complexidade da minuta (Regras de produtividade do Caput): Δ serial · Ω padrão · Α intermediário · Σ complexo · Ψ excepcional (tempo variável); o fixado no processo prevalece sobre a regra.",
+       "apelido": "complexidade",
+       "opcoes": [
+        "Δ · Serial",
+        "Ω · Padrão",
+        "Α · Intermediário",
+        "Σ · Complexo",
+        "Ψ · Excepcional"
+       ],
+       "vocabulario": "complex"
       },
       {
        "rotulo": "Assunto detalhado · histórico",

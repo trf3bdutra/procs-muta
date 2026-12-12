@@ -18,7 +18,8 @@
   "complementar": 0.5,
   "cx1": 1,
   "cx2": 2,
-  "cx3": 3
+  "cx3": 3,
+  "cx4": 4
  },
  "metaPadrao": {
   "voto": 3,
@@ -34,12 +35,13 @@
  },
  "atualizadoEm": "2026-11-21T11:45:00.000Z",
  "niveis": {
-  "_nota": "Pontos: despacho = pesos.despacho; serial = pesos.ed; padrão/intermediária/complexa = pesos.voto × cx1/cx2/cx3. O nível fixado no processo prevalece.",
+  "_nota": "Pontos: despacho = pesos.despacho; Δ serial = pesos.ed; Ω padrão, Α intermediário, Σ complexo e Ψ excepcional = pesos.voto × cx1/cx2/cx3/cx4 (12/12/2026, pedido do gestor: cada nível com uma letra grega; Ψ é o de tempo variável, só por fixação no processo). O nível fixado no processo prevalece.",
   "despacho": 0.25,
   "serial": 0.5,
   "padrao": 1,
   "intermediaria": 2,
   "complexa": 3,
+  "excepcional": 4,
   "regras": [
    "ED e Agravo Interno: serial",
    "processo em lote: serial",

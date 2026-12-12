@@ -4,7 +4,7 @@
    Meta do período = meta diária em pontos × dias úteis de expediente do servidor no período (sem ausências).
    Dia útil: dia da semana de expediente fora dos dias sem expediente do calendário (acervo/sessoes/calendario.json). */
 const PADRAO = { painel: { liberacao: 5, minutasDia: 3, pertoMeta: 75, redistribuir: true },
-  pesos: { voto: 1, ed: 0.5, mono: 1, despacho: 0.25, diligencia: 0.25, pendencia: 0.25, revisao: 0.25, complementar: 0.5, cx1: 1, cx2: 2, cx3: 3 },
+  pesos: { voto: 1, ed: 0.5, mono: 1, despacho: 0.25, diligencia: 0.25, pendencia: 0.25, revisao: 0.25, complementar: 0.5, cx1: 1, cx2: 2, cx3: 3, cx4: 4 },
   metaPadrao: { voto: 3, mono: 0 }, metas: { VICTOR: { voto: 4 }, ESTELA: { voto: 4 } } };
 const norm = s => String(s || '').normalize('NFD').replace(/[̀-ͯ]/g, '').trim().toUpperCase().replace(/\s+/g, ' ');
 const r2 = n => Math.round((Number(n) || 0) * 100) / 100;
@@ -21,16 +21,16 @@ function regras(j) {
   const metas = {}; Object.entries(j.metas || (j.pesos ? {} : PADRAO.metas)).forEach(([k, v]) => { metas[norm(k)] = v || {}; });
   return { pesos, painel, metaPadrao, metas };
 }
-/* nível do processo na pauta: fixado (ctl.complexidade) > ED/AgInt e lote (serial) > META 7 (complexa) > JR e META 2 (intermediária) > padrão */
+/* nível do processo na pauta (12/12/2026, pedido do gestor: cinco níveis, cada um com uma letra grega — Δ serial, Ω padrão, Α intermediário, Σ complexo, Ψ excepcional, de tempo variável; padrao/vocabulario.json › campos.complex): fixado (ctl.complexidade ou triagem.COMPLEXIDADE) > ED/AgInt e lote (serial) > META 7 (complexo) > JR e META 2 (intermediário) > padrão */
 function nivelDe(it) { const c = it.ctl || {}, fx = c.complexidade || it.complexidade || c.cx;
-  if (fx && /serial|model/i.test(String(fx))) return 'serial'; if (fx != null && String(fx).trim()) return 'cx' + cxDe(fx);
+  if (fx && /serial|model|delta|Δ|^\s*(0[.,]5|½)\s*$/i.test(String(fx))) return 'serial'; if (fx != null && String(fx).trim()) return 'cx' + cxDe(fx);
   const t = tipoDe(it); if (t === 'ed' || t === 'agint') return 'serial';
   const ms = String(c.meta || it.meta || '').toUpperCase(); if (/(^|\W)M?\s*7/.test(ms)) return 'cx3';
   if (/^JR$|retrata/i.test(String(it.julgamento || '')) || /(^|\W)M?\s*2/.test(ms)) return 'cx2';
   if (c.lote) return 'serial'; return 'cx1'; }
 function cxDe(v) { const t = String(v == null ? '' : v).normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase(); if (!t.trim()) return 1;
-  if (/omega|padrao|baixa|ω/.test(t)) return 1; if (/alfa|alpha|intermedi|media|α/.test(t)) return 2; if (/sigma|complex|alta|σ/.test(t)) return 3;
-  const n = Math.round(Number(t.replace(',', '.'))); return n >= 1 && n <= 3 ? n : 1; }
+  if (/omega|padrao|baixa|ω/.test(t)) return 1; if (/alfa|alpha|intermedi|media|α/.test(t)) return 2; if (/psi|excep|variavel|ψ/.test(t)) return 4; if (/sigma|complex|alta|σ/.test(t)) return 3;
+  const n = Math.round(Number(t.replace(',', '.'))); return n >= 1 && n <= 4 ? n : 1; }
 function tipoDe(it) { const t = [it.julgamento, it.classe, (it.ctl || {}).apreciacao].map(x => String(x || '')).join(' | ');
   if (/(^|\W)ED(\W|$)|embargos?\s+de\s+declara/i.test(t)) return 'ed'; if (/AgInt|agravo\s+interno|agravo\s+regimental|AgRg/i.test(t)) return 'agint'; return 'voto'; }
 

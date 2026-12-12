@@ -44,8 +44,9 @@
     /* os botões do outro modo saem do rodapé (estilo na linha: o rodapé tem regras de exibição fortes) */
     /* 0.88.25 (pedido do gestor): sem modo Gabinete no rodapé — Prontuário · Produção · Repertório · Gabinete, e as subabas do Gabinete
        (Calendário, Chegadas, Deliberações e as do Monitoramento) numa faixa como a do Repertório (painel-gabinete.js › modos) */
-    ['tab-cl','tab-mon'].forEach(function(id){var b=$(id);if(b)b.style.setProperty('display','none','important');});
-    ['tab-pront','tab-min','tab-acervo','tab-gab'].forEach(function(id){var b=$(id);if(b)b.style.removeProperty('display');});
+    /* 12/12/2026 (pedido do gestor): no rodapé, no lugar de Gabinete, três botões — Calendário (#tab-gab), Deliberações (#tab-cl) e
+       Monitoramento (#tab-mon: Chegadas, Sensíveis, Metas, Sobrestados, Monocráticas, Votos e acórdãos) */
+    ['tab-pront','tab-autos','tab-min','tab-acervo','tab-gab','tab-cl','tab-mon'].forEach(function(id){var b=$(id);if(b)b.style.removeProperty('display');});
     var sw=$('hero-modo');if(sw)sw.querySelectorAll('[data-hero-modo]').forEach(function(b){b.setAttribute('aria-pressed',String(b.dataset.heroModo===m));});
     return m;
   }
@@ -62,7 +63,7 @@
     faixa.setAttribute('role','tablist');faixa.setAttribute('aria-label','Ferramentas processuais');
     if(faixa.parentNode!==aside)aside.appendChild(faixa);
     var mon=!!(window.MutaPerfil&&MutaPerfil.monitor&&MutaPerfil.monitor()),gab=temGab(q);
-    ['tab-pront','tab-min','tab-acervo','tab-gab','tab-cl','tab-mon'].forEach(function(id){var b=$(id);if(b&&(b.parentNode!==faixa||faixa.lastElementChild!==b))faixa.appendChild(b);});
+    ['tab-pront','tab-autos','tab-min','tab-acervo','tab-gab','tab-cl','tab-mon'].forEach(function(id){var b=$(id);if(b&&(b.parentNode!==faixa||faixa.lastElementChild!==b))faixa.appendChild(b);});
     var divisor=faixa.querySelector('.pv-nav-divider');if(divisor)divisor.remove();
     if(slot.parentNode!==topo)topo.appendChild(slot);
     /* a chave Processo | Gabinete (no rodapé), no lugar dos botões Gabinete e Monitoramento do cabeçalho */
@@ -77,9 +78,11 @@
     var pa=$('tab-pauta'),lb=pa&&pa.querySelector('.nav-text b');if(pa)pa.hidden=!q.on||mon;if(lb)lb.textContent='Controle de pauta';
     if(mon){var cb=window.MutaMonitor&&MutaMonitor.cabecalho&&MutaMonitor.cabecalho();if(cb&&cb.parentNode)cb.parentNode.removeChild(cb);}
     /* botões do modo Gabinete, no rodapé */
-    var gb=$('tab-gab');if(gb){gb.title='Gabinete: calendário, chegadas, deliberações e monitoramento';gb.setAttribute('aria-label','Gabinete');gb.hidden=!gab;}
-    var cl=$('tab-cl');if(cl){cl.title='Chegadas e liberações';cl.setAttribute('aria-label','Chegadas e liberações');cl.hidden=!gab;}
-    var tm=$('tab-mon');if(tm){tm.classList.remove('tu-oculto');tm.hidden=!(q.on&&mon)||!!window.MUTA_WEB;tm.title='Monitoramento';tm.setAttribute('aria-label','Monitoramento');}
+    var pdP=window.MutaPainelGab&&MutaPainelGab.pode?!!MutaPainelGab.pode(q):!!(q.gestor||q.des);
+    var rot=function(b,t,sm){var x=b&&b.querySelector('.nav-text b');if(x&&x.firstChild&&x.firstChild.nodeType===3)x.firstChild.nodeValue=t+' ';else if(x&&!x.firstChild)x.textContent=t;var y=b&&b.querySelector('.nav-text small');if(y&&sm!=null)y.textContent=sm;};
+    var gb=$('tab-gab');if(gb){gb.title='Calendário do gabinete: marcos, próximas sessões e produção';gb.setAttribute('aria-label','Calendário');rot(gb,'Calendário');gb.hidden=!(gab&&pdP);}
+    var cl=$('tab-cl');if(cl){cl.title='Deliberações: dúvidas, pedidos e votos da pauta e decisões a assinar';cl.setAttribute('aria-label','Deliberações');rot(cl,'Deliberações');cl.hidden=!(gab&&pdP);}
+    var tm=$('tab-mon');if(tm){tm.classList.remove('tu-oculto');tm.hidden=!(q.on&&mon)||!!window.MUTA_WEB;tm.title='Monitoramento: chegadas, sensíveis, metas, sobrestados, monocráticas, votos e acórdãos';rot(tm,'Monitoramento');tm.setAttribute('aria-label','Monitoramento');}
     var dil=$('tab-dil');if(dil){dil.title='Diligências';dil.setAttribute('aria-label','Diligências');}
     var com=$('tab-del'),ut=document.querySelector('#tu-main .hero-header-utilities');
     if(com){com.title='Notificações';com.setAttribute('aria-label','Notificações');com.classList.add('tu-com');if(ut&&q.on){if(com.parentNode!==ut)ut.insertBefore(com,ut.firstChild&&ut.firstChild.classList&&ut.firstChild.classList.contains('hero-cmt-shortcut')?ut.firstChild.nextSibling:ut.firstChild);}else if(com.parentNode!==slot)slot.appendChild(com);}

@@ -43,7 +43,8 @@
   /* 0.87 (pedido do gestor): no modo Gabinete, três botões no rodapé — Calendário (#tab-gab), Chegadas e liberações (#tab-cl:
      Chegadas, do Monitoramento, e Deliberações, do Gabinete) e Monitoramento (#tab-mon: Sensíveis · Metas · Sobrestados · Monocráticas ·
      Votos e acórdãos). A linha das subabas mostra só as do grupo aberto; o botão do rodapé marcado é o do grupo. */
-  function grupo() { if (aberto('panel-mon')) return vista() === 'chegadas' ? 'cl' : 'mon'; if (aberto('panel-gab')) return G.dec ? 'cl' : 'cal'; return ''; }
+  /* 12/12/2026 (pedido do gestor): três botões no rodapé — Calendário, Deliberações e Monitoramento (as Chegadas vão ao Monitoramento) */
+  function grupo() { if (aberto('panel-mon')) return 'mon'; if (aberto('panel-gab')) return G.dec ? 'cl' : 'cal'; return ''; }
   function modos() {
     var q = quem(), v = vista(), c = chegadas(), nd = decN(), gr = grupo();
     var CL = [], MO = [];
@@ -52,7 +53,7 @@
     if (mon()) MO = MV.slice(1);
     var QV = { gab: 'o Calendário', del: 'as Deliberações', chegadas: 'as Chegadas', sens: 'os Casos sensíveis', metas: 'as Metas', sobr: 'os Sobrestados', mono: 'as Monocráticas', pautas: 'os Votos e acórdãos' };
     /* 0.88.25 (pedido do gestor): uma faixa só com todas as subabas do Gabinete, como a do Repertório */
-    var B = gr ? (pode(q) ? [['gab', 'Calendário', 'Calendário do gabinete, marcos e equipe']] : []).concat(CL, MO) : [];
+    var B = gr === 'mon' ? CL.filter(function (b) { return b[0] === 'chegadas'; }).concat(MO) : gr === 'cl' ? CL.filter(function (b) { return b[0] === 'del'; }) : [];
     var html = '';
     if (B.length) {
       var emMon = aberto('panel-mon'), qOn = emMon ? !!(window.MutaMonitor && MutaMonitor.quemAberto && MutaMonitor.quemAberto()) : !!G.quem;
@@ -61,16 +62,18 @@
     }
     ['gb-modos', 'gb-modos-m'].forEach(function (id) { var n = $(id); if (n && n.innerHTML !== html) n.innerHTML = html; });
     /* o botão do rodapé marcado é o do grupo */
-    if (gr) { var T = { cal: 'tab-gab', cl: 'tab-gab', mon: 'tab-gab' }; ['tab-gab', 'tab-cl', 'tab-mon'].forEach(function (id) { var t = $(id); if (t) { t.setAttribute('aria-selected', String(T[gr] === id)); t.tabIndex = T[gr] === id ? 0 : -1; } });
+    if (gr) { var T = { cal: 'tab-gab', cl: 'tab-cl', mon: 'tab-mon' }; ['tab-gab', 'tab-cl', 'tab-mon'].forEach(function (id) { var t = $(id); if (t) { t.setAttribute('aria-selected', String(T[gr] === id)); t.tabIndex = T[gr] === id ? 0 : -1; } });
       try { localStorage.setItem('hero-modo-gab-ult', gr); } catch (e) {}
       if (gr === 'cl') G.clUlt = v; if (gr === 'mon') G.monUlt = v; }
-    else { var tc = $('tab-cl'); if (tc) tc.setAttribute('aria-selected', 'false'); }
+    else { ['tab-gab', 'tab-cl', 'tab-mon'].forEach(function (id) { var t = $(id); if (t) t.setAttribute('aria-selected', 'false'); }); }
     badge();
   }
   /* número no botão Gabinete do cabeçalho: as chegadas (vermelho com urgência), para quem vê o Monitoramento */
   function badge() {
     /* 0.88.25: o número das chegadas volta ao botão Gabinete (Chegadas e liberações saiu do rodapé) */
     var b = $('gab-badge'); if (!b) return;
+    /* 12/12/2026: as chegadas são do Monitoramento; o número vai ao botão dele */
+    var tmb = $('tab-mon') && $('tab-mon').querySelector('.nav-text b'); if (tmb && !tmb.contains(b)) tmb.appendChild(b);
     var c = chegadas(), n = c.urg || c.n;
     b.hidden = !n; b.textContent = n ? String(n) : ''; b.classList.toggle('tu-urg', !!c.urg);
     b.title = n ? (c.urg ? c.urg + ' chegada(s) com urgência' : c.n + ' chegada(s) hoje') : '';
@@ -90,7 +93,7 @@
     modos();
   }
   /* 0.87: Chegadas e liberações abre a última subaba do grupo (ou Chegadas, ou Deliberações para quem não vê o Monitoramento) */
-  function irCl() { var q = quem(), u = G.clUlt; if (u === 'del' && pode(q)) return ir('del'); if (mon()) return ir('chegadas'); if (pode(q)) return ir('del'); }
+  function irCl() { if (pode(quem())) return ir('del'); if (mon()) return ir('chegadas'); }
   (function () { var t = $('tab-cl'); if (t) t.addEventListener('click', function (e) { e.preventDefault(); irCl(); }); })();
   ['gb-modos', 'gb-modos-m'].forEach(function (id) {
     var n = $(id); if (!n) return;
@@ -103,7 +106,7 @@
     if (n === 'gab' && !pode(quem()) && mon()) { ir('chegadas'); return; }
     /* 0.87: o botão Calendário abre o calendário; o Monitoramento abre a última subaba dele (não as Chegadas, que ficam em Chegadas e liberações) */
     if (n === 'gab') { G.dec = false; pintar(); }
-    if (n === 'mon' && mon() && vista() === 'chegadas' && MutaMonitor.ir) { MutaMonitor.ir(G.monUlt && G.monUlt !== 'chegadas' ? G.monUlt : 'sens'); }
+    if (n === 'mon' && mon() && MutaMonitor.ir && G.monUlt && G.monUlt !== vista()) { MutaMonitor.ir(G.monUlt); }
     modos();
   }
 
@@ -137,8 +140,31 @@
       '<div class="gbn-wk" aria-hidden="true"><b>D</b><b>S</b><b>T</b><b>Q</b><b>Q</b><b>S</b><b>S</b></div><div class="gbn-dg">' + h + '</div>' +
       '<div class="gbn-tot"><span><i class="v"></i>' + tv + ' minutas de voto no mês</span><span><i class="m"></i>' + tm + ' monocráticas no mês</span></div>';
   }
-  /* as três próximas sessões, um marco por linha (como cmtMarcos) */
+  /* 12/12/2026 (pedido do gestor) · Próximas sessões no desenho dos indicadores das sessões em preparação: a data e "sessão · em N dias";
+     o próximo marco na cor da fase (Pautar verde, Preparação roxo, Entrega ouro, Liberação azul); a régua dos marcos até a sessão — feitos
+     cheios, o próximo em anel com o nome embaixo, os seguintes vazados — com o traço vermelho de hoje; e os números da pauta */
+  var FASE_COR = { pautarAte: '#2e8a57', inicioPreparacao: '#7a4fb0', entregaMinutas: '#a57829', liberacao: '#1d5f8a', sessao: '#173f3d' };
+  var FASE_ROT = { pautarAte: 'Pautar', inicioPreparacao: 'Preparação', entregaMinutas: 'Entrega', liberacao: 'Liberação', sessao: 'Sessão' };
   function marcos(j) {
+    var S = sessoes3(j), hj = j.hoje || '', ks = Object.keys(MARCOS), SS = j.sessoes || [];
+    if (!S.length) return '<p class="gbn-vz">Sem sessões à frente no calendário.</p>';
+    return S.map(function (s, ix) {
+      var P = ks.filter(function (k) { return (s.marcos || {})[k]; }).map(function (k) { return { k: k, d: s.marcos[k] }; }).concat([{ k: 'sessao', d: s.date }]);
+      var pi = -1; P.forEach(function (x, i) { if (pi < 0 && x.d >= hj) pi = i; }); if (pi < 0) pi = P.length - 1;
+      var px = P[pi], cor = FASE_COR[px.k] || '#173f3d', n = dias(s.date, hj), N = P.length;
+      var pos = function (i) { return N > 1 ? i / (N - 1) * 100 : 50; };
+      /* hoje entre o último marco feito e o próximo, pela data */
+      var hp = 0; if (pi > 0) { var a = P[pi - 1], b = P[pi], tot = Math.max(1, dias(b.d, a.d)), fe = Math.max(0, Math.min(tot, dias(hj, a.d))); hp = pos(pi - 1) + (pos(pi) - pos(pi - 1)) * fe / tot; }
+      var dots = P.map(function (x, i) { var st = i < pi ? 'f' : i === pi ? 'a' : 'v'; return '<i class="gbn-tk-d ' + st + '" style="left:' + pos(i) + '%" title="' + esc((MARCOS[x.k] ? MARCOS[x.k][1] : 'Sessão de julgamento') + ' · ' + br(x.d)) + '"></i>' + (i === pi ? '<small class="gbn-tk-r" style="left:' + pos(i) + '%">' + esc(FASE_ROT[x.k]) + '</small>' : ''); }).join('');
+      var q = SS.filter(function (x) { return x.date === s.date; })[0] || {}, np = q.processos || s.processos || 0;
+      return '<div class="gbn-sp" style="--fc:' + cor + '"><p class="gbn-sp-1"><b>' + esc(ddmm(s.date)) + '</b> sessão' + (s.hora ? ' · ' + esc(s.hora) : '') + ' · ' + (n === 0 ? 'hoje' : n === 1 ? 'amanhã' : 'em ' + n + ' dias') + (s.publicada === false ? ' <i class="gbn-sp-np" title="Pauta ainda não publicada">*</i>' : '') + '</p>' +
+        '<p class="gbn-sp-2">' + esc(MARCOS[px.k] ? MARCOS[px.k][1] : 'Sessão de julgamento') + ' ' + esc(ddmm(px.d)) + '</p>' +
+        '<div class="gbn-tk" aria-hidden="true"><span class="gbn-tk-l"></span><span class="gbn-tk-c" style="width:' + (pi > 0 ? hp : 0) + '%"></span>' + (pi > 0 && px.d !== hj ? '<b class="gbn-tk-h" style="left:' + hp + '%" title="hoje"></b>' : '') + dots + '</div>' +
+        '<p class="gbn-sp-3"><b>' + np + '</b> processos&nbsp;&nbsp;<b>' + (q.minutadas || 0) + '</b> entregues<br><b>' + (q.liberadas || 0) + '</b> liberados</p></div>';
+    }).join('');
+  }
+  /* as três próximas sessões, um marco por linha (como cmtMarcos; sem uso desde 12/12/2026) */
+  function marcosLista(j) {
     var S = sessoes3(j), hj = j.hoje || '', ks = Object.keys(MARCOS), DS = ['dom', 'seg', 'ter', 'qua', 'qui', 'sex', 'sáb'];
     if (!S.length) return '<p class="gbn-vz">Sem sessões à frente no calendário.</p>';
     return S.map(function (s, ix) {
@@ -201,7 +227,7 @@
       secao('gbn-cal', 'Calendário do <em>gabinete.</em>', 'produção por dia', calendario(j) +
         /* 0.86.3: as ausências num rodapé expansível do calendário, como eventos (Equipe e ausências saiu) */
         '<details class="gbn-aus"' + (G.ausAb ? ' open' : '') + '><summary>Ausências<span class="gbn-n">' + au + '</span></summary><div class="gbn-lst">' + ausencias(j) + '</div></details>') +
-      secao('gbn-mar', 'Marcos das <em>' + (S.length > 1 ? S.length + ' próximas sessões.' : 'próximas sessões.') + '</em>', '', '<div class="gbn-ses3">' + marcos(j) + '</div>') +
+      secao('gbn-mar', 'Próximas <em>sessões.</em>', S.length ? S.length + (S.length === 1 ? ' sessão' : ' sessões') : '', '<div class="gbn-ses3">' + marcos(j) + '</div>') +
       secao('gbn-sem', 'Marcos da <em>semana.</em>', (j.prazos || []).length ? (j.prazos.length + (j.prazos.length === 1 ? ' marco' : ' marcos')) : '', '<div class="gbn-lst">' + semana(j) + '</div>');
   }
   app.addEventListener('click', function (e) {
@@ -220,6 +246,6 @@
   document.addEventListener('hero:perfil', function () { modos(); pintar(); });
   app.addEventListener('change', function (e) { var s = e.target.closest && e.target.closest('[data-gbn-vc]'); if (!s || !window.MutaPerfil || !MutaPerfil.verComo) return; MutaPerfil.verComo(s.value === 'desenvolvedor' ? '' : s.value); modos(); pintar(); });
   if (window.MutaSessao && MutaSessao.ouvir) MutaSessao.ouvir(function () { G.mes = null; modos(); pintar(); });
-  window.MutaPainelGab = { abrir: abrir, pintar: pintar, modos: modos, ir: ir };
+  window.MutaPainelGab = { abrir: abrir, pintar: pintar, modos: modos, ir: ir, pode: function (q) { return pode(q || quem()); } };
   modos();
 })();
