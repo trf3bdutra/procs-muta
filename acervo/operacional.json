@@ -6,7 +6,7 @@
   "arquivo": "acervo/fonte.json",
   "chave": "processo"
  },
- "atualizado_em": "2026-12-12T14:16:15.000Z",
+ "atualizado_em": "2026-12-12T14:17:07.000Z",
  "registros": [
   {
    "processo": "0000011-75.2025.4.03.6000",
@@ -175255,7 +175255,11 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-16T18:02:28.528Z"
+    "atualizado_em": "2026-11-16T18:02:28.528Z",
+    "Autos - Inteiro teor": "Lacunas em peças secundárias",
+    "Autos - Peças essenciais sem texto": "",
+    "Autos - Extraído em": "2026-12-12",
+    "Autos - Total": "50"
    },
    "triagem": {
     "Urgência": "",
@@ -175799,7 +175803,11 @@
     "Contrarrazões - Situação": "",
     "Responsável": "",
     "Próxima ação": "",
-    "Observações": ""
+    "Observações": "",
+    "Autos - Inteiro teor": "Peça essencial sem texto",
+    "Autos - Peças essenciais sem texto": "401098075 (Documento Comprobatório); 401098050 (Documento Comprobatório)",
+    "Autos - Extraído em": "2026-12-12",
+    "Autos - Total": "51"
    },
    "triagem": {
     "Urgência": "",
