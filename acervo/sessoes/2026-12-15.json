@@ -3,7 +3,7 @@
  "versao": 1,
  "nome": "15/12/2026",
  "date": "2026-12-15",
- "atualizadoEm": "2026-12-12T11:51:46.000Z",
+ "atualizadoEm": "2026-12-12T11:51:54.409Z",
  "itens": [
   {
    "cnj": "5007018-67.2024.4.03.6000",
@@ -5964,7 +5964,7 @@
    "resultado": "",
    "dataMinuta": "2026-12-11",
    "dataCorrecao": "2026-12-11",
-   "dataLiberacao": "",
+   "dataLiberacao": "2026-12-12",
    "obs": "",
    "ctl": {
     "resJulg": "Proposta: apelação da impetrante contra a denegação (crédito de PIS/COFINS sobre o ICMS incidente nas aquisições, afastada a Lei 14.592/2023) ‖ Precedente próximo do Relator: ApelRemNec 5003303-51.2023.4.03.6000 (acórdão do Relator, TRF-3, Turma Regional de MS, 15/09/2026) (aderência parcial: o precedente trata da exclusão do ICMS da base de cálculo do PIS/COFINS, Tema 69/STF; o caso trata do crédito sobre o ICMS das aquisições)",
@@ -5973,8 +5973,8 @@
      "pendencias": [],
      "obsGeral": "Sentença denegou a segurança (ID 357866606); apelação (ID 357866609); contrarrazões (ID 357866613); MPF sem manifestação de mérito (ID 358509940)."
     },
-    "editadoPor": "Bruno",
-    "editadoEm": "2026-12-11T23:54:49.319Z",
+    "editadoPor": "Bruno · painel CMT",
+    "editadoEm": "2026-12-12T11:51:54.409Z",
     "lote": {
      "id": "1512-2s",
      "item": 119,
