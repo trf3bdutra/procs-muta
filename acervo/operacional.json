@@ -6,7 +6,7 @@
   "arquivo": "acervo/fonte.json",
   "chave": "processo"
  },
- "atualizado_em": "2026-12-12T12:05:24.100Z",
+ "atualizado_em": "2026-12-12T12:06:29.848Z",
  "registros": [
   {
    "processo": "0000011-75.2025.4.03.6000",
@@ -141088,7 +141088,7 @@
   {
    "processo": "5000717-88.2026.4.03.0001",
    "origem": {
-    "atualizado_em": "2026-11-16T20:13:57.000Z",
+    "atualizado_em": "2026-12-12T12:06:29.847Z",
     "Sentença - Decisão": "",
     "Sentença - ID": "",
     "Sentença - Honorários": "",
@@ -141099,7 +141099,15 @@
     "Contrarrazões - Situação": "",
     "Responsável": "",
     "Próxima ação": "",
-    "Observações": ""
+    "Observações": "",
+    "Recursos": [
+     {
+      "ids": "403296571",
+      "data": "2026-10-09",
+      "teses": "Acórdão, não havendo insegurança jurídica",
+      "pedidos": "pelo conhecimento do Agravo , que seja recebido no efeito devolutivo e que seja DADO PROVIMENTO para reformar o R. Despacho de fls. 1.165 , p a r a d e t e r m i n a r o r e s t a b e l e c imento do b e n e f í c i o de auxílio doença (NB nº 31/170.733.886 - 5) DIB: 09/06/2024 e DCB : 30/11/2025 ,…"
+     }
+    ]
    },
    "triagem": {
     "Urgência": "",
@@ -141113,7 +141121,7 @@
     "Tempest - Prazo legal": "",
     "Tempest - Dobro": "",
     "Tempest - Suspensões": "",
-    "Tipo de Julgamento": "",
+    "Tipo de Julgamento": "Agravo de Instrumento",
     "Hipóteses Monocrática": "",
     "Tempestividade": "",
     "Preparo": "",
@@ -141185,7 +141193,8 @@
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
     "sessoes": []
-   }
+   },
+   "controles": {}
   },
   {
    "processo": "5000719-65.2024.4.03.6003",
