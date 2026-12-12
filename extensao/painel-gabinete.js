@@ -37,28 +37,33 @@
   /* ---------- subabas: Gabinete · Chegadas · Pauta ---------- */
   /* 12/12/2026 (pedido do gestor) · Gabinete = Gabinete · Deliberações (pauta e decisões); Monitoramento é aba própria, com
      Chegadas (com as urgências) · Sensíveis · Metas · Sobrestados · Monocráticas · Votos e acórdãos, cada uma com o seu relatório */
-  var MV = [['chegadas', 'Chegadas', 'Chegadas nas tarefas, com as urgências (tutelas e liminares)'], ['sens', 'Sensíveis', 'Casos sensíveis'], ['metas', 'Metas', 'Metas do CNJ'], ['sobr', 'Sobrestados', 'Sobrestados e suspensos'], ['mono', 'Monocráticas', 'Monocráticas terminativas: minutadas, assinadas e publicadas'], ['pautas', 'Votos e acórdãos', 'Votos e acórdãos: minutados, liberados e publicados, pela pauta']];
+  /* 0.88.34 (pedido do gestor): o Monitoramento rastreia o PJe — Entradas · Tarefas · Sessões · Vigiados (Sensíveis, Metas e
+     Sobrestados como filtros); as Monocráticas (controle da produção) vão às Deliberações */
+  var MV = [['chegadas', 'Entradas', 'Entradas nas tarefas do PJe, com as urgências (tutelas e liminares)'], ['tarefas', 'Tarefas', 'Tarefas do PJe: quantos em cada uma, quem entrou e quem saiu desde a leitura anterior'], ['pautas', 'Sessões', 'Sessões: a ronda do Painel do magistrado, o estado de cada voto no PJe e as deliberações da pauta'], ['vig', 'Vigiados', 'Vigiados: casos sensíveis, Metas do CNJ e sobrestados'], ['mono', 'Monocráticas', 'Monocráticas terminativas: minutadas, assinadas e publicadas']];
+  var VIGK = { sens: 1, metas: 1, sobr: 1 };
   function vista() { return aberto('panel-mon') ? ((window.MutaMonitor && MutaMonitor.vista && MutaMonitor.vista()) || 'chegadas') : G.dec ? 'del' : 'gab'; }
   function chegadas() { var L = mon() && MutaMonitor.lista ? MutaMonitor.lista() || [] : []; return { n: L.length, urg: L.filter(function (x) { return x.urg; }).length }; }
   /* 0.87 (pedido do gestor): no modo Gabinete, três botões no rodapé — Calendário (#tab-gab), Chegadas e liberações (#tab-cl:
      Chegadas, do Monitoramento, e Deliberações, do Gabinete) e Monitoramento (#tab-mon: Sensíveis · Metas · Sobrestados · Monocráticas ·
      Votos e acórdãos). A linha das subabas mostra só as do grupo aberto; o botão do rodapé marcado é o do grupo. */
   /* 12/12/2026 (pedido do gestor): três botões no rodapé — Calendário, Deliberações e Monitoramento (as Chegadas vão ao Monitoramento) */
-  function grupo() { if (aberto('panel-mon')) return 'mon'; if (aberto('panel-gab')) return G.dec ? 'cl' : 'cal'; return ''; }
+  function grupo() { if (aberto('panel-mon')) return vista() === 'mono' ? 'cl' : 'mon'; if (aberto('panel-gab')) return G.dec ? 'cl' : 'cal'; return ''; }
   function modos() {
     var q = quem(), v = vista(), c = chegadas(), nd = decN(), gr = grupo();
     var CL = [], MO = [];
-    if (mon()) CL.push(['chegadas', 'Chegadas' + (c.n ? ' ' + c.n : ''), c.n ? c.n + (c.n === 1 ? ' chegada' : ' chegadas') + (c.urg ? ', ' + c.urg + ' com urgência' : '') : MV[0][2]]);
+    if (mon()) CL.push(['chegadas', 'Entradas' + (c.n ? ' ' + c.n : ''), c.n ? c.n + (c.n === 1 ? ' entrada' : ' entradas') + (c.urg ? ', ' + c.urg + ' com urgência' : '') : MV[0][2]]);
     if (pode(q)) CL.push(['del', 'Deliberações' + (nd.n ? ' ' + nd.n : ''), 'Deliberações da pauta e decisões a assinar' + (nd.u ? ', ' + nd.u + ' com urgência' : '')]);
-    if (mon()) MO = MV.slice(1);
-    var QV = { gab: 'o Calendário', del: 'as Deliberações', chegadas: 'as Chegadas', sens: 'os Casos sensíveis', metas: 'as Metas', sobr: 'os Sobrestados', mono: 'as Monocráticas', pautas: 'os Votos e acórdãos' };
+    if (mon()) MO = MV.filter(function (b) { return b[0] !== 'chegadas' && b[0] !== 'mono'; });
+    if (mon()) CL.push(MV[4]); /* 0.88.34: Monocráticas nas Deliberações */
+    var QV = { gab: 'o Calendário', del: 'as Deliberações', chegadas: 'as Entradas', tarefas: 'as Tarefas', vig: 'os Vigiados', sens: 'os Vigiados', metas: 'os Vigiados', sobr: 'os Vigiados', mono: 'as Monocráticas', pautas: 'as Sessões' };
     /* 0.88.25 (pedido do gestor): uma faixa só com todas as subabas do Gabinete, como a do Repertório */
-    var B = gr === 'mon' ? CL.filter(function (b) { return b[0] === 'chegadas'; }).concat(MO) : gr === 'cl' ? CL.filter(function (b) { return b[0] === 'del'; }) : [];
+    var B = gr === 'mon' ? CL.filter(function (b) { return b[0] === 'chegadas'; }).concat(MO) : gr === 'cl' ? CL.filter(function (b) { return b[0] === 'del' || b[0] === 'mono'; }) : [];
+    var vs = VIGK[v] ? 'vig' : v;
     var html = '';
     if (B.length) {
       var emMon = aberto('panel-mon'), qOn = emMon ? !!(window.MutaMonitor && MutaMonitor.quemAberto && MutaMonitor.quemAberto()) : !!G.quem;
       var qb = q.gestor ? '<button type="button" role="tab" class="gb-ic" data-gb="quem" data-ic="1" aria-selected="false" aria-pressed="' + qOn + '" title="Quem vê ' + (QV[v] || 'esta subaba') + '">' + svg('<path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/>', 15) + '</button>' : '';
-      html = B.map(function (b) { var bt = '<button type="button" role="tab" data-gb="' + b[0] + '" aria-selected="' + (v === b[0]) + '" title="' + esc(b[2]) + '"' + ((b[0] === 'chegadas' && c.urg) || (b[0] === 'del' && nd.u) ? ' data-urg="1"' : '') + '>' + esc(b[1]) + '</button>'; return (b[0] === 'pautas' || b[0] === 'del') ? bt + pautaSel() : bt; }).join('') + qb;
+      html = B.map(function (b) { var bt = '<button type="button" role="tab" data-gb="' + b[0] + '" aria-selected="' + (vs === b[0]) + '" title="' + esc(b[2]) + '"' + ((b[0] === 'chegadas' && c.urg) || (b[0] === 'del' && nd.u) ? ' data-urg="1"' : '') + '>' + esc(b[1]) + '</button>'; return (b[0] === 'pautas' || b[0] === 'del') ? bt + pautaSel() : bt; }).join('') + qb;
     }
     ['gb-modos', 'gb-modos-m'].forEach(function (id) { var n = $(id); if (n && n.innerHTML !== html) n.innerHTML = html; });
     /* o botão do rodapé marcado é o do grupo */
@@ -106,7 +111,8 @@
     if (n === 'gab' && !pode(quem()) && mon()) { ir('chegadas'); return; }
     /* 0.87: o botão Calendário abre o calendário; o Monitoramento abre a última subaba dele (não as Chegadas, que ficam em Chegadas e liberações) */
     if (n === 'gab') { G.dec = false; pintar(); }
-    if (n === 'mon' && mon() && MutaMonitor.ir && G.monUlt && G.monUlt !== vista()) { MutaMonitor.ir(G.monUlt); }
+    if (n === 'mon' && mon() && MutaMonitor.ir && G.monUlt && G.monUlt !== vista() && G.monUlt !== 'mono') { MutaMonitor.ir(G.monUlt); }
+    else if (n === 'mon' && mon() && MutaMonitor.ir && vista() === 'mono') { MutaMonitor.ir('chegadas'); }
     modos();
   }
 

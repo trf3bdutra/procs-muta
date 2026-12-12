@@ -445,18 +445,30 @@ test('Pauta abre o Controle de pauta do site; Solicitações e Sustentações no
     await pg.waitForFunction(() => !document.getElementById('panel-gab').hidden && !!document.querySelector('#gbn-app .gbn-dec'), null, { timeout: 15000 });
     assert.equal(await pg.$eval('#tab-cl', e => e.getAttribute('aria-selected')), 'true', 'Deliberações marcado');
     assert.deepEqual(await pg.$$eval('#gbn-app .gbn-dh', L => L.map(h => h.textContent)), ['Pauta', 'Decisões']);
+    /* 0.88.34: as Monocráticas (controle da produção) ficam nas Deliberações */
+    assert.deepEqual(await faixa(), ['Deliberações', 'Monocráticas']);
+    await pg.click('#hero-area-header-tabs [data-gb="mono"]');
+    await pg.waitForFunction(() => !document.getElementById('panel-mon').hidden && document.getElementById('panel-mon').dataset.mon === 'mono', null, { timeout: 15000 });
+    assert.equal(await pg.$eval('#tab-cl', e => e.getAttribute('aria-selected')), 'true', 'Monocráticas marca as Deliberações');
+    assert.equal(await pg.$eval('#mon-fontes', e => e.hidden), true, 'sem a faixa das Fontes nas Monocráticas');
     await pg.click('#tab-mon');
     await pg.waitForFunction(() => !document.getElementById('panel-mon').hidden, null, { timeout: 15000 });
-    await pg.waitForFunction(() => document.querySelectorAll('#hero-area-header-tabs [data-gb="sens"]').length === 1, null, { timeout: 15000 });
-    assert.deepEqual(await faixa(), ['Chegadas', 'Sensíveis', 'Metas', 'Sobrestados', 'Monocráticas', 'Votos e acórdãos']);
+    await pg.waitForFunction(() => document.querySelectorAll('#hero-area-header-tabs [data-gb="vig"]').length === 1, null, { timeout: 15000 });
+    /* 0.88.34: o Monitoramento rastreia o PJe — Entradas · Tarefas · Sessões · Vigiados */
+    assert.deepEqual(await faixa(), ['Entradas', 'Tarefas', 'Sessões', 'Vigiados']);
     await pg.click('#hero-area-header-tabs [data-gb="chegadas"]');
     await pg.waitForFunction(() => !document.getElementById('panel-mon').hidden && /Tarefas de chegada/.test(document.getElementById('mon-app').textContent), null, { timeout: 15000 });
     assert.equal(await pg.$eval('#tab-mon', e => e.getAttribute('aria-selected')), 'true', 'o Monitoramento fica marcado');
-    await pg.click('#hero-area-header-tabs [data-gb="sens"]');
+    /* 0.88.34: a faixa das Fontes no alto e a subaba Tarefas */
+    await pg.waitForFunction(() => /PJe · tarefas/.test((document.getElementById('mon-fontes') || {}).textContent || '') && /DataJud/.test(document.getElementById('mon-fontes').textContent), null, { timeout: 15000 });
+    await pg.click('#hero-area-header-tabs [data-gb="tarefas"]');
+    await pg.waitForFunction(() => document.getElementById('panel-mon').dataset.mon === 'tarefas' && !document.getElementById('mon-tarefas').hidden && /Tarefas do PJe/.test(document.getElementById('mon-tarefas').textContent), null, { timeout: 15000 });
+    await pg.click('#hero-area-header-tabs [data-gb="vig"]');
     await pg.waitForFunction(() => !document.getElementById('panel-mon').hidden && document.getElementById('panel-mon').dataset.mon === 'sens', null, { timeout: 15000 });
-    assert.deepEqual(await faixa(), ['Chegadas', 'Sensíveis', 'Metas', 'Sobrestados', 'Monocráticas', 'Votos e acórdãos']);
+    assert.deepEqual(await faixa(), ['Entradas', 'Tarefas', 'Sessões', 'Vigiados']);
+    await pg.waitForSelector('#mon-lista .mo-vig [data-mo-vig="metas"]', { timeout: 15000 });
     assert.equal(await pg.$('#mon-vistas [data-mo-v]'), null, 'as abas Chegadas | Pautas saíram do painel');
-    await pg.click('#hero-area-header-tabs [data-gb="metas"]');
+    await pg.click('#mon-lista .mo-vig [data-mo-vig="metas"]');
     await pg.waitForFunction(() => document.getElementById('panel-mon').dataset.mon === 'metas' && !document.getElementById('mon-lista').hidden && /Metas do CNJ/.test(document.getElementById('mon-lista').textContent), null, { timeout: 15000 });
     assert.ok(await pg.$('#mon-lista [data-ml="csv"]') && await pg.$('#mon-lista [data-ml="pdf"]'), 'cada subaba tem o seu relatório');
     await pg.click('#hero-area-header-tabs [data-gb="pautas"]');

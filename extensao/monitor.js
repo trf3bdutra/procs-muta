@@ -20,7 +20,7 @@
   var host = document.getElementById('mon-app');
   if (!host || !window.chrome || !chrome.storage) return;
   var M = { ref: '', fDel: '', sol: null, ped: null, cheg: [], lidos: {}, dec: {}, dias: 1, abrindo: {}, erro: {}, afastar: '', equipe: null, quem: null, salvando: false, msgQuem: '', vista: 'chegadas', quemAberto: false, nPautas: null, fechado: false, fichas: {}, lendoFichas: false, tarefa: '', duv: null, erroDuv: '' };
-  var VISTAS = ['chegadas', 'sens', 'metas', 'sobr', 'mono', 'pautas'];
+  var VISTAS = ['chegadas', 'tarefas', 'sens', 'metas', 'sobr', 'mono', 'pautas']; /* 0.88.34: Tarefas; Vigiados = sens | metas | sobr */
   try { var v0 = localStorage.getItem('hero-mon-vista'); if (VISTAS.indexOf(v0) >= 0) M.vista = v0; } catch (e) {}
 
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
@@ -255,6 +255,8 @@
     var r = document.getElementById('ronda-app'); if (r && window.MutaPerfil && MutaPerfil.monitor()) r.hidden = M.vista !== 'pautas';
     host.hidden = M.vista !== 'chegadas';
     listHost.hidden = !LISTAS[M.vista];
+    if (tarHost) tarHost.hidden = M.vista !== 'tarefas';
+    if (fontesHost) fontesHost.hidden = M.vista === 'mono'; /* 0.88.34: a Monocráticas é das Deliberações */
     [duvHost, gerir, radar].forEach(function (x) { if (x) x.hidden = M.vista !== 'pautas'; });
   }
   function refAtual(A) {
@@ -366,7 +368,17 @@
     S.api('/api/pauta?' + L.q).then(function (j) { var I = (j && j.itens) || []; if (L.filtro) I = I.filter(L.filtro); LST[v] = { itens: I, em: (j && j.atualizadoEm) || '' }; pintarLista(v); }, function (e) { LST[v] = { erro: (e && e.message) || String(e) }; pintarLista(v); });
   }
   function linhasLista(v) { var L = LISTAS[v], X = LST[v] || {}; return (X.itens || []).map(function (x) { return L.cols.map(function (c) { try { return String(c[1](x) || ''); } catch (e) { return ''; } }); }); }
+  /* 0.88.34 (pedido do gestor): Sensíveis, Metas e Sobrestados são uma subaba só, Vigiados, com os três como filtros */
+  var VIG = { sens: 'Sensíveis', metas: 'Metas do CNJ', sobr: 'Sobrestados' };
+  try { var vg0 = localStorage.getItem('hero-mon-vig'); if (VIG[vg0]) M.vigUlt = vg0; } catch (e) {}
   function pintarLista(v) {
+    pintarLista0(v);
+    if (M.vista !== v || !VIG[v]) return;
+    listHost.insertAdjacentHTML('afterbegin', '<div class="mo-vig" role="tablist" aria-label="Vigiados">' + Object.keys(VIG).map(function (k) { var X = LST[k] || {}, n = X.itens ? (LISTAS[k].filtro ? X.itens.filter(LISTAS[k].filtro) : X.itens).length : null;
+      return '<button type="button" role="tab" data-mo-vig="' + k + '" aria-selected="' + (k === v) + '">' + VIG[k] + (n != null ? ' <i>' + n + '</i>' : '') + '</button>'; }).join('') + '</div>');
+  }
+  listHost.addEventListener('click', function (e) { var b = e.target.closest && e.target.closest('[data-mo-vig]'); if (b) { e.stopPropagation(); irVista(b.dataset.moVig); } }, true);
+  function pintarLista0(v) {
     if (M.vista !== v) return;
     var L = LISTAS[v], X = LST[v] || {};
     if (X.lendo) { listHost.innerHTML = '<p class="muted mo-vz">Lendo ' + esc(L.t.toLowerCase()) + '…</p>'; return; }
@@ -385,11 +397,15 @@
   }
   listHost.addEventListener('click', function (e) { var b = e.target.closest && e.target.closest('[data-ml]'); if (!b) return; var k = b.dataset.ml; if (k === 'ler') lerLista(M.vista, true); else relatorio(M.vista, k); });
   function irVista(v) {
+    if (v === 'vig') v = M.vigUlt || 'sens'; /* 0.88.34: Vigiados abre o último filtro (Sensíveis, Metas ou Sobrestados) */
+    if (VIG[v]) { M.vigUlt = v; try { localStorage.setItem('hero-mon-vig', v); } catch (er) {} }
     M.vista = VISTAS.indexOf(v) >= 0 ? v : 'chegadas'; try { localStorage.setItem('hero-mon-vista', M.vista); } catch (er) {}
     pintar();
     if (M.vista === 'pautas') { if (window.MutaRonda) MutaRonda.abrir(); if (window.MutaPauta) setTimeout(function () { MutaPauta.abrir(); }, 0); lerDuvidas(); }
     else if (LISTAS[M.vista]) { lerLista(M.vista); }
+    else if (M.vista === 'tarefas') { pintarTarefas(); }
     else { carregar(); }
+    if (M.vista !== 'mono') lerFontes();
   }
   tabs.addEventListener('click', function (e) {
     var b = e.target.closest && e.target.closest('[data-mo-v],[data-mo-q]'); if (!b) return;
@@ -449,7 +465,100 @@
     ses().api('/api/acesso?monitoramento=1').then(function (j) { M.equipe = j.equipe || []; M.quem = j.nomes || []; }, function () { M.equipe = []; M.quem = []; }).then(pintarAbas);
   }
   document.addEventListener('toggle', function (e) { if (e.target && e.target.classList && e.target.classList.contains('mo-cheg')) M.fechado = !e.target.open; }, true);
-  window.MutaMonitor = { abrir: function () { carregar(); if (LISTAS[M.vista]) lerLista(M.vista); if (M.quemAberto) lerQuem(); },
+  /* ---------- 0.88.34 (pedido do gestor) · Monitoramento focado no PJe: faixa das Fontes e a subaba Tarefas ----------
+     Fontes: a leitura das tarefas do PJe (automática a cada 2 h, das 7h às 19h, em dias úteis, e sob pedido; monitor-fundo.js),
+     o envio ao acervo fonte (com a trava dos 80%), DJEN (diária, 6h40), DataJud (de 6 em 6 h), a ronda das sessões e o
+     Painel gerencial (carga completa, no Caput). Tarefas: o retrato da última leitura e a diferença para a anterior. Só lê. */
+  var fontesHost = document.createElement('details'); fontesHost.id = 'mon-fontes'; fontesHost.className = 'mon-fontes';
+  var tarHost = document.createElement('div'); tarHost.id = 'mon-tarefas'; tarHost.className = 'gx-app mon-tar'; tarHost.hidden = true;
+  (function () { var w = host.parentNode; if (!w) return; w.insertBefore(fontesHost, host); w.insertBefore(tarHost, host);
+    try { fontesHost.open = localStorage.getItem('hero-mon-fontes') !== '0'; } catch (e) { fontesHost.open = true; }
+    fontesHost.addEventListener('toggle', function () { try { localStorage.setItem('hero-mon-fontes', fontesHost.open ? '1' : '0'); } catch (e) {} }); })();
+  var FT = { api: null, apiT: 0, st: {}, lendo: false, prog: '', msg: '', aberta: {} };
+  var CH_ST = ['hero-mon-ultima', 'hero-mon-retrato', 'hero-mon-dif', 'hero-mon-hist', 'hero-mon-envio', 'hero-mon-pulada', 'hero-ronda-ultima'];
+  function hm(iso) { var d = new Date(iso); if (!iso || isNaN(d)) return '—'; var h = d.toLocaleTimeString('pt-BR', { hour: '2-digit', minute: '2-digit' }), hj = new Date().toDateString() === d.toDateString(); return hj ? h : d.toLocaleDateString('pt-BR', { day: '2-digit', month: '2-digit' }) + ' ' + h; }
+  function haQuanto(iso) { var m = Math.round((Date.now() - Date.parse(iso)) / 60000); if (!isFinite(m)) return ''; return m < 1 ? 'agora' : m < 60 ? 'há ' + m + ' min' : m < 1440 ? 'há ' + Math.floor(m / 60) + ' h' : 'há ' + Math.floor(m / 1440) + ' d'; }
+  function horaUtil(d) { d = d || new Date(); var dw = d.getDay(), h = d.getHours(); return dw >= 1 && dw <= 5 && h >= 7 && h < 19; }
+  function proxPje(u) { var b = u && u.em ? Date.parse(u.em) + 120 * 60000 : Date.now(), d = new Date(Math.max(b, Date.now() + 60000));
+    for (var i = 0; i < 400 && !horaUtil(d); i++) d = new Date(d.getTime() + 30 * 60000);
+    return d; }
+  function lerFontes(forca) {
+    if (!(window.MutaPerfil && MutaPerfil.monitor())) { fontesHost.innerHTML = ''; return; }
+    var ks = CH_ST.slice();
+    chrome.storage.local.get(ks).then(function (o) {
+      FT.st = o || {}; var id = FT.st['hero-ronda-ultima'];
+      return id ? chrome.storage.local.get('hero-ronda:' + id).then(function (x) { FT.st.ronda = x['hero-ronda:' + id] || null; }) : null;
+    }).then(function () { pintarFontes(); if (M.vista === 'tarefas') pintarTarefas(); }).catch(function () {});
+    var S = ses(); if (!S || !S.api || (!forca && FT.api && Date.now() - FT.apiT < 120e3)) return;
+    FT.apiT = Date.now();
+    S.api('/api/pauta?fontes=1').then(function (j) { FT.api = j || {}; pintarFontes(); }, function () { FT.api = FT.api || { erro: true }; pintarFontes(); });
+  }
+  function linhaF(ic, nome, est, quando, bt, cls) {
+    return '<div class="mf-r' + (cls ? ' ' + cls : '') + '"><span class="mf-ic" aria-hidden="true">' + ic + '</span><span class="mf-b"><b>' + nome + '</b><span class="mf-e">' + est + '</span></span><span class="mf-q">' + (quando || '') + '</span>' + (bt || '') + '</div>';
+  }
+  var IC = function (d) { return '<svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">' + d + '</svg>'; };
+  var ICF = { pje: IC('<rect x="4" y="4" width="16" height="16" rx="2"/><path d="M8 9h8M8 13h8M8 17h5"/>'), ac: IC('<ellipse cx="12" cy="6" rx="7" ry="3"/><path d="M5 6v6c0 1.7 3.1 3 7 3s7-1.3 7-3V6M5 12v6c0 1.7 3.1 3 7 3s7-1.3 7-3v-6"/>'),
+    dj: IC('<path d="M5 4h11l3 3v13H5z"/><path d="M8 10h8M8 14h8M8 18h5"/>'), du: IC('<circle cx="12" cy="12" r="8"/><path d="M12 8v4l3 2"/>'), se: IC('<path d="M4 20h16M6 20V10M18 20V10M3 10l9-6 9 6"/>'), pg: IC('<path d="M4 4h16v16H4z"/><path d="M4 9h16M9 9v11"/>') };
+  function pintarFontes() {
+    if (!(window.MutaPerfil && MutaPerfil.monitor())) { fontesHost.innerHTML = ''; return; }
+    var st = FT.st || {}, u = st['hero-mon-ultima'], env = st['hero-mon-envio'], pul = st['hero-mon-pulada'], A = FT.api || {}, g = gestorReal();
+    var pjeEst = FT.lendo ? 'lendo o PJe… ' + esc(FT.prog || '') : !u ? 'ainda não lido' : u.ok === false ? 'falhou: ' + esc(u.erro || '') : esc(u.total + ' processos em ' + u.tarefas + ' tarefas') + (u.base ? ' · primeira leitura (base)' : ' · <b class="mf-mais">+' + (u.entraram || 0) + '</b> <b class="mf-menos">−' + (u.sairam || 0) + '</b>') + (u.incompleto ? ' · <b class="mf-al">incompleta</b>' : '');
+    var px = proxPje(u), quandoPje = (u ? 'lido ' + hm(u.em) + (u.origem === 'auto' ? ' (auto)' : '') + '<br>' : '') + (g ? 'próxima ' + hm(px.toISOString()) : 'leitura do gestor') + (pul && (!u || Date.parse(pul.em) > Date.parse(u.em)) ? '<br><span class="mf-al">pulada ' + hm(pul.em) + ': ' + esc(pul.motivo) + '</span>' : '');
+    var btPje = g ? '<button type="button" class="btn line sm" data-mf="ler"' + (FT.lendo ? ' disabled' : '') + ' title="Ler agora as tarefas do PJe (precisa do PJe 2º grau aberto neste Chrome)">' + (FT.lendo ? 'Lendo…' : 'Ler agora') + '</button>' : '';
+    var acEst = env ? (env.pulado ? esc(env.msg) : (env.ok ? '<span class="mf-ok">●</span> ' : '<span class="mf-al">●</span> ') + esc(env.msg || '')) : 'sem envio desde a leitura automática';
+    var acQ = ((A.pje || {}).ultimo ? 'carga ' + hm(A.pje.ultimo.em) + '<br>' : '') + ((A.fonte || {}).em ? 'fonte gravada ' + hm(A.fonte.em) : '');
+    var dj = A.djen || {}, djEst = A.erro ? 'sem acesso ao servidor' : !FT.api ? 'lendo…' : !A.djen ? 'sem dados' : dj.falhou ? 'sem o relatório da última coleta' : (dj.documentos_novos || 0) + ' documento(s) novo(s) · ' + (dj.atualizados || 0) + ' processo(s) atualizados';
+    var du = A.datajud || {}, duEst = A.erro ? 'sem acesso ao servidor' : !FT.api ? 'lendo…' : 'complementa quem já está na fonte';
+    var rd = st.ronda, rdEm = rd && (rd.lidoEm || rd.em || rd.quando);
+    var h = '<summary><span class="mf-tt">Fontes</span><span class="mf-sm">' + (FT.lendo ? 'lendo o PJe…' : u && u.ok !== false ? 'PJe lido ' + esc(haQuanto(u.em)) + (u.base ? '' : ' · +' + (u.entraram || 0) + ' −' + (u.sairam || 0)) : 'PJe ainda não lido') + '</span><i class="mf-ch" aria-hidden="true">' + IC('<path d="m6 9 6 6 6-6"/>') + '</i></summary><div class="mf-l">' +
+      linhaF(ICF.pje, 'PJe · tarefas', pjeEst, quandoPje, btPje, 'pje') +
+      linhaF(ICF.ac, 'Acervo fonte', acEst, acQ, '') +
+      linhaF(ICF.dj, 'DJEN', djEst, (dj.em ? 'junção ' + hm(dj.em) + '<br>' : '') + 'diária, ' + esc(dj.horario || '6h40'), '') +
+      linhaF(ICF.du, 'DataJud', duEst, (du.em ? 'última ' + hm(du.em) + '<br>' : '') + (du.prox ? 'próxima ' + hm(du.prox) : 'de 6 em 6 h'), '') +
+      linhaF(ICF.se, 'Sessões · ronda', rdEm ? 'última ronda ' + esc(haQuanto(rdEm)) : 'sem ronda registrada', 'sob pedido', '<button type="button" class="btn line sm" data-mo-ir="pautas" title="Abrir a ronda das sessões">Sessões</button>', '') +
+      linhaF(ICF.pg, 'Painel gerencial', 'carga completa · a única que tira processos da fonte', 'manual, no Caput', '<a class="btn line sm" href="https://www.gabinete-cmt.com/#caput" target="_blank" rel="noopener" title="Abrir o Caput (pílula do acervo: Atualizar e importar)">Caput ↗</a>', '') +
+      '</div>' + (FT.msg ? '<p class="mf-msg" role="status">' + esc(FT.msg) + '</p>' : '');
+    var ab = fontesHost.open; fontesHost.innerHTML = h; fontesHost.open = ab;
+  }
+  function lerPjeAgora() {
+    if (FT.lendo) return; FT.lendo = true; FT.prog = ''; FT.msg = ''; pintarFontes(); if (M.vista === 'tarefas') pintarTarefas();
+    chrome.runtime.sendMessage({ tipo: 'hero-mon-ler' }).then(function (r) {
+      FT.lendo = false; FT.msg = r && r.ok ? 'Leitura feita: ' + r.total + ' processos em ' + r.tarefas + ' tarefas' + (r.base ? ' (primeira leitura: vira a base da comparação).' : ' · ' + r.entraram + ' entrada(s), ' + r.sairam + ' saída(s).') + (r.envio && r.envio.msg ? ' ' + r.envio.msg : '') : 'Não li o PJe: ' + ((r && r.erro) || 'sem resposta');
+      lerFontes(true);
+    }, function (e) { FT.lendo = false; FT.msg = 'Não li o PJe: ' + (e.message || e); pintarFontes(); });
+  }
+  fontesHost.addEventListener('click', function (e) { var b = e.target.closest && e.target.closest('[data-mf]'); if (b && b.dataset.mf === 'ler') { e.preventDefault(); lerPjeAgora(); } });
+  try { chrome.runtime.onMessage.addListener(function (msg) {
+    if (!msg) return;
+    if (msg.tipo === 'hero-mon-retrato') lerFontes();
+    if (msg.tipo === 'hero-acervo-pje-prog' && FT.lendo) { FT.prog = 'tarefa ' + msg.feitas + ' de ' + msg.total + ' · ' + msg.processos + ' processos'; pintarFontes(); }
+  }); } catch (e) {}
+  /* Tarefas: o retrato da última leitura e a diferença para a anterior, por tarefa (entradas primeiro) */
+  var ENTRADA = /^\s*(recebidos da unidade|recebidos com (ed|embargos)|triagem de gabinete|analisar tipo de decis)/i;
+  function pintarTarefas() {
+    if (M.vista !== 'tarefas') return;
+    var st = FT.st || {}, R = st['hero-mon-retrato'], D = st['hero-mon-dif'], H = st['hero-mon-hist'] || [], g = gestorReal();
+    var bt = g ? '<button type="button" class="btn line sm" data-mf="ler"' + (FT.lendo ? ' disabled' : '') + '>' + (FT.lendo ? 'Lendo…' : 'Ler agora') + '</button>' : '';
+    if (!R) { tarHost.innerHTML = '<section class="mo-sec"><div class="mo-h"><p class="mo-eb">Tarefas do PJe</p>' + bt + '</div><p class="muted mo-vz">' + (g ? 'Ainda não há leitura. A leitura automática roda a cada 2 horas, das 7h às 19h, em dias úteis, com o PJe 2º grau aberto neste Chrome; ou use "Ler agora".' : 'A leitura das tarefas é feita no Chrome do gestor.') + '</p></section>'; return; }
+    var P = (D && D.porT) || {}, nomes = Object.keys(R.tarefas || {}).concat(Object.keys(P).filter(function (t) { return !(R.tarefas || {})[t]; }));
+    nomes.sort(function (a, b) { var ea = ENTRADA.test(a) ? 1 : 0, eb = ENTRADA.test(b) ? 1 : 0, da = P[a] ? P[a].entraram.length + P[a].sairam.length : 0, db = P[b] ? P[b].entraram.length + P[b].sairam.length : 0;
+      return eb - ea || db - da || ((R.tarefas[b] || []).length - (R.tarefas[a] || []).length) || a.localeCompare(b); });
+    var lista = function (L, rot) { return L.length ? '<p class="mt-ls"><small>' + rot + '</small>' + L.slice(0, 40).map(function (k) { return '<button type="button" class="lnk mono" data-mo-abrir="' + esc(k) + '" title="Abrir o prontuário">' + esc(fmt(k)) + '</button>'; }).join(' ') + (L.length > 40 ? ' <small>+' + (L.length - 40) + '</small>' : '') + '</p>' : ''; };
+    var linhas = nomes.map(function (t) { var n = (R.tarefas[t] || []).length, p = P[t] || { entraram: [], sairam: [] }, ab = !!FT.aberta[t], mexeu = p.entraram.length || p.sairam.length;
+      return '<li class="mt-i' + (ENTRADA.test(t) ? ' ent' : '') + (n ? '' : ' vz') + '"><button type="button" class="mt-b" data-mt="' + esc(t) + '" aria-expanded="' + ab + '"' + (mexeu ? '' : ' disabled') + '><span class="mt-t">' + esc(String(t).replace(/^\[[^\]]+\]\s*/, '')) + (/^\[/.test(t) ? ' <small>' + esc(/^\[([^\]]+)\]/.exec(t)[1]) + '</small>' : '') + '</span><b class="mt-n">' + n + '</b><span class="mt-d">' + (D && !D.base ? (p.entraram.length ? '<i class="mf-mais">+' + p.entraram.length + '</i>' : '') + (p.sairam.length ? '<i class="mf-menos">−' + p.sairam.length + '</i>' : '') : '') + '</span></button>' +
+        (ab ? '<div class="mt-x">' + lista(p.entraram, 'entraram') + lista(p.sairam, 'saíram') + '</div>' : '') + '</li>'; }).join('');
+    var spark = H.slice(-12).map(function (x) { return '<i title="' + esc(hm(x.em) + ' · ' + x.total + ' processos' + (x.base ? ' (base)' : ' · +' + x.entraram + ' −' + x.sairam) + (x.origem === 'auto' ? ' · automática' : ' · sob pedido')) + '" class="' + (x.incompleto ? 'inc' : '') + '" style="--h:' + Math.min(100, 12 + 8 * ((x.entraram || 0) + (x.sairam || 0))) + '%"></i>'; }).join('');
+    tarHost.innerHTML = '<section class="mo-sec"><div class="mo-h"><p class="mo-eb">Tarefas do PJe · ' + R.total + ' processos em ' + Object.keys(R.tarefas || {}).length + ' tarefas</p>' + bt + '</div>' +
+      '<p class="mo-res">Lido ' + esc(hm(R.em)) + (R.origem === 'auto' ? ' (automática)' : ' (sob pedido)') + (D && !D.base && D.de ? ' · desde ' + esc(hm(D.de)) + ': <b class="mf-mais">+' + D.entraram + '</b> <b class="mf-menos">−' + D.sairam + '</b>' : ' · primeira leitura: vira a base') + (R.incompleto ? ' · <b class="mf-al">leitura incompleta</b>' : '') + '</p>' +
+      (spark ? '<div class="mt-sp" aria-label="Últimas leituras">' + spark + '</div>' : '') +
+      '<ol class="mt-l">' + linhas + '</ol>' + ((R.avisos || []).length ? '<p class="muted mo-vz">' + esc(R.avisos.join(' ')) + '</p>' : '') + '</section>';
+  }
+  tarHost.addEventListener('click', function (e) {
+    var b = e.target.closest && e.target.closest('[data-mt],[data-mf]'); if (!b) return;
+    if (b.dataset.mf === 'ler') { lerPjeAgora(); return; }
+    var t = b.dataset.mt; FT.aberta[t] = !FT.aberta[t]; pintarTarefas();
+  });
+  window.MutaMonitor = { abrir: function () { carregar(); if (LISTAS[M.vista]) lerLista(M.vista); if (M.quemAberto) lerQuem(); if (M.vista !== 'mono') lerFontes(); if (M.vista === 'tarefas') pintarTarefas(); },
     quem: function () { if (!gestorReal()) return; M.quemAberto = !M.quemAberto; if (M.quemAberto) lerQuem(); pintarAbas(); }, quemAberto: function () { return !!M.quemAberto; },
     pautas: function () { carregar(); if (M.vista === 'pautas') { if (window.MutaRonda) MutaRonda.abrir(); if (window.MutaPauta) setTimeout(function () { MutaPauta.abrir(); }, 0); lerDuvidas(); } },
     pintar: pintar, lista: function () { return listaTodas(); },

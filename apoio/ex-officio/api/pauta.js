@@ -1,5 +1,6 @@
 /* GET  /api/pauta?mono=1                      monocráticas (ver _mono.js)
    GET|POST /api/pauta?chegadas=1               chegadas ao gabinete vistas pela extensão na lista do PJe (só o gestor; ver _chegadas.js)
+   GET|POST /api/pauta?fontes=1[&carga=1]     Monitoramento › Fontes: estado das fontes; carga da leitura do PJe pela HERO (só o gestor; ver _fontes.js)
    GET  /api/pauta?data=AAAA-MM-DD            pauta da sessão (itens e pré-pauta)
    POST /api/pauta?data=AAAA-MM-DD  {cnj, lista, campos}   grava campos de um processo, num commit, com nova tentativa se o arquivo mudou;
                                                           o mesmo commit leva os campos à ficha do processo em acervo/operacional.json
@@ -111,6 +112,7 @@ module.exports = async (req, res) => {
   if (req.query.fichas) return FICHA.resumos(req, res, u);
   if (req.query.etiquetas) return FICHA.etiquetasGab(req, res, u);
   if (req.query.chegadas) return require('./_chegadas')(req, res, u);
+  if (req.query.fontes) return require('./_fontes')(req, res, u);
   if (req.query.ficha) return FICHA(req, res, u);
   if (req.query.prontuario) return require('./_prontuario')(req, res, u);
   if (req.query.sigilo) return require('./_sigilo')(req, res, u, FICHA.fonteDe);

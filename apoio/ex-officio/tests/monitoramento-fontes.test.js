@@ -1,0 +1,72 @@
+'use strict';
+/* HERO 0.88.34 · Monitoramento focado no PJe (pedido do gestor, 12/12/2026): leitura automática e sob pedido das tarefas,
+   retrato e diferença, faixa das Fontes e envio ao acervo fonte com a trava dos 80% (só o gestor). */
+const { test } = require('node:test'), assert = require('node:assert/strict'), fs = require('node:fs'), path = require('node:path'), vm = require('node:vm');
+const root = path.resolve(__dirname, '../../..'), ler = (p) => fs.readFileSync(path.join(root, p), 'utf8');
+const api = (f) => path.join(root, 'apoio/ex-officio/api', f);
+
+function comLib(lib, fn) {
+  const fPath = api('_fontes.js'), libPath = api('_lib.js'), salvo = [require.cache[fPath], require.cache[libPath]];
+  require.cache[libPath] = { id: libPath, filename: libPath, exports: lib, loaded: true };
+  delete require.cache[fPath];
+  try { return fn(require(fPath)); } finally { [fPath, libPath].forEach((p, i) => { if (salvo[i]) require.cache[p] = salvo[i]; else delete require.cache[p]; }); }
+}
+function res() { const r = { code: 0, body: null, h: {} }; r.setHeader = (k, v) => { r.h[k] = v; }; r.status = (c) => { r.code = c; return r; }; r.json = (b) => { r.body = b; return r; }; return r; }
+const linha = (n, t) => ({ 'Número do Processo': '50000' + String(n).padStart(2, '0') + '-11.2024.4.03.0000', Tarefa: t, Classe: 'ApCiv' });
+
+test('envio ao acervo: só o gestor; trava a leitura incompleta e a de menos de 80% da fonte; grava a carga "lista de tarefa"', async () => {
+  const commits = [];
+  const lib = { gestor: (u) => u === 'Bruno', lerJson: async () => { const e = new Error('404'); e.status = 404; throw e; },
+    lerGrande: async () => ({ txt: JSON.stringify({ registros: new Array(10).fill({}) }) }), commitArquivos: async (a, m) => { commits.push({ a, m }); return {}; }, gh: async () => [] };
+  await comLib(lib, async (H) => {
+    let r = res(); await H({ method: 'POST', query: { fontes: '1', carga: '1' }, body: { linhas: [linha(1, 'A')] } }, r, 'Fulano');
+    assert.equal(r.code, 403);
+    r = res(); await H({ method: 'POST', query: { fontes: '1', carga: '1' }, body: { incompleto: true, linhas: [linha(1, 'A')] } }, r, 'Bruno');
+    assert.equal(r.code, 409); assert.equal(r.body.trava, 'incompleta');
+    r = res(); await H({ method: 'POST', query: { fontes: '1', carga: '1' }, body: { linhas: [1, 2, 3, 4, 5, 6, 7].map((n) => linha(n, 'A')) } }, r, 'Bruno');
+    assert.equal(r.code, 409); assert.equal(r.body.trava, '80');
+    assert.equal(commits.length, 0);
+    r = res(); await H({ method: 'POST', query: { fontes: '1', carga: '1' }, body: { origem: 'auto', lidoEm: '2026-12-12T12:00:00Z', linhas: [1, 2, 3, 4, 5, 6, 7, 8].map((n) => linha(n, n < 5 ? 'A' : 'B')) } }, r, 'Bruno');
+    assert.equal(r.code, 200); assert.equal(commits.length, 1);
+    const carga = JSON.parse(commits[0].a.find((x) => /^acervo\/entrada\/.+-hero\.json$/.test(x.path)).txt);
+    assert.equal(carga.schema, 'gabA.acervo.carga'); assert.equal(carga.versao, 2);
+    assert.equal(carga.arquivos[0].tipo, 'pje'); assert.equal(carga.arquivos[0].papel, 'tarefa', 'só atualiza: ninguém sai da fonte');
+    assert.equal(carga.arquivos[0].linhas.length, 8);
+    const reg = JSON.parse(commits[0].a.find((x) => x.path === 'apoio/fontes-pje.json').txt);
+    assert.equal(reg.ultimo.origem, 'auto'); assert.equal(reg.ultimo.tarefas, 2);
+  });
+});
+
+test('DataJud: próxima rodada nos horários do acervo-fonte.yml', () => {
+  comLib({}, (H) => {
+    assert.equal(H.proxDatajud(Date.parse('2026-12-12T07:00:00Z')), '2026-12-12T12:13:00.000Z');
+    assert.equal(H.proxDatajud(Date.parse('2026-12-12T23:00:00Z')), '2026-12-13T00:13:00.000Z');
+  });
+  assert.match(ler('.github/workflows/acervo-fonte.yml'), /cron: '13 0,6,12,18 \* \* \*'/);
+});
+
+test('leitura automática: alarme de 2 h, dias úteis das 7h às 19h, só o gestor; retrato e diferença por tarefa', () => {
+  const src = ler('extensao/monitor-fundo.js');
+  assert.ok(ler('extensao/fundo.js').includes("importScripts('monitor-fundo.js')"));
+  const ctx = { self: {}, chrome: { alarms: { onAlarm: { addListener() {} }, create() {}, get: () => Promise.resolve({}) }, runtime: { onInstalled: { addListener() {} }, onStartup: { addListener() {} }, onMessage: { addListener() {} } } }, Promise, Date, Object };
+  vm.createContext(ctx); vm.runInContext(src, ctx);
+  const M = ctx.self.HeroMonPje;
+  assert.equal(M.PERIODO, 120); assert.equal(M.H_INI, 7); assert.equal(M.H_FIM, 19);
+  assert.equal(M.horaUtil(new Date(2026, 11, 14, 8, 0)), true, 'segunda 8h');
+  assert.equal(M.horaUtil(new Date(2026, 11, 14, 19, 5)), false, 'depois das 19h');
+  assert.equal(M.horaUtil(new Date(2026, 11, 12, 10, 0)), false, 'sábado');
+  const d = M.diferenca({ em: 'a', tarefas: { A: ['1', '2'], B: ['3'] } }, { em: 'b', tarefas: { A: ['2', '4'], C: ['3'] } });
+  assert.deepEqual([d.porT.A.entraram, d.porT.A.sairam, d.porT.B.sairam, d.porT.C.entraram], [['4'], ['1'], ['3'], ['3']]);
+  assert.equal(d.entraram, 2); assert.equal(d.sairam, 2); assert.equal(d.base, false);
+  assert.equal(M.diferenca(null, { em: 'b', tarefas: { A: ['1'] } }).base, true, 'a primeira leitura vira a base');
+  assert.ok(src.includes("'/api/pauta?fontes=1&carga=1'") && src.includes('soGestor()'));
+  assert.ok(src.includes('ENTRADA.test(t)') && src.includes('chegadas(ks, tx, t, {}, dt)'), 'entradas só nas tarefas de entrada, pelas chegadas');
+  assert.ok(!/movimentar\.seam|assinar|gravarNoPje/i.test(src.replace(/\/\*[\s\S]*?\*\//g, '')), 'só lê no PJe');
+});
+
+test('painel: Monitoramento = Entradas · Tarefas · Sessões · Vigiados; Monocráticas nas Deliberações; faixa das Fontes', () => {
+  const g = ler('extensao/painel-gabinete.js'), m = ler('extensao/monitor.js');
+  assert.ok(g.includes("['tarefas', 'Tarefas'") && g.includes("['vig', 'Vigiados'") && g.includes("return vista() === 'mono' ? 'cl' : 'mon'"));
+  assert.ok(m.includes("fontesHost.id = 'mon-fontes'") && m.includes("tipo: 'hero-mon-ler'") && m.includes("'/api/pauta?fontes=1'"));
+  assert.ok(ler('apoio/ex-officio/api/pauta.js').includes("if (req.query.fontes) return require('./_fontes')(req, res, u);"));
+});

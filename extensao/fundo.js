@@ -166,7 +166,7 @@ function urgente(M) { return M.some(function (m) { return !/^(pessoa idosa|prior
    Mapa de tarefas da Enciclopédia (apoio/enciclopedia.json › mapaFluxos): Recebidos da unidade, Triagem de Gabinete,
    Analisar tipo de decisão e Recebidos com ED. Assinar ato, sessão e sobrestados não são entrada. */
 var TAREFA_ENTRADA = /^\s*(recebidos da unidade|recebidos com (ed|embargos)|triagem de gabinete|analisar tipo de decis)/i;
-function chegadas(cnjs, textos, tarefa, R) {
+function chegadas(cnjs, textos, tarefa, R, dtCheg) { /* 0.88.34: dtCheg = data de chegada por número (leitura automática do Monitoramento) */
   if (tarefa && !TAREFA_ENTRADA.test(tarefa)) return Promise.resolve();
   return chrome.storage.local.get(['muta-gestor', 'muta-monitor', 'muta-vistos', 'muta-chegadas', 'muta-prazos']).then(function (o) {
     if (!o['muta-gestor'] && !o['muta-monitor']) return;
@@ -174,7 +174,7 @@ function chegadas(cnjs, textos, tarefa, R) {
     var V = o['muta-vistos'] || {}, agora = new Date().toISOString(), L = o['muta-chegadas'] || [], novos = [];
     cnjs.forEach(function (k) {
       if (V[k]) return; V[k] = agora.slice(0, 10);
-      var r = R[k] || null, entrou = r && r.desde ? Date.parse(r.desde) : NaN, dias = diasDoCartao(textos[k] || '');
+      var r = R[k] || null, entrou = r && r.desde ? Date.parse(r.desde) : dtCheg && dtCheg[k] ? Date.parse(dtCheg[k] + 'T12:00:00Z') : NaN, dias = diasDoCartao(textos[k] || '');
       /* chegou: o cartão mostra só datas recentes (entrada na tarefa, último movimento e conclusão em até 2 dias) */
       var novo = dias.length ? Math.max.apply(null, dias) <= 2 : (isFinite(entrou) && Date.now() - entrou <= 2 * 864e5);
       if (!novo) return;
@@ -386,3 +386,4 @@ chrome.runtime.onMessage.addListener(function (msg, sender, responder) {
   }).then(function (j) { return lerCmt(true).then(function (v) { responder({ ok: true, r: j, dados: v }); }); }, function (e) { responder({ erro: e && e.message || String(e) }); });
   return true;
 });
+try { importScripts('monitor-fundo.js'); } catch (e) {} /* 0.88.34 · Monitoramento: leitura automática e sob pedido das tarefas do PJe */

@@ -3958,3 +3958,50 @@ html body #gab#gab .hp-cab2 .hp-et-abas>.hp-tabs>.hp-tab2>small{display:block!im
 html body #gab#gab .hp-cab2 .hp-et-abas>.hp-tabs>.hp-tab2>small *{display:inline!important}
 html body #gab#gab .hp-cab2 .hp-et-abas>.hp-tabs>.hp-tab2 .hp-tab2-h{flex-wrap:nowrap!important}
 html body #gab#gab .hp-cab2 .hp-et-abas>.hp-tabs>.hp-tab2 .hp-tab2-n{letter-spacing:.06em!important;flex:none}
+/* 0.88.34 (pedido do gestor) · Monitoramento focado no PJe: faixa das Fontes, subaba Tarefas e o filtro dos Vigiados */
+#mon-fontes.mon-fontes{margin:0 0 10px;border:1px solid var(--p53-line,#d8d3c6);border-radius:8px;background:var(--card,#fff)}
+#mon-fontes>summary{list-style:none;display:flex;align-items:center;gap:8px;padding:7px 10px;cursor:pointer}
+#mon-fontes>summary::-webkit-details-marker{display:none}
+#mon-fontes .mf-tt{font:600 9.5px/1 var(--cmt-mono,ui-monospace,monospace);letter-spacing:.12em;text-transform:uppercase;color:var(--p53-gold,#a57829)}
+#mon-fontes .mf-sm{font:400 11px/1.3 var(--cmt-font,Inter,system-ui,sans-serif);color:var(--cmt-muted,#5b666a);min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#mon-fontes .mf-ch{margin-left:auto;display:grid;place-items:center;color:var(--cmt-muted,#5b666a);transition:transform .15s}
+#mon-fontes[open] .mf-ch{transform:rotate(180deg)}
+#mon-fontes .mf-l{border-top:1px solid var(--p53-line,#d8d3c6)}
+#mon-fontes .mf-r{display:grid;grid-template-columns:24px minmax(0,1fr) auto auto;gap:4px 8px;align-items:center;padding:6px 10px;border-top:1px dashed #ebe7dc}
+#mon-fontes .mf-r:first-child{border-top:0}
+#mon-fontes .mf-ic{display:grid;place-items:center;width:24px;height:24px;border:1px solid var(--p53-line,#d8d3c6);border-radius:5px;color:var(--cmt-green,#235a55);background:#fafaf8}
+#mon-fontes .mf-b{display:flex;flex-direction:column;min-width:0}
+#mon-fontes .mf-b>b{font:600 11.5px/1.25 var(--cmt-font,Inter,system-ui,sans-serif);color:var(--cmt-ink,#203b39)}
+#mon-fontes .mf-e{font:400 10.5px/1.35 var(--cmt-font,Inter,system-ui,sans-serif);color:var(--cmt-muted,#5b666a);overflow-wrap:anywhere}
+#mon-fontes .mf-q{font:500 9.5px/1.4 var(--cmt-mono,ui-monospace,monospace);letter-spacing:.02em;color:var(--cmt-muted,#5b666a);text-align:right;white-space:nowrap}
+#mon-fontes .mf-r .btn{height:24px;padding:0 8px;font-size:11px;white-space:nowrap}
+#mon-fontes .mf-msg{margin:0;padding:6px 10px;border-top:1px solid var(--p53-line,#d8d3c6);font-size:11px;color:var(--cmt-ink,#203b39);background:#fbf7ec}
+:is(#mon-fontes,#mon-tarefas) .mf-mais{color:#28744b;font-style:normal}:is(#mon-fontes,#mon-tarefas) .mf-menos{color:#a7433d;font-style:normal}
+:is(#mon-fontes,#mon-tarefas) .mf-al{color:#a7433d}:is(#mon-fontes,#mon-tarefas) .mf-ok{color:#28744b}
+#mon-tarefas .mt-sp{display:flex;align-items:flex-end;gap:3px;height:22px;margin:2px 0 8px}
+#mon-tarefas .mt-sp i{flex:1 1 0;max-width:16px;height:var(--h);background:color-mix(in srgb,var(--cmt-green,#235a55) 45%,#fff);border-radius:2px 2px 0 0}
+#mon-tarefas .mt-sp i.inc{background:#e2b5ae}
+#mon-tarefas ol.mt-l{list-style:none;margin:0;padding:0;border:1px solid var(--p53-line,#d8d3c6);border-radius:8px;background:var(--card,#fff)}
+#mon-tarefas .mt-i{border-top:1px solid #efece4}#mon-tarefas .mt-i:first-child{border-top:0}
+#mon-tarefas .mt-i.ent{box-shadow:inset 3px 0 0 var(--p53-gold,#a57829)}
+#mon-tarefas .mt-i.vz{opacity:.55}
+#mon-tarefas .mt-b{all:unset;box-sizing:border-box;display:grid;grid-template-columns:minmax(0,1fr) 40px 64px;gap:8px;align-items:center;width:100%;padding:6px 10px;cursor:pointer}
+#mon-tarefas .mt-b:disabled{cursor:default}
+#mon-tarefas .mt-b:not(:disabled):hover{background:#faf8f2}
+#mon-tarefas .mt-t{font:500 11.5px/1.3 var(--cmt-font,Inter,system-ui,sans-serif);color:var(--cmt-ink,#203b39);min-width:0;overflow-wrap:anywhere}
+#mon-tarefas .mt-t small{font:600 8.5px var(--cmt-mono,ui-monospace,monospace);letter-spacing:.08em;text-transform:uppercase;color:var(--cmt-muted,#5b666a)}
+#mon-tarefas .mt-n{font:700 12px/1 var(--cmt-mono,ui-monospace,monospace);text-align:right;color:var(--cmt-ink,#203b39)}
+#mon-tarefas .mt-d{display:flex;gap:6px;justify-content:flex-end;font:700 10.5px/1 var(--cmt-mono,ui-monospace,monospace)}
+#mon-tarefas .mt-x{padding:0 10px 8px}
+#mon-tarefas .mt-ls{margin:4px 0 0;font-size:11px;line-height:1.7}
+#mon-tarefas .mt-ls small{display:inline-block;min-width:56px;font:600 9px var(--cmt-mono,ui-monospace,monospace);letter-spacing:.08em;text-transform:uppercase;color:var(--cmt-muted,#5b666a)}
+#mon-lista .mo-vig{display:flex;gap:0;margin:0 0 10px;border:1px solid var(--p53-line,#d8d3c6);border-radius:6px;overflow:hidden;background:var(--card,#fff)}
+#mon-lista .mo-vig button{all:unset;box-sizing:border-box;flex:1 1 0;text-align:center;padding:6px 4px;font:600 11px/1.2 var(--cmt-font,Inter,system-ui,sans-serif);color:var(--cmt-muted,#5b666a);cursor:pointer;border-left:1px solid var(--p53-line,#d8d3c6)}
+#mon-lista .mo-vig button:first-child{border-left:0}
+#mon-lista .mo-vig button[aria-selected=true]{color:var(--cmt-ink,#203b39);box-shadow:inset 0 -2px 0 var(--p53-gold,#a57829);background:#faf8f2}
+#mon-lista .mo-vig button i{font:700 10px var(--cmt-mono,ui-monospace,monospace);font-style:normal;color:var(--p53-gold,#a57829)}
+html[data-tema=escuro] :is(#mon-fontes,#mon-tarefas ol.mt-l,#mon-lista .mo-vig){background:#10222e;border-color:#24404f}
+html[data-tema=escuro] #mon-fontes .mf-ic{background:#0d1d27;border-color:#24404f;color:#6eba8a}
+html[data-tema=escuro] #mon-fontes .mf-r{border-top-color:#1e3747}
+html[data-tema=escuro] #mon-fontes .mf-msg{background:#16303f;color:#ebeff1}
+html[data-tema=escuro] :is(#mon-fontes .mf-b>b,#mon-tarefas .mt-t,#mon-tarefas .mt-n){color:#ebeff1}
