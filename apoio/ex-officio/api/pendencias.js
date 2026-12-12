@@ -110,11 +110,13 @@ function prepararRevisao(b,reg,u,podeDesignar){
  const cnj=String(b.cnj||''),n=dg(cnj),p=reg.producao||{},t=reg.triagem||{};
  if(n.length!==20)throw Object.assign(Error('Processo inválido.'),{status:400});
  const assignee=String(b.assignee||u).trim();
- if(!assignee||(!podeDesignar&&L.norm(assignee)!==L.norm(u))||(podeDesignar&&![u,p.CORRETOR,p.SERVIDOR].filter(Boolean).some(v=>L.norm(v)===L.norm(assignee))))throw Object.assign(Error('Responsável não autorizado para esta revisão.'),{status:403});
+ /* 0.84.3: quem minutou o processo pode encaminhar a revisão a quem foi designado para a correção (registrar a minuta) */
+ const minutante=p.SERVIDOR&&L.norm(p.SERVIDOR)===L.norm(u),aoCorretor=!!p.CORRETOR&&L.norm(assignee)===L.norm(p.CORRETOR);
+ if(!assignee||(!podeDesignar&&L.norm(assignee)!==L.norm(u)&&!(minutante&&aoCorretor))||(podeDesignar&&![u,p.CORRETOR,p.SERVIDOR].filter(Boolean).some(v=>L.norm(v)===L.norm(assignee))))throw Object.assign(Error('Responsável não autorizado para esta revisão.'),{status:403});
  const raw=Array.isArray(b.apontamentos)?b.apontamentos:[],codes=Array.from(new Set(raw.filter(x=>typeof x==='string'&&/^[A-Za-z0-9_-]{1,80}$/.test(x)))).slice(0,40);
  const pd=String(t['O que falta sanar']||'').split(/\n+/).filter(x=>x.trim()&&!/^\s*✓/.test(x)).length;
  const ic=String(t.Intercorrências||'').split(/\n+/).filter(x=>x.trim()&&!/^\s*✓/.test(x)).length;
- if(!codes.length&&!pd&&!ic)throw Object.assign(Error('Nenhum apontamento ou pendência em aberto.'),{status:400});
+ if(!codes.length&&!pd&&!ic&&!aoCorretor)throw Object.assign(Error('Nenhum apontamento ou pendência em aberto.'),{status:400});
  return {origem:'conformidade',origemChave:'rev:'+n,title:'Revisão de conformidade · '+cnj,description:['Conferir os apontamentos encaminhados no Corretor/Gerador e a ficha do processo.','Referências de conferência: '+(codes.join(', ')||'sem apontamentos selecionados')+'.','Pendências da ficha no encaminhamento: '+pd+'; intercorrências: '+ic+'.','A conclusão da diligência não resolve automaticamente sinalizações nem autoriza liberação.'].join('\n').slice(0,2000),assignee,urgency:'Média',dueDate:'',numero:cnj,sessao:'',stage:'todo',revisao:{codigos:codes,pendencias:pd,intercorrencias:ic}};
 }
 function revisaoAtiva(registros,chave){return (registros||[]).find(t=>!t.excluida&&t.origem==='conformidade'&&t.origemChave===chave&&t.stage!=='done');}

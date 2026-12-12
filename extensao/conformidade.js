@@ -95,7 +95,9 @@ function comandoRevisao(host,opcoes){
  var root=document.createElement('details');root.className='hero-revisao-command';var title=document.createElement('summary');title.textContent='Encaminhar revisão';root.append(title);var body=document.createElement('div');body.className='hero-revisao-body';root.append(body);host.append(root);
  function el(t,v){var n=document.createElement(t);if(v!=null)n.textContent=v;return n;}
  var op=G.op&&G.op()||{},prod=op.producao||{},select=el('select');select.setAttribute('aria-label','Responsável pela revisão');
- Array.from(new Set([u.usuario].concat(u.gestor||u.perfil==='desembargador'?[prod.CORRETOR,prod.SERVIDOR]:[]).filter(Boolean))).forEach(function(v){var o=el('option',v);o.value=v;select.append(o);});
+ /* 0.84.3: quem minutou encaminha a quem foi designado para a correção (primeira opção) */
+ var minut=prod.SERVIDOR&&String(prod.SERVIDOR).toLowerCase()===String(u.usuario).toLowerCase();
+ Array.from(new Set((minut&&prod.CORRETOR?[prod.CORRETOR]:[]).concat([u.usuario]).concat(u.gestor||u.perfil==='desembargador'?[prod.CORRETOR,prod.SERVIDOR]:[]).filter(Boolean))).forEach(function(v){var o=el('option',v);o.value=v;select.append(o);});
  var lbl=el('label','Responsável');lbl.append(select);body.append(lbl);
  var L=(opcoes||[]).filter(function(x){return x.sev==='alta'||x.sev==='media';}).slice(0,40),checks=[];
  L.forEach(function(x){var lab=el('label'),cb=el('input');cb.type='checkbox';cb.checked=true;checks.push({cb:cb,regra:x.regra});lab.append(cb,el('span',x.msg));body.append(lab);});
@@ -109,10 +111,16 @@ function comandoRevisao(host,opcoes){
 /* ---------- 0.83.13 · faixa dividida: Conformidade | Indicar dúvida · Encaminhar revisão (cada um com o seu painel) ---------- */
 var ICO = {
   rev: '<svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h12"/><path d="M12 6l6 6-6 6"/><path d="M20 5v14"/></svg>',
-  duv: '<svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .9-1 1.6V14"/><path d="M12 17.5h.01"/></svg>'
+  duv: '<svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .9-1 1.6V14"/><path d="M12 17.5h.01"/></svg>',
+  dev: '<svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 14L4 9l5-5"/><path d="M4 9h10a6 6 0 0 1 0 12h-3"/></svg>'
 };
-var ACAO_ROT = { duv: 'Indicar dúvida', rev: 'Encaminhar revisão' };
+var ACAO_ROT = { duv: 'Indicar dúvida', rev: 'Encaminhar revisão', dev: 'Devolutiva da revisão' };
+/* 0.83.23 (pedido do gestor): Indicar dúvida e Encaminhar revisão saíram desta faixa; são botões redondos nas Etapas do
+   prontuário, entre Minuta e Correção (gabinete.js › hpAcoes), com a devolutiva da revisão e o "ao corretor".
+   O painel de cada ação continua aqui (acaoCard), servido por MutaConformidade.acaoEm. */
+var FAIXA_ACOES = false;
 function faixaAcoes() {
+  if (!FAIXA_ACOES) return;
   var w = $('min-conf'), sm = w && w.querySelector(':scope>summary'); if (!sm || sm.querySelector('.cf-acoes')) return;
   var g = document.createElement('span'); g.className = 'cf-acoes'; g.setAttribute('role', 'group'); g.setAttribute('aria-label', 'Indicar dúvida ou encaminhar revisão');
   g.innerHTML = ['duv', 'rev'].map(function (k) { return '<button type="button" class="cf-ac" data-cf-acao="' + k + '" title="' + ACAO_ROT[k] + '" aria-label="' + ACAO_ROT[k] + '" aria-pressed="false">' + ICO[k] + '</button>'; }).join('');
@@ -144,33 +152,80 @@ function ctxProc() {
   var gc = Gb && (typeof Gb.cnj === 'function' ? Gb.cnj() : Gb.cnj);
   return { cnj: (cf && cf.cnj) || gc || '', prod: op.producao || {}, sessao: String((op.pauta || {})['Sessão original'] || '').slice(0, 10) };
 }
-function acaoCard(itens, host) {
-  if (!K.acao || !host) return;
+function acaoCard(itens, host, kk, fim, info) {
+  var acao = kk || K.acao; if (!acao || !host) return;
+  fim = fim || function (msg) { K.acao = ''; K.msgAcao = msg; faixaSync(); pintarAcao(); };
   var ss = window.MutaSessao, u = ss && ss.estado && ss.estado(), c = ctxProc();
   var card = document.createElement('section'); card.className = 'cf-acao-card card';
   var fechar = '<button type="button" class="lnk cf-acao-x" data-cf-fechar>fechar</button>';
   if (!u || u.estado !== 'on' || (window.MUTA_WEB && window.MUTA_WEB.leitura)) { card.innerHTML = '<p class="muted">Entre no Ex Officio para encaminhar.</p>' + fechar; host.append(card); return; }
-  if (!c.cnj) { card.innerHTML = '<p class="muted">Abra um processo para ' + (K.acao === 'rev' ? 'encaminhar a revisão' : 'indicar a dúvida') + '.</p>' + fechar; host.append(card); return; }
-  if (K.acao === 'rev') {
+  if (!c.cnj) { card.innerHTML = '<p class="muted">Abra um processo para ' + ({ rev: 'encaminhar a revisão', dev: 'devolver a minuta', duv: 'indicar a dúvida' }[acao]) + '.</p>' + fechar; host.append(card); return; }
+  if (acao === 'rev') {
     card.innerHTML = '<div class="cf-acao-h"><b>' + ICO.rev + ' Encaminhar revisão</b>' + fechar + '</div>';
     host.append(card); comandoRevisao(card, itens);
     var d = card.querySelector('.hero-revisao-command'); if (d) d.open = true; else card.insertAdjacentHTML('beforeend', '<p class="muted">Sem o que encaminhar: confira a ficha do processo.</p>');
     return;
   }
-  var nomes = [['CM', 'Desembargador'], [c.prod.CORRETOR, 'correção'], [c.prod.SERVIDOR, 'minuta']].filter(function (x) { return x[0] && x[0] !== u.usuario; });
-  card.innerHTML = '<div class="cf-acao-h"><b>' + ICO.duv + ' Indicar dúvida</b>' + fechar + '</div>' +
-    '<form class="cf-acao-f"><p class="muted">' + esc(c.cnj) + '</p>' +
-    '<label>Para<select name="para">' + nomes.map(function (x) { return '<option value="' + esc(x[0]) + '">' + esc(x[0] === 'CM' ? 'Desembargador' : x[0] + ' (' + x[1] + ')') + '</option>'; }).join('') + '<option value="">equipe (sem responsável)</option></select></label>' +
-    '<label>Dúvida<textarea name="tx" rows="3" maxlength="1800" required placeholder="Descreva a dúvida de forma objetiva"></textarea></label>' +
-    '<div class="cf-acao-b"><button type="submit" class="btn solid sm">Registrar dúvida</button><small role="status"></small></div></form>';
+  if (acao === 'dev') {
+    /* devolutiva da revisão: quem corrige devolve a minuta a quem minutou, com o que ajustar (vira diligência) */
+    var pm = [[c.prod.SERVIDOR, 'minuta'], [c.prod.CORRETOR, 'correção']].filter(function (x) { return x[0] && x[0] !== u.usuario; });
+    card.innerHTML = '<div class="cf-acao-h"><b>' + ICO.dev + ' Devolutiva da revisão</b>' + fechar + '</div>' +
+      '<form class="cf-acao-f cf-dq-f">' +
+      '<label class="cf-dq-l">Para<select name="para">' + pm.map(function (x) { return '<option value="' + esc(x[0]) + '">' + esc(x[0] + ' (' + x[1] + ')') + '</option>'; }).join('') + '<option value="">equipe (sem responsável)</option></select></label>' +
+      '<textarea name="tx" rows="3" maxlength="1800" required placeholder="O que ajustar na minuta"></textarea>' +
+      '<div class="cf-dq-b"><small role="status"></small><button type="button" class="btn line sm" data-cf-fechar>Cancelar</button><button type="submit" class="btn solid sm">✓ Enviar devolutiva</button></div></form>';
+    host.append(card);
+    card.querySelector('form').addEventListener('submit', function (e) {
+      e.preventDefault(); var f = e.target, tx = String(f.tx.value || '').trim(), msg = f.querySelector('[role=status]'), bt = f.querySelector('[type=submit]');
+      if (!tx) return;
+      bt.disabled = true; msg.textContent = 'Gravando…';
+      ss.api('/api/pendencias', { method: 'POST', body: JSON.stringify({ title: ('Devolutiva da revisão · ' + c.cnj).slice(0, 200), razao: 'Devolutiva da revisão', description: tx, assignee: f.para.value, urgency: 'Média', numero: c.cnj, sessao: c.sessao || '', stage: 'todo' }) })
+        .then(function () { fim('Devolutiva enviada' + (f.para.value ? ' para ' + f.para.value : '') + '; está nas Diligências.'); },
+          function (er) { bt.disabled = false; msg.textContent = 'Não gravou: ' + (er.message || er); });
+    });
+    return;
+  }
+  /* 0.84.4 (pedido do gestor) · o "?" das Etapas registra, como o diálogo do item da pauta no Ex Officio: dúvida para a equipe,
+     pedido de retirada de pauta, pedido de adiamento (estes só com o processo em pauta) e solicitação de inclusão em mesa.
+     Dúvida e pedidos vão ao quadro (/api/pendencias; os pedidos com "Pedido de retirada/adiamento" no título, que o relator
+     aprecia); a inclusão em mesa vai às solicitações do processo (origem.Solicitações manuais), que o Monitoramento lê. */
+  var I = info || {}, Gb = window.MutaGabinete, emPauta = !!(I.sessao && I.item);
+  var nomes = [[c.prod.SERVIDOR, 'minuta'], [c.prod.CORRETOR, 'correção'], ['CM', 'Desembargador']].filter(function (x) { return x[0] && x[0] !== u.usuario; });
+  var dd = function (v) { v = String(v || '').slice(0, 10); return /^\d{4}-\d{2}-\d{2}$/.test(v) ? v.split('-').reverse().join('/') : v; };
+  card.className += ' cf-dq';
+  /* 0.84.5: sem repetir o número, o assunto e as pessoas (já estão no cartão do processo, logo acima) */
+  card.innerHTML = '<div class="cf-acao-h"><b>' + ICO.duv + ' Dúvida ou pedido</b>' + (emPauta ? '<small class="cf-dq-m">item ' + esc(I.item) + ' · sessão de ' + dd(I.sessao) + '</small>' : '') + fechar + '</div>' +
+    '<form class="cf-acao-f cf-dq-f"><label class="cf-dq-l">Registrar<select name="tipo"><option value="duvida">Dúvida para a equipe</option>' +
+      (emPauta ? '<option value="retirada">Pedido de retirada de pauta</option><option value="adiamento">Pedido de adiamento</option>' : '') +
+      '<option value="mesa">Solicitação de inclusão em mesa</option></select></label>' +
+    '<label class="cf-dq-l" data-dq="para">Para<select name="para">' + nomes.map(function (x) { return '<option value="' + esc(x[0]) + '">' + esc(x[0] === 'CM' ? 'Desembargador' : x[0] + ' (' + x[1] + ')') + '</option>'; }).join('') + '<option value="">equipe (sem responsável)</option></select></label>' +
+    '<label class="cf-dq-l" data-dq="razao" hidden>Razão (curta)<input name="razao" maxlength="90" placeholder="ex.: aguardar parecer do MPF"></label>' +
+    '<label class="cf-dq-l" data-dq="ses" hidden>Sessão pretendida<input name="ses" type="date"></label>' +
+    '<textarea name="tx" rows="3" maxlength="1800" placeholder="Descreva de forma objetiva"></textarea>' +
+    '<div class="cf-dq-b"><small role="status"></small><button type="button" class="btn line sm" data-cf-fechar>Cancelar</button><button type="submit" class="btn solid sm">✓ Registrar</button></div></form>';
   host.append(card);
-  card.querySelector('form').addEventListener('submit', function (e) {
-    e.preventDefault(); var f = e.target, tx = String(f.tx.value || '').trim(), msg = f.querySelector('[role=status]'), bt = f.querySelector('[type=submit]');
-    if (!tx) return;
+  var f = card.querySelector('form'), sl = f.tipo;
+  function ajusta() { var t = sl.value; card.querySelector('[data-dq=para]').hidden = t !== 'duvida'; card.querySelector('[data-dq=razao]').hidden = !(t === 'retirada' || t === 'adiamento'); card.querySelector('[data-dq=ses]').hidden = t !== 'mesa' && t !== 'adiamento';
+    f.tx.placeholder = t === 'duvida' ? 'Descreva a dúvida de forma objetiva' : t === 'mesa' ? 'Por que levar em mesa (ex.: urgência, liminar)' : 'Texto do pedido ao Desembargador'; }
+  sl.onchange = ajusta; ajusta();
+  f.addEventListener('submit', function (e) {
+    e.preventDefault(); var t = sl.value, tx = String(f.tx.value || '').trim(), rz = String(f.razao.value || '').trim(), msg = f.querySelector('[role=status]'), bt = f.querySelector('[type=submit]');
+    if (!tx) { msg.textContent = 'Escreva o texto.'; return; }
+    if ((t === 'retirada' || t === 'adiamento') && !rz) { msg.textContent = 'Escreva a razão do pedido.'; return; }
     bt.disabled = true; msg.textContent = 'Gravando…';
-    ss.api('/api/pendencias', { method: 'POST', body: JSON.stringify({ title: ('Dúvida · ' + c.cnj).slice(0, 200), razao: '', description: tx, assignee: f.para.value, urgency: 'Média', numero: c.cnj, sessao: '', stage: 'todo' }) })
-      .then(function () { K.acao = ''; K.msgAcao = 'Dúvida registrada' + (f.para.value ? ' para ' + (f.para.value === 'CM' ? 'o Desembargador' : f.para.value) : '') + '; está nas Diligências.'; faixaSync(); pintarAcao(); },
-        function (er) { bt.disabled = false; msg.textContent = 'Não gravou: ' + (er.message || er); });
+    var feito;
+    if (t === 'mesa') {
+      if (!Gb || !Gb.marcar || !Gb.V) { bt.disabled = false; msg.textContent = 'Ficha do processo indisponível.'; return; }
+      var L = []; try { L = JSON.parse(String(Gb.V('origem', 'Solicitações manuais') || '[]')); } catch (er) {} if (!Array.isArray(L)) L = [];
+      L.push({ id: Date.now().toString(36) + '-' + Math.random().toString(36).slice(2, 8), tipo: 'Inclusão em mesa', solicitante: u.usuario || '', descricao: tx, justificativa: tx, data: new Date().toISOString().slice(0, 10), sessaoPretendida: f.ses.value || '', autor: u.usuario || '', estado: 'Pendente', criadoEm: new Date().toISOString() });
+      Gb.marcar('origem.Solicitações manuais', JSON.stringify(L));
+      feito = Promise.resolve(Gb.gravar ? Gb.gravar() : null).then(function () { return 'Solicitação de inclusão em mesa registrada; está no Monitoramento › Pauta.'; });
+    } else {
+      var ped = t !== 'duvida', tit = (t === 'duvida' ? 'Dúvida · ' : t === 'retirada' ? 'Pedido de retirada · ' : 'Pedido de adiamento · ') + c.cnj + (I.item ? ' · item ' + I.item : '') + (rz ? ' · ' + rz : '');
+      feito = ss.api('/api/pendencias', { method: 'POST', body: JSON.stringify({ title: tit.slice(0, 200), razao: rz, description: tx, assignee: ped ? '' : f.para.value, urgency: ped ? 'Alta' : 'Média', numero: c.cnj, sessao: ped ? (I.sessao || '') : '', stage: 'todo' }) })
+        .then(function () { return ped ? 'Pedido registrado; o Desembargador aprecia em Para deliberar.' : 'Dúvida registrada' + (f.para.value ? ' para ' + (f.para.value === 'CM' ? 'o Desembargador' : f.para.value) : '') + '; está nas Diligências.'; });
+    }
+    feito.then(function (m) { fim(m); }, function (er) { bt.disabled = false; msg.textContent = 'Não gravou: ' + (er.message || er); });
   });
 }
 function faixaSync() { var w = $('min-conf'); if (w) w.querySelectorAll('[data-cf-acao]').forEach(function (x) { x.setAttribute('aria-pressed', String(x.dataset.cfAcao === K.acao)); }); }
@@ -243,7 +298,9 @@ document.addEventListener('muta:ficha-conformidade',function(){if(ED.estado().te
 document.addEventListener('muta:autos', function () { if (ED.estado().texto) analisar(); }); /* 0.40: autos lidos → IDʼs conferidos */
 (function () { var t = $('mc-t'); if (t) t.addEventListener('click', function () { var w = $('min-conf'); rodape(!(w && w.dataset.aberto === '1')); render(); }); rodape(); })();
 faixaAcoes();
-window.MutaConformidade = { comandoRevisao:comandoRevisao,
+window.MutaConformidade = { comandoRevisao:comandoRevisao, ico: ICO, rot: ACAO_ROT,
+  /* painel de uma ação (duv, rev, dev) num lugar de fora, como as Etapas do prontuário; fim(msg) ao gravar */
+  acaoEm: function (k, host, fim, info) { acaoCard(K.r ? K.r.itens : [], host, k, fim, info); },
   abrir: function () { if (!K.dados && !K.erroDados) carregarDados(); render(); var E = ED.estado(); if (!E.texto && !E.lendo) ED.ler().then(analisar, function () { render(); }); },
   ativa: function () { return true; }
 };

@@ -206,23 +206,29 @@
     var R = window.MutaRonda && MutaRonda.estado ? MutaRonda.estado() : null, I = R && R.itens && R.itens[x.sessao], d = dg(x.cnj);
     return ((I && I.lista) || []).find(function (i) { return dg(i.cnj) === d; }) || {};
   }
+  var MDK_FAM = { ret: 'd', adi: 'd', inc: 'd', duv: 'd', so: 's', vid: 's', pref: 's' };
+  /* o que cada tipo traz: pedido interno (quem pediu e a razão), dúvida (de quem para quem e a pergunta), pedido de advogado */
+  function mdkCorpo(x) {
+    var q = esc(x.quem || ''), t = esc(x.txt || '');
+    if (!q && !t) return '';
+    if (x.c === 'duv') return '<div class="mdk-x"><span class="mdk-k">Dúvida' + (q ? ' · ' + q : '') + '</span>' + (t ? '<p>' + t + '</p>' : '') + '</div>';
+    if (MDK_FAM[x.c] === 's') return '<div class="mdk-x"><span class="mdk-k">Advogado</span><p>' + (q || '—') + (t ? ' <span class="muted">· ' + t + '</span>' : '') + '</p></div>';
+    return '<div class="mdk-x"><span class="mdk-k">Pedido' + (q ? ' de ' + q : '') + '</span>' + (t ? '<p>' + t + '</p>' : '') + '</div>';
+  }
   function cartaoDelib(x, ROT) {
-    var it = itemPauta(x), dd = function (v) { return v ? esc(String(v).slice(0, 10).split('-').reverse().slice(0, 2).join('/')) : '—'; };
-    var lib = !!it.dataLiberacao || it.etapa === 'liberado', cor = !!it.dataCorrecao || lib, min = !!it.dataMinuta || cor;
-    var caso = [it.assunto, it.classe].filter(Boolean).join(' · '), pessoas = [it.servidor, it.corretor].filter(Boolean).join(' › ');
-    var p = function (cls, ic, rot, dt, tt) { return '<li class="' + cls + '" title="' + esc(tt) + '"><i>' + mdkSvg(ic) + '</i><b>' + rot + '</b><small>' + dt + '</small></li>'; };
-    var cnj = fmt(dg(x.cnj));
-    return '<li class="mdk ' + (x.pend ? 'pend' : 'ok') + '">' +
-      '<div class="mdk-h"><span class="md-t md-' + x.c + '">' + esc(x.c === 'duv' ? 'Dúvida' : ROT[x.c]) + '</span><span class="mdk-se">' + esc([x.sessao ? 'pauta ' + dd(x.sessao) : '', x.item ? 'item ' + x.item : ''].filter(Boolean).join(' · ')) + '</span></div>' +
-      '<div class="mdk-n"><b class="mdk-cnj" role="button" tabindex="0" data-mo-abrir="' + esc(dg(x.cnj)) + '" title="Abrir o prontuário">' + esc(cnj) + '</b>' +
-      '<button type="button" class="mdk-cp" data-mdk-cp="' + esc(cnj) + '" title="Copiar o número" aria-label="Copiar o número"><svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg></button></div>' +
-      (caso ? '<p class="mdk-a">' + esc(caso) + '</p>' : '') + '<p class="mdk-p">' + esc(pessoas || 'sem responsável registrado') + '</p>' +
-      '<ol class="mdk-stp" aria-label="Etapas do voto e o pedido">' +
-        p(min ? 's1' : 'sn', 'm', 'Minutado', dd(it.dataMinuta), min ? (it.dataMinuta ? 'Minutado em ' + dd(it.dataMinuta) : 'Minutado · data não registrada') : 'Ainda não minutado') +
-        p(cor ? 's2' : min ? 'sk' : 'sn', 'c', cor ? 'Corrigido' : 'Sem correção', dd(it.dataCorrecao), cor ? 'Corrigido' + (it.dataCorrecao ? ' em ' + dd(it.dataCorrecao) : '') : 'Correção não registrada') +
-        p(lib ? 's3' : 'sn', 'l', lib ? 'Liberado' : 'A liberar', dd(it.dataLiberacao), lib ? 'Voto liberado' + (it.dataLiberacao ? ' em ' + dd(it.dataLiberacao) : '') : 'Voto ainda não liberado') +
-        p('sp' + (x.pend ? '' : ' fe'), x.c, esc(x.c === 'duv' ? 'Dúvida' : (CURTO[x.c] || ROT[x.c])), esc(x.estado || ''), ROT[x.c] + ' · ' + (x.estado || '')) +
-      '</ol>' + ([x.quem, x.txt].filter(Boolean).length ? '<p class="mdk-x">' + esc([x.quem, x.txt].filter(Boolean).join(' · ')) + '</p>' : '') + '</li>';
+    /* 0.83.21 (pedido do gestor): os três padrões compactos de gestao.js › MutaCartao — pedido de pauta (retirada, adiamento,
+       inclusão: só muda o símbolo e a cor do título), solicitação (sustentação oral, videoconferência, preferência) e
+       decisão (dúvida); clicar no número copia, o ícone ao lado abre o processo; sem a trilha das etapas */
+    var C = window.MutaCartao, it = itemPauta(x), dd = function (v) { return v ? esc(String(v).slice(0, 10).split('-').reverse().slice(0, 2).join('/')) : ''; };
+    var fam = MDK_FAM[x.c] || 'd', fim = !x.pend && /conclu|indefer|deferid|arquiv|cancel/i.test(String(x.estado || ''));
+    var meta = [x.sessao ? 'pauta ' + dd(x.sessao) : '', x.item ? 'item ' + esc(x.item) : ''].filter(Boolean).join(' · ');
+    var caso = [it.classe, it.assunto].filter(Boolean).join(' · ');
+    var q = String(x.quem || ''), t = String(x.txt || ''), tit, quem = q, corpo = '', pad;
+    if (fam === 's') { pad = 'sol'; tit = q || 'Advogado não informado'; quem = ''; corpo = t ? '<p class="hc-mm">' + esc(t) + (caso ? ' · ' + esc(caso) : '') + '</p>' : (caso ? '<p class="hc-mm">' + esc(caso) + '</p>' : ''); }
+    else if (x.c === 'duv') { pad = 'dec'; tit = t.replace(/^Dúvida:\s*/i, '') || 'Dúvida sobre o processo'; corpo = caso ? '<p class="hc-mm">' + esc(caso) + '</p>' : ''; }
+    else { pad = 'ped'; tit = t || ROT[x.c]; corpo = caso ? '<p class="hc-mm">' + esc(caso) + '</p>' : ''; }
+    if (!C) return '<li>' + esc(tit) + ' · ' + esc(fmt(dg(x.cnj))) + '</li>';
+    return '<li class="mdk-w">' + C.hc({ p: pad, k: x.c, t: tit, quem: quem, meta: meta, st: esc(x.estado || (x.pend ? 'pendente' : '')), stCls: x.pend ? 'pend' : '', cnj: fmt(dg(x.cnj)), corpo: corpo, fim: fim }) + '</li>';
   }
   duvHost.addEventListener('click', function (e) {
     var cp = e.target.closest && e.target.closest('[data-mdk-cp]');

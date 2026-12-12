@@ -156,11 +156,11 @@ test('Monitoramento: abas Chegadas e Pautas; estado de cada voto app × PJe', ()
 test('Produção: Conformidade em Revisão e Gerador; Indicar dúvida e Encaminhar revisão na mesma faixa, fora do painel', () => {
   const c = ler('extensao/conformidade.js'), css = ler('extensao/hero-design.css');
   assert.doesNotMatch(css, /#panel-min\.cor-ger #min-conf\{display:none/);
-  assert.match(c, /function faixaAcoes\(\)/); assert.match(c, /\['duv', 'rev'\]\.map\(/);
-  assert.doesNotMatch(c, /'sol'|Pedido de retirada/, 'solicitação não fica na faixa');
+  assert.match(c, /function faixaAcoes\(\)/); assert.match(c, /var FAIXA_ACOES = false;/, '0.83.23: as ações saíram da faixa (vão às Etapas)');
+  assert.doesNotMatch(c.slice(c.indexOf('function faixaAcoes'), c.indexOf('function pop()')), /'sol'|Pedido de retirada/, 'solicitação não fica na faixa');
   assert.match(c, /p\.id = 'cf-acao-pop'/); assert.match(c, /w\.parentNode\.insertBefore\(p, w\)/, 'painel da ação fora da Conformidade');
   assert.match(c, /if \(K\.acao\) rodape\(false\)/, 'abrir a ação fecha a Conformidade');
-  assert.match(c, /'Dúvida · ' \+ c\.cnj/); assert.match(c, /ss\.api\('\/api\/pendencias', \{ method: 'POST'/);
+  assert.ok(c.includes("(t === 'duvida' ? 'Dúvida · ' :"), 'dúvida com o número no título'); assert.match(c, /ss\.api\('\/api\/pendencias', \{ method: 'POST'/);
   assert.doesNotMatch(c, /comandoRevisao\(caixa, r\.itens\)/);
 });
 
@@ -183,13 +183,47 @@ test('Painel universal: Diligências visíveis no rodapé', () => {
   assert.doesNotMatch(u, /#pv-nav-main #tab-dil[^{]*\{display:none/);
 });
 
-/* 0.83.18 · Deliberações e Solicitações em cartões como os do painel do Desembargador; o balão conta as pendentes */
+/* 0.83.18 · Deliberações e Solicitações em cartões; o balão conta as pendentes (0.83.21: cartões no padrão MutaCartao) */
 test('Monitoramento › Pauta: deliberações e solicitações em cartões; balão das Notificações conta as pendentes', () => {
-  const mon = ler('extensao/monitor.js'), g = ler('extensao/gestao.js'), css = ler('extensao/hero-design.css');
+  const mon = ler('extensao/monitor.js'), g = ler('extensao/gestao.js');
   assert.match(mon, /function cartaoDelib\(x, ROT\)/); assert.match(mon, /'<ol class="mdk-l">'/);
-  assert.match(mon, /class="mdk-cnj" role="button" tabindex="0" data-mo-abrir=/, 'o número abre o prontuário');
-  assert.match(mon, /'Minutado'/); assert.match(mon, /cor \? 'Corrigido' : 'Sem correção'/); assert.match(mon, /lib \? 'Liberado' : 'A liberar'/);
-  assert.doesNotMatch(mon.slice(mon.indexOf('function cartaoDelib')), /data-pa=|data-gx-dec|deferir/i, 'o cartão só mostra; as ações seguem na lista completa');
+  assert.doesNotMatch(mon.slice(mon.indexOf('function cartaoDelib'), mon.indexOf('function cartaoDelib') + 3000), /data-pa=|data-gx-dec|deferir/i, 'o cartão só mostra; as ações seguem na lista completa');
   assert.match(mon, /delibPendentes: function/); assert.match(g, /MutaMonitor\.delibPendentes\(\)/); assert.match(g, /'hero:delib'/);
-  assert.match(css, /#mon-delib ol\.mdk-stp\{/);
+});
+
+/* 0.83.21/0.83.22 · um só cartão (padrão da notificação): ícone em caixa, etiqueta do tipo, título, quem · número · data; número copia e o ícone abre */
+test('Cartão único para deliberações, solicitações, decisões e notificações; número copia e o ícone abre o processo', () => {
+  const m = ler('extensao/monitor.js'), g = ler('extensao/gestao.js'), css = ler('extensao/hero-design.css');
+  assert.match(g, /function hc\(o\)/); assert.match(g, /window\.MutaCartao=\{hc:hc/);
+  assert.ok(g.includes('data-hc-cp="') && g.includes('data-hc-ab="'), 'número copia; ícone abre');
+  assert.match(g, /navigator\.clipboard\.writeText\(n\)/); assert.match(g, /BR\.abrirProcesso\(b\.dataset\.hcAb\)/);
+  assert.match(g, /p: 'ped', k: ret \? 'ret' : 'adi'/); assert.match(g, /p: 'dec', k: 'duv'/); assert.match(g, /p: 'dec', k: 'ass'/); assert.match(g, /p:'dec',k:'lib'/);
+  assert.match(g, /return hc\(\{p:'not',k:kk,tag:tag/, 'as notificações usam o mesmo cartão');
+  assert.match(m, /pad = 'sol'/); assert.match(m, /pad = 'ped'/); assert.match(m, /C\.hc\(\{ p: pad/);
+  ['ret', 'adi', 'inc', 'so', 'vid', 'pref', 'duv', 'ass', 'lib'].forEach(k => assert.match(css, new RegExp('\\.hc\\.hc-' + k + '\\{--k:')));
+  assert.match(css, /\.hc \.hc-tg\{[^}]*text-transform:uppercase/); assert.match(css, /\.hc \.hc-ic\{[^}]*border:1px solid/);
+  /* o tipo muda só a cor: nenhuma família tem moldura própria */
+  assert.doesNotMatch(css, /\.hc\.hc-(ped|sol|dec)\{/);
+});
+
+/* 0.83.20 · trilha só onde há devolutiva: na decisão a assinar e no voto a liberar */
+test('Trilha das etapas só na decisão a assinar e no voto a liberar (fora de Deliberações e Solicitações)', () => {
+  const m = ler('extensao/monitor.js'), g = ler('extensao/gestao.js');
+  assert.ok(!m.slice(m.indexOf('function cartaoDelib'), m.indexOf('function cartaoDelib') + 3000).includes('mdk-stp'), 'Deliberações e Solicitações sem a trilha');
+  assert.match(g, /function trilha\(dm,dc,dl,ult\)/); assert.match(g, /trilha\(a\.dataMinuta, a\.dataCorrecao, a\.desde, 'a'\)/);
+  assert.match(g, /trilha\(it\.dataMinuta,it\.dataCorrecao,'','l'\)/); assert.match(g, /formDev\(it\.cnj,\[it\.servidor,it\.corretor\],it\.sessao\)/);
+  assert.match(g, /sessao: f\.getAttribute\('data-ses'\) \|\| ''/);
+});
+
+/* 0.83.23 · Etapas do prontuário: ao corretor, encaminhar revisão, indicar dúvida e devolutiva da revisão em botões redondos entre Minuta e Correção */
+test('Etapas do prontuário: dúvida entre Minuta e Correção (registrar a Minuta abre a revisão); devolutiva entre Correção e Liberação', () => {
+  assert.match(ler('extensao/gabinete.js'), /if\(x\.ic==='min'\)\{G\.hpAc='rev'/, 'registrar a minuta abre o encaminhamento da revisão');
+  const g = ler('extensao/gabinete.js'), c = ler('extensao/conformidade.js'), css = ler('extensao/hero-design.css');
+  assert.match(g, /x\.ic==='min'\?hpAcoes\('mc'\)/); assert.match(g, /x\.ic==='rev'\?hpAcoes\('cl'\)/);
+  assert.ok(!g.includes("'nota','Ao corretor"), 'sem o ao corretor (o recado fica nas anotações)');
+  ["'rev','Encaminhar revisão'", "'duv','Dúvida ou pedido", "'dev','Devolutiva da revisão'"].forEach(k => assert.ok(g.includes(k), k));
+  assert.doesNotMatch(g, /\['producao','Rev - Nota de atenção','Ao corretor'\]\]\)\]\]/, 'ao corretor saiu do Julgamento');
+  assert.match(g, /caixa\.innerHTML=hpRender\(st0\);hpAcMonta\(\);/); assert.match(g, /CF\.acaoEm\(k,w,/);
+  assert.match(c, /acaoEm: function \(k, host, fim, info\)/); assert.match(c, /'Devolutiva da revisão · ' \+ c\.cnj/);
+  assert.match(css, /#gab \.hp-ac\{[^}]*border-radius:50%/);
 });

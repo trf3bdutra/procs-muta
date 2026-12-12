@@ -300,46 +300,75 @@
     var assinaturaCNJ=new Set(as.map(function(a){return String(a.cnj||'').replace(/\D/g,'');}));var pend=(j.urgencias||[]).filter(function(u){return u&&u.cnj&&!assinaturaCNJ.has(String(u.cnj).replace(/\D/g,''));});return { as: as, urg: pend, du: j.duvidas || [], pe: j.pedidos || [], so: (j.notificacoes || []).filter(function (n) { return n.tipo === 'sustentacao'; }) };
   }
   /* decisão submetida à assinatura (antes no sino › Desembargador): urgência em destaque e no topo */
+  /* 0.83.21 (pedido do gestor) · cartões compactos em três padrões, iguais aqui e no Monitoramento › Pauta (monitor.js):
+     pedido de pauta (retirada, adiamento, inclusão: mesmo cartão, só muda o símbolo e a cor do título), solicitação
+     (sustentação oral, videoconferência, preferência) e decisão (dúvida, para assinar, para revisão/liberação, com as ações).
+     Clicar no número copia; o ícone ao lado abre o processo na HERO. window.MutaCartao serve também ao monitor.js. */
+  var HC_IC={ret:'<path d="M6 6l12 12M18 6L6 18"/>',adi:'<circle cx="12" cy="12" r="8"/><path d="M12 8v4l3 2"/>',inc:'<path d="M12 5v14M5 12h14"/>',
+    duv:'<circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .9-1 1.6V14"/><path d="M12 17.5h.01"/>',ass:'<path d="M4 20h4L19 9l-4-4L4 16z"/><path d="M13.5 6.5l4 4"/>',
+    lib:'<path d="M4 12l16-8-6 16-2.5-6.5z"/>',so:'<path d="M12 4a3 3 0 0 1 3 3v4a3 3 0 0 1-6 0V7a3 3 0 0 1 3-3z"/><path d="M6 11a6 6 0 0 0 12 0M12 17v3"/>',
+    vid:'<rect x="3" y="7" width="12" height="10" rx="1.5"/><path d="M15 11l6-3v8l-6-3z"/>',pref:'<path d="M12 4l2.4 5 5.6.6-4.2 3.8 1.2 5.6L12 16.3 7 19l1.2-5.6L4 9.6 9.6 9z"/>',
+    not:'<path d="M6 16V11a6 6 0 0 1 12 0v5l1.5 2h-15z"/><path d="M10 20.5a2 2 0 0 0 4 0"/>',urg:'<path d="M12 3l9.5 17h-19z"/><path d="M12 10v4M12 17h.01"/>',
+    ses:'<rect x="4" y="4" width="16" height="16" rx="2"/><path d="M8 9h8M8 13h8M8 17h5"/>',dil:'<rect x="4" y="4" width="16" height="16" rx="2"/><path d="M8 12l3 3 5-6"/>',
+    cheg:'<path d="M7 7l10 10M17 9v8H9"/>',aus:'<path d="M4 11l8-7 8 7v9H4z"/>'};
+  var HC_TAG={ret:'Retirada',adi:'Adiamento',inc:'Inclusão',so:'Sustentação oral',vid:'Videoconferência',pref:'Preferência',duv:'Dúvida',ass:'Para assinatura',lib:'Para liberação'};
+  function hcSvg(k,n){return '<svg viewBox="0 0 24 24" width="'+(n||14)+'" height="'+(n||14)+'" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+(HC_IC[k]||HC_IC.not)+'</svg>';}
+  var HC_AB='<svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4l-9 9"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg>';
+  /* 0.83.22 · um só cartão para todos os tipos, no padrão das notificações (ícone em caixa, etiqueta do tipo em caixa alta,
+     título, linha de quem · número · data em mono); o tipo muda só a cor do ícone e da etiqueta.
+     o = {p: família (ped|sol|dec|not), k: tipo, tag, t: título, quem, cnj, meta, st, stCls, corpo, dir: coluna à direita} */
+  function hc(o){
+    var cnj=o.cnj?String(o.cnj):'';
+    var n=[o.quem?'<span class="hc-q">'+esc(o.quem)+'</span>':'',cnj?'<span class="hc-nn"><button type="button" class="hc-cnj" data-hc-cp="'+esc(cnj)+'" title="Copiar o número">'+esc(cnj)+'</button><button type="button" class="hc-ab" data-hc-ab="'+esc(cnj)+'" title="Abrir o processo" aria-label="Abrir o processo">'+HC_AB+'</button></span>':'',o.meta||''].filter(Boolean);
+    return '<article class="hc hc-'+o.p+' hc-'+o.k+(o.fim?' fim':'')+(o.cls?' '+o.cls:'')+'"'+(o.attr||'')+'>'+
+      '<span class="hc-ic">'+hcSvg(o.k,15)+'</span><div class="hc-b">'+
+      '<div class="hc-h"><span class="hc-tg">'+esc(o.tag||HC_TAG[o.k]||'Aviso')+'</span>'+(o.st?'<span class="hc-st'+(o.stCls?' '+o.stCls:'')+'">'+o.st+'</span>':'')+'</div>'+
+      (o.t?'<b class="hc-t">'+esc(o.t)+'</b>':'')+
+      (n.length?'<div class="hc-n">'+n.join('<i class="hc-d">·</i>')+'</div>':'')+
+      (o.corpo||'')+'</div>'+(o.dir?'<div class="hc-r">'+o.dir+'</div>':'')+'</article>';
+  }
+  window.MutaCartao={hc:hc,svg:hcSvg,esc:esc};
+  document.addEventListener('click',function(e){
+    var c=e.target.closest&&e.target.closest('[data-hc-cp]');
+    if(c){e.preventDefault();var n=c.dataset.hcCp;try{navigator.clipboard.writeText(n);}catch(er){}c.classList.add('ok');c.setAttribute('data-copiado','copiado');setTimeout(function(){c.classList.remove('ok');c.removeAttribute('data-copiado');},1000);return;}
+    var b=e.target.closest&&e.target.closest('[data-hc-ab]');
+    if(b){e.preventDefault();var BR=window.MutaProntuarioBridge;if(window.MutaAbas)window.MutaAbas.ir('pront');if(BR&&BR.abrirProcesso)BR.abrirProcesso(b.dataset.hcAb);}
+  });
   function itemAs(a) {
-    var u = a.urg, ab = X.dev[a.cnj], ch = [];
-    if (u) ch.push('<span class="gx-c gx-urgc" title="' + esc([u.situacao, u.obs].filter(Boolean).join(' · ')) + '">Urgência' + (u.tipo ? ' · ' + esc(u.tipo) : '') + (u.nivel ? ' · ' + esc(u.nivel) : '') + (u.espera != null ? ' · ' + u.espera + ' d' : '') + '</span>');
-    if (a.tipoAto) ch.push('<span class="gx-c gx-tp">' + esc(a.tipoAto) + '</span>');
-    if (a.meta) ch.push('<span class="gx-c">Meta</span>');
-    if (a.prazo) ch.push('<span class="gx-c' + (a.prazo < hoje() ? ' venc' : '') + '">prazo ' + esc(data(a.prazo)) + '</span>');
-    if (a.aguarda != null) ch.push('<span class="gx-c" title="Liberada em ' + esc(data(a.desde)) + '">' + (a.aguarda ? 'aguarda ' + a.aguarda + ' d' : 'liberada hoje') + '</span>');
+    var u = a.urg, ab = X.dev[a.cnj], meta = [];
+    if (a.aguarda != null) meta.push(a.aguarda ? 'aguarda ' + a.aguarda + ' d' : 'liberada hoje');
+    if (a.prazo) meta.push('<span class="' + (a.prazo < hoje() ? 'venc' : '') + '">prazo ' + esc(data(a.prazo)) + '</span>');
+    if (a.meta) meta.push('Meta');
     var caso = [a.classe, a.assunto].filter(Boolean).join(' · ');
-    return '<article class="gx-it' + (u ? ' gx-urg' : '') + '" data-cnj="' + esc(a.cnj) + '"><div class="gx-h">' + copiaBtn(a.cnj) + ch.join('') + '</div>' +
-      (a.titulo || a.topico ? '<p class="gx-tx"><b>' + esc(a.titulo || a.topico) + '</b></p>' : '') + (a.titulo && a.topico && a.topico !== a.titulo ? '<p class="gx-tx">' + esc(a.topico) + '</p>' : '') +
-      (caso ? '<p class="gx-m">' + esc(caso) + '</p>' : '') + (a.partes ? '<p class="gx-m">' + esc(a.partes) + '</p>' : '') +
-      (a.notaAtencao || a.atencao ? '<p class="gx-at"><b>Atenção do revisor:</b> ' + esc(a.notaAtencao || a.atencao) + '</p>' : '') + (a.obs ? '<p class="gx-m">' + esc(a.obs) + '</p>' : '') +
-      '<p class="gx-m">' + [a.servidor ? 'Minuta: <b>' + esc(a.servidor) + '</b>' : '', a.corretor ? 'Correção: <b>' + esc(a.corretor) + '</b>' : '', a.desde ? 'liberada em ' + esc(data(a.desde)) : ''].filter(Boolean).join(' · ') + '</p>' +
-      (ab ? '<form class="gx-f" data-gx-form="devolver" data-cnj="' + esc(a.cnj) + '"><textarea name="texto" rows="3" maxlength="2000" placeholder="O que ajustar antes da assinatura" required></textarea>' +
-        '<label class="gx-et">Para <select name="para">' + [a.servidor, a.corretor].filter(Boolean).map(function (n) { return '<option>' + esc(n) + '</option>'; }).join('') + '</select></label>' +
-        '<span class="gx-fb"><button type="button" class="lnk" data-gx-dev="' + esc(a.cnj) + '">cancelar</button><button type="submit" class="btn solid sm">Enviar devolutiva</button></span></form>'
-        : '<div class="gx-ac"><span class="gx-bt"><button type="button" class="btn sm ok" data-gx-ass="' + esc(a.cnj) + '" title="Registra no app do gabinete que a decisão foi assinada (a assinatura em si é no PJe)">Marcar assinada</button><button type="button" class="btn sm" data-gx-dev="' + esc(a.cnj) + '">Devolver com apontamento</button></span></div>') + '</article>';
+    var st = u ? 'Urgência' + (u.tipo ? ' · ' + esc(u.tipo) : '') + (u.espera != null ? ' · ' + u.espera + ' d' : '') : 'a assinar';
+    var corpo = (a.titulo && a.topico && a.topico !== a.titulo ? '<p class="hc-x">' + esc(a.topico) + '</p>' : '') +
+      (caso || a.partes ? '<p class="hc-mm">' + esc([caso, a.partes].filter(Boolean).join(' · ')) + '</p>' : '') +
+      (a.notaAtencao || a.atencao ? '<p class="hc-at"><b>Atenção do revisor:</b> ' + esc(a.notaAtencao || a.atencao) + '</p>' : '') + (a.obs ? '<p class="hc-mm">' + esc(a.obs) + '</p>' : '') +
+      trilha(a.dataMinuta, a.dataCorrecao, a.desde, 'a') +
+      (ab ? formDev(a.cnj, [a.servidor, a.corretor], '')
+        : '<div class="gx-ac hc-ac"><span class="gx-bt"><button type="button" class="btn sm ok" data-gx-ass="' + esc(a.cnj) + '" title="Registra no app do gabinete que a decisão foi assinada (a assinatura em si é no PJe)">Marcar assinada</button><button type="button" class="btn sm" data-gx-dev="' + esc(a.cnj) + '">Devolver com apontamento</button></span></div>');
+    return hc({ p: 'dec', k: 'ass', t: [a.tipoAto || 'Decisão', a.titulo || a.topico].filter(Boolean).join(' · '), quem: [a.servidor, a.corretor].filter(Boolean).join(' → '), meta: meta.join(' · '), st: st, stCls: u ? 'urg' : '', cnj: a.cnj, corpo: corpo, cls: u ? 'gx-urg' : '', attr: ' data-cnj="' + esc(a.cnj) + '"' });
   }
   function itemUrg(a){var etapa=a.assinado?'Assinada · urgência ainda aberta':a.dataLiberacao?'Liberada · conferir situação':'';return '<article class="gx-it gx-urg hero-board-urg"><div class="gx-h"><b class="gx-t">'+esc(a.tipo||'Urgência')+'</b>'+(a.nivel?'<span class="gx-c gx-urgc u-'+esc(norm(a.nivel))+'">'+esc(a.nivel)+'</span>':'')+(a.espera!=null?'<span class="gx-c">'+esc(a.espera)+' d de espera</span>':'')+'</div><div class="hero-board-process">'+copiaBtn(a.cnj)+'<button type="button" class="gx-nav-action" data-gx-open="'+esc(a.cnj)+'" title="Abrir prontuário" aria-label="Abrir prontuário">↗</button></div>'+(a.servidor||a.corretor?'<div class="hero-board-meta"><div><small>Minuta</small><b>'+esc(a.servidor||'—')+'</b></div><div><small>Correção</small><b>'+esc(a.corretor||'—')+'</b></div></div>':'')+'<p class="gx-m">'+[a.pedidoEm?'Pedido em '+data(a.pedidoEm):'',a.situacao,etapa].filter(Boolean).map(esc).join(' · ')+'</p>'+(a.obs?'<p class="gx-tx">'+esc(a.obs)+'</p>':'')+'</article>';}
   function itemDu(d) {
     var ab = X.resp[d.id];
-    return '<article class="gx-it" data-id="' + esc(d.id) + '"><div class="gx-h"><b class="gx-t">' + esc(d.titulo || 'Dúvida') + '</b>' +
-      (d.prioridade && d.prioridade !== 'Média' ? '<span class="gx-c u-' + esc(norm(d.prioridade)) + '">' + esc(d.prioridade) + '</span>' : '') +
-      (d.prazo ? '<span class="gx-c' + (d.prazo < hoje() ? ' venc' : '') + '">até ' + esc(data(d.prazo)) + '</span>' : '') + '</div>' +
-      '<p class="gx-m">' + [d.de ? 'De <b>' + esc(d.de) + '</b>' : '', diaMes(d.em), copiaBtn(d.numero)].filter(Boolean).join(' · ') + '</p>' +
-      (d.texto ? '<p class="gx-tx">' + esc(d.texto) + '</p>' : '') + (d.resposta ? '<p class="gx-ob">Resposta anterior: ' + esc(d.resposta) + '</p>' : '') +
+    var meta = [esc(diaMes(d.em)), d.prazo ? '<span class="' + (d.prazo < hoje() ? 'venc' : '') + '">até ' + esc(data(d.prazo)) + '</span>' : ''].filter(Boolean).join(' · ');
+    var corpo = (d.texto ? '<p class="hc-x">' + esc(d.texto) + '</p>' : '') + (d.resposta ? '<p class="hc-mm">Resposta anterior: ' + esc(d.resposta) + '</p>' : '') +
       (ab ? '<form class="gx-f" data-gx-form="responder" data-id="' + esc(d.id) + '"><textarea name="texto" rows="3" maxlength="2000" placeholder="Resposta a ' + esc(d.de || 'quem perguntou') + '" required></textarea>' +
         '<label class="gx-conc"><input type="checkbox" name="manter"> manter a dúvida aberta</label><span class="gx-fb"><button type="button" class="lnk" data-gx-resp="' + esc(d.id) + '">cancelar</button><button type="submit" class="btn solid sm">Responder</button></span></form>'
-        : '<div class="gx-ac"><button type="button" class="btn sm" data-gx-resp="' + esc(d.id) + '">Responder</button></div>') + '</article>';
+        : '<div class="gx-ac hc-ac"><button type="button" class="btn sm" data-gx-resp="' + esc(d.id) + '">Responder</button></div>');
+    return hc({ p: 'dec', k: 'duv', t: String(d.titulo || '').replace(/^Dúvida\s*·\s*/i, '') || 'Dúvida sobre o processo', quem: d.de, meta: meta, st: d.prioridade && d.prioridade !== 'Média' ? esc(d.prioridade) : 'a responder', stCls: d.prioridade && /alta|urg/i.test(d.prioridade) ? 'urg' : 'pend', cnj: d.numero, corpo: corpo, attr: ' data-id="' + esc(d.id) + '"' });
   }
   function itemPe(p) {
     var cf = X.conf[p.id], ret = p.tipo === 'retirada';
-    return '<article class="gx-it" data-id="' + esc(p.id) + '"><div class="gx-h"><span class="gx-c gx-tp">' + (ret ? 'Retirada de pauta' : 'Adiamento') + '</span><b class="gx-t">' + esc(p.titulo || '') + '</b></div>' +
-      '<p class="gx-m">' + [p.de ? 'De <b>' + esc(p.de) + '</b>' : '', p.sessao ? 'sessão de ' + esc(data(p.sessao)) : '', copiaBtn(p.numero), diaMes(p.em)].filter(Boolean).join(' · ') + '</p>' +
-      (p.razao ? '<p class="gx-tx"><b>Razão:</b> ' + esc(p.razao) + '</p>' : '') + (p.texto ? '<p class="gx-tx">' + esc(p.texto) + '</p>' : '') +
-      (p.resposta ? '<p class="gx-ob">Resposta anterior: ' + esc(p.resposta) + '</p>' : '') +
-      '<textarea class="gx-nota" data-gx-nota="' + esc(p.id) + '" rows="2" maxlength="600" placeholder="Observação (opcional), vai na resposta">' + esc(X.nota[p.id] || '') + '</textarea>' +
-      (cf ? '<div class="gx-ac gx-cf"><span>' + (cf === 'defere' ? 'Deferir' : 'Indeferir') + ' o pedido de ' + (ret ? 'retirada' : 'adiamento') + (p.numero ? ' de ' + esc(p.numero) : '') + '?' + (cf === 'defere' ? ' A pauta registra o item como ' + (ret ? 'Retirado' : 'Adiado') + '.' : '') + '</span>' +
+    var meta = [p.sessao ? 'sessão ' + esc(data(p.sessao)) : '', esc(diaMes(p.em))].filter(Boolean).join(' · ');
+    var corpo = (p.razao && p.texto ? '<p class="hc-x">' + esc(p.texto) + '</p>' : '') +
+      (p.resposta ? '<p class="hc-mm">Resposta anterior: ' + esc(p.resposta) + '</p>' : '') +
+      '<textarea class="gx-nota" data-gx-nota="' + esc(p.id) + '" rows="1" maxlength="600" placeholder="Observação (opcional), vai na resposta">' + esc(X.nota[p.id] || '') + '</textarea>' +
+      (cf ? '<div class="gx-ac gx-cf hc-ac"><span>' + (cf === 'defere' ? 'Deferir' : 'Indeferir') + ' o pedido de ' + (ret ? 'retirada' : 'adiamento') + (p.numero ? ' de ' + esc(p.numero) : '') + '?' + (cf === 'defere' ? ' A pauta registra o item como ' + (ret ? 'Retirado' : 'Adiado') + '.' : '') + '</span>' +
         '<span><button type="button" class="lnk" data-gx-pe="cancelar" data-id="' + esc(p.id) + '">cancelar</button><button type="button" class="btn solid sm" data-gx-pe="confirmar" data-id="' + esc(p.id) + '">Confirmar</button></span></div>'
-        : '<div class="gx-ac"><button type="button" class="btn sm ok" data-gx-pe="defere" data-id="' + esc(p.id) + '">Deferir</button><button type="button" class="btn sm" data-gx-pe="indefere" data-id="' + esc(p.id) + '">Indeferir</button></div>') + '</article>';
+        : '<div class="gx-ac hc-ac"><button type="button" class="btn sm ok" data-gx-pe="defere" data-id="' + esc(p.id) + '">Deferir</button><button type="button" class="btn sm" data-gx-pe="indefere" data-id="' + esc(p.id) + '">Indeferir</button></div>');
+    return hc({ p: 'ped', k: ret ? 'ret' : 'adi', t: p.razao || p.texto || (ret ? 'Pedido de retirada de pauta' : 'Pedido de adiamento'), quem: p.de, meta: meta, st: 'pendente', stCls: 'pend', cnj: p.numero, corpo: corpo, attr: ' data-id="' + esc(p.id) + '"' });
   }
   function indicadorSo(t){t=String(t||'');var v=/prefer/i.test(t)?['pref','Preferência']:/presenc/i.test(t)?['pres','Presencial']:/v[ií]deo|virtual/i.test(t)?['video','Videoconferência']:['neutro','Modalidade não informada'];return '<span class="gx-c hero-so-tipo" data-modal="'+v[0]+'" title="'+esc(t||'Modalidade não informada')+'">'+v[1]+'</span>';}
   function indicadorSessaoSo(d){return '<span class="gx-c hero-so-sessao" title="Sessão de julgamento">'+esc(d||'Sessão a definir')+'</span>';}
@@ -366,13 +395,29 @@
     var term=as.filter(function(a){return grupoAto(a.tipoAto)==='term';}),inter=as.filter(function(a){return grupoAto(a.tipoAto)==='inter';});
     return {du:L.du,pe:L.pe,term:term,vo:vo,inter:inter,n:L.du.length+L.pe.length+as.length+vo.length};
   }
+  /* 0.83.20 (pedido do gestor) · trilha das etapas (Minutado › Corrigido › Liberado › último passo) só nos cartões que têm
+     devolutiva: a decisão a assinar (último passo: Assinatura) e o voto a liberar (último passo: Liberação) */
+  var TR_IC={m:'<path d="M4 20h4L19 9l-4-4L4 16z"/><path d="M13.5 6.5l4 4"/>',c:'<path d="M5 12.5l4.5 4.5L19 7"/>',l:'<path d="M4 12l16-8-6 16-2.5-6.5z"/>',a:'<path d="M4 17c3-1 4-6 7-6s2 4 5 4 3-3 4-4"/><path d="M4 21h16"/>'};
+  function trIc(k){return '<svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+(TR_IC[k]||'')+'</svg>';}
+  function trilha(dm,dc,dl,ult){
+    var lib=!!dl,cor=!!dc||lib,min=!!dm||cor,dd=function(v){return v?esc(String(v).slice(0,10).split('-').reverse().slice(0,2).join('/')):'—';};
+    var p=function(cls,ic,rot,dt){return '<li class="'+cls+'"><i>'+trIc(ic)+'</i><b>'+rot+'</b><small>'+dt+'</small></li>';};
+    return '<ol class="mdk-stp hero-trilha" aria-label="Etapas">'+p(min?'s1':'sn','m','Minutado',dd(dm))+p(cor?'s2':min?'sk':'sn','c',cor?'Corrigido':'Sem correção',dd(dc))+
+      (ult==='a'?p('s3','l','Liberado',dd(dl))+p('sp','a','Assinatura','a assinar'):p('sp','l','Liberação','a liberar'))+'</ol>';
+  }
+  function formDev(cnj,pessoas,ses){
+    return '<form class="gx-f" data-gx-form="devolver" data-cnj="'+esc(cnj)+'"'+(ses?' data-ses="'+esc(ses)+'"':'')+'><textarea name="texto" rows="3" maxlength="2000" placeholder="O que ajustar" required></textarea>'+
+      '<label class="gx-et">Para <select name="para">'+pessoas.filter(Boolean).map(function(n){return '<option>'+esc(n)+'</option>';}).join('')+'</select></label>'+
+      '<span class="gx-fb"><button type="button" class="lnk" data-gx-dev="'+esc(cnj)+'">cancelar</button><button type="submit" class="btn solid sm">Enviar devolutiva</button></span></form>';
+  }
   function itemVoto(it){
-    var ch=[it.item?'<span class="gx-c">item '+esc(it.item)+'</span>':'',it.sessao?'<span class="gx-c">sessão '+esc(data(it.sessao))+'</span>':'',it.classe?'<span class="gx-c gx-tp">'+esc(it.classe)+'</span>':'',it.meta?'<span class="gx-c">Meta</span>':''].join('');
     var av=(it.pendencias||[]).concat(it.avisos||[]).filter(Boolean).slice(0,3);
-    return '<article class="gx-it" data-cnj="'+esc(it.cnj)+'"><div class="gx-h">'+copiaBtn(it.cnj)+ch+'</div>'+(it.assunto?'<p class="gx-m">'+esc(it.assunto)+'</p>':'')+
-      (av.length?'<p class="gx-at">'+av.map(function(x){return esc(typeof x==='string'?x:(x.texto||x.titulo||''));}).join(' · ')+'</p>':'')+
-      '<p class="gx-m">'+[it.servidor?'Minuta: <b>'+esc(it.servidor)+'</b>':'',it.corretor?'Correção: <b>'+esc(it.corretor)+'</b>':'',it.dataCorrecao?'corrigido em '+esc(data(it.dataCorrecao)):''].filter(Boolean).join(' · ')+'</p>'+
-      '<div class="gx-ac"><span class="gx-bt"><button type="button" class="btn sm ok" data-gx-lib="'+esc(it.cnj)+'" data-ses="'+esc(it.sessao||'')+'" title="Registra no app do gabinete que o voto foi liberado (a liberação em si é no PJe)">Marcar liberado</button></span></div></article>';
+    var meta=[it.item?'item '+esc(it.item):'',it.sessao?'sessão '+esc(data(it.sessao)):'',it.meta?'Meta':''].filter(Boolean).join(' · ');
+    var corpo=(av.length?'<p class="hc-at">'+av.map(function(x){return esc(typeof x==='string'?x:(x.texto||x.titulo||''));}).join(' · ')+'</p>':'')+
+      trilha(it.dataMinuta,it.dataCorrecao,'','l')+
+      (X.dev[it.cnj]?formDev(it.cnj,[it.servidor,it.corretor],it.sessao):
+      '<div class="gx-ac hc-ac"><span class="gx-bt"><button type="button" class="btn sm ok" data-gx-lib="'+esc(it.cnj)+'" data-ses="'+esc(it.sessao||'')+'" title="Registra no app do gabinete que o voto foi liberado (a liberação em si é no PJe)">Marcar liberado</button><button type="button" class="btn sm" data-gx-dev="'+esc(it.cnj)+'">Devolver com apontamento</button></span></div>');
+    return hc({p:'dec',k:'lib',t:['Voto',it.classe,it.assunto].filter(Boolean).join(' · '),quem:[it.servidor,it.corretor].filter(Boolean).join(' → '),meta:meta,st:'a liberar',stCls:'pend',cnj:it.cnj,corpo:corpo,attr:' data-cnj="'+esc(it.cnj)+'"'});
   }
   function secDelib(k,t,n,html){
     var aberto=X.categoriasFechadas[k]!=null?!X.categoriasFechadas[k]:n>0;
@@ -414,12 +459,14 @@
   var NIC_HERO={'pedido-sessao':'▤','aviso-geral':'📣',processos:'✎',pendencia:'☑',ausencia:'⌂',pauta:'▤',prazo:'◷',chegada:'↘',chegadas:'↘'};
   function tempoNot(t){var d=new Date(t);if(isNaN(d))return '';var m=Math.round((Date.now()-d)/6e4);return m<1?'agora':m<60?'há '+m+' min':m<1440?'há '+Math.round(m/60)+' h':d.toLocaleDateString('pt-BR',{day:'2-digit',month:'2-digit'})+' '+d.toLocaleTimeString('pt-BR',{hour:'2-digit',minute:'2-digit'});}
   function notLinha(n,lidas,k,cnj){
-    var lida=!!lidas[k],ico=NIC_HERO[n.acao]||({assinatura:'✎',urgencia:'!',sessao:'▤',pauta:'▤',diligencia:'☑',sustentacao:'▤'}[n.tipo])||'•';
+    /* 0.83.22: a notificação usa o mesmo cartão (MutaCartao.hc), família "not"; não lida destacada, com ✓ para marcar lida */
+    var lida=!!lidas[k];
+    var kk={assinatura:'ass',liberacao:'lib',urgencia:'urg',sessao:'ses',pauta:'ses',diligencia:'dil',sustentacao:'so',preferencia:'pref',chegada:'cheg',ausencia:'aus'}[n.tipo]||({chegada:'cheg',chegadas:'cheg',ausencia:'aus',pauta:'ses','pedido-sessao':'ses',pendencia:'dil',processos:'ass'}[n.acao])||'not';
+    var tag={assinatura:'Para assinatura',liberacao:'Para liberação',urgencia:'Urgência',sessao:'Sessão',pauta:'Pauta',diligencia:'Diligência',sustentacao:'Sustentação',preferencia:'Preferência',chegada:'Chegada do PJe',ausencia:'Ausência',comunicado:'Comunicado',aviso:'Aviso'}[n.tipo]||'Aviso';
     var acao=n.sessao?(cnj?'<button type="button" class="btn line sm" data-gx-open="'+esc(cnj)+'">Abrir item</button>':'<a class="btn line sm" target="_blank" rel="noopener" href="'+esc(site()+'/#controle:'+String(n.sessao).slice(0,10))+'">Abrir sessão</a>'):cnj?'<button type="button" class="btn line sm" data-gx-open="'+esc(cnj)+'">Abrir</button>':'';
-    var txt=[n.de,n.texto].filter(Boolean).join(' · ');
-    return '<div class="hn'+(lida?' lida':' novo')+(n.nivel&&n.nivel!=='info'?' hn-'+esc(n.nivel):'')+'"><span class="hn-i" aria-hidden="true">'+ico+'</span><div class="hn-x"><b>'+esc(n.titulo||'Aviso')+'</b>'+(txt?'<p>'+esc(txt)+'</p>':'')+
-      (n.link?'<a class="hn-lk" href="'+esc(/^https?:/.test(n.link)?n.link:site()+n.link)+'" target="_blank" rel="noopener">'+esc(n.linkTxt||'Abrir link')+' ↗</a>':'')+'</div>'+
-      '<div class="hn-a"><time>'+esc(tempoNot(n.em))+(cnj&&window.MutaPjeAbrir?MutaPjeAbrir.botao(cnj):'')+'</time>'+acao+(lida?'':'<button type="button" class="lnk hn-ok" data-gx-read="'+esc(k)+'" title="Marcar lida" aria-label="Marcar lida">✓ lida</button>')+'</div></div>';
+    var corpo=(n.texto?'<p class="hc-x hc-mm">'+esc(n.texto)+'</p>':'')+(n.link?'<a class="hn-lk" href="'+esc(/^https?:/.test(n.link)?n.link:site()+n.link)+'" target="_blank" rel="noopener">'+esc(n.linkTxt||'Abrir link')+' ↗</a>':'');
+    var dir=acao+(cnj&&window.MutaPjeAbrir?MutaPjeAbrir.botao(cnj):'')+(lida?'':'<button type="button" class="lnk hn-ok" data-gx-read="'+esc(k)+'" title="Marcar lida" aria-label="Marcar lida">✓ lida</button>');
+    return hc({p:'not',k:kk,tag:tag,t:n.titulo||tag,quem:n.de,cnj:cnj,meta:esc(tempoNot(n.em)),corpo:corpo,dir:dir,cls:'hn'+(lida?' lida':' novo')+(n.nivel&&n.nivel!=='info'?' hn-'+esc(n.nivel):'')});
   }
   function categoriaNot(n){
     if(n.tipo==='duvida')return 'duvida';
@@ -605,7 +652,7 @@
   function devolver(f) {
     var cnj = f.getAttribute('data-cnj'), t = String(f.elements.texto.value || '').trim(); if (!t) return;
     var bt = f.querySelector('[type=submit]'); if (bt) bt.disabled = true;
-    post({ acao: 'devolver', cnj: cnj, texto: t, para: f.elements.para ? f.elements.para.value : '' }).then(function () {
+    post({ acao: 'devolver', cnj: cnj, texto: t, para: f.elements.para ? f.elements.para.value : '', sessao: f.getAttribute('data-ses') || '' }).then(function () {
       delete X.dev[cnj]; X.msg = 'Devolutiva enviada (vira diligência para ' + (f.elements.para ? f.elements.para.value : 'a equipe') + ').'; lerDil(); return lerDel();
     }).catch(function (e) { if (bt) bt.disabled = false; X.msg = 'Não enviou: ' + (e.message || 'erro'); pintarGestao(); });
   }
