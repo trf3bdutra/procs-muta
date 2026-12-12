@@ -3,7 +3,7 @@
  "versao": 1,
  "nome": "15/12/2026",
  "date": "2026-12-15",
- "atualizadoEm": "2026-12-12T11:53:19.351Z",
+ "atualizadoEm": "2026-12-12T11:53:27.262Z",
  "itens": [
   {
    "cnj": "5007018-67.2024.4.03.6000",
@@ -7463,7 +7463,7 @@
    "resultado": "",
    "dataMinuta": "2026-12-10",
    "dataCorrecao": "2026-12-11",
-   "dataLiberacao": "",
+   "dataLiberacao": "2026-12-12",
    "obs": "",
    "ctl": {
     "midias": "Não se aplica",
@@ -7492,8 +7492,8 @@
      ],
      "obsGeral": "Sentença concedeu em parte (ID 387107473); apelação (ID 387107476); contrarrazões (ID 387107480)."
     },
-    "editadoPor": "Bruno",
-    "editadoEm": "2026-12-11T23:57:43.298Z",
+    "editadoPor": "Bruno · painel CMT",
+    "editadoEm": "2026-12-12T11:53:27.262Z",
     "lote": {
      "id": "1512-2s",
      "item": 147,
