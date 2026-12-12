@@ -140,11 +140,20 @@ test('0.82 · triagem unificada: a do Caput leva à 03 Triagem do Ex Officio; fi
   assert.match(c, /if \(a === 'fila' && W\.parent !== W && !SO_TRI && !\(typeof F !== 'undefined' && F && F\.conj\)\)/);
 });
 
-test('0.82 · página Triagem com a Visão geral da triagem do Caput no alto (funil e seleções prévias), recolhível', () => {
-  const c = ler('cognitio/index.html');
-  assert.match(c, /function cogVgTopo\(\)/);
-  assert.match(c, /return \(k==='triagem'\?cogVgTopo\(\)\+/);
-  assert.match(c, /selecoesPrevias\(prC,prM\)/); assert.match(c, /LS\.set\('cog_vg'/);
+test('11/12/2026 · Triagem sem a faixa Visão geral: funil na linha do título, seleções prévias na Seleção prévia, ferramentas na pílula do cabeçalho', () => {
+  const c = ler('cognitio/index.html'), h = ler('apoio/ex-officio/index.html');
+  assert.doesNotMatch(c, /function cogVgTopo\(\)/);
+  assert.match(c, /return \(k==='triagem'\?\(TRI_CONJ\?'<div class="cog-conj">/);
+  assert.match(c, /'<\/section>'\+cogFunilFaixa\(\);/);
+  assert.match(c, /reg\('fnao','Não triados',F4\.nao\);reg\('fpend','Com pendência',F4\.pend\)/);
+  assert.match(c, /return cogSelecaoFaixa\(cogSelecaoData\(\)\)\+/);
+  assert.match(c, /closest\('\[data-cog-ses\]'\)/);
+  assert.match(c, /\+cogSideIcone\(k\)\+cogFullButton\(k\)\+/);
+  assert.match(c, /\+cogGruposIcone\(soTarefa\)/);
+  assert.match(c, /html\.cog-embed #cog-over-toggle,html\.cog-embed #cog-report-toggle,html\.cog-embed #estado/);
+  assert.match(h, /<div id="tri-pill" class="tri-pill" role="toolbar" aria-label="Ferramentas da triagem" hidden><\/div><button class="hb hbx nx-tx" id="b-not"/);
+  assert.match(h, /var triPilula=\(function\(\)\{/);
+  assert.match(h, /R\.querySelector\('\[data-cog-lotes-refresh\]'\)/);
 });
 
 test('0.82 · 01 Controle (Controle de pauta), em #controle e #controle:AAAA-MM-DD (os #pauta antigos seguem); Pautas do Caput em pautamento', () => {
@@ -238,7 +247,7 @@ test('0.82 · Acervo no Caput (só gestor, #caput:acervo); Triagem só com o que
   assert.match(h, /function enderecoTri\(x\)\{return x==='acervo'\?'#caput:acervo'/);
   assert.match(c, /if\(next==='acervo'&&!\(COG_SESSAO&&COG_SESSAO\.gestor\)\)next='triagem';/);
   assert.match(c, /if\(COG==='triagem'&&TRI_CONJ&&!TRI_CONJ\.ids\.has\(o\.d\)\)return false;/);
-  assert.match(c, /Filtrado pela Visão geral/);
+  assert.match(c, /Filtrado pelo funil/);
 });
 
 test('0.82 · Triagem no desenho aberto do Ex Officio (sem caixas umas dentro das outras), como o Controle de pauta e o de decisões', () => {
