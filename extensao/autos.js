@@ -211,7 +211,17 @@ function gravarSozinho() {
   lista().forEach(function (d) { if (!docBloq(d)) A.sel[d.id] = !A.gravados[d.id]; });
   var fim = function () { if (!A.forcar) return; var k = Muta.chaveProcesso(A.cnj); A.forcar = false;
     try { chrome.storage.local.get('hero-lidos').then(function (o) { var L = o['hero-lidos'] || {}; L[k] = { em: new Date().toISOString(), msg: A.gravMsg || '' }; return chrome.storage.local.set({ 'hero-lidos': L }); }); chrome.storage.session.remove('hero-ler-ao-abrir'); } catch (e) {} };
-  if (marcados().length) gravarMarcados().then(fim); else fim();
+  if (marcados().length) gravarMarcados().then(fim); else gravarMov().then(fim);
+}
+/* 12/12/2026 (pedido do gestor): sem peça nova, a linha do tempo (movimentações e expedientes) ainda vai ao inteiro teor do
+   acervo; o servidor só faz commit se ela mudou (api/_ficha.js › gravarAutos › semMudanca) */
+function gravarMov() {
+  var g = GB(), cnj = A.cnj || cnjAtual(), M = movimentos(), sig = cnj + '|' + M.length + '|' + (M[0] ? M[0].data + M[0].t : '');
+  if (!g.api || !M.length || sigBloq() || A.movGrav === sig) return Promise.resolve();
+  A.movGrav = sig;
+  var lis = lista().map(function (d) { return [d.id, d.tipo, d.desc || d.tipo, '', d.data, d.hora || '', d.anexo ? 'anexo' : '']; });
+  var mov = '===== MOVIMENTAÇÕES (linha do tempo do PJe, mais recente primeiro) =====\n' + M.map(function (m) { return m.data + (m.hora ? ' ' + m.hora : '') + ' · ' + m.t; }).join('\n') + '\n';
+  return g.api('/api/pauta?ficha=1', { method: 'POST', body: JSON.stringify({ cnj: cnj, sigilo: SG() ? SG().token() : '', autos: { lista: lis, mov: mov, docs: [], secoes: [] } }) }).then(null, function () { A.movGrav = ''; });
 }
 /* 0.80 · Monitoramento › "Ler e preencher": o service worker abre os autos do processo (ronda-fundo.js › abrirAutos) e marca
    em storage.session "hero-ler-ao-abrir"; quando o painel chega a esse processo, lê os autos inteiros (com novas tentativas
@@ -385,6 +395,15 @@ function autoPreencher() {
   }); } catch (e) {}
   /* 0.50: questões do processo (uma por tese dos recursos) e síntese do processo (sentença e recursos), só se vazios */
   /* Sínteses e proposta jurídica não são gravadas automaticamente; exigem conferência. */
+  /* 12/12/2026 (pedido do gestor): recurso, contrarrazões e procuração lidos nos autos criam a linha sozinhos — só linhas
+     novas (ID que ainda não está na tabela); o que já está gravado nunca é alterado (a divergência fica em "A conferir") */
+  A.sug.forEach(function (it) {
+    if (it.kind !== 'tabela' || !/^(Recursos|Contrarrazões|Procurações)$/.test(it.key) || rec[it.alvo] || !Array.isArray(it.value) || L.some(function (x) { return x.alvo === it.alvo; })) return;
+    var pk = it.key === 'Procurações' ? 'id' : 'ids', ids = function (r) { return S(r && r[pk]).match(/\b\d{6,}\b/g) || []; };
+    var atual = Array.isArray(it.current) ? it.current : [], tem = {}; atual.forEach(function (r) { ids(r).forEach(function (z) { tem[z] = 1; }); });
+    var novas = it.value.filter(function (r) { var z = ids(r); return z.length && !z.some(function (k) { return tem[k]; }); });
+    if (novas.length) L.push({ alvo: it.alvo, rot: it.label || it.key, v: atual.concat(novas), antes: atual, doc: it.doc || '', linhas: novas.length });
+  });
   if (!L.length) return;
   L.forEach(function (x) { g.marcar(x.alvo, x.v); });
   var ant = A.auto && A.auto.ck === ck ? A.auto.itens : [];
@@ -427,7 +446,7 @@ function autoItens() { return A.auto && A.auto.ck === chave() && lidoDoProcesso(
 function desfazerAuto() {
   var g = GB(), I = autoItens(); if (!I.length || !g.marcar) return;
   var ck = chave(); A.recusa[ck] = A.recusa[ck] || {};
-  I.forEach(function (x) { A.recusa[ck][x.alvo] = 1; if (JSON.stringify(valorFicha(x.alvo)) === JSON.stringify(x.v)) g.marcar(x.alvo, Array.isArray(x.v) ? [] : ''); });
+  I.forEach(function (x) { A.recusa[ck][x.alvo] = 1; if (JSON.stringify(valorFicha(x.alvo)) === JSON.stringify(x.v)) g.marcar(x.alvo, x.antes ? x.antes : Array.isArray(x.v) ? [] : ''); }); /* linhas criadas numa tabela que já tinha linhas: volta às de antes */
   A.auto = null;
   g.gravar().then(function () { A.sug = null; redesenhar(); }, function () { redesenhar(); });
 }
@@ -986,7 +1005,7 @@ function especificar(id, v) { A.esp[id] = v; clearTimeout(A.tEsp); A.tEsp = setT
 function especificarJa(id) { if (id in A.esp) { clearTimeout(A.tEsp); gravarEspecificacao(id); } }
 
 document.addEventListener('muta:prontuario', function () { var c = cnjAtual(); if (A.cnj && c && Muta.chaveProcesso(A.cnj) !== Muta.chaveProcesso(c)) { A.sug = null; } });
-window.MutaAutos = { gruposLocalizados:function(){return coberturaLocalizada()||[];}, referenciasTempestividade:referenciasTempestividade, barra: function () { var tela = window.MutaPje && window.MutaPje.tela ? window.MutaPje.tela() : ''; if ((!A.itens || !lidoDoProcesso()) && !A.lendo && !A.fila && window.MutaGabinete && window.MutaGabinete.irAutos) return '<p class="au-aviso"><span>Autos ainda não lidos.</span> <button type="button" class="lnk" data-au-ir>Ler na aba Autos</button></p>'; if (!A.itens || !lidoDoProcesso()) return '<div class="bar au-bl rt-ler">' + botaoLer() + '<small class="muted">' + (tela === 'autos' ? 'Leia os autos para conferir.' : 'Abra os autos digitais no PJe.') + '</small></div>'; return '<div class="bar au-bl rt-ler">' + botaoLer() + '</div>' + htmlAuto(true); }, sugestoes: function () { if (!A.itens || !lidoDoProcesso()||sigBloq()||(SG()&&SG().sigiloso())) return []; if (!A.sug) calcular(); return A.sug || []; }, ler: ler, extrair: extrair, extrairPrincipais: extrairPrincipais, htmlDocs: htmlDocs, htmlSituacao: htmlSituacao, htmlConferencia: htmlConferencia, htmlPreencher: htmlPreencher, htmlLeitura: htmlLeitura, htmlLocalizados:htmlLocalizados, doProcesso: function () { return A.itens && lidoDoProcesso() ? { lista: lista(), todos: !!A.tudo } : null; },
+window.MutaAutos = { movimentos: function () { return lidoDoProcesso() ? movimentos() : []; }, gruposLocalizados:function(){return coberturaLocalizada()||[];}, referenciasTempestividade:referenciasTempestividade, barra: function () { var tela = window.MutaPje && window.MutaPje.tela ? window.MutaPje.tela() : ''; if ((!A.itens || !lidoDoProcesso()) && !A.lendo && !A.fila && window.MutaGabinete && window.MutaGabinete.irAutos) return '<p class="au-aviso"><span>Autos ainda não lidos.</span> <button type="button" class="lnk" data-au-ir>Ler na aba Autos</button></p>'; if (!A.itens || !lidoDoProcesso()) return '<div class="bar au-bl rt-ler">' + botaoLer() + '<small class="muted">' + (tela === 'autos' ? 'Leia os autos para conferir.' : 'Abra os autos digitais no PJe.') + '</small></div>'; return '<div class="bar au-bl rt-ler">' + botaoLer() + '</div>' + htmlAuto(true); }, sugestoes: function () { if (!A.itens || !lidoDoProcesso()||sigBloq()||(SG()&&SG().sigiloso())) return []; if (!A.sug) calcular(); return A.sug || []; }, ler: ler, extrair: extrair, extrairPrincipais: extrairPrincipais, htmlDocs: htmlDocs, htmlSituacao: htmlSituacao, htmlConferencia: htmlConferencia, htmlPreencher: htmlPreencher, htmlLeitura: htmlLeitura, htmlLocalizados:htmlLocalizados, doProcesso: function () { return A.itens && lidoDoProcesso() ? { lista: lista(), todos: !!A.tudo } : null; },
   cobertura: function(){if(sigBloq()||SG()&&SG().sigiloso())return null;var ids=idsNaFicha(),g=GB(),real=lidoDoProcesso(),D=real?lista().filter(function(d){return !docBloq(d);}):[],stored=g.V&&g.V('origem','Autos - Documentos'),seen=new Set(D.map(function(d){return S(d.id);}));(Array.isArray(stored)?stored:[]).forEach(function(d){if(!d||!S(d.id)||seen.has(S(d.id))||docBloq(d))return;seen.add(S(d.id));D.push({id:S(d.id),tipo:S(d.documento),data:d.data,historico:true});});return D.map(function(d){var x=real&&!d.historico?A.docs[d.id]:null;return {id:d.id,tipo:d.tipo,desc:d.desc,data:d.data,historico:!!d.historico,naFicha:!!ids[d.id]||naFicha(d.id),texto:!!(x&&x.estado==='ok'),gravado:!!(real&&!d.historico&&A.gravados[d.id])};});}, docsDoGrupo: docsDoGrupo, selecionar: selecionar, abrirTexto: abrirTexto, gravarMarcados: gravarMarcados, gravarSozinho: gravarSozinho, marcados: marcados, htmlConferir: htmlConferir, htmlAuto: htmlAuto, preenchido: preenchido, autoLigado: autoLigado, autoLigar: autoLigar, autoPreencher: autoPreencher,
   clique: clique, marcarSugestao: marcarSugestao, especificar: especificar, especificarJa: especificarJa, lista: lista, alertas: alertas, md: md, estado: function () { return A; },
   /* para testes: carrega uma cronologia e textos sem o PJe */

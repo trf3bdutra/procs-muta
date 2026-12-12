@@ -239,8 +239,8 @@ test('painel 0.82: padrão da Pauta — abas, sigilo no cartão, gravação na f
     await pg.fill(adv, 'Advogada X'); await pg.dispatchEvent(adv, 'change');
     await pg.waitForFunction(() => window.MutaGabinete.V('triagem', 'Representação - Advogado') === 'Advogada X', null, { timeout: 5000 });
     /* 0.84.2: a Caracterização do caso fica nas Notas sobre o caso */
-    /* 0.85.3: o recurso relacionado fica no Julgamento, com os recursos */
-    await pg.click('#gab [data-hp="pro"]');
+    /* 12/12/2026: o recurso relacionado fica no Caso › Recursos e peças (saiu do Julgamento) */
+    await pg.click('#gab [data-hp="caso"]');
     if (!(await pg.$('#gab .hp-body [data-fk="triagem.Recurso relacionado"]'))) await pg.click('#gab .hp-body .hp-mais[data-hp-ver="triagem.Recurso relacionado"]');
     await pg.waitForSelector('#gab .hp-body [data-fk="triagem.Recurso relacionado"]', { timeout: 15000 });
     await pg.click('#gab [data-hp="caso"]');
@@ -321,7 +321,8 @@ test('painel 0.82.8: Acompanhamento com sinalizações, notas e solicitações; 
     await pg.click('#gab [data-hp="caso"]');
     await pg.waitForSelector('#gab .hp-body[data-hp-aba="caso"] .hp-autos [data-hp-ficha]', { timeout: 15000 });
     /* 0.85.3: ficha completa no cartão dos autos; os precedentes relacionados saíram da aba Caso (Gerador e Repertório) */
-    assert.deepEqual(await pg.$$eval('#gab .hp-body > .hp-sec > h3', L => L.map(x => x.childNodes[1].textContent.trim())), ['Autos · inteiro teor', 'Processo e origem', 'Recursos e peças']);
+    assert.deepEqual(await pg.$$eval('#gab .hp-body > .hp-sec > h3', L => L.map(x => x.childNodes[1].textContent.trim())), ['Processo e origem', 'Recursos e peças', 'Decisão recorrida e 1º grau', 'Recursos · mais dados', 'Matéria · indexação']); /* 12/12/2026: o inteiro teor entra em Recursos e peças; campos do Roteiro antigo (0.73) recolhidos */
+    assert.ok(await pg.$('#gab .hp-body > .hp-sec.hp-autos'));
     assert.equal(await pg.$('#gab #hp-prec'), null);
     await pg.click('#gab [data-hp-snnovo]'); /* 0.85.8: o criador abre pelo + do título */ await pg.selectOption('#gab #sn-tp', 'av'); await pg.fill('#gab #sn-tx', 'Parte idosa'); await pg.press('#gab #sn-tx', 'Enter');
     await pg.waitForSelector('#gab #hp-aco .hp-sg.av', { timeout: 5000 });
