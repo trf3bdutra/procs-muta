@@ -59,6 +59,234 @@
    "tarefa": "Assinar ato judicial",
    "texto": "Tarefa bloqueada por Nível de sigilo 0 Processo pedido de liminar - vermelho Processo prioritário - azul Processo conferido - azul11-12-2611-12-2026026-10-2026469/14 AI 5033681-40.2026.4.03.0000 COPIADO Demarcação Turma Regional de Mato Grosso do Sul / Gab. A da Turma Regional de Mato Grosso do Sul / Desembargador Federal MINISTERIO PUBLICO FEDERAL - PR/MS X UNIÃO FEDERALÚltima movimentação: Conclusos para julgamentoAIURGENTE",
    "por": "Bruno"
+  },
+  {
+   "k": "50080082920224036000",
+   "cnj": "5008008-29.2022.4.03.6000",
+   "em": "2026-12-12T06:36:59.535Z",
+   "dia": "2026-12-12",
+   "urg": true,
+   "motivos": [
+    "liminar",
+    "medicamento"
+   ],
+   "tarefa": "[Sessão] Aguardando a sessão",
+   "texto": "Tarefa bloqueada por Nível de sigilo 0 Processo pedido de liminar - vermelho Processo prioritário - azul Processo conferido - azul11-12-2611-12-2026123-11-2026191/402 ApelRemNec 5008008-29.2022.4.03.6000 COPIADO Registrado na ANVISA Turma Regional de Mato Grosso do Sul / Gab. A da Turma Regional de Mato Grosso do Sul / Desembargador Federal UNIÃO FEDERAL X MARINA FARO BURALIÚltima movimentação: Juntada de Petição de petição intercorrente2027-01-29 SESSÃO2ª SeçãoAPTOFornecimento de medicamentosMe",
+   "por": "Bruno"
+  },
+  {
+   "k": "50054111920244036000",
+   "cnj": "5005411-19.2024.4.03.6000",
+   "em": "2026-12-12T06:36:59.535Z",
+   "dia": "2026-12-12",
+   "urg": true,
+   "motivos": [
+    "liminar",
+    "medicamento"
+   ],
+   "tarefa": "[Sessão] Aguardando a sessão",
+   "texto": "Tarefa bloqueada por Nível de sigilo 0 Processo pedido de liminar - vermelho Processo prioritário - azul Processo conferido - azul11-12-2611-12-2026110-12-202622/402 ApCiv 5005411-19.2024.4.03.6000 COPIADO Fornecimento de medicamentos Turma Regional de Mato Grosso do Sul / Gab. A da Turma Regional de Mato Grosso do Sul / Desembargador Federal UNIÃO FEDERAL X KAUA BENJAMIN ARIAS FERREIRAÚltima movimentação: Conclusos para julgamento2027-01-29 SESSÃO2ª SeçãoFornecimento de medicamentosMedicamento ",
+   "por": "Bruno"
+  },
+  {
+   "k": "50056327020224036000",
+   "cnj": "5005632-70.2022.4.03.6000",
+   "em": "2026-12-12T06:36:59.535Z",
+   "dia": "2026-12-12",
+   "urg": true,
+   "motivos": [
+    "liminar",
+    "medicamento"
+   ],
+   "tarefa": "[Sessão] Aguardando a sessão",
+   "texto": "Tarefa bloqueada por RENATO NUNES RODRIGUES DE FREITASNível de sigilo 0 Processo pedido de liminar - vermelho Processo prioritário - azul Processo conferido - azul11-12-2611-12-2026113-04-20262433/402 ApelRemNec 5005632-70.2022.4.03.6000 COPIADO Fornecimento de medicamentos Turma Regional de Mato Grosso do Sul / Gab. A da Turma Regional de Mato Grosso do Sul / Desembargador Federal UNIÃO FEDERAL X HEITOR CORREA RIBEIROÚltima movimentação: Juntada de Petição de documento comprobatório2027-01-29 S",
+   "por": "Bruno"
+  },
+  {
+   "k": "50000966720264036702",
+   "cnj": "5000096-67.2026.4.03.6702",
+   "em": "2026-12-12T06:36:59.535Z",
+   "dia": "2026-12-12",
+   "urg": true,
+   "motivos": [
+    "liminar",
+    "tutela de urgência",
+    "urgência",
+    "oncológico",
+    "pessoa idosa"
+   ],
+   "tarefa": "[Sessão] Aguardando a sessão",
+   "texto": "Tarefa bloqueada por RENATO NUNES RODRIGUES DE FREITASNível de sigilo 0 Processo pedido de liminar - vermelho Processo prioritário - azul Processo conferido - azul11-12-2611-12-2026111-12-202617/402 ApCiv 5000096-67.2026.4.03.6702 COPIADO Oncológico Turma Regional de Mato Grosso do Sul / Gab. A da Turma Regional de Mato Grosso do Sul / Desembargador Federal IRENE ANACLETO PINHEIRO X UNIÃO FEDERALÚltima movimentação: Conclusos para julgamento2027-01-29 SESSÃO2ª SeçãoINTIMAR MPF - PRRPedido de Tut",
+   "por": "Bruno"
+  },
+  {
+   "k": "50002118820264036702",
+   "cnj": "5000211-88.2026.4.03.6702",
+   "em": "2026-12-12T06:36:59.535Z",
+   "dia": "2026-12-12",
+   "urg": true,
+   "motivos": [
+    "liminar",
+    "medicamento",
+    "oncológico",
+    "pessoa idosa",
+    "doença grave"
+   ],
+   "tarefa": "[Sessão] Aguardando a sessão",
+   "texto": "Tarefa bloqueada por RENATO NUNES RODRIGUES DE FREITASNível de sigilo 0 Processo pedido de liminar - vermelho Processo prioritário - azul Processo conferido - azul11-12-2611-12-2026110-12-202628/402 ApCiv 5000211-88.2026.4.03.6702 COPIADO Oncológico Turma Regional de Mato Grosso do Sul / Gab. A da Turma Regional de Mato Grosso do Sul / Desembargador Federal ALZENI ANGELA IRMAO CAMARGO X UNIÃO FEDERALÚltima movimentação: Conclusos para julgamento2027-01-29 SESSÃO2ª SeçãoFornecimento de medicament",
+   "por": "Bruno"
+  },
+  {
+   "k": "50017517920224036002",
+   "cnj": "5001751-79.2022.4.03.6002",
+   "em": "2026-12-12T06:36:59.535Z",
+   "dia": "2026-12-12",
+   "urg": true,
+   "motivos": [
+    "liminar",
+    "pessoa idosa",
+    "doença grave"
+   ],
+   "tarefa": "[Sessão] Aguardando a sessão",
+   "texto": "Tarefa bloqueada por RENATO NUNES RODRIGUES DE FREITASNível de sigilo 0 Processo pedido de liminar - vermelho Processo prioritário - azul Processo conferido - azul11-12-2611-12-2026106-11-2026369/402 ApCiv 5001751-79.2022.4.03.6002 COPIADO IRPF/Imposto de Renda de Pessoa Física Turma Regional de Mato Grosso do Sul / Gab. A da Turma Regional de Mato Grosso do Sul / Desembargador Federal GILBERTO FLORES DE SOUZA X A UNIÃO FEDERAL (FAZENDA NACIONAL - PGFN)Última movimentação: Conclusos para julgame",
+   "por": "Bruno"
+  },
+  {
+   "k": "50081612820234036000",
+   "cnj": "5008161-28.2023.4.03.6000",
+   "em": "2026-12-12T06:36:59.535Z",
+   "dia": "2026-12-12",
+   "urg": true,
+   "motivos": [
+    "pedido nas razões de apelação",
+    "liminar",
+    "medicamento",
+    "oncológico",
+    "pessoa idosa"
+   ],
+   "tarefa": "[Sessão] Aguardando a sessão",
+   "texto": "Tarefa bloqueada por RENATO NUNES RODRIGUES DE FREITASNível de sigilo 0 Processo pedido de liminar - vermelho Processo prioritário - azul Processo conferido - azul11-12-2611-12-2026110-12-2026210/402 ApCiv 5008161-28.2023.4.03.6000 COPIADO Fornecimento de medicamentos Turma Regional de Mato Grosso do Sul / Gab. A da Turma Regional de Mato Grosso do Sul / Desembargador Federal ESTADO DE MATO GROSSO DO SUL X ESTADO DE MATO GROSSO DO SULÚltima movimentação: Conclusos para julgamento2027-01-29 SESSÃ",
+   "por": "Bruno"
+  },
+  {
+   "k": "50066320820224036000",
+   "cnj": "5006632-08.2022.4.03.6000",
+   "em": "2026-12-12T06:36:59.535Z",
+   "dia": "2026-12-12",
+   "urg": true,
+   "motivos": [
+    "liminar",
+    "medicamento"
+   ],
+   "tarefa": "[Sessão] Aguardando a sessão",
+   "texto": "Tarefa bloqueada por RENATO NUNES RODRIGUES DE FREITASNível de sigilo 0 Processo pedido de liminar - vermelho Processo prioritário - azul Processo conferido - azul11-12-2611-12-2026116-10-20265711/402 ApelRemNec 5006632-08.2022.4.03.6000 COPIADO Não padronizado Turma Regional de Mato Grosso do Sul / Gab. A da Turma Regional de Mato Grosso do Sul / Desembargador Federal UNIÃO FEDERAL X BIOMARIN BRASIL FARMACEUTICA LTDAÚltima movimentação: Juntada de Petição de petição intercorrente2027-01-29 SESS",
+   "por": "Bruno"
+  },
+  {
+   "k": "50088492420224036000",
+   "cnj": "5008849-24.2022.4.03.6000",
+   "em": "2026-12-12T06:36:59.535Z",
+   "dia": "2026-12-12",
+   "urg": true,
+   "motivos": [
+    "liminar",
+    "medicamento"
+   ],
+   "tarefa": "[Sessão] Aguardando a sessão",
+   "texto": "Tarefa bloqueada por RENATO NUNES RODRIGUES DE FREITASNível de sigilo 0 Processo pedido de liminar - vermelho Processo prioritário - azul Processo conferido - azul11-12-2611-12-2026119-11-20262312/402 ApelRemNec 5008849-24.2022.4.03.6000 COPIADO Registrado na ANVISA Turma Regional de Mato Grosso do Sul / Gab. A da Turma Regional de Mato Grosso do Sul / Desembargador Federal UNIÃO FEDERAL X LETICIA TOSTA DE CARVALHOÚltima movimentação: Juntada de Petição de petição intercorrente2027-01-29 SESSÃO2",
+   "por": "Bruno"
+  },
+  {
+   "k": "50103041920254036000",
+   "cnj": "5010304-19.2025.4.03.6000",
+   "em": "2026-12-12T06:36:59.535Z",
+   "dia": "2026-12-12",
+   "urg": true,
+   "motivos": [
+    "liminar"
+   ],
+   "tarefa": "[Sessão] Aguardando a sessão",
+   "texto": "Tarefa bloqueada por RENATO NUNES RODRIGUES DE FREITASNível de sigilo 0 Processo pedido de liminar - vermelho Processo prioritário - azul Processo conferido - azul11-12-2611-12-2026123-11-20261913/402 ApCiv 5010304-19.2025.4.03.6000 COPIADO Índice de 28,86% Lei 8.622/1993 e 8.627/1993 Turma Regional de Mato Grosso do Sul / Gab. A da Turma Regional de Mato Grosso do Sul / Desembargador Federal MARINA DE SOUZA NEVES X UNIÃO FEDERALÚltima movimentação: Conclusos para julgamento1ª Seção2027-01-29 SE",
+   "por": "Bruno"
+  },
+  {
+   "k": "50081081320244036000",
+   "cnj": "5008108-13.2024.4.03.6000",
+   "em": "2026-12-12T06:36:59.535Z",
+   "dia": "2026-12-12",
+   "urg": true,
+   "motivos": [
+    "liminar"
+   ],
+   "tarefa": "[Sessão] Aguardando a sessão",
+   "texto": "Tarefa bloqueada por RENATO NUNES RODRIGUES DE FREITASNível de sigilo 0 Processo pedido de liminar - vermelho Processo prioritário - azul Processo conferido - azul11-12-2611-12-2026102-12-20261014/402 ApCiv 5008108-13.2024.4.03.6000 COPIADO Índice de 28,86% Lei 8.622/1993 e 8.627/1993 Turma Regional de Mato Grosso do Sul / Gab. A da Turma Regional de Mato Grosso do Sul / Desembargador Federal MIRIAN DE OLIVEIRA PINTO X UNIÃO FEDERALÚltima movimentação: Conclusos para julgamento1ª Seção2027-01-29",
+   "por": "Bruno"
+  },
+  {
+   "k": "54997280420264039999",
+   "cnj": "5499728-04.2026.4.03.9999",
+   "em": "2026-12-12T06:36:59.535Z",
+   "dia": "2026-12-12",
+   "urg": true,
+   "motivos": [
+    "liminar",
+    "medicamento",
+    "doença grave"
+   ],
+   "tarefa": "[Sessão] Aguardando a sessão",
+   "texto": "Tarefa bloqueada por RENATO NUNES RODRIGUES DE FREITASNível de sigilo 0 Processo pedido de liminar - vermelho Processo prioritário - azul Processo conferido - azul11-12-2611-12-2026111-12-2026115/402 ApCiv 5499728-04.2026.4.03.9999 COPIADO Padronizado Turma Regional de Mato Grosso do Sul / Gab. A da Turma Regional de Mato Grosso do Sul / Desembargador Federal ESTADO DE MATO GROSSO DO SUL X ISABELA BARRETO TOGNONÚltima movimentação: Conclusos para julgamento2027-01-29 SESSÃO2ª SeçãoFornecimento d",
+   "por": "Bruno"
+  },
+  {
+   "k": "50052411320254036000",
+   "cnj": "5005241-13.2025.4.03.6000",
+   "em": "2026-12-12T06:36:59.535Z",
+   "dia": "2026-12-12",
+   "urg": true,
+   "motivos": [
+    "liminar"
+   ],
+   "tarefa": "[Sessão] Aguardando a sessão",
+   "texto": "Tarefa bloqueada por RENATO NUNES RODRIGUES DE FREITASNível de sigilo 1 Processo pedido de liminar - vermelho Processo prioritário - azul Processo conferido - azul11-12-2611-12-2026126-11-20261616/402 ApCiv 5005241-13.2025.4.03.6000 COPIADO Índice de 28,86% Lei 8.622/1993 e 8.627/1993 Turma Regional de Mato Grosso do Sul / Gab. A da Turma Regional de Mato Grosso do Sul / Desembargador Federal EDSON DA SILVA FERREIRA X UNIÃO FEDERALÚltima movimentação: Conclusos para julgamento1ª Seção2027-01-29 ",
+   "por": "Bruno"
+  },
+  {
+   "k": "50000594020264036702",
+   "cnj": "5000059-40.2026.4.03.6702",
+   "em": "2026-12-12T06:36:59.535Z",
+   "dia": "2026-12-12",
+   "urg": true,
+   "motivos": [
+    "liminar",
+    "medicamento",
+    "oncológico",
+    "pessoa idosa"
+   ],
+   "tarefa": "[Sessão] Aguardando a sessão",
+   "texto": "Tarefa bloqueada por RENATO NUNES RODRIGUES DE FREITASNível de sigilo 0 Processo pedido de liminar - vermelho Processo prioritário - azul Processo conferido - azul11-12-2611-12-2026104-12-2026817/402 ApCiv 5000059-40.2026.4.03.6702 COPIADO Oncológico Turma Regional de Mato Grosso do Sul / Gab. A da Turma Regional de Mato Grosso do Sul / Desembargador Federal UNIÃO FEDERAL X MAURO NUNESÚltima movimentação: Conclusos para julgamento2027-01-29 SESSÃO2ª SeçãoFornecimento de medicamentosGIOVANA - LOT",
+   "por": "Bruno"
+  },
+  {
+   "k": "00004612020134036006",
+   "cnj": "0000461-20.2013.4.03.6006",
+   "em": "2026-12-12T06:36:59.535Z",
+   "dia": "2026-12-12",
+   "urg": false,
+   "motivos": [],
+   "tarefa": "[Sessão] Aguardando a sessão",
+   "texto": "JULGAR COM 0000461-20.2013.4.03.6006",
+   "por": "Bruno"
+  },
+  {
+   "k": "00007999120134036006",
+   "cnj": "0000799-91.2013.4.03.6006",
+   "em": "2026-12-12T06:36:59.535Z",
+   "dia": "2026-12-12",
+   "urg": false,
+   "motivos": [],
+   "tarefa": "[Sessão] Aguardando a sessão",
+   "texto": "RETIRADO - PARA JULGAR COM 0000799-91.2013.4.03.6006",
+   "por": "Bruno"
   }
  ]
 }
