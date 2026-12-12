@@ -3,7 +3,7 @@
  "versao": 1,
  "nome": "15/12/2026",
  "date": "2026-12-15",
- "atualizadoEm": "2026-12-12T11:52:45.660Z",
+ "atualizadoEm": "2026-12-12T11:52:53.383Z",
  "itens": [
   {
    "cnj": "5007018-67.2024.4.03.6000",
@@ -6393,7 +6393,7 @@
    "resultado": "",
    "dataMinuta": "2026-12-03",
    "dataCorrecao": "2026-12-11",
-   "dataLiberacao": "",
+   "dataLiberacao": "2026-12-12",
    "obs": "",
    "ctl": {
     "resJulg": "Proposta: apelação da União contra a concessão da segurança (habilitação do crédito tributário); a impetrante não apresentou contrarrazões no prazo (registro do 1º grau citado no parecer do MPF, ID 317396802); a sentença concessiva está sujeita a reexame necessário (artigo 14, § 1º, da Lei 12.016/2009), embora a classe no PJe seja só apelação ‖ Paradigma do Relator: ApCiv 0006477-03.2016.4.03.6000 (acórdão do Relator, TRF-3, Turma Regional de MS, 28/09/2026)",
@@ -6424,8 +6424,8 @@
      ],
      "obsGeral": "Sentença concedeu a segurança (ID 316930515); apelação (ID 316930517); MPF pelo prosseguimento (ID 317396802); classe retificada para apelação cível (sem remessa) em 11/03/2025."
     },
-    "editadoPor": "Bruno",
-    "editadoEm": "2026-12-11T23:55:56.888Z",
+    "editadoPor": "Bruno · painel CMT",
+    "editadoEm": "2026-12-12T11:52:53.383Z",
     "lote": {
      "id": "1512-2s",
      "item": 127,
