@@ -2425,3 +2425,20 @@ html[data-tema=escuro] #gab .hp-cab2 .hp-tg2 b{background:#6eba8a;color:#0a1821}
 html[data-tema=escuro] #gab .hp-cab2 .hp-at.hp-h932b{background:#2c2614;border-color:#6b5a2c}html[data-tema=escuro] #gab .hp-cab2 .hp-at.hp-h932b b,html[data-tema=escuro] #gab .hp-cab2 .hp-at.hp-h932b .hp-at-i{color:#e6c27a}
 html[data-tema=escuro] #gab .hp-cab2 .hp-at.hp-al{background:#2e1a18;border-color:#6b3a33}html[data-tema=escuro] #gab .hp-cab2 .hp-at.hp-al b,html[data-tema=escuro] #gab .hp-cab2 .hp-at.hp-al .hp-at-i{color:#f2a397}
 /* fim do bloco 0.85.1 */
+/* 0.85.2 · cabeçalho: tipo de julgamento abreviado na etiqueta da classe; detalhamento logo abaixo do título;
+   Caracterização e sínteses como quadros abríveis; Etapas e pessoas soltas no corpo; na caixa branca só o Acompanhamento
+   (com as anotações gerais e as sinalizações) */
+#gab .hp-cab2 .hp-tg2 i{background:#ece6f3;color:#5b3f86;padding:4px 7px;font:600 10.5px/1 SFMono-Regular,Consolas,ui-monospace,monospace;font-style:normal;letter-spacing:.04em}
+#gab .hp-cab2 .hp-hd .hp-dc{margin:4px 0 0;padding:0;border:0;background:none}
+#gab .hp-cab2 .hp-hd .hp-dc p{margin:0;font:italic 13px/1.4 Georgia,"Times New Roman",serif;color:var(--c2-m)}
+#gab .hp-cab2 .hp-hd .hp-dc-add{margin:4px 0 0}
+#gab .hp-cab2 .hp-at.hp-ats.vz{border-style:dashed}
+#gab .hp-cab2 .hp-at.hp-ats.vz b{color:var(--c2-g);font-weight:600}
+#gab .hp-cab2 .hp-at.hp-ats.on{border-color:var(--c2-g);box-shadow:inset 0 -2px 0 var(--c2-g)}
+#gab .hp-cab2 .hp-atp{margin:8px 0 0;padding:9px 11px;border:1px solid var(--c2-l);border-top:2px solid var(--c2-g);background:var(--c2-w)}
+#gab .hp-cab2 .hp-atp-h{display:flex;align-items:center;justify-content:space-between;margin:0 0 6px}
+#gab .hp-cab2 .hp-atp-h b{font:600 9px/1.2 var(--c2-mono);letter-spacing:.14em;text-transform:uppercase;color:var(--c2-m)}
+#gab .hp-cab2 .hp-atp-h .lnk{font:500 10.5px var(--c2-mono);color:var(--c2-m)}
+#gab .hp-cab2 .hp-card>.hp-et{padding:10px 12px 8px;border-top:0}
+#gab .hp-cab2 .hp-box{margin:0 10px 10px}
+html[data-tema=escuro] #gab .hp-cab2 .hp-tg2 i{background:#2e2742;color:#c8b6e6}
