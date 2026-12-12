@@ -3,7 +3,7 @@
  "versao": 1,
  "nome": "15/12/2026",
  "date": "2026-12-15",
- "atualizadoEm": "2026-12-12T11:49:24.106Z",
+ "atualizadoEm": "2026-12-12T11:49:32.729Z",
  "itens": [
   {
    "cnj": "5007018-67.2024.4.03.6000",
@@ -4755,7 +4755,7 @@
    "resultado": "",
    "dataMinuta": "2026-12-09",
    "dataCorrecao": "2026-12-11",
-   "dataLiberacao": "",
+   "dataLiberacao": "2026-12-12",
    "obs": "",
    "ctl": {
     "resJulg": "Proposta: apelação da União (ID 379546639, 16/07/2024) pelo restabelecimento da execução fiscal: a sentença (fl. 334, registrada em 17/06/2024, ID 379546633; teor na certidão ID 379546637) extinguiu a execução pelo pagamento (artigo 924, I, do CPC), presumindo quitado o acordo diante da inércia da exequente intimada; a União sustenta que os créditos não foram extintos. Paradigma: sem indicação.",
@@ -4789,8 +4789,8 @@
      ],
      "obsGeral": "Apelação ID 379546639; autos migrados do TJMS."
     },
-    "editadoPor": "Bruno",
-    "editadoEm": "2026-12-11T23:51:26.976Z",
+    "editadoPor": "Bruno · painel CMT",
+    "editadoEm": "2026-12-12T11:49:32.729Z",
     "lote": {
      "id": "1512-2s",
      "item": 93,
