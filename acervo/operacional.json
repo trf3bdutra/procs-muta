@@ -6,7 +6,7 @@
   "arquivo": "acervo/fonte.json",
   "chave": "processo"
  },
- "atualizado_em": "2026-12-12T05:34:10.678Z",
+ "atualizado_em": "2026-12-12T05:34:16.324Z",
  "registros": [
   {
    "processo": "0000025-84.2010.4.03.6000",
@@ -108242,7 +108242,7 @@
   {
    "processo": "5467717-19.2026.4.03.9999",
    "origem": {
-    "atualizado_em": "2026-12-11T23:12:20.541Z",
+    "atualizado_em": "2026-12-12T05:34:16.324Z",
     "Autos - Inteiro teor": "Lacunas em peças secundárias",
     "Autos - Peças essenciais sem texto": "",
     "Autos - Extraído em": "2026-11-26",
@@ -108267,7 +108267,9 @@
     "Lote - Minuta": "sem minuta no lote",
     "Voto - Resultado": "Proposta: [VALIDAR] apelação do INSS (revogação da tutela, prescrição quinquenal e consectários) [VALIDAR: autos migrados do TJMS: peças sem tipo; conferir sentença e apelação no PJe]",
     "Destino": "Sessão",
-    "MINUTADO": "2026-12-04"
+    "MINUTADO": "2026-12-04",
+    "Data da Liberação": "2026-12-12",
+    "LIBERADO": "Sim"
    },
    "pauta": {
     "sessoes": [
