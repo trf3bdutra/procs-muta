@@ -49,7 +49,7 @@ test('Referências do Amicus na Enciclopédia do Compendium (acesso avançado): 
  new vm.Script(enc);
  assert.ok(api.includes("if (!a.avancado) return res.status(403)"),'a Enciclopédia só chega a quem tem acesso avançado');
  assert.ok(enc.includes("['mapa','Mapa de tarefas'],['rotina','Rotina do gabinete'],['checks','Checklists'],['pje','Caixas e fluxos do PJe'],['metas','Metas do CNJ']"),'subseção Mapa de tarefas');assert.ok(read('apoio/modus-operandi/fonte/build.py').includes("('mapa', 'Mapa de tarefas')"),'aba no build');
- const M=D.mapaFluxos;assert.equal(Object.keys(M.nodes).length,28);assert.equal(M.flows.length,8);assert.equal(M.lanes.length,6);
+ const M=D.mapaFluxos;assert.equal(Object.keys(M.nodes).length,33);assert.equal(M.flows.length,8);assert.equal(M.lanes.length,7);/* 7ª faixa: Prazos e expedientes (12/12/2026) */
  for(const f of M.flows)for(const id of f[2])assert.ok(M.nodes[id],'percurso '+f[0]+' com tarefa '+id);
  for(const [a,b] of M.edges.concat(M.ghosts))assert.ok(M.nodes[a]&&M.nodes[b],'aresta '+a+' → '+b);
  assert.ok(D.fases.every(f=>Array.isArray(f.caixas))&&D.fases.filter(f=>f.caixas.length).length>=9,'caixas do PJe e procedimentos por fase');

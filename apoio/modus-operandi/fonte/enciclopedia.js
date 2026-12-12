@@ -113,10 +113,12 @@
     return '<h3 class="enc-h">Metas nacionais do CNJ <small>as metas que orientam a prioridade do acervo</small></h3><ol class="enc-metas">'+M.map(function(x){return '<li><b>'+e(x.n)+'</b><span>'+e(x.t)+'</span></li>';}).join('')+'</ol>';}
 
   /* ---------- Mapa de tarefas (antes no Amicus · Operação do gabinete) ---------- */
-  var AFK=['entry','mono','susp','session','appeal','ed'],AF={path:null,step:0,sel:null,hover:null,lane:null,zoom:1};
+  var AFK=['entry','mono','susp','session','appeal','ed','wait'],AF={path:null,step:0,sel:null,hover:null,lane:null,zoom:1};
   function MF(){var D=dados();return D.mapaFluxos||{nodes:{},edges:[],lanes:[],ghosts:[],flows:[],routeLanes:[]};}
   function afNome(id){var n=MF().nodes[id];return n?n[2]:id;}
-  function afLane(id){var v=MF().nodes[id];if(!v)return 0;var x=v[0],y=v[1];return x<200?0:y<176?1:y<328?2:y<500?3:y<592?4:5;}
+  /* a estação é a faixa que contém a tarefa (12/12/2026: 7ª faixa, Prazos e expedientes) */
+  function afLane(id){var M=MF(),v=M.nodes[id];if(!v)return 0;var i=M.lanes.findIndex(function(l){return v[0]>=l[0]&&v[0]<=l[0]+l[2]&&v[1]>=l[1]&&v[1]<=l[1]+l[3];});return i<0?0:i;}
+  function afAlt(){return Math.max.apply(null,[680].concat(MF().lanes.map(function(l){return l[1]+l[3]+8;})));}
   function afCor(i){return 'var(--af-'+AFK[i]+')';}
   function afEst(i){return '--fc:'+afCor(i);}
   function afEdges(){var M=MF();if(!M._e)M._e=M.edges.map(function(x){return {a:x[0],b:x[1],label:x[2]||'',ghost:false};}).concat(M.ghosts.map(function(x){return {a:x[0],b:x[1],label:x[2]||'',ghost:true};}));return M._e;}
@@ -134,7 +136,7 @@
     var tasks=Object.keys(N).map(function(id){var x=N[id][0],y=N[id][1],label=N[id][2],ls=[''];label.split(' ').forEach(function(w){var i=ls.length-1;if((ls[i]+' '+w).trim().length>22&&ls[i])ls.push(w);else ls[i]=(ls[i]+' '+w).trim();});
       var box=id==='analisar'?'<polygon class="af-box" points="'+[[x-68,y-23],[x+68,y-23],[x+80,y],[x+68,y+23],[x-68,y+23],[x-80,y]].map(function(z){return z.join(',');}).join(' ')+'"/>':'<rect class="af-box" x="'+(x-80)+'" y="'+(y-23)+'" width="160" height="46" rx="6"/>';
       return '<g class="af-node'+(t&&!casa(label)?' dim':'')+'" data-anode="'+id+'" role="button" tabindex="0" aria-pressed="false" aria-label="'+e(label)+'" style="'+afEst(afLane(id))+'">'+box+(id==='analisar'?'':'<rect class="af-stripe" x="'+(x-75)+'" y="'+(y-14)+'" width="3" height="28" rx="1.5"/>')+'<text x="'+x+'" y="'+(y-(ls.length-1)*6+4)+'" text-anchor="middle">'+ls.map(function(l,i){return '<tspan x="'+x+'" dy="'+(i?12:0)+'">'+e(l)+'</tspan>';}).join('')+'</text></g>';}).join('');
-    return '<svg class="enc-af-svg" viewBox="0 0 955 680" role="group" aria-label="Fluxograma interativo das tarefas"><defs>'+AFK.concat('return').map(function(k){return '<marker id="enc-af-'+k+'" markerWidth="8" markerHeight="8" refX="9" refY="5" viewBox="0 0 10 10" orient="auto"><path d="M0 1L9 5L0 9Z" fill="var(--af-'+k+')"/></marker>';}).join('')+'</defs>'+lanes+edges+tasks+'</svg>';}
+    return '<svg class="enc-af-svg" viewBox="0 0 955 '+afAlt()+'" role="group" aria-label="Fluxograma interativo das tarefas"><defs>'+AFK.concat('return').map(function(k){return '<marker id="enc-af-'+k+'" markerWidth="8" markerHeight="8" refX="9" refY="5" viewBox="0 0 10 10" orient="auto"><path d="M0 1L9 5L0 9Z" fill="var(--af-'+k+')"/></marker>';}).join('')+'</defs>'+lanes+edges+tasks+'</svg>';}
   function afChip(id,label){return '<button class="enc-af-chip" data-anode="'+e(id)+'" style="'+afEst(afLane(id))+'">'+e(afNome(id))+(label?'<small>'+e(label)+'</small>':'')+'</button>';}
   /* a tarefa escolhida no mapa: de onde vem, para onde segue, a caixa no Guia do PJe e as fases da rotina em que aparece */
   function afNaRotina(nome){var D=dados(),h='';
@@ -155,7 +157,7 @@
       M.flows.map(function(f,i){return '<button class="enc-it enc-af-it'+(AF.path===i?' on':'')+'" data-eafpath="'+i+'" style="'+afEst(M.routeLanes[i])+'"><b>'+e(f[0])+'</b><span>'+e(f[1])+'</span></button>';}).join('')+
       '<div class="lab">Estações</div>'+M.lanes.map(function(l,i){return '<button class="enc-it enc-af-it'+(AF.lane===i?' on':'')+'" data-eaflane="'+i+'" style="'+afEst(i)+'"><b>'+e(l[4])+'</b><span>'+Object.keys(M.nodes).filter(function(k){return afLane(k)===i;}).length+' tarefas</span></button>';}).join('');}
   function mainMapa(){var M=MF();if(!Object.keys(M.nodes).length)return vazio('O mapa de tarefas não foi carregado.');
-    var f=AF.path===null?null:M.flows[AF.path],h=cab('Mapa de tarefas','As seis estações do gabinete e as tarefas do PJe que passam por ele. Mapa de referência, sem contagens do acervo.');
+    var f=AF.path===null?null:M.flows[AF.path],h=cab('Mapa de tarefas','As estações do gabinete e as tarefas do PJe que passam por ele. Mapa de referência, sem contagens do acervo.');
     if(f){var ed=AF.step?afEdges().filter(function(x){return x.a===f[2][AF.step-1]&&x.b===f[2][AF.step];})[0]:null;
       h+='<div class="enc-af-bar" style="'+afEst(M.routeLanes[AF.path])+'"><div><b>'+e(f[0])+'</b><p>'+e(f[1])+'</p></div><div class="enc-af-tools"><button class="e-mini" data-eafstep="-1" aria-label="Etapa anterior"'+(!AF.step?' disabled':'')+'>‹</button><span>Etapa '+(AF.step+1)+' de '+f[2].length+'</span><button class="e-mini" data-eafstep="1" aria-label="Próxima etapa"'+(AF.step===f[2].length-1?' disabled':'')+'>›</button><button class="e-mini" data-eaf="geral">Encerrar</button></div></div>'+
         '<div class="enc-af-route">'+f[2].map(function(id,i){return (i?'<span aria-hidden="true">→</span>':'')+'<button data-eafi="'+i+'" aria-pressed="'+(i===AF.step)+'" style="'+afEst(afLane(id))+'">'+(i+1)+' · '+e(afNome(id))+'</button>';}).join('')+'</div>'+(ed&&ed.label?'<p class="meta">Transição: '+e(ed.label)+'</p>':'');}
