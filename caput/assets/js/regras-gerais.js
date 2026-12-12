@@ -73,8 +73,8 @@
   D.head.appendChild(css);
 
   /* uma linha sob cada item do menu, como os modelos do painel de Relatórios */
-  var ABAS_SUB = { escopo: 'tarefas do PJe que entram na triagem', destino: 'caminho provável, candidatos e prontos', acervo: 'entrada, saída, arquivo e históricos', calendario: 'expediente, feriados e marcos', etiquetas: 'conversões da etapa 3 de Pautas', equipe: 'quem minuta, corrige e ausências', designacao: 'ordem dos critérios de minuta e correção', produtividade: 'liberação, ritmo, pesos e metas', sessao: 'data, marcos e julgadores' };
-  var ABAS = [['TRIAGEM'], ['escopo', 'Escopo da triagem'], ['destino', 'Destino provável e candidatos'], ['ACERVO'], ['acervo', 'Acervo fonte'], ['PAUTAS'], ['calendario', 'Calendário forense'], ['etiquetas', 'Regras de etiquetas'], ['EQUIPE'], ['equipe', 'Equipe'], ['designacao', 'Regras de designação'], ['produtividade', 'Regras de produtividade'], ['sessao', 'Sessão nova']];
+  var ABAS_SUB = { escopo: 'tarefas do PJe que entram na triagem', destino: 'caminho provável, candidatos e prontos', pronunciamento: 'despacho, interlocutória, monocrática e acórdão; pendências', acervo: 'entrada, saída, arquivo e históricos', calendario: 'expediente, feriados e marcos', etiquetas: 'conversões da etapa 3 de Pautas', equipe: 'quem minuta, corrige e ausências', designacao: 'ordem dos critérios de minuta e correção', produtividade: 'liberação, ritmo, pesos e metas', sessao: 'data, marcos e julgadores' };
+  var ABAS = [['TRIAGEM'], ['escopo', 'Escopo da triagem'], ['destino', 'Destino provável e candidatos'], ['pronunciamento', 'Pronunciamentos e pendências'], ['ACERVO'], ['acervo', 'Acervo fonte'], ['PAUTAS'], ['calendario', 'Calendário forense'], ['etiquetas', 'Regras de etiquetas'], ['EQUIPE'], ['equipe', 'Equipe'], ['designacao', 'Regras de designação'], ['produtividade', 'Regras de produtividade'], ['sessao', 'Sessão nova']];
 
   function M() { try { return ST && ST.ctx.motor && ST.ctx.motor(); } catch (e) { return null; } }
   function PM() { var m = M(); return m && m.ProcsMuta; }
@@ -161,6 +161,25 @@
         ['Relatórios diários do DataJud', 'ficam os dos últimos 30 dias; o resumo de cada processo fica nas colunas da fonte.']]) +
       card('Dados pessoais', '', [['Saneamento', 'CPF, telefones, celulares e e-mails não entram na fonte nem no histórico do DJEN. Processo sigiloso fica sem nomes e sem texto. O repositório é público.']]) +
       '<div class="rg-card"><b>Trabalho do gabinete</b><div class="rg-tl"><b>acervo/operacional.json</b><span>um registro por processo da fonte: triagem, produção e histórico de pautas</span></div><div class="rg-tl"><b>acervo/operacional-arquivo.json</b><span>trabalho de quem saiu do gabinete; não aparece na triagem</span></div></div>'; }
+  /* 12/12/2026 (pedido do gestor): tipos de pronunciamento e de pendência prévia ao julgamento. Regra fixada pelo gestor; a implantação
+     no prontuário da HERO, na ficha e no Ex Officio segue em etapas (o que ainda não existe está marcado "em implantação"). */
+  function vPronunciamento() {
+    var card = function (t, sub, L) { return '<div class="rg-card"><b>' + esc(t) + (sub ? '<small>' + esc(sub) + '</small>' : '') + '</b>' + tl(L) + '</div>'; };
+    return '<p>Cada ato do gabinete é de um destes tipos. A pendência prévia ao julgamento é de instrução ou de apreciação, e cada uma pede um ato próprio. Pendência não muda o destino do processo (colegiado ou monocrática): fica registrada à parte.</p>' +
+      card('Tipos de pronunciamento', 'os mesmos na ficha, na HERO, no Controle de decisões e em Gabinete › Decisões', [
+        ['Despacho', 'impulsiona o processo; em regra, resolve pendência de instrução.'],
+        ['Decisão interlocutória', 'aprecia pedido pendente sem julgar o recurso (tutela, liminar e afins). Inclui a decisão de urgência.'],
+        ['Decisão monocrática terminativa', 'julga o recurso pelo Relator (CPC, art. 932).'],
+        ['Acórdão', 'julgamento colegiado, em sessão.']]) +
+      card('Pendências prévias ao julgamento', 'registradas no Encaminhamento (aba Triagem do prontuário)', [
+        ['Pendência de instrução', 'falta providência para julgar. Em regra, despacho determinando a providência às partes ou à secretaria; em alternativa, ato que o próprio gabinete faz em paralelo.'],
+        ['Pendência de apreciação', 'pedido ainda não apreciado — em regra, tutela ou liminar (constam dos agrupadores do PJe). Pede decisão interlocutória; eventualmente, terminativa, quando o caso já permitir.'],
+        ['Registro', 'tipo da pendência, do que se trata e situação (pendente ou apreciada). O ato prévio fica vinculado à pendência que resolve.']]) +
+      card('Onde aparece', 'em implantação', [
+        ['Cabeçalho do prontuário', 'quadro Apreciação ao lado do art. 932, conciso: "sem pendência" ou "pendente · tutela"; leva ao Encaminhamento. Não integra o quadro do destino.'],
+        ['Encaminhamento', 'pendências de instrução e de apreciação, cada uma com o ato que a resolve.'],
+        ['Ficha do processo', 'os mesmos campos, para o Ex Officio, o Caput, a planilha e os relatórios.'],
+        ['PJe', 'o agrupador de pedidos não apreciados sugere a pendência de apreciação, sem gravar sozinho [VALIDAR o nome do agrupador].']]); }
   function tl(L) { return L.map(function (x) { return '<div class="rg-tl"><b>' + esc(x[0]) + '</b><span>' + esc(x[1]) + '</span></div>'; }).join(''); }
   /* telas do motor que abrem DENTRO do diálogo (no lugar do conteúdo da seção), sem fechar as regras gerais */
   var EMB = { desig: 'Quem recebe em cada critério' }, EMBF = null;
@@ -311,7 +330,7 @@
             return '<label class="rg-tg rg-ind' + (m.indisp ? ' on' : '') + '" title="Marca à mão: tira da designação automática até desmarcar"><input type="checkbox" data-rg-eq="' + esc(m.nome) + '" data-k="indisp"' + (m.indisp ? ' checked' : '') + '>indisponível' + (m.indisp && m.indispEm ? ' desde ' + br(m.indispEm) : '') + '</label>' + (si && si.proxima ? '<span class="rg-n" style="font-size:11px">próxima ausência ' + br(si.proxima.de) + '</span>' : ''); })() + '</span></div>'; }).join('') + '</div>'; }
   async function fonteInfo() { try { var P = PM(), k = P && P.atual; if (!k) return null; var r = await fetch('https://api.github.com/repos/trf3bdutra/procs-muta/commits?path=acervo/fonte.json&per_page=1', { cache: 'no-store', headers: { Accept: 'application/vnd.github+json', Authorization: 'Bearer ' + k } }); if (!r.ok) return null; var j = await r.json(); return j[0] ? { em: j[0].commit.committer.date, msg: j[0].commit.message.split('\n')[0] } : null; } catch (e) { return null; } }
 
-  var VIS = { escopo: vEscopo, destino: vDestino, acervo: vAcervo, calendario: vCalendario, etiquetas: vEtiquetas, designacao: vDesignacao, produtividade: vProdutividade, sessao: vSessao, equipe: vEquipe };
+  var VIS = { escopo: vEscopo, destino: vDestino, pronunciamento: vPronunciamento, acervo: vAcervo, calendario: vCalendario, etiquetas: vEtiquetas, designacao: vDesignacao, produtividade: vProdutividade, sessao: vSessao, equipe: vEquipe };
   function sujo() { return ST && ST.esc && JSON.stringify(ST.esc) !== ST.orig; }
   function abasVis() { var ok = ST && ST.ctx.abas, L = ABAS.filter(function (x) { return x.length === 1 || !ok || ok.indexOf(x[0]) >= 0; }); return L.filter(function (x, i) { return x.length > 1 || (L[i + 1] && L[i + 1].length > 1); }); }
   function pintar() { var g = D.getElementById('rg'); if (!g || !ST) return; if (ST.ctx.abas && ST.ctx.abas.indexOf(ST.aba) < 0) ST.aba = ST.ctx.abas[0]; var a = ST.aba, tit = (ABAS.find(function (x) { return x[0] === a; }) || [])[1] || '';

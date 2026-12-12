@@ -318,7 +318,7 @@ html[data-theme="dark"] .row>.obs{background:#2a2a1c}html[data-theme="dark"] .ro
 .gv-h p{margin:0;font-size:13px;color:var(--m2)}
 .gv-c{flex:1;overflow:auto;padding:14px 22px;display:flex;flex-direction:column;gap:14px}
 .gaveta.gaveta-ac{--ep:#fbfaf5;--el:#d8d3c6;--el2:#c8c3b6;--ei:#203b39;--em:#55584f;--eg:#235a55;--eo2:#805b18;--ew:#fff;--etx:rgba(32,59,57,.085);--emono:SFMono-Regular,Consolas,"Liberation Mono",ui-monospace,monospace;
-  top:6vh;bottom:auto;left:50%;right:auto;transform:translateX(-50%);width:min(1240px,94vw);height:88vh;max-height:88vh;border:1px solid var(--el);border-top:2px solid var(--eg);border-radius:14px;overflow:hidden;
+  top:2vh;bottom:auto;left:50%;right:auto;transform:translateX(-50%);width:min(1600px,98vw);height:96vh;max-height:96vh;border:1px solid var(--el);border-top:2px solid var(--eg);border-radius:14px;overflow:hidden;
   box-shadow:0 0 0 100vmax rgba(16,34,46,.45),0 24px 60px rgba(0,0,0,.3);background-color:var(--ep);background-image:radial-gradient(var(--etx) 1px,transparent 1px);background-size:13px 13px;z-index:2147482000}
 body:has(.gaveta-ac) .veu{background:transparent}
 .gaveta-ac .ia-h{display:flex;align-items:center;gap:10px;padding:8px 20px;min-height:42px;background:var(--ep);border-bottom:1px solid var(--el);border-radius:14px 14px 0 0}
@@ -327,7 +327,7 @@ body:has(.gaveta-ac) .veu{background:transparent}
 .gaveta-ac .ia-x{border-radius:0!important;border:1px solid var(--el2);background:var(--ew);color:var(--ei);min-width:30px;min-height:28px;font-size:18px;line-height:1;padding:0 6px}
 .gaveta-ac .ia-abas{margin:0;padding:0 20px;background:var(--ep)}.gaveta-ac .ia-abas button{font:400 10.5px var(--emono);letter-spacing:.1em;text-transform:uppercase;padding:9px 14px}.gaveta-ac .ia-abas button[aria-selected=true]{color:var(--ei);border-bottom-color:var(--eg)}
 .gaveta-ac .gv-c{background:transparent}.gaveta-ac .card{border-radius:0!important;border:1px solid var(--el)!important;border-left:3px solid var(--eg)!important;box-shadow:none!important;background:var(--ew)!important}.gaveta-ac .drop{border-radius:0}.gaveta-ac .gv-f{background:var(--ep)}
-.gaveta-ac .iam-svg,.gaveta-ac .iam-it,.gaveta-ac .iam-rota,.gaveta-ac .iam-det{border-radius:0}.gaveta-ac #ia-c>*{max-width:760px;width:100%;flex-shrink:0}.gaveta-ac #ia-rg{flex:1;min-height:0;display:flex}.gaveta-ac #ia-rg[hidden],.gaveta-ac .gv-c[hidden],.gaveta-ac .gv-f[hidden]{display:none}.gaveta-ac #ia-rg>.rg.embutida{flex:1;height:auto;min-height:0}
+.gaveta-ac .iam-svg,.gaveta-ac .iam-it,.gaveta-ac .iam-rota,.gaveta-ac .iam-det{border-radius:0}.gaveta-ac #ia-c>*{max-width:760px;width:100%;flex-shrink:0}.gaveta-ac #ia-rg{display:flex;flex-shrink:0;height:min(720px,80vh)}.gaveta-ac #ia-mapa-c{display:flex;flex-direction:column;gap:14px;flex-shrink:0}.gaveta-ac .ia-rg-h{flex-shrink:0;border-top:1px solid var(--el);padding-top:14px;margin-top:6px}.gaveta-ac .ia-rg-h .k{font:400 9.5px var(--emono);letter-spacing:.12em;text-transform:uppercase;color:var(--em)}.gaveta-ac .ia-rg-h p{margin:2px 0 0;font-size:12.5px;color:var(--m2)}.gaveta-ac #ia-rg[hidden],.gaveta-ac .gv-c[hidden],.gaveta-ac .gv-f[hidden]{display:none}.gaveta-ac #ia-rg>.rg.embutida{flex:1;height:auto;min-height:0}
 .ia-abas{display:flex;gap:0;margin-top:10px;border-bottom:1px solid var(--l)}.ia-abas button{border:0;background:none;padding:7px 14px;font:600 13px Figtree,system-ui,sans-serif;color:var(--m2);cursor:pointer;border-bottom:2px solid transparent;margin-bottom:-1px}.ia-abas button[aria-selected=true]{color:var(--v);border-bottom-color:var(--g2,#a57829)}
 .iam-int{margin:0;font-size:12.5px;color:var(--m2);max-width:860px}.iam{display:grid;grid-template-columns:230px minmax(0,1fr);gap:14px;align-items:start}.iam-lado{display:flex;flex-direction:column;gap:4px}.iam-lado .k{margin:0 0 2px;font:600 10px 'JetBrains Mono',monospace;letter-spacing:.12em;text-transform:uppercase;color:var(--g2,#a57829)}
 .iam-it{text-align:left;border:1px solid var(--l);border-left:3px solid var(--c,#173f3d);background:var(--w);border-radius:6px;padding:6px 9px;cursor:pointer}.iam-it b{display:block;font-size:12.5px;color:var(--v)}.iam-it span{display:block;font-size:11px;color:var(--m)}.iam-it.on{background:#f1ede2;border-color:var(--c,#173f3d)}
@@ -2455,7 +2455,7 @@ let CG_CHEFIA_ABA='escopo';
 function equipeAtual(){ try { const s=SES(), e=s && (typeof s.equipe==='function'?s.equipe():s.equipe); return Array.isArray(e)?e:[]; } catch(e){ return []; } }
 function montarChefia(){
   const alvo=$('#cg-regras'); if(!alvo||!W.CMTRegrasGerais) return;
-  W.CMTRegrasGerais.embutir(alvo,{ motor:M, abrirMotor:telaMotor, pagina:'chefia', aba:CG_CHEFIA_ABA, abas:['escopo','destino','acervo','etiquetas'],
+  W.CMTRegrasGerais.embutir(alvo,{ motor:M, abrirMotor:telaMotor, pagina:'chefia', aba:CG_CHEFIA_ABA, abas:['escopo','destino','pronunciamento','acervo','etiquetas'],
     contagem:()=>{ const o={}; (FONTE||((core()||{}).rows)||[]).forEach(r=>{const t=String(r.tarefa_atual||'').trim();if(t)o[t]=(o[t]||0)+1;}); return o; },
     aoGravarEscopo:(j)=>{ ESCOPO={triar:(j.triar||[]).map(x=>[x.tarefa,x.motivo||'']),ignorar:j.ignorar||{},lido:true}; montaEscopo(); construir(); toast('Escopo da triagem atualizado.'); }
   });
@@ -3970,9 +3970,10 @@ const PAPEL_TXT = { principal: 'principal (em andamento)', complementar: 'comple
 function abrirAcervo(aba) {
   IMP = { log: '', bad: false, ocupado: false, lidos: null, papeis: {}, aba: aba || 'atu' };
   const tab = (k, t) => '<button type="button" role="tab" data-ia-aba="' + k + '">' + t + '</button>';
-  const g = gaveta('<div class="gv-h ia-h"><div><span class="k">Acervo processual</span><h2>Acervo fonte e regras</h2></div><div class="ia-met" id="ia-met"></div><button type="button" class="btn ia-x" data-ia="fechar" aria-label="Fechar">×</button></div><nav class="ia-abas" role="tablist" aria-label="Seções">' + tab('atu', 'Atualizar e importar') + tab('mapa', 'Mapa do acervo') + tab('rg', 'Regras gerais') + '</nav><div class="gv-c" id="ia-c"></div><div class="gv-c" id="ia-mapa" hidden></div><div id="ia-rg" hidden></div><div class="gv-f" id="ia-f"></div>', () => { if (IMP && IMP.rgOk && W.CMTRegrasGerais) { try { W.CMTRegrasGerais.fechar(); } catch (e) {} } IMP = null; if ($('#cg-regras')) setTimeout(montarChefia, 0); });
+  const g = gaveta('<div class="gv-h ia-h"><div><span class="k">Acervo processual</span><h2>Acervo fonte e regras</h2></div><div class="ia-met" id="ia-met"></div><button type="button" class="btn ia-x" data-ia="fechar" aria-label="Fechar">×</button></div><nav class="ia-abas" role="tablist" aria-label="Seções">' + tab('atu', 'Atualizar e importar') + tab('mapa', 'Mapa e regras') + '</nav><div class="gv-c" id="ia-c"></div><div class="gv-c" id="ia-mapa" hidden><div id="ia-mapa-c"></div><div class="ia-rg-h" id="ia-rg-h"><span class="k">Regras gerais</span><p>As regras que se apoiam no mapa: escopo da triagem, destino, pronunciamentos e pendências, acervo fonte, pautas e equipe.</p></div><div id="ia-rg"></div></div><div class="gv-f" id="ia-f"></div>', () => { if (IMP && IMP.rgOk && W.CMTRegrasGerais) { try { W.CMTRegrasGerais.fechar(); } catch (e) {} } IMP = null; if ($('#cg-regras')) setTimeout(montarChefia, 0); });
   g.classList.add('gaveta-ac');
   g.addEventListener('click', (e) => { const ab = e.target.closest('[data-ia-aba]'); if (ab) { iaAba(ab.dataset.iaAba); return; }
+    const rr = e.target.closest('[data-ia-rg]'); if (rr) { iaAba('mapa', rr.dataset.iaRg); return; }
     const mp = e.target.closest('[data-iam]'); if (mp) { mapaClique(mp); return; }
     const a = e.target.closest('[data-ia]'); if (!a || a.disabled) return; const k = a.dataset.ia;
     if (k === 'tk') conectarToken();
@@ -3987,14 +3988,17 @@ function abrirAcervo(aba) {
     else if (k === 'fechar') { if (IMP && IMP.ocupado) toast('O envio continua; o resultado aparece no painel quando o GitHub terminar.'); fecharGaveta(); } });
   g.addEventListener('change', (e) => { const t = e.target; if (t.dataset.papel != null) { IMP.papeis[t.dataset.papel] = t.value; pintaAcervo(); } });
   pintaAcervo(); iaAba(IMP.aba); fonteInfo().then((i) => { if (i && IMP) { IMP.fonte = i; pintaAcervo(); } }); djenInfo().then((i) => { if (IMP) { IMP.djen = i || { falhou: true }; pintaAcervo(); } }); datajudInfo().then((i) => { if (i && IMP) { IMP.dju = i; pintaAcervo(); } }); }
-function iaAba(a) { if (!IMP) return; IMP.aba = a; const g = $('#gaveta'); if (!g) return;
+/* 12/12/2026 (pedido do gestor): Mapa e regras numa aba só — o mapa no alto e as Regras gerais logo abaixo; "rg" (botão Regras gerais) abre a mesma aba já nas regras */
+function iaAba(a, rgAba) { if (!IMP) return; const irRg = a === 'rg'; if (irRg) a = 'mapa'; IMP.aba = a; const g = $('#gaveta'); if (!g) return;
   g.querySelectorAll('[data-ia-aba]').forEach((b) => b.setAttribute('aria-selected', String(b.dataset.iaAba === a)));
-  $('#ia-c').hidden = a !== 'atu'; $('#ia-f').hidden = a !== 'atu'; $('#ia-mapa').hidden = a !== 'mapa'; $('#ia-rg').hidden = a !== 'rg';
-  if (a === 'mapa') pintaMapa();
-  if (a === 'rg' && !IMP.rgOk && W.CMTRegrasGerais) { IMP.rgOk = true;
-    W.CMTRegrasGerais.embutir($('#ia-rg'), { motor: M, abrirMotor: telaMotor, pagina: 'triagem', aba: IMP.rgAba || 'acervo',
+  $('#ia-c').hidden = a !== 'atu'; $('#ia-f').hidden = a !== 'atu'; $('#ia-mapa').hidden = a !== 'mapa';
+  if (a !== 'mapa') return;
+  pintaMapa();
+  if ((!IMP.rgOk || rgAba) && W.CMTRegrasGerais) { IMP.rgOk = true; if (rgAba) IMP.rgAba = rgAba;
+    W.CMTRegrasGerais.embutir($('#ia-rg'), { motor: M, abrirMotor: telaMotor, pagina: 'triagem', aba: IMP.rgAba || 'escopo',
       contagem: () => { const o = {}; (FONTE || ((core() || {}).rows) || []).forEach((r) => { const t = String(r.tarefa_atual || '').trim(); if (t) o[t] = (o[t] || 0) + 1; }); return o; },
-      aoGravarEscopo: (j) => { ESCOPO = { triar: (j.triar || []).map((x) => [x.tarefa, x.motivo || '']), ignorar: j.ignorar || {}, lido: true }; montaEscopo(); construir(); render(); toast('Escopo da triagem atualizado: ' + nf(U.length) + ' processos em triagem.'); } }); } }
+      aoGravarEscopo: (j) => { ESCOPO = { triar: (j.triar || []).map((x) => [x.tarefa, x.motivo || '']), ignorar: j.ignorar || {}, lido: true }; montaEscopo(); construir(); render(); if (IMP) pintaMapa(); toast('Escopo da triagem atualizado: ' + nf(U.length) + ' processos em triagem.'); } }); }
+  if (irRg || rgAba) setTimeout(() => { const r = $('#ia-rg-h'); if (r) r.scrollIntoView({ block: 'start', behavior: 'smooth' }); }, 60); }
 
 /* ---------- Mapa do acervo: o Mapa de tarefas da Enciclopédia (apoio/enciclopedia.json › mapaFluxos) com a contagem da fonte ---------- */
 /* cada nó do mapa ↔ tarefas do PJe (nome na fonte); o que não casa fica em "Fora do mapa" */
@@ -4011,7 +4015,7 @@ let MAPA = null;
 function mapaNo(t) { const n = String(t || '').trim().toLowerCase(); for (const k in MAPA_RX) if (MAPA_RX[k].test(n)) return k; return ''; }
 function mapaFaixa(M, id) { const n = M.nodes[id]; return M.lanes.findIndex((l) => n[0] >= l[0] && n[0] <= l[0] + l[2] && n[1] >= l[1] && n[1] <= l[1] + l[3]); }
 function mapaContagem() { const c = {}, fora = {}, por = {}; (FONTE || []).forEach((r) => { const t = String(r.tarefa_atual || '').trim(), k = mapaNo(t); if (!t) return; if (k) { c[k] = (c[k] || 0) + 1; (por[k] = por[k] || {})[t] = (por[k][t] || 0) + 1; } else fora[t] = (fora[t] || 0) + 1; }); return { c, fora, por }; }
-function pintaMapa() { const h = $('#ia-mapa'); if (!h || !IMP) return;
+function pintaMapa() { const h = $('#ia-mapa-c'); if (!h || !IMP) return;
   if (!MAPA) { h.innerHTML = '<p class="k" style="color:var(--m)">Lendo o Mapa de tarefas da Enciclopédia…</p>'; PM().ler('apoio/enciclopedia.json').then((t) => { MAPA = (JSON.parse(t) || {}).mapaFluxos || { nodes: {} }; pintaMapa(); }).catch((e) => { h.innerHTML = '<div class="log bad">Não li o Mapa de tarefas: ' + esc(e.message || e) + '</div>'; }); return; }
   const M = MAPA, C = mapaContagem(), st = IMP.mapa || (IMP.mapa = { path: null, sel: null }), f = st.path == null ? null : M.flows[st.path], E = (M.edges || []).map((x) => ({ a: x[0], b: x[1], l: x[2] || '' })), tot = (FONTE || []).length;
   const noMapa = Object.values(C.c).reduce((a, b) => a + b, 0), foraL = Object.entries(C.fora).sort((a, b) => b[1] - a[1]);
@@ -4040,7 +4044,7 @@ function pintaMapa() { const h = $('#ia-mapa'); if (!h || !IMP) return;
     det = '<div class="iam-det" style="--c:' + MAPA_COR[mapaFaixa(M, id)] + '"><p class="k">' + esc((M.lanes[mapaFaixa(M, id)] || [])[4] || '') + '</p><h3>' + esc(M.nodes[id][2]) + ' <em>' + nf(C.c[id] || 0) + ' na fonte</em></h3>' +
       '<div class="iam-g"><div><p class="k">Vem de</p>' + (ins.map((x) => chip(x.a, x.l)).join('') || '<span class="m">sem entrada no mapa</span>') + '</div><div><p class="k">Segue para</p>' + (outs.map((x) => chip(x.b, x.l)).join('') || '<span class="m">sem saída no mapa</span>') + '</div>' +
       '<div><p class="k">Tarefas do PJe na fonte</p>' + (tarefas.map((x) => '<span class="m">' + esc(x[0]) + ' · <b>' + nf(x[1]) + '</b></span>').join('') || '<span class="m">nenhuma agora</span>') + '</div>' +
-      '<div><p class="k">Regras ligadas</p><span class="m">' + (ent ? '● tarefa de <b>entrada</b>: conta como chegada (Monitoramento e relatório de chegadas)' : '○ não é tarefa de entrada: não conta como chegada') + '</span><span class="m">' + (tri ? '● no <b>escopo da triagem</b> (Regras gerais › Escopo da triagem)' : '○ fora da triagem' + (ign && ign.motivo ? ': ' + esc(ign.motivo) : '')) + '</span><button type="button" class="lnk" data-ia-aba="rg">Abrir as Regras gerais ›</button></div></div></div>'; }
+      '<div><p class="k">Regras ligadas</p><span class="m">' + (ent ? '● tarefa de <b>entrada</b>: conta como chegada (Monitoramento e relatório de chegadas)' : '○ não é tarefa de entrada: não conta como chegada') + '</span><span class="m">' + (tri ? '● no <b>escopo da triagem</b> (Regras gerais › Escopo da triagem)' : '○ fora da triagem' + (ign && ign.motivo ? ': ' + esc(ign.motivo) : '')) + '</span><button type="button" class="lnk" data-ia-rg="' + (tri || ign ? 'escopo' : 'acervo') + '">Ver a regra ›</button></div></div></div>'; }
   h.innerHTML = '<p class="iam-int">O Mapa de tarefas e os percursos guiados da Enciclopédia do Compendium, com a contagem atual da fonte em cada tarefa. É a base das regras do acervo: entrada, triagem, destino e saída. Clique numa tarefa para ver de onde vem, para onde segue e as regras ligadas a ela.</p>' +
     '<div class="iam">' + lado + '<div class="iam-palco">' + det + svg + '</div></div>' +
     (foraL.length ? '<details class="card iam-fora"><summary><b>Fora do mapa</b> · ' + nf(foraL.reduce((a, x) => a + x[1], 0)) + ' processos em ' + foraL.length + ' tarefa(s) da fonte que o Mapa de tarefas não tem</summary><div>' + foraL.map((x) => '<span class="m">' + esc(x[0]) + ' · <b>' + nf(x[1]) + '</b></span>').join('') + '</div></details>' : ''); }
@@ -4109,7 +4113,7 @@ function pintaAcervo() { const c = $('#ia-c'); if (!c || !IMP) return; const L =
     IMP.dj ? '<span style="display:block;font-size:12.5px;margin-top:4px;color:' + (IMP.djBad ? 'var(--r)' : 'var(--ok)') + '">' + IMP.dj + '</span>' : (IMP.dju ? '<span style="display:block;font-size:12px;margin-top:4px;color:var(--ok,#3f8a63)">● Última rodada em ' + dt(IMP.dju.em) + '</span>' : ''),
     '<button type="button" class="btn" data-ia="datajud"' + (IMP.ocupado || IMP.djRodando ? ' disabled' : '') + '>' + (IMP.djRodando ? 'DataJud rodando…' : 'Rodar agora') + '</button>');
   /* as regras do acervo moram em Regras gerais › Acervo fonte (12/12/2026); aqui, o atalho */
-  h += '<p style="margin:0;font-size:12.5px;color:var(--m2)">Regras do acervo — quem entra e quem sai, arquivo de 90 dias, históricos e dados pessoais: <button type="button" class="lnk" data-ia-aba="rg">Regras gerais › Acervo fonte</button>. A base delas é o <button type="button" class="lnk" data-ia-aba="mapa">Mapa do acervo</button>.</p>';
+  h += '<p style="margin:0;font-size:12.5px;color:var(--m2)">Regras do acervo — quem entra e quem sai, arquivo de 90 dias, históricos e dados pessoais: <button type="button" class="lnk" data-ia-rg="acervo">Mapa e regras › Acervo fonte</button>, logo abaixo do mapa de tarefas.</p>';
   /* 04 · conexão com o GitHub (o token); recolhida quando já conectado */
   h += sec('04', 'Conexão com o GitHub', tkOk ? 'conectado' : '<span style="color:var(--r)">sem token: a carga não sai</span>');
   h += tkOk && !IMP.tkErro && IMP.tkV == null && !IMP.trocaTk ? '<details><summary style="cursor:pointer;font-size:12.5px;color:var(--v)">Ver ou trocar o token</summary><div style="margin-top:6px">' + cardToken() + '</div></details>' : cardToken();
