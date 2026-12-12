@@ -2593,8 +2593,11 @@ function hpEstTri(){var pd=snLinhas('pd').filter(function(l){return !/^✓/.test
   if(pd||at||pend){var t=[pd?pd+' pendência'+(pd>1?'s':''):'',at?at+' ato'+(at>1?'s':'')+' prévio'+(at>1?'s':''):'',pend&&!pd&&!at?'situação pendente':''].filter(Boolean).join(' · ');return {k:'pd',e:'Pendente',ic:ic,sub:esc(dest),tt:'Triagem pendente: '+t+' · destino: '+dest};}
   if(E.fase==='tri'||!dg)return {k:'tr',e:'A triar',ic:ic,sub:esc(dest),tt:'Triagem em curso · destino: '+dest};
   return {k:'ok',e:'Apto',ic:ic,sub:esc(dest),tt:'Apto para julgar · destino: '+dest};}
-function hpEstJul(){var res=S(V('producao','Voto - Resultado')),cR=campoModelo('producao','Voto - Resultado'),OP=((cR&&cR.opcoes)||[]).map(function(o){return typeof o==='string'?o:o.valor;}),ic='<path d="M12 3v18M5 7h14M7 7l-3 7h6zM17 7l-3 7h6z"/>';
-  if(!res||(OP.length&&OP.indexOf(res)<0))return {k:'tr',e:'A julgar',ic:ic,sub:'',tt:'Sem resultado registrado'};
+/* 0.87.1: só valor do vocabulário (resJulg) vira etiqueta; texto livre no Resultado (ex.: teor de ato prévio) não entra na aba —
+   aparece "A julgar" com o aviso, e o texto segue no campo (o botão "levar ao ato prévio" o move para o Trâmite) */
+function hpResVoc(res){var V0=window.VOC;if(!res)return '';var n=V0&&typeof V0.norm==='function'?V0.norm('resJulg',res):res;var L=V0&&typeof V0.lista==='function'?V0.lista('resJulg'):null;L=(L||[]).map(function(o){return Array.isArray(o)?o[0]:typeof o==='string'?o:(o&&o.valor)||'';});if(!L.length)L=['Provido','Parcialmente provido','Desprovido','Não conhecido','Prejudicado','Rejeitados','Acolhidos sem efeito infringente','Acolhidos com efeito infringente','Retratação exercida','Acórdão mantido','Deferido','Parcialmente deferido','Indeferido','Homologado','Extinto','Anulado','Sentença confirmada'];return L.indexOf(n)>=0?n:'';}
+function hpEstJul(){var bruto=S(V('producao','Voto - Resultado')),res=hpResVoc(bruto),ic='<path d="M12 3v18M5 7h14M7 7l-3 7h6zM17 7l-3 7h6z"/>';
+  if(!res)return {k:'tr',e:'A julgar',ic:ic,sub:'',tt:bruto?'Resultado em texto livre, fora do vocabulário: '+bruto.slice(0,160)+(bruto.length>160?'…':''):'Sem resultado registrado'};
   var k={Provido:'ok',Deferido:'ok',Desprovido:'no',Indeferido:'no'}[res]||(/^Parcial/.test(res)?'pd':'nc');return {k:k,e:hpResAbrev(res),ic:ic,sub:'',tt:'Resultado: '+res};}
 function hpResPill(){var res=S(V('producao','Voto - Resultado'));if(!res)return '';var cR=campoModelo('producao','Voto - Resultado'),OP=((cR&&cR.opcoes)||[]).map(function(o){return typeof o==='string'?o:o.valor;});if(OP.length&&OP.indexOf(res)<0)return '';
   var k={Provido:'ok',Deferido:'ok',Desprovido:'no',Indeferido:'no'}[res]||(/^Parcial/.test(res)?'pa':'nc');

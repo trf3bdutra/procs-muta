@@ -2664,10 +2664,10 @@ function cgHeroV(){
 function cgHeroDl(){
   setTimeout(cgHeroV,0);const v=CG_HERO_V&&CG_HERO_V!=='…'?'v'+CG_HERO_V:'';
   return '<details class="cg-hdl"><summary class="btn" title="Extensão HERO18810 para o Chrome (painel lateral no PJe)">⬇ HERO18810 <span class="cg-hdl-v" data-hero-v>'+v+'</span></summary>'+
-    '<div class="cg-hdl-m" role="menu" aria-label="Pacotes da extensão HERO18810">'+
-    '<a role="menuitem" href="/extensao/muta-pje.zip" download="muta-pje.zip"><b>Pacote padrão</b><small>da equipe · endereço público · <span data-hero-v>'+v+'</span></small></a>'+
-    '<a role="menuitem" href="/api/acesso?pacote=gestor"><b>Pacote do desenvolvedor</b><small>só o gestor · com o Monitoramento e os relatórios · <span data-hero-v>'+v+'</span></small></a>'+
-    '<p>Os dois saem juntos, a cada publicação, com a mesma versão. Instalar: descompacte, abra chrome://extensions, ative o Modo do desenvolvedor e use Carregar sem compactação. Para atualizar, <b>atualizar-muta.cmd</b> na pasta da extensão (no pacote do desenvolvedor, o download abre no navegador, com o seu login).</p></div></details>';
+    /* 0.87.1 (pedido do gestor): um pacote só, o mesmo para todos; o login decide o que cada um vê */
+    '<div class="cg-hdl-m" role="menu" aria-label="Extensão HERO18810">'+
+    '<a role="menuitem" href="/extensao/muta-pje.zip" download="muta-pje.zip"><b>Baixar a extensão</b><small>pacote único da equipe · <span data-hero-v>'+v+'</span></small></a>'+
+    '<p>Instalar: descompacte, abra chrome://extensions, ative o Modo do desenvolvedor e use Carregar sem compactação. Para atualizar, <b>atualizar-muta.cmd</b> na pasta da extensão. O que cada pessoa vê (Monitoramento, relatórios) depende do login.</p></div></details>';
 }
 document.addEventListener('click',e=>{document.querySelectorAll('details.cg-hdl[open]').forEach(d=>{if(!d.contains(e.target))d.open=false;});});
 function vCoordenacao(){
@@ -4155,7 +4155,7 @@ async function rodarDataJud() { const P = PM(); if (!IMP || !P || !P.gravar) ret
   } catch (e) { if (IMP) { IMP.djRodando = false; dj('Não rodou o DataJud: ' + ((e && e.message) || e), true); } } }
 /* 0.86.4 · pedido à HERO pela ponte do site (extensao/ponte-site.js): window.postMessage, sem o id da extensão */
 function heroPonte(tipo, dados, ms) { return new Promise((ok, falha) => {
-  if (!D.documentElement.getAttribute('data-hero-ponte')) { falha(new Error('a HERO (pacote do desenvolvedor) não está ativa nesta página; instale ou atualize e recarregue')); return; }
+  if (!D.documentElement.getAttribute('data-hero-ponte')) { falha(new Error('a HERO não está ativa nesta página; instale ou atualize a extensão e recarregue')); return; }
   const id = 'hp' + Date.now() + Math.random().toString(36).slice(2);
   const fim = (m) => { clearTimeout(t); W.removeEventListener('message', ouvir); m.erro ? falha(m.erro) : ok(m.r); };
   const ouvir = (ev) => { const m = ev.data; if (ev.source === W && m && m.heroPonte === 'resposta' && m.id === id) fim({ r: m.resultado }); };

@@ -2981,3 +2981,5 @@ html[data-tema=escuro] body #pv-nav-main>#hero-modo{background:transparent;borde
 html[data-tema=escuro] body #pv-nav-main>#hero-modo>button[aria-pressed=true]{background:#6eba8a;color:#10222e}
 html body #topo-u .tu-profile-trigger:has(.tu-av) .tu-profile-name{display:none!important}
 html body #topo-u .tu-profile-trigger:has(.tu-av){gap:0!important;padding-inline:2px!important}
+/* 0.87.1 · a etiqueta de estado das abas Triagem | Julgamento nunca passa de uma linha */
+#gab .hp-tab2 .hp-tab2-e{max-width:14em;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;display:inline-block;vertical-align:middle}

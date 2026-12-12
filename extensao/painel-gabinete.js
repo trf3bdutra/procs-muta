@@ -5,7 +5,7 @@
      marcos das próximas sessões, marcos da semana e equipe e ausências (produtividade pelas regras do gabinete). Só lê.
      Desembargador e gestor (o mesmo critério das deliberações, gestao.js › pode).
    - Chegadas e Pauta: o Monitoramento (monitor.js, #panel-mon) vira subaba do Gabinete, para quem o vê (o gestor e quem ele
-     designar). No pacote público monitor.js não vai (scripts/extensao/pacote.py › SO_GESTOR): sem ele, só a face Gabinete.
+     designar). 0.87.1: pacote único, com monitor.js para todos; quem não vê o Monitoramento fica só com a face Gabinete.
    - As subabas (#gb-modos no Gabinete, #gb-modos-m no Monitoramento) sobem para o cabeçalho por hero-subnav.js.
    - Marcos da semana: a data em destaque é a do marco (no /cmt aparecia a da sessão); a sessão vai ao lado. */
 (function () {

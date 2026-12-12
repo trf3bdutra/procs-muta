@@ -188,7 +188,7 @@
   }
 
   /* 0.83.13 · gerador de relatórios (Situação dos votos · Minutas · Acórdãos), numa aba da extensão. Só do gestor:
-     o botão aparece só para ele e só se o pacote trouxer o gerador (o pacote público não traz; pacote.py --gestor traz). */
+     o botão aparece só para ele (0.87.1: o gerador vai no pacote único). */
   var REL_ARQ = null;
   if (chrome.runtime.getURL) fetch(chrome.runtime.getURL('relatorio-monitoramento.html'), { method: 'HEAD' }).then(function (r) { REL_ARQ = r.ok; }, function () { REL_ARQ = false; }).then(function () { pintar(); });
   function relatoriosOk() { var S = ses(), e = S && S.estado && S.estado(); return REL_ARQ === true && !!(e && e.gestor); }

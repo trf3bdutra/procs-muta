@@ -15,9 +15,9 @@ module.exports = async (req, res) => {
   if (req.query && req.query.gh !== undefined) return require('./_gh')(req, res);
   res.setHeader('Cache-Control', 'no-store');
   try {
-    /* HERO 0.83.19 · pacote do desenvolvedor (só o gestor): GET /api/acesso?pacote=gestor devolve o ZIP montado na publicação,
-       do mesmo commit e com a mesma versão do pacote padrão (/extensao/muta-pje.zip). O arquivo fica junto das funções
-       (site/api/_hero-gestor.zip, workflow vercel-caput.yml), fora de site/public: não há endereço público para ele. */
+    /* HERO 0.83.19 · antigo pacote do desenvolvedor. Desde 0.87.1 o pacote é um só: GET /api/acesso?pacote=gestor entrega o
+       mesmo ZIP do endereço público (/extensao/muta-pje.zip, copiado para site/api/_hero-gestor.zip na publicação), só para
+       o atualizador das instalações antigas do gestor, que baixa por aqui; depois dele, a instalação passa ao pacote único. */
     if (req.query && req.query.pacote !== undefined) {
       const u = L.quem(req); if (!u || !L.gestor(u)) return res.status(403).json({ erro: 'O pacote do desenvolvedor é só do gestor. Entre no gabinete-cmt.com como gestor e tente de novo.' });
       if (req.query.pacote !== 'gestor') return res.status(404).json({ erro: 'pacote desconhecido' });

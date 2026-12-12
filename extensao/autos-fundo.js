@@ -1,7 +1,6 @@
 /* HERO 0.83.15 · abrir os autos de um processo pelo PJe (service worker; carregado por importScripts no fundo.js).
-   Separado do ronda-fundo.js para ficar no pacote público: o ícone "abrir no PJe" das listas (Comunicação, Diligências)
-   é de todos; a ronda das pautas e o resto do Monitoramento são só do gestor e ficam fora do pacote público
-   (scripts/extensao/pacote.py › SO_GESTOR). Pedido: { tipo: 'hero-abrir-autos', numero, tarefa, ler }. */
+   Separado do ronda-fundo.js: o ícone "abrir no PJe" das listas (Comunicação, Diligências) é de todos; a ronda das pautas
+   e o resto do Monitoramento são de quem vê o Monitoramento (0.87.1: pacote único; o login decide). Pedido: { tipo: 'hero-abrir-autos', numero, tarefa, ler }. */
 (function () {
   'use strict';
   /* 0.80 · Monitoramento › "Ler e preencher": acha o processo pela tarefa (painel de tarefas do PJe), gera a chave de acesso

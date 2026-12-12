@@ -155,10 +155,10 @@ jobs:
           mkdir -p site/public/extensao && python3 scripts/extensao/pacote.py --saida site/public/extensao/muta-pje.zip  # painel lateral = prontuário universal (fonte: scripts/extensao/previa/)
           # Versão publicada: a extensão compara com a instalada e avisa que há atualização (atualizar-muta.cmd baixa e troca os arquivos)
           node -e "const v=require('./extensao/manifest.json').version;require('fs').writeFileSync('site/public/extensao/versao.json',JSON.stringify({versao:v,zip:'/extensao/muta-pje.zip'}))"
-          # 0.83.19 · pacote do desenvolvedor (só do gestor), do mesmo commit e com a mesma versão: fica junto das funções, fora de
-          # site/public, e só sai por /api/acesso?pacote=gestor (recusa quem não é gestor). Para se as versões não baterem.
-          python3 scripts/extensao/pacote.py --gestor --saida site/api/_hero-gestor.zip
-          python3 -c "import json,zipfile;p=json.loads(zipfile.ZipFile('site/public/extensao/muta-pje.zip').read('pacote.json'));g=json.loads(zipfile.ZipFile('site/api/_hero-gestor.zip').read('pacote.json'));assert p['versao']==g['versao']==json.load(open('extensao/manifest.json'))['version'],(p,g);assert p['tipo']=='padrao' and g['tipo']=='desenvolvedor';json.dump({'versao':g['versao']},open('site/api/_hero-gestor.json','w'));print('pacotes da extensão sincronizados:',g['versao'])"
+          # 0.87.1 · pacote único (pedido do gestor): /api/acesso?pacote=gestor entrega o mesmo ZIP do endereço público às
+          # instalações antigas do pacote do desenvolvedor (o atualizador delas baixa por ali). Para se as versões não baterem.
+          cp site/public/extensao/muta-pje.zip site/api/_hero-gestor.zip
+          python3 -c "import json,zipfile;p=json.loads(zipfile.ZipFile('site/public/extensao/muta-pje.zip').read('pacote.json'));assert p['versao']==json.load(open('extensao/manifest.json'))['version'] and p['tipo']=='padrao',p;json.dump({'versao':p['versao']},open('site/api/_hero-gestor.json','w'));print('pacote da extensão:',p['versao'])"
           # Dados da extensão (comparativos e conformidade): modelos, minutas-matriz, matriz do 28,86%, parágrafos-padrão e regras de redação
           python3 scripts/extensao/dados.py --saida site/public/extensao/dados
           # Painel universal em /extensao/previa/painel/ (web.html: o prontuário embutido no Ex Officio e no Caput, por prontuario-host.js).

@@ -8,7 +8,7 @@
 'use strict';
 try { importScripts('etiquetas.js'); } catch (e) {}
 try { importScripts('autos-fundo.js'); } catch (e) {}
-try { importScripts('ronda-fundo.js'); } catch (e) {} /* só no pacote do gestor (pacote.py › SO_GESTOR) */
+try { importScripts('ronda-fundo.js'); } catch (e) {} /* 0.87.1: no pacote único; a ronda só roda para quem vê o Monitoramento */
 try { importScripts('acervo-pje-fundo.js'); } catch (e) {} /* 0.86.3 · acervo fonte pelo PJe; só no pacote do gestor */
 
 /* Depois de instalar ou atualizar a extensão, as abas do PJe já abertas ficam sem o leitor (o Chrome só o põe em páginas
