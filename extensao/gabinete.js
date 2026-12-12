@@ -2478,8 +2478,9 @@ function hpDecTipo(){var tp=S(V('producao','Mono - Tipo de ato')),mono=destino()
   if(mono)return 'mono';
   if(/^Decisão de urgência|^Decisão interlocutória/.test(tp))return tp==='Decisão interlocutória'&&!hpUrgOn()?'':'urg';
   if(!mono)return '';return !tp||/art\. 932/.test(tp)?'mono':'';}
-function hpUrgBloco(){if(!hpUrgOn())return '';var hc0=HP_CHIP;HP_CHIP=0;
-  try{var r=hpSecPinta(['Pedido urgente','',[R2('Medida · nível',[['triagem','Urgência','medida'],['triagem','Urgência - Nível','nível']]),R2('Pedido em · apreciação',[['triagem','Urgência - Data','pedido em'],['triagem','Urgência - Apreciação','apreciação']]),R2('Apreciada em · observação',[['triagem','Urgência - Apreciada em','apreciada em'],['triagem','Urgência - Observação','observação']])]]);}finally{HP_CHIP=hc0;}
+function hpUrgBloco(){if(!hpUrgOn())return '';var hc0=HP_CHIP;HP_CHIP=-1;
+  /* 12/12/2026 (pedido do gestor): cada campo com o seu rótulo, em grade de duas colunas, compacto */
+  try{var r=hpSecPinta(['Pedido urgente','',[['triagem','Urgência','Medida'],['triagem','Urgência - Nível','Nível'],['triagem','Urgência - Data','Pedido em'],['triagem','Urgência - Apreciação','Apreciação'],['triagem','Urgência - Apreciada em','Apreciada em'],['triagem','Urgência - Observação','Observação']]]);}finally{HP_CHIP=hc0;}
   return '<section class="hp-sec hp-urgb"><h3><em>!</em>Pedido urgente<small>liminar, tutela ou efeito suspensivo</small></h3>'+(r?r.html:'')+'</section>';}
 function R2(rot,L){return ['@row',rot,L];}
 function hpDecisao(){var esp=hpDecTipo();if(!esp)return '';
