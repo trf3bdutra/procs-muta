@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>HERO18810 · Relatórios do Monitoramento</title>
+<link rel="icon" href="icones/32.png">
+<link rel="stylesheet" href="relatorio-monitoramento.css">
+<style id="rm-page"></style>
+</head>
+<body>
+<aside class="rm-op" aria-label="Opções do relatório">
+  <p class="rm-eb">HERO18810 · Monitoramento</p>
+  <h1>Relatórios</h1>
+  <fieldset class="rm-tipo"><legend>Relatório</legend>
+    <label><input type="radio" name="tipo" value="votos" checked><span>Situação dos votos</span></label>
+    <label><input type="radio" name="tipo" value="minutas"><span>Minutas</span></label>
+    <label><input type="radio" name="tipo" value="acordaos"><span>Acórdãos</span></label>
+  </fieldset>
+  <label class="rm-f">Pauta<select id="rm-pauta" aria-label="Pauta"></select></label>
+  <fieldset class="rm-cap"><legend>Capítulos</legend><div id="rm-caps"></div></fieldset>
+  <fieldset class="rm-pje"><legend>Conferência no PJe</legend>
+    <div id="rm-fontes" class="rm-fontes"></div>
+    <div class="rm-bts" id="rm-bts"></div>
+    <p class="rm-dica">Só leitura: abre as tarefas e o Painel do magistrado como quem consulta. Nada é marcado, salvo nem movimentado. Deixe uma aba do PJe aberta e logada.</p>
+  </fieldset>
+  <div class="rm-ac"><button type="button" id="rm-imprimir" class="rm-btn solid">Imprimir ou salvar PDF</button></div>
+  <p id="rm-status" class="rm-status" role="status"></p>
+</aside>
+<main class="rm-prev" aria-label="Prévia do relatório"><div id="rm-papel" class="rm-papel"></div></main>
+<script src="relatorio-arte.js"></script>
+<script src="relatorio-monitoramento-dados.js"></script>
+<script src="relatorio-monitoramento.js"></script>
+</body>
+</html>

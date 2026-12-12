@@ -75,10 +75,13 @@
     var voto = io >= 0 ? (L[io + 2] || '') : '';
     return {
       numero: num, ordem: ord ? +ord : null, relator: rel.trim(), voto: voto.trim(),
+      classe: io > 0 && !RE_CNJ.test(L[io - 1]) ? L[io - 1] : '', assunto: io >= 0 ? (L[io + 3] || '') : '',
       idProcesso: el.dataset.idProcessoTrf || '', idPauta: el.dataset.idSessaoPautaProcessoTrf || '',
       julgou: el.classList.contains('julgou'),
       adiado: el.dataset.adiado === 'true', vista: el.dataset.vista === 'true', destaque: el.dataset.destaque === 'true',
-      situacao: el.dataset.situacaoJulgamento || ''
+      situacao: el.dataset.situacaoJulgamento || '',
+      /* 0.83.13: tipo de inclusão na sessão — PA pauta, ME apresentado em mesa, AD vindo de sessão anterior (lido na de 15/12/2026) */
+      inclusao: el.dataset.tipoInclusao || ''
     };
   }
 
@@ -131,6 +134,11 @@
         return {
           ok: true, sessao: { id: ID_SESSAO, titulo: titulo(), data: dataSessao(titulo()) }, orgao: ORGAO, gabinete: gab,
           total: base.length, semVoto: semVoto.sort(porOrdem), pendentes: pendentes.sort(porOrdem), liberados: liberados.sort(porOrdem),
+          /* 0.83.13: para o relatório — retirado/adiado nesta sessão (adiado ou situação NJ; o Resumo de pauta conta o retirado também
+             como "Proclamado"), apresentados em mesa (ME) e vindos de sessão anterior (AD) */
+          retirados: base.filter(function (d) { return d.adiado || d.situacao === 'NJ'; }).sort(porOrdem),
+          mesa: base.filter(function (d) { return d.inclusao === 'ME'; }).sort(porOrdem),
+          anterior: base.filter(function (d) { return d.inclusao === 'AD'; }).sort(porOrdem),
           anomalias: anomalias, pautaTotal: lista.length, duracaoMs: Date.now() - t0, lidoEm: new Date().toISOString()
         };
       });

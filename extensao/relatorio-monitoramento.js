@@ -1,0 +1,233 @@
+/* HERO 0.83.13 · gerador de relatórios do Monitoramento: Situação dos votos · Minutas · Acórdãos.
+   Como o gerador de relatórios da Triagem (Cognitio): à esquerda as opções (relatório, pauta, capítulos, conferência no PJe),
+   à direita a prévia do papel A4; "Imprimir ou salvar PDF" usa a impressão do Chrome.
+   Endereço: relatorio-monitoramento.html?tipo=votos|minutas|acordaos&data=AAAA-MM-DD (aberto pelo Monitoramento › Pautas).
+   Dados: /api/sessoes e /api/pauta?data= do Ex Officio; leituras do PJe guardadas pela ronda em chrome.storage.local
+   ("hero-ronda-tarefa:<data>", "hero-ronda:<id>", "hero-acordaos:<data>"), refeitas aqui pelos botões, sempre só em leitura. */
+(function () {
+  'use strict';
+  var SITE = 'https://www.gabinete-cmt.com', $ = function (id) { return document.getElementById(id); };
+  var D = self.HeroRelDados, ARTE = self.HERO_ARTE || {};
+  var esc = function (s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); };
+  var Q = new URLSearchParams(location.search);
+  var S = { tipo: Q.get('tipo') || 'votos', data: Q.get('data') || '', sessoes: [], itens: null, lidoApp: '', tarefa: null, painel: null, acordaos: null, idPje: '', caps: {}, ocupado: '', erro: '' };
+
+  var CAPS = {
+    votos: [['revisor', 'Não liberados por revisor'], ['naoLib', 'Voto lançado, não liberado'], ['retirados', 'Retirados de pauta'], ['mesa', 'Em mesa e vindos de sessão anterior']],
+    minutas: [['servidor', 'Por servidor (minuta)'], ['revisor', 'Por revisor (correção)'], ['semMinuta', 'Sem minuta'], ['semCorrecao', 'Minutados sem correção'], ['semLiberacao', 'Corrigidos sem liberação']],
+    acordaos: [['resultado', 'Julgados por resultado'], ['assinar', 'Assinar inteiro teor'], ['movimentos', 'Lançar movimentações'], ['aguardando', 'Ainda em "Aguardando a sessão"'], ['concluidos', 'Fora das tarefas de sessão'], ['retirados', 'Retirados e adiados']]
+  };
+
+  function hoje() { return new Date(Date.now() - 4 * 3600e3).toISOString().slice(0, 10); }
+  function dataBr(iso) { var m = String(iso || '').match(/^(\d{4})-(\d{2})-(\d{2})/); return m ? m[3] + '/' + m[2] + '/' + m[1] : ''; }
+  function hora(iso) { if (!iso) return ''; var d = new Date(iso); return isNaN(d) ? '' : d.toLocaleString('pt-BR', { day: '2-digit', month: '2-digit', year: 'numeric', hour: '2-digit', minute: '2-digit' }); }
+  function api(c) { return fetch(SITE + c, { credentials: 'include', cache: 'no-store', headers: { Accept: 'application/json' } }).then(function (r) { if (r.status === 401) throw new Error('entre no Ex Officio pela HERO para ler as pautas'); if (!r.ok) throw new Error('o aplicativo respondeu ' + r.status); return r.json(); }); }
+  function status(t, err) { var p = $('rm-status'); p.textContent = t || ''; p.className = 'rm-status' + (err ? ' err' : ''); }
+
+  /* ---------- carga ---------- */
+  function lerSessoes() {
+    return api('/api/sessoes').then(function (j) {
+      var m = {};
+      (j.sessoes || []).concat(j.futuras || []).forEach(function (s) { if (s.date && !m[s.date]) m[s.date] = s; });
+      S.sessoes = Object.keys(m).sort().reverse().map(function (k) { return m[k]; });
+      if (!S.data) {
+        var h = hoje(), prox = S.sessoes.slice().reverse().find(function (s) { return s.date >= h; }), ult = S.sessoes.find(function (s) { return s.date < h; });
+        S.data = (S.tipo === 'acordaos' ? (ult || prox) : (prox || ult) || {}).date || '';
+      }
+    });
+  }
+  function idPje() {
+    var s = S.sessoes.find(function (x) { return x.date === S.data; }) || {};
+    var n = String(s.numeroPje || '').replace(/\D/g, '');
+    if (n) return Promise.resolve(n);
+    return chrome.storage.local.get(['hero-ronda-vinculos', 'hero-ronda-sessoes']).then(function (o) {
+      var v = (o['hero-ronda-vinculos'] || {})[S.data]; if (v) return String(v);
+      var vs = o['hero-ronda-sessoes'] || {}, L = Object.keys(vs).map(function (k) { return vs[k]; }).filter(function (x) { return x.data === S.data; }).sort(function (a, b) { return (b.visto || 0) - (a.visto || 0); });
+      return L.length ? String(L[0].id) : '';
+    });
+  }
+  function lerPauta() {
+    S.itens = null; S.tarefa = S.painel = S.acordaos = null; desenhar();
+    if (!S.data) return Promise.resolve();
+    return Promise.all([api('/api/pauta?data=' + encodeURIComponent(S.data)), idPje()]).then(function (v) {
+      var j = v[0] || {}; S.itens = (j.itens && j.itens.length ? j.itens : j.previa) || []; S.lidoApp = new Date().toISOString(); S.idPje = v[1] || '';
+      var ch = ['hero-ronda-tarefa:' + S.data, 'hero-acordaos:' + S.data].concat(S.idPje ? ['hero-ronda:' + S.idPje] : []);
+      return chrome.storage.local.get(ch).then(function (o) {
+        S.tarefa = o['hero-ronda-tarefa:' + S.data] || null; S.acordaos = o['hero-acordaos:' + S.data] || null; S.painel = S.idPje ? o['hero-ronda:' + S.idPje] || null : null;
+      });
+    }).then(function () { status(''); desenhar(); }, function (e) { status(e.message || String(e), true); desenhar(); });
+  }
+
+  /* ---------- conferência no PJe (só leitura; feita pelo service worker, como a ronda) ---------- */
+  function cnjs() {
+    var L = (S.itens || []).map(function (i) { return i.cnj; });
+    if (S.painel && S.painel.ok) [].concat(S.painel.liberados || [], S.painel.pendentes || [], S.painel.semVoto || []).forEach(function (d) { L.push(d.numero); });
+    var vistos = {}; return L.filter(function (n) { var k = D.dig(n); if (!k || vistos[k]) return false; vistos[k] = 1; return true; });
+  }
+  function pedir(rotulo, msg, depois) {
+    if (S.ocupado) return;
+    S.ocupado = rotulo; status(rotulo + '… (pode levar alguns minutos)'); pintarOpcoes();
+    var limite = new Promise(function (r) { setTimeout(function () { r({ ok: false, erro: 'passou de 8 minutos sem resposta; tente de novo' }); }, 480000); });
+    Promise.race([chrome.runtime.sendMessage(msg), limite]).then(function (r) {
+      if (!r || !r.ok) throw new Error((r && r.erro) || 'sem resposta da extensão');
+      depois(r); status(rotulo + ': concluído.');
+    }).catch(function (e) { status(rotulo + ' não concluída: ' + (e.message || e), true); })
+      .then(function () { S.ocupado = ''; desenhar(); });
+  }
+  function conferirTarefa() { pedir('Conferindo na tarefa', { tipo: 'hero-ronda-tarefa', data: S.data, cnjs: cnjs() }, function (r) { S.tarefa = r; }); }
+  function lerPainel() {
+    if (!S.idPje) { status('Esta pauta ainda não está ligada à sessão do PJe: ligue-a no Monitoramento › Pautas.', true); return; }
+    pedir('Lendo o Painel do magistrado', { tipo: 'hero-ronda', idSessao: S.idPje }, function (r) { S.painel = r; });
+  }
+  function localizar() { pedir('Localizando os acórdãos nas tarefas', { tipo: 'hero-acordaos', data: S.data, cnjs: cnjs() }, function (r) { S.acordaos = r; }); }
+
+  /* ---------- opções ---------- */
+  function pintarOpcoes() {
+    var sel = $('rm-pauta'), h = hoje();
+    sel.innerHTML = S.sessoes.length ? S.sessoes.map(function (s) {
+      return '<option value="' + esc(s.date) + '"' + (s.date === S.data ? ' selected' : '') + '>' + esc(dataBr(s.date)) + (s.date === h ? ' · hoje' : s.date > h ? ' · próxima' : ' · realizada') + (s.processos ? ' · ' + s.processos + ' proc.' : '') + '</option>';
+    }).join('') : '<option>' + (S.data ? esc(dataBr(S.data)) : 'Sem pautas no aplicativo') + '</option>';
+    Array.prototype.forEach.call(document.querySelectorAll('input[name=tipo]'), function (r) { r.checked = r.value === S.tipo; });
+    $('rm-caps').innerHTML = CAPS[S.tipo].map(function (c) { return '<label><input type="checkbox" data-cap="' + c[0] + '"' + (cap(c[0]) ? ' checked' : '') + '>' + esc(c[1]) + '</label>'; }).join('');
+    var F = [], ok = function (x) { return x && x.ok; };
+    if (S.tipo !== 'acordaos') {
+      F.push('<span>Tarefa: ' + (ok(S.tarefa) ? '<b class="ok">conferida</b> ' + esc(hora(S.tarefa.lidoEm)) : '<b class="no">não conferida</b>') + '</span>');
+      F.push('<span>Painel: ' + (ok(S.painel) ? '<b class="ok">lido</b> ' + esc(hora(S.painel.lidoEm)) : S.idPje ? '<b class="no">não lido</b>' : '<b class="no">sessão do PJe não ligada</b>') + '</span>');
+    } else F.push('<span>Tarefas de sessão: ' + (ok(S.acordaos) ? '<b class="ok">lidas</b> ' + esc(hora(S.acordaos.lidoEm)) : '<b class="no">não lidas</b>') + '</span>');
+    F.push('<span>Pauta do app: ' + (S.itens ? '<b>' + S.itens.length + '</b> processos' : 'lendo…') + '</span>');
+    $('rm-fontes').innerHTML = F.join('');
+    var dis = S.ocupado ? ' disabled' : '';
+    $('rm-bts').innerHTML = S.tipo === 'acordaos'
+      ? '<button type="button" class="rm-btn" data-rm="localizar"' + dis + '>Localizar nas tarefas de sessão</button>'
+      : '<button type="button" class="rm-btn" data-rm="painel"' + dis + '>Ler o Painel do magistrado</button><button type="button" class="rm-btn" data-rm="tarefa"' + dis + '>Conferir a liberação na tarefa, um a um</button>';
+  }
+
+  /* ---------- documento ---------- */
+  var CK_OFF = '<svg class="ck" viewBox="0 0 12 12"><rect x=".6" y=".6" width="10.8" height="10.8" rx="1.8"/></svg>';
+  var CK_ON = '<svg class="ck on" viewBox="0 0 12 12"><rect x=".6" y=".6" width="10.8" height="10.8" rx="1.8"/><path d="M3.1 6.2l2 2 3.9-4.3"/></svg>';
+  function tabela(L, ck, extra) {
+    if (!L.length) return '<p class="vz">Nenhum processo.</p>';
+    var hd = (ck ? '<th class="c"></th>' : '') + '<th>Item</th><th>Processo</th><th>Classe</th><th>Assunto</th><th>Servidor</th><th>Revisor</th>' + (extra ? '<th>' + esc(extra[0]) + '</th>' : '');
+    return '<table><thead><tr>' + hd + '</tr></thead><tbody>' + L.map(function (l) {
+      return '<tr>' + (ck ? '<td class="c">' + (ck === 'on' ? CK_ON : CK_OFF) + '</td>' : '') + '<td class="it">' + esc(l.item) + '</td><td>' + esc(l.cnj) + (l.foraDoApp ? '<span class="tg">fora do app</span>' : '') + '</td><td>' + esc(l.classe) + '</td><td class="as">' + esc(l.assunto) + '</td><td>' + esc(l.servidor) + '</td><td>' + esc(l.revisor) + '</td>' + (extra ? '<td>' + esc(extra[1](l)) + '</td>' : '') + '</tr>';
+    }).join('') + '</tbody></table>';
+  }
+  function sec(n, t, q, corpo) { return '<section class="sec"><h2><span class="n">' + String(n).padStart(2, '0') + '</span>' + esc(t) + (q != null ? '<span class="q">' + esc(q) + '</span>' : '') + '</h2>' + corpo + '</section>'; }
+  function cards(C) { return C.length ? '<div class="cards">' + C.map(function (c) { return '<div><b>' + c[1] + '</b><span>' + esc(c[0]) + '</span></div>'; }).join('') + '</div>' : '<p class="vz">Nenhum.</p>'; }
+  function grupos(G, feito, pend) {
+    var mx = Math.max.apply(null, G.map(function (g) { return g.total; }).concat([1]));
+    return '<table><thead><tr><th>Nome</th><th class="r">Total</th><th class="r">' + esc(feito) + '</th><th class="r">' + esc(pend) + '</th><th>Andamento</th></tr></thead><tbody>' + G.map(function (g) {
+      return '<tr><td>' + esc(g.nome) + '</td><td class="r">' + g.total + '</td><td class="r">' + g.feitos + '</td><td class="r"><b>' + g.pendentes + '</b></td><td><span class="bk" style="width:' + (22 + 40 * g.total / mx).toFixed(1) + 'mm"><i style="width:' + (g.total ? 100 * g.feitos / g.total : 0).toFixed(1) + '%"></i></span></td></tr>';
+    }).join('') + '</tbody></table>';
+  }
+  function barras(C, total) {
+    return '<table><thead><tr><th>Resultado</th><th class="r">Qtde</th><th>%</th></tr></thead><tbody>' + C.map(function (c) {
+      return '<tr><td>' + esc(c[0]) + '</td><td class="r"><b>' + c[1] + '</b></td><td><span class="bk" style="width:60mm"><i style="width:' + (total ? 100 * c[1] / total : 0).toFixed(1) + '%"></i></span></td></tr>';
+    }).join('') + '</tbody></table>';
+  }
+  function caixa(rot, tit, ok, corpo, sub) { var b = (ARTE.band || '').replace('<svg ', '<svg aria-hidden="true" '); return '<div class="hd' + (sub ? ' sub' : '') + '">' + b + '<small>' + esc(rot) + '</small><b>' + esc(tit) + '</b>' + (ok ? '<span class="ok">' + esc(ok) + '</span>' : '') + '</div>' + corpo; }
+  function hero(titulo, kpis, barra) {
+    var s = S.sessoes.find(function (x) { return x.date === S.data; }) || {};
+    return '<header class="hero"><div class="g">' + (ARTE.cover || '') + '</div><div class="top"><div><div class="kick">Pauta de julgamento · Turma Regional de MS</div><h1>' + titulo + '</h1><div class="rule"></div>' +
+      '<div class="sub">Sessão de ' + esc(dataBr(S.data)) + (s.hora ? ', ' + esc(s.hora) : '') + (S.idPje ? ' · ID ' + esc(S.idPje) : '') + '<br>Gabinete do Des. Fed. Carlos Muta · gerado em ' + esc(hora(new Date().toISOString())) + '</div></div>' +
+      '<div class="logo">' + (ARTE.logo || '') + '</div></div><div class="kpis">' + kpis.map(function (k) { return '<div><b' + (k[3] ? ' class="' + k[3] + '"' : '') + '>' + esc(k[0]) + '</b><small>' + esc(k[1]) + '</small><i>' + esc(k[2] || '') + '</i></div>'; }).join('') + '</div>' + (barra || '') + '</header>';
+  }
+  function barraDupla(a, b, ra, rb) {
+    var t = a + b, w = t ? 100 * a / t : 0;
+    return '<div class="bar"><span style="width:' + w.toFixed(2) + '%;background:#8fe0b9"></span><span style="width:' + (100 - w).toFixed(2) + '%;background:#f4b183"></span></div><div class="barl"><span><b>' + Math.round(w) + '%</b> ' + esc(ra) + '</span><span><b>' + b + '</b> ' + esc(rb) + '</span></div>';
+  }
+  var DESLIGADOS = { acordaosconcluidos: 1 }; /* lista longa: começa fora do relatório */
+  function cap(k) { var v = S.caps[S.tipo + k]; return v === undefined ? !DESLIGADOS[S.tipo + k] : v; }
+  function nota(t) { return '<div class="nota"><b>Nota metodológica · uso interno</b>' + t + ' Não é relatório oficial do PJe.</div>'; }
+  function fonteTxt(F) {
+    return 'Liberação: ' + (F.tarefa ? 'caixa "Liberar voto" conferida processo a processo nas tarefas "[Sessão] Aguardando a sessão" e "[Sessão - ED] Aguardando a sessão" em ' + hora(F.tarefa) : 'tarefa não conferida') + (F.painel ? '; Painel do magistrado lido em ' + hora(F.painel) : '') +
+      ' (' + F.n.tarefa + ' pela tarefa, ' + F.n.painel + ' pelo painel, ' + F.n.app + ' pela pauta do app). Servidor e revisor: pauta do Ex Officio.';
+  }
+
+  function docVotos() {
+    var R = D.situacaoVotos({ itens: S.itens, tarefa: S.tarefa, painel: S.painel, lidoApp: S.lidoApp }), n = 0, h = '';
+    var k = [[R.emPauta, 'Ainda em pauta', 'sem adiados e retirados'], [R.liberados, 'Liberados', R.pct + '% da pauta', 'lib'], [R.naoLiberados.length, 'Não liberados', R.semVoto.length ? R.semVoto.length + ' sem voto no painel' : 'com voto lançado', 'nl'],
+      ['−' + R.retirados.length, 'Saíram da pauta', 'retirados ou adiados'], [R.mesa.length, 'Em mesa', (R.anterior.length ? '+' + R.anterior.length + ' de sessão anterior · ' : '') + 'inclusos']];
+    h += hero('<b>Situação</b> dos votos', k, barraDupla(R.liberados, R.naoLiberados.length, 'liberado', 'faltam liberar'));
+    if (cap('revisor')) h += sec(++n, 'Não liberados por revisor', R.naoLiberados.length + ' processos', cards(R.porRevisor));
+    if (cap('naoLib')) h += sec(++n, 'Voto lançado, não liberado', R.naoLiberados.length + ' processos', tabela(R.naoLiberados, 'off', R.parciais.length ? ['Liberação', function (l) { return l.parcial ? 'parcial' : ''; }] : null));
+    if (cap('retirados')) h += sec(++n, 'Retirados de pauta', R.retirados.length + ' processos', tabela(R.retirados));
+    if (cap('mesa') && (R.mesa.length || R.anterior.length)) {
+      var on = function (L) { return L.filter(function (l) { return l.liberado; }).length === L.length ? 'feitos e liberados' : L.filter(function (l) { return l.liberado; }).length + ' de ' + L.length + ' liberados'; };
+      h += '<section class="sec box">' + caixa(String(++n).padStart(2, '0') + ' · Em mesa', R.mesa.length + ' apresentados em mesa', on(R.mesa), tabelaMarcada(R.mesa)) +
+        (R.anterior.length ? caixa('Também na aba Mesa', R.anterior.length + ' vindos de sessão anterior', on(R.anterior), tabelaMarcada(R.anterior), true) : '') + '</section>';
+    }
+    return h + nota(fonteTxt(R.fontes) + ' Em pauta = processos do gabinete na sessão menos os retirados (o Resumo de pauta conta o retirado também como "Proclamado").' +
+      (R.foraTarefa.length ? ' Fora das tarefas de sessão: ' + R.foraTarefa.map(function (l) { return l.item; }).join(', ') + '.' : ''));
+  }
+  function tabelaMarcada(L) {
+    if (!L.length) return '<p class="vz">Nenhum processo.</p>';
+    return '<table><thead><tr><th class="c"></th><th>Item</th><th>Processo</th><th>Classe</th><th>Assunto</th><th>Servidor</th><th>Revisor</th></tr></thead><tbody>' + L.map(function (l) {
+      return '<tr><td class="c">' + (l.liberado ? CK_ON : CK_OFF) + '</td><td class="it">' + esc(l.item) + '</td><td>' + esc(l.cnj) + (l.foraDoApp ? '<span class="tg">fora do app</span>' : '') + '</td><td>' + esc(l.classe) + '</td><td class="as">' + esc(l.assunto) + '</td><td>' + esc(l.servidor) + '</td><td>' + esc(l.revisor) + '</td></tr>';
+    }).join('') + '</tbody></table>';
+  }
+  function docMinutas() {
+    var R = D.minutas({ itens: S.itens, tarefa: S.tarefa, painel: S.painel, lidoApp: S.lidoApp }), n = 0, h = '';
+    var k = [[R.total, 'Em pauta', 'sem retirados'], [R.minutados, 'Minutados', R.semMinuta.length + ' sem minuta'], [R.corrigidos, 'Corrigidos', R.semCorrecao.length + ' sem correção'],
+      [R.liberados, 'Liberados', R.semLiberacao.length + ' corrigidos sem liberar', 'lib'], [R.total - R.liberados, 'Não liberados', 'em qualquer etapa', 'nl']];
+    h += hero('<b>Minutas</b> da pauta', k, barraDupla(R.liberados, R.total - R.liberados, 'liberado', 'faltam liberar'));
+    if (cap('servidor')) h += sec(++n, 'Por servidor', 'minuta', grupos(R.porServidor, 'Minutados', 'Sem minuta'));
+    if (cap('revisor')) h += sec(++n, 'Por revisor', 'correção', grupos(R.porRevisor, 'Corrigidos', 'Sem correção'));
+    var dt = function (c) { return function (l) { return l[c] ? dataBr(l[c]) : ''; }; };
+    if (cap('semMinuta')) h += sec(++n, 'Sem minuta', R.semMinuta.length + ' processos', tabela(R.semMinuta, 'off'));
+    if (cap('semCorrecao')) h += sec(++n, 'Minutados sem correção', R.semCorrecao.length + ' processos', tabela(R.semCorrecao, 'off', ['Minutado em', dt('dataMinuta')]));
+    if (cap('semLiberacao')) h += sec(++n, 'Corrigidos sem liberação', R.semLiberacao.length + ' processos', tabela(R.semLiberacao, 'off', ['Corrigido em', dt('dataCorrecao')]));
+    return h + nota('Minuta e correção: datas registradas no Controle de pauta do Ex Officio (o processo liberado conta como minutado e corrigido). ' + fonteTxt(R.fontes));
+  }
+  function docAcordaos() {
+    var R = D.acordaos({ itens: S.itens, acordaos: S.acordaos, lidoApp: S.lidoApp }), n = 0, h = '';
+    var jul = R.total - R.retirados.length;
+    var k = [[jul, 'Julgados', 'sem retirados e adiados'], [R.concluidos.length, 'Fora das tarefas', 'de sessão · concluídos', 'lib'], [R.assinar.length, 'Assinar inteiro teor', 'acórdão por assinar', 'nl'],
+      [R.movimentos.length, 'Lançar movimentações', 'movimentos do julgamento'], [R.aguardando.length, 'Aguardando a sessão', 'ainda na tarefa da pauta']];
+    h += hero('<b>Acórdãos</b> da sessão', k, R.lido ? barraDupla(R.concluidos.length, jul - R.concluidos.length, 'fora das tarefas de sessão', 'ainda no gabinete') : '');
+    if (!R.lido) h += '<p class="vz">As tarefas de sessão ainda não foram lidas: use "Localizar nas tarefas de sessão".</p>';
+    if (cap('resultado')) h += sec(++n, 'Julgados por resultado', jul + ' processos', barras(R.porResultado, jul));
+    var res = ['Resultado', function (l) { return l.resultado || ''; }];
+    if (cap('assinar')) h += sec(++n, 'Assinar inteiro teor', R.assinar.length + ' processos', tabela(R.assinar, 'off', res));
+    if (cap('movimentos')) h += sec(++n, 'Lançar movimentações', R.movimentos.length + ' processos', tabela(R.movimentos, 'off', res));
+    if (cap('aguardando')) h += sec(++n, 'Ainda em "Aguardando a sessão"', R.aguardando.length + ' processos', tabela(R.aguardando, 'off', res));
+    if (cap('concluidos')) h += sec(++n, 'Fora das tarefas de sessão', R.concluidos.length + ' processos', tabela(R.concluidos, 'on', res));
+    if (cap('retirados')) h += sec(++n, 'Retirados e adiados', R.retirados.length + ' processos', tabela(R.retirados));
+    if (R.outra.length) h += sec(++n, 'Em outra tarefa de sessão', R.outra.length + ' processos', tabela(R.outra, null, ['Tarefa', function (l) { return l.tarefaPje; }]));
+    return h + nota('Etapa: tarefa do PJe em que cada processo da pauta do app está, pela lista das tarefas de sessão' + (R.lidoEm ? ' lida em ' + hora(R.lidoEm) : '') +
+      '. "Fora das tarefas de sessão" = saiu delas (acórdão assinado ou movimentado). Resultado: Controle de pauta do Ex Officio.');
+  }
+
+  function desenhar() {
+    pintarOpcoes();
+    var band = 'data:image/svg+xml,' + encodeURIComponent(ARTE.band || '<svg xmlns="http://www.w3.org/2000/svg"/>');
+    var tit = { votos: 'SITUAÇÃO DOS VOTOS', minutas: 'MINUTAS', acordaos: 'ACÓRDÃOS' }[S.tipo];
+    $('rm-page').textContent = '@page{size:A4;margin:19mm 14mm 13mm;@top-center{content:"PAUTA DE ' + dataBr(S.data) + ' · ' + tit + ' · GAB. A";background-color:#0b4552;background-image:url("' + band + '");background-size:100% 100%;color:#fff;font:600 6.8pt "Fira Sans","Segoe UI",Calibri,Arial,sans-serif;letter-spacing:.14em;height:9mm;vertical-align:middle}' +
+      '@bottom-left{content:"Gab. A – Turma Regional de MS · HERO18810";font:7pt "Fira Sans","Segoe UI",Calibri,Arial,sans-serif;color:#8a9498}@bottom-right{content:counter(page) " / " counter(pages);font:600 7pt "Fira Sans","Segoe UI",Calibri,Arial,sans-serif;color:#5b666a}}' +
+      '@page:first{margin-top:12mm;@top-center{content:none;background:none}}';
+    document.title = 'Pauta de ' + dataBr(S.data) + ' – ' + { votos: 'Situação dos votos', minutas: 'Minutas', acordaos: 'Acórdãos' }[S.tipo];
+    var p = $('rm-papel');
+    if (!S.itens) { p.innerHTML = '<div class="doc"><p class="vz">Lendo a pauta do aplicativo…</p></div>'; return; }
+    if (!S.itens.length) { p.innerHTML = '<div class="doc"><p class="vz">A pauta de ' + esc(dataBr(S.data)) + ' não tem processos no aplicativo.</p></div>'; return; }
+    p.innerHTML = '<div class="doc">' + (S.tipo === 'minutas' ? docMinutas() : S.tipo === 'acordaos' ? docAcordaos() : docVotos()) + '</div>';
+    try { history.replaceState(null, '', '?tipo=' + S.tipo + '&data=' + S.data); } catch (e) {}
+  }
+
+  /* ---------- eventos ---------- */
+  document.addEventListener('change', function (e) {
+    var t = e.target;
+    if (t.name === 'tipo') { S.tipo = t.value; desenhar(); }
+    else if (t.id === 'rm-pauta') { S.data = t.value; lerPauta(); }
+    else if (t.dataset && t.dataset.cap) { S.caps[S.tipo + t.dataset.cap] = t.checked; desenhar(); }
+  });
+  document.addEventListener('click', function (e) {
+    var b = e.target.closest && e.target.closest('[data-rm]');
+    if (b) { var a = b.dataset.rm; if (a === 'tarefa') conferirTarefa(); else if (a === 'painel') lerPainel(); else if (a === 'localizar') localizar(); return; }
+    if (e.target.id === 'rm-imprimir') window.print();
+  });
+
+  if (!D) { status('Módulo de dados não carregou.', true); return; }
+  if (CAPS[S.tipo] === undefined) S.tipo = 'votos';
+  status('Lendo as pautas do aplicativo…');
+  lerSessoes().then(lerPauta, function (e) { status(e.message || String(e), true); desenhar(); });
+})();
