@@ -3,7 +3,7 @@
  "versao": 1,
  "nome": "15/12/2026",
  "date": "2026-12-15",
- "atualizadoEm": "2026-12-12T11:46:02.455Z",
+ "atualizadoEm": "2026-12-12T11:46:15.095Z",
  "itens": [
   {
    "cnj": "5007018-67.2024.4.03.6000",
@@ -2321,7 +2321,7 @@
    "resultado": "",
    "dataMinuta": "2026-12-09",
    "dataCorrecao": "2026-12-11",
-   "dataLiberacao": "",
+   "dataLiberacao": "2026-12-12",
    "obs": "",
    "ctl": {
     "resJulg": "Proposta: [VALIDAR paradigma] apelação do INSS pela fixação dos honorários por equidade na extinção por perda superveniente do interesse (Tema 1.076/STJ)",
@@ -2330,8 +2330,8 @@
      "obsGeral": "Sentença extinguiu a execução (artigo 485, VI, do CPC) (ID 349347530); redistribuição (ID 352231371).",
      "pendencias": []
     },
-    "editadoPor": "Bruno",
-    "editadoEm": "2026-12-11T23:46:33.797Z",
+    "editadoPor": "Bruno · painel CMT",
+    "editadoEm": "2026-12-12T11:46:15.095Z",
     "lote": {
      "id": "1512-2s",
      "item": 46,
