@@ -3,7 +3,7 @@
  "versao": 1,
  "nome": "15/12/2026",
  "date": "2026-12-15",
- "atualizadoEm": "2026-12-12T11:49:16.324Z",
+ "atualizadoEm": "2026-12-12T11:49:24.106Z",
  "itens": [
   {
    "cnj": "5007018-67.2024.4.03.6000",
@@ -4703,7 +4703,7 @@
    "resultado": "",
    "dataMinuta": "2026-12-07",
    "dataCorrecao": "2026-12-11",
-   "dataLiberacao": "",
+   "dataLiberacao": "2026-12-12",
    "obs": "",
    "ctl": {
     "resJulg": "Proposta: apelação da União e remessa contra a concessão da segurança (cobrança iniciada sem processo administrativo; devido processo legal) ‖ Precedente próximo do Relator: RemNecCiv 5003563-54.2025.4.03.6002 (acórdão do Relator, TRF-3, Turma Regional de MS, 05/10/2026) (aderência parcial: o precedente trata do procedimento de conformidade e do contraditório diferido na revisão de ressarcimentos de PIS/COFINS; o caso discute a cobrança cadastrada em 26/02/2025, antes dos despachos de revisão de ofício)",
@@ -4719,8 +4719,8 @@
      ],
      "obsGeral": "Sentença concedeu a segurança (ID 388447706); MPF pelo prosseguimento."
     },
-    "editadoPor": "Bruno",
-    "editadoEm": "2026-12-11T23:51:15.714Z",
+    "editadoPor": "Bruno · painel CMT",
+    "editadoEm": "2026-12-12T11:49:24.106Z",
     "lote": {
      "id": "1512-2s",
      "item": 92,
