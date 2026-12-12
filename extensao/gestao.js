@@ -63,7 +63,12 @@
     faixa.setAttribute('role','tablist');faixa.setAttribute('aria-label','Ferramentas processuais');
     if(faixa.parentNode!==aside)aside.appendChild(faixa);
     var mon=!!(window.MutaPerfil&&MutaPerfil.monitor&&MutaPerfil.monitor()),gab=temGab(q);
-    ['tab-pront','tab-autos','tab-min','tab-acervo','tab-gab','tab-cl','tab-mon'].forEach(function(id){var b=$(id);if(b&&(b.parentNode!==faixa||faixa.lastElementChild!==b))faixa.appendChild(b);});
+    /* 0.89.0 (pedido do gestor): rodapé em dois grupos — Processo (Prontuário, Autos, Correção, Repertório) e Gabinete (Calendário,
+       Deliberações, Diligências); o Monitoramento vira ícone no cabeçalho. Só move os botões que já existem: nada perde a função. */
+    var grupoNav=function(k,rot){var g=faixa.querySelector(':scope>.hc-g.'+k);if(!g){g=document.createElement('div');g.className='hc-g '+k;g.dataset.l=rot;g.setAttribute('role','group');g.setAttribute('aria-label',rot);}faixa.appendChild(g);return g;};
+    var gP=grupoNav('hc-p','Processo'),gG=grupoNav('hc-gab','Gabinete');
+    ['tab-pront','tab-autos','tab-min','tab-acervo'].forEach(function(id){var b=$(id);if(b&&(b.parentNode!==gP||gP.lastElementChild!==b))gP.appendChild(b);});
+    ['tab-gab','tab-cl','tab-dil'].forEach(function(id){var b=$(id);if(b&&(b.parentNode!==gG||gG.lastElementChild!==b))gG.appendChild(b);});
     var divisor=faixa.querySelector('.pv-nav-divider');if(divisor)divisor.remove();
     if(slot.parentNode!==topo)topo.appendChild(slot);
     /* a chave Processo | Gabinete (no rodapé), no lugar dos botões Gabinete e Monitoramento do cabeçalho */
@@ -83,12 +88,13 @@
     var gb=$('tab-gab');if(gb){gb.title='Calendário do gabinete: marcos, próximas sessões e produção';gb.setAttribute('aria-label','Calendário');rot(gb,'Calendário');gb.hidden=!(gab&&pdP);}
     var cl=$('tab-cl');if(cl){cl.title='Deliberações: dúvidas, pedidos e votos da pauta e decisões a assinar';cl.setAttribute('aria-label','Deliberações');rot(cl,'Deliberações');cl.hidden=!(gab&&pdP);}
     var tm=$('tab-mon');if(tm){tm.classList.remove('tu-oculto');tm.hidden=!(q.on&&mon)||!!window.MUTA_WEB;tm.title='Monitoramento: chegadas, sensíveis, metas, sobrestados, monocráticas, votos e acórdãos';rot(tm,'Monitoramento');tm.setAttribute('aria-label','Monitoramento');}
-    var dil=$('tab-dil');if(dil){dil.title='Diligências';dil.setAttribute('aria-label','Diligências');}
+    var dil=$('tab-dil');if(dil){dil.title='Diligências: o quadro da equipe';dil.setAttribute('aria-label','Diligências');dil.classList.remove('tu-dil');rot(dil,'Diligências','Quadro da equipe');}
+    var mn=$('tab-min');if(mn)rot(mn,'Correção','Revisão e Conformidade');
     var com=$('tab-del'),ut=document.querySelector('#tu-main .hero-header-utilities');
     if(com){com.title='Notificações';com.setAttribute('aria-label','Notificações');com.classList.add('tu-com');if(ut&&q.on){if(com.parentNode!==ut)ut.insertBefore(com,ut.firstChild&&ut.firstChild.classList&&ut.firstChild.classList.contains('hero-cmt-shortcut')?ut.firstChild.nextSibling:ut.firstChild);}else if(com.parentNode!==slot)slot.appendChild(com);}
-    /* Diligências: ícone no cabeçalho, logo antes do sino */
-    if(dil&&ut&&q.on&&com&&com.parentNode===ut){dil.classList.add('tu-dil');if(dil.parentNode!==ut||dil.nextSibling!==com)ut.insertBefore(dil,com);}
-    else if(dil&&dil.parentNode!==faixa){faixa.appendChild(dil);}
+    /* 0.89.0: Diligências no grupo Gabinete do rodapé (abre o quadro completo); o Monitoramento, em ícone no cabeçalho, depois do sino */
+    if(tm&&ut&&q.on){tm.classList.add('tu-mon');var ref=com&&com.parentNode===ut?com.nextSibling:ut.firstChild;if(tm.parentNode!==ut||tm.previousSibling!==(com&&com.parentNode===ut?com:null))ut.insertBefore(tm,ref);}
+    else if(tm&&tm.parentNode!==gG){tm.classList.remove('tu-mon');gG.appendChild(tm);}
     slot.hidden=!q.on;
     document.body.classList.remove('hero-gestao-rodape');
     modo(gab?MODO:'proc');

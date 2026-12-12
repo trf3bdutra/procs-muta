@@ -184,7 +184,7 @@ function abrirAba(i,escolha){
   /* 0.83.17: a Comunicação abre num balão sob o botão do cabeçalho (gestao.js › comPop); a completa, por MutaAbas.comunicacao */
   if(NOMES[i]==='del'&&!comCompleta&&window.MutaGestao&&MutaGestao.comPop){MutaGestao.comPop();return;}
   /* 0.88.1: as Diligências do cabeçalho abrem num balão; o painel completo, por MutaAbas.diligencias */
-  if(NOMES[i]==='dil'&&!dilCompleta&&window.MutaGestao&&MutaGestao.dilPop){MutaGestao.dilPop();return;}
+  if(NOMES[i]==='dil'&&!dilCompleta&&!($('tab-dil')&&$('tab-dil').closest('#pv-nav-main'))&&window.MutaGestao&&MutaGestao.dilPop){MutaGestao.dilPop();return;} /* 0.89.0: no rodapé, abre o quadro completo */
   /* 0.82.17: o botão Pauta abre o Controle de pauta do site (gabinete-cmt.com/#controle); Solicitações e Sustentações ficam no Monitoramento */
   if(NOMES[i]==='pauta'){var up=((window.Muta&&Muta.SITE)||'https://gabinete-cmt.com')+'/#controle';try{if(window.chrome&&chrome.tabs&&chrome.tabs.create){chrome.tabs.create({url:up});return;}}catch(e){}window.open(up,'_blank','noopener');return;}
   selectTab(mainTabs,i);var n=NOMES[i];

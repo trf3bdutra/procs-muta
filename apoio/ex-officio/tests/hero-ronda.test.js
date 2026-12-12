@@ -171,9 +171,12 @@ test('Produção: Conformidade em Revisão e Gerador; Indicar dúvida e Encaminh
    seletor da pauta de referência na aba Pautas, com o atalho para o Controle de pauta do Ex Officio */
 test('Cabeçalho e rodapé da HERO; pauta de referência no Monitoramento', () => {
   const g = ler('extensao/gestao.js'), gb = ler('extensao/gabinete.js'), mon = ler('extensao/monitor.js'), r = ler('extensao/ronda.js');
-  /* 0.87: rodapé por modo (Processo | Gabinete); Diligências no cabeçalho, junto do sino */
-  assert.match(g, /\['tab-pront','tab-autos','tab-min','tab-acervo','tab-gab','tab-cl','tab-mon'\]/, 'rodapé: Prontuário, Autos, Produção, Repertório, Calendário, Deliberações e Monitoramento');
-  assert.match(g, /function modo\(m\)/); assert.match(gb, /if\(dilBtn&&on\)\{dilBtn\.classList\.add\('tu-dil'\);utils\.appendChild\(dilBtn\);\}/); assert.match(g, /pa\.hidden=!q\.on\|\|mon/, 'quem vê o Monitoramento não tem o botão Pauta');
+  /* 0.89.0: rodapé em dois grupos — Processo (Prontuário, Autos, Correção, Repertório) e Gabinete (Calendário, Deliberações,
+     Diligências); o Monitoramento vira ícone no cabeçalho, depois do sino */
+  assert.match(g, /\['tab-pront','tab-autos','tab-min','tab-acervo'\]\.forEach\(function\(id\)\{var b=\$\(id\);if\(b&&\(b\.parentNode!==gP/, 'grupo Processo');
+  assert.match(g, /\['tab-gab','tab-cl','tab-dil'\]\.forEach\(function\(id\)\{var b=\$\(id\);if\(b&&\(b\.parentNode!==gG/, 'grupo Gabinete, com as Diligências');
+  assert.match(g, /tm\.classList\.add\('tu-mon'\)/, 'Monitoramento no cabeçalho');
+  assert.match(g, /function modo\(m\)/); assert.match(gb, /if\(monNoTopo&&on\)utils\.appendChild\(monBtn\)/); assert.match(g, /pa\.hidden=!q\.on\|\|mon/, 'quem vê o Monitoramento não tem o botão Pauta');
   assert.match(g, /document\.querySelector\('#tu-main \.hero-header-utilities'\)/); assert.match(gb, /if\(comBtn&&on\)utils\.appendChild\(comBtn\)/);
   assert.match(mon, /https:\/\/www\.gabinete-cmt\.com\/#controle:' \+ esc\(ref\)/);
   assert.doesNotMatch(mon, /localStorage\.getItem\('hero-mon-ref'\)/, 'a pauta de referência começa sempre na próxima');

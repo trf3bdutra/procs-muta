@@ -428,10 +428,13 @@ test('Pauta abre o Controle de pauta do site; Solicitações e Sustentações no
     /* 0.88.25: sem a chave Processo | Gabinete; no rodapé, Prontuário · Produção · Repertório · Gabinete; as subabas do Gabinete numa faixa só */
     assert.equal(await pg.$('#pv-nav-main #hero-modo:not([hidden])'), null, 'sem a chave Processo | Gabinete');
     assert.equal(await pg.$('#tu-gestao #tab-gab, #tu-gestao #tab-mon'), null, 'Gabinete e Monitoramento saíram do cabeçalho');
-    assert.ok(await pg.$('#tu-main .hero-header-utilities #tab-dil'), 'Diligências no cabeçalho, junto do sino');
-    const rodape = () => pg.$$eval('.layout>aside>.nav>#pv-nav-main>button', L => L.filter(b => !b.hidden && getComputedStyle(b).display !== 'none').map(b => b.querySelector('.nav-text b').childNodes[0].textContent.trim()));
+    /* 0.89.0: Diligências no grupo Gabinete do rodapé; o Monitoramento em ícone no cabeçalho */
+    assert.ok(await pg.$('#pv-nav-main>.hc-gab>#tab-dil'), 'Diligências no grupo Gabinete do rodapé');
+    assert.ok(await pg.$('#tu-main .hero-header-utilities>#tab-mon'), 'Monitoramento no cabeçalho, junto do sino');
+    assert.deepEqual(await pg.$$eval('#pv-nav-main>.hc-g', L => L.map(g => g.dataset.l)), ['Processo', 'Gabinete']);
+    const rodape = () => pg.$$eval('#pv-nav-main>.hc-g>button', L => L.filter(b => !b.hidden && getComputedStyle(b).display !== 'none').map(b => b.querySelector('.nav-text b').childNodes[0].textContent.trim()));
     /* 12/12/2026 (pedido do gestor): no rodapé, no lugar de Gabinete, Calendário · Deliberações · Monitoramento */
-    const RODAPE = ['Prontuário', 'Autos', 'Produção', 'Repertório', 'Calendário', 'Deliberações', 'Monitoramento'];
+    const RODAPE = ['Prontuário', 'Autos', 'Correção', 'Repertório', 'Calendário', 'Deliberações', 'Diligências'];
     assert.deepEqual(await rodape(), RODAPE);
     /* o balão da bolinha do PJe fecha ao clicar fora */
     await pg.evaluate(() => { const d = document.querySelector('#topo-u .hero-pje-details'); if (d) d.open = true; });
@@ -562,9 +565,8 @@ test('Gabinete com calendário, marcos e equipe; Notificações por recorte como
     assert.equal(await pg.$('#del-app .hn-delib, #del-app .mo-cheg'), null, 'sem Para deliberar nem Recém-chegados nas Notificações');
     /* 0.84.1: Diligências como o quadro do Ex Officio; clicar no cartão abre "Editar diligência" com os campos do Ex Officio */
     /* 0.88.1: o botão Diligências do cabeçalho abre o balão (as suas, com "Ver o painel completo"); o painel completo abre por MutaAbas.diligencias */
+    /* 0.89.0: no rodapé, Diligências abre o quadro completo */
     await pg.click('#tab-dil');
-    await pg.waitForSelector('#tu-dil-pop:not([hidden]) [data-dlp-tudo]', { timeout: 15000 });
-    await pg.click('#tu-dil-pop [data-dlp-tudo]');
     /* 0.88.16: o painel completo no desenho das Notificações — faixa, recortes com número, lista por dia, avisos com etiqueta */
     await pg.waitForSelector('#dil-app .hc.hc-urg[data-dq="t1"]', { timeout: 15000 });
     assert.match(await pg.$eval('#dil-app .hd-s', e => e.textContent), /em aberto[\s\S]*suas[\s\S]*prioritárias/i);
