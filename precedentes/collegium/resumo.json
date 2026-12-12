@@ -1,20 +1,23 @@
 {
  "totais": {
-  "acordaos": 4410,
-  "monocraticas": 1182
+  "acordaos": 5154,
+  "monocraticas": 1294
  },
  "por_relator": {
-  "NEY DE ANDRADE": 2605,
-  "JEAN MARCOS": 2265,
+  "NEY DE ANDRADE": 2886,
+  "JEAN MARCOS": 2505,
   "BRUNO TEIXEIRA": 350,
   "DINAMENE NUNES": 246,
+  "FERNANDA SORAIA PACHECO COSTA CLEMENTI": 170,
+  "LEONARDO VIETRI": 164,
   "ELIANA MARCELO": 107,
   "(não informado)": 18,
+  "LEONARDO VIETRI ALVES DE GODOI": 1,
   "GABRIELA ARAUJO": 1
  },
  "periodo": {
   "de": "2025-10-13",
-  "ate": "2026-11-23"
+  "ate": "2026-12-09"
  },
- "ultima_coleta": "2026-11-25"
+ "ultima_coleta": "2026-12-12"
 }
