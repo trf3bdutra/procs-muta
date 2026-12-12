@@ -131,9 +131,10 @@
     else { ini = fim = d; }
     return { de: ini.toISOString().slice(0, 10), ate: fim.toISOString().slice(0, 10) };
   }
+  var TAREFA_ENTRADA = /^\s*(recebidos da unidade|recebidos com (ed|embargos)|triagem de gabinete|analisar tipo de decis)/i; /* faixa "Entrada" do Mapa de tarefas da Enciclopédia (0.86.21) */
   function chegadas(o) {
     var P = periodo(o.per, o.ref), m = {};
-    (o.registros || []).forEach(function (x) { var k = dig(x.k || x.cnj), d = x.dia || diaMS(x.em); if (!k || !d || d < P.de || d > P.ate) return; if (!m[k] || String(x.em) < String(m[k].em)) m[k] = { k: k, cnj: fmt(k), em: x.em, dia: d, urg: !!x.urg, motivos: x.motivos || [], tarefa: x.tarefa || '', texto: x.texto || '' }; });
+    (o.registros || []).forEach(function (x) { var k = dig(x.k || x.cnj), d = x.dia || diaMS(x.em); if (!k || !d || d < P.de || d > P.ate || (x.tarefa && !TAREFA_ENTRADA.test(x.tarefa))) return; if (!m[k] || String(x.em) < String(m[k].em)) m[k] = { k: k, cnj: fmt(k), em: x.em, dia: d, urg: !!x.urg, motivos: x.motivos || [], tarefa: x.tarefa || '', texto: x.texto || '' }; });
     var L = Object.keys(m).map(function (k) { return m[k]; }).sort(function (a, b) { return (b.urg - a.urg) || String(a.em).localeCompare(String(b.em)); });
     var dias = [], t = Date.parse(P.de + 'T12:00:00Z'), fim = Date.parse(P.ate + 'T12:00:00Z');
     for (; t <= fim; t += 864e5) { var d = new Date(t).toISOString().slice(0, 10), dl = L.filter(function (x) { return x.dia === d; }); dias.push([d, dl.length, dl.filter(function (x) { return x.urg; }).length]); }
@@ -142,6 +143,6 @@
       porTarefa: contar(L, function (x) { return x.tarefa || 'Tarefa não informada'; }), porMotivo: contar(M, function (x) { return x.m; }) };
   }
 
-  var API = { situacaoVotos: situacaoVotos, minutas: minutas, acordaos: acordaos, chegadas: chegadas, periodo: periodo, situacao: situacao, classe: classe, fmt: fmt, dig: dig, contar: contar };
+  var API = { situacaoVotos: situacaoVotos, minutas: minutas, acordaos: acordaos, chegadas: chegadas, periodo: periodo, TAREFA_ENTRADA: TAREFA_ENTRADA, situacao: situacao, classe: classe, fmt: fmt, dig: dig, contar: contar };
   if (typeof module !== 'undefined' && module.exports) module.exports = API; else raiz.HeroRelDados = API;
 })(typeof self !== 'undefined' ? self : this);

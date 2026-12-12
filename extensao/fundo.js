@@ -162,7 +162,12 @@ function motivosDe(texto, r) {
 }
 function diasDoCartao(t) { var D = [], m, re = /\b\d{2}-\d{2}-\d{2}\s*\((\d{1,4})\)/g; while ((m = re.exec(t))) D.push(Number(m[1])); return D; }
 function urgente(M) { return M.some(function (m) { return !/^(pessoa idosa|prioridade legal|reconsideração)$/.test(m); }); }
+/* 0.86.21 (pedido do gestor): só conta como chegada o processo visto numa tarefa de entrada do gabinete — a faixa "Entrada" do
+   Mapa de tarefas da Enciclopédia (apoio/enciclopedia.json › mapaFluxos): Recebidos da unidade, Triagem de Gabinete,
+   Analisar tipo de decisão e Recebidos com ED. Assinar ato, sessão e sobrestados não são entrada. */
+var TAREFA_ENTRADA = /^\s*(recebidos da unidade|recebidos com (ed|embargos)|triagem de gabinete|analisar tipo de decis)/i;
 function chegadas(cnjs, textos, tarefa, R) {
+  if (tarefa && !TAREFA_ENTRADA.test(tarefa)) return Promise.resolve();
   return chrome.storage.local.get(['muta-gestor', 'muta-monitor', 'muta-vistos', 'muta-chegadas', 'muta-prazos']).then(function (o) {
     if (!o['muta-gestor'] && !o['muta-monitor']) return;
     var cfg = Object.assign({ chegadas: true }, o['muta-prazos'] || {}); if (cfg.chegadas === false) return;

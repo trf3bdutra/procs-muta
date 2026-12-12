@@ -40,7 +40,7 @@ test('minutas: liberado conta como minutado e corrigido; pendências por etapa',
 test('chegadas (0.86.13): período dia, semana e mês; o mesmo processo conta uma vez; urgentes primeiro', () => {
   const R = [{ k: '50000010120264030000', em: '2026-12-10T13:00:00Z', urg: true, motivos: ['liminar'], tarefa: 'Triagem de Gabinete' },
     { k: '50000020220264030000', em: '2026-12-11T15:00:00Z', tarefa: 'Triagem de Gabinete' }, { k: '50000020220264030000', em: '2026-12-11T19:00:00Z' },
-    { k: '50000030320264030000', em: '2026-11-30T15:00:00Z', tarefa: 'Minutar ato judicial' }];
+    { k: '50000030320264030000', em: '2026-11-30T15:00:00Z', tarefa: 'Recebidos da unidade processante' }];
   const sem = D.chegadas({ registros: R, per: 'semana', ref: '2026-12-12' });
   assert.deepStrictEqual([sem.de, sem.ate, sem.total, sem.urgentes.length, sem.porDia.length], ['2026-12-07', '2026-12-13', 2, 1, 7]);
   assert.strictEqual(sem.urgentes[0].cnj, '5000001-01.2026.4.03.0000');
@@ -49,6 +49,18 @@ test('chegadas (0.86.13): período dia, semana e mês; o mesmo processo conta um
   assert.ok(g.includes('value="chegadas"') && g.includes('id="rm-per"'), 'tipo e período no gerador');
   assert.ok(j.includes("/api/pauta?chegadas=1") && j.includes('docChegadas'), 'chegadas no gerador');
   assert.ok(ler('extensao/relatorio.js').includes("tipo=chegadas"), 'a página antiga leva ao gerador');
+});
+
+test('chegadas (0.86.21): só tarefas de entrada — a faixa "Entrada" do Mapa de tarefas da Enciclopédia', () => {
+  const E = JSON.parse(ler('apoio/enciclopedia.json')).mapaFluxos, faixa = E.lanes.find(l => l[4] === 'Entrada');
+  const nomes = Object.values(E.nodes).filter(n => n[0] >= faixa[0] && n[0] <= faixa[0] + faixa[2]).map(n => n[2]);
+  assert.ok(nomes.length >= 4);
+  nomes.forEach(n => assert.ok(D.TAREFA_ENTRADA.test(n), 'entrada: ' + n));
+  ['Assinar ato judicial', '[Sessão] Aguardando a sessão', 'Minutar ato judicial', '[SU] Sobrestados - Analisar petição'].forEach(n => assert.ok(!D.TAREFA_ENTRADA.test(n), 'não é entrada: ' + n));
+  const R = [{ k: '50000010120264030000', em: '2026-12-11T13:00:00Z', tarefa: 'Assinar ato judicial' }, { k: '50000020220264030000', em: '2026-12-11T13:00:00Z', tarefa: 'Triagem de Gabinete' }];
+  assert.strictEqual(D.chegadas({ registros: R, per: 'dia', ref: '2026-12-11' }).total, 1);
+  const f = ler('extensao/fundo.js'), sv = ler('apoio/ex-officio/api/_chegadas.js');
+  assert.ok(f.includes('TAREFA_ENTRADA.test(tarefa)') && sv.includes('filter(deEntrada)'), 'extensão e servidor filtram');
 });
 
 test('acórdãos: etapa pela tarefa de sessão; fora de todas = concluído', () => {

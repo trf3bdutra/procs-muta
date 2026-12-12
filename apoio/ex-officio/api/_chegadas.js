@@ -10,6 +10,9 @@ const ARQ = 'apoio/chegadas.json';
 const dg = s => String(s || '').replace(/\D/g, '');
 const fmt = k => k.replace(/^(\d{7})(\d{2})(\d{4})(\d)(\d{2})(\d{4})$/, '$1-$2.$3.$4.$5.$6');
 /* dia no fuso de Mato Grosso do Sul (UTC-4) */
+/* 0.86.21: só tarefas de entrada (faixa "Entrada" do Mapa de tarefas da Enciclopédia); registros antigos de outras tarefas ficam fora da leitura */
+const TAREFA_ENTRADA = /^\s*(recebidos da unidade|recebidos com (ed|embargos)|triagem de gabinete|analisar tipo de decis)/i;
+const deEntrada = r => !r.tarefa || TAREFA_ENTRADA.test(r.tarefa);
 const diaMS = iso => new Date(Date.parse(iso) - 4 * 3600e3).toISOString().slice(0, 10);
 
 async function ler() {
@@ -22,7 +25,7 @@ async function handler(req, res, u) {
   try {
     if (req.method === 'GET') {
       const { dados } = await ler(), dia = String((req.query || {}).dia || '');
-      const R = /^\d{4}-\d{2}-\d{2}$/.test(dia) ? dados.registros.filter(r => r.dia === dia) : dados.registros;
+      const R = (/^\d{4}-\d{2}-\d{2}$/.test(dia) ? dados.registros.filter(r => r.dia === dia) : dados.registros).filter(deEntrada);
       return res.status(200).json({ registros: R });
     }
     if (req.method !== 'POST') return res.status(405).json({ erro: 'método não aceito' });
@@ -32,7 +35,7 @@ async function handler(req, res, u) {
       const em = Number.isFinite(Date.parse(x.em)) ? new Date(x.em).toISOString() : new Date().toISOString();
       return { k, cnj: fmt(k), em, dia: diaMS(em), urg: !!x.urg, motivos: (Array.isArray(x.motivos) ? x.motivos : []).map(m => String(m).slice(0, 80)).slice(0, 6),
         tarefa: String(x.tarefa || '').slice(0, 120), texto: String(x.texto || '').slice(0, 500), por: u };
-    }).filter(Boolean);
+    }).filter(Boolean).filter(deEntrada);
     if (!novos.length) return res.status(200).json({ ok: true, novos: 0 });
     for (let t = 0; t < 3; t++) {
       const { dados, sha } = await ler(), ja = new Set(dados.registros.map(r => r.k));
@@ -52,14 +55,14 @@ async function eventos(u) {
   if (!L.gestor(u)) return [];
   const { dados } = await ler().catch(() => ({ dados: { registros: [] } }));
   const agora = Date.now(), hoje = diaMS(new Date(agora).toISOString()), ev = [];
-  const recentes = dados.registros.filter(r => agora - Date.parse(r.em) < 3 * 864e5);
+  const recentes = dados.registros.filter(deEntrada).filter(r => agora - Date.parse(r.em) < 3 * 864e5);
   recentes.filter(r => r.urg).forEach(r => ev.push({ id: 'ch-' + r.k, time: r.em, action: 'chegada', user: 'PJe', title: 'Chegada com urgência · ' + r.cnj,
     message: [r.motivos.join(', '), r.tarefa].filter(Boolean).join(' · '), numero: r.cnj, nivel: 'urgente', origem: 'pje' }));
   const dias = [...new Set(recentes.map(r => r.dia))];
   dias.forEach(d => {
     const fim = Date.parse(d + 'T22:00:00Z'); /* 18h em MS */
     if (d === hoje && agora < fim) return;
-    const R = dados.registros.filter(r => r.dia === d), u2 = R.filter(r => r.urg).length;
+    const R = dados.registros.filter(deEntrada).filter(r => r.dia === d), u2 = R.filter(r => r.urg).length;
     ev.push({ id: 'chr-' + d, time: new Date(fim).toISOString(), action: 'chegadas', user: 'PJe', title: 'Relatório de chegadas · ' + d.split('-').reverse().join('/'),
       message: R.length + (R.length === 1 ? ' processo' : ' processos') + (u2 ? ' · ' + u2 + ' com urgência' : ''), nivel: u2 ? 'importante' : 'info', origem: 'pje' });
   });
