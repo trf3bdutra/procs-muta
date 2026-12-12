@@ -3,7 +3,7 @@
  "versao": 1,
  "nome": "15/12/2026",
  "date": "2026-12-15",
- "atualizadoEm": "2026-12-12T11:47:15.979Z",
+ "atualizadoEm": "2026-12-12T11:47:24.821Z",
  "itens": [
   {
    "cnj": "5007018-67.2024.4.03.6000",
@@ -3018,7 +3018,7 @@
    "resultado": "",
    "dataMinuta": "2026-12-07",
    "dataCorrecao": "2026-12-11",
-   "dataLiberacao": "",
+   "dataLiberacao": "2026-12-12",
    "obs": "ED",
    "ctl": {
     "resJulg": "Proposta: [VALIDAR] embargos de declaração (ID 359798137) contra o acórdão de 27/02/2026 (apelação do DNIT e remessa desprovidas; apelação da autora parcialmente provida); pedem exame do artigo 85, §§ 2º, 3º e 11, do CPC",
@@ -3028,8 +3028,8 @@
      "obsGeral": "Contrarrazões aos embargos (ID 366714241).",
      "pendencias": []
     },
-    "editadoPor": "Bruno",
-    "editadoEm": "2026-12-11T23:47:54.054Z",
+    "editadoPor": "Bruno · painel CMT",
+    "editadoEm": "2026-12-12T11:47:24.821Z",
     "lote": {
      "id": "1512-2s",
      "item": 58,
