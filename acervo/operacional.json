@@ -6,7 +6,7 @@
   "arquivo": "acervo/fonte.json",
   "chave": "processo"
  },
- "atualizado_em": "2026-12-12T11:22:36.000Z",
+ "atualizado_em": "2026-12-12T11:23:19.000Z",
  "registros": [
   {
    "processo": "0000011-75.2025.4.03.6000",
@@ -103318,7 +103318,11 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-11T19:19:43.000Z"
+    "atualizado_em": "2026-12-11T19:19:43.000Z",
+    "Autos - Inteiro teor": "Completo",
+    "Autos - Peças essenciais sem texto": "",
+    "Autos - Extraído em": "2026-12-12",
+    "Autos - Total": "15"
    },
    "triagem": {
     "Urgência": "",
