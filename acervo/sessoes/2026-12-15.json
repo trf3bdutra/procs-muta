@@ -3,7 +3,7 @@
  "versao": 1,
  "nome": "15/12/2026",
  "date": "2026-12-15",
- "atualizadoEm": "2026-12-12T11:45:53.534Z",
+ "atualizadoEm": "2026-12-12T11:46:02.455Z",
  "itens": [
   {
    "cnj": "5007018-67.2024.4.03.6000",
@@ -2276,7 +2276,7 @@
    "resultado": "",
    "dataMinuta": "2026-12-09",
    "dataCorrecao": "2026-12-11",
-   "dataLiberacao": "",
+   "dataLiberacao": "2026-12-12",
    "obs": "",
    "ctl": {
     "resJulg": "Proposta: [VALIDAR paradigma] apelações do DNIT (ID 282149961) e do autor (ID 338469388, com tutela cautelar sobre a CNH) contra a sentença que anulou os Autos de Infração S019711344 e S018613237 [VALIDAR: objeto da apelação do autor (honorários? tutela)]",
@@ -2298,8 +2298,8 @@
       }
      ]
     },
-    "editadoPor": "Bruno",
-    "editadoEm": "2026-12-11T23:46:24.585Z",
+    "editadoPor": "Bruno · painel CMT",
+    "editadoEm": "2026-12-12T11:46:02.455Z",
     "lote": {
      "id": "1512-2s",
      "item": 45,
