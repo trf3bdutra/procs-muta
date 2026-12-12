@@ -314,7 +314,7 @@
     vistaAplicar(); pintarAbas();
     if (!(window.MutaPerfil && MutaPerfil.monitor())) { host.innerHTML = ''; return; }
     var L = lista(), T = listaTodas();
-    host.innerHTML = '<section class="mo-sec"><div class="mo-h"><p class="mo-eb">Tarefas de chegada</p><span class="seg mo-seg" role="group" aria-label="Período"><button type="button" data-mo="dias:1" aria-pressed="' + (M.dias === 1) + '">Hoje</button><button type="button" data-mo="dias:3" aria-pressed="' + (M.dias === 3) + '">3 dias</button><button type="button" data-mo="dias:7" aria-pressed="' + (M.dias === 7) + '">7 dias</button></span></div>' +
+    host.innerHTML = '<section class="mo-sec"><div class="mo-h"><p class="mo-eb">Tarefas de chegada</p>' + /* 0.86.12 (pedido do gestor): sem o seletor Hoje · 3 dias · 7 dias; as chegadas são as do dia */ '</div>' +
       '<p class="mo-res"><b>' + T.length + '</b> chegaram ' + indicador(T) + '</p>' + tarefasHtml() + '</section>' +
       '<section class="mo-sec"><p class="mo-eb">Triagem das chegadas · inteiro teor, categorização e ficha</p>' +
       (L.length ? '<ol class="mo-l">' + L.map(item).join('') + '</ol>' : '<p class="muted mo-vz">Nenhuma entrada no período. As chegadas aparecem quando a lista de tarefas do PJe é aberta.</p>') + '</section>';
