@@ -1,7 +1,7 @@
 {
  "schema": "gabcmt.calendario-sessoes",
  "versao": 1,
- "atualizadoEm": "2026-12-11T22:18:04.779Z",
+ "atualizadoEm": "2026-12-12T14:39:32.684Z",
  "sessoes": [
   {
    "nome": "14/09/2026",
@@ -190,7 +190,7 @@
    "cor": "",
    "excluidosPre": [],
    "publicada": false,
-   "marcosPublicados": false
+   "marcosPublicados": true
   },
   {
    "nome": "12/02/2027",
@@ -256,7 +256,7 @@
    "marcosPublicados": false
   },
   {
-   "nome": "22/03/2027 a 24/03/2027 (virtual)",
+   "nome": "22/03/2027",
    "date": "2027-03-22",
    "hora": "",
    "numeroPje": "",
@@ -361,7 +361,7 @@
    "marcosPublicados": false
   },
   {
-   "nome": "24/05/2027 a 26/05/2027 (virtual)",
+   "nome": "24/05/2027",
    "date": "2027-05-24",
    "hora": "",
    "numeroPje": "",
@@ -508,7 +508,7 @@
    "marcosPublicados": false
   },
   {
-   "nome": "23/08/2027 a 25/08/2027 (virtual)",
+   "nome": "23/08/2027",
    "date": "2027-08-23",
    "hora": "",
    "numeroPje": "",
@@ -613,7 +613,7 @@
    "marcosPublicados": false
   },
   {
-   "nome": "27/10/2027 a 29/10/2027 (virtual)",
+   "nome": "27/10/2027",
    "date": "2027-10-27",
    "hora": "",
    "numeroPje": "",
@@ -676,7 +676,7 @@
    "marcosPublicados": false
   },
   {
-   "nome": "01/12/2027 (virtual)",
+   "nome": "01/12/2027",
    "date": "2027-12-01",
    "hora": "",
    "numeroPje": "",
