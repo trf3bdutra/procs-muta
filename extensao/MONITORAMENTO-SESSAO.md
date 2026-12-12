@@ -95,6 +95,24 @@ Autorizada pelo gestor em 11/12/2026, só para os processos da pauta do app.
 - O texto da minuta não vem nessa página (o editor carrega à parte).
 - Resultado em `chrome.storage.local "hero-ronda-tarefa:<data>"`: liberados (as três caixas), parciais, nada liberado, fora da tarefa, sem caixas e erros (`ronda-fundo.js › rondarTarefa`, `ronda.js › tarefaHtml`).
 
+### 2.7 Relatórios (0.83.13)
+
+O gerador `relatorio-monitoramento.html` monta três relatórios a partir das leituras acima e da pauta do app:
+
+| Relatório | O que mostra | Fonte da situação |
+|---|---|---|
+| Situação dos votos | em pauta, liberados, não liberados, retirados, em mesa e vindos de sessão anterior; não liberados por revisor | caixa "Liberar voto" na tarefa; sem ela, o painel; sem ele, a data de liberação do app |
+| Minutas | minutados, corrigidos e liberados; por servidor e por revisor; sem minuta, sem correção, corrigidos sem liberação | datas do Controle de pauta + liberação conferida |
+| Acórdãos | depois da sessão, em que tarefa de sessão está cada processo julgado | listas das tarefas de sessão (`hero-acordaos:<data>`) |
+
+Lido na sessão de 15/12/2026 (Gab. A, 193 processos):
+
+- `data-tipo-inclusao`: PA = pauta (176), ME = apresentado em mesa (13), AD = vindo de sessão anterior (4). A aba Mesa do painel mostra ME e AD juntos (17).
+- Retirados: `data-adiado="true"` e `data-situacao-julgamento="NJ"` (8). O Resumo de pauta conta esses 8 também em "Proclamados": em pauta = 193 − 8 = 185, não 177.
+- "Votos Pendentes de Liberação" (38) = os 37 não liberados conferidos na tarefa + o item 57, retirado. O painel e a tarefa bateram.
+- Processos da pauta ficam também em "[Sessão - ED] Aguardando a sessão"; a busca de "Minhas tarefas" esconde parte deles, por isso a leitura usa as listas completas (`/false`).
+- Tarefas de sessão depois do julgamento [VALIDAR nomes e fluxo]: "[Sessão] Lançar movimentações" e "[Sessão] Assinar Inteiro Teor" (e as "- ED"). Nomes inexistentes também respondem 200 com 0 processos.
+
 ## 3. Frentes acompanhadas
 
 1. **Processos relatados pelo Gab. A.** Para cada processo: voto lançado, liberação, posição dos demais gabinetes, vista, destaque, sustentação oral, preferência, adiado ou retirado (ligado aos "Retidos" do Ex Officio), notas novas e proclamação pendente de revisão.

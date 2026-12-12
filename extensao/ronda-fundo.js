@@ -117,28 +117,31 @@
   /* 0.83.7 · ronda, 2ª frente: a tarefa "[Sessão] Aguardando a sessão". Para cada processo da pauta do app (os CNJ vêm do painel),
      abre a página da tarefa (movimentar.seam, como quem clica no processo) e lê as caixas "Liberar relatório", "Liberar voto" e
      "Liberar ementa". Só lê: não marca, não salva, não movimenta. Roda dentro de uma aba do PJe já logada. */
-  var TAREFA_SESSAO = '[Sessão] Aguardando a sessão';
+  /* 0.83.13: os embargos de declaração pautados ficam em "[Sessão - ED] Aguardando a sessão"; a leitura cobre as duas tarefas */
+  var TAREFA_SESSAO = '[Sessão] Aguardando a sessão', TAREFAS_SESSAO = [TAREFA_SESSAO, '[Sessão - ED] Aguardando a sessão'];
   function rondarTarefa(data, cnjs) {
     var alvo = (cnjs || []).map(function (n) { return String(n || '').replace(/\D/g, ''); }).filter(function (n) { return n.length === 20; });
     if (!alvo.length) return Promise.resolve({ ok: false, erro: 'a pauta do aplicativo não tem processos' });
     return chrome.tabs.query({ url: 'https://pje2g.trf3.jus.br/*' }).then(function (abas) {
       if (!abas || !abas.length) throw new Error('abra o PJe numa aba e entre com o seu login');
-      return chrome.scripting.executeScript({ target: { tabId: abas[0].id }, args: [TAREFA_SESSAO, alvo, data], func: function (tarefa, alvo, data) {
+      return chrome.scripting.executeScript({ target: { tabId: abas[0].id }, args: [TAREFAS_SESSAO, alvo, data], func: function (tarefas, alvo, data) {
         /* 0.83.8: cada processo lido vai na hora ao painel (hero-ronda-tarefa-item), para a tela mostrar o andamento */
         var avisar = function (m) { try { chrome.runtime.sendMessage(m).catch(function () {}); } catch (e) {} };
         var base = '/pje/seam/resource/rest/pje-legacy/painelUsuario/', quer = {}; alvo.forEach(function (n) { quer[n] = 1; });
         var dg = function (s) { return String(s || '').replace(/\D/g, ''); };
-        function pagina(p) {
-          return fetch(base + 'recuperarProcessosTarefaPendenteComCriterios/' + encodeURIComponent(tarefa) + '/false', { method: 'POST', credentials: 'include', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ numeroProcesso: '', competencia: '', etiquetas: [], page: p, maxResults: 100 }) })
+        var tarefa = tarefas[0];
+        function pagina(t, p) {
+          return fetch(base + 'recuperarProcessosTarefaPendenteComCriterios/' + encodeURIComponent(t) + '/false', { method: 'POST', credentials: 'include', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ numeroProcesso: '', competencia: '', etiquetas: [], page: p, maxResults: 100 }) })
             .then(function (r) { if (!r.ok) throw new Error('o PJe recusou a lista da tarefa (' + r.status + ')'); return r.json(); });
         }
-        function todas() {
+        function daTarefa(t) {
           var L = [];
-          return (function passo(p) { return pagina(p).then(function (j) { L = L.concat(j.entities || []); return (j.entities || []).length === 100 && L.length < (j.count || 0) && p < 20 ? passo(p + 1) : L; }); })(0);
+          return (function passo(p) { return pagina(t, p).then(function (j) { L = L.concat((j.entities || []).map(function (e) { e.__tarefa = t; return e; })); return (j.entities || []).length === 100 && L.length < (j.count || 0) && p < 20 ? passo(p + 1) : L; }); })(0);
         }
+        function todas() { return tarefas.reduce(function (p, t) { return p.then(function (L) { return daTarefa(t).then(function (M) { return L.concat(M); }); }); }, Promise.resolve([])); }
         function caixas(e) {
           return fetch('/pje/Processo/movimentar.seam?idProcesso=' + e.idProcesso + '&newTaskId=' + e.idTaskInstance, { credentials: 'include' }).then(function (r) { return r.text(); }).then(function (h) {
-            var d = new DOMParser().parseFromString(h, 'text/html'), o = { numero: e.numeroProcesso };
+            var d = new DOMParser().parseFromString(h, 'text/html'), o = { numero: e.numeroProcesso, tarefa: e.__tarefa || '' };
             Array.prototype.forEach.call(d.querySelectorAll('input[type=checkbox]'), function (c) {
               var nm = String(c.name || c.id || ''); if (/checkLiberarRelatorio$/.test(nm)) o.rel = c.checked; else if (/checkLiberarVoto$/.test(nm)) o.voto = c.checked; else if (/checkLiberarEmenta$/.test(nm)) o.ementa = c.checked;
             });
@@ -147,12 +150,12 @@
           }, function () { return { numero: e.numeroProcesso, erro: true }; });
         }
         return todas().then(function (L) {
-          var meus = L.filter(function (e) { return quer[dg(e.numeroProcesso)]; }), achados = {}, R = [], i = 0;
+          var vistos = {}, meus = L.filter(function (e) { var k = dg(e.numeroProcesso); if (!quer[k] || vistos[k]) return false; vistos[k] = 1; return true; }), achados = {}, R = [], i = 0;
           meus.forEach(function (e) { achados[dg(e.numeroProcesso)] = 1; });
           avisar({ tipo: 'hero-ronda-tarefa-ini', data: data, total: meus.length, fora: alvo.filter(function (n) { return !achados[n]; }), naTarefa: L.length });
           function trab() { if (i >= meus.length) return Promise.resolve(); var e = meus[i++]; return caixas(e).then(function (o) { R.push(o); avisar({ tipo: 'hero-ronda-tarefa-item', data: data, item: o, feitos: R.length, total: meus.length }); return trab(); }); }
           return Promise.all([trab(), trab(), trab(), trab()]).then(function () {
-            return { ok: true, tarefa: tarefa, naTarefa: L.length, lidos: R, fora: alvo.filter(function (n) { return !achados[n]; }) };
+            return { ok: true, tarefa: tarefas.join(' · '), naTarefa: L.length, lidos: R, fora: alvo.filter(function (n) { return !achados[n]; }) };
           });
         });
       } });
@@ -173,5 +176,48 @@
     return true;
   });
 
-  self.HeroRonda = { rondar: rondar, diferenca: diferenca, abrirAutos: abrirAutos, rondarTarefa: rondarTarefa };
+  /* 0.83.13 · relatório de acórdãos: depois da sessão, onde está cada processo julgado da pauta do app. Lê só as listas das
+     tarefas de sessão (a mesma consulta do painel de tarefas, por GET/POST de leitura); não abre processo nem grava nada.
+     Fora de todas elas = saiu das tarefas de sessão (acórdão assinado ou movimentado) [VALIDAR no gabinete]. */
+  var TAREFAS_POS = ['[Sessão] Aguardando a sessão', '[Sessão - ED] Aguardando a sessão', '[Sessão] Processos retirados e adiados',
+    '[Sessão] Lançar movimentações', '[Sessão - ED] Lançar movimentações', '[Sessão] Assinar Inteiro Teor', '[Sessão - ED] Assinar Inteiro Teor'];
+  function localizarAcordaos(data, cnjs) {
+    var alvo = (cnjs || []).map(function (n) { return String(n || '').replace(/\D/g, ''); }).filter(function (n) { return n.length === 20; });
+    if (!alvo.length) return Promise.resolve({ ok: false, erro: 'a pauta do aplicativo não tem processos' });
+    return chrome.tabs.query({ url: 'https://pje2g.trf3.jus.br/*' }).then(function (abas) {
+      if (!abas || !abas.length) throw new Error('abra o PJe numa aba e entre com o seu login');
+      return chrome.scripting.executeScript({ target: { tabId: abas[0].id }, args: [TAREFAS_POS, alvo], func: function (tarefas, alvo) {
+        var base = '/pje/seam/resource/rest/pje-legacy/painelUsuario/', quer = {}, onde = {}, contagem = {};
+        alvo.forEach(function (n) { quer[n] = 1; });
+        var dg = function (s) { return String(s || '').replace(/\D/g, ''); };
+        function pagina(t, p) {
+          return fetch(base + 'recuperarProcessosTarefaPendenteComCriterios/' + encodeURIComponent(t) + '/false', { method: 'POST', credentials: 'include', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ numeroProcesso: '', competencia: '', etiquetas: [], page: p, maxResults: 100 }) })
+            .then(function (r) { if (!r.ok) throw new Error('o PJe recusou a lista da tarefa ' + t + ' (' + r.status + ')'); return r.json(); });
+        }
+        function lerTarefa(t) {
+          var n = 0;
+          return (function passo(p) { return pagina(t, p).then(function (j) { var E = j.entities || []; n += E.length;
+            E.forEach(function (e) { var k = dg(e.numeroProcesso); if (quer[k] && !onde[k]) onde[k] = { tarefa: t, chegada: e.dataChegada || '' }; });
+            return E.length === 100 && n < (j.count || 0) && p < 20 ? passo(p + 1) : (contagem[t] = j.count || n); }); })(0);
+        }
+        return tarefas.reduce(function (p, t) { return p.then(function () { return lerTarefa(t); }); }, Promise.resolve()).then(function () {
+          return { ok: true, onde: onde, contagem: contagem };
+        });
+      } });
+    }).then(function (res) {
+      var r = res && res[0] && res[0].result;
+      if (!r || !r.ok) return { ok: false, erro: (r && r.erro) || 'o PJe não respondeu' };
+      var out = { ok: true, data: data, lidoEm: new Date().toISOString(), total: alvo.length, tarefas: TAREFAS_POS, onde: r.onde, contagem: r.contagem,
+        fora: alvo.filter(function (n) { return !r.onde[n]; }) };
+      var g = {}; g['hero-acordaos:' + data] = out;
+      return chrome.storage.local.set(g).then(function () { return out; });
+    }).catch(function (e) { return { ok: false, erro: e.message || String(e) }; });
+  }
+  chrome.runtime.onMessage.addListener(function (msg, _s, responder) {
+    if (!msg || msg.tipo !== 'hero-acordaos') return;
+    localizarAcordaos(msg.data, msg.cnjs).then(responder);
+    return true;
+  });
+
+  self.HeroRonda = { rondar: rondar, diferenca: diferenca, abrirAutos: abrirAutos, rondarTarefa: rondarTarefa, localizarAcordaos: localizarAcordaos, TAREFAS_SESSAO: TAREFAS_SESSAO, TAREFAS_POS: TAREFAS_POS };
 })();
