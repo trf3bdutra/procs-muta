@@ -2757,3 +2757,16 @@ html[data-tema=escuro] #gab#gab .hp-body>.hp-sec.hp-urgb{background:#2e1a18!impo
 #gab#gab .hp-body .hp-pre-b>.gl{font:600 10.5px/1.25 Inter,system-ui,sans-serif!important}
 #gab#gab .hp-body .hp-pre-l li{font-size:11.5px;padding:3px 6px 3px 7px}
 #gab#gab .hp-body .hp-pre-f .btn,#gab#gab .hp-body .hp-sel .btn{height:26px;padding:0 10px;font-size:11px}
+/* 12/12/2026 · destino dentro da Etapa, em quadro compacto no padrão dos atributos */
+#gab .hp-cab2 .hp-et-dest{display:inline-flex;align-items:center;gap:5px;padding:2px 7px 2px 5px;border:1px solid var(--c2-l,#d8d3c6);border-radius:2px;background:var(--c2-w,#fff);color:var(--c2-i,#203b39)}
+#gab .hp-cab2 .hp-et-dest small{font:600 7px/1 var(--c2-mono,ui-monospace,monospace);letter-spacing:.1em;text-transform:uppercase;color:var(--c2-m,#5b666a)}
+#gab .hp-cab2 .hp-et-dest b{font:650 11px/1.1 Inter,system-ui,sans-serif}
+#gab .hp-cab2 .hp-et-dest.vz{border-style:dashed}#gab .hp-cab2 .hp-et-dest.vz b{color:var(--c2-m,#5b666a);font-weight:500}
+/* 12/12/2026 (pedido do gestor) · cabeçalho sem caixa; a Etapa numa faixa de um lado a outro, com fundo levemente distinto */
+#gab#gab .hp-cab2 .hp-card{border:0!important;border-radius:0!important;box-shadow:none!important;background:transparent!important;overflow:visible!important}
+#gab#gab .hp-cab2 .hp-hd{border-bottom:0!important}
+#gab#gab .hp-cab2 .hp-bx.hp-et{--etb:color-mix(in srgb,var(--cmt-beige,#f3f1e8) 75%,var(--cmt-paper,#fff));background:var(--etb)!important;box-shadow:0 0 0 100vmax var(--etb),0 -1px 0 100vmax var(--cmt-line,#ded9cc);clip-path:inset(-1px -100vmax 0);border:0!important;border-radius:0!important}
+#gab#gab .hp-cab2 .hp-bx.hp-et+.hp-bx{border-top:0!important}
+html[data-tema=escuro] #gab#gab .hp-cab2 .hp-bx.hp-et{--etb:#132835}
+#gab#gab .hp-cab2 .hp-et-dest b{font:650 11px/1.1 Inter,system-ui,sans-serif!important;letter-spacing:0!important;text-transform:none!important;color:var(--c2-i,#203b39)!important}
+#gab#gab .hp-cab2 .hp-et-dest{text-transform:none!important;letter-spacing:0!important}

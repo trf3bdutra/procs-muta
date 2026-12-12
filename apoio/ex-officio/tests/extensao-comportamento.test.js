@@ -297,7 +297,7 @@ test('painel 0.82.5: etapas da triagem até o destino; depois, as do colegiado o
   try {
     const { pg } = P;
     assert.deepEqual(await pg.$$eval('#gab .hp-steps .hp-e b', L => L.map(x => x.textContent)), ['Minuta', 'Revisão', 'Enviada', 'Assinada']);
-    assert.match(await pg.textContent('#gab .hp-eth small'), /monocrática/);
+    assert.match(await pg.textContent('#gab .hp-et-dest'), /Destino\s*Monocrática/); /* 12/12/2026: o destino fica dentro da Etapa */
     assert.deepEqual(await pg.$$eval('#gab .hp-pess [data-fk]', L => L.map(x => x.dataset.fk)), ['producao.SERVIDOR', 'producao.CORRETOR']);
     assert.ok(await pg.$('#gab .hp-steps .hp-e[data-hp-et="1"].at'), 'parou na revisão');
     assert.deepEqual(P.erros, []);
