@@ -158,16 +158,18 @@ test('11/12/2026 · Triagem sem a faixa Visão geral: funil na linha do título,
 
 test('0.82 · 01 Controle (Controle de pauta), em #controle e #controle:AAAA-MM-DD (os #pauta antigos seguem); Pautas do Caput em pautamento', () => {
   const h = ler('apoio/ex-officio/index.html'), c = ler('caput/triagem/index.html'), wf = ler('.github/workflows/vercel-caput.yml');
-  assert.match(h, /<a href="#inicio" data-vw="pauta" title="Controle de pauta[^"]*"><i class="nx-n">01<\/i>Controle de pauta<\/a>/);
+  assert.match(h, /<a href="#controle" data-vw="pauta" title="Pautas[^"]*"><i class="nx-n">01<\/i>Pautas<\/a>/);
   assert.match(h, /'#controle:'\+S\.ses/); assert.match(h, /\/\^#\(\?:pauta\|controle\):/);
   assert.match(h, /data-cap="pautamento"/); assert.match(h, /if\(capSub==='pautas'\)capSub='pautamento';/);
   assert.match(c, /pautas: 'pautamento'/); assert.match(c, /m\[1\] === 'pautamento' \|\| m\[1\] === 'pautas'/);
   assert.ok(wf.includes('triagem|pautas|pautamento|coordenacao'));
 });
 
-test('0.82 · 01 Controle abre o Mural; as subabas abrem a página direto (pauta, Triagem e Caput)', () => {
+test('12/12/2026 · o Mural tem o botão da casa no menu; 01 Pautas abre a pauta; as subabas abrem a página direto (pauta, Triagem e Caput)', () => {
   const h = ler('apoio/ex-officio/index.html');
-  assert.match(h, /vista\(v==='pauta'\?'inicio':v\)/);
+  assert.match(h, /<nav class="tabs" id="nx-tabs" aria-label="Seções"><a class="nx-mural" href="#inicio" data-home /);
+  assert.match(h, /var v=a\.getAttribute\('data-vw'\);vista\(v\);\}\);/);
+  assert.match(h, /nxMuralMarca\(v==='inicio'\);/);
   assert.match(h, /function nxSubAlvo\(v\)\{return \(v==='pauta'\|\|v==='inicio'/);
   assert.match(h, /vista\('pauta:'\+b\.getAttribute\('data-ses'\)\)/);
   assert.match(h, /var m=t\.getAttribute\('data-tri'\);vista\('triagem:'\+m\);/);
@@ -187,7 +189,7 @@ test('0.82 · Urgências e Metas do CNJ como páginas próprias, subabas do Moni
 
 test('12/12/2026 · Controle de pauta e Controle de decisões são itens próprios do menu; as subabas do Controle de pauta são só as pautas', () => {
   const h = ler('apoio/ex-officio/index.html');
-  assert.match(h, /data-vw="pauta"[^>]*><i class="nx-n">01<\/i>Controle de pauta<\/a><a href="#mono" data-vw="mono"[^>]*><i class="nx-n">02<\/i>Controle de decisões<i class="bdg nx-bdg" id="c-mono"/);
+  assert.match(h, /data-vw="pauta"[^>]*><i class="nx-n">01<\/i>Pautas<\/a><a href="#mono" data-vw="mono"[^>]*><i class="nx-n">02<\/i>Decisões<i class="bdg nx-bdg" id="c-mono"/);
   assert.match(h, /<i class="nx-n">03<\/i>Monitoramento<\/a>/); assert.match(h, /<i class="nx-n">04<\/i>Triagem<\/a>/); assert.match(h, /<i class="nx-n">05<\/i>Caput<\/a>/);
   assert.ok(!/sub-ex-mono|Controle de Pautas<\/b>/.test(h.slice(h.indexOf('function sesTabs'), h.indexOf('function sesUrl'))), 'sem a subaba das decisões nas pautas');
   assert.match(h, /function nxSubAlvo\(v\)\{return \(v==='pauta'\|\|v==='inicio'\)\?'ses-tabs'/);
