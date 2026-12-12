@@ -92,7 +92,7 @@
         var dg = function (s) { return String(s || '').replace(/\D/g, ''); };
         var tarefa = tarefas[0];
         function pagina(t, p) {
-          return fetch(base + 'recuperarProcessosTarefaPendenteComCriterios/' + encodeURIComponent(t) + '/false', { method: 'POST', credentials: 'include', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ numeroProcesso: '', competencia: '', etiquetas: [], page: p, maxResults: 100 }) })
+          return fetch(base + 'recuperarProcessosTarefaPendenteComCriterios/' + encodeURIComponent(t) + '/false', { method: 'POST', credentials: 'include', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ numeroProcesso: '', competencia: '', etiquetas: [], page: p * 100, maxResults: 100 }) })
             .then(function (r) { if (!r.ok) throw new Error('o PJe recusou a lista da tarefa (' + r.status + ')'); return r.json(); });
         }
         function daTarefa(t) {
@@ -152,7 +152,7 @@
         alvo.forEach(function (n) { quer[n] = 1; });
         var dg = function (s) { return String(s || '').replace(/\D/g, ''); };
         function pagina(t, p) {
-          return fetch(base + 'recuperarProcessosTarefaPendenteComCriterios/' + encodeURIComponent(t) + '/false', { method: 'POST', credentials: 'include', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ numeroProcesso: '', competencia: '', etiquetas: [], page: p, maxResults: 100 }) })
+          return fetch(base + 'recuperarProcessosTarefaPendenteComCriterios/' + encodeURIComponent(t) + '/false', { method: 'POST', credentials: 'include', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ numeroProcesso: '', competencia: '', etiquetas: [], page: p * 100, maxResults: 100 }) })
             .then(function (r) { if (!r.ok) throw new Error('o PJe recusou a lista da tarefa ' + t + ' (' + r.status + ')'); return r.json(); });
         }
         function lerTarefa(t) {

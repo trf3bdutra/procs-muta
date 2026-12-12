@@ -4057,7 +4057,10 @@ async function buscarPje() { if (!IMP || IMP.ocupado) return;
     IMP.lidos = [{ nome: 'PJe · tarefas do gabinete (HERO, ' + new Date(r.lidoEm).toLocaleString('pt-BR', { dateStyle: 'short', timeStyle: 'short' }) + ')', tipo: 'pje', papel: 'principal', processos: n, tarefas: r.tarefas || {}, linhas: r.linhas }];
     const resumo = 'Lidos ' + nf(n) + ' processos em ' + Object.keys(r.tarefas || {}).length + ' tarefas' + (antes ? ' (a fonte tem ' + nf(antes) + ')' : '') + '.' + (av.length ? ' Avisos: ' + av.join(' ') : '');
     IMP.ocupado = false;
-    if (r.incompleto || (antes && n < antes * 0.8)) { IMP.bad = true; IMP.log = resumo + ' A carga principal tira da fonte quem não vier; por isso não enviei sozinho. Confira e use Enviar, ou troque o papel para "lista de uma tarefa".'; pintaAcervo(); return; }
+    /* 0.86.5: tarefa que está na fonte e não aparece no painel do usuário (ex.: Processo com prazo em curso, de outra localização) → quem está nela sairia da fonte */
+    const lidas = r.tarefas || {}, fora = {}; (FONTE || []).forEach((x) => { const t = String(x.tarefa_atual || '').trim(); if (t && !(t in lidas)) fora[t] = (fora[t] || 0) + 1; });
+    const foraL = Object.keys(fora).sort((a, b) => fora[b] - fora[a]), foraN = foraL.reduce((s, t) => s + fora[t], 0);
+    if (r.incompleto || (antes && n < antes * 0.8) || foraN >= 10) { IMP.bad = true; IMP.log = resumo + (foraN ? ' Fora do seu painel de tarefas: ' + nf(foraN) + ' processos da fonte em ' + foraL.length + ' tarefa(s) — ' + foraL.slice(0, 6).map((t) => t + ' (' + fora[t] + ')').join('; ') + (foraL.length > 6 ? '…' : '') + '.' : '') + ' A carga principal tira da fonte quem não vier; por isso não enviei sozinho. Confira e use Enviar, ou troque o papel para "lista de uma tarefa" (atualiza só as tarefas lidas, ninguém sai).'; pintaAcervo(); return; }
     IMP.log = resumo + ' Enviando…'; pintaAcervo();
     await enviarFonte();
   } catch (e) { if (IMP) { IMP.bad = true; IMP.ocupado = false; IMP.log = 'Não buscou no PJe: ' + ((e && e.message) || e); pintaAcervo(); } }

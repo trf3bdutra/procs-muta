@@ -14,12 +14,14 @@
         var base = '/pje/seam/resource/rest/pje-legacy/painelUsuario/', avisos = [], incompleto = false;
         var post = function (url, corpo) {
           return fetch(base + url, { method: 'POST', credentials: 'include', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(corpo) })
-            .then(function (r) { if (r.status === 401 || r.status === 403) throw new Error('o PJe pediu login de novo; entre e tente outra vez'); if (!r.ok) throw new Error('o PJe recusou a consulta (' + r.status + ')'); return r.json(); });
+            .then(function (r) { if (r.status === 401 || r.status === 403) throw new Error('o PJe pediu login de novo; entre e tente outra vez'); if (!r.ok) throw new Error('o PJe recusou a consulta (' + r.status + ')'); return r.text(); })
+            .then(function (t) { if (!t) throw new Error('resposta vazia'); return JSON.parse(t); });
         };
         /* 1. as tarefas do painel do usuário (com a quantidade pendente); sem essa lista, as tarefas já conhecidas na fonte */
         var tarefas = function () {
-          return post('tarefas', { numeroProcesso: '', competencia: '', etiquetas: [] }).then(function (L) {
-            var n = (Array.isArray(L) ? L : (L && (L.entities || L.tarefas)) || []).map(function (t) { return { nome: t.nome || t.nomeTarefa || t.name || '', qtd: +(t.quantidadePendente || t.quantidade || t.count || 0) }; }).filter(function (t) { return t.nome; });
+          /* 0.86.5: o PJe só devolve a lista com o corpo completo do filtro (com o corpo curto, resposta vazia) */
+          return post('tarefas', { numeroProcesso: '', classe: null, tags: [], page: 0, maxResults: 100, competencia: '' }).then(function (L) {
+            var n = (Array.isArray(L) ? L : (L && (L.entities || L.tarefas)) || []).map(function (t) { return { nome: String(t.nome || t.nomeTarefa || t.name || '').trim(), qtd: +(t.quantidadePendente || t.quantidade || t.count || 0) }; }).filter(function (t) { return t.nome; });
             if (!n.length) throw new Error('lista de tarefas vazia');
             return n;
           }).catch(function (e) {
@@ -28,10 +30,11 @@
             return dicas.map(function (n) { return { nome: n, qtd: -1 }; });
           });
         };
-        var pagina = function (t, p) { return post('recuperarProcessosTarefaPendenteComCriterios/' + encodeURIComponent(t) + '/false', { numeroProcesso: '', competencia: '', etiquetas: [], page: p, maxResults: 100 }); };
+        /* 0.86.5: 'page' é a posição do primeiro processo (0, 100, 200…), não o número da página (conferido no PJe em 12/12/2026) */
+        var pagina = function (t, ini) { return post('recuperarProcessosTarefaPendenteComCriterios/' + encodeURIComponent(t) + '/false', { numeroProcesso: '', competencia: '', etiquetas: [], page: ini, maxResults: 100 }); };
         var lerTarefa = function (t) {
-          var L = [];
-          return (function passo(p) { return pagina(t, p).then(function (j) { var E = (j && j.entities) || []; L = L.concat(E); return E.length === 100 && L.length < ((j && j.count) || 0) && p < 100 ? passo(p + 1) : { L: L, count: (j && j.count) || L.length }; }); })(0);
+          var L = [], n = 0;
+          return (function passo(ini) { return pagina(t, ini).then(function (j) { var E = (j && j.entities) || []; L = L.concat(E); n++; return E.length === 100 && L.length < ((j && j.count) || 0) && n < 200 ? passo(ini + 100) : { L: L, count: (j && j.count) || L.length }; }); })(0);
         };
         var data = function (v) {
           if (v == null || v === '') return '';
@@ -76,9 +79,13 @@
       return r;
     }).catch(function (e) { return { ok: false, erro: e.message || String(e) }; });
   }
-  chrome.runtime.onMessage.addListener(function (msg, _s, responder) {
+  /* 0.86.5: o andamento sai do script na aba do PJe para o service worker; daqui segue à aba que pediu (a ponte do site) */
+  var quemPediu = null;
+  chrome.runtime.onMessage.addListener(function (msg, rem, responder) {
+    if (msg && msg.tipo === 'hero-acervo-pje-prog') { if (quemPediu != null && !(rem && rem.tab && rem.tab.id === quemPediu)) chrome.tabs.sendMessage(quemPediu, msg).catch(function () {}); return; }
     if (!msg || msg.tipo !== 'hero-acervo-pje') return;
-    lerPje(msg.tarefas).then(responder);
+    quemPediu = rem && rem.tab ? rem.tab.id : null;
+    lerPje(msg.tarefas).then(function (r) { quemPediu = null; responder(r); });
     return true;
   });
   self.HeroAcervoPje = { lerPje: lerPje };
