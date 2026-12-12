@@ -6,7 +6,7 @@
   "arquivo": "acervo/fonte.json",
   "chave": "processo"
  },
- "atualizado_em": "2026-12-12T11:39:27.000Z",
+ "atualizado_em": "2026-12-12T11:39:42.654Z",
  "registros": [
   {
    "processo": "0000011-75.2025.4.03.6000",
@@ -137782,7 +137782,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-12T09:02:16.292Z",
+    "atualizado_em": "2026-12-12T11:39:42.654Z",
     "Autos - Inteiro teor": "Completo",
     "Autos - Peças essenciais sem texto": "",
     "Autos - Extraído em": "2026-11-30",
@@ -137843,7 +137843,7 @@
    "producao": {
     "Destino": "Monocrática",
     "SERVIDOR": "Bruno",
-    "MINUTADO": "2026-12-11",
+    "MINUTADO": "2026-12-12",
     "Refinado": "",
     "CORRETOR": "",
     "CORRIGIDO": "Sim",
@@ -137869,7 +137869,7 @@
     "Voto - Honorários": "Majorados",
     "Mídias Necessárias": "",
     "Voto - Descrição": "",
-    "Mono - Tipo de ato": "Decisão monocrática (art. 932)",
+    "Mono - Tipo de ato": "",
     "Mono - Título": "sdf"
    },
    "pauta": {
