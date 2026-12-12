@@ -228,7 +228,7 @@ function faixa() {
 }
 function abas() {
   var P = pendencias(), L = [['resumo', 'Resumo', 0]];
-  (F().abas || []).forEach(function (a) { if (a.aba === PAUTA) return; var n = a.aba === CE ? (ST.v2 ? ativos().filter(function (g) { return g !== 'monocratica'; }).length : ativos().length + P.filter(function (p) { return p[1] === PAUTA; }).length) : P.filter(function (p) { return p[1] === a.aba || (ST.v2 && a.aba === 'Produção' && p[1] === PAUTA); }).length; L.push([a.aba, a.aba === CE ? ROT_CE : a.aba, n, a.aba === CE]); });
+  (F().abas || []).forEach(function (a) { if (a.aba === PAUTA) return; var n = a.aba === CE ? (ST.v2 ? ativos().filter(function (g) { return g !== 'monocratica'; }).length : ativos().length + P.filter(function (p) { return p[1] === PAUTA; }).length) : P.filter(function (p) { return p[1] === a.aba || (ST.v2 && a.aba === 'Produção' && p[1] === PAUTA); }).length; L.push([a.aba, a.aba === CE ? ROT_CE : a.aba, n, a.aba === CE]); if (a.aba === 'Processo') L.push(['Autos', 'Autos', 0]); });
   if(!L.some(function(a){return a[0]==='Histórico';}))L.push(['Histórico','Histórico',0]);
   return L;
 }
@@ -322,7 +322,7 @@ function fichaView() {
   var corpo, nav = '', pode = !!ST.d && !ST.err;
   if (ST.err) corpo = '<section class="fx-card fx-alert"><h4>' + svg('warn') + 'Não foi possível ler a ficha</h4><p>' + E(ST.err) + '</p></section>';
   else if (!ST.d) corpo = '<section class="fx-card"><p class="fx-lead">Lendo a ficha do processo…</p><p>Modelo (padrao/ficha.json), registro do gabinete (operacional) e dados do acervo (fonte).</p></section>';
-  else corpo = ST.tab === 'resumo' ? abaResumo() : ST.tab === 'Histórico' ? fxHistAba() : abaGrupos(abaDe(ST.tab) || F().abas[0]);
+  else corpo = ST.tab === 'resumo' ? abaResumo() : ST.tab === 'Histórico' ? fxHistAba() : ST.tab === 'Autos' ? fxAutosAba() : abaGrupos(abaDe(ST.tab) || F().abas[0]);
   if (pode) nav = '<nav class="fx-nav" aria-label="Seções da ficha"><div class="fx-seg" role="tablist">' + abas().map(function (a) {
     return '<button type="button" role="tab" data-fx-tab="' + E(a[0]) + '" aria-selected="' + (ST.tab === a[0]) + '">' + E(a[1]) + (a[2] ? '<span class="fx-badge' + (a[3] ? ' is-ce' : '') + '">' + a[2] + '</span>' : '') + '</button>';
   }).join('') + '</div><span class="fx-grow"></span><div class="fx-seg fx-acts2" role="group" aria-label="Ficha completa e edição"><button type="button" data-fx="doc" aria-label="Ficha completa" title="Ficha completa · ler, imprimir ou salvar em PDF">' + svg('print') + '</button>' +
@@ -336,7 +336,7 @@ function fichaView() {
     '</footer></section>';
 }
 function fichaView2() {
-  var corpo = ST.tab === 'resumo' ? abaResumo() : ST.tab === 'Histórico' ? fxHistAba() : abaGrupos(abaDe(ST.tab) || F().abas[0]);
+  var corpo = ST.tab === 'resumo' ? abaResumo() : ST.tab === 'Histórico' ? fxHistAba() : ST.tab === 'Autos' ? fxAutosAba() : abaGrupos(abaDe(ST.tab) || F().abas[0]);
   var nav = '<nav class="fx-nav fx2-nav" aria-label="Seções da ficha"><div class="fx-seg" role="tablist">' + abas().map(function (a) {
     return '<button type="button" role="tab" data-fx-tab="' + E(a[0]) + '" aria-selected="' + (ST.tab === a[0]) + '">' + E(a[1]) + (a[2] ? '<span class="fx-badge' + (a[3] ? ' is-ce' : '') + '">' + a[2] + '</span>' : '') + '</button>';
   }).join('') + '</div><span class="fx-grow"></span>' + (ST.ad.leitura ? '' : '<div class="fx-seg fx-acts2" role="group" aria-label="Edição"><button type="button" data-fx="editar" aria-pressed="' + ST.edit + '" title="Liberar a edição dos campos do gabinete">' + svg('edit') + (ST.edit ? 'Editando' : 'Editar') + '</button></div>') + '</nav>';
@@ -567,7 +567,10 @@ function fxTipoHeader(){
  if(!ST.edit||ST.ad.leitura)return ST.ad.leitura?'<span class="fx2-cl" title="Tipo de julgamento">'+E(j||'A definir')+'</span>':'<button type="button" class="fx-pill fx-mini" data-fx="editar" title="Editar tipo de julgamento">'+E(j||'Tipo de julgamento')+'</button>';
  return '<details class="fx-subgrupo" open><summary class="fx-pill fx-mini" style="cursor:pointer">'+E(j||'Tipo de julgamento')+'</summary><div class="fx-acts" style="padding:6px;flex-wrap:wrap">'+Array.from(new Set(types.concat(jt))).map(function(x){return '<label><input type="checkbox" data-fx-jtipo value="'+E(x)+'"'+(jt.indexOf(x)>=0?' checked':'')+'> '+E(x)+'</label>';}).join('')+'</div></details>';
 }
-function fxProcesso(A){
+/* 12/12/2026 (pedido do gestor): Teor dos autos · Documentos e peças em aba própria, Autos, ao lado de Processo (antes de Triagem e Produção),
+   com todos os campos que ficavam no bloco 03 da aba Processo (atos e peças do 1º e do 2º grau, registros especializados, pareceres, procurações) */
+function fxAutosAba(){ var A=abaDe('Processo')||{grupos:[]}; return fxProcesso(A,'autos'); }
+function fxProcesso(A,modo){
  var gs=A.grupos||[],ident=[],caso=[],docs=[],docg=null;
  gs.forEach(function(g){
   if(g.grupo==='Teor dos autos · Documentos e peças'){docg=g;return;}
@@ -586,7 +589,8 @@ function fxProcesso(A){
  var pr=fxModelo('triagem','Procurações');if(pr)docs.push(fxProcDetalhe('Representação processual · instrumentos',grade([pr]),false));
  var subs={};(docg?docg.campos:[]).forEach(function(c){var k=c.subgrupo||'Outros registros';(subs[k]||(subs[k]=[])).push(c);});
  Object.keys(subs).forEach(function(k){docs.push(fxProcDetalhe(k,grade(subs[k]),false));});
- return card('Identificação e Autuação',ident.join(''),{n:'01'})+card('Caso, Conteúdo e Questões',caso.join(''),{n:'02'})+cardDocumental('03','<h4 style="margin:12px 0 4px">Registros especializados e fontes documentais</h4>'+docs.join(''));
+ if(modo==='autos')return cardDocumental('01','<h4 style="margin:12px 0 4px">Registros especializados e fontes documentais</h4>'+docs.join(''));
+ return card('Identificação e Autuação',ident.join(''),{n:'01'})+card('Caso, Conteúdo e Questões',caso.join(''),{n:'02'})+'<p class="fx-info-p">'+svg('rule')+'<span>Teor dos autos, documentos e peças: <button type="button" class="fx-pill fx-mini" data-fx-tab="Autos">aba Autos ›</button></span></p>';
 }
 var FX_DOC_CATS=['Decisões e atos judiciais','Recursos e respostas','Pareceres e manifestações','Representação processual','Peças postulatórias','Documentos e provas','Certidões e expedientes','Outras peças e ocorrências'];
 function fxDocCat(r){
