@@ -3,7 +3,7 @@
  "versao": 1,
  "nome": "15/12/2026",
  "date": "2026-12-15",
- "atualizadoEm": "2026-12-12T11:51:54.409Z",
+ "atualizadoEm": "2026-12-12T11:52:03.560Z",
  "itens": [
   {
    "cnj": "5007018-67.2024.4.03.6000",
@@ -6009,7 +6009,7 @@
    "resultado": "",
    "dataMinuta": "2026-12-11",
    "dataCorrecao": "2026-12-11",
-   "dataLiberacao": "",
+   "dataLiberacao": "2026-12-12",
    "obs": "",
    "ctl": {
     "resJulg": "Proposta: processo suspenso até o julgamento do Tema 843/STF (decisão ID 344053096, 10/12/2025; movimento de suspensão por RE com repercussão geral); agravo interno da Fazenda (ID 358514131) e contrarrazões pedindo o sobrestamento (ID 359145383); conferir se o tema foi julgado ou se a pauta é só do agravo interno. O agravo interno da União (ID 358514131) impugna a decisão ID 344053096, que suspendeu o processo até o Tema 843/STF (crédito presumido de ICMS na base do PIS/COFINS), e pede o prosseguimento da apelação e da remessa pela Lei 14.789/2023; não consta dos autos o julgamento do Tema 843/STF. ‖ Precedente próximo do Relator: ApelRemNec 5000161-72.2019.4.03.6002 (acórdão do Relator, TRF-3, Turma Regional de MS, 28/04/2026) (aderência parcial: o precedente trata de benefícios fiscais de ICMS na base do IRPJ e da CSLL; o caso trata do PIS/COFINS)",
@@ -6034,8 +6034,8 @@
      ],
      "obsGeral": "Sentença concedeu a segurança (ID 343870809); apelação da União (ID 343870812); contrarrazões (ID 343870814)."
     },
-    "editadoPor": "Bruno",
-    "editadoEm": "2026-12-11T23:54:58.754Z",
+    "editadoPor": "Bruno · painel CMT",
+    "editadoEm": "2026-12-12T11:52:03.560Z",
     "lote": {
      "id": "1512-2s",
      "item": 120,
