@@ -6,7 +6,7 @@
   "arquivo": "acervo/fonte.json",
   "chave": "processo"
  },
- "atualizado_em": "2026-12-12T13:03:45.000Z",
+ "atualizado_em": "2026-12-12T13:05:06.000Z",
  "registros": [
   {
    "processo": "0000011-75.2025.4.03.6000",
@@ -195301,7 +195301,11 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-16T18:02:28.528Z"
+    "atualizado_em": "2026-11-16T18:02:28.528Z",
+    "Autos - Inteiro teor": "Lacunas em peças secundárias",
+    "Autos - Peças essenciais sem texto": "",
+    "Autos - Extraído em": "2026-12-12",
+    "Autos - Total": "41"
    },
    "triagem": {
     "Urgência": "",
@@ -387305,7 +387309,11 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-16T18:02:28.528Z"
+    "atualizado_em": "2026-11-16T18:02:28.528Z",
+    "Autos - Inteiro teor": "Peça essencial sem texto",
+    "Autos - Peças essenciais sem texto": "393133884 (Procuração/substabelecimento com reserva de poderes)",
+    "Autos - Extraído em": "2026-12-12",
+    "Autos - Total": "20"
    },
    "triagem": {
     "Urgência": "",
@@ -387939,7 +387947,11 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-16T18:02:28.528Z"
+    "atualizado_em": "2026-11-16T18:02:28.528Z",
+    "Autos - Inteiro teor": "Completo",
+    "Autos - Peças essenciais sem texto": "",
+    "Autos - Extraído em": "2026-12-12",
+    "Autos - Total": "2"
    },
    "triagem": {
     "Urgência": "",
@@ -422981,7 +422993,11 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-12T13:03:45.000Z"
+    "atualizado_em": "2026-12-12T13:03:45.000Z",
+    "Autos - Inteiro teor": "Peça essencial sem texto",
+    "Autos - Peças essenciais sem texto": "393816013 (Petição Inicial)",
+    "Autos - Extraído em": "2026-12-12",
+    "Autos - Total": "121"
    },
    "triagem": {
     "Urgência": "",
