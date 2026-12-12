@@ -3,7 +3,7 @@
  "versao": 1,
  "nome": "15/12/2026",
  "date": "2026-12-15",
- "atualizadoEm": "2026-12-12T05:34:26.547Z",
+ "atualizadoEm": "2026-12-12T05:34:32.625Z",
  "itens": [
   {
    "cnj": "5007018-67.2024.4.03.6000",
@@ -9296,11 +9296,11 @@
    "resultado": "",
    "dataMinuta": "2026-12-07",
    "dataCorrecao": "",
-   "dataLiberacao": "",
+   "dataLiberacao": "2026-12-12",
    "obs": "ED",
    "ctl": {
-    "editadoPor": "Bruno",
-    "editadoEm": "2026-12-11T23:13:24.320Z",
+    "editadoPor": "Bruno · painel CMT",
+    "editadoEm": "2026-12-12T05:34:32.625Z",
     "historicoDesignacoes": [
      {
       "em": "2026-11-23T21:04:53.916Z",
