@@ -6,7 +6,7 @@
   "arquivo": "acervo/fonte.json",
   "chave": "processo"
  },
- "atualizado_em": "2026-12-12T04:38:41.468Z",
+ "atualizado_em": "2026-12-12T04:45:08.759148+00:00",
  "registros": [
   {
    "processo": "0000011-75.2025.4.03.6000",
@@ -234038,7 +234038,12 @@
     "Lote - Observação": "Sem autos e sem minuta no lote.",
     "Lote - Ajustes da correção": [],
     "Lote - Pendências": "Processo ainda sem minuta na pauta; anexar o inteiro teor quando minutado.",
-    "Lote - Minuta": "sem minuta no lote"
+    "Lote - Minuta": "sem minuta no lote",
+    "Acórdão - Assinado": "Sim",
+    "Acórdão - Data da publicação": "2026-12-03",
+    "Acórdão - Publicado": "Sim",
+    "DJEN - Registro": "Acórdão assinado em 30/11/2026, disponibilizado no DJEN em 02/12/2026 · Acórdão - Assinado, Acórdão - Data da publicação, Acórdão - Publicado · 2026-12-12",
+    "atualizado_em": "2026-12-12T04:45:08.759148+00:00"
    },
    "pauta": {
     "Status de Julgamento": "",
@@ -361087,7 +361092,12 @@
     "Lote - Observação": "Sem autos e sem minuta no lote.",
     "Lote - Ajustes da correção": [],
     "Lote - Pendências": "Processo ainda sem minuta na pauta; anexar o inteiro teor quando minutado.",
-    "Lote - Minuta": "sem minuta no lote"
+    "Lote - Minuta": "sem minuta no lote",
+    "Acórdão - Assinado": "Sim",
+    "Acórdão - Data da publicação": "2026-12-03",
+    "Acórdão - Publicado": "Sim",
+    "DJEN - Registro": "Acórdão assinado em 30/11/2026, disponibilizado no DJEN em 02/12/2026 · Acórdão - Assinado, Acórdão - Data da publicação, Acórdão - Publicado · 2026-12-12",
+    "atualizado_em": "2026-12-12T04:45:08.759148+00:00"
    },
    "pauta": {
     "Status de Julgamento": "",
@@ -397666,10 +397676,10 @@
     "Rev - Mérito": "",
     "Rev - Honorários": "",
     "Rev - Nota de atenção": "",
-    "Assinado": "",
-    "Data da Assinatura": "",
+    "Assinado": "Sim",
+    "Data da Assinatura": "2026-11-30",
     "Decisão - ID": "",
-    "Publicado": "",
+    "Publicado": "Sim",
     "Relatório Padronizado": "",
     "Adequação Ementa": "",
     "Formatação Subementa": "",
@@ -397688,7 +397698,10 @@
     "Lote - Ajustes da correção": [],
     "Lote - Pendências": "Conferir a data de intimação da decisão agravada na origem\nConferir o recolhimento depois da interposição (artigo 1.007, § 4º, do CPC)",
     "Lote - Minuta": "sem minuta no lote",
-    "Destino - Situação": "Pendente"
+    "Destino - Situação": "Pendente",
+    "Mono - Data da publicação": "2026-12-03",
+    "DJEN - Registro": "Decisão Monocrática Terminativa com Resolução de Mérito assinado em 30/11/2026, disponibilizado no DJEN em 02/12/2026 · Data da Assinatura, Assinado, Mono - Data da publicação, Publicado · 2026-12-12",
+    "atualizado_em": "2026-12-12T04:45:08.759148+00:00"
    },
    "pauta": {
     "Status de Julgamento": "",
