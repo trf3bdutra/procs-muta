@@ -6,7 +6,7 @@
   "arquivo": "acervo/fonte.json",
   "chave": "processo"
  },
- "atualizado_em": "2026-12-12T12:04:33.735Z",
+ "atualizado_em": "2026-12-12T12:04:46.966Z",
  "registros": [
   {
    "processo": "0000011-75.2025.4.03.6000",
@@ -169088,7 +169088,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-12T12:04:33.735Z",
+    "atualizado_em": "2026-12-12T12:04:46.966Z",
     "Sentença - Data": "16/04/2025",
     "Autos - Inteiro teor": "Peça essencial sem texto",
     "Autos - Peças essenciais sem texto": "379900216 (Procuração/Habilitação)",
@@ -169099,8 +169099,304 @@
     "Origem - Valor da causa": "R$ 2.000,00",
     "Outras peças": [
      {
-      "tipo": "Petição intercorrente — P petição (outras) 3190414849",
-      "ids": "379900277"
+      "tipo": "Intimação de Pauta",
+      "ids": "413777370",
+      "data": "2026-11-19"
+     },
+     {
+      "tipo": "Intimação de Pauta",
+      "ids": "413777359",
+      "data": "2026-11-19"
+     },
+     {
+      "tipo": "Intimação de Pauta",
+      "ids": "413777347",
+      "data": "2026-11-19"
+     },
+     {
+      "tipo": "Intimação de Pauta",
+      "ids": "413710438",
+      "data": "2026-11-19"
+     },
+     {
+      "tipo": "Intimação de Pauta",
+      "ids": "413710427",
+      "data": "2026-11-19"
+     },
+     {
+      "tipo": "Intimação de Pauta",
+      "ids": "413710411",
+      "data": "2026-11-19"
+     },
+     {
+      "tipo": "Informação",
+      "ids": "379900279",
+      "data": "2026-06-12"
+     },
+     {
+      "tipo": "Contrarrazões",
+      "ids": "379900278",
+      "data": "2026-06-10"
+     },
+     {
+      "tipo": "Petição intercorrente (P PETIÇÃO (OUTRAS) 3190414849 EM 27/04/2026 21:09:13)",
+      "ids": "379900277",
+      "data": "2026-04-27"
+     },
+     {
+      "tipo": "Sentença",
+      "ids": "379900276",
+      "data": "2026-04-26"
+     },
+     {
+      "tipo": "Ato ordinatório",
+      "ids": "379900275",
+      "data": "2025-06-23"
+     },
+     {
+      "tipo": "Apelação",
+      "ids": "379900274",
+      "data": "2025-06-19"
+     },
+     {
+      "tipo": "Embargos de Declaração",
+      "ids": "379900273",
+      "data": "2025-05-08"
+     },
+     {
+      "tipo": "Petição intercorrente",
+      "ids": "379900271",
+      "data": "2024-08-16"
+     },
+     {
+      "tipo": "Outras peças (Petição Autor)",
+      "ids": "379900270",
+      "data": "2024-08-14"
+     },
+     {
+      "tipo": "Outros Documentos",
+      "ids": "379900269",
+      "data": "2024-08-14"
+     },
+     {
+      "tipo": "Outras peças",
+      "ids": "379900268",
+      "data": "2024-08-14"
+     },
+     {
+      "tipo": "Ato ordinatório",
+      "ids": "379900267",
+      "data": "2024-06-25"
+     },
+     {
+      "tipo": "Alegações Finais",
+      "ids": "379900266",
+      "data": "2024-04-09"
+     },
+     {
+      "tipo": "Certidão",
+      "ids": "379900263",
+      "data": "2024-03-19"
+     },
+     {
+      "tipo": "Outros Documentos (01 INFORMANTE JOSE ALAIDE DOS SANTOS LOPES)",
+      "ids": "379900264",
+      "data": "2024-03-19"
+     },
+     {
+      "tipo": "Outros Documentos (02 INFORMANTE JOSE ALAIDE DOS SANTOS LOPES)",
+      "ids": "379900265",
+      "data": "2024-03-19"
+     },
+     {
+      "tipo": "TERMO DE AUDIÊNCIA",
+      "ids": "379900262",
+      "data": "2024-03-19"
+     },
+     {
+      "tipo": "Outras peças",
+      "ids": "379900260",
+      "data": "2024-03-19"
+     },
+     {
+      "tipo": "Outros Documentos (Laudo atualizado)",
+      "ids": "379900261",
+      "data": "2024-03-19"
+     },
+     {
+      "tipo": "Petição intercorrente",
+      "ids": "379900258",
+      "data": "2024-02-21"
+     },
+     {
+      "tipo": "Substabelecimento",
+      "ids": "379900259",
+      "data": "2024-02-21"
+     },
+     {
+      "tipo": "Informação",
+      "ids": "379900257",
+      "data": "2024-01-31"
+     },
+     {
+      "tipo": "Decisão",
+      "ids": "379900256",
+      "data": "2024-01-30"
+     },
+     {
+      "tipo": "Petição intercorrente",
+      "ids": "379900255",
+      "data": "2023-10-24"
+     },
+     {
+      "tipo": "Petição intercorrente",
+      "ids": "379900252",
+      "data": "2023-10-24"
+     },
+     {
+      "tipo": "Petição intercorrente",
+      "ids": "379900253",
+      "data": "2023-10-24"
+     },
+     {
+      "tipo": "Petição intercorrente",
+      "ids": "379900254",
+      "data": "2023-10-24"
+     },
+     {
+      "tipo": "Ato ordinatório",
+      "ids": "379900251",
+      "data": "2023-10-19"
+     },
+     {
+      "tipo": "Petição intercorrente",
+      "ids": "379900250",
+      "data": "2022-09-12"
+     },
+     {
+      "tipo": "Decisão",
+      "ids": "379900249",
+      "data": "2022-08-15"
+     },
+     {
+      "tipo": "Contrarrazões",
+      "ids": "379900248",
+      "data": "2022-08-15"
+     },
+     {
+      "tipo": "Ato ordinatório",
+      "ids": "379900247",
+      "data": "2022-08-15"
+     },
+     {
+      "tipo": "Embargos de Declaração",
+      "ids": "379900245",
+      "data": "2022-08-15"
+     },
+     {
+      "tipo": "Embargos de Declaração",
+      "ids": "379900246",
+      "data": "2022-08-15"
+     },
+     {
+      "tipo": "Ato ordinatório",
+      "ids": "379900244",
+      "data": "2022-08-08"
+     },
+     {
+      "tipo": "Decisão",
+      "ids": "379900243",
+      "data": "2022-08-08"
+     },
+     {
+      "tipo": "Despacho de Inspeção",
+      "ids": "379900242",
+      "data": "2022-05-19"
+     },
+     {
+      "tipo": "Petição intercorrente",
+      "ids": "379900241",
+      "data": "2021-06-27"
+     },
+     {
+      "tipo": "Ato ordinatório",
+      "ids": "379900240",
+      "data": "2021-06-24"
+     },
+     {
+      "tipo": "Impugnação",
+      "ids": "379900238",
+      "data": "2021-06-24"
+     },
+     {
+      "tipo": "Impugnação (IMPUGNAÇÃO À CONTESTAÇÃO)",
+      "ids": "379900239",
+      "data": "2021-06-24"
+     },
+     {
+      "tipo": "Ato ordinatório",
+      "ids": "379900237",
+      "data": "2021-05-27"
+     },
+     {
+      "tipo": "Contestação (União Federal)",
+      "ids": "379900232",
+      "data": "2021-05-21"
+     },
+     {
+      "tipo": "Contestação (Contestação (União Federal))",
+      "ids": "379900233",
+      "data": "2021-05-21"
+     },
+     {
+      "tipo": "Documento Comprobatório (Ficha de Entrevista)",
+      "ids": "379900234",
+      "data": "2021-05-21"
+     },
+     {
+      "tipo": "Documento Comprobatório (Inspeção de Saúde Preliminar)",
+      "ids": "379900235",
+      "data": "2021-05-21"
+     },
+     {
+      "tipo": "Documento Comprobatório (Inspeção Saúde Ficha Odontológica)",
+      "ids": "379900236",
+      "data": "2021-05-21"
+     },
+     {
+      "tipo": "Certidão de devolução de mandado",
+      "ids": "379900230",
+      "data": "2021-04-06"
+     },
+     {
+      "tipo": "Certidão de devolução de mandado (AGU URGENTE)",
+      "ids": "379900231",
+      "data": "2021-04-06"
+     },
+     {
+      "tipo": "Mandado",
+      "ids": "379900229",
+      "data": "2021-03-29"
+     },
+     {
+      "tipo": "Decisão",
+      "ids": "379900228",
+      "data": "2021-03-29"
+     },
+     {
+      "tipo": "Certidão",
+      "ids": "379900227",
+      "data": "2021-02-09"
+     },
+     {
+      "tipo": "Certidão",
+      "ids": "379900226",
+      "data": "2021-02-03"
+     },
+     {
+      "tipo": "Emenda à Inicial",
+      "ids": "379900222",
+      "data": "2021-02-02"
      }
     ],
     "Recursos": [
