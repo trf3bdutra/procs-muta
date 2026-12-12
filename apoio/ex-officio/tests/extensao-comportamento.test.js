@@ -481,7 +481,10 @@ test('Gabinete com calendário, marcos e equipe; Notificações por recorte como
     assert.match(await pg.$eval('#del-app .hn2.so', e => e.textContent), /Sessão de[\s\S]*1 pedido[\s\S]*1 por vídeo/);
     assert.equal(await pg.$('#del-app .hn-delib, #del-app .mo-cheg'), null, 'sem Para deliberar nem Recém-chegados nas Notificações');
     /* 0.84.1: Diligências como o quadro do Ex Officio; clicar no cartão abre "Editar diligência" com os campos do Ex Officio */
-    await pg.evaluate(() => MutaAbas.ir('dil'));
+    /* 0.88.1: o botão Diligências do cabeçalho abre o balão (as suas, com "Ver o painel completo"); o painel completo abre por MutaAbas.diligencias */
+    await pg.click('#tab-dil');
+    await pg.waitForSelector('#tu-dil-pop:not([hidden]) [data-dlp-tudo]', { timeout: 15000 });
+    await pg.click('#tu-dil-pop [data-dlp-tudo]');
     await pg.waitForSelector('#dil-app .dq-tk.Alta[data-dq="t1"]', { timeout: 15000 });
     assert.match(await pg.$eval('#dil-app .dq-s', e => e.textContent), /em aberto[\s\S]*suas[\s\S]*prioritárias[\s\S]*sem responsável/i);
     await pg.click('#dil-app [data-dq="t1"] > b');

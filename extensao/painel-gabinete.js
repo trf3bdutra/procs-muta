@@ -186,9 +186,8 @@
     if (!q.on) { app.innerHTML = '<p class="gbn-vz">Entre na sua conta para ver o Gabinete.</p>'; return; }
     if (!pode(q)) { app.innerHTML = (devReal() ? '<div class="gbn-topo">' + rotuloP() + '</div>' : '') + (mon() ? '' : '<p class="gbn-vz">Neste perfil, o Gabinete mostra só as subabas liberadas (Chegadas e Pautas para quem vê o Monitoramento).</p>'); return; }
     var x = X(), j = x.dados;
-    var topo = '<div class="gbn-topo">' + rotuloP() + '<span class="gbn-sp"></span>' +
-      '<button type="button" class="gbn-ac" data-gbn="ler" title="Atualizar" aria-label="Atualizar"' + (x.lendo ? ' disabled aria-busy="true"' : '') + '>' + svg('<path d="M20 7v5h-5M4 17v-5h5"/><path d="M5.5 9a7 7 0 0 1 11.7-3L20 9M4 15l2.8 3A7 7 0 0 0 18.5 15"/>') + '</button>' +
-      '<a class="gbn-ac" href="' + esc(site()) + '/cmt/" target="_blank" rel="noopener" title="Abrir o Painel do Desembargador no site" aria-label="Abrir o Painel do Desembargador no site">' + svg('<path d="M14 4h6v6"/><path d="M20 4 10 14"/><path d="M19 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1h5"/>') + '</a></div>';
+    /* 0.88.1 (pedido do gestor): sem os botões Atualizar e Abrir no site; o atualizar do cabeçalho vale para todas as telas */
+    var topo = '<div class="gbn-topo">' + rotuloP() + '</div>';
     if (x.erro && !j) { app.innerHTML = topo + '<p class="gbn-vz err">' + esc(x.erro) + '</p>'; return; }
     if (!j) { app.innerHTML = topo + '<p class="gbn-vz">Lendo o painel…</p>'; return; }
     /* 0.86.6: quem vê o Gabinete e as Decisões — regra fixa (Desembargador e gestor) */

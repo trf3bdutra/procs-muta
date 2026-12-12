@@ -504,27 +504,28 @@ function faixaUsuario(s) {
   var dilBtn=$('tab-dil');if(dilBtn&&t.contains(dilBtn))t0.appendChild(dilBtn); /* 0.87: as Diligências também moram no cabeçalho */
   t.innerHTML = '<div class="hero-cmt-brand" aria-label="HERO18810 · TRF3 Gabinete CMT"><svg class="hero-cmt-star" aria-hidden="true" fill="currentColor" viewBox="0 0 64 72"><path d="M31 0v18c0 7-5 12-12 12H0l8-8h9c6 0 10-4 10-10V4zM33 72V54c0-7 5-12 12-12h19l-8 8h-9c-6 0-10 4-10 10v8zM0 34h18c7 0 12 5 12 12v18l-8-8v-9c0-6-4-10-10-10H4zM64 38H46c-7 0-12-5-12-12V8l8 8v9c0 6 4 10 10 10h8z"/></svg><div class="hero-cmt-identity"><span>TRF3 · GABINETE CMT</span><strong>HERO <em>18810</em></strong></div></div><button type="button" id="tu-sino" class="tu-n tu-profile-trigger tu-profile-notif" aria-haspopup="dialog" aria-controls="tu-pop" aria-expanded="false" aria-label="'+(on?'Perfil e ajustes de '+esc(s.usuario):'Entrar')+'">'+(on?'<i class="tu-av">'+esc(iniciais2(s.usuario))+'</i><span class="tu-profile-name">'+esc(primeiroNome(s.usuario))+'</span>':'<span class="tu-profile-name">Entrar</span>')+'<b class="tu-profile-count"></b></button><span class="tu-pje" id="tu-pje-slot"></span>' +
     /* 0.84.3 · como no Ex Officio: atualizar tudo e tema, em ícones, antes do usuário */
+    /* 0.88.1 (pedido do gestor): gravar à mão no app (acervo) o que estiver pendente, além da gravação automática */
+    (on ? q('data-tu-salvar', 'Gravar agora no app (acervo) o que estiver pendente', '<path d="M5 4h11l3 3v13H5z"/><path d="M8 4v5h7V4M8 20v-6h8v6"/>') : '') +
     (on ? q('data-tu-atu', 'Atualizar tudo (prontuário, notificações e diligências)', '<path d="M20 11a8 8 0 1 0-2.3 5.7"/><path d="M20 4v7h-7"/>') : '') +
     q('data-tema-tu', 'Tema claro ou escuro', '<path d="M12 3a9 9 0 1 0 9 9 7 7 0 0 1-9-9z"/>');
   var utils=document.createElement('div');utils.className='hero-header-utilities';
-  var tema=t.querySelector('[data-tema-tu]'),atu=t.querySelector('[data-tu-atu]'),perfil=$('tu-sino');
+  var tema=t.querySelector('[data-tema-tu]'),atu=t.querySelector('[data-tu-atu]'),salv=t.querySelector('[data-tu-salvar]'),perfil=$('tu-sino');
   if(on&&s.perfil==='desembargador'){var cmt=document.createElement('a');cmt.className='hero-cmt-shortcut';cmt.href='https://www.gabinete-cmt.com/cmt/';cmt.target='_blank';cmt.rel='noopener noreferrer';cmt.title='Abrir painel do desembargador';cmt.setAttribute('aria-label',cmt.title);cmt.textContent='CMT';utils.appendChild(cmt);}
-  if(dilBtn&&on){dilBtn.classList.add('tu-dil');utils.appendChild(dilBtn);}if(comBtn&&on)utils.appendChild(comBtn);if(atu)utils.appendChild(atu);if(tema)utils.appendChild(tema);if(ajustes)utils.appendChild(ajustes);if(perfil)utils.appendChild(perfil);
+  if(dilBtn&&on){dilBtn.classList.add('tu-dil');utils.appendChild(dilBtn);}if(comBtn&&on)utils.appendChild(comBtn);if(salv)utils.appendChild(salv);if(atu)utils.appendChild(atu);if(tema)utils.appendChild(tema);if(ajustes)utils.appendChild(ajustes);if(perfil)utils.appendChild(perfil);
   /* 0.86.9: Ex Officio e Sair em ícones no cabeçalho — 12/12/2026 (pedido do gestor): voltaram para o balão do perfil (alertas.js › pCabecalho) */
   if(false&&on){var site0=(window.Muta&&window.Muta.SITE)||'https://www.gabinete-cmt.com',ex=document.createElement('a');ex.className='tu-b tu-exo';ex.href=site0+'/';ex.target='_blank';ex.rel='noopener noreferrer';ex.title='Abrir o Ex Officio numa aba nova';ex.setAttribute('aria-label',ex.title);ex.innerHTML=SV('<path d="M14 4h6v6M20 4 10 14M19 14v5H5V5h5"/>',14);utils.appendChild(ex);
     var sr=document.createElement('button');sr.type='button';sr.className='tu-b tu-sair';sr.setAttribute('data-sair','');sr.title='Sair da conta (grava o que estiver pendente)';sr.setAttribute('aria-label','Sair da conta');sr.innerHTML=SV('<path d="M15 4h4v16h-4M10 17l-5-5 5-5M5 12h11"/>',14);utils.appendChild(sr);}
   t.appendChild(utils);
-  var sl = $('tu-pje-slot'); if (sl && pb) { if (!PJE_CASA) { PJE_CASA = document.createComment('pje-bar'); pb.parentNode.insertBefore(PJE_CASA, pb); } sl.appendChild(pb); }
+  /* 0.88.1 (pedido do gestor): a bolinha do PJe fica no quadro do perfil; o estado do PJe e as opções (Seguir, Abrir a parte certa)
+     estão no balão do perfil (alertas.js › pCabecalho e Ajustes). A barra do PJe (pje.js a atualiza) fica guardada, fora da vista. */
+  var sl = $('tu-pje-slot'); if (sl && pb) { if (!PJE_CASA) { PJE_CASA = document.createComment('pje-bar'); pb.parentNode.insertBefore(PJE_CASA, pb); } var gu=$('hero-pje-guarda');if(!gu){gu=document.createElement('div');gu.id='hero-pje-guarda';gu.hidden=true;document.body.appendChild(gu);}gu.appendChild(pb); }
   var brand=t.querySelector('.hero-cmt-brand');
-  if(brand&&sl&&pb){
-    var d=document.createElement('details');d.className='hero-pje-details';d.open=pjeOpen;
-    var sm=document.createElement('summary');sm.className='hero-pje-indicator';sm.title=$('pje-status').textContent;sm.setAttribute('aria-label',sm.title+' · opções do PJe');
-    var dot=document.createElement('span');dot.className='hero-pje-dot';dot.setAttribute('aria-hidden','true');sm.appendChild(dot);
-    d.append(sm,sl);brand.appendChild(d);
-  }
+  if(perfil&&pb){var dot=document.createElement('span');dot.className='hero-pje-dot tu-pje-dot';dot.setAttribute('aria-hidden','true');perfil.appendChild(dot);pjeDotSinc();}
   if(brand&&saveStatus)brand.appendChild(saveStatus);
   if(window.MutaAlertas&&window.MutaAlertas.sincronizarPerfil)window.MutaAlertas.sincronizarPerfil();
 }
+function pjeDotSinc(){var pb=$('pje-bar'),d=document.querySelector('#topo-u .tu-pje-dot'),st=$('pje-status');if(!pb||!d)return;d.dataset.estado=pb.dataset.estado||'';var p=$('tu-sino');if(p&&st)p.title='Perfil e ajustes · PJe: '+st.textContent;}
+(function(){var pb=$('pje-bar');if(pb&&window.MutationObserver)new MutationObserver(pjeDotSinc).observe(pb,{attributes:true,attributeFilter:['data-estado'],subtree:true,childList:true,characterData:true});})();
 /* 12/12/2026 (pedido do gestor): o balão da bolinha do PJe, ao lado do título, fecha ao clicar fora dele (e com Esc) */
 document.addEventListener('click',function(e){var d=document.querySelector('#topo-u .hero-pje-details[open]');if(d&&!d.contains(e.target))d.open=false;},true);
 document.addEventListener('keydown',function(e){if(e.key!=='Escape')return;var d=document.querySelector('#topo-u .hero-pje-details[open]');if(d){d.open=false;var sm=d.querySelector('summary');if(sm)sm.focus();}});
@@ -537,7 +538,13 @@ document.addEventListener('keydown',function(e){if(e.key!=='Escape')return;var d
   /* 0.84.3 · atualizar tudo, como o ↻ do Ex Officio: grava o pendente e relê o prontuário aberto, as notificações, as diligências e os alertas */
   else if (b.hasAttribute('data-tu-atu')) { b.classList.add('girando'); setTimeout(function () { b.classList.remove('girando'); }, 900);
     (G.cnj ? gravarJa().catch(function () {}).then(function () { return carregar(true); }) : Promise.resolve()).catch(function () {});
-    if (window.MutaGestao && MutaGestao.atualizar) MutaGestao.atualizar(); if (window.MutaAlertas && MutaAlertas.lerFontesNot) MutaAlertas.lerFontesNot(); } }); })();
+    if (window.MutaGestao && MutaGestao.atualizar) MutaGestao.atualizar(); if (window.MutaAlertas && MutaAlertas.lerFontesNot) MutaAlertas.lerFontesNot();
+    /* 0.88.1: o atualizar do cabeçalho vale para todas as telas (Gabinete, Monitoramento) */
+    if (window.MutaMonitor && MutaMonitor.abrir) MutaMonitor.abrir(); var pgb = $('panel-gab'); if (pgb && !pgb.hidden && window.MutaGestao && MutaGestao.abrir) MutaGestao.abrir('gab'); }
+  else if (b.hasAttribute('data-tu-salvar')) { b.classList.add('gravando'); b.disabled = true;
+    gravarJa().then(function () { b.classList.remove('gravando'); b.classList.add('gravado'); b.title = 'Gravado no app às ' + new Date().toLocaleTimeString('pt-BR', { hour: '2-digit', minute: '2-digit' }); setTimeout(function () { b.classList.remove('gravado'); }, 2000); },
+      function (e) { b.classList.remove('gravando'); b.classList.add('erro'); b.title = 'Não gravou: ' + ((e && e.message) || e) + ' · tente de novo'; setTimeout(function () { b.classList.remove('erro'); }, 4000); })
+      .then(function () { b.disabled = false; }); } }); })();
 /* assunto detalhado logo abaixo do assunto: o do Caput (lote) e, na falta, o da ficha, incluído aqui pelo ícone */
 function adAcao(a) {
   if (a === 'ed') { G.adEd = true; render(); var t = $('pm-ad-tx'); if (t) { t.focus(); t.setSelectionRange(t.value.length, t.value.length); } return; }

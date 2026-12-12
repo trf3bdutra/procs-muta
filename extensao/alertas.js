@@ -451,6 +451,9 @@
       /* 12/12/2026 (pedido do gestor): Ex Officio e Sair na linha do cabeçalho do balão do perfil (saíram da barra do HERO) */
       (on?'<a class="hb-b hb-ic" href="'+esc(site)+'/" target="_blank" rel="noopener noreferrer" title="Abrir o Ex Officio numa aba nova" aria-label="Abrir o Ex Officio">'+SVG('<path d="M14 4h6v6M20 4 10 14M19 14v5H5V5h5"/>',12)+'<span>Ex Officio</span></a><button type="button" class="hb-b hb-ic" data-ap-sair title="Grava o que estiver pendente e sai da conta" aria-label="Sair">'+SVG('<path d="M15 4h4v16h-4M10 17l-5-5 5-5M5 12h11"/>',12)+'<span>Sair</span></button>':'')+
       '<button type="button" class="hb-x" data-ap-x title="Fechar (Esc)" aria-label="Fechar">×</button></header>';
+    /* 0.88.1 (pedido do gestor): o estado do PJe (antes no balão da bolinha ao lado do título) fica aqui; as opções, nos Ajustes */
+    var pb = document.getElementById('pje-bar'), pst = document.getElementById('pje-status');
+    if (pb && pst) h += '<p class="hb-pje" data-estado="' + esc(pb.dataset.estado || '') + '"><i class="hb-pje-dot" aria-hidden="true"></i><span>' + esc(pst.textContent) + '</span></p>';
     return h;
   }
   function pAjustes() {

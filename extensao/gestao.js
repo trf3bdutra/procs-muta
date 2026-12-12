@@ -712,9 +712,10 @@
 
   /* ---------- contadores nas abas ---------- */
   function badges() {
-    if(popAberto())popPintar();
+    if(popAberto())popPintar();if(dilAberto())dilPintar();
     var b1 = $('dil-badge'), b2 = $('del-badge'), b3=$('urg-badge');
-    if (b1) { var n1 = D.lista ? abertasComigo().length : 0; b1.hidden = !n1; b1.textContent = n1 ? String(n1) : ''; b1.title = n1 ? n1 + ' diligência(s) com você' : ''; }
+    /* 0.88.1: o número das diligências atribuídas ou atualizadas para você desde a última vez que abriu o balão */
+    if (b1) { var n1 = D.lista ? dilNovas().length : 0, nt = D.lista ? abertasComigo().length : 0; b1.hidden = !n1; b1.textContent = n1 ? String(n1) : ''; b1.title = n1 ? n1 + (n1 === 1 ? ' diligência atribuída ou atualizada' : ' diligências atribuídas ou atualizadas') + ' · ' + nt + ' com você' : ''; var tbd = $('tab-dil'); if (tbd) tbd.title = nt ? 'Diligências · ' + nt + ' com você' + (n1 ? ', ' + n1 + ' nova(s) ou atualizada(s)' : '') : 'Diligências'; }
     if (b2) { var L=listas(),lidas=leituraNot(),n2=naoVistas(); b2.hidden=!n2;b2.textContent=n2?String(n2):'';b2.title=n2+(n2===1?' notificação nova':' notificações novas'); }
     if(b3){var u=X.dados?listas():{as:[],urg:[]},n3=u.as.length+u.urg.length;b3.hidden=!n3;b3.textContent=n3?String(n3):'';b3.title=n3+' urgências em aberto';}
   }
@@ -850,10 +851,47 @@
     return true;
   }
   document.addEventListener('hero:delib',function(){if(popAberto())popPintar();});
+  /* 0.88.1 (pedido do gestor) · Diligências no cabeçalho, por extenso, com o número das atribuídas ou atualizadas para você desde a
+     última vez que abriu; o clique abre um balão (como o das Notificações, maior) com as suas diligências e "Ver o painel completo". */
+  var DPOP=null;
+  function dilVistoK(){return 'hero-dil-visto:'+norm(quem().usuario);}
+  function dilVisto(){try{return localStorage.getItem(dilVistoK())||'';}catch(e){return '';}}
+  function dilNovas(){var v=dilVisto();return abertasComigo().filter(function(t){var m=String(t.atualizadoEm||t.criadoEm||'');return !v||m>v;});}
+  function dilAberto(){return !!(DPOP&&!DPOP.hidden);}
+  function dilPos(){var b=$('tab-dil');if(!dilAberto()||!b)return;var r=b.getBoundingClientRect(),vw=document.documentElement.clientWidth,vh=document.documentElement.clientHeight,gap=6;
+    var w=Math.min(440,Math.max(0,vw-gap*2)),left=Math.max(gap,Math.min(r.right-w,vw-w-gap)),top=Math.max(gap,r.bottom+gap);
+    var nav=parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--hero-review-nav-height'))||62;DPOP.style.width=w+'px';DPOP.style.left=left+'px';DPOP.style.top=top+'px';DPOP.style.maxHeight=Math.max(160,vh-top-gap-nav)+'px';}
+  function dilLinha(t,nova){var venc=t.dueDate&&t.dueDate<hoje();
+    return '<button type="button" class="tc-l dl-l '+esc(t.urgency||'Média')+(nova?' dl-nova':'')+'" data-dlp="'+esc(t.id)+'"><span class="tc-i" aria-hidden="true">'+tcIco('dil')+'</span><span class="tc-x"><b>'+esc(t.title||'Diligência')+'</b><small>'+
+      esc([t.numero||'',t.creator?'de '+t.creator:'',t.dueDate?'prazo '+data(t.dueDate)+(venc?' · vencida':''):'',(ETAPAS.filter(function(e){return e[0]===(t.stage||'todo');})[0]||['',''])[1]].filter(Boolean).join(' · '))+'</small></span>'+(nova?'<span class="tc-n" title="Atribuída ou atualizada desde a última vez">nova</span>':'')+'<span class="tc-s" aria-hidden="true">›</span></button>';}
+  function dilPintar(){if(!DPOP)return;var q=quem();
+    if(!q.on){DPOP.innerHTML='<p class="tc-vz">Entre na sua conta para ver as diligências.</p>';return;}
+    var L=D.lista?abertasComigo().slice().sort(ordem):null,nv={};dilNovas().forEach(function(t){nv[t.id]=1;});
+    var N=L?L.filter(function(t){return nv[t.id];}):[],R=L?L.filter(function(t){return !nv[t.id];}):[];
+    var h=!L?'<p class="tc-vz">'+(D.erro?esc(D.erro):'Lendo…')+'</p>':!L.length?'<p class="tc-vz">Nenhuma diligência com você.</p>':
+      (N.length?'<p class="tc-h">Atribuídas ou atualizadas <span class="tc-n">'+N.length+'</span></p>'+N.map(function(t){return dilLinha(t,true);}).join(''):'')+
+      (R.length?'<p class="tc-h">Com você <span class="tc-n">'+R.length+'</span></p>'+R.slice(0,12).map(function(t){return dilLinha(t,false);}).join('')+(R.length>12?'<p class="tc-vz">e mais '+(R.length-12)+'.</p>':''):'');
+    DPOP.innerHTML='<header class="tc-cab hb-cab"><b>Diligências</b>'+(L&&L.length?'<span class="hb-n">'+L.length+'</span>':'')+'<span class="hb-sp"></span><button type="button" class="hb-x" data-dlp-x title="Fechar (Esc)" aria-label="Fechar">×</button></header><div class="tc-b">'+h+'</div>'+
+      '<button type="button" class="tc-tudo" data-dlp-tudo>Ver o painel completo de diligências ›</button>';
+    dilPos();}
+  function dilPop(s){
+    if(!DPOP){DPOP=document.createElement('div');DPOP.id='tu-dil-pop';DPOP.className='tu-com-pop tu-dil-pop hero-balao';DPOP.hidden=true;DPOP.setAttribute('role','dialog');DPOP.setAttribute('aria-label','Diligências');document.body.appendChild(DPOP);
+      DPOP.addEventListener('click',function(e){var x=e.target.closest&&e.target.closest('[data-dlp-x],[data-dlp-tudo],[data-dlp]');if(!x)return;var tb=$('tab-dil');
+        if(x.hasAttribute('data-dlp-x')){dilPop(false);if(tb)tb.focus();return;}
+        dilPop(false);if(window.MutaAbas&&MutaAbas.diligencias)MutaAbas.diligencias();
+        if(x.dataset.dlp){var t=(D.lista||[]).filter(function(y){return y.id===x.dataset.dlp;})[0];if(t&&typeof dlgDil==='function')setTimeout(function(){dlgDil(t);},60);}});
+      document.addEventListener('click',function(e){var b=$('tab-dil');if(dilAberto()&&!DPOP.contains(e.target)&&!(b&&b.contains(e.target)))dilPop(false);},true);
+      document.addEventListener('keydown',function(e){if(e.key==='Escape'&&dilAberto()){dilPop(false);var b=$('tab-dil');if(b)b.focus();}});
+      window.addEventListener('resize',dilPos);}
+    if(s==null)s=!dilAberto();
+    if(s&&popAberto())comPop(false);
+    DPOP.hidden=!s;var b=$('tab-dil');if(b){b.setAttribute('aria-expanded',String(!!s));b.setAttribute('aria-haspopup','dialog');}
+    if(s){dilPintar();lerDil().then(function(){dilPintar();try{localStorage.setItem(dilVistoK(),new Date().toISOString());}catch(e){}badges();});}
+    return true;}
   function popIr(a){
     comPop(false);var k=a.slice(a.indexOf(':')+1),t=a.split(':')[0];
     if(t==='mon'){if(window.MutaAbas)MutaAbas.ir('mon');if(window.MutaMonitor&&MutaMonitor.ir)MutaMonitor.ir(k);return;}
-    if(t==='dil'){if(window.MutaAbas)MutaAbas.ir('dil');return;}
+    if(t==='dil'){if(window.MutaAbas)(MutaAbas.diligencias||MutaAbas.ir)('dil');return;}
     if(t==='gab')return irDeliberar(k);
     if(t==='pront'){var BR=window.MutaProntuarioBridge;if(window.MutaAbas)MutaAbas.ir('pront');if(BR&&BR.abrirProcesso)BR.abrirProcesso(k);return;}
     if(t==='site'){var u=site()+'/#controle:'+k;try{if(window.chrome&&chrome.tabs&&chrome.tabs.create){chrome.tabs.create({url:u});return;}}catch(e){}window.open(u,'_blank','noopener');return;}
@@ -877,6 +915,6 @@
   }
   /* 0.84.3 · o ↻ do cabeçalho (gabinete.js) relê notificações, deliberações e diligências */
   function atualizar(){if(!quem().on)return;lerDil();lerDel();}
-  window.MutaGestao = { modo:modo, trocarModo:trocarModo, atualizar:atualizar, comPop:comPop, paraDeliberarHtml:paraDeliberarHtml, decisoesHtml:decisoesHtml, pautaDelibHtml:pautaDelibHtml, naoLidas:function(){var m=leituraNot();return X.app?notificacoes().filter(function(n){return !m[chaveLida(n)];}).length:null;}, abrir: abrir, mostrar: mostrar, pautaPendencias:pautaPendencias,pautaCard:pautaCard, _D: D, _X: X };
+  window.MutaGestao = { dilPop:dilPop, modo:modo, trocarModo:trocarModo, atualizar:atualizar, comPop:comPop, paraDeliberarHtml:paraDeliberarHtml, decisoesHtml:decisoesHtml, pautaDelibHtml:pautaDelibHtml, naoLidas:function(){var m=leituraNot();return X.app?notificacoes().filter(function(n){return !m[chaveLida(n)];}).length:null;}, abrir: abrir, mostrar: mostrar, pautaPendencias:pautaPendencias,pautaCard:pautaCard, _D: D, _X: X };
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', iniciar); else iniciar();
 })();
