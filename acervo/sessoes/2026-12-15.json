@@ -3,7 +3,7 @@
  "versao": 1,
  "nome": "15/12/2026",
  "date": "2026-12-15",
- "atualizadoEm": "2026-12-12T11:51:12.712Z",
+ "atualizadoEm": "2026-12-12T11:51:20.740Z",
  "itens": [
   {
    "cnj": "5007018-67.2024.4.03.6000",
@@ -5738,7 +5738,7 @@
    "resultado": "",
    "dataMinuta": "2026-12-11",
    "dataCorrecao": "2026-12-11",
-   "dataLiberacao": "",
+   "dataLiberacao": "2026-12-12",
    "obs": "",
    "ctl": {
     "resJulg": "Proposta: apelação do impetrante contra a denegação (abreviação do curso de Medicina, artigo 47, § 2º, da Lei 9.394/1996: certificado antecipado de conclusão e registro no CRM/MS). Paradigma: não há precedente direto do Relator. Os embargos de declaração de 09/03/2024 (ID 301148335) foram opostos contra a decisão liminar, antes da sentença (ID 301148359).",
@@ -5747,8 +5747,8 @@
      "pendencias": [],
      "obsGeral": "Sentença denegou a segurança (ID 301148358; repetida no ID 301148359); apelação (ID 301148361); contrarrazões (ID 301148366); MPF sem manifestação de mérito."
     },
-    "editadoPor": "Bruno",
-    "editadoEm": "2026-12-11T23:54:12.835Z",
+    "editadoPor": "Bruno · painel CMT",
+    "editadoEm": "2026-12-12T11:51:20.740Z",
     "lote": {
      "id": "1512-2s",
      "item": 115,
