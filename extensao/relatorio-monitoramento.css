@@ -127,3 +127,8 @@ svg.ck.on rect{fill:var(--mid);stroke:var(--mid)}svg.ck.on path{fill:none;stroke
 .doc[data-f=chegadas] table.ch{table-layout:fixed;width:100%}
 .doc[data-f=chegadas] table.ch th:nth-child(1){width:14mm}.doc[data-f=chegadas] table.ch th:nth-child(2){width:36mm}.doc[data-f=chegadas] table.ch th:nth-child(4){width:36mm}
 .doc[data-f=chegadas] table.ch td{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.doc[data-f=chegadas] table.ch td:nth-child(3){white-space:normal}
+/* 0.88.38 · tabelas de Saídas, Atualizações e Não triados: largura do papel, texto quebrando */
+.doc table.ob{table-layout:fixed;width:100%}
+.doc table.ob td,.doc table.ob th{white-space:normal;overflow-wrap:anywhere;word-break:normal}
+.doc table.ob td:first-child,.doc table.ob th:first-child{width:12mm}
+.doc table.ob td:nth-child(2),.doc table.ob th:nth-child(2){width:38mm}

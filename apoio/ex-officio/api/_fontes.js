@@ -41,10 +41,13 @@ const COLS = ['Número do Processo', 'Classe', 'Assunto', 'Tarefa', 'Etiquetas',
    mais antigos na tarefa). Lê a fonte, a ficha (operacional) e o arquivo; só leitura. */
 const DT = v => { const m = /^(\d{4}-\d{2}-\d{2})/.exec(String(v || '')); return m ? m[1] : ''; };
 const S = v => (v == null ? '' : String(v)).trim();
-async function objetos(dias) {
+async function objetos(dias, per) {
   dias = Math.max(1, Math.min(60, dias || 7));
-  const hoje = L.diaLocal ? L.diaLocal(Date.now()) : new Date(Date.now() - 4 * 3600e3).toISOString().slice(0, 10);
-  const corte = new Date(Date.parse(hoje + 'T12:00:00Z') - (dias - 1) * 864e5).toISOString().slice(0, 10);
+  let hoje = L.diaLocal ? L.diaLocal(Date.now()) : new Date(Date.now() - 4 * 3600e3).toISOString().slice(0, 10);
+  let corte = new Date(Date.parse(hoje + 'T12:00:00Z') - (dias - 1) * 864e5).toISOString().slice(0, 10);
+  /* 0.88.38: período escolhido nos relatórios (de/ate, até 62 dias) */
+  const ok = d => /^\d{4}-\d{2}-\d{2}$/.test(String(d || ''));
+  if (per && ok(per.de) && ok(per.ate) && per.de <= per.ate && (Date.parse(per.ate) - Date.parse(per.de)) / 864e5 <= 62) { corte = per.de; hoje = per.ate; dias = Math.round((Date.parse(per.ate) - Date.parse(per.de)) / 864e5) + 1; }
   const [esc, chg, fo, op, ar] = await Promise.all([L.lerJson('apoio/regras/escopo-triagem.json').then(r => r.dados).catch(() => null), L.lerJson('apoio/chegadas.json').then(r => r.dados).catch(() => null), L.lerGrande('acervo/fonte.json'), L.lerGrande('acervo/operacional.json').catch(() => ({ txt: '{}' })), L.lerGrande('acervo/operacional-arquivo.json').catch(() => ({ txt: '{}' }))]);
   const F = JSON.parse(fo.txt).registros || [], O = {}, FX = {};
   (JSON.parse(op.txt).registros || []).forEach(r => { O[dg(r.processo)] = r; });
@@ -85,7 +88,7 @@ async function objetos(dias) {
     const d1 = DT(f['DJEN · Última disponibilização']); if (noP(d1)) dje.push(Object.assign({ cnj, data: d1, doc: S(f['DJEN · Último documento']), com: S(f['DJEN · Última comunicação']), link: /^https:\/\/pje2g\.trf3\.jus\.br/.test(S(f['DJEN · Último link'])) ? S(f['DJEN · Último link']) : '' }, c));
     const d2 = DT(f['DataJud · Data movimento']); if (noP(d2)) dju.push(Object.assign({ cnj, data: d2, mov: S(f['DataJud · Último movimento']) }, c)); });
   dje.sort((a, b) => b.data.localeCompare(a.data)); dju.sort((a, b) => b.data.localeCompare(a.data));
-  return { hoje, dias, de: corte, entradas: { n: ent.length, urg: ent.filter(x => x.urg).length, itens: ent.slice(0, 400) }, saidas: { cont, itens: said.slice(0, 600) }, atualizacoes: { djen: { n: dje.length, itens: dje.slice(0, 400) }, datajud: { n: dju.length, itens: dju.slice(0, 400) } }, naoTriados: { n: nt.length, urg: nt.filter(x => x.urg).length, porTarefa: porT, itens: nt.slice(0, 600) } };
+  return { hoje, dias, de: corte, entradas: { n: ent.length, urg: ent.filter(x => x.urg).length, itens: ent.slice(0, 400) }, saidas: { cont, itens: said.slice(0, 1500) }, atualizacoes: { djen: { n: dje.length, itens: dje.slice(0, 400) }, datajud: { n: dju.length, itens: dju.slice(0, 400) } }, naoTriados: { n: nt.length, urg: nt.filter(x => x.urg).length, porTarefa: porT, itens: nt.slice(0, 600) } };
 }
 async function handler(req, res, u) {
   res.setHeader('Cache-Control', 'no-store');
@@ -93,7 +96,7 @@ async function handler(req, res, u) {
     if (req.method === 'GET' && req.query.objetos) {
       const ac = L.gestor(u) ? {} : await L.acessos(u).catch(() => ({}));
       if (!L.gestor(u) && !ac.monitoramento && !ac.desembargador) return res.status(403).json({ erro: 'O Monitoramento é do gestor, do Desembargador e de quem o gestor designar.' }); /* 0.88.36: o Desembargador vê as entradas e saídas do dia no Calendário */
-      return res.status(200).json(await objetos(Number((req.query || {}).dias) || 7));
+      return res.status(200).json(await objetos(Number((req.query || {}).dias) || 7, { de: (req.query || {}).de, ate: (req.query || {}).ate }));
     }
     if (req.method === 'GET') {
       const [fonteEm, djen, djuEm, reg] = await Promise.all([ultimoCommit('acervo/fonte.json'),

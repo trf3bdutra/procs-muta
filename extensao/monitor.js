@@ -585,6 +585,7 @@
     if (M.vista !== 'saidas' && M.vista !== 'ntri' && M.vista !== 'atual') return;
     pintarAcSub();
     var j = OB.j, at = '<button type="button" class="btn line sm" data-ob="ler"' + (OB.lendo ? ' disabled' : '') + '>' + (OB.lendo ? 'Lendo…' : 'Atualizar') + '</button>';
+    at += '<button type="button" class="btn line sm" data-ob="rel" title="Relatório para imprimir ou salvar em PDF (gerador do Monitoramento)">Relatório</button>'; /* 0.88.38 */
     if (!j) { objHost.innerHTML = '<p class="muted mo-vz">' + esc(OB.erro || 'Lendo…') + '</p>'; return; }
     if (M.vista === 'atual') {
       var A2 = j.atualizacoes || { djen: { n: 0, itens: [] }, datajud: { n: 0, itens: [] } }, fo = OB.fo === 'datajud' ? 'datajud' : 'djen', X2 = A2[fo] || { n: 0, itens: [] }, st = FT.api || {};
@@ -627,6 +628,8 @@
   objHost.addEventListener('click', function (e) {
     var b = e.target.closest && e.target.closest('[data-ob],[data-ob-dias],[data-ob-so],[data-ob-tf],[data-ob-fo]'); if (!b) return;
     if (b.dataset.ob === 'ler') return lerObjetos(true);
+    if (b.dataset.ob === 'rel') { var tp = M.vista === 'atual' ? 'atualizacoes' : M.vista, pr = OB.dias === 1 ? 'dia' : OB.dias === 30 ? 'mes' : 'semana';
+      chrome.tabs.create({ url: chrome.runtime.getURL('relatorio-monitoramento.html') + '?tipo=' + tp + (tp === 'ntri' ? '' : '&per=' + pr) }); return; }
     if (b.dataset.obDias) { OB.dias = +b.dataset.obDias; try { localStorage.setItem('hero-mon-sdias', String(OB.dias)); } catch (x) {} return lerObjetos(true); }
     if (b.dataset.obSo != null) { OB.so = OB.so === b.dataset.obSo ? '' : b.dataset.obSo; return pintarObjetos(); }
     if (b.dataset.obTf != null) { OB.tf = b.dataset.obTf; return pintarObjetos(); }

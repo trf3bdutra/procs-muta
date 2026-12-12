@@ -17,9 +17,21 @@
     minutas: [['servidor', 'Por servidor (minuta)'], ['revisor', 'Por revisor (correção)'], ['semMinuta', 'Sem minuta'], ['semCorrecao', 'Minutados sem correção'], ['semLiberacao', 'Corrigidos sem liberação']],
     combinado: [['equipe', 'Pendências por servidor e por revisor'], ['naoLib', 'Não liberados, com a etapa da minuta'], ['retirados', 'Retirados de pauta'], ['mesa', 'Em mesa e vindos de sessão anterior']],
     chegadas: [['porDia', 'Chegadas por dia'], ['urgentes', 'Com urgência ou prioridade'], ['porTarefa', 'Por tarefa de chegada'], ['demais', 'Demais chegadas']],
+    /* 0.88.38 (pedido do gestor): os objetos novos do Monitoramento (api/_fontes.js › objetos) */
+    saidas: [['porDia', 'Saídas por dia'], ['liberacao', 'Votos liberados'], ['assinatura', 'Decisões e acórdãos assinados'], ['publicacao', 'Publicações'], ['saiu', 'Saíram do gabinete']],
+    atualizacoes: [['djen', 'DJEN · publicações'], ['datajud', 'DataJud · movimentos']],
+    ntri: [['porTarefa', 'Por tarefa'], ['urgentes', 'Com urgência'], ['lista', 'Lista completa']],
     acordaos: [['resultado', 'Julgados por resultado'], ['assinar', 'Assinar inteiro teor'], ['movimentos', 'Lançar movimentações'], ['aguardando', 'Ainda em "Aguardando a sessão"'], ['concluidos', 'Fora das tarefas de sessão'], ['retirados', 'Retirados e adiados']]
   };
 
+  var PER = { chegadas: 1, saidas: 1, atualizacoes: 1 }, SEMPAUTA = { chegadas: 1, saidas: 1, atualizacoes: 1, ntri: 1 }, OBJ = { saidas: 1, atualizacoes: 1, ntri: 1 };
+  /* 0.88.38 · saídas, atualizações e não triados: GET /api/pauta?fontes=1&objetos=1 com o período (de/ate) */
+  function lerObj() {
+    var P = D.periodo(S.per, S.ref || hoje()), k = S.tipo === 'ntri' ? 'ntri' : P.de + '|' + P.ate;
+    if (S.obj && S.objK === k) return Promise.resolve();
+    S.obj = null; status('Lendo o Monitoramento…');
+    return api('/api/pauta?fontes=1&objetos=1' + (S.tipo === 'ntri' ? '&dias=1' : '&de=' + P.de + '&ate=' + P.ate)).then(function (j) { S.obj = j; S.objK = k; status(''); }, function (e) { S.obj = { erro: e.message || String(e) }; S.objK = k; status(e.message || String(e), true); });
+  }
   function hoje() { return new Date(Date.now() - 4 * 3600e3).toISOString().slice(0, 10); }
   function dataBr(iso) { var m = String(iso || '').match(/^(\d{4})-(\d{2})-(\d{2})/); return m ? m[3] + '/' + m[2] + '/' + m[1] : ''; }
   function hora(iso) { if (!iso) return ''; var d = new Date(iso); return isNaN(d) ? '' : d.toLocaleString('pt-BR', { day: '2-digit', month: '2-digit', year: 'numeric', hour: '2-digit', minute: '2-digit' }); }
@@ -68,7 +80,7 @@
       chrome.storage.local.get('muta-chegadas').then(function (o) { return o['muta-chegadas'] || []; }, function () { return []; })
     ]).then(function (v) { S.cheg = v[0].concat(v[1]); });
   }
-  function mudarTipo(t) { S.tipo = t; if (t !== 'chegadas' && S.itens == null && S.sessoes.length) { lerPauta(); return; } if (t === 'chegadas') { if (!S.ref) S.ref = hoje(); status('Lendo as chegadas…'); lerChegadas().then(function () { status(''); desenhar(); }); } desenhar(); }
+  function mudarTipo(t) { S.tipo = t; if (OBJ[t]) { if (!S.ref) S.ref = hoje(); lerObj().then(desenhar); desenhar(); return; } if (t !== 'chegadas' && S.itens == null && S.sessoes.length) { lerPauta(); return; } if (t === 'chegadas') { if (!S.ref) S.ref = hoje(); status('Lendo as chegadas…'); lerChegadas().then(function () { status(''); desenhar(); }); } desenhar(); }
 
   /* ---------- conferência no PJe (só leitura; feita pelo service worker, como a ronda) ---------- */
   function cnjs() {
@@ -95,9 +107,9 @@
 
   /* ---------- opções ---------- */
   function pintarOpcoes() {
-    var ch = S.tipo === 'chegadas';
-    $('rm-f-pauta').hidden = ch; $('rm-pje').hidden = ch; $('rm-per').hidden = !ch;
-    if (ch) { Array.prototype.forEach.call(document.querySelectorAll('[data-per]'), function (b) { b.classList.toggle('on', b.dataset.per === S.per); }); $('rm-ref').value = S.ref || hoje(); }
+    var ch = !!SEMPAUTA[S.tipo];
+    $('rm-f-pauta').hidden = ch; $('rm-pje').hidden = ch; $('rm-per').hidden = !PER[S.tipo];
+    if (PER[S.tipo]) { Array.prototype.forEach.call(document.querySelectorAll('[data-per]'), function (b) { b.classList.toggle('on', b.dataset.per === S.per); }); $('rm-ref').value = S.ref || hoje(); }
     var sel = $('rm-pauta'), h = hoje();
     sel.innerHTML = S.sessoes.length ? S.sessoes.map(function (s) {
       return '<option value="' + esc(s.date) + '"' + (s.date === S.data ? ' selected' : '') + '>' + esc(dataBr(s.date)) + (s.date === h ? ' · hoje' : s.date > h ? ' · próxima' : ' · realizada') + (s.processos ? ' · ' + s.processos + ' proc.' : '') + '</option>';
@@ -279,16 +291,68 @@
     return h + nota('Chegadas registradas pela HERO18810 na lista de tarefas do PJe (registro do site, guardado por 90 dias, e o deste Chrome). Só entra o que apareceu na lista com a extensão ligada. Urgência: pelo texto do cartão (liminar, tutela, efeito suspensivo, saúde, prioridade) e pelo que a ficha já tiver; confira no processo.');
   }
 
-  var COR = { votos: '#0b4552', minutas: '#162f6b', combinado: '#173f3d', acordaos: '#174e7f', chegadas: '#4a3a12' }; /* a faixa do alto das páginas, na cor do relatório */
+  /* ---------- 0.88.38 · Saídas do gabinete, Atualizações (DataJud e DJEN) e Não triados ---------- */
+  var SAI = { liberacao: 'Voto liberado', assinatura: 'Decisão assinada', acordao: 'Acórdão assinado', publicacao: 'Publicação', saiu: 'Saiu do gabinete' };
+  function tabObj(L, cols) {
+    if (!L.length) return '<p class="vz">Nenhum processo.</p>';
+    return '<table class="ch ob"><thead><tr>' + cols.map(function (c) { return '<th>' + esc(c[0]) + '</th>'; }).join('') + '</tr></thead><tbody>' + L.map(function (x) {
+      return '<tr>' + cols.map(function (c, i) { return '<td' + (i ? '' : ' class="it"') + '>' + esc(c[1](x) || '') + '</td>'; }).join('') + '</tr>'; }).join('') + '</tbody></table>';
+  }
+  function meta(kick) { return { kick: kick + ' · Turma Regional de MS', sub: 'Período: ' + esc(rotPer()) + '<br>Gabinete do Des. Fed. Carlos Muta · gerado em ' + esc(hora(new Date().toISOString())) }; }
+  function docSaidas() {
+    var Sd = S.obj.saidas || { cont: {}, itens: [] }, C = Sd.cont || {}, I = Sd.itens || [], n = 0, h = '', tot = Object.keys(C).reduce(function (a, k) { return a + C[k]; }, 0);
+    var k = [[tot, 'Saídas', S.per === 'dia' ? 'no dia' : 'no período'], [C.liberacao || 0, 'Votos liberados', 'para a sessão', 'lib'], [(C.assinatura || 0) + (C.acordao || 0), 'Assinados', 'decisões e acórdãos'], [C.publicacao || 0, 'Publicações', 'monocráticas e acórdãos'], [C.saiu || 0, 'Saíram', 'do gabinete', 'nl']];
+    h += hero('<b>Saídas</b> do gabinete', k, '', meta('Saídas do gabinete'));
+    if (cap('porDia') && S.per !== 'dia') { var P = D.periodo(S.per, S.ref), dias = [], t = Date.parse(P.de + 'T12:00:00Z'), fim = Date.parse(P.ate + 'T12:00:00Z');
+      for (; t <= fim; t += 864e5) { var d = new Date(t).toISOString().slice(0, 10); dias.push([d, I.filter(function (x) { return x.data === d; }).length, I.filter(function (x) { return x.data === d && x.tipo === 'liberacao'; }).length]); }
+      var mx = Math.max.apply(null, dias.map(function (d) { return d[1]; }).concat([1]));
+      h += sec(++n, 'Saídas por dia', tot + ' processos', '<div class="dias">' + dias.map(function (d) { var w = ['dom', 'seg', 'ter', 'qua', 'qui', 'sex', 'sáb'][new Date(d[0] + 'T12:00:00Z').getUTCDay()];
+        return '<div title="' + esc(dataBr(d[0])) + ': ' + d[1] + (d[2] ? ', ' + d[2] + ' votos liberados' : '') + '"><b>' + (d[1] || '') + '</b><i style="height:' + (100 * d[1] / mx).toFixed(1) + '%"></i><span>' + (S.per === 'mes' ? d[0].slice(8) : w + ' ' + d[0].slice(8, 10)) + '</span></div>'; }).join('') + '</div>'); }
+    var cols = [['Data', function (x) { return dataBr(x.data).slice(0, 5); }], ['Processo', function (x) { return x.cnj; }], ['Destino', function (x) { return x.destino; }], ['Classe', function (x) { return x.classe; }], ['Assunto', function (x) { return x.assunto; }]];
+    [['liberacao', 'Votos liberados', ['liberacao']], ['assinatura', 'Decisões e acórdãos assinados', ['assinatura', 'acordao']], ['publicacao', 'Publicações', ['publicacao']], ['saiu', 'Saíram do gabinete', ['saiu']]].forEach(function (g) {
+      if (!cap(g[0])) return; var L = I.filter(function (x) { return g[2].indexOf(x.tipo) >= 0; });
+      h += sec(++n, g[1], L.length + ' processos' + (L.length < g[2].reduce(function (a, t) { return a + (C[t] || 0); }, 0) ? ' (lista parcial)' : ''), tabObj(L, g[0] === 'assinatura' ? cols.concat([['Ato', function (x) { return SAI[x.tipo]; }]]) : cols)); });
+    return h + nota('Saídas pela ficha do processo (Controle de pauta e Monocráticas do Ex Officio): liberação do voto (Data da Liberação), assinatura (Data da Assinatura; acórdão: Acórdão - Assinado), publicação (Mono - Data da publicação; Acórdão - Data da publicação) e quem saiu do gabinete (arquivo da fonte, data de saída). Listas cortadas em 600 processos.');
+  }
+  function docAtualizacoes() {
+    var A = S.obj.atualizacoes || { djen: { n: 0, itens: [] }, datajud: { n: 0, itens: [] } }, n = 0, h = '';
+    var k = [[A.djen.n + A.datajud.n, 'Atualizações', S.per === 'dia' ? 'no dia' : 'no período'], [A.djen.n, 'DJEN', 'publicações'], [A.datajud.n, 'DataJud', 'movimentos']];
+    h += hero('<b>Atualizações</b> · DataJud e DJEN', k, '', meta('Atualizações do acervo'));
+    var base = [['Data', function (x) { return dataBr(x.data).slice(0, 5); }], ['Processo', function (x) { return x.cnj; }]];
+    if (cap('djen')) h += sec(++n, 'DJEN · publicações', A.djen.n + ' processos', tabObj(A.djen.itens || [], base.concat([['Comunicação', function (x) { return [x.com, x.doc].filter(Boolean).join(' · '); }], ['Classe', function (x) { return x.classe; }], ['Tarefa', function (x) { return x.tarefa; }]])));
+    if (cap('datajud')) h += sec(++n, 'DataJud · movimentos', A.datajud.n + ' processos', tabObj(A.datajud.itens || [], base.concat([['Movimento', function (x) { return x.mov; }], ['Classe', function (x) { return x.classe; }], ['Tarefa', function (x) { return x.tarefa; }]])));
+    return h + nota('Por processo da fonte do acervo: DJEN pela última disponibilização (junção diária às 6h40) e DataJud pelo último movimento (de 6 em 6 horas). Mostra a última atualização de cada processo; um processo com mais de uma publicação no período aparece uma vez.');
+  }
+  function docNtri() {
+    var N = S.obj.naoTriados || { n: 0, urg: 0, porTarefa: {}, itens: [] }, n = 0, h = '', T = Object.keys(N.porTarefa || {}).map(function (t) { return [t, N.porTarefa[t]]; }).sort(function (a, b) { return b[1] - a[1]; });
+    var dd = function (x) { var m = /^(\d{4}-\d{2}-\d{2})/.exec(x.desde || ''); return m ? Math.max(0, Math.floor((Date.now() - Date.parse(m[1] + 'T12:00:00Z')) / 864e5)) : null; }, ds = N.itens.map(dd).filter(function (v) { return v != null; });
+    var k = [[N.n, 'Não triados', 'no escopo da triagem'], [N.urg, 'Com urgência', 'ativa', N.urg ? 'nl' : ''], [T.length, 'Tarefas', 'com processos a triar'], [ds.length ? Math.round(ds.reduce(function (a, b) { return a + b; }, 0) / ds.length) : 0, 'Dias', 'na tarefa, em média']];
+    h += hero('<b>Não triados</b>', k, '', { kick: 'Triagem do gabinete · Turma Regional de MS', sub: 'Situação em ' + esc(dataBr(S.obj.hoje || hoje())) + '<br>Gabinete do Des. Fed. Carlos Muta · gerado em ' + esc(hora(new Date().toISOString())) });
+    var cols = [['Na tarefa', function (x) { var v = dd(x); return v == null ? '' : v + ' d'; }], ['Processo', function (x) { return x.cnj; }], ['Urgência', function (x) { return x.urgencia; }], ['Tarefa', function (x) { return x.tarefa; }], ['Classe', function (x) { return x.classe; }], ['Assunto', function (x) { return x.assunto; }], ['Responsável', function (x) { return x.responsavel; }]];
+    if (cap('porTarefa')) h += sec(++n, 'Por tarefa', T.length + ' tarefas', barras(T, N.n).replace('<th>Resultado</th>', '<th>Tarefa</th>'));
+    if (cap('urgentes')) h += sec(++n, 'Com urgência', N.urg + ' processos', tabObj(N.itens.filter(function (x) { return x.urg; }), cols));
+    if (cap('lista')) h += sec(++n, 'Lista completa', N.n + ' processos' + (N.itens.length < N.n ? ' (os ' + N.itens.length + ' primeiros)' : ''), tabObj(N.itens, cols));
+    return h + nota('Não triados: processos nas tarefas do escopo da triagem (Regras gerais › Escopo, apoio/regras/escopo-triagem.json) sem "Triado" na ficha; urgência ativa primeiro, depois os mais antigos na tarefa.');
+  }
+
+  var COR = { votos: '#0b4552', minutas: '#162f6b', combinado: '#173f3d', acordaos: '#174e7f', chegadas: '#4a3a12', saidas: '#4b2a52', atualizacoes: '#3f4a1c', ntri: '#5b2d1f' }; /* a faixa do alto das páginas, na cor do relatório */
   function desenhar() {
     pintarOpcoes();
     var band = 'data:image/svg+xml,' + encodeURIComponent(ARTE.band || '<svg xmlns="http://www.w3.org/2000/svg"/>');
-    var tit = { votos: 'SITUAÇÃO DOS VOTOS', minutas: 'MINUTAS', combinado: 'VOTOS E MINUTAS', acordaos: 'ACÓRDÃOS', chegadas: 'CHEGADAS AO GABINETE' }[S.tipo], ch = S.tipo === 'chegadas';
-    $('rm-page').textContent = '@page{size:A4;margin:19mm 14mm 13mm;@top-center{content:"' + (ch ? tit + ' · ' + rotPer().toUpperCase() : 'PAUTA DE ' + dataBr(S.data) + ' · ' + tit) + ' · GAB. A";background-color:' + COR[S.tipo] + ';background-image:url("' + band + '");background-size:100% 100%;color:#fff;font:600 6.8pt "Fira Sans","Segoe UI",Calibri,Arial,sans-serif;letter-spacing:.14em;height:9mm;vertical-align:middle}' +
+    var tit = { votos: 'SITUAÇÃO DOS VOTOS', minutas: 'MINUTAS', combinado: 'VOTOS E MINUTAS', acordaos: 'ACÓRDÃOS', chegadas: 'CHEGADAS AO GABINETE', saidas: 'SAÍDAS DO GABINETE', atualizacoes: 'ATUALIZAÇÕES · DATAJUD E DJEN', ntri: 'NÃO TRIADOS' }[S.tipo], ch = !!SEMPAUTA[S.tipo];
+    $('rm-page').textContent = '@page{size:A4;margin:19mm 14mm 13mm;@top-center{content:"' + (S.tipo === 'ntri' ? tit + ' · ' + dataBr(hoje()) : ch ? tit + ' · ' + rotPer().toUpperCase() : 'PAUTA DE ' + dataBr(S.data) + ' · ' + tit) + ' · GAB. A";background-color:' + COR[S.tipo] + ';background-image:url("' + band + '");background-size:100% 100%;color:#fff;font:600 6.8pt "Fira Sans","Segoe UI",Calibri,Arial,sans-serif;letter-spacing:.14em;height:9mm;vertical-align:middle}' +
       '@bottom-left{content:"Gab. A – Turma Regional de MS · HERO18810";font:7pt "Fira Sans","Segoe UI",Calibri,Arial,sans-serif;color:#8a9498}@bottom-right{content:counter(page) " / " counter(pages);font:600 7pt "Fira Sans","Segoe UI",Calibri,Arial,sans-serif;color:#5b666a}}' +
       '@page:first{margin-top:12mm;@top-center{content:none;background:none}}';
-    document.title = ch ? 'Chegadas ao gabinete – ' + rotPer() : 'Pauta de ' + dataBr(S.data) + ' – ' + { votos: 'Situação dos votos', minutas: 'Minutas', combinado: 'Votos e minutas', acordaos: 'Acórdãos' }[S.tipo];
+    document.title = S.tipo === 'ntri' ? 'Não triados – ' + dataBr(hoje()) : ch ? { chegadas: 'Chegadas ao gabinete', saidas: 'Saídas do gabinete', atualizacoes: 'Atualizações · DataJud e DJEN' }[S.tipo] + ' – ' + rotPer() : 'Pauta de ' + dataBr(S.data) + ' – ' + { votos: 'Situação dos votos', minutas: 'Minutas', combinado: 'Votos e minutas', acordaos: 'Acórdãos' }[S.tipo];
     var p = $('rm-papel');
+    if (OBJ[S.tipo]) {
+      if (!S.obj) { p.innerHTML = '<div class="doc"><p class="vz">Lendo o Monitoramento…</p></div>'; return; }
+      if (S.obj.erro) { p.innerHTML = '<div class="doc"><p class="vz">' + esc(S.obj.erro) + '</p></div>'; return; }
+      NOTA = ''; p.innerHTML = '<div class="doc" data-f="' + S.tipo + '">' + (S.tipo === 'saidas' ? docSaidas() : S.tipo === 'atualizacoes' ? docAtualizacoes() : docNtri()) + '</div>';
+      var no = $('rm-nota'); if (no) { no.hidden = !NOTA; no.querySelector('div').innerHTML = NOTA; }
+      try { history.replaceState(null, '', '?tipo=' + S.tipo + (PER[S.tipo] ? '&per=' + S.per + '&ref=' + (S.ref || hoje()) : '')); } catch (e) {}
+      return;
+    }
     if (ch) {
       if (!S.cheg) { p.innerHTML = '<div class="doc"><p class="vz">Lendo as chegadas…</p></div>'; return; }
       NOTA = ''; p.innerHTML = '<div class="doc" data-f="chegadas">' + docChegadas() + '</div>';
@@ -308,16 +372,16 @@
   document.addEventListener('change', function (e) {
     var t = e.target;
     if (t.name === 'tipo') mudarTipo(t.value);
-    else if (t.id === 'rm-ref') { S.ref = t.value || hoje(); desenhar(); }
+    else if (t.id === 'rm-ref') { S.ref = t.value || hoje(); if (OBJ[S.tipo]) lerObj().then(desenhar); desenhar(); }
     else if (t.id === 'rm-pauta') { S.data = t.value; lerPauta(); }
     else if (t.dataset && t.dataset.cap) { S.caps[S.tipo + t.dataset.cap] = t.checked; desenhar(); }
   });
   document.addEventListener('click', function (e) {
     var b = e.target.closest && e.target.closest('[data-rm]');
     if (b) { var a = b.dataset.rm; if (a === 'tarefa') conferirTarefa(); else if (a === 'painel') lerPainel(); else if (a === 'localizar') localizar(); return; }
-    var pb = e.target.closest && e.target.closest('[data-per]'); if (pb) { S.per = pb.dataset.per; desenhar(); return; }
+    var pb = e.target.closest && e.target.closest('[data-per]'); if (pb) { S.per = pb.dataset.per; if (OBJ[S.tipo]) lerObj().then(desenhar); desenhar(); return; }
     var nv = e.target.closest && e.target.closest('[data-nav]');
-    if (nv) { var P = D.periodo(S.per, S.ref || hoje()), dd = +nv.dataset.nav, base = new Date((dd > 0 ? P.ate : P.de) + 'T12:00:00Z'); base = new Date(base.getTime() + dd * 864e5); S.ref = base.toISOString().slice(0, 10); desenhar(); return; }
+    if (nv) { var P = D.periodo(S.per, S.ref || hoje()), dd = +nv.dataset.nav, base = new Date((dd > 0 ? P.ate : P.de) + 'T12:00:00Z'); base = new Date(base.getTime() + dd * 864e5); S.ref = base.toISOString().slice(0, 10); if (OBJ[S.tipo]) lerObj().then(desenhar); desenhar(); return; }
     if (e.target.id === 'rm-imprimir') window.print();
   });
 
@@ -325,6 +389,8 @@
   if (CAPS[S.tipo] === undefined) S.tipo = 'votos';
   status('Lendo as pautas do aplicativo…');
   /* só do gestor (o mesmo critério do botão no Monitoramento) */
-  api('/api/login').then(function (j) { if (!j || !j.gestor) throw new Error('Relatórios do Monitoramento: só do gestor.'); })
-    .then(lerSessoes).then(function () { if (S.tipo === 'chegadas') { mudarTipo('chegadas'); return; } return lerPauta(); }, function (e) { status(e.message || String(e), true); $('rm-papel').innerHTML = '<div class="doc"><p class="vz">' + esc(e.message || e) + '</p></div>'; });
+  /* 0.88.38: o gestor vê todos; quem vê o Monitoramento, os do acervo (chegadas, saídas, atualizações, não triados) */
+  api('/api/login').then(function (j) { if (!j || (!j.gestor && !j.monitoramento)) throw new Error('Relatórios do Monitoramento: do gestor e de quem vê o Monitoramento.');
+      if (!j.gestor) { S.soAcervo = true; if (!SEMPAUTA[S.tipo]) S.tipo = 'chegadas'; Array.prototype.forEach.call(document.querySelectorAll('input[name=tipo]'), function (r) { if (!SEMPAUTA[r.value]) r.closest('label').hidden = true; }); } })
+    .then(function () { return S.soAcervo ? null : lerSessoes(); }).then(function () { if (SEMPAUTA[S.tipo]) { mudarTipo(S.tipo); return; } return lerPauta(); }, function (e) { status(e.message || String(e), true); $('rm-papel').innerHTML = '<div class="doc"><p class="vz">' + esc(e.message || e) + '</p></div>'; });
 })();

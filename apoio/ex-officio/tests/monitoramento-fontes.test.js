@@ -97,3 +97,16 @@ test('Calendário: entradas e saídas do dia depois do rodapé do calendário (a
   assert.ok(g.includes("'/api/pauta?fontes=1&objetos=1&dias=1'"));
   assert.ok(ler('apoio/ex-officio/api/_fontes.js').includes('!ac.desembargador'), 'o Desembargador também vê');
 });
+
+test('relatórios: Saídas, Atualizações (DataJud e DJEN) e Não triados no gerador do Monitoramento, com o período e o botão em cada vista', async () => {
+  const h = ler('extensao/relatorio-monitoramento.html'), j = ler('extensao/relatorio-monitoramento.js'), m = ler('extensao/monitor.js');
+  for (const t of ['saidas', 'atualizacoes', 'ntri']) assert.ok(h.includes('value="' + t + '"') && j.includes(t + ': ['), 'tipo ' + t);
+  assert.ok(j.includes("'/api/pauta?fontes=1&objetos=1' + (S.tipo === 'ntri' ? '&dias=1' : '&de=' + P.de + '&ate=' + P.ate)"));
+  assert.ok(j.includes('!j.gestor && !j.monitoramento'), 'gestor e quem vê o Monitoramento');
+  assert.ok(m.includes('data-ob="rel"') && m.includes("'relatorio-monitoramento.html') + '?tipo=' + tp"));
+  const G = { 'acervo/fonte.json': { registros: [] }, 'acervo/operacional.json': { registros: [{ processo: '11', producao: { 'Data da Liberação': '2026-11-03' } }, { processo: '22', producao: { 'Data da Liberação': '2026-12-12' } }] }, 'acervo/operacional-arquivo.json': { registros: [] } };
+  await comLib({ diaLocal: () => '2026-12-12', lerGrande: async (r) => ({ txt: JSON.stringify(G[r]) }), lerJson: async () => ({ dados: null }) }, async (H) => {
+    const o = await H.objetos(7, { de: '2026-11-01', ate: '2026-11-30' });
+    assert.deepEqual([o.de, o.hoje, o.saidas.cont.liberacao], ['2026-11-01', '2026-11-30', 1], 'período escolhido');
+  });
+});
