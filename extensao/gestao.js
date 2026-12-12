@@ -374,7 +374,8 @@
     (REV.lista||[]).forEach(function(t){var a=document.createElement('article');a.className='gx-it';var b=document.createElement('b');b.textContent=t.title;var s=document.createElement('small');s.className='muted';s.textContent=(NOME_ET[t.stage]||t.stage)+' · '+(t.creator||'Equipe');var btn=document.createElement('button');btn.className='btn line sm';btn.type='button';btn.textContent='Abrir processo';btn.dataset.gxOpen=t.numero;a.append(b,s,btn);d.append(a);});c.append(d);
   }
   function lerRevisoes(){var q=quem(),u=q.usuario,seq=++REV.seq;if(!q.on){REV.u='';REV.lista=null;REV.erro='';pintarRevisoes($('del-app'));return Promise.resolve();}if(REV.u!==u){REV.u=u;REV.lista=null;REV.erro='';}return ses.api('/api/pendencias?revisao=1').then(function(r){if(seq!==REV.seq||quem().usuario!==u)return;REV.lista=r.tasks||[];REV.erro='';pintarRevisoes($('del-app'));},function(e){if(seq!==REV.seq||quem().usuario!==u)return;REV.erro=e.message||'Falha ao consultar revisões.';pintarRevisoes($('del-app'));});}
-  var MON_APP=null;
+  function pintarChegadas(c){var slot=(c||document).querySelector('#hn-cheg-slot');if(slot)slot.innerHTML=window.MutaMonitor&&MutaMonitor.compactoHtml?MutaMonitor.compactoHtml():'';}
+  document.addEventListener('hero:chegadas',function(){var c=$('del-app');if(c&&c.offsetParent)pintarChegadas(c);});
   function pintarDel() {
     var c=$('del-app');if(!c)return;var q=quem();
     var hero=document.body.classList.contains('hero-redesign-v53');if(!q.on){c.innerHTML='<p class="muted gx-v">Entre na sua conta para consultar notificações.</p>';return;}
@@ -392,14 +393,13 @@
     var m=X.app?'<div class="hd-s"><span><b>'+nNl+'</b> não lidas</span>'+(pode(q)?'<span><b>'+pend+'</b> para deliberar</span>':'')+'<span><b>'+nHj+'</b> hoje</span></div>':'';
     var m0=X.app?metricasCmt([['total','Não lidas',N.filter(function(n){return !lidas[chaveLida(n)];}).length],['priority',pode(q)?'Para deliberar':'Diligências',pode(q)?pend:N.filter(function(n){return n.tipo==='diligencia'&&!lidas[chaveLida(n)];}).length],['lib','Hoje',N.filter(function(n){return String(n.em||'').slice(0,10)===hoje();}).length]]):'';
     var dia=null,corpo=X.aba==='categorias'?agruparNot(N,lidas):N.map(function(n){var d=String(n.em||'').slice(0,10),h='';if(d!==dia){dia=d;h='<h4 class="hero-not-dia">'+esc(d===hoje()?'Hoje':data(d)||'Sem data')+'</h4>';}return h+itemNot(n,lidas);}).join('');
-    var monApp=$('mon-app')||MON_APP;if(monApp){MON_APP=monApp;if(monApp.parentNode)monApp.remove();}
     var fontes=c.querySelector('#hero-not-local');if(fontes)fontes.remove();/* 0.83.4: ordem de chegada | por tipo em ícones, na linha dos números, como no sino do Ex Officio */
     var ic=function(k,r,svg){return '<button type="button" class="hn-v" data-gx-a="'+k+'" aria-pressed="'+(X.aba===k)+'" title="'+r+'" aria-label="'+r+'"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+svg+'</svg></button>';};
     var vis='<span class="hn-vis" role="group" aria-label="Ordem das notificações">'+ic('cronologia','Ordem de chegada','<circle cx="12" cy="12" r="8"/><path d="M12 8v4l3 2"/>')+ic('categorias','Por tipo','<rect x="4" y="4" width="7" height="7" rx="1"/><rect x="13" y="4" width="7" height="7" rx="1"/><rect x="4" y="13" width="7" height="7" rx="1"/><rect x="13" y="13" width="7" height="7" rx="1"/>')+'</span>';
     var todas=X.app&&N.some(function(n){return !lidas[chaveLida(n)];})?'<p class="hn-todas"><button type="button" class="lnk gx-ler-todas" data-gx="ler-todas" title="Marcar todas as notificações como lidas">Marcar todas como lidas</button></p>':'';
     c.innerHTML=painelGestao('Comunicação','', vis+atualizaBtn('ler-del',X.lendo),m,'')+todas+(X.msg?'<p class="gx-msg">'+esc(X.msg)+'</p>':'')+(X.erro&&pode(q)?'<p class="gx-v err">'+esc(X.erro)+'</p>':'')+'<div id="hn-cheg-slot"></div>'+decidir+(X.erroApp?'<p class="gx-v err">'+esc(X.erroApp)+'</p>':!X.app?'<p class="muted gx-v">Lendo…</p>':corpo||'<p class="muted gx-v">Nenhuma notificação'+(X.aba==='categorias'?' nesta categoria':'')+'.</p>');if(hero){if(!fontes){fontes=document.createElement('section');fontes.id='hero-not-local';}c.append(fontes);if(window.MutaAlertas&&window.MutaAlertas.montarFontesNot)window.MutaAlertas.montarFontesNot(fontes);pintarRevisoes(c);}
-    /* 0.83.6: as Chegadas (monitor.js, #mon-app) entram aqui, abaixo do Para decidir, para quem vê o Monitoramento */
-    var slot=c.querySelector('#hn-cheg-slot'),ma=MON_APP;if(slot&&ma){slot.appendChild(ma);if(window.MutaMonitor&&window.MutaMonitor.pintar)window.MutaMonitor.pintar();}
+    /* 0.83.12: aqui só o resumo das chegadas (indicador e lista curta); a triagem delas fica no Monitoramento › Chegadas */
+    pintarChegadas(c);
     marcarVistas();badges();
   }
   function urgEtapa(a){

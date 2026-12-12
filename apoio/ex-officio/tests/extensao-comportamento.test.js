@@ -344,14 +344,18 @@ test('Pauta abre o Controle de pauta do site; Solicitações e Sustentações no
     assert.equal(await pg.$('#panel-pauta #pauta-app'), null);
     await pg.waitForFunction(() => window.MutaPerfil && MutaPerfil.monitor(), null, { timeout: 10000 });
     await pg.evaluate(() => { const t = document.getElementById('tab-mon'); t.hidden = false; t.click(); });
-    /* 0.83.6: o Monitoramento abre direto nas pautas (as Chegadas ficam na Comunicação) */
+    /* 0.83.12: o Monitoramento tem duas abas, Chegadas e Pautas; as Solicitações e Sustentações ficam em Pautas */
+    await pg.waitForSelector('#mon-vistas [data-mo-v="chegadas"]', { state: 'visible', timeout: 15000 });
+    assert.match(await pg.$eval('#mon-app', e => e.textContent), /Tarefas de chegada/);
+    await pg.click('#mon-vistas [data-mo-v="pautas"]');
     await pg.waitForSelector('#pauta-app [data-pa="aba:sol"]', { state: 'visible', timeout: 15000 });
+    assert.equal(await pg.$eval('#mon-app', e => getComputedStyle(e).display), 'none');
     assert.deepEqual(await pg.$$eval('#pauta-app [data-pa^="aba:"]', L => L.map(b => b.textContent)), ['Solicitações', 'Sustentações']);
     await pg.click('#pauta-app [data-pa="aba:so"]');
     await pg.waitForFunction(() => /Sustenta/.test(document.querySelector('#pauta-app').textContent), null, { timeout: 10000 });
     /* 0.83.6: a Comunicação (antes Notificações) traz as Chegadas (0.83.9: Recém-chegados ao gabinete; sem o PDF) */
     await pg.evaluate(() => { const t = document.getElementById('tab-del'); t.hidden = false; t.click(); });
-    await pg.waitForSelector('#panel-del #mon-app .mo-cheg', { timeout: 15000 });
+    await pg.waitForSelector('#panel-del #hn-cheg-slot .mo-cheg [data-mo-ir="chegadas"]', { timeout: 15000 });
     assert.equal(await pg.$('#del-app [data-gx="relatorio"]'), null, '0.83.9: o PDF saiu da Comunicação');
     assert.match(await pg.$eval('#panel-del .mo-cheg>summary', e => e.textContent), /Recém-chegados ao gabinete/);
     assert.deepEqual(P.erros, []);

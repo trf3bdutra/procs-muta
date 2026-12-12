@@ -12,7 +12,7 @@
   var host = document.getElementById('ronda-app');
   if (!host || !window.chrome || !chrome.runtime || !chrome.storage) return;
   var URL_SESSAO = 'https://pje2g.trf3.jus.br/pje/Painel/painel_usuario/sessao.seam?idsess_=';
-  var R = { diverg: {}, parcial: {}, prog: {}, tar: {}, rodTar: {}, erroTar: {}, cal: null, lendo: false, erroCal: '', sessoes: {}, vinc: {}, res: {}, rodando: {}, erro: {}, msg: {}, editar: '', abertas: {}, outro: '' };
+  var R = { diverg: {}, itens: {}, atual: {}, msgEst: {}, parcial: {}, prog: {}, tar: {}, rodTar: {}, erroTar: {}, cal: null, lendo: false, erroCal: '', sessoes: {}, vinc: {}, res: {}, rodando: {}, erro: {}, msg: {}, editar: '', abertas: {}, outro: '' };
 
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
   function hora(iso) { if (!iso) return ''; var d = new Date(iso); return isNaN(d) ? '' : d.toLocaleString('pt-BR', { day: '2-digit', month: '2-digit', hour: '2-digit', minute: '2-digit' }); }
@@ -51,7 +51,7 @@
       (j.futuras || []).forEach(function (s) { if (s.date && !m[s.date]) m[s.date] = Object.assign({ naoPublicada: true }, s); });
       R.cal = Object.keys(m).sort().map(function (k) { return m[k]; });
     }, function (e) { R.erroCal = 'Não foi possível ler as pautas do aplicativo: ' + (e && e.message || e); })
-      .then(lerResultados).then(function () { R.lendo = false; pintar(); });
+      .then(lerResultados).then(lerItens).then(function () { R.lendo = false; pintar(); });
   }
   function lerLocal() {
     return chrome.storage.local.get(['hero-ronda-sessoes', 'hero-ronda-vinculos']).then(function (o) {
@@ -74,6 +74,7 @@
     var limite = new Promise(function (r) { setTimeout(function () { r({ ok: false, erro: 'a leitura da tarefa passou de 8 minutos; tente de novo' }); }, 480000); });
     return ses().api('/api/pauta?data=' + encodeURIComponent(date)).then(function (j) {
       var L = ((j && j.itens) || []).length ? j.itens : ((j && j.previa) || []);
+      R.itens[date] = { lista: L, previa: !((j && j.itens) || []).length };
       return Promise.race([chrome.runtime.sendMessage({ tipo: 'hero-ronda-tarefa', data: date, cnjs: L.map(function (i) { return i.cnj; }) }), limite]);
     }).then(function (r) { if (r && r.ok) R.tar[date] = r; else R.erroTar[date] = (r && r.erro) || 'sem resposta da extensão'; },
       function (e) { R.erroTar[date] = e.message || String(e); })
@@ -108,8 +109,9 @@
       return novos.reduce(function (p, i) {
         return p.then(function () { return ses().api('/api/painel?cmt=1', { method: 'POST', body: JSON.stringify({ origem: 'extensao', acao: 'liberar', cnj: i.cnj, sessao: date }) }).then(function () { ok++; }, function () { falhas++; }); });
       }, Promise.resolve()).then(function () {
+        if (ok) delete R.itens[date];
         if (ok || falhas) R.msg[date] = (ok ? ok + (ok > 1 ? ' liberações registradas' : ' liberação registrada') + ' no Controle de pauta a partir do PJe.' : '') + (falhas ? ' ' + falhas + ' não gravou; tente de novo.' : '');
-        pintar();
+        pintar(); if (ok) return lerItens().then(pintar);
       });
     }).catch(function () {});
   }
@@ -251,6 +253,68 @@
       '<button type="submit" class="btn line sm">Ligar</button>' + (v ? '<button type="button" class="lnk" data-rd="cancelar">cancelar</button>' : '') + '</form>' +
       (v ? '' : '<p class="muted rd-dica">Abra a sessão uma vez no Painel do magistrado na sessão e ela se liga sozinha pela data, ou digite o id (o número depois de "ID #" no cabeçalho do painel).</p>');
   }
+  /* 0.83.12 · estado de cada voto: o que o app registra (minuta, correção, liberação) × o que a ronda viu no PJe
+     (Painel do magistrado e caixas de liberação na tarefa), processo a processo. A liberação achada no PJe já é
+     registrada sozinha (integrar(), acima); "Atualizar no app" grava a minuta que o PJe já mostra e o app não tem
+     (POST /api/pauta?data=, dataMinuta, só pauta publicada); liberado no app e sem voto no PJe fica "a conferir". */
+  function lerItens() {
+    return Promise.all(ativas().filter(function (s) { return !R.itens[s.date]; }).map(function (s) {
+      return ses().api('/api/pauta?data=' + encodeURIComponent(s.date)).then(function (j) {
+        R.itens[s.date] = { lista: ((j && j.itens) || []).length ? j.itens : ((j && j.previa) || []), previa: !((j && j.itens) || []).length };
+      }, function () {});
+    }));
+  }
+  function estadoPje(d, v) {
+    var m = {}, pr = function (L, st) { (L || []).forEach(function (o) { var k = String(typeof o === 'string' ? o : o.numero || '').replace(/\D/g, ''); if (k && (!m[k] || st === 'liberado')) m[k] = st; }); };
+    var r = v && R.res[v.id], t = R.tar[d];
+    if (r && r.ok && !r.vazio) { pr(r.semVoto, 'sem voto'); pr(r.pendentes, 'com voto'); pr(r.liberados, 'liberado'); }
+    /* na tarefa, "nada liberado" não diz se há voto: só as caixas parciais (há voto) e as três marcadas (liberado) contam */
+    if (t && t.ok) { pr(t.parciais, 'com voto'); pr(t.liberados, 'liberado'); }
+    return m;
+  }
+  function estadoLinhas(s) {
+    var d = s.date, I = R.itens[d], P = estadoPje(d, vinculo(s));
+    if (!I || !Object.keys(P).length) return null;
+    return I.lista.map(function (it) {
+      var k = String(it.cnj || '').replace(/\D/g, ''), pj = P[k] || '';
+      var app = it.resultado ? 'julgado' : it.dataLiberacao ? 'liberado' : it.dataCorrecao ? 'corrigido' : it.dataMinuta ? 'minutado' : 'pendente';
+      var campos = null, conferir = '';
+      /* a liberação achada no PJe é registrada sozinha por integrar(); aqui só a minuta que o PJe já mostra */
+      if ((pj === 'com voto' || pj === 'liberado') && !it.dataMinuta && !it.resultado) campos = { dataMinuta: hoje() };
+      else if (pj === 'sem voto' && it.dataLiberacao && !it.resultado) conferir = 'liberado no app e sem voto no PJe';
+      return { cnj: it.cnj, item: it.item || '', app: app, pje: pj, campos: campos, conferir: conferir };
+    });
+  }
+  function estadoHtml(s) {
+    var d = s.date, E = estadoLinhas(s);
+    if (!E) return '';
+    var atu = E.filter(function (e) { return e.campos; }), conf = E.filter(function (e) { return e.conferir; }), ok = E.filter(function (e) { return e.pje && !e.campos && !e.conferir; });
+    var linha = function (e) {
+      return '<tr class="' + (e.campos ? 'atu' : e.conferir ? 'conf' : '') + '"><td>' + esc(e.item ? '#' + e.item : '') + '</td><td><code>' + esc(fmtN(e.cnj)) + '</code>' + pjeBtn(e.cnj) + '</td><td>' + esc(e.app) + '</td><td>' + esc(e.pje || '—') + '</td><td>' +
+        (e.campos ? 'atualizar: minuta' : e.conferir ? esc(e.conferir) : '') + '</td></tr>';
+    };
+    var pub = !(R.itens[d] || {}).previa;
+    return '<details class="rd-est"' + (atu.length || conf.length ? ' open' : '') + '><summary><b>Estado de cada voto</b> <span class="rd-n">' + E.length + '</span>' +
+      (atu.length ? ' <span class="rd-tag rd-tag-at">' + atu.length + ' a atualizar no app</span>' : '') + (conf.length ? ' <span class="rd-tag rd-tag-cf">' + conf.length + ' a conferir</span>' : '') +
+      (!atu.length && !conf.length ? ' <span class="muted">app e PJe de acordo</span>' : '') + '</summary>' +
+      (atu.length && pub ? '<div class="rd-c"><button type="button" class="btn solid sm" data-rd="atualizar:' + esc(d) + '"' + (R.atual[d] ? ' disabled' : '') + '>' + (R.atual[d] ? 'Atualizando…' : 'Atualizar ' + atu.length + ' no app') + '</button><span class="muted">grava a liberação ou a minuta que o PJe já mostra</span></div>' : '') +
+      (atu.length && !pub ? '<p class="muted">Pauta em prévia: o app só grava o estado depois de publicada.</p>' : '') +
+      (R.msgEst[d] ? '<p class="status" role="status">' + esc(R.msgEst[d]) + '</p>' : '') +
+      '<table class="rd-tab"><thead><tr><th>Item</th><th>Processo</th><th>App</th><th>PJe</th><th></th></tr></thead><tbody>' + atu.concat(conf, ok).map(linha).join('') + '</tbody></table>' +
+      (E.length > atu.length + conf.length + ok.length ? '<p class="muted rd-meta">' + (E.length - atu.length - conf.length - ok.length) + ' processos da pauta não apareceram na ronda.</p>' : '') + '</details>';
+  }
+  function atualizarApp(d) {
+    var s = (R.cal || []).find(function (x) { return x.date === d; }); if (!s || R.atual[d]) return;
+    var A = (estadoLinhas(s) || []).filter(function (e) { return e.campos; }); if (!A.length) return;
+    R.atual[d] = true; R.msgEst[d] = ''; pintar();
+    var ok = 0, falhas = [];
+    A.reduce(function (p, e) {
+      return p.then(function () { return ses().api('/api/pauta?data=' + encodeURIComponent(d), { method: 'POST', body: JSON.stringify({ cnj: e.cnj, campos: e.campos }) }).then(function () { ok++; }, function (er) { falhas.push(fmtN(e.cnj) + ' (' + (er.message || er) + ')'); }); });
+    }, Promise.resolve()).then(function () {
+      delete R.itens[d]; R.msgEst[d] = ok + ' atualizado' + (ok === 1 ? '' : 's') + ' no app.' + (falhas.length ? ' Não gravou: ' + falhas.join('; ') : '');
+      return lerItens();
+    }).then(function () { delete R.atual[d]; pintar(); });
+  }
   function corpoPauta(s) {
     var v = vinculo(s), d = s.date, ocupado = (v && R.rodando[v.id]) || R.rodTar[d];
     /* 0.83.7: "Rondar agora" lê as duas frentes — o Painel do magistrado (voto e liberação pelo resumo) e a tarefa (caixas de liberação) */
@@ -258,7 +322,7 @@
       '<div class="rd-c"><button type="button" class="btn solid sm" data-rd="rondar2:' + esc(d) + '"' + (ocupado ? ' disabled' : '') + '>Rondar agora</button>' +
         (relatoriosOk() ? '<button type="button" class="btn line sm" data-rd="relatorio:' + esc(d) + '" title="Situação dos votos, Minutas e Acórdãos, para imprimir ou salvar em PDF">Relatórios</button>' : '') +
         (v && R.res[v.id] && R.res[v.id].lidoEm ? '<span class="muted">última ronda ' + esc(hora(R.res[v.id].lidoEm)) + '</span>' : '') + '</div>' +
-      (v ? '<span class="rd-eb rd-eb2">No Painel do magistrado</span>' + resultado(v.id) : '') + tarefaHtml(d) +
+      estadoHtml(s) + (v ? '<span class="rd-eb rd-eb2">No Painel do magistrado</span>' + resultado(v.id) : '') + tarefaHtml(d) +
       (R.diverg[d] && R.diverg[d].length ? listaTar('Liberados no app, sem liberar no PJe', R.diverg[d], true) : '');
   }
   function infoPauta(s) {
@@ -299,6 +363,7 @@
     var b = e.target.closest && e.target.closest('[data-rd]'); if (!b) return;
     var a = b.dataset.rd, k = a.slice(a.indexOf(':') + 1);
     if (/^rondar:/.test(a)) rondar(k);
+    else if (/^atualizar:/.test(a)) atualizarApp(k);
     else if (/^rondar2:/.test(a)) { var s2 = (R.cal || []).find(function (x) { return x.date === k; }), v2 = s2 && vinculo(s2); if (v2) rondar(v2.id); rondarTarefa(k); }
     else if (/^relatorio/.test(a)) abrirRelatorio(/^relatorio-acordaos/.test(a) ? 'acordaos' : 'votos', k);
     else if (/^editar:/.test(a)) { R.editar = k; pintar(); var i = host.querySelector('[data-rd-vinc="' + k + '"] input'); if (i) i.focus(); }

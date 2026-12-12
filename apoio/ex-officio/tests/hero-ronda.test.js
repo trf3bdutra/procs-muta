@@ -132,3 +132,17 @@ test('0.83.12: ronda integrada às etapas do Controle de pauta (só registra a l
   assert.match(r, /return integrar\(date\)/); assert.match(r, /if \(s\) return integrar\(s\.date\)/);
   assert.match(r, /Liberados no app, sem liberar no PJe/);
 });
+
+/* 0.83.12 · Monitoramento em duas abas: Chegadas (tarefas e triagem) | Pautas (deliberações e estado de cada voto) */
+test('Monitoramento: abas Chegadas e Pautas; estado de cada voto app × PJe', () => {
+  const mon = ler('extensao/monitor.js'), r = ler('extensao/ronda.js'), g = ler('extensao/gestao.js'), css = ler('extensao/hero-design.css');
+  assert.match(mon, /seg\('chegadas', 'Chegadas'/); assert.match(mon, /seg\('pautas', 'Pautas'/);
+  assert.match(mon, /Tarefas de chegada/); assert.match(mon, /Triagem das chegadas · inteiro teor, categorização e ficha/);
+  assert.match(mon, /\/api\/pauta\?fichas='/); assert.match(mon, /Dúvidas e diligências sobre processos da pauta/);
+  assert.match(mon, /compactoHtml: compactoHtml/); assert.match(g, /MutaMonitor\.compactoHtml\(\)/); assert.doesNotMatch(g, /MON_APP/);
+  assert.match(css, /#panel-mon\[data-mon=pautas\] #mon-app\{display:none!important\}/);
+  assert.match(ler('apoio/ex-officio/api/_ficha.js'), /inteiroTeor: \(r\.origem \|\| \{\}\)\['Autos - Inteiro teor'\]/);
+  assert.match(r, /function estadoHtml\(s\)/); assert.match(r, /\(pj === 'com voto' \|\| pj === 'liberado'\) && !it\.dataMinuta/, 'a tabela só grava a minuta; a liberação é do integrar()');
+  assert.match(r, /ses\(\)\.api\('\/api\/pauta\?data=' \+ encodeURIComponent\(d\), \{ method: 'POST'/);
+  assert.match(r, /liberado no app e sem voto no PJe/);
+});

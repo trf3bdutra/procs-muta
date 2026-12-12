@@ -662,7 +662,7 @@ async function resumos(req, res) {
         pendTxt: t['O que falta sanar'] || '', icTxt: t['Intercorrências'] || '', notasTxt: (r.origem || {})['Observações'] || '', sintese: t['Síntese Processual'] || '', questoes: linhas(t['Alegações']),
         etqSug: t['Etiquetas sugeridas'] || '', etqGab: t['Etiquetas'] || '', tipoJ: t['Tipo de Julgamento'] || '', tempest: t.Tempestividade || '',
         meta: sM.has(k) || !!t.META, sobr: sS.has(k), sens: (sX.has(k) || c['Sensível - Incluído'] === 'Sim') && c['Sensível - Excluído'] !== 'Sim',
-        tarefa: f.tarefa_atual || '', desde: f.data_entrada_tarefa || '', etqPje: f['Etiquetas Originais'] || '', assunto: f.Assunto || '',
+        tarefa: f.tarefa_atual || '', desde: f.data_entrada_tarefa || '', inteiroTeor: (r.origem || {})['Autos - Inteiro teor'] || '', /* 0.83.12: Monitoramento › Chegadas */ etqPje: f['Etiquetas Originais'] || '', assunto: f.Assunto || '',
         classe: f.classe_judicial || f.Classe || '', prioridade: f.prioridade || '', mpf: f.mpf || '', registrado: !!por[k],
         preparo: t.Preparo || '', repres: t['Representação'] || '', mpfSit: t.MPF || '', custos: t['MPF - Custos Legis'] || '',
         detalhamento: detalhamento(t), tipoCaso: tipoCasoDe(detalhamento(t)), tema: detalhamento(t).slice(0, 300), etqTri: etqTriagem(t, f),
