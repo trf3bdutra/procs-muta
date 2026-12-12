@@ -2442,3 +2442,21 @@ html[data-tema=escuro] #gab .hp-cab2 .hp-at.hp-al{background:#2e1a18;border-colo
 #gab .hp-cab2 .hp-card>.hp-et{padding:10px 12px 8px;border-top:0}
 #gab .hp-cab2 .hp-box{margin:0 10px 10px}
 html[data-tema=escuro] #gab .hp-cab2 .hp-tg2 i{background:#2e2742;color:#c8b6e6}
+/* 0.85.3 · título "assunto › assunto detalhado"; bloco único de questões e sínteses com setas; ficha completa no cartão
+   dos autos; resultado em lista suspensa */
+#gab .hp-cab2 .hp-tit .hp-ad{font-weight:500;color:var(--c2-m)}
+#gab .hp-cab2 .hp-tit .hp-ad-b{margin-left:4px;font:500 11px Figtree,Inter,system-ui,sans-serif;vertical-align:middle}
+#gab .hp-cab2 .hp-ad-ed{display:flex;align-items:flex-start;gap:6px;margin:4px 0 0}#gab .hp-cab2 .hp-ad-ed>*:first-child{flex:1}
+#gab .hp-cab2 .hp-car{margin:10px 0 0;border:1px solid var(--c2-l);background:var(--c2-w)}
+#gab .hp-cab2 .hp-car-h{display:flex;align-items:center;gap:2px;padding:4px 6px;border-bottom:1px solid var(--c2-l);background:var(--c2-p)}
+#gab .hp-cab2 .hp-car-n{all:unset;cursor:pointer;display:grid;place-items:center;width:22px;height:22px;border-radius:2px;font:600 15px/1 Figtree,system-ui,sans-serif;color:var(--c2-g)}
+#gab .hp-cab2 .hp-car-n:disabled{opacity:.3;cursor:default}#gab .hp-cab2 .hp-car-n:not(:disabled):hover{background:var(--c2-w)}
+#gab .hp-cab2 .hp-car-t{all:unset;cursor:pointer;padding:4px 7px;font:600 9px/1.2 var(--c2-mono);letter-spacing:.1em;text-transform:uppercase;color:var(--c2-m);border-bottom:2px solid transparent}
+#gab .hp-cab2 .hp-car-t.ok::after{content:" ●";color:var(--c2-g);font-size:7px;vertical-align:middle}
+#gab .hp-cab2 .hp-car-t.on{color:var(--c2-i);border-bottom-color:var(--c2-o)}
+#gab .hp-cab2 .hp-car-h small{margin-left:auto;font:500 9.5px var(--c2-mono);color:var(--c2-m)}
+#gab .hp-cab2 .hp-car>.hp-cs{margin:0;padding:8px 10px;border:0}
+#gab .hp-cab2 .hp-car>.hp-cs .hp-cs-h{display:flex;justify-content:flex-end}#gab .hp-cab2 .hp-car>.hp-cs .hp-cs-r{display:none}
+#gab .hp-autos>h3 .hp-fbtn{margin-left:auto;height:24px;font-size:11px;letter-spacing:0;text-transform:none}
+#gab .hp-dres2{display:block}#gab .hp-dres2 select{font-weight:600}
+#gab .hp-dres2.r-ok select{color:#2f7340;border-color:#9cc9a6}#gab .hp-dres2.r-pa select{color:#9a6514;border-color:#dcc08a}#gab .hp-dres2.r-no select{color:#a8322a;border-color:#e3a59c}

@@ -238,9 +238,10 @@ test('painel 0.82: padrão da Pauta — abas, sigilo no cartão, gravação na f
     await pg.fill(adv, 'Advogada X'); await pg.dispatchEvent(adv, 'change');
     await pg.waitForFunction(() => window.MutaGabinete.V('triagem', 'Representação - Advogado') === 'Advogada X', null, { timeout: 5000 });
     /* 0.84.2: a Caracterização do caso fica nas Notas sobre o caso */
-    await pg.click('#gab [data-hp-atab="carac"]'); /* 0.85.2: a Caracterização é um quadro abrível no cabeçalho */
-    await pg.click('#gab .hp-atp .hp-carac .hp-mais[data-hp-ver="triagem.Recurso relacionado"]');
-    await pg.waitForSelector('#gab .hp-atp .hp-carac [data-fk="triagem.Recurso relacionado"]', { timeout: 15000 });
+    /* 0.85.3: o recurso relacionado fica no Julgamento, com os recursos */
+    await pg.click('#gab [data-hp="pro"]');
+    if (!(await pg.$('#gab .hp-body [data-fk="triagem.Recurso relacionado"]'))) await pg.click('#gab .hp-body .hp-mais[data-hp-ver="triagem.Recurso relacionado"]');
+    await pg.waitForSelector('#gab .hp-body [data-fk="triagem.Recurso relacionado"]', { timeout: 15000 });
     await pg.click('#gab [data-hp="caso"]');
     await pg.click('#gab .hp-body [data-hp-ficha]'); /* 0.84.7: o botão da ficha fica no alto da aba Caso */
     /* 0.82.16: o botão Ficha abre o site com o diálogo padrão da ficha do processo (?ficha=<CNJ>), sem ficha por cima do painel */
@@ -275,8 +276,9 @@ test('painel 0.82.1: sugestões por regra, "usar" grava e lista de valores de co
     assert.equal(await pg.getAttribute('#gab .hp-usa[data-hp-usa="triagem.Preparo"]', 'data-v'), 'Não se aplica');
     await pg.click('#gab [data-hp="caso"]');
     await pg.waitForSelector('#gab .hp-body[data-hp-aba="caso"]', { timeout: 15000 });
-    await pg.click('#gab [data-hp-atab="carac"]'); /* 0.85.2: a Caracterização é um quadro abrível no cabeçalho */
-    assert.ok(await pg.$('#gab .hp-atp .hp-carac input[data-fk="triagem.Tipo de Julgamento"][list] + datalist option[value="Agravo Interno"]'), 'tipo de julgamento com valores de costume');
+    /* 0.85.3: o tipo de julgamento fica no Encaminhamento da Triagem */
+    await pg.click('#gab [data-hp="tri"]');
+    assert.ok(await pg.$('#gab .hp-body input[data-fk="triagem.Tipo de Julgamento"][list] + datalist option[value="Agravo Interno"]'), 'tipo de julgamento com valores de costume');
     /* Gerador no Corretor */
     await pg.evaluate(() => window.MutaGabinete.irGerador());
     await pg.waitForSelector('#panel-min #cor-modos [data-cor-modo="ger"][aria-selected="true"]', { state: 'attached', timeout: 15000 });
@@ -309,9 +311,10 @@ test('painel 0.82.8: Acompanhamento com sinalizações, notas e solicitações; 
     assert.deepEqual(await pg.$$eval('#gab .hp-card .hp-rod .hp-rod-t', L => L.map(x => x.textContent)), ['Acompanhamento']);
     /* 0.82.14: Caso é a 1ª aba — caracterização, processo e origem, recursos e os precedentes com a consulta ao Compendium */
     await pg.click('#gab [data-hp="caso"]');
-    await pg.waitForSelector('#gab .hp-body[data-hp-aba="caso"] #hp-prec', { timeout: 15000 });
-    assert.deepEqual(await pg.$$eval('#gab .hp-body > .hp-sec > h3', L => L.map(x => x.childNodes[1].textContent.trim())), ['Autos · inteiro teor', 'Processo e origem', 'Recursos e peças', 'Precedentes relacionados']);
-    assert.ok(await pg.$('#gab .hp-comp a[href*="/compendio/"]'));
+    await pg.waitForSelector('#gab .hp-body[data-hp-aba="caso"] .hp-autos [data-hp-ficha]', { timeout: 15000 });
+    /* 0.85.3: ficha completa no cartão dos autos; os precedentes relacionados saíram da aba Caso (Gerador e Repertório) */
+    assert.deepEqual(await pg.$$eval('#gab .hp-body > .hp-sec > h3', L => L.map(x => x.childNodes[1].textContent.trim())), ['Autos · inteiro teor', 'Processo e origem', 'Recursos e peças']);
+    assert.equal(await pg.$('#gab #hp-prec'), null);
     await pg.selectOption('#gab #sn-tp', 'av'); await pg.fill('#gab #sn-tx', 'Parte idosa'); await pg.press('#gab #sn-tx', 'Enter');
     await pg.waitForSelector('#gab #hp-aco .hp-sg.av', { timeout: 5000 });
     await pg.check('#gab #hp-aco .hp-sg.pd input[type=checkbox]');
@@ -322,7 +325,8 @@ test('painel 0.82.8: Acompanhamento com sinalizações, notas e solicitações; 
     assert.equal(await pg.evaluate(() => window.MutaGabinete.V('pauta', 'Sustentação oral')), 'Preferência');
     /* 0.84.3: as sínteses ficam na faixa recolhível abaixo do detalhamento (que vai sem título, logo abaixo das partes) */
     /* 0.85.2: a síntese fática é um quadro abrível no cabeçalho; vazia, abre já para escrever */
-    await pg.click('#gab [data-hp-atab="sf"]');
+    await pg.click('#gab .hp-car [data-hp-car-i="1"]'); /* 0.85.3: no bloco de questões e sínteses, a síntese fática */
+    await pg.click('#gab .hp-car .hp-cs [data-hp-ed="triagem.Síntese Fática"]');
     await pg.fill('#gab .hp-cs [data-fk="triagem.Síntese Fática"]', 'Fatos do caso'); await pg.dispatchEvent('#gab .hp-cs [data-fk="triagem.Síntese Fática"]', 'change');
     await pg.click('#gab .hp-cs [data-hp-ed="triagem.Síntese Fática"]');
     await pg.waitForFunction(() => /Fatos do caso/.test([...document.querySelectorAll('#gab .hp-cs-t')].map(x => x.textContent).join(' ')), null, { timeout: 5000 });
@@ -486,9 +490,10 @@ test('painel 0.83.23: botões redondos nas Etapas (Minuta › Correção: revis�
     await foto('etp-rev.png');
     await pg.click('#gab #hp-acp [data-cf-fechar]');
     await pg.waitForFunction(() => !document.querySelector('#gab #hp-acp'), null, { timeout: 15000 });
-    /* 0.84.2: a Caracterização do caso no alto das Notas sobre o caso */
-    await pg.click('#gab [data-hp-atab="carac"]'); /* 0.85.2: a Caracterização é um quadro abrível no cabeçalho */
-    await pg.waitForSelector('#gab .hp-atp .hp-carac [data-fk="triagem.Tipo de Julgamento"]', { timeout: 15000 });
+    /* 0.85.3: questões, síntese fática e síntese processual num bloco com setas */
+    assert.deepEqual(await pg.$$eval('#gab .hp-car .hp-car-t', L => L.map(x => x.textContent)), ['Questões', 'Síntese fática', 'Síntese processual']);
+    await pg.click('#gab .hp-car [data-hp-car="1"]');
+    await pg.waitForSelector('#gab .hp-car .hp-car-t.on[data-hp-car-i="1"]', { timeout: 5000 });
     await foto('etp-notas.png');
     assert.deepEqual(P.erros, []);
   } finally { await P.fim(); }
@@ -503,8 +508,9 @@ test('painel 0.84.8: Decisão da monocrática (título, pronunciamento, hipótes
     await pg.click('#gab [data-hp="pro"]');
     await pg.waitForSelector('#gab .hp-dec .hp-dtit input[data-fk="producao.Mono - Título"]', { timeout: 15000 });
     assert.ok(await pg.$('#gab .hp-dhip .pm-ch.on'), 'hipótese marcada');
-    assert.deepEqual(await pg.$$eval('#gab .hp-dres .pm-ch[data-v]', L => L.map(x => x.dataset.v)), ['Provido', 'Parcialmente provido', 'Desprovido', 'Não conhecido']);
-    await pg.click('#gab .hp-dres .pm-ch[data-v="Desprovido"]');
+    /* 0.85.3: resultado numa lista suspensa, os mais usados primeiro */
+    assert.deepEqual(await pg.$$eval('#gab .hp-dres2 optgroup[label="Mais usados"] option', L => L.map(x => x.value)), ['Provido', 'Parcialmente provido', 'Desprovido', 'Não conhecido']);
+    await pg.selectOption('#gab .hp-dres2 select', 'Desprovido'); await pg.dispatchEvent('#gab .hp-dres2 select', 'change');
     await pg.waitForFunction(() => window.MutaGabinete.V('producao', 'Voto - Resultado') === 'Desprovido', null, { timeout: 5000 });
     await foto('jul-mono.png');
     assert.equal(await pg.$('#gab .hp-urgb'), null, 'sem urgência, sem o Pedido urgente');
