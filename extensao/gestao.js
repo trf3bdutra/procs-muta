@@ -257,18 +257,23 @@
       (D.msg ? '<p class="gx-msg' + (/^Não|erro/i.test(D.msg) ? ' err' : '') + '">' + esc(D.msg) + '</p>' : '') +
       (D.erro ? '<p class="gx-v err">' + esc(D.erro) + '</p>' : !D.lista ? '<p class="muted gx-v">Lendo…</p>' : '<div class="hn2-lst">' + (corpo || '<p class="hn2-vz">Nada neste recorte.</p>') + '</div>');
   }
+  /* 0.88.24 (pedido do gestor): cada diligência no cartão das Deliberações (MutaCartao.hc), como os avisos das Notificações */
   function avisoDil(t, eu) {
+    /* 0.88.24: no cartão das Deliberações (MutaCartao.hc), como as Notificações */
     var stg = STAGE_OK[t.stage] ? t.stage : 'todo', minha = norm(t.assignee) === eu, venc = stg !== 'done' && t.dueDate && t.dueDate < hoje();
-    var g = /^(Alta|Urgente)$/.test(t.urgency || '') ? 'ur' : /d[úu]vida|pedido/i.test((t.title || '') + ' ' + (t.origem || '')) ? 'du' : t.numero ? 'as' : 'eq';
     var em = t.atualizadoEm || t.criadoEm || '', hr = horaNot(em);
-    var meta = [esc((t.creator || 'alguém') + ' → ' + (t.assignee || 'sem responsável')), t.numero ? copiaBtn(t.numero) : '', t.dueDate ? '<span class="' + (venc ? 'dq-dl' : '') + '">prazo ' + esc(data(t.dueDate)) + (venc ? ' · vencida' : '') + '</span>' : '', em ? esc(data(em)) + (hr ? ' · ' + esc(hr) : '') : ''].filter(Boolean).join(' · ');
+    var meta = [t.dueDate ? '<span class="' + (venc ? 'venc' : '') + '">prazo ' + esc(data(t.dueDate)) + (venc ? ' · vencida' : '') + '</span>' : '', em ? '<span>' + esc(data(em)) + (hr ? ' · ' + esc(hr) : '') + '</span>' : ''].filter(Boolean).join('<i class="hc-d">·</i>');
     var acao = '<label class="dq-mv"><span class="sr">Mover para</span><select data-gx-etapa="' + esc(t.id) + '" aria-label="Mover para">' + ETAPAS.map(function (e) { return '<option value="' + e[0] + '"' + (e[0] === stg ? ' selected' : '') + '>' + e[1] + '</option>'; }).join('') + '</select></label>' +
-      (minha && stg !== 'done' ? '<button type="button" class="hn2-ac" data-gx-dr="' + esc(t.id) + '">Responder</button>' : '');
+      (minha && stg !== 'done' ? '<button type="button" class="btn line sm" data-gx-dr="' + esc(t.id) + '">Responder</button>' : '');
     var resp = D.resp[t.id] ? '<form class="gx-f dq-resp" data-gx-form="dresp" data-id="' + esc(t.id) + '"><textarea name="texto" rows="3" maxlength="2000" placeholder="Resposta a ' + esc(t.creator || 'quem criou') + ' (conclui a diligência)" required></textarea><label class="gx-conc"><input type="checkbox" name="manter"> manter aberta</label><span class="gx-fb"><button type="button" class="lnk" data-gx-dr="' + esc(t.id) + '">cancelar</button><button type="submit" class="btn solid sm">Responder</button></span></form>' : '';
-    return '<div class="hn2 dq-av g-' + g + (stg === 'done' ? ' lida' : ' novo') + (minha ? ' eu' : '') + '" data-dq="' + esc(t.id) + '" tabindex="0" title="Abrir a diligência"><span class="hn2-i">' + nSvg(g) + '</span>' +
-      '<div class="hn2-b"><span class="hn2-rt">' + esc((NOME_ET[stg] || 'A fazer').toLowerCase() + ' · ' + String(t.urgency || 'Média').toLowerCase()) + '</span>' + (t.origem && ORIG_DIL[t.origem] ? '<span class="hn2-rt dq-or">' + ORIG_DIL[t.origem] + '</span>' : '') + '<b>' + esc(t.title || 'Diligência') + '</b><small>' + meta + (t.numero && window.MutaPjeAbrir ? MutaPjeAbrir.botao(t.numero) : '') + '</small>' +
-      (t.description ? '<p>' + esc(t.description) + '</p>' : '') + resp + '</div><div class="hn2-a">' + acao + '</div></div>';
+    var urg = /^(Alta|Urgente)$/.test(t.urgency || '');
+    return hc({ p: 'dil', k: urg ? 'urg' : 'dil', tag: (NOME_ET[stg] || 'A fazer') + ' · ' + String(t.urgency || 'Média').toLowerCase(), st: venc ? 'vencida' : stg === 'done' ? 'concluída' : '', stCls: venc ? 'urg' : '', t: t.title || 'Diligência',
+      quem: (t.creator || 'alguém') + ' → ' + (t.assignee || 'sem responsável'), cnj: t.numero || '', meta: meta,
+      corpo: (t.origem && ORIG_DIL[t.origem] ? '<span class="dq-or">' + ORIG_DIL[t.origem] + '</span>' : '') + (t.description ? '<p class="hc-x">' + esc(t.description) + '</p>' : '') + resp,
+      dir: acao, cls: 'dq-av' + (stg === 'done' ? ' lida' : ' novo') + (minha ? ' eu' : ''), attr: ' data-dq="' + esc(t.id) + '" tabindex="0" title="Abrir a diligência"' });
   }
+
+
   function pintarDilQuadro() {
     var c = $('dil-app'); if (!c) return;
     var q = quem();
@@ -589,7 +594,22 @@
   }
   function diaNot(d){d=String(d||'').slice(0,10);if(!d)return 'Sem data';var hj=hoje();if(d===hj)return 'Hoje';var on=new Date(Date.parse(hj+'T12:00:00Z')-864e5).toISOString().slice(0,10);return d===on?'Ontem':data(d);}
   function horaNot(t){var d=new Date(t);if(isNaN(d)||!/T\d/.test(String(t||'')))return '';try{return d.toLocaleTimeString('pt-BR',{hour:'2-digit',minute:'2-digit'});}catch(e){return '';}}
+  /* 0.88.24 (pedido do gestor): cada aviso no cartão das Deliberações (MutaCartao.hc) — quadro do ícone, etiqueta do tipo, "nova" à
+     direita, título em Georgia, quem · processo (copiar e abrir) · data, o texto e as ações à direita. O desenho antigo ficou em itemCmtAntigo. */
   function itemCmt(n,lidas){
+    var g=recorteNot(n),k=chaveLida(n),lida=!!n.pend||!!lidas[k],cnj=n.numero?String(n.numero):'';
+    var so=soModal((n.titulo||'')+' '+(n.texto||''))[0];
+    var hk={du:n.tipo==='pedido'?'adi':'duv',as:'ass',ur:'urg',so:so==='pf'?'pref':so==='vc'?'vid':'so',se:'ses',eq:'not'}[g]||'not';
+    var tag=NRT[n.tipo]||({eq:n.tipo==='comunicado'?'Comunicado':'Equipe',se:'Sessão',so:'Sustentação',du:'Dúvida',as:'Para assinatura',ur:'Urgência'})[g]||'Aviso';
+    var acao=n.pend&&(n.tipo==='duvida'||n.tipo==='pedido')?'<button type="button" class="btn line sm" data-gx-decidir="d-du">Decidir</button>'
+      :cnj&&(g==='as'||g==='ur')?'<button type="button" class="btn line sm" data-gx-ficha="'+esc(cnj)+'" title="Abrir a ficha do processo no Ex Officio">Abrir ficha</button>'
+      :cnj?'<button type="button" class="btn line sm" data-gx-open="'+esc(cnj)+'" title="Abrir o prontuário">Abrir</button>'
+      :n.sessao?'<a class="btn line sm" target="_blank" rel="noopener" href="'+esc(site()+'/#controle:'+String(n.sessao).slice(0,10))+'">Abrir sessão</a>':'';
+    var hr=horaNot(n.em),corpo=(n.texto?'<p class="hc-x">'+esc(n.texto)+'</p>':'')+(n.link?'<a class="hn-lk" href="'+esc(/^https?:/.test(n.link)?n.link:site()+n.link)+'" target="_blank" rel="noopener">'+esc(n.linkTxt||'Abrir link')+' ↗</a>':'');
+    return hc({p:'not',k:hk,tag:tag,st:n.pend?'decidir':lida?'':'nova',stCls:n.pend||!lida?'pend':'',t:n.titulo||'Aviso',quem:n.de||'',cnj:cnj,meta:'<span>'+esc(data(n.em))+(hr?' · '+esc(hr):'')+'</span>',corpo:corpo,
+      dir:acao+(lida?'':'<button type="button" class="lnk hn-ok" data-gx-read="'+esc(k)+'" title="Marcar lida" aria-label="Marcar lida">✓ lida</button>'),cls:'hn3 g-'+g+(lida?' lida':' novo')+(n.nivel&&n.nivel!=='info'?' hn2-'+esc(n.nivel):'')});
+  }
+  function itemCmtAntigo(n,lidas){
     var g=recorteNot(n),k=chaveLida(n),lida=!!n.pend||!!lidas[k],cnj=n.numero||'';
     var acao=n.pend&&(n.tipo==='duvida'||n.tipo==='pedido')?'<button type="button" class="hn2-ac" data-gx-decidir="d-du">Decidir</button>'
       :cnj&&(g==='as'||g==='ur')?'<button type="button" class="hn2-ac" data-gx-ficha="'+esc(cnj)+'" title="Abrir a ficha do processo no Ex Officio">Abrir ficha</button>'

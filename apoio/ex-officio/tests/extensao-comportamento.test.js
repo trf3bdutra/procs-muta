@@ -510,10 +510,10 @@ test('Gabinete com calendário, marcos e equipe; Notificações por recorte como
     await pg.waitForSelector('#gbn-app .gbn-cal', { timeout: 15000 });
     /* Notificações completas: os sete recortes do /cmt, com contagem; Sustentações agrupadas por sessão */
     await pg.evaluate(() => MutaAbas.comunicacao());
-    await pg.waitForSelector('#del-app .hn2.g-as', { timeout: 15000 });
+    await pg.waitForSelector('#del-app .hc.g-as', { timeout: 15000 });
     assert.deepEqual(await pg.$$eval('#del-app .hn2-rec button', L => L.map(b => b.childNodes[0].textContent)), ['Tudo', 'Equipe', 'Sessões', 'Sustentações', 'Dúvidas e pedidos', 'Assinatura', 'Urgências']);
     assert.equal(await pg.$eval('#del-app [data-gx-rec="tudo"] i', e => e.textContent), '3');
-    assert.match(await pg.$eval('#del-app .hn2.g-as', e => e.textContent), /para assinatura[\s\S]*Abrir ficha/);
+    assert.match(await pg.$eval('#del-app .hc.g-as', e => e.textContent), /para assinatura[\s\S]*Abrir ficha/i);
     assert.equal(await pg.$eval('#del-app .hn2-dia', e => e.textContent), 'Hoje');
     await pg.click('#del-app [data-gx-rec="so"]');
     await pg.waitForSelector('#del-app .hn2-so li', { timeout: 5000 });
@@ -525,12 +525,12 @@ test('Gabinete com calendário, marcos e equipe; Notificações por recorte como
     await pg.waitForSelector('#tu-dil-pop:not([hidden]) [data-dlp-tudo]', { timeout: 15000 });
     await pg.click('#tu-dil-pop [data-dlp-tudo]');
     /* 0.88.16: o painel completo no desenho das Notificações — faixa, recortes com número, lista por dia, avisos com etiqueta */
-    await pg.waitForSelector('#dil-app .hn2.g-ur[data-dq="t1"]', { timeout: 15000 });
+    await pg.waitForSelector('#dil-app .hc.hc-urg[data-dq="t1"]', { timeout: 15000 });
     assert.match(await pg.$eval('#dil-app .hd-s', e => e.textContent), /em aberto[\s\S]*suas[\s\S]*prioritárias/i);
     assert.deepEqual(await pg.$$eval('#dil-app .hn2-rec button', L => L.map(b => b.childNodes[0].textContent)), ['Em aberto', 'Minhas', 'A fazer', 'Em andamento', 'Em revisão', 'Concluídas']);
     assert.ok(await pg.$('#dil-app .hn2-lst .hn2-dia'));
-    assert.match(await pg.$eval('#dil-app [data-dq="t1"] .hn2-rt', e => e.textContent), /a fazer · alta/);
-    await pg.click('#dil-app [data-dq="t1"] .hn2-b > b');
+    assert.match(await pg.$eval('#dil-app [data-dq="t1"] .hc-tg', e => e.textContent), /a fazer · alta/i);
+    await pg.click('#dil-app [data-dq="t1"] .hc-t'); /* 0.88.24: cartão das Deliberações */
     await pg.waitForSelector('#dq-dlg[open] h2', { timeout: 5000 });
     assert.equal(await pg.$eval('#dq-dlg h2', e => e.textContent), 'Editar diligência');
     assert.deepEqual(await pg.$$eval('#dq-dlg label', L => L.map(l => l.childNodes[0].textContent.trim())), ['Título', 'Descrição', 'Responsável', 'Prioridade', 'Prazo', 'Etapa', 'Processo', 'Sessão']);

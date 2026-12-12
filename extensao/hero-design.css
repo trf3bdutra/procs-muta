@@ -3599,3 +3599,20 @@ html body #gab#gab .hp-cab2 .hp-atr .hp-at.hp-at.hp-at.hp-at-u2.on .hp-at-i{colo
 #gab .hp-cab2 .hp-at-u2 .hp-u2-l2:focus-within{outline:2px solid color-mix(in srgb,var(--uk) 45%,transparent);outline-offset:1px;border-radius:2px}
 html[data-tema=escuro] body #gab#gab .hp-cab2 .hp-atr .hp-at.hp-at.hp-at.hp-at-u2{--atc:#a9b4ba}
 html[data-tema=escuro] #gab .hp-cab2 .hp-at-u2 .hp-u2-l2 i{background:rgba(255,255,255,.08)}
+/* 0.88.24 (pedido do gestor) · Notificações e Diligências: a faixa dos recortes mais compacta, numa linha só (rola de lado),
+   com o fundo cinza claro das faixas de título; os avisos no cartão das Deliberações (.hc) */
+html body :is(#del-app,#dil-app) .hn2-rec{display:flex!important;flex-wrap:nowrap!important;overflow-x:auto;scrollbar-width:thin;gap:0;margin:0 0 8px!important;padding:0 4px;background:#f5f6f6!important;border-top:1px solid #e3e6e7;border-bottom:1px solid #e3e6e7!important}
+html body :is(#del-app,#dil-app) .hn2-rec>button{flex:none!important;padding:8px 8px 6px!important;font:500 9px/1 var(--gb-mono,ui-monospace,monospace)!important;letter-spacing:.08em!important;border-bottom:2px solid transparent!important;white-space:nowrap}
+html body :is(#del-app,#dil-app) .hn2-rec>button[aria-selected=true]{border-bottom-color:var(--p53-gold,#a57829)!important;color:var(--cmt-ink,#203b39)!important;font-weight:700!important}
+html body :is(#del-app,#dil-app) .hn2-rec>button i{margin-left:3px;font-style:normal;font-weight:700}
+html[data-tema=escuro] body :is(#del-app,#dil-app) .hn2-rec{background:#142a36!important;border-color:#24404f!important}
+html body :is(#del-app,#dil-app) .hn2-lst{display:grid;gap:6px}
+html body :is(#del-app,#dil-app) .hn2-lst>.hc{margin:0}
+html body :is(#del-app,#dil-app) .hn2-lst>.hc.novo{border-left:3px solid var(--k)}
+html body :is(#del-app,#dil-app) .hn2-lst>.hc.lida{opacity:.82}
+html body :is(#del-app,#dil-app) .hc .hc-r{display:flex;flex-direction:column;align-items:flex-end;gap:4px}
+html body :is(#del-app,#dil-app) .hc .hc-r .btn{white-space:nowrap}
+html body :is(#del-app,#dil-app) .hc .hn-ok{font-size:10.5px}
+html body :is(#del-app,#dil-app) .hn2-dia{margin:6px 0 0;font:600 9px/1 var(--cmt-mono,ui-monospace,monospace);letter-spacing:.12em;text-transform:uppercase;color:var(--cmt-muted,#5b666a)}
+html body #dil-app .hc.dq-av{cursor:pointer}
+html body #dil-app .hc .dq-mv select{height:24px;max-width:120px;font:500 10.5px Inter,system-ui,sans-serif}
