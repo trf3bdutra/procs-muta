@@ -375,8 +375,8 @@ test('painel 0.82.8: Acompanhamento com sinalizações, notas e solicitações; 
     assert.ok(await pg.$('#gab .hp-cab2 .hp-ob-det .hp-qsl [data-qs-i]'), 'questões no ✎');
     await pg.click('#gab .hp-cab2 [data-hp-detok]');
     await pg.waitForSelector('#gab .hp-cab2 .hp-obc', { timeout: 5000 });
-    const [w1, w2] = await pg.$$eval('#gab .hp-cab2 .hp-eth2 > .hp-ett', L => L.map(x => Math.round(x.getBoundingClientRect().width))); /* 0.88.27: Etapa | Acompanhamento */
-    assert.ok(Math.abs(w1 - w2) <= 1, 'Etapa e Acompanhamento com o mesmo espaço');
+    /* 0.88.31: a Etapa é o rodapé do painel do objeto (sem faixa de título); a faixinha do Acompanhamento, com os indicadores, expande */
+    assert.equal(await pg.$('#gab .hp-cab2 .hp-eth2'), null); assert.ok(await pg.$('#gab .hp-cab2 .hp-et-rod .hp-steps')); assert.ok(await pg.$('#gab .hp-cab2 .hp-et-pess2 .hp-sgf-pl[data-hp-ett="aco"]'));
     await dock(pg, 'aco');
     await pg.click('#gab [data-hp-snnovo]'); /* 0.85.8: o criador abre pelo + do título */ await pg.selectOption('#gab #sn-tp', 'av'); await pg.fill('#gab #sn-tx', 'Parte idosa'); await pg.press('#gab #sn-tx', 'Enter');
     await pg.waitForSelector('#gab #hp-aco .hp-sg.av', { timeout: 5000 });
@@ -577,7 +577,7 @@ test('painel 0.83.23: botões redondos nas Etapas (Minuta › Correção: revis�
     assert.deepEqual(await pg.$$eval('#gab .hp-steps > *', L => L.map(x => x.dataset.hpEt != null ? 'e' + x.dataset.hpEt : x.className)), ['e0', 'hp-acs hp-acs-mc', 'e1', 'hp-acs hp-acs-cl', 'e2']);
     assert.deepEqual(await pg.$$eval('#gab .hp-acs-mc [data-hp-ac]', L => L.map(x => x.dataset.hpAc)), ['duv'], 'entre Minuta e Correção, só a dúvida');
     assert.deepEqual(await pg.$$eval('#gab .hp-acs-cl [data-hp-ac]', L => L.map(x => x.dataset.hpAc)), ['dev'], 'devolutiva entre Correção e Liberação');
-    assert.match(await pg.textContent('#gab .hp-eth'), /Etapa:\s*para correção/i, 'a fase vem no cabeçalho das etapas');
+    assert.match(await pg.textContent('#gab .hp-et-rod .hp-et-st'), /etapa\s*para correção/i, '0.88.31: a fase vem na faixa dos responsáveis, embaixo das etapas');
     assert.equal(await pg.$('#gab .hp-top .hp-fase'), null);
     assert.equal(await pg.$('#gab [data-hp-ac="nota"]'), null, 'sem o "ao corretor": o recado fica nas anotações');
     await foto('etp-0.png');

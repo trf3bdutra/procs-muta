@@ -3808,3 +3808,103 @@ html body.hero-redesign-v53 #topo-u#topo-u#topo-u:not([hidden])::before{display:
 html:not([data-tema=escuro]) body .layout>aside .nav.nav.nav,html:not([data-tema=escuro]) body .nav.nav.nav:has(#pv-nav-main){border-top:0!important;border-radius:16px 16px 0 0!important;box-shadow:0 -1px 0 #e6e8e9,0 -4px 10px rgba(32,59,57,.06)!important;background:#fff!important;z-index:30}
 html[data-tema=escuro] body .nav.nav.nav:has(#pv-nav-main){border-radius:16px 16px 0 0!important}
 html body .nav.nav.nav #pv-nav-main#pv-nav-main#pv-nav-main{border-top:0!important;border-radius:16px 16px 0 0!important;overflow:hidden}
+/* 0.88.31 (pedido do gestor) · sinalizações e anotações no cartão das Deliberações e Notificações (.hc): sem a borda grossa à esquerda,
+   quadro do ícone na cor do tipo, etiqueta e estado no alto, texto alinhado à esquerda (sem justificar nem hifenizar), quem · data em mono */
+html body #gab#gab .hc.hp-sgc{display:grid!important;grid-template-columns:28px minmax(0,1fr) auto!important;gap:0 9px!important;align-items:start;box-sizing:border-box;width:100%;max-width:100%;margin:0 0 6px!important;padding:8px 9px 8px 10px!important;border:1px solid var(--p53-line,#d8d3c6)!important;border-left-width:1px!important;border-radius:7px!important;background:var(--card,#fff)!important;font-size:11.5px;line-height:1.35;box-shadow:none!important}
+html body #gab#gab .hc.hp-sgc .hc-ic{background:var(--kb)!important;border-color:color-mix(in srgb,var(--k) 30%,transparent)!important;color:var(--k)!important}
+html body #gab#gab .hc.hp-sgc.ic{--k:#a8322a;--kb:#fbeeec}
+html body #gab#gab .hc.hp-sgc.pd{--k:#85601d;--kb:#f8efdb}
+html body #gab#gab .hc.hp-sgc.av{--k:#1b5878;--kb:#e5edf3}
+html body #gab#gab .hc.hp-sgc.nt{--k:#4f5d5a;--kb:#eeece4}
+html body #gab#gab .hc.hp-sgc.ok{opacity:.6}
+html body #gab#gab .hc.hp-sgc .hc-tg{white-space:normal;line-height:1.25}
+html body #gab#gab .hc.hp-sgc .hc-x{display:block!important;-webkit-line-clamp:unset!important;overflow:visible!important;margin:4px 0 0!important;font:400 12px/1.4 var(--cmt-font,Inter,system-ui,sans-serif)!important;color:var(--cmt-ink,#203b39)!important;text-align:left!important;hyphens:manual!important;-webkit-hyphens:manual!important;overflow-wrap:anywhere;letter-spacing:0}
+html body #gab#gab .hc.hp-sgc .hp-sg-tx{cursor:text;border-radius:3px}
+html body #gab#gab .hc.hp-sgc .hp-sg-tx:hover{background:rgba(165,120,41,.08)}
+html body #gab#gab .hc.hp-sgc .hc-n{margin-top:3px}
+html body #gab#gab .hc.hp-sgc .hc-r{flex-direction:row!important;align-items:center!important;gap:2px!important}
+html body #gab#gab .hc.hp-sgc .hp-sg-ck{display:grid;place-items:center;width:22px;height:22px}
+html body #gab#gab .hc.hp-sgc .hp-sg-ck input{width:14px;height:14px;margin:0!important;accent-color:var(--cmt-green,#235a55)}
+html body #gab#gab .hc.hp-sgc .hp-sg-x{width:22px!important;height:22px!important;padding:0!important;border:1px solid transparent;border-radius:4px;background:none;color:var(--cmt-muted,#5b666a);font-size:14px!important;line-height:1;cursor:pointer}
+html body #gab#gab .hc.hp-sgc .hp-sg-x:hover{border-color:#d9a7a0;color:#9b3a2e}
+html body #gab#gab .hc.hp-sgc .hp-sg-ed textarea{width:100%;box-sizing:border-box;margin:4px 0;font:12px/1.4 var(--cmt-font,Inter,system-ui,sans-serif)}
+html[data-tema=escuro] body #gab#gab .hc.hp-sgc{background:#10222e!important;border-color:#24404f!important}
+html[data-tema=escuro] body #gab#gab .hc.hp-sgc .hc-x{color:#ebeff1!important}
+html[data-tema=escuro] body #gab#gab .hc.hp-sgc.ic{--k:#f2a397;--kb:#3a1d1a}html[data-tema=escuro] body #gab#gab .hc.hp-sgc.pd{--k:#e6c27a;--kb:#33291a}
+html[data-tema=escuro] body #gab#gab .hc.hp-sgc.av{--k:#9cc3dd;--kb:#16303f}html[data-tema=escuro] body #gab#gab .hc.hp-sgc.nt{--k:#c3cbc9;--kb:#1e3341}
+/* 0.88.31 (pedido do gestor) · rodapé em dois blocos: processo (Prontuário · Autos · Produção · Repertório) no branco, com a aba aberta
+   em dourado; gabinete (Calendário · Deliberações · Monitoramento) numa ilha cinza-clara depois de um respiro, com a aba aberta em petróleo.
+   Larguras pelo tamanho de cada nome, para nenhum se cortar. */
+html body #pv-nav-main#pv-nav-main#pv-nav-main>button{padding-left:2px!important;padding-right:2px!important}
+html body #pv-nav-main#pv-nav-main#pv-nav-main>button:is(#tab-pront,#tab-autos,#tab-min,#tab-acervo,#tab-gab,#tab-cl,#tab-mon){flex:1 1 auto!important;min-width:0!important}
+html body #pv-nav-main#pv-nav-main#pv-nav-main>button .nav-text,html body #pv-nav-main#pv-nav-main#pv-nav-main>button .nav-text b{overflow:visible!important;text-overflow:clip!important;max-width:none!important}
+html body #pv-nav-main#pv-nav-main#pv-nav-main>button .nav-text b{font-size:10px!important}
+html body #pv-nav-main#pv-nav-main#pv-nav-main>:is(#tab-gab,#tab-cl,#tab-mon){background:#f1f3f4!important;margin-top:4px!important;margin-bottom:4px!important;border-radius:0!important}
+html body #pv-nav-main#pv-nav-main#pv-nav-main>#tab-gab:has(~:is(#tab-cl,#tab-mon):not([hidden])),html body #pv-nav-main#pv-nav-main#pv-nav-main>#tab-cl:has(~#tab-mon:not([hidden])){margin-right:-3px!important}
+html body #pv-nav-main#pv-nav-main#pv-nav-main>#tab-gab:not([hidden]),html body #pv-nav-main#pv-nav-main#pv-nav-main>#tab-gab[hidden]~#tab-cl:not([hidden]),html body #pv-nav-main#pv-nav-main#pv-nav-main>#tab-gab[hidden]~#tab-cl[hidden]~#tab-mon{margin-left:8px!important;border-top-left-radius:10px!important;border-bottom-left-radius:10px!important}
+html body #pv-nav-main#pv-nav-main#pv-nav-main>#tab-mon:not([hidden]),html body #pv-nav-main#pv-nav-main#pv-nav-main>#tab-cl:not([hidden]):not(:has(~#tab-mon:not([hidden]))),html body #pv-nav-main#pv-nav-main#pv-nav-main>#tab-gab:not(:has(~:is(#tab-cl,#tab-mon):not([hidden]))){border-top-right-radius:10px!important;border-bottom-right-radius:10px!important}
+html body #pv-nav-main#pv-nav-main#pv-nav-main>:is(#tab-gab,#tab-cl,#tab-mon)[aria-selected=true]{box-shadow:inset 0 -2px 0 #235a55!important}
+html body #pv-nav-main#pv-nav-main#pv-nav-main>:is(#tab-gab,#tab-cl,#tab-mon)[aria-selected=true] .nav-text b{color:#235a55!important}
+html[data-tema=escuro] body #pv-nav-main#pv-nav-main#pv-nav-main>:is(#tab-gab,#tab-cl,#tab-mon){background:#16303f!important}
+html[data-tema=escuro] body #pv-nav-main#pv-nav-main#pv-nav-main>:is(#tab-gab,#tab-cl,#tab-mon)[aria-selected=true]{box-shadow:inset 0 -2px 0 #6eba8a!important}
+html[data-tema=escuro] body #pv-nav-main#pv-nav-main#pv-nav-main>:is(#tab-gab,#tab-cl,#tab-mon)[aria-selected=true] .nav-text b{color:#6eba8a!important}
+/* 0.88.31 (pedido do gestor) · painel do objeto com a Etapa como rodapé integrado (sem faixa de título) e, embaixo, a faixinha do
+   Acompanhamento com os indicadores das sinalizações, que expande */
+html body #gab#gab .hp-cab2 .hp-et.hp-et-rod{margin:8px 0 0!important;padding:8px 0 4px!important;border:0!important;border-top:1px solid var(--hp-linha,#e2ddd0)!important;border-radius:0!important;background:transparent!important;box-shadow:none!important}
+html body #gab#gab .hp-cab2 .hp-et.hp-et-rod>.hp-eth{display:none!important}
+html body #gab#gab .hp-cab2 .hp-sgf{margin:6px -12px -12px;border-top:1px solid var(--hp-linha,#e2ddd0);background:#fafaf8;border-radius:0 0 8px 8px}
+html body #gab#gab .hp-cab2 .hp-sgf-b{all:unset;box-sizing:border-box;display:flex;align-items:center;gap:8px;width:100%;min-height:26px;padding:3px 12px;cursor:pointer}
+html body #gab#gab .hp-cab2 .hp-sgf-b:focus-visible{outline:2px solid var(--p53-gold,#a57829);outline-offset:-2px}
+html body #gab#gab .hp-cab2 .hp-sgf-t{font:600 9px/1 var(--cmt-mono,ui-monospace,monospace);letter-spacing:.12em;text-transform:uppercase;color:var(--hp-rot,#617570)}
+html body #gab#gab .hp-cab2 .hp-sgf-is{display:flex;align-items:center;gap:5px;flex-wrap:wrap;min-width:0;flex:1}
+html body #gab#gab .hp-cab2 .hp-sgf-is small{font:400 10.5px var(--cmt-font,Inter,system-ui,sans-serif);color:var(--hp-apag,#8a8474)}
+html body #gab#gab .hp-cab2 .hp-sgf-i{--k:#4f5d5a;--kb:#eeece4;display:inline-flex;align-items:center;gap:3px;height:18px;padding:0 6px 0 5px;border-radius:9px;background:var(--kb);color:var(--k);font-style:normal}
+html body #gab#gab .hp-cab2 .hp-sgf-i b{font:700 10px/1 var(--cmt-mono,ui-monospace,monospace)}
+html body #gab#gab .hp-cab2 .hp-sgf-i.ic{--k:#a8322a;--kb:#fbeeec}html body #gab#gab .hp-cab2 .hp-sgf-i.pd{--k:#85601d;--kb:#f8efdb}html body #gab#gab .hp-cab2 .hp-sgf-i.av{--k:#1b5878;--kb:#e5edf3}html body #gab#gab .hp-cab2 .hp-sgf-i.so{--k:#5b3f8a;--kb:#efeaf7}
+html body #gab#gab .hp-cab2 .hp-sgf-b .hero-conf-chevron{margin-left:auto;flex:none;transition:transform .15s}
+html body #gab#gab .hp-cab2 .hp-sgf.on .hp-sgf-b .hero-conf-chevron{transform:rotate(180deg)}
+html body #gab#gab .hp-cab2 .hp-sgf>.hp-et-acob{padding:6px 10px 10px;border-top:1px dashed var(--hp-linha,#e2ddd0);background:var(--card,#fff);border-radius:0 0 8px 8px}
+html[data-tema=escuro] body #gab#gab .hp-cab2 .hp-sgf{background:#0d1d27;border-color:#24404f}
+html[data-tema=escuro] body #gab#gab .hp-cab2 .hp-sgf>.hp-et-acob{background:#10222e;border-color:#24404f}
+html[data-tema=escuro] body #gab#gab .hp-cab2 .hp-sgf-i.ic{--k:#f2a397;--kb:#3a1d1a}html[data-tema=escuro] body #gab#gab .hp-cab2 .hp-sgf-i.pd{--k:#e6c27a;--kb:#33291a}html[data-tema=escuro] body #gab#gab .hp-cab2 .hp-sgf-i.av{--k:#9cc3dd;--kb:#16303f}html[data-tema=escuro] body #gab#gab .hp-cab2 .hp-sgf-i:is(.nt,.so){--k:#c3cbc9;--kb:#1e3341}
+html body #gab#gab .hp-cab2 .hp-sgf-ch{margin-left:auto;flex:none;display:grid;place-items:center;color:var(--hp-rot,#617570);transition:transform .15s}
+html body #gab#gab .hp-cab2 .hp-sgf.on .hp-sgf-ch{transform:rotate(180deg)}
+/* expandida: sem repetir o título nem os contadores (já estão na faixinha); ficam as resolvidas e o + */
+html body #gab#gab .hp-cab2 .hp-sgf>.hp-et-acob #hp-aco>.hp-eth{min-height:0!important;padding:0 0 4px!important;border:0!important;background:none!important;justify-content:flex-end}
+html body #gab#gab .hp-cab2 .hp-sgf>.hp-et-acob #hp-aco>.hp-eth>span{font-size:0!important;letter-spacing:0}
+html body #gab#gab .hp-cab2 .hp-sgf>.hp-et-acob #hp-aco>.hp-eth>span>.hp-eti{display:none!important}
+html body #gab#gab .hp-cab2 .hp-sgf>.hp-et-acob #hp-aco>.hp-eth>span>button{font-size:10px!important}
+html body #gab#gab .hp-cab2 .hp-sgf>.hp-et-acob #hp-aco>.hp-eth .hp-aco-p>.hp-st{display:none!important}
+html body #gab#gab .hp-cab2 .hp-sgf>.hp-et-acob #hp-aco>.hp-eth .hp-aco-p{margin-left:auto}
+/* 0.88.31 · responsáveis embaixo das etapas, numa faixa alinhada como a dos cartões (estado da etapa · minuta · revisão) */
+html body #gab#gab .hp-cab2 .hp-et-pess.hp-et-pess2{display:flex!important;align-items:stretch!important;justify-content:flex-start!important;gap:6px!important;flex-wrap:wrap;margin:10px 0 2px!important;padding:0!important}
+html body #gab#gab .hp-cab2 .hp-et-pess2>.hp-et-st{display:flex;flex-direction:column;justify-content:center;gap:2px;min-height:30px;padding:3px 9px;box-sizing:border-box;border:1px solid var(--hp-linha,#e2ddd0);border-radius:6px;background:var(--card,#fff)}
+html body #gab#gab .hp-cab2 .hp-et-pess2>.hp-et-st small{font:600 8.5px/1 var(--c2-mono,ui-monospace,monospace);letter-spacing:.1em;text-transform:uppercase;color:var(--hp-rot,#617570)}
+html body #gab#gab .hp-cab2 .hp-et-pess2>.hp-et-st b{font:600 11px/1.2 Inter,system-ui,sans-serif;color:var(--cmt-ink,#203b39)}
+html body #gab#gab .hp-cab2 .hp-et-pess2>.hp-pess2{display:flex!important;gap:6px!important;flex:1 1 auto!important;min-width:0;margin:0!important}
+html body #gab#gab .hp-cab2 .hp-et-pess2>.hp-pess2 .hp-pp{height:auto!important;min-height:30px!important;flex:1 1 0!important;max-width:none!important;border:1px solid var(--hp-linha,#e2ddd0)!important;border-radius:6px!important;background:var(--card,#fff)!important;padding:3px 7px!important;box-sizing:border-box}
+html body #gab#gab .hp-cab2 .hp-et-pess2>.hp-pess2 .gf :is(input,select){max-width:none!important;width:100%!important}
+html[data-tema=escuro] body #gab#gab .hp-cab2 .hp-et-pess2>:is(.hp-et-st,.hp-pess2 .hp-pp){background:#10222e!important;border-color:#24404f!important}
+html[data-tema=escuro] body #gab#gab .hp-cab2 .hp-et-pess2>.hp-et-st b{color:#ebeff1}
+html body #gab#gab .hp-cab2 .hp-et-pess.hp-et-pess2{flex-wrap:nowrap!important}
+html body #gab#gab .hp-cab2 .hp-et-pess2>.hp-et-st{flex:0 0 auto}
+html body #gab#gab .hp-cab2 .hp-et-pess2>.hp-pess2{flex:1 1 0!important;width:auto!important}
+html body #gab#gab .hp-cab2 .hp-et-pess2>.hp-pess2 .hp-pp{min-width:0!important;width:auto!important}
+/* pílula do Acompanhamento na linha dos responsáveis */
+html body #gab#gab .hp-cab2 .hp-et-pess2>.hp-sgf-pl{all:unset;box-sizing:border-box;flex:0 0 auto;display:flex;align-items:center;gap:4px;min-height:30px;padding:3px 6px 3px 7px;border:1px solid var(--hp-linha,#e2ddd0);border-radius:15px;background:var(--card,#fff);cursor:pointer}
+html body #gab#gab .hp-cab2 .hp-et-pess2>.hp-sgf-pl:hover{border-color:var(--hp-ctl,#c8c3b6)}
+html body #gab#gab .hp-cab2 .hp-et-pess2>.hp-sgf-pl:focus-visible{outline:2px solid var(--p53-gold,#a57829);outline-offset:1px}
+html body #gab#gab .hp-cab2 .hp-et-pess2>.hp-sgf-pl.on{border-color:var(--p53-gold,#a57829)}
+html body #gab#gab .hp-cab2 .hp-sgf-pl .hp-sgf-is{flex:0 0 auto;gap:3px;flex-wrap:nowrap}
+html body #gab#gab .hp-cab2 .hp-sgf-pl .hp-sgf-ch{margin-left:1px}
+html body #gab#gab .hp-cab2 .hp-sgf-pl.on .hp-sgf-ch{transform:rotate(180deg)}
+html body #gab#gab .hp-cab2 .hp-sgf-i.ok{--k:#617570;--kb:transparent;padding:0 2px}
+html body #gab#gab .hp-cab2 .hp-sgf.on{margin:8px -12px -12px;border-top:1px dashed var(--hp-linha,#e2ddd0);background:var(--card,#fff)}
+html body #gab#gab .hp-cab2 .hp-sgf.on>.hp-et-acob{border-top:0}
+html[data-tema=escuro] body #gab#gab .hp-cab2 .hp-et-pess2>.hp-sgf-pl{background:#10222e;border-color:#24404f}
+html[data-tema=escuro] body #gab#gab .hp-cab2 .hp-sgf.on{background:#10222e;border-color:#24404f}
+html body #gab#gab .hp-cab2 .hp-et-pess2>.hp-pess2 .hp-pp .hp-av{display:none!important}
+html body #gab#gab .hp-cab2 .hp-et-pess2>.hp-pess2 .hp-pp{padding:3px 6px!important}
+html body #gab#gab .hp-cab2 .hp-et-pess2>.hp-pess2 .gf{display:flex!important;flex-direction:column!important;align-items:stretch!important;justify-content:center;gap:2px!important;width:100%;min-width:0}
+html body #gab#gab .hp-cab2 .hp-et-pess2>.hp-pess2 .gf .gl{display:block!important;position:static!important;transform:none!important}
+html body #gab#gab .hp-cab2 .hp-et-pess2>.hp-pess2 .gf :is(input,select){height:auto!important;padding:0!important;font:600 11px/1.2 Inter,system-ui,sans-serif!important;appearance:none;-webkit-appearance:none;background-image:none!important}
