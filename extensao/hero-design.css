@@ -2784,3 +2784,31 @@ html[data-tema=escuro] #gab#gab .hp-cab2 .hp-bx.hp-et{--etb:#132835}
 #gab#gab .hp-cab2 .hp-urgsw input{width:16px!important;height:9px!important}
 #gab#gab .hp-cab2 .hp-urgsw input::after{top:1px!important;left:1px!important;width:7px!important;height:7px!important}
 #gab#gab .hp-cab2 .hp-urgsw input:checked::after{left:8px!important}
+/* 12/12/2026 (pedido do gestor) · faixas/painéis do pé do Prontuário (Acompanhamento | Anotações) e da Produção
+   (Conformidade | Gerador) num só padrão: pontas retas (raio 2), texto 12 no corpo, 10,5 nos complementos, 9,5 mono nos
+   rótulos de seção, títulos 12 · 650, cartões com o mesmo recuo e a mesma borda */
+:is(#gab .hp-dock-b,#min-conf>.mc-b) :is(*:not(input[type=checkbox]):not(input[type=radio]):not(.conf-badge):not(.hp-o)){border-radius:2px!important}
+:is(#gab .hp-dock-b,#min-conf>.mc-b){font-size:12px!important;line-height:1.4}
+:is(#gab .hp-dock-b,#min-conf>.mc-b) :is(p,li,label,td,th,.gf,.sg-bd){font-size:12px}
+:is(#gab .hp-dock-b,#min-conf>.mc-b) :is(small,.muted,.gn,.hp-st,.hero-ger-summary small){font-size:10.5px!important}
+:is(#gab .hp-dock-b,#min-conf>.mc-b) :is(h3,h4,summary,.hero-ger-summary b){font-size:12px!important;font-weight:650!important;line-height:1.3!important}
+:is(#gab .hp-dock-b,#min-conf>.mc-b) :is(.hp-sg-sec,.hp-qn>span,.hp-qs h3,.pc-sh h3,.hero-ger-coverage>summary,.gg>summary h4){font:600 9.5px/1.2 var(--ex-mono,ui-monospace,SFMono-Regular,Consolas,monospace)!important;letter-spacing:.14em!important;text-transform:uppercase!important}
+:is(#gab .hp-dock-b,#min-conf>#panel-conf) :is(details,section,.card,.hp-qs,.cf-top,.cf-res,.hp-sg){border:1px solid var(--cmt-line,#ded9cc)!important;box-shadow:none!important}
+:is(#gab .hp-dock-b,#min-conf>#panel-conf) :is(details,section,.card,.hp-qs){padding:8px 10px!important;margin:0 0 8px!important;background:var(--cmt-paper,#fff)!important}
+:is(#gab .hp-dock-b,#min-conf>#panel-conf) details>summary{padding:0!important;min-height:0!important}
+:is(#gab .hp-dock-b,#min-conf>.mc-b) :is(input[type=text],input:not([type]),select,textarea){font-size:12px!important;padding:4px 7px!important}
+:is(#gab .hp-dock-b,#min-conf>.mc-b) :is(input[type=text],input:not([type]),select){height:26px!important}
+:is(#gab .hp-dock-b,#min-conf>.mc-b) :is(.btn,button.btn){height:24px!important;padding:0 9px!important;font-size:11px!important}
+#gab .hp-dock-b .hp-sg{padding:6px 8px!important;margin:0 0 5px!important;border-left:3px solid #c98a2b!important}
+#gab .hp-dock-b .hp-sg.ic{border-left-color:#b4442f!important}#gab .hp-dock-b .hp-sg.av{border-left-color:#3f6f9c!important}#gab .hp-dock-b .hp-sg.nt{border-left-color:#a57829!important}
+#gab .hp-dock-b .hp-sg-c p{font-size:12px!important;margin:3px 0 0!important}
+#gab .hp-dock-b .hp-sg-tp{font-size:9px!important;padding:1px 5px!important}
+#gab .hp-dock-b .hp-sg-hd small{font-size:9px!important}
+#gab .hp-dock-nts{margin:0!important}#gab .hp-dock-nts>.hp-sg-sec{margin:4px 0 5px!important}
+#gab .hp-dock-ntn{margin-top:6px!important;align-items:flex-start}
+#gab .hp-dock-ntn textarea{min-height:26px}
+#gab .hp-dock-b .hp-qs .hp-qsl li b{font-size:12px}
+#min-conf>.mc-b details>summary h4,#min-conf>.mc-b details>summary b{font-size:12px!important}
+#min-conf>#hero-ger-dock.mc-b{padding:8px 10px 12px!important}
+#min-conf>#hero-ger-dock .hero-ger-parts{display:flex;flex-direction:column;gap:6px}
+#min-conf>.mc-b .ger-prec>summary,#min-conf>.mc-b .ger-prec>summary *{font:600 9.5px/1.2 var(--ex-mono,ui-monospace,SFMono-Regular,Consolas,monospace)!important;letter-spacing:.14em!important}
