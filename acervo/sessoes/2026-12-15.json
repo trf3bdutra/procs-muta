@@ -3,7 +3,7 @@
  "versao": 1,
  "nome": "15/12/2026",
  "date": "2026-12-15",
- "atualizadoEm": "2026-12-12T11:45:09.103Z",
+ "atualizadoEm": "2026-12-12T11:45:20.819Z",
  "itens": [
   {
    "cnj": "5007018-67.2024.4.03.6000",
@@ -1143,7 +1143,7 @@
    "resultado": "",
    "dataMinuta": "2026-12-11",
    "dataCorrecao": "2026-12-11",
-   "dataLiberacao": "",
+   "dataLiberacao": "2026-12-12",
    "obs": "",
    "ctl": {
     "resJulg": "Proposta: dar provimento à apelação, com retorno à origem (grupo 1) · ref.: ApCiv 5001322-16 (14/11/2026)",
@@ -1165,8 +1165,8 @@
       }
      ]
     },
-    "editadoPor": "Bruno",
-    "editadoEm": "2026-12-11T23:44:00.975Z",
+    "editadoPor": "Bruno · painel CMT",
+    "editadoEm": "2026-12-12T11:45:20.819Z",
     "lote": {
      "id": "1512-2886",
      "item": 24,
