@@ -3,7 +3,7 @@
  "versao": 1,
  "nome": "15/12/2026",
  "date": "2026-12-15",
- "atualizadoEm": "2026-12-12T11:53:44.827Z",
+ "atualizadoEm": "2026-12-12T11:53:52.223Z",
  "itens": [
   {
    "cnj": "5007018-67.2024.4.03.6000",
@@ -8828,7 +8828,7 @@
    "resultado": "",
    "dataMinuta": "2026-12-08",
    "dataCorrecao": "",
-   "dataLiberacao": "",
+   "dataLiberacao": "2026-12-12",
    "obs": "",
    "ctl": {
     "resJulg": "Proposta: agravo interno do INEP (ID 322223582) contra a decisão ID 321241349, que indeferiu o efeito suspensivo às apelações; apelações do INEP e da UFMS (IDs 319967674 e 319967676) contra a concessão (colação de grau; fato consumado); alternativas: julgar as apelações e a remessa, com o agravo interno prejudicado, ou julgar só o agravo interno ‖ Paradigma do Relator: AI 5012952-32.2022.4.03.0000 (acórdão do Relator, TRF-3, 3ª Turma, 14/04/2023)",
@@ -8856,8 +8856,8 @@
      ],
      "obsGeral": "Sentença concedeu a segurança e confirmou a liminar (ID 319967672); contrarrazões (IDs 319967678 e 322271289); decurso dos prazos registrado."
     },
-    "editadoPor": "Bruno",
-    "editadoEm": "2026-12-11T23:12:38.686Z",
+    "editadoPor": "Bruno · painel CMT",
+    "editadoEm": "2026-12-12T11:53:52.223Z",
     "lote": {
      "id": "1512-2s",
      "item": 166,
