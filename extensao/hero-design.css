@@ -2993,3 +2993,21 @@ html body #topo-u .tu-profile-trigger:has(.tu-av){gap:0!important;padding-inline
 #gab .hp-dec .hp-dec-et>h4 em{display:grid;place-items:center;width:16px;height:16px;border:1px solid #e3d6b8;border-radius:2px;background:#fbf3e0;font:700 9px/1 ui-monospace,monospace;font-style:normal;letter-spacing:0;color:var(--hp-ouro,#a57829)}
 #gab .hp-dec .hp-dec-et .gr{margin:0}
 html[data-tema=escuro] #gab .hp-dec .hp-dec-et>h4 em{background:transparent;border-color:#1e3747}
+/* 0.87.3 · faixa do pé (Acompanhamento | Anotações): a seta é botão (abre a última aba ou minimiza); Anotações no padrão do Acompanhamento */
+#gab .hp-dock-bar .hp-dock-tg{all:unset;cursor:pointer;display:grid;place-items:center;width:28px;margin-left:auto;align-self:stretch}
+#gab .hp-dock-bar .hp-dock-tg:focus-visible{outline:2px solid var(--cmt-gold,#a57829);outline-offset:-3px}
+#gab .hp-dock-bar .hp-dock-tg .hero-conf-chevron{margin:4px 0 0!important;transform:rotate(45deg)!important}
+#gab .hp-dock:not([data-ab=""]) .hp-dock-bar .hp-dock-tg .hero-conf-chevron{transform:rotate(225deg)!important;margin:-4px 0 0!important}
+#gab .hp-dock-b .hp-nt-eth{display:flex;align-items:center;justify-content:flex-end;min-height:0;margin:0 0 4px}
+#gab .hp-dock-b .hp-nt-eth .hp-aco-p{display:inline-flex;align-items:center;gap:4px;flex-wrap:wrap}
+#gab .hp-dock-b .hp-nt-eth .hp-aco-p>.hp-st{display:none}
+html body #gab#gab#gab .hp-dock-b .hp-dock-nt :is(.hp-qs,.hp-qs-b){border:0!important;padding:0!important;margin:0!important;background:transparent!important;box-shadow:none!important}
+#gab .hp-dock-b .hp-dock-nt .hp-qs>h3{display:none}
+#gab .hp-dock-b .hp-dock-nt .hp-dock-nts{margin-top:8px;padding-top:6px;border-top:1px solid var(--cmt-line,#ded9cc)}
+#gab .hp-dock-b .hp-dock-ntn textarea{border-radius:2px;border-color:var(--cmt-line,#ded9cc)}
+#gab .hp-body{padding-bottom:52px}
+/* 0.87.3 (pedido do gestor): sem pedido urgente, o quadro Urgência não mostra o símbolo (nada de triângulo cinza) */
+#gab .hp-urgq:not(.on) .hp-at-i{display:none!important}
+/* 0.87.3 (pedido do gestor): a Minuta deixa o rosa e fica num azul puxado para o verde (petróleo claro), entre a Correção (azul) e a Liberação (verde) */
+#gab{--k-min:hsl(186 62% 34%)!important;--k-min-c:hsl(186 50% 93%)!important}
+html[data-tema=escuro] #gab{--k-min:hsl(186 55% 62%)!important;--k-min-c:hsl(186 30% 18%)!important}

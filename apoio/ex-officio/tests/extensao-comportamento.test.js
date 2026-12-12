@@ -562,6 +562,12 @@ test('painel 0.84.8: Decisão da monocrática (título, pronunciamento, hipótes
     await pg.click('#gab [data-hp="pro"]');
     await pg.waitForSelector('#gab .hp-dec', { timeout: 15000 });
     assert.equal(await pg.$('#gab .hp-dec .hp-dtit'), null, '0.85.8: o título do caso foi para o cabeçalho');
+    /* 0.87.3: faixa do pé — a aba abre; a seta minimiza e reabre a última; Esc minimiza; Anotações sem cartão em volta */
+    await pg.click('#gab [data-hp-dock="nt"]'); await pg.waitForFunction(() => document.querySelector('#gab .hp-dock').dataset.ab === 'nt', null, { timeout: 5000 });
+    assert.ok(await pg.$('#gab .hp-dock-b .hp-nt-eth [data-nt-foco]')); assert.equal(await pg.$eval('#gab .hp-dock-b .hp-qs', e => getComputedStyle(e).borderTopWidth), '0px', 'Anotações sem cartão em volta');
+    await pg.click('#gab [data-hp-dock-tg]'); await pg.waitForFunction(() => document.querySelector('#gab .hp-dock').dataset.ab === '', null, { timeout: 5000 });
+    await pg.click('#gab [data-hp-dock-tg]'); await pg.waitForFunction(() => document.querySelector('#gab .hp-dock').dataset.ab === 'nt', null, { timeout: 5000 });
+    await pg.keyboard.press('Escape'); await pg.waitForFunction(() => document.querySelector('#gab .hp-dock').dataset.ab === '', null, { timeout: 5000 });
     /* 0.86.7: vazio, nada no cabeçalho; o detalhamento da minuta se registra no Julgamento */
     assert.equal(await pg.$('#gab .hp-cab2 .hp-dc-add'), null); assert.ok(await pg.$('#gab .hp-dec [data-fk="producao.Mono - Título"]'));
     /* 0.86.5: hipótese e resultado em botões, como na página Mono do Ex Officio */
