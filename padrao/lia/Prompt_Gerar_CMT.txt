@@ -79,7 +79,7 @@ Campos — acórdão (pauta de julgamento):
 - pecas — lista [{"desc","id","data"}] de outras peças relevantes
 - pendencias — lista de providências que impedem ou atrasam o julgamento (intimar para contrarrazões, aguardar parecer, juntar mídia, conferir prevenção ou conexão, regularizar representação…)
 Campos — decisão monocrática:
-- tipoAto — Tipo de ato (uma destas opções, exatamente: "Decisão monocrática (art. 932)" | "Decisão de urgência" | "Despacho" | "Decisão de admissibilidade" | "Juízo de retratação" | "Homologação / extinção")
+- tipoAto — Pronunciamento (uma destas opções, exatamente: "Despacho" | "Decisão interlocutória" | "Decisão monocrática (art. 932)" | "Acórdão")
 - hip932 — Hipótese do art. 932 (uma destas opções, exatamente: "III · recurso inadmissível, prejudicado ou sem impugnação específica" | "IV a · contrário a súmula do STF, STJ ou do TRF" | "IV b · contrário a repetitivo do STF ou STJ" | "IV c · contrário a IRDR ou IAC" | "V a · decisão recorrida contrária a súmula" | "V b · decisão recorrida contrária a repetitivo" | "V c · decisão recorrida contrária a IRDR ou IAC" | "Não se aplica")
 - fundamento — Precedente ou fundamento (texto)
 - resJulg — Resultado (uma destas opções, exatamente: "Provido" | "Parcialmente provido" | "Desprovido" | "Não conhecido" | "Prejudicado" | "Rejeitados" | "Acolhidos sem efeito infringente" | "Acolhidos com efeito infringente" | "Retratação exercida" | "Acórdão mantido" | "Deferido" | "Parcialmente deferido" | "Indeferido" | "Homologado" | "Extinto")
