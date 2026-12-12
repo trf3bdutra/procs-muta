@@ -481,7 +481,9 @@ test('Pauta abre o Controle de pauta do site; Solicitações e Sustentações no
     await pg.waitForFunction(() => document.getElementById('panel-mon').dataset.mon === 'pautas', null, { timeout: 15000 });
     /* 0.83.13: em Pautas, a faixa Deliberações | Solicitações e a lista enxuta; a lista completa com as ações fica recolhida; os votos, na faixa do pé */
     await pg.waitForSelector('#mon-delib', { state: 'attached', timeout: 15000 });
-    assert.ok(await pg.$('#mon-radar #ronda-app'), 'a ronda fica na faixa do pé');
+    assert.ok(await pg.$('#mon-radar #ronda-app'), 'a ronda no cartão Votos');
+    /* 0.88.37: a ronda no alto, aberta; deliberações e solicitações recolhidas abaixo */
+    assert.deepEqual(await pg.evaluate(() => { const r = document.getElementById('mon-radar'), d = document.getElementById('mon-delib-d'); return [r.open, getComputedStyle(r).position, !!(r.compareDocumentPosition(d) & Node.DOCUMENT_POSITION_FOLLOWING), d.contains(document.getElementById('mon-delib'))]; }), [true, 'static', true, true]);
     await pg.evaluate(() => { document.getElementById('mon-gerir').open = true; });
     await pg.waitForSelector('#pauta-app [data-pa="aba:sol"]', { state: 'visible', timeout: 15000 });
     assert.equal(await pg.$eval('#mon-app', e => getComputedStyle(e).display), 'none');

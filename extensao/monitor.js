@@ -37,6 +37,7 @@
      como no Controle de pauta; a lista completa com as ações (pauta.js) fica recolhida abaixo. O estado dos votos vira uma
      faixa no pé, expansível como a Conformidade (#mon-radar), com o radar da pauta atual no título e a ronda dentro. */
   var duvHost = document.createElement('div'); duvHost.id = 'mon-delib'; duvHost.className = 'gx-app';
+  var delD = document.createElement('details'); delD.id = 'mon-delib-d'; delD.className = 'mon-delib-d'; delD.innerHTML = '<summary>Deliberações e solicitações da pauta</summary>';
   var gerir = document.createElement('details'); gerir.id = 'mon-gerir'; gerir.innerHTML = '<summary>Lista completa e ações (Solicitações | Sustentações)</summary>';
   var radar = document.createElement('details'); radar.id = 'mon-radar'; radar.className = 'mon-radar';
   radar.innerHTML = '<summary><span class="mr-t">Votos</span><span class="mr-s" id="mr-s"></span><span class="hero-conf-chevron" aria-hidden="true"></span></summary><div class="mr-b"></div>';
@@ -44,11 +45,15 @@
     var w = host.parentNode, ra = document.getElementById('ronda-app'), pa = document.getElementById('pauta-app');
     if (!w) return;
     w.insertBefore(tabs, host);
-    w.appendChild(duvHost);
-    if (pa) { gerir.appendChild(pa); w.appendChild(gerir); }
+    /* 0.88.37 (pedido do gestor): em Minutas e votos, a ronda (estado de cada voto) sai do pé e fica aberta no alto; as deliberações
+       e solicitações da pauta vão para baixo, recolhidas (#mon-delib-d), com a lista completa e as ações */
     if (ra) radar.querySelector('.mr-b').appendChild(ra);
     w.appendChild(radar);
-    try { radar.open = localStorage.getItem('hero-mon-radar') === '1'; } catch (e) {}
+    delD.appendChild(duvHost); w.appendChild(delD);
+    if (pa) { gerir.appendChild(pa); w.appendChild(gerir); }
+    try { radar.open = localStorage.getItem('hero-mon-radar') !== '0'; } catch (e) { radar.open = true; }
+    try { delD.open = localStorage.getItem('hero-mon-delib') === '1'; } catch (e) {}
+    delD.addEventListener('toggle', function () { try { localStorage.setItem('hero-mon-delib', delD.open ? '1' : '0'); } catch (e) {} });
     radar.addEventListener('toggle', function () { try { localStorage.setItem('hero-mon-radar', radar.open ? '1' : '0'); } catch (e) {} });
   })();
   /* radar da pauta atual no título da faixa (ronda.js › radar) */
@@ -259,7 +264,7 @@
     if (objHost) objHost.hidden = M.vista !== 'saidas' && M.vista !== 'ntri' && M.vista !== 'atual';
     if (acSub) { acSub.hidden = !ACV[M.vista]; pintarAcSub(); }
     if (fontesHost) fontesHost.hidden = M.vista === 'mono'; /* 0.88.34: a Monocráticas é das Deliberações */
-    [duvHost, gerir, radar].forEach(function (x) { if (x) x.hidden = M.vista !== 'pautas'; });
+    [duvHost, gerir, radar, delD].forEach(function (x) { if (x) x.hidden = M.vista !== 'pautas'; });
   }
   function refAtual(A) {
     /* 0.83.17: a pauta de referência sempre começa na imediatamente próxima (não se lembra a escolha entre aberturas) */

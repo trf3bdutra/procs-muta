@@ -4070,3 +4070,14 @@ html[data-tema=escuro] #mon-acsub.mo-acsub{background:#10222e;border-color:#2440
 #gbn-app .gbn-es-c li.z{opacity:.5}
 html[data-tema=escuro] #gbn-app .gbn-es-c{background:#10222e;border-color:#24404f}
 html[data-tema=escuro] #gbn-app .gbn-es-t b,html[data-tema=escuro] #gbn-app .gbn-es-c li b{color:#ebeff1}
+/* 0.88.37 (pedido do gestor) · Minutas e votos: a ronda (Votos) no alto, aberta, como cartão; deliberações e solicitações recolhidas abaixo */
+#panel-mon #mon-radar.mon-radar{position:static!important;left:auto;right:auto;bottom:auto;z-index:auto;margin:0 0 10px!important;border:1px solid var(--p53-line,#d8d3c6)!important;border-top:2px solid var(--cmt-green,#235a55)!important;border-radius:8px;box-shadow:none!important;background:var(--card,#fff)}
+#panel-mon #mon-radar>.mr-b{max-height:none!important;overflow:visible!important}
+#panel-mon :is(#mon-delib-d,#mon-gerir){margin:0 0 10px;border:1px solid var(--p53-line,#d8d3c6);border-radius:8px;background:var(--card,#fff)}
+#panel-mon :is(#mon-delib-d,#mon-gerir)>summary{list-style:none;cursor:pointer;padding:8px 12px;font:600 9.5px/1.3 var(--cmt-mono,ui-monospace,monospace);letter-spacing:.12em;text-transform:uppercase;color:var(--p53-gold,#a57829)}
+#panel-mon :is(#mon-delib-d,#mon-gerir)>summary::-webkit-details-marker{display:none}
+#panel-mon :is(#mon-delib-d,#mon-gerir)>summary::before{content:"▸ ";color:var(--cmt-muted,#5b666a)}
+#panel-mon :is(#mon-delib-d,#mon-gerir)[open]>summary::before{content:"▾ "}
+#panel-mon #mon-delib-d>#mon-delib{padding:0 12px 10px}
+#panel-mon[data-mon]:not([data-mon="pautas"]) #mon-delib-d{display:none!important}
+html[data-tema=escuro] #panel-mon :is(#mon-radar.mon-radar,#mon-delib-d,#mon-gerir){background:#10222e;border-color:#24404f}
