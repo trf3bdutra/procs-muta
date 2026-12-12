@@ -242,7 +242,7 @@ test('painel 0.82: padrão da Pauta — abas, sigilo no cartão, gravação na f
     /* 0.84.2: a Caracterização do caso fica nas Notas sobre o caso */
     /* 12/12/2026: o recurso relacionado fica no Caso › Recursos e peças (saiu do Julgamento) */
     await pg.click('#gab [data-hp="caso"]');
-    if (!(await pg.$('#gab .hp-body [data-fk="triagem.Recurso relacionado"]'))) await pg.click('#gab .hp-body .hp-mais[data-hp-ver="triagem.Recurso relacionado"]');
+    if (!(await pg.$('#gab .hp-body [data-fk="triagem.Recurso relacionado"]'))) await pg.evaluate(() => { const sel = [...document.querySelectorAll('#gab .hp-body [data-hp-ver-sel]')].find(x => [...x.options].some(o => o.value === 'triagem.Recurso relacionado')); sel.value = 'triagem.Recurso relacionado'; sel.dispatchEvent(new Event('change', { bubbles: true })); }); /* 0.87.2: menu "+ Adicionar campo" */
     await pg.waitForSelector('#gab .hp-body [data-fk="triagem.Recurso relacionado"]', { timeout: 15000 });
     await pg.click('#gab .hp-sl-nav [data-hp-ficha]'); /* 12/12/2026: o botão da ficha fica na linha das lâminas do verso */
     /* 0.82.16: o botão Ficha abre o site com o diálogo padrão da ficha do processo (?ficha=<CNJ>), sem ficha por cima do painel */

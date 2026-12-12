@@ -2217,7 +2217,8 @@ var sg=[],ocultos=[],c=s[2].map(function(f){if(f==='@prazo')return hpPrazo();if(
       us.forEach(function(u){sg.push(u);x+=hpSugHtml(u);});
       var alto=/<textarea|<table|data-hp-tab|hp-prazo/.test(x);
       return '<div class="hp-f'+(alto?' hp-alto':'')+'">'+x+'</div>';}).join('');
-    var bt=ocultos.length?'<div class="hp-mais-l">'+ocultos.map(function(o){return '<button type="button" class="hp-mais" data-hp-ver="'+esc(o[0])+'">+ '+esc(o[1])+'</button>';}).join('')+'</div>':'';
+    /* 0.87.2 (pedido do gestor): os campos recolhidos num menu só ("+ Adicionar campo"), no lugar da fileira de "+ campo" */
+    var bt=ocultos.length?'<div class="hp-mais-l"><select class="hp-mais-sel" data-hp-ver-sel aria-label="Adicionar campo"><option value="">+ Adicionar campo ('+ocultos.length+')</option>'+ocultos.map(function(o){return '<option value="'+esc(o[0])+'">'+esc(o[1])+'</option>';}).join('')+'</select></div>':'';
     if(!c&&!bt)return null;
     var todas=sg.length>1?'<button type="button" class="hp-usa-t" data-hp-usa-todas="'+esc(JSON.stringify(sg.map(function(u){return [u.id,u.v];})))+'">usar as '+sg.length+'</button>':'';
     return {html:(S(c)?'<div class="gr">'+c+'</div>':'')+bt,todas:todas /* 12/12/2026: sem campo à vista, só os "+" (sem cartão vazio) */};}
@@ -2245,7 +2246,18 @@ function hpCorpo(aba){
   /* 0.82.7 · Acompanhamento como a aba do painel da Pauta: Sinalizações no alto, depois Encaminhamento, Monitoramento, Notas e Solicitações */
   var h='';if(aba==='aco')h+=hpSinal(1);
   /* 0.84.7 (pedido do gestor): o inteiro teor dos autos e o botão da ficha completa ficam no alto da aba Caso (antes, na Triagem e no alto do cartão) */
-  var SECS=null;if(aba==='pro'){var dz=hpDecisao();if(dz){h+=hpUrgBloco()+dz;SECS=hpSecoes('mm');}else  /* 12/12/2026: os recursos ficam no Caso › Recursos e peças */h+=hpUrgBloco();}
+  var SECS=null;if(aba==='pro'){var dz=hpDecisao();if(dz){
+      /* 0.87.2 (pedido do gestor): plano, solução processual, fundamentação, sucumbência e resultado individualizado integram o
+         cartão Decisão (não cartões soltos abaixo dele), como etapas numeradas e compactas dentro dele */
+      var inner='',k=0;HP_CHIP=-1;G.hpVer=G.hpVer||{};
+      /* etapa sem campo à vista não aparece: os campos dela vão a um menu só, "+ Adicionar campo", agrupado por etapa */
+      var og='',nOg=0;
+      try{hpSecoes('mm').forEach(function(s){var r=hpSecPinta(s);if(!r)return;
+        if(r.html.indexOf('class="gr"')<0){var ops=(r.html.match(/<option value="[^"]+">[^<]*<\/option>/g)||[]);if(ops.length){og+='<optgroup label="'+esc(s[0])+'">'+ops.join('')+'</optgroup>';nOg+=ops.length;}return;}
+        k++;inner+='<div class="hp-dec-et"><h4><em>'+k+'</em>'+esc(s[0])+r.todas+'</h4>'+r.html+'</div>';});}finally{HP_CHIP=0;}
+      if(nOg)inner+='<div class="hp-mais-l"><select class="hp-mais-sel" data-hp-ver-sel aria-label="Adicionar campo à estrutura da decisão"><option value="">+ Adicionar campo à estrutura ('+nOg+')</option>'+og+'</select></div>';
+      if(inner)dz=dz.replace(/<\/div><\/section>$/,'<div class="hp-dec-est"><p class="hp-dl">Estrutura da decisão</p>'+inner+'</div></div></section>');
+      h+=hpUrgBloco()+dz;SECS=[];}else  /* 12/12/2026: os recursos ficam no Caso › Recursos e peças */h+=hpUrgBloco();}
   /* 12/12/2026 (pedido do gestor): o inteiro teor dos autos entra na seção Recursos e peças (hpAutosCard(true,true)) */
   /* 0.86.0 (pedido do gestor): questões, síntese fática e síntese processual ficam na aba Caso, como campos (saíram do cabeçalho) */
   /* 0.86.7: questões e sínteses vão às Anotações da faixa do pé (hpDock) */
@@ -2829,6 +2841,7 @@ caixa.addEventListener('change', function (e) {
   if (t.closest('.hero-acomp') || /^(triagem\.(Urgência|Padrão - Espécie)|producao\.Destino|controles\.Sensível - (In|Ex)cluído)$/.test(t.dataset.fk) || G.aba === 'Processo') render();
 });
 caixa.addEventListener('toggle', function (e) { var c = e.target.classList; if (!c) return; if (c.contains('pm-sn')) { SN_AB = e.target.open; return; } if (c.contains('sq-card')) { SQ_AB = e.target.open; return; } if (c.contains('pm-mer')) { if (G.merAb !== e.target.open) { G.merAb = e.target.open; render(); } return; } if (c.contains('pm-aut')) { if (G.autAb !== e.target.open) { G.autAb = e.target.open; render(); } return; } if (c.contains('au-it') && window.MutaAutos) { window.MutaAutos.abrirTexto(e.target.dataset.auIt, e.target.open); return; } if (c.contains('au-auto-d') && window.MutaAutos) window.MutaAutos.estado().autoAb = e.target.open; if (c.contains('pc-s')) { G.pecAb = G.pecAb || {}; G.pecAb[e.target.dataset.grupo] = e.target.open; } }, true);
+caixa.addEventListener('change', function (e) { var t = e.target; if (t && t.matches && t.matches('[data-hp-ver-sel]')) { if (t.value) { G.hpVer = G.hpVer || {}; G.hpVer[t.value] = 1; render(); } return; } });
 caixa.addEventListener('change', function (e) { var t = e.target; if (!t || !t.matches || !t.matches('[data-hp-pv]')) return; var v = t.value; G.hpPv = v; G.hpMesaMsg = '';
   if (v === 'sel') marcar('triagem.Seleção Prévia', 'SELECIONADO PREVIAMENTE'); else if (S(V('triagem', 'Seleção Prévia'))) { marcar('triagem.Seleção Prévia', ''); marcar('pauta.Nova sessão de destino', ''); }
   agendar(400); render(); });

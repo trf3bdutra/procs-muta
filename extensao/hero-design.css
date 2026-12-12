@@ -2983,3 +2983,13 @@ html body #topo-u .tu-profile-trigger:has(.tu-av) .tu-profile-name{display:none!
 html body #topo-u .tu-profile-trigger:has(.tu-av){gap:0!important;padding-inline:2px!important}
 /* 0.87.1 · a etiqueta de estado das abas Triagem | Julgamento nunca passa de uma linha */
 #gab .hp-tab2 .hp-tab2-e{max-width:14em;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;display:inline-block;vertical-align:middle}
+/* 0.87.2 · campos recolhidos num menu só; estrutura da decisão dentro do cartão Decisão */
+#gab .hp-mais-l .hp-mais-sel{height:24px;max-width:100%;padding:0 6px;border:1px dashed var(--hp-linha,#d8d3c6);border-radius:2px;background:transparent;font:500 11px Inter,system-ui,sans-serif;color:var(--hp-verde,#235a55);cursor:pointer}
+#gab .hp-mais-l .hp-mais-sel:focus-visible{outline:2px solid var(--hp-ouro,#a57829);outline-offset:1px}
+#gab .hp-dec .hp-dec-est{margin-top:10px;border-top:1px solid var(--hp-linha,#d8d3c6);padding-top:4px}
+#gab .hp-dec .hp-dec-et{padding:6px 0;border-bottom:1px dashed var(--hp-linha,#d8d3c6)}
+#gab .hp-dec .hp-dec-et:last-child{border-bottom:0}
+#gab .hp-dec .hp-dec-et>h4{display:flex;align-items:center;gap:6px;margin:0 0 4px;font:600 9.5px/1.2 ui-monospace,SFMono-Regular,Consolas,monospace;letter-spacing:.12em;text-transform:uppercase;color:var(--hp-ouro2,#967022)}
+#gab .hp-dec .hp-dec-et>h4 em{display:grid;place-items:center;width:16px;height:16px;border:1px solid #e3d6b8;border-radius:2px;background:#fbf3e0;font:700 9px/1 ui-monospace,monospace;font-style:normal;letter-spacing:0;color:var(--hp-ouro,#a57829)}
+#gab .hp-dec .hp-dec-et .gr{margin:0}
+html[data-tema=escuro] #gab .hp-dec .hp-dec-et>h4 em{background:transparent;border-color:#1e3747}
