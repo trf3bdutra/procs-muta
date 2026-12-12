@@ -6,7 +6,7 @@
   "arquivo": "acervo/fonte.json",
   "chave": "processo"
  },
- "atualizado_em": "2026-12-12T04:27:12.562Z",
+ "atualizado_em": "2026-12-12T04:31:21.702Z",
  "registros": [
   {
    "processo": "0000011-75.2025.4.03.6000",
@@ -397587,18 +397587,18 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-27T02:48:30.839Z",
+    "atualizado_em": "2026-12-12T04:31:21.702Z",
     "Autos - Inteiro teor": "Peça essencial sem texto",
     "Autos - Peças essenciais sem texto": "404554060 (Documento Comprobatório)",
     "Autos - Extraído em": "2026-11-27",
     "Autos - Total": "8"
    },
    "triagem": {
-    "Urgência": "",
+    "Urgência": "Tutela de evidência",
     "Urgência - Observação": "",
-    "Urgência - Nível": "",
-    "Urgência - Apreciação": "",
-    "Urgência - Data": "",
+    "Urgência - Nível": "Urgente (24 h)",
+    "Urgência - Apreciação": "Pendente · não apreciada",
+    "Urgência - Data": "2026-12-12",
     "Urgência - Painel": "",
     "Tempest - Publicação": "",
     "Tempest - Protocolo": "",
