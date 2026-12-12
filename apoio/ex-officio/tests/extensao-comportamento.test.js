@@ -372,14 +372,15 @@ test('Pauta abre o Controle de pauta do site; Solicitações e Sustentações no
     assert.equal(await pg.$eval('#tab-mon', e => getComputedStyle(e).display), 'none', 'o botão Monitoramento segue fora do cabeçalho');
     await pg.click('#tab-gab');
     await pg.waitForFunction(() => !document.getElementById('panel-gab').hidden && !!document.querySelector('#gbn-app .gbn-cal'), null, { timeout: 15000 });
-    assert.deepEqual(await pg.$$eval('#hero-area-header-tabs button', L => L.map(b => b.textContent.replace(/\s+\d+$/, ''))), ['Gabinete', 'Chegadas', 'Pauta']);
+    assert.deepEqual(await pg.$$eval('#hero-area-header-tabs button', L => L.map(b => b.textContent.replace(/\s+\d+$/, ''))), ['Gabinete', 'Chegadas', 'Decisões', 'Pautas']); /* 0.86.3 */
     await pg.click('#hero-area-header-tabs button:nth-child(2)');
     await pg.waitForFunction(() => !document.getElementById('panel-mon').hidden && /Tarefas de chegada/.test(document.getElementById('mon-app').textContent), null, { timeout: 15000 });
     assert.equal(await pg.$eval('#tab-gab', e => e.getAttribute('aria-selected')), 'true', 'o Gabinete segue marcado nas Chegadas');
     assert.equal(await pg.$eval('#hero-area-header-tabs button:nth-child(2)', e => e.getAttribute('aria-selected')), 'true');
     assert.equal(await pg.$('#mon-vistas [data-mo-v]'), null, 'as abas Chegadas | Pautas saíram do painel');
-    await pg.click('#hero-area-header-tabs button:nth-child(3)');
-    await pg.waitForFunction(() => document.getElementById('panel-mon').dataset.mon === 'pautas' && document.querySelector('#hero-area-header-tabs button:nth-child(3)').getAttribute('aria-selected') === 'true', null, { timeout: 15000 });
+    /* 0.86.3: Pautas é o 4º botão (depois de Decisões), com o seletor da pauta colado a ele */
+    await pg.click('#hero-area-header-tabs [data-gb="pautas"]');
+    await pg.waitForFunction(() => document.getElementById('panel-mon').dataset.mon === 'pautas' && document.querySelector('#hero-area-header-tabs [data-gb="pautas"]').getAttribute('aria-selected') === 'true', null, { timeout: 15000 });
     /* 0.83.13: em Pautas, a faixa Deliberações | Solicitações e a lista enxuta; a lista completa com as ações fica recolhida; os votos, na faixa do pé */
     await pg.waitForSelector('#mon-delib', { state: 'attached', timeout: 15000 });
     assert.ok(await pg.$('#mon-radar #ronda-app'), 'a ronda fica na faixa do pé');
@@ -434,9 +435,15 @@ test('Gabinete com calendário, marcos e equipe; Notificações por recorte como
     /* marcos da semana: a data em destaque é a do marco, e a sessão vai ao lado */
     assert.equal(await pg.$eval('#gbn-app .gbn-sem .gbn-it>b', e => e.textContent), br(hj));
     assert.match(await pg.$eval('#gbn-app .gbn-sem .gbn-it>span', e => e.textContent), new RegExp('sessão de ' + br(ses).slice(0, 5)));
-    assert.match(await pg.$eval('#gbn-app .gbn-eq', e => e.textContent), /Bruno[\s\S]*133%[\s\S]*Rodrigo/);
-    /* 0.84.1: o Para deliberar mora no alto do Gabinete, não mais nas Notificações */
-    assert.ok(await pg.$('#gbn-app .gbn-delib .hn-delib [data-not-group="d-term"]'), 'Para deliberar no Gabinete');
+    /* 0.86.3: sem Equipe e ausências; as ausências no rodapé do calendário; o Para deliberar saiu do Gabinete (Decisões e Pautas) */
+    assert.equal(await pg.$('#gbn-app .gbn-eq'), null);
+    assert.ok(await pg.$('#gbn-app .gbn-cal details.gbn-aus'), 'ausências no rodapé do calendário');
+    assert.equal(await pg.$('#gbn-app .hn-delib'), null, 'sem Para deliberar no Gabinete');
+    await pg.click('#hero-area-header-tabs [data-gb="dec"]');
+    await pg.waitForSelector('#gbn-app .gbn-dec', { state: 'attached', timeout: 15000 });
+    assert.equal(await pg.$eval('#hero-area-header-tabs [data-gb="dec"]', e => e.getAttribute('aria-selected')), 'true');
+    await pg.click('#hero-area-header-tabs [data-gb="gab"]');
+    await pg.waitForSelector('#gbn-app .gbn-cal', { timeout: 15000 });
     /* Notificações completas: os sete recortes do /cmt, com contagem; Sustentações agrupadas por sessão */
     await pg.evaluate(() => MutaAbas.comunicacao());
     await pg.waitForSelector('#del-app .hn2.g-as', { timeout: 15000 });

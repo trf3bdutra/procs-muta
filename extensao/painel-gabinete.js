@@ -27,16 +27,16 @@
   function svg(d, n) { return '<svg viewBox="0 0 24 24" width="' + (n || 14) + '" height="' + (n || 14) + '" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + d + '</svg>'; }
 
   /* ---------- subabas: Gabinete · Chegadas · Pauta ---------- */
-  function vista() { return aberto('panel-mon') ? ((window.MutaMonitor && MutaMonitor.vista && MutaMonitor.vista()) || 'chegadas') : 'gab'; }
+  function vista() { return aberto('panel-mon') ? ((window.MutaMonitor && MutaMonitor.vista && MutaMonitor.vista()) || 'chegadas') : G.dec ? 'dec' : 'gab'; }
   function chegadas() { var L = mon() && MutaMonitor.lista ? MutaMonitor.lista() || [] : []; return { n: L.length, urg: L.filter(function (x) { return x.urg; }).length }; }
   function modos() {
     var q = quem(), v = vista(), B = [], c = chegadas();
-    if (pode(q)) B.push(['gab', 'Gabinete', 'Calendário, marcos, equipe e ausências']);
-    if (mon()) {
-      B.push(['chegadas', 'Chegadas' + (c.n ? ' ' + c.n : ''), c.n ? c.n + (c.n === 1 ? ' chegada' : ' chegadas') + (c.urg ? ', ' + c.urg + ' com urgência' : '') : 'Chegadas nas tarefas']);
-      B.push(['pautas', 'Pauta', 'Deliberações, solicitações e votos da pauta']);
-    }
-    var html = B.length > 1 ? B.map(function (b) { return '<button type="button" role="tab" data-gb="' + b[0] + '" aria-selected="' + (v === b[0]) + '" title="' + esc(b[2]) + '"' + (b[0] === 'chegadas' && c.urg ? ' data-urg="1"' : '') + '>' + esc(b[1]) + '</button>'; }).join('') : '';
+    /* 0.86.3 (pedido do gestor): Gabinete · Chegadas · Decisões (do Desembargador e do gestor) · Pautas, com a pauta no próprio botão */
+    if (pode(q)) B.push(['gab', 'Gabinete', 'Calendário, marcos e ausências']);
+    if (mon()) B.push(['chegadas', 'Chegadas' + (c.n ? ' ' + c.n : ''), c.n ? c.n + (c.n === 1 ? ' chegada' : ' chegadas') + (c.urg ? ', ' + c.urg + ' com urgência' : '') : 'Chegadas nas tarefas']);
+    if (pode(q)) { var nd = decN(); B.push(['dec', 'Decisões' + (nd.n ? ' ' + nd.n : ''), 'Decisões a assinar' + (nd.u ? ', ' + nd.u + ' com urgência' : '')]); }
+    if (mon()) B.push(['pautas', 'Pautas' + pautaRef(), 'Deliberações, solicitações e votos das pautas']);
+    var html = B.length > 1 ? B.map(function (b) { var bt = '<button type="button" role="tab" data-gb="' + b[0] + '" aria-selected="' + (v === b[0]) + '" title="' + esc(b[2]) + '"' + ((b[0] === 'chegadas' && c.urg) || (b[0] === 'dec' && decN().u) ? ' data-urg="1"' : '') + '>' + esc(b[1]) + '</button>'; return b[0] === 'pautas' ? bt + pautaSel() : bt; }).join('') : '';
     ['gb-modos', 'gb-modos-m'].forEach(function (id) { var n = $(id); if (n && n.innerHTML !== html) n.innerHTML = html; });
     badge();
   }
@@ -47,8 +47,13 @@
     b.hidden = !n; b.textContent = n ? String(n) : ''; b.classList.toggle('tu-urg', !!c.urg);
     b.title = n ? (c.urg ? c.urg + ' chegada(s) com urgência' : c.n + ' chegada(s) hoje') : '';
   }
+  function decN() { var x = X(), j = x.dados; if (!j) return { n: 0, u: 0 }; var A = ((j.assinar || {}).assinatura) || []; return { n: A.length, u: A.filter(function (a) { return a.urg; }).length }; }
+  function pautaRef() { return ''; }
+  /* 0.86.3 (pedido do gestor): o seletor da pauta no próprio botão Pautas, na linha das subabas */
+  function pautaSel() { var M = window.MutaMonitor; if (!M || !M.ativas) return ''; var A = M.ativas(), r = M.ref ? M.ref() : ''; if (!A.length) return '';
+    return '<select class="gb-ref" data-gb-ref aria-label="Pauta" title="Pauta de referência">' + A.map(function (x) { return '<option value="' + esc(x.date) + '"' + (x.date === r ? ' selected' : '') + '>' + esc(ddmm(x.date)) + (x.naoPublicada ? '*' : '') + '</option>'; }).join('') + '</select>'; }
   function ir(v) {
-    if (v === 'gab') { if (window.MutaAbas) MutaAbas.ir('gab'); modos(); return; }
+    if (v === 'gab' || v === 'dec') { G.dec = v === 'dec'; if (window.MutaAbas) MutaAbas.ir('gab'); pintar(); modos(); return; }
     if (!mon()) return;
     if (!aberto('panel-mon') && window.MutaAbas) MutaAbas.ir('mon');
     if (MutaMonitor.ir) MutaMonitor.ir(v);
@@ -57,11 +62,12 @@
   ['gb-modos', 'gb-modos-m'].forEach(function (id) {
     var n = $(id); if (!n) return;
     n.addEventListener('click', function (e) { var b = e.target.closest && e.target.closest('[data-gb]'); if (b) ir(b.dataset.gb); });
+    n.addEventListener('change', function (e) { var s = e.target.closest && e.target.closest('[data-gb-ref]'); if (s && window.MutaMonitor && MutaMonitor.trocarRef) { MutaMonitor.trocarRef(s.value); modos(); } });
   });
   /* aberto pela navegação (prontuario.js › abrirAba): quem só vê o Monitoramento vai direto às Chegadas */
   function abrir(n) {
     if (n === 'gab' && !pode(quem()) && mon()) { ir('chegadas'); return; }
-    if (n === 'gab') pintar();
+    if (n === 'gab') { pintar(); }
     modos();
   }
 
@@ -137,7 +143,7 @@
   }
   function ausencias(j) {
     var A = j.ausencias || [];
-    return A.length ? A.map(function (x) { return '<div class="gbn-it"><b>' + esc(x.nome) + '</b><span>' + esc(x.tipo) + ' · ' + esc(br(x.de)) + (x.ate && x.ate !== x.de ? ' a ' + esc(br(x.ate)) : '') + '</span></div>'; }).join('') : '<p class="gbn-vz">Nada pendente.</p>';
+    return A.length ? A.map(function (x) { return '<div class="gbn-it"><b>' + esc(br(x.de)) + (x.ate && x.ate !== x.de ? ' a ' + esc(ddmm(x.ate)) : '') + '</b><span>' + esc(x.nome) + ' · ' + esc(x.tipo) + '</span></div>'; }).join('') : '<p class="gbn-vz">Nenhuma ausência no período.</p>';
   }
   function secao(cls, titulo, sub, corpo) { return '<section class="gbn-q ' + cls + '"><h2>' + titulo + '<span class="gbn-sp"></span>' + (sub ? '<span class="gbn-n">' + esc(sub) + '</span>' : '') + '</h2>' + corpo + '</section>'; }
   function pintar() {
@@ -151,14 +157,14 @@
     if (x.erro && !j) { app.innerHTML = topo + '<p class="gbn-vz err">' + esc(x.erro) + '</p>'; return; }
     if (!j) { app.innerHTML = topo + '<p class="gbn-vz">Lendo o painel…</p>'; return; }
     var S = sessoes3(j), au = (j.ausencias || []).length;
-    /* 0.84.1: Para deliberar (antes nas Notificações), no alto, como as filas do /cmt; as ações são as de gestao.js */
-    var delib = window.MutaGestao && MutaGestao.paraDeliberarHtml ? MutaGestao.paraDeliberarHtml() : '';
-    app.innerHTML = topo + (delib ? '<div class="gbn-delib">' + delib + '</div>' : '') +
-      secao('gbn-cal', 'Calendário do <em>gabinete.</em>', 'produção por dia', calendario(j)) +
+    /* 0.86.3 (pedido do gestor): Decisões (subaba): as decisões a assinar, com urgência primeiro; o Para deliberar saiu do Gabinete */
+    if (G.dec) { app.innerHTML = topo + '<div class="gbn-delib gbn-dec">' + (window.MutaGestao && MutaGestao.decisoesHtml ? MutaGestao.decisoesHtml() : '') + '</div>'; return; }
+    app.innerHTML = topo +
+      secao('gbn-cal', 'Calendário do <em>gabinete.</em>', 'produção por dia', calendario(j) +
+        /* 0.86.3: as ausências num rodapé expansível do calendário, como eventos (Equipe e ausências saiu) */
+        '<details class="gbn-aus"' + (G.ausAb ? ' open' : '') + '><summary>Ausências<span class="gbn-n">' + au + '</span></summary><div class="gbn-lst">' + ausencias(j) + '</div></details>') +
       secao('gbn-mar', 'Marcos das <em>' + (S.length > 1 ? S.length + ' próximas sessões.' : 'próximas sessões.') + '</em>', '', '<div class="gbn-ses3">' + marcos(j) + '</div>') +
-      secao('gbn-sem', 'Marcos da <em>semana.</em>', (j.prazos || []).length ? (j.prazos.length + (j.prazos.length === 1 ? ' marco' : ' marcos')) : '', '<div class="gbn-lst">' + semana(j) + '</div>') +
-      secao('gbn-eq', 'Equipe e <em>ausências.</em>', (j.equipe || []).length + ' · ' + au + (au === 1 ? ' pedido' : ' pedidos'),
-        '<p class="gbn-k">Produção</p><div class="gbn-lst">' + equipe(j) + '</div><p class="gbn-k">Ausências a decidir</p><div class="gbn-lst">' + ausencias(j) + '</div>');
+      secao('gbn-sem', 'Marcos da <em>semana.</em>', (j.prazos || []).length ? (j.prazos.length + (j.prazos.length === 1 ? ' marco' : ' marcos')) : '', '<div class="gbn-lst">' + semana(j) + '</div>');
   }
   app.addEventListener('click', function (e) {
     var b = e.target.closest && e.target.closest('[data-gbn-mes],[data-gbn]'); if (!b) return;

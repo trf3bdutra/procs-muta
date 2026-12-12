@@ -192,8 +192,11 @@
       '<span class="md-g md-gd">Deliberações</span><span class="md-g md-gs">Solicitações</span>' +
       CATS.filter(function (c) { return c[2] === 'd'; }).map(chip).join('') + '<span class="md-sep" aria-hidden="true"></span>' + CATS.filter(function (c) { return c[2] === 's'; }).map(chip).join('') + '</div>' +
       (M.fDel ? '<p class="md-f">Só <b>' + esc(ROT[M.fDel]) + '</b> · <button type="button" class="lnk" data-md="">ver todas</button></p>' : '') +
-      (V.length ? '<ol class="mdk-l">' + V.map(function (x) { return cartaoDelib(x, ROT); }).join('') + '</ol>' : '<p class="muted mo-vz">Nada ' + (M.fDel ? 'nesta categoria' : 'nas pautas ativas') + '.</p>');
+      (V.length ? '<ol class="mdk-l">' + V.map(function (x) { return cartaoDelib(x, ROT); }).join('') + '</ol>' : '<p class="muted mo-vz">Nada ' + (M.fDel ? 'nesta categoria' : 'nas pautas ativas') + '.</p>') +
+      /* 0.86.3 (pedido do gestor): do antigo Para deliberar, as dúvidas, os pedidos e os votos a liberar (ações de gestao.js) */
+      (window.MutaGestao && MutaGestao.pautaDelibHtml ? '<div class="mon-gx">' + MutaGestao.pautaDelibHtml() + '</div>' : '');
   }
+  document.addEventListener('hero:gestao', function () { if (M.vista === 'pautas' && visivel()) pintarDuv(); });
   /* 0.83.18 (pedido do gestor) · cada deliberação ou solicitação vira um cartão como o do painel do Desembargador (/cmt):
      número (abre o prontuário) e copiar, caso (assunto e classe da pauta do app), minuta › correção e a trilha
      Minutado › Corrigido (ou Sem correção) › Liberado, com o pedido como último passo (tracejado dourado), com o estado.
@@ -301,7 +304,8 @@
     var A = window.MutaRonda && MutaRonda.ativas ? MutaRonda.ativas() : [], ref = refAtual(A);
     var atalho = M.vista === 'pautas' && ref ? '<a class="mo-ref-a" href="https://www.gabinete-cmt.com/#controle:' + esc(ref) + '" target="_blank" rel="noopener" title="Abrir esta pauta no Controle de pauta do Ex Officio">Pauta de ' + esc(ddmm(ref)) + ' no Controle de pauta <svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4l-9 9"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a>' : '';
     var quem = gestorReal() ? '<button type="button" class="lnk mo-quem-b" data-mo-q aria-expanded="' + M.quemAberto + '">Quem vê</button>' : '';
-    var sel = M.vista === 'pautas' && A.length ? '<label class="mo-ref"><span>Pauta</span><select data-tu-ref aria-label="Sessão da pauta" title="Sessão da pauta">' + A.map(function (x) {
+    /* 0.86.3: o seletor da pauta foi para o botão Pautas da linha das subabas */
+    var sel = false && M.vista === 'pautas' && A.length ? '<label class="mo-ref"><span>Pauta</span><select data-tu-ref aria-label="Sessão da pauta" title="Sessão da pauta">' + A.map(function (x) {
       return '<option value="' + esc(x.date) + '"' + (x.date === ref ? ' selected' : '') + (x.naoPublicada ? ' title="Pauta ainda não publicada à equipe"' : '') + '>' + esc(ddmm(x.date)) + (x.naoPublicada ? '*' : '') + '</option>'; }).join('') + '</select></label>' : '';
     tabs.innerHTML = sel || atalho || quem ? '<div class="mo-topo">' + sel + atalho + quem + '</div>' + (M.quemAberto ? quemHtml() : '') : '';
   }
@@ -399,7 +403,11 @@
   document.addEventListener('toggle', function (e) { if (e.target && e.target.classList && e.target.classList.contains('mo-cheg')) M.fechado = !e.target.open; }, true);
   window.MutaMonitor = { abrir: function () { carregar(); if (M.quemAberto) lerQuem(); },
     pautas: function () { carregar(); if (M.vista === 'pautas') { if (window.MutaRonda) MutaRonda.abrir(); if (window.MutaPauta) setTimeout(function () { MutaPauta.abrir(); }, 0); lerDuvidas(); } },
-    pintar: pintar, lista: function () { return listaTodas(); }, compactoHtml: compactoHtml, vista: function () { return M.vista; }, ir: irVista, cabecalho: function () { pintarCab(); return cab; },
+    pintar: pintar, lista: function () { return listaTodas(); },
+    /* 0.86.3: a pauta de referência e a troca, para o seletor no botão Pautas (painel-gabinete.js) */
+    ref: function () { return refAtual(window.MutaRonda && MutaRonda.ativas ? MutaRonda.ativas() : []); },
+    ativas: function () { return window.MutaRonda && MutaRonda.ativas ? MutaRonda.ativas() : []; },
+    trocarRef: function (d) { M.ref = d; if (window.MutaRonda && MutaRonda.ref) MutaRonda.ref(M.ref); abrirPainel('pautas'); pintarDuv(); pintarRadar(); pintarAbas(); }, compactoHtml: compactoHtml, vista: function () { return M.vista; }, ir: irVista, cabecalho: function () { pintarCab(); return cab; },
     /* 0.83.18: o balão das Notificações conta as deliberações e solicitações pendentes das pautas ativas daqui */
     delibPendentes: function () { if (!M.duv) { if (!M.pedidoDelib) { M.pedidoDelib = true; lerDuvidas(); } return null; } return linhasDelib().filter(function (x) { return x.pend; }).map(function (x) { return { c: x.c, rot: x.c === 'duv' ? 'Dúvida' : CURTO[x.c] }; }); } };
 })();

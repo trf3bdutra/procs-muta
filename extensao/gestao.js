@@ -584,7 +584,25 @@
       secDelib('d-term','Decisões terminativas para assinar e votos para liberar',PD.term.length+PD.vo.length,PD.term.map(itemAs).join('')+PD.vo.map(itemVoto).join(''))+
       secDelib('d-inter','Decisões interlocutórias e despachos',PD.inter.length,PD.inter.map(itemAs).join(''))+'</details>';
   }
+  /* 0.86.3 (pedido do gestor): o Para deliberar saiu do Gabinete e se divide entre Decisões (decisões a assinar, as com urgência
+     primeiro, e as interlocutórias e despachos) e Pautas (dúvidas, solicitações e votos a liberar) */
+  function decisoesHtml(){
+    var q=quem();if(!pode(q))return '';if(!X.dados)return '<p class="muted gx-v">Lendo…</p>';
+    var PD=paraDecidir(listas()),ord=function(L){return L.slice().sort(function(a,b){return (b.urg?1:0)-(a.urg?1:0);});};
+    var T=ord(PD.term),I=ord(PD.inter),nu=T.concat(I).filter(function(a){return a.urg;}).length;
+    if(!T.length&&!I.length)return '<p class="gbn-vz">Nenhuma decisão aguardando assinatura.</p>';
+    return (nu?'<p class="gx-urgk">'+nu+(nu===1?' decisão com urgência':' decisões com urgência')+' no alto</p>':'')+
+      secDelib('d-term','Decisões terminativas para assinar',T.length,T.map(itemAs).join(''))+
+      secDelib('d-inter','Decisões interlocutórias e despachos',I.length,I.map(itemAs).join(''));
+  }
+  function pautaDelibHtml(){
+    var q=quem();if(!pode(q)||!X.dados)return '';
+    var PD=paraDecidir(listas());if(!PD.du.length&&!PD.pe.length&&!PD.vo.length)return '';
+    return secDelib('d-du','Dúvidas e solicitações',PD.du.length+PD.pe.length,PD.du.map(itemDu).join('')+PD.pe.map(itemPe).join(''))+
+      secDelib('d-vo','Votos para liberar',PD.vo.length,PD.vo.map(itemVoto).join(''));
+  }
   function irDeliberar(gk){
+    if(window.MutaPainelGab&&MutaPainelGab.ir){MutaPainelGab.ir(gk==='d-du'||gk==='d-vo'?'pautas':'dec');return;}
     X.categoriasFechadas.decidir=false;if(gk)X.categoriasFechadas[gk]=false;
     if(window.MutaAbas)MutaAbas.ir('gab');if(window.MutaPainelGab&&MutaPainelGab.pintar)MutaPainelGab.pintar();
     setTimeout(function(){var el=document.querySelector('#gbn-app [data-not-group="'+(gk||'decidir')+'"]');if(el&&el.scrollIntoView)el.scrollIntoView({block:'start'});},60);
@@ -603,7 +621,7 @@
     c.innerHTML=painelGestao('Urgências','',atualizaBtn('ler-del',X.lendo),X.dados?metUrg:'','')+(X.msg?'<p class="gx-msg">'+esc(X.msg)+'</p>':'')+(X.erro?'<p class="gx-v err">'+esc(X.erro)+'</p>':!X.dados?'<p class="muted gx-v">Lendo…</p>':corpo);
   }
   /* 0.84: o Gabinete (calendário, marcos, equipe e ausências, como no /cmt) é desenhado por painel-gabinete.js com os mesmos dados (X.dados) */
-  function pintarGab(){if(window.MutaPainelGab&&MutaPainelGab.pintar)MutaPainelGab.pintar();}
+  function pintarGab(){if(window.MutaPainelGab&&MutaPainelGab.pintar)MutaPainelGab.pintar();try{document.dispatchEvent(new CustomEvent('hero:gestao'));}catch(e){}}
   function pintarGestao(){pintarDel();pintarUrg();pintarGab();if(window.MutaPauta&&window.MutaPauta.atualizarGestao)window.MutaPauta.atualizarGestao();}
   /* Mesmos registros e ações das Notificações, com escopo da sessão selecionada. */
   function pautaPendencias(sessao,itens,internas){
@@ -676,7 +694,7 @@
   /* ---------- eventos ---------- */
   function copiar(x) { var t = x.getAttribute('data-gx-copia'); try { navigator.clipboard.writeText(t).then(function () { var o = x.textContent; x.textContent = 'Copiado'; setTimeout(function () { x.textContent = o; }, 1000); }); } catch (e) {} }
   function ligar() {
-    var cd = $('dil-app'), cu=$('urg-app'), cg=$('gbn-app'), cx = $('del-app'); /* 0.84.1: o Para deliberar mora no Gabinete (#gbn-app) */
+    var cd = $('dil-app'), cu=$('urg-app'), cg=$('gbn-app'), cx = $('del-app'), cm = $('panel-mon'); /* 0.86.3: as ações das Pautas (dúvidas, pedidos, votos) */ /* 0.84.1: o Para deliberar mora no Gabinete (#gbn-app) */
     if (cd) {
       /* 0.84.1: clicar no cartão (fora do "mover para", dos botões e dos links) abre "Editar diligência", como no Ex Officio */
       cd.addEventListener('click', function (e) {
@@ -714,7 +732,7 @@
         var k = f.getAttribute('data-gx-form'); if (k === 'nova') criar(f); else if (k === 'editar') editar(f); else if (k === 'dresp') responderDil(f);
       });
     }
-    [cx,cu,cg,$('pauta-app')].filter(Boolean).forEach(function(cx){
+    [cx,cu,cg,cm,$('pauta-app')].filter(Boolean).forEach(function(cx){
       cx.addEventListener('click', function (e) {
         var x = e.target.closest('button'); if (!x) return;
         if (x.hasAttribute('data-gx-copia')) return copiar(x);
@@ -831,6 +849,6 @@
   }
   /* 0.84.3 · o ↻ do cabeçalho (gabinete.js) relê notificações, deliberações e diligências */
   function atualizar(){if(!quem().on)return;lerDil();lerDel();}
-  window.MutaGestao = { atualizar:atualizar, comPop:comPop, paraDeliberarHtml:paraDeliberarHtml, naoLidas:function(){var m=leituraNot();return X.app?notificacoes().filter(function(n){return !m[chaveLida(n)];}).length:null;}, abrir: abrir, mostrar: mostrar, pautaPendencias:pautaPendencias,pautaCard:pautaCard, _D: D, _X: X };
+  window.MutaGestao = { atualizar:atualizar, comPop:comPop, paraDeliberarHtml:paraDeliberarHtml, decisoesHtml:decisoesHtml, pautaDelibHtml:pautaDelibHtml, naoLidas:function(){var m=leituraNot();return X.app?notificacoes().filter(function(n){return !m[chaveLida(n)];}).length:null;}, abrir: abrir, mostrar: mostrar, pautaPendencias:pautaPendencias,pautaCard:pautaCard, _D: D, _X: X };
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', iniciar); else iniciar();
 })();
