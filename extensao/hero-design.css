@@ -2558,3 +2558,15 @@ html[data-tema=escuro] #gab .hp-body>.hp-sec>h3{color:#e6c27a!important}
 #gab .hp-body>.hp-sec .hp-f .gf:has(>.gl)>.gl{width:auto!important}
 #gab#gab .hp-body>.hp-sec .hp-f .gf:has(>.gl){display:flex!important;flex-direction:column!important;align-items:stretch!important;gap:0!important}
 #gab#gab .hp-body>.hp-sec .hp-f .gf:has(>.gl)>select,#gab#gab .hp-body>.hp-sec .hp-f .gf:has(>.gl)>input:not([type=checkbox]){width:100%!important;max-width:none!important}
+/* 0.86.1 · Questões e sínteses no desenho das notas do caso; questões enumeradas como na ementa; menus no lugar dos botões */
+#gab .hp-body>.hp-qs .hp-qs-b{display:grid;gap:10px;padding:12px;border:1px solid var(--hp-linha);border-radius:8px;background:var(--hp-card,#fff)}
+#gab .hp-qn{display:block}
+#gab .hp-qn>span{display:block;margin:0 0 4px;font:600 9px/1.2 SFMono-Regular,Consolas,ui-monospace,monospace;letter-spacing:.14em;text-transform:uppercase;color:#8a6420}
+#gab .hp-qn textarea{width:100%;box-sizing:border-box;min-height:46px;padding:7px 9px;border:1px solid var(--hp-linha);border-radius:3px;background:#fff;font:13px/1.4 Inter,Figtree,system-ui,sans-serif;color:var(--hp-tinta);resize:vertical}
+#gab .hp-qsl{list-style:none;margin:0;padding:0;display:grid;gap:4px}
+#gab .hp-qsl li{display:grid;grid-template-columns:22px minmax(0,1fr) 20px;align-items:center;gap:4px}
+#gab .hp-qsl b{font:700 12.5px Inter,Figtree,system-ui,sans-serif;color:var(--hp-tinta);text-align:right}
+#gab .hp-qsl input{height:30px;padding:0 8px;border:1px solid var(--hp-linha);border-radius:3px;background:#fff;font:13px Inter,Figtree,system-ui,sans-serif;color:var(--hp-tinta)}
+#gab .hp-qs-x{all:unset;cursor:pointer;text-align:center;color:var(--hp-apag);font-size:14px}
+#gab .hp-qs-add{all:unset;cursor:pointer;margin-top:4px;font:600 11px Figtree,Inter,system-ui,sans-serif;color:var(--hp-pet)}
+#gab .hp-prov select{width:100%}#gab .hp-prov input{margin-top:6px}

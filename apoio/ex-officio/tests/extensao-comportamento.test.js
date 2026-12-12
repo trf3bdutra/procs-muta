@@ -220,9 +220,10 @@ test('painel 0.82: padrão da Pauta — abas, sigilo no cartão, gravação na f
     assert.deepEqual(await pg.$$eval('#gab .hp-steps .hp-e b', L => L.map(x => x.textContent)), ['Autos', 'Análise', 'Destino']);
     /* 0.82.11: na triagem o Encaminhamento traz destino e providência ou ato (opções de um toque); o responsável fica só no cabeçalho */
     await pg.click('#gab [data-hp="tri"]');
-    await pg.waitForSelector('#gab .hp-prov [data-ch="origem.Próxima ação"][data-v="Despacho"]', { timeout: 15000 });
+    /* 0.86.1: providência ou ato num menu */
+    await pg.waitForSelector('#gab .hp-prov select[data-fk="origem.Próxima ação"]', { timeout: 15000 });
     assert.equal(await pg.$('#gab .hp-body [data-fk="origem.Responsável"]'), null);
-    await pg.click('#gab .hp-prov [data-v="Despacho"]');
+    await pg.selectOption('#gab .hp-prov select[data-fk="origem.Próxima ação"]', 'Despacho');
     await pg.waitForFunction(() => window.MutaGabinete.V('origem', 'Próxima ação') === 'Despacho', null, { timeout: 5000 });
     /* na triagem, a pílula é a do responsável (sem minuta nem correção) */
     assert.deepEqual(await pg.$$eval('#gab .hp-pess [data-fk]', L => L.map(x => x.dataset.fk)), ['origem.Responsável']);
@@ -231,7 +232,7 @@ test('painel 0.82: padrão da Pauta — abas, sigilo no cartão, gravação na f
     await pg.waitForFunction(() => /Segredo de Justiça/.test((document.querySelector('#gab .hp-card') || {}).textContent || ''), null, { timeout: 15000 });
     assert.equal(await pg.evaluate(() => window.MutaSigilo.bloqueado()), true);
     await pg.click('#gab [data-hp="tri"]');
-    await pg.click('#gab .hp-body [data-ch="triagem.Representação"][data-v="Irregular – intimar"]').catch(async () => { await pg.selectOption('#gab .hp-body [data-fk="triagem.Representação"]', 'Irregular – intimar'); });
+    await pg.selectOption('#gab .hp-body select[data-fk="triagem.Representação"]', 'Irregular – intimar'); /* 0.86.1: menus no lugar dos botões */
     const adv = '#gab .hp-body [data-fk="triagem.Representação - Advogado"]';
     await pg.waitForSelector(adv, { timeout: 15000 });
     assert.equal(await pg.$('#gab .hp-body [data-fk="triagem.Preparo - ID comprovante"]'), null, 'sem preparo comprovado, o comprovante fica fora');
@@ -508,7 +509,11 @@ test('painel 0.83.23: botões redondos nas Etapas (Minuta › Correção: revis�
     /* 0.86.0: questões e sínteses na aba Caso, como campos */
     assert.equal(await pg.$('#gab .hp-car'), null);
     await pg.click('#gab [data-hp="caso"]');
-    await pg.waitForSelector('#gab .hp-body .hp-qs [data-fk="triagem.Alegações"]', { timeout: 5000 });
+    await pg.waitForSelector('#gab .hp-body .hp-qs .hp-qsl [data-qs-i]', { timeout: 5000 }); /* 0.86.1: questões enumeradas */
+    await pg.fill('#gab .hp-qsl [data-qs-i="0"]', 'Cabimento de lucros cessantes'); await pg.press('#gab .hp-qsl [data-qs-i="0"]', 'Enter');
+    await pg.fill('#gab .hp-qsl [data-qs-i="1"]', 'Termo inicial'); await pg.dispatchEvent('#gab .hp-qsl [data-qs-i="1"]', 'change');
+    await pg.waitForFunction(() => window.MutaGabinete.V('triagem', 'Alegações') === '1. Cabimento de lucros cessantes\n2. Termo inicial', null, { timeout: 5000 });
+    if (process.env.HERO_FOTO) await (await pg.$('#gab .hp-body')).screenshot({ path: path.join(process.env.HERO_FOTO, 'caso-qs.png') });
     await foto('etp-notas.png');
     assert.deepEqual(P.erros, []);
   } finally { await P.fim(); }
@@ -524,7 +529,7 @@ test('painel 0.84.8: Decisão da monocrática (título, pronunciamento, hipótes
     await pg.waitForSelector('#gab .hp-dec', { timeout: 15000 });
     assert.equal(await pg.$('#gab .hp-dec .hp-dtit'), null, '0.85.8: o título do caso foi para o cabeçalho');
     assert.match(await pg.textContent('#gab .hp-cab2 .hp-dc-add'), /detalhamento da minuta/);
-    assert.ok(await pg.$('#gab .hp-dhip .pm-ch.on'), 'hipótese marcada');
+    assert.match(await pg.$eval('#gab .hp-dhip2', x => x.value), /^III/, 'hipótese marcada (menu)');
     /* 0.85.3: resultado numa lista suspensa, os mais usados primeiro */
     assert.deepEqual(await pg.$$eval('#gab .hp-dres2 optgroup[label="Mais usados"] option', L => L.map(x => x.value)), ['Provido', 'Parcialmente provido', 'Desprovido', 'Não conhecido']);
     await pg.selectOption('#gab .hp-dres2 select', 'Desprovido'); await pg.dispatchEvent('#gab .hp-dres2 select', 'change');
