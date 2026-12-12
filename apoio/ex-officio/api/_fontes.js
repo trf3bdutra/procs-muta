@@ -45,7 +45,7 @@ async function objetos(dias) {
   dias = Math.max(1, Math.min(60, dias || 7));
   const hoje = L.diaLocal ? L.diaLocal(Date.now()) : new Date(Date.now() - 4 * 3600e3).toISOString().slice(0, 10);
   const corte = new Date(Date.parse(hoje + 'T12:00:00Z') - (dias - 1) * 864e5).toISOString().slice(0, 10);
-  const [esc, fo, op, ar] = await Promise.all([L.lerJson('apoio/regras/escopo-triagem.json').then(r => r.dados).catch(() => null), L.lerGrande('acervo/fonte.json'), L.lerGrande('acervo/operacional.json').catch(() => ({ txt: '{}' })), L.lerGrande('acervo/operacional-arquivo.json').catch(() => ({ txt: '{}' }))]);
+  const [esc, chg, fo, op, ar] = await Promise.all([L.lerJson('apoio/regras/escopo-triagem.json').then(r => r.dados).catch(() => null), L.lerJson('apoio/chegadas.json').then(r => r.dados).catch(() => null), L.lerGrande('acervo/fonte.json'), L.lerGrande('acervo/operacional.json').catch(() => ({ txt: '{}' })), L.lerGrande('acervo/operacional-arquivo.json').catch(() => ({ txt: '{}' }))]);
   const F = JSON.parse(fo.txt).registros || [], O = {}, FX = {};
   (JSON.parse(op.txt).registros || []).forEach(r => { O[dg(r.processo)] = r; });
   F.forEach(r => { FX[dg(r.processo || r.Processo)] = r; });
@@ -75,19 +75,24 @@ async function objetos(dias) {
     nt.push({ cnj, urg, urgencia: urg ? S(t['Urgência']) : '', classe: S(f.classe_judicial || f.Classe), assunto: S(f.Assunto || f.assunto_judicial || f.Assunto_Principal), tarefa: tf, desde: DT(f.data_entrada_tarefa), responsavel: S((o.origem || {})['Responsável']), status: S(t['Status da triagem']) || 'A triar' });
   });
   nt.sort((a, b) => (b.urg - a.urg) || String(a.desde || '9').localeCompare(String(b.desde || '9')));
+  /* entradas no período: as chegadas registradas pela HERO (apoio/chegadas.json), só as das tarefas de entrada (como _chegadas.js › deEntrada) */
+  const ENT = /^\s*(recebidos da unidade|recebidos com (ed|embargos)|triagem de gabinete|analisar tipo de decis)/i, ent = [];
+  ((chg && chg.registros) || []).forEach(r => { const d = DT(r.dia || r.em); if (!noP(d) || (r.tarefa && !ENT.test(r.tarefa))) return; ent.push({ cnj: r.cnj || r.k, data: d, urg: !!r.urg, motivos: r.motivos || [], tarefa: S(r.tarefa) }); });
+  ent.sort((a, b) => b.data.localeCompare(a.data) || (b.urg - a.urg));
   /* atualizações projetadas pelo DJEN (última disponibilização no período) e pelo DataJud (último movimento no período), por processo da fonte */
   const dje = [], dju = [];
   F.forEach(f => { const cnj = f.processo || f.Processo; if (!cnj) return; const c = { classe: S(f.classe_judicial || f.Classe), assunto: S(f.Assunto || f.assunto_judicial || f.Assunto_Principal), tarefa: S(f.tarefa_atual) };
     const d1 = DT(f['DJEN · Última disponibilização']); if (noP(d1)) dje.push(Object.assign({ cnj, data: d1, doc: S(f['DJEN · Último documento']), com: S(f['DJEN · Última comunicação']), link: /^https:\/\/pje2g\.trf3\.jus\.br/.test(S(f['DJEN · Último link'])) ? S(f['DJEN · Último link']) : '' }, c));
     const d2 = DT(f['DataJud · Data movimento']); if (noP(d2)) dju.push(Object.assign({ cnj, data: d2, mov: S(f['DataJud · Último movimento']) }, c)); });
   dje.sort((a, b) => b.data.localeCompare(a.data)); dju.sort((a, b) => b.data.localeCompare(a.data));
-  return { hoje, dias, de: corte, saidas: { cont, itens: said.slice(0, 600) }, atualizacoes: { djen: { n: dje.length, itens: dje.slice(0, 400) }, datajud: { n: dju.length, itens: dju.slice(0, 400) } }, naoTriados: { n: nt.length, urg: nt.filter(x => x.urg).length, porTarefa: porT, itens: nt.slice(0, 600) } };
+  return { hoje, dias, de: corte, entradas: { n: ent.length, urg: ent.filter(x => x.urg).length, itens: ent.slice(0, 400) }, saidas: { cont, itens: said.slice(0, 600) }, atualizacoes: { djen: { n: dje.length, itens: dje.slice(0, 400) }, datajud: { n: dju.length, itens: dju.slice(0, 400) } }, naoTriados: { n: nt.length, urg: nt.filter(x => x.urg).length, porTarefa: porT, itens: nt.slice(0, 600) } };
 }
 async function handler(req, res, u) {
   res.setHeader('Cache-Control', 'no-store');
   try {
     if (req.method === 'GET' && req.query.objetos) {
-      if (!L.gestor(u) && !(await L.acessos(u).catch(() => ({}))).monitoramento) return res.status(403).json({ erro: 'O Monitoramento é do gestor e de quem ele designar.' });
+      const ac = L.gestor(u) ? {} : await L.acessos(u).catch(() => ({}));
+      if (!L.gestor(u) && !ac.monitoramento && !ac.desembargador) return res.status(403).json({ erro: 'O Monitoramento é do gestor, do Desembargador e de quem o gestor designar.' }); /* 0.88.36: o Desembargador vê as entradas e saídas do dia no Calendário */
       return res.status(200).json(await objetos(Number((req.query || {}).dias) || 7));
     }
     if (req.method === 'GET') {

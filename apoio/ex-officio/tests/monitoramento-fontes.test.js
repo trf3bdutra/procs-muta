@@ -79,12 +79,21 @@ test('objetos: saídas no período (liberação, assinatura, acórdão, publica�
   const fonte = { registros: [{ processo: '11', tarefa_atual: 'Triagem de Gabinete', 'DJEN · Última disponibilização': '2026-12-11', 'DJEN · Último documento': 'Acórdão', 'DataJud · Data movimento': '2026-10-01T00:00:00Z' }, { processo: '33', tarefa_atual: 'Triagem de Gabinete', data_entrada_tarefa: '2026-12-01' }, { processo: '44', tarefa_atual: 'Processo com prazo em curso' }, { processo: '55', tarefa_atual: '[ED] Minutar ato judicial' }] };
   const arq = { registros: [{ processo: '99', origem: { saiu_do_gabinete: '2026-12-09' } }] };
   const G = { 'acervo/fonte.json': fonte, 'acervo/operacional.json': op, 'acervo/operacional-arquivo.json': arq };
-  const lib = { diaLocal: () => '2026-12-12', lerGrande: async (r) => ({ txt: JSON.stringify(G[r]) }), lerJson: async () => ({ dados: { triar: [{ tarefa: 'Triagem de Gabinete' }, { tarefa: 'Minutar ato judicial' }] } }) };
+  const lib = { diaLocal: () => '2026-12-12', lerGrande: async (r) => ({ txt: JSON.stringify(G[r]) }), lerJson: async (r) => ({ dados: r === 'apoio/chegadas.json' ? { registros: [{ k: '77', dia: '2026-12-12', urg: true, tarefa: 'Triagem de Gabinete' }, { k: '78', dia: '2026-12-12', tarefa: '[Sessão] Assinar inteiro teor' }, { k: '79', dia: '2026-11-01', tarefa: 'Triagem de Gabinete' }] } : { triar: [{ tarefa: 'Triagem de Gabinete' }, { tarefa: 'Minutar ato judicial' }] } }) };
   await comLib(lib, async (H) => {
     const o = await H.objetos(7);
     assert.deepEqual(o.saidas.cont, { liberacao: 1, assinatura: 1, publicacao: 1, saiu: 1 });
     assert.deepEqual(o.naoTriados.itens.map((x) => x.cnj), ['33', '55'], 'urgência primeiro; fora do escopo e triado ficam fora');
     assert.equal(o.naoTriados.urg, 1);
+    assert.deepEqual([o.entradas.n, o.entradas.urg], [1, 1], 'entradas do período só nas tarefas de entrada');
     assert.equal(o.atualizacoes.djen.n, 1); assert.equal(o.atualizacoes.datajud.n, 0, 'movimento fora do período');
   });
+});
+
+test('Calendário: entradas e saídas do dia depois do rodapé do calendário (ausências)', () => {
+  const g = ler('extensao/painel-gabinete.js');
+  const i = g.indexOf('<details class="gbn-aus"'), k = g.indexOf("secao('gbn-es', 'Entradas e saídas <em>do dia.</em>'"), m = g.indexOf("secao('gbn-mar'");
+  assert.ok(i > 0 && k > i && m > k, 'depois das ausências e antes das próximas sessões');
+  assert.ok(g.includes("'/api/pauta?fontes=1&objetos=1&dias=1'"));
+  assert.ok(ler('apoio/ex-officio/api/_fontes.js').includes('!ac.desembargador'), 'o Desembargador também vê');
 });

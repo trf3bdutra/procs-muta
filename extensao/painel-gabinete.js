@@ -217,6 +217,24 @@
     var A = j.ausencias || [];
     return A.length ? A.map(function (x) { return '<div class="gbn-it"><b>' + esc(br(x.de)) + (x.ate && x.ate !== x.de ? ' a ' + esc(ddmm(x.ate)) : '') + '</b><span>' + esc(x.nome) + ' · ' + esc(x.tipo) + '</span></div>'; }).join('') : '<p class="gbn-vz">Nenhuma ausência no período.</p>';
   }
+  /* 0.88.36 · entradas e saídas do dia: chegadas registradas (com as urgências) e saídas do gabinete (votos liberados, decisões e
+     acórdãos assinados, publicações, quem saiu); lidas do Ex Officio a cada 2 min; clicar leva ao Monitoramento › Acervo */
+  var ES = { j: null, t: 0, lendo: false, erro: '' };
+  function lerES(forca) {
+    var S = window.MutaSessao; if (!S || !S.api || ES.lendo || (!forca && ES.j && Date.now() - ES.t < 120e3)) return;
+    ES.lendo = true;
+    S.api('/api/pauta?fontes=1&objetos=1&dias=1').then(function (j) { ES.j = j; ES.t = Date.now(); ES.erro = ''; ES.lendo = false; pintar(); }, function (e) { ES.lendo = false; ES.erro = (e && e.message) || String(e); pintar(); });
+  }
+  function esHtml() {
+    lerES();
+    if (!ES.j) return '<p class="gbn-vz' + (ES.erro ? ' err' : '') + '">' + esc(ES.erro || 'Lendo as entradas e saídas…') + '</p>';
+    var E = ES.j.entradas || { n: 0, urg: 0 }, C = (ES.j.saidas || {}).cont || {}, nS = Object.keys(C).reduce(function (a, k) { return a + C[k]; }, 0);
+    var it = function (n, r, cls) { return '<li class="' + (cls || '') + (n ? '' : ' z') + '"><b>' + n + '</b><span>' + r + '</span></li>'; };
+    var ir = mon() ? ' data-gb-ir="acervo"' : '';
+    return '<div class="gbn-es2"><div class="gbn-es-c ent"' + ir + '><p class="gbn-es-t"><span>Entradas</span><b>' + E.n + '</b></p><ul>' + it(E.urg, 'com urgência', 'urg') + it(E.n - E.urg, 'sem urgência') + '</ul></div>' +
+      '<div class="gbn-es-c sai"' + ir + '><p class="gbn-es-t"><span>Saídas</span><b>' + nS + '</b></p><ul>' + it(C.liberacao || 0, 'votos liberados', 'lib') + it((C.assinatura || 0) + (C.acordao || 0), 'decisões e acórdãos assinados', 'ass') + it(C.publicacao || 0, 'publicações', 'pub') + it(C.saiu || 0, 'saíram do gabinete', 'sai') + '</ul></div></div>';
+  }
+  app.addEventListener('click', function (e) { var b = e.target.closest && e.target.closest('[data-gb-ir]'); if (b) ir(b.dataset.gbIr); });
   function secao(cls, titulo, sub, corpo) { return '<section class="gbn-q ' + cls + '"><h2>' + titulo + '<span class="gbn-sp"></span>' + (sub ? '<span class="gbn-n">' + esc(sub) + '</span>' : '') + '</h2>' + corpo + '</section>'; }
   function pintar() {
     var q = quem();
@@ -237,6 +255,8 @@
       secao('gbn-cal', 'Calendário do <em>gabinete.</em>', 'produção por dia', calendario(j) +
         /* 0.86.3: as ausências num rodapé expansível do calendário, como eventos (Equipe e ausências saiu) */
         '<details class="gbn-aus"' + (G.ausAb ? ' open' : '') + '><summary>Ausências<span class="gbn-n">' + au + '</span></summary><div class="gbn-lst">' + ausencias(j) + '</div></details>') +
+      /* 0.88.36 (pedido do gestor): depois do rodapé do calendário, o indicador das entradas e saídas do dia (api/_fontes.js › objetos, dias=1) */
+      secao('gbn-es', 'Entradas e saídas <em>do dia.</em>', ES.j ? ddmm(ES.j.hoje) : '', esHtml()) +
       secao('gbn-mar', 'Próximas <em>sessões.</em>', S.length ? S.length + (S.length === 1 ? ' sessão' : ' sessões') : '', '<div class="gbn-ses3">' + marcos(j) + '</div>') +
       secao('gbn-sem', 'Marcos da <em>semana.</em>', (j.prazos || []).length ? (j.prazos.length + (j.prazos.length === 1 ? ' marco' : ' marcos')) : '', '<div class="gbn-lst">' + semana(j) + '</div>');
   }

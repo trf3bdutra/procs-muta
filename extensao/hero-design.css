@@ -4054,3 +4054,19 @@ html[data-tema=escuro] #mon-acsub.mo-acsub{background:#10222e;border-color:#2440
 #mon-obj .mo-sd .mo-tg{grid-column:1/-1;justify-self:start;white-space:normal}
 #mon-obj .mo-sd .mo-cnj{grid-column:1;justify-self:start}
 #mon-obj .mo-sd .mo-lk{grid-column:2}
+/* 0.88.36 (pedido do gestor) · Calendário: entradas e saídas do dia, depois do rodapé do calendário */
+#gbn-app .gbn-es2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+#gbn-app .gbn-es-c{border:1px solid var(--gb-l,#d8d3c6);border-radius:8px;background:#fff;padding:9px 10px 8px}
+#gbn-app .gbn-es-c[data-gb-ir]{cursor:pointer}
+#gbn-app .gbn-es-c[data-gb-ir]:hover{border-color:var(--gb-g,#235a55)}
+#gbn-app .gbn-es-c.ent{border-top:2px solid #33b46d}#gbn-app .gbn-es-c.sai{border-top:2px solid #3360b4}
+#gbn-app .gbn-es-t{display:flex;align-items:baseline;justify-content:space-between;margin:0 0 6px}
+#gbn-app .gbn-es-t span{font:600 9.5px/1 var(--cmt-mono,ui-monospace,monospace);letter-spacing:.12em;text-transform:uppercase;color:var(--gb-o,#a57829)}
+#gbn-app .gbn-es-t b{font:400 26px/1 var(--gb-ser,Georgia,serif);color:var(--gb-i,#203b39)}
+#gbn-app .gbn-es-c ul{list-style:none;margin:0;padding:0;display:grid;gap:3px}
+#gbn-app .gbn-es-c li{display:flex;align-items:baseline;gap:6px;font-size:11px;color:var(--cmt-muted,#5b666a)}
+#gbn-app .gbn-es-c li b{min-width:22px;text-align:right;font:700 11.5px var(--cmt-mono,ui-monospace,monospace);color:var(--gb-i,#203b39)}
+#gbn-app .gbn-es-c li.urg b{color:#a8322a}#gbn-app .gbn-es-c li.lib b{color:#258450}#gbn-app .gbn-es-c li.ass b{color:#3360b4}#gbn-app .gbn-es-c li.pub b{color:#8a6a1f}
+#gbn-app .gbn-es-c li.z{opacity:.5}
+html[data-tema=escuro] #gbn-app .gbn-es-c{background:#10222e;border-color:#24404f}
+html[data-tema=escuro] #gbn-app .gbn-es-t b,html[data-tema=escuro] #gbn-app .gbn-es-c li b{color:#ebeff1}
