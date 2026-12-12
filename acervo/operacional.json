@@ -6,7 +6,7 @@
   "arquivo": "acervo/fonte.json",
   "chave": "processo"
  },
- "atualizado_em": "2026-12-12T13:52:01.000Z",
+ "atualizado_em": "2026-12-12T13:54:04.000Z",
  "registros": [
   {
    "processo": "0000011-75.2025.4.03.6000",
@@ -121541,7 +121541,11 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-16T18:02:28.528Z"
+    "atualizado_em": "2026-11-16T18:02:28.528Z",
+    "Autos - Inteiro teor": "Peça essencial sem texto",
+    "Autos - Peças essenciais sem texto": "396647346 (Recurso Ordinário); 396647348 (Documento Comprobatório); 396647278 (Documento Comprobatório); 396647186 (Procuração/substabelecimento com reserva de poderes); 396647188 (Procuração/substabelecimento com reserva de poderes); 396647191 (Procuração/substabelecimento com reserva de poderes); 396647193 (Procuração/substabelecimento com reserva de poderes)",
+    "Autos - Extraído em": "2026-12-12",
+    "Autos - Total": "168"
    },
    "triagem": {
     "Urgência": "",
@@ -142692,7 +142696,11 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-28T02:38:14.641Z"
+    "atualizado_em": "2026-11-28T02:38:14.641Z",
+    "Autos - Inteiro teor": "Peça essencial sem texto",
+    "Autos - Peças essenciais sem texto": "403312973 (Procuração/substabelecimento sem reserva de poderes)",
+    "Autos - Extraído em": "2026-12-12",
+    "Autos - Total": "24"
    },
    "triagem": {
     "Urgência": "",
