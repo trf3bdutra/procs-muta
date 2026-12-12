@@ -2512,3 +2512,10 @@ html[data-tema=escuro] #gab .hp-body>.hp-sec .hp-f .gl,html[data-tema=escuro] #g
 #gab .hp-cab2 .hp-aco2 .hp-aco-p i{font-style:normal}
 #gab .hp-cab2 .hp-aco2>.hp-rod-b{padding:0}
 #gab .hp-cab2 .hp-aco2 .hp-aco-p .hp-st{display:inline-block;padding:2px 7px;border-radius:2px;background:#ece9df;color:#5c6b67;font:600 10px Figtree,Inter,system-ui,sans-serif}#gab .hp-cab2 .hp-aco2 .hp-aco-p .hp-st.on{background:#fbe4e1;color:#9b3a2e}#gab .hp-cab2 .hp-aco2 .hp-aco-p .hp-st.so{background:#f0eaf8;color:#5b3f86}
+#gab .hp-cab2 .hp-car-h{flex-wrap:nowrap;overflow:hidden}#gab .hp-cab2 .hp-car-t{white-space:nowrap;padding:4px 5px;letter-spacing:.06em}#gab .hp-cab2 .hp-car-add{white-space:nowrap}
+/* 0.85.7 · resolvidas pelo ícone ao lado do título do Acompanhamento; sinalização editável ao clicar no texto */
+#gab .hp-snres{all:unset;cursor:pointer;display:inline-flex;align-items:center;gap:3px;margin-left:8px;padding:1px 6px;border:1px solid var(--hp-linha);border-radius:999px;font:600 10px Figtree,Inter,system-ui,sans-serif;letter-spacing:0;color:var(--hp-apag)}
+#gab .hp-snres.on{background:#235a55;border-color:#235a55;color:#fff}
+#gab #hp-aco .hp-sg-tx{cursor:text}#gab #hp-aco .hp-sg-tx:hover{background:rgba(165,120,41,.08)}
+#gab #hp-aco .hp-sg-ed textarea{width:100%;box-sizing:border-box;margin:4px 0;font:12.5px Figtree,Inter,system-ui,sans-serif}
+#gab #hp-aco .hp-sg-ed span{display:flex;justify-content:flex-end;gap:8px;align-items:center}

@@ -318,8 +318,17 @@ test('painel 0.82.8: Acompanhamento com sinalizações, notas e solicitações; 
     assert.equal(await pg.$('#gab #hp-prec'), null);
     await pg.selectOption('#gab #sn-tp', 'av'); await pg.fill('#gab #sn-tx', 'Parte idosa'); await pg.press('#gab #sn-tx', 'Enter');
     await pg.waitForSelector('#gab #hp-aco .hp-sg.av', { timeout: 5000 });
-    await pg.check('#gab #hp-aco .hp-sg.pd input[type=checkbox]');
+    await pg.click('#gab #hp-aco .hp-sg.pd input[type=checkbox]'); /* 0.85.7: resolvida some da lista (fica no ícone) */
     await pg.waitForFunction(() => /^✓/.test(String(window.MutaGabinete.V('triagem', 'O que falta sanar'))), null, { timeout: 5000 });
+    /* 0.85.7: resolvidas pelo ícone ao lado do título; o texto da sinalização se edita com um clique */
+    await pg.waitForSelector('#gab #hp-aco [data-hp-snres]', { timeout: 5000 });
+    assert.equal(await pg.$('#gab #hp-aco .hp-sg.pd.ok'), null, 'resolvidas ocultas');
+    await pg.click('#gab #hp-aco [data-hp-snres]');
+    await pg.waitForSelector('#gab #hp-aco .hp-sg.pd.ok', { state: 'attached', timeout: 5000 });
+    await pg.click('#gab #hp-aco .hp-sg.av .hp-sg-tx');
+    await pg.fill('#gab #hp-aco [data-sn-edtx]', 'Parte idosa (80 anos)');
+    await pg.click('#gab #hp-aco [data-sn-edok]');
+    await pg.waitForFunction(() => /Parte idosa \(80 anos\) · /.test(String(window.MutaGabinete.V('triagem', 'Avisos'))), null, { timeout: 5000 });
     /* 0.82.10: solicitação entra pelas sinalizações e grava o pedido; 0.84.3: aparece como cartão de contexto */
     await pg.selectOption('#gab #sn-tp', 'so:Preferência'); await pg.click('#gab [data-sn-inc]');
     /* 0.85.4: a sustentação ou preferência vira quadro no cabeçalho */
@@ -525,4 +534,17 @@ test('painel 0.84.8: Decisão da monocrática (título, pronunciamento, hipótes
     await foto('jul-urg.png');
     assert.deepEqual(P.erros, []);
   } finally { await P.fim(); }
+});
+
+/* prévias: o prontuário nas três situações (não triado, destino monocrática, destino colegiado), com HERO_FOTO */
+test('painel 0.85: prontuário não triado, monocrática e colegiado', { skip: pular || !process.env.HERO_FOTO, timeout: 120000 }, async () => {
+  const casos = [
+    ['pront-nao-triado.png', { 'Tipo de Julgamento': 'Apelação', 'Assunto detalhado': 'Juros de obra', 'O que falta sanar': 'Conferir o preparo · Bruno · 11/12' }, {}],
+    ['pront-mono.png', { 'Tipo de Julgamento': 'Apelação', 'Status da triagem': 'Triado', 'Destino - Confirmado em': '2026-12-10', 'Hipóteses Monocrática': 'IV a · contrário a súmula do STF, STJ ou do TRF', 'Síntese Fática': 'Compra de imóvel na planta com atraso de 18 meses na entrega.' }, { Destino: 'Monocrática', MINUTADO: '2026-12-11', SERVIDOR: 'Renato', CORRETOR: 'Vanilda', 'Voto - Resultado': 'Desprovido' }],
+    ['pront-colegiado.png', { 'Tipo de Julgamento': 'Apelação', 'Status da triagem': 'Triado', 'Destino - Confirmado em': '2026-12-08', 'Detalhamento do caso': 'SFH · atraso na entrega · lucros cessantes', 'Alegações': '1. Cabimento de lucros cessantes. 2. Termo inicial.' }, { Destino: 'Sessão', MINUTADO: '2026-12-10', 'Data da Revisão': '2026-12-11', CORRIGIDO: 'Sim', SERVIDOR: 'Salah', CORRETOR: 'Bruno' }]
+  ];
+  for (const [nome, tri, pro] of casos) {
+    const P = await abrir({ processo: CNJ, origem: { 'Observações': '11/12/2026 10:00 · Bruno · Conferir o laudo' }, triagem: tri, producao: pro, pauta: pro.Destino === 'Sessão' ? { 'Item (Pauta de Julgamento)': '42', 'Sessão original': '2026-12-15' } : {}, controles: {} }, { sigilo: '', liberado: true }, 'pauta');
+    try { await P.pg.waitForTimeout(600); await (await P.pg.$('#gab .hp')).screenshot({ path: path.join(process.env.HERO_FOTO, nome) }); } finally { await P.fim(); }
+  }
 });
