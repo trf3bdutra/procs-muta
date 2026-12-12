@@ -3,7 +3,7 @@
  "versao": 1,
  "nome": "15/12/2026",
  "date": "2026-12-15",
- "atualizadoEm": "2026-12-12T11:53:27.262Z",
+ "atualizadoEm": "2026-12-12T11:53:35.994Z",
  "itens": [
   {
    "cnj": "5007018-67.2024.4.03.6000",
@@ -7528,7 +7528,7 @@
    "resultado": "",
    "dataMinuta": "",
    "dataCorrecao": "",
-   "dataLiberacao": "",
+   "dataLiberacao": "2026-12-12",
    "obs": "",
    "ctl": {
     "resJulg": "Proposta: [VALIDAR paradigma] apelação da ré contra a condenação a devolver a aposentadoria por idade de 04/01/2006 a 30/11/2013; boa-fé e erro administrativo (Tema 979/STJ) [VALIDAR: apelação de 06/08/2025 e contrarrazões de 24/08/2026: conferir tempestividade e tramitação]",
@@ -7550,8 +7550,8 @@
       }
      ]
     },
-    "editadoPor": "Bruno",
-    "editadoEm": "2026-11-23T21:05:04.331Z",
+    "editadoPor": "Bruno · painel CMT",
+    "editadoEm": "2026-12-12T11:53:35.994Z",
     "lote": {
      "id": "1512-3s",
      "item": 148,
