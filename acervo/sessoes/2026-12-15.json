@@ -3,7 +3,7 @@
  "versao": 1,
  "nome": "15/12/2026",
  "date": "2026-12-15",
- "atualizadoEm": "2026-12-12T11:50:56.376Z",
+ "atualizadoEm": "2026-12-12T11:51:05.501Z",
  "itens": [
   {
    "cnj": "5007018-67.2024.4.03.6000",
@@ -5531,7 +5531,7 @@
    "resultado": "",
    "dataMinuta": "2026-12-11",
    "dataCorrecao": "2026-12-11",
-   "dataLiberacao": "",
+   "dataLiberacao": "2026-12-12",
    "obs": "Exclusão PIS/COFINS regime especial",
    "ctl": {
     "resJulg": "Proposta: apelação da impetrante contra a denegação (formação das alíquotas ad rem do PIS/COFINS pelo preço médio no varejo); contrarrazões com preliminar de não conhecimento. Paradigma: não há precedente direto do Relator. As contrarrazões da União (ID 375485956, item 2.1) suscitam preliminar de falta de dialeticidade (artigo 1.010, II e III, do CPC).",
@@ -5547,8 +5547,8 @@
      ],
      "obsGeral": "Sentença denegou a segurança (ID 375485950); apelação (ID 375485953); contrarrazões (ID 375485956); MPF sem manifestação de mérito (ID 378847403)."
     },
-    "editadoPor": "Bruno",
-    "editadoEm": "2026-12-11T23:53:35.712Z",
+    "editadoPor": "Bruno · painel CMT",
+    "editadoEm": "2026-12-12T11:51:05.501Z",
     "lote": {
      "id": "1512-2s",
      "item": 110,
