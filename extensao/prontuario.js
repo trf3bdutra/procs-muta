@@ -180,6 +180,7 @@ function abrirAba(i,escolha){
     if(!u||u.estado!=='on'||(NOMES[i]!=='del'&&NOMES[i]!=='dil'&&!(u.gestor||u.perfil==='desembargador')&&!(NOMES[i]==='gab'&&window.MutaPerfil&&MutaPerfil.monitor())))return; /* 0.83: Diligências para todos que entram, como no app */
   }
   if(NOMES[i]==='mon'&&!(window.MutaPerfil&&MutaPerfil.monitor()))return;
+  if(NOMES[i]==='gab'&&window.MUTA_WEB)return; /* 0.84.3: no prontuário embutido no site, o Gabinete não abre */
   /* 0.83.17: a Comunicação abre num balão sob o botão do cabeçalho (gestao.js › comPop); a completa, por MutaAbas.comunicacao */
   if(NOMES[i]==='del'&&!comCompleta&&window.MutaGestao&&MutaGestao.comPop){MutaGestao.comPop();return;}
   /* 0.82.17: o botão Pauta abre o Controle de pauta do site (gabinete-cmt.com/#controle); Solicitações e Sustentações ficam no Monitoramento */

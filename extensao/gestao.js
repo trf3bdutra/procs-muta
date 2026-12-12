@@ -54,7 +54,7 @@
          sessão fica no alto da Pauta (monitor.js). Os botões de monitor.js › cabecalho seguem montados, mas fora da faixa. */
       var cb=window.MutaMonitor&&MutaMonitor.cabecalho&&MutaMonitor.cabecalho();if(cb&&cb.parentNode)cb.parentNode.removeChild(cb);}
     /* 0.84: o Gabinete (Desembargador, gestor e quem vê o Monitoramento) é o primeiro botão da faixa do cabeçalho */
-    var gb=$('tab-gab');if(gb){if(gb.parentNode!==slot||slot.firstChild!==gb)slot.insertBefore(gb,slot.firstChild);gb.title='Gabinete';gb.setAttribute('aria-label','Gabinete');gb.hidden=!(q.on&&(pode(q)||mon));}
+    var gb=$('tab-gab');if(gb){if(gb.parentNode!==slot||slot.firstChild!==gb)slot.insertBefore(gb,slot.firstChild);gb.title='Gabinete';gb.setAttribute('aria-label','Gabinete');gb.hidden=!(q.on&&(pode(q)||mon))||!!window.MUTA_WEB;} /* 0.84.3: o prontuário do site (web.html, MUTA_WEB) não tem o Gabinete */
     var dil=$('tab-dil');if(dil){dil.title='Diligências';dil.setAttribute('aria-label','Diligências');}
     var com=$('tab-del'),ut=document.querySelector('#tu-main .hero-header-utilities');
     if(com){com.title='Notificações';com.setAttribute('aria-label','Notificações');com.classList.add('tu-com');if(ut&&q.on){if(com.parentNode!==ut)ut.insertBefore(com,ut.firstChild&&ut.firstChild.classList&&ut.firstChild.classList.contains('hero-cmt-shortcut')?ut.firstChild.nextSibling:ut.firstChild);}else if(com.parentNode!==slot)slot.appendChild(com);}
