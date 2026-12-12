@@ -3109,3 +3109,73 @@ html body #topo-u #tu-sino .tu-pje-dot[data-estado=pausa]{background:#c9962e}
 /* 0.88.2 (pedido do gestor) · o verso do painel do objeto não tem limite de altura: cresce com a lâmina aberta (a rolagem é a da página) */
 #gab#gab#gab .hp-cab2.hp-verso .hp-hd{height:auto!important;max-height:none!important;overflow:visible!important}
 #gab#gab .hp-cab2.hp-verso .hp-verso-b{max-height:none!important;overflow:visible!important}
+/* 0.88.3 (pedido do gestor) · abas Triagem | Julgamento na mesma escala do título da Etapa; Julgamento com o destino e o dispositivo (proposta/minuta) */
+#gab#gab .hp-tabs>.hp-tab2{padding:6px 6px 5px!important;gap:2px}
+#gab#gab .hp-tab2 .hp-tab2-h,#gab#gab .hp-tab2 .hp-tab2-n{font:600 9px/1.2 var(--c2-mono,ui-monospace,SFMono-Regular,Consolas,monospace)!important;letter-spacing:.14em!important;text-transform:uppercase}
+#gab#gab .hp-tab2 .hp-tab2-h{gap:5px}
+#gab#gab .hp-tab2 .hp-eti{width:18px;height:18px;border-radius:2px}
+#gab#gab .hp-tab2 .hp-eti svg{width:11px;height:11px}
+#gab#gab .hp-tab2 .hp-tab2-e{font:600 9px/1.2 var(--c2-mono,ui-monospace,monospace)!important;letter-spacing:.12em!important;padding:1px 4px}
+#gab#gab .hp-tab2 small{font:400 10.5px/1.25 Inter,system-ui,sans-serif!important;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#gab#gab .hp-tab2 small .hp-disp-k{font-style:normal;font-weight:600;color:var(--hp-ouro2,#967022)}
+/* as pessoas na linha do título da Etapa, à direita, compactas: avatar, rótulo curto e o nome */
+#gab#gab .hp-cab2 .hp-eth{display:flex!important;align-items:center!important;justify-content:space-between;gap:8px;flex-wrap:wrap}
+#gab#gab .hp-cab2 .hp-eth>.hp-pess2{display:inline-flex!important;align-items:center;gap:6px;margin:0 0 0 auto!important;padding:0!important;border:0!important;background:none!important;grid-template-columns:none!important;font:inherit!important;letter-spacing:0!important;text-transform:none!important}
+#gab#gab .hp-cab2 .hp-eth>.hp-pess2 .hp-pp{display:inline-flex!important;align-items:center;gap:4px;min-height:0!important;padding:1px 6px 1px 2px!important;border:1px solid var(--hp-linha,#d8d3c6)!important;border-radius:2px!important;background:var(--hp-card,#fff)!important;box-shadow:none!important}
+#gab#gab .hp-cab2 .hp-eth>.hp-pess2 .hp-av{width:16px!important;height:16px!important;min-width:16px;font:700 8px/16px Inter,system-ui,sans-serif!important;border-radius:2px!important}
+#gab#gab .hp-cab2 .hp-eth>.hp-pess2 .gf{display:inline-flex!important;flex-direction:row!important;align-items:center;gap:4px;margin:0!important;padding:0!important;border:0!important;background:none!important}
+#gab#gab .hp-cab2 .hp-eth>.hp-pess2 .gf .gl{font:600 8.5px/1 var(--c2-mono,ui-monospace,monospace)!important;letter-spacing:.1em!important;text-transform:uppercase;margin:0!important}
+#gab#gab .hp-cab2 .hp-eth>.hp-pess2 .gf :is(input,select){height:20px!important;min-height:0!important;width:auto!important;max-width:110px;padding:0 2px!important;border:0!important;background:transparent!important;font:600 11px Inter,system-ui,sans-serif!important;color:var(--hp-tinta,#203b39)!important;box-shadow:none!important}
+#gab#gab .hp-cab2 .hp-eth{flex-wrap:nowrap!important}
+#gab#gab .hp-cab2 .hp-eth>span:first-child{flex:0 1 auto;min-width:0;white-space:nowrap;margin:0!important}
+#gab#gab .hp-cab2 .hp-eth>.hp-pess2{flex:0 1 auto;min-width:0}
+#gab#gab .hp-cab2 .hp-eth>.hp-pess2 .hp-pp{width:auto!important;flex:0 1 auto!important;max-width:150px;min-width:0}
+#gab#gab .hp-cab2 .hp-eth>.hp-pess2 .gf{min-width:0}
+#gab#gab .hp-cab2 .hp-eth>.hp-pess2 .gf :is(input,select){max-width:80px;text-overflow:ellipsis}
+#gab#gab .hp-cab2 .hp-eth>.hp-pess2 .hp-pp{height:22px!important;box-sizing:border-box}
+/* 0.88.4 (pedido do gestor) · pendência e o seu ato no mesmo cartão, sem caixa: filete à esquerda na cor do tipo, ato recuado embaixo */
+#gab#gab .hp-pre.hp-pre2{display:block!important;grid-template-columns:none!important}
+#gab#gab .hp-pre2>.gl{display:block;margin:0 0 4px}
+#gab#gab .hp-pre2 .hp-pdc{margin:3px 0 6px;padding:3px 0 3px 9px;border:0;border-left:2px solid var(--hp-linha,#d8d3c6);background:none;border-radius:0}
+#gab#gab .hp-pre2 .hp-pdc.pd-inst{border-left-color:var(--k-rev,#3b6fa8)}
+#gab#gab .hp-pre2 .hp-pdc.pd-apr{border-left-color:#c9962e}
+#gab#gab .hp-pre2 .hp-pdc.pd-x{border-left-style:dashed}
+#gab#gab .hp-pre2 .hp-pdc-h{display:flex;align-items:flex-start;gap:6px}
+#gab#gab .hp-pre2 .hp-pdc-h>span{flex:1 1 auto;min-width:0;font:400 12px/1.35 Inter,system-ui,sans-serif;color:var(--hp-tinta,#203b39)}
+#gab#gab .hp-pre2 .hp-pdc-h small{display:block;font-size:10.5px;color:var(--hp-rot,#5b666a)}
+#gab#gab .hp-pre2 .hp-pdc-mais,#gab#gab .hp-pre2 .hp-pdc-mais2,#gab#gab .hp-pre2 .hp-pdc-solto{font:600 11px Inter,system-ui,sans-serif;white-space:nowrap}
+#gab#gab .hp-pre2 .hp-pdc-mais2{margin:2px 0 0 12px}
+#gab#gab .hp-pre2 .hp-pdc-at{display:flex;align-items:flex-start;gap:6px;margin:4px 0 0 12px;padding:0;border:0;background:none;font:400 11.5px/1.35 Inter,system-ui,sans-serif}
+#gab#gab .hp-pre2 .hp-pdc-at::before{content:'↳';color:var(--hp-ouro2,#967022);flex:none}
+#gab#gab .hp-pre2 .hp-pdc-at>span{flex:1 1 auto;min-width:0}
+#gab#gab .hp-pre2 .hp-pdc-at b{font-weight:650;color:var(--hp-tinta,#203b39)}
+#gab#gab .hp-pre2 .hp-pdc-tp{height:24px;margin:4px 0 0;border:1px dashed var(--hp-linha,#d8d3c6);border-radius:2px;background:transparent;font:500 11px Inter,system-ui,sans-serif;color:var(--hp-verde,#235a55)}
+#gab#gab .hp-pre2 .hp-pdc-f{display:grid;gap:5px;margin:6px 0 0 12px;padding:0;border:0;background:none}
+#gab#gab .hp-pre2 .hp-pdc-f :is(select,input,textarea){border-radius:2px}
+#gab#gab .hp-pre2 .hp-pdc-fb{display:flex;align-items:center;gap:10px}
+#gab#gab .hp-pre2 .hp-pd-n{margin-top:8px}
+#gab#gab .hp-pre2 .hp-pdc-solto{display:inline-block;margin-top:6px}
+/* 0.88.4 (pedido do gestor) · pendências como cartões com o ato dentro */
+#gab .hp-pre2{display:block}
+#gab .hp-pre2 .hp-pdc{margin:4px 0;padding:6px 8px;border:1px solid var(--hp-linha,#d8d3c6);border-left:3px solid #c8c3b6;border-radius:2px;background:var(--hp-card,#fff)}
+#gab .hp-pre2 .hp-pdc.pd-inst{border-left-color:var(--k-rev,#2f6fa8)}
+#gab .hp-pre2 .hp-pdc.pd-apr{border-left-color:#c9962e}
+#gab .hp-pre2 .hp-pdc.pd-x{border-left-color:#9aa3a6;border-left-style:dashed}
+#gab .hp-pre2 .hp-pdc-h{display:flex;align-items:flex-start;gap:6px}
+#gab .hp-pre2 .hp-pdc-h>span{flex:1;min-width:0;font:400 12px/1.35 Inter,system-ui,sans-serif}
+#gab .hp-pre2 .hp-pdc-h small{display:block;font-size:10.5px;color:var(--hp-rot,#5b666a)}
+#gab .hp-pre2 .hp-pdc-at{display:flex;align-items:flex-start;gap:6px;margin:6px 0 0 4px;padding:5px 0 0 8px;border-top:1px dashed var(--hp-linha,#d8d3c6);font:400 11.5px/1.35 Inter,system-ui,sans-serif}
+#gab .hp-pre2 .hp-pdc-at>span{flex:1;min-width:0}
+#gab .hp-pre2 .hp-pdc-at b{font-weight:650;color:var(--hp-pet,#235a55)}
+#gab .hp-pre2 .hp-pdc-at small{display:block;font-size:10.5px;color:var(--hp-rot,#5b666a)}
+#gab .hp-pre2 .hp-pdc-tp{margin-top:5px;height:24px;max-width:100%;border:1px dashed var(--hp-linha,#d8d3c6);border-radius:2px;background:transparent;font:500 11px Inter,system-ui,sans-serif;color:var(--hp-tinta,#203b39)}
+#gab .hp-pre2 .hp-pdc-mais,#gab .hp-pre2 .hp-pdc-mais2,#gab .hp-pre2 .hp-pdc-solto{font:600 11px Inter,system-ui,sans-serif;white-space:nowrap}
+#gab .hp-pre2 .hp-pdc-mais2{display:block;margin:4px 0 0 12px}
+#gab .hp-pre2 .hp-pdc-f{display:grid;gap:5px;margin:6px 0 0 4px;padding:6px 0 0 8px;border-top:1px dashed var(--hp-linha,#d8d3c6)}
+#gab .hp-pre2 .hp-pdc-fb{display:flex;align-items:center;gap:10px}
+#gab .hp-pre2 .hp-pdc-solto{display:inline-block;margin-top:6px}
+/* verso: a leitura dos autos no lugar das Etapas */
+#gab .hp-cab2 .hp-au-bx .hp-au-in{margin:0}
+/* 0.88.4 (pedido do gestor) · Anotações sem caixas em volta dos campos: texto direto, com um traço fino embaixo */
+html body #gab#gab .hp-dock-b .hp-dock-nt :is(textarea,input[type=text]){border:0!important;border-bottom:1px solid var(--cmt-line,#ded9cc)!important;border-radius:0!important;background:transparent!important;box-shadow:none!important;padding:4px 2px!important}
+html body #gab#gab .hp-dock-b .hp-dock-nt :is(textarea,input[type=text]):focus{outline:0;border-bottom-color:var(--cmt-gold,#a57829)!important}

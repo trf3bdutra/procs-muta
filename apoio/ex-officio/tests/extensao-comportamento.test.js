@@ -249,8 +249,9 @@ test('painel 0.82: padrão da Pauta — abas, sigilo no cartão, gravação na f
     await pg.waitForFunction(() => (window.__abertas || []).some(u => /\/\?ficha=/.test(u)), null, { timeout: 15000 });
     assert.equal(await pg.$('#gab .hp-ficha'), null);
     /* 0.82.4: sem aba Autos; o cartão do inteiro teor (sigiloso: não lê nem grava, sem botão de ler) — 0.84.7: no alto da aba Caso */
-    await pg.waitForSelector('#gab .hp-body[data-hp-aba="caso"] .hp-autos .hp-au-d.sg', { timeout: 15000 });
-    assert.equal(await pg.$('#gab .hp-autos [data-au="ler"]'), null);
+    /* 0.88.4: no verso, a leitura dos autos fica no bloco de baixo (no lugar das Etapas) */
+    await pg.waitForSelector('#gab .hp-verso .hp-au-bx .hp-au-d.sg', { timeout: 15000 });
+    assert.equal(await pg.$('#gab .hp-au-bx [data-au="ler"]'), null);
     await pg.click('#gab .hp-vira'); /* volta à frente */
     await pg.click('#gab [data-hp="tri"]');
     assert.equal(await pg.$('#gab .hp > .hp-body .hp-autos'), null, 'a Triagem não traz mais o inteiro teor');
@@ -323,7 +324,7 @@ test('painel 0.82.8: Acompanhamento com sinalizações, notas e solicitações; 
     await pg.waitForSelector('#gab .hp-verso .hp-sl-nav [data-hp-ficha]', { timeout: 15000 });
     /* 0.85.3: ficha completa no cartão dos autos; os precedentes relacionados saíram da aba Caso (Gerador e Repertório) */
     assert.deepEqual(await pg.$$eval('#gab .hp-sl-nav .hp-sl-d', L => L.map(x => x.title)), ['Origem e 1º grau', 'Recursos e peças', 'Matéria e indexação'] /* 0.88.2: verso unificado e ordenado */); /* 12/12/2026: o inteiro teor entra em Recursos e peças; campos do Roteiro antigo (0.73) recolhidos */
-    assert.ok(await pg.$('#gab .hp-verso-b > .hp-sec.hp-autos'));
+    assert.ok(await pg.$('#gab .hp-verso .hp-au-bx .hp-au'), '0.88.4: a leitura dos autos no lugar das Etapas');
     assert.equal(await pg.$('#gab #hp-prec'), null);
     await pg.click('#gab .hp-vira'); /* volta à frente do painel do objeto */
     await pg.click('#gab [data-hp-snnovo]'); /* 0.85.8: o criador abre pelo + do título */ await pg.selectOption('#gab #sn-tp', 'av'); await pg.fill('#gab #sn-tx', 'Parte idosa'); await pg.press('#gab #sn-tx', 'Enter');
@@ -579,7 +580,10 @@ test('painel 0.84.8: Decisão da monocrática (título, pronunciamento, hipótes
     await pg.click('#gab .hp-dres .pm-ch[data-v="Desprovido"]');
     await pg.waitForFunction(() => window.MutaGabinete.V('producao', 'Voto - Resultado') === 'Desprovido', null, { timeout: 5000 });
     /* 12/12/2026: o resultado fica ao lado da aba Julgamento, na forma da pílula do destino; dentro dela, TRIAGEM, INSTRUÇÃO ou JULGAMENTO */
-    await pg.waitForFunction(() => /Desprovido/.test((document.querySelector('#gab .hp-tabs [data-hp="pro"] .hp-tab2-e') || {}).textContent || ''), null, { timeout: 5000 });
+    /* 0.88.3: a aba Julgamento mostra o destino; embaixo, o dispositivo como proposta (sem minuta) ou minuta */
+    await pg.waitForFunction(() => /proposta:\s*negar provimento|minuta:\s*negar provimento/.test((document.querySelector('#gab .hp-tabs [data-hp="pro"] small') || {}).textContent || ''), null, { timeout: 5000 });
+    assert.match(await pg.textContent('#gab .hp-tabs [data-hp="pro"] .hp-tab2-e'), /Monocrática/);
+    assert.ok(await pg.$('#gab .hp-cab2 .hp-eth > .hp-pess2 .hp-pp'), 'as pessoas na linha do título da Etapa');
     assert.match(await pg.textContent('#gab .hp-tabs [data-hp="tri"] .hp-tab2-e'), /Apto|Pendente|A triar/);
     await foto('jul-mono.png');
     assert.equal(await pg.$('#gab .hp-urgb'), null, 'sem urgência, sem o Pedido urgente');
@@ -612,13 +616,21 @@ test('painel 0.86.5: pendências prévias e ato prévio no Encaminhamento; sele�
     await pg.waitForSelector('#gab .hp-body[data-hp-aba="tri"] .hp-pre', { timeout: 15000 });
     assert.equal(await pg.$('#gab .hp-body [data-fk="triagem.Seleção Prévia"]'), null, 'monocrática não tem seleção prévia');
     assert.equal(await pg.$('#gab .hp-body [data-fk="producao.Mono - Tipo de ato"]'), null, 'o ato da monocrática terminativa fica no Julgamento');
-    assert.equal(await pg.$$eval('#gab .hp-pre .hp-pre-l li', L => L.length), 1);
+    /* 0.88.4: cada pendência é um cartão; o ato se inclui pelo "+ ato" da pendência e fica dentro dela; a sem tipo é "A definir" */
+    assert.equal(await pg.$$eval('#gab .hp-pre .hp-pdc', L => L.length), 1);
+    assert.match(await pg.textContent('#gab .hp-pre'), /A definir/);
+    await pg.click('#gab .hp-pre [data-pre-alvo="0"]');
+    await pg.waitForSelector('#gab .hp-pre .hp-pdc-f [data-pre-ato]', { timeout: 5000 });
     await pg.selectOption('#gab .hp-pre [data-pre-ato]', 'Despacho');
     await pg.fill('#gab .hp-pre [data-pre-teor]', 'Intime-se a apelante para comprovar o preparo em 5 dias'); /* 0.86.13: teor do ato */
     await pg.fill('#gab .hp-pre [data-pre-fund]', 'art. 1.007, § 4º, do CPC');
     await pg.click('#gab .hp-pre [data-pre-aadd]');
     await pg.waitForFunction(() => { const m = JSON.parse(window.MutaGabinete.V('origem', 'Mapa de próximos passos') || '{}'); const p = (m.passos || [])[0]; return p && p.previo && p.pronunciamento === 'Despacho' && /^Intime-se/.test(p.teor) && /1\.007/.test(p.fundamento) && /Conferir o preparo/.test(p.pendencia || ''); }, null, { timeout: 5000 });
-    await pg.waitForSelector('#gab .hp-pre .hp-pre-at li', { timeout: 5000 });
+    await pg.waitForSelector('#gab .hp-pre .hp-pdc .hp-pdc-at', { timeout: 5000 });
+    /* o tipo da pendência "A definir" escolhido no próprio cartão; o ato segue ligado a ela */
+    await pg.selectOption('#gab .hp-pre [data-pre-tipo-set="0"]', 'inst');
+    await pg.waitForFunction(() => /^\[Instrução\] Conferir o preparo/.test(window.MutaGabinete.V('triagem', 'O que falta sanar')), null, { timeout: 5000 });
+    await pg.waitForSelector('#gab .hp-pre .hp-pdc.pd-inst .hp-pdc-at', { timeout: 5000 });
     /* 0.86.13: o teor que ficou no Resultado do Julgamento vai ao ato prévio */
     await pg.click('#gab .hp-pre [data-pre-mover]');
     await pg.waitForFunction(() => !window.MutaGabinete.V('producao', 'Voto - Resultado') && /intimar a CEF/.test(window.MutaGabinete.V('origem', 'Mapa de próximos passos')), null, { timeout: 5000 });
