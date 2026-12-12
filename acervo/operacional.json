@@ -6,7 +6,7 @@
   "arquivo": "acervo/fonte.json",
   "chave": "processo"
  },
- "atualizado_em": "2026-12-12T14:26:58.000Z",
+ "atualizado_em": "2026-12-12T14:27:16.000Z",
  "registros": [
   {
    "processo": "0000011-75.2025.4.03.6000",
@@ -80802,7 +80802,7 @@
    "processo": "5000194-24.2026.4.03.6000",
    "origem": {
     "Sentença - Decisão": "",
-    "Sentença - ID": "",
+    "Sentença - ID": "401155322",
     "Sentença - Honorários": "",
     "Sentença - Custas": "",
     "Sentença - Resultado": "",
@@ -80812,11 +80812,23 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-16T18:02:28.528Z",
+    "atualizado_em": "2026-12-12T14:27:16.000Z",
     "Autos - Inteiro teor": "Peça essencial sem texto",
     "Autos - Peças essenciais sem texto": "401155298 (Procuração/substabelecimento com reserva de poderes); 401155300 (Outros Documentos); 401155303 (Outros Documentos)",
     "Autos - Extraído em": "2026-12-12",
-    "Autos - Total": "36"
+    "Autos - Total": "36",
+    "Sentença - Data": "2026-06-24",
+    "Origem - Juízo": "3ª Vara Federal de Franca",
+    "Origem - Valor da causa": "R$ 1.000,00",
+    "Recursos": [
+     {
+      "ids": "401155326",
+      "data": "2026-08-19",
+      "parte": "União",
+      "teses": "junho de 2017/colog",
+      "pedidos": "dado provimento ao presente recurso, reformando-se a r. sentença para julgar improcedentes os pedidos autorais, com a condenação da parte autora nos ônus de sucumbência"
+     }
+    ]
    },
    "triagem": {
     "Urgência": "",
@@ -80830,7 +80842,7 @@
     "Tempest - Prazo legal": "",
     "Tempest - Dobro": "",
     "Tempest - Suspensões": "",
-    "Tipo de Julgamento": "",
+    "Tipo de Julgamento": "Apelação",
     "Hipóteses Monocrática": "",
     "Tempestividade": "",
     "Preparo": "",
@@ -80845,7 +80857,7 @@
     "Observação da Representação": "",
     "MPF": "",
     "MPF - Custos Legis": "",
-    "ID do Parecer MPF": "",
+    "ID do Parecer MPF": "409578588",
     "Parecer - Sentido": "",
     "MPF - Info adicional": "",
     "Observação MPF": "",
@@ -80862,7 +80874,8 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "MPF - Data": "2026-11-09"
    },
    "producao": {
     "Destino": "",
@@ -149569,7 +149582,7 @@
   {
    "processo": "5000806-14.2026.4.03.0001",
    "origem": {
-    "atualizado_em": "2026-11-16T20:13:57.000Z",
+    "atualizado_em": "2026-12-12T14:27:16.000Z",
     "Sentença - Decisão": "",
     "Sentença - ID": "",
     "Sentença - Honorários": "",
@@ -149580,7 +149593,16 @@
     "Contrarrazões - Situação": "",
     "Responsável": "",
     "Próxima ação": "",
-    "Observações": ""
+    "Observações": "",
+    "Recursos": [
+     {
+      "ids": "409168059",
+      "data": "2026-11-06",
+      "parte": "agravante",
+      "teses": "requisitos formais de admissibilidade (arts. 1.016 e 1.017 do CPC)\nincontroversa probabilidade do direito (fumus boni iuris) e abandono objetivo da obra\nperigo de dano irreparável (periculum in mora) e caráter contínuo do prejuízo\no provimento definitivo do agravo de instrumento",
+      "pedidos": "E REQUERIMENTOS FINAIS Ante todo o exposto, o Agravante requer a este Egrégio Tribunal Regional Federal da 3ª Região: 1. A concessão inaudita altera parte da ANTECIPAÇÃO DA TUTELA RECURSAL (efeito ativo), com fulcro no artigo 1.019, inciso I, do CPC, para determinar:\nA imediata suspensão da exigibilidade das parcelas, juros de obra e demais encargos do Contrato de Financiamento Habitacional nº 8.4444.2776835 - 8 da Caixa Econômica Federal\nA determinação para que a Caixa Econômica Federal se abstenha de inscrever o nome do Agravante nos órgãos de proteção ao crédito (SPC, Serasa, QuoD , CADIN) ou proceda ao imediato cancelamento caso efetuado, sob pena de multa diária\nA vedação a qualquer ato de execução extrajudicial ou consolidação da propriedade fiduciária do imóvel até o julgamento final da demanda"
+     }
+    ]
    },
    "triagem": {
     "Urgência": "",
@@ -149594,7 +149616,7 @@
     "Tempest - Prazo legal": "",
     "Tempest - Dobro": "",
     "Tempest - Suspensões": "",
-    "Tipo de Julgamento": "",
+    "Tipo de Julgamento": "Agravo de Instrumento",
     "Hipóteses Monocrática": "",
     "Tempestividade": "",
     "Preparo": "",
@@ -186312,7 +186334,7 @@
    "processo": "5001495-88.2026.4.03.6005",
    "origem": {
     "Sentença - Decisão": "",
-    "Sentença - ID": "",
+    "Sentença - ID": "401905288",
     "Sentença - Honorários": "",
     "Sentença - Custas": "",
     "Sentença - Resultado": "",
@@ -186322,11 +186344,13 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-28T02:38:14.640Z",
+    "atualizado_em": "2026-12-12T14:27:16.000Z",
     "Autos - Inteiro teor": "Peça essencial sem texto",
     "Autos - Peças essenciais sem texto": "401905265 (Procuração/substabelecimento com reserva de poderes)",
     "Autos - Extraído em": "2026-12-12",
-    "Autos - Total": "31"
+    "Autos - Total": "31",
+    "Sentença - Data": "2026-07-21",
+    "Origem - Juízo": "1ª Vara Federal de Ponta Porã"
    },
    "triagem": {
     "Urgência": "",
@@ -186340,7 +186364,7 @@
     "Tempest - Prazo legal": "",
     "Tempest - Dobro": "",
     "Tempest - Suspensões": "",
-    "Tipo de Julgamento": "",
+    "Tipo de Julgamento": "Remessa Necessária",
     "Hipóteses Monocrática": "",
     "Tempestividade": "",
     "Preparo": "",
@@ -186355,7 +186379,7 @@
     "Observação da Representação": "",
     "MPF": "",
     "MPF - Custos Legis": "",
-    "ID do Parecer MPF": "",
+    "ID do Parecer MPF": "408729820",
     "Parecer - Sentido": "",
     "MPF - Info adicional": "",
     "Observação MPF": "",
@@ -186372,7 +186396,8 @@
     "O que falta sanar": "Extrair os autos e confirmar",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "MPF - Data": "2026-11-04"
    },
    "producao": {
     "Destino": "",
@@ -186623,21 +186648,67 @@
    "processo": "5001502-08.2020.4.03.6000",
    "origem": {
     "Sentença - Decisão": "",
-    "Sentença - ID": "",
+    "Sentença - ID": "395919918",
     "Sentença - Honorários": "",
     "Sentença - Custas": "",
     "Sentença - Resultado": "",
     "Sentença - Fundamento": "",
     "Sentença - Providências": "",
-    "Contrarrazões - Situação": "",
+    "Contrarrazões - Situação": "apresentadas",
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-16T18:02:28.528Z",
+    "atualizado_em": "2026-12-12T14:27:16.000Z",
     "Autos - Inteiro teor": "Lacunas em peças secundárias",
     "Autos - Peças essenciais sem texto": "",
     "Autos - Extraído em": "2026-12-12",
-    "Autos - Total": "60"
+    "Autos - Total": "60",
+    "Sentença - Data": "2023-05-24",
+    "Origem - Juízo": "2ª Vara Federal de Campo Grande",
+    "Origem - Valor da causa": "R$ 11.145,00",
+    "Outras peças": [
+     {
+      "tipo": "Petição intercorrente",
+      "ids": "395919920",
+      "data": ""
+     },
+     {
+      "tipo": "Petição intercorrente",
+      "ids": "395919929",
+      "data": ""
+     },
+     {
+      "tipo": "Petição intercorrente",
+      "ids": "395920035",
+      "data": ""
+     },
+     {
+      "tipo": "Petição intercorrente — P petição (outras) 3302673274",
+      "ids": "395920048",
+      "data": ""
+     }
+    ],
+    "Recursos": [
+     {
+      "ids": "395919919",
+      "data": "2023-05-26",
+      "parte": "MARCELINO CHEHOUD IBRAHIM"
+     }
+    ],
+    "Contrarrazões": [
+     {
+      "ids": "395919922",
+      "data": "2023-06-26",
+      "parte": "União",
+      "pedidos": "\"Isto posto, pede seja provido os embargos ora propostos, a fim de que seja a decisão embargada modificada, permitindo-se ao embargante produzir a prova requerida.\" Conforme se deduz da decisão embargada, ante o princípio da livre convicção motivada, esse juízo entendeu que não pertinente a…"
+     },
+     {
+      "ids": "395920050",
+      "data": "2026-08-12",
+      "parte": "União",
+      "teses": "que veio assim"
+     }
+    ]
    },
    "triagem": {
     "Urgência": "",
@@ -186651,14 +186722,14 @@
     "Tempest - Prazo legal": "",
     "Tempest - Dobro": "",
     "Tempest - Suspensões": "",
-    "Tipo de Julgamento": "",
+    "Tipo de Julgamento": "Apelação",
     "Hipóteses Monocrática": "",
     "Tempestividade": "",
     "Preparo": "",
     "AJG": "",
     "DPU (controle)": "",
     "Representação": "",
-    "ID da Procuração": "",
+    "ID da Procuração": "395919893",
     "Impedimento / Suspeição": "",
     "Observação do Impedimento": "",
     "Regularidade": "Representação ainda não verificada.",
@@ -186683,7 +186754,15 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Procurações": [
+     {
+      "id": "395919893",
+      "data": "2020-01-31",
+      "validade": "Válida",
+      "advogados": "OAB/MS 3.533-B · OAB/MS 4.660"
+     }
+    ]
    },
    "producao": {
     "Destino": "",
@@ -189809,22 +189888,41 @@
   {
    "processo": "5001577-42.2023.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-11-16T20:13:57.000Z",
+    "atualizado_em": "2026-12-12T14:27:16.000Z",
     "Sentença - Decisão": "",
-    "Sentença - ID": "",
+    "Sentença - ID": "392823254",
     "Sentença - Honorários": "",
     "Sentença - Custas": "",
     "Sentença - Resultado": "",
     "Sentença - Fundamento": "",
     "Sentença - Providências": "",
-    "Contrarrazões - Situação": "",
+    "Contrarrazões - Situação": "apresentadas",
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
     "Autos - Inteiro teor": "Peça essencial sem texto",
     "Autos - Peças essenciais sem texto": "392823068 (Procuração/substabelecimento com reserva de poderes)",
     "Autos - Extraído em": "2026-12-12",
-    "Autos - Total": "44"
+    "Autos - Total": "44",
+    "Sentença - Data": "2026-06-30",
+    "Origem - Juízo": "2ª Vara Federal de Campo Grande",
+    "Origem - Valor da causa": "R$ 25.941,00",
+    "Recursos": [
+     {
+      "ids": "392823255",
+      "data": "2026-07-17",
+      "pedidos": "Procuradoria-Geral da Fazenda Nacional Procuradoria Regional da Fazenda Nacional da 3ª Região Divisão de Defesa de 1ª Instância - DIDE1 Ante o exposto, requer a União (Fazenda Nacional) seja a presente apelação conhecida e provida , para o fi m de reformar integralmente a r. sentença e julgar…"
+     }
+    ],
+    "Contrarrazões": [
+     {
+      "ids": "392823256",
+      "data": "2026-07-24",
+      "parte": "União",
+      "teses": "III - DO MÉRITO: DA MANUTENÇÃO INTEGRAL DA SENTENÇA RECORRIDA 5 Jamil Felix Nagles, 493 - Parque dos Poderes Campo Grande (MS) – CEP 79036-110 (67) 3306.8155 | 3306.8655 | contato.adrianoeodilon@gmail.com Caso superada a preliminar de admissibilidade, o que se admite apenas por amor ao debate, o…",
+      "pedidos": "14 Jamil Felix Nagles, 493 - Parque dos Poderes Campo Grande (MS) – CEP 79036-110 (67) 3306.8155 | 3306.8655 | contato.adrianoeodilon@gmail.com\no acolhimento da preliminar de admissibilidade para o fim de não conhecer do recurso de apelação interposto pela União Federal, diante da manifesta ofensa ao princípio da dialeticidade recursal, nos termos do artigo 932, inciso III, do Código de Processo Civil\ncaso superada a preliminar, no mérito, seja negado provimento ao recurso de apelação, mantendo-se integralmente a r. sentença recorrida que declarou a nulidade do ato administrativo de perdimento do veículo Ford/Fiesta Sedan 1.6 Flex, placa ENB7098, e determinou o pagamento de indenização por…\na majoração dos honorários advocatícios de sucumbência fixados na sentença de primeiro grau, com fundamento no artigo 85, § 11, do Código de Processo Civil, em atenção ao trabalho adicional realizado em sede recursal, bem como na condenação nas custas e despesas processuais"
+     }
+    ]
    },
    "triagem": {
     "Urgência": "",
@@ -189838,7 +189936,7 @@
     "Tempest - Prazo legal": "",
     "Tempest - Dobro": "",
     "Tempest - Suspensões": "",
-    "Tipo de Julgamento": "",
+    "Tipo de Julgamento": "Apelação",
     "Hipóteses Monocrática": "",
     "Tempestividade": "",
     "Preparo": "",
@@ -195219,21 +195317,39 @@
    "processo": "5001737-37.2018.4.03.6002",
    "origem": {
     "Sentença - Decisão": "",
-    "Sentença - ID": "",
+    "Sentença - ID": "401421783",
     "Sentença - Honorários": "",
     "Sentença - Custas": "",
     "Sentença - Resultado": "",
     "Sentença - Fundamento": "",
     "Sentença - Providências": "",
-    "Contrarrazões - Situação": "",
+    "Contrarrazões - Situação": "apresentadas",
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-16T18:02:28.528Z",
+    "atualizado_em": "2026-12-12T14:27:16.000Z",
     "Autos - Inteiro teor": "Lacunas em peças secundárias",
     "Autos - Peças essenciais sem texto": "",
     "Autos - Extraído em": "2026-12-12",
-    "Autos - Total": "74"
+    "Autos - Total": "74",
+    "Sentença - Data": "2026-03-03",
+    "Origem - Juízo": "1ª Vara Federal de Dourados",
+    "Recursos": [
+     {
+      "ids": "401421786",
+      "data": "2026-05-11",
+      "teses": "meireles, hely lopes"
+     }
+    ],
+    "Contrarrazões": [
+     {
+      "ids": "401421789",
+      "data": "2026-09-28",
+      "parte": "União",
+      "teses": "mandado de segurança sob a égide do tema 118 do STJ; interesse de agir e da idêntidade entre base s de cálculo das contribuições previdenciárias; auxílio educação",
+      "pedidos": "E REQUERIMENTOS Pelo exposto, r equer-se o recebimento das presentes contrarrazões e pede-se o julgamento pelo desprovimento da apelação interposta pela Uni ã o"
+     }
+    ]
    },
    "triagem": {
     "Urgência": "",
@@ -195247,7 +195363,7 @@
     "Tempest - Prazo legal": "",
     "Tempest - Dobro": "",
     "Tempest - Suspensões": "",
-    "Tipo de Julgamento": "",
+    "Tipo de Julgamento": "Apelação",
     "Hipóteses Monocrática": "",
     "Tempestividade": "",
     "Preparo": "",
@@ -195262,7 +195378,7 @@
     "Observação da Representação": "",
     "MPF": "",
     "MPF - Custos Legis": "",
-    "ID do Parecer MPF": "",
+    "ID do Parecer MPF": "407623334",
     "Parecer - Sentido": "",
     "MPF - Info adicional": "",
     "Observação MPF": "",
@@ -195279,7 +195395,8 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "MPF - Data": "2026-10-29"
    },
    "producao": {
     "Destino": "",
@@ -200060,11 +200177,19 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-16T18:02:28.528Z",
+    "atualizado_em": "2026-12-12T14:27:16.000Z",
     "Autos - Inteiro teor": "Peça essencial sem texto",
     "Autos - Peças essenciais sem texto": "405455958 (Procuração/substabelecimento com reserva de poderes)",
     "Autos - Extraído em": "2026-12-12",
-    "Autos - Total": "28"
+    "Autos - Total": "28",
+    "Recursos": [
+     {
+      "ids": "405455981",
+      "data": "2026-08-28",
+      "parte": "JOSE CARLOS ARGUELLO DE ARAUJO",
+      "teses": "análise do caso concreto\neletricidade após 05/03/1997 – impossibilidade de reconhecimento da especialidade com fundamento em mera periculosidade\ndistinção entre nocividade e periculosidade\ndistinção em relação ao tema 534 do STJ\nARE 664.335/stf e do fundamento material da aposentadoria especial\nsubsidiariamente – da análise da profissiografia no processo administrativo\nimpossibilidade de se reconhecer como especial período posterior à data de emissão do ppp o ppp\nimpossibilidade de contagem como tempo especial do período em gozo de benefício por incapacidade, inclusive acidentário, a partir da publicação do decreto 10.410/2020\nagente eletricidade\naposentadoria por tempo de contribuição\nvedação de conversão de tempo especial em comum para períodos após a EC 103/19"
+     }
+    ]
    },
    "triagem": {
     "Urgência": "",
@@ -200078,7 +200203,7 @@
     "Tempest - Prazo legal": "",
     "Tempest - Dobro": "",
     "Tempest - Suspensões": "",
-    "Tipo de Julgamento": "",
+    "Tipo de Julgamento": "Apelação",
     "Hipóteses Monocrática": "",
     "Tempestividade": "",
     "Preparo": "",
@@ -230881,11 +231006,29 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-16T18:02:28.528Z",
+    "atualizado_em": "2026-12-12T14:27:16.000Z",
     "Autos - Inteiro teor": "Lacunas em peças secundárias",
     "Autos - Peças essenciais sem texto": "",
     "Autos - Extraído em": "2026-12-12",
-    "Autos - Total": "52"
+    "Autos - Total": "52",
+    "Sentença - Data": "2026-03-27",
+    "Origem - Juízo": "3ª Vara Federal de Presidente Prudente",
+    "Outras peças": [
+     {
+      "tipo": "Petição intercorrente — Resposta à Apelação",
+      "ids": "401334208",
+      "data": ""
+     }
+    ],
+    "Recursos": [
+     {
+      "ids": "401334203",
+      "data": "2026-08-31",
+      "parte": "União",
+      "teses": "dos pedidos",
+      "pedidos": "a ) o conhecimento e provimento do presente recurso, para reformar integralmente a r. sentença e conceder a segurança pleiteada, reconhecendo o direito líquido e certo da Apelante de recolher as contribuições destinadas a terceiros com base de cálculo limitada a 20 (vinte) salários - mínimos, bem…"
+     }
+    ]
    },
    "triagem": {
     "Urgência": "",
@@ -230899,7 +231042,7 @@
     "Tempest - Prazo legal": "",
     "Tempest - Dobro": "",
     "Tempest - Suspensões": "",
-    "Tipo de Julgamento": "",
+    "Tipo de Julgamento": "Apelação",
     "Hipóteses Monocrática": "",
     "Tempestividade": "",
     "Preparo": "",
@@ -230914,7 +231057,7 @@
     "Observação da Representação": "",
     "MPF": "",
     "MPF - Custos Legis": "",
-    "ID do Parecer MPF": "",
+    "ID do Parecer MPF": "408705751",
     "Parecer - Sentido": "",
     "MPF - Info adicional": "",
     "Observação MPF": "",
@@ -230931,7 +231074,8 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "MPF - Data": "2026-11-04"
    },
    "producao": {
     "Destino": "",
@@ -239677,9 +239821,9 @@
   {
    "processo": "5003154-50.2026.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-11-16T20:13:57.000Z",
+    "atualizado_em": "2026-12-12T14:27:16.000Z",
     "Sentença - Decisão": "",
-    "Sentença - ID": "",
+    "Sentença - ID": "399905192",
     "Sentença - Honorários": "",
     "Sentença - Custas": "",
     "Sentença - Resultado": "",
@@ -239692,7 +239836,25 @@
     "Autos - Inteiro teor": "Peça essencial sem texto",
     "Autos - Peças essenciais sem texto": "399904673 (Procuração/substabelecimento com reserva de poderes)",
     "Autos - Extraído em": "2026-12-12",
-    "Autos - Total": "30"
+    "Autos - Total": "30",
+    "Sentença - Data": "2026-08-05",
+    "Origem - Juízo": "3ª Vara Federal de Franca",
+    "Origem - Valor da causa": "R$ 1.000,00",
+    "Outras peças": [
+     {
+      "tipo": "Petição intercorrente — Resposta à Apelação",
+      "ids": "399905197",
+      "data": ""
+     }
+    ],
+    "Recursos": [
+     {
+      "ids": "399905194",
+      "data": "2026-09-03",
+      "parte": "NASCENTE AZUL EMPREENDIMENTOS TURISTICOS LTDA",
+      "teses": "equívoco da sentença quanto à inadequação da via mandamental. controvérsia jurídica não afasta o direito líquido e certo\nnatureza jurídica do lucro presumido\nmajoração artificial da base de cálculo\nviolação à isonomia, à legalidade e à segurança jurídica\nobservância das limitações temporais ao poder de tributar\ndireito à compensação dos valores indevidamente recolhidos\njulgamento imediato do mérito. teoria da causa madura"
+     }
+    ]
    },
    "triagem": {
     "Urgência": "",
@@ -239706,7 +239868,7 @@
     "Tempest - Prazo legal": "",
     "Tempest - Dobro": "",
     "Tempest - Suspensões": "",
-    "Tipo de Julgamento": "",
+    "Tipo de Julgamento": "Apelação",
     "Hipóteses Monocrática": "",
     "Tempestividade": "",
     "Preparo": "",
@@ -239721,7 +239883,7 @@
     "Observação da Representação": "",
     "MPF": "",
     "MPF - Custos Legis": "",
-    "ID do Parecer MPF": "",
+    "ID do Parecer MPF": "408847432",
     "Parecer - Sentido": "",
     "MPF - Info adicional": "",
     "Observação MPF": "",
@@ -239738,7 +239900,8 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "MPF - Data": "2026-11-05"
    },
    "producao": {
     "Destino": "",
@@ -244923,21 +245086,47 @@
    "processo": "5003322-52.2026.4.03.6000",
    "origem": {
     "Sentença - Decisão": "",
-    "Sentença - ID": "",
+    "Sentença - ID": "400511285",
     "Sentença - Honorários": "",
     "Sentença - Custas": "",
     "Sentença - Resultado": "",
     "Sentença - Fundamento": "",
     "Sentença - Providências": "",
-    "Contrarrazões - Situação": "",
+    "Contrarrazões - Situação": "apresentadas",
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-16T18:02:28.528Z",
+    "atualizado_em": "2026-12-12T14:27:16.000Z",
     "Autos - Inteiro teor": "Lacunas em peças secundárias",
     "Autos - Peças essenciais sem texto": "",
     "Autos - Extraído em": "2026-12-12",
-    "Autos - Total": "41"
+    "Autos - Total": "41",
+    "Sentença - Data": "2026-06-19",
+    "Origem - Juízo": "2ª Vara Federal de Presidente Prudente",
+    "Origem - Valor da causa": "R$ 100.000,00",
+    "Outras peças": [
+     {
+      "tipo": "Efeito suspensivo",
+      "ids": "400511296",
+      "data": ""
+     }
+    ],
+    "Recursos": [
+     {
+      "ids": "400511290",
+      "data": "2026-07-16",
+      "parte": "União"
+     }
+    ],
+    "Contrarrazões": [
+     {
+      "ids": "400511301",
+      "data": "2026-09-25",
+      "parte": "PREMOLDADOS ZORTEA LTDA",
+      "teses": "acerto da sentença quanto à natureza do lucro presumido e à insuficiência das justificativas invocadas para sua majoração; acerto da r. sentença quanto à capacidade contributiva, à isonomia e aos limites da facultatividade do regime; respaldo jurisprudencial à sentença – inaplicabilidade dos precedentes invocados pela fazenda para legitimar a majoração",
+      "pedidos": "o indeferimento do pedido de atribuição de efeito suspensivo à apelação, preservando-se a eficácia da sentença e da tutela por ela confirmada\no desprovimento integral da apelação da União , mantendo-se a r. sentença por seus próprios fundamentos, acrescidos das razões desenvolvidas nestas contrarrazões"
+     }
+    ]
    },
    "triagem": {
     "Urgência": "",
@@ -244951,7 +245140,7 @@
     "Tempest - Prazo legal": "",
     "Tempest - Dobro": "",
     "Tempest - Suspensões": "",
-    "Tipo de Julgamento": "",
+    "Tipo de Julgamento": "Apelação",
     "Hipóteses Monocrática": "",
     "Tempestividade": "",
     "Preparo": "",
@@ -244966,7 +245155,7 @@
     "Observação da Representação": "",
     "MPF": "",
     "MPF - Custos Legis": "",
-    "ID do Parecer MPF": "",
+    "ID do Parecer MPF": "407387490",
     "Parecer - Sentido": "",
     "MPF - Info adicional": "",
     "Observação MPF": "",
@@ -244983,7 +245172,8 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "MPF - Data": "2026-10-28"
    },
    "producao": {
     "Destino": "",
@@ -273774,21 +273964,40 @@
    "processo": "5005192-82.2024.4.03.6201",
    "origem": {
     "Sentença - Decisão": "",
-    "Sentença - ID": "",
+    "Sentença - ID": "401519755",
     "Sentença - Honorários": "",
     "Sentença - Custas": "",
     "Sentença - Resultado": "",
     "Sentença - Fundamento": "",
     "Sentença - Providências": "",
-    "Contrarrazões - Situação": "",
+    "Contrarrazões - Situação": "apresentadas",
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-16T18:02:28.528Z",
+    "atualizado_em": "2026-12-12T14:27:16.000Z",
     "Autos - Inteiro teor": "Peça essencial sem texto",
     "Autos - Peças essenciais sem texto": "401519547 (Documento Comprobatório)",
     "Autos - Extraído em": "2026-12-12",
-    "Autos - Total": "64"
+    "Autos - Total": "64",
+    "Sentença - Data": "2026-08-25",
+    "Origem - Juízo": "4ª Vara Federal de Campo Grande",
+    "Recursos": [
+     {
+      "ids": "401519756",
+      "data": "2026-09-18",
+      "parte": "MARCELO RICARDO HAUPENTHAL",
+      "pedidos": "O conhecimento e PROVIMENTO do presente Recurso de Apelação, para o fim de REFORMAR INTEGRALMENTE a r. sentença de 1º grau\nA declaração de inocorrência da prescr ição quinquenal, face à interrupção do prazo consubstanciada no laudo oficial retificador emitido em 20/09/2023\nA condenação da União Federal ao pagamento das parcelas retroativas referentes ao adicional de periculosidade (10%) indevidamente suprimidas no período integral de 23/05/2018 a 20/09/2023 , conforme cálculo de R$ 18.380,27, acrescidos de juros moratórios (a partir da citação) e correçã o monetária…\nA condenação da Apelada ao pagamento de custas processuais e honorários advocatícios sucumbenciais (inclusive os relativos a este recurso), nos termos dos artigos 85, §§ 2º, 3º e 11 do Códig o de Processo Civil"
+     }
+    ],
+    "Contrarrazões": [
+     {
+      "ids": "401519758",
+      "data": "2026-09-29",
+      "parte": "União",
+      "teses": "mérito. da improcedência dos pedidos de adicional de insalubridade",
+      "pedidos": "espera e confia a União que a Apelação apresentada pela parte contrária não seja provida"
+     }
+    ]
    },
    "triagem": {
     "Urgência": "",
@@ -273802,14 +274011,14 @@
     "Tempest - Prazo legal": "",
     "Tempest - Dobro": "",
     "Tempest - Suspensões": "",
-    "Tipo de Julgamento": "",
+    "Tipo de Julgamento": "Apelação",
     "Hipóteses Monocrática": "",
     "Tempestividade": "",
     "Preparo": "",
     "AJG": "",
     "DPU (controle)": "",
     "Representação": "",
-    "ID da Procuração": "",
+    "ID da Procuração": "401519741",
     "Impedimento / Suspeição": "",
     "Observação do Impedimento": "",
     "Regularidade": "Representação ainda não verificada.",
@@ -273834,7 +274043,15 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Procurações": [
+     {
+      "id": "401519741",
+      "data": "2024-10-28",
+      "validade": "Válida",
+      "advogados": "GENOVEVA TERESINHA RICKEN (OAB/MS 23.819) · LAÍS DE OLIVEIRA FERREIRA (OAB/MS 30.615)"
+     }
+    ]
    },
    "producao": {
     "Destino": "",
@@ -303641,15 +303858,38 @@
     "Sentença - Resultado": "",
     "Sentença - Fundamento": "",
     "Sentença - Providências": "",
-    "Contrarrazões - Situação": "",
+    "Contrarrazões - Situação": "apresentadas",
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-16T18:02:28.528Z",
+    "atualizado_em": "2026-12-12T14:27:16.000Z",
     "Autos - Inteiro teor": "Peça essencial sem texto",
     "Autos - Peças essenciais sem texto": "396835060 (Procuração/Habilitação); 396835050 (Procuração)",
     "Autos - Extraído em": "2026-12-12",
-    "Autos - Total": "95"
+    "Autos - Total": "95",
+    "Sentença - Data": "2025-11-12",
+    "Origem - Juízo": "4ª Vara Federal de Campo Grande",
+    "Origem - Valor da causa": "R$ 1.000,00",
+    "Recursos": [
+     {
+      "ids": "396835533",
+      "data": "2025-11-17"
+     },
+     {
+      "ids": "396835537",
+      "data": "2026-07-08",
+      "teses": "interesse processual do recorrente"
+     }
+    ],
+    "Contrarrazões": [
+     {
+      "ids": "396835541",
+      "data": "2026-08-17",
+      "parte": "INSS",
+      "preliminares": "2. 1",
+      "teses": "3 . 1 Da ausência de descumprimento da tutela de evidência e do Tema 942 Ao contrário do alegado, os indeferimentos administrativos apontados pelo recorrente não caracterizam descumprimento da ordem judicial"
+     }
+    ]
    },
    "triagem": {
     "Urgência": "",
@@ -303663,7 +303903,7 @@
     "Tempest - Prazo legal": "",
     "Tempest - Dobro": "",
     "Tempest - Suspensões": "",
-    "Tipo de Julgamento": "",
+    "Tipo de Julgamento": "Apelação",
     "Hipóteses Monocrática": "",
     "Tempestividade": "",
     "Preparo": "",
@@ -303678,7 +303918,7 @@
     "Observação da Representação": "",
     "MPF": "",
     "MPF - Custos Legis": "",
-    "ID do Parecer MPF": "",
+    "ID do Parecer MPF": "396835480",
     "Parecer - Sentido": "",
     "MPF - Info adicional": "",
     "Observação MPF": "",
@@ -303695,7 +303935,8 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "MPF - Data": "2025-07-22"
    },
    "producao": {
     "Destino": "",
@@ -318602,7 +318843,7 @@
    "processo": "5008096-62.2025.4.03.6000",
    "origem": {
     "Sentença - Decisão": "",
-    "Sentença - ID": "",
+    "Sentença - ID": "399904068",
     "Sentença - Honorários": "",
     "Sentença - Custas": "",
     "Sentença - Resultado": "",
@@ -318612,11 +318853,30 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-16T18:02:28.528Z",
+    "atualizado_em": "2026-12-12T14:27:16.000Z",
     "Autos - Inteiro teor": "Peça essencial sem texto",
     "Autos - Peças essenciais sem texto": "399904046 (Procuração/substabelecimento sem reserva de poderes)",
     "Autos - Extraído em": "2026-12-12",
-    "Autos - Total": "35"
+    "Autos - Total": "35",
+    "Sentença - Data": "2026-08-05",
+    "Origem - Juízo": "3ª Vara Federal de Franca",
+    "Origem - Valor da causa": "R$ 100.000,00",
+    "Outras peças": [
+     {
+      "tipo": "Petição intercorrente — Resposta à Apelação",
+      "ids": "399904074",
+      "data": ""
+     }
+    ],
+    "Recursos": [
+     {
+      "ids": "399904070",
+      "data": "2026-08-28",
+      "parte": "AUTO POSTO LOS ANGELES LTDA",
+      "teses": "dos pedidos",
+      "pedidos": "O conhecimento e o provimento do presente Recurso de Apelação para reformar integralmente a r. sentença denegatória\nA concessão da segurança para assegurar à Apelante o direito líquido e certo da impetrante em creditar-se do PIS e da COFINS sobre o custo de aquisição dos combustíveis (diesel e GNV) desde 11 de março de 2022 até o prazo da sua vigência, ou seja, 31/12/2022, dada a inconstitucionalidade da…"
+     }
+    ]
    },
    "triagem": {
     "Urgência": "",
@@ -318630,14 +318890,14 @@
     "Tempest - Prazo legal": "",
     "Tempest - Dobro": "",
     "Tempest - Suspensões": "",
-    "Tipo de Julgamento": "",
+    "Tipo de Julgamento": "Apelação",
     "Hipóteses Monocrática": "",
     "Tempestividade": "",
     "Preparo": "",
     "AJG": "",
     "DPU (controle)": "",
     "Representação": "",
-    "ID da Procuração": "",
+    "ID da Procuração": "399904046",
     "Impedimento / Suspeição": "",
     "Observação do Impedimento": "",
     "Regularidade": "Representação ainda não verificada.",
@@ -318645,7 +318905,7 @@
     "Observação da Representação": "",
     "MPF": "",
     "MPF - Custos Legis": "",
-    "ID do Parecer MPF": "",
+    "ID do Parecer MPF": "407276487",
     "Parecer - Sentido": "",
     "MPF - Info adicional": "",
     "Observação MPF": "",
@@ -318662,7 +318922,16 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "MPF - Data": "2026-10-28",
+    "Procurações": [
+     {
+      "id": "399904046",
+      "data": "",
+      "validade": "A verificar",
+      "advogados": "ALCIDES NEY JOSE GOMES (OAB/MS 8659)"
+     }
+    ]
    },
    "producao": {
     "Destino": "",
@@ -329845,7 +330114,7 @@
    "processo": "5008701-08.2025.4.03.6000",
    "origem": {
     "Sentença - Decisão": "",
-    "Sentença - ID": "",
+    "Sentença - ID": "401067822",
     "Sentença - Honorários": "",
     "Sentença - Custas": "",
     "Sentença - Resultado": "",
@@ -329855,11 +330124,36 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-16T18:02:28.528Z",
+    "atualizado_em": "2026-12-12T14:27:16.000Z",
     "Autos - Inteiro teor": "Lacunas em peças secundárias",
     "Autos - Peças essenciais sem texto": "",
     "Autos - Extraído em": "2026-12-12",
-    "Autos - Total": "47"
+    "Autos - Total": "47",
+    "Sentença - Data": "2026-07-21",
+    "Origem - Juízo": "2ª Vara Federal de Presidente Prudente",
+    "Origem - Valor da causa": "R$ 1.000,00",
+    "Outras peças": [
+     {
+      "tipo": "Petição intercorrente",
+      "ids": "401067885",
+      "data": ""
+     },
+     {
+      "tipo": "Petição intercorrente — Resposta à Apelação",
+      "ids": "401067887",
+      "data": ""
+     }
+    ],
+    "Recursos": [
+     {
+      "ids": "401067828",
+      "data": "2026-08-14",
+      "parte": "AGRO SHOPPING LTDA",
+      "preliminares": "mente 1.1 da tempestividade do presente recurso de apelação",
+      "teses": "possibilidade de concessão de efeito suspensivo ao recurso de apelação em mandado de segurança\njurisprudência viabilizando o recebimento de recurso de apelação no efeito suspensivo\nconceito constitucional de faturamento e de receita. da orientação jurisprudencial construída no decorrer dos últimos 15 (quinze) anos\ncarvalho\na contribuição social questionada se insere entre as previstas no art.195, i, CF e sua instituição, portanto, dispensa lei complementar. no art.28 da l.7.738/99, a alusão\nviolação aos princípios constitucionais. da utilização da técnica conforme interpretação sem redução de texto. das alterações trazidas pela lei 9.718/98\nadministradores, autônomos e avulsos, não pode, com razão maior, entender que a expressão\nexclusão do pis/cofins de sua própria base de cálculo. recursos extraordinários nº 240.785 e 574.706\nreconhecimento da repercussão geral do tema 1.067 pelo STF. da necessidade de sobrestamento do feito\nato coator. do justo e do fundado receio de lesão. do ato ilegal da autoridade coatora\ndeterminar",
+      "pedidos": "Ex positis , requer-se a atribuição do efeito devolutivo e suspensivo ao presente Recurso de Apelação, bem como aos Doutos Desembargadores Federais que conheçam do presente recurso e lhe deem total provimento para REFORMAR a r. Sentença a quo ,e: 1. ASSEGURAR a declaração do DIREITO DA APELANTE de…"
+     }
+    ]
    },
    "triagem": {
     "Urgência": "",
@@ -329873,14 +330167,14 @@
     "Tempest - Prazo legal": "",
     "Tempest - Dobro": "",
     "Tempest - Suspensões": "",
-    "Tipo de Julgamento": "",
+    "Tipo de Julgamento": "Apelação",
     "Hipóteses Monocrática": "",
     "Tempestividade": "",
     "Preparo": "",
     "AJG": "",
     "DPU (controle)": "",
     "Representação": "",
-    "ID da Procuração": "",
+    "ID da Procuração": "401067795",
     "Impedimento / Suspeição": "",
     "Observação do Impedimento": "",
     "Regularidade": "Representação ainda não verificada.",
@@ -329888,7 +330182,7 @@
     "Observação da Representação": "",
     "MPF": "",
     "MPF - Custos Legis": "",
-    "ID do Parecer MPF": "",
+    "ID do Parecer MPF": "408943923",
     "Parecer - Sentido": "",
     "MPF - Info adicional": "",
     "Observação MPF": "",
@@ -329905,7 +330199,16 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "MPF - Data": "2026-11-05",
+    "Procurações": [
+     {
+      "id": "401067795",
+      "data": "2025-08-12",
+      "validade": "Válida",
+      "advogados": "OAB/MS 16.578"
+     }
+    ]
    },
    "producao": {
     "Destino": "",
@@ -363184,21 +363487,41 @@
    "processo": "5012564-69.2025.4.03.6000",
    "origem": {
     "Sentença - Decisão": "",
-    "Sentença - ID": "",
+    "Sentença - ID": "400519636",
     "Sentença - Honorários": "",
     "Sentença - Custas": "",
     "Sentença - Resultado": "",
     "Sentença - Fundamento": "",
     "Sentença - Providências": "",
-    "Contrarrazões - Situação": "",
+    "Contrarrazões - Situação": "apresentadas",
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-16T18:02:28.528Z",
+    "atualizado_em": "2026-12-12T14:27:16.000Z",
     "Autos - Inteiro teor": "Lacunas em peças secundárias",
     "Autos - Peças essenciais sem texto": "",
     "Autos - Extraído em": "2026-12-12",
-    "Autos - Total": "33"
+    "Autos - Total": "33",
+    "Sentença - Data": "2026-08-05",
+    "Origem - Juízo": "3ª Vara Federal de Franca",
+    "Origem - Valor da causa": "R$ 218.173,00",
+    "Recursos": [
+     {
+      "ids": "400519642",
+      "data": "2026-08-18",
+      "parte": "União",
+      "teses": "STJ e 283 do STF."
+     }
+    ],
+    "Contrarrazões": [
+     {
+      "ids": "400519647",
+      "data": "2026-09-22",
+      "parte": "União",
+      "teses": "otuporanga l tda; contrarrazões ao recurso de apelação; recurso desprovido.",
+      "pedidos": "o regular processamento das presentes contrarrazões, tempestivamente apresentadas\nseja NEGADO PROVIMENTO ao recurso de apelação interposto pela União Federal - Fazenda Nacional (Id. 599829747), mantendo-se, em sua integralidade, a r. sentença de Id. 593176156, que concedeu a segurança para anular o ato administrativo que determinou a apreensão do veículo cam inhão - trator…\nseja, igualmente, mantida a r. sentença no âmbito da remessa necessária a que está sujeita, nos termos do art. 14, § 1º, da Lei nº 12.016/2009\nsejam todas as publicações e intimações realizadas, exclusivamente, em nome do Dr. MARCO AURÉLIO MARCHIORI, inscrito na OAB/SP sob o nº"
+     }
+    ]
    },
    "triagem": {
     "Urgência": "",
@@ -363212,14 +363535,14 @@
     "Tempest - Prazo legal": "",
     "Tempest - Dobro": "",
     "Tempest - Suspensões": "",
-    "Tipo de Julgamento": "",
+    "Tipo de Julgamento": "Apelação",
     "Hipóteses Monocrática": "",
     "Tempestividade": "",
     "Preparo": "",
     "AJG": "",
     "DPU (controle)": "",
     "Representação": "",
-    "ID da Procuração": "",
+    "ID da Procuração": "400519633",
     "Impedimento / Suspeição": "",
     "Observação do Impedimento": "",
     "Regularidade": "Representação ainda não verificada.",
@@ -363227,7 +363550,7 @@
     "Observação da Representação": "",
     "MPF": "",
     "MPF - Custos Legis": "",
-    "ID do Parecer MPF": "",
+    "ID do Parecer MPF": "407269110",
     "Parecer - Sentido": "",
     "MPF - Info adicional": "",
     "Observação MPF": "",
@@ -363244,7 +363567,16 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "MPF - Data": "2026-10-28",
+    "Procurações": [
+     {
+      "id": "400519633",
+      "data": "",
+      "validade": "A verificar",
+      "advogados": "OAB/SP 146.786 · OAB/SP 199.440 · OAB/SP 12.758 · ISADORA DOS SANTOS MARCON (OAB/MS 24.068)"
+     }
+    ]
    },
    "producao": {
     "Destino": "",
@@ -377282,7 +377614,7 @@
   {
    "processo": "5018514-80.2026.4.03.0000",
    "origem": {
-    "atualizado_em": "2026-11-16T20:13:57.000Z",
+    "atualizado_em": "2026-12-12T14:27:16.000Z",
     "Sentença - Decisão": "",
     "Sentença - ID": "",
     "Sentença - Honorários": "",
@@ -377297,7 +377629,14 @@
     "Autos - Inteiro teor": "Peça essencial sem texto",
     "Autos - Peças essenciais sem texto": "381451005 (Procuração/substabelecimento sem reserva de poderes)",
     "Autos - Extraído em": "2026-12-12",
-    "Autos - Total": "8"
+    "Autos - Total": "8",
+    "Outras peças": [
+     {
+      "tipo": "Petição intercorrente",
+      "ids": "382386029",
+      "data": ""
+     }
+    ]
    },
    "triagem": {
     "Urgência": "",
@@ -377311,7 +377650,7 @@
     "Tempest - Prazo legal": "",
     "Tempest - Dobro": "",
     "Tempest - Suspensões": "",
-    "Tipo de Julgamento": "",
+    "Tipo de Julgamento": "Agravo de Instrumento",
     "Hipóteses Monocrática": "",
     "Tempestividade": "",
     "Preparo": "",
@@ -377601,7 +377940,7 @@
   {
    "processo": "5018581-45.2026.4.03.0000",
    "origem": {
-    "atualizado_em": "2026-11-16T20:13:57.000Z",
+    "atualizado_em": "2026-12-12T14:27:16.000Z",
     "Sentença - Decisão": "",
     "Sentença - ID": "",
     "Sentença - Honorários": "",
@@ -377616,7 +377955,14 @@
     "Autos - Inteiro teor": "Completo",
     "Autos - Peças essenciais sem texto": "",
     "Autos - Extraído em": "2026-12-12",
-    "Autos - Total": "8"
+    "Autos - Total": "8",
+    "Recursos": [
+     {
+      "ids": "381704362",
+      "data": "2026-06-21",
+      "teses": "responsabilidade tributária decorrente da dissolução irregular\nassumpção, daniel\nferragut\ni dos indícios capazes de demonstrar a dissolução irregular da empresa\ndi pietro\no processo administrativo de apuração e declaração da responsabilidade tributária no âmbito da PGFN III.I. da possibilidade de a responsabilidade tributária ser declarada no âmbito da PGFN"
+     }
+    ]
    },
    "triagem": {
     "Urgência": "",
@@ -377630,7 +377976,7 @@
     "Tempest - Prazo legal": "",
     "Tempest - Dobro": "",
     "Tempest - Suspensões": "",
-    "Tipo de Julgamento": "",
+    "Tipo de Julgamento": "Agravo de Instrumento",
     "Hipóteses Monocrática": "",
     "Tempestividade": "",
     "Preparo": "",
@@ -382169,7 +382515,7 @@
   {
    "processo": "5021432-28.2024.4.03.0000",
    "origem": {
-    "atualizado_em": "2026-11-16T20:13:57.000Z",
+    "atualizado_em": "2026-12-12T14:27:16.000Z",
     "Sentença - Decisão": "",
     "Sentença - ID": "",
     "Sentença - Honorários": "",
@@ -382198,7 +382544,7 @@
     "Tempest - Prazo legal": "",
     "Tempest - Dobro": "",
     "Tempest - Suspensões": "",
-    "Tipo de Julgamento": "",
+    "Tipo de Julgamento": "Agravo de Instrumento",
     "Hipóteses Monocrática": "",
     "Tempestividade": "",
     "Preparo": "",
@@ -382213,7 +382559,7 @@
     "Observação da Representação": "",
     "MPF": "",
     "MPF - Custos Legis": "",
-    "ID do Parecer MPF": "",
+    "ID do Parecer MPF": "377133255",
     "Parecer - Sentido": "",
     "MPF - Info adicional": "",
     "Observação MPF": "",
@@ -382230,7 +382576,8 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "MPF - Data": "2026-05-28"
    },
    "producao": {
     "Destino": "",
@@ -386208,7 +386555,7 @@
   {
    "processo": "5023800-39.2026.4.03.0000",
    "origem": {
-    "atualizado_em": "2026-11-16T20:13:57.000Z",
+    "atualizado_em": "2026-12-12T14:27:16.000Z",
     "Sentença - Decisão": "",
     "Sentença - ID": "",
     "Sentença - Honorários": "",
@@ -386216,14 +386563,32 @@
     "Sentença - Resultado": "",
     "Sentença - Fundamento": "",
     "Sentença - Providências": "",
-    "Contrarrazões - Situação": "",
+    "Contrarrazões - Situação": "apresentadas",
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
     "Autos - Inteiro teor": "Lacunas em peças secundárias",
     "Autos - Peças essenciais sem texto": "",
     "Autos - Extraído em": "2026-12-12",
-    "Autos - Total": "9"
+    "Autos - Total": "9",
+    "Recursos": [
+     {
+      "ids": "390271659",
+      "data": "2026-08-03",
+      "parte": "agravante",
+      "teses": "Nulidade",
+      "pedidos": "o recebimento e o regular processamento do presente Agravo de Instrumento, com a intimação da União Federal – Fazenda Nacional para, querendo, apresentar contrarrazões, nos termos do art. 1.019, inciso II, do Código de Processo Civil\na concessão da tutela recursal, sem prévia oitiva da Agravada, com fundamento nos arts. 995, parágrafo único, e 1.019, inciso I, do Código de Processo Civil, para suspender os efeitos da decisão agravada e da pena de perdimento aplicada no Auto de Infração nº 0100100-26406/2026 , determinando-se:…\nao final, o integral provimento do Agravo de Instrumento, para reformar a decisão recorrida e confirmar a tutela recursal, assegurando-se a restituição provisória do veículo ao Agravante enquanto tramitar a ação originária\nreconhecer que a utilização da intimação por edital como primeira e única forma de ciência, sem qualquer tentativa anterior de comunicação pessoal, postal ou eletrônica, evidencia a probabilidade do direito alegado e justifica a suspensão dos efeitos da revelia administrativa e da pena de perdimento\nsubsidiariamente, reconhecer que a ausência de individualização da responsabilidade do Agravante, conjugada com a manifesta desproporção entre o valor do caminhão, avaliado em R$ 120.000,00 , e o valor da carga nele transportada, correspondente a R$ 7.680,00 , autoriza a concessão da tutela…\nreconhecer que a declaração prestada por Antonio Gonzalez Pereira acerca da realização de transportes anteriores não comprova a participação, a habitualidade ou a reincidência pessoal de Juan Bautista Franco Armoa, inexistindo no processo administrativo elemento individualizado que vincule o…\nafastar o fundamento de ausência de contraditório judicial mínimo, considerando que a União Federal já foi citada e apresentou contestação integral nos autos originários\ncaso não seja deferida a restituição provisória do veículo, confirmar a proibição de qualquer ato de destinação administrativa enquanto estiver pendente a ação anulatória nº 5000774-36.2026.4.03.6006 , preservando-se o resultado útil do processo"
+     }
+    ],
+    "Contrarrazões": [
+     {
+      "ids": "405880042",
+      "data": "2026-10-21",
+      "parte": "União",
+      "teses": "Responsabilidade",
+      "pedidos": "O indeferimento do pedido de antecipação dos efeitos da tutela recursal formulado pelo agravante\nNo mérito, seja NEGADO PROVIMENTO ao agravo de instrumento, mantendo-se integralmente a decisão interlocutória recorrida que indeferiu a tutela de urgência em todas as suas modalidades postuladas"
+     }
+    ]
    },
    "triagem": {
     "Urgência": "",
@@ -386237,7 +386602,7 @@
     "Tempest - Prazo legal": "",
     "Tempest - Dobro": "",
     "Tempest - Suspensões": "",
-    "Tipo de Julgamento": "",
+    "Tipo de Julgamento": "Agravo de Instrumento",
     "Hipóteses Monocrática": "",
     "Tempestividade": "",
     "Preparo": "",
@@ -406627,7 +406992,7 @@
   {
    "processo": "5033135-82.2026.4.03.0000",
    "origem": {
-    "atualizado_em": "2026-11-16T20:13:57.000Z",
+    "atualizado_em": "2026-12-12T14:27:16.000Z",
     "Sentença - Decisão": "",
     "Sentença - ID": "",
     "Sentença - Honorários": "",
@@ -406642,7 +407007,15 @@
     "Autos - Inteiro teor": "Completo",
     "Autos - Peças essenciais sem texto": "",
     "Autos - Extraído em": "2026-12-12",
-    "Autos - Total": "3"
+    "Autos - Total": "3",
+    "Recursos": [
+     {
+      "ids": "405452420",
+      "data": "2026-10-19",
+      "parte": "agravado",
+      "teses": "caso em tela"
+     }
+    ]
    },
    "triagem": {
     "Urgência": "",
@@ -406656,7 +407029,7 @@
     "Tempest - Prazo legal": "",
     "Tempest - Dobro": "",
     "Tempest - Suspensões": "",
-    "Tipo de Julgamento": "",
+    "Tipo de Julgamento": "Agravo de Instrumento",
     "Hipóteses Monocrática": "",
     "Tempestividade": "",
     "Preparo": "",
@@ -407395,7 +407768,7 @@
   {
    "processo": "5033813-97.2026.4.03.0000",
    "origem": {
-    "atualizado_em": "2026-11-16T20:13:57.000Z",
+    "atualizado_em": "2026-12-12T14:27:16.000Z",
     "Sentença - Decisão": "",
     "Sentença - ID": "",
     "Sentença - Honorários": "",
@@ -407424,7 +407797,7 @@
     "Tempest - Prazo legal": "",
     "Tempest - Dobro": "",
     "Tempest - Suspensões": "",
-    "Tipo de Julgamento": "",
+    "Tipo de Julgamento": "Agravo de Instrumento",
     "Hipóteses Monocrática": "",
     "Tempestividade": "",
     "Preparo": "",
@@ -407501,7 +407874,7 @@
   {
    "processo": "5033817-37.2026.4.03.0000",
    "origem": {
-    "atualizado_em": "2026-11-16T20:13:57.000Z",
+    "atualizado_em": "2026-12-12T14:27:16.000Z",
     "Sentença - Decisão": "",
     "Sentença - ID": "",
     "Sentença - Honorários": "",
@@ -407516,7 +407889,16 @@
     "Autos - Inteiro teor": "Completo",
     "Autos - Peças essenciais sem texto": "",
     "Autos - Extraído em": "2026-12-12",
-    "Autos - Total": "7"
+    "Autos - Total": "7",
+    "Recursos": [
+     {
+      "ids": "406272050",
+      "data": "2026-10-23",
+      "parte": "agravante",
+      "teses": "contradição entre a suspensão do processo e a autorização para transferir os valores bloqueados\ndesproporcionalidade da transferência dos valores, à luz do princípio da menor onerosidade e das peculiaridades do caso concreto\nconcessão do efeito suspensivo/antecipação da tutela recursal",
+      "pedidos": "O conhecimento do presente Agravo de Instrumento por estarem presentes todos os pressupostos de admissibilidade recursal\nA concessão de efeito suspensivo/antecipação da tutela recursal, nos termos do art. 1.019, I, do CPC, em caráter de urgência, para suspender os efeitos da decisão agravada na parte em que deferiu a transferência dos valores bloqueados via SISBAJUD (Prot ocolo n.º 20260081473190), determinando: b.1)…\nA intimação da Agravada para, querendo, apresentar contrarrazões, nos termos do art. 1.019, II, do CPC\nAo final, o provimento integral do presente Agravo de Instrumento, com a consequente reforma da decisão agravada, a fim de: d.1) Reformar a decisão na parte em que deferiu a transferência dos valores bloqueados para conta judicial, impedindo - a\nSubsidiariamente, caso não seja determinado o levantamento integral da constrição, que seja ao menos vedada a transferência dos valores a terceiros e a sua conversão em renda ou qualquer ato de disposição em favor da Exequente, mantendo-se os valores indisponíveis enquanto o parcelamento permanecer…\nSejam todas as publicações e intimações realizadas exclusivamente em nome do procurador RENAN LEMOS VILLELA, OAB/ MA 30.252 , sob pena de nulidade"
+     }
+    ]
    },
    "triagem": {
     "Urgência": "",
@@ -407530,7 +407912,7 @@
     "Tempest - Prazo legal": "",
     "Tempest - Dobro": "",
     "Tempest - Suspensões": "",
-    "Tipo de Julgamento": "",
+    "Tipo de Julgamento": "Agravo de Instrumento",
     "Hipóteses Monocrática": "",
     "Tempestividade": "",
     "Preparo": "",
