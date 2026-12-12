@@ -2529,3 +2529,7 @@ html[data-tema=escuro] #gab .hp-body>.hp-sec .hp-f .gl,html[data-tema=escuro] #g
 #gab #hp-aco .hp-sg-nova{margin:0 0 8px!important}
 #gab #hp-aco .hp-sg-nova textarea{min-height:28px!important;height:28px;resize:none}
 #gab #hp-aco .hp-sg-nova select{min-height:28px!important;height:28px}
+/* 0.85.9 · assunto detalhado como começo, em negrito, do detalhamento (do caso ou da minuta) */
+#gab .hp-cab2 .hp-hd .hp-dc p .hp-dc-ad{font:700 13px/1.4 Figtree,Inter,system-ui,sans-serif;font-style:normal;color:var(--c2-i)}
+#gab .hp-cab2 .hp-hd .hp-dc2{display:grid;grid-template-columns:1fr;gap:6px;margin:6px 0 0;padding:8px;border:1px solid var(--c2-l);background:var(--c2-w)}
+#gab .hp-cab2 .hp-hd .hp-dc2>.hp-cs-b{justify-self:end}

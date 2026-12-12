@@ -2239,13 +2239,14 @@ function hpCs(f){var id=f[0]+'.'+f[1],v=S(V(f[0],f[1])),ed=!!(G.hpEd||{})[id];if
   var corpo=ed?campoRot(f[0],f[1],f[2]).replace(/<span class="gl">[\s\S]*?<\/span>/,''):v?'<p class="hp-cs-t">'+esc(v)+'</p>':'';
   return '<div class="hp-cs '+(f[3]||'')+(v||ed?'':' vz')+'">'+cab+corpo+'</div>';}
 function hpDetalhe(){G.hpEd=G.hpEd||{};
-  /* 0.85.8 (pedido do gestor): na monocrática, o "título do caso" (para o Desembargador, em Para assinatura) é o detalhamento da minuta e fica aqui */
+  /* 0.85.8: na monocrática, o "título do caso" (para o Desembargador, em Para assinatura) é o detalhamento da minuta.
+     0.85.9: o assunto detalhado entra como o começo, em negrito, da mesma linha; um ✎ edita os dois */
   var mono=destino()==='monocratica',sec=mono?'producao':'triagem',ch=mono?'Mono - Título':'Detalhamento do caso',rot=mono?'detalhamento da minuta':'detalhamento do caso';
-  var id=sec+'.'+ch,v=S(V(sec,ch)),ed=!!G.hpEd[id],h='';
-  if(campoModelo(sec,ch)){
-    if(ed)h='<div class="hp-cs dc hp-dc ed">'+campoRot(sec,ch,rot).replace(/<span class="gl">[\s\S]*?<\/span>/,'')+'<button type="button" class="hp-cs-b" data-hp-ed="'+id+'" title="Concluir">ok</button></div>';
-    else if(v)h='<div class="hp-dc"><p>'+esc(v)+'</p><button type="button" class="hp-cs-b" data-hp-ed="'+id+'" title="Editar o '+rot+(mono?' (aparece no painel do Desembargador, em Para assinatura)':'')+'" aria-label="Editar o '+rot+'">✎</button></div>';
-    else h='<button type="button" class="hp-cs-add hp-dc-add" data-hp-ed="'+id+'"'+(mono?' title="Aparece no painel do Desembargador, em Para assinatura"':'')+'>+ '+rot+'</button>';}
+  var temAd=!!campoModelo('triagem','Assunto detalhado'),temDt=!!campoModelo(sec,ch);if(!temAd&&!temDt)return '';
+  var ad=S(V('triagem','Assunto detalhado')),v=S(V(sec,ch)),ed=!!G.hpEd['hp.det'],dica=mono?' (o detalhamento da minuta aparece no painel do Desembargador, em Para assinatura)':'';
+  if(ed)return '<div class="hp-cs dc hp-dc ed hp-dc2">'+(temAd?campoRot('triagem','Assunto detalhado','Assunto detalhado'):'')+(temDt?campoRot(sec,ch,rot.charAt(0).toUpperCase()+rot.slice(1)):'')+'<button type="button" class="hp-cs-b" data-hp-ed="hp.det" title="Concluir">ok</button></div>';
+  if(ad||v)return '<div class="hp-dc"><p>'+(ad?'<b class="hp-dc-ad">'+esc(ad)+'</b>'+(v?' · ':''):'')+esc(v)+'</p><button type="button" class="hp-cs-b" data-hp-ed="hp.det" title="Editar o assunto detalhado e o '+rot+dica+'" aria-label="Editar o assunto detalhado e o '+rot+'">✎</button></div>';
+  return '<button type="button" class="hp-cs-add hp-dc-add" data-hp-ed="hp.det" title="Assunto detalhado e '+rot+dica+'">+ assunto detalhado · '+rot+'</button>';
   /* 0.85.2: a Caracterização e as sínteses saíram daqui e viraram quadros abríveis no cabeçalho (hpAtrSint) */
   return h;}
 function hpAnotRod(){var L=notasL();
@@ -2288,10 +2289,9 @@ function hpAtrMon(){var X=hpCtxPauta(),h='';
   return h;}
 /* 0.85.3 (pedido do gestor) · título "assunto › assunto detalhado" (o detalhado à vista, editável no ✎, sem repetir
    noutro lugar) e um bloco só para questões, síntese fática e síntese processual, com setas para passar de uma a outra */
-function hpTitulo(){var a=S(assuntoCNJ()),d=S(V('triagem','Assunto detalhado')),id='triagem.Assunto detalhado',ed=!!(G.hpEd||{})[id],tem=!!campoModelo('triagem','Assunto detalhado');
-  if(!a&&!d&&!tem)return '';
-  if(ed)return '<p class="hp-tit"><span>'+esc(a||'Assunto')+'</span></p><div class="hp-ad-ed">'+campoRot('triagem','Assunto detalhado','Assunto detalhado').replace(/<span class="gl">[\s\S]*?<\/span>/,'')+'<button type="button" class="hp-cs-b" data-hp-ed="'+id+'" title="Concluir">ok</button></div>';
-  return '<p class="hp-tit"><span>'+esc(a||d)+'</span>'+(a&&d&&d!==a?' <span class="hp-ad">› '+esc(d)+'</span>':'')+(tem?' <button type="button" class="hp-cs-b hp-ad-b" data-hp-ed="'+id+'" title="'+(d?'Editar':'Indicar')+' o assunto detalhado" aria-label="Assunto detalhado">'+(d?'✎':'+ assunto detalhado')+'</button>':'')+'</p>';}
+function hpTitulo(){var a=S(assuntoCNJ()),d=S(V('triagem','Assunto detalhado'));if(!a&&!d)return '';
+  /* 0.85.9 (pedido do gestor): o título é o assunto; o assunto detalhado é o começo, em negrito, do detalhamento logo abaixo */
+  return '<p class="hp-tit"><span>'+esc(a||d)+'</span></p>';}
 var HP_CAR=[['triagem','Alegações','Questões','qs'],['triagem','Síntese Fática','Síntese fática','sf'],['triagem','Síntese Processual','Síntese processual','sp']];
 function hpCarrossel(){var L=HP_CAR.filter(function(f){return !!campoModelo(f[0],f[1]);});if(!L.length)return '';
   var i=Math.max(0,Math.min(L.length-1,G.hpCarI||0)),f=L[i],n=L.filter(function(x){return !!S(V(x[0],x[1]));}).length;
