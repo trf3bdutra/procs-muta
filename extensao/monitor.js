@@ -272,12 +272,15 @@
     var b = e.target.closest && e.target.closest('[data-tu-mon]'); if (!b) return;
     abrirPainel(b.dataset.tuMon);
   });
-  cab.addEventListener('change', function (e) {
+  function trocarRef(e) {
     var sel = e.target.closest && e.target.closest('[data-tu-ref]'); if (!sel) return;
     M.ref = sel.value;
     if (window.MutaRonda && MutaRonda.ref) MutaRonda.ref(M.ref);
-    abrirPainel('pautas'); pintarDuv(); pintarRadar();
-  });
+    abrirPainel('pautas'); pintarDuv(); pintarRadar(); pintarAbas();
+  }
+  cab.addEventListener('change', trocarRef);
+  /* 0.84: Chegadas e Pauta são subabas do Gabinete (painel-gabinete.js); o seletor da sessão fica no alto da Pauta */
+  tabs.addEventListener('change', trocarRef);
   function abrirPainel(v) {
     if (!visivel() && window.MutaAbas) MutaAbas.ir('mon');
     irVista(v);
@@ -292,7 +295,9 @@
     var A = window.MutaRonda && MutaRonda.ativas ? MutaRonda.ativas() : [], ref = refAtual(A);
     var atalho = M.vista === 'pautas' && ref ? '<a class="mo-ref-a" href="https://www.gabinete-cmt.com/#controle:' + esc(ref) + '" target="_blank" rel="noopener" title="Abrir esta pauta no Controle de pauta do Ex Officio">Pauta de ' + esc(ddmm(ref)) + ' no Controle de pauta <svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4l-9 9"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a>' : '';
     var quem = gestorReal() ? '<button type="button" class="lnk mo-quem-b" data-mo-q aria-expanded="' + M.quemAberto + '">Quem vê</button>' : '';
-    tabs.innerHTML = atalho || quem ? '<div class="mo-topo">' + atalho + quem + '</div>' + (M.quemAberto ? quemHtml() : '') : '';
+    var sel = M.vista === 'pautas' && A.length ? '<label class="mo-ref"><span>Pauta</span><select data-tu-ref aria-label="Sessão da pauta" title="Sessão da pauta">' + A.map(function (x) {
+      return '<option value="' + esc(x.date) + '"' + (x.date === ref ? ' selected' : '') + (x.naoPublicada ? ' title="Pauta ainda não publicada à equipe"' : '') + '>' + esc(ddmm(x.date)) + (x.naoPublicada ? '*' : '') + '</option>'; }).join('') + '</select></label>' : '';
+    tabs.innerHTML = sel || atalho || quem ? '<div class="mo-topo">' + sel + atalho + quem + '</div>' + (M.quemAberto ? quemHtml() : '') : '';
   }
   function pintar() {
     vistaAplicar(); pintarAbas();
@@ -379,7 +384,7 @@
   document.addEventListener('hero:pautas', function (e) {
     pintarCab();
     if (window.MutaRonda && MutaRonda.ref) { var A = MutaRonda.ativas(), r = refAtual(A); if (r && MutaRonda.ref() !== r) { MutaRonda.ref(r); return; } }
-    pintarRadar(); if (M.vista === 'pautas') pintarAbas(); var n = e.detail && e.detail.n; if (n === M.nPautas) return; M.nPautas = n; pintarAbas(); if (M.vista === 'pautas' && M.duv === null) lerDuvidas(); });
+    pintarRadar(); if (M.vista === 'pautas' && !tabs.contains(document.activeElement)) pintarAbas(); var n = e.detail && e.detail.n; if (n === M.nPautas) return; M.nPautas = n; pintarAbas(); if (M.vista === 'pautas' && M.duv === null) lerDuvidas(); });
 
   function lerQuem() {
     if (!gestorReal() || M.equipe || !ses() || !ses().api) return;

@@ -110,7 +110,8 @@ test('Comunicação › Para deliberar em três grupos', () => {
   assert.equal(f('Decisão interlocutória'), 'inter'); assert.equal(f('Despacho'), 'inter'); assert.equal(f('Decisão de urgência'), 'inter');
   ['Decisão monocrática (art. 932)', 'Decisão de admissibilidade', 'Juízo de retratação', 'Homologação / extinção', ''].forEach(t => assert.equal(f(t), 'term', t));
   assert.match(src, /it\.etapa==='corrigido'/); assert.match(src, /post\(\{ acao: 'liberar', cnj: cnj, sessao: sessao \}\)/);
-  assert.match(src, /'<div id="hn-cheg-slot"><\/div>'\+decidir\+/, 'Recém-chegados antes do Para deliberar');
+  /* 0.84.1: Para deliberar e Recém-chegados saíram das Notificações; o Para deliberar fica no alto do Gabinete */
+  assert.doesNotMatch(src, /hn-cheg-slot"><\/div>'/); assert.match(src, /function paraDeliberarHtml\(\)/); assert.match(ler('extensao/painel-gabinete.js'), /MutaGestao\.paraDeliberarHtml\(\)/);
 });
 test('0.83.10: minuta do acórdão lida dos Autos digitais › Documentos, só leitura', () => {
   const c = ler('extensao/conteudo-pje.js'), e = ler('extensao/editor.js'), p = ler('extensao/pje.js'), cmp = ler('extensao/comparar.js');

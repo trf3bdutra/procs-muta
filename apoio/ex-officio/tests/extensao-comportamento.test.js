@@ -13,8 +13,9 @@ if (process.env.HERO_TEST_REQUIRED === '1' && pular) throw new Error(pular);
 
 const CNJ = '5033560-12.2026.4.03.0000';
 const FICHA = JSON.parse(fs.readFileSync(path.join(ROOT, 'padrao/ficha.json'), 'utf8'));
-function apiFalsa(op, sig) {
+function apiFalsa(op, sig, extra) {
   return (url) => {
+    if (extra) { const r = extra(url); if (r !== undefined) return r; }
     const u = new URL(url, 'http://x'), q = u.searchParams;
     if (u.pathname === '/api/login') return { usuario: 'Bruno', gestor: true, perfil: 'desembargador' };
     if (u.pathname === '/api/sessoes') return q.get('pedidos') ? { registros: [{ id: 'so-1', tipo: 'Presencial', cnj: CNJ, data: '2026-12-07', advogado: 'Fulana', oab: 'MS 1', estado: 'vinculado', vinculo: { sessao: '2026-12-07', item: '3' } }] } : { sessoes: [{ date: '2026-12-07' }] };
@@ -28,10 +29,10 @@ function apiFalsa(op, sig) {
   };
 }
 /* painel: 'v53' (padrão destes casos) liga o layout anterior; 'pauta' usa o padrão do painel da Pauta (0.82) */
-async function abrir(op, sig, painel) {
+async function abrir(op, sig, painel, extra) {
   const saida = fs.mkdtempSync(path.join(os.tmpdir(), 'hero-comp-'));
   execFileSync('python3', [path.join(ROOT, 'scripts/extensao/previa.py'), '--saida', saida]);
-  const responder = apiFalsa(op, sig);
+  const responder = apiFalsa(op, sig, extra);
   const srv = http.createServer((req, res) => {
     if (req.url.startsWith('/api/')) { res.setHeader('Content-Type', 'application/json'); res.end(JSON.stringify(responder(req.url))); return; }
     const f = path.join(saida, decodeURIComponent(req.url.split('?')[0]));
@@ -342,15 +343,20 @@ test('Pauta abre o Controle de pauta do site; Solicitações e Sustentações no
     assert.equal(await pg.$eval('#panel-pauta', p => p.hidden), true, 'a aba Pauta não abre no painel');
     assert.equal(await pg.$('#panel-pauta #pauta-app'), null);
     await pg.waitForFunction(() => window.MutaPerfil && MutaPerfil.monitor(), null, { timeout: 10000 });
-    /* 0.83.17: no cabeçalho, Chegadas e Pauta no lugar do botão Monitoramento; a Pauta traz o seletor da sessão */
-    await pg.waitForSelector('#tu-gestao #tu-mon [data-tu-mon="chegadas"]', { state: 'visible', timeout: 15000 });
-    assert.equal(await pg.$eval('#tab-mon', e => getComputedStyle(e).display), 'none', 'o botão Monitoramento saiu do cabeçalho');
-    await pg.click('#tu-mon [data-tu-mon="chegadas"]');
+    /* 0.84: no cabeçalho, o botão Gabinete no lugar de Chegadas e Pauta; Gabinete · Chegadas · Pauta são subabas (hero-subnav) */
+    await pg.waitForSelector('#tu-gestao #tab-gab', { state: 'visible', timeout: 15000 });
+    assert.equal(await pg.$('#tu-gestao #tu-mon'), null, 'Chegadas e Pauta saíram do cabeçalho');
+    assert.equal(await pg.$eval('#tab-mon', e => getComputedStyle(e).display), 'none', 'o botão Monitoramento segue fora do cabeçalho');
+    await pg.click('#tab-gab');
+    await pg.waitForFunction(() => !document.getElementById('panel-gab').hidden && !!document.querySelector('#gbn-app .gbn-cal'), null, { timeout: 15000 });
+    assert.deepEqual(await pg.$$eval('#hero-area-header-tabs button', L => L.map(b => b.textContent.replace(/\s+\d+$/, ''))), ['Gabinete', 'Chegadas', 'Pauta']);
+    await pg.click('#hero-area-header-tabs button:nth-child(2)');
     await pg.waitForFunction(() => !document.getElementById('panel-mon').hidden && /Tarefas de chegada/.test(document.getElementById('mon-app').textContent), null, { timeout: 15000 });
-    assert.equal(await pg.$eval('#tu-mon [data-tu-mon="chegadas"]', e => e.getAttribute('aria-selected')), 'true');
+    assert.equal(await pg.$eval('#tab-gab', e => e.getAttribute('aria-selected')), 'true', 'o Gabinete segue marcado nas Chegadas');
+    assert.equal(await pg.$eval('#hero-area-header-tabs button:nth-child(2)', e => e.getAttribute('aria-selected')), 'true');
     assert.equal(await pg.$('#mon-vistas [data-mo-v]'), null, 'as abas Chegadas | Pautas saíram do painel');
-    await pg.click('#tu-mon [data-tu-mon="pautas"]');
-    await pg.waitForFunction(() => document.querySelector('#tu-mon .tu-pauta').getAttribute('aria-selected') === 'true', null, { timeout: 15000 });
+    await pg.click('#hero-area-header-tabs button:nth-child(3)');
+    await pg.waitForFunction(() => document.getElementById('panel-mon').dataset.mon === 'pautas' && document.querySelector('#hero-area-header-tabs button:nth-child(3)').getAttribute('aria-selected') === 'true', null, { timeout: 15000 });
     /* 0.83.13: em Pautas, a faixa Deliberações | Solicitações e a lista enxuta; a lista completa com as ações fica recolhida; os votos, na faixa do pé */
     await pg.waitForSelector('#mon-delib', { state: 'attached', timeout: 15000 });
     assert.ok(await pg.$('#mon-radar #ronda-app'), 'a ronda fica na faixa do pé');
@@ -369,9 +375,67 @@ test('Pauta abre o Controle de pauta do site; Solicitações e Sustentações no
     assert.equal(await pg.$('#tu-com-pop button[data-gx-lib], #tu-com-pop button[data-gx-dec]'), null, 'nada se responde no balão');
     await pg.click('#tu-com-pop .tc-tudo');
     await pg.waitForSelector('#tu-com-pop', { state: 'hidden', timeout: 5000 });
-    await pg.waitForSelector('#panel-del #hn-cheg-slot .mo-cheg [data-mo-ir="chegadas"]', { timeout: 15000 });
+    await pg.waitForSelector('#panel-del .hn2-rec', { timeout: 15000 });
     assert.equal(await pg.$('#del-app [data-gx="relatorio"]'), null, '0.83.9: o PDF saiu da Comunicação');
-    assert.match(await pg.$eval('#panel-del .mo-cheg>summary', e => e.textContent), /Recém-chegados ao gabinete/);
+    /* 0.84.1: Recém-chegados e Para deliberar saíram das Notificações (Gabinete › Chegadas e o alto do Gabinete) */
+    assert.equal(await pg.$('#del-app .mo-cheg, #del-app .hn-delib'), null);
+    assert.deepEqual(P.erros, []);
+  } finally { await P.fim(); }
+});
+
+/* 0.84 · aba Gabinete (o painel do Gabinete do /cmt) e Notificações no padrão do /cmt: recortes, dias e etiquetas */
+test('Gabinete com calendário, marcos e equipe; Notificações por recorte como no /cmt', { skip: pular, timeout: 90000 }, async () => {
+  const hj = new Date(Date.now() - 4 * 3600e3).toISOString().slice(0, 10);
+  const ses = new Date(Date.parse(hj + 'T12:00:00Z') + 4 * 864e5).toISOString().slice(0, 10), br = d => d.split('-').reverse().join('/');
+  /* o /api/painel?cmt=1 e o sino do app com dados de uma pauta à frente */
+  const extra = url => {
+    const u = new URL(url, 'http://x');
+    if (u.pathname === '/api/painel' && u.searchParams.get('cmt')) return { hoje: hj, agenda: [{ date: ses, hora: '10:00', publicada: true, processos: 179, marcos: { entregaMinutas: hj, liberacao: hj } }], producao: { [hj]: { voto: 3, mono: 1 } },
+      pauta: { date: ses, itens: [] }, prazos: [{ sessao: ses, marco: 'Entrega das minutas', data: hj, dias: 0 }], equipe: [], ausencias: [{ nome: 'Rodrigo', tipo: 'Férias', de: ses, ate: ses }],
+      produtividade: { de: hj, ate: hj, diasUteis: 1, pertoMeta: 80, linhas: [{ nome: 'Bruno', pontos: 2, meta: 1.5, pct: 133, entra: true, votos: 2 }] },
+      assinar: { assinatura: [] }, duvidas: [], pedidos: [], urgencias: [],
+      notificacoes: [{ id: 'as-1', tipo: 'assinatura', titulo: 'Decisão submetida à assinatura', numero: '5032739-08.2026.4.03.0000', em: hj, de: 'Wellington' }] };
+    if (u.pathname === '/api/pendencias') return { equipe: ['Bruno', 'Rodrigo'], tasks: [{ id: 't1', title: 'Dúvida · item 1', urgency: 'Alta', assignee: 'Bruno', creator: 'Rodrigo', stage: 'todo', numero: '5007018-67.2024.4.03.6000', sessao: ses, description: 'teste', _rev: 1 }] };
+    if (u.pathname === '/api/notificacoes') return { lidas: [], events: [{ id: 'pedido-1', action: 'pedido-sessao', time: hj + 'T12:00:00Z', title: 'Sustentação oral por videoconferência · sessão de ' + br(ses), message: '5006208-92.2024.4.03.6000 · item 9 · Fulana · OAB MS 1', numero: '5006208-92.2024.4.03.6000', sessao: ses },
+      { id: 'pp-1', action: 'pauta', time: hj + 'T11:00:00Z', title: 'Pauta publicada', message: '12 processos designados a você', sessao: ses }] };
+    return undefined;
+  };
+  const P = await abrir({ processo: CNJ, origem: {}, triagem: {}, producao: {}, pauta: {}, controles: {} }, { sigilo: '', liberado: true, porque: '' }, undefined, extra);
+  try {
+    const { pg } = P;
+    await pg.click('#tab-gab');
+    await pg.waitForSelector('#gbn-app .gbn-cal .gbn-d.hoje', { timeout: 15000 });
+    assert.ok(await pg.$('#gbn-app .gbn-d.hoje .gbn-mk'), 'marco de hoje no calendário');
+    assert.match(await pg.$eval('#gbn-app .gbn-tot', e => e.textContent), /3 minutas de voto no mês/);
+    assert.match(await pg.$eval('#gbn-app .gbn-mls li.pr', e => e.textContent), /Entrega das minutas/);
+    /* marcos da semana: a data em destaque é a do marco, e a sessão vai ao lado */
+    assert.equal(await pg.$eval('#gbn-app .gbn-sem .gbn-it>b', e => e.textContent), br(hj));
+    assert.match(await pg.$eval('#gbn-app .gbn-sem .gbn-it>span', e => e.textContent), new RegExp('sessão de ' + br(ses).slice(0, 5)));
+    assert.match(await pg.$eval('#gbn-app .gbn-eq', e => e.textContent), /Bruno[\s\S]*133%[\s\S]*Rodrigo/);
+    /* 0.84.1: o Para deliberar mora no alto do Gabinete, não mais nas Notificações */
+    assert.ok(await pg.$('#gbn-app .gbn-delib .hn-delib [data-not-group="d-term"]'), 'Para deliberar no Gabinete');
+    /* Notificações completas: os sete recortes do /cmt, com contagem; Sustentações agrupadas por sessão */
+    await pg.evaluate(() => MutaAbas.comunicacao());
+    await pg.waitForSelector('#del-app .hn2.g-as', { timeout: 15000 });
+    assert.deepEqual(await pg.$$eval('#del-app .hn2-rec button', L => L.map(b => b.childNodes[0].textContent)), ['Tudo', 'Equipe', 'Sessões', 'Sustentações', 'Dúvidas e pedidos', 'Assinatura', 'Urgências']);
+    assert.equal(await pg.$eval('#del-app [data-gx-rec="tudo"] i', e => e.textContent), '3');
+    assert.match(await pg.$eval('#del-app .hn2.g-as', e => e.textContent), /para assinatura[\s\S]*Abrir ficha/);
+    assert.equal(await pg.$eval('#del-app .hn2-dia', e => e.textContent), 'Hoje');
+    await pg.click('#del-app [data-gx-rec="so"]');
+    await pg.waitForSelector('#del-app .hn2-so li', { timeout: 5000 });
+    assert.match(await pg.$eval('#del-app .hn2.so', e => e.textContent), /Sessão de[\s\S]*1 pedido[\s\S]*1 por vídeo/);
+    assert.equal(await pg.$('#del-app .hn-delib, #del-app .mo-cheg'), null, 'sem Para deliberar nem Recém-chegados nas Notificações');
+    /* 0.84.1: Diligências como o quadro do Ex Officio; clicar no cartão abre "Editar diligência" com os campos do Ex Officio */
+    await pg.evaluate(() => MutaAbas.ir('dil'));
+    await pg.waitForSelector('#dil-app .dq-tk.Alta[data-dq="t1"]', { timeout: 15000 });
+    assert.match(await pg.$eval('#dil-app .dq-s', e => e.textContent), /em aberto[\s\S]*suas[\s\S]*prioritárias[\s\S]*sem responsável/i);
+    await pg.click('#dil-app [data-dq="t1"] > b');
+    await pg.waitForSelector('#dq-dlg[open] h2', { timeout: 5000 });
+    assert.equal(await pg.$eval('#dq-dlg h2', e => e.textContent), 'Editar diligência');
+    assert.deepEqual(await pg.$$eval('#dq-dlg label', L => L.map(l => l.childNodes[0].textContent.trim())), ['Título', 'Descrição', 'Responsável', 'Prioridade', 'Prazo', 'Etapa', 'Processo', 'Sessão']);
+    assert.equal(await pg.$eval('#dq-dlg [name=sessao]', e => e.value), ses);
+    await pg.click('#dq-dlg [data-dq-b="cancelar"]');
+    await pg.waitForSelector('#dq-dlg:not([open])', { state: 'attached', timeout: 5000 });
     assert.deepEqual(P.erros, []);
   } finally { await P.fim(); }
 });

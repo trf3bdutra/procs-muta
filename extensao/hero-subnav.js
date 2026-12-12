@@ -9,6 +9,9 @@
     ['panel-pauta','.gx-modos','Pauta'],
     /* 0.83.5: a Produção (antes Corretor) mostra Revisão | Gerador; a comparação abre pelo botão "Comparar textos" (sem aba própria) */
     ['panel-min','#cor-modos','Produção',function(){var b=document.getElementById('cor-modos');return !!b&&!b.hidden;}],
+    /* 0.84: Gabinete · Chegadas · Pauta (painel-gabinete.js); as Chegadas e a Pauta são o #panel-mon */
+    ['panel-gab','#gb-modos','Gabinete'],
+    ['panel-mon','#gb-modos-m','Gabinete'],
     ['panel-dil','.gx-modos','Diligências'],
     ['panel-del','.gx-modos','Notificações']
   ],source=null,signature='',queued=false;

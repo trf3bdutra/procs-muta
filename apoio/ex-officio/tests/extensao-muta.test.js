@@ -653,7 +653,7 @@ test('extensão 0.48: abas Diligências e Deliberações (Desembargador e gestor
   ['tab-dil', 'tab-del', 'tab-ctl'].forEach(id => assert.match(h, new RegExp('id="' + id + '"[^>]*hidden')));
   assert.match(h, /<div id="dil-app"/); assert.match(h, /<div id="del-app"/); assert.match(h, /<div id="ctl-app"/); assert.match(h, /<script src="gestao\.js"><\/script>/);
   /* 0.58: aba Pauta no fim; Controle segue como aba escondida, aberta pelo ícone da faixa do topo */
-  assert.match(p, /var NOMES=\['pront','min','ementario','par','ajuda','dil','del','ctl','pauta','modelos','urg','mon'\]/); /* a aba Processo virou face do prontuário */
+  assert.match(p, /var NOMES=\['pront','min','ementario','par','ajuda','dil','del','ctl','pauta','modelos','urg','mon','gab'\]/); /* a aba Processo virou face do prontuário; 0.84: Gabinete */
   assert.match(x, /ses\.api\('\/api\/pendencias'\)/); assert.match(x, /method: 'PUT', body: JSON\.stringify\(\{ id: id, _rev: t\._rev, stage: st \}\)/);
   assert.match(x, /ses\.api\('\/api\/painel\?cmt=1'\)/); assert.match(x, /acao: 'situacao'/); assert.match(x, /acao: 'responder'/); assert.match(x, /n\.tipo === 'sustentacao'/);
   assert.match(x, /ctl: q\.on && q\.gestor, pauta: q\.on/); assert.match(x, /function pode\(q\) \{ return q\.on && \(q\.gestor \|\| q\.des\); \}/);
@@ -730,9 +730,10 @@ test('tipo de ato sugerido dentro da opção, sem seleção automática',()=>{
 
 test('HERO: faixas compactas, notificações em aba única e Pauta integrada', () => {
   const x=read('extensao/gestao.js'), a=read('extensao/alertas.js'), p=read('extensao/pauta.js'), h=read('extensao/painel.html'), css=read('extensao/hero-design.css'), api=read('apoio/ex-officio/api/_cmt.js');
-  assert.match(x,/hero-gestao-strip/);/* 0.83.4: Diligências no padrão do quadro do Ex Officio */assert.match(x,/class="hd-s"/);assert.match(x,/data-gx-so/);assert.match(x,/atualizaBtn\('ler-dil', D\.lendo\)/);
+  assert.match(x,/hero-gestao-strip/);/* 0.83.4: Diligências no padrão do quadro do Ex Officio */assert.match(x,/class="hd-s"/);assert.match(x,/data-gx-so/);/* 0.84.1: o quadro e o cartão no desenho do #p-pen; clicar no cartão abre "Editar diligência" */assert.match(x,/<h2>Diligências<\/h2>/);assert.match(x,/class="dq-tk /);assert.match(x,/function dlgDil\(t\)/);assert.match(x,/'Editar diligência'/);
   assert.match(x,/painelGestao\('Notificações'[^\n]*atualizaBtn\('ler-del'/);/* 0.83.17: volta a se chamar Notificações */
-  assert.match(x,/ic\('cronologia','Ordem de chegada'/);assert.match(x,/ic\('categorias','Por tipo'/);
+  /* 0.84: recortes como no /cmt (Tudo · Equipe · Sessões · Sustentações · Dúvidas e pedidos · Assinatura · Urgências) no lugar de "ordem de chegada | por tipo" */
+  assert.match(x,/var NREC=\[\['tudo','Tudo'\],\['eq','Equipe'\],\['se','Sessões'\],\['so','Sustentações'\],\['du','Dúvidas e pedidos'\],\['as','Assinatura'\],\['ur','Urgências'\]\]/);assert.match(x,/data-gx-rec="/);
   assert.match(a,/data-ap-not/);assert.match(a,/window\.MutaAbas\.ir\('del'\)/);assert.match(h,/<b>Notificações <i class="conf-badge" id="del-badge"/);
   /* 0.83: a leitura vai pela API das notificações do app (o mesmo registro de _cmt.js) */
   assert.match(x,/\/api\/notificacoes\?lida=1/);assert.match(api,/b\.acao==='notificacao-lida'/);assert.match(api,/module\.exports\.gravarLeitura = gravarLeitura/);

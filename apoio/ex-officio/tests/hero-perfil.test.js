@@ -47,7 +47,8 @@ test('Monitoramento: gestor e designados; urgência afastada encerra o aviso', (
   assert.equal(perfilCom(on({ perfil: 'equipe', monitoramento: true })).P.monitor(), true, 'designado');
   assert.equal(perfilCom(on({ perfil: 'equipe' })).P.monitor(), false);
   assert.match(ler('extensao/prontuario.js'), /if\(NOMES\[i\]==='mon'&&!\(window\.MutaPerfil&&MutaPerfil\.monitor\(\)\)\)return;/);
-  assert.match(ler('extensao/painel.html'), /<section id="panel-mon"[^>]*><div class="wrap"><div id="mon-app" class="gx-app"><\/div><div id="ronda-app"><\/div>/);
+  assert.match(ler('extensao/painel.html'), /<section id="panel-mon"[^>]*><div class="wrap"><nav class="gb-modos" id="gb-modos-m"[^>]*><\/nav><div id="mon-app" class="gx-app"><\/div><div id="ronda-app"><\/div>/); /* 0.84: subabas do Gabinete no alto */
+  assert.match(ler('extensao/prontuario.js'), /NOMES\[i\]==='gab'&&window\.MutaPerfil&&MutaPerfil\.monitor\(\)/, '0.84: quem vê o Monitoramento entra no Gabinete');
   assert.match(ler('apoio/ex-officio/api/login.js'), /monitoramento: L\.gestor\(u\) \|\| !!a\.monitoramento/);
   assert.match(ler('apoio/ex-officio/api/acesso.js'), /req\.query\.monitoramento !== undefined/);
   assert.match(ler('apoio/ex-officio/api/pendencias.js'), /const APRECIADA = \/\^\(Apreciada\|Afastada\) · \//);

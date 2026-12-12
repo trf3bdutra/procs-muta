@@ -7725,7 +7725,8 @@ function cmtPinta(){
   var semr=ur.filter(function(x){return !x.servidor;}).length;
   var cu=$('#cmt-urg-c');if(cu)cu.innerHTML='<span><b>'+venc+'</b>vencidas</span><span><b>'+hj0+'</b>hoje</span><span><b>'+h48+'</b>em 48 h</span><span><b>'+semr+'</b>sem resp.</span>';
   cmtUrg();
-  cmtLista('#cmt-l-pz',pz,function(x){return '<div class="cmt-it'+(x.dias<0?' passado':x.dias<=2?' atencao':'')+'"><b>'+esc(br(x.sessao))+'</b><span>'+esc(x.marco)+'</span><time>'+(x.dias<0?(x.dias===-1?'ontem':'há '+(-x.dias)+' dias'):x.dias===0?'hoje':x.dias===1?'amanhã':'em '+x.dias+' dias')+'</time></div>';});
+  /* marcos da semana: em destaque a data do marco (antes aparecia a da sessão); a sessão vai ao lado */
+  cmtLista('#cmt-l-pz',pz,function(x){return '<div class="cmt-it'+(x.dias<0?' passado':x.dias<=2?' atencao':'')+'"><b>'+esc(br(x.data||x.sessao))+'</b><span>'+esc(x.marco)+(x.sessao?' · sessão de '+esc(br(x.sessao).slice(0,5)):'')+'</span><time>'+(x.dias<0?(x.dias===-1?'ontem':'há '+(-x.dias)+' dias'):x.dias===0?'hoje':x.dias===1?'amanhã':'em '+x.dias+' dias')+'</time></div>';});
   var se=j.sessoes||[],sel=(j.pauta||{}).date;
   var elSes=$('#cmt-l-ses');
   if(elSes)elSes.innerHTML=se.length?se.map(function(s){

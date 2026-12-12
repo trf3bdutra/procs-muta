@@ -49,9 +49,12 @@
     /* no cabeçalho o rótulo é por extenso; no rodapé volta o curto */
     /* quem vê o Monitoramento chega ao Controle de pauta por ele (seletor da pauta e ↗ na aba Pautas): sem o botão Pauta */
     var pa=$('tab-pauta'),lb=pa&&pa.querySelector('.nav-text b');if(pa)pa.hidden=!q.on||mon;if(lb)lb.textContent='Controle de pauta';
-    if(mon){var tm=$('tab-mon');if(tm&&tm.parentNode!==slot)slot.insertBefore(tm,slot.firstChild);
-      /* 0.83.17: no lugar do botão Monitoramento, Chegadas e Pauta (com o seletor da sessão), de monitor.js › cabecalho */
-      var cb=window.MutaMonitor&&MutaMonitor.cabecalho&&MutaMonitor.cabecalho();if(cb&&tm){if(cb.parentNode!==slot||cb.nextSibling!==tm)slot.insertBefore(cb,tm);tm.classList.add('tu-oculto');}}
+    if(mon){var tm=$('tab-mon');if(tm&&tm.parentNode!==slot)slot.insertBefore(tm,slot.firstChild);if(tm)tm.classList.add('tu-oculto');
+      /* 0.84 (pedido do gestor): Chegadas e Pauta saem do cabeçalho e viram subabas do Gabinete (painel-gabinete.js); o seletor da
+         sessão fica no alto da Pauta (monitor.js). Os botões de monitor.js › cabecalho seguem montados, mas fora da faixa. */
+      var cb=window.MutaMonitor&&MutaMonitor.cabecalho&&MutaMonitor.cabecalho();if(cb&&cb.parentNode)cb.parentNode.removeChild(cb);}
+    /* 0.84: o Gabinete (Desembargador, gestor e quem vê o Monitoramento) é o primeiro botão da faixa do cabeçalho */
+    var gb=$('tab-gab');if(gb){if(gb.parentNode!==slot||slot.firstChild!==gb)slot.insertBefore(gb,slot.firstChild);gb.title='Gabinete';gb.setAttribute('aria-label','Gabinete');gb.hidden=!(q.on&&(pode(q)||mon));}
     var dil=$('tab-dil');if(dil){dil.title='Diligências';dil.setAttribute('aria-label','Diligências');}
     var com=$('tab-del'),ut=document.querySelector('#tu-main .hero-header-utilities');
     if(com){com.title='Notificações';com.setAttribute('aria-label','Notificações');com.classList.add('tu-com');if(ut&&q.on){if(com.parentNode!==ut)ut.insertBefore(com,ut.firstChild&&ut.firstChild.classList&&ut.firstChild.classList.contains('hero-cmt-shortcut')?ut.firstChild.nextSibling:ut.firstChild);}else if(com.parentNode!==slot)slot.appendChild(com);}
@@ -71,6 +74,7 @@
       if (!p[1] && p[0].getAttribute('aria-selected') === 'true' && window.MutaAbas) window.MutaAbas.ir('pront');
     });
     gestaoNaFaixa(q);
+    var gb = $('tab-gab'), pg = $('panel-gab'); if (gb && gb.hidden && pg && !pg.hidden && window.MutaAbas) window.MutaAbas.ir('pront'); /* 0.84: sem acesso ao Gabinete, volta ao prontuário */
     if (q.on) { if (!D.lista && !D.lendo) lerDil(); if (!X.app && !X.lendoApp) lerDel(); }
   }
 
@@ -105,28 +109,78 @@
       String(a.dueDate || '9999').localeCompare(String(b.dueDate || '9999')) || String(b.atualizadoEm || b.criadoEm || '').localeCompare(String(a.atualizadoEm || a.criadoEm || ''));
   }
   function abertasComigo() { var u = quem().usuario; return (D.lista || []).filter(function (t) { return t.stage !== 'done' && filtro(t, 'comigo', u); }); }
-  /* 0.83.4 · cartão no padrão do quadro do Ex Officio (.tk): título, origem, prioridade · responsável, prazo, processo e "mover para";
-     responder, editar e excluir ficam numa linha discreta abaixo */
-  var ORIG_DIL = { intercor: 'Intercorrência da pauta', retido: 'Processo retido', urgencia: 'Urgência da monocrática' };
+  /* 0.84.1 (pedido do gestor) · cartão igual ao do quadro do Ex Officio (#p-pen .tk): filete da prioridade à esquerda, título,
+     origem em letra de máquina, prioridade · responsável, prazo, processo e "mover para"; clicar no cartão abre o diálogo
+     "Editar diligência" (dlgDil), como no Ex Officio. "responder" fica só na diligência dirigida a você. */
+  var ORIG_DIL = { intercor: 'Intercorrência da pauta', retido: 'Processo retido', urgencia: 'Urgência da monocrática', conformidade: 'Revisão de conformidade' };
   function itemDil(t) {
-    if (D.ed[t.id]) return '<article class="gx-it" data-id="' + esc(t.id) + '">' + formDil(t) + '</article>';
-    var u = quem().usuario, minha = norm(t.assignee) === norm(u), criei = norm(t.creator) === norm(u);
+    var u = quem().usuario, minha = norm(t.assignee) === norm(u);
     var venc = t.stage !== 'done' && t.dueDate && t.dueDate < hoje();
-    var desc = String(t.description || ''), longa = desc.length > 140, ab = D.abertos[t.id];
-    return '<article class="hd-tk u-' + esc(norm(t.urgency || 'Média')) + (t.stage === 'done' ? ' feita' : '') + '" data-id="' + esc(t.id) + '" data-stage="' + esc(t.stage || 'todo') + '">' +
+    return '<article class="dq-tk ' + esc(t.urgency || 'Média') + (t.stage === 'done' ? ' done' : '') + (minha ? ' eu' : '') + '" data-dq="' + esc(t.id) + '" tabindex="0" title="Abrir a diligência">' +
       '<b>' + esc(t.title || 'Diligência') + '</b>' +
-      (t.origem && ORIG_DIL[t.origem] ? '<small class="hd-or">' + ORIG_DIL[t.origem] + '</small>' : '') +
-      '<small>' + esc([t.urgency || 'Média', t.assignee || 'sem responsável'].join(' · ')) + (t.creator && !criei ? ' <span class="muted">· de ' + esc(t.creator) + '</span>' : '') + '</small>' +
-      (t.dueDate ? '<small class="' + (venc ? 'hd-venc' : '') + '">prazo ' + esc(data(t.dueDate)) + (venc ? ' · vencida' : '') + '</small>' : '') +
-      (t.numero ? '<small>' + copiaBtn(t.numero) + (window.MutaPjeAbrir ? MutaPjeAbrir.botao(t.numero) : '') + (t.sessao ? ' · sessão ' + esc(data(t.sessao)) : '') + '</small>' : '') +
-      (desc ? '<p class="hd-d">' + esc(longa && !ab ? desc.slice(0, 140) + '…' : desc) + (longa ? ' <button type="button" class="lnk" data-gx-mais="' + esc(t.id) + '">' + (ab ? 'menos' : 'ler tudo') + '</button>' : '') + '</p>' : '') +
-      (t.resposta ? '<p class="hd-r">Resposta' + (t.respondidoPor ? ' de ' + esc(t.respondidoPor) : '') + ': ' + esc(t.resposta) + '</p>' : '') +
-      '<label class="hd-mv"><span class="sr">Mover para</span><select data-gx-etapa="' + esc(t.id) + '" aria-label="Mover para">' + ETAPAS.map(function (e) { return '<option value="' + e[0] + '"' + (e[0] === (t.stage || 'todo') ? ' selected' : '') + '>' + e[1] + '</option>'; }).join('') + '</select></label>' +
-      '<div class="hd-ac">' + (minha && t.stage !== 'done' ? '<button type="button" class="lnk" data-gx-dr="' + esc(t.id) + '">responder</button>' : '') + '<button type="button" class="lnk" data-gx-ed="' + esc(t.id) + '">editar</button>' + (criei ? '<button type="button" class="lnk gx-del" data-gx-exc="' + esc(t.id) + '">excluir</button>' : '') +
-      '<small class="muted">' + esc(diaMes(t.atualizadoEm || t.criadoEm)) + (t.atualizadoPor ? ' · ' + esc(t.atualizadoPor) : '') + '</small></div>' +
-      (D.exc[t.id] ? '<div class="gx-ac gx-cf"><span>Excluir a diligência "' + esc(t.title || '') + '"? Ela sai do quadro da equipe.</span><span><button type="button" class="lnk" data-gx-exc="' + esc(t.id) + '">cancelar</button><button type="button" class="btn solid sm" data-gx-excok="' + esc(t.id) + '">Excluir</button></span></div>' : '') +
-      (D.resp[t.id] ? '<form class="gx-f" data-gx-form="dresp" data-id="' + esc(t.id) + '"><textarea name="texto" rows="3" maxlength="2000" placeholder="Resposta a ' + esc(t.creator || 'quem criou') + ' (conclui a diligência)" required></textarea><label class="gx-conc"><input type="checkbox" name="manter"> manter aberta</label><span class="gx-fb"><button type="button" class="lnk" data-gx-dr="' + esc(t.id) + '">cancelar</button><button type="submit" class="btn solid sm">Responder</button></span></form>' : '') +
+      (t.origem && ORIG_DIL[t.origem] ? '<small class="dq-or">' + ORIG_DIL[t.origem] + '</small>' : '') +
+      '<small>' + esc([t.urgency || 'Média', t.assignee || 'sem responsável'].join(' · ')) + '</small>' +
+      (t.dueDate ? '<small class="' + (venc ? 'dq-dl' : '') + '">prazo ' + esc(data(t.dueDate)) + (venc ? ' · vencida' : '') + '</small>' : '') +
+      (t.numero ? '<small class="dq-n">' + esc(t.numero) + (window.MutaPjeAbrir ? MutaPjeAbrir.botao(t.numero) : '') + '</small>' : '') +
+      '<label class="dq-mv"><span class="sr">Mover para</span><select data-gx-etapa="' + esc(t.id) + '" aria-label="Mover para">' + ETAPAS.map(function (e) { return '<option value="' + e[0] + '"' + (e[0] === (t.stage || 'todo') ? ' selected' : '') + '>' + e[1] + '</option>'; }).join('') + '</select></label>' +
+      (minha && t.stage !== 'done' ? '<p class="dq-ac"><button type="button" class="lnk" data-gx-dr="' + esc(t.id) + '">responder</button></p>' : '') +
+      (D.resp[t.id] ? '<form class="gx-f dq-resp" data-gx-form="dresp" data-id="' + esc(t.id) + '"><textarea name="texto" rows="3" maxlength="2000" placeholder="Resposta a ' + esc(t.creator || 'quem criou') + ' (conclui a diligência)" required></textarea><label class="gx-conc"><input type="checkbox" name="manter"> manter aberta</label><span class="gx-fb"><button type="button" class="lnk" data-gx-dr="' + esc(t.id) + '">cancelar</button><button type="submit" class="btn solid sm">Responder</button></span></form>' : '') +
       '</article>';
+  }
+  /* diálogo Nova / Editar diligência, como o #dlg-pen do Ex Officio: Título, Descrição, Responsável, Prioridade, Prazo, Etapa, Processo e Sessão */
+  var DLG = null;
+  function lerSessoes() {
+    if (D.sessoes || D.lendoSes || !ses) return Promise.resolve();
+    D.lendoSes = true;
+    return ses.api('/api/sessoes').then(function (j) { D.sessoes = ((j && j.sessoes) || []).map(function (s) { return s.date; }).filter(Boolean).sort(); }, function () { D.sessoes = []; }).then(function () { D.lendoSes = false; });
+  }
+  function dlgDil(t) {
+    if (!DLG) {
+      DLG = document.createElement('dialog'); DLG.id = 'dq-dlg'; DLG.className = 'dq-dlg'; document.body.appendChild(DLG);
+      DLG.addEventListener('keydown', function (e) { e.stopPropagation(); });
+      DLG.addEventListener('click', function (e) {
+        if (e.target === DLG) { DLG.close(); return; }
+        var b = e.target.closest && e.target.closest('[data-dq-b]'); if (!b) return;
+        if (b.dataset.dqB === 'cancelar') DLG.close();
+        if (b.dataset.dqB === 'excluir') { var id = DLG.dataset.id; if (b.dataset.conf) { b.disabled = true; excluir(id, null, function (e2) { b.disabled = false; dlgErro(e2); }); } else { b.dataset.conf = '1'; b.textContent = 'Confirmar exclusão'; } }
+      });
+      DLG.addEventListener('submit', function (e) { e.preventDefault(); salvarDlg(); });
+    }
+    var nova = !t, u = quem().usuario;
+    t = t || { numero: window.MutaGabinete && window.MutaGabinete.cnj ? window.MutaGabinete.cnj() || '' : '', urgency: 'Média', stage: 'todo', assignee: (D.equipe.filter(function (n) { return norm(n) === norm(u); })[0] || '') };
+    var eq = D.equipe.slice(); if (eq.map(norm).indexOf('cm') < 0) eq.push('CM'); if (t.assignee && eq.map(norm).indexOf(norm(t.assignee)) < 0) eq.push(t.assignee);
+    var sesL = (D.sessoes || []).slice(); if (t.sessao && sesL.indexOf(t.sessao) < 0) sesL.push(t.sessao); sesL.sort();
+    var opt = function (v, r, sel) { return '<option value="' + esc(v) + '"' + (sel ? ' selected' : '') + '>' + esc(r) + '</option>'; };
+    var orig = t.origem === 'retido' ? 'Cartão do processo retido (adiado ou retirado de pauta). Concluir marca o retido como resolvido no prontuário.' : t.origem === 'intercor' ? 'Cartão da intercorrência da pauta. O que você escrever na descrição vai para o campo Intercorrência; concluir marca a intercorrência como resolvida, sem apagar o texto.' : t.origem === 'urgencia' ? 'Cartão da urgência da monocrática. Concluir pede a apreciação e grava na ficha do processo.' : '';
+    var podeExc = !nova && !t.origem && norm(t.creator) === norm(u);
+    DLG.dataset.id = nova ? '' : t.id;
+    DLG.innerHTML = '<form method="dialog"><h2>' + (nova ? 'Nova diligência' : 'Editar diligência') + '</h2>' + (orig ? '<p class="dq-orx">' + esc(orig) + '</p>' : '') +
+      '<label>Título<input name="title" required maxlength="200" value="' + esc(t.title || '') + '"></label>' +
+      '<label>Descrição<textarea name="description" rows="3" maxlength="2000">' + esc(t.description || '') + '</textarea></label>' +
+      '<div class="dq-r2"><label>Responsável<select name="assignee">' + opt('', 'Sem responsável', !t.assignee) + eq.map(function (n) { return opt(n, n, norm(n) === norm(t.assignee)); }).join('') + '</select></label>' +
+      '<label>Prioridade<select name="urgency">' + URG.map(function (n) { return opt(n, n, n === (t.urgency || 'Média')); }).join('') + '</select></label></div>' +
+      '<div class="dq-r2"><label>Prazo<input type="date" name="dueDate" value="' + esc(t.dueDate || '') + '"></label>' +
+      '<label>Etapa<select name="stage">' + ETAPAS.map(function (e) { return opt(e[0], e[1], e[0] === (t.stage || 'todo')); }).join('') + '</select></label></div>' +
+      '<div class="dq-r2"><label>Processo<input name="numero" placeholder="nº CNJ (opcional)" value="' + esc(t.numero || '') + '"></label>' +
+      '<label>Sessão<select name="sessao">' + opt('', 'Sem sessão', !t.sessao) + sesL.map(function (d) { return opt(d, data(d), d === t.sessao); }).join('') + '</select></label></div>' +
+      '<p class="dq-er" hidden></p>' +
+      '<div class="dq-r3' + (podeExc ? '' : ' sem-exc') + '">' + (podeExc ? '<button type="button" class="dq-b" data-dq-b="excluir">Excluir</button>' : '') + '<button type="button" class="dq-b" data-dq-b="cancelar">Cancelar</button><button type="submit" class="dq-b pri">Salvar</button></div></form>';
+    if (!DLG.open) DLG.showModal();
+    var ti = DLG.querySelector('[name=title]'); if (ti) ti.focus();
+    if (!D.sessoes) lerSessoes().then(function () { if (DLG.open && DLG.dataset.id === (nova ? '' : t.id)) { var s = DLG.querySelector('[name=sessao]'), v = s && s.value; if (s) { var L2 = (D.sessoes || []).slice(); if (v && L2.indexOf(v) < 0) L2.push(v); s.innerHTML = opt('', 'Sem sessão', !v) + L2.sort().map(function (d) { return opt(d, data(d), d === v); }).join(''); } } });
+  }
+  function dlgErro(e) { var p = DLG && DLG.querySelector('.dq-er'); if (p) { p.textContent = (e && e.message) || String(e || 'erro'); p.hidden = false; } }
+  function salvarDlg() {
+    var f = DLG.querySelector('form'), E = f.elements, b = {}, id = DLG.dataset.id;
+    ['title', 'description', 'assignee', 'urgency', 'dueDate', 'numero', 'sessao', 'stage'].forEach(function (k) { b[k] = String((E[k] || {}).value || '').trim(); });
+    if (!b.title) return;
+    var t0 = id ? (D.lista || []).filter(function (x) { return x.id === id; })[0] : null;
+    if (id && !t0) return dlgErro('A diligência não está mais no quadro.');
+    if (t0) { b.id = id; b._rev = t0._rev; }
+    var bt = f.querySelector('[type=submit]'); if (bt) bt.disabled = true;
+    ses.api('/api/pendencias', { method: id ? 'PUT' : 'POST', body: JSON.stringify(b) }).then(function () {
+      DLG.close(); D.msg = (id ? 'Diligência salva: ' : 'Diligência criada: ') + b.title; return lerDil();
+    }).catch(function (e) { if (bt) bt.disabled = false; dlgErro(e); if (e.status === 409) lerDil(); });
   }
   /* formulário da diligência: nova (t vazio) ou edição de uma existente */
   function formDil(t) {
@@ -148,9 +202,10 @@
     var tabs=[['todas','Todas',grupos.reduce(function(n,g){return n+g[2].length;},0)]].concat(grupos.map(function(g){return [g[0],g[1],g[2].length];}));
     return '<div class="hero-kanban hero-board-refined" data-board="'+esc(acao)+'" data-mode="'+esc(modo)+'"><nav class="hero-kanban-nav" aria-label="Filtrar por etapa">'+tabs.map(function(g){return '<button type="button" data-gx-board="'+acao+':'+g[0]+'" data-tone="'+g[0]+'" aria-pressed="'+(modo===g[0])+'">'+esc(g[1])+' <b>'+g[2]+'</b></button>';}).join('')+'</nav><div class="hero-kanban-board">'+grupos.filter(function(g){return modo==='todas'||g[0]===modo;}).map(function(g){return '<section class="hero-kanban-col" data-tone="'+g[0]+'" data-empty="'+(!g[2].length)+'"><header><b>'+esc(g[1])+'</b><span>'+g[2].length+'</span></header><div class="hero-kanban-cards">'+(g[2].length?g[2].map(render).join(''):'<p class="muted gx-v hero-board-empty">Sem registros</p>')+'</div></section>';}).join('')+'</div></div>';
   }
-  /* 0.83.4 · como o quadro do Ex Officio (#p-pen): números no alto (em aberto · suas · prioritárias · sem responsável), "+ Nova diligência",
-     busca, responsável, prioridade e "Só as minhas" (atribuídas a mim ou criadas por mim) sempre à vista, e as colunas A fazer · Em andamento ·
-     Em revisão · Concluída, empilhadas (a Concluída começa recolhida). */
+  /* 0.84.1 (pedido do gestor) · o quadro com o desenho do #p-pen do Ex Officio: papel pontilhado com filete verde no alto,
+     "Diligências" e os números em letra de máquina (em aberto · suas · prioritárias · sem responsável), "+ Nova diligência",
+     a faixa de filtros numa linha (buscar · responsáveis · prioridades · só as minhas) e as colunas A fazer · Em andamento ·
+     Em revisão · Concluída (empilhadas no painel estreito; a Concluída começa recolhida). */
   function pintarDil() {
     var c = $('dil-app'); if (!c) return;
     var q = quem();
@@ -160,23 +215,24 @@
     var abertas = L.filter(function (t) { return t.stage !== 'done'; }), minhas = abertas.filter(function (t) { return norm(t.assignee) === eu; });
     var V = L.filter(function (t) { return (!D.so || norm(t.assignee) === eu || norm(t.creator) === eu) && (!D.responsavel || norm(t.assignee) === norm(D.responsavel)) && (!D.prioridade || t.urgency === D.prioridade) && (!D.busca || norm([t.title, t.description, t.numero, t.assignee, t.creator].join(' ')).includes(norm(D.busca))); }).sort(ordem);
     var eq = Array.from(new Set(D.equipe.concat(L.map(function (t) { return t.assignee; }).filter(Boolean)))).sort();
-    var acesso = '<a class="gx-nav-action" target="_blank" rel="noopener" title="Abrir o mesmo quadro no Ex Officio" aria-label="Abrir o mesmo quadro no Ex Officio" href="' + esc(site()) + (q.des && !q.gestor ? '/cmt/' : '/#pendencias') + '"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 5h6v6M19 5l-9 9M19 13v6H5V5h6"/></svg></a>';
-    var resumo = '<div class="hd-s"><span><b>' + abertas.length + '</b> em aberto</span><span><b>' + minhas.length + '</b> suas</span><span><b>' + abertas.filter(function (t) { return /^(Alta|Urgente)$/.test(t.urgency); }).length + '</b> prioritárias</span><span><b>' + abertas.filter(function (t) { return !t.assignee; }).length + '</b> sem responsável</span></div>';
-    var ferr = '<div class="hd-tools"><button type="button" class="btn solid sm" data-gx="nova"' + (D.nova ? ' hidden' : '') + '>+ Nova diligência</button>' + atualizaBtn('ler-dil', D.lendo) + acesso + '</div>';
-    var filtros = '<div class="hd-f"><input type="search" data-gx-filter="busca" placeholder="Buscar…" aria-label="Buscar diligência" value="' + esc(D.busca) + '">' +
+    var acesso = '<a class="dq-ic" target="_blank" rel="noopener" title="Abrir o mesmo quadro no Ex Officio" aria-label="Abrir o mesmo quadro no Ex Officio" href="' + esc(site()) + (q.des && !q.gestor ? '/cmt/' : '/#pendencias') + '"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 5h6v6M19 5l-9 9M19 13v6H5V5h6"/></svg></a>';
+    var atu = '<button type="button" class="dq-ic" data-gx="ler-dil" title="Atualizar" aria-label="Atualizar"' + (D.lendo ? ' disabled aria-busy="true"' : '') + '><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 7v5h-5M4 17v-5h5"/><path d="M5.5 9a7 7 0 0 1 11.7-3L20 9M4 15l2.8 3A7 7 0 0 0 18.5 15"/></svg></button>';
+    var num = function (r, n) { return '<span><b>' + n + '</b>' + r + '</span>'; };
+    var cab = '<header class="dq-h"><h2>Diligências</h2><span class="dq-sp"></span><button type="button" class="dq-b pri" data-gx="nova">+ Nova diligência</button>' + atu + acesso + '</header>' +
+      '<div class="dq-s">' + num('em aberto', abertas.length) + num('suas', minhas.length) + num('prioritárias', abertas.filter(function (t) { return /^(Alta|Urgente)$/.test(t.urgency); }).length) + num('sem responsável', abertas.filter(function (t) { return !t.assignee; }).length) + '</div>';
+    var filtros = '<div class="dq-f"><input type="search" data-gx-filter="busca" placeholder="Buscar…" aria-label="Buscar diligência" value="' + esc(D.busca) + '">' +
       '<select data-gx-filter="responsavel" aria-label="Responsável"><option value="">Todos os responsáveis</option>' + eq.map(function (n) { return '<option value="' + esc(n) + '"' + (n === D.responsavel ? ' selected' : '') + '>' + esc(n) + '</option>'; }).join('') + '</select>' +
       '<select data-gx-filter="prioridade" aria-label="Prioridade"><option value="">Todas as prioridades</option>' + URG.map(function (n) { return '<option value="' + esc(n) + '"' + (n === D.prioridade ? ' selected' : '') + '>' + esc(n) + '</option>'; }).join('') + '</select>' +
-      '<label class="hd-so"><input type="checkbox" data-gx-so' + (D.so ? ' checked' : '') + '> Só as minhas</label></div>';
+      '<label class="dq-ck"><input type="checkbox" data-gx-so' + (D.so ? ' checked' : '') + '> Só as minhas</label></div>';
     D.min = D.min || { done: true };
     var colunas = ETAPAS.map(function (e) {
       var G = V.filter(function (t) { return (STAGE_OK[t.stage] ? t.stage : 'todo') === e[0]; }), min = !!D.min[e[0]];
-      return '<section class="hd-lane" data-st="' + e[0] + '"><h3><button type="button" data-gx-lane="' + e[0] + '" aria-expanded="' + !min + '"><span>' + esc(e[1]) + '</span><span>' + G.length + '</span></button></h3>' +
-        (min ? '' : G.length ? G.map(itemDil).join('') : '<p class="hd-vz">Sem registros</p>') + '</section>';
+      return '<section class="dq-lane" data-st="' + e[0] + '"><h3><button type="button" data-gx-lane="' + e[0] + '" aria-expanded="' + !min + '"><span>' + esc(e[1]) + '</span><span>' + G.length + '</span></button></h3>' +
+        (min ? '' : G.length ? G.map(itemDil).join('') : '<p class="dq-vz">Sem registros</p>') + '</section>';
     }).join('');
-    c.innerHTML = '<section class="hd-top" aria-label="Diligências">' + resumo + ferr + '</section>' + filtros +
-      (D.nova ? formDil() : '') +
-      (D.msg ? '<p class="gx-msg' + (/^Não|erro/i.test(D.msg) ? ' err' : '') + '">' + esc(D.msg) + '</p>' : '') +
-      (D.erro ? '<p class="gx-v err">' + esc(D.erro) + '</p>' : !D.lista ? '<p class="muted gx-v">Lendo o quadro…</p>' : '<div class="hd-board">' + colunas + '</div>');
+    c.innerHTML = '<section class="dq" aria-label="Diligências">' + cab + filtros +
+      (D.msg ? '<p class="gx-msg dq-msg' + (/^Não|erro/i.test(D.msg) ? ' err' : '') + '">' + esc(D.msg) + '</p>' : '') +
+      (D.erro ? '<p class="gx-v err dq-vz">' + esc(D.erro) + '</p>' : !D.lista ? '<p class="dq-vz">Lendo o quadro…</p>' : '<div class="dq-board">' + colunas + '</div>') + '</section>';
   }
   function etapa(id, st, sel) {
     var t = (D.lista || []).filter(function (x) { return x.id === id; })[0]; if (!t) return;
@@ -205,11 +261,11 @@
       delete D.ed[id]; D.msg = 'Diligência gravada: ' + (t.title || ''); badges(); pintarDil();
     }).catch(function (e) { if (bt) bt.disabled = false; D.msg = 'Não gravou: ' + (e.message || 'erro'); if (e.status === 409) { delete D.ed[id]; lerDil(); } else pintarDil(); });
   }
-  function excluir(id, bt) {
+  function excluir(id, bt, aoErro) {
     if (bt) bt.disabled = true;
     ses.api('/api/pendencias?id=' + encodeURIComponent(id), { method: 'DELETE' }).then(function () {
-      delete D.exc[id]; D.lista = (D.lista || []).filter(function (x) { return x.id !== id; }); D.msg = 'Diligência excluída.'; badges(); pintarDil();
-    }).catch(function (e) { if (bt) bt.disabled = false; D.msg = 'Não excluiu: ' + (e.message || 'erro'); pintarDil(); });
+      delete D.exc[id]; D.lista = (D.lista || []).filter(function (x) { return x.id !== id; }); D.msg = 'Diligência excluída.'; if (DLG && DLG.open) DLG.close(); badges(); pintarDil();
+    }).catch(function (e) { if (bt) bt.disabled = false; if (aoErro) return aoErro(e); D.msg = 'Não excluiu: ' + (e.message || 'erro'); pintarDil(); });
   }
   /* resposta a uma diligência dirigida a quem está conectado: grava a resposta e conclui (como a dúvida no painel /cmt) */
   function responderDil(f) {
@@ -392,31 +448,98 @@
   function lerRevisoes(){var q=quem(),u=q.usuario,seq=++REV.seq;if(!q.on){REV.u='';REV.lista=null;REV.erro='';pintarRevisoes($('del-app'));return Promise.resolve();}if(REV.u!==u){REV.u=u;REV.lista=null;REV.erro='';}return ses.api('/api/pendencias?revisao=1').then(function(r){if(seq!==REV.seq||quem().usuario!==u)return;REV.lista=r.tasks||[];REV.erro='';pintarRevisoes($('del-app'));},function(e){if(seq!==REV.seq||quem().usuario!==u)return;REV.erro=e.message||'Falha ao consultar revisões.';pintarRevisoes($('del-app'));});}
   function pintarChegadas(c){var slot=(c||document).querySelector('#hn-cheg-slot');if(slot)slot.innerHTML=window.MutaMonitor&&MutaMonitor.compactoHtml?MutaMonitor.compactoHtml():'';}
   document.addEventListener('hero:chegadas',function(){var c=$('del-app');if(c&&c.offsetParent)pintarChegadas(c);});
+  /* 0.84 (pedido do gestor) · Notificações no padrão do painel do Desembargador (/cmt › cmtNotif): recortes Tudo · Equipe ·
+     Sessões · Sustentações · Dúvidas e pedidos · Assinatura · Urgências, com o número de cada um; os avisos por dia (Hoje,
+     Ontem, data), cada um com o ícone do recorte num quadro, a etiqueta (dúvida, para assinatura, urgência…), o título, a linha
+     de quem · processo · data, o texto e a ação à direita (Abrir ficha, Decidir, Abrir). A lista é a do sino do app, com o
+     "lido" do servidor; ao Desembargador e ao gestor somam-se, como no /cmt, as dúvidas, os pedidos, as assinaturas e as
+     urgências do painel (/api/painel?cmt=1 › notificacoes), que não têm "lido": saem quando decididos (Para deliberar). */
+  var NREC=[['tudo','Tudo'],['eq','Equipe'],['se','Sessões'],['so','Sustentações'],['du','Dúvidas e pedidos'],['as','Assinatura'],['ur','Urgências']];
+  var NICO={eq:'<path d="M4 5h16v12H8l-4 3z"/>',se:'<rect x="3" y="4" width="18" height="17" rx="2"/><path d="M8 2v4M16 2v4M3 10h18"/>',so:'<rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0014 0M12 18v3"/>',
+    du:'<circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 015 .5c0 1.7-2.5 2-2.5 3.5M12 17h.01"/>',as:'<path d="M4 20h4l10-10-4-4L4 16z"/><path d="M13.5 6.5l4 4"/>',ur:'<path d="M12 3l9.5 17h-19z"/><path d="M12 10v4M12 17h.01"/>'};
+  var NRT={duvida:'dúvida',pedido:'possível retirada ou adiamento',assinatura:'para assinatura',urgencia:'urgência'};
+  function nSvg(g,n){return '<svg viewBox="0 0 24 24" width="'+(n||15)+'" height="'+(n||15)+'" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+(NICO[g]||NICO.eq)+'</svg>';}
+  function recorteNot(n){
+    if(n.tipo==='duvida'||n.tipo==='pedido')return 'du';if(n.tipo==='assinatura')return 'as';if(n.tipo==='urgencia')return 'ur';
+    var t=(n.titulo||'')+' '+(n.texto||'');
+    if(n.tipo==='sustentacao'||/sustenta|prefer/i.test(t))return 'so';
+    if(n.tipo==='chegada'&&/urg|liminar|tutela/i.test(t))return 'ur';
+    if(n.tipo==='comunicado')return 'eq';
+    if(n.tipo==='pauta'||/pauta|sess|minuta|libera|entrega|prazo|marco/i.test(t))return 'se';
+    return 'eq';
+  }
+  /* as do painel do relator que pedem decisão (como no /cmt); sem "lido" */
+  function pendentesCmt(){
+    if(!pode(quem())||!X.dados)return [];
+    return ((X.dados||{}).notificacoes||[]).filter(function(n){return /^(duvida|pedido|assinatura|urgencia)$/.test(n.tipo);})
+      .map(function(n){return {id:n.id,tipo:n.tipo,em:n.em||'',titulo:n.titulo||'',texto:n.texto||'',de:n.de||'',numero:n.numero||'',sessao:n.sessao||'',pend:true};});
+  }
+  function diaNot(d){d=String(d||'').slice(0,10);if(!d)return 'Sem data';var hj=hoje();if(d===hj)return 'Hoje';var on=new Date(Date.parse(hj+'T12:00:00Z')-864e5).toISOString().slice(0,10);return d===on?'Ontem':data(d);}
+  function horaNot(t){var d=new Date(t);if(isNaN(d)||!/T\d/.test(String(t||'')))return '';try{return d.toLocaleTimeString('pt-BR',{hour:'2-digit',minute:'2-digit'});}catch(e){return '';}}
+  function itemCmt(n,lidas){
+    var g=recorteNot(n),k=chaveLida(n),lida=!!n.pend||!!lidas[k],cnj=n.numero||'';
+    var acao=n.pend&&(n.tipo==='duvida'||n.tipo==='pedido')?'<button type="button" class="hn2-ac" data-gx-decidir="d-du">Decidir</button>'
+      :cnj&&(g==='as'||g==='ur')?'<button type="button" class="hn2-ac" data-gx-ficha="'+esc(cnj)+'" title="Abrir a ficha do processo no Ex Officio">Abrir ficha</button>'
+      :cnj?'<button type="button" class="hn2-ac" data-gx-open="'+esc(cnj)+'" title="Abrir o prontuário">Abrir</button>'
+      :n.sessao?'<a class="hn2-ac" target="_blank" rel="noopener" href="'+esc(site()+'/#controle:'+String(n.sessao).slice(0,10))+'">Abrir sessão</a>':'';
+    var hr=horaNot(n.em),meta=[n.de?esc(n.de):'',cnj?copiaBtn(cnj):'',esc(data(n.em))+(hr?' · '+esc(hr):'')].filter(Boolean).join(' · ');
+    return '<div class="hn2 g-'+g+(n.tipo==='comunicado'?' co':'')+(n.pend?' pend':lida?' lida':' novo')+(n.nivel&&n.nivel!=='info'?' hn2-'+esc(n.nivel):'')+'"><span class="hn2-i">'+nSvg(g)+'</span>'+
+      '<div class="hn2-b">'+(NRT[n.tipo]?'<span class="hn2-rt">'+NRT[n.tipo]+'</span>':'')+'<b>'+esc(n.titulo||'Aviso')+'</b><small>'+meta+(cnj&&window.MutaPjeAbrir?MutaPjeAbrir.botao(cnj):'')+'</small>'+
+      (n.texto?'<p>'+esc(n.texto)+'</p>':'')+(n.link?'<a class="hn-lk" href="'+esc(/^https?:/.test(n.link)?n.link:site()+n.link)+'" target="_blank" rel="noopener">'+esc(n.linkTxt||'Abrir link')+' ↗</a>':'')+'</div>'+
+      '<div class="hn2-a">'+acao+(lida?'':'<button type="button" class="lnk hn-ok" data-gx-read="'+esc(k)+'" title="Marcar lida" aria-label="Marcar lida">✓ lida</button>')+'</div></div>';
+  }
+  /* Sustentações: pedidos agrupados por sessão, em ordem de item (os a vincular por último), como cmtSoGrupos */
+  function soModal(t){return /prefer/i.test(t)?['pf','preferência']:/v[ií]deo|virtual/i.test(t)?['vc','vídeo']:['pr','presencial'];}
+  function soGrupos(L){
+    var G={},ord=[];
+    L.forEach(function(n){var m=/sess(?:ão|ao) de (\d{2}\/\d{2}\/\d{4})/i.exec(n.titulo||''),k=n.sessao?data(n.sessao):m?m[1]:'';if(!G[k]){G[k]=[];ord.push(k);}G[k].push(n);});
+    ord.sort(function(a,b){var f=function(s){return s?s.split('/').reverse().join('-'):'9';};return f(a)<f(b)?-1:1;});
+    return ord.map(function(k){
+      var R=G[k].map(function(n){var it=/item (\d{1,4})/i.exec(n.texto||''),cnj=n.numero||((/\d{7}-\d{2}\.\d{4}\.\d\.\d{2}\.\d{4}/.exec(n.texto||'')||[])[0]||''),adv=String(n.texto||'').split(' · ').filter(function(p){return p&&p!==cnj&&!/^item \d/i.test(p);}).join(' · ');return {item:it?it[1]:'',cnj:cnj,adv:adv,md:soModal(n.titulo||'')};})
+        .sort(function(a,b){return (a.item?+a.item:1e9)-(b.item?+b.item:1e9);});
+      var c=function(t){return R.filter(function(r){return r.md[0]===t;}).length;},nv=R.filter(function(r){return !r.item;}).length;
+      return '<div class="hn2 g-so so"><span class="hn2-i">'+nSvg('so')+'</span><div class="hn2-b"><b>'+(k?'Sessão de '+esc(k):'Sem sessão indicada')+'</b>'+
+        '<p class="hn2-sok"><span>'+R.length+(R.length===1?' pedido':' pedidos')+'</span>'+(c('pr')?'<span class="pr">'+c('pr')+(c('pr')===1?' presencial':' presenciais')+'</span>':'')+(c('vc')?'<span class="vc">'+c('vc')+' por vídeo</span>':'')+(c('pf')?'<span class="pf">'+c('pf')+(c('pf')===1?' preferência':' preferências')+'</span>':'')+(nv?'<span class="nv" title="Pedido de processo que ainda não tem item nesta pauta">'+nv+' a vincular</span>':'')+'</p>'+
+        '<ul class="hn2-so">'+R.map(function(r){return '<li class="'+r.md[0]+(r.item?'':' nv')+'"><span class="hn2-soi'+(r.item?'':' nv')+'" title="'+(r.item?'Item '+esc(r.item):'Ainda sem item nesta pauta')+'">'+(r.item?esc(r.item):'?')+'</span><span class="hn2-soc">'+(r.cnj?copiaBtn(r.cnj):'')+'<em>'+esc(r.adv||'advogado não informado')+'</em></span><span class="hn2-som '+r.md[0]+'">'+r.md[1]+'</span></li>';}).join('')+'</ul></div></div>';
+    }).join('');
+  }
   function pintarDel() {
     var c=$('del-app');if(!c)return;var q=quem();
     var hero=document.body.classList.contains('hero-redesign-v53');if(!q.on){c.innerHTML='<p class="muted gx-v">Entre na sua conta para consultar notificações.</p>';return;}
     var L=pode(q)?listas():{du:[],pe:[]},N=notificacoes(),lidas=leituraNot(),PD=pode(q)&&X.dados?paraDecidir(L):null;
     var pend=PD?PD.n:0;
-    /* 0.83: o que pede decisão fica no alto, à parte da lista (que é a mesma do sino do app) */
-    /* 0.83.9: painéis expansíveis no mesmo padrão (details.hn-sec): Recém-chegados ao gabinete (monitor.js) e Para deliberar */
-    var decidir=PD?'<details class="hn-sec hn-delib" data-not-group="decidir"'+(X.categoriasFechadas.decidir?'':' open')+'><summary><b>Para deliberar</b><span class="hn-n">'+PD.n+'</span></summary>'+
+    if(!NREC.some(function(r){return r[0]===X.rec;}))X.rec='tudo';
+    /* 0.84.1 (pedido do gestor): Para deliberar e Recém-chegados saíram das Notificações; têm lugar próprio no Gabinete
+       (Para deliberar, no alto da face Gabinete: paraDeliberarHtml) e nas Chegadas (Monitoramento). */
+    var nNl=N.filter(function(n){return !lidas[chaveLida(n)];}).length,nHj=N.filter(function(n){return String(n.em||'').slice(0,10)===hoje();}).length;
+    var m=X.app?'<div class="hd-s"><span><b>'+nNl+'</b> não lidas</span><span><b>'+nHj+'</b> hoje</span></div>':'';
+    /* a lista do sino e, ao Desembargador e ao gestor, o que pede decisão; do mais recente ao mais antigo */
+    var T=N.concat(pendentesCmt()).sort(function(a,b){return String(b.em||'').localeCompare(String(a.em||''));});
+    T.forEach(function(n){n.rec=recorteNot(n);});
+    var V=X.rec==='tudo'?T:T.filter(function(n){return n.rec===X.rec;});
+    var rec='<nav class="hn2-rec" role="tablist" aria-label="Recorte dos avisos">'+NREC.map(function(r){var k=r[0]==='tudo'?T.length:T.filter(function(n){return n.rec===r[0];}).length;return '<button type="button" role="tab" data-gx-rec="'+r[0]+'" aria-selected="'+(X.rec===r[0])+'">'+esc(r[1])+'<i>'+k+'</i></button>';}).join('')+'</nav>';
+    var dia=null,corpo=X.rec==='so'&&V.length&&V.every(function(n){return n.tipo==='sustentacao';})?soGrupos(V):V.map(function(n){var d=diaNot(n.em),h='';if(d!==dia){dia=d;h='<p class="hn2-dia">'+esc(d)+'</p>';}return h+itemCmt(n,lidas);}).join('');
+    var fontes=c.querySelector('#hero-not-local');if(fontes)fontes.remove();
+    var todas=X.app&&N.some(function(n){return !lidas[chaveLida(n)];})?'<p class="hn-todas"><button type="button" class="lnk gx-ler-todas" data-gx="ler-todas" title="Marcar todas as notificações como lidas">Marcar todas como lidas</button></p>':'';
+    c.innerHTML=painelGestao('Notificações','',atualizaBtn('ler-del',X.lendo),m,'')+rec+todas+(X.msg?'<p class="gx-msg">'+esc(X.msg)+'</p>':'')+(X.erro&&pode(q)?'<p class="gx-v err">'+esc(X.erro)+'</p>':'')+
+      (X.erroApp?'<p class="gx-v err">'+esc(X.erroApp)+'</p>':!X.app?'<p class="muted gx-v">Lendo…</p>':'<div class="hn2-lst">'+(corpo||'<p class="hn2-vz">Nada neste recorte.</p>')+'</div>');
+    if(hero&&X.rec==='tudo'){if(!fontes){fontes=document.createElement('section');fontes.id='hero-not-local';}c.append(fontes);if(window.MutaAlertas&&window.MutaAlertas.montarFontesNot)window.MutaAlertas.montarFontesNot(fontes);pintarRevisoes(c);}
+    marcarVistas();badges();
+  }
+  /* 0.84.1 · Para deliberar (Desembargador e gestor): dúvidas e solicitações; terminativas para assinar e votos para liberar;
+     interlocutórias e despachos — os mesmos cartões e ações, agora no alto da face Gabinete (painel-gabinete.js) */
+  function paraDeliberarHtml(){
+    var q=quem();if(!pode(q)||!X.dados)return '';
+    var PD=paraDecidir(listas());
+    return '<details class="hn-sec hn-delib" data-not-group="decidir"'+(X.categoriasFechadas.decidir?'':' open')+'><summary><b>Para deliberar</b><span class="hn-n">'+PD.n+'</span></summary>'+
       secDelib('d-du','Dúvidas e solicitações',PD.du.length+PD.pe.length,PD.du.map(itemDu).join('')+PD.pe.map(itemPe).join(''))+
       secDelib('d-term','Decisões terminativas para assinar e votos para liberar',PD.term.length+PD.vo.length,PD.term.map(itemAs).join('')+PD.vo.map(itemVoto).join(''))+
-      secDelib('d-inter','Decisões interlocutórias e despachos',PD.inter.length,PD.inter.map(itemAs).join(''))+'</details>':'';
-    if(!['cronologia','categorias'].includes(X.aba))X.aba='cronologia';
-    var tab=function(k,r){return '<button type="button" role="tab" data-gx-a="'+k+'" aria-selected="'+(X.aba===k)+'">'+esc(r)+'</button>';};
-    var nNl=N.filter(function(n){return !lidas[chaveLida(n)];}).length,nHj=N.filter(function(n){return String(n.em||'').slice(0,10)===hoje();}).length;
-    var m=X.app?'<div class="hd-s"><span><b>'+nNl+'</b> não lidas</span>'+(pode(q)?'<span><b>'+pend+'</b> para deliberar</span>':'')+'<span><b>'+nHj+'</b> hoje</span></div>':'';
-    var m0=X.app?metricasCmt([['total','Não lidas',N.filter(function(n){return !lidas[chaveLida(n)];}).length],['priority',pode(q)?'Para deliberar':'Diligências',pode(q)?pend:N.filter(function(n){return n.tipo==='diligencia'&&!lidas[chaveLida(n)];}).length],['lib','Hoje',N.filter(function(n){return String(n.em||'').slice(0,10)===hoje();}).length]]):'';
-    var dia=null,corpo=X.aba==='categorias'?agruparNot(N,lidas):N.map(function(n){var d=String(n.em||'').slice(0,10),h='';if(d!==dia){dia=d;h='<h4 class="hero-not-dia">'+esc(d===hoje()?'Hoje':data(d)||'Sem data')+'</h4>';}return h+itemNot(n,lidas);}).join('');
-    var fontes=c.querySelector('#hero-not-local');if(fontes)fontes.remove();/* 0.83.4: ordem de chegada | por tipo em ícones, na linha dos números, como no sino do Ex Officio */
-    var ic=function(k,r,svg){return '<button type="button" class="hn-v" data-gx-a="'+k+'" aria-pressed="'+(X.aba===k)+'" title="'+r+'" aria-label="'+r+'"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+svg+'</svg></button>';};
-    var vis='<span class="hn-vis" role="group" aria-label="Ordem das notificações">'+ic('cronologia','Ordem de chegada','<circle cx="12" cy="12" r="8"/><path d="M12 8v4l3 2"/>')+ic('categorias','Por tipo','<rect x="4" y="4" width="7" height="7" rx="1"/><rect x="13" y="4" width="7" height="7" rx="1"/><rect x="4" y="13" width="7" height="7" rx="1"/><rect x="13" y="13" width="7" height="7" rx="1"/>')+'</span>';
-    var todas=X.app&&N.some(function(n){return !lidas[chaveLida(n)];})?'<p class="hn-todas"><button type="button" class="lnk gx-ler-todas" data-gx="ler-todas" title="Marcar todas as notificações como lidas">Marcar todas como lidas</button></p>':'';
-    c.innerHTML=painelGestao('Notificações','', vis+atualizaBtn('ler-del',X.lendo),m,'')+todas+(X.msg?'<p class="gx-msg">'+esc(X.msg)+'</p>':'')+(X.erro&&pode(q)?'<p class="gx-v err">'+esc(X.erro)+'</p>':'')+'<div id="hn-cheg-slot"></div>'+decidir+(X.erroApp?'<p class="gx-v err">'+esc(X.erroApp)+'</p>':!X.app?'<p class="muted gx-v">Lendo…</p>':corpo||'<p class="muted gx-v">Nenhuma notificação'+(X.aba==='categorias'?' nesta categoria':'')+'.</p>');if(hero){if(!fontes){fontes=document.createElement('section');fontes.id='hero-not-local';}c.append(fontes);if(window.MutaAlertas&&window.MutaAlertas.montarFontesNot)window.MutaAlertas.montarFontesNot(fontes);pintarRevisoes(c);}
-    /* 0.83.12: aqui só o resumo das chegadas (indicador e lista curta); a triagem delas fica no Monitoramento › Chegadas */
-    pintarChegadas(c);
-    marcarVistas();badges();
+      secDelib('d-inter','Decisões interlocutórias e despachos',PD.inter.length,PD.inter.map(itemAs).join(''))+'</details>';
+  }
+  function irDeliberar(gk){
+    X.categoriasFechadas.decidir=false;if(gk)X.categoriasFechadas[gk]=false;
+    if(window.MutaAbas)MutaAbas.ir('gab');if(window.MutaPainelGab&&MutaPainelGab.pintar)MutaPainelGab.pintar();
+    setTimeout(function(){var el=document.querySelector('#gbn-app [data-not-group="'+(gk||'decidir')+'"]');if(el&&el.scrollIntoView)el.scrollIntoView({block:'start'});},60);
   }
   function urgEtapa(a){
     return a.assinado?'conferir':a.dataLiberacao?'assinar':a.dataCorrecao?'liberar':a.dataMinuta?'corrigir':a.servidor?'minuta':'designar';
@@ -431,20 +554,8 @@
     var corpo=kanban(G,X.quadro,'urg',function(a){return a.assinatura?itemAs(a.registro):itemUrg(a.registro);});
     c.innerHTML=painelGestao('Urgências','',atualizaBtn('ler-del',X.lendo),X.dados?metUrg:'','')+(X.msg?'<p class="gx-msg">'+esc(X.msg)+'</p>':'')+(X.erro?'<p class="gx-v err">'+esc(X.erro)+'</p>':!X.dados?'<p class="muted gx-v">Lendo…</p>':corpo);
   }
-  function pintarGab(){
-    var c=$('gab-app');if(!c)return;if(!pode(quem())){c.textContent='Acesso restrito ao Desembargador e ao gestor.';return;}
-    var j=X.dados||{},hj=j.hoje||hoje();
-    function sec(t,arr,render){return '<section class="hero-gx-group"><header><b>'+esc(t)+'</b><small>'+arr.length+'</small></header>'+(arr.length?arr.map(render).join(''):'<p class="muted gx-v">Nenhum registro.</p>')+'</section>';}
-    var sessoes=(j.agenda||[]).filter(function(a){return a.date>=hj;}).slice(0,5);
-    var nomes={pautarAte:'Peço dia',inicioPreparacao:'Preparação',entregaMinutas:'Minutas',liberacao:'Liberação'};
-    var agenda=sec('Próximas sessões',sessoes,function(a){return '<article class="gx-it"><div class="gx-h"><b>'+esc(data(a.date))+'</b><span class="gx-c">'+esc(a.hora||'')+'</span><span class="gx-c">'+esc(a.publicada?'Publicada':'Marcos')+'</span></div><p class="gx-m">'+esc(a.processos||0)+' processos</p><div class="hero-gab-marcos">'+Object.keys(nomes).filter(function(k){return (a.marcos||{})[k];}).map(function(k){return '<span>'+esc(nomes[k])+' <b>'+esc(data(a.marcos[k]))+'</b></span>';}).join('')+'</div></article>';});
-    var prazos=sec('Próximos marcos',(j.prazos||[]).slice(0,12),function(a){return '<article class="gx-it"><div class="gx-h"><b>'+esc(a.marco)+'</b><span class="gx-c">'+esc(data(a.data))+'</span></div><p class="gx-m">Sessão '+esc(data(a.sessao))+'</p></article>';});
-    var eq=Array.isArray(j.equipe)?j.equipe:[];
-    var equipe=sec('Produção da equipe',eq,function(a){return '<article class="gx-it"><div class="gx-h"><b>'+esc(a.nome)+'</b></div><p class="gx-m">Minutas '+esc(a.minutasFeitas||0)+' / '+esc(a.minutas||0)+' · Correções '+esc(a.correcoesFeitas||0)+' / '+esc(a.correcoes||0)+'</p></article>';});
-    var aus=sec('Ausências pendentes',j.ausencias||[],function(a){return '<article class="gx-it"><div class="gx-h"><b>'+esc(a.nome)+'</b><span class="gx-c">'+esc(a.tipo)+'</span></div><p class="gx-m">'+esc(data(a.de))+' — '+esc(data(a.ate))+'</p></article>';});
-    var comunicados=sec('Comunicados',j.comunicados||[],function(a){return '<article class="gx-it"><b>'+esc(a.titulo||'Comunicado')+'</b><p class="gx-tx">'+esc(a.texto||'')+'</p></article>';});
-    c.innerHTML='<div class="gx-top"><div><b>Gabinete</b><small>Calendário, equipe e comunicados</small></div><button type="button" class="lnk" data-gx="ler-del">Atualizar</button></div>'+(X.erro?'<p class="gx-v err">'+esc(X.erro)+'</p>':!X.dados?'<p class="muted gx-v">Lendo…</p>':agenda+prazos+equipe+aus+comunicados);
-  }
+  /* 0.84: o Gabinete (calendário, marcos, equipe e ausências, como no /cmt) é desenhado por painel-gabinete.js com os mesmos dados (X.dados) */
+  function pintarGab(){if(window.MutaPainelGab&&MutaPainelGab.pintar)MutaPainelGab.pintar();}
   function pintarGestao(){pintarDel();pintarUrg();pintarGab();if(window.MutaPauta&&window.MutaPauta.atualizarGestao)window.MutaPauta.atualizarGestao();}
   /* Mesmos registros e ações das Notificações, com escopo da sessão selecionada. */
   function pautaPendencias(sessao,itens,internas){
@@ -517,15 +628,22 @@
   /* ---------- eventos ---------- */
   function copiar(x) { var t = x.getAttribute('data-gx-copia'); try { navigator.clipboard.writeText(t).then(function () { var o = x.textContent; x.textContent = 'Copiado'; setTimeout(function () { x.textContent = o; }, 1000); }); } catch (e) {} }
   function ligar() {
-    var cd = $('dil-app'), cu=$('urg-app'), cg=$('gab-app'), cx = $('del-app');
+    var cd = $('dil-app'), cu=$('urg-app'), cg=$('gbn-app'), cx = $('del-app'); /* 0.84.1: o Para deliberar mora no Gabinete (#gbn-app) */
     if (cd) {
+      /* 0.84.1: clicar no cartão (fora do "mover para", dos botões e dos links) abre "Editar diligência", como no Ex Officio */
+      cd.addEventListener('click', function (e) {
+        if (e.target.closest('button,a,select,label,form,input,textarea')) return;
+        var k = e.target.closest('[data-dq]'); if (!k) return;
+        var t0 = (D.lista || []).filter(function (x) { return x.id === k.dataset.dq; })[0]; if (t0) { D.msg = ''; dlgDil(t0); }
+      });
+      cd.addEventListener('keydown', function (e) { var k = e.target.closest && e.target.closest('[data-dq]'); if (k && e.key === 'Enter' && e.target === k) k.click(); });
       cd.addEventListener('click', function (e) {
         var x = e.target.closest('button'); if (!x) return;
         if (x.hasAttribute('data-gx-copia')) return copiar(x);
         if(x.dataset.gxBoard){D.quadro=x.dataset.gxBoard.split(':')[1];return pintarDil();}
         if (x.dataset.gxF) { D.f = x.dataset.gxF; D.msg = ''; return pintarDil(); }
         if (x.dataset.gxMais) { D.abertos[x.dataset.gxMais] = !D.abertos[x.dataset.gxMais]; return pintarDil(); }
-        if (x.dataset.gx === 'nova') { D.nova = true; D.msg = ''; pintarDil(); var t = cd.querySelector('[name=title]'); if (t) t.focus(); return; }
+        if (x.dataset.gx === 'nova') { D.msg = ''; return dlgDil(null); }
         if (x.dataset.gx === 'cancelar-nova') { D.nova = false; return pintarDil(); }
         if (x.dataset.gx === 'cancelar-ed') { delete D.ed[x.dataset.id]; return pintarDil(); }
         if (x.dataset.gxEd) { D.ed[x.dataset.gxEd] = true; D.msg = ''; return pintarDil(); }
@@ -554,6 +672,10 @@
         if (x.hasAttribute('data-gx-copia')) return copiar(x);
         if(x.dataset.gxBoard){X.quadro=x.dataset.gxBoard.split(':')[1];return pintarUrg();}
         if(x.dataset.gxRead)return marcarNot(x.dataset.gxRead);
+        /* 0.84: recortes, "Abrir ficha" (o diálogo da ficha no Ex Officio) e "Decidir" (abre o grupo no Para deliberar) */
+        if(x.dataset.gxRec){X.rec=x.dataset.gxRec;X.msg='';return pintarDel();}
+        if(x.dataset.gxFicha){var uf=site()+'/?ficha='+encodeURIComponent(x.dataset.gxFicha);try{if(window.chrome&&chrome.tabs&&chrome.tabs.create){chrome.tabs.create({url:uf});return;}}catch(er){}window.open(uf,'_blank','noopener');return;}
+        if(x.dataset.gxDecidir)return irDeliberar(x.dataset.gxDecidir);
         if(x.dataset.gx==='ler-todas')return marcarTodas();
         if(x.dataset.gxOpen){var BR=window.MutaProntuarioBridge;if(window.MutaAbas)window.MutaAbas.ir('pront');if(BR&&BR.abrirProcesso)BR.abrirProcesso(x.dataset.gxOpen);return;}
         if (x.dataset.gxA) { X.aba = x.dataset.gxA; X.msg = ''; return pintarGestao(); }
@@ -602,15 +724,15 @@
     var MD=mon&&window.MutaMonitor&&MutaMonitor.delibPendentes?MutaMonitor.delibPendentes():null;
     if(MD&&MD.length){var cn={};MD.forEach(function(x){cn[x.rot]=(cn[x.rot]||0)+1;});h+=popLinha('mon:pautas','?','Deliberações e solicitações',MD.length,Object.keys(cn).map(function(k){return cn[k]+' '+k.toLowerCase();}).join(' · '));}
     if(pode(q)&&X.dados){var L=listas(),PD=paraDecidir(L),dp=MD?0:PD.du.length+PD.pe.length;
-      if(dp)h+=popLinha(mon?'mon:pautas':'com:d-du','?','Deliberações e solicitações',dp,[PD.du.length?PD.du.length+(PD.du.length===1?' dúvida':' dúvidas'):'',PD.pe.length?PD.pe.length+(PD.pe.length===1?' pedido':' pedidos')+' de retirada ou adiamento':''].filter(Boolean).join(' · '));
-      if(PD.term.length+PD.vo.length)h+=popLinha('com:d-term','✎','Para assinar e votos para liberar',PD.term.length+PD.vo.length,[PD.term.length?PD.term.length+' para assinar':'',PD.vo.length?PD.vo.length+' votos para liberar':''].filter(Boolean).join(' · '));
-      if(PD.inter.length)h+=popLinha('com:d-inter','✎','Interlocutórias e despachos',PD.inter.length,'');
+      if(dp)h+=popLinha(mon?'mon:pautas':'gab:d-du','?','Deliberações e solicitações',dp,[PD.du.length?PD.du.length+(PD.du.length===1?' dúvida':' dúvidas'):'',PD.pe.length?PD.pe.length+(PD.pe.length===1?' pedido':' pedidos')+' de retirada ou adiamento':''].filter(Boolean).join(' · '));
+      if(PD.term.length+PD.vo.length)h+=popLinha('gab:d-term','✎','Para assinar e votos para liberar',PD.term.length+PD.vo.length,[PD.term.length?PD.term.length+' para assinar':'',PD.vo.length?PD.vo.length+' votos para liberar':''].filter(Boolean).join(' · '));
+      if(PD.inter.length)h+=popLinha('gab:d-inter','✎','Interlocutórias e despachos',PD.inter.length,'');
     }
     if(D.lista){var dc=abertasComigo().length;if(dc)h+=popLinha('dil','☑','Diligências com você',dc,'');}
     var lidas=leituraNot(),N=notificacoes().filter(function(n){return !lidas[chaveLida(n)];});
     if(N.length){h+='<p class="tc-h">Notificações novas <span class="tc-n">'+N.length+'</span></p>'+N.slice(0,4).map(function(n){
       var cnj=n.numero?String(n.numero):'',ir=cnj?'pront:'+cnj:n.sessao?'site:'+String(n.sessao).slice(0,10):'com:';
-      return popLinha(ir,NIC_HERO[n.acao]||'•',n.titulo||'Aviso',null,[n.de,n.texto].filter(Boolean).join(' · ').slice(0,90),n.nivel&&n.nivel!=='info'?'tc-'+n.nivel:'');}).join('')+(N.length>4?'<p class="tc-vz">e mais '+(N.length-4)+'.</p>':'');}
+      return popLinha(ir,nSvg(recorteNot(n),13),n.titulo||'Aviso',null,[n.de,n.texto].filter(Boolean).join(' · ').slice(0,90),n.nivel&&n.nivel!=='info'?'tc-'+n.nivel:'');}).join('')+(N.length>4?'<p class="tc-vz">e mais '+(N.length-4)+'.</p>':'');}
     var lendo=(pode(q)&&!X.dados)||!X.app;
     if(!h)h='<p class="tc-vz">'+(lendo?'Lendo…':'Nada novo.')+'</p>';
     POP.innerHTML='<div class="tc-cab"><b>Notificações</b></div><div class="tc-b">'+h+'</div><button type="button" class="tc-tudo" data-tc="com:">Ver todas as notificações</button>';
@@ -634,6 +756,7 @@
     comPop(false);var k=a.slice(a.indexOf(':')+1),t=a.split(':')[0];
     if(t==='mon'){if(window.MutaAbas)MutaAbas.ir('mon');if(window.MutaMonitor&&MutaMonitor.ir)MutaMonitor.ir(k);return;}
     if(t==='dil'){if(window.MutaAbas)MutaAbas.ir('dil');return;}
+    if(t==='gab')return irDeliberar(k);
     if(t==='pront'){var BR=window.MutaProntuarioBridge;if(window.MutaAbas)MutaAbas.ir('pront');if(BR&&BR.abrirProcesso)BR.abrirProcesso(k);return;}
     if(t==='site'){var u=site()+'/#controle:'+k;try{if(window.chrome&&chrome.tabs&&chrome.tabs.create){chrome.tabs.create({url:u});return;}}catch(e){}window.open(u,'_blank','noopener');return;}
     /* com: a Comunicação completa; com:<grupo> abre com aquele grupo do Para deliberar expandido */
@@ -643,6 +766,7 @@
   }
   function abrir(n) {
     if (n === 'dil') { pintarDil(); lerDil(); }
+    if (n === 'gab') { pintarGestao(); if (!X.lendo) lerDel(); }
     if (n === 'del'||n==='urg') { pintarGestao(); lerDel();if(n==='del'){if(window.MutaAlertas&&window.MutaAlertas.lerFontesNot)window.MutaAlertas.lerFontesNot();lerRevisoes();} }
   }
   function iniciar() {
@@ -653,6 +777,6 @@
     /* a cada 3 minutos, enquanto o painel está aberto, os contadores se renovam */
     setInterval(function () { if (quem().on && document.visibilityState === 'visible') { lerDil(); lerDel(); } }, 3 * 60e3);
   }
-  window.MutaGestao = { comPop:comPop, naoLidas:function(){var m=leituraNot();return X.app?notificacoes().filter(function(n){return !m[chaveLida(n)];}).length:null;}, abrir: abrir, mostrar: mostrar, pautaPendencias:pautaPendencias,pautaCard:pautaCard, _D: D, _X: X };
+  window.MutaGestao = { comPop:comPop, paraDeliberarHtml:paraDeliberarHtml, naoLidas:function(){var m=leituraNot();return X.app?notificacoes().filter(function(n){return !m[chaveLida(n)];}).length:null;}, abrir: abrir, mostrar: mostrar, pautaPendencias:pautaPendencias,pautaCard:pautaCard, _D: D, _X: X };
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', iniciar); else iniciar();
 })();
