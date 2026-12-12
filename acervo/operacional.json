@@ -6,7 +6,7 @@
   "arquivo": "acervo/fonte.json",
   "chave": "processo"
  },
- "atualizado_em": "2026-12-12T12:08:27.790Z",
+ "atualizado_em": "2026-12-12T12:08:49.004Z",
  "registros": [
   {
    "processo": "0000011-75.2025.4.03.6000",
@@ -203252,7 +203252,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-12T12:08:27.790Z",
+    "atualizado_em": "2026-12-12T12:08:49.004Z",
     "Sentença - Data": "2026-07-01",
     "Origem - Juízo": "4ª Vara Federal de Campo Grande Rua Delegado",
     "Recursos": [
@@ -203273,7 +203273,8 @@
       "teses": "impugnação às razões de apelação das informações prestadas pelo tribunal regional eleitoral do mato grosso do sul",
       "pedidos": "Diante de todo o exposto, a União requer seja negado provimento ao recurso de apelação, mantendo-se na íntegra a r. Sentença de origem. São Paulo, 24 de setembro de 2026. CRISTIANE BLANES ADVOGADO DA UNIÃO"
      }
-    ]
+    ],
+    "Origem - Valor da causa": "R$ 109.882,52"
    },
    "triagem": {
     "Urgência": "",
@@ -203294,7 +203295,7 @@
     "AJG": "",
     "DPU (controle)": "",
     "Representação": "",
-    "ID da Procuração": "",
+    "ID da Procuração": "404877605",
     "Impedimento / Suspeição": "",
     "Observação do Impedimento": "",
     "Regularidade": "Representação ainda não verificada.",
@@ -203319,7 +203320,15 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Procurações": [
+     {
+      "id": "404877605",
+      "data": "2025-03-05",
+      "validade": "Válida",
+      "advogados": "VICTOR BASSO ALV ES (OAB/PR 115.235)"
+     }
+    ]
    },
    "producao": {
     "Destino": "",
