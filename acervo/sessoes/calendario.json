@@ -1,7 +1,7 @@
 {
  "schema": "gabcmt.calendario-sessoes",
  "versao": 1,
- "atualizadoEm": "2026-12-12T14:39:32.684Z",
+ "atualizadoEm": "2026-12-12T14:39:55.452Z",
  "sessoes": [
   {
    "nome": "14/09/2026",
@@ -211,7 +211,7 @@
    "cor": "",
    "excluidosPre": [],
    "publicada": false,
-   "marcosPublicados": false
+   "marcosPublicados": true
   },
   {
    "nome": "26/02/2027",
@@ -232,7 +232,7 @@
    "cor": "",
    "excluidosPre": [],
    "publicada": false,
-   "marcosPublicados": false
+   "marcosPublicados": true
   },
   {
    "nome": "12/03/2027",
@@ -253,7 +253,7 @@
    "cor": "",
    "excluidosPre": [],
    "publicada": false,
-   "marcosPublicados": false
+   "marcosPublicados": true
   },
   {
    "nome": "22/03/2027",
