@@ -147,13 +147,15 @@ test('Monitoramento: abas Chegadas e Pautas; estado de cada voto app × PJe', ()
   assert.match(r, /liberado no app e sem voto no PJe/);
 });
 
-/* 0.83.13 · Produção: Conformidade nas duas subabas e as ações em ícone na faixa do título */
-test('Produção: Conformidade em Revisão e Gerador; Encaminhar revisão, Indicar dúvida e Solicitação em ícones', () => {
+/* 0.83.13 · Produção: Conformidade nas duas subabas; a faixa do pé dividida com Indicar dúvida e Encaminhar revisão,
+   cada um com o seu painel fora da Conformidade; solicitações ficam nas sinalizações */
+test('Produção: Conformidade em Revisão e Gerador; Indicar dúvida e Encaminhar revisão na mesma faixa, fora do painel', () => {
   const c = ler('extensao/conformidade.js'), css = ler('extensao/hero-design.css');
   assert.doesNotMatch(css, /#panel-min\.cor-ger #min-conf\{display:none/);
-  assert.match(c, /function faixaAcoes\(\)/); ['rev', 'duv', 'sol'].forEach(k => assert.match(c, new RegExp("'" + k + "'")));
-  assert.match(c, /Encaminhar revisão/); assert.match(c, /Indicar dúvida/); assert.match(c, /Solicitação \(retirada de pauta ou adiamento\)/);
-  assert.match(c, /'Dúvida · ' : f\.tipo\.value === 'retirada' \? 'Pedido de retirada · ' : 'Pedido de adiamento · '/, 'mesmo padrão do Ex Officio');
-  assert.match(c, /ss\.api\('\/api\/pendencias', \{ method: 'POST'/);
-  assert.doesNotMatch(c, /comandoRevisao\(caixa, r\.itens\)/, 'o Encaminhar revisão saiu do pé do painel e abre pelo ícone');
+  assert.match(c, /function faixaAcoes\(\)/); assert.match(c, /\['duv', 'rev'\]\.map\(/);
+  assert.doesNotMatch(c, /'sol'|Pedido de retirada/, 'solicitação não fica na faixa');
+  assert.match(c, /p\.id = 'cf-acao-pop'/); assert.match(c, /w\.parentNode\.insertBefore\(p, w\)/, 'painel da ação fora da Conformidade');
+  assert.match(c, /if \(K\.acao\) rodape\(false\)/, 'abrir a ação fecha a Conformidade');
+  assert.match(c, /'Dúvida · ' \+ c\.cnj/); assert.match(c, /ss\.api\('\/api\/pendencias', \{ method: 'POST'/);
+  assert.doesNotMatch(c, /comandoRevisao\(caixa, r\.itens\)/);
 });
