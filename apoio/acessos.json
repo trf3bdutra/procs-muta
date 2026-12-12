@@ -1,7 +1,7 @@
 {
  "schema": "gabcmt.apoio.acessos",
  "versao": "2.0.0",
- "atualizadoEm": "2026-12-11T18:32:48.328Z",
+ "atualizadoEm": "2026-12-12T05:17:52.459Z",
  "descricao": "Perfis do Compendium. Cada perfil inclui o anterior. Equipe (padrão, com ou sem login): Ementário, Diretrizes, Modelos e Parágrafos, só leitura. Avançado: também Minutário, Enunciados, Repertório e Enciclopédia; a Enciclopédia inclui Padrões decisórios. Editor: edição de tudo (modelos, parágrafos, peças, diretrizes, normas e entradas rápidas), na página e no /editor/. Desembargador: painel do desembargador na Ex Officio, além de tudo do Editor. Nomes do login da Ex Officio; vale também por apelido do cadastro da equipe. Quem não está listado tem perfil Equipe. versaoSimples: quem usa a versão simples da HERO18810 (servidor e assessor; \"*\" = todos); fora da lista, a versão completa.",
  "perfis": {
   "avancado": [],
@@ -11,9 +11,7 @@
   "desembargador": [
    "CM"
   ],
-  "monitoramento": [
-   "Bruno"
-  ],
+  "monitoramento": [],
   "versaoSimples": []
  },
  "linkTriagem": {
