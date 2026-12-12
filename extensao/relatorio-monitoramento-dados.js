@@ -120,6 +120,28 @@
     return { n: n, tarefa: o.tarefa && o.tarefa.ok ? o.tarefa.lidoEm : '', painel: o.painel && o.painel.ok ? o.painel.lidoEm : '', app: o.lidoApp || '' };
   }
 
-  var API = { situacaoVotos: situacaoVotos, minutas: minutas, acordaos: acordaos, situacao: situacao, classe: classe, fmt: fmt, dig: dig, contar: contar };
+  /* 0.86.13 (pedido do gestor) · chegadas ao gabinete no período (dia, semana ou mês), no padrão dos relatórios do Monitoramento.
+     Registros: os da extensão (storage 'muta-chegadas') e os do site (/api/pauta?chegadas=1), {k, em, urg, motivos[], tarefa, texto}.
+     Dia no fuso de MS (UTC-4); o mesmo processo conta uma vez (o primeiro registro). */
+  function diaMS(iso) { var t = Date.parse(iso); return isFinite(t) ? new Date(t - 4 * 3600e3).toISOString().slice(0, 10) : ''; }
+  function periodo(per, ref) {
+    var d = new Date((ref || diaMS(new Date().toISOString())) + 'T12:00:00Z'), ini, fim;
+    if (per === 'mes') { ini = new Date(Date.UTC(d.getUTCFullYear(), d.getUTCMonth(), 1)); fim = new Date(Date.UTC(d.getUTCFullYear(), d.getUTCMonth() + 1, 0)); }
+    else if (per === 'semana') { var w = (d.getUTCDay() + 6) % 7; ini = new Date(d.getTime() - w * 864e5); fim = new Date(ini.getTime() + 6 * 864e5); }
+    else { ini = fim = d; }
+    return { de: ini.toISOString().slice(0, 10), ate: fim.toISOString().slice(0, 10) };
+  }
+  function chegadas(o) {
+    var P = periodo(o.per, o.ref), m = {};
+    (o.registros || []).forEach(function (x) { var k = dig(x.k || x.cnj), d = x.dia || diaMS(x.em); if (!k || !d || d < P.de || d > P.ate) return; if (!m[k] || String(x.em) < String(m[k].em)) m[k] = { k: k, cnj: fmt(k), em: x.em, dia: d, urg: !!x.urg, motivos: x.motivos || [], tarefa: x.tarefa || '', texto: x.texto || '' }; });
+    var L = Object.keys(m).map(function (k) { return m[k]; }).sort(function (a, b) { return (b.urg - a.urg) || String(a.em).localeCompare(String(b.em)); });
+    var dias = [], t = Date.parse(P.de + 'T12:00:00Z'), fim = Date.parse(P.ate + 'T12:00:00Z');
+    for (; t <= fim; t += 864e5) { var d = new Date(t).toISOString().slice(0, 10), dl = L.filter(function (x) { return x.dia === d; }); dias.push([d, dl.length, dl.filter(function (x) { return x.urg; }).length]); }
+    var M = []; L.forEach(function (x) { (x.motivos || []).forEach(function (mt) { M.push({ m: mt }); }); });
+    return { tipo: 'chegadas', de: P.de, ate: P.ate, total: L.length, urgentes: L.filter(function (x) { return x.urg; }), demais: L.filter(function (x) { return !x.urg; }), porDia: dias,
+      porTarefa: contar(L, function (x) { return x.tarefa || 'Tarefa não informada'; }), porMotivo: contar(M, function (x) { return x.m; }) };
+  }
+
+  var API = { situacaoVotos: situacaoVotos, minutas: minutas, acordaos: acordaos, chegadas: chegadas, periodo: periodo, situacao: situacao, classe: classe, fmt: fmt, dig: dig, contar: contar };
   if (typeof module !== 'undefined' && module.exports) module.exports = API; else raiz.HeroRelDados = API;
 })(typeof self !== 'undefined' ? self : this);

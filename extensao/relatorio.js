@@ -1,6 +1,9 @@
 /* HERO18810 · relatório de chegadas: lê o registro local (storage.local 'muta-chegadas') e o do site (/api/pauta?chegadas=1), só do gestor */
 (function () {
   'use strict';
+  /* 0.86.13 (pedido do gestor): o relatório de chegadas segue o padrão dos relatórios do Monitoramento; com o gerador no pacote (desenvolvedor), vai para ele */
+  try { var dia0 = /^#\d{4}-\d{2}-\d{2}$/.test(location.hash) ? location.hash.slice(1) : '';
+    fetch(chrome.runtime.getURL('relatorio-monitoramento.html'), { method: 'HEAD' }).then(function (r) { if (r.ok) location.replace(chrome.runtime.getURL('relatorio-monitoramento.html') + '?tipo=chegadas&per=dia' + (dia0 ? '&ref=' + dia0 : '')); }, function () {}); } catch (e) {}
   var SITE = 'https://www.gabinete-cmt.com', $ = function (id) { return document.getElementById(id); };
   var esc = function (s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); };
   var fmt = function (k) { return String(k).replace(/^(\d{7})(\d{2})(\d{4})(\d)(\d{2})(\d{4})$/, '$1-$2.$3.$4.$5.$6'); };

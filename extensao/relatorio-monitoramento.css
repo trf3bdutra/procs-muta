@@ -46,6 +46,7 @@ body{font:13px/1.4 var(--fonte);color:var(--ink);background:#e7ebec;display:grid
 .doc[data-f=minutas]{--deep:#162f6b;--mid:#2a4f9e;--tint:#ecf0f6;--rowt:#f6f8fb}
 .doc[data-f=combinado]{--deep:#173f3d;--mid:#235a55;--tint:#e4efeb;--rowt:#f5f9f7}
 .doc[data-f=acordaos]{--deep:#174e7f;--mid:#2a6fa8;--tint:#e8f0f7;--rowt:#f6f9fc}
+.doc[data-f=chegadas]{--deep:#4a3a12;--mid:#8a6a22;--tint:#f5efe2;--rowt:#fbf8f1} /* 0.86.13 · chegadas: ouro escuro do app */
 .doc{font:8.4pt/1.35 var(--fonte);color:var(--ink);-webkit-print-color-adjust:exact;print-color-adjust:exact}
 .doc *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
 .hero{position:relative;isolation:isolate;overflow:hidden;background:var(--deep);color:#fff;margin:0 0 6mm;padding:8mm 8mm 6mm;border-radius:2.2mm}
@@ -112,3 +113,17 @@ svg.ck.on rect{fill:var(--mid);stroke:var(--mid)}svg.ck.on path{fill:none;stroke
   .rm-prev{padding:0;overflow:visible}
   .rm-papel{width:auto;min-height:0;box-shadow:none;padding:0;margin:0}
 }
+
+/* 0.86.13 · período (chegadas) no painel de opções e gráfico por dia */
+.rm-per .rm-seg{display:flex;gap:0;margin:0 0 6px}.rm-per .rm-seg button{flex:1;padding:5px 0;border:1px solid #c9c2b2;background:#fff;font:600 11.5px inherit;cursor:pointer}
+.rm-per .rm-seg button+button{border-left:0}.rm-per .rm-seg button.on{background:#203b39;color:#fff;border-color:#203b39}
+.rm-per .rm-nav{display:flex;gap:6px;align-items:center}.rm-per .rm-nav input{flex:1;padding:4px 6px}.rm-per .rm-nav button{padding:3px 9px;border:1px solid #c9c2b2;background:#fff;cursor:pointer}
+.dias{display:flex;align-items:flex-end;gap:1.2mm;height:26mm;margin:2mm 0 1mm;padding:0 1mm;border-bottom:.3mm solid #c9c2b2}
+.dias div{flex:1;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;height:100%}
+.dias i{display:block;width:100%;background:var(--mid);border-radius:.6mm .6mm 0 0;position:relative}.dias i u{position:absolute;left:0;right:0;bottom:0;background:#b3261e;border-radius:.6mm .6mm 0 0;text-decoration:none}
+.dias b{font:600 6.6pt var(--fonte);color:#3a3a3a;margin-bottom:.6mm}.dias span{font:6pt var(--fonte);color:#7a7a7a;margin-top:.8mm;white-space:nowrap}
+.doc[data-f=chegadas] td.t{font-size:7pt;color:#555;max-width:62mm}
+.rm-op [hidden]{display:none!important}
+.doc[data-f=chegadas] table.ch{table-layout:fixed;width:100%}
+.doc[data-f=chegadas] table.ch th:nth-child(1){width:14mm}.doc[data-f=chegadas] table.ch th:nth-child(2){width:36mm}.doc[data-f=chegadas] table.ch th:nth-child(4){width:36mm}
+.doc[data-f=chegadas] table.ch td{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.doc[data-f=chegadas] table.ch td:nth-child(3){white-space:normal}

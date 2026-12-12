@@ -314,7 +314,9 @@
     vistaAplicar(); pintarAbas();
     if (!(window.MutaPerfil && MutaPerfil.monitor())) { host.innerHTML = ''; return; }
     var L = lista(), T = listaTodas();
-    host.innerHTML = '<section class="mo-sec"><div class="mo-h"><p class="mo-eb">Tarefas de chegada</p>' + /* 0.86.12 (pedido do gestor): sem o seletor Hoje · 3 dias · 7 dias; as chegadas são as do dia */ '</div>' +
+    /* 0.86.13 (pedido do gestor): o relatório de chegadas no gerador padrão dos relatórios do Monitoramento (dia, semana ou mês) */
+    var rel = chrome.runtime && chrome.runtime.getURL ? '<button type="button" class="btn line sm" data-mo="relatorio:" title="Chegadas do dia, da semana ou do mês, para imprimir ou salvar em PDF">Relatório</button>' : '';
+    host.innerHTML = '<section class="mo-sec"><div class="mo-h"><p class="mo-eb">Tarefas de chegada</p>' + /* 0.86.12 (pedido do gestor): sem o seletor Hoje · 3 dias · 7 dias; as chegadas são as do dia */ rel + '</div>' +
       '<p class="mo-res"><b>' + T.length + '</b> chegaram ' + indicador(T) + '</p>' + tarefasHtml() + '</section>' +
       '<section class="mo-sec"><p class="mo-eb">Triagem das chegadas · inteiro teor, categorização e ficha</p>' +
       (L.length ? '<ol class="mo-l">' + L.map(item).join('') + '</ol>' : '<p class="muted mo-vz">Nenhuma entrada no período. As chegadas aparecem quando a lista de tarefas do PJe é aberta.</p>') + '</section>';
@@ -361,6 +363,7 @@
   function clique(b, e) {
     var a = b.dataset.mo, k = a.slice(a.indexOf(':') + 1);
     if (/^dias:/.test(a)) { M.dias = Number(k) || 1; pintar(); lerFichas(); }
+    else if (a === 'relatorio:') { var ur = chrome.runtime.getURL('relatorio-monitoramento.html'); fetch(ur, { method: 'HEAD' }).then(function (r) { chrome.tabs.create({ url: r.ok ? ur + '?tipo=chegadas&per=dia' : chrome.runtime.getURL('relatorio.html') }); }, function () { chrome.tabs.create({ url: chrome.runtime.getURL('relatorio.html') }); }); }
     else if (/^tarefa:/.test(a)) { M.tarefa = M.tarefa === k ? '' : k; pintar(); }
     else if (/^ler:/.test(a)) {
       M.abrindo[k] = true; delete M.erro[k]; pintar();

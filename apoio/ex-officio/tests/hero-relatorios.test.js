@@ -37,6 +37,20 @@ test('minutas: liberado conta como minutado e corrigido; pendências por etapa',
   assert.deepEqual([r.semMinuta, r.semCorrecao, r.semLiberacao].map(L => L.map(l => l.item)), [['3'], ['2'], ['1']]);
 });
 
+test('chegadas (0.86.13): período dia, semana e mês; o mesmo processo conta uma vez; urgentes primeiro', () => {
+  const R = [{ k: '50000010120264030000', em: '2026-12-10T13:00:00Z', urg: true, motivos: ['liminar'], tarefa: 'Triagem de Gabinete' },
+    { k: '50000020220264030000', em: '2026-12-11T15:00:00Z', tarefa: 'Triagem de Gabinete' }, { k: '50000020220264030000', em: '2026-12-11T19:00:00Z' },
+    { k: '50000030320264030000', em: '2026-11-30T15:00:00Z', tarefa: 'Minutar ato judicial' }];
+  const sem = D.chegadas({ registros: R, per: 'semana', ref: '2026-12-12' });
+  assert.deepStrictEqual([sem.de, sem.ate, sem.total, sem.urgentes.length, sem.porDia.length], ['2026-12-07', '2026-12-13', 2, 1, 7]);
+  assert.strictEqual(sem.urgentes[0].cnj, '5000001-01.2026.4.03.0000');
+  assert.deepStrictEqual([D.chegadas({ registros: R, per: 'mes', ref: '2026-12-12' }).total, D.chegadas({ registros: R, per: 'mes', ref: '2026-11-05' }).total, D.chegadas({ registros: R, per: 'dia', ref: '2026-12-11' }).total], [2, 1, 1]);
+  const g = ler('extensao/relatorio-monitoramento.html'), j = ler('extensao/relatorio-monitoramento.js');
+  assert.ok(g.includes('value="chegadas"') && g.includes('id="rm-per"'), 'tipo e período no gerador');
+  assert.ok(j.includes("/api/pauta?chegadas=1") && j.includes('docChegadas'), 'chegadas no gerador');
+  assert.ok(ler('extensao/relatorio.js').includes("tipo=chegadas"), 'a página antiga leva ao gerador');
+});
+
 test('acórdãos: etapa pela tarefa de sessão; fora de todas = concluído', () => {
   const itens = [item(1, { resultado: 'Provido' }), item(2), item(3), item(4), item(5)];
   const ac = { ok: true, lidoEm: 'z', onde: { [D.dig(cnj(1))]: { tarefa: '[Sessão] Assinar Inteiro Teor' }, [D.dig(cnj(2))]: { tarefa: '[Sessão] Lançar movimentações' },

@@ -1,4 +1,4 @@
-/* HERO 0.83.13 · gerador de relatórios do Monitoramento: Situação dos votos · Minutas · Acórdãos.
+/* HERO 0.83.13 · gerador de relatórios do Monitoramento: Situação dos votos · Minutas · Acórdãos · Chegadas ao gabinete (0.86.13, dia, semana ou mês).
    Como o gerador de relatórios da Triagem (Cognitio): à esquerda as opções (relatório, pauta, capítulos, conferência no PJe),
    à direita a prévia do papel A4; "Imprimir ou salvar PDF" usa a impressão do Chrome.
    Endereço: relatorio-monitoramento.html?tipo=votos|minutas|acordaos&data=AAAA-MM-DD (aberto pelo Monitoramento › Pautas).
@@ -10,12 +10,13 @@
   var D = self.HeroRelDados, ARTE = self.HERO_ARTE || {};
   var esc = function (s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); };
   var Q = new URLSearchParams(location.search);
-  var S = { tipo: Q.get('tipo') || 'votos', data: Q.get('data') || '', sessoes: [], itens: null, lidoApp: '', tarefa: null, painel: null, acordaos: null, idPje: '', caps: {}, ocupado: '', erro: '' };
+  var S = { per: Q.get('per') || 'dia', ref: Q.get('ref') || '', cheg: null, tipo: Q.get('tipo') || 'votos', data: Q.get('data') || '', sessoes: [], itens: null, lidoApp: '', tarefa: null, painel: null, acordaos: null, idPje: '', caps: {}, ocupado: '', erro: '' };
 
   var CAPS = {
     votos: [['revisor', 'Não liberados por revisor'], ['naoLib', 'Voto lançado, não liberado'], ['retirados', 'Retirados de pauta'], ['mesa', 'Em mesa e vindos de sessão anterior']],
     minutas: [['servidor', 'Por servidor (minuta)'], ['revisor', 'Por revisor (correção)'], ['semMinuta', 'Sem minuta'], ['semCorrecao', 'Minutados sem correção'], ['semLiberacao', 'Corrigidos sem liberação']],
     combinado: [['equipe', 'Pendências por servidor e por revisor'], ['naoLib', 'Não liberados, com a etapa da minuta'], ['retirados', 'Retirados de pauta'], ['mesa', 'Em mesa e vindos de sessão anterior']],
+    chegadas: [['porDia', 'Chegadas por dia'], ['urgentes', 'Com urgência ou prioridade'], ['porTarefa', 'Por tarefa de chegada'], ['demais', 'Demais chegadas']],
     acordaos: [['resultado', 'Julgados por resultado'], ['assinar', 'Assinar inteiro teor'], ['movimentos', 'Lançar movimentações'], ['aguardando', 'Ainda em "Aguardando a sessão"'], ['concluidos', 'Fora das tarefas de sessão'], ['retirados', 'Retirados e adiados']]
   };
 
@@ -59,6 +60,16 @@
     }).then(function () { status(''); desenhar(); }, function (e) { status(e.message || String(e), true); desenhar(); });
   }
 
+  /* 0.86.13 · chegadas: registro do site (90 dias) e o da extensão neste Chrome; o período só filtra */
+  function lerChegadas() {
+    if (S.cheg) return Promise.resolve();
+    return Promise.all([
+      api('/api/pauta?chegadas=1').then(function (j) { return j.registros || []; }, function () { return []; }),
+      chrome.storage.local.get('muta-chegadas').then(function (o) { return o['muta-chegadas'] || []; }, function () { return []; })
+    ]).then(function (v) { S.cheg = v[0].concat(v[1]); });
+  }
+  function mudarTipo(t) { S.tipo = t; if (t !== 'chegadas' && S.itens == null && S.sessoes.length) { lerPauta(); return; } if (t === 'chegadas') { if (!S.ref) S.ref = hoje(); status('Lendo as chegadas…'); lerChegadas().then(function () { status(''); desenhar(); }); } desenhar(); }
+
   /* ---------- conferência no PJe (só leitura; feita pelo service worker, como a ronda) ---------- */
   function cnjs() {
     var L = (S.itens || []).map(function (i) { return i.cnj; });
@@ -84,6 +95,9 @@
 
   /* ---------- opções ---------- */
   function pintarOpcoes() {
+    var ch = S.tipo === 'chegadas';
+    $('rm-f-pauta').hidden = ch; $('rm-pje').hidden = ch; $('rm-per').hidden = !ch;
+    if (ch) { Array.prototype.forEach.call(document.querySelectorAll('[data-per]'), function (b) { b.classList.toggle('on', b.dataset.per === S.per); }); $('rm-ref').value = S.ref || hoje(); }
     var sel = $('rm-pauta'), h = hoje();
     sel.innerHTML = S.sessoes.length ? S.sessoes.map(function (s) {
       return '<option value="' + esc(s.date) + '"' + (s.date === S.data ? ' selected' : '') + '>' + esc(dataBr(s.date)) + (s.date === h ? ' · hoje' : s.date > h ? ' · próxima' : ' · realizada') + (s.processos ? ' · ' + s.processos + ' proc.' : '') + '</option>';
@@ -137,10 +151,10 @@
           (f[2] != null ? '<span class="mini"><i style="width:' + f[2] + '%"></i></span><span class="pc">' + f[2] + '%</span>' : '') + '</div>';
       }).join('') + '</header>';
   }
-  function hero(titulo, kpis, barra) {
+  function hero(titulo, kpis, barra, meta) {
     var s = S.sessoes.find(function (x) { return x.date === S.data; }) || {};
-    return '<header class="hero"><div class="g">' + (ARTE.cover || '') + '</div><div class="top"><div><div class="kick">Pauta de julgamento · Turma Regional de MS</div><h1>' + titulo + '</h1><div class="rule"></div>' +
-      '<div class="sub">Sessão de ' + esc(dataBr(S.data)) + (s.hora ? ', ' + esc(s.hora) : '') + (S.idPje ? ' · ID ' + esc(S.idPje) : '') + '<br>Gabinete do Des. Fed. Carlos Muta · gerado em ' + esc(hora(new Date().toISOString())) + '</div></div>' +
+    return '<header class="hero"><div class="g">' + (ARTE.cover || '') + '</div><div class="top"><div><div class="kick">' + (meta ? esc(meta.kick) : 'Pauta de julgamento · Turma Regional de MS') + '</div><h1>' + titulo + '</h1><div class="rule"></div>' +
+      '<div class="sub">' + (meta ? meta.sub : 'Sessão de ' + esc(dataBr(S.data)) + (s.hora ? ', ' + esc(s.hora) : '') + (S.idPje ? ' · ID ' + esc(S.idPje) : '') + '<br>Gabinete do Des. Fed. Carlos Muta · gerado em ' + esc(hora(new Date().toISOString()))) + '</div></div>' +
       '<div class="logo">' + (ARTE.logo || '') + '</div></div><div class="kpis">' + kpis.map(function (k) { return '<div><b' + (k[3] ? ' class="' + k[3] + '"' : '') + '>' + esc(k[0]) + '</b><small>' + esc(k[1]) + '</small><i>' + esc(k[2] || '') + '</i></div>'; }).join('') + '</div>' + (barra || '') + '</header>';
   }
   function barraDupla(a, b, ra, rb) {
@@ -237,16 +251,51 @@
       '. "Fora das tarefas de sessão" = saiu delas (acórdão assinado ou movimentado). Resultado: Controle de pauta do Ex Officio.');
   }
 
-  var COR = { votos: '#0b4552', minutas: '#162f6b', combinado: '#173f3d', acordaos: '#174e7f' }; /* a faixa do alto das páginas, na cor do relatório */
+  function rotPer() {
+    var P = D.periodo(S.per, S.ref);
+    if (S.per === 'dia') return dataBr(P.de);
+    if (S.per === 'mes') { var m = ['janeiro', 'fevereiro', 'março', 'abril', 'maio', 'junho', 'julho', 'agosto', 'setembro', 'outubro', 'novembro', 'dezembro']; return m[+P.de.slice(5, 7) - 1] + ' de ' + P.de.slice(0, 4); }
+    return dataBr(P.de) + ' a ' + dataBr(P.ate);
+  }
+  function docChegadas() {
+    var R = D.chegadas({ registros: S.cheg || [], per: S.per, ref: S.ref }), n = 0, h = '', uteis = R.porDia.filter(function (d) { var w = new Date(d[0] + 'T12:00:00Z').getUTCDay(); return w && w < 6; }).length || 1;
+    var k = [[R.total, 'Chegaram', S.per === 'dia' ? 'no dia' : 'no período'], [R.urgentes.length, 'Com urgência', 'ou prioridade', R.urgentes.length ? 'nl' : ''], [R.porTarefa.length, 'Tarefas', 'de chegada'],
+      [S.per === 'dia' ? (R.porDia[0] ? R.porDia[0][1] : 0) : (R.total / uteis).toFixed(1).replace('.', ','), S.per === 'dia' ? 'No dia' : 'Por dia útil', 'média'], [R.demais.length, 'Demais', 'sem urgência']];
+    h += hero('<b>Chegadas</b> ao gabinete', k, '', { kick: 'Chegadas ao gabinete · Turma Regional de MS', sub: 'Período: ' + esc(rotPer()) + '<br>Gabinete do Des. Fed. Carlos Muta · gerado em ' + esc(hora(new Date().toISOString())) });
+    var mx = Math.max.apply(null, R.porDia.map(function (d) { return d[1]; }).concat([1]));
+    if (cap('porDia') && S.per !== 'dia') h += sec(++n, 'Chegadas por dia', R.total + ' processos', '<div class="dias">' + R.porDia.map(function (d) {
+      var w = ['dom', 'seg', 'ter', 'qua', 'qui', 'sex', 'sáb'][new Date(d[0] + 'T12:00:00Z').getUTCDay()];
+      return '<div title="' + esc(dataBr(d[0])) + ': ' + d[1] + (d[2] ? ', ' + d[2] + ' com urgência' : '') + '"><b>' + (d[1] || '') + '</b><i style="height:' + (100 * d[1] / mx).toFixed(1) + '%"><u style="height:' + (d[1] ? 100 * d[2] / d[1] : 0).toFixed(1) + '%"></u></i><span>' + (S.per === 'mes' ? d[0].slice(8) : w + ' ' + d[0].slice(8, 10)) + '</span></div>';
+    }).join('') + '</div>');
+    var tab = function (L) {
+      if (!L.length) return '<p class="vz">Nenhum processo.</p>';
+      return '<table class="ch"><thead><tr><th>' + (S.per === 'dia' ? 'Hora' : 'Chegada') + '</th><th>Processo</th><th>Urgência / prioridade</th><th>Tarefa</th><th>Cartão no PJe</th></tr></thead><tbody>' + L.map(function (x) {
+        return '<tr><td class="it">' + esc(S.per === 'dia' ? hora(x.em).slice(-5) : dataBr(x.dia).slice(0, 5)) + '</td><td>' + esc(x.cnj) + '</td><td>' + esc((x.motivos || []).join(', ')) + '</td><td>' + esc(x.tarefa) + '</td><td class="t">' + esc(String(x.texto || '').slice(0, 160)) + '</td></tr>';
+      }).join('') + '</tbody></table>';
+    };
+    if (cap('urgentes')) h += sec(++n, 'Com urgência ou prioridade', R.urgentes.length + ' processos', tab(R.urgentes));
+    if (cap('porTarefa')) h += sec(++n, 'Por tarefa de chegada', R.porTarefa.length + ' tarefas', barras(R.porTarefa, R.total).replace('<th>Resultado</th>', '<th>Tarefa</th>'));
+    if (cap('demais')) h += sec(++n, 'Demais chegadas', R.demais.length + ' processos', tab(R.demais));
+    return h + nota('Chegadas registradas pela HERO18810 na lista de tarefas do PJe (registro do site, guardado por 90 dias, e o deste Chrome). Só entra o que apareceu na lista com a extensão ligada. Urgência: pelo texto do cartão (liminar, tutela, efeito suspensivo, saúde, prioridade) e pelo que a ficha já tiver; confira no processo.');
+  }
+
+  var COR = { votos: '#0b4552', minutas: '#162f6b', combinado: '#173f3d', acordaos: '#174e7f', chegadas: '#4a3a12' }; /* a faixa do alto das páginas, na cor do relatório */
   function desenhar() {
     pintarOpcoes();
     var band = 'data:image/svg+xml,' + encodeURIComponent(ARTE.band || '<svg xmlns="http://www.w3.org/2000/svg"/>');
-    var tit = { votos: 'SITUAÇÃO DOS VOTOS', minutas: 'MINUTAS', combinado: 'VOTOS E MINUTAS', acordaos: 'ACÓRDÃOS' }[S.tipo];
-    $('rm-page').textContent = '@page{size:A4;margin:19mm 14mm 13mm;@top-center{content:"PAUTA DE ' + dataBr(S.data) + ' · ' + tit + ' · GAB. A";background-color:' + COR[S.tipo] + ';background-image:url("' + band + '");background-size:100% 100%;color:#fff;font:600 6.8pt "Fira Sans","Segoe UI",Calibri,Arial,sans-serif;letter-spacing:.14em;height:9mm;vertical-align:middle}' +
+    var tit = { votos: 'SITUAÇÃO DOS VOTOS', minutas: 'MINUTAS', combinado: 'VOTOS E MINUTAS', acordaos: 'ACÓRDÃOS', chegadas: 'CHEGADAS AO GABINETE' }[S.tipo], ch = S.tipo === 'chegadas';
+    $('rm-page').textContent = '@page{size:A4;margin:19mm 14mm 13mm;@top-center{content:"' + (ch ? tit + ' · ' + rotPer().toUpperCase() : 'PAUTA DE ' + dataBr(S.data) + ' · ' + tit) + ' · GAB. A";background-color:' + COR[S.tipo] + ';background-image:url("' + band + '");background-size:100% 100%;color:#fff;font:600 6.8pt "Fira Sans","Segoe UI",Calibri,Arial,sans-serif;letter-spacing:.14em;height:9mm;vertical-align:middle}' +
       '@bottom-left{content:"Gab. A – Turma Regional de MS · HERO18810";font:7pt "Fira Sans","Segoe UI",Calibri,Arial,sans-serif;color:#8a9498}@bottom-right{content:counter(page) " / " counter(pages);font:600 7pt "Fira Sans","Segoe UI",Calibri,Arial,sans-serif;color:#5b666a}}' +
       '@page:first{margin-top:12mm;@top-center{content:none;background:none}}';
-    document.title = 'Pauta de ' + dataBr(S.data) + ' – ' + { votos: 'Situação dos votos', minutas: 'Minutas', combinado: 'Votos e minutas', acordaos: 'Acórdãos' }[S.tipo];
+    document.title = ch ? 'Chegadas ao gabinete – ' + rotPer() : 'Pauta de ' + dataBr(S.data) + ' – ' + { votos: 'Situação dos votos', minutas: 'Minutas', combinado: 'Votos e minutas', acordaos: 'Acórdãos' }[S.tipo];
     var p = $('rm-papel');
+    if (ch) {
+      if (!S.cheg) { p.innerHTML = '<div class="doc"><p class="vz">Lendo as chegadas…</p></div>'; return; }
+      NOTA = ''; p.innerHTML = '<div class="doc" data-f="chegadas">' + docChegadas() + '</div>';
+      var nc = $('rm-nota'); if (nc) { nc.hidden = !NOTA; nc.querySelector('div').innerHTML = NOTA; }
+      try { history.replaceState(null, '', '?tipo=chegadas&per=' + S.per + '&ref=' + (S.ref || hoje())); } catch (e) {}
+      return;
+    }
     if (!S.itens) { p.innerHTML = '<div class="doc"><p class="vz">Lendo a pauta do aplicativo…</p></div>'; return; }
     if (!S.itens.length) { p.innerHTML = '<div class="doc"><p class="vz">A pauta de ' + esc(dataBr(S.data)) + ' não tem processos no aplicativo.</p></div>'; return; }
     NOTA = '';
@@ -258,13 +307,17 @@
   /* ---------- eventos ---------- */
   document.addEventListener('change', function (e) {
     var t = e.target;
-    if (t.name === 'tipo') { S.tipo = t.value; desenhar(); }
+    if (t.name === 'tipo') mudarTipo(t.value);
+    else if (t.id === 'rm-ref') { S.ref = t.value || hoje(); desenhar(); }
     else if (t.id === 'rm-pauta') { S.data = t.value; lerPauta(); }
     else if (t.dataset && t.dataset.cap) { S.caps[S.tipo + t.dataset.cap] = t.checked; desenhar(); }
   });
   document.addEventListener('click', function (e) {
     var b = e.target.closest && e.target.closest('[data-rm]');
     if (b) { var a = b.dataset.rm; if (a === 'tarefa') conferirTarefa(); else if (a === 'painel') lerPainel(); else if (a === 'localizar') localizar(); return; }
+    var pb = e.target.closest && e.target.closest('[data-per]'); if (pb) { S.per = pb.dataset.per; desenhar(); return; }
+    var nv = e.target.closest && e.target.closest('[data-nav]');
+    if (nv) { var P = D.periodo(S.per, S.ref || hoje()), dd = +nv.dataset.nav, base = new Date((dd > 0 ? P.ate : P.de) + 'T12:00:00Z'); base = new Date(base.getTime() + dd * 864e5); S.ref = base.toISOString().slice(0, 10); desenhar(); return; }
     if (e.target.id === 'rm-imprimir') window.print();
   });
 
@@ -273,5 +326,5 @@
   status('Lendo as pautas do aplicativo…');
   /* só do gestor (o mesmo critério do botão no Monitoramento) */
   api('/api/login').then(function (j) { if (!j || !j.gestor) throw new Error('Relatórios do Monitoramento: só do gestor.'); })
-    .then(lerSessoes).then(lerPauta, function (e) { status(e.message || String(e), true); $('rm-papel').innerHTML = '<div class="doc"><p class="vz">' + esc(e.message || e) + '</p></div>'; });
+    .then(lerSessoes).then(function () { if (S.tipo === 'chegadas') { mudarTipo('chegadas'); return; } return lerPauta(); }, function (e) { status(e.message || String(e), true); $('rm-papel').innerHTML = '<div class="doc"><p class="vz">' + esc(e.message || e) + '</p></div>'; });
 })();

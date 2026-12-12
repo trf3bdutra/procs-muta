@@ -16,10 +16,15 @@
     <label><input type="radio" name="tipo" value="minutas"><span>Minutas</span></label>
     <label><input type="radio" name="tipo" value="combinado"><span>Votos e minutas (compacto)</span></label>
     <label><input type="radio" name="tipo" value="acordaos"><span>Acórdãos</span></label>
+    <label><input type="radio" name="tipo" value="chegadas"><span>Chegadas ao gabinete</span></label>
   </fieldset>
-  <label class="rm-f">Pauta<select id="rm-pauta" aria-label="Pauta"></select></label>
+  <label class="rm-f" id="rm-f-pauta">Pauta<select id="rm-pauta" aria-label="Pauta"></select></label>
+  <fieldset class="rm-per" id="rm-per" hidden><legend>Período</legend>
+    <div class="rm-seg" role="group" aria-label="Período"><button type="button" data-per="dia">Dia</button><button type="button" data-per="semana">Semana</button><button type="button" data-per="mes">Mês</button></div>
+    <div class="rm-nav"><button type="button" data-nav="-1" aria-label="Período anterior">‹</button><input type="date" id="rm-ref" aria-label="Data de referência"><button type="button" data-nav="1" aria-label="Período seguinte">›</button></div>
+  </fieldset>
   <fieldset class="rm-cap"><legend>Capítulos</legend><div id="rm-caps"></div></fieldset>
-  <fieldset class="rm-pje"><legend>Conferência no PJe</legend>
+  <fieldset class="rm-pje" id="rm-pje"><legend>Conferência no PJe</legend>
     <div id="rm-fontes" class="rm-fontes"></div>
     <div class="rm-bts" id="rm-bts"></div>
     <p class="rm-dica">Só leitura: abre as tarefas e o Painel do magistrado como quem consulta. Nada é marcado, salvo nem movimentado. Deixe uma aba do PJe aberta e logada.</p>
