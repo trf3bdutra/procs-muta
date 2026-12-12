@@ -185,7 +185,11 @@
       });
   }
 
-  /* 0.83.13 · gerador de relatórios (Situação dos votos · Minutas · Acórdãos), numa aba da extensão */
+  /* 0.83.13 · gerador de relatórios (Situação dos votos · Minutas · Acórdãos), numa aba da extensão. Só do gestor:
+     o botão aparece só para ele e só se o pacote trouxer o gerador (o pacote público não traz; pacote.py --gestor traz). */
+  var REL_ARQ = null;
+  if (chrome.runtime.getURL) fetch(chrome.runtime.getURL('relatorio-monitoramento.html'), { method: 'HEAD' }).then(function (r) { REL_ARQ = r.ok; }, function () { REL_ARQ = false; }).then(function () { pintar(); });
+  function relatoriosOk() { var S = ses(), e = S && S.estado && S.estado(); return REL_ARQ === true && !!(e && e.gestor); }
   function abrirRelatorio(tipo, data) {
     var u = chrome.runtime.getURL('relatorio-monitoramento.html') + '?tipo=' + tipo + (data ? '&data=' + encodeURIComponent(data) : '');
     if (chrome.tabs && chrome.tabs.create) chrome.tabs.create({ url: u }); else window.open(u, '_blank');
@@ -252,7 +256,7 @@
     /* 0.83.7: "Rondar agora" lê as duas frentes — o Painel do magistrado (voto e liberação pelo resumo) e a tarefa (caixas de liberação) */
     return ligacao(s, v) + (R.msg[d] ? '<p class="status" role="status">' + esc(R.msg[d]) + '</p>' : '') +
       '<div class="rd-c"><button type="button" class="btn solid sm" data-rd="rondar2:' + esc(d) + '"' + (ocupado ? ' disabled' : '') + '>Rondar agora</button>' +
-        '<button type="button" class="btn line sm" data-rd="relatorio:' + esc(d) + '" title="Situação dos votos, Minutas e Acórdãos, para imprimir ou salvar em PDF">Relatórios</button>' +
+        (relatoriosOk() ? '<button type="button" class="btn line sm" data-rd="relatorio:' + esc(d) + '" title="Situação dos votos, Minutas e Acórdãos, para imprimir ou salvar em PDF">Relatórios</button>' : '') +
         (v && R.res[v.id] && R.res[v.id].lidoEm ? '<span class="muted">última ronda ' + esc(hora(R.res[v.id].lidoEm)) + '</span>' : '') + '</div>' +
       (v ? '<span class="rd-eb rd-eb2">No Painel do magistrado</span>' + resultado(v.id) : '') + tarefaHtml(d) +
       (R.diverg[d] && R.diverg[d].length ? listaTar('Liberados no app, sem liberar no PJe', R.diverg[d], true) : '');
@@ -286,7 +290,7 @@
     h += '<details class="rd-outra"' + (R.outro ? ' open' : '') + '><summary>Rondar outra sessão do PJe pelo id</summary>' +
       '<form class="rd-c" data-rd-outra><input name="id" inputmode="numeric" placeholder="id da sessão" aria-label="Id da sessão" value="' + esc(R.outro) + '">' +
       '<button type="submit" class="btn line sm"' + (R.outro && R.rodando[R.outro] ? ' disabled' : '') + '>Rondar agora</button></form>' + (R.outro ? resultado(R.outro) : '') + '</details>';
-    h += '<p class="rd-c"><button type="button" class="lnk" data-rd="relatorio-acordaos:">Relatório de acórdãos das pautas realizadas</button></p>';
+    if (relatoriosOk()) h += '<p class="rd-c"><button type="button" class="lnk" data-rd="relatorio-acordaos:">Relatório de acórdãos das pautas realizadas</button></p>';
     host.innerHTML = h + '<p class="muted rd-rod">Só leitura do PJe: a ronda abre o painel da sessão numa aba de fundo e conta os votos do gabinete; depois abre, um a um, os processos da pauta na tarefa Aguardando a sessão e lê as caixas de liberação. Nada é marcado nem salvo.</p></section>';
     document.dispatchEvent(new CustomEvent('hero:pautas', { detail: { n: A.length } }));
   }

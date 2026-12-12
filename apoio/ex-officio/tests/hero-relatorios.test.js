@@ -67,3 +67,11 @@ test('gerador: página, scripts e botão no Monitoramento; só leitura', () => {
   const arte = ler('extensao/relatorio-arte.js');
   assert.match(arte, /"cover": ?"<svg/); assert.match(arte, /"logo": ?"<svg/);
 });
+
+test('só do gestor: fora do pacote público, botão só para o gestor e com o gerador no pacote', () => {
+  const pac = ler('scripts/extensao/pacote.py');
+  assert.match(pac, /SO_GESTOR = \('relatorio-monitoramento\.html'/);
+  assert.match(pac, /--gestor/);
+  assert.match(ler('extensao/ronda.js'), /function relatoriosOk\(\) \{[^}]*e\.gestor/);
+  assert.match(ler('extensao/relatorio-monitoramento.js'), /só do gestor/);
+});

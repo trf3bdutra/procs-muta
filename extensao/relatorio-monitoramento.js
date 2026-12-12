@@ -267,5 +267,7 @@
   if (!D) { status('Módulo de dados não carregou.', true); return; }
   if (CAPS[S.tipo] === undefined) S.tipo = 'votos';
   status('Lendo as pautas do aplicativo…');
-  lerSessoes().then(lerPauta, function (e) { status(e.message || String(e), true); desenhar(); });
+  /* só do gestor (o mesmo critério do botão no Monitoramento) */
+  api('/api/login').then(function (j) { if (!j || !j.gestor) throw new Error('Relatórios do Monitoramento: só do gestor.'); })
+    .then(lerSessoes).then(lerPauta, function (e) { status(e.message || String(e), true); $('rm-papel').innerHTML = '<div class="doc"><p class="vz">' + esc(e.message || e) + '</p></div>'; });
 })();
