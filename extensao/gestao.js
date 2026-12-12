@@ -331,9 +331,9 @@
      (sustentação oral, videoconferência, preferência) e decisão (dúvida, para assinar, para revisão/liberação, com as ações).
      Clicar no número copia; o ícone ao lado abre o processo na HERO. window.MutaCartao serve também ao monitor.js. */
   var HC_IC={ret:'<path d="M6 6l12 12M18 6L6 18"/>',adi:'<circle cx="12" cy="12" r="8"/><path d="M12 8v4l3 2"/>',inc:'<path d="M12 5v14M5 12h14"/>',
-    duv:'<circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .9-1 1.6V14"/><path d="M12 17.5h.01"/>',ass:'<path d="M4 17c3-1 4-6 7-6s2 4 5 4 3-3 4-4"/><path d="M4 21h16"/>',
-    lib:'<path d="M4 12l16-8-6 16-2.5-6.5z"/>',so:'<path d="M12 4a3 3 0 0 1 3 3v4a3 3 0 0 1-6 0V7a3 3 0 0 1 3-3z"/><path d="M6 11a6 6 0 0 0 12 0M12 17v3"/>',
-    vid:'<rect x="3" y="7" width="12" height="10" rx="1.5"/><path d="M15 11l6-3v8l-6-3z"/>',pref:'<path d="M12 4l2.4 5 5.6.6-4.2 3.8 1.2 5.6L12 16.3 7 19l1.2-5.6L4 9.6 9.6 9z"/>',
+    duv:'<circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .9-1 1.6V14"/><path d="M12 17.5h.01"/>',ass:'<path d="M4 17c3-6 5-9 7-9s0 8 2 8 2-4 4-4 2 3 4 3M4 21h16"/>',
+    lib:'<path d="M4 12l16-8-6 16-2.5-6.5z"/>',so:'<circle cx="12" cy="5" r="2.4"/><path d="M7.6 12.5v-.8a4.4 4.4 0 0 1 8.8 0v.8"/><path d="M4.5 12.5h15l-1.2 2.8H5.7z"/><path d="M8 15.3V20.5h8v-5.2M6 20.5h12"/>',
+    vid:'<rect x="2.5" y="3.5" width="19" height="13" rx="2"/><path d="M10 16.5 9 20.5h6l-1-4M7 20.5h10"/><rect x="5" y="6" width="3.6" height="3.6" rx=".6"/><circle cx="14.5" cy="8.3" r="1.9"/><path d="M11.2 14a3.3 3.3 0 0 1 6.6 0"/>',pref:'<circle cx="7.5" cy="5" r="2.4"/><path d="M3.5 20.5v-6.8a4 4 0 0 1 4-4h.5"/><path d="M11 8.5h8.5v12H11z"/><path d="m15.25 10.6.6 1.25 1.35.2-1 .95.25 1.35-1.2-.65-1.2.65.25-1.35-1-.95 1.35-.2z"/><path d="M13 17h4.5M13 19h3M6.5 14.5l3 2.2 2.4-1.7"/>',
     not:'<path d="M6 16V11a6 6 0 0 1 12 0v5l1.5 2h-15z"/><path d="M10 20.5a2 2 0 0 0 4 0"/>',urg:'<path d="M12 3l9.5 17h-19z"/><path d="M12 10v4M12 17h.01"/>',
     ses:'<rect x="4" y="4" width="16" height="16" rx="2"/><path d="M8 9h8M8 13h8M8 17h5"/>',dil:'<rect x="4" y="4" width="16" height="16" rx="2"/><path d="M8 12l3 3 5-6"/>',
     cheg:'<path d="M7 7l10 10M17 9v8H9"/>',aus:'<path d="M4 11l8-7 8 7v9H4z"/>'};
@@ -425,7 +425,7 @@
   }
   /* 0.83.20 (pedido do gestor) · trilha das etapas (Minutado › Corrigido › Liberado › último passo) só nos cartões que têm
      devolutiva: a decisão a assinar (último passo: Assinatura) e o voto a liberar (último passo: Liberação) */
-  var TR_IC={m:'<path d="M4 20h4L19 9l-4-4L4 16z"/><path d="M13.5 6.5l4 4"/>',c:'<path d="M5 12.5l4.5 4.5L19 7"/>',l:'<path d="M4 12l16-8-6 16-2.5-6.5z"/>',a:'<path d="M4 17c3-1 4-6 7-6s2 4 5 4 3-3 4-4"/><path d="M4 21h16"/>'};
+  var TR_IC={m:'<path d="M4 20h4L19 9l-4-4L4 16z"/><path d="M13.5 6.5l4 4"/>',c:'<path d="M5 12.5l4.5 4.5L19 7"/>',l:'<path d="M4 12l16-8-6 16-2.5-6.5z"/>',a:'<path d="M4 17c3-6 5-9 7-9s0 8 2 8 2-4 4-4 2 3 4 3M4 21h16"/>'};
   function trIc(k){return '<svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+(TR_IC[k]||'')+'</svg>';}
   function trilha(dm,dc,dl,ult){
     var lib=!!dl,cor=!!dc||lib,min=!!dm||cor,dd=function(v){return v?esc(String(v).slice(0,10).split('-').reverse().slice(0,2).join('/')):'—';};
@@ -808,7 +808,7 @@
     POP.style.width=w+'px';POP.style.left=left+'px';POP.style.top=top+'px';POP.style.maxHeight=Math.max(0,vh-top-gap)+'px';
   }
   /* 0.84.3 · linhas do balão no desenho do painel de Notificações do Ex Officio: ícone em quadro, título, texto e o número */
-  var TC_ICO={chegadas:'<path d="M4 13h4l2 3h4l2-3h4"/><path d="M4 13 6.5 5h11L20 13v6H4z"/><path d="M12 3v7m-3-3 3 3 3-3"/>',delib:'<circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.7.3-1 .9-1 1.7M12 17h.01"/>',assinar:'<path d="M4 17c3-1 4-6 7-6s2 4 5 4 3-3 4-4"/><path d="M4 21h16"/>',dil:'<rect x="4" y="4" width="16" height="16"/><path d="m8 12 3 3 5-6"/>'};
+  var TC_ICO={chegadas:'<path d="M4 13h4l2 3h4l2-3h4"/><path d="M4 13 6.5 5h11L20 13v6H4z"/><path d="M12 3v7m-3-3 3 3 3-3"/>',delib:'<circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.7.3-1 .9-1 1.7M12 17h.01"/>',assinar:'<path d="M4 17c3-6 5-9 7-9s0 8 2 8 2-4 4-4 2 3 4 3M4 21h16"/>',dil:'<rect x="4" y="4" width="16" height="16"/><path d="m8 12 3 3 5-6"/>'};
   function tcIco(ico){return TC_ICO[ico]?'<svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">'+TC_ICO[ico]+'</svg>':ico;}
   function popLinha(ir,ico,t,n,sub,cls){
     return '<button type="button" class="tc-l'+(cls?' '+cls:'')+'" data-tc="'+esc(ir)+'"><span class="tc-i" aria-hidden="true">'+tcIco(ico)+'</span><span class="tc-x"><b>'+esc(t)+'</b>'+(sub?'<small>'+esc(sub)+'</small>':'')+'</span>'+(n!=null?'<span class="tc-n">'+n+'</span>':'')+'<span class="tc-s" aria-hidden="true">›</span></button>';

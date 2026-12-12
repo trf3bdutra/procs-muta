@@ -3306,3 +3306,11 @@ html[data-tema=escuro] #gab{--sec-1:#7eaad6;--sec-2:#ad91dc;--sec-3:#dc8dbd;--se
 #gab#gab .hp-ac{border-style:dashed!important;border-radius:50%!important}
 /* 12/12/2026 (pedido do gestor): o que acontece entre as etapas (dúvida, devolutiva) em círculo tracejado; a forma neutra e só o símbolo na cor (0.88.7) */
 #gab#gab#gab .hp-ac[data-hp-ac]{border-style:dashed!important}
+/* 12/12/2026 (pedido do gestor) · grau da pendência, escolhido ao registrar: 1 leve amarelo-claro (resolve rápido, não segura a pauta), 2 média âmbar, 3 grave laranja */
+#gab{--pd-g1:#e7c84a;--pd-g1t:#8a6d0b;--pd-g2:#e0a21b;--pd-g2t:#8f5f05;--pd-g3:#e0661b;--pd-g3t:#a8440b}
+html[data-tema=escuro] #gab{--pd-g1:#f0db7c;--pd-g1t:#f0db7c;--pd-g2:#f2c25a;--pd-g2t:#f2c25a;--pd-g3:#f4a06a;--pd-g3t:#f4a06a}
+#gab .hp-pd-gr{display:inline-grid;place-items:center;min-width:16px;height:16px;margin-right:5px;border-radius:3px;font:700 9.5px/1 ui-monospace,monospace;font-style:normal;color:#3b2a00;vertical-align:1px}
+#gab .hp-pd-gr.g1{background:var(--pd-g1)}#gab .hp-pd-gr.g2{background:var(--pd-g2)}#gab .hp-pd-gr.g3{background:var(--pd-g3);color:#fff}
+#gab .hp-pdc.pd-g1{border-left-color:var(--pd-g1)!important}#gab .hp-pdc.pd-g2{border-left-color:var(--pd-g2)!important}#gab .hp-pdc.pd-g3{border-left-color:var(--pd-g3)!important}
+#gab#gab .hp-sg-tp.pd-g1{color:var(--pd-g1t)!important}#gab#gab .hp-sg-tp.pd-g2{color:var(--pd-g2t)!important}#gab#gab .hp-sg-tp.pd-g3{color:var(--pd-g3t)!important}
+#gab .hp-pd-n select[data-pre-g]{max-width:84px}

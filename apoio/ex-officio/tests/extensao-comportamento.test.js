@@ -611,10 +611,11 @@ test('painel 0.84.8: Decisão da monocrática (título, pronunciamento, hipótes
     await pg.waitForSelector('#gab .hp-pre [data-pre-obj]', { timeout: 5000 });
     await pg.selectOption('#gab .hp-pre [data-pre-obj]', 'Efeito suspensivo');
     await pg.check('#gab .hp-pre [data-pre-urg]');
+    await pg.selectOption('#gab .hp-pre [data-pre-g]', '3'); /* 12/12/2026: grau da pendência escolhido ao registrar */
     await pg.fill('#gab .hp-pre [data-pre-nova]', 'pedido de efeito suspensivo na petição');
     await pg.click('#gab .hp-pre [data-pre-padd]');
     await pg.waitForFunction(() => window.MutaGabinete.V('triagem', 'Urgência') === 'Efeito suspensivo', null, { timeout: 5000 });
-    assert.match(String(await pg.evaluate(() => window.MutaGabinete.V('triagem', 'O que falta sanar'))), /\[Apreciação · Efeito suspensivo\] pedido de efeito suspensivo/);
+    assert.match(String(await pg.evaluate(() => window.MutaGabinete.V('triagem', 'O que falta sanar'))), /\[Apreciação · Efeito suspensivo\] \{3\} pedido de efeito suspensivo/);
     await pg.waitForSelector('#gab .hp-urgq.on.urg', { timeout: 5000 });
     assert.match(await pg.textContent('#gab .hp-urgq'), /pendente · efeito suspensivo/);
     await foto('jul-urg.png');
