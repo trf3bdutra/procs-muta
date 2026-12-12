@@ -311,6 +311,9 @@ function marcarEtapa(i) {
   else return;
   agendar(500); render();
 }
+/* 0.84.3 · avatar como o do Ex Officio: duas letras (nome e sobrenome, ou as duas primeiras do nome único) */
+function iniciais2(v) { var p = S(v).split(/\s+/).filter(Boolean); return p.length > 1 ? (p[0][0] + p[p.length - 1][0]).toUpperCase() : p.length ? p[0].slice(0, 2).toUpperCase() : '—'; }
+function primeiroNome(v) { return S(v).split(/\s+/).filter(Boolean)[0] || ''; }
 function iniciais(v) { var p = S(v).split(/\s+/).filter(Boolean); return p.length ? (p[0][0] + (p.length > 1 ? p[p.length - 1][0] : '')).toUpperCase() : '—'; }
 function diasDesde(v) { var m = /^(\d{4})-(\d{2})-(\d{2})/.exec(S(v)) || /^(\d{2})\/(\d{2})\/(\d{4})/.exec(S(v)); if (!m) return null; var d = m[1].length === 4 ? new Date(+m[1], m[2] - 1, +m[3]) : new Date(+m[3], m[2] - 1, +m[1]); return Math.max(0, Math.floor((Date.now() - d) / 864e5)); }
 function cabeca(s) {
@@ -496,12 +499,14 @@ function faixaUsuario(s) {
   var ajustes=$('pv-ajustes');if(ajustes&&t.contains(ajustes))t0.appendChild(ajustes);
   /* 0.83.14: a Comunicação mora na pílula do cabeçalho (gestao.js › gestaoNaFaixa); guarda o botão antes de refazer a faixa */
   var comBtn=$('tab-del');if(comBtn&&t.contains(comBtn))t0.appendChild(comBtn);
-  t.innerHTML = '<div class="hero-cmt-brand" aria-label="HERO18810 · TRF3 Gabinete CMT"><svg class="hero-cmt-star" aria-hidden="true" fill="currentColor" viewBox="0 0 64 72"><path d="M31 0v18c0 7-5 12-12 12H0l8-8h9c6 0 10-4 10-10V4zM33 72V54c0-7 5-12 12-12h19l-8 8h-9c-6 0-10 4-10 10v8zM0 34h18c7 0 12 5 12 12v18l-8-8v-9c0-6-4-10-10-10H4zM64 38H46c-7 0-12-5-12-12V8l8 8v9c0 6 4 10 10 10h8z"/></svg><div class="hero-cmt-identity"><span>TRF3 · GABINETE CMT</span><strong>HERO <em>18810</em></strong></div></div><button type="button" id="tu-sino" class="tu-n tu-profile-trigger tu-profile-notif" aria-haspopup="dialog" aria-controls="tu-pop" aria-expanded="false" aria-label="Perfil">'+(on?'<i class="tu-av">'+esc(iniciais(s.usuario))+'</i><span class="tu-profile-name">'+esc(s.usuario)+'</span>':'<span class="tu-profile-name">Entrar</span>')+SV('<path d="m6 9 6 6 6-6"/>',11)+'<b class="tu-profile-count"></b></button><span class="tu-pje" id="tu-pje-slot"></span>' +
+  t.innerHTML = '<div class="hero-cmt-brand" aria-label="HERO18810 · TRF3 Gabinete CMT"><svg class="hero-cmt-star" aria-hidden="true" fill="currentColor" viewBox="0 0 64 72"><path d="M31 0v18c0 7-5 12-12 12H0l8-8h9c6 0 10-4 10-10V4zM33 72V54c0-7 5-12 12-12h19l-8 8h-9c-6 0-10 4-10 10v8zM0 34h18c7 0 12 5 12 12v18l-8-8v-9c0-6-4-10-10-10H4zM64 38H46c-7 0-12-5-12-12V8l8 8v9c0 6 4 10 10 10h8z"/></svg><div class="hero-cmt-identity"><span>TRF3 · GABINETE CMT</span><strong>HERO <em>18810</em></strong></div></div><button type="button" id="tu-sino" class="tu-n tu-profile-trigger tu-profile-notif" aria-haspopup="dialog" aria-controls="tu-pop" aria-expanded="false" aria-label="'+(on?'Perfil e ajustes de '+esc(s.usuario):'Entrar')+'">'+(on?'<i class="tu-av">'+esc(iniciais2(s.usuario))+'</i><span class="tu-profile-name">'+esc(primeiroNome(s.usuario))+'</span>':'<span class="tu-profile-name">Entrar</span>')+'<b class="tu-profile-count"></b></button><span class="tu-pje" id="tu-pje-slot"></span>' +
+    /* 0.84.3 · como no Ex Officio: atualizar tudo e tema, em ícones, antes do usuário */
+    (on ? q('data-tu-atu', 'Atualizar tudo (prontuário, notificações e diligências)', '<path d="M20 11a8 8 0 1 0-2.3 5.7"/><path d="M20 4v7h-7"/>') : '') +
     q('data-tema-tu', 'Tema claro ou escuro', '<path d="M12 3a9 9 0 1 0 9 9 7 7 0 0 1-9-9z"/>');
   var utils=document.createElement('div');utils.className='hero-header-utilities';
-  var tema=t.querySelector('[data-tema-tu]'),perfil=$('tu-sino');
+  var tema=t.querySelector('[data-tema-tu]'),atu=t.querySelector('[data-tu-atu]'),perfil=$('tu-sino');
   if(on&&s.perfil==='desembargador'){var cmt=document.createElement('a');cmt.className='hero-cmt-shortcut';cmt.href='https://www.gabinete-cmt.com/cmt/';cmt.target='_blank';cmt.rel='noopener noreferrer';cmt.title='Abrir painel do desembargador';cmt.setAttribute('aria-label',cmt.title);cmt.textContent='CMT';utils.appendChild(cmt);}
-  if(comBtn&&on)utils.appendChild(comBtn);if(tema)utils.appendChild(tema);if(ajustes)utils.appendChild(ajustes);if(perfil)utils.appendChild(perfil);t.appendChild(utils);
+  if(comBtn&&on)utils.appendChild(comBtn);if(atu)utils.appendChild(atu);if(tema)utils.appendChild(tema);if(ajustes)utils.appendChild(ajustes);if(perfil)utils.appendChild(perfil);t.appendChild(utils);
   var sl = $('tu-pje-slot'); if (sl && pb) { if (!PJE_CASA) { PJE_CASA = document.createComment('pje-bar'); pb.parentNode.insertBefore(PJE_CASA, pb); } sl.appendChild(pb); }
   var brand=t.querySelector('.hero-cmt-brand');
   if(brand&&sl&&pb){
@@ -518,7 +523,11 @@ function faixaUsuario(s) {
   if (b.hasAttribute('data-sair')) { gravarJa().catch(function () {}).then(function () { ses.sair(); }); }
   else if (b.dataset.g === 'atualizar') { gravarJa().catch(function () {}).then(function () { carregar(true); }); }
   else if (b.hasAttribute('data-tu-ctl')) { var u=ses.estado(); if(u.estado==='on'&&u.gestor&&window.MutaAbas)window.MutaAbas.ir('ctl'); }
-  else if (b.hasAttribute('data-tema-tu')) { var tb = $('pje-tema'); if (tb) tb.click(); } }); })();
+  else if (b.hasAttribute('data-tema-tu')) { var tb = $('pje-tema'); if (tb) tb.click(); }
+  /* 0.84.3 · atualizar tudo, como o ↻ do Ex Officio: grava o pendente e relê o prontuário aberto, as notificações, as diligências e os alertas */
+  else if (b.hasAttribute('data-tu-atu')) { b.classList.add('girando'); setTimeout(function () { b.classList.remove('girando'); }, 900);
+    (G.cnj ? gravarJa().catch(function () {}).then(function () { return carregar(true); }) : Promise.resolve()).catch(function () {});
+    if (window.MutaGestao && MutaGestao.atualizar) MutaGestao.atualizar(); if (window.MutaAlertas && MutaAlertas.lerFontesNot) MutaAlertas.lerFontesNot(); } }); })();
 /* assunto detalhado logo abaixo do assunto: o do Caput (lote) e, na falta, o da ficha, incluído aqui pelo ícone */
 function adAcao(a) {
   if (a === 'ed') { G.adEd = true; render(); var t = $('pm-ad-tx'); if (t) { t.focus(); t.setSelectionRange(t.value.length, t.value.length); } return; }

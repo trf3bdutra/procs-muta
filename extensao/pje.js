@@ -54,7 +54,7 @@
       mostrar(numero, 'PJe: ' + (classe ? classe + ' ' : '') + numero + tela, 'on');
       porContexto(reg);
     } else {
-      mostrar(numero, 'PJe: ' + numero + (k === atual ? '' : ' · acompanhamento desligado'), k === atual ? 'on' : 'pausa');
+      mostrar(numero, 'PJe: ' + numero + (k === atual ? '' : ' · o painel não está seguindo o PJe (está noutro processo)'), k === atual ? 'on' : 'pausa');
     }
   }
   /* sem registro da aba (página recarregada, extensão atualizada): pede aos quadros que informem de novo */
@@ -189,7 +189,7 @@
       if (seguir.checked && ultimoPje && Muta.chaveProcesso(ultimoPje) !== chave) {
         seguir.checked = false;
         try { localStorage.setItem(PREF, '0'); } catch (e) {}
-        mostrar(ultimoPje, 'PJe: ' + ultimoPje + ' · acompanhamento desligado (prontuário escolhido na lista)', 'pausa');
+        mostrar(ultimoPje, 'PJe: ' + ultimoPje + ' · o painel deixou de seguir o PJe (prontuário escolhido à mão)', 'pausa');
       }
     }
   };
