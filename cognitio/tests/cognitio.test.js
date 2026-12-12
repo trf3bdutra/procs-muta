@@ -340,7 +340,7 @@ test('Triagem, Seleção Prévia e Monocráticas compartilham indicadores contex
  assert.match(metrics,/cogTemPendencia/);
  assert.ok(metrics.includes('q.split(/\\s+/)'),'a busca deve separar termos por espaços');
  assert.match(metrics,/cogSelecaoData/);
- assert.match(metrics,/banco de reserva/i);
+ assert.match(metrics,/cogSelecaoFaixa\(cogSelecaoData\(\)\)/);assert.match(html,/function cogSelecaoFaixa\(P\)[\s\S]{0,800}Banco de reserva/);
  assert.match(html,/cogWorkspaceMetrics\(k,base,soTarefa,P\)/);
 });
 
@@ -374,7 +374,7 @@ test('indicadores da triagem acompanham a subaba e os filtros da lista (Triados 
  const start=html.indexOf('function cogWorkspaceMetrics('),end=html.indexOf('\n}\n',start)+2;
  assert.ok(start>0&&end>start);
  const st=o=>o.st,ctx={nz:s=>String(s||''),LS:{get:(k,d)=>d===undefined?'':d},cogTriBase:()=>{throw Error('não deve recalcular o recorte quando a lista visível foi informada');},cogTriStatusUi:st,cogTemPendencia:()=>false,atTri:()=>true,nf:n=>String(n),esc:s=>s,cogTriStatus:()=>true,
-  cogWorkspaceMetric:(r,n)=>'['+r+':'+n+']'};
+  cogWorkspaceMetric:(r,n)=>'['+r+':'+n+']',cogFunilFaixa:()=>''};
  const f=new Function(...Object.keys(ctx),html.slice(start,end)+';return cogWorkspaceMetrics;')(...Object.values(ctx));
  const visiveis=[{st:'Triado'},{st:'Triado'}];
  const out=f('triagem',[{st:'A triar'},{st:'Triado'},{st:'Triado'}],'',visiveis);
