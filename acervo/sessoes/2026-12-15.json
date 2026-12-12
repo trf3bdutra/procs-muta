@@ -3,7 +3,7 @@
  "versao": 1,
  "nome": "15/12/2026",
  "date": "2026-12-15",
- "atualizadoEm": "2026-12-12T11:50:48.900Z",
+ "atualizadoEm": "2026-12-12T11:50:56.376Z",
  "itens": [
   {
    "cnj": "5007018-67.2024.4.03.6000",
@@ -5446,7 +5446,7 @@
    "resultado": "",
    "dataMinuta": "2026-12-03",
    "dataCorrecao": "2026-12-11",
-   "dataLiberacao": "",
+   "dataLiberacao": "2026-12-12",
    "obs": "",
    "ctl": {
     "resJulg": "Proposta: apelação da autora pela nulidade do processo administrativo 012518/2021 do DETRAN/MS e por dano moral. O processo administrativo 012518/2021 é de trânsito: cancelou a CNH da autora com base nas infrações R449363619 e RA80961549, de 30/07/2020 (sentença ID 277095410). Paradigma: não há precedente direto do Relator; aplicar os temas indicados.",
@@ -5462,8 +5462,8 @@
      ],
      "obsGeral": "Sentença improcedente (ID 277095410); apelação (ID 277095424); contrarrazões (ID 277095429)."
     },
-    "editadoPor": "Bruno",
-    "editadoEm": "2026-12-11T23:53:17.261Z",
+    "editadoPor": "Bruno · painel CMT",
+    "editadoEm": "2026-12-12T11:50:56.376Z",
     "lote": {
      "id": "1512-2s",
      "item": 108,
