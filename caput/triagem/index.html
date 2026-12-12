@@ -2451,11 +2451,11 @@ D.addEventListener('click', (e) => { const b = e.target.closest('[data-cgses],[d
 setInterval(() => { if (ABA !== 'chefia' || D.hidden) return; if ($('#cg-cal')) pintaCal(); }, 2000);
 
 /* Novos módulos: preservação das funções anteriores */
-let CG_CHEFIA_ABA='escopo';
+let CG_CHEFIA_ABA='acervo';
 function equipeAtual(){ try { const s=SES(), e=s && (typeof s.equipe==='function'?s.equipe():s.equipe); return Array.isArray(e)?e:[]; } catch(e){ return []; } }
 function montarChefia(){
   const alvo=$('#cg-regras'); if(!alvo||!W.CMTRegrasGerais) return;
-  W.CMTRegrasGerais.embutir(alvo,{ motor:M, abrirMotor:telaMotor, pagina:'chefia', aba:CG_CHEFIA_ABA, abas:['escopo','destino','pronunciamento','acervo','etiquetas'],
+  W.CMTRegrasGerais.embutir(alvo,{ motor:M, abrirMotor:telaMotor, pagina:'chefia', aba:CG_CHEFIA_ABA, abas:['pronunciamento','acervo'],
     contagem:()=>{ const o={}; (FONTE||((core()||{}).rows)||[]).forEach(r=>{const t=String(r.tarefa_atual||'').trim();if(t)o[t]=(o[t]||0)+1;}); return o; },
     aoGravarEscopo:(j)=>{ ESCOPO={triar:(j.triar||[]).map(x=>[x.tarefa,x.motivo||'']),ignorar:j.ignorar||{},lido:true}; montaEscopo(); construir(); toast('Escopo da triagem atualizado.'); }
   });
@@ -2664,10 +2664,10 @@ function cgHeroV(){
 function cgHeroDl(){
   setTimeout(cgHeroV,0);const v=CG_HERO_V&&CG_HERO_V!=='…'?'v'+CG_HERO_V:'';
   return '<details class="cg-hdl"><summary class="btn" title="Extensão HERO18810 para o Chrome (painel lateral no PJe)">⬇ HERO18810 <span class="cg-hdl-v" data-hero-v>'+v+'</span></summary>'+
-    '<div class="cg-hdl-m" role="menu" aria-label="Pacotes da extensão HERO18810">'+
-    '<a role="menuitem" href="/extensao/muta-pje.zip" download="muta-pje.zip"><b>Pacote padrão</b><small>da equipe · endereço público · <span data-hero-v>'+v+'</span></small></a>'+
-    '<a role="menuitem" href="/api/acesso?pacote=gestor"><b>Pacote do desenvolvedor</b><small>só o gestor · com o Monitoramento e os relatórios · <span data-hero-v>'+v+'</span></small></a>'+
-    '<p>Os dois saem juntos, a cada publicação, com a mesma versão. Instalar: descompacte, abra chrome://extensions, ative o Modo do desenvolvedor e use Carregar sem compactação. Para atualizar, <b>atualizar-muta.cmd</b> na pasta da extensão (no pacote do desenvolvedor, o download abre no navegador, com o seu login).</p></div></details>';
+    /* 0.87.1 (pedido do gestor): um pacote só, o mesmo para todos; o login decide o que cada um vê */
+    '<div class="cg-hdl-m" role="menu" aria-label="Extensão HERO18810">'+
+    '<a role="menuitem" href="/extensao/muta-pje.zip" download="muta-pje.zip"><b>Baixar a extensão</b><small>pacote único da equipe · <span data-hero-v>'+v+'</span></small></a>'+
+    '<p>Instalar: descompacte, abra chrome://extensions, ative o Modo do desenvolvedor e use Carregar sem compactação. Para atualizar, <b>atualizar-muta.cmd</b> na pasta da extensão. O que cada pessoa vê (Monitoramento, relatórios) depende do login.</p></div></details>';
 }
 document.addEventListener('click',e=>{document.querySelectorAll('details.cg-hdl[open]').forEach(d=>{if(!d.contains(e.target))d.open=false;});});
 function vCoordenacao(){
@@ -3970,7 +3970,7 @@ const PAPEL_TXT = { principal: 'principal (em andamento)', complementar: 'comple
 function abrirAcervo(aba) {
   IMP = { log: '', bad: false, ocupado: false, lidos: null, papeis: {}, aba: aba || 'atu' };
   const tab = (k, t) => '<button type="button" role="tab" data-ia-aba="' + k + '">' + t + '</button>';
-  const g = gaveta('<div class="gv-h ia-h"><div><span class="k">Acervo processual</span><h2>Acervo fonte e regras</h2></div><div class="ia-met" id="ia-met"></div><button type="button" class="btn ia-x" data-ia="fechar" aria-label="Fechar">×</button></div><nav class="ia-abas" role="tablist" aria-label="Seções">' + tab('atu', 'Atualizar e importar') + tab('mapa', 'Mapa e regras') + '</nav><div class="gv-c" id="ia-c"></div><div class="gv-c" id="ia-mapa" hidden><div id="ia-mapa-c"></div><div class="ia-rg-h" id="ia-rg-h"><span class="k">Regras gerais</span><p>As regras que se apoiam no mapa: escopo da triagem, destino, pronunciamentos e pendências, acervo fonte, pautas e equipe.</p></div><div id="ia-rg"></div></div><div class="gv-f" id="ia-f"></div>', () => { if (IMP && IMP.rgOk && W.CMTRegrasGerais) { try { W.CMTRegrasGerais.fechar(); } catch (e) {} } IMP = null; if ($('#cg-regras')) setTimeout(montarChefia, 0); });
+  const g = gaveta('<div class="gv-h ia-h"><div><span class="k">Acervo processual</span><h2>Acervo fonte e regras</h2></div><div class="ia-met" id="ia-met"></div><button type="button" class="btn ia-x" data-ia="fechar" aria-label="Fechar">×</button></div><nav class="ia-abas" role="tablist" aria-label="Seções">' + tab('atu', 'Atualizar e importar') + tab('mapa', 'Mapa e regras') + '</nav><div class="gv-c" id="ia-c"></div><div class="gv-c" id="ia-mapa" hidden><div id="ia-mapa-c"></div><div class="ia-rg-h" id="ia-rg-h"></div><div id="ia-rg"></div></div><div class="gv-f" id="ia-f"></div>', () => { if (IMP && IMP.rgOk && W.CMTRegrasGerais) { try { W.CMTRegrasGerais.fechar(); } catch (e) {} } IMP = null; if ($('#cg-regras')) setTimeout(montarChefia, 0); });
   g.classList.add('gaveta-ac');
   g.addEventListener('click', (e) => { const ab = e.target.closest('[data-ia-aba]'); if (ab) { iaAba(ab.dataset.iaAba); return; }
     const rr = e.target.closest('[data-ia-rg]'); if (rr) { iaAba('mapa', rr.dataset.iaRg); return; }
@@ -3993,12 +3993,28 @@ function iaAba(a, rgAba) { if (!IMP) return; const irRg = a === 'rg'; if (irRg) 
   g.querySelectorAll('[data-ia-aba]').forEach((b) => b.setAttribute('aria-selected', String(b.dataset.iaAba === a)));
   $('#ia-c').hidden = a !== 'atu'; $('#ia-f').hidden = a !== 'atu'; $('#ia-mapa').hidden = a !== 'mapa';
   if (a !== 'mapa') return;
+  if (rgAba) { IMP.rgPref = rgAba; IMP.rgKey = ''; if ((rgAba === 'acervo' || rgAba === 'pronunciamento') && IMP.mapa) { IMP.mapa.sel = null; IMP.mapa.path = null; } }
   pintaMapa();
-  if ((!IMP.rgOk || rgAba) && W.CMTRegrasGerais) { IMP.rgOk = true; if (rgAba) IMP.rgAba = rgAba;
-    W.CMTRegrasGerais.embutir($('#ia-rg'), { motor: M, abrirMotor: telaMotor, pagina: 'triagem', aba: IMP.rgAba || 'escopo',
-      contagem: () => { const o = {}; (FONTE || ((core() || {}).rows) || []).forEach((r) => { const t = String(r.tarefa_atual || '').trim(); if (t) o[t] = (o[t] || 0) + 1; }); return o; },
-      aoGravarEscopo: (j) => { ESCOPO = { triar: (j.triar || []).map((x) => [x.tarefa, x.motivo || '']), ignorar: j.ignorar || {}, lido: true }; montaEscopo(); construir(); render(); if (IMP) pintaMapa(); toast('Escopo da triagem atualizado: ' + nf(U.length) + ' processos em triagem.'); } }); }
+  if (irRg) { IMP.rgPref = 'acervo'; if (IMP.mapa) { IMP.mapa.sel = null; IMP.mapa.path = null; } IMP.rgKey = ''; pintaMapa(); }
   if (irRg || rgAba) setTimeout(() => { const r = $('#ia-rg-h'); if (r) r.scrollIntoView({ block: 'start', behavior: 'smooth' }); }, 60); }
+/* painel inferior do Mapa e regras (12/12/2026, pedido do gestor): na visão geral, as regras do acervo (Acervo fonte e pronunciamentos);
+   numa via (percurso), o destino provável e os pronunciamentos; numa tarefa, as regras dela — o escopo da triagem só das tarefas do PJe
+   daquela estação e, nas tarefas de entrada e de triagem, também o destino provável e as regras de etiquetas (que saíram da Chefia).
+   Calendário, equipe, designação, produtividade e sessão nova ficam onde estavam (Caput e Coordenação). */
+function iaRegras() { if (!IMP || !W.CMTRegrasGerais || !MAPA) return; const st = IMP.mapa || {}, id = st.sel, M = MAPA, via = st.path != null ? M.flows[st.path] : null;
+  const tri = id && (ESCOPO.triar || []).some((x) => mapaNo(x[0]) === id), entrada = id && mapaFaixa(M, id) === 0;
+  /* tarefas de entrada e de triagem: escopo, destino provável e etiquetas; demais tarefas: escopo; vias (percursos): destino e pronunciamentos; visão geral: acervo */
+  const abas = id ? (entrada || tri ? ['escopo', 'destino', 'etiquetas'] : ['escopo']) : via ? ['destino', 'pronunciamento'] : ['acervo', 'pronunciamento'];
+  let aba = IMP.rgPref && abas.indexOf(IMP.rgPref) >= 0 ? IMP.rgPref : abas[0];
+  const key = (id || '') + '|' + abas.join(',') + '|' + aba; if (IMP.rgKey === key && $('#ia-rg .rg')) return; IMP.rgKey = key;
+  const hh = $('#ia-rg-h'); if (hh) hh.innerHTML = id ? '<span class="k">Regras da tarefa</span><p><b>' + esc(M.nodes[id][2]) + '</b> — o escopo da triagem das tarefas do PJe desta estação' + (abas.length > 1 ? ', o destino provável e as regras de etiquetas' : '') + '. Volte à visão geral para as regras do acervo.</p>'
+    : via ? '<span class="k">Regras da via</span><p><b>' + esc(via[0]) + '</b> — o destino provável (caminho, candidatos e prontos) e os pronunciamentos. As regras de cada tarefa aparecem ao escolhê-la no mapa.</p>'
+    : '<span class="k">Regras do acervo</span><p>Acervo fonte (entrada, saída, arquivo e históricos) e pronunciamentos. As regras da triagem ficam nas tarefas de entrada e de triagem e nas vias, ao escolhê-las no mapa.</p>';
+  W.CMTRegrasGerais.embutir($('#ia-rg'), { motor: M, abrirMotor: telaMotor, pagina: 'triagem', aba, abas, etiquetasAdmin: true,
+    soTarefas: id ? (t) => mapaNo(t) === id : null,
+    contagem: () => { const o = {}; (FONTE || ((core() || {}).rows) || []).forEach((r) => { const t = String(r.tarefa_atual || '').trim(); if (t) o[t] = (o[t] || 0) + 1; }); return o; },
+    aoGravarEscopo: (j) => { ESCOPO = { triar: (j.triar || []).map((x) => [x.tarefa, x.motivo || '']), ignorar: j.ignorar || {}, lido: true }; montaEscopo(); construir(); render(); if (IMP) pintaMapa(); toast('Escopo da triagem atualizado: ' + nf(U.length) + ' processos em triagem.'); } });
+  IMP.rgOk = true; }
 
 /* ---------- Mapa do acervo: o Mapa de tarefas da Enciclopédia (apoio/enciclopedia.json › mapaFluxos) com a contagem da fonte ---------- */
 /* cada nó do mapa ↔ tarefas do PJe (nome na fonte); o que não casa fica em "Fora do mapa" */
@@ -4044,10 +4060,10 @@ function pintaMapa() { const h = $('#ia-mapa-c'); if (!h || !IMP) return;
     det = '<div class="iam-det" style="--c:' + MAPA_COR[mapaFaixa(M, id)] + '"><p class="k">' + esc((M.lanes[mapaFaixa(M, id)] || [])[4] || '') + '</p><h3>' + esc(M.nodes[id][2]) + ' <em>' + nf(C.c[id] || 0) + ' na fonte</em></h3>' +
       '<div class="iam-g"><div><p class="k">Vem de</p>' + (ins.map((x) => chip(x.a, x.l)).join('') || '<span class="m">sem entrada no mapa</span>') + '</div><div><p class="k">Segue para</p>' + (outs.map((x) => chip(x.b, x.l)).join('') || '<span class="m">sem saída no mapa</span>') + '</div>' +
       '<div><p class="k">Tarefas do PJe na fonte</p>' + (tarefas.map((x) => '<span class="m">' + esc(x[0]) + ' · <b>' + nf(x[1]) + '</b></span>').join('') || '<span class="m">nenhuma agora</span>') + '</div>' +
-      '<div><p class="k">Regras ligadas</p><span class="m">' + (ent ? '● tarefa de <b>entrada</b>: conta como chegada (Monitoramento e relatório de chegadas)' : '○ não é tarefa de entrada: não conta como chegada') + '</span><span class="m">' + (tri ? '● no <b>escopo da triagem</b> (Regras gerais › Escopo da triagem)' : '○ fora da triagem' + (ign && ign.motivo ? ': ' + esc(ign.motivo) : '')) + '</span><button type="button" class="lnk" data-ia-rg="' + (tri || ign ? 'escopo' : 'acervo') + '">Ver a regra ›</button></div></div></div>'; }
+      '<div><p class="k">Regras ligadas</p><span class="m">' + (ent ? '● tarefa de <b>entrada</b>: conta como chegada (Monitoramento e relatório de chegadas)' : '○ não é tarefa de entrada: não conta como chegada') + '</span><span class="m">' + (tri ? '● no <b>escopo da triagem</b> (Regras gerais › Escopo da triagem)' : '○ fora da triagem' + (ign && ign.motivo ? ': ' + esc(ign.motivo) : '')) + '</span><button type="button" class="lnk" data-ia-rg="escopo">Ver as regras da tarefa ›</button></div></div></div>'; }
   h.innerHTML = '<p class="iam-int">O Mapa de tarefas e os percursos guiados da Enciclopédia do Compendium, com a contagem atual da fonte em cada tarefa. É a base das regras do acervo: entrada, triagem, destino e saída. Clique numa tarefa para ver de onde vem, para onde segue e as regras ligadas a ela.</p>' +
     '<div class="iam">' + lado + '<div class="iam-palco">' + det + svg + '</div></div>' +
-    (foraL.length ? '<details class="card iam-fora"><summary><b>Fora do mapa</b> · ' + nf(foraL.reduce((a, x) => a + x[1], 0)) + ' processos em ' + foraL.length + ' tarefa(s) da fonte que o Mapa de tarefas não tem</summary><div>' + foraL.map((x) => '<span class="m">' + esc(x[0]) + ' · <b>' + nf(x[1]) + '</b></span>').join('') + '</div></details>' : ''); }
+    (foraL.length ? '<details class="card iam-fora"><summary><b>Fora do mapa</b> · ' + nf(foraL.reduce((a, x) => a + x[1], 0)) + ' processos em ' + foraL.length + ' tarefa(s) da fonte que o Mapa de tarefas não tem</summary><div>' + foraL.map((x) => '<span class="m">' + esc(x[0]) + ' · <b>' + nf(x[1]) + '</b></span>').join('') + '</div></details>' : '');; iaRegras(); }
 function mapaClique(b) { const st = IMP && IMP.mapa; if (!st) return; const v = b.dataset.iam;
   if (v === 'geral') { st.path = st.sel = null; } else if (/^path:/.test(v)) { const i = +v.slice(5); st.path = st.path === i ? null : i; st.sel = null; } else if (/^no:/.test(v)) { const id = v.slice(3); st.sel = st.sel === id && st.path == null ? null : id; st.path = null; }
   pintaMapa(); }
@@ -4161,7 +4177,7 @@ async function rodarDataJud() { const P = PM(); if (!IMP || !P || !P.gravar) ret
   } catch (e) { if (IMP) { IMP.djRodando = false; dj('Não rodou o DataJud: ' + ((e && e.message) || e), true); } } }
 /* 0.86.4 · pedido à HERO pela ponte do site (extensao/ponte-site.js): window.postMessage, sem o id da extensão */
 function heroPonte(tipo, dados, ms) { return new Promise((ok, falha) => {
-  if (!D.documentElement.getAttribute('data-hero-ponte')) { falha(new Error('a HERO (pacote do desenvolvedor) não está ativa nesta página; instale ou atualize e recarregue')); return; }
+  if (!D.documentElement.getAttribute('data-hero-ponte')) { falha(new Error('a HERO não está ativa nesta página; instale ou atualize a extensão e recarregue')); return; }
   const id = 'hp' + Date.now() + Math.random().toString(36).slice(2);
   const fim = (m) => { clearTimeout(t); W.removeEventListener('message', ouvir); m.erro ? falha(m.erro) : ok(m.r); };
   const ouvir = (ev) => { const m = ev.data; if (ev.source === W && m && m.heroPonte === 'resposta' && m.id === id) fim({ r: m.resultado }); };
@@ -4205,7 +4221,7 @@ $('#bt-regras').addEventListener('click', () => { if (!PM() || !(M() && M().CMTS
 $('#bt-acervo').addEventListener('click', () => { if (!PM()) { toast('O motor ainda está abrindo; tente em instantes.', true); return; } abrirAcervo(); });
 D.addEventListener('click', (e) => {
  const regra=e.target.closest('[data-cg-regra]'); if(regra){abrirRegras(regra.dataset.cgRegra);return;}
- const ch=e.target.closest('[data-cg-chefia]'); if(ch){const k=ch.dataset.cgChefia||'escopo'; if(/^(equipe|designacao|produtividade)$/.test(k)){CG_COORD_ABA=k;ir('coordenacao');} else {CG_CHEFIA_ABA=k;ir('chefia');} return;}
+ const ch=e.target.closest('[data-cg-chefia]'); if(ch){const k=ch.dataset.cgChefia||'acervo'; if(/^(equipe|designacao|produtividade)$/.test(k)){CG_COORD_ABA=k;ir('coordenacao');} else if(/^(escopo|destino|etiquetas)$/.test(k)){abrirAcervo('mapa');} else {CG_CHEFIA_ABA=k;ir('chefia');} return;}
  const go=e.target.closest('[data-cg-go]'); if(go){ir(go.dataset.cgGo);return;}
  const url=e.target.closest('[data-cg-url]'); if(url){ /* dentro do Ex Officio, o endereço do Ex Officio abre na página de fora (não um Ex Officio dentro do Caput) */ const alvo=url.dataset.cgUrl; if(W.parent!==W&&/^\/(?:(?:office|exofficio)\/)?#/.test(alvo)){ try{ W.top.location.hash=alvo.split('#')[1]||''; return; }catch(x){} } W.location.href=alvo;return;}
  if(e.target.closest('[data-cg-acervo]')){$('#bt-acervo').click();return;}

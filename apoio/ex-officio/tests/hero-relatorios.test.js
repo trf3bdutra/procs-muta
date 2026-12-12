@@ -94,35 +94,32 @@ test('gerador: página, scripts e botão no Monitoramento; só leitura', () => {
   assert.match(arte, /"cover": ?"<svg/); assert.match(arte, /"logo": ?"<svg/);
 });
 
-test('só do gestor: fora do pacote público, botão só para o gestor e com o gerador no pacote', () => {
+test('pacote único (0.87.1): o Monitoramento e os relatórios vão no pacote de todos; o login decide; botão de relatórios só do gestor', () => {
   const pac = ler('scripts/extensao/pacote.py');
-  assert.match(pac, /SO_GESTOR = \('relatorio-monitoramento\.html'/);
-  assert.match(pac, /--gestor/);
+  assert.doesNotMatch(pac, /SO_GESTOR|limpar_publico|atualizar-dev/);
   assert.match(ler('extensao/ronda.js'), /function relatoriosOk\(\) \{[^}]*e\.gestor/);
   assert.match(ler('extensao/relatorio-monitoramento.js'), /só do gestor/);
 });
 
-test('pacote público sem o Monitoramento: nada do gestor no zip nem referência a arquivo ausente (0.83.15)', () => {
+test('pacote único: tudo no zip, sem referência a arquivo ausente (0.87.1)', () => {
   const { execFileSync } = require('node:child_process');
   const os = require('node:os');
   const raiz = path.resolve(__dirname, '../../..');
   const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'hero-pac-'));
-  const pub = path.join(dir, 'pub.zip'), ges = path.join(dir, 'ges.zip');
+  const pub = path.join(dir, 'pub.zip');
   try {
     execFileSync('python3', ['scripts/extensao/pacote.py', '--saida', pub], { cwd: raiz, stdio: 'pipe' });
-    execFileSync('python3', ['scripts/extensao/pacote.py', '--gestor', '--saida', ges], { cwd: raiz, stdio: 'pipe' });
   } catch (e) { if (/No module|not found|ENOENT/.test(String(e.stderr || e.message))) return; throw e; }
   const lista = z => execFileSync('python3', ['-c', 'import sys,zipfile;print("\\n".join(zipfile.ZipFile(sys.argv[1]).namelist()))', z]).toString().split('\n');
-  const ler = (z, f) => execFileSync('python3', ['-c', 'import sys,zipfile;sys.stdout.write(zipfile.ZipFile(sys.argv[1]).read(sys.argv[2]).decode())', z, f]).toString();
-  const so = ['monitor.js', 'ronda.js', 'ronda-fundo.js', 'ronda-sessao.js', 'relatorio-monitoramento.html', 'relatorio-arte.js'];
-  const lp = lista(pub), lg = lista(ges);
-  so.forEach(f => { assert.ok(!lp.includes(f), f + ' no pacote público'); assert.ok(lg.includes(f), f + ' fora do pacote do gestor'); });
-  assert.ok(lp.includes('autos-fundo.js') && lp.includes('pje-abrir.js'));
-  const man = JSON.parse(ler(pub, 'manifest.json'));
-  assert.ok(!JSON.stringify(man).includes('colegiado-frontend'));
-  assert.ok(!/ronda-fundo/.test(ler(pub, 'fundo.js')));
+  const lerZ = (z, f) => execFileSync('python3', ['-c', 'import sys,zipfile;sys.stdout.write(zipfile.ZipFile(sys.argv[1]).read(sys.argv[2]).decode())', z, f]).toString();
+  const lp = lista(pub);
+  ['monitor.js', 'ronda.js', 'ronda-fundo.js', 'ronda-sessao.js', 'relatorio-monitoramento.html', 'relatorio-arte.js', 'autos-fundo.js', 'pje-abrir.js'].forEach(f => assert.ok(lp.includes(f), f + ' fora do pacote'));
+  assert.ok(JSON.stringify(JSON.parse(lerZ(pub, 'manifest.json'))).includes('colegiado-frontend'), 'o leitor da sessão vai no pacote');
+  assert.match(lerZ(pub, 'fundo.js'), /ronda-fundo/);
+  assert.deepEqual(JSON.parse(lerZ(pub, 'pacote.json')), { tipo: 'padrao', versao: JSON.parse(ler('extensao/manifest.json')).version });
+  assert.match(lerZ(pub, 'atualizar-muta.cmd'), /extensao\/muta-pje\.zip/);
   lp.filter(f => /\.html$/.test(f) && !f.includes('/')).forEach(h => {
-    const t = ler(pub, h);
+    const t = lerZ(pub, h);
     (t.match(/<script src="([^"]+)"/g) || []).map(s => s.slice(13, -1)).filter(s => !/^https?:/.test(s)).forEach(s => assert.ok(lp.includes(s), h + ' pede ' + s));
   });
   fs.rmSync(dir, { recursive: true, force: true });
@@ -135,29 +132,16 @@ test('nota metodológica só no painel do gerador, fora do relatório impresso (
   assert.doesNotMatch(js, /class="nota"/);
 });
 
-test('pacotes sincronizados: padrão e desenvolvedor do mesmo commit, download do desenvolvedor só ao gestor (0.83.19)', () => {
-  const { execFileSync } = require('node:child_process');
-  const os = require('node:os');
-  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'hero-sinc-'));
-  const pub = path.join(dir, 'pub.zip'), ges = path.join(dir, 'ges.zip');
-  try {
-    execFileSync('python3', ['scripts/extensao/pacote.py', '--saida', pub], { cwd: raiz, stdio: 'pipe' });
-    execFileSync('python3', ['scripts/extensao/pacote.py', '--gestor', '--saida', ges], { cwd: raiz, stdio: 'pipe' });
-  } catch (e) { if (/No module|not found|ENOENT/.test(String(e.stderr || e.message))) return; throw e; }
-  const lerZ = (z, f) => execFileSync('python3', ['-c', 'import sys,zipfile;sys.stdout.write(zipfile.ZipFile(sys.argv[1]).read(sys.argv[2]).decode())', z, f]).toString();
-  const v = JSON.parse(ler('extensao/manifest.json')).version;
-  assert.deepEqual(JSON.parse(lerZ(pub, 'pacote.json')), { tipo: 'padrao', versao: v });
-  assert.deepEqual(JSON.parse(lerZ(ges, 'pacote.json')), { tipo: 'desenvolvedor', versao: v });
-  assert.match(lerZ(ges, 'atualizar-muta.cmd'), /api\/acesso\?pacote=gestor/, 'o atualizador do desenvolvedor baixa pelo navegador, com login');
-  assert.match(lerZ(pub, 'atualizar-muta.cmd'), /extensao\/muta-pje\.zip/);
-  fs.rmSync(dir, { recursive: true, force: true });
+test('pacote único na publicação: o endereço antigo do desenvolvedor entrega o mesmo zip, só ao gestor (0.87.1)', () => {
   const wf = ler('.github/workflows/vercel-caput.yml');
-  assert.match(wf, /pacote\.py --gestor --saida site\/api\/_hero-gestor\.zip/, 'o do desenvolvedor fica fora de site\/public');
-  assert.match(wf, /p\['versao'\]==g\['versao'\]==/, 'a publicação para se as versões não baterem');
+  assert.doesNotMatch(wf, /pacote\.py --gestor/);
+  assert.match(wf, /cp site\/public\/extensao\/muta-pje\.zip site\/api\/_hero-gestor\.zip/);
+  assert.match(wf, /p\['tipo'\]=='padrao'/, 'a publicação para se a versão não bater');
   assert.match(wf, /"api\/acesso\.js":\{"maxDuration":60,"includeFiles":"api\/_hero-gestor\.\*"\}/);
   const ac = ler('apoio/ex-officio/api/acesso.js');
   assert.match(ac, /req\.query\.pacote !== undefined\) \{\n\s+const u = L\.quem\(req\); if \(!u \|\| !L\.gestor\(u\)\) return res\.status\(403\)/);
   const cap = ler('caput/triagem/index.html');
-  assert.match(cap, /function cgHeroDl\(\)/); assert.match(cap, /href="\/api\/acesso\?pacote=gestor"/); assert.match(cap, /href="\/extensao\/muta-pje\.zip"/);
+  assert.match(cap, /function cgHeroDl\(\)/); assert.doesNotMatch(cap, /href="\/api\/acesso\?pacote=gestor"/); assert.match(cap, /href="\/extensao\/muta-pje\.zip"/);
+  assert.ok(!fs.existsSync(path.join(raiz, 'scripts/extensao/atualizar-dev.cmd')));
   assert.match(ler('extensao/alertas.js'), /getURL\('pacote\.json'\)/); assert.match(ler('extensao/saude.js'), /getURL\('pacote\.json'\)/);
 });

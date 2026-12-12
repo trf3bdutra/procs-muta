@@ -167,12 +167,13 @@ test('Produção: Conformidade em Revisão e Gerador; Indicar dúvida e Encaminh
   assert.doesNotMatch(c, /comandoRevisao\(caixa, r\.itens\)/);
 });
 
-/* 0.83.14 · Comunicação na pílula do cabeçalho; Monitoramento (ou Controle de pauta) no lugar de Diligências; Diligências no rodapé;
+/* 0.83.14 · Comunicação na pílula do cabeçalho (0.87: Diligências junto dela; rodapé por modo);
    seletor da pauta de referência na aba Pautas, com o atalho para o Controle de pauta do Ex Officio */
 test('Cabeçalho e rodapé da HERO; pauta de referência no Monitoramento', () => {
   const g = ler('extensao/gestao.js'), gb = ler('extensao/gabinete.js'), mon = ler('extensao/monitor.js'), r = ler('extensao/ronda.js');
-  assert.match(g, /var no=mon\?\['tab-mon','Monitoramento'\]:\['tab-pauta','Controle de pauta'\]/);
-  assert.match(g, /\['tab-pront','tab-min','tab-acervo','tab-dil'\]/, 'Diligências no rodapé, sem Pauta'); assert.match(g, /pa\.hidden=!q\.on\|\|mon/, 'quem vê o Monitoramento não tem o botão Pauta');
+  /* 0.87: rodapé por modo (Processo | Gabinete); Diligências no cabeçalho, junto do sino */
+  assert.match(g, /\['tab-pront','tab-min','tab-acervo','tab-gab','tab-cl','tab-mon'\]/, 'rodapé com os botões dos dois modos');
+  assert.match(g, /function modo\(m\)/); assert.match(gb, /if\(dilBtn&&on\)\{dilBtn\.classList\.add\('tu-dil'\);utils\.appendChild\(dilBtn\);\}/); assert.match(g, /pa\.hidden=!q\.on\|\|mon/, 'quem vê o Monitoramento não tem o botão Pauta');
   assert.match(g, /document\.querySelector\('#tu-main \.hero-header-utilities'\)/); assert.match(gb, /if\(comBtn&&on\)utils\.appendChild\(comBtn\)/);
   assert.match(mon, /https:\/\/www\.gabinete-cmt\.com\/#controle:' \+ esc\(ref\)/);
   assert.doesNotMatch(mon, /localStorage\.getItem\('hero-mon-ref'\)/, 'a pauta de referência começa sempre na próxima');

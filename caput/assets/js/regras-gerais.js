@@ -119,15 +119,17 @@
     Object.keys(E.ignorar || {}).forEach(function (g) { (E.ignorar[g].tarefas || []).forEach(function (t) { if (!todas[nzT(t)]) todas[nzT(t)] = t; }); });
     var n = function (t) { var k = nzT(t), s = 0; Object.keys(C).forEach(function (x) { if (nzT(x) === k) s += C[x]; }); return s; };
     var linha = function (t) { var l = lugar(t); return '<div class="rg-li' + (ST.mud[nzT(t)] ? ' mud' : '') + '"><span>' + esc(t) + '</span><span class="q">' + nf(n(t)) + '</span><select data-rg-t="' + esc(t) + '" aria-label="Destino da tarefa ' + esc(t) + '">' + opcoes(l) + '</select></div>'; };
-    var nc = Object.keys(todas).map(function (k) { return todas[k]; }).filter(function (t) { return !lugar(t); }).sort(function (a, b) { return n(b) - n(a); });
-    var tri = (E.triar || []).map(function (x) { return x.tarefa; }).sort(function (a, b) { return n(b) - n(a); });
+    /* ctx.soTarefas (12/12/2026): o Mapa do acervo mostra só as tarefas do PJe de uma estação do mapa */
+    var so = typeof ST.ctx.soTarefas === 'function' ? ST.ctx.soTarefas : function () { return true; };
+    var nc = Object.keys(todas).map(function (k) { return todas[k]; }).filter(function (t) { return !lugar(t) && so(t); }).sort(function (a, b) { return n(b) - n(a); });
+    var tri = (E.triar || []).map(function (x) { return x.tarefa; }).filter(so).sort(function (a, b) { return n(b) - n(a); });
     var tot = tri.reduce(function (s, t) { return s + n(t); }, 0);
-    var foraT = 0, foraN = 0; Object.keys(E.ignorar || {}).forEach(function (g) { (E.ignorar[g].tarefas || []).forEach(function (t) { foraT++; foraN += n(t); }); });
-    var h = '<div class="rg-sum"><span><b>' + nf(tot) + '</b>processos entram<small>' + nf(tri.length) + ' tarefa(s)</small></span><span><b>' + nf(foraN) + '</b>ficam fora<small>' + nf(foraT) + ' tarefa(s) em ' + Object.keys(E.ignorar || {}).length + ' grupo(s)</small></span><span class="' + (nc.length ? 'av' : '') + '"><b>' + nf(nc.length) + '</b>tarefa(s) sem classificação<small>' + (nc.length ? 'decida abaixo' : 'tudo classificado') + '</small></span></div>' +
+    var foraT = 0, foraN = 0, gs = 0; Object.keys(E.ignorar || {}).forEach(function (g) { var L = (E.ignorar[g].tarefas || []).filter(so); if (L.length) gs++; L.forEach(function (t) { foraT++; foraN += n(t); }); });
+    var h = '<div class="rg-sum"><span><b>' + nf(tot) + '</b>processos entram<small>' + nf(tri.length) + ' tarefa(s)</small></span><span><b>' + nf(foraN) + '</b>ficam fora<small>' + nf(foraT) + ' tarefa(s) em ' + gs + ' grupo(s)</small></span><span class="' + (nc.length ? 'av' : '') + '"><b>' + nf(nc.length) + '</b>tarefa(s) sem classificação<small>' + (nc.length ? 'decida abaixo' : 'tudo classificado') + '</small></span></div>' +
       '<p class="rg-n">Entra na triagem só o processo cuja tarefa do PJe está em “entra na triagem”; sem tarefa, fica fora. A contagem é do acervo carregado neste navegador. Mude o destino de uma tarefa no seletor e grave.</p>';
     if (nc.length) h += '<div class="rg-card"><b>Não classificadas<small>' + nf(nc.length) + ' tarefa(s)</small></b>' + nc.map(linha).join('') + '</div>';
     h += '<div class="rg-card"><b>Entram na triagem<small>' + nf(tri.length) + ' tarefa(s) · ' + nf(tot) + ' processos</small></b>' + tri.map(linha).join('') + '<div class="rg-add"><input type="text" id="rg-nova" placeholder="Incluir tarefa pelo nome exato do PJe" aria-label="Nova tarefa"><button type="button" class="rg-btn" data-rg="incluir">Incluir na triagem</button></div></div>';
-    Object.keys(E.ignorar || {}).forEach(function (g) { var L = (E.ignorar[g].tarefas || []).slice().sort(function (a, b) { return n(b) - n(a); });
+    Object.keys(E.ignorar || {}).forEach(function (g) { var L = (E.ignorar[g].tarefas || []).filter(so).sort(function (a, b) { return n(b) - n(a); }); if (!L.length) return;
       h += '<details class="rg-card rg-dt"' + (L.some(function (t) { return ST.mud[nzT(t)]; }) ? ' open' : '') + '><summary><b>Fora · ' + esc(GRUPOS[g] || g) + '<small>' + esc(E.ignorar[g].motivo || '') + ' · ' + nf(L.length) + ' tarefa(s) · ' + nf(L.reduce(function (s, t) { return s + n(t); }, 0)) + ' processos</small></b></summary>' + L.map(linha).join('') + '</details>'; });
     return h; }
   function vDestino() {

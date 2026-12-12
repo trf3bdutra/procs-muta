@@ -22,13 +22,13 @@ test('só lê no PJe e marca leitura incompleta', () => {
   assert.ok(src.includes('incompleto = true'));
 });
 
-test('ponte do site: só gabinete-cmt.com, só os tipos permitidos, nos dois pacotes certos', () => {
+test('ponte do site: só gabinete-cmt.com, só os tipos permitidos, no pacote único', () => {
   const man = JSON.parse(ler('extensao/manifest.json'));
   const cs = man.content_scripts.find((c) => c.js.includes('ponte-site.js'));
   assert.ok(cs && cs.all_frames && cs.matches.every((u) => /gabinete-cmt\.com/.test(u)));
   const p = ler('extensao/ponte-site.js');
   assert.ok(p.includes("var PODE = { 'hero-acervo-pje': 1 }") && p.includes('ev.source !== window'));
-  assert.match(ler('scripts/extensao/pacote.py'), /'acervo-pje-fundo\.js', 'ponte-site\.js'\)/);
+  assert.doesNotMatch(ler('scripts/extensao/pacote.py'), /SO_GESTOR/, '0.87.1: pacote único, a ponte vai para todos (o Caput, que a usa, é só do gestor)');
   assert.ok(ler('extensao/fundo.js').includes("importScripts('acervo-pje-fundo.js')"));
 });
 
