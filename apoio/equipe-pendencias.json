@@ -4356,7 +4356,61 @@
    "razao": "",
    "atualizadoEm": "2026-12-12T01:22:14.795Z",
    "atualizadoPor": "Bruno"
+  },
+  {
+   "id": "pen-mxjqcznmpjdk",
+   "creator": "",
+   "criadoEm": "2026-12-12T01:22:40.641Z",
+   "_rev": 1,
+   "atualizadoEm": "2026-12-12T01:22:40.641Z",
+   "atualizadoPor": "",
+   "origem": "intercor",
+   "origemChave": "int:2026-12-15:54193168620264039999",
+   "title": "Intercorrência (retirado de pauta) · 5419316-86.2026.4.03.9999 · item 71",
+   "description": "Retirado de pauta, conforme o Controle de Pauta",
+   "assignee": "Maria Eduarda",
+   "urgency": "Alta",
+   "dueDate": "",
+   "numero": "5419316-86.2026.4.03.9999",
+   "sessao": "2026-12-15",
+   "stage": "todo"
+  },
+  {
+   "id": "pen-mxjqcznmrv7b",
+   "creator": "",
+   "criadoEm": "2026-12-12T01:22:40.641Z",
+   "_rev": 1,
+   "atualizadoEm": "2026-12-12T01:22:40.641Z",
+   "atualizadoPor": "",
+   "origem": "intercor",
+   "origemChave": "int:2026-12-15:00008365920014036000",
+   "title": "Intercorrência (retirado de pauta) · 0000836-59.2001.4.03.6000 · item 85",
+   "description": "Retirado de pauta: Sem procuração",
+   "assignee": "José",
+   "urgency": "Alta",
+   "dueDate": "",
+   "numero": "0000836-59.2001.4.03.6000",
+   "sessao": "2026-12-15",
+   "stage": "todo"
+  },
+  {
+   "id": "pen-mxjqcznmw37b",
+   "creator": "",
+   "criadoEm": "2026-12-12T01:22:40.641Z",
+   "_rev": 1,
+   "atualizadoEm": "2026-12-12T01:22:40.641Z",
+   "atualizadoPor": "",
+   "origem": "intercor",
+   "origemChave": "int:2026-12-15:50330881120264030000",
+   "title": "Intercorrência (retirado de pauta) · 5033088-11.2026.4.03.0000 · item 169",
+   "description": "Retirado de pauta, conforme o Controle de Pauta",
+   "assignee": "Victor",
+   "urgency": "Alta",
+   "dueDate": "",
+   "numero": "5033088-11.2026.4.03.0000",
+   "sessao": "2026-12-15",
+   "stage": "todo"
   }
  ],
- "atualizadoEm": "2026-12-12T01:22:14.795Z"
+ "atualizadoEm": "2026-12-12T01:22:40.641Z"
 }
