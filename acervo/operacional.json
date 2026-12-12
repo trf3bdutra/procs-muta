@@ -6,7 +6,7 @@
   "arquivo": "acervo/fonte.json",
   "chave": "processo"
  },
- "atualizado_em": "2026-12-12T08:45:33.868Z",
+ "atualizado_em": "2026-12-12T08:46:38.510Z",
  "registros": [
   {
    "processo": "0000011-75.2025.4.03.6000",
@@ -94853,7 +94853,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-11T19:19:43.000Z"
+    "atualizado_em": "2026-12-12T08:46:38.509Z"
    },
    "triagem": {
     "Urgência": "",
@@ -94905,10 +94905,12 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Destino - Confirmado em": "2026-12-12",
+    "Destino - Confirmado por": "Bruno"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -94945,6 +94947,10 @@
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
     "sessoes": []
+   },
+   "controles": {
+    "Monocrática - Atualizado por": "Bruno",
+    "Monocrática - Atualizado em": "2026-12-12"
    }
   },
   {
