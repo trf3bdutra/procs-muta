@@ -119,3 +119,31 @@ function pintarTabs(){var repLabel=document.getElementById('rep-acv-label');if(r
 
 window.MutaFontes = { conformidadeFicha:conformidadeFicha,vinculoApi:vinculoApi,botaoVinculo:botaoVinculo,contextoCaso:contextoCaso,rankDetalhado:rankDetalhado, estadoPesquisa:estadoPesquisa, atualizarPesquisa:atualizarPesquisa, pintarTabs:pintarTabs, botaoMaterial:botaoMaterial, rank:rank, contexto:contexto, scopeHTML:scopeHTML, lerEditor:lerEditor, base: base, blocos: blocos, porLinhas: porLinhas, secoesDeTexto: secoesDeTexto, pronto: function () { return D; } };
 })();
+
+/* 0.89.1 (pedido do gestor) · a pesquisa do Repertório na faixa do pé, como a Conformidade: a lupa num quadro, a parte do
+   Repertório (Todos, Precedentes, Parágrafos, Modelos) numa lista, a busca e, recolhidos atrás da seta, os filtros e os
+   relacionados. A lista só aciona as mesmas abas de antes (#hero-rep-header-tabs), que saem da faixa do cabeçalho. */
+(function(){
+  var IDS=['panel-acervo','panel-par','panel-modelos'],K='hero-rep-dock',fila=false;
+  function abas(){return Array.prototype.slice.call(document.querySelectorAll('#hero-rep-header-tabs > button'));}
+  function atual(){var L=abas();for(var i=0;i<L.length;i++)if(L[i].getAttribute('aria-selected')==='true')return i;return -1;}
+  function aberto(){try{return localStorage.getItem(K)==='1';}catch(e){return false;}}
+  function monta(){
+    IDS.forEach(function(id){var p=document.getElementById(id);if(!p)return;var f=p.querySelector('.hero-rep-search');if(!f||f.dataset.dock)return;var q=f.querySelector('.hero-rep-query');if(!q)return;
+      f.dataset.dock='1';f.classList.add('hero-rep-dock');p.classList.add('hero-rep-com-dock');f.classList.toggle('ab',aberto());
+      var ic=document.createElement('span');ic.className='hero-rep-dock-i';ic.setAttribute('aria-hidden','true');ic.innerHTML='<svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>';
+      var sel=document.createElement('select');sel.className='hero-rep-dock-sel';sel.setAttribute('aria-label','Parte do Repertório');sel.title='Parte do Repertório';
+      abas().forEach(function(b,i){var o=document.createElement('option');o.value=String(i);o.textContent=b.textContent;sel.appendChild(o);});
+      sel.addEventListener('change',function(){var b=abas()[Number(sel.value)];if(b)b.click();});
+      var tg=document.createElement('button');tg.type='button';tg.className='tu-b hero-rep-dock-tg';
+      var pinta=function(){var ab=f.classList.contains('ab');tg.setAttribute('aria-expanded',String(ab));tg.title=ab?'Recolher os filtros':'Filtros e relacionados';tg.textContent=ab?'▾':'▴';};
+      tg.addEventListener('click',function(){f.classList.toggle('ab');try{localStorage.setItem(K,f.classList.contains('ab')?'1':'');}catch(e){}document.querySelectorAll('.hero-rep-dock').forEach(function(o){o.classList.toggle('ab',f.classList.contains('ab'));var t=o.querySelector('.hero-rep-dock-tg');if(t){t.textContent=f.classList.contains('ab')?'▾':'▴';t.setAttribute('aria-expanded',String(f.classList.contains('ab')));}});});
+      pinta();q.insertBefore(sel,q.firstChild);q.insertBefore(ic,q.firstChild);q.appendChild(tg);
+    });
+    var i=atual();document.querySelectorAll('.hero-rep-dock-sel').forEach(function(s){if(i>=0&&s.value!==String(i))s.value=String(i);});
+    var vis=IDS.map(function(id){return document.getElementById(id);}).filter(function(p){return p&&!p.hidden;})[0];if(document.documentElement&&document.documentElement.classList)document.documentElement.classList.toggle('hero-rep-dock-on',!!(vis&&vis.querySelector('.hero-rep-dock')));/* sem a faixa (base que não abriu), as abas do cabeçalho voltam */
+  }
+  function agenda(){if(fila)return;fila=true;(window.requestAnimationFrame||setTimeout)(function(){fila=false;try{monta();}catch(e){}});}
+  function inicia(){try{monta();}catch(e){return;}if(!window.MutationObserver)return;var o=new MutationObserver(agenda);IDS.concat(['hero-rep-header-tabs']).forEach(function(id){var e=document.getElementById(id);if(e)o.observe(e,{childList:true,subtree:true,attributes:true,attributeFilter:['aria-selected','hidden']});});}
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',inicia);else inicia();
+})();

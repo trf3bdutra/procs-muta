@@ -832,6 +832,24 @@ test('painel 0.86.7: faixas do pé — Conformidade | Gerador e Acompanhamento |
 });
 
 /* prévias: o prontuário nas três situações (não triado, destino monocrática, destino colegiado), com HERO_FOTO */
+test('painel 0.89.1: Repertório com a pesquisa na faixa do pé e Correção com Ler | dos autos numa linha', { skip: pular, timeout: 120000 }, async () => {
+  const P = await abrir({ processo: CNJ, origem: {}, triagem: { 'Tipo de Julgamento': 'Apelação' }, producao: {}, pauta: {}, controles: {} }, { sigilo: '', liberado: true, porque: '' }, 'pauta');
+  try {
+    const { pg } = P;
+    await pg.click('#tab-acervo'); await pg.waitForSelector('#panel-acervo .hero-rep-search.hero-rep-dock .hero-rep-query .hero-rep-dock-sel', { timeout: 15000 });
+    assert.equal(await pg.$eval('#panel-acervo .hero-rep-dock', e => getComputedStyle(e).position), 'fixed', 'a pesquisa fica na faixa do pé');
+    assert.deepEqual(await pg.$$eval('#panel-acervo .hero-rep-dock-sel option', L => L.map(o => o.textContent)), ['Todos', 'Precedentes', 'Parágrafos', 'Modelos']);
+    assert.equal(await pg.$eval('#hero-rep-header-tabs', e => getComputedStyle(e).display), 'none', 'as abas do cabeçalho saem quando a faixa está montada');
+    assert.equal(await pg.$eval('#panel-acervo .hero-rep-filters', e => getComputedStyle(e).display), 'none', 'filtros recolhidos');
+    await pg.click('#panel-acervo .hero-rep-dock-tg'); assert.notEqual(await pg.$eval('#panel-acervo .hero-rep-filters', e => getComputedStyle(e).display), 'none', 'a seta mostra os filtros');
+    await pg.selectOption('#panel-acervo .hero-rep-dock-sel', '3'); await pg.waitForFunction(() => !document.getElementById('panel-modelos').hidden, null, { timeout: 5000 });
+    await pg.click('#tab-min'); await pg.waitForSelector('#panel-min .mn-ed-h [data-c="lerAutos"]', { timeout: 15000 });
+    const y = await pg.$$eval('#panel-min .mn-ed-h :is(select,[data-c="ler"],[data-c="lerAutos"])', L => L.map(e => Math.round(e.getBoundingClientRect().top)));
+    assert.ok(Math.max(...y) - Math.min(...y) < 6, 'o pronunciamento, Ler e dos autos na mesma linha: ' + y);
+    assert.deepEqual(P.erros, []);
+  } finally { await P.fim(); }
+});
+
 test('painel 0.85: prontuário não triado, monocrática e colegiado', { skip: pular || !process.env.HERO_FOTO, timeout: 120000 }, async () => {
   const casos = [
     ['pront-nao-triado.png', { 'Tipo de Julgamento': 'Apelação', 'Assunto detalhado': 'Juros de obra', 'O que falta sanar': 'Conferir o preparo · Bruno · 11/12' }, {}],

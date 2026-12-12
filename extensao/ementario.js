@@ -302,7 +302,8 @@ function mais() {
     var mot = (R.mot[x.id] || []).concat(x.cur ? 'curado do gabinete' : 'série histórica');
     if (window.MutaProntuarioBridge && MutaProntuarioBridge.hasLink(x.id)) mot.push('vinculado ao prontuário');
     c.innerHTML = '<div class="prec-h hero-rep-card-head"><span class="hero-rep-kind">'+esc(rotuloTipo(x))+'</span><a class="mono" href="' + compendio(x) + '" target="_blank" rel="noopener" title="Abrir no Ementário do Compêndio">' + esc(x.n || x.id) + '</a><span>' +
-      esc([x.c || rotuloTipo(x), x.d ? fmtData(x.d) : '', res].filter(Boolean).join(' · ')) + '</span></div>' +
+      esc(x.c || rotuloTipo(x)) + '</span>' + (x.d ? '<span class="ej-dt">' + esc(fmtData(x.d)) + '</span>' : '') + '</div>' + /* 0.89.1: a data à direita e o resultado em destaque, numa linha própria */
+      (res ? '<b class="ej-rs">' + esc(res) + '</b>' : '') +
       (ab ? '' : '<p>' + pv + '</p>') + '<small class="ej-m hero-rep-state">' + esc(mot.join(' · ')) + '</small>' +
       '<div class="ej-a"><button type="button" class="btn line sm" data-ej="exp" title="' + (ab ? 'Recolher' : 'Ver a ementa inteira, o resultado, o inteiro teor e as ações') + '">' + (ab ? 'Recolher' : 'Expandir') + '</button>' +
       '<a class="btn line sm" href="' + compendio(x) + '" target="_blank" rel="noopener" title="Abrir este julgado no Ementário do Compêndio">Compendium ↗</a>' +
