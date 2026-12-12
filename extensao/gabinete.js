@@ -2271,16 +2271,29 @@ function hpCabeca(){
   /* a etapa da triagem só aparece enquanto não foi feita (no painel da Pauta o processo já chega triado) */
   var et=E.L.map(function(x,i){var cls=(x.ok?'ok':i===E.n?'at':'')+(x.fixo?' fx':''),t=x.t||(i===E.n?(x.precisa?'Escolher o destino':'Marcar hoje'):i===E.n-1?'Desfazer':x.ok?'Feita':'Depois da etapa anterior');
     return '<button type="button" class="hp-e '+cls+'" data-hp-et="'+i+'" title="'+esc(t)+'">'+(i===E.n?'<em>agora</em>':'')+'<span class="hp-o">'+SV(IC[x.ic],14)+'</span><b>'+esc(x.r)+'</b><small>'+(x.sub?esc(x.sub):x.dt?esc(brD(x.dt).slice(0,5)):'—')+'</small></button>'+(i<E.L.length-1?(E.fase!=='tri'&&x.ic==='min'?hpAcoes('mc'):E.fase!=='tri'&&x.ic==='rev'?hpAcoes('cl'):'<i class="hp-ln"></i>'):'');}).join('');
-  return '<section class="hp-cab">'+(item?'<div class="hp-top"><span class="hp-item">Item '+esc(item)+(ses0?' · '+esc(brD(ses0).slice(0,5)):'')+'</span></div>':'')+
-    '<div class="hp-card"><div class="hp-l1"><button type="button" class="mono pc-cnj" data-copia="'+esc(G.cnj)+'" title="Copiar o número">'+esc(G.cnj)+'</button>'+(abrev||tj?'<span class="hp-tg2" title="'+esc([classe,tj].filter(Boolean).join(' · '))+'">'+(abrev?'<b>'+esc(abrev)+'</b>':'')+(tj?'<i>'+esc(hpTjAbrev(tj))+'</i>':'')+'</span>':'')+(nAl?'<button type="button" class="hp-al" data-hp="aco" title="Ver sinalizações e alertas">'+nAl+' alerta'+(nAl>1?'s':'')+'</button>':'')+
-      /* 0.84.8: interruptor da urgência (liga o Pedido urgente no Julgamento) e, na monocrática, a hipótese do art. 932 */
+  /* 0.85.1 (pedido do gestor) · cabeçalho no desenho da ficha do acórdão do Compendium, mantidas as cores e os símbolos:
+     selo da classe e número; linha da seção e do tipo de julgamento; título do caso; partes; atributos em quadros (destino,
+     pauta, art. 932, resultado, alertas) com ícone, rótulo e valor; e as seções do cartão numa caixa com divisórias. */
+  var sx=(hpSecao().match(/>([^<]+)</)||[])[1]||'',dest=E.mono?'Monocrática':destino()==='sessao'||E.fase!=='tri'?'Colegiado':S(V('producao','Destino'))||'a definir';
+  var hp9=S(V('triagem','Hipóteses Monocrática')),ok9=hp9&&hp9!=='Não se aplica',res=S(V('producao','Voto - Resultado'));
+  var at=function(ic,rot,val,attr,cls){return '<'+(attr?'button type="button"':'span')+' class="hp-at'+(cls?' '+cls:'')+'"'+(attr||'')+'><i class="hp-at-i" aria-hidden="true">'+SV(ic,13)+'</i><span><small>'+esc(rot)+'</small><b>'+val+'</b></span></'+(attr?'button':'span')+'>';};
+  var ATR=at(IC.et,'Destino',esc(dest))+
+    (item?at('<rect x="4" y="5" width="16" height="15"/><path d="M8 3v4M16 3v4M4 10h16"/>','Pauta','Item '+esc(item)+(ses0?' · '+esc(brD(ses0).slice(0,5)):'')):'')+
+    (E.mono||hp9?at('<path d="M12 3v18M5 7h14M7 7l-3 7h6zM17 7l-3 7h6z"/>','Art. 932',ok9?(/^Linha do gabinete/.test(hp9)?'linha do gabinete':esc(hp9.split(' · ')[0].replace(/^(I{0,3}V?I{0,3}) ([a-c])$/,'$1, $2'))):'a indicar',' data-hp-h932 title="'+esc(ok9?'Art. 932, '+hp9:'Indique a hipótese do art. 932 no Julgamento')+'"','hp-h932b'+(ok9?'':' vz')):'')+
+    (res?at('<circle cx="12" cy="12" r="8"/><path d="M8.5 12h7"/>','Resultado',esc(res)):'')+
+    (nAl?at('<path d="M12 3 2 20h20z"/><path d="M12 10v4M12 17h.01"/>','Alertas',nAl+' em aberto',' data-hp="aco" title="Ver sinalizações e alertas"','hp-al'):'');
+  return '<section class="hp-cab hp-cab2">'+
+    '<div class="hp-card"><div class="hp-hd"><div class="hp-l1">'+(abrev?'<span class="hp-tg2" title="'+esc([classe,tj].filter(Boolean).join(' · '))+'"><b>'+esc(abrev)+'</b></span>':'')+'<button type="button" class="mono pc-cnj" data-copia="'+esc(G.cnj)+'" title="Copiar o número">'+esc(G.cnj)+'</button>'+
+      /* 0.84.8: interruptor da urgência (liga o Pedido urgente no Julgamento) */
       '<label class="hp-urgsw'+(hpUrgOn()?' on':'')+'" title="'+(hpUrgOn()?'Pedido urgente: '+esc(S(V('triagem','Urgência'))||'a indicar')+(S(V('triagem','Urgência - Apreciação'))?' · '+esc(S(V('triagem','Urgência - Apreciação'))):''):'Ligar o pedido urgente (liminar, tutela ou efeito suspensivo)')+'"><input type="checkbox" data-hp-urg'+(hpUrgOn()?' checked':'')+'><i aria-hidden="true"></i>Urgente</label></div>'+
-    (function(){var hp=S(V('triagem','Hipóteses Monocrática'));if(destino()!=='monocratica'&&!hp)return '';var ok=hp&&hp!=='Não se aplica';
-      return '<p class="hp-h932"><button type="button" class="hp-h932b'+(ok?'':' vz')+'" data-hp-h932 title="'+esc(ok?'Art. 932, '+hp:'Indique a hipótese do art. 932 no Julgamento')+'">Art. 932, '+(ok?(/^Linha do gabinete/.test(hp)?'linha do gabinete':esc(hp.split(' · ')[0].replace(/^(I{0,3}V?I{0,3}) ([a-c])$/,'$1, $2'))):'?')+'</button></p>';})()+
-    (tit?'<p class="hp-tit">'+hpSecao()+'<span>'+esc(tit)+'</span></p>':'')+(partes?'<p class="hp-pt">'+SV(IC.pt,12)+'<span>'+esc(partes)+'</span></p>':'')+hpDetalhe()+
-    '<div class="hp-et"><div class="hp-eth"><span><i class="hp-eti" aria-hidden="true">'+SV(IC.et,11)+'</i>Etapa:<b class="hp-fase">'+FASE[Math.min(E.n,FASE.length-1)]+'</b></span><small>'+(E.fase==='tri'?'até o destino':E.mono?'monocrática':'colegiado')+'</small></div><div class="hp-steps">'+et+'</div>'+hpAcPainel()+'</div>'+
+      (sx||tj?'<p class="hp-kick">'+esc([sx,tj].filter(Boolean).join(' · '))+'</p>':'')+
+      (tit?'<p class="hp-tit"><span>'+esc(tit)+'</span></p>':'')+(partes?'<p class="hp-pt">'+SV(IC.pt,12)+'<span>'+esc(partes)+'</span></p>':'')+
+      '<div class="hp-atr">'+ATR+'</div></div>'+
+    '<div class="hp-box">'+(function(){var d=hpDetalhe();return d?'<div class="hp-bx hp-bx-d"><p class="hp-bxl">Detalhamento</p>'+d+'</div>':'';})()+
+    '<div class="hp-bx hp-et"><div class="hp-eth"><span><i class="hp-eti" aria-hidden="true">'+SV(IC.et,11)+'</i>Etapa:<b class="hp-fase">'+FASE[Math.min(E.n,FASE.length-1)]+'</b></span><small>'+(E.fase==='tri'?'até o destino':E.mono?'monocrática':'colegiado')+'</small></div><div class="hp-steps">'+et+'</div>'+hpAcPainel()+
     /* 0.82.6: na triagem ainda não há minuta nem correção; a pílula é a do responsável pela triagem */
-    (E.fase==='tri'?'<div class="hp-pess hp-pess1">'+hpPessoa('Responsável','Responsável','m','origem')+'</div>':'<div class="hp-pess">'+hpPessoa('SERVIDOR','Minuta','m')+hpPessoa('CORRETOR',E.mono?'Revisão':'Correção','c')+'</div>')+hpAnotRod()+hpAcompRod()+'</div></section>';}
+    (E.fase==='tri'?'<div class="hp-pess hp-pess1">'+hpPessoa('Responsável','Responsável','m','origem')+'</div>':'<div class="hp-pess">'+hpPessoa('SERVIDOR','Minuta','m')+hpPessoa('CORRETOR',E.mono?'Revisão':'Correção','c')+'</div>')+'</div>'+
+    '<div class="hp-bx hp-bx-r">'+hpAnotRod()+hpAcompRod()+'</div></div></div></section>';}
 /* 0.84.8 (pedido do gestor) · Julgamento da monocrática (art. 932) e da decisão de urgência (tutela, liminar, efeito
    suspensivo) no desenho do prontuário das Monocráticas do Ex Officio: Pedido urgente (quando ligado) e Decisão — título do
    caso para o Desembargador, pronunciamento, hipótese do art. 932 em botões com a descrição, detalhamento do caso,

@@ -499,7 +499,7 @@ test('painel 0.84.8: Decisão da monocrática (título, pronunciamento, hipótes
   const P = await abrir({ processo: CNJ, origem: {}, triagem: { 'Tipo de Julgamento': 'Apelação', 'Status da triagem': 'Triado', 'Destino - Confirmado em': '2026-12-10', 'Hipóteses Monocrática': 'III · recurso inadmissível, prejudicado ou sem impugnação específica' }, producao: { Destino: 'Monocrática', MINUTADO: '2026-12-11', SERVIDOR: 'Renato', CORRETOR: 'Vanilda' }, pauta: {}, controles: {} }, { sigilo: '', liberado: true }, 'pauta');
   try {
     const { pg } = P, foto = n => process.env.HERO_FOTO ? pg.$('#gab .hp').then(e => e && e.screenshot({ path: path.join(process.env.HERO_FOTO, n) })) : null;
-    assert.match(await pg.textContent('#gab .hp-h932b'), /Art\. 932, III/);
+    assert.match(await pg.textContent('#gab .hp-h932b'), /Art\. 932\s*III/);
     await pg.click('#gab [data-hp="pro"]');
     await pg.waitForSelector('#gab .hp-dec .hp-dtit input[data-fk="producao.Mono - Título"]', { timeout: 15000 });
     assert.ok(await pg.$('#gab .hp-dhip .pm-ch.on'), 'hipótese marcada');

@@ -2387,3 +2387,41 @@ html[data-tema=escuro] #gab .hp-acp>div>.cf-acao-card::before{background:#6eba8a
 #gab .hp-dft>summary{cursor:pointer;display:flex;align-items:center;gap:6px;font:700 12px Figtree,Inter,system-ui,sans-serif;color:var(--hp-tinta,#203b39)}
 #gab .hp-dft>summary small{margin-left:auto;font:500 10px SFMono-Regular,Consolas,monospace;color:var(--hp-rot,#5b666a)}
 #gab .hp-dft textarea{width:100%;box-sizing:border-box;margin-top:8px;border:1px solid #d8d3c6;border-radius:6px;padding:8px}
+/* 0.85.1 · cabeçalho do prontuário no desenho da ficha do acórdão do Compendium (gabinete.js › hpCabeca, .hp-cab2):
+   selo escuro da classe e número; linha da seção e do tipo em letra de máquina; título; partes; atributos em quadros com
+   ícone, rótulo e valor; seções numa caixa com divisórias e rótulos em letra de máquina. Cores e símbolos de antes. */
+#gab .hp-cab2 .hp-card{--c2-l:var(--ex-l,#d8d3c6);--c2-i:var(--ex-i,#203b39);--c2-m:var(--ex-m,#5d6b72);--c2-g:var(--ex-g,#235a55);--c2-o:var(--ex-o,#a57829);--c2-p:var(--ex-p,#fbfaf5);--c2-w:var(--ex-w,#fff);--c2-mono:SFMono-Regular,Consolas,"Liberation Mono",ui-monospace,monospace;padding:0;border:1px solid var(--c2-l);border-radius:3px;background:var(--c2-p);overflow:hidden}
+#gab .hp-cab2 .hp-hd{padding:11px 12px 10px;border-bottom:1px solid var(--c2-l)}
+#gab .hp-cab2 .hp-l1{display:flex;align-items:center;gap:8px;flex-wrap:nowrap}
+#gab .hp-cab2 .hp-tg2{max-width:none;border-radius:2px}
+#gab .hp-cab2 .hp-tg2 b{background:#173f3d;color:#fff;padding:4px 8px;font:700 10.5px/1 var(--c2-mono);letter-spacing:.06em}
+#gab .hp-cab2 .pc-cnj{font:600 13px/1.2 var(--c2-mono)!important;color:var(--c2-i)!important;letter-spacing:.02em}
+#gab .hp-cab2 .hp-urgsw{margin-left:auto}
+#gab .hp-cab2 .hp-kick{margin:9px 0 0;font:600 9.5px/1.3 var(--c2-mono);letter-spacing:.14em;text-transform:uppercase;color:var(--c2-m)}
+#gab .hp-cab2 .hp-tit{display:block;margin:3px 0 0;font:700 16px/1.3 Figtree,Inter,system-ui,sans-serif;color:var(--c2-i)}
+#gab .hp-cab2 .hp-pt{margin:4px 0 0}
+#gab .hp-cab2 .hp-atr{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 0}
+#gab .hp-cab2 .hp-at{all:unset;box-sizing:border-box;display:inline-flex;align-items:center;gap:7px;min-height:34px;padding:4px 9px 4px 6px;border:1px solid var(--c2-l);border-radius:2px;background:var(--c2-w);color:var(--c2-i)}
+#gab .hp-cab2 button.hp-at{cursor:pointer}#gab .hp-cab2 button.hp-at:hover{border-color:var(--c2-g)}
+#gab .hp-cab2 .hp-at-i{display:grid;place-items:center;color:var(--c2-m)}
+#gab .hp-cab2 .hp-at span{display:flex;flex-direction:column;gap:2px;min-width:0}
+#gab .hp-cab2 .hp-at small{font:600 8px/1 var(--c2-mono);letter-spacing:.12em;text-transform:uppercase;color:var(--c2-m)}
+#gab .hp-cab2 .hp-at b{font:700 11.5px/1.15 Figtree,Inter,system-ui,sans-serif;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:150px}
+#gab .hp-cab2 .hp-at.hp-h932b{background:#fbf3e0;border-color:#d9c08a}#gab .hp-cab2 .hp-at.hp-h932b .hp-at-i,#gab .hp-cab2 .hp-at.hp-h932b b{color:#7a5a16}
+#gab .hp-cab2 .hp-at.hp-h932b.vz{background:var(--c2-w);border-style:dashed}
+#gab .hp-cab2 .hp-at.hp-al{border-color:#ecbab2;background:#fdf1ef}#gab .hp-cab2 .hp-at.hp-al .hp-at-i,#gab .hp-cab2 .hp-at.hp-al b{color:#9b3a2e}
+#gab .hp-cab2 .hp-box{margin:10px;border:1px solid var(--c2-l);background:var(--c2-w)}
+#gab .hp-cab2 .hp-bx{padding:9px 11px;border-top:1px solid var(--c2-l)}
+#gab .hp-cab2 .hp-bx:first-child{border-top:0}
+#gab .hp-cab2 .hp-bxl,#gab .hp-cab2 .hp-eth>span{margin:0 0 6px;font:600 9px/1.2 var(--c2-mono)!important;letter-spacing:.14em!important;text-transform:uppercase;color:var(--c2-m)!important}
+#gab .hp-cab2 .hp-eth{margin:0 0 4px;padding:0;border:0}
+#gab .hp-cab2 .hp-eth .hp-fase{color:var(--c2-g)!important}
+#gab .hp-cab2 .hp-et{margin:0}
+#gab .hp-cab2 .hp-bx-r{padding:0 11px}
+#gab .hp-cab2 .hp-bx-r .hp-rod{border-top:0}
+#gab .hp-cab2 .hp-bx-r .hp-rod+.hp-rod{border-top:1px solid var(--c2-l)}
+#gab .hp-cab2 .hp-bx-d .hp-rod{margin-top:6px}
+html[data-tema=escuro] #gab .hp-cab2 .hp-tg2 b{background:#6eba8a;color:#0a1821}
+html[data-tema=escuro] #gab .hp-cab2 .hp-at.hp-h932b{background:#2c2614;border-color:#6b5a2c}html[data-tema=escuro] #gab .hp-cab2 .hp-at.hp-h932b b,html[data-tema=escuro] #gab .hp-cab2 .hp-at.hp-h932b .hp-at-i{color:#e6c27a}
+html[data-tema=escuro] #gab .hp-cab2 .hp-at.hp-al{background:#2e1a18;border-color:#6b3a33}html[data-tema=escuro] #gab .hp-cab2 .hp-at.hp-al b,html[data-tema=escuro] #gab .hp-cab2 .hp-at.hp-al .hp-at-i{color:#f2a397}
+/* fim do bloco 0.85.1 */
