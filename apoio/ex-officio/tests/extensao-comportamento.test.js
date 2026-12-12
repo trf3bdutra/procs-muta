@@ -244,7 +244,7 @@ test('painel 0.82: padrão da Pauta — abas, sigilo no cartão, gravação na f
     await pg.click('#gab [data-hp="caso"]');
     if (!(await pg.$('#gab .hp-body [data-fk="triagem.Recurso relacionado"]'))) await pg.click('#gab .hp-body .hp-mais[data-hp-ver="triagem.Recurso relacionado"]');
     await pg.waitForSelector('#gab .hp-body [data-fk="triagem.Recurso relacionado"]', { timeout: 15000 });
-    await pg.click('#gab .hp-body [data-hp-ficha]'); /* 0.84.7: o botão da ficha fica no alto da aba Caso */
+    await pg.click('#gab .hp-sl-nav [data-hp-ficha]'); /* 12/12/2026: o botão da ficha fica na linha das lâminas do verso */
     /* 0.82.16: o botão Ficha abre o site com o diálogo padrão da ficha do processo (?ficha=<CNJ>), sem ficha por cima do painel */
     await pg.waitForFunction(() => (window.__abertas || []).some(u => /\/\?ficha=/.test(u)), null, { timeout: 15000 });
     assert.equal(await pg.$('#gab .hp-ficha'), null);
@@ -320,9 +320,9 @@ test('painel 0.82.8: Acompanhamento com sinalizações, notas e solicitações; 
     assert.equal(await pg.$('#gab .hp-card #hp-aco'), null);
     /* 0.82.14: Caso é a 1ª aba — caracterização, processo e origem, recursos e os precedentes com a consulta ao Compendium */
     await pg.click('#gab [data-hp="caso"]');
-    await pg.waitForSelector('#gab .hp-body[data-hp-aba="caso"] .hp-autos [data-hp-ficha]', { timeout: 15000 });
+    await pg.waitForSelector('#gab .hp-verso .hp-sl-nav [data-hp-ficha]', { timeout: 15000 });
     /* 0.85.3: ficha completa no cartão dos autos; os precedentes relacionados saíram da aba Caso (Gerador e Repertório) */
-    assert.deepEqual(await pg.$$eval('#gab .hp-verso-b > .hp-sec > h3', L => L.map(x => x.childNodes[1].textContent.trim())), ['Processo e origem', 'Recursos e peças', 'Decisão recorrida e 1º grau', 'Recursos · mais dados', 'Matéria · indexação']); /* 12/12/2026: o inteiro teor entra em Recursos e peças; campos do Roteiro antigo (0.73) recolhidos */
+    assert.deepEqual(await pg.$$eval('#gab .hp-sl-nav .hp-sl-d', L => L.map(x => x.title)), ['Processo e origem', 'Recursos e peças', 'Decisão recorrida e 1º grau', 'Recursos · mais dados', 'Matéria · indexação']); /* 12/12/2026: o inteiro teor entra em Recursos e peças; campos do Roteiro antigo (0.73) recolhidos */
     assert.ok(await pg.$('#gab .hp-verso-b > .hp-sec.hp-autos'));
     assert.equal(await pg.$('#gab #hp-prec'), null);
     await pg.click('#gab .hp-vira'); /* volta à frente do painel do objeto */
@@ -553,6 +553,9 @@ test('painel 0.84.8: Decisão da monocrática (título, pronunciamento, hipótes
     assert.deepEqual(await pg.$$eval('#gab .hp-dres .pm-ch', L => L.map(x => x.dataset.v)), ['Provido', 'Parcialmente provido', 'Desprovido', 'Não conhecido']);
     await pg.click('#gab .hp-dres .pm-ch[data-v="Desprovido"]');
     await pg.waitForFunction(() => window.MutaGabinete.V('producao', 'Voto - Resultado') === 'Desprovido', null, { timeout: 5000 });
+    /* 12/12/2026: o resultado fica ao lado da aba Julgamento, na forma da pílula do destino; dentro dela, TRIAGEM, INSTRUÇÃO ou JULGAMENTO */
+    await pg.waitForFunction(() => /Resultado\s*Desprovido/.test((document.querySelector('#gab .hp-tabs .hp-res-pill') || {}).textContent || ''), null, { timeout: 5000 });
+    assert.match(await pg.textContent('#gab .hp-et-dest .hp-rumo2'), /Julgamento|Instrução|Triagem/);
     await foto('jul-mono.png');
     assert.equal(await pg.$('#gab .hp-urgb'), null, 'sem urgência, sem o Pedido urgente');
     /* 12/12/2026: na monocrática, a urgência é um quadro do cabeçalho (sem a chave) */

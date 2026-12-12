@@ -2829,3 +2829,39 @@ html[data-tema=escuro] #gab#gab .hp-cab2 .hp-bx.hp-et{--etb:#132835}
 #gab#gab .hp-body>.hp-sec.hp-urgb .gr{background:#fdf1ef!important;border:1px solid #ecbab2!important;border-left:3px solid #b4442f!important;border-radius:6px!important;padding:9px 10px!important}
 html[data-tema=escuro] #gab#gab .hp-body>.hp-sec.hp-urgb{background:transparent!important}
 html[data-tema=escuro] #gab#gab .hp-body>.hp-sec.hp-urgb .gr{background:#2e1a18!important;border-color:#6b3a33!important;border-left-color:#e07a6a!important}
+/* 12/12/2026 (pedido do gestor) · painel do objeto com altura padrão nas duas faces; o verso em lâminas (‹ ›) */
+#gab#gab .hp-cab2 .hp-hd{--hp-obj-h:262px;height:var(--hp-obj-h);box-sizing:border-box;overflow:auto;scrollbar-width:thin}
+#gab#gab .hp-cab2.hp-verso .hp-hd{display:flex;flex-direction:column;overflow:hidden}
+#gab#gab .hp-cab2.hp-verso .hp-verso-b{flex:1;min-height:0;overflow:auto;scrollbar-width:thin;margin-top:6px}
+#gab#gab .hp-cab2.hp-verso .hp-verso-b>.hp-sec{margin:0!important}
+#gab#gab .hp-cab2 .hp-sl-nav{display:flex;align-items:center;gap:4px;margin-top:8px;min-width:0}
+#gab#gab .hp-cab2 .hp-sl-a{all:unset;cursor:pointer;display:inline-grid;place-items:center;width:22px;height:22px;border:1px solid var(--c2-l,#d8d3c6);border-radius:2px;background:var(--c2-w,#fff);font:600 14px/1 Inter,system-ui,sans-serif;color:var(--c2-g,#235a55)}
+#gab#gab .hp-cab2 .hp-sl-a[disabled]{opacity:.35;cursor:default}
+#gab#gab .hp-cab2 .hp-sl-d{all:unset;cursor:pointer;display:inline-grid;place-items:center;width:18px;height:18px;border-radius:2px;font:600 9.5px/1 var(--c2-mono,ui-monospace,monospace);color:var(--c2-m,#5b666a);border:1px solid transparent}
+#gab#gab .hp-cab2 .hp-sl-d.on{background:#fbf3e0;border-color:#d9c08a;color:#7a5a16}
+#gab#gab .hp-cab2 .hp-sl-t{flex:1;min-width:0;margin-left:4px;font:600 9.5px/1.2 var(--c2-mono,ui-monospace,monospace);letter-spacing:.12em;text-transform:uppercase;color:#a57829;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#gab#gab .hp-cab2 .hp-sl-nav .hp-sl-a:last-child{order:9}
+#gab#gab .hp-cab2.hp-verso .hp-verso-b>.hp-sec>h3{display:none!important}
+#gab#gab .hp-cab2.hp-verso .hp-verso-b>.hp-sec.hp-autos>h3{display:flex!important;margin-bottom:4px!important}
+#gab#gab .hp-cab2.hp-verso .hp-verso-b>.hp-sec.hp-autos>h3>em,#gab#gab .hp-cab2.hp-verso .hp-verso-b>.hp-sec.hp-autos>h3{font-size:0!important}
+#gab#gab .hp-cab2.hp-verso .hp-verso-b>.hp-sec.hp-autos>h3 .hp-fbtn{font-size:11px!important;margin-left:auto}
+#gab#gab .hp-cab2.hp-verso .hp-verso-b>.hp-sec.hp-autos>h3>em{display:none!important}
+#gab#gab .hp-cab2 .hp-hd{--hp-obj-h:240px}
+#gab#gab .hp-cab2 .hp-sl-nav .hp-fbtn{height:22px!important;padding:0 7px!important;font-size:10.5px!important;border-radius:2px!important;flex:none}
+/* 12/12/2026 (pedido do gestor) · na pílula do destino, só TRIAGEM, INSTRUÇÃO ou JULGAMENTO; o resultado, na mesma forma, ao lado da aba Julgamento */
+#gab#gab .hp-cab2 .hp-et-dest .hp-rumo2{margin-left:3px;padding:1px 4px;border-radius:2px;font:700 8.5px/1.2 var(--c2-mono,ui-monospace,SFMono-Regular,Consolas,monospace);font-style:normal;letter-spacing:.1em;text-transform:uppercase}
+#gab#gab .hp-cab2 .hp-rumo2.tri{background:#eef0ef;color:#5b666a}
+#gab#gab .hp-cab2 .hp-rumo2.ins{background:#fbf3e0;color:#7a5a16}
+#gab#gab .hp-cab2 .hp-rumo2.jul{background:#eaf4ec;color:#2f7340}
+#gab .hp-tabs{display:flex!important;align-items:center}
+#gab .hp-tabs>button{flex:1 1 0}
+#gab .hp-tabs .hp-res-pill{flex:none;display:inline-flex;align-items:center;gap:5px;margin:0 6px;padding:2px 7px 2px 5px;border:1px solid var(--ex-l,#d8d3c6);border-radius:2px;background:var(--ex-w,#fff);color:var(--ex-i,#203b39)}
+#gab .hp-tabs .hp-res-pill small{font:600 7px/1 SFMono-Regular,Consolas,ui-monospace,monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--ex-m,#5b666a)}
+#gab .hp-tabs .hp-res-pill b{font:650 11px/1.1 Inter,system-ui,sans-serif;white-space:nowrap}
+#gab .hp-tabs .hp-res-pill.r-ok{border-color:#9cc9a6}#gab .hp-tabs .hp-res-pill.r-ok b,#gab .hp-tabs .hp-res-pill.r-ok svg{color:#2f7340}
+#gab .hp-tabs .hp-res-pill.r-pa{border-color:#dcc08a}#gab .hp-tabs .hp-res-pill.r-pa b,#gab .hp-tabs .hp-res-pill.r-pa svg{color:#9a6514}
+#gab .hp-tabs .hp-res-pill.r-no{border-color:#e3a59c}#gab .hp-tabs .hp-res-pill.r-no b,#gab .hp-tabs .hp-res-pill.r-no svg{color:#a8322a}
+#gab#gab .hp-cab2 .hp-l1{flex-wrap:wrap;row-gap:4px}
+#gab#gab .hp-cab2 .hp-l1 .pc-cnj{white-space:nowrap;flex:none}
+#gab#gab .hp-cab2 .hp-l1 .hp-tg2{flex:none}
+#gab#gab .hp-cab2 .hp-l1 .hp-tg2 i{white-space:nowrap;overflow:visible;text-overflow:clip;max-width:none}
