@@ -1,7 +1,7 @@
 {
  "schema": "gabcmt.equipe.matriz",
  "versao": 1,
- "geradoEm": "2026-12-12T11:22:51Z",
+ "geradoEm": "2026-12-12T14:35:20Z",
  "geradoPor": "scripts/equipe/matriz_minutas.py",
  "tipos": [
   "Apelação",
@@ -4086,19 +4086,6 @@
    "Bruno",
    0,
    "2026-12-15",
-   "",
-   "50062089220244036000",
-   1
-  ],
-  [
-   "Bruno",
-   "Apelação",
-   "3ª Seção",
-   "DIREITO ADMINISTRATIVO E OUTRAS MATÉRIAS DE DIREITO PÚBLICO",
-   "Índice de 28,86% Lei 8.622/1993 e 8.627/1993",
-   "Bruno",
-   0,
-   "2026-12-15",
    "2026-12-11",
    "50038701420254036000",
    1
@@ -4274,6 +4261,19 @@
   ],
   [
    "Bruno",
+   "Apelação",
+   "3ª Seção",
+   "DIREITO ADMINISTRATIVO E OUTRAS MATÉRIAS DE DIREITO PÚBLICO",
+   "Índice de 28,86% Lei 8.622/1993 e 8.627/1993",
+   "Bruno",
+   0,
+   "2026-12-15",
+   "2026-12-12",
+   "50062089220244036000",
+   1
+  ],
+  [
+   "Bruno",
    "Apelação e remessa",
    "1ª Seção",
    "DIREITO ADMINISTRATIVO E OUTRAS MATÉRIAS DE DIREITO PÚBLICO",
@@ -4346,7 +4346,7 @@
    "",
    0,
    "",
-   "2026-12-11",
+   "2026-12-12",
    "50006900820264030001",
    1
   ],
@@ -29072,7 +29072,7 @@
    "Vanilda",
    0,
    "2026-12-15",
-   "",
+   "2026-12-12",
    "00000989320144036007",
    1
   ],
@@ -29241,7 +29241,7 @@
    "Vanilda",
    0,
    "",
-   "",
+   "2026-12-12",
    "00000989320144036007",
    1
   ],
@@ -30931,7 +30931,7 @@
    "Vanilda",
    0,
    "2026-12-15",
-   "",
+   "2026-12-12",
    "50011969820184036003",
    1
   ],
