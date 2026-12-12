@@ -3580,3 +3580,22 @@ html[data-tema=escuro] body #gab#gab .hp-dock-bar>.hp-dock-t2[aria-selected=true
 /* 0.88.21 (pedido do gestor) · cartão do art. 932 em tons de cinza (não azul), para combinar com o "!" da urgência */
 html body #gab#gab .hp-cab2 .hp-atr .hp-at.hp-at.hp-at.hp-at-u,html body #gab#gab .hp-cab2 .hp-atr .hp-at-u>.hp-at.hp-at.hp-at.hp-at-m{--atc:#5f6b72}
 html[data-tema=escuro] body #gab#gab .hp-cab2 .hp-atr .hp-at.hp-at.hp-at.hp-at-u,html[data-tema=escuro] body #gab#gab .hp-cab2 .hp-atr .hp-at-u>.hp-at.hp-at.hp-at.hp-at-m{--atc:#a9b4ba}
+/* 0.88.22 (pedido do gestor) · art. 932 e urgência num cartão de duas linhas: em cima o art. 932 e a hipótese; embaixo, a urgência
+   (clique liga e desliga), cinza desligada; ligada, o símbolo do cartão vira o da urgência e a linha fica na cor do nível */
+html body #gab#gab .hp-cab2 .hp-atr .hp-at.hp-at.hp-at.hp-at-u2{--atc:#5f6b72;--uk:#5f6b72;align-items:stretch;padding:4px 8px 4px 4px!important}
+html body #gab#gab .hp-cab2 .hp-atr .hp-at.hp-at.hp-at.hp-at-u2.on.n1{--uk:#b07d20}html body #gab#gab .hp-cab2 .hp-atr .hp-at.hp-at.hp-at.hp-at-u2.on:is(.n2,.n3){--uk:#c8424a}
+html body #gab#gab .hp-cab2 .hp-atr .hp-at.hp-at.hp-at.hp-at-u2 .hp-at-i{align-self:stretch;width:26px;height:auto!important;min-height:34px}
+html body #gab#gab .hp-cab2 .hp-atr .hp-at.hp-at.hp-at.hp-at-u2.on .hp-at-i{color:#fff!important;background:var(--uk)!important}
+#gab .hp-cab2 .hp-at-u2 .hp-u2-b{display:flex;flex-direction:column;justify-content:center;gap:2px;min-width:0}
+#gab .hp-cab2 .hp-at-u2 .hp-u2-l1{all:unset;cursor:pointer;display:flex;align-items:baseline;gap:6px;white-space:nowrap}
+#gab#gab .hp-cab2 .hp-at-u2 .hp-u2-l1 small{display:inline!important}
+#gab#gab .hp-cab2 .hp-at-u2 .hp-u2-l1 b{display:inline!important}
+#gab .hp-cab2 .hp-at-u2 .hp-u2-l2{position:relative;display:inline-flex;align-items:center;gap:5px;cursor:pointer;font:500 10.5px/1.2 Inter,system-ui,sans-serif;color:var(--hp-rot,#5b666a);white-space:nowrap}
+#gab .hp-cab2 .hp-at-u2 .hp-u2-l2 input{position:absolute;inset:0;opacity:0;margin:0;cursor:pointer}
+#gab .hp-cab2 .hp-at-u2 .hp-u2-l2 i{display:inline-grid;place-items:center;min-width:14px;height:14px;padding:0 2px;border-radius:2px;font:800 9.5px/1 Inter,system-ui,sans-serif;font-style:normal;color:#8a949a;background:color-mix(in srgb,var(--hp-tinta,#203b39) 7%,transparent)}
+#gab .hp-cab2 .hp-at-u2.on .hp-u2-l2{color:var(--uk);font-weight:600}
+#gab .hp-cab2 .hp-at-u2.on .hp-u2-l2 i{color:#fff;background:var(--uk)}
+#gab .hp-cab2 .hp-at-u2 .hp-u2-l2:hover span{text-decoration:underline}
+#gab .hp-cab2 .hp-at-u2 .hp-u2-l2:focus-within{outline:2px solid color-mix(in srgb,var(--uk) 45%,transparent);outline-offset:1px;border-radius:2px}
+html[data-tema=escuro] body #gab#gab .hp-cab2 .hp-atr .hp-at.hp-at.hp-at.hp-at-u2{--atc:#a9b4ba}
+html[data-tema=escuro] #gab .hp-cab2 .hp-at-u2 .hp-u2-l2 i{background:rgba(255,255,255,.08)}

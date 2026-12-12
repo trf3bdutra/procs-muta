@@ -632,7 +632,7 @@ test('painel 0.84.8: Decisão da monocrática (título, pronunciamento, hipótes
     /* 12/12/2026: na monocrática, a urgência é um quadro do cabeçalho (sem a chave) */
     assert.equal(await pg.$('#gab .hp-urgsw'), null);
     /* 0.88.18: a urgência é o quadrinho "!" colado ao cartão do art. 932; a seção é um cartão; o título é só o assunto */
-    assert.ok(await pg.$('#gab .hp-cab2 .hp-at-u.hp-h932b > [data-hp-h932] + .hp-urgk:not(.on) input[data-hp-urg]'), '0.88.20: o ! dentro do cartão do art. 932');
+    assert.ok(await pg.$('#gab .hp-cab2 .hp-at-u2:not(.on) .hp-u2-l1.hp-h932b[data-hp-h932] + .hp-u2-l2 input[data-hp-urg]'), '0.88.22: art. 932 em cima, urgência embaixo');
     assert.equal(await pg.$('#gab .hp-cab2 .hp-tit .hp-sxn'), null);
     /* 0.88: o quadro é Apreciação; leva às pendências do Encaminhamento com o tipo Apreciação; "urgente" liga a urgência da triagem */
     /* 12/12/2026 (pedido do gestor): sem pedido a apreciar, sem o quadro Apreciação; as pendências ficam no Encaminhamento da Triagem */
