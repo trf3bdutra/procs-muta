@@ -3179,3 +3179,8 @@ html body #topo-u #tu-sino .tu-pje-dot[data-estado=pausa]{background:#c9962e}
 /* 0.88.4 (pedido do gestor) · Anotações sem caixas em volta dos campos: texto direto, com um traço fino embaixo */
 html body #gab#gab .hp-dock-b .hp-dock-nt :is(textarea,input[type=text]){border:0!important;border-bottom:1px solid var(--cmt-line,#ded9cc)!important;border-radius:0!important;background:transparent!important;box-shadow:none!important;padding:4px 2px!important}
 html body #gab#gab .hp-dock-b .hp-dock-nt :is(textarea,input[type=text]):focus{outline:0;border-bottom-color:var(--cmt-gold,#a57829)!important}
+/* 0.88.5 · Anotações: assunto detalhado e detalhamento do caso no alto, no mesmo estilo das questões */
+#gab .hp-dock-nt .hp-nt-caso{display:grid;gap:8px;margin:0 0 8px}
+#gab .hp-dock-nt .hp-nt-caso .hp-qn{display:grid;gap:3px}
+#gab .hp-dock-nt .hp-nt-caso .hp-qn>span{font:600 9.5px/1.2 var(--ex-mono,ui-monospace,monospace);letter-spacing:.12em;text-transform:uppercase;color:var(--hp-ouro2,#967022)}
+#gab .hp-dock-nt .hp-nt-caso :is(input,textarea){width:100%;box-sizing:border-box;font:400 12px Inter,system-ui,sans-serif;color:var(--hp-tinta,#203b39)}
