@@ -6,7 +6,7 @@ import sys
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[1]
-VERSION = "20261211c"
+VERSION = "20261212a"
 FAMILIES = {
     "monitor": "caput", "caput": "caput", "office": "office",
     "equipe": "office", "exofficio": "office", "cmt": "office",
@@ -41,7 +41,7 @@ def main(public):
     loading = public / "padrao/loading"
     fav.mkdir(parents=True, exist_ok=True)
     loading.mkdir(parents=True, exist_ok=True)
-    for name in set(FAMILIES.values()):
+    for name in set(FAMILIES.values()) | {"hero"}:  # hero: ícone da HERO18810 (o antigo do Cognitio), usado no ecossistema do Amicus
         src = HERE / (name + ".svg")
         shutil.copyfile(src, fav / src.name)
         # Cabeçalhos: margem óptica para arcos e sombras, sem reduzir o favicon da aba.
