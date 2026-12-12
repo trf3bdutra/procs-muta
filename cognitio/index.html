@@ -1847,6 +1847,19 @@ html.cog-embed .lst .row:not(.hd) *{line-height:1.25!important}
 </style>
 <style id="cog-padrao-paginas">
 /* 11/12/2026: Seleção prévia e Fila monocrática no mesmo padrão da Triagem */
+/* 11/12/2026 · ajustes: a faixa da linha do título quebra para a linha de baixo quando não cabe (nunca passa por cima do título) */
+.cog-workspace .cog-work-title.cog-work-title-faixa{flex-wrap:wrap!important;row-gap:6px}
+.cog-workspace .cog-work-title-faixa>h2{flex:0 0 auto}
+.cog-workspace .cog-work-title-faixa #cog-workspace-metrics{flex:0 1 auto!important;min-width:0;margin-left:auto!important;justify-content:flex-start!important;flex-wrap:wrap;row-gap:6px}
+.cog-workspace .cog-work-title-faixa #cog-workspace-metrics>*{flex:0 0 auto}
+.cog-spf-c{grid-template-columns:auto auto 1fr!important;white-space:nowrap}
+.cog-spf-c>em{justify-self:end;padding-left:6px}
+.tri-lado .cog-mono-filters{padding:8px 10px!important}
+.tri-lado .cog-mono-filters label{margin:0!important;text-indent:0}
+html.cog-embed .cog-mono-workspace .cog-list-header-main .cog-lotbar{display:flex!important;flex-wrap:nowrap;gap:12px}
+html.cog-embed .cog-mono-workspace .cog-list-header-main .cog-lotbar label{display:flex!important;align-items:center;gap:6px;flex:1 1 auto;min-width:0;white-space:nowrap}
+html.cog-embed .cog-mono-workspace .cog-list-header-main .cog-lotbar select{flex:1 1 auto;min-width:160px;width:auto}
+
 .tri-cx-c[hidden]{display:none!important}
 .cog-funil-i{cursor:default}
 .cog-funil-i:hover{background:none}
@@ -3723,7 +3736,7 @@ function cogFunilFaixa(){
     k('#235a55','Prontos · sessão',F4.ses.length,tp(F4.ses)+' · aptos para o colegiado ou já mandados à pauta, sem pendência · '+sec,'fses')+'</div>';
 }
 function cogSelecaoFaixa(P){
-  const S=sessoesPrevia(),at=S.find((ss)=>((ss.fases||{}).pauta||'')>=HOJE)||S[0],res=P.filter((x)=>x.sess==='reserva').length;
+  const S=sessoesPrevia().slice(0,4),at=S.find((ss)=>((ss.fases||{}).pauta||'')>=HOJE)||S[0],res=P.filter((x)=>x.sess==='reserva').length;
   const c=(v,rot,corpo,extra,dica)=>'<button type="button" class="cog-spf-c'+(COG_SES_FILTRO===v?' on':'')+(extra||'')+'" data-cog-ses="'+esc(v)+'" aria-pressed="'+(COG_SES_FILTRO===v)+'" title="'+esc(dica)+(COG_SES_FILTRO===v?' · clique para tirar o filtro':' · clique para filtrar a lista')+'"><span class="cog-spf-r">'+rot+'</span>'+corpo+'</button>';
   return '<div class="cog-spf" role="group" aria-label="Banco de reserva e seleções prévias">'+
     c('reserva','Banco de reserva','<b>'+nf(res)+'</b>',' cog-spf-res','selecionados ainda sem sessão')+
