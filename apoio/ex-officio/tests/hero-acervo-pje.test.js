@@ -32,7 +32,8 @@ test('ponte do site: só gabinete-cmt.com, só os tipos permitidos, nos dois pac
   assert.ok(ler('extensao/fundo.js').includes("importScripts('acervo-pje-fundo.js')"));
 });
 
-test('Caput: Buscar no PJe e importar, sem envio automático com leitura incompleta ou queda acima de 20%', () => {
+test('Caput: Buscar no PJe e importar só atualiza (lista de tarefa, ninguém sai) e não envia sozinho com leitura incompleta', () => {
   const c = ler('caput/triagem/index.html');
-  for (const x of ['data-ia="pje"', "else if (k === 'pje') buscarPje();", 'function heroPonte(', "heroPonte('hero-acervo-pje'", 'r.incompleto || (antes && n < antes * 0.8)', 'await enviarFonte();']) assert.ok(c.includes(x), x);
+  for (const x of ['data-ia="pje"', "else if (k === 'pje') buscarPje();", 'function heroPonte(', "heroPonte('hero-acervo-pje'", "papel: 'tarefa', processos: n", 'if (r.incompleto) {', 'await enviarFonte();']) assert.ok(c.includes(x), x);
+  assert.ok(!c.includes("tipo: 'pje', papel: 'principal', processos: n"), 'a busca no PJe nunca entra como principal');
 });
