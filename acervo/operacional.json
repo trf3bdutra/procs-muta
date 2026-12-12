@@ -6,7 +6,7 @@
   "arquivo": "acervo/fonte.json",
   "chave": "processo"
  },
- "atualizado_em": "2026-12-12T12:22:55.000Z",
+ "atualizado_em": "2026-12-12T12:24:33.000Z",
  "registros": [
   {
    "processo": "0000011-75.2025.4.03.6000",
@@ -77421,15 +77421,38 @@
     "Sentença - Resultado": "",
     "Sentença - Fundamento": "",
     "Sentença - Providências": "",
-    "Contrarrazões - Situação": "",
+    "Contrarrazões - Situação": "apresentadas",
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-11T19:19:43.000Z",
+    "atualizado_em": "2026-12-12T12:24:33.000Z",
     "Autos - Inteiro teor": "Lacunas em peças secundárias",
     "Autos - Peças essenciais sem texto": "",
     "Autos - Extraído em": "2026-12-12",
-    "Autos - Total": "127"
+    "Autos - Total": "127",
+    "Sentença - Data": "2026-08-27",
+    "Recursos": [
+     {
+      "ids": "414685486",
+      "data": "2026-10-02",
+      "parte": "RICARDO CARVALHO GOMIERO",
+      "teses": "saúde da seção judiciária de mato grosso do sul risco de morte – pedido de tutela de urgência antecipada inaudita altera pars tramitação\nexistência de interesse processual e de resistência administrativa concreta\nindevida confusão entre ausência de interesse processual e eventual insuficiência probatória do pedido\nnecessidade de cassação da sentença e do retorno dos autos à origem\nquestão relativa ao valor da causa e à competência\nnecessidade de preservação da tutela jurisdicional em demanda de saúde\ndema is pedidos",
+      "pedidos": "A sentença utilizou questões relacionadas à prova da imprescindibilidade do medicamento, à inadequação das alternativas terapêuticas, ao endosso da UNACON, à não incorporação pela CONITEC e à atualização dos relatórios médicos como razões para concluir pela ausência de interesse processual. Esses…\no conhecimento da presente apelação, reconhecendo-se sua tempestividade, considerando que os embargos de declaração foram tempestivamente opostos, conhecidos e julgados em 08/09/2026, com interrupção do prazo recursal\no exercício do juízo de retratação previsto no art. 485, § 7º, do Código de Processo Civil, para que seja reconsiderada a sentença e determinado o regular prosseguimento do processo\ncaso não haja retratação, o provimento da apelação para cassar a sentença e a decisão que rejeitou os embargos de declaração, afastando - se a extinção fundada no art. 485, VI, do Código de Processo Civil\no reconhecimento de que o procedimento do CEJUSC Saúde, as respostas do Município de Paranaíba e do Estado de Mato Grosso do Sul e os demais documentos juntados demonstram provocação administrativa e resistência concreta suficiente para caracterizar o interesse processual\no retorno dos autos à origem para regular prosseguimento, com oportunidade de complementação documental, produção de prova e manifestação específica dos entes públicos sobre o fluxo oncológico, a indicação do Cabozantinibe, a alternativa terapêutica do Pazopanibe, a Rua Marechal Deodoro, nº 1480,…\nsucessivamente, caso se entenda necessária a adequação da competência em razão do valor da causa, que seja afastada a extinção e determinada a remessa ao órgão jurisdicional competente, examinando - se primeiro eventual competência do Juizado Especial Federal ou de outro juízo federal competente,…\napenas se afastada, por fundamento próprio, a competência da Justiça Federal, que seja avaliada eventual remessa à Justiça Estadual, com preservação dos atos processuais aproveitáveis"
+     }
+    ],
+    "Contrarrazões": [
+     {
+      "ids": "414685490",
+      "data": "2026-10-12",
+      "parte": "União"
+     },
+     {
+      "ids": "414685492",
+      "data": "2026-10-15",
+      "parte": "RICARDO CARVALHO GOMIERO",
+      "teses": "ao juízo do núcleo de justiça 4.0 - saúde da seção judiciária de mato grosso do sul (medicamentos) processo; contrarrazões recursais egrégio tribunal colenda câmara eméritos julgadores"
+     }
+    ]
    },
    "triagem": {
     "Urgência": "",
@@ -77449,14 +77472,14 @@
     "Tempest - Ciência": "",
     "Tempest - Hora protocolo": "",
     "Tempest - Limite PJe": "",
-    "Tipo de Julgamento": "",
+    "Tipo de Julgamento": "Apelação",
     "Hipóteses Monocrática": "",
     "Tempestividade": "",
     "Preparo": "",
     "AJG": "",
     "DPU (controle)": "",
     "Representação": "",
-    "ID da Procuração": "",
+    "ID da Procuração": "414684901",
     "Impedimento / Suspeição": "",
     "Observação do Impedimento": "",
     "Regularidade": "",
@@ -77481,7 +77504,15 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Procurações": [
+     {
+      "id": "414684901",
+      "data": "2026-04-14",
+      "validade": "Válida",
+      "advogados": "OAB/MS 11.390 · OAB/MS 11.839 · OAB/MS 22.379 · OAB/MS 24.890-A · OAB/MS 25.021"
+     }
+    ]
    },
    "producao": {
     "Destino": "",
@@ -136775,15 +136806,68 @@
     "Sentença - Resultado": "",
     "Sentença - Fundamento": "",
     "Sentença - Providências": "",
-    "Contrarrazões - Situação": "",
+    "Contrarrazões - Situação": "apresentadas",
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-11T19:19:43.000Z",
+    "atualizado_em": "2026-12-12T12:24:33.000Z",
     "Autos - Inteiro teor": "Peça essencial sem texto",
     "Autos - Peças essenciais sem texto": "407250732 (Procuração/Habilitação)",
     "Autos - Extraído em": "2026-12-12",
-    "Autos - Total": "165"
+    "Autos - Total": "165",
+    "Sentença - Data": "2025-12-22",
+    "Origem - Juízo": "4ª Vara Federal de Campo Grande",
+    "Origem - Valor da causa": "R$ 1,42",
+    "Outras peças": [
+     {
+      "tipo": "Manifestação",
+      "ids": "407250880",
+      "data": ""
+     }
+    ],
+    "Recursos": [
+     {
+      "ids": "407250877",
+      "data": "2026-01-27",
+      "parte": "MARIA APARECIDA CORREA DE MORAES",
+      "teses": "omissões e contradições no julgado\ncontradição e omissão quanto à distribuição da sucumbência (art. 86, parágrafo único, CPC)\nomissão quanto à compensação dos valores pagos",
+      "pedidos": "Ex positis, requer o Embargante que sejam acolhidos os presentes Embargos de Declaração, conferindo-lhes efeitos infringentes , para:\nSanar a contradição/omissão quanto à sucumbência , aplicando-se o art. 86, parágrafo único, do CPC, para condenar a União ao pagamento integral das custas e despesas processuais\nSeja adotada como base de cálculo o valor correspondente ao proveito econômico obtido pelo contribuinte, considerando a diferença entre o valor cobrado pelo Fisco e o valor reconhecido como devido em sentença (valor da sucumbência)\nIntegrar o dispositivo da sentença , determinando expressamente a dedução do valor de R$ 2.971,70 (pago pelo contribuinte em 2004) do montante final apurado, vedando-se o bis in idem e o enriquecimento sem causa"
+     },
+     {
+      "ids": "407250882",
+      "data": "2026-07-23",
+      "parte": "MARIA APARECIDA CORREA DE MORAES",
+      "teses": "violação ao artigo 86, parágrafo único, do CPC - sucumbência mínima do apelante e distorção do proveito econômico\nomissão quanto à dedução do valor incontroverso já recolhido\nvedação à inovação em sede de embargos de declaração e da necessária consideração do depósito judicial já garantido nos autos",
+      "pedidos": "o presente recurso conhecido e integralmente provido, para que este eg. Tribunal reforme a r. sentença recorrida nos seguintes termos:\ninversão do ônus sucumbencial, reconhecendo-se a sucumbência mínima do Apelante nos termos do artigo 86, parágrafo único, do CPC, para condenar a União Federal ao pagamento integral das custas processuais, dos honorários periciais adiantados e de honorá rios advocatícios em favor dos patronos do…\nintegração do dispositivo sentencial para que conste, expressamente, a dedução do valor de R$ 2.972,70 (devidamente atualizado), recolhido pela contribuinte em 2004, da base sobre a qual incidirão a multa e os juros de mora, sem prejuízo do encontro de contas relativo ao depósito judicial de R$…\nreconhecimento de que o título executivo judicial se limita, quanto aos consectários do ITR de R$ 16.472,17, à multa de 75% expressamente fixada no dispositivo da sentença de mérito (Id. 485415749), afastando-se qualquer inclusão de juros de mora introd uzida apenas na fundamentação da decisão dos…\nreconhecimento de que o valor depositado judicialmente, cuja integralidade e efeito suspensivo foram reconhecidos pela decisão de 23/11/2022 (Id. 269225470, artigo 151, inciso II, do CTN), deverá ser prioritariamente considerado, na fase de cumprimento de sentença, para a satisfação de eventual…\ncondenação da União Federal ao pagamento das custas processuais e dos honorários advocatícios recursais, nos termos do artigo 85, §11, do CPC"
+     },
+     {
+      "ids": "407250887",
+      "data": "2026-08-19",
+      "parte": "União",
+      "pedidos": "Posto isso, a União requer seja dado provimento ao presente recurso a fim de que seja reformada a sentença julgando-se improcedentes os pedidos"
+     }
+    ],
+    "Contrarrazões": [
+     {
+      "ids": "407250879",
+      "data": "2026-02-04",
+      "parte": "MARIA APARECIDA CORREA DE MORAES"
+     },
+     {
+      "ids": "407250888",
+      "data": "2026-08-19",
+      "parte": "União",
+      "teses": "contrarrazões síntese do feito",
+      "pedidos": "Posto isso, a União requer seja negado provimento ao recurso interposto. Nesses termos,"
+     },
+     {
+      "ids": "407250892",
+      "data": "2026-10-13",
+      "parte": "União",
+      "teses": "limites da devolutividade recursal; comprovação da averbação da reserva legal em data anterior ao fato gerador e da fé pública do documento constante dos autos; impertinência da invocação da Súmula CARF nº; manutenção da alíquota de 0,45% e do grau de utilização de 100%, por ausência de impugnação específica; honorários recursais",
+      "pedidos": "Ante todo o exposto, requer o Apelado seja conhecido e integralmente desprovido o recurso de apelação interposto pela União Federal, mantendo-se incólume, nos exatos"
+     }
+    ]
    },
    "triagem": {
     "Urgência": "",
@@ -136803,7 +136887,7 @@
     "Tempest - Ciência": "",
     "Tempest - Hora protocolo": "",
     "Tempest - Limite PJe": "",
-    "Tipo de Julgamento": "",
+    "Tipo de Julgamento": "Apelação",
     "Hipóteses Monocrática": "",
     "Tempestividade": "",
     "Preparo": "",
@@ -151726,11 +151810,18 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-11T19:19:43.000Z",
+    "atualizado_em": "2026-12-12T12:24:33.000Z",
     "Autos - Inteiro teor": "Peça essencial sem texto",
     "Autos - Peças essenciais sem texto": "413128383 (Procuração/substabelecimento com reserva de poderes)",
     "Autos - Extraído em": "2026-12-12",
-    "Autos - Total": "8"
+    "Autos - Total": "8",
+    "Recursos": [
+     {
+      "ids": "413120121",
+      "data": "2026-11-17",
+      "pedidos": "o conhecimento do presente agravo de instrumento e a extensão ao espólio da gratuidade da justiça deferida ao autor originário (art. 99, §§ 3º e 6º, do CPC)\na intimação do agravado para, querendo, apresentar contrarrazões (art. 1.019, inc. II, do CPC)\nno mérito, o provimento do recurso para reformar a decisão agravada e reconhecer que o adicional de 25% deve ser calculado sobre a renda mensal integral da aposentadoria (R$ 5.195,48 em 2026, com os valores reajustados de cada competência desde 12/2022)\ndeclarar ilegal a redução da renda mensal promovida pelo INSS a partir da competência 05/2026, por ausência de processo administrativo e pela decadência do direito de revisão (art. 103 - A da Lei nº 8.213/1991)\ndeterminar que a liquidação das diferenças devidas ao espólio, de 01/12/2022 a 02/07/2026, adote a renda mensal de R$ 5.195,48 e o adicional de R$ 1.298,87 nas competências de 2026, com restituição do desconto de “13º pago a maior” (R$ 569,12) e prosseguim ento nestes mesmos autos\nlimitar os efeitos da extinção da obrigação de fazer às prestações posteriores a 02/07/2026, ressalvados expressamente as diferenças vencidas e o crédito das astreintes, a ser apurado em liquidação\nsubsidiariamente, caso não se reconheça a matéria da renda mensal no âmbito do cumprimento, ao menos declarar que o adicional de 25% deve ser apurado sobre a renda mensal vigente antes do cumprimento (R$ 5.195,48), por ser essa a base fixada pelo título e pelo art. 45 da Lei nº 8.213/1991 Protesta,…"
+     }
+    ]
    },
    "triagem": {
     "Urgência": "",
@@ -151750,7 +151841,7 @@
     "Tempest - Ciência": "",
     "Tempest - Hora protocolo": "",
     "Tempest - Limite PJe": "",
-    "Tipo de Julgamento": "",
+    "Tipo de Julgamento": "Agravo de Instrumento",
     "Hipóteses Monocrática": "",
     "Tempestividade": "",
     "Preparo": "",
@@ -154816,11 +154907,20 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-11T19:19:43.000Z",
+    "atualizado_em": "2026-12-12T12:24:33.000Z",
     "Autos - Inteiro teor": "Completo",
     "Autos - Peças essenciais sem texto": "",
     "Autos - Extraído em": "2026-12-12",
-    "Autos - Total": "1"
+    "Autos - Total": "1",
+    "Recursos": [
+     {
+      "ids": "414100447",
+      "data": "2026-11-23",
+      "parte": "agravado",
+      "teses": "documentos que instruem o agravo\nespólio de ramona pettengill otto\nlei de execuções fiscais\ncódigo de processo civil de 1973\ncó digo civil de 2002\nantecipação de tutela",
+      "pedidos": "I. seja concedida a antecipação da tutela recursal, atribuindo-se efeito ativo ao presente agravo, ante ao interesse público 11 subjacente na satisfação do crédito exeqüendo e em face da plausibilidade do direito invocado, para determinar a manutenção de Marilda Otto Mata como representante legal…"
+     }
+    ]
    },
    "triagem": {
     "Urgência": "",
@@ -154840,7 +154940,7 @@
     "Tempest - Ciência": "",
     "Tempest - Hora protocolo": "",
     "Tempest - Limite PJe": "",
-    "Tipo de Julgamento": "",
+    "Tipo de Julgamento": "Agravo de Instrumento",
     "Hipóteses Monocrática": "",
     "Tempestividade": "",
     "Preparo": "",
@@ -155036,11 +155136,25 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-11T19:19:43.000Z",
+    "atualizado_em": "2026-12-12T12:24:33.000Z",
     "Autos - Inteiro teor": "Lacunas em peças secundárias",
     "Autos - Peças essenciais sem texto": "",
     "Autos - Extraído em": "2026-12-12",
-    "Autos - Total": "5"
+    "Autos - Total": "5",
+    "Outras peças": [
+     {
+      "tipo": "Manifestação",
+      "ids": "414502606",
+      "data": ""
+     }
+    ],
+    "Recursos": [
+     {
+      "ids": "414154114",
+      "data": "2026-11-23",
+      "pedidos": "DE REFORMA DA DECISÃO AGRAVADA Diante de todo o exposto, PEDE - SE :\nO recebimento do presente recurso nos efeitos suspensivo e devolutivo\nO provimento do presente Agravo de Instrumento, de plano, pelo Relator, para que seja reformada a sentença agravada , com o fim de que seja reconhecido: 1) a a p l i c a ç ã o da SÚMULA 490 DO STF, referente a necessidade da atualiza ção da pensão mensal"
+     }
+    ]
    },
    "triagem": {
     "Urgência": "",
@@ -155060,7 +155174,7 @@
     "Tempest - Ciência": "",
     "Tempest - Hora protocolo": "",
     "Tempest - Limite PJe": "",
-    "Tipo de Julgamento": "",
+    "Tipo de Julgamento": "Agravo de Instrumento",
     "Hipóteses Monocrática": "",
     "Tempestividade": "",
     "Preparo": "",
@@ -156407,11 +156521,20 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-11T19:19:43.000Z",
+    "atualizado_em": "2026-12-12T12:24:33.000Z",
     "Autos - Inteiro teor": "Completo",
     "Autos - Peças essenciais sem texto": "",
     "Autos - Extraído em": "2026-12-12",
-    "Autos - Total": "6"
+    "Autos - Total": "6",
+    "Recursos": [
+     {
+      "ids": "414317178",
+      "data": "2026-11-24",
+      "parte": "União",
+      "teses": "insuficiência da indicação como fundamento do indeferimento da exibição",
+      "pedidos": "o conhecimento do presente agravo de instrumento, reconhecendo-se o cabimento quanto à exibição documental pelo art. 1.015, inciso VI, do Código de Processo Civil, e quanto à perícia contábil pela taxatividade mitigada do rol, na forma do Recurso Especial nº 1.704.520/MT\no provimento do recurso, para reformar a decisão agravada e determinar o deferimento da exibição dos documentos indicados nos IDs 593450341 e 596060125, quais sejam, microfilmes, extratos das operações vinculadas às cédulas nºs 87/01.265-0 e 88/00844- 4, memórias de cálculo e demonstrativos de…\no provimento do recurso quanto à perícia, para determinar o deferimento da prova pericial contábil, com nomeação de perito e abertura de prazo para apresentação de quesitos e indicação de assistente técnico pelos agravantes\na concessão de efeito suspensivo, nos termos do art. 1.019, inciso I, do Código de Processo Civil, com determinação ao juízo de origem para que aguarde o julgamento deste recurso antes da prolação de sentença\na intimação da agravada para resposta, no prazo legal, nos termos do art. 1.019, inciso II, do Código de Processo Civil\na dispensa da juntada das cópias das peças processuais indicadas no art. 1.017, inciso I, do Código de Processo Civil, nos termos do art. 1.017, § 5º, do mesmo diploma legal, em razão da tramitação eletrônica do processo de origem\na dispensa de pagamento de preparo, na hipótese de gratuidade de justiça já deferida nos autos de origem, ou, na sua ausência, o recolhimento na forma da lei\no regular processamento do recurso, nos termos do art. 1.017 do Código de Processo Civil"
+     }
+    ]
    },
    "triagem": {
     "Urgência": "",
@@ -156431,7 +156554,7 @@
     "Tempest - Ciência": "",
     "Tempest - Hora protocolo": "",
     "Tempest - Limite PJe": "",
-    "Tipo de Julgamento": "",
+    "Tipo de Julgamento": "Agravo de Instrumento",
     "Hipóteses Monocrática": "",
     "Tempestividade": "",
     "Preparo": "",
@@ -157851,11 +157974,19 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-11T19:19:43.000Z",
+    "atualizado_em": "2026-12-12T12:24:33.000Z",
     "Autos - Inteiro teor": "Completo",
     "Autos - Peças essenciais sem texto": "",
     "Autos - Extraído em": "2026-12-12",
-    "Autos - Total": "4"
+    "Autos - Total": "4",
+    "Recursos": [
+     {
+      "ids": "414693771",
+      "data": "2026-11-26",
+      "parte": "Caixa Econômica Federal",
+      "pedidos": "a concessão de efeito suspensivo ao presente agravo de instrumento, nos termos do art. 1.019, inciso I, do CPC, para suspender, até o julgamento final do recurso, o prosseguimento de atos executivos constritivos contra o agravante, incluindo as medidas requeridas em manifestação de Id. 619906070\no conhecimento e o provimento do presente agravo de instrumento, para reformar a decisão agravada , no capítulo que rejeitou a nulidade arguida\no reconhecimento da nulidade de todos os atos processuais praticados após 18/03/2024 em relação ao agravante, por ausência de intimação dos advogados regularmente constituídos nos autos (Aldair Capatti de Aquino, OAB/MS n. 2.162 - B, e Fausto Luiz Rezende de Aquino, OAB/MS n. 11.232), uma vez que a…\na consequente restituição, em favor do agravante, dos prazos para : i) pagamento voluntário do débito, sem os acréscimos do art. 523, § 1º, do CPC\na intimação do agravado para, querendo, apresentar contrarrazões, e a subsequente remessa dos autos ao d. Juízo a quo com a comunicação do julgado. Aguarda deferimento. F . 10 DE 10 Campo Grande/ MS , 25 de novembro de 2026 . ALDAIR CAPATTI DE AQUINO OAB/MS N. 2.162 - B A SSINATURA DIGITAL NOS…"
+     }
+    ]
    },
    "triagem": {
     "Urgência": "",
@@ -157875,7 +158006,7 @@
     "Tempest - Ciência": "",
     "Tempest - Hora protocolo": "",
     "Tempest - Limite PJe": "",
-    "Tipo de Julgamento": "",
+    "Tipo de Julgamento": "Agravo de Instrumento",
     "Hipóteses Monocrática": "",
     "Tempestividade": "",
     "Preparo": "",
@@ -161674,7 +161805,7 @@
    "processo": "5000953-13.2025.4.03.6003",
    "origem": {
     "Sentença - Decisão": "",
-    "Sentença - ID": "",
+    "Sentença - ID": "409687030",
     "Sentença - Honorários": "",
     "Sentença - Custas": "",
     "Sentença - Resultado": "",
@@ -161684,11 +161815,13 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-11T19:19:43.000Z",
+    "atualizado_em": "2026-12-12T12:24:33.000Z",
     "Autos - Inteiro teor": "Peça essencial sem texto",
     "Autos - Peças essenciais sem texto": "409687005 (Procuração/substabelecimento com reserva de poderes)",
     "Autos - Extraído em": "2026-12-12",
-    "Autos - Total": "46"
+    "Autos - Total": "46",
+    "Sentença - Data": "2026-01-15",
+    "Origem - Juízo": "1ª Vara Federal de Três Lagoas"
    },
    "triagem": {
     "Urgência": "",
@@ -161708,7 +161841,7 @@
     "Tempest - Ciência": "",
     "Tempest - Hora protocolo": "",
     "Tempest - Limite PJe": "",
-    "Tipo de Julgamento": "",
+    "Tipo de Julgamento": "Remessa Necessária",
     "Hipóteses Monocrática": "",
     "Tempestividade": "",
     "Preparo": "",
@@ -161723,7 +161856,7 @@
     "Observação da Representação": "",
     "MPF": "",
     "MPF - Custos Legis": "",
-    "ID do Parecer MPF": "",
+    "ID do Parecer MPF": "413823100",
     "Parecer - Sentido": "",
     "MPF - Info adicional": "",
     "Observação MPF": "",
@@ -161740,7 +161873,8 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "MPF - Data": "2026-11-20"
    },
    "producao": {
     "Destino": "",
@@ -183817,21 +183951,42 @@
    "processo": "5001486-83.2022.4.03.6000",
    "origem": {
     "Sentença - Decisão": "",
-    "Sentença - ID": "",
+    "Sentença - ID": "407252512",
     "Sentença - Honorários": "",
     "Sentença - Custas": "",
     "Sentença - Resultado": "",
     "Sentença - Fundamento": "",
     "Sentença - Providências": "",
-    "Contrarrazões - Situação": "",
+    "Contrarrazões - Situação": "apresentadas",
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-11T19:19:43.000Z",
+    "atualizado_em": "2026-12-12T12:24:33.000Z",
     "Autos - Inteiro teor": "Peça essencial sem texto",
     "Autos - Peças essenciais sem texto": "407252314 (Procuração/Habilitação)",
     "Autos - Extraído em": "2026-12-12",
-    "Autos - Total": "55"
+    "Autos - Total": "55",
+    "Sentença - Data": "2026-08-30",
+    "Origem - Juízo": "4ª Vara Federal de Campo Grande",
+    "Origem - Valor da causa": "R$ 54.616,00",
+    "Recursos": [
+     {
+      "ids": "407252513",
+      "data": "2026-09-24",
+      "parte": "União",
+      "teses": "histórico do caso e da sucessão cronológica do s fatos relevantes john wellegton de oliveira antunes\nlimites objetivos e temporais da coisa julgada – da ausência de identidade integral entre as causas de pedir\nagravamento superveniente e da modificação do suporte fático\nperícia médica indireta expressamente requerida – impossibilidade de utilizar a ausência da prova contra quem requereu sua produção\ndistinção em relação ao precedente desfavorável invocado na sentença\nnecessidade de distinguir a validade originária do licenciamento dos efeitos de eventual incapacidade superveniente\nnecessidade de cassação da sentença e do retorno dos autos à origem\nsubsidiariamente, da nulidade da sentença por cerceamento de defesa",
+      "pedidos": "Ante todo o exposto, requerem os Apelantes que o presente Recurso de Apelação seja conhecido e provido para: a ) afastar o reconhecimento da coisa julgada que fundamentou a extinção do processo, reconhecendo-se que a alegação de alteração substancial do quadro clínico e de eventual consolidação…\nconsequenteme nte, cassar a sentença de ID 601708883 , que extinguiu o processo sem resolução do mérito com fundamento no art. 485, V, do CPC, determinando-se o retorno dos autos ao Juízo de origem para regular prosseguimento\ndeterminar que, após a regular instrução, sejam apreciadas as pretensões remanescentes formuladas na petição inicial, inclusive as questões relativ as à prescrição e ao mérito, que foram expressamente consideradas prejudicadas pela sentença recorrida\nsubsidiariamente, caso este Egrégio Tribunal entenda não ser possível, com o conjunto probatório atualmente existente, definir desde logo a inexistência de identidade integral entre as causas de pedir, reconhecer a nulidade da sentença por cerceamento de defesa, determinando a reabertura da…\nseja concedida aos Apela ntes, em nome próprio, a gratuidade da justiça, com aplicação do art. 99, § 7º, do CPC e, caso necessário, prévia intimação para comprovação dos pressupostos legais\nem consequência da cassação da sentença, afastar a condenação sucumbencial nela estabel ecida, ficando a definição dos ônus sucumbenciais subordinada ao resultado do julgamento a ser proferido após o regular prosseguimento da demanda\npara fins de prequestionamento, apreciar expressamente a controvérsia à luz dos dispositivos constituciona is e legais indicados no tópico relativo ao prequestionamento, especialmente quanto aos limites da coisa julgada diante de fatos supervenientes e ao direito à produção da prova necessária ao…"
+     }
+    ],
+    "Contrarrazões": [
+     {
+      "ids": "407252515",
+      "data": "2026-10-07",
+      "parte": "União",
+      "teses": "inovação; identidade de partes e de pedidos, reconhecida pelos próprios; identidade de causa de pedir: os fatos invocados como novos são anteriores ao acórdão e ao trânsito em julgado da ação anterior; legalidade do licenciamento aferida no momento de sua prática; inaplicabilidade do art. 505, I, do CPC: inexistência de relação jurídica de trato continuado; da inexistência de cerceamento de defesa iv.1; Não há circularidade na sentença; Ausência de prejuízo; inaplicabilidade do precedente previdenciário invocado pelos apelantes; efeito devolutivo e prequestionamento",
+      "pedidos": "Por todo o exposto, requer a União:\no não conhecimento do recurso quanto às matérias que configuram inovação recursal, notadamente a reformulação da pretensão como situação jurídica autônoma posterior ao licenciamento e o pedido de perícia por especialista em oftalmologia, e quanto ao pedido de gratuidade da justiça, por ausência de…\nno mais, o desprovimento da apelação, com a integral manutenção da sentença que reconheceu a coisa julgada e extinguiu o processo sem resolução do mérito, nos termos do art. 485, V, do CPC\nsubsidiariamente, caso afastada a coisa julgada, o reconhecimento da prescrição, com a extinção do processo com resolução do mérito, nos termos do art. 487, II, do CPC\nainda subsidiariamente, caso superadas as questões anteriores e entendido possível o julgamento imediato, a improcedência dos pedidos\na majoração dos honorários advocatícios em grau recursal, nos termos do art. 85, § 11, do CPC\nem virtude do efeito devolutivo, sejam consideradas (i) toda a matéria alegada pela União e (ii) a decidida pelo juízo de primeira instância a seu favor quando do julgamento da apelação interposta pela parte adversa para que, na eventual hipótese de provimento recursal do apelante, sejam…"
+     }
+    ]
    },
    "triagem": {
     "Urgência": "",
@@ -183851,7 +184006,7 @@
     "Tempest - Ciência": "",
     "Tempest - Hora protocolo": "",
     "Tempest - Limite PJe": "",
-    "Tipo de Julgamento": "",
+    "Tipo de Julgamento": "Apelação",
     "Hipóteses Monocrática": "",
     "Tempestividade": "",
     "Preparo": "",
@@ -183866,7 +184021,7 @@
     "Observação da Representação": "",
     "MPF": "",
     "MPF - Custos Legis": "",
-    "ID do Parecer MPF": "",
+    "ID do Parecer MPF": "407252509",
     "Parecer - Sentido": "",
     "MPF - Info adicional": "",
     "Observação MPF": "",
@@ -183883,7 +184038,8 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "MPF - Data": "2026-01-27"
    },
    "producao": {
     "Destino": "",
@@ -214993,21 +215149,41 @@
    "processo": "5002297-14.2020.4.03.6000",
    "origem": {
     "Sentença - Decisão": "",
-    "Sentença - ID": "",
+    "Sentença - ID": "407301897",
     "Sentença - Honorários": "",
     "Sentença - Custas": "",
     "Sentença - Resultado": "",
     "Sentença - Fundamento": "",
     "Sentença - Providências": "",
-    "Contrarrazões - Situação": "",
+    "Contrarrazões - Situação": "apresentadas",
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-11T19:19:43.000Z",
+    "atualizado_em": "2026-12-12T12:24:33.000Z",
     "Autos - Inteiro teor": "Peça essencial sem texto",
     "Autos - Peças essenciais sem texto": "407300202 (Procuração/Habilitação)",
     "Autos - Extraído em": "2026-12-12",
-    "Autos - Total": "155"
+    "Autos - Total": "155",
+    "Sentença - Data": "2026-08-27",
+    "Origem - Juízo": "1ª Vara Federal de Campo Grande",
+    "Origem - Valor da causa": "R$ 631.914,51",
+    "Recursos": [
+     {
+      "ids": "407301898",
+      "data": "2026-09-02",
+      "parte": "ROSELI TEREZINHA MARTINHAGO",
+      "pedidos": "requer-se a esse Egrégio Tribunal Regional Federal da 3ª Região que: 1. Conheça e dê provimento ao presente Recurso de Apelação, para o fim de reformar integralmente a r. sentença recorrida"
+     }
+    ],
+    "Contrarrazões": [
+     {
+      "ids": "407301900",
+      "data": "2026-10-27",
+      "parte": "União",
+      "teses": "ausência de direito à reversão da pensão de ex-combatente",
+      "pedidos": "Por todo o exposto, requer a UNIÃO que seja negado provimento ao recurso de apelação e mantida a sentença em todos os seus termos"
+     }
+    ]
    },
    "triagem": {
     "Urgência": "",
@@ -215027,7 +215203,7 @@
     "Tempest - Ciência": "",
     "Tempest - Hora protocolo": "",
     "Tempest - Limite PJe": "",
-    "Tipo de Julgamento": "",
+    "Tipo de Julgamento": "Apelação",
     "Hipóteses Monocrática": "",
     "Tempestividade": "",
     "Preparo": "",
@@ -238781,21 +238957,40 @@
    "processo": "5003219-79.2025.4.03.6000",
    "origem": {
     "Sentença - Decisão": "",
-    "Sentença - ID": "",
+    "Sentença - ID": "391667059",
     "Sentença - Honorários": "",
     "Sentença - Custas": "",
     "Sentença - Resultado": "",
     "Sentença - Fundamento": "",
     "Sentença - Providências": "",
-    "Contrarrazões - Situação": "",
+    "Contrarrazões - Situação": "apresentadas",
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-11T19:19:43.000Z",
+    "atualizado_em": "2026-12-12T12:24:33.000Z",
     "Autos - Inteiro teor": "Peça essencial sem texto",
     "Autos - Peças essenciais sem texto": "391666875 (Procuração/substabelecimento sem reserva de poderes)",
     "Autos - Extraído em": "2026-12-12",
-    "Autos - Total": "49"
+    "Autos - Total": "49",
+    "Sentença - Data": "2026-07-10",
+    "Origem - Juízo": "3ª Vara Federal de Presidente Prudente",
+    "Origem - Valor da causa": "R$ 1.000,00",
+    "Recursos": [
+     {
+      "ids": "391667064",
+      "data": "2026-08-05",
+      "parte": "LUIS MARIA DORNELLES CASTILHO",
+      "teses": "súmula da decisão recorrida\nsupremacia da prova documental sobre declarações verbais",
+      "pedidos": "FINAIS Frente a todo s o s fatos e fundamentos jurídico s deduzido s , pugna a Apelante pelo conhecimento e pelo TOTAL PROVIMENTO do presente Recurso de Apelação, para o fim de reformar integralmente a R . S entença, julgando-se totalmente procedentes os pedidos iniciais para:\nO conhecimento do presente Recurso de Apelação, por preencher todos os requisitos de admissibilidade\nA concessão da tutela antecipada recursal / efeito suspensivo ativo, determinando-se a imediata suspensão da pena de perdimento e a restituição do veículo Toyota Corolla Cross XRE 2.0 ao Apelante, assumindo este o encargo de fiel depositário até o julgamento final da demanda\nNo mérito, o total PROVIMENTO do apelo, para o fim de reformar a r. sentença recorrida e conceder a segurança, reconhecendo o Apelante como terceiro de boa - fé e anulando definitivamente a pena de perdimento decretada no Processo Administrativo nº 0100100 - 121724/2025\nA intimação do Ministério Público Federal para intervir no feito, caso entenda necessário"
+     }
+    ],
+    "Contrarrazões": [
+     {
+      "ids": "391667069",
+      "data": "2026-08-12",
+      "parte": "União"
+     }
+    ]
    },
    "triagem": {
     "Urgência": "",
@@ -238815,7 +239010,7 @@
     "Tempest - Ciência": "",
     "Tempest - Hora protocolo": "",
     "Tempest - Limite PJe": "",
-    "Tipo de Julgamento": "",
+    "Tipo de Julgamento": "Apelação",
     "Hipóteses Monocrática": "",
     "Tempestividade": "",
     "Preparo": "",
@@ -238830,7 +239025,7 @@
     "Observação da Representação": "",
     "MPF": "",
     "MPF - Custos Legis": "",
-    "ID do Parecer MPF": "",
+    "ID do Parecer MPF": "414163617",
     "Parecer - Sentido": "",
     "MPF - Info adicional": "",
     "Observação MPF": "",
@@ -238847,7 +239042,8 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "MPF - Data": "2026-11-23"
    },
    "producao": {
     "Destino": "",
@@ -250388,7 +250584,7 @@
    "processo": "5003722-66.2026.4.03.6000",
    "origem": {
     "Sentença - Decisão": "",
-    "Sentença - ID": "",
+    "Sentença - ID": "407602525",
     "Sentença - Honorários": "",
     "Sentença - Custas": "",
     "Sentença - Resultado": "",
@@ -250398,11 +250594,14 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-11T19:19:43.000Z",
+    "atualizado_em": "2026-12-12T12:24:33.000Z",
     "Autos - Inteiro teor": "Peça essencial sem texto",
     "Autos - Peças essenciais sem texto": "407602500 (Petição inicial - PDF); 407602501 (Procuração/substabelecimento com reserva de poderes)",
     "Autos - Extraído em": "2026-12-12",
-    "Autos - Total": "38"
+    "Autos - Total": "38",
+    "Sentença - Data": "2026-10-03",
+    "Origem - Juízo": "3ª Vara Federal de Franca",
+    "Origem - Valor da causa": "R$ 1.000,00"
    },
    "triagem": {
     "Urgência": "",
@@ -250422,7 +250621,7 @@
     "Tempest - Ciência": "",
     "Tempest - Hora protocolo": "",
     "Tempest - Limite PJe": "",
-    "Tipo de Julgamento": "",
+    "Tipo de Julgamento": "Remessa Necessária",
     "Hipóteses Monocrática": "",
     "Tempestividade": "",
     "Preparo": "",
@@ -250437,7 +250636,7 @@
     "Observação da Representação": "",
     "MPF": "",
     "MPF - Custos Legis": "",
-    "ID do Parecer MPF": "",
+    "ID do Parecer MPF": "413946859",
     "Parecer - Sentido": "",
     "MPF - Info adicional": "",
     "Observação MPF": "",
@@ -250454,7 +250653,8 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "MPF - Data": "2026-11-21"
    },
    "producao": {
     "Destino": "",
@@ -302170,11 +302370,35 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-11T19:19:43.000Z",
+    "atualizado_em": "2026-12-12T12:24:33.000Z",
     "Autos - Inteiro teor": "Completo",
     "Autos - Peças essenciais sem texto": "",
     "Autos - Extraído em": "2026-12-12",
-    "Autos - Total": "32"
+    "Autos - Total": "32",
+    "Sentença - Data": "2026-03-27",
+    "Origem - Juízo": "3ª Vara Federal de Presidente Prudente",
+    "Origem - Valor da causa": "R$ 1.000,00",
+    "Outras peças": [
+     {
+      "tipo": "Petição intercorrente — Renúncia de Prazo",
+      "ids": "410243025",
+      "data": ""
+     },
+     {
+      "tipo": "Petição intercorrente — Resposta à Apelação",
+      "ids": "410243233",
+      "data": ""
+     }
+    ],
+    "Recursos": [
+     {
+      "ids": "410243029",
+      "data": "2026-10-29",
+      "parte": "BMG FOODS IMPORTACAO E EXPORTACAO LTDA EM RECUPERACAO JUDICIAL",
+      "teses": "modulação de efeitos do tema 1.079 quanto às contribuições ao sesc e ao senac",
+      "pedidos": "a apelante requer o conhecimento e o provimento desta apelação, para reformar a sentença e conceder parcialmente a segurança, a fim de:\nreconhecer a incidência, no caso, da modulação de efeitos fixada no Tema 1.079 do STJ, assegurando à apelante o direito de apurar as contribuições ao SESC e ao SENAC com base de cálculo limitada a vinte salários mínimos , calculada sobre a totalidade da folha de salários, no período compreendido…\nreconhecer que a contribuição ao SEBRAE, por incidir como adicional sobre a mesma base, acompanha a limitação referida no item anterior no mesmo período\ndeclarar o direito à compensação dos valores recolhidos a maior nesse período, atualizados pela taxa SELIC, após o trânsito em julgado (art. 170 - A do CTN), observados o art. 74 da Lei nº 9.430/1996 e o art. 26 - A da Lei nº 11.457/2007. Sem condenação em honorários, nos termos do art. 25 da Lei…"
+     }
+    ]
    },
    "triagem": {
     "Urgência": "",
@@ -302194,14 +302418,14 @@
     "Tempest - Ciência": "",
     "Tempest - Hora protocolo": "",
     "Tempest - Limite PJe": "",
-    "Tipo de Julgamento": "",
+    "Tipo de Julgamento": "Apelação",
     "Hipóteses Monocrática": "",
     "Tempestividade": "",
     "Preparo": "",
     "AJG": "",
     "DPU (controle)": "",
     "Representação": "",
-    "ID da Procuração": "",
+    "ID da Procuração": "410243007",
     "Impedimento / Suspeição": "",
     "Observação do Impedimento": "",
     "Regularidade": "",
@@ -302209,7 +302433,7 @@
     "Observação da Representação": "",
     "MPF": "",
     "MPF - Custos Legis": "",
-    "ID do Parecer MPF": "",
+    "ID do Parecer MPF": "414116017",
     "Parecer - Sentido": "",
     "MPF - Info adicional": "",
     "Observação MPF": "",
@@ -302226,7 +302450,16 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "MPF - Data": "2026-11-23",
+    "Procurações": [
+     {
+      "id": "410243007",
+      "data": "2023-08-31",
+      "validade": "Válida",
+      "advogados": "JOÃO VICTOR AZEVEDO KOLITSKI STASIU (OAB/PR 103.456) · WELLINGTON HENRIQUE COSTA PIMENTA (OAB/PR 70.522)"
+     }
+    ]
    },
    "producao": {
     "Destino": "",
@@ -363149,17 +363382,47 @@
    "processo": "5013556-64.2024.4.03.6000",
    "origem": {
     "Sentença - Decisão": "",
-    "Sentença - ID": "",
+    "Sentença - ID": "414754652",
     "Sentença - Honorários": "",
     "Sentença - Custas": "",
     "Sentença - Resultado": "",
     "Sentença - Fundamento": "",
     "Sentença - Providências": "",
-    "Contrarrazões - Situação": "",
+    "Contrarrazões - Situação": "apresentadas",
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-11T19:19:43.000Z"
+    "atualizado_em": "2026-12-12T12:24:33.000Z",
+    "Sentença - Data": "2026-08-21",
+    "Origem - Juízo": "4ª Vara Federal de Campo Grande",
+    "Origem - Valor da causa": "R$ 1.535.665,96",
+    "Recursos": [
+     {
+      "ids": "414754654",
+      "data": "2026-09-09",
+      "parte": "União",
+      "teses": "doença - alfa manosidose\nmedicamento alfavelmanase\ntema 6 da repercussão geral do STF\nbula e situação clínica da parte autora\nponderação de interesses - vida e saúde da parte autora x vida e saúde das demais pessoas que dependem do sistema único de saúde\nsubsidiariamente - contracautelas"
+     },
+     {
+      "ids": "414754658",
+      "data": "2026-09-17",
+      "pedidos": "o direcionamento do cumprimento à União, a quem cabe custear integralmente as ações de fornecimento de medicamentos de competência da Justiça Federal (Tema 1234, item 3)\na correção do capítulo do ressarcimento, para que o reembolso ao Estado se- ja integral , nos termos do item 3 da tese , afastado o percentual de 65% do subitem 3.3.1, Av. Afonso Pena nº 6.134, Chácara Cachoeira - CEP 79.040-010, Campo Grande-MS www.pge.ms.gov.br NN. 2024.01.027133 - Página 9…\no afastamento da condenação do Estado em honorários advocatícios , por não ter dado causa à lide e nos termos do item 3.1 do Tema 1234. Para fins de prequestionamento , o Estado requer o pronunciamento expresso so- bre os enunciados das Súmulas Vinculantes nº 60 e nº 61, sobre os itens 2, alíneas…"
+     }
+    ],
+    "Contrarrazões": [
+     {
+      "ids": "414754657",
+      "data": "2026-09-15",
+      "parte": "PEDRO HENRIQUE ALVES ROMANHOLI",
+      "teses": "inexistência de substituto terapêutico incorporado ao SUSTambém não procede a alegação de que não teria sido demonstrada a ineficácia ou inexistência de alternativa terapêutica disponibilizada pelo SUS.A questão foi expressamente submetida aos peritos; existência de evidência científica de alto nívelO principal fundamento do recurso da União é frontalmente contrariado pela prova pericial; compatibilidade do quadro do autor com a bula. erro objetivo das razões; imprescindibilidade clínica. instrução probatória que supera qualquer questionamento formal sobre o relatório iniciala; custo do tratamento e da ponderação genérica invocada pela uniãoa"
+     },
+     {
+      "ids": "414754660",
+      "data": "2026-09-29",
+      "teses": "direito fundamental à saúde e da proteção integral à criança; compatibilidade entre a literatura científica e as conclusões da perícia judicial; necessidade de interpretação adequada do Tema; ausência de pedido de incorporação perante a conitec; distinção entre comprometimento neurológico e manifestações não neurológicas; inexistência de substituto terapêutico específico no SUS; imprescindibilidade clínica à luz do conjunto probatório; manutenção da tutela antecipada; direcionamento da obrigação à união e do ressarcimento interfederativo; honorários advocatícios",
+      "pedidos": "o conhecimento da apelação interposta pelo Estado de Mato Grosso do Sul\no desprovimento do pedido principal de reforma da sentença, mantendo-se a procedência do pedido de fornecimento da alfavelmanase à parte autora\no reconhecimento de que a literatura científica contém ensaio clínico randomizado de fase III sobre a alfavelmanase, devendo seus resultados ser considerados na apreciação do item 2, alínea “d”, do Tema 6 do STF, em conjunto com a prova técnica produzida nos autos\na manutenção da tutela antecipada concedida na sentença, assegurando-se a continuidade do fornecimento da medicação conforme a prescrição médica e enquanto persistir a indicação clínica\nsubsidiariamente, caso acolhidos os pedidos relativos ao direcionamento da obrigação e ao ressarcimento, que a adequação observe os parâmetros do Tema 1.234, preservando-se a efetividade do fornecimento e a possibilidade de atuação supletiva do Estado quando necessária\na manutenção da condenação honorária em favor da Defensoria Pública da União, observadas as regras aplicáveis à distribuição do encargo sucumbencial entre os entes públicos\no enfrentamento expresso dos dispositivos constitucionais, legais e precedentes vinculantes indicados, para fins de prequestionamento"
+     }
+    ]
    },
    "triagem": {
     "Urgência": "",
@@ -363179,14 +363442,14 @@
     "Tempest - Ciência": "",
     "Tempest - Hora protocolo": "",
     "Tempest - Limite PJe": "",
-    "Tipo de Julgamento": "",
+    "Tipo de Julgamento": "Apelação",
     "Hipóteses Monocrática": "",
     "Tempestividade": "",
     "Preparo": "",
     "AJG": "",
     "DPU (controle)": "",
     "Representação": "",
-    "ID da Procuração": "",
+    "ID da Procuração": "414754385",
     "Impedimento / Suspeição": "",
     "Observação do Impedimento": "",
     "Regularidade": "",
@@ -363194,7 +363457,7 @@
     "Observação da Representação": "",
     "MPF": "",
     "MPF - Custos Legis": "",
-    "ID do Parecer MPF": "",
+    "ID do Parecer MPF": "414754609",
     "Parecer - Sentido": "",
     "MPF - Info adicional": "",
     "Observação MPF": "",
@@ -363211,7 +363474,16 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "MPF - Data": "2025-10-01",
+    "Procurações": [
+     {
+      "id": "414754385",
+      "data": "2021-02-05",
+      "validade": "Válida",
+      "advogados": ""
+     }
+    ]
    },
    "producao": {
     "Destino": "",
@@ -404819,11 +405091,19 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-11T19:19:43.000Z",
+    "atualizado_em": "2026-12-12T12:24:33.000Z",
     "Autos - Inteiro teor": "Completo",
     "Autos - Peças essenciais sem texto": "",
     "Autos - Extraído em": "2026-12-12",
-    "Autos - Total": "4"
+    "Autos - Total": "4",
+    "Recursos": [
+     {
+      "ids": "412770612",
+      "data": "2026-11-17",
+      "teses": "eficácia preclusiva da coisa julgada. parâmetros do título executivo",
+      "pedidos": "Inicialmente, seja conferido efeito suspensivo ao presente recurso de agravo de instrumento, nos termos do artigo 1.019, I, do CPC, comunicando ao juiz a decisão\nSeja intimado a parte agravada para, querendo, responder ao presente recurso, nos termos do art. 1.019, II do CPC\nApós regular processamento, seja dado provimento ao presente recurso, para reformar decisão do juízo a quo , nos termos da fundamentação, para afastar o direito à aposentadoria especial, mantendo, por conseguinte, apenas o direito à averbação do tempo de serviço e revisão da aposentadoria que já…"
+     }
+    ]
    },
    "triagem": {
     "Urgência": "",
@@ -404843,7 +405123,7 @@
     "Tempest - Ciência": "",
     "Tempest - Hora protocolo": "",
     "Tempest - Limite PJe": "",
-    "Tipo de Julgamento": "",
+    "Tipo de Julgamento": "Agravo de Instrumento",
     "Hipóteses Monocrática": "",
     "Tempestividade": "",
     "Preparo": "",
@@ -406220,11 +406500,19 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-11T19:19:43.000Z",
+    "atualizado_em": "2026-12-12T12:24:33.000Z",
     "Autos - Inteiro teor": "Peça essencial sem texto",
     "Autos - Peças essenciais sem texto": "414172398 (Documentos Diversos); 414172399 (Documentos Diversos)",
     "Autos - Extraído em": "2026-12-12",
-    "Autos - Total": "12"
+    "Autos - Total": "12",
+    "Recursos": [
+     {
+      "ids": "414172389",
+      "data": "2026-11-23",
+      "parte": "agravante",
+      "teses": "limites objetivos do título executivo judicial e da vedação à ampliação da condenação em sede de liquidação\nequívoco na definição do preço aplicável à liquidação\nincompatibilidade entre a adoção do preço atualizado a agosto/2025 e a incidência de juros moratórios retroativos a 2000/2001 (bis in idem)\nausência de respaldo para os juros moratórios nos percentuais aplicados\ntermo inicial dos juros moratórios e da necessidade de distinguir a constituição em mora da obrigação originária da exigibilidade do valor pecuniário apurado em liquidação\nindevida incidência de juros moratórios sobre a multa contratual de 10%\nincorreção da base de cálculo dos honorários sucumbenciais\nnecessidade de comprovação e de fundamentação para a inclusão das custas n a liquidação"
+     }
+    ]
    },
    "triagem": {
     "Urgência": "",
@@ -406244,7 +406532,7 @@
     "Tempest - Ciência": "",
     "Tempest - Hora protocolo": "",
     "Tempest - Limite PJe": "",
-    "Tipo de Julgamento": "",
+    "Tipo de Julgamento": "Agravo de Instrumento",
     "Hipóteses Monocrática": "",
     "Tempestividade": "",
     "Preparo": "",
