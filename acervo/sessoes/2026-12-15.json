@@ -3,7 +3,7 @@
  "versao": 1,
  "nome": "15/12/2026",
  "date": "2026-12-15",
- "atualizadoEm": "2026-12-12T11:54:00.682Z",
+ "atualizadoEm": "2026-12-12T11:54:09.268Z",
  "itens": [
   {
    "cnj": "5007018-67.2024.4.03.6000",
@@ -8984,7 +8984,7 @@
    "resultado": "",
    "dataMinuta": "",
    "dataCorrecao": "",
-   "dataLiberacao": "",
+   "dataLiberacao": "2026-12-12",
    "obs": "",
    "ctl": {
     "resJulg": "Proposta: negar provimento ao agravo interno: correção do FGTS pela TR (Tema 731/STJ; ADI 5.090/STF, efeitos prospectivos) [VALIDAR: honorários recursais no agravo interno]",
@@ -9033,8 +9033,8 @@
       }
      ]
     },
-    "editadoPor": "Bruno",
-    "editadoEm": "2026-11-23T21:05:04.568Z",
+    "editadoPor": "Bruno · painel CMT",
+    "editadoEm": "2026-12-12T11:54:09.268Z",
     "lote": {
      "id": "1512-1s",
      "item": 168,
