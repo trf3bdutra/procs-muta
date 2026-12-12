@@ -3,7 +3,7 @@
  "versao": 1,
  "nome": "15/12/2026",
  "date": "2026-12-15",
- "atualizadoEm": "2026-12-12T11:53:52.223Z",
+ "atualizadoEm": "2026-12-12T11:54:00.682Z",
  "itens": [
   {
    "cnj": "5007018-67.2024.4.03.6000",
@@ -8903,7 +8903,7 @@
    "resultado": "",
    "dataMinuta": "2026-11-30",
    "dataCorrecao": "",
-   "dataLiberacao": "",
+   "dataLiberacao": "2026-12-12",
    "obs": "Dúvida sobre modelo pré-aprovado. Na ementa, consta que a apelação deve ser julgada",
    "ctl": {
     "mpf": "Sem hipótese",
@@ -8961,8 +8961,8 @@
       }
      ]
     },
-    "editadoPor": "Planilha Google",
-    "editadoEm": "2026-12-01T05:15:53.917Z",
+    "editadoPor": "Bruno · painel CMT",
+    "editadoEm": "2026-12-12T11:54:00.682Z",
     "lote": {
      "id": "1512-1s",
      "item": 167,
