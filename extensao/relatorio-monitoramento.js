@@ -15,6 +15,7 @@
   var CAPS = {
     votos: [['revisor', 'Não liberados por revisor'], ['naoLib', 'Voto lançado, não liberado'], ['retirados', 'Retirados de pauta'], ['mesa', 'Em mesa e vindos de sessão anterior']],
     minutas: [['servidor', 'Por servidor (minuta)'], ['revisor', 'Por revisor (correção)'], ['semMinuta', 'Sem minuta'], ['semCorrecao', 'Minutados sem correção'], ['semLiberacao', 'Corrigidos sem liberação']],
+    combinado: [['equipe', 'Pendências por servidor e por revisor'], ['naoLib', 'Não liberados, com a etapa da minuta'], ['retirados', 'Retirados de pauta'], ['mesa', 'Em mesa e vindos de sessão anterior']],
     acordaos: [['resultado', 'Julgados por resultado'], ['assinar', 'Assinar inteiro teor'], ['movimentos', 'Lançar movimentações'], ['aguardando', 'Ainda em "Aguardando a sessão"'], ['concluidos', 'Fora das tarefas de sessão'], ['retirados', 'Retirados e adiados']]
   };
 
@@ -126,6 +127,16 @@
     }).join('') + '</tbody></table>';
   }
   function caixa(rot, tit, ok, corpo, sub) { var b = (ARTE.band || '').replace('<svg ', '<svg aria-hidden="true" '); return '<div class="hd' + (sub ? ' sub' : '') + '">' + b + '<small>' + esc(rot) + '</small><b>' + esc(tit) + '</b>' + (ok ? '<span class="ok">' + esc(ok) + '</span>' : '') + '</div>' + corpo; }
+  /* 0.83.13 · topo compacto (relatório Votos e minutas): título numa linha e uma faixa de números por assunto */
+  function heroCompacto(titulo, faixas) {
+    var s = S.sessoes.find(function (x) { return x.date === S.data; }) || {};
+    return '<header class="hero compacto"><div class="g">' + (ARTE.cover || '') + '</div><div class="top"><div><div class="kick">Pauta de julgamento · Turma Regional de MS</div><h1>' + titulo + '</h1>' +
+      '<div class="sub">Sessão de ' + esc(dataBr(S.data)) + (s.hora ? ', ' + esc(s.hora) : '') + (S.idPje ? ' · ID ' + esc(S.idPje) : '') + ' · Gab. do Des. Fed. Carlos Muta · gerado em ' + esc(hora(new Date().toISOString())) + '</div></div>' +
+      '<div class="logo">' + (ARTE.logo || '') + '</div></div>' + faixas.map(function (f) {
+        return '<div class="faixa"><span class="rot">' + esc(f[0]) + '</span>' + f[1].map(function (k) { return '<span class="k"><b' + (k[2] ? ' class="' + k[2] + '"' : '') + '>' + esc(k[0]) + '</b>' + esc(k[1]) + '</span>'; }).join('') +
+          (f[2] != null ? '<span class="mini"><i style="width:' + f[2] + '%"></i></span><span class="pc">' + f[2] + '%</span>' : '') + '</div>';
+      }).join('') + '</header>';
+  }
   function hero(titulo, kpis, barra) {
     var s = S.sessoes.find(function (x) { return x.date === S.data; }) || {};
     return '<header class="hero"><div class="g">' + (ARTE.cover || '') + '</div><div class="top"><div><div class="kick">Pauta de julgamento · Turma Regional de MS</div><h1>' + titulo + '</h1><div class="rule"></div>' +
@@ -179,6 +190,32 @@
     if (cap('semLiberacao')) h += sec(++n, 'Corrigidos sem liberação', R.semLiberacao.length + ' processos', tabela(R.semLiberacao, 'off', ['Corrigido em', dt('dataCorrecao')]));
     return h + nota('Minuta e correção: datas registradas no Controle de pauta do Ex Officio (o processo liberado conta como minutado e corrigido). ' + fonteTxt(R.fontes));
   }
+  function docCombinado() {
+    var o = { itens: S.itens, tarefa: S.tarefa, painel: S.painel, lidoApp: S.lidoApp }, V = D.situacaoVotos(o), M = D.minutas(o), n = 0, h = '';
+    h += heroCompacto('<b>Votos</b> e minutas', [
+      ['Votos', [[V.emPauta, 'em pauta'], [V.liberados, 'liberados', 'lib'], [V.naoLiberados.length, 'não liberados', 'nl'], ['−' + V.retirados.length, 'saíram'], [V.mesa.length + (V.anterior.length ? '+' + V.anterior.length : ''), 'em mesa']], V.pct],
+      ['Minutas', [[M.minutados, 'minutados'], [M.corrigidos, 'corrigidos'], [M.semMinuta.length, 'sem minuta', M.semMinuta.length ? 'nl' : ''], [M.semCorrecao.length, 'sem correção', M.semCorrecao.length ? 'nl' : ''], [M.semLiberacao.length, 'corrigidos sem liberar']], M.total ? Math.round(100 * M.corrigidos / M.total) : 0]
+    ]);
+    if (cap('equipe')) {
+      var mini = function (G, feito, pend) {
+        return '<table class="eq"><thead><tr><th>' + esc(feito[0]) + '</th><th class="r">Total</th><th class="r">' + esc(feito[1]) + '</th><th class="r">' + esc(pend) + '</th><th>Andamento</th></tr></thead><tbody>' + G.map(function (g) {
+          return '<tr><td>' + esc(g.nome) + '</td><td class="r">' + g.total + '</td><td class="r">' + g.feitos + '</td><td class="r"><b>' + (g.pendentes || '–') + '</b></td><td><span class="bk"><i style="width:' + (g.total ? 100 * g.feitos / g.total : 0).toFixed(1) + '%"></i></span></td></tr>';
+        }).join('') + '</tbody></table>';
+      };
+      h += sec(++n, 'Pendências por servidor e por revisor', V.naoLiberados.length + ' não liberados',
+        '<div class="duo"><div>' + mini(M.porServidor, ['Servidor', 'Minutados'], 'Sem minuta') + '</div><div>' + mini(M.porRevisor, ['Revisor', 'Corrigidos'], 'Sem correção') + '</div></div>');
+    }
+    var etapa = function (l) { return l.dataCorrecao ? 'corrigido ' + dataBr(l.dataCorrecao).slice(0, 5) : l.dataMinuta ? 'minutado ' + dataBr(l.dataMinuta).slice(0, 5) : 'sem minuta'; };
+    if (cap('naoLib')) h += sec(++n, 'Voto lançado, não liberado', V.naoLiberados.length + ' processos', tabela(V.naoLiberados, 'off', ['Etapa da minuta', etapa]));
+    if (cap('retirados')) h += sec(++n, 'Retirados de pauta', V.retirados.length + ' processos', tabela(V.retirados));
+    if (cap('mesa') && (V.mesa.length || V.anterior.length)) {
+      var on = function (L) { var k = L.filter(function (l) { return l.liberado; }).length; return k === L.length ? 'feitos e liberados' : k + ' de ' + L.length + ' liberados'; };
+      h += '<section class="sec box">' + caixa(String(++n).padStart(2, '0') + ' · Em mesa', V.mesa.length + ' apresentados em mesa', on(V.mesa), tabelaMarcada(V.mesa)) +
+        (V.anterior.length ? caixa('Também na aba Mesa', V.anterior.length + ' vindos de sessão anterior', on(V.anterior), tabelaMarcada(V.anterior), true) : '') + '</section>';
+    }
+    return h + nota('Minuta e correção: datas do Controle de pauta do Ex Officio (o liberado conta como minutado e corrigido). ' + fonteTxt(V.fontes) +
+      ' Em pauta = processos do gabinete na sessão menos os retirados (o Resumo de pauta conta o retirado também como "Proclamado").');
+  }
   function docAcordaos() {
     var R = D.acordaos({ itens: S.itens, acordaos: S.acordaos, lidoApp: S.lidoApp }), n = 0, h = '';
     var jul = R.total - R.retirados.length;
@@ -201,15 +238,15 @@
   function desenhar() {
     pintarOpcoes();
     var band = 'data:image/svg+xml,' + encodeURIComponent(ARTE.band || '<svg xmlns="http://www.w3.org/2000/svg"/>');
-    var tit = { votos: 'SITUAÇÃO DOS VOTOS', minutas: 'MINUTAS', acordaos: 'ACÓRDÃOS' }[S.tipo];
+    var tit = { votos: 'SITUAÇÃO DOS VOTOS', minutas: 'MINUTAS', combinado: 'VOTOS E MINUTAS', acordaos: 'ACÓRDÃOS' }[S.tipo];
     $('rm-page').textContent = '@page{size:A4;margin:19mm 14mm 13mm;@top-center{content:"PAUTA DE ' + dataBr(S.data) + ' · ' + tit + ' · GAB. A";background-color:#0b4552;background-image:url("' + band + '");background-size:100% 100%;color:#fff;font:600 6.8pt "Fira Sans","Segoe UI",Calibri,Arial,sans-serif;letter-spacing:.14em;height:9mm;vertical-align:middle}' +
       '@bottom-left{content:"Gab. A – Turma Regional de MS · HERO18810";font:7pt "Fira Sans","Segoe UI",Calibri,Arial,sans-serif;color:#8a9498}@bottom-right{content:counter(page) " / " counter(pages);font:600 7pt "Fira Sans","Segoe UI",Calibri,Arial,sans-serif;color:#5b666a}}' +
       '@page:first{margin-top:12mm;@top-center{content:none;background:none}}';
-    document.title = 'Pauta de ' + dataBr(S.data) + ' – ' + { votos: 'Situação dos votos', minutas: 'Minutas', acordaos: 'Acórdãos' }[S.tipo];
+    document.title = 'Pauta de ' + dataBr(S.data) + ' – ' + { votos: 'Situação dos votos', minutas: 'Minutas', combinado: 'Votos e minutas', acordaos: 'Acórdãos' }[S.tipo];
     var p = $('rm-papel');
     if (!S.itens) { p.innerHTML = '<div class="doc"><p class="vz">Lendo a pauta do aplicativo…</p></div>'; return; }
     if (!S.itens.length) { p.innerHTML = '<div class="doc"><p class="vz">A pauta de ' + esc(dataBr(S.data)) + ' não tem processos no aplicativo.</p></div>'; return; }
-    p.innerHTML = '<div class="doc">' + (S.tipo === 'minutas' ? docMinutas() : S.tipo === 'acordaos' ? docAcordaos() : docVotos()) + '</div>';
+    p.innerHTML = '<div class="doc' + (S.tipo === 'combinado' ? ' cmp' : '') + '">' + (S.tipo === 'minutas' ? docMinutas() : S.tipo === 'acordaos' ? docAcordaos() : S.tipo === 'combinado' ? docCombinado() : docVotos()) + '</div>';
     try { history.replaceState(null, '', '?tipo=' + S.tipo + '&data=' + S.data); } catch (e) {}
   }
 

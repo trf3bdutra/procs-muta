@@ -62,6 +62,7 @@ test('gerador: página, scripts e botão no Monitoramento; só leitura', () => {
   const js = ler('extensao/relatorio-monitoramento.js');
   assert.doesNotMatch(js, /method:\s*'POST'|acao:\s*'liberar'/, 'o gerador não grava no app');
   assert.match(js, /hero-ronda-tarefa/); assert.match(js, /hero-acordaos/);
+  assert.match(js, /function docCombinado/); assert.match(html, /value="combinado"/, 'relatório Votos e minutas, com topo compacto');
   assert.match(ler('extensao/ronda.js'), /relatorio-monitoramento\.html/);
   const arte = ler('extensao/relatorio-arte.js');
   assert.match(arte, /"cover": ?"<svg/); assert.match(arte, /"logo": ?"<svg/);
