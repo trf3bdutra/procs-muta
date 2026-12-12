@@ -1,7 +1,7 @@
 {
  "schema": "gabcmt.equipe.matriz",
  "versao": 1,
- "geradoEm": "2026-12-12T03:17:51Z",
+ "geradoEm": "2026-12-12T11:22:51Z",
  "geradoPor": "scripts/equipe/matriz_minutas.py",
  "tipos": [
   "Apelação",
@@ -19,7 +19,7 @@
    "servidor": "Dalete",
    "noCadastro": true,
    "minutaNoCadastro": true,
-   "total": 359,
+   "total": 360,
    "correcoes": 0,
    "assuntosCorrigidos": {},
    "tipos": {
@@ -27,22 +27,22 @@
     "Apelação e remessa": 8,
     "Remessa necessária": 2,
     "Agravo de instrumento": 1,
-    "Embargos de declaração": 28,
+    "Embargos de declaração": 29,
     "Agravo interno": 1,
     "Juízo de retratação": 3,
     "Decisão monocrática": 0,
     "Outras classes": 0
    },
    "secoes": {
-    "3ª Seção": 312,
+    "3ª Seção": 313,
     "2ª Seção": 31,
     "sem seção": 9,
     "1ª Seção": 7
    },
    "ramos": {
-    "DIREITO PREVIDENCIÁRIO": 159,
+    "DIREITO PREVIDENCIÁRIO": 161,
     "DIREITO ASSISTENCIAL": 149,
-    "sem ramo": 21,
+    "sem ramo": 20,
     "DIREITO TRIBUTÁRIO": 18,
     "DIREITO ADMINISTRATIVO E OUTRAS MATÉRIAS DE DIREITO PÚBLICO": 11,
     "DIREITO CIVIL": 1
@@ -50,7 +50,7 @@
    "assuntos": {
     "Pessoa com Deficiência": 128,
     "Pensão por Morte (Art. 74/9)": 79,
-    "Aposentadoria por Incapacidade Permanente": 20,
+    "Aposentadoria por Incapacidade Permanente": 21,
     "Salário-Maternidade (Art. 71/73)": 14,
     "Benefício Assistencial (Art. 203,V CF/88)": 13,
     "Auxílio por Incapacidade Temporária": 11,
@@ -80,7 +80,7 @@
    "servidor": "Estela",
    "noCadastro": true,
    "minutaNoCadastro": true,
-   "total": 291,
+   "total": 292,
    "correcoes": 0,
    "assuntosCorrigidos": {},
    "tipos": {
@@ -91,19 +91,20 @@
     "Embargos de declaração": 5,
     "Agravo interno": 0,
     "Juízo de retratação": 0,
-    "Decisão monocrática": 0,
+    "Decisão monocrática": 1,
     "Outras classes": 0
    },
    "secoes": {
     "3ª Seção": 275,
     "sem seção": 9,
     "2ª Seção": 6,
-    "1ª Seção": 1
+    "1ª Seção": 2
    },
    "ramos": {
-    "DIREITO PREVIDENCIÁRIO": 242,
-    "sem ramo": 48,
-    "DIREITO ADMINISTRATIVO E OUTRAS MATÉRIAS DE DIREITO PÚBLICO": 1
+    "DIREITO PREVIDENCIÁRIO": 244,
+    "sem ramo": 46,
+    "DIREITO ADMINISTRATIVO E OUTRAS MATÉRIAS DE DIREITO PÚBLICO": 1,
+    "DIREITO DA SAÚDE": 1
    },
    "assuntos": {
     "Aposentadoria por Incapacidade Permanente": 92,
@@ -150,10 +151,10 @@
     "sem seção": 3
    },
    "ramos": {
-    "DIREITO PREVIDENCIÁRIO": 163,
+    "DIREITO PREVIDENCIÁRIO": 165,
     "DIREITO ADMINISTRATIVO E OUTRAS MATÉRIAS DE DIREITO PÚBLICO": 28,
     "DIREITO DA SAÚDE": 18,
-    "sem ramo": 14,
+    "sem ramo": 12,
     "DIREITO TRIBUTÁRIO": 10,
     "DIREITO À EDUCAÇÃO": 7,
     "DIREITO PROCESSUAL CIVIL E DO TRABALHO": 2,
@@ -239,11 +240,11 @@
    "servidor": "Maria Eduarda",
    "noCadastro": true,
    "minutaNoCadastro": true,
-   "total": 196,
+   "total": 195,
    "correcoes": 0,
    "assuntosCorrigidos": {},
    "tipos": {
-    "Apelação": 168,
+    "Apelação": 167,
     "Apelação e remessa": 9,
     "Remessa necessária": 1,
     "Agravo de instrumento": 8,
@@ -255,12 +256,12 @@
    },
    "secoes": {
     "2ª Seção": 85,
-    "1ª Seção": 57,
+    "1ª Seção": 56,
     "3ª Seção": 37,
     "sem seção": 17
    },
    "ramos": {
-    "DIREITO ADMINISTRATIVO E OUTRAS MATÉRIAS DE DIREITO PÚBLICO": 93,
+    "DIREITO ADMINISTRATIVO E OUTRAS MATÉRIAS DE DIREITO PÚBLICO": 92,
     "DIREITO PREVIDENCIÁRIO": 35,
     "sem ramo": 21,
     "DIREITO TRIBUTÁRIO": 17,
@@ -273,7 +274,7 @@
    "assuntos": {
     "Aposentadoria por Incapacidade Permanente": 22,
     "Inquérito / Processo / Recurso Administrativo": 19,
-    "Índice de 28,86% Lei 8.622/1993 e 8.627/1993": 11,
+    "Índice de 28,86% Lei 8.622/1993 e 8.627/1993": 10,
     "Esbulho / Turbação / Ameaça": 8,
     "CNH - Carteira Nacional de Habilitação": 8,
     "Anulação e Correção de Provas / Questões": 7,
@@ -319,16 +320,16 @@
    },
    "secoes": {
     "2ª Seção": 107,
-    "1ª Seção": 44,
-    "sem seção": 18,
+    "1ª Seção": 45,
+    "sem seção": 17,
     "3ª Seção": 17,
     "A conferir": 5
    },
    "ramos": {
     "DIREITO À EDUCAÇÃO": 80,
     "DIREITO ADMINISTRATIVO E OUTRAS MATÉRIAS DE DIREITO PÚBLICO": 56,
-    "sem ramo": 19,
-    "DIREITO CIVIL": 11,
+    "sem ramo": 18,
+    "DIREITO CIVIL": 12,
     "DIREITO TRIBUTÁRIO": 8,
     "DIREITO PREVIDENCIÁRIO": 7,
     "DIREITO DO CONSUMIDOR": 3,
@@ -363,7 +364,7 @@
    "servidor": "Rodrigo",
    "noCadastro": true,
    "minutaNoCadastro": true,
-   "total": 170,
+   "total": 171,
    "correcoes": 0,
    "assuntosCorrigidos": {},
    "tipos": {
@@ -371,7 +372,7 @@
     "Apelação e remessa": 10,
     "Remessa necessária": 2,
     "Agravo de instrumento": 0,
-    "Embargos de declaração": 10,
+    "Embargos de declaração": 11,
     "Agravo interno": 0,
     "Juízo de retratação": 1,
     "Decisão monocrática": 0,
@@ -379,14 +380,14 @@
    },
    "secoes": {
     "1ª Seção": 66,
-    "3ª Seção": 56,
+    "3ª Seção": 57,
     "2ª Seção": 44,
     "sem seção": 4
    },
    "ramos": {
     "DIREITO ADMINISTRATIVO E OUTRAS MATÉRIAS DE DIREITO PÚBLICO": 88,
-    "DIREITO PREVIDENCIÁRIO": 44,
-    "sem ramo": 14,
+    "DIREITO PREVIDENCIÁRIO": 46,
+    "sem ramo": 13,
     "DIREITO TRIBUTÁRIO": 11,
     "DIREITO CIVIL": 5,
     "DIREITO DO CONSUMIDOR": 4,
@@ -396,7 +397,7 @@
    },
    "assuntos": {
     "Índice de 28,86% Lei 8.622/1993 e 8.627/1993": 57,
-    "Aposentadoria por Tempo de Contribuição (Art. 55/6)": 19,
+    "Aposentadoria por Tempo de Contribuição (Art. 55/6)": 20,
     "Aposentadoria Especial (Art. 57/8)": 12,
     "Inquérito / Processo / Recurso Administrativo": 8,
     "Multas e demais Sanções": 8,
@@ -495,12 +496,12 @@
    "servidor": "José",
    "noCadastro": true,
    "minutaNoCadastro": true,
-   "total": 155,
+   "total": 156,
    "correcoes": 0,
    "assuntosCorrigidos": {},
    "tipos": {
     "Apelação": 120,
-    "Apelação e remessa": 20,
+    "Apelação e remessa": 21,
     "Remessa necessária": 1,
     "Agravo de instrumento": 9,
     "Embargos de declaração": 2,
@@ -510,13 +511,13 @@
     "Outras classes": 1
    },
    "secoes": {
-    "2ª Seção": 117,
+    "2ª Seção": 118,
     "1ª Seção": 27,
     "3ª Seção": 9,
     "sem seção": 2
    },
    "ramos": {
-    "DIREITO ADMINISTRATIVO E OUTRAS MATÉRIAS DE DIREITO PÚBLICO": 76,
+    "DIREITO ADMINISTRATIVO E OUTRAS MATÉRIAS DE DIREITO PÚBLICO": 77,
     "DIREITO TRIBUTÁRIO": 62,
     "DIREITO PREVIDENCIÁRIO": 5,
     "DIREITO À EDUCAÇÃO": 5,
@@ -526,7 +527,7 @@
    },
    "assuntos": {
     "IRPJ/Imposto de Renda de Pessoa Jurídica": 24,
-    "Multas e demais Sanções": 18,
+    "Multas e demais Sanções": 19,
     "Índice de 28,86% Lei 8.622/1993 e 8.627/1993": 9,
     "PIS": 6,
     "Concurso Público / Edital": 5,
@@ -558,12 +559,12 @@
    "noCadastro": true,
    "minutaNoCadastro": true,
    "total": 118,
-   "correcoes": 421,
+   "correcoes": 423,
    "assuntosCorrigidos": {
     "Índice de 28,86% Lei 8.622/1993 e 8.627/1993": 148,
     "IRPJ/Imposto de Renda de Pessoa Jurídica": 27,
     "Atraso na Entrega do Imóvel": 24,
-    "Multas e demais Sanções": 22,
+    "Multas e demais Sanções": 23,
     "PIS": 13,
     "Inscrição / Documentação": 13,
     "Fornecimento de medicamentos": 11,
@@ -616,7 +617,7 @@
    "correcoes": 0,
    "assuntosCorrigidos": {},
    "tipos": {
-    "Apelação": 96,
+    "Apelação": 95,
     "Apelação e remessa": 0,
     "Remessa necessária": 0,
     "Agravo de instrumento": 2,
@@ -624,7 +625,7 @@
     "Agravo interno": 0,
     "Juízo de retratação": 0,
     "Decisão monocrática": 3,
-    "Outras classes": 0
+    "Outras classes": 1
    },
    "secoes": {
     "2ª Seção": 74,
@@ -666,10 +667,10 @@
    "noCadastro": true,
    "minutaNoCadastro": false,
    "total": 89,
-   "correcoes": 366,
+   "correcoes": 368,
    "assuntosCorrigidos": {
-    "Aposentadoria por Tempo de Contribuição (Art. 55/6)": 44,
-    "Aposentadoria por Incapacidade Permanente": 41,
+    "Aposentadoria por Tempo de Contribuição (Art. 55/6)": 45,
+    "Aposentadoria por Incapacidade Permanente": 42,
     "Pessoa com Deficiência": 39,
     "Aposentadoria Rural (Art. 48/51)": 36,
     "Pensão por Morte (Art. 74/9)": 33,
@@ -869,10 +870,10 @@
    "noCadastro": true,
    "minutaNoCadastro": false,
    "total": 0,
-   "correcoes": 23,
+   "correcoes": 22,
    "assuntosCorrigidos": {
     "Aposentadoria Rural (Art. 48/51)": 10,
-    "Índice de 28,86% Lei 8.622/1993 e 8.627/1993": 8,
+    "Índice de 28,86% Lei 8.622/1993 e 8.627/1993": 7,
     "Expedição de diplomas e omissão na entrega das notas": 1,
     "Sustação/Alteração de Leilão": 1,
     "Hipoteca": 1,
@@ -5017,19 +5018,6 @@
    "Apelação",
    "3ª Seção",
    "",
-   "Revisão do valor do benefício no primeiro reajuste após a concessão (Art. 21, § 3º, da Lei 8.880/1994)",
-   "",
-   1,
-   "2026-09-25",
-   "2026-09-09",
-   "52591290720264039999",
-   1
-  ],
-  [
-   "Dalete",
-   "Apelação",
-   "3ª Seção",
-   "",
    "Rural (Art. 48/51)",
    "",
    1,
@@ -6931,6 +6919,19 @@
    "Aposentadoria por Incapacidade Permanente",
    "Alexander",
    0,
+   "",
+   "2026-12-02",
+   "51847067620264039999",
+   1
+  ],
+  [
+   "Dalete",
+   "Apelação",
+   "3ª Seção",
+   "DIREITO PREVIDENCIÁRIO",
+   "Aposentadoria por Incapacidade Permanente",
+   "Alexander",
+   0,
    "2026-10-26",
    "2026-10-13",
    "53539059620264039999",
@@ -7012,19 +7013,6 @@
    "2026-11-30",
    "2026-11-10",
    "50031187620244036000",
-   1
-  ],
-  [
-   "Dalete",
-   "Apelação",
-   "3ª Seção",
-   "DIREITO PREVIDENCIÁRIO",
-   "Aposentadoria por Incapacidade Permanente",
-   "Alexander",
-   0,
-   "2026-12-15",
-   "2026-12-02",
-   "51847067620264039999",
    1
   ],
   [
@@ -8332,6 +8320,19 @@
    "Apelação",
    "3ª Seção",
    "DIREITO PREVIDENCIÁRIO",
+   "Revisão do valor do benefício no primeiro reajuste após a concessão (Art. 21, § 3º, da Lei 8.880/1994)",
+   "",
+   1,
+   "2026-09-25",
+   "2026-09-09",
+   "52591290720264039999",
+   1
+  ],
+  [
+   "Dalete",
+   "Apelação",
+   "3ª Seção",
+   "DIREITO PREVIDENCIÁRIO",
    "Rural (Pensão por Morte (Art. 74/9))",
    "",
    1,
@@ -8891,6 +8892,19 @@
    "Embargos de declaração",
    "3ª Seção",
    "DIREITO PREVIDENCIÁRIO",
+   "Aposentadoria por Incapacidade Permanente",
+   "Alexander",
+   0,
+   "2026-12-15",
+   "2026-12-02",
+   "51847067620264039999",
+   1
+  ],
+  [
+   "Dalete",
+   "Embargos de declaração",
+   "3ª Seção",
+   "DIREITO PREVIDENCIÁRIO",
    "Aposentadoria por Tempo de Contribuição (Art. 55/6)",
    "Alexander",
    0,
@@ -9137,7 +9151,7 @@
    "Debora",
    "Apelação",
    "",
-   "",
+   "DIREITO PREVIDENCIÁRIO",
    "Auxílio- Reclusão (Art. 80)",
    "Alexander",
    0,
@@ -9815,19 +9829,6 @@
    "3ª Seção",
    "",
    "Aposentadoria Híbrida (Art. 48/106)",
-   "Alexander",
-   0,
-   "2026-12-15",
-   "2026-12-04",
-   "54660587220264039999",
-   1
-  ],
-  [
-   "Debora",
-   "Apelação",
-   "3ª Seção",
-   "",
-   "Aposentadoria Híbrida (Art. 48/106)",
    "Bruno",
    1,
    "2026-10-05",
@@ -10002,6 +10003,19 @@
    "2026-12-15",
    "2026-08-27",
    "53130845020264039999",
+   1
+  ],
+  [
+   "Debora",
+   "Apelação",
+   "3ª Seção",
+   "DIREITO PREVIDENCIÁRIO",
+   "Aposentadoria Híbrida (Art. 48/106)",
+   "Alexander",
+   0,
+   "2026-12-15",
+   "2026-12-04",
+   "54660587220264039999",
    1
   ],
   [
@@ -12640,19 +12654,6 @@
    1,
    "2026-08-24",
    "2026-03-07",
-   "51338796120264039999",
-   1
-  ],
-  [
-   "Estela",
-   "Apelação",
-   "3ª Seção",
-   "",
-   "Aposentadoria Híbrida (Art. 48/106)",
-   "",
-   1,
-   "2026-08-24",
-   "2026-03-07",
    "51447167820264039999",
    1
   ],
@@ -12810,19 +12811,6 @@
    "2026-09-14",
    "2026-07-29",
    "50665693820264039999",
-   1
-  ],
-  [
-   "Estela",
-   "Apelação",
-   "3ª Seção",
-   "",
-   "Aposentadoria Híbrida (Art. 48/106)",
-   "",
-   1,
-   "2026-09-14",
-   "2026-07-29",
-   "52656887720264039999",
    1
   ],
   [
@@ -12992,6 +12980,32 @@
    "2026-09-25",
    "2026-09-21",
    "52790400520264039999",
+   1
+  ],
+  [
+   "Estela",
+   "Apelação",
+   "3ª Seção",
+   "DIREITO PREVIDENCIÁRIO",
+   "Aposentadoria Híbrida (Art. 48/106)",
+   "",
+   1,
+   "2026-08-24",
+   "2026-03-07",
+   "51338796120264039999",
+   1
+  ],
+  [
+   "Estela",
+   "Apelação",
+   "3ª Seção",
+   "DIREITO PREVIDENCIÁRIO",
+   "Aposentadoria Híbrida (Art. 48/106)",
+   "",
+   1,
+   "2026-09-14",
+   "2026-07-29",
+   "52656887720264039999",
    1
   ],
   [
@@ -15999,6 +16013,19 @@
   ],
   [
    "Estela",
+   "Decisão monocrática",
+   "1ª Seção",
+   "DIREITO DA SAÚDE",
+   "Tratamento Domiciliar (Home Care)",
+   "Bruno",
+   0,
+   "",
+   "",
+   "50000388820264030001",
+   1
+  ],
+  [
+   "Estela",
    "Embargos de declaração",
    "",
    "",
@@ -17241,7 +17268,7 @@
    "Bruno",
    0,
    "2026-10-26",
-   "2026-10-06",
+   "",
    "50092620320234036000",
    1
   ],
@@ -18153,6 +18180,19 @@
    "2026-12-15",
    "2026-12-07",
    "00020229220164036000",
+   1
+  ],
+  [
+   "José",
+   "Apelação e remessa",
+   "2ª Seção",
+   "DIREITO ADMINISTRATIVO E OUTRAS MATÉRIAS DE DIREITO PÚBLICO",
+   "Multas e demais Sanções",
+   "Bruno",
+   0,
+   "",
+   "2026-10-06",
+   "50092620320234036000",
    1
   ],
   [
@@ -21973,7 +22013,7 @@
    "CM",
    0,
    "2026-10-26",
-   "",
+   "2026-10-07",
    "50166215420264030000",
    1
   ],
@@ -22638,19 +22678,6 @@
    "2026-10-05",
    "2026-09-25",
    "50072282120244036000",
-   1
-  ],
-  [
-   "Maria Eduarda",
-   "Apelação",
-   "1ª Seção",
-   "DIREITO ADMINISTRATIVO E OUTRAS MATÉRIAS DE DIREITO PÚBLICO",
-   "Índice de 28,86% Lei 8.622/1993 e 8.627/1993",
-   "CM",
-   0,
-   "",
-   "2026-10-07",
-   "50166215420264030000",
    1
   ],
   [
@@ -25873,19 +25900,6 @@
    "Alexander",
    0,
    "2026-10-26",
-   "2026-10-05",
-   "50064378620234036000",
-   1
-  ],
-  [
-   "Rodrigo",
-   "Apelação",
-   "3ª Seção",
-   "",
-   "Alteração do coeficiente de cálculo do benefício",
-   "Alexander",
-   0,
-   "2026-10-26",
    "2026-10-07",
    "50033311420264036000",
    1
@@ -25979,6 +25993,19 @@
    "",
    "2026-12-11",
    "52275305020264039999",
+   1
+  ],
+  [
+   "Rodrigo",
+   "Apelação",
+   "3ª Seção",
+   "DIREITO PREVIDENCIÁRIO",
+   "Alteração do coeficiente de cálculo do benefício",
+   "Alexander",
+   0,
+   "2026-10-26",
+   "2026-10-05",
+   "50064378620234036000",
    1
   ],
   [
@@ -26158,6 +26185,19 @@
    "Aposentadoria por Tempo de Contribuição (Art. 55/6)",
    "Alexander",
    0,
+   "",
+   "2026-12-01",
+   "52774396120264039999",
+   1
+  ],
+  [
+   "Rodrigo",
+   "Apelação",
+   "3ª Seção",
+   "DIREITO PREVIDENCIÁRIO",
+   "Aposentadoria por Tempo de Contribuição (Art. 55/6)",
+   "Alexander",
+   0,
    "2026-10-26",
    "2026-10-09",
    "50004282120224036202",
@@ -26304,19 +26344,6 @@
    "2026-11-30",
    "2026-11-11",
    "50030618620234036002",
-   1
-  ],
-  [
-   "Rodrigo",
-   "Apelação",
-   "3ª Seção",
-   "DIREITO PREVIDENCIÁRIO",
-   "Aposentadoria por Tempo de Contribuição (Art. 55/6)",
-   "Alexander",
-   0,
-   "2026-12-15",
-   "2026-12-01",
-   "52774396120264039999",
    1
   ],
   [
@@ -26655,6 +26682,19 @@
    "2026-12-15",
    "2026-12-01",
    "00138719520154036000",
+   1
+  ],
+  [
+   "Rodrigo",
+   "Embargos de declaração",
+   "3ª Seção",
+   "DIREITO PREVIDENCIÁRIO",
+   "Aposentadoria por Tempo de Contribuição (Art. 55/6)",
+   "Alexander",
+   0,
+   "2026-12-15",
+   "2026-12-01",
+   "52774396120264039999",
    1
   ],
   [
@@ -31228,19 +31268,6 @@
    "",
    "Alexander",
    1,
-   "2026-10-05",
-   "2026-09-28",
-   "50057955020224036000",
-   1
-  ],
-  [
-   "Victor",
-   "Embargos de declaração",
-   "",
-   "",
-   "",
-   "Alexander",
-   1,
    "2026-10-26",
    "2026-10-01",
    "51084603920264039999",
@@ -31374,6 +31401,19 @@
    "2026-11-30",
    "2026-11-13",
    "50080457220264030000",
+   1
+  ],
+  [
+   "Victor",
+   "Embargos de declaração",
+   "1ª Seção",
+   "DIREITO CIVIL",
+   "Direito de Imagem",
+   "Alexander",
+   1,
+   "2026-10-05",
+   "2026-09-28",
+   "50057955020224036000",
    1
   ],
   [
@@ -31530,19 +31570,6 @@
    "2026-09-14",
    "2026-08-26",
    "50317478120254030000",
-   1
-  ],
-  [
-   "Wellington",
-   "Apelação",
-   "1ª Seção",
-   "DIREITO CIVIL",
-   "Direito de Imagem",
-   "",
-   1,
-   "2026-06-08",
-   "",
-   "50057955020224036000",
    1
   ],
   [
@@ -32765,6 +32792,19 @@
    "",
    "2026-10-26",
    "50327390820264030000",
+   1
+  ],
+  [
+   "Wellington",
+   "Outras classes",
+   "1ª Seção",
+   "DIREITO CIVIL",
+   "Direito de Imagem",
+   "",
+   1,
+   "2026-06-08",
+   "",
+   "50057955020224036000",
    1
   ]
  ]
