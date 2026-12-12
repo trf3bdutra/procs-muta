@@ -4103,7 +4103,8 @@ function loteSel(sub) {
   const todos = [].concat(...gruposLotes(sub).map((g) => g[1])); if (!todos.length) return '';
   const sel = LS.get('tri_mtz_' + sub, ''); return todos.some((x) => x.id === sel) ? sel : todos[0].id;
 }
-function refazTriEm() { const em = document.getElementById('tri-em'); if (em) em.outerHTML = painelEmTriagem(); }
+function triEmTopoLimpa(em){/* painelEmTriagem traz a Visão geral e a faixa do filtro antes de #tri-em: tira as antigas para não duplicar */const p=em&&em.parentElement;if(p)p.querySelectorAll(':scope>.cog-vg-topo,:scope>.cog-conj').forEach((x)=>x.remove());}
+function refazTriEm() { const em = document.getElementById('tri-em'); if (em) { triEmTopoLimpa(em); em.outerHTML = painelEmTriagem(); } }
 
 function conteudoSubAba() {
  if(COG==='triagem')return aTriarBands(LS.get('tri_triar_tarefa',''));
@@ -5776,7 +5777,7 @@ D.addEventListener('click', (e) => { const t = e.target;
     if (onde === 'fila') { F.conj = { rot: b.dataset.grpso, ids: new Set(L.filter((o) => fn(o) === b.dataset.grpso).map((o) => o.d)) }; F.ver = 'lista'; F.lim = 100; } else { FE.q = '"' + b.dataset.grpso + '"'; FE.ver = 'lista'; } render(); return; }
   if ((b = q('[data-trisub]'))) { TRI_SUBABA = b.dataset.trisub; LS.set('tri_subaba', TRI_SUBABA); const corpo = document.getElementById('tri-em-corpo'); if (corpo) corpo.innerHTML = conteudoSubAba(); document.querySelectorAll('[data-trisub]').forEach(x => { x.classList.toggle('on', x.dataset.trisub === TRI_SUBABA); x.setAttribute('aria-selected', String(x.dataset.trisub === TRI_SUBABA)); }); return; }
 
-  if ((b = q('[data-tribanda]'))) { const id = b.dataset.tribanda; const cur = LS.get('tri_em_b_'+id, true); LS.set('tri_em_b_'+id, !cur); const emEl = document.getElementById('tri-em'); if (emEl) emEl.outerHTML = painelEmTriagem(); return; }
+  if ((b = q('[data-tribanda]'))) { const id = b.dataset.tribanda; const cur = LS.get('tri_em_b_'+id, true); LS.set('tri_em_b_'+id, !cur); const emEl = document.getElementById('tri-em'); if (emEl) { triEmTopoLimpa(emEl); emEl.outerHTML = painelEmTriagem(); } return; }
   if ((b = q('[data-proc-exp]'))) { const d=b.dataset.procExp;PROC_EXP_ABERTO=PROC_EXP_ABERTO===d?'':d;render();return; }
   if ((b = q('[data-prontuario]'))) { abrirProntuarioTriagem(b.dataset.prontuario);return; }
   if ((b = q('[data-ficha]'))) { const d=b.dataset.ficha,o=IDX.get(dg(d)); if(o||dg(d).length===20) fichaDe(o?o.cnj:d); return; } });
