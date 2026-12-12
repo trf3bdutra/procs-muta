@@ -3,7 +3,7 @@
  "versao": 1,
  "nome": "15/12/2026",
  "date": "2026-12-15",
- "atualizadoEm": "2026-12-12T01:09:55.346Z",
+ "atualizadoEm": "2026-12-12T01:10:04.323Z",
  "itens": [
   {
    "cnj": "5007018-67.2024.4.03.6000",
@@ -134,7 +134,7 @@
    "resultado": "",
    "dataMinuta": "2026-12-11",
    "dataCorrecao": "2026-12-11",
-   "dataLiberacao": "",
+   "dataLiberacao": "2026-12-11",
    "obs": "",
    "ctl": {
     "cartao": {
@@ -161,8 +161,8 @@
      "item": 3,
      "autos": 0
     },
-    "editadoPor": "Bruno",
-    "editadoEm": "2026-12-12T00:00:40.491Z"
+    "editadoPor": "Bruno · painel CMT",
+    "editadoEm": "2026-12-12T01:10:04.323Z"
    }
   },
   {
