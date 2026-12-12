@@ -9,6 +9,10 @@ on:
   push:
     branches: [main]
     paths: ["acervo/entrada/*.json"]
+  # DataJud de 6 em 6 horas (12/12/2026, pedido do gestor): 0h13, 6h13, 12h13 e 18h13 UTC = 20h13, 2h13, 8h13 e 14h13 em Cuiabá.
+  # Sem carga pendente, a regra do acervo não faz nada; rodam só o DJEN (histórico guardado) e o DataJud.
+  schedule:
+    - cron: '13 0,6,12,18 * * *'
   workflow_dispatch:
     inputs:
       datajud:
@@ -73,7 +77,7 @@ jobs:
             if git push -q origin HEAD:main; then exit 0; fi
           done
       - name: DataJud (só complementa quem já está na fonte)
-        if: github.event_name == 'push' || inputs.datajud
+        if: github.event_name == 'push' || github.event_name == 'schedule' || inputs.datajud
         continue-on-error: true
         env:
           DATAJUD_API_KEY: ${{ secrets.DATAJUD_API_KEY }}
