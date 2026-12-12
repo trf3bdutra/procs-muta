@@ -3,7 +3,7 @@
  "versao": 1,
  "nome": "15/12/2026",
  "date": "2026-12-15",
- "atualizadoEm": "2026-12-12T11:50:23.376Z",
+ "atualizadoEm": "2026-12-12T11:50:32.474Z",
  "itens": [
   {
    "cnj": "5007018-67.2024.4.03.6000",
@@ -5241,7 +5241,7 @@
    "resultado": "",
    "dataMinuta": "2026-12-03",
    "dataCorrecao": "2026-12-11",
-   "dataLiberacao": "",
+   "dataLiberacao": "2026-12-12",
    "obs": "",
    "ctl": {
     "resJulg": "Proposta: apelação da União contra a transferência da pontuação da infração R430816421 ao real condutor (cunhado). Paradigma: não há precedente direto do Relator; julgar em série com 5000243-98.2022 (item 100). A União reiterou a apelação após o julgamento dos embargos de declaração (petição ID 305408661, 25/07/2024; decisão dos embargos ID 305408658, 05/06/2024, que só alterou os honorários).",
@@ -5250,8 +5250,8 @@
      "pendencias": [],
      "obsGeral": "Sentença procedente (ID 305408650), integrada nos embargos do DETRAN quanto a honorários (ID 305408657); apelação (ID 305408653); contrarrazões com pedido de majoração (ID 305408664)."
     },
-    "editadoPor": "Bruno",
-    "editadoEm": "2026-12-11T23:52:38.937Z",
+    "editadoPor": "Bruno · painel CMT",
+    "editadoEm": "2026-12-12T11:50:32.474Z",
     "lote": {
      "id": "1512-2s",
      "item": 103,
