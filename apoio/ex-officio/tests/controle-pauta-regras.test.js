@@ -9,14 +9,22 @@ const raiz = path.resolve(__dirname, '../../..'), ler = f => fs.readFileSync(pat
 
 test('Controle de pauta: etiquetas Classe (siglas da pauta), Julgamento e Monitoramento, além de Prioridade e Atenção', () => {
   const h = ler('apoio/ex-officio/index.html');
-  for (const x of ["['Julgamento',[['j1','1º julg'", "['Monitoramento',[['ur','Urgência'", "['se','Sensível'", "['mt','Meta'", "['sb','Sobrestado'", "['Prioridade',[['so','Sustentação'", "['Atenção',[['pd','Pendências'"])
+  for (const x of ["['Julgamento',[['j1','1º julg'", "['Prioridade',[['so','Sustentação'", "['Atenção',[['pd','Pendências'"])
     assert.ok(h.includes(x), x);
+  /* 12/12/2026, depois (pedido do gestor): o grupo Monitoramento saiu da faixa de filtros */
+  assert.ok(!h.includes("['Monitoramento',[['ur','Urgência'"), 'grupo Monitoramento fora da faixa');
   assert.match(h, /function tgsDe\(L\)\{/);
   assert.match(h, /function clEtq\(it\)\{var c=it\.classe\|\|'',s=String\(pm2Cl\(c\)\)/);
   assert.match(h, /function tgOk\(it\)\{var T=S\.tg\|\|\{\};return tgsDe\(lista\(\)\)\.every\(/);
   assert.match(h, /'\+tgsDe\(L\)\.map\(function\(g\)\{/);
   assert.ok(!/var TGS=\[\['Recurso'/.test(h), 'o grupo antigo Recurso saiu');
   assert.match(h, /#v-pauta\.ed \.ed-tags\{flex-wrap:wrap!important/);
+});
+
+test('Cartões do Controle de pauta: rodapé de filtro (sem minuta, não corrigidos, com voto e não liberado)', () => {
+  const h = ler('apoio/ex-officio/index.html');
+  assert.ok(h.includes("var RFT={min:['n','sem minuta'],cor:['n','não corrigidos'],lib:['v','com voto, não liberados']}"));
+  assert.ok(h.includes("if(S.fEt==='vlib'&&!(it.dataMinuta&&!it.dataLiberacao))return false;"));
 });
 
 test('API da pauta: cada item leva os recortes do Monitoramento (urgência atual, sensível, meta, sobrestado)', () => {

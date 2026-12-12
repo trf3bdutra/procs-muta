@@ -4007,14 +4007,13 @@ function alertas(it){var c=it.ctl||{},A=[];if(c.tempest==='Intempestivo')A.push(
 function fmtCnj(s){return esc(s||'');}
 /* etiquetas temáticas da pauta: dentro do mesmo tema somam (OU); entre temas restringem (E).
    12/12/2026 (pedido do gestor): Classe e Julgamento com as mesmas siglas da etiqueta dupla do prontuário (classe | tipo de julgamento) e os recortes do Monitoramento
-   (urgência atual, caso sensível, meta, sobrestado; it.mon vem de /api/pauta › monIdx); a Classe só lista as siglas presentes na pauta */
+   (urgência atual, caso sensível, meta, sobrestado; it.mon vem de /api/pauta › monIdx); a Classe só lista as siglas presentes na pauta.
+   12/12/2026, depois (pedido do gestor): o grupo Monitoramento saiu da faixa de filtros; it.mon segue vindo da API (monDe), sem etiqueta */
 function clEtq(it){var c=it.classe||'',s=String(pm2Cl(c)).split(/\s+-\s+/)[0];return s===c?clSig(c):s;}
 function tjEtq(it){var t=tipoJ(it);return t==='Embargos de Declaração'?'ED':t==='Agravo Interno'?'AgInt':t==='Juízo de Retratação'?'JR':'1º julg';}
 function monDe(it){return it.mon||{};}
 var TGS_FIXO=[['Julgamento',[['j1','1º julg','Primeiro julgamento (apelação, agravo de instrumento, remessa necessária)',function(i){return tjEtq(i)==='1º julg';}],['ed','ED','Embargos de declaração',function(i){return tjEtq(i)==='ED';}],
     ['ag','AgInt','Agravos internos',function(i){return tjEtq(i)==='AgInt';}],['jr','JR','Juízos de retratação',function(i){return tjEtq(i)==='JR';}]]],
-  ['Monitoramento',[['ur','Urgência','Urgência atual, não apreciada (como no Monitoramento › Urgências)',function(i){return !!monDe(i).urg;}],['se','Sensível','Casos sensíveis (como no Monitoramento)',function(i){return !!monDe(i).sens;}],
-    ['mt','Meta','Processos de meta do CNJ (como no Monitoramento › Metas)',function(i){return !!metaDe(i)||!!monDe(i).meta;}],['sb','Sobrestado','Sobrestados e suspensos (como no Monitoramento › Sobrestados)',function(i){return !!monDe(i).sobr;}]]],
   ['Prioridade',[['so','Sustentação','Pedidos de sustentação oral (presencial ou por videoconferência)',function(i){var v=(i.ctl||{}).sopref||'';return !!v&&soTipo(v)!=='prf';}],
     ['pf','Preferência','Pedidos de preferência',function(i){var v=(i.ctl||{}).sopref||'';return !!v&&soTipo(v)==='prf';}]]],
   ['Atenção',[['pd','Pendências','Processos com pendências ou alertas',function(i){return alertas(i).length>0;}],['ic','Intercorrências','Processos com intercorrência em aberto (inclusive chamado ao TI e retidos)',function(i){return icAberta(i);}],['rt','Retidos','Adiados ou retirados de pauta (resultado da sessão ou intercorrência)',function(i){return !!retidoDe(i);}]]]];
@@ -4026,7 +4025,7 @@ function tgOk(it){var T=S.tg||{};return tgsDe(lista()).every(function(g){var on=
 var ETF={min:'dataMinuta',cor:'dataCorrecao',lib:'dataLiberacao'};
 function filtrar(){var L=lista(),q=nq(S.q),e=nq(U.eu),MS=S.fonte==='mono'&&!!$('#v-pauta')._ed,PA=S.fonte!=='mono';
   return L.filter(function(it){
-    if(PA){if(S.fEt&&ETF[S.fEt]&&!it[ETF[S.fEt]])return false;if(S.fEt&&S.fEt.charAt(0)==='n'&&ETF[S.fEt.slice(1)]&&it[ETF[S.fEt.slice(1)]])return false;if(!tgOk(it))return false;}
+    if(PA){if(S.fEt&&ETF[S.fEt]&&!it[ETF[S.fEt]])return false;if(S.fEt&&S.fEt.charAt(0)==='n'&&ETF[S.fEt.slice(1)]&&it[ETF[S.fEt.slice(1)]])return false;if(S.fEt==='vlib'&&!(it.dataMinuta&&!it.dataLiberacao))return false;if(!tgOk(it))return false;}
     if(MS){if((S.msit||'minuta')!=='todos'&&msitDe(it)!==(S.msit||'minuta'))return false;}else if(S.escopo==='meus'&&!meu(it))return false;
     if(S.fPri&&!(S.fonte==='mono'?urgDe(it):(it.ctl||{}).sopref))return false;if(S.fMeta&&!metaDe(it))return false;
     if(S.fResp&&nq(it.servidor)!==nq(S.fResp)&&nq(it.corretor)!==nq(S.fResp))return false;
@@ -4096,7 +4095,7 @@ $('#ed-tags').onclick=function(e){if(e.target.closest('[data-xall]')){var T=list
   var b=e.target.closest('[data-tg]');if(!b)return;var k=b.getAttribute('data-tg');if(k==='*'){$('#f-limpa').click();return;}S.tg=S.tg||{};if(S.tg[k])delete S.tg[k];else S.tg[k]=true;render();};
 function trbEt(k){if(k==='meus'){S.escopo=S.escopo==='meus'?'todos':'meus';if(S.escopo==='meus')S.fEt='';}else{S.fEt=S.fEt===k?'':k;if(S.fEt)S.escopo='todos';}
   try{localStorage.setItem('eq_escopo',S.escopo);}catch(x){}render();}
-$('#trb-p').onclick=function(e){if(e.target.closest('[data-xm]')){e.stopPropagation();$('#exp-meus').click();return;}var sg=e.target.closest('[data-et-seg]');if(sg){trbEt(sg.getAttribute('data-et-seg'));return;}var t=e.target.closest('.tp[data-et]');if(t){var k=t.getAttribute('data-et');trbEt(S.fEt==='n'+k?'n'+k:k);}};
+$('#trb-p').onclick=function(e){if(e.target.closest('[data-xm]')){e.stopPropagation();$('#exp-meus').click();return;}var sg=e.target.closest('[data-et-seg]');if(sg){trbEt(sg.getAttribute('data-et-seg'));return;}var t=e.target.closest('.tp[data-et]');if(t){var k=t.getAttribute('data-et');trbEt(S.fEt==='n'+k||(k==='lib'&&S.fEt==='vlib')?S.fEt:k);}};
 $('#trb-p').onkeydown=function(e){if((e.key==='Enter'||e.key===' ')&&e.target.matches('.tp[data-et]')){e.preventDefault();trbEt(e.target.getAttribute('data-et'));}};
 /* painel esquerdo: altura até a base da tela, para o buscador rápido (rodapé do painel) ficar sempre à vista */
 /* buscador rápido fixo na base da tela, na largura da coluna do painel: a posição só muda com a largura da janela,
@@ -4182,11 +4181,15 @@ function trilhoSessao(ss,L,h,mi,co,li){
   var eu=nq(U.eu),me=L.filter(function(i){return nq(i.servidor)===eu;}),mf=me.filter(function(i){return i.dataMinuta;}).length;
   var VB={min:'minutar',cor:'corrigir',lib:'liberar'};
   /* a faixa tem duas partes: o feito (clique mostra os feitos) e o que falta, depois de um divisor (clique mostra só os que faltam) */
-  var bar=function(t,a,b,c,k,dica){var p=b?Math.round(a/b*100):0,fal=k==='meus'?0:Math.max(0,b-a),onF=S.fEt==='n'+k,on=k==='meus'?S.escopo==='meus':(S.fEt===k||onF);
+  /* rodapé de filtro dos cartões (12/12/2026, pedido do gestor): Minutas do gabinete › sem minuta; Correções › não corrigidos;
+     Liberações › com voto, não liberado (minutado e ainda não liberado, filtro vlib). A parte tracejada da faixa segue mostrando todos os que faltam */
+  var RFT={min:['n','sem minuta'],cor:['n','não corrigidos'],lib:['v','com voto, não liberados']},vlib=L.filter(function(i){return i.dataMinuta&&!i.dataLiberacao;}).length;
+  var bar=function(t,a,b,c,k,dica){var p=b?Math.round(a/b*100):0,fal=k==='meus'?0:Math.max(0,b-a),onF=S.fEt==='n'+k,on=k==='meus'?S.escopo==='meus':(S.fEt===k||onF||(k==='lib'&&S.fEt==='vlib'));
     var xm=k==='meus'?'<button type="button" class="tp-x" data-xm title="Baixar em Excel só os seus processos" aria-label="Baixar em Excel só os seus processos"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5"/><path d="M4 16v3a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-3"/></svg></button>':'';
     /* número grande (feitos), "de N" e o percentual; embaixo a faixa e o que falta, clicável */
     var num=b?'<div class="tp-n"><b>'+a+'</b><span>de '+b+'</span><em>'+p+'%</em></div>':'<div class="tp-n tp-vz"><span>'+(k==='meus'?'Nenhuma minuta designada a você nesta pauta':'Sem processos')+'</span></div>';
-    var ft=fal?'<button type="button" class="tp-fal'+(onF?' on':'')+'" data-et-seg="n'+k+'">faltam '+fal+' a '+VB[k]+'</button>':k==='meus'&&b?'<span class="tp-q">'+(b-a?(b-a)+' a minutar':'todas minutadas')+'</span>':b&&!fal?'<span class="tp-q ok">concluído</span>':'';
+    var rf=RFT[k],rk=rf&&rf[0]+k,rn=rf?(k==='lib'?vlib:fal):0,onR=rf&&S.fEt===rk;
+    var ft=rf&&rn?'<button type="button" class="tp-fal'+(onR?' on':'')+'" data-et-seg="'+rk+'" title="'+esc(onR?'Mostrar todos os processos':'Mostrar só os '+rn+' '+rf[1])+'">'+rn+' '+rf[1]+'</button>':fal?'<button type="button" class="tp-fal'+(onF?' on':'')+'" data-et-seg="n'+k+'">faltam '+fal+' a '+VB[k]+'</button>':k==='meus'&&b?'<span class="tp-q">'+(b-a?(b-a)+' a minutar':'todas minutadas')+'</span>':b&&!fal?'<span class="tp-q ok">concluído</span>':'';
     return '<div class="tp'+(c?' '+c:'')+'" role="button" tabindex="0" data-et="'+k+'" aria-pressed="'+on+'" title="'+esc(on?'Mostrar todos os processos':dica)+'"><div class="tp-h"><small>'+t+'</small>'+xm+'</div>'+num+
       (b?'<div class="tp-b'+(fal?' tp-b2':'')+'"><i style="width:'+p+'%"'+(fal?' data-et-seg="'+k+'" class="'+(S.fEt===k?'on':'')+'" title="'+esc(dica)+'"':'')+'></i>'+(fal?'<u data-et-seg="n'+k+'" class="'+(onF?'on':'')+'" title="'+esc(onF?'Mostrar todos os processos':'Mostrar só os '+fal+' que faltam '+VB[k])+'"></u>':'')+'</div>':'')+
       (ft?'<div class="tp-ft">'+ft+'</div>':'')+'</div>';};
