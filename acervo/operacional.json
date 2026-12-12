@@ -6,7 +6,7 @@
   "arquivo": "acervo/fonte.json",
   "chave": "processo"
  },
- "atualizado_em": "2026-12-12T12:04:46.966Z",
+ "atualizado_em": "2026-12-12T12:04:57.772Z",
  "registros": [
   {
    "processo": "0000011-75.2025.4.03.6000",
@@ -148684,7 +148684,7 @@
   {
    "processo": "5000809-66.2026.4.03.0001",
    "origem": {
-    "atualizado_em": "2026-11-16T20:13:57.000Z",
+    "atualizado_em": "2026-12-12T12:04:57.772Z",
     "Sentença - Decisão": "",
     "Sentença - ID": "",
     "Sentença - Honorários": "",
@@ -148695,7 +148695,19 @@
     "Contrarrazões - Situação": "",
     "Responsável": "",
     "Próxima ação": "",
-    "Observações": ""
+    "Observações": "",
+    "Outras peças": [
+     {
+      "tipo": "Certidão",
+      "ids": "409970912",
+      "data": "2026-11-11"
+     },
+     {
+      "tipo": "Petição Inicial",
+      "ids": "409703117",
+      "data": "2026-11-09"
+     }
+    ]
    },
    "triagem": {
     "Urgência": "",
@@ -148781,7 +148793,8 @@
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
     "sessoes": []
-   }
+   },
+   "controles": {}
   },
   {
    "processo": "5000809-82.2024.4.03.6000",
