@@ -6,7 +6,7 @@
   "arquivo": "acervo/fonte.json",
   "chave": "processo"
  },
- "atualizado_em": "2026-12-12T12:39:16.000Z",
+ "atualizado_em": "2026-12-12T12:39:37.173Z",
  "registros": [
   {
    "processo": "0000011-75.2025.4.03.6000",
@@ -169866,7 +169866,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-12T12:38:50.079Z",
+    "atualizado_em": "2026-12-12T12:39:37.173Z",
     "Sentença - Data": "16/04/2025",
     "Autos - Inteiro teor": "Completo",
     "Autos - Peças essenciais sem texto": "",
@@ -170262,7 +170262,8 @@
     "Proposta de julgamento": "Julgamento colegiado da apelação.",
     "Status da triagem": "Triado",
     "Destino - Confirmado em": "2026-11-27",
-    "Destino - Confirmado por": "Bruno"
+    "Destino - Confirmado por": "Bruno",
+    "Avisos": "hgj · Bruno · 12/12/2026 08:39"
    },
    "producao": {
     "Destino": "Sessão",
@@ -170302,7 +170303,7 @@
     "Lote - Ajustes da correção": [],
     "Lote - Pendências": "[VALIDAR] honorários fixados por equidade (artigo 85, § 8º-A) contra a Fazenda: Tema 1.076/STJ",
     "Lote - Minuta": "sem minuta no lote",
-    "Destino - Situação": "Pronto para julgar"
+    "Destino - Situação": "Pendente"
    },
    "pauta": {
     "Status de Julgamento": "",
