@@ -6,7 +6,7 @@
   "arquivo": "acervo/fonte.json",
   "chave": "processo"
  },
- "atualizado_em": "2026-12-12T11:52:30.510Z",
+ "atualizado_em": "2026-12-12T11:52:38.242Z",
  "registros": [
   {
    "processo": "0000011-75.2025.4.03.6000",
@@ -324130,7 +324130,7 @@
     "Responsável": "",
     "Próxima ação": "Despacho de intimação para o comprovante do Tesouro",
     "Observações": "",
-    "atualizado_em": "2026-12-12T10:53:59.882Z",
+    "atualizado_em": "2026-12-12T11:52:38.242Z",
     "Sentença - Data": "21/01/2026",
     "Autos - Inteiro teor": "Peça essencial sem texto",
     "Autos - Peças essenciais sem texto": "357651456 (Procuração/substabelecimento com reserva de poderes)",
@@ -324217,8 +324217,8 @@
     "CORRETOR": "Bruno",
     "CORRIGIDO": "2026-12-11",
     "Data da Revisão": "2026-12-11",
-    "LIBERADO": "",
-    "Data da Liberação": "",
+    "LIBERADO": "Sim",
+    "Data da Liberação": "2026-12-12",
     "Rev - Atenção": "",
     "Tópico-síntese": "",
     "Rev - Ementa": "",

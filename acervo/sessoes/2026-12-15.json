@@ -3,7 +3,7 @@
  "versao": 1,
  "nome": "15/12/2026",
  "date": "2026-12-15",
- "atualizadoEm": "2026-12-12T11:52:29.292Z",
+ "atualizadoEm": "2026-12-12T11:52:38.114Z",
  "itens": [
   {
    "cnj": "5007018-67.2024.4.03.6000",
@@ -6253,7 +6253,7 @@
    "resultado": "",
    "dataMinuta": "2026-12-11",
    "dataCorrecao": "2026-12-11",
-   "dataLiberacao": "",
+   "dataLiberacao": "2026-12-12",
    "obs": "",
    "ctl": {
     "resJulg": "Proposta: apelações da União e da impetrante e remessa contra a concessão parcial da segurança (tese da impetração: exclusão do ICMS, do ICMS-ST, do ISS e das próprias contribuições da base do PIS e da COFINS; a sentença excluiu ICMS, ICMS-ST e ISS destacados na nota fiscal, com compensação (ID 357651691); apelam a União (ID 357651696) e a impetrante (ID 357651697)) ‖ Paradigma do Relator: ApelRemNec 5009097-87.2022.4.03.6000 (acórdão do Relator, TRF-3, Turma Regional de MS, 14/11/2026); ApelRemNec 5003303-51.2023.4.03.6000 (acórdão do Relator, TRF-3, Turma Regional de MS, 09/06/2026)",
@@ -6287,8 +6287,8 @@
      ],
      "obsGeral": "Sentença concedeu em parte e ratificou a liminar (ID 357651691); apelações IDs 357651696 e 357651697; contrarrazões IDs 357651702 e 359033139; MPF pelo prosseguimento (ID 358539840)."
     },
-    "editadoPor": "Bruno",
-    "editadoEm": "2026-12-11T23:55:36.432Z",
+    "editadoPor": "Bruno · painel CMT",
+    "editadoEm": "2026-12-12T11:52:38.114Z",
     "lote": {
      "id": "1512-2s",
      "item": 125,
