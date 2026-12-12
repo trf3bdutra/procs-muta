@@ -1,7 +1,7 @@
 {
  "schema": "gabcmt.equipe",
  "versao": 1,
- "atualizadoEm": "2026-12-11T18:24:18.790Z",
+ "atualizadoEm": "2026-12-12T05:17:52.459Z",
  "registros": [
   {
    "id": "m-alexander",
@@ -67,7 +67,8 @@
     "Índice de 28,86% Lei 8.622/1993 e 8.627/1993"
    ],
    "aus": [],
-   "nota": ""
+   "nota": "",
+   "monitora": true
   },
   {
    "id": "m-saffioti",
@@ -139,7 +140,8 @@
    "exp": [],
    "aus": [],
    "nota": "",
-   "minutaEventual": true
+   "minutaEventual": true,
+   "monitora": true
   },
   {
    "id": "m-dalete",
@@ -306,7 +308,8 @@
    "nao": [],
    "exp": [],
    "aus": [],
-   "nota": "Não minuta nem corrige: fora da designação."
+   "nota": "Não minuta nem corrige: fora da designação.",
+   "monitora": true
   },
   {
    "id": "m-victor",
@@ -419,7 +422,8 @@
    "nao": [],
    "exp": [],
    "aus": [],
-   "nota": ""
+   "nota": "",
+   "monitora": true
   },
   {
    "id": "m-salah",
@@ -439,7 +443,8 @@
    "nao": [],
    "exp": [],
    "aus": [],
-   "nota": "Chefe de gabinete em SP; atua neste gabinete como auxílio. Fora da designação."
+   "nota": "Chefe de gabinete em SP; atua neste gabinete como auxílio. Fora da designação.",
+   "monitora": true
   },
   {
    "id": "m-cm",
