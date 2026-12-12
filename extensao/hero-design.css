@@ -3577,3 +3577,6 @@ html body #gab#gab .hp-dock-bar>.hp-dock-t2 .hp-et-est{white-space:nowrap;overfl
 html body #gab#gab .hp-dock-bar>.hp-dock-tg{border-left:1px solid var(--hp-faixa-l)}
 #gab#gab .hp-cab2 .hp-card>.hp-et>.hp-eth.hp-eth-b,#gab#gab .hp-tabs>.hp-tab2.hp-tab2-b{min-height:34px}
 html[data-tema=escuro] body #gab#gab .hp-dock-bar>.hp-dock-t2[aria-selected=true]{background:color-mix(in srgb,#fff 4%,var(--hp-faixa))!important}
+/* 0.88.21 (pedido do gestor) · cartão do art. 932 em tons de cinza (não azul), para combinar com o "!" da urgência */
+html body #gab#gab .hp-cab2 .hp-atr .hp-at.hp-at.hp-at.hp-at-u,html body #gab#gab .hp-cab2 .hp-atr .hp-at-u>.hp-at.hp-at.hp-at.hp-at-m{--atc:#5f6b72}
+html[data-tema=escuro] body #gab#gab .hp-cab2 .hp-atr .hp-at.hp-at.hp-at.hp-at-u,html[data-tema=escuro] body #gab#gab .hp-cab2 .hp-atr .hp-at-u>.hp-at.hp-at.hp-at.hp-at-m{--atc:#a9b4ba}
