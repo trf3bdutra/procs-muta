@@ -71,3 +71,12 @@ test('Etiquetagem automática da pauta: o motor aplica as regras sozinho e a eta
   assert.match(rg, /function etqComoAplica\(\)/);
   assert.match(rg, /return etqComoAplica\(\) \+ '<p class="rg-n">A administração/);
 });
+
+test('Tarefa [Sessão] Aguardando a sessão não decide o tipo; [Sessão - ED] Aguardando a sessão dá ED', () => {
+  const m = ler('caput/motor/assets/js/19-motor-etiquetas.js'), f = m.match(/function tipoDaTarefa\(t\) \{[^\n]*\}/)[0];
+  const tipoDaTarefa = new Function(f + '; return tipoDaTarefa;')();
+  assert.equal(tipoDaTarefa('[Sessão] Aguardando a sessão'), '');
+  assert.equal(tipoDaTarefa('[Sessão - ED] Aguardando a sessão'), 'ED');
+  assert.match(ler('caput/assets/js/regras-gerais.js'), /“\[Sessão\] Aguardando a sessão” só diz que o processo já está pautado/);
+  assert.match(ler('caput/triagem/index.html'), /fixado à mão · a regra dá /);
+});
