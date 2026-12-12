@@ -167,7 +167,7 @@ test('Produção: Conformidade em Revisão e Gerador; Indicar dúvida e Encaminh
 test('Cabeçalho e rodapé da HERO; pauta de referência no Monitoramento', () => {
   const g = ler('extensao/gestao.js'), gb = ler('extensao/gabinete.js'), mon = ler('extensao/monitor.js'), r = ler('extensao/ronda.js');
   assert.match(g, /var no=mon\?\['tab-mon','Monitoramento'\]:\['tab-pauta','Controle de pauta'\]/);
-  assert.match(g, /\['tab-pront','tab-min','tab-acervo'\]\.concat\(mon\?\['tab-pauta'\]:\[\]\)\.concat\(\['tab-dil'\]\)/, 'Diligências no rodapé');
+  assert.match(g, /\['tab-pront','tab-min','tab-acervo','tab-dil'\]/, 'Diligências no rodapé, sem Pauta'); assert.match(g, /pa\.hidden=!q\.on\|\|mon/, 'quem vê o Monitoramento não tem o botão Pauta');
   assert.match(g, /document\.querySelector\('#tu-main \.hero-header-utilities'\)/); assert.match(gb, /if\(comBtn&&on\)utils\.appendChild\(comBtn\)/);
   assert.match(mon, /data-mo-ref aria-label="Pauta de referência"/); assert.match(mon, /https:\/\/www\.gabinete-cmt\.com\/#controle:' \+ esc\(ref\)/);
   assert.match(r, /function refDe\(A\)/); assert.match(r, /'Pauta de referência'/);

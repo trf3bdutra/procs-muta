@@ -29,7 +29,8 @@
   /* Reaproveita os botões reais e seus contadores, sem clonagem ou duplicação.
      0.83.14 (pedido do gestor): a Comunicação vai para a pílula do cabeçalho (com o modo noturno e o perfil), como ícone
      com o número; no lugar de Diligências fica o Monitoramento (quem o vê) ou o Controle de pauta (quem não vê); as
-     Diligências descem para o rodapé, no lugar do Monitoramento. */
+     Diligências descem para o rodapé, no lugar do Monitoramento; quem vê o Monitoramento não tem o botão Pauta
+     (chega ao Controle de pauta pelo Monitoramento › Pautas). */
   function gestaoNaFaixa(q){
     var slot=$('tu-gestao'),faixa=$('pv-nav-main'),topo=$('topo-u'),aside=document.querySelector('.layout>aside>.nav');
     if(!slot||!topo||!aside)return;
@@ -37,7 +38,7 @@
     faixa.setAttribute('role','tablist');faixa.setAttribute('aria-label','Ferramentas processuais');
     if(faixa.parentNode!==aside)aside.appendChild(faixa);
     var mon=!!(window.MutaPerfil&&MutaPerfil.monitor&&MutaPerfil.monitor());
-    ['tab-pront','tab-min','tab-acervo'].concat(mon?['tab-pauta']:[]).concat(['tab-dil']).forEach(function(id){var b=$(id);if(b)faixa.appendChild(b);});
+    ['tab-pront','tab-min','tab-acervo','tab-dil'].forEach(function(id){var b=$(id);if(b)faixa.appendChild(b);});
     var divisor=faixa.querySelector('.pv-nav-divider');if(divisor)divisor.remove();
     if(slot.parentNode!==topo)topo.appendChild(slot);
     var no=mon?['tab-mon','Monitoramento']:['tab-pauta','Controle de pauta'];
@@ -46,7 +47,8 @@
       b.title=x[1];b.setAttribute('aria-label',x[1]);
     });
     /* no cabeçalho o rótulo é por extenso; no rodapé volta o curto */
-    var pa=$('tab-pauta'),lb=pa&&pa.querySelector('.nav-text b');if(lb){if(!lb.dataset.curto)lb.dataset.curto=lb.textContent;lb.textContent=mon?lb.dataset.curto:'Controle de pauta';}
+    /* quem vê o Monitoramento chega ao Controle de pauta por ele (seletor da pauta e ↗ na aba Pautas): sem o botão Pauta */
+    var pa=$('tab-pauta'),lb=pa&&pa.querySelector('.nav-text b');if(pa)pa.hidden=!q.on||mon;if(lb)lb.textContent='Controle de pauta';
     if(mon){var tm=$('tab-mon');if(tm&&tm.parentNode!==slot)slot.insertBefore(tm,slot.firstChild);}
     var dil=$('tab-dil');if(dil){dil.title='Diligências';dil.setAttribute('aria-label','Diligências');}
     var com=$('tab-del'),ut=document.querySelector('#tu-main .hero-header-utilities');
