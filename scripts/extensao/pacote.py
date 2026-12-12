@@ -30,7 +30,8 @@ import previa  # noqa: E402
 # Só do gestor (0.83.13 relatórios; 0.83.15 o Monitoramento inteiro): fora do pacote público (/extensao/muta-pje.zip)
 SO_GESTOR = ('relatorio-monitoramento.html', 'relatorio-monitoramento.js', 'relatorio-monitoramento.css',
              'relatorio-monitoramento-dados.js', 'relatorio-arte.js',
-             'monitor.js', 'ronda.js', 'ronda-fundo.js', 'ronda-sessao.js')
+             'monitor.js', 'ronda.js', 'ronda-fundo.js', 'ronda-sessao.js',
+             'acervo-pje-fundo.js', 'ponte-site.js')
 HOST_GESTOR = ('https://colegiado-frontend.trf3.jus.br/*',)
 
 

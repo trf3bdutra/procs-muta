@@ -3934,6 +3934,7 @@ function abrirAcervo() {
     else if (k === 'escolher') $('#ia-file').click();
     else if (k === 'limpar') { IMP.lidos = null; IMP.papeis = {}; IMP.log = ''; pintaAcervo(); }
     else if (k === 'enviar') enviarFonte();
+    else if (k === 'pje') buscarPje();
     else if (k === 'datajud') rodarDataJud();
     else if (k === 'fechar') { if (IMP && IMP.ocupado) toast('O envio continua; o resultado aparece no painel quando o GitHub terminar.'); fecharGaveta(); } });
   g.addEventListener('change', (e) => { const t = e.target; if (t.dataset.papel != null) { IMP.papeis[t.dataset.papel] = t.value; pintaAcervo(); } });
@@ -3953,6 +3954,8 @@ async function conectarToken() { const P = PM(), v = (($('#ia-tk') || {}).value 
   if (r && r.ok) { IMP.trocaTk = false; IMP.tkV = null; try { const G = M().__acervoGitHub; if (G && G.token) G.token(v); } catch (e) {} } pintaAcervo(); }
 function pintaAcervo() { const c = $('#ia-c'); if (!c || !IMP) return; const L = IMP.lidos;
   let h = cardToken();
+  /* 0.86.4 · Buscar no PJe: a HERO (pacote do desenvolvedor) lê as tarefas do gabinete pela sessão do PJe e a carga principal sai sozinha */
+  if (!L) h += '<div class="card" style="padding:12px 14px;display:flex;gap:12px;align-items:center;flex-wrap:wrap"><div style="flex:1 1 260px"><b style="font-size:13.5px;color:var(--v)">Buscar no PJe</b><span style="display:block;font-size:12.5px;color:var(--m2)">A HERO lê, pela sua sessão do PJe neste Chrome, todas as tarefas do gabinete e envia como planilha principal, sem baixar o CSV do Painel gerencial. ' + (D.documentElement.getAttribute('data-hero-ponte') ? 'HERO ' + esc(D.documentElement.getAttribute('data-hero-ponte')) + ' ativa.' : '<span style="color:var(--r)">HERO não encontrada nesta página: instale ou atualize o pacote do desenvolvedor e recarregue.</span>') + '</span></div><button type="button" class="btn pri" data-ia="pje"' + (IMP.ocupado ? ' disabled' : '') + '>Buscar no PJe e importar</button></div>';
   if (!L) h += '<div class="drop" id="ia-drop"><b style="font-size:15px;color:var(--v)">Arraste as planilhas aqui</b><span style="font-size:12.5px;color:var(--m)">uma ou várias · .csv ou .xlsx · o tipo é reconhecido pelo cabeçalho, não pelo nome</span><button type="button" class="btn pri" data-ia="escolher"' + (IMP.ocupado ? ' disabled' : '') + '>Escolher arquivos</button><input type="file" id="ia-file" multiple accept=".xlsx,.xls,.csv" hidden></div>';
   else { const ok = L.filter((l) => l.tipo && l.processos), temPr = ok.some((l) => papelDe(l) === 'principal');
     h += '<div><p class="k" style="margin:0 0 4px;color:var(--m)">Conferência · papel de cada planilha</p>' + L.map((l) => { const tf = Object.keys(l.tarefas || {}), pp = papelDe(l);
@@ -4006,6 +4009,33 @@ async function rodarDataJud() { const P = PM(); if (!IMP || !P || !P.gravar) ret
     await lerFonte(); construir(); render(); if (IMP) IMP.fonte = await fonteInfo(); acervoData();
     IMP.djRodando = false; dj(fim === 'ok' ? 'DataJud concluído e fonte relida.' : 'O DataJud rodou sem gravar mudança nova em 15 minutos (nada mudou ou ainda está terminando). A fonte foi relida.');
   } catch (e) { if (IMP) { IMP.djRodando = false; dj('Não rodou o DataJud: ' + ((e && e.message) || e), true); } } }
+/* 0.86.4 · pedido à HERO pela ponte do site (extensao/ponte-site.js): window.postMessage, sem o id da extensão */
+function heroPonte(tipo, dados, ms) { return new Promise((ok, falha) => {
+  if (!D.documentElement.getAttribute('data-hero-ponte')) { falha(new Error('a HERO (pacote do desenvolvedor) não está ativa nesta página; instale ou atualize e recarregue')); return; }
+  const id = 'hp' + Date.now() + Math.random().toString(36).slice(2);
+  const fim = (m) => { clearTimeout(t); W.removeEventListener('message', ouvir); m.erro ? falha(m.erro) : ok(m.r); };
+  const ouvir = (ev) => { const m = ev.data; if (ev.source === W && m && m.heroPonte === 'resposta' && m.id === id) fim({ r: m.resultado }); };
+  const t = setTimeout(() => fim({ erro: new Error('a HERO não respondeu em ' + Math.round(ms / 60000) + ' min') }), ms);
+  W.addEventListener('message', ouvir); W.postMessage({ heroPonte: 'pedido', id, tipo, dados }, location.origin); }); }
+/* Buscar no PJe: lê as tarefas pela HERO, monta a planilha principal (colunas do Painel gerencial) e envia como o arquivo enviado à mão.
+   Não envia sozinha se a leitura veio incompleta ou com menos de 80% dos processos da fonte: mostra e espera o Enviar. */
+async function buscarPje() { if (!IMP || IMP.ocupado) return;
+  IMP.ocupado = true; IMP.bad = false; IMP.log = 'Pedindo à HERO a leitura das tarefas do gabinete no PJe…'; pintaAcervo();
+  const prog = (ev) => { const m = ev.data; if (ev.source !== W || !m || m.heroPonte !== 'andamento' || !IMP) return; IMP.log = 'Lendo o PJe: tarefa ' + m.feitas + ' de ' + m.total + ' · ' + nf(m.processos) + ' processos até agora · ' + m.tarefa; pintaAcervo(); };
+  W.addEventListener('message', prog);
+  try { const dicas = [...new Set((FONTE || []).map((r) => String(r.tarefa_atual || '').trim()).filter(Boolean))];
+    const r = await heroPonte('hero-acervo-pje', { tarefas: dicas }, 15 * 60000);
+    if (!r || !r.ok) throw new Error((r && r.erro) || 'a HERO não leu o PJe');
+    const n = (r.linhas || []).length, antes = (FONTE || []).length, av = r.avisos || [];
+    if (!n) throw new Error('o PJe não devolveu processos nas tarefas');
+    IMP.lidos = [{ nome: 'PJe · tarefas do gabinete (HERO, ' + new Date(r.lidoEm).toLocaleString('pt-BR', { dateStyle: 'short', timeStyle: 'short' }) + ')', tipo: 'pje', papel: 'principal', processos: n, tarefas: r.tarefas || {}, linhas: r.linhas }];
+    const resumo = 'Lidos ' + nf(n) + ' processos em ' + Object.keys(r.tarefas || {}).length + ' tarefas' + (antes ? ' (a fonte tem ' + nf(antes) + ')' : '') + '.' + (av.length ? ' Avisos: ' + av.join(' ') : '');
+    IMP.ocupado = false;
+    if (r.incompleto || (antes && n < antes * 0.8)) { IMP.bad = true; IMP.log = resumo + ' A carga principal tira da fonte quem não vier; por isso não enviei sozinho. Confira e use Enviar, ou troque o papel para "lista de uma tarefa".'; pintaAcervo(); return; }
+    IMP.log = resumo + ' Enviando…'; pintaAcervo();
+    await enviarFonte();
+  } catch (e) { if (IMP) { IMP.bad = true; IMP.ocupado = false; IMP.log = 'Não buscou no PJe: ' + ((e && e.message) || e); pintaAcervo(); } }
+  finally { W.removeEventListener('message', prog); } }
 async function enviarFonte() { const AF = W.CMTAtualizarFonte; if (!IMP || !IMP.lidos || IMP.ocupado) return;
   IMP.ocupado = true; IMP.bad = false;
   const aviso = (t) => { if (!IMP) return; IMP.log = t; pintaAcervo(); };

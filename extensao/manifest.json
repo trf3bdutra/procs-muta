@@ -2,7 +2,7 @@
   "manifest_version": 3,
   "name": "HERO18810 · Assistente do Gab. Muta",
   "short_name": "HERO18810",
-  "version": "0.86.3",
+  "version": "0.86.4",
   "description": "HERO18810: prontuário, leitura dos autos, Corretor, Repertório, Pauta e Diretrizes ao lado do PJe.",
   "minimum_chrome_version": "116",
   "icons": {
@@ -78,6 +78,17 @@
       ],
       "all_frames": true,
       "run_at": "document_idle"
+    },
+    {
+      "matches": [
+        "https://www.gabinete-cmt.com/*",
+        "https://gabinete-cmt.com/*"
+      ],
+      "js": [
+        "ponte-site.js"
+      ],
+      "all_frames": true,
+      "run_at": "document_start"
     }
   ],
   "content_security_policy": {
