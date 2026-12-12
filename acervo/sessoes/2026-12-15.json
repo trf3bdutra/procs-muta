@@ -3,7 +3,7 @@
  "versao": 1,
  "nome": "15/12/2026",
  "date": "2026-12-15",
- "atualizadoEm": "2026-12-12T05:33:28.907Z",
+ "atualizadoEm": "2026-12-12T05:33:37.826Z",
  "itens": [
   {
    "cnj": "5007018-67.2024.4.03.6000",
@@ -8249,7 +8249,7 @@
    "resultado": "",
    "dataMinuta": "2026-12-03",
    "dataCorrecao": "",
-   "dataLiberacao": "",
+   "dataLiberacao": "2026-12-12",
    "obs": "pedreiro- analisar deficiencia",
    "ctl": {
     "cartao": {
@@ -8306,8 +8306,8 @@
      "item": 158,
      "autos": 0
     },
-    "editadoPor": "Bruno",
-    "editadoEm": "2026-12-11T23:11:40.150Z"
+    "editadoPor": "Bruno · painel CMT",
+    "editadoEm": "2026-12-12T05:33:37.826Z"
    }
   },
   {

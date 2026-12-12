@@ -6,7 +6,7 @@
   "arquivo": "acervo/fonte.json",
   "chave": "processo"
  },
- "atualizado_em": "2026-12-12T05:33:29.987Z",
+ "atualizado_em": "2026-12-12T05:33:38.988Z",
  "registros": [
   {
    "processo": "0000011-75.2025.4.03.6000",
@@ -420428,7 +420428,7 @@
   {
    "processo": "5464391-51.2026.4.03.9999",
    "origem": {
-    "atualizado_em": "2026-12-11T23:11:41.481Z",
+    "atualizado_em": "2026-12-12T05:33:38.988Z",
     "Autos - Inteiro teor": "Lacunas em peças secundárias",
     "Autos - Peças essenciais sem texto": "",
     "Autos - Extraído em": "2026-11-26",
@@ -420453,7 +420453,9 @@
     "Lote - Minuta": "sem minuta no lote",
     "Voto - Resultado": "Proposta: [VALIDAR] apelação do autor: deficiência para fins assistenciais (artigo 20, § 2º, da LOAS) pelo impedimento físico e barreiras [VALIDAR: autos migrados do TJMS: peças sem tipo; conferir sentença e apelação no PJe]",
     "Destino": "Sessão",
-    "MINUTADO": "2026-12-03"
+    "MINUTADO": "2026-12-03",
+    "Data da Liberação": "2026-12-12",
+    "LIBERADO": "Sim"
    },
    "pauta": {
     "sessoes": [
