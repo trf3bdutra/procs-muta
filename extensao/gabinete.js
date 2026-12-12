@@ -3291,6 +3291,8 @@ window.MutaGabinete = { hpAtivo: function () { return hpAtivo(); }, recarregar: 
  function currentDocs(){var au=window.MutaAutos,r=au&&au.doProcesso&&au.doProcesso();return r?list(r.lista):[];}
  function rows(){return A.mesclar(gravado('origem','Classificação documental'),G.pend[DOC]);}
  function classified(d){var r=rows().find(function(x){return x.id===String(d.id);});return {row:r,classes:r?A.classesValidas(r.classes):A.sugerir(d)};}
+ /* 0.88.10 (pedido do gestor): a tabela grava sozinha — cada linha e cada campo vão à ficha na hora (sem "Gravar"); "Concluir" só fecha a edição */
+ function tabGrava(id){var d=tableDraft[key(id)];if(!d||!model(id)||!editavel(model(id)))return;if(d.length>60)return;marcar(id,d.filter(function(r){return Object.values(r).some(function(v){return S(v);});}));agendar(700);}
  function b(action,id,label){return '<button type="button" class="btn line sm" data-plus="'+esc(action)+'" data-plus-id="'+esc(id)+'">'+esc(label)+'</button>';}
  function inp(c,v,attrs){v=String(v==null?'':v);if(c.tipo==='lista'){var o=[''].concat(c.opcoes||[]);if(v&&o.indexOf(v)<0)o.push(v);return '<select '+attrs+'>'+o.map(function(x){return '<option value="'+esc(x)+'"'+(x===v?' selected':'')+'>'+esc(x||'—')+'</option>';}).join('')+'</select>';}
  return c.tipo==='texto-longo'?'<textarea rows="2" '+attrs+'>'+esc(v)+'</textarea>':'<input type="'+(c.tipo==='data'?'date':'text')+'" '+attrs+' value="'+esc(v)+'">';}
@@ -3298,10 +3300,10 @@ window.MutaGabinete = { hpAtivo: function () { return hpAtivo(); }, recarregar: 
  campo0=function(c){var id=c.secao+'.'+c.chave;
  if(c.tipo!=='tabela'||!editavel(c)||id===DOC)return baseCampo(c);
  if(blocked())return '<div class="gf w"><span class="gl">'+esc(c.rotulo)+'</span><span class="ro">Acesso restrito.</span></div>';
- var d=tableDraft[key(id)],v=list(val(id)),h='<div class="gf w plus-table" data-plus-table="'+esc(id)+'"><div class="plus-head"><span class="gl">'+esc(c.rotulo)+'</span>'+(!d?b('table-edit',id,v.length?'Editar / +':'+ Incluir'):'')+'</div>';
+ var d=tableDraft[key(id)],v=list(val(id)),h='<div class="gf w plus-table" data-plus-table="'+esc(id)+'"><div class="plus-head"><span class="gl">'+esc(c.rotulo)+'</span>'+(!d?b('table-edit',id,v.length?'Editar':'+ Incluir'):'')+'</div>';
  if(!d)return h+tabela(c,v)+'</div>';
  h+=d.map(function(row,i){return '<div class="plus-row"><div class="plus-head"><b>Registro '+(i+1)+'</b>'+b('table-remove',id+'|'+i,'Remover')+'</div><div class="gr">'+(c.colunas||[]).map(function(col){return '<label class="gf'+(col.tipo==='texto-longo'?' w':'')+'"><span class="gl">'+esc(col.rotulo)+'</span>'+inp(col,row[col.chave],'data-plus-col="'+esc(col.chave)+'" data-plus-index="'+i+'"')+'</label>';}).join('')+'</div></div>';}).join('');
- return h+'<div class="plus-head">'+b('table-add',id,'+ Linha')+'<span>'+b('table-cancel',id,'Cancelar')+' '+b('table-save',id,'Gravar')+'</span></div></div>';};
+ return h+'<div class="plus-head">'+b('table-add',id,'+ Linha')+'<span><small class="muted plus-auto">grava sozinho</small> '+b('table-cancel',id,'Concluir')+'</span></div></div>';};
  function docHtml(d){if(!model(DOC))return '';if(restricted(d))return '<p class="muted">Classificação detalhada indisponível para documento sigiloso na ficha compartilhada.</p>';
  var id=String(d.id),c=classified(d),draft=docDraft[key(id)],cs=draft?A.classesValidas(draft.classes):c.classes;
  var h='<div class="plus-doc" data-plus-doc="'+esc(id)+'"><div class="plus-head"><span class="muted">'+(c.row?'Classificação registrada':'Classificação sugerida')+'</span>'+b('doc-edit',id,draft?'Fechar':'+ Classificar')+'</div><div class="plus-tags">'+cs.map(function(x){return '<span class="chip">'+esc(x)+'</span>';}).join('')+'</div>';
@@ -3347,7 +3349,7 @@ window.MutaGabinete = { hpAtivo: function () { return hpAtivo(); }, recarregar: 
  return h.replace(/<\/details>$/, '<div class="gr">'+campoRot('triagem','Ramo do direito')+campoRot('triagem','Outros assuntos')+'</div></details>');};
  var baseRender=render0;render0=function(){if(docCnj!==G.cnj){docCnj=G.cnj;docFilter='Todos';}baseRender();};
  pane.addEventListener('input',function(e){var t=e.target,w=t.closest&&t.closest('[data-plus-table],[data-plus-doc]');if(!w)return;
- if(t.dataset.plusCol){var d=tableDraft[key(w.dataset.plusTable)];if(d&&d[Number(t.dataset.plusIndex)])d[Number(t.dataset.plusIndex)][t.dataset.plusCol]=t.value;}
+ if(t.dataset.plusCol){var d=tableDraft[key(w.dataset.plusTable)];if(d&&d[Number(t.dataset.plusIndex)]){d[Number(t.dataset.plusIndex)][t.dataset.plusCol]=t.value;tabGrava(w.dataset.plusTable);}}
  if(t.dataset.plusDocCol){var d2=docDraft[key(w.dataset.plusDoc)];if(d2)d2[t.dataset.plusDocCol]=t.value;}},true);
  pane.addEventListener('change',function(e){var t=e.target;if(t.dataset.plusCol||t.dataset.plusDocCol)t.dispatchEvent(new Event('input',{bubbles:true}));},true);
  pane.addEventListener('click',function(e){var x=e.target.closest&&e.target.closest('[data-plus]');if(!x)return;e.preventDefault();e.stopImmediatePropagation();
@@ -3357,9 +3359,9 @@ window.MutaGabinete = { hpAtivo: function () { return hpAtivo(); }, recarregar: 
  if(act==='filter'){docFilter=id;if(window.MutaAutos){window.MutaAutos.estado().docAba='docs';if(id!=='Todos')window.MutaAutos.estado().filtro='todos';}render();return;}
  if(blocked())return;
  if(act==='table-edit'){if(!model(id)||!editavel(model(id)))return;tableDraft[k]=list(val(id)).map(function(r){return Object.assign({},r);});if(!tableDraft[k].length)tableDraft[k].push({});}
- else if(act==='table-remove'){idx=Number(id.split('|').pop());id=id.slice(0,id.lastIndexOf('|'));d=tableDraft[key(id)];if(d)d.splice(idx,1);}
+ else if(act==='table-remove'){idx=Number(id.split('|').pop());id=id.slice(0,id.lastIndexOf('|'));d=tableDraft[key(id)];if(d){d.splice(idx,1);tabGrava(id);}}
  else if(act==='table-add'){d=tableDraft[k];if(d&&d.length<60)d.push({});}
- else if(act==='table-cancel')delete tableDraft[k];
+ else if(act==='table-cancel'){tabGrava(id);delete tableDraft[k];}
  else if(act==='table-save'){d=tableDraft[k];if(!d||!model(id)||!editavel(model(id)))return;if(d.length>60){st('Limite de 60 linhas por tabela. Nenhum registro foi alterado.','err');return;}marcar(id,d.filter(function(r){return Object.values(r).some(function(v){return S(v);});}));delete tableDraft[k];agendar(400);}
  else if(act.indexOf('doc-')===0){var doc=currentDocs().find(function(z){return String(z.id)===id;});if(!doc||restricted(doc))return;
  if(act==='doc-edit'){if(docDraft[k])delete docDraft[k];else{var z=classified(doc);docDraft[k]=Object.assign({id:id,tipo:doc.tipo,data:doc.data,classes:z.classes.join('; ')},z.row||{});}}
