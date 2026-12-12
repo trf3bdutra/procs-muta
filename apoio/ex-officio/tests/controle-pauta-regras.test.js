@@ -16,7 +16,10 @@ test('Controle de pauta: etiquetas Classe (siglas da pauta), Julgamento e Monito
   assert.match(h, /function tgsDe\(L\)\{/);
   assert.match(h, /function clEtq\(it\)\{var c=it\.classe\|\|'',s=String\(pm2Cl\(c\)\)/);
   assert.match(h, /function tgOk\(it\)\{var T=S\.tg\|\|\{\};return tgsDe\(lista\(\)\)\.every\(/);
-  assert.match(h, /'\+tgsDe\(L\)\.map\(function\(g\)\{/);
+  assert.match(h, /GS=tgsDe\(L\);if\(!GS\.some\(function\(g\)\{return g\[0\]==='Classe';\}\)\)GS=\[\['Classe',\[\]\]\]\.concat\(GS\);/);
+  /* 12/12/2026 (pedido do gestor): Todos e Excel no grupo Classe; o grupo Pauta saiu */
+  assert.ok(h.includes("<div class=\"ed-tgb\">'+(g[0]==='Classe'?TOD:'')+g[1].map("));
+  assert.ok(!h.includes('<div class="ed-tgp" role="group" aria-label="Pauta">'));
   assert.ok(!/var TGS=\[\['Recurso'/.test(h), 'o grupo antigo Recurso saiu');
   assert.match(h, /#v-pauta\.ed \.ed-tags\{flex-wrap:wrap!important/);
 });
