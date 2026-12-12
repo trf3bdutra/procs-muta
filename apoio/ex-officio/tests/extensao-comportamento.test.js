@@ -284,6 +284,8 @@ test('painel 0.82.1: sugestões por regra, "usar" grava e lista de valores de co
     await pg.evaluate(() => window.MutaGabinete.irGerador());
     await pg.waitForSelector('#panel-min #cor-modos [data-cor-modo="ger"][aria-selected="true"]', { state: 'attached', timeout: 15000 });
     assert.ok(await pg.$('#panel-min #ger-app:not([hidden])'), 'Gerador dentro do Corretor');
+    /* 0.86.2: precedentes relacionados no Gerador */
+    await pg.waitForSelector('#ger-app .ger-prec', { state: 'attached', timeout: 15000 });
     assert.equal(await pg.$$eval('#ger-app', L => L.length), 1);
     assert.deepEqual(P.erros, []);
   } finally { await P.fim(); }

@@ -77,7 +77,10 @@
     var bq = k.assunto ? '<a class="prec-todos" href="' + SITE + '/compendio/#v=ement&q=' + encodeURIComponent(k.assunto) + '" target="_blank" rel="noopener">Buscar “' + esc(k.assunto) + '” em todo o Ementário ↗</a>' : '';
     if (!L.length) return '<p class="muted">Nenhum julgado do Ementário com temas, questões ou assunto em comum. Preencha o assunto detalhado e as questões para afinar.</p>' + bq;
     return '<ol class="prec-l">' + L.map(function (x) { var r = x.r, res = r.r ? S(r.r).replace(/\.$/, '') : '';
-      return '<li><div class="prec-h"><a class="mono" href="' + lnk([r.n], r.n) + '" target="_blank" rel="noopener" title="Abrir no Ementário do Compendium">' + esc(r.n) + '</a><span>' + esc([r.c, r.d ? br(r.d) : '', res].filter(Boolean).join(' · ')) + '</span></div>' +
+      /* 0.86.2 (pedido do gestor): abrir no Repertório (com os modelos ligados) e mandar ao Gerador como jurisprudência do caso */
+      return '<li><div class="prec-h"><a class="mono" href="' + lnk([r.n], r.n) + '" target="_blank" rel="noopener" title="Abrir no Ementário do Compendium">' + esc(r.n) + '</a><span>' + esc([r.c, r.d ? br(r.d) : '', res].filter(Boolean).join(' · ')) + '</span>' +
+        '<span class="prec-ac"><button type="button" class="prec-b" data-prec-rep="' + esc(r.n) + '" title="Abrir no Repertório" aria-label="Abrir no Repertório"><svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="1"/><path d="M3 9h18M8 13h8"/></svg></button>' +
+        '<button type="button" class="prec-b" data-prec-ger="' + esc([r.c, r.n, r.d ? 'j. ' + br(r.d) : ''].filter(Boolean).join(', ')) + '" title="Mandar ao Gerador (jurisprudência do caso)" aria-label="Mandar ao Gerador"><svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h12M13 6l6 6-6 6"/></svg></button></span></div>' +
         '<p>' + esc(S(r.tx).slice(0, 230)) + (S(r.tx).length > 230 ? '…' : '') + '</p>' +
         '<small>' + esc(x.mot.concat(r.cur ? 'curado do gabinete' : 'série histórica').join(' · ')) + '</small></li>'; }).join('') + '</ol>' +
       '<div class="prec-f"><a class="prec-todos" href="' + lnk(L.map(function (x) { return x.r.n; }), 'processo ' + cnjF(k.cnj)) + '" target="_blank" rel="noopener">Ver os ' + L.length + ' no Ementário ↗</a>' + bq + '</div>';
@@ -90,5 +93,13 @@
       .then(function () { var el = document.getElementById('prec-x'); if (el && el.dataset.k === c) el.innerHTML = CACHE[c]; });
     return '<section class="card pc-sec prec" id="g-prec"><div class="pc-sh"><h3>Precedentes relacionados</h3><small class="muted">Ementário do Compendium</small></div><div id="prec-x" data-k="' + esc(c) + '">' + corpo + '</div></section>';
   }
+  if (typeof document !== 'undefined' && document.addEventListener) document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('[data-prec-rep]');
+    if (a) { e.preventDefault(); if (window.MutaAbas) window.MutaAbas.ir('acervo'); if (window.MutaEmentario && window.MutaEmentario.buscarNumero) window.MutaEmentario.buscarNumero(a.dataset.precRep); return; }
+    var g = e.target.closest && e.target.closest('[data-prec-ger]');
+    if (g) { e.preventDefault(); var G = window.MutaGabinete; if (!G || !G.marcar || !G.V) return; var ref = g.dataset.precGer, atual = String(G.V('producao', 'Precedentes aplicáveis') || '').trim();
+      if (atual.indexOf(ref) < 0) { G.marcar('producao.Precedentes aplicáveis', atual ? atual + '; ' + ref : ref); if (G.gravar) G.gravar(); }
+      g.classList.add('ok'); g.title = 'No Gerador: ' + ref; if (window.MutaGerador && window.MutaGerador.pintar) window.MutaGerador.pintar(true); }
+  });
   window.MutaPrecedentes = { buscar: function (k) { return corpus().then(function (C) { return relacionados(k, C); }); }, html: html, relacionados: relacionados, temas: temas, _txt: txt, qtd: function (k) { var n = QTD[chave(k)]; return n == null ? null : n; } };
 })();

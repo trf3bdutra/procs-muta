@@ -652,10 +652,14 @@
     if(!R.itens.length){var p=document.createElement('p');p.className='muted';p.textContent='Nenhuma inconsistência estrutural detectada nos campos disponíveis; não significa liberação ou revisão concluída.';body.append(p);}
     if(window.MutaConformidade&&window.MutaConformidade.comandoRevisao)window.MutaConformidade.comandoRevisao(body,R.itens);d.append(body);var first=host.querySelector('.hero-ger-sheet');if(first)host.insertBefore(d,first);else host.append(d);
   }
+  /* 0.86.2 (pedido do gestor): os precedentes relacionados ao processo ficam no Gerador (saíram da aba Caso do prontuário) */
+  function precRel(){var P=window.MutaPrecedentes,GB=window.MutaGabinete,k=GB&&GB.casoPrec?GB.casoPrec():null;if(!P||!P.html||!k)return '';
+    return '<details class="ger-prec"'+(GER_PREC_AB?' open':'')+'><summary>Precedentes relacionados</summary>'+P.html(k)+'</details>';}
+  var GER_PREC_AB=false;if(typeof document!=='undefined'&&document.addEventListener)document.addEventListener('toggle',function(e){if(e.target&&e.target.classList&&e.target.classList.contains('ger-prec'))GER_PREC_AB=e.target.open;},true);
   function pintar(forca) {
     var g = $('ger-app');if(!g&&fundListener){document.removeEventListener('muta:fund-vinculos',fundListener);fundListener=null;} if (!g || (!forca && !visivel())) return;
     var p = (g.closest && g.closest('section[role="tabpanel"]')) || $(novoHero()?'panel-pront':'panel-min'), y = p ? p.scrollTop : 0;
-    try { g.innerHTML = html(); if(novoHero()){g.querySelectorAll('.gr-l').forEach(function(l){if(l.querySelector('[data-gr-tipo],[data-gr-res]'))l.remove();});g.querySelectorAll('.gr-av').forEach(function(p){if(/^Sem resultado do voto na ficha/.test(p.textContent.trim()))p.textContent='Registre o resultado em Produção para completar a ementa.';});} if(window.MutaModelosHero)window.MutaModelosHero.montarGerador(g); if(novoHero()){montarRepertorioContextual(g);montarVinculosFundamentacao(g);montarConformidadeFluxo(g);} } catch (e) { g.innerHTML = '<div class="empty">Gerador indisponível: ' + esc(e && e.message || e) + '</div>'; }
+    try { g.innerHTML = html() + precRel(); if(novoHero()){g.querySelectorAll('.gr-l').forEach(function(l){if(l.querySelector('[data-gr-tipo],[data-gr-res]'))l.remove();});g.querySelectorAll('.gr-av').forEach(function(p){if(/^Sem resultado do voto na ficha/.test(p.textContent.trim()))p.textContent='Registre o resultado em Produção para completar a ementa.';});} if(window.MutaModelosHero)window.MutaModelosHero.montarGerador(g); if(novoHero()){montarRepertorioContextual(g);montarVinculosFundamentacao(g);montarConformidadeFluxo(g);} } catch (e) { g.innerHTML = '<div class="empty">Gerador indisponível: ' + esc(e && e.message || e) + '</div>'; }
     if (p) p.scrollTop = y;
   }
   function modo(m) {

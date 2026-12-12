@@ -2570,3 +2570,13 @@ html[data-tema=escuro] #gab .hp-body>.hp-sec>h3{color:#e6c27a!important}
 #gab .hp-qs-x{all:unset;cursor:pointer;text-align:center;color:var(--hp-apag);font-size:14px}
 #gab .hp-qs-add{all:unset;cursor:pointer;margin-top:4px;font:600 11px Figtree,Inter,system-ui,sans-serif;color:var(--hp-pet)}
 #gab .hp-prov select{width:100%}#gab .hp-prov input{margin-top:6px}
+/* 0.86.2 · precedentes relacionados: ícones abrir no Repertório e mandar ao Gerador; botão Relacionados no Repertório; seção no Gerador */
+.prec-h{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}.prec-ac{margin-left:auto;display:inline-flex;gap:3px}
+.prec-b{all:unset;cursor:pointer;display:inline-grid;place-items:center;width:22px;height:22px;border:1px solid #d8d3c6;border-radius:3px;color:#235a55;background:#fff}
+.prec-b:hover{border-color:#235a55}.prec-b.ok{background:#235a55;color:#fff;border-color:#235a55}
+.rep-relb{all:unset;cursor:pointer;flex:none;padding:4px 9px;border:1px solid #d8d3c6;border-radius:999px;font:600 11px Figtree,Inter,system-ui,sans-serif;color:#235a55;background:#fff;white-space:nowrap}
+.rep-relb.on{background:#235a55;border-color:#235a55;color:#fff}
+.rep-scope{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.ger-prec{margin:12px 0 0;border:1px solid #d8d3c6;border-radius:8px;background:#fff}
+.ger-prec>summary{cursor:pointer;padding:9px 12px;font:700 10px SFMono-Regular,Consolas,monospace;letter-spacing:.14em;text-transform:uppercase;color:#8a6420}
+.ger-prec>.prec{margin:0;border:0;box-shadow:none}.ger-prec>.prec .pc-sh{display:none}
