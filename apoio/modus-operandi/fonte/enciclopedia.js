@@ -1,9 +1,10 @@
-/* ================= ENCICLOPÉDIA (versão avançada): recursos, qual via, guias, rotina, mapa de tarefas, PJe, competência, matérias, léxico, regimento =================
+/* ================= ENCICLOPÉDIA (versão avançada): cinco blocos — Operacional, Repertório jurisprudencial, Repertório legislativo e normativo, Competência e imparcialidade, Referências jurídicas =================
+   12/12/2026: unificada com as antigas Referências do Amicus na organização delas (GRUPOS), com navegação sempre à vista (#enc-nav), Checklists e Metas como seções e busca em toda a Enciclopédia.
    Desde 11/12/2026 absorve as antigas Referências do Amicus (/amicus/): mapa de tarefas, caixas por fase da rotina, metas do CNJ,
    cadastro de impedimentos e suspeições, artigos do Regimento no dia a dia e assentos. Tudo chega pelo /api/compendio (acesso avançado). */
 (function(){
   var raiz=document.getElementById('v-enc');if(!raiz)return;
-  var ED=null,ES={s:'vias',via:'apc',ato:'',guia:'sag',fase:'',est:'',mg:'',lg:'',cmp:[],modo:'ficha',q:{}};
+  var ED=null,ES={s:'mapa',chk:'apc',gq:'',via:'apc',ato:'',guia:'sag',fase:'',est:'',mg:'',lg:'',cmp:[],modo:'ficha',q:{}};
   var CK={};try{CK=JSON.parse(localStorage.getItem('vdm-enc-ck')||'{}');}catch(e){}
   function salvaCk(){try{localStorage.setItem('vdm-enc-ck',JSON.stringify(CK));}catch(e){}}
   function e(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
@@ -14,7 +15,18 @@
   function dados(){if(!ED){var el=document.getElementById('enc-dados');if(el){try{ED=JSON.parse(el.textContent);}catch(x){ED={};}}else if(EXT){ED=EXT;}else return {};
     ED.viaId={};(ED.vias||[]).forEach(function(v){ED.viaId[v.id]=v;});ED.guiaId={};(ED.guias||[]).forEach(function(g){ED.guiaId[g.id]=g;});
     ED.faseId={};(ED.fases||[]).forEach(function(f){ED.faseId[f.id]=f;});ED.cxId={};(ED.caixas||[]).forEach(function(c){ED.cxId[c.id]=c;});}return ED;}
-  var SUBS=[['vias','Recursos'],['qual','Qual via?'],['guias','Guias práticos'],['rotina','Rotina do gabinete'],['mapa','Mapa de tarefas'],['pje','Caixas e fluxos do PJe'],['comp','Competência'],['mat','Matérias'],['lex','Léxico'],['reg','Regimento'],['padroes','Padrões decisórios']];
+  var SUBS=[['mapa','Mapa de tarefas'],['rotina','Rotina do gabinete'],['checks','Checklists'],['pje','Caixas e fluxos do PJe'],['metas','Metas do CNJ'],['padroes','Padrões decisórios'],['reg','Regimento'],['comp','Competência'],['vias','Recursos'],['qual','Qual via?'],['guias','Guias práticos'],['mat','Matérias'],['lex','Léxico'],['busca','Busca geral']];
+  /* 12/12/2026 (pedido do gestor): Enciclopédia e antigas Referências do Amicus numa só, na organização das Referências — cinco blocos, cada um com as suas seções,
+     navegação sempre à vista no alto (#enc-nav) e busca em toda a Enciclopédia. Entradas com '@' abrem fora: Enunciados (aba do Compendium), Amicus (julgados da Turma) e o texto integral do Regimento (Repertório). */
+  var GRUPOS=[['op','Operacional','Fluxos, rotinas, checklists e tarefas do PJe',['mapa','rotina','checks','pje','metas']],
+    ['jur','Repertório jurisprudencial','Padrões do Relator, julgados da Turma, temas e súmulas',['padroes','@temas','@amicus']],
+    ['norm','Repertório legislativo e normativo','Regimento Interno, ritos regimentais e assentos',['reg','@regtxt']],
+    ['imp','Competência e imparcialidade','Impedimentos, suspeições e competência da Turma',['comp']],
+    ['ref','Referências jurídicas','Recursos, temas processuais, matérias e léxico',['vias','qual','guias','mat','lex']]];
+  var EXTS={'@temas':['Enunciados','Temas e súmulas, na aba Enunciados do Compendium'],'@amicus':['Amicus','Julgados da Turma Regional de MS, em página própria'],'@regtxt':['Texto integral do Regimento','Com busca, estrutura e notas, no Repertório']};
+  var NOME={};SUBS.forEach(function(x){NOME[x[0]]=x[1];});
+  var GULT={};try{GULT=JSON.parse(localStorage.getItem('vdm-enc-gult')||'{}');}catch(x){}
+  function grupoDe(s){for(var i=0;i<GRUPOS.length;i++)if(GRUPOS[i][3].indexOf(s)>=0)return GRUPOS[i];return null;}
   function q(){return nq(ES.q[ES.s]||'');}
   function casa(txt){var t=q();if(!t)return true;var n=nq(semTag(txt));return t.split(/\s+/).every(function(w){return n.indexOf(w)>=0;});}
   function fluxo(id){var s=(dados().fluxogramas||{})[id];return s?'<div class="enc-flow" role="img" aria-label="Fluxograma">'+s+'</div>':'';}
@@ -41,11 +53,13 @@
     h+='<div class="enc-facts">'+[['Cabe contra',v.contra],['Prazo',v.prazo],['Órgão julgador',v.orgao],['Sustentação oral',v.sust],['Base normativa',v.base]].map(function(x){return '<div><span>'+x[0]+'</span><b>'+e(x[1])+'</b></div>';}).join('')+'</div>';
     h+='<h3 class="enc-h">Essencial</h3><ul class="enc-ul">'+(v.ess||[]).map(function(x){return '<li>'+x+'</li>';}).join('')+'</ul>';
     if(v.atn)h+='<div class="enc-atn">'+v.atn+'</div>';
-    if((v.rot||[]).length){h+='<h3 class="enc-h">Rotina do gabinete <small>marque enquanto trabalha</small></h3><div class="enc-rot">'+v.rot.map(function(g,gi){var feitos=g.i.filter(function(x,ii){return CK['via:'+v.id+':'+gi+':'+ii];}).length;
-      return '<div class="enc-grp"><h4>'+e(g.t)+'<small>'+feitos+'/'+g.i.length+'</small></h4>'+g.i.map(function(x,ii){var k='via:'+v.id+':'+gi+':'+ii;return '<label class="enc-chk'+(CK[k]?' on':'')+'"><input type="checkbox" data-eck="'+k+'"'+(CK[k]?' checked':'')+'><span>'+x+'</span></label>';}).join('')+'</div>';}).join('')+'</div><button class="e-mini" data-eckclr="via:'+v.id+':">Desmarcar a rotina</button>';}
+    if((v.rot||[]).length)h+='<h3 class="enc-h">Rotina do gabinete <small>marque enquanto trabalha · a mesma lista dos Checklists</small></h3>'+rotHtml(v);
     h+='<h3 class="enc-h">Fluxo</h3>'+fluxo(v.fluxo);
     if((v.sc||[]).length)h+='<h3 class="enc-h">Guias relacionados</h3><div class="enc-lks">'+v.sc.map(function(s){return alvo({sc:s});}).join('')+'</div>';
     return h+'</article>';}
+  function rotHtml(v){return '<div class="enc-rot">'+(v.rot||[]).map(function(g,gi){var feitos=g.i.filter(function(x,ii){return CK['via:'+v.id+':'+gi+':'+ii];}).length;
+      return '<div class="enc-grp"><h4>'+e(g.t)+'<small>'+feitos+'/'+g.i.length+'</small></h4>'+g.i.map(function(x,ii){var k='via:'+v.id+':'+gi+':'+ii;return '<label class="enc-chk'+(CK[k]?' on':'')+'"><input type="checkbox" data-eck="'+k+'"'+(CK[k]?' checked':'')+'><span>'+x+'</span></label>';}).join('')+'</div>';}).join('')+'</div><button class="e-mini" data-eckclr="via:'+v.id+':">Desmarcar a rotina</button>';}
+  function rotProg(v){var t=0,f=0;(v.rot||[]).forEach(function(g,gi){g.i.forEach(function(x,ii){t++;if(CK['via:'+v.id+':'+gi+':'+ii])f++;});});return [f,t];}
   function quadro(){var D=dados(),L=D.vias.filter(function(v){return casa(viaTxt(v));});if(!L.length)return vazio();
     return cab('Quadro-síntese das vias recursais','Clique no nome para abrir a ficha; marque para comparar.')+'<div class="enc-tbl"><table><thead><tr><th></th><th>Recurso</th><th>Cabe contra</th><th>Prazo</th><th>Órgão julgador</th><th>Sustentação oral</th></tr></thead><tbody>'+
       L.map(function(v){return '<tr><td><input type="checkbox" data-ecmpk="'+v.id+'"'+(ES.cmp.indexOf(v.id)>=0?' checked':'')+' aria-label="Comparar '+e(v.nome)+'"></td><td>'+lnk('vias',v.id,v.nome)+'</td><td>'+e(v.contra)+'</td><td>'+e(v.prazo)+'</td><td>'+e(v.orgao)+'</td><td>'+e(v.sust)+'</td></tr>';}).join('')+'</tbody></table></div>';}
@@ -80,7 +94,7 @@
     (D.etapas||[]).forEach(function(et){h+='<div class="lab">'+e(et.t)+'</div>'+et.ph.map(function(id){var f=D.faseId[id];if(!f||!casa(faseTxt(f)))return '';return '<button class="enc-it'+(ES.fase===id?' on':'')+'" data-efase="'+id+'"><b>'+e(f.n+'. '+f.t)+'</b><span>'+e(f.s)+'</span></button>';}).join('');});
     return h;}
   function mainRotina(){var D=dados();
-    if(!ES.fase){return cab('Rotina do gabinete','Da chegada do processo à baixa, etapa por etapa. Os checklists ficam marcados neste navegador.')+'<div class="enc-seq">'+(D.etapas||[]).map(function(et,i){return '<div class="enc-step"><span>'+(i+1)+'</span><b>'+e(et.t)+'</b><small>'+e(et.s)+'</small><div>'+et.ph.map(function(id){var f=D.faseId[id];return f?lnk('rotina',id,f.n+'. '+f.t):'';}).join('')+'</div></div>';}).join('')+'</div>'+metas();}
+    if(!ES.fase){return cab('Rotina do gabinete','Da chegada do processo à baixa, etapa por etapa. Os checklists ficam marcados neste navegador.')+'<div class="enc-seq">'+(D.etapas||[]).map(function(et,i){return '<div class="enc-step"><span>'+(i+1)+'</span><b>'+e(et.t)+'</b><small>'+e(et.s)+'</small><div>'+et.ph.map(function(id){var f=D.faseId[id];return f?lnk('rotina',id,f.n+'. '+f.t):'';}).join('')+'</div></div>';}).join('')+'</div><div class="enc-lks">'+lnk('metas','','Metas nacionais do CNJ')+lnk('checks','','Checklists por atividade recursal')+lnk('mapa','','Mapa de tarefas')+'</div>';}
     var f=D.faseId[ES.fase];if(!f)return vazio();
     var h=cab(e(f.n+'. '+f.t),e(f.s))+caixasFase(f);
     f.blocos.forEach(function(b,bi){var g=b.sc&&D.guiaId[b.sc];h+='<section class="enc-bl">'+((b.h||g)?'<h3 class="enc-h">'+e(b.h||g.t)+'</h3>':'')+(b.html?html(b.html,'f:'+f.id+':'+bi):'')+(g?html(g.html,'g:'+g.id):'')+'</section>';});
@@ -260,22 +274,90 @@
     return cab('Padrões decisórios','Padrões extraídos dos acórdãos do Relator, com critérios, prova, entendimento, desfecho e precedente de base.')+html(box.innerHTML,'pd');
   }
 
+  /* ---------- Checklists por atividade recursal (antes nas Referências do Amicus): a rotina de cada recurso e a alfândega processual,
+     com as mesmas marcações da ficha do recurso e da Rotina (neste navegador; nada se registra no PJe) ---------- */
+  function asideChecks(){var D=dados(),h='';
+    Object.keys(D.familias||{}).forEach(function(f){var L=(D.vias||[]).filter(function(v){return v.fam===f&&(v.rot||[]).length&&casa(viaTxt(v));});if(!L.length)return;
+      h+='<div class="lab"'+(h?'':' style="margin-top:0"')+'>'+e(D.familias[f].n)+'</div>'+L.map(function(v){var p=rotProg(v);return '<button class="enc-it'+(ES.chk===v.id?' on':'')+'" data-echk="'+v.id+'"><b>'+e(v.nome)+'</b><span>'+p[0]+' de '+p[1]+' marcados</span></button>';}).join('');});
+    return h||'<p class="meta">Nenhum recurso para a busca.</p>';}
+  function alfandega(){var D=dados(),f=D.faseId&&D.faseId.chegada;if(!f)return '';var r='';
+    f.blocos.forEach(function(b,bi){if(/checklist de admissibilidade/i.test(b.html||''))r+=html(b.html,'f:chegada:'+bi);});return r;}
+  function mainChecks(){var D=dados(),L=(D.vias||[]).filter(function(v){return (v.rot||[]).length&&casa(viaTxt(v));});
+    var v=D.viaId[ES.chk];if(!v||L.indexOf(v)<0)v=L[0];
+    var h=cab('Checklists por atividade recursal','Escolha o recurso. As marcações ficam neste navegador e são as mesmas da ficha do recurso e da Rotina; não registram nada no PJe.');
+    if(v){ES.chk=v.id;h+='<div class="enc-fh"><div><span class="enc-k">'+e((D.familias[v.fam]||{}).n||'')+'</span><h2>'+e(v.nome)+'</h2></div><div class="enc-fa"><span class="enc-badge">'+e(v.badge)+'</span>'+lnk('vias',v.id,'Ficha do recurso')+'</div></div>'+rotHtml(v);}
+    else h+=vazio();
+    var a=alfandega();if(a&&(!q()||casa(a)))h+='<h3 class="enc-h">Admissibilidade <small>a alfândega processual, comum a todos os recursos · também em Rotina › Chegada e admissibilidade</small></h3>'+a;
+    return h;}
+
+  /* ---------- Metas do CNJ (seção própria; antes no fim da visão geral da Rotina) ---------- */
+  function mainMetas(){var M=(dados().metasCnj||[]).filter(function(x){return casa(x.n+' '+x.t);});
+    return cab('Metas nacionais do CNJ','As metas que orientam a prioridade do acervo. O acompanhamento dos processos de cada meta fica no Ex Officio › Monitoramento › Metas.')+
+      (M.length?'<ol class="enc-metas">'+M.map(function(x){return '<li><b>'+e(x.n)+'</b><span>'+e(x.t)+'</span></li>';}).join('')+'</ol>':vazio())+
+      '<div class="enc-lks"><a class="enc-lk" href="/#metas">Acompanhar no Ex Officio › Metas ↗</a>'+lnk('rotina','','Rotina do gabinete')+'</div>';}
+
+  /* ---------- Busca em toda a Enciclopédia ---------- */
+  function gq(){return nq(ES.gq||'').trim();}
+  function bate(txt){var t=gq();if(!t)return false;var n=nq(semTag(txt));return t.split(/\s+/).every(function(w){return n.indexOf(w)>=0;});}
+  function trecho(txt){var t=semTag(txt).replace(/\s+/g,' ').trim(),w=gq().split(/\s+/)[0]||'',i=nq(t).indexOf(w);if(i<0)return e(t.slice(0,140));
+    var a=Math.max(0,i-60),z=Math.min(t.length,i+w.length+90);return (a?'…':'')+e(t.slice(a,i))+'<mark>'+e(t.slice(i,i+w.length))+'</mark>'+e(t.slice(i+w.length,z))+(z<t.length?'…':'');}
+  function achados(){var D=dados(),R={},M=MF();function add(s,it){(R[s]=R[s]||[]).push(it);}
+    (D.vias||[]).forEach(function(v){var t=viaTxt(v);if(bate(t))add('vias',{go:'vias:'+v.id,t:v.nome,x:trecho(t)});
+      (v.rot||[]).forEach(function(g){g.i.forEach(function(x){if(bate(g.t+' '+x))add('checks',{go:'checks:'+v.id,t:v.nome+' · '+g.t,x:trecho(x)});});});});
+    (D.atos||[]).forEach(function(a){var t=JSON.stringify(a);if(bate(t))add('qual',{go:'qual:'+a.k,t:a.t,x:trecho(a.d||'')});});
+    (D.guias||[]).forEach(function(g){var t=g.t+' '+g.s+' '+g.html;if(bate(t))add('guias',{go:'guias:'+g.id,t:g.t,x:trecho(semTag(g.html))});});
+    (D.fases||[]).forEach(function(f){var vis=f.t+' '+f.s+' '+(f.blocos||[]).map(function(b){return (b.h||'')+' '+semTag(b.html||'');}).join(' '),t=vis+' '+JSON.stringify(f.caixas||[]);if(bate(t))add('rotina',{go:'rotina:'+f.id,t:f.n+'. '+f.t,x:bate(vis)?trecho(vis):e(f.s)});});
+    Object.keys(M.nodes||{}).forEach(function(id){var n=M.nodes[id];if(bate(n[2]))add('mapa',{go:'mapa:'+id,t:n[2],x:''});});
+    (D.caixas||[]).forEach(function(c){var t=c.nome+' '+c.serve+' '+c.gab;if(bate(t))add('pje',{go:'pje:'+c.id,t:c.nome,x:trecho(c.serve+' '+c.gab)});});
+    (D.metasCnj||[]).forEach(function(x){if(bate('Meta '+x.n+' '+x.t))add('metas',{go:'metas:',t:'Meta '+x.n,x:e(x.t)});});
+    var C=D.competencia||{};Object.keys(C).forEach(function(k){if(bate(C[k]))add('comp',{bq:'comp',t:'Competência · '+({turma:'A Turma Regional de MS',secoes:'As Seções do TRF3',delegada:'Competência delegada',distincao:'Turma Regional × Turma Recursal',impedimentos:'Impedimentos e suspeições'}[k]||k),x:trecho(C[k])});});
+    (D.assuntosSecao||[]).forEach(function(a){var t=a.nome+' '+(a.alias||[]).join(' ');if(bate(t))add('comp',{bq:'comp',t:a.nome,x:e(a.secao+' · '+a.ramo)});});
+    (D.materias||[]).forEach(function(m){var t=matTxt(m);if(bate(t))add('mat',{bq:'mat',t:m.t,x:trecho(t)});});
+    (D.lexico||[]).forEach(function(x){var t=lexTxt(x);if(bate(t))add('lex',{bq:'lex',t:x.t,x:trecho(t)});});
+    (D.regimentoDia||[]).forEach(function(x){var t='Art. '+x.a+' '+x.t+' '+x.x;if(bate(t))add('reg',{go:'reg:',t:'Art. '+x.a+' · '+x.t,x:trecho(x.x)});});
+    (D.assentos||[]).forEach(function(x){var t='Assento '+x.n+' '+x.t+' '+x.ref;if(bate(t))add('reg',{go:'reg:',t:'Assento '+x.n,x:trecho(x.t)});});
+    var P=String(D.padroesHtml||'');if(P){var bx=document.createElement('div');bx.innerHTML=P;Array.prototype.forEach.call(bx.querySelectorAll('.mn-sec'),function(sec){var tx=semTag(sec.innerHTML);if(bate(tx)){var h=sec.querySelector('h2,h3,h4');add('padroes',{bq:'padroes',t:h?semTag(h.innerHTML).replace(/\s+/g,' ').trim():'Padrão decisório',x:trecho(tx)});}});}
+    return R;}
+  function asideBusca(){var R=gq()?achados():{};return '<div class="lab" style="margin-top:0">Onde aparece</div>'+GRUPOS.map(function(g){var L=g[3].filter(function(s){return R[s];});if(!L.length)return '';
+      return '<div class="lab">'+e(g[1])+'</div>'+L.map(function(s){return '<button class="enc-it" data-eanc="enc-b-'+s+'"><b>'+e(NOME[s])+'</b><span>'+R[s].length+' resultado'+(R[s].length>1?'s':'')+'</span></button>';}).join('');}).join('')||'<p class="meta">Digite na busca do alto para procurar em todas as seções.</p>';}
+  function mainBusca(){if(!gq())return cab('Busca geral','Procura em todas as seções da Enciclopédia de uma vez: recursos, checklists, rotina, mapa e caixas do PJe, metas, competência, matérias, léxico, Regimento e padrões decisórios.')+vazio('Digite um termo na busca do alto.');
+    var R=achados(),n=0,h='';GRUPOS.forEach(function(g){g[3].forEach(function(s){var L=R[s];if(!L)return;n+=L.length;
+      h+='<section class="enc-bres" id="enc-b-'+s+'"><h3 class="enc-h">'+e(g[1])+' › '+e(NOME[s])+' <small>'+L.length+'</small>'+(L.some(function(x){return x.bq;})||L.length>8?'<button class="e-mini" data-ebq="'+s+'">Abrir em '+e(NOME[s])+' com a busca</button>':'')+'</h3>'+
+        L.slice(0,8).map(function(x){var at=x.go?'data-ego="'+e(x.go)+'"':'data-ebq="'+x.bq+'"';return '<button class="enc-bit" '+at+'><b>'+e(x.t)+'</b>'+(x.x?'<span>'+x.x+'</span>':'')+'</button>';}).join('')+(L.length>8?'<p class="meta">e mais '+(L.length-8)+'.</p>':'')+'</section>';});});
+    return cab('Busca geral · “'+e(ES.gq.trim())+'”',n+' resultado'+(n===1?'':'s')+' em toda a Enciclopédia')+(h||vazio());}
+
+  /* ---------- navegação sempre à vista: os cinco blocos das antigas Referências e as seções do bloco aberto ---------- */
+  function navHtml(){var g=grupoDe(ES.s);
+    var h='<div class="enc-gr" role="tablist" aria-label="Blocos da Enciclopédia">'+GRUPOS.map(function(x){return '<button role="tab" data-egrp="'+x[0]+'" aria-selected="'+(g===x)+'"><b>'+e(x[1])+'</b><span>'+e(x[2])+'</span></button>';}).join('')+'</div>';
+    h+='<div class="enc-sr"><div class="enc-ss" role="tablist" aria-label="Seções do bloco">'+(g?g[3].map(function(s){if(s.charAt(0)==='@')return '<button class="enc-ext" data-eext="'+s+'" title="'+e(EXTS[s][1])+'">'+e(EXTS[s][0])+' ↗</button>';
+      return '<button role="tab" data-s="'+s+'" aria-selected="'+(ES.s===s)+'">'+e(NOME[s])+'</button>';}).join(''):'<span class="enc-ss-t">Busca geral</span>')+'</div>'+
+      '<input class="enc-gq" id="enc-gq" type="search" placeholder="Buscar em toda a Enciclopédia…" aria-label="Buscar em toda a Enciclopédia" value="'+e(ES.gq)+'"></div>';
+    return h;}
+  function nav(){var n=raiz.querySelector('#enc-nav');if(!n){n=document.createElement('div');n.id='enc-nav';var l=raiz.querySelector('.layout');raiz.insertBefore(n,l);}
+    var foco=document.activeElement&&document.activeElement.id==='enc-gq',p=foco?document.activeElement.selectionStart:0;n.innerHTML=navHtml();
+    if(foco){var gi=n.querySelector('#enc-gq');gi.focus();try{gi.setSelectionRange(p,p);}catch(x){}}}
+  function irExt(k){if(k==='@temas'){var t=document.querySelector('.tab[data-v="temas"]');if(t)t.click();if(window.VDM_cnSync)window.VDM_cnSync();window.scrollTo(0,0);}
+    else if(k==='@amicus')window.open('/amicus/','_blank','noopener');
+    else if(k==='@regtxt'){var r=document.createElement('button');r.setAttribute('data-ereg','');r.hidden=true;raiz.appendChild(r);r.click();r.remove();}}
+
   /* ---------- montagem ---------- */
   var R={vias:[asideVias,mainVias,'Buscar nos recursos: prazo, cabimento, palavra-chave…'],qual:[asideQual,mainQual,''],guias:[asideGuias,mainGuias,'Buscar nos guias…'],rotina:[asideRotina,mainRotina,'Buscar na rotina…'],mapa:[asideMapa,mainMapa,'Realçar tarefas no mapa…'],
     pje:[asidePje,mainPje,'Buscar caixa, tarefa ou ato do PJe…'],comp:[asideComp,mainComp,'Em qual Seção cai? Digite a matéria…'],
     mat:[function(){var D=dados();return asideGrp(D.materiasGrupos||[],ES.mg,'data-emg',D.materias||[],'g');},mainMat,'Buscar matéria, súmula ou tema…'],
-    lex:[function(){var D=dados();return asideGrp(D.lexicoGrupos||[],ES.lg,'data-elg',D.lexico||[],'g');},mainLex,'Buscar verbete…'],reg:[function(){return '';},mainReg,''],padroes:[function(){return '';},mainPadroes,'Buscar nos padrões decisórios…']};
+    lex:[function(){var D=dados();return asideGrp(D.lexicoGrupos||[],ES.lg,'data-elg',D.lexico||[],'g');},mainLex,'Buscar verbete…'],reg:[function(){return '';},mainReg,''],padroes:[function(){return '';},mainPadroes,'Buscar nos padrões decisórios…'],
+    checks:[asideChecks,mainChecks,'Buscar recurso ou item do checklist…'],metas:[function(){return '';},mainMetas,'Buscar meta…'],busca:[asideBusca,mainBusca,'']};
   function render(){var D=dados();
     if(!D.vias){$e('#enc-aside').innerHTML='';$e('#enc-bar').hidden=true;$e('#enc-out').innerHTML='<div class="empty"><p>'+(ERRO?'Não foi possível carregar a Enciclopédia: '+e(ERRO)+'.':'Carregando a Enciclopédia…')+'</p><p class="meta">A Enciclopédia faz parte do modo avançado e é carregada do site do gabinete depois do login.</p></div>';return;}
-    var r=R[ES.s]||R.vias;
-    $e('#enc-aside').innerHTML=r[0]();$e('#enc-out').innerHTML=r[1]();
+    var r=R[ES.s]||R.mapa;nav();
+    var g=grupoDe(ES.s);if(g){GULT[g[0]]=ES.s;try{localStorage.setItem('vdm-enc-gult',JSON.stringify(GULT));}catch(x){}}
+    $e('#enc-aside').innerHTML=r[0]();$e('#enc-out').innerHTML=r[1]();$e('#v-enc .layout').classList.toggle('enc-semaside',!$e('#enc-aside').innerHTML);
     $e('#v-enc .layout').classList.toggle('enc-full',ES.s==='padroes');
     if(ES.s==='mapa'){afZoom();afFocus();}
     var qi=$e('#enc-q');qi.placeholder=r[2]||'Buscar na enciclopédia…';qi.disabled=!r[2];if(qi.value!==(ES.q[ES.s]||''))qi.value=ES.q[ES.s]||'';
     $e('#enc-bar').hidden=!r[2];
     Array.prototype.forEach.call(raiz.querySelectorAll('#enc-sub button'),function(b){b.setAttribute('aria-selected',String(b.getAttribute('data-s')===ES.s));});
-    try{localStorage.setItem('vdm-enc-s',ES.s);}catch(x){}}
-  function vai(s,id){ES.s=s;if(id!=null){if(s==='vias'){ES.via=id;ES.modo='ficha';}else if(s==='guias')ES.guia=id;else if(s==='rotina')ES.fase=id;else if(s==='pje'){var c=(dados().cxId||{})[id];ES.est=c?c.st:'';}else if(s==='mapa'){afReset();AF.sel=id||null;}}
+    if(ES.s!=='busca')try{localStorage.setItem('vdm-enc-s',ES.s);}catch(x){}}
+  function vai(s,id){ES.s=s;if(id!=null){if(s==='vias'){ES.via=id;ES.modo='ficha';}else if(s==='guias')ES.guia=id;else if(s==='rotina')ES.fase=id;else if(s==='pje'){var c=(dados().cxId||{})[id];ES.est=c?c.st:'';}else if(s==='mapa'){afReset();AF.sel=id||null;}else if(s==='checks'&&id)ES.chk=id;else if(s==='qual'&&id)ES.ato=id;}
     render();if(window.VDM_marcaNav)window.VDM_marcaNav();window.scrollTo(0,0);
     if(s==='pje'&&id){var el=document.getElementById('enc-cx-'+id);if(el){el.scrollIntoView({block:'center'});el.classList.add('flash');setTimeout(function(){el.classList.remove('flash');},1400);}}}
   try{var s0=localStorage.getItem('vdm-enc-s');if(s0&&R[s0])ES.s=s0;}catch(x){}
@@ -283,7 +365,11 @@
     Array.prototype.forEach.call(r.children,function(b){b.setAttribute('aria-selected',String(b.getAttribute('data-s')===ES.s));});})();
   raiz.addEventListener('click',function(ev){var b=ev.target.closest('button,input[data-eck],input[data-ecmpk],[data-anode],[data-alane]');if(!b||!raiz.contains(b))return;var a;
     if((a=b.getAttribute('data-alane'))!=null&&b.tagName!=='BUTTON'){var la=+a,lw=AF.lane===la;afReset();AF.lane=lw?null:la;render();return;}
-    if((a=b.getAttribute('data-s'))!=null&&b.closest('#enc-sub')){vai(a);return;}
+    if((a=b.getAttribute('data-s'))!=null&&(b.closest('#enc-sub')||b.closest('#enc-nav'))){vai(a);return;}
+    if((a=b.getAttribute('data-egrp'))){var gg=GRUPOS.filter(function(x){return x[0]===a;})[0];if(gg){var sv=GULT[a];vai(sv&&gg[3].indexOf(sv)>=0?sv:gg[3].filter(function(x){return x.charAt(0)!=='@';})[0]);}return;}
+    if((a=b.getAttribute('data-eext'))){irExt(a);return;}
+    if((a=b.getAttribute('data-echk'))){ES.chk=a;render();window.scrollTo(0,0);return;}
+    if((a=b.getAttribute('data-ebq'))){ES.q[a]=ES.gq;vai(a);return;}
     if((a=b.getAttribute('data-ego'))){var p=a.split(':');vai(p[0],p.slice(1).join(':'));return;}
     if((a=b.getAttribute('data-evia'))){ES.via=a;ES.modo='ficha';render();window.scrollTo(0,0);return;}
     if((a=b.getAttribute('data-emodo'))){ES.modo=a;render();return;}
@@ -321,6 +407,7 @@
   /* filtros do cadastro de impedimentos: só o corpo se redesenha, para o campo manter o foco */
   raiz.addEventListener('input',function(ev){var c=ev.target;if(c.hasAttribute&&c.hasAttribute('data-eimpq')){IMPS.q=c.value;if(IMPS.tab==='regra'&&c.value.trim())IMPS.tab='advogados';impPinta(true);}});
   raiz.addEventListener('change',function(ev){var c=ev.target;if(c.hasAttribute&&c.hasAttribute('data-eimpj')){IMPS.j=c.value;impPinta(true);}else if(c.hasAttribute&&c.hasAttribute('data-eimpt')){IMPS.t=c.value;impPinta(true);}});
+  var tg;raiz.addEventListener('input',function(ev){if(ev.target.id!=='enc-gq')return;clearTimeout(tg);var v=ev.target.value;tg=setTimeout(function(){ES.gq=v;if(v.trim()){if(ES.s!=='busca')ES.sAnt=ES.s;ES.s='busca';}else if(ES.s==='busca')ES.s=ES.sAnt||'mapa';render();},220);});
   var tq;$e('#enc-q').addEventListener('input',function(ev){clearTimeout(tq);var v=ev.target.value;tq=setTimeout(function(){ES.q[ES.s]=v;var p=ev.target.selectionStart;render();var qi=$e('#enc-q');qi.focus();try{qi.setSelectionRange(p,p);}catch(x){}},180);});
   var aba=document.querySelector('.tab[data-v="enc"]');if(aba)aba.addEventListener('click',function(){setTimeout(render,0);});
   window.VDM_enc=vai;

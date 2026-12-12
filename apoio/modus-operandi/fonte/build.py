@@ -206,9 +206,11 @@ assert JS.count(_ANC) == 1
 JS = JS.replace(_ANC, _ED + '\n' + _ANC)
 def blob_sha(p):
     b = p.read_bytes(); return hashlib.sha1(b'blob %d\0' % len(b) + b).hexdigest()
-ENC_SUBS = [('vias', 'Recursos'), ('qual', 'Qual via?'), ('guias', 'Guias práticos'), ('rotina', 'Rotina do gabinete'), ('mapa', 'Mapa de tarefas'), ('pje', 'Caixas e fluxos do PJe'),
-            ('comp', 'Competência'), ('mat', 'Matérias'), ('lex', 'Léxico'), ('reg', 'Regimento'), ('padroes', 'Padrões decisórios')]
-ENC_SECAO = ('<section id="v-enc" hidden>\n  <div class="sub" role="tablist" id="enc-sub">' + ''.join(f'<button data-s="{k}" aria-selected="{str(k == "vias").lower()}">{n}</button>' for k, n in ENC_SUBS) +
+# seções da Enciclopédia na ordem dos cinco blocos (os blocos e a navegação à vista ficam em enciclopedia.js › GRUPOS, #enc-nav)
+ENC_SUBS = [('mapa', 'Mapa de tarefas'), ('rotina', 'Rotina do gabinete'), ('checks', 'Checklists'), ('pje', 'Caixas e fluxos do PJe'), ('metas', 'Metas do CNJ'),
+            ('padroes', 'Padrões decisórios'), ('reg', 'Regimento'), ('comp', 'Competência'),
+            ('vias', 'Recursos'), ('qual', 'Qual via?'), ('guias', 'Guias práticos'), ('mat', 'Matérias'), ('lex', 'Léxico'), ('busca', 'Busca geral')]
+ENC_SECAO = ('<section id="v-enc" hidden>\n  <div class="sub" role="tablist" id="enc-sub">' + ''.join(f'<button data-s="{k}" aria-selected="{str(k == "mapa").lower()}">{n}</button>' for k, n in ENC_SUBS) +
              '</div>\n  <div class="layout">\n    <aside id="enc-aside" aria-label="Navegação da enciclopédia"></aside>\n    <div class="content">\n      <div class="bar" id="enc-bar"><input class="q" id="enc-q" type="search" aria-label="Buscar na enciclopédia"></div>\n      <div id="enc-out"></div>\n    </div>\n  </div>\n</section>\n\n')
 def troca(t, a, b):
     assert t.count(a) == 1, a[:70]

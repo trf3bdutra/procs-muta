@@ -48,7 +48,7 @@ test('Referências do Amicus na Enciclopédia do Compendium (acesso avançado): 
  const enc=read('apoio/modus-operandi/fonte/enciclopedia.js'),D=JSON.parse(read('apoio/enciclopedia.json')),api=read('apoio/ex-officio/api/compendio.js');
  new vm.Script(enc);
  assert.ok(api.includes("if (!a.avancado) return res.status(403)"),'a Enciclopédia só chega a quem tem acesso avançado');
- assert.ok(enc.includes("['rotina','Rotina do gabinete'],['mapa','Mapa de tarefas'],['pje','Caixas e fluxos do PJe']"),'subseção Mapa de tarefas');assert.ok(read('apoio/modus-operandi/fonte/build.py').includes("('mapa', 'Mapa de tarefas')"),'aba no build');
+ assert.ok(enc.includes("['mapa','Mapa de tarefas'],['rotina','Rotina do gabinete'],['checks','Checklists'],['pje','Caixas e fluxos do PJe'],['metas','Metas do CNJ']"),'subseção Mapa de tarefas');assert.ok(read('apoio/modus-operandi/fonte/build.py').includes("('mapa', 'Mapa de tarefas')"),'aba no build');
  const M=D.mapaFluxos;assert.equal(Object.keys(M.nodes).length,28);assert.equal(M.flows.length,8);assert.equal(M.lanes.length,6);
  for(const f of M.flows)for(const id of f[2])assert.ok(M.nodes[id],'percurso '+f[0]+' com tarefa '+id);
  for(const [a,b] of M.edges.concat(M.ghosts))assert.ok(M.nodes[a]&&M.nodes[b],'aresta '+a+' → '+b);
@@ -56,6 +56,19 @@ test('Referências do Amicus na Enciclopédia do Compendium (acesso avançado): 
  assert.equal(D.metasCnj.length,7);assert.ok(D.regimentoDia.length>=19&&D.assentos.length>=4);
  for(const x of ['function caixasFase(f)','function metas()','function afNaRotina(nome)','function mainMapa()',"fetch('/api/impedimentos'","['impedimentos','Impedimentos e suspeições'],['turma'",'function regDia()','function assentos()','data-erart'])assert.ok(enc.includes(x),x);
  assert.ok(read('apoio/modus-operandi/fonte/ementario.js').includes('window.VDM_regArtigo=function(n)'),'artigo do Regimento abre no Repertório');
+});
+
+test('Enciclopédia unificada com as antigas Referências: cinco blocos à vista, Checklists, Metas e busca geral',()=>{
+ const enc=read('apoio/modus-operandi/fonte/enciclopedia.js'),css=read('apoio/modus-operandi/fonte/enciclopedia.css'),b=read('apoio/modus-operandi/fonte/build.py');
+ for(const g of ["['op','Operacional'","['jur','Repertório jurisprudencial'","['norm','Repertório legislativo e normativo'","['imp','Competência e imparcialidade'","['ref','Referências jurídicas'"])assert.ok(enc.includes(g),'bloco '+g);
+ for(const x of ['function navHtml()','#enc-nav','data-egrp','data-eext','function mainChecks()','function rotHtml(v)','function mainMetas()','function achados()','function mainBusca()','id="enc-gq"'])assert.ok(enc.includes(x),x);
+ /* todas as seções estão em algum bloco (fora a busca), e o build tem as mesmas, para os endereços #v=enc&s=… */
+ const subs=[...enc.match(/var SUBS=\[(.*?)\];/)[1].matchAll(/\['(\w+)'/g)].map(m=>m[1]);
+ const grupos=enc.slice(enc.indexOf('var GRUPOS='),enc.indexOf('var EXTS='));
+ for(const s of subs)if(s!=='busca'){assert.ok(grupos.includes("'"+s+"'"),'seção '+s+' num bloco');assert.ok(b.includes("('"+s+"', "),'seção '+s+' no build');}
+ assert.ok(css.includes('#enc-nav .enc-gr'),'estilo da navegação');
+ /* a rotina do recurso é a mesma na ficha e nos Checklists (mesmas chaves) */
+ assert.equal((enc.match(/'via:'\+v\.id\+':'\+gi\+':'\+ii/g)||[]).length>=2,true);
 });
 
 test('Âncoras antigas do /amicus/ levam à seção certa da Enciclopédia; o resto do endereço segue no Amicus',()=>{
