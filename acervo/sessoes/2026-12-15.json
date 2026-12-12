@@ -3,7 +3,7 @@
  "versao": 1,
  "nome": "15/12/2026",
  "date": "2026-12-15",
- "atualizadoEm": "2026-12-12T11:49:32.729Z",
+ "atualizadoEm": "2026-12-12T11:49:40.565Z",
  "itens": [
   {
    "cnj": "5007018-67.2024.4.03.6000",
@@ -4926,7 +4926,7 @@
    "resultado": "",
    "dataMinuta": "2026-12-10",
    "dataCorrecao": "2026-12-11",
-   "dataLiberacao": "",
+   "dataLiberacao": "2026-12-12",
    "obs": "",
    "ctl": {
     "resJulg": "Proposta: APTO — negar provimento à apelação do autor: recusa ao teste do etilômetro (artigo 165-A do CTB); paradigma do Relator ApCiv 5009465-04.2019.4.03.6000 (10/08/2026) ‖ Paradigma do Relator: ApCiv 5009465-04.2019.4.03.6000 (acórdão do Relator, TRF-3, Turma Regional de MS, 10/08/2026)",
@@ -4935,8 +4935,8 @@
      "pendencias": [],
      "obsGeral": "Sentença improcedente, honorários de 10% (ID 374320468); apelação (ID 374320470) pede nulidade do AI T665835067; contrarrazões (ID 374320477). Sem petição após a pauta."
     },
-    "editadoPor": "Bruno",
-    "editadoEm": "2026-12-11T23:51:37.570Z",
+    "editadoPor": "Bruno · painel CMT",
+    "editadoEm": "2026-12-12T11:49:40.565Z",
     "lote": {
      "id": "1512-2s",
      "item": 96,
