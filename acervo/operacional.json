@@ -6,7 +6,7 @@
   "arquivo": "acervo/fonte.json",
   "chave": "processo"
  },
- "atualizado_em": "2026-12-12T02:16:18.536Z",
+ "atualizado_em": "2026-12-12T02:20:19.382Z",
  "registros": [
   {
    "processo": "0000011-75.2025.4.03.6000",
@@ -310898,7 +310898,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-12T02:16:18.536Z",
+    "atualizado_em": "2026-12-12T02:20:19.381Z",
     "Origem - Juízo": "Procedimento comum 5008008-29.2022.4.03.6000 (2ª Vara Federal de Campo Grande)",
     "Sentença - Data": "30/06/2026",
     "Recursos": [
@@ -310978,7 +310978,7 @@
     "Etiquetas": "2ª Seção, Fornecimento de medicamentos, Menor",
     "Alegações": "União (segundo o parecer do MPF; apelação sem texto extraível): (1) ausência dos requisitos para fornecimento judicial de medicamento não incorporado ao SUS (Súmulas Vinculantes 60 e 61; Temas 6 e 1.234/STF); (2) imprescindibilidade não demonstrada; e (3) subsidiariamente, adequação da condenação.",
     "O que falta sanar": "",
-    "Intercorrências": "",
+    "Intercorrências": "teste · Bruno · 11/12",
     "Síntese Processual": "Ação de 2022 (2ª Vara Federal de Campo Grande), com tutela deferida. Sentença (ID 389815530, 30/06/2026) julgou procedente o pedido. Apelação da União (ID 389815539, 13/07/2026); contrarrazões da autora (ID 389815549, 30/07/2026). Distribuído em 31/07/2026; vista ao MPF (ID 390828641); parecer pelo desprovimento (ID 393056398, 21/08/2026). Petição da União (ID 404900301, 16/10/2026) informa falta temporária de estoque e junta relatório da CONITEC de junho de 2026 e nota técnica (ID 404900302 e 404900303).",
     "Especificidades": "Saúde · fornecimento de vosoritida (acondroplasia) a menor · procedente · apelação da União e remessa.",
     "Síntese Fática": "M. F. B., menor representada pelos genitores, portadora de acondroplasia, pediu a vosoritida. A tutela foi deferida em 03/11/2022, com sequestro de verbas e multa diária pelo descumprimento (ID 389815415). A sentença foi proferida após a deliberação da Conitec pela não incorporação.",
@@ -311117,7 +311117,7 @@
     "Lote - Ajustes da correção": [],
     "Lote - Pendências": "",
     "Lote - Minuta": "sem minuta no lote",
-    "Destino - Situação": "Pronto para julgar"
+    "Destino - Situação": "Pendente"
    },
    "pauta": {
     "Status de Julgamento": "",
