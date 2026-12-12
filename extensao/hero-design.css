@@ -3314,3 +3314,235 @@ html[data-tema=escuro] #gab{--pd-g1:#f0db7c;--pd-g1t:#f0db7c;--pd-g2:#f2c25a;--p
 #gab .hp-pdc.pd-g1{border-left-color:var(--pd-g1)!important}#gab .hp-pdc.pd-g2{border-left-color:var(--pd-g2)!important}#gab .hp-pdc.pd-g3{border-left-color:var(--pd-g3)!important}
 #gab#gab .hp-sg-tp.pd-g1{color:var(--pd-g1t)!important}#gab#gab .hp-sg-tp.pd-g2{color:var(--pd-g2t)!important}#gab#gab .hp-sg-tp.pd-g3{color:var(--pd-g3t)!important}
 #gab .hp-pd-n select[data-pre-g]{max-width:84px}
+/* 0.88.12 (pedido do gestor) · Triagem › Competência e julgadores: sinais de conferência (✓ competente, ? a confirmar, ! conferir) */
+#gab .hp-cj{display:grid;gap:4px;margin:0 0 8px}
+#gab .hp-cj .hp-cj-h{display:flex;align-items:center;gap:8px;margin:6px 0 2px;font:600 9.5px/1.2 Inter,system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--p53-gold,#a57829)}
+#gab .hp-cj .hp-cj-h .hp-st{letter-spacing:0;text-transform:none}
+#gab .hp-cj .hp-cj-h .hp-st.al{color:#a8322a;border-color:#a8322a}
+#gab .hp-cj-l{list-style:none;margin:0;padding:0;display:grid;gap:4px}
+#gab .hp-cj-l>li{display:grid;grid-template-columns:16px minmax(0,1fr);gap:6px;align-items:start;font:12px/1.4 Inter,system-ui,sans-serif;color:var(--hp-tinta,#203b39)}
+#gab .hp-cj-l>li>i{display:grid;place-items:center;width:16px;height:16px;margin-top:1px;border-radius:50%;font:700 10px/1 Inter,system-ui,sans-serif;font-style:normal;color:#fff;background:#2f7a5f}
+#gab .hp-cj-l>li.hp-cj-pd>i{background:#b07d20}
+#gab .hp-cj-l>li.hp-cj-al>i{background:#a8322a}
+#gab .hp-cj-l>li ul{margin:3px 0 0;padding-left:16px;font-size:11.5px;color:var(--hp-rot,#5b666a)}
+#gab .hp-cj-l>li .lnk{margin-top:3px;font:600 11px Inter,system-ui,sans-serif}
+#gab .hp-cj>.hp-h{margin:4px 0 0}
+/* 0.88.13 (pedido do gestor) · o estado no padrão das abas Triagem: e Julgamento: (rótulo mono e o estado numa etiqueta), sem símbolo:
+   Etapa: no alto do cartão; Acompanhamento: e Anotações: na faixa do pé, alinhados, de mesma largura */
+#gab#gab .hp-st2-h{display:inline-flex;align-items:center;gap:5px;min-width:0}
+#gab#gab .hp-st2-n{font:600 9px/1.2 var(--c2-mono,ui-monospace,SFMono-Regular,Consolas,monospace)!important;letter-spacing:.14em!important;text-transform:uppercase;color:var(--hp-ouro2,#8a6a2a)}
+#gab#gab .hp-st2{display:inline-block;max-width:16em;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;vertical-align:middle;font:600 9px/1.2 var(--c2-mono,ui-monospace,monospace)!important;letter-spacing:.12em!important;text-transform:uppercase;padding:1px 4px;border-radius:2px}
+#gab .hp-st2.e-tr,#gab .hp-st2.e-nc{color:#4f5d61;background:#eef0ef}#gab .hp-st2.e-pd{color:#7a5a16;background:#fbf3e0}#gab .hp-st2.e-ok{color:#2f7340;background:#eaf4ec}#gab .hp-st2.e-no{color:#a8322a;background:#fbecea}
+html[data-tema=escuro] #gab .hp-st2.e-tr,html[data-tema=escuro] #gab .hp-st2.e-nc{color:#c9d2d6;background:#233844}html[data-tema=escuro] #gab .hp-st2.e-pd{color:#e6c27a;background:#3a3220}html[data-tema=escuro] #gab .hp-st2.e-ok{color:#8fd1a4;background:#1e3a2c}html[data-tema=escuro] #gab .hp-st2.e-no{color:#f0a49c;background:#3e2321}
+html[data-tema=escuro] #gab#gab .hp-st2-n{color:#e6c27a}
+html body #gab#gab .hp-dock-bar>.hp-dock-t2{flex:1 1 0;justify-content:flex-start;gap:6px;min-width:0;text-transform:none!important;letter-spacing:0!important}
+html body #gab#gab .hp-dock-bar>.hp-dock-t2 .hp-st2{max-width:none;flex:0 1 auto}
+/* 0.88.14 (pedido do gestor) · Leitura dos autos em colunas: Origem › Tribunal › Agora; cada peça com data e os seus expedientes */
+#gab .hp-au-in{container-type:inline-size}
+#gab .hp-au-in .hp-lp{display:grid;grid-template-columns:minmax(0,1fr);gap:10px;margin:10px 0 0}
+@container (min-width:520px){#gab .hp-au-in .hp-lp{grid-template-columns:repeat(3,minmax(0,1fr));gap:0}#gab .hp-au-in .hp-lp-c+.hp-lp-c{padding-left:10px;margin-left:10px;border-left:1px solid var(--hp-linha,#d8d3c6)}}
+@container (max-width:519px){#gab .hp-au-in .hp-lp-c+.hp-lp-c{padding-top:8px;border-top:1px dashed var(--hp-linha,#d8d3c6)}}
+#gab .hp-au-in .hp-lp-c{min-width:0}
+#gab .hp-au-in .hp-lp .hp-au-st span{letter-spacing:.06em;text-transform:none;font-weight:500;color:var(--hp-rot,#5b666a)}
+#gab .hp-au-in .hp-lp .hp-au-pl{gap:5px}
+#gab .hp-au-in .hp-lp .hp-au-pl li{align-items:flex-start}
+#gab .hp-au-in .hp-lp .hp-au-pl li .hp-au-d{margin-top:5px;transform:none}
+#gab .hp-au-in .hp-lp .hp-au-pl li>div{min-width:0;display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 5px}
+#gab .hp-au-in .hp-lp .hp-au-pl li small{flex:0 1 auto;white-space:normal}
+#gab .hp-au-in .hp-lp .hp-st2{font-style:normal;max-width:100%;white-space:normal;text-align:left}
+#gab .hp-au-in .hp-lp-x{flex-basis:100%;display:flex;flex-wrap:wrap;gap:3px}
+#gab .hp-au-in .hp-lp-x i{font:500 10px/1.3 Inter,system-ui,sans-serif;font-style:normal;padding:0 4px;border-left:2px solid #b07d20;color:var(--hp-rot,#5b666a);background:color-mix(in srgb,#b07d20 7%,transparent)}
+#gab .hp-au-in .hp-lp-x i.x-dec{border-left-color:#2f7a5f;background:color-mix(in srgb,#2f7a5f 8%,transparent)}
+#gab .hp-au-in .hp-lp-x i.x-pub{border-left-color:#6687d8}
+#gab .hp-au-in .hp-lp-k{margin:6px 0 2px;font:600 11px Inter,system-ui,sans-serif;color:var(--hp-tinta,#203b39)}
+#gab .hp-au-in .hp-lp-ag>.hp-au-st+.hp-lp-k{margin-top:0}
+#gab .hp-au-in .hp-lp-m{margin:0;font:11.5px/1.4 Inter,system-ui,sans-serif;color:var(--hp-tinta,#203b39)}
+#gab .hp-au-in .hp-lp-m small{font:600 10.5px ui-monospace,Menlo,monospace;color:var(--hp-rot,#5b666a)}
+#gab#gab .hp-au-in .hp-lp .hp-st2{max-width:100%;overflow:visible;white-space:normal;text-transform:none!important;letter-spacing:.02em!important;font-size:10px!important}
+/* 0.88.15 (pedido do gestor) · Origem e Tribunal enxutos, à esquerda; o Agora ao lado, em qualquer largura */
+#gab#gab .hp-au-in .hp-lp.hp-lp2{grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:0}
+#gab#gab .hp-au-in .hp-lp2>.hp-lp-ag{padding:0 0 0 10px;margin:0 0 0 10px;border:0;border-left:1px solid var(--hp-linha,#d8d3c6)}
+#gab#gab .hp-au-in .hp-lp-hs>.hp-lp-c{padding:0;margin:0;border:0}
+#gab#gab .hp-au-in .hp-lp-hs>.hp-lp-c+.hp-lp-c{margin-top:8px}
+#gab .hp-au-in .hp-lp-mn{list-style:none;margin:0;padding:0 0 0 2px;display:grid;gap:1px;border-left:1px solid var(--hp-linha,#d8d3c6)}
+#gab .hp-au-in .hp-lp-mn li{position:relative;display:flex;flex-wrap:wrap;align-items:baseline;gap:0 5px;padding:1px 0 1px 9px;font:11.5px/1.35 Inter,system-ui,sans-serif;color:var(--hp-tinta,#203b39)}
+#gab .hp-au-in .hp-lp-mn li .hp-au-d{position:absolute;left:-4px;top:6px;width:6px;height:6px}
+#gab .hp-au-in .hp-lp-mn li b{font-weight:600}
+#gab .hp-au-in .hp-lp-mn li small{font:500 10px ui-monospace,Menlo,monospace;color:var(--hp-rot,#5b666a)}
+#gab .hp-au-in .hp-lp-mn li em{flex-basis:100%;font:400 10px/1.3 Inter,system-ui,sans-serif;font-style:normal;color:var(--hp-rot,#5b666a)}
+#gab .hp-au-in .hp-lp2 .hp-lp-ag .hp-au-pl li small{font-size:10px}
+/* 0.88.16 (pedido do gestor) · Diligências no desenho das Notificações: as mesmas regras de #del-app valem em #dil-app */
+#dil-app .hn-todas{margin:-2px 0 4px;text-align:right;font-size:11px}
+#dil-app .hero-gestao-inline .hd-s{flex:1 1 auto;min-width:0;gap:2px 8px}
+#dil-app .hn2-rec{display:flex;flex-wrap:wrap;border-bottom:1px solid var(--gb-l);background:var(--gb-w);margin:0 0 6px}
+#dil-app .hn2-rec>button{flex:1 1 22%;display:flex;align-items:center;justify-content:center;gap:5px;padding:9px 3px 7px;border:0;border-bottom:2px solid transparent;background:none;cursor:pointer;white-space:nowrap;font:400 9px var(--gb-mono);letter-spacing:.1em;text-transform:uppercase;color:var(--gb-m)}
+#dil-app .hn2-rec>button i{font-style:normal;font:750 11px Figtree,system-ui,sans-serif;letter-spacing:0;color:var(--gb-i)}
+#dil-app .hn2-rec>button:hover{background:var(--gb-p2);color:var(--gb-i)}
+#dil-app .hn2-rec>button[aria-selected=true]{color:var(--gb-i);border-bottom-color:var(--gb-g)}
+#dil-app .hn2-lst{display:flex;flex-direction:column}
+#dil-app .hn2-dia{margin:14px 0 4px;font:400 9px var(--gb-mono);letter-spacing:.14em;text-transform:uppercase;color:var(--gb-m)}
+#dil-app .hn2-dia:first-child{margin-top:4px}
+#dil-app .hn2-vz{margin:10px 0;font-size:12px;color:var(--gb-m)}
+#dil-app .hn2{display:flex;align-items:flex-start;gap:10px;padding:10px 0;border-top:1px solid var(--gb-l);color:var(--gb-i)}
+#dil-app .hn2-dia+.hn2{border-top:0}
+#dil-app .hn2.novo{box-shadow:inset 2px 0 0 var(--gb-o);padding-left:8px}
+#dil-app .hn2.lida{opacity:.82}
+#dil-app .hn2-i{flex:0 0 28px;width:28px;height:28px;display:grid;place-items:center;border:1px solid var(--gb-l);background:var(--gb-w);color:var(--gb-m)}
+#dil-app .hn2.g-so .hn2-i{border-color:#9fd0b6;color:#1f6a43}
+#dil-app .hn2.g-se .hn2-i{border-color:#9cc0e0;color:#245b8c}
+#dil-app .hn2.g-du .hn2-i{border-color:#e3cf9f;color:var(--gb-o2)}
+#dil-app .hn2.g-as .hn2-i{border-color:#b7cfdc;color:var(--gb-g)}
+#dil-app .hn2.g-ur .hn2-i{border-color:#d9a7a0;color:#9b3a2e}
+#dil-app .hn2.co .hn2-i{border-color:#ecc9b8;color:var(--gb-o2)}
+#dil-app .hn2-b{flex:1;min-width:0}
+#dil-app .hn2-b>b{display:block;font:650 12.5px/1.35 Figtree,system-ui,sans-serif;color:var(--gb-i)}
+#dil-app .hn2.co .hn2-b>b::before{content:"comunicado · ";font:400 9px var(--gb-mono);letter-spacing:.1em;text-transform:uppercase;color:var(--gb-o2)}
+#dil-app .hn2-b>small{display:flex;flex-wrap:wrap;align-items:center;gap:0 4px;margin-top:2px;font:400 9px var(--gb-mono);letter-spacing:.06em;text-transform:uppercase;color:var(--gb-m)}
+#dil-app .hn2-b>small .gx-k{font:400 9.5px var(--gb-mono);letter-spacing:0;text-transform:none;color:var(--gb-i);padding:0;border:0;background:none;cursor:copy}
+#dil-app .hn2-b>p{margin:5px 0 0;font-size:12px;line-height:1.45;color:var(--gb-i2);white-space:pre-line;overflow-wrap:anywhere}
+#dil-app .hn2-rt{display:inline-block;margin:0 0 3px;padding:0 6px;font:600 8.5px/1.7 var(--gb-mono);letter-spacing:.1em;text-transform:uppercase;border:1px solid var(--gb-l);color:var(--gb-m)}
+#dil-app .hn2.g-du .hn2-rt{border-color:#e3cf9f;background:#fbf4e3;color:var(--gb-o2)}
+#dil-app .hn2.g-as .hn2-rt{border-color:#b7cfdc;background:#eaf2f6;color:var(--gb-g)}
+#dil-app .hn2.g-ur .hn2-rt{border-color:#d9a7a0;background:#fbeeec;color:#9b3a2e}
+#dil-app .hn2-a{flex:0 0 auto;display:flex;flex-direction:column;align-items:flex-end;gap:4px}
+#dil-app .hn2-ac{height:28px;display:inline-flex;align-items:center;padding:0 10px;border:1px solid var(--gb-l);background:var(--gb-w);color:var(--gb-i);font:700 11px Figtree,system-ui,sans-serif;cursor:pointer;white-space:nowrap;text-decoration:none}
+#dil-app .hn2-ac:hover{border-color:var(--gb-i)}
+#dil-app .hn2 .hn-ok{font-size:10.5px;padding:0}
+#dil-app .hn2-urgente:not(.lida) .hn2-b>b,#dil-app .hn2.g-ur .hn2-b>b{color:#8a2a1f}
+#dil-app .hn2-sok{display:flex;flex-wrap:wrap;gap:4px;margin:6px 0 4px}
+#dil-app .hn2-sok span{display:inline-flex;align-items:center;height:19px;padding:0 7px;border:1px solid var(--gb-l);background:var(--gb-w);font:400 9.5px var(--gb-mono);color:var(--gb-m)}
+#dil-app .hn2-sok span.pr,#dil-app .hn2-som.pr{border-color:#9fd0b6;background:#e3f0ea;color:#1f6a43}
+#dil-app .hn2-sok span.vc,#dil-app .hn2-som.vc{border-color:#9cc0e0;background:#e3eef8;color:#245b8c}
+#dil-app .hn2-sok span.pf,#dil-app .hn2-som.pf{border-color:#e3cf9f;background:#fbf4e3;color:var(--gb-o2)}
+#dil-app .hn2-sok span.nv{border-color:#ecc9b8;background:#fdf6f3;color:#9b3a2e}
+#dil-app .hn2-so{list-style:none;margin:4px 0 0;padding:0;display:grid;gap:0}
+#dil-app .hn2-so li{display:grid;grid-template-columns:24px minmax(0,1fr) auto;gap:8px;align-items:center;padding:5px 0;border-top:1px dotted var(--gb-l)}
+#dil-app .hn2-so li:first-child{border-top:0}
+#dil-app .hn2-soi{display:grid;place-items:center;height:20px;border:1px solid var(--gb-l);font:600 10px var(--gb-mono);color:var(--gb-i)}
+#dil-app .hn2-soi.nv{border-style:dashed;color:#9b3a2e}
+#dil-app .hn2-soc{min-width:0;display:flex;flex-direction:column}
+#dil-app .hn2-soc .gx-k{font:400 10.5px var(--gb-mono);padding:0;border:0;background:none;text-align:left;color:var(--gb-i);cursor:copy}
+#dil-app .hn2-soc em{font-style:normal;font-size:11px;color:var(--gb-m);overflow-wrap:anywhere}
+#dil-app .hn2-som{display:inline-flex;align-items:center;height:19px;padding:0 6px;border:1px solid var(--gb-l);font:400 9px var(--gb-mono);letter-spacing:.06em;text-transform:uppercase}
+html[data-tema=escuro] #dil-app :is(.hn2.g-du .hn2-rt,.hn2-sok span.pf,.hn2-som.pf){background:#33261d}
+html[data-tema=escuro] #dil-app :is(.hn2.g-as .hn2-rt){background:#14301f}
+html[data-tema=escuro] #dil-app :is(.hn2.g-ur .hn2-rt,.hn2-sok span.nv){background:#3a1f1c;color:#f0b3a8}
+html[data-tema=escuro] #dil-app :is(.hn2-sok span.pr,.hn2-som.pr){background:#14301f;color:#9fd0b6}
+html[data-tema=escuro] #dil-app :is(.hn2-sok span.vc,.hn2-som.vc){background:#13283a;color:#9cc0e0}
+html[data-tema=escuro] #dil-app :is(.hn2.g-ur .hn2-b>b,.hn2-urgente:not(.lida) .hn2-b>b){color:#f0b3a8}
+#dil-app .hn2-a .dq-mv select{height:24px;max-width:118px;font:500 10.5px Inter,system-ui,sans-serif}
+#dil-app .hn2.dq-av{cursor:pointer}#dil-app .hn2 .dq-dl{color:#a8322a;font-weight:600}#dil-app .hn2 .dq-resp{margin-top:6px}
+/* 0.88.16 (pedido do gestor) · etiquetas dos títulos (Etapa:, Triagem:, Julgamento:, Acompanhamento:, Detalhamento:) num fundo de leve variação
+   do branco da faixa, sem cor de preenchimento; a cor do estado fica só no texto */
+#gab#gab :is(.hp-st2,.hp-tab2 .hp-tab2-e){background:color-mix(in srgb,var(--hp-tinta,#203b39) 5%,var(--hp-card,#fff))!important;box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--hp-tinta,#203b39) 7%,transparent)}
+html[data-tema=escuro] #gab#gab :is(.hp-st2,.hp-tab2 .hp-tab2-e){background:color-mix(in srgb,#fff 6%,transparent)!important;box-shadow:inset 0 0 0 1px color-mix(in srgb,#fff 8%,transparent)}
+#gab .hp-au-in .hp-au-ft .hp-au-tg{min-width:0}
+#gab .hp-au-in .hp-au-pcs li.ax{margin-left:12px;list-style:circle}
+#gab .hp-au-in .hp-au-pcs small{font-size:10.5px;color:var(--hp-rot,#5b666a)}
+/* 0.88.17 (pedido do gestor) · virar o painel: só um ícone discreto, no fim da linha do número */
+#gab#gab .hp-cab2 .hp-l1 .hp-vira2{display:inline-grid!important;place-items:center;width:22px;height:22px;min-width:22px;margin-left:auto!important;padding:0!important;border:0!important;border-radius:50%!important;background:transparent!important;color:var(--hp-rot,#5b666a)!important;opacity:.6;box-shadow:none!important}
+#gab#gab .hp-cab2 .hp-l1 .hp-vira2:hover,#gab#gab .hp-cab2 .hp-l1 .hp-vira2:focus-visible{opacity:1;background:color-mix(in srgb,var(--hp-tinta,#203b39) 7%,transparent)!important}
+#gab#gab .hp-cab2 .hp-l1 .hp-vira2.on{opacity:1;color:var(--p53-gold,#a57829)!important}
+#gab#gab .hp-cab2 .hp-l1 .hp-vira2>span{display:none}
+/* frente: o detalhamento principal (detalhamento do caso, questões, sínteses); verso: o complementar */
+#gab .hp-cab2 .hp-ob-det{margin:10px 0 0;padding:10px 0 0;border-top:1px dashed var(--hp-linha,#d8d3c6)}
+#gab .hp-cab2 .hp-ob-comp{border-top:0;padding-top:4px}
+#gab .hp-cab2 .hp-ob-st{margin:0 0 6px;font:600 9.5px/1.2 Inter,system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--p53-gold,#a57829)}
+#gab .hp-cab2 .hp-ob-st i{font-style:normal;letter-spacing:0;text-transform:none;font-weight:500;color:var(--hp-rot,#5b666a)}
+/* faixa do pé: Acompanhamento e Caso com o mesmo espaço */
+html body #gab#gab .hp-dock-bar{display:grid!important;grid-template-columns:minmax(0,1fr) minmax(0,1fr) auto;align-items:stretch}
+html body #gab#gab .hp-dock-bar>.hp-dock-t2{justify-content:flex-start;padding-left:10px;padding-right:8px}
+#gab .hp-dock-b .hp-dock-caso{display:grid;gap:10px}
+#gab .hp-dock-b .hp-dock-caso>.hp-au-bx{margin:0;padding:8px 10px;border:1px solid var(--hp-linha,#d8d3c6);border-radius:6px}
+/* 0.88.17 (pedido do gestor) · títulos da Etapa, da Triagem e do Julgamento com o símbolo num quadro da altura da faixa, da borda de cima à de baixo,
+   para distinguir dos itens de dentro */
+#gab#gab .hp-cab2 .hp-card>.hp-et>.hp-eth.hp-eth-b{position:relative;padding-left:46px!important}
+#gab#gab .hp-tabs>.hp-tab2.hp-tab2-b{position:relative;padding-left:46px!important}
+#gab#gab :is(.hp-eth-b,.hp-tab2-b)>.hp-eti-b{position:absolute;left:0;top:0;bottom:0;width:34px;height:auto!important;margin:0!important;display:grid!important;place-items:center;border:0!important;border-right:1px solid var(--hp-faixa-l,#e3dccb)!important;border-radius:0!important;background:color-mix(in srgb,var(--p53-gold,#a57829) 9%,var(--hp-faixa,#faf8f2))!important;color:var(--p53-gold,#a57829)!important}
+#gab#gab :is(.hp-eth-b,.hp-tab2-b)>.hp-eti-b svg{width:14px!important;height:14px!important}
+#gab#gab .hp-tabs>.hp-tab2.hp-tab2-b[aria-selected=false]>.hp-eti-b{opacity:.7}
+html[data-tema=escuro] #gab#gab :is(.hp-eth-b,.hp-tab2-b)>.hp-eti-b{background:color-mix(in srgb,#e6c27a 10%,transparent)!important;color:#e6c27a!important;border-right-color:rgba(255,255,255,.08)!important}
+/* etiqueta classe | tipo de julgamento: a parte do tipo num estilo levemente diferente (fundo claro da cor da fase, texto na cor, borda fina);
+   sem tipo registrado, "1º julg." do mesmo jeito (presumido) */
+#gab#gab .hp-cab2 .hp-tg2 i.hp-tg-f{background:color-mix(in srgb,var(--fl-ses) 12%,#fff)!important;color:var(--fl-ses)!important;outline:0!important;box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--fl-ses) 35%,transparent);font-weight:600}
+#gab#gab .hp-cab2 .hp-tg2 i.hp-tg-f.fl-ed{background:color-mix(in srgb,var(--fl-ed) 12%,#fff)!important;color:var(--fl-ed)!important;box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--fl-ed) 35%,transparent)}
+#gab#gab .hp-cab2 .hp-tg2 i.hp-tg-f.fl-ai{background:color-mix(in srgb,var(--fl-ai) 12%,#fff)!important;color:var(--fl-ai)!important;box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--fl-ai) 35%,transparent)}
+#gab#gab .hp-cab2 .hp-tg2 i.hp-tg-f.fl-1j,#gab#gab .hp-cab2 .hp-tg2 i.hp-tg-f.fl-1j.pres{background:color-mix(in srgb,#4f6470 10%,#fff)!important;color:#3e525d!important;box-shadow:inset 0 0 0 1px color-mix(in srgb,#4f6470 30%,transparent)}
+html[data-tema=escuro] #gab#gab .hp-cab2 .hp-tg2 i.hp-tg-f{background:color-mix(in srgb,currentColor 14%,transparent)!important;color:#c9d6e8!important}
+/* 0.88.18 (pedidos do gestor) · cartões do cabeçalho num só padrão, com a cor por tipo numa variável (--atc): seção, sigilo, apreciação,
+   pauta, art. 932, meta, sustentação, sobrestado, sensível; "a indicar" com borda tracejada */
+html body #gab#gab .hp-cab2 .hp-atr{display:flex;flex-wrap:wrap;gap:5px;align-items:stretch}
+html body #gab#gab .hp-cab2 .hp-atr .hp-at{--atc:#5b6670;display:inline-flex!important;align-items:center;gap:6px;min-height:34px;padding:3px 8px 3px 4px!important;border:1px solid color-mix(in srgb,var(--atc) 32%,transparent)!important;border-radius:4px!important;background:color-mix(in srgb,var(--atc) 6%,var(--hp-card,#fff))!important;box-shadow:none!important}
+html body #gab#gab .hp-cab2 .hp-atr .hp-at .hp-at-i{display:inline-grid!important;place-items:center;width:24px;height:24px;margin:0;border:0!important;border-radius:3px!important;color:var(--atc)!important;background:color-mix(in srgb,var(--atc) 13%,transparent)!important}
+html body #gab#gab .hp-cab2 .hp-atr .hp-at small{display:block;font:600 8.5px/1.1 var(--c2-mono,ui-monospace,monospace)!important;letter-spacing:.12em;text-transform:uppercase;color:var(--atc)!important}
+html body #gab#gab .hp-cab2 .hp-atr .hp-at b{display:block;font:600 11.5px/1.25 Inter,system-ui,sans-serif!important;color:var(--hp-tinta,#203b39)!important}
+html body #gab#gab .hp-cab2 .hp-atr .hp-at.vz{border-style:dashed!important;background:transparent!important}
+html body #gab#gab .hp-cab2 .hp-atr .hp-at.vz b{color:var(--atc)!important}
+html body #gab#gab .hp-cab2 .hp-atr .hp-at.fl-mon{--atc:var(--fl-mon)}
+html body #gab#gab .hp-cab2 .hp-atr .hp-at.fl-ses,html body #gab#gab .hp-cab2 .hp-atr .hp-at.hp-mn-so{--atc:var(--fl-ses)}
+html body #gab#gab .hp-cab2 .hp-atr .hp-at.fl-pen{--atc:var(--fl-pen)}html body #gab#gab .hp-cab2 .hp-atr .hp-at.fl-pen.urg{--atc:#b23a2e}
+html body #gab#gab .hp-cab2 .hp-atr .hp-at.fl-sob{--atc:var(--fl-sob)}
+html body #gab#gab .hp-cab2 .hp-atr .hp-at.hp-mn{--atc:#4f6470}html body #gab#gab .hp-cab2 .hp-atr .hp-at.hp-mn-sv{--atc:#a8322a}
+html body #gab#gab .hp-cab2 .hp-atr .hp-at.hp-sg-at{--atc:#7451b0}
+html body #gab#gab .hp-cab2 .hp-atr .hp-at.hp-sx.s1{--atc:var(--sec-1)}html body #gab#gab .hp-cab2 .hp-atr .hp-at.hp-sx.s2{--atc:var(--sec-2)}html body #gab#gab .hp-cab2 .hp-atr .hp-at.hp-sx.s3{--atc:var(--sec-3)}html body #gab#gab .hp-cab2 .hp-atr .hp-at.hp-sx.s4{--atc:var(--sec-4)}
+html body #gab#gab .hp-cab2 .hp-sg-b,html body #gab#gab .hp-cab2 .hp-card>.sg-b.sg-ok{display:none}
+/* quadrinho "!" da urgência, colado ao cartão do art. 932 */
+html body #gab#gab .hp-cab2 .hp-at-grp{display:inline-flex;align-items:stretch}
+html body #gab#gab .hp-cab2 .hp-at-grp>.hp-at{border-top-right-radius:0!important;border-bottom-right-radius:0!important}
+#gab .hp-cab2 .hp-urgk{--uk:#8a949a;position:relative;display:inline-grid;place-items:center;min-width:28px;min-height:34px;padding:0 6px;border:1px solid color-mix(in srgb,var(--uk) 35%,transparent);border-radius:4px;background:var(--hp-card,#fff);cursor:pointer;color:var(--uk)}
+#gab .hp-cab2 .hp-at-grp>.hp-at+.hp-urgk{border-left:0;border-top-left-radius:0;border-bottom-left-radius:0}
+#gab .hp-cab2 .hp-urgk input{position:absolute;inset:0;opacity:0;margin:0;cursor:pointer}
+#gab .hp-cab2 .hp-urgk i{font:800 13px/1 Inter,system-ui,sans-serif;font-style:normal;letter-spacing:-.5px;opacity:.45}
+#gab .hp-cab2 .hp-urgk:hover i{opacity:.8}
+#gab .hp-cab2 .hp-urgk.on i{opacity:1}
+#gab .hp-cab2 .hp-urgk.on{background:color-mix(in srgb,var(--uk) 10%,var(--hp-card,#fff))}
+#gab .hp-cab2 .hp-urgk.on.n1{--uk:#b07d20}#gab .hp-cab2 .hp-urgk.on.n2{--uk:#c2581f}#gab .hp-cab2 .hp-urgk.on.n3{--uk:#b23a2e}
+#gab .hp-cab2 .hp-urgk:focus-within{outline:2px solid color-mix(in srgb,var(--uk) 50%,transparent);outline-offset:1px}
+/* Etapa: o estado em texto, como a linha de baixo das abas Triagem e Julgamento; as abas sem cortar o texto (quebra a linha) */
+#gab#gab .hp-et-est{font:400 10.5px/1.25 Inter,system-ui,sans-serif;color:var(--hp-apag,#5b666a);letter-spacing:0;text-transform:none}
+#gab#gab .hp-tabs>.hp-tab2.hp-tab2-b{flex-wrap:wrap!important;align-content:center;row-gap:1px!important;padding-top:5px!important;padding-bottom:5px!important}
+#gab#gab .hp-tabs>.hp-tab2 small{white-space:normal!important;overflow:visible!important;text-overflow:clip!important;flex:1 1 100%!important;padding:0!important}
+#gab#gab .hp-tabs>.hp-tab2 small:not(:empty):before{content:none}
+/* faixas expansíveis do pé (prontuário e Produção) na cor da faixa das abas Triagem | Julgamento */
+#panel-min{--hp-faixa:#f2eee3;--hp-faixa-l:#e2dccd}html[data-tema=escuro] #panel-min{--hp-faixa:#16303d;--hp-faixa-l:#244252}
+html body.hero-redesign-v53 #panel-pront .hp-dock .hp-dock-bar,html body #gab#gab .hp-dock-bar,html body.hero-redesign-v53 #panel-min #min-conf>summary,html body #panel-min #min-conf>summary{background:var(--hp-faixa)!important;border-top:1px solid var(--hp-faixa-l)!important}
+#gab#gab .hp-cab2 .hp-card>.hp-ob-det{margin:0;padding:10px 12px 12px;border-top:1px dashed var(--hp-linha,#d8d3c6)}
+#gab#gab .hp-cab2 .hp-card>.hp-ob-det.hp-ob-comp{border-top:0}
+
+/* 0.88.17 · as lâminas do caso (antes no verso) na aba Caso da faixa do pé: o mesmo desenho */
+#gab#gab .hp-dock-caso .hp-verso-b{padding:0!important;background:transparent!important}
+#gab#gab .hp-dock-caso .hp-verso-b>.hp-sec{margin-bottom:10px!important}
+#gab#gab .hp-dock-caso .hp-sl-nav{display:flex;align-items:center;gap:4px;margin-top:8px;min-width:0}
+#gab#gab .hp-dock-caso .hp-sl-a{all:unset;cursor:pointer;display:inline-grid;place-items:center;width:22px;height:22px;border:1px solid var(--c2-l,#d8d3c6);border-radius:2px;background:var(--c2-w,#fff);font:600 14px/1 Inter,system-ui,sans-serif;color:var(--c2-g,#235a55)}
+#gab#gab .hp-dock-caso .hp-sl-a[disabled]{opacity:.35;cursor:default}
+#gab#gab .hp-dock-caso .hp-sl-d{all:unset;cursor:pointer;display:inline-grid;place-items:center;width:18px;height:18px;border-radius:2px;font:600 9.5px/1 var(--c2-mono,ui-monospace,monospace);color:var(--c2-m,#5b666a);border:1px solid transparent}
+#gab#gab .hp-dock-caso .hp-sl-d.on{background:#fbf3e0;border-color:#d9c08a;color:#7a5a16}
+#gab#gab .hp-dock-caso .hp-sl-t{flex:1;min-width:0;margin-left:4px;font:600 9.5px/1.2 var(--c2-mono,ui-monospace,monospace);letter-spacing:.12em;text-transform:uppercase;color:#a57829;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#gab#gab .hp-dock-caso .hp-sl-nav .hp-sl-a:last-child{order:9}
+#gab#gab .hp-dock-caso .hp-sl-nav .hp-fbtn{height:22px!important;padding:0 7px!important;font-size:10.5px!important;border-radius:2px!important;flex:none}
+#gab .hp-dock-b .hp-dock-caso>.hp-sl-nav{margin:0}
+/* urgência sozinha (sem o art. 932): o quadrinho "!" com rótulo, no padrão dos cartões */
+#gab .hp-cab2 .hp-at-so>.hp-urgk{display:inline-flex;align-items:center;gap:6px;padding:3px 8px 3px 4px}
+#gab .hp-cab2 .hp-at-so>.hp-urgk>i{display:inline-grid;place-items:center;width:24px;height:24px;border-radius:3px;background:color-mix(in srgb,var(--uk) 13%,transparent)}
+#gab .hp-cab2 .hp-at-so>.hp-urgk small{display:block;font:600 8.5px/1.1 var(--c2-mono,ui-monospace,monospace);letter-spacing:.12em;text-transform:uppercase;color:var(--uk)}
+#gab .hp-cab2 .hp-at-so>.hp-urgk b{display:block;font:600 11.5px/1.25 Inter,system-ui,sans-serif;color:var(--hp-tinta,#203b39)}
+#gab .hp-cab2 .hp-at-so>.hp-urgk:not(.on) b{color:var(--hp-rot,#5b666a);font-weight:500}
+#gab#gab .hp-et-est{white-space:nowrap}
+#gab#gab .hp-et-est{white-space:normal}
+html[data-tema=escuro] body #gab#gab .hp-cab2 .hp-atr .hp-at{background:color-mix(in srgb,var(--atc) 10%,transparent)!important;border-color:color-mix(in srgb,var(--atc) 40%,transparent)!important}
+html[data-tema=escuro] body #gab#gab .hp-cab2 .hp-atr .hp-at b{color:#ebeff1!important}
+html[data-tema=escuro] body #gab#gab .hp-cab2 .hp-atr .hp-at.hp-mn{--atc:#9fb3bf}
+html[data-tema=escuro] #gab .hp-cab2 .hp-urgk{background:transparent}
+html[data-tema=escuro] #gab .hp-cab2 .hp-urgk.on.n1{--uk:#e6c27a}html[data-tema=escuro] #gab .hp-cab2 .hp-urgk.on.n2{--uk:#f0a070}html[data-tema=escuro] #gab .hp-cab2 .hp-urgk.on.n3{--uk:#f08a7e}
+html[data-tema=escuro] #gab#gab .hp-tabs>.hp-tab2[aria-selected=true]{background:#10222e!important}
+html[data-tema=escuro] #gab#gab .hp-cab2 .hp-tg2 i.hp-tg-f.fl-1j,html[data-tema=escuro] #gab#gab .hp-cab2 .hp-tg2 i.hp-tg-f.fl-1j.pres{background:rgba(255,255,255,.08)!important;color:#c9d6e0!important}
+/* 0.88.18 (pedido do gestor) · borda e fundo dos cartões em cinza neutro; a cor do tipo fica no símbolo e no rótulo. Exceções, com fundo
+   na cor: urgência (apreciação com urgência e o "!"), sigilo e monitoramento especial (meta, sobrestado, sensível) */
+html body #gab#gab .hp-cab2 .hp-atr .hp-at.hp-at.hp-at{border-color:var(--hp-linha,#d8d3c6)!important;background:color-mix(in srgb,var(--hp-tinta,#203b39) 3%,var(--hp-card,#fff))!important}
+html body #gab#gab .hp-cab2 .hp-atr .hp-at.hp-at.hp-at:is(.fl-pen.urg,.hp-sg-at,.hp-mn,.fl-sob,.hp-mn-sv):not(.hp-mn-so){border-color:color-mix(in srgb,var(--atc) 32%,transparent)!important;background:color-mix(in srgb,var(--atc) 7%,var(--hp-card,#fff))!important}
+html body #gab#gab .hp-cab2 .hp-at-grp>.hp-urgk:not(.on){border-color:var(--hp-linha,#d8d3c6)}
+html[data-tema=escuro] body #gab#gab .hp-cab2 .hp-atr .hp-at.hp-at.hp-at{border-color:#244252!important;background:rgba(255,255,255,.03)!important}
+html[data-tema=escuro] body #gab#gab .hp-cab2 .hp-atr .hp-at.hp-at.hp-at:is(.fl-pen.urg,.hp-sg-at,.hp-mn,.fl-sob,.hp-mn-sv):not(.hp-mn-so){border-color:color-mix(in srgb,var(--atc) 40%,transparent)!important;background:color-mix(in srgb,var(--atc) 12%,transparent)!important}
+html body #gab#gab .hp-cab2 .hp-atr .hp-at.hp-at.hp-at b{color:var(--hp-tinta,#203b39)!important}html[data-tema=escuro] body #gab#gab .hp-cab2 .hp-atr .hp-at.hp-at.hp-at b{color:#ebeff1!important}
+html body #gab#gab .hp-cab2 .hp-atr .hp-at.hp-at.hp-at :is(.hp-at-i,small){color:var(--atc)!important}
+html body #gab#gab .hp-cab2 .hp-atr .hp-at.hp-at.hp-at.vz{border-style:dashed!important;background:transparent!important}

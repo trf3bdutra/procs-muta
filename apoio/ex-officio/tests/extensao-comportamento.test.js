@@ -241,7 +241,7 @@ test('painel 0.82: padrão da Pauta — abas, sigilo no cartão, gravação na f
     await pg.waitForFunction(() => window.MutaGabinete.V('triagem', 'Representação - Advogado') === 'Advogada X', null, { timeout: 5000 });
     /* 0.84.2: a Caracterização do caso fica nas Notas sobre o caso */
     /* 12/12/2026: o recurso relacionado fica no Caso › Recursos e peças (saiu do Julgamento) */
-    await pg.click('#gab [data-hp="caso"]');
+    await dock(pg, 'nt'); /* 0.88.17: o caso (lâminas e leitura dos autos) é a aba Caso da faixa do pé */
     if (!(await pg.$('#gab .hp-body [data-fk="triagem.Recurso relacionado"]'))) await pg.evaluate(() => { const sel = [...document.querySelectorAll('#gab .hp-body [data-hp-ver-sel]')].find(x => [...x.options].some(o => o.value === 'triagem.Recurso relacionado')); sel.value = 'triagem.Recurso relacionado'; sel.dispatchEvent(new Event('change', { bubbles: true })); }); /* 0.87.2: menu "+ Adicionar campo" */
     await pg.waitForSelector('#gab .hp-body [data-fk="triagem.Recurso relacionado"]', { timeout: 15000 });
     await pg.click('#gab .hp-sl-nav [data-hp-ficha]'); /* 12/12/2026: o botão da ficha fica na linha das lâminas do verso */
@@ -250,9 +250,9 @@ test('painel 0.82: padrão da Pauta — abas, sigilo no cartão, gravação na f
     assert.equal(await pg.$('#gab .hp-ficha'), null);
     /* 0.82.4: sem aba Autos; o cartão do inteiro teor (sigiloso: não lê nem grava, sem botão de ler) — 0.84.7: no alto da aba Caso */
     /* 0.88.4: no verso, a leitura dos autos fica no bloco de baixo (no lugar das Etapas) */
-    await pg.waitForSelector('#gab .hp-verso .hp-au-bx .hp-au-d.sg', { timeout: 15000 });
+    await pg.waitForSelector('#gab .hp-dock-caso .hp-au-bx .hp-au-d.sg', { timeout: 15000 });
     assert.equal(await pg.$('#gab .hp-au-bx [data-au="ler"]'), null);
-    await pg.click('#gab .hp-vira'); /* volta à frente */
+    await pg.click('#gab [data-hp-dock-tg]'); /* minimiza a faixa do pé */
     await pg.click('#gab [data-hp="tri"]');
     assert.equal(await pg.$('#gab .hp > .hp-body .hp-autos'), null, 'a Triagem não traz mais o inteiro teor');
     /* Em dobro e Dispensa DPU são caixas de marcar, como na Pauta */
@@ -277,8 +277,9 @@ test('painel 0.82.1: sugestões por regra, "usar" grava e lista de valores de co
     await pg.waitForFunction(() => String(window.MutaGabinete.V('triagem', 'Tempest - Prazo legal')) === '5', null, { timeout: 5000 });
     assert.equal(await pg.$(usa), null, 'campo preenchido deixa de sugerir');
     assert.equal(await pg.getAttribute('#gab .hp-usa[data-hp-usa="triagem.Preparo"]', 'data-v'), 'Não se aplica');
-    await pg.click('#gab [data-hp="caso"]');
-    await pg.waitForSelector('#gab .hp-body[data-hp-aba="caso"]', { timeout: 15000 });
+    await dock(pg, 'nt'); /* 0.88.17: o caso fica na aba Caso da faixa do pé */
+    await pg.waitForSelector('#gab .hp-dock-caso .hp-body[data-hp-aba="caso"]', { timeout: 15000 });
+    await pg.click('#gab [data-hp-dock-tg]');
     /* 0.85.3: o tipo de julgamento fica no Encaminhamento da Triagem */
     await pg.click('#gab [data-hp="tri"]');
     assert.ok(await pg.$('#gab .hp-body input[data-fk="triagem.Tipo de Julgamento"][list] + datalist option[value="Agravo Interno"]'), 'tipo de julgamento com valores de costume');
@@ -321,25 +322,49 @@ test('painel 0.82.8: Acompanhamento com sinalizações, notas e solicitações; 
     await pg.waitForSelector('#gab .hp-dock #hp-aco.hp-aco2 .hp-sg.pd', { timeout: 15000 });
     assert.equal(await pg.$('#gab .hp-card #hp-aco'), null);
     /* 0.82.14: Caso é a 1ª aba — caracterização, processo e origem, recursos e os precedentes com a consulta ao Compendium */
-    await pg.click('#gab [data-hp="caso"]');
-    await pg.waitForSelector('#gab .hp-verso .hp-sl-nav [data-hp-ficha]', { timeout: 15000 });
+    await dock(pg, 'nt');
+    await pg.waitForSelector('#gab .hp-dock-caso .hp-sl-nav [data-hp-ficha]', { timeout: 15000 });
     /* 0.85.3: ficha completa no cartão dos autos; os precedentes relacionados saíram da aba Caso (Gerador e Repertório) */
     assert.deepEqual(await pg.$$eval('#gab .hp-sl-nav .hp-sl-d', L => L.map(x => x.title)), ['Origem e 1º grau', 'Recursos e peças'] /* 0.88.2: verso unificado e ordenado; 12/12/2026: Matéria e indexação foi para o Detalhamento da faixa do pé */); /* 12/12/2026: o inteiro teor entra em Recursos e peças; campos do Roteiro antigo (0.73) recolhidos */
-    assert.ok(await pg.$('#gab .hp-verso .hp-au-bx .hp-au'), '0.88.4: a leitura dos autos no lugar das Etapas');
-    /* 0.88.11: as peças principais em lista; expedientes e movimentações numa linha só, ao fim, cada um abre a lista abaixo */
+    assert.ok(await pg.$('#gab .hp-dock-caso .hp-au-bx .hp-au'), '0.88.4: a leitura dos autos no lugar das Etapas');
+    /* 0.88.14: as peças em colunas (Origem › Tribunal › Agora), com data e os expedientes que geraram; na faixa, só o importante */
     await pg.evaluate(() => { const c = window.MutaGabinete.cnj(); window.MutaAutos._carregar({ numero: c, itens: [
-      { data: '10/03/2026', docs: [{ id: '300000001', tipo: 'Apelação' }, { id: '300000002', tipo: 'Procuração' }], movs: ['Juntada de petição'] },
-      { data: '01/02/2026', docs: [{ id: '200000001', tipo: 'Sentença' }], movs: ['Expedida intimação', 'Decorrido prazo'] },
-      { data: '05/01/2026', docs: [{ id: '100000001', tipo: 'Petição Inicial' }], movs: [] }] }, {}); window.MutaGabinete.render(); });
-    await pg.waitForSelector('#gab .hp-verso .hp-au-bx .hp-au-pl li', { timeout: 5000 });
-    assert.deepEqual(await pg.$$eval('#gab .hp-verso .hp-au-pl li b', L => L.map(x => x.textContent)), ['Petição inicial', 'Sentença', 'Apelação']);
-    assert.deepEqual(await pg.$$eval('#gab .hp-verso .hp-au-ft .hp-au-tg', L => L.map(x => x.textContent.replace(/\s+/g, ' ').trim())), ['Expedientes 2', 'Movimentações 3']);
-    assert.equal(await pg.$('#gab .hp-verso .hp-au-ls'), null);
-    await pg.click('#gab .hp-verso [data-hp-aumv="ex"]');
-    await pg.waitForSelector('#gab .hp-verso .hp-au-ls li', { timeout: 5000 });
-    assert.equal(await pg.$$eval('#gab .hp-verso .hp-au-ls li', L => L.length), 2);
+      { data: '20/04/2026', docs: [{ id: '500000001', tipo: 'Petição' }], movs: ['Juntada de Petição de manifestação'] },
+      { data: '15/04/2026', docs: [], movs: ['Decorrido prazo de INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS em 14/04/2026 23:59.'] },
+      { data: '10/03/2026', docs: [{ id: '400000001', tipo: 'Decisão' }], movs: ['Expedida/certificada a intimação eletrônica (INSTITUTO NACIONAL DO SEGURO SOCIAL - INSS)', 'Não Concedida a Medida Liminar'] },
+      { data: '01/03/2026', docs: [{ id: '300000001', tipo: 'Apelação', origem: '99' }], movs: ['Recebidos os autos', 'Juntada de documento'] },
+      { data: '01/02/2026', docs: [{ id: '200000001', tipo: 'Sentença', origem: '98' }], movs: [] },
+      { data: '05/01/2026', docs: [{ id: '100000001', tipo: 'Petição Inicial', origem: '97' }], movs: [] }] }, {}); window.MutaGabinete.render(); });
+    await pg.waitForSelector('#gab .hp-dock-caso .hp-lp .hp-lp-c', { timeout: 5000 });
+    const cols = await pg.$$eval('#gab .hp-dock-caso .hp-lp .hp-lp-c', L => L.map(c => c.innerText.replace(/\s+/g, ' ').trim()));
+    /* 0.88.15: Origem e Tribunal enxutos, numa coluna; o Agora ao lado */
+    assert.match(cols[0], /^Origem 1º grau Petição inicial 05\/01\/26 Sentença 01\/02\/26 Apelação 01\/03\/26$/i);
+    assert.match(cols[1], /^Tribunal 2º grau Decisão 10\/03\/26 intim\. 10\/03 · decorrido 14\/04$/i, 'a intimação e o decurso ficam com a decisão');
+    assert.match(await pg.getAttribute('#gab .hp-dock-caso .hp-lp-mn li[title*="400000001"]', 'title'), /intimação 10\/03\/2026 \(INSS\)/);
+    assert.match(cols[2], /Última movimentação 20\/04\/2026 Juntada de Petição[^]*Última decisão Decisão 10\/03\/2026[^]*prazo decorrido em 14\/04\/2026[^]*Últimas manifestações Petição 20\/04\/2026[^]*Apelação 01\/03\/2026(?![^]*Petição inicial)/i);
+    const [hs, ag] = await pg.$$eval('#gab .hp-dock-caso .hp-lp2 > div', L => L.map(x => x.getBoundingClientRect().left));
+    assert.ok(ag > hs + 100, 'o Agora fica ao lado');
+    assert.deepEqual(await pg.$$eval('#gab .hp-dock-caso .hp-au-ft .hp-au-tg', L => L.map(x => x.textContent.replace(/\s+/g, ' ').trim())), ['Expedientes 2', 'Movimentações 2', 'Peças 5'], 'só o importante: sem as juntadas; e todas as peças');
+    await pg.click('#gab .hp-dock-caso [data-hp-aumv="mv"]');
+    await pg.waitForSelector('#gab .hp-dock-caso .hp-au-ls [data-hp-autod]', { timeout: 5000 });
+    assert.equal(await pg.$$eval('#gab .hp-dock-caso .hp-au-ls li', L => L.length), 2);
+    await pg.click('#gab .hp-dock-caso [data-hp-autod]');
+    await pg.waitForFunction(() => document.querySelectorAll('#gab .hp-dock-caso .hp-au-ls li').length === 6, null, { timeout: 5000 });
+    await pg.click('#gab .hp-dock-caso [data-hp-aumv="pc"]');
+    await pg.waitForSelector('#gab .hp-dock-caso .hp-au-pcs li', { timeout: 5000 });
+    assert.match(await pg.textContent('#gab .hp-dock-caso .hp-au-pcs'), /05\/01\/2026 Petição Inicial · ID 100000001/);
     assert.equal(await pg.$('#gab #hp-prec'), null);
-    await pg.click('#gab .hp-vira'); /* volta à frente do painel do objeto */
+    /* 0.88.17: virar o painel é um ícone; a frente traz o detalhamento principal, o verso o complementar */
+    assert.equal((await pg.textContent('#gab .hp-cab2 .hp-vira2')).trim(), '');
+    assert.ok(await pg.$('#gab .hp-cab2 .hp-ob-det [data-fk="triagem.Detalhamento do caso"]'));
+    await pg.click('#gab .hp-cab2 .hp-vira2');
+    await pg.waitForSelector('#gab .hp-cab2.hp-verso .hp-ob-comp', { timeout: 5000 });
+    assert.match(await pg.textContent('#gab .hp-cab2.hp-verso .hp-ob-comp'), /Detalhamento complementar/);
+    await pg.click('#gab .hp-cab2 .hp-vira2');
+    await pg.waitForSelector('#gab .hp-cab2:not(.hp-verso) .hp-ob-det', { timeout: 5000 });
+    const [w1, w2] = await pg.$$eval('#gab .hp-dock-bar > .hp-dock-t2', L => L.map(x => Math.round(x.getBoundingClientRect().width)));
+    assert.ok(Math.abs(w1 - w2) <= 1, 'Acompanhamento e Caso com o mesmo espaço');
+    await dock(pg, 'aco');
     await pg.click('#gab [data-hp-snnovo]'); /* 0.85.8: o criador abre pelo + do título */ await pg.selectOption('#gab #sn-tp', 'av'); await pg.fill('#gab #sn-tx', 'Parte idosa'); await pg.press('#gab #sn-tx', 'Enter');
     await pg.waitForSelector('#gab #hp-aco .hp-sg.av', { timeout: 5000 });
     await pg.click('#gab #hp-aco .hp-sg.pd input[type=checkbox]'); /* 0.85.7: resolvida some da lista (fica no ícone) */
@@ -372,7 +397,7 @@ test('painel 0.82.8: Acompanhamento com sinalizações, notas e solicitações; 
     assert.equal(await pg.$('#gab .hp-mon'), null);
     await pg.click('#gab [data-hp="tri"]');
     await pg.waitForSelector('#gab .hp-body[data-hp-aba="tri"]', { timeout: 15000 });
-    assert.deepEqual(await pg.$$eval('#gab .hp-body > .hp-sec > h3', L => L.slice(0, 2).map(x => x.childNodes[1].textContent.trim())), ['Encaminhamento', 'Regularidade e admissibilidade'], '0.84.7: o inteiro teor saiu da Triagem (fica na aba Caso)');
+    assert.deepEqual(await pg.$$eval('#gab .hp-body > .hp-sec > h3', L => L.slice(0, 3).map(x => x.childNodes[1].textContent.trim())), ['Encaminhamento', 'Competência e julgadores' /* 0.88.12 */, 'Regularidade e admissibilidade'], '0.84.7: o inteiro teor saiu da Triagem (fica na aba Caso)');
     assert.deepEqual(P.erros, []);
   } finally { await P.fim(); }
 });
@@ -499,9 +524,13 @@ test('Gabinete com calendário, marcos e equipe; Notificações por recorte como
     await pg.click('#tab-dil');
     await pg.waitForSelector('#tu-dil-pop:not([hidden]) [data-dlp-tudo]', { timeout: 15000 });
     await pg.click('#tu-dil-pop [data-dlp-tudo]');
-    await pg.waitForSelector('#dil-app .dq-tk.Alta[data-dq="t1"]', { timeout: 15000 });
-    assert.match(await pg.$eval('#dil-app .dq-s', e => e.textContent), /em aberto[\s\S]*suas[\s\S]*prioritárias[\s\S]*sem responsável/i);
-    await pg.click('#dil-app [data-dq="t1"] > b');
+    /* 0.88.16: o painel completo no desenho das Notificações — faixa, recortes com número, lista por dia, avisos com etiqueta */
+    await pg.waitForSelector('#dil-app .hn2.g-ur[data-dq="t1"]', { timeout: 15000 });
+    assert.match(await pg.$eval('#dil-app .hd-s', e => e.textContent), /em aberto[\s\S]*suas[\s\S]*prioritárias/i);
+    assert.deepEqual(await pg.$$eval('#dil-app .hn2-rec button', L => L.map(b => b.childNodes[0].textContent)), ['Em aberto', 'Minhas', 'A fazer', 'Em andamento', 'Em revisão', 'Concluídas']);
+    assert.ok(await pg.$('#dil-app .hn2-lst .hn2-dia'));
+    assert.match(await pg.$eval('#dil-app [data-dq="t1"] .hn2-rt', e => e.textContent), /a fazer · alta/);
+    await pg.click('#dil-app [data-dq="t1"] .hn2-b > b');
     await pg.waitForSelector('#dq-dlg[open] h2', { timeout: 5000 });
     assert.equal(await pg.$eval('#dq-dlg h2', e => e.textContent), 'Editar diligência');
     assert.deepEqual(await pg.$$eval('#dq-dlg label', L => L.map(l => l.childNodes[0].textContent.trim())), ['Título', 'Descrição', 'Responsável', 'Prioridade', 'Prazo', 'Etapa', 'Processo', 'Sessão']);
@@ -531,7 +560,7 @@ test('painel 0.83.23: botões redondos nas Etapas (Minuta › Correção: revis�
     assert.deepEqual(await pg.$$eval('#gab .hp-steps > *', L => L.map(x => x.dataset.hpEt != null ? 'e' + x.dataset.hpEt : x.className)), ['e0', 'hp-acs hp-acs-mc', 'e1', 'hp-acs hp-acs-cl', 'e2']);
     assert.deepEqual(await pg.$$eval('#gab .hp-acs-mc [data-hp-ac]', L => L.map(x => x.dataset.hpAc)), ['duv'], 'entre Minuta e Correção, só a dúvida');
     assert.deepEqual(await pg.$$eval('#gab .hp-acs-cl [data-hp-ac]', L => L.map(x => x.dataset.hpAc)), ['dev'], 'devolutiva entre Correção e Liberação');
-    assert.match(await pg.textContent('#gab .hp-eth'), /Etapa:\s*Para correção/, 'a fase vem no cabeçalho das etapas');
+    assert.match(await pg.textContent('#gab .hp-eth'), /Etapa:\s*para correção/i, 'a fase vem no cabeçalho das etapas');
     assert.equal(await pg.$('#gab .hp-top .hp-fase'), null);
     assert.equal(await pg.$('#gab [data-hp-ac="nota"]'), null, 'sem o "ao corretor": o recado fica nas anotações');
     await foto('etp-0.png');
@@ -559,8 +588,8 @@ test('painel 0.83.23: botões redondos nas Etapas (Minuta › Correção: revis�
     /* 0.85.3: questões, síntese fática e síntese processual num bloco com setas */
     /* 0.86.0: questões e sínteses na aba Caso, como campos */
     assert.equal(await pg.$('#gab .hp-car'), null);
-    await dock(pg, 'nt'); /* 0.86.7: questões e sínteses nas Anotações da faixa do pé */
-    await pg.waitForSelector('#gab .hp-dock .hp-qs .hp-qsl [data-qs-i]', { timeout: 5000 }); /* 0.86.1: questões enumeradas */
+    /* 0.88.17: questões e sínteses na frente do painel do objeto (detalhamento principal) */
+    await pg.waitForSelector('#gab .hp-cab2 .hp-ob-det .hp-qs .hp-qsl [data-qs-i]', { timeout: 5000 }); /* 0.86.1: questões enumeradas */
     await pg.fill('#gab .hp-qsl [data-qs-i="0"]', 'Cabimento de lucros cessantes'); await pg.press('#gab .hp-qsl [data-qs-i="0"]', 'Enter');
     await pg.fill('#gab .hp-qsl [data-qs-i="1"]', 'Termo inicial'); await pg.dispatchEvent('#gab .hp-qsl [data-qs-i="1"]', 'change');
     await pg.waitForFunction(() => window.MutaGabinete.V('triagem', 'Alegações') === '1. Cabimento de lucros cessantes\n2. Termo inicial', null, { timeout: 5000 });
@@ -581,7 +610,7 @@ test('painel 0.84.8: Decisão da monocrática (título, pronunciamento, hipótes
     assert.equal(await pg.$('#gab .hp-dec .hp-dtit'), null, '0.85.8: o título do caso foi para o cabeçalho');
     /* 0.87.3: faixa do pé — a aba abre; a seta minimiza e reabre a última; Esc minimiza; Anotações sem cartão em volta */
     await pg.click('#gab [data-hp-dock="nt"]'); await pg.waitForFunction(() => document.querySelector('#gab .hp-dock').dataset.ab === 'nt', null, { timeout: 5000 });
-    assert.ok(await pg.$('#gab .hp-dock-b .hp-nt-sub [data-hp-ntsub="idx"]')) /* 12/12/2026: Detalhamento com as subabas Principal | Indexação */; assert.equal(await pg.$eval('#gab .hp-dock-b .hp-qs', e => getComputedStyle(e).borderTopWidth), '0px', 'Anotações sem cartão em volta');
+    assert.ok(await pg.$('#gab .hp-dock-b .hp-dock-caso .hp-sl-nav')) /* 0.88.17: a segunda aba do pé é o Caso */; assert.equal(await pg.$eval('#gab .hp-cab2 .hp-ob-det .hp-qs', e => getComputedStyle(e).borderTopWidth), '0px', 'detalhamento sem cartão em volta');
     await pg.click('#gab [data-hp-dock-tg]'); await pg.waitForFunction(() => document.querySelector('#gab .hp-dock').dataset.ab === '', null, { timeout: 5000 });
     await pg.click('#gab [data-hp-dock-tg]'); await pg.waitForFunction(() => document.querySelector('#gab .hp-dock').dataset.ab === 'nt', null, { timeout: 5000 });
     await pg.keyboard.press('Escape'); await pg.waitForFunction(() => document.querySelector('#gab .hp-dock').dataset.ab === '', null, { timeout: 5000 });
@@ -602,6 +631,9 @@ test('painel 0.84.8: Decisão da monocrática (título, pronunciamento, hipótes
     assert.equal(await pg.$('#gab .hp-urgb'), null, 'sem urgência, sem o Pedido urgente');
     /* 12/12/2026: na monocrática, a urgência é um quadro do cabeçalho (sem a chave) */
     assert.equal(await pg.$('#gab .hp-urgsw'), null);
+    /* 0.88.18: a urgência é o quadrinho "!" colado ao cartão do art. 932; a seção é um cartão; o título é só o assunto */
+    assert.ok(await pg.$('#gab .hp-cab2 .hp-at-grp > .hp-h932b + .hp-urgk:not(.on) input[data-hp-urg]'));
+    assert.equal(await pg.$('#gab .hp-cab2 .hp-tit .hp-sxn'), null);
     /* 0.88: o quadro é Apreciação; leva às pendências do Encaminhamento com o tipo Apreciação; "urgente" liga a urgência da triagem */
     /* 12/12/2026 (pedido do gestor): sem pedido a apreciar, sem o quadro Apreciação; as pendências ficam no Encaminhamento da Triagem */
     assert.equal(await pg.$('#gab .hp-urgq'), null, 'sem apreciação pendente, sem quadro');
@@ -682,6 +714,28 @@ test('painel 0.86.5: pendências prévias e ato prévio no Encaminhamento; sele�
 });
 
 /* 0.86.7: Produção com a faixa Conformidade | Gerador (Gerador só para acórdão ou monocrática terminativa); Prontuário com Acompanhamento | Anotações */
+test('painel 0.88.12: Triagem › Competência e julgadores com a competência da Turma e os sinais do cadastro de impedimentos', { skip: pular, timeout: 120000 }, async () => {
+  const CAD = { origens: { '6000': 'Campo Grande' }, julgadores: [{ id: 'jean', nome: 'Dr. Jean', periodos: [{ loc: '6000', vara: '6ª Vara Federal de Campo Grande', ini: '', fim: '2014-12-31' }] }, { id: 'ney', nome: 'Dr. Ney', periodos: [{ loc: '6006', vara: '', ini: '', fim: '' }] }],
+    advogados: [{ nome: 'Fulana de Tal', oab: 'MS 30.615', oabNum: '30615', vinculo: 'Filha do magistrado', tipo: 'imp', base: 'CPC, art. 144, III', julgador: 'jean' }], processosMarcados: [] };
+  let P = await abrir({ processo: CNJ, origem: { 'Origem - Juízo': '6ª Vara Federal de Campo Grande' }, triagem: { 'Tipo de Julgamento': 'Apelação', 'Representação - Advogado': 'Fulana de Tal' }, producao: {} }, { sigilo: '', liberado: true, porque: '' }, 'pauta',
+    url => new URL(url, 'http://x').pathname === '/api/impedimentos' ? CAD : undefined);
+  try {
+    const { pg } = P;
+    await pg.click('#gab [data-hp="tri"]');
+    await pg.waitForSelector('#gab .hp-cj-sec .hp-cj-j', { timeout: 15000 });
+    const t = await pg.textContent('#gab .hp-cj-sec');
+    assert.match(t, /Competência da Turma Regional/);
+    assert.match(t, /Seção Judiciária de MS/, 'origem pelo juízo, já que o número é do tribunal');
+    assert.match(t, /Dr\. Jean · impedimento provável/);
+    assert.match(t, /Atuou no 1º grau em 6ª Vara Federal de Campo Grande até 31\/12\/2014[^]*sem a data de distribuição no 1º grau, conferir se o processo é do período/, 'número do tribunal: o ano do número não serve; pede a data');
+    assert.match(t, /Dr\. Ney · nenhum sinal/);
+    await pg.click('#gab .hp-cj-sec [data-hp-cj-reg]');
+    await pg.waitForFunction(() => window.MutaGabinete.V('triagem', 'Impedimento / Suspeição') === 'Impedimento' && /Dr\. Jean/.test(String(window.MutaGabinete.V('triagem', 'Observação do Impedimento'))), null, { timeout: 5000 });
+    assert.equal(await pg.$('#gab .hp-cj-sec [data-hp-cj-reg]'), null, 'registrado, o atalho sai');
+    assert.deepEqual(P.erros, []);
+  } finally { await P.fim(); }
+});
+
 test('painel 0.86.7: faixas do pé — Conformidade | Gerador e Acompanhamento | Anotações', { skip: pular, timeout: 120000 }, async () => {
   const P = await abrir({ processo: CNJ, origem: { 'Observações': '11/12/2026 10:00 · Bruno · Conferir o laudo' }, triagem: { 'Tipo de Julgamento': 'Apelação', 'Status da triagem': 'Triado', 'O que falta sanar': 'Juntar procuração · Bruno · 11/12/2026 09:00', 'Alegações': '1. Termo inicial' }, producao: { Destino: 'Sessão' }, pauta: {}, controles: {} }, { sigilo: '', liberado: true }, 'pauta');
   try {
@@ -701,12 +755,13 @@ test('painel 0.86.7: faixas do pé — Conformidade | Gerador e Acompanhamento |
     await rq2;
     await pg.waitForSelector('#gab .hp-dock .hp-sg.ic', { timeout: 5000 });
     if (process.env.HERO_FOTO) await (await pg.$('#gab .hp-dock')).screenshot({ path: path.join(process.env.HERO_FOTO, 'dock-ic.png') });
-    await dock(pg, 'nt');
-    await pg.waitForSelector('#gab .hp-dock .hp-qs', { timeout: 5000 });
-    assert.ok(!(await pg.$('#gab .hp-dock .hp-sg.nt')), 'as notas ficam no Acompanhamento, não no Detalhamento');
-    await pg.click('#gab [data-hp-ntsub="idx"]'); await pg.waitForSelector('#gab .hp-nt-idx', { timeout: 5000 });
-    assert.match(await pg.$eval('#gab .hp-nt-idx', e => e.textContent), /Ramo do direito/);
-    await pg.click('#gab [data-hp-ntsub="pri"]');
+    /* 0.88.17: o detalhamento principal na frente do painel; o complementar no verso */
+    await pg.waitForSelector('#gab .hp-cab2 .hp-ob-det .hp-qs', { timeout: 5000 });
+    if (await pg.$eval('#gab .hp-dock', d => d.dataset.ab !== '')) await pg.click('#gab [data-hp-dock-tg]');
+    assert.ok(!(await pg.$('#gab .hp-cab2 .hp-sg.nt')), 'as notas ficam no Acompanhamento');
+    await pg.click('#gab .hp-cab2 .hp-vira2'); await pg.waitForSelector('#gab .hp-cab2 .hp-ob-comp', { timeout: 5000 });
+    assert.match(await pg.$eval('#gab .hp-cab2 .hp-ob-comp', e => e.textContent), /Ramo do direito/);
+    await pg.click('#gab .hp-cab2 .hp-vira2');
     if (process.env.HERO_FOTO) await pg.screenshot({ path: path.join(process.env.HERO_FOTO, 'dock-nt.png') });
     await pg.click('#tab-min');
     await pg.waitForSelector('#min-conf [data-dock-ger]', { state: 'visible', timeout: 15000 });

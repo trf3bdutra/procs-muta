@@ -232,7 +232,44 @@
      "Diligências" e os números em letra de máquina (em aberto · suas · prioritárias · sem responsável), "+ Nova diligência",
      a faixa de filtros numa linha (buscar · responsáveis · prioridades · só as minhas) e as colunas A fazer · Em andamento ·
      Em revisão · Concluída (empilhadas no painel estreito; a Concluída começa recolhida). */
+  /* 0.88.16 (pedido do gestor) · o painel completo das Diligências no desenho das Notificações, o mais igual possível: a mesma
+     faixa do alto (números e ações), os recortes com o número de cada um (Em aberto · Minhas · A fazer · Em andamento · Em revisão
+     · Concluídas), a lista por dia (Hoje, Ontem, data) e cada diligência como um aviso: ícone num quadro, etiqueta (etapa e
+     prioridade), título, quem → responsável · processo · prazo · data, a descrição e, à direita, mover para e responder.
+     Clicar no aviso abre "Editar diligência", como antes. O quadro em colunas ficou em pintarDilQuadro (sem uso). */
+  var DREC=[['tudo','Em aberto'],['eu','Minhas'],['todo','A fazer'],['doing','Em andamento'],['review','Em revisão'],['done','Concluídas']];
   function pintarDil() {
+    var c = $('dil-app'); if (!c) return;
+    var q = quem();
+    if (!q.on) { c.innerHTML = '<p class="muted gx-v">Entre no painel para ver as diligências.</p>'; return; }
+    var L = D.lista || [], eu = norm(q.usuario), st = function (t) { return STAGE_OK[t.stage] ? t.stage : 'todo'; };
+    var meu = function (t) { return norm(t.assignee) === eu || norm(t.creator) === eu; };
+    var abertas = L.filter(function (t) { return st(t) !== 'done'; }), minhas = abertas.filter(function (t) { return norm(t.assignee) === eu; });
+    if (!DREC.some(function (r) { return r[0] === D.rec; })) D.rec = 'tudo';
+    var no = function (r, t) { return r === 'tudo' ? st(t) !== 'done' : r === 'eu' ? st(t) !== 'done' && meu(t) : st(t) === r; };
+    var em = function (t) { return String(t.atualizadoEm || t.criadoEm || t.dueDate || ''); };
+    var V = L.filter(function (t) { return no(D.rec, t); }).sort(function (a, b) { return em(b).localeCompare(em(a)); });
+    var m = '<div class="hd-s"><span><b>' + abertas.length + '</b> em aberto</span><span><b>' + minhas.length + '</b> suas</span><span><b>' + abertas.filter(function (t) { return /^(Alta|Urgente)$/.test(t.urgency); }).length + '</b> prioritárias</span></div>';
+    var nova = '<button type="button" class="gx-nav-action" data-gx="nova" title="Nova diligência" aria-label="Nova diligência"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>';
+    var rec = '<nav class="hn2-rec" role="tablist" aria-label="Recorte das diligências">' + DREC.map(function (r) { return '<button type="button" role="tab" data-gx-drec="' + r[0] + '" aria-selected="' + (D.rec === r[0]) + '">' + esc(r[1]) + '<i>' + L.filter(function (t) { return no(r[0], t); }).length + '</i></button>'; }).join('') + '</nav>';
+    var dia = null, corpo = V.map(function (t) { var d = diaNot(em(t)), h = ''; if (d !== dia) { dia = d; h = '<p class="hn2-dia">' + esc(d) + '</p>'; } return h + avisoDil(t, eu); }).join('');
+    c.innerHTML = painelGestao('Diligências', '', atualizaBtn('ler-dil', D.lendo) + nova, m, '') + rec +
+      (D.msg ? '<p class="gx-msg' + (/^Não|erro/i.test(D.msg) ? ' err' : '') + '">' + esc(D.msg) + '</p>' : '') +
+      (D.erro ? '<p class="gx-v err">' + esc(D.erro) + '</p>' : !D.lista ? '<p class="muted gx-v">Lendo…</p>' : '<div class="hn2-lst">' + (corpo || '<p class="hn2-vz">Nada neste recorte.</p>') + '</div>');
+  }
+  function avisoDil(t, eu) {
+    var stg = STAGE_OK[t.stage] ? t.stage : 'todo', minha = norm(t.assignee) === eu, venc = stg !== 'done' && t.dueDate && t.dueDate < hoje();
+    var g = /^(Alta|Urgente)$/.test(t.urgency || '') ? 'ur' : /d[úu]vida|pedido/i.test((t.title || '') + ' ' + (t.origem || '')) ? 'du' : t.numero ? 'as' : 'eq';
+    var em = t.atualizadoEm || t.criadoEm || '', hr = horaNot(em);
+    var meta = [esc((t.creator || 'alguém') + ' → ' + (t.assignee || 'sem responsável')), t.numero ? copiaBtn(t.numero) : '', t.dueDate ? '<span class="' + (venc ? 'dq-dl' : '') + '">prazo ' + esc(data(t.dueDate)) + (venc ? ' · vencida' : '') + '</span>' : '', em ? esc(data(em)) + (hr ? ' · ' + esc(hr) : '') : ''].filter(Boolean).join(' · ');
+    var acao = '<label class="dq-mv"><span class="sr">Mover para</span><select data-gx-etapa="' + esc(t.id) + '" aria-label="Mover para">' + ETAPAS.map(function (e) { return '<option value="' + e[0] + '"' + (e[0] === stg ? ' selected' : '') + '>' + e[1] + '</option>'; }).join('') + '</select></label>' +
+      (minha && stg !== 'done' ? '<button type="button" class="hn2-ac" data-gx-dr="' + esc(t.id) + '">Responder</button>' : '');
+    var resp = D.resp[t.id] ? '<form class="gx-f dq-resp" data-gx-form="dresp" data-id="' + esc(t.id) + '"><textarea name="texto" rows="3" maxlength="2000" placeholder="Resposta a ' + esc(t.creator || 'quem criou') + ' (conclui a diligência)" required></textarea><label class="gx-conc"><input type="checkbox" name="manter"> manter aberta</label><span class="gx-fb"><button type="button" class="lnk" data-gx-dr="' + esc(t.id) + '">cancelar</button><button type="submit" class="btn solid sm">Responder</button></span></form>' : '';
+    return '<div class="hn2 dq-av g-' + g + (stg === 'done' ? ' lida' : ' novo') + (minha ? ' eu' : '') + '" data-dq="' + esc(t.id) + '" tabindex="0" title="Abrir a diligência"><span class="hn2-i">' + nSvg(g) + '</span>' +
+      '<div class="hn2-b"><span class="hn2-rt">' + esc((NOME_ET[stg] || 'A fazer').toLowerCase() + ' · ' + String(t.urgency || 'Média').toLowerCase()) + '</span>' + (t.origem && ORIG_DIL[t.origem] ? '<span class="hn2-rt dq-or">' + ORIG_DIL[t.origem] + '</span>' : '') + '<b>' + esc(t.title || 'Diligência') + '</b><small>' + meta + (t.numero && window.MutaPjeAbrir ? MutaPjeAbrir.botao(t.numero) : '') + '</small>' +
+      (t.description ? '<p>' + esc(t.description) + '</p>' : '') + resp + '</div><div class="hn2-a">' + acao + '</div></div>';
+  }
+  function pintarDilQuadro() {
     var c = $('dil-app'); if (!c) return;
     var q = quem();
     if (!q.on) { c.innerHTML = '<p class="muted gx-v">Entre no painel para ver as diligências.</p>'; return; }
@@ -736,6 +773,7 @@
         var x = e.target.closest('button'); if (!x) return;
         if (x.hasAttribute('data-gx-copia')) return copiar(x);
         if(x.dataset.gxBoard){D.quadro=x.dataset.gxBoard.split(':')[1];return pintarDil();}
+        if (x.dataset.gxDrec) { D.rec = x.dataset.gxDrec; D.msg = ''; return pintarDil(); }
         if (x.dataset.gxF) { D.f = x.dataset.gxF; D.msg = ''; return pintarDil(); }
         if (x.dataset.gxMais) { D.abertos[x.dataset.gxMais] = !D.abertos[x.dataset.gxMais]; return pintarDil(); }
         if (x.dataset.gx === 'nova') { D.msg = ''; return dlgDil(null); }
