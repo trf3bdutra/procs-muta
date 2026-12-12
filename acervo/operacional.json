@@ -6,7 +6,7 @@
   "arquivo": "acervo/fonte.json",
   "chave": "processo"
  },
- "atualizado_em": "2026-12-12T12:07:17.913Z",
+ "atualizado_em": "2026-12-12T12:07:30.936Z",
  "registros": [
   {
    "processo": "0000011-75.2025.4.03.6000",
@@ -162129,17 +162129,17 @@
    "processo": "5000966-43.2024.4.03.6004",
    "origem": {
     "Sentença - Decisão": "",
-    "Sentença - ID": "",
+    "Sentença - ID": "398715083",
     "Sentença - Honorários": "",
     "Sentença - Custas": "",
     "Sentença - Resultado": "",
     "Sentença - Fundamento": "",
     "Sentença - Providências": "",
-    "Contrarrazões - Situação": "",
+    "Contrarrazões - Situação": "apresentadas",
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-12T12:07:17.913Z",
+    "atualizado_em": "2026-12-12T12:07:30.936Z",
     "Outras peças": [
      {
       "tipo": "Informação",
@@ -162351,6 +162351,27 @@
       "ids": "402375449",
       "data": "2024-06-04"
      }
+    ],
+    "Sentença - Data": "2026-06-14",
+    "Recursos": [
+     {
+      "ids": "398715084",
+      "data": "2026-07-02"
+     },
+     {
+      "ids": "398715085",
+      "data": "2026-07-24"
+     }
+    ],
+    "Contrarrazões": [
+     {
+      "ids": "398715087",
+      "data": "2026-08-20"
+     },
+     {
+      "ids": "398715088",
+      "data": "2026-09-12"
+     }
     ]
    },
    "triagem": {
@@ -162365,7 +162386,7 @@
     "Tempest - Prazo legal": "",
     "Tempest - Dobro": "",
     "Tempest - Suspensões": "",
-    "Tipo de Julgamento": "",
+    "Tipo de Julgamento": "Apelação",
     "Hipóteses Monocrática": "",
     "Tempestividade": "",
     "Preparo": "",
@@ -162380,7 +162401,7 @@
     "Observação da Representação": "",
     "MPF": "",
     "MPF - Custos Legis": "",
-    "ID do Parecer MPF": "",
+    "ID do Parecer MPF": "410831753",
     "Parecer - Sentido": "",
     "MPF - Info adicional": "",
     "Observação MPF": "",
@@ -162397,7 +162418,8 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "MPF - Data": "2026-11-13"
    },
    "producao": {
     "Destino": "",
