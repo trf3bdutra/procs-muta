@@ -6,7 +6,7 @@
   "arquivo": "acervo/fonte.json",
   "chave": "processo"
  },
- "atualizado_em": "2026-12-12T12:13:46.000Z",
+ "atualizado_em": "2026-12-12T12:14:10.258Z",
  "registros": [
   {
    "processo": "0000011-75.2025.4.03.6000",
@@ -254485,7 +254485,7 @@
   {
    "processo": "5004056-76.2021.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T12:09:02.492Z",
+    "atualizado_em": "2026-12-12T12:14:10.257Z",
     "Sentença - Decisão": "",
     "Sentença - ID": "",
     "Sentença - Honorários": "",
@@ -254732,6 +254732,71 @@
       "tipo": "Outros Documentos (Termo de rescisão do contrato de trabalho andre)",
       "ids": "404877621",
       "data": "2025-03-05"
+     },
+     {
+      "tipo": "Certidão",
+      "ids": "410841551",
+      "data": "2026-11-13"
+     },
+     {
+      "tipo": "Informação",
+      "ids": "405376443",
+      "data": "2026-10-19"
+     },
+     {
+      "tipo": "Ato ordinatório",
+      "ids": "405376442",
+      "data": "2026-09-22"
+     },
+     {
+      "tipo": "Ato ordinatório",
+      "ids": "405376441",
+      "data": "2026-08-21"
+     },
+     {
+      "tipo": "Diligência",
+      "ids": "405376440",
+      "data": "2026-05-11"
+     },
+     {
+      "tipo": "Petição intercorrente (P PETIÇÃO (OUTRAS) 3141919618 EM 18/03/2026 16:27:04)",
+      "ids": "405376439",
+      "data": "2026-03-18"
+     },
+     {
+      "tipo": "Apelação (P APELAÇÃO 3005594641 EM 24/11/2025 17:22:50)",
+      "ids": "405376438",
+      "data": "2025-11-24"
+     },
+     {
+      "tipo": "Mandado",
+      "ids": "405376437",
+      "data": "2025-11-06"
+     },
+     {
+      "tipo": "Sentença tipo B",
+      "ids": "405376436",
+      "data": "2025-08-07"
+     },
+     {
+      "tipo": "Ato ordinatório",
+      "ids": "405376435",
+      "data": "2024-10-14"
+     },
+     {
+      "tipo": "Embargos de Declaração",
+      "ids": "405376434",
+      "data": "2024-09-26"
+     },
+     {
+      "tipo": "Ato ordinatório",
+      "ids": "405376433",
+      "data": "2024-09-17"
+     },
+     {
+      "tipo": "Sentença",
+      "ids": "405376432",
+      "data": "2024-09-16"
      }
     ],
     "Autos - Inteiro teor": "Peça essencial sem texto",
