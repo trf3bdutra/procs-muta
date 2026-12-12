@@ -3622,3 +3622,70 @@ html body #gab#gab .hp-cab2 .hp-card>.hp-et>.hp-eth.hp-eth-b>.hp-eti-b,html body
 html body #gab#gab .hp-tabs>.hp-tab2.hp-tab2-b{min-height:38px!important}
 html body #gab#gab .hp-dock-bar>.hp-dock-t2{min-height:38px}
 html body #gab#gab .hp-dock-bar{min-height:38px!important}
+/* 0.88.26 (pedido do gestor) · frente: detalhamento e sínteses logo abaixo das partes, antes dos cartões, sem títulos; cada um com a
+   sua marca — etiqueta pequena no canto e a cor da barra (detalhamento cinza, fática ouro, processual petróleo) */
+#gab .hp-cab2 .hp-fdet{display:grid;gap:5px;margin:8px 0 8px}
+#gab .hp-cab2 .hp-fd{position:relative;display:block;margin:0}
+#gab .hp-cab2 .hp-fd textarea{display:block;width:100%;box-sizing:border-box;min-height:0;padding:6px 74px 6px 10px;border:1px solid var(--hp-linha,#d8d3c6);border-left:3px solid var(--fd,#8a949a);border-radius:4px;background:var(--hp-card,#fff);font:12px/1.4 Inter,system-ui,sans-serif;color:var(--hp-tinta,#203b39);resize:vertical}
+#gab .hp-cab2 .hp-fd textarea::placeholder{color:#9aa3a8}
+#gab .hp-cab2 .hp-fd .hp-fd-k{position:absolute;top:5px;right:7px;pointer-events:none;font:600 8px/1 var(--c2-mono,ui-monospace,monospace);letter-spacing:.1em;text-transform:uppercase;color:var(--fd,#8a949a);opacity:.85}
+#gab .hp-cab2 .hp-fd.d{--fd:#6b767c}#gab .hp-cab2 .hp-fd.sf{--fd:#a57829}#gab .hp-cab2 .hp-fd.sp{--fd:#235a55}
+#gab .hp-cab2 .hp-fd.d textarea{font-weight:500}
+html[data-tema=escuro] #gab .hp-cab2 .hp-fd textarea{background:#10222e;border-color:#24404f;color:#ebeff1}
+html[data-tema=escuro] #gab .hp-cab2 .hp-fd.sf{--fd:#e6c27a}html[data-tema=escuro] #gab .hp-cab2 .hp-fd.sp{--fd:#6eba8a}html[data-tema=escuro] #gab .hp-cab2 .hp-fd.d{--fd:#a9b4ba}
+/* 0.88.27 (pedidos do gestor) · faixa da Etapa dividida com o Acompanhamento (como Triagem | Julgamento); a seção num quadrinho colorido ao lado
+   do assunto; assunto em Georgia; número maior; ícones para abrir a tarefa no PJe (com a busca do número) e os autos digitais */
+html body #gab#gab .hp-cab2 .hp-card>.hp-et>.hp-eth.hp-eth2{display:grid!important;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0!important;padding:0!important;min-height:38px;align-items:stretch!important}
+html body #gab#gab .hp-cab2 .hp-eth2>.hp-ett{all:unset;box-sizing:border-box;position:relative;display:flex;flex-wrap:wrap;align-items:center;align-content:center;gap:1px 6px;min-width:0;min-height:38px;padding:5px 10px 5px 46px;cursor:pointer;background:var(--hp-faixa);border-bottom:2px solid transparent}
+html body #gab#gab .hp-cab2 .hp-eth2>.hp-ett+.hp-ett{border-left:1px solid var(--hp-faixa-l)}
+html body #gab#gab .hp-cab2 .hp-eth2>.hp-ett[aria-selected=true]{background:color-mix(in srgb,#fff 55%,var(--hp-faixa));border-bottom-color:var(--p53-gold,#a57829)}
+html body #gab#gab .hp-cab2 .hp-eth2>.hp-ett[aria-selected=false]>.hp-eti-b{opacity:.7}
+html body #gab#gab .hp-cab2 .hp-eth2>.hp-ett:focus-visible{outline:2px solid var(--p53-gold,#a57829);outline-offset:-2px}
+html body #gab#gab .hp-cab2 .hp-card>.hp-et>.hp-eth2>.hp-ett>.hp-eti-b{position:absolute;left:0;top:0;bottom:0;width:34px!important;height:auto!important;margin:0!important;border:0!important;border-right:1px solid var(--hp-faixa-l)!important;border-radius:0!important;display:grid!important;place-items:center;background:color-mix(in srgb,var(--p53-gold,#a57829) 9%,var(--hp-faixa))!important;color:var(--p53-gold,#a57829)!important}
+html body #gab#gab .hp-cab2 .hp-eth2>.hp-ett .hp-et-est{white-space:normal}
+html[data-tema=escuro] body #gab#gab .hp-cab2 .hp-eth2>.hp-ett[aria-selected=true]{background:color-mix(in srgb,#fff 4%,var(--hp-faixa))}
+#gab .hp-cab2 .hp-et-pess{display:flex;justify-content:flex-end;margin:6px 0 2px}
+#gab .hp-cab2 .hp-et-pess>.hp-pess2{display:inline-flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}
+#gab .hp-cab2 .hp-et-acob{padding:6px 0 2px}
+#gab .hp-cab2 .hp-et-acob>.hp-bx{margin:0;border:0;padding:0;background:none}
+#gab .hp-cab2 .hp-tit .hp-sxq{flex:none;display:inline-grid;place-items:center;width:20px;height:20px;border-radius:3px;font:700 11px/1 Inter,system-ui,sans-serif;font-style:normal;color:#fff;background:#6b767c}
+#gab .hp-cab2 .hp-tit .hp-sxq.s1{background:var(--sec-1)}#gab .hp-cab2 .hp-tit .hp-sxq.s2{background:var(--sec-2)}#gab .hp-cab2 .hp-tit .hp-sxq.s3{background:var(--sec-3)}#gab .hp-cab2 .hp-tit .hp-sxq.s4{background:var(--sec-4)}
+html[data-tema=escuro] #gab .hp-cab2 .hp-tit .hp-sxq{color:#0a1821}
+#gab#gab .hp-cab2 .hp-tit>span{font:600 17px/1.3 var(--p53-serif,Georgia,'Times New Roman',serif)!important;letter-spacing:0}
+#gab#gab .hp-cab2 .hp-l1 .pc-cnj{font-size:16px!important}
+#gab .hp-cab2 .hp-pjic{display:inline-flex;align-items:center;gap:2px;flex:none}
+#gab .hp-cab2 .hp-pjic>button{all:unset;cursor:pointer;display:inline-grid;place-items:center;width:24px;height:24px;border-radius:4px;color:var(--cmt-green,#235a55)}
+#gab .hp-cab2 .hp-pjic>button:hover,#gab .hp-cab2 .hp-pjic>button:focus-visible{background:color-mix(in srgb,var(--cmt-green,#235a55) 10%,transparent)}
+#gab .hp-cab2 .hp-pjic>button.err{color:#a8322a}
+#gab .hp-cab2 .hp-pjic>button[disabled]{opacity:.45;cursor:progress}
+/* etiqueta da classe no padrão pedido: cinza claro, letra mono escura, borda fina; a parte do tipo de julgamento varia pela fase */
+html body #gab#gab .hp-cab2 .hp-tg2 b,html body #gab#gab .hp.hp-pr .hp-cab2 .hp-tg2 b{background:#eef0f0!important;color:#203b39!important;border:1px solid #cfd5d7;border-right:0;padding:3px 7px!important;font:600 11px/1 var(--c2-mono,ui-monospace,monospace)!important;letter-spacing:.02em!important}
+html[data-tema=escuro] body #gab#gab .hp-cab2 .hp-tg2 b,html[data-tema=escuro] body #gab#gab .hp.hp-pr .hp-cab2 .hp-tg2 b{background:#1d3542!important;color:#dfe6ea!important;border-color:#2f4a58}
+/* 0.88.28 (pedido do gestor) · a decisão de cada aba (Triagem: Encaminhamento; Julgamento: Decisão) colada à faixa das abas, como o rodapé dela:
+   sem número, fundo do papel, borda contínua; as seções seguintes, numeradas de 1, ficam numa hierarquia abaixo */
+html body #gab#gab .hp-body>.hp-sec.hp-sec-prin,html body #gab#gab .hp-body>section.hp-sec-prin{margin:0 0 14px!important;padding:10px 12px 12px!important;border:1px solid var(--hp-faixa-l,#e3e6e7)!important;border-top:0!important;border-radius:0 0 6px 6px!important;background:var(--hp-card,#fff)!important;box-shadow:none!important}
+html body #gab#gab .hp-body>.hp-sec.hp-sec-prin>h3{margin:0 0 8px!important;padding:0!important;font:600 9px/1.2 var(--c2-mono,ui-monospace,monospace)!important;letter-spacing:.14em!important;text-transform:uppercase;color:var(--p53-gold,#a57829)!important;border:0!important;background:none!important}
+html body #gab#gab .hp-body>.hp-sec.hp-sec-prin>h3>em{display:none!important}
+html body #gab#gab .hp-body>.hp-sec.hp-sec-prin>.hp-dec-c,html body #gab#gab .hp-body>.hp-sec.hp-sec-prin>.gr{margin-top:0}
+html body #gab#gab .hp-body>.hp-sec:not(.hp-sec-prin)>h3{font-size:10px}
+html[data-tema=escuro] body #gab#gab .hp-body>.hp-sec.hp-sec-prin{background:#10222e!important;border-color:#24404f!important}
+
+/* 0.88.28 · as pessoas (minuta e correção/revisão; triagem e acompanhamento) na linha das etapas, compactas como estavam na faixa */
+html body #gab#gab .hp-cab2 .hp-et-pess>.hp-pess2{display:inline-flex!important;align-items:center;gap:6px;margin:0 0 0 auto!important;padding:0!important;border:0!important;background:none!important;grid-template-columns:none!important;font:inherit!important;letter-spacing:0!important;text-transform:none!important}
+html body #gab#gab .hp-cab2 .hp-et-pess>.hp-pess2 .hp-pp{display:inline-flex!important;align-items:center;gap:4px;min-height:0!important;padding:1px 6px 1px 2px!important;border:1px solid var(--hp-linha,#d8d3c6)!important;border-radius:2px!important;background:var(--hp-card,#fff)!important;box-shadow:none!important}
+html body #gab#gab .hp-cab2 .hp-et-pess>.hp-pess2 .hp-av{width:16px!important;height:16px!important;min-width:16px;font:700 8px/16px Inter,system-ui,sans-serif!important;border-radius:2px!important}
+html body #gab#gab .hp-cab2 .hp-et-pess>.hp-pess2 .gf{display:inline-flex!important;flex-direction:row!important;align-items:center;gap:4px;margin:0!important;padding:0!important;border:0!important;background:none!important}
+html body #gab#gab .hp-cab2 .hp-et-pess>.hp-pess2 .gf .gl{font:600 8.5px/1 var(--c2-mono,ui-monospace,monospace)!important;letter-spacing:.1em!important;text-transform:uppercase;margin:0!important}
+html body #gab#gab .hp-cab2 .hp-et-pess>.hp-pess2 .gf :is(input,select){height:20px!important;min-height:0!important;width:auto!important;max-width:110px;padding:0 2px!important;border:0!important;background:transparent!important;font:600 11px Inter,system-ui,sans-serif!important;color:var(--hp-tinta,#203b39)!important;box-shadow:none!important}
+html body #gab#gab .hp-cab2 .hp-et-pess>.hp-pess2{flex:0 1 auto;min-width:0}
+html body #gab#gab .hp-cab2 .hp-et-pess>.hp-pess2 .hp-pp{width:auto!important;flex:0 1 auto!important;max-width:150px;min-width:0}
+html body #gab#gab .hp-cab2 .hp-et-pess>.hp-pess2 .gf{min-width:0}
+html body #gab#gab .hp-cab2 .hp-et-pess>.hp-pess2 .gf :is(input,select){max-width:80px;text-overflow:ellipsis}
+html body #gab#gab .hp-cab2 .hp-et-pess>.hp-pess2 .hp-pp{height:22px!important;box-sizing:border-box}
+#gab .hp-cab2 .hp-et-pess{margin:6px 0 12px}
+/* a marca de cada campo da frente na borda de cima, como legenda, sem cobrir o texto */
+#gab#gab .hp-cab2 .hp-fdet{gap:9px;margin-top:12px}
+#gab#gab .hp-cab2 .hp-fd textarea{padding:7px 10px 6px}
+#gab#gab .hp-cab2 .hp-fd .hp-fd-k{top:-5px;right:auto;left:9px;padding:0 4px;background:var(--hp-card,#fff);line-height:9px;opacity:1}
+html[data-tema=escuro] #gab#gab .hp-cab2 .hp-fd .hp-fd-k{background:#10222e}
+#gab#gab .hp-cab2 .hp-card>.hp-hd{max-height:none!important;overflow:visible!important}

@@ -191,5 +191,28 @@
   function tela(cfg) { TELA = !!(cfg && cfg.telaPje === true); observar(TELA); agendar(); }
   try { chrome.storage.local.get('muta-prazos').then(function (o) { tela(o && o['muta-prazos']); }, function () {}); } catch (e) {}
   try { chrome.storage.onChanged.addListener(function (ch, area) { if (area === 'local' && ch['muta-prazos']) tela(ch['muta-prazos'].newValue || {}); }); } catch (e) {}
+  /* 0.88.27 (pedido do gestor) · do prontuário: abre a tarefa do processo e põe o número na pesquisa da lista do PJe (só navega e pesquisa) */
+  function nrm(t) { return String(t || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/\s+/g, ' ').trim(); }
+  function visivel(e) { var r = e.getBoundingClientRect(); return r.width > 0 && r.height > 0; }
+  function campoBusca() { return Array.prototype.find.call(document.querySelectorAll('input[type=text],input[type=search],input:not([type])'), function (i) { return visivel(i) && /n[uú]mero|processo|pesquis|busca/i.test([i.placeholder, i.getAttribute('aria-label'), i.title, i.name, i.id].join(' ')); }); }
+  function buscar(num) {
+    return new Promise(function (ok) { var t0 = Date.now(); (function tenta() {
+      var i = campoBusca(); if (!i) { if (Date.now() - t0 < 9000) return setTimeout(tenta, 400); return ok({ ok: true, aviso: 'tarefa aberta; a pesquisa da lista não foi achada' }); }
+      i.focus(); var set = Object.getOwnPropertyDescriptor(HTMLInputElement.prototype, 'value').set; set.call(i, num);
+      ['input', 'change'].forEach(function (t) { i.dispatchEvent(new Event(t, { bubbles: true })); });
+      ['keydown', 'keypress', 'keyup'].forEach(function (t) { i.dispatchEvent(new KeyboardEvent(t, { key: 'Enter', code: 'Enter', keyCode: 13, which: 13, bubbles: true })); });
+      ok({ ok: true });
+    })(); });
+  }
+  function irTarefa(tarefa, num) {
+    var alvo = nrm(tarefa), cands = [];
+    Object.keys(EST || {}).forEach(function (k) { (EST[k] || []).forEach(function (it) { cands.push(it); }); });
+    var it = alvo && cands.find(function (x) { return nrm(x.nome || x.t || (x.el && x.el.textContent)).indexOf(alvo) === 0; });
+    var el = it ? (it.alvo || it.el) : null;
+    if (!el && alvo) el = Array.prototype.find.call(document.querySelectorAll('a,span,div,li,button'), function (e) { return e.children.length < 4 && visivel(e) && nrm(e.textContent).indexOf(alvo) === 0; });
+    if (el) { try { el.click(); } catch (e) {} }
+    return buscar(num).then(function (r) { if (!el) r.aviso = (alvo ? 'tarefa "' + tarefa + '" não achada na lista; ' : '') + 'pesquisa feita na tela aberta'; return r; });
+  }
+  try { chrome.runtime.onMessage.addListener(function (msg, _s, responder) { if (!msg || msg.tipo !== 'hero-ir-tarefa' || window.top !== window && !document.querySelector('input')) return; irTarefa(msg.tarefa, msg.numero).then(responder); return true; }); } catch (e) {}
   window.MutaTarefas = { aplicar: aplicar, grupoDe: grupoDe, linha: linha };
 })();

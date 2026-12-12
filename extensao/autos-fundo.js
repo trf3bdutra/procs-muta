@@ -41,5 +41,18 @@
     abrirAutos(msg.numero, msg.tarefa, msg.ler).then(responder);
     return true;
   });
+  /* 0.88.27 (pedido do gestor) · abrir a tarefa do processo no PJe e já buscar o número dele na pesquisa da lista: a aba do PJe vem
+     para a frente e o content script da lista (tarefas-pje.js › irTarefa) clica na tarefa e preenche a busca. Só navega e pesquisa. */
+  chrome.runtime.onMessage.addListener(function (msg, _s, responder) {
+    if (!msg || msg.tipo !== 'hero-ir-tarefa') return;
+    chrome.tabs.query({ url: 'https://pje2g.trf3.jus.br/*' }).then(function (abas) {
+      if (!abas || !abas.length) throw new Error('abra o PJe numa aba e entre com o seu login');
+      var a = abas.find(function (t) { return /\/Painel\/painel|painel/i.test(t.url || ''); }) || abas[0];
+      return chrome.tabs.update(a.id, { active: true }).then(function () { return chrome.windows.update(a.windowId, { focused: true }).catch(function () {}); }).then(function () {
+        return chrome.tabs.sendMessage(a.id, { tipo: 'hero-ir-tarefa', numero: fmt(String(msg.numero || '').replace(/\D/g, '')), tarefa: msg.tarefa || '' });
+      });
+    }).then(function (r) { responder(r || { ok: false, erro: 'a lista de tarefas do PJe não respondeu' }); }, function (e) { responder({ ok: false, erro: e.message || String(e) }); });
+    return true;
+  });
   self.HeroAutos = { abrirAutos: abrirAutos };
 })();
