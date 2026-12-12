@@ -6,7 +6,7 @@
   "arquivo": "acervo/fonte.json",
   "chave": "processo"
  },
- "atualizado_em": "2026-12-12T06:30:45.237Z",
+ "atualizado_em": "2026-12-12T07:15:51.605Z",
  "registros": [
   {
    "processo": "0000011-75.2025.4.03.6000",
@@ -78689,7 +78689,7 @@
     "Responsável": "",
     "Próxima ação": "Decisão monocrática",
     "Observações": "",
-    "atualizado_em": "2026-12-12T06:04:16.974Z",
+    "atualizado_em": "2026-12-12T07:15:51.605Z",
     "Origem - Juízo": "Vara Federal de Dourados",
     "Recursos": [
      {
@@ -78724,6 +78724,21 @@
     "Autos - Peças essenciais sem texto": "",
     "Outras peças": [
      {
+      "tipo": "Contrarrazões (P CONTRARRAZÕES 3318660264 EM 03/08/2026 16:23:47)",
+      "ids": "390350834",
+      "data": "2026-08-03"
+     },
+     {
+      "tipo": "Contrarrazões (P CONTRARRAZÕES 3309159093 EM 29/07/2026 18:13:18)",
+      "ids": "389437935",
+      "data": "2026-07-29"
+     },
+     {
+      "tipo": "Contraminuta",
+      "ids": "389232849",
+      "data": "2026-07-28"
+     },
+     {
       "tipo": "Decisão",
       "ids": "385908755",
       "data": "2026-07-13"
@@ -78734,14 +78749,34 @@
       "data": "2026-07-01"
      },
      {
+      "tipo": "Comprovante de Recolhimento de Preparo (ANEXO PREPARO PAGTESOURO)",
+      "ids": "383782893",
+      "data": "2026-07-01"
+     },
+     {
+      "tipo": "Despacho",
+      "ids": "381391124",
+      "data": "2026-06-20"
+     },
+     {
       "tipo": "Petição intercorrente",
       "ids": "380881212",
+      "data": "2026-06-17"
+     },
+     {
+      "tipo": "Documentos Diversos (ANEXO PREPARO)",
+      "ids": "380885202",
       "data": "2026-06-17"
      },
      {
       "tipo": "Certidão",
       "ids": "380428493",
       "data": "2026-06-15"
+     },
+     {
+      "tipo": "Petição Inicial",
+      "ids": "380002265",
+      "data": "2026-06-12"
      }
     ]
    },
