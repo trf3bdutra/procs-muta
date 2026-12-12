@@ -66,7 +66,7 @@ test('Monitoramento › Pautas: pautas ativas do app e ligação com a sessão d
   assert.deepEqual({ ...ctx.MutaRonda.vinculo(A[0]) }, { id: '5123', origem: 'app' }, 'o id gravado na pauta vale primeiro');
   assert.deepEqual({ ...ctx.MutaRonda.vinculo(A[1]) }, { id: '7001', origem: 'local' });
   assert.deepEqual({ ...ctx.MutaRonda.vinculo(A[2]) }, { id: '5240', origem: 'visto' }, 'sessão aberta no Painel do magistrado com a mesma data');
-  assert.match(host.innerHTML, /Pauta atual/); assert.match(host.innerHTML, /Pautas seguintes/);
+  assert.match(host.innerHTML, /Pauta atual/); assert.match(host.innerHTML, /Outras pautas ativas/);
   const mon = ler('extensao/monitor.js');
   /* 0.83.6: o Monitoramento mostra só as pautas; as Chegadas vão para a Comunicação (#hn-cheg-slot em gestao.js) */
   assert.match(mon, /Recém-chegados ao gabinete/); assert.match(mon, /hn-ind/); assert.match(ler('extensao/gestao.js'), /hn-cheg-slot/);
@@ -160,4 +160,15 @@ test('Produção: Conformidade em Revisão e Gerador; Indicar dúvida e Encaminh
   assert.match(c, /if \(K\.acao\) rodape\(false\)/, 'abrir a ação fecha a Conformidade');
   assert.match(c, /'Dúvida · ' \+ c\.cnj/); assert.match(c, /ss\.api\('\/api\/pendencias', \{ method: 'POST'/);
   assert.doesNotMatch(c, /comandoRevisao\(caixa, r\.itens\)/);
+});
+
+/* 0.83.14 · Comunicação na pílula do cabeçalho; Monitoramento (ou Controle de pauta) no lugar de Diligências; Diligências no rodapé;
+   seletor da pauta de referência na aba Pautas, com o atalho para o Controle de pauta do Ex Officio */
+test('Cabeçalho e rodapé da HERO; pauta de referência no Monitoramento', () => {
+  const g = ler('extensao/gestao.js'), gb = ler('extensao/gabinete.js'), mon = ler('extensao/monitor.js'), r = ler('extensao/ronda.js');
+  assert.match(g, /var no=mon\?\['tab-mon','Monitoramento'\]:\['tab-pauta','Controle de pauta'\]/);
+  assert.match(g, /\['tab-pront','tab-min','tab-acervo'\]\.concat\(mon\?\['tab-pauta'\]:\[\]\)\.concat\(\['tab-dil'\]\)/, 'Diligências no rodapé');
+  assert.match(g, /document\.querySelector\('#tu-main \.hero-header-utilities'\)/); assert.match(gb, /if\(comBtn&&on\)utils\.appendChild\(comBtn\)/);
+  assert.match(mon, /data-mo-ref aria-label="Pauta de referência"/); assert.match(mon, /https:\/\/www\.gabinete-cmt\.com\/#controle:' \+ esc\(ref\)/);
+  assert.match(r, /function refDe\(A\)/); assert.match(r, /'Pauta de referência'/);
 });

@@ -19,7 +19,7 @@
   'use strict';
   var host = document.getElementById('mon-app');
   if (!host || !window.chrome || !chrome.storage) return;
-  var M = { fDel: '', sol: null, ped: null, cheg: [], lidos: {}, dec: {}, dias: 1, abrindo: {}, erro: {}, afastar: '', equipe: null, quem: null, salvando: false, msgQuem: '', vista: 'chegadas', quemAberto: false, nPautas: null, fechado: false, fichas: {}, lendoFichas: false, tarefa: '', duv: null, erroDuv: '' };
+  var M = { ref: '', fDel: '', sol: null, ped: null, cheg: [], lidos: {}, dec: {}, dias: 1, abrindo: {}, erro: {}, afastar: '', equipe: null, quem: null, salvando: false, msgQuem: '', vista: 'chegadas', quemAberto: false, nPautas: null, fechado: false, fichas: {}, lendoFichas: false, tarefa: '', duv: null, erroDuv: '' };
   try { var v0 = localStorage.getItem('hero-mon-vista'); if (v0 === 'pautas' || v0 === 'chegadas') M.vista = v0; } catch (e) {}
 
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
@@ -182,7 +182,8 @@
     if (!(window.MutaPerfil && MutaPerfil.monitor())) { duvHost.innerHTML = ''; return; }
     if (M.erroDuv) { duvHost.innerHTML = '<p class="status err">' + esc(M.erroDuv) + '</p>'; return; }
     if (!M.duv) { duvHost.innerHTML = '<p class="muted mo-vz">Lendo as deliberações e solicitações das pautas ativas…</p>'; return; }
-    var L = linhasDelib(), n = {}; L.forEach(function (x) { n[x.c] = (n[x.c] || 0) + 1; });
+    var ref = refAtual(window.MutaRonda ? MutaRonda.ativas() : []);
+    var L = linhasDelib().filter(function (x) { return !ref || !x.sessao || x.sessao === ref; }), n = {}; L.forEach(function (x) { n[x.c] = (n[x.c] || 0) + 1; });
     var chip = function (c) { return '<button type="button" class="md-c md-c-' + c[2] + (n[c[0]] ? '' : ' z') + '" data-md="' + c[0] + '" aria-pressed="' + (M.fDel === c[0]) + '" title="' + c[1] + '"><b>' + (n[c[0]] || 0) + '</b><span>' + CURTO[c[0]] + '</span></button>'; };
     var V = M.fDel ? L.filter(function (x) { return x.c === M.fDel; }) : L, ROT = {}; CATS.forEach(function (c) { ROT[c[0]] = c[1]; });
     /* uma faixa só: os sete números lado a lado, Deliberações (4) | Solicitações (3), como a faixa de números do Controle de pauta */
@@ -214,11 +215,21 @@
     var r = document.getElementById('ronda-app'); if (r && window.MutaPerfil && MutaPerfil.monitor()) r.hidden = M.vista !== 'pautas';
     host.hidden = M.vista !== 'chegadas';
   }
+  function refAtual(A) {
+    if (!M.ref) { try { M.ref = localStorage.getItem('hero-mon-ref') || ''; } catch (e) {} }
+    var ok = A.some(function (x) { return x.date === M.ref; });
+    return ok ? M.ref : (A[0] ? A[0].date : '');
+  }
   function pintarAbas() {
     if (!(window.MutaPerfil && MutaPerfil.monitor())) { tabs.innerHTML = ''; return; }
     var L = listaTodas(), urg = L.filter(function (x) { return x.urg; }).length;
     var seg = function (v, rot, n, extra) { return '<button type="button" role="tab" data-mo-v="' + v + '" aria-selected="' + (M.vista === v) + '">' + rot + (n == null ? '' : ' <span class="mo-n">' + n + '</span>') + (extra || '') + '</button>'; };
-    tabs.innerHTML = '<div class="mo-vistas" role="tablist" aria-label="O que monitorar">' + seg('chegadas', 'Chegadas', L.length, urg ? ' <span class="mo-n mo-n-urg">' + urg + ' urg.</span>' : '') + seg('pautas', 'Pautas', M.nPautas) + '</div>' +
+    /* 0.83.14: na aba Pautas, o seletor da pauta de referência e o atalho para ela no Controle de pauta do Ex Officio */
+    var A = window.MutaRonda && MutaRonda.ativas ? MutaRonda.ativas() : [], ref = refAtual(A);
+    var refHtml = M.vista === 'pautas' && A.length ? '<span class="mo-ref"><select data-mo-ref aria-label="Pauta de referência" title="Pauta de referência">' +
+      A.map(function (x) { return '<option value="' + esc(x.date) + '"' + (x.date === ref ? ' selected' : '') + '>' + esc(x.date.split('-').reverse().slice(0, 2).join('/')) + (x.naoPublicada ? ' · não publ.' : '') + '</option>'; }).join('') +
+      '</select><a class="mo-ref-a" href="https://www.gabinete-cmt.com/#controle:' + esc(ref) + '" target="_blank" rel="noopener" title="Abrir esta pauta no Controle de pauta do Ex Officio" aria-label="Abrir esta pauta no Controle de pauta do Ex Officio"><svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4l-9 9"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a></span>' : '';
+    tabs.innerHTML = '<div class="mo-vistas" role="tablist" aria-label="O que monitorar">' + seg('chegadas', 'Chegadas', L.length, urg ? ' <span class="mo-n mo-n-urg">' + urg + ' urg.</span>' : '') + '<div class="mo-tabc">' + seg('pautas', 'Pautas', M.nPautas) + refHtml + '</div></div>' +
       (gestorReal() ? '<button type="button" class="lnk mo-quem-b" data-mo-q aria-expanded="' + M.quemAberto + '">Quem vê</button>' : '') + (M.quemAberto ? quemHtml() : '');
   }
   function pintar() {
@@ -256,6 +267,12 @@
     if (M.vista === 'pautas') { if (window.MutaRonda) MutaRonda.abrir(); if (window.MutaPauta) setTimeout(function () { MutaPauta.abrir(); }, 0); lerDuvidas(); }
     else { carregar(); }
   }
+  tabs.addEventListener('change', function (e) {
+    var sel = e.target.closest && e.target.closest('[data-mo-ref]'); if (!sel) return;
+    M.ref = sel.value; try { localStorage.setItem('hero-mon-ref', M.ref); } catch (er) {}
+    if (window.MutaRonda && MutaRonda.ref) MutaRonda.ref(M.ref);
+    pintarAbas(); pintarDuv(); pintarRadar();
+  });
   tabs.addEventListener('click', function (e) {
     var b = e.target.closest && e.target.closest('[data-mo-v],[data-mo-q]'); if (!b) return;
     if (b.dataset.moV) return irVista(b.dataset.moV);
@@ -303,7 +320,9 @@
     avisar();
   });
   document.addEventListener('hero:perfil', function () { pintar(); pintarDuv(); });
-  document.addEventListener('hero:pautas', function (e) { pintarRadar(); var n = e.detail && e.detail.n; if (n === M.nPautas) return; M.nPautas = n; pintarAbas(); if (M.vista === 'pautas' && M.duv === null) lerDuvidas(); });
+  document.addEventListener('hero:pautas', function (e) {
+    if (window.MutaRonda && MutaRonda.ref) { var A = MutaRonda.ativas(), r = refAtual(A); if (r && MutaRonda.ref() !== r) { MutaRonda.ref(r); return; } }
+    pintarRadar(); if (M.vista === 'pautas') pintarAbas(); var n = e.detail && e.detail.n; if (n === M.nPautas) return; M.nPautas = n; pintarAbas(); if (M.vista === 'pautas' && M.duv === null) lerDuvidas(); });
 
   function lerQuem() {
     if (!gestorReal() || M.equipe || !ses() || !ses().api) return;

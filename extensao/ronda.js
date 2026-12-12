@@ -12,7 +12,7 @@
   var host = document.getElementById('ronda-app');
   if (!host || !window.chrome || !chrome.runtime || !chrome.storage) return;
   var URL_SESSAO = 'https://pje2g.trf3.jus.br/pje/Painel/painel_usuario/sessao.seam?idsess_=';
-  var R = { diverg: {}, itens: {}, atual: {}, msgEst: {}, parcial: {}, prog: {}, tar: {}, rodTar: {}, erroTar: {}, cal: null, lendo: false, erroCal: '', sessoes: {}, vinc: {}, res: {}, rodando: {}, erro: {}, msg: {}, editar: '', abertas: {}, outro: '' };
+  var R = { ref: '', diverg: {}, itens: {}, atual: {}, msgEst: {}, parcial: {}, prog: {}, tar: {}, rodTar: {}, erroTar: {}, cal: null, lendo: false, erroCal: '', sessoes: {}, vinc: {}, res: {}, rodando: {}, erro: {}, msg: {}, editar: '', abertas: {}, outro: '' };
 
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
   function hora(iso) { if (!iso) return ''; var d = new Date(iso); return isNaN(d) ? '' : d.toLocaleString('pt-BR', { day: '2-digit', month: '2-digit', hour: '2-digit', minute: '2-digit' }); }
@@ -303,10 +303,12 @@
       '<table class="rd-tab"><thead><tr><th>Item</th><th>Processo</th><th>App</th><th>PJe</th><th></th></tr></thead><tbody>' + atu.concat(conf, ok).map(linha).join('') + '</tbody></table>' +
       (E.length > atu.length + conf.length + ok.length ? '<p class="muted rd-meta">' + (E.length - atu.length - conf.length - ok.length) + ' processos da pauta não apareceram na ronda.</p>' : '') + '</details>';
   }
+  /* 0.83.14 · pauta de referência (seletor da aba Pautas do Monitoramento); sem escolha, a mais próxima */
+  function refDe(A) { return A.find(function (x) { return x.date === R.ref; }) || A[0]; }
   /* 0.83.13 · radar da pauta atual para a faixa do pé do Monitoramento › Pautas (monitor.js › pintarRadar) */
   function radar() {
     var A = ativas(); if (!A.length) return null;
-    var s = A[0], v = vinculo(s), E = estadoLinhas(s), I = R.itens[s.date];
+    var s = refDe(A), v = vinculo(s), E = estadoLinhas(s), I = R.itens[s.date];
     var o = { date: s.date, total: I ? I.lista.length : (s.processos || s.previa || 0), ronda: !!E, sem: 0, com: 0, lib: 0, atu: 0, conf: 0, rodando: !!(R.rodTar[s.date] || (v && R.rodando[v.id])) };
     (E || []).forEach(function (e) { if (e.pje === 'sem voto') o.sem++; else if (e.pje === 'com voto') o.com++; else if (e.pje === 'liberado') o.lib++; if (e.campos) o.atu++; if (e.conferir) o.conf++; });
     return o;
@@ -348,11 +350,11 @@
     else if (R.erroCal) h += '<p class="status err">' + esc(R.erroCal) + '</p>';
     else if (!A.length) h += '<p class="muted">Nenhuma pauta ativa no aplicativo: nenhuma sessão de hoje em diante com pauta ou prévia.</p>';
     else {
-      var cur = A[0];
-      h += '<div class="rd-atual"><span class="rd-eb">Pauta atual</span><div class="rd-tit"><b>' + esc(dataBr(cur.date)) + '</b><span class="muted">' + infoPauta(cur) + '</span></div>' +
+      var cur = refDe(A), outras = A.filter(function (x) { return x !== cur; });
+      h += '<div class="rd-atual"><span class="rd-eb">' + (cur === A[0] ? 'Pauta atual' : 'Pauta de referência') + '</span><div class="rd-tit"><b>' + esc(dataBr(cur.date)) + '</b><span class="muted">' + infoPauta(cur) + '</span></div>' +
         corpoPauta(cur) + '</div>';
-      if (A.length > 1) {
-        h += '<div class="rd-seg"><span class="rd-eb">Pautas seguintes</span>' + A.slice(1).map(function (s) {
+      if (outras.length) {
+        h += '<div class="rd-seg"><span class="rd-eb">Outras pautas ativas</span>' + outras.map(function (s) {
           var v = vinculo(s);
           return '<details class="rd-p" data-rd-p="' + esc(s.date) + '"' + (R.abertas[s.date] ? ' open' : '') + '><summary><b>' + esc(dataBr(s.date)) + '</b><span class="muted">' + esc(emDias(s.date)) +
             (s.processos ? ' · ' + s.processos + ' proc.' : s.previa ? ' · prévia ' + s.previa : '') + (s.naoPublicada ? ' · não publicada' : '') + '</span>' + resumoCurto(v && v.id) + '</summary>' + corpoPauta(s) + '</details>';
@@ -393,7 +395,7 @@
 
   window.MutaRonda = {
     abrir: function () { return lerLocal().then(lerCal); }, rondar: rondar, vincular: vincular, pintar: pintar,
-    ativas: ativas, radar: radar, vinculo: vinculo, estado: function () { return R; }
+    ativas: ativas, radar: radar, ref: function (d) { if (d != null) { R.ref = d; pintar(); } return R.ref; }, vinculo: vinculo, estado: function () { return R; }
   };
   lerLocal().then(pintar);
 })();

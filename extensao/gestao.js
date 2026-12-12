@@ -26,24 +26,36 @@
   function pode(q) { return q.on && (q.gestor || q.des); }
   function copiaBtn(n) { return n ? '<button type="button" class="gx-k" data-gx-copia="' + esc(n) + '" title="Copiar o número">' + esc(n) + '</button>' : ''; }
 
-  /* Reaproveita os botões reais e seus contadores, sem clonagem ou duplicação. */
+  /* Reaproveita os botões reais e seus contadores, sem clonagem ou duplicação.
+     0.83.14 (pedido do gestor): a Comunicação vai para a pílula do cabeçalho (com o modo noturno e o perfil), como ícone
+     com o número; no lugar de Diligências fica o Monitoramento (quem o vê) ou o Controle de pauta (quem não vê); as
+     Diligências descem para o rodapé, no lugar do Monitoramento. */
   function gestaoNaFaixa(q){
     var slot=$('tu-gestao'),faixa=$('pv-nav-main'),topo=$('topo-u'),aside=document.querySelector('.layout>aside>.nav');
     if(!slot||!topo||!aside)return;
     if(!faixa){faixa=document.createElement('div');faixa.id='pv-nav-main';faixa.className='pv-nav-row';}
     faixa.setAttribute('role','tablist');faixa.setAttribute('aria-label','Ferramentas processuais');
     if(faixa.parentNode!==aside)aside.appendChild(faixa);
-    ['tab-pront','tab-min','tab-acervo','tab-pauta','tab-mon'].forEach(function(id){var b=$(id);if(b)faixa.appendChild(b);});
+    var mon=!!(window.MutaPerfil&&MutaPerfil.monitor&&MutaPerfil.monitor());
+    ['tab-pront','tab-min','tab-acervo'].concat(mon?['tab-pauta']:[]).concat(['tab-dil']).forEach(function(id){var b=$(id);if(b)faixa.appendChild(b);});
     var divisor=faixa.querySelector('.pv-nav-divider');if(divisor)divisor.remove();
     if(slot.parentNode!==topo)topo.appendChild(slot);
-    [['tab-del','Comunicação'],['tab-dil','Diligências'],['tab-urg','Urgências']].forEach(function(x){
+    var no=mon?['tab-mon','Monitoramento']:['tab-pauta','Controle de pauta'];
+    [no,['tab-urg','Urgências']].forEach(function(x){
       var b=$(x[0]);if(!b)return;slot.appendChild(b);
       b.title=x[1];b.setAttribute('aria-label',x[1]);
     });
+    /* no cabeçalho o rótulo é por extenso; no rodapé volta o curto */
+    var pa=$('tab-pauta'),lb=pa&&pa.querySelector('.nav-text b');if(lb){if(!lb.dataset.curto)lb.dataset.curto=lb.textContent;lb.textContent=mon?lb.dataset.curto:'Controle de pauta';}
+    if(mon){var tm=$('tab-mon');if(tm&&tm.parentNode!==slot)slot.insertBefore(tm,slot.firstChild);}
+    var dil=$('tab-dil');if(dil){dil.title='Diligências';dil.setAttribute('aria-label','Diligências');}
+    var com=$('tab-del'),ut=document.querySelector('#tu-main .hero-header-utilities');
+    if(com){com.title='Comunicação';com.setAttribute('aria-label','Comunicação');com.classList.add('tu-com');if(ut&&q.on){if(com.parentNode!==ut)ut.insertBefore(com,ut.firstChild&&ut.firstChild.classList&&ut.firstChild.classList.contains('hero-cmt-shortcut')?ut.firstChild.nextSibling:ut.firstChild);}else if(com.parentNode!==slot)slot.appendChild(com);}
     slot.hidden=!q.on;
     document.body.classList.remove('hero-gestao-rodape');
   }
 
+  document.addEventListener('hero:perfil',function(){gestaoNaFaixa(quem());});
   /* ---------- visibilidade das abas ---------- */
   function mostrar() {
     var q = quem(), dil = $('tab-dil'), del = $('tab-del'), urg = $('tab-urg'), ctl = $('tab-ctl'), pa = $('tab-pauta');
