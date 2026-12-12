@@ -186,14 +186,13 @@ function abrirAba(i,escolha){
   /* 0.82.17: o botão Pauta abre o Controle de pauta do site (gabinete-cmt.com/#controle); Solicitações e Sustentações ficam no Monitoramento */
   if(NOMES[i]==='pauta'){var up=((window.Muta&&Muta.SITE)||'https://gabinete-cmt.com')+'/#controle';try{if(window.chrome&&chrome.tabs&&chrome.tabs.create){chrome.tabs.create({url:up});return;}}catch(e){}window.open(up,'_blank','noopener');return;}
   selectTab(mainTabs,i);var n=NOMES[i];
+  /* 0.87: o modo (Processo | Gabinete) segue a aba aberta; Diligências e Notificações não mudam o modo */
+  if(window.MutaGestao&&MutaGestao.modo){if(n==='gab'||n==='mon')MutaGestao.modo('gab');else if(['pront','min','ementario','par','modelos'].includes(n))MutaGestao.modo('proc');}
   var repTabs=$('hero-rep-header-tabs'),repOn=n==='ementario'||n==='par'||n==='modelos';
   if(repTabs){repTabs.hidden=!repOn;repTabs.querySelectorAll('[data-emd]').forEach(function(b){b.setAttribute('aria-selected',String(repOn&&b.dataset.emd===n));});if(repOn&&window.MutaFontes&&window.MutaFontes.pintarTabs)window.MutaFontes.pintarTabs();}
   document.body.classList.toggle('hero-gestao-ativa',['dil','del','urg','gab'].includes(n));
   /* 0.47: Parágrafos-padrão é sub-aba do Ementário: a barra mantém o Ementário marcado */
   if(n==='par'||n==='modelos'){var te=$('tab-acervo');if(te)te.setAttribute('aria-selected','true');}
-  /* 0.84: as Chegadas e a Pauta (#panel-mon) são subabas do Gabinete: o botão Gabinete fica marcado */
-  /* 12/12/2026: o Monitoramento voltou a ser botão próprio do cabeçalho; só quem não o tem lá (fora do cabeçalho) marca o Gabinete */
-  if(n==='mon'){var tm=$('tab-mon'),tg=$('tab-gab');if(tg&&(!tm||tm.hidden||tm.classList.contains('tu-oculto')))tg.setAttribute('aria-selected','true');}
   if((n==='gab'||n==='mon')&&window.MutaPainelGab)window.MutaPainelGab.abrir(n);
   if(n==='pront'&&window.MutaGabinete){var g=window.MutaGabinete;g.render();}
   if(n==='ementario'&&window.MutaEmentario)window.MutaEmentario.abrir();

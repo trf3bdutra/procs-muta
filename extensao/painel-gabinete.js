@@ -40,25 +40,36 @@
   var MV = [['chegadas', 'Chegadas', 'Chegadas nas tarefas, com as urgências (tutelas e liminares)'], ['sens', 'Sensíveis', 'Casos sensíveis'], ['metas', 'Metas', 'Metas do CNJ'], ['sobr', 'Sobrestados', 'Sobrestados e suspensos'], ['mono', 'Monocráticas', 'Monocráticas terminativas: minutadas, assinadas e publicadas'], ['pautas', 'Votos e acórdãos', 'Votos e acórdãos: minutados, liberados e publicados, pela pauta']];
   function vista() { return aberto('panel-mon') ? ((window.MutaMonitor && MutaMonitor.vista && MutaMonitor.vista()) || 'chegadas') : G.dec ? 'del' : 'gab'; }
   function chegadas() { var L = mon() && MutaMonitor.lista ? MutaMonitor.lista() || [] : []; return { n: L.length, urg: L.filter(function (x) { return x.urg; }).length }; }
+  /* 0.87 (pedido do gestor): no modo Gabinete, três botões no rodapé — Calendário (#tab-gab), Chegadas e liberações (#tab-cl:
+     Chegadas, do Monitoramento, e Deliberações, do Gabinete) e Monitoramento (#tab-mon: Sensíveis · Metas · Sobrestados · Monocráticas ·
+     Votos e acórdãos). A linha das subabas mostra só as do grupo aberto; o botão do rodapé marcado é o do grupo. */
+  function grupo() { if (aberto('panel-mon')) return vista() === 'chegadas' ? 'cl' : 'mon'; if (aberto('panel-gab')) return G.dec ? 'cl' : 'cal'; return ''; }
   function modos() {
-    var q = quem(), v = vista(), c = chegadas(), nd = decN();
-    var G1 = pode(q) ? [['gab', 'Gabinete', 'Calendário, marcos e ausências'], ['del', 'Deliberações' + (nd.n ? ' ' + nd.n : ''), 'Deliberações da pauta e decisões a assinar' + (nd.u ? ', ' + nd.u + ' com urgência' : '')]] : [];
-    var G2 = mon() ? MV.map(function (x) { return x[0] === 'chegadas' ? [x[0], x[1] + (c.n ? ' ' + c.n : ''), c.n ? c.n + (c.n === 1 ? ' chegada' : ' chegadas') + (c.urg ? ', ' + c.urg + ' com urgência' : '') : x[2]] : x; }) : [];
-    var QV = { gab: 'o Gabinete', del: 'as Deliberações', chegadas: 'as Chegadas', sens: 'os Casos sensíveis', metas: 'as Metas', sobr: 'os Sobrestados', mono: 'as Monocráticas', pautas: 'os Votos e acórdãos' };
-    function linha(B, emMon) {
-      if (B.length < 2) return '';
-      var qOn = emMon ? !!(window.MutaMonitor && MutaMonitor.quemAberto && MutaMonitor.quemAberto()) : !!G.quem;
+    var q = quem(), v = vista(), c = chegadas(), nd = decN(), gr = grupo();
+    var CL = [], MO = [];
+    if (mon()) CL.push(['chegadas', 'Chegadas' + (c.n ? ' ' + c.n : ''), c.n ? c.n + (c.n === 1 ? ' chegada' : ' chegadas') + (c.urg ? ', ' + c.urg + ' com urgência' : '') : MV[0][2]]);
+    if (pode(q)) CL.push(['del', 'Deliberações' + (nd.n ? ' ' + nd.n : ''), 'Deliberações da pauta e decisões a assinar' + (nd.u ? ', ' + nd.u + ' com urgência' : '')]);
+    if (mon()) MO = MV.slice(1);
+    var QV = { gab: 'o Calendário', del: 'as Deliberações', chegadas: 'as Chegadas', sens: 'os Casos sensíveis', metas: 'as Metas', sobr: 'os Sobrestados', mono: 'as Monocráticas', pautas: 'os Votos e acórdãos' };
+    var B = gr === 'cl' ? CL : gr === 'mon' ? MO : [];
+    var html = '';
+    if (B.length) {
+      var emMon = aberto('panel-mon'), qOn = emMon ? !!(window.MutaMonitor && MutaMonitor.quemAberto && MutaMonitor.quemAberto()) : !!G.quem;
       var qb = q.gestor ? '<button type="button" role="tab" class="gb-ic" data-gb="quem" data-ic="1" aria-selected="false" aria-pressed="' + qOn + '" title="Quem vê ' + (QV[v] || 'esta subaba') + '">' + svg('<path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/>', 15) + '</button>' : '';
-      return B.map(function (b) { var bt = '<button type="button" role="tab" data-gb="' + b[0] + '" aria-selected="' + (v === b[0]) + '" title="' + esc(b[2]) + '"' + ((b[0] === 'chegadas' && c.urg) || (b[0] === 'del' && nd.u) ? ' data-urg="1"' : '') + '>' + esc(b[1]) + '</button>'; return (b[0] === 'pautas' || b[0] === 'del') ? bt + pautaSel() : bt; }).join('') + qb;
+      html = B.map(function (b) { var bt = '<button type="button" role="tab" data-gb="' + b[0] + '" aria-selected="' + (v === b[0]) + '" title="' + esc(b[2]) + '"' + ((b[0] === 'chegadas' && c.urg) || (b[0] === 'del' && nd.u) ? ' data-urg="1"' : '') + '>' + esc(b[1]) + '</button>'; return (b[0] === 'pautas' || b[0] === 'del') ? bt + pautaSel() : bt; }).join('') + qb;
     }
-    var h1 = linha(G1, false), h2 = linha(G2, true);
-    var n1 = $('gb-modos'); if (n1 && n1.innerHTML !== h1) n1.innerHTML = h1;
-    var n2 = $('gb-modos-m'); if (n2 && n2.innerHTML !== h2) n2.innerHTML = h2;
+    ['gb-modos', 'gb-modos-m'].forEach(function (id) { var n = $(id); if (n && n.innerHTML !== html) n.innerHTML = html; });
+    /* o botão do rodapé marcado é o do grupo */
+    if (gr) { var T = { cal: 'tab-gab', cl: 'tab-cl', mon: 'tab-mon' }; ['tab-gab', 'tab-cl', 'tab-mon'].forEach(function (id) { var t = $(id); if (t) { t.setAttribute('aria-selected', String(T[gr] === id)); t.tabIndex = T[gr] === id ? 0 : -1; } });
+      try { localStorage.setItem('hero-modo-gab-ult', gr); } catch (e) {}
+      if (gr === 'cl') G.clUlt = v; if (gr === 'mon') G.monUlt = v; }
+    else { var tc = $('tab-cl'); if (tc) tc.setAttribute('aria-selected', 'false'); }
     badge();
   }
   /* número no botão Gabinete do cabeçalho: as chegadas (vermelho com urgência), para quem vê o Monitoramento */
   function badge() {
-    var b = $('gab-badge'); if (!b) return;
+    var g0 = $('gab-badge'); if (g0) g0.hidden = true; /* 0.87: o número das chegadas fica em Chegadas e liberações */
+    var b = $('cl-badge'); if (!b) return;
     var c = chegadas(), n = c.urg || c.n;
     b.hidden = !n; b.textContent = n ? String(n) : ''; b.classList.toggle('tu-urg', !!c.urg);
     b.title = n ? (c.urg ? c.urg + ' chegada(s) com urgência' : c.n + ' chegada(s) hoje') : '';
@@ -71,12 +82,15 @@
   function ir(v) {
     if (v === 'quem') { if (aberto('panel-mon')) { if (MutaMonitor.quem) MutaMonitor.quem(); } else { G.quem = !G.quem; pintar(); } modos(); return; }
     if (v === 'dec') v = 'del';
-    if (v === 'gab' || v === 'del') { G.dec = v === 'del'; if (window.MutaAbas) MutaAbas.ir('gab'); pintar(); modos(); return; }
+    if (v === 'gab' || v === 'del') { G.dec = v === 'del'; G.viaIr = true; try { if (window.MutaAbas) MutaAbas.ir('gab'); } finally { G.viaIr = false; } pintar(); modos(); return; }
     if (!mon()) return;
-    if (!aberto('panel-mon') && window.MutaAbas) MutaAbas.ir('mon');
+    if (!aberto('panel-mon') && window.MutaAbas) { G.viaIr = true; try { MutaAbas.ir('mon'); } finally { G.viaIr = false; } }
     if (MutaMonitor.ir) MutaMonitor.ir(v);
     modos();
   }
+  /* 0.87: Chegadas e liberações abre a última subaba do grupo (ou Chegadas, ou Deliberações para quem não vê o Monitoramento) */
+  function irCl() { var q = quem(), u = G.clUlt; if (u === 'del' && pode(q)) return ir('del'); if (mon()) return ir('chegadas'); if (pode(q)) return ir('del'); }
+  (function () { var t = $('tab-cl'); if (t) t.addEventListener('click', function (e) { e.preventDefault(); irCl(); }); })();
   ['gb-modos', 'gb-modos-m'].forEach(function (id) {
     var n = $(id); if (!n) return;
     n.addEventListener('click', function (e) { var b = e.target.closest && e.target.closest('[data-gb]'); if (b) ir(b.dataset.gb); });
@@ -84,8 +98,11 @@
   });
   /* aberto pela navegação (prontuario.js › abrirAba): quem só vê o Monitoramento vai direto às Chegadas */
   function abrir(n) {
+    if (G.viaIr) { modos(); return; }
     if (n === 'gab' && !pode(quem()) && mon()) { ir('chegadas'); return; }
-    if (n === 'gab') { pintar(); }
+    /* 0.87: o botão Calendário abre o calendário; o Monitoramento abre a última subaba dele (não as Chegadas, que ficam em Chegadas e liberações) */
+    if (n === 'gab') { G.dec = false; pintar(); }
+    if (n === 'mon' && mon() && vista() === 'chegadas' && MutaMonitor.ir) { MutaMonitor.ir(G.monUlt && G.monUlt !== 'chegadas' ? G.monUlt : 'sens'); }
     modos();
   }
 

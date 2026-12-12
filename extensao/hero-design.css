@@ -2928,3 +2928,56 @@ html body.hero-redesign-v53 #topo-u .hero-header-utilities>.tu-b{padding:0 5px!i
 #panel-mon[data-mon]:not([data-mon="pautas"]) #mon-delib,#panel-mon[data-mon]:not([data-mon="pautas"]) #mon-gerir,#panel-mon[data-mon]:not([data-mon="pautas"]) #mon-radar{display:none!important}
 .gbn-dec .gbn-dh{margin:12px 0 4px;font-size:9.5px;font-weight:650;letter-spacing:.12em;text-transform:uppercase;color:var(--p53-gold,#a57829)}
 .gbn-dec .gbn-dh:first-child{margin-top:2px}
+
+/* 0.87 · Diligências em ícone no cabeçalho, junto do sino (cópia das regras do #tab-del) */
+/* fim do bloco 0.83.13 */
+/* 0.83.14 · Comunicação como ícone na pílula do cabeçalho (com o número); Monitoramento ou Controle de pauta no lugar de Diligências */
+html body.hero-redesign-v53 #topo-u .hero-header-utilities>#tab-dil{all:unset;cursor:pointer;position:relative;display:grid!important;place-items:center;flex:0 0 24px!important;width:24px!important;height:23px!important;
+ border-radius:50%!important;color:var(--cmt-green,#235a55)}
+html body.hero-redesign-v53 #topo-u .hero-header-utilities>#tab-dil[hidden]{display:none!important}
+html body.hero-redesign-v53 #topo-u .hero-header-utilities>#tab-dil .nav-icon{display:grid;place-items:center;width:16px;height:16px;background:none;color:inherit}
+html body.hero-redesign-v53 #topo-u .hero-header-utilities>#tab-dil .nav-icon svg{width:15px;height:15px}
+html body.hero-redesign-v53 #topo-u .hero-header-utilities>#tab-dil .nav-text{position:static;width:auto;height:auto;overflow:visible}
+html body.hero-redesign-v53 #topo-u .hero-header-utilities>#tab-dil .nav-text small{display:none}
+html body.hero-redesign-v53 #topo-u .hero-header-utilities>#tab-dil .nav-text b{font-size:0;line-height:0;display:block}
+html body.hero-redesign-v53 #topo-u .hero-header-utilities>#tab-dil .nav-text b .conf-badge{position:absolute;top:-3px;right:-4px;font-size:8.5px;line-height:13px;min-width:13px;height:13px;padding:0 3px;border-radius:7px}
+html body.hero-redesign-v53 #topo-u .hero-header-utilities>#tab-dil:hover{background:var(--hover,#efece3)!important}
+html body.hero-redesign-v53 #topo-u .hero-header-utilities>#tab-dil[aria-selected=true]{background:var(--cmt-green,#235a55)!important;color:#fff}
+html body.hero-redesign-v53 #topo-u .hero-header-utilities>#tab-dil:focus-visible{outline:2px solid var(--cmt-gold,#a57829)}
+html[data-tema=escuro] body.hero-redesign-v53 #topo-u .hero-header-utilities>#tab-dil{color:#6eba8a}
+número dourado em quadro; aberto/ativo = verde com filete embaixo */
+html body.hero-redesign-v53 #topo-u .hero-header-utilities>#tab-dil{all:unset;box-sizing:border-box;cursor:pointer;position:relative;display:inline-flex!important;align-items:center;gap:6px;flex:none!important;
+ width:auto!important;height:34px!important;min-height:34px!important;padding:0 8px!important;border-radius:0!important;background:transparent!important;
+ color:var(--ex-i)!important;box-shadow:none!important}
+html body.hero-redesign-v53 #topo-u .hero-header-utilities>#tab-dil[hidden]{display:none!important}
+html body.hero-redesign-v53 #topo-u .hero-header-utilities>#tab-dil .nav-icon{display:none!important}
+html body.hero-redesign-v53 #topo-u .hero-header-utilities>#tab-dil .nav-text{display:block!important;position:static!important;width:auto!important;height:auto!important;overflow:visible!important}
+html body.hero-redesign-v53 #topo-u .hero-header-utilities>#tab-dil .nav-text small{display:none!important}
+html body.hero-redesign-v53 #topo-u .hero-header-utilities>#tab-dil .nav-text b{display:inline-flex!important;align-items:center;gap:6px;font:400 10.5px/1 var(--ex-mono)!important;letter-spacing:.1em!important;text-transform:uppercase;color:inherit!important;white-space:nowrap}
+html body.hero-redesign-v53 #topo-u .hero-header-utilities>#tab-dil .nav-text b .conf-badge{position:static!important;min-width:0!important;height:auto!important;border-radius:0!important;background:var(--ex-o2)!important;color:var(--ex-bd)!important;font:400 10.5px/1.3 var(--ex-mono)!important;letter-spacing:0!important;padding:1px 5px!important;font-style:normal}
+html body.hero-redesign-v53 #topo-u .hero-header-utilities>#tab-dil:hover{color:var(--ex-o2)!important;background:transparent!important}
+html body.hero-redesign-v53 #topo-u .hero-header-utilities>#tab-dil:is([aria-expanded=true],[aria-selected=true]){color:var(--ex-g)!important;background:transparent!important;box-shadow:inset 0 -2px 0 var(--ex-g)!important}
+html body.hero-redesign-v53 #topo-u .hero-header-utilities>#tab-dil:is([aria-expanded=true],[aria-selected=true]) .conf-badge{background:var(--ex-g)!important;color:var(--ex-p)!important}
+@media(max-width:420px){html body.hero-redesign-v53 #topo-u .hero-header-utilities>#tab-dil .nav-icon{display:grid!important;place-items:center;width:16px;height:16px;background:none!important;color:inherit}}
+@media(max-width:420px){html body.hero-redesign-v53 #topo-u .hero-header-utilities>#tab-dil .nav-text b{font-size:0!important;letter-spacing:0!important;gap:0}}
+@media(max-width:420px){html body.hero-redesign-v53 #topo-u .hero-header-utilities>#tab-dil .nav-text b .conf-badge{font-size:9.5px!important;padding:0 4px!important}}
+@media(max-width:420px){html body.hero-redesign-v53 #topo-u .hero-header-utilities>#tab-dil{padding:0 6px!important;gap:3px}}
+html body.hero-redesign-v53 #topo-u .hero-header-utilities>#tab-dil .nav-icon{display:grid!important;place-items:center;width:16px;height:16px}
+html body.hero-redesign-v53 #topo-u .hero-header-utilities>#tab-dil .nav-icon svg{width:16px;height:16px}
+html body.hero-redesign-v53 #topo-u .hero-header-utilities>#tab-dil .nav-text b{font-size:0!important;gap:0!important}
+html body.hero-redesign-v53 #topo-u .hero-header-utilities>#tab-dil .nav-text b .conf-badge{position:absolute!important;top:4px;right:1px;font-size:8.5px!important;line-height:12px!important;padding:0 3px!important;border-radius:6px!important;min-width:12px!important;text-align:center}
+html body.hero-redesign-v53 #topo-u .hero-header-utilities>#tab-dil{padding:0 6px!important}
+/* 0.87 · modos Processo | Gabinete (gestao.js › modo): a chave no cabeçalho e os botões do rodapé por modo; sem o nome no botão do perfil */
+html body.hero-redesign-v53 #topo-u .hero-header-utilities>#tab-dil{margin-right:-2px}
+html body:not(.hero-modo-gab) #pv-nav-main>button:is(#tab-gab,#tab-cl,#tab-mon):not([hidden]),
+html body.hero-modo-gab #pv-nav-main>button:is(#tab-pront,#tab-min,#tab-acervo):not([hidden]){display:none!important}
+html body #pv-nav-main>#hero-modo{display:flex!important;flex-direction:column;flex:0 0 auto!important;align-self:center;width:auto!important;min-width:max-content;border:1px solid var(--ex-l,#d8d3c6);border-radius:2px;overflow:hidden;background:var(--ex-w,#fff);margin:0 4px 0 6px}
+html body #pv-nav-main>#hero-modo[hidden]{display:none!important}
+html body #pv-nav-main>#hero-modo>button{all:unset;display:block;cursor:pointer;padding:0 7px;font:600 8.5px/17px ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.1em;text-transform:uppercase;white-space:nowrap;text-align:center;color:var(--ex-m,#5b666a)}
+html body #pv-nav-main>#hero-modo>button+button{border-top:1px solid var(--ex-l,#d8d3c6)}
+html body #pv-nav-main>#hero-modo>button[aria-pressed=true]{background:var(--cmt-green,#235a55);color:#fff}
+html body #pv-nav-main>#hero-modo>button:focus-visible{outline:2px solid var(--cmt-gold,#a57829);outline-offset:-2px}
+html[data-tema=escuro] body #pv-nav-main>#hero-modo{background:transparent;border-color:#1e3747}
+html[data-tema=escuro] body #pv-nav-main>#hero-modo>button[aria-pressed=true]{background:#6eba8a;color:#10222e}
+html body #topo-u .tu-profile-trigger:has(.tu-av) .tu-profile-name{display:none!important}
+html body #topo-u .tu-profile-trigger:has(.tu-av){gap:0!important;padding-inline:2px!important}

@@ -31,36 +31,61 @@
      com o número; no lugar de Diligências fica o Monitoramento (quem o vê) ou o Controle de pauta (quem não vê); as
      Diligências descem para o rodapé, no lugar do Monitoramento; quem vê o Monitoramento não tem o botão Pauta
      (chega ao Controle de pauta pelo Monitoramento › Pautas). */
+  /* 0.87 (pedido do gestor): dois modos, Processo e Gabinete, numa chave no cabeçalho; o modo decide os botões do rodapé —
+     Processo: Prontuário · Produção · Repertório; Gabinete: Calendário · Chegadas e liberações · Monitoramento. A chave fica no rodapé, antes dos botões. O modo segue a aba
+     aberta (prontuario.js › abrirAba chama MutaGestao.modo). As Diligências vão para o cabeçalho, em ícone, junto do sino. */
+  var MODO='proc';try{if(localStorage.getItem('hero-modo')==='gab')MODO='gab';}catch(e){}
+  function temGab(q){var mon=!!(window.MutaPerfil&&MutaPerfil.monitor&&MutaPerfil.monitor());return !!(q&&q.on&&(pode(q)||mon)&&!window.MUTA_WEB);}
+  function modo(m){
+    if(m!=='gab'&&m!=='proc')return MODO;
+    if(m==='gab'&&!temGab(quem()))m='proc';
+    MODO=m;try{localStorage.setItem('hero-modo',m);}catch(e){}
+    document.body.classList.toggle('hero-modo-gab',m==='gab');
+    /* os botões do outro modo saem do rodapé (estilo na linha: o rodapé tem regras de exibição fortes) */
+    ['tab-pront','tab-min','tab-acervo','tab-gab','tab-cl','tab-mon'].forEach(function(id,k){var b=$(id);if(!b)return;if((k<3)===(m==='gab'))b.style.setProperty('display','none','important');else b.style.removeProperty('display');});
+    var sw=$('hero-modo');if(sw)sw.querySelectorAll('[data-hero-modo]').forEach(function(b){b.setAttribute('aria-pressed',String(b.dataset.heroModo===m));});
+    return m;
+  }
+  function trocarModo(m){
+    if(m===MODO)return;
+    if(m==='gab'){var u='cal';try{u=localStorage.getItem('hero-modo-gab-ult')||'cal';}catch(e){}
+      if(u==='cl'&&$('tab-cl')&&!$('tab-cl').hidden)$('tab-cl').click();else if(u==='mon'&&$('tab-mon')&&!$('tab-mon').hidden)$('tab-mon').click();else if($('tab-gab')&&!$('tab-gab').hidden)$('tab-gab').click();else if($('tab-cl')&&!$('tab-cl').hidden)$('tab-cl').click();else if($('tab-mon'))$('tab-mon').click();}
+    else{var p=$('tab-pront');if(p)p.click();}
+  }
   function gestaoNaFaixa(q){
     var slot=$('tu-gestao'),faixa=$('pv-nav-main'),topo=$('topo-u'),aside=document.querySelector('.layout>aside>.nav');
     if(!slot||!topo||!aside)return;
     if(!faixa){faixa=document.createElement('div');faixa.id='pv-nav-main';faixa.className='pv-nav-row';}
     faixa.setAttribute('role','tablist');faixa.setAttribute('aria-label','Ferramentas processuais');
     if(faixa.parentNode!==aside)aside.appendChild(faixa);
-    var mon=!!(window.MutaPerfil&&MutaPerfil.monitor&&MutaPerfil.monitor());
-    ['tab-pront','tab-min','tab-acervo','tab-dil'].forEach(function(id){var b=$(id);if(b)faixa.appendChild(b);});
+    var mon=!!(window.MutaPerfil&&MutaPerfil.monitor&&MutaPerfil.monitor()),gab=temGab(q);
+    ['tab-pront','tab-min','tab-acervo','tab-gab','tab-cl','tab-mon'].forEach(function(id){var b=$(id);if(b&&(b.parentNode!==faixa||faixa.lastElementChild!==b))faixa.appendChild(b);});
     var divisor=faixa.querySelector('.pv-nav-divider');if(divisor)divisor.remove();
     if(slot.parentNode!==topo)topo.appendChild(slot);
-    var no=mon?['tab-mon','Monitoramento']:['tab-pauta','Controle de pauta'];
-    [no,['tab-urg','Urgências']].forEach(function(x){
-      var b=$(x[0]);if(!b)return;slot.appendChild(b);
-      b.title=x[1];b.setAttribute('aria-label',x[1]);
-    });
-    /* no cabeçalho o rótulo é por extenso; no rodapé volta o curto */
-    /* quem vê o Monitoramento chega ao Controle de pauta por ele (seletor da pauta e ↗ na aba Pautas): sem o botão Pauta */
+    /* a chave Processo | Gabinete (no rodapé), no lugar dos botões Gabinete e Monitoramento do cabeçalho */
+    var sw=$('hero-modo');
+    if(!sw){sw=document.createElement('div');sw.id='hero-modo';sw.className='hero-modo';sw.setAttribute('role','group');sw.setAttribute('aria-label','Versão do HERO');
+      sw.innerHTML='<button type="button" data-hero-modo="proc" aria-pressed="true" title="Processo: Prontuário, Produção e Repertório">Processo</button><button type="button" data-hero-modo="gab" aria-pressed="false" title="Gabinete: Calendário, Chegadas e liberações e Monitoramento">Gabinete</button>';
+      sw.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('[data-hero-modo]');if(b)trocarModo(b.dataset.heroModo);});}
+    /* 0.87 (pedido do gestor): a chave fica no rodapé, no começo da linha dos botões */
+    if(sw.parentNode!==faixa||faixa.firstChild!==sw)faixa.insertBefore(sw,faixa.firstChild);
+    sw.hidden=!gab;
+    ['tab-pauta','tab-urg'].forEach(function(id){var b=$(id);if(b&&b.parentNode!==slot)slot.appendChild(b);});
     var pa=$('tab-pauta'),lb=pa&&pa.querySelector('.nav-text b');if(pa)pa.hidden=!q.on||mon;if(lb)lb.textContent='Controle de pauta';
-    /* 12/12/2026 (pedido do gestor): o Monitoramento volta a ser botão do cabeçalho, ao lado do Gabinete, para o desenvolvedor e os designados */
-    if(mon){var tm=$('tab-mon');if(tm){tm.classList.remove('tu-oculto');tm.hidden=!q.on||!!window.MUTA_WEB;tm.title='Monitoramento';tm.setAttribute('aria-label','Monitoramento');var lb2=tm.querySelector('.nav-text b');if(lb2&&!/Monitoramento/.test(lb2.textContent))lb2.firstChild.textContent='Monitoramento ';}
-      /* 0.84 (pedido do gestor): Chegadas e Pauta saem do cabeçalho e viram subabas do Gabinete (painel-gabinete.js); o seletor da
-         sessão fica no alto da Pauta (monitor.js). Os botões de monitor.js › cabecalho seguem montados, mas fora da faixa. */
-      var cb=window.MutaMonitor&&MutaMonitor.cabecalho&&MutaMonitor.cabecalho();if(cb&&cb.parentNode)cb.parentNode.removeChild(cb);}
-    /* 0.84: o Gabinete (Desembargador, gestor e quem vê o Monitoramento) é o primeiro botão da faixa do cabeçalho */
-    var gb=$('tab-gab');if(gb){if(gb.parentNode!==slot||slot.firstChild!==gb)slot.insertBefore(gb,slot.firstChild);gb.title='Gabinete';gb.setAttribute('aria-label','Gabinete');gb.hidden=!(q.on&&pode(q))||!!window.MUTA_WEB;var tm2=$('tab-mon');if(mon&&tm2&&(tm2.parentNode!==slot||gb.nextSibling!==tm2))slot.insertBefore(tm2,gb.nextSibling);} /* 0.84.3: o prontuário do site (web.html, MUTA_WEB) não tem o Gabinete */
+    if(mon){var cb=window.MutaMonitor&&MutaMonitor.cabecalho&&MutaMonitor.cabecalho();if(cb&&cb.parentNode)cb.parentNode.removeChild(cb);}
+    /* botões do modo Gabinete, no rodapé */
+    var gb=$('tab-gab');if(gb){gb.title='Calendário do gabinete';gb.setAttribute('aria-label','Calendário');gb.hidden=!(q.on&&pode(q))||!!window.MUTA_WEB;}
+    var cl=$('tab-cl');if(cl){cl.title='Chegadas e liberações';cl.setAttribute('aria-label','Chegadas e liberações');cl.hidden=!gab;}
+    var tm=$('tab-mon');if(tm){tm.classList.remove('tu-oculto');tm.hidden=!(q.on&&mon)||!!window.MUTA_WEB;tm.title='Monitoramento';tm.setAttribute('aria-label','Monitoramento');}
     var dil=$('tab-dil');if(dil){dil.title='Diligências';dil.setAttribute('aria-label','Diligências');}
     var com=$('tab-del'),ut=document.querySelector('#tu-main .hero-header-utilities');
     if(com){com.title='Notificações';com.setAttribute('aria-label','Notificações');com.classList.add('tu-com');if(ut&&q.on){if(com.parentNode!==ut)ut.insertBefore(com,ut.firstChild&&ut.firstChild.classList&&ut.firstChild.classList.contains('hero-cmt-shortcut')?ut.firstChild.nextSibling:ut.firstChild);}else if(com.parentNode!==slot)slot.appendChild(com);}
+    /* Diligências: ícone no cabeçalho, logo antes do sino */
+    if(dil&&ut&&q.on&&com&&com.parentNode===ut){dil.classList.add('tu-dil');if(dil.parentNode!==ut||dil.nextSibling!==com)ut.insertBefore(dil,com);}
+    else if(dil&&dil.parentNode!==faixa){faixa.appendChild(dil);}
     slot.hidden=!q.on;
     document.body.classList.remove('hero-gestao-rodape');
+    modo(gab?MODO:'proc');
   }
 
   document.addEventListener('hero:perfil',function(){gestaoNaFaixa(quem());});
@@ -850,6 +875,6 @@
   }
   /* 0.84.3 · o ↻ do cabeçalho (gabinete.js) relê notificações, deliberações e diligências */
   function atualizar(){if(!quem().on)return;lerDil();lerDel();}
-  window.MutaGestao = { atualizar:atualizar, comPop:comPop, paraDeliberarHtml:paraDeliberarHtml, decisoesHtml:decisoesHtml, pautaDelibHtml:pautaDelibHtml, naoLidas:function(){var m=leituraNot();return X.app?notificacoes().filter(function(n){return !m[chaveLida(n)];}).length:null;}, abrir: abrir, mostrar: mostrar, pautaPendencias:pautaPendencias,pautaCard:pautaCard, _D: D, _X: X };
+  window.MutaGestao = { modo:modo, trocarModo:trocarModo, atualizar:atualizar, comPop:comPop, paraDeliberarHtml:paraDeliberarHtml, decisoesHtml:decisoesHtml, pautaDelibHtml:pautaDelibHtml, naoLidas:function(){var m=leituraNot();return X.app?notificacoes().filter(function(n){return !m[chaveLida(n)];}).length:null;}, abrir: abrir, mostrar: mostrar, pautaPendencias:pautaPendencias,pautaCard:pautaCard, _D: D, _X: X };
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', iniciar); else iniciar();
 })();
