@@ -2128,8 +2128,9 @@ function hpSinalFaixa(){var NOM={ic:['Intercorrência','Intercorrências'],pd:['
   var nova='<div class="hp-sg-nova"><select id="sn-tp" aria-label="Tipo da sinalização">'+SN.map(function(q){return '<option value="'+q[0]+'"'+((G.snTp||'pd')===q[0]?' selected':'')+'>'+q[1]+'</option>';}).join('')+'<option value="nt"'+(G.snTp==='nt'?' selected':'')+'>Anotação</option>'+'<optgroup label="Solicitação">'+Object.keys(SOR).map(function(k){return '<option value="so:'+esc(k)+'"'+(G.snTp==='so:'+k?' selected':'')+'>'+esc(SOR[k])+'</option>';}).join('')+'</optgroup></select>'+
     '<textarea id="sn-tx" rows="1" placeholder="Descreva a nova sinalização (Enter inclui)"></textarea><button type="button" class="hp-sn-add" data-sn-inc title="Incluir a sinalização" aria-label="Incluir a sinalização">+</button></div>'+
     (S(V('pauta','Sustentação oral'))?'<button type="button" class="lnk hp-sg-sox" data-hp-so-x>Retirar o pedido de sustentação ou preferência</button>':'')+
-    '<small class="hp-h">Intercorrência retém a liberação e abre diligência; pendência é o que falta sanar; aviso é só para ciência.</small>';
-  return '<div class="hp-sgs">'+lista+nova+'</div>';}
+    '';
+  /* 0.85.8: o criador fica no alto (aberto pelo + do título) e a explicação vai no título do seletor */
+  return '<div class="hp-sgs">'+(G.hpSnNovo?nova.replace('<select id="sn-tp"','<select id="sn-tp" title="Intercorrência retém a liberação e abre diligência; pendência é o que falta sanar; aviso é só para ciência; anotação é registro livre."'):(S(V('pauta','Sustentação oral'))?'<button type="button" class="lnk hp-sg-sox" data-hp-so-x>Retirar o pedido de sustentação ou preferência</button>':''))+lista+'</div>';}
 /* Monitoramento: urgência, meta, sobrestamento e caso sensível (os controles da ficha), mais o sigilo */
 function hpMonit(num){var x=controlesProcesso(true)||'',n=(x.match(/class="ct-i [a-z]+ on/g)||[]).length,sg=window.MutaSigilo&&window.MutaSigilo.html?window.MutaSigilo.html():'';
   x=x.replace(/<h4 class="pm-mer-h">[\s\S]*?<\/h4>/,'');
@@ -2237,11 +2238,14 @@ function hpCs(f){var id=f[0]+'.'+f[1],v=S(V(f[0],f[1])),ed=!!(G.hpEd||{})[id];if
   var cab='<div class="hp-cs-h"><span class="hp-cs-r">'+esc(f[2])+'</span>'+(ed?'<button type="button" class="hp-cs-b" data-hp-ed="'+esc(id)+'" title="Concluir">ok</button>':v?'<button type="button" class="hp-cs-b" data-hp-ed="'+esc(id)+'" title="Editar" aria-label="Editar '+esc(f[2].toLowerCase())+'">✎</button>':'<button type="button" class="hp-cs-add" data-hp-ed="'+esc(id)+'">+ registrar</button>')+'</div>';
   var corpo=ed?campoRot(f[0],f[1],f[2]).replace(/<span class="gl">[\s\S]*?<\/span>/,''):v?'<p class="hp-cs-t">'+esc(v)+'</p>':'';
   return '<div class="hp-cs '+(f[3]||'')+(v||ed?'':' vz')+'">'+cab+corpo+'</div>';}
-function hpDetalhe(){G.hpEd=G.hpEd||{};var id='triagem.Detalhamento do caso',v=S(V('triagem','Detalhamento do caso')),ed=!!G.hpEd[id],h='';
-  if(campoModelo('triagem','Detalhamento do caso')){
-    if(ed)h='<div class="hp-cs dc hp-dc ed">'+campoRot('triagem','Detalhamento do caso','Detalhamento do caso').replace(/<span class="gl">[\s\S]*?<\/span>/,'')+'<button type="button" class="hp-cs-b" data-hp-ed="'+id+'" title="Concluir">ok</button></div>';
-    else if(v)h='<div class="hp-dc"><p>'+esc(v)+'</p><button type="button" class="hp-cs-b" data-hp-ed="'+id+'" title="Editar o detalhamento do caso" aria-label="Editar o detalhamento do caso">✎</button></div>';
-    else h='<button type="button" class="hp-cs-add hp-dc-add" data-hp-ed="'+id+'">+ detalhamento do caso</button>';}
+function hpDetalhe(){G.hpEd=G.hpEd||{};
+  /* 0.85.8 (pedido do gestor): na monocrática, o "título do caso" (para o Desembargador, em Para assinatura) é o detalhamento da minuta e fica aqui */
+  var mono=destino()==='monocratica',sec=mono?'producao':'triagem',ch=mono?'Mono - Título':'Detalhamento do caso',rot=mono?'detalhamento da minuta':'detalhamento do caso';
+  var id=sec+'.'+ch,v=S(V(sec,ch)),ed=!!G.hpEd[id],h='';
+  if(campoModelo(sec,ch)){
+    if(ed)h='<div class="hp-cs dc hp-dc ed">'+campoRot(sec,ch,rot).replace(/<span class="gl">[\s\S]*?<\/span>/,'')+'<button type="button" class="hp-cs-b" data-hp-ed="'+id+'" title="Concluir">ok</button></div>';
+    else if(v)h='<div class="hp-dc"><p>'+esc(v)+'</p><button type="button" class="hp-cs-b" data-hp-ed="'+id+'" title="Editar o '+rot+(mono?' (aparece no painel do Desembargador, em Para assinatura)':'')+'" aria-label="Editar o '+rot+'">✎</button></div>';
+    else h='<button type="button" class="hp-cs-add hp-dc-add" data-hp-ed="'+id+'"'+(mono?' title="Aparece no painel do Desembargador, em Para assinatura"':'')+'>+ '+rot+'</button>';}
   /* 0.85.2: a Caracterização e as sínteses saíram daqui e viraram quadros abríveis no cabeçalho (hpAtrSint) */
   return h;}
 function hpAnotRod(){var L=notasL();
@@ -2261,9 +2265,15 @@ function hpAcompRod(){var X=hpCtxPauta(),n=hpSnAbertas();
   var ab=G.hpAcoAb!=null?G.hpAcoAb:!!(n||ctx);
   /* 0.85.2 (pedido do gestor): as Anotações gerais entram no Acompanhamento, com as sinalizações */
   var L=notasL();
-  var pil=(n?'<i class="hp-st on">'+n+' em aberto</i>':'<i class="hp-st">nada em aberto</i>')+(L.length?'<i class="hp-st">'+L.length+' anotaç'+(L.length>1?'ões':'ão')+'</i>':'')+(X.so?'<i class="hp-st so">sustentação</i>':'');
+  /* 0.85.8 (pedido do gestor): etiquetas por tipo, lado a lado, no lugar de "em aberto"; o criador abre pelo + da linha do título */
+  var NT={ic:['intercorrência','intercorrências'],pd:['pendência','pendências'],av:['aviso','avisos']},pil='';
+  ['ic','pd','av'].forEach(function(t){var c=snLinhas(t).filter(function(l){return !/^✓\s*/.test(l);}).length;if(c)pil+='<i class="hp-st t-'+t+'">'+c+' '+NT[t][c>1?1:0]+'</i>';});
+  if(L.length)pil+='<i class="hp-st t-nt">'+L.length+' anotaç'+(L.length>1?'ões':'ão')+'</i>';
+  if(X.so)pil+='<i class="hp-st so">sustentação</i>';
+  if(!pil)pil='<i class="hp-st">nada em aberto</i>';
+  pil+='<button type="button" class="hp-sn-novo'+(G.hpSnNovo?' on':'')+'" data-hp-snnovo title="Nova sinalização ou anotação" aria-label="Nova sinalização ou anotação" aria-expanded="'+!!G.hpSnNovo+'">+</button>';
   /* 0.85.6 (pedido do gestor): o Acompanhamento é uma seção como a Etapa (cabeçalho com ícone e rótulo), sempre à vista, sem caixa */
-  return '<div class="hp-bx hp-aco2" id="hp-aco"><div class="hp-eth"><span><i class="hp-eti" aria-hidden="true">'+SV('<path d="M4 6h16M4 12h16M4 18h10"/>',11)+'</i>Acompanhamento'+(function(){var nr=0;SN.forEach(function(q){snLinhas(q[0]).forEach(function(l){if(/^✓\s*/.test(l))nr++;});});return nr?'<button type="button" class="hp-snres'+(G.hpSnRes?' on':'')+'" data-hp-snres title="'+(G.hpSnRes?'Ocultar':'Mostrar')+' as resolvidas" aria-pressed="'+!!G.hpSnRes+'">'+SV('<path d="M5 12.5l4.5 4.5L19 7"/>',11)+nr+'</button>':'';})()+'</span><small class="hp-aco-p">'+pil+'</small></div><div class="hp-rod-b">'+(ctx?'<div class="hp-cxs">'+ctx+'</div>':'')+(function(){var sg=hpSinal(0,true),an=hpAnotCards(L),k=sg.indexOf('<div class="hp-sg-nova"');return k>=0?sg.slice(0,k)+an+sg.slice(k):sg+an;})()+'</div></div>';}
+  return '<div class="hp-bx hp-aco2" id="hp-aco"><div class="hp-eth"><span><i class="hp-eti" aria-hidden="true">'+SV('<path d="M4 6h16M4 12h16M4 18h10"/>',11)+'</i>Acompanhamento'+(function(){var nr=0;SN.forEach(function(q){snLinhas(q[0]).forEach(function(l){if(/^✓\s*/.test(l))nr++;});});return nr?'<button type="button" class="hp-snres'+(G.hpSnRes?' on':'')+'" data-hp-snres title="'+(G.hpSnRes?'Ocultar':'Mostrar')+' as resolvidas" aria-pressed="'+!!G.hpSnRes+'">'+SV('<path d="M5 12.5l4.5 4.5L19 7"/>',11)+nr+'</button>':'';})()+'</span><small class="hp-aco-p">'+pil+'</small></div><div class="hp-rod-b">'+(ctx?'<div class="hp-cxs">'+ctx+'</div>':'')+(function(){var sg=hpSinal(0,true),an=hpAnotCards(L);if(an)sg=sg.replace('<p class="hp-vz">Nenhuma sinalização.</p>','');return sg.replace(/<\/div>$/,an+'</div>');})()+'</div></div>';}
 function hpAnotCards(L){if(!L.length)return '';
   return '<p class="hp-sg-sec"><span>Anotações</span><i>'+L.length+'</i></p>'+L.map(function(l,i){var m=/^(\d{2}\/\d{2}\/\d{4}(?: \d{2}:\d{2})?)\s*·\s*(?:([^·]{2,40}?)\s*·\s*)?(.+)$/.exec(l);
     return '<div class="hp-sg nt"><span class="hp-sg-ck"></span><div class="hp-sg-c"><span class="hp-sg-tp nt">Anotação</span><p>'+esc(m?m[3]:l)+'</p><small>'+esc(m?[m[2],m[1]].filter(Boolean).join(' · '):'')+'</small></div><button type="button" class="hp-sg-x" data-nt-x="'+i+'" title="Excluir esta anotação" aria-label="Excluir">×</button></div>';}).join('');}
@@ -2360,8 +2370,7 @@ function hpDecisao(){var esp=hpDecTipo();if(!esp)return '';
   var det=S(V('producao','Voto - Descrição'));
   var mais=(function(){var hc0=HP_CHIP;HP_CHIP=0;try{var r=hpSecPinta(['Mais','',[R2('Custas · gratuidade',[['producao','Custas no julgamento','custas'],['producao','Gratuidade no julgamento','gratuidade']]),['producao','Consectários no julgamento','Consectários'],['producao','Tópico-síntese'],R2('No PJe · ID',[['producao','Minuta no PJe - Data','incluída em'],['producao','Decisão - ID','ID da decisão']])]]);return r?r.html:'';}finally{HP_CHIP=hc0;}})();
   return '<section class="hp-sec hp-dec"><h3><em>'+SV(IC.dc,12)+'</em>Decisão<small>'+(esp==='urg'?'tutela, liminar ou efeito suspensivo':'art. 932 do CPC')+'</small></h3><div class="hp-dec-c">'+
-    '<p class="hp-dl">Título do caso</p><label class="hp-dtit">'+SV('<path d="M4 20h4l10-10-4-4L4 16z"/>',15)+'<input type="text" data-fk="producao.Mono - Título" maxlength="90" value="'+esc(tit)+'" placeholder="Título do caso, para o Desembargador"></label>'+
-    '<p class="hp-dh"><span>aparece no painel do Desembargador, em Para assinatura</span><span>'+tit.length+'/90</span></p>'+
+    /* 0.85.8: o título do caso (detalhamento da minuta) fica no cabeçalho, abaixo do assunto */
     '<p class="hp-dl">Pronunciamento</p><select class="hp-dsel" data-fk="producao.Mono - Tipo de ato"><option value="">—</option>'+HP_PRON.map(function(o){return '<option'+(o===tp?' selected':'')+'>'+esc(o)+'</option>';}).join('')+(tp&&HP_PRON.indexOf(tp)<0?'<option selected>'+esc(tp)+'</option>':'')+'</select>'+
     (esp==='mono'?'<p class="hp-dl">Hipótese do art. 932</p><div class="pm-seg hp-dhip">'+HP_HIP.map(function(o){var lg=/^Linha do gabinete/.test(o);return ch('triagem.Hipóteses Monocrática',o,lg?'Linha do gabinete':o.split(' · ')[0].replace(/^(I{0,3}V?I{0,3}) ([a-c])$/,'$1, $2'),lg?'lg':'');}).join('')+'</div>'+
       '<p class="hp-dhd'+(hip?'':' vz')+'">'+esc(hipD)+'</p>':'')+
@@ -2638,6 +2647,7 @@ caixa.addEventListener('click', function (e) {
   if (b.dataset.tj) { marcar('triagem.Tipo de Julgamento', b.dataset.tj); agendar(400); render(); return; }
   if (b.dataset.desEd) { G.desEd = b.dataset.desEd; render(); var di = $('pm-des'); if (di) { di.focus(); di.select(); } return; }
   if (b.dataset.pron != null) { var x = PRON[Number(b.dataset.pron)]; if (x) { marcar('producao.Destino', x[1]); marcar('producao.Mono - Tipo de ato', x[2]); G.dest = null; agendar(400); render(); } return; }
+  if (b.hasAttribute('data-hp-snnovo')) { G.hpSnNovo = !G.hpSnNovo; render(); var sx2 = $('sn-tx'); if (sx2 && G.hpSnNovo) sx2.focus(); return; }
   if (b.hasAttribute('data-hp-snres')) { G.hpSnRes = !G.hpSnRes; render(); return; }
   if (b.hasAttribute('data-sn-edx')) { G.snEd = ''; render(); return; }
   if (b.dataset.snEdok) { var pe = b.dataset.snEdok.split(':'), Le = snLinhas(pe[0]), ta = caixa.querySelector('[data-sn-edtx="' + b.dataset.snEdok + '"]'), nv = ta ? S(ta.value).replace(/\s*\n+\s*/g, ' ') : '';

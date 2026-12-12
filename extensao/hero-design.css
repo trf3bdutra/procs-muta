@@ -2519,3 +2519,13 @@ html[data-tema=escuro] #gab .hp-body>.hp-sec .hp-f .gl,html[data-tema=escuro] #g
 #gab #hp-aco .hp-sg-tx{cursor:text}#gab #hp-aco .hp-sg-tx:hover{background:rgba(165,120,41,.08)}
 #gab #hp-aco .hp-sg-ed textarea{width:100%;box-sizing:border-box;margin:4px 0;font:12.5px Figtree,Inter,system-ui,sans-serif}
 #gab #hp-aco .hp-sg-ed span{display:flex;justify-content:flex-end;gap:8px;align-items:center}
+/* 0.85.8 · Acompanhamento: etiquetas por tipo lado a lado e o + que abre o criador na linha do título */
+#gab .hp-cab2 .hp-aco2>.hp-eth{flex-wrap:nowrap}
+#gab .hp-cab2 .hp-aco2 .hp-aco-p{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;align-items:center}
+#gab .hp-cab2 .hp-aco2 .hp-aco-p .hp-st{white-space:nowrap}
+#gab .hp-cab2 .hp-aco2 .hp-aco-p .t-ic{background:#fbe4e1;color:#9b3a2e}#gab .hp-cab2 .hp-aco2 .hp-aco-p .t-pd{background:#fbf1de;color:#85601d}#gab .hp-cab2 .hp-aco2 .hp-aco-p .t-av{background:#e5edf3;color:#1b5878}#gab .hp-cab2 .hp-aco2 .hp-aco-p .t-nt{background:#ece9df;color:#3c4f4c}
+#gab .hp-sn-novo{all:unset;cursor:pointer;flex:none;display:grid;place-items:center;width:20px;height:20px;border-radius:2px;background:#235a55;color:#fff;font:600 14px/1 Figtree,system-ui,sans-serif}
+#gab .hp-sn-novo.on{background:#a57829}
+#gab #hp-aco .hp-sg-nova{margin:0 0 8px!important}
+#gab #hp-aco .hp-sg-nova textarea{min-height:28px!important;height:28px;resize:none}
+#gab #hp-aco .hp-sg-nova select{min-height:28px!important;height:28px}

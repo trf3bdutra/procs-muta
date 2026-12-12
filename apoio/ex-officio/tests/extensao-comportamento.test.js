@@ -316,7 +316,7 @@ test('painel 0.82.8: Acompanhamento com sinalizações, notas e solicitações; 
     /* 0.85.3: ficha completa no cartão dos autos; os precedentes relacionados saíram da aba Caso (Gerador e Repertório) */
     assert.deepEqual(await pg.$$eval('#gab .hp-body > .hp-sec > h3', L => L.map(x => x.childNodes[1].textContent.trim())), ['Autos · inteiro teor', 'Processo e origem', 'Recursos e peças']);
     assert.equal(await pg.$('#gab #hp-prec'), null);
-    await pg.selectOption('#gab #sn-tp', 'av'); await pg.fill('#gab #sn-tx', 'Parte idosa'); await pg.press('#gab #sn-tx', 'Enter');
+    await pg.click('#gab [data-hp-snnovo]'); /* 0.85.8: o criador abre pelo + do título */ await pg.selectOption('#gab #sn-tp', 'av'); await pg.fill('#gab #sn-tx', 'Parte idosa'); await pg.press('#gab #sn-tx', 'Enter');
     await pg.waitForSelector('#gab #hp-aco .hp-sg.av', { timeout: 5000 });
     await pg.click('#gab #hp-aco .hp-sg.pd input[type=checkbox]'); /* 0.85.7: resolvida some da lista (fica no ícone) */
     await pg.waitForFunction(() => /^✓/.test(String(window.MutaGabinete.V('triagem', 'O que falta sanar'))), null, { timeout: 5000 });
@@ -521,7 +521,9 @@ test('painel 0.84.8: Decisão da monocrática (título, pronunciamento, hipótes
     const { pg } = P, foto = n => process.env.HERO_FOTO ? pg.$('#gab .hp').then(e => e && e.screenshot({ path: path.join(process.env.HERO_FOTO, n) })) : null;
     assert.match(await pg.textContent('#gab .hp-h932b'), /Art\. 932\s*III/);
     await pg.click('#gab [data-hp="pro"]');
-    await pg.waitForSelector('#gab .hp-dec .hp-dtit input[data-fk="producao.Mono - Título"]', { timeout: 15000 });
+    await pg.waitForSelector('#gab .hp-dec', { timeout: 15000 });
+    assert.equal(await pg.$('#gab .hp-dec .hp-dtit'), null, '0.85.8: o título do caso foi para o cabeçalho');
+    assert.match(await pg.textContent('#gab .hp-cab2 .hp-dc-add'), /detalhamento da minuta/);
     assert.ok(await pg.$('#gab .hp-dhip .pm-ch.on'), 'hipótese marcada');
     /* 0.85.3: resultado numa lista suspensa, os mais usados primeiro */
     assert.deepEqual(await pg.$$eval('#gab .hp-dres2 optgroup[label="Mais usados"] option', L => L.map(x => x.value)), ['Provido', 'Parcialmente provido', 'Desprovido', 'Não conhecido']);
