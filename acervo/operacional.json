@@ -6,7 +6,7 @@
   "arquivo": "acervo/fonte.json",
   "chave": "processo"
  },
- "atualizado_em": "2026-12-12T00:11:16.771Z",
+ "atualizado_em": "2026-12-12T00:11:31.494Z",
  "registros": [
   {
    "processo": "0000011-75.2025.4.03.6000",
@@ -287453,12 +287453,194 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-12T00:11:16.771Z",
+    "atualizado_em": "2026-12-12T00:11:31.494Z",
     "Sentença - Data": "13/02/2026",
     "Autos - Inteiro teor": "Peça essencial sem texto",
     "Autos - Peças essenciais sem texto": "392611815 (Outras peças)",
     "Autos - Extraído em": "2026-11-21",
-    "Autos - Total": "38"
+    "Autos - Total": "38",
+    "Outras peças": [
+     {
+      "tipo": "Intimação de Pauta",
+      "ids": "413773569",
+      "data": "2026-11-19"
+     },
+     {
+      "tipo": "Intimação de Pauta",
+      "ids": "413773559",
+      "data": "2026-11-19"
+     },
+     {
+      "tipo": "Intimação de Pauta",
+      "ids": "413773545",
+      "data": "2026-11-19"
+     },
+     {
+      "tipo": "Intimação de Pauta",
+      "ids": "413710311",
+      "data": "2026-11-19"
+     },
+     {
+      "tipo": "Intimação de Pauta",
+      "ids": "413710301",
+      "data": "2026-11-19"
+     },
+     {
+      "tipo": "Intimação de Pauta",
+      "ids": "413710284",
+      "data": "2026-11-19"
+     },
+     {
+      "tipo": "Informação",
+      "ids": "392611944",
+      "data": "2026-08-19"
+     },
+     {
+      "tipo": "Contrarrazões de Recurso",
+      "ids": "392611943",
+      "data": "2026-08-12"
+     },
+     {
+      "tipo": "Ato ordinatório",
+      "ids": "392611942",
+      "data": "2026-08-04"
+     },
+     {
+      "tipo": "Apelação",
+      "ids": "392611941",
+      "data": "2026-03-12"
+     },
+     {
+      "tipo": "Manifestação",
+      "ids": "392611939",
+      "data": "2025-10-29"
+     },
+     {
+      "tipo": "Ato ordinatório",
+      "ids": "392611938",
+      "data": "2025-10-15"
+     },
+     {
+      "tipo": "Petição intercorrente",
+      "ids": "392611937",
+      "data": "2025-10-13"
+     },
+     {
+      "tipo": "Despacho (Sentença)",
+      "ids": "392611936",
+      "data": "2025-09-22"
+     },
+     {
+      "tipo": "Impugnação ao Cumprimento de Sentença",
+      "ids": "392611828",
+      "data": "2025-03-19"
+     },
+     {
+      "tipo": "Documentos Diversos (doc. 01 peticao do mpf na acp n 0005019 15.1997.4.03.6000 com indicacao do rol das entidades res)",
+      "ids": "392611829",
+      "data": "2025-03-19"
+     },
+     {
+      "tipo": "Documentos Diversos (doc. 02 decisao interlocutoria na acp n 0005019 15.1997.4.03.6000 que excluiu entidades da relaca)",
+      "ids": "392611830",
+      "data": "2025-03-19"
+     },
+     {
+      "tipo": "Documentos Diversos (doc. 03 alegacoes finais do mpf na acp n 0005019 15.1997.4.03.6000)",
+      "ids": "392611831",
+      "data": "2025-03-19"
+     },
+     {
+      "tipo": "Documentos Diversos (doc. 04 decisao monocratica proferida na ap.civel 5006203 10.2024.4.03.6000, pelo des.fed. david d)",
+      "ids": "392611932",
+      "data": "2025-03-19"
+     },
+     {
+      "tipo": "Documentos Diversos (doc 5 planilha 229)",
+      "ids": "392611933",
+      "data": "2025-03-19"
+     },
+     {
+      "tipo": "Documentos Diversos (doc. 06 sentenca proferida no processo n. 1055372 91.2024.4.01.3400, pela 5 vara federal da sjdf)",
+      "ids": "392611934",
+      "data": "2025-03-19"
+     },
+     {
+      "tipo": "Documentos Diversos (doc. 07 acordao proferido pela 1 turma do trf3, na ap. civel n. 5007317 44.2024.4.03.6000)",
+      "ids": "392611935",
+      "data": "2025-03-19"
+     },
+     {
+      "tipo": "Pedido de Desistência",
+      "ids": "392611827",
+      "data": "2025-03-14"
+     },
+     {
+      "tipo": "Petição intercorrente",
+      "ids": "392611825",
+      "data": "2024-09-24"
+     },
+     {
+      "tipo": "Outros Documentos (Decisão)",
+      "ids": "392611826",
+      "data": "2024-09-24"
+     },
+     {
+      "tipo": "Despacho",
+      "ids": "392611824",
+      "data": "2024-07-31"
+     },
+     {
+      "tipo": "Certidão",
+      "ids": "392611823",
+      "data": "2024-07-31"
+     },
+     {
+      "tipo": "Certidão",
+      "ids": "392611822",
+      "data": "2024-07-26"
+     },
+     {
+      "tipo": "Petição Inicial",
+      "ids": "392611813",
+      "data": "2024-07-26"
+     },
+     {
+      "tipo": "Outras peças (2 Contrato Flavio Costa da Rosa)",
+      "ids": "392611814",
+      "data": "2024-07-26"
+     },
+     {
+      "tipo": "Documento de Identificação (3 Documento de Identificação Flavio Costa da Rosa)",
+      "ids": "392611816",
+      "data": "2024-07-26"
+     },
+     {
+      "tipo": "Outras peças (4 Comprovante de Residência Flavio Costa da Rosa)",
+      "ids": "392611817",
+      "data": "2024-07-26"
+     },
+     {
+      "tipo": "Outras peças (5 Ficha financeira Flavio Costa da Rosa)",
+      "ids": "392611818",
+      "data": "2024-07-26"
+     },
+     {
+      "tipo": "Outras peças (5 Ficha financeira Flavio Costa)",
+      "ids": "392611819",
+      "data": "2024-07-26"
+     },
+     {
+      "tipo": "Outras peças (6 Processo Ação Civil Pública (1) (1) (1))",
+      "ids": "392611820",
+      "data": "2024-07-26"
+     },
+     {
+      "tipo": "Outras peças (7 Planilha de Cálculo FLAVIO COSTA DA ROSA)",
+      "ids": "392611821",
+      "data": "2024-07-26"
+     }
+    ]
    },
    "triagem": {
     "Urgência": "",
