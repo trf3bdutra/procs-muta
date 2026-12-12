@@ -3,7 +3,7 @@
  "versao": 1,
  "nome": "15/12/2026",
  "date": "2026-12-15",
- "atualizadoEm": "2026-12-12T11:48:26.914Z",
+ "atualizadoEm": "2026-12-12T11:48:35.162Z",
  "itens": [
   {
    "cnj": "5007018-67.2024.4.03.6000",
@@ -4334,7 +4334,7 @@
    "resultado": "",
    "dataMinuta": "2026-12-08",
    "dataCorrecao": "2026-12-11",
-   "dataLiberacao": "",
+   "dataLiberacao": "2026-12-12",
    "obs": "",
    "ctl": {
     "resJulg": "Proposta: [VALIDAR paradigma] apelação da impetrante, com pedido de sobrestamento até embargos de divergência no STJ; contrarrazões invocam o Tema 1.079/STJ [VALIDAR: verba discutida e situação do Tema 1.079/STJ (limite de 20 salários mínimos)]",
@@ -4356,8 +4356,8 @@
       }
      ]
     },
-    "editadoPor": "Bruno",
-    "editadoEm": "2026-12-11T23:50:03.049Z",
+    "editadoPor": "Bruno · painel CMT",
+    "editadoEm": "2026-12-12T11:48:35.162Z",
     "lote": {
      "id": "1512-2s",
      "item": 84,
