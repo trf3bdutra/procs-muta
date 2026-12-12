@@ -3748,3 +3748,63 @@ html[data-tema=escuro] #gbn-app .gbn-tk-d{background:#10222e}html[data-tema=escu
 #gab .hp-autos-pg .hp-cab2 .hp-hd{padding-bottom:8px}
 #gab .hp-autos-pg .hp-autos-b{padding:6px 10px 16px}
 #gab .hp-autos-pg .hp-dock-caso{display:grid;gap:10px}
+/* 0.88.29 (pedido do gestor) · Gerador no fim do Julgamento: ícone discreto que abre e fecha o Gerador ali mesmo */
+#gab .hp-body>.hp-gerx{margin:4px 0 12px}
+#gab .hp-body>.hp-gerx>.hp-gerx-b{all:unset;cursor:pointer;display:inline-flex;align-items:center;gap:6px;height:28px;min-width:28px;padding:0 6px;border:1px solid var(--hp-linha,#d8d3c6);border-radius:14px;color:var(--hp-rot,#5b666a);background:var(--hp-card,#fff);opacity:.75}
+#gab .hp-body>.hp-gerx>.hp-gerx-b:hover,#gab .hp-body>.hp-gerx>.hp-gerx-b:focus-visible{opacity:1;color:var(--p53-gold,#a57829)}
+#gab .hp-body>.hp-gerx.on>.hp-gerx-b{opacity:1;color:var(--p53-gold,#a57829);border-color:color-mix(in srgb,var(--p53-gold,#a57829) 45%,transparent);padding:0 10px 0 7px}
+#gab .hp-body>.hp-gerx>.hp-gerx-b span{font:600 9px/1 var(--c2-mono,ui-monospace,monospace);letter-spacing:.12em;text-transform:uppercase}
+#gab .hp-body>.hp-gerx>.hp-ger-slot{margin-top:8px;border:1px solid var(--hp-linha,#d8d3c6);border-radius:6px;padding:8px;background:var(--hp-card,#fff)}
+html[data-tema=escuro] #gab .hp-body>.hp-gerx>.hp-gerx-b,html[data-tema=escuro] #gab .hp-body>.hp-gerx>.hp-ger-slot{background:#10222e;border-color:#24404f}
+/* 0.88.31 (pedidos do gestor) · abas mais justas, com o Caso num quadrado (ícone) depois de Julgamento; um cartão só para as sínteses
+   (fática | processual); os cartões numa faixa logo acima da faixa da Etapa; sem verso; questões no Julgamento */
+html body #gab#gab .hp-tabs{grid-template-columns:minmax(0,1fr) minmax(0,1fr)!important}
+html body #gab#gab .hp-tabs>.hp-tab2.hp-tab2-b{min-height:34px!important;padding-top:3px!important;padding-bottom:3px!important}
+html body #gab#gab .hp-tabs>.hp-tab3{all:unset;box-sizing:border-box;cursor:pointer;display:grid;place-items:center;min-height:34px;background:var(--hp-faixa);border-left:1px solid var(--hp-faixa-l);border-bottom:2px solid transparent;color:var(--p53-gold,#a57829)}
+html body #gab#gab .hp-tabs>.hp-tab3[aria-selected=false]{opacity:.75}
+html body #gab#gab .hp-tabs>.hp-tab3[aria-selected=true]{background:color-mix(in srgb,#fff 55%,var(--hp-faixa));border-bottom-color:var(--p53-gold,#a57829);opacity:1}
+html body #gab#gab .hp-tabs>.hp-tab3:focus-visible{outline:2px solid var(--p53-gold,#a57829);outline-offset:-2px}
+html[data-tema=escuro] body #gab#gab .hp-tabs>.hp-tab3[aria-selected=true]{background:color-mix(in srgb,#fff 4%,var(--hp-faixa))}
+#gab .hp-body[data-hp-aba="caso"]>.hp-dock-caso{display:grid;gap:10px}
+#gab .hp-body[data-hp-aba="caso"]>.hp-dock-caso>.hp-au-bx{margin:0;padding:8px 10px;border:1px solid var(--hp-linha,#d8d3c6);border-radius:6px}
+/* síntese: um cartão, com a troca fática | processual na borda de cima */
+#gab#gab .hp-cab2 .hp-fd.hp-fd-s{position:relative;padding-top:0}
+#gab#gab .hp-cab2 .hp-fd-s .hp-fd-sw{position:absolute;top:-7px;left:8px;display:inline-flex;gap:0;background:var(--hp-card,#fff);padding:0 2px;z-index:1}
+#gab#gab .hp-cab2 .hp-fd-s .hp-fd-sw>button{all:unset;cursor:pointer;padding:0 5px;font:600 8px/12px var(--c2-mono,ui-monospace,monospace);letter-spacing:.1em;text-transform:uppercase;color:#9aa3a8}
+#gab#gab .hp-cab2 .hp-fd-s .hp-fd-sw>button+button{border-left:1px solid var(--hp-linha,#d8d3c6)}
+#gab#gab .hp-cab2 .hp-fd-s.sf .hp-fd-sw>[data-hp-sint=sf]{color:#a57829}
+#gab#gab .hp-cab2 .hp-fd-s.sp .hp-fd-sw>[data-hp-sint=sp]{color:#235a55}
+#gab#gab .hp-cab2 .hp-fd-s.sf{--fd:#a57829}#gab#gab .hp-cab2 .hp-fd-s.sp{--fd:#235a55}
+html[data-tema=escuro] #gab#gab .hp-cab2 .hp-fd-s .hp-fd-sw{background:#10222e}
+html[data-tema=escuro] #gab#gab .hp-cab2 .hp-fd-s.sf .hp-fd-sw>[data-hp-sint=sf]{color:#e6c27a}html[data-tema=escuro] #gab#gab .hp-cab2 .hp-fd-s.sp .hp-fd-sw>[data-hp-sint=sp]{color:#6eba8a}
+/* cartões numa faixa, logo acima da faixa da Etapa */
+html body #gab#gab .hp-cab2 .hp-card>.hp-atr.hp-atr-f{margin:0 -16px!important;padding:6px 16px!important;background:var(--hp-faixa);border-top:1px solid var(--hp-faixa-l);display:flex;flex-wrap:wrap;gap:5px}
+html body #gab#gab .hp-cab2 .hp-card>.hp-atr.hp-atr-f+.hp-et>.hp-eth{border-top:1px solid var(--hp-faixa-l)}
+#gab .hp-body>.hp-qs-jul .hp-qs-b{display:block}
+html body #gab#gab .hp-tabs>.hp-tab2 .hp-tab2-e{max-width:none!important;overflow:visible!important;text-overflow:clip!important;white-space:nowrap}
+html body #gab#gab .hp-tabs>.hp-tab2 .hp-tab2-h{flex-wrap:wrap;row-gap:2px}
+/* 0.88.32 (pedido do gestor) · barra do alto e rodapé brancos, para casar com as bordas do painel lateral do navegador */
+html:not([data-tema=escuro]) body #topo-u,html:not([data-tema=escuro]) body.hero-redesign-v53 #topo-u,html:not([data-tema=escuro]) body.hero-redesign-v53:has(#panel-pront:not([hidden]) .hero-v53-tabs) #topo-u{background:#fff!important}
+html:not([data-tema=escuro]) body #topo-u #tu-main,html:not([data-tema=escuro]) body #topo-u .hero-header-utilities{background:transparent!important}
+html:not([data-tema=escuro]) body .layout>aside,html:not([data-tema=escuro]) body .layout>aside>.nav,html:not([data-tema=escuro]) body.hero-redesign-v53 .layout>aside,html:not([data-tema=escuro]) body.hero-redesign-v53 .layout>aside>.nav,html:not([data-tema=escuro]) body #pv-nav-main{background:#fff!important}
+html:not([data-tema=escuro]) body.hero-redesign-v53 .layout>aside{border-top:1px solid #e6e8e9!important}
+html:not([data-tema=escuro]) body.hero-redesign-v53 #topo-u{border-bottom:1px solid #e6e8e9!important}
+html:not([data-tema=escuro]) body.hero-redesign-v53 #topo-u{border-top:0!important}
+/* 0.88.33 (pedido do gestor) · as faixas de título (Etapa, Acompanhamento, Triagem, Julgamento, Caso) em branco, como a barra do alto e o rodapé;
+   a aba aberta continua marcada pelo filete dourado */
+html:not([data-tema=escuro]) #gab,html:not([data-tema=escuro]) #panel-min{--hp-faixa:#fff;--hp-faixa-l:#e6e8e9}
+/* 0.88.34 (pedido do gestor) · barra do alto branca com a borda de baixo arredondada, como uma aba que desce sobre o conteúdo */
+html:not([data-tema=escuro]) body.hero-redesign-v53 #topo-u,html:not([data-tema=escuro]) body #topo-u{border-bottom:0!important;border-radius:0 0 16px 16px!important;box-shadow:0 1px 0 #e6e8e9,0 4px 10px rgba(32,59,57,.06)!important;position:relative;z-index:30}
+html[data-tema=escuro] body.hero-redesign-v53 #topo-u{border-radius:0 0 16px 16px!important}
+html:not([data-tema=escuro]) body #topo-u#topo-u:not([hidden]){background:#fff!important}
+html:not([data-tema=escuro]) body #topo-u#topo-u:not([hidden])::after{background:#fff!important;border-top-color:#eef0f1!important}
+html:not([data-tema=escuro]) body .layout>aside#aside,html:not([data-tema=escuro]) body.hero-redesign-v53 .layout>aside:not(#x){background:#fff!important}
+html:not([data-tema=escuro]) body #topo-u#topo-u#topo-u:not([hidden]){background:#fff!important}
+html:not([data-tema=escuro]) body #topo-u#topo-u#topo-u:not([hidden])::after{background:#fff!important}
+html:not([data-tema=escuro]) body #pv-nav-main#pv-nav-main#pv-nav-main,html:not([data-tema=escuro]) body #pv-nav-main#pv-nav-main#pv-nav-main>button:not([aria-selected=true]){background:#fff!important}
+html:not([data-tema=escuro]) body #pv-nav-main#pv-nav-main#pv-nav-main>button[aria-selected=true]{background:#fff!important}
+/* 0.88.35 · sem o filete azul do topo; rodapé com a borda de cima arredondada */
+html body.hero-redesign-v53 #topo-u#topo-u#topo-u:not([hidden])::before{display:none!important;content:none!important}
+html:not([data-tema=escuro]) body .layout>aside .nav.nav.nav,html:not([data-tema=escuro]) body .nav.nav.nav:has(#pv-nav-main){border-top:0!important;border-radius:16px 16px 0 0!important;box-shadow:0 -1px 0 #e6e8e9,0 -4px 10px rgba(32,59,57,.06)!important;background:#fff!important;z-index:30}
+html[data-tema=escuro] body .nav.nav.nav:has(#pv-nav-main){border-radius:16px 16px 0 0!important}
+html body .nav.nav.nav #pv-nav-main#pv-nav-main#pv-nav-main{border-top:0!important;border-radius:16px 16px 0 0!important;overflow:hidden}

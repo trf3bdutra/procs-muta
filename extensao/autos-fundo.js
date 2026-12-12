@@ -41,17 +41,33 @@
     abrirAutos(msg.numero, msg.tarefa, msg.ler).then(responder);
     return true;
   });
-  /* 0.88.27 (pedido do gestor) · abrir a tarefa do processo no PJe e já buscar o número dele na pesquisa da lista: a aba do PJe vem
-     para a frente e o content script da lista (tarefas-pje.js › irTarefa) clica na tarefa e preenche a busca. Só navega e pesquisa. */
+  /* 0.88.31 (pedido do gestor; o clique na lista da 0.88.27 não funcionou no PJe real) · abrir a tarefa do processo já filtrada pelo número:
+     acha pela API do painel (recuperarProcessosTarefaPendenteComCriterios, a mesma do abrirAutos) em que tarefa o processo está e abre a lista
+     dessa tarefa com o número na pesquisa (o filtro vai no fim do endereço, em base64, como o PJe faz). Só navega. [conferir o endereço no PJe real] */
+  var TAREFAS = ['[Sessão] Preparar relatório e voto', '[Sessão] Aguardando a sessão', '[Sessão] Lançar movimentações', 'Triagem de Gabinete', 'Analisar tipo de decisão a proferir', 'Minutar ato judicial', 'Assinar ato judicial', 'Revisar minuta', 'Conferir minuta'];
+  function acharTarefa(numero, tarefa) {
+    var chave = String(numero || '').replace(/\D/g, '');
+    if (chave.length !== 20) return Promise.resolve({ ok: false, erro: 'número do processo inválido' });
+    return chrome.tabs.query({ url: 'https://pje2g.trf3.jus.br/*' }).then(function (abas) {
+      if (!abas || !abas.length) throw new Error('abra o PJe numa aba e entre com o seu login');
+      return chrome.scripting.executeScript({ target: { tabId: abas[0].id }, args: [fmt(chave), [tarefa].concat(TAREFAS)], func: function (num, L) {
+        var base = '/pje/seam/resource/rest/pje-legacy/painelUsuario/', corpo = JSON.stringify({ numeroProcesso: num, competencia: '', etiquetas: [], page: 0, maxResults: 5 });
+        L = L.filter(function (x, i) { return x && L.indexOf(x) === i; }); var i = 0;
+        function proxima() { if (i >= L.length) return Promise.resolve(null); var t = L[i++];
+          return fetch(base + 'recuperarProcessosTarefaPendenteComCriterios/' + encodeURIComponent(t) + '/false', { method: 'POST', credentials: 'include', headers: { 'Content-Type': 'application/json' }, body: corpo })
+            .then(function (r) { return r.ok ? r.json() : null; }).then(function (j) { var e = j && (j.entities || []).find(function (x) { return x.numeroProcesso === num; }); return e ? t : proxima(); }, proxima); }
+        return proxima();
+      } }).then(function (res) { return { aba: abas[0], tarefa: res && res[0] && res[0].result }; });
+    }).then(function (r) {
+      if (!r.tarefa) throw new Error('processo não achado nas tarefas do gabinete');
+      var num = fmt(chave), filtro = btoa(JSON.stringify({ numeroProcesso: num, competencia: '', etiquetas: [] }));
+      var url = 'https://pje2g.trf3.jus.br/pje/ng2/dev.seam#/painel-usuario-interno/lista-processos-tarefa/' + encodeURIComponent(r.tarefa) + '/' + encodeURIComponent(filtro);
+      return chrome.tabs.create({ url: url, active: true, index: r.aba.index + 1 }).then(function () { return { ok: true, tarefa: r.tarefa }; });
+    }).catch(function (e) { return { ok: false, erro: e.message || String(e) }; });
+  }
   chrome.runtime.onMessage.addListener(function (msg, _s, responder) {
     if (!msg || msg.tipo !== 'hero-ir-tarefa') return;
-    chrome.tabs.query({ url: 'https://pje2g.trf3.jus.br/*' }).then(function (abas) {
-      if (!abas || !abas.length) throw new Error('abra o PJe numa aba e entre com o seu login');
-      var a = abas.find(function (t) { return /\/Painel\/painel|painel/i.test(t.url || ''); }) || abas[0];
-      return chrome.tabs.update(a.id, { active: true }).then(function () { return chrome.windows.update(a.windowId, { focused: true }).catch(function () {}); }).then(function () {
-        return chrome.tabs.sendMessage(a.id, { tipo: 'hero-ir-tarefa', numero: fmt(String(msg.numero || '').replace(/\D/g, '')), tarefa: msg.tarefa || '' });
-      });
-    }).then(function (r) { responder(r || { ok: false, erro: 'a lista de tarefas do PJe não respondeu' }); }, function (e) { responder({ ok: false, erro: e.message || String(e) }); });
+    acharTarefa(msg.numero, msg.tarefa).then(responder);
     return true;
   });
   self.HeroAutos = { abrirAutos: abrirAutos };
