@@ -3,7 +3,7 @@
  "versao": 1,
  "nome": "15/12/2026",
  "date": "2026-12-15",
- "atualizadoEm": "2026-12-12T11:49:40.565Z",
+ "atualizadoEm": "2026-12-12T11:49:49.888Z",
  "itens": [
   {
    "cnj": "5007018-67.2024.4.03.6000",
@@ -4958,7 +4958,7 @@
    "resultado": "",
    "dataMinuta": "2026-12-04",
    "dataCorrecao": "2026-12-11",
-   "dataLiberacao": "",
+   "dataLiberacao": "2026-12-12",
    "obs": "",
    "ctl": {
     "resJulg": "Proposta: apelação do DNIT só sobre honorários (redução a 5% pelo artigo 90, § 4º, do CPC, reconhecimento do pedido). A decisão ID 383688304 (16/07/2026, 4ª Turma) determinou a redistribuição à Turma Regional de MS (artigo 43 do CPC). Paradigma: não há precedente direto do Relator; aplicar os temas indicados.",
@@ -4967,8 +4967,8 @@
      "pendencias": [],
      "obsGeral": "Sentença extinguiu sem mérito (ID 344690916), integrada nos embargos de declaração (ID 344690921); contrarrazões (ID 344690924); decisão sobre competência (ID 383688304)."
     },
-    "editadoPor": "Bruno",
-    "editadoEm": "2026-12-11T23:51:47.095Z",
+    "editadoPor": "Bruno · painel CMT",
+    "editadoEm": "2026-12-12T11:49:49.888Z",
     "lote": {
      "id": "1512-2s",
      "item": 97,
