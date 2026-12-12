@@ -6,7 +6,7 @@
   "arquivo": "acervo/fonte.json",
   "chave": "processo"
  },
- "atualizado_em": "2026-12-12T00:15:07.410Z",
+ "atualizado_em": "2026-12-12T00:45:51.311Z",
  "registros": [
   {
    "processo": "0000011-75.2025.4.03.6000",
@@ -287755,7 +287755,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-12T00:15:07.410Z",
+    "atualizado_em": "2026-12-12T00:45:51.310Z",
     "Sentença - Data": "13/02/2026",
     "Autos - Inteiro teor": "Peça essencial sem texto",
     "Autos - Peças essenciais sem texto": "392611815 (Outras peças)",
@@ -288062,7 +288062,8 @@
       "ids": "408530532",
       "data": "2026-08-19"
      }
-    ]
+    ],
+    "Origem - Juízo": "2ª Vara Federal de Campo Grande Rua Delegado"
    },
    "triagem": {
     "Urgência": "",
@@ -288091,7 +288092,7 @@
     "Observação da Representação": "Advogados do exequente (OAB 30.501 e 3.842), constituídos no 1º grau.",
     "MPF": "Não se aplica",
     "MPF - Custos Legis": "Sem hipótese",
-    "ID do Parecer MPF": "",
+    "ID do Parecer MPF": "392611813",
     "Parecer - Sentido": "",
     "MPF - Info adicional": "",
     "Observação MPF": "",
@@ -288124,7 +288125,8 @@
     "Proposta de julgamento": "Julgamento colegiado da apelação, com o modelo vigente do lote 28,86%.",
     "Status da triagem": "Triado",
     "Destino - Confirmado em": "2026-11-27",
-    "Destino - Confirmado por": "Bruno"
+    "Destino - Confirmado por": "Bruno",
+    "MPF - Data": "2024-07-26"
    },
    "producao": {
     "Destino": "Sessão",

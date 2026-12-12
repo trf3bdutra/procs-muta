@@ -3,7 +3,7 @@
  "versao": 1,
  "nome": "15/12/2026",
  "date": "2026-12-15",
- "atualizadoEm": "2026-12-12T00:12:18.359Z",
+ "atualizadoEm": "2026-12-12T00:45:51.717Z",
  "itens": [
   {
    "cnj": "5007018-67.2024.4.03.6000",
@@ -677,7 +677,13 @@
        "em": "2026-12-07",
        "por": "Index · lote 1512-2886"
       }
-     ]
+     ],
+     "orig": {
+      "juizo": "2ª Vara Federal de Campo Grande Rua Delegado"
+     },
+     "mpfx": {
+      "id": "392611813"
+     }
     },
     "resJulg": "Proposta: voto próprio (sem modelo no lote): honorários na desistência homologada",
     "lote": {
@@ -686,7 +692,7 @@
      "autos": 0
     },
     "editadoPor": "Bruno",
-    "editadoEm": "2026-12-12T00:12:18.359Z"
+    "editadoEm": "2026-12-12T00:45:51.717Z"
    }
   },
   {
