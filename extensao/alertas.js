@@ -328,6 +328,7 @@
       if(x.hasAttribute('data-ap-ajustes')){var dj=$('ap-aj');A.ajAberto=!(dj&&dj.open);A.ajFoco=A.ajAberto;pintar();return;}
       if(x.hasAttribute('data-aj-ctl')){abrir(false);if(window.MutaAbas)window.MutaAbas.ir('ctl');return;}
       if(x.hasAttribute('data-aj-reset')){if(!A.ajReset){A.ajReset=true;pintar();return;}A.ajReset=false;ajRestaurar();return;}
+      if(x.dataset.apVc){if(window.MutaPerfil&&MutaPerfil.verComo)MutaPerfil.verComo(x.dataset.apVc==='desenvolvedor'?'':x.dataset.apVc);pintar();try{document.dispatchEvent(new CustomEvent('hero:vercomo'));}catch(e){}return;}
       if(x.hasAttribute('data-ap-sair')){abrir(false);var u=ses&&ses.estado?ses.estado():null;if(u&&u.estado==='on'){var gb=window.MutaGabinete;Promise.resolve().then(function(){return gb&&gb.gravarPendente?gb.gravarPendente():null;}).catch(function(){}).then(function(){return ses.sair();});}return;}
       if (x.dataset.apFl) { A.filtroAl = A.filtroAl === x.dataset.apFl ? '' : x.dataset.apFl; pintar(); return; }
       if (x.dataset.apAbrir) { var BR = window.MutaProntuarioBridge; abrir(false); if (window.MutaAbas) window.MutaAbas.ir('pront'); if (BR && BR.abrirProcesso) BR.abrirProcesso(x.dataset.apAbrir); return; }
@@ -454,6 +455,12 @@
     /* 0.88.1 (pedido do gestor): o estado do PJe (antes no balão da bolinha ao lado do título) fica aqui; as opções, nos Ajustes */
     var pb = document.getElementById('pje-bar'), pst = document.getElementById('pje-status');
     if (pb && pst) h += '<p class="hb-pje" data-estado="' + esc(pb.dataset.estado || '') + '"><i class="hb-pje-dot" aria-hidden="true"></i><span>' + esc(pst.textContent) + '</span></p>';
+    /* 0.89.3 (pedido do gestor): o "ver como" do desenvolvedor no balão do perfil, valendo para todo o painel (antes só no menu do Gabinete) */
+    var MP = window.MutaPerfil;
+    if (on && MP && MP.real && MP.real() === 'desenvolvedor' && MP.verComo) {
+      var nv = (MP.nivel && MP.nivel()) || 'desenvolvedor', VC = [['desenvolvedor', 'Desenvolvedor'], ['desembargador', 'Desembargador'], ['assessor', 'Assessor'], ['servidor', 'Servidor']];
+      h += '<div class="hb-vc" role="group" aria-label="Ver o painel como"><span class="hb-vc-l">Ver como</span>' + VC.map(function (v) { return '<button type="button" data-ap-vc="' + v[0] + '" aria-pressed="' + (v[0] === nv) + '"' + (v[0] === nv ? ' class="on"' : '') + '>' + v[1] + '</button>'; }).join('') + '</div>';
+    }
     return h;
   }
   function pAjustes() {

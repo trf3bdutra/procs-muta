@@ -26,8 +26,8 @@
   function pode(q) { var n = nivelP(); return q.on && (n ? (n === 'desenvolvedor' || n === 'desembargador') : (q.gestor || q.des)); }
   var PNOME = { desenvolvedor: 'Desenvolvedor', desembargador: 'Desembargador', assessor: 'Assessor', servidor: 'Servidor' };
   function rotuloP() { var n = nivelP() || 'desembargador';
-    if (!devReal()) return '<span class="gbn-ey">Painel do ' + (PNOME[n] || 'Desembargador') + '</span>';
-    return '<label class="gbn-ey gbn-vc">Painel do <select data-gbn-vc aria-label="Ver o Gabinete como">' + ['desenvolvedor', 'desembargador', 'assessor', 'servidor'].map(function (k) { return '<option value="' + k + '"' + (k === n ? ' selected' : '') + '>' + PNOME[k] + '</option>'; }).join('') + '</select></label>'; }
+    /* 0.89.3 (pedido do gestor): o desenvolvedor escolhe o "ver como" no balão do perfil (alertas.js › data-ap-vc); aqui fica só o rótulo */
+    return '<span class="gbn-ey">Painel do ' + (PNOME[n] || 'Desembargador') + '</span>'; }
   function mon() { return !!(window.MutaPerfil && MutaPerfil.monitor && MutaPerfil.monitor() && window.MutaMonitor); }
   function X() { return (window.MutaGestao && MutaGestao._X) || {}; }
   function aberto(id) { var p = $(id); return !!(p && !p.hidden); }
@@ -274,6 +274,7 @@
   if (window.MutationObserver) ['panel-gab', 'panel-mon'].forEach(function (id) { var p = $(id); if (p) new MutationObserver(modos).observe(p, { attributes: true, attributeFilter: ['hidden', 'data-mon'] }); });
   document.addEventListener('hero:chegadas', modos);
   document.addEventListener('hero:perfil', function () { modos(); pintar(); });
+  document.addEventListener('hero:vercomo', function () { try { modos(); pintar(); } catch (e) {} });
   app.addEventListener('change', function (e) { var s = e.target.closest && e.target.closest('[data-gbn-vc]'); if (!s || !window.MutaPerfil || !MutaPerfil.verComo) return; MutaPerfil.verComo(s.value === 'desenvolvedor' ? '' : s.value); modos(); pintar(); });
   if (window.MutaSessao && MutaSessao.ouvir) MutaSessao.ouvir(function () { G.mes = null; modos(); pintar(); });
   window.MutaPainelGab = { abrir: abrir, pintar: pintar, modos: modos, ir: ir, pode: function (q) { return pode(q || quem()); } };
