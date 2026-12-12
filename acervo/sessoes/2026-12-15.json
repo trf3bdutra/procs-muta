@@ -3,7 +3,7 @@
  "versao": 1,
  "nome": "15/12/2026",
  "date": "2026-12-15",
- "atualizadoEm": "2026-12-12T05:33:19.330Z",
+ "atualizadoEm": "2026-12-12T05:33:28.907Z",
  "itens": [
   {
    "cnj": "5007018-67.2024.4.03.6000",
@@ -8180,7 +8180,7 @@
    "resultado": "",
    "dataMinuta": "2026-11-30",
    "dataCorrecao": "",
-   "dataLiberacao": "",
+   "dataLiberacao": "2026-12-12",
    "obs": "sem vulnerabilidade, pai servidor publico",
    "ctl": {
     "cartao": {
@@ -8231,8 +8231,8 @@
      "item": 157,
      "autos": 0
     },
-    "editadoPor": "Planilha Google",
-    "editadoEm": "2026-12-01T05:15:52.336Z"
+    "editadoPor": "Bruno · painel CMT",
+    "editadoEm": "2026-12-12T05:33:28.907Z"
    }
   },
   {
