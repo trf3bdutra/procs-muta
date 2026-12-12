@@ -538,16 +538,51 @@ test('painel 0.84.8: Decisão da monocrática (título, pronunciamento, hipótes
     await pg.waitForSelector('#gab .hp-dec', { timeout: 15000 });
     assert.equal(await pg.$('#gab .hp-dec .hp-dtit'), null, '0.85.8: o título do caso foi para o cabeçalho');
     assert.match(await pg.textContent('#gab .hp-cab2 .hp-dc-add'), /detalhamento da minuta/);
-    assert.match(await pg.$eval('#gab .hp-dhip2', x => x.value), /^III/, 'hipótese marcada (menu)');
-    /* 0.85.3: resultado numa lista suspensa, os mais usados primeiro */
-    assert.deepEqual(await pg.$$eval('#gab .hp-dres2 optgroup[label="Mais usados"] option', L => L.map(x => x.value)), ['Provido', 'Parcialmente provido', 'Desprovido', 'Não conhecido']);
-    await pg.selectOption('#gab .hp-dres2 select', 'Desprovido'); await pg.dispatchEvent('#gab .hp-dres2 select', 'change');
+    /* 0.86.5: hipótese e resultado em botões, como na página Mono do Ex Officio */
+    assert.match(await pg.$eval('#gab .hp-dhip .pm-ch.on', x => x.dataset.v), /^III/, 'hipótese marcada');
+    assert.deepEqual(await pg.$$eval('#gab .hp-dres .pm-ch', L => L.map(x => x.dataset.v)), ['Provido', 'Parcialmente provido', 'Desprovido', 'Não conhecido']);
+    await pg.click('#gab .hp-dres .pm-ch[data-v="Desprovido"]');
     await pg.waitForFunction(() => window.MutaGabinete.V('producao', 'Voto - Resultado') === 'Desprovido', null, { timeout: 5000 });
     await foto('jul-mono.png');
     assert.equal(await pg.$('#gab .hp-urgb'), null, 'sem urgência, sem o Pedido urgente');
     await pg.click('#gab .hp-urgsw input');
     await pg.waitForSelector('#gab .hp-urgb [data-fk="triagem.Urgência"]', { timeout: 15000 });
     await foto('jul-urg.png');
+    assert.deepEqual(P.erros, []);
+  } finally { await P.fim(); }
+});
+
+/* 0.86.5: Encaminhamento com pendências prévias e ato prévio vinculado à pendência; seleção prévia só no colegiado */
+test('painel 0.86.5: pendências prévias e ato prévio no Encaminhamento; seleção prévia só no colegiado', { skip: pular, timeout: 120000 }, async () => {
+  let P = await abrir({ processo: CNJ, origem: {}, triagem: { 'Tipo de Julgamento': 'Apelação', 'O que falta sanar': 'Conferir o preparo · Bruno · 11/12/2026 10:00' }, producao: { Destino: 'Monocrática' }, pauta: {}, controles: {} }, { sigilo: '', liberado: true }, 'pauta');
+  try {
+    const { pg } = P;
+    await pg.click('#gab [data-hp="tri"]');
+    await pg.waitForSelector('#gab .hp-body[data-hp-aba="tri"] .hp-pre', { timeout: 15000 });
+    assert.equal(await pg.$('#gab .hp-body [data-fk="triagem.Seleção Prévia"]'), null, 'monocrática não tem seleção prévia');
+    assert.equal(await pg.$('#gab .hp-body [data-fk="producao.Mono - Tipo de ato"]'), null, 'o ato da monocrática terminativa fica no Julgamento');
+    assert.equal(await pg.$$eval('#gab .hp-pre .hp-pre-l li', L => L.length), 1);
+    await pg.selectOption('#gab .hp-pre [data-pre-ato]', 'Despacho');
+    await pg.fill('#gab .hp-pre [data-pre-fund]', 'intimar para comprovar o preparo');
+    await pg.click('#gab .hp-pre [data-pre-aadd]');
+    await pg.waitForFunction(() => { const m = JSON.parse(window.MutaGabinete.V('origem', 'Mapa de próximos passos') || '{}'); const p = (m.passos || [])[0]; return p && p.previo && p.pronunciamento === 'Despacho' && /Conferir o preparo/.test(p.pendencia || ''); }, null, { timeout: 5000 });
+    await pg.waitForSelector('#gab .hp-pre .hp-pre-at li', { timeout: 5000 });
+    await pg.fill('#gab .hp-pre [data-pre-nova]', 'Juntar a procuração'); await pg.press('#gab .hp-pre [data-pre-nova]', 'Enter');
+    await pg.waitForFunction(() => /Juntar a procuração/.test(window.MutaGabinete.V('triagem', 'O que falta sanar')), null, { timeout: 5000 });
+    if (process.env.HERO_FOTO) { await pg.waitForTimeout(300); await (await pg.$('#gab .hp-body > .hp-sec')).screenshot({ path: path.join(process.env.HERO_FOTO, 'tri-enc.png') }); }
+    await pg.click('#gab [data-hp="pro"]');
+    await pg.waitForSelector('#gab .hp-body[data-hp-aba="pro"] [data-fk="producao.Mono - Tipo de ato"]', { timeout: 15000 });
+    assert.deepEqual(P.erros, []);
+  } finally { await P.fim(); }
+  P = await abrir({ processo: CNJ, origem: {}, triagem: { 'Tipo de Julgamento': 'Apelação', 'Status da triagem': 'Triado' }, producao: { Destino: 'Sessão' }, pauta: {}, controles: {} }, { sigilo: '', liberado: true }, 'pauta');
+  try {
+    const { pg } = P;
+    await pg.click('#gab [data-hp="tri"]');
+    await pg.waitForSelector('#gab .hp-body[data-hp-aba="tri"] .hp-sel [data-fk="triagem.Seleção Prévia"]', { timeout: 15000 });
+    await pg.selectOption('#gab .hp-sel [data-fk="triagem.Seleção Prévia"]', 'SELECIONADO PREVIAMENTE');
+    await pg.waitForFunction(() => window.MutaGabinete.V('triagem', 'Seleção Prévia') === 'SELECIONADO PREVIAMENTE', null, { timeout: 5000 });
+    await pg.waitForSelector('#gab .hp-sel [data-fk="pauta.Nova sessão de destino"]', { timeout: 5000 });
+    if (process.env.HERO_FOTO) { await pg.waitForTimeout(300); await (await pg.$('#gab .hp-body > .hp-sec')).screenshot({ path: path.join(process.env.HERO_FOTO, 'tri-coleg.png') }); }
     assert.deepEqual(P.erros, []);
   } finally { await P.fim(); }
 });

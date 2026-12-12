@@ -2606,3 +2606,34 @@ html[data-tema=escuro] #gab .hp-body>.hp-sec>h3{color:#e6c27a!important}
 #gab #hp-aco .hp-sg-sec{margin:6px 0 3px!important}
 #gab #hp-aco .hp-sg:has(>.hp-sg-ck:empty){grid-template-columns:minmax(0,1fr) auto!important}
 #gab #hp-aco .hp-sg-ck:empty{display:none!important}
+/* 0.86.5 · seleção prévia (só no colegiado) com a sessão pretendida ao lado */
+#gab .hp-body .hp-f.hp-sel{grid-column:1/-1;display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 14px}
+#gab .hp-body .hp-f.hp-sel>.gf{margin:0}
+/* 0.86.5 · Encaminhamento: pendências prévias ao julgamento e ato prévio com fundamento */
+#gab .hp-body .hp-f.hp-pre{grid-column:1/-1;display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 14px;margin-top:4px}
+@media (max-width:420px){#gab .hp-body .hp-f.hp-pre{grid-template-columns:minmax(0,1fr)}}
+#gab .hp-pre-b{display:flex;flex-direction:column;gap:5px;min-width:0}
+#gab .hp-pre-b>.gl{font-weight:600;font-size:12px}
+#gab .hp-pre-b>.gl i{font-style:normal;font-family:var(--p53-mono,ui-monospace,monospace);font-size:9.5px;color:#a57829;border:1px solid #d8d3c6;padding:0 4px;margin-left:4px}
+#gab .hp-pre-l{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:4px}
+#gab .hp-pre-l li{display:flex;align-items:flex-start;gap:6px;padding:4px 6px 4px 8px;border:1px solid var(--hp-linha,#d8d3c6);border-left:3px solid #c98a2b;background:var(--hp-card,#fff);font-size:12px;line-height:1.3}
+#gab .hp-pre-at li{border-left-color:#235a55}
+#gab .hp-pre-l li>span{flex:1;min-width:0}
+#gab .hp-pre-l small{display:block;font-size:9.5px;color:#7a7466;margin-top:1px}
+#gab .hp-pre-ok,#gab .hp-pre-x{border:0;background:none;cursor:pointer;color:#235a55;font-size:13px;padding:0 2px;line-height:1}
+#gab .hp-pre-x{color:#8a8172}
+#gab .hp-pre-vz{margin:0;font-size:11px;color:#8a8172}
+#gab .hp-pre-n,#gab .hp-pre-f{display:flex;flex-wrap:wrap;gap:5px}
+#gab .hp-pre-n input{flex:1;min-width:0}
+#gab .hp-pre-f select{flex:1 1 45%;min-width:0}
+#gab .hp-pre-f input{flex:1 1 100%;min-width:0}
+/* 0.86.5 · Decisão da monocrática como na página Mono do Ex Officio: hipótese e resultado em botões, "outro" em menu */
+#gab#gab .hp-body>.hp-sec.hp-dec>h3,#gab#gab .hp-body>.hp-sec.hp-urgb>h3{display:flex!important;align-items:center;flex-wrap:nowrap}
+#gab#gab .hp-body>.hp-sec.hp-dec>h3 small,#gab#gab .hp-body>.hp-sec.hp-urgb>h3 small{margin-left:auto!important;flex:0 0 auto!important;display:inline!important;padding:0!important;font:400 11px Inter,system-ui,sans-serif!important;letter-spacing:0!important;text-transform:none!important;color:var(--hp-rot,#5b666a)!important}
+#gab .hp-body>.hp-sec.hp-dec .hp-dec-c .hp-dl{margin:10px 0 5px;font:600 12px Inter,system-ui,sans-serif;color:var(--hp-tinta,#203b39)}
+#gab .hp-body>.hp-sec.hp-dec .hp-dec-c .hp-dl:first-child{margin-top:0}
+#gab .hp-body>.hp-sec.hp-dec .hp-dhip{margin:0}
+#gab .hp-body>.hp-sec.hp-dec .hp-dhip .pm-ch{height:26px;padding:0 10px}
+#gab .hp-body>.hp-sec.hp-dec .hp-dres .pm-ch{height:26px;padding:0 10px}
+#gab .hp-dres .hp-dout select{position:static!important;opacity:1!important;height:26px;padding:0 6px 0 10px;border:1px solid #d8d3c6;border-radius:999px;background:#fff;font:600 11.5px Inter,system-ui,sans-serif;color:#4f5d61;cursor:pointer;width:auto}
+#gab .hp-dres .hp-dout.on select{background:#4f5d61;border-color:#4f5d61;color:#fff}
