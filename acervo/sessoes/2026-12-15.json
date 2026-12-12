@@ -3,7 +3,7 @@
  "versao": 1,
  "nome": "15/12/2026",
  "date": "2026-12-15",
- "atualizadoEm": "2026-12-12T11:52:11.802Z",
+ "atualizadoEm": "2026-12-12T11:52:19.596Z",
  "itens": [
   {
    "cnj": "5007018-67.2024.4.03.6000",
@@ -6131,7 +6131,7 @@
    "resultado": "",
    "dataMinuta": "2026-12-04",
    "dataCorrecao": "2026-12-11",
-   "dataLiberacao": "",
+   "dataLiberacao": "2026-12-12",
    "obs": "",
    "ctl": {
     "resJulg": "Proposta: apelação da impetrante contra a denegação (exclusão do ICMS do valor de aquisição para créditos de PIS/COFINS; Lei 14.592/2023 e Tema 1.231/STJ). Paradigma: não há precedente direto do Relator; aplicar os temas indicados.",
@@ -6140,8 +6140,8 @@
      "pendencias": [],
      "obsGeral": "Sentença denegou a segurança (ID 302325666); embargos rejeitados (ID 302325677); apelação (ID 302325732); contrarrazões (ID 302325739)."
     },
-    "editadoPor": "Bruno",
-    "editadoEm": "2026-12-11T23:55:16.766Z",
+    "editadoPor": "Bruno · painel CMT",
+    "editadoEm": "2026-12-12T11:52:19.596Z",
     "lote": {
      "id": "1512-2s",
      "item": 122,
