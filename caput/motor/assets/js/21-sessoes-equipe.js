@@ -179,7 +179,7 @@
   }
   function novaSessao(data, fases) { var f = Object.assign({ pauta: '', inicio: '', minutas: '', liberacao: '' }, fases || {}); if (!f.liberacao && data) f.liberacao = deslocaUteis(data, -regraPainel().liberacao);
     return { id: 's' + data + '-' + Math.random().toString(36).slice(2, 5), data: data, hora: '', numero: '', arquivo: '', fases: f, itens: [] }; }
-  setInterval(function () { aplicarCatalogo(false); if (REPO.lido) fundirEquipePainel(); sessoesDoPainel(); }, 1500);
+  setInterval(function () { aplicarCatalogo(false); if (REPO.lido) fundirEquipePainel(); sessoesDoPainel(); try { autoEtiquetagem(); } catch (e) { console.warn('[sessão] etiquetagem automática:', e.message); } }, 1500);
 
   /* ================= procs-muta: leitura e gravação =================
      acervo/sessoes/calendario.json  calendário de sessões (datas, hora, marcos)
@@ -1182,6 +1182,26 @@ html[data-theme=dark] .pc-s.inc{background:#2a1c1f;border-color:#6b3a36}html[dat
       if (mpf && (it.mpf || '') !== mpf) (it.mpf ? man : dif).push('mpf');
       return { it: it, inf: inf, ap: ap, meta: meta, mpf: mpf, dif: dif, man: man }; }).filter(function (p) { return p.dif.length || p.man.length; });
   }
+  /* 12/12/2026 (pedido do gestor): etiquetagem automática — as regras de Acervo e regras (tarefa do PJe, classe e regras de etiquetas) valem sozinhas nas pautas
+     de hoje em diante, sem o botão "Aplicar": preenchem apreciação (tipo de julgamento), meta e MPF que ainda não foram fixados e atualizam o que elas mesmas
+     aplicaram (it.auto) quando a tarefa, a etiqueta ou a regra muda; o que foi fixado à mão não muda. Na etapa 3 · Etiquetagem só se confere e confirma. */
+  var ETQ_AUTO = { sig: '' };
+  function hojeIso() { var d = new Date(); return d.getFullYear() + '-' + ('0' + (d.getMonth() + 1)).slice(-2) + '-' + ('0' + d.getDate()).slice(-2); }
+  function autoEtiquetagem() {
+    if (!REPO.lido) return; var A = acervo(); if (!A.by.size) return; var h = hojeIso();
+    var SS = S.sessoes.filter(function (x) { return x.data >= h && (x.itens || []).length; }); if (!SS.length) return;
+    var sig = A.key + '|' + JSON.stringify((S.regras || []).map(function (r) { return [r.id, r.on, r.ef, r.v, r.termos, r.exceto, r.classes, r.conds, r.liga]; })) + '|' + SS.map(function (x) { return x.id + ':' + x.itens.length + ':' + JSON.stringify(x.regrasOff || []) + ':' + x.itens.map(function (i) { return (i.tipoManual || '') + (i.meta || '') + (i.mpf || ''); }).join(','); }).join(';');
+    if (sig === ETQ_AUTO.sig) return; ETQ_AUTO.sig = sig;
+    var mexeu = 0;
+    SS.forEach(function (ss) { var n = 0, quem = [];
+      propostas(ss.itens.map(function (it) { return { it: it, inf: infoItem(it, ss) }; })).forEach(function (p) { var it = p.it, au = it.auto || {}, val = { ap: p.ap, meta: p.meta, mpf: p.mpf }, cpo = { ap: 'tipoManual', meta: 'meta', mpf: 'mpf' }, mud = false;
+        ['ap', 'meta', 'mpf'].forEach(function (k) { var v = val[k]; if (!v) return;
+          var livre = p.dif.indexOf(k) >= 0, minha = p.man.indexOf(k) >= 0 && au[k] != null && it[cpo[k]] === au[k];
+          if (livre || minha) { it[cpo[k]] = v; au[k] = v; mud = true; } });
+        if (mud) { it.auto = au; n++; quem.push(dig(it.cnj)); } });
+      if (n) { ss.etqAuto = { em: new Date().toISOString(), n: n, cnjs: quem.slice(0, 200) }; if (ss.etqConf) ss.etqConf.desatualizada = true; mexeu += n; } });
+    if (mexeu) { ETQ_AUTO.sig = ''; salvar(); if (root && !root.hidden) render(); }
+  }
   var AP_T = { '—': '1º julg', ED: 'ED', AgInt: 'AgInt', JR: 'Retrat', AI: 'AI', META: 'META', '': 'auto' };
   function painelSessao(ss, rows) {
     var min = !!UI.pnMin, aba = UI.pnAba || 'regras', P = propostas(rows), sel = UI.pnSel || (UI.pnSel = {});
@@ -1987,6 +2007,8 @@ html[data-theme=dark] .pc-s.inc{background:#2a1c1f;border-color:#6b3a36}html[dat
         var pr = propostas([{ it: it, inf: inf }])[0] || null;
         return { item: it.item, cnj: it.cnj, assunto: inf.assunto, classe: inf.classe, recurso: inf.recurso, secao: inf.secao, tarefa: r.tarefa_atual || '', tipo: julgKey(it, inf), c: inf.c, tags: tags, porRegra: PR.filter(function (g) { return !g.tags.length; }),
           mpf: it.mpf || '', meta: it.meta || '', tipoManual: it.tipoManual || '', proposta: pr ? { ap: pr.ap, meta: pr.meta, mpf: pr.mpf, dif: pr.dif, man: pr.man } : null }; }); },
+    etiquetagemAuto: function (id) { var ss = S.sessoes.find(function (x) { return x.id === id; }); return ss ? { auto: ss.etqAuto || null, conf: ss.etqConf || null } : null; },
+    confirmarEtiquetagem: function (id, por) { var ss = S.sessoes.find(function (x) { return x.id === id; }); if (!ss) return false; ss.etqConf = { em: new Date().toISOString(), por: por || '' }; salvar(); return true; },
     aplicarConversoes: function (id, cnjs, forcar) { var ss = S.sessoes.find(function (x) { return x.id === id; }); if (!ss) return 0; var quer = new Set((cnjs || []).map(dig)), n = 0;
       propostas(ss.itens.map(function (it) { return { it: it, inf: infoItem(it) }; })).forEach(function (p) { if (!(p.dif.length || (forcar && p.man.length)) || !quer.has(dig(p.it.cnj))) return; p.it.tipoManual = p.ap; if (p.meta) p.it.meta = p.meta; if (p.mpf) p.it.mpf = p.mpf; n++; });
       if (n) { salvar(); if (root && !root.hidden) render(); } return n; },

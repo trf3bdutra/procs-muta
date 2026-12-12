@@ -14,6 +14,23 @@ const CTL = ['mpf', 'parecer', 'prelim', 'tempest', 'preparo', 'repres', 'midias
 const GESTOR = ['servidor', 'corretor', 'resultado'];   /* designação e desfecho: só o gestor (CMT_GESTOR) */
 const dg = s => String(s || '').replace(/\D/g, '');
 
+/* recortes do Monitoramento para os filtros do Controle de pauta (12/12/2026, pedido do gestor): urgência atual, caso sensível, meta e sobrestado,
+   pelas mesmas regras das páginas do Monitoramento (_metas, _sobr, _sens, _urgbase e a ficha); índice guardado por 2 minutos para a releitura de 30 s não pesar */
+let MON = null, MON_T = 0;
+async function monIdx() {
+  if (MON && Date.now() - MON_T < 120e3) return MON;
+  const lista = (mod, f) => require(mod).base().then(B => (Array.isArray(B) ? B : (B && B.lista) || []).map(f || (x => x.cnj))).catch(() => []);
+  const [M, Sb, Sx, ant, op] = await Promise.all([lista('./_metas', x => [x.cnj, (x.metas || []).join(', ') || 'Meta']), lista('./_sobr'), lista('./_sens'),
+    require('./_urgbase').anteriores().catch(() => new Set()), FICHA.lerOpLeitura().catch(() => ({ doc: {} }))]);
+  const out = {}, pega = k => (out[k] = out[k] || {});
+  M.forEach(([c, m]) => { pega(dg(c)).meta = m; }); Sb.forEach(c => { pega(dg(c)).sobr = true; }); Sx.forEach(c => { pega(dg(c)).sens = true; });
+  ((op.doc || {}).registros || []).forEach(r => { const k = dg(r.processo), t = r.triagem || {}, c = r.controles || {};
+    if (c['Sensível - Incluído'] === 'Sim') pega(k).sens = true; if (c['Sensível - Excluído'] === 'Sim' && out[k]) delete out[k].sens;
+    /* urgência como no Monitoramento › Urgências: ativa, não apreciada nem afastada, e só a atual (a registrada antes de 11/12/2026 fica de fora) */
+    if (t['Urgência'] && !/^(Apreciada|Afastada)/.test(String(t['Urgência - Apreciação'] || '')) && !ant.has(k)) pega(k).urg = String(t['Urgência']); });
+  MON = out; MON_T = Date.now(); return MON;
+}
+
 /* Solicitações da sessão: leitura das fontes existentes, sem criar ou efetivar ocorrências. */
 function diaSol(v) { const s=String(v||'').trim(),m=/^(\d{2})\/(\d{2})\/(\d{4})$/.exec(s);return m?m[3]+'-'+m[2]+'-'+m[1]:/^\d{4}-\d{2}-\d{2}$/.test(s)?s:''; }
 function solicitacoesSessao(data,dados,doc,pen,acervo){
@@ -106,7 +123,7 @@ module.exports = async (req, res) => {
     /* só as pautas que o Monitor publicou para a equipe */
     /* leitura: calendário, pauta e acervo (marca de sigilo) em paralelo */
     if (req.method === 'GET') {
-      const [calR, docR, A] = await Promise.all([L.lerJson('acervo/sessoes/calendario.json'), L.lerJson(rel).catch(e => ({ erro: e })), require('./_mono').acervo().catch(() => null)]);
+      const [calR, docR, A, MI] = await Promise.all([L.lerJson('acervo/sessoes/calendario.json'), L.lerJson(rel).catch(e => ({ erro: e })), require('./_mono').acervo().catch(() => null), monIdx().catch(() => null)]);
       const cal = calR.dados;
       if (!(cal.sessoes || []).some(s => s.date === data && s.publicada)) return res.status(403).json({ erro: 'Esta pauta ainda não foi publicada para a equipe.' });
       if (docR.erro) throw docR.erro;
@@ -117,6 +134,7 @@ module.exports = async (req, res) => {
       /* do acervo, só na resposta: prioridade legal, urgência pelas etiquetas, tarefa atual e entrada nela (indicadores da matriz da pauta) */
       if (A) ['itens', 'previa'].forEach(k => (dados[k] || []).forEach(i => { const b = A.base[dg(i.cnj)]; if (!b) return; if (b.sigilo) i.sigilo = b.sigilo;
         const ac = {}; if (b.prioridade) ac.prioridade = b.prioridade; if (b.urgAuto) ac.urgencia = b.urgAuto; if (b.tarefa) ac.tarefa = b.tarefa; if (b.desde) ac.desde = b.desde; if (Object.keys(ac).length) i.acervo = ac; }));
+      if (MI) ['itens', 'previa'].forEach(k => (dados[k] || []).forEach(i => { const m = MI[dg(i.cnj)]; if (m && Object.keys(m).length) i.mon = m; }));
       if(req.query.solicitacoes){
         try{const [op,pen]=await Promise.all([FICHA.lerOpLeitura(),L.lerJson('apoio/equipe-pendencias.json').catch(e=>{if(e.status===404)return {dados:{registros:[]}};throw e;})]);
           dados.solicitacoes=solicitacoesSessao(data,dados,op.doc,pen.dados,A&&A.base);

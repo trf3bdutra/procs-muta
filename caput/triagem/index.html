@@ -666,6 +666,7 @@ html[data-theme="dark"] .cwe-esteira i.feito{color:#0e2132}
 .cwe-lst{border:1px solid var(--b);background:var(--w);min-width:0}
 .cwe-lst-h{position:sticky;top:56px;z-index:4;display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;padding:10px 14px;background:var(--p);border-bottom:1px solid var(--b);font-size:12.5px;color:#4f5a57}
 .cwe-lst-h>span:first-child{flex:1 1 260px}.cwe-lst-h b{color:var(--tx)}
+.cwe-auto{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;margin:0 0 12px;padding:10px 14px;border:1px solid var(--b);border-left:3px solid #a57829;background:#fdf6e6;font-size:12.5px}.cwe-auto>span:nth-child(2){flex:1 1 320px}.cwe-auto.ok{border-left-color:#235a55;background:#eef4f1}.cwe-auto .cwe-k{flex:0 0 100%}.cwe-auto-ok{font:600 11px/1.3 'JetBrains Mono',monospace;letter-spacing:.04em;color:#235a55}
 .cwe-lst-h>button{height:34px;padding:0 14px;border:1px solid var(--b2);border-radius:7px;background:var(--p);font-weight:700;font-size:12px}
 .cwe-tbl{overflow-x:auto}.cwe-tbl table{width:100%;min-width:780px;border-collapse:collapse;font-size:12.5px}
 .cwe-tbl th{text-align:left;padding:9px 12px;border-bottom:1px solid #d8d3c6;font:9.5px ui-monospace,monospace;letter-spacing:.08em;color:var(--m);text-transform:uppercase}
@@ -4008,13 +4009,13 @@ function iaAba(a, rgAba) { if (!IMP) return; const irRg = a === 'rg'; if (irRg) 
 function iaRegras() { if (!IMP || !W.CMTRegrasGerais || !MAPA) return; const st = IMP.mapa || {}, id = st.sel, MP = MAPA, via = st.path != null ? MP.flows[st.path] : null;
   const tri = id && (ESCOPO.triar || []).some((x) => mapaNo(x[0]) === id), entrada = id && mapaFaixa(MP, id) === 0;
   /* tarefas de entrada e de triagem: escopo, destino provável e etiquetas; demais tarefas: escopo; vias (percursos): destino e pronunciamentos; visão geral: acervo */
-  const abas = id ? (entrada || tri ? ['escopo', 'destino', 'etiquetas'] : ['escopo']) : via ? ['destino', 'pronunciamento'] : ['acervo', 'pronunciamento'];
+  const abas = id ? (entrada || tri ? ['escopo', 'destino', 'art932', 'etiquetas'] : ['escopo']) : via ? ['destino', 'art932', 'pronunciamento'] : ['acervo', 'pronunciamento'];
   let aba = IMP.rgPref && abas.indexOf(IMP.rgPref) >= 0 ? IMP.rgPref : abas[0];
   const slot = $('#ia-rg-slot'), alvo = slot || $('#ia-rg'), key = (slot ? 'slot|' : '') + (id || '') + '|' + (st.path != null ? st.path : '') + '|' + abas.join(',') + '|' + aba;
   if (IMP.rgKey === key && alvo.querySelector('.rg')) return; IMP.rgKey = key;
   const rgb = $('#ia-rg'), rgh = $('#ia-rg-h'); if (rgb) rgb.hidden = !!slot; if (rgh) rgh.hidden = !!slot; if (slot && rgb) rgb.innerHTML = '';
-  const hh = $('#ia-rg-h'); if (hh) hh.innerHTML = id ? '<span class="k">Regras da tarefa</span><p><b>' + esc(MP.nodes[id][2]) + '</b> — o escopo da triagem das tarefas do PJe desta estação' + (abas.length > 1 ? ', o destino provável e as regras de etiquetas' : '') + '. Volte à visão geral para as regras do acervo.</p>'
-    : via ? '<span class="k">Regras da via</span><p><b>' + esc(via[0]) + '</b> — o destino provável (caminho, candidatos e prontos) e os pronunciamentos. As regras de cada tarefa aparecem ao escolhê-la no mapa.</p>'
+  const hh = $('#ia-rg-h'); if (hh) hh.innerHTML = id ? '<span class="k">Regras da tarefa</span><p><b>' + esc(MP.nodes[id][2]) + '</b> — o escopo da triagem das tarefas do PJe desta estação' + (abas.length > 1 ? ', o destino provável, as hipóteses de monocrática (art. 932) e as regras de etiquetas' : '') + '. Volte à visão geral para as regras do acervo.</p>'
+    : via ? '<span class="k">Regras da via</span><p><b>' + esc(via[0]) + '</b> — o destino provável (caminho, candidatos e prontos), as hipóteses de monocrática (art. 932) e os pronunciamentos. As regras de cada tarefa aparecem ao escolhê-la no mapa.</p>'
     : '<span class="k">Regras do acervo</span><p>Acervo fonte (entrada, saída, arquivo e históricos) e pronunciamentos. As regras da triagem ficam nas tarefas de entrada e de triagem e nas vias, ao escolhê-las no mapa.</p>';
   W.CMTRegrasGerais.embutir(alvo, { motor: M, abrirMotor: telaMotor, pagina: 'triagem', aba, abas, etiquetasAdmin: true,
     soTarefas: id ? (t) => mapaNo(t) === id : null,
@@ -4717,6 +4718,12 @@ function entrarPeloLink() { return new Promise((fim) => {
   /* 3 · Etiquetagem e 4 · Designação (redator e corretor): etapas próprias da esteira */
   function etapaEtq(ss, d) { if (!d.pauta) return `<section class="cwe-st"><header class="cwe-et"><p class="k">03 / tipo de julgamento, meta e MPF</p><h2>Etiquetagem</h2></header><p class="cwe-nota">As conversões de etiquetas se aplicam depois da pauta oficial.</p></section>`; return etapa3a(ss, d, ''); }
   function etapaDes(ss, d) { if (!d.pauta) return `<section class="cwe-st"><header class="cwe-et"><p class="k">04 / redator e corretor</p><h2>Designação</h2></header><p class="cwe-nota">A designação se aplica depois da pauta oficial.</p></section>`; return etapa3b(ss, d, ''); }
+  /* 12/12/2026 (pedido do gestor): as regras de Acervo e regras (tarefa do PJe, classe e regras de etiquetas) se aplicam sozinhas, pelo motor
+     (21-sessoes-equipe.js › autoEtiquetagem); aqui só se confere e confirma. O que foi fixado à mão não muda (filtro Conferir). */
+  function etqAutoFaixa(ss, d, C) { let st = null; try { st = d.s?.etiquetagemAuto?.(ss.id) || null; } catch (er) {} const au = st?.auto, cf = st?.conf, dt = (x) => { try { return new Date(x).toLocaleString('pt-BR', { day: '2-digit', month: '2-digit', hour: '2-digit', minute: '2-digit' }); } catch (er) { return ''; } };
+    const ok = cf && !cf.desatualizada, man = C.filter((p) => p.proposta?.man.length).length;
+    return `<div class="cwe-auto${ok ? ' ok' : ''}" role="status"><span class="cwe-k">APLICAÇÃO AUTOMÁTICA</span><span>As regras de <b>Acervo e regras</b> valem sozinhas: a tarefa do PJe decide o tipo de julgamento, a classe marca a remessa necessária e o agravo de instrumento, e as regras de etiquetas dão meta, MPF, tema e especificidade. ${au ? `<b>${au.n}</b> processo(s) atualizados em ${e(dt(au.em))}.` : 'Nada a atualizar até agora.'}${man ? ` <b>${man}</b> com valor fixado à mão diferente da regra (filtro Conferir).` : ''}</span>
+      ${ok ? `<span class="cwe-auto-ok">Confirmada${cf.por ? ' por ' + e(cf.por) : ''} em ${e(dt(cf.em))}</span>` : `<button type="button" class="pri" data-cwe="etq-confirmar">${cf?.desatualizada ? 'Confirmar de novo' : 'Confirmar a etiquetagem'}</button>`}</div>`; }
   function etapa3a(ss, d, tabs) {
     const C = convDados(ss, d);
     let tot = 0, conv = 0, ign = 0, sem = 0; const semM = new Map(), grp = new Map();
@@ -4749,7 +4756,8 @@ function entrarPeloLink() { return new Promise((fim) => {
       <div class="cwe-fil" role="group" aria-label="Filtrar os processos"><span class="cwe-k">METAS E TIPO DE JULGAMENTO</span>${F.map(([k, t, n]) => `<button type="button" data-cwe="etq-f" data-v="${k}" aria-pressed="${fl === k}">${e(t)}<span>${n}</span></button>`).join('')}</div>
       <div class="cwe-kpis cwe-k4">${kpi(tot, 'Etiquetas na pauta', 'em ' + C.length + ' processos')}<button type="button" data-cwe="conv-ab" aria-expanded="${est.convAb}"><b>${conv}</b>Convertidas ${est.convAb ? '▴' : '▾'}<small>${est.convAb ? 'recolher a lista' : 'ver todas as conversões'}</small></button>${kpi(ign, 'Ignoradas por regra', 'APTO, SESSÃO, origem…')}<button type="button" data-cwe="etq-f" data-v="${fl === 'sem' ? 'todos' : 'sem'}" aria-pressed="${fl === 'sem'}"><b>${sem}</b>Sem regra<small>${fl === 'sem' ? 'mostrar todos' : 'filtrar os processos'}</small></button></div>
       ${painel}
-      <div class="cwe-2col"><div class="cwe-lst"><div class="cwe-lst-h"><span><b>${aplic} de ${C.filter((p) => p.proposta?.dif.length).length} com conversão a aplicar</b> · desmarque o processo que não deve receber as conversões</span><button type="button" class="pri" data-cwe="etq-aplicar" ${aplic ? '' : 'disabled'}>Aplicar as conversões</button>${fl === 'conf' ? `<button type="button" data-cwe="etq-forcar" title="Troca o valor fixado à mão pelo que as regras dão, nos processos marcados deste filtro">Substituir o fixado pelas regras (${C.filter((p) => p.proposta?.man.length && marcado('etq', A.digits(p.cnj))).length})</button>` : ''}<button type="button" class="cwe-lnk2" data-cwe="etapa" data-n="4">Próximo: designação e correção →</button></div>
+      ${etqAutoFaixa(ss, d, C)}
+      <div class="cwe-2col"><div class="cwe-lst"><div class="cwe-lst-h"><span><b>${C.filter((p) => p.proposta?.dif.length).length ? aplic + ' de ' + C.filter((p) => p.proposta?.dif.length).length + ' ainda sem a regra aplicada' : 'Regras aplicadas em todos os processos'}</b>${C.filter((p) => p.proposta?.dif.length).length ? ' · a aplicação automática alcança esses em instantes' : ''}</span>${C.filter((p) => p.proposta?.dif.length).length ? `<button type="button" data-cwe="etq-aplicar" ${aplic ? '' : 'disabled'}>Aplicar agora</button>` : ''}${fl === 'conf' ? `<button type="button" data-cwe="etq-forcar" title="Troca o valor fixado à mão pelo que as regras dão, nos processos marcados deste filtro">Substituir o fixado pelas regras (${C.filter((p) => p.proposta?.man.length && marcado('etq', A.digits(p.cnj))).length})</button>` : ''}<button type="button" class="cwe-lnk2" data-cwe="etapa" data-n="4">Próximo: designação e correção →</button></div>
         ${vis.map(card).join('') || '<p class="cwe-vazio">Nenhum processo neste filtro.</p>'}
         <div class="cwe-mostra"><span>mostrando ${vis.length} de ${L.length}</span>${L.length > vis.length ? `<button type="button" data-cwe="etq-mais">Mostrar mais 50</button><button type="button" data-cwe="etq-todos">Mostrar todos</button>` : ''}</div></div>
       <div class="cwe-lado">${boxRegrasPauta(ss, d)}
@@ -4989,6 +4997,8 @@ function entrarPeloLink() { return new Promise((fim) => {
       A.msg('Numeração conferida.'); A.render(); return true; }
     if (k === 'c2-so') { est.c2.so = b.dataset.v === '1'; A.render(); return true; }
     if (k === 'c2-todos') { est.c2.todos = true; A.render(); return true; }
+    if (k === 'etq-confirmar') { if (!s?.confirmarEtiquetagem) { A.msg('Motor indisponível.', true); return true; }
+      fetch('/api/login', { credentials: 'same-origin', cache: 'no-store' }).then((r) => r.ok ? r.json() : {}).catch(() => ({})).then((j) => { s.confirmarEtiquetagem(ss.id, j?.usuario || ''); A.msg('Etiquetagem confirmada. Gravação automática no procs-muta em instantes.'); A.render(); }); return true; }
     if (k === 'etq-aplicar') { if (!s?.aplicarConversoes) { A.msg('Motor indisponível.', true); return true; }
       const L = convDados(ss, d).filter((p) => p.proposta?.dif.length && marcado('etq', A.digits(p.cnj))).map((p) => p.cnj);
       if (!L.length || !W.confirm('Aplicar as conversões de etiquetas a ' + L.length + ' processo(s)?\n\nFixa apreciação, meta e MPF que vieram das regras. O que foi fixado à mão não muda.')) return true;
