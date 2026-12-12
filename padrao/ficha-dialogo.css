@@ -619,3 +619,10 @@ html.cmt-fx-open{overflow:hidden!important}
 
 /* tempestividade: avisos e conferência do calendário forense (CMTForense.quadro) */
 .cf-avisos{margin:4px 0 0;padding-left:16px}.cf-avisos li{margin:2px 0}.cf-conferir{margin-top:4px;font-size:11.5px}.cf-conferir summary{cursor:pointer}.cf-conferir ul{margin:4px 0 0;padding-left:16px}
+
+/* tipo de julgamento no cabeçalho em edição: menu suspenso (12/12/2026) */
+.fx-tj-menu{position:relative;display:inline-block;flex:0 0 auto}
+.fx-tj-menu>summary{list-style:none;white-space:nowrap;max-width:180px;overflow:hidden;text-overflow:ellipsis}
+.fx-tj-menu>summary::-webkit-details-marker{display:none}
+.fx-tj-pop{position:absolute;z-index:30;top:calc(100% + 4px);left:0;display:flex;flex-direction:column;gap:2px;flex-wrap:nowrap!important;min-width:220px;padding:8px 10px!important;background:#fff;border:1px solid #d8d3c6;border-radius:8px;box-shadow:0 10px 24px rgba(16,34,46,.18)}
+.fx-tj-pop label{display:flex;align-items:center;gap:6px;white-space:nowrap;font-size:12.5px;padding:2px 0}

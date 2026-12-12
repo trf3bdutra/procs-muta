@@ -525,7 +525,7 @@ function fxAcomp(g){
 }
 function fxAcompChange(t){
  if(!ST.edit||ST.ad.leitura)return false;
- if(t.hasAttribute('data-fx-jtipo')){ST.draft['triagem.Tipo de Julgamento']=Array.from(host.querySelectorAll('[data-fx-jtipo]:checked')).map(function(x){return x.value;}).join(' + ');render();return true;}
+ if(t.hasAttribute('data-fx-jtipo')){var box=t.closest('.fx-acts')||host;ST.draft['triagem.Tipo de Julgamento']=Array.from(new Set(Array.from(box.querySelectorAll('[data-fx-jtipo]:checked')).map(function(x){return x.value;}))).join(' + ');ST.tjAb=!!t.closest('.fx-tj-menu');render();return true;}
  if(t.hasAttribute('data-fx-ac-dest')){ST.draft['producao.Destino']=t.value;if(t.value==='Monocrática')ST.draft['producao.Mono - Tipo de ato']='Decisão monocrática (art. 932)';render();return true;}
  if(t.hasAttribute('data-fx-ac-sess')){ST.draft['triagem.Seleção Prévia']=t.value?'SELECIONADO PREVIAMENTE':'';ST.draft['pauta.Nova sessão de destino']=t.value==='__reserva'?'':t.value;render();return true;}
  return false;
@@ -565,7 +565,8 @@ function fxProcDetalhe(t,html,ab){return '<details class="fx-subgrupo" style="pa
 function fxTipoHeader(){
  var j=val('triagem','Tipo de Julgamento')||val('triagem','Padrão - Espécie'),jt=S(j).split(/\s*(?:\+|;|,|·)\s*/).filter(Boolean),types=['Primeiro julgamento','Apelação','Remessa necessária','Agravo de instrumento','Mandado de segurança','Embargos de declaração','Agravo interno','Juízo de retratação'];
  if(!ST.edit||ST.ad.leitura)return ST.ad.leitura?'<span class="fx2-cl" title="Tipo de julgamento">'+E(j||'A definir')+'</span>':'<button type="button" class="fx-pill fx-mini" data-fx="editar" title="Editar tipo de julgamento">'+E(j||'Tipo de julgamento')+'</button>';
- return '<details class="fx-subgrupo" open><summary class="fx-pill fx-mini" style="cursor:pointer">'+E(j||'Tipo de julgamento')+'</summary><div class="fx-acts" style="padding:6px;flex-wrap:wrap">'+Array.from(new Set(types.concat(jt))).map(function(x){return '<label><input type="checkbox" data-fx-jtipo value="'+E(x)+'"'+(jt.indexOf(x)>=0?' checked':'')+'> '+E(x)+'</label>';}).join('')+'</div></details>';
+ /* 12/12/2026: em edição, o tipo de julgamento é um menu fechado (pílula) que abre por cima, sem empurrar o cabeçalho */
+ var ab=ST.tjAb;ST.tjAb=false;return '<details class="fx-subgrupo fx-tj-menu"'+(ab?' open':'')+'><summary class="fx-pill fx-mini" style="cursor:pointer" title="Tipo de julgamento">'+E(j||'Tipo de julgamento')+' ▾</summary><div class="fx-acts fx-tj-pop">'+Array.from(new Set(types.concat(jt))).map(function(x){return '<label><input type="checkbox" data-fx-jtipo value="'+E(x)+'"'+(jt.indexOf(x)>=0?' checked':'')+'> '+E(x)+'</label>';}).join('')+'</div></details>';
 }
 /* 12/12/2026 (pedido do gestor): Teor dos autos · Documentos e peças em aba própria, Autos, ao lado de Processo (antes de Triagem e Produção),
    com todos os campos que ficavam no bloco 03 da aba Processo (atos e peças do 1º e do 2º grau, registros especializados, pareceres, procurações) */
