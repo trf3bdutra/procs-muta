@@ -3,7 +3,7 @@
  "versao": 1,
  "nome": "15/12/2026",
  "date": "2026-12-15",
- "atualizadoEm": "2026-12-12T12:04:36.612Z",
+ "atualizadoEm": "2026-12-12T12:38:20.113Z",
  "itens": [
   {
    "cnj": "5007018-67.2024.4.03.6000",
@@ -1849,11 +1849,13 @@
      ],
      "orig": {
       "juizo": "2ª Vara Federal de Campo Grande",
-      "valor": "R$ 2.000,00"
+      "valor": "R$ 2.000,00",
+      "custas": "Na forma da fundamentação supra, dada a sucumbência recíproca, condenou o autor ao pagamento de metade das custas processuais e ao pagamento de honorários advocatícios, que arbitro no mínimo previsto pela RESOLUÇÃO…",
+      "honor": "Parte autora · [VALIDAR: valor] · por equidade (artigo 85, § 8º, do CPC)"
      }
     },
     "editadoPor": "Bruno",
-    "editadoEm": "2026-12-12T12:04:36.612Z",
+    "editadoEm": "2026-12-12T12:38:20.113Z",
     "lote": {
      "id": "1512-1s",
      "item": 37,

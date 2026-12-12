@@ -6,7 +6,7 @@
   "arquivo": "acervo/fonte.json",
   "chave": "processo"
  },
- "atualizado_em": "2026-12-12T12:37:42.000Z",
+ "atualizado_em": "2026-12-12T12:38:19.653Z",
  "registros": [
   {
    "processo": "0000011-75.2025.4.03.6000",
@@ -169845,16 +169845,16 @@
    "origem": {
     "Sentença - Decisão": "Procedência: incapacidade definitiva para o serviço militar, isenção e certificado; embargos do autor acolhidos para honorários de R$ 6.772,00 (ID 379900276)",
     "Sentença - ID": "379900272",
-    "Sentença - Honorários": "",
-    "Sentença - Custas": "",
-    "Sentença - Resultado": "",
-    "Sentença - Fundamento": "",
-    "Sentença - Providências": "",
+    "Sentença - Honorários": "Parte autora · [VALIDAR: valor] · por equidade (artigo 85, § 8º, do CPC)",
+    "Sentença - Custas": "Na forma da fundamentação supra, dada a sucumbência recíproca, condenou o autor ao pagamento de metade das custas processuais e ao pagamento de honorários advocatícios, que arbitro no mínimo previsto pela RESOLUÇÃO…",
+    "Sentença - Resultado": "julgou procedente o pedido inicial, para: a) declarar a incapacidade definitiva do autor para o serviço militar, na forma da fundamentação supra; b declará-lo isento da prestação do serviço militar e c) condenar a requerida a expedir o competente Certificado de Isenção em seu favor",
+    "Sentença - Fundamento": "Assim, embora o autor tenha demonstrado que é portador de doença incompatível com o serviço militar, não há como negar que ele não informou previa e oportunamente à Administração Militar sobre tal doença, o que me faz concluir que ele também deu causa ao ajuizamento da ação, sendo imprescindível sua condenação…",
+    "Sentença - Providências": "Em havendo interposição de recurso de apelação, intime-se a parte contrária para contrarrazões, remetendo-se os autos ao egrégio Tribunal Regional Federal da 3ª Região",
     "Contrarrazões - Situação": "apresentadas",
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-12T12:04:46.966Z",
+    "atualizado_em": "2026-12-12T12:38:19.653Z",
     "Sentença - Data": "16/04/2025",
     "Autos - Inteiro teor": "Completo",
     "Autos - Peças essenciais sem texto": "",
@@ -170187,7 +170187,9 @@
       "teses": "mérito refutação dos fundamentos da apelação a legalidade do ato de convocação não se sobrepõe ao direito fundamental à saúde",
       "pedidos": "Diante de todo o exposto, o apelado , vem , sempre respeitosamente , requerer o integral desprovimento da apelação interposta pela UNIÃO, com a consequente manutenção da r. sentença de primeiro grau\nA condenação da apelante ao pagamento das custas e honorários recursais, n os termos do art. 85, §11, do CPC\nO indeferimento expresso do pedido subsidiário de comunicação à unidade de saúde, por flagrante violação aos princípios da razoabilidade, proporcionalidade e função social do direito. Por fim, requer que todas as publicações sejam feitas em nome do Advogado Dr. MARCIO GOMES RAMOS – OAB/MS 26.093 ,…"
      }
-    ]
+    ],
+    "Perícia - Laudo ID": "379900261",
+    "Perícia - Laudo data": "2024-03-19"
    },
    "triagem": {
     "Urgência": "",
