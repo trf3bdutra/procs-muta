@@ -15,6 +15,20 @@ module.exports = async (req, res) => {
   if (req.query && req.query.gh !== undefined) return require('./_gh')(req, res);
   res.setHeader('Cache-Control', 'no-store');
   try {
+    /* HERO 0.83.19 · pacote do desenvolvedor (só o gestor): GET /api/acesso?pacote=gestor devolve o ZIP montado na publicação,
+       do mesmo commit e com a mesma versão do pacote padrão (/extensao/muta-pje.zip). O arquivo fica junto das funções
+       (site/api/_hero-gestor.zip, workflow vercel-caput.yml), fora de site/public: não há endereço público para ele. */
+    if (req.query && req.query.pacote !== undefined) {
+      const u = L.quem(req); if (!u || !L.gestor(u)) return res.status(403).json({ erro: 'O pacote do desenvolvedor é só do gestor. Entre no gabinete-cmt.com como gestor e tente de novo.' });
+      if (req.query.pacote !== 'gestor') return res.status(404).json({ erro: 'pacote desconhecido' });
+      const fs = require('fs'), path = require('path');
+      let zip; try { zip = fs.readFileSync(path.join(__dirname, '_hero-gestor.zip')); } catch (e) { return res.status(404).json({ erro: 'Pacote do desenvolvedor ainda não publicado.' }); }
+      let v = ''; try { v = JSON.parse(fs.readFileSync(path.join(__dirname, '_hero-gestor.json'), 'utf8')).versao || ''; } catch (e) {}
+      res.setHeader('Content-Type', 'application/zip');
+      res.setHeader('Content-Disposition', 'attachment; filename="HERO18810-' + (v || 'atual') + '-desenvolvedor.zip"');
+      res.setHeader('Content-Length', String(zip.length));
+      return res.status(200).send(zip);
+    }
     /* HERO 0.80 · Monitoramento: quem vê a aba (além do gestor) e recebe os avisos dela — apoio/acessos.json › perfis.monitoramento
        GET  /api/acesso?monitoramento=1            {nomes, equipe}  (só o gestor)
        PUT  /api/acesso?monitoramento=1 {nomes}    grava a lista      (só o gestor) */
