@@ -6,7 +6,7 @@
   "arquivo": "acervo/fonte.json",
   "chave": "processo"
  },
- "atualizado_em": "2026-12-12T03:57:25.133Z",
+ "atualizado_em": "2026-12-12T03:57:53.000Z",
  "registros": [
   {
    "processo": "0000011-75.2025.4.03.6000",
@@ -30013,8 +30013,8 @@
     "Observações": "",
     "atualizado_em": "2026-12-12T03:17:48.484Z",
     "Origem - Juízo": "6ª Vara Federal de Campo Grande",
-    "Autos - Extraído em": "2026-11-21",
-    "Autos - Total": "36",
+    "Autos - Extraído em": "2026-11-23",
+    "Autos - Total": "37",
     "Autos - Sem texto": "57334675, 57334677, 57334679, 57334680, 57334681, 57337482, 57337483, 57337484, 57337485, 57337487, 57337488, 57337489, 57337493, 57337495, 57337496, 405420756, 405420760, 405420769",
     "Autos - Documentos": [
      {
@@ -165103,8 +165103,8 @@
     ],
     "Sentença - Data": "19/02/2025",
     "Origem - Julgador": "Vitor Henrique Fernandez",
-    "Autos - Extraído em": "2026-11-19",
-    "Autos - Total": "6",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "44",
     "Autos - Sem texto": "",
     "Autos - Documentos": [
      {
@@ -228625,8 +228625,8 @@
     ],
     "Sentença - Data": "20/02/2025",
     "Origem - Julgador": "Felipe Bittencourt Potrich",
-    "Autos - Extraído em": "2026-11-19",
-    "Autos - Total": "6",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "41",
     "Autos - Sem texto": "",
     "Autos - Documentos": [
      {
@@ -434005,8 +434005,8 @@
   {
    "processo": "5002638-20.2023.4.03.6005",
    "origem": {
-    "Autos - Extraído em": "2026-11-19",
-    "Autos - Total": "7",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "39",
     "Autos - Sem texto": "",
     "Autos - Documentos": [
      {
@@ -434092,7 +434092,9 @@
       "texto": ""
      }
     ],
-    "atualizado_em": "2026-12-12T03:17:47.870Z"
+    "atualizado_em": "2026-12-12T03:17:47.870Z",
+    "Autos - Inteiro teor": "Peça essencial sem texto",
+    "Autos - Peças essenciais sem texto": "302665030 (Procuração/substabelecimento sem reserva de poderes)"
    },
    "triagem": {
     "ID do Parecer MPF": "309664663",
@@ -434976,8 +434978,8 @@
   {
    "processo": "5001022-39.2025.4.03.6005",
    "origem": {
-    "Autos - Extraído em": "2026-11-19",
-    "Autos - Total": "6",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "37",
     "Autos - Sem texto": "",
     "Autos - Documentos": [
      {
@@ -435065,7 +435067,9 @@
       "texto": ""
      }
     ],
-    "atualizado_em": "2026-12-12T03:17:47.893Z"
+    "atualizado_em": "2026-12-12T03:17:47.893Z",
+    "Autos - Inteiro teor": "Lacunas em peças secundárias",
+    "Autos - Peças essenciais sem texto": ""
    },
    "triagem": {
     "O que falta sanar": "Validar a proposta com o Relator",
@@ -435090,8 +435094,8 @@
   {
    "processo": "5000228-52.2024.4.03.6005",
    "origem": {
-    "Autos - Extraído em": "2026-11-19",
-    "Autos - Total": "5",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "40",
     "Autos - Sem texto": "",
     "Autos - Documentos": [
      {
@@ -435166,7 +435170,9 @@
       "texto": ""
      }
     ],
-    "atualizado_em": "2026-12-12T03:17:47.895Z"
+    "atualizado_em": "2026-12-12T03:17:47.895Z",
+    "Autos - Inteiro teor": "Peça essencial sem texto",
+    "Autos - Peças essenciais sem texto": "311854962 (Procuração/substabelecimento com reserva de poderes)"
    },
    "triagem": {
     "O que falta sanar": "Conferir na inicial se havia conclusão do curso na inscrição",
@@ -435437,8 +435443,8 @@
   {
    "processo": "5000744-40.2022.4.03.6006",
    "origem": {
-    "Autos - Extraído em": "2026-11-19",
-    "Autos - Total": "11",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "43",
     "Autos - Sem texto": "",
     "Autos - Documentos": [
      {
@@ -435594,7 +435600,9 @@
       "texto": ""
      }
     ],
-    "atualizado_em": "2026-12-12T03:17:48.027Z"
+    "atualizado_em": "2026-12-12T03:17:48.027Z",
+    "Autos - Inteiro teor": "Completo",
+    "Autos - Peças essenciais sem texto": ""
    },
    "triagem": {
     "O que falta sanar": "Conferir se a extração está completa",
@@ -435783,8 +435791,8 @@
   {
    "processo": "5000371-52.2021.4.03.6003",
    "origem": {
-    "Autos - Extraído em": "2026-11-19",
-    "Autos - Total": "6",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "42",
     "Autos - Sem texto": "",
     "Autos - Documentos": [
      {
@@ -435866,7 +435874,9 @@
       "texto": ""
      }
     ],
-    "atualizado_em": "2026-12-12T03:17:48.075Z"
+    "atualizado_em": "2026-12-12T03:17:48.075Z",
+    "Autos - Inteiro teor": "Lacunas em peças secundárias",
+    "Autos - Peças essenciais sem texto": ""
    },
    "triagem": {
     "Tema": "Concurso — a triar"
@@ -435889,8 +435899,8 @@
   {
    "processo": "5000899-21.2023.4.03.6002",
    "origem": {
-    "Autos - Extraído em": "2026-11-19",
-    "Autos - Total": "5",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "42",
     "Autos - Sem texto": "",
     "Autos - Documentos": [
      {
@@ -435965,7 +435975,9 @@
       "texto": ""
      }
     ],
-    "atualizado_em": "2026-12-12T03:17:47.928Z"
+    "atualizado_em": "2026-12-12T03:17:47.928Z",
+    "Autos - Inteiro teor": "Completo",
+    "Autos - Peças essenciais sem texto": ""
    },
    "triagem": {
     "O que falta sanar": "Dano moral de R$ 5.000,00 a confirmar com o Relator",
@@ -435990,8 +436002,8 @@
   {
    "processo": "5000895-81.2023.4.03.6002",
    "origem": {
-    "Autos - Extraído em": "2026-11-19",
-    "Autos - Total": "8",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "42",
     "Autos - Sem texto": "",
     "Autos - Documentos": [
      {
@@ -436105,7 +436117,9 @@
       "texto": ""
      }
     ],
-    "atualizado_em": "2026-12-12T03:17:47.931Z"
+    "atualizado_em": "2026-12-12T03:17:47.931Z",
+    "Autos - Inteiro teor": "Completo",
+    "Autos - Peças essenciais sem texto": ""
    },
    "triagem": {
     "O que falta sanar": "Dano moral de R$ 5.000,00 a confirmar com o Relator",
@@ -436130,8 +436144,8 @@
   {
    "processo": "5001649-23.2023.4.03.6002",
    "origem": {
-    "Autos - Extraído em": "2026-11-19",
-    "Autos - Total": "9",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "39",
     "Autos - Sem texto": "",
     "Autos - Documentos": [
      {
@@ -436249,7 +436263,9 @@
       "texto": ""
      }
     ],
-    "atualizado_em": "2026-12-12T03:17:47.933Z"
+    "atualizado_em": "2026-12-12T03:17:47.933Z",
+    "Autos - Inteiro teor": "Completo",
+    "Autos - Peças essenciais sem texto": ""
    },
    "triagem": {
     "ID do Parecer MPF": "406788076",
@@ -436275,8 +436291,8 @@
   {
    "processo": "5002889-47.2023.4.03.6002",
    "origem": {
-    "Autos - Extraído em": "2026-11-19",
-    "Autos - Total": "9",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "42",
     "Autos - Sem texto": "",
     "Autos - Documentos": [
      {
@@ -436401,7 +436417,9 @@
       "texto": ""
      }
     ],
-    "atualizado_em": "2026-12-12T03:17:47.936Z"
+    "atualizado_em": "2026-12-12T03:17:47.936Z",
+    "Autos - Inteiro teor": "Completo",
+    "Autos - Peças essenciais sem texto": ""
    },
    "triagem": {
     "O que falta sanar": "Conferir a autoria das contrarrazões\nDano moral de R$ 5.000,00 a confirmar com o Relator",
@@ -436426,8 +436444,8 @@
   {
    "processo": "5001034-33.2023.4.03.6002",
    "origem": {
-    "Autos - Extraído em": "2026-11-19",
-    "Autos - Total": "6",
+    "Autos - Extraído em": "2026-11-24",
+    "Autos - Total": "44",
     "Autos - Sem texto": "",
     "Autos - Documentos": [
      {
@@ -436509,7 +436527,9 @@
       "texto": ""
      }
     ],
-    "atualizado_em": "2026-12-12T03:17:47.938Z"
+    "atualizado_em": "2026-12-12T03:17:47.938Z",
+    "Autos - Inteiro teor": "Completo",
+    "Autos - Peças essenciais sem texto": ""
    },
    "triagem": {
     "O que falta sanar": "Dano moral de R$ 5.000,00 a confirmar com o Relator",
@@ -436534,8 +436554,8 @@
   {
    "processo": "5001714-18.2023.4.03.6002",
    "origem": {
-    "Autos - Extraído em": "2026-11-19",
-    "Autos - Total": "7",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "39",
     "Autos - Sem texto": "",
     "Autos - Documentos": [
      {
@@ -436630,7 +436650,9 @@
       "texto": ""
      }
     ],
-    "atualizado_em": "2026-12-12T03:17:47.941Z"
+    "atualizado_em": "2026-12-12T03:17:47.941Z",
+    "Autos - Inteiro teor": "Completo",
+    "Autos - Peças essenciais sem texto": ""
    },
    "triagem": {
     "ID do Parecer MPF": "407612975",
@@ -436656,8 +436678,8 @@
   {
    "processo": "5000907-95.2023.4.03.6002",
    "origem": {
-    "Autos - Extraído em": "2026-11-19",
-    "Autos - Total": "6",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "32",
     "Autos - Sem texto": "",
     "Autos - Documentos": [
      {
@@ -436742,7 +436764,9 @@
       "texto": ""
      }
     ],
-    "atualizado_em": "2026-12-12T03:17:47.943Z"
+    "atualizado_em": "2026-12-12T03:17:47.943Z",
+    "Autos - Inteiro teor": "Completo",
+    "Autos - Peças essenciais sem texto": ""
    },
    "triagem": {
     "O que falta sanar": "Dano moral de R$ 5.000,00 a confirmar com o Relator",
@@ -436767,8 +436791,8 @@
   {
    "processo": "5001626-77.2023.4.03.6002",
    "origem": {
-    "Autos - Extraído em": "2026-11-19",
-    "Autos - Total": "6",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "39",
     "Autos - Sem texto": "",
     "Autos - Documentos": [
      {
@@ -436850,7 +436874,9 @@
       "texto": ""
      }
     ],
-    "atualizado_em": "2026-12-12T03:17:47.946Z"
+    "atualizado_em": "2026-12-12T03:17:47.946Z",
+    "Autos - Inteiro teor": "Completo",
+    "Autos - Peças essenciais sem texto": ""
    },
    "triagem": {
     "ID do Parecer MPF": "407613841",
@@ -436876,8 +436902,8 @@
   {
    "processo": "5001632-84.2023.4.03.6002",
    "origem": {
-    "Autos - Extraído em": "2026-11-19",
-    "Autos - Total": "4",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "32",
     "Autos - Sem texto": "",
     "Autos - Documentos": [
      {
@@ -436939,7 +436965,9 @@
       "texto": ""
      }
     ],
-    "atualizado_em": "2026-12-12T03:17:47.948Z"
+    "atualizado_em": "2026-12-12T03:17:47.948Z",
+    "Autos - Inteiro teor": "Completo",
+    "Autos - Peças essenciais sem texto": ""
    },
    "triagem": {
     "O que falta sanar": "Conferir se é o mesmo empreendimento (datas próprias)",
@@ -436964,8 +436992,8 @@
   {
    "processo": "5001072-45.2023.4.03.6002",
    "origem": {
-    "Autos - Extraído em": "2026-11-19",
-    "Autos - Total": "3",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "65",
     "Autos - Sem texto": "",
     "Autos - Documentos": [
      {
@@ -437012,7 +437040,9 @@
       "teses": ""
      }
     ],
-    "atualizado_em": "2026-12-12T03:17:47.953Z"
+    "atualizado_em": "2026-12-12T03:17:47.953Z",
+    "Autos - Inteiro teor": "Peça essencial sem texto",
+    "Autos - Peças essenciais sem texto": "341257025 (Procuração/substabelecimento com reserva de poderes); 341257014 (Procuração/substabelecimento com reserva de poderes)"
    },
    "triagem": {
     "O que falta sanar": "Dano moral de R$ 5.000,00 a confirmar com o Relator",
@@ -437037,8 +437067,8 @@
   {
    "processo": "5001038-70.2023.4.03.6002",
    "origem": {
-    "Autos - Extraído em": "2026-11-19",
-    "Autos - Total": "5",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "39",
     "Autos - Sem texto": "",
     "Autos - Documentos": [
      {
@@ -437113,7 +437143,9 @@
       "texto": ""
      }
     ],
-    "atualizado_em": "2026-12-12T03:17:47.956Z"
+    "atualizado_em": "2026-12-12T03:17:47.956Z",
+    "Autos - Inteiro teor": "Peça essencial sem texto",
+    "Autos - Peças essenciais sem texto": "340137851 (Procuração/substabelecimento com reserva de poderes); 340137838 (Procuração/substabelecimento com reserva de poderes); 340137425 (Procuração/substabelecimento com reserva de poderes)"
    },
    "triagem": {
     "O que falta sanar": "Dano moral de R$ 5.000,00 a confirmar com o Relator",
@@ -437138,8 +437170,8 @@
   {
    "processo": "5000923-37.2023.4.03.6006",
    "origem": {
-    "Autos - Extraído em": "2026-11-19",
-    "Autos - Total": "8",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "36",
     "Autos - Sem texto": "",
     "Autos - Documentos": [
      {
@@ -437247,7 +437279,9 @@
       "texto": ""
      }
     ],
-    "atualizado_em": "2026-12-12T03:17:47.961Z"
+    "atualizado_em": "2026-12-12T03:17:47.961Z",
+    "Autos - Inteiro teor": "Peça essencial sem texto",
+    "Autos - Peças essenciais sem texto": "333227755 (Procuração/substabelecimento com reserva de poderes)"
    },
    "triagem": {
     "O que falta sanar": "Validar com o Relator a tese do fortuito interno",
@@ -437272,8 +437306,8 @@
   {
    "processo": "5000821-15.2023.4.03.6006",
    "origem": {
-    "Autos - Extraído em": "2026-11-19",
-    "Autos - Total": "8",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "38",
     "Autos - Sem texto": "",
     "Autos - Documentos": [
      {
@@ -437375,7 +437409,9 @@
       "texto": ""
      }
     ],
-    "atualizado_em": "2026-12-12T03:17:47.964Z"
+    "atualizado_em": "2026-12-12T03:17:47.964Z",
+    "Autos - Inteiro teor": "Peça essencial sem texto",
+    "Autos - Peças essenciais sem texto": "310245653 (Procuração/substabelecimento com reserva de poderes)"
    },
    "triagem": {
     "ID do Parecer MPF": "408945372",
@@ -437401,8 +437437,8 @@
   {
    "processo": "5000908-68.2023.4.03.6006",
    "origem": {
-    "Autos - Extraído em": "2026-11-19",
-    "Autos - Total": "6",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "39",
     "Autos - Sem texto": "",
     "Autos - Documentos": [
      {
@@ -437490,7 +437526,9 @@
       "texto": ""
      }
     ],
-    "atualizado_em": "2026-12-12T03:17:47.966Z"
+    "atualizado_em": "2026-12-12T03:17:47.966Z",
+    "Autos - Inteiro teor": "Peça essencial sem texto",
+    "Autos - Peças essenciais sem texto": "310223926 (Procuração/substabelecimento com reserva de poderes); 310223885 (Procuração/substabelecimento com reserva de poderes)"
    },
    "triagem": {
     "O que falta sanar": "Validar com o Relator a tese do fortuito interno",
@@ -437515,8 +437553,8 @@
   {
    "processo": "5000910-38.2023.4.03.6006",
    "origem": {
-    "Autos - Extraído em": "2026-11-19",
-    "Autos - Total": "7",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "37",
     "Autos - Sem texto": "",
     "Autos - Documentos": [
      {
@@ -437611,7 +437649,9 @@
       "texto": ""
      }
     ],
-    "atualizado_em": "2026-12-12T03:17:47.969Z"
+    "atualizado_em": "2026-12-12T03:17:47.969Z",
+    "Autos - Inteiro teor": "Peça essencial sem texto",
+    "Autos - Peças essenciais sem texto": "310223696 (Procuração/substabelecimento com reserva de poderes); 310223631 (Procuração/substabelecimento com reserva de poderes)"
    },
    "triagem": {
     "O que falta sanar": "Validar com o Relator a tese do fortuito interno",
@@ -437636,8 +437676,8 @@
   {
    "processo": "5000938-06.2023.4.03.6006",
    "origem": {
-    "Autos - Extraído em": "2026-11-19",
-    "Autos - Total": "8",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "38",
     "Autos - Sem texto": "",
     "Autos - Documentos": [
      {
@@ -437739,7 +437779,9 @@
       "texto": ""
      }
     ],
-    "atualizado_em": "2026-12-12T03:17:47.971Z"
+    "atualizado_em": "2026-12-12T03:17:47.971Z",
+    "Autos - Inteiro teor": "Peça essencial sem texto",
+    "Autos - Peças essenciais sem texto": "310223199 (Procuração/substabelecimento com reserva de poderes); 310223123 (Procuração/substabelecimento com reserva de poderes)"
    },
    "triagem": {
     "ID do Parecer MPF": "406302786",
@@ -437765,8 +437807,8 @@
   {
    "processo": "5000915-60.2023.4.03.6006",
    "origem": {
-    "Autos - Extraído em": "2026-11-19",
-    "Autos - Total": "8",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "56",
     "Autos - Sem texto": "",
     "Autos - Documentos": [
      {
@@ -437856,7 +437898,9 @@
       "texto": ""
      }
     ],
-    "atualizado_em": "2026-12-12T03:17:47.974Z"
+    "atualizado_em": "2026-12-12T03:17:47.974Z",
+    "Autos - Inteiro teor": "Peça essencial sem texto",
+    "Autos - Peças essenciais sem texto": "320034743 (Procuração/substabelecimento com reserva de poderes); 310207639 (Documento Comprobatório); 310207568 (Procuração/substabelecimento com reserva de poderes); 310207557 (Procuração/substabelecimento com reserva de poderes)"
    },
    "triagem": {
     "ID do Parecer MPF": "406787441",
@@ -437882,8 +437926,8 @@
   {
    "processo": "5001648-38.2023.4.03.6002",
    "origem": {
-    "Autos - Extraído em": "2026-11-19",
-    "Autos - Total": "7",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "35",
     "Autos - Sem texto": "",
     "Autos - Documentos": [
      {
@@ -437972,7 +438016,9 @@
       "texto": ""
      }
     ],
-    "atualizado_em": "2026-12-12T03:17:47.976Z"
+    "atualizado_em": "2026-12-12T03:17:47.976Z",
+    "Autos - Inteiro teor": "Peça essencial sem texto",
+    "Autos - Peças essenciais sem texto": "300636099 (Procuração/substabelecimento com reserva de poderes); 300636084 (Procuração/substabelecimento com reserva de poderes)"
    },
    "triagem": {
     "ID do Parecer MPF": "406787608",
@@ -437998,8 +438044,8 @@
   {
    "processo": "5001883-05.2023.4.03.6002",
    "origem": {
-    "Autos - Extraído em": "2026-11-19",
-    "Autos - Total": "7",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "34",
     "Autos - Sem texto": "",
     "Autos - Documentos": [
      {
@@ -438094,7 +438140,9 @@
       "texto": ""
      }
     ],
-    "atualizado_em": "2026-12-12T03:17:47.979Z"
+    "atualizado_em": "2026-12-12T03:17:47.979Z",
+    "Autos - Inteiro teor": "Peça essencial sem texto",
+    "Autos - Peças essenciais sem texto": "300632789 (Procuração/substabelecimento com reserva de poderes); 300632222 (Procuração/substabelecimento com reserva de poderes)"
    },
    "triagem": {
     "O que falta sanar": "Avaliar julgamento imediato (artigo 1.013, § 3º, do CPC) ou retorno à origem",
@@ -438119,8 +438167,8 @@
   {
    "processo": "5000889-74.2023.4.03.6002",
    "origem": {
-    "Autos - Extraído em": "2026-11-19",
-    "Autos - Total": "7",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "31",
     "Autos - Sem texto": "",
     "Autos - Documentos": [
      {
@@ -438215,7 +438263,9 @@
       "texto": ""
      }
     ],
-    "atualizado_em": "2026-12-12T03:17:47.981Z"
+    "atualizado_em": "2026-12-12T03:17:47.981Z",
+    "Autos - Inteiro teor": "Peça essencial sem texto",
+    "Autos - Peças essenciais sem texto": "300630342 (Procuração/substabelecimento com reserva de poderes); 300630332 (Procuração/substabelecimento com reserva de poderes)"
    },
    "triagem": {
     "O que falta sanar": "Avaliar julgamento imediato (artigo 1.013, § 3º, do CPC) ou retorno à origem",
@@ -438240,8 +438290,8 @@
   {
    "processo": "5003000-31.2023.4.03.6002",
    "origem": {
-    "Autos - Extraído em": "2026-11-19",
-    "Autos - Total": "5",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "28",
     "Autos - Sem texto": "300626104",
     "Autos - Documentos": [
      {
@@ -438310,7 +438360,9 @@
       "texto": ""
      }
     ],
-    "atualizado_em": "2026-12-12T03:17:47.984Z"
+    "atualizado_em": "2026-12-12T03:17:47.984Z",
+    "Autos - Inteiro teor": "Peça essencial sem texto",
+    "Autos - Peças essenciais sem texto": "300626104 (Contrarrazões de Recurso); 300626086 (Procuração/substabelecimento com reserva de poderes)"
    },
    "triagem": {
     "O que falta sanar": "Avaliar julgamento imediato (artigo 1.013, § 3º, do CPC) ou retorno à origem",
@@ -438335,8 +438387,8 @@
   {
    "processo": "5001710-78.2023.4.03.6002",
    "origem": {
-    "Autos - Extraído em": "2026-11-19",
-    "Autos - Total": "7",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "41",
     "Autos - Sem texto": "",
     "Autos - Documentos": [
      {
@@ -438431,7 +438483,9 @@
       "texto": ""
      }
     ],
-    "atualizado_em": "2026-12-12T03:17:47.986Z"
+    "atualizado_em": "2026-12-12T03:17:47.986Z",
+    "Autos - Inteiro teor": "Peça essencial sem texto",
+    "Autos - Peças essenciais sem texto": "300625789 (Procuração/substabelecimento com reserva de poderes); 300625326 (Procuração/substabelecimento com reserva de poderes); 300625314 (Procuração/substabelecimento com reserva de poderes)"
    },
    "triagem": {
     "O que falta sanar": "Avaliar julgamento imediato (artigo 1.013, § 3º, do CPC) ou retorno à origem",
@@ -438731,8 +438785,8 @@
   {
    "processo": "5009186-42.2024.4.03.6000",
    "origem": {
-    "Autos - Extraído em": "2026-11-19",
-    "Autos - Total": "6",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "37",
     "Autos - Sem texto": "",
     "Autos - Documentos": [
      {
@@ -438814,7 +438868,9 @@
       "texto": ""
      }
     ],
-    "atualizado_em": "2026-12-12T03:17:48.106Z"
+    "atualizado_em": "2026-12-12T03:17:48.106Z",
+    "Autos - Inteiro teor": "Lacunas em peças secundárias",
+    "Autos - Peças essenciais sem texto": ""
    },
    "triagem": {
     "ID do Parecer MPF": "391371924",
@@ -438840,8 +438896,8 @@
   {
    "processo": "5008042-33.2024.4.03.6000",
    "origem": {
-    "Autos - Extraído em": "2026-11-19",
-    "Autos - Total": "6",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "36",
     "Autos - Sem texto": "",
     "Autos - Documentos": [
      {
@@ -438923,7 +438979,9 @@
       "texto": ""
      }
     ],
-    "atualizado_em": "2026-12-12T03:17:48.114Z"
+    "atualizado_em": "2026-12-12T03:17:48.114Z",
+    "Autos - Inteiro teor": "Completo",
+    "Autos - Peças essenciais sem texto": ""
    },
    "triagem": {
     "ID do Parecer MPF": "331583860",
@@ -439110,7 +439168,11 @@
   {
    "processo": "5000101-80.2025.4.03.6005",
    "origem": {
-    "atualizado_em": "2026-12-12T03:17:48.032Z"
+    "atualizado_em": "2026-12-12T03:17:48.032Z",
+    "Autos - Inteiro teor": "Completo",
+    "Autos - Peças essenciais sem texto": "",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "39"
    },
    "triagem": {
     "Tema": "Anulação"
@@ -439133,7 +439195,11 @@
   {
    "processo": "0000084-81.2024.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T03:17:48.035Z"
+    "atualizado_em": "2026-12-12T03:17:48.035Z",
+    "Autos - Inteiro teor": "Completo",
+    "Autos - Peças essenciais sem texto": "",
+    "Autos - Extraído em": "2026-11-24",
+    "Autos - Total": "62"
    },
    "triagem": {
     "Tema": "Concurso Público - Nomeação/ Posse Tardia"
@@ -439317,7 +439383,11 @@
   {
    "processo": "5000064-62.2026.4.03.6702",
    "origem": {
-    "atualizado_em": "2026-12-12T03:17:48.065Z"
+    "atualizado_em": "2026-12-12T03:17:48.065Z",
+    "Autos - Inteiro teor": "Completo",
+    "Autos - Peças essenciais sem texto": "",
+    "Autos - Extraído em": "2026-11-23",
+    "Autos - Total": "29"
    },
    "triagem": {
     "Tema": "Oncológico"
@@ -439363,7 +439433,11 @@
   {
    "processo": "5000113-42.2021.4.03.6003",
    "origem": {
-    "atualizado_em": "2026-12-12T03:17:48.073Z"
+    "atualizado_em": "2026-12-12T03:17:48.073Z",
+    "Autos - Inteiro teor": "Completo",
+    "Autos - Peças essenciais sem texto": "",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "44"
    },
    "triagem": {
     "Tema": "Piso Salarial"
@@ -439524,7 +439598,11 @@
   {
    "processo": "5000466-10.2020.4.03.6006",
    "origem": {
-    "atualizado_em": "2026-12-12T03:17:48.122Z"
+    "atualizado_em": "2026-12-12T03:17:48.122Z",
+    "Autos - Inteiro teor": "Completo",
+    "Autos - Peças essenciais sem texto": "",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "30"
    },
    "triagem": {
     "Tema": "FUNDEF/ Fundo de Manutenção e Desenvolvimento do Ensino Fundamental e de Valorização do Magistério"
@@ -439639,7 +439717,11 @@
   {
    "processo": "0000910-84.2013.4.03.6003",
    "origem": {
-    "atualizado_em": "2026-12-12T03:17:48.136Z"
+    "atualizado_em": "2026-12-12T03:17:48.136Z",
+    "Autos - Inteiro teor": "Completo",
+    "Autos - Peças essenciais sem texto": "",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "40"
    },
    "triagem": {
     "Tema": "Obras Públicas"
@@ -439662,7 +439744,11 @@
   {
    "processo": "5000229-53.2018.4.03.6003",
    "origem": {
-    "atualizado_em": "2026-12-12T03:17:48.142Z"
+    "atualizado_em": "2026-12-12T03:17:48.142Z",
+    "Autos - Inteiro teor": "Completo",
+    "Autos - Peças essenciais sem texto": "",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "41"
    },
    "triagem": {
     "Tema": "Garantias Constitucionais"
@@ -439685,7 +439771,11 @@
   {
    "processo": "5006120-88.2023.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T03:17:48.144Z"
+    "atualizado_em": "2026-12-12T03:17:48.144Z",
+    "Autos - Inteiro teor": "Completo",
+    "Autos - Peças essenciais sem texto": "",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "42"
    },
    "triagem": {
     "Tema": "Energia Elétrica"
@@ -439777,8 +439867,8 @@
   {
    "processo": "5001908-38.2025.4.03.6005",
    "origem": {
-    "Autos - Extraído em": "2026-11-19",
-    "Autos - Total": "5",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "39",
     "Autos - Sem texto": "",
     "Autos - Documentos": [
      {
@@ -439838,7 +439928,9 @@
       "texto": ""
      }
     ],
-    "atualizado_em": "2026-12-12T03:17:48.156Z"
+    "atualizado_em": "2026-12-12T03:17:48.156Z",
+    "Autos - Inteiro teor": "Peça essencial sem texto",
+    "Autos - Peças essenciais sem texto": "383340907 (Procuração/substabelecimento com reserva de poderes)"
    },
    "triagem": {
     "ID do Parecer MPF": "384247993",
@@ -439864,8 +439956,8 @@
   {
    "processo": "5000523-55.2025.4.03.6005",
    "origem": {
-    "Autos - Extraído em": "2026-11-19",
-    "Autos - Total": "8",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "47",
     "Autos - Sem texto": "",
     "Autos - Documentos": [
      {
@@ -439967,7 +440059,9 @@
       "texto": ""
      }
     ],
-    "atualizado_em": "2026-12-12T03:17:48.159Z"
+    "atualizado_em": "2026-12-12T03:17:48.159Z",
+    "Autos - Inteiro teor": "Peça essencial sem texto",
+    "Autos - Peças essenciais sem texto": "361141537 (Procuração/substabelecimento com reserva de poderes)"
    },
    "triagem": {
     "ID do Parecer MPF": "367317510",
@@ -439992,8 +440086,8 @@
   {
    "processo": "5001528-83.2023.4.03.6005",
    "origem": {
-    "Autos - Extraído em": "2026-11-19",
-    "Autos - Total": "10",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "49",
     "Autos - Sem texto": "",
     "Autos - Documentos": [
      {
@@ -440115,7 +440209,9 @@
       "texto": ""
      }
     ],
-    "atualizado_em": "2026-12-12T03:17:48.162Z"
+    "atualizado_em": "2026-12-12T03:17:48.162Z",
+    "Autos - Inteiro teor": "Lacunas em peças secundárias",
+    "Autos - Peças essenciais sem texto": ""
    },
    "triagem": {
     "ID do Parecer MPF": "315354364",
@@ -440141,8 +440237,8 @@
   {
    "processo": "5001762-31.2024.4.03.6005",
    "origem": {
-    "Autos - Extraído em": "2026-11-19",
-    "Autos - Total": "4",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "33",
     "Autos - Sem texto": "",
     "Autos - Documentos": [
      {
@@ -440195,7 +440291,9 @@
       "texto": ""
      }
     ],
-    "atualizado_em": "2026-12-12T03:17:48.165Z"
+    "atualizado_em": "2026-12-12T03:17:48.165Z",
+    "Autos - Inteiro teor": "Lacunas em peças secundárias",
+    "Autos - Peças essenciais sem texto": ""
    },
    "triagem": {
     "ID do Parecer MPF": "310764491",
@@ -440221,8 +440319,8 @@
   {
    "processo": "5001716-42.2024.4.03.6005",
    "origem": {
-    "Autos - Extraído em": "2026-11-19",
-    "Autos - Total": "5",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "37",
     "Autos - Sem texto": "",
     "Autos - Documentos": [
      {
@@ -440288,7 +440386,9 @@
       "texto": ""
      }
     ],
-    "atualizado_em": "2026-12-12T03:17:48.168Z"
+    "atualizado_em": "2026-12-12T03:17:48.168Z",
+    "Autos - Inteiro teor": "Lacunas em peças secundárias",
+    "Autos - Peças essenciais sem texto": ""
    },
    "triagem": {
     "ID do Parecer MPF": "312876820",
@@ -440314,8 +440414,8 @@
   {
    "processo": "5000219-90.2024.4.03.6005",
    "origem": {
-    "Autos - Extraído em": "2026-11-19",
-    "Autos - Total": "8",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "55",
     "Autos - Sem texto": "",
     "Autos - Documentos": [
      {
@@ -440417,7 +440517,9 @@
       "texto": ""
      }
     ],
-    "atualizado_em": "2026-12-12T03:17:48.171Z"
+    "atualizado_em": "2026-12-12T03:17:48.171Z",
+    "Autos - Inteiro teor": "Peça essencial sem texto",
+    "Autos - Peças essenciais sem texto": "306635811 (Documento Comprobatório); 306635823 (Documento Comprobatório)"
    },
    "triagem": {
     "ID do Parecer MPF": "307013798",
@@ -440442,8 +440544,8 @@
   {
    "processo": "5000070-31.2023.4.03.6005",
    "origem": {
-    "Autos - Extraído em": "2026-11-19",
-    "Autos - Total": "8",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "54",
     "Autos - Sem texto": "",
     "Autos - Documentos": [
      {
@@ -440536,7 +440638,9 @@
       "texto": ""
      }
     ],
-    "atualizado_em": "2026-12-12T03:17:48.174Z"
+    "atualizado_em": "2026-12-12T03:17:48.174Z",
+    "Autos - Inteiro teor": "Peça essencial sem texto",
+    "Autos - Peças essenciais sem texto": "303291079 (Procuração/substabelecimento com reserva de poderes)"
    },
    "triagem": {
     "ID do Parecer MPF": "303291217",
@@ -440562,7 +440666,11 @@
   {
    "processo": "5001655-65.2025.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T03:17:48.178Z"
+    "atualizado_em": "2026-12-12T03:17:48.178Z",
+    "Autos - Inteiro teor": "Completo",
+    "Autos - Peças essenciais sem texto": "",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "33"
    },
    "triagem": {
     "O que falta sanar": "Litispendência (V30 e item 10 da ementa): a consulta processual ao cumprimento de sentença 5002016-82.2025.4.03.6000 e o ID 357984129 “daqueles autos” não constam dos autos extraídos. Conferir no PJe a sentença extintiva, a apelação e as contrarrazões do INSS naquele feito, e a anterioridade da propositura deste.\nTexto do modelo vigente 2886-1d preservado, com as expressões “pedidos formulado” (V4), “pois igualmente sentença” (V11), “Porém,” (V13), “categoricamente” (V15), “somente aplica-se” (V18), “restrinja-se” (V20) e “absolutamente” (V23). Se o gabinete quiser corrigi-las, o ajuste deve ser feito no próprio modelo.\nO processo está liberado no PJe (relatório, voto e ementa) com o texto atual, sem o acórdão. Aplicar a versão corrigida antes da sessão de 30/11/2026, se aprovada.\nPrecedentes do Relator (fundamentação diversa): na ApCiv 5008082-15.2024.4.03.6000 (Turma Regional, DJEN 08/10/2026), a litispendência alegada em contrarrazões foi remetida à origem, por exigir verificação individualizada com contraditório. A minuta afirma que a questão deve ser decidida no outro feito, com base em consulta processual que não consta dos autos. Considerar a fórmula daquele acórdão.",
@@ -440618,7 +440726,11 @@
   {
    "processo": "5007207-45.2024.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T03:17:48.180Z"
+    "atualizado_em": "2026-12-12T03:17:48.180Z",
+    "Autos - Inteiro teor": "Completo",
+    "Autos - Peças essenciais sem texto": "",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "41"
    },
    "triagem": {
     "O que falta sanar": "V25: o ID 393380619 (fichas financeiras do SIAPE) não consta dos autos extraídos; a sentença cita as fichas pelo ID 335711137, do primeiro grau. Conferir no PJe o ID de segundo grau.\nMemoriais da União (ID 406638692): acrescentados ao relatório; o pedido subsidiário de prescrição foi declarado prejudicado (V29 e item 8 da ementa). O pedido de prequestionamento não é enfrentado. Confirmar com o Relator.\nTexto do modelo vigente 2886-3a preservado, com “Como se observa a legislação” sem vírgula (V12), “(artigo 85, § 11, CPC)” (V30 e item 9 da ementa), “DESPROVIMENTO. HONORÁRIOS RECURSAIS.” (cabeçalho) e “TRF3” e “DJEN de” (rodapé). Se o gabinete quiser corrigi-los, o ajuste deve ser feito no próprio modelo.\nO processo está liberado no PJe (relatório, voto e ementa) com o texto atual, sem o acórdão. Aplicar a versão corrigida antes da sessão de 30/11/2026, se aprovada.\nPrecedentes do Relator (conforme): ApCiv 5008090-89.2024.4.03.6000, ApCiv 5008339-40.2024.4.03.6000 e ApCiv 5006221-91.2024.4.03.6000 (Turma Regional, DJEN 08/10/2026), extinção por acordo administrativo mantida.",
@@ -440674,7 +440786,11 @@
   {
    "processo": "5008148-92.2024.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T03:17:48.183Z"
+    "atualizado_em": "2026-12-12T03:17:48.183Z",
+    "Autos - Inteiro teor": "Completo",
+    "Autos - Peças essenciais sem texto": "",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "25"
    },
    "triagem": {
     "O que falta sanar": "A sentença não consta dos autos extraídos, que começam na apelação (ID 391290191); R1 foi mantido como na minuta. Conferir no PJe.\nMemoriais juntados em 19/11/2026 (ID 413719590), sem texto nos autos extraídos. Conferir o conteúdo e, se for o caso, acrescentá-los ao relatório.\nTexto do modelo vigente 2886-1d preservado (inclusive “pedidos formulado”, “pois igualmente sentença”, “somente aplica-se”, “restrinja-se” e “TRF3” no rodapé). Se o gabinete quiser corrigi-los, o ajuste deve ser feito no próprio modelo; a atribuição do artigo 2º-A ao CPC também está no rodapé do modelo.\nO processo está liberado no PJe (relatório, voto e ementa) com o texto atual, sem o acórdão. Aplicar a versão corrigida antes da sessão de 30/11/2026, se aprovada.\nPrecedentes do Relator (conforme): ApCiv 5002200-72.2024.4.03.6000 (Turma Regional, julgado em 26/10/2026, DJEN 29/10/2026), fonte do modelo vigente 2886-1d; e ApCiv 5013035-22.2024.4.03.6000 (DJEN 07/10/2026).",
@@ -440715,7 +440831,11 @@
   {
    "processo": "5008171-38.2024.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T03:17:48.185Z"
+    "atualizado_em": "2026-12-12T03:17:48.185Z",
+    "Autos - Inteiro teor": "Completo",
+    "Autos - Peças essenciais sem texto": "",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "22"
    },
    "triagem": {
     "O que falta sanar": "Sentença, apelação e contrarrazões (ID 382846496, sentença; ID 382846497, apelação; ID 382846503, contrarrazões) não constam dos autos extraídos, que começam em 31/07/2026; R1 a R3 foram conferidos apenas pelas decisões sobre a deserção. Conferir no PJe.\nMemoriais juntados em 19/11/2026 (ID 413718960), sem texto nos autos extraídos. Conferir o conteúdo e, se for o caso, acrescentá-los ao relatório.\nTexto do modelo vigente 2886-1d preservado (inclusive “pedidos formulado”, “pois igualmente sentença”, “somente aplica-se”, “restrinja-se” e “TRF3” no rodapé). Se o gabinete quiser corrigi-los, o ajuste deve ser feito no próprio modelo; a atribuição do artigo 2º-A ao CPC também está no rodapé do modelo.\nO processo está liberado no PJe (relatório, voto e ementa) com o texto atual, sem o acórdão. Aplicar a versão corrigida antes da sessão de 30/11/2026, se aprovada.\nPrecedentes do Relator (conforme): ApCiv 5002200-72.2024.4.03.6000 (Turma Regional, julgado em 26/10/2026, DJEN 29/10/2026), fonte do modelo vigente 2886-1d; e ApCiv 5013035-22.2024.4.03.6000 (DJEN 07/10/2026).",
@@ -440766,7 +440886,11 @@
   {
    "processo": "5008175-75.2024.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T03:17:48.187Z"
+    "atualizado_em": "2026-12-12T03:17:48.187Z",
+    "Autos - Inteiro teor": "Completo",
+    "Autos - Peças essenciais sem texto": "",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "22"
    },
    "triagem": {
     "O que falta sanar": "Sentença, apelação e contrarrazões (ID 381970331, sentença; ID 381970382, apelação; ID 381970386, contrarrazões) não constam dos autos extraídos, que começam em 31/07/2026; R1 a R3 foram conferidos apenas pelas decisões sobre a deserção. Conferir no PJe.\nMemoriais juntados em 19/11/2026 (ID 413718798), sem texto nos autos extraídos. Conferir o conteúdo e, se for o caso, acrescentá-los ao relatório.\nTexto do modelo vigente 2886-1d preservado (inclusive “pedidos formulado”, “pois igualmente sentença”, “somente aplica-se”, “restrinja-se” e “TRF3” no rodapé). Se o gabinete quiser corrigi-los, o ajuste deve ser feito no próprio modelo; a atribuição do artigo 2º-A ao CPC também está no rodapé do modelo.\nO processo está liberado no PJe (relatório, voto e ementa) com o texto atual, sem o acórdão. Aplicar a versão corrigida antes da sessão de 30/11/2026, se aprovada.\nPrecedentes do Relator (conforme): ApCiv 5002200-72.2024.4.03.6000 (Turma Regional, julgado em 26/10/2026, DJEN 29/10/2026), fonte do modelo vigente 2886-1d; e ApCiv 5013035-22.2024.4.03.6000 (DJEN 07/10/2026).",
@@ -440812,7 +440936,11 @@
   {
    "processo": "5001008-36.2026.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T03:17:48.190Z"
+    "atualizado_em": "2026-12-12T03:17:48.190Z",
+    "Autos - Inteiro teor": "Peça essencial sem texto",
+    "Autos - Peças essenciais sem texto": "398744448 (Outros Documentos)",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "54"
    },
    "triagem": {
     "O que falta sanar": "Os documentos 398744642 e 398744643 não tiveram o texto extraído e não foram utilizados. A ausência de manifestação do Ministério Público Federal no segundo grau deve ser confirmada, caso algum desses documentos contenha pronunciamento sobre o recurso.",
@@ -440878,7 +441006,11 @@
   {
    "processo": "5001281-15.2026.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T03:17:48.192Z"
+    "atualizado_em": "2026-12-12T03:17:48.192Z",
+    "Autos - Inteiro teor": "Lacunas em peças secundárias",
+    "Autos - Peças essenciais sem texto": "",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "29"
    },
    "triagem": {
     "O que falta sanar": "Confirmar o número de identificação da peça de apelação no segundo grau; não consta nos dados fornecidos. Mantida a indicação “[VALIDAR: ID da apelação]”.\nConfirmar o número de identificação das contrarrazões no segundo grau; não consta nos dados fornecidos. Mantida a indicação “[VALIDAR: ID das contrarrazões]”.\nConfirmar no sistema o ID 598870878 atribuído à sentença, indicado no resumo da apelação.",
@@ -440919,7 +441051,11 @@
   {
    "processo": "5002473-80.2026.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T03:17:48.195Z"
+    "atualizado_em": "2026-12-12T03:17:48.195Z",
+    "Autos - Inteiro teor": "Peça essencial sem texto",
+    "Autos - Peças essenciais sem texto": "399614734 (Outros Documentos); 399614768 (Outros Documentos)",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "79"
    },
    "triagem": {
     "O que falta sanar": "Confirmar, antes da assinatura, a data da sentença da ação civil pública. A petição inicial indica 02/07/2002, enquanto o modelo fornecido traz 02/07/2001. Não há, entre os documentos indicados, manifestação ou parecer do Ministério Público Federal no segundo grau; por isso, não foi incluído parágrafo sobre sua atuação.\nNão foram identificados pedidos de tutela de evidência, alegação de prescrição ou litispendência, pedido de revogação da gratuidade, nem alegação autônoma de transação administrativa pela União que acionassem outros módulos opcionais.",
@@ -440965,7 +441101,11 @@
   {
    "processo": "5001004-96.2026.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T03:17:48.197Z"
+    "atualizado_em": "2026-12-12T03:17:48.197Z",
+    "Autos - Inteiro teor": "Peça essencial sem texto",
+    "Autos - Peças essenciais sem texto": "366488700 (Outros Documentos)",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "43"
    },
    "triagem": {
     "Tema": "1 · Limitação territorial afastada"
@@ -440989,7 +441129,11 @@
   {
    "processo": "5001616-34.2026.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T03:17:48.200Z"
+    "atualizado_em": "2026-12-12T03:17:48.200Z",
+    "Autos - Inteiro teor": "Lacunas em peças secundárias",
+    "Autos - Peças essenciais sem texto": "",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "37"
    },
    "triagem": {
     "O que falta sanar": "Não há pendência documental identificada para a minuta. O andamento informa inclusão em pauta para julgamento de mérito em 11/11/2026, mas não indica a data da sessão ou resultado do julgamento.\nA data 02/07/2002 vem da petição inicial dos exequentes (alegação de parte); o acervo assinado do gabinete traz 02/07/2001. Mantido o modelo.",
@@ -441035,7 +441179,11 @@
   {
    "processo": "5003125-68.2024.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T03:17:48.203Z"
+    "atualizado_em": "2026-12-12T03:17:48.203Z",
+    "Autos - Inteiro teor": "Peça essencial sem texto",
+    "Autos - Peças essenciais sem texto": "359542416 (Apelação); 359542420 (Documento Comprobatório); 359542330 (Procuração/substabelecimento com reserva de poderes)",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "51"
    },
    "triagem": {
     "O que falta sanar": "Não foi localizada manifestação do Ministério Público Federal entre as peças fornecidas; por isso, não foi incluído parágrafo a esse respeito.\nA extração de texto dos documentos IDs 359542416 e 359542420 falhou. A minuta utiliza a apelação legível de ID 359542421 e os demais documentos identificados; convém confirmar se os arquivos não extraídos contêm informação adicional relevante.",
@@ -441096,7 +441244,11 @@
   {
    "processo": "5003957-67.2025.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T03:17:48.205Z"
+    "atualizado_em": "2026-12-12T03:17:48.205Z",
+    "Autos - Inteiro teor": "Completo",
+    "Autos - Peças essenciais sem texto": "",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "28"
    },
    "triagem": {
     "O que falta sanar": "[[VALIDAR:]] A decisão recorrida extinguiu o cumprimento quanto a nove exequentes e determinou que Welendal Leal Tenorio comprovasse residência em Mato Grosso do Sul no prazo de quinze dias. Os documentos disponibilizados não esclarecem se houve cumprimento dessa determinação ou decisão posterior a respeito.\n[[VALIDAR:]] Conferir a identificação e a íntegra dos precedentes citados no texto-modelo antes da assinatura, especialmente as referências ao ProAfR no REsp 2.234.888, ao AgInt no AREsp 2.996.314, ao ARE 1.585.247 e ao AgInt no AREsp 2.993.227.",
@@ -441142,7 +441294,11 @@
   {
    "processo": "5005000-05.2026.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T03:17:48.208Z"
+    "atualizado_em": "2026-12-12T03:17:48.208Z",
+    "Autos - Inteiro teor": "Lacunas em peças secundárias",
+    "Autos - Peças essenciais sem texto": "",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "61"
    },
    "triagem": {
     "O que falta sanar": "[VALIDAR: a sentença identifica os exequentes como herdeiros do servidor Walter dos Santos Monteiro, enquanto as peças dos exequentes os apresentam como sucessores da pensionista Nadyr Baptista Monteiro; conferir a titularidade do crédito e a cadeia sucessória na origem.]\n[VALIDAR: as contrarrazões mencionam pagamento administrativo e acordo, mas contêm a indicação “INSERIR FICHA FINANCEIRA/TERMO DE ACORDO”; verificar se os documentos comprobatórios foram efetivamente juntados e oportunizar manifestação dos exequentes.]\n[VALIDAR: a petição inicial apresenta inconsistência quanto ao número de sucessores que figuram no polo ativo e às quotas requeridas; conferir a composição do polo ativo e a distribuição das quotas na origem.]",
@@ -441188,7 +441344,11 @@
   {
    "processo": "5005412-04.2024.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T03:17:48.210Z"
+    "atualizado_em": "2026-12-12T03:17:48.210Z",
+    "Autos - Inteiro teor": "Peça essencial sem texto",
+    "Autos - Peças essenciais sem texto": "388393720 (Procuração/substabelecimento com reserva de poderes)",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "57"
    },
    "triagem": {
     "O que falta sanar": "[VALIDAR] Conferir, no inteiro teor da petição de contrarrazões, a data exata de sua apresentação e se há pedido de honorários advocatícios. O resumo disponível não registra esse pedido, razão pela qual não foi incluído o módulo H-PREJ.\n[VALIDAR] Conferir o teor integral da petição inicial e do aditamento da ação civil pública citados na transcrição do modelo, pois esses documentos não estão entre as peças integralmente reproduzidas.\n[VALIDAR] Confirmar, antes da assinatura, a adequação da transcrição padronizada do módulo TERR aos autos, inclusive a redação do trecho atribuído ao dispositivo da sentença coletiva.",
@@ -441224,7 +441384,11 @@
   {
    "processo": "5005469-85.2025.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T03:17:48.213Z"
+    "atualizado_em": "2026-12-12T03:17:48.213Z",
+    "Autos - Inteiro teor": "Peça essencial sem texto",
+    "Autos - Peças essenciais sem texto": "399627246 (Outros Documentos); 399627254 (Outros Documentos); 399627257 (Outros Documentos); 399627265 (Outros Documentos)",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "76"
    },
    "triagem": {
     "O que falta sanar": "Confirmar, antes da assinatura, a transcrição literal dos trechos da petição inicial e da sentença coletiva reproduzidos no voto, bem como a data da sentença coletiva corrigida para 02/07/2002.\nNão há manifestação do Ministério Público Federal identificada entre os documentos considerados, razão pela qual não foi incluído parágrafo a esse respeito.",
@@ -441270,7 +441434,11 @@
   {
    "processo": "5010305-04.2025.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T03:17:48.215Z"
+    "atualizado_em": "2026-12-12T03:17:48.215Z",
+    "Autos - Inteiro teor": "Peça essencial sem texto",
+    "Autos - Peças essenciais sem texto": "399625214 (Documento Comprobatório); 399625219 (Documento Comprobatório)",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "40"
    },
    "triagem": {
     "O que falta sanar": "[VALIDAR: ID da apelação no segundo grau] — não identificado nos documentos disponibilizados.\n[VALIDAR: ID das contrarrazões no segundo grau] — não identificado nos documentos disponibilizados. O documento selecionado permite identificar a peça, mas não informa o respectivo identificador do processo.\nOs documentos (ID 399625246), (ID 399625244), (ID 399625241), (ID 399625215) e (ID 399625233) foram indicados como ilegíveis, corrompidos ou sem extração de texto. A minuta não lhes atribui conteúdo.\nNão foi localizado parecer do Ministério Público Federal neste recurso.",
@@ -441326,7 +441494,11 @@
   {
    "processo": "5012133-69.2024.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T03:17:48.218Z"
+    "atualizado_em": "2026-12-12T03:17:48.218Z",
+    "Autos - Inteiro teor": "Peça essencial sem texto",
+    "Autos - Peças essenciais sem texto": "400335341 (Outros Documentos)",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "63"
    },
    "triagem": {
     "O que falta sanar": "Os documentos de IDs 400335488, 400335487, 400335373, 400335372, 400335371, 400335370, 400335369 e 400335361 não tiveram o texto extraído; não foram utilizados para afirmar fatos ou pedidos.\nNão foi identificada manifestação do Ministério Público Federal no recurso de apelação.\nNão foram identificados memoriais, pedido de tutela recursal, alegação de prescrição, litispendência, transação administrativa ou pedido de honorários formulado nas contrarrazões.\nA LIA trocou a data da sentença da ACP para 02/07/2002; mantido 02/07/2001, como no acervo assinado do gabinete.",
@@ -441377,7 +441549,11 @@
   {
    "processo": "5012695-44.2025.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T03:17:48.220Z"
+    "atualizado_em": "2026-12-12T03:17:48.220Z",
+    "Autos - Inteiro teor": "Peça essencial sem texto",
+    "Autos - Peças essenciais sem texto": "399061715 (Documento Comprobatório)",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "25"
    },
    "triagem": {
     "O que falta sanar": "Não foram localizadas, entre os documentos selecionados, manifestação do Ministério Público Federal ou razões de memoriais; por isso, não foram incluídos esses parágrafos.\nO ID da sentença consta na apelação como 596270934. Para a apelação e as contrarrazões, foram utilizados os identificadores dos documentos disponibilizados no processo.\nA LIA trocou a data da sentença da ACP para 02/07/2002; mantido 02/07/2001, como no acervo assinado do gabinete.",
@@ -441428,7 +441604,11 @@
   {
    "processo": "5013642-35.2024.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T03:17:48.223Z"
+    "atualizado_em": "2026-12-12T03:17:48.223Z",
+    "Autos - Inteiro teor": "Lacunas em peças secundárias",
+    "Autos - Peças essenciais sem texto": "",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "73"
    },
    "triagem": {
     "Tema": "1 · Limitação territorial afastada"
@@ -441452,7 +441632,11 @@
   {
    "processo": "5013215-38.2024.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T03:17:48.226Z"
+    "atualizado_em": "2026-12-12T03:17:48.226Z",
+    "Autos - Inteiro teor": "Lacunas em peças secundárias",
+    "Autos - Peças essenciais sem texto": "",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "48"
    },
    "triagem": {
     "O que falta sanar": "A minuta não inclui o precedente ApCiv 5003797-42.2025.4.03.6000 nem o ApCiv 5003454-12.2026.4.03.6000, embora constem do catálogo fornecido, porque as instruções do modelo vedam acrescentar julgados além dos previstos nos módulos.\nA data 02/07/2002 vem da petição inicial dos exequentes (alegação de parte); o acervo assinado do gabinete traz 02/07/2001. Mantido o modelo.",
@@ -441518,7 +441702,11 @@
   {
    "processo": "5007060-19.2024.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T03:17:48.228Z"
+    "atualizado_em": "2026-12-12T03:17:48.228Z",
+    "Autos - Inteiro teor": "Peça essencial sem texto",
+    "Autos - Peças essenciais sem texto": "307095165 (Procuração/substabelecimento com reserva de poderes); 307095172 (Procuração/substabelecimento com reserva de poderes); 307095179 (Procuração/substabelecimento com reserva de poderes); 307095349 (Documento Comprobatório); 307095352 (Documento Comprobatório); 307095353 (Documento Comprobatório); 307095354 (Documento Comprobatório); 307095355 (Documento Comprobatório)",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "73"
    },
    "triagem": {
     "O que falta sanar": "[VALIDAR: confirmar o identificador e a data oficiais da sentença no sistema.] Há duas peças com o mesmo teor, identificadas como IDs 307095361 e 307095362, com datas de 28/08/2024 e 29/08/2024, respectivamente. Foi adotado o ID 307095361, também referido no parecer ministerial.\nForam corrigidos erros materiais de redação do modelo: “pedidos formulados”, “igualmente a sentença”, “lista nominal” e a concordância do parágrafo sobre a tutela.\nA LIA trocou a data da sentença da ACP para 02/07/2002; mantido 02/07/2001, como no acervo assinado do gabinete.",
@@ -441564,7 +441752,11 @@
   {
    "processo": "5006231-38.2024.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T03:17:48.231Z"
+    "atualizado_em": "2026-12-12T03:17:48.231Z",
+    "Autos - Inteiro teor": "Peça essencial sem texto",
+    "Autos - Peças essenciais sem texto": "400316196 (Procuração/substabelecimento sem reserva de poderes)",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "55"
    },
    "triagem": {
     "O que falta sanar": "[VALIDAR: confirmar se o percentual dos honorários fixados na sentença corresponde ao mínimo aplicável à faixa do valor atualizado da causa, pois a decisão não especifica percentual único e o modelo oferece alternativas fixas de 10%.]\nO documento 400316234 está ilegível ou corrompido e não foi utilizado.",
@@ -441600,7 +441792,11 @@
   {
    "processo": "5004001-23.2024.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T03:17:48.234Z"
+    "atualizado_em": "2026-12-12T03:17:48.234Z",
+    "Autos - Inteiro teor": "Peça essencial sem texto",
+    "Autos - Peças essenciais sem texto": "395915669 (Custas); 395915325 (Documento Comprobatório)",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "52"
    },
    "triagem": {
     "Tema": "1 · Limitação territorial afastada"
@@ -441624,7 +441820,11 @@
   {
    "processo": "0000249-94.2025.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T03:17:48.236Z"
+    "atualizado_em": "2026-12-12T03:17:48.236Z",
+    "Autos - Inteiro teor": "Lacunas em peças secundárias",
+    "Autos - Peças essenciais sem texto": "",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "42"
    },
    "triagem": {
     "Tema": "1 · Limitação territorial afastada"
@@ -441648,7 +441848,11 @@
   {
    "processo": "5006220-09.2024.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T03:17:48.239Z"
+    "atualizado_em": "2026-12-12T03:17:48.239Z",
+    "Autos - Inteiro teor": "Peça essencial sem texto",
+    "Autos - Peças essenciais sem texto": "395645397 (Procuração/substabelecimento sem reserva de poderes)",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "56"
    },
    "triagem": {
     "O que falta sanar": "[VALIDAR: ID da sentença no segundo grau.]\n[VALIDAR: ID da apelação.]\n[VALIDAR: ID das contrarrazões.]\nConferir no documento original a identificação completa da rubrica financeira: a sentença e os documentos selecionados confirmam o pagamento administrativo da vantagem de 28,86%, mas a descrição da rubrica não aparece uniformemente transcrita.\nFoi acrescentada referência à ApCiv 5008405-20.2024.4.03.6000 e à ApCiv 5002762-81.2024.4.03.6000, para atender à orientação de utilização dos precedentes fornecidos. A ApCiv 5003544-88.2024.4.03.6000 foi distinguida por tratar da limitação territorial, enquanto, neste caso, a manutenção da extinção também se fundamenta autonomamente no acordo administrativo.\nA LIA trocou a data da sentença da ACP para 02/07/2002; mantido 02/07/2001, como no acervo assinado do gabinete.",
@@ -441694,7 +441898,11 @@
   {
    "processo": "5007772-09.2024.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T03:17:48.241Z"
+    "atualizado_em": "2026-12-12T03:17:48.241Z",
+    "Autos - Inteiro teor": "Peça essencial sem texto",
+    "Autos - Peças essenciais sem texto": "399051235 (Outros Documentos)",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "35"
    },
    "triagem": {
     "O que falta sanar": "[VALIDAR] As razões de apelação indicam o processo 5006369-05.2024.4.03.6000/MS, enquanto a petição de interposição e os dados do processo identificam este feito como 5007772-09.2024.4.03.6000. A minuta adotou o número do processo em julgamento; convém confirmar se as razões juntadas correspondem a este recurso.\n[VALIDAR] A sentença e a impugnação mencionam identificadores distintos para os documentos de fichas financeiras e acordo administrativo. A minuta citou o ID 357032051, indicado na sentença para o termo de acordo, e o documento comprobatório disponibilizado. Convém confirmar no sistema se esse é o identificador adequado para referenciar as fichas financeiras.\nO documento de ID 399051244 está indicado como ilegível ou corrompido. Não foi utilizado para a minuta.\nNão constam, entre os documentos selecionados, manifestação do Ministério Público Federal, memoriais ou recurso adesivo.",
@@ -441730,7 +441938,11 @@
   {
    "processo": "5008348-65.2025.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T03:17:48.244Z"
+    "atualizado_em": "2026-12-12T03:17:48.244Z",
+    "Autos - Inteiro teor": "Lacunas em peças secundárias",
+    "Autos - Peças essenciais sem texto": "",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "36"
    },
    "triagem": {
     "O que falta sanar": "[VALIDAR: existência de ação individual da exequente sobre o reajuste em curso quando da opção registrada no SIAPE em 31/08/1999]. Os documentos apresentados não incluem certidão de distribuição ou de objeto e pé que permita confirmar esse ponto, relevante para distinguir acordo individual de transação administrativa sujeita à homologação judicial.\n[VALIDAR: homologação judicial de eventual transação]. O extrato do SIAPE registra “Transação Judicial”, com opção em 31/08/1999, e os documentos financeiros indicam pagamentos; não foi localizado termo assinado nem decisão homologatória nos documentos selecionados.",
@@ -441781,7 +441993,11 @@
   {
    "processo": "5005634-69.2024.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T03:17:48.246Z"
+    "atualizado_em": "2026-12-12T03:17:48.246Z",
+    "Autos - Inteiro teor": "Peça essencial sem texto",
+    "Autos - Peças essenciais sem texto": "369654695 (Documento Comprobatório)",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "35"
    },
    "triagem": {
     "O que falta sanar": "[VALIDAR] A petição de apelação apresenta divergência entre a data que consta no fecho do documento, 19/02/2025, e as datas de prazo recursal ali referidas, em fevereiro e março de 2026. As contrarrazões são datadas de 23/02/2026. A data efetiva do protocolo deve ser conferida no sistema.\n[VALIDAR] A conclusão de que não havia demanda individual quando da celebração do acordo baseia-se no termo administrativo reproduzido na impugnação, que declara não haver litígio judicial individual sobre o passivo. Convém conferir o documento original e a extensão dessa declaração diante da existência da ação civil pública coletiva.",
@@ -441847,7 +442063,11 @@
   {
    "processo": "5005760-22.2024.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T03:17:48.249Z"
+    "atualizado_em": "2026-12-12T03:17:48.249Z",
+    "Autos - Inteiro teor": "Peça essencial sem texto",
+    "Autos - Peças essenciais sem texto": "394845890 (Documento Comprobatório)",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "41"
    },
    "triagem": {
     "O que falta sanar": "[VALIDAR: conferir a redação final dos dispositivos e das referências jurisprudenciais transcritas no modelo, inclusive a identificação completa dos recursos representativos dos Temas 550 e 1.102 do STJ.]",
@@ -441888,7 +442108,11 @@
   {
    "processo": "5006039-08.2024.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T03:17:48.252Z"
+    "atualizado_em": "2026-12-12T03:17:48.252Z",
+    "Autos - Inteiro teor": "Peça essencial sem texto",
+    "Autos - Peças essenciais sem texto": "397913764 (Outros Documentos)",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "45"
    },
    "triagem": {
     "O que falta sanar": "[VALIDAR: situação processual do exequente em 05/05/1999.] A consulta ao SIAPE registra a opção como “transação judicial”, mas os documentos selecionados não esclarecem se havia ação judicial em curso quando o ajuste foi celebrado. Esse dado é relevante para a distinção entre o acordo individual tratado no Tema 550 e a transação sujeita à homologação judicial tratada no Tema 1.102.\n[VALIDAR: rubrica exata das fichas financeiras.] O parecer e a consulta ao SIAPE comprovam pagamentos relacionados ao passivo de 28,86%, mas os elementos disponíveis não confirmam com segurança a nomenclatura literal da rubrica.\nNão foram localizadas contrarrazões, memoriais ou manifestação do Ministério Público Federal entre as peças selecionadas; confirmar a situação nos autos de segundo grau.",
@@ -441949,7 +442173,11 @@
   {
    "processo": "5006240-97.2024.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T03:17:48.255Z"
+    "atualizado_em": "2026-12-12T03:17:48.255Z",
+    "Autos - Inteiro teor": "Peça essencial sem texto",
+    "Autos - Peças essenciais sem texto": "399017003 (Procuração/substabelecimento sem reserva de poderes)",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "53"
    },
    "triagem": {
     "O que falta sanar": "[VALIDAR: pedido de suspensão] A União pediu a suspensão com fundamento nos Temas 1.302 e 1.433 do STJ (ID 399018145). O modelo fornecido não contém módulo para decidir o pedido. Conferir as decisões de afetação e a necessidade de enfrentamento antes da conclusão do voto.\n[VALIDAR: ação judicial anterior] A ausência de ação individual contemporânea ao suposto acordo não foi comprovada por certidão nos documentos selecionados. A União também menciona ação coletiva sindical relativa ao mesmo reajuste (ID 399017024); os documentos da ação sindical não confirmam, por si, a inclusão individual da exequente (ID 399017025) (ID 399017026)\n[VALIDAR: data e prova do acordo] O extrato registra autorização por acordo e pagamento de R$ 8.223,93, mas a data da opção está corrompida; não foi identificado termo assinado (ID 399018138). Conferir a pertinência dos fundamentos do modelo sobre a prova da avença e os Temas 550 e 1.102 do STJ.\n[VALIDAR: datas normativas] O modelo indica 21/12/2000 para a MP 1.962-33; os documentos selecionados também mencionam 26/05/2000. Conferir a data e a primeira edição que introduziu o § 2º do artigo 7º antes da assinatura.\n[VALIDAR: identificação dos precedentes transcritos] Conferir o inteiro teor e os dados dos julgados do TRF da 3ª Região nas Apelações Cíveis 5008922-59.2023.4.03.6000 e 5008102-06.2024.4.03.6000, reproduzidos no modelo fornecido.\n[VALIDAR: custas] O dispositivo da sentença registra “sem custas” e, em seguida, condena a exequente a arcar com custas, com exigibilidade suspensa (ID 399018142). Conferir a disposição aplicável.\n[VALIDAR: honorários] O modelo prevê acréscimo equivalente a 1% à sucumbência fixada na origem. Conferir a base de cálculo e os pressupostos da majoração, preservada a suspensão de exigibilidade.\n[VALIDAR: identificação dos documentos] Confirmar os identificadores das peças no segundo grau. As referências acima usam os identificadores dos documentos selecionados; a sentença menciona, na origem, as fichas financeiras sob ID 582028240 e a consulta ao SIAPE sob ID 582028244.",
@@ -441995,7 +442223,11 @@
   {
    "processo": "5007279-32.2024.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T03:17:48.257Z"
+    "atualizado_em": "2026-12-12T03:17:48.257Z",
+    "Autos - Inteiro teor": "Peça essencial sem texto",
+    "Autos - Peças essenciais sem texto": "399536839 (Procuração/substabelecimento sem reserva de poderes)",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "43"
    },
    "triagem": {
     "O que falta sanar": "[VALIDAR: conferir nas fichas financeiras a denominação literal da rubrica e se a identificação “VANTAGEM ADMINIST. 28.86%-APOS” corresponde exatamente ao lançamento pertinente.]\n[VALIDAR: confirmar nos autos se houve ação individual anterior da exequente sobre o reajuste. A União menciona ação coletiva sindical do SINDSPREV/RJ, mas os documentos selecionados não confirmam que a exequente tenha ajuizado demanda individual nem demonstram, de modo conclusivo, sua inclusão como beneficiária daquela ação coletiva.]",
@@ -442051,7 +442283,11 @@
   {
    "processo": "5007817-13.2024.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T03:17:48.260Z"
+    "atualizado_em": "2026-12-12T03:17:48.260Z",
+    "Autos - Inteiro teor": "Peça essencial sem texto",
+    "Autos - Peças essenciais sem texto": "395124026 (Procuração/substabelecimento com reserva de poderes)",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "31"
    },
    "triagem": {
     "Tema": "3 · Acordo administrativo (Temas 550 e 1.102/STJ)"
@@ -442075,7 +442311,11 @@
   {
    "processo": "5008413-94.2024.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T03:17:48.262Z"
+    "atualizado_em": "2026-12-12T03:17:48.262Z",
+    "Autos - Inteiro teor": "Peça essencial sem texto",
+    "Autos - Peças essenciais sem texto": "395123342 (Procuração/substabelecimento com reserva de poderes)",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "45"
    },
    "triagem": {
     "O que falta sanar": "[VALIDAR: os documentos administrativos divergem quanto à data da opção ou transação. O despacho administrativo atribui a celebração a 18/05/1999, enquanto a consulta do SIAPE registra 30/08/1999. Confirmar qual data deve prevalecer, especialmente diante do prazo indicado para a celebração do acordo.]\n[VALIDAR: confirmar se há certidão de distribuição ou de objeto e pé que demonstre a inexistência de ação individual do exequente quando dos pagamentos administrativos. A ausência de prova de ação individual é afirmada pela União, mas não foi localizada certidão específica no material considerado.]\n[VALIDAR: o documento ID 395123380 consta como ilegível ou corrompido e não foi considerado na minuta.]",
@@ -442121,7 +442361,11 @@
   {
    "processo": "5008046-70.2024.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T03:17:48.265Z"
+    "atualizado_em": "2026-12-12T03:17:48.265Z",
+    "Autos - Inteiro teor": "Peça essencial sem texto",
+    "Autos - Peças essenciais sem texto": "395121925 (Procuração/substabelecimento sem reserva de poderes)",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "40"
    },
    "triagem": {
     "O que falta sanar": "Confirmar os identificadores processuais da sentença e da apelação no sistema, não individualizados nos dados disponibilizados.\nConfirmar o identificador da petição de contrarrazões no sistema.\nO extrato do SIAPE indica opção por “Transação Judicial”, atualizada em 11/05/1999, enquanto a conclusão sobre a ausência de ação judicial individual contemporânea ao acordo decorre da falta de prova dessa demanda nos autos. Convém conferir se há certidão de distribuição ou de objeto e pé que confirme esse dado.",
@@ -442162,7 +442406,11 @@
   {
    "processo": "5006631-52.2024.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T03:17:48.281Z"
+    "atualizado_em": "2026-12-12T03:17:48.281Z",
+    "Autos - Inteiro teor": "Peça essencial sem texto",
+    "Autos - Peças essenciais sem texto": "382548717 (Procuração/substabelecimento com reserva de poderes)",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "33"
    },
    "triagem": {
     "O que falta sanar": "[VALIDAR: remuneração] A apelação informa remuneração mensal superior a R$ 29.000,00. Conferir nos autos o documento-fonte e o valor exato considerado.",
@@ -442198,7 +442446,11 @@
   {
    "processo": "5007600-67.2024.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T03:17:48.284Z"
+    "atualizado_em": "2026-12-12T03:17:48.284Z",
+    "Autos - Inteiro teor": "Peça essencial sem texto",
+    "Autos - Peças essenciais sem texto": "333220416 (Documento Comprobatório)",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "35"
    },
    "triagem": {
     "Tema": "5 · BACEN — gratuidade e honorários"
@@ -442222,7 +442474,11 @@
   {
    "processo": "5007255-04.2024.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T03:17:48.286Z"
+    "atualizado_em": "2026-12-12T03:17:48.286Z",
+    "Autos - Inteiro teor": "Completo",
+    "Autos - Peças essenciais sem texto": "",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "35"
    },
    "triagem": {
     "Tema": "5 · BACEN — só gratuidade"
@@ -442246,7 +442502,11 @@
   {
    "processo": "5006849-80.2024.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T03:17:48.289Z"
+    "atualizado_em": "2026-12-12T03:17:48.289Z",
+    "Autos - Inteiro teor": "Peça essencial sem texto",
+    "Autos - Peças essenciais sem texto": "394829669 (Documento Comprobatório)",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "45"
    },
    "triagem": {
     "Tema": "5 · BACEN — só gratuidade"
@@ -442270,7 +442530,11 @@
   {
    "processo": "5006767-49.2024.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T03:17:48.292Z"
+    "atualizado_em": "2026-12-12T03:17:48.292Z",
+    "Autos - Inteiro teor": "Lacunas em peças secundárias",
+    "Autos - Peças essenciais sem texto": "",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "37"
    },
    "triagem": {
     "O que falta sanar": "Conferir, antes da assinatura, a redação e a aplicabilidade ao caso dos percentuais de honorários da faixa do artigo 85, § 3º, do Código de Processo Civil, bem como o rateio entre os requeridos.\nConfirmar nos autos da ação civil pública a ausência de citação e participação do BACEN na fase de conhecimento, conforme a documentação da ACP juntada sob ID 344418326.\nConferir o alcance do recolhimento de custas apresentado em dezembro de 2025 (IDs 346970053, 346970056 e 346970057) diante da gratuidade concedida por decisão de 02/07/2025 (ID 344418339).\nO catálogo consultado não confirma o resultado da ApCiv 5006171-65.2024.4.03.6000; não se atribuiu a esse processo tese dispositiva específica.",
@@ -442321,7 +442585,11 @@
   {
    "processo": "5006983-10.2024.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T03:17:48.294Z"
+    "atualizado_em": "2026-12-12T03:17:48.294Z",
+    "Autos - Inteiro teor": "Peça essencial sem texto",
+    "Autos - Peças essenciais sem texto": "355767553 (Procuração/substabelecimento com reserva de poderes)",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "32"
    },
    "triagem": {
     "O que falta sanar": "[VALIDAR: percentual numérico dos honorários.] A minuta conserva a fórmula do modelo — percentual mínimo da faixa de enquadramento — sem indicar percentual numérico, pois os documentos selecionados não registram esse arbitramento.\n[VALIDAR: referência a “artigo 331” no módulo H-331.] O modelo determina o uso do módulo em cenário de extinção antes da citação; confirmar a adequação da referência normativa antes da assinatura.",
@@ -442362,7 +442630,11 @@
   {
    "processo": "5007584-16.2024.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T03:17:48.297Z"
+    "atualizado_em": "2026-12-12T03:17:48.297Z",
+    "Autos - Inteiro teor": "Peça essencial sem texto",
+    "Autos - Peças essenciais sem texto": "355866479 (Documento Comprobatório)",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "30"
    },
    "triagem": {
     "O que falta sanar": "[VALIDAR] A minuta nega provimento às duas apelações e, simultaneamente, fixa honorários em favor das partes requeridas. Como o BACEN também recorreu pedindo a fixação de honorários, convém confirmar se a verba deve ser tratada como consequência do desprovimento da apelação do exequente, sem acolhimento da apelação autônoma do BACEN.",
@@ -442403,7 +442675,11 @@
   {
    "processo": "5007636-12.2024.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T03:17:48.299Z"
+    "atualizado_em": "2026-12-12T03:17:48.299Z",
+    "Autos - Inteiro teor": "Peça essencial sem texto",
+    "Autos - Peças essenciais sem texto": "355866128 (Procuração/substabelecimento com reserva de poderes)",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "33"
    },
    "triagem": {
     "O que falta sanar": "[VALIDAR: conferir no documento integral da sentença e da decisão dos embargos de declaração a identificação e a data da sentença recorrida, bem como a extensão precisa da fundamentação sobre ilegitimidade ativa.]\n[VALIDAR: conferir o percentual e o valor dos honorários sucumbenciais a serem fixados, conforme o valor atualizado da causa e a faixa aplicável do artigo 85, § 3º, do Código de Processo Civil.]",
@@ -442459,7 +442735,11 @@
   {
    "processo": "5008343-77.2024.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T03:17:48.302Z"
+    "atualizado_em": "2026-12-12T03:17:48.302Z",
+    "Autos - Inteiro teor": "Peça essencial sem texto",
+    "Autos - Peças essenciais sem texto": "399509263 (Procuração/substabelecimento com reserva de poderes)",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "46"
    },
    "triagem": {
     "Tema": "7 · Razões dissociadas"
@@ -442483,7 +442763,11 @@
   {
    "processo": "5008465-90.2024.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T03:17:48.304Z"
+    "atualizado_em": "2026-12-12T03:17:48.304Z",
+    "Autos - Inteiro teor": "Peça essencial sem texto",
+    "Autos - Peças essenciais sem texto": "400306842 (Procuração/substabelecimento com reserva de poderes)",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "54"
    },
    "triagem": {
     "Tema": "7 · Razões dissociadas"
@@ -442778,7 +443062,11 @@
   {
    "processo": "5000162-71.2026.4.03.0001",
    "origem": {
-    "atualizado_em": "2026-12-12T03:17:48.324Z"
+    "atualizado_em": "2026-12-12T03:17:48.324Z",
+    "Autos - Inteiro teor": "Peça essencial sem texto",
+    "Autos - Peças essenciais sem texto": "378800244 (Petição Inicial)",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "30"
    },
    "triagem": {
     "O que falta sanar": "[VALIDAR] O inteiro teor dos embargos de declaração da União, juntados sob o documento ID 406779082, não está entre os documentos selecionados. As alegações foram sintetizadas a partir das contrarrazões, que indicam pedido de sobrestamento em razão do Tema 1.433/STJ e reiteração da tese de limitação territorial e ilegitimidade ativa. [VALIDAR] Conferir no documento ID 406779082 os vícios, dispositivos e pedidos efetivamente suscitados, bem como a ementa transcrita no relatório. O acórdão embargado e sua ementa constam, respectivamente, dos documentos (ID 398169089) e (ID 393358717).",
@@ -442814,7 +443102,11 @@
   {
    "processo": "5024625-17.2025.4.03.0000",
    "origem": {
-    "atualizado_em": "2026-12-12T03:17:48.327Z"
+    "atualizado_em": "2026-12-12T03:17:48.327Z",
+    "Autos - Inteiro teor": "Lacunas em peças secundárias",
+    "Autos - Peças essenciais sem texto": "",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "27"
    },
    "triagem": {
     "O que falta sanar": "O conteúdo da petição de embargos de declaração, registrada sob o ID 402612104, não está entre os documentos fornecidos. Precisam ser conferidos o vício alegado, os argumentos, os pedidos e a parte embargante. Não consta resposta aos embargos nos documentos fornecidos. É necessário verificar se houve manifestação da parte embargada e se foi requerido o desprovimento ou a aplicação de multa.\nNão consta manifestação do Ministério Público Federal especificamente sobre os embargos; por isso, não foi incluído parágrafo a esse respeito no relatório.",
@@ -442850,7 +443142,11 @@
   {
    "processo": "5008082-15.2024.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T03:17:48.330Z"
+    "atualizado_em": "2026-12-12T03:17:48.330Z",
+    "Autos - Inteiro teor": "Completo",
+    "Autos - Peças essenciais sem texto": "",
+    "Autos - Extraído em": "2026-11-24",
+    "Autos - Total": "75"
    },
    "triagem": {
     "O que falta sanar": "Confirmar se os embargos suscitaram a afetação do Tema 1.302/STJ e se houve pronunciamento específico sobre essa questão no acórdão embargado. A referência foi mantida com marcação de validação porque não está confirmada nos documentos selecionados.",
@@ -442891,7 +443187,11 @@
   {
    "processo": "5005888-42.2024.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T03:17:48.333Z"
+    "atualizado_em": "2026-12-12T03:17:48.333Z",
+    "Autos - Inteiro teor": "Peça essencial sem texto",
+    "Autos - Peças essenciais sem texto": "392347501 (Outros Documentos); 392347077 (Documento Comprobatório)",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "101"
    },
    "triagem": {
     "Tema": "Voto próprio"
@@ -442915,7 +443215,11 @@
   {
    "processo": "5005200-80.2024.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T03:17:48.335Z"
+    "atualizado_em": "2026-12-12T03:17:48.335Z",
+    "Autos - Inteiro teor": "Lacunas em peças secundárias",
+    "Autos - Peças essenciais sem texto": "",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "54"
    },
    "triagem": {
     "Tema": "Voto próprio"
@@ -442939,7 +443243,11 @@
   {
    "processo": "5001686-90.2022.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T03:17:48.338Z"
+    "atualizado_em": "2026-12-12T03:17:48.338Z",
+    "Autos - Inteiro teor": "Peça essencial sem texto",
+    "Autos - Peças essenciais sem texto": "358530481 (Procuração/Habilitação)",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "34"
    },
    "triagem": {
     "Tema": "Sem modelo"
@@ -442963,7 +443271,11 @@
   {
    "processo": "5002966-91.2025.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T03:17:48.340Z"
+    "atualizado_em": "2026-12-12T03:17:48.340Z",
+    "Autos - Inteiro teor": "Lacunas em peças secundárias",
+    "Autos - Peças essenciais sem texto": "",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "82"
    },
    "triagem": {
     "Tema": "Sem modelo"
@@ -442987,7 +443299,11 @@
   {
    "processo": "5004770-31.2024.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T03:17:48.343Z"
+    "atualizado_em": "2026-12-12T03:17:48.343Z",
+    "Autos - Inteiro teor": "Peça essencial sem texto",
+    "Autos - Peças essenciais sem texto": "313209596 (Procuração/substabelecimento sem reserva de poderes); 313209616 (Documento Comprobatório); 313209701 (Documento Comprobatório)",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "50"
    },
    "triagem": {
     "Tema": "Sem modelo"
@@ -443011,7 +443327,11 @@
   {
    "processo": "5010122-04.2023.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T03:17:48.345Z"
+    "atualizado_em": "2026-12-12T03:17:48.345Z",
+    "Autos - Inteiro teor": "Lacunas em peças secundárias",
+    "Autos - Peças essenciais sem texto": "",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "41"
    },
    "triagem": {
     "Tema": "Sem modelo"
@@ -443035,7 +443355,11 @@
   {
    "processo": "0000101-83.2025.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T03:17:48.351Z"
+    "atualizado_em": "2026-12-12T03:17:48.351Z",
+    "Autos - Inteiro teor": "Completo",
+    "Autos - Peças essenciais sem texto": "",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "19"
    },
    "triagem": {
     "Tema": "Sem modelo"
@@ -443059,7 +443383,11 @@
   {
    "processo": "5007033-36.2024.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T03:17:48.353Z"
+    "atualizado_em": "2026-12-12T03:17:48.353Z",
+    "Autos - Inteiro teor": "Peça essencial sem texto",
+    "Autos - Peças essenciais sem texto": "344181582 (Procuração/substabelecimento com reserva de poderes)",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "49"
    },
    "triagem": {
     "Tema": "2 · Acordo administrativo (ilegitimidade não impugnada)"
@@ -443083,7 +443411,11 @@
   {
    "processo": "0004423-79.2007.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T03:17:48.579Z"
+    "atualizado_em": "2026-12-12T03:17:48.579Z",
+    "Autos - Inteiro teor": "Peça essencial sem texto",
+    "Autos - Peças essenciais sem texto": "345672424 (Procuração/substabelecimento com reserva de poderes)",
+    "Autos - Extraído em": "2026-11-26",
+    "Autos - Total": "79"
    },
    "triagem": {
     "O que falta sanar": "Os autos deste processo não foram extraídos para o acervo: nenhum ID foi conferido (251721335, f. 5/17, 175/184, 192/199 e 206/234; 338487254; 338487258; 397864919; 395552845; 403337042; 329478470). O parágrafo novo do relatório usa apenas IDʼs e fatos que o próprio voto já afirma.\nA minuta está liberada no PJe (relatório, voto e ementa marcados) com o texto original; a versão corrigida só vale se for colada no editor antes da sessão.\nPrecedentes do Relator (conforme): ApCiv 0002516-20.2008.4.03.6005 (monocrática, DJEN 01/10/2026), que manteve a improcedência pela não adesão ao acordo da ADPF 165 e afastou a majoração do artigo 85, § 11, do CPC (Enunciado Administrativo 7/STJ), como a minuta; e ApCiv 0001772-31.2008.4.03.6003 (monocrática, DJEN 04/08/2026), na mesma linha.",
@@ -443831,7 +444163,9 @@
       "texto": "SABRINA MONIQUE GRESSLER BORGES"
      }
     ],
-    "atualizado_em": "2026-12-12T03:17:48.366Z"
+    "atualizado_em": "2026-12-12T03:17:48.366Z",
+    "Autos - Inteiro teor": "Completo",
+    "Autos - Peças essenciais sem texto": ""
    },
    "triagem": {
     "ID do Parecer MPF": "405581554",
@@ -444169,7 +444503,9 @@
       "texto": "HERBERT CORNELIO PIETER DE BRUYN JUNIOR"
      }
     ],
-    "atualizado_em": "2026-12-12T03:17:48.368Z"
+    "atualizado_em": "2026-12-12T03:17:48.368Z",
+    "Autos - Inteiro teor": "Completo",
+    "Autos - Peças essenciais sem texto": ""
    },
    "triagem": {
     "ID do Parecer MPF": "393537758",
@@ -444347,7 +444683,9 @@
       "texto": ""
      }
     ],
-    "atualizado_em": "2026-12-12T03:17:48.383Z"
+    "atualizado_em": "2026-12-12T03:17:48.383Z",
+    "Autos - Inteiro teor": "Completo",
+    "Autos - Peças essenciais sem texto": ""
    },
    "triagem": {
     "O que falta sanar": "A extração dos autos começa no ID 162745665: a petição do agravo (ID 158155604) não foi conferida. Os IDʼs das decisões agravadas e das folhas citadas são dos autos de origem.\nSe o Relator quiser manter o precedente invocado pelos agravantes (AgInt no AREsp 1.164.658), conferir número, classe, relator e data antes de citá-lo.",
@@ -444790,7 +445128,9 @@
       "texto": "DALTON IGOR KITA CONRADO"
      }
     ],
-    "atualizado_em": "2026-12-12T03:17:48.386Z"
+    "atualizado_em": "2026-12-12T03:17:48.386Z",
+    "Autos - Inteiro teor": "Completo",
+    "Autos - Peças essenciais sem texto": ""
    },
    "triagem": {
     "ID do Parecer MPF": "355552948",
@@ -445168,7 +445508,9 @@
       "texto": "LUCAS MIYAZAKI DOS SANTOS"
      }
     ],
-    "atualizado_em": "2026-12-12T03:17:48.388Z"
+    "atualizado_em": "2026-12-12T03:17:48.388Z",
+    "Autos - Inteiro teor": "Completo",
+    "Autos - Peças essenciais sem texto": ""
    },
    "triagem": {
     "ID do Parecer MPF": "376119842",
@@ -445647,7 +445989,9 @@
       "texto": "ANDRE NABARRETE NETO"
      }
     ],
-    "atualizado_em": "2026-12-12T03:17:48.391Z"
+    "atualizado_em": "2026-12-12T03:17:48.391Z",
+    "Autos - Inteiro teor": "Completo",
+    "Autos - Peças essenciais sem texto": ""
    },
    "triagem": {
     "O que falta sanar": "Natureza da ação: a minuta fala em “ação ajuizada” e “julgou procedente o pedido”, mas usa “direito líquido e certo” (V29) e a sentença começa por “Trata-se de mandado de segurança impetrado …” (ID 322052989), com classe “Tutela Antecipada Antecedente” no PJe. A extração da sentença não alcança o dispositivo: conferir e uniformizar (ação × mandado de segurança; procedência × concessão).\nA versão corrigida em 19/11/2026 (v1 no Collectio) não foi aplicada no PJe; esta correção parte do texto atual do PJe (liberado).\nAI 5012374-64.2025.4.03.0000 (Rel. Des. Fed. LEILA PAIVA) citado com “intimação via sistema 09/12/2025”: confirmar a data de publicação no DJEN.\nPrecedentes do Relator (conforme): ApCiv 5001036-62.2021.4.03.6005 (Turma Regional, julgado em 05/10/2026, Intimação via sistema 13/10/2026), que afastou a exigência de diploma na inscrição no Revalida e negou provimento às apelações.",
@@ -445698,7 +446042,7 @@
   {
    "processo": "5000142-80.2026.4.03.0001",
    "origem": {
-    "Autos - Extraído em": "2026-11-19",
+    "Autos - Extraído em": "2026-11-21",
     "Autos - Total": "19",
     "Autos - Sem texto": "376824316, 376824325, 376824328",
     "Autos - Documentos": [
@@ -445861,7 +446205,9 @@
       "texto": "LUIS CARLOS HIROKI MUTA"
      }
     ],
-    "atualizado_em": "2026-12-12T03:17:48.393Z"
+    "atualizado_em": "2026-12-12T03:17:48.393Z",
+    "Autos - Inteiro teor": "Completo",
+    "Autos - Peças essenciais sem texto": ""
    },
    "triagem": {
     "O que falta sanar": "Minuta não redigida: o documento do PJe tem só o cabeçalho de autuação.",
@@ -446175,7 +446521,9 @@
       "texto": "DANIELLE MONTEIRO PREZIA ANICETO"
      }
     ],
-    "atualizado_em": "2026-12-12T03:17:48.396Z"
+    "atualizado_em": "2026-12-12T03:17:48.396Z",
+    "Autos - Inteiro teor": "Completo",
+    "Autos - Peças essenciais sem texto": ""
    },
    "triagem": {
     "O que falta sanar": "A versão corrigida em 19/11/2026 (v1 no Collectio) não foi aplicada no PJe; esta correção parte do texto atual do PJe (liberado).\nResultado (ATENÇÃO): a minuta dá provimento à apelação (improcedência, por não comprovada a conclusão do curso), mas a pauta registra \"Desprovido\". A distinção é coerente com a ApCiv 5001036-62.2021.4.03.6005 (Turma Regional, Intimação via sistema 13/10/2026), que exige a conclusão do curso, e com a ApCiv 5001596-33.2023.4.03.6005, citada no voto. Atualizar a pauta ou confirmar o resultado com o Relator.",
@@ -446862,7 +447210,9 @@
       "texto": "RITA CAMPOS FILLES LOTFI"
      }
     ],
-    "atualizado_em": "2026-12-12T03:17:48.399Z"
+    "atualizado_em": "2026-12-12T03:17:48.399Z",
+    "Autos - Inteiro teor": "Completo",
+    "Autos - Peças essenciais sem texto": ""
    },
    "triagem": {
     "O que falta sanar": "Conferir, fora do banco do gabinete, a data de publicação dos acórdãos da Des. Fed. MÔNICA NOBRE (ApCiv 5009525-69.2022.4.03.6000, DJe 05/05/2026) e do Des. Fed. WILSON ZAUHY (ApCiv 5015261-98.2018.4.03.6100, DJe 09/09/2026); o veículo do TRF-3 em 2026 é o DJEN.",
@@ -447380,7 +447730,9 @@
       "texto": "NANCY GOMBOSSY DE MELO FRANCO"
      }
     ],
-    "atualizado_em": "2026-12-12T03:17:48.401Z"
+    "atualizado_em": "2026-12-12T03:17:48.401Z",
+    "Autos - Inteiro teor": "Completo",
+    "Autos - Peças essenciais sem texto": ""
    },
    "triagem": {
     "ID do Parecer MPF": "360639029",
@@ -447902,7 +448254,9 @@
       "texto": "RODRIGO FLAVIO BARBOZA DA SILVA"
      }
     ],
-    "atualizado_em": "2026-12-12T03:17:48.404Z"
+    "atualizado_em": "2026-12-12T03:17:48.404Z",
+    "Autos - Inteiro teor": "Completo",
+    "Autos - Peças essenciais sem texto": ""
    },
    "triagem": {
     "ID do Parecer MPF": "405494179",
@@ -448270,7 +448624,9 @@
       "texto": ""
      }
     ],
-    "atualizado_em": "2026-12-12T03:17:48.407Z"
+    "atualizado_em": "2026-12-12T03:17:48.407Z",
+    "Autos - Inteiro teor": "Completo",
+    "Autos - Peças essenciais sem texto": ""
    },
    "triagem": {
     "O que falta sanar": "Conferir o ID 277617386 (relação nominal das filiadas), citado no voto: a extração dos autos começa no ID 277617403 e não traz a inicial nem os seus anexos.",
@@ -448463,7 +448819,9 @@
       "texto": ""
      }
     ],
-    "atualizado_em": "2026-12-12T03:17:48.409Z"
+    "atualizado_em": "2026-12-12T03:17:48.409Z",
+    "Autos - Inteiro teor": "Completo",
+    "Autos - Peças essenciais sem texto": ""
    },
    "triagem": {
     "ID do Parecer MPF": "372887137",
@@ -448663,7 +449021,9 @@
       "texto": "LUIS CARLOS HIROKI MUTA"
      }
     ],
-    "atualizado_em": "2026-12-12T03:17:48.414Z"
+    "atualizado_em": "2026-12-12T03:17:48.414Z",
+    "Autos - Inteiro teor": "Completo",
+    "Autos - Peças essenciais sem texto": ""
    },
    "triagem": {
     "O que falta sanar": "O agravo interno pediu o afastamento da multa do artigo 1.021, § 4º, do CPC (R2), e o voto não trata do pedido. O rodapé original citava os Temas 1.201 (multa) e 1.306/STJ (fundamentação per relationem), sinal de parágrafos que saíram do voto. Decidir se o voto examina a multa e se adota a fórmula per relationem do gabinete.\nA versão corrigida em 19/11/2026 (v1 no Collectio) não foi aplicada no PJe; esta correção parte do texto atual do PJe (liberado).\nPrecedentes do Relator (conforme): agravo de instrumento contra indeferimento de prova não é conhecido (AI 5000134-06.2026.4.03.0001, DJEN 16/07/2026; AI 5027310-60.2026.4.03.0000, Intimação via sistema 16/09/2026, monocráticas da Turma Regional).",
@@ -448967,7 +449327,9 @@
       "texto": ""
      }
     ],
-    "atualizado_em": "2026-12-12T03:17:48.417Z"
+    "atualizado_em": "2026-12-12T03:17:48.417Z",
+    "Autos - Inteiro teor": "Completo",
+    "Autos - Peças essenciais sem texto": ""
    },
    "triagem": {
     "ID do Parecer MPF": "321761740",
@@ -449357,7 +449719,9 @@
       "texto": "ROBERTA DE SA ALMEIDA"
      }
     ],
-    "atualizado_em": "2026-12-12T03:17:48.626Z"
+    "atualizado_em": "2026-12-12T03:17:48.626Z",
+    "Autos - Inteiro teor": "Completo",
+    "Autos - Peças essenciais sem texto": ""
    },
    "triagem": {
     "ID do Parecer MPF": "355942741",
@@ -449893,7 +450257,9 @@
       "texto": "EDUARDO DE ABREU BERBIGIER"
      }
     ],
-    "atualizado_em": "2026-12-12T03:17:48.629Z"
+    "atualizado_em": "2026-12-12T03:17:48.629Z",
+    "Autos - Inteiro teor": "Completo",
+    "Autos - Peças essenciais sem texto": ""
    },
    "triagem": {
     "O que falta sanar": "Levar ao Relator: a inicial (ID 301500595) identifica só isenção, diferimento e redução de base de cálculo; não há prova pré-constituída de fruição de crédito presumido de ICMS. A sentença declarou o direito quanto ao crédito presumido em tese. Avaliar se a declaração se mantém ou se cabe provimento parcial à apelação e à remessa nesse ponto (o resultado da minuta foi mantido).\nConferir o inteiro teor da ApelRemNec 5008172-52.2022.4.03.6110 (Rel. Des. Fed. MONICA NOBRE), vinda da minuta original.",
@@ -450343,7 +450709,9 @@
       "texto": "PEDRO PEREIRA DOS SANTOS"
      }
     ],
-    "atualizado_em": "2026-12-12T03:17:48.632Z"
+    "atualizado_em": "2026-12-12T03:17:48.632Z",
+    "Autos - Inteiro teor": "Completo",
+    "Autos - Peças essenciais sem texto": ""
    },
    "triagem": {
     "ID do Parecer MPF": "310089460",
@@ -450770,7 +451138,9 @@
       "texto": "MARCELO MESQUITA SARAIVA"
      }
     ],
-    "atualizado_em": "2026-12-12T03:17:48.634Z"
+    "atualizado_em": "2026-12-12T03:17:48.634Z",
+    "Autos - Inteiro teor": "Completo",
+    "Autos - Peças essenciais sem texto": ""
    },
    "triagem": {
     "ID do Parecer MPF": "312598555",
@@ -451325,7 +451695,9 @@
       "texto": "MONICA AUTRAN MACHADO NOBRE"
      }
     ],
-    "atualizado_em": "2026-12-12T03:17:48.637Z"
+    "atualizado_em": "2026-12-12T03:17:48.637Z",
+    "Autos - Inteiro teor": "Completo",
+    "Autos - Peças essenciais sem texto": ""
    },
    "triagem": {
     "ID do Parecer MPF": "359322018",
@@ -451835,7 +452207,9 @@
       "texto": "ROBERTA DE SA ALMEIDA"
      }
     ],
-    "atualizado_em": "2026-12-12T03:17:48.646Z"
+    "atualizado_em": "2026-12-12T03:17:48.646Z",
+    "Autos - Inteiro teor": "Completo",
+    "Autos - Peças essenciais sem texto": ""
    },
    "triagem": {
     "ID do Parecer MPF": "382513502",
@@ -452284,7 +452658,9 @@
       "texto": "GABRIELA ELIAS PRADO"
      }
     ],
-    "atualizado_em": "2026-12-12T03:17:48.441Z"
+    "atualizado_em": "2026-12-12T03:17:48.441Z",
+    "Autos - Inteiro teor": "Completo",
+    "Autos - Peças essenciais sem texto": ""
    },
    "triagem": {
     "ID do Parecer MPF": "376847929",
@@ -452810,7 +453186,9 @@
       "texto": "GABRIELA ELIAS PRADO"
      }
     ],
-    "atualizado_em": "2026-12-12T03:17:48.654Z"
+    "atualizado_em": "2026-12-12T03:17:48.654Z",
+    "Autos - Inteiro teor": "Completo",
+    "Autos - Peças essenciais sem texto": ""
    },
    "triagem": {
     "ID do Parecer MPF": "352263667",
@@ -453552,7 +453930,9 @@
       "texto": ""
      }
     ],
-    "atualizado_em": "2026-12-12T03:17:48.657Z"
+    "atualizado_em": "2026-12-12T03:17:48.657Z",
+    "Autos - Inteiro teor": "Completo",
+    "Autos - Peças essenciais sem texto": ""
    },
    "triagem": {
     "ID do Parecer MPF": "334116380",
@@ -454101,7 +454481,9 @@
       "texto": ""
      }
     ],
-    "atualizado_em": "2026-12-12T03:17:48.660Z"
+    "atualizado_em": "2026-12-12T03:17:48.660Z",
+    "Autos - Inteiro teor": "Completo",
+    "Autos - Peças essenciais sem texto": ""
    },
    "triagem": {
     "ID do Parecer MPF": "347479460",
@@ -454471,7 +454853,9 @@
       "texto": "MARCELO MESQUITA SARAIVA"
      }
     ],
-    "atualizado_em": "2026-12-12T03:17:48.663Z"
+    "atualizado_em": "2026-12-12T03:17:48.663Z",
+    "Autos - Inteiro teor": "Completo",
+    "Autos - Peças essenciais sem texto": ""
    },
    "triagem": {
     "ID do Parecer MPF": "327426691",
@@ -456548,7 +456932,9 @@
       "texto": "JANETE LIMA MIGUEL"
      }
     ],
-    "atualizado_em": "2026-12-12T03:17:48.667Z"
+    "atualizado_em": "2026-12-12T03:17:48.667Z",
+    "Autos - Inteiro teor": "Completo",
+    "Autos - Peças essenciais sem texto": ""
    },
    "triagem": {
     "ID do Parecer MPF": "404904595",
@@ -457201,7 +457587,9 @@
       "texto": ""
      }
     ],
-    "atualizado_em": "2026-12-12T03:17:48.670Z"
+    "atualizado_em": "2026-12-12T03:17:48.670Z",
+    "Autos - Inteiro teor": "Completo",
+    "Autos - Peças essenciais sem texto": ""
    },
    "triagem": {
     "ID do Parecer MPF": "350001569",
@@ -457714,7 +458102,9 @@
       "texto": "ANDRE NABARRETE NETO"
      }
     ],
-    "atualizado_em": "2026-12-12T03:17:48.673Z"
+    "atualizado_em": "2026-12-12T03:17:48.673Z",
+    "Autos - Inteiro teor": "Completo",
+    "Autos - Peças essenciais sem texto": ""
    },
    "triagem": {
     "ID do Parecer MPF": "318741820",
@@ -458310,7 +458700,9 @@
       "texto": "MARCELO MESQUITA SARAIVA"
      }
     ],
-    "atualizado_em": "2026-12-12T03:17:48.676Z"
+    "atualizado_em": "2026-12-12T03:17:48.676Z",
+    "Autos - Inteiro teor": "Completo",
+    "Autos - Peças essenciais sem texto": ""
    },
    "triagem": {
     "ID do Parecer MPF": "350947784",
@@ -458787,7 +459179,9 @@
       "texto": "DECIO FREIRE"
      }
     ],
-    "atualizado_em": "2026-12-12T03:17:48.475Z"
+    "atualizado_em": "2026-12-12T03:17:48.475Z",
+    "Autos - Inteiro teor": "Completo",
+    "Autos - Peças essenciais sem texto": ""
    },
    "triagem": {
     "ID do Parecer MPF": "405454036",
@@ -459204,7 +459598,9 @@
       "texto": "RODRIGO FLAVIO BARBOZA DA SILVA"
      }
     ],
-    "atualizado_em": "2026-12-12T03:17:48.478Z"
+    "atualizado_em": "2026-12-12T03:17:48.478Z",
+    "Autos - Inteiro teor": "Completo",
+    "Autos - Peças essenciais sem texto": ""
    },
    "triagem": {
     "ID do Parecer MPF": "405471119",
@@ -459415,7 +459811,9 @@
       "texto": ""
      }
     ],
-    "atualizado_em": "2026-12-12T03:17:48.481Z"
+    "atualizado_em": "2026-12-12T03:17:48.481Z",
+    "Autos - Inteiro teor": "Completo",
+    "Autos - Peças essenciais sem texto": ""
    },
    "triagem": {
     "O que falta sanar": "A sentença, os embargos de declaração, as apelações, as contrarrazões e os documentos do processo administrativo citados no voto estão no ID 94690757 (Volume 01, digitalizado), cuja extração de texto não alcança essas folhas (f. 2/30, 37/42, 52/89, 139/146, 311/369): rastreamento “aguardando retirada”, edital de 30/06/2008, Ofícios 274 e 1308 e citação de 21/01/2011 não foram conferidos.\nO relatório não registra os embargos de declaração do embargante, nem a decisão que os rejeitou, mencionados no voto (V4) e na apelação dele (R3). Indicar folhas e resultado.\nO rodapé da ementa cita os artigos 10 e 99, § 5º, do CPC, que o voto não menciona. O artigo 10 cabe para justificar o julgamento por fundamento não adotado na sentença (o voto já diz que houve contraditório, V6); o artigo 99, § 5º, sugere exame do preparo da apelação do advogado, ausente do voto. Incluir no voto ou retirar do rodapé.\nPrecedentes do TRF-3 não conferidos: ApCiv 0001046-40.2011.4.03.6104 (dada como “DJe 13/11/2026”; o TRF-3 publica no DJEN) e ApCiv 5015441-17.2018.4.03.6100 (só com data de julgamento, “j. em 28/12/2023”). Confirmar veículo e data de publicação.\nPrecedentes do Relator (conforme): ApCiv 5000287-68.2023.4.03.6007 (Turma Regional, DJEN 03/07/2026), nulidade da intimação por edital da decisão administrativa após tentativa postal inválida. Hipótese distinta do Tema 1.329/STJ (edital para alegações finais), aplicado pela Turma em favor do IBAMA (ApCiv 5006491-28.2018.4.03.6000 e ApCiv 0004956-86.2017.4.03.6000). Sugestão: citar o primeiro no voto.",
@@ -459623,7 +460021,9 @@
       "texto": ""
      }
     ],
-    "atualizado_em": "2026-12-12T03:17:48.486Z"
+    "atualizado_em": "2026-12-12T03:17:48.486Z",
+    "Autos - Inteiro teor": "Completo",
+    "Autos - Peças essenciais sem texto": ""
    },
    "triagem": {
     "O que falta sanar": "A agravante não indicou o ID da decisão agravada (a petição traz “ID Xxxxxx”); o relatório segue sem ele. Indicar, se o Relator quiser, o ID da decisão nos autos 0000613-46.2005.4.03.6007.\nIDʼs da origem citados no voto e não extraídos: 170534179 (decisão de 02/12/2021), 19631841 (habilitação do espólio, f. 47/49) e 33123270 (conta da União). O recurso (ID 261265624) e a contraminuta (ID 264327552) foram conferidos.\nComposição do julgamento: o Juiz Federal Convocado NEY DE ANDRADE declarou impedimento (artigo 144, II, do CPC), por ter proferido a decisão agravada (decisão ID 396576229; certidão ID 397859370). O acórdão da v2 o registra como impedido e só traz o Desembargador Federal JEAN MARCOS como votante: indicar quem completa o quórum.\nPrecedentes do Relator (conforme): AI 5019163-50.2023.4.03.0000 (1ª Turma, Intimação via sistema 04/12/2023), multa e honorários do artigo 523, § 1º, do CPC sem pagamento voluntário; e AI 5023990-07.2023.4.03.0000 (1ª Turma, DJEN 18/12/2023), excesso de execução sem demonstrativo.",
@@ -459678,8 +460078,8 @@
   {
    "processo": "0001088-94.2017.4.03.6002",
    "origem": {
-    "Autos - Extraído em": "2026-11-21",
-    "Autos - Total": "32",
+    "Autos - Extraído em": "2026-11-26",
+    "Autos - Total": "46",
     "Autos - Sem texto": "",
     "Autos - Documentos": [
      {
@@ -459907,7 +460307,9 @@
       "formato": "pdf · 144 p."
      }
     ],
-    "atualizado_em": "2026-12-12T03:17:48.494Z"
+    "atualizado_em": "2026-12-12T03:17:48.494Z",
+    "Autos - Inteiro teor": "Completo",
+    "Autos - Peças essenciais sem texto": ""
    },
    "triagem": {
     "Tema": "Multas e demais Sanções"
@@ -460124,7 +460526,9 @@
       "formato": "pdf · 1 p."
      }
     ],
-    "atualizado_em": "2026-12-12T03:17:48.499Z"
+    "atualizado_em": "2026-12-12T03:17:48.499Z",
+    "Autos - Inteiro teor": "Completo",
+    "Autos - Peças essenciais sem texto": ""
    },
    "triagem": {
     "Tema": "Anulação e Correção de Provas / Questões"
@@ -460743,7 +461147,9 @@
       "texto": "RAFAEL FIGUEIREDO BRAZ SPIRLANDELLI"
      }
     ],
-    "atualizado_em": "2026-12-12T03:17:48.502Z"
+    "atualizado_em": "2026-12-12T03:17:48.502Z",
+    "Autos - Inteiro teor": "Completo",
+    "Autos - Peças essenciais sem texto": ""
    },
    "triagem": {
     "O que falta sanar": "ApCiv 5000280-61.2018.4.03.6004 (Rel. Des. Fed. NELTON DOS SANTOS): a minuta traz a data de julgamento (02/06/2020); trocar pela data de publicação, que não consta do banco do gabinete.\nO alerta do Office para este item (“mandado de segurança sem parecer do MPF no 2º grau”) não procede: trata-se de ação declaratória pelo rito comum, sem intervenção obrigatória do Ministério Público Federal. O alerta pode ser baixado.",
@@ -461370,7 +461776,9 @@
       "texto": "VALDECI DOS SANTOS"
      }
     ],
-    "atualizado_em": "2026-12-12T03:17:48.505Z"
+    "atualizado_em": "2026-12-12T03:17:48.505Z",
+    "Autos - Inteiro teor": "Completo",
+    "Autos - Peças essenciais sem texto": ""
    },
    "triagem": {
     "O que falta sanar": "A versão corrigida em 19/11/2026 (v1 no Collectio) difere do texto atual do PJe no relatório (razões dos embargos) e na abertura do voto; esta correção parte do texto do PJe.\nPrecedentes do Relator: a Turma tem rejeitado embargos de declaração em perdimento de veículo (ApCiv 5001504-61.2023.4.03.6003, Intimação via sistema 22/09/2026; ApCiv 5000818-92.2025.4.03.6005, Intimação via sistema 12/08/2026). A minuta acolhe em parte, sem efeitos infringentes, só para corrigir premissa fática; não há divergência.",
@@ -461701,7 +462109,9 @@
       "texto": "JEAN MARCOS FERREIRA"
      }
     ],
-    "atualizado_em": "2026-12-12T03:17:48.681Z"
+    "atualizado_em": "2026-12-12T03:17:48.681Z",
+    "Autos - Inteiro teor": "Completo",
+    "Autos - Peças essenciais sem texto": ""
    },
    "triagem": {
     "O que falta sanar": "Conferir na sentença (ID 107864764, f. 83) a palavra “publicação” no trecho transcrito (“mostra-se possível a publicação do parágrafo único do art. 173”): provável “aplicação” na origem; a digitalização não permitiu confirmar.\nNão há parecer da Procuradoria Regional da República entre os documentos extraídos: conferir no PJe se houve intimação ou manifestação.",
@@ -462384,7 +462794,9 @@
       "texto": "LUIS CARLOS HIROKI MUTA"
      }
     ],
-    "atualizado_em": "2026-12-12T03:17:48.516Z"
+    "atualizado_em": "2026-12-12T03:17:48.516Z",
+    "Autos - Inteiro teor": "Completo",
+    "Autos - Peças essenciais sem texto": ""
    },
    "triagem": {
     "O que falta sanar": "Precedentes do Relator: acórdão embargado na ApCiv 5000919-57.2019.4.03.6000 (Turma Regional, Intimação via sistema 28/09/2026), perdimento mantido. A Turma tem rejeitado embargos de declaração em perdimento (ApCiv 5001504-61.2023.4.03.6003, Intimação via sistema 22/09/2026; ApCiv 5000818-92.2025.4.03.6005, Intimação via sistema 12/08/2026). Minuta ainda não importada para o Collectio.",
@@ -463022,7 +463434,9 @@
       "texto": "LUIS CARLOS HIROKI MUTA"
      }
     ],
-    "atualizado_em": "2026-12-12T03:17:48.519Z"
+    "atualizado_em": "2026-12-12T03:17:48.519Z",
+    "Autos - Inteiro teor": "Completo",
+    "Autos - Peças essenciais sem texto": ""
    },
    "triagem": {
     "O que falta sanar": "Precedentes do Relator: acórdão embargado na ApCiv 5001473-64.2025.4.03.6005 (Turma Regional, DJEN 24/09/2026). Embargos de declaração de locadoras rejeitados em casos iguais: ApCiv 5001515-84.2023.4.03.6005 (DJEN 02/09/2026), ApCiv 5000458-46.2023.4.03.6000 (DJEN 16/10/2026) e ApelRemNec 5000051-64.2019.4.03.6005 (Intimação via sistema 18/09/2026). Minuta ainda não importada para o Collectio.",
@@ -463717,7 +464131,9 @@
       "texto": "LUIS CARLOS HIROKI MUTA"
      }
     ],
-    "atualizado_em": "2026-12-12T03:17:48.522Z"
+    "atualizado_em": "2026-12-12T03:17:48.522Z",
+    "Autos - Inteiro teor": "Completo",
+    "Autos - Peças essenciais sem texto": ""
    },
    "triagem": {
     "O que falta sanar": "Precedentes do Relator: acórdão embargado na ApCiv 5001604-87.2021.4.03.6002 (Turma Regional, Intimação via sistema 21/09/2026); não há embargos de declaração semelhantes no banco. Minuta ainda não importada para o Collectio.",
@@ -464447,7 +464863,9 @@
       "texto": "LUIS CARLOS HIROKI MUTA"
      }
     ],
-    "atualizado_em": "2026-12-12T03:17:48.525Z"
+    "atualizado_em": "2026-12-12T03:17:48.525Z",
+    "Autos - Inteiro teor": "Completo",
+    "Autos - Peças essenciais sem texto": ""
    },
    "triagem": {
     "O que falta sanar": "Precedentes do Relator: acórdão embargado na ApCiv 5001999-40.2025.4.03.6002 (Turma Regional, DJEN 23/09/2026). Embargos de declaração de locadoras rejeitados em casos iguais: ApCiv 5001515-84.2023.4.03.6005 (DJEN 02/09/2026), ApCiv 5000458-46.2023.4.03.6000 (DJEN 16/10/2026) e ApelRemNec 5000051-64.2019.4.03.6005 (Intimação via sistema 18/09/2026). Minuta ainda não importada para o Collectio.",
@@ -465130,7 +465548,9 @@
       "texto": "DEBORAH SANTOS CONGRO BASTOS"
      }
     ],
-    "atualizado_em": "2026-12-12T03:17:48.528Z"
+    "atualizado_em": "2026-12-12T03:17:48.528Z",
+    "Autos - Inteiro teor": "Completo",
+    "Autos - Peças essenciais sem texto": ""
    },
    "triagem": {
     "O que falta sanar": "Precedentes do Relator: acórdão embargado na ApCiv 5002736-93.2018.4.03.6000 (Turma Regional, DJEN 13/08/2026). Embargos de declaração rejeitados em autos de infração do MAPA: ApCiv 5007544-44.2018.4.03.6000 (Intimação via sistema 06/05/2026) e ApCiv 5004624-58.2022.4.03.6000 (Intimação via sistema 05/05/2026). Minuta ainda não importada para o Collectio.",
@@ -466257,7 +466677,9 @@
       "texto": "JAIRO PIRES MAFRA"
      }
     ],
-    "atualizado_em": "2026-12-12T03:17:48.531Z"
+    "atualizado_em": "2026-12-12T03:17:48.531Z",
+    "Autos - Inteiro teor": "Completo",
+    "Autos - Peças essenciais sem texto": ""
    },
    "triagem": {
     "O que falta sanar": "Precedentes do Relator: acórdão embargado na ApCiv 5000467-18.2017.4.03.6000 (Turma Regional, Intimação via sistema 23/08/2026). Nos casos semelhantes do MAPA, os embargos foram rejeitados (ApCiv 5007544-44.2018.4.03.6000, Intimação via sistema 06/05/2026; ApCiv 5004624-58.2022.4.03.6000, Intimação via sistema 05/05/2026); a pauta prevê acolhimento parcial sem efeitos infringentes: conferir o vício apontado. Minuta ainda não importada para o Collectio.",
@@ -466320,7 +466742,11 @@
    "origem": {
     "Sentença - ID": "608451597",
     "Origem - Juízo": "6ª Vara Federal de Campo Grande",
-    "atualizado_em": "2026-12-12T03:17:48.803Z"
+    "atualizado_em": "2026-12-12T03:17:48.803Z",
+    "Autos - Inteiro teor": "Completo",
+    "Autos - Peças essenciais sem texto": "",
+    "Autos - Extraído em": "2026-11-30",
+    "Autos - Total": "7"
    },
    "triagem": {
     "Síntese Fática": "O DNIT executa multa contra Neuza Farias Gambim; a executada opôs exceção de pré-executividade, rejeitada pelo juízo, que deu por suprida a citação.",
@@ -466360,7 +466786,11 @@
   {
    "processo": "0000226-03.2015.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T03:17:48.578Z"
+    "atualizado_em": "2026-12-12T03:17:48.578Z",
+    "Autos - Inteiro teor": "Lacunas em peças secundárias",
+    "Autos - Peças essenciais sem texto": "",
+    "Autos - Extraído em": "2026-11-26",
+    "Autos - Total": "22"
    },
    "triagem": {
     "Tema": "Conselho profissional · execução fiscal · extinção sem providências prévias (Tema 1.184/STF (RE 1.355.208))"
@@ -466384,7 +466814,11 @@
   {
    "processo": "0001375-54.2017.4.03.6003",
    "origem": {
-    "atualizado_em": "2026-12-12T03:17:48.578Z"
+    "atualizado_em": "2026-12-12T03:17:48.578Z",
+    "Autos - Inteiro teor": "Lacunas em peças secundárias",
+    "Autos - Peças essenciais sem texto": "",
+    "Autos - Extraído em": "2026-11-26",
+    "Autos - Total": "35"
    },
    "triagem": {
     "Tema": "Conselho profissional · execução fiscal · extinção sem providências prévias (Tema 1.184/STF (RE 1.355.208))"
@@ -466408,7 +466842,11 @@
   {
    "processo": "0001820-81.2017.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T03:17:48.578Z"
+    "atualizado_em": "2026-12-12T03:17:48.578Z",
+    "Autos - Inteiro teor": "Peça essencial sem texto",
+    "Autos - Peças essenciais sem texto": "403299855 (Procuração/Habilitação)",
+    "Autos - Extraído em": "2026-11-26",
+    "Autos - Total": "51"
    },
    "triagem": {
     "Tema": "Conselho profissional · execução fiscal · extinção sem providências prévias (Tema 1.184/STF (RE 1.355.208))"
@@ -466432,7 +466870,11 @@
   {
    "processo": "0002204-44.2017.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T03:17:48.578Z"
+    "atualizado_em": "2026-12-12T03:17:48.578Z",
+    "Autos - Inteiro teor": "Lacunas em peças secundárias",
+    "Autos - Peças essenciais sem texto": "",
+    "Autos - Extraído em": "2026-11-26",
+    "Autos - Total": "45"
    },
    "triagem": {
     "Tema": "Conselho profissional · execução fiscal · extinção sem providências prévias (Tema 1.184/STF (RE 1.355.208))"
@@ -466456,7 +466898,11 @@
   {
    "processo": "0003819-40.2015.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T03:17:48.578Z"
+    "atualizado_em": "2026-12-12T03:17:48.578Z",
+    "Autos - Inteiro teor": "Peça essencial sem texto",
+    "Autos - Peças essenciais sem texto": "390511145 (Procuração/substabelecimento sem reserva de poderes); 390511136 (Procuração/substabelecimento sem reserva de poderes)",
+    "Autos - Extraído em": "2026-11-26",
+    "Autos - Total": "31"
    },
    "triagem": {
     "Tema": "Conselho profissional · execução fiscal · extinção sem providências prévias (Tema 1.184/STF (RE 1.355.208))"
@@ -466480,7 +466926,11 @@
   {
    "processo": "0003933-08.2017.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T03:17:48.578Z"
+    "atualizado_em": "2026-12-12T03:17:48.578Z",
+    "Autos - Inteiro teor": "Lacunas em peças secundárias",
+    "Autos - Peças essenciais sem texto": "",
+    "Autos - Extraído em": "2026-11-26",
+    "Autos - Total": "21"
    },
    "triagem": {
     "Tema": "Conselho profissional · execução fiscal · extinção por falta de notificação do lançamento"
@@ -466504,7 +466954,11 @@
   {
    "processo": "0005322-77.2007.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T03:17:48.578Z"
+    "atualizado_em": "2026-12-12T03:17:48.578Z",
+    "Autos - Inteiro teor": "Lacunas em peças secundárias",
+    "Autos - Peças essenciais sem texto": "",
+    "Autos - Extraído em": "2026-11-26",
+    "Autos - Total": "36"
    },
    "triagem": {
     "Tema": "Conselho profissional · execução fiscal · extinção sem providências prévias (Tema 1.184/STF (RE 1.355.208))"
@@ -466528,7 +466982,11 @@
   {
    "processo": "0010638-56.2016.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T03:17:48.578Z"
+    "atualizado_em": "2026-12-12T03:17:48.578Z",
+    "Autos - Inteiro teor": "Lacunas em peças secundárias",
+    "Autos - Peças essenciais sem texto": "",
+    "Autos - Extraído em": "2026-11-26",
+    "Autos - Total": "52"
    },
    "triagem": {
     "Tema": "Conselho profissional · execução fiscal · extinção sem providências prévias (Tema 1.184/STF (RE 1.355.208))"
@@ -466552,7 +467010,11 @@
   {
    "processo": "0011464-87.2013.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T03:17:48.578Z"
+    "atualizado_em": "2026-12-12T03:17:48.578Z",
+    "Autos - Inteiro teor": "Completo",
+    "Autos - Peças essenciais sem texto": "",
+    "Autos - Extraído em": "2026-11-26",
+    "Autos - Total": "33"
    },
    "triagem": {
     "Tema": "Conselho profissional · execução fiscal · extinção sem providências prévias (Tema 1.184/STF (RE 1.355.208))"
@@ -466576,7 +467038,11 @@
   {
    "processo": "0015295-75.2015.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T03:17:48.578Z"
+    "atualizado_em": "2026-12-12T03:17:48.578Z",
+    "Autos - Inteiro teor": "Lacunas em peças secundárias",
+    "Autos - Peças essenciais sem texto": "",
+    "Autos - Extraído em": "2026-11-26",
+    "Autos - Total": "43"
    },
    "triagem": {
     "Tema": "Conselho profissional · execução fiscal · extinção sem providências prévias (Tema 1.184/STF (RE 1.355.208))"
@@ -466600,7 +467066,11 @@
   {
    "processo": "5000188-47.2022.4.03.6003",
    "origem": {
-    "atualizado_em": "2026-12-12T03:17:48.583Z"
+    "atualizado_em": "2026-12-12T03:17:48.583Z",
+    "Autos - Inteiro teor": "Peça essencial sem texto",
+    "Autos - Peças essenciais sem texto": "398406394 (Procuração/Habilitação)",
+    "Autos - Extraído em": "2026-11-26",
+    "Autos - Total": "49"
    },
    "triagem": {
     "Tema": "Conselho profissional · execução fiscal abaixo do piso do artigo 8º da Lei 12.514/2011 (Tema 1.193/STJ)"
@@ -466624,7 +467094,11 @@
   {
    "processo": "5000426-36.2026.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T03:17:48.583Z"
+    "atualizado_em": "2026-12-12T03:17:48.583Z",
+    "Autos - Inteiro teor": "Peça essencial sem texto",
+    "Autos - Peças essenciais sem texto": "400505105 (Procuração/substabelecimento com reserva de poderes)",
+    "Autos - Extraído em": "2026-11-26",
+    "Autos - Total": "30"
    },
    "triagem": {
     "Tema": "Mandado de segurança · prazo de 360 dias para decisão administrativa (artigo 24 da Lei 11.457/2007)"
@@ -466648,7 +467122,11 @@
   {
    "processo": "5000461-93.2026.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T03:17:48.583Z"
+    "atualizado_em": "2026-12-12T03:17:48.583Z",
+    "Autos - Inteiro teor": "Peça essencial sem texto",
+    "Autos - Peças essenciais sem texto": "402342012 (Procuração/substabelecimento sem reserva de poderes)",
+    "Autos - Extraído em": "2026-11-26",
+    "Autos - Total": "28"
    },
    "triagem": {
     "Tema": "Conselho profissional · execução fiscal sem tentativa prévia de cobrança (Tema 1.184/STF)"
@@ -466672,7 +467150,11 @@
   {
    "processo": "5000544-06.2026.4.03.6002",
    "origem": {
-    "atualizado_em": "2026-12-12T03:17:48.584Z"
+    "atualizado_em": "2026-12-12T03:17:48.584Z",
+    "Autos - Inteiro teor": "Peça essencial sem texto",
+    "Autos - Peças essenciais sem texto": "399786910 (Procuração/substabelecimento sem reserva de poderes)",
+    "Autos - Extraído em": "2026-11-26",
+    "Autos - Total": "40"
    },
    "triagem": {
     "Tema": "Mandado de segurança · demora na conclusão de processo administrativo do INSS"
@@ -466696,7 +467178,11 @@
   {
    "processo": "5000675-60.2021.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T03:17:48.584Z"
+    "atualizado_em": "2026-12-12T03:17:48.584Z",
+    "Autos - Inteiro teor": "Peça essencial sem texto",
+    "Autos - Peças essenciais sem texto": "392637641 (Procuração/Habilitação)",
+    "Autos - Extraído em": "2026-11-26",
+    "Autos - Total": "55"
    },
    "triagem": {
     "Tema": "Conselho profissional · execução fiscal sem tentativa prévia de cobrança (Tema 1.184/STF)"
@@ -466720,7 +467206,11 @@
   {
    "processo": "5000695-85.2020.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T03:17:48.584Z"
+    "atualizado_em": "2026-12-12T03:17:48.584Z",
+    "Autos - Inteiro teor": "Peça essencial sem texto",
+    "Autos - Peças essenciais sem texto": "402345321 (Procuração); 402345322 (Procuração/Habilitação)",
+    "Autos - Extraído em": "2026-11-26",
+    "Autos - Total": "45"
    },
    "triagem": {
     "Tema": "Conselho profissional · execução fiscal sem tentativa prévia de cobrança (Tema 1.184/STF)"
@@ -466744,7 +467234,11 @@
   {
    "processo": "5000794-97.2026.4.03.0001",
    "origem": {
-    "atualizado_em": "2026-12-12T03:17:48.584Z"
+    "atualizado_em": "2026-12-12T03:17:48.584Z",
+    "Autos - Inteiro teor": "Lacunas em peças secundárias",
+    "Autos - Peças essenciais sem texto": "",
+    "Autos - Extraído em": "2026-11-26",
+    "Autos - Total": "18"
    },
    "triagem": {
     "Tema": "FIES · pedido de efeito suspensivo à apelação"
@@ -466768,7 +467262,11 @@
   {
    "processo": "5000818-28.2026.4.03.0001",
    "origem": {
-    "atualizado_em": "2026-12-12T03:17:48.584Z"
+    "atualizado_em": "2026-12-12T03:17:48.584Z",
+    "Autos - Inteiro teor": "Peça essencial sem texto",
+    "Autos - Peças essenciais sem texto": "410040342 (Outras peças)",
+    "Autos - Extraído em": "2026-11-26",
+    "Autos - Total": "14"
    },
    "triagem": {
     "Tema": "Execução fiscal · suspensão cautelar determinada na origem"
@@ -466792,7 +467290,11 @@
   {
    "processo": "5000830-42.2026.4.03.0001",
    "origem": {
-    "atualizado_em": "2026-12-12T03:17:48.584Z"
+    "atualizado_em": "2026-12-12T03:17:48.584Z",
+    "Autos - Inteiro teor": "Lacunas em peças secundárias",
+    "Autos - Peças essenciais sem texto": "",
+    "Autos - Extraído em": "2026-11-26",
+    "Autos - Total": "16"
    },
    "triagem": {
     "Tema": "Agravo de instrumento · desistência homologada"
@@ -466816,7 +467318,11 @@
   {
    "processo": "5000866-84.2026.4.03.0001",
    "origem": {
-    "atualizado_em": "2026-12-12T03:17:48.585Z"
+    "atualizado_em": "2026-12-12T03:17:48.585Z",
+    "Autos - Inteiro teor": "Completo",
+    "Autos - Peças essenciais sem texto": "",
+    "Autos - Extraído em": "2026-11-26",
+    "Autos - Total": "4"
    },
    "triagem": {
     "Tema": "Agravo de instrumento · tutela de urgência indeferida na origem"
@@ -466840,7 +467346,11 @@
   {
    "processo": "5000895-76.2026.4.03.6002",
    "origem": {
-    "atualizado_em": "2026-12-12T03:17:48.585Z"
+    "atualizado_em": "2026-12-12T03:17:48.585Z",
+    "Autos - Inteiro teor": "Peça essencial sem texto",
+    "Autos - Peças essenciais sem texto": "400033737 (Procuração/substabelecimento sem reserva de poderes)",
+    "Autos - Extraído em": "2026-11-26",
+    "Autos - Total": "34"
    },
    "triagem": {
     "Tema": "Mandado de segurança · demora na análise de requerimento administrativo do INSS · remessa necessária"
@@ -466864,7 +467374,11 @@
   {
    "processo": "5001022-59.2022.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T03:17:48.585Z"
+    "atualizado_em": "2026-12-12T03:17:48.585Z",
+    "Autos - Inteiro teor": "Peça essencial sem texto",
+    "Autos - Peças essenciais sem texto": "376780265 (Outros Documentos); 376780257 (Procuração/Habilitação)",
+    "Autos - Extraído em": "2026-11-26",
+    "Autos - Total": "52"
    },
    "triagem": {
     "Tema": "Conselho profissional · execução fiscal sem providências prévias (Tema 1.184/STF)"
@@ -466888,7 +467402,11 @@
   {
    "processo": "5001086-69.2022.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T03:17:48.585Z"
+    "atualizado_em": "2026-12-12T03:17:48.585Z",
+    "Autos - Inteiro teor": "Peça essencial sem texto",
+    "Autos - Peças essenciais sem texto": "402681952 (Procuração/substabelecimento com reserva de poderes); 402681938 (Procuração/Habilitação)",
+    "Autos - Extraído em": "2026-11-26",
+    "Autos - Total": "68"
    },
    "triagem": {
     "Tema": "Conselho profissional · execução fiscal sem providências prévias (Tema 1.184/STF)"
@@ -466912,7 +467430,11 @@
   {
    "processo": "5001155-09.2019.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T03:17:48.585Z"
+    "atualizado_em": "2026-12-12T03:17:48.585Z",
+    "Autos - Inteiro teor": "Peça essencial sem texto",
+    "Autos - Peças essenciais sem texto": "392636985 (Procuração); 392636986 (Procuração/Habilitação)",
+    "Autos - Extraído em": "2026-11-26",
+    "Autos - Total": "53"
    },
    "triagem": {
     "Tema": "Conselho profissional · execução fiscal sem providências prévias (Tema 1.184/STF)"
@@ -466936,7 +467458,11 @@
   {
    "processo": "5001170-31.2026.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T03:17:48.585Z"
+    "atualizado_em": "2026-12-12T03:17:48.585Z",
+    "Autos - Inteiro teor": "Peça essencial sem texto",
+    "Autos - Peças essenciais sem texto": "398078970 (Procuração/substabelecimento com reserva de poderes)",
+    "Autos - Extraído em": "2026-11-26",
+    "Autos - Total": "40"
    },
    "triagem": {
     "Tema": "Mandado de segurança · demora na análise de requerimento administrativo do INSS · remessa necessária"
@@ -466960,7 +467486,11 @@
   {
    "processo": "5001190-95.2021.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T03:17:48.585Z"
+    "atualizado_em": "2026-12-12T03:17:48.585Z",
+    "Autos - Inteiro teor": "Peça essencial sem texto",
+    "Autos - Peças essenciais sem texto": "403305195 (Procuração/Habilitação)",
+    "Autos - Extraído em": "2026-11-26",
+    "Autos - Total": "41"
    },
    "triagem": {
     "Tema": "Conselho profissional · execução fiscal sem providências prévias (Tema 1.184/STF)"
@@ -466984,7 +467514,11 @@
   {
    "processo": "5001198-37.2019.4.03.6002",
    "origem": {
-    "atualizado_em": "2026-12-12T03:17:48.585Z"
+    "atualizado_em": "2026-12-12T03:17:48.585Z",
+    "Autos - Inteiro teor": "Peça essencial sem texto",
+    "Autos - Peças essenciais sem texto": "316441549 (Procuração/substabelecimento sem reserva de poderes); 316441469 (Procuração)",
+    "Autos - Extraído em": "2026-11-26",
+    "Autos - Total": "53"
    },
    "triagem": {
     "Tema": "Conselho profissional · CRF · multa fixada em salários mínimos (Lei 5.724/1971)"
@@ -467008,7 +467542,11 @@
   {
    "processo": "5001270-30.2019.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T03:17:48.585Z"
+    "atualizado_em": "2026-12-12T03:17:48.585Z",
+    "Autos - Inteiro teor": "Peça essencial sem texto",
+    "Autos - Peças essenciais sem texto": "402341776 (Procuração); 402341777 (Procuração/Habilitação)",
+    "Autos - Extraído em": "2026-11-26",
+    "Autos - Total": "57"
    },
    "triagem": {
     "Tema": "Conselho profissional · execução fiscal sem providências prévias (Tema 1.184/STF)"
@@ -467032,7 +467570,11 @@
   {
    "processo": "5001373-84.2026.4.03.6002",
    "origem": {
-    "atualizado_em": "2026-12-12T03:17:48.585Z"
+    "atualizado_em": "2026-12-12T03:17:48.585Z",
+    "Autos - Inteiro teor": "Peça essencial sem texto",
+    "Autos - Peças essenciais sem texto": "399789107 (Procuração/substabelecimento com reserva de poderes)",
+    "Autos - Extraído em": "2026-11-26",
+    "Autos - Total": "36"
    },
    "triagem": {
     "Tema": "Mandado de segurança · demora na análise de requerimento administrativo do INSS · remessa necessária"
@@ -467056,7 +467598,11 @@
   {
    "processo": "5001426-52.2018.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T03:17:48.585Z"
+    "atualizado_em": "2026-12-12T03:17:48.585Z",
+    "Autos - Inteiro teor": "Peça essencial sem texto",
+    "Autos - Peças essenciais sem texto": "389904636 (Procuração); 389904639 (Procuração/Habilitação)",
+    "Autos - Extraído em": "2026-11-26",
+    "Autos - Total": "48"
    },
    "triagem": {
     "Tema": "Conselho profissional · execução fiscal sem providências prévias"
@@ -467080,7 +467626,11 @@
   {
    "processo": "5001442-19.2026.4.03.6002",
    "origem": {
-    "atualizado_em": "2026-12-12T03:17:48.585Z"
+    "atualizado_em": "2026-12-12T03:17:48.585Z",
+    "Autos - Inteiro teor": "Peça essencial sem texto",
+    "Autos - Peças essenciais sem texto": "399787251 (Procuração/substabelecimento sem reserva de poderes); 399787259 (Documento Comprobatório); 399787260 (Documento Comprobatório); 399787261 (Documento Comprobatório)",
+    "Autos - Extraído em": "2026-11-26",
+    "Autos - Total": "41"
    },
    "triagem": {
     "Tema": "Mandado de segurança · demora na análise de requerimento administrativo do INSS · remessa necessária"
@@ -467104,7 +467654,11 @@
   {
    "processo": "5001542-10.2022.4.03.6003",
    "origem": {
-    "atualizado_em": "2026-12-12T03:17:48.585Z"
+    "atualizado_em": "2026-12-12T03:17:48.585Z",
+    "Autos - Inteiro teor": "Peça essencial sem texto",
+    "Autos - Peças essenciais sem texto": "366434713 (Procuração/substabelecimento sem reserva de poderes)",
+    "Autos - Extraído em": "2026-11-26",
+    "Autos - Total": "30"
    },
    "triagem": {
     "Tema": "Conselho profissional · CREA · execução fiscal extinta · honorários afastados"
@@ -467128,7 +467682,11 @@
   {
    "processo": "5002033-31.2019.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T03:17:48.586Z"
+    "atualizado_em": "2026-12-12T03:17:48.586Z",
+    "Autos - Inteiro teor": "Peça essencial sem texto",
+    "Autos - Peças essenciais sem texto": "375447160 (Procuração)",
+    "Autos - Extraído em": "2026-11-26",
+    "Autos - Total": "42"
    },
    "triagem": {
     "Tema": "Conselho profissional · execução fiscal sem providências prévias (Tema 1.184/STF)"
@@ -467152,7 +467710,11 @@
   {
    "processo": "5002043-07.2021.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T03:17:48.586Z"
+    "atualizado_em": "2026-12-12T03:17:48.586Z",
+    "Autos - Inteiro teor": "Peça essencial sem texto",
+    "Autos - Peças essenciais sem texto": "402344347 (Procuração/Habilitação)",
+    "Autos - Extraído em": "2026-11-26",
+    "Autos - Total": "30"
    },
    "triagem": {
     "Tema": "Conselho profissional · execução fiscal sem providências prévias (Tema 1.184/STF)"
@@ -467176,7 +467738,11 @@
   {
    "processo": "5002059-63.2018.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T03:17:48.586Z"
+    "atualizado_em": "2026-12-12T03:17:48.586Z",
+    "Autos - Inteiro teor": "Peça essencial sem texto",
+    "Autos - Peças essenciais sem texto": "380700775 (Procuração/substabelecimento sem reserva de poderes); 380700661 (Procuração); 380700663 (Procuração/Habilitação)",
+    "Autos - Extraído em": "2026-11-26",
+    "Autos - Total": "93"
    },
    "triagem": {
     "Tema": "Conselho profissional · execução fiscal · ausência de notificação do lançamento"
@@ -467200,7 +467766,11 @@
   {
    "processo": "5002131-11.2022.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T03:17:48.587Z"
+    "atualizado_em": "2026-12-12T03:17:48.587Z",
+    "Autos - Inteiro teor": "Peça essencial sem texto",
+    "Autos - Peças essenciais sem texto": "402341529 (Petição inicial - PDF); 402341634 (Procuração/Habilitação)",
+    "Autos - Extraído em": "2026-11-26",
+    "Autos - Total": "46"
    },
    "triagem": {
     "Tema": "Conselho profissional · execução abaixo do limite do artigo 8º da Lei 12.514/2011 (Tema 1.193/STJ)"
@@ -467224,7 +467794,11 @@
   {
    "processo": "5002238-55.2022.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T03:17:48.587Z"
+    "atualizado_em": "2026-12-12T03:17:48.587Z",
+    "Autos - Inteiro teor": "Peça essencial sem texto",
+    "Autos - Peças essenciais sem texto": "390956338 (Petição inicial - PDF); 390956343 (Procuração/Habilitação)",
+    "Autos - Extraído em": "2026-11-26",
+    "Autos - Total": "43"
    },
    "triagem": {
     "Tema": "Conselho profissional · execução abaixo do limite do artigo 8º da Lei 12.514/2011 (Tema 1.193/STJ)"
@@ -467248,7 +467822,11 @@
   {
    "processo": "5002296-97.2018.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T03:17:48.587Z"
+    "atualizado_em": "2026-12-12T03:17:48.587Z",
+    "Autos - Inteiro teor": "Peça essencial sem texto",
+    "Autos - Peças essenciais sem texto": "390968296 (Procuração); 390968298 (Procuração/Habilitação)",
+    "Autos - Extraído em": "2026-11-26",
+    "Autos - Total": "60"
    },
    "triagem": {
     "Tema": "Conselho profissional · execução fiscal sem providências prévias (Tema 1.184/STF)"
@@ -467272,7 +467850,11 @@
   {
    "processo": "5002330-72.2018.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T03:17:48.587Z"
+    "atualizado_em": "2026-12-12T03:17:48.587Z",
+    "Autos - Inteiro teor": "Peça essencial sem texto",
+    "Autos - Peças essenciais sem texto": "374787991 (Procuração); 374787994 (Procuração/Habilitação)",
+    "Autos - Extraído em": "2026-11-26",
+    "Autos - Total": "57"
    },
    "triagem": {
     "O que falta sanar": "Conferir o movimento de trânsito em julgado de 16/11/2026, anterior à decisão",
@@ -467297,7 +467879,11 @@
   {
    "processo": "5002381-92.2023.4.03.6005",
    "origem": {
-    "atualizado_em": "2026-12-12T03:17:48.587Z"
+    "atualizado_em": "2026-12-12T03:17:48.587Z",
+    "Autos - Inteiro teor": "Lacunas em peças secundárias",
+    "Autos - Peças essenciais sem texto": "",
+    "Autos - Extraído em": "2026-11-27",
+    "Autos - Total": "30"
    },
    "triagem": {
     "Tema": "Conselho profissional · multa · execução acima do baixo valor (Tema 1.184/STF inaplicável)"
@@ -467321,7 +467907,11 @@
   {
    "processo": "5002472-42.2019.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T03:17:48.587Z"
+    "atualizado_em": "2026-12-12T03:17:48.587Z",
+    "Autos - Inteiro teor": "Peça essencial sem texto",
+    "Autos - Peças essenciais sem texto": "390953350 (Procuração)",
+    "Autos - Extraído em": "2026-11-27",
+    "Autos - Total": "31"
    },
    "triagem": {
     "Tema": "Conselho profissional · execução fiscal sem providências prévias (Tema 1.184/STF)"
@@ -467345,7 +467935,11 @@
   {
    "processo": "5002584-40.2021.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T03:17:48.587Z"
+    "atualizado_em": "2026-12-12T03:17:48.587Z",
+    "Autos - Inteiro teor": "Peça essencial sem texto",
+    "Autos - Peças essenciais sem texto": "382308649 (Petição inicial - PDF); 382308654 (Procuração/Habilitação)",
+    "Autos - Extraído em": "2026-11-27",
+    "Autos - Total": "47"
    },
    "triagem": {
     "Tema": "Conselho profissional · execução fiscal · ausência de notificação do lançamento"
@@ -467369,7 +467963,11 @@
   {
    "processo": "5002645-61.2022.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T03:17:48.587Z"
+    "atualizado_em": "2026-12-12T03:17:48.587Z",
+    "Autos - Inteiro teor": "Peça essencial sem texto",
+    "Autos - Peças essenciais sem texto": "402345375 (Outros Documentos); 402345363 (Petição inicial - PDF); 402345368 (Procuração/Habilitação)",
+    "Autos - Extraído em": "2026-11-27",
+    "Autos - Total": "43"
    },
    "triagem": {
     "Tema": "Conselho profissional · execução fiscal sem providências prévias (Tema 1.184/STF)"
@@ -467393,7 +467991,11 @@
   {
    "processo": "5002768-93.2021.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T03:17:48.587Z"
+    "atualizado_em": "2026-12-12T03:17:48.587Z",
+    "Autos - Inteiro teor": "Peça essencial sem texto",
+    "Autos - Peças essenciais sem texto": "393173474 (Procuração/substabelecimento sem reserva de poderes); 393173450 (Petição inicial - PDF); 393173455 (Procuração/Habilitação)",
+    "Autos - Extraído em": "2026-11-27",
+    "Autos - Total": "46"
    },
    "triagem": {
     "O que falta sanar": "Conferir o movimento lançado (desprovimento) × dispositivo (não conhecimento)",
@@ -467418,7 +468020,11 @@
   {
    "processo": "5002865-35.2017.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T03:17:48.587Z"
+    "atualizado_em": "2026-12-12T03:17:48.587Z",
+    "Autos - Inteiro teor": "Peça essencial sem texto",
+    "Autos - Peças essenciais sem texto": "392478033 (Procuração); 392478030 (Procuração)",
+    "Autos - Extraído em": "2026-11-27",
+    "Autos - Total": "54"
    },
    "triagem": {
     "Tema": "Conselho profissional · execução fiscal · ausência de notificação do lançamento"
@@ -467442,7 +468048,11 @@
   {
    "processo": "5003018-29.2021.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T03:17:48.587Z"
+    "atualizado_em": "2026-12-12T03:17:48.587Z",
+    "Autos - Inteiro teor": "Peça essencial sem texto",
+    "Autos - Peças essenciais sem texto": "390506401 (Petição inicial - PDF); 390506407 (Procuração/Habilitação)",
+    "Autos - Extraído em": "2026-11-27",
+    "Autos - Total": "50"
    },
    "triagem": {
     "Tema": "Conselho profissional · execução fiscal sem providências prévias (Tema 1.184/STF)"
@@ -467466,7 +468076,11 @@
   {
    "processo": "5003128-52.2026.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T03:17:48.588Z"
+    "atualizado_em": "2026-12-12T03:17:48.588Z",
+    "Autos - Inteiro teor": "Peça essencial sem texto",
+    "Autos - Peças essenciais sem texto": "401829126 (Procuração/substabelecimento com reserva de poderes)",
+    "Autos - Extraído em": "2026-11-27",
+    "Autos - Total": "40"
    },
    "triagem": {
     "Tema": "Mandado de segurança · demora na análise administrativa do INSS"
@@ -467490,7 +468104,11 @@
   {
    "processo": "5003528-03.2025.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T03:17:48.588Z"
+    "atualizado_em": "2026-12-12T03:17:48.588Z",
+    "Autos - Inteiro teor": "Peça essencial sem texto",
+    "Autos - Peças essenciais sem texto": "390852653 (Procuração/substabelecimento sem reserva de poderes)",
+    "Autos - Extraído em": "2026-11-27",
+    "Autos - Total": "35"
    },
    "triagem": {
     "Tema": "Conselho profissional · execução fiscal sem providências prévias · apelação não conhecida"
@@ -467514,7 +468132,11 @@
   {
    "processo": "5003898-16.2024.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T03:17:48.588Z"
+    "atualizado_em": "2026-12-12T03:17:48.588Z",
+    "Autos - Inteiro teor": "Lacunas em peças secundárias",
+    "Autos - Peças essenciais sem texto": "",
+    "Autos - Extraído em": "2026-11-27",
+    "Autos - Total": "45"
    },
    "triagem": {
     "Tema": "CRF · execução fiscal contra executado falecido antes do ajuizamento (Súmula 392/STJ)"
@@ -467538,7 +468160,11 @@
   {
    "processo": "5004498-71.2023.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T03:17:48.589Z"
+    "atualizado_em": "2026-12-12T03:17:48.589Z",
+    "Autos - Inteiro teor": "Peça essencial sem texto",
+    "Autos - Peças essenciais sem texto": "402337472 (Procuração/substabelecimento sem reserva de poderes)",
+    "Autos - Extraído em": "2026-11-27",
+    "Autos - Total": "35"
    },
    "triagem": {
     "Tema": "CREA · execução abaixo do piso do artigo 8º da Lei 12.514/2011 (Tema 1.193/STJ)"
@@ -467562,7 +468188,11 @@
   {
    "processo": "5005203-98.2025.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T03:17:48.589Z"
+    "atualizado_em": "2026-12-12T03:17:48.589Z",
+    "Autos - Inteiro teor": "Peça essencial sem texto",
+    "Autos - Peças essenciais sem texto": "402344082 (Procuração/substabelecimento sem reserva de poderes)",
+    "Autos - Extraído em": "2026-11-27",
+    "Autos - Total": "24"
    },
    "triagem": {
     "Tema": "Conselho profissional · execução fiscal · falta de notificação do lançamento"
@@ -467586,7 +468216,11 @@
   {
    "processo": "5005575-57.2019.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T03:17:48.589Z"
+    "atualizado_em": "2026-12-12T03:17:48.589Z",
+    "Autos - Inteiro teor": "Lacunas em peças secundárias",
+    "Autos - Peças essenciais sem texto": "",
+    "Autos - Extraído em": "2026-11-27",
+    "Autos - Total": "40"
    },
    "triagem": {
     "Tema": "Conselho profissional · execução fiscal sem providências prévias (Tema 1.184/STF)"
@@ -467610,7 +468244,11 @@
   {
    "processo": "5005674-27.2019.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T03:17:48.589Z"
+    "atualizado_em": "2026-12-12T03:17:48.589Z",
+    "Autos - Inteiro teor": "Lacunas em peças secundárias",
+    "Autos - Peças essenciais sem texto": "",
+    "Autos - Extraído em": "2026-11-27",
+    "Autos - Total": "42"
    },
    "triagem": {
     "Tema": "Conselho profissional · execução fiscal sem providências prévias (Tema 1.184/STF)"
@@ -467634,7 +468272,11 @@
   {
    "processo": "5006284-92.2019.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T03:17:48.589Z"
+    "atualizado_em": "2026-12-12T03:17:48.589Z",
+    "Autos - Inteiro teor": "Peça essencial sem texto",
+    "Autos - Peças essenciais sem texto": "402346333 (Procuração)",
+    "Autos - Extraído em": "2026-11-27",
+    "Autos - Total": "47"
    },
    "triagem": {
     "Tema": "Conselho profissional · execução fiscal sem providências prévias (Tema 1.184/STF)"
@@ -467658,7 +468300,11 @@
   {
    "processo": "5006878-38.2021.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T03:17:48.589Z"
+    "atualizado_em": "2026-12-12T03:17:48.589Z",
+    "Autos - Inteiro teor": "Peça essencial sem texto",
+    "Autos - Peças essenciais sem texto": "390970983 (Outras peças); 390970896 (Procuração/Habilitação)",
+    "Autos - Extraído em": "2026-11-27",
+    "Autos - Total": "57"
    },
    "triagem": {
     "Tema": "Conselho profissional · execução fiscal sem providências prévias (Tema 1.184/STF)"
@@ -467682,7 +468328,11 @@
   {
    "processo": "5007572-12.2018.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T03:17:48.589Z"
+    "atualizado_em": "2026-12-12T03:17:48.589Z",
+    "Autos - Inteiro teor": "Peça essencial sem texto",
+    "Autos - Peças essenciais sem texto": "402340910 (Procuração)",
+    "Autos - Extraído em": "2026-11-27",
+    "Autos - Total": "25"
    },
    "triagem": {
     "Tema": "Conselho profissional · execução fiscal sem providências prévias (Tema 1.184/STF)"
@@ -467706,7 +468356,11 @@
   {
    "processo": "5007893-13.2019.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T03:17:48.590Z"
+    "atualizado_em": "2026-12-12T03:17:48.590Z",
+    "Autos - Inteiro teor": "Peça essencial sem texto",
+    "Autos - Peças essenciais sem texto": "402344525 (Procuração); 402344526 (Procuração/Habilitação)",
+    "Autos - Extraído em": "2026-11-27",
+    "Autos - Total": "47"
    },
    "triagem": {
     "Tema": "Conselho profissional · execução fiscal · extinção sem providências prévias (Tema 1.184/STF (RE 1.355.208))"
@@ -467730,7 +468384,11 @@
   {
    "processo": "5008054-23.2019.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T03:17:48.590Z"
+    "atualizado_em": "2026-12-12T03:17:48.590Z",
+    "Autos - Inteiro teor": "Lacunas em peças secundárias",
+    "Autos - Peças essenciais sem texto": "",
+    "Autos - Extraído em": "2026-11-27",
+    "Autos - Total": "41"
    },
    "triagem": {
     "Tema": "Conselho profissional · execução fiscal · extinção sem providências prévias (Tema 1.184/STF (RE 1.355.208))"
@@ -467754,7 +468412,11 @@
   {
    "processo": "5008308-93.2019.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T03:17:48.590Z"
+    "atualizado_em": "2026-12-12T03:17:48.590Z",
+    "Autos - Inteiro teor": "Lacunas em peças secundárias",
+    "Autos - Peças essenciais sem texto": "",
+    "Autos - Extraído em": "2026-11-27",
+    "Autos - Total": "49"
    },
    "triagem": {
     "Tema": "Conselho profissional · execução fiscal · extinção sem providências prévias (Tema 1.184/STF (RE 1.355.208))"
@@ -467778,7 +468440,11 @@
   {
    "processo": "5008424-89.2025.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T03:17:48.590Z"
+    "atualizado_em": "2026-12-12T03:17:48.590Z",
+    "Autos - Inteiro teor": "Peça essencial sem texto",
+    "Autos - Peças essenciais sem texto": "402346858 (Procuração/substabelecimento sem reserva de poderes)",
+    "Autos - Extraído em": "2026-11-27",
+    "Autos - Total": "31"
    },
    "triagem": {
     "Tema": "Conselho profissional · execução fiscal · extinção sem providências prévias (Tema 1.184/STF (RE 1.355.208))"
@@ -467802,7 +468468,11 @@
   {
    "processo": "5008671-17.2018.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T03:17:48.590Z"
+    "atualizado_em": "2026-12-12T03:17:48.590Z",
+    "Autos - Inteiro teor": "Peça essencial sem texto",
+    "Autos - Peças essenciais sem texto": "403300392 (Procuração); 403300394 (Procuração/Habilitação)",
+    "Autos - Extraído em": "2026-11-27",
+    "Autos - Total": "60"
    },
    "triagem": {
     "Tema": "Conselho profissional · execução fiscal · extinção sem providências prévias (Tema 1.184/STF (RE 1.355.208))"
@@ -467826,7 +468496,11 @@
   {
    "processo": "5009778-52.2025.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T03:17:48.590Z"
+    "atualizado_em": "2026-12-12T03:17:48.590Z",
+    "Autos - Inteiro teor": "Peça essencial sem texto",
+    "Autos - Peças essenciais sem texto": "400503864 (Procuração/substabelecimento sem reserva de poderes); 400503870 (Procuração/substabelecimento sem reserva de poderes)",
+    "Autos - Extraído em": "2026-11-27",
+    "Autos - Total": "44"
    },
    "triagem": {
     "Tema": "Mandado de segurança · encaminhamento de débitos à PGFN para transação tributária · remessa necessária"
@@ -467850,7 +468524,11 @@
   {
    "processo": "5010378-20.2018.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T03:17:48.590Z"
+    "atualizado_em": "2026-12-12T03:17:48.590Z",
+    "Autos - Inteiro teor": "Lacunas em peças secundárias",
+    "Autos - Peças essenciais sem texto": "",
+    "Autos - Extraído em": "2026-11-27",
+    "Autos - Total": "35"
    },
    "triagem": {
     "Tema": "Conselho profissional · execução fiscal · extinção por falta de notificação do lançamento"
@@ -467874,7 +468552,11 @@
   {
    "processo": "5010443-78.2019.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T03:17:48.590Z"
+    "atualizado_em": "2026-12-12T03:17:48.590Z",
+    "Autos - Inteiro teor": "Lacunas em peças secundárias",
+    "Autos - Peças essenciais sem texto": "",
+    "Autos - Extraído em": "2026-11-27",
+    "Autos - Total": "73"
    },
    "triagem": {
     "Tema": "Conselho profissional · execução fiscal · extinção sem providências prévias (Tema 1.184/STF (RE 1.355.208))"
@@ -467898,7 +468580,11 @@
   {
    "processo": "5010609-42.2021.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T03:17:48.591Z"
+    "atualizado_em": "2026-12-12T03:17:48.591Z",
+    "Autos - Inteiro teor": "Peça essencial sem texto",
+    "Autos - Peças essenciais sem texto": "383968821 (Procuração/Habilitação)",
+    "Autos - Extraído em": "2026-11-27",
+    "Autos - Total": "48"
    },
    "triagem": {
     "Tema": "Conselho profissional · execução fiscal · extinção sem providências prévias (Tema 1.184/STF (RE 1.355.208))"
@@ -467922,7 +468608,11 @@
   {
    "processo": "5011094-03.2025.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T03:17:48.591Z"
+    "atualizado_em": "2026-12-12T03:17:48.591Z",
+    "Autos - Inteiro teor": "Peça essencial sem texto",
+    "Autos - Peças essenciais sem texto": "401592731 (Procuração/substabelecimento com reserva de poderes)",
+    "Autos - Extraído em": "2026-11-27",
+    "Autos - Total": "34"
    },
    "triagem": {
     "Tema": "Mandado de segurança · demora na análise de processo administrativo do INSS · remessa necessária"
@@ -467946,7 +468636,11 @@
   {
    "processo": "5011771-33.2025.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T03:17:48.591Z"
+    "atualizado_em": "2026-12-12T03:17:48.591Z",
+    "Autos - Inteiro teor": "Completo",
+    "Autos - Peças essenciais sem texto": "",
+    "Autos - Extraído em": "2026-11-27",
+    "Autos - Total": "38"
    },
    "triagem": {
     "Tema": "Mandado de segurança · demora na análise de processo administrativo do INSS · remessa necessária"
@@ -467970,7 +468664,11 @@
   {
    "processo": "5013787-57.2025.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-12-12T03:17:48.591Z"
+    "atualizado_em": "2026-12-12T03:17:48.591Z",
+    "Autos - Inteiro teor": "Peça essencial sem texto",
+    "Autos - Peças essenciais sem texto": "400499152 (Procuração/substabelecimento com reserva de poderes)",
+    "Autos - Extraído em": "2026-11-27",
+    "Autos - Total": "34"
    },
    "triagem": {
     "Tema": "Mandado de segurança · demora na análise de processo administrativo do INSS · remessa necessária"
@@ -467994,7 +468692,11 @@
   {
    "processo": "5035507-04.2026.4.03.0000",
    "origem": {
-    "atualizado_em": "2026-12-12T03:17:48.592Z"
+    "atualizado_em": "2026-12-12T03:17:48.592Z",
+    "Autos - Inteiro teor": "Peça essencial sem texto",
+    "Autos - Peças essenciais sem texto": "409669454 (Documentos Diversos)",
+    "Autos - Extraído em": "2026-11-27",
+    "Autos - Total": "24"
    },
    "triagem": {
     "Tema": "Ensino superior · FIES · tutela que restabeleceu matrícula em Medicina e vedou cobrança direta (autos 5008967-58.2026.4.03.6000)"
@@ -468018,7 +468720,11 @@
   {
    "processo": "5035655-15.2026.4.03.0000",
    "origem": {
-    "atualizado_em": "2026-12-12T03:17:48.592Z"
+    "atualizado_em": "2026-12-12T03:17:48.592Z",
+    "Autos - Inteiro teor": "Lacunas em peças secundárias",
+    "Autos - Peças essenciais sem texto": "",
+    "Autos - Extraído em": "2026-11-27",
+    "Autos - Total": "23"
    },
    "triagem": {
     "Tema": "Exame de Ordem · revisão da correção da prova prático-profissional (45º Exame) · liminar indeferida"
@@ -468042,7 +468748,11 @@
   {
    "processo": "5035827-54.2026.4.03.0000",
    "origem": {
-    "atualizado_em": "2026-12-12T03:17:48.592Z"
+    "atualizado_em": "2026-12-12T03:17:48.592Z",
+    "Autos - Inteiro teor": "Peça essencial sem texto",
+    "Autos - Peças essenciais sem texto": "410029803 (Procuração/substabelecimento com reserva de poderes)",
+    "Autos - Extraído em": "2026-11-27",
+    "Autos - Total": "15"
    },
    "triagem": {
     "Tema": "Embargos à execução fiscal (5009987-84.2026.4.03.6000) · desbloqueio de valores via SisbaJud · impenhorabilidade de indenização de seguro de vida · preclusão"
@@ -468066,7 +468776,11 @@
   {
    "processo": "5035884-72.2026.4.03.0000",
    "origem": {
-    "atualizado_em": "2026-12-12T03:17:48.592Z"
+    "atualizado_em": "2026-12-12T03:17:48.592Z",
+    "Autos - Inteiro teor": "Completo",
+    "Autos - Peças essenciais sem texto": "",
+    "Autos - Extraído em": "2026-11-27",
+    "Autos - Total": "9"
    },
    "triagem": {
     "Tema": "Mandado de segurança (5009611-98.2026.4.03.6000) · restituição de veículo retido pela PRF · alterações autorizadas pelo DETRAN/MS · liminar indeferida"
@@ -468090,7 +468804,11 @@
   {
    "processo": "5036367-05.2026.4.03.0000",
    "origem": {
-    "atualizado_em": "2026-12-12T03:17:48.592Z"
+    "atualizado_em": "2026-12-12T03:17:48.592Z",
+    "Autos - Inteiro teor": "Lacunas em peças secundárias",
+    "Autos - Peças essenciais sem texto": "",
+    "Autos - Extraído em": "2026-11-27",
+    "Autos - Total": "7"
    },
    "triagem": {
     "Tema": "Mandado de segurança (5001090-49.2026.4.03.6006) · bonificação de 10% em seleção de residência médica (artigo 22, § 2º, da Lei 12.871/2013) · Tema 485/STF"
@@ -468114,7 +468832,11 @@
   {
    "processo": "5036691-92.2026.4.03.0000",
    "origem": {
-    "atualizado_em": "2026-12-12T03:17:48.592Z"
+    "atualizado_em": "2026-12-12T03:17:48.592Z",
+    "Autos - Inteiro teor": "Completo",
+    "Autos - Peças essenciais sem texto": "",
+    "Autos - Extraído em": "2026-11-27",
+    "Autos - Total": "8"
    },
    "triagem": {
     "Tema": "Mandado de segurança (5002268-36.2026.4.03.6005) · convocação para o MAAv do 45º Ciclo do Projeto Mais Médicos · alteração de regras do edital · liminar indeferida"
@@ -468138,7 +468860,11 @@
   {
    "processo": "5125314-11.2026.4.03.9999",
    "origem": {
-    "atualizado_em": "2026-12-12T03:17:48.592Z"
+    "atualizado_em": "2026-12-12T03:17:48.592Z",
+    "Autos - Inteiro teor": "Lacunas em peças secundárias",
+    "Autos - Peças essenciais sem texto": "",
+    "Autos - Extraído em": "2026-11-27",
+    "Autos - Total": "238"
    },
    "triagem": {
     "Tema": "Benefício por incapacidade · acordo do INSS nos embargos de declaração sobre correção monetária · homologação"
@@ -468757,7 +469483,9 @@
       "texto": "DEBORAH SANTOS CONGRO BASTOS"
      }
     ],
-    "atualizado_em": "2026-12-12T03:17:48.684Z"
+    "atualizado_em": "2026-12-12T03:17:48.684Z",
+    "Autos - Inteiro teor": "Completo",
+    "Autos - Peças essenciais sem texto": ""
    },
    "triagem": {
     "ID do Parecer MPF": "394093893",
@@ -468784,7 +469512,11 @@
    "origem": {
     "Sentença - ID": "602348640",
     "Origem - Juízo": "2ª Vara Federal de Dourados",
-    "atualizado_em": "2026-12-12T03:17:49.438Z"
+    "atualizado_em": "2026-12-12T03:17:49.438Z",
+    "Autos - Inteiro teor": "Completo",
+    "Autos - Peças essenciais sem texto": "",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "8"
    },
    "triagem": {
     "Síntese Fática": "A Receita Federal apreendeu para perdimento caminhão e semirreboque de Paulo Sergio Paulino; o juízo determinou a restituição dos veículos em 15 dias.",
@@ -468826,7 +469558,11 @@
    "processo": "5028285-82.2026.4.03.0000",
    "origem": {
     "Origem - Juízo": "1ª Vara Federal de Três Lagoas",
-    "atualizado_em": "2026-12-12T03:17:48.834Z"
+    "atualizado_em": "2026-12-12T03:17:48.834Z",
+    "Autos - Inteiro teor": "Lacunas em peças secundárias",
+    "Autos - Peças essenciais sem texto": "",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "11"
    },
    "triagem": {
     "Síntese Fática": "Elaine Mara Garcia move ação por vícios construtivos em imóvel do Programa Minha Casa Minha Vida contra a ERBE Incorporadora 037 S.A. e a CEF; o juízo da 1ª Vara Federal de Três Lagoas deferiu a perícia e rejeitou as questões da construtora [VALIDAR teor da decisão agravada].",
@@ -468867,7 +469603,11 @@
    "processo": "5028265-91.2026.4.03.0000",
    "origem": {
     "Origem - Juízo": "1ª Vara Federal de Três Lagoas",
-    "atualizado_em": "2026-12-12T03:17:48.835Z"
+    "atualizado_em": "2026-12-12T03:17:48.835Z",
+    "Autos - Inteiro teor": "Lacunas em peças secundárias",
+    "Autos - Peças essenciais sem texto": "",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "11"
    },
    "triagem": {
     "Síntese Fática": "Celia Cristina Bernardes Garcia move ação por vícios construtivos em imóvel do Programa Minha Casa Minha Vida contra a ERBE Incorporadora 037 S.A. e a CEF; o juízo da 1ª Vara Federal de Três Lagoas deferiu a perícia e rejeitou as questões da construtora [VALIDAR teor da decisão agravada].",
@@ -468908,7 +469648,11 @@
    "processo": "5028150-70.2026.4.03.0000",
    "origem": {
     "Origem - Juízo": "1ª Vara Federal de Três Lagoas",
-    "atualizado_em": "2026-12-12T03:17:48.835Z"
+    "atualizado_em": "2026-12-12T03:17:48.835Z",
+    "Autos - Inteiro teor": "Lacunas em peças secundárias",
+    "Autos - Peças essenciais sem texto": "",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "11"
    },
    "triagem": {
     "Síntese Fática": "Claudiana Marques Moreira move ação por vícios construtivos em imóvel do Programa Minha Casa Minha Vida contra a ERBE Incorporadora 037 S.A. e a CEF; o juízo da 1ª Vara Federal de Três Lagoas deferiu a perícia e rejeitou as questões da construtora [VALIDAR teor da decisão agravada].",
@@ -468949,7 +469693,11 @@
    "processo": "5028334-26.2026.4.03.0000",
    "origem": {
     "Origem - Juízo": "1ª Vara Federal de Três Lagoas",
-    "atualizado_em": "2026-12-12T03:17:48.836Z"
+    "atualizado_em": "2026-12-12T03:17:48.836Z",
+    "Autos - Inteiro teor": "Lacunas em peças secundárias",
+    "Autos - Peças essenciais sem texto": "",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "11"
    },
    "triagem": {
     "Síntese Fática": "Mirian Moreira da Silva move ação por vícios construtivos em imóvel do Programa Minha Casa Minha Vida contra a ERBE Incorporadora 037 S.A. e a CEF; o juízo da 1ª Vara Federal de Três Lagoas deferiu a perícia e rejeitou as questões da construtora [VALIDAR teor da decisão agravada].",
@@ -468990,7 +469738,11 @@
    "processo": "5028290-07.2026.4.03.0000",
    "origem": {
     "Origem - Juízo": "1ª Vara Federal de Três Lagoas",
-    "atualizado_em": "2026-12-12T03:17:48.836Z"
+    "atualizado_em": "2026-12-12T03:17:48.836Z",
+    "Autos - Inteiro teor": "Lacunas em peças secundárias",
+    "Autos - Peças essenciais sem texto": "",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "11"
    },
    "triagem": {
     "Síntese Fática": "Eleonice Batista Lopes Bezerra move ação por vícios construtivos em imóvel do Programa Minha Casa Minha Vida contra a ERBE Incorporadora 037 S.A. e a CEF; o juízo da 1ª Vara Federal de Três Lagoas deferiu a perícia e rejeitou as questões da construtora [VALIDAR teor da decisão agravada].",
@@ -469032,7 +469784,11 @@
    "origem": {
     "Sentença - ID": "353021865",
     "Origem - Juízo": "Procedimento comum 5000765-45.2024.4.03.6006 (1ª Vara Federal de Naviraí)",
-    "atualizado_em": "2026-12-12T03:17:49.088Z"
+    "atualizado_em": "2026-12-12T03:17:49.088Z",
+    "Autos - Inteiro teor": "Peça essencial sem texto",
+    "Autos - Peças essenciais sem texto": "353021860 (Documento Comprobatório)",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "33"
    },
    "triagem": {
     "Síntese Fática": "Mateus de Campos Araujo e Pablo Guilherme Silvestrini pediram a anulação de questões de concurso organizado pela Fundação Cesgranrio. O pedido foi julgado liminarmente improcedente (artigo 332, II, do CPC).",
