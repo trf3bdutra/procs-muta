@@ -3546,3 +3546,34 @@ html[data-tema=escuro] body #gab#gab .hp-cab2 .hp-atr .hp-at.hp-at.hp-at:is(.fl-
 html body #gab#gab .hp-cab2 .hp-atr .hp-at.hp-at.hp-at b{color:var(--hp-tinta,#203b39)!important}html[data-tema=escuro] body #gab#gab .hp-cab2 .hp-atr .hp-at.hp-at.hp-at b{color:#ebeff1!important}
 html body #gab#gab .hp-cab2 .hp-atr .hp-at.hp-at.hp-at :is(.hp-at-i,small){color:var(--atc)!important}
 html body #gab#gab .hp-cab2 .hp-atr .hp-at.hp-at.hp-at.vz{border-style:dashed!important;background:transparent!important}
+/* 0.88.20 (pedido do gestor) · art. 932 com o "!" da urgência dentro do cartão, à direita, na mesma borda: cinza apagado desligado;
+   ligado, quadro cheio na cor do nível com o "!" branco (um por nível) */
+html body #gab#gab .hp-cab2 .hp-atr .hp-at.hp-at.hp-at.hp-at-u{padding:3px 3px 3px 0!important;gap:0}
+html body #gab#gab .hp-cab2 .hp-atr .hp-at-u>.hp-at-m{all:unset;cursor:pointer;display:inline-flex;align-items:center;gap:6px;padding:0 8px 0 4px;min-width:0}
+html body #gab#gab .hp-cab2 .hp-atr .hp-at-u>.hp-at-m .hp-at-i{display:inline-grid!important;place-items:center;width:24px;height:24px;border-radius:3px!important;color:var(--atc)!important;background:color-mix(in srgb,var(--atc) 13%,transparent)!important}
+html body #gab#gab .hp-cab2 .hp-atr .hp-at-u>.hp-at-m small{display:block;font:600 8.5px/1.1 var(--c2-mono,ui-monospace,monospace)!important;letter-spacing:.12em;text-transform:uppercase;color:var(--atc)!important}
+html body #gab#gab .hp-cab2 .hp-atr .hp-at-u>.hp-at-m b{display:block;font:600 11.5px/1.25 Inter,system-ui,sans-serif!important;color:var(--hp-tinta,#203b39)!important}
+html body #gab#gab .hp-cab2 .hp-atr .hp-at-u.vz>.hp-at-m b{color:var(--atc)!important}
+html body #gab#gab .hp-cab2 .hp-atr .hp-at-u>.hp-urgk{min-width:26px;min-height:26px;height:auto;align-self:stretch;padding:0 5px;margin:0;border:0!important;border-radius:3px!important;background:color-mix(in srgb,var(--hp-tinta,#203b39) 6%,transparent)}
+html body #gab#gab .hp-cab2 .hp-atr .hp-at-u>.hp-urgk i{font:800 14px/1 Inter,system-ui,sans-serif;color:#8a949a;opacity:.6}
+html body #gab#gab .hp-cab2 .hp-atr .hp-at-u>.hp-urgk.on{background:var(--uk)!important}
+html body #gab#gab .hp-cab2 .hp-atr .hp-at-u>.hp-urgk.on i{color:#fff;opacity:1}
+html body #gab#gab .hp-cab2 .hp-atr .hp-at-u>.hp-urgk.on.n2,html body #gab#gab .hp-cab2 .hp-atr .hp-at-u>.hp-urgk.on.n3{--uk:#c8424a}
+html[data-tema=escuro] body #gab#gab .hp-cab2 .hp-atr .hp-at-u>.hp-urgk:not(.on){background:rgba(255,255,255,.06)}
+html[data-tema=escuro] body #gab#gab .hp-cab2 .hp-atr .hp-at-u>.hp-at-m b{color:#ebeff1!important}
+html body #gab#gab .hp-cab2 .hp-atr .hp-at-u>.hp-at.hp-at.hp-at.hp-at-m{--atc:var(--fl-mon);border:0!important;background:transparent!important;box-shadow:none!important;min-height:0;padding:0 8px 0 4px!important}
+html body #gab#gab .hp-cab2 .hp-atr .hp-at.hp-at.hp-at.hp-at-u{--atc:var(--fl-mon)}
+/* 0.88.20 (pedido do gestor) · faixas de título num padrão só — Etapa, Triagem | Julgamento e, no pé, Acompanhamento | Caso:
+   fundo cinza bem claro (quase branco), 34 px de altura, o símbolo num quadro da altura da faixa, rótulo mono e o estado em texto */
+#gab,#panel-min{--hp-faixa:#f5f6f6;--hp-faixa-l:#e3e6e7}html[data-tema=escuro] #gab,html[data-tema=escuro] #panel-min{--hp-faixa:#142a36;--hp-faixa-l:#24404f}
+html body #gab#gab .hp-dock-bar{min-height:34px!important;padding:0!important;grid-template-columns:minmax(0,1fr) minmax(0,1fr) 34px!important}
+html body #gab#gab .hp-dock-bar>.hp-dock-t2{position:relative;display:flex!important;align-items:center;gap:6px;min-height:34px;padding:0 10px 0 46px!important;letter-spacing:0!important;text-transform:none!important;box-shadow:none;border-bottom:2px solid transparent!important}
+html body #gab#gab .hp-dock-bar>.hp-dock-t2::before{content:none!important}
+html body #gab#gab .hp-dock-bar>.hp-dock-t2[aria-selected=true]{border-bottom-color:var(--p53-gold,#a57829)!important;box-shadow:none!important;background:color-mix(in srgb,#fff 55%,var(--hp-faixa))!important}
+html body #gab#gab .hp-dock-bar>.hp-dock-t2+.hp-dock-t2{border-left:1px solid var(--hp-faixa-l)!important}
+html body #gab#gab .hp-dock-bar>.hp-dock-t2>.hp-eti-b{position:absolute;left:0;top:0;bottom:0;width:34px;display:grid;place-items:center;border-right:1px solid var(--hp-faixa-l);background:color-mix(in srgb,var(--p53-gold,#a57829) 9%,var(--hp-faixa));color:var(--p53-gold,#a57829)}
+html body #gab#gab .hp-dock-bar>.hp-dock-t2[aria-selected=false]>.hp-eti-b{opacity:.7}
+html body #gab#gab .hp-dock-bar>.hp-dock-t2 .hp-et-est{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
+html body #gab#gab .hp-dock-bar>.hp-dock-tg{border-left:1px solid var(--hp-faixa-l)}
+#gab#gab .hp-cab2 .hp-card>.hp-et>.hp-eth.hp-eth-b,#gab#gab .hp-tabs>.hp-tab2.hp-tab2-b{min-height:34px}
+html[data-tema=escuro] body #gab#gab .hp-dock-bar>.hp-dock-t2[aria-selected=true]{background:color-mix(in srgb,#fff 4%,var(--hp-faixa))!important}
