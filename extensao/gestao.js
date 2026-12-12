@@ -726,7 +726,7 @@
     if(mon&&window.MutaMonitor&&MutaMonitor.lista){var C=MutaMonitor.lista()||[],u=C.filter(function(x){return x.urg;}).length;
       if(C.length)h+=popLinha('mon:chegadas','chegadas','Recém-chegados ao gabinete',C.length,u?u+(u===1?' com urgência':' com urgência'):'Triar nas Chegadas',u?'tc-urg':'');}
     var MD=mon&&window.MutaMonitor&&MutaMonitor.delibPendentes?MutaMonitor.delibPendentes():null;
-    if(MD&&MD.length){var cn={};MD.forEach(function(x){cn[x.rot]=(cn[x.rot]||0)+1;});h+=popLinha('mon:pautas','delib','Deliberações e solicitações',MD.length,Object.keys(cn).map(function(k){return cn[k]+' '+k.toLowerCase();}).join(' · '));}
+    if(MD&&MD.length){var cn={};MD.forEach(function(x){cn[x.rot]=(cn[x.rot]||0)+1;});h+=popLinha('mon:pautas','delib','Deliberações e solicitações',MD.length,Object.keys(cn).map(function(k){var r=k.toLowerCase();if(cn[k]>1)r=r.replace(/^(\S+?)(ão)?(\s|$)/,function(m0,w,ao,sp){return (ao?w+'ões':/\.$/.test(w)?w:/[aeiouáéíóú]$/.test(w)?w+'s':/s$/.test(w)?w:w+'es')+sp;});return cn[k]+' '+r;}).join(' · '));}
     if(pode(q)&&X.dados){var L=listas(),PD=paraDecidir(L),dp=MD?0:PD.du.length+PD.pe.length;
       if(dp)h+=popLinha(mon?'mon:pautas':'gab:d-du','delib','Deliberações e solicitações',dp,[PD.du.length?PD.du.length+(PD.du.length===1?' dúvida':' dúvidas'):'',PD.pe.length?PD.pe.length+(PD.pe.length===1?' pedido':' pedidos')+' de retirada ou adiamento':''].filter(Boolean).join(' · '));
       if(PD.term.length+PD.vo.length)h+=popLinha('gab:d-term','assinar','Para assinar e votos para liberar',PD.term.length+PD.vo.length,[PD.term.length?PD.term.length+' para assinar':'',PD.vo.length?PD.vo.length+(PD.vo.length===1?' voto para liberar':' votos para liberar'):''].filter(Boolean).join(' · '));

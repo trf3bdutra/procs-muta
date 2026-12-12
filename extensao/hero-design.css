@@ -2119,4 +2119,55 @@ html body #tu-com-pop.hero-balao .tc-vz{margin:12px 0;color:var(--ex-m);font-siz
 html body #tu-com-pop.hero-balao .tc-tudo{display:block;width:100%;padding:11px 16px;border:0;border-top:1px solid var(--ex-l);background:var(--ex-p);color:var(--ex-g);text-align:left;
  font:400 10px/1 var(--ex-mono);letter-spacing:.1em;text-transform:uppercase;cursor:pointer;position:sticky;bottom:0}
 html body #tu-com-pop.hero-balao .tc-tudo:hover{text-decoration:underline}
+/* -- 0.84.3 · cartão do prontuário: detalhamento sem título, Sínteses, Anotações gerais e Acompanhamento (como o quadro do /cmt) -- */
+html body.hero-redesign-v53 #gab .hp-card{--ex-p:#fbfaf5;--ex-p2:#ece9df;--ex-l:#d8d3c6;--ex-l2:#c8c3b6;--ex-i:#203b39;--ex-m:#5d6b72;--ex-g:#235a55;--ex-o:#a57829;--ex-o2:#805b18;--ex-w:#fff;--ex-r:#b3261e;--ex-mono:SFMono-Regular,Consolas,"Liberation Mono",ui-monospace,monospace}
+html[data-tema=escuro] body.hero-redesign-v53 #gab .hp-card{--ex-p:#10222e;--ex-p2:#132835;--ex-l:#1e3747;--ex-l2:#2c4a5c;--ex-i:#ebeff1;--ex-m:#a7a8a9;--ex-g:#6eba8a;--ex-o:#e6c27a;--ex-o2:#e6c27a;--ex-w:#0a1821;--ex-r:#f2a397}
+html body.hero-redesign-v53 #gab .hp-dc{position:relative;margin:6px 0 2px;padding:0 26px 0 10px;border-left:2px solid var(--ex-o)}
+html body.hero-redesign-v53 #gab .hp-dc p{margin:0;font:400 13px/1.5 Georgia,"Times New Roman",serif;color:var(--ex-i);overflow-wrap:anywhere;white-space:pre-line}
+html body.hero-redesign-v53 #gab .hp-dc .hp-cs-b{position:absolute;top:-2px;right:0}
+html body.hero-redesign-v53 #gab .hp-dc.ed{padding:0;border:0}
+html body.hero-redesign-v53 #gab .hp-dc-add{display:inline-block;margin:6px 0 2px}
+html body.hero-redesign-v53 #gab .hp-rod{margin:8px 0 0!important;border:0!important;border-top:1px solid var(--ex-l)!important;border-radius:0!important;background:transparent!important}
+html body.hero-redesign-v53 #gab .hp-rod>summary{display:flex;align-items:center;gap:8px;padding:8px 2px 6px!important;list-style:none;cursor:pointer}
+html body.hero-redesign-v53 #gab .hp-rod>summary::-webkit-details-marker{display:none}
+html body.hero-redesign-v53 #gab .hp-rod>summary::before{content:"›";display:inline-block;width:10px;color:var(--ex-m);transition:transform .15s}
+html body.hero-redesign-v53 #gab .hp-rod[open]>summary::before{transform:rotate(90deg)}
+html body.hero-redesign-v53 #gab .hp-rod .hp-rod-t{font:400 9.5px/1.2 var(--ex-mono)!important;letter-spacing:.14em;text-transform:uppercase;color:var(--ex-m)!important}
+html body.hero-redesign-v53 #gab .hp-rod>summary .hp-st{border-radius:0!important}
+html body.hero-redesign-v53 #gab .hp-rod>summary .hp-st.on{background:#fbeeec!important;color:#9b3a2e!important;border-color:#d9a7a0!important}
+html body.hero-redesign-v53 #gab .hp-rod-b{padding:2px 0 8px}
+html body.hero-redesign-v53 #gab .hp-sint+.hp-et{margin-top:6px}
+/* contexto da pauta: cartões com rótulo em mono e ícone, filete à esquerda; dourado no que pede atenção */
+html body.hero-redesign-v53 #gab .hp-cxs{display:grid;gap:8px;margin:2px 0 10px}
+html body.hero-redesign-v53 #gab .hp-cx{padding:9px 11px;border:1px solid var(--ex-l);border-left:2px solid var(--ex-l2);border-radius:9px;background:var(--ex-p)}
+html body.hero-redesign-v53 #gab .hp-cx.al{border-left-color:var(--ex-o);background:#fdf6e6}
+html[data-tema=escuro] body.hero-redesign-v53 #gab .hp-cx.al{background:#231d12}
+html body.hero-redesign-v53 #gab .hp-cx-k{display:flex;align-items:center;gap:5px;margin-bottom:4px;font:400 9.5px var(--ex-mono);letter-spacing:.13em;text-transform:uppercase;color:var(--ex-g)}
+html body.hero-redesign-v53 #gab .hp-cx.al .hp-cx-k{color:var(--ex-o2)}
+html body.hero-redesign-v53 #gab .hp-cx p{margin:0;font-size:12.5px;line-height:1.45;color:var(--ex-i);overflow-wrap:anywhere}
+/* sinalizações: grupos com contador em quadro; cartão com caixa, etiqueta do tipo, texto, rodapé e × */
+html body.hero-redesign-v53 #gab .hp-sgs{display:grid;gap:6px}
+html body.hero-redesign-v53 #gab .hp-sg-sec{display:flex;align-items:center;gap:8px;margin:6px 0 0;font:500 10px var(--ex-mono);letter-spacing:.12em;text-transform:uppercase;color:var(--ex-m);cursor:default}
+html body.hero-redesign-v53 #gab .hp-sg-sec i{font-style:normal;min-width:18px;padding:0 5px;border:1px solid currentColor;text-align:center;line-height:16px}
+html body.hero-redesign-v53 #gab .hp-sg{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:10px;align-items:start;padding:9px 10px;border:1px solid var(--ex-l);border-left:3px solid #c98a2b;background:var(--ex-w)}
+html body.hero-redesign-v53 #gab .hp-sg.ic{border-left-color:var(--ex-r)}html body.hero-redesign-v53 #gab .hp-sg.av{border-left-color:#c9a45c}
+html body.hero-redesign-v53 #gab .hp-sg.ok{opacity:.6}
+html body.hero-redesign-v53 #gab .hp-sg-ck input{width:16px;height:16px;margin:2px 0 0;accent-color:var(--ex-g)}
+html body.hero-redesign-v53 #gab .hp-sg-c p{margin:4px 0 0;font-size:13px;line-height:1.45;color:var(--ex-i);overflow-wrap:anywhere}
+html body.hero-redesign-v53 #gab .hp-sg-c small{display:block;margin-top:3px;font:400 10px var(--ex-mono);letter-spacing:.06em;text-transform:uppercase;color:var(--ex-m)}
+html body.hero-redesign-v53 #gab .hp-sg-tp{display:inline-block;padding:0 6px;font:600 9.5px/1.7 var(--ex-mono);letter-spacing:.1em;text-transform:uppercase;border:1px solid #e3cf9f;background:#fbf4e3;color:#805b18}
+html body.hero-redesign-v53 #gab .hp-sg-tp.ic{border-color:#d9a7a0;background:#fbeeec;color:#9b3a2e}
+html body.hero-redesign-v53 #gab .hp-sg-tp.av{border-color:#d8c79b;background:#fdf8ea;color:#7a6224}
+html[data-tema=escuro] body.hero-redesign-v53 #gab .hp-sg-tp{background:#33291a;border-color:#6b5323;color:#e6c27a}
+html[data-tema=escuro] body.hero-redesign-v53 #gab .hp-sg-tp.ic{background:#3a1d1a;border-color:#6b2f28;color:#f2a397}
+html body.hero-redesign-v53 #gab .hp-sg-x{width:26px;height:26px;padding:0;border:1px solid transparent;background:none;color:var(--ex-m);font-size:16px;line-height:1;cursor:pointer}
+html body.hero-redesign-v53 #gab .hp-sg-x:hover{border-color:#d9a7a0;color:#9b3a2e}
+html body.hero-redesign-v53 #gab .hp-sg-res summary{list-style:none;cursor:pointer}html body.hero-redesign-v53 #gab .hp-sg-res summary::-webkit-details-marker{display:none}
+html body.hero-redesign-v53 #gab .hp-sg-res .hp-sg{margin-top:6px}
+html body.hero-redesign-v53 #gab .hp-sg-nova{display:flex;gap:6px;align-items:stretch;margin-top:6px}
+html body.hero-redesign-v53 #gab .hp-sg-nova select{flex:0 0 auto;max-width:42%;font:inherit;font-size:12px;border:1px solid var(--ex-l2);border-radius:0;background:var(--ex-w);color:var(--ex-i);padding:0 4px}
+html body.hero-redesign-v53 #gab .hp-sg-nova textarea{flex:1;min-width:0;min-height:30px;resize:vertical;font:inherit;font-size:12.5px;border:1px solid var(--ex-l2);border-radius:0;background:var(--ex-w);color:var(--ex-i);padding:5px 7px}
+html body.hero-redesign-v53 #gab .hp-sg-nova .hp-sn-add{flex:none;width:30px;border:1px solid var(--ex-g);border-radius:0;background:var(--ex-g);color:var(--ex-p);font-size:16px;cursor:pointer}
+html body.hero-redesign-v53 #gab .hp-sg-sox{justify-self:start;font-size:11.5px}
+html body.hero-redesign-v53 #gab .hp-aco .hp-h{display:block;margin-top:2px;font-size:11px;color:var(--ex-m)}
 /* fim do bloco 0.84.3 */
