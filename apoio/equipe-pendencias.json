@@ -4324,7 +4324,23 @@
    "numero": "5000643-79.2026.4.03.6000",
    "sessao": "2026-12-15",
    "stage": "todo"
+  },
+  {
+   "id": "pen-mxjqb1bdny27",
+   "creator": "Bruno",
+   "criadoEm": "2026-12-12T01:21:09.481Z",
+   "_rev": 1,
+   "title": "Dúvida · 5007018-67.2024.4.03.6000 · item 1",
+   "description": "teste",
+   "assignee": "",
+   "urgency": "Média",
+   "numero": "5007018-67.2024.4.03.6000",
+   "sessao": "2026-12-15",
+   "stage": "todo",
+   "razao": "",
+   "atualizadoEm": "2026-12-12T01:21:09.481Z",
+   "atualizadoPor": "Bruno"
   }
  ],
- "atualizadoEm": "2026-12-11T22:55:21.220Z"
+ "atualizadoEm": "2026-12-12T01:21:09.481Z"
 }
