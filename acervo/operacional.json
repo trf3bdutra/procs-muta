@@ -6,7 +6,7 @@
   "arquivo": "acervo/fonte.json",
   "chave": "processo"
  },
- "atualizado_em": "2026-12-12T03:57:12.793Z",
+ "atualizado_em": "2026-12-12T03:57:25.133Z",
  "registros": [
   {
    "processo": "0000011-75.2025.4.03.6000",
@@ -53820,7 +53820,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-12T03:57:12.793Z",
+    "atualizado_em": "2026-12-12T03:57:25.133Z",
     "Autos - Inteiro teor": "Completo",
     "Autos - Peças essenciais sem texto": "",
     "Autos - Extraído em": "2026-11-26",
@@ -53840,7 +53840,7 @@
     "Tempest - Suspensões": "Recurso de 2019 (autos digitalizados); admissibilidade não questionada; suspensão pelo Tema 1.031/STF (decisão ID 133042693) e conciliação indígena sem acordo.",
     "Tipo de Julgamento": "Primeiro julgamento",
     "Hipóteses Monocrática": "Não se aplica",
-    "Tempestividade": "Intempestivo",
+    "Tempestividade": "",
     "Preparo": "Isento (ente público/MP)",
     "AJG": "",
     "DPU (controle)": "",
