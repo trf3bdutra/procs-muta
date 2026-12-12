@@ -181,3 +181,14 @@ test('Painel universal: Diligências visíveis no rodapé', () => {
   const u = ler('scripts/extensao/previa/universal-layout.css');
   assert.doesNotMatch(u, /#pv-nav-main #tab-dil[^{]*\{display:none/);
 });
+
+/* 0.83.18 · Deliberações e Solicitações em cartões como os do painel do Desembargador; o balão conta as pendentes */
+test('Monitoramento › Pauta: deliberações e solicitações em cartões; balão das Notificações conta as pendentes', () => {
+  const mon = ler('extensao/monitor.js'), g = ler('extensao/gestao.js'), css = ler('extensao/hero-design.css');
+  assert.match(mon, /function cartaoDelib\(x, ROT\)/); assert.match(mon, /'<ol class="mdk-l">'/);
+  assert.match(mon, /class="mdk-cnj" role="button" tabindex="0" data-mo-abrir=/, 'o número abre o prontuário');
+  assert.match(mon, /'Minutado'/); assert.match(mon, /cor \? 'Corrigido' : 'Sem correção'/); assert.match(mon, /lib \? 'Liberado' : 'A liberar'/);
+  assert.doesNotMatch(mon.slice(mon.indexOf('function cartaoDelib')), /data-pa=|data-gx-dec|deferir/i, 'o cartão só mostra; as ações seguem na lista completa');
+  assert.match(mon, /delibPendentes: function/); assert.match(g, /MutaMonitor\.delibPendentes\(\)/); assert.match(g, /'hero:delib'/);
+  assert.match(css, /#mon-delib ol\.mdk-stp\{/);
+});

@@ -599,7 +599,9 @@
     var mon=!!(window.MutaPerfil&&MutaPerfil.monitor&&MutaPerfil.monitor()),h='';
     if(mon&&window.MutaMonitor&&MutaMonitor.lista){var C=MutaMonitor.lista()||[],u=C.filter(function(x){return x.urg;}).length;
       if(C.length)h+=popLinha('mon:chegadas','⇣','Recém-chegados ao gabinete',C.length,u?u+(u===1?' com urgência':' com urgência'):'Triar nas Chegadas',u?'tc-urg':'');}
-    if(pode(q)&&X.dados){var L=listas(),PD=paraDecidir(L),dp=PD.du.length+PD.pe.length;
+    var MD=mon&&window.MutaMonitor&&MutaMonitor.delibPendentes?MutaMonitor.delibPendentes():null;
+    if(MD&&MD.length){var cn={};MD.forEach(function(x){cn[x.rot]=(cn[x.rot]||0)+1;});h+=popLinha('mon:pautas','?','Deliberações e solicitações',MD.length,Object.keys(cn).map(function(k){return cn[k]+' '+k.toLowerCase();}).join(' · '));}
+    if(pode(q)&&X.dados){var L=listas(),PD=paraDecidir(L),dp=MD?0:PD.du.length+PD.pe.length;
       if(dp)h+=popLinha(mon?'mon:pautas':'com:d-du','?','Deliberações e solicitações',dp,[PD.du.length?PD.du.length+(PD.du.length===1?' dúvida':' dúvidas'):'',PD.pe.length?PD.pe.length+(PD.pe.length===1?' pedido':' pedidos')+' de retirada ou adiamento':''].filter(Boolean).join(' · '));
       if(PD.term.length+PD.vo.length)h+=popLinha('com:d-term','✎','Para assinar e votos para liberar',PD.term.length+PD.vo.length,[PD.term.length?PD.term.length+' para assinar':'',PD.vo.length?PD.vo.length+' votos para liberar':''].filter(Boolean).join(' · '));
       if(PD.inter.length)h+=popLinha('com:d-inter','✎','Interlocutórias e despachos',PD.inter.length,'');
@@ -627,6 +629,7 @@
     if(s){popPintar();lerDel();lerApp();lerDil();if(window.MutaMonitor&&MutaMonitor.abrir)MutaMonitor.abrir();POP.dataset.visto='';popVisto();}
     return true;
   }
+  document.addEventListener('hero:delib',function(){if(popAberto())popPintar();});
   function popIr(a){
     comPop(false);var k=a.slice(a.indexOf(':')+1),t=a.split(':')[0];
     if(t==='mon'){if(window.MutaAbas)MutaAbas.ir('mon');if(window.MutaMonitor&&MutaMonitor.ir)MutaMonitor.ir(k);return;}
