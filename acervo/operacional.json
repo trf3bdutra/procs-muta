@@ -6,7 +6,7 @@
   "arquivo": "acervo/fonte.json",
   "chave": "processo"
  },
- "atualizado_em": "2026-12-12T05:33:48.000Z",
+ "atualizado_em": "2026-12-12T05:33:59.967Z",
  "registros": [
   {
    "processo": "0000025-84.2010.4.03.6000",
@@ -108607,7 +108607,7 @@
   {
    "processo": "5469228-52.2026.4.03.9999",
    "origem": {
-    "atualizado_em": "2026-12-11T23:11:50.777Z",
+    "atualizado_em": "2026-12-12T05:33:59.967Z",
     "Autos - Inteiro teor": "Lacunas em peças secundárias",
     "Autos - Peças essenciais sem texto": "",
     "Autos - Extraído em": "2026-11-26",
@@ -108632,7 +108632,9 @@
     "Lote - Minuta": "sem minuta no lote",
     "Voto - Resultado": "Proposta: [VALIDAR] apelação da autora contra a improcedência do BPC (ausência de comprovação de deficiência e miserabilidade) [VALIDAR: autos migrados do TJMS: peças sem tipo; conferir sentença e apelação no PJe]",
     "Destino": "Sessão",
-    "MINUTADO": "2026-12-02"
+    "MINUTADO": "2026-12-02",
+    "Data da Liberação": "2026-12-12",
+    "LIBERADO": "Sim"
    },
    "pauta": {
     "sessoes": [
