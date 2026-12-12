@@ -3,7 +3,7 @@
  "versao": 1,
  "nome": "15/12/2026",
  "date": "2026-12-15",
- "atualizadoEm": "2026-12-12T11:50:14.965Z",
+ "atualizadoEm": "2026-12-12T11:50:23.376Z",
  "itens": [
   {
    "cnj": "5007018-67.2024.4.03.6000",
@@ -5184,7 +5184,7 @@
    "resultado": "",
    "dataMinuta": "2026-12-01",
    "dataCorrecao": "2026-12-11",
-   "dataLiberacao": "",
+   "dataLiberacao": "2026-12-12",
    "obs": "",
    "ctl": {
     "resJulg": "Proposta: apelação da autora contra a ilegitimidade passiva da União (débitos do veículo após o perdimento penal) e por dano moral; não há contrarrazões nem certidão de decurso do prazo da União (intimada em 26/02/2026, ID 373675003). Não há contrarrazões nos autos; a intimação para resposta consta do ato ordinatório ID 373675003 (26/02/2026); o decurso do prazo não consta dos autos do 2º grau, e os autos foram recebidos no Tribunal em 15/05/2026.",
@@ -5218,8 +5218,8 @@
      ],
      "obsGeral": "Sentença acolheu a ilegitimidade da União (485, VI) (ID 373675001); apelação (ID 373675002)."
     },
-    "editadoPor": "Bruno",
-    "editadoEm": "2026-12-11T23:52:29.501Z",
+    "editadoPor": "Bruno · painel CMT",
+    "editadoEm": "2026-12-12T11:50:23.376Z",
     "lote": {
      "id": "1512-2s",
      "item": 102,
