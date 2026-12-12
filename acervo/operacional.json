@@ -6,7 +6,7 @@
   "arquivo": "acervo/fonte.json",
   "chave": "processo"
  },
- "atualizado_em": "2026-12-12T12:24:33.000Z",
+ "atualizado_em": "2026-12-12T12:25:02.000Z",
  "registros": [
   {
    "processo": "0000011-75.2025.4.03.6000",
@@ -159167,7 +159167,11 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-11T19:19:43.000Z"
+    "atualizado_em": "2026-12-11T19:19:43.000Z",
+    "Autos - Inteiro teor": "Completo",
+    "Autos - Peças essenciais sem texto": "",
+    "Autos - Extraído em": "2026-12-12",
+    "Autos - Total": "7"
    },
    "triagem": {
     "Urgência": "",
@@ -363422,7 +363426,11 @@
       "teses": "direito fundamental à saúde e da proteção integral à criança; compatibilidade entre a literatura científica e as conclusões da perícia judicial; necessidade de interpretação adequada do Tema; ausência de pedido de incorporação perante a conitec; distinção entre comprometimento neurológico e manifestações não neurológicas; inexistência de substituto terapêutico específico no SUS; imprescindibilidade clínica à luz do conjunto probatório; manutenção da tutela antecipada; direcionamento da obrigação à união e do ressarcimento interfederativo; honorários advocatícios",
       "pedidos": "o conhecimento da apelação interposta pelo Estado de Mato Grosso do Sul\no desprovimento do pedido principal de reforma da sentença, mantendo-se a procedência do pedido de fornecimento da alfavelmanase à parte autora\no reconhecimento de que a literatura científica contém ensaio clínico randomizado de fase III sobre a alfavelmanase, devendo seus resultados ser considerados na apreciação do item 2, alínea “d”, do Tema 6 do STF, em conjunto com a prova técnica produzida nos autos\na manutenção da tutela antecipada concedida na sentença, assegurando-se a continuidade do fornecimento da medicação conforme a prescrição médica e enquanto persistir a indicação clínica\nsubsidiariamente, caso acolhidos os pedidos relativos ao direcionamento da obrigação e ao ressarcimento, que a adequação observe os parâmetros do Tema 1.234, preservando-se a efetividade do fornecimento e a possibilidade de atuação supletiva do Estado quando necessária\na manutenção da condenação honorária em favor da Defensoria Pública da União, observadas as regras aplicáveis à distribuição do encargo sucumbencial entre os entes públicos\no enfrentamento expresso dos dispositivos constitucionais, legais e precedentes vinculantes indicados, para fins de prequestionamento"
      }
-    ]
+    ],
+    "Autos - Inteiro teor": "Lacunas em peças secundárias",
+    "Autos - Peças essenciais sem texto": "",
+    "Autos - Extraído em": "2026-12-12",
+    "Autos - Total": "313"
    },
    "triagem": {
     "Urgência": "",
