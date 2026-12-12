@@ -4454,7 +4454,23 @@
     "pendencias": 0,
     "intercorrencias": 0
    }
+  },
+  {
+   "id": "pen-mxkej8lx4epg",
+   "creator": "Bruno",
+   "criadoEm": "2026-12-12T12:39:22.965Z",
+   "_rev": 1,
+   "title": "Pedido de adiamento · 5001127-70.2021.4.03.6000 · jkjk",
+   "description": "Intercorrência pré-sessão levantada por Bruno: jkjk",
+   "assignee": "",
+   "urgency": "Alta",
+   "numero": "5001127-70.2021.4.03.6000",
+   "sessao": "",
+   "stage": "todo",
+   "razao": "jkjk",
+   "atualizadoEm": "2026-12-12T12:39:22.965Z",
+   "atualizadoPor": "Bruno"
   }
  ],
- "atualizadoEm": "2026-12-12T05:41:04.051Z"
+ "atualizadoEm": "2026-12-12T12:39:22.965Z"
 }
