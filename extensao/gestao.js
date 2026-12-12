@@ -102,6 +102,14 @@
 
   document.addEventListener('hero:perfil',function(){gestaoNaFaixa(quem());});
   /* ---------- visibilidade das abas ---------- */
+  /* 0.89.4 (pedido do gestor de 12/12/2026): Deliberações, Diligências e Notificações pausadas por ora — os painéis, os balões e
+     os números ficam limpos, com o aviso "Pausado"; nada é apagado (os dados seguem no servidor e o Calendário segue lendo o painel).
+     Para retomar, mude pausa() para false (e PAUSA_NOT = false em fundo.js, que pausa os avisos do Chrome e o número do ícone). */
+  /* hero-pausa = '0' no localStorage retoma neste navegador (uso de teste e de conferência) */
+  function pausa() { try { return localStorage.getItem('hero-pausa') !== '0'; } catch (e) { return true; } }
+  function pausado(nome, extra) {
+    return '<div class="hero-pausa" role="status"><span class="hero-pausa-i" aria-hidden="true"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M9 6v12M15 6v12"/></svg></span><b>' + esc(nome) + ' · pausado</b><small>Pausado por ora, a pedido do gestor. Nada foi apagado.' + (extra ? ' ' + esc(extra) : '') + '</small></div>';
+  }
   function mostrar() {
     var q = quem(), dil = $('tab-dil'), del = $('tab-del'), urg = $('tab-urg'), ctl = $('tab-ctl'), pa = $('tab-pauta');
     var ver = { dil: q.on, del: q.on, ctl: q.on && q.gestor, pauta: q.on }; /* 0.83: Diligências e Notificações para todos que entram, como no app */
@@ -254,6 +262,7 @@
     var c = $('dil-app'); if (!c) return;
     var q = quem();
     if (!q.on) { c.innerHTML = '<p class="muted gx-v">Entre no painel para ver as diligências.</p>'; return; }
+    if (pausa()) { c.innerHTML = pausado('Diligências'); return; }
     var L = D.lista || [], eu = norm(q.usuario), st = function (t) { return STAGE_OK[t.stage] ? t.stage : 'todo'; };
     var meu = function (t) { return norm(t.assignee) === eu || norm(t.creator) === eu; };
     var abertas = L.filter(function (t) { return st(t) !== 'done'; }), minhas = abertas.filter(function (t) { return norm(t.assignee) === eu; });
@@ -571,7 +580,7 @@
     }).join('');
   }
   var REV={u:'',lista:null,erro:'',seq:0};
-  function pintarRevisoes(c){if(!c)return;var q=quem(),old=c.querySelector('#hero-not-revisoes');if(old)old.remove();if(!q.on||REV.u!==q.usuario)return;var d=document.createElement('section');d.id='hero-not-revisoes';d.className='hero-not-local-group';var h=document.createElement('div');h.className='hero-not-local-head';h.textContent='Revisões operacionais comigo'+(REV.lista?' · '+REV.lista.length:'');d.append(h);
+  function pintarRevisoes(c){if(!c)return;var q=quem(),old=c.querySelector('#hero-not-revisoes');if(old)old.remove();if(pausa())return;if(!q.on||REV.u!==q.usuario)return;var d=document.createElement('section');d.id='hero-not-revisoes';d.className='hero-not-local-group';var h=document.createElement('div');h.className='hero-not-local-head';h.textContent='Revisões operacionais comigo'+(REV.lista?' · '+REV.lista.length:'');d.append(h);
     if(REV.erro||REV.lista===null||!REV.lista.length){var p=document.createElement('p');p.className='muted gx-v';p.textContent=REV.erro||(!REV.lista?'Consultando…':'Nenhuma revisão em aberto.');d.append(p);}
     (REV.lista||[]).forEach(function(t){var a=document.createElement('article');a.className='gx-it';var b=document.createElement('b');b.textContent=t.title;var s=document.createElement('small');s.className='muted';s.textContent=(NOME_ET[t.stage]||t.stage)+' · '+(t.creator||'Equipe');var btn=document.createElement('button');btn.className='btn line sm';btn.type='button';btn.textContent='Abrir processo';btn.dataset.gxOpen=t.numero;a.append(b,s,btn);d.append(a);});c.append(d);
   }
@@ -651,6 +660,7 @@
   function pintarDel() {
     var c=$('del-app');if(!c)return;var q=quem();
     var hero=document.body.classList.contains('hero-redesign-v53');if(!q.on){c.innerHTML='<p class="muted gx-v">Entre na sua conta para consultar notificações.</p>';return;}
+    if(pausa()){c.innerHTML=pausado('Notificações');badges();return;}
     var L=pode(q)?listas():{du:[],pe:[]},N=notificacoes(),lidas=leituraNot(),PD=pode(q)&&X.dados?paraDecidir(L):null;
     var pend=PD?PD.n:0;
     if(!NREC.some(function(r){return r[0]===X.rec;}))X.rec='tudo';
@@ -684,7 +694,7 @@
   /* 0.86.3 (pedido do gestor): o Para deliberar saiu do Gabinete e se divide entre Decisões (decisões a assinar, as com urgência
      primeiro, e as interlocutórias e despachos) e Pautas (dúvidas, solicitações e votos a liberar) */
   function decisoesHtml(){
-    var q=quem();if(!pode(q))return '';if(!X.dados)return '<p class="muted gx-v">Lendo…</p>';
+    var q=quem();if(!pode(q))return '';if(pausa())return pausado('Deliberações');if(!X.dados)return '<p class="muted gx-v">Lendo…</p>';
     var PD=paraDecidir(listas()),ord=function(L){return L.slice().sort(function(a,b){return (b.urg?1:0)-(a.urg?1:0);});};
     var T=ord(PD.term),I=ord(PD.inter),nu=T.concat(I).filter(function(a){return a.urg;}).length;
     if(!T.length&&!I.length)return '<p class="gbn-vz">Nenhuma decisão aguardando assinatura.</p>';
@@ -693,7 +703,7 @@
       secDelib('d-inter','Decisões interlocutórias e despachos',I.length,I.map(itemAs).join(''));
   }
   function pautaDelibHtml(){
-    var q=quem();if(!pode(q)||!X.dados)return '';
+    var q=quem();if(!pode(q)||!X.dados)return '';if(pausa())return '';
     var PD=paraDecidir(listas());if(!PD.du.length&&!PD.pe.length&&!PD.vo.length)return '';
     return secDelib('d-du','Dúvidas e solicitações',PD.du.length+PD.pe.length,PD.du.map(itemDu).join('')+PD.pe.map(itemPe).join(''))+
       secDelib('d-vo','Votos para liberar',PD.vo.length,PD.vo.map(itemVoto).join(''));
@@ -783,6 +793,7 @@
   function badges() {
     if(popAberto())popPintar();if(dilAberto())dilPintar();
     var b1 = $('dil-badge'), b2 = $('del-badge'), b3=$('urg-badge');
+    if (pausa()) { [b1, b2, b3].forEach(function (b) { if (b) { b.hidden = true; b.textContent = ''; b.title = 'Pausado'; } }); return; }
     /* 0.88.1: o número das diligências atribuídas ou atualizadas para você desde a última vez que abriu o balão */
     if (b1) { var n1 = D.lista ? dilNovas().length : 0, nt = D.lista ? abertasComigo().length : 0; b1.hidden = !n1; b1.textContent = n1 ? String(n1) : ''; b1.title = n1 ? n1 + (n1 === 1 ? ' diligência atribuída ou atualizada' : ' diligências atribuídas ou atualizadas') + ' · ' + nt + ' com você' : ''; var tbd = $('tab-dil'); if (tbd) tbd.title = nt ? 'Diligências · ' + nt + ' com você' + (n1 ? ', ' + n1 + ' nova(s) ou atualizada(s)' : '') : 'Diligências'; }
     if (b2) { var L=listas(),lidas=leituraNot(),n2=naoVistas(); b2.hidden=!n2;b2.textContent=n2?String(n2):'';b2.title=n2+(n2===1?' notificação nova':' notificações novas'); }
@@ -886,6 +897,7 @@
   function popPintar(){
     if(!POP)return;var q=quem();
     if(!q.on){POP.innerHTML='<p class="tc-vz">Entre na sua conta para ver as notificações.</p>';return;}
+    if(pausa()){POP.innerHTML='<header class="tc-cab hb-cab"><b id="tu-com-pop-t">Notificações</b></header>'+pausado('Notificações');return;}
     var mon=!!(window.MutaPerfil&&MutaPerfil.monitor&&MutaPerfil.monitor()),h='';
     if(mon&&window.MutaMonitor&&MutaMonitor.lista){var C=MutaMonitor.lista()||[],u=C.filter(function(x){return x.urg;}).length;
       if(C.length)h+=popLinha('mon:chegadas','chegadas','Recém-chegados ao gabinete',C.length,u?u+(u===1?' com urgência':' com urgência'):'Triar nas Chegadas',u?'tc-urg':'');}
@@ -934,7 +946,7 @@
   function dilLinha(t,nova){var venc=t.dueDate&&t.dueDate<hoje();
     return '<button type="button" class="tc-l dl-l '+esc(t.urgency||'Média')+(nova?' dl-nova':'')+'" data-dlp="'+esc(t.id)+'"><span class="tc-i" aria-hidden="true">'+tcIco('dil')+'</span><span class="tc-x"><b>'+esc(t.title||'Diligência')+'</b><small>'+
       esc([t.numero||'',t.creator?'de '+t.creator:'',t.dueDate?'prazo '+data(t.dueDate)+(venc?' · vencida':''):'',(ETAPAS.filter(function(e){return e[0]===(t.stage||'todo');})[0]||['',''])[1]].filter(Boolean).join(' · '))+'</small></span>'+(nova?'<span class="tc-n" title="Atribuída ou atualizada desde a última vez">nova</span>':'')+'<span class="tc-s" aria-hidden="true">›</span></button>';}
-  function dilPintar(){if(!DPOP)return;var q=quem();
+  function dilPintar(){if(!DPOP)return;var q=quem();if(pausa()&&q.on){DPOP.innerHTML='<header class="tc-cab hb-cab"><b>Diligências</b></header>'+pausado('Diligências');return;}
     if(!q.on){DPOP.innerHTML='<p class="tc-vz">Entre na sua conta para ver as diligências.</p>';return;}
     var L=D.lista?abertasComigo().slice().sort(ordem):null,nv={};dilNovas().forEach(function(t){nv[t.id]=1;});
     var N=L?L.filter(function(t){return nv[t.id];}):[],R=L?L.filter(function(t){return !nv[t.id];}):[];
@@ -985,6 +997,6 @@
   }
   /* 0.84.3 · o ↻ do cabeçalho (gabinete.js) relê notificações, deliberações e diligências */
   function atualizar(){if(!quem().on)return;lerDil();lerDel();}
-  window.MutaGestao = { dilPop:dilPop, modo:modo, trocarModo:trocarModo, atualizar:atualizar, comPop:comPop, paraDeliberarHtml:paraDeliberarHtml, decisoesHtml:decisoesHtml, pautaDelibHtml:pautaDelibHtml, naoLidas:function(){var m=leituraNot();return X.app?notificacoes().filter(function(n){return !m[chaveLida(n)];}).length:null;}, abrir: abrir, mostrar: mostrar, pautaPendencias:pautaPendencias,pautaCard:pautaCard, _D: D, _X: X };
+  window.MutaGestao = { pausado:function(){return pausa();}, dilPop:dilPop, modo:modo, trocarModo:trocarModo, atualizar:atualizar, comPop:comPop, paraDeliberarHtml:paraDeliberarHtml, decisoesHtml:decisoesHtml, pautaDelibHtml:pautaDelibHtml, naoLidas:function(){var m=leituraNot();return X.app?notificacoes().filter(function(n){return !m[chaveLida(n)];}).length:null;}, abrir: abrir, mostrar: mostrar, pautaPendencias:pautaPendencias,pautaCard:pautaCard, _D: D, _X: X };
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', iniciar); else iniciar();
 })();

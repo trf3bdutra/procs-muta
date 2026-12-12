@@ -250,6 +250,7 @@
     var S = sessoes3(j), au = (j.ausencias || []).length;
     /* 0.86.3 (pedido do gestor): Decisões (subaba): as decisões a assinar, com urgência primeiro; o Para deliberar saiu do Gabinete */
     /* 12/12/2026 (pedido do gestor): Deliberações = as da pauta (dúvidas, pedidos e votos para liberar, pela pauta escolhida no botão) e as decisões a assinar */
+    if (G.dec && window.MutaGestao && MutaGestao.pausado && MutaGestao.pausado()) { app.innerHTML = topo + '<div class="gbn-delib gbn-dec">' + MutaGestao.decisoesHtml() + '</div>'; return; } /* 0.89.4: pausado por ora */
     if (G.dec) { var MG = window.MutaGestao || {}; app.innerHTML = topo + '<div class="gbn-delib gbn-dec"><h3 class="gbn-dh">Pauta</h3>' + ((MG.pautaDelibHtml && MG.pautaDelibHtml()) || '<p class="muted">Nenhuma dúvida, pedido ou voto para liberar na pauta.</p>') + '<h3 class="gbn-dh">Decisões</h3>' + (MG.decisoesHtml ? MG.decisoesHtml() : '') + '</div>'; return; }
     app.innerHTML = topo +
       secao('gbn-cal', 'Calendário do <em>gabinete.</em>', 'produção por dia', calendario(j) +

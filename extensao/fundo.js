@@ -212,7 +212,11 @@ function relatorio() {
 }
 
 /* notificações do app do gabinete (/api/notificacoes): as novas viram aviso do Chrome; a lista fica para o sino do painel */
+/* 0.89.4 (pedido do gestor de 12/12/2026): Notificações pausadas por ora — sem avisos do app nem do quadro do Desembargador no
+   Chrome e sem o número deles no ícone (as chegadas do Monitoramento seguem). Para retomar, PAUSA_NOT = false (e PAUSA em gestao.js). */
+var PAUSA_NOT = true;
 function lerApp() {
+  if (PAUSA_NOT) { BADGE.app = 0; badge(); return Promise.resolve(); }
   return fetch(SITE + '/api/notificacoes', { credentials: 'include', cache: 'no-store' }).then(function (r) { if (r.status === 401) return null; return r.ok ? r.json() : null; }).then(function (j) {
     if (!j) return;
     var ev = (j.events || []).slice(0, 60), lidas = {}; (j.lidas || []).forEach(function (k) { lidas[k] = 1; });   /* 0.83: o lido do servidor, o mesmo do app */
@@ -320,6 +324,7 @@ function lerCmt(forcar) {
   }).catch(function (e) { return CMTD.v || { erro: String(e && e.message || e) }; });
 }
 function avisarCmt(v) {
+  if (PAUSA_NOT) return Promise.resolve();
   return chrome.storage.local.get('muta-cmt-vistos').then(function (o) {
     var vis = o['muta-cmt-vistos'], primeira = !vis; vis = vis || {};
     var urgAtiva = function (a) { return !!(a && a.urg && a.urg.tipo && !/^Apreciada/i.test(String(a.urg.situacao || ''))); };

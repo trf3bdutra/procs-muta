@@ -4252,3 +4252,11 @@ html[data-tema=escuro] .hb-vc button{background:#10222e;border-color:#1e3747;col
 #gbn-app .gbn-cal-h{margin:0 0 4px!important}
 #gbn-app .gbn-topo{margin:0 0 6px!important}
 /* ===== fim do bloco 0.89.3 ===== */
+
+/* ===== 0.89.4 · Deliberações, Diligências e Notificações pausadas (gestao.js › PAUSA, pausado) ===== */
+.hero-pausa{display:grid;grid-template-columns:auto 1fr;align-items:center;column-gap:10px;row-gap:1px;margin:14px 12px;padding:12px 14px;border:1px dashed #d8cdb2;border-radius:6px;background:#fbfaf6 repeating-linear-gradient(135deg,rgba(120,95,40,.05) 0 1px,transparent 1px 6px)}
+.hero-pausa-i{grid-row:span 2;width:30px;height:30px;display:grid;place-items:center;border-radius:4px;background:#f2ecdf;color:#a57829}
+.hero-pausa b{font:600 9px SFMono-Regular,Consolas,"Liberation Mono",monospace;letter-spacing:.12em;text-transform:uppercase;color:#162831}
+.hero-pausa small{font-size:11px;color:#6b7478}
+html[data-tema=escuro] .hero-pausa{background:#13283a;border-color:#2b4a5c}html[data-tema=escuro] .hero-pausa-i{background:#1e3747}html[data-tema=escuro] .hero-pausa b{color:#ebeff1}html[data-tema=escuro] .hero-pausa small{color:#9fb0b8}
+/* ===== fim do bloco 0.89.4 ===== */

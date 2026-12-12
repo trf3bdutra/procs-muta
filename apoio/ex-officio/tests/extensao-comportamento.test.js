@@ -29,7 +29,7 @@ function apiFalsa(op, sig, extra) {
   };
 }
 /* painel: 'v53' (padrão destes casos) liga o layout anterior; 'pauta' usa o padrão do painel da Pauta (0.82) */
-async function abrir(op, sig, painel, extra) {
+async function abrir(op, sig, painel, extra, opc) {
   const saida = fs.mkdtempSync(path.join(os.tmpdir(), 'hero-comp-'));
   execFileSync('python3', [path.join(ROOT, 'scripts/extensao/previa.py'), '--saida', saida]);
   const responder = apiFalsa(op, sig, extra);
@@ -48,6 +48,8 @@ async function abrir(op, sig, painel, extra) {
   const erros = []; pg.on('pageerror', e => erros.push(e.stack || e.message));
   await pg.addInitScript(() => { window.__abertas = []; const reg = u => { window.__abertas.push(String(u)); return null; }; window.open = reg; const t = () => { try { if (window.chrome && chrome.tabs) chrome.tabs.create = o => reg(o && o.url); } catch (e) {} }; t(); document.addEventListener('DOMContentLoaded', t); });
   await pg.addInitScript(v => { try { if (v) localStorage.setItem('hero-painel', v); else localStorage.removeItem('hero-painel'); } catch (e) {} }, painel === 'pauta' ? '' : 'v53');
+  /* 0.89.4: Deliberações, Diligências e Notificações estão pausadas; os testes desses painéis rodam com a pausa desligada neste navegador */
+  await pg.addInitScript(p => { try { if (p) localStorage.removeItem('hero-pausa'); else localStorage.setItem('hero-pausa', '0'); } catch (e) {} }, !!(opc && opc.pausa));
   await pg.goto('http://127.0.0.1:' + srv.address().port + '/painel/painel.html');
   await pg.waitForFunction(() => window.MutaSessao && window.MutaSessao.estado().estado === 'on', null, { timeout: 15000 });
   /* o "PJe" informa o processo aberto, como o conteudo-pje.js faria */
@@ -846,6 +848,19 @@ test('painel 0.89.1: Repertório com a pesquisa na faixa do pé e Correção com
     await pg.click('#tab-min'); await pg.waitForSelector('#panel-min .mn-ed-h [data-c="lerAutos"]', { timeout: 15000 });
     const y = await pg.$$eval('#panel-min .mn-ed-h :is(select,[data-c="ler"],[data-c="lerAutos"])', L => L.map(e => Math.round(e.getBoundingClientRect().top)));
     assert.ok(Math.max(...y) - Math.min(...y) < 6, 'o pronunciamento, Ler e dos autos na mesma linha: ' + y);
+    assert.deepEqual(P.erros, []);
+  } finally { await P.fim(); }
+});
+
+test('painel 0.89.4: Deliberações, Diligências e Notificações pausadas, sem números', { skip: pular, timeout: 120000 }, async () => {
+  const P = await abrir({ processo: CNJ, origem: {}, triagem: {}, producao: {}, pauta: {}, controles: {} }, { sigilo: '', liberado: true, porque: 'gestor' }, 'pauta', undefined, { pausa: true });
+  try {
+    const { pg } = P;
+    await pg.evaluate(() => MutaAbas.comunicacao()); await pg.waitForSelector('#del-app .hero-pausa', { timeout: 15000 });
+    assert.equal(await pg.$('#del-app .hn2-lst'), null, 'sem a lista das notificações');
+    await pg.click('#tab-dil'); await pg.waitForSelector('#dil-app .hero-pausa', { timeout: 15000 });
+    await pg.click('#tab-cl'); await pg.waitForSelector('#gbn-app .gbn-dec .hero-pausa', { timeout: 15000 });
+    assert.deepEqual(await pg.$$eval('#dil-badge,#del-badge,#urg-badge', L => L.filter(b => !b.hidden).length), 0, 'sem números');
     assert.deepEqual(P.erros, []);
   } finally { await P.fim(); }
 });
