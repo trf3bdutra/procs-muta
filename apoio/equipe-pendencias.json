@@ -4411,7 +4411,25 @@
    "numero": "5033088-11.2026.4.03.0000",
    "sessao": "2026-12-15",
    "stage": "todo"
+  },
+  {
+   "id": "pen-mxjzihn2n9p6",
+   "creator": "",
+   "criadoEm": "2026-12-12T05:38:53.773Z",
+   "_rev": 1,
+   "atualizadoEm": "2026-12-12T05:38:53.773Z",
+   "atualizadoPor": "",
+   "origem": "intercor",
+   "origemChave": "int:2026-12-15:00138719520154036000",
+   "title": "Intercorrência (adiado) · 0013871-95.2015.4.03.6000 · item 173",
+   "description": "Adiado: incluir em nova sessão ou retirar.",
+   "assignee": "Rodrigo",
+   "urgency": "Alta",
+   "dueDate": "",
+   "numero": "0013871-95.2015.4.03.6000",
+   "sessao": "2026-12-15",
+   "stage": "todo"
   }
  ],
- "atualizadoEm": "2026-12-12T03:19:29.444Z"
+ "atualizadoEm": "2026-12-12T05:38:53.773Z"
 }
