@@ -6,7 +6,7 @@
   "arquivo": "acervo/fonte.json",
   "chave": "processo"
  },
- "atualizado_em": "2026-12-12T11:29:42.000Z",
+ "atualizado_em": "2026-12-12T11:30:03.000Z",
  "registros": [
   {
    "processo": "0000011-75.2025.4.03.6000",
@@ -63020,21 +63020,66 @@
    "processo": "5000065-37.2022.4.03.6007",
    "origem": {
     "Sentença - Decisão": "",
-    "Sentença - ID": "",
+    "Sentença - ID": "269164743",
     "Sentença - Honorários": "",
     "Sentença - Custas": "",
     "Sentença - Resultado": "",
     "Sentença - Fundamento": "",
     "Sentença - Providências": "",
-    "Contrarrazões - Situação": "",
+    "Contrarrazões - Situação": "apresentadas",
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-16T18:02:28.528Z",
+    "atualizado_em": "2026-12-12T11:30:03.000Z",
     "Autos - Inteiro teor": "Peça essencial sem texto",
     "Autos - Peças essenciais sem texto": "269164441 (Procuração/Habilitação)",
     "Autos - Extraído em": "2026-12-12",
-    "Autos - Total": "90"
+    "Autos - Total": "90",
+    "Sentença - Data": "2022-10-06",
+    "Origem - Juízo": "1ª Vara Federal de Coxim",
+    "Origem - Valor da causa": "R$ 216.232,89",
+    "Outras peças": [
+     {
+      "tipo": "Petição intercorrente",
+      "ids": "385066263",
+      "data": ""
+     },
+     {
+      "tipo": "Petição intercorrente — Comprovação de custas",
+      "ids": "386389646",
+      "data": ""
+     }
+    ],
+    "Recursos": [
+     {
+      "ids": "269164744",
+      "data": "2022-10-17",
+      "parte": "ILDOMAR CARNEIRO FERNANDES",
+      "teses": "condenar"
+     },
+     {
+      "ids": "269164748",
+      "data": "2022-11-22",
+      "parte": "ILDOMAR CARNEIRO FERNANDES",
+      "pedidos": "FINAIS Assim, REQUER seja julgada totalmente procedente o presente recurso reformando-se a sentença recorrida para que seja a União condenada a restituir todos os valores apresentados na exordial. Subsidiariamente, para que converta o julgamento em diligência a fim de que seja apurado junto aos…"
+     }
+    ],
+    "Contrarrazões": [
+     {
+      "ids": "269164747",
+      "data": "2022-11-22",
+      "parte": "União",
+      "preliminares": "mente. da ausência de pressuposto recursal. inobservância do princípio da dialeticidade",
+      "teses": "centavo em tal negócio",
+      "pedidos": "A. Preliminarmente, não seja conhecido o recurso pela inobservância do princípio da dialeticidade"
+     },
+     {
+      "ids": "269164758",
+      "data": "2022-12-01",
+      "parte": "União",
+      "pedidos": "a União requer seja o recurso autoral improvido, mantendo - se a sentença nos termos das razões acima. Procuradoria - Geral da Fazenda Nacional Procuradoria - Regional da Fazenda Nacional na 3 a Região – PRFN3 Grupo de Atuação Regional Desterritorializada da Defesa - GARD São José dos Campos, 1 de…"
+     }
+    ]
    },
    "triagem": {
     "Urgência": "",
@@ -63048,14 +63093,14 @@
     "Tempest - Prazo legal": "",
     "Tempest - Dobro": "",
     "Tempest - Suspensões": "",
-    "Tipo de Julgamento": "",
+    "Tipo de Julgamento": "Apelação",
     "Hipóteses Monocrática": "",
     "Tempestividade": "",
     "Preparo": "",
     "AJG": "",
     "DPU (controle)": "",
     "Representação": "",
-    "ID da Procuração": "",
+    "ID da Procuração": "312774905",
     "Impedimento / Suspeição": "",
     "Observação do Impedimento": "",
     "Regularidade": "Representação ainda não verificada.",
@@ -63080,7 +63125,15 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Procurações": [
+     {
+      "id": "312774905",
+      "data": "",
+      "validade": "A verificar",
+      "advogados": "FABRÍCIO LEITE CARNEIRO (OAB/MT 21.428-B) · OAB/SP 380.238"
+     }
+    ]
    },
    "producao": {
     "Destino": "",
@@ -81601,21 +81654,40 @@
    "processo": "5000207-51.2025.4.03.6002",
    "origem": {
     "Sentença - Decisão": "",
-    "Sentença - ID": "",
+    "Sentença - ID": "395910619",
     "Sentença - Honorários": "",
     "Sentença - Custas": "",
     "Sentença - Resultado": "",
     "Sentença - Fundamento": "",
     "Sentença - Providências": "",
-    "Contrarrazões - Situação": "",
+    "Contrarrazões - Situação": "apresentadas",
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-16T18:02:28.528Z",
+    "atualizado_em": "2026-12-12T11:30:03.000Z",
     "Autos - Inteiro teor": "Lacunas em peças secundárias",
     "Autos - Peças essenciais sem texto": "",
     "Autos - Extraído em": "2026-12-12",
-    "Autos - Total": "20"
+    "Autos - Total": "20",
+    "Sentença - Data": "2026-05-11",
+    "Origem - Juízo": "1ª Vara Federal de Dourados",
+    "Origem - Valor da causa": "R$ 46.000,00",
+    "Recursos": [
+     {
+      "ids": "395910620",
+      "data": "2026-05-31",
+      "parte": "CARLOS DIONISIO ANGELO"
+     }
+    ],
+    "Contrarrazões": [
+     {
+      "ids": "395910622",
+      "data": "2026-08-03",
+      "parte": "União",
+      "teses": "inexistência de fraude à execução",
+      "pedidos": "An te todo o exposto requer aos Nobres Julgadores sejam apreciadas as contrarrazões do recurso de Apelação , e, no mérito, o desprovimento da apelação para manter integralmente a sentença recorrid a. Dourados /MS , 03 de ag osto de 2026 . PAOLA DEVECHI PICOLI OAB/MS 20.903"
+     }
+    ]
    },
    "triagem": {
     "Urgência": "",
@@ -81629,14 +81701,14 @@
     "Tempest - Prazo legal": "",
     "Tempest - Dobro": "",
     "Tempest - Suspensões": "",
-    "Tipo de Julgamento": "",
+    "Tipo de Julgamento": "Apelação",
     "Hipóteses Monocrática": "",
     "Tempestividade": "",
     "Preparo": "",
     "AJG": "",
     "DPU (controle)": "",
     "Representação": "",
-    "ID da Procuração": "",
+    "ID da Procuração": "395910608",
     "Impedimento / Suspeição": "",
     "Observação do Impedimento": "",
     "Regularidade": "Representação ainda não verificada.",
@@ -81661,7 +81733,15 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Procurações": [
+     {
+      "id": "395910608",
+      "data": "2024-09-03",
+      "validade": "Válida",
+      "advogados": "OAB/MS 20.903"
+     }
+    ]
    },
    "producao": {
     "Destino": "",
@@ -143232,21 +143312,38 @@
    "processo": "5000739-25.2025.4.03.6002",
    "origem": {
     "Sentença - Decisão": "",
-    "Sentença - ID": "",
+    "Sentença - ID": "396592318",
     "Sentença - Honorários": "",
     "Sentença - Custas": "",
     "Sentença - Resultado": "",
     "Sentença - Fundamento": "",
     "Sentença - Providências": "",
-    "Contrarrazões - Situação": "",
+    "Contrarrazões - Situação": "apresentadas",
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-16T18:02:28.528Z",
+    "atualizado_em": "2026-12-12T11:30:03.000Z",
     "Autos - Inteiro teor": "Lacunas em peças secundárias",
     "Autos - Peças essenciais sem texto": "",
     "Autos - Extraído em": "2026-12-12",
-    "Autos - Total": "37"
+    "Autos - Total": "37",
+    "Sentença - Data": "2026-06-22",
+    "Origem - Juízo": "1ª Vara Federal de Dourados",
+    "Recursos": [
+     {
+      "ids": "396592319",
+      "data": "2026-08-12",
+      "teses": "No ensejo, arquivem-se"
+     }
+    ],
+    "Contrarrazões": [
+     {
+      "ids": "396592321",
+      "data": "2026-09-04",
+      "teses": "ausência de previsão legal para o reinício do interstício funcional; distinção jurídica entre progressão funcional, promoção e aceleração da promoção na lei nº 12.772/2012",
+      "pedidos": "requer seja integralmente desprovida a apelação interposta pelo INSTITUTO FEDERAL DE EDUCAÇÃO, CIÊNCIA E TECNOLOGIA DE MATO GROSSO DO SUL – IFMS, mantendo-se integralmente a sentença que reconheceu o direito do Recorrido à progressão funcional para o nível D-302 a partir de 20/10/2019, com a…"
+     }
+    ]
    },
    "triagem": {
     "Urgência": "",
@@ -143260,14 +143357,14 @@
     "Tempest - Prazo legal": "",
     "Tempest - Dobro": "",
     "Tempest - Suspensões": "",
-    "Tipo de Julgamento": "",
+    "Tipo de Julgamento": "Apelação",
     "Hipóteses Monocrática": "",
     "Tempestividade": "",
     "Preparo": "",
     "AJG": "",
     "DPU (controle)": "",
     "Representação": "",
-    "ID da Procuração": "",
+    "ID da Procuração": "396592287",
     "Impedimento / Suspeição": "",
     "Observação do Impedimento": "",
     "Regularidade": "Representação ainda não verificada.",
@@ -143292,7 +143389,15 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Procurações": [
+     {
+      "id": "396592287",
+      "data": "",
+      "validade": "A verificar",
+      "advogados": "OAB/RN 13.922 · OAB/RN 9.568"
+     }
+    ]
    },
    "producao": {
     "Destino": "",
@@ -211250,17 +211355,38 @@
    "processo": "5002221-08.2025.4.03.6002",
    "origem": {
     "Sentença - Decisão": "",
-    "Sentença - ID": "",
+    "Sentença - ID": "398078516",
     "Sentença - Honorários": "",
     "Sentença - Custas": "",
     "Sentença - Resultado": "",
     "Sentença - Fundamento": "",
     "Sentença - Providências": "",
-    "Contrarrazões - Situação": "",
+    "Contrarrazões - Situação": "apresentadas",
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-16T18:02:28.528Z"
+    "atualizado_em": "2026-12-12T11:30:03.000Z",
+    "Sentença - Data": "2026-06-22",
+    "Origem - Juízo": "2ª Vara Federal de Dourados",
+    "Origem - Valor da causa": "R$ 586.000,00",
+    "Recursos": [
+     {
+      "ids": "398078517",
+      "data": "2026-07-06",
+      "parte": "Caixa Econômica Federal",
+      "teses": "mérito – a legalidade abstrata do pronampe não impede o controle judicial da execução contratual\nnecessidade de revisão da evolução do saldo devedor e da produção de prova técnica\nnecessidade de apuração da capitalização dos juros durante o período de carência\nviolação ao dever de transparência e ao ônus probatório da instituição financeira\nfinalidade social do pronampe e da necessidade de interpretação teleológica da lei nº 13.999/2020",
+      "pedidos": "requerem os Apelantes que seja o presente recurso conhe cido e integralmente provido para que seja reformada a sentença recorrida. Aparecido Gomes de Morais Advogado – OAB/MS: 4.38 5 ______________________________________________________________________________________________________________…"
+     }
+    ],
+    "Contrarrazões": [
+     {
+      "ids": "398078521",
+      "data": "2026-09-10",
+      "parte": "Caixa Econômica Federal",
+      "teses": "inexistência de cerceamento de defesa; tema 572 do STJ e da inexistência de perícia automática em todo contrato que utilize a tabela price; legalidade da capitalização dos juros; regularidade da taxa de juros no pronampe; inexistência de prova de que a CEF tenha cobrado encargos além dos contratados; inexistência de abusividade decorrente do fato de terem sido pagas 24 parcelas; ausência de demonstração de anatocismo ilícito; finalidade social do pronampe e da impossibilidade de utilização do princípio para alterar a lei; inexistência de violação ao dever de transparência; impossibilidade de procedência de pedidos condicionados a uma futura perícia; ausência de fundamento para repetição ou compensação de valores; manutenção da sentença por seus próprios fundamentos; honorários recursais",
+      "pedidos": "Seja o recurso de apelação seja conhecido e, no mérito, integralmente desprovido , mantendo-se a sentença que julgou improcedentes os pedidos formulados pelos Apelantes\ns eja rejeitada a alegação de cerceamento de defesa, reconhecendo-se que o julgamento antecipa do foi adequado diante da suficiência da prova documental e da ausência de controvérsia técnica concreta que justificasse a realização de perícia\nseja afastado o pedido de anulação da sentença e de retorno dos autos à origem, uma vez que não houve violaç ão ao contraditório, à ampla defesa ou ao dever constitucional de fundamentação\nseja reconhecida a inexistência de demonstração concreta de abusividade na execução da Cédula de Crédito Bancário, especialmente porque os Apelantes não indicaram qualquer la nçamento, parcela, taxa ou encargo que tenha sido efetivamente aplicado em desconformidade com o contrato ou com a legislação\nseja mantido o reconhecimento da legalidade da capitalização dos juros, desde que expressamente pactuada, conforme orientação co nsolidada do Superior Tribunal de Justiça, bem como seja afastada a tentativa de presumir abusividade apenas em razão da utilização da Tabela Price\nseja mantido o reconhecimento da regularidade da taxa de juros aplicável à operação PRONAMPE, contratada em 30 de dezembro de 2020, dentro do período em que a legislação estabelecia a taxa anual máxima vinculada à SELIC acrescida de 1,25%\nseja mantida a improcedência dos pedidos de recálculo da dívida, restituição ou compensação de valores, diante da inexi stência de demonstração de pagamento indevido\nPor fim, requer-se a manutenção dos ônus sucumbenciais fixados na sentença e a majoração dos honorários advocatícios em grau recursal , na forma do art. 85, § 11, do Código de Processo Civil"
+     }
+    ]
    },
    "triagem": {
     "Urgência": "",
@@ -211274,14 +211400,14 @@
     "Tempest - Prazo legal": "",
     "Tempest - Dobro": "",
     "Tempest - Suspensões": "",
-    "Tipo de Julgamento": "",
+    "Tipo de Julgamento": "Apelação",
     "Hipóteses Monocrática": "",
     "Tempestividade": "",
     "Preparo": "",
     "AJG": "",
     "DPU (controle)": "",
     "Representação": "",
-    "ID da Procuração": "",
+    "ID da Procuração": "398078509",
     "Impedimento / Suspeição": "",
     "Observação do Impedimento": "",
     "Regularidade": "Representação ainda não verificada.",
@@ -211306,7 +211432,21 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Procurações": [
+     {
+      "id": "398078508",
+      "data": "2023-12-05",
+      "validade": "Válida",
+      "advogados": "OAB/PE 21.047 · OAB/SP 186327 · OAB/RN 2313"
+     },
+     {
+      "id": "398078509",
+      "data": "2026-03-05",
+      "validade": "Válida",
+      "advogados": "MARIO AUGUSTO MURIAS DE MENEZES JUNIOR (OAB/DF 149189)"
+     }
+    ]
    },
    "producao": {
     "Destino": "",
@@ -215159,7 +215299,7 @@
    "processo": "5002338-68.2026.4.03.6000",
    "origem": {
     "Sentença - Decisão": "",
-    "Sentença - ID": "",
+    "Sentença - ID": "400515905",
     "Sentença - Honorários": "",
     "Sentença - Custas": "",
     "Sentença - Resultado": "",
@@ -215169,11 +215309,14 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-27T02:48:30.833Z",
+    "atualizado_em": "2026-12-12T11:30:03.000Z",
     "Autos - Inteiro teor": "Lacunas em peças secundárias",
     "Autos - Peças essenciais sem texto": "",
     "Autos - Extraído em": "2026-11-27",
-    "Autos - Total": "38"
+    "Autos - Total": "38",
+    "Sentença - Data": "2026-07-01",
+    "Origem - Juízo": "2ª Vara Federal de Presidente Prudente",
+    "Origem - Valor da causa": "R$ 1.000,00"
    },
    "triagem": {
     "Urgência": "",
@@ -354539,7 +354682,7 @@
    "processo": "5012064-68.2019.4.03.0000",
    "origem": {
     "Sentença - Decisão": "",
-    "Sentença - ID": "",
+    "Sentença - ID": "337566534",
     "Sentença - Honorários": "",
     "Sentença - Custas": "",
     "Sentença - Resultado": "",
@@ -354549,11 +354692,42 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-27T02:48:30.837Z",
+    "atualizado_em": "2026-12-12T11:30:03.000Z",
     "Autos - Inteiro teor": "Peça essencial sem texto",
     "Autos - Peças essenciais sem texto": "61346850 (Documento Comprobatório)",
     "Autos - Extraído em": "2026-11-27",
-    "Autos - Total": "53"
+    "Autos - Total": "53",
+    "Sentença - Data": "2025-09-30",
+    "Origem - Juízo": "2ª Vara Federal de Dourados",
+    "Outras peças": [
+     {
+      "tipo": "Manifestação",
+      "ids": "351514965",
+      "data": ""
+     },
+     {
+      "tipo": "Petição intercorrente — P petição (outras) 3091737568",
+      "ids": "353725628",
+      "data": ""
+     },
+     {
+      "tipo": "Petição intercorrente — P petição (outras) 3128495253",
+      "ids": "359093797",
+      "data": ""
+     },
+     {
+      "tipo": "Petição intercorrente — P petição (outras) 3141729006",
+      "ids": "361059128",
+      "data": ""
+     }
+    ],
+    "Recursos": [
+     {
+      "ids": "339635873",
+      "data": "2025-10-16",
+      "parte": "FUNDAÇÃO NACIONAL DOS POVOS INDÍGENAS - FUNAI."
+     }
+    ]
    },
    "triagem": {
     "Urgência": "",
@@ -376711,7 +376885,7 @@
   {
    "processo": "5021840-48.2026.4.03.0000",
    "origem": {
-    "atualizado_em": "2026-11-28T02:38:13.789Z",
+    "atualizado_em": "2026-12-12T11:30:03.000Z",
     "Sentença - Decisão": "",
     "Sentença - ID": "",
     "Sentença - Honorários": "",
@@ -376726,7 +376900,22 @@
     "Autos - Inteiro teor": "Peça essencial sem texto",
     "Autos - Peças essenciais sem texto": "386693865 (Procuração/substabelecimento com reserva de poderes)",
     "Autos - Extraído em": "2026-11-27",
-    "Autos - Total": "12"
+    "Autos - Total": "12",
+    "Outras peças": [
+     {
+      "tipo": "Petição intercorrente",
+      "ids": "386993135",
+      "data": ""
+     }
+    ],
+    "Recursos": [
+     {
+      "ids": "386693864",
+      "data": "2026-07-16",
+      "teses": "cumprime nto de sentença nº 0006631 - 60.2012.4.03.6000 cm federal II fundo de investimento em direitos creditorios - responsabilidade limitada\nfundo de investimento em direitos creditorios - responsabilidade limitada agravados\npossibilidade de cessão fiduciária\nda prescindibilidade de avaliação das cláusulas contratuais n\nobjeto e constituição da cessão fiduciária\nresolução cjf n.º 822/2023. agravo de instru mento provido.\nda competência para análise do negócio jurídico\nnecessidade de concessão de efeito suspensivo\ndos pedidos",
+      "pedidos": "Em face de todo o exposto, e presentes os requisitos que assim autorizam, REQUER o Agravante:\nO RECEBIMENTO do presente recurso , em ambos os efeitos, a ser regularmente processado, nos termos do Código de Processo Civil\nConcessão de LIMINAR para d eterminar o BLOQUEIO do s precatório s que foram objeto de cessão de crédito, permanecendo retido o valor depositado nos autos , evitando assim o seu levantamento indevido, conforme reza a Resolução nº 9 8 3 /202 6 do CJF que determina o bloqueio do precatório após ser…\nA imediata comunicação ao Juízo a quo , com a requisição das informações necessárias, se for o caso\nA intimação dos Agravados, para responder aos termos do presente recurso\nPede, ainda, que processado regularmente o recurso, NO MÉRITO , seja ao final conhecido e provido, para REFORMAR a r. decisão ora recorrida , para que seja efetuad o a ANOTAÇÃO E REGISTRO d a cess ão e habilitaç ão de crédito em favor de CM FEDERAL II FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS -…\nEm atenção ao princípio da eventualidade, requer o Agravante, caso improvido o presente recurso, seja enfrentada explicitamente a aplicabilidade de todos os dispositivos legais e constitucionais sustentados em defesa da tese ora proposta, para fins de preq uestionamento, em obediência às Súmulas…"
+     }
+    ]
    },
    "triagem": {
     "Urgência": "",
