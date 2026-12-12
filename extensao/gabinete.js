@@ -2433,6 +2433,13 @@ function hpAtrSint(at){var tp=S(V('triagem','Tipo de Julgamento')),cr=[S(V('tria
 function hpAtPainel(){var k=G.hpAtAb;if(!k||!HP_ATS[k])return '';
   var c=k==='carac'?hpCarac()+[['triagem','Assunto detalhado','Assunto detalhado','ad'],['triagem','Alegações','Questões','qs']].filter(function(f){return !!campoModelo(f[0],f[1]);}).map(hpCs).join(''):hpCs(k==='sf'?['triagem','Síntese Fática','Síntese fática','sf']:['triagem','Síntese Processual','Síntese processual','sp']);
   return '<div class="hp-atp" data-at="'+k+'"><div class="hp-atp-h"><b>'+esc(HP_ATS[k])+'</b><button type="button" class="lnk" data-hp-atab="'+k+'">fechar</button></div>'+c+'</div>';}
+/* 12/12/2026 (pedido do gestor) · ao lado do destino: a etapa leva ao julgamento ou ainda é instrução (pendências prévias
+   abertas, ato prévio a proferir ou situação "Pendente" para julgar) */
+function hpRumo(){var pd=snLinhas('pd').filter(function(l){return !/^✓/.test(l);}).length,at=tramiteMapa().passos.filter(function(p){return p.tipo==='ato'&&p.previo&&!p.feito;}).length,pend=/^pendente/i.test(S(V('producao','Destino - Situação')));
+  if(pd||at||pend){var t=[pd?pd+' pendência'+(pd>1?'s':''):'',at?at+' ato'+(at>1?'s':'')+' prévio'+(at>1?'s':''):'',pend&&!pd&&!at?'situação pendente para julgar':''].filter(Boolean).join(' · ');
+    return '<span class="hp-rumo ins" title="Ainda em instrução: '+esc(t)+'">Instrução<i>'+esc(t)+'</i></span>';}
+  if(!S(V('producao','Destino')))return '';
+  return '<span class="hp-rumo jul" title="Sem pendência prévia nem ato prévio a proferir: a etapa leva ao julgamento">Rumo ao julgamento</span>';}
 var hpAt;function hpCabeca(){
   var E=hpEtapas(),FASE=E.fase==='tri'?['Para triagem','Em análise','Para destinar']:E.mono?['Para minuta','Para revisão','Para envio','Para assinatura','Assinada']:['Para minuta','Para correção','Para liberação','Liberado'];
   var classe=fonteVal({fonte:['classe_judicial','Classe']}),abrev=(pjeDoProcesso()?window.MutaPje.classe():'')||S(classe).split(/\s*[\/(-]/)[0];
@@ -2464,7 +2471,7 @@ var hpAt;function hpCabeca(){
       '<label class="hp-urgsw'+(hpUrgOn()?' on':'')+'" title="'+(hpUrgOn()?'Pedido urgente: '+esc(S(V('triagem','Urgência'))||'a indicar')+(S(V('triagem','Urgência - Apreciação'))?' · '+esc(S(V('triagem','Urgência - Apreciação'))):''):'Ligar o pedido urgente (liminar, tutela ou efeito suspensivo)')+'"><input type="checkbox" data-hp-urg'+(hpUrgOn()?' checked':'')+'><i aria-hidden="true"></i>Urgente</label></div>'+
       hpTitulo()+hpDetalhe()+(partes?'<p class="hp-pt">'+SV(IC.pt,12)+'<span>'+esc(partes)+'</span></p>':'')+
       '<div class="hp-atr">'+ATR+'</div></div>'+
-    '<div class="hp-bx hp-et"><div class="hp-eth"><span><i class="hp-eti" aria-hidden="true">'+SV(IC.et,11)+'</i>Etapa:<b class="hp-fase">'+FASE[Math.min(E.n,FASE.length-1)]+'</b></span><span class="hp-et-dest'+(E.fase==='tri'&&!dg0?' vz':'')+'" title="Destino do julgamento">'+SV(IC.et,11)+'<small>Destino</small><b>'+esc(dest)+'</b></span></div><div class="hp-steps">'+et+'</div>'+hpAcPainel()+
+    '<div class="hp-bx hp-et"><div class="hp-eth"><span><i class="hp-eti" aria-hidden="true">'+SV(IC.et,11)+'</i>Etapa:<b class="hp-fase">'+FASE[Math.min(E.n,FASE.length-1)]+'</b></span><span class="hp-et-r">'+hpRumo()+'<span class="hp-et-dest'+(E.fase==='tri'&&!dg0?' vz':'')+'" title="Destino do julgamento">'+SV(IC.et,11)+'<small>Destino</small><b>'+esc(dest)+'</b></span></span></div><div class="hp-steps">'+et+'</div>'+hpAcPainel()+
     /* 0.82.6: na triagem ainda não há minuta nem correção; a pílula é a do responsável pela triagem */
     (E.fase==='tri'?'<div class="hp-pess hp-pess1">'+hpPessoa('Responsável','Responsável','m','origem')+'</div>':'<div class="hp-pess">'+hpPessoa('SERVIDOR','Minuta','m')+hpPessoa('CORRETOR',E.mono?'Revisão':'Correção','c')+'</div>')+'</div>'+
     /* 0.86.7 (pedido do gestor): o Acompanhamento saiu do cabeçalho; fica na faixa do pé (hpDock), com as Anotações */
