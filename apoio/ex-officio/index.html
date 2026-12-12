@@ -2191,7 +2191,7 @@ html[data-theme=dark] #v-pauta.ed #prq .prt-h,html[data-theme=dark] #v-pauta.ed 
 #prq .prt-tb{flex:0 0 auto;margin-left:auto;display:grid;grid-template-columns:auto auto;gap:5px 5px;justify-items:end;align-items:center}
 #prq .prt-tb>.sp{display:none}
 #prq .prt-tb .prt-hb{grid-area:1/1;order:0!important;margin:0!important}#prq .prt-tb .prt-modo{grid-area:1/2;order:0!important}
-#prq .prt-tb .prt-nv{grid-area:2/1;order:0!important}#prq .prt-tb .prt-x{grid-area:2/2;order:0!important}
+#prq .prt-tb .prt-nv{grid-area:1/1;order:0!important}#prq .prt-tb .prt-x{grid-area:1/2;order:0!important}
 #prq .prt-tb .prt-hb,#prq .prt-tb .prt-nv{display:inline-flex;gap:0;border:1px solid var(--el2,var(--line));border-radius:999px;overflow:hidden;background:var(--ew,var(--card))}
 #prq .prt-tb .prt-hb>button,#prq .prt-tb .prt-nv>button{border:0!important;border-radius:0!important;background:transparent!important;height:26px!important;width:auto!important;min-width:30px!important;padding:0 9px!important;display:inline-flex;align-items:center;justify-content:center;gap:5px;color:var(--em,var(--ink));font:600 11.5px var(--font);cursor:pointer}
 #prq .prt-tb .prt-hb>button+button,#prq .prt-tb .prt-nv>button+button{border-left:1px solid var(--el2,var(--line))!important}
@@ -4726,7 +4726,7 @@ function prtMono2(it,secs,o3,ix,V){var c=it.ctl||{},k=S.prt,uon=!!urgDe(it),du=d
   return '<section class="prt pmn2" aria-label="Prontuário da monocrática">'+
    '<div class="pm-caso pc prt-pc'+(uon?' urg-on':'')+'" data-k="'+k+'">'+
     '<div class="pm-top"><span class="pm-fase">'+esc(['Para minuta','Para revisão','Para envio','Para assinatura','Assinada'][ass?4:Math.min(o3,3)]||'')+'</span>'+(dt!=null?'<span class="pm-dt'+(dt>15?' al':'')+'">'+dt+' dia'+(dt===1?'':'s')+' na tarefa<span class="pm-mt"><i style="width:'+dtp+'%"></i></span></span>':'')+
-     '<span class="pm-tb"><button type="button" data-a="ficha" title="Ficha completa do processo" aria-label="Ficha completa do processo">'+pm2Sv('<rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/>',15)+'</button>'+
+     '<span class="pm-tb">'+/* sem o botão Ficha (Prontuário Universal embutido), 12/12/2026 */
      '<button type="button" data-prt="ant" aria-label="Processo anterior" title="Processo anterior"'+(ix>0?'':' disabled')+'>‹</button><button type="button" data-prt="prox" aria-label="Próximo processo" title="Próximo processo"'+(ix>=0&&ix<V.length-1?'':' disabled')+'>›</button><button type="button" data-prt="x" class="prt-x" aria-label="Fechar o prontuário" title="Fechar (Esc)">×</button></span></div>'+
     '<div class="pm-cd">'+
      '<div class="pm-l1"><b class="pm-cnj">'+esc(it.cnj)+'</b>'+pm2Tg2(it.classe,tipoJ(it))+
@@ -4868,7 +4868,7 @@ function prontLateralLegado(){var vp=$('#v-pauta'),el=$('#prq');if(!el)return;
   var chip=function(tx,c){return '<span class="prt-ch'+(c?' '+c:'')+'">'+tx+'</span>';};
   el.innerHTML='<section class="prt" aria-labelledby="prt-t"><div class="prt-h"><span class="prt-ic" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 8h6M9 12h6M9 16h4"/></svg></span>'+
     '<div><h2 id="prt-t">'+($('#v-pauta')._ed?'Prontuário <em>de produção.</em>':'Prontuário de produção')+'</h2><small>'+(mono?'Monocrática'+(((it.ctl||{}).tipoAto)?' · '+esc(it.ctl.tipoAto):''):'Item '+esc(it.item||'—')+' · sessão de '+esc(br(S.ses)))+'</small></div><div class="prt-tb">'+
-    '<span class="pc prt-pc prt-hb" data-k="'+S.prt+'"><button data-a="ficha" aria-label="Ficha completa do processo" title="Ficha completa do processo"><i aria-hidden="true">▤</i><span class="tl">Ficha</span></button></span><span class="sp"></span>'+
+    /* 12/12/2026, pedido do gestor: sem o botão Ficha, que abria o Prontuário Universal embutido (HERO) */'<span class="sp"></span>'+
     '<span class="prt-nv"><button data-prt="ant" aria-label="Processo anterior" title="Processo anterior"'+(ix>0?'':' disabled')+'>‹</button><button data-prt="prox" aria-label="Próximo processo" title="Próximo processo"'+(ix>=0&&ix<V.length-1?'':' disabled')+'>›</button></span><button data-prt="x" class="prt-x" aria-label="Fechar o prontuário" title="Fechar (Esc)">×</button></div></div>'+
     '<div class="prt-id"><b>'+esc(it.cnj)+'</b><small>'+esc([it.assunto,it.classe].filter(Boolean).join(' · '))+'</small><small class="prt-pt" title="'+esc(it.partes||'')+'">'+esc(it.partes||'')+'</small>'+
     (mono?'<div class="prt-chs">'+chip('Minutante <b>'+esc(mins)+'</b>')+chip('Corretor <b>'+esc(cor)+'</b>')+chip('Etapa <b>'+esc(etLbl(et))+'</b>')+chip('Entrega <b>'+(pz?esc(br(pz).slice(0,5))+' · '+esc(quando(pz)):'—')+'</b>',dd!=null&&dd<0&&et==='A fazer'?'al':'')+chip('<b>'+A.length+'</b> alerta'+(A.length===1?'':'s'),A.length?'al':'')+'</div>':'')+'</div>'+
