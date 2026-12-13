@@ -1,6 +1,122 @@
 # Ementário · Tributário
 
-Gerado do índice dos julgados do Relator (1561 julgados, 1213 assuntos). Teses resumidas pelo modelo a partir da ementa: conferir no inteiro teor antes de citar.
+Gerado do índice dos julgados do Relator (2350 julgados, 1685 assuntos). Teses resumidas pelo modelo a partir da ementa: conferir no inteiro teor antes de citar.
+
+## Juízo de retratação. ICMS na base de cálculo do PIS/COFINS. Modulação de efeitos (54)
+- A modulação do RE 574.706 limita o indébito aos recolhimentos feitos a partir de 16/03/2017, para quem ajuizou ou protocolou a discussão depois dessa data. Em mandado de segurança não há verba de sucumbência. — ApelRemNec 0002669-20.2017.4.03.6108, 01/09/2022 · Provido · Tema 69/STF
+-  — ApelRemNec 5003059-61.2020.4.03.6119, 27/08/2022 ·  · Tema 69/STF
+- Contribuintes que discutiam a exclusão do ICMS até 15/03/2017 têm direito à repetição do quinquênio anterior. Quem ajuizou depois, a partir de 16/03/2017, só recupera recolhimentos feitos dessa data em diante. Não há verba de sucumbência em mandado de segurança. — ApelRemNec 5003039-35.2017.4.03.6100, 27/08/2022 · Provido · Tema 69/STF
+- Aplica-se a modulação fixada no RE 574.706. Quem discutiu a exclusão do ICMS até 15/03/2017 tem direito à restituição do quinquênio. Quem discutiu depois só recupera parcelas recolhidas a partir de 16/03/2017. Em mandado de segurança não há condenação em honorários. — ApelRemNec 5000953-34.2018.4.03.6140, 27/08/2022 · Parcialmente provido · Tema 69/STF
+-  — ApelRemNec 5015733-31.2020.4.03.6100, 07/07/2022 ·  · Tema 69/STF
+- Contribuintes que discutiam a exclusão do ICMS até 15/03/2017 têm direito ao indébito do quinquênio prescricional. Os que litigaram depois têm direito apenas às parcelas recolhidas a partir de 16/03/2017. — ApCiv 5000496-41.2017.4.03.6106, 04/07/2022 · Provido · Tema 69/STF
+- Na modulação fixada no RE 574.706, o indébito de ICMS na base do PIS/COFINS limita-se aos recolhimentos feitos a partir de 16/03/2017, para quem ajuizou ou protocolou a discussão após essa data. Ações ajuizadas até 15/03/2017 mantêm a repetição dos recolhimentos do quinquênio prescricional. Na sucumbência, a ré arca com honorários mínimos das faixas aplicáveis sobre a condenação apurada na liquidação.</tese>
+<parameter name="resultado">Provido — ApCiv 5000595-62.2019.4.03.6131, 04/07/2022 ·  · Tema 69/STF
+- Contribuintes que discutiam a exclusão do ICMS antes de 15/03/2017 têm direito à restituição do quinquênio. Os que ajuizaram depois só têm direito a valores recolhidos a partir de 16/03/2017. A ré arca com honorários mínimos sobre a condenação apurada em liquidação.</tese>
+<parameter name="resultado">Parcialmente provido — ApCiv 5005344-40.2018.4.03.6105, 04/07/2022 ·  · Tema 69/STF
+- Contribuintes que discutiam a exclusão do ICMS antes de 15/03/2017 têm direito ao indébito do quinquênio. Os que discutiram depois têm direito apenas aos recolhimentos feitos a partir de 16/03/2017. Sucumbência: a ré arca com honorários mínimos sobre a condenação apurada em liquidação.</tese>
+<parameter name="resultado">Provido — ApCiv 5011907-31.2019.4.03.6100, 04/07/2022 ·  · Tema 69/STF
+- Contribuintes que discutiam a exclusão do ICMS antes de 15/03/2017 têm direito à repetição do quinquênio. Os que ajuizaram depois só recuperam valores recolhidos a partir de 16/03/2017. A ré arca com honorários mínimos sobre a condenação apurada em liquidação.</tese>
+<parameter name="resultado">Parcialmente provido — ApCiv 5009936-51.2019.4.03.6119, 04/07/2022 ·  · Tema 69/STF
+- Os contribuintes que discutiam a exclusão do ICMS da base do PIS/COFINS até 15/03/2017 têm direito à repetição do quinquênio. Quem discutiu depois disso só recupera parcelas recolhidas a partir de 16/03/2017. — ApCiv 5006625-79.2019.4.03.6110, 04/07/2022 · Parcialmente provido · Tema 69/STF
+- Contribuintes que discutiam a exclusão do ICMS até 15/03/2017 têm direito ao indébito do quinquênio prescricional. Os que litigaram depois têm direito apenas às parcelas recolhidas a partir de 16/03/2017. A ré arca com honorários mínimos sobre a condenação apurada na liquidação.</tese>
+<parameter name="resultado">Provido — ApCiv 5000571-55.2019.4.03.6124, 04/07/2022 ·  · Tema 69/STF
+- Contribuintes que discutiam a exclusão do ICMS antes de 15/03/2017 têm direito ao indébito dos cinco anos anteriores. Os que discutiram depois têm direito apenas às parcelas recolhidas a partir de 16/03/2017. Honorários da ré fixados em percentuais mínimos sobre a condenação apurada em liquidação.</tese>
+<parameter name="resultado">Parcialmente provido — ApelRemNec 5004460-30.2017.4.03.6110, 04/07/2022 ·  · Tema 69/STF
+- Os contribuintes que discutiam a exclusão do ICMS até 15/03/2017 têm direito ao indébito do quinquênio prescricional. Quem discutiu depois dessa data tem direito apenas às parcelas recolhidas a partir de 16/03/2017. Na espécie, aplica-se a modulação e a sucumbência fica com a ré, em honorários mínimos sobre a condenação apurada em liquidação.</tese>
+<parameter name="resultado">Provido — ApCiv 5003150-12.2019.4.03.6112, 04/07/2022 ·  · Tema 69/STF
+- Contribuintes que discutiam a exclusão do ICMS da base do PIS/COFINS até 15/03/2017 têm direito à repetição do quinquênio prescricional. Quem ajuizou depois só recupera valores recolhidos a partir de 16/03/2017. Verba honorária fica a cargo da ré, em percentuais mínimos, sobre a condenação apurada em liquidação.</tese>
+<parameter name="resultado">Parcialmente provido — ApelRemNec 5002103-43.2018.4.03.6110, 04/07/2022 ·  · Tema 69/STF
+- Contribuintes que discutiam a exclusão do ICMS da base do PIS/COFINS até 15/03/2017 têm direito ao indébito do quinquênio prescricional. Quem ajuizou depois tem direito apenas às parcelas recolhidas a partir de 16/03/2017. — ApelRemNec 5002148-33.2017.4.03.6126, 04/07/2022 · Parcialmente provido · Tema 69/STF
+- Os contribuintes que discutiram a exclusão do ICMS da base do PIS/COFINS até 15/03/2017 têm direito à repetição do quinquênio anterior ao ajuizamento. Os que discutiram depois dessa data têm direito apenas às parcelas recolhidas a partir de 16/03/2017. A ré arca com honorários mínimos sobre a condenação apurada em liquidação.</tese>
+<parameter name="resultado">Parcialmente provido — ApCiv 5007366-80.2018.4.03.6102, 04/07/2022 ·  · Tema 69/STF
+- Contribuintes que discutiam a exclusão do ICMS da base do PIS/COFINS até 15/03/2017 têm direito ao indébito do quinquênio prescricional. Quem ajuizou depois, a partir de 16/03/2017, tem direito apenas às parcelas recolhidas dessa data em diante. A ré arca com honorários mínimos sobre a condenação apurada em liquidação.</tese>
+<parameter name="resultado">Parcialmente provido — ApCiv 5003136-38.2018.4.03.6120, 04/07/2022 ·  · Tema 69/STF
+-  — ApCiv 5008871-97.2018.4.03.6105, 04/07/2022 ·  · Tema 69/STF
+-  — ApCiv 5015288-81.2018.4.03.6100, 04/07/2022 ·  · Tema 69/STF
+- Contribuintes que discutiam a exclusão do ICMS antes de 15/03/2017 têm direito ao indébito do quinquênio. Os que discutiram depois têm direito apenas aos recolhimentos a partir de 16/03/2017. A ré arca com honorários mínimos sobre a condenação apurada em liquidação.</tese>
+<parameter name="resultado">Provido — ApCiv 5005884-73.2018.4.03.6110, 04/07/2022 ·  · Tema 69/STF
+-  — ApCiv 5000950-74.2020.4.03.6119, 15/03/2022 ·  · Tema 69/STF
+-  — ApelRemNec 5003811-40.2019.4.03.6128, 15/03/2022 ·  · Tema 69/STF
+-  — ApCiv 5004062-93.2020.4.03.6105, 15/03/2022 ·  · Tema 69/STF
+- Contribuintes que discutiam a exclusão do ICMS da base do PIS/COFINS até 15/03/2017 têm direito à restituição do quinquênio. Os que ajuizaram ou protocolaram depois dessa data só recuperam valores recolhidos a partir de 16/03/2017, observada a prescrição quinquenal. Não há verba de sucumbência em mandado de segurança.</tese>
+<parameter name="resultado">Parcialmente provido — ApelRemNec 5007029-06.2019.4.03.6119, 14/02/2022 ·  · Tema 69/STF
+- A modulação do RE 574.706 aplica-se ao caso. O indébito fica limitado aos recolhimentos posteriores a 16/03/2017, salvo ações ajuizadas ou discussões administrativas até 15/03/2017. Em mandado de segurança, não há condenação em honorários.</tese>
+<parameter name="resultado">Provido — ApelRemNec 0001005-51.2017.4.03.6108, 07/02/2022 ·  · Tema 69/STF
+- Contribuintes que discutiram a exclusão do ICMS até 15/03/2017 têm direito ao indébito dos cinco anos anteriores à impetração. Os demais têm direito apenas às parcelas recolhidas a partir de 16/03/2017. Não há condenação em honorários em mandado de segurança. — ApelRemNec 5001369-66.2017.4.03.6130, 07/02/2022 · Parcialmente provido · Tema 69/STF
+-  — ApCiv 5001192-05.2017.4.03.6130, 07/02/2022 ·  · Tema 69/STF
+-  — ApelRemNec 5001728-03.2017.4.03.6102, 07/02/2022 · Provido · Tema 69/STF
+-  — ApCiv 5002291-79.2018.4.03.6128, 07/02/2022 ·  · Tema 69/STF
+- … e mais 24 julgados.
+
+## PIS e Cofins sobre a própria base de cálculo; extensão do RE 574.706 (29)
+- O precedente do RE 574.706, sobre o ICMS, não se estende ao PIS e à Cofins. Não há extensão vinculante sem autorização do STF, e o cálculo por dentro não é vedado para essas contribuições. Embargos rejeitados por inexistência de omissão, contradição, obscuridade ou erro material.</tese>
+<parameter name="resultado">Embargos rejeitados — ApCiv 5000215-18.2022.4.03.6104, 20/03/2023 ·  · Tema 1.233.096/STF, Tema 69/STF
+-  — ApCiv 5005216-78.2022.4.03.6105, 16/02/2023 ·  · Tema 69/STF
+-  — ApCiv 5004551-47.2022.4.03.6110, 16/02/2023 ·  · Tema 1.233.096/STF, Tema 69/STF
+-  — ApCiv 5001684-76.2022.4.03.6144, 16/02/2023 ·  · Tema 1.233.096/STF
+-  — ApCiv 5000215-18.2022.4.03.6104, 16/12/2022 ·  · Tema 69/STF
+-  — ApCiv 5014465-68.2022.4.03.6100, 16/12/2022 ·  · Tema 69/STF
+- O precedente do RE 574.706, sobre o ICMS, não se estende automaticamente às contribuições PIS e Cofins. A inclusão do próprio tributo na base de cálculo pelo "cálculo por dentro" não é vedada pela Constituição, salvo previsão expressa em contrário. — ApCiv 5014140-30.2021.4.03.6100, 16/12/2022 · Desprovido · Tema 69/STF, Tema 1.233/STF
+-  — ApCiv 5000125-89.2022.4.03.6110, 02/12/2022 ·  · Tema 69/STF
+-  — ApCiv 5002314-14.2021.4.03.6130, 07/11/2022 ·  · Tema 69/STF, Tema 1.067/STF
+- O precedente do RE 574.706 sobre o ICMS não se estende às contribuições sociais. A inclusão do PIS e da Cofins na própria base de cálculo, pelo cálculo por dentro, é técnica válida enquanto não houver revisão específica pelo STF. — ApCiv 5001955-36.2022.4.03.6128, 07/11/2022 · Desprovido · Tema 69/STF, Tema 1.067/STF
+- O precedente do RE 574.706 não se estende às contribuições sociais. Os ingressos na receita ou faturamento, ainda que com mero trânsito, integram a base de cálculo do PIS/Cofins, inclusive pelo cálculo por dentro, enquanto não houver revisão ou extensão autorizada pelo STF.</tese>
+<parameter name="resultado">Desprovido — ApCiv 5012378-13.2020.4.03.6100, 07/11/2022 ·  · Tema 1.233.096/STF, Tema 69/STF
+-  — ApCiv 5014985-47.2021.4.03.6105, 07/11/2022 ·  · Tema 69/STF, Tema 1.067/STF
+-  — ApCiv 5022780-22.2021.4.03.6100, 23/09/2022 ·  · Tema 1.233.096/STF, Tema 69/STF
+-  — ApCiv 5023836-90.2021.4.03.6100, 15/09/2022 ·  · Tema 1.233.096/STF
+-  — ApCiv 5001105-60.2022.4.03.6102, 27/08/2022 ·  · Tema 1.233/STF
+- O precedente do RE 574.706 não se estende às contribuições sociais, pois o ICMS não se confunde com PIS e Cofins como parcela da base de cálculo. A técnica do cálculo por dentro é válida, sem vedação constitucional, e não há presunção de sua inconstitucionalidade. — ApelRemNec 5001003-44.2022.4.03.6100, 27/08/2022 · Desprovido · Tema 69/STF
+-  — ApCiv 5001667-77.2021.4.03.6143, 27/08/2022 · Desprovido · Tema 1.233.096/STF, Tema 69/STF
+-  — ApCiv 5003038-10.2020.4.03.6144, 03/06/2022 · Desprovido · Tema 69/STF, Tema 1.067/STF
+-  — ApCiv 5002367-92.2021.4.03.6130, 25/03/2022 ·  · Tema 69/STF, Tema 1.067/STF
+- Os embargos de declaração são rejeitados quando não há omissão, contradição ou obscuridade e a parte busca rediscutir a causa. O precedente do ICMS não se estende ao PIS/COFINS, pois a técnica do "cálculo por dentro" é válida e não há vedação constitucional nesse caso. A retificação do polo ativo segue os dados do processamento em primeiro grau.</tese>
+<parameter name="resultado">Embargos rejeitados — ApCiv 5001289-58.2020.4.03.6143, 25/03/2022 ·  · Tema 69/STF
+-  — ApCiv 5001270-83.2019.4.03.6144, 25/03/2022 ·  · Tema 69/STF
+-  — ApCiv 5020490-68.2020.4.03.6100, 18/02/2022 ·  · Tema 69/STF, Tema 1.067/STF
+-  — ApCiv 5004787-06.2021.4.03.6119, 18/02/2022 · Desprovido · Tema 1.233.096/STF, Tema 69/STF
+- O precedente do ICMS não se estende às contribuições sociais. A inclusão do PIS e da Cofins na própria base de cálculo, pelo cálculo por dentro, não é inconstitucional por extensão automática. Enquanto não houver revisão específica pelo STF, os ingressos da receita ou faturamento não podem ser excluídos com base nesse precedente.</tese>
+<parameter name="resultado">Desprovido — ApCiv 5003264-23.2020.4.03.6109, 18/02/2022 ·  · Tema 69/STF, Tema 1.042/STF
+-  — ApelRemNec 5013997-41.2021.4.03.6100, 18/02/2022 ·  · Tema 69/STF
+-  — ApCiv 5005453-64.2021.4.03.6100, 18/02/2022 ·  · Tema 69/STF
+-  — ApCiv 5002107-45.2020.4.03.6002, 18/02/2022 ·  · Tema 69/STF, Tema 1.273/STF
+-  — ApelRemNec 5025401-26.2020.4.03.6100, 18/02/2022 ·  · Tema 69/STF, Tema 1.067/STF
+-  — ApelRemNec 5009316-28.2021.4.03.6100, 07/02/2022 · Desprovido · Tema 69/STF, Tema 1.067/STF
+
+## PIS e Cofins sobre a própria base de cálculo (cálculo por dentro) (28)
+-  — ApCiv 5000811-48.2022.4.03.6121, 20/03/2023 ·  · Tema 1.233.096/STF
+-  — ApCiv 5020859-91.2022.4.03.6100, 20/03/2023 ·  · Tema 1.233.096/STF, Tema 69/STF
+-  — ApCiv 5023873-20.2021.4.03.6100, 20/03/2023 ·  · Tema 69/STF, Tema 1.093/STF
+- O precedente do ICMS não se estende às contribuições sociais. Enquanto não houver revisão ou extensão expressa pelo STF, a inclusão do PIS e da Cofins na própria base de cálculo, pelo cálculo por dentro, é válida. Não há sobrestamento sem decisão específica nas instâncias ordinárias.</tese>
+<parameter name="resultado">Desprovido — ApCiv 5031442-72.2021.4.03.6100, 20/03/2023 ·  · Tema 69/STF, Tema 1.067/STF
+- O precedente do RE 574.706 não se estende às contribuições sociais, pois ICMS e PIS/Cofins têm naturezas distintas. A técnica do cálculo por dentro é válida, sem vedação constitucional, salvo previsão expressa em contrário. — ApCiv 5002304-45.2022.4.03.6126, 07/11/2022 · Desprovido · Tema 69/STF
+-  — ApCiv 5000267-26.2022.4.03.6100, 27/08/2022 ·  · Tema 69/STF
+-  — ApCiv 5007706-10.2021.4.03.6105, 22/07/2022 ·  · Tema 69/STF
+-  — ApCiv 5001071-91.2022.4.03.6100, 22/07/2022 ·  · Tema 69/STF
+-  — ApelRemNec 5004645-66.2021.4.03.6130, 04/07/2022 ·  · Tema 1.094/STF
+- O precedente do RE 574.706 não se estende às contribuições PIS e Cofins. A inclusão do próprio tributo na base de cálculo pelo "cálculo por dentro" não é vedada pela Constituição, e não há sobrestamento sem determinação expressa nas instâncias ordinárias. — ApelRemNec 5001199-48.2021.4.03.6100, 03/06/2022 · Acórdão mantido · Tema 69/STF, Tema 1.067/STF
+- O precedente do RE 574.706 sobre o ICMS não se estende às contribuições PIS e Cofins. A inclusão do próprio valor dessas contribuições na base de cálculo, pelo cálculo por dentro, não é vedada pela Constituição. Não cabe sobrestamento sem decisão específica de suspensão nas instâncias ordinárias.</tese>
+<parameter name="resultado">Desprovido — ApCiv 5008227-10.2021.4.03.6119, 03/06/2022 ·  · Tema 1.233.096/STF, Tema 69/STF
+-  — ApCiv 5008135-32.2021.4.03.6119, 03/06/2022 ·  · Tema 69/STF
+-  — ApCiv 5002671-54.2021.4.03.6110, 03/06/2022 ·  · Tema 1.233.096/STF, Tema 69/STF
+-  — ApCiv 5010897-97.2020.4.03.6105, 09/05/2022 ·  · Tema 69/STF, Tema 1.067/STF
+- O precedente do RE 574.706 não se estende às contribuições PIS e Cofins. A inclusão do próprio tributo na base de cálculo, pelo cálculo por dentro, é técnica válida enquanto não houver revisão específica pelo STF. Não cabe sobrestamento do feito sem determinação expressa de suspensão.</tese>
+<parameter name="resultado">Desprovido — ApCiv 5021449-39.2020.4.03.6100, 09/05/2022 ·  · Tema 1.042/STF
+- O precedente do RE 574.706, sobre o ICMS, não se estende às contribuições PIS e Cofins. A inclusão dessas contribuições na própria base de cálculo, pelo cálculo por dentro, é técnica válida e não viola a Constituição. — ApCiv 5005321-40.2019.4.03.6144, 25/03/2022 · Desprovido · Tema 69/STF, Tema 1.067/STF
+- O precedente do ICMS não se estende, de forma automática, às contribuições sociais. A inclusão do PIS e da Cofins na própria base de cálculo, pelo cálculo por dentro, é técnica válida e não viola a Constituição nem a lei. Não cabe sobrestamento do feito sem determinação expressa do tribunal.</tese>
+<parameter name="resultado">Desprovido — ApCiv 5002710-72.2021.4.03.6103, 25/03/2022 ·  · Tema 69/STF, Tema 1.067/STF
+-  — ApCiv 5001921-28.2020.4.03.6000, 25/03/2022 ·  · Tema 1.233.096/STF
+-  — ApCiv 5005064-73.2021.4.03.6102, 25/03/2022 ·  · Tema 69/STF, Tema 1.233/STF
+- O precedente do RE 574.706 não se estende às contribuições PIS e Cofins. O cálculo por dentro, que inclui o próprio tributo na base, é técnica válida, salvo vedação constitucional expressa. Não há sobrestamento sem determinação nos termos do artigo 1.035, § 5º, do CPC.</tese>
+<parameter name="resultado">Desprovido — ApCiv 5012217-03.2020.4.03.6100, 25/03/2022 ·  · Tema 69/STF, Tema 1.067/STF
+-  — ApCiv 5020072-67.2019.4.03.6100, 25/03/2022 ·  · Tema 1.233.096/STF, Tema 574/STF
+-  — ApCiv 5019503-32.2020.4.03.6100, 25/03/2022 ·  · Tema 69/STF, Tema 1.067/STF
+-  — ApCiv 5000185-36.2021.4.03.6130, 15/03/2022 ·  · Tema 69/STF, Tema 1.182/STF
+-  — ApCiv 5002172-65.2021.4.03.6144, 18/02/2022 ·  · Tema 1.233.096/STF, Tema 69/STF
+-  — ApCiv 5010793-86.2021.4.03.6100, 18/02/2022 ·  · Tema 69/STF, Tema 1.debate/STF
+- O precedente do ICMS não se estende às contribuições PIS e Cofins. A inclusão do próprio valor dessas contribuições na base de cálculo, pelo cálculo por dentro, é válida. Não há sobrestamento do feito sem determinação expressa do STF. — ApelRemNec 5001711-07.2021.4.03.6108, 18/02/2022 · Desprovido · Tema 69/STF, Tema 1.273/STF
+-  — ApCiv 5000795-25.2021.4.03.6123, 18/02/2022 ·  · Tema 1.233.096/STF, Tema 1.075/STF
+-  — ApCiv 5010210-04.2021.4.03.6100, 07/02/2022 ·  · Tema 69/STF
 
 ## Exclusão do ISS da base de cálculo do PIS/COFINS; embargos de declaração rejeitados (26)
 -  — ApelRemNec 5024029-08.2021.4.03.6100, 29/03/2023 ·  · Tema 69/STF, Tema 1.075/STF
@@ -31,6 +147,49 @@ Gerado do índice dos julgados do Relator (1561 julgados, 1213 assuntos). Teses 
 -  — ApelRemNec 5036360-22.2021.4.03.6100, 07/11/2022 · Embargos rejeitados · Tema 69/STF, Tema 1.075/STF
 - Os embargos de declaração são rejeitados quando não há omissão, contradição ou obscuridade, e buscam apenas rediscutir o mérito. Aplica-se ao ISS, por identidade de razões constitucionais, a tese do RE 574.706 sobre o ICMS, pendente o julgamento do RE 592.616.</tese>
 <parameter name="resultado">Embargos rejeitados — ApelRemNec 5005284-47.2021.4.03.6110, 23/09/2022 ·  · Tema 69/STF
+
+## Exclusão do ISS da base de cálculo do PIS e da COFINS; compensação (24)
+- O ISS não integra a base de cálculo do PIS e da COFINS, por ser simples ingresso financeiro que apenas transita pelo patrimônio do contribuinte. A pendência de modulação de efeitos não impede a aplicação do precedente vinculante. — ApelRemNec 5009274-80.2024.4.03.6000, 08/12/2026 · Parcialmente provido · Tema 118/STF
+-  — ApelRemNec 5009286-94.2024.4.03.6000, 08/12/2026 ·  · Tema 118/STF
+-  — ApelRemNec 5009355-29.2024.4.03.6000, 08/12/2026 · Parcialmente provido · Tema 118/STF
+- O ISS não compõe a base de cálculo do PIS e da COFINS, por identidade de razões com o decidido para o ICMS. Não cabe modulação de efeitos enquanto pende o RE 592.616. A compensação segue a prescrição quinquenal, após o trânsito em julgado, com correção pela Selic.</tese>
+<parameter name="resultado">Parcialmente provido — ApelRemNec 5009391-67.2021.4.03.6100, 02/03/2023 ·  · Tema 69/STF, Tema 118/STF, Tema 265/STJ
+- O ISS não compõe a base de cálculo do PIS e da COFINS, por identidade de razões com o decidido pelo STF para o ICMS. Não cabe modulação com base no RE 574.706 enquanto pendente o RE 592.616. A compensação segue após o trânsito em julgado, com Selic e observância da legislação de regência.</tese>
+<parameter name="resultado">Parcialmente provido — ApelRemNec 5010908-92.2021.4.03.6105, 18/11/2022 ·  · Tema 69/STF, Tema 118/STF
+- Por identidade de razões com o ICMS, o ISS não compõe a base de cálculo do PIS e da COFINS, em regime cumulativo ou não cumulativo. A modulação do Tema 69/STF não se aplica ao ISS enquanto pendente o RE 592.616; a compensação segue após o trânsito em julgado, com Selic.</tese>
+<parameter name="resultado">Parcialmente provido — ApelRemNec 5002821-41.2021.4.03.6108, 18/11/2022 ·  · Tema 69/STF, Tema 118/STF, Tema 265/STJ
+-  — ApelRemNec 5003366-20.2021.4.03.6106, 16/11/2022 ·  · Tema 69/STF, Tema 118/STF, Tema 265/STJ, Tema 118/STJ
+- O ISS não compõe a base de cálculo do PIS e da COFINS, por identidade de razões com o ICMS, nos regimes cumulativo e não cumulativo. A modulação do Tema 69/STF não se aplica ao ISS enquanto pendente o RE 592.616; a compensação observa prescrição quinquenal, trânsito em julgado, taxa Selic e regras do Fisco. — ApelRemNec 5008518-61.2021.4.03.6102, 11/11/2022 · Parcialmente provido · Tema 69/STF, Tema 118/STF, Tema 265/STJ, Tema 118/STJ
+- O ISS não compõe a base de cálculo do PIS e da COFINS, por identidade de razões com o ICMS (Tema 69/STF). A modulação do Tema 69 não se aplica ao ISS enquanto pendente o RE 592.616. A compensação segue a prescrição quinquenal e o trânsito em julgado. — ApelRemNec 5009505-06.2021.4.03.6100, 31/05/2022 · Parcialmente provido · Tema 69/STF, Tema 118/STF, Tema 265/STJ
+- O ISS não compõe a base de cálculo do PIS e da COFINS, por identidade de razões com o decidido no RE 574.706 quanto ao ICMS. A modulação do Tema 69 não se aplica, pois pende o RE 592.616. A compensação segue a prescrição quinquenal, após o trânsito em julgado, com correção pela Selic.</tese>
+<parameter name="resultado">Parcialmente provido — ApelRemNec 5004255-11.2021.4.03.6126, 31/05/2022 ·  · Tema 69/STF, Tema 118/STF, Tema 265/STJ
+- O ISS não compõe a base de cálculo do PIS e da COFINS, por identidade de razões com o decidido no RE 574.706. A modulação do Tema 69 não se aplica ao ISS enquanto pende o RE 592.616. A compensação segue após o trânsito em julgado, com correção pela Selic e observância do art. 74 da Lei 9.430/1996.</tese>
+<parameter name="resultado">Parcialmente provido — ApelRemNec 5004497-48.2021.4.03.6100, 20/05/2022 ·  · Tema 69/STF, Tema 118/STF, Tema 265/STJ
+- O ISS não compõe a base de cálculo do PIS e da COFINS, por identidade de razões com o decidido no RE 574.706. A modulação do Tema 69 não se aplica ao ISS enquanto pendente o RE 592.616, e a compensação segue os limites fixados na sentença, não impugnados.</tese>
+<parameter name="resultado">Parcialmente provido — ApelRemNec 5015422-40.2020.4.03.6100, 19/05/2022 ·  · Tema 69/STF, Tema 118/STF, Tema 265/STJ
+- Por identidade de razões com o RE 574.706, o ISS não compõe a base de cálculo do PIS e da COFINS. A modulação do Tema 69 não se aplica ao ISS enquanto pendente o RE 592.616. A compensação segue o art. 170-A do CTN e o art. 74 da Lei 9.430/1996, após o trânsito em julgado.</tese>
+<parameter name="resultado">Parcialmente provido — ApelRemNec 5001670-66.2020.4.03.6143, 19/05/2022 ·  · Tema 69/STF, Tema 118/STF, Tema 265/STJ
+- O ISS não compõe a base de cálculo do PIS e da COFINS, por identidade de razões com o decidido no RE 574.706. A modulação do Tema 69 não se aplica ao ISS enquanto pende o RE 592.616. A compensação segue a prescrição quinquenal, após o trânsito em julgado, com Selic.</tese>
+<parameter name="resultado">Parcialmente provido — ApelRemNec 5004421-28.2020.4.03.6110, 05/05/2022 ·  · Tema 69/STF, Tema 118/STF, Tema 265/STJ
+- Por identidade de razões com o RE 574.706 (ICMS), o ISS não compõe a base de cálculo do PIS e da COFINS, aplicável ao regime cumulativo e não cumulativo. A modulação do Tema 69 não se aplica ao ISS enquanto pendente o RE 592.616; a compensação segue após o trânsito em julgado, com prescrição quinquenal e Selic.</tese>
+<parameter name="resultado">Parcialmente provido — ApelRemNec 5003293-05.2019.4.03.6143, 29/04/2022 ·  · Tema 69/STF, Tema 118/STF, Tema 265/STJ
+- O ISS não compõe a base de cálculo do PIS e da COFINS, por identidade de razões com o decidido pelo STF no Tema 69. Não há modulação aplicável enquanto pendente o RE 592.616. A compensação segue a prescrição quinquenal e o trânsito em julgado. — ApelRemNec 5023173-44.2021.4.03.6100, 29/04/2022 · Parcialmente provido · Tema 69/STF, Tema 118/STF, Tema 265/STJ
+- Por identidade de razões com o RE 574.706, o ISS não compõe a base de cálculo do PIS e da COFINS, nos regimes cumulativo e não cumulativo. A modulação do Tema 69 não se aplica ao ISS enquanto pendente o RE 592.616. A compensação segue o trânsito em julgado, a prescrição quinquenal e a Selic.</tese>
+<parameter name="resultado">Parcialmente provido — ApelRemNec 5023099-24.2020.4.03.6100, 29/04/2022 ·  · Tema 69/STF, Tema 118/STF, Tema 265/STJ
+- O ISS não compõe a base de cálculo do PIS e da COFINS, por identidade de razões com o decidido para o ICMS. A modulação do Tema 69 não se aplica ao ISS enquanto pendente o RE 592.616. A compensação segue a prescrição quinquenal, após o trânsito em julgado, com Selic e observância da legislação de regência.</tese>
+<parameter name="resultado">Parcialmente provido — ApelRemNec 5016049-15.2018.4.03.6100, 29/04/2022 ·  · Tema 69/STF, Tema 118/STF, Tema 265/STJ
+- Por identidade de razões com o ICMS (Tema 69/STF), o ISS não integra a base de cálculo do PIS e da COFINS, nos regimes cumulativo e não cumulativo. A modulação fixada para o ICMS não se aplica ao ISS enquanto pendente o RE 592.616. A compensação segue a prescrição quinquenal, após o trânsito em julgado, com Selic, observadas as normas vigentes na propositura.</tese>
+<parameter name="resultado">Parcialmente provido — ApelRemNec 5007513-29.2020.4.03.6105, 29/04/2022 ·  · Tema 69/STF, Tema 118/STF, Tema 265/STJ
+- Por identidade de razões com o RE 574.706, o ISS não compõe a base de cálculo do PIS e da COFINS, no regime cumulativo e no não cumulativo. A modulação do Tema 69 não se aplica ao ISS, pendente o RE 592.616. A compensação segue o trânsito em julgado, a prescrição quinquenal e a Selic.</tese>
+<parameter name="resultado">Parcialmente provido — ApelRemNec 5020206-26.2021.4.03.6100, 29/04/2022 ·  · Tema 69/STF, Tema 118/STF, Tema 265/STJ
+- Por identidade de razões com o RE 574.706 (Tema 69/STF), o ISS não compõe a base de cálculo do PIS e da COFINS, nos regimes cumulativo e não cumulativo. A modulação do Tema 69 não se aplica ao ISS enquanto pendente o RE 592.616. A compensação é administrativa, após o trânsito em julgado, observada a prescrição quinquenal e a Selic.</tese>
+<parameter name="resultado">Parcialmente provido — ApelRemNec 5002624-81.2020.4.03.6121, 29/04/2022 ·  · Tema 69/STF, Tema 118/STF, Tema 265/STJ
+- Por identidade de razões com o ICMS, o ISS não compõe a base de cálculo do PIS e da COFINS, em regimes cumulativo e não cumulativo. A modulação do Tema 69 não se aplica ao ISS enquanto pendente o RE 592.616. A compensação segue o trânsito em julgado, a prescrição quinquenal e a taxa Selic.</tese>
+<parameter name="resultado">Parcialmente provido — ApelRemNec 5013716-85.2021.4.03.6100, 29/04/2022 ·  · Tema 69/STF, Tema 118/STF, Tema 265/STJ
+- O ISS não compõe a base de cálculo do PIS e da COFINS, por identidade de razões com o decidido para o ICMS. A modulação do Tema 69 não se aplica ao ISS enquanto pendente o RE 592.616. A compensação segue a prescrição quinquenal, após o trânsito em julgado.</tese>
+<parameter name="resultado">Parcialmente provido — ApCiv 5022901-50.2021.4.03.6100, 29/04/2022 ·  · Tema 69/STF, Tema 118/STF, Tema 265/STJ
+- O ISS não compõe a base de cálculo do PIS e da COFINS, por identidade de razões com o decidido para o ICMS. A modulação do Tema 69 não se aplica ao ISS enquanto pendente o RE 592.616. A compensação segue prescrição quinquenal e trânsito em julgado.</tese>
+<parameter name="resultado">Parcialmente provido — ApelRemNec 5009526-79.2021.4.03.6100, 29/04/2022 ·  · Tema 69/STF, Tema 118/STF, Tema 265/STJ
 
 ## Contribuição previdenciária patronal sobre terço constitucional de férias (24)
 - É legítima a incidência de contribuição social sobre o valor satisfeito a título de terço constitucional de férias. Prejudicada a compensação e recalculada a sucumbência recíproca na proporção do decaimento.</tese>
@@ -66,28 +225,7 @@ Gerado do índice dos julgados do Relator (1561 julgados, 1213 assuntos). Teses 
 - É legítima a incidência de contribuição social sobre o valor satisfeito a título de terço constitucional de férias. Acórdão reformado para reconhecer a exigibilidade, ficando prejudicada a compensação. — ApelRemNec 0001009-61.2013.4.03.6130, 25/05/2023 · Embargos acolhidos · Tema 985/STF
 - É legítima a incidência de contribuição social sobre o valor satisfeito a título de terço constitucional de férias. Acórdão reformado para reconhecer a exigibilidade, com compensação prejudicada. — ApelRemNec 0018301-52.2013.4.03.6100, 25/05/2023 · Retratação exercida · Tema 985/STF
 
-## PIS e Cofins sobre a própria base de cálculo; extensão do RE 574.706 (17)
-- O precedente do RE 574.706, sobre o ICMS, não se estende ao PIS e à Cofins. Não há extensão vinculante sem autorização do STF, e o cálculo por dentro não é vedado para essas contribuições. Embargos rejeitados por inexistência de omissão, contradição, obscuridade ou erro material.</tese>
-<parameter name="resultado">Embargos rejeitados — ApCiv 5000215-18.2022.4.03.6104, 20/03/2023 ·  · Tema 1.233.096/STF, Tema 69/STF
--  — ApCiv 5005216-78.2022.4.03.6105, 16/02/2023 ·  · Tema 69/STF
--  — ApCiv 5004551-47.2022.4.03.6110, 16/02/2023 ·  · Tema 1.233.096/STF, Tema 69/STF
--  — ApCiv 5001684-76.2022.4.03.6144, 16/02/2023 ·  · Tema 1.233.096/STF
--  — ApCiv 5000215-18.2022.4.03.6104, 16/12/2022 ·  · Tema 69/STF
--  — ApCiv 5014465-68.2022.4.03.6100, 16/12/2022 ·  · Tema 69/STF
-- O precedente do RE 574.706, sobre o ICMS, não se estende automaticamente às contribuições PIS e Cofins. A inclusão do próprio tributo na base de cálculo pelo "cálculo por dentro" não é vedada pela Constituição, salvo previsão expressa em contrário. — ApCiv 5014140-30.2021.4.03.6100, 16/12/2022 · Desprovido · Tema 69/STF, Tema 1.233/STF
--  — ApCiv 5000125-89.2022.4.03.6110, 02/12/2022 ·  · Tema 69/STF
--  — ApCiv 5002314-14.2021.4.03.6130, 07/11/2022 ·  · Tema 69/STF, Tema 1.067/STF
-- O precedente do RE 574.706 sobre o ICMS não se estende às contribuições sociais. A inclusão do PIS e da Cofins na própria base de cálculo, pelo cálculo por dentro, é técnica válida enquanto não houver revisão específica pelo STF. — ApCiv 5001955-36.2022.4.03.6128, 07/11/2022 · Desprovido · Tema 69/STF, Tema 1.067/STF
-- O precedente do RE 574.706 não se estende às contribuições sociais. Os ingressos na receita ou faturamento, ainda que com mero trânsito, integram a base de cálculo do PIS/Cofins, inclusive pelo cálculo por dentro, enquanto não houver revisão ou extensão autorizada pelo STF.</tese>
-<parameter name="resultado">Desprovido — ApCiv 5012378-13.2020.4.03.6100, 07/11/2022 ·  · Tema 1.233.096/STF, Tema 69/STF
--  — ApCiv 5014985-47.2021.4.03.6105, 07/11/2022 ·  · Tema 69/STF, Tema 1.067/STF
--  — ApCiv 5022780-22.2021.4.03.6100, 23/09/2022 ·  · Tema 1.233.096/STF, Tema 69/STF
--  — ApCiv 5023836-90.2021.4.03.6100, 15/09/2022 ·  · Tema 1.233.096/STF
--  — ApCiv 5001105-60.2022.4.03.6102, 27/08/2022 ·  · Tema 1.233/STF
-- O precedente do RE 574.706 não se estende às contribuições sociais, pois o ICMS não se confunde com PIS e Cofins como parcela da base de cálculo. A técnica do cálculo por dentro é válida, sem vedação constitucional, e não há presunção de sua inconstitucionalidade. — ApelRemNec 5001003-44.2022.4.03.6100, 27/08/2022 · Desprovido · Tema 69/STF
--  — ApCiv 5001667-77.2021.4.03.6143, 27/08/2022 · Desprovido · Tema 1.233.096/STF, Tema 69/STF
-
-## IRPJ e CSLL sobre taxa Selic em repetição de indébito tributário (17)
+## IRPJ e CSLL sobre taxa Selic em repetição de indébito tributário (23)
 - Não incide IRPJ e CSLL sobre a taxa Selic recebida na repetição de indébito tributário, conforme o Tema 962 do STF. O julgamento pode ocorrer independentemente de trânsito em julgado, pois não houve suspensão nacional do tema.</tese>
 <parameter name="resultado">Parcialmente provido — ApelRemNec 5002152-07.2021.4.03.6134, 10/02/2023 ·  · Tema 962/STF
 - Conforme o RE 1.063.187, não incide IRPJ e CSLL sobre a taxa Selic recebida na repetição de indébito tributário, pois não configura acréscimo patrimonial. Julgamento pode ocorrer independentemente do trânsito em julgado do precedente, pois não houve suspensão determinada pelo relator do RE.</tese>
@@ -114,8 +252,15 @@ Gerado do índice dos julgados do Relator (1561 julgados, 1213 assuntos). Teses 
 <parameter name="resultado">Parcialmente provido — ApelRemNec 5005385-36.2021.4.03.6126, 30/08/2022 ·  · Tema 962/STF
 - Não incide IRPJ e CSLL sobre a taxa Selic recebida na repetição de indébito tributário, por ausência de acréscimo patrimonial. Recurso da Fazenda desprovido e remessa oficial desprovida; apelação do contribuinte parcialmente provida. — ApelRemNec 5021045-51.2021.4.03.6100, 19/08/2022 · Parcialmente provido · Tema 962/STF
 - Não incide IRPJ e CSLL sobre a taxa Selic recebida na repetição de indébito, conforme o entendimento do STF no RE 1.063.187 (Tema 962). Não há suspensão do feito, pois o relator não determinou sobrestamento nacional da matéria. — ApCiv 5019190-37.2021.4.03.6100, 09/08/2022 · Acórdão mantido · Tema 962/STF
+- Os valores da taxa Selic recebidos na repetição de indébito tributário têm natureza indenizatória e recompõem perdas, não havendo acréscimo patrimonial. Por isso não incide IRPJ nem CSLL sobre eles. — ApCiv 5004849-94.2021.4.03.6103, 29/04/2022 · Provido · Tema 962/STF
+- Não incidem IRPJ e CSLL sobre a taxa Selic recebida em repetição de indébito tributário, por não representar acréscimo patrimonial. Aplica-se o entendimento do STF no Tema 962, reconhecido em RE com repercussão geral. — ApCiv 5005302-76.2019.4.03.6130, 28/04/2022 · Provido · Tema 962/STF
+-  — ApCiv 5009800-14.2019.4.03.6100, 28/04/2022 ·  · Tema 962/STF
+- Conforme o Tema 962 do STF, a taxa Selic recebida na repetição de indébito tributário está sujeita à incidência de IRPJ e CSLL. A apelação foi provida para reformar a sentença, com base no artigo 932 do CPC.</tese>
+<parameter name="resultado">Provido — ApCiv 5012588-98.2019.4.03.6100, 12/04/2022 ·  · Tema 962/STF
+- A taxa Selic recebida em repetição de indébito tributário não configura acréscimo patrimonial, por isso não incidem IRPJ e CSLL sobre ela. Mandado de segurança é via adequada para declarar o direito à compensação. — ApelRemNec 5001418-37.2021.4.03.6108, 21/02/2022 · Parcialmente provido · Tema 962/STF
+- É inconstitucional a incidência do IRPJ e da CSLL sobre os valores atinentes à taxa Selic recebidos em razão de repetição de indébito tributário. Decisão monocrática com base no art. 932 do CPC, em aplicação ao precedente do STF. — ApCiv 5021225-67.2021.4.03.6100, 31/01/2022 · Parcialmente provido · Tema 962/STF
 
-## PIS e Cofins sobre a própria base de cálculo; embargos de declaração rejeitados (14)
+## PIS e Cofins sobre a própria base de cálculo; embargos de declaração rejeitados (20)
 -  — ApCiv 5003686-64.2021.4.03.6108, 20/03/2023 ·  · Tema 1.075/STF
 -  — ApCiv 5003316-77.2021.4.03.6143, 20/03/2023 ·  · Tema 69/STF
 -  — ApCiv 5005642-49.2021.4.03.6130, 20/03/2023 ·  · Tema 69/STF
@@ -131,6 +276,160 @@ Gerado do índice dos julgados do Relator (1561 julgados, 1213 assuntos). Teses 
 - O precedente do RE 574.706 não se estende às contribuições sociais PIS e Cofins. A técnica do cálculo por dentro é válida, pois não há vedação constitucional à inclusão do próprio tributo na base de cálculo, salvo a hipótese do artigo 155, § 2º, XI, da Constituição.</tese>
 <parameter name="resultado">Embargos rejeitados — ApelRemNec 5025079-06.2020.4.03.6100, 27/08/2022 ·  · Tema 69/STF
 - O precedente do RE 574.706 não se estende às contribuições sociais. A inclusão do PIS/Cofins em suas próprias bases de cálculo, pelo "cálculo por dentro", não é vedada pela Constituição. Embargos sem omissão, contradição ou obscuridade são rejeitados. — ApelRemNec 5001199-48.2021.4.03.6100, 27/08/2022 · Embargos rejeitados · Tema 69/STF
+-  — ApelRemNec 5006816-86.2021.4.03.6100, 04/07/2022 ·  · Tema 69/STF
+- Os embargos são improcedentes, pois o acórdão enfrentou expressamente a questão. O precedente do ICMS não se estende ao PIS e à Cofins, por se tratar de contribuições distintas, e o cálculo por dentro não é vedado pela Constituição nesse caso. — ApCiv 5011197-40.2021.4.03.6100, 04/07/2022 · Embargos rejeitados · Tema 69/STF
+-  — ApCiv 5005321-40.2019.4.03.6144, 04/07/2022 ·  · Tema 69/STF
+-  — ApCiv 5007364-54.2021.4.03.6119, 03/06/2022 ·  · Tema 69/STF, Tema 1.067/STF
+- Os embargos de declaração são rejeitados quando não há omissão, contradição ou obscuridade, servindo apenas para rediscutir o julgado. O precedente do RE 574.706 não se estende ao PIS/COFINS, que não se confunde com o ICMS, e a inclusão do tributo na própria base de cálculo ("cálculo por dentro") não é vedada pela Constituição.</tese>
+<parameter name="resultado">Embargos rejeitados — ApCiv 5005064-73.2021.4.03.6102, 03/06/2022 ·  · Tema 1.233.096/STF, Tema 69/STF
+- O precedente do RE 574.706 não se estende às contribuições sociais, que integram a receita e o faturamento. A técnica do "cálculo por dentro" não é vedada para o PIS/Cofins, e não há omissão, contradição ou obscuridade a sanar nos embargos.</tese>
+<parameter name="resultado">Embargos rejeitados — ApCiv 5002773-16.2020.4.03.6109, 09/05/2022 ·  · Tema 69/STF
+
+## Exclusão do ICMS da base de cálculo do PIS/COFINS; modulação; indébito e consectários (19)
+- Contribuintes que discutiam a exclusão do ICMS até 15/03/2017 têm eficácia retroativa no quinquênio prescricional. Os que litigaram a partir de 16/03/2017 têm direito apenas às parcelas recolhidas dessa data em diante, observada a prescrição quinquenal. O indébito pode ser compensado na via administrativa, com juros pela Taxa SELIC.</tese>
+<parameter name="resultado">Parcialmente provido — RemNecCiv 5004827-36.2021.4.03.6103, 16/02/2023 ·  · Tema 69/STF
+- Contribuintes que discutiam a exclusão até 15/03/2017 têm direito à repetição dos recolhimentos do quinquênio prescricional. Os que discutiram a partir de 16/03/2017 têm direito apenas às parcelas recolhidas a partir dessa data, observada a prescrição quinquenal.</tese>
+<parameter name="resultado">Parcialmente provido — ApCiv 5001273-16.2020.4.03.6140, 16/12/2022 ·  · Tema 69/STF
+-  — RemNecCiv 5001769-50.2021.4.03.6127, 16/12/2022 ·  · Tema 69/STF
+- Contribuintes que discutiam a matéria até 15/03/2017 têm direito à repetição dos recolhimentos do quinquênio prescricional. Os que ajuizaram ou discutiram depois de 16/03/2017 têm direito apenas às parcelas recolhidas a partir dessa data, com compensação administrativa e juros pela Taxa SELIC. — RemNecCiv 5003200-12.2022.4.03.6119, 23/09/2022 · Desprovido · Tema 69/STF
+- Contribuintes que discutiram a inconstitucionalidade até 15/03/2017 têm direito à restituição dos recolhimentos do quinquênio prescricional. Os que discutiram depois, a partir de 16/03/2017, têm direito apenas às parcelas recolhidas desde então, observada a prescrição quinquenal.</tese>
+<parameter name="resultado">Parcialmente provido — RemNecCiv 5009483-45.2021.4.03.6100, 22/07/2022 ·  · Tema 69/STF
+-  — RemNecCiv 5002490-90.2021.4.03.6130, 03/06/2022 ·  · Tema 69/STF
+-  — ApelRemNec 5002767-38.2019.4.03.6143, 25/05/2022 · Parcialmente provido · Tema 69/STF
+-  — RemNecCiv 5003177-76.2020.4.03.6106, 09/05/2022 ·  · Tema 69/STF
+-  — RemNecCiv 5032411-87.2021.4.03.6100, 09/05/2022 ·  · Tema 69/STF
+-  — RemNecCiv 5002519-30.2021.4.03.6102, 15/03/2022 ·  · Tema 69/STF
+- Contribuintes que discutiam a matéria até 15/03/2017 têm direito à repetição do quinquênio prescricional; os demais, apenas às parcelas recolhidas a partir de 16/03/2017. A compensação ocorre na via administrativa, com incidência exclusiva da Taxa SELIC desde cada recolhimento indevido.</tese>
+<parameter name="resultado">Parcialmente provido — ApelRemNec 5025643-19.2019.4.03.6100, 15/03/2022 ·  · Tema 69/STF
+-  — RemNecCiv 5001853-93.2021.4.03.6113, 15/03/2022 ·  · Tema 69/STF
+-  — RemNecCiv 5005416-78.2020.4.03.6130, 15/03/2022 ·  · Tema 69/STF
+-  — RemNecCiv 5003245-08.2020.4.03.6112, 15/03/2022 · Parcialmente provido · Tema 69/STF
+-  — RemNecCiv 5001539-62.2021.4.03.6109, 18/02/2022 ·  · Tema 69/STF
+-  — RemNecCiv 5004000-28.2021.4.03.6102, 18/02/2022 · Parcialmente provido · Tema 69/STF
+-  — ApCiv 5002825-39.2020.4.03.6100, 07/02/2022 ·  · Tema 69/STF
+-  — RemNecCiv 5002707-14.2021.4.03.6105, 07/02/2022 ·  · Tema 69/STF
+-  — RemNecCiv 5015696-67.2021.4.03.6100, 07/02/2022 ·  · Tema 69/STF
+
+## ICMS na base de cálculo do PIS e da COFINS; modulação dos efeitos em juízo de retratação (17)
+- Contribuintes que discutiam a exclusão do ICMS antes de 15/03/2017 têm direito ao indébito do quinquênio prescricional. Os que discutiram depois têm direito apenas aos recolhimentos a partir de 16/03/2017. Sucumbência: a ré arca com honorários em percentuais mínimos sobre a condenação apurada em liquidação.</tese>
+<parameter name="resultado">Provido — ApCiv 5003444-71.2017.4.03.6100, 04/07/2022 ·  · Tema 69/STF
+- Contribuintes que discutiram a exclusão do ICMS da base do PIS/COFINS até 15/03/2017 têm direito ao indébito do quinquênio prescricional. Quem ajuizou ou requereu depois de 16/03/2017 tem direito apenas aos recolhimentos feitos a partir dessa data. Sucumbência: a ré arca com honorários mínimos sobre a condenação apurada em liquidação.</tese>
+<parameter name="resultado">Parcialmente provido — ApCiv 5000139-62.2017.4.03.6138, 04/07/2022 ·  · Tema 69/STF
+- Contribuintes que discutiam a exclusão do ICMS da base do PIS/COFINS até 15/03/2017 têm direito ao indébito do quinquênio. Os que discutiram depois têm direito apenas aos recolhimentos a partir de 16/03/2017. Sucumbência fixada em favor do contribuinte, com a ré arcando com honorários mínimos sobre a condenação.</tese>
+<parameter name="resultado">Parcialmente provido — ApCiv 5003908-40.2019.4.03.6128, 04/07/2022 ·  · Tema 69/STF
+- Contribuintes que discutiam a exclusão do ICMS da base do PIS/COFINS até 15/03/2017 têm direito à repetição do quinquênio. Os que discutiram depois têm direito somente às parcelas recolhidas a partir de 16/03/2017, observada a prescrição quinquenal.</tese>
+<parameter name="resultado">Parcialmente provido — ApCiv 5004268-15.2017.4.03.6105, 04/07/2022 ·  · Tema 69/STF
+- Os contribuintes que discutiam a exclusão do ICMS antes de 15/03/2017 têm direito ao indébito do quinquênio prescricional. Os que litigaram depois têm direito somente às parcelas recolhidas a partir de 16/03/2017. A sucumbência fica com a ré, em honorários mínimos sobre a condenação apurada em liquidação.</tese>
+<parameter name="resultado">Provido — ApCiv 5005110-31.2018.4.03.6114, 04/07/2022 ·  · Tema 69/STF
+- Contribuintes que discutiam a exclusão do ICMS antes de 15/03/2017 têm direito ao indébito do quinquênio; os demais, apenas às parcelas recolhidas a partir de 16/03/2017. Honorários ficam a cargo da ré, em percentuais mínimos, sobre a condenação apurada em liquidação.</tese>
+<parameter name="resultado">Parcialmente provido — ApCiv 5005770-52.2019.4.03.6126, 04/07/2022 ·  · Tema 69/STF
+- Contribuintes que discutiam a exclusão do ICMS antes de 15/03/2017 têm direito ao indébito dos cinco anos anteriores. Os que discutiram depois têm direito apenas aos recolhimentos feitos a partir de 16/03/2017. Sucumbência fica com a ré, em percentuais mínimos sobre a condenação apurada em liquidação.</tese>
+<parameter name="resultado">Provido — ApCiv 5000722-33.2018.4.03.6002, 04/07/2022 ·  · Tema 69/STF
+- Contribuintes que discutiam a exclusão do ICMS antes de 15/03/2017 têm direito ao indébito do quinquênio. Os que discutiram depois têm direito apenas às parcelas recolhidas a partir de 16/03/2017. Na sucumbência, a ré arca com honorários em percentuais mínimos sobre a condenação apurada na liquidação.</tese>
+<parameter name="resultado">Parcialmente provido — ApCiv 5000908-60.2017.4.03.6109, 04/07/2022 ·  · Tema 69/STF
+- Contribuintes que discutiam a exclusão do ICMS da base do PIS/COFINS até 15/03/2017 têm direito ao indébito do quinquênio. Os que ajuizaram depois só recuperam parcelas recolhidas a partir de 16/03/2017, respeitada a prescrição quinquenal.</tese>
+<parameter name="resultado">Provido — ApCiv 5009112-92.2019.4.03.6119, 04/07/2022 ·  · Tema 69/STF
+- Contribuintes que discutiam a exclusão do ICMS até 15/03/2017 têm direito à repetição dos recolhimentos do quinquênio prescricional. Os demais têm direito apenas às parcelas recolhidas a partir de 16/03/2017, observada a prescrição quinquenal.</tese>
+<parameter name="resultado">Parcialmente provido — ApCiv 5010509-89.2019.4.03.6119, 04/07/2022 ·  · Tema 69/STF
+- Contribuintes que discutiam a exclusão do ICMS antes de 15/03/2017 têm direito ao indébito do quinquênio prescricional. Quem discutiu depois, a partir de 16/03/2017, tem direito apenas às parcelas recolhidas dessa data em diante. Em caso de decaimento, a ré arca com honorários mínimos sobre a condenação apurada em liquidação.</tese>
+<parameter name="resultado">Provido — ApCiv 5013038-60.2018.4.03.6105, 04/07/2022 ·  · Tema 69/STF
+- Contribuintes que discutiam a exclusão do ICMS da base do PIS/COFINS até 15/03/2017 têm direito à restituição do quinquênio prescricional. Quem ajuizou depois, a partir de 16/03/2017, tem direito apenas aos recolhimentos posteriores a essa data. Sucumbência: a ré arca com honorários mínimos sobre a condenação apurada em liquidação.</tese>
+<parameter name="resultado">Parcialmente provido — ApCiv 5015846-87.2017.4.03.6100, 04/07/2022 ·  · Tema 69/STF
+- Contribuintes que discutiam a exclusão do ICMS antes de 15/03/2017 têm direito ao indébito do quinquênio prescricional. Quem discutiu depois tem direito apenas às parcelas recolhidas a partir de 16/03/2017. Sucumbência fica a cargo da União, em honorários mínimos sobre a condenação apurada na liquidação.</tese>
+<parameter name="resultado">Provido — ApCiv 5013985-66.2017.4.03.6100, 04/07/2022 ·  · Tema 69/STF
+- Contribuintes que discutiam a exclusão do ICMS antes de 15/03/2017 têm direito ao indébito do quinquênio prescricional. Os que ajuizaram depois têm direito apenas a recolhimentos a partir de 16/03/2017. Sucumbência fica com a ré, em honorários mínimos sobre a condenação apurada em liquidação.</tese>
+<parameter name="resultado">Parcialmente provido — ApCiv 5017730-20.2018.4.03.6100, 04/07/2022 ·  · Tema 69/STF
+- Contribuintes que discutiam a exclusão do ICMS da base do PIS/COFINS até 15/03/2017 têm direito à repetição do quinquênio prescricional. Os que litigaram depois têm direito apenas aos recolhimentos a partir de 16/03/2017. Na sucumbência, a ré arca com honorários em percentuais mínimos sobre a condenação apurada em liquidação.</tese>
+<parameter name="resultado">Provido — ApCiv 5002764-91.2019.4.03.6108, 04/07/2022 ·  · Tema 69/STF
+- Contribuintes que discutiam a exclusão do ICMS da base do PIS/COFINS até 15/03/2017 têm direito ao indébito do quinquênio. Os que ajuizaram depois só recuperam valores recolhidos a partir de 16/03/2017. Em juízo de retratação, a sucumbência segue a modulação, com honorários mínimos da ré sobre a condenação apurada em liquidação.</tese>
+<parameter name="resultado">Provido — ApCiv 5007611-70.2018.4.03.6109, 04/07/2022 ·  · Tema 69/STF
+- Contribuintes que discutiram a exclusão do ICMS da base do PIS/COFINS até 15/03/2017 têm direito ao indébito do quinquênio. Os que litigaram depois têm direito apenas às parcelas recolhidas a partir de 16/03/2017. Sucumbência fica a cargo da ré, em honorários mínimos sobre a condenação.</tese>
+<parameter name="resultado">Provido — ApCiv 5002880-03.2020.4.03.6128, 04/07/2022 ·  · Tema 69/STF
+
+## Exclusão do ISS da base de cálculo do PIS e da COFINS; compensação e restituição (13)
+- O ISS não compõe a base de cálculo do PIS e da COFINS, por identidade de razões com o decidido para o ICMS. A modulação do Tema 69/STF não se aplica, e a compensação segue a prescrição quinquenal após o trânsito em julgado, com correção pela Selic.</tese>
+<parameter name="resultado">Parcialmente provido — ApelRemNec 5001314-37.2021.4.03.6143, 19/12/2022 ·  · Tema 69/STF, Tema 118/STF, Tema 265/STJ, Tema 118/STJ
+- O ISS não compõe a base de cálculo do PIS e da COFINS, por identidade de razões com o decidido para o ICMS. Não se aplica a modulação do Tema 69 ao ISS, pendente o RE 592.616; a compensação observa prescrição quinquenal e trânsito em julgado.</tese>
+<parameter name="resultado">Parcialmente provido — ApelRemNec 5023065-15.2021.4.03.6100, 18/11/2022 ·  · Tema 69/STF, Tema 118/STF, Tema 265/STJ
+- O ISS não compõe a base de cálculo do PIS e da COFINS, por identidade de razões com o decidido para o ICMS. A modulação do Tema 69/STF não se aplica ao ISS enquanto pender o RE 592.616; a compensação observa prescrição quinquenal e trânsito em julgado, com Selic, cabendo ao Fisco a verificação administrativa.</tese>
+<parameter name="resultado">Parcialmente provido — ApelRemNec 5015327-10.2020.4.03.6100, 11/11/2022 ·  · Tema 69/STF, Tema 118/STF, Tema 118/STJ, Tema 265/STJ
+- O ISS não compõe a base de cálculo do PIS e da COFINS, por identidade de razões com o decidido para o ICMS. A modulação do Tema 69 não se aplica ao ISS enquanto pendente o RE 592.616; a compensação segue o regime do Tema 265 do STJ, com Selic, e a restituição observa o regime de precatórios.</tese>
+<parameter name="resultado">Parcialmente provido — ApelRemNec 5012078-51.2020.4.03.6100, 15/09/2022 ·  · Tema 69/STF, Tema 118/STF, Tema 265/STJ, Tema 118/STJ
+- O ICMS não compõe a base de cálculo do PIS e da COFINS, entendimento estendido ao ISS por identidade de razões. A modulação do Tema 69/STF não se aplica ao ISS enquanto pendente o RE 592.616, e a compensação segue a sentença, a partir de 15/03/2017. — ApelRemNec 5006316-20.2021.4.03.6100, 08/09/2022 · Parcialmente provido · Tema 69/STF, Tema 118/STF, Tema 265/STJ, Tema 118/STJ
+- O ISS não compõe a base de cálculo do PIS e da COFINS, por identidade de razões com o decidido para o ICMS. A modulação do Tema 69/STF não se aplica ao ISS enquanto pendente o RE 592.616; a compensação observa a prescrição da sentença e a Selic. — ApelRemNec 5023657-59.2021.4.03.6100, 08/09/2022 · Parcialmente provido · Tema 69/STF, Tema 118/STF, Tema 118/STJ, Tema 265/STJ
+- O ISS não compõe a base de cálculo do PIS e da COFINS, por identidade de razões com o decidido para o ICMS, aplicável ao regime cumulativo e ao não cumulativo. A modulação do Tema 69 não se aplica, pois pende o RE 592.616; a compensação observa prescrição quinquenal e trânsito em julgado. — ApelRemNec 5004314-96.2021.4.03.6126, 31/08/2022 · Parcialmente provido · Tema 69/STF, Tema 118/STF, Tema 265/STJ, Tema 118/STJ
+- O ISS não compõe a base de cálculo do PIS e da COFINS, por identidade de razões com o entendimento do STF sobre o ICMS. A modulação do Tema 69 não se aplica ao ISS enquanto pendente o RE 592.616; a compensação segue a prescrição quinquenal e a Selic após o trânsito em julgado. — ApCiv 5005940-04.2021.4.03.6110, 30/08/2022 · Parcialmente provido · Tema 69/STF, Tema 118/STF, Tema 265/STJ
+-  — ApelRemNec 5012746-56.2019.4.03.6100, 10/08/2022 · Parcialmente provido · Tema 69/STF, Tema 118/STF, Tema 265/STJ
+- O ISS não compõe a base de cálculo do PIS e da COFINS, por identidade de razões com o decidido para o ICMS, nos regimes cumulativo e não cumulativo. A modulação do Tema 69/STF não se aplica ao ISS enquanto pendente o RE 592.616; a restituição observa precatórios e a compensação observa o art. 170-A do CTN.</tese>
+<parameter name="resultado">Parcialmente provido — ApCiv 5001564-39.2020.4.03.6100, 05/07/2022 ·  · Tema 69/STF, Tema 118/STF, Tema 265/STJ
+- O ISS não compõe a base de cálculo do PIS e da COFINS, por identidade de razões com o decidido para o ICMS. Afastada a modulação do Tema 69/STF e aguardado o RE 592.616. Compensação admitida após o trânsito em julgado, com correção pela Selic. — ApCiv 5002806-84.2021.4.03.6104, 05/07/2022 · Parcialmente provido · Tema 69/STF, Tema 118/STF, Tema 265/STJ
+- O ISS não compõe a base de cálculo do PIS e da COFINS, por identidade de razões com o decidido no RE 574.706. A modulação do Tema 69 não se aplica ao ISS, e o cálculo do indébito aguarda o desfecho do RE 592.616. A compensação segue a prescrição quinquenal, após o trânsito em julgado, com Selic.</tese>
+<parameter name="resultado">Parcialmente provido — ApelRemNec 5015508-11.2020.4.03.6100, 05/07/2022 ·  · Tema 69/STF, Tema 118/STF, Tema 265/STJ
+-  — ApCiv 5011516-42.2020.4.03.6100, 29/04/2022 ·  · Tema 69/STF, Tema 118/STF, Tema 265/STJ
+
+## PIS e COFINS sobre a própria base de cálculo (cálculo por dentro) (12)
+-  — ApCiv 5000125-89.2022.4.03.6110, 23/09/2022 ·  · Tema 69/STF, Tema 1.067/STF
+-  — ApCiv 5018548-64.2021.4.03.6100, 27/08/2022 ·  · Tema 69/STF, Tema 1.233/STF
+- O precedente do RE 574.706, sobre o ICMS, não se estende às contribuições PIS e COFINS. A inclusão do PIS/COFINS em sua própria base de cálculo, pelo cálculo por dentro, não viola os conceitos constitucional e legal de receita ou faturamento. — ApCiv 5003683-06.2021.4.03.6110, 22/07/2022 · Desprovido · Tema 69/STF, Tema 1.095/STF
+-  — ApCiv 5023403-86.2021.4.03.6100, 22/07/2022 ·  · Tema 69/STF
+-  — ApCiv 5004793-77.2021.4.03.6130, 22/07/2022 · Desprovido · Tema 69/STF, Tema 1.233/STF
+-  — ApCiv 5012057-60.2020.4.03.6105, 03/06/2022 ·  · Tema 69/STF, Tema 1.067/STF
+- O precedente do RE 574.706 não se estende às contribuições PIS e COFINS, que integram a receita e o faturamento. A técnica do cálculo por dentro é válida, salvo vedação constitucional expressa, e não há efeito vinculante de extensão enquanto a Suprema Corte não a autorizar. — ApelRemNec 5025079-06.2020.4.03.6100, 03/06/2022 · Outro · Tema 1.233.096/STF
+-  — ApCiv 5009748-87.2021.4.03.6119, 25/05/2022 ·  · Tema 69/STF, Tema 1.067/STF
+- O precedente do ICMS não se estende às contribuições PIS e COFINS. A inclusão do próprio tributo na base de cálculo, pelo cálculo por dentro, é técnica válida e não viola a Constituição, salvo previsão expressa em contrário. — ApCiv 5021409-23.2021.4.03.6100, 25/05/2022 · Desprovido · Tema 69/STF, Tema 1.024/STF
+-  — ApCiv 5007364-54.2021.4.03.6119, 09/05/2022 ·  · Tema 1.233/STF, Tema 69/STF
+- O entendimento do RE 574.706 sobre o ICMS não se estende às contribuições PIS e COFINS. A inclusão do próprio tributo na base de cálculo, pelo cálculo por dentro, não é vedada pela Constituição. Enquanto não houver decisão específica do STF, não cabe a exclusão. — ApCiv 5004924-61.2020.4.03.6106, 07/02/2022 · Desprovido · Tema 69/STF, Tema 1.233.096/STF
+-  — ApCiv 5013318-41.2021.4.03.6100, 07/02/2022 ·  · Tema 69/STF, Tema 1.067/STF
+
+## ICMS na base de cálculo do PIS e da COFINS; modulação de efeitos em juízo de retratação (11)
+- Contribuintes que discutiam a exclusão do ICMS da base do PIS/COFINS até 15/03/2017 têm direito ao indébito do quinquênio prescricional. Quem ajuizou depois tem direito apenas às parcelas recolhidas a partir de 16/03/2017. Sucumbência da ré fixada em percentuais mínimos sobre a condenação apurada em liquidação.</tese>
+<parameter name="resultado">Provido — ApCiv 5002975-46.2018.4.03.6114, 04/07/2022 ·  · Tema 69/STF
+-  — ApCiv 5005826-85.2018.4.03.6105, 04/07/2022 ·  · Tema 69/STF
+-  — ApCiv 5000290-25.2020.4.03.6105, 04/07/2022 ·  · Tema 69/STF
+- Contribuintes que discutiram a exclusão do ICMS antes de 15/03/2017 têm direito ao indébito do quinquênio. Os que litigaram depois só recuperam valores recolhidos a partir de 16/03/2017. Sucumbência fica com a ré, em honorários mínimos sobre a condenação apurada em liquidação. — ApCiv 5000582-53.2019.4.03.6102, 04/07/2022 · Parcialmente provido · Tema 69/STF
+- Contribuintes que discutiam a exclusão do ICMS da base do PIS/COFINS até 15/03/2017 têm direito ao indébito do quinquênio. Os que ajuizaram depois só recuperam parcelas recolhidas a partir de 16/03/2017. Sucumbência fica a cargo da ré, com honorários mínimos sobre a condenação apurada em liquidação.</tese>
+<parameter name="resultado">Parcialmente provido — ApCiv 5006108-13.2020.4.03.6119, 04/07/2022 ·  · Tema 69/STF
+- Contribuintes que discutiam a exclusão do ICMS antes de 15/03/2017 têm direito ao indébito do quinquênio prescricional. Os que ajuizaram depois só recuperam valores recolhidos a partir de 16/03/2017. Sucumbência fica a cargo da ré, em honorários mínimos sobre a condenação apurada em liquidação.</tese>
+<parameter name="resultado">Provido — ApCiv 5008319-98.2019.4.03.6105, 04/07/2022 ·  · Tema 69/STF
+-  — ApCiv 5026356-62.2017.4.03.6100, 04/07/2022 ·  · Tema 69/STF
+-  — ApCiv 5027215-44.2018.4.03.6100, 04/07/2022 ·  · Tema 69/STF
+-  — ApCiv 5002444-06.2017.4.03.6110, 04/07/2022 ·  · Tema 69/STF
+-  — ApCiv 5002915-94.2019.4.03.6128, 04/07/2022 ·  · Tema 69/STF
+-  — ApCiv 5006078-40.2017.4.03.6100, 04/07/2022 ·  · Tema 69/STF
+
+## ICMS na base de cálculo do PIS/COFINS; modulação de efeitos em juízo de retratação (11)
+-  — ApCiv 5011445-74.2019.4.03.6100, 04/07/2022 ·  · Tema 69/STF
+- Os contribuintes que discutiam a exclusão do ICMS da base do PIS/COFINS até 15/03/2017 têm direito à repetição do quinquênio. Os que litigaram depois têm direito apenas aos recolhimentos a partir de 16/03/2017. Com a modulação, a sucumbência é recíproca e deve ser calculada na liquidação, em proporção aos meses em que cada parte venceu.</tese>
+<parameter name="resultado">Parcialmente provido — ApCiv 5011317-25.2017.4.03.6100, 04/07/2022 ·  · Tema 69/STF
+- Contribuintes que discutiam a exclusão do ICMS da base do PIS/COFINS até 15/03/2017 têm direito à repetição do quinquênio; os demais, apenas aos recolhimentos a partir de 16/03/2017. A modulação aplica-se ao ICMS-ST. A ré arca integralmente com a verba honorária, em percentuais mínimos sobre a condenação apurada em liquidação.</tese>
+<parameter name="resultado">Parcialmente provido — ApelRemNec 5005926-21.2019.4.03.6100, 04/07/2022 ·  · Tema 69/STF
+-  — ApCiv 5000599-14.2018.4.03.6106, 04/07/2022 ·  · Tema 69/STF
+- Contribuintes que discutiam a exclusão do ICMS da base do PIS/COFINS até 15/03/2017 têm direito ao indébito dos cinco anos anteriores. Quem ajuizou ou discutiu depois de 16/03/2017 só recupera valores recolhidos a partir dessa data. A ré arca apenas com honorários mínimos sobre a condenação apurada em liquidação.</tese>
+<parameter name="resultado">Parcialmente provido — ApCiv 5003542-79.2019.4.03.6102, 04/07/2022 ·  · Tema 69/STF
+- Contribuintes que discutiam a exclusão do ICMS antes de 15/03/2017 têm direito ao indébito do quinquênio. Os demais têm direito apenas às parcelas recolhidas a partir de 16/03/2017. Sucumbência fixada à ré, em percentual mínimo sobre a condenação apurada em liquidação.</tese>
+<parameter name="resultado">Provido — ApCiv 5023179-90.2017.4.03.6100, 04/07/2022 ·  · Tema 69/STF
+-  — ApCiv 5001668-44.2019.4.03.6107, 04/07/2022 ·  · Tema 69/STF
+-  — ApelRemNec 5003502-74.2017.4.03.6100, 15/03/2022 ·  · Tema 69/STF
+-  — ApCiv 5004982-32.2019.4.03.6128, 07/02/2022 ·  · Tema 69/STF
+-  — ApCiv 5004951-67.2017.4.03.6100, 07/02/2022 ·  · Tema 69/STF
+-  — ApCiv 5025155-64.2019.4.03.6100, 07/02/2022 ·  · Tema 69/STF
+
+## Exclusão do ISS da base de cálculo do PIS e da COFINS em mandado de segurança (10)
+- O ISS não compõe a base de cálculo do PIS e da COFINS, por identidade de razões com o decidido no Tema 69/STF. A modulação do Tema 69 não se aplica ao ISS enquanto pendente o RE 592.616. A compensação segue a prescrição quinquenal, após o trânsito em julgado, com correção pela Selic.</tese>
+<parameter name="resultado">Parcialmente provido — ApelRemNec 5023969-35.2021.4.03.6100, 02/03/2023 ·  · Tema 69/STF, Tema 118/STF, Tema 265/STJ
+- O ISS não compõe a base de cálculo do PIS e da COFINS, aplicando-se a mesma lógica firmada para o ICMS, nos regimes cumulativo e não cumulativo. A modulação do Tema 69 não se aplica ao ISS, e a compensação observa a prescrição quinquenal e o trânsito em julgado.</tese>
+<parameter name="resultado">Parcialmente provido — ApelRemNec 5003506-79.2020.4.03.6109, 02/12/2022 ·  · Tema 69/STF, Tema 118/STF, Tema 265/STJ
+- O ISS não compõe a base de cálculo do PIS e da COFINS, aplicando-se a mesma tese fixada para o ICMS. A modulação do Tema 69/STF não se aplica ao ISS, e a compensação observa a prescrição quinquenal e o trânsito em julgado, com correção pela Selic.</tese>
+<parameter name="resultado">Parcialmente provido — ApCiv 5003367-11.2021.4.03.6104, 11/11/2022 ·  · Tema 69/STF, Tema 118/STF, Tema 265/STJ
+- O ISS não compõe a base de cálculo do PIS e da COFINS, por identidade de razões com o decidido para o ICMS. A modulação do Tema 69/STF não se aplica ao ISS, e a compensação observa a prescrição quinquenal e o trânsito em julgado. — ApCiv 5004250-80.2021.4.03.6128, 24/10/2022 · Parcialmente provido · Tema 69/STF, Tema 118/STF, Tema 265/STJ, Tema 118/STJ
+- A tese do Tema 69/STF, que exclui o ICMS da base do PIS e da COFINS, estende-se ao ISS por identidade de razões. A modulação dos efeitos fixada no RE 574.706 não se aplica ao ISS enquanto pendente o RE 592.616. A compensação segue a prescrição quinquenal e a Selic, após o trânsito em julgado. — ApCiv 5002110-21.2021.4.03.6113, 04/08/2022 · Parcialmente provido · Tema 69/STF, Tema 118/STF, Tema 265/STJ
+-  — ApCiv 5011749-73.2019.4.03.6100, 04/08/2022 ·  · Tema 69/STF, Tema 118/STF, Tema 265/STJ
+- O ISS não compõe a base de cálculo do PIS e da COFINS, por identidade de razões com o decidido para o ICMS, aplicável ao regime cumulativo e ao não cumulativo. A modulação do Tema 69 não se aplica ao ISS enquanto pendente o RE 592.616; a compensação observa a prescrição quinquenal e ocorre após o trânsito em julgado. — ApCiv 5004825-03.2020.4.03.6103, 04/08/2022 · Parcialmente provido · Tema 69/STF, Tema 118/STF, Tema 265/STJ
+- O ISS não compõe a base de cálculo do PIS e da COFINS, por identidade de razões com o decidido para o ICMS. A modulação do Tema 69 não se aplica ao ISS enquanto pendente o RE 592.616. A compensação segue a prescrição quinquenal, após o trânsito em julgado, com Selic. — ApCiv 5008941-46.2020.4.03.6105, 04/08/2022 · Parcialmente provido · Tema 69/STF, Tema 118/STF, Tema 265/STJ
+- O entendimento do STF sobre o ICMS aplica-se ao ISS por identidade de razões, tanto no regime cumulativo quanto no não cumulativo. A modulação do Tema 69 não se aplica ao ISS, e a questão aguarda o RE 592.616. A compensação segue a prescrição quinquenal e ocorre após o trânsito em julgado, com Selic.</tese>
+<parameter name="resultado">Parcialmente provido — ApCiv 5002248-40.2021.4.03.6128, 03/08/2022 ·  · Tema 69/STF, Tema 118/STF, Tema 265/STJ
+- O ISS não compõe a base de cálculo do PIS e da COFINS, por identidade de razões com o decidido para o ICMS. A modulação do Tema 69/STF não se aplica ao ISS enquanto pendente o RE 592.616. A compensação administrativa é admitida após o trânsito em julgado, observada a prescrição quinquenal e a Selic.</tese>
+<parameter name="resultado">Parcialmente provido — ApelRemNec 5004742-66.2021.4.03.6130, 24/05/2022 ·  · Tema 69/STF, Tema 118/STF, Tema 265/STJ
 
 ## IRPJ e CSLL sobre taxa Selic em repetição de indébito (10)
 - Decisão monocrática que nega provimento às apelações, com base no artigo 932 do CPC, em conformidade com o entendimento do STF no Tema 962. O texto não traz a conclusão completa sobre a incidência. — ApCiv 5005008-37.2021.4.03.6103, 16/12/2022 · Desprovido · Tema 962/STF
@@ -148,46 +447,52 @@ Gerado do índice dos julgados do Relator (1561 julgados, 1213 assuntos). Teses 
 - Os valores recebidos a título de taxa Selic em repetição de indébito não configuram acréscimo patrimonial, por recomporem o patrimônio, e não se sujeitam à incidência de IRPJ e CSLL, conforme Tema 962 do STF. A decisão foi proferida monocraticamente com base no art. 932 do CPC.</tese>
 <parameter name="resultado">Parcialmente provido — ApCiv 5003561-17.2021.4.03.6102, 06/09/2022 ·  · Tema 962/STF
 
-## Exclusão do ISS da base de cálculo do PIS e da COFINS em mandado de segurança (9)
-- O ISS não compõe a base de cálculo do PIS e da COFINS, por identidade de razões com o decidido no Tema 69/STF. A modulação do Tema 69 não se aplica ao ISS enquanto pendente o RE 592.616. A compensação segue a prescrição quinquenal, após o trânsito em julgado, com correção pela Selic.</tese>
-<parameter name="resultado">Parcialmente provido — ApelRemNec 5023969-35.2021.4.03.6100, 02/03/2023 ·  · Tema 69/STF, Tema 118/STF, Tema 265/STJ
-- O ISS não compõe a base de cálculo do PIS e da COFINS, aplicando-se a mesma lógica firmada para o ICMS, nos regimes cumulativo e não cumulativo. A modulação do Tema 69 não se aplica ao ISS, e a compensação observa a prescrição quinquenal e o trânsito em julgado.</tese>
-<parameter name="resultado">Parcialmente provido — ApelRemNec 5003506-79.2020.4.03.6109, 02/12/2022 ·  · Tema 69/STF, Tema 118/STF, Tema 265/STJ
-- O ISS não compõe a base de cálculo do PIS e da COFINS, aplicando-se a mesma tese fixada para o ICMS. A modulação do Tema 69/STF não se aplica ao ISS, e a compensação observa a prescrição quinquenal e o trânsito em julgado, com correção pela Selic.</tese>
-<parameter name="resultado">Parcialmente provido — ApCiv 5003367-11.2021.4.03.6104, 11/11/2022 ·  · Tema 69/STF, Tema 118/STF, Tema 265/STJ
-- O ISS não compõe a base de cálculo do PIS e da COFINS, por identidade de razões com o decidido para o ICMS. A modulação do Tema 69/STF não se aplica ao ISS, e a compensação observa a prescrição quinquenal e o trânsito em julgado. — ApCiv 5004250-80.2021.4.03.6128, 24/10/2022 · Parcialmente provido · Tema 69/STF, Tema 118/STF, Tema 265/STJ, Tema 118/STJ
-- A tese do Tema 69/STF, que exclui o ICMS da base do PIS e da COFINS, estende-se ao ISS por identidade de razões. A modulação dos efeitos fixada no RE 574.706 não se aplica ao ISS enquanto pendente o RE 592.616. A compensação segue a prescrição quinquenal e a Selic, após o trânsito em julgado. — ApCiv 5002110-21.2021.4.03.6113, 04/08/2022 · Parcialmente provido · Tema 69/STF, Tema 118/STF, Tema 265/STJ
--  — ApCiv 5011749-73.2019.4.03.6100, 04/08/2022 ·  · Tema 69/STF, Tema 118/STF, Tema 265/STJ
-- O ISS não compõe a base de cálculo do PIS e da COFINS, por identidade de razões com o decidido para o ICMS, aplicável ao regime cumulativo e ao não cumulativo. A modulação do Tema 69 não se aplica ao ISS enquanto pendente o RE 592.616; a compensação observa a prescrição quinquenal e ocorre após o trânsito em julgado. — ApCiv 5004825-03.2020.4.03.6103, 04/08/2022 · Parcialmente provido · Tema 69/STF, Tema 118/STF, Tema 265/STJ
-- O ISS não compõe a base de cálculo do PIS e da COFINS, por identidade de razões com o decidido para o ICMS. A modulação do Tema 69 não se aplica ao ISS enquanto pendente o RE 592.616. A compensação segue a prescrição quinquenal, após o trânsito em julgado, com Selic. — ApCiv 5008941-46.2020.4.03.6105, 04/08/2022 · Parcialmente provido · Tema 69/STF, Tema 118/STF, Tema 265/STJ
-- O entendimento do STF sobre o ICMS aplica-se ao ISS por identidade de razões, tanto no regime cumulativo quanto no não cumulativo. A modulação do Tema 69 não se aplica ao ISS, e a questão aguarda o RE 592.616. A compensação segue a prescrição quinquenal e ocorre após o trânsito em julgado, com Selic.</tese>
-<parameter name="resultado">Parcialmente provido — ApCiv 5002248-40.2021.4.03.6128, 03/08/2022 ·  · Tema 69/STF, Tema 118/STF, Tema 265/STJ
+## Exclusão do ICMS da base de cálculo do PIS/COFINS; modulação e indébito (10)
+- Não há falta de interesse de agir quando ainda é necessário analisar os fatos do caso concreto. O ICMS a ser excluído da base do PIS/COFINS é o destacado em notas fiscais, observada a modulação de efeitos do RE 574.706, com compensação administrativa, correção pela Taxa SELIC e demais regras legais aplicáveis. — ApCiv 5000060-21.2022.4.03.6102, 07/11/2022 · Parcialmente provido · Tema 69/STF
+- O ICMS excluível da base do PIS/COFINS é o destacado em notas fiscais. Quem discutiu a questão até 15/03/2017 tem direito à restituição do quinquênio anterior ao ajuizamento; quem discutiu depois, só das parcelas recolhidas a partir de 16/03/2017, com prescrição quinquenal observada.</tese>
+<parameter name="resultado">Parcialmente provido — RemNecCiv 5000368-54.2022.4.03.6103, 23/09/2022 ·  · Tema 69/STF
+-  — RemNecCiv 5002989-04.2020.4.03.6100, 27/08/2022 · Parcialmente provido · Tema 69/STF
+-  — ApCiv 5006435-72.2021.4.03.6102, 27/08/2022 ·  · Tema 69/STF
+-  — ApCiv 5004608-85.2020.4.03.6126, 25/05/2022 ·  · Tema 69/STF
+-  — ApelRemNec 5001709-30.2018.4.03.6112, 25/05/2022 ·  · Tema 69/STF
+-  — RemNecCiv 5002515-84.2021.4.03.6104, 09/05/2022 ·  · Tema 69/STF
+- O ICMS destacado em notas fiscais deve ser excluído da base de cálculo do PIS/COFINS. Contribuintes que discutiam a questão até 15/03/2017 têm direito à repetição do quinquênio; os demais, apenas às parcelas recolhidas a partir de 16/03/2017, observada a prescrição quinquenal.</tese>
+<parameter name="resultado">Parcialmente provido — RemNecCiv 5003503-60.2021.4.03.6119, 15/03/2022 ·  · Tema 69/STF
+-  — ApelRemNec 5002284-88.2021.4.03.6126, 07/02/2022 ·  · Tema 69/STF
+-  — RemNecCiv 5026300-24.2020.4.03.6100, 07/02/2022 ·  · Tema 69/STF
 
-## Exclusão do ISS da base de cálculo do PIS e da COFINS; compensação e restituição (9)
-- O ISS não compõe a base de cálculo do PIS e da COFINS, por identidade de razões com o decidido para o ICMS. A modulação do Tema 69/STF não se aplica, e a compensação segue a prescrição quinquenal após o trânsito em julgado, com correção pela Selic.</tese>
-<parameter name="resultado">Parcialmente provido — ApelRemNec 5001314-37.2021.4.03.6143, 19/12/2022 ·  · Tema 69/STF, Tema 118/STF, Tema 265/STJ, Tema 118/STJ
-- O ISS não compõe a base de cálculo do PIS e da COFINS, por identidade de razões com o decidido para o ICMS. Não se aplica a modulação do Tema 69 ao ISS, pendente o RE 592.616; a compensação observa prescrição quinquenal e trânsito em julgado.</tese>
-<parameter name="resultado">Parcialmente provido — ApelRemNec 5023065-15.2021.4.03.6100, 18/11/2022 ·  · Tema 69/STF, Tema 118/STF, Tema 265/STJ
-- O ISS não compõe a base de cálculo do PIS e da COFINS, por identidade de razões com o decidido para o ICMS. A modulação do Tema 69/STF não se aplica ao ISS enquanto pender o RE 592.616; a compensação observa prescrição quinquenal e trânsito em julgado, com Selic, cabendo ao Fisco a verificação administrativa.</tese>
-<parameter name="resultado">Parcialmente provido — ApelRemNec 5015327-10.2020.4.03.6100, 11/11/2022 ·  · Tema 69/STF, Tema 118/STF, Tema 118/STJ, Tema 265/STJ
-- O ISS não compõe a base de cálculo do PIS e da COFINS, por identidade de razões com o decidido para o ICMS. A modulação do Tema 69 não se aplica ao ISS enquanto pendente o RE 592.616; a compensação segue o regime do Tema 265 do STJ, com Selic, e a restituição observa o regime de precatórios.</tese>
-<parameter name="resultado">Parcialmente provido — ApelRemNec 5012078-51.2020.4.03.6100, 15/09/2022 ·  · Tema 69/STF, Tema 118/STF, Tema 265/STJ, Tema 118/STJ
-- O ICMS não compõe a base de cálculo do PIS e da COFINS, entendimento estendido ao ISS por identidade de razões. A modulação do Tema 69/STF não se aplica ao ISS enquanto pendente o RE 592.616, e a compensação segue a sentença, a partir de 15/03/2017. — ApelRemNec 5006316-20.2021.4.03.6100, 08/09/2022 · Parcialmente provido · Tema 69/STF, Tema 118/STF, Tema 265/STJ, Tema 118/STJ
-- O ISS não compõe a base de cálculo do PIS e da COFINS, por identidade de razões com o decidido para o ICMS. A modulação do Tema 69/STF não se aplica ao ISS enquanto pendente o RE 592.616; a compensação observa a prescrição da sentença e a Selic. — ApelRemNec 5023657-59.2021.4.03.6100, 08/09/2022 · Parcialmente provido · Tema 69/STF, Tema 118/STF, Tema 118/STJ, Tema 265/STJ
-- O ISS não compõe a base de cálculo do PIS e da COFINS, por identidade de razões com o decidido para o ICMS, aplicável ao regime cumulativo e ao não cumulativo. A modulação do Tema 69 não se aplica, pois pende o RE 592.616; a compensação observa prescrição quinquenal e trânsito em julgado. — ApelRemNec 5004314-96.2021.4.03.6126, 31/08/2022 · Parcialmente provido · Tema 69/STF, Tema 118/STF, Tema 265/STJ, Tema 118/STJ
-- O ISS não compõe a base de cálculo do PIS e da COFINS, por identidade de razões com o entendimento do STF sobre o ICMS. A modulação do Tema 69 não se aplica ao ISS enquanto pendente o RE 592.616; a compensação segue a prescrição quinquenal e a Selic após o trânsito em julgado. — ApCiv 5005940-04.2021.4.03.6110, 30/08/2022 · Parcialmente provido · Tema 69/STF, Tema 118/STF, Tema 265/STJ
--  — ApelRemNec 5012746-56.2019.4.03.6100, 10/08/2022 · Parcialmente provido · Tema 69/STF, Tema 118/STF, Tema 265/STJ
+## Exclusão do ISS da base de cálculo do PIS/COFINS; modulação do RE 574.706 (8)
+-  — ApelRemNec 5004776-41.2021.4.03.6130, 16/02/2023 ·  · Tema 69/STF, Tema 1.075/STF
+- A inclusão de imposto na base de cálculo do PIS/COFINS viola a Constituição, por não integrar o faturamento ou receita do contribuinte. Aplica-se ao ISS a mesma razão de decidir, com a modulação de efeitos fixada no RE 574.706, por maioria afastada no caso.</tese>
+<parameter name="resultado">Parcialmente provido — ApelRemNec 5023009-79.2021.4.03.6100, 16/02/2023 ·  · Tema 69/STF, Tema 1.075/STF
+-  — ApelRemNec 5010360-48.2022.4.03.6100, 16/02/2023 ·  · Tema 69/STF, Tema 1.075/STF
+-  — ApelRemNec 5005810-10.2022.4.03.6100, 02/12/2022 · Parcialmente provido · Tema 69/STF, Tema 1.075/STF
+-  — ApelRemNec 5002066-26.2022.4.03.6126, 02/12/2022 ·  · Tema 69/STF
+- A inclusão de imposto na base de cálculo do PIS/COFINS é inconstitucional, aplicando-se a mesma razão ao ISS, ainda que pendente o RE 592.616. Observa-se a modulação de efeitos fixada pelo STF para o ICMS, com compensação administrativa e consectários legais.</tese>
+<parameter name="resultado">Parcialmente provido — ApCiv 5007958-91.2022.4.03.6100, 07/11/2022 ·  · Tema 69/STF
+-  — ApelRemNec 5036360-22.2021.4.03.6100, 27/08/2022 ·  · Tema 69/STF, Tema 1.075/STF
+-  — ApCiv 5022518-09.2020.4.03.6100, 04/07/2022 ·  · Tema 69/STF
 
-## PIS e Cofins sobre a própria base de cálculo (cálculo por dentro) (8)
--  — ApCiv 5000811-48.2022.4.03.6121, 20/03/2023 ·  · Tema 1.233.096/STF
--  — ApCiv 5020859-91.2022.4.03.6100, 20/03/2023 ·  · Tema 1.233.096/STF, Tema 69/STF
--  — ApCiv 5023873-20.2021.4.03.6100, 20/03/2023 ·  · Tema 69/STF, Tema 1.093/STF
-- O precedente do ICMS não se estende às contribuições sociais. Enquanto não houver revisão ou extensão expressa pelo STF, a inclusão do PIS e da Cofins na própria base de cálculo, pelo cálculo por dentro, é válida. Não há sobrestamento sem decisão específica nas instâncias ordinárias.</tese>
-<parameter name="resultado">Desprovido — ApCiv 5031442-72.2021.4.03.6100, 20/03/2023 ·  · Tema 69/STF, Tema 1.067/STF
-- O precedente do RE 574.706 não se estende às contribuições sociais, pois ICMS e PIS/Cofins têm naturezas distintas. A técnica do cálculo por dentro é válida, sem vedação constitucional, salvo previsão expressa em contrário. — ApCiv 5002304-45.2022.4.03.6126, 07/11/2022 · Desprovido · Tema 69/STF
--  — ApCiv 5000267-26.2022.4.03.6100, 27/08/2022 ·  · Tema 69/STF
--  — ApCiv 5007706-10.2021.4.03.6105, 22/07/2022 ·  · Tema 69/STF
--  — ApCiv 5001071-91.2022.4.03.6100, 22/07/2022 ·  · Tema 69/STF
+## Exclusão do ICMS da base de cálculo do PIS/COFINS; modulação e repetição do indébito (8)
+-  — ApCiv 5014303-49.2017.4.03.6100, 02/12/2022 ·  · Tema 69/STF
+-  — ApCiv 5010845-82.2021.4.03.6100, 07/11/2022 · Provido · Tema 69/STF
+-  — RemNecCiv 5024495-36.2020.4.03.6100, 22/07/2022 ·  · Tema 69/STF
+-  — ApCiv 5003280-06.2019.4.03.6143, 04/07/2022 ·  · Tema 69/STF
+-  — ApCiv 5000879-80.2021.4.03.6105, 15/03/2022 ·  · Tema 69/STF
+-  — ApelRemNec 5007694-50.2017.4.03.6100, 15/03/2022 ·  · Tema 69/STF
+-  — ApCiv 5011836-92.2020.4.03.6100, 15/03/2022 ·  · Tema 69/STF
+-  — ApCiv 5004692-25.2020.4.03.6114, 15/03/2022 ·  · Tema 69/STF
+
+## PIS e COFINS sobre a própria base de cálculo; extensão do RE 574.706 (8)
+-  — ApCiv 5005318-59.2021.4.03.6130, 07/11/2022 · Embargos rejeitados · Tema 69/STF
+-  — ApCiv 5005318-59.2021.4.03.6130, 27/08/2022 ·  · Tema 1.233/STF, Tema 69/STF
+-  — ApCiv 5033756-88.2021.4.03.6100, 22/07/2022 ·  · Tema 1.233.096/STF
+-  — ApCiv 5001886-90.2021.4.03.6143, 04/07/2022 ·  · Tema 1.233/STF, Tema 69/STF
+-  — ApCiv 5009994-62.2020.4.03.6105, 15/03/2022 · Desprovido · Tema 69/STF, Tema 1.067/STF
+-  — ApCiv 5013557-45.2021.4.03.6100, 18/02/2022 ·  · Tema 69/STF
+- O precedente do RE 574.706 não se estende, de imediato, às contribuições sociais. A inclusão do PIS e da COFINS na própria base de cálculo, pelo cálculo por dentro, não viola os conceitos constitucional e legal de receita ou faturamento. Não há sobrestamento sem decisão expressa nas instâncias ordinárias.</tese>
+<parameter name="resultado">Desprovido — ApCiv 5005453-64.2021.4.03.6100, 07/02/2022 ·  · Tema 1.233/STF
+-  — ApCiv 5003253-91.2020.4.03.6109, 07/02/2022 ·  · Tema 1.233/STF
 
 ## IRPJ/CSL sobre SELIC em repetição de indébito fiscal (8)
 -  — ApelRemNec 5027518-53.2021.4.03.6100, 13/10/2022 · Parcialmente provido · Tema 962/STF
@@ -202,16 +507,71 @@ Gerado do índice dos julgados do Relator (1561 julgados, 1213 assuntos). Teses 
 - Aplica-se a orientação do RE 1.063.187 (Tema 962), com efeito vinculante, independentemente de trânsito em julgado, por não haver suspensão deferida pelo relator. O julgamento monocrático do recurso segue o artigo 932 do CPC.</tese>
 <parameter name="resultado">Parcialmente provido — ApelRemNec 5027540-14.2021.4.03.6100, 01/09/2022 ·  · Tema 962/STF
 
-## Exclusão do ISS da base de cálculo do PIS/COFINS; modulação do RE 574.706 (7)
--  — ApelRemNec 5004776-41.2021.4.03.6130, 16/02/2023 ·  · Tema 69/STF, Tema 1.075/STF
-- A inclusão de imposto na base de cálculo do PIS/COFINS viola a Constituição, por não integrar o faturamento ou receita do contribuinte. Aplica-se ao ISS a mesma razão de decidir, com a modulação de efeitos fixada no RE 574.706, por maioria afastada no caso.</tese>
-<parameter name="resultado">Parcialmente provido — ApelRemNec 5023009-79.2021.4.03.6100, 16/02/2023 ·  · Tema 69/STF, Tema 1.075/STF
--  — ApelRemNec 5010360-48.2022.4.03.6100, 16/02/2023 ·  · Tema 69/STF, Tema 1.075/STF
--  — ApelRemNec 5005810-10.2022.4.03.6100, 02/12/2022 · Parcialmente provido · Tema 69/STF, Tema 1.075/STF
--  — ApelRemNec 5002066-26.2022.4.03.6126, 02/12/2022 ·  · Tema 69/STF
-- A inclusão de imposto na base de cálculo do PIS/COFINS é inconstitucional, aplicando-se a mesma razão ao ISS, ainda que pendente o RE 592.616. Observa-se a modulação de efeitos fixada pelo STF para o ICMS, com compensação administrativa e consectários legais.</tese>
-<parameter name="resultado">Parcialmente provido — ApCiv 5007958-91.2022.4.03.6100, 07/11/2022 ·  · Tema 69/STF
--  — ApelRemNec 5036360-22.2021.4.03.6100, 27/08/2022 ·  · Tema 69/STF, Tema 1.075/STF
+## Exclusão do ICMS da base de cálculo do PIS/COFINS; modulação; indébito e compensação (8)
+-  — RemNecCiv 5002779-25.2021.4.03.6000, 23/09/2022 ·  · Tema 69/STF
+-  — RemNecCiv 5003103-09.2021.4.03.6002, 23/09/2022 ·  · Tema 69/STF
+-  — ApCiv 5002448-47.2021.4.03.6128, 15/09/2022 ·  · Tema 69/STF
+-  — RemNecCiv 5001385-39.2021.4.03.6143, 04/07/2022 ·  · Tema 69/STF
+-  — ApCiv 5001094-11.2021.4.03.6120, 03/06/2022 ·  · Tema 69/STF
+-  — ApCiv 5011072-72.2021.4.03.6100, 25/03/2022 ·  · Tema 69/STF
+-  — ApCiv 5008718-11.2020.4.03.6100, 15/03/2022 ·  · Tema 69/STF
+-  — ApCiv 5004842-27.2021.4.03.6128, 15/03/2022 ·  · Tema 69/STF
+
+## Juízo de retratação. ICMS na base de cálculo do PIS/COFINS. Modulação de efeitos e sucumbência (8)
+-  — ApelRemNec 5001114-49.2018.4.03.6106, 04/07/2022 ·  · Tema 69/STF
+-  — ApCiv 5000198-85.2018.4.03.6115, 04/07/2022 ·  · Tema 69/STF
+- Contribuintes que discutiam a exclusão do ICMS da base do PIS/COFINS até 15/03/2017 têm direito à repetição do quinquênio. Os que litigaram depois têm direito apenas aos recolhimentos a partir de 16/03/2017. A ré arca com honorários mínimos sobre a condenação apurada em liquidação.</tese>
+<parameter name="resultado">Parcialmente provido — ApelRemNec 5004082-47.2017.4.03.6119, 04/07/2022 ·  · Tema 69/STF
+- Contribuintes que discutiram a exclusão do ICMS até 15/03/2017 têm direito ao indébito do quinquênio prescricional. Quem discutiu depois dessa data tem direito apenas aos recolhimentos a partir de 16/03/2017. A ré arca com honorários mínimos sobre a condenação apurada em liquidação.</tese>
+<parameter name="resultado">Provido — ApelRemNec 5000841-31.2019.4.03.6140, 04/07/2022 ·  · Tema 69/STF
+- Contribuintes que discutiam a exclusão do ICMS antes de 15/03/2017 têm direito ao indébito do quinquênio. Os que litigaram depois só recuperam parcelas recolhidas a partir de 16/03/2017. A ré arca com honorários mínimos sobre a condenação apurada em liquidação.</tese>
+<parameter name="resultado">Parcialmente provido — ApCiv 5000921-54.2017.4.03.6143, 04/07/2022 ·  · Tema 69/STF
+-  — ApCiv 5002823-58.2019.4.03.6115, 04/07/2022 ·  · Tema 69/STF
+- Contribuintes que discutiam a exclusão do ICMS na base do PIS/COFINS até 15/03/2017 têm direito à repetição dos recolhimentos do quinquênio. Os que discutiram depois têm direito somente às parcelas recolhidas a partir de 16/03/2017. A ré arca com honorários mínimos sobre a condenação apurada em liquidação. — ApelRemNec 5015756-45.2018.4.03.6100, 04/07/2022 · Parcialmente provido · Tema 69/STF
+-  — ApelRemNec 5009853-58.2020.4.03.6100, 04/07/2022 ·  · Tema 69/STF
+
+## ICMS na base de cálculo do PIS/COFINS; modulação e indébito (7)
+-  — ApelRemNec 5008315-07.2018.4.03.6102, 16/02/2023 ·  · Tema 69/STF
+- O ICMS a ser excluído da base de cálculo do PIS/COFINS é o destacado em notas fiscais. Quem discutiu a questão até 15/03/2017 tem direito à repetição do quinquênio; quem discutiu depois, somente às parcelas recolhidas a partir de 16/03/2017.</tese>
+<parameter name="resultado">Parcialmente provido — ApelRemNec 5004246-64.2020.4.03.6100, 16/12/2022 ·  · Tema 69/STF
+-  — ApelRemNec 5008646-53.2022.4.03.6100, 02/12/2022 ·  · Tema 69/STF
+-  — RemNecCiv 5003040-48.2021.4.03.6110, 07/11/2022 ·  · Tema 69/STF
+- Contribuintes que discutiam a exclusão até 15/03/2017 têm direito à repetição dos recolhimentos do quinquênio prescricional. Os que litigaram a partir de 16/03/2017 têm direito apenas às parcelas recolhidas dessa data em diante, observada a prescrição quinquenal. O indébito é compensável na via administrativa, com correção pela Taxa SELIC. — RemNecCiv 5002670-02.2021.4.03.6100, 09/05/2022 · Parcialmente provido · Tema 69/STF
+-  — ApelRemNec 5005543-50.2019.4.03.6130, 25/03/2022 ·  · Tema 69/STF
+-  — RemNecCiv 5008878-36.2020.4.03.6100, 15/03/2022 ·  · Tema 69/STF
+
+## ICMS na base de cálculo do PIS/COFINS; modulação; indébito e consectários (7)
+- Contribuintes que discutiam a inconstitucionalidade até 15/03/2017 têm direito à repetição do quinquênio prescricional; os demais, somente às parcelas recolhidas a partir de 16/03/2017. O indébito é compensável na via administrativa, com juros pela Taxa SELIC desde cada recolhimento.</tese>
+<parameter name="resultado">Parcialmente provido — RemNecCiv 5016971-85.2020.4.03.6100, 02/12/2022 ·  · Tema 69/STF
+-  — ApCiv 5019306-14.2019.4.03.6100, 07/11/2022 ·  · Tema 69/STF
+- Contribuintes que já discutiam a inconstitucionalidade até 15/03/2017 têm direito à repetição dos recolhimentos do quinquênio prescricional. Os que discutiram depois, a partir de 16/03/2017, têm direito apenas às parcelas recolhidas dessa data em diante, com correção exclusivamente pela Taxa SELIC.</tese>
+<parameter name="resultado">Parcialmente provido — ApCiv 5007931-16.2019.4.03.6100, 23/09/2022 ·  · Tema 69/STF
+-  — RemNecCiv 5002887-82.2020.4.03.6002, 23/09/2022 ·  · Tema 69/STF
+- O ICMS destacado em notas fiscais de saída não compõe a base de cálculo do PIS/COFINS. Contribuintes que questionaram a inclusão até 15/03/2017 têm direito à restituição dos recolhimentos do quinquênio; os demais, apenas dos recolhimentos a partir de 16/03/2017. — ApelRemNec 5001544-87.2021.4.03.6108, 23/09/2022 · Parcialmente provido · Tema 69/STF
+- Não cabe extinção monocrática por perda de interesse quando a controvérsia abrange o mérito. O ICMS a excluir da base do PIS/COFINS é o destacado em nota fiscal, e o indébito segue a modulação fixada pelo STF, com compensação administrativa, prescrição quinquenal e Taxa SELIC.</tese>
+<parameter name="resultado">Parcialmente provido — ApCiv 5005692-68.2021.4.03.6100, 25/05/2022 ·  · Tema 69/STF
+- Após o RE 574.706, o ICMS destacado em notas fiscais deve ser excluído da base do PIS/COFINS. Contribuintes que discutiam a questão até 15/03/2017 têm eficácia retroativa no quinquênio; os demais, apenas dos recolhimentos a partir de 16/03/2017. O indébito é compensável administrativamente, com Taxa SELIC.</tese>
+<parameter name="resultado">Parcialmente provido — ApelRemNec 5001175-22.2020.4.03.6143, 18/02/2022 ·  · Tema 69/STF
+
+## ICMS na base de cálculo do PIS/COFINS; modulação; indébito e compensação (7)
+- Contribuintes que discutiram a questão até 15/03/2017 têm direito à repetição dos recolhimentos do quinquênio prescricional. Os que discutiram depois de 16/03/2017 têm direito apenas às parcelas recolhidas a partir dessa data. O indébito é compensável administrativamente, com Taxa SELIC exclusiva, e a repetição judicial por precatório depende de opção do contribuinte na fase de cumprimento.</tese>
+<parameter name="resultado">Parcialmente provido — ApCiv 0001457-65.2015.4.03.6000, 02/12/2022 ·  · Tema 69/STF
+- O ICMS destacado em notas fiscais deve ser excluído da base de cálculo do PIS/COFINS. Contribuintes que discutiam a questão até 15/03/2017 têm eficácia retroativa no quinquênio; os demais, apenas a partir de 16/03/2017. — RemNecCiv 5008672-51.2022.4.03.6100, 07/11/2022 · Parcialmente provido · Tema 69/STF
+- Contribuintes que discutiam a tese até 15/03/2017 têm direito à repetição quanto ao quinquênio prescricional. Os que discutiram depois, a partir de 16/03/2017, têm direito apenas às parcelas recolhidas dessa data em diante. A compensação deve observar prescrição quinquenal, trânsito em julgado, Lei 9.430/1996 e Taxa SELIC. A restituição administrativa de verba discutida judicialmente não observa o regime de precatório, o que é incompatível com o artigo 100 da Constituição.</tese>
+<parameter name="resultado">Parcialmente provido — RemNecCiv 5009427-12.2021.4.03.6100, 04/07/2022 ·  · Tema 69/STF
+-  — ApelRemNec 5012687-68.2019.4.03.6100, 03/06/2022 ·  · Tema 69/STF
+-  — ApCiv 5009979-74.2021.4.03.6100, 09/05/2022 ·  · Tema 69/STF
+-  — ApelRemNec 5010383-08.2019.4.03.6000, 25/03/2022 ·  · Tema 69/STF
+-  — ApCiv 5009596-96.2021.4.03.6100, 15/03/2022 ·  · Tema 69/STF
+
+## PIS e Cofins sobre própria base de cálculo; extensão do RE 574.706 (7)
+-  — ApCiv 5004856-05.2021.4.03.6130, 23/09/2022 ·  · Tema 1.233/STF, Tema 69/STF
+-  — ApCiv 5004236-90.2021.4.03.6130, 23/09/2022 ·  · Tema 69/STF, Tema 1.069/STF
+-  — ApCiv 5004952-54.2020.4.03.6130, 04/07/2022 ·  · Tema 69/STF, Tema 1.233/STF
+-  — ApCiv 5006406-47.2021.4.03.6126, 04/07/2022 ·  · Tema 69/STF
+-  — ApCiv 5009630-14.2021.4.03.6119, 03/06/2022 · Desprovido · Tema 1.233.096/STF, Tema 69/STF
+-  — ApelRemNec 5003573-19.2021.4.03.6106, 03/06/2022 ·  · Tema 69/STF, Tema 1.067/STF
+-  — ApCiv 5002698-38.2019.4.03.6100, 25/05/2022 ·  · Tema 69/STF, Tema 1.067/STF
 
 ## Embargos de declaração em juízo de retratação; ICMS na base de cálculo do PIS/COFINS; sucumbência integral da União (7)
 - Embargos de declaração não servem para rediscutir o mérito, quando o acórdão já tratou da sucumbência e dos efeitos da modulação. Alegação de error in judicando deve ser veiculada em recurso próprio. — ApCiv 5005826-85.2018.4.03.6105, 25/08/2022 · Embargos rejeitados · Tema 69/STF
@@ -221,6 +581,18 @@ Gerado do índice dos julgados do Relator (1561 julgados, 1213 assuntos). Teses 
 -  — ApCiv 5000595-62.2019.4.03.6131, 25/08/2022 ·  · Tema 69/STF
 -  — ApCiv 5003136-38.2018.4.03.6120, 25/08/2022 ·  · Tema 69/STF
 -  — ApCiv 5002444-06.2017.4.03.6110, 25/08/2022 ·  · Tema 69/STF
+
+## Juízo de retratação. ICMS na base de cálculo do PIS/COFINS. Modulação de efeitos. Sucumbência (7)
+-  — ApCiv 5000275-65.2020.4.03.6102, 04/07/2022 ·  · Tema 69/STF
+- Contribuintes que discutiam a exclusão do ICMS até 15/03/2017 têm direito ao indébito do quinquênio. Os que ajuizaram depois têm direito apenas às parcelas recolhidas a partir de 16/03/2017. Sucumbência fica a cargo exclusivamente da ré. — ApelRemNec 5002696-63.2019.4.03.6134, 04/07/2022 · Parcialmente provido · Tema 69/STF
+- Aplica-se a modulação do RE 574.706 aos contribuintes que só discutiram a exclusão do ICMS após 15/03/2017, com indébito limitado aos recolhimentos a partir de 16/03/2017. Sucumbência fica a cargo exclusivo da ré, com honorários mínimos sobre a condenação apurada em liquidação.</tese>
+<parameter name="resultado">Parcialmente provido — ApCiv 5004204-89.2019.4.03.6119, 04/07/2022 ·  · Tema 69/STF
+-  — ApCiv 5001198-66.2018.4.03.6133, 04/07/2022 ·  · Tema 69/STF
+-  — ApCiv 5003521-31.2018.4.03.6105, 04/07/2022 ·  · Tema 69/STF
+- Os contribuintes que discutiam a exclusão do ICMS da base do PIS/COFINS até 15/03/2017 têm direito ao indébito do quinquênio prescricional. Quem discutiu depois disso tem direito apenas aos recolhimentos a partir de 16/03/2017. A ré arca exclusivamente com a verba honorária, em percentuais mínimos sobre a condenação apurada em liquidação.</tese>
+<parameter name="resultado">Provido — ApelRemNec 5000437-39.2017.4.03.6143, 04/07/2022 ·  · Tema 69/STF
+- Contribuintes que discutiam a exclusão do ICMS da base do PIS/COFINS até 15/03/2017 têm direito ao indébito do quinquênio prescricional. Quem ajuizou depois dessa data tem direito apenas às parcelas recolhidas a partir de 16/03/2017. A ré arca com honorários mínimos sobre a condenação apurada em liquidação.</tese>
+<parameter name="resultado">Provido — ApCiv 5027167-85.2018.4.03.6100, 04/07/2022 ·  · Tema 69/STF
 
 ## Contribuição previdenciária patronal sobre terço constitucional de férias e salário-maternidade (6)
 - A incidência de contribuição previdenciária patronal sobre o terço constitucional de férias foi declarada constitucional. Sobre o salário-maternidade, foi declarada inconstitucional, com direito à compensação. — ApelRemNec 0005230-38.2013.4.03.6114, 26/06/2023 · Retratação exercida · Tema 985/STF, Tema 72/STF
@@ -250,6 +622,16 @@ Gerado do índice dos julgados do Relator (1561 julgados, 1213 assuntos). Teses 
 - Afetação de tema repetitivo não impede a apreciação de tutela de urgência em agravo de instrumento. Ausentes o perigo de dano e a probabilidade do direito, nega-se a antecipação enquanto não fixada a tese pela Corte Superior. — AI 5013629-62.2022.4.03.0000, 23/09/2022 · Desprovido · Tema 1.079/STJ
 -  — AI 5008705-08.2022.4.03.0000, 27/08/2022 ·  · Tema 1.079/STJ
 
+## Embargos de declaração rejeitados; ICMS na base do PIS/COFINS; modulação e sucumbência recíproca (6)
+-  — ApelRemNec 5006681-11.2020.4.03.6100, 04/07/2022 ·  · Tema 69/STF
+- Embargos de declaração não se prestam a rediscutir o mérito quando o acórdão enfrentou de forma expressa e motivada os pontos alegados. Modulação dos efeitos do RE 574.706 gera sucumbência recíproca, apurada proporcionalmente aos períodos em que cada parte venceu.</tese>
+<parameter name="resultado">Embargos rejeitados — ApCiv 5008718-11.2020.4.03.6100, 03/06/2022 ·  · Tema 69/STF
+- Não há vício sanável em embargos de declaração que apenas rediscutem o mérito. A modulação dos efeitos da tese do RE 574.706 gera sucumbência recíproca, apurada proporcionalmente aos períodos em que cada parte venceu, na fase de liquidação. — ApCiv 5000117-03.2017.4.03.6106, 03/06/2022 · Embargos rejeitados · Tema 69/STF
+- Inexistindo omissão, contradição ou obscuridade, rejeitam-se os embargos que pretendem rediscutir o mérito. A modulação dos efeitos da tese do RE 574.706 gera sucumbência recíproca, apurada na liquidação conforme o período em que cada parte venceu.</tese>
+<parameter name="resultado">Embargos rejeitados — ApelRemNec 5002269-24.2018.4.03.6127, 03/06/2022 ·  · Tema 69/STF
+- Embargos de declaração não servem para rediscutir o mérito. Inexistindo omissão, contradição ou obscuridade, o recurso é rejeitado. Consideram-se prequestionados os elementos suscitados, nos termos do artigo 1.025 do CPC. — ApCiv 5014113-52.2018.4.03.6100, 03/06/2022 · Embargos rejeitados · Tema 69/STF
+- Embargos de declaração não se prestam a rediscutir o mérito do acórdão. Inexistindo omissão, contradição ou obscuridade, rejeitam-se os embargos, considerando-se prequestionados os dispositivos invocados. — ApelRemNec 5004094-48.2019.4.03.6133, 15/03/2022 · Embargos rejeitados · Tema 69/STF
+
 ## ICMS na base de cálculo da CPRB; juízo de retratação (5)
 - É constitucional a inclusão do ICMS na base de cálculo da CPRB, conforme decidido no Tema 1.048. Inexistindo indébito, fica prejudicado o pedido de ressarcimento. — ApelRemNec 5003753-58.2018.4.03.6100, 29/02/2024 · Retratação exercida · Tema 1.048/STF
 - É constitucional a inclusão do ICMS na base de cálculo da Contribuição Previdenciária sobre a Receita Bruta (CPRB), conforme decidido no Tema 1.048. Inexistindo indébito, fica prejudicado o pedido de ressarcimento. — ApelRemNec 5006551-40.2019.4.03.6105, 01/02/2024 · Retratação exercida · Tema 1.048/STF, Tema 69/STF
@@ -277,34 +659,14 @@ Gerado do índice dos julgados do Relator (1561 julgados, 1213 assuntos). Teses 
 <parameter name="resultado">Parcialmente provido — ApelRemNec 5009269-25.2019.4.03.6100, 27/08/2022 ·  · Tema 69/STF, Tema 1.075/STF
 -  — ApelRemNec 5001494-53.2021.4.03.6143, 22/07/2022 ·  · Tema 69/STF
 
-## Exclusão do ISS da base de cálculo do PIS e da COFINS; compensação (5)
-- O ISS não compõe a base de cálculo do PIS e da COFINS, por identidade de razões com o decidido para o ICMS. Não cabe modulação de efeitos enquanto pende o RE 592.616. A compensação segue a prescrição quinquenal, após o trânsito em julgado, com correção pela Selic.</tese>
-<parameter name="resultado">Parcialmente provido — ApelRemNec 5009391-67.2021.4.03.6100, 02/03/2023 ·  · Tema 69/STF, Tema 118/STF, Tema 265/STJ
-- O ISS não compõe a base de cálculo do PIS e da COFINS, por identidade de razões com o decidido pelo STF para o ICMS. Não cabe modulação com base no RE 574.706 enquanto pendente o RE 592.616. A compensação segue após o trânsito em julgado, com Selic e observância da legislação de regência.</tese>
-<parameter name="resultado">Parcialmente provido — ApelRemNec 5010908-92.2021.4.03.6105, 18/11/2022 ·  · Tema 69/STF, Tema 118/STF
-- Por identidade de razões com o ICMS, o ISS não compõe a base de cálculo do PIS e da COFINS, em regime cumulativo ou não cumulativo. A modulação do Tema 69/STF não se aplica ao ISS enquanto pendente o RE 592.616; a compensação segue após o trânsito em julgado, com Selic.</tese>
-<parameter name="resultado">Parcialmente provido — ApelRemNec 5002821-41.2021.4.03.6108, 18/11/2022 ·  · Tema 69/STF, Tema 118/STF, Tema 265/STJ
--  — ApelRemNec 5003366-20.2021.4.03.6106, 16/11/2022 ·  · Tema 69/STF, Tema 118/STF, Tema 265/STJ, Tema 118/STJ
-- O ISS não compõe a base de cálculo do PIS e da COFINS, por identidade de razões com o ICMS, nos regimes cumulativo e não cumulativo. A modulação do Tema 69/STF não se aplica ao ISS enquanto pendente o RE 592.616; a compensação observa prescrição quinquenal, trânsito em julgado, taxa Selic e regras do Fisco. — ApelRemNec 5008518-61.2021.4.03.6102, 11/11/2022 · Parcialmente provido · Tema 69/STF, Tema 118/STF, Tema 265/STJ, Tema 118/STJ
-
-## Exclusão do ICMS da base de cálculo do PIS/COFINS; modulação; indébito e consectários (5)
-- Contribuintes que discutiam a exclusão do ICMS até 15/03/2017 têm eficácia retroativa no quinquênio prescricional. Os que litigaram a partir de 16/03/2017 têm direito apenas às parcelas recolhidas dessa data em diante, observada a prescrição quinquenal. O indébito pode ser compensado na via administrativa, com juros pela Taxa SELIC.</tese>
-<parameter name="resultado">Parcialmente provido — RemNecCiv 5004827-36.2021.4.03.6103, 16/02/2023 ·  · Tema 69/STF
-- Contribuintes que discutiam a exclusão até 15/03/2017 têm direito à repetição dos recolhimentos do quinquênio prescricional. Os que discutiram a partir de 16/03/2017 têm direito apenas às parcelas recolhidas a partir dessa data, observada a prescrição quinquenal.</tese>
-<parameter name="resultado">Parcialmente provido — ApCiv 5001273-16.2020.4.03.6140, 16/12/2022 ·  · Tema 69/STF
--  — RemNecCiv 5001769-50.2021.4.03.6127, 16/12/2022 ·  · Tema 69/STF
-- Contribuintes que discutiam a matéria até 15/03/2017 têm direito à repetição dos recolhimentos do quinquênio prescricional. Os que ajuizaram ou discutiram depois de 16/03/2017 têm direito apenas às parcelas recolhidas a partir dessa data, com compensação administrativa e juros pela Taxa SELIC. — RemNecCiv 5003200-12.2022.4.03.6119, 23/09/2022 · Desprovido · Tema 69/STF
-- Contribuintes que discutiram a inconstitucionalidade até 15/03/2017 têm direito à restituição dos recolhimentos do quinquênio prescricional. Os que discutiram depois, a partir de 16/03/2017, têm direito apenas às parcelas recolhidas desde então, observada a prescrição quinquenal.</tese>
-<parameter name="resultado">Parcialmente provido — RemNecCiv 5009483-45.2021.4.03.6100, 22/07/2022 ·  · Tema 69/STF
-
-## ICMS na base de cálculo do PIS/COFINS; modulação; indébito e consectários (5)
-- Contribuintes que discutiam a inconstitucionalidade até 15/03/2017 têm direito à repetição do quinquênio prescricional; os demais, somente às parcelas recolhidas a partir de 16/03/2017. O indébito é compensável na via administrativa, com juros pela Taxa SELIC desde cada recolhimento.</tese>
-<parameter name="resultado">Parcialmente provido — RemNecCiv 5016971-85.2020.4.03.6100, 02/12/2022 ·  · Tema 69/STF
--  — ApCiv 5019306-14.2019.4.03.6100, 07/11/2022 ·  · Tema 69/STF
-- Contribuintes que já discutiam a inconstitucionalidade até 15/03/2017 têm direito à repetição dos recolhimentos do quinquênio prescricional. Os que discutiram depois, a partir de 16/03/2017, têm direito apenas às parcelas recolhidas dessa data em diante, com correção exclusivamente pela Taxa SELIC.</tese>
-<parameter name="resultado">Parcialmente provido — ApCiv 5007931-16.2019.4.03.6100, 23/09/2022 ·  · Tema 69/STF
--  — RemNecCiv 5002887-82.2020.4.03.6002, 23/09/2022 ·  · Tema 69/STF
-- O ICMS destacado em notas fiscais de saída não compõe a base de cálculo do PIS/COFINS. Contribuintes que questionaram a inclusão até 15/03/2017 têm direito à restituição dos recolhimentos do quinquênio; os demais, apenas dos recolhimentos a partir de 16/03/2017. — ApelRemNec 5001544-87.2021.4.03.6108, 23/09/2022 · Parcialmente provido · Tema 69/STF
+## Exclusão do ICMS da base de cálculo do PIS/COFINS; modulação e ressarcimento do indébito (5)
+- O ICMS não integra a base de cálculo do PIS/COFINS. Contribuintes que discutiam a questão até 15/03/2017 têm direito à repetição do indébito do quinquênio prescricional; os demais, apenas às parcelas recolhidas a partir de 16/03/2017.</tese>
+<parameter name="resultado">Parcialmente provido — ApCiv 5006959-18.2021.4.03.6119, 02/12/2022 ·  · Tema 69/STF
+-  — ApCiv 5002270-27.2017.4.03.6100, 25/05/2022 · Acórdão mantido · Tema 69/STF
+-  — ApelRemNec 5002778-65.2020.4.03.6100, 25/03/2022 ·  · Tema 69/STF
+- O ICMS destacado em notas fiscais deve ser excluído da base de cálculo do PIS/COFINS. Contribuintes que questionavam a inclusão até 15/03/2017 têm direito à repetição no quinquênio; os que questionaram depois, apenas às parcelas recolhidas a partir de 16/03/2017.</tese>
+<parameter name="resultado">Parcialmente provido — ApelRemNec 5000417-60.2021.4.03.6126, 18/02/2022 ·  · Tema 69/STF
+-  — ApelRemNec 5001548-27.2021.4.03.6108, 07/02/2022 ·  · Tema 69/STF, Tema 831/STF
 
 ## Contribuições a terceiros, base de cálculo limitada a 20 salários mínimos, tutela de urgência (5)
 - A afetação de tema repetitivo não impede a apreciação de tutela de urgência em agravo. Porém, enquanto não fixada a tese definitiva pela Corte Superior, não há probabilidade do direito nem perigo de dano que justifiquem a concessão da liminar. — AI 5014628-15.2022.4.03.0000, 07/11/2022 · Provido · Tema 1.079/STJ
@@ -321,12 +683,32 @@ Gerado do índice dos julgados do Relator (1561 julgados, 1213 assuntos). Teses 
 -  — ApelRemNec 5032452-54.2021.4.03.6100, 19/09/2022 · Segurança denegada
 - A discussão sobre incidência de PIS/COFINS sobre taxa SELIC em repetição de indébito envolve ofensa apenas reflexa à Constituição, por exigir exame de legislação infraconstitucional. Apelação desprovida por decisão monocrática. — ApCiv 5004626-72.2021.4.03.6126, 16/09/2022 · Desprovido
 
-## PIS e COFINS sobre a própria base de cálculo (cálculo por dentro) (5)
--  — ApCiv 5000125-89.2022.4.03.6110, 23/09/2022 ·  · Tema 69/STF, Tema 1.067/STF
--  — ApCiv 5018548-64.2021.4.03.6100, 27/08/2022 ·  · Tema 69/STF, Tema 1.233/STF
-- O precedente do RE 574.706, sobre o ICMS, não se estende às contribuições PIS e COFINS. A inclusão do PIS/COFINS em sua própria base de cálculo, pelo cálculo por dentro, não viola os conceitos constitucional e legal de receita ou faturamento. — ApCiv 5003683-06.2021.4.03.6110, 22/07/2022 · Desprovido · Tema 69/STF, Tema 1.095/STF
--  — ApCiv 5023403-86.2021.4.03.6100, 22/07/2022 ·  · Tema 69/STF
--  — ApCiv 5004793-77.2021.4.03.6130, 22/07/2022 · Desprovido · Tema 69/STF, Tema 1.233/STF
+## PIS e Cofins sobre própria base de cálculo; extensão do RE 574.706 ao cálculo por dentro (5)
+-  — ApCiv 5007320-58.2022.4.03.6100, 23/09/2022 ·  · Tema 1.233.096/STF
+- O precedente do ICMS não se estende às contribuições PIS e COFINS. Enquanto não houver revisão específica pelo STF, os ingressos integram receita bruta e faturamento, incluindo o valor das próprias contribuições pelo cálculo por dentro. — ApCiv 5005255-40.2021.4.03.6128, 03/06/2022 · Desprovido · Tema 1.233.096/STF, Tema 69/STF
+-  — ApCiv 5009969-83.2019.4.03.6105, 03/06/2022 · Embargos rejeitados · Tema 69/STF
+- O entendimento do RE 574.706 sobre o ICMS não se estende às contribuições PIS e Cofins. A inclusão do próprio valor dessas contribuições na base de cálculo, pelo cálculo por dentro, não viola os conceitos constitucional e legal de receita ou faturamento. — ApCiv 5008862-48.2021.4.03.6100, 25/05/2022 · Desprovido · Tema 69/STF, Tema 1.067/STF
+-  — ApelRemNec 5010011-16.2020.4.03.6100, 18/02/2022 ·  · Tema 69/STF, Tema 1.233/STF
+
+## Exclusão do ICMS-ST da base de cálculo do PIS/COFINS do substituído (5)
+- O ICMS-ST não integra a base de cálculo do PIS/COFINS do substituído, pois há apenas trânsito de valores e o regime de substituição não desfigura a natureza do imposto estadual. Embargos de declaração rejeitados por inexistência de omissão, contradição ou obscuridade.</tese>
+<parameter name="resultado">Embargos rejeitados — ApCiv 5021585-36.2020.4.03.6100, 27/08/2022 ·  · Tema 69/STF, Tema 201/STF
+-  — ApelRemNec 5003975-28.2021.4.03.6130, 04/07/2022 ·  · Tema 69/STF
+- O ICMS-ST não compõe o faturamento do substituído para fins de PIS/COFINS, pois o valor atravessa a escrita fiscal sem integrar a receita. A exclusão não decorre da sistemática não-cumulativa, mas da não incidência constitucional. Reconhecido o indébito, aplicam-se os critérios de compensação e restituição previstos em lei.</tese>
+<parameter name="resultado">Parcialmente provido — ApCiv 5021585-36.2020.4.03.6100, 03/06/2022 ·  · Tema 69/STF
+- O ICMS-ST não compõe a receita ou faturamento do substituído para fins de PIS/COFINS, pois a substituição tributária é mera técnica de tributação. A vedação ao ajuste da base de cálculo violaria a isonomia e o conceito constitucional de receita ou faturamento.</tese>
+<parameter name="resultado">Outro — ApelRemNec 5006111-73.2021.4.03.6105, 09/05/2022 ·  · Tema 69/STF
+- O ICMS-ST não integra o faturamento do substituído para fins de PIS/COFINS, pois o valor atravessa a escrita fiscal sem caracterizar receita própria. A exclusão aplica-se à substituição tributária, por se tratar de técnica de tributação que não altera a natureza do ICMS. Os efeitos seguem a modulação fixada no RE 574.706.</tese>
+<parameter name="resultado">Provido — ApCiv 5002216-35.2021.4.03.6128, 25/03/2022 ·  · Tema 69/STF
+
+## Juízo de retratação. ICMS na base de cálculo do PIS/COFINS. Modulação dos efeitos (5)
+- Os efeitos da decisão do RE 574.706 seguem a modulação fixada pelo STF, delimitada ao pedido declaratório. A ré arca com honorários fixados em percentuais mínimos sobre a condenação apurada em liquidação. — ApCiv 5000586-65.2017.4.03.6133, 04/07/2022 · Parcialmente provido · Tema 69/STF
+- Após a modulação do RE 574.706, o indébito do ICMS na base do PIS/COFINS limita-se aos recolhimentos feitos a partir de 16/03/2017 para quem ajuizou a ação depois dessa data. A sucumbência fica a cargo da ré, com honorários fixados em percentuais mínimos.</tese>
+<parameter name="resultado">Parcialmente provido — ApCiv 5027923-94.2018.4.03.6100, 04/07/2022 ·  · Tema 69/STF
+-  — ApCiv 5006476-98.2019.4.03.6105, 15/03/2022 ·  · Tema 69/STF
+-  — ApelRemNec 0003458-52.2017.4.03.6000, 14/02/2022 ·  · Tema 69/STF
+- Os contribuintes que discutiam a exclusão do ICMS até 15/03/2017 têm direito à repetição do quinquênio. Os que ajuizaram depois têm direito apenas às parcelas recolhidas a partir de 16/03/2017. Não há condenação em honorários em mandado de segurança.</tese>
+<parameter name="resultado">Parcialmente provido — ApelRemNec 5004213-81.2019.4.03.6109, 07/02/2022 ·  · Tema 69/STF
 
 ## Exclusão do ISS da base de cálculo do PIS/COFINS; modulação afastada; compensação do indébito (4)
 - A inclusão do ISS na base de cálculo do PIS/COFINS é inconstitucional, por identidade de razões com o paradigma firmado para o ICMS. Afastada por maioria a modulação temporal, o indébito é compensável administrativamente, com prescrição quinquenal, trânsito em julgado e Taxa SELIC.</tese>
@@ -357,12 +739,22 @@ Gerado do índice dos julgados do Relator (1561 julgados, 1213 assuntos). Teses 
 -  — AI 5024976-92.2022.4.03.0000, 08/02/2023 ·  · Tema 914/STF
 - A concessão de tutela de urgência exige demonstração mínima e concreta de fumus boni iuris e periculum in mora. Ausente essa demonstração, nega-se provimento ao agravo. — AI 5018850-60.2021.4.03.0000, 08/02/2023 · Desprovido · Tema 914/STF
 
-## ICMS na base de cálculo do PIS/COFINS; modulação e indébito (4)
--  — ApelRemNec 5008315-07.2018.4.03.6102, 16/02/2023 ·  · Tema 69/STF
-- O ICMS a ser excluído da base de cálculo do PIS/COFINS é o destacado em notas fiscais. Quem discutiu a questão até 15/03/2017 tem direito à repetição do quinquênio; quem discutiu depois, somente às parcelas recolhidas a partir de 16/03/2017.</tese>
-<parameter name="resultado">Parcialmente provido — ApelRemNec 5004246-64.2020.4.03.6100, 16/12/2022 ·  · Tema 69/STF
--  — ApelRemNec 5008646-53.2022.4.03.6100, 02/12/2022 ·  · Tema 69/STF
--  — RemNecCiv 5003040-48.2021.4.03.6110, 07/11/2022 ·  · Tema 69/STF
+## Contribuição ao FNDE de produtor rural inscrito no CNPJ (4)
+- É exigível a contribuição ao FNDE do produtor rural inscrito no CNPJ, pelo conceito amplo de empresa. Ficam excepcionados apenas os produtores rurais sem cadastro de pessoa jurídica. Inexistindo indébito, o pedido de ressarcimento fica prejudicado.</tese>
+<parameter name="resultado">Provido — RemNecCiv 5002164-80.2022.4.03.6103, 16/03/2023 · 
+- É exigível a contribuição ao FNDE do produtor rural inscrito no CNPJ, pelo conceito amplo de empresa. Ficam fora da tributação apenas os produtores rurais sem inscrição de pessoa jurídica. Sem indébito, fica prejudicado o pedido de ressarcimento.</tese>
+<parameter name="resultado">Provido — ApelRemNec 5001596-46.2019.4.03.6143, 11/11/2022 · 
+- É exigível a contribuição ao FNDE do produtor rural inscrito no CNPJ, pelo conceito amplo de empresa. Ficam excepcionados apenas os produtores rurais sem cadastro de pessoa jurídica. Com a tributação válida, não há indébito a ressarcir.</tese>
+<parameter name="resultado">Desprovido — ApCiv 5001837-20.2019.4.03.6143, 11/11/2022 · 
+- É exigível a contribuição ao FNDE do produtor rural inscrito no CNPJ, pelo conceito amplo de empresa. Excetuam-se apenas os produtores rurais sem cadastro de pessoa jurídica. Sem indébito, fica prejudicado o pedido de ressarcimento.</tese>
+<parameter name="resultado">Desprovido — ApCiv 5000689-71.2019.4.03.6143, 14/07/2022 · 
+
+## Exclusão do ICMS-ST da base de cálculo do PIS/COFINS do substituto (4)
+-  — ApCiv 5000471-12.2018.4.03.6003, 16/02/2023 · Outro · Tema 69/STF
+- O ICMS-ST não integra o faturamento ou receita do substituto para fins de PIS/COFINS, pois o substituto é apenas responsável tributário. A exclusão decorre da interpretação constitucional de faturamento, não do regime não-cumulativo, e o indébito é restituível ou compensável nos termos da legislação vigente à propositura da ação.</tese>
+<parameter name="resultado">Parcialmente provido — ApelRemNec 5008182-63.2021.4.03.6100, 03/02/2023 ·  · Tema 69/STF
+- O ICMS-ST não integra o faturamento do substituído para fins de PIS/COFINS, por aplicação do RE 574.706 à substituição tributária. A modulação dos efeitos fixa o marco de 15/03/2017 para o alcance retroativo do indébito. — ApelRemNec 5009484-30.2021.4.03.6100, 15/03/2022 · Outro · Tema 69/STF
+-  — ApCiv 5008184-67.2020.4.03.6100, 18/02/2022 ·  · Tema 69/STF
 
 ## IRPJ e CSLL sobre SELIC em levantamento de depósitos judiciais (4)
 - A tese do Tema 962 não alcança a SELIC sobre depósitos judiciais, pois esses juros têm natureza remuneratória. Por isso, é exigível a incidência de IRPJ e CSLL sobre eles. — ApCiv 5027106-93.2019.4.03.6100, 16/02/2023 · Provido · Tema 962/STF, Tema 504/STJ
@@ -391,24 +783,29 @@ Gerado do índice dos julgados do Relator (1561 julgados, 1213 assuntos). Teses 
 - O entendimento do STF sobre o ICMS (Tema 69) estende-se ao ISS, aplicando-se ao PIS e à COFINS nos regimes cumulativo e não cumulativo. A modulação do Tema 69 não se aplica ao ISS enquanto pender o RE 592.616, e a compensação segue o regime do trânsito em julgado e da prescrição quinquenal. — ApelRemNec 5007661-61.2021.4.03.6119, 29/08/2022 · Parcialmente provido · Tema 69/STF, Tema 118/STF, Tema 265/STJ, Tema 118/STJ
 - O ISS não compõe a base de cálculo do PIS e da COFINS, por identidade de razões com o decidido no RE 574.706. A modulação do Tema 69 não se aplica, pois a repercussão geral do ISS (RE 592.616) ainda não foi decidida. A compensação é admitida após o trânsito em julgado, com correção pela Selic. — ApelRemNec 5012515-92.2020.4.03.6100, 29/08/2022 · Parcialmente provido · Tema 69/STF, Tema 118/STF, Tema 265/STJ
 
+## PIS e COFINS sobre própria base de cálculo; extensão do RE 574.706 (4)
+-  — ApCiv 5005642-49.2021.4.03.6130, 16/12/2022 ·  · Tema 69/STF, Tema 1.233/STF
+-  — ApelRemNec 5003803-73.2021.4.03.6102, 07/11/2022 ·  · Tema 69/STF
+-  — ApelRemNec 5000108-87.2022.4.03.6131, 23/09/2022 ·  · Tema 69/STF, Tema 1.233/STF
+-  — ApCiv 5019815-71.2021.4.03.6100, 25/05/2022 ·  · Tema 69/STF, Tema 1.067/STF
+
 ## Exclusão do ISS da base de cálculo do IRPJ/CSL no lucro presumido (4)
 -  — ApCiv 5005736-87.2021.4.03.6100, 02/12/2022 ·  · Tema 69/STF
 -  — ApCiv 5001498-25.2021.4.03.6100, 23/09/2022 ·  · Tema 69/STF
 -  — ApCiv 5004495-78.2021.4.03.6100, 23/09/2022 ·  · Tema 69/STF
 -  — ApCiv 5027299-79.2017.4.03.6100, 22/07/2022 ·  · Tema 69/STF
 
+## PIS e Cofins sobre a própria base de cálculo; extensão do RE 574.706 ao cálculo por dentro (4)
+-  — ApCiv 5003316-77.2021.4.03.6143, 02/12/2022 ·  · Tema 69/STF, Tema 1.233.096/STF
+-  — ApCiv 5003759-33.2021.4.03.6109, 23/09/2022 ·  · Tema 69/STF
+- O precedente do RE 574.706 não pode ser estendido ao PIS e à Cofins, pois contribuições não se equiparam a impostos nessa discussão. A inclusão do próprio valor do tributo pelo cálculo por dentro é técnica válida, sem vedação constitucional, e não se estende o precedente sobre o ICMS sem decisão específica do STF. — ApCiv 5001825-35.2021.4.03.6143, 04/07/2022 · Desprovido · Tema 69/STF, Tema 1.067/STF
+-  — ApCiv 5004056-74.2020.4.03.6109, 25/03/2022 ·  · Tema 1.233.096/STF, Tema 69/STF
+
 ## Imunidade recíproca de imóvel do PAR; cobrança de taxas municipais contra a CEF (4)
 - Bens do fundo do PAR são imunes a impostos, mas não às taxas de serviço público. Subsiste a execução de taxas contra a CEF, com possível decote do excesso na certidão de dívida ativa, sem nulidade do título. — ApCiv 5000695-16.2021.4.03.6141, 18/11/2022 · Provido · Tema 884/STF
 - Imóveis do Programa de Arrendamento Residencial têm imunidade quanto a impostos, mas a cobrança de taxas de serviço pode prosseguir contra a CEF, com decote do valore excedente na certidão de dívida ativa, sem nulidade do título. — ApCiv 5001756-42.2020.4.03.6109, 18/11/2022 · Provido · Tema 884/STF
 - Imóveis do Programa de Arrendamento Residencial estão imunes a impostos, mas não a taxas de serviço. A execução pode prosseguir quanto às taxas, com decote do valor excedente na certidão de dívida ativa, sem nulidade do título. — ApCiv 5013720-10.2021.4.03.6105, 18/11/2022 · Provido · Tema 884/STF
 -  — ApCiv 5003451-31.2020.4.03.6109, 11/10/2022 ·  · Tema 884/STF
-
-## Exclusão do ICMS da base de cálculo do PIS/COFINS; modulação e indébito (4)
-- Não há falta de interesse de agir quando ainda é necessário analisar os fatos do caso concreto. O ICMS a ser excluído da base do PIS/COFINS é o destacado em notas fiscais, observada a modulação de efeitos do RE 574.706, com compensação administrativa, correção pela Taxa SELIC e demais regras legais aplicáveis. — ApCiv 5000060-21.2022.4.03.6102, 07/11/2022 · Parcialmente provido · Tema 69/STF
-- O ICMS excluível da base do PIS/COFINS é o destacado em notas fiscais. Quem discutiu a questão até 15/03/2017 tem direito à restituição do quinquênio anterior ao ajuizamento; quem discutiu depois, só das parcelas recolhidas a partir de 16/03/2017, com prescrição quinquenal observada.</tese>
-<parameter name="resultado">Parcialmente provido — RemNecCiv 5000368-54.2022.4.03.6103, 23/09/2022 ·  · Tema 69/STF
--  — RemNecCiv 5002989-04.2020.4.03.6100, 27/08/2022 · Parcialmente provido · Tema 69/STF
--  — ApCiv 5006435-72.2021.4.03.6102, 27/08/2022 ·  · Tema 69/STF
 
 ## IRPJ e CSLL sobre Selic em repetição de indébito tributário (4)
 - Não incide IRPJ e CSLL sobre a Selic recebida na repetição de indébito tributário, conforme o Tema 962 do STF. Concedida a segurança para declarar a inexistência dessa relação jurídico-tributária e reconhecido o direito à compensação. — ApelRemNec 5010598-86.2021.4.03.6105, 21/10/2022 · Parcialmente provido · Tema 962/STF
@@ -426,17 +823,65 @@ Gerado do índice dos julgados do Relator (1561 julgados, 1213 assuntos). Teses 
 <parameter name="resultado">Desprovido — ApelRemNec 5021291-47.2021.4.03.6100, 01/09/2022 ·  · Tema 962/STF
 - Sentença que afastou a exigibilidade de IRPJ/CSL sobre SELIC em repetição de indébito foi parcialmente reformada. A decisão monocrática seguiu a orientação do Tema 962 e dispensou a espera pelo trânsito em julgado do RE 1.063.187. — ApCiv 5031171-63.2021.4.03.6100, 01/09/2022 · Parcialmente provido · Tema 962/STF
 
-## Juízo de retratação. ICMS na base de cálculo do PIS/COFINS. Modulação de efeitos (4)
-- A modulação do RE 574.706 limita o indébito aos recolhimentos feitos a partir de 16/03/2017, para quem ajuizou ou protocolou a discussão depois dessa data. Em mandado de segurança não há verba de sucumbência. — ApelRemNec 0002669-20.2017.4.03.6108, 01/09/2022 · Provido · Tema 69/STF
--  — ApelRemNec 5003059-61.2020.4.03.6119, 27/08/2022 ·  · Tema 69/STF
-- Contribuintes que discutiam a exclusão do ICMS até 15/03/2017 têm direito à repetição do quinquênio anterior. Quem ajuizou depois, a partir de 16/03/2017, só recupera recolhimentos feitos dessa data em diante. Não há verba de sucumbência em mandado de segurança. — ApelRemNec 5003039-35.2017.4.03.6100, 27/08/2022 · Provido · Tema 69/STF
-- Aplica-se a modulação fixada no RE 574.706. Quem discutiu a exclusão do ICMS até 15/03/2017 tem direito à restituição do quinquênio. Quem discutiu depois só recupera parcelas recolhidas a partir de 16/03/2017. Em mandado de segurança não há condenação em honorários. — ApelRemNec 5000953-34.2018.4.03.6140, 27/08/2022 · Parcialmente provido · Tema 69/STF
+## Juízo de retratação. ICMS na base de cálculo do PIS/COFINS. Modulação de efeitos. Sucumbência recíproca (4)
+- Após a modulação do RE 574.706, o indébito do ICMS na base do PIS/COFINS fica limitado aos recolhimentos feitos a partir de 16/03/2017 para quem ajuizou a ação depois dessa data. A sucumbência passa a ser recíproca, apurada na liquidação, com exclusão da honorária recursal imposta à ré. — ApCiv 5015279-85.2019.4.03.6100, 27/08/2022 · Provido · Tema 69/STF
+-  — ApCiv 5009734-68.2018.4.03.6100, 04/07/2022 ·  · Tema 69/STF
+- Contribuintes que discutiam a exclusão do ICMS até 15/03/2017 têm direito à restituição do quinquênio. Os demais têm direito apenas aos recolhimentos a partir de 16/03/2017. Com a modulação, a sucumbência passa a ser recíproca. — ApelRemNec 5002269-24.2018.4.03.6127, 15/03/2022 · Provido · Tema 69/STF
+- A inexigibilidade do ICMS na base do PIS/COFINS, com a modulação fixada pelo STF no RE 574.706, alcança apenas recolhimentos a partir de 16/03/2017, salvo ações ajuizadas até 15/03/2017. Havendo modulação, a sucumbência passa a ser recíproca e é apurada na liquidação, afastando-se a verba honorária recursal imposta à parte vencida. — ApCiv 5025962-84.2019.4.03.6100, 15/03/2022 · Provido · Tema 69/STF
 
 ## Vedação à compensação de estimativas mensais de IRPJ/CSL (Lei 13.670/2018) (4)
 - A vedação legal à compensação de estimativas mensais de IRPJ/CSL não ofende direito líquido e certo nem princípios tributários. O contribuinte mantém o direito de compensar ou aproveitar o saldo negativo apurado ao final do ano-calendário. — ApCiv 5002572-84.2018.4.03.6144, 27/08/2022 · Acórdão mantido
 - Os embargos de declaração são manifestamente improcedentes, pois não há omissão, contradição ou obscuridade, apenas inconformismo. A vedação à compensação de estimativas mensais não viola direito líquido e certo, por não alterar o regime do lucro real nem suprimir crédito. — AI 5027917-83.2020.4.03.0000, 27/08/2022 · Embargos rejeitados
 - A vedação legal à compensação de estimativas mensais de IRPJ/CSL não viola direito líquido e certo nem configura majoração de tributo. O contribuinte mantém o direito de compensar ou aproveitar o saldo negativo apurado ao final do ano-calendário. — ApCiv 5007706-39.2018.4.03.6000, 27/08/2022 · Desprovido
 - A vedação legal à compensação de estimativas mensais de IRPJ/CSL não viola direito líquido e certo nem cria ou majora tributo. O contribuinte mantém o direito de compensar ou aproveitar saldo negativo apurado ao final do ano-calendário. — ApCiv 5002799-19.2018.4.03.6130, 22/07/2022 · Outro
+
+## PIS e Cofins sobre própria base de cálculo; embargos de declaração rejeitados (4)
+- O precedente do RE 574.706 não se estende às contribuições sociais, que integram a própria base de cálculo do PIS/Cofins. Não há omissão, contradição ou obscuridade quando o recurso busca rediscutir o julgado. — ApCiv 5008135-32.2021.4.03.6119, 27/08/2022 · Embargos rejeitados · Tema 69/STF
+- O precedente do RE 574.706 não se estende às contribuições sociais, que não são impostos. Não há vedação constitucional ao "cálculo por dentro", e a exclusão do PIS e da Cofins de suas próprias bases exige previsão legal ou decisão vinculante, o que não existe. Embargos sem omissão, contradição ou obscuridade são rejeitados. — ApCiv 5009748-87.2021.4.03.6119, 27/08/2022 · Embargos rejeitados · Tema 69/STF
+-  — ApCiv 5020362-48.2020.4.03.6100, 03/06/2022 ·  · Tema 69/STF
+- O precedente do RE 574.706 não se estende à exclusão do próprio PIS/Cofins da base de cálculo, por não haver identidade de situação jurídico-constitucional. Inexistindo omissão, contradição ou obscuridade, os embargos de declaração são rejeitados. — ApelRemNec 5025401-26.2020.4.03.6100, 09/05/2022 · Embargos rejeitados · Tema 69/STF
+
+## ICMS na base de cálculo do PIS/COFINS. Modulação de efeitos em juízo de retratação (4)
+-  — ApelRemNec 5001373-33.2017.4.03.6121, 07/07/2022 ·  · Tema 69/STF
+-  — ApCiv 5000234-58.2017.4.03.6117, 04/07/2022 ·  · Tema 69/STF
+-  — ApCiv 5002154-03.2018.4.03.6127, 04/07/2022 ·  · Tema 69/STF
+-  — ApCiv 5000117-03.2017.4.03.6106, 15/03/2022 ·  · Tema 69/STF
+
+## ICMS na base de cálculo do PIS/COFINS; modulação dos efeitos após embargos no RE 574.706 (4)
+-  — ApCiv 5007530-17.2019.4.03.6100, 04/07/2022 ·  · Tema 69/STF
+- Contribuintes que discutiam a questão até 15/03/2017 têm direito à repetição dos recolhimentos do quinquênio prescricional. Quem começou a discutir depois, a partir de 16/03/2017, tem direito apenas às parcelas recolhidas dessa data em diante. A sucumbência recíproca deve ser apurada proporcionalmente aos períodos de vitória de cada parte, na liquidação.</tese>
+<parameter name="resultado">Embargos acolhidos — ApelRemNec 5003313-30.2018.4.03.6143, 04/07/2022 ·  · Tema 69/STF
+- Contribuintes que discutiram a questão judicial ou administrativamente até 15/03/2017 têm direito à repetição dos recolhimentos do quinquênio prescricional. Os que ajuizaram a discussão depois dessa data só têm direito às parcelas recolhidas a partir de então. Embargos fazendários acolhidos; embargos do contribuinte rejeitados. — ApCiv 5000951-53.2020.4.03.6121, 15/03/2022 · Embargos de declaração rejeitados · Tema 69/STF
+- Contribuintes que discutiram a inconstitucionalidade até 15/03/2017 têm direito à restituição dos recolhimentos do quinquênio prescricional. Quem discutiu depois dessa data só recupera valores recolhidos a partir de 16/03/2017. A sucumbência recíproca segue a proporção de cada período.</tese>
+<parameter name="resultado">Embargos rejeitados — ApCiv 5025773-09.2019.4.03.6100, 15/03/2022 ·  · Tema 69/STF
+
+## Juízo de retratação. ICMS na base de cálculo do PIS/COFINS. Modulação de efeitos e sucumbência recíproca (4)
+-  — ApCiv 5001122-26.2018.4.03.6106, 04/07/2022 ·  · Tema 69/STF
+-  — ApCiv 5018349-81.2017.4.03.6100, 04/07/2022 ·  · Tema 69/STF
+-  — ApCiv 5022730-98.2018.4.03.6100, 04/07/2022 ·  · Tema 69/STF
+-  — ApCiv 5014113-52.2018.4.03.6100, 15/03/2022 ·  · Tema 69/STF
+
+## PIS/COFINS não-cumulativo; creditamento de insumos; comércio varejista (4)
+-  — ApCiv 5000841-59.2021.4.03.6108, 03/06/2022 ·  · Tema 779/STJ, Tema 780/STJ
+- O conceito de insumo para creditamento de PIS/COFINS segue os critérios de essencialidade ou relevância. O direito ao crédito de insumos não alcança a atividade de comércio varejista, pois o artigo 3º, II, das leis de referência se restringe à prestação de serviços e à produção ou fabricação de bens destinados à venda.</tese>
+<parameter name="resultado">Desprovido — ApCiv 5000841-59.2021.4.03.6108, 25/03/2022 ·  · Tema 779/STJ, Tema 780/STJ
+- O conceito de insumo segue os critérios da essencialidade ou relevância, excluindo despesas operacionais secundárias. O creditamento previsto para insumos não se aplica à atividade de comércio varejista, que não se enquadra em prestação de serviços ou produção de bens destinados à venda. — ApCiv 5003017-90.2021.4.03.6114, 15/03/2022 · Desprovido · Tema 779/STJ, Tema 780/STJ
+- O conceito de insumo segue os critérios da essencialidade ou relevância. O creditamento de insumos previsto nas leis é restrito a bens e serviços usados na prestação de serviços e na produção ou fabricação de bens destinados à venda, o que não abrange a atividade de comércio varejista. — ApCiv 5001444-66.2021.4.03.6130, 15/03/2022 · Desprovido · Tema 779/STJ, Tema 780/STJ
+
+## Crédito presumido de ICMS fora da base de cálculo do IRPJ/CSL e compensação do indébito (3)
+- Crédito presumido de ICMS não integra a base de cálculo do IRPJ/CSL, pois é incentivo fiscal estadual. A alteração trazida pela Lei 14.789/2023 é irrelevante nesse contexto. O indébito dá direito à compensação administrativa, com SELIC desde cada recolhimento e exigência de trânsito em julgado.</tese>
+<parameter name="resultado">Parcialmente provido — ApelRemNec 5002405-04.2024.4.03.6000, 04/12/2026 · 
+- Crédito presumido de ICMS não integra a base de cálculo do IRPJ/CSL. Reconhecido o indébito, cabe compensação administrativa, observada a prescrição quinquenal e o trânsito em julgado. — ApelRemNec 5001255-79.2024.4.03.6002, 04/12/2026 · Desprovido · Tema 1.182/STJ, Tema 1.416/STJ
+- Crédito presumido de ICMS não integra a base de cálculo do IRPJ/CSL, pois incentivo fiscal estadual dado sob forma de crédito não pode ser tributado pela União. Reconhecido o indébito, a compensação segue o procedimento administrativo do artigo 74 da Lei 9.430/1996, com SELIC desde cada recolhimento e prescrição quinquenal.</tese>
+<parameter name="resultado">Desprovido — ApelRemNec 5004504-44.2024.4.03.6000, 30/11/2026 · 
+
+## Crédito presumido de ICMS fora da base de cálculo do IRPJ/CSL; compensação do indébito (3)
+- Crédito presumido de ICMS não integra a base de cálculo do IRPJ/CSL. A alteração trazida pela Lei 14.789/2023 não afasta esse entendimento. Reconhecido o indébito, cabe compensação com SELIC, prescrição quinquenal e trânsito em julgado.</tese>
+<parameter name="resultado">Desprovido — ApelRemNec 5004985-07.2024.4.03.6000, 04/12/2026 · 
+- Crédito presumido de ICMS não integra a base de cálculo do IRPJ/CSL, pois a União não pode neutralizar incentivo fiscal estadual dado sob forma de crédito. Reconhecido o indébito, cabe compensação administrativa com SELIC exclusiva, prescrição quinquenal e trânsito em julgado.</tese>
+<parameter name="resultado">Desprovido — ApelRemNec 5002192-32.2023.4.03.6000, 30/11/2026 ·  · Tema 1.182/STJ, Tema 1.416/STJ
+- Crédito presumido de ICMS, concedido por lei estadual, não integra a base de cálculo do IRPJ/CSL, e a alteração legal federal posterior é irrelevante. Reconhecido o indébito, a compensação segue o procedimento administrativo, com SELIC desde cada recolhimento, prescrição quinquenal e trânsito em julgado.</tese>
+<parameter name="resultado">Parcialmente provido — ApelRemNec 5004672-46.2024.4.03.6000, 30/11/2026 ·  · Tema 1.182/STF, Tema 1.416/STF
 
 ## Mora administrativa no encaminhamento de débitos à PGFN para inscrição em dívida ativa (3)
 -  — RemNecCiv 5003662-93.2026.4.03.6000, 19/11/2026 · 
@@ -500,14 +945,6 @@ Gerado do índice dos julgados do Relator (1561 julgados, 1213 assuntos). Teses 
 -  — ApCiv 5006625-83.2018.4.03.6120, 20/03/2023 ·  · Tema 962/STF, Tema 504/STJ
 -  — ApCiv 5003744-13.2021.4.03.6126, 20/03/2023 ·  · Tema 962/STF, Tema 504/STJ
 
-## Contribuição ao FNDE de produtor rural inscrito no CNPJ (3)
-- É exigível a contribuição ao FNDE do produtor rural inscrito no CNPJ, pelo conceito amplo de empresa. Ficam excepcionados apenas os produtores rurais sem cadastro de pessoa jurídica. Inexistindo indébito, o pedido de ressarcimento fica prejudicado.</tese>
-<parameter name="resultado">Provido — RemNecCiv 5002164-80.2022.4.03.6103, 16/03/2023 · 
-- É exigível a contribuição ao FNDE do produtor rural inscrito no CNPJ, pelo conceito amplo de empresa. Ficam fora da tributação apenas os produtores rurais sem inscrição de pessoa jurídica. Sem indébito, fica prejudicado o pedido de ressarcimento.</tese>
-<parameter name="resultado">Provido — ApelRemNec 5001596-46.2019.4.03.6143, 11/11/2022 · 
-- É exigível a contribuição ao FNDE do produtor rural inscrito no CNPJ, pelo conceito amplo de empresa. Ficam excepcionados apenas os produtores rurais sem cadastro de pessoa jurídica. Com a tributação válida, não há indébito a ressarcir.</tese>
-<parameter name="resultado">Desprovido — ApCiv 5001837-20.2019.4.03.6143, 11/11/2022 · 
-
 ## Cautelar fiscal (Lei 8.397/1992) com indisponibilidade de ativo circulante e desconsideração da personalidade (3)
 -  — AI 5025746-85.2022.4.03.0000, 06/03/2023 · 
 - A cautelar fiscal dispensa a constituição definitiva do crédito. Admite-se indisponibilidade de ativo circulante quando há atos fraudulentos e ausência de bens suficientes no ativo não circulante, dispensando-se o incidente de desconsideração quando a inicial imputa abuso da personalidade. — AI 5027878-18.2022.4.03.0000, 06/03/2023 · Desprovido
@@ -521,16 +958,6 @@ Gerado do índice dos julgados do Relator (1561 julgados, 1213 assuntos). Teses 
 - Decisão monocrática aplicou o artigo 932 do CPC e o artigo 496 do CPC, dando parcial provimento à apelação fazendária e à remessa oficial. Nega provimento à apelação dos contribuintes. O texto recebido não traz o mérito completo, pois a análise do Tema 962 ficou incompleta.</tese>
 <parameter name="resultado">Parcialmente provido — ApCiv 5027338-37.2021.4.03.6100, 13/10/2022 ·  · Tema 962/STF
 
-## PIS e COFINS sobre própria base de cálculo; extensão do RE 574.706 (3)
--  — ApCiv 5005642-49.2021.4.03.6130, 16/12/2022 ·  · Tema 69/STF, Tema 1.233/STF
--  — ApelRemNec 5003803-73.2021.4.03.6102, 07/11/2022 ·  · Tema 69/STF
--  — ApelRemNec 5000108-87.2022.4.03.6131, 23/09/2022 ·  · Tema 69/STF, Tema 1.233/STF
-
-## Exclusão do ICMS da base de cálculo do PIS/COFINS; modulação e repetição do indébito (3)
--  — ApCiv 5014303-49.2017.4.03.6100, 02/12/2022 ·  · Tema 69/STF
--  — ApCiv 5010845-82.2021.4.03.6100, 07/11/2022 · Provido · Tema 69/STF
--  — RemNecCiv 5024495-36.2020.4.03.6100, 22/07/2022 ·  · Tema 69/STF
-
 ## IRPJ e CSLL sobre Selic em repetição de indébito e depósitos judiciais (3)
 - A Taxa Selic recebida na repetição de indébito tributário não compõe a base de cálculo do IRPJ e da CSLL, conforme decidido no Tema 962 do STF. O julgamento independe do trânsito em julgado do RE 1.063.187, pois não houve suspensão dos processos.</tese>
 <parameter name="resultado">Parcialmente provido — ApelRemNec 5027317-61.2021.4.03.6100, 24/11/2022 ·  · Tema 962/STF
@@ -543,20 +970,23 @@ Gerado do índice dos julgados do Relator (1561 julgados, 1213 assuntos). Teses 
 <parameter name="resultado">Desprovido — AI 5015234-43.2022.4.03.0000, 07/11/2022 ·  · Tema 1.079/STJ
 -  — AI 5000008-95.2022.4.03.0000, 27/08/2022 ·  · Tema 1.079/STJ
 
-## PIS e COFINS sobre a própria base de cálculo; extensão do RE 574.706 (3)
--  — ApCiv 5005318-59.2021.4.03.6130, 07/11/2022 · Embargos rejeitados · Tema 69/STF
--  — ApCiv 5005318-59.2021.4.03.6130, 27/08/2022 ·  · Tema 1.233/STF, Tema 69/STF
--  — ApCiv 5033756-88.2021.4.03.6100, 22/07/2022 ·  · Tema 1.233.096/STF
-
 ## IRPJ e CSLL sobre taxa Selic em repetição de indébito e levantamento de depósito judicial (3)
 -  — ApelRemNec 5027218-91.2021.4.03.6100, 13/10/2022 ·  · Tema 962/STF
 - Não há nulidade quando a sentença está fundamentada, ainda que a tese seja errônea; o mérito deve ser julgado. Segundo o STF, no RE 1.063.187, é inconstitucional a incidência de IRPJ e CSLL sobre a taxa Selic recebida em repetição de indébito tributário. — ApCiv 5004180-69.2021.4.03.6126, 01/08/2022 · Parcialmente provido · Tema 962/STF
 - Conforme o RE 1.063.187, a taxa Selic recebida na repetição de indébito tributário visa recompor perdas (danos emergentes) e não configura acréscimo patrimonial, por isso não incide IRPJ e CSLL. A sentença foi reformada com base no art. 932 do CPC. — ApCiv 5020587-68.2020.4.03.6100, 01/08/2022 · Provido · Tema 962/STF
 
-## Exclusão do ICMS da base de cálculo do PIS/COFINS; modulação; indébito e compensação (3)
--  — RemNecCiv 5002779-25.2021.4.03.6000, 23/09/2022 ·  · Tema 69/STF
--  — RemNecCiv 5003103-09.2021.4.03.6002, 23/09/2022 ·  · Tema 69/STF
--  — ApCiv 5002448-47.2021.4.03.6128, 15/09/2022 ·  · Tema 69/STF
+## Embargos de declaração rejeitados; exclusão do ICMS-ST da base do PIS/COFINS (3)
+- Embargos de declaração são improcedentes quando buscam rediscutir o mérito, sem omissão, contradição ou obscuridade. O ICMS-ST não compõe a base do PIS/COFINS do substituído, aplicando-se a lógica do RE 574.706 por se tratar de mera técnica de tributação.</tese>
+<parameter name="resultado">Embargos rejeitados — ApelRemNec 5021044-37.2019.4.03.6100, 23/09/2022 ·  · Tema 69/STF
+- O ICMS-ST pago antecipadamente pelo substituído não integra a base de cálculo do PIS/COFINS, aplicando-se o RE 574.706 ao regime de substituição tributária. Embargos rejeitados por inexistência de omissão, contradição ou obscuridade. — ApelRemNec 5003975-28.2021.4.03.6130, 23/09/2022 · Embargos rejeitados · Tema 1.075/STF
+- Embargos de declaração são improcedentes quando buscam rediscutir o mérito, sem vício sanável. A exclusão do ICMS-ST da base do PIS/COFINS do substituído segue o entendimento do RE 574.706, aplicado ao regime de substituição tributária.</tese>
+<parameter name="resultado">Embargos rejeitados — ApCiv 5001706-67.2021.4.03.6113, 04/07/2022 ·  · Tema 69/STF
+
+## Creditamento de PIS/COFINS em regime monofásico ou alíquota zero; embargos de declaração rejeitados (3)
+- Não há vícios em acórdão que reafirma a inexistência de direito ao creditamento de PIS/COFINS em monofasia ou alíquota zero, por incompatibilidade com o regime não cumulativo. Embargos que apenas rediscutem o mérito são rejeitados. — ApCiv 5001954-43.2019.4.03.6100, 23/09/2022 · Embargos rejeitados
+- Não há omissão, contradição ou obscuridade no acórdão. Embargos de declaração não servem para rediscutir o mérito, e o artigo 17 da Lei 11.033/2004 não autoriza crédito de PIS/COFINS em regime monofásico ou de alíquota zero, por incompatibilidade com a sistemática não cumulativa.</tese>
+<parameter name="resultado">Embargos rejeitados — ApCiv 5030566-25.2018.4.03.6100, 23/09/2022 · 
+- Não há vício em acórdão que, com base na jurisprudência consolidada, reconhece a incompatibilidade entre creditamento de PIS/COFINS e regime monofásico ou alíquota zero. Embargos que apenas rediscutem o mérito são rejeitados. — ApCiv 5023072-41.2020.4.03.6100, 09/05/2022 · Embargos rejeitados · Tema 1.093/STJ
 
 ## IRPJ e CSLL sobre SELIC em repetição de indébito fiscal (3)
 - Não há sobrestamento do feito quando o relator do RE 1.063.187 não deferiu suspensão dos processos sobre a matéria. Proferido acórdão com efeito vinculante, observa-se a interpretação constitucional firmada, haja ou não trânsito em julgado.</tese>
@@ -568,6 +998,54 @@ Gerado do índice dos julgados do Relator (1561 julgados, 1213 assuntos). Teses 
 - Não há vício sanável em embargos de declaração que apenas rediscutem a sucumbência. A modulação de efeitos não afasta o êxito do contribuinte, que obteve o reconhecimento da ilegalidade da inclusão do ICMS na base do PIS/COFINS. — ApCiv 5010506-16.2018.4.03.6105, 25/08/2022 · Embargos rejeitados · Tema 69/STF
 - Embargos de declaração não servem para rediscutir a distribuição de honorários por alegado error in judicando. A modulação dos efeitos do RE 574.706 não afasta o êxito do contribuinte na demanda, e a sucumbência permanece com a União. — ApCiv 5004204-89.2019.4.03.6119, 25/08/2022 · Embargos rejeitados · Tema 69/STF
 -  — ApCiv 5000290-25.2020.4.03.6105, 25/08/2022 · Embargos rejeitados · Tema 69/STF
+
+## Exclusão do ISS da base de cálculo do PIS e da COFINS; modulação; compensação (3)
+-  — ApCiv 5013805-30.2020.4.03.6105, 10/08/2022 ·  · Tema 69/STF, Tema 118/STF, Tema 265/STJ
+-  — ApelRemNec 5005862-10.2021.4.03.6110, 10/08/2022 · Parcialmente provido · Tema 69/STF, Tema 118/STF, Tema 265/STJ
+-  — ApelRemNec 5003447-09.2020.4.03.6104, 02/05/2022 ·  · Tema 69/STF, Tema 118/STF, Tema 265/STJ
+
+## IRPJ e CSL sobre juros moratórios e correção monetária em repetição de indébito (3)
+- Em mandado de segurança, a preliminar de inovação recursal foi afastada diante da natureza complexa da SELIC, que inclui correção monetária e juros moratórios. O mérito foi decidido conforme o entendimento do RE 1.063.187, cujo texto citado não traz o conteúdo da tese. — ApCiv 5005892-16.2019.4.03.6110, 04/08/2022 · Parcialmente provido · Tema 1.063/STF
+- O mandado de segurança é via adequada para declarar o direito à compensação tributária. Como a pretensão abrange atribuições do DEFIS e da DERAT, ambas as autoridades podem permanecer no polo passivo. O mérito não foi informado no texto recebido. — ApCiv 5009606-77.2020.4.03.6100, 20/07/2022 · Parcialmente provido
+- Não há menção à conclusão final no texto recebido. O julgado reconhece a adequação do mandado de segurança para discutir a exigibilidade e a compensação do indébito. O mérito, que trata da incidência do IRPJ/CSL, não consta do texto.</tese>
+<parameter name="resultado">Parcialmente provido — ApCiv 5008335-18.2020.4.03.6105, 30/04/2022 ·  · Tema 1.063/STF
+
+## ICMS na base de cálculo do PIS/COFINS; sucumbência recíproca após modulação (3)
+- A modulação dos efeitos da tese vinculante do RE 574.706 gera sucumbência recíproca, apurada proporcionalmente aos períodos em que cada parte venceu, por cálculo na liquidação, sem compensação entre as partes. Os honorários seguem o valor ou critério anteriormente fixado.</tese>
+<parameter name="resultado">Embargos acolhidos — ApCiv 5007313-41.2019.4.03.6110, 14/07/2022 ·  · Tema 69/STF
+- A modulação dos efeitos da tese vinculante do STF gera sucumbência recíproca, na proporção do decaimento de cada parte. A proporção deve ser apurada por período na liquidação, sem compensação entre as partes. — ApCiv 5002690-56.2019.4.03.6134, 14/07/2022 · Embargos rejeitados · Tema 69/STF
+-  — ApCiv 5003486-63.2017.4.03.6119, 25/03/2022 ·  · Tema 69/STF
+
+## Dedução de juros sobre capital próprio em exercício posterior ao da apuração do lucro (3)
+- A dedução de juros sobre capital próprio é admitida no exercício em que há deliberação de pagamento, pois esse é o momento em que a despesa se torna juridicamente devida, conforme o regime de competência. Normas infralegais que criem restrição não prevista em lei são ilegais. — ApelRemNec 5016596-21.2019.4.03.6100, 11/07/2022 · Desprovido
+- A dedução dos juros sobre capital próprio é admitida no exercício em que deliberado o pagamento, pois é nesse momento que surge a obrigação contábil segundo o regime de competência. Normas infralegais que criem restrições não previstas em lei são ilegais. — ApelRemNec 5004321-77.2019.4.03.6120, 11/07/2022 · Desprovido
+- A dedução de juros sobre capital próprio pode ocorrer no exercício em que deliberado o pagamento, por força do regime de competência. Normas infralegais que criem óbice não previsto em lei são ilegais. — ApelRemNec 5013459-79.2020.4.03.6105, 11/07/2022 · Desprovido
+
+## ICMS na base de cálculo do PIS/COFINS; modulação em juízo de retratação (3)
+- Os contribuintes que discutiam a exclusão do ICMS da base do PIS/COFINS até 15/03/2017 têm direito ao indébito do quinquênio prescricional. Quem discutiu depois dessa data só recupera valores recolhidos a partir de 16/03/2017. A ré arca exclusivamente com a verba honorária, em percentuais mínimos sobre a condenação apurada em liquidação.</tese>
+<parameter name="resultado">Parcialmente provido — ApelRemNec 5000955-28.2018.4.03.6132, 04/07/2022 ·  · Tema 69/STF
+-  — ApelRemNec 5007333-62.2019.4.03.6100, 04/07/2022 ·  · Tema 69/STF
+-  — ApCiv 5022052-20.2017.4.03.6100, 15/03/2022 ·  · Tema 69/STF
+
+## ICMS na base de cálculo do PIS/COFINS; modulação do RE 574.706; indébito e consectários (3)
+-  — RemNecCiv 5017500-26.2019.4.03.6105, 25/03/2022 ·  · Tema 69/STF
+-  — ApelRemNec 5004570-54.2020.4.03.6100, 25/03/2022 · Parcialmente provido · Tema 69/STF
+- Contribuintes que discutiam a tese até 15/03/2017 têm direito à repetição dos recolhimentos do quinquênio prescricional. Os que litigaram depois, a partir de 16/03/2017, têm direito apenas às parcelas recolhidas dessa data em diante, observada a prescrição quinquenal. O indébito é compensável na via administrativa, com Taxa SELIC desde cada recolhimento.</tese>
+<parameter name="resultado">Parcialmente provido — ApelRemNec 5001712-35.2021.4.03.6126, 25/03/2022 ·  · Tema 69/STF
+
+## Exclusão de IRRF e contribuição de empregados da base de cálculo da contribuição patronal, SAT/RAT e terceiros (2)
+- A controvérsia é infraconstitucional, sem repercussão geral, conforme o Tema 1.221/STF. Não há evidente inconstitucionalidade na incidência, o que reforça a presunção de constitucionalidade da tributação. Sentença fundamentada em tese de julgamento repetitivo não é nula por motivação per relationem.</tese>
+<parameter name="resultado">Desprovido — ApCiv 5005023-19.2024.4.03.6000, 08/12/2026 ·  · Tema 1.221/STF, Tema 1.174/STJ, Tema 1.415/STF
+- A controvérsia é infraconstitucional, conforme o Tema 1.221 do STF. Aplica-se a jurisprudência consolidada do STJ, o que permite o julgamento monocrático do recurso com base no artigo 932 do CPC. Rejeita-se a nulidade da sentença por ausência de enfrentamento individual dos argumentos.</tese>
+<parameter name="resultado">Desprovido — ApCiv 5002431-65.2025.4.03.6000, 02/12/2026 ·  · Tema 1.221/STF
+
+## Embargos de declaração. Revisão de ofício de créditos presumidos de PIS/COFINS. Revendedora de combustíveis (2)
+-  — ApelRemNec 5010681-87.2025.4.03.6000, 30/11/2026 · 
+-  — ApelRemNec 5010692-19.2025.4.03.6000, 30/11/2026 · 
+
+## Mora administrativa da RFB no encaminhamento de débitos à PGFN para inscrição em dívida ativa (2)
+-  — RemNecCiv 5000046-98.2026.4.03.6004, 28/11/2026 · 
+-  — RemNecCiv 5009778-52.2025.4.03.6000, 19/11/2026 · Desprovido
 
 ## Isenção de imposto de renda sobre proventos de reforma por moléstia grave (2)
 - O rol de moléstias graves do artigo 6º, XIV, da Lei 7.713/1988 é taxativo. A doença narrada e comprovada por perícia não se enquadra no elenco legal, e não é possível alterar pedido ou causa de pedir em apelação. — ApCiv 5003496-95.2025.4.03.6000, 05/10/2026 · Desprovido
@@ -583,6 +1061,10 @@ Gerado do índice dos julgados do Relator (1561 julgados, 1213 assuntos). Teses 
 - A incidência de contribuição previdenciária patronal sobre o salário-maternidade é inconstitucional. Admite-se compensação nos termos fixados pelo julgamento paradigma. — ApelRemNec 0012259-89.2010.4.03.6100, 09/02/2024 · Retratação exercida · Tema 72/STF
 - O STF declarou inconstitucional a incidência da contribuição previdenciária patronal sobre o salário-maternidade. Acolhido o juízo de retratação, com compensação garantida.</tese>
 <parameter name="resultado">Retratação exercida — ApCiv 5006871-42.2018.4.03.6100, 15/09/2023 ·  · Tema 72/STF
+
+## ICMS na base de cálculo do PIS/COFINS; modulação de efeitos; juízo de retratação (2)
+-  — ApelRemNec 5017833-27.2018.4.03.6100, 14/11/2023 ·  · Tema 69/STF
+-  — ApCiv 5000511-41.2017.4.03.6128, 15/03/2022 ·  · Tema 69/STF
 
 ## Compensação cruzada de contribuições previdenciárias após e-Social com créditos anteriores (2)
 -  — ApCiv 5000099-19.2021.4.03.6113, 29/09/2023 · 
@@ -611,6 +1093,14 @@ Gerado do índice dos julgados do Relator (1561 julgados, 1213 assuntos). Teses 
 <parameter name="resultado">Parcialmente provido — ApelRemNec 5022744-77.2021.4.03.6100, 30/05/2023 ·  · Tema 69/STF
 -  — ApelRemNec 5004240-42.2021.4.03.6126, 02/12/2022 ·  · Tema 69/STF
 
+## Exclusão do ISS da base de cálculo do PIS/COFINS; modulação e compensação do indébito (2)
+-  — ApCiv 5023492-12.2021.4.03.6100, 30/05/2023 ·  · Tema 69/STF
+-  — ApelRemNec 5024008-32.2021.4.03.6100, 04/07/2022 ·  · Tema 69/STF
+
+## Exclusão do ISS da base de cálculo do PIS e da COFINS (2)
+-  — AI 5007786-82.2023.4.03.0000, 11/04/2023 · 
+- O ISS não compõe a base de cálculo do PIS e da COFINS, por identidade de razões com o decidido no Tema 69/STF. A modulação do Tema 69 não se aplica ao ISS enquanto pendente o RE 592.616, que trata do Tema 118/STF; a compensação observa a prescrição quinquenal e o trânsito em julgado. — ApCiv 5007178-31.2021.4.03.6119, 06/07/2022 · Parcialmente provido · Tema 69/STF, Tema 118/STF, Tema 265/STJ
+
 ## Exclusão do ISS da base de cálculo do PIS/COFINS; modulação afastada; compensação (2)
 - A inclusão do ISS na base de cálculo do PIS/COFINS é inconstitucional, por aplicação da razão de decidir do RE 574.706, ainda que pendente o RE 592.616. Por maioria, rejeitou-se a delimitação temporal da modulação, e o indébito é compensável com SELIC desde cada recolhimento.</tese>
 <parameter name="resultado">Parcialmente provido — ApelRemNec 5010836-08.2021.4.03.6105, 03/04/2023 ·  · Tema 69/STF
@@ -634,6 +1124,10 @@ Gerado do índice dos julgados do Relator (1561 julgados, 1213 assuntos). Teses 
 - A União, por meio da Receita Federal do Brasil, atua de forma exclusiva na defesa das contribuições destinadas a terceiros, salvo previsão legal de cobrança direta pela destinatária. Os embargos de declaração que apenas rediscutem o mérito são rejeitados. — AI 5012389-38.2022.4.03.0000, 20/03/2023 · Embargos rejeitados · Tema 1.079/STF
 -  — AI 5003702-72.2022.4.03.0000, 20/03/2023 · 
 
+## Exclusão do ICMS da base de cálculo do PIS/COFINS; modulação e ressarcimento (2)
+-  — ApCiv 5004089-78.2022.4.03.6114, 20/03/2023 ·  · Tema 69/STF
+-  — ApCiv 5017533-16.2019.4.03.6105, 15/03/2022 ·  · Tema 69/STF
+
 ## PIS e COFINS sobre própria base de cálculo; extensão do RE 574.706 ao cálculo por dentro (2)
 - O precedente do ICMS não se estende ao PIS e à COFINS. Enquanto não houver revisão ou extensão autorizada pelo STF, os valores de PIS e COFINS integram a receita ou faturamento. O cálculo por dentro é técnica válida, salvo vedação constitucional expressa. — ApCiv 5019210-28.2021.4.03.6100, 20/03/2023 · Desprovido · Tema 69/STF, Tema 1.233.096/STF
 -  — ApCiv 5021094-92.2021.4.03.6100, 22/07/2022 ·  · Tema 1.233.096/STF, Tema 69/STF
@@ -643,6 +1137,11 @@ Gerado do índice dos julgados do Relator (1561 julgados, 1213 assuntos). Teses 
 <parameter name="resultado">Desprovido — ApelRemNec 5021169-34.2021.4.03.6100, 20/03/2023 ·  · Tema 962/STF, Tema 574/STF
 - É inconstitucional a incidência de IRPJ e CSLL sobre a taxa Selic em repetição de indébito, com efeitos modulados ex nunc a partir de 30/9/2021, ressalvadas as ações ajuizadas até 17/9/2021 e fatos geradores anteriores sem pagamento. A tese não se estende ao PIS/COFINS, cuja base é receita ou faturamento, nem ao RE 574.706. — ApelRemNec 5003954-64.2021.4.03.6126, 20/03/2023 · Desprovido · Tema 962/STF
 
+## Embargos de declaração rejeitados; exclusão do ICMS-ST da base do PIS/COFINS do substituído (2)
+- Os embargos de declaração são manifestamente improcedentes, pois visam rediscutir o mérito, sem omissão, contradição ou obscuridade. O acórdão embargado entendeu que o ICMS-ST não compõe a base do PIS/COFINS do substituído, por aplicação do RE 574.706. — ApelRemNec 5003841-51.2022.4.03.6102, 20/03/2023 · Embargos rejeitados · Tema 201/STF, Tema 1.075/STF
+- O ICMS-ST recolhido antecipadamente pelo substituto pode ser excluído da base de cálculo do PIS/COFINS do substituído, aplicando-se o entendimento do RE 574.706. Embargos rejeitados por inexistência de omissão, contradição ou obscuridade, sendo a pretensão de rediscutir o mérito.</tese>
+<parameter name="resultado">Embargos rejeitados — ApelRemNec 5023723-73.2020.4.03.6100, 04/07/2022 ·  · Tema 1.125/STJ, Tema 201/STF
+
 ## Contribuições a terceiros; limitação da base de cálculo a 20 salários mínimos; tutela de urgência em agravo de instrumento (2)
 -  — AI 5029648-80.2021.4.03.0000, 20/03/2023 ·  · Tema 1.079/STJ
 -  — AI 5030146-79.2021.4.03.0000, 20/03/2023 ·  · Tema 1.079/STJ
@@ -651,6 +1150,11 @@ Gerado do índice dos julgados do Relator (1561 julgados, 1213 assuntos). Teses 
 - A inconstitucionalidade da incidência de IRPJ e CSLL sobre a SELIC, fixada no Tema 962, restringe-se à SELIC em repetição de indébito tributário. A SELIC sobre depósitos judiciais continua sujeita à incidência fiscal, e outros índices ficam fora do paradigma.</tese>
 <parameter name="resultado">Parcialmente provido — ApelRemNec 5001893-93.2021.4.03.6107, 20/03/2023 ·  · Tema 962/STF, Tema 504/STJ
 -  — ApelRemNec 5033864-20.2021.4.03.6100, 11/10/2022 ·  · Tema 962/STF
+
+## Redução de alíquotas de CSL e IRPJ para serviços hospitalares no lucro presumido (2)
+- Para fins de alíquota reduzida, o que importa é a natureza do serviço prestado, e não o local ou a estrutura física. Após a Lei 11.727/2008, exige-se constituição como sociedade empresária, comprovada por registro na Junta Comercial, e regularidade sanitária, comprovada por alvará de vigilância sanitária estadual ou municipal.</tese>
+<parameter name="resultado">Parcialmente provido — ApelRemNec 5026466-56.2020.4.03.6100, 20/03/2023 · 
+- Serviços de assistência à saúde, como procedimentos cirúrgicos e internações, dão direito à alíquota reduzida desde que a prestadora seja sociedade empresária com regularidade sanitária. A natureza do serviço importa, e não a estrutura física própria. Consultas médicas ficam excluídas. — ApCiv 5012322-14.2019.4.03.6100, 25/05/2022 · Provido · Tema 1.116.399/STJ
 
 ## Embargos de declaração rejeitados; ICMS-ST e exclusão da base do PIS/COFINS; ilegitimidade ad causam (2)
 - O legitimado a discutir a base de cálculo de tributo é quem está obrigado diretamente perante o Fisco. Quem recebe ICMS embutido no custo de bens adquiridos, cobrado de agente anterior em regime monofásico, não tem legitimidade para essa pretensão. — ApCiv 5009233-06.2021.4.03.6102, 20/03/2023 · Embargos de declaração rejeitados · Tema 1.075/STF
@@ -677,11 +1181,6 @@ Gerado do índice dos julgados do Relator (1561 julgados, 1213 assuntos). Teses 
 ## PERSE. Exigência de cadastro no Cadastrur anterior à lei. Tutela recursal (2)
 -  — AI 5001558-91.2023.4.03.0000, 23/02/2023 · Desprovido
 - A tutela de urgência exige demonstração mínima e concreta de fumus boni iuris e periculum in mora. Não havendo essa demonstração, nega-se provimento ao agravo de instrumento por decisão monocrática. — AI 5029119-27.2022.4.03.0000, 23/02/2023 · Desprovido
-
-## Exclusão do ICMS-ST da base de cálculo do PIS/COFINS do substituto (2)
--  — ApCiv 5000471-12.2018.4.03.6003, 16/02/2023 · Outro · Tema 69/STF
-- O ICMS-ST não integra o faturamento ou receita do substituto para fins de PIS/COFINS, pois o substituto é apenas responsável tributário. A exclusão decorre da interpretação constitucional de faturamento, não do regime não-cumulativo, e o indébito é restituível ou compensável nos termos da legislação vigente à propositura da ação.</tese>
-<parameter name="resultado">Parcialmente provido — ApelRemNec 5008182-63.2021.4.03.6100, 03/02/2023 ·  · Tema 69/STF
 
 ## IRPJ/CSL sobre SELIC em levantamento de depósito judicial; alcance do Tema 962 (2)
 - O Tema 962/STF não abrange juros SELIC sobre depósitos judiciais, que têm natureza remuneratória, sendo exigível a incidência de IRPJ e CSL. A tese do PIS/COFINS não se aplica por diferença constitucional da base de cálculo. — ApCiv 5018989-45.2021.4.03.6100, 16/02/2023 · Parcialmente provido · Tema 962/STF, Tema 504/STJ, Tema 574/STF
@@ -726,11 +1225,6 @@ Gerado do índice dos julgados do Relator (1561 julgados, 1213 assuntos). Teses 
 <parameter name="resultado">Parcialmente provido — ApelRemNec 5003089-21.2020.4.03.6144, 02/12/2022 ·  · Tema 69/STF
 -  — ApelRemNec 5004767-79.2021.4.03.6130, 02/12/2022 · Parcialmente provido · Tema 69/STF, Tema 592/STF
 
-## ICMS na base de cálculo do PIS/COFINS; modulação; indébito e compensação (2)
-- Contribuintes que discutiram a questão até 15/03/2017 têm direito à repetição dos recolhimentos do quinquênio prescricional. Os que discutiram depois de 16/03/2017 têm direito apenas às parcelas recolhidas a partir dessa data. O indébito é compensável administrativamente, com Taxa SELIC exclusiva, e a repetição judicial por precatório depende de opção do contribuinte na fase de cumprimento.</tese>
-<parameter name="resultado">Parcialmente provido — ApCiv 0001457-65.2015.4.03.6000, 02/12/2022 ·  · Tema 69/STF
-- O ICMS destacado em notas fiscais deve ser excluído da base de cálculo do PIS/COFINS. Contribuintes que discutiam a questão até 15/03/2017 têm eficácia retroativa no quinquênio; os demais, apenas a partir de 16/03/2017. — RemNecCiv 5008672-51.2022.4.03.6100, 07/11/2022 · Parcialmente provido · Tema 69/STF
-
 ## Exclusão do ISS da base de cálculo do PIS/COFINS; modulação afastada; indébito e compensação (2)
 - A inclusão do ISS na base de cálculo do PIS/COFINS é inconstitucional, por aplicação da mesma razão de decidir do RE 574.706 (ICMS), ainda que pendente o RE 592.616. Por maioria, rejeitou-se a modulação temporal, e o indébito é compensável com correção pela Taxa SELIC. — ApelRemNec 5006062-17.2021.4.03.6110, 02/12/2022 · Parcialmente provido · Tema 69/STF
 - A inclusão do ISS na base de cálculo do PIS/COFINS é inconstitucional, por identidade de razões com o decidido no RE 574.706 para o ICMS, mesmo pendente o RE 592.616. O indébito gera direito à compensação administrativa, com prescrição quinquenal, trânsito em julgado e Taxa SELIC, sendo afastada a modulação temporal da eficácia. — ApCiv 5013797-34.2021.4.03.6100, 02/12/2022 · Parcialmente provido · Tema 69/STF
@@ -744,18 +1238,27 @@ Gerado do índice dos julgados do Relator (1561 julgados, 1213 assuntos). Teses 
 - O precedente do RE 574.706 não se aplica automaticamente às contribuições PIS e Cofins, cuja base inclui receitas e faturamento com mero trânsito. Embargos de declaração não servem para rediscutir o mérito nem para corrigir eventual error in judicando. — ApCiv 5002478-76.2021.4.03.6130, 02/12/2022 · Embargos rejeitados · Tema 69/STF
 - O precedente do RE 574.706 sobre o ICMS não se aplica automaticamente às contribuições PIS e Cofins, que integram a própria base de cálculo. Embargos sem omissão, contradição ou obscuridade, usados para rediscutir o mérito, são rejeitados. — ApCiv 5004952-54.2020.4.03.6130, 23/09/2022 · Embargos rejeitados · Tema 69/STF
 
-## PIS e Cofins sobre a própria base de cálculo; extensão do RE 574.706 ao cálculo por dentro (2)
--  — ApCiv 5003316-77.2021.4.03.6143, 02/12/2022 ·  · Tema 69/STF, Tema 1.233.096/STF
--  — ApCiv 5003759-33.2021.4.03.6109, 23/09/2022 ·  · Tema 69/STF
-
 ## Contribuição ao FNDE sobre produtor rural pessoa física inscrito no CNPJ (2)
 - Consolidado o conceito amplo de empresa, é exigível a contribuição ao FNDE do produtor rural inscrito no CNPJ que exerce atividade econômica organizada, ficando excepcionado apenas o produtor sem cadastro de pessoa jurídica. Inexistindo indébito, fica prejudicado o pedido de ressarcimento. — ApelRemNec 0003658-57.2016.4.03.6109, 11/11/2022 · Provido
 - A contribuição ao FNDE é exigível do produtor rural inscrito no CNPJ, pelo conceito amplo de empresa, ressalvado apenas quem não tem cadastro de pessoa jurídica. Após a Lei 11.457/2007, a União é a legitimada passiva, e não o FNDE.</tese>
 <parameter name="resultado">Parcialmente provido — ApelRemNec 5000133-69.2019.4.03.6143, 11/11/2022 · 
 
+## PIS e Cofins sobre a própria base de cálculo; extensão do RE 574.706 e embargos de declaração rejeitados (2)
+-  — ApCiv 5003167-23.2021.4.03.6130, 07/11/2022 · Embargos rejeitados · Tema 69/STF
+- O entendimento do RE 574.706 sobre o ICMS não se aplica por extensão às contribuições PIS e Cofins. A técnica do cálculo por dentro não é vedada para essas contribuições, e os embargos que apenas rediscutem o mérito são rejeitados. — ApCiv 5008596-41.2019.4.03.6000, 07/02/2022 · Embargos rejeitados · Tema 69/STF
+
 ## PIS e Cofins sobre a própria base de cálculo e extensão do RE 574.706 (2)
 -  — ApCiv 5003478-72.2021.4.03.6143, 07/11/2022 ·  · Tema 69/STF, Tema 1.067/STF
 -  — ApCiv 5000217-13.2022.4.03.6128, 22/07/2022 ·  · Tema 69/STF, Tema 1.067/STF
+
+## ICMS na base de cálculo do PIS/COFINS; modulação do RE 574.706; indébito e compensação (2)
+- O ICMS a ser excluído da base do PIS/COFINS é o destacado em notas fiscais. Contribuintes que discutiram a matéria até 15/03/2017 têm direito à restituição do quinquênio anterior à propositura; os demais, apenas das parcelas recolhidas a partir de 16/03/2017. O indébito é compensável administrativamente, com juros pela Taxa SELIC.</tese>
+<parameter name="resultado">Parcialmente provido — ApelRemNec 5004973-23.2020.4.03.6100, 07/11/2022 ·  · Tema 69/STF
+-  — ApelRemNec 5002019-58.2021.4.03.6103, 18/02/2022 ·  · Tema 69/STF
+
+## Exclusão do ICMS da base de cálculo do PIS/COFINS; modulação; ressarcimento do indébito (2)
+-  — ApCiv 5002166-84.2021.4.03.6103, 07/11/2022 ·  · Tema 69/STF
+- Não cabe extinção por perda de objeto quando a controvérsia vai além do mérito decidido no RE 574.706. Reconhecida a procedência do pedido na parte decidida pelo STF, não há remessa oficial sobre ela, restando apenas o ressarcimento do indébito, com compensação administrativa, critérios de prescrição, trânsito em julgado e juros SELIC. — ApCiv 5012273-02.2021.4.03.6100, 07/02/2022 · Parcialmente provido · Tema 69/STF
 
 ## PIS e COFINS sobre a própria base de cálculo; extensão do RE 574.706 ao cálculo por dentro (2)
 -  — ApCiv 5001434-72.2022.4.03.6102, 07/11/2022 · Desprovido · Tema 1.233/STF, Tema 69/STF
@@ -773,20 +1276,6 @@ Gerado do índice dos julgados do Relator (1561 julgados, 1213 assuntos). Teses 
 ## Exclusão do ICMS da base de cálculo do PIS/COFINS com modulação e forma de ressarcimento do indébito (2)
 -  — ApCiv 5024854-88.2017.4.03.6100, 06/10/2022 ·  · Tema 69/STF
 -  — ApCiv 5003998-20.2020.4.03.6126, 06/10/2022 ·  · Tema 69/STF
-
-## Embargos de declaração rejeitados; exclusão do ICMS-ST da base do PIS/COFINS (2)
-- Embargos de declaração são improcedentes quando buscam rediscutir o mérito, sem omissão, contradição ou obscuridade. O ICMS-ST não compõe a base do PIS/COFINS do substituído, aplicando-se a lógica do RE 574.706 por se tratar de mera técnica de tributação.</tese>
-<parameter name="resultado">Embargos rejeitados — ApelRemNec 5021044-37.2019.4.03.6100, 23/09/2022 ·  · Tema 69/STF
-- O ICMS-ST pago antecipadamente pelo substituído não integra a base de cálculo do PIS/COFINS, aplicando-se o RE 574.706 ao regime de substituição tributária. Embargos rejeitados por inexistência de omissão, contradição ou obscuridade. — ApelRemNec 5003975-28.2021.4.03.6130, 23/09/2022 · Embargos rejeitados · Tema 1.075/STF
-
-## Creditamento de PIS/COFINS em regime monofásico ou alíquota zero; embargos de declaração rejeitados (2)
-- Não há vícios em acórdão que reafirma a inexistência de direito ao creditamento de PIS/COFINS em monofasia ou alíquota zero, por incompatibilidade com o regime não cumulativo. Embargos que apenas rediscutem o mérito são rejeitados. — ApCiv 5001954-43.2019.4.03.6100, 23/09/2022 · Embargos rejeitados
-- Não há omissão, contradição ou obscuridade no acórdão. Embargos de declaração não servem para rediscutir o mérito, e o artigo 17 da Lei 11.033/2004 não autoriza crédito de PIS/COFINS em regime monofásico ou de alíquota zero, por incompatibilidade com a sistemática não cumulativa.</tese>
-<parameter name="resultado">Embargos rejeitados — ApCiv 5030566-25.2018.4.03.6100, 23/09/2022 · 
-
-## PIS e Cofins sobre própria base de cálculo; extensão do RE 574.706 (2)
--  — ApCiv 5004856-05.2021.4.03.6130, 23/09/2022 ·  · Tema 1.233/STF, Tema 69/STF
--  — ApCiv 5004236-90.2021.4.03.6130, 23/09/2022 ·  · Tema 69/STF, Tema 1.069/STF
 
 ## IRPJ e CSLL sobre SELIC em repetição de indébito e levantamento de depósitos judiciais (2)
 - Julgamento pode ocorrer sem trânsito em julgado do RE 1.063.187, pois não houve suspensão. A motivação da sentença abrangeu o levantamento de depósitos judiciais, o que atende ao pedido do contribuinte. Apelação fazendária parcialmente provida; apelação do contribuinte provida na parte conhecida.</tese>
@@ -807,9 +1296,23 @@ Gerado do índice dos julgados do Relator (1561 julgados, 1213 assuntos). Teses 
 -  — RemNecCiv 5001371-26.2019.4.03.6143, 27/08/2022 ·  · Tema 69/STF
 - O ICMS não integra a base de cálculo do PIS/COFINS. Os contribuintes que discutiam a questão até 15/03/2017 têm direito à repetição do quinquênio; os demais, apenas às parcelas recolhidas a partir de 16/03/2017, observada a prescrição quinquenal. — ApCiv 5000148-60.2021.4.03.6113, 27/08/2022 · Parcialmente provido · Tema 69/STF
 
-## PIS e Cofins sobre própria base de cálculo; embargos de declaração rejeitados (2)
-- O precedente do RE 574.706 não se estende às contribuições sociais, que integram a própria base de cálculo do PIS/Cofins. Não há omissão, contradição ou obscuridade quando o recurso busca rediscutir o julgado. — ApCiv 5008135-32.2021.4.03.6119, 27/08/2022 · Embargos rejeitados · Tema 69/STF
-- O precedente do RE 574.706 não se estende às contribuições sociais, que não são impostos. Não há vedação constitucional ao "cálculo por dentro", e a exclusão do PIS e da Cofins de suas próprias bases exige previsão legal ou decisão vinculante, o que não existe. Embargos sem omissão, contradição ou obscuridade são rejeitados. — ApCiv 5009748-87.2021.4.03.6119, 27/08/2022 · Embargos rejeitados · Tema 69/STF
+## Exclusão do ISS da base de cálculo do PIS/COFINS; modulação do RE 574.706; compensação do indébito (2)
+-  — ApelRemNec 5006755-98.2021.4.03.6110, 27/08/2022 ·  · Tema 69/STF
+- A inclusão do ISS na base de cálculo do PIS/COFINS é inconstitucional, por aplicação do paradigma firmado para o ICMS. Enquanto não houver pronunciamento do STF sobre a modulação quanto ao ISS, aplica-se a regra geral de nulidade desde a origem, com compensação administrativa observada a prescrição quinquenal e a Taxa SELIC.</tese>
+<parameter name="resultado">Parcialmente provido — ApCiv 5002230-19.2021.4.03.6128, 07/07/2022 ·  · Tema 69/STF, Tema 118/STF
+
+## Vedação à compensação de estimativas mensais de IRPJ/CSL no lucro real (2)
+- A vedação legal à compensação de estimativas mensais de IRPJ/CSL não afeta a tributação pelo lucro real nem configura majoração de tributo. Não há direito adquirido à compensação de estimativas, que depende de lei, e o saldo negativo apurado ao final do ano-calendário permanece passível de aproveitamento ou compensação.</tese>
+<parameter name="resultado">Desprovido — ApCiv 5017699-63.2019.4.03.6100, 27/08/2022 · 
+- A vedação legal à compensação de estimativas mensais de IRPJ/CSL não viola direito líquido e certo, pois não altera o regime do lucro real nem majora tributo. O saldo negativo apurado ao final do ano-calendário pode ser aproveitado ou compensado. — ApelRemNec 5031719-93.2018.4.03.6100, 09/05/2022 · Provido
+
+## Embargos de declaração rejeitados; PIS e COFINS sobre a própria base de cálculo (2)
+- Não há omissão, contradição ou obscuridade no acórdão que afastou a extensão do RE 574.706 à inclusão do próprio PIS/COFINS na base de cálculo. A técnica do "cálculo por dentro" não é vedada pela Constituição, e a tese do ICMS não se estende automaticamente às contribuições. — ApCiv 5003038-10.2020.4.03.6144, 27/08/2022 · Embargos rejeitados · Tema 69/STF, Tema 1.024/STF
+-  — ApCiv 5010210-04.2021.4.03.6100, 25/05/2022 ·  · Tema 69/STF, Tema 1.182/STF
+
+## PIS/COFINS sobre a própria base de cálculo; embargos de declaração rejeitados (2)
+- O precedente do RE 574.706 sobre o ICMS não se aplica às contribuições do PIS/COFINS, que integram as próprias bases de cálculo. Embargos de declaração sem omissão, contradição ou obscuridade são rejeitados. — ApCiv 5008420-04.2020.4.03.6105, 27/08/2022 · Embargos rejeitados · Tema 69/STF, Tema 1.067/STF
+- Não há omissão, contradição ou obscuridade no acórdão que afastou a extensão do RE 574.706 ao PIS/COFINS. Os embargos apenas rediscutem o mérito, o que não é próprio dessa espécie recursal. — ApCiv 5000185-36.2021.4.03.6130, 04/07/2022 · Embargos rejeitados · Tema 69/STF, Tema 1.093/STF
 
 ## Embargos de declaração em juízo de retratação; ICMS na base de cálculo do PIS/COFINS; sucumbência (2)
 - Embargos de declaração são rejeitados quando buscam rediscutir o mérito e a distribuição da sucumbência, sem vício sanável. A modulação de efeitos da tese não afasta o êxito obtido pelo contribuinte na demanda. — ApCiv 5003494-02.2019.4.03.6109, 25/08/2022 · Embargos rejeitados · Tema 69/STF
@@ -819,25 +1322,187 @@ Gerado do índice dos julgados do Relator (1561 julgados, 1213 assuntos). Teses 
 - Embargos de declaração não servem para rediscutir o mérito ou a distribuição de honorários já decidida. A modulação de efeitos do RE 574.706 não afasta o êxito do contribuinte na demanda, mantendo-se a sucumbência integral da União. — ApCiv 5011907-31.2019.4.03.6100, 25/08/2022 · Embargos rejeitados · Tema 69/STF
 - Embargos de declaração não se prestam a rediscutir o mérito da sucumbência quando o acórdão expressamente enfrentou a questão. Alegação de error in judicando não configura vício sanável na via eleita. — ApelRemNec 5002696-63.2019.4.03.6134, 25/08/2022 · Embargos rejeitados · Tema 69/STF
 
-## Exclusão do ISS da base de cálculo do PIS e da COFINS; modulação; compensação (2)
--  — ApCiv 5013805-30.2020.4.03.6105, 10/08/2022 ·  · Tema 69/STF, Tema 118/STF, Tema 265/STJ
--  — ApelRemNec 5005862-10.2021.4.03.6110, 10/08/2022 · Parcialmente provido · Tema 69/STF, Tema 118/STF, Tema 265/STJ
-
-## IRPJ e CSL sobre juros moratórios e correção monetária em repetição de indébito (2)
-- Em mandado de segurança, a preliminar de inovação recursal foi afastada diante da natureza complexa da SELIC, que inclui correção monetária e juros moratórios. O mérito foi decidido conforme o entendimento do RE 1.063.187, cujo texto citado não traz o conteúdo da tese. — ApCiv 5005892-16.2019.4.03.6110, 04/08/2022 · Parcialmente provido · Tema 1.063/STF
-- O mandado de segurança é via adequada para declarar o direito à compensação tributária. Como a pretensão abrange atribuições do DEFIS e da DERAT, ambas as autoridades podem permanecer no polo passivo. O mérito não foi informado no texto recebido. — ApCiv 5009606-77.2020.4.03.6100, 20/07/2022 · Parcialmente provido
+## Redirecionamento de execução fiscal a sócios por dissolução irregular certificada por oficial de justiça (2)
+- A certidão do oficial de justiça que atesta a não localização da empresa no endereço registrado basta para comprovar a dissolução irregular e justificar o redirecionamento aos sócios administradores. Não se exige, por ora, prévio incidente de desconsideração enquanto a tese do IRDR pertinente estiver suspensa. — AI 5023548-12.2021.4.03.0000, 22/07/2022 · Desprovido · IRDR1/TRF3
+- A certidão do oficial de justiça que atesta a não localização da empresa no endereço registrado comprova a dissolução irregular e basta para incluir os sócios administradores no polo passivo. A tese do IRDR suspenso não impede esse redirecionamento. — AI 5020238-95.2021.4.03.0000, 04/07/2022 · Desprovido · IRDR 1/TRF3
 
 ## Juízo de retratação. Taxa Selic em repetição de indébito. Não incidência de IRPJ e CSLL (2)
 - É inconstitucional a incidência de IRPJ e CSLL sobre os valores da taxa Selic recebidos em repetição de indébito tributário, por terem natureza indenizatória. Mantida a exigibilidade quanto a PIS e COFINS, que não foram objeto do paradigma. — ApCiv 5005452-08.2019.4.03.6114, 22/07/2022 · Parcialmente provido · Tema 962/STF
 - É inconstitucional a incidência de IRPJ e CSLL sobre os valores da taxa Selic recebidos em repetição de indébito tributário, por terem natureza indenizatória. A exigibilidade de PIS e COFINS sobre esses valores é mantida. — ApCiv 5010645-46.2019.4.03.6100, 22/07/2022 · Parcialmente provido · Tema 962/STF
+
+## Creditamento de PIS/COFINS em regime monofásico ou alíquota zero, fora do programa de incentivo (2)
+- Não há direito ao creditamento de PIS/COFINS em aquisições sob regime monofásico ou alíquota zero, por incompatibilidade com a não cumulatividade. A jurisprudência do STJ e do TRF-3 afasta a apuração de crédito nesses casos, salvo determinação legal expressa em contrário. — ApCiv 5001954-43.2019.4.03.6100, 22/07/2022 · Desprovido
+- Não há direito ao creditamento de PIS/COFINS em aquisições sujeitas à monofasia ou à alíquota zero, pois falta a cumulatividade que justifica o crédito. O artigo 17 da Lei 11.033/2004 e o artigo 16 da Lei 11.116/2005 não autorizam o aproveitamento fora do regime não cumulativo, salvo determinação expressa em contrário.</tese>
+<parameter name="resultado">Desprovido — ApCiv 5030566-25.2018.4.03.6100, 04/07/2022 · 
+
+## Embargos de declaração rejeitados; exclusão do ICMS-ST da base de cálculo do PIS/COFINS (2)
+- Embargos de declaração são improcedentes quando buscam rediscutir o julgado sem apontar vício sanável. A preliminar de falta de interesse de agir foi expressamente rejeitada no acórdão embargado. — ApelRemNec 5006111-73.2021.4.03.6105, 22/07/2022 · Embargos rejeitados · Tema 69/STF
+- O ICMS-ST não compõe a base de cálculo do PIS/COFINS do substituído, pois o regime de substituição é técnica de tributação que não altera a natureza do imposto estadual. Não há omissão, contradição ou obscuridade no acórdão, sendo os embargos mera rediscussão do julgado. — ApCiv 5008184-67.2020.4.03.6100, 09/05/2022 · Embargos rejeitados · Tema 69/STF
 
 ## Inclusão do ICMS na base de cálculo do PIS e da COFINS; modulação de efeitos (2)
 - Contribuintes que discutiam a exclusão do ICMS antes de 16/03/2017 têm direito à restituição quinquenal; os demais, só a partir de 16/03/2017. Sem reconhecimento de compensação, cabe apenas declaração de inexigibilidade. Não se majoram honorários quando o recurso da União não é protelatório. — ApCiv 5007657-59.2018.4.03.6109, 19/07/2022 · Provido · Tema 69/STF
 - Contribuintes que discutiam a exclusão do ICMS até 15/03/2017 têm direito à restituição quinquenal; os demais, somente a partir de 16/03/2017. Sem reconhecimento de compensação ou restituição, cabe apenas declarar a inexigibilidade dos valores recolhidos a partir de 16/03/2017. Não há sucumbência recíproca, e não cabe majoração de honorários quando o recurso da União não é protelatório.</tese>
 <parameter name="resultado">Parcialmente provido — ApCiv 5000919-09.2020.4.03.6134, 19/07/2022 ·  · Tema 69/STF
 
-## Mora administrativa da RFB no encaminhamento de débitos à PGFN para inscrição em dívida ativa (1)
--  — RemNecCiv 5009778-52.2025.4.03.6000, 19/11/2026 · Desprovido
+## ICMS na base de cálculo do PIS/COFINS. Modulação em juízo de retratação (2)
+-  — ApCiv 5010506-16.2018.4.03.6105, 04/07/2022 ·  · Tema 69/STF
+-  — ApelRemNec 5004415-26.2017.4.03.6110, 15/03/2022 ·  · Tema 69/STF
+
+## Exclusão do ICMS da base de cálculo do PIS/COFINS; modulação de efeitos em juízo de retratação (2)
+-  — ApCiv 5001020-11.2018.4.03.6136, 04/07/2022 ·  · Tema 69/STF
+-  — ApCiv 5025343-91.2018.4.03.6100, 04/07/2022 ·  · Tema 69/STF
+
+## Juízo de retratação. ICMS na base de cálculo do PIS/COFINS. Modulação dos efeitos. Sucumbência (2)
+- Contribuintes que discutiam a exclusão do ICMS antes de 15/03/2017 têm direito ao indébito do quinquênio. Os que litigaram depois só recuperam valores recolhidos a partir de 16/03/2017. A ré arca com honorários mínimos sobre a condenação apurada em liquidação. — ApelRemNec 5012266-49.2017.4.03.6100, 04/07/2022 · Parcialmente provido · Tema 69/STF
+-  — ApCiv 5024678-41.2019.4.03.6100, 04/07/2022 ·  · Tema 69/STF
+
+## Exclusão do ICMS da base de cálculo do PIS/COFINS em mandado de segurança; modulação e indébito (2)
+- Em mandado de segurança não há inadequação da via para reaver indébito fiscal; a forma de ressarcimento é questão de mérito. Contribuintes que litigavam até 15/03/2017 têm direito à restituição do quinquênio prescricional; os demais, somente das parcelas recolhidas a partir de 16/03/2017, observada a prescrição quinquenal, com correção exclusivamente pela Taxa SELIC.</tese>
+<parameter name="resultado">Parcialmente provido — ApCiv 5001952-81.2021.4.03.6107, 04/07/2022 ·  · Tema 69/STF
+-  — ApCiv 5007111-66.2021.4.03.6119, 25/05/2022 ·  · Tema 69/STF
+
+## Mandado de segurança. Pedidos de restituição sem decisão há mais de 360 dias. Remessa necessária (2)
+- Não cabe remessa necessária. O exame de pleitos administrativos fiscais submete-se ao prazo do artigo 24 da Lei 11.457/2007, e o Fisco incorre em mora após esse prazo. Aplica-se a hipótese do artigo 496, § 4º, II, do CPC.</tese>
+<parameter name="resultado">Não conhecido — RemNecCiv 5004528-67.2020.4.03.6144, 27/06/2022 · 
+- Não cabe remessa necessária quando o exame de pleito administrativo fiscal excede o prazo do artigo 24 da Lei 11.457/2007, pois a demora configura mora do Fisco. Remessa não conhecida com base no artigo 496, § 4º, II, do CPC. — RemNecCiv 5000665-70.2022.4.03.6100, 27/06/2022 · Não conhecido
+
+## IRPJ e CSL sobre taxa Selic em repetição de indébito (2)
+- O texto não permite fixar a tese. O acórdão do RE 1.063.187 é citado apenas em ementa incompleta, sem conteúdo declarado no texto recebido. — ApCiv 5006860-48.2021.4.03.6119, 13/06/2022 · Provido · Tema 962/STF
+- O mandado de segurança é adequado para declarar o direito à compensação tributária. A Selic recebida na repetição de indébito, por ter natureza de juros de mora e correção monetária, segue o entendimento firmado no Tema 962/STF, cujo acórdão não foi transcrito no texto recebido.</tese>
+<parameter name="resultado">Provido — ApCiv 5011169-09.2020.4.03.6100, 29/04/2022 ·  · Tema 962/STF
+
+## Exclusão do ICMS da base de cálculo do PIS/COFINS; modulação de efeitos (2)
+- Contribuintes que discutiram a inclusão do ICMS no PIS/COFINS até 15/03/2017 têm direito à restituição dos recolhimentos do quinquênio prescricional. Quem discutiu depois de 16/03/2017 tem direito apenas às parcelas recolhidas a partir dessa data.</tese>
+<parameter name="resultado">Desprovido — RemNecCiv 5001830-63.2020.4.03.6120, 03/06/2022 ·  · Tema 69/STF
+- O ICMS a ser excluído da base de cálculo do PIS/COFINS é o destacado em notas fiscais. Conforme a modulação do RE 574.706, o provimento declaratório quanto à inexigibilidade só alcança a tributação devida a partir de 16/03/2017, para quem ajuizou a discussão após essa data.</tese>
+<parameter name="resultado">Desprovido — RemNecCiv 5015412-59.2021.4.03.6100, 09/05/2022 ·  · Tema 69/STF
+
+## PIS e Cofins sobre a própria base de cálculo; extensão do RE 574.706 negada (2)
+- O precedente do RE 574.706 não se aplica às contribuições sociais, que não se equiparam a impostos na composição da base de cálculo. Não há omissão, contradição ou obscuridade no acórdão embargado, e os embargos têm caráter de rediscussão. — ApCiv 5021449-39.2020.4.03.6100, 03/06/2022 · Embargos rejeitados · Tema 69/STF
+-  — ApCiv 5010720-51.2020.4.03.6100, 25/03/2022 ·  · Tema 69/STF
+
+## Embargos de declaração rejeitados; ilegitimidade para discutir base de cálculo de PIS/COFINS monofásico e ICMS-ST (2)
+-  — ApCiv 5003061-73.2021.4.03.6126, 25/05/2022 ·  · Tema 1.075/STF
+- Embargos de declaração não servem para rediscutir a causa. Quem não é contribuinte direto do tributo, como substituído ou sujeito a monofasia em etapa anterior, não tem legitimidade para discutir sua base de cálculo.</tese>
+<parameter name="resultado">Embargos rejeitados — ApCiv 5015827-42.2021.4.03.6100, 25/05/2022 ·  · Tema 69/STF
+
+## Exclusão do ISS da base de cálculo do PIS e da COFINS; modulação afastada; compensação (2)
+- O ISS não compõe a base de cálculo do PIS e da COFINS, por identidade de razões com o decidido no RE 574.706. A modulação fixada no Tema 69/STF não se aplica ao ISS, e a compensação administrativa segue os limites temporais da sentença não impugnados em recurso.</tese>
+<parameter name="resultado">Parcialmente provido — ApelRemNec 5023493-94.2021.4.03.6100, 19/05/2022 ·  · Tema 69/STF, Tema 118/STF, Tema 265/STJ
+-  — ApelRemNec 5017542-22.2021.4.03.6100, 29/04/2022 ·  · Tema 69/STF, Tema 118/STF, Tema 265/STJ
+
+## ICMS na base de cálculo do PIS/COFINS; modulação dos efeitos em juízo de retratação (2)
+- Aplica-se a modulação do RE 574.706: o indébito limita-se aos recolhimentos a partir de 16/03/2017, para quem ajuizou a ação depois dessa data. A sucumbência passa a ser recíproca, com exclusão da verba honorária recursal imposta à ré. — ApCiv 5014107-11.2019.4.03.6100, 15/03/2022 · Parcialmente provido · Tema 69/STF
+-  — ApCiv 5018725-96.2019.4.03.6100, 07/02/2022 ·  · Tema 69/STF
+
+## COFINS-importação, majoração de alíquota, embargos de declaração rejeitados (2)
+- Embargos de declaração são improcedentes quando buscam rediscutir o mérito, sem omissão, contradição ou obscuridade. A majoração da alíquota da COFINS-importação é constitucional, conforme entendimento do STF, e a cláusula de não discriminação do GATT não se aplica à comparação com a COFINS interna.</tese>
+<parameter name="resultado">Embargos rejeitados — ApCiv 5004779-11.2020.4.03.6104, 18/02/2022 ·  · Tema 1.047/STF
+-  — ApCiv 5004774-86.2020.4.03.6104, 18/02/2022 ·  · Tema 1.047/STF
+
+## Exclusão do ICMS da base de cálculo do PIS/COFINS; modulação do RE 574.706; indébito e consectários (2)
+- O ICMS deve ser excluído da base de cálculo do PIS/COFINS, sendo o montante destacado em notas fiscais. Contribuintes que discutiram a questão até 15/03/2017 têm direito ao indébito do quinquênio prescricional; os demais, somente às parcelas recolhidas a partir de 16/03/2017. O indébito é compensável administrativamente, com juros somente pela Taxa SELIC.</tese>
+<parameter name="resultado">Parcialmente provido — ApelRemNec 5003792-90.2021.4.03.6119, 18/02/2022 ·  · Tema 69/STF
+- O ICMS deve ser excluído da base de cálculo do PIS/COFINS. Contribuintes que discutiam a questão até 15/03/2017 têm direito à repetição do quinquênio; os demais, apenas às parcelas recolhidas a partir de 16/03/2017, observada a prescrição quinquenal.</tese>
+<parameter name="resultado">Parcialmente provido — ApelRemNec 5015904-22.2019.4.03.6100, 07/02/2022 ·  · Tema 69/STF
+
+## PIS/COFINS não cumulativo. Crédito sobre aquisição de bens monofásicos para revenda. Artigo 17 da Lei 11.033/2004 (1)
+- Não é possível constituir crédito de PIS/COFINS sobre o custo de aquisição de bens sujeitos à tributação monofásica. O artigo 17 da Lei 11.033/2004 apenas mantém créditos não vedados pela legislação. — ApCiv 5010988-75.2024.4.03.6000, 08/12/2026 · Desprovido · Tema 1.093/STJ
+
+## Embargos de declaração em embargos; PIS/COFINS; PER; procedimento de conformidade; alegada retroatividade da cobrança (1)
+- Embargos de declaração não se prestam a rediscutir a causa quando o acórdão já enfrentou a alegação de retroatividade. A autuação dos processos em 2022 para análise dos PER's não se confunde com os atos de glosa e cobrança, praticados somente após o encerramento da conformidade. Embargos rejeitados, com aplicação de multa por caráter protelatório.</tese>
+<parameter name="resultado">Embargos rejeitados — ApCiv 5003563-54.2025.4.03.6002, 07/12/2026 · 
+
+## Embargos de declaração rejeitados; juiz natural e cobrança de ressarcimento de PIS/COFINS (1)
+-  — ApCiv 5001349-62.2026.4.03.6000, 07/12/2026 · Embargos rejeitados
+
+## Embargos de declaração rejeitados; cobrança de ressarcimento indevido de PIS/COFINS a comerciante varejista de combustíveis (1)
+-  — ApCiv 5000924-35.2026.4.03.6000, 07/12/2026 · 
+
+## ITR. Ação anulatória. Tutela de urgência reiterada. Preclusão consumativa (1)
+-  — AI 5000802-77.2026.4.03.0000, 07/12/2026 · 
+
+## IRPJ e CSL. Exclusão de crédito presumido e benefícios de ICMS da base de cálculo. Mandado de segurança (1)
+-  — ApelRemNec 5003301-81.2023.4.03.6000, 04/12/2026 ·  · Tema 1.182/STJ
+
+## IRPJ/CSL. Benefícios fiscais de ICMS distintos do crédito presumido. Exclusão da base de cálculo. Art. 30 da Lei 12.973/2014 (1)
+- O Tema 1.182/STJ exige, para benefícios de ICMS distintos do crédito presumido, o atendimento dos requisitos do artigo 10 da LC 160/2017 e do artigo 30 da Lei 12.973/2014. Sem prova pré-constituída do registro em reserva de lucros, não cabe reconhecer o direito líquido e certo em mandado de segurança.</tese>
+<parameter name="resultado">Desprovido — ApCiv 5002294-20.2024.4.03.6000, 04/12/2026 ·  · Tema 1.182/STJ
+
+## Exclusão de IRRF e contribuição do empregado da base da contribuição patronal, SAT/RAT e terceiros (1)
+- Não há inconstitucionalidade na inclusão dessas parcelas na base de cálculo, segundo o Tema 1.221 do STF e a jurisprudência consolidada do STJ no Tema 1.174. A segurança foi denegada e a sentença reformada. — ApCiv 5008033-08.2023.4.03.6000, 02/12/2026 · Provido · Tema 1.221/STF, Tema 1.174/STJ
+
+## Contribuição previdenciária patronal sobre remuneração de aprendizes; desistência do recurso de apelação (1)
+- Homologado o pedido de desistência do recurso, com baixa dos autos à origem após o trânsito em julgado. Não houve análise do mérito tributário.</tese>
+<parameter name="resultado">Não conhecido — ApCiv 5008248-81.2023.4.03.6000, 02/12/2026 · 
+
+## Crédito presumido de ICMS fora da base do IRPJ/CSL; compensação; ajuste de prejuízos fiscais (1)
+-  — ApelRemNec 5009388-53.2023.4.03.6000, 30/11/2026 · Desprovido · Tema 1.182/STJ, Tema 1.416/STJ
+
+## Incentivo fiscal de ICMS (MS-Empreendedor) na base de cálculo do IRPJ/CSL (1)
+-  — ApCiv 5001998-95.2024.4.03.6000, 30/11/2026 ·  · Tema 1.182/STJ, Tema 1.416/STJ
+
+## Crédito presumido de ICMS fora da base de cálculo do IRPJ/CSL; compensação; ajuste de prejuízos fiscais (1)
+- Crédito presumido de ICMS não integra a base de cálculo do IRPJ/CSL, pois a União não pode apropriar-se de incentivo fiscal estadual dado sob forma de crédito. Por isso, é irrelevante a alteração trazida pela Lei 14.789/2023, e é devida a compensação do indébito com ajuste dos prejuízos fiscais e bases negativas.</tese>
+<parameter name="resultado">Desprovido — ApelRemNec 5002330-62.2024.4.03.6000, 30/11/2026 ·  · Tema 1.182/STJ, Tema 1.416/STJ
+
+## Exclusão de crédito presumido de ICMS da base de cálculo do IRPJ/CSL; compensação do indébito (1)
+-  — ApelRemNec 5009283-76.2023.4.03.6000, 30/11/2026 · 
+
+## Embargos de declaração. PIS/Cofins. PER/DCOMP. Procedimento de conformidade. Alegada retroatividade da cobrança (1)
+- O procedimento de conformidade é etapa preliminar e consensual, sem contraditório. A glosa e a cobrança, feitas após o esgotamento do prazo de autorregularização, observam o contraditório no processo administrativo fiscal. A numeração do processo indica a autuação em 2022, não a data dos atos de cobrança. Embargos que apenas rediscutem o julgado são rejeitados.</tese>
+<parameter name="resultado">Embargos rejeitados — RemNecCiv 5003563-54.2025.4.03.6002, 30/11/2026 · 
+
+## Crédito presumido de ICMS fora da base de cálculo do IRPJ/CSL; afastamento de litispendência (1)
+- Litispendência exige identidade de causa de pedir e pedido; fatos geradores e legislação distintos afastam a identidade. Crédito presumido de ICMS não integra a base de cálculo do IRPJ/CSL, o que torna irrelevante a LC 160/2017 e a revogação do artigo 30 da Lei 12.973/2014 para esse ponto. Indébito reconhecido pode ser compensado administrativamente, observada a SELIC e a prescrição quinquenal, mas a restituição administrativa é vedada e o precatório só cabe para valores posteriores à impetração.</tese>
+<parameter name="resultado">Parcialmente provido — ApCiv 5004776-38.2024.4.03.6000, 30/11/2026 ·  · Tema 831/STF, Tema 1.262/STF
+
+## PIS/COFINS na própria base de cálculo; aplicação analógica do Tema 69 (1)
+- Não há inconstitucionalidade por analogia. A inclusão do PIS/COFINS nas próprias bases de cálculo, pelo cálculo por dentro, não viola os conceitos de receita e faturamento nem a capacidade contributiva. O Tema 69 não se estende a outros tributos. — ApCiv 5012157-97.2024.4.03.6000, 30/11/2026 · Desprovido · Tema 69/STF, Tema 1.067/STF, Tema 1.135/STF, Tema 1.223/STJ, Tema 1.048/STF
+
+## Crédito presumido de ICMS fora da base de cálculo do IRPJ/CSL; compensação e repetição de indébito em mandado de segurança (1)
+- Crédito presumido de ICMS não integra a base de cálculo do IRPJ/CSL, por ser incentivo fiscal estadual. Reconhecido o indébito, cabe compensação administrativa com SELIC, prescrição quinquenal e trânsito em julgado; precatório só para período posterior à impetração. — ApelRemNec 5000123-38.2025.4.03.6006, 30/11/2026 · Parcialmente provido · Tema 831/STF, Tema 1.262/STF, Tema 228/STJ
+
+## Crédito presumido de ICMS fora da base de cálculo do IRPJ/CSL e PIS/COFINS; compensação do indébito (1)
+- Crédito presumido de ICMS, por ser incentivo fiscal estadual, não integra a base de cálculo do IRPJ/CSL nem do PIS/COFINS. Reconhecido o indébito, a compensação observa a SELIC, a prescrição quinquenal e o trânsito em julgado. — ApelRemNec 5002692-64.2024.4.03.6000, 30/11/2026 · Provido · Tema 843/STF
+
+## IRPJ/CSL, benefícios fiscais de ICMS distintos do crédito presumido, mandado de segurança (1)
+- Para benefícios fiscais de ICMS distintos do crédito presumido, a exclusão das bases de cálculo do IRPJ e da CSL exige o atendimento aos requisitos do artigo 10 da LC 160/2017 e do artigo 30 da Lei 12.973/2014. Em mandado de segurança, esse direito deve ser demonstrado por prova documental pré-constituída, sem dilação probatória. A Lei 14.789/2023 revogou validamente o regime anterior e instituiu novo regime a partir de 01/01/2024.</tese>
+<parameter name="resultado">Acórdão mantido — ApelRemNec 5013703-56.2025.4.03.6000, 30/11/2026 ·  · Tema 1.182/STJ
+
+## IRPJ/CSL. Benefícios fiscais de ICMS distintos do crédito presumido. Art. 30 da Lei 12.973/2014 (1)
+-  — ApCiv 5003091-93.2024.4.03.6000, 30/11/2026 ·  · Tema 1.182/STJ
+
+## Crédito presumido de ICMS fora da base de cálculo do IRPJ/CSL; compensação e repetição por precatório (1)
+- Crédito presumido de ICMS não integra a base de cálculo do IRPJ/CSL, pois a União não pode neutralizar incentivo fiscal estadual dado sob forma de crédito. Reconhecido o indébito, cabe compensação administrativa com SELIC desde cada recolhimento, prescrição quinquenal e trânsito em julgado; a repetição por precatório em ação própria também é admitida.</tese>
+<parameter name="resultado">Desprovido — ApelRemNec 5007934-04.2024.4.03.6000, 30/11/2026 · 
+
+## Crédito presumido de ICMS fora da base de cálculo do IRPJ/CSL; compensação; prejuízos fiscais (1)
+-  — ApelRemNec 5003166-35.2024.4.03.6000, 30/11/2026 ·  · Tema 117/STF
+
+## IRPJ/CSL sobre recuperação de indébito de PIS/COFINS com exclusão do ICMS (1)
+- O ressarcimento de PIS/COFINS, por exclusão do ICMS da base de cálculo, gera lucro tributável sujeito a IRPJ/CSL. Não há bitributação, pois o valor pago foi deduzido como despesa na operação anterior. — ApCiv 5010393-76.2024.4.03.6000, 30/11/2026 · Desprovido · Tema 69/STF
+
+## CONDECINE em ação coletiva de associação de provedores; Simples Nacional; coisa julgada (1)
+-  — ApelRemNec 5010147-90.2018.4.03.6000, 30/11/2026 ·  · Tema 499/STF, Tema 1.076/STJ
+
+## PERT. Desistência com renúncia. Honorários advocatícios sucumbenciais. Baixo valor da causa (1)
+- A dispensa de honorários do PERT é excepcional e restrita às ações que discutem débitos tributários a quitar no parcelamento. Ação que trata apenas de procedimento de consolidação não se enquadra nela. Na desistência com renúncia aplica-se o artigo 90, caput, do CPC, com honorários fixados por equidade.</tese>
+<parameter name="resultado">Provido — ApCiv 5003019-82.2019.4.03.6000, 30/11/2026 · 
+
+## Contribuição ao Senar sobre exportação de açúcar, imunidade de receitas de exportação indireta (1)
+- A imunidade das receitas de exportação, prevista no art. 149, § 2º, I, da Constituição, alcança a exportação indireta com participação de sociedade exportadora intermediária, conforme o entendimento do Tema 674 do STF. Nega-se provimento à remessa necessária, mantendo a sentença que concedeu a segurança.</tese>
+<parameter name="resultado">Desprovido — RemNecCiv 5005368-48.2025.4.03.6000, 30/11/2026 ·  · Tema 674/STF
+
+## Encaminhamento de débitos tributários vencidos à PGFN para inscrição em dívida ativa (1)
+-  — ApelRemNec 5005723-58.2025.4.03.6000, 30/11/2026 · 
+
+## Imposto de renda. Dedução em dobro de despesas com programa de alimentação do trabalhador. Remessa necessária não conhecida (1)
+- Havendo desinteresse da União em recorrer, com reconhecimento da procedência do pedido, não cabe remessa necessária. O § 2º do artigo 19 da Lei 10.522/2002 afasta o duplo grau obrigatório nesse caso.</tese>
+<parameter name="resultado">Não conhecido — RemNecCiv 5013461-34.2024.4.03.6000, 30/11/2026 · 
+
+## Isenção de IRPF para portador de cardiopatia grave; restituição do indébito (1)
+- A restituição do indébito deve ser feita após o trânsito em julgado, com prévia liquidação e observância do regime constitucional dos precatórios, inclusive o período de graça, sem atualização monetária nesse período. — ApCiv 5004827-88.2020.4.03.6000, 28/11/2026 · Provido · Tema 1.262/STF, Tema 250/STJ
 
 ## Mora administrativa em pedido de ressarcimento PER/DCOMP; prazo de 360 dias (1)
 - O prazo de 360 dias do artigo 24 da Lei 11.457/2007 para decisão administrativa em pedidos fiscais deve ser observado. Sem motivo razoável para o atraso, configura-se mora ilegal e cabe determinar a análise. — RemNecCiv 5000426-36.2026.4.03.6000, 19/11/2026 · Desprovido
@@ -1322,9 +1987,6 @@ Gerado do índice dos julgados do Relator (1561 julgados, 1213 assuntos). Teses 
 
 ## Exclusão do ICMS da base de cálculo do PIS/COFINS e modulação de efeitos (1)
 -  — ApelRemNec 5000020-73.2021.4.03.6102, 14/11/2023 ·  · Tema 69/STF
-
-## ICMS na base de cálculo do PIS/COFINS; modulação de efeitos; juízo de retratação (1)
--  — ApelRemNec 5017833-27.2018.4.03.6100, 14/11/2023 ·  · Tema 69/STF
 
 ## Contribuição previdenciária patronal sobre verbas remuneratórias; vale alimentação in natura; compensação administrativa (1)
 - Incide contribuição sobre ganhos habituais do empregado, anteriores ou posteriores à EC 20/1998. Somente o vale alimentação prestado in natura, e não em pecúnia, pode ser excluído da incidência. O contribuinte tem direito à compensação administrativa, com correção exclusivamente pela Taxa SELIC.</tese>
@@ -1886,9 +2548,6 @@ Gerado do índice dos julgados do Relator (1561 julgados, 1213 assuntos). Teses 
 ## IRPJ e CSLL sobre juros de mora, correção monetária e indexadores além da Selic (1)
 -  — ApelRemNec 5027214-54.2021.4.03.6100, 30/05/2023 ·  · Tema 962/STF, Tema 504/STJ, Tema 1.160/STJ
 
-## Exclusão do ISS da base de cálculo do PIS/COFINS; modulação e compensação do indébito (1)
--  — ApCiv 5023492-12.2021.4.03.6100, 30/05/2023 ·  · Tema 69/STF
-
 ## Contribuições previdenciárias sobre PLR sem negociação comprovada; multas cumuladas (1)
 -  — ApCiv 5007744-76.2017.4.03.6100, 25/05/2023 ·  · Tema 344/STF
 
@@ -2052,9 +2711,6 @@ Gerado do índice dos julgados do Relator (1561 julgados, 1213 assuntos). Teses 
 - Embargos rejeitados quanto à alegada omissão e ao erro de julgamento, pois a coisa julgada formada antes da modulação foi preservada. Acolhidos apenas para afastar a condenação em honorários na ação originária de mandado de segurança, nos termos do art. 25 da Lei 12.016/2009.</tese>
 <parameter name="resultado">Embargos rejeitados — CumSen 5010515-18.2022.4.03.0000, 11/04/2023 ·  · Tema 69/STF, Tema 881/STF, Tema 885/STF
 
-## Exclusão do ISS da base de cálculo do PIS e da COFINS (1)
--  — AI 5007786-82.2023.4.03.0000, 11/04/2023 · 
-
 ## ISS na base de cálculo do PIS/COFINS; modulação e repetição do indébito (1)
 - A inclusão do ISS na base de cálculo do PIS/COFINS é inconstitucional, aplicando-se por identidade de razões o precedente do ICMS e sua modulação. O indébito gera direito à compensação administrativa, com precatório admitido em mandado de segurança, observados prazo prescricional e Selic.</tese>
 <parameter name="resultado">Parcialmente provido — ApelRemNec 5024004-92.2021.4.03.6100, 03/04/2023 ·  · Tema 69/STF, Tema 1.075/STF
@@ -2165,9 +2821,6 @@ Gerado do índice dos julgados do Relator (1561 julgados, 1213 assuntos). Teses 
 ## Alcance do Tema 962/STF: IRPJ/CSL sobre SELIC e outros índices (1)
 -  — ApCiv 5026440-58.2020.4.03.6100, 20/03/2023 ·  · Tema 962/STF
 
-## Exclusão do ICMS da base de cálculo do PIS/COFINS; modulação e ressarcimento (1)
--  — ApCiv 5004089-78.2022.4.03.6114, 20/03/2023 ·  · Tema 69/STF
-
 ## Embargos de declaração rejeitados; crédito presumido de ICMS fora da base do PIS/COFINS (1)
 - Não há omissão, contradição ou obscuridade quando o acórdão enfrenta os pontos suscitados e apenas se rediscute o mérito. A afetação de tema à repercussão geral, sem decisão de suspensão nos autos, não impõe o sobrestamento do feito. — ApCiv 5007001-27.2021.4.03.6100, 20/03/2023 · Embargos rejeitados · Tema 1.075/STF
 
@@ -2245,9 +2898,6 @@ Gerado do índice dos julgados do Relator (1561 julgados, 1213 assuntos). Teses 
 ## ICMS na base de cálculo do PIS/COFINS; pedidos de ressarcimento; vedação do artigo 59 da IN 1.717/2017 na pendência de ação (1)
 - A vedação administrativa à restituição na pendência de ação judicial é compatível com o artigo 170-A do CTN, desde que haja correlação entre as discussões. Não comprovada essa correlação no caso, a autoridade fiscal deve apreciar os pedidos.</tese>
 <parameter name="resultado">Desprovido — ApelRemNec 5016329-49.2019.4.03.6100, 20/03/2023 · 
-
-## Embargos de declaração rejeitados; exclusão do ICMS-ST da base do PIS/COFINS do substituído (1)
-- Os embargos de declaração são manifestamente improcedentes, pois visam rediscutir o mérito, sem omissão, contradição ou obscuridade. O acórdão embargado entendeu que o ICMS-ST não compõe a base do PIS/COFINS do substituído, por aplicação do RE 574.706. — ApelRemNec 5003841-51.2022.4.03.6102, 20/03/2023 · Embargos rejeitados · Tema 201/STF, Tema 1.075/STF
 
 ## ISSQN sobre serviços da ECT; imunidade recíproca; restituição de indébito (1)
 - Os serviços da ECT, inclusive os prestados fora do regime de monopólio, são abrangidos pela imunidade recíproca. Para restituir o ISSQN, a ECT deve provar que suportou integralmente o encargo financeiro, não bastando presunção sem amparo legal ou prova genérica.</tese>
@@ -2332,10 +2982,6 @@ Gerado do índice dos julgados do Relator (1561 julgados, 1213 assuntos). Teses 
 
 ## IRPJ e CSLL sobre taxa Selic em repetição de indébito; alcance e modulação (1)
 -  — ApCiv 5010584-05.2021.4.03.6105, 20/03/2023 ·  · Tema 962/STF
-
-## Redução de alíquotas de CSL e IRPJ para serviços hospitalares no lucro presumido (1)
-- Para fins de alíquota reduzida, o que importa é a natureza do serviço prestado, e não o local ou a estrutura física. Após a Lei 11.727/2008, exige-se constituição como sociedade empresária, comprovada por registro na Junta Comercial, e regularidade sanitária, comprovada por alvará de vigilância sanitária estadual ou municipal.</tese>
-<parameter name="resultado">Parcialmente provido — ApelRemNec 5026466-56.2020.4.03.6100, 20/03/2023 · 
 
 ## IRPJ e CSLL sobre SELIC em depósitos judiciais (1)
 - O Tema 962 se limita à SELIC em repetição de indébito tributário. A SELIC sobre depósitos judiciais segue sujeita à incidência de IRPJ e CSLL, conforme a jurisprudência do Tema 504 do STJ. — ApCiv 5003023-76.2020.4.03.6100, 20/03/2023 · Desprovido · Tema 962/STF, Tema 504/STJ
@@ -3188,10 +3834,6 @@ Gerado do índice dos julgados do Relator (1561 julgados, 1213 assuntos). Teses 
 ## PIS e Cofins sobre a própria base de cálculo; extensão do RE 574.706; embargos rejeitados (1)
 - O precedente do RE 574.706 não se aplica às contribuições PIS e Cofins, cuja base de cálculo inclui as receitas e o faturamento da empresa, mesmo com posterior destinação a custos. Não há omissão, contradição ou obscuridade em acórdão que assim decide, sendo inviável a rediscussão da causa por embargos de declaração. — ApCiv 5007320-58.2022.4.03.6100, 02/12/2022 · Embargos rejeitados · Tema 69/STF
 
-## Exclusão do ICMS da base de cálculo do PIS/COFINS; modulação e ressarcimento do indébito (1)
-- O ICMS não integra a base de cálculo do PIS/COFINS. Contribuintes que discutiam a questão até 15/03/2017 têm direito à repetição do indébito do quinquênio prescricional; os demais, apenas às parcelas recolhidas a partir de 16/03/2017.</tese>
-<parameter name="resultado">Parcialmente provido — ApCiv 5006959-18.2021.4.03.6119, 02/12/2022 ·  · Tema 69/STF
-
 ## Exclusão do ISS e do PIS/COFINS na base de cálculo do PIS/COFINS; indébito e modulação (1)
 - A inclusão do ISS na base de cálculo do PIS/COFINS é inconstitucional, por identidade de razões com o RE 574.706 (ICMS), enquanto pendente o RE 592.616. O indébito é compensável administrativamente, com prescrição quinquenal, trânsito em julgado e Selic; a modulação foi afastada por maioria. — ApelRemNec 5004304-76.2020.4.03.6000, 02/12/2022 · Parcialmente provido · Tema 69/STF
 
@@ -3296,9 +3938,6 @@ Gerado do índice dos julgados do Relator (1561 julgados, 1213 assuntos). Teses 
 - Embargos de declaração não servem para rediscutir o mérito quando o acórdão enfrentou expressamente as teses. O crédito presumido de ICMS é incentivo fiscal para redução de custos e não integra a base de cálculo do PIS/COFINS, conforme jurisprudência consolidada do STJ.</tese>
 <parameter name="resultado">Embargos rejeitados — ApelRemNec 5003435-97.2017.4.03.6104, 07/11/2022 · 
 
-## PIS e Cofins sobre a própria base de cálculo; extensão do RE 574.706 e embargos de declaração rejeitados (1)
--  — ApCiv 5003167-23.2021.4.03.6130, 07/11/2022 · Embargos rejeitados · Tema 69/STF
-
 ## Contribuições a terceiros. Limitação da base de cálculo a 20 salários mínimos. Tutela de urgência (1)
 -  — AI 5013386-21.2022.4.03.0000, 07/11/2022 ·  · Tema 1.079/STJ
 
@@ -3372,18 +4011,11 @@ Gerado do índice dos julgados do Relator (1561 julgados, 1213 assuntos). Teses 
 ## Exclusão do ICMS da base de cálculo do PIS/COFINS; modulação; repetição de indébito (1)
 -  — ApCiv 5004131-34.2020.4.03.6103, 07/11/2022 ·  · Tema 69/STF
 
-## ICMS na base de cálculo do PIS/COFINS; modulação do RE 574.706; indébito e compensação (1)
-- O ICMS a ser excluído da base do PIS/COFINS é o destacado em notas fiscais. Contribuintes que discutiram a matéria até 15/03/2017 têm direito à restituição do quinquênio anterior à propositura; os demais, apenas das parcelas recolhidas a partir de 16/03/2017. O indébito é compensável administrativamente, com juros pela Taxa SELIC.</tese>
-<parameter name="resultado">Parcialmente provido — ApelRemNec 5004973-23.2020.4.03.6100, 07/11/2022 ·  · Tema 69/STF
-
 ## ICMS na base de cálculo do PIS/COFINS; modulação do RE 574.706 e repetição do indébito (1)
 -  — ApCiv 5000340-78.2017.4.03.6130, 07/11/2022 ·  · Tema 69/STF
 
 ## Conversão em renda de depósito judicial com redução de encargos (anistia Lei 11.941/2009) (1)
 - Depósito judicial equivale a constituição por iniciativa do contribuinte, sendo admissível a conversão em renda conforme cálculo do contribuinte, à sua conta e risco. Ao Fisco fica reservado o direito de apurar e lançar de ofício eventual diferença. — AI 5005453-65.2020.4.03.0000, 07/11/2022 · Parcialmente provido
-
-## Exclusão do ICMS da base de cálculo do PIS/COFINS; modulação; ressarcimento do indébito (1)
--  — ApCiv 5002166-84.2021.4.03.6103, 07/11/2022 ·  · Tema 69/STF
 
 ## Exclusão de crédito presumido de ICMS da base de cálculo de IRPJ e CSLL; compensação de indébito (1)
 - Créditos presumidos de ICMS não compõem a base de cálculo de IRPJ e CSLL, sem condicionamento contábil como subvenção para investimento. O indébito fiscal é compensável nos termos do CTN e da Lei 9.430/1996, vedada a restituição administrativa por ressarcimento direto de título judicial.</tese>
@@ -3624,9 +4256,6 @@ Gerado do índice dos julgados do Relator (1561 julgados, 1213 assuntos). Teses 
 - A União, por meio da Receita Federal do Brasil, detém atuação processual exclusiva na defesa das contribuições, próprias ou destinadas a terceiros, afastando a integração de entidades terceiras. O sobrestamento do recurso não impede o exame de questão processual anterior ao mérito afetado.</tese>
 <parameter name="resultado">Desprovido — AI 5001198-93.2022.4.03.0000, 23/09/2022 ·  · Tema 1.079/STJ
 
-## PIS e Cofins sobre própria base de cálculo; extensão do RE 574.706 ao cálculo por dentro (1)
--  — ApCiv 5007320-58.2022.4.03.6100, 23/09/2022 ·  · Tema 1.233.096/STF
-
 ## Creditamento de PIS e COFINS sobre ativo imobilizado adquirido antes de 30/04/2004 (1)
 -  — ApCiv 0007019-39.2012.4.03.6104, 23/09/2022 ·  · Tema 244/STF
 
@@ -3863,9 +4492,6 @@ Gerado do índice dos julgados do Relator (1561 julgados, 1213 assuntos). Teses 
 ## Embargos à execução fiscal; CDA sem demonstrativo de cálculo; ICMS na base do PIS/COFINS sem prova de excesso (1)
 - A CDA que contém os elementos de identificação do crédito dispensa demonstrativo de cálculo. A mera tese de inconstitucionalidade não desconstitui o título sem a prova do excesso de execução no valor cobrado. — ApCiv 5226447-09.2020.4.03.9999, 27/08/2022 · Desprovido
 
-## Juízo de retratação. ICMS na base de cálculo do PIS/COFINS. Modulação de efeitos. Sucumbência recíproca (1)
-- Após a modulação do RE 574.706, o indébito do ICMS na base do PIS/COFINS fica limitado aos recolhimentos feitos a partir de 16/03/2017 para quem ajuizou a ação depois dessa data. A sucumbência passa a ser recíproca, apurada na liquidação, com exclusão da honorária recursal imposta à ré. — ApCiv 5015279-85.2019.4.03.6100, 27/08/2022 · Provido · Tema 69/STF
-
 ## Sub-rogação do arrematante em dívidas de IPTU anteriores à arrematação, com advertência no edital (1)
 - A regra do artigo 130, parágrafo único, do CTN pode ser afastada quando o edital de alienação judicial fixa expressamente a responsabilidade do arrematante pelos débitos pretéritos de IPTU. Nesse caso, admite-se a sub-rogação do arrematante nessas dívidas.</tese>
 <parameter name="resultado">Provido — AI 5018895-64.2021.4.03.0000, 27/08/2022 · 
@@ -3937,9 +4563,6 @@ Gerado do índice dos julgados do Relator (1561 julgados, 1213 assuntos). Teses 
 - O parecer que dispensa a Fazenda de contestar e recorrer não elimina o interesse de agir quando subsistem outros pontos jurídicos controvertidos e questões fáticas a serem dirimidas. A controvérsia sobre o aproveitamento integral dos créditos de PIS/COFINS no regime não cumulativo mantém o objeto da causa.</tese>
 <parameter name="resultado">Provido — ApCiv 5009040-37.2021.4.03.6119, 27/08/2022 ·  · Tema 69/STF
 
-## Exclusão do ISS da base de cálculo do PIS/COFINS; modulação do RE 574.706; compensação do indébito (1)
--  — ApelRemNec 5006755-98.2021.4.03.6110, 27/08/2022 ·  · Tema 69/STF
-
 ## Exclusão da taxa Selic da base de cálculo do IRPJ/CSL e do PIS/COFINS em mandado de segurança (1)
 - A decisão do STF no Tema 962 restringe-se ao IRPJ/CSL. Não se estende ao PIS/COFINS, cuja base de incidência é receita ou faturamento, o que abrange a Selic recebida em repetição de indébito. O RE 574.706 não se aplica a essa hipótese. — ApCiv 5006909-89.2021.4.03.6119, 27/08/2022 · Parcialmente provido · Tema 962/STF, Tema 574/STF
 
@@ -3954,10 +4577,6 @@ Gerado do índice dos julgados do Relator (1561 julgados, 1213 assuntos). Teses 
 
 ## PAT. Dedução do lucro tributável. Decretos sem inovar a Lei 6.321/1976. Embargos rejeitados (1)
 - Embargos de declaração não servem para rediscutir a causa. O acórdão tratou expressamente dos pontos invocados e não há vício sanável na via eleita. — ApelRemNec 5032143-38.2018.4.03.6100, 27/08/2022 · Embargos rejeitados
-
-## Vedação à compensação de estimativas mensais de IRPJ/CSL no lucro real (1)
-- A vedação legal à compensação de estimativas mensais de IRPJ/CSL não afeta a tributação pelo lucro real nem configura majoração de tributo. Não há direito adquirido à compensação de estimativas, que depende de lei, e o saldo negativo apurado ao final do ano-calendário permanece passível de aproveitamento ou compensação.</tese>
-<parameter name="resultado">Desprovido — ApCiv 5017699-63.2019.4.03.6100, 27/08/2022 · 
 
 ## Embargos de declaração. Lucro presumido. Exclusão do ISS da base do IRPJ/CSL. Extensão do RE 574.706 indevida (1)
 - Não há vício em acórdão que afasta a extensão do RE 574.706 ao IRPJ/CSL no lucro presumido, pois o faturamento não é base de cálculo nem fato gerador desses tributos. Embargos que apenas rediscutem o mérito são rejeitados. — ApCiv 5027299-79.2017.4.03.6100, 27/08/2022 · Embargos rejeitados · Tema 69/STF, Tema 574/STF
@@ -4020,10 +4639,6 @@ Gerado do índice dos julgados do Relator (1561 julgados, 1213 assuntos). Teses 
 ## Embargos de declaração rejeitados; PIS/COFINS sobre própria base de cálculo; extensão do RE 574.706 (1)
 - Não há omissão, contradição ou obscuridade no acórdão. O precedente do ICMS não se estende ao PIS/COFINS, pois a técnica do cálculo por dentro não é vedada pela Constituição para essas contribuições. — ApCiv 5008862-48.2021.4.03.6100, 27/08/2022 · Embargos rejeitados · Tema 69/STF
 
-## Exclusão do ICMS-ST da base de cálculo do PIS/COFINS do substituído (1)
-- O ICMS-ST não integra a base de cálculo do PIS/COFINS do substituído, pois há apenas trânsito de valores e o regime de substituição não desfigura a natureza do imposto estadual. Embargos de declaração rejeitados por inexistência de omissão, contradição ou obscuridade.</tese>
-<parameter name="resultado">Embargos rejeitados — ApCiv 5021585-36.2020.4.03.6100, 27/08/2022 ·  · Tema 69/STF, Tema 201/STF
-
 ## PIS/COFINS não-cumulatividade; creditamento de insumos no comércio varejista; embargos de declaração rejeitados (1)
 - Não há vício sanável em embargos de declaração quando o acórdão enfrentou expressamente os pontos suscitados e a parte pretende apenas rediscutir o mérito. O creditamento de insumos segue o critério da essencialidade, e o regime específico de créditos previsto em lei afasta a via do insumo.</tese>
 <parameter name="resultado">Embargos rejeitados — ApCiv 5018753-93.2021.4.03.6100, 27/08/2022 ·  · Tema 779/STJ, Tema 780/STJ, Tema 779/STF
@@ -4047,9 +4662,6 @@ Gerado do índice dos julgados do Relator (1561 julgados, 1213 assuntos). Teses 
 ## Dedução de despesas médicas em estabelecimento geriátrico sem natureza hospitalar no IRPF (1)
 - A dedução de internação em geriátrico restringe-se a serviços de natureza hospitalar, não alcançando clínicas, casas de repouso e entidades congêneres. Não cabe analogia em matéria tributária, devendo a norma ser interpretada literalmente (art. 111 do CTN). Ausente o perigo de dano, não se concede tutela antecipada. — AI 5023723-06.2021.4.03.0000, 27/08/2022 · Desprovido
 
-## Embargos de declaração rejeitados; PIS e COFINS sobre a própria base de cálculo (1)
-- Não há omissão, contradição ou obscuridade no acórdão que afastou a extensão do RE 574.706 à inclusão do próprio PIS/COFINS na base de cálculo. A técnica do "cálculo por dentro" não é vedada pela Constituição, e a tese do ICMS não se estende automaticamente às contribuições. — ApCiv 5003038-10.2020.4.03.6144, 27/08/2022 · Embargos rejeitados · Tema 69/STF, Tema 1.024/STF
-
 ## Embargos de declaração rejeitados; compensação de saldo negativo de IRPJ/CSL sem prévia entrega da ECF (1)
 - A exigência de prévia entrega da escrituração contábil fiscal para a compensação de saldo negativo de IRPJ/CSL é legal, pois visa aferir a liquidez e a certeza do crédito. Embargos que apenas rediscutem o mérito são rejeitados. — ApCiv 5003908-61.2018.4.03.6100, 27/08/2022 · Embargos rejeitados
 
@@ -4061,9 +4673,6 @@ Gerado do índice dos julgados do Relator (1561 julgados, 1213 assuntos). Teses 
 
 ## Embargos de declaração rejeitados; ressarcimento de indébito de PIS/COFINS sem via administrativa (1)
 -  — ApCiv 5005692-68.2021.4.03.6100, 27/08/2022 ·  · Tema 831/STF, Tema 574/STF
-
-## PIS/COFINS sobre a própria base de cálculo; embargos de declaração rejeitados (1)
-- O precedente do RE 574.706 sobre o ICMS não se aplica às contribuições do PIS/COFINS, que integram as próprias bases de cálculo. Embargos de declaração sem omissão, contradição ou obscuridade são rejeitados. — ApCiv 5008420-04.2020.4.03.6105, 27/08/2022 · Embargos rejeitados · Tema 69/STF, Tema 1.067/STF
 
 ## Isenção de imposto de renda para portador de moléstia grave (1)
 - A lista de moléstias do artigo 6º, XIV, da Lei 7.713/1988 é taxativa, mas a contemporaneidade dos sintomas não é exigida. Comprovada paralisia irreversível e incapacitante, a isenção é devida a partir da data em que demonstrada a condição. — ApCiv 5009493-11.2020.4.03.6105, 27/08/2022 · Provido
@@ -4213,9 +4822,6 @@ Gerado do índice dos julgados do Relator (1561 julgados, 1213 assuntos). Teses 
 - A Lei 11.457/2007 atribui à Receita Federal do Brasil a defesa judicial das contribuições, inclusive as destinadas a terceiros. A atuação da União é exclusiva, afastando a integração de entidades terceiras, salvo quando a lei autorizar cobrança direta pela destinatária.</tese>
 <parameter name="resultado">Desprovido — AI 5023563-78.2021.4.03.0000, 22/07/2022 · 
 
-## Redirecionamento de execução fiscal a sócios por dissolução irregular certificada por oficial de justiça (1)
-- A certidão do oficial de justiça que atesta a não localização da empresa no endereço registrado basta para comprovar a dissolução irregular e justificar o redirecionamento aos sócios administradores. Não se exige, por ora, prévio incidente de desconsideração enquanto a tese do IRDR pertinente estiver suspensa. — AI 5023548-12.2021.4.03.0000, 22/07/2022 · Desprovido · IRDR1/TRF3
-
 ## Embargos de declaração rejeitados; prescrição redirecionamento a sucessores em execução fiscal (1)
 - Embargos de declaração não servem para rediscutir a causa quando o acórdão tratou expressa e motivadamente dos pontos suscitados. O termo inicial da prescrição contra sucessores é a ciência da certidão do oficial de justiça sobre a falência. — ApCiv 5007372-87.2018.4.03.6102, 22/07/2022 · Embargos rejeitados
 
@@ -4291,9 +4897,6 @@ Gerado do índice dos julgados do Relator (1561 julgados, 1213 assuntos). Teses 
 ## Redução de alíquotas de CSL e IRPJ para clínica odontológica no lucro presumido (1)
 - Serviços de clínica odontológica de menor complexidade não se enquadram como serviços hospitalares para fim de redução de alíquotas. O benefício exige natureza do serviço prestado, sociedade empresária e regularidade sanitária, comprovadas objetivamente. — ApCiv 5001725-77.2021.4.03.6144, 22/07/2022 · Desprovido · Tema 1.116.399/STJ
 
-## Creditamento de PIS/COFINS em regime monofásico ou alíquota zero, fora do programa de incentivo (1)
-- Não há direito ao creditamento de PIS/COFINS em aquisições sob regime monofásico ou alíquota zero, por incompatibilidade com a não cumulatividade. A jurisprudência do STJ e do TRF-3 afasta a apuração de crédito nesses casos, salvo determinação legal expressa em contrário. — ApCiv 5001954-43.2019.4.03.6100, 22/07/2022 · Desprovido
-
 ## Agravo interno contra decisão monocrática em apelação sobre IRPJ/CSL, não incidência, modulação temporal (1)
 -  — ApCiv 5014884-93.2019.4.03.6100, 22/07/2022 · Desprovido · Tema 962/STF
 
@@ -4302,9 +4905,6 @@ Gerado do índice dos julgados do Relator (1561 julgados, 1213 assuntos). Teses 
 
 ## ICMS excluído da base de cálculo do PIS/COFINS; valor destacado em notas fiscais; coisa julgada (1)
 - O ICMS a ser excluído da base de cálculo do PIS/COFINS é o destacado nas notas fiscais, conforme decidido no RE 574.706 e nos seus embargos de declaração. A Solução de Consulta COSIT 13/2018 não pode restringir esse valor ao ICMS a recolher. — RemNecCiv 5012477-17.2019.4.03.6100, 22/07/2022 · Desprovido · Tema 69/STF
-
-## Embargos de declaração rejeitados; exclusão do ICMS-ST da base de cálculo do PIS/COFINS (1)
-- Embargos de declaração são improcedentes quando buscam rediscutir o julgado sem apontar vício sanável. A preliminar de falta de interesse de agir foi expressamente rejeitada no acórdão embargado. — ApelRemNec 5006111-73.2021.4.03.6105, 22/07/2022 · Embargos rejeitados · Tema 69/STF
 
 ## Retratação. Incidência de IRPJ e CSLL sobre taxa Selic em repetição de indébito (1)
 -  — ApCiv 5004686-73.2020.4.03.6128, 22/07/2022 ·  · Tema 962/STF
@@ -4340,3 +4940,1331 @@ Gerado do índice dos julgados do Relator (1561 julgados, 1213 assuntos). Teses 
 
 ## ICMS na base de cálculo do PIS/COFINS; embargos de declaração; sucumbência recíproca após modulação (1)
 - Com a modulação dos efeitos da tese do RE 574.706, a sucumbência é recíproca e proporcional aos períodos em que cada parte decaiu, apurada na liquidação, sem compensação. Embargos declaratórios acolhidos em parte para esse fim, sem efeitos infringentes quanto ao restante. — ApelRemNec 5000749-42.2020.4.03.6100, 14/07/2022 · Embargos rejeitados · Tema 69/STF
+
+## ICMS na base de cálculo do PIS/COFINS; modulação e sucumbência recíproca (1)
+- A modulação dos efeitos da tese do RE 574.706 gera sucumbência recíproca, apurada em proporção aos períodos em que cada parte venceu, com cálculo na liquidação de sentença. Não há determinação de nova readequação da base de cálculo do creditamento. — ApCiv 5000562-56.2020.4.03.6125, 14/07/2022 · Parcialmente provido · Tema 69/STF
+
+## Parcelamento Lei 11.941/2009; pagamentos ínfimos; exclusão do parcelamento (1)
+-  — ApCiv 0004102-48.2015.4.03.6102, 14/07/2022 · 
+
+## Eletrobrás, empréstimo compulsório sobre energia elétrica, prescrição afastada, sentença confirmada (1)
+- Afastada a prescrição, os critérios de correção e juros seguem o precedente repetitivo do STJ. A União responde solidariamente pelo valor nominal dos títulos convertidos, sem direito de regresso. Não é exigida a juntada de todas as faturas de energia, bastando comprovar a condição de usuário.</tese>
+<parameter name="resultado">Desprovido — ApelRemNec 0014319-35.2010.4.03.6100, 11/07/2022 ·  · Tema 64/STJ, Tema 75/STJ, Tema 78/STJ, Tema 963/STJ
+
+## Baixa de ofício de CNPJ por inexistência de fato; blindagem patrimonial e simulação (1)
+- Mantida a baixa de ofício do CNPJ quando não elididas as constatações fiscais de insuficiência patrimonial e de negócios simulados. A presunção de veracidade do ato administrativo prevalece sem prova em contrário. Nulidade por indeferimento de perícia rejeitada, pois a decisão foi motivada.</tese>
+<parameter name="resultado">Desprovido — ApCiv 5019845-43.2020.4.03.6100, 11/07/2022 · 
+
+## Prescrição intercorrente em execução fiscal; comparecimento espontâneo supre citação (1)
+-  — ApCiv 0034033-50.2012.4.03.9999, 11/07/2022 ·  · Tema 383/STJ
+
+## Exclusão do RECOPI por descumprimento de obrigações acessórias sem intimação prévia (1)
+-  — RemNecCiv 5000476-91.2019.4.03.6102, 11/07/2022 · 
+
+## Embargos de declaração. Prescrição de débitos de PIS. Anistia da Lei 9.779/1999 (1)
+- A alegação de prescrição é questão prejudicial de mérito e deve ser apreciada antes do pagamento como causa extintiva. Recursos administrativos sem efeito suspensivo na vigência da Lei 9.784/1999 tornam o débito exigível após a confissão para anistia, e a prescrição consumou-se antes do ajuizamento. A verba honorária cabe à ré, com incidência limitada ao valor atualizado da causa. — ApelRemNec 0008226-46.2016.4.03.6100, 11/07/2022 · Embargos rejeitados
+
+## Isenção de IPI na aquisição de veículo por pessoa com deficiência e titular de BPC (1)
+-  — ApelRemNec 5005941-47.2020.4.03.6102, 11/07/2022 · Desprovido
+
+## IRPF sobre ganho de capital na alienação de participações societárias; exclusão da inflação da base de cálculo (1)
+-  — ApCiv 5021978-58.2020.4.03.6100, 11/07/2022 · 
+
+## PERT. Exclusão sem intimação. Pedágio de entrada não integralmente recolhido. Reabertura de prazo (1)
+- Havendo despacho em processo administrativo de revisão que determina ciência ao contribuinte, sua exclusão sem notificação comprovada é nula. Rastreio postal sem vínculo ao processo e sujeito a erro manual não prova a intimação; cabe reabrir o prazo para regularização. — ApCiv 5007144-16.2021.4.03.6100, 11/07/2022 · Provido
+
+## Modulação de efeitos do RE 574.706 sobre ICMS na base do PIS/COFINS; ISS (1)
+- A modulação do RE 574.706 limita o indébito aos recolhimentos feitos a partir de 16/03/2017 para quem não discutia a questão antes dessa data. Para o ISS, sem pronunciamento expresso do STF sobre modulação, aplica-se a regra geral de nulidade desde a origem. — ApCiv 5003526-81.2018.4.03.6128, 07/07/2022 · Parcialmente provido · Tema 69/STF
+
+## Ação de antecipação de garantia para certidão de regularidade fiscal; honorários (1)
+- Em ação de antecipação de garantia, não cabe condenar a União em honorários, pois o interesse visa satisfazer o credor e não pode penalizar a Fazenda por ainda não ter ajuizado execução fiscal. — ApCiv 5000469-87.2018.4.03.6182, 07/07/2022 · Provido
+
+## Exclusão do ICMS da base de cálculo do PIS/COFINS; modulação; indébito; ISS (1)
+- Contribuintes que discutiam a exclusão do ICMS até 15/03/2017 têm eficácia retroativa no quinquênio prescricional; os demais, somente a partir de 16/03/2017. Quanto ao ISS, sem modulação expressa do STF, aplica-se a regra geral de nulidade desde a origem, com compensação administrativa e Taxa SELIC. — ApelRemNec 5001768-40.2021.4.03.6103, 07/07/2022 · Parcialmente provido · Tema 69/STF
+
+## Exclusão do ISS da base de cálculo do PIS e da COFINS; compensação; modulação afastada (1)
+-  — ApelRemNec 5023245-31.2021.4.03.6100, 05/07/2022 ·  · Tema 69/STF, Tema 118/STF, Tema 265/STJ
+
+## Exceção de pré-executividade; honorários advocatícios; recurso prejudicado por coisa julgada superveniente (1)
+- Transitado em julgado o agravo que afastou a condenação em honorários, fica prejudicado o recurso que pretendia majorá-la. A coisa julgada superveniente é contrária à pretensão da recorrente. — AI 5001304-65.2016.4.03.0000, 04/07/2022 · Desprovido · Tema 961/STJ
+
+## Exclusão do ICMS-ST da base de cálculo do PIS/COFINS e ressarcimento (1)
+- O substituído tributário pode excluir da base de cálculo do PIS/COFINS o valor do ICMS-ST pago antecipadamente, desde que comprovado por documento fiscal. Embargos de declaração sem omissão, contradição ou obscuridade são rejeitados. — ApCiv 5002216-35.2021.4.03.6128, 04/07/2022 · Embargos rejeitados · Tema 1.125/STJ, Tema 201/STF
+
+## Embargos de declaração rejeitados; sucessão empresarial em transporte interestadual de passageiros (1)
+- Embargos de declaração são improcedentes quando buscam rediscutir o mérito, sem omissão, contradição ou obscuridade. A transferência de exploração de serviços de transporte, com absorção de bens, serviços e mão de obra e do fundo de comércio, autoriza a sucessão empresarial tributária. — ApCiv 0004965-40.2016.4.03.6111, 04/07/2022 · Embargos rejeitados
+
+## Juízo de retratação. ICMS na base de cálculo do PIS e da COFINS. Modulação de efeitos (1)
+- Contribuintes que discutiam a exclusão do ICMS antes de 15/03/2017 têm direito ao indébito do quinquênio. Os que discutiram depois têm direito somente aos recolhimentos a partir de 16/03/2017. A sucumbência fica com a ré, em honorários mínimos sobre a condenação.</tese>
+<parameter name="resultado">Provido — ApCiv 5003494-02.2019.4.03.6109, 04/07/2022 ·  · Tema 69/STF
+
+## ICMS na base de cálculo do PIS/COFINS; modulação dos efeitos após RE 574.706 (1)
+-  — ApelRemNec 5008615-38.2019.4.03.6100, 04/07/2022 · Embargos rejeitados · Tema 69/STF
+
+## Exceção de pré-executividade. Exclusão de sócios do polo passivo com concordância da exequente. Honorários advocatícios indevidos (1)
+- Não cabe condenação em honorários advocatícios contra a Fazenda quando acolhida exceção de pré-executividade para excluir o excipiente do polo passivo, sem resistência da exequente. A causalidade é aferida pela conduta processual diante da defesa, não pela conduta havida na execução.</tese>
+<parameter name="resultado">Acórdão mantido — AI 5009304-83.2018.4.03.0000, 04/07/2022 ·  · Tema 961/STJ
+
+## ICMS na base de cálculo do PIS/COFINS; embargos de declaração rejeitados (1)
+-  — ApCiv 5004535-10.2020.4.03.6128, 04/07/2022 ·  · Tema 69/STF
+
+## Cruzeiro marítimo internacional; vendas a bordo em águas nacionais; tributação federal; embargos de declaração rejeitados (1)
+-  — ApCiv 0026085-12.2015.4.03.6100, 04/07/2022 · Embargos rejeitados
+
+## ICMS-ST na base de cálculo do PIS/COFINS; ilegitimidade das filiais; falta de condição da ação (1)
+- Sem prova de que a empresa é substituta tributária do ICMS, não há utilidade no provimento nem direito à compensação. Processo extinto sem resolução do mérito quanto ao ICMS-ST, por falta de condição da ação. — ApCiv 5000081-74.2021.4.03.6120, 04/07/2022 · Parcialmente provido · Tema 118/STJ
+
+## Embargos de declaração rejeitados; IRRF sobre remessa de valores ao exterior; legitimidade do substituto para arguir imunidade do Estado estrangeiro (1)
+-  — ApelRemNec 0007293-64.2016.4.03.6103, 04/07/2022 · 
+
+## Honorários em exceção de pré-executividade com prescrição intercorrente e concordância da exequente (1)
+-  — ApCiv 0070070-96.2003.4.03.6182, 04/07/2022 · 
+
+## Embargos de declaração rejeitados; prescrição em execução fiscal com parcelamento e rescisão (1)
+- Embargos de declaração não servem para rediscutir o mérito, por inexistência de vício sanável. A interrupção do prazo pelo parcelamento alcança só os débitos anteriores à adesão, e o despacho de citação retroage à propositura da execução quando não há demora imputável à exequente. — ApCiv 0003663-71.2016.4.03.6144, 04/07/2022 · Embargos rejeitados
+
+## Embargos à execução fiscal; compensação pretérita; sessão eletrônica; embargos de declaração rejeitados (1)
+-  — ApCiv 0002678-63.2018.4.03.6102, 04/07/2022 ·  · Tema 294/STJ
+
+## Embargos de declaração de ambas as partes; lançamento por regime de caixa; erro de direito; revisão vedada (1)
+-  — ApCiv 0017803-48.2016.4.03.6100, 04/07/2022 · 
+
+## ICMS na base de cálculo do PIS/COFINS; modulação do indébito; empresa constituída após o marco (1)
+-  — ApCiv 5004062-93.2020.4.03.6105, 04/07/2022 · Acórdão mantido · Tema 69/STF
+
+## ICMS na base de cálculo do PIS/COFINS; embargos de declaração; modulação de efeitos (1)
+-  — ApCiv 5005558-18.2020.4.03.6119, 04/07/2022 ·  · Tema 69/STF
+
+## Exclusão do ISS da base de cálculo do PIS/COFINS, modulação e compensação (1)
+-  — ApelRemNec 5005284-47.2021.4.03.6110, 04/07/2022 ·  · Tema 69/STF, Tema 1.075/STF
+
+## ICMS na base de cálculo do PIS/COFINS; modulação; indébito anterior a 16/03/2017 (1)
+-  — ApelRemNec 5007638-17.2017.4.03.6100, 04/07/2022 ·  · Tema 69/STF
+
+## Base de cálculo do PIS/COFINS. ICMS. Modulação dos efeitos em juízo de retratação (1)
+- Os contribuintes que discutiam a exclusão do ICMS da base do PIS/COFINS até 15/03/2017 têm direito à repetição do quinquênio. Os que discutiram depois têm direito somente às parcelas recolhidas a partir de 16/03/2017. A sucumbência é arcada pela ré, em honorários mínimos sobre a condenação apurada na liquidação.</tese>
+<parameter name="resultado">Provido — ApCiv 5006518-53.2019.4.03.6104, 04/07/2022 ·  · Tema 69/STF
+
+## ICMS na base de cálculo do PIS/COFINS; modulação dos efeitos no RE 574.706 (1)
+-  — ApelRemNec 5002712-38.2018.4.03.6106, 04/07/2022 ·  · Tema 69/STF
+
+## Embargos de declaração rejeitados; exclusão do crédito presumido de ICMS da base de PIS/COFINS (1)
+- Embargos de declaração não servem para rediscutir a causa; o acórdão tratou expressamente dos pontos suscitados. Pedido novo formulado apenas na apelação inova a lide e não pode ser acolhido em embargos. — ApCiv 5010291-84.2020.4.03.6100, 04/07/2022 · Embargos rejeitados
+
+## Multa punitiva limitada a 100% da obrigação principal (1)
+- A multa punitiva deve limitar-se a 100% do valor da obrigação principal, em respeito ao princípio de não confisco. Essa limitação vale mesmo quando lei prevê percentual maior em casos qualificados. — AI 5019381-49.2021.4.03.0000, 04/07/2022 · Desprovido · Tema 863/STF, Tema 1.195/STF
+
+## Base de cálculo do PIS/COFINS com ICMS e ICMS-ST; modulação de efeitos; sucumbência recíproca (1)
+- Contribuintes que discutiam a exclusão do ICMS até 15/03/2017 têm direito à repetição do quinquênio. Os que discutiram depois, a partir de 16/03/2017, só recuperam valores recolhidos dessa data em diante. Com a modulação, a sucumbência é recíproca e calculada em liquidação, proporcionalmente aos meses em que cada parte venceu.</tese>
+<parameter name="resultado">Parcialmente provido — ApCiv 5024048-19.2018.4.03.6100, 04/07/2022 ·  · Tema 69/STF
+
+## ICMS na base de cálculo do PIS/COFINS; embargos de declaração rejeitados; modulação (1)
+-  — ApCiv 5026436-89.2018.4.03.6100, 04/07/2022 ·  · Tema 69/STF, Tema 1.075/STF
+
+## Imunidade de entidade beneficente de assistência social; CEBAS; juízo de retratação (1)
+-  — ApelRemNec 0015311-30.2009.4.03.6100, 04/07/2022 ·  · Tema 32/STF
+
+## Embargos de declaração rejeitados; PAT, dedução do IRPJ calculada sobre o lucro tributável (1)
+- Embargos de declaração não se prestam a rediscutir o mérito quando o acórdão enfrentou expressamente a controvérsia. Alegações de error in judicando devem ser veiculadas por recurso próprio. — ApCiv 5002457-85.2020.4.03.6114, 04/07/2022 · Embargos rejeitados
+
+## PIS/COFINS sobre receitas financeiras; alíquotas fixadas por decreto; creditamento de despesas financeiras (1)
+-  — ApCiv 5002514-21.2020.4.03.6109, 04/07/2022 ·  · Tema 939/STF
+
+## Embargos de declaração; desistência após julgamento da apelação; ICMS na base do PIS/COFINS (1)
+-  — ApelRemNec 5002533-19.2020.4.03.6144, 04/07/2022 ·  · Tema 1.075/STF
+
+## Plano Real. Artigo 38 da Lei 8.880/1994. Correção monetária de balanço de 1994 para IRPJ e CSL (1)
+-  — ApelRemNec 0053048-19.1999.4.03.6100, 04/07/2022 · 
+
+## Embargos de declaração rejeitados. Contribuição ao FNDE de produtor rural inscrito no CNPJ (1)
+- Não há vícios no acórdão embargado. Os embargos buscavam rediscutir a causa, o que não é admitido nessa via. Considera-se prequestionado o que foi suscitado, nos termos do artigo 1.025 do CPC. — ApelRemNec 5000655-33.2018.4.03.6143, 04/07/2022 · Embargos rejeitados
+
+## Contribuição ao FNDE de produtor rural com inscrição no CNPJ (1)
+- É exigível a contribuição ao FNDE de produtor rural constituído sob forma de pessoa jurídica mediante inscrição no CNPJ, pelo conceito amplo de empresa. Excetuam-se apenas os produtores rurais sem cadastro de pessoa jurídica. Embargos de declaração rejeitados por inexistir omissão, contradição ou obscuridade. — ApCiv 5000111-11.2019.4.03.6143, 04/07/2022 · Embargos rejeitados
+
+## PIS e Cofins sobre própria base de cálculo; extensão do RE 574.706; embargos rejeitados (1)
+- O precedente do RE 574.706 não se estende às contribuições PIS e Cofins, que integram a receita bruta. Embargos de declaração sem omissão, contradição ou obscuridade são rejeitados. — ApCiv 5001921-28.2020.4.03.6000, 04/07/2022 · Embargos rejeitados · Tema 69/STF
+
+## Embargos de declaração rejeitados; denúncia espontânea em IRRF com pagamento sem multa de mora (1)
+-  — ApelRemNec 5001982-47.2021.4.03.6130, 04/07/2022 · 
+
+## Juízo de retratação. ICMS e ICMS-ST na base do PIS/COFINS. Modulação do RE 574.706 (1)
+-  — ApCiv 5000353-94.2019.4.03.6134, 04/07/2022 ·  · Tema 69/STF
+
+## Embargos de declaração. Créditos presumidos de ICMS. Subvenção para investimento. Prescrição quinquenal para restituição de IRPJ/CSL (1)
+- Embargos rejeitados por inexistência de omissão, contradição ou obscuridade. A LC 160/2017 não alterou o prazo prescricional, aplicando-se o artigo 168, I, do CTN, contado da extinção do crédito. — ApCiv 5000939-05.2020.4.03.6100, 04/07/2022 · Embargos rejeitados
+
+## PIS e Cofins sobre própria base de cálculo e extensão do RE 574.706 (1)
+-  — ApCiv 5000907-88.2021.4.03.6124, 04/07/2022 ·  · Tema 69/STF, Tema 1.233/STF
+
+## Embargos de declaração rejeitados; demora na apreciação de pedido administrativo e incidência da SELIC (1)
+-  — ApCiv 5000985-37.2019.4.03.6000, 04/07/2022 ·  · Tema 1.003/STJ
+
+## Embargos de declaração em juízo de retratação. ICMS na base de cálculo da CPRB. Adequação à tese do RE 1.187.264 (1)
+- Corrige-se de ofício erro material incompatível com a fundamentação. Embargos sem omissão real são rejeitados, considerando-se prequestionados os elementos suscitados, nos termos do artigo 1.025 do CPC. — ApelRemNec 5000880-07.2017.4.03.6105, 04/07/2022 · Embargos rejeitados · Tema 1.187/STF
+
+## Reintegra. Correção monetária de ressarcimento após prazo de 360 dias (1)
+-  — ApelRemNec 0020505-98.2015.4.03.6100, 04/07/2022 ·  · Tema 1003/STJ
+
+## Contribuição ao FNDE de produtor rural pessoa física inscrito no CNPJ; embargos de declaração rejeitados (1)
+-  — ApCiv 5001341-88.2019.4.03.6143, 04/07/2022 · 
+
+## Ingresso de entidade terceira em ação sobre contribuições; ilegitimidade diante da atuação exclusiva da União via RFB (1)
+- A Lei 11.457/2007 atribui à Receita Federal do Brasil a fiscalização, arrecadação, cobrança e recolhimento das contribuições devidas a terceiros. A atuação processual da União é exclusiva, afastando o ingresso de entidades terceiras, salvo quando a lei permitir cobrança direta pela destinatária.</tese>
+<parameter name="resultado">Desprovido — AI 5012583-72.2021.4.03.0000, 04/07/2022 · 
+
+## Modulação dos efeitos do RE 574.706 em juízo de retratação; ICMS na base do PIS/COFINS (1)
+-  — ApelRemNec 5025271-07.2018.4.03.6100, 04/07/2022 ·  · Tema 69/STF
+
+## Mandado de segurança. Indébito tributário. Precatório em cumprimento de sentença. Inviabilidade (1)
+- A opção por precatório, reconhecida no Tema 228 do STJ, não se aplica ao mandado de segurança. O rito mandamental não admite fase de cumprimento nos moldes do CPC, e a ação serve apenas para declarar o direito à compensação tributária. — AI 5029465-80.2019.4.03.0000, 04/07/2022 · Desprovido · Tema 228/STJ
+
+## Exclusão do ICMS-ST da base de cálculo do PIS/COFINS do substituto tributário (1)
+- O ICMS-ST não integra o faturamento ou a receita do substituído para fins de PIS/COFINS, por aplicação do RE 574.706, pois a substituição tributária é mera técnica de tributação. A exclusão observa a modulação de efeitos fixada pelo STF. — ApelRemNec 5004510-81.2020.4.03.6100, 04/07/2022 · Outro · Tema 69/STF
+
+## Contribuições a terceiros sobre folha de salários; limitação da base de cálculo a 20 salários mínimos; tutela de urgência indeferida (1)
+- A afetação de tema repetitivo impede o julgamento de mérito, mas não a apreciação de tutela de urgência. Sem demonstração de perigo de dano ou de probabilidade do direito, e enquanto pendente a definição do repetitivo, não se concede tutela para limitar a base de cálculo. — AI 5011024-80.2021.4.03.0000, 04/07/2022 · Desprovido · Tema 325/STF, Tema 1.079/STJ
+
+## PIS e Cofins sobre royalties de patentes e know-how em exportação de tecnologia (1)
+-  — ApelRemNec 5021780-26.2017.4.03.6100, 04/07/2022 ·  · Tema 329/STF
+
+## Embargos de declaração rejeitados; ICMS na base do PIS/COFINS; indébito e consectários (1)
+- Embargos de declaração não servem para rediscutir a causa quando o acórdão tratou expressamente dos pontos suscitados. Os elementos invocados consideram-se incluídos no acórdão para fins de prequestionamento. — RemNecCiv 5003245-08.2020.4.03.6112, 04/07/2022 · Embargos rejeitados · Tema 1.075/STF
+
+## Ingresso de entidade terceira na lide sobre contribuições; ilegitimidade; sobrestamento indevido (1)
+-  — AI 5005406-57.2021.4.03.0000, 04/07/2022 ·  · Tema 1.079/STJ
+
+## Contribuições a terceiros. Limitação da base de cálculo a 20 salários-mínimos. Suspensão nacional. Tutela de urgência indeferida (1)
+- Afetação de recurso repetitivo não impede a apreciação de tutela de urgência, mas a pendência da controvérsia na instância superior afasta a probabilidade do direito e o perigo de dano. A redução extraordinária da fonte de custeio de programas sociais gera perigo de dano reverso. — AI 5019037-68.2021.4.03.0000, 04/07/2022 · Desprovido · Tema 1.079/STJ
+
+## Contribuições a terceiros. Limite de 20 salários-mínimos na base de cálculo. Tutela de urgência em agravo de instrumento com suspensão nacional (1)
+- A suspensão nacional de processos não impede a apreciação de tutela de urgência. Mas, enquanto pendente a definição do tema repetitivo, não há probabilidade do direito nem perigo de dano que justifiquem a antecipação. Eventual recolhimento a maior pode ser objeto de ressarcimento.</tese>
+<parameter name="resultado">Desprovido — AI 5017918-72.2021.4.03.0000, 04/07/2022 ·  · Tema 1.079/STJ
+
+## Embargos de declaração rejeitados; ICMS na base do PIS/COFINS; ressarcimento de indébito fiscal (1)
+- Embargos de declaração não servem para rediscutir a causa quando o acórdão enfrentou expressamente os pontos suscitados. Ressarcimento de indébito fiscal reconhecido judicialmente não pode ser pago fora do regime de precatório. — ApelRemNec 5004570-54.2020.4.03.6100, 04/07/2022 · Embargos rejeitados · Tema 831/STF
+
+## Contribuições a terceiros. Limite de 20 salários-mínimos na base de cálculo. Suspensão nacional. Tutela de urgência (1)
+- Suspensa nacionalmente a controvérsia, não se antecipa a tutela recursal para limitar a base de cálculo das contribuições a terceiros. Não há perigo de dano nem probabilidade do direito antes da solução definitiva pela instância superior, e o recolhimento a maior pode ser objeto de ressarcimento.</tese>
+<parameter name="resultado">Desprovido — AI 5008038-56.2021.4.03.0000, 04/07/2022 ·  · Tema 1.079/STJ
+
+## Exclusão do ICMS da base do PIS/COFINS devido por agente anterior na cadeia (monofasia); ilegitimidade do varejista (1)
+- O legitimado para discutir a base de cálculo de tributo é o contribuinte obrigado diretamente perante o Fisco, não o adquirente que apenas repercute o custo. Na monofasia, o contribuinte é o sujeito passivo direto, sem liame com agentes anteriores ou posteriores da cadeia.</tese>
+<parameter name="resultado">Desprovido — ApCiv 5006207-73.2021.4.03.6110, 04/07/2022 ·  · Tema 69/STF, Tema 1.067/STF
+
+## Exclusão do ICMS-ST da base de cálculo do PIS/COFINS pelo substituído (1)
+- Embargos rejeitados por inexistência de omissão, contradição ou obscuridade, pois visavam rediscutir o mérito. O substituído pode excluir o ICMS-ST da base do PIS/COFINS, pela aplicação do RE 574.706, por haver repercussão econômica do imposto na formação do custo e do preço.</tese>
+<parameter name="resultado">Embargos rejeitados — ApelRemNec 5009484-30.2021.4.03.6100, 04/07/2022 ·  · Tema 1.125/STJ, RE 574.706
+
+## Embargos de declaração rejeitados; repetição de indébito fiscal em mandado de segurança; cumprimento de sentença e precatório (1)
+- Embargos de declaração não servem para rediscutir a causa ou alegar error in judicando. A impossibilidade de repetição de indébito fiscal reconhecido em mandado de segurança, por precatório ou via administrativa, é questão prejudicial ao cumprimento de sentença. — AI 5009456-29.2021.4.03.0000, 04/07/2022 · Embargos rejeitados
+
+## Ingresso de entidade terceira em execução ou ação de contribuições; ilegitimidade diante da atuação exclusiva da RFB (1)
+- A Lei 11.457/2007 atribui à Receita Federal do Brasil a atuação administrativa e judicial na defesa das contribuições, inclusive as destinadas a terceiros. Por isso, a presença de entidade terceira no polo passivo ou como assistente é descabida, salvo nos casos em que a lei autoriza cobrança direta pela destinatária.</tese>
+<parameter name="resultado">Desprovido — AI 5021247-92.2021.4.03.0000, 04/07/2022 · 
+
+## ICMS-ST na base de cálculo do PIS/COFINS; falta de prova de condição de substituída (1)
+- A compensação de indébito exige a demonstração da condição de credor tributário. Sem prova de que a parte é substituída, falta interesse processual, e o processo deve ser extinto sem julgamento do mérito. — ApelRemNec 5021654-68.2020.4.03.6100, 04/07/2022 · Parcialmente provido · Tema 118
+
+## Imposto de renda sobre indenização adicional por rescisão prevista em acordo coletivo (1)
+- A verba rescisória prevista em ato normativo prévio, como acordo coletivo, não é paga por liberalidade do empregador e não se sujeita ao imposto de renda. Somente a verba paga por liberalidade do empregador é tributável. — ApCiv 5007151-08.2021.4.03.6100, 28/06/2022 · Provido
+
+## Prazo de 360 dias para decisão de pedido administrativo de restituição; correção pela Selic (1)
+-  — RemNecCiv 5017587-60.2020.4.03.6100, 28/06/2022 · 
+
+## Prazo de 360 dias para análise de pedido administrativo de restituição; correção monetária pela Selic (1)
+-  — RemNecCiv 5001637-48.2020.4.03.6120, 28/06/2022 ·  · Tema 269/STJ, Tema 270/STJ, Tema 1.003/STJ
+
+## Pedido administrativo de restituição; prazo de 360 dias; remessa necessária (1)
+- Não cabe remessa necessária quando o exame de pleito administrativo fiscal excede o prazo do artigo 24 da Lei 11.457/2007, com mora do Fisco configurada. Aplica-se o artigo 496, § 4º, II, do CPC. — RemNecCiv 5006602-17.2021.4.03.6126, 27/06/2022 · Não conhecido
+
+## Mandado de segurança. Pedidos de restituição pendentes há mais de 360 dias. Remessa necessária (1)
+- Não cabe remessa necessária quando o exame de pedido administrativo fiscal excede o prazo legal, pois a mora do Fisco se configura após esse prazo. Aplica-se o art. 496, § 4º, II, do CPC, com julgamento monocrático com base no art. 932 do CPC.</tese>
+<parameter name="resultado">Não conhecido — RemNecCiv 5029551-16.2021.4.03.6100, 27/06/2022 · 
+
+## Remessa oficial não conhecida em mandado de segurança; União sem interesse recursal (1)
+- Havendo expressa manifestação de desinteresse recursal da União, com base na dispensa de recorrer, a sentença não se sujeita ao duplo grau obrigatório. Remessa oficial não conhecida nos termos do artigo 496, § 4º, IV, do CPC e do artigo 19, § 2º, da Lei 10.522/2002.</tese>
+<parameter name="resultado">Não conhecido — RemNecCiv 5010450-27.2020.4.03.6100, 27/06/2022 · 
+
+## Mandado de segurança. Pedido administrativo de restituição sem decisão em mais de 360 dias. Remessa necessária (1)
+- Não cabe remessa necessária quando o Fisco incorre em mora após o prazo do artigo 24 da Lei 11.457/2007 para decidir pleitos administrativos fiscais. Aplica-se o artigo 496, § 4º, II, do CPC, com julgamento monocrático nos termos do artigo 932 do CPC.</tese>
+<parameter name="resultado">Não conhecido — RemNecCiv 5003515-28.2021.4.03.6102, 27/06/2022 · 
+
+## Mandado de segurança. Prazo de 360 dias para análise de pedido administrativo de restituição. Remessa oficial (1)
+- Não cabe remessa oficial. O exame de pleitos administrativos fiscais submete-se ao prazo do artigo 24 da Lei 11.457/2007, e o Fisco incorre em mora após o seu exaurimento. Aplica-se o artigo 496, § 4º, II, do CPC.</tese>
+<parameter name="resultado">Não conhecido — RemNecCiv 5000244-17.2021.4.03.6100, 27/06/2022 · 
+
+## Pedido de restituição administrativo sem decisão em 360 dias; compensação de ofício com débitos suspensos (1)
+- Não cabe remessa necessária quando o exame de pleito administrativo fiscal excede o prazo do artigo 24 da Lei 11.457/2007, com mora do Fisco. A decisão monocrática baseou-se no artigo 496, § 4º, II, CPC. — RemNecCiv 5009819-83.2020.4.03.6100, 27/06/2022 · Não conhecido
+
+## Execução fiscal; exceção de pré-executividade; prescrição e parcelamento (1)
+- O marco inicial da prescrição em parcelamento é a exclusão formal do contribuinte do programa. Não havendo prescrição quinquenal, a exceção de pré-executividade foi rejeitada. — AI 5002416-93.2021.4.03.0000, 24/06/2022 · Desprovido
+
+## IPI sobre descontos incondicionais e bonificação; remessa necessária não conhecida (1)
+-  — RemNecCiv 5013072-45.2021.4.03.6100, 23/06/2022 · 
+
+## IPI sobre frete e seguro na base de cálculo; remessa oficial não conhecida (1)
+- Havendo manifestação expressa de desinteresse recursal da União com base em dispensa de recorrer, a sentença não se sujeita ao duplo grau obrigatório. Remessa oficial não conhecida. — RemNecCiv 5019899-72.2021.4.03.6100, 23/06/2022 · Não conhecido
+
+## Certidão positiva com efeitos de negativa; pendência de ECF 2016; remessa necessária (1)
+-  — RemNecCiv 5017222-69.2021.4.03.6100, 21/06/2022 · 
+
+## Remessa necessária em mandado de segurança sobre certidão positiva com efeitos de negativa; União dispensada de recorrer (1)
+-  — RemNecCiv 5012114-59.2021.4.03.6100, 21/06/2022 · 
+
+## Remessa necessária não conhecida; União dispensada de recorrer; compensação de ofício de restituição de IRPF (1)
+- Havendo manifestação expressa de desinteresse recursal da União com base em dispensa de contestar e recorrer, a sentença não se sujeita ao duplo grau obrigatório. Remessa necessária não conhecida. — RemNecCiv 5025128-47.2020.4.03.6100, 21/06/2022 · Não conhecido
+
+## Taxa Siscomex; majoração por portaria; inconstitucionalidade; legalidade tributária (1)
+- A majoração da Taxa Siscomex por ato infralegal viola a legalidade tributária. Admite-se apenas a atualização dos valores em percentual não superior aos índices oficiais de correção monetária. — ApCiv 5002495-08.2021.4.03.6100, 15/06/2022 · Parcialmente provido
+
+## Taxa Siscomex; majoração por portaria; correção monetária e índice aplicável (1)
+- A majoração da Taxa Siscomex por portaria ofende a legalidade tributária. Admite-se apenas a atualização dos valores em percentual não superior aos índices oficiais de correção monetária.</tese>
+<parameter name="resultado">Parcialmente provido — ApCiv 5031184-67.2018.4.03.6100, 13/06/2022 ·  · Tema 1.075/STF
+
+## Creditamento de PIS/COFINS em regime monofásico, revenda de mercadorias (1)
+- No regime monofásico não há cumulatividade a evitar, e o abatimento de crédito só é admitido quando expressamente previsto em lei. Não se reconhece o creditamento na espécie.</tese>
+<parameter name="resultado">Desprovido — ApCiv 5026934-20.2020.4.03.6100, 13/06/2022 · 
+
+## IRPJ/CSL e PIS/COFINS sobre Selic em repetição de indébito e depósito judicial (1)
+-  — ApCiv 5014355-74.2019.4.03.6100, 13/06/2022 ·  · Tema 962/STF
+
+## Contribuições a terceiros, SESI e SENAI, ingresso no polo passivo em mandado de segurança (1)
+-  — AI 5003328-90.2021.4.03.0000, 13/06/2022 · 
+
+## Embargos de declaração rejeitados; cálculo do indébito de PIS-faturamento na execução (1)
+- Embargos de declaração não se prestam a rediscutir o julgado quando inexistem omissão, contradição ou obscuridade. Ausentes as guias e documentos necessários, a contadoria judicial pode ser acolhida para apurar o indébito fiscal sem violar a coisa julgada. — ApCiv 0001232-02.2016.4.03.6100, 03/06/2022 · Embargos rejeitados
+
+## Embargos de declaração rejeitados; substituição de garantia em cautelar fiscal por depósito judicial de outra ação (1)
+- Não há omissão, contradição ou obscuridade em acórdão que recusa substituir a garantia quando os depósitos judiciais dependem de apuração do indébito e de valor a levantar ou converter em renda. Embargos não servem para rediscutir o mérito; a parte é prejudicada quando os depósitos já foram levantados.</tese>
+<parameter name="resultado">Embargos rejeitados — AI 5008026-42.2021.4.03.0000, 03/06/2022 · 
+
+## Embargos de declaração rejeitados; depósito judicial CEF; correção pelo IPC pro rata (1)
+- Não há omissão, contradição ou obscuridade em acórdão que aplicou a coisa julgada nos limites do pedido. Embargos que visam rediscutir o mérito não são cabíveis. A forma de aplicação do IPC, integral ou pro rata, segue a legislação aplicável ao depósito, quando a coisa julgada não a fixou.</tese>
+<parameter name="resultado">Embargos rejeitados — ApCiv 0021667-17.2004.4.03.6100, 03/06/2022 · 
+
+## PIS, imunidade e repetição de indébito sem prévio requerimento administrativo (1)
+-  — ApCiv 5001627-32.2020.4.03.6143, 03/06/2022 ·  · Tema 350/STF
+
+## Embargos de declaração. PIS e Cofins. Inclusão na própria base de cálculo. Prequestionamento (1)
+-  — ApCiv 5001564-12.2020.4.03.6109, 03/06/2022 ·  · Tema 1.075/STF
+
+## IRPJ 2003. Saldo negativo. DIPJ sem estimativas. PER-DCOMP não homologada. Embargos rejeitados (1)
+- Não há vício sanável em embargos de declaração quando o acórdão enfrentou expressamente os pontos invocados. A pretensão de rediscutir o mérito não se presta à via eleita. O prequestionamento considera-se atendido pelo artigo 1.025 do CPC. — ApCiv 0007210-49.2015.4.03.6114, 03/06/2022 · Embargos rejeitados
+
+## Embargos de declaração rejeitados; honorários por equidade em exceção de pré-executividade após parcelamento (1)
+-  — ApCiv 0048030-37.2014.4.03.6182, 03/06/2022 · 
+
+## Ação anulatória de CDA com alegação de duplicidade de cobrança de COFINS parcelada (1)
+-  — ApCiv 5000099-34.2016.4.03.6100, 03/06/2022 · 
+
+## Embargos de declaração rejeitados. Ressarcimento e compensação de PIS/COFINS com ICMS na base de cálculo (1)
+- Embargos de declaração não se prestam a rediscutir o mérito do julgado quando o acórdão tratou expressamente dos pontos suscitados. Inexistindo omissão, contradição ou obscuridade, os embargos são rejeitados, considerando-se prequestionados os elementos invocados. — ApelRemNec 5007582-13.2019.4.03.6100, 03/06/2022 · Embargos rejeitados
+
+## Embargos de declaração rejeitados; IRPJ, dedução de publicidade com amostras grátis e aluguéis (1)
+- Embargos de declaração são manifestamente improcedentes quando não há omissão, contradição ou obscuridade, mas mera rediscussão do julgado. A dedução de amostras grátis exige notas fiscais de saída, e a ausência desse requisito legal justifica a glosa. — ApCiv 0005543-86.2013.4.03.6182, 03/06/2022 · Embargos rejeitados
+
+## ICMS na base de cálculo do PIS/COFINS; modulação; indébito e certidões de dívida ativa (1)
+-  — ApCiv 5016271-46.2019.4.03.6100, 03/06/2022 ·  · Tema 69/STF
+
+## Embargos de declaração. ICMS-ST na base de cálculo do PIS/COFINS (1)
+- O ICMS-ST, por ser mera técnica de tributação, não integra a base de cálculo do PIS/COFINS, aplicando-se ao caso o entendimento do RE 574.706. Os embargos foram acolhidos parcialmente, sem efeito infringente, mantidos os critérios de restituição e honorários.</tese>
+<parameter name="resultado">Embargos rejeitados — ApCiv 5017533-16.2019.4.03.6105, 03/06/2022 ·  · Tema 69/STF
+
+## IRPF sobre resgate de contribuições a previdência privada; metodologia do esgotamento (1)
+- Na apuração do crédito pela metodologia do esgotamento, o abatimento das contribuições deve começar no momento em que o resgate passou a ser tributado, e não na data posterior do desconto. Cabe retorno dos autos à contadoria para recalcular o valor. — AI 5014667-46.2021.4.03.0000, 03/06/2022 · Parcialmente provido
+
+## Embargos de declaração rejeitados; ICMS na base do PIS/COFINS; modulação; honorários (1)
+- Embargos de declaração que apenas rediscutem o julgado, sem apontar omissão, contradição ou obscuridade, são rejeitados. A alegação de error in judicando não se presta à via dos embargos. — ApCiv 5000511-41.2017.4.03.6128, 03/06/2022 · Embargos rejeitados · Tema 69/STF
+
+## PIS/COFINS não-cumulatividade, creditamento de despesas com manutenção de veículos locados (1)
+-  — ApCiv 5001620-08.2021.4.03.6110, 03/06/2022 ·  · Tema 779/STJ, Tema 780/STJ
+
+## Vedação à compensação de estimativas mensais de IRPJ e CSL no lucro real (1)
+-  — AI 5027917-83.2020.4.03.0000, 03/06/2022 · 
+
+## ICMS-ST na base de cálculo do PIS/COFINS do substituído; compensação do indébito (1)
+- O ICMS-ST, por ser mera técnica de tributação, não integra o faturamento ou a receita para fins de PIS/COFINS, aplicando-se a exclusão decidida no RE 574.706. A compensação segue prescrição quinquenal, trânsito em julgado, Lei 9.430/1996 e SELIC, no regime vigente ao ajuizamento da ação.</tese>
+<parameter name="resultado">Parcialmente provido — ApelRemNec 5021044-37.2019.4.03.6100, 03/06/2022 ·  · Tema 69/STF
+
+## Compensação de ofício de IRPF com restituição; impugnação intempestiva (1)
+- A compensação de ofício é ato vinculado do Fisco e não se aplica quando há causa suspensiva da exigibilidade. Impugnação apresentada após o prazo legal não suspende a exigibilidade, sendo legítima a compensação. — ApCiv 5003538-77.2021.4.03.6100, 03/06/2022 · Desprovido
+
+## Embargos de declaração em juízo de retratação; ICMS na base de cálculo do PIS/COFINS; modulação da tese (1)
+-  — ApCiv 5006476-98.2019.4.03.6105, 03/06/2022 ·  · Tema 69/STF
+
+## Mandado de segurança. Certidão de regularidade fiscal. Seguro garantia recusado. Depósito judicial mantido (1)
+- O dinheiro é garantia preferencial na execução fiscal, e a recusa de outra garantia com base na ordem legal de preferência é legítima. A alegação de menor onerosidade exige prova efetiva e excepcional, o que não ocorreu, de modo que o depósito deve ser mantido. — AI 5005379-74.2021.4.03.0000, 03/06/2022 · Desprovido
+
+## PIS/COFINS não-cumulativo; creditamento de insumos; comércio varejista; serviços de rastreamento, seguros e pedágios (1)
+- O creditamento de insumos previsto no artigo 3º, II, das Leis 10.637/2002 e 10.833/2003 não se aplica ao comércio varejista. Além disso, exige-se essencialidade ou relevância da despesa e demonstração de que o bem ou serviço sofreu tributação na fase anterior, o que não ficou comprovado.</tese>
+<parameter name="resultado">Provido — ApelRemNec 5004687-11.2021.4.03.6100, 03/06/2022 ·  · Tema 779/STJ, Tema 780/STJ
+
+## Exclusão do ICMS da base de cálculo do PIS/COFINS; modulação de efeitos do RE 574.706 (1)
+- Contribuintes que discutiam a inclusão do ICMS na base do PIS/COFINS até 15/03/2017 têm direito à restituição de recolhimentos do quinquênio prescricional. Os que discutiram depois de 16/03/2017 têm direito apenas aos recolhimentos a partir dessa data, observada a prescrição quinquenal. — RemNecCiv 5025078-84.2021.4.03.6100, 03/06/2022 · Desprovido · Tema 69/STF
+
+## PIS/COFINS não cumulativo: crédito de depreciação de ativo imobilizado anterior à Lei 10.865/2004; embargos rejeitados (1)
+- Embargos de declaração não se prestam à rediscussão do mérito, inexistindo omissão, contradição ou obscuridade no acórdão. Considera-se prequestionado o que foi suscitado, nos termos do artigo 1.025 do CPC. — ApCiv 0002769-35.2009.4.03.6114, 03/06/2022 · Embargos rejeitados · Tema 244/STF
+
+## Embargos de declaração rejeitados; ICMS na base do PIS/COFINS; honorários por equidade e sucumbência recíproca (1)
+- Embargos de declaração são improcedentes quando buscam rediscutir o mérito da fixação de honorários por equidade e da sucumbência recíproca, sem vício sanável na via eleita. A modulação dos efeitos do RE 574.706 gera sucumbência recíproca proporcional ao decaimento de cada parte.</tese>
+<parameter name="resultado">Embargos rejeitados — ApelRemNec 5000249-98.2020.4.03.6124, 03/06/2022 ·  · Tema 69/STF
+
+## PIS/COFINS não-cumulatividade, creditamento de insumos em comércio varejista, embargos de declaração rejeitados (1)
+- O conceito de insumo segue os critérios da essencialidade ou relevância. O creditamento previsto no artigo 3º, II, das Leis 10.637/2002 e 10.833/2003 não se aplica à atividade de comércio varejista, sem previsão legal específica. Embargos que apenas rediscutem o mérito são rejeitados.</tese>
+<parameter name="resultado">Embargos rejeitados — ApCiv 5001444-66.2021.4.03.6130, 03/06/2022 ·  · Tema 779/STJ, Tema 780/STJ
+
+## PIS e Cofins: exclusão do ICMS e do próprio PIS/Cofins da base de cálculo (1)
+-  — ApCiv 5008420-04.2020.4.03.6105, 03/06/2022 ·  · Tema 69/STF
+
+## PIS/COFINS sobre própria base de cálculo; extensão do RE 574.706; embargos de declaração rejeitados (1)
+-  — ApCiv 5020072-67.2019.4.03.6100, 03/06/2022 ·  · Tema 69/STF
+
+## Exclusão do ICMS da base de cálculo do PIS/COFINS; modulação dos efeitos do RE 574.706 (1)
+-  — RemNecCiv 5002837-26.2020.4.03.6109, 03/06/2022 ·  · Tema 69/STF
+
+## Embargos de declaração rejeitados; ICMS na base de cálculo do PIS/COFINS; repetição de indébito administrativa (1)
+-  — RemNecCiv 5002670-02.2021.4.03.6100, 03/06/2022 ·  · Tema 69/STF, Tema 831/STF
+
+## Embargos de declaração rejeitados; creditamento de PIS/COFINS sobre insumos no comércio varejista (1)
+- Inexistindo omissão, contradição ou obscuridade, embargos de declaração não servem para rediscutir o mérito. O regime de creditamento de PIS/COFINS sobre insumos não alcança o comércio varejista, por ausência de previsão legal específica. — ApCiv 5003017-90.2021.4.03.6114, 03/06/2022 · Embargos rejeitados · Tema 779/STJ, Tema 780/STJ
+
+## IRPF. Dedução de despesas médicas e de instrução. Pensão alimentícia homologada judicialmente (1)
+- As despesas médicas e de instrução efetivamente comprovadas são dedutíveis do IRPF, nos limites legais, quando reconhecida a validade fiscal do acordo judicial de alimentos. Acolhidos os embargos com efeitos infringentes, dá-se parcial provimento à apelação. — ApelRemNec 5013760-46.2017.4.03.6100, 03/06/2022 · Embargos acolhidos
+
+## PIS/COFINS não-cumulativo; creditamento de insumos; comissões de venda; embargos de declaração rejeitados (1)
+- Não é possível desistir da ação após o término do julgamento da apelação, ainda que pendentes embargos de declaração. O creditamento de insumos das Leis 10.637/2002 e 10.833/2003 restringe-se a bens e serviços usados na prestação de serviços e na produção ou fabricação de bens destinados à venda, não alcançando despesas de comercialização como comissões de venda.</tese>
+<parameter name="resultado">Embargos rejeitados — ApCiv 5003253-54.2021.4.03.6110, 03/06/2022 ·  · Tema 779/STJ, Tema 780/STJ
+
+## IRPJ/CSL sobre crédito reconhecido em mandado de segurança; momento da incidência na compensação (1)
+-  — ApCiv 5003095-34.2019.4.03.6121, 03/06/2022 · 
+
+## REIDI co-habilitação de subcontratada em empreitada turn-key com fornecimento de materiais (1)
+-  — ApCiv 5017807-92.2019.4.03.6100, 03/06/2022 · 
+
+## Embargos de declaração rejeitados. ICMS-ST e monofasia na base do PIS/COFINS. Ilegitimidade ativa do varejista (1)
+-  — ApCiv 5009371-76.2021.4.03.6100, 03/06/2022 · 
+
+## Embargos de declaração rejeitados; PIS e COFINS sobre própria base de cálculo; compensação do indébito; prequestionamento (1)
+- Não há omissão quando o acórdão fundamenta a conclusão adotada e os embargos visam apenas prequestionamento. Nos termos do art. 1.025 do CPC, consideram-se incluídos no acórdão os elementos suscitados para fins de prequestionamento, ainda que os embargos sejam rejeitados.</tese>
+<parameter name="resultado">Embargos rejeitados — ApCiv 5010897-97.2020.4.03.6105, 03/06/2022 ·  · Tema 69/STF
+
+## Exclusão do ISS da base de cálculo do PIS e da COFINS; restituição e compensação (1)
+- O ISS não compõe a base de cálculo do PIS e da COFINS, por identidade de razões com o decidido no RE 574.706. A modulação do Tema 69 não se aplica ao ISS enquanto pende o RE 592.616. Não cabe restituição administrativa em espécie; admite-se compensação após o trânsito em julgado, observada a prescrição quinquenal. — ApelRemNec 5020720-76.2021.4.03.6100, 31/05/2022 · Parcialmente provido · Tema 69/STF, Tema 118/STF, Tema 265/STJ
+
+## Contribuições ao SEBRAE, INCRA, SESC, SENAC e salário-educação sobre folha de salários (1)
+- O rol de bases de cálculo do artigo 149, § 2º, III, da CF é exemplificativo. Por isso, a folha de salários continua válida como base para as contribuições questionadas, após a EC 33/2001. — AI 5031901-41.2021.4.03.0000, 30/05/2022 · Desprovido · Tema 325/STF
+
+## Contribuições ao SEBRAE, APEX e ABDI sobre folha de salários após EC 33/2001 (1)
+-  — ApCiv 5016558-72.2020.4.03.6100, 30/05/2022 ·  · Tema 325/STF
+
+## Contribuições ao SEBRAE, SESI e SENAI sobre folha salarial após EC 33/2001 (1)
+- O rol de bases de cálculo do artigo 149, § 2º, III, da CF é exemplificativo. Por isso, a contribuição incidente sobre a folha de salários é compatível com a EC 33/2001. — ApCiv 5015735-64.2021.4.03.6100, 30/05/2022 · Desprovido · Tema 325/STF
+
+## Contribuição ao INCRA sobre folha de salários após EC 33/2001 (1)
+- O rol de bases de cálculo do artigo 149, § 2º, III, da CF é exemplificativo. Assim, a folha de salários pode servir de base para a contribuição, sendo recepcionada pela EC 33/2001. Apelação negada monocraticamente, com base no artigo 932 do CPC. — ApCiv 5002131-44.2019.4.03.6120, 30/05/2022 · Desprovido · Tema 325/STF
+
+## Embargos à execução fiscal. Imposto de renda não retido na fonte sobre servidor público estadual. Ilegitimidade ativa da União (1)
+- A União é parte ilegítima para exigir de servidor público estadual o imposto de renda que não foi retido na fonte. O produto da arrecadação do imposto retido na fonte sobre rendimentos pagos a servidores estaduais pertence ao respectivo estado, nos termos do artigo 157, I, da CF.</tese>
+<parameter name="resultado">Desprovido — ApCiv 0003800-63.2017.4.03.6000, 25/05/2022 ·  · Tema 1.075/STF
+
+## Processo administrativo fiscal com intimação por edital e sucessão empresarial (1)
+- Havendo tentativas infrutíferas de notificação postal e pessoal, admite-se a intimação por edital. A pessoa jurídica dissolvida mantém capacidade postulatória para discutir obrigação em aberto, e a improcedência do pedido exige reconhecer a efetiva sucessão empresarial. — ApCiv 5001349-74.2018.4.03.6119, 25/05/2022 · Acórdão mantido
+
+## Embargos à execução fiscal; responsabilidade tributária de empresa por sucessão de fato e grupo econômico (1)
+-  — ApCiv 5006840-79.2019.4.03.6102, 25/05/2022 · 
+
+## PIS/COFINS não-cumulativo; creditamento de insumos; comércio varejista; despesas operacionais (1)
+-  — ApCiv 5008057-32.2020.4.03.6100, 25/05/2022 ·  · Tema 779/STJ, Tema 780/STJ
+
+## Restituição de II, IPI e PIS/COFINS em importação com perdimento; reconhecimento da procedência do pedido pela União (1)
+- Havendo reconhecimento da procedência do pedido pela União e ausência de prova de restituição dos valores, subsiste interesse processual. Extingue-se o processo com resolução do mérito, com fixação de honorários. — ApCiv 5006177-39.2019.4.03.6100, 25/05/2022 · Provido
+
+## Multa moratória em IRPJ e CSL após revogação de suspensão da exigibilidade (1)
+-  — ApCiv 5014237-69.2017.4.03.6100, 25/05/2022 · 
+
+## Taxa de Fiscalização de Estabelecimentos (TFE) de São Paulo; base de cálculo inconstitucional (1)
+- A taxa de fiscalização de estabelecimentos deve ter base de cálculo proporcional ao custo do poder de polícia exercido. A base fixada pela atividade exercida pelo estabelecimento reflete capacidade contributiva e é inconstitucional, o que prejudica as demais questões da apelação.</tese>
+<parameter name="resultado">Provido — ApCiv 0013162-91.2018.4.03.6182, 25/05/2022 · 
+
+## Compensação tributária com retificação de DIPJ e PER/DCOMP; saldo credor; perícia contábil (1)
+- A propositura de ação judicial não é obstada por pendência administrativa ou falta de atendimento a intimações fiscais, e importa renúncia à via administrativa. A controvérsia sobre saldo credor, por envolver exame contábil, exige produção de prova pericial, cuja indeferição causa cerceamento de defesa e leva à anulação da sentença.</tese>
+<parameter name="resultado">Provido — ApCiv 0015692-13.2015.4.03.6105, 25/05/2022 · 
+
+## PIS indébito reconhecido, compensação com outros tributos, não homologação por coisa julgada (1)
+- A coisa julgada que reconhece indébito de PIS autoriza compensação com outros tributos administrados pela Receita Federal, desde que haja requerimento administrativo específico. Afasta-se a não homologação fundada em desconformidade com a coisa julgada, com reapreciação dos pedidos e prejudicadas as inscrições em dívida ativa decorrentes da decisão anulada.</tese>
+<parameter name="resultado">Desprovido — ApCiv 0023178-30.2016.4.03.6100, 25/05/2022 · 
+
+## Prescrição em execução fiscal de taxas municipais; interrupção após LC 118/2005 (1)
+- O marco interruptivo segue a lei vigente à data do ato, com retroação à propositura da ação, salvo demora imputável à exequente, quando inaplicável a Súmula 106/STJ. Consumada a prescrição antes do marco interruptivo, impõe-se a inversão da sucumbência. — ApCiv 0001449-86.2014.4.03.6109, 25/05/2022 · Provido
+
+## Compensação não declarada com créditos de terceiros; multa isolada (1)
+-  — RemNecCiv 0004369-74.2016.4.03.6105, 25/05/2022 · 
+
+## IPTU e taxas de 1998 e 1999; prescrição; imunidade recíproca e sucessão RFFSA (1)
+-  — ApCiv 0007544-03.2012.4.03.6110, 25/05/2022 · 
+
+## Imposto de importação, regime automotivo, reduções temporárias de alíquota e vigência de MP convertida (1)
+-  — ApCiv 5003355-67.2017.4.03.6126, 25/05/2022 · 
+
+## IOF-câmbio em exportação; perda superveniente do interesse de agir por revogação de solução de consulta (1)
+- Revogado o ato infralegal que embasava o ato coator, há perda superveniente do interesse de agir na impetração. Não cabe, em apelação, alterar as bases fáticas e normativas da impetração para discutir novo ato coator baseado em outro fundamento. — ApelRemNec 5003902-11.2019.4.03.6103, 25/05/2022 · Prejudicado
+
+## IRRF sobre pagamentos sem causa comprovada; decadência e multa de ofício (1)
+-  — ApCiv 0004210-56.2016.4.03.6130, 25/05/2022 ·  · Tema 163/STJ
+
+## Embargos à execução fiscal. CDA. Cerceamento de defesa. Multa moratória e Selic (1)
+- A CDA que identifica origem, natureza, vencimento, valor e legislação aplicável atende aos requisitos legais, e o processo administrativo não é documento essencial à execução. A multa moratória e a Selic não padecem de inconstitucionalidade ou ilegalidade. — ApCiv 0003792-47.2017.4.03.6110, 25/05/2022 · Desprovido
+
+## PIS/COFINS não-cumulativo; creditamento de insumos em comércio varejista com atividade secundária (1)
+-  — ApCiv 5018753-93.2021.4.03.6100, 25/05/2022 ·  · Tema 779/STJ, Tema 780/STJ
+
+## Prescrição em execução fiscal de tributo lançado por homologação, com declaração do contribuinte (1)
+- Nos tributos lançados por homologação, o quinquênio conta-se da entrega da declaração ou do vencimento, o que for posterior. Ajuizamento e despacho citatório ocorridos antes do quinquênio afastam a prescrição.</tese>
+<parameter name="resultado">Desprovido — AI 5028803-82.2020.4.03.0000, 25/05/2022 · 
+
+## Imposto de renda suplementar sobre indenização paga por responsabilidade civil (1)
+-  — AI 5032064-55.2020.4.03.0000, 25/05/2022 · 
+
+## Creditamento de PIS/COFINS sobre insumos: rastreamento, seguros e pedágios de transportadora (1)
+- O conceito de insumo exige essencialidade ou relevância e o atendimento cumulativo dos requisitos legais, inclusive a sujeição das aquisições ao PIS/COFINS. Sem demonstração desse requisito, não há direito ao crédito. Juízo de retratação negativo. — ApelRemNec 0001613-52.2013.4.03.6120, 25/05/2022 · Acórdão mantido · Tema 779/STJ, Tema 780/STJ
+
+## Custas processuais do INSS na Justiça Estadual de Mato Grosso do Sul, Lei 3.779/2009 (1)
+- A isenção de custas depende de lei do ente titular da competência tributária e se interpreta de forma estrita. Não há inconstitucionalidade quando a lei estadual exclui expressamente o INSS do benefício, nem cabe extensão por isonomia ao Judiciário. — ApCiv 0001456-80.2015.4.03.6000, 25/05/2022 · Desprovido
+
+## PIS, multa moratória, depósito judicial, prescrição quinquenal após trânsito em julgado (1)
+- A suspensão da exigibilidade pelo depósito judicial vale até o trânsito em julgado. Após, apura-se a destinação do depósito e a diferença cobrável no prazo quinquenal. No caso, não decorreu o quinquênio entre o trânsito em julgado e a cobrança, de modo que a pretensão é válida. — ApCiv 0015944-94.2016.4.03.6100, 25/05/2022 · Desprovido
+
+## Arrolamento de bens e direitos. Cancelamento após parcelamento. Manutenção da medida instaurada em 2004 (1)
+- O parcelamento não cancela o arrolamento, que não se enquadra nas hipóteses legais de cancelamento. Aplica-se o critério legal vigente à época da instauração, sem retroatividade do decreto posterior que elevou o limite. — ApCiv 5000516-14.2018.4.03.6133, 25/05/2022 · Desprovido
+
+## Exclusão do ICMS presumido da base de cálculo do PIS/COFINS; nulidade extra petita (1)
+- O crédito presumido de ICMS é incentivo fiscal e não integra a base de cálculo do PIS/COFINS. A restituição do indébito, quando reconhecida em mandado de segurança ou título judicial, segue compensação ou repetição, não restituição administrativa, por força do regime de precatórios. — ApelRemNec 5003435-97.2017.4.03.6104, 25/05/2022 · Parcialmente provido
+
+## ICMS incentivo de redução de base de cálculo fora da base do PIS/COFINS; compensação e restituição administrativa (1)
+-  — ApelRemNec 5003459-20.2021.4.03.6126, 25/05/2022 · 
+
+## IRPJ e CSL. Regime de estimativas. Prescrição para restituição ou compensação de saldo negativo (1)
+- No regime de estimativas, o pagamento indevido só se extingue no encerramento do período-base, em 31 de dezembro, quando se apura o saldo negativo. O prazo do artigo 168, CTN, conta-se dessa data, e não da entrega da DIPJ. — ApCiv 5014530-39.2017.4.03.6100, 25/05/2022 · Provido
+
+## IRRF e IOF sobre remessas de província religiosa a congregação no exterior (1)
+- A imunidade dos templos de qualquer culto, prevista no artigo 150, VI, b, e § 4º, da Constituição, alcança remessas destinadas ao custeio de finalidades essenciais da entidade religiosa, por ter eficácia plena e imediata. Entidades descentralizadas integram a mesma Igreja, reconhecida pelo acordo com a Santa Sé.</tese>
+<parameter name="resultado">Desprovido — ApelRemNec 5000879-27.2019.4.03.6113, 25/05/2022 · 
+
+## Embargos de declaração rejeitados; saldo de PIS/COFINS em PER/DCOMP para quitação de parcelamento PERT (1)
+-  — ApCiv 5003960-27.2018.4.03.6110, 25/05/2022 · 
+
+## PIS e COFINS sobre própria base de cálculo, extensão do RE 574.706 (1)
+-  — ApCiv 5004434-64.2020.4.03.6130, 25/05/2022 ·  · Tema 69/STF, Tema 1.233/STF
+
+## Compensação de saldo negativo de IRPJ/CSL sem entrega prévia da ECF (1)
+- É legal a exigência normativa de entrega da escrituração contábil fiscal antes do pedido de compensação, para comprovar a liquidez e certeza do crédito. A compensação sem essa entrega prévia, a partir do exercício 2018, não encontra respaldo legal e normativo. — ApCiv 5003908-61.2018.4.03.6100, 25/05/2022 · Desprovido
+
+## Multa por descumprimento de obrigação acessória do SISCOSERV (IN/RFB 1.277/2012) (1)
+- A multa por descumprimento da obrigação acessória autônoma prevista na IN/RFB 1.277/2012 tem base legal no artigo 16 da Lei 9.779/1999 c/c artigo 57 da MP 2.158-35/11, não ofendendo a legalidade nem a proporcionalidade. A denúncia espontânea não se aplica, pois não se trata de multa moratória, e a norma já prevê redução da multa quando a obrigação é cumprida antes de procedimento de ofício.</tese>
+<parameter name="resultado">Desprovido — ApCiv 5000064-81.2016.4.03.6130, 25/05/2022 · 
+
+## Indenização ao setor sucroalcooleiro; natureza de lucros cessantes; IRPJ/CSLL e PIS/COFINS (1)
+-  — ApCiv 5002450-42.2019.4.03.6110, 25/05/2022 ·  · Tema 1.063/STF
+
+## Isenção de imposto de renda para portador de moléstia grave (câncer de mama) (1)
+-  — RemNecCiv 0001602-44.2017.4.03.6100, 25/05/2022 · 
+
+## Exclusão do ICMS da base de cálculo do PIS/COFINS; mandado de segurança; modulação e compensação do indébito (1)
+- A via do mandado de segurança é adequada para reconhecer o indébito, e a forma de ressarcimento é questão de mérito. Contribuintes que discutiam a tese até 15/03/2017 têm direito à restituição quinquenal retroativa; os demais, apenas às parcelas recolhidas a partir de 16/03/2017, com compensação administrativa, Selic e observância dos artigos 168 e 170-A do CTN.</tese>
+<parameter name="resultado">Parcialmente provido — ApCiv 5007279-68.2021.4.03.6119, 25/05/2022 ·  · Tema 69/STF
+
+## Embargos de declaração rejeitados; mandado de segurança coletivo de associação; prova de associados sujeitos à exigência fiscal (1)
+- Embargos de declaração que apenas rediscutem o mérito do julgado, sem omissão, contradição ou obscuridade, são rejeitados. Em mandado de segurança coletivo, a associação deve demonstrar a existência de associados sujeitos à exigência fiscal perante a autoridade coatora, sob pena de extinção por ausência de condição da ação. — ApCiv 5008283-31.2020.4.03.6102, 25/05/2022 · Embargos rejeitados
+
+## Ilegitimidade passiva em mandado de segurança contra Delegado da Receita Federal; processo administrativo no programa de gestão virtual (1)
+-  — ApCiv 5008017-15.2018.4.03.6102, 25/05/2022 · 
+
+## PIS/COFINS não-cumulativo; creditamento de insumos; inépcia da inicial por pedido genérico (1)
+- Pedido genérico e abstrato de creditamento de PIS/COFINS, sem demonstração de essencialidade de cada despesa, é inepto. Extingue-se o processo sem resolução do mérito, pois o contribuinte deve comprovar que cada item é utilizado e essencial ou relevante à sua atividade.</tese>
+<parameter name="resultado">Desprovido — ApCiv 5024687-66.2020.4.03.6100, 25/05/2022 ·  · Tema 1.075/STF
+
+## Restituição administrativa; prazo de 360 dias; correção pela Selic a partir do decurso do prazo (1)
+-  — ApelRemNec 5017716-02.2019.4.03.6100, 16/05/2022 · 
+
+## IPTU em arrematação de imóvel em hasta pública; assunção do débito pelo arrematante (1)
+- Na arrematação, o IPTU sub-roga-se no preço, salvo previsão em contrário no edital, caso em que o arrematante responde pelo débito. Embargos de declaração não servem para rediscutir o mérito. — ApelRemNec 0022011-86.2017.4.03.6182, 09/05/2022 · Embargos rejeitados
+
+## ICMS na base de cálculo do PIS/COFINS; sucumbência recíproca após juízo de retratação (1)
+-  — ApCiv 5000016-41.2020.4.03.6144, 09/05/2022 ·  · Tema 69/STF
+
+## Parcelamento PAEX. Indébito de CPMF. Compensação e sucumbência (1)
+- A reiteração de pedido de compensação já rejeitado em embargos à execução, com trânsito em julgado, não se sustenta. A parte que não observa a via administrativa correta para restituição dá causa à demanda e responde pelos ônus sucumbenciais. — ApCiv 0003916-07.2015.4.03.6108, 09/05/2022 · Desprovido
+
+## PIS, regimes das Leis 9.718/1998 e 10.637/2002, receitas financeiras, embargos rejeitados (1)
+- Embargos de declaração não servem para rediscutir a causa. Não havendo omissão, contradição ou obscuridade, os embargos são rejeitados, e o acórdão considera prequestionados os dispositivos invocados. — ApCiv 0005902-83.2016.4.03.6100, 09/05/2022 · Embargos rejeitados
+
+## Embargos de declaração em juízo de retratação. ICMS na base de cálculo do PIS/COFINS. Modulação de efeitos (1)
+- Em juízo de retratação, a Turma fica adstrita ao tema devolvido e às questões dele derivadas. Embargos que buscam rediscutir temas estranhos à devolução são rejeitados. — ApCiv 5001192-05.2017.4.03.6130, 09/05/2022 · Embargos rejeitados · Tema 69/STF
+
+## Simples Nacional. Adesão indeferida por pendência junto ao Município. Ilegitimidade passiva da União (1)
+- A União é parte ilegítima em demanda que discute pendência junto a outro ente federativo que motivou o indeferimento da adesão ao Simples Nacional. A ação deve ser proposta contra o ente municipal responsável, nos termos do artigo 41, § 5º, I e II, da LC 123/2006. Extinção sem resolução do mérito e inversão da sucumbência.</tese>
+<parameter name="resultado">Não conhecido — ApelRemNec 5005808-16.2017.4.03.6100, 09/05/2022 · 
+
+## Embargos de declaração em apelação; PIS e Cofins sobre a própria base de cálculo; prequestionamento (1)
+- Não há omissão quando o acórdão fundamenta a conclusão adotada e os embargos apenas buscam prequestionamento. Nos termos do artigo 1.025 do CPC, consideram-se incluídos no acórdão os elementos suscitados, para fins de prequestionamento. Embargos rejeitados. — ApCiv 5010793-86.2021.4.03.6100, 09/05/2022 · Embargos rejeitados · Tema 1.075/STF
+
+## Embargos de declaração rejeitados; seguro garantia com cláusula incompatível com Portaria PGF 440/2016 (1)
+- Não há vício sanável em embargos de declaração quando a parte pretende rediscutir o mérito. Cláusula de apólice que condiciona a troca de índice de correção à anuência da seguradora contraria a Portaria PGF 440/2016. — AI 5027084-65.2020.4.03.0000, 09/05/2022 · Embargos rejeitados
+
+## Redirecionamento de execução fiscal a grupo econômico de fato por confusão patrimonial (1)
+-  — AI 5031481-07.2019.4.03.0000, 09/05/2022 · 
+
+## ICMS-DIFAL na base de cálculo do PIS/COFINS; embargos de declaração rejeitados (1)
+- Embargos de declaração que apenas rediscutem o mérito, alegando error in judicando, não são cabíveis. Não há omissão quando o acórdão enfrenta a tese e fundamenta a exclusão do ICMS-DIFAL da base de cálculo do PIS/COFINS.</tese>
+<parameter name="resultado">Embargos rejeitados — ApelRemNec 5024368-98.2020.4.03.6100, 09/05/2022 ·  · Tema 69/STF, Tema 1.075/STF
+
+## Embargos de declaração rejeitados; ICMS na base do PIS/COFINS em faturas de energia; contribuinte de fato sem legitimidade ativa (1)
+- O artigo 166 do CTN só se aplica quando há previsão legal de transferência do encargo financeiro a terceiro, o que não ocorre no mero repasse econômico da concessionária ao consumidor. Embargos de declaração que apenas rediscutem o mérito são rejeitados. — ApCiv 5018971-24.2021.4.03.6100, 09/05/2022 · Embargos rejeitados
+
+## PIS e Cofins na própria base de cálculo, cálculo por dentro e extensão do RE 574.706 (1)
+-  — ApCiv 5001564-12.2020.4.03.6109, 09/05/2022 ·  · Tema 69/STF, Tema 1.067/STF
+
+## Embargos de declaração rejeitados; ICMS na base do PIS/COFINS; ressarcimento de indébito (1)
+- Embargos de declaração não servem para rediscutir a matéria decidida nem para afirmar error in judicando. Divergência do embargante quanto à solução adotada não configura omissão, contradição ou obscuridade. — RemNecCiv 5001539-62.2021.4.03.6109, 09/05/2022 · Embargos rejeitados · Tema 69/STF
+
+## IRPJ e CSLL sobre atualização monetária de aplicações financeiras (1)
+- A atualização monetária que recai sobre o acréscimo patrimonial efetivo do investimento integra a base de cálculo do IRPJ e da CSLL. A correção da base tributável não caracteriza majoração de tributo, nos termos do artigo 97, §2º, do CTN. — ApelRemNec 5016489-74.2019.4.03.6100, 09/05/2022 · Provido
+
+## Ilegitimidade para excluir da base do PIS/COFINS ICMS pago por agentes anteriores em monofasia (1)
+- Não tem legitimidade para discutir a base de cálculo de contribuições devidas por terceiros da cadeia, em regime monofásico ou de substituição, quem não é sujeito passivo dessas exações. O ICMS pago por agentes anteriores não pode ser excluído da base do PIS/COFINS devido pelo próprio interessado.</tese>
+<parameter name="resultado">Desprovido — ApCiv 5003920-77.2021.4.03.6130, 09/05/2022 ·  · Tema 1.075/STF
+
+## PIS e Cofins sobre a própria base de cálculo; extensão do RE 574.706 inviável (1)
+-  — ApCiv 5013557-45.2021.4.03.6100, 09/05/2022 ·  · Tema 69/STF
+
+## Embargos de declaração rejeitados; ingresso de entidade terceira na lide das contribuições; ilegitimidade diante da Lei 11.457/2007 (1)
+- Embargos de declaração não servem para rediscutir o mérito do julgado, quando inexistentes omissão, contradição, obscuridade ou erro material. Compete à União, pela Receita Federal do Brasil, atuar judicialmente na defesa das contribuições destinadas a terceiros, afastando a concorrência de entidades terceiras. — AI 5013498-24.2021.4.03.0000, 09/05/2022 · Embargos rejeitados
+
+## Embargos de declaração em juízo de retratação. PIS/COFINS. ICMS e ICMS-ST na base de cálculo. Modulação de efeitos (1)
+- Em juízo de retratação, a Turma fica adstrita ao tema devolvido pela Vice-Presidência. Não cabe reabrir, em embargos de declaração, questões já decididas. Embargos rejeitados por inexistência de omissão, contradição ou obscuridade. — ApelRemNec 5006529-40.2018.4.03.6000, 09/05/2022 · Embargos rejeitados · Tema 69/STF
+
+## PIS/COFINS sobre alienação de ações decorrentes da desmutualização da BM&F e BOVESPA (1)
+- Incide PIS/COFINS sobre a receita da alienação de ações decorrentes da desmutualização, pois houve dissolução das associações com devolução patrimonial aos associados. Os ativos devem ser contabilizados como circulantes, e a compra e venda de títulos por conta própria integra o objeto social, gerando receita típica. — ApCiv 0018347-36.2016.4.03.6100, 09/05/2022 · Desprovido
+
+## PIS e COFINS sobre a própria base de cálculo; embargos de declaração rejeitados (1)
+- Os embargos são improcedentes, pois não há omissão, contradição ou obscuridade, apenas inconformismo. O precedente do RE 574.706 não se estende às contribuições, que integram suas próprias bases de cálculo, nem se aplica a técnica do "cálculo por dentro" de forma a excluí-las.</tese>
+<parameter name="resultado">Embargos rejeitados — ApelRemNec 5013997-41.2021.4.03.6100, 09/05/2022 ·  · Tema 69/STF
+
+## Embargos de declaração rejeitados; exclusão de créditos de ICMS da base do IRPJ e CSL no lucro real (1)
+- Embargos de declaração não servem para rediscutir a causa ou alegar error in judicando. Inexistindo omissão, contradição ou obscuridade, o recurso é rejeitado, considerando-se prequestionados os dispositivos invocados. — ApelRemNec 5001709-93.2019.4.03.6112, 09/05/2022 · Embargos rejeitados
+
+## PIS/COFINS não-cumulatividade; creditamento de despesas com manutenção de veículos locados; conceito de insumo (1)
+- O conceito de insumo exige essencialidade ou relevância para a atividade econômica do contribuinte. Despesas com serviços paralelos à locação de veículos não são essenciais a essa atividade e não geram crédito. — ApCiv 5001620-08.2021.4.03.6110, 09/05/2022 · Desprovido · Tema 979/STJ, Tema 980/STJ
+
+## Embargos de declaração rejeitados; entidade terceira do sistema S sem legitimidade para ingressar na lide tributária (1)
+- Embargos de declaração são improcedentes quando não há omissão, contradição, obscuridade ou erro material, servindo apenas para rediscutir o julgado. A atuação da União, por meio da Receita Federal, é exclusiva na defesa das contribuições de terceiros, afastando a legitimidade de entidades terceiras, salvo previsão legal de cobrança direta.</tese>
+<parameter name="resultado">Embargos rejeitados — AI 5030309-93.2020.4.03.0000, 09/05/2022 · 
+
+## Embargos de declaração. PIS e Cofins sobre a própria base de cálculo. Prequestionamento (1)
+- Embargos de declaração são rejeitados quando não apontam vício no acórdão e apenas buscam prequestionamento. O acórdão já se considera integrado pelos elementos suscitados, nos termos do artigo 1.025 do CPC. — ApelRemNec 5001711-07.2021.4.03.6108, 09/05/2022 · Embargos rejeitados · Tema 1.075/STF
+
+## Crédito de PIS/COFINS sobre depreciação e amortização de ativo imobilizado adquirido antes da Lei 10.865/2004 (1)
+-  — ApCiv 0002769-35.2009.4.03.6114, 09/05/2022 ·  · Tema 244/STF
+
+## Embargos de declaração rejeitados; isenção de IPI em venda de rádios-transmissores à Secretaria de Segurança Pública (1)
+-  — ApelRemNec 5000371-56.2017.4.03.6144, 09/05/2022 · 
+
+## IPI sobre insumos da Zona Franca de Manaus isentos; creditamento e compensação; embargos de declaração rejeitados (1)
+- Há direito ao creditamento de IPI na entrada de insumos, matéria-prima e embalagem adquiridos na Zona Franca de Manaus sob isenção, conforme decidido pelo STF em repercussão geral. Embargos de declaração não servem para rediscutir o mérito, e em mandado de segurança não cabe precatório.</tese>
+<parameter name="resultado">Embargos rejeitados — ApelRemNec 5000264-17.2017.4.03.6110, 09/05/2022 ·  · Tema 322/STF
+
+## Contribuições a terceiros; limite de 20 salários-mínimos na base de cálculo; tutela de urgência em agravo de instrumento (1)
+- Pendente o julgamento repetitivo no STJ, não há probabilidade do direito nem perigo de dano que justifiquem a tutela recursal. Eventual recolhimento a maior pode ser objeto de ressarcimento após a solução definitiva da controvérsia. — AI 5006333-23.2021.4.03.0000, 09/05/2022 · Desprovido · Tema 1.079/STJ
+
+## Ingresso de entidade terceira na lide sobre contribuições arrecadadas pela RFB (1)
+-  — AI 5011936-77.2021.4.03.0000, 09/05/2022 · 
+
+## Embargos de declaração rejeitados; indébito de ICMS na base do PIS/COFINS; compensação administrativa (1)
+- Embargos de declaração não servem para rediscutir a causa, quando inexistentes omissão, contradição, obscuridade ou erro material. O acórdão embargado tratou expressamente dos pontos suscitados, e os embargos foram rejeitados. — ApelRemNec 5003792-90.2021.4.03.6119, 09/05/2022 · Embargos rejeitados · Tema 831/STF, RE 574.706
+
+## IRPJ e CSL sobre crédito reconhecido por decisão judicial, momento do fato gerador (1)
+- Havendo título judicial com valor líquido a ser ressarcido, a situação jurídica se constitui com o trânsito em julgado, independentemente da disponibilidade financeira ou do exercício da compensação. Se o valor depende de homologação administrativa, não há fato gerador antes do cumprimento dessa condição.</tese>
+<parameter name="resultado">Provido — ApCiv 5003095-34.2019.4.03.6121, 09/05/2022 · 
+
+## PIS e Cofins sobre a própria base de cálculo em embargos de declaração (1)
+- O precedente do RE 574.706, sobre o ICMS, não se aplica às contribuições ao PIS e à Cofins, que integram as próprias bases de cálculo. Não há omissão, contradição ou obscuridade quando o acórdão cita o RE 582.461 apenas para reforçar essa conclusão. Embargos rejeitados. — ApCiv 5004924-61.2020.4.03.6106, 09/05/2022 · Embargos rejeitados · Tema 69/STF, Tema 1.067/STF
+
+## Cumprimento de sentença. Restituição de IR sobre complementação de aposentadoria isenta. Divergência DIRF (1)
+- Não há cerceamento de defesa quando a diligência já foi feita na fase de conhecimento e a questão está coberta pela coisa julgada. A divergência entre DIRF e declarações de ajuste não afasta a regularidade apurada por outros documentos contábeis. — AI 5008064-88.2020.4.03.0000, 09/05/2022 · Desprovido
+
+## Embargos de declaração. PIS e Cofins sobre própria base de cálculo. Extensão do RE 574.706 (1)
+- Os embargos de declaração são rejeitados porque não há omissão, contradição ou obscuridade, apenas inconformismo com o mérito. O precedente do RE 574.706 não se estende às contribuições PIS e Cofins, que integram sua própria base de cálculo. — ApelRemNec 5010011-16.2020.4.03.6100, 09/05/2022 · Embargos rejeitados · Tema 69/STF
+
+## Embargos de declaração rejeitados; frete e seguro internacionais no valor aduaneiro (1)
+- Embargos de declaração não servem para rediscutir o mérito por suposto error in judicando. Não há omissão, contradição ou obscuridade quando o acórdão enfrenta a questão e fundamenta a inclusão de frete e seguro no valor aduaneiro. — ApelRemNec 5013602-05.2019.4.03.6105, 09/05/2022 · Embargos rejeitados · Tema 1.014/STJ
+
+## IPI isenção de veículo para pessoa com deficiência, requisito temporal (1)
+-  — AI 5029767-41.2021.4.03.0000, 09/05/2022 · 
+
+## Embargos de declaração rejeitados; suspensão de IRPJ e CSLL sobre juros e correção na repetição de indébito (1)
+-  — AI 5027180-46.2021.4.03.0000, 09/05/2022 · 
+
+## Embargos de declaração rejeitados; contribuições INCRA, SEBRAE, SESC, SENAC e salário-educação; EC 33/2001 (1)
+- Embargos de declaração servem apenas para sanar omissão, contradição ou obscuridade, não para rediscutir error in judicando. Alegações de inconstitucionalidade, ilegalidade e divergência jurisprudencial devem ser veiculadas em recurso próprio. — AI 5020842-56.2021.4.03.0000, 09/05/2022 · Embargos rejeitados · Tema 1.079/STJ
+
+## IRPJ e CSL sobre juros e correção em repetição de indébito; embargos de declaração rejeitados (1)
+- Embargos de declaração não servem para rediscutir error in judicando, sendo cabíveis apenas para sanar omissão, contradição ou obscuridade. Inexistindo esses vícios, rejeitam-se os embargos. — ApCiv 5012588-98.2019.4.03.6100, 09/05/2022 · Embargos rejeitados · Tema 1.063/STF
+
+## Embargos de declaração prejudicados por erro material no relatório sobre IRPJ/CSL e Selic (1)
+- Erro material no relatório, evidente pela motivação, pode ser corrigido de ofício. Com isso, os embargos de declaração ficam prejudicados. — ApCiv 5004705-32.2021.4.03.6100, 09/05/2022 · Prejudicado
+
+## Exclusão do ISS e ICMS da base de cálculo do PIS e da COFINS; compensação (1)
+- O ICMS não compõe a base de cálculo do PIS e da COFINS, entendimento estendido ao ISS por identidade de razões. A modulação do Tema 69/STF não se aplica ao ISS enquanto pende o RE 592.616; a compensação observa a prescrição quinquenal e, para o ICMS, o marco de 16/03/2017.</tese>
+<parameter name="resultado">Parcialmente provido — ApelRemNec 5002392-37.2019.4.03.6143, 02/05/2022 ·  · Tema 69/STF, Tema 118/STF, Tema 265/STJ
+
+## IRPJ/CSL sobre juros e correção monetária da SELIC em repetição de indébito (1)
+-  — ApCiv 5012373-88.2020.4.03.6100, 30/04/2022 ·  · Tema 1.063/STF
+
+## IRPJ/CSL sobre juros e correção monetária em repetição de indébito (1)
+-  — ApCiv 5003967-63.2021.4.03.6126, 30/04/2022 ·  · Tema 1.063/STF
+
+## IRPJ e CSL sobre juros SELIC em repetição de indébito (1)
+- A decisão reformou a sentença e afastou a incidência de IRPJ/CSL sobre a taxa SELIC, com base na tese do RE 1.063.187. O mandado de segurança é via adequada para declarar o direito à compensação tributária.</tese>
+<parameter name="resultado">Provido — ApCiv 5003744-13.2021.4.03.6126, 30/04/2022 ·  · Tema 1.063/STF
+
+## IRPJ e CSL sobre juros e correção monetária em repetição de indébito (1)
+-  — ApCiv 5027106-93.2019.4.03.6100, 30/04/2022 ·  · Tema 1.063/STF
+
+## IRPJ e CSL sobre juros e correção monetária SELIC em repetição de indébito (1)
+- Mandado de segurança é via adequada para declarar o direito à compensação tributária, nos termos da Súmula 213/STJ. A análise do mérito sobre a incidência do IRPJ/CSL foi deixada ao órgão colegiado, pois o texto recebido está incompleto.</tese>
+<parameter name="resultado">Parcialmente provido — ApCiv 5025943-78.2019.4.03.6100, 30/04/2022 ·  · Tema 1.063/STF
+
+## IRPJ/CSL sobre juros moratórios e correção monetária em repetição de indébito (1)
+- Mandado de segurança é via adequada para declarar o direito à compensação tributária. A análise do mérito cabe no próprio writ, com decisão monocrática do relator com base no art. 932 do CPC.</tese>
+<parameter name="resultado">Parcialmente provido — ApCiv 5006316-58.2019.4.03.6110, 30/04/2022 ·  · Tema 1.063/STF
+
+## PERT. Débitos com depósito judicial. Vedação de benefícios do parcelamento. Isonomia (1)
+- Débitos garantidos por depósito judicial, voluntário ou involuntário, não se beneficiam do parcelamento. O depósito deve ser convertido em renda da União ou transformado em pagamento definitivo. A alegada ofensa à isonomia não se sustenta, pois esses contribuintes não se equiparam aos inadimplentes.</tese>
+<parameter name="resultado">Provido — AI 5000792-43.2020.4.03.0000, 29/04/2022 · 
+
+## PERT: débitos garantidos por depósito judicial não se beneficiam do parcelamento (1)
+- O PERT não concede redução de encargos nem prazo diferido para débitos garantidos por depósito judicial, que devem ser convertidos em renda ou transformados em pagamento definitivo. A vedação legal não viola a isonomia, pois o contribuinte que deposita não se equipara ao inadimplente.</tese>
+<parameter name="resultado">Provido — AI 5024841-85.2019.4.03.0000, 29/04/2022 · 
+
+## Mandado de segurança. Cumprimento de sentença para repetição de indébito por precatório. Inviabilidade (1)
+- Em mandado de segurança, não cabe repetição de indébito tributário por precatório, conforme as Súmulas 269 e 271 do STF. A sentença concessiva que reconhece indébito admite apenas compensação administrativa, o que torna inútil o cumprimento judicial.</tese>
+<parameter name="resultado">Provido — AI 5009456-29.2021.4.03.0000, 29/04/2022 · 
+
+## Competência entre Turmas para compensação de salário-maternidade com contribuições previdenciárias (1)
+- A controvérsia tem natureza tributária, pois o pagamento do salário-maternidade está vinculado à compensação com contribuições previdenciárias devidas pela empregadora. A competência é da Turma da 1ª Seção, que trata de matéria tributária e de contribuições previdenciárias. — CCCiv 5000153-54.2022.4.03.0000, 29/04/2022 · Outro
+
+## IRPJ/CSL sobre juros e correção monetária Selic em repetição de indébito (1)
+-  — ApCiv 5001152-13.2019.4.03.6143, 29/04/2022 · Parcialmente provido · Tema 1.063/STF
+
+## IRPJ/CSL sobre juros moratórios e correção monetária (SELIC) em repetição de indébito (1)
+- O texto não expõe a conclusão do julgado sobre a questão. Registra apenas que o STF apreciou o RE 1.063.187 (Tema 962) em 24/09/2021, sem transcrever a ementa. Cabível mandado de segurança para declarar o direito à compensação, nos termos da Súmula 213/STJ.</tese>
+<parameter name="resultado">Parcialmente provido — ApCiv 5020512-63.2019.4.03.6100, 29/04/2022 ·  · Tema 962/STF
+
+## IRPJ/CSL e PIS/COFINS sobre juros e correção monetária em repetição de indébito (1)
+- Não há menção no texto a tese firmada. A decisão deu parcial provimento à apelação, em decisão monocrática, com base no artigo 932 do CPC. O mandado de segurança é via adequada para o direito à compensação tributária.</tese>
+<parameter name="resultado">Parcialmente provido — ApCiv 5018989-45.2021.4.03.6100, 29/04/2022 ·  · Tema 1.063/STF
+
+## IRPJ/CSL sobre juros de mora e correção monetária (SELIC) em repetição de indébito (1)
+- O mandado de segurança é via adequada para declarar o direito à compensação tributária. A alegação de nulidade da sentença por falta de fundamentação foi afastada. O mérito sobre a incidência do IRPJ/CSL foi examinado em apelação monocrática, com provimento parcial.</tese>
+<parameter name="resultado">Parcialmente provido — ApCiv 5019511-43.2019.4.03.6100, 29/04/2022 · 
+
+## IRPJ/CSL e PIS/COFINS sobre juros e correção monetária da SELIC em repetição de indébito (1)
+- O texto não apresenta a tese fixada. Registra apenas que o mandado de segurança é via adequada para o direito à compensação tributária (Súmula 213/STJ) e que a matéria da incidência sobre a SELIC está submetida ao Tema 962 do STF. — ApCiv 5027280-05.2019.4.03.6100, 29/04/2022 · Parcialmente provido · Tema 962/STF
+
+## Embargos de declaração rejeitados; PIS/COFINS monofásico e creditamento (1)
+- Embargos de declaração não servem para rediscutir a causa por suposto error in judicando. A decisão embargada tratou expressamente da matéria, inclusive do alcance do artigo 17 da Lei 11.033/2004, de modo que não há vício sanável. — ApCiv 5004614-09.2018.4.03.6144, 29/04/2022 · Embargos rejeitados
+
+## Exclusão da Selic da base do IRPJ/CSL sobre depósitos e indébitos; limites do pedido (1)
+-  — AI 5022144-23.2021.4.03.0000, 28/04/2022 · 
+
+## Embargos de declaração contra decisão sobre SELIC em IRPJ/CSL e depósitos judiciais (1)
+- Não há omissão quando a matéria foi apreciada nos limites da devolução recursal. A inexigibilidade do IRPJ/CSL sobre a SELIC em repetição de indébito estende-se, por identidade de razão jurídica, à remuneração de depósitos judiciais levantados. A compensação antes do trânsito em julgado segue vedada pelo artigo 170-A do CTN.</tese>
+<parameter name="resultado">Embargos rejeitados — AI 5019667-27.2021.4.03.0000, 27/04/2022 · 
+
+## Mandado de segurança. Prazo para análise de impugnação administrativa. Remessa necessária não conhecida (1)
+- O exame de pleitos administrativos fiscais submete-se ao prazo de 360 dias do artigo 24 da Lei 11.457/2007, conforme entendimento firmado em recurso repetitivo. Não se conhece da remessa necessária com base no artigo 496, §4º, do CPC, por decisão monocrática. — RemNecCiv 5030438-97.2021.4.03.6100, 18/04/2022 · Não conhecido
+
+## Mandado de segurança. Pedido administrativo de restituição sem decisão há mais de 360 dias. Remessa necessária (1)
+- Não cabe remessa necessária quando o Fisco incorre em mora no exame de pleito administrativo fiscal após o prazo do artigo 24 da Lei 11.457/2007. Aplica-se o artigo 496, § 4º, II, do CPC. — RemNecCiv 5022792-36.2021.4.03.6100, 18/04/2022 · Não conhecido
+
+## Prazo para decisão de pedido administrativo de restituição; remessa necessária não conhecida (1)
+- O exame de pedidos administrativos fiscais submete-se ao prazo de 360 dias do artigo 24 da Lei 11.457/2007, conforme entendimento do STJ em repetitivo. Com base no artigo 496, § 4º, CPC, e no artigo 932, CPC, a remessa necessária não foi conhecida.</tese>
+<parameter name="resultado">Não conhecido — RemNecCiv 5000203-50.2021.4.03.6100, 12/04/2022 ·  · Tema 1.003/STJ
+
+## Prazo de 360 dias para análise de pedidos de restituição administrativos (1)
+- O exame de pleitos administrativos fiscais submete-se ao prazo de 360 dias do artigo 24 da Lei 11.457/2007. Após esse prazo, o Fisco incorre em mora, o que legitima a correção monetária a partir de então. — RemNecCiv 5020706-92.2021.4.03.6100, 12/04/2022 · Parcialmente provido · Tema 1.003/STJ
+
+## Prazo de 360 dias para análise de pedidos administrativos de restituição; compensação de ofício e Selic (1)
+- O exame de pleitos administrativos fiscais submete-se ao prazo de 360 dias do artigo 24 da Lei 11.457/2007, e a mora do Fisco após esse prazo legitima correção monetária. Remessa necessária não conhecida com base no artigo 496, § 4º, do CPC, por aplicação do artigo 932 do CPC.</tese>
+<parameter name="resultado">Não conhecido — RemNecCiv 5016452-76.2021.4.03.6100, 12/04/2022 · 
+
+## Prazo para análise de pedido administrativo de restituição tributária (1)
+- Aplica-se o prazo do artigo 24 da Lei 11.457/2007 para exame de pleitos administrativos fiscais, conforme precedentes repetitivos. Em razão disso, a remessa necessária não foi conhecida com base no artigo 496, CPC. — RemNecCiv 5016277-82.2021.4.03.6100, 12/04/2022 · Não conhecido · Tema 1.003/STJ
+
+## Mandado de segurança. Pedido administrativo de compensação. Razoável duração do processo. Prazo de 360 dias (1)
+-  — RemNecCiv 5003510-12.2021.4.03.6100, 12/04/2022 · 
+
+## Prazo para análise de pedidos administrativos de compensação tributária (1)
+- Aplica-se o prazo de 360 dias do artigo 24 da Lei 11.457/2007 à análise de pleitos administrativos fiscais, conforme precedentes repetitivos. Por isso, a decisão monocrática do relator, fundada em jurisprudência dominante, dispensa a remessa oficial, nos termos do artigo 496, § 4º, do CPC.</tese>
+<parameter name="resultado">Não conhecido — RemNecCiv 5004167-33.2021.4.03.6106, 12/04/2022 · 
+
+## IRPJ/CSL e PIS/COFINS sobre juros e correção monetária (Selic) em repetição de indébito (1)
+- Não incide IRPJ e CSLL sobre a taxa Selic recebida em repetição de indébito tributário, por falta de acréscimo patrimonial. O mandado de segurança é via adequada para declarar o direito à compensação. — ApCiv 5005117-60.2021.4.03.6100, 12/04/2022 · Parcialmente provido · Tema 962/STF
+
+## Embargos à execução fiscal; compensação não homologada; IRRF; indébito não configurado (1)
+- A compensação só pode ser alegada em embargos à execução fiscal se houver crédito compensável, indébito configurado e lei autorizativa. Não havendo reconhecimento administrativo ou judicial prévio do direito de compensar, não cabe discuti-lo nos embargos. A via adequada é a autônoma. — ApCiv 0002678-63.2018.4.03.6102, 26/03/2022 · Desprovido · Tema 294/STJ
+
+## PIS de agosto/1994 pago a menor por erro do contribuinte e extinção por anistia da Lei 9.779/1999 (1)
+- Na via judicial, o erro de lançamento pode ser acolhido quando a prova contábil e documental o respalda e a ré não demonstra materialidade em sentido contrário. Reconhecida a extinção, a sucumbência é recíproca, com honorários distribuídos entre as partes. — ApelRemNec 0008226-46.2016.4.03.6100, 25/03/2022 · Parcialmente provido
+
+## Embargos à execução fiscal; prescrição rejeitada; honorários por causalidade com redução (1)
+-  — ApCiv 0004935-53.2012.4.03.6108, 25/03/2022 · 
+
+## IPTU. Ilegitimidade passiva da CEF como credora fiduciária. Alienação cancelada (1)
+- Comprovado que a alienação fiduciária já havia sido cancelada ao tempo do fato gerador, não há que se falar em legitimidade passiva da credora fiduciária. Fixados honorários recursais conforme o artigo 85, § 11, do CPC. — ApCiv 0028683-13.2017.4.03.6182, 25/03/2022 · Desprovido
+
+## Exclusão do ICMS-ST da base de cálculo do PIS/COFINS e forma de ressarcimento do indébito (1)
+- O ICMS-ST não integra a base de cálculo do PIS/COFINS, pois a substituição tributária é mera técnica de tributação que não altera a natureza do imposto. O indébito é compensável conforme prescrição quinquenal, trânsito em julgado e taxa SELIC, sem restituição administrativa fora do regime de precatório.</tese>
+<parameter name="resultado">Parcialmente provido — ApelRemNec 5023723-73.2020.4.03.6100, 25/03/2022 ·  · Tema 69/STF
+
+## PAT. Dedução do lucro tributável. Decretos regulamentares inovam a Lei 6.321/1976. Embargos rejeitados (1)
+-  — ApelRemNec 5027086-68.2020.4.03.6100, 25/03/2022 · 
+
+## Exclusão do ICMS da base de cálculo do PIS/COFINS; modulação de efeitos; honorários e sucumbência recíproca (1)
+-  — ApelRemNec 5006681-11.2020.4.03.6100, 25/03/2022 ·  · Tema 69/STF
+
+## Exclusão do ICMS devido por outrem da base do PIS/COFINS; ilegitimidade do comerciante varejista (1)
+-  — ApCiv 5009371-76.2021.4.03.6100, 25/03/2022 ·  · Tema 1.075/STF
+
+## PIS/COFINS não-cumulativo, creditamento de insumos em comércio varejista (1)
+- O conceito de insumo segue os critérios da essencialidade ou relevância, e o creditamento não alcança despesas operacionais ou administrativas. O art. 3º, II, das leis de regência não se aplica à atividade de comércio varejista, que não está sujeita à sistemática de creditamento por insumos.</tese>
+<parameter name="resultado">Desprovido — ApCiv 5001951-55.2019.4.03.6111, 25/03/2022 ·  · Tema 779/STJ, Tema 780/STJ
+
+## Exclusão de créditos presumidos de ICMS da base de cálculo do PIS/COFINS; forma de ressarcimento de indébito (1)
+- O crédito presumido de ICMS é incentivo fiscal para redução de custos e não tem natureza de receita ou faturamento, razão pela qual não compõe a base de cálculo do PIS/COFINS. O indébito reconhecido em mandado de segurança somente pode ser ressarcido por compensação, observados prescrição quinquenal, trânsito em julgado e Taxa SELIC, vedada a restituição administrativa em pagamento. — ApCiv 5010291-84.2020.4.03.6100, 25/03/2022 · Parcialmente provido
+
+## PIS e Cofins sobre royalties de exportação de tecnologia (1)
+- A imunidade do artigo 149, § 2º, I, da Constituição não se restringe às hipóteses literais das leis de não incidência, alcançando o fornecimento de tecnologia ao exterior. As receitas de exportação devem receber interpretação ampliativa e teleológica. — ApelRemNec 5021780-26.2017.4.03.6100, 25/03/2022 · Desprovido · Tema 329/STF
+
+## Embargos de terceiro; penhora de parte ideal de imóvel após inscrição em dívida ativa; fraude à execução fiscal (1)
+- Na execução fiscal, a alienação posterior à inscrição em dívida ativa é ineficaz perante o credor tributário, sendo presunção absoluta de fraude, sem exame da boa-fé do adquirente. Cabe ao adquirente provar que o devedor tinha bens suficientes para pagar a dívida, o que não ocorreu.</tese>
+<parameter name="resultado">Desprovido — ApCiv 5164335-04.2020.4.03.9999, 25/03/2022 · 
+
+## ITR sobre área de preservação permanente e interesse ecológico em Parque Estadual (1)
+- A área de preservação permanente é excluída da base tributável do ITR, dispensado o ADA. Sem prova de imissão na posse e de registro da transferência, e com laudo que confirma a exclusão já declarada, mantém-se o lançamento. — ApCiv 0020826-52.2013.4.03.6182, 25/03/2022 · Desprovido
+
+## Cruzeiro marítimo internacional; tributos sobre venda de bens e serviços a bordo em águas nacionais (1)
+- Cruzeiros internacionais sujeitam-se à incidência tributária sobre bens e serviços comercializados a bordo durante a permanência em águas ou portos nacionais. O regime de admissão temporária não afasta a tributação dessas vendas consumidas no país, e as instruções normativas apenas operacionalizam a cobrança. — ApCiv 0026085-12.2015.4.03.6100, 25/03/2022 · Desprovido
+
+## Embargos à execução fiscal de IRPJ e CSL; compensação com saldo negativo; homologação parcial (1)
+-  — ApCiv 0006255-03.2015.4.03.6119, 25/03/2022 ·  · Tema 294/STJ
+
+## Imposto de renda sobre verbas trabalhistas pagas acumuladamente (1)
+- Os valores pagos acumuladamente em ação judicial devem ser tributados pelo regime de competência, com realinhamento da base tributável segundo as épocas e alíquotas próprias. Cabe restituição do imposto retido em valor superior, apurada em liquidação com taxa Selic. — ApCiv 0005845-09.2015.4.03.6130, 25/03/2022 · Provido · Tema 368/STF
+
+## PIS e COFINS sobre própria base de cálculo (cálculo por dentro) (1)
+-  — ApelRemNec 5006816-86.2021.4.03.6100, 25/03/2022 ·  · Tema 1.233.096, Tema 69/STF
+
+## IRRF; denúncia espontânea; falta de lançamento em DCTF; pagamento com juros; multa de mora (1)
+- A denúncia espontânea exige pagamento integral do débito (principal, correção e juros) antes da fiscalização ou declaração em tributo sujeito a lançamento por homologação. A compensação não equivale a pagamento para esse fim, pois são hipóteses distintas de extinção do crédito.</tese>
+<parameter name="resultado">Desprovido — ApelRemNec 5001982-47.2021.4.03.6130, 25/03/2022 · 
+
+## Embargos à execução fiscal. Compensação não reconhecida. Erro formal na DCTF. Perícia. Honorários por causalidade (1)
+-  — ApCiv 0019267-92.2016.4.03.6105, 25/03/2022 · 
+
+## IRRF sobre remessa ao exterior para órgãos estrangeiros; imunidade de execução de Estado estrangeiro (1)
+-  — ApelRemNec 0007293-64.2016.4.03.6103, 25/03/2022 · 
+
+## ISS sobre serviços de instituições financeiras; embargos de declaração rejeitados (1)
+-  — ApCiv 0001325-65.2018.4.03.6141, 25/03/2022 · Embargos rejeitados
+
+## Isenção de IR sobre proventos de aposentadoria por moléstia grave; laudos discrepantes (1)
+-  — AI 5019734-89.2021.4.03.0000, 25/03/2022 · 
+
+## Exclusão do Simples Nacional por débitos tributários sem suspensão da exigibilidade (1)
+- A existência de débitos em aberto sem suspensão da exigibilidade autoriza a exclusão do Simples Nacional, desde que não regularizados no prazo de trinta dias da ciência do ato. Os princípios da isonomia e do tratamento favorecido são observados pela exigência de regularidade fiscal para todos os contribuintes do regime. — ApCiv 5000327-71.2019.4.03.6110, 25/03/2022 · Desprovido
+
+## Ingresso de entidades terceiras na lide em contribuições arrecadadas pela RFB (1)
+-  — AI 5015292-80.2021.4.03.0000, 25/03/2022 · 
+
+## ICMS na base de cálculo do PIS/COFINS; modulação de efeitos após embargos no RE 574.706 (1)
+-  — ApelRemNec 5001102-71.2019.4.03.6115, 25/03/2022 ·  · Tema 69/STF
+
+## PIS e Cofins sobre a própria base de cálculo, cálculo por dentro e extensão do RE 574.706 (1)
+-  — ApCiv 5011197-40.2021.4.03.6100, 25/03/2022 ·  · Tema 69/STF
+
+## PIS/COFINS sobre receitas financeiras e atípicas; creditamento de despesas financeiras (1)
+- A base de cálculo do PIS/COFINS abrange a totalidade das receitas auferidas, independentemente de classificação contábil, incluídas as receitas financeiras. Não há obrigação de creditamento de despesas financeiras sem norma específica autorizativa. — ApCiv 5012135-74.2017.4.03.6100, 25/03/2022 · Desprovido · Tema 1.043/STF
+
+## PIS e COFINS sobre a própria base de cálculo (cálculo por dentro) e extensão do RE 574.706 (1)
+- O precedente do ICMS não se estende às contribuições PIS e COFINS. A inclusão do próprio tributo na base de cálculo, pelo cálculo por dentro, não é vedada pela Constituição. — ApCiv 5020362-48.2020.4.03.6100, 25/03/2022 · Desprovido · Tema 69/STF, Tema 1.233/STF
+
+## Embargos de declaração rejeitados; contribuições previdenciárias sobre adicionais, prêmios e DSR (1)
+- Embargos de declaração não servem para rediscutir o mérito quando inexistem omissão, contradição ou obscuridade. A incidência previdenciária sobre horas extras, adicionais, DSR e prêmios habituais segue a jurisprudência do STJ. — ApCiv 5003136-30.2020.4.03.6100, 25/03/2022 · Embargos rejeitados
+
+## Exclusão do ICMS da base de cálculo do PIS/COFINS; modulação; compensação administrativa do indébito (1)
+-  — ApCiv 5006096-22.2021.4.03.6100, 25/03/2022 ·  · Tema 69/STF
+
+## Embargos de declaração sem vícios; contribuições sobre folha de salários após EC 33/2001 (1)
+-  — ApCiv 5001525-03.2020.4.03.6113, 25/03/2022 · 
+
+## Ingresso de entidades terceiras em contribuições federais arrecadadas pela RFB (1)
+- Pela Lei 11.457/2007, a União, por meio da Receita Federal, atua de forma exclusiva na defesa das contribuições a terceiros, salvo cobrança direta pela destinatária. Interesse meramente econômico não autoriza o ingresso como assistente. — AI 5007132-66.2021.4.03.0000, 25/03/2022 · Embargos rejeitados
+
+## Embargos de declaração em juízo de retratação; modulação de efeitos; PIS/COFINS e ICMS (1)
+- O juízo de retratação limita-se à matéria devolvida pela Vice-Presidência, no caso a modulação dos efeitos do RE 574.706. Temas já decididos em acórdão anterior não podem ser rediscutidos em embargos de declaração. Não há omissão quando o acórdão trata dos pontos pertinentes à retratação. — ApelRemNec 5025841-90.2018.4.03.6100, 25/03/2022 · Embargos rejeitados · Tema 1.072/STF
+
+## Embargos de declaração rejeitados; IRPF, glosa de pensão alimentícia de ex-cônjuge (1)
+- Embargos de declaração não servem para rediscutir o mérito nem a prova já examinada no acórdão. Não há omissão quando não cabe verba honorária em mandado de segurança. Considera-se prequestionado o que foi suscitado, nos termos do artigo 1.025 do CPC. — ApelRemNec 5002492-72.2021.4.03.6126, 25/03/2022 · Embargos rejeitados
+
+## REIDI. Co-habilitação de subcontratada em empreitada turn-key. Preponderância de materiais (1)
+-  — ApCiv 5017807-92.2019.4.03.6100, 25/03/2022 · 
+
+## ICMS na base de cálculo do PIS/COFINS. Modulação. Compensação de indébito (1)
+-  — RemNecCiv 5000036-72.2022.4.03.6108, 25/03/2022 ·  · Tema 69/STF
+
+## Exclusão do ICMS destacado da base do PIS/COFINS; modulação e compensação do indébito (1)
+-  — RemNecCiv 5009146-56.2021.4.03.6100, 25/03/2022 ·  · Tema 69/STF
+
+## ICMS na base de cálculo do PIS/COFINS. Modulação e compensação do indébito (1)
+- O ICMS destacado não compõe a base de cálculo do PIS/COFINS. Quem discutia a questão até 15/03/2017 tem eficácia retroativa no quinquênio; os demais têm direito apenas aos recolhimentos a partir de 16/03/2017. A compensação segue o regime vigente ao tempo da propositura da ação, com incidência exclusiva da Taxa Selic.</tese>
+<parameter name="resultado">Parcialmente provido — RemNecCiv 5001963-07.2021.4.03.6109, 25/03/2022 ·  · Tema 69/STF
+
+## Embargos de declaração contra decisão sobre termo inicial da SELIC em crédito escritural (1)
+- Embargos de declaração não servem para rediscutir o julgado nem para impugnar seu mérito. Não há omissão, contradição ou obscuridade quando a decisão já fixou o termo inicial da correção. — ApelRemNec 5005560-04.2018.4.03.6104, 23/03/2022 · Embargos rejeitados
+
+## REINTEGRA; redução de alíquota por decreto; anterioridade tributária; decadência do mandado de segurança (1)
+- A sentença afastou a aplicação imediata do decreto de redução e manteve a exigência de observância da anterioridade. O julgado negou provimento à apelação da União e à remessa oficial, e deu parcial provimento à apelação do contribuinte. O texto não traz a fundamentação completa sobre a anterioridade nem sobre a decadência.</tese>
+<parameter name="resultado">Parcialmente provido — ApelRemNec 5005135-44.2018.4.03.6114, 21/03/2022 · 
+
+## PIS imunidade; repetição de indébito; incidência da SELIC desde o recolhimento indevido (1)
+-  — ApCiv 5009112-86.2018.4.03.6100, 21/03/2022 · Desprovido
+
+## ICMS na base de cálculo do PIS e da COFINS; compensação; substituição de depósito judicial por imóvel (1)
+-  — ApCiv 0002972-29.2015.4.03.6100, 18/03/2022 ·  · Tema 69/STF
+
+## Redirecionamento de execução fiscal a sócio sem incidente de desconsideração da personalidade jurídica (1)
+-  — AI 5024866-30.2021.4.03.0000, 18/03/2022 · 
+
+## Ressarcimento e compensação de PIS/COFINS sem apreciação de mérito por pendência de outro mandado de segurança (1)
+- Pedidos de ressarcimento fundados em créditos de PIS/COFINS sobre importação e aquisição de insumos não dependem do trânsito em julgado de outra ação sobre exclusão do ICMS da base de cálculo. A discussão pendente só pode afastar o crédito correspondente a ela, não o pedido inteiro.</tese>
+<parameter name="resultado">Desprovido — ApelRemNec 5007582-13.2019.4.03.6100, 15/03/2022 · 
+
+## Medida cautelar fiscal; substituição de imóvel por depósito judicial de outra ação (1)
+- Depósitos judiciais sem liquidez e certeza não substituem imóvel oferecido em garantia de débito fiscal. O princípio da menor onerosidade deve ser compatibilizado com o da máxima efetividade da execução, sem preponderância de um sobre o outro. — AI 5008026-42.2021.4.03.0000, 15/03/2022 · Desprovido
+
+## ICMS-ST na base de cálculo do PIS/COFINS e forma de ressarcimento do indébito (1)
+- O ICMS-ST, por ser mera técnica de tributação, não integra o faturamento ou receita para fins de PIS/COFINS, pois a sistemática de recolhimento não pode alterar a natureza do imposto estadual. O indébito é compensável na via administrativa, observados prescrição quinquenal, trânsito em julgado e exclusividade da Taxa SELIC desde cada recolhimento indevido; a repetição por precatório é opção do contribuinte na fase de cumprimento. — ApCiv 5001706-67.2021.4.03.6113, 15/03/2022 · Parcialmente provido · Tema 69/STF
+
+## Aproveitamento extemporâneo de crédito escritural de IPI e prova pericial (1)
+-  — ApCiv 5001050-71.2020.4.03.6105, 15/03/2022 · 
+
+## Exceção de pré-executividade. Prescrição intercorrente. Inércia da exequente. Honorários sucumbenciais e faixas de arbitramento (1)
+- Somente a demora causada exclusivamente pelo Judiciário afasta a prescrição intercorrente; o prazo recomeça na exclusão do parcelamento, sem efeito interruptivo de pedido posterior. Havendo resistência da exequente, cabe condenação em honorários, com faixas de arbitramento calculadas sobre o valor da causa atualizado.</tese>
+<parameter name="resultado">Parcialmente provido — AI 5004315-29.2021.4.03.0000, 15/03/2022 · 
+
+## Depósito judicial em ação tributária; diferença de correção monetária em cumprimento de sentença (1)
+-  — ApCiv 0021667-17.2004.4.03.6100, 15/03/2022 · Parcialmente provido
+
+## Compensação de IRPJ com retificação de DIPJ e perícia judicial (1)
+- Comprovado por perícia judicial o indébito de estimativas de IRPJ recolhidas a maior, e retificada a DIPJ para sanar divergência, é devida a compensação pleiteada nas PER/DCOMP. Sentença mantida. — ApCiv 0016985-38.2012.4.03.6100, 15/03/2022 · Desprovido
+
+## IRPJ/CSL sobre lucros de controladas nos Países Baixos; tratado contra bitributação (1)
+-  — ApCiv 5002760-38.2020.4.03.6102, 15/03/2022 · 
+
+## PAT: forma de dedução do benefício fiscal sobre o lucro tributável e compensação de indébito (1)
+-  — ApelRemNec 5002597-42.2018.4.03.6130, 15/03/2022 ·  · Tema 831/STF
+
+## ICMS na base de cálculo do PIS/COFINS. Modulação dos efeitos. Juízo de retratação (1)
+-  — ApelRemNec 5002859-85.2019.4.03.6120, 15/03/2022 ·  · Tema 69/STF
+
+## Exclusão de parcelamento por inadimplência de três ou mais parcelas e comunicação eletrônica (1)
+-  — ApCiv 5002805-64.2019.4.03.6106, 15/03/2022 · 
+
+## Exclusão do ICMS e do ISS da base de cálculo do PIS/COFINS; modulação e indébito (1)
+- O ICMS destacado em nota fiscal deve ser excluído da base de cálculo do PIS/COFINS, com eficácia modulada conforme a data de discussão judicial ou administrativa. O indébito é restituível ou compensável, com prescrição quinquenal e Selic exclusiva desde cada recolhimento indevido. Pedido de ISS fora do objeto da sentença foi decotado por julgamento ultra petita.</tese>
+<parameter name="resultado">Parcialmente provido — ApelRemNec 5010147-45.2018.4.03.6112, 15/03/2022 ·  · Tema 69/STF
+
+## ICMS na base de cálculo do PIS/COFINS; embargos de declaração; modulação dos efeitos (1)
+-  — ApCiv 5012914-58.2019.4.03.6100, 15/03/2022 ·  · Tema 69/STF
+
+## Embargos de terceiro; fraude à execução fiscal; alienação de imóvel após citação; ilegitimidade para defender meação alheia (1)
+- Terceiro adquirente não tem legitimidade extraordinária para defender direito alheio, como a meação da esposa do executado, sem previsão legal expressa. Na execução fiscal a fraude à execução tem presunção absoluta, dispensada a análise de boa ou má-fé, e o negócio é ineficaz perante o credor tributário. — ApCiv 0039158-33.2014.4.03.6182, 15/03/2022 · Desprovido
+
+## Sucessão empresarial em transporte interestadual de passageiros; embargos à execução fiscal (1)
+- A transferência do fundo de comércio, com continuidade empresarial no mesmo ramo, gera sucessão e responsabilidade tributária do adquirente. Não há preclusão quando a parte não integrava a lide e foi citada depois. Não ocorre prescrição quando o prazo é contado da ciência da sucessão. — ApCiv 0004965-40.2016.4.03.6111, 15/03/2022 · Desprovido
+
+## Embargos de declaração rejeitados; PIS e COFINS sobre própria base de cálculo; extensão do RE 574.706 (1)
+-  — ApCiv 5020490-68.2020.4.03.6100, 15/03/2022 ·  · Tema 69/STF
+
+## Embargos de declaração rejeitados; compensação não homologada; DCTF retificadora sem comprovação do crédito (1)
+-  — ApCiv 5011925-23.2017.4.03.6100, 15/03/2022 · 
+
+## Garantia antecipada de crédito tributário para emissão de certidão de regularidade fiscal, arrolamento e CADIN (1)
+-  — ApCiv 5016723-04.2019.4.03.6182, 15/03/2022 · 
+
+## CPMF em operações de liquidação e cobrança de títulos por DTVM; alíquota zero; dever de fiscalização do banco (1)
+-  — ApelRemNec 0021031-70.2012.4.03.6100, 15/03/2022 · 
+
+## Exclusão de créditos presumidos de ICMS da base do IRPJ/CSL; prescrição quinquenal para restituição (1)
+- A LC 160/2017 não alterou o prazo prescricional nem tem efeito retroativo quanto à prescrição. O prazo quinquenal conta-se do pagamento indevido, nos termos do artigo 168, I, do CTN, e o pedido feito após esse prazo está prescrito. — ApCiv 5000939-05.2020.4.03.6100, 15/03/2022 · Desprovido
+
+## PAT. forma de cálculo do benefício fiscal. ilegalidade de normas infralegais (1)
+-  — ApCiv 5002457-85.2020.4.03.6114, 15/03/2022 · 
+
+## Honorários por equidade em exceção de pré-executividade após parcelamento anterior ao ajuizamento (1)
+-  — ApCiv 0048030-37.2014.4.03.6182, 15/03/2022 · 
+
+## ICMS na base de cálculo do PIS/COFINS; modulação; indébito; honorários por equidade (1)
+-  — ApelRemNec 5000249-98.2020.4.03.6124, 15/03/2022 ·  · Tema 69/STF
+
+## PIS/COFINS não-cumulativo; creditamento de insumos; essencialidade; despesas operacionais (1)
+-  — ApelRemNec 5000084-84.2021.4.03.6134, 15/03/2022 ·  · Tema 779/STJ, Tema 780/STJ
+
+## Usufruto oneroso de ações; revisão de lançamento por mudança de regime de caixa para competência (1)
+- Não pode o órgão julgador, em grau recursal, revisar lançamento fundado em erro de direito, como a adoção do regime de caixa em vez do regime de competência. A mudança de critério jurídico não autoriza a revisão do lançamento, e a adaptação que beneficia o Fisco sem respaldo legal enseja nulidade. — ApCiv 0017803-48.2016.4.03.6100, 15/03/2022 · Provido
+
+## ITR isenção em área de preservação e interesse ecológico; ADA dispensável (1)
+- A isenção do ITR sobre áreas de preservação permanente e de interesse ecológico independe de Ato Declaratório Ambiental, desde que preenchidos os demais requisitos legais. Os honorários por equidade foram fixados em valor superior ao da sentença por serem desproporcionais à tarifação legal.</tese>
+<parameter name="resultado">Parcialmente provido — ApCiv 5000763-60.2019.4.03.6100, 15/03/2022 · 
+
+## Embargos de declaração. Ressarcimento de indébito de PIS/COFINS sobre ICMS. Via processual inadequada (1)
+- Embargos de declaração não servem para rediscutir o julgado sob alegação de error in judicando. Não há omissão, contradição ou obscuridade quando o acórdão fundamenta expressamente a forma de ressarcimento e os honorários. Recurso não conhecido quanto à impugnação feita pela via do mandado de segurança, por se tratar de ação ordinária.</tese>
+<parameter name="resultado">Embargos rejeitados — ApCiv 0000247-24.2017.4.03.6124, 15/03/2022 ·  · Tema 69/STF
+
+## Embargos à execução. PIS-faturamento. Cálculo do indébito. Contadoria judicial (1)
+- O cumprimento de sentença deve observar fielmente o título judicial. Sem elementos nas guias para apurar o indébito, prevalece o parecer técnico da contadoria judicial, salvo erro comprovado na conclusão. — ApCiv 0001232-02.2016.4.03.6100, 15/03/2022 · Desprovido
+
+## IRPJ. Glosa de despesas com amostras grátis e aluguéis em embargos à execução fiscal (1)
+- A dedução de despesas com amostras grátis exige a emissão de notas fiscais de saída, conforme a lei e o regulamento. A dedução de aluguéis exige a prova de cada despesa e de sua relação com a atividade empresarial, por meio de contrato de locação. Não havendo essa prova, é mantida a presunção de liquidez e certeza do título executivo.</tese>
+<parameter name="dispositivos">["Lei 4.506/1964, artigo 54", "Lei 4.506/1964, artigo 71", "Decreto 85.450/1980, artigo 247", "Decreto 85.450/1980, artigo 231"] — ApCiv 0005543-86.2013.4.03.6182, 15/03/2022 · Desprovido
+
+## IRPJ 2003: saldo negativo não lançado na DIPJ e compensação via PER/DCOMP não homologada (1)
+- Não é ilegal o despacho decisório que não homologa compensação lastreada em saldo negativo não declarado na DIPJ do período-base. Cabe ao contribuinte retificar a declaração, o que não basta ser apurado o recolhimento por perícia judicial. — ApCiv 0007210-49.2015.4.03.6114, 15/03/2022 · Desprovido
+
+## ICMS na base de cálculo da CPRB; adequação a tese vinculante (1)
+- É constitucional a inclusão do ICMS na base de cálculo da Contribuição Previdenciária sobre a Receita Bruta (CPRB). Juízo de retratação para denegar a segurança quanto ao ICMS, com compensação prejudicada. — ApelRemNec 5000880-07.2017.4.03.6105, 15/03/2022 · Retratação exercida · Tema 1.048/STF
+
+## PIS e Cofins sobre própria base de cálculo (cálculo por dentro) (1)
+-  — ApCiv 5009969-83.2019.4.03.6105, 15/03/2022 ·  · Tema 69/STF, Tema 1.182/STF
+
+## PIS/COFINS não-cumulativo. Creditamento de comissão de venda. Conceito de insumo (1)
+- O conceito de insumo para creditamento de PIS/COFINS segue os critérios de essencialidade ou relevância, restrito a bens e serviços usados na prestação de serviços ou na produção de bens destinados à venda. Despesas operacionais não indispensáveis à atividade, como comissões de venda, não geram crédito.</tese>
+<parameter name="resultado">Desprovido — ApCiv 5003253-54.2021.4.03.6110, 15/03/2022 ·  · Tema 779/STJ, Tema 780/STJ
+
+## Embargos de declaração em juízo de retratação; PIS/COFINS sobre ICMS e ICMS-ST; modulação de efeitos (1)
+- Acórdão proferido em juízo de retratação limita-se ao tema devolvido pela Vice-Presidência. Não há omissão quando o embargado trata dos pontos pertinentes, e temas já decididos não podem ser rediscutidos em embargos. — ApelRemNec 5003721-13.2019.4.03.6102, 15/03/2022 · Embargos rejeitados · Tema 69/STF
+
+## Embargos de declaração em juízo de retratação; ICMS na base de cálculo do PIS/COFINS; modulação de efeitos (1)
+-  — ApelRemNec 5002375-35.2018.4.03.6143, 15/03/2022 ·  · Tema 69/STF
+
+## Embargos de declaração rejeitados; compensação administrativa de indébito do PIS/COFINS sobre ICMS (1)
+-  — ApCiv 5002825-39.2020.4.03.6100, 15/03/2022 ·  · Tema 1.075/STF
+
+## Entidades do Sistema S e terceiros ingressam na lide tributária; ilegitimidade diante da Lei 11.457/2007 (1)
+- A atuação em defesa das contribuições destinadas a terceiros cabe exclusivamente à União, por meio da Receita Federal do Brasil, nos termos da Lei 11.457/2007, afastando a legitimidade de entidades terceiras, salvo previsão legal de cobrança direta. Embargos de declaração que apenas rediscutem o mérito, sem vício sanável, são rejeitados com multa por caráter protelatório.</tese>
+<parameter name="resultado">Embargos rejeitados — AI 5031816-89.2020.4.03.0000, 15/03/2022 · 
+
+## Contribuições sobre folha de salários após EC 33/2001; rol exemplificativo do art. 149, § 2º, III, "a" (1)
+- Embargos de declaração são rejeitados quando buscam apenas rediscutir o mérito, sem omissão, contradição ou obscuridade. O STF entendeu que o rol de bases do art. 149, § 2º, III, da CF é exemplificativo, o que permite a exigência de contribuições sobre folha de salários após a EC 33/2001.</tese>
+<parameter name="resultado">Embargos rejeitados — ApCiv 5013379-86.2018.4.03.6105, 15/03/2022 · 
+
+## Embargos de declaração. PIS e Cofins sobre as próprias bases de cálculo. Prequestionamento (1)
+-  — ApCiv 5013318-41.2021.4.03.6100, 15/03/2022 ·  · Tema 1.075/STF
+
+## Embargos de declaração rejeitados; COFINS não cumulatividade; creditamento de insumos; subcontratação de serviços ambientais (1)
+- Embargos de declaração não servem para rediscutir o mérito. Ausente prova pré-constituída dos contratos com as associações, não há direito líquido e certo ao creditamento. Os embargos são rejeitados, considerando-se prequestionados os dispositivos invocados. — ApCiv 5011219-35.2020.4.03.6100, 15/03/2022 · Embargos rejeitados
+
+## ICMS na base de cálculo do PIS/COFINS; embargos de declaração rejeitados; modulação de efeitos (1)
+- Embargos sem vícios sanáveis são rejeitados. A pretensão de restituição de indébito de ICMS na base do PIS/COFINS sujeita-se à modulação fixada pelo STF: somente os contribuintes que ajuizaram ou protocolaram a discussão até 15/03/2017 têm direito à restituição retroativa, nos limites do quinquênio prescricional.</tese>
+<parameter name="resultado">Embargos rejeitados — ApelRemNec 5015946-71.2019.4.03.6100, 15/03/2022 ·  · Tema 69/STF
+
+## Certidão de regularidade fiscal em período de pandemia; parcelamento em atraso (1)
+- Contribuinte já inadimplente à época da portaria não faz jus à prorrogação de validade da certidão. Após o fim dos prazos excepcionais, sem regularização, a expedição da certidão é indevida. — RemNecCiv 5007957-77.2020.4.03.6100, 21/02/2022 · Provido
+
+## PIS/COFINS não-cumulativo: créditos sobre despesas sem essencialidade (posto de combustíveis) (1)
+- O creditamento de PIS/COFINS exige essencialidade ou relevância do bem ou serviço ao objeto social, conforme o teste de subtração do REsp 1.221.170. Despesas de publicidade, serviços administrativos, taxas de cartão e custos de etapa posterior à venda não geram crédito.</tese>
+<parameter name="resultado">Desprovido — ApCiv 5001889-15.2019.4.03.6111, 21/02/2022 ·  · Tema 979/STJ, Tema 980/STJ
+
+## PIS/COFINS não cumulativo. Taxa de administração de cartões de crédito não é insumo (1)
+- A taxa de administração de cartões de crédito não caracteriza insumo para creditamento de PIS/COFINS. Prevalece o regramento específico do artigo 27 da Lei 10.865/2004 sobre a previsão geral de insumos. — ApCiv 5002338-11.2021.4.03.6108, 21/02/2022 · Desprovido
+
+## Ingresso de entidade terceira em ação sobre contribuições; ilegitimidade da entidade (1)
+-  — AI 5013498-24.2021.4.03.0000, 21/02/2022 ·  · Tema 1.079/STJ
+
+## Ingresso de entidades terceiras (SESI/SENAI) em mandado de segurança sobre contribuições (1)
+- Após a transferência à Receita Federal pela Lei 11.457/2007, as entidades destinatárias das contribuições de terceiros não têm interesse jurídico para integrar a lide que discute sua incidência. Recurso negado com base em jurisprudência do STJ. — AI 5031228-48.2021.4.03.0000, 21/02/2022 · Desprovido
+
+## Contribuições SEBRAE, APEX e ABDI sobre folha de salários após EC 33/2001 (1)
+-  — ApCiv 5001461-97.2020.4.03.6143, 21/02/2022 ·  · Tema 325/STF
+
+## Contribuições ao SEBRAE, INCRA, SESC, SENAC e salário-educação sobre folha de salários; EC 33/2001 (1)
+- O rol de bases de cálculo do artigo 149, § 2º, III, da CF é exemplificativo. Assim, a folha de salários pode servir de base para as contribuições destinadas a terceiros e a entidades de apoio, conforme entendimento do STF e da Turma. — AI 5001691-70.2022.4.03.0000, 21/02/2022 · Desprovido · Tema 325/STF
+
+## IRPJ e CSL sobre taxa Selic em repetição de indébito e compensação (1)
+-  — ApCiv 5002640-54.2019.4.03.6126, 21/02/2022 ·  · Tema 962/STF
+
+## IPTU de imóvel arrematado em hasta pública; responsabilidade do arrematante (1)
+- Arrematado o imóvel com expressa assunção do IPTU pelo arrematante, a dívida deve ser cobrada dele, exonerando o antigo proprietário. Se não houver previsão em contrário no leilão, o IPTU sub-roga-se no preço arrematado. — ApelRemNec 0022011-86.2017.4.03.6182, 18/02/2022 · Parcialmente provido
+
+## Embargos à execução fiscal extintos por pagamento do débito; honorários (1)
+- Extinta a execução fiscal por pagamento, os embargos ficam prejudicados e o processo é extinto sem resolução do mérito. A resistência e a causalidade da embargada justificam manter a condenação em honorários. — ApCiv 0002064-14.2017.4.03.6128, 18/02/2022 · Prejudicado
+
+## Taxa de resíduos sólidos de serviços de saúde; reenquadramento de ofício; cobrança indevida (1)
+- O lançamento de ofício da taxa só é possível se o contribuinte for omisso na declaração e pagamento. A revisão da declaração exige motivação concreta, com prova de inspeção ou fiscalização, e alegações genéricas não bastam. — ApCiv 5022748-33.2019.4.03.6182, 18/02/2022 · Provido
+
+## IPI. Frete na base de cálculo. Mandado de segurança coletivo. Compensação e precatório (1)
+-  — ApelRemNec 5011018-48.2017.4.03.6100, 18/02/2022 · Parcialmente provido
+
+## Ingresso de entidade terceira na lide sobre contribuições previdenciárias (1)
+-  — AI 5030539-38.2020.4.03.0000, 18/02/2022 ·  · Tema 1.079/STJ
+
+## Ingresso de entidade terceira na lide sobre contribuições; ilegitimidade diante da atribuição da RFB (1)
+- A Lei 11.457/2007 atribui à União, por meio da Receita Federal, a atuação administrativa e judicial na defesa das contribuições destinadas a terceiros. Por isso, a atuação da União é exclusiva, afastando a intervenção de entidades terceiras, salvo previsão legal de cobrança direta pela destinatária.</tese>
+<parameter name="resultado">Desprovido — AI 5030309-93.2020.4.03.0000, 18/02/2022 · 
+
+## Contribuições de terceiros sobre folha de salários após EC 33/2001; embargos de declaração rejeitados (1)
+- Os embargos de declaração não se prestam à rediscussão do mérito por error in judicando. O rol do artigo 149, § 2º, III, da CF é exemplificativo, e a tutela de urgência exige fumus boni iuris e periculum in mora, requisitos não demonstrados no caso. — AI 5025984-75.2020.4.03.0000, 18/02/2022 · Embargos rejeitados · Tema 1.079/STJ
+
+## Embargos de declaração rejeitados. Imposto de importação. Regime especial automotivo. Honorários por equidade (1)
+- Embargos de declaração não se prestam a rediscutir o julgado por suposto error in judicando. Inexistindo omissão, contradição ou obscuridade, rejeitam-se os embargos. Erro material pode ser corrigido de ofício. — ApCiv 0002103-11.2017.4.03.6128, 18/02/2022 · Embargos rejeitados
+
+## IPTU 1999; prescrição intercorrente pela demora judicial; imunidade recíproca e RFFSA sucessora (1)
+-  — ApCiv 0003810-80.2017.4.03.6106, 18/02/2022 ·  · Tema 1.075/STF
+
+## Embargos de declaração em apelação; PIS; Lei 9.718/1998 e Lei 10.637/2002; variações cambiais (1)
+- Embargos de declaração não servem para rediscutir a conclusão do acórdão por error in judicando. Argumentos novos e preclusos não são examinados. Apenas a retificação de fundamentação equivocada, quanto à aplicação do artigo 10, XI, da Lei 10.833/2003, justifica o acolhimento parcial, sem alterar o resultado.</tese>
+<parameter name="resultado">Embargos rejeitados — ApCiv 0005902-83.2016.4.03.6100, 18/02/2022 · 
+
+## Embargos de declaração rejeitados; entidade terceira do sistema S sem legitimidade para ingressar em execução de contribuições da RFB (1)
+-  — AI 5005214-27.2021.4.03.0000, 18/02/2022 · 
+
+## Embargos de declaração rejeitados; inclusão do PIS/COFINS e da CPRB na própria base de cálculo (1)
+- O precedente do RE 574.706 não se aplica às contribuições sociais, pois PIS/COFINS integram a própria base de cálculo, admitindo-se o cálculo por dentro. Embargos sem omissão, contradição ou obscuridade são rejeitados, por visarem rediscutir o mérito. — ApCiv 5006410-65.2021.4.03.6100, 18/02/2022 · Embargos rejeitados · Tema 69/STF
+
+## ICMS na base de cálculo do PIS/COFINS; modulação de efeitos (1)
+- Contribuintes que discutiram a inconstitucionalidade até 15/03/2017 têm direito à eficácia retroativa, observada a prescrição quinquenal. Quem ajuizou ou protocolou a discussão somente a partir de 16/03/2017 tem direito apenas às parcelas recolhidas dessa data em diante.</tese>
+<parameter name="resultado">Parcialmente provido — ApelRemNec 5015813-92.2020.4.03.6100, 18/02/2022 ·  · Tema 69/STF
+
+## Ilegitimidade ativa de consumidor para pedir exclusão do ICMS da base do PIS/COFINS em faturas de energia (1)
+- O PIS/COFINS não é tributo indireto que admita transferência jurídica do encargo, logo o consumidor não tem legitimidade ativa com base no artigo 166 do CTN. O repasse é apenas econômico e não confere ao consumidor direito próprio de restituição. — ApCiv 5018971-24.2021.4.03.6100, 18/02/2022 · Desprovido · Tema 69/STF, Tema 1.075/STF
+
+## PAT. Forma de cálculo da dedução. Legalidade e infralegais (1)
+- Decretos e normas infralegais que alteram a forma de dedução do PAT violam a legalidade estrita. A dedução incide sobre o lucro tributável, conforme a lei, e não sobre o imposto devido. Não há legislação superveniente que impeça o gozo do benefício. O indébito pode ser compensado na via administrativa, com correção pela Selic.</tese>
+<parameter name="resultado">Desprovido — ApelRemNec 5027086-68.2020.4.03.6100, 18/02/2022 · 
+
+## Embargos de declaração. Lucro presumido. Exclusão de ISS e PIS/COFINS da base do IRPJ/CSL. Inaplicabilidade do RE 574.706 (1)
+-  — ApCiv 5023357-05.2018.4.03.6100, 18/02/2022 ·  · Tema 69/STF
+
+## Embargos de declaração rejeitados. Entidade terceira do sistema S sem ingresso como assistente em contribuições arrecadadas pela RFB (1)
+- Inexistindo omissão, contradição ou obscuridade, os embargos não servem para rediscutir o julgado. A Lei 11.457/2007 atribui à União, pela RFB, a atuação exclusiva na defesa das contribuições a terceiros, salvo previsão legal de cobrança direta. Interesse meramente econômico não autoriza o ingresso de entidades terceiras como assistentes.</tese>
+<parameter name="resultado">Embargos acolhidos — AI 5031679-10.2020.4.03.0000, 18/02/2022 ·  · Tema 1.079/STJ
+
+## Exclusão do ICMS da base de cálculo do PIS/COFINS e modulação dos efeitos (1)
+- O ICMS não integra a base de cálculo do PIS/COFINS, excluído o valor destacado em notas fiscais. Quem discutiu a questão até 15/03/2017 tem direito à repetição no quinquênio; quem discutiu depois, somente das parcelas recolhidas a partir de 16/03/2017.</tese>
+<parameter name="resultado">Parcialmente provido — ApCiv 5001320-76.2021.4.03.6100, 18/02/2022 ·  · Tema 69/STF
+
+## IPI sobre insumos adquiridos da Zona Franca de Manaus com isenção (1)
+- A aquisição de insumos, matéria-prima e embalagem da Zona Franca de Manaus gera direito de crédito de IPI, seja na hipótese de isenção seja na de alíquota zero, sem diferenciação entre os casos. O pedido restrito a insumos com isenção de alíquota positiva foi examinado nesses termos. O pedido subsidiário sobre termo inicial da correção monetária não foi apreciado por não ter sido objeto da impetração.</tese>
+<parameter name="resultado">Desprovido — ApelRemNec 5000665-09.2020.4.03.6143, 18/02/2022 ·  · Tema 322/STF
+
+## ICMS na base de cálculo do PIS/COFINS; modulação dos efeitos (1)
+-  — ApelRemNec 5002186-03.2020.4.03.6106, 18/02/2022 ·  · Tema 69/STF
+
+## PAT: forma de cálculo do benefício fiscal e compensação de indébito (1)
+- Decretos e normas infralegais que alteram a forma de dedução do PAT, aplicando-a sobre o imposto devido e não sobre o lucro tributável, extrapolam a Lei 6.321/1976 e violam a legalidade. O indébito reconhecido pode ser compensado administrativamente, observado o regime de precatório.</tese>
+<parameter name="resultado">Parcialmente provido — ApelRemNec 5011886-89.2018.4.03.6100, 18/02/2022 ·  · Tema 831/STF
+
+## PERT. multa isolada. inclusão vedada pelo critério da data de vencimento. embargos rejeitados (1)
+-  — ApCiv 5012333-09.2020.4.03.6100, 18/02/2022 · 
+
+## Ingresso de entidade terceira como assistente em execução de contribuições; ilegitimidade diante da RFB (1)
+- A Lei 11.457/2007 atribui à União, por meio da Receita Federal, a atuação processual exclusiva na defesa das contribuições destinadas a terceiros, inclusive às do sistema S. Por isso, a entidade terceira não integra o polo passivo nem pode atuar como assistente, salvo nas hipóteses em que a lei permite cobrança direta pela destinatária.</tese>
+<parameter name="resultado">Desprovido — AI 5011936-77.2021.4.03.0000, 18/02/2022 · 
+
+## COFINS-importação, majoração de alíquota por adicional, cláusula de não discriminação do GATT, embargos de declaração rejeitados (1)
+- Embargos de declaração são manifestamente improcedentes quando não há omissão, contradição ou obscuridade, e buscam apenas rediscutir o mérito. A majoração da alíquota da COFINS-importação não exige lei complementar e é constitucional, conforme o Tema 1.047/STF. Não há violação à cláusula de não discriminação do GATT.</tese>
+<parameter name="resultado">Embargos rejeitados — ApelRemNec 5017355-48.2020.4.03.6100, 18/02/2022 ·  · Tema 1.047/STF
+
+## Reporto. Creditamento de PIS/COFINS em regime monofásico ou alíquota zero. Agravo interno desprovido (1)
+- Não há direito ao aproveitamento de créditos de PIS/COFINS em operações sujeitas ao regime monofásico ou à alíquota zero, pela incompatibilidade com a não cumulatividade. A decisão monocrática fundada em jurisprudência dominante do Tribunal Superior é válida, e a controvérsia fica devolvida à Turma no agravo interno.</tese>
+<parameter name="resultado">Desprovido — ApCiv 5023072-41.2020.4.03.6100, 18/02/2022 · 
+
+## Agravo de instrumento contra inadmissão de embargos no CARF; voto de qualidade (1)
+-  — AI 5027735-63.2021.4.03.0000, 18/02/2022 · 
+
+## ICMS na base de cálculo do PIS/COFINS; modulação e ressarcimento (1)
+-  — ApelRemNec 5025547-04.2019.4.03.6100, 18/02/2022 ·  · Tema 69/STF
+
+## PIS e COFINS sobre a própria base de cálculo, extensão do RE 574.706 (1)
+-  — ApCiv 5002773-16.2020.4.03.6109, 18/02/2022 ·  · Tema 69/STF
+
+## PIS e Cofins sobre a própria base de cálculo, extensão do RE 574.706 (1)
+-  — ApCiv 5002413-47.2021.4.03.6109, 18/02/2022 ·  · Tema 69/STF, Tema 1.067/STF
+
+## Isenção de IPI em venda de rádios à Secretaria de Segurança Pública; indébito fiscal (1)
+-  — ApelRemNec 5000371-56.2017.4.03.6144, 10/02/2022 · 
+
+## IPI sobre insumos adquiridos na Zona Franca de Manaus sob isenção; creditamento e compensação (1)
+-  — ApelRemNec 5000264-17.2017.4.03.6110, 10/02/2022 · 
+
+## Agravo de instrumento contra decisão que postergou liminar em mandado de segurança sobre dedução do PAT no IRPJ (1)
+- Não há interesse recursal quando não houve deferimento de liminar. A decisão que apenas posterga a análise do pedido liminar, até a vinda das informações, não justifica o agravo. — AI 5000927-84.2022.4.03.0000, 08/02/2022 · Não conhecido
+
+## Modulação de efeitos do ICMS na base de cálculo do PIS/COFINS em juízo de retratação (1)
+- Os contribuintes que discutiam a inclusão do ICMS na base do PIS/COFINS até 15/03/2017 têm direito à restituição no quinquênio prescricional. Quem discutiu depois dessa data só recupera valores recolhidos a partir de 16/03/2017. Na espécie, a cobrança de fatos geradores anteriores a essa data permanece válida.</tese>
+<parameter name="resultado">Provido — ApCiv 0001032-62.2017.4.03.6131, 07/02/2022 ·  · Tema 69/STF
+
+## Exclusão do ICMS da base de cálculo do PIS/COFINS; repetição de indébito e consectários (1)
+-  — ApCiv 0000247-24.2017.4.03.6124, 07/02/2022 ·  · Tema 69/STF
+
+## Parcelamento Lei 13.496/2017; atraso na consolidação; exclusão desproporcional; protesto sem nexo causal (1)
+-  — ApCiv 5001297-55.2020.4.03.6104, 07/02/2022 · 
+
+## Exclusão do ICMS-ST e ICMS de agentes anteriores da base do PIS/COFINS; ilegitimidade do varejista (1)
+- O legitimado a discutir a base de cálculo de tributo é o contribuinte obrigado diretamente ao Fisco, não quem apenas repercute o custo. Não cabe ao substituído nem ao contribuinte de tributação monofásica pleitear exclusão de tributo devido por outrem na cadeia.</tese>
+<parameter name="resultado">Provido — ApelRemNec 5000822-44.2021.4.03.6111, 07/02/2022 · 
+
+## Prescrição em execução fiscal com parcelamento rescindido e despacho de citação (1)
+-  — ApCiv 5001520-26.2021.4.03.9999, 07/02/2022 · 
+
+## Indenização ao setor sucroalcooleiro: IRPJ, CSLL, PIS/COFINS e juros moratórios (1)
+-  — ApCiv 5002450-42.2019.4.03.6110, 07/02/2022 ·  · Tema 1.063/STF
+
+## PIS: base de cálculo na Lei 9.718/1998 e na Lei 10.637/2002; variações cambiais ativas (1)
+- Sob a Lei 9.718/1998, a base do PIS restringe-se ao faturamento, isto é, às receitas de atividades típicas, e as receitas financeiras em discussão não se enquadram nisso. Sob a Lei 10.637/2002, a base abrange o total de receitas, independentemente de classificação contábil, e as variações cambiais ativas são tributáveis por fato gerador posterior à nova lei.</tese>
+<parameter name="resultado">Parcialmente provido — ApCiv 0005902-83.2016.4.03.6100, 07/02/2022 · 
+
+## ICMS na base de cálculo do PIS e da COFINS; modulação de efeitos (1)
+- Os contribuintes que discutiram a inconstitucionalidade até 15/03/2017 têm direito à repetição do quinquênio anterior à propositura. Quem discutiu depois, a partir de 16/03/2017, tem direito apenas às parcelas recolhidas dessa data em diante. Não havendo decisão contrária à modulação, nega-se a retratação. — ApelRemNec 5002231-81.2018.4.03.6104, 07/02/2022 · Retratação exercida · Tema 69/STF
+
+## Exclusão de créditos de ICMS da base de cálculo de IRPJ e CSL; forma de ressarcimento do indébito (1)
+- Os créditos de ICMS concedidos como benefício fiscal estadual não podem compor a base de cálculo do IRPJ e da CSL, por ofensa ao princípio federativo e à segurança jurídica. O indébito deve ser compensado nos termos do CTN e da Lei 9.430/1996, não cabendo pagamento direto na via administrativa fora do regime de precatório.</tese>
+<parameter name="resultado">Parcialmente provido — ApelRemNec 5001709-93.2019.4.03.6112, 07/02/2022 ·  · Tema 69/STF, Tema 831/STF
+
+## Embargos à execução fiscal de IPI; compensação com créditos de CSL; perícia contábil (1)
+- Inexiste direito à compensação quando a perícia contábil comprova inconsistência nos registros e na existência dos créditos. A decadência não ocorreu porque a ação anterior interrompeu o prazo, e o laudo do perito oficial prevalece sem impugnação técnica específica. — ApCiv 5001769-76.2018.4.03.6120, 07/02/2022 · Desprovido · Tema 294/STJ
+
+## ICMS na base de cálculo do PIS/COFINS; embargos de declaração rejeitados; modulação não aplicável (1)
+-  — ApCiv 5002766-56.2017.4.03.6100, 07/02/2022 ·  · Tema 69/STF
+
+## IPTU, erro na base de cálculo por metragem indevida, nulidade do lançamento (1)
+- Erro na identificação da área tributável, que altera a base de cálculo, exige revisão do lançamento com direito de impugnação, e não se enquadra na Súmula 392/STJ. Prova pericial que demonstra metragem superior à do sujeito passivo afasta a liquidez e certeza da CDA, levando à anulação do lançamento.</tese>
+<parameter name="resultado">Desprovido — ApCiv 0059259-57.2015.4.03.6182, 07/02/2022 · 
+
+## Ingresso de entidade terceira em ação sobre contribuições; atribuição exclusiva da RFB (1)
+- Embargos de declaração não servem para rediscutir o mérito do julgado. A Lei 11.457/2007 atribui à Receita Federal do Brasil a atuação exclusiva na cobrança das contribuições, inclusive as destinadas a terceiros, afastando a intervenção de entidades terceiras. Os embargos foram rejeitados. — AI 5009840-89.2021.4.03.0000, 07/02/2022 · Embargos rejeitados
+
+## Juízo de retratação. Modulação do RE 574.706. ICMS e ICMS-ST na base do PIS/COFINS (1)
+-  — ApelRemNec 5006529-40.2018.4.03.6000, 07/02/2022 ·  · Tema 69/STF
+
+## Modulação dos efeitos do RE 574.706 em juízo de retratação sobre ICMS na base do PIS/COFINS (1)
+- Contribuintes que discutiam a exclusão do ICMS antes de 15/03/2017 têm direito ao indébito do quinquênio. Os que discutiram depois só recuperam valores recolhidos a partir de 16/03/2017. Em mandado de segurança, não há condenação em honorários. — ApelRemNec 5008148-02.2019.4.03.6119, 07/02/2022 · Provido · Tema 69/STF
+
+## Compensação não homologada; DCTF retificadora sem comprovação do crédito (1)
+- A mera declaração de crédito, sem prova de sua existência na forma exigida em lei, não basta para comprovar o direito à compensação. Prevalece a presunção de legitimidade do ato fiscal. — ApCiv 5011925-23.2017.4.03.6100, 07/02/2022 · Desprovido
+
+## PIS e Cofins sobre a própria base de cálculo; extensão do RE 574.706 ao PIS/Cofins (1)
+- O precedente do RE 574.706 sobre o ICMS não se estende, de forma automática, ao PIS e à Cofins, que integram a receita bruta. Não há identidade de situação jurídico-constitucional que autorize a exclusão do próprio PIS e da Cofins das suas bases de cálculo.</tese>
+<parameter name="resultado">Desprovido — ApelRemNec 5016747-16.2021.4.03.6100, 07/02/2022 ·  · Tema 1.233.096/STF, Tema 69/STF
+
+## Contribuições sobre folha de salários após a EC 33/2001 (1)
+-  — ApCiv 5013379-86.2018.4.03.6105, 07/02/2022 ·  · Tema 325/STF, Tema 495/STF
+
+## Honorários em exceção de pré-executividade com concordância da exequente (1)
+-  — AI 5013478-33.2021.4.03.0000, 07/02/2022 ·  · Tema 961/STJ
+
+## ICMS na base de cálculo do PIS/COFINS; modulação dos efeitos do RE 574.706 em embargos de declaração (1)
+- Os contribuintes que discutiram a questão judicial ou administrativamente até 15/03/2017 têm direito à repetição dos recolhimentos do quinquênio prescricional. Os que discutiram a partir de 16/03/2017 têm direito apenas às parcelas recolhidas desde então. — ApelRemNec 5003715-75.2020.4.03.6100, 07/02/2022 · Embargos acolhidos · Tema 69/STF, Tema 69/STF
+
+## Nulidade de intimação postal devolvida e intimação por edital em procedimento fiscal (1)
+-  — ApelRemNec 5006583-03.2019.4.03.6119, 07/02/2022 · 
+
+## ICMS-DIFAL na base de cálculo do PIS/COFINS; modulação do RE 574.706; indébito e compensação (1)
+-  — ApelRemNec 5024368-98.2020.4.03.6100, 07/02/2022 ·  · Tema 69/STF
+
+## Exclusão do ICMS da base de cálculo do PIS/COFINS; modulação; efeito declaratório (1)
+-  — ApelRemNec 5025110-26.2020.4.03.6100, 07/02/2022 ·  · Tema 69/STF
+
+## Embargos à execução fiscal de empresário individual; prescrição de débitos do SIMPLES e IRPJ (1)
+- Na responsabilidade pessoal do empresário individual não há nulidade da CDA. A confissão de dívida para parcelamento interrompe a prescrição. Créditos do SIMPLES, cujo pedido de parcelamento ocorreu após o quinquênio, estão prescritos. Não há prescrição intercorrente quando a penhora foi requerida e efetivada com demora atribuível ao Judiciário.</tese>
+<parameter name="resultado">Parcialmente provido — ApCiv 0009993-67.2013.4.03.6119, 07/02/2022 · 
+
+## IPI sobre saída do estabelecimento importador para revenda no mercado interno (1)
+- É constitucional a incidência de IPI na saída do estabelecimento importador para comercialização no mercado interno, distinta do desembaraço aduaneiro. Não há bis in idem nem ofensa à isonomia, pois a industrialização não é requisito do tributo. — ApelRemNec 0019842-52.2015.4.03.6100, 07/02/2022 · Provido · Tema 906/STF
+
+## PIS/COFINS sobre receitas financeiras; alíquotas por decreto e creditamento de despesas financeiras (1)
+- Decreto que altera alíquotas dentro dos limites fixados em lei é válido, por respeito à legalidade suficiente. Despesas financeiras geram crédito pela regra específica do artigo 27 da Lei 10.865/2004, que prevalece sobre a geral. — ApCiv 5001330-25.2020.4.03.6143, 07/02/2022 · Desprovido · Tema 939/STF
+
+## CIDE sobre remessas ao exterior por serviços técnicos e assistência administrativa; desistência parcial do mandado de segurança (1)
+- A CIDE da Lei 10.168/2000 incide sobre a remuneração de serviços técnicos e de assistência administrativa prestados por residentes no exterior, independentemente de transferência de tecnologia, conforme o § 2º do art. 2º. O IRRF integra a base de cálculo da contribuição. Homologada a desistência parcial do mandado de segurança.</tese>
+<parameter name="resultado">Desprovido — ApCiv 5001832-71.2018.4.03.6130, 07/02/2022 ·  · Tema 530/STF
+
+## Exclusão do ICMS da base de cálculo do PIS/COFINS em mandado de segurança; modulação de efeitos (1)
+-  — ApelRemNec 5003159-37.2020.4.03.6112, 07/02/2022 ·  · Tema 69/STF
+
+## PERT parcelamento. Saldo de PIS/COFINS quitado com créditos de PER/DCOMP pendentes (1)
+- Enquanto não houver reconhecimento fiscal definitivo do crédito, não é possível usá-lo para quitar saldo de parcelamento. A compensação de ofício tem prioridade e a consolidação do débito não descaracteriza a dívida original. — ApCiv 5003960-27.2018.4.03.6110, 07/02/2022 · Desprovido
+
+## Legitimidade para excluir da base do PIS/COFINS valores de ICMS devidos por agentes anteriores da cadeia (1)
+- O legitimado a discutir a base de cálculo de tributo é o obrigado diretamente perante o Fisco, seja originariamente ou por transferência. Não cabe ao adquirente pleitear a exclusão de tributos em que figure como substituído ou que incidam monofasicamente em etapa anterior da cadeia. — ApCiv 5003061-73.2021.4.03.6126, 07/02/2022 · Prejudicado · Tema 69/STF
+
+## Mandado de segurança coletivo impetrado por associação; extinção sem mérito por falta de associados sujeitos à exigência perante a autoridade coatora (1)
+- Em mandado de segurança coletivo, é necessário demonstrar a existência de associados que possam sofrer a exigência tributária impugnada perante a autoridade indicada como coatora. Essa demonstração é condição da ação, dispensada apenas a listagem e autorização de associados. — ApCiv 5002635-55.2020.4.03.6107, 07/02/2022 · Desprovido
+
+## ICMS na base de cálculo do PIS/COFINS. Modulação dos efeitos em juízo de retratação (1)
+- Os contribuintes que discutiram a exclusão do ICMS antes de 16/03/2017 têm direito ao indébito dos cinco anos anteriores. Quem discutiu depois dessa data só recupera recolhimentos feitos a partir dela. Não há condenação em honorários em mandado de segurança.</tese>
+<parameter name="resultado">Parcialmente provido — ApelRemNec 5004995-71.2018.4.03.6126, 07/02/2022 ·  · Tema 69/STF
+
+## Embargos de declaração em juízo de retratação. Ressarcimento de créditos de PIS/COFINS. Termo inicial da atualização monetária (1)
+- Embargos de declaração são rejeitados quando não há omissão, contradição ou obscuridade, e a parte pretende apenas rediscutir o mérito. O termo inicial da atualização foi ajustado ao entendimento vinculante do STJ, sem vício no julgado. — ApCiv 0003250-82.2015.4.03.6115, 07/02/2022 · Embargos rejeitados · Tema 1.003/STJ
+
+## ICMS-ST na base de cálculo do PIS/COFINS; modulação de efeitos em juízo de retratação (1)
+-  — ApelRemNec 5011896-21.2018.4.03.6105, 07/02/2022 ·  · Tema 69/STF
+
+## Exclusão do ICMS da base do PIS/COFINS de tributo devido por terceiro na cadeia (monofasia) (1)
+- O legitimado para discutir a base de cálculo de tributo é quem figura como contribuinte diretamente perante o Fisco, não o adquirente que apenas repercute o custo. Não se admite excluir do PIS/COFINS próprio o ICMS pago por agentes anteriores, nem discutir tributo em que se figure como substituído ou sujeito à monofasia.</tese>
+<parameter name="resultado">Não conhecido — ApCiv 5015827-42.2021.4.03.6100, 07/02/2022 ·  · Tema 1.075/STF
+
+## Inclusão do PIS/COFINS e da CPRB em suas próprias bases de cálculo (1)
+- O precedente do ICMS no PIS/COFINS não se estende a outras receitas incluídas na apuração. O "cálculo por dentro" não é presumidamente inconstitucional, e a CPRB tem forma de apuração própria, não aplicável o RE 574.706. — ApCiv 5006410-65.2021.4.03.6100, 07/02/2022 · Desprovido · Tema 69/STF, Tema 1.111/STF
+
+## COFINS não cumulatividade, creditamento de insumos por subcontratação de serviços ambientais (1)
+- Em mandado de segurança, a alegada obrigação contratual de subcontratação e o objeto das subcontratações devem ser provados de plano. Sem essa prova, não há direito líquido e certo a ser reconhecido, e a segurança é denegada com resolução de mérito. — ApCiv 5011219-35.2020.4.03.6100, 07/02/2022 · Desprovido
+
+## Mandado de segurança coletivo impetrado por associação; extinção sem mérito por ausência de associado sujeito à exigência na DRF (1)
+- Em mandado de segurança coletivo impetrado por associação, a dispensa de listagem de associados não afasta a necessidade de demonstrar associados efetivamente sujeitos à exigência tributária perante a autoridade coatora. A ausência dessa demonstração compromete as condições da ação, a legitimidade ativa e a utilidade do provimento. — ApCiv 5008283-31.2020.4.03.6102, 07/02/2022 · Desprovido
+
+## Agravo interno. Entidade terceira. Agravo de instrumento antes do exame do ingresso na lide. Ilegitimidade recursal (1)
+- Não se conhece de recurso de terceiro interposto antes da decisão de origem sobre seu ingresso na lide, por ilegitimidade recursal e supressão de instância. Razões dissociadas da decisão agravada também impedem o conhecimento. — AI 5026682-81.2020.4.03.0000, 07/02/2022 · Não conhecido · Tema 1.079/STJ
+
+## Postergação de vencimento de PIS/COFINS na pandemia da COVID-19 (1)
+- Não cabe ao Poder Judiciário redefinir, de forma isolada e casuística, o cronograma de pagamento de tributos sem lei específica. A alteração do calendário tributário depende de fonte normativa própria, sob pena de comprometer recursos para despesas emergenciais. — ApelRemNec 5006104-33.2020.4.03.6100, 04/02/2022 · Segurança denegada
+
+## Postergação de recolhimento de PIS/COFINS na pandemia de COVID-19 (1)
+- Não cabe ao Poder Judiciário, de forma isolada e casuística, redefinir cronograma de pagamento de tributos sem lei. A alteração do calendário de vencimento depende de fonte normativa própria, a cargo do Executivo e do Legislativo. — ApelRemNec 5005922-47.2020.4.03.6100, 04/02/2022 · Provido
+
+## CPMF sobre movimentação de conta de distribuidora de valores; alíquota zero inaplicável (1)
+-  — ApelRemNec 0021031-70.2012.4.03.6100, 02/02/2022 · 
+
+## Prorrogação de vencimento de tributos federais na pandemia de COVID-19 (1)
+- Não cabe ao Poder Judiciário redefinir, sem lei, o cronograma de pagamento de tributos. A alteração depende de fonte normativa própria e específica dos Poderes competentes. Apelação e remessa oficial providas. — ApelRemNec 5005084-07.2020.4.03.6100, 31/01/2022 · Provido
+
+## Prorrogação de prazo de pagamento de tributos federais por calamidade pública (COVID-19) (1)
+- Não cabe ao Poder Judiciário, de forma isolada e casuística, redefinir o cronograma de pagamento de tributos sem lei específica. A alteração do calendário tributário depende de fonte normativa própria, a ser definida pelos Poderes competentes. — ApCiv 5003416-41.2020.4.03.6119, 31/01/2022 · Desprovido
+
+## Remessa oficial em mandado de segurança sobre prazo para exame de pedidos de restituição (1)
+- Não cabe remessa oficial quando a sentença trata de prazo para exame de pleito administrativo fiscal, nos termos do art. 24 da Lei 11.457/2007. Aplica-se o art. 496, § 4º, II, do CPC. — RemNecCiv 5011660-79.2021.4.03.6100, 31/01/2022 · Não conhecido
+
+## Mandado de segurança. Prazo de 360 dias para decidir pedido administrativo de restituição. Correção pela Selic. Compensação de ofício (1)
+-  — ApelRemNec 5002139-13.2021.4.03.6100, 31/01/2022 ·  · Tema 269/STJ, Tema 270/STJ, Tema 1.003/STJ
+
+## Prorrogação de parcelamentos federais na pandemia de COVID-19 (1)
+- Não cabe ao Poder Judiciário, de forma isolada e casuística, redefinir cronograma de pagamento de tributos sem lei específica. A alteração do calendário de vencimentos depende de fonte normativa própria, do Executivo ou do Legislativo. — ApCiv 5003632-02.2020.4.03.6119, 31/01/2022 · Desprovido
+
+## Prorrogação de prazo de pagamento de tributos federais por calamidade COVID-19 (1)
+- O Judiciário não pode, de forma isolada e casuística, redefinir o cronograma de pagamento de tributos sem lei específica. A alteração do calendário tributário depende de fonte normativa própria, a cargo dos Poderes Executivo e Legislativo. — ApCiv 5005645-31.2020.4.03.6100, 31/01/2022 · Desprovido
+
+## Suspensão de tributos federais durante calamidade pública da COVID-19 (1)
+- Não cabe ao Poder Judiciário, de forma isolada e casuística, redefinir cronograma de pagamento de tributos sem lei. A alteração do calendário tributário depende de fonte normativa própria e específica, a ser editada pelos Poderes competentes. — ApCiv 5007599-15.2020.4.03.6100, 31/01/2022 · Desprovido

@@ -1,8 +1,9 @@
 # Ementário · Administrativo · servidor público
 
-Gerado do índice dos julgados do Relator (305 julgados, 283 assuntos). Teses resumidas pelo modelo a partir da ementa: conferir no inteiro teor antes de citar.
+Gerado do índice dos julgados do Relator (355 julgados, 328 assuntos). Teses resumidas pelo modelo a partir da ementa: conferir no inteiro teor antes de citar.
 
-## Cumprimento individual de sentença coletiva. Vantagem de 28,86%. Acordo individual ou transação administrativa (6)
+## Cumprimento individual de sentença coletiva. Vantagem de 28,86%. Acordo individual ou transação administrativa (7)
+- Pagamentos da vantagem registrados em fichas financeiras do SIAPE indicam acordo administrativo e impedem nova cobrança em cumprimento individual. A falta do termo de acordo não altera essa conclusão, pois não há prova de prévia ação judicial do servidor. — ApCiv 5007207-45.2024.4.03.6000, 30/11/2026 · Desprovido · Tema 550/STJ, Tema 1.102/STJ
 - Registro de pagamentos da vantagem nas fichas financeiras comprova acordo individual e impede nova cobrança em cumprimento individual. Pagamentos presumem-se regulares, e a parte não provou ação judicial prévia. Honorários recursais fixados em 1% sobre a sucumbência. — ApCiv 5006719-90.2024.4.03.6000, 05/10/2026 · Desprovido · Tema 550/STJ, Tema 1.102/STJ
 - Registro de pagamentos da vantagem nas fichas financeiras do SIAPE comprova acordo individual e impede nova cobrança no cumprimento individual. Não se reabre pretensão exaurida por acordo administrativo. Cabe honorários recursais de 1% quando o recurso é desprovido. — ApCiv 5006221-91.2024.4.03.6000, 05/10/2026 · Desprovido · Tema 550/STJ, Tema 1.102/STJ
 -  — ApCiv 5006197-63.2024.4.03.6000, 05/10/2026 · Desprovido · Tema 550/STJ, Tema 1.102/STJ
@@ -10,12 +11,20 @@ Gerado do índice dos julgados do Relator (305 julgados, 283 assuntos). Teses re
 - Registro de pagamentos da vantagem nas fichas financeiras comprova acordo individual, que impede nova cobrança em cumprimento individual. Pagamento administrativo presume-se regular, sem prova específica em contrário. Honorários recursais devidos pelo exequente. — ApCiv 5007809-36.2024.4.03.6000, 05/10/2026 · Desprovido · Tema 550/STJ, Tema 1.102/STJ
 - Registro de pagamentos da vantagem nas fichas financeiras do SIAPE comprova acordo individual e impede nova cobrança em cumprimento individual. Não se reabre pretensão exaurida por adesão a acordo administrativo. Cabe honorários recursais de 1% quando o recurso é desprovido. — ApCiv 5006736-29.2024.4.03.6000, 05/10/2026 · Desprovido · Tema 550/STJ, Tema 1.102/STJ
 
-## Cumprimento individual de sentença coletiva. Vantagem de 28,86%. Acordo administrativo (4)
+## Cumprimento individual de sentença coletiva. Vantagem de 28,86%. Acordo administrativo (5)
+- A adesão a acordo administrativo para recebimento da vantagem impede o cumprimento individual da sentença coletiva. Fichas financeiras e termo de acordo comprovam a avença, sem demanda individual pendente à época. — ApCiv 5005634-69.2024.4.03.6000, 07/12/2026 · Desprovido · Tema 550/STJ, Tema 1.102/STJ
 - Não há cerceamento de defesa quando o Juízo intima a parte para se manifestar sobre o pagamento administrativo antes de sentenciar. A coisa julgada coletiva não tem limitação territorial automática. O registro de pagamentos nas fichas financeiras comprova acordo individual e impede nova cobrança em cumprimento individual.</tese>
 <parameter name="resultado">Desprovido — ApCiv 5004631-11.2026.4.03.6000, 14/11/2026 ·  · Tema 1.075/STF, Tema 733/STF, Tema 550/STJ, Tema 1.102/STJ
 - Pagamentos da vantagem registrados em fichas financeiras do SIAPE comprovam acordo individual administrativo, que impede nova cobrança no cumprimento individual. Não se reabre pretensão exaurida por adesão a acordo administrativo, mesmo sem prova de transação homologada. — ApCiv 5010221-71.2023.4.03.6000, 26/10/2026 · Desprovido · Tema 550/STJ, Tema 1.102/STJ
 - A União é parte ilegítima quando a remuneração é paga por autarquia federal com autonomia. Registro de pagamentos da vantagem em fichas financeiras comprova acordo individual e impede nova cobrança em cumprimento individual. — ApCiv 5006040-90.2024.4.03.6000, 26/10/2026 · Desprovido · Tema 550/STJ, Tema 1.102/STJ
 -  — ApCiv 5011234-37.2025.4.03.6000, 05/10/2026 · Desprovido · Tema 550/STJ, Tema 1.102/STJ
+
+## Cumprimento individual de sentença coletiva; vantagem de 28,86%; acordo administrativo (4)
+- Parcelas da vantagem pagas e registradas nas fichas financeiras do SIAPE comprovam acordo administrativo quando não há prova de ação judicial prévia. Esse acordo impede nova cobrança em cumprimento individual de sentença coletiva. — ApCiv 5006039-08.2024.4.03.6000, 07/12/2026 · Desprovido · Tema 550/STJ, Tema 1.102/STJ
+- Fichas financeiras que registram pagamentos da vantagem, sem prova de ação judicial prévia, comprovam acordo individual administrativo e impedem nova cobrança em cumprimento individual. A extinção sem resolução do mérito por ilegitimidade ativa foi mantida.</tese>
+<parameter name="resultado">Desprovido — ApCiv 5010122-04.2023.4.03.6000, 07/12/2026 ·  · Tema 550/STJ, Tema 1.102/STJ, Tema 1.178/STJ
+- Registro de pagamentos da vantagem nas fichas financeiras comprova acordo administrativo, impedindo nova cobrança em cumprimento individual de sentença coletiva. Honorários por equidade são inviáveis quando o valor da causa é elevado, conforme Tema 1.076/STJ. — ApCiv 5008200-88.2024.4.03.6000, 26/10/2026 · Desprovido · Tema 550/STJ, Tema 1.076/STJ, Tema 1.102/STJ, Tema 1.255/STF, Tema 1.302/STJ, Tema 1.433/STJ
+- Pagamentos da vantagem registrados em fichas financeiras comprovam acordo administrativo e impedem nova cobrança em cumprimento individual. Honorários contra a Fazenda Pública seguem o mínimo legal de 8% do valor da causa. — ApCiv 5008040-63.2024.4.03.6000, 05/10/2026 · Parcialmente provido · Tema 550/STJ, Tema 1.102/STJ
 
 ## Cumprimento individual de sentença coletiva; vantagem de 28,86%; acordo individual ou transação administrativa (3)
 - Registro de pagamentos da vantagem nas fichas financeiras comprova acordo individual e impede nova cobrança em cumprimento individual. Pagamento administrativo não se presume irregular sem prova concreta. Opção por transação judicial no SIAPE não altera a conclusão. — ApCiv 5005972-43.2024.4.03.6000, 14/11/2026 · Desprovido · Tema 550/STJ, Tema 1.102/STJ
@@ -43,9 +52,9 @@ Gerado do índice dos julgados do Relator (305 julgados, 283 assuntos). Teses re
 - A regra de progressão em 18 meses, prevista na Lei 10.855/2004 na redação de 2007, nunca foi eficaz, por depender de regulamento jamais editado. Após a Medida Provisória 479/2009, retomou-se o Decreto 84.669/1980. A Lei 13.324/2016 tem efeitos prospectivos e não impede o reconhecimento de progressões com efeitos financeiros já produzidas. O cálculo dos lapsos deve partir da data de ingresso no cargo.</tese>
 <parameter name="resultado">Desprovido — ApCiv 5002396-43.2018.4.03.6100, 25/05/2023 · 
 
-## Cumprimento individual de sentença coletiva; vantagem de 28,86%; acordo administrativo (2)
-- Registro de pagamentos da vantagem nas fichas financeiras comprova acordo administrativo, impedindo nova cobrança em cumprimento individual de sentença coletiva. Honorários por equidade são inviáveis quando o valor da causa é elevado, conforme Tema 1.076/STJ. — ApCiv 5008200-88.2024.4.03.6000, 26/10/2026 · Desprovido · Tema 550/STJ, Tema 1.076/STJ, Tema 1.102/STJ, Tema 1.255/STF, Tema 1.302/STJ, Tema 1.433/STJ
-- Pagamentos da vantagem registrados em fichas financeiras comprovam acordo administrativo e impedem nova cobrança em cumprimento individual. Honorários contra a Fazenda Pública seguem o mínimo legal de 8% do valor da causa. — ApCiv 5008040-63.2024.4.03.6000, 05/10/2026 · Parcialmente provido · Tema 550/STJ, Tema 1.102/STJ
+## Cumprimento individual de sentença coletiva; reajuste de 28,86% a policiais rodoviários federais; servidor empossado após a impetração (2)
+- Na substituição processual por sindicato, a coisa julgada alcança toda a categoria em idêntica situação jurídica, salvo limitação expressa no título, e a juntada de lista de substituídos não restringe seus limites subjetivos. Questões de compensação, termo final e excesso de execução devem ser apreciadas na fase de liquidação. — ApCiv 5001686-90.2022.4.03.6000, 07/12/2026 · Provido
+-  — ApCiv 5002356-31.2022.4.03.6000, 26/10/2026 · 
 
 ## Cumprimento individual de ACP sobre reajuste de 28,86%; abrangência nacional e acordo administrativo (2)
 -  — ApCiv 5008405-20.2024.4.03.6000, 06/10/2026 ·  · Tema 1.075/STF, Tema 733/STF, Tema 499/STF, Tema 1.102/STJ, Tema 550/STJ
@@ -68,6 +77,119 @@ Gerado do índice dos julgados do Relator (305 julgados, 283 assuntos). Teses re
 -  — ApCiv 0009367-44.2015.4.03.6130, 06/07/2023 ·  · Tema 1.129/STJ
 -  — ApCiv 5002408-34.2021.4.03.6106, 06/07/2023 ·  · Tema 1.129/STJ
 
+## Concurso público. Prova discursiva. Motivação de decisão em recurso administrativo (1)
+- A decisão que julga recurso administrativo em concurso deve ser motivada de forma explícita, clara e congruente, nos termos do art. 50 da Lei 9.784/1999. A exigência permite o controle de legalidade e não substitui a avaliação técnica nem altera a nota do candidato. Honorários por equidade são fixados com base no art. 85, §§ 8º e 8º-A, do CPC, quando o proveito econômico é irrisório. — ApCiv 5001686-85.2025.4.03.6000, 07/12/2026 · Desprovido · Tema 485/STF
+
+## Concurso público nacional unificado; anulação de questões de prova objetiva; limites do controle judicial (1)
+- O Judiciário não substitui a banca examinadora na avaliação das respostas e das notas, salvo ilegalidade manifesta ou incompatibilidade entre a prova e o edital. Alegação de mais de uma alternativa correta que exige reexame de critérios técnicos não demonstra, por si, ilegalidade. Documentos posteriores à inicial podem ser juntados quando passam a ser conhecidos ou disponíveis depois, sem preclusão. — ApCiv 5002777-44.2024.4.03.6002, 07/12/2026 · Desprovido · Tema 485/STF
+
+## Piso salarial de odontólogos em edital municipal; inovação recursal (1)
+-  — ApCiv 5000113-42.2021.4.03.6003, 07/12/2026 · Parcialmente provido · Tema 1.250/STF
+
+## Concurso público em cadastro de reserva; contratação temporária de aprovados; preterição não demonstrada (1)
+- A contratação temporária, por si, não demonstra surgimento de vaga efetiva nem caracteriza preterição. Sem comprovação de vaga efetiva ou de convocação fora da ordem de classificação, não há direito líquido e certo à nomeação. — ApCiv 5002878-53.2025.4.03.6000, 07/12/2026 · Desprovido · Tema 784/STF
+
+## Cumprimento individual de ACP. Reajuste de 28,86%. Carreira policial federal. Absorção por reestruturação (1)
+- A limitação territorial automática de sentenças em ações civis públicas é inconstitucional, sem necessidade de ação rescisória. A absorção do reajuste exige identificação concreta do marco de reestruturação da carreira; na policial federal, a jurisprudência aponta a MP 305/2006, convertida na Lei 11.358/2006, como marco possível, o que impede extinção de plano.</tese>
+<parameter name="resultado">Provido — ApCiv 5005888-42.2024.4.03.6000, 07/12/2026 ·  · Tema 1.075/STF, Tema 733/STF, Tema 549/STJ, Tema 1.433/STJ, Tema 494/STF, Tema 499/STF
+
+## Cumprimento de sentença em ACP. Abrangência nacional da coisa julgada. Reajuste de 28,86% (1)
+-  — ApCiv 5005412-04.2024.4.03.6000, 07/12/2026 ·  · Tema 1.075/STF, Tema 733/STF, Tema 499/STF, Tema 480/STJ
+
+## Cumprimento individual de ação civil pública. Reajuste de 28,86%. Policial rodoviário federal (1)
+- A limitação do pagamento à data de reestruturação da carreira exige identificação concreta do marco. Na carreira de policial rodoviário federal, o marco apontado é a Lei 11.358/2006, posterior ao ingresso do exequente, o que impede a extinção de plano com base apenas no Tema 549/STJ.</tese>
+<parameter name="resultado">Provido — ApCiv 5005200-80.2024.4.03.6000, 07/12/2026 ·  · Tema 549/STJ, Tema 1.075/STF, Tema 733/STF
+
+## Concurso público nacional unificado; anulação de questões objetivas; limites do controle judicial (1)
+-  — ApCiv 5000502-88.2025.4.03.6002, 07/12/2026 ·  · Tema 485/STF
+
+## Jornada reduzida de jornalista e horas extras para servidor estatutário em assessoria de imprensa (1)
+-  — ApCiv 5004764-24.2024.4.03.6000, 07/12/2026 · 
+
+## Pensão militar. Acumulação. Abate-teto. Prescrição do fundo de direito (1)
+-  — ApCiv 5008184-71.2023.4.03.6000, 07/12/2026 · 
+
+## Concurso público, reserva de vagas para negros, heteroidentificação sem motivação individualizada (1)
+-  — ApCiv 5003001-79.2024.4.03.6002, 07/12/2026 · 
+
+## Concurso público nacional unificado. Anulação de questões. Controle judicial limitado (1)
+-  — ApCiv 5002984-43.2024.4.03.6002, 07/12/2026 ·  · Tema 485/STF
+
+## Cumprimento individual de ação civil pública; abrangência nacional da coisa julgada (1)
+-  — ApCiv 5001616-34.2026.4.03.6000, 07/12/2026 ·  · Tema 1.075/STF, Tema 733/STF, Tema 499/STF, Tema 480/STJ, Tema 1.178/STJ
+
+## Concurso público dos Correios, heteroidentificação, envio eletrônico de documentos e falha alegada no sistema da banca (1)
+- A reabertura de prazo em concurso é medida excepcional, exigindo prova pré-constituída de falha imputável à organização do certame. Sem essa prova, não se admite prazo suplementar individual nem heteroidentificação presencial fora do edital, sob pena de ofensa à isonomia e à vinculação ao instrumento convocatório. — ApCiv 5002423-88.2025.4.03.6000, 07/12/2026 · Desprovido
+
+## Concurso Auditor-Fiscal da Receita Federal, anulação de questões de prova objetiva (1)
+- Não cabe ao Judiciário substituir a banca para reexaminar conteúdo e critérios de correção, salvo ilegalidade ou descompasso com o edital. Divergência interpretativa não evidencia erro material; o conteúdo "principais SGBDs" abrange modelos relacionais e SQL.</tese>
+<parameter name="resultado">Desprovido — ApCiv 5002029-46.2023.4.03.6002, 07/12/2026 ·  · Tema 485/STF
+
+## Concurso público. Cadastro de reserva. Novo edital durante validade do certame anterior (1)
+- Aprovação em cadastro de reserva não gera, por si só, direito à nomeação. Cabe ao candidato demonstrar surgimento de vagas e preterição arbitrária ou imotivada, o que não ocorreu no caso. — ApCiv 5001971-78.2025.4.03.6000, 07/12/2026 · Desprovido · Tema 784/STF
+
+## Piso salarial de cirurgião-dentista em processo seletivo municipal (1)
+-  — ApCiv 5000744-40.2022.4.03.6006, 07/12/2026 · 
+
+## Piso salarial de engenheiro em contratação temporária municipal (1)
+-  — ApCiv 5000101-80.2025.4.03.6005, 07/12/2026 ·  · Tema 1.250/STF
+
+## Acumulação de cargos de saúde; técnico em análises clínicas; EBSERH (1)
+-  — ApCiv 0000084-81.2024.4.03.6000, 07/12/2026 · 
+
+## Concurso público municipal. Piso salarial de engenheiro. Regime estatutário. Honorários por equidade (1)
+- O piso profissional de engenheiro não vincula a remuneração de servidores estatutários, pois o STF declarou a inconstitucionalidade da Lei 4.950-A/1966 nessa extensão. Com valor da causa irrisório, os honorários são fixados por equidade, com majoração em grau recursal.</tese>
+<parameter name="resultado">Desprovido — ApCiv 5000371-52.2021.4.03.6003, 07/12/2026 ·  · Tema 1.250/STF
+
+## Contratação temporária de professor visitante; interstício de 24 meses entre instituições distintas (1)
+- A vedação de recontratação temporária em 24 meses não incide quando o novo contrato é celebrado com instituição distinta da anterior. Essa exceção foi reconhecida pelo STJ no Tema 1.308, em distinção ao Tema 403/STF, e positivada pela Lei 15.367/2026.</tese>
+<parameter name="resultado">Desprovido — ApCiv 5003012-79.2022.4.03.6002, 07/12/2026 ·  · Tema 403/STF, Tema 1.308/STJ
+
+## Embargos de declaração em cumprimento de sentença de ACP sobre reajuste de 28,86% (1)
+- A coisa julgada de ação civil pública sem limitação territorial expressa alcança servidores de todo o país, afastada a limitação automática do artigo 16 da Lei 7.347/1985. Em acordo administrativo sem origem em ação individual, a ficha financeira do SIAPE comprova o pagamento, o que afasta a legitimidade do exequente.</tese>
+<parameter name="resultado">Embargos rejeitados — ApCiv 5001271-05.2025.4.03.6000, 07/12/2026 ·  · Tema 1.075/STF, Tema 1.102/STJ, Tema 550/STJ, Tema 1.302/STJ, Tema 1.433/STJ
+
+## Acumulação de proventos de reforma militar com emprego público na EBSERH; tutela recursal (1)
+-  — AI 5031679-97.2026.4.03.0000, 07/12/2026 · 
+
+## Reposição ao erário de diferenças remuneratórias recebidas por tutela antecipada revogada (1)
+- A reposição ao erário de valores recebidos por força de decisão judicial provisória revogada é autorizada pelo artigo 46 da Lei 8.112/1990. Natureza alimentar e boa-fé não impedem a restituição, pois a percepção amparada em tutela precária não gera expectativa legítima de definitividade.</tese>
+<parameter name="resultado">Desprovido — ApCiv 5013201-54.2024.4.03.6000, 30/11/2026 ·  · Tema 692/STJ
+
+## Cumprimento individual de sentença coletiva; reajuste de 28,86%; limitação territorial da coisa julgada (1)
+- A coisa julgada em ação civil pública é delimitada pelo pedido e pelas pessoas afetadas, não pela competência territorial do órgão prolator. Não há limitação territorial no título executivo, e o artigo 16 da Lei 7.347/1985 não incide sobre ele. — ApCiv 5001655-65.2025.4.03.6000, 30/11/2026 · Provido · Tema 1.075/STF, Tema 733/STF, Tema 499/STF, Tema 480/STJ, Tema 1.433/STJ
+
+## Remoção de servidor técnico-administrativo por motivo de saúde entre universidades federais (1)
+- A remoção por motivo de saúde é direito subjetivo condicionado à comprovação técnica da necessidade médica, que pode ser apurada por perícia judicial. Reconhecida a necessidade, admite-se a remoção provisória, sujeita ao acompanhamento periódico da condição de saúde. — ApelRemNec 5000791-85.2025.4.03.6207, 30/11/2026 · Parcialmente provido
+
+## Militar reformado. Soldo do grau hierárquico imediato. Autotutela e decadência (1)
+-  — ApCiv 5006111-29.2023.4.03.6000, 30/11/2026 ·  · Tema 445/STF
+
+## Progressão funcional de servidor do INCRA; termo inicial e efeitos financeiros (1)
+- Não há prescrição do fundo de direito sem negativa formal da Administração, incidindo apenas a prescrição quinquenal sobre parcelas vencidas. É legal a contagem de interstícios e de efeitos financeiros em datas fixadas pelo Decreto 84.669/1980, o que afasta o reposicionamento automático pela data de ingresso.</tese>
+<parameter name="resultado">Provido — ApCiv 5004187-93.2022.4.03.6201, 30/11/2026 ·  · Tema 1.129/STJ, Tema 1.017/STJ
+
+## Concurso PRF; anulação de questões de prova objetiva; controle judicial (1)
+- O Judiciário não substitui a banca examinadora na avaliação de respostas e notas, admitido apenas controle de legalidade. Questão anulada em processo de terceiro, com efeitos a todos os candidatos, perde o objeto para o autor. — ApCiv 0001751-10.2012.4.03.6005, 30/11/2026 · Parcialmente provido · Tema 485/STF
+
+## Suspensão de demissão em PAD; prova apreendida; cadeia de custódia (1)
+- A tutela provisória de urgência exige a presença cumulativa de probabilidade do direito e perigo de dano, nos termos do artigo 300 do CPC. Ausente um dos requisitos, a tutela é indeferida. Negado provimento ao agravo de instrumento por decisão monocrática. — AI 5000214-67.2026.4.03.0001, 30/11/2026 · Desprovido
+
+## Suspensão de cumprimento de sentença coletiva por Tema repetitivo do STJ (1)
+- A suspensão nacional de repetitivo abrange apenas processos com recurso especial ou agravo em recurso especial em tramitação na origem ou no STJ. Não alcança execução sem esses recursos. Decisão de sobrestamento fica reformada. — AI 5029706-10.2026.4.03.0000, 30/11/2026 · Provido · Tema 1.433/STJ, Tema 1.075/STF
+
+## Concurso público, prova objetiva, questões anuladas, perda de objeto por sentença superveniente (1)
+- Prolação de sentença nos autos principais substitui a decisão provisória e esvazia o agravo de instrumento, que fica prejudicado por perda superveniente de interesse recursal. — AI 5024773-91.2026.4.03.0000, 30/11/2026 · Prejudicado
+
+## Servidora federal em estágio probatório. Afastamento remunerado para curso de formação de cargo estadual (1)
+-  — RemNecCiv 5000114-60.2026.4.03.6000, 30/11/2026 · 
+
+## Posse em cargo público de candidato com formação superior à exigida no edital (1)
+- Candidato com formação superior à exigida pelo edital tem direito líquido e certo à posse, não podendo ser obstado pela ausência da formação específica. Remessa necessária desprovida, com manutenção da sentença concessiva da ordem. — RemNecCiv 5008152-95.2025.4.03.6000, 28/11/2026 · Desprovido
+
+## Bonificação de residência médica por atuação no Mais Médicos e ESF (1)
+-  — AI 5036367-05.2026.4.03.0000, 26/11/2026 · 
+
 ## Concurso público, reserva de vagas para negros, heteroidentificação, efeito suspensivo em agravo (1)
 - A reserva de vagas para negros em concurso público é constitucional, nos termos da ADC 41. Presentes os requisitos do artigo 300 do CPC, defere-se efeito suspensivo para suspender a decisão quanto à manutenção do candidato nas listas de cotas. — AI 5035017-79.2026.4.03.0000, 17/11/2026 · Provido
 
@@ -82,6 +204,9 @@ Gerado do índice dos julgados do Relator (305 julgados, 283 assuntos). Teses re
 ## Embargos de declaração. FUSEX. Ex-cônjuge pensionista. Assistência médico-hospitalar (1)
 - Embargos de declaração não se prestam à rediscussão do julgado por alegado error in judicando. Não há direito adquirido a regime de assistência médico-hospitalar, que pode ser revisto com base no Tema 1.080/STJ, inclusive sem aplicação do prazo decadencial do artigo 54 da Lei 9.784/1999.</tese>
 <parameter name="resultado">Embargos rejeitados — ApCiv 5000290-10.2024.4.03.6000, 14/11/2026 ·  · Tema 1.080/STJ
+
+## Militar temporário acidentado em serviço; licenciamento; reforma e danos morais (1)
+-  — ApCiv 5003408-33.2020.4.03.6000, 14/11/2026 · 
 
 ## Afastamento remunerado de servidor para curso de formação; agravo prejudicado por sentença (1)
 -  — AI 5010078-35.2026.4.03.0000, 29/10/2026 · 
@@ -117,9 +242,6 @@ Gerado do índice dos julgados do Relator (305 julgados, 283 assuntos). Teses re
 
 ## Cumprimento individual de sentença coletiva. PAE para magistrados classistas. Ilegitimidade ativa (1)
 - A inclusão em lista de associados não basta para legitimar a execução individual. É preciso comprovar o enquadramento material no título matriz. Tempo de exercício inferior ao exigido pela Lei 6.903/1981 afasta a legitimidade. — ApCiv 5001030-27.2022.4.03.6003, 26/10/2026 · Desprovido
-
-## Cumprimento individual de sentença coletiva; reajuste de 28,86% a policiais rodoviários federais; servidor empossado após a impetração (1)
--  — ApCiv 5002356-31.2022.4.03.6000, 26/10/2026 · 
 
 ## Processo seletivo serviço militar temporário; inspeção de saúde; inaptidão por lesão no joelho (1)
 - A aptidão física para exercícios específicos não se confunde com a higidez médica exigida para atividades militares. Sem prova pré-constituída de elementos técnicos médicos, o laudo oficial prevalece e o Judiciário não substitui a avaliação da junta. — ApelRemNec 5013463-67.2025.4.03.6000, 26/10/2026 · Provido
@@ -932,3 +1054,33 @@ Gerado do índice dos julgados do Relator (305 julgados, 283 assuntos). Teses re
 
 ## Concurso público. Vaga reservada a deficiente físico. Indeferimento pela comissão avaliadora (1)
 - A comissão avaliadora prevista em edital pode negar o enquadramento como deficiente. O Judiciário não substitui essa avaliação, salvo violação à legalidade, à razoabilidade ou à proporcionalidade. Outro reconhecimento de deficiência para outros fins não vincula o certame. — ApCiv 5000540-53.2018.4.03.6000, 27/08/2022 · Desprovido
+
+## Improbidade administrativa de fiscais do IBAMA por solicitação de vantagem indevida; prescrição intercorrente e dano moral (1)
+- A Lei 14.230/2021 aplica-se retroativamente por ser mais benéfica ao réu, reconhecendo-se a prescrição intercorrente da pretensão sancionadora. A imprescritibilidade do ressarcimento alcança apenas o dano material ao erário, e não houve dano moral caracterizado.</tese>
+<parameter name="resultado">Outro — ApCiv 0000143-55.2013.4.03.6000, 11/07/2022 ·  · Tema 897/STF
+
+## Contratação temporária de professor substituto; vínculo anterior com outro ente público; vedação de 24 meses (1)
+- A vedação do art. 9º, III, da Lei 8.745/1993 deve ser interpretada restritivamente. Não se aplica à contratação para cargo distinto em órgão público diverso, pois a finalidade da lei é impedir a continuidade de servidor temporário em funções permanentes. — AI 5001313-17.2022.4.03.0000, 30/06/2022 · Desprovido
+
+## Concurso público. Revisão de nota de prova discursiva pelo Judiciário (1)
+-  — AI 5027207-29.2021.4.03.0000, 30/05/2022 ·  · Tema 485/STF
+
+## Concurso público. Reposicionamento de candidato ao final da lista de aprovados (1)
+- Não há vedação legal ao reposicionamento do candidato para o final da lista. A medida não causa prejuízo à Administração nem a outros candidatos, pois o candidato renuncia à posse imediata e mantém mera expectativa de nomeação. — ApCiv 5002151-50.2019.4.03.6115, 25/03/2022 · Provido
+
+## Exame psicológico em processo seletivo militar; revisão de inaptidão (1)
+-  — ApelRemNec 5021327-60.2019.4.03.6100, 25/03/2022 · 
+
+## Concurso público. Cota para negros e pardos. Heteroidentificação. Fenótipo. Enquadramento em concurso anterior (1)
+- A avaliação de concurso anterior não vincula o concurso posterior, pois o edital pode limitar sua validade àquele certame. O critério misto, que combina autodeclaração e fenótipo, foi aplicado conforme o edital, sem violar segurança jurídica, legalidade ou isonomia.</tese>
+<parameter name="resultado">Provido — ApelRemNec 5002793-68.2019.4.03.6100, 15/03/2022 · 
+
+## Concurso para fisioterapeutas municipais; carga horária máxima de trinta horas semanais (1)
+- A fixação da carga horária máxima de profissões regulamentadas é de competência privativa da União, aplicável também ao serviço público municipal, independentemente do regime celetista ou estatutário. A retratação do reconhecimento da procedência do pedido não é admitida, e o reexame necessário permite discutir o mérito.</tese>
+<parameter name="resultado">Desprovido — ApCiv 0002173-58.2016.4.03.6000, 18/02/2022 · 
+
+## Concurso público vigente; provimento de vaga na mesma área; preterição de candidata aprovada (1)
+-  — ApelRemNec 5002568-03.2019.4.03.6115, 18/02/2022 · Desprovido
+
+## Mandado de segurança contra portaria sobre vacinação COVID-19 para acesso a prédio da Justiça Federal (1)
+- Homologada a desistência do mandado de segurança, extinto o processo sem resolução do mérito. Não houve julgamento do mérito da questão. — MSCiv 5000095-51.2022.4.03.0000, 16/02/2022 · Não conhecido

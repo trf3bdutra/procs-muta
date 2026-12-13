@@ -1,6 +1,6 @@
 # Ementário · SFH, MCMV e CEF
 
-Gerado do índice dos julgados do Relator (543 julgados, 379 assuntos). Teses resumidas pelo modelo a partir da ementa: conferir no inteiro teor antes de citar.
+Gerado do índice dos julgados do Relator (747 julgados, 446 assuntos). Teses resumidas pelo modelo a partir da ementa: conferir no inteiro teor antes de citar.
 
 ## Ação indenizatória por vícios de construção em empreendimento do Minha Casa Minha Vida (28)
 - Descrito o empreendimento e os vícios construtivos comuns às moradias, a especificação de danos por unidade pode ser apurada na instrução. O decurso do tempo e problemas não resolvidos bastam para o interesse de agir, sendo prematura a extinção do processo sem resolução do mérito.</tese>
@@ -51,6 +51,85 @@ Gerado do índice dos julgados do Relator (543 julgados, 379 assuntos). Teses re
 - A inicial que descreve o empreendimento e vícios construtivos comuns às moradias não é inepta, pois a individualização dos danos pode ocorrer na instrução. Em empreendimento entregue há anos, com vícios não resolvidos, há interesse de agir, sendo prematura a extinção sem resolução do mérito. — ApCiv 5001496-21.2022.4.03.6003, 25/10/2023 · Provido
 -  — ApCiv 5000223-07.2022.4.03.6003, 11/10/2023 · 
 
+## Homologação de transação em apelação cível; extinção com resolução do mérito (22)
+- Celebrada transação quanto ao objeto da ação, ela é homologada e o processo é extinto com resolução do mérito, nos termos do artigo 487, III, b, do CPC. O recurso fica prejudicado. — ApCiv 0000825-77.2009.4.03.6120, 23/03/2023 · Prejudicado
+- Havendo transação entre as partes que põe fim à controvérsia, homologa-se o acordo e extingue-se o processo com resolução do mérito, nos termos do artigo 487, III, b, do CPC, ficando prejudicado o recurso. — ApCiv 0000239-19.2009.4.03.6127, 21/03/2023 · Prejudicado
+- A transação firmada pelas partes, com poderes para tanto, é homologada. O processo é extinto com resolução do mérito, nos termos do artigo 487, III, b, do CPC, e o recurso fica prejudicado. — ApCiv 0012682-96.2008.4.03.6107, 24/01/2023 · Prejudicado
+- Celebrada transação pelas partes quanto ao objeto da ação, homologa-se o acordo e extingue-se o processo com resolução do mérito, nos termos do artigo 487, III, b, do CPC, com recurso prejudicado. — ApCiv 0016589-70.2008.4.03.6110, 19/01/2023 · Prejudicado
+- As partes celebraram transação quanto ao objeto da ação, pondo fim à controvérsia. Homologado o acordo, o processo é extinto com resolução do mérito, ficando prejudicado o recurso. — ApCiv 0005752-26.2012.4.03.6106, 16/12/2022 · Prejudicado
+- Celebrada transação quanto ao objeto da ação, o processo é extinto com resolução do mérito, nos termos do art. 487, III, b, do CPC, e o recurso fica prejudicado. — ApCiv 0008431-85.2010.4.03.6100, 28/10/2022 · Prejudicado
+- Celebrada transação quanto ao objeto da ação, ela é homologada e o processo é extinto com resolução do mérito, nos termos do artigo 487, III, b, do CPC. O recurso fica prejudicado. — ApCiv 0000739-51.2009.4.03.6106, 30/09/2022 · Prejudicado
+- Celebrada transação quanto ao objeto da ação, o juízo homologa o acordo e extingue o processo com resolução do mérito, com prejuízo do recurso. Habilitação de sucessores deferida nos termos do artigo 110 do CPC. — ApCiv 0001652-33.2009.4.03.6106, 13/09/2022 · Prejudicado
+- Celebrada transação quanto ao objeto da ação, ela é homologada e o processo é extinto com resolução do mérito, nos termos do artigo 487, III, b, do CPC, ficando prejudicado o recurso. — ApCiv 0000842-16.2009.4.03.6120, 29/06/2022 · Prejudicado
+- Celebrada transação quanto ao objeto da ação, ela é homologada e o processo é extinto com resolução do mérito, nos termos do artigo 487, III, b, do CPC. O recurso fica prejudicado. — ApCiv 0000858-12.2010.4.03.6127, 24/06/2022 · Prejudicado
+- Celebrada transação quanto ao objeto da ação, ela é homologada e o processo é extinto com resolução do mérito, ficando prejudicado o recurso. — ApCiv 0000692-77.2009.4.03.6106, 24/06/2022 · Prejudicado
+- Celebrada transação quanto ao objeto da ação, o juízo homologa o acordo e extingue o processo com resolução do mérito, nos termos do artigo 487, III, b, do CPC. O recurso fica prejudicado. — ApCiv 0010767-70.2008.4.03.6120, 25/05/2022 · Prejudicado
+- Celebrada transação por partes capazes e representadas, com poderes para tanto, e havendo concordância da CEF, a transação é homologada. O processo é extinto com resolução do mérito, nos termos do artigo 487, III, b, do CPC, ficando prejudicado o recurso. — ApCiv 0004617-43.2007.4.03.6109, 23/05/2022 · Prejudicado
+- Celebrada transação pelas partes, pondo fim à controvérsia, a sentença homologa o acordo e extingue o processo com resolução do mérito, nos termos do artigo 487, III, b, do CPC. O recurso fica prejudicado. — ApCiv 0018001-30.2008.4.03.6112, 10/05/2022 · Prejudicado
+- Celebrada transação entre as partes, ela é homologada e o processo é extinto com resolução do mérito, com o recurso prejudicado. Os autos retornam à origem para cumprimento do acordo. — ApCiv 0013456-48.2007.4.03.6112, 09/05/2022 · Prejudicado
+- Celebrada transação quanto ao objeto da ação, ela é homologada e o processo extinto com resolução do mérito, nos termos do artigo 487, III, b, do CPC. O recurso fica prejudicado. — ApCiv 0001275-51.2008.4.03.6121, 09/05/2022 · Prejudicado
+- Celebrada transação quanto ao objeto da ação, ela é homologada e o processo extinto com resolução do mérito, nos termos do art. 487, III, b, do CPC. O recurso fica prejudicado. — ApCiv 0023591-87.2009.4.03.6100, 09/05/2022 · Prejudicado
+- Celebrada transação quanto ao objeto da ação, o juiz homologa o acordo e extingue o processo com resolução do mérito, nos termos do artigo 487, III, b, do CPC. O recurso fica prejudicado. — ApCiv 0001258-46.2011.4.03.6109, 05/05/2022 · Prejudicado
+- Partes celebraram transação quanto ao objeto da ação, pondo fim à controvérsia. Transação homologada e processo extinto com resolução do mérito, nos termos do artigo 487, III, b, do CPC, com recurso prejudicado.</tese>
+<parameter name="resultado">Prejudicado — ApCiv 0008798-53.2008.4.03.6109, 05/05/2022 · 
+- Celebrada transação quanto ao objeto da ação, ela é homologada e o processo é extinto com resolução do mérito, nos termos do artigo 487, III, b, do CPC. O recurso fica prejudicado. — ApCiv 0002652-34.2010.4.03.6106, 05/05/2022 · Prejudicado
+- Celebrada transação pelas partes, com poderes para tanto, o juízo a homologa e extingue o processo com resolução do mérito, nos termos do art. 487, III, b, do CPC. O recurso fica prejudicado. — ApCiv 0014191-47.2008.4.03.6112, 04/05/2022 · Prejudicado
+- Celebrada transação quanto ao objeto da ação, o juiz homologa o acordo e extingue o processo com resolução do mérito, nos termos do artigo 487, III, b, do CPC, ficando prejudicado o recurso. — ApCiv 0012062-44.2009.4.03.6109, 07/03/2022 · Prejudicado
+
+## Homologação de acordo entre autora e CEF com pagamento em 15 dias úteis (18)
+- Homologada a transação apresentada pela CEF e aceita pela parte autora, com resolução do mérito e recursos prejudicados. A CEF deve comprovar o pagamento em 15 dias. — ApCiv 0010629-60.2008.4.03.6102, 11/12/2023 · Prejudicado
+- Homologada a transação entre as partes, com resolução do mérito e prejuízo dos recursos interpostos. A decisão homologatória vale como alvará judicial, com comprovação do pagamento em 15 dias. — ApCiv 0008030-15.2008.4.03.6114, 06/11/2023 · Prejudicado
+- Homologada a transação entre as partes, com resolução do mérito por reconhecimento da procedência do pedido. Prejudicados os recursos interpostos. A decisão homologatória serve como alvará judicial. — ApCiv 0013331-70.2008.4.03.6104, 13/09/2023 · Prejudicado
+- Homologada a transação entre as partes, com resolução do mérito por reconhecimento da procedência do pedido. Recursos pendentes ficam prejudicados. A CEF deve comprovar o pagamento em 15 dias. — ApCiv 0004502-22.2007.4.03.6109, 29/03/2023 · Prejudicado
+- Homologada a transação entre as partes, com resolução do mérito e prejudicados os recursos. A CEF deve comprovar o pagamento em 15 dias, e a decisão vale como alvará judicial. — ApCiv 0012354-72.2008.4.03.6106, 13/02/2023 · Prejudicado
+- Homologada a transação proposta pela CEF e aceita pela parte autora, com resolução do mérito e prejuízo dos recursos interpostos. A CEF deve comprovar o pagamento no prazo fixado. — ApCiv 0002386-64.2008.4.03.6123, 24/01/2023 · Prejudicado
+- Havendo proposta de acordo pela CEF e concordância da parte autora, a transação é homologada e o mérito é resolvido, com recursos prejudicados. A decisão homologatória serve como alvará judicial. — ApCiv 0007555-31.2009.4.03.6112, 20/09/2022 · Prejudicado
+- Homologada a transação com concordância da parte autora, resolvendo-se o mérito e prejudicados os recursos. A CEF deve comprovar o pagamento em 30 dias, e a decisão vale como alvará judicial. — ApCiv 0009435-29.2007.4.03.6112, 02/09/2022 · Prejudicado
+- Homologada a transação com resolução do mérito, por reconhecimento da procedência do pedido. Prejudicados os recursos interpostos. Decisão homologatória valida como alvará judicial. — ApCiv 0018997-28.2008.4.03.6112, 01/09/2022 · Prejudicado
+- Homologada a transação proposta pela CEF e aceita pela parte autora, com resolução do mérito e prejudicados os recursos. Pagamento deve ser comprovado no prazo de 15 dias. — ApCiv 0000026-34.2009.4.03.6120, 01/08/2022 · Prejudicado
+- Homologada a transação entre as partes, com resolução do mérito por reconhecimento da procedência do pedido, e recursos prejudicados. A CEF deve comprovar o pagamento em 15 dias. — ApCiv 0011092-35.2009.4.03.6112, 03/06/2022 · Prejudicado
+- Homologada a transação entre as partes, com resolução do mérito, por reconhecimento da procedência do pedido. O pagamento deve ser comprovado no prazo de 15 dias, e a decisão vale como alvará judicial. — ApCiv 0002419-38.2009.4.03.6117, 02/06/2022 · Prejudicado
+- Homologada a transação entre as partes, com resolução do mérito nos termos do art. 487, III, "b", do CPC. A CEF deve comprovar o pagamento em 15 dias. A decisão homologatória vale como alvará judicial. — ApCiv 0005342-32.2007.4.03.6109, 26/05/2022 · Prejudicado
+- Homologada a transação entre as partes, com resolução do mérito por acordo. O pagamento pela CEF deve ser comprovado no prazo de 15 dias, e a decisão vale como alvará judicial. Recursos pendentes ficam prejudicados. — ApCiv 0000318-28.2009.4.03.6117, 23/05/2022 · Outro
+- Homologa-se a transação apresentada pela CEF e aceita pela parte autora, com resolução do mérito nos termos do art. 487, III, "b", do CPC. Os recursos interpostos ficam prejudicados. — ApCiv 0002707-74.2008.4.03.6002, 27/04/2022 · Prejudicado
+- Homologada a transação entre as partes, com resolução do mérito, prejudicados os recursos interpostos. A CEF deve comprovar o pagamento em 15 dias, valendo a decisão como alvará judicial. — ApCiv 0002118-85.2009.4.03.6119, 20/04/2022 · Prejudicado
+- Homologada a transação com resolução do mérito, nos termos do art. 487, III, "b", do CPC. Determinada comprovação do pagamento pela CEF no prazo de 15 dias, valendo a decisão como alvará judicial. — ApCiv 0007127-77.2008.4.03.6114, 20/04/2022 · Outro
+- Homologada a transação celebrada entre as partes, com extinção do processo com resolução do mérito e recursos prejudicados. A CEF deve comprovar o pagamento no prazo de 15 dias, e a decisão vale como alvará judicial. — ApCiv 0022677-23.2009.4.03.6100, 20/04/2022 · Prejudicado
+
+## Homologação de acordo entre autor e Caixa Econômica Federal (16)
+- Homologada a transação entre as partes, com resolução do mérito, prejudicados os recursos interpostos. A CEF deve comprovar o pagamento no prazo de quinze dias, e a decisão vale como alvará judicial. — ApCiv 0000498-71.2009.4.03.6108, 27/11/2023 · Prejudicado
+- Homologada a transação com concordância da parte autora, resolvido o mérito e prejudicados os recursos. A CEF deve comprovar o pagamento em 15 dias, e a decisão vale como alvará. — ApCiv 0010924-46.2008.4.03.6119, 21/11/2023 · Prejudicado
+- Homologada a transação com pagamento em quinze dias úteis, prejudicados os recursos interpostos. A decisão homologatória vale como alvará judicial. — ApCiv 0005843-92.2007.4.03.6106, 13/09/2023 · Prejudicado
+- Homologada a transação com resolução do mérito, prejudicados os recursos interpostos. Pagamento a ser comprovado em quinze dias, valendo a decisão como alvará judicial. — ApCiv 0007454-93.2010.4.03.6100, 06/09/2023 · Prejudicado
+- Homologada a transação entre as partes, com resolução do mérito nos termos do art. 487, III, "b", do CPC. Recurso pendente declarado prejudicado. A decisão homologatória vale como alvará judicial. — ApCiv 0003832-43.2010.4.03.6120, 12/06/2023 · Prejudicado
+- Homologada a transação com resolução do mérito, nos termos do art. 487, III, "b", do CPC, com prejuízo dos recursos interpostos. A decisão homologatória serve como alvará judicial, com prazo de 15 dias para comprovação do pagamento. — ApCiv 0001315-53.2009.4.03.6103, 09/05/2023 · Prejudicado
+- Homologada a transação e extinto o processo com resolução de mérito. Pagamento a ser comprovado em 15 dias, valendo a decisão como alvará. — ApCiv 0007882-49.2009.4.03.6120, 28/04/2023 · Outro
+- Homologada a transação entre as partes, com resolução do mérito, prejudicados os recursos interpostos. A Caixa deve comprovar o pagamento no prazo de quinze dias. — ApCiv 0028103-50.2008.4.03.6100, 24/04/2023 · Prejudicado
+- A transação apresentada pela CEF e aceita pela parte autora é homologada, com resolução do mérito por reconhecimento da transação. Os recursos pendentes ficam prejudicados. — ApCiv 0005528-67.2008.4.03.6126, 07/11/2022 · Prejudicado
+- Homologada a transação com resolução do mérito, nos termos do art. 487, III, "b", do CPC, com prejuízo dos recursos interpostos. A decisão homologatória vale como alvará judicial. — ApCiv 0002583-87.2010.4.03.6110, 08/09/2022 · Prejudicado
+- Homologada a transação apresentada pela CEF e aceita pela parte autora, com resolução do mérito. Prejudicados os recursos interpostos. O pagamento deve ser comprovado no prazo de 15 dias. — ApCiv 0017365-64.2008.4.03.6112, 06/07/2022 · Prejudicado
+- Homologada a transação entre as partes, com resolução do mérito, prejudicados os recursos interpostos. Pagamento a ser comprovado pela Caixa no prazo de 15 dias, valendo a decisão como alvará judicial. — ApCiv 0000261-73.2010.4.03.6117, 30/06/2022 · Prejudicado
+- Homologada a transação com concordância da parte autora. Pagamento a ser comprovado pela CEF em 15 dias. Recursos prejudicados. — ApCiv 0034517-64.2008.4.03.6100, 03/06/2022 · Prejudicado
+- Homologada a transação com resolução do mérito, com prejuízo dos recursos interpostos. Prazo de quinze dias úteis para pagamento, com comprovação nos autos. — ApCiv 0008398-14.2009.4.03.6106, 23/05/2022 · Prejudicado
+- Homologada a transação, com resolução do mérito nos termos do art. 487, III, "b", do CPC. Pagamento deve ocorrer em 15 dias úteis a contar da homologação, com comprovação em 15 dias. A decisão vale como alvará judicial. — ApCiv 0009350-81.2009.4.03.6109, 23/05/2022 · Prejudicado
+- Homologada a transação proposta pela CEF e aceita pela parte autora, com resolução do mérito e prejuízo dos recursos interpostos. Pagamento a ser comprovado em 15 dias. — ApCiv 0011186-93.2008.4.03.6119, 13/05/2022 · Prejudicado
+
+## Homologação de acordo com pagamento pela CEF em 15 dias úteis (14)
+- Homologada a transação entre as partes, com resolução do mérito nos termos do art. 487, III, "b", do CPC. Recursos prejudicados. A CEF deve comprovar o pagamento em 15 dias, e a decisão vale como alvará judicial. — ApCiv 0002257-33.2006.4.03.6122, 27/02/2024 · Prejudicado
+- Homologada a transação com resolução do mérito, prejudicados os recursos interpostos. A CEF deve comprovar o pagamento em 15 dias, e a decisão vale como alvará judicial. — ApCiv 0011437-08.2007.4.03.6100, 06/02/2024 · Prejudicado
+- Homologada a transação com resolução do mérito, nos termos do art. 487, III, "b", do CPC. Recurso prejudicado em razão do acordo. — ApCiv 0004683-52.2009.4.03.6109, 27/06/2023 · Prejudicado
+- Homologada a transação aceita pelas partes, com resolução do mérito e recursos prejudicados. A CEF deve comprovar o pagamento em 15 dias, valendo a decisão como alvará judicial. — ApCiv 0004906-91.2007.4.03.6103, 06/12/2022 · Prejudicado
+- Homologada a transação com aceitação da parte autora, resolvendo-se o mérito nos termos do art. 487, III, "b", do CPC. Recursos pendentes declarados prejudicados. — ApCiv 0009298-40.2008.4.03.6103, 30/11/2022 · Prejudicado
+- Homologa-se a transação apresentada pela CEF e aceita pela parte autora, com resolução do mérito nos termos do art. 487, III, "b", do CPC. Os recursos interpostos ficam prejudicados. — ApCiv 0002345-15.2008.4.03.6118, 07/11/2022 · Prejudicado
+- Homologada a transação, com resolução do mérito nos termos do art. 487, III, "b", do CPC. Recursos pendentes prejudicados. A CEF deve comprovar o pagamento em 15 dias. — ApCiv 0000856-42.2010.4.03.6127, 16/09/2022 · Prejudicado
+- Homologa-se a transação aceita pelas partes, com resolução do mérito e prejudicados os recursos. A CEF deve comprovar o pagamento em 15 dias. — ApCiv 0000354-06.2009.4.03.6106, 10/08/2022 · Prejudicado
+- Homologada a transação, com resolução do mérito nos termos do art. 487, III, "b", do CPC. Recurso prejudicado. Decisão homologatória vale como alvará judicial. — ApCiv 0005633-44.2008.4.03.6126, 12/07/2022 · Prejudicado
+- Homologada a transação proposta pela CEF e aceita pela parte autora, com resolução do mérito e recursos prejudicados. A decisão vale como alvará judicial e a CEF deve comprovar o pagamento em 15 dias. — ApCiv 0007875-67.2007.4.03.6107, 23/05/2022 · Prejudicado
+- Homologada a transação entre as partes, com resolução do mérito nos termos do art. 487, III, "b", do CPC. Recursos prejudicados. A decisão homologatória vale como alvará judicial. — ApCiv 0001468-63.2008.4.03.6122, 13/05/2022 · Prejudicado
+- Homologada a transação proposta pela CEF e aceita pela parte autora, com resolução do mérito. Pagamento a ser comprovado em 15 dias, valendo a decisão como alvará judicial. — ApCiv 0009122-34.2008.4.03.6112, 10/05/2022 · Outro
+- Homologada a transação, com resolução do mérito, prejudicados os recursos interpostos. A CEF deve comprovar o pagamento em 15 dias, e a decisão vale como alvará judicial. — ApCiv 0000220-25.2009.4.03.6123, 10/05/2022 · Prejudicado
+- Homologada a transação entre as partes, com resolução do mérito. Prejudicados os recursos interpostos. A decisão homologatória vale como alvará judicial. — ApCiv 0005436-89.2008.4.03.6126, 27/04/2022 · Prejudicado
+
 ## Ação de indenização por vícios de construção em empreendimento do Minha Casa Minha Vida (14)
 - A inicial que descreve o empreendimento e os vícios construtivos comuns às moradias não é inepta, e a especificação de danos por unidade pode ocorrer na instrução. Empreendimento entregue há anos, com vícios não resolvidos, demonstra interesse de agir; a extinção sem mérito é prematura. — ApCiv 5000647-20.2020.4.03.6003, 25/10/2023 · Provido
 - A inicial que descreve o empreendimento e os vícios construtivos comuns às moradias não é inepta, pois a individualização dos danos pode ocorrer na instrução. Empreendimento entregue há anos, com vícios ainda discutidos, demonstra interesse processual; extinção sem mérito é prematura. — ApCiv 5000639-43.2020.4.03.6003, 25/10/2023 · Provido
@@ -69,29 +148,43 @@ Gerado do índice dos julgados do Relator (543 julgados, 379 assuntos). Teses re
 - Não é inepta a inicial que descreve o empreendimento e vícios construtivos comuns às moradias, podendo a individualização dos danos ser apurada na instrução. O decurso do tempo e problemas não resolvidos configuram interesse de agir, sendo prematura a extinção sem resolução do mérito. — ApCiv 5000632-17.2021.4.03.6003, 25/10/2023 · Provido
 -  — ApCiv 5000684-76.2022.4.03.6003, 11/10/2023 · 
 
-## Homologação de acordo entre autora e CEF com pagamento em 15 dias úteis (10)
-- Homologada a transação apresentada pela CEF e aceita pela parte autora, com resolução do mérito e recursos prejudicados. A CEF deve comprovar o pagamento em 15 dias. — ApCiv 0010629-60.2008.4.03.6102, 11/12/2023 · Prejudicado
-- Homologada a transação entre as partes, com resolução do mérito e prejuízo dos recursos interpostos. A decisão homologatória vale como alvará judicial, com comprovação do pagamento em 15 dias. — ApCiv 0008030-15.2008.4.03.6114, 06/11/2023 · Prejudicado
-- Homologada a transação entre as partes, com resolução do mérito por reconhecimento da procedência do pedido. Prejudicados os recursos interpostos. A decisão homologatória serve como alvará judicial. — ApCiv 0013331-70.2008.4.03.6104, 13/09/2023 · Prejudicado
-- Homologada a transação entre as partes, com resolução do mérito por reconhecimento da procedência do pedido. Recursos pendentes ficam prejudicados. A CEF deve comprovar o pagamento em 15 dias. — ApCiv 0004502-22.2007.4.03.6109, 29/03/2023 · Prejudicado
-- Homologada a transação entre as partes, com resolução do mérito e prejudicados os recursos. A CEF deve comprovar o pagamento em 15 dias, e a decisão vale como alvará judicial. — ApCiv 0012354-72.2008.4.03.6106, 13/02/2023 · Prejudicado
-- Homologada a transação proposta pela CEF e aceita pela parte autora, com resolução do mérito e prejuízo dos recursos interpostos. A CEF deve comprovar o pagamento no prazo fixado. — ApCiv 0002386-64.2008.4.03.6123, 24/01/2023 · Prejudicado
-- Havendo proposta de acordo pela CEF e concordância da parte autora, a transação é homologada e o mérito é resolvido, com recursos prejudicados. A decisão homologatória serve como alvará judicial. — ApCiv 0007555-31.2009.4.03.6112, 20/09/2022 · Prejudicado
-- Homologada a transação com concordância da parte autora, resolvendo-se o mérito e prejudicados os recursos. A CEF deve comprovar o pagamento em 30 dias, e a decisão vale como alvará judicial. — ApCiv 0009435-29.2007.4.03.6112, 02/09/2022 · Prejudicado
-- Homologada a transação com resolução do mérito, por reconhecimento da procedência do pedido. Prejudicados os recursos interpostos. Decisão homologatória valida como alvará judicial. — ApCiv 0018997-28.2008.4.03.6112, 01/09/2022 · Prejudicado
-- Homologada a transação proposta pela CEF e aceita pela parte autora, com resolução do mérito e prejudicados os recursos. Pagamento deve ser comprovado no prazo de 15 dias. — ApCiv 0000026-34.2009.4.03.6120, 01/08/2022 · Prejudicado
+## Homologação de transação em apelação cível com extinção do processo (12)
+- Celebrada transação quanto ao objeto da ação, o processo é extinto com resolução do mérito, com homologação do acordo. O recurso fica prejudicado. — ApCiv 0003523-74.2009.4.03.6114, 20/03/2023 · Prejudicado
+- Celebrada transação pelas partes, com poderes para tanto, a transação é homologada e o processo extinto com resolução do mérito, nos termos do artigo 487, III, b, do CPC. O recurso fica prejudicado. — ApCiv 0009509-17.2010.4.03.6100, 26/01/2023 · Prejudicado
+- Celebrada transação entre as partes quanto ao objeto da ação, a transação é homologada e o processo é extinto com resolução do mérito, ficando prejudicado o recurso. — ApCiv 0012495-91.2008.4.03.6106, 13/12/2022 · Prejudicado
+- Celebrada transação que põe fim à controvérsia, homologa-se o acordo e julga-se extinto o processo com resolução do mérito, nos termos do artigo 487, III, b, do CPC, prejudicado o recurso. — ApCiv 0010740-57.2007.4.03.6109, 25/07/2022 · Prejudicado
+-  — ApCiv 0009302-26.2008.4.03.6120, 26/05/2022 · 
+- Celebrada transação quanto ao objeto da ação, homologa-se o acordo e extingue-se o processo com resolução do mérito, com o recurso prejudicado. — ApCiv 0010330-29.2008.4.03.6120, 20/05/2022 · Prejudicado
+- Celebrada transação quanto ao objeto da ação, ela é homologada e o processo é extinto com resolução do mérito, ficando prejudicado o recurso. — ApCiv 0011642-82.2008.4.03.6106, 09/05/2022 · Prejudicado
+- Celebrada transação quanto ao objeto da ação, o processo é extinto com resolução do mérito por homologação do acordo, nos termos do artigo 487, III, b, do Código de Processo Civil. O recurso fica prejudicado. — ApCiv 0008381-37.2007.4.03.6109, 05/05/2022 · Prejudicado
+- Celebrada transação pelas partes, ela é homologada e o processo é extinto com resolução do mérito, nos termos do artigo 487, III, b, do CPC. O recurso fica prejudicado. — ApCiv 0014070-37.2008.4.03.6106, 05/05/2022 · Prejudicado
+- Celebrada transação quanto ao objeto da ação, o juízo a homologa e extingue o processo com resolução do mérito, nos termos do artigo 487, III, b, do CPC, ficando prejudicado o recurso. — ApCiv 0002468-13.2008.4.03.6118, 05/05/2022 · Prejudicado
+- Transação celebrada pelas partes, noticiada nos autos, põe fim à controvérsia. Homologa-se o acordo e extingue-se o processo com resolução do mérito, prejudicado o recurso. — ApCiv 0005279-85.2008.4.03.6104, 07/03/2022 · Prejudicado
+- Celebrada transação quanto ao objeto da ação, o juízo homologa o acordo e extingue o processo com resolução do mérito. O recurso fica prejudicado. — ApCiv 0009414-91.2009.4.03.6109, 07/03/2022 · Prejudicado
 
-## Homologação de acordo entre autor e Caixa Econômica Federal (10)
-- Homologada a transação entre as partes, com resolução do mérito, prejudicados os recursos interpostos. A CEF deve comprovar o pagamento no prazo de quinze dias, e a decisão vale como alvará judicial. — ApCiv 0000498-71.2009.4.03.6108, 27/11/2023 · Prejudicado
-- Homologada a transação com concordância da parte autora, resolvido o mérito e prejudicados os recursos. A CEF deve comprovar o pagamento em 15 dias, e a decisão vale como alvará. — ApCiv 0010924-46.2008.4.03.6119, 21/11/2023 · Prejudicado
-- Homologada a transação com pagamento em quinze dias úteis, prejudicados os recursos interpostos. A decisão homologatória vale como alvará judicial. — ApCiv 0005843-92.2007.4.03.6106, 13/09/2023 · Prejudicado
-- Homologada a transação com resolução do mérito, prejudicados os recursos interpostos. Pagamento a ser comprovado em quinze dias, valendo a decisão como alvará judicial. — ApCiv 0007454-93.2010.4.03.6100, 06/09/2023 · Prejudicado
-- Homologada a transação entre as partes, com resolução do mérito nos termos do art. 487, III, "b", do CPC. Recurso pendente declarado prejudicado. A decisão homologatória vale como alvará judicial. — ApCiv 0003832-43.2010.4.03.6120, 12/06/2023 · Prejudicado
-- Homologada a transação com resolução do mérito, nos termos do art. 487, III, "b", do CPC, com prejuízo dos recursos interpostos. A decisão homologatória serve como alvará judicial, com prazo de 15 dias para comprovação do pagamento. — ApCiv 0001315-53.2009.4.03.6103, 09/05/2023 · Prejudicado
-- Homologada a transação e extinto o processo com resolução de mérito. Pagamento a ser comprovado em 15 dias, valendo a decisão como alvará. — ApCiv 0007882-49.2009.4.03.6120, 28/04/2023 · Outro
-- Homologada a transação entre as partes, com resolução do mérito, prejudicados os recursos interpostos. A Caixa deve comprovar o pagamento no prazo de quinze dias. — ApCiv 0028103-50.2008.4.03.6100, 24/04/2023 · Prejudicado
-- A transação apresentada pela CEF e aceita pela parte autora é homologada, com resolução do mérito por reconhecimento da transação. Os recursos pendentes ficam prejudicados. — ApCiv 0005528-67.2008.4.03.6126, 07/11/2022 · Prejudicado
-- Homologada a transação com resolução do mérito, nos termos do art. 487, III, "b", do CPC, com prejuízo dos recursos interpostos. A decisão homologatória vale como alvará judicial. — ApCiv 0002583-87.2010.4.03.6110, 08/09/2022 · Prejudicado
+## Homologação de acordo entre CEF e autora; pagamento em 15 dias úteis (11)
+- Homologada a transação entre as partes, com resolução do mérito, prejudicados os recursos interpostos. A decisão homologatória vale como alvará judicial, e a CEF deve comprovar o pagamento em 15 dias. — ApCiv 0002181-38.2008.4.03.6122, 06/02/2024 · Prejudicado
+- Homologada a transação proposta pela CEF e aceita pela parte autora, com resolução do mérito e prejuízo dos recursos. A decisão vale como alvará judicial, com comprovação do pagamento em 15 dias. — ApCiv 0018094-90.2008.4.03.6112, 12/01/2024 · Prejudicado
+- Acordo homologado por transação, com resolução do mérito nos termos do artigo 487, III, "b", do CPC. Recursos pendentes declarados prejudicados. A CEF deve comprovar o pagamento em 15 dias. — ApCiv 0014963-17.2006.4.03.6100, 09/03/2023 · Prejudicado
+- Homologada a transação com resolução de mérito, prejudicados os recursos. A Caixa deve comprovar o pagamento em 15 dias, e a decisão vale como alvará judicial. — ApCiv 0000049-80.2009.4.03.6119, 24/02/2023 · Prejudicado
+- Havendo proposta de acordo da CEF com concordância da parte autora, a transação é homologada e o mérito resolvido, com prejudicado o recurso interposto. A decisão homologatória vale como alvará judicial. — ApCiv 0003542-41.2009.4.03.6127, 06/12/2022 · Prejudicado
+- Homologa-se a transação com resolução de mérito quando as partes concordam com a proposta, prejudicados os recursos interpostos. A decisão homologatória vale como alvará judicial. — ApCiv 0000467-48.2009.4.03.6109, 07/11/2022 · Prejudicado
+- Homologada a transação aceita pelas partes, com resolução do mérito e recursos prejudicados. A CEF deve comprovar o pagamento em 15 dias; a decisão vale como alvará judicial. — ApCiv 0012283-61.2008.4.03.6109, 24/06/2022 · Prejudicado
+- Homologada a transação apresentada pela CEF e aceita pela parte autora, com resolução do mérito. Recursos pendentes ficam prejudicados. A CEF deve comprovar o pagamento em 15 dias. — ApCiv 0001842-93.2009.4.03.6106, 23/05/2022 · Prejudicado
+- A proposta de acordo apresentada pela CEF e aceita pela parte autora é homologada, com resolução do mérito por transação. Recurso prejudicado. A decisão homologatória vale como alvará judicial. — ApCiv 0016449-36.2008.4.03.6110, 23/05/2022 · Prejudicado
+- Homologada a transação apresentada pela CEF e aceita pela parte autora, com resolução do mérito. Os recursos interpostos ficam prejudicados, e a decisão homologatória vale como alvará judicial. — ApCiv 0012315-66.2008.4.03.6109, 13/05/2022 · Prejudicado
+- Homologada a transação entre as partes, com resolução do mérito nos termos do art. 487, III, "b", do CPC, e recursos prejudicados. A CEF deve comprovar o pagamento em 15 dias, valendo a decisão como alvará judicial. — ApCiv 0010216-93.2008.4.03.6119, 10/05/2022 · Prejudicado
+
+## Homologação de acordo com pagamento pela CEF em quinze dias úteis (9)
+- Homologada a transação entre as partes, com resolução do mérito nos termos do art. 487, III, "b", do CPC. Recursos pendentes prejudicados. A CEF deve comprovar o pagamento em quinze dias. — ApCiv 0013450-25.2008.4.03.6106, 29/02/2024 · Prejudicado
+- Homologada a transação, com resolução do mérito pelo art. 487, III, "b", do CPC, e recursos prejudicados. A CEF deve comprovar o pagamento em quinze dias; a decisão vale como alvará. — ApCiv 0000660-48.2009.4.03.6114, 11/12/2023 · Prejudicado
+- Homologada a transação com resolução do mérito, prejudicados os recursos. A CEF deve comprovar o pagamento em quinze dias, e a decisão vale como alvará judicial. — ApCiv 0000710-13.2010.4.03.6123, 07/11/2022 · Prejudicado
+- Homologada a transação apresentada pela CEF e aceita pela parte autora, com resolução do mérito e prejudicados os recursos. A decisão vale como alvará judicial e a CEF deve comprovar o pagamento em quinze dias. — ApCiv 0009424-81.2008.4.03.6106, 07/11/2022 · Prejudicado
+- Homologada a transação apresentada pela CEF e aceita pela parte autora, com resolução do mérito. Recursos pendentes ficam prejudicados e a decisão vale como alvará judicial. — ApCiv 0001800-44.2010.4.03.6127, 09/08/2022 · Prejudicado
+- Havendo concordância da parte autora com a proposta da CEF, a transação é homologada com resolução do mérito. O pagamento deve ser comprovado no prazo de quinze dias, valendo a decisão como alvará judicial. — ApCiv 0003971-72.2008.4.03.6117, 14/06/2022 · Outro
+- Homologada a transação com resolução do mérito, prejudicados os recursos interpostos. A decisão homologatória serve como alvará judicial, e a CEF deve comprovar o pagamento em quinze dias. — ApCiv 0002648-94.2010.4.03.6106, 23/05/2022 · Prejudicado
+- Homologada a transação, com resolução do mérito por acordo. O pagamento deve ser comprovado pela CEF em quinze dias, e a decisão vale como alvará judicial. — ApCiv 0009070-65.2008.4.03.6103, 23/05/2022 · Prejudicado
+- Homologada a transação entre as partes, com resolução do mérito, nos termos do art. 487, III, "b", do CPC. Recursos prejudicados. A decisão homologatória vale como alvará judicial, e a CEF deve comprovar o pagamento em quinze dias. — ApCiv 0000180-24.2010.4.03.6118, 10/05/2022 · Prejudicado
 
 ## Agravo de instrumento contra decisão que defere perícia técnica em ação de vícios construtivos (MCMV) (8)
 - Não cabe agravo de instrumento contra decisão que defere perícia técnica, por não constar do rol do artigo 1.015 do CPC e por não haver urgência ou risco de inutilidade do julgamento na apelação. No mais, nega-se provimento ao agravo. — AI 5028294-44.2026.4.03.0000, 15/09/2026 · Parcialmente provido
@@ -105,41 +198,68 @@ Gerado do índice dos julgados do Relator (543 julgados, 379 assuntos). Teses re
 - Não cabe agravo de instrumento contra decisão que defere perícia técnica, por não constar do rol do artigo 1.015 do CPC e por inexistir urgência ou risco de inutilidade do julgamento na apelação. O recurso não foi conhecido quanto a esse ponto e, no mais, foi negado provimento.</tese>
 <parameter name="resultado">Desprovido — AI 5000460-63.2026.4.03.0001, 31/08/2026 · 
 
-## Homologação de acordo com pagamento pela CEF em 15 dias úteis (8)
-- Homologada a transação entre as partes, com resolução do mérito nos termos do art. 487, III, "b", do CPC. Recursos prejudicados. A CEF deve comprovar o pagamento em 15 dias, e a decisão vale como alvará judicial. — ApCiv 0002257-33.2006.4.03.6122, 27/02/2024 · Prejudicado
-- Homologada a transação com resolução do mérito, prejudicados os recursos interpostos. A CEF deve comprovar o pagamento em 15 dias, e a decisão vale como alvará judicial. — ApCiv 0011437-08.2007.4.03.6100, 06/02/2024 · Prejudicado
-- Homologada a transação com resolução do mérito, nos termos do art. 487, III, "b", do CPC. Recurso prejudicado em razão do acordo. — ApCiv 0004683-52.2009.4.03.6109, 27/06/2023 · Prejudicado
-- Homologada a transação aceita pelas partes, com resolução do mérito e recursos prejudicados. A CEF deve comprovar o pagamento em 15 dias, valendo a decisão como alvará judicial. — ApCiv 0004906-91.2007.4.03.6103, 06/12/2022 · Prejudicado
-- Homologada a transação com aceitação da parte autora, resolvendo-se o mérito nos termos do art. 487, III, "b", do CPC. Recursos pendentes declarados prejudicados. — ApCiv 0009298-40.2008.4.03.6103, 30/11/2022 · Prejudicado
-- Homologa-se a transação apresentada pela CEF e aceita pela parte autora, com resolução do mérito nos termos do art. 487, III, "b", do CPC. Os recursos interpostos ficam prejudicados. — ApCiv 0002345-15.2008.4.03.6118, 07/11/2022 · Prejudicado
-- Homologada a transação, com resolução do mérito nos termos do art. 487, III, "b", do CPC. Recursos pendentes prejudicados. A CEF deve comprovar o pagamento em 15 dias. — ApCiv 0000856-42.2010.4.03.6127, 16/09/2022 · Prejudicado
-- Homologa-se a transação aceita pelas partes, com resolução do mérito e prejudicados os recursos. A CEF deve comprovar o pagamento em 15 dias. — ApCiv 0000354-06.2009.4.03.6106, 10/08/2022 · Prejudicado
-
-## Homologação de transação em apelação cível; extinção com resolução do mérito (8)
-- Celebrada transação quanto ao objeto da ação, ela é homologada e o processo é extinto com resolução do mérito, nos termos do artigo 487, III, b, do CPC. O recurso fica prejudicado. — ApCiv 0000825-77.2009.4.03.6120, 23/03/2023 · Prejudicado
-- Havendo transação entre as partes que põe fim à controvérsia, homologa-se o acordo e extingue-se o processo com resolução do mérito, nos termos do artigo 487, III, b, do CPC, ficando prejudicado o recurso. — ApCiv 0000239-19.2009.4.03.6127, 21/03/2023 · Prejudicado
-- A transação firmada pelas partes, com poderes para tanto, é homologada. O processo é extinto com resolução do mérito, nos termos do artigo 487, III, b, do CPC, e o recurso fica prejudicado. — ApCiv 0012682-96.2008.4.03.6107, 24/01/2023 · Prejudicado
-- Celebrada transação pelas partes quanto ao objeto da ação, homologa-se o acordo e extingue-se o processo com resolução do mérito, nos termos do artigo 487, III, b, do CPC, com recurso prejudicado. — ApCiv 0016589-70.2008.4.03.6110, 19/01/2023 · Prejudicado
-- As partes celebraram transação quanto ao objeto da ação, pondo fim à controvérsia. Homologado o acordo, o processo é extinto com resolução do mérito, ficando prejudicado o recurso. — ApCiv 0005752-26.2012.4.03.6106, 16/12/2022 · Prejudicado
-- Celebrada transação quanto ao objeto da ação, o processo é extinto com resolução do mérito, nos termos do art. 487, III, b, do CPC, e o recurso fica prejudicado. — ApCiv 0008431-85.2010.4.03.6100, 28/10/2022 · Prejudicado
-- Celebrada transação quanto ao objeto da ação, ela é homologada e o processo é extinto com resolução do mérito, nos termos do artigo 487, III, b, do CPC. O recurso fica prejudicado. — ApCiv 0000739-51.2009.4.03.6106, 30/09/2022 · Prejudicado
-- Celebrada transação quanto ao objeto da ação, o juízo homologa o acordo e extingue o processo com resolução do mérito, com prejuízo do recurso. Habilitação de sucessores deferida nos termos do artigo 110 do CPC. — ApCiv 0001652-33.2009.4.03.6106, 13/09/2022 · Prejudicado
-
-## Homologação de acordo entre CEF e autora; pagamento em 15 dias úteis (6)
-- Homologada a transação entre as partes, com resolução do mérito, prejudicados os recursos interpostos. A decisão homologatória vale como alvará judicial, e a CEF deve comprovar o pagamento em 15 dias. — ApCiv 0002181-38.2008.4.03.6122, 06/02/2024 · Prejudicado
-- Homologada a transação proposta pela CEF e aceita pela parte autora, com resolução do mérito e prejuízo dos recursos. A decisão vale como alvará judicial, com comprovação do pagamento em 15 dias. — ApCiv 0018094-90.2008.4.03.6112, 12/01/2024 · Prejudicado
-- Acordo homologado por transação, com resolução do mérito nos termos do artigo 487, III, "b", do CPC. Recursos pendentes declarados prejudicados. A CEF deve comprovar o pagamento em 15 dias. — ApCiv 0014963-17.2006.4.03.6100, 09/03/2023 · Prejudicado
-- Homologada a transação com resolução de mérito, prejudicados os recursos. A Caixa deve comprovar o pagamento em 15 dias, e a decisão vale como alvará judicial. — ApCiv 0000049-80.2009.4.03.6119, 24/02/2023 · Prejudicado
-- Havendo proposta de acordo da CEF com concordância da parte autora, a transação é homologada e o mérito resolvido, com prejudicado o recurso interposto. A decisão homologatória vale como alvará judicial. — ApCiv 0003542-41.2009.4.03.6127, 06/12/2022 · Prejudicado
-- Homologa-se a transação com resolução de mérito quando as partes concordam com a proposta, prejudicados os recursos interpostos. A decisão homologatória vale como alvará judicial. — ApCiv 0000467-48.2009.4.03.6109, 07/11/2022 · Prejudicado
-
-## Homologação de acordo entre autor e CEF com pagamento em 15 dias úteis (6)
+## Homologação de acordo entre autor e CEF com pagamento em 15 dias úteis (8)
 - Homologa-se a transação apresentada pela CEF e aceita pela parte autora, com resolução do mérito. Os recursos interpostos ficam prejudicados. — ApCiv 0005614-35.2008.4.03.6127, 31/01/2024 · Prejudicado
 - Homologada a transação entre as partes, com resolução do mérito e prejudicados os recursos interpostos. O pagamento deve ser comprovado no prazo de 15 dias e a decisão vale como alvará judicial. — ApCiv 0005297-40.2007.4.03.6105, 12/12/2023 · Prejudicado
 - Homologada a transação entre as partes, com extinção do processo com resolução do mérito e recursos prejudicados. A decisão homologatória vale como alvará judicial, e a CEF deve comprovar o pagamento. — ApCiv 0016551-58.2008.4.03.6110, 24/11/2022 · Prejudicado
 - Homologada a transação aceita pelas partes, com resolução do mérito e prejudicados os recursos interpostos. A CEF deve comprovar o pagamento em 15 dias. — ApCiv 0033165-71.2008.4.03.6100, 07/11/2022 · Prejudicado
 - Homologada a transação entre as partes, com resolução do mérito, prejudicados os recursos interpostos. A CEF deve comprovar o pagamento no prazo de quinze dias. — ApCiv 0002050-34.2010.4.03.6109, 26/08/2022 · Prejudicado
 - Acordo proposto pela CEF e aceito pela parte autora é homologado, com resolução do mérito por transação. Recursos pendentes ficam prejudicados. — ApCiv 0001119-07.2010.4.03.6117, 19/07/2022 · Prejudicado
+- Homologada a transação apresentada pela CEF e aceita pela parte autora, com resolução do mérito. Recursos pendentes ficam prejudicados. A CEF deve comprovar o pagamento no prazo fixado. — ApCiv 0039048-12.2007.4.03.6301, 23/05/2022 · Prejudicado
+- Homologada a transação entre as partes, com resolução do mérito por autocomposição. Prejudicados os recursos interpostos. A CEF deve comprovar o pagamento em quinze dias. — ApCiv 0024261-91.2010.4.03.6100, 23/05/2022 · Prejudicado
+
+## Homologação de acordo entre autor e CEF com pagamento em quinze dias úteis (8)
+- Homologada a transação aceita pelas partes, com resolução do mérito nos termos do art. 487, III, "b", do CPC. Recursos pendentes ficam prejudicados. — ApCiv 0007172-76.2011.4.03.6114, 21/11/2023 · Prejudicado
+- Homologada a transação apresentada pela CEF e aceita pela parte autora, com resolução do mérito e prejudicado o recurso. O pagamento deve ocorrer em quinze dias úteis, com comprovação nos autos. — ApCiv 0006041-45.2010.4.03.6100, 09/11/2023 · Prejudicado
+- Homologada a transação entre as partes, com resolução do mérito nos termos do art. 487, III, "b", do CPC. Prejudicado o recurso interposto. A decisão homologatória serve como alvará judicial. — ApCiv 0017254-80.2008.4.03.6112, 06/11/2023 · Prejudicado
+- Homologada a transação entre as partes, com resolução do mérito nos termos do art. 487, III, "b", do CPC. Recursos prejudicados. Pagamento deve ser comprovado no prazo de quinze dias. — ApCiv 0005274-94.2008.4.03.6126, 02/08/2023 · Prejudicado
+- Homologada a transação, com resolução do mérito nos termos do art. 487, III, "b", do CPC. Recursos pendentes prejudicados. A decisão homologatória vale como alvará judicial. — ApCiv 0018854-39.2008.4.03.6112, 12/06/2023 · Prejudicado
+- Homologada a transação proposta pela CEF e aceita pela parte autora, com resolução do mérito. A CEF deve comprovar o pagamento em quinze dias. A decisão homologatória vale como alvará judicial. — ApCiv 0000371-13.2008.4.03.6127, 10/05/2022 · Outro
+- Homologada a transação, com resolução do mérito nos termos do art. 487, III, "b", do CPC. Pagamento a ser comprovado em quinze dias, valendo a decisão como alvará judicial. — ApCiv 0003762-49.2007.4.03.6114, 20/04/2022 · Prejudicado
+- Homologada a transação entre as partes, com resolução do mérito nos termos do art. 487, III, "b", do CPC. Recursos interpostos ficam prejudicados. A decisão homologatória vale como alvará judicial. — ApCiv 0024020-54.2009.4.03.6100, 20/04/2022 · Prejudicado
+
+## Homologação de acordo entre parte autora e CEF com pagamento em 15 dias úteis (7)
+- Homologada a transação entre as partes, com resolução do mérito e prejudicado o recurso interposto. A CEF deve comprovar o pagamento em 15 dias, e a decisão vale como alvará judicial. — ApCiv 0000412-88.2009.4.03.6112, 14/02/2024 · Prejudicado
+- Homologada a transação apresentada pela CEF e aceita pela parte autora, com resolução do mérito, prejudicados os recursos. A decisão homologatória vale como alvará judicial. — ApCiv 0002571-76.2010.4.03.6109, 11/12/2023 · Prejudicado
+- Homologa-se a transação aceita pelas partes, resolvendo-se o mérito com fundamento no art. 487, III, "b", do CPC. Os recursos interpostos ficam prejudicados. — ApCiv 0001135-10.2009.4.03.6112, 07/03/2023 · Prejudicado
+- Homologada a transação com resolução do mérito, nos termos do art. 487, III, "b", do CPC. Recursos pendentes ficam prejudicados. A CEF deve comprovar o pagamento em 15 dias. — ApCiv 0015856-07.2008.4.03.6110, 13/06/2022 · Prejudicado
+- Homologada a transação entre as partes, com resolução do mérito por reconhecimento da procedência do pedido. Recursos interpostos ficam prejudicados. A decisão homologatória vale como alvará judicial. — ApCiv 0001398-60.2009.4.03.6106, 13/05/2022 · Prejudicado
+- Homologa-se a transação apresentada pela CEF e aceita pela parte autora, com resolução do mérito e prejudicado o recurso interposto. Determina-se a comprovação do pagamento no prazo de quinze dias, valendo a decisão como alvará judicial. — ApCiv 0004718-98.2007.4.03.6103, 10/05/2022 · Prejudicado
+- Homologada a transação com fundamento no art. 487, III, "b", do CPC, com prejudicialidade dos recursos interpostos. A CEF deve comprovar o pagamento em 15 dias. — ApCiv 0001315-06.2007.4.03.6109, 10/05/2022 · Prejudicado
+
+## Homologação de acordo entre autora e CEF (7)
+- Havendo proposta de acordo pela CEF e concordância expressa da parte autora, a transação é homologada e o mérito resolvido nos termos do art. 487, III, "b", do CPC. O pagamento deve ser comprovado no prazo de 15 dias. — ApCiv 0008636-91.2009.4.03.6119, 21/11/2023 · Outro
+- Homologada a transação com resolução de mérito, prejudicados os recursos interpostos. Pagamento a ser comprovado pela CEF em quinze dias, valendo a decisão como alvará judicial. — ApCiv 0001212-05.2007.4.03.6107, 06/11/2023 · Prejudicado
+- Havendo proposta de acordo com comprovação de pagamento e concordância da parte autora, o acordo é homologado e o mérito resolvido, com prejuízo dos recursos interpostos. — ApCiv 0005850-97.2010.4.03.6100, 27/02/2023 · Prejudicado
+- Homologada a transação aceita pela parte autora, com resolução do mérito, prejudicados os recursos interpostos. Pagamento a ser comprovado em 15 dias, valendo a decisão como alvará. — ApCiv 0021189-33.2009.4.03.6100, 13/06/2022 · Prejudicado
+- Homologada a transação entre as partes, com resolução do mérito e prejuízo dos recursos interpostos. A CEF deve comprovar o pagamento no prazo de 15 dias. — ApCiv 0000008-40.2009.4.03.6111, 23/05/2022 · Prejudicado
+- Homologada a transação com resolução do mérito, com pagamento pela CEF em 15 dias úteis, valendo a decisão como alvará. Recursos pendentes declarados prejudicados. — ApCiv 0002713-31.2007.4.03.6127, 23/05/2022 · Prejudicado
+- Homologada a transação proposta pela CEF e aceita pela parte autora, com pagamento em quinze dias úteis e recursos prejudicados. — ApCiv 0003080-94.2007.4.03.6114, 20/04/2022 · Prejudicado
+
+## Homologação de acordo entre autora e Caixa Econômica Federal (7)
+- Homologada a transação entre as partes, com resolução do mérito nos termos do art. 487, III, "b", do CPC. Recursos pendentes prejudicados. Comprovantes de pagamento juntados servem como alvará para levantamento. — ApCiv 0001578-14.2007.4.03.6117, 09/11/2023 · Prejudicado
+- Homologada a transação com resolução de mérito, nos termos do art. 487, III, "b", do CPC, com prejudicialidade do recurso interposto. A decisão homologatória vale como alvará judicial. — ApCiv 0010392-69.2008.4.03.6120, 19/06/2023 · Prejudicado
+- Homologada a transação apresentada pela CEF e aceita pela parte autora, com pagamento comprovado nos autos. Recurso prejudicado em razão do acordo. — ApCiv 0002188-27.2008.4.03.6123, 07/11/2022 · Prejudicado
+- Homologada a transação por manifestação de concordância da parte autora. Extingue-se o processo com resolução de mérito, com pagamento em 15 dias úteis contados da homologação. A decisão vale como alvará judicial. — ApCiv 0001014-68.2008.4.03.6127, 27/09/2022 · Prejudicado
+- Homologada a transação com resolução do mérito, com prejudicialidade dos recursos interpostos. O pagamento deve ser comprovado nos autos em 15 dias, e a decisão vale como alvará judicial. — ApCiv 0001694-33.2010.4.03.6111, 23/05/2022 · Prejudicado
+- Homologada a transação proposta pela CEF e aceita pela parte autora. Pagamento a ser comprovado em quinze dias, com decisão valendo como alvará judicial. Recursos prejudicados. — ApCiv 0014204-46.2008.4.03.6112, 23/05/2022 · Prejudicado
+- Homologada a transação aceita pelas partes, com resolução do mérito nos termos do art. 487, III, "b", do CPC. Recursos pendentes ficam prejudicados. A CEF deve comprovar o pagamento em 15 dias. — ApCiv 0000396-41.2007.4.03.6004, 10/05/2022 · Prejudicado
+
+## Homologação de acordo entre CEF e parte autora (7)
+- Homologada a transação com resolução de mérito, com pagamento em quinze dias úteis após a homologação, prejudicados os recursos interpostos. — ApCiv 0010995-21.2007.4.03.6107, 06/11/2023 · Prejudicado
+- Homologa-se a transação aceita pelas partes, com resolução do mérito nos termos do art. 487, III, "b", do CPC. Os recursos pendentes ficam prejudicados. — ApCiv 0009557-35.2008.4.03.6103, 14/03/2023 · Prejudicado
+- Homologada a transação celebrada entre as partes, com resolução do mérito nos termos do art. 487, III, "b", do CPC. Recursos interpostos ficam prejudicados. — ApCiv 0007259-98.2007.4.03.6105, 13/02/2023 · Prejudicado
+- Homologada a transação apresentada pela instituição financeira e aceita pela parte autora, com resolução do mérito e prejuízo dos recursos interpostos. O pagamento deve ser comprovado nos autos no prazo fixado. — ApCiv 0011161-80.2008.4.03.6119, 07/11/2022 · Prejudicado
+- Homologada a transação apresentada pela CEF e aceita pela parte autora, com resolução do mérito e recurso prejudicado. A CEF deve comprovar o pagamento no prazo fixado. — ApCiv 0003528-87.2009.4.03.6117, 12/09/2022 · Prejudicado
+- Homologa-se a transação com resolução do mérito, por concordância das partes. O pagamento deve ser comprovado no prazo de 15 dias, e a decisão vale como alvará judicial. — ApCiv 0001627-68.2010.4.03.6111, 21/06/2022 · Prejudicado
+- Homologa-se a transação com resolução do mérito, por reconhecimento da procedência do pedido, prejudicados os recursos. O pagamento deve ser comprovado no prazo fixado, e a decisão vale como alvará judicial. — ApCiv 0001609-47.2010.4.03.6111, 21/06/2022 · Prejudicado
+
+## Atraso na entrega de imóvel do MCMV-Entidades; lucros cessantes e dano moral (5)
+-  — ApCiv 5000915-60.2023.4.03.6006, 07/12/2026 ·  · Tema 996/STJ, Tema 971/STJ
+-  — ApCiv 5000910-38.2023.4.03.6006, 07/12/2026 ·  · Tema 996/STJ, Tema 971/STJ
+-  — ApCiv 5000821-15.2023.4.03.6006, 07/12/2026 ·  · Tema 996/STJ, Tema 971/STJ
+- No Minha Casa Minha Vida – Entidades, a CEF atua como agente operador e responde pelo atraso na entrega. A pretensão prescreve em dez anos. O prejuízo do adquirente é presumido, e considerável atraso na entrega enseja dano moral, com valor fixado por critérios de proporcionalidade. — ApCiv 5001649-23.2023.4.03.6002, 07/12/2026 · Parcialmente provido · Tema 996/STJ
+-  — ApCiv 5000938-06.2023.4.03.6006, 07/12/2026 ·  · Tema 996/STJ, Tema 971/STJ
 
 ## Ação indenizatória por vícios de construção em empreendimento MCMV; embargos de declaração rejeitados (5)
 - Embargos de declaração não servem para rediscutir o julgado com alegação de error in judicando. Inexistindo omissão, contradição ou obscuridade, rejeitam-se os embargos. O interesse de agir não se afasta pelo decurso do tempo em empreendimento entregue há anos. — ApCiv 5001856-92.2018.4.03.6003, 29/02/2024 · Embargos rejeitados
@@ -148,26 +268,40 @@ Gerado do índice dos julgados do Relator (543 julgados, 379 assuntos). Teses re
 - Embargos de declaração não se prestam à rediscussão da causa quando o acórdão enfrentou os pontos essenciais com fundamentação suficiente. Eventual error in judicando deve ser veiculado em recurso próprio. — ApCiv 5000095-21.2021.4.03.6003, 29/02/2024 · Embargos rejeitados
 - Embargos de declaração não servem para rediscutir o mérito do julgado nem para impugnar error in judicando. Acórdão que enfrenta os pontos essenciais, com fundamentação suficiente, não apresenta vício sanável na via eleita. — ApCiv 5001147-86.2020.4.03.6003, 29/02/2024 · Embargos rejeitados
 
-## Homologação de acordo com pagamento pela CEF em quinze dias úteis (5)
-- Homologada a transação entre as partes, com resolução do mérito nos termos do art. 487, III, "b", do CPC. Recursos pendentes prejudicados. A CEF deve comprovar o pagamento em quinze dias. — ApCiv 0013450-25.2008.4.03.6106, 29/02/2024 · Prejudicado
-- Homologada a transação, com resolução do mérito pelo art. 487, III, "b", do CPC, e recursos prejudicados. A CEF deve comprovar o pagamento em quinze dias; a decisão vale como alvará. — ApCiv 0000660-48.2009.4.03.6114, 11/12/2023 · Prejudicado
-- Homologada a transação com resolução do mérito, prejudicados os recursos. A CEF deve comprovar o pagamento em quinze dias, e a decisão vale como alvará judicial. — ApCiv 0000710-13.2010.4.03.6123, 07/11/2022 · Prejudicado
-- Homologada a transação apresentada pela CEF e aceita pela parte autora, com resolução do mérito e prejudicados os recursos. A decisão vale como alvará judicial e a CEF deve comprovar o pagamento em quinze dias. — ApCiv 0009424-81.2008.4.03.6106, 07/11/2022 · Prejudicado
-- Homologada a transação apresentada pela CEF e aceita pela parte autora, com resolução do mérito. Recursos pendentes ficam prejudicados e a decisão vale como alvará judicial. — ApCiv 0001800-44.2010.4.03.6127, 09/08/2022 · Prejudicado
+## Homologação de acordo entre autor e CEF; pagamento em 15 dias úteis (5)
+- Homologada a transação com resolução do mérito por reconhecimento da procedência do pedido. Pagamento em 15 dias úteis, com comprovação nos autos. Recursos prejudicados. — ApCiv 0001506-46.2010.4.03.6109, 06/11/2023 · Prejudicado
+- Homologada a transação com resolução do mérito, prejudicados os recursos interpostos. A CEF deve comprovar o pagamento em 15 dias; a decisão vale como alvará judicial. — ApCiv 0018863-98.2008.4.03.6112, 12/06/2023 · Prejudicado
+- Homologada a transação, com resolução do mérito e prejudicados os recursos. Pagamento a ser comprovado pela CEF em 15 dias. A decisão homologatória vale como alvará judicial. — ApCiv 0010537-28.2008.4.03.6120, 23/05/2023 · Prejudicado
+- Homologa-se a transação com resolução do mérito, prejudicados os recursos interpostos. A CEF deve comprovar o pagamento no prazo fixado, e a decisão homologatória vale como alvará judicial. — ApCiv 0081878-90.2007.4.03.6301, 04/07/2022 · Prejudicado
+- Homologada a transação entre as partes, com resolução do mérito por reconhecimento da transação. A CEF deve comprovar o pagamento em 15 dias. A decisão homologatória vale como alvará judicial. — ApCiv 0002732-96.2009.4.03.6117, 23/05/2022 · Prejudicado
 
-## Homologação de acordo entre autor e CEF com pagamento em quinze dias úteis (5)
-- Homologada a transação aceita pelas partes, com resolução do mérito nos termos do art. 487, III, "b", do CPC. Recursos pendentes ficam prejudicados. — ApCiv 0007172-76.2011.4.03.6114, 21/11/2023 · Prejudicado
-- Homologada a transação apresentada pela CEF e aceita pela parte autora, com resolução do mérito e prejudicado o recurso. O pagamento deve ocorrer em quinze dias úteis, com comprovação nos autos. — ApCiv 0006041-45.2010.4.03.6100, 09/11/2023 · Prejudicado
-- Homologada a transação entre as partes, com resolução do mérito nos termos do art. 487, III, "b", do CPC. Prejudicado o recurso interposto. A decisão homologatória serve como alvará judicial. — ApCiv 0017254-80.2008.4.03.6112, 06/11/2023 · Prejudicado
-- Homologada a transação entre as partes, com resolução do mérito nos termos do art. 487, III, "b", do CPC. Recursos prejudicados. Pagamento deve ser comprovado no prazo de quinze dias. — ApCiv 0005274-94.2008.4.03.6126, 02/08/2023 · Prejudicado
-- Homologada a transação, com resolução do mérito nos termos do art. 487, III, "b", do CPC. Recursos pendentes prejudicados. A decisão homologatória vale como alvará judicial. — ApCiv 0018854-39.2008.4.03.6112, 12/06/2023 · Prejudicado
+## Homologação de acordo entre autora e CEF com pagamento em quinze dias úteis (5)
+- Acordo proposto pela CEF e aceito pela parte autora é homologado, com resolução do mérito e prejudicados os recursos interpostos. A decisão homologatória vale como alvará judicial. — ApCiv 0018874-30.2008.4.03.6112, 25/09/2023 · Prejudicado
+- Homologada a transação entre as partes, com resolução do mérito nos termos do art. 487, III, "b", do CPC. Recursos interpostos ficam prejudicados. A CEF deve comprovar o pagamento no prazo fixado. — ApCiv 0002527-17.2006.4.03.6103, 30/11/2022 · Prejudicado
+- Acordo entre as partes, com concordância expressa da autora e pagamento em quinze dias úteis, é homologado com resolução do mérito. Recursos pendentes ficam prejudicados. — ApCiv 0008335-68.2009.4.03.6112, 26/08/2022 · Prejudicado
+- Homologada a transação com resolução de mérito, nos termos do art. 487, III, "b", do CPC. A CEF deve comprovar o pagamento em quinze dias, e a decisão vale como alvará judicial. — ApCiv 0002300-93.2008.4.03.6123, 18/07/2022 · Prejudicado
+- Homologada a transação entre as partes, com resolução do mérito por reconhecimento jurídico do pedido, e recursos pendentes prejudicados. A decisão vale como alvará judicial e a CEF deve comprovar o pagamento em quinze dias. — ApCiv 0000797-05.2010.4.03.6111, 02/06/2022 · Prejudicado
 
-## Homologação de acordo entre CEF e parte autora (5)
-- Homologada a transação com resolução de mérito, com pagamento em quinze dias úteis após a homologação, prejudicados os recursos interpostos. — ApCiv 0010995-21.2007.4.03.6107, 06/11/2023 · Prejudicado
-- Homologa-se a transação aceita pelas partes, com resolução do mérito nos termos do art. 487, III, "b", do CPC. Os recursos pendentes ficam prejudicados. — ApCiv 0009557-35.2008.4.03.6103, 14/03/2023 · Prejudicado
-- Homologada a transação celebrada entre as partes, com resolução do mérito nos termos do art. 487, III, "b", do CPC. Recursos interpostos ficam prejudicados. — ApCiv 0007259-98.2007.4.03.6105, 13/02/2023 · Prejudicado
-- Homologada a transação apresentada pela instituição financeira e aceita pela parte autora, com resolução do mérito e prejuízo dos recursos interpostos. O pagamento deve ser comprovado nos autos no prazo fixado. — ApCiv 0011161-80.2008.4.03.6119, 07/11/2022 · Prejudicado
-- Homologada a transação apresentada pela CEF e aceita pela parte autora, com resolução do mérito e recurso prejudicado. A CEF deve comprovar o pagamento no prazo fixado. — ApCiv 0003528-87.2009.4.03.6117, 12/09/2022 · Prejudicado
+## Homologação de acordo entre autora e CEF em apelação (5)
+- Homologada a transação com resolução do mérito, prejudicados os recursos. Pagamento em quinze dias úteis, com comprovação nos autos. — ApCiv 0083141-60.2007.4.03.6301, 13/09/2023 · Prejudicado
+- Homologa-se a transação com resolução do mérito, nos termos do art. 487, III, "b", do CPC, prejudicados os recursos interpostos. O pagamento deve ocorrer em 15 dias úteis a contar da homologação. — ApCiv 0012153-77.2008.4.03.6107, 26/07/2022 · Prejudicado
+- Homologada a transação com resolução do mérito, nos termos do art. 487, III, "b", do CPC. Recursos interpostos ficam prejudicados. A decisão homologatória vale como alvará judicial. — ApCiv 0010646-84.2008.4.03.6106, 18/07/2022 · Prejudicado
+- Homologada a transação, com resolução do mérito nos termos do art. 487, III, "b", do CPC. Recurso prejudicado. Decisão homologatória válida como alvará judicial. — ApCiv 0002064-59.2008.4.03.6118, 05/07/2022 · Prejudicado
+- Homologada a transação com concordância da parte autora. Pagamento em 15 dias úteis, com comprovação no prazo de 15 dias. Recursos prejudicados. — ApCiv 0011720-67.2008.4.03.6109, 20/04/2022 · Prejudicado
+
+## Homologação de transação entre CEF e autor em apelação (5)
+- As partes celebraram transação quanto ao objeto da ação, o que põe fim à controvérsia. A transação foi homologada, extinguindo-se o processo com resolução do mérito, e o recurso foi declarado prejudicado. — ApCiv 0052367-76.2009.4.03.6301, 31/03/2023 · Prejudicado
+- Havendo transação entre as partes quanto ao objeto da ação, homologa-se o acordo e extingue-se o processo com resolução do mérito, prejudicado o recurso. — ApCiv 0012517-52.2008.4.03.6106, 24/06/2022 · Prejudicado
+- Celebrada transação entre as partes, homologa-se o acordo e extingue-se o processo com resolução do mérito, nos termos do artigo 487, III, b, do CPC. O recurso fica prejudicado. — ApCiv 0002930-94.2008.4.03.6109, 12/05/2022 · Prejudicado
+- Celebrada transação entre as partes, ela é homologada e o processo é extinto com resolução do mérito, ficando prejudicado o recurso interposto. — ApCiv 0005966-87.2007.4.03.6107, 09/05/2022 · Prejudicado
+- Celebrada transação quanto ao objeto da ação, o processo é extinto com resolução do mérito por homologação do acordo, nos termos do artigo 487, III, b, do CPC. O recurso fica prejudicado. — ApCiv 0005044-67.2008.4.03.6121, 04/02/2022 · Prejudicado
+
+## Homologação de acordo sobre expurgos inflacionários da poupança (5)
+- Homologada a transação extrajudicial confirmada pela parte autora, com resolução do mérito nos termos do art. 487, III, "b", do CPC. Recursos pendentes ficam prejudicados. — ApCiv 0004596-27.2008.4.03.6111, 19/07/2022 · Prejudicado
+- Homologa-se a transação extrajudicial confirmada pela parte autora, com resolução do mérito nos termos do art. 487, III, "b", do CPC. Recurso interposto fica prejudicado. — ApCiv 0000002-85.2009.4.03.6126, 18/07/2022 · Prejudicado
+- Havendo acordo extrajudicial confirmado pela parte autora, homologa-se a transação e resolve-se o mérito, com prejuízo dos recursos interpostos. — ApCiv 0009143-10.2008.4.03.6112, 18/07/2022 · Prejudicado
+- Celebrado acordo extrajudicial com a CEF sobre expurgos da poupança, a transação é homologada e o mérito resolvido, com prejudicialidade do recurso. A parte autora, intimada, não se manifestou sobre sua adesão. — ApCiv 0000405-95.2010.4.03.6004, 27/06/2022 · Prejudicado
+- Homologa-se a transação extrajudicial sobre expurgos inflacionários da poupança, com resolução do mérito e prejudicados os recursos interpostos. A parte autora, intimada, não se manifestou sobre a adesão. — ApCiv 0002694-75.2009.4.03.6120, 23/05/2022 · Prejudicado
 
 ## Agravo de instrumento contra decisão que defere perícia técnica em ação de vícios construtivos em imóvel do MCMV (4)
 - Não cabe agravo de instrumento contra decisão que defere perícia técnica, por não constar do rol do artigo 1.015 do CPC e por inexistir urgência ou risco de inutilidade do julgamento na apelação. Demais alegações desprovidas. — AI 5028334-26.2026.4.03.0000, 24/09/2026 · Não conhecido · Tema 988/STJ
@@ -188,33 +322,70 @@ Gerado do índice dos julgados do Relator (543 julgados, 379 assuntos). Teses re
 - Na vigência da Lei 13.465/2017, a purgação da mora só é admissível antes da averbação da consolidação da propriedade; depois, resta ao devedor o direito de preferência. Vícios do procedimento exigem prova de prejuízo efetivo. — ApCiv 5001890-26.2022.4.03.6133, 17/08/2023 · Desprovido
 - Após a Lei 13.465/2017, a purgação da mora só é admissível antes da averbação da consolidação da propriedade; depois, resta ao devedor o direito de preferência. Nulidade do procedimento exige prova de prejuízo efetivo, e a intimação do leilão pode ser postal. — ApCiv 5003098-49.2021.4.03.6143, 25/05/2023 · Desprovido
 
-## Homologação de acordo entre autora e Caixa Econômica Federal (4)
-- Homologada a transação entre as partes, com resolução do mérito nos termos do art. 487, III, "b", do CPC. Recursos pendentes prejudicados. Comprovantes de pagamento juntados servem como alvará para levantamento. — ApCiv 0001578-14.2007.4.03.6117, 09/11/2023 · Prejudicado
-- Homologada a transação com resolução de mérito, nos termos do art. 487, III, "b", do CPC, com prejudicialidade do recurso interposto. A decisão homologatória vale como alvará judicial. — ApCiv 0010392-69.2008.4.03.6120, 19/06/2023 · Prejudicado
-- Homologada a transação apresentada pela CEF e aceita pela parte autora, com pagamento comprovado nos autos. Recurso prejudicado em razão do acordo. — ApCiv 0002188-27.2008.4.03.6123, 07/11/2022 · Prejudicado
-- Homologada a transação por manifestação de concordância da parte autora. Extingue-se o processo com resolução de mérito, com pagamento em 15 dias úteis contados da homologação. A decisão vale como alvará judicial. — ApCiv 0001014-68.2008.4.03.6127, 27/09/2022 · Prejudicado
+## Homologação de acordo entre autor e CEF, pagamento em 15 dias úteis (4)
+- Homologada a transação entre as partes, com resolução do mérito e prejudicados os recursos. A CEF deve comprovar o pagamento no prazo de 15 dias, valendo a decisão como alvará judicial. — ApCiv 0000647-31.2009.4.03.6120, 02/08/2023 · Prejudicado
+- Homologada a transação entre as partes, com resolução do mérito nos termos do art. 487, III, "b", do CPC. Recursos pendentes prejudicados. A decisão vale como alvará judicial. — ApCiv 0014006-27.2008.4.03.6106, 27/07/2023 · Prejudicado
+- Homologada a transação apresentada pela CEF e aceita pela parte autora, com resolução do mérito e recursos prejudicados. A CEF deve comprovar o pagamento em 15 dias. — ApCiv 0013883-41.2008.4.03.6102, 30/09/2022 · Prejudicado
+- Homologada a transação entre as partes, com resolução do mérito, nos termos do art. 487, III, "b", do CPC. Recursos pendentes tidos por prejudicados. A CEF deve comprovar o pagamento em 15 dias. — ApCiv 0013809-88.2007.4.03.6112, 30/05/2022 · Prejudicado
 
-## Homologação de acordo entre autora e CEF com pagamento em quinze dias úteis (4)
-- Acordo proposto pela CEF e aceito pela parte autora é homologado, com resolução do mérito e prejudicados os recursos interpostos. A decisão homologatória vale como alvará judicial. — ApCiv 0018874-30.2008.4.03.6112, 25/09/2023 · Prejudicado
-- Homologada a transação entre as partes, com resolução do mérito nos termos do art. 487, III, "b", do CPC. Recursos interpostos ficam prejudicados. A CEF deve comprovar o pagamento no prazo fixado. — ApCiv 0002527-17.2006.4.03.6103, 30/11/2022 · Prejudicado
-- Acordo entre as partes, com concordância expressa da autora e pagamento em quinze dias úteis, é homologado com resolução do mérito. Recursos pendentes ficam prejudicados. — ApCiv 0008335-68.2009.4.03.6112, 26/08/2022 · Prejudicado
-- Homologada a transação com resolução de mérito, nos termos do art. 487, III, "b", do CPC. A CEF deve comprovar o pagamento em quinze dias, e a decisão vale como alvará judicial. — ApCiv 0002300-93.2008.4.03.6123, 18/07/2022 · Prejudicado
+## Homologação de acordo entre autor e Caixa; pagamento em 15 dias úteis (4)
+- Homologada a transação entre as partes, com resolução do mérito por reconhecimento da transação. Recursos pendentes ficam prejudicados. A decisão homologatória vale como alvará judicial. — ApCiv 0005860-37.2007.4.03.6104, 27/06/2023 · Prejudicado
+- Homologada a transação entre as partes, com resolução do mérito nos termos do art. 487, III, "b", do CPC, e prejudicados os recursos interpostos. A decisão homologatória serve como alvará judicial. — ApCiv 0010962-55.2008.4.03.6120, 18/07/2022 · Prejudicado
+- Homologada a transação entre as partes, com resolução do mérito e prejudicados os recursos interpostos. A Caixa deve comprovar o pagamento no prazo de 15 dias, e a decisão vale como alvará judicial. — ApCiv 0002625-06.2010.4.03.6121, 27/04/2022 · Outro
+- Homologada a transação entre as partes, com resolução do mérito por acordo e prejudicados os recursos interpostos. A Caixa deve comprovar o pagamento em 15 dias, e a decisão vale como alvará judicial. — ApCiv 0012534-85.2008.4.03.6107, 24/03/2022 · Prejudicado
 
-## Homologação de transação em apelação cível com extinção do processo (4)
-- Celebrada transação quanto ao objeto da ação, o processo é extinto com resolução do mérito, com homologação do acordo. O recurso fica prejudicado. — ApCiv 0003523-74.2009.4.03.6114, 20/03/2023 · Prejudicado
-- Celebrada transação pelas partes, com poderes para tanto, a transação é homologada e o processo extinto com resolução do mérito, nos termos do artigo 487, III, b, do CPC. O recurso fica prejudicado. — ApCiv 0009509-17.2010.4.03.6100, 26/01/2023 · Prejudicado
-- Celebrada transação entre as partes quanto ao objeto da ação, a transação é homologada e o processo é extinto com resolução do mérito, ficando prejudicado o recurso. — ApCiv 0012495-91.2008.4.03.6106, 13/12/2022 · Prejudicado
-- Celebrada transação que põe fim à controvérsia, homologa-se o acordo e julga-se extinto o processo com resolução do mérito, nos termos do artigo 487, III, b, do CPC, prejudicado o recurso. — ApCiv 0010740-57.2007.4.03.6109, 25/07/2022 · Prejudicado
+## Homologação de acordo entre particular e CEF com pagamento em 15 dias úteis (4)
+- Homologa-se a transação apresentada pela CEF e aceita pela parte autora, com resolução do mérito e prejuízo dos recursos. Determina-se a comprovação do pagamento em 15 dias. — ApCiv 0000172-20.2009.4.03.6106, 06/12/2022 · Prejudicado
+- Homologa-se a transação aceita pela parte autora e resolve-se o mérito, com prejudicialidade dos recursos interpostos. A CEF deve comprovar o pagamento no prazo de quinze dias, e a decisão vale como alvará judicial. — ApCiv 0004768-97.2007.4.03.6112, 07/11/2022 · Prejudicado
+- Homologa-se a transação aceita pelas partes, com resolução do mérito nos termos do art. 487, III, "b", do CPC, prejudicados os recursos interpostos. A CEF deve comprovar o pagamento em 15 dias, e a decisão vale como alvará judicial. — ApCiv 0007927-89.2009.4.03.6108, 21/06/2022 · Prejudicado
+- Homologa-se a transação aceita pelas partes, resolvendo-se o mérito com fundamento no art. 487, III, "b", do CPC. Recurso fica prejudicado. A decisão homologatória vale como alvará judicial. — ApCiv 0008883-05.2009.4.03.6109, 02/06/2022 · Prejudicado
+
+## Homologação de transação entre CEF e parte autora; extinção com resolução do mérito (4)
+- Celebrada transação quanto ao objeto da ação, ela é homologada e o processo é extinto com resolução do mérito, nos termos do artigo 487, III, b, do CPC. O recurso fica prejudicado. — ApCiv 0011426-46.2007.4.03.6110, 18/11/2022 · Prejudicado
+- Celebrada transação quanto ao objeto da ação, ela é homologada e o processo é extinto com resolução do mérito, nos termos do artigo 487, III, b, do CPC. O recurso fica prejudicado. — ApCiv 0006577-55.2007.4.03.6102, 24/06/2022 · Prejudicado
+- Havendo transação entre as partes, devidamente representadas e com poderes, o processo é extinto com resolução do mérito, nos termos do artigo 487, III, b, do CPC, prejudicado o recurso. — ApCiv 0018871-75.2008.4.03.6112, 23/06/2022 · Prejudicado
+- Celebrada transação quanto ao objeto da ação, ela é homologada e o processo é extinto com resolução do mérito, ficando prejudicado o recurso. Habilitados os sucessores da parte falecida. — ApCiv 0012527-96.2008.4.03.6106, 15/06/2022 · Prejudicado
+
+## Homologação de acordo proposto pela CEF em apelação cível (4)
+- Homologada a transação proposta pela CEF e aceita pela parte autora, com resolução do mérito nos termos do art. 487, III, "b", do CPC. A decisão vale como alvará judicial, com prazo de 15 dias para comprovação do pagamento. Recurso de outras autoras segue para julgamento do relator. — ApCiv 0000394-51.2011.4.03.6127, 15/08/2022 · Prejudicado
+- Acordo homologado por transação, com resolução do mérito nos termos do art. 487, III, "b", do CPC. Pagamento pela CEF em 15 dias úteis, com comprovação nos autos, e decisão válida como alvará judicial. — ApCiv 0013079-61.2008.4.03.6106, 15/07/2022 · Prejudicado
+- Homologada a transação entre as partes, com resolução do mérito, prejudicados os recursos interpostos. O pagamento deve ser comprovado no prazo de 15 dias, e a decisão serve como alvará judicial. — ApCiv 0003552-17.2010.4.03.6106, 27/04/2022 · Prejudicado
+- A concordância da parte autora com a proposta da CEF permite a homologação da transação e a extinção do mérito. Os recursos interpostos ficam prejudicados. — ApCiv 0012171-28.2009.4.03.6119, 25/04/2022 · Prejudicado
+
+## Homologação de acordo entre autor e CEF em apelação (4)
+- Homologada a transação apresentada pela CEF e aceita pela parte autora, com resolução do mérito. Pagamento deve ser comprovado em quinze dias, e a decisão vale como alvará judicial. — ApCiv 0001310-50.2008.4.03.6108, 13/07/2022 · Prejudicado
+- Homologada a transação com resolução do mérito, prejudicados os recursos interpostos. Pagamento a ser comprovado pela CEF em 15 dias, valendo a decisão como alvará. — ApCiv 0010739-05.2008.4.03.6120, 24/06/2022 · Prejudicado
+- Homologada a transação entre as partes, com resolução do mérito nos termos do art. 487, III, "b", do CPC. Recursos interpostos ficam prejudicados. Pagamento deve ser comprovado em quinze dias. — ApCiv 0002653-19.2010.4.03.6106, 23/05/2022 · Prejudicado
+- Homologada a transação com resolução do mérito, por concordância das partes. Recursos interpostos ficam prejudicados. Pagamento deve ser comprovado em 15 dias. — ApCiv 0002207-07.2010.4.03.6109, 10/05/2022 · Prejudicado
+
+## Homologação de acordo entre autor e CEF (4)
+- Homologada a transação, com resolução do mérito por reconhecimento da procedência do pedido, e recursos prejudicados. A decisão homologatória vale como alvará judicial, com comprovação de pagamento em 15 dias.</tese>
+<parameter name="resultado">Prejudicado — ApCiv 0005853-53.2009.4.03.6111, 04/07/2022 · 
+- Homologada a transação com pagamento em quinze dias úteis após a homologação, com resolução do mérito nos termos do art. 487, III, "b", do CPC. Recursos pendentes prejudicados. — ApCiv 0007880-79.2009.4.03.6120, 08/06/2022 · Prejudicado
+- Homologada a transação apresentada pela CEF e aceita pela parte autora, com resolução do mérito. Pagamento em 15 dias úteis, com comprovação no prazo de 15 dias. Recursos prejudicados. — ApCiv 0001093-82.2009.4.03.6104, 27/04/2022 · Prejudicado
+- Homologada a transação apresentada pela CEF e aceita pela parte autora, com extinção do processo com resolução do mérito. Recurso prejudicado. Pagamento em 15 dias úteis, com comprovação nos autos. — ApCiv 0002171-91.2008.4.03.6122, 20/04/2022 · Prejudicado
+
+## Homologação de transação em apelação cível (4)
+- Celebrada transação pelas partes, homologa-se o acordo e extingue-se o processo com resolução do mérito, nos termos do artigo 487, III, b, do CPC. Recurso prejudicado. — ApCiv 0002163-38.2008.4.03.6115, 26/05/2022 · Prejudicado
+- Celebrada transação pelas partes quanto ao objeto da ação, ela é homologada e o processo é extinto com resolução do mérito, nos termos do artigo 487, III, b, do CPC, ficando prejudicado o recurso. — ApCiv 0001797-89.2010.4.03.6127, 11/05/2022 · Prejudicado
+- Celebrada transação entre as partes, homologa-se o acordo e extingue-se o processo com resolução do mérito, nos termos do artigo 487, III, b, do CPC. O recurso fica prejudicado. — ApCiv 0012156-26.2008.4.03.6109, 06/05/2022 · Prejudicado
+- Celebrada transação quanto ao objeto da ação, ela é homologada e o processo é extinto com resolução do mérito, nos termos do artigo 487, III, b, do CPC. O recurso fica prejudicado. — ApCiv 0005376-16.2007.4.03.6106, 05/05/2022 · Prejudicado
+
+## Homologação de transação entre CEF e autores; extinção com resolução do mérito (4)
+- Celebrada transação quanto ao objeto da ação, ela é homologada e o processo extinto com resolução do mérito. O recurso fica prejudicado. — ApCiv 0002579-56.2010.4.03.6108, 06/05/2022 · Prejudicado
+- Celebrada transação quanto ao objeto da ação, ela é homologada e o processo extinto com resolução do mérito, nos termos do art. 487, III, b, do CPC. O recurso fica prejudicado. — ApCiv 0001299-59.2006.4.03.6118, 05/05/2022 · Prejudicado
+- Havendo transação entre as partes sobre o objeto da ação, ela é homologada e o processo é extinto com resolução do mérito, ficando prejudicado o recurso. — ApCiv 0001710-07.2008.4.03.6127, 05/05/2022 · Prejudicado
+- Celebrada transação entre as partes que põe fim à controvérsia, homologa-se o acordo e julga-se extinto o processo com resolução do mérito, prejudicado o recurso. — ApCiv 0000883-25.2010.4.03.6127, 05/05/2022 · Prejudicado
 
 ## Ação indenizatória por vícios de construção em imóvel do MCMV; embargos de declaração rejeitados (3)
 - Embargos de declaração não se prestam à rediscussão de matéria decidida, mesmo quando se alega error in judicando. O acórdão que enfrentou os pontos essenciais, com fundamentação suficiente, não apresenta vício sanável na via eleita. — ApCiv 5001464-55.2018.4.03.6003, 29/02/2024 · Embargos rejeitados
 -  — ApCiv 5000223-07.2022.4.03.6003, 29/02/2024 · 
 - Embargos de declaração não se prestam à rediscussão de matéria decidida, nem à alegação de error in judicando. Inexistindo omissão, contradição ou obscuridade, rejeitam-se os embargos. — ApCiv 5000714-82.2020.4.03.6003, 29/02/2024 · Embargos rejeitados
 
-## Homologação de acordo entre parte autora e CEF com pagamento em 15 dias úteis (3)
-- Homologada a transação entre as partes, com resolução do mérito e prejudicado o recurso interposto. A CEF deve comprovar o pagamento em 15 dias, e a decisão vale como alvará judicial. — ApCiv 0000412-88.2009.4.03.6112, 14/02/2024 · Prejudicado
-- Homologada a transação apresentada pela CEF e aceita pela parte autora, com resolução do mérito, prejudicados os recursos. A decisão homologatória vale como alvará judicial. — ApCiv 0002571-76.2010.4.03.6109, 11/12/2023 · Prejudicado
-- Homologa-se a transação aceita pelas partes, resolvendo-se o mérito com fundamento no art. 487, III, "b", do CPC. Os recursos interpostos ficam prejudicados. — ApCiv 0001135-10.2009.4.03.6112, 07/03/2023 · Prejudicado
+## Homologação de acordo entre autora e Caixa, com pagamento em 15 dias úteis (3)
+- Homologada a transação entre as partes, com resolução do mérito e prejuízo dos recursos interpostos. A Caixa deve comprovar o pagamento no prazo de 15 dias, valendo a decisão como alvará judicial. — ApCiv 0014489-69.2008.4.03.6102, 06/02/2024 · Prejudicado
+- Homologada a transação entre as partes, com resolução do mérito e prejuízo dos recursos interpostos. A decisão homologatória vale como alvará judicial, e a CEF deve comprovar o pagamento em 15 dias. — ApCiv 0005781-39.2009.4.03.6120, 28/06/2023 · Prejudicado
+- Homologada a transação entre as partes, com resolução do mérito nos termos do art. 487, III, "b", do CPC. Recursos pendentes tidos por prejudicados. Pagamento a ser comprovado em 15 dias. — ApCiv 0012855-17.2008.4.03.6109, 23/05/2022 · Prejudicado
 
 ## Homologação de acordo entre CEF e autora, pagamento em 15 dias úteis (3)
 - Homologada a transação apresentada pela CEF e aceita pela parte autora, com resolução do mérito e prejudicados os recursos. A decisão homologatória vale como alvará judicial, com comprovação de pagamento em 15 dias. — ApCiv 0013514-35.2008.4.03.6106, 31/01/2024 · Prejudicado
@@ -226,36 +397,40 @@ Gerado do índice dos julgados do Relator (543 julgados, 379 assuntos). Teses re
 - Homologada a transação com pagamento em 15 dias úteis, com resolução do mérito nos termos do art. 487, III, "b", do CPC. Recurso prejudicado pela composição. — ApCiv 0001612-02.2010.4.03.6111, 14/04/2023 · Prejudicado
 - Havendo concordância da parte autora com a proposta da CEF, a transação é homologada e o mérito resolvido nos termos do art. 487, III, "b", do CPC. Os recursos interpostos ficam prejudicados. — ApCiv 0000186-07.2009.4.03.6105, 18/07/2022 · Prejudicado
 
-## Homologação de acordo entre autora e CEF (3)
-- Havendo proposta de acordo pela CEF e concordância expressa da parte autora, a transação é homologada e o mérito resolvido nos termos do art. 487, III, "b", do CPC. O pagamento deve ser comprovado no prazo de 15 dias. — ApCiv 0008636-91.2009.4.03.6119, 21/11/2023 · Outro
-- Homologada a transação com resolução de mérito, prejudicados os recursos interpostos. Pagamento a ser comprovado pela CEF em quinze dias, valendo a decisão como alvará judicial. — ApCiv 0001212-05.2007.4.03.6107, 06/11/2023 · Prejudicado
-- Havendo proposta de acordo com comprovação de pagamento e concordância da parte autora, o acordo é homologado e o mérito resolvido, com prejuízo dos recursos interpostos. — ApCiv 0005850-97.2010.4.03.6100, 27/02/2023 · Prejudicado
-
-## Homologação de acordo entre autor e CEF; pagamento em 15 dias úteis (3)
-- Homologada a transação com resolução do mérito por reconhecimento da procedência do pedido. Pagamento em 15 dias úteis, com comprovação nos autos. Recursos prejudicados. — ApCiv 0001506-46.2010.4.03.6109, 06/11/2023 · Prejudicado
-- Homologada a transação com resolução do mérito, prejudicados os recursos interpostos. A CEF deve comprovar o pagamento em 15 dias; a decisão vale como alvará judicial. — ApCiv 0018863-98.2008.4.03.6112, 12/06/2023 · Prejudicado
-- Homologada a transação, com resolução do mérito e prejudicados os recursos. Pagamento a ser comprovado pela CEF em 15 dias. A decisão homologatória vale como alvará judicial. — ApCiv 0010537-28.2008.4.03.6120, 23/05/2023 · Prejudicado
-
 ## Ação de indenização por vícios de construção em empreendimento MCMV; inépcia e interesse de agir (3)
 - A inicial que descreve o empreendimento e vícios construtivos comuns às moradias não é inepta, e a especificação de danos por unidade pode ocorrer na instrução. Empreendimento entregue há vários anos, com vícios não resolvidos, demonstra interesse de agir; extinção prematura deve ser reformada. — ApCiv 5000152-39.2021.4.03.6003, 25/10/2023 · Provido
 -  — ApCiv 5001767-69.2018.4.03.6003, 25/10/2023 · 
 - Não é inepta a inicial que descreve o empreendimento e os vícios construtivos comuns às moradias, podendo a individualização dos danos ocorrer na instrução. O decurso do tempo e problemas não resolvidos bastam para o interesse de agir, sendo prematura a extinção do processo sem resolução do mérito.</tese>
 <parameter name="resultado">Provido — ApCiv 5001572-84.2018.4.03.6003, 25/10/2023 · 
 
-## Homologação de acordo entre autora e CEF em apelação (3)
-- Homologada a transação com resolução do mérito, prejudicados os recursos. Pagamento em quinze dias úteis, com comprovação nos autos. — ApCiv 0083141-60.2007.4.03.6301, 13/09/2023 · Prejudicado
-- Homologa-se a transação com resolução do mérito, nos termos do art. 487, III, "b", do CPC, prejudicados os recursos interpostos. O pagamento deve ocorrer em 15 dias úteis a contar da homologação. — ApCiv 0012153-77.2008.4.03.6107, 26/07/2022 · Prejudicado
-- Homologada a transação com resolução do mérito, nos termos do art. 487, III, "b", do CPC. Recursos interpostos ficam prejudicados. A decisão homologatória vale como alvará judicial. — ApCiv 0010646-84.2008.4.03.6106, 18/07/2022 · Prejudicado
+## Homologação de acordo entre autor e Caixa, pagamento em 15 dias úteis (3)
+- Homologa-se a transação entre as partes e resolve-se o mérito com fundamento no art. 487, III, "b", do CPC. Os recursos interpostos ficam prejudicados. A decisão homologatória vale como alvará judicial. — ApCiv 0006001-47.2007.4.03.6107, 21/09/2023 · Prejudicado
+- Homologada a transação entre as partes, com resolução do mérito nos termos do art. 487, III, "b", do CPC. Prejudicados os recursos interpostos. A decisão homologatória vale como alvará judicial. — ApCiv 0005652-29.2007.4.03.6112, 28/08/2023 · Prejudicado
+- Homologada a transação entre as partes, com resolução do mérito nos termos do art. 487, III, "b", do CPC. Recursos pendentes ficam prejudicados. A Caixa deve comprovar o pagamento no prazo de 15 dias. — ApCiv 0000415-71.2004.4.03.6127, 10/05/2022 · Prejudicado
 
-## Homologação de acordo entre autor e CEF, pagamento em 15 dias úteis (3)
-- Homologada a transação entre as partes, com resolução do mérito e prejudicados os recursos. A CEF deve comprovar o pagamento no prazo de 15 dias, valendo a decisão como alvará judicial. — ApCiv 0000647-31.2009.4.03.6120, 02/08/2023 · Prejudicado
-- Homologada a transação entre as partes, com resolução do mérito nos termos do art. 487, III, "b", do CPC. Recursos pendentes prejudicados. A decisão vale como alvará judicial. — ApCiv 0014006-27.2008.4.03.6106, 27/07/2023 · Prejudicado
-- Homologada a transação apresentada pela CEF e aceita pela parte autora, com resolução do mérito e recursos prejudicados. A CEF deve comprovar o pagamento em 15 dias. — ApCiv 0013883-41.2008.4.03.6102, 30/09/2022 · Prejudicado
+## Homologação de acordo entre autora e CEF; pagamento em 15 dias úteis (3)
+- Homologada a transação apresentada pela CEF e aceita pela parte autora, com resolução do mérito. Recurso considerado prejudicado. O pagamento deve ser comprovado em 15 dias. — ApCiv 0004122-19.2009.4.03.6112, 12/06/2023 · Prejudicado
+- Homologada a transação entre as partes, com resolução do mérito por reconhecimento da procedência do pedido. Prejudicados os recursos interpostos. A decisão homologatória serve como alvará judicial. — ApCiv 0001153-15.2010.4.03.6106, 20/04/2022 · Prejudicado
+- Homologada a transação entre as partes, com resolução de mérito por reconhecimento da procedência do pedido. Prejudicados os recursos interpostos. Pagamento a ser comprovado pela CEF em 15 dias. — ApCiv 0013493-41.2008.4.03.6112, 18/04/2022 · Prejudicado
 
-## Homologação de acordo sobre expurgos inflacionários da poupança (3)
-- Homologada a transação extrajudicial confirmada pela parte autora, com resolução do mérito nos termos do art. 487, III, "b", do CPC. Recursos pendentes ficam prejudicados. — ApCiv 0004596-27.2008.4.03.6111, 19/07/2022 · Prejudicado
-- Homologa-se a transação extrajudicial confirmada pela parte autora, com resolução do mérito nos termos do art. 487, III, "b", do CPC. Recurso interposto fica prejudicado. — ApCiv 0000002-85.2009.4.03.6126, 18/07/2022 · Prejudicado
-- Havendo acordo extrajudicial confirmado pela parte autora, homologa-se a transação e resolve-se o mérito, com prejuízo dos recursos interpostos. — ApCiv 0009143-10.2008.4.03.6112, 18/07/2022 · Prejudicado
+## Homologação de acordo entre autor e Caixa, com pagamento em quinze dias úteis (3)
+- Homologada a transação entre as partes, com resolução do mérito nos termos do art. 487, III, "b", do CPC. Recurso prejudicado. A decisão homologatória vale como alvará judicial, e a Caixa deve comprovar o pagamento em quinze dias. — ApCiv 0000184-43.2009.4.03.6103, 24/11/2022 · Prejudicado
+- Homologada a transação entre as partes, com resolução do mérito nos termos do art. 487, III, "b", do CPC. Recursos pendentes declarados prejudicados. A decisão homologatória vale como alvará judicial. — ApCiv 0008074-55.2008.4.03.6107, 30/05/2022 · Prejudicado
+- Homologada a transação, com resolução do mérito nos termos do art. 487, III, "b", do CPC. Recursos pendentes ficam prejudicados. A Caixa deve comprovar o pagamento no prazo fixado. — ApCiv 0010105-69.2008.4.03.6100, 10/05/2022 · Prejudicado
+
+## Homologação de acordo em apelação cível contra a CEF (3)
+- Havendo proposta de acordo pela CEF e concordância da parte autora, a transação é homologada e o mérito resolvido nos termos do art. 487, III, "b", do CPC. Recurso prejudicado. Pagamento a ser comprovado em 15 dias. — ApCiv 0004783-84.2007.4.03.6106, 24/06/2022 · Prejudicado
+- A transação proposta pela CEF e aceita pela parte autora foi homologada, com resolução do mérito nos termos do art. 487, III, "b", do CPC. Os recursos foram considerados prejudicados. A decisão homologatória vale como alvará judicial. — ApCiv 0001388-50.2008.4.03.6106, 02/06/2022 · Prejudicado
+- Homologada a transação apresentada pela CEF e aceita pela parte autora, com pagamento em quinze dias úteis, resolvido o mérito nos termos do art. 487, III, "b", do CPC. Recursos prejudicados. — ApCiv 0005614-48.2010.4.03.6100, 21/03/2022 · Prejudicado
+
+## Homologação de transação em apelação cível da CEF (3)
+- Celebrada transação quanto ao objeto da ação, ela é homologada e o processo é extinto com resolução do mérito, nos termos do artigo 487, III, b, do CPC. O recurso fica prejudicado. — ApCiv 0018311-36.2008.4.03.6112, 10/05/2022 · Prejudicado
+- Celebrada transação quanto ao objeto da ação, homologa-se o acordo e julga-se extinto o processo com resolução do mérito, nos termos do artigo 487, III, b, do CPC, prejudicado o recurso. — ApCiv 0000537-07.2011.4.03.6138, 06/05/2022 · Prejudicado
+- Celebrada transação pelas partes, homologa-se o acordo e extingue-se o processo com resolução do mérito, com recurso prejudicado. A decisão baseou-se no artigo 487, III, b, do CPC. — ApCiv 0007497-56.2008.4.03.6114, 05/05/2022 · Prejudicado
+
+## Atraso na entrega de imóvel do MCMV-Entidades; legitimidade da CEF; lucros cessantes e dano moral (2)
+-  — ApCiv 5000895-81.2023.4.03.6002, 07/12/2026 ·  · Tema 996/STJ
+-  — ApCiv 5001038-70.2023.4.03.6002, 07/12/2026 ·  · Tema 996/STJ
 
 ## Agravo de instrumento contra decisão que defere perícia técnica em ação por vícios construtivos em imóvel do MCMV (2)
 - Não cabe agravo de instrumento contra decisão que defere perícia técnica, por não constar do rol do artigo 1.015 do CPC. A mitigação da taxatividade não se aplica, por inexistir urgência ou risco de inutilidade do julgamento na apelação. Não conhecido quanto à perícia; demais pontos do recurso desprovidos. — AI 5028142-93.2026.4.03.0000, 15/09/2026 · Parcialmente provido · Tema 988/STJ
@@ -274,14 +449,18 @@ Gerado do índice dos julgados do Relator (543 julgados, 379 assuntos). Teses re
 - Homologada a transação apresentada pela CEF e aceita pela parte autora, com resolução do mérito e recursos prejudicados. Determinada a comprovação do pagamento em quinze dias. — ApCiv 0009835-74.2010.4.03.6100, 07/02/2024 · Prejudicado
 - Homologada a transação entre as partes, com resolução do mérito nos termos do art. 487, III, "b", do CPC. Recursos pendentes são declarados prejudicados. A decisão homologatória serve como alvará judicial, e a CEF deve comprovar o pagamento em 15 dias. — ApCiv 0005267-20.2008.4.03.6121, 23/02/2023 · Prejudicado
 
-## Homologação de acordo entre autora e Caixa, com pagamento em 15 dias úteis (2)
-- Homologada a transação entre as partes, com resolução do mérito e prejuízo dos recursos interpostos. A Caixa deve comprovar o pagamento no prazo de 15 dias, valendo a decisão como alvará judicial. — ApCiv 0014489-69.2008.4.03.6102, 06/02/2024 · Prejudicado
-- Homologada a transação entre as partes, com resolução do mérito e prejuízo dos recursos interpostos. A decisão homologatória vale como alvará judicial, e a CEF deve comprovar o pagamento em 15 dias. — ApCiv 0005781-39.2009.4.03.6120, 28/06/2023 · Prejudicado
-
 ## Denunciação da lide à construtora em vícios construtivos no PMCMV com recursos do FAR (2)
 - A responsabilidade por vícios construtivos no PMCMV com recursos do FAR é solidária entre construtora e CEF, cabendo denunciação da lide à construtora quando o contrato prevê sua responsabilidade pela solidez da obra. Justiça gratuita já concedida na origem se estende ao recurso.</tese>
 <parameter name="resultado">Parcialmente provido — AI 5023243-57.2023.4.03.0000, 29/11/2023 · 
 -  — AI 5012799-62.2023.4.03.0000, 31/08/2023 · 
+
+## Homologação de acordo entre autora e Caixa com pagamento em quinze dias úteis (2)
+- Homologada a transação entre as partes, com resolução do mérito nos termos do art. 487, III, "b", do CPC. Recursos pendentes declarados prejudicados. A decisão homologatória vale como alvará judicial. — ApCiv 0014212-53.2008.4.03.6102, 14/11/2023 · Prejudicado
+- Homologa-se a transação apresentada pela Caixa e aceita pela parte autora, com resolução do mérito nos termos do art. 487, III, "b", do CPC. A Caixa deve comprovar o pagamento em quinze dias, e a decisão vale como alvará judicial. — ApCiv 0002220-35.2008.4.03.6122, 23/05/2022 · Outro
+
+## Homologação de acordo entre autora e CEF em apelação cível (2)
+- Homologada a transação entre as partes, com resolução do mérito nos termos do art. 487, III, "b", do CPC. Recursos interpostos ficam prejudicados. A CEF deve comprovar o pagamento em 15 dias. — ApCiv 0017990-98.2008.4.03.6112, 06/11/2023 · Prejudicado
+- Homologada a transação entre as partes, com resolução do mérito, prejudicados os recursos. A CEF deve comprovar o pagamento em 15 dias, e a decisão vale como alvará judicial. — ApCiv 0000127-07.2009.4.03.6109, 27/04/2022 · Prejudicado
 
 ## Ação de indenização por vícios de construção em imóvel do Minha Casa Minha Vida (2)
 - A inicial que descreve o empreendimento e vícios construtivos comuns às moradias não é inepta, podendo a individualização dos danos ser apurada na instrução. Empreendimento entregue há anos, com vícios ainda discutidos, supera a falta de interesse de agir. Extinção prematura, impondo-se a reforma da sentença e o retorno dos autos ao juízo de origem. — ApCiv 5001147-86.2020.4.03.6003, 25/10/2023 · Provido
@@ -300,13 +479,13 @@ Gerado do índice dos julgados do Relator (543 julgados, 379 assuntos). Teses re
 - Descrição genérica de vícios estruturais e indivisíveis não autoriza extinção por inépcia, pois a especificação de danos pode ocorrer na instrução. Empreendimento entregue há anos, com vícios não resolvidos, demonstra interesse de agir. Sentença anulada para regular processamento. — ApCiv 5000330-22.2020.4.03.6003, 25/10/2023 · Provido
 - Descrição do empreendimento e de vícios comuns às moradias basta para processar a inicial, sendo a individualização dos danos matéria de instrução. Empreendimento entregue há anos com vícios não resolvidos demonstra interesse de agir, e a extinção sem mérito é medida excepcional. — ApCiv 5000656-45.2021.4.03.6003, 25/10/2023 · Provido
 
-## Homologação de acordo entre autor e Caixa, pagamento em 15 dias úteis (2)
-- Homologa-se a transação entre as partes e resolve-se o mérito com fundamento no art. 487, III, "b", do CPC. Os recursos interpostos ficam prejudicados. A decisão homologatória vale como alvará judicial. — ApCiv 0006001-47.2007.4.03.6107, 21/09/2023 · Prejudicado
-- Homologada a transação entre as partes, com resolução do mérito nos termos do art. 487, III, "b", do CPC. Prejudicados os recursos interpostos. A decisão homologatória vale como alvará judicial. — ApCiv 0005652-29.2007.4.03.6112, 28/08/2023 · Prejudicado
+## Homologação de acordo entre autor e Caixa em apelação (2)
+- Homologada a transação com resolução do mérito. Pagamento deve ser comprovado no prazo de 15 dias. Recursos prejudicados. — ApCiv 0014190-62.2008.4.03.6112, 23/08/2023 · Prejudicado
+- Homologada a transação, com resolução do mérito nos termos do art. 487, III, "b", do CPC. Recursos interpostos ficam prejudicados. Pagamento deve ser comprovado no prazo de 15 dias. — ApCiv 0001210-15.2010.4.03.6112, 06/06/2022 · Prejudicado
 
-## Homologação de acordo entre autor e Caixa; pagamento em 15 dias úteis (2)
-- Homologada a transação entre as partes, com resolução do mérito por reconhecimento da transação. Recursos pendentes ficam prejudicados. A decisão homologatória vale como alvará judicial. — ApCiv 0005860-37.2007.4.03.6104, 27/06/2023 · Prejudicado
-- Homologada a transação entre as partes, com resolução do mérito nos termos do art. 487, III, "b", do CPC, e prejudicados os recursos interpostos. A decisão homologatória serve como alvará judicial. — ApCiv 0010962-55.2008.4.03.6120, 18/07/2022 · Prejudicado
+## Homologação de acordo entre autora e CEF, pagamento em 15 dias úteis (2)
+- Homologada a transação entre as partes, com resolução do mérito nos termos do art. 487, III, "b", do CPC. Recursos pendentes julgados prejudicados. A decisão homologatória serve como alvará judicial. — ApCiv 0010999-93.2009.4.03.6105, 17/08/2023 · Prejudicado
+- Homologada a transação entre as partes, com resolução do mérito e prejudicados os recursos. Pagamento devido em 15 dias úteis, com comprovação em 15 dias. — ApCiv 0001366-12.2010.4.03.6109, 10/05/2022 · Prejudicado
 
 ## Depósito judicial de parcelas em financiamento imobiliário com alegação de abusividade (2)
 - A suspensão da exigibilidade mediante depósito exige a demonstração de quais parcelas são incontroversas e devem ser pagas ao credor. Alegação genérica de abusividade de cláusulas não justifica a tutela de urgência, que deve ser apreciada no mérito. — AI 5003262-42.2023.4.03.0000, 26/06/2023 · Desprovido
@@ -316,33 +495,161 @@ Gerado do índice dos julgados do Relator (543 julgados, 379 assuntos). Teses re
 - Homologada a transação entre as partes, com resolução do mérito nos termos do art. 487, III, "b", do CPC. Recursos pendentes são declarados prejudicados. — ApCiv 0004366-52.2008.4.03.6121, 09/03/2023 · Prejudicado
 - Homologada a transação com resolução do mérito, nos termos do art. 487, III, "b", do CPC. A CEF deve comprovar o pagamento em 15 dias, e a decisão vale como alvará judicial. — ApCiv 0000165-83.2009.4.03.6120, 30/09/2022 · Outro
 
+## Homologação de acordo entre autor e Caixa com pagamento em quinze dias úteis (2)
+- Havendo proposta de acordo aceita pela parte autora, a transação é homologada e o mérito resolvido, com recursos prejudicados. A decisão homologatória vale como alvará judicial. — ApCiv 0002255-07.2008.4.03.6118, 07/03/2023 · Prejudicado
+- Homologada a transação apresentada pela Caixa e aceita pela parte autora, resolvido o mérito nos termos do art. 487, III, "b", do CPC. Pagamento a ser comprovado no prazo de quinze dias, valendo a decisão como alvará judicial. — ApCiv 0002167-54.2008.4.03.6122, 20/04/2022 · Prejudicado
+
 ## Homologação de acordo entre a CEF e a parte autora (2)
 - Homologada a transação com pagamento comprovado e concordância da parte autora. Mérito resolvido nos termos do art. 487, III, "b", do CPC, com recursos prejudicados. — ApCiv 0000544-69.2009.4.03.6105, 07/03/2023 · Prejudicado
 - Havendo proposta de acordo da CEF e concordância da parte autora, a transação é homologada e o mérito é resolvido. O pagamento deve ser comprovado no prazo de 15 dias, e a decisão vale como alvará judicial. — ApCiv 0012597-07.2008.4.03.6109, 10/08/2022 · Prejudicado
+
+## Homologação de acordo entre parte autora e CEF; recurso prejudicado (2)
+- Homologada a transação apresentada pela CEF e aceita pela parte autora, com resolução do mérito e prejudicado o recurso interposto. Valores depositados em Juízo devem ser transferidos à conta indicada pela parte autora. — ApCiv 0010405-47.2007.4.03.6106, 06/02/2023 · Prejudicado
+- Homologada a transação com resolução de mérito, com pagamento em 15 dias úteis a contar da homologação. Recurso considerado prejudicado. — ApCiv 0004296-04.2009.4.03.6120, 21/06/2022 · Prejudicado
 
 ## Homologação de transação em apelação cível contra a CEF (2)
 - Celebrada transação quanto ao objeto da ação, ela é homologada e o processo é extinto com resolução do mérito, nos termos do artigo 487, III, b, do CPC. Recurso prejudicado. — ApCiv 0013732-66.2008.4.03.6105, 06/02/2023 · Prejudicado
 - Celebrada transação quanto ao objeto da ação, o processo é extinto com resolução do mérito e o recurso fica prejudicado. Os autos retornam à origem para cumprimento do acordo homologado. — ApCiv 0011534-44.2008.4.03.6109, 24/01/2023 · Prejudicado
 
-## Homologação de acordo entre particular e CEF com pagamento em 15 dias úteis (2)
-- Homologa-se a transação apresentada pela CEF e aceita pela parte autora, com resolução do mérito e prejuízo dos recursos. Determina-se a comprovação do pagamento em 15 dias. — ApCiv 0000172-20.2009.4.03.6106, 06/12/2022 · Prejudicado
-- Homologa-se a transação aceita pela parte autora e resolve-se o mérito, com prejudicialidade dos recursos interpostos. A CEF deve comprovar o pagamento no prazo de quinze dias, e a decisão vale como alvará judicial. — ApCiv 0004768-97.2007.4.03.6112, 07/11/2022 · Prejudicado
-
 ## Homologação de acordo entre autor e CEF; recurso prejudicado (2)
 - Havendo proposta de acordo aceita pela parte autora e comprovado o pagamento, a transação é homologada com resolução do mérito, ficando prejudicado o recurso interposto. — ApCiv 0001203-46.2008.4.03.6127, 24/11/2022 · Prejudicado
 - Homologa-se a transação aceita pelas partes, com resolução do mérito nos termos do art. 487, III, "b", do CPC, prejudicados os recursos interpostos. A decisão vale como alvará judicial, com comprovação do pagamento pela CEF em 15 dias. — ApCiv 0009674-26.2008.4.03.6103, 23/09/2022 · Prejudicado
+
+## Transação homologada entre CEF e autor; extinção com resolução do mérito (2)
+- Celebrada transação entre as partes, ela é homologada e o processo é extinto com resolução do mérito, com prejuízo do recurso. Os autos baixam à origem para cumprimento do acordo. — ApCiv 0009703-76.2008.4.03.6103, 21/11/2022 · Prejudicado
+- Celebrada transação quanto ao objeto da ação, ela é homologada e o processo extinto com resolução do mérito, nos termos do artigo 487, III, b, do CPC. O recurso fica prejudicado. — ApCiv 0004975-35.2008.4.03.6121, 27/05/2022 · Prejudicado
+
+## Homologação de acordo entre autora e Caixa, com pagamento em quinze dias úteis (2)
+- Homologada a transação entre as partes, com resolução do mérito nos termos do art. 487, III, "b", do CPC. Recursos prejudicados. A decisão homologatória vale como alvará judicial, com prazo de quinze dias para comprovação do pagamento. — ApCiv 0009122-91.2009.4.03.6114, 11/11/2022 · Prejudicado
+- Homologada a transação entre as partes, com resolução do mérito. Recursos pendentes ficam prejudicados. A decisão homologatória vale como alvará judicial. — ApCiv 0003558-79.2010.4.03.6120, 23/05/2022 · Prejudicado
+
+## Homologação de acordo entre autora e Caixa Econômica Federal com pagamento em quinze dias úteis (2)
+- Homologa-se a transação apresentada pela Caixa Econômica Federal e aceita pela parte autora, com resolução do mérito nos termos do art. 487, III, "b", do CPC. Os recursos pendentes são declarados prejudicados. — ApCiv 0005167-94.2009.4.03.6100, 11/11/2022 · Prejudicado
+- Homologada a transação entre as partes, com resolução do mérito nos termos do art. 487, III, "b", do CPC. Recursos pendentes tidos por prejudicados. A decisão homologatória vale como alvará judicial. — ApCiv 0002185-75.2008.4.03.6122, 18/04/2022 · Prejudicado
 
 ## Homologação de acordo com a Caixa em apelação cível (2)
 - Homologada a transação proposta pela Caixa e aceita pela parte autora, com resolução do mérito nos termos do art. 487, III, "b", do CPC. Recurso considerado prejudicado. — ApCiv 0016646-88.2008.4.03.6110, 07/11/2022 · Prejudicado
 - Homologada a transação entre as partes, com resolução do mérito nos termos do art. 487, III, "b", do CPC. Recursos interpostos ficam prejudicados. A decisão homologatória vale como alvará judicial. — ApCiv 0005063-73.2008.4.03.6121, 07/11/2022 · Prejudicado
 
+## Homologação de acordo entre CEF e autor; pagamento em 15 dias úteis (2)
+- Homologada a transação com resolução do mérito, com fundamento no art. 487, III, "b", do CPC, prejudicados os recursos interpostos. Pagamento a ser comprovado em 15 dias, e a decisão homologatória vale como alvará judicial. — ApCiv 0014577-50.2007.4.03.6100, 07/11/2022 · Prejudicado
+- Homologa-se a transação com resolução do mérito, prejudicados os recursos interpostos. A CEF deve comprovar o pagamento no prazo de quinze dias, e a decisão vale como alvará judicial. — ApCiv 0005651-18.2005.4.03.6111, 13/07/2022 · Prejudicado
+
 ## Homologação de acordo entre particular e Caixa Econômica Federal (2)
 - Homologa-se a transação com resolução de mérito quando a parte autora concorda com a proposta da CEF. O pagamento deve ser comprovado no prazo fixado, e a decisão vale como alvará judicial. — ApCiv 0005103-55.2008.4.03.6121, 02/09/2022 · Prejudicado
 - Homologa-se a transação com resolução do mérito, nos termos do art. 487, III, "b", do CPC, com prejudicialidade dos recursos interpostos. A decisão homologatória vale como alvará judicial, e a CEF deve comprovar o pagamento em quinze dias. — ApCiv 0006055-88.2008.4.03.6103, 26/08/2022 · Prejudicado
 
-## Homologação de acordo proposto pela CEF em apelação cível (2)
-- Homologada a transação proposta pela CEF e aceita pela parte autora, com resolução do mérito nos termos do art. 487, III, "b", do CPC. A decisão vale como alvará judicial, com prazo de 15 dias para comprovação do pagamento. Recurso de outras autoras segue para julgamento do relator. — ApCiv 0000394-51.2011.4.03.6127, 15/08/2022 · Prejudicado
-- Acordo homologado por transação, com resolução do mérito nos termos do art. 487, III, "b", do CPC. Pagamento pela CEF em 15 dias úteis, com comprovação nos autos, e decisão válida como alvará judicial. — ApCiv 0013079-61.2008.4.03.6106, 15/07/2022 · Prejudicado
+## Homologação de acordo entre autor e CEF em apelação cível (2)
+- Homologada a transação proposta pela CEF e aceita pela parte autora, com pagamento em 15 dias úteis. Recursos pendentes ficam prejudicados. — ApCiv 0011528-62.2007.4.03.6112, 09/08/2022 · Prejudicado
+- Homologada a transação, com resolução do mérito nos termos do art. 487, III, "b", do CPC. Recurso prejudicado. Pagamento em 15 dias úteis, com comprovação posterior nos autos. — ApCiv 0005781-65.2010.4.03.6100, 03/06/2022 · Prejudicado
+
+## Homologação de acordo entre particular e CEF; pagamento em 15 dias úteis (2)
+- Homologada a transação com resolução do mérito, por aceitação da proposta pela parte autora. Recursos pendentes tidos por prejudicados. A CEF deve comprovar o pagamento em 15 dias. — ApCiv 0012830-13.2008.4.03.6106, 20/07/2022 · Prejudicado
+- Homologada a transação com resolução do mérito, prejudicados os recursos interpostos. A CEF deve comprovar o pagamento em 15 dias, e a decisão vale como alvará judicial. — ApCiv 0000799-72.2010.4.03.6111, 02/06/2022 · Prejudicado
+
+## Homologação de acordo proposto pela CEF; pagamento em 15 dias úteis (2)
+- Homologada a transação proposta pela CEF e aceita pela parte autora, com resolução do mérito nos termos do art. 487, III, "b", do CPC. Recursos pendentes prejudicados. — ApCiv 0012517-58.2008.4.03.6104, 08/07/2022 · Prejudicado
+- Homologa-se a transação aceita pelas partes, com resolução do mérito nos termos do art. 487, III, "b", do CPC. Os recursos interpostos ficam prejudicados e a decisão vale como alvará judicial. — ApCiv 0001625-98.2010.4.03.6111, 04/07/2022 · Prejudicado
+
+## Homologação de transação entre CEF e parte credora; extinção com resolução do mérito (2)
+- Celebrada transação entre as partes e não havendo impugnação da parte credora, homologa-se o acordo e extingue-se o processo com resolução do mérito, nos termos do artigo 487, III, b, do CPC, prejudicado o recurso. — ApCiv 0002947-97.2008.4.03.6120, 15/06/2022 · Prejudicado
+- Celebrada transação entre as partes e não havendo impugnação da credora, homologa-se o acordo e extingue-se o processo com resolução do mérito, com prejuízo do recurso. — ApCiv 0003570-73.2008.4.03.6117, 27/05/2022 · Prejudicado
+
+## Homologação de transação entre partes e extinção do processo (2)
+- Celebrada transação e não havendo impugnação da parte credora, a transação é homologada e o processo extinto com resolução do mérito, nos termos do artigo 487, III, b, do CPC. O recurso fica prejudicado. — ApCiv 0007449-79.2008.4.03.6120, 14/06/2022 · Prejudicado
+- Celebrada transação quanto ao objeto da ação, o juízo a homologa e julga extinto o processo com resolução do mérito, prejudicado o recurso interposto. — ApCiv 0001710-75.2010.4.03.6114, 09/05/2022 · Prejudicado
+
+## Homologação de acordo entre autora e CEF, com pagamento em 15 dias úteis (2)
+- Homologada a transação, com resolução do mérito por reconhecimento da procedência do pedido, nos termos do art. 487, III, "b", do CPC. Recursos interpostos ficam prejudicados. A decisão homologatória vale como alvará judicial. — ApCiv 0014161-82.2007.4.03.6100, 08/06/2022 · Prejudicado
+- Homologada a transação entre as partes, com resolução do mérito por reconhecimento da transação. Recurso prejudicado. A decisão homologatória vale como alvará judicial, e a CEF deve comprovar o pagamento em 15 dias. — ApCiv 0012220-36.2008.4.03.6109, 18/04/2022 · Prejudicado
+
+## Homologação de transação entre CEF e autor; extinção com resolução do mérito (2)
+- Celebrada transação quanto ao objeto da ação, ela é homologada e o processo é extinto com resolução do mérito, nos termos do artigo 487, III, b, do CPC, com prejuízo do recurso. — ApCiv 0004163-48.2007.4.03.6114, 27/05/2022 · Prejudicado
+- Celebrada transação quanto ao objeto da ação, ela é homologada e o processo extinto com resolução do mérito, nos termos do artigo 487, III, b, do CPC. Honorários devidos à entidade indicada no acordo, sem depósito na conta do patrono da parte autora. — ApCiv 0012777-48.2007.4.03.6112, 18/05/2022 · Prejudicado
+
+## Homologação de transação em apelação cível, extinção com resolução do mérito (2)
+- Celebrada transação quanto ao objeto da ação, ela é homologada e o processo é extinto com resolução do mérito, nos termos do artigo 487, III, b, do CPC. O recurso fica prejudicado. — ApCiv 0010891-53.2008.4.03.6120, 25/05/2022 · Prejudicado
+- Celebrada transação quanto ao objeto da ação, ela é homologada e o processo é extinto com resolução do mérito, nos termos do artigo 487, III, b, do CPC. O recurso interposto fica prejudicado. — ApCiv 0001760-62.2010.4.03.6127, 10/05/2022 · Prejudicado
+
+## Transação homologada em apelação cível; extinção com resolução do mérito (2)
+- Celebrada transação pelas partes, ela é homologada e o processo é extinto com resolução do mérito, nos termos do artigo 487, III, b, do CPC. O recurso interposto fica prejudicado. — ApCiv 0010933-05.2008.4.03.6120, 25/05/2022 · Prejudicado
+- Celebrada transação quanto ao objeto da ação, ela é homologada e o processo extinto com resolução do mérito, nos termos do artigo 487, III, b, do CPC. O recurso fica prejudicado. — ApCiv 0010726-09.2008.4.03.6119, 07/03/2022 · Prejudicado
+
+## Homologação de transação em apelação cível com CEF (2)
+- Celebrada transação quanto ao objeto da ação, o processo é extinto com resolução do mérito, nos termos do art. 487, III, b, do CPC, com prejuízo do recurso. — ApCiv 0002043-42.2010.4.03.6109, 10/05/2022 · Prejudicado
+- Celebrada transação entre as partes quanto ao objeto da ação, homologa-se o acordo e extingue-se o processo com resolução do mérito, nos termos do artigo 487, III, b, do CPC, prejudicado o recurso. — ApCiv 0000971-54.2009.4.03.6109, 06/05/2022 · Prejudicado
+
+## Alienação fiduciária de imóvel; consolidação da propriedade; tutela de urgência para suspender expropriação (1)
+- A tutela provisória de urgência exige probabilidade do direito e perigo de dano cumulativamente, nos termos do artigo 300 do CPC; a ausência de um dos requisitos basta para o indeferimento. Recurso negado monocraticamente por estar em consonância com jurisprudência do STJ. — AI 5016428-39.2026.4.03.0000, 08/12/2026 · Desprovido
+
+## Atraso na entrega de imóvel do MCMV-Entidades; legitimidade passiva da CEF (1)
+- A CEF, como agente operadora do programa, tem legitimidade passiva em ação por atraso na entrega de imóvel. A responsabilidade efetiva é questão de mérito, a ser apurada pelo contrato e pelas provas, o que impede o indeferimento liminar da inicial. — ApCiv 5001648-38.2023.4.03.6002, 07/12/2026 · Provido
+
+## Atraso na entrega de imóvel do MCMV Entidades; legitimidade da CEF e lucros cessantes (1)
+-  — ApCiv 5001072-45.2023.4.03.6002, 07/12/2026 ·  · Tema 996/STJ
+
+## Atraso na entrega de imóvel do MCMV-Entidades; majoração de dano moral (1)
+- Atraso de quase três anos na entrega de moradia de programa habitacional de baixa renda configura dano moral indenizável, que ultrapassa o mero inadimplemento contratual. O valor da reparação deve observar proporcionalidade, razoabilidade e vedação ao enriquecimento sem causa. — ApCiv 5000899-21.2023.4.03.6002, 07/12/2026 · Parcialmente provido
+
+## Atraso na entrega de imóvel do MCMV Entidades; lucros cessantes e dano moral (1)
+-  — ApCiv 5002889-47.2023.4.03.6002, 07/12/2026 ·  · Tema 996/STJ
+
+## Atraso na entrega de imóvel do Minha Casa Minha Vida – Entidades; lucros cessantes e dano moral (1)
+-  — ApCiv 5000907-95.2023.4.03.6002, 07/12/2026 ·  · Tema 996/STJ
+
+## Alienação fiduciária de imóvel, leilão extrajudicial, intimação recebida por familiar e ciência das datas (1)
+- A entrega da intimação no endereço residencial do devedor, a familiar que ali residia, presume a ciência da mora, salvo prova em contrário. A nulidade exige prova de efetivo prejuízo, o que não ocorre com ciência inequívoca e tempestiva dos leilões. Consolidada a propriedade após a Lei 13.465/2017 sem purgação da mora, resta ao devedor o direito de preferência.</tese>
+<parameter name="resultado">Provido — ApCiv 5008538-96.2023.4.03.6000, 07/12/2026 ·  · Tema 982/STF, Tema 1.288/STJ
+
+## Atraso na entrega de imóvel do MCMV Entidades; legitimidade passiva da CEF (1)
+-  — ApCiv 5000889-74.2023.4.03.6002, 07/12/2026 · 
+
+## Legitimidade passiva da CEF em atraso de obra do MCMV Entidades (1)
+-  — ApCiv 5001710-78.2023.4.03.6002, 07/12/2026 · 
+
+## Alienação fiduciária de imóvel; anulação de leilão extrajudicial; ciência das datas (1)
+- Consolidada a propriedade após a Lei 13.465/2017 sem purgação da mora, resta ao devedor o direito de preferência. Não há nulidade sem prova de prejuízo, quando o devedor tem ciência tempestiva das datas dos leilões. — ApCiv 5007844-93.2024.4.03.6000, 07/12/2026 · Desprovido · Tema 982/STF, Tema 1.288/STJ
+
+## Alienação fiduciária de imóvel. Leilão extrajudicial. Ciência das datas. Purgação da mora (1)
+- A nulidade do leilão exige prova de efetivo prejuízo. Ciência inequívoca e tempestiva das datas afasta o prejuízo. Consolidada a propriedade após a Lei 13.465/2017 sem purgação da mora, resta ao devedor o direito de preferência, e a falta de prestação de contas posterior ao leilão não anula o procedimento.</tese>
+<parameter name="resultado">Desprovido — ApCiv 5001840-34.2024.4.03.6002, 07/12/2026 ·  · Tema 982/STF, Tema 1.288/STJ
+
+## Anulação de leilão extrajudicial de imóvel em alienação fiduciária; purgação da mora e direito de preferência (1)
+-  — ApCiv 5003361-77.2025.4.03.6002, 07/12/2026 ·  · Tema 982/STF, Tema 1.095/STJ, Tema 1.288/STJ
+
+## Atraso na entrega de imóvel do MCMV-Entidades; cessionário; lucros cessantes e dano moral (1)
+- A CEF tem legitimidade passiva no MCMV-Entidades como agente operador. Os lucros cessantes são devidos ao adquirente desde a cessão, pois a privação anterior cabe à cedente, sem cessão expressa do crédito. O cessionário que adquire direitos já em mora, sem circunstância excepcional, não tem direito a dano moral pelo atraso.</tese>
+<parameter name="resultado">Desprovido — ApCiv 5001714-18.2023.4.03.6002, 07/12/2026 ·  · Tema 996/STJ
+
+## Anulação de leilão extrajudicial de imóvel em alienação fiduciária (1)
+- A resolução de contrato de alienação fiduciária de imóvel rege-se pela Lei 9.514/1997, sem incidência do CDC. Após a consolidação da propriedade sob a Lei 13.465/2017, resta ao devedor apenas o direito de preferência, e a ciência prévia das datas dos leilões afasta a alegação de nulidade por ausência de prejuízo.</tese>
+<parameter name="resultado">Desprovido — ApCiv 5004075-77.2024.4.03.6000, 07/12/2026 ·  · Tema 1.095/STJ, Tema 1.288/STJ, Tema 982/STF
+
+## Alienação fiduciária de imóvel; leilão extrajudicial; purgação da mora após consolidação (1)
+- Consolidada a propriedade após a Lei 13.465/2017 sem purgação da mora, resta ao devedor fiduciante apenas o direito de preferência. A teoria do adimplemento substancial não se aplica à alienação fiduciária de imóvel regida pela Lei 9.514/1997.</tese>
+<parameter name="resultado">Desprovido — ApCiv 5004484-34.2022.4.03.6126, 07/12/2026 ·  · Tema 1.288/STJ, Tema 982/STF, Tema 1.095/STJ
+
+## Alienação fiduciária de imóvel; consolidação da propriedade; tutela de urgência para suspender leilões (1)
+- A tutela provisória de urgência exige a demonstração cumulativa da probabilidade do direito e do perigo de dano, nos termos do artigo 300 do CPC. A ausência de um desses requisitos basta para o indeferimento do pedido. — AI 5021454-18.2026.4.03.0000, 07/12/2026 · Desprovido
+
+## Alienação fiduciária de imóvel; intimação para purgar mora por edital; suspensão de leilões (1)
+- Não cabe tutela provisória de urgência sem a presença cumulativa de probabilidade do direito e perigo de dano ou risco ao resultado útil do processo. Ausente um deles, a tutela é negada. — AI 5036774-11.2026.4.03.0000, 04/12/2026 · Desprovido
+
+## Atraso na entrega de imóvel do Minha Casa Minha Vida; responsabilidade da CEF (1)
+-  — ApCiv 0008188-48.2013.4.03.6000, 30/11/2026 · 
+
+## Tutela de urgência em execução extrajudicial de imóvel financiado; inversão do ônus da prova (1)
+- A tutela provisória de urgência exige a demonstração cumulativa de probabilidade do direito e perigo de dano, nos termos do artigo 300 do CPC. A ausência de um dos requisitos basta para o indeferimento. Recurso negado monocraticamente com base no artigo 932, IV e V, do CPC. — AI 5022961-14.2026.4.03.0000, 30/11/2026 · Desprovido
+
+## Alienação fiduciária de imóvel; leilão extrajudicial; tutela de urgência para suspender expropriação (1)
+- A tutela provisória de urgência exige o preenchimento cumulativo da probabilidade do direito e do perigo de dano, nos termos do artigo 300 do CPC. Ausente um desses requisitos, a tutela é indeferida. — AI 5000187-84.2026.4.03.0001, 30/11/2026 · Desprovido
+
+## Revisional de financiamento imobiliário; tutela de urgência contra leilão e cobrança (1)
+-  — AI 5019752-37.2026.4.03.0000, 30/11/2026 · 
+
+## Alienação fiduciária de imóvel. Leilão extrajudicial. Notificação do devedor. Tutela de urgência (1)
+- A tutela provisória de urgência exige probabilidade do direito e perigo de dano cumulativamente, nos termos do artigo 300 do CPC. A ausência de um dos requisitos basta para o indeferimento. O recurso foi negado monocraticamente com base no artigo 932 do CPC e em jurisprudência do STJ.</tese>
+<parameter name="resultado">Desprovido — AI 5000866-84.2026.4.03.0001, 25/11/2026 · 
 
 ## Embargos à execução. Financiamento habitacional. Cessão de crédito à EMGEA. Capitalização de juros moratórios (1)
 - A cessionária do crédito pode suceder o cedente na execução, sem consentimento do devedor. A cláusula de juros moratórios que incide sobre parcela já composta por juros configura anatocismo, devendo o excesso ser excluído do débito. A Tabela Price, na operação ordinária, não gera capitalização. — ApCiv 0006916-73.2000.4.03.6000, 14/11/2026 · Desprovido
@@ -756,14 +1063,8 @@ Gerado do índice dos julgados do Relator (543 julgados, 379 assuntos). Teses re
 ## Alienação fiduciária de imóvel; execução extrajudicial; nulidade sem prova de prejuízo (1)
 -  — ApCiv 5007764-57.2023.4.03.6100, 14/11/2023 · 
 
-## Homologação de acordo entre autora e Caixa com pagamento em quinze dias úteis (1)
-- Homologada a transação entre as partes, com resolução do mérito nos termos do art. 487, III, "b", do CPC. Recursos pendentes declarados prejudicados. A decisão homologatória vale como alvará judicial. — ApCiv 0014212-53.2008.4.03.6102, 14/11/2023 · Prejudicado
-
 ## Homologação de acordo em ação de financiamento habitacional com suspensão de leilão extrajudicial (1)
 - Acordo entre as partes, sem óbices legais, é homologado com resolução do mérito, nos termos do art. 487, III, "b", do CPC. Recursos interpostos ficam prejudicados. O termo de audiência serve como alvará para levantamento ou transferência de valores pela CEF. — ApCiv 5016272-94.2020.4.03.6100, 09/11/2023 · Prejudicado
-
-## Homologação de acordo entre autora e CEF em apelação cível (1)
-- Homologada a transação entre as partes, com resolução do mérito nos termos do art. 487, III, "b", do CPC. Recursos interpostos ficam prejudicados. A CEF deve comprovar o pagamento em 15 dias. — ApCiv 0017990-98.2008.4.03.6112, 06/11/2023 · Prejudicado
 
 ## Alienação fiduciária de imóvel; purgação da mora até a arrematação em contrato anterior à Lei 13.465/2017 (1)
 -  — ApCiv 5000058-40.2022.4.03.6138, 30/10/2023 · 
@@ -904,9 +1205,6 @@ Gerado do índice dos julgados do Relator (543 julgados, 379 assuntos). Teses re
 ## Homologação de acordo entre CEF e autor em apelação cível (1)
 - Homologada a transação apresentada pela CEF e aceita pela parte autora, com resolução do mérito nos termos do art. 487, III, "b", do CPC. Recursos prejudicados. A decisão homologatória vale como alvará judicial. — ApCiv 0007250-75.2008.4.03.6114, 29/08/2023 · Prejudicado
 
-## Homologação de acordo entre autor e Caixa em apelação (1)
-- Homologada a transação com resolução do mérito. Pagamento deve ser comprovado no prazo de 15 dias. Recursos prejudicados. — ApCiv 0014190-62.2008.4.03.6112, 23/08/2023 · Prejudicado
-
 ## Embargos de declaração rejeitados; quitação de contrato por seguro de invalidez e prescrição (1)
 - Embargos de declaração não se prestam a rediscutir a causa sob alegação de error in judicando. Acórdão que enfrentou expressamente os pontos suscitados não apresenta vício sanável na via eleita. — ApCiv 0004844-23.2014.4.03.6130, 17/08/2023 · Embargos rejeitados
 
@@ -919,9 +1217,6 @@ Gerado do índice dos julgados do Relator (543 julgados, 379 assuntos). Teses re
 ## Cessionário de contrato de mútuo habitacional sem interveniência da CEF: legitimidade ativa (1)
 - O cessionário de contrato de mútuo garantido pelo FCVS, avençado até 25/10/1996 e transferido sem a interveniência da instituição financeira, tem legitimidade para discutir obrigações e direitos do contrato. Mantido o desprovimento da apelação por fundamentação específica, por não ter sido objeto do recurso a legitimidade ativa.</tese>
 <parameter name="resultado">Acórdão mantido — ApCiv 0001252-80.1999.4.03.6102, 17/08/2023 ·  · Tema 520/STJ
-
-## Homologação de acordo entre autora e CEF, pagamento em 15 dias úteis (1)
-- Homologada a transação entre as partes, com resolução do mérito nos termos do art. 487, III, "b", do CPC. Recursos pendentes julgados prejudicados. A decisão homologatória serve como alvará judicial. — ApCiv 0010999-93.2009.4.03.6105, 17/08/2023 · Prejudicado
 
 ## Homologação de acordo entre autora e CEF, com pagamento em quinze dias úteis (1)
 - Homologada a transação entre as partes, com resolução do mérito, prejudicados os recursos interpostos. A Caixa deve comprovar o pagamento no prazo de quinze dias, e a decisão vale como alvará judicial. — ApCiv 0000203-98.2009.4.03.6119, 07/08/2023 · Outro
@@ -1031,9 +1326,6 @@ Gerado do índice dos julgados do Relator (543 julgados, 379 assuntos). Teses re
 
 ## Acordo homologado entre autora e Caixa; recurso prejudicado (1)
 - Homologada a transação entre as partes, com resolução do mérito nos termos do art. 487, III, "b", do CPC. O recurso interposto fica prejudicado. — ApCiv 0033801-37.2008.4.03.6100, 19/06/2023 · Prejudicado
-
-## Homologação de acordo entre autora e CEF; pagamento em 15 dias úteis (1)
-- Homologada a transação apresentada pela CEF e aceita pela parte autora, com resolução do mérito. Recurso considerado prejudicado. O pagamento deve ser comprovado em 15 dias. — ApCiv 0004122-19.2009.4.03.6112, 12/06/2023 · Prejudicado
 
 ## Cédula de crédito bancário como título executivo extrajudicial com demonstrativo de evolução da dívida (1)
 - A cédula de crédito bancário é título executivo extrajudicial e, com demonstrativo de evolução da dívida, tem liquidez e exigibilidade para instruir ação de cobrança ou execução. Os requisitos estão previstos na Lei 10.931/2004.</tese>
@@ -1234,26 +1526,17 @@ Gerado do índice dos julgados do Relator (543 julgados, 379 assuntos). Teses re
 ## Homologação de acordo entre autor e CEF, com pagamento em 15 dias úteis (1)
 - Homologada a transação por concordância das partes, com resolução do mérito e recursos prejudicados. Pagamento deve ser comprovado no prazo de 15 dias. — ApCiv 0001699-76.2010.4.03.6104, 04/04/2023 · Prejudicado
 
-## Homologação de transação entre CEF e autor em apelação (1)
-- As partes celebraram transação quanto ao objeto da ação, o que põe fim à controvérsia. A transação foi homologada, extinguindo-se o processo com resolução do mérito, e o recurso foi declarado prejudicado. — ApCiv 0052367-76.2009.4.03.6301, 31/03/2023 · Prejudicado
-
 ## Extinção por acordo extrajudicial com quitação da obrigação (1)
 - Havendo acordo extrajudicial, comprovada a quitação e reconhecido o cumprimento da obrigação pela parte autora, o processo é extinto com resolução do mérito. Aplica-se o artigo 487, III, b, do CPC. — ApCiv 0009792-40.2010.4.03.6100, 14/03/2023 · Outro
 
 ## Homologação de acordo entre CEF e autora em apelação (1)
 - Homologada a transação apresentada pela CEF e aceita pela parte autora, com resolução do mérito. Recursos interpostos ficam prejudicados. — ApCiv 0002238-53.2008.4.03.6123, 09/03/2023 · Prejudicado
 
-## Homologação de acordo entre autor e Caixa com pagamento em quinze dias úteis (1)
-- Havendo proposta de acordo aceita pela parte autora, a transação é homologada e o mérito resolvido, com recursos prejudicados. A decisão homologatória vale como alvará judicial. — ApCiv 0002255-07.2008.4.03.6118, 07/03/2023 · Prejudicado
-
 ## Homologação de acordo entre autora e CEF, com pagamento comprovado (1)
 - Homologada a transação entre as partes, com resolução do mérito nos termos do art. 487, III, "b", do CPC. Recursos interpostos ficam prejudicados. A decisão homologatória vale como alvará judicial. — ApCiv 0002360-81.2008.4.03.6118, 13/02/2023 · Prejudicado
 
 ## Expurgos inflacionários da poupança; homologação de acordo extrajudicial com a CEF (1)
 - Homologada a transação celebrada entre a CEF e a parte autora, com confirmação de adesão e abrangência pela parte. Mérito resolvido nos termos do art. 487, III, "b", do CPC, com recurso prejudicado. — ApCiv 0009889-40.2010.4.03.6100, 13/02/2023 · Prejudicado
-
-## Homologação de acordo entre parte autora e CEF; recurso prejudicado (1)
-- Homologada a transação apresentada pela CEF e aceita pela parte autora, com resolução do mérito e prejudicado o recurso interposto. Valores depositados em Juízo devem ser transferidos à conta indicada pela parte autora. — ApCiv 0010405-47.2007.4.03.6106, 06/02/2023 · Prejudicado
 
 ## Homologação de acordo da CEF com parte autora; recursos prejudicados quanto aos aderentes (1)
 - Homologada a transação com os autores que aderiram à proposta, com resolução de mérito pelo art. 487, III, "b", do CPC. Os recursos ficam prejudicados quanto a eles, e o processo segue para o autor que recusou a proposta. — ApCiv 0006080-40.2009.4.03.6112, 27/01/2023 · Prejudicado
@@ -1288,32 +1571,14 @@ Gerado do índice dos julgados do Relator (543 julgados, 379 assuntos). Teses re
 ## Homologação de acordo entre autor e CEF com comprovação de pagamento (1)
 - Homologa-se a transação com resolução de mérito quando a parte autora concorda com a proposta e a CEF comprova o depósito dos valores ofertados. Os recursos interpostos ficam prejudicados. — ApCiv 0078860-61.2007.4.03.6301, 24/11/2022 · Prejudicado
 
-## Homologação de acordo entre autor e Caixa, com pagamento em quinze dias úteis (1)
-- Homologada a transação entre as partes, com resolução do mérito nos termos do art. 487, III, "b", do CPC. Recurso prejudicado. A decisão homologatória vale como alvará judicial, e a Caixa deve comprovar o pagamento em quinze dias. — ApCiv 0000184-43.2009.4.03.6103, 24/11/2022 · Prejudicado
-
 ## Homologação de transação em apelação cível, extinção do processo (1)
 - Celebrada transação quanto ao objeto da ação, ela é homologada e o processo é extinto com resolução do mérito, ficando prejudicado o recurso. — ApCiv 0002581-71.2007.4.03.6127, 22/11/2022 · Prejudicado
-
-## Transação homologada entre CEF e autor; extinção com resolução do mérito (1)
-- Celebrada transação entre as partes, ela é homologada e o processo é extinto com resolução do mérito, com prejuízo do recurso. Os autos baixam à origem para cumprimento do acordo. — ApCiv 0009703-76.2008.4.03.6103, 21/11/2022 · Prejudicado
-
-## Homologação de transação entre CEF e parte autora; extinção com resolução do mérito (1)
-- Celebrada transação quanto ao objeto da ação, ela é homologada e o processo é extinto com resolução do mérito, nos termos do artigo 487, III, b, do CPC. O recurso fica prejudicado. — ApCiv 0011426-46.2007.4.03.6110, 18/11/2022 · Prejudicado
 
 ## Homologação de acordo entre autora e Caixa, com recurso prejudicado (1)
 - Havendo proposta de acordo com comprovação do pagamento e concordância da parte autora, o acordo é homologado e o mérito resolvido nos termos do art. 487, III, "b", do CPC. O recurso interposto fica prejudicado. — ApCiv 0002245-85.2007.4.03.6121, 17/11/2022 · Prejudicado
 
-## Homologação de acordo entre autora e Caixa, com pagamento em quinze dias úteis (1)
-- Homologada a transação entre as partes, com resolução do mérito nos termos do art. 487, III, "b", do CPC. Recursos prejudicados. A decisão homologatória vale como alvará judicial, com prazo de quinze dias para comprovação do pagamento. — ApCiv 0009122-91.2009.4.03.6114, 11/11/2022 · Prejudicado
-
-## Homologação de acordo entre autora e Caixa Econômica Federal com pagamento em quinze dias úteis (1)
-- Homologa-se a transação apresentada pela Caixa Econômica Federal e aceita pela parte autora, com resolução do mérito nos termos do art. 487, III, "b", do CPC. Os recursos pendentes são declarados prejudicados. — ApCiv 0005167-94.2009.4.03.6100, 11/11/2022 · Prejudicado
-
 ## Homologação de acordo com a CEF; pagamento em 15 dias úteis (1)
 - Homologada a transação por concordância das partes, com resolução do mérito e prejuízo do recurso. A decisão homologatória vale como alvará judicial. — ApCiv 0003089-98.2008.4.03.6121, 07/11/2022 · Prejudicado
-
-## Homologação de acordo entre CEF e autor; pagamento em 15 dias úteis (1)
-- Homologada a transação com resolução do mérito, com fundamento no art. 487, III, "b", do CPC, prejudicados os recursos interpostos. Pagamento a ser comprovado em 15 dias, e a decisão homologatória vale como alvará judicial. — ApCiv 0014577-50.2007.4.03.6100, 07/11/2022 · Prejudicado
 
 ## Homologação de acordo entre autor e CEF com pagamento comprovado (1)
 - Homologada a transação com resolução do mérito, nos termos do art. 487, III, "b", do CPC, com prejudicialidade dos recursos interpostos. A decisão serve como alvará judicial. — ApCiv 0023699-19.2009.4.03.6100, 07/11/2022 · Prejudicado
@@ -1357,9 +1622,6 @@ Gerado do índice dos julgados do Relator (543 julgados, 379 assuntos). Teses re
 ## Homologação de acordo entre particular e CEF, com pagamento em 15 dias úteis (1)
 - Homologa-se a transação apresentada pela CEF e aceita pela parte autora, com resolução do mérito nos termos do art. 487, III, "b", do CPC, prejudicados os recursos. A decisão homologatória vale como alvará judicial. — ApCiv 0005433-55.2008.4.03.6120, 18/08/2022 · Outro
 
-## Homologação de acordo entre autor e CEF em apelação cível (1)
-- Homologada a transação proposta pela CEF e aceita pela parte autora, com pagamento em 15 dias úteis. Recursos pendentes ficam prejudicados. — ApCiv 0011528-62.2007.4.03.6112, 09/08/2022 · Prejudicado
-
 ## Homologação de acordo entre particular e CEF, pagamento em 15 dias úteis (1)
 - Homologa-se a transação aceita pelas partes, com resolução do mérito, prejudicados os recursos interpostos. A CEF deve comprovar o pagamento no prazo fixado, e a decisão vale como alvará judicial. — ApCiv 0009806-65.2008.4.03.6109, 05/08/2022 · Prejudicado
 
@@ -1381,11 +1643,96 @@ Gerado do índice dos julgados do Relator (543 julgados, 379 assuntos). Teses re
 ## Homologação de acordo entre autor e Caixa, com recurso prejudicado (1)
 - Homologada a transação por concordância da Caixa com a proposta do autor. Extingue-se o feito com resolução de mérito, com recurso prejudicado. — ApCiv 0003557-94.2010.4.03.6120, 20/07/2022 · Prejudicado
 
-## Homologação de acordo entre particular e CEF; pagamento em 15 dias úteis (1)
-- Homologada a transação com resolução do mérito, por aceitação da proposta pela parte autora. Recursos pendentes tidos por prejudicados. A CEF deve comprovar o pagamento em 15 dias. — ApCiv 0012830-13.2008.4.03.6106, 20/07/2022 · Prejudicado
-
 ## Homologação de transação entre autores e CEF; extinção com resolução do mérito (1)
 - Havendo transação com poderes para tanto, homologa-se o acordo e julga-se extinto o processo com resolução do mérito, prejudicado o recurso. Vale para os autores que firmaram o acordo. — ApCiv 0000339-71.2009.4.03.6127, 15/07/2022 · Prejudicado
 
 ## Homologação de acordo entre a parte autora e a CEF em apelação (1)
 - Havendo concordância da parte autora com a proposta de acordo da CEF, a transação é homologada e resolve o mérito. O recurso interposto fica prejudicado, e a decisão homologatória vale como alvará judicial. — ApCiv 0001798-74.2010.4.03.6127, 15/07/2022 · Prejudicado
+
+## Homologação de transação parcial entre autor e CEF (1)
+-  — ApCiv 0010992-93.2008.4.03.6119, 12/07/2022 · 
+
+## Habilitação de sucessores e homologação de transação entre CEF e autores (1)
+- Celebrada transação quanto ao objeto da ação, o processo é extinto com resolução do mérito e o recurso fica prejudicado. Homologação da transação com base no artigo 487, III, b, do CPC. — ApCiv 0017880-02.2008.4.03.6112, 12/07/2022 · Prejudicado
+
+## Homologação de acordo com a Caixa, pagamento em 15 dias úteis (1)
+- Homologada a transação apresentada pela CEF e aceita pela parte autora, com resolução de mérito. Recursos prejudicados. Pagamento a ser comprovado em 15 dias. — ApCiv 0002756-08.2010.4.03.6112, 08/07/2022 · Prejudicado
+
+## Homologação de acordo entre parte autora e CEF, com pagamento em 15 dias úteis (1)
+- Homologada a transação com resolução do mérito por reconhecimento da procedência do pedido, prejudicados os recursos interpostos. A decisão homologatória vale como alvará judicial. — ApCiv 0000378-95.2009.4.03.6118, 21/06/2022 · Prejudicado
+
+## Homologação de transação entre CEF e parte credora; extinção com resolução de mérito (1)
+- Celebrada transação entre as partes e não havendo objeção da parte credora, homologa-se o acordo e extingue-se o processo com resolução do mérito, com recurso prejudicado. — ApCiv 0000908-61.2011.4.03.6108, 15/06/2022 · Prejudicado
+
+## Homologação de acordo entre correntista e CEF (1)
+- Homologada a transação apresentada pela CEF e aceita pela parte autora, com resolução do mérito nos termos do art. 487, III, "b", do CPC. Recursos interpostos ficam prejudicados. — ApCiv 0016797-50.2009.4.03.6100, 02/06/2022 · Prejudicado
+
+## Transação homologada entre CEF e autor; recurso prejudicado (1)
+- Celebrada transação pelas partes que põe fim à controvérsia, homologa-se o acordo e extingue-se o processo com resolução do mérito, nos termos do art. 487, III, b, do CPC. Recurso fica prejudicado. — ApCiv 0000251-02.2009.4.03.6105, 27/05/2022 · Prejudicado
+
+## Homologação de transação entre CEF e parte autora; extinção do processo (1)
+- Celebrada transação entre as partes quanto ao objeto da ação, ela é homologada e o processo é extinto com resolução do mérito, ficando prejudicado o recurso interposto. — ApCiv 0009510-10.2008.4.03.6120, 26/05/2022 · Prejudicado
+
+## Homologação de transação parcial em apelação contra a CEF (1)
+- Havendo transação celebrada por partes representadas e com poderes, o acordo é homologado e o processo é parcialmente extinto com resolução do mérito, nos termos do art. 487, III, b, do CPC. O recurso fica prejudicado quanto aos autores que transacionaram. — ApCiv 0000339-71.2009.4.03.6127, 24/05/2022 · Prejudicado
+
+## Homologação de transação entre parte autora e CEF; extinção com resolução do mérito (1)
+- Celebrada transação entre as partes quanto ao objeto da ação, ela é homologada e o processo é extinto com resolução do mérito, nos termos do artigo 487, III, b, do CPC. O recurso fica prejudicado. — ApCiv 0005422-05.2008.4.03.6127, 20/05/2022 · Prejudicado
+
+## Homologação de transação em apelação; extinção com resolução do mérito (1)
+- Celebrada transação quanto ao objeto da ação, ela é homologada e o processo é extinto com resolução do mérito, ficando prejudicado o recurso interposto. — ApCiv 0010839-57.2008.4.03.6120, 18/05/2022 · Prejudicado
+
+## Homologação de transação entre CEF e parte autora (1)
+- Celebrada transação entre as partes quanto ao objeto da ação, ela é homologada e o processo extinto com resolução do mérito, ficando prejudicado o recurso. Também se defere a habilitação de sucessores.</tese>
+<parameter name="resultado">Prejudicado — ApCiv 0000103-67.2009.4.03.6112, 17/05/2022 · 
+
+## Homologação de transação entre CEF e particular; recurso prejudicado (1)
+- Celebrada transação com poderes para tanto, o acordo é homologado e o processo extinto com resolução do mérito, nos termos do artigo 487, III, b, do CPC. O recurso fica prejudicado. — ApCiv 0007016-36.2007.4.03.6112, 16/05/2022 · Prejudicado
+
+## Homologação de acordo entre a parte autora e a CEF com pagamento em 15 dias úteis (1)
+- Homologa-se a transação aceita pelas partes, com resolução do mérito nos termos do art. 487, III, "b", do CPC. Os recursos interpostos ficam prejudicados. A CEF deve comprovar o pagamento em 15 dias. — ApCiv 0002232-49.2008.4.03.6122, 13/05/2022 · Prejudicado
+
+## Transação homologada entre partes; extinção do processo com resolução do mérito (1)
+- Celebrada transação quanto ao objeto da ação, ela é homologada e o processo é extinto com resolução do mérito, nos termos do artigo 487, III, b, do CPC. Recurso prejudicado. — ApCiv 0007823-56.2007.4.03.6112, 11/05/2022 · Prejudicado
+
+## Homologação de acordo em apelação; extinção com resolução do mérito (1)
+- Partes capazes e com poderes celebraram transação sobre o objeto da ação. Homologada a transação, o processo é extinto com resolução do mérito, com recurso prejudicado. — ApCiv 0007275-04.2011.4.03.6108, 11/05/2022 · Prejudicado
+
+## Homologação de acordo entre autora e CEF, extinção com resolução do mérito (1)
+- Havendo concordância expressa da parte autora com proposta de acordo da CEF, e partes representadas com poderes, a transação é homologada. O processo é extinto com resolução do mérito, nos termos do artigo 487, III, b, do CPC, ficando prejudicado o recurso. — ApCiv 0018055-93.2008.4.03.6112, 11/05/2022 · Prejudicado
+
+## Homologação de acordo extrajudicial sobre expurgos inflacionários da poupança (1)
+- Celebrado acordo extrajudicial com a CEF e confirmada a adesão pela parte autora, homologa-se a transação com resolução do mérito, nos termos do art. 487, III, "b", do CPC, prejudicado o recurso. — ApCiv 0000412-39.2010.4.03.6117, 10/05/2022 · Prejudicado
+
+## Acordo homologado com pagamento pela CEF em quinze dias úteis (1)
+- Homologada a transação, com resolução do mérito por reconhecimento da procedência do pedido. Os recursos interpostos ficam prejudicados. A CEF deve comprovar o pagamento em quinze dias. — ApCiv 0001262-83.2011.4.03.6109, 10/05/2022 · Prejudicado
+
+## Homologação de acordo entre parte autora e CEF (1)
+- Homologada a transação com concordância da parte autora, resolvido o mérito e prejudicado o recurso. Pagamento em quinze dias úteis, com comprovação nos autos. — ApCiv 0011582-03.2008.4.03.6109, 10/05/2022 · Prejudicado
+
+## Homologação de transação entre CEF e parte autora; extinção com resolução de mérito (1)
+- Celebrada transação entre as partes quanto ao objeto da ação, ela é homologada e o processo é extinto com resolução do mérito, nos termos do art. 487, III, b, do CPC. O recurso fica prejudicado. — ApCiv 0003277-05.2009.4.03.6106, 10/05/2022 · Prejudicado
+
+## Homologação de transação em apelação cível; extinção do processo com resolução do mérito (1)
+- Celebrada transação quanto ao objeto da ação, ela é homologada e o processo é extinto com resolução do mérito, nos termos do art. 487, III, b, do CPC. O recurso fica prejudicado. — ApCiv 0007958-68.2007.4.03.6112, 06/05/2022 · Prejudicado
+
+## Transação homologada em apelação; extinção com resolução do mérito (1)
+- Celebrada transação quanto ao objeto da ação, o acordo é homologado e o processo extinto com resolução do mérito, nos termos do artigo 487, III, b, do CPC. O recurso fica prejudicado. — ApCiv 0002075-88.2008.4.03.6118, 05/05/2022 · Prejudicado
+
+## Homologação de acordo entre CEF e autor, com pagamento em 15 dias úteis (1)
+- Homologada a transação entre as partes, com resolução do mérito nos termos do art. 487, III, "b", do CPC. Recursos pendentes ficam prejudicados. — ApCiv 0002491-24.2010.4.03.6106, 27/04/2022 · Prejudicado
+
+## Homologação de acordo com a CEF, recurso prejudicado (1)
+- Homologada a transação com resolução de mérito, prejudicado o recurso interposto. A CEF deve comprovar o pagamento no prazo de 15 dias, e a decisão vale como alvará judicial. — ApCiv 0042654-48.2007.4.03.6301, 25/04/2022 · Prejudicado
+
+## Homologação de transação entre parte autora e CEF; extinção parcial com resolução do mérito; sobrestamento quanto aos demais autores (1)
+- Havendo transação firmada por partes devidamente representadas e com poderes, a homologação e a extinção parcial com resolução do mérito são cabíveis quanto aos aderentes, prejudicado o recurso. Quanto aos não aderentes, o feito fica sobrestado até cumprimento da determinação impeditiva. — ApCiv 0005616-05.2008.4.03.6127, 12/04/2022 · Prejudicado
+
+## Transação homologada em apelação; extinção do processo com resolução do mérito (1)
+- Celebrada transação pelas partes, devidamente representadas, o juízo homologa o acordo e extingue o processo com resolução do mérito, nos termos do artigo 487, III, b, do CPC. O recurso fica prejudicado. — ApCiv 0004620-55.2008.4.03.6111, 12/04/2022 · Prejudicado
+
+## Homologação de transação entre autora e CEF; extinção com resolução do mérito (1)
+- Celebrada transação entre as partes, o acordo é homologado e o processo é extinto com resolução do mérito, nos termos do artigo 487, III, b, do CPC. O recurso fica prejudicado. — ApCiv 0014954-48.2008.4.03.6112, 17/02/2022 · Prejudicado
+
+## Homologação de transação entre CEF e autores em apelação (1)
+- Celebrada transação quanto ao objeto da ação, o processo é extinto com resolução do mérito, com homologação do acordo, nos termos do artigo 487, III, b, do CPC. O recurso fica prejudicado. — ApCiv 0012695-89.2008.4.03.6109, 04/02/2022 · Prejudicado

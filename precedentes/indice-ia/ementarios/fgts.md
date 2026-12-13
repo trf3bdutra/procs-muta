@@ -1,8 +1,8 @@
 # Ementário · FGTS
 
-Gerado do índice dos julgados do Relator (105 julgados, 94 assuntos). Teses resumidas pelo modelo a partir da ementa: conferir no inteiro teor antes de citar.
+Gerado do índice dos julgados do Relator (128 julgados, 101 assuntos). Teses resumidas pelo modelo a partir da ementa: conferir no inteiro teor antes de citar.
 
-## Homologação de acordo sobre expurgos inflacionários da poupança (7)
+## Homologação de acordo sobre expurgos inflacionários da poupança (13)
 - Havendo acordo comprovado pela CEF e ausência de oposição da parte autora, a transação é homologada e resolve o mérito, com prejudicados os recursos. Os autos retornam ao juízo de origem para cumprimento do acordo. — ApCiv 0001338-29.2010.4.03.6114, 27/02/2024 · Prejudicado
 - Celebrado acordo extrajudicial e confirmada a adesão da parte autora, homologa-se a transação e resolve-se o mérito, com prejudicialidade do recurso. Os autos retornam ao juízo de origem para cumprimento do acordo. — ApCiv 0001267-08.2011.4.03.6109, 12/12/2023 · Prejudicado
 - Acordo extrajudicial celebrado pela CEF foi homologado, com resolução do mérito nos termos do art. 487, III, "b", do CPC. Recurso considerado prejudicado. A parte autora não se manifestou sobre a adesão, e o silêncio não impediu a homologação. — ApCiv 0002575-39.2007.4.03.6103, 20/09/2023 · Prejudicado
@@ -10,6 +10,26 @@ Gerado do índice dos julgados do Relator (105 julgados, 94 assuntos). Teses res
 - Homologada a transação extrajudicial comprovada nos autos, com resolução do mérito e prejuízo do recurso. A parte autora, intimada, não se manifestou sobre a adesão. — ApCiv 0008283-90.2009.4.03.6106, 01/08/2022 · Prejudicado
 - Homologada a transação celebrada entre as partes, com resolução do mérito nos termos do art. 487, III, "b", do CPC. Recurso prejudicado. — ApCiv 0013612-20.2008.4.03.6106, 01/08/2022 · Prejudicado
 - Celebrado acordo extrajudicial com a CEF sobre expurgos da poupança, homologa-se a transação e resolve-se o mérito, com prejuízo do recurso interposto. A parte autora, intimada, não se manifestou sobre a adesão. — ApCiv 0003585-96.2009.4.03.6120, 18/07/2022 · Prejudicado
+- Homologa-se a transação noticiada pela CEF, com a adesão confirmada pela parte autora, e resolve-se o mérito nos termos do art. 487, III, "b", do CPC. Recurso prejudicado. — ApCiv 0008146-11.2009.4.03.6106, 14/06/2022 · Prejudicado
+- Homologa-se a transação celebrada entre as partes, com resolução do mérito nos termos do art. 487, III, "b", do CPC. O recurso interposto fica prejudicado. — ApCiv 0013066-17.2007.4.03.6100, 13/06/2022 · Prejudicado
+- Homologada a transação celebrada entre as partes, com resolução do mérito nos termos do art. 487, III, "b", do CPC. Recurso interposto prejudicado. Autos devolvidos ao juízo de origem para cumprimento do acordo. — ApCiv 0000855-57.2010.4.03.6127, 03/06/2022 · Prejudicado
+- Homologa-se a transação celebrada entre as partes e resolve-se o mérito com base no art. 487, III, "b", do CPC. O recurso interposto fica prejudicado. Os autos retornam ao juízo de origem para cumprimento do acordo. — ApCiv 0000435-83.2008.4.03.6107, 26/05/2022 · Prejudicado
+- Celebrado acordo extrajudicial com a CEF, homologa-se a transação e resolve-se o mérito, com prejudicialidade do recurso interposto. A parte autora não se manifestou sobre a adesão, mas o texto não registra oposição. — ApCiv 0002278-12.2010.4.03.6108, 23/05/2022 · Prejudicado
+- Homologada a transação celebrada entre as partes, com resolução do mérito nos termos do art. 487, III, "b", do CPC. Recurso considerado prejudicado. — ApCiv 0004202-03.2006.4.03.6107, 29/04/2022 · Prejudicado
+
+## Homologação de acordo extrajudicial sobre expurgos inflacionários da poupança (7)
+- Homologa-se a transação celebrada entre as partes e extingue-se o mérito com fundamento no art. 487, III, "b", do CPC. O recurso interposto fica prejudicado. — ApCiv 0018850-02.2008.4.03.6112, 18/07/2022 · Prejudicado
+- Havendo acordo extrajudicial sobre o objeto da lide, e confirmada a adesão pela parte autora, o acordo é homologado e o mérito resolvido, com prejudicialidade do recurso. Não há dispositivo legal ou tema citado no texto. — ApCiv 0010759-20.2008.4.03.6112, 12/07/2022 · Prejudicado
+- Havendo acordo extrajudicial comprovado e confirmado pela parte autora, o processo é extinto com resolução do mérito e o recurso fica prejudicado. Os autos retornam ao juízo de origem para cumprimento do acordo. — ApCiv 0011014-51.2008.4.03.6120, 24/06/2022 · Prejudicado
+- Havendo acordo extrajudicial comprovado e confirmado pela parte autora, homologa-se a transação e resolve-se o mérito, com prejudicialidade do recurso interposto. — ApCiv 0000991-93.2010.4.03.6114, 23/05/2022 · Prejudicado
+-  — ApCiv 0007183-58.2009.4.03.6120, 23/05/2022 · 
+- Celebrado acordo extrajudicial com a CEF e confirmada a adesão pela parte autora, o acordo é homologado e o mérito resolvido nos termos do art. 487, III, "b", do CPC. Recurso pendente fica prejudicado. — ApCiv 0001248-76.2009.4.03.6107, 26/04/2022 · Prejudicado
+- Homologada a transação extrajudicial, com resolução do mérito por reconhecimento da transação e prejuízo do recurso interposto. A parte autora não se manifestou sobre a adesão, mas a homologação foi feita por cautela. — ApCiv 0032157-59.2008.4.03.6100, 18/04/2022 · Prejudicado
+
+## Expurgos inflacionários da poupança; homologação de acordo extrajudicial com a CEF (3)
+- Homologado o acordo extrajudicial após confirmação da adesão pela parte autora. Resolvido o mérito com fundamento no art. 487, III, "b", do CPC, com prejuízo do recurso interposto. — ApCiv 0005375-03.2008.4.03.6104, 06/11/2023 · Prejudicado
+- Homologada a transação extrajudicial apresentada pela CEF, com resolução do mérito e prejuízo do recurso. A parte autora, intimada, não se manifestou sobre a adesão. — ApCiv 0001412-92.2010.4.03.6111, 23/05/2022 · Prejudicado
+- Homologada a transação extrajudicial, com resolução do mérito nos termos do art. 487, III, "b", do CPC, após a parte autora confirmar adesão e abrangência do acordo. Recurso prejudicado. — ApCiv 0018080-09.2008.4.03.6112, 18/04/2022 · Prejudicado
 
 ## Correção monetária de contas vinculadas do FGTS; TR; IPCA; modulação de efeitos da ADI 5.090 (2)
 - Após a ADI 5.090, o IPCA é piso da remuneração das contas do FGTS, com efeitos prospectivos. Fica vedada a recomposição retroativa de perdas pretéritas, e a eventual compensação em períodos futuros cabe ao Conselho Curador. — ApCiv 0000098-93.2014.4.03.6007, 12/06/2026 · Desprovido
@@ -32,6 +52,17 @@ Gerado do índice dos julgados do Relator (105 julgados, 94 assuntos). Teses res
 ## Levantamento de saldo do FGTS por doença do espectro autista (2)
 - O rol de doenças graves do artigo 20 da Lei 8.036/1990 não é exaustivo. O transtorno do espectro autista justifica o saque, mesmo na modalidade saque-aniversário e com alienação fiduciária na conta. — ApelRemNec 5026164-56.2022.4.03.6100, 08/06/2023 · Desprovido
 - O rol de doenças graves do artigo 20 da Lei 8.036/1990 não é exaustivo, e o transtorno do espectro autista autoriza o saque. A opção pelo saque-aniversário e a alienação fiduciária não impedem o levantamento. — ApelRemNec 5002991-03.2022.4.03.6100, 25/05/2023 · Desprovido
+
+## Expurgos inflacionários da poupança; acordo extrajudicial homologado (2)
+- Homologada a transação celebrada entre as partes, com resolução do mérito nos termos do art. 487, III, "b", do CPC. Parte autora intimada para confirmar adesão e não se manifestou. Recurso prejudicado. — ApCiv 0022579-38.2009.4.03.6100, 11/04/2023 · Prejudicado
+- Homologada a transação extrajudicial, com confirmação da adesão pela parte autora. Recurso prejudicado e mérito resolvido nos termos do art. 487, III, "b", do CPC. — ApCiv 0002066-38.2008.4.03.6115, 10/05/2022 · Prejudicado
+
+## Homologação de acordo entre CEF e autor; recursos prejudicados (2)
+- Homologada a transação apresentada pela CEF e aceita pela parte autora, com resolução do mérito nos termos do art. 487, III, "b", do CPC. Recursos interpostos ficam prejudicados. — ApCiv 0008927-75.2014.4.03.6100, 27/01/2023 · Prejudicado
+- Homologada a transação entre as partes, com resolução do mérito nos termos do art. 487, III, "b", do CPC. Pagamento em 15 dias úteis, comprovado nos autos; decisão válida como alvará judicial. — ApCiv 0000488-22.2007.4.03.6003, 02/06/2022 · Prejudicado
+
+## Correção monetária de contas vinculadas do FGTS, Taxa Referencial, ADI 5.090, efeitos prospectivos (1)
+- Após a ADI 5.090, o IPCA é piso da remuneração das contas do FGTS, com efeitos prospectivos. Fica vedada a recomposição retroativa de perdas passadas, o que afasta o interesse processual para o período anterior. — ApCiv 5006029-66.2021.4.03.6000, 30/11/2026 · Desprovido
 
 ## Correção monetária de contas vinculadas do FGTS pela TR; modulação da ADI 5.090 (1)
 -  — ApCiv 0001759-22.2014.4.03.6003, 19/11/2026 · Desprovido
@@ -125,9 +156,6 @@ Gerado do índice dos julgados do Relator (105 julgados, 94 assuntos). Teses res
 ## Certificado de regularidade do FGTS com débito suspenso e irregularidade cadastral (1)
 - Comprovada a suspensão da exigibilidade do débito, o contribuinte tem direito à certidão de regularidade. A pendência de mera obrigação acessória, como irregularidade cadastral, não impede a emissão.</tese>
 <parameter name="resultado">Desprovido — ApelRemNec 5002707-83.2022.4.03.6103, 14/11/2023 · 
-
-## Expurgos inflacionários da poupança; homologação de acordo extrajudicial com a CEF (1)
-- Homologado o acordo extrajudicial após confirmação da adesão pela parte autora. Resolvido o mérito com fundamento no art. 487, III, "b", do CPC, com prejuízo do recurso interposto. — ApCiv 0005375-03.2008.4.03.6104, 06/11/2023 · Prejudicado
 
 ## Embargos à execução fiscal de FGTS; redirecionamento ao sócio; prescrição trintenária; penhora de imóvel locado (1)
 - Preclusa a ilegitimidade do sócio já decidida em agravo transitado em julgado. Dissolução irregular certificada autoriza o redirecionamento. Prescrição trintenária ainda não consumada. Imóvel locado só é impenhorável com prova de que a renda da locação serve à subsistência da família.</tese>
@@ -287,9 +315,6 @@ Gerado do índice dos julgados do Relator (105 julgados, 94 assuntos). Teses res
 ## Ação rescisória contra sentença de Juizado sobre correção monetária do FGTS (1)
 - Decisão monocrática que indefere cumprimento de sentença e estende gratuidade da Justiça à parte executada beneficiária, com suspensão da execução da verba honorária nos termos do artigo 98, §3º, CPC. Não houve análise do mérito da rescisória no trecho transcrito. — AR 5029609-54.2019.4.03.0000, 24/04/2023 · Outro · Tema 731/STJ
 
-## Expurgos inflacionários da poupança; acordo extrajudicial homologado (1)
-- Homologada a transação celebrada entre as partes, com resolução do mérito nos termos do art. 487, III, "b", do CPC. Parte autora intimada para confirmar adesão e não se manifestou. Recurso prejudicado. — ApCiv 0022579-38.2009.4.03.6100, 11/04/2023 · Prejudicado
-
 ## Extinção sem resolução de mérito após falecimento da parte autora sem habilitação de sucessores (1)
 - A ausência de habilitação de sucessores impede a continuidade do feito por falta de pressuposto de desenvolvimento válido e regular do processo. Extingue-se o processo sem resolução de mérito, com prejudicada a sentença e o recurso. — ApCiv 0003333-18.2007.4.03.6103, 31/03/2023 · Outro
 
@@ -299,9 +324,6 @@ Gerado do índice dos julgados do Relator (105 julgados, 94 assuntos). Teses res
 
 ## Homologação de acordo entre coautor e CEF; recursos prejudicados em relação ao coautor (1)
 - Homologada a transação, resolve-se o mérito quanto ao coautor que aderiu ao acordo, com prejudicialidade dos seus recursos. Os demais recursos seguem para julgamento. — ApCiv 0006591-30.2007.4.03.6105, 13/02/2023 · Prejudicado
-
-## Homologação de acordo entre CEF e autor; recursos prejudicados (1)
-- Homologada a transação apresentada pela CEF e aceita pela parte autora, com resolução do mérito nos termos do art. 487, III, "b", do CPC. Recursos interpostos ficam prejudicados. — ApCiv 0008927-75.2014.4.03.6100, 27/01/2023 · Prejudicado
 
 ## Homologação de transação parcial em expurgos inflacionários sobre conta poupança de falecido (1)
 - Havendo transação entre parte dos herdeiros e a instituição financeira, homologa-se o acordo e extingue-se o processo quanto a esses autores, com resolução do mérito. O feito prossegue quanto à herdeira que recusou o acordo, e deve-se dimensionar o valor transacionado frente ao total dos expurgos.</tese>
@@ -316,5 +338,20 @@ Gerado do índice dos julgados do Relator (105 julgados, 94 assuntos). Teses res
 ## Homologação de acordo com pagamento em 15 dias úteis; recurso prejudicado (1)
 - A transação proposta pela parte ré e aceita pela parte autora é homologada, extinguindo o processo com resolução do mérito. O pagamento deve ser comprovado no prazo de 15 dias, valendo a decisão como alvará judicial. — ApCiv 0010959-03.2008.4.03.6120, 18/07/2022 · Prejudicado
 
-## Homologação de acordo extrajudicial sobre expurgos inflacionários da poupança (1)
-- Homologa-se a transação celebrada entre as partes e extingue-se o mérito com fundamento no art. 487, III, "b", do CPC. O recurso interposto fica prejudicado. — ApCiv 0018850-02.2008.4.03.6112, 18/07/2022 · Prejudicado
+## Expurgos inflacionários da poupança; acordo extrajudicial homologado com a CEF (1)
+- Homologada a transação extrajudicial após confirmação da parte autora sobre sua adesão e abrangência. Mérito resolvido com fundamento no art. 487, III, "b", do CPC, com recurso prejudicado. — ApCiv 0007771-41.2008.4.03.6107, 28/06/2022 · Prejudicado
+
+## Homologação de acordo em apelação cível, pagamento pela CEF (1)
+- Homologada a transação entre as partes, com resolução do mérito nos termos do art. 487, III, "b", do CPC. Recursos interpostos declarados prejudicados. Pagamento a ser comprovado em 15 dias. — ApCiv 0004326-52.2008.4.03.6127, 27/05/2022 · Prejudicado
+
+## Expurgos inflacionários de planos econômicos; homologação de acordo; substituição no polo ativo pela inventariante (1)
+- Homologado o acordo entre as partes e confirmado pela CEF, ratificam-se os termos da sentença. A inventariante nomeada passa a constar no polo ativo como representante do espólio. — ApCiv 0004184-62.2009.4.03.6111, 10/05/2022 · Outro
+
+## Levantamento de saldo de conta PIS/PASEP; competência da 2ª Seção (1)
+- Pedido restrito ao saldo da conta do PIS/PASEP atrai a competência da 2ª Seção. Menção ao FGTS nas peças, sem pedido quanto à respectiva conta, não altera a competência. — CCCiv 5024163-02.2021.4.03.0000, 29/04/2022 · Outro
+
+## Expurgos inflacionários de planos econômicos. Homologação de acordo entre as partes (1)
+- Acordo celebrado entre as partes, homologado em audiência de conciliação, é ratificado. Após o trânsito em julgado, os autos retornam ao juízo de origem. — ApCiv 0032863-42.2008.4.03.6100, 20/04/2022 · Outro
+
+## Expurgos inflacionários; acordo homologado com uma coautora (1)
+-  — ApCiv 0008482-31.2008.4.03.6112, 24/03/2022 · 

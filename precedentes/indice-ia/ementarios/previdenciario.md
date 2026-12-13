@@ -1,8 +1,43 @@
 # Ementário · Previdenciário
 
-Gerado do índice dos julgados do Relator (1752 julgados, 1629 assuntos). Teses resumidas pelo modelo a partir da ementa: conferir no inteiro teor antes de citar.
+Gerado do índice dos julgados do Relator (2087 julgados, 1898 assuntos). Teses resumidas pelo modelo a partir da ementa: conferir no inteiro teor antes de citar.
 
-## Homologação de acordo sobre correção monetária em cumprimento de sentença (18)
+## Mora administrativa em recurso previdenciário; prazo legal em mandado de segurança (26)
+- A demora da Administração em decidir recurso administrativo, além do prazo legal, viola a razoável duração do processo. A remessa necessária não foi conhecida, com base no artigo 496, § 4º, do CPC, e no artigo 932 do CPC. — RemNecCiv 5031628-61.2022.4.03.6100, 31/03/2023 · Não conhecido
+- A Administração deve decidir recurso administrativo dentro do prazo legal. A demora injustificada viola a razoável duração do processo e o direito de petição. Remessa necessária não conhecida com base no artigo 496, § 4º, CPC. — RemNecCiv 5024340-62.2022.4.03.6100, 29/03/2023 · Não conhecido
+- A Administração deve decidir recurso administrativo dentro do prazo legal, sob pena de violação da razoável duração do processo. A remessa necessária não foi conhecida, com base no artigo 496, § 4º, do CPC, e na decisão monocrática do relator. — RemNecCiv 5010515-51.2022.4.03.6100, 20/03/2023 · Não conhecido
+- A Administração deve decidir recurso administrativo dentro do prazo legal, sob pena de violação da razoável duração do processo. Remessa necessária não conhecida com base no artigo 496, § 4º, CPC, e no artigo 932, CPC. — RemNecCiv 5004481-60.2022.4.03.6100, 17/03/2023 · Não conhecido
+- A Administração deve decidir o recurso administrativo dentro do prazo legal, sob pena de violação à duração razoável do processo. Remessa oficial não conhecida com base no artigo 496, § 4º, CPC. — RemNecCiv 5023946-55.2022.4.03.6100, 16/03/2023 · Não conhecido
+- A Administração deve decidir recurso administrativo dentro do prazo legal, sob pena de violação à razoável duração do processo. Remessa oficial não conhecida, com decisão monocrática com base no art. 932 do CPC. — RemNecCiv 5025978-33.2022.4.03.6100, 16/03/2023 · Não conhecido
+- A demora administrativa em observar prazo legal viola a razoável duração do processo e o dever de resposta da Administração. Na remessa oficial, aplica-se o artigo 496, § 4º, do CPC, com julgamento monocrático pelo relator.</tese>
+<parameter name="resultado">Não conhecido — RemNecCiv 5013090-17.2022.4.03.6105, 15/03/2023 · 
+- A demora excessiva da Administração em decidir processo administrativo viola a razoável duração do processo e a Lei 9.784/1999. Julgamento monocrático com base no artigo 932 do CPC; remessa oficial não conhecida.</tese>
+<parameter name="resultado">Não conhecido — RemNecCiv 5001660-51.2022.4.03.6143, 27/02/2023 · 
+- A mora administrativa em observar prazo legal para decidir recurso administrativo viola a Lei 9.784/1999 e a duração razoável do processo. Não se conhece da remessa oficial quando a sentença concessiva da segurança segue jurisprudência consolidada. — RemNecCiv 5017401-66.2022.4.03.6100, 17/02/2023 · Não conhecido
+- A demora da Administração em decidir recurso administrativo, além do prazo fixado em lei, viola a razoável duração do processo e o dever de decidir. Remessa necessária não conhecida, com base no artigo 496 do CPC e no artigo 932 do CPC. — RemNecCiv 5013022-82.2022.4.03.6100, 17/02/2023 · Não conhecido
+- A mora administrativa em observar prazo legal para decidir recurso viola a Lei 9.784/1999 e a razoável duração do processo. Remessa necessária não conhecida, com base no artigo 496, § 4º, do CPC, por decisão monocrática. — RemNecCiv 5006120-58.2022.4.03.6183, 17/02/2023 · Não conhecido
+- A Administração deve observar o prazo legal para decidir recurso administrativo, sob pena de violação da razoável duração do processo. Remessa necessária não conhecida, com base no artigo 496, § 4º, do CPC, e decisão monocrática do relator. — RemNecCiv 5005560-83.2022.4.03.6000, 16/02/2023 · Não conhecido
+- A mora da Administração em observar prazo legal para decidir recurso administrativo viola a razoável duração do processo e a Lei 9.784/1999. Não se conhece da remessa oficial por decisão monocrática, nos termos do art. 496, § 4º, do CPC. — RemNecCiv 5002266-12.2022.4.03.6133, 16/02/2023 · Não conhecido
+- Não se conhece da remessa necessária quando o mandado de segurança já assegurou a apreciação tempestiva do recurso administrativo. A demora administrativa injustificada viola a razoável duração do processo e o dever de resposta da Administração. — RemNecCiv 5008809-33.2022.4.03.6100, 15/02/2023 · Não conhecido
+- A demora da Administração em observar prazo legal para decidir recurso administrativo viola a razoável duração do processo. A remessa oficial não foi conhecida, com base no artigo 496 do CPC. — RemNecCiv 5002144-63.2022.4.03.6144, 15/02/2023 · Não conhecido
+- A demora excessiva da Administração em decidir recurso administrativo viola a razoável duração do processo e os prazos da Lei 9.784/1999. Em remessa oficial, o relator não conhece do recurso com base no art. 496, § 4º, CPC, por tratar-se de caso de julgamento monocrático.</tese>
+<parameter name="resultado">Não conhecido — RemNecCiv 5029436-92.2021.4.03.6100, 29/06/2022 · 
+- A demora da Administração em decidir recurso administrativo, além do prazo legal, viola a razoável duração do processo. Nesse caso, a remessa necessária não foi conhecida, com base no artigo 496 do CPC. — RemNecCiv 5000925-69.2022.4.03.6126, 28/06/2022 · Não conhecido
+- A mora da Administração em observar o prazo legal para decidir processo administrativo viola a razoável duração do processo. Remessa necessária não conhecida, com base no artigo 496, § 4º, do CPC, por decisão monocrática. — RemNecCiv 5002202-02.2021.4.03.6112, 28/06/2022 · Não conhecido
+- A demora da Administração em decidir recurso administrativo, além do prazo legal, viola a razoável duração do processo. Cabe julgamento monocrático e não se conhece da remessa oficial. — RemNecCiv 5006439-52.2020.4.03.6100, 30/05/2022 · Não conhecido
+- Há mora administrativa quando o órgão não observa o prazo legal para decidir processo administrativo, violando a razoável duração do processo. Não se conhece da remessa necessária nessa hipótese. — RemNecCiv 5024378-45.2020.4.03.6100, 27/05/2022 · Não conhecido
+- Há mora administrativa quando o órgão não observa o prazo legal para análise de procedimento administrativo, violando a razoável duração do processo. A remessa necessária não foi conhecida com base no artigo 496 do CPC. — RemNecCiv 5008514-72.2021.4.03.6183, 17/05/2022 · Não conhecido
+- A mora administrativa em decidir recurso previdenciário, além do prazo legal, viola a duração razoável do processo. Por isso, a remessa oficial não foi conhecida, mantida a concessão da segurança. — RemNecCiv 5001394-49.2021.4.03.6127, 17/05/2022 · Não conhecido
+- A demora da Administração em observar o prazo legal para decidir recurso administrativo viola a razoável duração do processo. Na remessa oficial, não se conheceu do recurso com base no artigo 496 do CPC.</tese>
+<parameter name="resultado">Não conhecido — RemNecCiv 5001781-09.2021.4.03.6113, 28/03/2022 · 
+- A remessa necessária não é conhecida com base no artigo 496 do CPC. A mora administrativa na apreciação de pedido viola a razoável duração do processo e os prazos da Lei 9.784/1999. — RemNecCiv 5002384-94.2021.4.03.6109, 28/03/2022 · Não conhecido
+- A demora injustificada da Administração em decidir processo administrativo viola a razoável duração do processo e o dever de decidir no prazo legal. Remessa oficial não conhecida com base no artigo 496 do CPC. — RemNecCiv 5001884-97.2021.4.03.6183, 25/03/2022 · Não conhecido
+- A mora administrativa em observar o prazo legal para decidir recurso administrativo viola a razoável duração do processo. Não se conhece da remessa oficial quando a sentença concessiva da segurança está em consonância com a jurisprudência consolidada. — RemNecCiv 5010074-07.2021.4.03.6100, 31/01/2022 · Não conhecido
+
+## Homologação de acordo sobre correção monetária em cumprimento de sentença (21)
+- Havendo concordância expressa da parte contrária, o acordo sobre critérios de correção monetária é homologado por decisão monocrática, valendo como título executivo judicial. Os embargos de declaração opostos pela autarquia são julgados prejudicados. — ApCiv 5002085-51.2024.4.03.6000, 30/11/2026 · Outro
+- Havendo concordância expressa do autor, o acordo é homologado por decisão monocrática, valendo como título executivo judicial. Os embargos de declaração opostos pelo INSS ficam prejudicados. — ApCiv 5319623-32.2026.4.03.9999, 30/11/2026 · Prejudicado
+- Havendo concordância expressa da parte autora com a proposta de acordo do INSS, o acordo é homologado por decisão monocrática, valendo como título executivo judicial, e os embargos de declaração ficam prejudicados. — ApCiv 5000403-57.2021.4.03.6003, 30/11/2026 · Outro
 -  — ApCiv 5108431-86.2026.4.03.9999, 29/10/2026 · 
 - Havendo concordância expressa da parte autora, homologa-se o acordo sobre correção monetária e julgam-se prejudicados os embargos de declaração. A decisão homologatória vale como título executivo judicial. — ApCiv 5003119-29.2023.4.03.9999, 28/10/2026 · Prejudicado
 - Havendo concordância expressa da parte autora, homologa-se o acordo, com força de título executivo judicial, e julgam-se prejudicados os embargos de declaração. — ApCiv 5066569-38.2026.4.03.9999, 28/10/2026 · Outro
@@ -21,25 +56,6 @@ Gerado do índice dos julgados do Relator (1752 julgados, 1629 assuntos). Teses 
 - Havendo concordância expressa da parte autora, o acordo sobre correção monetária é homologado como título executivo judicial, com prejuízo dos embargos de declaração. Julgado monocrático. — ApCiv 5000810-32.2022.4.03.6002, 03/07/2026 · Outro
 - Havendo concordância expressa da parte autora, homologa-se o acordo sobre correção monetária, com força de título executivo judicial. Os embargos de declaração opostos pela autarquia ficam prejudicados. — ApCiv 5144718-48.2026.4.03.9999, 24/06/2026 · Outro
 - Havendo concordância expressa da parte autora, homologa-se o acordo sobre correção monetária e julgam-se prejudicados os embargos de declaração. A decisão homologatória vale como título executivo judicial. — ApCiv 5087384-56.2026.4.03.9999, 08/06/2026 · Prejudicado
-
-## Mora administrativa em recurso previdenciário; prazo legal em mandado de segurança (15)
-- A demora da Administração em decidir recurso administrativo, além do prazo legal, viola a razoável duração do processo. A remessa necessária não foi conhecida, com base no artigo 496, § 4º, do CPC, e no artigo 932 do CPC. — RemNecCiv 5031628-61.2022.4.03.6100, 31/03/2023 · Não conhecido
-- A Administração deve decidir recurso administrativo dentro do prazo legal. A demora injustificada viola a razoável duração do processo e o direito de petição. Remessa necessária não conhecida com base no artigo 496, § 4º, CPC. — RemNecCiv 5024340-62.2022.4.03.6100, 29/03/2023 · Não conhecido
-- A Administração deve decidir recurso administrativo dentro do prazo legal, sob pena de violação da razoável duração do processo. A remessa necessária não foi conhecida, com base no artigo 496, § 4º, do CPC, e na decisão monocrática do relator. — RemNecCiv 5010515-51.2022.4.03.6100, 20/03/2023 · Não conhecido
-- A Administração deve decidir recurso administrativo dentro do prazo legal, sob pena de violação da razoável duração do processo. Remessa necessária não conhecida com base no artigo 496, § 4º, CPC, e no artigo 932, CPC. — RemNecCiv 5004481-60.2022.4.03.6100, 17/03/2023 · Não conhecido
-- A Administração deve decidir o recurso administrativo dentro do prazo legal, sob pena de violação à duração razoável do processo. Remessa oficial não conhecida com base no artigo 496, § 4º, CPC. — RemNecCiv 5023946-55.2022.4.03.6100, 16/03/2023 · Não conhecido
-- A Administração deve decidir recurso administrativo dentro do prazo legal, sob pena de violação à razoável duração do processo. Remessa oficial não conhecida, com decisão monocrática com base no art. 932 do CPC. — RemNecCiv 5025978-33.2022.4.03.6100, 16/03/2023 · Não conhecido
-- A demora administrativa em observar prazo legal viola a razoável duração do processo e o dever de resposta da Administração. Na remessa oficial, aplica-se o artigo 496, § 4º, do CPC, com julgamento monocrático pelo relator.</tese>
-<parameter name="resultado">Não conhecido — RemNecCiv 5013090-17.2022.4.03.6105, 15/03/2023 · 
-- A demora excessiva da Administração em decidir processo administrativo viola a razoável duração do processo e a Lei 9.784/1999. Julgamento monocrático com base no artigo 932 do CPC; remessa oficial não conhecida.</tese>
-<parameter name="resultado">Não conhecido — RemNecCiv 5001660-51.2022.4.03.6143, 27/02/2023 · 
-- A mora administrativa em observar prazo legal para decidir recurso administrativo viola a Lei 9.784/1999 e a duração razoável do processo. Não se conhece da remessa oficial quando a sentença concessiva da segurança segue jurisprudência consolidada. — RemNecCiv 5017401-66.2022.4.03.6100, 17/02/2023 · Não conhecido
-- A demora da Administração em decidir recurso administrativo, além do prazo fixado em lei, viola a razoável duração do processo e o dever de decidir. Remessa necessária não conhecida, com base no artigo 496 do CPC e no artigo 932 do CPC. — RemNecCiv 5013022-82.2022.4.03.6100, 17/02/2023 · Não conhecido
-- A mora administrativa em observar prazo legal para decidir recurso viola a Lei 9.784/1999 e a razoável duração do processo. Remessa necessária não conhecida, com base no artigo 496, § 4º, do CPC, por decisão monocrática. — RemNecCiv 5006120-58.2022.4.03.6183, 17/02/2023 · Não conhecido
-- A Administração deve observar o prazo legal para decidir recurso administrativo, sob pena de violação da razoável duração do processo. Remessa necessária não conhecida, com base no artigo 496, § 4º, do CPC, e decisão monocrática do relator. — RemNecCiv 5005560-83.2022.4.03.6000, 16/02/2023 · Não conhecido
-- A mora da Administração em observar prazo legal para decidir recurso administrativo viola a razoável duração do processo e a Lei 9.784/1999. Não se conhece da remessa oficial por decisão monocrática, nos termos do art. 496, § 4º, do CPC. — RemNecCiv 5002266-12.2022.4.03.6133, 16/02/2023 · Não conhecido
-- Não se conhece da remessa necessária quando o mandado de segurança já assegurou a apreciação tempestiva do recurso administrativo. A demora administrativa injustificada viola a razoável duração do processo e o dever de resposta da Administração. — RemNecCiv 5008809-33.2022.4.03.6100, 15/02/2023 · Não conhecido
-- A demora da Administração em observar prazo legal para decidir recurso administrativo viola a razoável duração do processo. A remessa oficial não foi conhecida, com base no artigo 496 do CPC. — RemNecCiv 5002144-63.2022.4.03.6144, 15/02/2023 · Não conhecido
 
 ## Aposentadoria por idade rural; segurada especial; ausência de início de prova material (8)
 -  — ApCiv 5353066-71.2026.4.03.9999, 26/10/2026 · Parcialmente provido · Tema 629/STJ, Tema 692/STJ, Tema 642/STJ
@@ -61,6 +77,18 @@ Gerado do índice dos julgados do Relator (1752 julgados, 1629 assuntos). Teses 
 - Não basta a qualificação do cônjuge como lavrador para comprovar atividade rural da autora. A prova testemunhal não supre a ausência de início de prova material, e a falta de prova eficaz implica extinção do processo sem resolução do mérito. — ApCiv 5203006-23.2025.4.03.9999, 10/08/2026 · Parcialmente provido · Tema 554/STJ, Tema 629/STJ
 - A certidão eleitoral, a CTPS com vínculos antigos e distantes da carência, a certidão de casamento sem menção rural, a união estável apenas declaratória e o holerite de terceiro não comprovam atividade rural em economia familiar no período de carência. A prova oral não supre a ausência de início de prova material, impondo extinção do processo sem resolução do mérito. — ApCiv 5135516-47.2026.4.03.9999, 10/08/2026 · Outro · Tema 629/STJ
 - Certidões de nascimento dos filhos, não corroboradas por prova testemunhal robusta e distantes no tempo do período alegado, não servem como início de prova material. Documentos autodeclaratórios são inaptos. Sem prova eficaz, o processo é extinto sem resolução do mérito. — ApCiv 5001777-46.2024.4.03.9999, 14/04/2026 · Outro · Tema 629/STJ
+
+## Mora administrativa em implementar aposentadoria por tempo de contribuição (8)
+- Não cabe remessa necessária quando o julgamento se dá monocraticamente nos termos do artigo 932 do CPC. A mora administrativa na implementação de benefício já concedido viola a razoável duração do processo.</tese>
+<parameter name="resultado">Não conhecido — RemNecCiv 5034704-30.2021.4.03.6100, 27/06/2022 · 
+- Remessa necessária não conhecida com base no artigo 496, § 4º, do CPC, por se tratar de decisão monocrática fundada em jurisprudência dominante. A demora administrativa na implementação do benefício viola a razoável duração do processo. — RemNecCiv 5034375-18.2021.4.03.6100, 27/06/2022 · Não conhecido
+-  — RemNecCiv 5033937-89.2021.4.03.6100, 27/06/2022 · 
+- Não cabe remessa necessária quando a hipótese se enquadra no artigo 932 do CPC, por ser jurisprudência consolidada. A mora administrativa em observar prazo legal, com violação da Lei 9.784/1999 e da duração razoável do processo, justifica o julgamento monocrático.</tese>
+<parameter name="resultado">Não conhecido — RemNecCiv 5003985-65.2021.4.03.6100, 30/05/2022 · 
+- Não cabe remessa necessária quando a decisão se funda em jurisprudência consolidada, nos termos do artigo 496, § 4º, do CPC. A mora administrativa em observar prazo legal para implementar benefício já concedido viola a razoável duração do processo. — RemNecCiv 5001875-38.2021.4.03.6183, 23/05/2022 · Não conhecido
+- A demora da Administração em observar prazo legal para implementar benefício já concedido viola a duração razoável do processo. Não se conhece da remessa oficial por decisão monocrática, nos termos do artigo 932 do CPC e do § 4º do artigo 496. — RemNecCiv 5026514-78.2021.4.03.6100, 28/03/2022 · Não conhecido
+-  — RemNecCiv 5003962-64.2021.4.03.6183, 10/02/2022 · 
+- A demora administrativa em observar prazo legal para implementar benefício já concedido viola a Lei 9.784/1999 e a duração razoável do processo. Julgamento monocrático com base no artigo 932 do CPC dispensa remessa oficial, nos termos do artigo 496, § 4º, do CPC. — RemNecCiv 5003000-54.2021.4.03.6114, 01/02/2022 · Outro
 
 ## Agravo de instrumento contra decisão que defere perícia técnica em ação de vícios construtivos em imóvel do MCMV (6)
 - Não cabe agravo de instrumento contra decisão que defere perícia técnica, por não constar do rol do artigo 1.015 do CPC e por inexistir urgência que justifique a mitigação da taxatividade. O recurso não foi conhecido quanto a esse ponto e foi negado provimento quanto aos demais. — AI 5028265-91.2026.4.03.0000, 24/09/2026 · Desprovido
@@ -84,6 +112,27 @@ Gerado do índice dos julgados do Relator (1752 julgados, 1629 assuntos). Teses 
 -  — ApCiv 5162854-93.2026.4.03.9999, 09/06/2026 · Outro · Tema 554/STJ, Tema 629/STJ
 - Declarações de terceiros sobre cessão de pequena área rural não bastam para provar atividade rural em economia familiar. Diante da falta de prova eficaz, o processo deve ser extinto sem resolução do mérito, com apelação prejudicada. — ApCiv 5004774-36.2023.4.03.9999, 26/05/2026 · Outro · Tema 629/STJ
 -  — ApCiv 5003292-53.2023.4.03.9999, 12/05/2026 ·  · Tema 642/STJ, Tema 629/STJ
+
+## Mora administrativa em aposentadoria por tempo de contribuição; remessa necessária não conhecida (5)
+-  — RemNecCiv 5000787-63.2022.4.03.6139, 24/03/2023 · 
+- Não cabe remessa necessária em decisão monocrática fundada no artigo 932 do CPC, conforme o § 4º do artigo 496. A mora administrativa em observar prazo legal, com violação da razoável duração do processo, é matéria já consolidada na jurisprudência. — RemNecCiv 5005065-49.2021.4.03.6105, 10/05/2022 · Não conhecido
+- Não cabe remessa necessária quando a decisão monocrática do relator se fundamenta no artigo 932 do CPC, por jurisprudência consolidada. A demora administrativa em observar prazo legal, com violação da duração razoável do processo, está consolidada na jurisprudência. — RemNecCiv 5001063-30.2021.4.03.6107, 25/03/2022 · Não conhecido
+- Não cabe remessa necessária quando o julgamento se dá monocraticamente com base em jurisprudência dominante ou súmula, nos termos do artigo 932 do CPC. A demora administrativa em observar prazo legal viola a razoável duração do processo. — RemNecCiv 5003011-04.2021.4.03.6108, 25/03/2022 · Não conhecido
+- Há jurisprudência consolidada sobre a mora administrativa em observar prazo legal, afastando a remessa necessária nos casos do artigo 932 do CPC. A decisão monocrática é cabível quando amparada em jurisprudência dominante ou súmula. — RemNecCiv 5024880-47.2021.4.03.6100, 10/02/2022 · Não conhecido
+
+## Mora administrativa em implementar aposentadoria por tempo de contribuição já concedida (5)
+- A demora da Administração em cumprir decisão administrativa favorável ao segurado, sem justificativa, viola a razoável duração do processo. Cabe mandado de segurança para garantir o cumprimento do acórdão. Remessa necessária não conhecida por decisão monocrática do relator, nos termos do artigo 932 do CPC. — RemNecCiv 5033095-12.2021.4.03.6100, 30/06/2022 · Não conhecido
+- A demora da Administração em cumprir decisão e implementar benefício já concedido viola a razoável duração do processo e os prazos da Lei 9.784/1999. Remessa necessária não conhecida por decisão monocrática, nos termos do art. 932 do CPC e do § 4º do art. 496 do CPC. — RemNecCiv 5018583-24.2021.4.03.6100, 18/04/2022 · Não conhecido
+- Não cabe remessa necessária quando o julgamento se dá monocraticamente com base em jurisprudência dominante ou súmula, nos termos do artigo 932 do CPC. A demora administrativa em cumprir prazo legal pode ser discutida por mandado de segurança, por violar a razoável duração do processo. — RemNecCiv 5018687-16.2021.4.03.6100, 28/03/2022 · Não conhecido
+- A demora excessiva da Administração em observar prazo legal para implementar benefício já concedido viola a razoável duração do processo. Não cabe remessa oficial em hipóteses do artigo 932 do CPC, por decisão monocrática. — RemNecCiv 5022481-45.2021.4.03.6100, 25/03/2022 · Não conhecido
+-  — RemNecCiv 5015304-09.2020.4.03.6183, 25/02/2022 · 
+
+## Mora administrativa em decidir recurso sobre benefício previdenciário (5)
+- A Administração deve observar o prazo legal para decidir recurso administrativo, sob pena de violação à duração razoável do processo. A decisão de primeiro grau que garantiu essa apreciação foi mantida, e a remessa oficial não foi conhecida. — RemNecCiv 5035662-16.2021.4.03.6100, 27/06/2022 · Não conhecido
+- Não se conhece da remessa necessária, com base no artigo 496 do CPC. A decisão monocrática segue a jurisprudência consolidada sobre a mora administrativa. — RemNecCiv 5019443-59.2020.4.03.6100, 22/04/2022 · Não conhecido
+- A Administração deve observar o prazo legal para decidir processo administrativo, sob pena de violação à razoável duração do processo. Remessa necessária não conhecida, com base no artigo 496 do CPC. — RemNecCiv 5003748-73.2021.4.03.6183, 18/04/2022 · Não conhecido
+- Não se conhece da remessa necessária. A mora administrativa em observar prazo legal para decidir processo administrativo viola a duração razoável do processo e os artigos 49 e 59, § 1º, da Lei 9.784/1999. — RemNecCiv 5001593-22.2021.4.03.6111, 28/03/2022 · Não conhecido
+- A Administração deve observar o prazo legal para decidir processo administrativo, sob pena de violação à duração razoável do processo. Remessa necessária não conhecida por decisão monocrática. — RemNecCiv 5004123-39.2020.4.03.6109, 28/03/2022 · Não conhecido
 
 ## Aposentadoria por idade rural de segurada especial; início de prova material com prova testemunhal (4)
 - Início de prova material corroborado por prova testemunhal coerente e convergente comprova o trabalho rural em regime de economia familiar pelo período de carência. Cumprido o requisito etário, a aposentadoria é devida desde o requerimento administrativo, reformando-se apenas os consectários legais. — ApCiv 5062176-07.2025.4.03.9999, 15/09/2026 · Parcialmente provido
@@ -109,6 +158,34 @@ Gerado do índice dos julgados do Relator (1752 julgados, 1629 assuntos). Teses 
 - Havendo pedido de desistência do recurso, ele é homologado nos termos do art. 998 do CPC, com certificação do trânsito em julgado. — ApCiv 5044333-34.2022.4.03.9999, 14/10/2022 · Outro
 - A desistência do recurso, formulada antes do julgamento, é homologada nos termos do art. 998 do CPC. Com a homologação, transita em julgado a decisão recorrida. — ApCiv 5001626-85.2021.4.03.9999, 11/10/2022 · Outro
 - Homologada a desistência do recurso de apelação, com fundamento no art. 998 do CPC. Determinado o trânsito em julgado e a devolução dos autos à Vara de origem. — ApCiv 6119988-97.2019.4.03.9999, 26/09/2022 · Outro
+
+## Mora administrativa em recurso sobre benefício previdenciário; prazo legal (4)
+- Não se conhece da remessa necessária, com base no artigo 496 do CPC, em caso de mora administrativa em observar prazo legal. A jurisprudência sobre a matéria é consolidada. — RemNecCiv 5012835-74.2022.4.03.6100, 15/02/2023 · Não conhecido
+- A mora administrativa em observar prazo legal para decidir processo administrativo viola a Lei 9.784/1999 e a razoável duração do processo. Remessa necessária não conhecida, com base no art. 496 do CPC. — RemNecCiv 5022997-65.2021.4.03.6100, 28/06/2022 · Não conhecido
+-  — RemNecCiv 5020184-65.2021.4.03.6100, 30/04/2022 · 
+- A mora administrativa em observar prazo legal para decidir processo administrativo viola a razoável duração do processo. Remessa necessária não conhecida com base no artigo 496 do CPC. — RemNecCiv 5000104-25.2021.4.03.6183, 25/02/2022 · Não conhecido
+
+## Mora administrativa em recurso sobre benefício previdenciário (4)
+- Não se conhece da remessa necessária em mandado de segurança contra mora administrativa em observar prazo legal. A jurisprudência do STJ admite julgamento monocrático com base no art. 932, IV e V, do CPC. — RemNecCiv 5017759-31.2022.4.03.6100, 15/02/2023 · Não conhecido
+-  — RemNecCiv 5001485-63.2021.4.03.6120, 27/06/2022 · 
+- Não se conhece da remessa necessária em mandado de segurança que assegurou a observância do prazo legal para análise de recurso administrativo. A jurisprudência sobre a mora administrativa está consolidada. — RemNecCiv 5007363-29.2021.4.03.6100, 25/02/2022 · Não conhecido
+- Há mora administrativa quando a Administração não aprecia recurso no prazo legal, violando a razoável duração do processo. A remessa oficial não foi conhecida, com base no artigo 496 do CPC. — RemNecCiv 5026876-17.2020.4.03.6100, 25/02/2022 · Não conhecido
+
+## Mora administrativa em decidir recurso previdenciário; prazo legal (4)
+- A Administração deve decidir o recurso administrativo dentro do prazo legal, sob pena de violação da razoável duração do processo. Remessa necessária não conhecida, com base no artigo 496 do CPC. — RemNecCiv 5019202-51.2021.4.03.6100, 27/06/2022 · Não conhecido
+- A Administração deve decidir o recurso administrativo dentro do prazo legal, sob pena de violação ao princípio da duração razoável do processo. O texto não informa o resultado final da remessa, pois a decisão a declarou não conhecida. — RemNecCiv 5004893-19.2021.4.03.6102, 16/05/2022 · Não conhecido
+- Não se conhece da remessa necessária quando a sentença concessiva de segurança apenas assegura a observância do prazo legal para análise de recurso administrativo, em consonância com a jurisprudência consolidada sobre mora administrativa. O relator pode decidir monocraticamente com base no art. 932, IV e V, do CPC. — RemNecCiv 5004395-60.2020.4.03.6100, 25/02/2022 · Não conhecido
+- A demora injustificada da Administração em decidir processo administrativo viola a razoável duração do processo e o dever de decidir no prazo legal. Remessa necessária não conhecida, nos termos do artigo 496 do CPC. — RemNecCiv 5006729-33.2021.4.03.6100, 02/02/2022 · Não conhecido
+
+## Aposentadoria rural por idade; ausência de início de prova material; extinção sem resolução do mérito (3)
+- A certidão de casamento não informa profissão, e a CTPS e a carta de concessão do cônjuge não comprovam atividade rural pessoal da autora. Sem início de prova material, a prova testemunhal não basta e cabe extinção sem resolução do mérito, sem impedir nova demanda. — ApCiv 5395166-41.2026.4.03.9999, 04/12/2026 · Desprovido · Tema 629/STJ
+- Anotações em CTPS de companheiro não servem como início de prova material de atividade rural de outro membro da família, por ser contrato personalíssimo. Sem início de prova material eficaz, o processo é extinto sem resolução do mérito, de ofício. — ApCiv 5000361-09.2025.4.03.9999, 14/04/2026 · Não conhecido · Tema 629/STJ
+- A certidão de casamento sem corroboração testemunhal robusta e com grande lapso temporal não serve como início de prova material. Ausente prova eficaz, o processo é extinto sem resolução do mérito, sem impedir nova ação. — ApCiv 5005454-21.2023.4.03.9999, 14/04/2026 · Outro · Tema 995/STJ, Tema 629/STJ
+
+## Aposentadoria por idade rural; ausência de início de prova material (3)
+-  — ApCiv 5388917-74.2026.4.03.9999, 04/12/2026 ·  · Tema 629/STJ
+-  — ApCiv 5142818-30.2026.4.03.9999, 27/08/2026 ·  · Tema 629/STJ
+-  — ApCiv 5005453-36.2023.4.03.9999, 31/03/2026 ·  · Tema 629/STJ
 
 ## Revisão de RMI de aposentadoria por tempo de contribuição com totalização Brasil-Portugal e piso do salário mínimo (3)
 - O benefício não pode ser fixado em valor inferior ao salário mínimo. A renda pode ser inferior ao mínimo apenas quando o segurado recebe benefício português e a soma ultrapassa o piso, o que não ocorreu no caso. — ApCiv 5003615-40.2022.4.03.6201, 28/09/2026 · Desprovido
@@ -138,6 +215,12 @@ Gerado do índice dos julgados do Relator (1752 julgados, 1629 assuntos). Teses 
 - Não há previsão legal para transformar remuneração integral de gestante afastada na pandemia em salário-maternidade para compensação. As Leis 14.151/2021 e 14.311/2022 não criam responsabilidade patrimonial da União, e a pretensão exigiria lei e fonte de custeio específicas.</tese>
 <parameter name="resultado">Desprovido — ApCiv 5004705-05.2021.4.03.6109, 03/08/2023 · 
 
+## Mora administrativa em concessão de aposentadoria por tempo de contribuição (3)
+- Não se conhece da remessa oficial em mandado de segurança que visa garantir o cumprimento de acórdão em processo administrativo previdenciário, com base no artigo 496, § 4º, do CPC, e decisão monocrática nos termos do artigo 932 do CPC. — RemNecCiv 5024160-46.2022.4.03.6100, 29/03/2023 · Não conhecido
+- Não cabe remessa necessária quando a decisão se fundamenta nas hipóteses do artigo 932 do CPC, conforme o § 4º do artigo 496. A mora administrativa na análise de processo com prazo legal viola a duração razoável do processo.</tese>
+<parameter name="resultado">Não conhecido — RemNecCiv 5027688-25.2021.4.03.6100, 27/06/2022 · 
+- A demora excessiva e injustificada da Administração em decidir processo administrativo viola o prazo legal e a razoável duração do processo. Admite-se o julgamento monocrático do recurso com base em jurisprudência dominante. — AI 5020113-30.2021.4.03.0000, 30/05/2022 · Provido
+
 ## Mora administrativa em revisão de benefício assistencial à pessoa com deficiência (3)
 - A mora administrativa em decidir pedido dentro do prazo legal viola a razoável duração do processo. Remessa oficial não conhecida, com base no artigo 496, § 4º, do CPC, e decisão monocrática do relator. — RemNecCiv 5001340-65.2021.4.03.6133, 22/03/2023 · Não conhecido
 - Há mora administrativa quando o requerimento não é apreciado no prazo legal, violando a razoável duração do processo. A remessa oficial não foi conhecida, com fundamento no artigo 496, §4º, do CPC, e aplicação monocrática do artigo 932 do CPC. — RemNecCiv 5026680-76.2022.4.03.6100, 10/03/2023 · Não conhecido
@@ -147,6 +230,46 @@ Gerado do índice dos julgados do Relator (1752 julgados, 1629 assuntos). Teses 
 - A demora da Administração em cumprir diligência e decidir pedido administrativo viola a razoável duração do processo. Remessa necessária não conhecida por decisão monocrática, com base no artigo 496, § 4º, do CPC. — RemNecCiv 5001564-36.2022.4.03.6143, 17/02/2023 · Não conhecido
 - Remessa oficial não conhecida por decisão monocrática, nos termos do artigo 496, § 4º, do CPC, com base no artigo 932 do CPC. A jurisprudência consolidada reconhece a violação à razoável duração do processo administrativo. — RemNecCiv 5013181-25.2022.4.03.6100, 17/02/2023 · Não conhecido
 - Remessa oficial não conhecida por decisão monocrática, com base no artigo 496, § 4º, do CPC e no artigo 932 do CPC. A jurisprudência é consolidada sobre a razoável duração do processo administrativo. — RemNecCiv 5001312-60.2022.4.03.6134, 17/02/2023 · Não conhecido
+
+## Mora administrativa em aposentadoria por tempo de contribuição; remessa oficial não conhecida (3)
+- Não cabe remessa oficial quando o julgamento se dá monocraticamente com base no art. 932 do CPC, conforme o § 4º do art. 496. A demora em cumprir prazo legal para implementar benefício já concedido viola a razoável duração do processo administrativo. — RemNecCiv 5000559-11.2022.4.03.6100, 15/02/2023 · Não conhecido
+- Decisão monocrática do relator com base no artigo 932 do CPC dispensa remessa oficial, nos termos do artigo 496, § 4º, do CPC. A demora administrativa além do prazo legal viola a razoável duração do processo. — RemNecCiv 5016981-95.2021.4.03.6100, 28/03/2022 · Não conhecido
+- Decisão monocrática do relator, fundada em jurisprudência consolidada, dispensa remessa oficial, nos termos do artigo 496, § 4º, CPC. A remessa não foi conhecida. — RemNecCiv 5001462-80.2021.4.03.6100, 25/03/2022 · Não conhecido
+
+## Mora administrativa em apreciar recurso de benefício previdenciário (3)
+- Não se conhece da remessa necessária em mandado de segurança contra mora administrativa em observar prazo legal. A demora excessiva da Administração viola a razoável duração do processo e o direito de petição. — RemNecCiv 5017593-33.2021.4.03.6100, 27/06/2022 · Não conhecido
+- Há mora administrativa quando o recurso não é apreciado no prazo legal, violando a razoável duração do processo. Remessa necessária não conhecida, com base no artigo 496 do CPC. — RemNecCiv 5019496-74.2019.4.03.6100, 27/06/2022 · Não conhecido
+- Não se conhece da remessa necessária em mandado de segurança que assegurou a apreciação de recurso administrativo no prazo legal. A mora administrativa viola a razoável duração do processo e o direito de petição. — RemNecCiv 5006393-71.2021.4.03.6183, 25/02/2022 · Não conhecido
+
+## Mora administrativa em implementação de aposentadoria por tempo de contribuição (3)
+-  — RemNecCiv 5004711-33.2021.4.03.6102, 27/05/2022 · 
+-  — RemNecCiv 5011384-90.2021.4.03.6183, 20/04/2022 · 
+- Não cabe remessa necessária quando o caso se enquadra no artigo 932 do CPC, por decisão monocrática baseada em jurisprudência consolidada. A mora administrativa em observar prazo legal viola a razoável duração do processo.</tese>
+<parameter name="resultado">Não conhecido — RemNecCiv 5000020-79.2021.4.03.6100, 28/03/2022 · 
+
+## Mora administrativa em implantar aposentadoria por tempo de contribuição (3)
+- Excesso de prazo em procedimento administrativo viola a razoável duração do processo e a Lei 9.784/1999. Remessa necessária não conhecida por decisão monocrática, nos termos do art. 496, § 4º, do CPC. — RemNecCiv 5002376-66.2021.4.03.6126, 23/05/2022 · Não conhecido
+-  — RemNecCiv 5004952-32.2021.4.03.6126, 28/03/2022 · 
+- A demora da Administração em observar prazo legal para implementar benefício já concedido viola a razoável duração do processo. Por isso, o mandado de segurança deve ser deferido. Remessa necessária não conhecida, nos termos do artigo 496, § 4º, do CPC, por se tratar de hipótese do artigo 932.</tese>
+<parameter name="resultado">Não conhecido — RemNecCiv 5006589-24.2020.4.03.6103, 24/02/2022 · 
+
+## Benefício por incapacidade; cerceamento de defesa; laudo pericial suficiente (2)
+- Laudo judicial com elementos suficientes afasta o cerceamento de defesa quando não há vício técnico demonstrado. Não comprovada incapacidade laborativa, a prova testemunhal é desnecessária e a apelação é desprovida. — ApCiv 5423130-09.2026.4.03.9999, 04/12/2026 · Desprovido
+- A divergência quanto às conclusões do laudo pericial é matéria de mérito e não configura cerceamento de defesa. Laudo com análise de prontuários e exames, sem incapacidade constatada, prevalece para afastar o benefício. — ApCiv 5121586-93.2025.4.03.9999, 12/05/2026 · Desprovido
+
+## Benefício por incapacidade; ausência de comprovação da incapacidade laboral (2)
+-  — ApCiv 5443997-23.2026.4.03.9999, 04/12/2026 ·  · Tema 1.013/STJ
+- Não comprovada a incapacidade laboral pelo laudo pericial, o benefício por incapacidade é indevido. A divergência entre avaliações médicas, por si só, não desqualifica o laudo judicial. Aspectos de reinserção no mercado não afastam a exigência de incapacidade. — ApCiv 5455903-10.2026.4.03.9999, 04/12/2026 · Desprovido · Tema 1.013/STJ
+
+## Aposentadoria por idade rural de segurada especial; insuficiência de início de prova material (2)
+-  — ApCiv 5453101-39.2026.4.03.9999, 04/12/2026 ·  · Tema 629/STJ
+- A prova documental em nome de terceiros e o CNIS com vínculos urbanos não comprovam, por si, o labor rural pessoal durante a carência. A prova testemunhal imprecisa, sem delimitação de datas, não supre a deficiência, o que enseja extinção sem resolução do mérito. — ApCiv 5150377-38.2026.4.03.9999, 27/08/2026 · Parcialmente provido · Tema 629/STJ
+
+## Pensão por morte; consectários legais; correção monetária e juros após EC 136/2025 (2)
+- A tese do Tema 1.419 restringe-se ao período de vigência da redação original do artigo 3º da EC 113/2021. A partir da EC 136/2025, aplicam-se os critérios dos artigos 389, parágrafo único, e 406 do Código Civil, conforme o Manual de Cálculos da Justiça Federal.</tese>
+<parameter name="resultado">Acórdão mantido — ApelRemNec 5001507-56.2023.4.03.9999, 30/11/2026 ·  · Tema 1.419/STF, Tema 810/STF
+- A tese do Tema 1.419 restringe-se ao período da redação original do artigo 3º da EC 113/2021. A partir da EC 136/2025, aplicam-se os artigos 389, parágrafo único, e 406 do Código Civil, com correção pelo INPC e juros pela Selic deduzido o INPC. Juízo de retratação não acolhido.</tese>
+<parameter name="resultado">Acórdão mantido — ApCiv 5005215-17.2023.4.03.9999, 30/11/2026 ·  · Tema 1.419/STF, Tema 810/STF
 
 ## Aposentadoria por idade rural; juízo de retratação; consectários legais; correção monetária e juros de mora (2)
 - Os consectários devem seguir o Tema 810/STF até a EC 113/2021, a taxa Selic exclusiva até a EC 136/2025 e, depois, os artigos 389, parágrafo único, e 406 do Código Civil. O Tema 1.419/STF não se projeta automaticamente sobre o regime da EC 136/2025. — ApCiv 5005049-82.2023.4.03.9999, 26/10/2026 · Retratação exercida · Tema 810/STF, Tema 1.419/STF
@@ -197,10 +320,6 @@ Gerado do índice dos julgados do Relator (1752 julgados, 1629 assuntos). Teses 
 ## Aposentadoria por idade rural; ausência de início de prova material contemporâneo à carência (2)
 - Não há cerceamento de defesa quando a parte, intimada para especificar provas, pede apenas testemunhal e não se insurge contra o saneamento. Documentos anteriores à carência não comprovam atividade rural no período exigido, e prova testemunhal não supre a ausência de início de prova material contemporâneo. Extinção sem resolução do mérito mantida. — ApCiv 5227399-75.2026.4.03.9999, 27/08/2026 · Desprovido · Tema 629/STJ
 -  — ApCiv 5187808-09.2026.4.03.9999, 10/08/2026 ·  · Tema 629/STJ
-
-## Aposentadoria por idade rural; ausência de início de prova material (2)
--  — ApCiv 5142818-30.2026.4.03.9999, 27/08/2026 ·  · Tema 629/STJ
--  — ApCiv 5005453-36.2023.4.03.9999, 31/03/2026 ·  · Tema 629/STJ
 
 ## Aposentadoria por idade rural; início de prova material com prova testemunhal (2)
 - Início de prova material em nome da segurada, corroborado por prova testemunhal idônea, comprova o labor rural para a aposentadoria por idade rural. Documentos em nome do companheiro podem compor o conjunto probatório, sem estender automaticamente a condição rural. — ApCiv 5161154-82.2026.4.03.9999, 27/08/2026 · Desprovido
@@ -258,10 +377,6 @@ Gerado do índice dos julgados do Relator (1752 julgados, 1629 assuntos). Teses 
 - A qualidade de segurado deve existir na data do início da incapacidade, não na data de início da doença. Expirado o período de graça antes dessa data, o benefício é indevido. Não se prorroga o período de graça sem prova do desemprego involuntário. — ApCiv 5142873-78.2026.4.03.9999, 26/05/2026 · Desprovido · Tema 1.360/STJ
 - Sem contraprova técnica nem indicação de data anterior de início da incapacidade, prevalece a data fixada pelo laudo judicial. Entre essa data e a última contribuição decorreu prazo superior ao período de graça, o que afasta a qualidade de segurado. Apelação desprovida. — ApCiv 5143994-44.2026.4.03.9999, 12/05/2026 · Desprovido
 
-## Aposentadoria rural por idade; ausência de início de prova material; extinção sem resolução do mérito (2)
-- Anotações em CTPS de companheiro não servem como início de prova material de atividade rural de outro membro da família, por ser contrato personalíssimo. Sem início de prova material eficaz, o processo é extinto sem resolução do mérito, de ofício. — ApCiv 5000361-09.2025.4.03.9999, 14/04/2026 · Não conhecido · Tema 629/STJ
-- A certidão de casamento sem corroboração testemunhal robusta e com grande lapso temporal não serve como início de prova material. Ausente prova eficaz, o processo é extinto sem resolução do mérito, sem impedir nova ação. — ApCiv 5005454-21.2023.4.03.9999, 14/04/2026 · Outro · Tema 995/STJ, Tema 629/STJ
-
 ## Salário-maternidade; período de graça prorrogado por desemprego involuntário (2)
 - Comprovado o desemprego involuntário por anotação na CTPS, o período de graça é prorrogado por 24 meses e a qualidade de segurada se mantém na data do parto. Apelação do INSS desprovida, com honorários recursais de 1%. — ApCiv 5144548-13.2025.4.03.9999, 14/04/2026 · Desprovido
 - Comprovado o desemprego involuntário por CTPS, CNIS e prova testemunhal, o período de graça é prorrogado por mais 12 meses, mantendo a qualidade de segurada na data do parto. Faz jus ao salário-maternidade. — ApCiv 5144400-02.2025.4.03.9999, 14/04/2026 · Provido · Tema 810/STF, Tema 1.105/STJ
@@ -293,6 +408,10 @@ Gerado do índice dos julgados do Relator (1752 julgados, 1629 assuntos). Teses 
 - A demora da Administração em decidir requerimento, além do prazo legal, viola a duração razoável do processo e o direito de petição. A remessa oficial não foi conhecida, com base no artigo 496, CPC. — RemNecCiv 5013597-90.2022.4.03.6100, 11/04/2023 · Não conhecido
 - A Administração deve decidir o requerimento administrativo dentro do prazo legal, sob pena de violação da razoável duração do processo. A remessa necessária não foi conhecida, com base no artigo 496, § 4º, do CPC, e no artigo 932 do CPC. — RemNecCiv 5001626-63.2022.4.03.6115, 28/03/2023 · Não conhecido
 
+## Mora administrativa em aposentadoria por tempo de contribuição (2)
+- A mora administrativa em observar prazo legal viola a duração razoável do processo. Não se conhece da remessa oficial, por decisão monocrática, com base no artigo 496, § 4º, CPC. — RemNecCiv 5032880-02.2022.4.03.6100, 23/03/2023 · Não conhecido
+- Prazo legal excedido em processo administrativo viola a razoável duração do processo. Admite-se ordem para impulsionar o procedimento. Remessa necessária não conhecida com base no artigo 496, § 4º, CPC. — RemNecCiv 5030258-81.2021.4.03.6100, 15/06/2022 · Não conhecido
+
 ## Indenização por danos morais por cessação de auxílio-doença após perícia administrativa (2)
 -  — ApCiv 5002596-19.2019.4.03.6002, 20/03/2023 · 
 - A cessação de auxílio-doença por perícia administrativa, sem conduta particularmente gravosa, não gera dano moral indenizável. O indeferimento insere-se no regular exercício do poder-dever da Administração. — ApCiv 5004594-70.2020.4.03.6104, 23/09/2022 · Desprovido
@@ -300,6 +419,14 @@ Gerado do índice dos julgados do Relator (1752 julgados, 1629 assuntos). Teses 
 ## Mora administrativa em recurso sobre benefício previdenciário; multa diária em mandado de segurança (2)
 - Reconhece-se o dever da Administração de decidir recurso no prazo legal, mas a multa diária não se mantém. Remessa necessária conhecida em parte e provida parcialmente, nos termos do artigo 932 do CPC. — RemNecCiv 5000516-54.2022.4.03.6139, 17/02/2023 · Parcialmente provido
 -  — RemNecCiv 5000552-65.2022.4.03.6117, 17/02/2023 · 
+
+## Mora administrativa em apreciar recurso sobre benefício previdenciário (2)
+- A demora da Administração em observar o prazo legal para decidir processo administrativo viola a razoável duração do processo. A remessa necessária não foi conhecida, com base no artigo 496 do CPC. — RemNecCiv 5027831-14.2021.4.03.6100, 17/02/2023 · Não conhecido
+- Não se conhece da remessa necessária. A mora administrativa em observar prazo legal viola a razoável duração do processo e o direito de petição. — RemNecCiv 5001389-72.2021.4.03.6112, 28/03/2022 · Não conhecido
+
+## Mora administrativa em apreciar recurso previdenciário em mandado de segurança (2)
+- Não se conhece da remessa necessária. A mora administrativa em observar prazo legal viola a razoável duração do processo e o direito de petição. — RemNecCiv 5017127-05.2022.4.03.6100, 15/02/2023 · Não conhecido
+- Não se conhece da remessa necessária nesse caso, com base no artigo 496 do CPC. A mora administrativa em observar prazo legal viola a duração razoável do processo e o direito de petição. — RemNecCiv 5001929-44.2021.4.03.6105, 10/02/2022 · Não conhecido
 
 ## Ação civil pública contra alteração de indexador de plano de previdência complementar (2)
 - A declaração incidental de inconstitucionalidade em ação civil pública não usurpa competência do STF. A modificação do indexador de atualização monetária é legítima se preservar adequadamente o valor do benefício, pois não há direito adquirido ao índice aplicável. — AI 5007025-85.2022.4.03.0000, 03/02/2023 · Provido
@@ -313,6 +440,620 @@ Gerado do índice dos julgados do Relator (1752 julgados, 1629 assuntos). Teses 
 - A autarquia é parte ilegítima quando o recurso administrativo está sob julgamento de órgão vinculado a outro ministério. Reconhecida a ilegitimidade, a União é integrada ao polo passivo, sem anulação dos atos anteriores.</tese>
 <parameter name="resultado">Provido — ApCiv 5003042-21.2021.4.03.6109, 24/11/2022 · 
 - O recurso pendente de julgamento no Conselho de Recursos da Previdência Social, órgão vinculado ao Ministério da Economia, afasta a legitimidade passiva do INSS. Por isso, a autarquia deve ser excluída da lide. — ApCiv 5016419-71.2021.4.03.6105, 26/09/2022 · Provido
+
+## Mora administrativa em recurso previdenciário pendente há mais de trinta dias (2)
+-  — ApCiv 5000490-22.2022.4.03.6118, 21/09/2022 · 
+- A Administração deve decidir recurso administrativo dentro do prazo legal, sob pena de violação à razoável duração do processo e à eficiência. Concedida a ordem para análise do recurso em trinta dias. — ApCiv 5001054-68.2021.4.03.6107, 24/06/2022 · Provido
+
+## Mora administrativa em recurso sobre aposentadoria por tempo de contribuição (2)
+- Há mora administrativa quando a Administração não observa o prazo legal para decidir processo administrativo, violando a duração razoável do processo. Com base no art. 496, § 4º, do CPC, não se conhece da remessa necessária nessa hipótese. — RemNecCiv 5014468-36.2020.4.03.6183, 30/06/2022 · Não conhecido
+- A demora da Administração em decidir recurso administrativo, além do prazo legal, viola a duração razoável do processo e a Lei 9.784/1999. Remessa necessária não conhecida, com base no artigo 496, § 4º, do CPC, e decisão monocrática do relator. — RemNecCiv 5023111-04.2021.4.03.6100, 30/06/2022 · Não conhecido
+
+## Mora administrativa em recurso previdenciário em mandado de segurança (2)
+- Remessa necessária não conhecida com base no artigo 496 do CPC, em decisão monocrática do relator. A mora administrativa em observar prazo legal viola a razoável duração do processo. — RemNecCiv 5008486-05.2021.4.03.6119, 23/05/2022 · Não conhecido
+- A Administração deve decidir recurso administrativo dentro do prazo legal, sob pena de violação à duração razoável do processo. A remessa oficial não foi conhecida, com fundamento no artigo 496 do CPC. — RemNecCiv 5009856-21.2021.4.03.6183, 22/04/2022 · Não conhecido
+
+## Mora administrativa em recurso previdenciário; prazo legal; remessa oficial (2)
+- A demora injustificada da Administração em decidir processo administrativo viola a razoável duração do processo e o dever de resposta. Remessa oficial não conhecida, nos termos do artigo 496 do CPC. — RemNecCiv 5025082-24.2021.4.03.6100, 29/04/2022 · Não conhecido
+- Há mora administrativa em observar prazo legal para decidir processo administrativo, violando a duração razoável do processo. A remessa oficial não foi conhecida, com base no artigo 496 do CPC.</tese>
+<parameter name="resultado">Não conhecido — RemNecCiv 5020479-05.2021.4.03.6100, 10/02/2022 · 
+
+## Mora administrativa em decidir recurso previdenciário em mandado de segurança (2)
+- Não se conhece da remessa necessária em mandado de segurança contra mora administrativa em decidir recurso previdenciário. A jurisprudência consolidada reconhece o direito à razoável duração do processo administrativo.</tese>
+<parameter name="resultado">Não conhecido — RemNecCiv 5019657-16.2021.4.03.6100, 25/04/2022 · 
+- A demora injustificada da Administração em decidir processo administrativo viola o prazo legal e a razoável duração do processo. Remessa necessária não conhecida, nos termos do artigo 496 do CPC. — RemNecCiv 5008358-82.2021.4.03.6119, 28/03/2022 · Não conhecido
+
+## Revisão de RMI com integração de auxílio-alimentação pago por vale, cartão ou tíquete até 11/11/2017; embargos rejeitados (1)
+- A repercussão geral não suspende automaticamente os processos, exigindo determinação específica de sobrestamento. Os embargos não se prestam à rediscussão do mérito, e os consectários devem observar os critérios fixados para cada período, em razão das EC 113/2021 e 136/2025. — ApelRemNec 5003036-73.2023.4.03.6002, 07/12/2026 · Embargos rejeitados · Tema 600/STF, Tema 810/STF, Tema 1.419/STF, Tema 1.437/STF, Tema 1.457/STF, Tema 1.484/STF
+
+## Embargos de declaração do INSS; aposentadoria por idade rural; consectários legais; Selic (1)
+-  — ApCiv 5280113-12.2026.4.03.9999, 07/12/2026 ·  · Tema 810/STF, Tema 1.457/STF, Tema 1.419/STF
+
+## Aposentadoria por idade rural; atividade rural descontínua; vínculos urbanos intercalados; embargos de declaração rejeitados (1)
+- Exercício urbano intercalado não impõe reinício da carência quando há efetivo retorno ao labor rural. Início de prova material corroborado por prova testemunhal supre a comprovação da carência, e a mera discordância quanto à valoração da prova não enseja embargos. — ApCiv 5277172-89.2026.4.03.9999, 07/12/2026 · Embargos rejeitados · Tema 642/STJ, Tema 554/STJ
+
+## Cumprimento individual de ACP; revisão IRSM fev/1994 em pensão por morte derivada de aposentadoria anterior a 1994 (1)
+-  — ApCiv 5000909-68.2024.4.03.9999, 07/12/2026 · 
+
+## Aposentadoria por tempo de contribuição da pessoa com deficiência; termo inicial; prova judicial; embargos de declaração (1)
+- A prova pericial judicial pode demonstrar a deficiência em período não abrangido pela avaliação administrativa, e o termo inicial dos efeitos financeiros pode ser fixado na citação sem contradição com a data de implementação dos requisitos. Consectários seguem os critérios por fases fixados em precedentes citados, com compensação de valores pagos administrativamente.</tese>
+<parameter name="resultado">Embargos rejeitados — ApelRemNec 5000001-14.2023.4.03.6000, 07/12/2026 ·  · Tema 810/STF, Tema 1.124/STJ, Tema 1.419/STF, Tema 1.457/STF
+
+## Aposentadoria por tempo de contribuição; tempo rural, especial e fator previdenciário; duplos embargos (1)
+- A prova testemunhal indicou início do trabalho rural aos 14 anos, sem prova do período anterior. Corrigido o cálculo, o autor não atinge o requisito do artigo 29-C da Lei 8.213/1991, sendo mantido o fator previdenciário. Período de exposição genérica a agrotóxicos, sem composição química e sem habitualidade, é tempo comum. — ApelRemNec 5062119-86.2025.4.03.9999, 07/12/2026 · Parcialmente provido
+
+## BPC à pessoa idosa, cessação administrativa, prescrição da recomposição retroativa, embargos rejeitados (1)
+- Embargos rejeitados, pois o acórdão examinou a prescrição e as iniciativas posteriores. A divergência com a tese do embargante não configura vício; consectários fixados conforme o Manual de Cálculos da Justiça Federal e as Emendas 113/2021 e 136/2025. — ApCiv 5005104-36.2022.4.03.6000, 07/12/2026 · Embargos rejeitados · Tema 810/STF, Tema 1.419/STF
+
+## Revisão de aposentadoria por tempo de contribuição; auxílio-alimentação por vales, talões ou cartões antes da Lei 13.467/2017 (1)
+- O reconhecimento de repercussão geral não suspende automaticamente os processos, e não há determinação de suspensão nacional. Embargos de declaração rejeitados quando o acórdão examinou as questões e a pretensão busca rediscutir o julgamento. — ApCiv 5002640-62.2024.4.03.6002, 07/12/2026 · Embargos rejeitados · Tema 1.437/STF, Tema 1.457/STF, Tema 810/STF, Tema 1.419/STF
+
+## Aposentadoria por idade urbana; embargos de declaração; consectários legais após EC 136/2025 (1)
+- Não cabe sobrestamento sem determinação específica de suspensão nacional pelo STF. Parcelas vencidas seguem critérios por fases: Tema 810/STF até a EC 113/2021, Selic exclusiva até a EC 136/2025 e, depois, artigos 389 e 406 do Código Civil. Embargos rejeitados.</tese>
+<parameter name="resultado">Embargos rejeitados — ApCiv 5002143-48.2024.4.03.6002, 07/12/2026 ·  · Tema 1.457/STF, Tema 1.484/STF, Tema 810/STF, Tema 1.419/STF
+
+## Embargos de declaração. Aposentadoria por idade rural. Segurada especial. Vínculo urbano no CNIS (1)
+- A presunção de veracidade dos registros do CNIS é relativa e deve ser valorada com o conjunto probatório. Erro material na indicação da categoria previdenciária pode ser corrigido de ofício, sem alterar o resultado. — ApCiv 5308672-76.2026.4.03.9999, 07/12/2026 · Embargos rejeitados · Tema 642/STJ
+
+## Embargos de declaração; aposentadoria por tempo de contribuição; tempo especial; PPP e responsável técnico (1)
+-  — ApelRemNec 5004474-48.2020.4.03.6000, 07/12/2026 · Embargos rejeitados
+
+## Aposentadoria especial de mecânico de veículos com exposição a agentes químicos e EPI (1)
+- Embargos rejeitados por inexistência de omissão, contradição ou obscuridade. A análise conjunta de PPP e laudos técnicos sustenta a especialidade, e os consectários seguem os temas e a EC 136/2025. — ApCiv 5243110-23.2026.4.03.9999, 07/12/2026 · Embargos rejeitados · Tema 555/STF, Tema 810/STF, Tema 1.419/STF, Tema 1.457/STF, Tema 1.090/STJ
+
+## Embargos de declaração do INSS em aposentadoria por tempo de contribuição com reafirmação da DER (1)
+- O prazo de 45 dias para implantação do benefício conta da intimação do INSS, feita após a definição da opção pelo benefício mais vantajoso, e os juros de mora dependem do descumprimento desse prazo. Os honorários devidos pelo INSS limitam-se às prestações vencidas até a data do acórdão concessivo, nos termos da Súmula 111/STJ e do Tema 1.105/STJ. Os consectários observam os critérios de cada fase, conforme a EC 113/2021 e a EC 136/2025. — ApCiv 5302626-71.2026.4.03.9999, 07/12/2026 · Embargos rejeitados · Tema 1.105/STJ, Tema 810/STF, Tema 1.419/STF
+
+## Benefício por incapacidade após período concedido administrativamente; incapacidade não comprovada (1)
+- A perícia judicial reconheceu incapacidade temporária apenas no período já coberto por benefício administrativo e constatou quadro estabilizado, com sequela leve e sem repercussão incapacitante atual. Ausente incapacidade atual e inviabilidade de reabilitação, não há direito a benefício por incapacidade temporária ou permanente. — ApCiv 5431859-24.2026.4.03.9999, 04/12/2026 · Desprovido
+
+## Aposentadoria por idade rural de segurada especial; carência não comprovada (1)
+-  — ApCiv 5434826-42.2026.4.03.9999, 04/12/2026 ·  · Tema 642/STJ
+
+## Restituição de benefício pago por tutela provisória revogada (1)
+-  — ApCiv 5422840-91.2026.4.03.9999, 04/12/2026 ·  · Tema 692/STJ
+
+## Aposentadoria por incapacidade permanente; perda da qualidade de segurada na data de início da incapacidade (1)
+-  — ApCiv 5375361-05.2026.4.03.9999, 04/12/2026 ·  · Tema 692/STJ
+
+## Restabelecimento de auxílio por incapacidade temporária com reabilitação profissional (1)
+-  — ApCiv 5394962-94.2026.4.03.9999, 04/12/2026 ·  · Tema 1.419
+
+## Benefício por incapacidade acidentário; incompetência absoluta da Justiça Federal; remessa ao TJMS (1)
+-  — ApCiv 5430022-31.2026.4.03.9999, 04/12/2026 · 
+
+## Auxílio-acidente por amputação de pododáctilos em acidente de trânsito (1)
+- A existência de sequela anatômica não basta para o auxílio-acidente. Exige-se redução da capacidade laboral para a atividade habitual, ainda que mínima, o que não foi demonstrado por laudo pericial conclusivo. — ApCiv 5421387-61.2026.4.03.9999, 04/12/2026 · Desprovido
+
+## Benefício por incapacidade com alegada doença ocupacional; incompetência da Justiça Federal (1)
+- A competência é definida pelo pedido e pela causa de pedir da inicial. Alegação de doença ocupacional caracteriza pretensão acidentária, de competência da Justiça Estadual, ainda que a perícia afaste o nexo. — ApCiv 5454452-47.2026.4.03.9999, 04/12/2026 · Outro
+
+## Auxílio-acidente. Redução da capacidade laborativa não comprovada. Preliminar de nulidade rejeitada (1)
+- A alegação de falta de explicitação do conceito de redução da capacidade laborativa não aponta vício da perícia. O auxílio-acidente exige sequela consolidada que reduza a capacidade para o trabalho habitual ou imponha maior esforço, o que não ficou comprovado. — ApCiv 5457393-67.2026.4.03.9999, 04/12/2026 · Desprovido
+
+## Auxílio por incapacidade temporária; prazo para prorrogação; tutela de urgência (1)
+- Incapacidade total e temporária, sem caráter permanente, justifica benefício temporário pelo prazo pericial, acrescido de 30 dias para pedido administrativo de prorrogação. Tutela de urgência assegura a implantação em 30 dias. — ApCiv 5459035-75.2026.4.03.9999, 04/12/2026 · Parcialmente provido
+
+## Benefício por incapacidade parcial e permanente com reabilitação profissional (1)
+- A idade, o histórico de trabalho e a experiência profissional não demonstraram inviabilidade de reabilitação, o que afasta a aposentadoria por incapacidade permanente. A incapacidade constatada justifica benefício por incapacidade temporária, com encaminhamento à reabilitação profissional, até que a segurada seja considerada apta.</tese>
+<parameter name="resultado">Parcialmente provido — ApCiv 5454664-68.2026.4.03.9999, 04/12/2026 ·  · Tema 810/STF, Tema 1.419/STF, Tema 1.105/STJ
+
+## Auxílio por incapacidade temporária; coisa julgada afastada por alteração fática (1)
+- A coisa julgada não impede novo pedido fundado em alteração fática e incapacidade posterior, com causa de pedir distinta. Compensação de valores e autodeclaração de acumulação são observadas na fase de cumprimento. — ApCiv 5407530-45.2026.4.03.9999, 04/12/2026 · Parcialmente provido
+
+## Cumprimento de sentença de benefício por incapacidade após extinção transitada em julgado (1)
+- A extinção definitiva da execução impede reabrir o cumprimento ou instaurar novo cumprimento com base no mesmo título. A alegação de ilegalidade da cessação administrativa deve ser deduzida pela via própria, com contraditório e ampla defesa. — ApCiv 5000194-11.2023.4.03.6006, 04/12/2026 · Desprovido
+
+## Benefício por incapacidade. Segurado especial. Atividade rural sem início de prova material (1)
+-  — ApCiv 5454699-28.2026.4.03.9999, 04/12/2026 · 
+
+## Benefício por incapacidade temporária em vez de permanente; reabilitação profissional (1)
+-  — ApCiv 5363870-98.2026.4.03.9999, 04/12/2026 · 
+
+## Aposentadoria especial; exposição a hidrocarbonetos; prova por similaridade (1)
+-  — ApCiv 5001275-70.2024.4.03.6002, 04/12/2026 · 
+
+## Auxílio por incapacidade; cerceamento de defesa; laudo pericial sem incapacidade (1)
+- O juiz pode indeferir diligências desnecessárias quando o conjunto probatório for suficiente. A ausência de especialização médica específica não invalida o laudo sem vícios técnicos, e a divergência com documentos médicos não basta para novo exame. — ApCiv 5001455-52.2025.4.03.6002, 04/12/2026 · Desprovido
+
+## Auxílio por incapacidade temporária em vez de aposentadoria por incapacidade permanente; consectários legais (1)
+- A incapacidade temporária, com possibilidade de recuperação funcional, não autoriza aposentadoria por incapacidade permanente, devendo ser concedido auxílio por incapacidade temporária. A ausência de prazo definido para o tratamento não torna a incapacidade permanente, e as condições pessoais e sociais não afastam a conclusão pericial.</tese>
+<parameter name="resultado">Provido — ApCiv 5373640-18.2026.4.03.9999, 04/12/2026 ·  · Tema 810/STF, Tema 1.419/STF
+
+## Auxílio-acidente. Redução da capacidade habitual não comprovada. Laudo pericial suficiente (1)
+- O auxílio-acidente exige sequela consolidada que reduza a capacidade para a atividade habitual, ainda que em grau mínimo, mas comprovada. Queixa de dor sem repercussão funcional objetiva não basta para a concessão. — ApCiv 5000263-15.2024.4.03.6004, 04/12/2026 · Desprovido
+
+## Aposentadoria por incapacidade permanente, termo inicial na data da perícia judicial (1)
+- A incapacidade permanente não ficou comprovada na data da cessação do benefício temporário. A concessão anterior por incapacidade temporária não prova, por si só, a permanência. Prevalece o laudo judicial, que fixou o início da incapacidade na própria perícia. — ApCiv 5420985-77.2026.4.03.9999, 04/12/2026 · Desprovido
+
+## Benefício por incapacidade decorrente de acidente do trabalho; incompetência da Justiça Federal (1)
+- Reconhecida pelo INSS a natureza acidentária do benefício, a competência é da Justiça Estadual, por exclusão do artigo 109, I, da Constituição. Constatada a incompetência absoluta, os autos são remetidos ao tribunal estadual competente. — ApCiv 5372961-18.2026.4.03.9999, 04/12/2026 · Outro
+
+## Auxílio-acidente por sequela permanente no punho esquerdo; termo inicial (1)
+- O auxílio-acidente é devido quando a sequela consolidada reduz a capacidade para a atividade habitual, ainda que em grau mínimo. O benefício é devido desde o dia seguinte à cessação do auxílio-doença, respeitada a prescrição quinquenal. — ApCiv 5003970-60.2025.4.03.6002, 04/12/2026 · Parcialmente provido
+
+## Auxílio-acidente após lesão no joelho sem redução da capacidade laboral (1)
+- O auxílio-acidente exige sequela que reduza a capacidade para o trabalho habitual, ainda que em grau mínimo. Benefício por incapacidade temporária anterior não comprova redução permanente após a consolidação das lesões. — ApCiv 5003326-26.2025.4.03.6000, 04/12/2026 · Desprovido · Tema 156/STJ, Tema 416/STJ, Tema 862/STJ
+
+## Auxílio-acidente e benefício por incapacidade; sequela de acidente sem redução da capacidade laboral (1)
+- Auxílio-acidente exige sequela consolidada que reduza a capacidade para o trabalho habitual, ainda que de forma mínima, mas demonstrada. Queixa de dor sem repercussão funcional objetiva e laudo de outro processo não afastam a perícia judicial que constatou preservação da mobilidade e da força.</tese>
+<parameter name="resultado">Desprovido — ApCiv 5001643-85.2024.4.03.6000, 04/12/2026 · 
+
+## Doença ocupacional equiparada a acidente do trabalho; incompetência da Justiça Federal (1)
+- A competência é fixada pelo pedido e pela causa de pedir na inicial. Causas acidentárias são da Justiça Estadual em ambas as instâncias, e a conclusão pericial sobre o nexo é matéria de mérito. — ApCiv 5419640-76.2026.4.03.9999, 04/12/2026 · Não conhecido
+
+## Benefício por incapacidade. Inépcia da inicial por contradição entre versões fáticas (1)
+- A petição inicial é inepta quando a narração dos fatos não leva logicamente à tutela pretendida. Contradição sobre o comparecimento à perícia administrativa afasta o interesse de agir ou impede a delimitação do ato impugnado. Extinção sem resolução do mérito mantida. — ApCiv 5000683-61.2026.4.03.6000, 04/12/2026 · Desprovido · Tema 350/STF, Tema 1.196/STF
+
+## Aposentadoria por incapacidade permanente e auxílio por incapacidade temporária; HIV controlado sem incapacidade laboral (1)
+- A concessão de benefícios por incapacidade exige comprovação de incapacidade laboral. Ausente essa incapacidade, o pedido de aposentadoria ou auxílio por incapacidade é improcedente, sendo irrelevante a análise de reinserção no mercado de trabalho. — ApCiv 5453113-53.2026.4.03.9999, 04/12/2026 · Desprovido · Tema 1.013/STJ
+
+## Auxílio-acidente por nexo concausal; declínio de competência à Justiça Estadual (1)
+- A Constituição exclui da competência da Justiça Federal as causas relativas a acidentes do trabalho. Reconhecido o nexo concausal, a demanda versa sobre benefício acidentário, cabendo à Justiça Estadual julgá-la. — ApCiv 5384071-14.2026.4.03.9999, 04/12/2026 · Outro
+
+## Auxílio-acidente após fratura de clavícula sem redução da capacidade habitual (1)
+-  — ApCiv 5002136-56.2024.4.03.6002, 04/12/2026 ·  · Tema 156/STJ, Tema 416/STJ, Tema 862/STJ
+
+## Aposentadoria por tempo de contribuição; tempo especial por categoria profissional; reafirmação da DER (1)
+- Enquadramento por categoria profissional em período anterior a 28/04/1995 exige prova da atividade no código do decreto aplicável; o código 2.3.3 não abrange toda atividade de servente na construção civil. A reafirmação da DER só é possível se o segurado cumpre os requisitos no curso do processo. — ApCiv 5313895-10.2026.4.03.9999, 04/12/2026 · Parcialmente provido · Tema 995/STJ
+
+## Aposentadoria por tempo de contribuição; coisa julgada sobre tempo especial; PPP retirado (1)
+- Havendo coisa julgada sobre a especialidade de período com base em PPP anterior, novo PPP de indícios de alteração não afasta a coisa julgada, sobretudo após sua retirada pela parte. Mantém-se a extinção sem resolução do mérito e a multa por litigância de má-fé. — ApCiv 5001866-32.2024.4.03.6002, 04/12/2026 · Desprovido
+
+## Auxílio por incapacidade temporária; atividade habitual de professora não comprovada (1)
+-  — ApCiv 0001763-37.2020.4.03.6201, 04/12/2026 · 
+
+## Aposentadoria rural por idade; início de prova material; extinção parcial sem resolução do mérito (1)
+- A prova testemunhal não supre a ausência de início de prova material para o período anterior. Sem prova material eficaz para esse período, o processo é extinto sem resolução do mérito quanto a ele, mantido o reconhecimento da atividade rural posterior. — ApCiv 5402195-45.2026.4.03.9999, 04/12/2026 · Desprovido · Tema 629/STJ
+
+## Aposentadoria rural por idade; segurada especial; ausência de início de prova material (1)
+-  — ApCiv 5423116-25.2026.4.03.9999, 04/12/2026 · Desprovido
+
+## Auxílio por incapacidade temporária após coisa julgada parcial; reabilitação profissional; termo inicial na citação (1)
+- A coisa julgada sobre perícia anterior não impede exame de incapacidade superveniente baseada em novos elementos. Na ausência de novo requerimento administrativo, o benefício é devido a partir da citação válida. — ApCiv 5360540-93.2026.4.03.9999, 04/12/2026 · Parcialmente provido · Tema 626/STJ
+
+## Aposentadoria por incapacidade permanente; laudo pericial contraditório; consectários legais (1)
+- A análise integral do laudo, com os documentos médicos, idade, baixa escolaridade e histórico braçal, demonstra incapacidade permanente sem possibilidade de reabilitação. Os consectários seguem os regimes de cada período, com Selic a partir de 9/12/2021 e INPC mais diferença Selic-INPC a partir de 9/9/2025.</tese>
+<parameter name="resultado">Parcialmente provido — ApCiv 5369850-26.2026.4.03.9999, 04/12/2026 ·  · Tema 810/STF
+
+## Auxílio por incapacidade temporária; doença degenerativa da coluna lombar; restabelecimento desde a cessação (1)
+- A incapacidade parcial para atividades habituais que exigem esforço físico intenso, sem possibilidade de alternância postural, autoriza o auxílio por incapacidade temporária com encaminhamento à reabilitação profissional, e não a aposentadoria por incapacidade permanente. O benefício é restabelecido desde a cessação administrativa quando a documentação médica demonstra a persistência da doença.</tese>
+<parameter name="resultado">Parcialmente provido — ApCiv 5375506-61.2026.4.03.9999, 04/12/2026 ·  · Tema 810/STF, Tema 1.105/STJ
+
+## Aposentadoria por incapacidade permanente; incapacidade temporária comprovada (1)
+- A incapacidade total e temporária, indicada por laudo pericial com reavaliação após 12 meses, não basta para aposentadoria por incapacidade permanente. Os elementos pessoais e profissionais não demonstram, com segurança, incapacidade permanente e impossibilidade de reabilitação. — ApCiv 5385502-83.2026.4.03.9999, 04/12/2026 · Desprovido
+
+## Auxílio por incapacidade temporária; aposentadoria por incapacidade permanente; termo inicial do benefício (1)
+- Incapacidade parcial e temporária, constatada em perícia judicial, não autoriza aposentadoria por incapacidade permanente. Sem prova de início anterior, o termo inicial é a data da perícia judicial. — ApCiv 5435042-03.2026.4.03.9999, 04/12/2026 · Desprovido
+
+## Benefícios por incapacidade; laudo pericial sem incapacidade laboral; improcedência (1)
+- A perícia judicial que conclui pela ausência de incapacidade laboral, com base em anamnese, exame e documentos médicos, afasta a concessão dos benefícios por incapacidade. Documentos particulares que atestam doenças não bastam para superar a conclusão técnica, e a divergência não exige nova perícia. — ApCiv 5377540-09.2026.4.03.9999, 04/12/2026 · Desprovido
+
+## Benefício por incapacidade não comprovada; laudo pericial e pareceres particulares (1)
+- A perícia judicial, completa e suficiente, afasta a incapacidade laboral quando o quadro clínico é estável e sem repercussão incapacitante. Pareceres médicos particulares divergentes não bastam para infirmar a conclusão pericial. — ApCiv 5398477-40.2026.4.03.9999, 04/12/2026 · Desprovido
+
+## Auxílio-acidente de segurado especial; período de graça; consectários legais (1)
+-  — ApCiv 5000508-14.2019.4.03.6000, 04/12/2026 ·  · Tema 810/STF, Tema 905/STJ, Tema 1.105/STJ
+
+## Benefício por incapacidade acidentário; competência da Justiça Comum Estadual (1)
+- Compete à Justiça Comum Estadual julgar ação de benefício por incapacidade decorrente de acidente do trabalho, por exclusão do art. 109, I, da Constituição. Declina-se a competência e remetem-se os autos ao Tribunal de Justiça estadual. — ApCiv 5377508-04.2026.4.03.9999, 04/12/2026 · Outro · Tema 414/STF
+
+## Aposentadoria por incapacidade permanente; termo inicial da incapacidade (1)
+-  — ApCiv 5419565-37.2026.4.03.9999, 04/12/2026 · 
+
+## Benefício por incapacidade temporária com aneurisma cerebral não roto; conversão em permanente e prazo para prorrogação (1)
+-  — ApCiv 5353020-82.2026.4.03.9999, 04/12/2026 · 
+
+## Benefício por incapacidade; extinção sem resolução do mérito por descumprimento de determinação de comprovar domicílio (1)
+- O endereço da petição inicial tem presunção relativa de veracidade, afastável por elementos dos autos. O descumprimento da determinação de comprovar o domicílio, após intimação regular, autoriza o indeferimento da inicial e a extinção sem resolução do mérito. A gratuidade da justiça suspende a exigibilidade da sucumbência.</tese>
+<parameter name="resultado">Desprovido — ApCiv 5422811-41.2026.4.03.9999, 04/12/2026 · 
+
+## Aposentadoria por incapacidade permanente versus incapacidade temporária (1)
+- A perícia judicial que indica incapacidade temporária, com prazo estimado de tratamento e possibilidade de recuperação funcional, não comprova a permanência da incapacidade. Não há impossibilidade de reabilitação demonstrada, afastando a aposentadoria por incapacidade permanente. — ApCiv 5423129-24.2026.4.03.9999, 04/12/2026 · Desprovido
+
+## Auxílio-acidente. Sequela no joelho sem redução da capacidade habitual. Cerceamento de defesa afastado (1)
+- O juiz pode indeferir complementação de perícia quando os elementos técnicos bastam para formar sua convicção. Sem redução comprovada da capacidade para a atividade habitual, não é devido auxílio-acidente. — ApCiv 5457315-73.2026.4.03.9999, 04/12/2026 · Desprovido · Tema 862/STJ, Tema 156/STJ, Tema 416/STJ
+
+## Auxílio por incapacidade temporária entre benefícios administrativos; cerceamento de defesa afastado (1)
+- A divergência entre a perícia e os documentos médicos é questão de valoração do mérito, não de cerceamento de defesa. A incapacidade reconhecida administrativamente após cirurgia, somada a relatório que indicou afastamento, demonstra a continuidade da incapacidade após a cessação do primeiro benefício, o que autoriza a concessão do benefício por período determinado, com compensação dos valores pagos administrativamente.</tese>
+<parameter name="resultado">Parcialmente provido — ApCiv 5400087-43.2026.4.03.9999, 04/12/2026 · 
+
+## Benefício por incapacidade. Gonartrose. Atividade habitual de escrevente de cartório (1)
+-  — ApCiv 5005998-75.2023.4.03.6000, 04/12/2026 · 
+
+## Restabelecimento de auxílio por incapacidade temporária; pretensão de conversão em aposentadoria por incapacidade permanente (1)
+- A cessação administrativa após perícia que concluiu pela capacidade caracteriza resistência à manutenção do benefício, afastando a falta de interesse de agir. Incapacidade qualificada como temporária pela prova técnica não se converte em permanente apenas por idade, baixa escolaridade ou atividade braçal. — ApCiv 5402025-73.2026.4.03.9999, 04/12/2026 · Desprovido · Tema 350/STF, Tema 1.196/STF
+
+## Auxílio-acidente por acidente de trânsito, sem exigência de nexo com o trabalho; consectários legais (1)
+- O auxílio-acidente não exige acidente de trabalho, bastando acidente de qualquer natureza com sequela que reduza a capacidade para o trabalho habitual. Os consectários seguem a legislação vigente em cada período, com readequação a partir da EC 136/2025. — ApCiv 5442134-32.2026.4.03.9999, 04/12/2026 · Parcialmente provido · Tema 810/STF, Tema 156/STJ, Tema 862/STJ
+
+## Aposentadoria por tempo de contribuição; tempo especial por ruído; tempo rural; DER (1)
+- O trabalho na lavoura de cana-de-açúcar não se enquadra por categoria profissional como atividade agropecuária. A exposição a ruído acima do limite de tolerância, apurada em perícia judicial, comprova a especialidade, e a situação técnica preexistente à DER autoriza a concessão desde esta data.</tese>
+<parameter name="resultado">Parcialmente provido — ApCiv 5401836-95.2026.4.03.9999, 04/12/2026 · 
+
+## Auxílio-acidente por sequela de fratura no joelho de vigilante patrimonial (1)
+- O auxílio-acidente é devido com sequela consolidada que reduza, ainda que minimamente, a capacidade para a atividade habitual, sem exigir incapacidade total. A apelação desprovida mantém a concessão, com honorários recursais majorados em 1%.</tese>
+<parameter name="resultado">Desprovido — ApCiv 5000038-58.2026.4.03.6704, 04/12/2026 ·  · Tema 416/STJ, Tema 862/STJ, Tema 1.105/STJ
+
+## Aposentadoria de professora. Regra de transição. Tempo mínimo de magistério não comprovado (1)
+- Computados os períodos de magistério reconhecidos administrativamente, o tempo mínimo não foi atingido na DER. Menção a tempo superior em comunicação de indeferimento decorreu de erro material. Pedido julgado improcedente. — ApCiv 5423192-49.2026.4.03.9999, 04/12/2026 · Provido
+
+## Benefício por incapacidade; perícia por médico sem especialização; cerceamento de defesa (1)
+- A ausência de especialização do perito não invalida, por si só, a prova técnica, quando a parte não aponta vícios ou falhas técnicas no laudo. Laudo que constata lombalgia sem sequelas ou agravos incapacitantes afasta a concessão do benefício. — ApCiv 5442125-70.2026.4.03.9999, 04/12/2026 · Desprovido
+
+## Aposentadoria por incapacidade permanente; filiação tardia; doença de Alzheimer preexistente (1)
+- A incapacidade preexistente à filiação afasta o benefício por incapacidade, salvo progressão ou agravamento posterior coberto pelo sistema. Filiação tardia, em idade avançada e após curto período de contribuições, com benefício assistencial anterior, evidencia a preexistência. — ApCiv 5419521-18.2026.4.03.9999, 04/12/2026 · Provido
+
+## Benefício por incapacidade permanente; data de início da incapacidade; renda mensal inicial pós-EC 103/2019 (1)
+- A mera existência de doença não gera direito a benefício por incapacidade. Fixada a incapacidade permanente após a EC 103/2019, aplicam-se os critérios de renda do art. 26, § 2º, III, da emenda, cuja constitucionalidade foi reconhecida pelo STF. — ApCiv 5002660-90.2024.4.03.9999, 04/12/2026 · Desprovido · Tema 1.300/STF
+
+## Averbação de tempo de trabalho no Paraguai para carência; Acordo Multilateral de Seguridade Social do Mercosul (1)
+- Sem certificação do período pelo organismo de ligação, na forma do Regulamento Administrativo do Acordo Multilateral do Mercosul, não há base para examinar o aproveitamento do período. A tradução juramentada não supre essa certificação, o que leva à extinção do processo por falta de interesse de agir. — ApCiv 5067394-79.2026.4.03.9999, 04/12/2026 · Outro
+
+## Auxílio-doença por doença ocupacional; incompetência da Justiça Federal; remessa à Justiça Estadual (1)
+- A causa de pedir acidentária, fundada em doença ocupacional, afasta a competência da Justiça Federal, nos termos do artigo 109, inciso I, da Constituição. A conclusão pericial sobre nexo causal é matéria de mérito e não altera a competência. Incompetência reconhecida de ofício, com remessa dos autos ao Tribunal de Justiça estadual.</tese>
+<parameter name="resultado">Não conhecido — ApCiv 5373160-40.2026.4.03.9999, 04/12/2026 · 
+
+## Benefício por incapacidade. Alegado acidente de trabalho. Competência da Justiça Estadual (1)
+-  — ApCiv 5456982-24.2026.4.03.9999, 04/12/2026 ·  · Tema 414/STF
+
+## Conversão de auxílio-doença em aposentadoria por invalidez; consectários legais (1)
+- Antes da EC 113/2021, juros seguem a poupança (art. 1º-F da Lei 9.494/1997) e correção pelo INPC. Desde 09/12/2021, a Selic é o índice único; desde 09/09/2025, INPC para correção e juros pela diferença entre Selic e INPC, a partir da citação, salvo termo específico. Parcelas vencidas pagas em parcela única.</tese>
+<parameter name="resultado">Parcialmente provido — ApCiv 5373424-57.2026.4.03.9999, 04/12/2026 · 
+
+## Aposentadoria por incapacidade permanente de segurada especial; qualidade de segurada e carência não comprovadas (1)
+- A ausência de prova de atividade rural pelo período de carência na data de início da incapacidade impede a concessão do benefício. Revoga-se a tutela antecipada, com devolução dos valores nos próprios autos, após liquidação. — ApCiv 5430254-43.2026.4.03.9999, 04/12/2026 · Provido · Tema 692/STJ
+
+## Aposentadoria por incapacidade permanente; data de início do benefício com incapacidade provada só em juízo (1)
+- Quando a incapacidade só é comprovada em juízo, sem prova apresentada ao INSS na via administrativa, o benefício tem início na data da citação válida. Sobre as parcelas vencidas, a Selic incide como fator único durante a vigência da EC 113/2021; a partir de 09/09/2025, a correção segue o INPC e os juros correspondem à diferença entre a Selic e o INPC.</tese>
+<parameter name="resultado">Parcialmente provido — ApCiv 5363160-78.2026.4.03.9999, 04/12/2026 ·  · Tema 1.124/STJ, Tema 995/STJ, Tema 810/STF
+
+## Aposentadoria por idade rural; início de prova material insuficiente; extinção sem resolução do mérito (1)
+- A prova testemunhal não supre a ausência de início de prova material contemporânea ao período de carência. Diante da deficiência probatória, impõe-se a extinção do processo sem resolução do mérito, com possibilidade de renovação do pedido com novos elementos. — ApCiv 5400192-20.2026.4.03.9999, 04/12/2026 · Parcialmente provido · Tema 629/STJ, Tema 642/STJ, Tema 1.059/STJ
+
+## Aposentadoria híbrida; tempo rural remoto e descontínuo; prova insuficiente para segurada especial (1)
+- Para a aposentadoria híbrida, o tempo rural remoto e descontínuo pode integrar a carência, independentemente da atividade exercida no implemento da idade ou no requerimento. A prova não demonstrou o trabalho rural pessoal e direto no período discutido, mantendo-se a extinção quanto a ele.</tese>
+<parameter name="resultado">Parcialmente provido — ApCiv 5000305-21.2025.4.03.6007, 04/12/2026 · 
+
+## Benefício por incapacidade permanente; termo inicial; perícia judicial (1)
+- Benefício anterior por incapacidade temporária, relacionado à mesma patologia, não comprova incapacidade permanente pretérita quando a perícia judicial aponta agravamento. Mantém-se o termo inicial fixado na data da perícia judicial.</tese>
+<parameter name="resultado">Desprovido — ApCiv 5409303-28.2026.4.03.9999, 04/12/2026 · 
+
+## Seguro-defeso do pescador artesanal; exercício ininterrupto da atividade não comprovado (1)
+-  — ApCiv 5395187-17.2026.4.03.9999, 04/12/2026 · 
+
+## Aposentadoria por tempo de contribuição; atividade especial; interesse de agir; provas não apresentadas na via administrativa (1)
+- Não há interesse de agir quando os períodos especiais não foram analisados administrativamente por falta de documentos. Provas essenciais apresentadas só em juízo exigem novo requerimento administrativo. A extinção sem resolução do mérito não impede novo pedido instruído com a documentação. — ApCiv 5002980-69.2025.4.03.6002, 04/12/2026 · Desprovido · Tema 350/STF, Tema 660/STJ, Tema 1.124/STJ
+
+## Aposentadoria especial; conversão de tempo especial em comum; juros e correção monetária (1)
+-  — ApCiv 5422903-19.2026.4.03.9999, 04/12/2026 ·  · Tema 810/STF, Tema 1.419/STF, Tema 422/STJ, Tema 1.105/STJ
+
+## Aposentadoria por tempo de contribuição; locutor de rádio; ruído sem prova técnica (1)
+- O locutor de rádio pode ter enquadramento por categoria profissional até 28/04/1995. Após essa data, a exposição a ruído exige prova técnica quantitativa, que não foi apresentada nos períodos discutidos, o que afasta a especialidade e o benefício. — ApCiv 5458952-59.2026.4.03.9999, 04/12/2026 · Parcialmente provido · Tema 692/STJ, Tema 1.083/STJ
+
+## Aposentadoria por idade rural e híbrida; segurada especial; insuficiência de prova material (1)
+- Registros de trabalho rural de familiares em CTPS e documentos médicos com endereço rural não comprovam, por si sós, o labor rural da autora. A deficiência probatória, sem prova suficiente da improcedência, autoriza a extinção sem resolução do mérito. — ApCiv 5342019-03.2026.4.03.9999, 04/12/2026 · Parcialmente provido · Tema 629/STJ
+
+## Aposentadoria por idade híbrida; cômputo de tempo rural remoto e descontínuo (1)
+- A aposentadoria por idade híbrida soma períodos rurais e urbanos para a carência, sem exigir atividade rural no implemento da idade ou no requerimento. O tempo rural remoto e descontínuo, anterior à Lei 8.213/1991, pode ser computado mesmo sem contribuições, desde que haja início de prova material corroborado por prova testemunhal. — ApCiv 5389513-58.2026.4.03.9999, 04/12/2026 · Desprovido · Tema 642/STJ, Tema 1.007/STJ
+
+## Aposentadoria por idade híbrida; interesse de agir; início de prova material do labor rural (1)
+-  — ApCiv 5454691-51.2026.4.03.9999, 04/12/2026 ·  · Tema 629/STJ
+
+## Aposentadoria por idade rural; segurado especial; carência não comprovada (1)
+- O início de prova material pode ser complementado por prova testemunhal, mas não supre insuficiência documental quando os vínculos urbanos e rurais registrados são incompatíveis com a condição de segurado especial. A declaração de ocupação rural à Justiça Eleitoral não comprova, por si só, o labor rural durante toda a carência.</tese>
+<parameter name="resultado">Desprovido — ApCiv 5445432-32.2026.4.03.9999, 04/12/2026 · 
+
+## Aposentadoria por idade híbrida; reafirmação da DER para data em que implementado o requisito etário (1)
+- Admite-se a reafirmação da DER para o momento em que implementados os requisitos do benefício, observada a causa de pedir. Na hipótese, a DIB foi fixada na data em que a segurada completou 62 anos, posterior ao requerimento. — ApCiv 5453087-55.2026.4.03.9999, 04/12/2026 · Parcialmente provido · Tema 995/STJ
+
+## Aposentadoria por incapacidade permanente; termo inicial; continuidade da incapacidade (1)
+- O laudo pericial não vincula o julgador, que deve apreciá-lo com os demais elementos dos autos. Na ausência de elementos clínicos que demonstrem interrupção ou recuperação da incapacidade, o histórico de concessões administrativas autoriza retroagir o termo inicial ao dia seguinte à cessação administrativa.</tese>
+<parameter name="resultado">Provido — ApCiv 5301827-28.2026.4.03.9999, 04/12/2026 · 
+
+## Aposentadoria por incapacidade permanente; tuberculose; dispensa de carência; doença posterior à refiliação (1)
+-  — ApCiv 5340098-09.2026.4.03.9999, 04/12/2026 · 
+
+## Benefício por incapacidade; falecimento do autor; ausência de habilitação dos sucessores; extinção sem resolução do mérito; honorários (1)
+- A falta de habilitação dos sucessores após intimação para regularizar a sucessão processual impõe a extinção sem resolução do mérito, e a manifestação posterior à sentença não a afasta. Diante do falecimento e da inércia na habilitação, afasta-se a condenação em honorários por causalidade.</tese>
+<parameter name="resultado">Parcialmente provido — ApCiv 5418805-88.2026.4.03.9999, 04/12/2026 · 
+
+## Benefício por incapacidade; perda da qualidade de segurada; contribuições em atraso (1)
+- Contribuições recolhidas em atraso não comprovam, por si só, a manutenção da qualidade de segurado nem a carência. Sem comprovação de atividade remunerada, a data de início da incapacidade fixada em perícia judicial não é retroagida. — ApCiv 5361969-95.2026.4.03.9999, 04/12/2026 · Desprovido
+
+## Aposentadoria por idade rural de segurado especial em regime de economia familiar (1)
+-  — ApCiv 5387604-78.2026.4.03.9999, 04/12/2026 · 
+
+## Pensão por morte de segurada; cônjuge varão; exigência de invalidez; óbito anterior à CF/1988 (1)
+-  — ApCiv 5423284-27.2026.4.03.9999, 04/12/2026 ·  · Tema 457/STF
+
+## Aposentadoria por incapacidade permanente; doença preexistente à filiação; filiação tardia ao RGPS (1)
+-  — ApCiv 5435108-80.2026.4.03.9999, 04/12/2026 · 
+
+## Benefício por incapacidade; qualidade de segurado na data de início da incapacidade (1)
+- A concessão de benefício por incapacidade exige qualidade de segurado na data de início da incapacidade. Ausente essa comprovação, o pedido é improcedente, mesmo havendo incapacidade parcial para a atividade habitual. — ApCiv 5433247-59.2026.4.03.9999, 04/12/2026 · Desprovido
+
+## Revisão de aposentadoria por tempo de contribuição com períodos reconhecidos em reclamação trabalhista; afastamento do fator previdenciário (1)
+- Somados os períodos reconhecidos judicialmente aos incontroversos, o segurado atinge o tempo e a pontuação exigidos na data do requerimento. Isso autoriza a revisão sem o fator previdenciário, nos termos do art. 29-C da Lei 8.213/1991. — ApCiv 5000116-60.2022.4.03.6003, 04/12/2026 · Provido
+
+## Benefício por incapacidade; pedido de prorrogação pendente de análise administrativa; interesse de agir (1)
+-  — ApCiv 5424658-78.2026.4.03.9999, 04/12/2026 ·  · Tema 350/STF, Tema 1.196/STF
+
+## Aposentadoria por idade urbana; vínculo reconhecido em acordo trabalhista sem início de prova material (1)
+-  — ApCiv 5377232-70.2026.4.03.9999, 04/12/2026 ·  · Tema 1.188/STJ, Tema 692/STJ
+
+## Aposentadoria por tempo de contribuição; tempo rural; serviço militar; especial por categoria; retificação de vínculo (1)
+- Prova oral incoerente não comprova atividade rural após o licenciamento militar, mantendo-se o período reconhecido. Servente sem identificação da natureza da obra não é enquadrado como especial. Retifica-se a data de encerramento do vínculo urbano, sem alterar o tempo de contribuição. Pedido subsidiário de reafirmação da DER fica prejudicado.</tese>
+<parameter name="resultado">Parcialmente provido — ApCiv 5445756-22.2026.4.03.9999, 04/12/2026 · 
+
+## Auxílio por incapacidade temporária, aposentadoria por incapacidade permanente e auxílio-acidente por redução visual (1)
+- A ausência de incapacidade laborativa para a atividade habitual, comprovada por perícia e sem elementos contemporâneos à cessação, afasta o benefício por incapacidade. O auxílio-acidente exige sequela decorrente de acidente de qualquer natureza, o que não ocorre em doença degenerativa. — ApCiv 5006142-49.2023.4.03.6000, 04/12/2026 · Desprovido
+
+## Benefício por incapacidade; qualidade de segurado; período de graça; benefício assistencial e miserabilidade pretérita (1)
+- O segurado que perdeu a qualidade de segurado antes do início da incapacidade não faz jus ao benefício por incapacidade. A perícia social tardia não retrata a situação socioeconômica passada, e a prova inútil pode ser indeferida. — ApCiv 5004184-04.2018.4.03.6000, 04/12/2026 · Desprovido
+
+## Benefício por incapacidade. Visão monocular. Atividade rural habitual (1)
+- A visão monocular não comprova, por si só, incapacidade laborativa. A avaliação deve considerar seus efeitos concretos sobre a atividade habitual. Perícia que constata preservação da visão do outro olho e ausência de impedimento afasta o direito ao benefício. — ApCiv 5442225-25.2026.4.03.9999, 04/12/2026 · Desprovido
+
+## Auxílio-acidente por acidente de trajeto; incompetência da Justiça Federal (1)
+-  — ApCiv 5002140-65.2025.4.03.6000, 04/12/2026 · Outro
+
+## Auxílio-acidente e aposentadoria acidentária; incompetência da Justiça Federal (1)
+- A Constituição exclui da competência da Justiça Federal as causas relativas a acidentes de trabalho. Reconhecida a natureza acidentária da demanda, a competência é da Justiça Estadual, com remessa dos autos. — ApCiv 5433528-15.2026.4.03.9999, 04/12/2026 · Outro
+
+## Benefício por incapacidade temporária versus permanente; síndrome do manguito rotador (1)
+- A incapacidade temporária não autoriza benefício permanente quando o laudo judicial aponta alterações passíveis de tratamento, sem irreversibilidade. Condições pessoais e sociais não alteram, por si só, a natureza temporária reconhecida pela perícia. Divergência com documentos médicos da parte não exige nova perícia.</tese>
+<parameter name="resultado">Desprovido — ApCiv 5385366-86.2026.4.03.9999, 04/12/2026 · 
+
+## Revisão de renda mensal inicial de aposentadoria por incapacidade permanente; coisa julgada (1)
+- A decisão judicial anterior transitada em julgado, que fixou o preenchimento dos requisitos em 14/12/2020, impede fixar data anterior para o início da incapacidade. Aplica-se a regra de cálculo do art. 26, § 2º, III, da EC 103/2019, por a incapacidade ter sido constatada após a reforma.</tese>
+<parameter name="resultado">Desprovido — ApCiv 5433302-10.2026.4.03.9999, 04/12/2026 ·  · Tema 350/STF, Tema 1.300/STF
+
+## BPC à pessoa com deficiência; renda familiar acima do limite; revogação da tutela e devolução de valores (1)
+-  — ApCiv 5421174-55.2026.4.03.9999, 04/12/2026 ·  · Tema 692/STJ
+
+## Restabelecimento de aposentadoria por incapacidade; cerceamento de defesa; ausência de incapacidade laborativa (1)
+- A divergência entre perícia judicial e documentos médicos é questão de mérito e não gera cerceamento de defesa. Não comprovada incapacidade laborativa atual nem pretérita, o benefício por incapacidade não é devido.</tese>
+<parameter name="resultado">Desprovido — ApCiv 5010232-37.2022.4.03.6000, 04/12/2026 · 
+
+## Aposentadoria híbrida por idade; atividade rural; prova material insuficiente; extinção sem mérito (1)
+-  — ApCiv 5442526-69.2026.4.03.9999, 04/12/2026 ·  · Tema 629/STJ
+
+## Aposentadoria por idade rural; insuficiência de prova da atividade rural; extinção sem resolução do mérito (1)
+- Sem comprovação do impedimento até a abertura da audiência, o adiamento não é devido. A prova documental insuficiente para comprovar a atividade rural autoriza a extinção do processo sem resolução do mérito, com apelação prejudicada. — ApCiv 5387450-60.2026.4.03.9999, 04/12/2026 · Outro · Tema 629/STJ
+
+## Benefício por incapacidade permanente; doença preexistente à filiação ao RGPS; filiação tardia (1)
+-  — ApCiv 5431858-39.2026.4.03.9999, 04/12/2026 · 
+
+## Competência delegada da Justiça Estadual para benefício por incapacidade comum (1)
+-  — ApCiv 5001424-06.2024.4.03.9999, 04/12/2026 · 
+
+## Aposentadoria por invalidez; termo inicial após cessação de auxílio-doença (1)
+- Atestado médico recente e exame de imagem anterior demonstram continuidade do quadro incapacitante após a cessação administrativa. Termo inicial fixado nessa data. — ApCiv 5452573-05.2026.4.03.9999, 04/12/2026 · Provido
+
+## Aposentadoria por tempo de contribuição da pessoa com deficiência; perícia incompleta (1)
+-  — ApCiv 5002749-53.2022.4.03.6000, 04/12/2026 · 
+
+## Aposentadoria rural por idade; segurada especial; insuficiência de início de prova material (1)
+- A certidão de casamento sem indicação de profissão e a CTPS do cônjuge com registros de emprego rural não comprovam, por si sós, o exercício de atividade rural pela autora. A ausência de início de prova material autoriza a extinção do processo sem resolução do mérito, sem prejuízo de nova ação.</tese>
+<parameter name="resultado">Provido — ApCiv 5389498-89.2026.4.03.9999, 04/12/2026 ·  · Tema 629/STJ, Tema 642/STJ
+
+## Benefício por incapacidade. Segurado especial. Atividade rural de subsistência. Qualidade de segurado (1)
+- Comprovado o exercício de atividade rural em regime de subsistência na data de início da incapacidade, o segurado especial faz jus aos benefícios por incapacidade, sem exigência de contribuições mensais. Honorários majorados em 1%, nos termos do art. 85, § 11, do CPC. — ApCiv 5394716-98.2026.4.03.9999, 04/12/2026 · Desprovido · Tema 1.105/STJ
+
+## Aposentadoria por incapacidade permanente de segurado especial; fungibilidade; afastamento de multa por litigância de má-fé (1)
+- A comprovação do labor rural em regime de economia familiar supre a qualidade de segurado e a carência. A incapacidade permanente autoriza a aposentadoria por incapacidade permanente, em razão da fungibilidade dos benefícios. O equívoco no pedido inicial, sem dolo, não configura litigância de má-fé. — ApCiv 5433294-33.2026.4.03.9999, 04/12/2026 · Provido
+
+## Benefício assistencial à pessoa com deficiência. Ausência à perícia médica judicial (1)
+- A ausência injustificada à perícia médica judicial, essencial à apuração do impedimento de longo prazo, impede o julgamento do mérito. Pareceres médicos particulares não substituem a perícia judicial. Processo extinto sem resolução do mérito. — ApCiv 5373641-03.2026.4.03.9999, 04/12/2026 · Outro
+
+## Benefício assistencial à pessoa com deficiência; interesse de agir; requerimento anterior arquivado pelo INSS (1)
+-  — ApCiv 5000280-11.2025.4.03.6006, 04/12/2026 ·  · Tema 350/STF, Tema 1.124/STJ
+
+## Pensão por morte de companheira; união estável comprovada; requerimento tardio (1)
+- Comprovada a união estável até o óbito, aplica-se a lei vigente na data do falecimento e a dependência econômica é presumida. O requerimento tardio não impede a concessão, mas fixa o termo inicial na data do requerimento administrativo.</tese>
+<parameter name="resultado">Provido — ApCiv 5453168-04.2026.4.03.9999, 04/12/2026 · 
+
+## Aposentadoria por incapacidade permanente de segurada especial indígena com adicional de 25% (1)
+- Certidão da Fundação Nacional dos Povos Indígenas tem presunção relativa de veracidade, não afastada por prova em sentido contrário. Incapacidade fixada em data posterior à filiação, com manutenção da qualidade de segurada pelo período de graça, autoriza a aposentadoria por incapacidade permanente com adicional de 25%.</tese>
+<parameter name="resultado">Desprovido — ApCiv 5359222-75.2026.4.03.9999, 04/12/2026 · 
+
+## Aposentadoria por incapacidade permanente; incapacidade parcial; inviabilidade de reabilitação profissional (1)
+- A aposentadoria por incapacidade permanente é devida ao segurado incapacitado e insuscetível de reabilitação para atividade que lhe garanta a subsistência. Limitações permanentes que impedem a atividade habitual, somadas à idade, à baixa escolaridade e ao histórico braçal, inviabilizam a reabilitação.</tese>
+<parameter name="resultado">Provido — ApCiv 5422794-05.2026.4.03.9999, 04/12/2026 ·  · Tema 1.059/STJ
+
+## Aposentadoria especial; ruído variável sem NEN e sem metodologia de aferição (1)
+-  — ApCiv 5455766-28.2026.4.03.9999, 04/12/2026 · Provido · Tema 1.083/STJ, Tema 555/STF
+
+## Aposentadoria por idade híbrida; tempo rural em economia familiar; insuficiência de prova material (1)
+- Os documentos apresentados não demonstram atividade rural em regime de economia familiar. A deficiência probatória, que não equivale à prova da improcedência, enseja extinção do processo sem resolução do mérito.</tese>
+<parameter name="resultado">Desprovido — ApCiv 5428767-38.2026.4.03.9999, 04/12/2026 ·  · Tema 642/STJ, Tema 1.007/STJ, Tema 629/STJ
+
+## Aposentadoria por idade rural. Segurada especial. Interesse de agir. Requerimento administrativo inapto (1)
+-  — ApCiv 5000121-74.2026.4.03.6704, 04/12/2026 ·  · Tema 350/STF, Tema 1124/STJ, Tema 995/STJ
+
+## Aposentadoria por incapacidade permanente; retroação da DIB; renda mensal inicial pós-EC 103/2019 (1)
+-  — ApCiv 5000394-15.2023.4.03.6007, 04/12/2026 ·  · Tema 1.300/STF
+
+## Aposentadoria por incapacidade permanente; coisa julgada; data de início da incapacidade; qualidade de segurado (1)
+- Nova ação fundada em alteração fática ou novos elementos não é barrada pela coisa julgada, mas não alcança período anterior à perícia do processo antecedente que concluiu pela capacidade. Com período de graça estendido por desemprego involuntário, o segurado mantinha qualidade de segurado na data fixada para o início da incapacidade.</tese>
+<parameter name="resultado">Parcialmente provido — ApCiv 5019093-38.2025.4.03.9999, 04/12/2026 · 
+
+## Aposentadoria por tempo de contribuição; vínculo empregatício não comprovado; recolhimentos como contribuinte individual (1)
+- Anotação extemporânea no CNIS não comprova, por si só, vínculo empregatício. Sem prova do vínculo, não incide a presunção de recolhimento do art. 33, § 5º, da Lei 8.212/1991, e guia em nome de empresa, sem GFIP de contribuinte individual, não comprova contribuição pessoal.</tese>
+<parameter name="resultado">Desprovido — ApCiv 5012085-13.2024.4.03.6000, 04/12/2026 ·  · Tema 1.018/STJ
+
+## Conversão de auxílio por incapacidade temporária em aposentadoria por incapacidade permanente (1)
+-  — ApCiv 5394701-32.2026.4.03.9999, 04/12/2026 · 
+
+## Revisão da renda mensal inicial de aposentadoria por incapacidade permanente; dialeticidade (1)
+- Não se conhece da apelação quanto ao ponto que não impugnou especificamente os fundamentos da sentença. A ação revisional ajuizada antes do decurso do prazo decenal não está decaída, observada a prescrição quinquenal. — ApCiv 5001654-48.2024.4.03.9999, 04/12/2026 · Parcialmente provido
+
+## Pensão por morte. União estável. Ausência de início de prova material contemporânea (1)
+- A pensão por morte à companheira exige início de prova material contemporânea ao óbito, não sendo suficiente prova exclusivamente testemunhal. Declaração de união estável constante da certidão de óbito, prestada pela própria requerente, e fotografias sem contexto temporal não supririam essa exigência. — ApCiv 5433282-19.2026.4.03.9999, 04/12/2026 · Provido
+
+## Benefício por incapacidade; BPC sem requerimento administrativo; laudo sem incapacidade (1)
+-  — ApCiv 5377081-07.2026.4.03.9999, 04/12/2026 · 
+
+## Auxílio por incapacidade temporária; alta programada; ausência de pedido de prorrogação; interesse de agir (1)
+- Sem pedido administrativo de prorrogação do benefício cessado por alta programada, não há interesse de agir, sendo o processo extinto sem resolução do mérito. A tutela de urgência concedida na sentença deve ser cassada. — ApCiv 5363979-15.2026.4.03.9999, 04/12/2026 · Provido · Tema 350/STF, Tema 1.196/STF
+
+## Aposentadoria por incapacidade permanente; cerceamento de defesa; consectários legais (1)
+- Laudo pericial suficiente afasta cerceamento de defesa quando não demonstrada necessidade de esclarecimentos. Incapacidade total e permanente autoriza a conversão do auxílio por incapacidade temporária em aposentadoria por incapacidade permanente. Consectários seguem a EC 113/2021 e a EC 136/2025.</tese>
+<parameter name="resultado">Parcialmente provido — ApCiv 5371764-28.2026.4.03.9999, 04/12/2026 ·  · Tema 810/STF, Tema 1.419/STF
+
+## Benefício por incapacidade; transtornos mentais; laudo pericial que afasta incapacidade laboral (1)
+-  — ApCiv 5371028-10.2026.4.03.9999, 04/12/2026 · Desprovido
+
+## Benefício por incapacidade. Pessoa indígena. Ausência de intervenção do MPF em primeiro grau (1)
+-  — ApCiv 5000308-25.2024.4.03.6002, 04/12/2026 · 
+
+## Aposentadoria por tempo de contribuição; tempo especial após 1995; agentes químicos e biológicos (1)
+-  — ApCiv 5005512-61.2021.4.03.6000, 04/12/2026 · 
+
+## Auxílio-acidente por sequela de fratura do úmero sem redução da capacidade laboral (1)
+- O auxílio-acidente exige sequela que reduza a capacidade para a atividade habitual. Lesão sem comprovação de redução laboral, com laudo pericial bem fundamentado, não autoriza o benefício. — ApCiv 5003788-80.2025.4.03.6000, 04/12/2026 · Desprovido
+
+## Benefício por incapacidade. Fibromialgia. Ausência de incapacidade laboral (1)
+-  — ApCiv 5442373-36.2026.4.03.9999, 04/12/2026 ·  · Tema 1.013/STJ
+
+## Aposentadoria por incapacidade permanente e auxílio-acidente; incapacidade parcial e ausência de prova do acidente (1)
+- A perícia constatou redução da capacidade para a atividade habitual, sem incapacidade total e definitiva. Sem prova do acidente e do nexo causal, não há direito ao auxílio-acidente nem à aposentadoria por incapacidade permanente. — ApCiv 5434892-22.2026.4.03.9999, 04/12/2026 · Provido
+
+## Restabelecimento de auxílio por incapacidade temporária; tutela de urgência; agravo prejudicado por reconsideração (1)
+- Reconsiderada a decisão agravada e deferida a tutela de urgência pelo juízo de origem, o recurso perde objeto e é julgado prejudicado. Laudo de outro processo, com contraditório assegurado, pode ser valorado para tutela provisória. — AI 5000771-54.2026.4.03.0001, 04/12/2026 · Prejudicado
+
+## Suspensão de aposentadoria por idade para revisão de contribuições; tutela de urgência (1)
+- A tutela provisória de urgência exige os requisitos cumulativos do artigo 300 do CPC, de probabilidade do direito e perigo de dano. Ausente um deles, a medida é inviável. Recurso desprovido por decisão monocrática. — AI 5000005-98.2026.4.03.0001, 03/12/2026 · Desprovido
+
+## Revisão de benefício com inclusão de contribuições anteriores a julho de 1994 (1)
+-  — ApCiv 5001305-44.2020.4.03.6003, 02/12/2026 ·  · Tema 1.102/STF
+
+## Salário-maternidade; tutela de urgência sem fundamentação (1)
+- Decisão que defere tutela provisória sem indicar os pressupostos legais nem os elementos dos autos que os sustentam não atende ao dever de fundamentação. Cabe provimento ao agravo de instrumento. — AI 5000090-84.2026.4.03.0001, 02/12/2026 · Provido
+
+## Revisão de aposentadoria por idade urbana; tempo especial na construção civil; honorários e consectários (1)
+- Não há omissão quando o acórdão examina a prova e afasta a especialidade por falta de comprovação do enquadramento. Os honorários incidem até a sentença que reconheceu o direito, e os consectários seguem os critérios por fases fixados pelo STF e STJ. — ApelRemNec 5075860-96.2025.4.03.9999, 30/11/2026 · Embargos acolhidos · Tema 629/STJ, Tema 1.105/STJ, Tema 810/STF, Tema 1.419/STF
+
+## Cancelamento de pensão temporária por morte de filha maior solteira em mandado de segurança (1)
+- Não demonstrada, de plano, a ilegalidade do ato, a via mandamental é inadequada por exigir dilação probatória. A discussão sobre a existência de união estável deve ser buscada em ação ordinária própria. — ApCiv 5008201-39.2025.4.03.6000, 30/11/2026 · Desprovido
+
+## Aposentadoria por tempo de contribuição; consectários legais; correção monetária e juros após EC 136/2025 (1)
+- A tese do Tema 1.419 restringe-se ao período da redação original do artigo 3º da EC 113/2021. A partir da EC 136/2025, aplicam-se os artigos 389, parágrafo único, e 406 do Código Civil, com correção pelo INPC e juros pela Selic, deduzido o INPC. Juízo de retratação não acolhido, pois o acórdão já seguiu esses critérios.</tese>
+<parameter name="resultado">Acórdão mantido — ApCiv 5003061-86.2023.4.03.6002, 30/11/2026 ·  · Tema 1.419/STF, Tema 810/STF
+
+## Aposentadoria especial. Consectários legais. Correção monetária e juros após EC 136/2025 (1)
+- A tese do Tema 1.419 restringe-se ao período da redação original do artigo 3º da EC 113/2021. A partir da EC 136/2025, aplicam-se os artigos 389, parágrafo único, e 406 do Código Civil, com correção monetária pelo INPC e juros pela Selic deduzido o INPC. Juízo de retratação não acolhido.</tese>
+<parameter name="resultado">Retratação exercida — ApCiv 5000223-78.2020.4.03.6002, 30/11/2026 ·  · Tema 1.419/STF, Tema 810/STF
+
+## Responsabilidade civil do Estado por morte em operação policial de reintegração de posse (1)
+- A responsabilidade objetiva do Estado persiste mesmo com perícia inconclusiva sobre a origem do disparo fatal, cabendo ao Poder Público provar causa excludente do nexo causal. A ilegitimidade dos autores individuais impede pleitear dano moral coletivo da comunidade indígena.</tese>
+<parameter name="resultado">Parcialmente provido — ApCiv 0004189-82.2016.4.03.6000, 30/11/2026 ·  · Tema 1.237/STF, Tema 810/STF, Tema 1.419/STF
+
+## Aposentadoria rural por idade; consectários legais; correção monetária e juros após EC 136/2025 (1)
+- A tese do Tema 1.419 restringe-se ao período da redação original do art. 3º da EC 113/2021 e não se projeta automaticamente sobre o regime da EC 136/2025. Após a EC 136/2025, aplicam-se os arts. 389, parágrafo único, e 406 do Código Civil, com INPC e juros pela Selic deduzido o INPC; juízo de retratação não acolhido.</tese>
+<parameter name="resultado">Acórdão mantido — ApCiv 5004484-21.2023.4.03.9999, 30/11/2026 ·  · Tema 1.419/STF, Tema 810/STF
+
+## Reafirmação da DER e termo inicial dos efeitos financeiros da aposentadoria integral (1)
+- Quando os requisitos são preenchidos após o requerimento administrativo e antes do ajuizamento da ação, os efeitos financeiros da reafirmação da DER começam na citação válida do INSS. A impugnação do pedido pela autarquia mantém a condenação em honorários. — ApCiv 5001787-90.2024.4.03.9999, 30/11/2026 · Parcialmente provido · Tema 995/STJ, Tema 810/STF, Tema 1.419/STF
+
+## Aposentadoria por idade rural; prova material remota; embargos de declaração rejeitados (1)
+- Embargos de declaração não se prestam a rediscutir o mérito quando o acórdão examinou os documentos e a prova testemunhal. Documentos remotos e prova oral insuficiente não comprovam a carência. Pedido subsidiário novo, formulado só em embargos, configura inovação recursal. — ApCiv 5123254-02.2025.4.03.9999, 30/11/2026 · Embargos rejeitados · Tema 554/STJ, Tema 629/STJ
+
+## Aposentadoria por idade rural. Segurada especial. Embargos de declaração rejeitados (1)
+- Embargos de declaração não se prestam à rediscussão do mérito quando o acórdão examinou expressamente os documentos e a prova testemunhal. A qualificação rural do companheiro não supre a comprovação do trabalho pessoal da segurada durante a carência. — ApCiv 5135340-68.2026.4.03.9999, 30/11/2026 · Embargos rejeitados
+
+## Embargos de declaração rejeitados em revisional de cédula rural com indenização securitária (1)
+- Embargos de declaração não se prestam à rediscussão de matéria decidida. Ausente omissão, contradição ou obscuridade, rejeitam-se os embargos. A capitalização deve observar pactuação expressa, e o encargo moratório fica limitado ao teto do Decreto-Lei 167/1967. — ApCiv 0003232-75.2016.4.03.6002, 30/11/2026 · Embargos rejeitados
+
+## Aposentadoria por tempo de contribuição; regra de pontos; afastamento do fator previdenciário; embargos de declaração (1)
+- Havendo pedido expresso de recálculo pela regra de pontos, sem fator previdenciário, o acórdão deve apreciá-lo. Preenchidos os requisitos na data de início do benefício, determina-se o recálculo da renda mensal inicial com efeitos financeiros mantidos na data do requerimento administrativo de revisão. — ApCiv 5010453-54.2021.4.03.6000, 30/11/2026 · Embargos rejeitados · Tema 810/STF, Tema 1.419/STF
+
+## Pensão por morte rural; embargos de declaração rejeitados; rediscussão probatória (1)
+- Embargos de declaração não servem para rediscutir a valoração da prova. Sem início de prova material contemporâneo ao óbito, e com lapso superior a dez anos entre os documentos rurais e a morte, não se reconhece a qualidade de segurado especial. — ApCiv 5225833-91.2026.4.03.9999, 30/11/2026 · Embargos rejeitados · Tema 554/STJ, Tema 638/STJ, Tema 533/STJ
+
+## Embargos de declaração do INSS em aposentadoria por idade rural; consectários legais (1)
+-  — ApCiv 5090112-70.2026.4.03.9999, 30/11/2026 ·  · Tema 1.457/STF, Tema 810/STF, Tema 1.419/STF
+
+## Salário-maternidade rural; segurada especial; embargos de declaração rejeitados por ausência de omissão (1)
+- Residência em área rural, sem prova de exercício de atividade campesina, não basta para o salário-maternidade de segurada especial. Embargos de declaração não servem para rediscutir a prova; o prequestionamento fica atendido pelo art. 1.025 do CPC. — ApCiv 5093016-63.2026.4.03.9999, 30/11/2026 · Embargos rejeitados
+
+## Aposentadoria por tempo de contribuição; composição do tempo; embargos de declaração do INSS (1)
+- Vínculo anotado em CTPS deve ser computado pelo período registrado, e contribuições como facultativo podem ser contadas até a data do requerimento administrativo quando recolhidas nos prazos legais. Embargos acolhidos apenas para integrar a fundamentação, sem efeitos infringentes. — ApCiv 5023091-14.2025.4.03.9999, 30/11/2026 · Embargos rejeitados · Tema 810/STF, Tema 1.419/STF
+
+## Embargos de declaração em aposentadoria por tempo de contribuição com atividade rural e especial (1)
+- Erro material na contagem do tempo exigido com pedágio é corrigido sem efeitos infringentes, mantendo-se a data de implemento dos requisitos. Os consectários legais são fixados conforme as fases da EC 113/2021 e da EC 136/2025. Não há omissão quando o acórdão enfrenta o labor rural e a atividade especial.</tese>
+<parameter name="resultado">Embargos acolhidos — ApCiv 5086877-32.2025.4.03.9999, 30/11/2026 ·  · Tema 1.124/STJ, Tema 810/STF, Tema 1.419/STF, Tema 995/STJ, Tema 208/TNU
+
+## Óbito do segurado na fase recursal; habilitação incompleta de herdeiros (1)
+- Não cumprida a diligência de habilitação de todos os herdeiros, a apelação não é conhecida, sem extinção do processo e sem prejuízo da sentença. A regularização deve ocorrer perante o juízo de origem. — ApCiv 5003013-75.2019.4.03.6000, 30/11/2026 · Não conhecido
+
+## Embargos de declaração intempestivos; erro material na contagem de tempo especial; aposentadoria especial (1)
+- Embargos opostos após o prazo são intempestivos, pois a oposição da parte contrária não reabre o prazo. Erro material na contagem do tempo especial pode ser corrigido de ofício, para ajustá-la ao que foi julgado, e a contagem correta permite conceder aposentadoria especial antes da EC 103/2019.</tese>
+<parameter name="resultado">Parcialmente provido — ApCiv 5001654-22.2021.4.03.6000, 30/11/2026 ·  · Tema 709/STF
+
+## Aposentadoria por idade rural; pedido subsidiário de averbação de tempo rural; embargos de declaração (1)
+- Há omissão quando o acórdão não aprecia pedido subsidiário, e a integração não altera o resultado. A prova documental e testemunhal, por ser genérica e estar em nome de terceiro, não comprova trabalho rural pessoal e contínuo no período pleiteado. — ApCiv 5184736-14.2026.4.03.9999, 30/11/2026 · Embargos rejeitados
+
+## Indenização de contribuições em atraso e retroação dos efeitos do pagamento em aposentadoria por tempo de contribuição (1)
+- Não há omissão quando o acórdão examina o sobrestamento e fixa os efeitos da indenização. Discordância quanto ao resultado não justifica embargos. Inexatidão na referência legislativa pode ser corrigida de ofício, sem alterar o resultado. — ApCiv 5010498-58.2021.4.03.6000, 30/11/2026 · Embargos rejeitados · Tema 1.329/STF
+
+## Pensão por morte; união estável; início de prova material contemporânea; embargos de declaração rejeitados (1)
+- Os embargos não apontam omissão, contradição ou obscuridade, servindo apenas à rediscussão do mérito. A união estável exige início de prova material contemporânea ao óbito, não suprível por prova exclusivamente testemunhal. — ApCiv 5150370-46.2026.4.03.9999, 30/11/2026 · Embargos rejeitados
+
+## Embargos de declaração. Aposentadoria por idade rural. Vínculos intercalados. Carência não comprovada (1)
+- Embargos rejeitados por inexistência de omissão, contradição ou obscuridade. Mera rediscussão do mérito não cabe em embargos. Os vínculos rurais foram considerados, mas a prova não demonstrou carência de 180 meses. Consideram-se prequestionados os dispositivos invocados. — ApCiv 5126597-06.2025.4.03.9999, 30/11/2026 · Embargos rejeitados · Tema 554/STJ
+
+## Pensão por morte; união estável não comprovada; início de prova material contemporânea; revogação de tutela (1)
+- O prazo de vinte e quatro meses do artigo 16, § 5º, da Lei 8.213/1991 refere-se à contemporaneidade do início de prova material, não à duração mínima da união estável. Ausente início de prova material contemporânea, a prova testemunhal não supre a exigência legal, e a tutela revogada deve ser restituída nos termos do Tema 692/STJ. — ApCiv 5176817-08.2025.4.03.9999, 30/11/2026 · Embargos rejeitados · Tema 629/STJ, Tema 692/STJ
+
+## Embargos de declaração; aposentadoria por incapacidade; consectários legais; Selic (1)
+-  — ApCiv 5165936-35.2026.4.03.9999, 30/11/2026 ·  · Tema 810/STF, Tema 1.419/STF, Tema 1.457/STF
+
+## Embargos de declaração rejeitados; tempo especial frentista; cerceamento de defesa não suscitado (1)
+- Embargos de declaração não se prestam à rediscussão do julgado. Questão de cerceamento não devolvida à Turma na oportunidade própria não configura omissão. Prequestionamento considera-se atendido nos termos do artigo 1.025 do CPC. — ApCiv 5121619-83.2025.4.03.9999, 30/11/2026 · Embargos rejeitados
+
+## Aposentadoria por idade. Consectários legais. Correção monetária e juros após EC 136/2025 (1)
+- A tese do Tema 1.419 restringe-se ao período da redação original do artigo 3º da EC 113/2021. A partir da EC 136/2025, aplicam-se os artigos 389, parágrafo único, e 406 do Código Civil, com correção pelo INPC e juros pela Selic deduzido o INPC.</tese>
+<parameter name="resultado">Acórdão mantido — ApelRemNec 5002033-55.2024.4.03.6000, 30/11/2026 ·  · Tema 1.419/STF, Tema 810/STF
+
+## Pensão por morte; consectários legais; juízo de retratação após EC 136/2025 (1)
+- O Tema 1.419/STF restringe-se ao período da redação original do artigo 3º da EC 113/2021 e não se projeta automaticamente sobre a EC 136/2025. A partir da EC 136/2025, aplicam-se os artigos 389, parágrafo único, e 406 do Código Civil, com correção pelo INPC e juros pela Selic deduzido o INPC.</tese>
+<parameter name="resultado">Parcialmente provido — ApCiv 5003118-76.2024.4.03.6000, 30/11/2026 ·  · Tema 1.419/STF, Tema 810/STF
+
+## Embargos de declaração. Aposentadoria por incapacidade permanente. Correção monetária e juros de mora (1)
+-  — ApCiv 5212860-07.2026.4.03.9999, 30/11/2026 ·  · Tema 810/STF, Tema 1.419/STF, Tema 1.457/STF
+
+## Embargos de declaração. Especialidade por eletricidade acima de 250 volts após 05/03/1997 (1)
+-  — ApCiv 5001228-64.2022.4.03.6003, 30/11/2026 ·  · Tema 534/STJ, Tema 810/STF, Tema 1.419/STF
+
+## Aposentadoria por incapacidade permanente; cálculo da RMI; EC 103/2019; juízo de retratação (1)
+- A regra de cálculo da EC 103/2019 não incide quando a incapacidade e o preenchimento dos requisitos são anteriores à sua vigência. Mantém-se o cálculo da renda mensal inicial pelo artigo 44 da Lei 8.213/1991.</tese>
+<parameter name="resultado">Acórdão mantido — ApCiv 5004797-79.2023.4.03.9999, 30/11/2026 ·  · Tema 1.300/STF
+
+## Revisão de benefício com contribuições anteriores a 1994; regra definitiva do art. 29 da Lei 8.213/1991 (1)
+- Segundo o STF, o art. 3º da Lei 9.876/1999 deve ser observado de forma cogente, sem opção pela regra definitiva, ainda que mais favorável. Sentença de improcedência mantida quanto ao mérito; afastada a condenação em honorários, por modulação de efeitos. — ApCiv 5006761-81.2020.4.03.6000, 30/11/2026 · Parcialmente provido · Tema 1.102/STF, Tema 999/STJ
+
+## Revisão de benefício; contribuições anteriores a 1994; regra definitiva do art. 29 da Lei 8.213/1991 (1)
+-  — ApCiv 5006116-51.2023.4.03.6000, 30/11/2026 ·  · Tema 1.102/STF, Tema 999/STJ
+
+## Homologação de acordo em embargos de declaração sobre correção monetária em cumprimento de sentença (1)
+- Havendo concordância expressa da parte autora, o acordo é homologado por decisão monocrática, valendo como título executivo judicial, e os embargos de declaração ficam prejudicados. — ApCiv 5276753-69.2026.4.03.9999, 30/11/2026 · Outro
+
+## Revisão de benefício. Contribuições anteriores a 1994. Regra definitiva do art. 29 da Lei 8.213/1991 (1)
+- O segurado enquadrado no art. 3º da Lei 9.876/1999 não pode optar pela regra definitiva do art. 29, I e II, da Lei 8.213/1991, ainda que seja mais favorável. Dispositivo declarado constitucional nas ADIs 2.110 e 2.111, com efeitos modulados quanto à irrepetibilidade de valores recebidos por decisões judiciais até 5/4/2024.</tese>
+<parameter name="resultado">Desprovido — ApCiv 5000852-53.2023.4.03.6000, 30/11/2026 ·  · Tema 1.102/STF, Tema 999/STJ
+
+## Revisão de benefício; art. 29 da Lei 8.213/1991; regra definitiva para segurado anterior à Lei 9.876/1999 (1)
+- Segundo o STF, o art. 3º da Lei 9.876/1999 deve ser observado de forma cogente, sem exceção, de modo que o segurado enquadrado não pode optar pela regra definitiva. Afastada a condenação sucumbencial da parte autora, com base na jurisprudência consolidada.</tese>
+<parameter name="resultado">Parcialmente provido — ApCiv 5003181-38.2023.4.03.6000, 30/11/2026 ·  · Tema 1.102/STF, Tema 999/STJ
+
+## Tutela de urgência para restabelecimento de benefício por incapacidade; prazo de cumprimento (1)
+- Mantida a tutela de urgência para restabelecimento de benefício por incapacidade. Prazo de cumprimento ampliado para 30 dias úteis, por ser o de 48 horas exíguo para a implantação do benefício.</tese>
+<parameter name="resultado">Parcialmente provido — AI 5000875-46.2026.4.03.0001, 28/11/2026 · 
+
+## Mora administrativa em pedido de ressarcimento de crédito tributário; correção monetária (1)
+- Decorrido o prazo de 360 dias do protocolo sem decisão administrativa, configura-se mora ilegal. A correção monetária incide a partir da configuração dessa mora. — ApelRemNec 5010871-84.2024.4.03.6000, 28/11/2026 · Parcialmente provido
 
 ## Mora do INSS em revisão de Certidão de Tempo de Contribuição (1)
 -  — RemNecCiv 5010986-71.2025.4.03.6000, 19/11/2026 · 
@@ -526,12 +1267,33 @@ Gerado do índice dos julgados do Relator (1752 julgados, 1629 assuntos). Teses 
 ## Aposentadoria rural por idade; tutela de urgência; comprovante de residência (1)
 - A tutela provisória de urgência exige a presença cumulativa da probabilidade do direito e do perigo de dano, nos termos do artigo 300 do CPC. A ausência de um dos requisitos basta para o indeferimento. — AI 5027471-70.2026.4.03.0000, 14/11/2026 · Desprovido
 
+## Aposentadoria por tempo de contribuição; reconhecimento de tempo rural em regime de economia familiar; início de prova material insuficiente (1)
+- A prova de atividade rural exige início de prova material eficaz, corroborado por prova testemunhal idônea, e não pode ser suprida apenas por testemunhas. Documentos que qualificam o cônjuge como lavrador, sem comprovar trabalho pessoal da segurada, e registro urbano posterior não bastam para o reconhecimento do período.</tese>
+<parameter name="resultado">Desprovido — ApCiv 0002889-76.2016.4.03.6003, 14/11/2026 · 
+
+## Pensão por morte de companheira; união estável não comprovada no biênio anterior ao óbito (1)
+- Para pensão por morte de companheiro, exige-se início de prova material contemporânea ao óbito, produzida nos vinte e quatro meses anteriores. Documentos antigos, cadastros rurais isolados e prova testemunhal sem suporte material contemporâneo não comprovam a união estável. Sem dependência, fica prejudicada a análise da qualidade de segurado especial.</tese>
+<parameter name="resultado">Desprovido — ApCiv 5373650-62.2026.4.03.9999, 14/11/2026 · 
+
+## Aposentadoria especial; tempo rural não reconhecido; PPP com ruído divergente (1)
+- Início de prova material contemporâneo é indispensável ao tempo rural, não suprido por prova testemunhal. PPP com registros divergentes de ruído não comprova especialidade, cabendo ao autor buscar retificação junto ao empregador. Reconhecidos os períodos especiais, o autor tem direito à aposentadoria especial desde o requerimento administrativo.</tese>
+<parameter name="resultado">Parcialmente provido — ApCiv 5000273-67.2021.4.03.6003, 14/11/2026 · 
+
+## Aposentadoria por idade rural; vínculos descontínuos; ausência de início de prova material (1)
+-  — ApCiv 5363808-58.2026.4.03.9999, 14/11/2026 ·  · Tema 629/STJ
+
+## Aposentadoria por idade rural; segurada especial; regime de economia familiar não comprovado (1)
+- A prova material e testemunhal não demonstrou participação pessoal da segurada em atividade rural em regime de economia familiar durante a carência, diante de arrendamentos do imóvel a terceiros e vínculos do cônjuge. Diante da deficiência probatória, o processo é extinto sem resolução do mérito, possibilitando nova propositura com provas adequadas. — ApCiv 5000728-93.2025.4.03.6002, 14/11/2026 · Outro · Tema 629/STJ
+
 ## Servidora pública; lapso entre exoneração estadual e posse federal; regras de transição de aposentadoria (1)
 - Pedido de efeito suspensivo à apelação julgado improcedente, sem exame exauriente da matéria. Na sentença, o curto intervalo entre os vínculos foi considerado compatível com a continuidade do serviço público para fins de transição. — SuspApel 5009910-33.2026.4.03.0000, 13/11/2026 · Outro · Tema 139/STF
 
 ## Contribuições previdenciárias patronais sobre verbas de afastamento, aviso prévio e salário-maternidade; remessa necessária não conhecida (1)
 - Não se aplica o duplo grau obrigatório quando a sentença se funda em precedentes vinculantes e em orientação administrativa coincidente do próprio ente público, nos termos do artigo 496, § 4º, II e IV, do CPC. Verbas de afastamento, aviso prévio e salário-maternidade seguem essa hipótese.</tese>
 <parameter name="resultado">Não conhecido — RemNecCiv 0000440-42.2025.4.03.6000, 12/11/2026 ·  · Tema 738/STJ, Tema 478/STJ, Tema 72/STF
+
+## Aposentadoria por idade rural; agravo interno contra acórdão colegiado (1)
+- Agravo interno só cabe contra decisão monocrática. Interposto contra acórdão, configura erro grosseiro e não interrompe o prazo para outros recursos, o que leva ao trânsito em julgado. — ApCiv 5105468-08.2026.4.03.9999, 12/11/2026 · Não conhecido
 
 ## Mora do INSS em recurso administrativo contra suspensão de benefício assistencial (1)
 -  — ApCiv 5007767-21.2023.4.03.6000, 29/10/2026 · 
@@ -2074,9 +2836,6 @@ Gerado do índice dos julgados do Relator (1752 julgados, 1629 assuntos). Teses 
 
 ## Aposentadoria por tempo de contribuição; especialidade por categoria profissional de operador de máquina pesada e tratorista agrícola (1)
 - Para períodos anteriores a 28/04/1995, a função de tratorista agrícola é enquadrada por analogia a motorista de ônibus e caminhão, com nocividade presumida, bastando a CTPS. Após essa data, a exposição ao calor sem indicação de intensidade não basta para reconhecer especialidade. — ApCiv 5151606-67.2025.4.03.9999, 27/08/2026 · Parcialmente provido · Tema 422/STJ
-
-## Aposentadoria por idade rural de segurada especial; insuficiência de início de prova material (1)
-- A prova documental em nome de terceiros e o CNIS com vínculos urbanos não comprovam, por si, o labor rural pessoal durante a carência. A prova testemunhal imprecisa, sem delimitação de datas, não supre a deficiência, o que enseja extinção sem resolução do mérito. — ApCiv 5150377-38.2026.4.03.9999, 27/08/2026 · Parcialmente provido · Tema 629/STJ
 
 ## Aposentadoria por tempo de contribuição de professora; reafirmação da DER; preclusão lógica por renúncia ao recurso (1)
 - A apelação interposta após renúncia expressa ao direito de recorrer é ato incompatível com a vontade anteriormente manifestada e não é conhecida por preclusão lógica. Implementados os requisitos no curso do processo administrativo, o termo inicial do benefício pode ser fixado nessa data, com reafirmação da DER. — ApCiv 5150713-42.2026.4.03.9999, 27/08/2026 · Parcialmente provido · Tema 995/STJ
@@ -3854,9 +4613,6 @@ Gerado do índice dos julgados do Relator (1752 julgados, 1629 assuntos). Teses 
 ## Benefício por incapacidade permanente; fibromialgia e osteoartrite; progressão de doença preexistente (1)
 - A incapacidade decorrente de progressão de doença preexistente não afasta a cobertura previdenciária. Havendo laudo e prontuário que comprovem a incapacidade, a data de início fixa-se na DER quando a DII fixada pelo perito não tem fundamentação técnica. — ApCiv 5121544-44.2025.4.03.9999, 12/05/2026 · Provido · Tema 810/STF, Tema 1.105/STJ
 
-## Benefício por incapacidade; cerceamento de defesa; laudo pericial suficiente (1)
-- A divergência quanto às conclusões do laudo pericial é matéria de mérito e não configura cerceamento de defesa. Laudo com análise de prontuários e exames, sem incapacidade constatada, prevalece para afastar o benefício. — ApCiv 5121586-93.2025.4.03.9999, 12/05/2026 · Desprovido
-
 ## Aposentadoria por incapacidade permanente e auxílio por incapacidade temporária; transtorno de humor não incapacitante (1)
 -  — ApCiv 5072158-45.2025.4.03.9999, 12/05/2026 · 
 
@@ -5004,9 +5760,6 @@ Gerado do índice dos julgados do Relator (1752 julgados, 1629 assuntos). Teses 
 ## Mora administrativa em aposentadoria por tempo de contribuição; razoável duração do processo (1)
 - A mora administrativa em observar prazo legal em processo administrativo viola a razoável duração do processo e os deveres de decidir previstos na Lei 9.784/1999. Remessa necessária não conhecida, com fundamento no artigo 496, § 4º, do CPC, por aplicação do artigo 932 do CPC. — RemNecCiv 5016617-26.2021.4.03.6100, 29/03/2023 · Não conhecido
 
-## Mora administrativa em concessão de aposentadoria por tempo de contribuição (1)
-- Não se conhece da remessa oficial em mandado de segurança que visa garantir o cumprimento de acórdão em processo administrativo previdenciário, com base no artigo 496, § 4º, do CPC, e decisão monocrática nos termos do artigo 932 do CPC. — RemNecCiv 5024160-46.2022.4.03.6100, 29/03/2023 · Não conhecido
-
 ## Mora administrativa em recurso previdenciário; prazo para decidir (1)
 - A demora excessiva da Administração em decidir recurso administrativo viola o prazo legal e a razoável duração do processo. Por isso, a remessa oficial não foi conhecida, com base no artigo 496, CPC. — RemNecCiv 5008210-79.2022.4.03.6105, 28/03/2023 · Não conhecido
 
@@ -5016,17 +5769,11 @@ Gerado do índice dos julgados do Relator (1752 julgados, 1629 assuntos). Teses 
 ## Mora administrativa em revisão de benefício previdenciário; prazo legal (1)
 - A mora administrativa em observar prazo legal viola a razoável duração do processo e as regras da Lei 9.784/1999. A remessa oficial não foi conhecida com base no artigo 496, § 4º, do CPC, por alinhamento ao artigo 932 do CPC. — RemNecCiv 5006969-28.2022.4.03.6119, 27/03/2023 · Não conhecido
 
-## Mora administrativa em aposentadoria por tempo de contribuição; remessa necessária não conhecida (1)
--  — RemNecCiv 5000787-63.2022.4.03.6139, 24/03/2023 · 
-
 ## Mora administrativa em apreciação de requerimento de revisão de benefício (1)
 -  — RemNecCiv 5000395-32.2022.4.03.6137, 23/03/2023 · 
 
 ## Limite de 20 salários-mínimos sobre remuneração de empregados para contribuições (1)
 - Não se concede tutela de urgência sem demonstração mínima e concreta de fumus boni iuris e periculum in mora. Relator pode decidir monocraticamente com base em jurisprudência dominante do Tribunal Superior. — AI 5030886-03.2022.4.03.0000, 23/03/2023 · Desprovido
-
-## Mora administrativa em aposentadoria por tempo de contribuição (1)
-- A mora administrativa em observar prazo legal viola a duração razoável do processo. Não se conhece da remessa oficial, por decisão monocrática, com base no artigo 496, § 4º, CPC. — RemNecCiv 5032880-02.2022.4.03.6100, 23/03/2023 · Não conhecido
 
 ## Mora administrativa em cumprir acórdão sobre aposentadoria por tempo de contribuição (1)
 - A demora excessiva e injustificada da Administração em cumprir decisão administrativa viola a razoável duração do processo. Apelação provida para reformar a sentença que denegou a segurança. — ApCiv 5013387-39.2022.4.03.6100, 22/03/2023 · Provido
@@ -5091,9 +5838,6 @@ Gerado do índice dos julgados do Relator (1752 julgados, 1629 assuntos). Teses 
 ## Mora administrativa em pensão por morte urbana; diligência em processo administrativo (1)
 - A mora administrativa em observar prazo legal e a razoável duração do processo justificam a concessão da segurança. Na remessa necessária, aplica-se o artigo 496, § 4º, do CPC, com julgamento monocrático segundo o artigo 932 do CPC. — RemNecCiv 5018422-77.2022.4.03.6100, 17/02/2023 · Não conhecido
 
-## Mora administrativa em apreciar recurso sobre benefício previdenciário (1)
-- A demora da Administração em observar o prazo legal para decidir processo administrativo viola a razoável duração do processo. A remessa necessária não foi conhecida, com base no artigo 496 do CPC. — RemNecCiv 5027831-14.2021.4.03.6100, 17/02/2023 · Não conhecido
-
 ## Mandado de segurança contra demora em cumprimento de acórdão administrativo pelo INSS (1)
 - A autoridade vinculada ao INSS que deixa de implementar acórdão no prazo legal responde pela omissão e tem legitimidade passiva. A alegação de que o recurso foi remetido ao CRPS não afasta essa legitimidade. — ApelRemNec 5000762-84.2021.4.03.6139, 16/02/2023 · Acórdão mantido
 
@@ -5116,9 +5860,6 @@ Gerado do índice dos julgados do Relator (1752 julgados, 1629 assuntos). Teses 
 - Não cabe remessa necessária quando a decisão monocrática se fundamenta no artigo 932 do CPC, conforme o § 4º do artigo 496. A demora administrativa além do prazo legal viola a razoável duração do processo.</tese>
 <parameter name="resultado">Não conhecido — RemNecCiv 5003681-87.2022.4.03.6114, 15/02/2023 · 
 
-## Mora administrativa em recurso sobre benefício previdenciário; prazo legal (1)
-- Não se conhece da remessa necessária, com base no artigo 496 do CPC, em caso de mora administrativa em observar prazo legal. A jurisprudência sobre a matéria é consolidada. — RemNecCiv 5012835-74.2022.4.03.6100, 15/02/2023 · Não conhecido
-
 ## Mora administrativa em recurso sobre benefício previdenciário; prazo legal em mandado de segurança (1)
 - A Administração deve apreciar recurso administrativo dentro do prazo legal, sob pena de violação da razoável duração do processo. Remessa necessária não conhecida, com base no artigo 496 do CPC. — RemNecCiv 5012628-75.2022.4.03.6100, 15/02/2023 · Não conhecido
 
@@ -5128,15 +5869,6 @@ Gerado do índice dos julgados do Relator (1752 julgados, 1629 assuntos). Teses 
 ## Mora administrativa em implementar benefício de pensão por morte; razoável duração do processo (1)
 - A demora da Administração em cumprir decisão que concedeu benefício, sem justificativa, viola o prazo legal e a duração razoável do processo. Julgamento monocrático com base em jurisprudência consolidada dispensa remessa oficial, nos termos do artigo 496, § 4º, do CPC.</tese>
 <parameter name="resultado">Outro — RemNecCiv 5008864-81.2022.4.03.6100, 15/02/2023 · 
-
-## Mora administrativa em aposentadoria por tempo de contribuição; remessa oficial não conhecida (1)
-- Não cabe remessa oficial quando o julgamento se dá monocraticamente com base no art. 932 do CPC, conforme o § 4º do art. 496. A demora em cumprir prazo legal para implementar benefício já concedido viola a razoável duração do processo administrativo. — RemNecCiv 5000559-11.2022.4.03.6100, 15/02/2023 · Não conhecido
-
-## Mora administrativa em apreciar recurso previdenciário em mandado de segurança (1)
-- Não se conhece da remessa necessária. A mora administrativa em observar prazo legal viola a razoável duração do processo e o direito de petição. — RemNecCiv 5017127-05.2022.4.03.6100, 15/02/2023 · Não conhecido
-
-## Mora administrativa em recurso sobre benefício previdenciário (1)
-- Não se conhece da remessa necessária em mandado de segurança contra mora administrativa em observar prazo legal. A jurisprudência do STJ admite julgamento monocrático com base no art. 932, IV e V, do CPC. — RemNecCiv 5017759-31.2022.4.03.6100, 15/02/2023 · Não conhecido
 
 ## Mandado de segurança para reabertura de processo administrativo e reafirmação da DER (1)
 - Controvérsia sobre direito previdenciário, com pedido de revisão e concessão de benefício, é de competência das Turmas da 3ª Seção. A Súmula 38 não se aplica quando há discussão de direito previdenciário e não mera mora administrativa. — CCCiv 5029007-58.2022.4.03.0000, 09/02/2023 · Procedente
@@ -5251,9 +5983,6 @@ Gerado do índice dos julgados do Relator (1752 julgados, 1629 assuntos). Teses 
 ## Mandado de segurança coletivo de associação sem associados vinculados à DRF Osasco (1)
 - Em mandado de segurança coletivo, a associação precisa demonstrar associados sujeitos à exigência tributária perante a autoridade impetrada. Sem essa comprovação, falta legitimidade ativa e a extinção sem resolução do mérito é adequada. — ApCiv 5003371-72.2018.4.03.6130, 23/09/2022 · Prejudicado
 
-## Mora administrativa em recurso previdenciário pendente há mais de trinta dias (1)
--  — ApCiv 5000490-22.2022.4.03.6118, 21/09/2022 · 
-
 ## Mora administrativa em benefício previdenciário; prazo e multa diária em mandado de segurança (1)
 -  — AI 5016862-67.2022.4.03.0000, 20/09/2022 · 
 
@@ -5312,3 +6041,215 @@ Gerado do índice dos julgados do Relator (1752 julgados, 1629 assuntos). Teses 
 
 ## Mandado de segurança. Omissão do INSS em decidir recurso administrativo. Benefício assistencial a pessoa idosa. Perda de objeto (1)
 - Praticado o ato cuja omissão motivou a impetração, o mandado de segurança perde o objeto e a extinção sem resolução de mérito é mantida. A apelação foi desprovida por decisão monocrática. — ApCiv 5002405-71.2021.4.03.6141, 20/07/2022 · Desprovido
+
+## Demora do INSS em decidir pedido administrativo de benefício; astreintes (1)
+-  — ApCiv 5001590-62.2020.4.03.6124, 14/07/2022 · 
+
+## Conflito negativo de competência; mandado de segurança contra indeferimento de benefício previdenciário (1)
+- Compete ao juízo previdenciário processar causas sobre concessão, revisão ou cancelamento de benefícios. Excluem-se apenas as que tratem exclusivamente de mora ou descumprimento de prazos administrativos, sem discussão do mérito previdenciário. — CCCiv 5017855-13.2022.4.03.0000, 12/07/2022 · Provido
+
+## Mandado de segurança contra demora do INSS em recurso administrativo de benefício (1)
+-  — ApCiv 5011876-19.2020.4.03.6183, 12/07/2022 · 
+
+## Mora administrativa em aposentadoria por tempo de contribuição; prazo em mandado de segurança (1)
+- Há mora administrativa quando a Administração excede o prazo legal para decidir o processo, violando a razoável duração do processo. Recurso desprovido por decisão monocrática, sem remessa necessária. — ApelRemNec 5007862-55.2021.4.03.6183, 11/07/2022 · Desprovido
+
+## Mora administrativa em análise de benefício previdenciário; prazo legal (1)
+-  — ApelRemNec 5002014-61.2021.4.03.6127, 05/07/2022 · 
+
+## Conta PASEP. Ilegitimidade passiva da União. Competência da Justiça Estadual (1)
+- A União só é passivamente legítima quando a inicial imputa, objetiva e especificamente, vícios na atuação do Conselho Diretor do Fundo PIS/PASEP. Erros na gestão de contas individuais não geram legitimidade da União, e o feito segue à Justiça Estadual. — AI 5004450-41.2021.4.03.0000, 04/07/2022 · Desprovido
+
+## Mandado de segurança para apreciação de recurso administrativo previdenciário pendente (1)
+- A alegação de ilegitimidade passiva confunde-se com o mérito, pois a ilegalidade é imputada à autoridade que deixou de processar o recurso. A demora além do prazo legal em procedimento administrativo, sem justificativa, viola a duração razoável do processo, mas o julgado deu provimento à remessa oficial e parcialmente à apelação para denegar a segurança.</tese>
+<parameter name="resultado">Parcialmente provido — ApelRemNec 5025605-36.2021.4.03.6100, 30/06/2022 · 
+
+## Mora administrativa em recurso previdenciário; razoável duração do processo (1)
+- Há jurisprudência consolidada sobre a mora administrativa em observar prazo legal. Por isso, a remessa necessária não foi conhecida com base no artigo 496, § 4º, do CPC, em decisão monocrática do relator. — RemNecCiv 5034650-64.2021.4.03.6100, 30/06/2022 · Não conhecido
+
+## Mora do INSS em apreciar pedido administrativo de benefício; ilegitimidade passiva (1)
+-  — ApelRemNec 5000907-31.2021.4.03.6143, 30/06/2022 · Desprovido
+
+## Mora do INSS em análise de requerimento de benefício; prazo e multa diária (1)
+-  — AI 5012586-90.2022.4.03.0000, 29/06/2022 · 
+
+## Mora do INSS na análise de requerimento; prazo e multa diária em mandado de segurança (1)
+- A demora excessiva na análise de pedido administrativo viola a razoável duração do processo e a eficiência administrativa. Admite-se multa diária para cumprimento da decisão, em caso de atraso injustificado. — AI 5010784-57.2022.4.03.0000, 29/06/2022 · Parcialmente provido
+
+## Mora do INSS em recurso administrativo; prazo de análise; multa diária (1)
+- A demora na análise de recurso administrativo, após diligência pendente na instância inicial, enseja a ordem judicial de conclusão. A multa diária pode ser reduzida quando fixada em valor desproporcional. — ApelRemNec 5000762-84.2021.4.03.6139, 29/06/2022 · Parcialmente provido
+
+## Mora administrativa em apreciar requerimento de aposentadoria (1)
+- A demora administrativa em apreciar requerimento, além do prazo legal, viola a razoável duração do processo e o dever de resposta. Remessa necessária não conhecida, com base no artigo 496, § 4º, CPC, e no artigo 932 do CPC. — RemNecCiv 5004114-14.2020.4.03.6130, 27/06/2022 · Não conhecido
+
+## Mora do INSS na análise de pedido administrativo (1)
+- A demora na análise de pedido administrativo, além do prazo legal, viola o dever de célere atuação da Administração. A alegação de dificuldades administrativas não afasta a obrigação de decidir. Apelação desprovida e remessa oficial não conhecida, por decisão monocrática. — ApelRemNec 5008113-44.2019.4.03.6183, 27/06/2022 · Desprovido
+
+## Mora administrativa em recurso previdenciário; prazo legal em processo administrativo (1)
+- Consolidada a jurisprudência no sentido de que a demora injustificada na análise de pedido administrativo viola a razoável duração do processo. Remessa necessária não conhecida, com base no artigo 496, § 4º, do CPC, por decisão monocrática do relator. — RemNecCiv 5001696-62.2021.4.03.6100, 27/06/2022 · Não conhecido
+
+## Mora administrativa em implementar pensão por morte já concedida (1)
+- Remessa necessária não conhecida com base no art. 496, § 4º, CPC, em decisão monocrática do relator. A mora administrativa em observar prazo legal viola a duração razoável do processo. — RemNecCiv 5006542-03.2019.4.03.6130, 27/06/2022 · Não conhecido
+
+## Mora administrativa em decidir recurso previdenciário; prazo legal; remessa necessária (1)
+- A demora excessiva da Administração em decidir processo administrativo viola a razoável duração do processo e o dever de decidir no prazo legal. Confirmada a sentença concessiva, não se conhece da remessa necessária. — RemNecCiv 5009471-10.2020.4.03.6183, 27/06/2022 · Não conhecido
+
+## Mora administrativa em processo de aposentadoria por tempo de contribuição (1)
+- Não se conhece da remessa necessária, com base no artigo 496, § 4º, do CPC, quando a sentença segue jurisprudência consolidada sobre a matéria. Aplica-se o julgamento monocrático do artigo 932 do CPC. — RemNecCiv 5031259-04.2021.4.03.6100, 24/06/2022 · Não conhecido
+
+## Mora administrativa em processo de benefício previdenciário; prazo legal (1)
+- A mora administrativa em observar prazo legal viola a razoável duração do processo e o dever de resposta tempestiva. Remessa necessária não conhecida, com base no artigo 496, § 4º, do CPC, por decisão monocrática do relator. — RemNecCiv 5007195-82.2021.4.03.6114, 24/06/2022 · Não conhecido
+
+## Mora administrativa do INSS em pedido de benefício; prazo legal de análise (1)
+- A demora excessiva na análise de pedido administrativo viola a duração razoável do processo e o prazo legal, justificando a ordem para processamento. Pedido concluído durante o processo perde o objeto do pedido de andamento.</tese>
+<parameter name="resultado">Desprovido — ApelRemNec 5004816-29.2019.4.03.6183, 24/06/2022 · 
+
+## Mandado de segurança contra demora na análise de recurso administrativo previdenciário (1)
+- A alegação de ilegitimidade passiva não prospera, pois a demora na fase recursal decorreu de atraso da autoridade impetrada. O dever de decisão célere decorre dos princípios da eficiência e da duração razoável do processo.</tese>
+<parameter name="resultado">Desprovido — ApelRemNec 5008142-26.2021.4.03.6183, 23/06/2022 · 
+
+## Mora administrativa em pedido de benefício previdenciário; remessa oficial não conhecida (1)
+- Está consolidada a jurisprudência de que a Administração deve apreciar pedidos administrativos dentro do prazo legal, respeitada a duração razoável do processo. Com base no art. 496, § 4º, CPC, e no art. 932 do CPC, não se conhece da remessa oficial. — RemNecCiv 5023759-81.2021.4.03.6100, 14/06/2022 · Não conhecido
+
+## Mandado de segurança. Demora na análise de recurso administrativo previdenciário. Ilegitimidade passiva do INSS (1)
+- A alegação de ilegitimidade passiva não prospera, pois o processo administrativo ficou parado por demora da autoridade impetrada antes de ser remetido à instância recursal. Aplica-se o princípio da duração razoável do processo e os deveres de eficiência e razoabilidade da Administração. — ApCiv 5001003-70.2021.4.03.6135, 31/05/2022 · Desprovido
+
+## Mora administrativa em revisão de aposentadoria por tempo de contribuição (1)
+- Descumprido o prazo legal para decisão administrativa, a demora viola a razoável duração do processo. Cabe julgamento monocrático e não se conhece da remessa oficial, nos termos do art. 496, § 4º, do CPC. — RemNecCiv 5034697-38.2021.4.03.6100, 30/05/2022 · Não conhecido
+
+## Mora administrativa em cumprimento de acórdão sobre aposentadoria por tempo de contribuição (1)
+- Não cabe remessa necessária em casos decididos monocraticamente com base no art. 932 do CPC, conforme o § 4º do art. 496 do CPC. Mora administrativa em observar prazo legal viola a razoável duração do processo. — RemNecCiv 5001257-17.2022.4.03.6100, 27/05/2022 · Não conhecido
+
+## Mora administrativa em recurso previdenciário; prazo legal da Lei 9.784/1999 (1)
+- A Administração deve observar o prazo legal para decidir recurso administrativo, sob pena de violação da razoável duração do processo. Remessa necessária não conhecida, com base no artigo 496, § 4º, CPC, e no artigo 932 do CPC. — RemNecCiv 5005045-43.2021.4.03.6110, 24/05/2022 · Não conhecido
+
+## Demora do INSS em requerimento de aposentadoria; mandado de segurança; astreintes (1)
+- A Administração deve decidir requerimentos em prazo razoável, sob pena de violar a razoável duração do processo e a eficiência. A demora injustificada autoriza a concessão da segurança. Prevaleceu o voto do relator; a multa diária foi fixada em valor menor por voto vencido em declaração.</tese>
+<parameter name="resultado">Parcialmente provido — ApelRemNec 5014556-74.2020.4.03.6183, 23/05/2022 · 
+
+## Demora do INSS em decidir pedido de pensão por morte; mandado de segurança (1)
+- A Administração tem dever de decidir pedidos em prazo razoável, conforme o art. 5º, LXXVIII, da CF e o art. 49 da Lei 9.784/1999. A omissão injustificada do INSS é controlável pela via mandamental. Mantém-se a condenação em astreintes, com a apelação conhecida apenas em parte.</tese>
+<parameter name="resultado">Parcialmente provido — ApelRemNec 5002643-47.2020.4.03.6102, 23/05/2022 · 
+
+## Demora do INSS em requerimento de aposentadoria por tempo de contribuição; mandado de segurança (1)
+-  — ApelRemNec 5000229-15.2021.4.03.6111, 23/05/2022 · 
+
+## Mora administrativa em recurso previdenciário; mandado de segurança; remessa necessária (1)
+- A demora excessiva e injustificada da Administração em decidir processo administrativo viola o dever de decidir no prazo legal e a razoável duração do processo. Não se conhece da remessa necessária, por ser o caso de decisão monocrática do relator. — RemNecCiv 5008120-65.2021.4.03.6183, 18/05/2022 · Não conhecido
+
+## Mandado de segurança contra demora na análise de recurso administrativo de revisão de aposentadoria (1)
+- A demora na fase recursal, originada em diligência pendente da autoridade impetrada, enseja legitimidade passiva. Não importa que o recurso estivesse posteriormente em outra instância. Viola-se a duração razoável do processo e a eficiência administrativa. — ApelRemNec 5000718-85.2021.4.03.6100, 17/05/2022 · Desprovido
+
+## Embargos de declaração rejeitados; prazo para apreciação de pedidos de restituição (1)
+- Embargos de declaração servem apenas para sanar omissão, contradição ou obscuridade, não para rediscutir error in judicando. Alegações de inconstitucionalidade, ilegalidade e divergência jurisprudencial devem ser veiculadas em recurso próprio. — ApelRemNec 5002310-62.2020.4.03.6113, 05/05/2022 · Embargos rejeitados
+
+## Ação anulatória de desconto em proventos previdenciários por rubrica "consignação"; competência da 3ª Seção (1)
+- A controvérsia sobre desconto de valores pagos indevidamente, fundada na legislação previdenciária, é de natureza previdenciária e compete à 3ª Seção. Não se confunde com contrato de empréstimo consignado de direito privado. — CCCiv 5003361-80.2021.4.03.0000, 29/04/2022 · Provido
+
+## Conflito de competência entre varas cíveis e previdenciárias; salário-maternidade pago por empregadora e compensado com contribuições (1)
+- A pretensão de empregadora de compensar salário-maternidade com contribuições previdenciárias é de natureza tributária, não previdenciária. A competência é da Vara Federal Cível da Capital, independentemente do tributo a ser compensado, ressalvadas as competências das Varas de Execução Fiscal.</tese>
+<parameter name="resultado">Provido — CCCiv 5003479-22.2022.4.03.0000, 29/04/2022 · 
+
+## Aposentadoria por tempo de contribuição; data de implementação; competência entre varas previdenciária e cível (1)
+-  — CCCiv 5011740-44.2020.4.03.0000, 29/04/2022 · 
+
+## Mora do INSS em análise de pedido administrativo; multa diária em mandado de segurança (1)
+-  — ApelRemNec 5001092-72.2019.4.03.6003, 27/04/2022 · 
+
+## Mandado de segurança. Demora em implantar benefício já concedido por acórdão. Ilegitimidade passiva (1)
+- A demora na tramitação administrativa é imputável à autoridade previdenciária, mas, após interposição de recurso contra o acórdão, a responsabilidade pela demora na fase recursal não é mais da autoridade impetrada. A sentença foi reformada apenas quanto à ordem de implantação. — ApelRemNec 5001417-21.2021.4.03.6183, 27/04/2022 · Parcialmente provido
+
+## Mora administrativa em julgar recurso previdenciário em mandado de segurança (1)
+- A demora excessiva da Administração em decidir processo administrativo viola o prazo legal e a razoável duração do processo. Não se conhece da remessa oficial, por decisão monocrática, com base no artigo 496 do CPC. — RemNecCiv 5014715-38.2021.4.03.6100, 26/04/2022 · Não conhecido
+
+## Mora administrativa em implementação de benefício previdenciário revisado (1)
+- Há mora administrativa na observância de prazo legal em processo administrativo de implementação de benefício. Viola a Lei 9.784/1999 e o princípio da duração razoável do processo. Remessa necessária não conhecida, por aplicação do artigo 932 do CPC. — RemNecCiv 5000955-68.2021.4.03.6117, 22/04/2022 · Não conhecido
+
+## Mora administrativa em recurso sobre benefício previdenciário; remessa necessária (1)
+- Não se conhece da remessa necessária em mandado de segurança que determinou a observância do prazo legal para decidir recurso administrativo. A mora administrativa viola a razoável duração do processo e o dever de resposta da Administração. — RemNecCiv 5006155-65.2021.4.03.6114, 20/04/2022 · Não conhecido
+
+## Mora do INSS em analisar recurso administrativo de benefício previdenciário (1)
+-  — ApelRemNec 5002117-52.2021.4.03.6100, 18/04/2022 · 
+
+## Mora administrativa na implementação de aposentadoria por idade já concedida (1)
+- Não cabe remessa necessária quando a decisão se fundamenta em jurisprudência dominante e em súmula ou julgados de tribunais superiores, nos termos do artigo 496, § 4º, do CPC. A mora em observar prazo legal, sem razão justificada, viola a razoável duração do processo administrativo.</tese>
+<parameter name="resultado">Não conhecido — RemNecCiv 5004504-56.2020.4.03.6106, 13/04/2022 · 
+
+## Mora do INSS em apreciar pedido de CTC em mandado de segurança (1)
+-  — ApelRemNec 5003594-26.2021.4.03.6128, 12/04/2022 · 
+
+## Mora administrativa em recurso previdenciário; mandado de segurança; razoável duração do processo (1)
+- A demora administrativa além do prazo legal viola a razoável duração do processo e o dever de eficiência. A Administração deve responder em tempo adequado ao pedido, o que justifica a concessão da segurança. Na decisão monocrática, a apelação foi desprovida. — ApCiv 5006258-02.2021.4.03.6105, 12/04/2022 · Desprovido
+
+## Mandado de segurança contra demora na implementação de aposentadoria por tempo de contribuição (1)
+- A ilegitimidade passiva não prospera, pois a demora ocorreu na fase administrativa sob responsabilidade da autoridade impetrada, sendo irrelevante a posterior tramitação em outra instância. O dever de razoável duração do processo e de eficiência administrativa justifica a manutenção da concessão da segurança.</tese>
+<parameter name="resultado">Desprovido — ApelRemNec 5006560-46.2021.4.03.6100, 12/04/2022 · 
+
+## Salário-maternidade; mora administrativa; interesse de agir em mandado de segurança (1)
+- A mora administrativa em observar prazo legal, com violação da duração razoável do processo e da eficiência, justifica a concessão da ordem. Apelação desprovida por decisão monocrática, com base no artigo 932 do CPC, e remessa oficial não conhecida, nos termos do artigo 496, § 4º, do CPC. — ApelRemNec 5003687-89.2020.4.03.6106, 23/03/2022 · Desprovido
+
+## Demora na análise de ressarcimento; Selic após 360 dias; compensação de ofício vedada com exigibilidade suspensa (1)
+-  — ApCiv 5000985-37.2019.4.03.6000, 18/03/2022 ·  · Tema 1.003/STJ
+
+## Demora do INSS em requerimento administrativo de certidão de tempo de contribuição (1)
+-  — RemNecCiv 5000400-09.2021.4.03.6131, 16/03/2022 · 
+
+## Demora injustificada em recurso administrativo de benefício previdenciário; mandado de segurança (1)
+-  — RemNecCiv 5000149-84.2021.4.03.6100, 16/03/2022 · Parcialmente provido
+
+## Demora do INSS em requerimento administrativo de CTC; astreintes (1)
+-  — RemNecCiv 5001510-55.2021.4.03.6127, 16/03/2022 · Parcialmente provido
+
+## Demora injustificada do INSS em recurso administrativo de aposentadoria; astreintes (1)
+- A Administração deve decidir pedidos em prazo razoável, sob pena de violação à duração razoável do processo e à eficiência. A demora injustificada é sanável por mandado de segurança. Em voto vencido quanto à multa, fixou-se multa diária de cem reais até o limite de dez mil reais. — RemNecCiv 5025987-63.2020.4.03.6100, 16/03/2022 · Parcialmente provido
+
+## Demora injustificada do INSS em requerimento de revisão de aposentadoria; astreintes (1)
+- A Administração deve decidir pedidos em prazo razoável, sob pena de violação à razoável duração do processo e à eficiência. Em caso de demora, cabe mandado de segurança; a multa diária deve ser fixada em patamar proporcional, sem enriquecimento sem causa. — RemNecCiv 5022994-47.2020.4.03.6100, 16/03/2022 · Parcialmente provido
+
+## Demora injustificada do INSS em recurso administrativo de benefício; astreintes (1)
+-  — RemNecCiv 5013446-61.2021.4.03.6100, 16/03/2022 · 
+
+## Indenização por atraso no pagamento de benefício previdenciário (1)
+-  — ApCiv 0005006-67.2017.4.03.6112, 15/03/2022 · 
+
+## Mora administrativa em recurso previdenciário; prazo legal; remessa necessária (1)
+- A demora da Administração em decidir recurso administrativo, sem justificativa e além do prazo legal, viola a razoável duração do processo e o dever de decidir. Remessa necessária não conhecida com base no artigo 496 do CPC. — RemNecCiv 5015828-61.2020.4.03.6100, 25/02/2022 · Não conhecido
+
+## Reclamação contra acórdão de Turma Recursal dos JEF por auxílio-doença (1)
+-  — Rcl 5005206-16.2022.4.03.0000, 25/02/2022 · 
+
+## Remessa necessária em mandado de segurança contra revisão de pensão por morte (1)
+- Não cabe remessa necessária quando a sentença está em consonância com orientação administrativa firmada pelo próprio ente público. Aplica-se o artigo 496, § 4º, IV, do CPC. — RemNecCiv 5001240-73.2021.4.03.6113, 25/02/2022 · Não conhecido
+
+## Auxílio emergencial. Concessão por ordem judicial em mandado de segurança (1)
+-  — RemNecCiv 5001611-11.2020.4.03.6133, 18/02/2022 · 
+
+## Pensão por morte de anistiado; filho inválido; dependência econômica não comprovada (1)
+- O direito à pensão do filho inválido depende de invalidez anterior ao óbito do segurado e de dependência econômica em relação ao instituidor, não em relação à pensionista originária. Aposentadoria por invalidez já percebida antes do óbito afasta a dependência econômica, segundo a jurisprudência do STJ. — ApelRemNec 5024031-80.2018.4.03.6100, 18/02/2022 · Provido
+
+## Mora administrativa do INSS em análise de pedido de benefício (1)
+- A demora excessiva na análise de pedido administrativo viola o dever de decisão em prazo razoável. Eventuais dificuldades administrativas do órgão não afastam essa obrigação. Apelação desprovida em decisão monocrática. — ApelRemNec 5002804-82.2020.4.03.6126, 10/02/2022 · Desprovido
+
+## Mora administrativa em julgar recurso previdenciário; remessa necessária não conhecida (1)
+- A mora administrativa em observar prazo legal para decidir recurso administrativo viola a razoável duração do processo e a Lei 9.784/1999. Concedida a segurança para garantir a apreciação do recurso no prazo fixado, não se conhece da remessa necessária. — RemNecCiv 5014142-76.2020.4.03.6183, 10/02/2022 · Não conhecido
+
+## Mandado de segurança. Auxílio-reclusão. Pagamento de valores atrasados. Pedido administrativo pendente. Extinção sem resolução do mérito (1)
+- Benefício liberado após a impetração e pagamento parcial informado pela autoridade. Apelação conhecida em parte e desprovida, com base no artigo 932 do CPC. Julgado monocrático, em jurisprudência do STJ sobre decisão unipessoal. — ApCiv 5000753-64.2020.4.03.6105, 09/02/2022 · Parcialmente provido
+
+## Mora administrativa em benefício assistencial, prazo para decisão (1)
+- Não cabe remessa necessária quando a decisão se fundamenta em jurisprudência consolidada, nos termos do artigo 932 do CPC. A demora na análise de pedido administrativo viola a duração razoável do processo.</tese>
+<parameter name="resultado">Não conhecido — RemNecCiv 5003760-33.2021.4.03.6104, 02/02/2022 · 
+
+## Mora administrativa em implementar aposentadoria por tempo de contribuição; remessa oficial (1)
+- Não cabe remessa oficial em casos decididos monocraticamente com base no art. 932 do CPC, nos termos do art. 496, § 4º. A mora em observar prazo legal para implementar benefício já concedido viola a razoável duração do processo. — RemNecCiv 5013354-83.2021.4.03.6100, 02/02/2022 · Não conhecido
+
+## Mora administrativa em recurso previdenciário; mandado de segurança; remessa oficial (1)
+- A apreciação administrativa decorrente de liminar e confirmada em sentença não configura perda de objeto por ato voluntário da Administração. Remessa oficial não conhecida. — RemNecCiv 5021667-33.2021.4.03.6100, 02/02/2022 · Não conhecido
+
+## Mora administrativa em pedido de BPC; prazo legal (1)
+- Não cabe remessa necessária em hipótese decidida monocraticamente com base em jurisprudência dominante, conforme o artigo 496, § 4º, do CPC. A demora excessiva na análise de pedido administrativo viola a razoável duração do processo.</tese>
+<parameter name="resultado">Não conhecido — RemNecCiv 5005169-96.2021.4.03.6119, 31/01/2022 · 
+
+## Mandado de segurança. Desistência após julgamento de recurso administrativo. Remessa oficial prejudicada (1)
+- É lícito ao impetrante desistir do mandado de segurança a qualquer momento antes do término do julgamento, independentemente de aquiescência da autoridade coatora. A desistência não visa impedir revisão de ilegalidade, pois a jurisprudência é favorável ao impetrante e não há prejuízo à Fazenda Pública.</tese>
+<parameter name="palavras_chave">["mandado de segurança", "desistência", "remessa necessária", "recurso administrativo", "benefício previdenciário", "perda de objeto"] — RemNecCiv 5004170-22.2020.4.03.6106, 31/01/2022 · Outro · Tema 530/STF

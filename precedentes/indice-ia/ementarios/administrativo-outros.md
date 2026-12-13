@@ -1,6 +1,6 @@
 # Ementário · Administrativo · outros
 
-Gerado do índice dos julgados do Relator (598 julgados, 525 assuntos). Teses resumidas pelo modelo a partir da ementa: conferir no inteiro teor antes de citar.
+Gerado do índice dos julgados do Relator (904 julgados, 781 assuntos). Teses resumidas pelo modelo a partir da ementa: conferir no inteiro teor antes de citar.
 
 ## Multa de conselho profissional fixada em salários mínimos (21)
 -  — ApCiv 0053744-56.2006.4.03.6182, 03/04/2023 · 
@@ -44,6 +44,35 @@ Gerado do índice dos julgados do Relator (598 julgados, 525 assuntos). Teses re
 -  — AI 5016786-43.2022.4.03.0000, 20/03/2023 · 
 - A exigência de apresentação do diploma estrangeiro no ato de inscrição extrapola a Lei 13.959/2019, pois a avaliação não se confunde com a revalidação junto à universidade pública. A decisão de sobrestamento do IRDR não atinge tutelas de urgência. — AI 5019927-70.2022.4.03.0000, 20/03/2023 · Desprovido
 
+## Mora administrativa em decidir pedido; remessa necessária não conhecida (8)
+- A demora excessiva para apreciar pedido administrativo viola a razoável duração do processo e o direito de petição. Cabe julgamento monocrático e não há remessa necessária nesses casos. — RemNecCiv 5022920-22.2022.4.03.6100, 22/02/2023 · Não conhecido
+- A demora excessiva em decidir pedido administrativo viola a razoável duração do processo e o direito de petição. Cabe julgamento monocrático e não se conhece da remessa necessária, nos termos do artigo 496, § 4º, do CPC. — RemNecCiv 5005309-06.2021.4.03.6128, 23/05/2022 · Não conhecido
+- Há mora administrativa no descumprimento de prazo legal para decidir pedido, violando a razoável duração do processo. Não cabe remessa necessária nas hipóteses do artigo 932 do CPC, por decisão monocrática em jurisprudência consolidada. — RemNecCiv 5000019-27.2022.4.03.6111, 10/05/2022 · Não conhecido
+- A demora excessiva da Administração em decidir pedido administrativo viola a razoável duração do processo e o direito de petição. Não cabe remessa necessária em hipóteses do artigo 932 do CPC. — RemNecCiv 5001392-58.2020.4.03.6113, 22/04/2022 · Não conhecido
+- Excesso de prazo para decidir pedido administrativo viola a razoável duração do processo e o dever de resposta da Administração. Não cabe remessa necessária em hipótese de julgamento monocrático nos termos do art. 932 do CPC. — RemNecCiv 5004164-41.2021.4.03.6183, 25/03/2022 · Não conhecido
+- Há excesso de prazo para decidir pedido administrativo, violando a razoável duração do processo. Não cabe remessa necessária quando o julgamento se dá monocraticamente com base no art. 932 do CPC. — RemNecCiv 5000813-25.2020.4.03.6109, 25/03/2022 · Não conhecido
+- Há mora administrativa quando a Administração não observa o prazo legal para decidir pedido, violando a razoável duração do processo. Não cabe remessa necessária em casos do artigo 932 do CPC, conforme o artigo 496, § 4º. — RemNecCiv 5001757-18.2021.4.03.6133, 25/02/2022 · Não conhecido
+- Não cabe remessa necessária em casos decididos monocraticamente pelo relator, nos termos do art. 932 do CPC. A demora excessiva na análise de pedido administrativo viola a razoável duração do processo. — RemNecCiv 5005902-64.2021.4.03.6183, 31/01/2022 · Não conhecido
+
+## Mora administrativa em decidir pedido; remessa oficial em mandado de segurança (7)
+- Não cabe remessa oficial quando o julgamento se dá monocraticamente conforme o art. 932 do CPC, nos termos do § 4º do art. 496. A demora excessiva em decidir pedido administrativo viola a razoável duração do processo. — RemNecCiv 5000053-54.2022.4.03.6126, 24/02/2023 · Não conhecido
+- Não cabe remessa necessária quando o julgamento se dá monocraticamente com base em jurisprudência consolidada, nos termos do artigo 496, § 4º, do CPC. A demora excessiva na análise de pedido administrativo viola a razoável duração do processo e o dever de resposta tempestiva. — RemNecCiv 5004344-03.2021.4.03.6104, 30/05/2022 · Não conhecido
+- Não cabe remessa necessária em hipótese decidida monocraticamente nos termos do artigo 932 do CPC, conforme o § 4º do artigo 496. A mora administrativa em decidir pedido viola a razoável duração do processo e os prazos da Lei 9.784/1999. — RemNecCiv 5029785-95.2021.4.03.6100, 22/04/2022 · Não conhecido
+- Não se conhece da remessa oficial, nos termos do art. 496, § 4º, CPC, por se tratar de hipótese que admite julgamento monocrático. A mora administrativa em observar prazo legal viola a razoável duração do processo e o direito de petição. — RemNecCiv 5004105-18.2020.4.03.6109, 20/04/2022 · Não conhecido
+- Não se conhece da remessa oficial, nos termos do artigo 496, § 4º, do CPC, por se tratar de hipótese de julgamento monocrático com base em jurisprudência consolidada. A mora administrativa em decidir pedido viola a razoável duração do processo. — RemNecCiv 5008159-20.2021.4.03.6100, 28/03/2022 · Não conhecido
+- Havendo jurisprudência consolidada, o relator pode decidir monocraticamente e não conhecer da remessa oficial, nos termos do artigo 496, § 4º, do CPC. A demora excessiva em decidir pedido administrativo viola a razoável duração do processo.</tese>
+<parameter name="resultado">Não conhecido — RemNecCiv 5012789-35.2019.4.03.6183, 25/03/2022 · 
+- Não cabe remessa oficial em hipóteses do artigo 932 do CPC, que permite julgamento monocrático com base em jurisprudência dominante. A demora excessiva na decisão de pedido administrativo viola a razoável duração do processo.</tese>
+<parameter name="resultado">Não conhecido — RemNecCiv 5004887-37.2021.4.03.6126, 25/02/2022 · 
+
+## Mora administrativa em decidir pedido; prazo legal; remessa oficial não conhecida (6)
+-  — RemNecCiv 5012939-45.2021.4.03.6183, 28/06/2022 · 
+- Há mora administrativa quando a Administração excede o prazo legal para decidir pedido, violando a duração razoável do processo. Decisão monocrática com base no art. 932 do CPC, sem remessa oficial, nos termos do art. 496, § 4º, do CPC. — RemNecCiv 5008856-41.2021.4.03.6100, 18/04/2022 · Não conhecido
+- Há excesso de prazo para decidir pedido administrativo, o que viola a duração razoável do processo e o dever de resposta. Julgamento monocrático é cabível quando a decisão segue súmula ou jurisprudência dominante, e a remessa oficial não é cabível nesses casos. — RemNecCiv 5000781-71.2021.4.03.6113, 28/03/2022 · Não conhecido
+- Consolidada a jurisprudência de que a demora excessiva para decidir pedido administrativo viola a razoável duração do processo e o direito de petição. Não cabe remessa oficial em hipóteses do artigo 932 do CPC, nos termos do artigo 496, § 4º. — RemNecCiv 5001501-38.2021.4.03.6113, 28/03/2022 · Não conhecido
+-  — RemNecCiv 5001983-36.2020.4.03.6140, 25/02/2022 · 
+- Encontra-se consolidada a jurisprudência no sentido de que a demora excessiva na análise de pedido administrativo viola a razoável duração do processo. Não cabe remessa oficial nos casos do artigo 932 do CPC, por decisão monocrática do relator. — RemNecCiv 5008413-90.2021.4.03.6100, 09/02/2022 · Não conhecido
+
 ## REVALIDA. exigência de diploma estrangeiro na inscrição do exame (5)
 -  — AI 5001121-84.2022.4.03.0000, 20/03/2023 · 
 -  — AI 5021888-46.2022.4.03.0000, 20/03/2023 · 
@@ -65,6 +94,21 @@ Gerado do índice dos julgados do Relator (598 julgados, 525 assuntos). Teses re
 -  — AI 5001063-47.2023.4.03.0000, 26/01/2023 · 
 -  — AI 5000989-90.2023.4.03.0000, 23/01/2023 · 
 - A concessão de tutela de urgência exige demonstração mínima e concreta de fumus boni iuris e periculum in mora. Ausentes esses requisitos, mantém-se a decisão que não suspendeu a exigência do edital. — AI 5000888-53.2023.4.03.0000, 23/01/2023 · Desprovido
+
+## Mora administrativa em análise de pedido; remessa oficial em mandado de segurança (5)
+- Não cabe remessa oficial quando a decisão se enquadra no artigo 932 do CPC, por se tratar de tema com jurisprudência consolidada. A mora administrativa na apreciação de pedido viola a razoável duração do processo e a Lei 9.784/1999. — RemNecCiv 5000781-10.2021.4.03.6004, 27/06/2022 · Não conhecido
+- Havendo jurisprudência consolidada sobre a mora administrativa, o relator pode decidir monocraticamente e não conhecer da remessa oficial, nos termos do art. 496, § 4º, CPC. — RemNecCiv 5015068-78.2021.4.03.6100, 27/06/2022 · Não conhecido
+- Havendo jurisprudência consolidada, cabe julgamento monocrático e não se conhece da remessa oficial, nos termos do artigo 496, § 4º, do CPC. A demora excessiva na resposta ao pedido administrativo viola a razoável duração do processo. — RemNecCiv 5027412-91.2021.4.03.6100, 27/06/2022 · Não conhecido
+- Não cabe remessa oficial quando o julgamento se dá monocraticamente com base em jurisprudência consolidada, nos termos do art. 932 do CPC. A demora excessiva na análise de pedido administrativo viola a razoável duração do processo e o direito de petição. — RemNecCiv 5025046-16.2020.4.03.6100, 27/06/2022 · Não conhecido
+- Havendo jurisprudência consolidada, cabe julgamento monocrático com base no artigo 932 do CPC. Não cabe remessa oficial nesses casos, nos termos do artigo 496, § 4º, do CPC. — RemNecCiv 5009309-78.2021.4.03.6183, 22/04/2022 · Não conhecido
+
+## Mora administrativa em decidir pedido; prazo legal; remessa oficial (5)
+- Segundo o texto, a demora excessiva na análise de pedido administrativo viola a razoável duração do processo e o direito de petição. Não cabe remessa oficial em hipóteses do artigo 932 do CPC, nos termos do artigo 496, § 4º. — RemNecCiv 5002518-12.2021.4.03.6113, 31/05/2022 · Não conhecido
+- Mora administrativa excessiva em decidir pedido viola a razoável duração do processo e o direito de petição. Remessa oficial não conhecida com base no artigo 496, § 4º, do CPC, por julgamento monocrático. — RemNecCiv 5018280-44.2020.4.03.6100, 23/05/2022 · Não conhecido
+- A demora excessiva da Administração em apreciar pedido administrativo viola a razoável duração do processo e o direito de petição. Em tais casos, a remessa oficial não é conhecida nos termos do artigo 496, § 4º, CPC, com decisão monocrática do relator.</tese>
+<parameter name="resultado">Não conhecido — RemNecCiv 5022290-97.2021.4.03.6100, 28/03/2022 · 
+- Não cabe remessa oficial em hipótese de julgamento monocrático nos termos do artigo 932 do CPC, conforme o § 4º do artigo 496. A mora administrativa em observar prazo legal viola a razoável duração do processo. — RemNecCiv 5001800-45.2021.4.03.6103, 28/03/2022 · Não conhecido
+- Há jurisprudência consolidada no sentido de que a demora excessiva para decidir pedido administrativo viola a duração razoável do processo. Nos termos do art. 932 do CPC, o relator pode decidir monocraticamente e não cabe remessa oficial nessas hipóteses. — RemNecCiv 5007913-43.2020.4.03.6105, 03/02/2022 · Não conhecido
 
 ## REVALIDA. Exigência de diploma estrangeiro no ato de inscrição (4)
 - A exigência de apresentação do diploma no ato de inscrição do REVALIDA extrapola a Lei 13.959/2019, pois a avaliação não se confunde com a revalidação do diploma. A tutela de urgência é cabível enquanto não houver solução do IRDR 5/TRF3. — AI 5007549-82.2022.4.03.0000, 20/03/2023 · Provido
@@ -90,6 +134,11 @@ Gerado do índice dos julgados do Relator (598 julgados, 525 assuntos). Teses re
 - Acordo celebrado com concessões recíprocas foi homologado, resolvendo-se o mérito nos termos do art. 487, III, "b", do CPC. Recursos interpostos ficaram prejudicados. — ApCiv 5003868-66.2020.4.03.6114, 19/05/2023 · Prejudicado
 - Acordo celebrado pelas partes, com concessões recíprocas, foi homologado com resolução do mérito nos termos do art. 487, III, "b", do CPC. Recursos interpostos ficaram prejudicados. — ApCiv 5007138-64.2021.4.03.6114, 14/04/2023 · Prejudicado
 
+## Mora administrativa em processo de aposentadoria por tempo de contribuição (3)
+- A demora da Administração em observar prazo legal em processo administrativo viola a razoável duração do processo. Não se conhece da remessa oficial, com base no artigo 496, § 4º, do CPC e no artigo 932 do CPC. — RemNecCiv 5001667-70.2022.4.03.6134, 17/02/2023 · Não conhecido
+- Há mora administrativa quando o processo não é concluído no prazo legal, o que justifica determinação para seu andamento. Remessa necessária não conhecida com base no artigo 496, § 4º, do CPC, por se tratar de hipótese do artigo 932 do CPC. — RemNecCiv 5006763-50.2021.4.03.6183, 21/06/2022 · Não conhecido
+- A demora excessiva da Administração em observar prazo legal viola a razoável duração do processo. Na espécie, a remessa oficial não foi conhecida, com base no artigo 496, § 4º, CPC, e no artigo 932 do CPC. — RemNecCiv 5025469-39.2021.4.03.6100, 21/06/2022 · Não conhecido
+
 ## Registro em conselho profissional de instrutor de tênis e beach tennis (3)
 - Não há lei em sentido estrito que imponha registro em conselho ao instrutor de tênis e beach tennis. Decisão infralegal não pode restringir o livre exercício profissional. — ApelRemNec 5014072-80.2021.4.03.6100, 16/02/2023 · Desprovido
 - Não há lei em sentido estrito que imponha registro em conselho a instrutor de tênis e beach tennis. A exigência por ato infralegal viola a liberdade de exercício profissional e o princípio da legalidade. — ApelRemNec 5019941-24.2021.4.03.6100, 16/02/2023 · Desprovido
@@ -100,6 +149,33 @@ Gerado do índice dos julgados do Relator (598 julgados, 525 assuntos). Teses re
 - O fabricante responde objetiva e solidariamente por vícios de quantidade até a entrega ao consumidor, inclusive por produtos fabricados por empresa do mesmo grupo econômico. A perícia administrativa goza de presunção de legitimidade e veracidade, e a eventual imprecisão no quadro demonstrativo não anula a multa quando não há prova de prejuízo.</tese>
 <parameter name="resultado">Desprovido — ApCiv 5012354-35.2017.4.03.6182, 16/12/2022 · 
 - O fabricante responde pelo peso e volume do produto até a entrega ao consumidor, ainda que possa concorrer infração de intermediário. Laudo administrativo goza de presunção de legitimidade e veracidade, e erros no quadro demonstrativo não anulam a multa quando não há prova de prejuízo. — ApCiv 0012714-55.2017.4.03.6182, 27/08/2022 · Desprovido
+
+## Embargos de declaração rejeitados; ressarcimento ao SUS por operadora de plano de saúde (3)
+-  — ApCiv 0006985-33.2013.4.03.6103, 04/07/2022 · 
+-  — ApelRemNec 5016026-69.2018.4.03.6100, 03/06/2022 · 
+- Embargos de declaração não servem para rediscutir a causa sob alegação de error in judicando. Não havendo omissão, contradição ou obscuridade, são rejeitados, considerando-se prequestionados os dispositivos invocados. — ApCiv 5024136-23.2019.4.03.6100, 09/05/2022 · Embargos rejeitados
+
+## Multa por infração à legislação metrológica em produtos pré-medidos (3)
+- O fabricante responde pelo peso e volume do produto até a entrega ao consumidor, ainda que possa concorrer infração do intermediário. A presunção de legitimidade das perícias administrativas prevalece, e a multa fixada dentro da margem legal, com base em condição econômica e reincidência, não é invalidada por erros pontuais no quadro demonstrativo.</tese>
+<parameter name="resultado">Desprovido — ApCiv 5012332-74.2017.4.03.6182, 03/06/2022 · 
+- O fabricante responde pelo peso e volume do produto até a entrega ao consumidor, mesmo que a coleta ocorra fora do seu estabelecimento. A multa é válida quando a perícia administrativa atesta a divergência e não se comprova prejuízo ou ilegalidade na apuração. — ApCiv 5001443-02.2020.4.03.6103, 25/03/2022 · Desprovido
+- O fabricante responde pelo peso e volume do produto até a entrega ao consumidor, ainda que haja concurso de infração de intermediário. A multa é válida quando a perícia administrativa e o ato administrativo gozam de presunção de legitimidade e não se comprova nulidade ou prejuízo. — ApCiv 5012356-05.2017.4.03.6182, 15/03/2022 · Desprovido
+
+## Mora administrativa em decidir pedido; prazo legal e razoável duração (3)
+- Excesso de prazo para decidir pedido administrativo viola a razoável duração do processo e o dever de resposta da Administração. Não cabe remessa necessária nas hipóteses do artigo 932 do CPC. — RemNecCiv 5000997-39.2021.4.03.6143, 27/04/2022 · Não conhecido
+- Não cabe remessa oficial em hipótese de julgamento monocrático do artigo 932 do CPC, conforme o § 4º do artigo 496. A demora excessiva para decidir pedido administrativo viola a razoável duração do processo e o direito de petição. — RemNecCiv 5026939-42.2020.4.03.6100, 28/03/2022 · Não conhecido
+- A demora excessiva da Administração em decidir pedido administrativo viola o prazo legal e a razoável duração do processo. Diante disso, a segurança para garantir apreciação do pedido deve ser mantida.</tese>
+<parameter name="resultado">Outro — RemNecCiv 5003098-57.2021.4.03.6108, 28/03/2022 · 
+
+## Mora administrativa em decidir pedido; prazo legal e duração razoável (3)
+- Consolidada a jurisprudência no sentido de que a demora excessiva na análise de pedido administrativo viola a razoável duração do processo. Remessa oficial não conhecida com base no artigo 496, § 4º, CPC, por julgamento monocrático nos termos do artigo 932, CPC. — RemNecCiv 5029157-09.2021.4.03.6100, 13/04/2022 · Não conhecido
+- Consolidada a jurisprudência no sentido de que o excesso de prazo para decidir pedido administrativo viola a razoável duração do processo e o direito de petição. Remessa necessária não conhecida com base no art. 496, § 4º, do CPC, por decisão monocrática nos termos do art. 932 do CPC. — RemNecCiv 5028313-59.2021.4.03.6100, 13/04/2022 · Não conhecido
+- Decisão monocrática do relator, com base no artigo 932 do CPC, afasta a remessa necessária. A jurisprudência considera consolidado que a demora excessiva na análise de pedido administrativo viola o prazo legal e a duração razoável do processo.</tese>
+<parameter name="resultado">Outro — RemNecCiv 5002332-95.2021.4.03.6110, 24/03/2022 · 
+
+## Revalida. Exigência de diploma na inscrição. Conclusão superveniente do curso (2)
+-  — ApelRemNec 5001988-11.2025.4.03.6002, 30/11/2026 · 
+- É ilegítima a exigência de diploma de graduação em Medicina no ato da inscrição no Revalida, por aplicação analógica da Súmula 266/STJ. A conclusão superveniente do curso, comprovada durante a demanda, convalida a participação do candidato no exame. — ApelRemNec 5002769-39.2025.4.03.6000, 30/11/2026 · Desprovido
 
 ## Mora administrativa no encaminhamento de débitos à PGFN para inscrição em dívida ativa (2)
 -  — RemNecCiv 5006313-35.2025.4.03.6000, 29/10/2026 · 
@@ -150,10 +226,32 @@ Gerado do índice dos julgados do Relator (598 julgados, 525 assuntos). Teses re
 - A demora excessiva da Administração em decidir pedido administrativo viola a razoável duração do processo e os prazos da Lei 9.784/1999. Remessa oficial não conhecida com base no artigo 496, § 4º, do CPC, e julgamento monocrático segundo o artigo 932 do CPC. — RemNecCiv 5000913-78.2022.4.03.6183, 17/02/2023 · Não conhecido
 - A demora da Administração em observar prazo legal em processo administrativo viola a razoável duração do processo. A remessa oficial não é conhecida com base no artigo 496, § 4º, CPC, por decisão monocrática do relator. — RemNecCiv 5006979-32.2022.4.03.6100, 17/02/2023 · Não conhecido
 
+## Multa por infração à legislação metrológica em embargos à execução fiscal (2)
+- O fabricante responde pelo produto até a entrega ao consumidor, com responsabilidade objetiva e solidária por vícios de quantidade. Atos administrativos gozam de presunção de legitimidade e veracidade, afastada apenas por prova de vício insanável. — ApCiv 5019687-67.2019.4.03.6182, 16/02/2023 · Desprovido
+- O fabricante responde pelo produto até a entrega ao consumidor, ainda que haja infração de intermediário. A presunção de legitimidade do ato administrativo prevalece sem prova concreta de prejuízo. A multa fixada dentro da discricionariedade legal é mantida. — ApCiv 5000438-81.2021.4.03.6111, 25/03/2022 · Desprovido
+
+## Embargos à execução fiscal; multa por infração à legislação metrológica; responsabilidade do fabricante (2)
+- O fabricante responde pelo peso e volume do produto até a entrega ao consumidor, ainda que haja infração de intermediário. A presunção de legitimidade e veracidade do ato administrativo não foi afastada, e o indeferimento de perícia motivado não gera nulidade. — ApCiv 5010722-71.2017.4.03.6182, 16/12/2022 · Desprovido
+- O fabricante responde pelo produto até a entrega ao consumidor, por vícios de quantidade, de forma objetiva e solidária. A presunção de legitimidade do ato administrativo e da perícia administrativa não foi afastada, e a dosimetria da multa, dentro dos limites legais, é discricionária. — ApCiv 5013188-38.2017.4.03.6182, 04/07/2022 · Desprovido
+
 ## Embargos à execução fiscal. Multa por infração à legislação metrológica. Peso divergente em embalagens (2)
 - O fabricante responde objetiva e solidariamente por vícios de quantidade, mesmo que o defeito tenha origem no transporte ou acondicionamento pelo intermediário. A multa é válida quando a perícia administrativa goza de presunção de legitimidade e veracidade e a sanção observa os limites legais. — ApCiv 5013347-78.2017.4.03.6182, 16/12/2022 · Desprovido
 - O fabricante responde objetiva e solidariamente por vícios de quantidade do produto até a entrega ao consumidor, inclusive por perdas no transporte ou acondicionamento. A sanção fixada pela autoridade, dentro da margem legal, goza de presunção de legitimidade e não se anula por erro no quadro demonstrativo sem prova de prejuízo.</tese>
 <parameter name="resultado">Desprovido — ApCiv 5007848-16.2017.4.03.6182, 27/08/2022 · 
+
+## Embargos à execução fiscal. Multa por infração à legislação metrológica. Peso divergente de produtos pré-medidos (2)
+- O fabricante responde pelo produto até a entrega ao consumidor, por responsabilidade objetiva e solidária, mesmo que a divergência possa ter origem no transporte ou acondicionamento. Presumem-se legítimos e verdadeiros a perícia administrativa e o auto de infração, e a escolha da sanção cabe à autoridade julgadora dentro da margem legal. — ApCiv 5000088-59.2022.4.03.6111, 16/12/2022 · Desprovido
+- O fabricante responde pelo produto até a entrega ao consumidor, com responsabilidade objetiva e solidária por vícios de quantidade. A fiscalização pode recair sobre amostras colhidas fora de sua fábrica. A dosimetria da multa é discricionária da autoridade julgadora, dentro dos limites legais.</tese>
+<parameter name="resultado">Desprovido — ApCiv 0029126-61.2017.4.03.6182, 07/02/2022 · 
+
+## Exigência de registro no CREF para instrutor de tênis e beach tennis (2)
+- A Lei 9.696/1998 não torna obrigatória a inscrição de técnico, instrutor ou treinador de tênis nos Conselhos de Educação Física. Não há exclusividade de profissionais de educação física para essas atividades. Recurso desprovido. — ApelRemNec 5028209-67.2021.4.03.6100, 06/10/2022 · Desprovido
+- Não há na Lei 9.696/1998 dispositivo que torne obrigatória a inscrição de técnico, instrutor ou treinador de tênis junto ao Conselho de Educação Física. Também não há exigência de exclusividade de graduados em educação física para essas atividades. Resoluções infralegais não podem criar esse dever sem base legal.</tese>
+<parameter name="resultado">Desprovido — ApelRemNec 5019941-24.2021.4.03.6100, 11/07/2022 · 
+
+## Mora administrativa em análise de pedido; remessa necessária não conhecida (2)
+- Em mandado de segurança contra demora em procedimento administrativo, aplica-se o art. 932 do CPC e não cabe remessa necessária, nos termos do art. 496, § 4º, do CPC. A jurisprudência sobre o tema está consolidada. — RemNecCiv 5000214-42.2022.4.03.6004, 28/09/2022 · Não conhecido
+- Em mandado de segurança sobre mora administrativa, não cabe remessa necessária nos casos do artigo 932 do CPC, conforme o § 4º do artigo 496. O relator pode decidir monocraticamente quando a matéria está consolidada na jurisprudência. — RemNecCiv 5010433-96.2021.4.03.6183, 17/05/2022 · Não conhecido
 
 ## Inscrição em conselho profissional sem diploma ou curso de qualificação (2)
 - Cabe à lei dispor sobre qualificações para o exercício profissional, nos termos do artigo 5º, XIII, da Constituição Federal. O texto não fixa a conclusão específica sobre a aplicação temporal da lei. — ApCiv 5031629-80.2021.4.03.6100, 27/09/2022 · Provido
@@ -163,9 +261,274 @@ Gerado do índice dos julgados do Relator (598 julgados, 525 assuntos). Teses re
 -  — AI 5031349-76.2021.4.03.0000, 05/08/2022 · 
 - Com a edição de resolução que afasta a exigência questionada e a desistência da impetrante, perde o objeto o recurso contra a liminar. O agravo é julgado prejudicado com base no artigo 932, III, do Código de Processo Civil. — AI 5005489-39.2022.4.03.0000, 04/08/2022 · Prejudicado
 
+## Anistiado político. Danos morais por perseguição sindical e político-partidária. Imprescritibilidade (2)
+- A reparação administrativa da Comissão de Anistia não exclui o interesse de agir na ação de danos morais. A pretensão de compensação por graves violações a direitos de personalidade é imprescritível, e a indenização deve observar correção monetária e juros conforme o Manual de Cálculos da Justiça Federal.</tese>
+<parameter name="resultado">Parcialmente provido — ApCiv 5000586-20.2020.4.03.6114, 22/07/2022 · 
+- A reparação administrativa da Comissão de Anistia não impede a indenização judicial por danos morais, que tutela bens jurídicos distintos. A pretensão de reparação por graves violações a direitos de personalidade é imprescritível, e o valor fixado com base nas circunstâncias do caso é mantido. — ApCiv 5001957-82.2021.4.03.6114, 04/07/2022 · Parcialmente provido
+
 ## Indenização por erradicação de cancro cítrico em pomar (2)
 -  — ApelRemNec 0006448-38.2007.4.03.6106, 14/07/2022 · Provido
 - O exercício regular do poder de polícia, sem demonstração de conduta abusiva dos agentes públicos, não gera dever de indenização do Estado. Apelação e remessa oficial providas, com improcedência do pedido. — ApelRemNec 0011086-20.2007.4.03.6105, 14/07/2022 · Provido
+
+## Inscrição em conselho de despachantes sem diploma ou curso (2)
+- A exigência de qualificação específica para inscrição em conselho de despachantes não pode ser imposta por norma estadual. Lei estadual que limita o exercício da profissão invade a competência privativa da União e viola o livre exercício profissional. Remessa necessária não conhecida, com base no artigo 496, §4º, CPC.</tese>
+<parameter name="resultado">Outro — RemNecCiv 5035222-20.2021.4.03.6100, 15/06/2022 · 
+- A exigência de qualificação específica para despachante, fixada por norma estadual, afronta a competência da União para legislar sobre condições para o exercício de profissões. Remessa necessária não conhecida, com base no artigo 496, §4º, do CPC, e no artigo 932 do CPC. — RemNecCiv 5018476-77.2021.4.03.6100, 28/03/2022 · Não conhecido
+
+## Mora administrativa em decidir pedido, prazo legal, remessa oficial (2)
+- Havendo mora administrativa em observar prazo legal, impõe-se à Administração resposta em tempo adequado. Não se conhece da remessa oficial em caso de julgamento monocrático nos termos do artigo 932 do CPC. — RemNecCiv 5002475-15.2021.4.03.6133, 30/05/2022 · Não conhecido
+- Há mora administrativa quando a Administração excede o prazo legal para decidir pedido. A remessa oficial não é conhecida, com base no artigo 496, § 4º, do CPC, por se tratar de hipótese de julgamento monocrático. — RemNecCiv 5001449-54.2021.4.03.6109, 23/05/2022 · Não conhecido
+
+## Inscrição em conselho de despachantes documentalistas sem diploma ou curso (2)
+- Não se exige qualificação não prevista em lei para o exercício da profissão de despachante documentalista. A Lei estadual que impôs limites excessivos ao exercício da profissão foi considerada inconstitucional pelo STF. A Lei 10.602/2002 não fixou requisitos e teve o artigo que exigia habilitação vetado.</tese>
+<parameter name="resultado">Outro — RemNecCiv 5030868-49.2021.4.03.6100, 16/05/2022 · 
+-  — RemNecCiv 5018926-54.2020.4.03.6100, 28/03/2022 · 
+
+## Inscrição de despachante documentalista no CRDD/SP sem diploma ou curso (2)
+- Não é válida a exigência de diploma ou curso de qualificação, por estadual, para inscrição de despachante documentalista. A Lei 10.602/2002 não fixou requisitos para o exercício da atividade, e a ADI 4.387 afastou limites excessivos impostos por lei estadual. Remessa necessária não conhecida, com base no artigo 496, CPC.</tese>
+<parameter name="resultado">Não conhecido — RemNecCiv 5005204-16.2021.4.03.6100, 13/04/2022 · 
+- A Lei 10.602/2002 não fixou requisitos para o exercício da atividade de despachante documentalista. Lei estadual que impõe limites excessivos à profissão viola o livre exercício de profissão. Remessa necessária não conhecida com base no artigo 496, § 4º, do CPC. — RemNecCiv 5023495-98.2020.4.03.6100, 25/02/2022 · Não conhecido
+
+## Anuidades da OAB cobradas de sociedade de advogados; inexigibilidade e restituição (2)
+-  — ApCiv 5015319-67.2019.4.03.6100, 28/03/2022 · 
+-  — ApCiv 5009148-45.2020.4.03.6105, 28/03/2022 · Desprovido
+
+## Mora administrativa em decidir pedido; prazo legal; remessa oficial em mandado de segurança (2)
+- Não cabe remessa oficial quando o julgamento se dá por decisão monocrática do relator, nos termos do artigo 932 do CPC e do § 4º do artigo 496 do CPC. A mora administrativa em observar prazo legal para decidir pedido viola a razoável duração do processo e o direito de petição.</tese>
+<parameter name="resultado">Outro — RemNecCiv 5031502-45.2021.4.03.6100, 28/03/2022 · 
+- A demora excessiva da Administração em decidir pedido administrativo viola a razoável duração do processo e o direito de petição. Não cabe remessa oficial em hipóteses do artigo 932 do CPC. — RemNecCiv 5008957-23.2021.4.03.6183, 25/03/2022 · Outro
+
+## Mora administrativa em decidir pedido; prazo legal; remessa necessária (2)
+- Há mora administrativa quando o órgão excede o prazo legal para decidir pedido, violando a razoável duração do processo. Não cabe remessa necessária em hipóteses do artigo 932 do CPC. — RemNecCiv 5007183-55.2021.4.03.6183, 28/03/2022 · Não conhecido
+- A demora excessiva para analisar pedido administrativo viola a razoável duração do processo e o direito de petição. Não cabe remessa necessária em hipóteses do artigo 932 do CPC. — RemNecCiv 5001697-47.2021.4.03.6100, 25/03/2022 · Outro
+
+## Inscrição provisória de médico com diploma estrangeiro pendente de revalidação (1)
+-  — RemNecCiv 5013138-92.2025.4.03.6000, 08/12/2026 · 
+
+## Invalidação de orçamento de conexão de minigeração solar fotovoltaica (1)
+-  — ApCiv 5006120-88.2023.4.03.6000, 07/12/2026 · 
+
+## Exame Revalida. Exigência de diploma no ato da inscrição. Postergação da apresentação (1)
+-  — ApelRemNec 5000523-55.2025.4.03.6005, 07/12/2026 ·  · Tema 5/TRF3
+
+## Revalida. Prova prática de habilidades clínicas. Controle judicial de banca examinadora (1)
+- Não cabe ao Judiciário substituir a banca na valoração técnica de quesitos de prova prática. Admite-se controle de legalidade quando a exigência extrapola o edital e o padrão esperado de procedimentos, como ocorreu com requisitos não previstos no instrumento avaliativo. — ApCiv 5001981-10.2025.4.03.6005, 07/12/2026 · Parcialmente provido · Tema 485/STF
+
+## Revalida 2022/1. Reaplicação de estação. Nota de corte diversa prevista em edital (1)
+- O Judiciário não substitui a banca na avaliação, mas pode verificar a legalidade do certame. Nota de corte para reaplicação prevista em edital, com justificativa e tratamento isonômico, não configura ilegalidade.</tese>
+<parameter name="resultado">Desprovido — ApCiv 5000775-92.2024.4.03.6005, 07/12/2026 ·  · Tema 485/STF
+
+## Responsabilidade civil do Estado. Apreensão de caminhão e perdimento anulado. Lucros cessantes e dano moral (1)
+-  — ApCiv 5000873-11.2023.4.03.6006, 07/12/2026 · 
+
+## Contrato de obra pública; canteiro de obras; pagamento limitado a serviços executados (1)
+- Em empreitada por preço unitário, paga-se apenas o serviço efetivamente executado e medido. Item licitado sem composição de custos unitários não autoriza pagamento de componentes não executados. — ApelRemNec 0000910-84.2013.4.03.6003, 07/12/2026 · Desprovido · Tema 339/STF, Tema 1.284/STJ
+
+## Programa Mais Médicos. Médica formada no exterior. Postergação da apresentação de diploma e documentos (1)
+-  — ApelRemNec 5002638-20.2023.4.03.6005, 07/12/2026 · 
+
+## Responsabilidade do DNIT por drenagem de águas pluviais em imóvel rural (1)
+-  — ApCiv 0003643-26.2013.4.03.6002, 07/12/2026 ·  · Tema 834/STJ, Tema 905/STJ, Tema 1.419/STF, Tema 1.335/STF, Tema 1.059/STJ
+
+## Programa Mais Médicos. MAAv. Médico estrangeiro não alocado. Vagas ociosas (1)
+- A participação no MAAv depende de prévia alocação em vaga obtida no processamento eletrônico, e a existência de vagas ociosas não gera direito subjetivo à convocação. Edição futura do módulo exige novo chamamento, inscrição, classificação e alocação conforme o respectivo edital.</tese>
+<parameter name="resultado">Desprovido — ApCiv 5001736-96.2025.4.03.6005, 07/12/2026 · 
+
+## Remanejamento de médica do Projeto Mais Médicos por motivo de saúde (1)
+-  — ApCiv 5000003-07.2025.4.03.6002, 07/12/2026 · Provido
+
+## Exame Revalida. Inscrição sem diploma definitivo. Certificado de conclusão (1)
+-  — ApelRemNec 5001908-38.2025.4.03.6005, 07/12/2026 · 
+
+## Registro de qualificação de especialista em psiquiatria; certificado de pós-graduação lato sensu (1)
+-  — ApCiv 5008491-25.2023.4.03.6000, 07/12/2026 · 
+
+## Responsabilidade civil do Estado por atos jurisdicionais do STF; danos morais (1)
+- Atos tipicamente jurisdicionais, como admissibilidade, conversão e julgamento de recursos, não geram responsabilidade civil do Estado sem erro judiciário ou dolo, fraude, recusa ou omissão injustificada. Ação indenizatória não serve como sucedâneo recursal ou rescisório.</tese>
+<parameter name="resultado">Desprovido — ApCiv 5002590-36.2024.4.03.6002, 07/12/2026 ·  · Tema 1.306/STJ
+
+## Exame de Ordem. Revisão de nota em prova prático-profissional e discursiva (1)
+- O Poder Judiciário não substitui a banca examinadora na atribuição de notas, salvo ilegalidade ou inconstitucionalidade. Divergência entre a resposta e o espelho de correção, sem erro grosseiro, não autoriza a revisão judicial do mérito técnico. — ApCiv 5007490-34.2025.4.03.6000, 07/12/2026 · Desprovido · Tema 485/STF
+
+## Programa Mais Médicos. Alocação de médico formado no exterior em vaga ociosa (1)
+-  — ApCiv 5001160-06.2025.4.03.6005, 07/12/2026 · 
+
+## Mais Médicos, 41º ciclo, alocação em vaga ociosa, mandado de segurança extinto sem resolução do mérito (1)
+-  — ApCiv 5000490-68.2025.4.03.6004, 07/12/2026 · 
+
+## Revalida. Exigência de diploma no ato da inscrição. Conclusão do curso comprovada (1)
+-  — ApCiv 5000219-90.2024.4.03.6005, 07/12/2026 · 
+
+## Revalida: exigência de diploma no ato da inscrição (1)
+- A exigência de apresentação do diploma de Medicina no ato da inscrição no Revalida é ilegítima. Basta comprovar a conclusão do curso por documentação idônea, cabendo a conferência do título após a aprovação no exame. — ApCiv 5000070-31.2023.4.03.6005, 07/12/2026 · Desprovido
+
+## Exame Revalida 2025.1, indeferimento de recursos administrativos e controle judicial de critérios de correção (1)
+- Precluiu a prova técnica por inércia da parte após intimação. A banca motivou adequadamente o indeferimento dos recursos, e a discordância quanto a critérios técnicos não caracteriza ausência de motivação nem autoriza revisão judicial da correção. — ApCiv 5001022-39.2025.4.03.6005, 07/12/2026 · Desprovido · Tema 485/STF
+
+## Revalida. Inscrição de candidato cursando internato no último ano de Medicina (1)
+-  — ApCiv 5001716-42.2024.4.03.6005, 07/12/2026 · 
+
+## Revalida. Exigência de diploma no ato da inscrição. Aplicação analógica da Súmula 266/STJ (1)
+- A exigência de diploma no ato da inscrição no Revalida é ilegítima. Aplica-se por analogia a Súmula 266/STJ, bastando a comprovação idônea da conclusão integral do curso de Medicina. — ApelRemNec 5001528-83.2023.4.03.6005, 07/12/2026 · Desprovido · Tema 5/TRF3
+
+## Revalida. Inscrição de candidata cursando último ano de Medicina (1)
+-  — ApCiv 5001762-31.2024.4.03.6005, 07/12/2026 ·  · IRDR 5/TRF3
+
+## Apreensão e perdimento de veículos por infração aduaneira; agravo prejudicado por sentença superveniente (1)
+- A prolação de sentença nos autos principais substitui a decisão provisória e esvazia o objeto do agravo de instrumento, por perda superveniente de interesse recursal. Assim, o recurso é julgado prejudicado com base no artigo 932, III, do CPC. — AI 5030878-84.2026.4.03.0000, 07/12/2026 · Prejudicado
+
+## Revalidação de diploma estrangeiro de medicina; tramitação simplificada vedada (1)
+- A Resolução CNE/CES 2/2024 revogou a tramitação simplificada para diplomas estrangeiros de Medicina e condicionou a revalidação à aprovação no Revalida. Não há direito líquido e certo à tramitação simplificada, nem direito adquirido à regulamentação anterior.</tese>
+<parameter name="resultado">Acórdão mantido — ApCiv 5008272-41.2025.4.03.6000, 04/12/2026 ·  · Tema 599/STJ, Tema 615/STJ
+
+## Revalidação de diploma estrangeiro de Medicina; tramitação simplificada; exigência do Revalida (1)
+- A Resolução CNE/CES 2/2024 afastou a tramitação simplificada para diplomas estrangeiros de Medicina e condicionou a revalidação à aprovação no Revalida. Não há direito líquido e certo à modalidade simplificada ou a procedimento alternativo. — ApCiv 5011705-53.2025.4.03.6000, 04/12/2026 · Desprovido · Tema 599/STJ, Tema 615/STJ
+
+## Reintegração de posse de imóvel da RFFSA; liminar; concessão especial de uso para moradia (1)
+- A tutela provisória de urgência exige probabilidade do direito e perigo de dano cumulativamente, nos termos do artigo 300 do CPC. Ausente um desses requisitos, a tutela não pode ser concedida. — AI 5011653-78.2026.4.03.0000, 02/12/2026 · Desprovido
+
+## Revalida. Inscrição sem diploma no ato. Exigência ilegítima (1)
+- É ilegítima a exigência de diploma de graduação em Medicina no ato da inscrição no Revalida. Aplica-se, por analogia, a Súmula 266 do STJ, postergando-se a apresentação do documento para o início do processo de revalidação. — ApCiv 5002513-96.2025.4.03.6000, 02/12/2026 · Desprovido
+
+## Revalida. Exigência de diploma no ato da inscrição. Postergação da apresentação (1)
+- É ilegítima a exigência de diploma de graduação em medicina no ato da inscrição no Revalida, por aplicação analógica da Súmula 266/STJ. A conclusão do curso pode ser comprovada por certificado ou documento equivalente, com exibição do diploma após a aprovação no exame.</tese>
+<parameter name="resultado">Desprovido — ApCiv 5001432-05.2022.4.03.6005, 30/11/2026 · 
+
+## Mandado de segurança. Revalida. Sentença proferida na pendência de agravo de instrumento contra liminar (1)
+- A pendência de agravo de instrumento contra decisão liminar não impede nem suspende o mandado de segurança nem a prolação de sentença, salvo determinação do Tribunal. A sentença, em regra, torna prejudicado o agravo. Não há honorários em mandado de segurança, o que afasta a majoração em grau recursal. — ApCiv 5000227-95.2023.4.03.6007, 30/11/2026 · Desprovido
+
+## Embargos de declaração. Reintegração de posse em faixa de domínio de rodovia federal (1)
+-  — ApCiv 5000004-33.2018.4.03.6003, 30/11/2026 · 
+
+## Embargos de declaração rejeitados em ação civil pública por ressarcimento de eleição suplementar (1)
+- Embargos de declaração não se prestam a rediscutir o mérito, sem omissão, contradição, obscuridade ou erro material. O afastamento do cargo não elide o dano causado pela cassação do diploma por abuso de poder. — ApCiv 0001718-44.2017.4.03.6005, 30/11/2026 · Embargos rejeitados
+
+## Exame de Ordem repescagem remarcação por complicações gestacionais (1)
+- A condição gestacional não pode excluir candidata de processo seletivo pela simples ausência de previsão no edital, devendo ser afastada a legalidade estrita em situações excepcionais comprovadas por laudo médico. O cumprimento de liminar não acarreta perda superveniente do interesse processual, pois a tutela provisória depende de confirmação no julgamento de mérito.</tese>
+<parameter name="resultado">Desprovido — RemNecCiv 5003018-81.2025.4.03.6002, 30/11/2026 ·  · Tema 973/STF
+
+## Revalida: exigência de diploma de medicina no ato da inscrição (1)
+- É ilegítima a exigência de diploma de graduação em medicina no ato da inscrição no Revalida, por aplicação analógica da Súmula 266/STJ. A conclusão do curso pode ser comprovada por certificado ou documento equivalente, com a apresentação do diploma apenas no procedimento de revalidação, após a aprovação no exame.</tese>
+<parameter name="resultado">Desprovido — ApCiv 5000316-90.2024.4.03.6005, 30/11/2026 · 
+
+## Revalida: exigência de diploma ou certificado de conclusão na inscrição (1)
+-  — ApCiv 5001714-72.2024.4.03.6005, 30/11/2026 ·  · IRDR 5/TRF3
+
+## Multa ANP. Intimação da decisão sancionadora por edital. Nulidade da CDA (1)
+- A publicação oficial não substitui a intimação de interessado certo e com domicílio conhecido quanto à decisão que impõe sanção. Sem intimação válida, não há constituição definitiva do crédito e a CDA perde exigibilidade. — ApCiv 0007645-03.2018.4.03.9999, 30/11/2026 · Desprovido
+
+## Revalida: exigência de diploma de medicina na inscrição (1)
+-  — ApCiv 5000031-68.2022.4.03.6005, 30/11/2026 · 
+
+## Perdimento de veículo transportador; locadora; responsabilidade culposa; embargos de declaração rejeitados (1)
+-  — ApelRemNec 5006705-72.2025.4.03.6000, 30/11/2026 · 
+
+## Revalida. Exigência de diploma no ato da inscrição. Mandado de segurança (1)
+- É ilegítima a exigência de diploma de graduação em medicina no ato da inscrição no Revalida, por aplicação analógica da Súmula 266/STJ. A conclusão do curso pode ser comprovada por certificado ou documento equivalente, com a apresentação do diploma no procedimento de revalidação após a aprovação.</tese>
+<parameter name="resultado">Desprovido — ApCiv 5001568-02.2022.4.03.6005, 30/11/2026 · 
+
+## Revalida. Candidata refugiada. Dispensa de apostilamento ou legalização consular (1)
+-  — ApelRemNec 5000972-13.2025.4.03.6005, 30/11/2026 · 
+
+## Embargos de declaração. Auto de infração por produção e comercialização de sementes (1)
+- Não há omissão quando o acórdão examina a validade da autuação e os elementos dos autos. Alegações não deduzidas na apelação não podem ser suscitadas em embargos. Discordância quanto à valoração da prova não enseja embargos de declaração. — ApCiv 5002736-93.2018.4.03.6000, 30/11/2026 · Embargos rejeitados
+
+## Exame de Ordem. Correção de peça prático-profissional. Controle judicial limitado (1)
+- A correção de peça prático-profissional envolve juízo de mérito da banca examinadora, insuscetível de substituição pelo Judiciário, salvo controle de legalidade. Ampliação posterior do gabarito, compatível com o edital, não gera nulidade da questão. — ApCiv 5002246-21.2025.4.03.6002, 30/11/2026 · Desprovido · Tema 485/STF
+
+## Revalida 2022/1. Revogação de aprovação sub judice por portaria do Inep. Fato consumado (1)
+- Mandado de segurança não serve como sucedâneo recursal para neutralizar decisão transitada em julgado proferida em outro writ. Situação constituída com base em tutela provisória é precária e reversível, afastando a teoria do fato consumado. — ApelRemNec 5000250-42.2026.4.03.6005, 30/11/2026 · Provido
+
+## Ação civil pública por transporte de carga com excesso de peso em rodovias federais (1)
+- A responsabilização civil por transporte de carga com excesso de peso pressupõe a comprovação da reiteração da infração. Resposta de agência reguladora sem autos de infração idôneos não supre a prova do autor, que cabe ao MPF (art. 373, I, CPC). — RemNecCiv 5001550-53.2023.4.03.6002, 30/11/2026 · Desprovido · Tema 1.104/STJ
+
+## Enem 2025, nota zero em redação por texto insuficiente e cópia dos textos-base (1)
+- A aferição de cópia ou paráfrase dos textos-base insere-se na avaliação técnica da banca. Sem ilegalidade ou descumprimento do edital, o Judiciário não substitui a correção da banca. — ApCiv 5000043-40.2026.4.03.6006, 30/11/2026 · Desprovido · Tema 485/STF
+
+## Revalida. Acesso ao sistema para interposição de recurso administrativo. Sentença extra petita (1)
+-  — ApCiv 5000554-12.2024.4.03.6005, 30/11/2026 · 
+
+## Exame de Ordem. Correção de prova prático-profissional e questão discursiva. Mandado de segurança (1)
+- Não cabe ao Judiciário substituir a banca na avaliação do conteúdo das respostas, salvo ilegalidade ou erro grosseiro. Havendo incompatibilidade objetiva entre o reconhecimento da correção de uma afirmação e a nota atribuída, admite-se a correção judicial sem substituir a banca.</tese>
+<parameter name="resultado">Parcialmente provido — ApelRemNec 5005384-36.2024.4.03.6000, 30/11/2026 ·  · Tema 485/STF
+
+## Revalida. Exigência de diploma de medicina na inscrição. Comprovação por documento equivalente (1)
+- A exigência de diploma de graduação em medicina no ato da inscrição no Revalida é ilegítima, por aplicação analógica da Súmula 266/STJ. A conclusão do curso pode ser comprovada por documento equivalente, com a apresentação do diploma no procedimento de revalidação após a aprovação.</tese>
+<parameter name="resultado">Desprovido — ApCiv 5001463-88.2023.4.03.6005, 30/11/2026 · 
+
+## Registro de médico com diploma estrangeiro revalidado e apostilado por universidade pública (1)
+- O conselho profissional não pode recusar inscrição com base em juízo próprio sobre a validade de revalidação feita por universidade pública. Enquanto não desconstituído, o ato de revalidação goza de presunção de legitimidade e produz efeitos para o registro profissional. — RemNecCiv 5003449-87.2026.4.03.6000, 30/11/2026 · Desprovido · Tema 599/STJ, Tema 615/STJ, Tema 625/STJ
+
+## Revalida. Exigência de diploma no ato da inscrição. Ilegitimidade (1)
+- É ilegítima a exigência de diploma de graduação em medicina no ato da inscrição no Revalida, por aplicação analógica da Súmula 266/STJ. A comprovação da conclusão do curso por certificado ou documento equivalente basta para a inscrição, e o diploma pode ser apresentado após a aprovação no exame.</tese>
+<parameter name="resultado">Desprovido — ApCiv 5000572-67.2023.4.03.6005, 30/11/2026 · 
+
+## Registro profissional de médica com diploma estrangeiro; inscrição provisória antes do apostilamento (1)
+- A aprovação no Revalida não basta para a inscrição provisória no conselho de medicina. A revalidação do diploma estrangeiro exige duas etapas autônomas, e só o apostilamento do diploma revalidado permite o exercício regular da profissão. A exigência legal não viola isonomia, razoabilidade nem proporcionalidade.</tese>
+<parameter name="resultado">Provido — RemNecCiv 5000140-58.2026.4.03.6000, 30/11/2026 · 
+
+## Embargos de declaração. Sementes de soja com germinação inferior ao padrão. Auto de infração do MAPA (1)
+- A prova testemunhal de informantes sem compromisso legal é valorada livremente e não infirma o termo de fiscalização e os laudos oficiais. A venda posterior como grão para indústria não afasta a infração verificada na produção e no armazenamento. Embargos acolhidos em parte, sem efeitos infringentes. — ApCiv 5000467-18.2017.4.03.6000, 30/11/2026 · Embargos acolhidos
+
+## PASEP. Gestão de conta individual. Desconto indevido. Legitimidade passiva do Banco do Brasil. Embargos de declaração rejeitados (1)
+-  — AI 5008045-72.2026.4.03.0000, 30/11/2026 · Embargos rejeitados · Tema 1.150/STJ, Tema 1.201/STJ
+
+## Revalida 2022/1. Revogação de aprovação sub judice por portaria do Inep (1)
+- A exigência de diploma no ato de inscrição no Revalida é ilegal, devendo ser exigida apenas após a aprovação no certame. Reformado o acórdão que fundamentava a revogação, desaparece o suporte jurídico do ato administrativo, que é declarado nulo. — ApCiv 5002604-11.2024.4.03.6005, 30/11/2026 · Desprovido
+
+## Exame de Ordem. Revisão de correção de prova prático-profissional. Erro grosseiro (1)
+- Em prova prático-profissional, a banca tem discricionariedade na avaliação, salvo ilegalidade ou erro grosseiro. A atribuição de nota zero a respostas que contêm a conclusão e o fundamento do gabarito configura incongruência objetiva e autoriza correção judicial. — ApCiv 5000168-26.2026.4.03.6000, 30/11/2026 · Parcialmente provido · Tema 485/STF
+
+## Revalida 2023, prova discursiva, correção de itens, controle judicial (1)
+- Não cabe ao Judiciário substituir a banca examinadora na atribuição de notas a respostas discursivas, salvo ilegalidade objetiva. A sentença fundamentada basta, ainda que não analise individualmente cada alegação. — ApCiv 5003988-58.2023.4.03.6000, 30/11/2026 · Desprovido · Tema 485/STF
+
+## Exame de Ordem; revisão de nota de prova prático-profissional e discursiva (1)
+- O Judiciário não substitui a banca na avaliação das respostas e das notas, salvo ilegalidade ou incompatibilidade com o edital. Respostas que não seguem o padrão de resposta, por omissão de fundamentos exigidos, não autorizam a revisão da nota. — ApCiv 5001206-92.2025.4.03.6005, 30/11/2026 · Desprovido · Tema 485/STF
+
+## Revalida. Exigência de diploma no ato da inscrição. Candidato cursando o último ano (1)
+-  — ApCiv 5000188-70.2024.4.03.6005, 30/11/2026 · 
+
+## Revalida. Exigência de diploma no ato da inscrição. Conclusão superveniente do curso (1)
+-  — ApCiv 5000135-89.2024.4.03.6005, 30/11/2026 · 
+
+## Abatimento do saldo devedor do FIES para médico que atuou no SUS na pandemia de Covid-19 (1)
+- A ausência de regulamentação específica não impede o abatimento previsto em lei, desde que preenchidos os requisitos legais. O marco final do benefício é o encerramento da emergência em saúde pública, em 22/05/2022, e não o fim da vigência formal do Decreto Legislativo 6/2020. — ApCiv 5002646-41.2025.4.03.6000, 30/11/2026 · Desprovido
+
+## Revalida. Prova discursiva. Revisão de critérios de correção. Honorários por equidade (1)
+-  — ApCiv 5001033-68.2025.4.03.6005, 30/11/2026 ·  · Tema 485/STF
+
+## Exame de Ordem. Anulação de questões objetivas. Perda superveniente do objeto afastada (1)
+-  — ApCiv 5003840-70.2025.4.03.6002, 30/11/2026 ·  · Tema 485/STF
+
+## Agravo de instrumento prejudicado por sentença superveniente; suspensão de auto de infração de trânsito (1)
+- A prolação de sentença nos autos principais, substituindo a decisão provisória, esvazia o objeto do agravo de instrumento. Há perda superveniente de interesse recursal, e o recurso é julgado prejudicado. — AI 5000579-24.2026.4.03.0001, 30/11/2026 · Não conhecido
+
+## Inscrição provisória em conselho de medicina após aprovação parcial no Revalida (1)
+- A aprovação em etapa do Revalida não equivale à conclusão da revalidação do diploma. Sem a demonstração dos requisitos do artigo 300 do CPC, não se mantém a liminar que determinava a inscrição provisória. — AI 5032739-08.2026.4.03.0000, 30/11/2026 · Provido
+
+## Agravo de instrumento prejudicado por superveniente sentença em mandado de segurança sobre contrato de repasse (1)
+- A prolação de sentença nos autos principais, substituindo a decisão provisória, esvazia o objeto do agravo de instrumento. Não subsiste utilidade no recurso, que é julgado prejudicado com base no artigo 932, III, do CPC. — AI 5032026-38.2023.4.03.0000, 30/11/2026 · Prejudicado
+
+## Mandado de segurança para suspender cobrança tributária já discutida em JEF (1)
+- Não cabe mandado de segurança para rediscutir matéria já submetida a decisão judicial, nem quando depende de dilação probatória, por ausência de direito líquido e certo. Apelação desprovida por decisão monocrática. — ApCiv 5000790-08.2026.4.03.6000, 28/11/2026 · Desprovido
+
+## Convocação ao MAAv do Projeto Mais Médicos; alteração de regras do edital (1)
+- Ausente a probabilidade do direito, não se concede tutela provisória de urgência, pois os requisitos do artigo 300 do CPC são cumulativos. Recurso desprovido por decisão monocrática com base no artigo 932 do CPC. — AI 5036691-92.2026.4.03.0000, 26/11/2026 · Desprovido
+
+## Pena de perdimento de veículo; tutela provisória indeferida; intimação por edital (1)
+-  — AI 5037092-91.2026.4.03.0000, 26/11/2026 · Desprovido
+
+## Inscrição provisória em conselho de medicina para médica revalidada (1)
+- Tutela provisória de urgência exige cumulativamente probabilidade do direito e perigo de dano. Ausente um dos requisitos, a medida é indeferida. Agravo de instrumento negado monocraticamente com base no artigo 932 do CPC. — AI 5033399-02.2026.4.03.0000, 24/11/2026 · Desprovido
+
+## Restituição de veículo retido pela PRF; tutela de urgência (1)
+-  — AI 5035884-72.2026.4.03.0000, 24/11/2026 · 
+
+## Tutela de urgência em agravo de instrumento sobre desligamento de estudante e FIES (1)
+-  — AI 5035507-04.2026.4.03.0000, 24/11/2026 · Desprovido
+
+## Exame de Ordem. Revisão de correção de prova prático-profissional. Tutela recursal (1)
+- A tutela provisória de urgência exige probabilidade do direito e perigo de dano, cumulativamente. Ausente a probabilidade do direito, a tutela é indeferida, e o recurso é desprovido monocraticamente com base no artigo 932 do CPC. — AI 5035655-15.2026.4.03.0000, 24/11/2026 · Desprovido
 
 ## Tutela contra notificação de concessionária sobre faturamento Optante B e SCEE (1)
 -  — AI 5000799-22.2026.4.03.0001, 18/11/2026 · 
@@ -1149,9 +1512,6 @@ Gerado do índice dos julgados do Relator (598 julgados, 525 assuntos). Teses re
 ## PERSE. Exigência de cadastro no Cadastur anterior à lei. Tutela recursal (1)
 -  — AI 5021438-06.2022.4.03.0000, 24/02/2023 · 
 
-## Mora administrativa em decidir pedido; remessa oficial em mandado de segurança (1)
-- Não cabe remessa oficial quando o julgamento se dá monocraticamente conforme o art. 932 do CPC, nos termos do § 4º do art. 496. A demora excessiva em decidir pedido administrativo viola a razoável duração do processo. — RemNecCiv 5000053-54.2022.4.03.6126, 24/02/2023 · Não conhecido
-
 ## PERSE. Exigência de cadastro no Cadastrur em data anterior à lei. Tutela recursal (1)
 -  — AI 5027453-88.2022.4.03.0000, 23/02/2023 · 
 
@@ -1161,9 +1521,6 @@ Gerado do índice dos julgados do Relator (598 julgados, 525 assuntos). Teses re
 ## Tutela recursal em agravo de instrumento sobre PERSE e exigência de cadastro no Cadastrur (1)
 - A concessão de tutela de urgência exige demonstração mínima e concreta de fumus boni iuris e periculum in mora. Ausentes esses requisitos, nega-se provimento ao agravo de instrumento, com decisão monocrática do relator. — AI 5023661-29.2022.4.03.0000, 23/02/2023 · Desprovido
 
-## Mora administrativa em decidir pedido; remessa necessária não conhecida (1)
-- A demora excessiva para apreciar pedido administrativo viola a razoável duração do processo e o direito de petição. Cabe julgamento monocrático e não há remessa necessária nesses casos. — RemNecCiv 5022920-22.2022.4.03.6100, 22/02/2023 · Não conhecido
-
 ## Tutela de urgência em autuação de trânsito por evasão de pesagem (1)
 - A tutela de urgência exige demonstração mínima e concreta de probabilidade do direito e perigo de dano. Ausente essa demonstração, o recurso não é provido. — AI 5014376-12.2022.4.03.0000, 22/02/2023 · Desprovido
 
@@ -1172,9 +1529,6 @@ Gerado do índice dos julgados do Relator (598 julgados, 525 assuntos). Teses re
 
 ## Mora administrativa em aposentadoria por tempo de contribuição; remessa oficial (1)
 -  — RemNecCiv 5011983-50.2022.4.03.6100, 17/02/2023 · 
-
-## Mora administrativa em processo de aposentadoria por tempo de contribuição (1)
-- A demora da Administração em observar prazo legal em processo administrativo viola a razoável duração do processo. Não se conhece da remessa oficial, com base no artigo 496, § 4º, do CPC e no artigo 932 do CPC. — RemNecCiv 5001667-70.2022.4.03.6134, 17/02/2023 · Não conhecido
 
 ## Mora administrativa em análise de pedido de revisão de aposentadoria (1)
 - Há excesso de prazo na análise de pedido administrativo, violando a razoável duração do processo e o dever de resposta da Administração. A remessa necessária não foi conhecida com base no artigo 496, §4º, do CPC, por se tratar de hipótese do artigo 932 do CPC. — RemNecCiv 5004004-79.2022.4.03.6183, 17/02/2023 · Não conhecido
@@ -1211,9 +1565,6 @@ Gerado do índice dos julgados do Relator (598 julgados, 525 assuntos). Teses re
 ## Embargos à execução fiscal de multa do Inmetro por quantidade inferior de produtos (1)
 - A CDA que indica origem, fundamentação legal e critérios do crédito é válida, e os atos normativos do Inmetro podem prever condutas e sanções dentro dos limites da Lei 9.933/1999. O encargo legal do Decreto-Lei 1.025/1969 é devido nas execuções fiscais, conforme o Tema 969/STJ.</tese>
 <parameter name="resultado">Desprovido — ApCiv 5003494-06.2018.4.03.6119, 16/02/2023 ·  · Tema 969/STJ
-
-## Multa por infração à legislação metrológica em embargos à execução fiscal (1)
-- O fabricante responde pelo produto até a entrega ao consumidor, com responsabilidade objetiva e solidária por vícios de quantidade. Atos administrativos gozam de presunção de legitimidade e veracidade, afastada apenas por prova de vício insanável. — ApCiv 5019687-67.2019.4.03.6182, 16/02/2023 · Desprovido
 
 ## Conselho profissional exige registro de instrutor de tênis e beach tennis (1)
 - Não há lei em sentido estrito que imponha o registro do instrutor de tênis ou beach tennis no conselho de educação física. A exigência por ato infralegal viola a liberdade de exercício profissional e o princípio da legalidade. — ApelRemNec 5016071-68.2021.4.03.6100, 16/02/2023 · Desprovido
@@ -1316,9 +1667,6 @@ Gerado do índice dos julgados do Relator (598 julgados, 525 assuntos). Teses re
 ## Multa por infração à legislação metrológica; produtos pré-medidos; responsabilidade do fabricante (1)
 - O fabricante responde pela quantidade do produto até a entrega ao consumidor, ainda que possa concorrer infração de intermediário. A perícia administrativa goza de presunção de legitimidade e veracidade, e a sanção fixada pela autoridade julgadora é válida quando observa os limites legais e não há prova de prejuízo. — ApCiv 0023814-07.2017.4.03.6182, 16/12/2022 · Desprovido
 
-## Embargos à execução fiscal; multa por infração à legislação metrológica; responsabilidade do fabricante (1)
-- O fabricante responde pelo peso e volume do produto até a entrega ao consumidor, ainda que haja infração de intermediário. A presunção de legitimidade e veracidade do ato administrativo não foi afastada, e o indeferimento de perícia motivado não gera nulidade. — ApCiv 5010722-71.2017.4.03.6182, 16/12/2022 · Desprovido
-
 ## Multa por infração à legislação metrológica; vício de quantidade em produto (1)
 - O fabricante responde objetiva e solidariamente por vício de quantidade do produto até a entrega ao consumidor. A multa é válida quando a perícia administrativa não é afastada por prova suficiente, e a autoridade julgadora tem discricionariedade na escolha da sanção dentro dos limites legais. — ApCiv 5011305-56.2017.4.03.6182, 16/12/2022 · Desprovido
 
@@ -1337,9 +1685,6 @@ Gerado do índice dos julgados do Relator (598 julgados, 525 assuntos). Teses re
 
 ## Emissão de certidão de tempo de contribuição por INSS; mora administrativa (1)
 - A apelação foi provida apenas para garantir o fornecimento da certidão já analisada, sem examinar o mérito do tempo de contribuição a constar do documento, que é matéria previdenciária. Decisão monocrática com base em jurisprudência consolidada de Tribunal Superior é válida, sujeita a agravo interno. — ApelRemNec 5003594-26.2021.4.03.6128, 16/12/2022 · Desprovido
-
-## Embargos à execução fiscal. Multa por infração à legislação metrológica. Peso divergente de produtos pré-medidos (1)
-- O fabricante responde pelo produto até a entrega ao consumidor, por responsabilidade objetiva e solidária, mesmo que a divergência possa ter origem no transporte ou acondicionamento. Presumem-se legítimos e verdadeiros a perícia administrativa e o auto de infração, e a escolha da sanção cabe à autoridade julgadora dentro da margem legal. — ApCiv 5000088-59.2022.4.03.6111, 16/12/2022 · Desprovido
 
 ## Auxílio emergencial concedido em mandado de segurança; reexame necessário (1)
 -  — RemNecCiv 5003192-57.2020.4.03.6102, 16/12/2022 · 
@@ -1525,9 +1870,6 @@ Gerado do índice dos julgados do Relator (598 julgados, 525 assuntos). Teses re
 ## Multas de conselho profissional por falta de responsável técnico em farmácia; execução fiscal (1)
 - Havendo notificação pessoal do executado nos termos de ciência e intimação nos autos de infração, não há nulidade por falta de notificação. A apelação que não impugna especificamente a sentença é inapta, o que autoriza julgamento monocrático. — ApCiv 5035833-76.2022.4.03.9999, 10/10/2022 · Parcialmente provido
 
-## Exigência de registro no CREF para instrutor de tênis e beach tennis (1)
-- A Lei 9.696/1998 não torna obrigatória a inscrição de técnico, instrutor ou treinador de tênis nos Conselhos de Educação Física. Não há exclusividade de profissionais de educação física para essas atividades. Recurso desprovido. — ApelRemNec 5028209-67.2021.4.03.6100, 06/10/2022 · Desprovido
-
 ## Registro de especialização em engenharia no conselho profissional; início de pós-graduação antes da graduação (1)
 -  — AI 5021286-55.2022.4.03.0000, 06/10/2022 · 
 
@@ -1536,9 +1878,6 @@ Gerado do índice dos julgados do Relator (598 julgados, 525 assuntos). Teses re
 
 ## Direito de voto de advogado inadimplente em eleição da OAB (1)
 - A Lei 8.906/1994 não restringe o voto de advogado inadimplente e torna o comparecimento obrigatório. A exigência de situação regular vale apenas para candidatos, não podendo regulamento ou resolução restringir o voto. — RemNecCiv 5009251-42.2021.4.03.6000, 28/09/2022 · Não conhecido
-
-## Mora administrativa em análise de pedido; remessa necessária não conhecida (1)
-- Em mandado de segurança contra demora em procedimento administrativo, aplica-se o art. 932 do CPC e não cabe remessa necessária, nos termos do art. 496, § 4º, do CPC. A jurisprudência sobre o tema está consolidada. — RemNecCiv 5000214-42.2022.4.03.6004, 28/09/2022 · Não conhecido
 
 ## Registro em conselho profissional de administração; empresa de limpeza, conservação e locação de mão de obra (1)
 - O registro e a contratação de responsável técnico dependem da atividade básica ou da natureza do serviço prestado, conforme a Lei 6.839/1980. A atividade da empresa não se enquadra nas atividades privativas de administração, por isso não há obrigação de registro. — ApCiv 5011003-93.2019.4.03.6105, 26/09/2022 · Desprovido
@@ -1715,10 +2054,6 @@ Gerado do índice dos julgados do Relator (598 julgados, 525 assuntos). Teses re
 ## Multa por aferição de cronotacógrafo; ilegitimidade passiva do arrendador (1)
 - A responsabilidade pelo uso indevido do veículo arrendado é do titular da posse direta, o arrendatário, e não do proprietário arrendador. Quem deu causa à oposição dos embargos responde pela sucumbência recursal. — ApCiv 0003967-15.2016.4.03.6130, 22/07/2022 · Desprovido
 
-## Anistiado político. Danos morais por perseguição sindical e político-partidária. Imprescritibilidade (1)
-- A reparação administrativa da Comissão de Anistia não exclui o interesse de agir na ação de danos morais. A pretensão de compensação por graves violações a direitos de personalidade é imprescritível, e a indenização deve observar correção monetária e juros conforme o Manual de Cálculos da Justiça Federal.</tese>
-<parameter name="resultado">Parcialmente provido — ApCiv 5000586-20.2020.4.03.6114, 22/07/2022 · 
-
 ## Exigência de registro em conselho profissional de instrutor de beach tennis (1)
 - Não há lei em sentido estrito que imponha o registro em conselho profissional ao instrutor de beach tennis. A exigência por ato infralegal viola a liberdade de exercício profissional e o princípio da legalidade. — ApelRemNec 5002084-75.2021.4.03.6128, 22/07/2022 · Desprovido
 
@@ -1733,3 +2068,545 @@ Gerado do índice dos julgados do Relator (598 julgados, 525 assuntos). Teses re
 
 ## Multa de trânsito mantida; dano moral não configurado (1)
 - A manutenção da autuação de trânsito, sem inscrição indevida em cadastro de inadimplência, não configura conduta despropositada. Não há dano indenizável, mas mero dissabor cotidiano. — ApCiv 5001805-14.2019.4.03.6111, 14/07/2022 · Desprovido
+
+## Anuidades de conselho profissional; efeito repristinatório da declaração de inconstitucionalidade do artigo 58 da Lei 9.649/1998 (1)
+- A declaração de inconstitucionalidade de norma que revogou lei anterior restabelece a eficácia desta, por efeito repristinatório automático. A vedação do artigo 2º, § 3º, da LIDB não se aplica à decretação de inconstitucionalidade. — ApelRemNec 0007582-84.2008.4.03.6100, 14/07/2022 · Acórdão mantido
+
+## Pedido de refúgio em processamento e autorização de residência por reunião familiar (1)
+- O solicitante de refúgio tem residência provisória assegurada durante o procedimento específico, sem direito a outro pedido de residência permanente com requisitos mitigados. O benefício do refugiado deve ser exercido nos limites do seu próprio procedimento. — ApCiv 5001147-52.2021.4.03.6100, 14/07/2022 · Desprovido
+
+## Indisponibilidade cautelar de bens em ação de improbidade após Lei 14.230/2021 (1)
+- A Lei 14.230/2021 aplica-se a ações de improbidade ajuizadas antes de sua vigência, por retroatividade da lei mais benéfica. A indisponibilidade de bens exige probabilidade dos atos ímprobos e perigo concreto, sem presunção, e o valor não inclui a multa civil. Os autos devem voltar à origem para nova análise da medida.</tese>
+<parameter name="resultado">Parcialmente provido — AI 5032052-41.2020.4.03.0000, 11/07/2022 · 
+
+## Improbidade administrativa. Ex-prefeito. Omissão no dever de prestar contas. Recursos federais (1)
+-  — ApCiv 5007118-11.2018.4.03.6104, 11/07/2022 · 
+
+## Improbidade administrativa: produção de prova, indisponibilidade de bens e gratuidade (1)
+- Em ação de improbidade, a prova documental requerida pode ser deferida para garantir a ampla defesa, à luz da nova redação da LIA. O levantamento parcial da indisponibilidade de bens e a gratuidade não são concedidos sem respaldo probatório da hipossuficiência. — AI 5020108-08.2021.4.03.0000, 11/07/2022 · Parcialmente provido
+
+## Improbidade administrativa: recebimento da inicial, prescrição e indisponibilidade de bens após a Lei 14.230/2021 (1)
+- A lei mais benéfica de improbidade retroage, mas a inexistência manifesta de ato ímprobo não se reconhece em cognição preambular. A indisponibilidade de bens exige perigo de dano concreto, não presumido, e a medida pode ser reexaminada quando muda o quadro normativo. Devolvem-se os autos à origem para reexame da medida.</tese>
+<parameter name="resultado">Parcialmente provido — AI 5000705-53.2021.4.03.0000, 11/07/2022 ·  · Tese 897/STF, Tese 1.089/STJ
+
+## Franquia postal. Retenção de diferenças remuneratórias. Processo administrativo com defesa exercida (1)
+- Havendo previsão contratual de compensação e defesa administrativa motivadamente rejeitada, não há nulidade. Admite-se formalismo moderado no processo administrativo, sem exigência de numeração única ou de páginas. — ApCiv 5016978-48.2018.4.03.6100, 11/07/2022 · Desprovido
+
+## Multa CVM por falta de entrega de declaração anual e informações periódicas (1)
+- A multa por descumprimento de obrigação administrativa perante a CVM é válida, pois a obrigação era exigível na data prevista e a notificação postal no endereço cadastrado afasta cerceamento de defesa. A limitação de 2% do CDC não se aplica fora das relações de consumo. — ApCiv 5005642-95.2019.4.03.6105, 11/07/2022 · Desprovido
+
+## Improbidade administrativa; indisponibilidade de bens; fato novo com a Lei 14.230/2021 (1)
+- Na ação de improbidade, a indisponibilidade exige probabilidade da prática ímproba e perigo de dano ou risco ao resultado útil do processo, sem presunção de periculum in mora. A Lei 14.230/2021 retroage quando mais benéfica ao réu, e a medida pode ser reexaminada após alteração do quadro normativo.</tese>
+<parameter name="resultado">Outro — AI 5008981-73.2021.4.03.0000, 11/07/2022 · 
+
+## Concessão de uso de área em aeroporto; medidas de enfrentamento à Covid-19 pela INFRAERO (1)
+- Medidas gerais e isonômicas do concedente, com requisitos de adesão não cumpridos, não autorizam dispensa judicial nem alteração da gestão contratual. Não há ilegalidade ou omissão estatal que justifique a intervenção do Judiciário. — ApCiv 5013232-07.2020.4.03.6100, 11/07/2022 · Desprovido
+
+## Contrato de locação de máquinas de café; redução quantitativa acima do limite legal (1)
+- A redução unilateral do objeto contratual que supera o limite legal de 25% viola a legalidade e a boa-fé. Descumprida essa limitação, cabe a rescisão judicial, com pagamento dos serviços executados e do custo de desmobilização. — ApCiv 5008622-37.2018.4.03.6109, 11/07/2022 · Desprovido
+
+## Acesso de conselho profissional para fiscalização em hospital de campanha; perda de objeto (1)
+- Desativado o hospital de campanha e requerida a extinção da ação pela autora, o objeto do recurso desaparece e o agravo fica prejudicado. Não há o que prover nesta instância. — AI 5017762-84.2021.4.03.0000, 11/07/2022 · Prejudicado
+
+## Exigência de registro em conselho de medicina veterinária para comércio varejista de produtos veterinários (1)
+- O registro em conselho profissional e a contratação de responsável técnico somente são exigíveis quando a atividade básica ou o serviço prestado for de medicina veterinária. A comercialização de produtos veterinários ou de animais não é atividade privativa de médico veterinário. — ApCiv 5025695-83.2017.4.03.6100, 11/07/2022 · Provido · Tema 616/STJ, Tema 617/STJ
+
+## Exigência de inscrição em conselho de educação física para técnico de tênis e beach tennis (1)
+- Não há na Lei 9.696/1998 dispositivo que torne obrigatória a inscrição de técnico ou instrutor de tênis junto ao conselho de educação física. A liberdade de exercício profissional exige lei para impor qualificação, o que não ocorre no caso. Sentença que concedeu a segurança foi mantida.</tese>
+<parameter name="resultado">Desprovido — ApelRemNec 5014072-80.2021.4.03.6100, 08/07/2022 · 
+
+## Exigência de registro no CREF para treinador de tênis (1)
+- A Lei 9.696/1998 não torna obrigatória a inscrição de técnico, instrutor ou treinador de tênis junto aos Conselhos de Educação Física. A liberdade de exercício profissional exige lei que defina a qualificação, e não ato infralegal. — ApelRemNec 5013519-52.2020.4.03.6105, 08/07/2022 · Desprovido
+
+## Exigência de registro no CREF para instrutor de tênis (1)
+- Não há na Lei 9.696/1998 dispositivo que torne obrigatória a inscrição de instrutor ou treinador de tênis no Conselho de Educação Física. A exigência de qualificação depende de lei, e não de ato infralegal. — ApelRemNec 5016071-68.2021.4.03.6100, 08/07/2022 · Desprovido
+
+## Mora administrativa em análise de recurso; duração razoável do processo (1)
+- A demora excessiva na análise de pedido administrativo viola a razoável duração do processo e o direito de petição, por isso a remessa necessária não foi conhecida com base no artigo 496, § 4º, CPC. — RemNecCiv 5033517-84.2021.4.03.6100, 08/07/2022 · Não conhecido
+
+## Exigência de inscrição em conselho de educação física para técnico de beach tennis (1)
+- A Lei 9.696/1998 não torna obrigatória a inscrição de técnico, instrutor ou treinador de tênis ou outras modalidades esportivas no conselho de educação física. Também não exige que essas atividades sejam exercidas exclusivamente por graduados em educação física. — ApelRemNec 5017763-73.2019.4.03.6100, 08/07/2022 · Desprovido
+
+## Exclusão de aluno do ITA por baixo aproveitamento acadêmico durante quadro de depressão (1)
+-  — ApCiv 5007946-73.2019.4.03.6103, 07/07/2022 · 
+
+## Naturalização extraordinária; atestado de antecedentes criminais atualizado; honorários advocatícios (1)
+-  — ApCiv 5007295-16.2020.4.03.6100, 07/07/2022 · 
+
+## Exigência de registro no CREF para professor de tênis (1)
+- Não há na Lei 9.696/1998 dispositivo que torne obrigatória a inscrição de técnico, instrutor ou treinador de tênis em conselho de educação física. A atividade não exige exclusividade de graduados em educação física. — ApCiv 5008152-96.2019.4.03.6100, 05/07/2022 · Desprovido
+
+## Embargos à execução fiscal. Multa por infração metrológica. Peso divergente de produtos (1)
+- O fabricante responde pelo produto até a entrega ao consumidor, ainda que haja infração de intermediário. Variações de peso que extrapolem o mínimo legal devem ser controladas pelo fabricante, que responde de forma objetiva e solidária. A perícia administrativa goza de presunção de legitimidade e veracidade, e erros no quadro demonstrativo não anulam a multa sem prova de prejuízo.</tese>
+<parameter name="resultado">Desprovido — ApelRemNec 0013124-84.2015.4.03.6182, 04/07/2022 · 
+
+## Registro obrigatório de holding e consultoria em gestão empresarial no Conselho Regional de Administração (1)
+- Embargos de declaração são improcedentes quando o acórdão enfrentou expressamente os pontos alegados e a parte apenas rediscute o mérito. Alegado error in judicando deve ser veiculado em recurso próprio. — ApCiv 5004255-64.2018.4.03.6110, 04/07/2022 · Embargos rejeitados
+
+## Ação anulatória de multa por infração à legislação metrológica (1)
+- Não há nulidade quando não se comprova a negativa ilegal de visita técnica nem a alteração das amostras. O fabricante responde objetivamente pelo peso e volume do produto até a entrega ao consumidor. Erros em quadros demonstrativos não anulam a sanção se não houver prejuízo, e o ato administrativo goza de presunção de legitimidade.</tese>
+<parameter name="resultado">Desprovido — ApCiv 5017374-88.2019.4.03.6100, 04/07/2022 · 
+
+## Multa metrológica por peso divergente; perícia administrativa e responsabilidade do fabricante (1)
+- Não há nulidade do procedimento sem prova de negativa de visita técnica ou de erro no laudo. O fabricante responde pelo peso do produto até a entrega ao consumidor. Ato administrativo goza de presunção de legitimidade e veracidade, afastável apenas por prova suficiente. — ApCiv 5015019-08.2019.4.03.6100, 04/07/2022 · Desprovido
+
+## Embargos de declaração rejeitados; prazo para conclusão de processo de tombamento pelo IPHAN (1)
+- Embargos de declaração não servem para rediscutir a causa quando o acórdão enfrentou expressa e motivadamente os pontos invocados. Não há contradição quando a fundamentação é coerente com a solução adotada. O prazo razoável considerou a anuência do Ministério Público Federal e a complexidade da atuação administrativa.</tese>
+<parameter name="resultado">Embargos rejeitados — ApelRemNec 5002343-53.2018.4.03.6103, 04/07/2022 · 
+
+## Mandado de segurança previdenciário; notificação irregular da autoridade coatora (1)
+-  — ApCiv 5006711-12.2021.4.03.6100, 04/07/2022 · 
+
+## Mora administrativa em processo de aposentadoria; prazo legal; duração razoável (1)
+-  — RemNecCiv 5021600-68.2021.4.03.6100, 30/06/2022 · 
+
+## Registro e responsável técnico de médico veterinário em pet shop (1)
+-  — RemNecCiv 5007892-57.2021.4.03.6000, 28/06/2022 ·  · Tema 616/STJ, Tema 617/STJ
+
+## Mora administrativa em decidir pedido; remessa necessária em mandado de segurança (1)
+- Não cabe remessa necessária em caso decidido monocraticamente com base em jurisprudência dominante, nos termos do artigo 496, § 4º, do CPC. A demora excessiva na decisão administrativa viola a razoável duração do processo. — RemNecCiv 5006189-91.2021.4.03.6000, 27/06/2022 · Não conhecido
+
+## Mora administrativa em pedido de autorização para aquisição de imóvel rural por estrangeiro (1)
+- Sentença que se conforma à jurisprudência consolidada dos Tribunais Superiores não se sujeita à remessa necessária. Não se conhece da remessa oficial com base no artigo 496, § 4º, II, do CPC.</tese>
+<parameter name="resultado">Não conhecido — RemNecCiv 5002612-40.2019.4.03.6109, 27/06/2022 · 
+
+## Mora administrativa em análise de requerimento de revisão de benefício previdenciário (1)
+- A demora excessiva na análise de pedido administrativo viola a razoável duração do processo e os prazos da Lei 9.784/1999. Remessa necessária não conhecida com base no artigo 496, § 4º, do CPC, com decisão monocrática no artigo 932 do CPC. — RemNecCiv 5010520-10.2021.4.03.6100, 27/06/2022 · Não conhecido
+
+## Mora administrativa em designar perícias médicas e sociais (1)
+- A demora excessiva da Administração em observar prazo legal em procedimento administrativo viola a razoável duração do processo. Por isso, mantém-se a concessão da segurança, e a remessa oficial não é conhecida com fundamento no artigo 496, § 4º, do CPC. — RemNecCiv 5006442-55.2021.4.03.6105, 27/06/2022 · Não conhecido
+
+## Mora administrativa em aposentadoria por tempo de contribuição; prazo para decidir processo administrativo (1)
+- Excesso de prazo para decidir pedido administrativo viola a razoável duração do processo e o dever de resposta da Administração. A remessa necessária não foi conhecida com fundamento no artigo 496, §4º, CPC, por a sentença estar em consonância com a jurisprudência consolidada. — RemNecCiv 5032020-35.2021.4.03.6100, 24/06/2022 · Não conhecido
+
+## Remessa necessária em mandado de segurança sobre prazo para análise de naturalização (1)
+- Havendo manifestação da AGU dispensando recurso, com orientação administrativa coincidente, não se conhece da remessa necessária. Aplica-se o artigo 496, § 4º, IV, do CPC. — RemNecCiv 5021199-06.2020.4.03.6100, 22/06/2022 · Não conhecido
+
+## Remessa necessária em mandado de segurança sobre certidão e DIRF (1)
+- Não se conhece da remessa necessária quando a União manifesta dispensa de recurso com base em súmula e nota administrativa coincidentes com a sentença. Aplica-se o artigo 496, § 4º, IV, do CPC. — RemNecCiv 5018238-58.2021.4.03.6100, 15/06/2022 · Não conhecido
+
+## Retificação de nome de pai no Registro Nacional Migratório via habeas data (1)
+- Havendo manifestação da Advocacia-Geral da União dispensando recurso com base em orientação administrativa vinculante, não se conhece da remessa necessária. Aplica-se o artigo 496, § 4º, IV, do CPC. — RemNecCiv 5021750-49.2021.4.03.6100, 15/06/2022 · Não conhecido
+
+## Mora administrativa em pedido de auxílio-doença; mandado de segurança (1)
+- A mora administrativa em apreciar pedido, com violação de prazo legal e da razoável duração do processo, enseja a concessão da segurança para que o pedido seja apreciado. Remessa necessária não conhecida, nos termos do artigo 496, CPC, com decisão monocrática do relator. — RemNecCiv 5001804-89.2021.4.03.6133, 14/06/2022 · Não conhecido
+
+## Embargos de declaração rejeitados; transferência de ativos de iluminação pública a município (1)
+- Inexistindo omissão, contradição ou obscuridade, os embargos não servem para rediscutir a causa nem para impugnar error in judicando. O acórdão embargado tratou expressamente dos pontos suscitados, e considera-se prequestionado o que foi alegado. — ApCiv 5002283-11.2018.4.03.6126, 03/06/2022 · Embargos rejeitados
+
+## Embargos à execução fiscal. Multa por infração à legislação metrológica (1)
+- O fabricante responde objetiva e solidariamente por vícios de quantidade do produto até a entrega ao consumidor, inclusive quando a infração ocorre em unidade do mesmo grupo econômico. Perícias administrativas gozam de presunção de legitimidade e veracidade, e o erro no quadro demonstrativo não anula a multa sem prova de prejuízo.</tese>
+<parameter name="resultado">Desprovido — ApelRemNec 5013369-39.2017.4.03.6182, 03/06/2022 · 
+
+## Embargos de declaração rejeitados; multa metrológica; responsabilidade do fabricante por vício de quantidade (1)
+-  — ApCiv 5013678-60.2017.4.03.6182, 03/06/2022 · 
+
+## Embargos de declaração rejeitados; infração metrológica; intimação para perícia administrativa (1)
+- Embargos de declaração não servem para rediscutir o julgado. Inexistindo omissão, contradição ou obscuridade, rejeitam-se os embargos. O ato administrativo goza de presunção de legitimidade e veracidade, afastável apenas por prova suficiente de vício. — ApCiv 5001563-90.2018.4.03.6143, 03/06/2022 · Embargos rejeitados
+
+## Classificação tarifária de unidade consumidora de energia elétrica; responsabilidade da concessionária (1)
+-  — ApCiv 5004486-09.2018.4.03.6105, 03/06/2022 · 
+
+## Transferência de ativos de iluminação pública a município pela Resolução ANEEL 414/2010 (1)
+-  — ApCiv 0003554-42.2015.4.03.6128, 03/06/2022 · 
+
+## Improbidade por fraude no sistema do INSS com inclusão de benefícios indevidos (1)
+-  — ApCiv 0010826-45.2013.4.03.6100, 03/06/2022 ·  · Tema 897/STF
+
+## Prescrição de ressarcimento ao erário fundado em decisão de Tribunal de Contas em embargos à execução (1)
+- A pretensão de ressarcimento fundada em decisão de Tribunal de Contas é prescritível, aplicando-se o prazo quinquenal da Lei 9.873/1999. Procedimentos fiscalizatórios e de apuração interrompem o prazo, afastando a prescrição.</tese>
+<parameter name="resultado">Desprovido — ApCiv 5000654-02.2017.4.03.6105, 03/06/2022 ·  · Tema 899/STF
+
+## CFEM; decadência e prescrição; embargos de declaração rejeitados (1)
+-  — ApelRemNec 5021307-06.2018.4.03.6100, 03/06/2022 · 
+
+## Licitação ECT; inabilitação por endereço residencial da sede; embargos de declaração (1)
+-  — ApCiv 5029936-66.2018.4.03.6100, 03/06/2022 · 
+
+## Embargos de declaração intempestivos; intimação eletrônica de conselho profissional (1)
+- A intimação eletrônica feita a conselho profissional com perfil "Procuradoria" é regular. Não havendo vício na intimação, os embargos são intempestivos e não se conhece do recurso. — ApCiv 5000196-75.2019.4.03.6117, 03/06/2022 · Não conhecido
+
+## Embargos de declaração rejeitados; despesas de deportação; honorários à Defensoria Pública da União (1)
+- Embargos de declaração não se prestam a rediscutir o mérito, sendo incabível alegar error in judicando sem vício sanável. Não há vício quando o acórdão aplica a Súmula 421/STJ, mesmo com repercussão geral pendente sobre o tema.</tese>
+<parameter name="resultado">Embargos rejeitados — RemNecCiv 0004357-85.2010.4.03.6100, 03/06/2022 ·  · Tema 1.002/STF
+
+## Embargos de declaração rejeitados; matrícula em curso de Medicina por cota de renda (1)
+-  — ApelRemNec 5018776-39.2021.4.03.6100, 03/06/2022 · Embargos rejeitados
+
+## Conflito de competência entre Juízo Federal e Juizado Especial Federal; expedição de diploma universitário (1)
+- A exclusão da competência do Juizado Especial Federal exige que a demanda envolva diretamente a anulação ou cancelamento de ato administrativo. Efeito reflexo ou presumido do pedido não basta. Pedido de expedição de diploma de curso já concluído não envolve anulação de ato, logo a competência é do Juizado Especial Federal.</tese>
+<parameter name="resultado">Provido — CCCiv 5012852-77.2022.4.03.0000, 30/05/2022 · 
+
+## Mora administrativa em cumprimento de acórdão previdenciário em mandado de segurança (1)
+- A demora excessiva da Administração em observar prazo legal em processo administrativo viola a razoável duração do processo. Apelação negada por decisão monocrática do relator, com base no artigo 932 do CPC. — ApCiv 5007701-03.2021.4.03.6100, 30/05/2022 · Desprovido
+
+## Mora administrativa em processo de concessão de aposentadoria; remessa necessária (1)
+- Não cabe remessa necessária em hipóteses do artigo 932 do CPC, por decisão monocrática fundada em jurisprudência consolidada. A demora na análise de processo administrativo viola a razoável duração do processo. — RemNecCiv 5035701-13.2021.4.03.6100, 27/05/2022 · Não conhecido
+
+## Ressarcimento ao SUS por operadora de plano de saúde em custo operacional; coisa julgada em ação coletiva de sindicato (1)
+- Sindicato atua como substituto processual de toda a categoria, e a coisa julgada coletiva alcança o filiado independentemente de listagem inicial, filiação prévia ou limitação territorial. Em planos de custo operacional, a operadora atua como intermediária e não há ressarcimento ao SUS pelo que os contratantes pagam.</tese>
+<parameter name="resultado">Embargos acolhidos — ApCiv 5000290-41.2020.4.03.6132, 25/05/2022 · 
+
+## Multa em moeda estrangeira por infração ao transporte internacional; conversão para moeda nacional (1)
+-  — ApCiv 5001528-65.2018.4.03.6100, 25/05/2022 · 
+
+## Embargos de declaração rejeitados em execução de infração metrológica (1)
+- Embargos de declaração não servem para rediscutir a causa. Não havendo omissão, contradição ou obscuridade, são rejeitados. A responsabilidade do fabricante por vício de quantidade é objetiva e solidária entre empresas do mesmo grupo econômico.</tese>
+<parameter name="resultado">Embargos rejeitados — ApCiv 5002093-60.2019.4.03.6143, 25/05/2022 · 
+
+## Dano moral por extravio de processo administrativo previdenciário e demora excessiva (1)
+- A demora excessiva e desproporcional, causada por extravio do processo no âmbito da própria autarquia, configura falha do serviço e gera dever de indenizar. O valor da indenização deve ser suficiente para compensar o dano e ter caráter educativo e preventivo, sem ser exorbitante nem irrisório. — ApCiv 5001149-39.2020.4.03.6138, 25/05/2022 · Parcialmente provido
+
+## Bolsa Atleta internacional; requisitos do edital; ausência de direito adquirido (1)
+- Não há direito adquirido à Bolsa Atleta pela participação em competição. O benefício depende do cumprimento dos requisitos e do deferimento do pedido segundo as normas vigentes na data do edital. A exigência de número mínimo de países na categoria não foi atendida, e o indeferimento é legal. Prova exclusivamente documental dispensa audiência, sem cerceamento de defesa.</tese>
+<parameter name="resultado">Desprovido — ApCiv 0020580-88.2016.4.03.6105, 25/05/2022 · 
+
+## Renovação de participação de médica cubana no Programa Mais Médicos (1)
+-  — ApCiv 0001260-18.2017.4.03.6105, 25/05/2022 · Embargos rejeitados
+
+## Acidente em rodovia federal, buraco na pista, responsabilidade subjetiva do DNIT, danos materiais e morais (1)
+- Em omissão na conservação de rodovia, a responsabilidade do DNIT é subjetiva e exige culpa, que fica caracterizada pela falta de reparo de buraco conhecido. O prévio conhecimento do motorista sobre o mau estado da pista não afasta essa responsabilidade. Não é devido ressarcimento de conserto de veículo alienado fiduciariamente quando o autor não é proprietário. Lucros cessantes são indevidos sem prova de incapacidade laborativa. O dano moral deve ser reduzido quando não há lesão grave.</tese>
+<parameter name="resultado">Parcialmente provido — ApCiv 0002358-36.2016.4.03.6117, 25/05/2022 · 
+
+## Residência de estrangeiro por reunião familiar; casamento simulado (1)
+- O indeferimento do pedido de residência por reunião familiar é válido quando comprovada a simulação do casamento, ainda que o ato civil não seja anulado. Cabe ao Estado controlar a entrada e permanência de estrangeiros, como expressão de sua soberania. — ApCiv 5000046-11.2017.4.03.6135, 25/05/2022 · Provido
+
+## Acidente em rodovia federal por buraco na pista; responsabilidade do DNIT (1)
+- A omissão do DNIT na conservação e sinalização da rodovia, com buraco de grandes proporções e ausência de sinalização, configura culpa e nexo causal com o dano. A empresa contratada para manutenção deve ser excluída da lide, ficando preservado o direito de regresso do DNIT em ação autônoma.</tese>
+<parameter name="resultado">Parcialmente provido — ApCiv 0005910-42.2016.4.03.6106, 25/05/2022 · 
+
+## Registro em conselho de farmácia e responsável técnico de estabelecimento de saúde (1)
+-  — ApCiv 5000207-94.2020.4.03.6109, 25/05/2022 · 
+
+## Registro no CREF de treinador de tênis de campo (1)
+- A Lei 9.696/1998 não torna obrigatória a inscrição de técnico ou instrutor de tênis no conselho de educação física, nem exige exclusividade de profissional graduado em educação física. Apelação desprovida por decisão monocrática, com base no artigo 932 do CPC. — ApCiv 5013124-94.2019.4.03.6105, 24/05/2022 · Desprovido
+
+## Cancelamento de registro em conselho profissional e inexigibilidade de anuidade (1)
+-  — ApCiv 5001527-67.2020.4.03.6114, 24/05/2022 · 
+
+## Monopólio postal da ECT; entrega de faturas de energia por terceiros (1)
+- A entrega de faturas por terceiro, fora do sistema on site e com características de comunicação postal, viola o monopólio postal da União. O § 1º do artigo 25 da Lei 8.987/1995 não afasta esse monopólio. A questão do RE 667.958 ainda pende de julgamento. — ApCiv 0001598-17.2011.4.03.6100, 23/05/2022 · Parcialmente provido · Tema 527/STF
+
+## Mora administrativa em concessão de aposentadoria; remessa necessária não conhecida (1)
+- Não cabe remessa necessária quando a decisão monocrática se fundamenta em jurisprudência dominante e nas hipóteses do artigo 932 do CPC, nos termos do artigo 496, § 4º, do CPC. A mora administrativa em observar prazo legal, com violação da razoável duração do processo, é matéria consolidada na jurisprudência.</tese>
+<parameter name="resultado">Não conhecido — RemNecCiv 5003842-61.2021.4.03.6105, 23/05/2022 · 
+
+## Inscrição de despachante documentalista em conselho sem diploma ou curso (1)
+-  — RemNecCiv 5036513-55.2021.4.03.6100, 20/05/2022 · 
+
+## Mora administrativa em processo de aposentadoria; remessa necessária não conhecida (1)
+- Não cabe remessa necessária em hipótese decidida monocraticamente com fundamento no artigo 932 do CPC, nos termos do artigo 496, § 4º. A mora administrativa em observar prazo legal viola a duração razoável do processo. — RemNecCiv 5003149-29.2021.4.03.6121, 17/05/2022 · Não conhecido
+
+## Inscrição de município no CAUC por irregularidade de gestão anterior em convênio (1)
+-  — ApCiv 5000987-54.2018.4.03.6125, 09/05/2022 · 
+
+## Embargos de declaração; autorização de curso de medicina; legitimidade de terceiro interessado (1)
+-  — SuspApel 5000294-78.2019.4.03.0000, 09/05/2022 · 
+
+## Aposentadoria de anistiado político; efeitos patrimoniais retroativos; prescrição quinquenal (1)
+- A União é responsável pelas despesas de aposentadoria especial de anistiado, havendo litisconsórcio necessário com o INSS. As prestações vencidas anteriores ao quinquênio da propositura da ação estão prescritas, mantendo-se a correção monetária não atingida pela prescrição.</tese>
+<parameter name="resultado">Desprovido — ApelRemNec 0011662-27.1994.4.03.6183, 09/05/2022 · 
+
+## Embargos de declaração rejeitados em embargos à execução de ressarcimento ao SUS por operadora de plano de saúde (1)
+- Embargos de declaração não servem para rediscutir o mérito nem corrigir error in judicando. Inexistindo omissão, contradição ou obscuridade, são rejeitados, considerando-se prequestionados os dispositivos invocados. — ApCiv 0058217-07.2014.4.03.6182, 09/05/2022 · Embargos rejeitados · Tema 1.075/STF
+
+## Embargos de declaração em apelação sobre autorização de curso de medicina (1)
+- Embargos de declaração são rejeitados quando não há omissão, contradição, obscuridade ou erro material no acórdão. Alegações de decisão surpresa, comportamento contraditório da Administração e error in judicando não justificam reforma por embargos. — ApCiv 5003713-07.2017.4.03.6102, 09/05/2022 · Embargos rejeitados
+
+## Improbidade administrativa; retroatividade da Lei 14.230/2021; indisponibilidade de valores até quarenta salários mínimos (1)
+-  — AI 5009395-08.2020.4.03.0000, 09/05/2022 · 
+
+## Embargos à execução fiscal. Multa por infração metrológica. Litispendência parcial e presunção de legitimidade (1)
+- A litispendência parcial gera efeito equivalente ao da continência e extingue a ação posterior sem resolução do mérito. O fabricante responde pelo peso e volume do produto até a entrega ao consumidor, com responsabilidade objetiva e solidária. A perícia administrativa goza de presunção de legitimidade e veracidade, e erro no quadro demonstrativo não anula a multa sem prova de prejuízo.</tese>
+<parameter name="resultado">Desprovido — ApCiv 5001300-67.2020.4.03.6182, 09/05/2022 · 
+
+## Embargos de declaração; autorização de curso de medicina; legitimidade de terceiro; Guarujá (1)
+- Os embargos são rejeitados. A matéria foi debatida desde o início da lide, e o risco da estratégia de defesa cabe à parte. A legitimidade de terceiro não se confunde com a procedência do pedido. — SuspApel 5002908-56.2019.4.03.0000, 09/05/2022 · Embargos rejeitados
+
+## Multa por infração metrológica em produtos pré-medidos; grupo econômico e responsabilidade do fabricante (1)
+- O fabricante responde pelo produto até a entrega ao consumidor, por vícios de quantidade, de forma objetiva e solidária, inclusive quando a irregularidade decorre de unidade do mesmo grupo econômico. A presunção de legitimidade do auto de infração e da perícia administrativa não foi afastada. Nulidades alegadas foram rejeitadas.</tese>
+<parameter name="resultado">Acórdão mantido — ApCiv 5011849-44.2017.4.03.6182, 09/05/2022 · 
+
+## Embargos de declaração rejeitados. Ressarcimento ao SUS por operadora de plano de saúde (1)
+-  — ApCiv 5017353-49.2018.4.03.6100, 09/05/2022 · 
+
+## Embargos de declaração em reclamação sobre curso de medicina no Guarujá (1)
+-  — Rcl 5008187-23.2019.4.03.0000, 09/05/2022 · 
+
+## Embargos de declaração; curso de medicina; Guarujá; legitimidade de terceiro; autorização de vagas (1)
+- Embargos de declaração rejeitados. Não há omissão, contradição ou obscuridade quando a questão foi debatida desde o início da lide e a decisão se apoia em fundamento autônomo. A expansão posterior de vagas não altera a conclusão sobre legitimidade processual. — SuspApel 5014651-97.2018.4.03.0000, 09/05/2022 · Embargos rejeitados
+
+## Registro em conselho de administração; empresa de portaria e limpeza (1)
+- A obrigatoriedade de registro em conselho profissional depende da atividade básica ou natureza do serviço prestado. Serviços de portaria, zeladoria e limpeza não exigem registro no Conselho Regional de Administração. Apelação desprovida por decisão monocrática. — ApCiv 5000788-77.2018.4.03.6110, 09/05/2022 · Desprovido
+
+## Mora administrativa em decidir pedido; prazo legal em processo administrativo (1)
+- A demora excessiva para decidir pedido administrativo viola a razoável duração do processo e o direito de petição. Reconhecida a mora, a segurança é mantida e a remessa oficial não é conhecida por decisão monocrática. — RemNecCiv 5009485-34.2020.4.03.6105, 02/05/2022 · Não conhecido
+
+## Mora administrativa em pedido administrativo; prazo legal; remessa oficial não conhecida (1)
+- Há excesso de prazo na análise de pedido administrativo, em afronta à duração razoável do processo. Não cabe remessa oficial nas hipóteses do artigo 932 do CPC, por decisão monocrática do relator. — RemNecCiv 5008264-40.2020.4.03.6000, 29/04/2022 · Não conhecido
+
+## Inscrição em conselho de despachantes documentalistas sem exigência de diploma ou curso (1)
+-  — RemNecCiv 5014558-65.2021.4.03.6100, 20/04/2022 · 
+
+## Mora administrativa em análise de pedido; prazo legal em processo administrativo (1)
+- A demora excessiva na análise de pedido administrativo viola a razoável duração do processo e o direito de petição. Em razão disso, não se conhece da remessa oficial, por aplicação do artigo 932 do CPC e do § 4º do artigo 496. — RemNecCiv 5005740-05.2019.4.03.6130, 13/04/2022 · Não conhecido
+
+## Anuidades da OAB cobradas de sociedade de advogados; restituição quinquenal (1)
+- A cobrança de anuidade de sociedade de advogados não tem previsão legal e é inexigível. Reconhecida a inexigibilidade, cabe restituir os valores pagos nos cinco anos anteriores ao ajuizamento, não apenas ex nunc. — ApCiv 5013607-42.2019.4.03.6100, 28/03/2022 · Desprovido
+
+## Inscrição de despachante documentalista em conselho regional sem exigências estaduais (1)
+-  — RemNecCiv 5027140-97.2021.4.03.6100, 28/03/2022 · 
+
+## Cobrança de anuidade da OAB de sociedade de advogados (1)
+- A anuidade da OAB é devida somente por advogados e estagiários, não por sociedades de advogados, por ausência de previsão legal. Apelação desprovida por decisão monocrática. — ApCiv 5002132-40.2020.4.03.6105, 28/03/2022 · Desprovido
+
+## Inscrição em conselho de despachantes sem diploma exigido por lei estadual (1)
+- Exigências para o exercício de profissão de despachante impostas por lei estadual são inconstitucionais por invadir a competência da União para legislar sobre condições para o exercício das profissões. A remessa necessária não foi conhecida, com confirmação da sentença que concedeu a segurança. — RemNecCiv 5003978-73.2021.4.03.6100, 28/03/2022 · Outro
+
+## Inscrição de despachante sem diploma SSP em conselho profissional (1)
+-  — RemNecCiv 5024752-61.2020.4.03.6100, 28/03/2022 · 
+
+## Inscrição em conselho de despachantes sem diploma ou curso de qualificação (1)
+-  — RemNecCiv 5024424-34.2020.4.03.6100, 28/03/2022 · 
+
+## Mora administrativa em decidir pedido; prazo legal; remessa oficial em MS (1)
+- Excesso de prazo para decidir pedido administrativo viola a razoável duração do processo e o dever de resposta tempestiva da Administração. A remessa oficial não é conhecida, nos termos do artigo 496, § 4º, CPC, por decisão monocrática do relator. — RemNecCiv 5001941-43.2021.4.03.6110, 28/03/2022 · Não conhecido
+
+## Mora administrativa em decidir pedido; prazo legal e razoável duração do processo (1)
+- A mora administrativa em observar o prazo legal para decidir pedido viola a razoável duração do processo e o direito de petição. Admite-se julgamento monocrático da remessa necessária com base em jurisprudência consolidada, nos termos do artigo 932 do CPC. — RemNecCiv 5001374-03.2021.4.03.6113, 28/03/2022 · Não conhecido
+
+## Licitação ECT para agências franqueadas; inabilitação por endereço residencial da sede (1)
+- A sede em endereço residencial, que não se presta a atividade comercial, justifica a inabilitação. Não há excesso de formalismo nem ofensa à vinculação ao edital, ao julgamento objetivo ou à ampliação da disputa. A promessa de alterar a sede caso vencedora é compromisso condicional e não supre a exigência.</tese>
+<parameter name="resultado">Desprovido — ApCiv 5029936-66.2018.4.03.6100, 25/03/2022 · 
+
+## Multa por divergência de peso em produtos pré-medidos (metrologia) (1)
+- O fabricante responde pelo peso do produto até a entrega ao consumidor, ainda que possa concorrer infração de intermediário. A presunção de legitimidade da perícia administrativa prevalece, e a eventual irregularidade no quadro demonstrativo não anula a multa sem prova de prejuízo. — ApCiv 0018086-19.2016.4.03.6182, 25/03/2022 · Desprovido
+
+## Multa por infração metrológica em produtos pré-medidos (1)
+- O fabricante responde pelo peso e volume do produto até a entrega ao consumidor, ainda que possa concorrer infração de intermediário. A presunção de legitimidade do ato administrativo somente é afastada por prova de vício insanável, o que não ocorreu. — ApCiv 0027492-30.2017.4.03.6182, 25/03/2022 · Desprovido
+
+## Multa por infração metrológica em produtos pré-medidos; embargos à execução fiscal (1)
+- O fabricante responde pelo peso do produto até a entrega ao consumidor, ainda que a amostra seja colhida fora de seu estabelecimento. Perícia administrativa goza de presunção de legitimidade, e a fixação discricionária da multa, dentro dos limites legais, não se invalida por erro em quadro demonstrativo sem prova de prejuízo.</tese>
+<parameter name="resultado">Desprovido — ApCiv 5001563-90.2018.4.03.6143, 25/03/2022 · 
+
+## Ação anulatória de multa por infração à legislação metrológica; peso divergente de produtos (1)
+- O fabricante responde pelo produto até a entrega ao consumidor, por dever legal de assegurar peso e volume corretos, sem se eximir por defeito de acondicionamento ou transporte. A perícia administrativa goza de presunção de legitimidade e veracidade, não afastada por alegações genéricas de alteração das amostras.</tese>
+<parameter name="resultado">Desprovido — ApCiv 5017215-48.2019.4.03.6100, 25/03/2022 · 
+
+## Multa por infração à legislação metrológica; vício de quantidade; responsabilidade do fabricante (1)
+- O fabricante responde pelo peso e volume do produto até a entrega ao consumidor, por responsabilidade objetiva e solidária. A presunção de legitimidade e veracidade do ato administrativo somente cede diante de prova suficiente em contrário. — ApCiv 5004822-82.2019.4.03.6103, 25/03/2022 · Desprovido
+
+## Infração metrológica em produtos pré-medidos; multa; nulidade rejeitada (1)
+- O fabricante responde pelo produto até a entrega ao consumidor, por vício de quantidade, de forma objetiva e solidária. Ato administrativo goza de presunção de legitimidade e veracidade, não afastada por provas genéricas. — ApCiv 5013127-80.2017.4.03.6182, 25/03/2022 · Desprovido
+
+## Multa da ANS por formação de preço em plano coletivo pós-estabelecido (1)
+-  — ApCiv 5013090-22.2019.4.03.6105, 25/03/2022 · 
+
+## Embargos à execução fiscal; multa por infração à legislação metrológica (1)
+- O fabricante responde pelo produto até a entrega ao consumidor, com responsabilidade objetiva e solidária por vícios de quantidade, inclusive quando a holding do grupo econômico detém a marca. A presunção de legitimidade do laudo administrativo não foi afastada por alegações hipotéticas. Erro no quadro demonstrativo não anula a multa sem prova de prejuízo. — ApCiv 5013678-60.2017.4.03.6182, 25/03/2022 · Desprovido
+
+## Pregão eletrônico. Anulação administrativa antes da sentença. Perda de objeto do mandado de segurança (1)
+- Anulado o ato coator pela própria autoridade antes da sentença, não remanesce interesse processual no mandado de segurança. Extingue-se o processo sem resolução do mérito, ficando prejudicadas a apelação e a remessa oficial. — ApelRemNec 5008435-85.2020.4.03.6100, 25/03/2022 · Prejudicado
+
+## Multa do CDC por envio de cartão de crédito sem solicitação prévia (1)
+- O envio de cartão de crédito sem prévia solicitação do consumidor é prática abusiva, sujeita a multa do CDC. Não há nulidade pela referência cruzada entre processos administrativos, nem bis in idem diante de TAC com objeto distinto, e a multa observa os parâmetros legais. — ApCiv 0007731-98.2015.4.03.6144, 25/03/2022 · Desprovido
+
+## Embargos à execução fiscal. Multa por infração à legislação metrológica. Peso divergente em produtos pré-medidos (1)
+- O fabricante responde pelo produto até a entrega ao consumidor, por vício de quantidade, de forma objetiva e solidária, ainda que a amostra seja coletada fora da fábrica e haja grupo econômico. Erros no quadro demonstrativo não geram nulidade quando não há prova de prejuízo e a multa observa os limites legais.</tese>
+<parameter name="resultado">Desprovido — ApCiv 5002289-64.2018.4.03.6143, 25/03/2022 · 
+
+## Contrato de concessão de uso de área aeroportuária; perdas e danos após expiração (1)
+- Encerrado o contrato e mantida a ocupação até a reintegração, são devidas perdas e danos conforme previsão contratual, apuradas em liquidação de sentença. Honorários fixados sobre o valor da condenação a ser apurado. — ApCiv 0001459-76.2009.4.03.6119, 25/03/2022 · Provido
+
+## Mandado de segurança. Omissão em recurso administrativo previdenciário. Legitimidade passiva da autoridade do INSS (1)
+- A autoridade vinculada ao INSS é legítima para figurar no polo passivo quando a mora impugnada ocorreu no âmbito da autarquia. A movimentação do expediente após a impetração não afasta essa legitimidade. — ApelRemNec 5001246-23.2020.4.03.6111, 25/03/2022 · Desprovido
+
+## Anuidade de sociedade de advogados; embargos de declaração rejeitados (1)
+- Embargos de declaração não servem para rediscutir a causa quando o acórdão enfrentou expressamente os pontos suscitados. Alegação de error in judicando deve ser veiculada em recurso próprio. — ApCiv 5013188-56.2018.4.03.6100, 25/03/2022 · Embargos rejeitados
+
+## Exigência de quitação de multas para empresas de segurança privada (1)
+- A exigência tem respaldo no Decreto 89.056/1983, editado sob delegação da Lei 7.102/1983, e não configura inovação, ofensa à razoabilidade ou desvio de finalidade. Ela permite avaliar a capacidade operacional e a saúde financeira da empresa. — ApelRemNec 5001618-10.2017.4.03.6100, 25/03/2022 · Desprovido
+
+## Agravo de instrumento contra liminar em mandado de segurança; perda de objeto por sentença superveniente (1)
+-  — AI 5030282-13.2020.4.03.0000, 21/03/2022 · 
+
+## Exame da OAB, questões impugnadas, controle judicial de critérios de correção (1)
+- Não cabe ao Poder Judiciário revisar critérios de correção ou gabarito de banca examinadora. Admite-se apenas juízo de compatibilidade das questões com o edital. Negado provimento por decisão monocrática, com base no artigo 932 do CPC. — AI 5029375-04.2021.4.03.0000, 16/03/2022 · Desprovido · Tema 485/STF
+
+## Classificação tarifária de unidade consumidora de energia elétrica e devolução em dobro (1)
+- A concessionária deve analisar todos os elementos de caracterização da unidade consumidora para aplicar a tarifa mais vantajosa. Não havendo erro justificável, cabe devolução em dobro, com tributos incluídos. — ApCiv 5004486-09.2018.4.03.6105, 15/03/2022 · Desprovido
+
+## Honorários de sucumbência em execução de anuidades e suspensão disciplinar (1)
+-  — ApCiv 5005217-56.2019.4.03.6109, 15/03/2022 · 
+
+## Cota social e racial em vestibular de Medicina; renda familiar per capita (1)
+-  — ApelRemNec 5018776-39.2021.4.03.6100, 15/03/2022 · 
+
+## Juízo de retratação. Correção monetária e juros de mora em dívida não tributária. Acidente em linha férrea (1)
+- Não há desconformidade com o paradigma. A fixação dos juros moratórios pelo índice da caderneta de poupança é constitucional em relação jurídica diversa da tributária. Juízo de retratação rejeitado e autos devolvidos à Vice-Presidência. — ApCiv 0001147-51.2005.4.03.6116, 15/03/2022 · Retratação exercida
+
+## Ressarcimento ao SUS por operadora de plano de saúde; prescrição; tabela TUNEP (1)
+-  — ApelRemNec 5016026-69.2018.4.03.6100, 15/03/2022 · 
+
+## Segunda via de certidão de naturalização não localizada (1)
+- Não há lastro legal e probatório para emitir segunda via de documento cujo original não consta como expedido pelo órgão competente. A informação oficial de inexistência de processo de naturalização goza de presunção de veracidade e legitimidade, não afastada por prova da publicação da portaria nem por esclarecimentos sobre o registro geral.</tese>
+<parameter name="resultado">Provido — RemNecCiv 0010881-82.2016.4.03.6102, 15/03/2022 · 
+
+## Multa administrativa por botijões de gás sem requalificação legível (1)
+- A comercialização de botijões fora dos critérios de segurança configura infração com potencial lesivo ao consumidor, afastando a insignificância. A multa fixada dentro dos patamares legais, com majoração por antecedentes de condenações, é válida e proporcional. — ApCiv 5004725-91.2019.4.03.6100, 15/03/2022 · Desprovido
+
+## Autorização da ANP; débito de empresa antecessora; coisa julgada em mandado de segurança (1)
+-  — ApCiv 5004963-95.2020.4.03.6126, 15/03/2022 · 
+
+## Embargos de declaração em ação de improbidade por concessão indevida de benefícios previdenciários (1)
+- Embargos de declaração não servem para rediscutir o julgado nem para corrigir suposto error in judicando. Abertura de vista com indicação do fato novo legislativo atende ao contraditório, sem exigir especificação dos pontos a serem abordados. — ApCiv 5000547-79.2018.4.03.6118, 15/03/2022 · Embargos rejeitados
+
+## Ação anulatória de cobrança de despesas com deportação; honorários à Defensoria Pública da União (1)
+- Não há elementos para aferir a regularidade da cobrança administrativa, pois o procedimento não foi juntado aos autos. Não são devidos honorários à Defensoria Pública quando atua contra a pessoa jurídica de direito público à qual pertença. — RemNecCiv 0004357-85.2010.4.03.6100, 15/03/2022 · Parcialmente provido · Tema 1.002/STF
+
+## Ressarcimento ao SUS por operadora de plano de saúde; embargos de declaração rejeitados (1)
+- Embargos de declaração não se prestam a rediscutir o mérito. Inexistindo omissão, contradição ou obscuridade, rejeitam-se os embargos. A falta de cobertura contratual exige prova documental da operadora, e a decisão administrativa tem presunção de veracidade.</tese>
+<parameter name="resultado">Embargos rejeitados — ApCiv 5024137-08.2019.4.03.6100, 15/03/2022 · 
+
+## Ação de regresso de seguradora contra DNIT por colisão com animal na pista (1)
+- O DNIT é parte legítima para responder por acidente com animal em rodovia federal sob sua administração, mas a União não é, pois cabe à PRF apenas patrulhamento ostensivo. Sem prova do pagamento ao segurado, não se demonstra o fato constitutivo do direito e a pretensão de regresso não se sustenta. — ApCiv 5024344-41.2018.4.03.6100, 15/03/2022 · Parcialmente provido
+
+## Ação civil pública por extração mineral sem decreto de lavra; perda de interesse após concessão posterior (1)
+-  — ApCiv 0001919-98.2012.4.03.6138, 15/03/2022 · 
+
+## Apreensão de arma de fogo pelo Exército; mandado de segurança para devolução (1)
+- O mandado de segurança exige direito líquido e certo, com prova pré-constituída. Havendo incongruências documentais e necessidade de dilação probatória, a via é inadequada. A presunção de legitimidade do ato de apreensão não foi afastada. — ApCiv 0019570-24.2016.4.03.6100, 15/03/2022 · Desprovido
+
+## Conselho profissional. Anuidade após inscrição voluntária. Cancelamento exige requerimento administrativo (1)
+-  — ApCiv 5000885-10.2019.4.03.6121, 15/03/2022 · 
+
+## Responsabilidade civil do Estado por fraude de terceiros em DIRPF (1)
+- A responsabilidade objetiva do Estado exige conduta estatal e nexo causal com o dano. Fraude praticada por estelionatários, sem participação de agentes públicos, e mero recebimento da declaração não geram dever de indenizar. — ApCiv 5001420-89.2016.4.03.6105, 15/03/2022 · Desprovido
+
+## Registro sindical; perda superveniente de interesse; cancelamento administrativo; nulidade da sentença (1)
+-  — ApCiv 5004210-12.2018.4.03.6126, 15/03/2022 · Outro
+
+## Embargos de declaração rejeitados; multa metrológica por vício de quantidade; responsabilidade do fabricante em grupo econômico (1)
+-  — ApCiv 5020648-08.2019.4.03.6182, 15/03/2022 · 
+
+## Tombamento IPHAN; mora administrativa; prazo para conclusão de procedimento (1)
+- Configura mora administrativa a paralisação injustificada e prolongada de processo de tombamento, autorizando fixação judicial de prazo para conclusão, sem interferência no mérito técnico. Processo extinto sem mérito quanto a procedimento já concluído, por perda superveniente de interesse.</tese>
+<parameter name="resultado">Parcialmente provido — ApelRemNec 5002343-53.2018.4.03.6103, 15/03/2022 · 
+
+## Litispendência entre mandados de segurança sobre edital de pregão (1)
+- Agravo de instrumento não conhecido por ausência de impugnação específica dos fundamentos da decisão recorrida. A decisão agravada seguiu o mesmo entendimento de outro mandado de segurança sobre a mesma cláusula. — AI 5005970-02.2022.4.03.0000, 11/03/2022 · Não conhecido
+
+## Inscrição em conselho de despachantes sem exigências não previstas em lei (1)
+- A Lei 10.602/2002 não fixou requisitos para o exercício da atividade de despachante documentalista. Exigências não previstas em lei violam o livre exercício profissional, conforme ADI 4.387. A remessa oficial não foi conhecida com base no artigo 496 do CPC. — RemNecCiv 5024699-46.2021.4.03.6100, 25/02/2022 · Não conhecido
+
+## Inscrição de despachante documentalista em conselho regional sem diploma ou curso (1)
+- Não se pode exigir qualificação não fixada em lei para o exercício da profissão de despachante documentalista. A Lei 10.602/2002 não fixou requisitos, e a ADI 4.387 afastou limites excessivos ao exercício da profissão. Remessa necessária não conhecida, com base no artigo 496, § 4º, do CPC.</tese>
+<parameter name="resultado">Não conhecido — RemNecCiv 5006394-14.2021.4.03.6100, 25/02/2022 · 
+
+## Restituição de valores de contrato de desenvolvimento de medicamentos com a CEME (1)
+- A dispensa de restituição depende de inviabilidade técnica ou econômica da exploração industrial da tecnologia, apurada em relatório específico da contratada. Inadimplemento da Administração não basta para afastar a obrigação sem rescisão judicial ou amigável. — ApCiv 5028254-76.2018.4.03.6100, 21/02/2022 · Desprovido
+
+## Pensão especial vitalícia a portador de hanseníase, internação compulsória não comprovada (1)
+-  — ApCiv 0003918-32.2016.4.03.6143, 18/02/2022 · 
+
+## Registro obrigatório em Conselho Regional de Administração por atividade básica (1)
+- A obrigatoriedade do registro profissional decorre da atividade básica exercida ou da natureza do serviço prestado, nos termos da Lei 6.839/1980. Consultoria em gestão empresarial, atividade descrita na Lei 4.769/1965, enseja o registro no Conselho Regional de Administração, mesmo havendo atividade secundária de holding.</tese>
+<parameter name="resultado">Desprovido — ApCiv 5004255-64.2018.4.03.6110, 18/02/2022 · 
+
+## Ação antecipatória de garantia com seguro-garantia para multa administrativa (1)
+- A aceitação de seguro-garantia para obstar restrições da inscrição e execução fiscal depende do integral cumprimento dos requisitos da Portaria PGF 440/2016. Apólice que condiciona à anuência da seguradora a incidência de outro índice de atualização monetária não é compatível com a norma e não é aceita.</tese>
+<parameter name="resultado">Desprovido — AI 5027084-65.2020.4.03.0000, 18/02/2022 · 
+
+## Baixa de CNPJ e restabelecimento de inscrição de empresa usada para blindagem patrimonial (1)
+-  — AI 5030225-92.2020.4.03.0000, 18/02/2022 · 
+
+## Estrangeiro com pedido de refúgio pendente. Pedido de residência permanente com documentação mitigada (1)
+- O pedido de refúgio assegura residência provisória até decisão final. A mitigação de requisitos concedida ao refugiado não se estende a outro pedido de residência permanente. Não há direito líquido e certo nesse caso. — ApelRemNec 5018240-96.2019.4.03.6100, 18/02/2022 · Provido
+
+## Embargos de declaração rejeitados sobre transferência de ativos de iluminação pública a municípios (1)
+-  — ApelRemNec 0001327-28.2014.4.03.6124, 18/02/2022 · 
+
+## Ação popular. Assentamentos do INCRA. Litispendência, perda de objeto e ressarcimento de créditos de instalação (1)
+- Havendo litispendência e perda de objeto, a extinção sem resolução de mérito é cabível. Não há lesão ao erário nem desvio de finalidade quando as notas fiscais comprovam a aquisição de bens e os contratos preveem ressarcimento pelos beneficiários. — RemNecCiv 0001495-15.2013.4.03.6108, 18/02/2022 · Desprovido
+
+## Estrangeiro com pedido de refúgio pendente; residência permanente sem documentação plena (1)
+- O pedido de refúgio assegura residência provisória até decisão final. Não cabe outro pedido de residência permanente com requisitos mitigados, pois o tratamento especial do refugiado se limita ao procedimento próprio. — ApelRemNec 5001726-34.2020.4.03.6100, 18/02/2022 · Provido
+
+## Mandado de segurança; infração ético-disciplinar; coisa julgada; apelação não conhecida (1)
+- Sentença fundada em dois fundamentos autônomos, cada um suficiente para a conclusão, exige que a apelação impugne ambos. Impugnação genérica, sem enfrentar a tese da autonomia das instâncias, não permite o contraste analítico necessário. — ApCiv 5006424-53.2020.4.03.6110, 18/02/2022 · Não conhecido
+
+## Embargos de declaração rejeitados; conselho de farmácia exige registro de transportadora de cargas e medicamentos (1)
+-  — ApelRemNec 5023816-07.2018.4.03.6100, 18/02/2022 · 
+
+## Conflito de competência. Auxílio emergencial. Natureza administrativa, não assistencial (1)
+-  — CCCiv 5003717-75.2021.4.03.0000, 16/02/2022 · Outro
+
+## Competência para mandado de segurança sobre auxílio emergencial (Lei 13.982/2020) (1)
+-  — CCCiv 5021992-09.2020.4.03.0000, 16/02/2022 · 
+
+## Mora administrativa em concessão de aposentadoria; prazo legal e duração razoável (1)
+- Não cabe remessa oficial em hipótese de julgamento monocrático nos termos do artigo 932 do CPC. A mora administrativa em observar prazo legal viola a razoável duração do processo, sendo a remessa não conhecida. — RemNecCiv 5013589-50.2021.4.03.6100, 10/02/2022 · Não conhecido
+
+## Registro em conselho de despachantes documentalistas sem diploma SSP (1)
+-  — RemNecCiv 5004816-16.2021.4.03.6100, 10/02/2022 · 
+
+## Mora administrativa em decidir pedido, remessa oficial em mandado de segurança (1)
+- Não cabe remessa oficial em casos do artigo 932 do CPC, por decisão monocrática do relator, quando a matéria é jurisprudência consolidada. A mora administrativa em decidir pedido, com violação da razoável duração do processo, é matéria pacificada.</tese>
+<parameter name="resultado">Não conhecido — RemNecCiv 5004380-97.2021.4.03.6119, 10/02/2022 · 
+
+## Cancelamento de registro em conselho profissional; analista de recursos humanos; atividade básica de administração (1)
+- O registro em conselho profissional é obrigatório apenas para quem exerce atividade básica ou presta serviços no campo de fiscalização do órgão. A mera seleção de pessoal não corresponde à atividade cumulativa de administração e seleção de pessoal. Fundamento autônomo não impugnado no agravo mantém a decisão.</tese>
+<parameter name="resultado">Desprovido — ApCiv 5000469-33.2019.4.03.6124, 07/02/2022 · 
+
+## Programa Mais Médicos. Renovação de médico intercambista cubano já radicado no país (1)
+-  — ApCiv 0001260-18.2017.4.03.6105, 07/02/2022 · 
+
+## Embargos de declaração rejeitados; ressarcimento à ANS por honorários de diretor fiscal (1)
+- Embargos de declaração não se prestam a rediscutir a causa; inexistindo omissão, contradição ou obscuridade, são rejeitados. A operadora arca com a remuneração do diretor fiscal, e a ANS só paga de forma excepcional, com ressarcimento posterior. — ApCiv 0001606-66.2018.4.03.6126, 07/02/2022 · Embargos rejeitados
+
+## Embargos à execução fiscal. Infração à legislação metrológica. Multa. Responsabilidade do fabricante e do grupo econômico (1)
+- O fabricante responde pelo produto até a entrega ao consumidor, inclusive por vícios de quantidade, de forma objetiva e solidária, ainda que a irregularidade ocorra em outra unidade do grupo econômico ou na cadeia de distribuição. Presumem-se legítimos e verídicos os atos da perícia administrativa, e eventual erro no quadro demonstrativo não anula a multa quando não há prova de prejuízo. — ApCiv 5002093-60.2019.4.03.6143, 07/02/2022 · Desprovido
+
+## Conselho regional de farmácia exige responsável técnico em dispensário de medicamentos de pequeno hospital (1)
+-  — ApelRemNec 5002160-73.2018.4.03.6106, 07/02/2022 · 
+
+## Auto de infração de trânsito; indicação de condutor; nulidade por falta de notificação (1)
+-  — ApCiv 5001732-35.2020.4.03.6005, 07/02/2022 · 
+
+## Multa por aferição periódica de cronotacógrafo; responsabilidade da arrendadora (1)
+- Na arrendamento mercantil, a responsabilidade pelo uso indevido do bem e por autuações administrativas é do arrendatário, titular da posse direta, e não da arrendadora proprietária. A sucumbência recursal é acrescida à verba fixada na origem.</tese>
+<parameter name="resultado">Desprovido — ApCiv 0007509-45.2017.4.03.6182, 07/02/2022 · 
+
+## Prescrição de crédito por receitas alternativas em contrato de permissão de malha ferroviária (1)
+-  — ApCiv 5008483-78.2019.4.03.6100, 07/02/2022 · 
+
+## Registro em conselho de administração para empresa de seleção e agenciamento de mão de obra (1)
+- O registro em conselho profissional só é obrigatório para quem exerce atividade básica ou presta serviços no campo de fiscalização do órgão. A mera seleção e agenciamento de mão de obra não se enquadra na atividade de administração e seleção de pessoal, exigida pela lei. — ApelRemNec 5017402-22.2020.4.03.6100, 07/02/2022 · Desprovido
+
+## Multa ANTT por transporte com RNTRC suspenso (1)
+- A presunção de legitimidade e veracidade do auto de infração prevalece sem prova idônea de ilegalidade, abuso ou desvio de finalidade. A infração decorre da suspensão do registro, e não da mera existência ou validade do certificado. — ApCiv 5020018-04.2019.4.03.6100, 07/02/2022 · Desprovido
+
+## Multas da ANTT anuladas em ação anterior; embargos à execução fiscal (1)
+- O trânsito em julgado da decisão que anulou as multas não é condição para o julgamento dos embargos. Subsistindo vícios que impedem a cobrança, a execução é inexigível. Honorários fixados sobre o valor da causa, com acréscimo recursal. — ApCiv 5015530-17.2020.4.03.6182, 07/02/2022 · Desprovido
+
+## Embargos à execução fiscal. Multa por infração à legislação metrológica. Responsabilidade do fabricante (1)
+- O fabricante responde pelo produto até a entrega ao consumidor, de forma objetiva e solidária, inclusive por vícios de quantidade decorrentes do transporte ou acondicionamento. A presunção de legitimidade do ato administrativo prevalece sem prova concreta em contrário. — ApCiv 5020648-08.2019.4.03.6182, 07/02/2022 · Desprovido
+
+## Conselho regional de farmácia exige responsável técnico em dispensário de medicamentos de pequena unidade hospitalar (1)
+-  — ApCiv 5003949-85.2019.4.03.6102, 07/02/2022 · 
+
+## Ressarcimento ao SUS por operadora de plano de saúde; ausência de cobertura; valor pelo IVR (1)
+-  — ApCiv 5024137-08.2019.4.03.6100, 07/02/2022 ·  · Tema 345/STF
+
+## Processo disciplinar OAB; representação administrativa; litisconsórcio passivo necessário (1)
+- Em impetração contra processo disciplinar originado de representação, o representante que recorreu da decisão tem interesse jurídico e deve integrar a lide como litisconsorte passivo necessário. Sem essa integração, a sentença é nula e deve ser anulada de ofício, com retorno dos autos à origem para citação.</tese>
+<parameter name="resultado">Outro — ApCiv 5026032-72.2017.4.03.6100, 07/02/2022 · 
+
+## Anuidade de conselho de química; fato gerador é o registro profissional (1)
+- Sob a vigência da Lei 12.514/2011, o fato gerador da anuidade é o registro profissional, independentemente da atividade básica exercida. A alegação de inscrição para obter ART não afasta a cobrança, e o cancelamento exige prova de requerimento administrativo. — ApCiv 5000885-10.2019.4.03.6121, 07/02/2022 · Desprovido
+
+## Taxa de serviço metrológico. Balança de uso interno. Fiscalização não obrigatória pelo INMETRO (1)
+- A cobrança da taxa de serviços metrológicos é indevida quando a balança tem uso apenas interno, sem finalidade comercial dirigida a terceiros. Nesse caso, o instrumento não está sujeito à fiscalização periódica do INMETRO. — ApCiv 0013231-29.2014.4.03.6000, 07/02/2022 · Desprovido
+
+## Mora administrativa em análise de pedido de benefício assistencial (1)
+- Há violação à razoável duração do processo e ao dever de decidir em prazo legal, o que autoriza a concessão da segurança. Remessa necessária não conhecida, nos termos do artigo 496, § 4º, CPC, por se tratar de caso decidível monocraticamente. — RemNecCiv 5003973-36.2021.4.03.6105, 01/02/2022 · Não conhecido

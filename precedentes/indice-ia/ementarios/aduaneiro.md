@@ -1,11 +1,31 @@
 # Ementário · Aduaneiro
 
-Gerado do índice dos julgados do Relator (78 julgados, 77 assuntos). Teses resumidas pelo modelo a partir da ementa: conferir no inteiro teor antes de citar.
+Gerado do índice dos julgados do Relator (106 julgados, 105 assuntos). Teses resumidas pelo modelo a partir da ementa: conferir no inteiro teor antes de citar.
 
 ## Perdimento de veículo transportador de mercadorias estrangeiras sem entrada regular; proprietário não condutor (2)
 - A pena de perdimento do veículo exige avaliação de aspectos objetivos e subjetivos, como boa-fé, reincidência e proporcionalidade. O proprietário responde se concorreu, ao menos com culpa, para a infração, e a desproporção de valores não é fator único para afastar o perdimento.</tese>
 <parameter name="resultado">Desprovido — ApCiv 5005031-30.2023.4.03.6000, 09/06/2026 · 
 - O proprietário que não comprova boa-fé responde pelo perdimento do veículo se concorreu, ao menos com culpa, para a infração do condutor. Não basta alegar desconhecimento sem prova mínima, e a pena observa a proporcionalidade entre o valor do veículo e o das mercadorias. — ApCiv 0003203-16.2016.4.03.6005, 09/06/2026 · Desprovido
+
+## Perdimento de veículo transportador com reserva de domínio; ausência de culpa do proprietário; conversão em indenização (1)
+-  — ApCiv 5000867-10.2023.4.03.6004, 07/12/2026 · 
+
+## Embargos de declaração. Perdimento de veículo usado como batedor em transporte de cigarros estrangeiros (1)
+- A responsabilização da proprietária não exige prova de ciência prévia dos antecedentes do condutor, podendo decorrer da apreciação conjunta das circunstâncias da cessão do veículo. Embargos não se prestam à rediscussão do mérito. — ApCiv 5000919-57.2019.4.03.6000, 30/11/2026 · Embargos rejeitados
+
+## Pena de perdimento de veículo; proprietária que entregou automóvel a intermediário para venda (1)
+- A pena de perdimento de veículo exige concorrência culposa do proprietário para a infração. A entrega do bem a intermediário, a retenção indevida e as providências prévias para recuperá-lo afastam essa responsabilidade. A boa-fé reconhecida também afasta o pagamento das despesas de apreensão, transporte e guarda.</tese>
+<parameter name="resultado">Desprovido — ApCiv 5001389-97.2024.4.03.6005, 30/11/2026 · 
+
+## Embargos de declaração. Perdimento de veículo transportador. Locadora culposa. Tutela provisória cassada (1)
+- Cassada a tutela provisória, a beneficiária responde pelos prejuízos da sua efetivação se não for possível restituir o bem. A locadora que não age com cautela mínima diante do histórico do locatário responde por culpa, e não de forma objetiva. Embargos rejeitados por rediscussão de prova. — ApCiv 5001999-40.2025.4.03.6002, 30/11/2026 · Embargos rejeitados
+
+## Perdimento de veículo transportador; responsabilidade culposa de empresa locadora; embargos de declaração rejeitados (1)
+- A locadora que não observa cautelas mínimas diante do histórico infracional do locatário responde culposamente pelo perdimento do veículo, sem necessidade de ciência formal prévia. A reforma da sentença revoga a tutela de liberação, e eventual recomposição de prejuízos fica para após o trânsito em julgado.</tese>
+<parameter name="resultado">Embargos rejeitados — ApCiv 5001473-64.2025.4.03.6005, 30/11/2026 · 
+
+## Embargos de declaração em acórdão de turma centralizada; declinação de competência à Turma Regional (1)
+- Embargos de declaração contra acórdão de turma centralizada não se enquadram na regra de redistribuição da Resolução 33/2025 da Presidência, que trata de primeiro julgamento. A Turma Regional não é competente e declina a competência à turma originária. — ApCiv 5008113-74.2020.4.03.6000, 30/11/2026 · Outro
 
 ## Perdimento de veículo van por transporte de mercadorias estrangeiras sem regular internação (1)
 -  — ApCiv 0001497-61.2017.4.03.6005, 26/10/2026 · 
@@ -253,3 +273,73 @@ Gerado do índice dos julgados do Relator (78 julgados, 77 assuntos). Teses resu
 
 ## Multa por prestação intempestiva de informações de carga no SISCOMEX (1)
 - A prestação de informações aduaneiras fora do prazo mínimo configura infração, mesmo quando apenas retificada a destempo. Não se exige dano material específico, e a denúncia espontânea não se aplica à própria ação extemporânea. — ApCiv 5002628-43.2018.4.03.6104, 27/08/2022 · Desprovido
+
+## Importação de obras de arte; adulteração de documento; pena de perdimento afastada (1)
+- A pena de perdimento por adulteração ou falsificação de documento exige dolo, que não se presume. Não comprovada fraude intencional, e sanado o erro com o recolhimento dos tributos, descabe o perdimento. — ApCiv 5014231-76.2019.4.03.6105, 11/07/2022 · Desprovido
+
+## Retenção de joias não declaradas em bagagem, com pena de perdimento (1)
+-  — ApCiv 5008037-60.2019.4.03.6105, 11/07/2022 · 
+
+## Suspensão cautelar de CNPJ em interposição fraudulenta no comércio exterior (1)
+- Não há previsão legal para suspender o CNPJ antes da conclusão do procedimento administrativo, nem a título cautelar ou por reincidência, sendo ilegal a norma regulamentar que previu essa suspensão. A declaração de inaptidão ao final do processo, porém, pode ser válida, pois houve contraditório e ampla defesa.</tese>
+<parameter name="resultado">Provido — ApCiv 5028066-78.2021.4.03.6100, 11/07/2022 · 
+
+## Embargos de declaração rejeitados; imposto de importação; extravio na origem; CDAs anuladas (1)
+- Embargos de declaração não servem para rediscutir o mérito sob alegação de error in judicando. Inexistindo omissão, contradição ou obscuridade, o acórdão embargado permanece como estava, e os elementos suscitados consideram-se incluídos para fins de prequestionamento. — ApCiv 5007659-28.2020.4.03.6119, 04/07/2022 · Embargos rejeitados
+
+## Remessa necessária em mandado de segurança sobre desembaraço aduaneiro; dispensa de recurso pela União (1)
+- Havendo manifestação expressa de desinteresse recursal da União, com base em dispensa de contestar e recorrer, a sentença não se sujeita ao duplo grau obrigatório. Remessa necessária não conhecida. — RemNecCiv 5003671-67.2018.4.03.6119, 23/06/2022 · Não conhecido
+
+## Taxa Siscomex. Majoração por portaria. Ilegalidade. Atualização limitada a índices oficiais (1)
+- A majoração da Taxa Siscomex por portaria ofende a legalidade tributária. Admite-se apenas a atualização dos valores em percentual não superior aos índices oficiais de correção monetária. — ApCiv 5017146-79.2020.4.03.6100, 15/06/2022 · Parcialmente provido
+
+## Taxa Siscomex; majoração por Portaria MF 257/2011; restituição de valores (1)
+- A majoração da Taxa Siscomex por portaria ofende a legalidade tributária. Admite-se apenas a atualização dos valores por índice oficial de correção monetária. — ApelRemNec 5003576-11.2020.4.03.6105, 13/06/2022 · Parcialmente provido
+
+## Veículo transportador de importação irregular; perdimento e alienação; perda de objeto; sucumbência (1)
+- Apelação interposta após o prazo de quinze dias úteis da publicação da sentença é intempestiva e não se conhece. Quando a falta de interesse de agir é originária, a causalidade atribui ao autor o ônus da verba honorária devida à ré que contestou. — ApCiv 0013541-98.2015.4.03.6000, 25/05/2022 · Parcialmente provido
+
+## Multa por informação inexata em declaração de importação; responsabilidade objetiva (1)
+- A infração à legislação tributária tem responsabilidade objetiva, independendo de dolo ou culpa. A multa observou os limites legais, de 1% do valor aduaneiro ou R$ 500,00 por mercadoria, com teto de 10% do valor total importado, e não é confiscatória. — ApCiv 5003335-85.2018.4.03.6144, 25/05/2022 · Desprovido
+
+## Habilitação no Siscomex. Revisão de estimativa para submodalidade ilimitada. Capacidade financeira em CDB (1)
+-  — ApelRemNec 5003452-77.2019.4.03.6100, 25/05/2022 · 
+
+## Mandado de segurança para prosseguimento de despacho aduaneiro; desembaraço superveniente (1)
+-  — AI 5012810-28.2022.4.03.0000, 24/05/2022 · 
+
+## Suspensão cautelar de CNPJ por interposição fraudulenta em comércio exterior (1)
+- A suspensão cautelar ou prévia do CNPJ, sem respaldo em lei e prevista apenas em instrução normativa, é ilegal. Essa ilegalidade não invalida a inaptidão cadastral declarada ao final do processo administrativo, quando não demonstrado prejuízo à defesa.</tese>
+<parameter name="resultado">Parcialmente provido — ApCiv 5014772-27.2019.4.03.6100, 09/05/2022 · 
+
+## Perdimento de caminhão e semirreboque por descaminho de pneus (1)
+- A pena de perdimento de veículo exige análise da boa-fé do proprietário, da habitualidade, da gravidade do ilícito e da proporcionalidade com o valor da carga. Quando o valor do veículo é muito superior ao da mercadoria, o perdimento não se aplica, mantendo-se a apreensão apenas da mercadoria.</tese>
+<parameter name="resultado">Provido — ApCiv 5000950-91.2021.4.03.6005, 25/03/2022 · 
+
+## Trânsito aduaneiro; extravio na origem; ausência de ingresso físico de mercadorias (1)
+-  — ApCiv 5007659-28.2020.4.03.6119, 25/03/2022 · 
+
+## Agravo de instrumento contra liminar em mandado de segurança sobre perdimento de mercadorias importadas (1)
+-  — AI 5007287-35.2022.4.03.0000, 22/03/2022 · 
+
+## Taxa SISCOMEX majorada por Portaria MF 257/2011; restituição e correção (1)
+- A majoração da Taxa de Utilização do SISCOMEX por ato infralegal ofende a legalidade tributária. Admite-se apenas a atualização dos valores em percentual não superior aos índices oficiais de correção monetária.</tese>
+<parameter name="resultado">Parcialmente provido — ApelRemNec 5005269-30.2020.4.03.6105, 21/03/2022 · 
+
+## Caução para liberação de mercadorias importadas; exigência válida (1)
+- É legítima a exigência de garantia dos tributos e multas da importação para liberação de mercadorias, com amparo em lei ordinária federal. Não se aplica a Súmula 323/STF por haver previsão legal expressa. — ApelRemNec 5002725-72.2020.4.03.6104, 21/02/2022 · Provido · Tema 1.042/STF
+
+## Embargos de declaração rejeitados; reclassificação tarifária, caução para desembaraço aduaneiro, perda de objeto (1)
+- Embargos de declaração não servem para rediscutir o mérito. A liminar cumprida não exaure o objeto da ação. O desembaraço obstado por reclassificação tarifária depende de caução ou garantia até a decisão definitiva na via administrativa. — ApCiv 5003158-76.2020.4.03.6104, 18/02/2022 · Embargos rejeitados
+
+## Imposto de importação, reduções temporárias de alíquota, MP 497/2010 convertida na Lei 12.350/2010 (1)
+- Alterações inseridas pelo Congresso na lei de conversão não produzem efeitos antes da sanção presidencial, conforme o artigo 62, § 12, da Constituição. O lançamento do imposto de importação rege-se pela lei vigente na data do fato gerador. — ApCiv 5003355-67.2017.4.03.6126, 07/02/2022 · Desprovido
+
+## Apreensão de rolamentos sem comprovação de importação regular; pena de perdimento (1)
+- Não comprovada a regular importação, as mercadorias de origem estrangeira sujeitam-se à pena de perdimento. Vínculos societários comuns e divergência entre notas e quantidades físicas reforçam a inidoneidade da documentação. — ApCiv 0000708-62.2017.4.03.6005, 07/02/2022 · Desprovido
+
+## Inclusão de frete e seguro internacionais no valor aduaneiro; apelação não conhecida por razões dissociadas (1)
+- O frete e o seguro internacionais integram o valor aduaneiro, conforme o artigo 20, II, do CTN e o artigo 77, I e III, do Decreto 6.759/2009. Apelação com razões dissociadas da sentença não é conhecida, e a sentença concessiva em mandado de segurança fica sujeita ao reexame necessário. — ApelRemNec 5013602-05.2019.4.03.6105, 07/02/2022 · Parcialmente provido
+
+## Reclassificação tributária e exigência de recolhimento ou caução para desembaraço aduaneiro (1)
+- É cabível a interrupção do despacho aduaneiro até o recolhimento de diferenças de tributos e multas decorrentes de reclassificação. Quando a pendência for apenas crédito em aberto da Administração, o procedimento pode ser concluído com simples garantia, nos termos da Portaria 389/1976 do Ministério da Fazenda. — ApCiv 5003158-76.2020.4.03.6104, 02/02/2022 · Provido

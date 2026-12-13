@@ -1,6 +1,6 @@
 # Ementário · Assistencial (BPC/LOAS)
 
-Gerado do índice dos julgados do Relator (277 julgados, 252 assuntos). Teses resumidas pelo modelo a partir da ementa: conferir no inteiro teor antes de citar.
+Gerado do índice dos julgados do Relator (312 julgados, 283 assuntos). Teses resumidas pelo modelo a partir da ementa: conferir no inteiro teor antes de citar.
 
 ## Mora administrativa na análise de benefício assistencial à pessoa com deficiência (6)
 - Configura-se mora ilegal quando o requerimento administrativo permanece sem apreciação além do prazo legal, sem motivo que justifique a demora. Viola a razoável duração do processo administrativo e os prazos da Lei 9.784/1999. — RemNecCiv 5000218-52.2026.4.03.6000, 21/07/2026 · Desprovido
@@ -17,6 +17,12 @@ Gerado do índice dos julgados do Relator (277 julgados, 252 assuntos). Teses re
 - Configura mora ilegal a ausência de apreciação de requerimento administrativo além do prazo legal, sem fundamento que justifique o atraso. Aplica-se o prazo de trinta dias do artigo 49 da Lei 9.784/1999. Remessa necessária desprovida, com decisão monocrática. — RemNecCiv 5000292-91.2026.4.03.6005, 17/06/2026 · Desprovido
 -  — RemNecCiv 5000323-42.2025.4.03.6007, 15/06/2026 · 
 - Configura mora ilegal a ausência de apreciação de requerimento administrativo após o prazo legal, sem motivo que a justifique. Confirmada a ordem para conclusão do processo em trinta dias. — RemNecCiv 5002269-55.2025.4.03.6005, 12/06/2026 · Desprovido
+
+## BPC à pessoa com deficiência; impedimento de longo prazo não comprovado (3)
+-  — ApCiv 5398432-36.2026.4.03.9999, 04/12/2026 · 
+- A concessão do BPC à pessoa com deficiência exige impedimento de longo prazo, com duração mínima de dois anos, e vulnerabilidade socioeconômica. Não comprovado o impedimento, fica prejudicado o exame da vulnerabilidade, pois os requisitos são cumulativos.</tese>
+<parameter name="resultado">Desprovido — ApCiv 5422894-57.2026.4.03.9999, 04/12/2026 · 
+-  — ApCiv 5301090-25.2026.4.03.9999, 26/10/2026 · 
 
 ## Mora do INSS em benefício assistencial; prazo para conclusão de requerimento (3)
 -  — RemNecCiv 5000360-41.2026.4.03.6005, 19/11/2026 · 
@@ -43,6 +49,14 @@ Gerado do índice dos julgados do Relator (277 julgados, 252 assuntos). Teses re
 - A ausência de apreciação do requerimento administrativo após o prazo legal caracteriza mora ilegal. Cabe ao impetrante a ordem para conclusão do processo administrativo. — RemNecCiv 5001676-26.2025.4.03.6005, 15/06/2026 · Desprovido
 -  — RemNecCiv 5007109-26.2025.4.03.6000, 12/06/2026 · 
 
+## BPC à pessoa com deficiência; impedimento de longo prazo não comprovado por laudo pericial (2)
+-  — ApCiv 5369730-80.2026.4.03.9999, 04/12/2026 · 
+- O benefício assistencial exige impedimento de longo prazo, além da miserabilidade. Laudo pericial judicial que afasta esse impedimento prevalece sobre estudo social, que não substitui avaliação médica. — ApCiv 5144049-92.2026.4.03.9999, 09/06/2026 · Desprovido
+
+## BPC à pessoa com deficiência; requisito socioeconômico não comprovado (2)
+-  — ApCiv 5453202-76.2026.4.03.9999, 04/12/2026 ·  · Tema 27/STF, Tema 185/STJ, Tema 312/STF, Tema 640/STJ, Tema 350/STF, Tema 660/STJ, Tema 1.105/STJ
+- A renda per capita familiar acima de um quarto do salário mínimo, sem despesas médicas ou assistenciais extraordinárias comprovadas e com estudo social indicando imóvel próprio em boas condições, não autoriza a concessão do benefício assistencial. Deficiência não se confunde com incapacidade total para o trabalho. — ApCiv 5445974-50.2026.4.03.9999, 04/12/2026 · Provido
+
 ## Mora do INSS em benefício assistencial; prazo para decisão em mandado de segurança (2)
 - Decorrido o prazo legal sem decisão administrativa e sem motivação razoável, configura-se mora ilegal e direito líquido e certo à tramitação administrativa nos prazos fixados. Remessa necessária desprovida. — RemNecCiv 5001212-65.2026.4.03.6005, 27/10/2026 · Desprovido
 - A demora da Administração em decidir requerimento de benefício, sem motivação razoável e além do prazo legal, configura mora ilegal e viola o direito líquido e certo à tramitação administrativa. Mantida a sentença que determinou a conclusão do procedimento em 20 dias. — RemNecCiv 5000857-64.2026.4.03.6002, 28/08/2026 · Desprovido
@@ -68,6 +82,91 @@ Gerado do índice dos julgados do Relator (277 julgados, 252 assuntos). Teses re
 ## Mora da Administração na análise de requerimento de benefício assistencial à pessoa com deficiência (2)
 - Configura mora ilegal a ausência de apreciação de requerimento administrativo após o prazo legal, sem fundamento que justifique a demora. Cabe ordem para conclusão do processo administrativo. — RemNecCiv 5000376-92.2026.4.03.6005, 29/06/2026 · Desprovido
 - A mora administrativa sem fundamento que justifique o atraso, além do prazo legal, configura ilegalidade. Cabe ao Poder Público concluir a análise dentro dos prazos fixados na lei. Remessa necessária desprovida. — RemNecCiv 5000084-19.2026.4.03.6002, 12/06/2026 · Desprovido
+
+## Embargos de declaração do INSS sobre consectários legais em BPC (1)
+-  — ApCiv 5256602-82.2026.4.03.9999, 07/12/2026 ·  · Tema 810/STF, Tema 1.419/STF, Tema 1.457/STF
+
+## BPC para pessoa com deficiência; impedimento de longo prazo sem incapacidade laboral (1)
+- A deficiência para o BPC não se confunde com incapacidade total e permanente para o trabalho ou para a vida independente. Preenchidos os requisitos da deficiência e da vulnerabilidade socioeconômica, o benefício é devido desde o requerimento administrativo. — ApCiv 5419277-89.2026.4.03.9999, 04/12/2026 · Provido
+
+## BPC à pessoa com deficiência; termo inicial na data da perícia judicial (1)
+- Requerimento administrativo não fixa o termo inicial quando as provas não demonstram o preenchimento dos requisitos naquela data. Laudo judicial com elementos suficientes dispensa nova perícia. Apelação desprovida, com majoração de honorários em 1%, observada a gratuidade da justiça. — ApCiv 5458707-48.2026.4.03.9999, 04/12/2026 · Desprovido
+
+## BPC à pessoa com deficiência; vulnerabilidade socioeconômica não comprovada (1)
+- A renda per capita acima de meio salário-mínimo não impede a análise de outros elementos objetivos de hipossuficiência. Despesas e moradia que não evidenciam privação afastam a concessão do benefício. — ApCiv 5434689-60.2026.4.03.9999, 04/12/2026 · Desprovido · STF, Tema 27, RE 567.985, STJ, Tema 185, STF, Tema 312, STJ, Tema 640, STF, Tema 350, STJ, Tema 660, STJ, Tema 1.105
+
+## BPC à pessoa com deficiência; impedimento de longo prazo não comprovado; perícia judicial (1)
+- O BPC à pessoa com deficiência exige impedimento de longo prazo que, em interação com barreiras, obstrua a participação plena e efetiva na sociedade. A falta de comprovação desse impedimento prejudica o requisito socioeconômico, pois os requisitos são cumulativos. — ApCiv 5434693-97.2026.4.03.9999, 04/12/2026 · Desprovido
+
+## BPC à pessoa com deficiência; vulnerabilidade social; despesas com saúde; DER (1)
+-  — ApCiv 5371839-67.2026.4.03.9999, 04/12/2026 · Provido
+
+## BPC para pessoa com deficiência; renda familiar alterada após requerimento (1)
+-  — ApCiv 5388914-22.2026.4.03.9999, 04/12/2026 ·  · Tema 27/STF, Tema 312/STF, Tema 185/STJ, Tema 640/STJ, Tema 660/STJ, Tema 350/STF, Tema 1105/STJ
+
+## BPC à pessoa com deficiência; visão monocular; renda familiar acima do limite (1)
+- A deficiência visual, por si só, não assegura o BPC. Não havendo impedimento de longo prazo nem vulnerabilidade social comprovados, e sendo cumulativos os requisitos, o benefício é indeferido. A ausência de perito especialista não invalida o laudo sem vício técnico demonstrado. — ApCiv 5430024-98.2026.4.03.9999, 04/12/2026 · Desprovido
+
+## BPC à pessoa com deficiência; impedimento de longo prazo; vulnerabilidade socioeconômica; renda familiar (1)
+- Impedimento de longo prazo se verifica pela análise conjunta da saúde e das barreiras sociais, educacionais e habitacionais, segundo o modelo biopsicossocial. O benefício recebido por idoso no núcleo familiar é excluído da renda, assim como o titular é excluído do divisor, o que demonstra vulnerabilidade. Benefício devido desde o requerimento administrativo. — ApCiv 5454785-96.2026.4.03.9999, 04/12/2026 · Provido · Tema 1.105/STJ
+
+## BPC à pessoa com deficiência; impedimento de longo prazo; termo inicial no requerimento administrativo (1)
+- A deficiência para o BPC não se confunde com incapacidade total e permanente para o trabalho, devendo ser aferida pela interação do impedimento com barreiras sociais. Comprovada a incapacidade já existente no requerimento administrativo, o benefício inicia-se nessa data. — ApCiv 5423121-47.2026.4.03.9999, 04/12/2026 · Parcialmente provido
+
+## BPC à pessoa com deficiência; visão monocular; impedimento de longo prazo; avaliação biopsicossocial (1)
+- A deficiência não se confunde com incapacidade total e permanente para o trabalho. A avaliação conjunta de elementos médicos e sociais pode caracterizar impedimento de longo prazo, mesmo sem incapacidade laboral. — ApelRemNec 5311764-62.2026.4.03.9999, 04/12/2026 · Desprovido
+
+## BPC à pessoa com deficiência; CNPJ ativo afasta miserabilidade (1)
+-  — ApCiv 5363968-83.2026.4.03.9999, 04/12/2026 · 
+
+## BPC à pessoa com deficiência; impedimento de longo prazo não comprovado; laudo pericial (1)
+-  — ApCiv 5452928-15.2026.4.03.9999, 04/12/2026 ·  · Tema 27/STF, Tema 185/STJ, Tema 312/STF, Tema 640/STJ, Tema 350/STF, Tema 660/STJ
+
+## BPC à pessoa com deficiência; impedimento de longo prazo; vulnerabilidade socioeconômica (1)
+-  — ApCiv 5420979-70.2026.4.03.9999, 04/12/2026 ·  · Tema 27/STF, Tema 185/STJ, Tema 312/STF, Tema 640/STJ, Tema 350/STF, Tema 660/STJ, Tema 1.105/STJ
+
+## BPC para pessoa com deficiência; impedimento de longo prazo; vulnerabilidade socioeconômica (1)
+-  — ApCiv 5333877-10.2026.4.03.9999, 04/12/2026 · 
+
+## BPC pessoa com deficiência; perícia sem especialização; impedimento de longo prazo não comprovado (1)
+-  — ApCiv 5371528-76.2026.4.03.9999, 04/12/2026 · 
+
+## BPC à pessoa com deficiência; ausência de impedimento de longo prazo; perícia judicial (1)
+- A concessão do BPC à pessoa com deficiência exige impedimento de longo prazo com obstrução à participação social e vulnerabilidade socioeconômica. Diagnósticos isolados não bastam quando o laudo judicial, produzido sob contraditório, não identifica limitação capaz de restringir a participação social. Ausência de especialização do perito não justifica nova perícia sem vício técnico demonstrado.</tese>
+<parameter name="resultado">Desprovido — ApCiv 5369752-41.2026.4.03.9999, 04/12/2026 · 
+
+## BPC à pessoa com deficiência; vulnerabilidade socioeconômica comprovada por estudo social (1)
+- O requisito socioeconômico não se limita ao critério objetivo de renda. Estudo social que aponte vulnerabilidade, somado à deficiência reconhecida e à ausência de renda própria, autoriza a concessão do benefício. — ApCiv 5434829-94.2026.4.03.9999, 04/12/2026 · Provido
+
+## BPC à pessoa com deficiência; menor representado pela avó guardiã; renda per capita e vulnerabilidade (1)
+- Deficiência de longo prazo com necessidade permanente de auxílio de terceiros e vulnerabilidade socioeconômica do núcleo familiar autorizam o BPC. A deficiência não se confunde com incapacidade total para o trabalho. O dever dos pais de sustento não afasta, por si só, a vulnerabilidade.</tese>
+<parameter name="resultado">Desprovido — ApCiv 5369866-77.2026.4.03.9999, 04/12/2026 ·  · Tema 27/STF
+
+## BPC à pessoa com deficiência; incapacidade temporária; impedimento de longo prazo; honorários sobre parcelas vencidas (1)
+-  — ApCiv 5319982-79.2026.4.03.9999, 04/12/2026 ·  · Tema 1.105/STJ
+
+## BPC à pessoa com deficiência; HIV; impedimento de longo prazo; vulnerabilidade socioeconômica (1)
+- A deficiência para o BPC não se confunde com incapacidade total e permanente para o trabalho. Avalia-se o impedimento de longo prazo em interação com barreiras sociais, e a renda per capita nula comprova a vulnerabilidade. Benefício devido desde o requerimento administrativo. — ApCiv 5423123-17.2026.4.03.9999, 04/12/2026 · Provido
+
+## BPC à pessoa com deficiência; impedimento de longo prazo não comprovado por laudo biopsicossocial (1)
+- A concessão do BPC à pessoa com deficiência exige impedimento de longo prazo e vulnerabilidade socioeconômica, cumulativamente. A existência de patologias, isoladamente, não comprova impedimento com repercussão suficiente sobre a participação social. Laudo judicial com contraditório, não infirmado por prova em sentido contrário, é suficiente, e fica dispensada a análise do requisito socioeconômico.</tese>
+<parameter name="resultado">Desprovido — ApCiv 5319970-65.2026.4.03.9999, 04/12/2026 · 
+
+## BPC à pessoa com deficiência; parcelas retroativas; perda superveniente do objeto (1)
+- O BPC exige o preenchimento cumulativo dos requisitos de deficiência e vulnerabilidade socioeconômica. Não comprovados os requisitos simultaneamente antes do início da incapacidade fixado em perícia, e concedido o benefício administrativamente, mantém-se a extinção do processo por perda superveniente do objeto.</tese>
+<parameter name="resultado">Desprovido — ApCiv 5415765-98.2026.4.03.9999, 04/12/2026 · 
+
+## BPC à pessoa com deficiência, termo inicial fixado na data do estudo social (1)
+-  — ApCiv 5388908-15.2026.4.03.9999, 04/12/2026 ·  · Tema 692/STJ, Tema 1.124/STJ
+
+## BPC à pessoa com deficiência; renda familiar superior ao limite legal (1)
+-  — ApCiv 5311657-18.2026.4.03.9999, 04/12/2026 ·  · Tema 27/STF, Tema 185/STJ, Tema 312/STF, Tema 640/STJ, Tema 350/STF, Tema 660/STJ
+
+## BPC suspenso por irregularidade cadastral; intimação por edital sem notificação pessoal (1)
+-  — ApCiv 5232836-97.2026.4.03.9999, 30/11/2026 ·  · Tema 810/STF, Tema 1.419/STF
+
+## Embargos de declaração. BPC à pessoa com deficiência. Exclusão do Bolsa Família da renda per capita (1)
+- Embargos de declaração não se prestam à rediscussão do mérito quando o acórdão enfrentou a questão à luz da norma vigente ao tempo do estudo social. Consectários fixados conforme a EC 113/2021 e a EC 136/2025. — ApCiv 5000731-22.2024.4.03.9999, 30/11/2026 · Embargos acolhidos · Tema 810/STF, Tema 1.419/STF
 
 ## Demora do INSS na análise de requerimento de BPC/LOAS (1)
 - Decorrido o prazo legal sem decisão administrativa e sem motivação razoável, configura-se mora ilegal da Administração. Cabe determinar a análise do requerimento. — RemNecCiv 5003128-52.2026.4.03.6000, 19/11/2026 · Desprovido
@@ -106,9 +205,6 @@ Gerado do índice dos julgados do Relator (277 julgados, 252 assuntos). Teses re
 ## BPC à pessoa com deficiência; impedimento de longo prazo; miserabilidade; concessão administrativa superveniente (1)
 - Impedimento de longo prazo pode ser reconhecido mesmo com laudo que aponta não haver deficiência, quando as limitações físicas afetam a participação social, e a miserabilidade fica comprovada pelo estudo social. A concessão administrativa posterior não afasta o interesse de agir quanto às parcelas anteriores à implantação do novo benefício, vedada a cumulação.</tese>
 <parameter name="resultado">Parcialmente provido — ApCiv 5289661-61.2026.4.03.9999, 26/10/2026 · 
-
-## BPC à pessoa com deficiência; impedimento de longo prazo não comprovado (1)
--  — ApCiv 5301090-25.2026.4.03.9999, 26/10/2026 · 
 
 ## Mandado de segurança contra ato do INSS na Justiça Estadual; incompetência absoluta; nulidade da sentença (1)
 - Compete à Justiça Federal processar e julgar mandado de segurança contra ato de autoridade federal, incluído dirigente de autarquia federal; a competência delegada do § 3º do artigo 109 não alcança esse writ. Reconhecida a incompetência absoluta, a sentença é anulada e os autos são remetidos ao juízo federal, sem aplicação da teoria da causa madura.</tese>
@@ -451,9 +547,6 @@ Gerado do índice dos julgados do Relator (277 julgados, 252 assuntos). Teses re
 
 ## Mora do INSS na análise de requerimento de benefício assistencial à pessoa com deficiência (1)
 - A falta de apreciação de requerimento administrativo além do prazo legal configura mora ilegal. Persiste o interesse de agir, mesmo após o cumprimento da ordem pelo INSS, quando a análise ocorreu só após a concessão da segurança. — RemNecCiv 5000028-14.2026.4.03.6704, 12/06/2026 · Desprovido
-
-## BPC à pessoa com deficiência; impedimento de longo prazo não comprovado por laudo pericial (1)
-- O benefício assistencial exige impedimento de longo prazo, além da miserabilidade. Laudo pericial judicial que afasta esse impedimento prevalece sobre estudo social, que não substitui avaliação médica. — ApCiv 5144049-92.2026.4.03.9999, 09/06/2026 · Desprovido
 
 ## BPC/LOAS pessoa com deficiência; impedimento de longo prazo não configurado; incapacidade temporária (1)
 - A incapacidade temporária, por si só, não caracteriza impedimento de longo prazo para fins assistenciais. Ausente esse requisito, não é necessário analisar o requisito socioeconômico, pois são cumulativos. — ApCiv 5145544-74.2026.4.03.9999, 09/06/2026 · Desprovido
@@ -821,3 +914,13 @@ Gerado do índice dos julgados do Relator (277 julgados, 252 assuntos). Teses re
 
 ## Multa por falta de farmacêutico em dispensário de medicamentos (1)
 - Dispensário de medicamentos em clínica ou pequena unidade hospitalar não está sujeito à exigência de farmacêutico durante o funcionamento. Aplica-se a Súmula 140/TFR e o precedente repetitivo do STJ. — ApCiv 0022945-44.2017.4.03.6182, 04/08/2022 · Desprovido
+
+## Mora administrativa em pedido de benefício assistencial à pessoa com deficiência (1)
+-  — RemNecCiv 5008806-57.2021.4.03.6183, 21/06/2022 · 
+
+## Estrangeiro com pedido de refúgio pleiteia autorização de residência sem documentação exigida (1)
+-  — ApelRemNec 5018240-96.2019.4.03.6100, 09/05/2022 · 
+
+## Ressarcimento ao SUS por operadora de plano de saúde; tabela TUNEP/IVR (1)
+- O ressarcimento ao SUS previsto no art. 32 da Lei 9.656/1998 é constitucional, com contraditório e ampla defesa no âmbito administrativo. Não ficou comprovado que a tabela TUNEP/IVR gerou valores acima da média praticada pelas operadoras.</tese>
+<parameter name="resultado">Desprovido — ApCiv 5024136-23.2019.4.03.6100, 18/02/2022 ·  · Tema 345/STF

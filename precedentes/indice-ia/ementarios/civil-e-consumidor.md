@@ -1,6 +1,6 @@
 # Ementário · Civil e consumidor
 
-Gerado do índice dos julgados do Relator (86 julgados, 77 assuntos). Teses resumidas pelo modelo a partir da ementa: conferir no inteiro teor antes de citar.
+Gerado do índice dos julgados do Relator (95 julgados, 84 assuntos). Teses resumidas pelo modelo a partir da ementa: conferir no inteiro teor antes de citar.
 
 ## Vícios de construção; prazo prescricional de pretensão indenizatória (4)
 - Não se aplica a decadência do CDC ou do Código Civil ao caso. A pretensão indenizatória por inadimplemento contratual sujeita-se a prazo prescricional de dez anos, contado da ciência do vício ou da recusa de reparação pelo responsável notificado. — AI 5013767-92.2023.4.03.0000, 15/09/2023 · Desprovido
@@ -10,6 +10,12 @@ Gerado do índice dos julgados do Relator (86 julgados, 77 assuntos). Teses resu
 <parameter name="resultado">Desprovido — AI 5013750-56.2023.4.03.0000, 31/08/2023 · 
 - Não se aplica a decadência do Código de Defesa do Consumidor ou do Código Civil ao caso. A pretensão indenizatória sujeita-se a prazo prescricional de dez anos por inadimplemento contratual, contado da ciência do vício pelo proprietário ou da recusa da reparação pelo responsável, após notificação.</tese>
 <parameter name="resultado">Desprovido — AI 5013418-89.2023.4.03.0000, 31/08/2023 · 
+
+## Atraso na entrega de imóvel do Minha Casa Minha Vida-Entidades; lucros cessantes e dano moral (3)
+-  — ApCiv 5001632-84.2023.4.03.6002, 07/12/2026 ·  · Tema 996/STJ
+- Dificuldades na execução da obra constituem fortuito interno e não excluem a responsabilidade pelo descumprimento do prazo de entrega. O atraso presume prejuízo por privação do uso do bem, e o atraso de cerca de um ano em moradia de baixa renda configura dano moral indenizável. — ApCiv 5000923-37.2023.4.03.6006, 07/12/2026 · Parcialmente provido · Tema 996/STJ, Tema 971/STJ
+- A CEF, atuando como agente operador do programa, responde pelo atraso na entrega. O prejuízo é presumido e os lucros cessantes são calculados pelo valor locatício de imóvel assemelhado. O atraso de quase três anos em moradia de baixa renda configura dano moral indenizável, sem redução do valor fixado.</tese>
+<parameter name="resultado">Desprovido — ApCiv 5001626-77.2023.4.03.6002, 07/12/2026 ·  · Tema 996/STJ
 
 ## Embargos de declaração rejeitados; prazo prescricional decenal em pretensão indenizatória por vícios de construção (3)
 -  — AI 5015123-25.2023.4.03.0000, 09/02/2024 · 
@@ -30,6 +36,23 @@ Gerado do índice dos julgados do Relator (86 julgados, 77 assuntos). Teses resu
 <parameter name="resultado">Desprovido — AI 5013543-57.2023.4.03.0000, 31/08/2023 · 
 - Não se aplica a decadência do CDC ou do Código Civil ao caso. A pretensão indenizatória por inadimplemento contratual prescreve em dez anos, contados da ciência do vício pelo proprietário ou da recusa da reparação pelo responsável notificado.</tese>
 <parameter name="resultado">Desprovido — AI 5013545-27.2023.4.03.0000, 31/08/2023 · 
+
+## Cobrança de expurgos inflacionários em caderneta de poupança, Planos Collor I e II, sem adesão ao acordo coletivo (1)
+- Nos Temas 284 e 285/STF, o direito às diferenças dos Planos Collor I e II depende de adesão ao acordo coletivo e seus aditamentos, inclusive em processos em curso. Sem adesão, impõe-se a improcedência do pedido. Honorários fixados por apreciação equitativa, com inversão da sucumbência.</tese>
+<parameter name="resultado">Provido — ApCiv 0006087-08.2008.4.03.6002, 07/12/2026 ·  · Tema 284/STF, Tema 285/STF
+
+## Atraso na entrega de imóvel do Minha Casa Minha Vida – Entidades (1)
+- A CEF, como agente operador do programa, responde pelo atraso na entrega. O prejuízo é presumido e os lucros cessantes seguem o valor locatício de imóvel assemelhado. Considerável atraso na entrega pode gerar dano moral indenizável, fixado com proporcionalidade.</tese>
+<parameter name="resultado">Parcialmente provido — ApCiv 5001034-33.2023.4.03.6002, 07/12/2026 ·  · Tema 996/STJ
+
+## Atraso na entrega de imóvel do Minha Casa Minha Vida – Entidades; legitimidade passiva da CEF (1)
+- A CEF, como agente operadora do programa, tem legitimidade passiva em ação por atraso na entrega de imóvel. A responsabilidade efetiva é questão de mérito, a ser apurada com o contrato e as provas, não cabendo indeferimento liminar. Processo retorna à origem. — ApCiv 5003000-31.2023.4.03.6002, 07/12/2026 · Provido
+
+## Anulação de leilão extrajudicial de imóvel em alienação fiduciária; indeferimento da inicial por descumprimento de emenda (1)
+-  — ApCiv 5001190-75.2024.4.03.6005, 07/12/2026 ·  · Tema 1.095/STJ, Tema 982/STF
+
+## Cobrança de expurgos inflacionários de poupança, Planos Collor I e II, sem adesão ao acordo (1)
+- O direito a diferenças de correção monetária pelos Planos Collor I e II depende de adesão ao acordo coletivo homologado na ADPF 165. Sem adesão, o pedido é julgado improcedente. Honorários, sob o CPC/1973, fixados por apreciação equitativa. — ApCiv 0000733-65.2009.4.03.6002, 07/12/2026 · Provido · Tema 284/STF, Tema 285/STF
 
 ## Arbitramento de honorários contratuais de advogado com remuneração condicionada ao êxito (1)
 - Na remuneração exclusivamente vinculada ao êxito, o resultado favorável é condição suspensiva do direito aos honorários, não cabendo arbitramento imediato enquanto pendentes as demandas. A rescisão unilateral pode autorizar o arbitramento apenas do trabalho realizado até a rescisão, se frustrar a condição.</tese>
@@ -269,3 +292,6 @@ Gerado do índice dos julgados do Relator (86 julgados, 77 assuntos). Teses resu
 
 ## Extravio de SEDEX pelos Correios; responsabilidade objetiva e dano moral in re ipsa (1)
 -  — ApCiv 5008742-80.2018.4.03.6109, 07/11/2022 · 
+
+## Homologação de acordo sobre expurgos inflacionários da poupança (1)
+- Homologa-se a transação celebrada entre as partes e resolve-se o mérito nos termos do art. 487, III, "b", do CPC. Recurso interposto fica prejudicado. Autos retornam ao juízo de origem para cumprimento do acordo. — ApCiv 0001288-88.2009.4.03.6000, 27/04/2022 · Prejudicado

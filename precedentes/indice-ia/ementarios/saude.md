@@ -1,6 +1,33 @@
 # Ementário · Saúde
 
-Gerado do índice dos julgados do Relator (53 julgados, 53 assuntos). Teses resumidas pelo modelo a partir da ementa: conferir no inteiro teor antes de citar.
+Gerado do índice dos julgados do Relator (87 julgados, 87 assuntos). Teses resumidas pelo modelo a partir da ementa: conferir no inteiro teor antes de citar.
+
+## Atraso na entrega de imóvel do Minha Casa Minha Vida-Entidades; lucros cessantes e dano moral (1)
+- Dificuldades na execução da obra constituem fortuito interno e não excluem a responsabilidade pelo descumprimento do prazo de entrega. O prejuízo do adquirente é presumido e atraso considerável em moradia de baixa renda gera dano moral indenizável. — ApCiv 5000908-68.2023.4.03.6006, 07/12/2026 · Parcialmente provido · Tema 996/STJ, Tema 971/STJ
+
+## Fornecimento de canabidiol (RSHO-BR 5000) não incorporado ao SUS, sem registro sanitário (1)
+- Não é possível fornecer medicamento sem registro sanitário sem a demonstração cumulativa de imprescindibilidade clínica, impossibilidade de substituição terapêutica e eficácia e segurança com base em evidências científicas. A autorização de importação excepcional não se confunde com o registro sanitário. Parecer desfavorável do NATJUS e ausência de prova dessas condições mantêm a improcedência.</tese>
+<parameter name="resultado">Desprovido — ApCiv 5001289-76.2023.4.03.6006, 07/12/2026 ·  · Tema 6/STF, Tema 500/STF, Tema 1.161/STF, Tema 1.234/STF
+
+## Programa Mais Médicos; indenizações dos artigos 19-A e 19-B; opção de recebimento; extensão por isonomia (1)
+- A Portaria SGTES/MS 169/2025 condiciona as indenizações a requerimento e fixa o momento da opção, cessando a omissão alegada. Não cabe ao Judiciário estender a indenização diferenciada a município não contemplado pelo ato normativo, sob fundamento de isonomia.</tese>
+<parameter name="resultado">Desprovido — ApCiv 5000097-49.2025.4.03.6003, 07/12/2026 · 
+
+## Fornecimento de medicamento oneroso; exclusão de Unimed e Estado do polo passivo após declínio de competência (1)
+- Não se concede tutela provisória de urgência sem a presença cumulativa da probabilidade do direito e do perigo de dano. Ausente um dos requisitos do artigo 300 do CPC, a tutela é inviável. Mantida a decisão que excluiu os demais réus do polo passivo. — AI 5000915-28.2026.4.03.0001, 07/12/2026 · Desprovido
+
+## Fornecimento de upadacitinibe a adolescente com dermatite atópica grave, incorporado ao SUS (1)
+- Incorporado o medicamento ao SUS, cabe verificar o enquadramento do paciente no protocolo clínico, afastando os requisitos excepcionais dos Temas 6 e 106. O custeio incumbe integralmente à União, com ressarcimento aos demais entes, e o valor de venda fica limitado ao teto do PMVG.</tese>
+<parameter name="resultado">Parcialmente provido — ApCiv 5004846-89.2023.4.03.6000, 30/11/2026 ·  · Tema 6/STF, Tema 106/STJ, Tema 1.234/STF, Tema 1.313/STJ, Tema 1.059/STJ
+
+## Fornecimento de medicamento oncológico de alto custo não incorporado ao SUS (1)
+-  — ApCiv 5000084-53.2026.4.03.6702, 30/11/2026 ·  · Tema 6/STF, Tema 1.234/STF, Tema 106/STJ, Tema 1.313/STJ
+
+## Plano de saúde em autogestão. Cirurgia fora da área e da rede credenciada em urgência (1)
+-  — ApCiv 5000596-26.2022.4.03.6201, 30/11/2026 · 
+
+## Fornecimento de medicamento oncológico; perda de objeto por sentença superveniente e falecimento do agravante (1)
+- Prolatada sentença que substitui a decisão provisória, o agravo de instrumento perde objeto. Ações de fornecimento de medicamentos têm natureza personalíssima e são intransmissíveis. — AI 5000193-91.2026.4.03.0001, 30/11/2026 · Prejudicado
 
 ## Fornecimento de água potável a comunidade indígena; legitimidade passiva da União (1)
 - A União responde pelo acesso à água potável de povos indígenas, por dever de financiar e gerir o Subsistema de Atenção à Saúde Indígena. A pendência de demarcação não afasta esse direito fundamental à vida e à saúde. A ordem judicial que fixa o resultado a ser alcançado, deixando à Administração a escolha dos meios, não viola a separação dos Poderes nem o Tema 698/STF. — ApCiv 5000863-35.2021.4.03.6006, 14/11/2026 · Desprovido · Tema 698/STF
@@ -20,6 +47,10 @@ Gerado do índice dos julgados do Relator (53 julgados, 53 assuntos). Teses resu
 ## Fornecimento de medicamento oncológico de alto custo; exigência de vínculo com CACON/UNACON (1)
 - A exigência de vínculo com CACON/UNACON ou de recusa formal dessas unidades excede os requisitos legais da petição inicial e os pressupostos processuais. A negativa administrativa específica quanto ao fármaco caracteriza o interesse de agir. Extinto o feito antes da citação e da instrução, a causa não está madura para julgamento imediato.</tese>
 <parameter name="resultado">Provido — ApCiv 5000130-42.2026.4.03.6702, 26/10/2026 ·  · Tema 6/STF, Tema 1.234/STF
+
+## Fornecimento de medicamento não incorporado ao SUS para acondroplasia (Vosoritida) (1)
+- A concessão judicial de medicamento registrado na Anvisa, mas não incorporado ao SUS, exige comprovação cumulativa dos requisitos fixados pelos Tribunais Superiores, com ênfase em eficácia, segurança e efetividade. Não se configura o requisito quando há nota técnica desfavorável e deliberação da Conitec pela não incorporação.</tese>
+<parameter name="resultado">Desprovido — ApCiv 5000198-26.2024.4.03.6002, 26/10/2026 ·  · Tema 6/STF, Tema 1.234/STF, Tema 106/STJ
 
 ## Agravo de instrumento contra tutela de urgência para medicamento oncológico; prejudicado por superveniência de sentença (1)
 -  — AI 5027123-52.2026.4.03.0000, 25/10/2026 · 
@@ -175,3 +206,88 @@ Gerado do índice dos julgados do Relator (53 julgados, 53 assuntos). Teses resu
 ## Fornecimento de medicamento de alto custo (alfaglicosidase) a paciente hipossuficiente com doença de Pompe (1)
 - Os entes públicos são solidariamente responsáveis pelo fornecimento de medicamento a paciente hipossuficiente, desde que comprovados laudo médico fundamentado, incapacidade financeira e registro na Anvisa. A ausência de perícia judicial não impõe anulação do processo quando o laudo médico particular é suficiente.</tese>
 <parameter name="resultado">Desprovido — ApCiv 5015444-35.2019.4.03.6100, 22/07/2022 ·  · Tema 793/STF, Tema 106/STJ
+
+## Remessa necessária não conhecida; União dispensa recurso por orientação administrativa; fornecimento de medicamento (1)
+- Havendo manifestação da AGU dispensando recurso com base em orientação administrativa vinculante, não se conhece da remessa necessária. A sentença fundada em entendimento coincidente com essa orientação escapa do duplo grau obrigatório. — RemNecCiv 0005390-03.2016.4.03.6100, 08/07/2022 · Não conhecido
+
+## Fornecimento de medicamento canabinoide sem registro na ANVISA; embargos de declaração rejeitados (1)
+- Não há vício sanável em embargos de declaração quando o acórdão enfrentou expressamente a questão e a discussão visa apenas rediscutir o mérito. A ANVISA permite a importação do produto por pessoa física, o que afasta a tese de indeferimento pela falta de registro.</tese>
+<parameter name="resultado">Embargos rejeitados — AI 5020375-77.2021.4.03.0000, 04/07/2022 ·  · Tema 106/STJ
+
+## Embargos à execução fiscal da ANS; quórum mínimo em julgamento administrativo de multa (1)
+- O julgamento administrativo não observou o quórum mínimo de três votos convergentes exigido pelo artigo 10, § 1º, da Lei 9.961/2000, pois diretores-adjuntos não podem substituir titulares na Diretoria Colegiada. Por isso a multa não pode ser validada.</tese>
+<parameter name="resultado">Desprovido — ApCiv 5021733-58.2021.4.03.6182, 03/06/2022 · 
+
+## Fornecimento de medicamento sem registro na Anvisa para doença rara (1)
+-  — ApelRemNec 5000160-84.2019.4.03.6100, 03/06/2022 ·  · Tema 500/STF, Tema 106/STJ
+
+## Fornecimento de medicamento e multa diária por descumprimento (1)
+- Não cabe multa diária no fornecimento de medicamento nas circunstâncias do caso. O agravo foi provido e o julgamento seguiu o de outro agravo conexo. — AI 5000732-36.2021.4.03.0000, 25/05/2022 · Provido
+
+## Fornecimento de medicamento de alto custo para atrofia muscular espinhal; requisitos do Tema 106 (1)
+- Presentes os requisitos do Tema 106 do STJ (laudo médico fundamentado, incapacidade financeira e registro na Anvisa), o Poder Público deve fornecer o medicamento. A exigência de perícia judicial não condiciona a tutela liminar. — AI 5004437-42.2021.4.03.0000, 25/05/2022 · Desprovido · Tema 106/STJ
+
+## Fornecimento de medicamento por tutela de urgência; multa diária (1)
+- Havendo incapacidade financeira comprovada por laudo médico, é devido o fornecimento do medicamento por tutela de urgência. A multa diária não é cabível no caso. — AI 5027793-03.2020.4.03.0000, 25/05/2022 · Parcialmente provido
+
+## Fornecimento de medicamentos de alto custo; tutela de urgência; multa diária afastada (1)
+- O Poder Público deve fornecer medicamento não incorporado ao SUS quando há laudo médico fundamentado, incapacidade financeira e registro na Anvisa. Não cabe multa diária quando o fornecimento ocorreu conforme os trâmites administrativos do sistema. — AI 5026205-58.2020.4.03.0000, 25/05/2022 · Parcialmente provido · Tema 106/STJ
+
+## Fornecimento de medicamentos e multa diária (1)
+- Não cabe multa diária no caso. O julgamento conjunto determina o translado do acórdão do outro agravo para prosseguimento nos autos de origem. — AI 5031388-10.2020.4.03.0000, 25/05/2022 · Provido
+
+## Embargos de declaração rejeitados; ressarcimento ao SUS por operadora de plano de saúde (1)
+-  — ApCiv 5003861-91.2017.4.03.6110, 09/05/2022 · 
+
+## Fornecimento de medicamento de alto custo sem substituto terapêutico comprovado (1)
+-  — AI 5007875-76.2021.4.03.0000, 25/03/2022 ·  · Tema 106/STJ
+
+## Fornecimento de medicamento de alto custo (burosumabe) incorporado ao SUS, com prazo para cumprimento (1)
+- Presentes laudo médico fundamentado, incapacidade financeira e registro na Anvisa, o Poder Público deve fornecer o medicamento. Diante da recente incorporação ao SUS e das dificuldades de aquisição, fixa-se prazo adicional de 60 dias, sem prejuízo de multa diária em caso de descumprimento injustificado.</tese>
+<parameter name="resultado">Provido — AI 5013784-02.2021.4.03.0000, 25/03/2022 ·  · Tema 106/STJ
+
+## Fornecimento de canabinoide sem registro na ANVISA por hipossuficiente (1)
+- A falta de registro na ANVISA não impede o fornecimento quando a agência admite a importação do medicamento e a paciente é hipossuficiente com necessidade atestada por laudo. Fica facultada a perícia periódica no SUS para reavaliar o tratamento. — AI 5020375-77.2021.4.03.0000, 25/03/2022 · Desprovido · Tema 106/STJ
+
+## Ressarcimento ao SUS por operadora de plano de saúde; prescrição quinquenal; atendimentos fora da área e em carência (1)
+- A cobrança de ressarcimento ao SUS prescreve em cinco anos, contados da notificação da decisão final no procedimento administrativo. Atendimentos de urgência ou emergência não se sujeitam à carência superior a 24 horas nem a limites territoriais, e a cobrança pela TUNEP não foi comprovada como superior à média de mercado.</tese>
+<parameter name="resultado">Desprovido — ApCiv 5007128-33.2019.4.03.6100, 25/03/2022 ·  · Tema 345/STF
+
+## Fornecimento de medicamento Translarna (atalureno) a paciente hipossuficiente com necessidade atestada em perícia (1)
+-  — ApelRemNec 0002192-37.2016.4.03.6106, 25/03/2022 ·  · Tema 106/STJ
+
+## Juízo de retratação. Lei 9.656/1998 em contratos anteriores à vigência (1)
+-  — ApCiv 0002880-79.2001.4.03.6120, 15/03/2022 ·  · Tema 123/STF
+
+## Ressarcimento ao SUS por operadora de plano de saúde; coisa julgada coletiva (1)
+- Nos planos de custo operacional, a operadora atua como intermediária e a coisa julgada coletiva aproveita à associada, por força da substituição processual sindical. O ressarcimento fica limitado ao valor que a operadora comprovadamente paga à sua rede, e a cobertura é obrigatória em casos de urgência ou emergência.</tese>
+<parameter name="resultado">Parcialmente provido — ApCiv 0006680-47.2016.4.03.6102, 21/02/2022 ·  · Tema 345/STF
+
+## Ressarcimento ao SUS por operadora de plano de saúde; excesso de cobrança pela tabela TUNEP/IVR (1)
+- O ressarcimento ao SUS previsto no artigo 32 da Lei 9.656/1998 é constitucional e independe da modalidade contratual. Cabe à operadora provar a inexistência do vínculo do beneficiário ou o excesso de cobrança, pois a AIH tem presunção de legitimidade. Não há cerceamento de defesa quando a controvérsia é de direito e a prova documental basta.</tese>
+<parameter name="resultado">Desprovido — ApCiv 5004439-10.2019.4.03.6102, 21/02/2022 ·  · Tema 345/STF
+
+## Ressarcimento ao SUS por operadora de plano de saúde; prescrição; exclusão de órtese (1)
+-  — ApCiv 5017353-49.2018.4.03.6100, 21/02/2022 ·  · Tema 345/STF
+
+## Embargos à execução fiscal de ressarcimento ao SUS por operadora de plano de saúde (1)
+-  — ApCiv 0058217-07.2014.4.03.6182, 18/02/2022 ·  · Tema 345/STF
+
+## Ressarcimento ao SUS por operadora de plano de saúde; prescrição quinquenal; excesso de cobrança TUNEP/IVR (1)
+- A cobrança de ressarcimento ao SUS sujeita-se ao prazo quinquenal do Decreto 20.910/1932, contado da notificação da decisão final. O ressarcimento é devido independentemente da modalidade contratada, e a presunção de legitimidade do ato administrativo só é afastada quando demonstrada a exclusão contratual do procedimento.</tese>
+<parameter name="resultado">Parcialmente provido — ApCiv 5003861-91.2017.4.03.6110, 18/02/2022 ·  · Tema 345/STF
+
+## Fornecimento de kit intubação pela União a hospital particular na pandemia de Covid-19 (1)
+- Em cenário de escassez nacional de medicamentos, não se justifica determinar o fornecimento prioritário a um único hospital, pois isso afronta a isonomia e prejudica a gestão nacional do SUS. A questão deve ser discutida em ação coletiva própria. — AI 5008242-03.2021.4.03.0000, 18/02/2022 · Provido
+
+## Embargos de declaração rejeitados; fornecimento de medicamento; extinção sem mérito por falecimento; honorários (1)
+- Embargos de declaração que apenas rediscutem o julgado são rejeitados. Os honorários fixados em 10% do valor da causa, no percentual mínimo da faixa legal, não são excessivos. A multa por embargos protelatórios foi afastada nesta primeira oportunidade, com advertência quanto à reiteração.</tese>
+<parameter name="resultado">Embargos rejeitados — ApCiv 5006791-10.2020.4.03.6100, 18/02/2022 · 
+
+## Multa ANS por rescisão unilateral por inadimplência de beneficiária menor (1)
+- A rescisão por inadimplência exige atraso superior a sessenta dias nos últimos doze meses e notificação em até cinquenta dias. A operadora que não observa o meio postal padrão, e não cientifica o responsável legal de menor, descumpre a norma e sujeita-se à multa, que foi reduzida conforme as circunstâncias do caso.</tese>
+<parameter name="resultado">Desprovido — ApCiv 5003169-70.2018.4.03.6106, 07/02/2022 · 
+
+## Fornecimento de insulina detemir por paciente diabética hipossuficiente (1)
+- O fornecimento de medicamento fora do SUS exige laudo fundamentado que demonstre a imprescindibilidade do fármaco e a ineficácia dos disponíveis, além da incapacidade financeira e do registro na Anvisa. Não comprovados os requisitos, o pedido é indeferido, sem prejuízo de nova demanda com provas adequadas.</tese>
+<parameter name="resultado">Desprovido — ApCiv 0001073-37.2008.4.03.6004, 07/02/2022 ·  · Tema 106/STJ

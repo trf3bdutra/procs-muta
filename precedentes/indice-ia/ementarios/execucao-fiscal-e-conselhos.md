@@ -1,6 +1,79 @@
 # Ementário · Execução fiscal e conselhos
 
-Gerado do índice dos julgados do Relator (1547 julgados, 1212 assuntos). Teses resumidas pelo modelo a partir da ementa: conferir no inteiro teor antes de citar.
+Gerado do índice dos julgados do Relator (2123 julgados, 1581 assuntos). Teses resumidas pelo modelo a partir da ementa: conferir no inteiro teor antes de citar.
+
+## Sobrestamento de execução fiscal de conselho profissional por valor mínimo, Lei 14.195/2021 (50)
+-  — AI 5033675-72.2022.4.03.0000, 27/03/2023 · Provido · Tema 696/STJ
+- A nova regra de valor mínimo para execuções de conselhos profissionais não se aplica às execuções ajuizadas antes da sua vigência. Aplica-se o precedente repetitivo que trata da aplicação da lei processual nova aos processos em curso. — AI 5031795-45.2022.4.03.0000, 15/03/2023 · Provido · Tema 696/STJ
+- A limitação de valor mínimo para execução fiscal de conselho profissional não se aplica a execuções propostas antes da vigência da nova lei, conforme o precedente repetitivo sobre aplicação da lei processual nova. Dá-se provimento ao agravo para regular processamento da execução. — AI 5000060-57.2023.4.03.0000, 09/01/2023 · Provido · Tema 696/STJ
+- A nova regra de valor mínimo para execução fiscal de conselhos profissionais não se aplica a execuções propostas antes de sua vigência, conforme o entendimento firmado em repetitivo sobre a redação anterior. Assim, a execução deve ter regular processamento. — AI 5032427-71.2022.4.03.0000, 06/12/2022 · Provido · Tema 696/STJ
+-  — AI 5031075-78.2022.4.03.0000, 21/11/2022 ·  · Tema 696/STJ
+- A regra que impõe valor mínimo para execução fiscal de conselho profissional não se aplica a execuções propostas antes de sua vigência, por se tratar de norma processual com aplicação imediata que respeita atos já praticados. Aplica-se a orientação firmada em recurso repetitivo sobre a inaplicabilidade do artigo 8º da Lei 12.514/2011 às ações em trâmite.</tese>
+<parameter name="resultado">Provido — AI 5030598-55.2022.4.03.0000, 11/11/2022 ·  · Tema 696/STJ
+-  — AI 5026403-61.2021.4.03.0000, 23/09/2022 ·  · Tema 696/STJ
+-  — AI 5021180-93.2022.4.03.0000, 21/09/2022 ·  · Tema 696/STJ
+- A lei processual nova não se aplica às execuções ajuizadas antes de sua vigência, conforme o entendimento firmado em repetitivo sobre o artigo 8º da Lei 12.514/2011. Por isso, deve-se dar regular processamento à execução fiscal sobrestada. — AI 5022712-05.2022.4.03.0000, 25/08/2022 · Provido · Tema 696/STJ
+- A tese do Tema 696 do STJ, firmada no REsp 1.404.796, afasta a aplicação de limite mínimo de cobrança de conselhos às execuções propostas antes da vigência da norma. Recurso negado por decisão monocrática com base no artigo 932 do CPC. — AI 5020577-20.2022.4.03.0000, 04/08/2022 · Desprovido · Tema 696/STJ
+- A nova regra de valor mínimo para execução de dívidas de conselhos profissionais não se aplica a execuções propostas antes da sua vigência, conforme a tese firmada em repetitivo sobre a lei anterior. Agravo provido para regular processamento da execução. — AI 5020504-48.2022.4.03.0000, 04/08/2022 · Provido · Tema 696/STJ
+- A regra do artigo 8º da Lei 12.514/2011 não se aplica às execuções propostas antes de sua vigência, conforme o precedente repetitivo sobre a matéria. Por isso, dá-se provimento ao agravo para o regular processamento da execução.</tese>
+<parameter name="resultado">Provido — AI 5020546-97.2022.4.03.0000, 04/08/2022 ·  · Tema 696/STJ
+-  — AI 5020730-53.2022.4.03.0000, 04/08/2022 ·  · Tema 696/STJ
+- A lei processual nova não se aplica às execuções fiscais já em curso, conforme o precedente repetitivo sobre o art. 8º da Lei 12.514/2011. Dá-se provimento ao agravo para regular processamento da execução. — AI 5023771-62.2021.4.03.0000, 01/08/2022 · Provido · Tema 696/STJ
+- A lei processual nova não se aplica às execuções já em curso, conforme a tese firmada em repetitivo sobre o artigo 8º da Lei 12.514/2011. Agravo provido para regular processamento da execução fiscal. — AI 5023779-39.2021.4.03.0000, 01/08/2022 · Provido · Tema 696/STJ
+- A nova regra de valor mínimo para execução de dívidas de conselhos profissionais não se aplica às execuções já propostas antes de sua vigência, conforme a tese fixada no tema repetitivo anterior. Dá-se provimento ao agravo para processar a execução fiscal. — AI 5024749-39.2021.4.03.0000, 01/08/2022 · Provido · Tema 696/STJ
+- A nova regra de valor mínimo para execução fiscal de conselho profissional não se aplica a execuções ajuizadas antes de sua vigência, conforme a tese firmada em repetitivo sobre a norma anterior. O recurso foi julgado monocraticamente, com fundamento no artigo 932 do CPC, por se tratar de tese já pacificada.</tese>
+<parameter name="resultado">Desprovido — AI 5019845-39.2022.4.03.0000, 25/07/2022 ·  · Tema 696/STJ
+-  — AI 5016556-98.2022.4.03.0000, 29/06/2022 ·  · Tema 696/STJ
+-  — AI 5016519-71.2022.4.03.0000, 28/06/2022 ·  · Tema 696/STJ
+-  — AI 5016561-23.2022.4.03.0000, 28/06/2022 ·  · Tema 696/STJ
+-  — AI 5016770-89.2022.4.03.0000, 28/06/2022 ·  · Tema 696/STJ
+- A questão da aplicação da lei processual nova a processos em curso já foi decidida pelo STJ em repetitivo, que afastou a aplicação do artigo 8º da Lei 12.514/2011 às execuções propostas antes de sua vigência. Aplica-se o entendimento firmado pela Corte Superior, com provimento do agravo para regular processamento da execução.</tese>
+<parameter name="resultado">Provido — AI 5016056-32.2022.4.03.0000, 27/06/2022 ·  · Tema 696/STJ
+- A questão da aplicação da lei processual nova a processos em curso já foi decidida pelo STJ em repetitivo, que afastou a aplicação do art. 8º da Lei 12.514/2011 às execuções propostas antes de sua vigência. Aplica-se o precedente para dar regular processamento à execução. — AI 5016068-46.2022.4.03.0000, 27/06/2022 · Provido · Tema 696/STJ
+-  — AI 5014823-97.2022.4.03.0000, 13/06/2022 ·  · Tema 696/STJ
+-  — AI 5024400-36.2021.4.03.0000, 08/06/2022 ·  · Tema 696/STJ
+-  — AI 5013817-55.2022.4.03.0000, 06/06/2022 ·  · Tema 696/STJ
+-  — AI 5014347-59.2022.4.03.0000, 06/06/2022 ·  · Tema 696/STJ
+-  — AI 5014350-14.2022.4.03.0000, 06/06/2022 ·  · Tema 696/STJ
+- A lei processual nova não se aplica às execuções já em curso, conforme a tese firmada pelo STJ no Tema 696. Por isso, o sobrestamento e o arquivamento sem baixa com base no novo § 2º do artigo 8º não podem ser mantidos. — AI 5012163-33.2022.4.03.0000, 24/05/2022 · Provido · Tema 696/STJ
+- Não se aplica o art. 8º da Lei 12.514/2011 às execuções propostas antes de sua entrada em vigor, conforme o precedente repetitivo sobre a mesma norma. Recurso provido para regular processamento da execução. — AI 5011178-64.2022.4.03.0000, 05/05/2022 · Provido · Tema 696/STJ
+- … e mais 20 julgados.
+
+## Execução fiscal de conselho profissional; valor mínimo; Lei 14.195/2021; aplicação a processos em curso (37)
+-  — AI 5008324-63.2023.4.03.0000, 10/04/2023 ·  · Tema 696/STJ
+- A lei processual nova não se aplica às execuções já em curso, conforme tese firmada em repetitivo sobre o artigo 8º da Lei 12.514/2011. Execução fiscal de conselho deve prosseguir, com provimento do agravo. — AI 5008315-04.2023.4.03.0000, 10/04/2023 · Provido · Tema 696/STJ
+- A nova regra de valor mínimo para execução fiscal de conselhos não se aplica a execuções ajuizadas antes da sua vigência, conforme a Tese 696/STJ. Dá-se provimento ao agravo para regular processamento da execução. — AI 5002111-41.2023.4.03.0000, 08/02/2023 · Provido · Tema 696/STJ
+- A regra do artigo 8º da Lei 12.514/2011 não se aplica às execuções propostas antes de sua vigência, conforme a Tese 696 do STJ. Assim, a execução deve ter regular processamento.</tese>
+<parameter name="resultado">Provido — AI 5001518-12.2023.4.03.0000, 08/02/2023 ·  · Tema 696/STJ
+- A regra do artigo 8º da Lei 12.514/2011 não se aplica às execuções propostas antes de sua entrada em vigor, conforme tese firmada em repetitivo. Dá-se provimento ao agravo para regular processamento da execução. — AI 5031643-94.2022.4.03.0000, 30/11/2022 · Provido · Tema 696/STJ
+- A nova regra de valor mínimo para execução fiscal de conselho profissional não se aplica a execuções já em curso, conforme a tese firmada em repetitivo sobre a norma anterior. Provido o agravo para regular processamento da execução. — AI 5031638-72.2022.4.03.0000, 30/11/2022 · Provido · Tema 696/STJ
+- A nova regra do artigo 8º da Lei 12.514/2011 não se aplica às execuções propostas antes da sua vigência, conforme precedente repetitivo sobre a aplicação da lei processual nova. Dá-se provimento ao agravo para regular processamento da execução. — AI 5030563-95.2022.4.03.0000, 11/11/2022 · Provido · Tema 696/STJ
+- A lei processual nova não se aplica a execuções fiscais já em curso, conforme entendimento do STJ no tema repetitivo 696. O sobrestamento e arquivamento sem baixa com base no novo limite de valor não se aplica ao feito anterior à nova lei. — AI 5029742-91.2022.4.03.0000, 11/11/2022 · Provido · Tema 696/STJ
+-  — AI 5030021-77.2022.4.03.0000, 11/11/2022 ·  · Tema 696/STJ
+-  — AI 5028554-63.2022.4.03.0000, 19/10/2022 ·  · Tema 696/STJ
+- A nova regra sobre valor mínimo não se aplica a execuções fiscais ajuizadas antes da Lei 14.195/2021, conforme a orientação do repetitivo sobre a aplicação da lei processual nova a processos em curso. Dá-se provimento ao agravo para regular processamento da execução.</tese>
+<parameter name="resultado">Provido — AI 5027066-73.2022.4.03.0000, 14/10/2022 ·  · Tema 696/STJ
+- A nova regra de valor mínimo não se aplica a execuções ajuizadas antes de sua vigência, conforme a tese firmada pelo STJ em repetitivo sobre a aplicação de norma processual a processos em curso. Deu-se provimento ao agravo para regular processamento da execução. — AI 5023354-12.2021.4.03.0000, 07/10/2022 · Provido · Tema 696/STJ
+-  — AI 5026408-49.2022.4.03.0000, 03/10/2022 ·  · Tema 696/STJ
+- A nova regra de valor mínimo para execuções de conselhos profissionais não se aplica às execuções ajuizadas antes de sua vigência, conforme a tese firmada pelo STJ sobre norma processual. Dá-se provimento ao agravo para regular processamento da execução. — AI 5025490-45.2022.4.03.0000, 21/09/2022 · Provido · Tema 696/STJ
+- A norma do art. 8º da Lei 12.514/2011 não se aplica às execuções propostas antes de sua vigência, conforme entendimento firmado em repetitivo. Assim, a execução deve ter regular processamento. — AI 5023391-05.2022.4.03.0000, 31/08/2022 · Provido · Tema 696/STJ
+-  — AI 5018975-91.2022.4.03.0000, 22/07/2022 ·  · Tema 696/STJ
+-  — AI 5019416-72.2022.4.03.0000, 22/07/2022 · Provido · Tema 696/STJ
+- A lei processual nova não se aplica a execuções fiscais já em curso, conforme o Tema 696/STJ. Assim, o valor mínimo da nova redação não justifica o sobrestamento da execução ajuizada antes da alteração legislativa. — AI 5017859-50.2022.4.03.0000, 08/07/2022 · Provido · Tema 696/STJ
+-  — AI 5003713-04.2022.4.03.0000, 30/05/2022 ·  · Tema 696/STJ
+-  — AI 5013119-49.2022.4.03.0000, 30/05/2022 ·  · Tema 696/STJ
+- A norma processual sobre valor mínimo para execução de conselho profissional não se aplica a execuções propostas antes de sua vigência, conforme tese firmada em repetitivo. Agravo provido para regular processamento da execução. — AI 5024732-03.2021.4.03.0000, 30/05/2022 · Provido
+- A regra do art. 8º da Lei 12.514/2011 não se aplica às execuções ajuizadas antes de sua entrada em vigor, conforme a tese firmada pelo STJ em repetitivo. Assim, a execução deve ter regular processamento. — AI 5012493-30.2022.4.03.0000, 25/05/2022 · Provido · Tema 696/STJ
+-  — AI 5011588-25.2022.4.03.0000, 17/05/2022 ·  · Tema 696/STJ
+- A nova regra de valor mínimo para execução fiscal de conselho profissional não se aplica a execuções já em trâmite, conforme o precedente repetitivo sobre a lei anterior. Dá-se provimento ao agravo para regular processamento da execução. — AI 5024105-96.2021.4.03.0000, 09/05/2022 · Provido · Tema 696/STJ
+-  — AI 5010908-40.2022.4.03.0000, 04/05/2022 ·  · Tema 696/STJ
+-  — AI 5010168-82.2022.4.03.0000, 26/04/2022 ·  · Tema 696/STJ
+- A norma processual nova não se aplica às execuções propostas antes de sua vigência, conforme precedente repetitivo sobre a redação original do artigo 8º. Dá-se provimento ao agravo para que a execução tenha regular processamento.</tese>
+<parameter name="resultado">Provido — AI 5026367-19.2021.4.03.0000, 26/04/2022 ·  · Tema 696/STJ
+- A norma que fixa valor mínimo para execução fiscal de conselho profissional não se aplica a execuções ajuizadas antes de sua vigência. Aplica-se o entendimento firmado no Tema 696 do STJ, com base no princípio tempus regit actum. — AI 5026930-13.2021.4.03.0000, 26/04/2022 · Provido · Tema 696/STJ
+- A lei processual nova não se aplica a execuções fiscais já em curso, conforme o precedente repetitivo sobre o artigo 8º da Lei 12.514/2011. Por isso, a execução deve ter regular processamento. — AI 5026896-38.2021.4.03.0000, 25/04/2022 · Provido · Tema 696/STJ
+-  — AI 5026331-74.2021.4.03.0000, 25/04/2022 ·  · Tema 696/STJ
+- … e mais 7 julgados.
 
 ## Anuidades de conselho profissional; valor mínimo para execução fiscal; Lei 14.195/2021 (31)
 -  — AI 5022720-79.2022.4.03.0000, 23/03/2023 ·  · Tema 696/STJ
@@ -46,6 +119,76 @@ Gerado do índice dos julgados do Relator (1547 julgados, 1212 assuntos). Teses 
 - A vedação de execução de dívidas de valor inferior ao mínimo legal é constitucional, pois apenas delimita a oportunidade de exercer a pretensão. Não se aplica a execuções ajuizadas antes da vigência da nova lei, e o arquivamento sem baixa não pode ser determinado com base no novo valor. — AI 5023946-22.2022.4.03.0000, 19/12/2022 · Parcialmente provido
 - A vedação de execução de valor mínimo é constitucional e não extingue o direito de ação, apenas delimita sua oportunidade. Não se aplica a execuções fiscais ajuizadas antes da vigência da nova lei, nem seu arquivamento sem baixa. — AI 5018040-51.2022.4.03.0000, 19/12/2022 · Parcialmente provido
 - … e mais 1 julgados.
+
+## Sobrestamento de execução fiscal de conselho profissional por valor mínimo; Lei 14.195/2021 (26)
+-  — AI 5023387-65.2022.4.03.0000, 01/09/2022 ·  · Tema 696/STJ
+-  — AI 5020556-44.2022.4.03.0000, 04/08/2022 ·  · Tema 696/STJ
+-  — AI 5020552-07.2022.4.03.0000, 04/08/2022 ·  · Tema 696/STJ
+-  — AI 5023399-16.2021.4.03.0000, 19/07/2022 · Provido · Tema 696/STJ
+-  — AI 5023322-07.2021.4.03.0000, 29/06/2022 ·  · Tema 696/STJ
+-  — AI 5016521-41.2022.4.03.0000, 28/06/2022 ·  · Tema 696/STJ
+-  — AI 5015483-91.2022.4.03.0000, 21/06/2022 ·  · Tema 696/STJ
+-  — AI 5015115-82.2022.4.03.0000, 13/06/2022 ·  · Tema 696/STJ
+-  — AI 5014796-17.2022.4.03.0000, 13/06/2022 ·  · Tema 696/STJ
+-  — AI 5014367-50.2022.4.03.0000, 06/06/2022 ·  · Tema 696/STJ
+-  — AI 5003373-60.2022.4.03.0000, 25/04/2022 ·  · Tema 696/STJ
+-  — AI 5025709-92.2021.4.03.0000, 25/04/2022 ·  · Tema 696/STJ
+-  — AI 5006100-89.2022.4.03.0000, 12/04/2022 ·  · Tema 696/STJ
+-  — AI 5007608-70.2022.4.03.0000, 29/03/2022 ·  · Tema 696/STJ
+-  — AI 5002629-65.2022.4.03.0000, 23/02/2022 ·  · Tema 696/STJ
+-  — AI 5002651-26.2022.4.03.0000, 23/02/2022 ·  · Tema 696/STJ
+-  — AI 5003607-42.2022.4.03.0000, 23/02/2022 ·  · Tema 696/STJ
+-  — AI 5004482-12.2022.4.03.0000, 23/02/2022 ·  · Tema 696/STJ
+-  — AI 5004469-13.2022.4.03.0000, 23/02/2022 ·  · Tema 696/STJ
+- A nova regra do artigo 8º da Lei 12.514/2011 não se aplica às execuções fiscais propostas antes de sua vigência, conforme a tese firmada no tema repetitivo. Dá-se provimento ao agravo para regular processamento da execução. — AI 5003382-22.2022.4.03.0000, 23/02/2022 · Provido · Tema 696/STJ
+- A nova regra de valor mínimo para execução fiscal de conselho profissional não se aplica às execuções propostas antes da sua vigência, conforme a tese firmada em repetitivo. Assim, a execução deve ter regular processamento. — AI 5003331-11.2022.4.03.0000, 23/02/2022 · Provido · Tema 696/STJ
+-  — AI 5003984-13.2022.4.03.0000, 23/02/2022 ·  · Tema 696/STJ
+-  — AI 5003724-33.2022.4.03.0000, 23/02/2022 ·  · Tema 696/STJ
+-  — AI 5004432-83.2022.4.03.0000, 23/02/2022 ·  · Tema 696/STJ
+- A limitação de valor mínimo para execução fiscal de conselhos profissionais não se aplica às execuções propostas antes da vigência da norma, conforme a tese firmada no repetitivo. Dá-se provimento ao agravo para regular processamento da execução. — AI 5004399-93.2022.4.03.0000, 23/02/2022 · Provido · Tema 696/STJ
+-  — AI 5003626-48.2022.4.03.0000, 23/02/2022 ·  · Tema 696/STJ
+
+## Sobrestamento de execução fiscal de conselho profissional por valor mínimo (19)
+-  — AI 5006896-46.2023.4.03.0000, 21/03/2023 ·  · Tema 696/STJ
+-  — AI 5006905-08.2023.4.03.0000, 21/03/2023 ·  · Tema 696/STJ
+-  — AI 5034121-75.2022.4.03.0000, 11/01/2023 ·  · Tema 696/STJ
+-  — AI 5031069-71.2022.4.03.0000, 21/11/2022 · 
+-  — AI 5030624-53.2022.4.03.0000, 17/11/2022 ·  · Tema 696/STJ
+- A lei processual nova não se aplica às execuções fiscais já em curso, conforme a tese firmada no rito repetitivo sobre o artigo 8º da Lei 12.514/2011. Por isso, a execução deve ter regular processamento. — AI 5026394-65.2022.4.03.0000, 03/10/2022 · Provido · Tema 696/STJ
+-  — AI 5022676-60.2022.4.03.0000, 25/08/2022 · 
+-  — AI 5022721-64.2022.4.03.0000, 25/08/2022 ·  · Tema 696/STJ
+-  — AI 5016623-63.2022.4.03.0000, 28/06/2022 ·  · Tema 696/STJ
+-  — AI 5012447-41.2022.4.03.0000, 24/05/2022 ·  · Tema 696/STJ
+-  — AI 5026302-24.2021.4.03.0000, 12/05/2022 ·  · Tema 696/STJ
+-  — AI 5025741-97.2021.4.03.0000, 25/04/2022 · Provido · Tema 696/STJ
+-  — AI 5006195-22.2022.4.03.0000, 20/04/2022 ·  · Tema 696/STJ
+-  — AI 5006715-79.2022.4.03.0000, 29/03/2022 ·  · Tema 696/STJ
+-  — AI 5025480-35.2021.4.03.0000, 29/03/2022 ·  · Tema 696/STJ
+-  — AI 5006516-57.2022.4.03.0000, 29/03/2022 ·  · Tema 696/STJ
+-  — AI 5006439-48.2022.4.03.0000, 29/03/2022 ·  · Tema 696/STJ
+-  — AI 5006521-79.2022.4.03.0000, 29/03/2022 ·  · Tema 696/STJ
+-  — AI 5006435-11.2022.4.03.0000, 29/03/2022 ·  · Tema 696/STJ
+
+## Sobrestamento de execução fiscal de conselho profissional por valor inferior ao mínimo legal (19)
+- A nova redação do art. 8º da Lei 12.514/2011 não se aplica às execuções ajuizadas antes da Lei 14.195/2021, conforme a tese firmada no REsp 1.404.796 para a lei anterior. Provido o agravo para regular processamento da execução. — AI 5028884-60.2022.4.03.0000, 16/01/2023 · Provido
+-  — AI 5028672-39.2022.4.03.0000, 21/10/2022 ·  · Tema 696/STJ
+- A nova regra de valor mínimo para execução de dívidas de conselhos profissionais não se aplica às execuções propostas antes de sua vigência, conforme a tese firmada em repetitivo. Por isso, a execução deve ter regular processamento. — AI 5026239-62.2022.4.03.0000, 06/10/2022 · Provido · Tema 696/STJ
+-  — AI 5024727-44.2022.4.03.0000, 21/09/2022 ·  · Tema 696/STJ
+-  — AI 5022524-12.2022.4.03.0000, 24/08/2022 ·  · Tema 696/STJ
+-  — AI 5017232-46.2022.4.03.0000, 29/06/2022 ·  · Tema 696/STJ
+-  — AI 5016788-13.2022.4.03.0000, 28/06/2022 ·  · Tema 696/STJ
+-  — AI 5015734-12.2022.4.03.0000, 21/06/2022 · 
+-  — AI 5012475-09.2022.4.03.0000, 24/05/2022 ·  · Tema 696/STJ
+-  — AI 5008763-11.2022.4.03.0000, 26/04/2022 ·  · Tema 696/STJ
+-  — AI 5023846-04.2021.4.03.0000, 25/04/2022 ·  · Tema 696/STJ
+-  — AI 5010224-18.2022.4.03.0000, 22/04/2022 ·  · Tema 696/STJ
+-  — AI 5006759-98.2022.4.03.0000, 12/04/2022 ·  · Tema 696/STJ
+- A lei processual nova não se aplica às execuções já em curso, conforme Tema 696/STJ. Negado provimento ao agravo por decisão monocrática, com base no art. 932 do CPC. — AI 5006206-51.2022.4.03.0000, 12/04/2022 · Desprovido · Tema 696/STJ
+-  — AI 5006692-36.2022.4.03.0000, 12/04/2022 ·  · Tema 696/STJ
+-  — AI 5006737-40.2022.4.03.0000, 12/04/2022 · Desprovido · Tema 696/STJ
+- A norma processual nova não se aplica às execuções já propostas, conforme o precedente repetitivo sobre a aplicação do artigo 8º da Lei 12.514/2011. O agravo foi desprovido por decisão monocrática do relator. — AI 5007583-57.2022.4.03.0000, 12/04/2022 · Desprovido · Tema 696/STJ
+-  — AI 5006235-04.2022.4.03.0000, 12/04/2022 ·  · Tema 696/STJ
+-  — AI 5008008-84.2022.4.03.0000, 29/03/2022 · 
 
 ## Arquivamento de execução fiscal de conselho profissional por valor inferior ao mínimo legal (18)
 - O critério para viabilidade da execução é o valor fixo previsto no artigo 8º da Lei 12.514/2011, com redação da Lei 14.195/2021, anualmente corrigido. Esse critério independe do montante cobrado pelo conselho segundo sua regulamentação. Agravo desprovido por decisão monocrática. — AI 5005538-41.2026.4.03.0000, 27/10/2026 · Desprovido · Tema 1.193/STJ
@@ -101,49 +244,6 @@ Gerado do índice dos julgados do Relator (1547 julgados, 1212 assuntos). Teses 
 - A Lei 14.195/2021 não se aplica a execução fiscal ajuizada antes de sua vigência, pois o requisito de admissibilidade da ação é ato processual anterior à nova lei. O arquivamento determinado com base nela é inviável. — AI 5026594-09.2021.4.03.0000, 28/10/2022 · Provido
 - Execução de anuidade de conselho ajuizada antes da Lei 14.195/2021 não pode ser arquivada com base em seu novo valor mínimo, pois o arquivamento decorreria de requisito de admissibilidade já descumprido antes da lei nova. A regra de arquivamento não retroage para atingir ato processual anterior.</tese>
 <parameter name="resultado">Provido — AI 5024795-28.2021.4.03.0000, 28/10/2022 · 
-
-## Execução fiscal de conselho profissional; valor mínimo; Lei 14.195/2021; aplicação a processos em curso (17)
--  — AI 5008324-63.2023.4.03.0000, 10/04/2023 ·  · Tema 696/STJ
-- A lei processual nova não se aplica às execuções já em curso, conforme tese firmada em repetitivo sobre o artigo 8º da Lei 12.514/2011. Execução fiscal de conselho deve prosseguir, com provimento do agravo. — AI 5008315-04.2023.4.03.0000, 10/04/2023 · Provido · Tema 696/STJ
-- A nova regra de valor mínimo para execução fiscal de conselhos não se aplica a execuções ajuizadas antes da sua vigência, conforme a Tese 696/STJ. Dá-se provimento ao agravo para regular processamento da execução. — AI 5002111-41.2023.4.03.0000, 08/02/2023 · Provido · Tema 696/STJ
-- A regra do artigo 8º da Lei 12.514/2011 não se aplica às execuções propostas antes de sua vigência, conforme a Tese 696 do STJ. Assim, a execução deve ter regular processamento.</tese>
-<parameter name="resultado">Provido — AI 5001518-12.2023.4.03.0000, 08/02/2023 ·  · Tema 696/STJ
-- A regra do artigo 8º da Lei 12.514/2011 não se aplica às execuções propostas antes de sua entrada em vigor, conforme tese firmada em repetitivo. Dá-se provimento ao agravo para regular processamento da execução. — AI 5031643-94.2022.4.03.0000, 30/11/2022 · Provido · Tema 696/STJ
-- A nova regra de valor mínimo para execução fiscal de conselho profissional não se aplica a execuções já em curso, conforme a tese firmada em repetitivo sobre a norma anterior. Provido o agravo para regular processamento da execução. — AI 5031638-72.2022.4.03.0000, 30/11/2022 · Provido · Tema 696/STJ
-- A nova regra do artigo 8º da Lei 12.514/2011 não se aplica às execuções propostas antes da sua vigência, conforme precedente repetitivo sobre a aplicação da lei processual nova. Dá-se provimento ao agravo para regular processamento da execução. — AI 5030563-95.2022.4.03.0000, 11/11/2022 · Provido · Tema 696/STJ
-- A lei processual nova não se aplica a execuções fiscais já em curso, conforme entendimento do STJ no tema repetitivo 696. O sobrestamento e arquivamento sem baixa com base no novo limite de valor não se aplica ao feito anterior à nova lei. — AI 5029742-91.2022.4.03.0000, 11/11/2022 · Provido · Tema 696/STJ
--  — AI 5030021-77.2022.4.03.0000, 11/11/2022 ·  · Tema 696/STJ
--  — AI 5028554-63.2022.4.03.0000, 19/10/2022 ·  · Tema 696/STJ
-- A nova regra sobre valor mínimo não se aplica a execuções fiscais ajuizadas antes da Lei 14.195/2021, conforme a orientação do repetitivo sobre a aplicação da lei processual nova a processos em curso. Dá-se provimento ao agravo para regular processamento da execução.</tese>
-<parameter name="resultado">Provido — AI 5027066-73.2022.4.03.0000, 14/10/2022 ·  · Tema 696/STJ
-- A nova regra de valor mínimo não se aplica a execuções ajuizadas antes de sua vigência, conforme a tese firmada pelo STJ em repetitivo sobre a aplicação de norma processual a processos em curso. Deu-se provimento ao agravo para regular processamento da execução. — AI 5023354-12.2021.4.03.0000, 07/10/2022 · Provido · Tema 696/STJ
--  — AI 5026408-49.2022.4.03.0000, 03/10/2022 ·  · Tema 696/STJ
-- A nova regra de valor mínimo para execuções de conselhos profissionais não se aplica às execuções ajuizadas antes de sua vigência, conforme a tese firmada pelo STJ sobre norma processual. Dá-se provimento ao agravo para regular processamento da execução. — AI 5025490-45.2022.4.03.0000, 21/09/2022 · Provido · Tema 696/STJ
-- A norma do art. 8º da Lei 12.514/2011 não se aplica às execuções propostas antes de sua vigência, conforme entendimento firmado em repetitivo. Assim, a execução deve ter regular processamento. — AI 5023391-05.2022.4.03.0000, 31/08/2022 · Provido · Tema 696/STJ
--  — AI 5018975-91.2022.4.03.0000, 22/07/2022 ·  · Tema 696/STJ
--  — AI 5019416-72.2022.4.03.0000, 22/07/2022 · Provido · Tema 696/STJ
-
-## Sobrestamento de execução fiscal de conselho profissional por valor mínimo, Lei 14.195/2021 (17)
--  — AI 5033675-72.2022.4.03.0000, 27/03/2023 · Provido · Tema 696/STJ
-- A nova regra de valor mínimo para execuções de conselhos profissionais não se aplica às execuções ajuizadas antes da sua vigência. Aplica-se o precedente repetitivo que trata da aplicação da lei processual nova aos processos em curso. — AI 5031795-45.2022.4.03.0000, 15/03/2023 · Provido · Tema 696/STJ
-- A limitação de valor mínimo para execução fiscal de conselho profissional não se aplica a execuções propostas antes da vigência da nova lei, conforme o precedente repetitivo sobre aplicação da lei processual nova. Dá-se provimento ao agravo para regular processamento da execução. — AI 5000060-57.2023.4.03.0000, 09/01/2023 · Provido · Tema 696/STJ
-- A nova regra de valor mínimo para execução fiscal de conselhos profissionais não se aplica a execuções propostas antes de sua vigência, conforme o entendimento firmado em repetitivo sobre a redação anterior. Assim, a execução deve ter regular processamento. — AI 5032427-71.2022.4.03.0000, 06/12/2022 · Provido · Tema 696/STJ
--  — AI 5031075-78.2022.4.03.0000, 21/11/2022 ·  · Tema 696/STJ
-- A regra que impõe valor mínimo para execução fiscal de conselho profissional não se aplica a execuções propostas antes de sua vigência, por se tratar de norma processual com aplicação imediata que respeita atos já praticados. Aplica-se a orientação firmada em recurso repetitivo sobre a inaplicabilidade do artigo 8º da Lei 12.514/2011 às ações em trâmite.</tese>
-<parameter name="resultado">Provido — AI 5030598-55.2022.4.03.0000, 11/11/2022 ·  · Tema 696/STJ
--  — AI 5026403-61.2021.4.03.0000, 23/09/2022 ·  · Tema 696/STJ
--  — AI 5021180-93.2022.4.03.0000, 21/09/2022 ·  · Tema 696/STJ
-- A lei processual nova não se aplica às execuções ajuizadas antes de sua vigência, conforme o entendimento firmado em repetitivo sobre o artigo 8º da Lei 12.514/2011. Por isso, deve-se dar regular processamento à execução fiscal sobrestada. — AI 5022712-05.2022.4.03.0000, 25/08/2022 · Provido · Tema 696/STJ
-- A tese do Tema 696 do STJ, firmada no REsp 1.404.796, afasta a aplicação de limite mínimo de cobrança de conselhos às execuções propostas antes da vigência da norma. Recurso negado por decisão monocrática com base no artigo 932 do CPC. — AI 5020577-20.2022.4.03.0000, 04/08/2022 · Desprovido · Tema 696/STJ
-- A nova regra de valor mínimo para execução de dívidas de conselhos profissionais não se aplica a execuções propostas antes da sua vigência, conforme a tese firmada em repetitivo sobre a lei anterior. Agravo provido para regular processamento da execução. — AI 5020504-48.2022.4.03.0000, 04/08/2022 · Provido · Tema 696/STJ
-- A regra do artigo 8º da Lei 12.514/2011 não se aplica às execuções propostas antes de sua vigência, conforme o precedente repetitivo sobre a matéria. Por isso, dá-se provimento ao agravo para o regular processamento da execução.</tese>
-<parameter name="resultado">Provido — AI 5020546-97.2022.4.03.0000, 04/08/2022 ·  · Tema 696/STJ
--  — AI 5020730-53.2022.4.03.0000, 04/08/2022 ·  · Tema 696/STJ
-- A lei processual nova não se aplica às execuções fiscais já em curso, conforme o precedente repetitivo sobre o art. 8º da Lei 12.514/2011. Dá-se provimento ao agravo para regular processamento da execução. — AI 5023771-62.2021.4.03.0000, 01/08/2022 · Provido · Tema 696/STJ
-- A lei processual nova não se aplica às execuções já em curso, conforme a tese firmada em repetitivo sobre o artigo 8º da Lei 12.514/2011. Agravo provido para regular processamento da execução fiscal. — AI 5023779-39.2021.4.03.0000, 01/08/2022 · Provido · Tema 696/STJ
-- A nova regra de valor mínimo para execução de dívidas de conselhos profissionais não se aplica às execuções já propostas antes de sua vigência, conforme a tese fixada no tema repetitivo anterior. Dá-se provimento ao agravo para processar a execução fiscal. — AI 5024749-39.2021.4.03.0000, 01/08/2022 · Provido · Tema 696/STJ
-- A nova regra de valor mínimo para execução fiscal de conselho profissional não se aplica a execuções ajuizadas antes de sua vigência, conforme a tese firmada em repetitivo sobre a norma anterior. O recurso foi julgado monocraticamente, com fundamento no artigo 932 do CPC, por se tratar de tese já pacificada.</tese>
-<parameter name="resultado">Desprovido — AI 5019845-39.2022.4.03.0000, 25/07/2022 ·  · Tema 696/STJ
 
 ## Anuidades de conselho profissional abaixo do valor mínimo; Lei 14.195/2021; aplicação a execuções já ajuizadas (16)
 -  — AI 5010631-24.2022.4.03.0000, 14/04/2023 · 
@@ -223,6 +323,31 @@ Gerado do índice dos julgados do Relator (1547 julgados, 1212 assuntos). Teses 
 - As contribuições devidas à OAB não têm natureza tributária, de modo que a cobrança não se submete à Lei de Execuções Fiscais. Agravo desprovido por decisão monocrática com base no artigo 932 do CPC. — AI 5033189-58.2020.4.03.0000, 10/08/2022 · Desprovido
 - As contribuições devidas à OAB não têm natureza tributária, o que afasta a execução fiscal. Por isso, a competência não é de Vara de Execução Fiscal, e o recurso foi desprovido por decisão monocrática. — AI 5015817-28.2022.4.03.0000, 05/08/2022 · Desprovido
 
+## Execução fiscal de conselho profissional. Valor mínimo. Lei 14.195/2021. Aplicação a processos em curso (10)
+- A nova regra do art. 8º da Lei 12.514/2011 não se aplica às execuções ajuizadas antes de sua vigência, conforme a Tese 696 do STJ. Por isso, a execução deve ter regular processamento. — AI 5032682-29.2022.4.03.0000, 07/12/2022 · Provido · Tema 696/STJ
+- A nova regra de valor mínimo para execução de conselhos profissionais não se aplica a execuções propostas antes da sua vigência, conforme o precedente repetitivo sobre a norma anterior. Dá-se provimento ao agravo para regular processamento da execução. — AI 5031844-86.2022.4.03.0000, 30/11/2022 · Provido · Tema 696/STJ
+-  — AI 5029522-93.2022.4.03.0000, 11/11/2022 ·  · Tema 696/STJ
+- A regra do artigo 8º da Lei 12.514/2011 não se aplica às execuções propostas antes de sua vigência, conforme o precedente repetitivo. Assim, a execução deve ter regular processamento e não deve ser sobrestada. — AI 5023416-18.2022.4.03.0000, 31/08/2022 · Provido · Tema 696/STJ
+- A nova regra de valor mínimo para execução fiscal de conselhos profissionais não se aplica às execuções propostas antes da sua vigência, conforme precedente repetitivo. Os executivos em trâmite com valor inferior devem ser arquivados sem baixa na distribuição. — ApCiv 5000405-18.2022.4.03.6124, 21/07/2022 · Desprovido · Tema 696/STJ
+- A lei processual nova não se aplica a execuções fiscais já em curso, conforme o Tema 696/STJ. Por isso, o sobrestamento e o arquivamento sem baixa não podem alcançar essas execuções. O agravo foi provido para regular processamento da execução.</tese>
+<parameter name="resultado">Provido — AI 5012174-62.2022.4.03.0000, 25/05/2022 ·  · Tema 696/STJ
+- A nova regra de valor mínimo para execução fiscal de conselhos não se aplica a execuções ajuizadas antes da sua vigência, conforme precedente repetitivo sobre a lei processual nova. Dá-se provimento ao agravo para regular processamento da execução. — AI 5011581-33.2022.4.03.0000, 17/05/2022 · Provido · Tema 696/STJ
+- A tese do Tema 696 do STJ, firmada sob a redação original do artigo 8º da Lei 12.514/2011, aplica-se à alteração trazida pela Lei 14.195/2021. Execuções ajuizadas antes da nova lei não podem ser sobrestadas nem arquivadas com base no novo valor mínimo.</tese>
+<parameter name="resultado">Provido — AI 5024034-94.2021.4.03.0000, 26/04/2022 ·  · Tema 696/STJ
+- A lei processual nova não se aplica às execuções fiscais já propostas antes de sua vigência, conforme o precedente repetitivo que trata do artigo 8º da Lei 12.514/2011. Por isso, a execução deve ter regular processamento, sem arquivamento compulsório. — AI 5025533-16.2021.4.03.0000, 25/04/2022 · Provido · Tema 696/STJ
+- A lei processual nova não se aplica às execuções já propostas antes de sua vigência, conforme o precedente repetitivo sobre o artigo 8º da Lei 12.514/2011. Por isso, a execução deve ter regular processamento, sem sobrestamento nem arquivamento compulsório. — AI 5009370-24.2022.4.03.0000, 22/04/2022 · Provido · Tema 696/STJ
+
+## Honorários em extinção de execução fiscal por prescrição intercorrente (9)
+-  — ApCiv 1002532-81.1995.4.03.6111, 08/06/2023 · 
+- Havendo extinção da execução fiscal por acolhimento de exceção de pré-executividade, cabe condenação em honorários advocatícios. A decisão monocrática foi fundamentada no artigo 932 do CPC e em precedentes do STJ. — ApCiv 0046659-38.2014.4.03.6182, 11/10/2022 · Desprovido
+- Na execução fiscal extinta por prescrição intercorrente sem resistência da exequente, não cabe fixação de honorários advocatícios em favor do executado. Aplica-se a regra da causalidade. — ApCiv 5055258-89.2022.4.03.9999, 30/09/2022 · Desprovido
+- Na execução fiscal extinta por prescrição intercorrente, sem resistência da exequente, não cabe condenação em honorários advocatícios em favor do executado. Aplica-se o princípio da causalidade. Recurso desprovido por decisão monocrática. — ApCiv 0066693-59.1999.4.03.6182, 19/09/2022 · Desprovido
+- Não cabe fixação de honorários advocatícios em favor do executado quando a execução fiscal é extinta por prescrição intercorrente sem resistência da exequente. Aplica-se o princípio da causalidade. Apelação desprovida. — ApCiv 0000525-98.2021.4.03.9999, 30/08/2022 · Desprovido
+- Há cabimento de honorários na extinção da execução fiscal por exceção de pré-executividade, conforme precedente repetitivo do STJ. O texto também cita precedente de que a prescrição intercorrente não afasta a causalidade em desfavor do devedor, sem resistência da exequente. A decisão deu provimento à apelação da Fazenda Nacional. — ApCiv 5048902-78.2022.4.03.9999, 25/08/2022 · Provido
+- Havendo extinção da execução fiscal por exceção de pré-executividade, cabe condenação da Fazenda em honorários. A prescrição intercorrente não afasta o princípio da causalidade quando a exequente não resistiu ao pedido de extinção. — ApCiv 0505403-20.1998.4.03.6182, 22/07/2022 · Desprovido
+- Acolhida exceção de pré-executividade com extinção da execução fiscal, cabe condenação da Fazenda em honorários advocatícios. A prescrição intercorrente não afasta o princípio da causalidade quando a exequente não resistiu ao pedido de extinção. — ApCiv 0002291-20.2010.4.03.6105, 13/06/2022 · Desprovido
+-  — ApCiv 0006535-02.1999.4.03.6000, 13/06/2022 · Desprovido
+
 ## Anuidades de conselho profissional. Valor mínimo para execução fiscal. Lei 14.195/2021. Aplicação a execuções já ajuizadas (9)
 - A vedação de execução de valor mínimo é constitucional, pois não extingue o direito de ação e foi incluída por emenda congressual à medida provisória. Não se aplica, porém, às execuções já ajuizadas, cujo arquivamento sem baixa teria efeito retroativo. — AI 5020581-57.2022.4.03.0000, 23/03/2023 · Parcialmente provido
 - A vedação de ajuizamento por valor mínimo é constitucional, pois apenas delimita a oportunidade de exercer a pretensão. Não se aplica, porém, às execuções já ajuizadas, cujo arquivamento sem baixa não pode ser fundado no novo valor. — AI 5025654-10.2022.4.03.0000, 23/03/2023 · Parcialmente provido
@@ -249,6 +374,17 @@ Gerado do índice dos julgados do Relator (1547 julgados, 1212 assuntos). Teses 
 - A vedação de ajuizamento de execução abaixo do valor mínimo é constitucional, pois não extingue o direito de ação e o Congresso pode alterar medida provisória por emenda. Porém, a regra de arquivamento sem baixa não pode atingir execuções propostas antes da nova lei, sob pena de efeito retroativo.</tese>
 <parameter name="resultado">Parcialmente provido — AI 5008012-24.2022.4.03.0000, 16/03/2023 · 
 
+## Sobrestamento de execução fiscal de conselho profissional por valor mínimo (Lei 14.195/2021) (9)
+- A nova regra de valor mínimo para execução fiscal de conselho profissional não se aplica às execuções ajuizadas antes da sua vigência, conforme entendimento firmado em recurso repetitivo. Agravo provido para regular processamento da execução. — AI 5032418-12.2022.4.03.0000, 06/12/2022 · Provido · Tema 696/STJ
+- A lei processual nova não se aplica às execuções já propostas antes de sua vigência, conforme precedente repetitivo sobre a matéria. Dá-se provimento ao agravo para regular processamento da execução. — AI 5031203-98.2022.4.03.0000, 22/11/2022 · Provido · Tema 696/STJ
+- A lei processual nova não se aplica às execuções já em curso, conforme a orientação firmada em repetitivo sobre o artigo 8º da Lei 12.514/2011. Por isso, a execução deve ter regular processamento. — AI 5022730-26.2022.4.03.0000, 25/08/2022 · Provido · Tema 696/STJ
+- A norma processual nova sobre valor mínimo de execução fiscal de conselhos não se aplica a execuções propostas antes de sua vigência, conforme a Tese 696 do STJ. Decisão monocrática do relator é válida quando amparada em jurisprudência dominante. — AI 5019846-24.2022.4.03.0000, 25/07/2022 · Desprovido · Tema 696/STJ
+-  — AI 5003966-89.2022.4.03.0000, 25/04/2022 · Provido · Tema 696/STJ
+-  — AI 5006164-02.2022.4.03.0000, 12/04/2022 ·  · Tema 696/STJ
+-  — AI 5003964-22.2022.4.03.0000, 23/02/2022 ·  · Tema 696/STJ
+-  — AI 5003709-64.2022.4.03.0000, 23/02/2022 ·  · Tema 696/STJ
+- A lei processual nova não se aplica às execuções já propostas antes de sua vigência, conforme decidido em rito repetitivo sobre o artigo 8º da Lei 12.514/2011. Por isso, dá-se provimento ao agravo para regular processamento da execução. — AI 5003696-65.2022.4.03.0000, 23/02/2022 · Provido · Tema 696/STJ
+
 ## Anuidade de conselho profissional; execução proposta antes da Lei 14.195/2021; arquivamento provisório (9)
 - A regra de arquivamento sem baixa da Lei 14.195/2021 não se aplica a execução ajuizada antes de sua vigência, pois sanciona requisito de admissibilidade já existente no momento do ajuizamento. Aplica-se a orientação do repetitivo que afastou a lei nova de limite mínimo às execuções anteriores. — AI 5025502-93.2021.4.03.0000, 28/10/2022 · Provido · Tema 696/STJ
 - Execução fiscal ajuizada antes da Lei 14.195/2021 não pode ser arquivada com base no novo valor mínimo, pois o arquivamento sancionaria requisito de admissibilidade anterior à nova lei. A jurisprudência repetitiva afasta a aplicação de limite mínimo novo a execuções já propostas.</tese>
@@ -264,6 +400,17 @@ Gerado do índice dos julgados do Relator (1547 julgados, 1212 assuntos). Teses 
 - Não é aplicável o arquivamento determinado por lei superveniente a execução ajuizada antes da sua vigência, quando a regra sanciona descumprimento de requisito de admissibilidade já existente no momento do ajuizamento. A Lei 14.195/2021 não pode retroagir para atingir ato processual anterior a ela.</tese>
 <parameter name="resultado">Provido — AI 5024345-85.2021.4.03.0000, 28/10/2022 · 
 
+## Execução fiscal de conselho profissional. Limite mínimo de valor. Lei 14.195/2021. Aplicação a processos em curso (8)
+-  — AI 5007845-70.2023.4.03.0000, 31/03/2023 ·  · Tema 696/STJ
+- A lei processual nova não se aplica às execuções já em curso, conforme a tese firmada no repetitivo sobre o artigo 8º da Lei 12.514/2011. Por isso, a execução deve ter regular processamento e não deve ser sobrestada nem arquivada.</tese>
+<parameter name="resultado">Provido — AI 5026418-93.2022.4.03.0000, 02/12/2022 ·  · Tema 696/STJ
+- Não se aplica o novo limite do artigo 8º da Lei 12.514/2011 às execuções propostas antes da lei nova, conforme precedente repetitivo. Dá-se provimento ao agravo para regular processamento da execução. — AI 5024715-64.2021.4.03.0000, 22/07/2022 · Provido · Tema 696/STJ
+- A norma processual nova não se aplica às execuções já em curso, conforme o precedente repetitivo sobre a Lei 12.514/2011. Execução fiscal de conselho com valor abaixo do novo mínimo deve ter regular processamento. — AI 5017723-53.2022.4.03.0000, 07/07/2022 · Provido · Tema 696/STJ
+-  — AI 5010200-87.2022.4.03.0000, 26/04/2022 · 
+-  — AI 5012155-90.2021.4.03.0000, 26/04/2022 · 
+-  — AI 5024045-26.2021.4.03.0000, 25/04/2022 ·  · Tema 696/STJ
+- A lei processual nova não se aplica às execuções já em curso, conforme a Tese 696 do STJ firmada para o artigo 8º da Lei 12.514/2011 em sua redação original. Dá-se provimento ao agravo para regular processamento da execução fiscal. — AI 5003351-02.2022.4.03.0000, 25/04/2022 · Provido · Tema 696/STJ
+
 ## Anuidades de conselho profissional; valor mínimo para execução; Lei 14.195/2021; aplicação a execuções já ajuizadas (8)
 - A vedação de execução de dívidas de conselhos abaixo de valor mínimo é constitucional, pois condiciona a oportunidade do exercício da pretensão sem extinguir o direito de ação. O arquivamento sem baixa, porém, não pode atingir execuções ajuizadas antes da vigência da nova lei, por caracterizar efeito retroativo.</tese>
 <parameter name="resultado">Parcialmente provido — AI 5018529-88.2022.4.03.0000, 23/03/2023 · 
@@ -278,24 +425,15 @@ Gerado do índice dos julgados do Relator (1547 julgados, 1212 assuntos). Teses 
 - A nova regra de valor mínimo não se aplica às execuções fiscais ajuizadas antes da vigência da Lei 14.195/2021. O arquivamento sem baixa, previsto para execuções em curso, também não pode se basear no novo valor mínimo, por dar efeito retroativo a requisito de admissibilidade já verificado.</tese>
 <parameter name="resultado">Provido — AI 5024757-16.2021.4.03.0000, 19/12/2022 · 
 
-## Sobrestamento de execução fiscal de conselho profissional por valor mínimo (8)
--  — AI 5006896-46.2023.4.03.0000, 21/03/2023 ·  · Tema 696/STJ
--  — AI 5006905-08.2023.4.03.0000, 21/03/2023 ·  · Tema 696/STJ
--  — AI 5034121-75.2022.4.03.0000, 11/01/2023 ·  · Tema 696/STJ
--  — AI 5031069-71.2022.4.03.0000, 21/11/2022 · 
--  — AI 5030624-53.2022.4.03.0000, 17/11/2022 ·  · Tema 696/STJ
-- A lei processual nova não se aplica às execuções fiscais já em curso, conforme a tese firmada no rito repetitivo sobre o artigo 8º da Lei 12.514/2011. Por isso, a execução deve ter regular processamento. — AI 5026394-65.2022.4.03.0000, 03/10/2022 · Provido · Tema 696/STJ
--  — AI 5022676-60.2022.4.03.0000, 25/08/2022 · 
--  — AI 5022721-64.2022.4.03.0000, 25/08/2022 ·  · Tema 696/STJ
-
-## Honorários em extinção de execução fiscal por prescrição intercorrente (7)
--  — ApCiv 1002532-81.1995.4.03.6111, 08/06/2023 · 
-- Havendo extinção da execução fiscal por acolhimento de exceção de pré-executividade, cabe condenação em honorários advocatícios. A decisão monocrática foi fundamentada no artigo 932 do CPC e em precedentes do STJ. — ApCiv 0046659-38.2014.4.03.6182, 11/10/2022 · Desprovido
-- Na execução fiscal extinta por prescrição intercorrente sem resistência da exequente, não cabe fixação de honorários advocatícios em favor do executado. Aplica-se a regra da causalidade. — ApCiv 5055258-89.2022.4.03.9999, 30/09/2022 · Desprovido
-- Na execução fiscal extinta por prescrição intercorrente, sem resistência da exequente, não cabe condenação em honorários advocatícios em favor do executado. Aplica-se o princípio da causalidade. Recurso desprovido por decisão monocrática. — ApCiv 0066693-59.1999.4.03.6182, 19/09/2022 · Desprovido
-- Não cabe fixação de honorários advocatícios em favor do executado quando a execução fiscal é extinta por prescrição intercorrente sem resistência da exequente. Aplica-se o princípio da causalidade. Apelação desprovida. — ApCiv 0000525-98.2021.4.03.9999, 30/08/2022 · Desprovido
-- Há cabimento de honorários na extinção da execução fiscal por exceção de pré-executividade, conforme precedente repetitivo do STJ. O texto também cita precedente de que a prescrição intercorrente não afasta a causalidade em desfavor do devedor, sem resistência da exequente. A decisão deu provimento à apelação da Fazenda Nacional. — ApCiv 5048902-78.2022.4.03.9999, 25/08/2022 · Provido
-- Havendo extinção da execução fiscal por exceção de pré-executividade, cabe condenação da Fazenda em honorários. A prescrição intercorrente não afasta o princípio da causalidade quando a exequente não resistiu ao pedido de extinção. — ApCiv 0505403-20.1998.4.03.6182, 22/07/2022 · Desprovido
+## Execução fiscal de conselho profissional ajuizada antes da Lei 14.195/2021 e sobrestamento (7)
+- A lei processual nova não se aplica às execuções fiscais já em curso quando ajuizadas antes de sua vigência. Por isso, o sobrestamento e o arquivamento sem baixa não podem ser aplicados a esses feitos. — AI 5029357-46.2022.4.03.0000, 03/11/2022 · Provido
+-  — AI 5017264-51.2022.4.03.0000, 29/06/2022 ·  · Tema 696/STJ
+-  — AI 5015999-14.2022.4.03.0000, 21/06/2022 ·  · Tema 696/STJ
+-  — AI 5001467-35.2022.4.03.0000, 26/04/2022 ·  · Tema 696/STJ
+-  — AI 5025314-03.2021.4.03.0000, 26/04/2022 · 
+-  — AI 5002514-44.2022.4.03.0000, 25/02/2022 ·  · Tema 696/STJ
+- A nova regra de valor mínimo para execuções de conselhos profissionais não se aplica às execuções propostas antes de sua entrada em vigor. Aplica-se a tese do Tema 696 do STJ, firmada sob o regime do art. 543-C do CPC/1973 no REsp 1.404.796. Por isso, a execução deve ter regular processamento.</tese>
+<parameter name="resultado">Provido — AI 5001471-72.2022.4.03.0000, 25/02/2022 ·  · Tema 696/STJ
 
 ## Valor mínimo para ajuizamento de execução fiscal por conselho profissional (6)
 -  — ApCiv 5005842-24.2022.4.03.6000, 20/07/2026 · 
@@ -329,6 +467,45 @@ Gerado do índice dos julgados do Relator (1547 julgados, 1212 assuntos). Teses 
 - A vedação de ajuizamento de execução abaixo do valor mínimo não é inconstitucional, pois não extingue o direito de ação e a emenda congressual à medida provisória é admissível. Execuções já ajuizadas antes da lei não podem ser arquivadas com base no novo valor mínimo, por haver retroatividade vedada.</tese>
 <parameter name="resultado">Parcialmente provido — AI 5026638-28.2021.4.03.0000, 19/12/2022 · 
 
+## Sobrestamento de execução fiscal de conselho profissional por valor mínimo; lei nova (6)
+-  — AI 5029521-11.2022.4.03.0000, 03/11/2022 ·  · Tema 696/STJ
+-  — AI 5023848-71.2021.4.03.0000, 08/07/2022 ·  · Tema 696/STJ
+-  — AI 5016553-46.2022.4.03.0000, 28/06/2022 ·  · Tema 696/STJ
+-  — AI 5016575-07.2022.4.03.0000, 28/06/2022 ·  · Tema 696/STJ
+-  — AI 5003284-37.2022.4.03.0000, 23/02/2022 ·  · Tema 696/STJ
+-  — AI 5002718-88.2022.4.03.0000, 23/02/2022 ·  · Tema 696/STJ
+
+## Execução fiscal de conselho profissional de baixo valor; interesse de agir (5)
+- Negado provimento à apelação do conselho; a execução fiscal de baixo valor é inviável segundo o Tema 1.184 do STF. A decisão é monocrática, com base no artigo 932 do CPC. — ApCiv 0006790-32.2014.4.03.6000, 30/11/2026 · Desprovido · Tema 1.184/STF
+-  — ApCiv 0002553-52.2014.4.03.6000, 30/11/2026 ·  · Tema 1.184/STF
+-  — ApCiv 5001098-97.2024.4.03.6005, 28/11/2026 ·  · Tema 1.184/STF, Tema 109/STF
+-  — ApCiv 5008671-17.2018.4.03.6000, 19/11/2026 ·  · Tema 1.184/STF, Tema 109/STF
+- Nega-se provimento à apelação de conselho profissional. Aplica-se o entendimento do STF no Tema 1.184 sobre inviabilidade de execução fiscal de baixo valor, com possibilidade de protesto da certidão da dívida ativa. — ApCiv 5001190-95.2021.4.03.6000, 19/11/2026 · Desprovido · Tema 1.184/STF, Tema 109/STF
+
+## Execução fiscal de anuidades de conselho profissional; notificação prévia do devedor (5)
+-  — ApCiv 5010203-26.2018.4.03.6000, 30/11/2026 · 
+-  — ApCiv 5007678-03.2020.4.03.6000, 28/11/2026 · 
+-  — ApCiv 5000834-32.2023.4.03.6000, 28/11/2026 · 
+- A regular notificação do devedor para pagamento é requisito indispensável à constituição e execução do crédito de anuidades de conselho profissional. Negado provimento à apelação do conselho, com base no artigo 932 do CPC. — ApCiv 5007813-49.2019.4.03.6000, 28/11/2026 · Desprovido
+- A comprovação da regular notificação do devedor é requisito indispensável à constituição e execução do crédito de anuidades de conselho profissional. Na falta dessa comprovação, a sentença que extingue a execução sem resolução do mérito deve ser mantida. — ApCiv 5006284-92.2019.4.03.6000, 26/11/2026 · Desprovido
+
+## Execução fiscal de conselho profissional de baixo valor; extinção sem resolução do mérito (5)
+-  — ApCiv 0012158-51.2016.4.03.6000, 30/11/2026 ·  · Tema 1.184/STF, Tema 109/STF
+-  — ApCiv 5002472-42.2019.4.03.6000, 25/11/2026 · Desprovido · Tema 1.184/STF
+- A extinção de execução fiscal de baixo valor por falta de interesse de agir é compatível com a jurisprudência do STF, que reconheceu a inaplicabilidade do Tema 109 após a alteração legislativa que possibilitou o protesto das certidões da dívida ativa. A apelação foi desprovida por decisão monocrática, com fundamento no artigo 932 do CPC.</tese>
+<parameter name="resultado">Desprovido — ApCiv 5000191-79.2020.4.03.6000, 19/11/2026 ·  · Tema 1.184/STF, Tema 109/STF
+-  — ApCiv 5003374-24.2021.4.03.6000, 19/11/2026 ·  · Tema 1.184/STF, Tema 109/STF
+- Legítima a extinção de execução fiscal de baixo valor pela ausência de interesse de agir, conforme precedente do STF com repercussão geral. Apelação desprovida por decisão monocrática. — ApCiv 0010270-96.2006.4.03.6000, 28/08/2026 · Desprovido · Tema 109/STF, Tema 1.184/STF
+
+## Execução fiscal de conselho profissional; valor mínimo para ajuizamento; art. 8º da Lei 12.514/2011 (5)
+-  — AI 5007271-42.2026.4.03.0000, 28/11/2026 · 
+- O critério para a viabilidade da execução de conselho profissional é o valor fixo do art. 8º da Lei 12.514/2011, na redação da Lei 14.195/2021, e não o valor da anuidade fixado pelo conselho. Cobrança abaixo desse mínimo autoriza o arquivamento sem baixa, com contagem da prescrição intercorrente.</tese>
+<parameter name="resultado">Desprovido — AI 5005238-79.2026.4.03.0000, 28/11/2026 · 
+- O critério objetivo para a viabilidade da execução é o valor fixo previsto no art. 8º da Lei 12.514/2011, na redação da Lei 14.195/2021, e não o valor da anuidade fixado pelo conselho. Execução abaixo desse piso deve ser arquivada, com contagem da prescrição intercorrente.</tese>
+<parameter name="resultado">Desprovido — AI 5014876-39.2026.4.03.0000, 28/11/2026 · 
+- O critério objetivo para a viabilidade da execução é o valor fixo do art. 8º da Lei 12.514/2011, na redação da Lei 14.195/2021, independentemente do valor cobrado pelo conselho. Extinção sem resolução do mérito mantida por decisão monocrática. — ApCiv 5000682-03.2022.4.03.6005, 28/11/2026 · Desprovido
+-  — ApCiv 5002238-55.2022.4.03.6000, 19/11/2026 · 
+
 ## Execução fiscal de anuidades da OAB; indeferimento da inicial; regular processamento (5)
 -  — ApCiv 5000581-67.2025.4.03.6002, 31/07/2026 · Provido · Tema 1.180/STF, Tema 1.054/STF, Tema 1.184/STF
 -  — ApCiv 5000742-77.2025.4.03.6002, 31/07/2026 ·  · Tema 1.180/STF, Tema 1.054/STF
@@ -336,12 +513,12 @@ Gerado do índice dos julgados do Relator (1547 julgados, 1212 assuntos). Teses 
 - A OAB não se equipara a conselho profissional, e a Lei 12.514/2011 não se aplica à entidade. Por isso, a sentença que indeferiu a inicial deve ser reformada para que o feito tenha regular processamento. — ApCiv 5000779-70.2026.4.03.6002, 31/07/2026 · Provido · Tema 1.180/STF, Tema 1.054/STF, Tema 1.184/STF
 -  — ApCiv 5002217-05.2024.4.03.6002, 31/07/2026 ·  · Tema 1.180/STF, Tema 1.054/STF, Tema 1.184/STF
 
-## Sobrestamento de execução fiscal de conselho profissional por valor inferior ao mínimo legal (5)
-- A nova redação do art. 8º da Lei 12.514/2011 não se aplica às execuções ajuizadas antes da Lei 14.195/2021, conforme a tese firmada no REsp 1.404.796 para a lei anterior. Provido o agravo para regular processamento da execução. — AI 5028884-60.2022.4.03.0000, 16/01/2023 · Provido
--  — AI 5028672-39.2022.4.03.0000, 21/10/2022 ·  · Tema 696/STJ
-- A nova regra de valor mínimo para execução de dívidas de conselhos profissionais não se aplica às execuções propostas antes de sua vigência, conforme a tese firmada em repetitivo. Por isso, a execução deve ter regular processamento. — AI 5026239-62.2022.4.03.0000, 06/10/2022 · Provido · Tema 696/STJ
--  — AI 5024727-44.2022.4.03.0000, 21/09/2022 ·  · Tema 696/STJ
--  — AI 5022524-12.2022.4.03.0000, 24/08/2022 ·  · Tema 696/STJ
+## Sobrestamento de execução fiscal de conselho profissional por valor baixo, Lei 14.195/2021 (5)
+-  — AI 5008160-98.2023.4.03.0000, 03/04/2023 ·  · Tema 696/STJ
+-  — AI 5014086-94.2022.4.03.0000, 08/06/2022 · 
+-  — AI 5005598-53.2022.4.03.0000, 29/03/2022 · 
+-  — AI 5007182-58.2022.4.03.0000, 29/03/2022 ·  · Tema 696/STJ
+-  — AI 5006110-36.2022.4.03.0000, 29/03/2022 · 
 
 ## Anuidades de conselho profissional; valor mínimo para execução; Lei 14.195/2021; aplicação a execuções em curso (5)
 - A vedação de ajuizamento por valor mínimo é constitucional, por não extinguir o direito de ação e ter sido inserida por emenda congressual à medida provisória, nos termos do § 12 do artigo 62 da CF. Não se aplica, porém, a execuções ajuizadas antes da vigência da lei, sendo indevido o arquivamento sem baixa com base no novo valor mínimo.</tese>
@@ -353,13 +530,6 @@ Gerado do índice dos julgados do Relator (1547 julgados, 1212 assuntos). Teses 
 <parameter name="resultado">Parcialmente provido — AI 5002765-62.2022.4.03.0000, 19/12/2022 ·  · Tema 696/STJ
 - A nova exigência de valor mínimo para execução de dívidas de conselhos profissionais é constitucional, pois não extingue o direito de ação e foi incluída por emenda congressual a medida provisória. Não pode, porém, ser aplicada para determinar o arquivamento de execuções já ajuizadas antes de sua vigência, pois teria efeito retroativo.</tradicional>
 <parameter name="resultado">Parcialmente provido — AI 5026184-48.2021.4.03.0000, 19/12/2022 ·  · Tema 696/STJ
-
-## Execução fiscal de conselho profissional. Valor mínimo. Lei 14.195/2021. Aplicação a processos em curso (5)
-- A nova regra do art. 8º da Lei 12.514/2011 não se aplica às execuções ajuizadas antes de sua vigência, conforme a Tese 696 do STJ. Por isso, a execução deve ter regular processamento. — AI 5032682-29.2022.4.03.0000, 07/12/2022 · Provido · Tema 696/STJ
-- A nova regra de valor mínimo para execução de conselhos profissionais não se aplica a execuções propostas antes da sua vigência, conforme o precedente repetitivo sobre a norma anterior. Dá-se provimento ao agravo para regular processamento da execução. — AI 5031844-86.2022.4.03.0000, 30/11/2022 · Provido · Tema 696/STJ
--  — AI 5029522-93.2022.4.03.0000, 11/11/2022 ·  · Tema 696/STJ
-- A regra do artigo 8º da Lei 12.514/2011 não se aplica às execuções propostas antes de sua vigência, conforme o precedente repetitivo. Assim, a execução deve ter regular processamento e não deve ser sobrestada. — AI 5023416-18.2022.4.03.0000, 31/08/2022 · Provido · Tema 696/STJ
-- A nova regra de valor mínimo para execução fiscal de conselhos profissionais não se aplica às execuções propostas antes da sua vigência, conforme precedente repetitivo. Os executivos em trâmite com valor inferior devem ser arquivados sem baixa na distribuição. — ApCiv 5000405-18.2022.4.03.6124, 21/07/2022 · Desprovido · Tema 696/STJ
 
 ## Valor mínimo para execução fiscal de conselho profissional; piso do artigo 8º da Lei 12.514/2011 (4)
 -  — ApCiv 5005838-84.2022.4.03.6000, 21/07/2026 · 
@@ -384,29 +554,37 @@ Gerado do índice dos julgados do Relator (1547 julgados, 1212 assuntos). Teses 
 <parameter name="resultado">Parcialmente provido — AI 5012859-69.2022.4.03.0000, 16/03/2023 ·  · Tema 696/STJ
 -  — AI 5023691-98.2021.4.03.0000, 16/03/2023 ·  · Tema 696/STJ
 
+## Embargos à execução fiscal sem garantia do juízo (4)
+- Em execução fiscal, a admissão de embargos exige garantia do juízo, nos termos do artigo 16, § 1º, da LEF, não se aplicando subsidiariamente o artigo 914 do CPC. Inexistindo garantia, os embargos não são admitidos.</tese>
+<parameter name="resultado">Desprovido — ApCiv 5004900-23.2022.4.03.6119, 21/03/2023 · 
+- Em execução fiscal, a admissão dos embargos depende da garantia do juízo, nos termos do artigo 16, § 1º, da LEF, e não do artigo 914 do CPC. Sem garantia, não se admite a oposição de embargos; com garantia parcial, admitem-se os embargos sujeitos ao complemento da segurança ou à comprovação da insuficiência patrimonial.</tese>
+<parameter name="resultado">Desprovido — ApCiv 5062058-36.2022.4.03.9999, 28/09/2022 · 
+- Em execução fiscal, a admissão dos embargos depende da garantia do juízo, nos termos do artigo 16, § 1º, da LEF, e não do artigo 914 do CPC. A existência de outras execuções não comprova, por si só, a hipossuficiência do executado. — ApCiv 0012020-21.2015.4.03.6000, 15/09/2022 · Desprovido
+- Em execução fiscal, não se aplica o artigo 914 do CPC para admitir embargos. Incide o artigo 16, § 1º, da LEF, que exige garantia do juízo. Sem garantia, não se admite a oposição de embargos.</tese>
+<parameter name="resultado">Desprovido — ApCiv 0035068-74.2017.4.03.6182, 31/05/2022 · 
+
 ## Anuidades da OAB; execução fiscal ou título extrajudicial; competência (4)
 - A cobrança de anuidades da OAB não tem natureza tributária, por isso não se submete à Lei de Execuções Fiscais. A decisão que declarou a incompetência da Vara Cível foi mantida com base em precedente da Corte Superior. — AI 5005382-58.2023.4.03.0000, 06/03/2023 · Desprovido
 -  — AI 5032699-65.2022.4.03.0000, 07/12/2022 · Desprovido
 -  — AI 5031468-03.2022.4.03.0000, 24/11/2022 · Desprovido
 - As contribuições pagas à OAB não têm natureza tributária, por isso não se aplica a Lei de Execuções Fiscais. A cobrança segue o rito do Código de Processo Civil, e a Vara Cível é competente. — AI 5002260-08.2021.4.03.0000, 17/11/2022 · Desprovido
 
-## Sobrestamento de execução fiscal de conselho profissional por valor mínimo (Lei 14.195/2021) (4)
-- A nova regra de valor mínimo para execução fiscal de conselho profissional não se aplica às execuções ajuizadas antes da sua vigência, conforme entendimento firmado em recurso repetitivo. Agravo provido para regular processamento da execução. — AI 5032418-12.2022.4.03.0000, 06/12/2022 · Provido · Tema 696/STJ
-- A lei processual nova não se aplica às execuções já propostas antes de sua vigência, conforme precedente repetitivo sobre a matéria. Dá-se provimento ao agravo para regular processamento da execução. — AI 5031203-98.2022.4.03.0000, 22/11/2022 · Provido · Tema 696/STJ
-- A lei processual nova não se aplica às execuções já em curso, conforme a orientação firmada em repetitivo sobre o artigo 8º da Lei 12.514/2011. Por isso, a execução deve ter regular processamento. — AI 5022730-26.2022.4.03.0000, 25/08/2022 · Provido · Tema 696/STJ
-- A norma processual nova sobre valor mínimo de execução fiscal de conselhos não se aplica a execuções propostas antes de sua vigência, conforme a Tese 696 do STJ. Decisão monocrática do relator é válida quando amparada em jurisprudência dominante. — AI 5019846-24.2022.4.03.0000, 25/07/2022 · Desprovido · Tema 696/STJ
+## Exceção de pré-executividade em execução fiscal de PIS/COFINS com ICMS na base de cálculo (4)
+-  — AI 5025719-44.2018.4.03.0000, 18/11/2022 · 
+- A exceção de pré-executividade é cabível para questões de ordem pública e vícios objetivos do título quanto à certeza, liquidez e exigibilidade, desde que não haja dilação probatória. A decisão negou provimento ao agravo de instrumento, com base no artigo 932 do CPC. — AI 5022059-03.2022.4.03.0000, 22/08/2022 · Desprovido
+- É admissível a exceção de pré-executividade para discutir inconstitucionalidade ou vícios objetivos do título executivo quando não exige dilação probatória. No caso, a tese exigia dilação probatória e o recurso foi negado.</tese>
+<parameter name="resultado">Desprovido — AI 5008658-34.2022.4.03.0000, 14/06/2022 · 
+- A exceção de pré-executividade é admissível para matérias conhecíveis de ofício que não demandem dilação probatória, como vícios objetivos de certeza, liquidez e exigibilidade do título. A alegação que depende de prova não pode ser examinada por essa via. — AI 5013412-19.2022.4.03.0000, 13/06/2022 · Desprovido
 
-## Sobrestamento de execução fiscal de conselho profissional por valor mínimo; Lei 14.195/2021 (4)
--  — AI 5023387-65.2022.4.03.0000, 01/09/2022 ·  · Tema 696/STJ
--  — AI 5020556-44.2022.4.03.0000, 04/08/2022 ·  · Tema 696/STJ
--  — AI 5020552-07.2022.4.03.0000, 04/08/2022 ·  · Tema 696/STJ
--  — AI 5023399-16.2021.4.03.0000, 19/07/2022 · Provido · Tema 696/STJ
+## Extinção de execução fiscal por abandono da causa sem intimação pessoal prévia (3)
+-  — ApCiv 0009261-50.2016.4.03.6000, 30/11/2026 · 
+- A extinção do processo por abandono da causa exige, após inércia de trinta dias, intimação prévia e pessoal da parte exequente para suprir a falta no prazo de cinco dias. Não observada essa exigência, a sentença terminativa não se sustenta. — ApCiv 5000589-11.2021.4.03.6123, 04/08/2022 · Desprovido
+- A extinção do processo por abandono exige, após trinta dias de inércia, intimação prévia e pessoal da parte exequente para suprir a falta em cinco dias. Sem essa intimação, a sentença terminativa não se sustenta. — ApCiv 5000164-63.2021.4.03.6129, 14/07/2022 · Desprovido
 
-## Execução fiscal de conselho profissional de baixo valor; extinção sem resolução do mérito (3)
-- A extinção de execução fiscal de baixo valor por falta de interesse de agir é compatível com a jurisprudência do STF, que reconheceu a inaplicabilidade do Tema 109 após a alteração legislativa que possibilitou o protesto das certidões da dívida ativa. A apelação foi desprovida por decisão monocrática, com fundamento no artigo 932 do CPC.</tese>
-<parameter name="resultado">Desprovido — ApCiv 5000191-79.2020.4.03.6000, 19/11/2026 ·  · Tema 1.184/STF, Tema 109/STF
--  — ApCiv 5003374-24.2021.4.03.6000, 19/11/2026 ·  · Tema 1.184/STF, Tema 109/STF
-- Legítima a extinção de execução fiscal de baixo valor pela ausência de interesse de agir, conforme precedente do STF com repercussão geral. Apelação desprovida por decisão monocrática. — ApCiv 0010270-96.2006.4.03.6000, 28/08/2026 · Desprovido · Tema 109/STF, Tema 1.184/STF
+## Execução fiscal de anuidades de conselho profissional sem notificação prévia do devedor (3)
+- A comprovação da regular notificação do devedor é requisito indispensável à constituição e execução do crédito de anuidades de conselho profissional. Recurso do conselho desprovido por decisão monocrática. — ApCiv 5006931-24.2018.4.03.6000, 28/11/2026 · Desprovido
+-  — ApCiv 5001693-78.2019.4.03.6003, 28/11/2026 · 
+-  — ApCiv 5001473-41.2023.4.03.6003, 28/11/2026 · 
 
 ## Deserção de apelação por preparo pago via Pix sem comprovante da STN (3)
 - O pagamento do preparo por Pix só é aceito quando acompanhado do comprovante da Secretaria do Tesouro Nacional. Não atendida a intimação específica, configura-se a deserção e o recurso não é conhecido. — ApCiv 5000038-03.2021.4.03.6003, 27/10/2026 · Não conhecido
@@ -463,24 +641,38 @@ Gerado do índice dos julgados do Relator (1547 julgados, 1212 assuntos). Teses 
 - O limite mínimo de execução do artigo 8º da Lei 12.514/2011 não se aplica às execuções propostas antes da entrada em vigor da lei. Com base nisso, a sentença que extinguiu a execução deve ser reformada para que o feito prossiga. — ApCiv 5000381-90.2022.4.03.6123, 21/10/2022 · Provido
 - O limite mínimo de anuidades do art. 8º da Lei 12.514/2011 não se aplica às execuções propostas antes de sua vigência. A decisão monocrática negou provimento à apelação com base em precedente repetitivo do STJ. — ApCiv 5026308-12.2021.4.03.6182, 25/07/2022 · Desprovido · Tema 696/STJ
 
-## Execução fiscal de conselho profissional. Limite mínimo de valor. Lei 14.195/2021. Aplicação a processos em curso (3)
--  — AI 5007845-70.2023.4.03.0000, 31/03/2023 ·  · Tema 696/STJ
-- A lei processual nova não se aplica às execuções já em curso, conforme a tese firmada no repetitivo sobre o artigo 8º da Lei 12.514/2011. Por isso, a execução deve ter regular processamento e não deve ser sobrestada nem arquivada.</tese>
-<parameter name="resultado">Provido — AI 5026418-93.2022.4.03.0000, 02/12/2022 ·  · Tema 696/STJ
-- Não se aplica o novo limite do artigo 8º da Lei 12.514/2011 às execuções propostas antes da lei nova, conforme precedente repetitivo. Dá-se provimento ao agravo para regular processamento da execução. — AI 5024715-64.2021.4.03.0000, 22/07/2022 · Provido · Tema 696/STJ
-
-## Embargos à execução fiscal sem garantia do juízo (3)
-- Em execução fiscal, a admissão de embargos exige garantia do juízo, nos termos do artigo 16, § 1º, da LEF, não se aplicando subsidiariamente o artigo 914 do CPC. Inexistindo garantia, os embargos não são admitidos.</tese>
-<parameter name="resultado">Desprovido — ApCiv 5004900-23.2022.4.03.6119, 21/03/2023 · 
-- Em execução fiscal, a admissão dos embargos depende da garantia do juízo, nos termos do artigo 16, § 1º, da LEF, e não do artigo 914 do CPC. Sem garantia, não se admite a oposição de embargos; com garantia parcial, admitem-se os embargos sujeitos ao complemento da segurança ou à comprovação da insuficiência patrimonial.</tese>
-<parameter name="resultado">Desprovido — ApCiv 5062058-36.2022.4.03.9999, 28/09/2022 · 
-- Em execução fiscal, a admissão dos embargos depende da garantia do juízo, nos termos do artigo 16, § 1º, da LEF, e não do artigo 914 do CPC. A existência de outras execuções não comprova, por si só, a hipossuficiência do executado. — ApCiv 0012020-21.2015.4.03.6000, 15/09/2022 · Desprovido
-
 ## Notificação do lançamento e presunção de liquidez da CDA em execução fiscal (3)
 - A CDA goza de presunção de liquidez e certeza, e cabe ao devedor provar a irregularidade da notificação do lançamento. Sentença que extinguiu a execução por falta dessa comprovação foi reformada.</tese>
 <parameter name="resultado">Provido — ApCiv 5000719-98.2020.4.03.6102, 16/03/2023 · 
 - A presunção de liquidez e certeza da CDA impõe ao devedor o ônus de provar a falta de notificação regular do lançamento. Sem prova dessa irregularidade, não se mantém a extinção da execução. — ApCiv 5001228-92.2021.4.03.6102, 16/03/2023 · Provido
 - A impugnação à CDA é ônus do devedor, que deve alegar e provar o fato constitutivo da nulidade. Sem essa prova, a presunção de liquidez e certeza do título prevalece. — ApCiv 0005757-45.2013.4.03.6128, 28/11/2022 · Provido
+
+## Execução fiscal de conselho profissional; valor mínimo para ajuizamento; Lei 14.195/2021 (3)
+- Com a Lei 14.195/2021, execuções fiscais de conselhos de valor inferior ao novo piso mínimo devem ser arquivadas sem baixa na distribuição. A regra processual nova alcança processos em curso, conforme entendimento do STJ sobre a Lei 12.514/2011. — ApCiv 5000900-28.2022.4.03.6103, 23/02/2023 · Parcialmente provido
+-  — ApCiv 5026580-06.2021.4.03.6182, 08/02/2023 ·  · Tema 696/STJ
+- A lei processual nova que eleva o valor mínimo para execução fiscal de conselho profissional aplica-se aos processos em curso, conforme o precedente repetitivo sobre a norma anterior. O recurso contra a extinção da execução foi desprovido por decisão monocrática. — ApCiv 5010141-12.2021.4.03.6119, 08/07/2022 · Desprovido
+
+## Execução fiscal de conselho profissional; limite mínimo de valor; Lei 14.195/2021; aplicação a processos em curso (3)
+- A nova regra do artigo 8º da Lei 12.514/2011 não se aplica a execuções já propostas antes de sua vigência, conforme a Tese 696/STJ. Dá-se provimento ao agravo para regular processamento da execução.</tese>
+<parameter name="resultado">Provido — AI 5002146-98.2023.4.03.0000, 08/02/2023 ·  · Tema 696/STJ
+-  — AI 5024333-71.2021.4.03.0000, 25/04/2022 ·  · Tema 696/STJ
+-  — AI 5023423-44.2021.4.03.0000, 25/04/2022 ·  · Tema 696/STJ
+
+## Execução fiscal de conselho profissional, valor mínimo, Lei 14.195/2021, aplicação a processos em curso (3)
+- A nova regra de valor mínimo para execução de conselho profissional não se aplica a execuções ajuizadas antes de sua vigência, conforme o precedente repetitivo sobre a lei processual nova. Dá-se provimento para regular processamento da execução. — AI 5002152-08.2023.4.03.0000, 08/02/2023 · Provido · Tema 696/STJ
+- A lei processual nova não se aplica às execuções fiscais já em curso, conforme decidido pelo STJ no rito repetitivo do Tema 696. Por isso, a execução deve ter regular processamento.</tese>
+<parameter name="resultado">Provido — AI 5026946-64.2021.4.03.0000, 25/04/2022 ·  · Tema 696/STJ
+-  — AI 5026058-95.2021.4.03.0000, 25/04/2022 ·  · Tema 696/STJ
+
+## Substituição de penhora on-line por seguro-garantia em execução fiscal (3)
+- Valores penhorados em execução fiscal só podem ser substituídos por seguro-garantia em situações excepcionais, que justifiquem a aplicação do princípio da menor onerosidade. A garantia em ação cautelar não vale quando a cautelar foi extinta sem julgamento de mérito. — AI 5019327-83.2021.4.03.0000, 06/02/2023 · Desprovido
+- Valores penhorados em execução fiscal só podem ser substituídos por seguro-garantia em situações excepcionais que justifiquem o princípio da menor onerosidade, em detrimento da ordem legal de preferência. A mera conveniência do devedor não basta para afastar a recusa da Fazenda. — AI 5008163-87.2022.4.03.0000, 24/05/2022 · Desprovido
+- Valores penhorados só podem ser substituídos por seguro-garantia em situações excepcionais que justifiquem a menor onerosidade, em detrimento da ordem legal de preferência. Não basta a conveniência do devedor. — AI 5001104-82.2021.4.03.0000, 12/04/2022 · Desprovido
+
+## Agravo de instrumento prejudicado por sentença superveniente em embargos à execução fiscal (3)
+-  — AI 5003431-63.2022.4.03.0000, 30/01/2023 · Prejudicado
+-  — AI 5010093-43.2022.4.03.0000, 17/01/2023 · 
+-  — AI 5000011-50.2022.4.03.0000, 22/06/2022 · Prejudicado
 
 ## Prescrição de anuidades de conselho profissional em execução fiscal (3)
 - A prescrição conta-se a partir do surgimento do direito de executar, que é o vencimento de cada anuidade. Dado o texto recebido, o provimento da apelação rejeitou a exceção de pré-executividade e afastou a verba honorária. — ApCiv 5013073-75.2021.4.03.6182, 26/09/2022 · Provido
@@ -498,14 +690,80 @@ Gerado do índice dos julgados do Relator (1547 julgados, 1212 assuntos). Teses 
 - A nova regra do artigo 8º da Lei 12.514/2011 não alcança execuções já ajuizadas, conforme a Tese 696/STJ. Dá-se provimento ao agravo para determinar o regular processamento da execução. — AI 5023363-37.2022.4.03.0000, 02/09/2022 · Provido · Tema 696/STJ
 -  — AI 5022413-28.2022.4.03.0000, 22/08/2022 ·  · Tema 696/STJ
 
-## Execução fiscal de conselho profissional de baixo valor; interesse de agir (2)
--  — ApCiv 5008671-17.2018.4.03.6000, 19/11/2026 ·  · Tema 1.184/STF, Tema 109/STF
-- Nega-se provimento à apelação de conselho profissional. Aplica-se o entendimento do STF no Tema 1.184 sobre inviabilidade de execução fiscal de baixo valor, com possibilidade de protesto da certidão da dívida ativa. — ApCiv 5001190-95.2021.4.03.6000, 19/11/2026 · Desprovido · Tema 1.184/STF, Tema 109/STF
+## Extinção de execução fiscal por abandono sem intimação pessoal prévia (3)
+- A extinção do processo por abandono exige, após trinta dias de inércia, intimação pessoal da parte para suprir a falta em cinco dias. Ausente essa intimação, a sentença terminativa é reformada. — ApCiv 5002485-63.2020.4.03.6143, 30/08/2022 · Provido
+- A extinção do processo por abandono exige, após trinta dias de inércia, intimação prévia e pessoal da exequente para suprir a falta em cinco dias. Sem essa intimação, a sentença terminativa não se sustenta. Apelação desprovida por decisão monocrática. — ApCiv 5004572-43.2019.4.03.6105, 12/07/2022 · Desprovido
+- Não basta o decurso de trinta dias sem promoção do exequente para o abandono. Antes da extinção, o juízo deve intimar especificamente a parte, com prazo de cinco dias e advertência de extinção sem resolução do mérito. Sentença desconstituída. — ApCiv 5000774-02.2019.4.03.6129, 05/07/2022 · Provido
+
+## Pesquisa RENAJUD em execução fiscal; localização de bens do executado (3)
+- A pesquisa RENAJUD para localizar devedor ou bens é medida executiva que não depende do esgotamento de outras diligências pelo executado. Não configura transferência indevida de ônus do exequente ao Judiciário. — AI 5020624-91.2022.4.03.0000, 04/08/2022 · Provido
+- A pesquisa ao RENAJUD é medida executiva que não depende de exaurimento de outras diligências pelo executado. Não configura transferência indevida de ônus do exequente ao Judiciário. — AI 5002850-48.2022.4.03.0000, 25/02/2022 · Provido
+-  — AI 5005052-95.2022.4.03.0000, 25/02/2022 · 
+
+## Sobrestamento de execução fiscal de conselho profissional com valor inferior ao mínimo legal (3)
+-  — AI 5020410-03.2022.4.03.0000, 01/08/2022 · Provido
+-  — AI 5011146-59.2022.4.03.0000, 05/05/2022 ·  · Tema 696/STJ
+-  — AI 5006224-72.2022.4.03.0000, 12/04/2022 ·  · Tema 696/STJ
+
+## Impenhorabilidade de saldos bancários até quarenta salários mínimos em execução fiscal (3)
+- A impenhorabilidade do artigo 833, X, do CPC alcança saldos bancários de qualquer espécie até quarenta salários mínimos, independentemente da natureza salarial dos valores. Agravo de instrumento desprovido por decisão monocrática com base no artigo 932 do CPC. — AI 5002115-15.2022.4.03.0000, 28/06/2022 · Desprovido
+- A impenhorabilidade do artigo 833, X, CPC, independe da natureza dos valores e alcança saldos bancários de qualquer espécie, não apenas a caderneta de poupança, até quarenta salários mínimos. Recurso negado por decisão monocrática com base no artigo 932, CPC. — AI 5031893-64.2021.4.03.0000, 13/06/2022 · Desprovido
+- A impenhorabilidade do artigo 833, X, do CPC alcança saldos bancários de qualquer espécie até quarenta salários mínimos, independentemente da natureza salarial dos valores. Agravo negado por decisão monocrática fundada em jurisprudência do STJ. — AI 5011341-44.2022.4.03.0000, 13/06/2022 · Desprovido
+
+## Execução fiscal de baixo valor de conselho profissional; interesse de agir (2)
+-  — ApCiv 0011723-77.2016.4.03.6000, 30/11/2026 ·  · Tema 109/STF
+-  — ApCiv 5003018-29.2021.4.03.6000, 25/11/2026 · Desprovido · Tema 109/STF
+
+## Execução fiscal de anuidades de conselho profissional sem notificação prévia comprovada (2)
+-  — ApCiv 5001955-37.2019.4.03.6000, 30/11/2026 · 
+-  — ApCiv 0006182-05.2012.4.03.6000, 28/11/2026 · 
+
+## Execução fiscal de baixo valor de conselho profissional; extinção sem resolução do mérito (2)
+-  — ApCiv 5004991-48.2023.4.03.6000, 30/11/2026 ·  · Tema 1.184/STF, Tema 109/STF
+- Provido o recurso para afastar a extinção sem resolução do mérito e determinar o regular prosseguimento da execução fiscal. O protesto prévio da CDA, comprovado nos autos, afasta a falta de interesse de agir. — ApelRemNec 5012361-10.2025.4.03.6000, 27/10/2026 · Provido · Tema 109/STF
+
+## Execução fiscal de conselho profissional de baixo valor; interesse de agir; protesto prévio (2)
+- Execução fiscal de baixo valor sem interesse de agir por falta de utilização de meios alternativos de cobrança, como o protesto da certidão da dívida ativa. Apelação de conselho profissional desprovida por decisão monocrática do relator. — ApCiv 0002403-71.2014.4.03.6000, 30/11/2026 · Desprovido · Tema 1.184/STF, Tema 109/STF
+-  — ApCiv 5002330-72.2018.4.03.6000, 26/11/2026 ·  · Tema 1.184/STF
+
+## Execução fiscal de conselho profissional; valor mínimo para ajuizamento (2)
+- O critério para viabilidade da execução de conselho profissional é o valor fixo previsto no artigo 8º da Lei 12.514/2011, na redação da Lei 14.195/2021, independentemente do valor cobrado pelo conselho. Execução de valor inferior ao mínimo não pode prosseguir.</tese>
+<parameter name="resultado">Desprovido — ApCiv 5002127-71.2022.4.03.6000, 30/11/2026 · 
+- O critério objetivo para a viabilidade da execução de crédito de conselho profissional é o valor fixo previsto no art. 8º da Lei 12.514/2011, na redação da Lei 14.195/2021, independentemente do valor cobrado pelo conselho. A pretensão de usar cinco vezes a anuidade de cada conselho foi rejeitada.</tese>
+<parameter name="resultado">Desprovido — ApCiv 5000492-12.2023.4.03.6003, 29/10/2026 · 
+
+## Notificação válida de anuidade de conselho profissional em execução fiscal (2)
+-  — ApCiv 5004611-25.2023.4.03.6000, 28/11/2026 · 
+- A regular notificação do devedor para pagamento é requisito indispensável à constituição e execução do crédito de anuidade de conselho profissional. Sem essa comprovação, a execução fiscal deve ser extinta sem resolução do mérito. — ApCiv 5001171-89.2021.4.03.6000, 14/09/2026 · Desprovido
+
+## Multa de conselho de farmácia fixada em salários mínimos (2)
+- A fixação de multa administrativa em múltiplos do salário mínimo não viola o art. 7º, IV, da Constituição Federal. Afastada a nulidade das CDAs, com prosseguimento da execução.</tese>
+<parameter name="resultado">Provido — ApCiv 5001198-37.2019.4.03.6002, 26/11/2026 ·  · Tema 1.244/STF
+- É inconstitucional a indexação de multa administrativa ao salário mínimo. Resta restabelecida a redação originária do artigo 24, parágrafo único, da Lei 3.820/1960, com valores em cruzeiros convertidos e atualizados conforme a legislação.</tese>
+<parameter name="resultado">Desprovido — ApCiv 5004605-59.2020.4.03.6182, 13/04/2023 · 
+
+## Execução de anuidades de conselho profissional sem comprovação de notificação válida (2)
+-  — ApCiv 0003819-40.2015.4.03.6000, 26/11/2026 · 
+- A comprovação da regular notificação do devedor para pagamento de anuidade de conselho profissional é requisito indispensável à constituição e execução do crédito. Ausente essa prova, mantém-se a extinção do processo sem resolução de mérito. — ApCiv 0003933-08.2017.4.03.6000, 25/11/2026 · Desprovido
+
+## Execução fiscal de conselho profissional de baixo valor; interesse de agir; protesto e cadastro de inadimplentes (2)
+-  — ApCiv 5008308-93.2019.4.03.6000, 26/11/2026 · Desprovido · Tema 1.184/STF
+-  — ApCiv 5006878-38.2021.4.03.6000, 26/11/2026 · Desprovido · Tema 1.184/STF
+
+## Execução fiscal de conselho profissional de baixo valor; extinção sem resolução do mérito por ausência de protesto (2)
+- A inviabilidade de execução fiscal de baixo valor, nos termos do Tema 1.184/STF, impõe a extinção do processo quando não há prévio protesto ou inclusão do nome do devedor em cadastros de inadimplentes. Recurso sem provimento por decisão monocrática, com base no artigo 932 do CPC.</tese>
+<parameter name="resultado">Desprovido — ApCiv 5010609-42.2021.4.03.6000, 25/11/2026 ·  · Tema 1.184/STF
+- Nega-se provimento à apelação do conselho, mantendo a extinção da execução de baixo valor sem resolução do mérito, com base na jurisprudência do STF sobre a inviabilidade de execuções fiscais de baixo valor (Tema 1.184). A decisão aplica o art. 932 do CPC e julga prejudicado o pedido de tutela recursal.</tese>
+<parameter name="resultado">Desprovido — ApCiv 5002645-61.2022.4.03.6000, 19/11/2026 ·  · Tema 1.184/STF, Tema 109/STF
 
 ## Execução fiscal de conselho profissional de baixo valor; extinção sem resolução do mérito por falta de protesto (2)
 - Mantém-se a extinção da execução fiscal de baixo valor por falta de interesse de agir, conforme o Tema 1.184 do STF. A alteração legislativa que permitiu o protesto da dívida ativa afasta a aplicação do Tema 109 quanto à ausência de prévia tentativa de cobrança.</tese>
 <parameter name="resultado">Desprovido — ApCiv 0001820-81.2017.4.03.6000, 19/11/2026 ·  · Tema 1.184/STF, Tema 109/STF
 -  — ApCiv 5001022-59.2022.4.03.6000, 19/11/2026 ·  · Tema 1.184/STF, Tema 109/STF
+
+## Execução fiscal de anuidades de conselho profissional; valor mínimo para ajuizamento (2)
+-  — AI 5011398-23.2026.4.03.0000, 29/10/2026 ·  · Tema 1.193/STJ
+-  — ApCiv 5002802-57.2021.4.03.6133, 29/03/2022 · 
 
 ## Limite mínimo para execução fiscal de anuidade de conselho profissional (2)
 - O critério objetivo de viabilidade da execução é o valor fixo do artigo 8º da Lei 12.514/2011, na redação da Lei 14.195/2021, anualmente corrigido, independentemente do valor cobrado pelo conselho. Sentença que extinguiu a execução por valor inferior ao mínimo legal foi mantida.</tese>
@@ -545,6 +803,10 @@ Gerado do índice dos julgados do Relator (1547 julgados, 1212 assuntos). Teses 
 ## Conflito de competência em execução fiscal; prevenção por antecipação de garantia (2)
 -  — CCCiv 5030648-47.2023.4.03.0000, 10/01/2024 · 
 - Em antecipação de penhora ou garantia, sem risco de decisões contraditórias, a reunião de feitos é inviável quando puder gerar tumulto processual ou prejuízo à satisfação da tutela. Reconhece-se competente o juízo suscitado, que não recebeu a execução fiscal por prevenção. — CCCiv 5021600-64.2023.4.03.0000, 23/08/2023 · Provido
+
+## Honorários em extinção de execução fiscal por prescrição intercorrente sem resistência da exequente (2)
+-  — ApCiv 0001499-15.1999.4.03.6182, 31/08/2023 · 
+- Na execução fiscal extinta por prescrição intercorrente sem resistência da exequente, não cabe condenação em honorários advocatícios em favor do executado, pela regra da causalidade. Recurso desprovido por decisão monocrática. — ApCiv 0007635-28.1999.4.03.6182, 29/04/2022 · Desprovido
 
 ## Suspensão de alienação judicial de imóveis penhorados em execução fiscal (2)
 -  — AI 5023066-93.2023.4.03.0000, 28/08/2023 · Prejudicado
@@ -593,6 +855,10 @@ Gerado do índice dos julgados do Relator (1547 julgados, 1212 assuntos). Teses 
 - A tese de inconstitucionalidade da Lei 14.195/2021 foi rejeitada, pois o valor mínimo para ajuizamento preexistia e a emenda congressual é admissível em medida provisória. Porém a nova regra não atinge execuções já ajuizadas, de modo que o arquivamento sem baixa não pode ser determinado com base no novo valor.</tese>
 <parameter name="resultado">Provido — AI 5008009-69.2022.4.03.0000, 19/12/2022 ·  · Tema 696/STJ
 
+## Execução fiscal de conselho profissional; valor mínimo; aplicação da Lei 14.195/2021 a processos em curso (2)
+-  — AI 5006344-81.2023.4.03.0000, 23/03/2023 ·  · Tema 696/STJ
+-  — AI 5016781-21.2022.4.03.0000, 28/06/2022 · 
+
 ## Execução fiscal de anuidade; notificação do lançamento; ônus probatório do devedor (2)
 -  — ApCiv 5001622-65.2022.4.03.6102, 16/03/2023 · Provido
 - A CDA goza de presunção de liquidez e certeza, cabendo ao devedor provar a irregularidade da notificação do lançamento. Sem essa prova, não se extingue a execução de ofício. — ApCiv 5002108-84.2021.4.03.6102, 20/09/2022 · Provido
@@ -619,6 +885,10 @@ Gerado do índice dos julgados do Relator (1547 julgados, 1212 assuntos). Teses 
 - Cabe ao juízo da recuperação judicial verificar a viabilidade da constrição feita em execução fiscal, observando a cooperação jurisdicional. Não havendo esse pronunciamento, os autos voltam ao juízo da execução para as providências cabíveis.</tese>
 <parameter name="resultado">Provido — AI 5007405-11.2022.4.03.0000, 07/03/2023 ·  · Tema 987/STJ
 
+## Bloqueio reiterado de ativos financeiros via SISBAJUD em execução fiscal (2)
+-  — AI 5006155-06.2023.4.03.0000, 09/03/2023 · 
+-  — AI 5006638-70.2022.4.03.0000, 30/06/2022 · 
+
 ## Redirecionamento de execução fiscal a grupo econômico de fato e sucessão empresarial (2)
 - O incidente de desconsideração da personalidade jurídica é incompatível com o rito da execução fiscal, e o grupo econômico de fato só gera responsabilidade com abuso de personalidade. A prescrição para redirecionamento conta da ciência de fatos novos, como a blindagem patrimonial. — AI 5017111-52.2021.4.03.0000, 06/03/2023 · Desprovido · Tema 444/STJ
 - Grupo econômico, por si, não gera responsabilidade tributária mútua. Demonstrado abuso de personalidade jurídica, por desvio de finalidade ou confusão patrimonial, admite-se a inclusão da empresa no polo passivo. O prazo prescricional para redirecionamento, em caso de fatos distintos apurados depois, conta-se da ciência desses fatos pelo Fisco.</tese>
@@ -638,21 +908,25 @@ Gerado do índice dos julgados do Relator (1547 julgados, 1212 assuntos). Teses 
 - Na vigência da Lei 11.382/2006, o bloqueio eletrônico de ativos financeiros em execução fiscal não exige o esgotamento de diligências prévias e não se submete ao artigo 185-A do CTN. O agravo foi provido monocraticamente com base no artigo 932 do CPC. — AI 5001031-42.2023.4.03.0000, 27/02/2023 · Provido
 - Na vigência da Lei 11.382/2006, a penhora eletrônica de ativos financeiros em execução fiscal não exige esgotamento de diligências prévias e não se submete ao artigo 185-A do CTN. Agravo desprovido por decisão monocrática do relator. — AI 5006906-27.2022.4.03.0000, 11/01/2023 · Desprovido
 
-## Execução fiscal de conselho profissional; valor mínimo para ajuizamento; Lei 14.195/2021 (2)
-- Com a Lei 14.195/2021, execuções fiscais de conselhos de valor inferior ao novo piso mínimo devem ser arquivadas sem baixa na distribuição. A regra processual nova alcança processos em curso, conforme entendimento do STJ sobre a Lei 12.514/2011. — ApCiv 5000900-28.2022.4.03.6103, 23/02/2023 · Parcialmente provido
--  — ApCiv 5026580-06.2021.4.03.6182, 08/02/2023 ·  · Tema 696/STJ
+## Honorários em exceção de pré-executividade com prescrição intercorrente sem resistência da exequente (2)
+-  — ApCiv 0000415-36.2020.4.03.9999, 16/02/2023 · 
+-  — ApCiv 0003297-93.2008.4.03.6182, 18/02/2022 · 
 
 ## Prescrição para redirecionamento da execução fiscal ao sócio por dissolução irregular (2)
 - O prazo de cinco anos para redirecionamento começa com a constatação de indício de dissolução irregular, quando o Fisco não pratica atos concretos de cobrança. Reconhecida a prescrição, mantém-se o acórdão em juízo de retratação. — ApCiv 0008573-80.2001.4.03.6108, 16/02/2023 · Acórdão mantido · Tema 444/STJ
 - Não há prescrição para o redirecionamento quando a Fazenda demonstra atuação contínua no feito e a demora decorre de atos do próprio Judiciário, sem inércia atribuível ao exequente. Aplica-se o precedente repetitivo que exige inércia da Fazenda no quinquênio, após a citação da empresa ou o ato inequívoco de dissolução irregular. — AI 0024876-72.2015.4.03.0000, 02/12/2022 · Provido · Tema 444/STJ
 
+## Penhora em execução fiscal de empresa em recuperação judicial (2)
+- A suspensão nacional de execuções fiscais contra empresa em recuperação judicial não prevalece após a Lei 14.112/2020. Cabe ao juízo da recuperação verificar a viabilidade da constrição, por cooperação jurisdicional, sem paralisar a execução fiscal. — AI 5031737-76.2021.4.03.0000, 14/02/2023 · Desprovido · Tema 987/STJ
+-  — AI 5020197-70.2017.4.03.0000, 25/03/2022 ·  · Tema 987/STJ
+
 ## Impenhorabilidade de saldos bancários até 40 salários mínimos em execução fiscal (2)
 - A impenhorabilidade do artigo 833, X, do CPC alcança saldos bancários de qualquer espécie até o limite de quarenta salários mínimos, independentemente da natureza salarial dos valores. Recurso negado com base em jurisprudência consolidada do STJ, em decisão monocrática. — AI 5001552-84.2023.4.03.0000, 09/02/2023 · Desprovido
 - A impenhorabilidade do artigo 833, X, CPC, alcança saldos bancários de qualquer espécie, e não apenas caderneta de poupança, até o limite de quarenta salários mínimos. Dá-se provimento ao agravo para desbloquear os valores. — AI 5031360-71.2022.4.03.0000, 23/01/2023 · Provido
 
-## Agravo de instrumento prejudicado por sentença superveniente em embargos à execução fiscal (2)
--  — AI 5003431-63.2022.4.03.0000, 30/01/2023 · Prejudicado
--  — AI 5010093-43.2022.4.03.0000, 17/01/2023 · 
+## Execução fiscal de conselho profissional; limite mínimo do art. 8º da Lei 12.514/2011 com redação da Lei 14.195/2021 (2)
+- A lei processual nova não se aplica às execuções fiscais já em curso, conforme o precedente repetitivo sobre a Lei 12.514/2011. Dá-se provimento ao agravo para regular processamento da execução. — AI 5002156-45.2023.4.03.0000, 08/02/2023 · Provido · Tema 696/STJ
+-  — AI 5010204-27.2022.4.03.0000, 26/04/2022 ·  · Tema 696/STJ
 
 ## Suspensão de execução fiscal por liminar em conflito de competência; perda de objeto do agravo (2)
 -  — AI 5019281-31.2020.4.03.0000, 26/01/2023 · 
@@ -729,9 +1003,15 @@ Gerado do índice dos julgados do Relator (1547 julgados, 1212 assuntos). Teses 
 <parameter name="resultado">Provido — AI 0027569-29.2015.4.03.0000, 02/12/2022 ·  · Tema 444/STJ
 - O prazo de redirecionamento começa a correr do ato inequívoco de dissolução irregular, não da citação da empresa, quando a dissolução for posterior à citação. Sem transcurso do lustro a partir desse ato, não há prescrição. — AI 0025875-25.2015.4.03.0000, 02/12/2022 · Provido · Tema 444/STJ
 
-## Exceção de pré-executividade em execução fiscal de PIS/COFINS com ICMS na base de cálculo (2)
--  — AI 5025719-44.2018.4.03.0000, 18/11/2022 · 
-- A exceção de pré-executividade é cabível para questões de ordem pública e vícios objetivos do título quanto à certeza, liquidez e exigibilidade, desde que não haja dilação probatória. A decisão negou provimento ao agravo de instrumento, com base no artigo 932 do CPC. — AI 5022059-03.2022.4.03.0000, 22/08/2022 · Desprovido
+## Prescrição para redirecionamento da execução fiscal a sócios por dissolução irregular (2)
+- Não há prescrição para o redirecionamento quando não se demonstra inércia da Fazenda Pública no lustro seguinte ao ato que deflagra o prazo. Cabe à instância ordinária examinar os atos concretos de cobrança praticados no curso do prazo. — AI 0019405-75.2015.4.03.0000, 02/12/2022 · Provido · Tema 444/STJ
+- Não há prescrição quando o pedido de redirecionamento é feito dentro do quinquênio contado da constatação da dissolução irregular e a citação ocorre após o pedido sem demora imputável à Fazenda Pública. O atraso decorrente do mecanismo judiciário não é atribuível ao exequente. — ApCiv 0009595-81.2007.4.03.6103, 04/07/2022 · Acórdão mantido · Tema 444/STJ
+
+## Sobrestamento de execução fiscal de conselho profissional por valor mínimo; aplicação da Lei 14.195/2021 (2)
+- A aplicabilidade da lei processual nova aos processos em curso já foi definida pelo STJ em repetitivo, que afastou a aplicação do artigo 8º da Lei 12.514/2011 às execuções propostas antes de sua vigência. Por isso, o sobrestamento não se sustenta e a execução deve ter regular processamento.</tese>
+<parameter name="resultado">Provido — AI 5030588-11.2022.4.03.0000, 17/11/2022 ·  · Tema 696/STJ
+- A questão da aplicação da lei processual nova a processos em curso já foi decidida pelo STJ em rito repetitivo (Tema 696), que afastou a aplicação do artigo 8º da Lei 12.514/2011 às execuções propostas antes de sua vigência. Agravo desprovido por decisão monocrática.</tese>
+<parameter name="resultado">Desprovido — AI 5006713-12.2022.4.03.0000, 12/04/2022 ·  · Tema 696/STJ
 
 ## Anuidade de conselho; notificação presumida do lançamento; ônus probatório do devedor (2)
 - Em execução de anuidade de conselho, a CDA goza de presunção de liquidez e certeza. Cabe ao devedor provar a ausência de notificação do lançamento, e não ao exequente comprovar, de início, o recebimento. — ApCiv 5001322-40.2021.4.03.6102, 03/11/2022 · Provido
@@ -750,6 +1030,14 @@ Gerado do índice dos julgados do Relator (1547 julgados, 1212 assuntos). Teses 
 ## Multa de conselho profissional fixada em salários-mínimos (2)
 - Multa punitiva de conselho profissional tem natureza de penalidade, não monetária, então não se aplica a vedação do salário-mínimo como indexador. A fixação em salários-mínimos é admissível nos termos do art. 24, parágrafo único, da Lei 3.820/1960. — ApCiv 0013040-93.2009.4.03.6182, 07/10/2022 · Provido
 - Multa punitiva de conselho profissional tem natureza de penalidade, não monetária, e pode ser fixada em salários-mínimos. Não se aplica a vedação de indexação da Lei 6.205/1975. — ApCiv 0011059-29.2009.4.03.6182, 07/10/2022 · Provido
+
+## Bloqueio de ativos financeiros via SISBAJUD com reiteração automática (teimosinha) em execução fiscal (2)
+- Na vigência da Lei 11.382/2006, a pesquisa, bloqueio e penhora eletrônica de ativos financeiros em execução fiscal não exige esgotamento de diligências prévias e não se submete ao artigo 185-A do CTN. Agravo provido por decisão monocrática. — AI 5027063-21.2022.4.03.0000, 06/10/2022 · Provido
+-  — AI 5006359-84.2022.4.03.0000, 30/06/2022 · 
+
+## Execução fiscal de conselho profissional; valor mínimo; Lei 14.195/2021; aplicação a execuções em curso (2)
+- A regra do art. 8º da Lei 12.514/2011 não se aplica às execuções propostas antes de sua entrada em vigor, por se tratar de norma processual com aplicação imediata apenas a feitos novos. Afasta-se o sobrestamento e determina-se o regular processamento da execução. — AI 5026413-71.2022.4.03.0000, 03/10/2022 · Provido · Tema 696/STJ
+-  — AI 5008967-55.2022.4.03.0000, 22/04/2022 ·  · Tema 696/STJ
 
 ## Anuidade de conselho profissional; notificação presumida do lançamento; ônus probatório do devedor (2)
 - Em execução de anuidade, a CDA goza de presunção de liquidez e certeza, e cabe ao devedor provar a ausência de notificação do lançamento. Sentença que extinguiu a execução por falta de prova da notificação foi reformada. — ApCiv 0002712-91.2017.4.03.6128, 30/09/2022 · Provido
@@ -771,19 +1059,347 @@ Gerado do índice dos julgados do Relator (1547 julgados, 1212 assuntos). Teses 
 -  — AI 5022374-31.2022.4.03.0000, 29/08/2022 ·  · Tema 696/STJ
 - A norma processual nova não se aplica às execuções ajuizadas antes de sua entrada em vigor, conforme o entendimento firmado em repetitivo sobre a redação original do mesmo artigo. Dá-se provimento ao agravo para regular processamento da execução. — AI 5019554-39.2022.4.03.0000, 22/07/2022 · Provido · Tema 696/STJ
 
+## Honorários em execução fiscal extinta por prescrição intercorrente (2)
+- A extinção da execução fiscal por prescrição intercorrente, sem resistência da exequente, não afasta o princípio da causalidade contra o devedor e não atrai a condenação da Fazenda Pública em honorários. O texto não permite concluir com segurança o desfecho quanto aos honorários no caso concreto, pois o trecho decisivo está incompleto.</tese>
+<parameter name="resultado">Desprovido — ApCiv 0008585-22.2005.4.03.6119, 25/08/2022 · 
+- Extinta a execução por prescrição intercorrente, sem resistência da exequente, não cabe condenação da Fazenda em honorários, pelo princípio da causalidade. Dá-se provimento à apelação para afastar a verba honorária. — ApCiv 0012100-85.2011.4.03.6109, 14/06/2022 · Provido
+
+## Substituição de penhora em dinheiro por seguro-garantia em execução fiscal (2)
+- Valores penhorados em execução fiscal só podem ser substituídos por seguro-garantia em situações excepcionais que justifiquem a aplicação do princípio da menor onerosidade. A simples conveniência do devedor não basta para afastar a ordem legal de preferência. — AI 5021937-87.2022.4.03.0000, 24/08/2022 · Desprovido
+- Valores penhorados em execução fiscal só podem ser substituídos por seguro-garantia em situações excepcionais que justifiquem a menor onerosidade, em detrimento da ordem legal de preferência. A alegação de dificuldades financeiras e impacto da pandemia não basta para tanto. — AI 5016368-76.2020.4.03.0000, 12/04/2022 · Desprovido
+
+## Execução fiscal de conselho profissional; sobrestamento por valor mínimo da dívida; Lei 14.195/2021 (2)
+- A norma processual nova não se aplica às execuções propostas antes de sua vigência, conforme o precedente repetitivo sobre a redação original do artigo 8º da Lei 12.514/2011. Em consequência, a execução deve ter regular processamento.</tese>
+<parameter name="resultado">Provido — AI 5022418-50.2022.4.03.0000, 22/08/2022 ·  · Tema 696/STJ
+- A regra do artigo 8º da Lei 12.514/2011 não se aplica às execuções propostas antes de sua entrada em vigor, conforme precedente repetitivo do STJ. Execução fiscal anterior deve ter regular processamento. — AI 5025428-39.2021.4.03.0000, 25/04/2022 · Provido · Tema 696/STJ
+
+## Sobrestamento de execução fiscal de conselho profissional por valor inferior ao mínimo da Lei 14.195/2021 (2)
+- A lei processual nova não se aplica às execuções propostas antes de sua vigência, conforme precedente repetitivo sobre o art. 8º da Lei 12.514/2011. Execução de valor inferior ao mínimo legal, ajuizada antes da nova lei, deve seguir seu regular processamento. — AI 5021675-40.2022.4.03.0000, 16/08/2022 · Provido · Tema 696/STJ
+-  — AI 5009667-31.2022.4.03.0000, 26/04/2022 ·  · Tema 696/STJ
+
+## Redirecionamento da execução fiscal ao sócio por dissolução irregular (2)
+- Em execução fiscal, dissolvida irregularmente a empresa, está legitimado o redirecionamento ao sócio-gerente. A dissolução irregular é presumida quando a empresa deixa de funcionar no domicílio fiscal sem comunicação aos órgãos competentes.</tese>
+<parameter name="resultado">Desprovido — AI 5021813-75.2020.4.03.0000, 12/08/2022 ·  · Tema 630/STJ
+- Em execução fiscal de dívida tributária ou não tributária, é legítimo o redirecionamento ao sócio-gerente quando dissolvida irregularmente a empresa. Presume-se a dissolução irregular quando a empresa deixa de funcionar no domicílio fiscal sem comunicação aos órgãos competentes.</tese>
+<parameter name="resultado">Desprovido — AI 5017211-07.2021.4.03.0000, 29/06/2022 ·  · Tema 630/STJ
+
 ## Lei 14.195/2021 e sobrestamento de execução fiscal de conselho profissional ajuizada antes da lei (2)
 - A lei processual nova não se aplica às execuções já ajuizadas antes de sua vigência, conforme precedente repetitivo. Assim, o sobrestamento e o arquivamento sem baixa não podem atingir a execução em curso. — AI 5020488-94.2022.4.03.0000, 04/08/2022 · Provido · Tema 696/STJ
 -  — AI 5020484-57.2022.4.03.0000, 04/08/2022 · 
+
+## Honorários em execução fiscal extinta por prescrição intercorrente após exceção de pré-executividade (2)
+- Não cabe condenar a exequente em honorários quando não resistiu ao pedido de extinção, por causa da prescrição intercorrente. O princípio da causalidade afasta a sucumbência da Fazenda que não resistiu. A decisão monocrática nega provimento à apelação com base no art. 932 do CPC. — ApCiv 0001006-95.2020.4.03.9999, 21/07/2022 · Desprovido
+-  — ApCiv 0068757-08.2000.4.03.6182, 29/06/2022 · 
+
+## Execução fiscal de dívida de conselho profissional abaixo do valor mínimo legal (2)
+-  — ApCiv 5026573-14.2021.4.03.6182, 11/07/2022 ·  · Tema 696/STJ
+-  — ApCiv 5001389-17.2022.4.03.6119, 08/07/2022 ·  · Tema 696/STJ
+
+## Execução fiscal de dívidas de conselho profissional abaixo do valor mínimo legal (2)
+-  — ApCiv 5010017-29.2021.4.03.6119, 08/07/2022 · 
+-  — ApCiv 5009559-63.2021.4.03.6102, 08/07/2022 ·  · Tema 696/STJ
+
+## Anuidades de conselho profissional fixadas em salários mínimos sem lei (2)
+-  — ApCiv 0001021-94.2005.4.03.6182, 07/07/2022 ·  · Tema 1.075/STF
+-  — ApCiv 0013481-40.2010.4.03.6182, 07/07/2022 ·  · Tema 877/STF
+
+## Execução fiscal de conselho profissional. Limite mínimo de valor. Lei 14.195/2021. Aplicação a execuções em curso (2)
+- Aplica-se a Tese 696/STJ: o limite mínimo de cobrança dos conselhos não atinge execuções propostas antes da vigência da norma. Afastado o sobrestamento e determinado o regular processamento da execução. — AI 5018039-66.2022.4.03.0000, 07/07/2022 · Provido · Tema 696/STJ
+- A norma processual nova não se aplica às execuções já ajuizadas antes de sua vigência, conforme o precedente repetitivo sobre a mesma matéria. Execução de valor inferior ao piso anterior deve ter regular processamento. — AI 5024110-21.2021.4.03.0000, 25/04/2022 · Provido · Tema 696/STJ
+
+## Embargos de declaração rejeitados; honorários por equidade em exceção de pré-executividade (2)
+-  — ApCiv 0039141-26.2016.4.03.6182, 04/07/2022 · 
+-  — AI 5003054-68.2017.4.03.0000, 03/06/2022 · 
+
+## Honorários em exceção de pré-executividade com prescrição intercorrente (2)
+-  — ApCiv 0000587-21.2000.4.03.6105, 27/06/2022 ·  · Tema 1.075/STF
+- O acolhimento de exceção de pré-executividade que extingue a execução fiscal permite condenação em honorários advocatícios. Na prescrição intercorrente, a exequente que não resistiu ao pedido não responde pela verba, por aplicação do princípio da causalidade.</tese>
+<parameter name="resultado">Desprovido — ApCiv 0503765-20.1996.4.03.6182, 13/06/2022 · 
+
+## Medida cautelar fiscal; agravo contra liminar prejudicado por sentença superveniente (2)
+- Sobrevindo sentença de mérito, a liminar fica substituída e o agravo interposto contra ela perde o objeto. O recurso é julgado prejudicado. — AI 5021501-65.2021.4.03.0000, 21/06/2022 · Prejudicado
+- A sentença superveniente tem conteúdo cognitivo mais amplo que a liminar e a substitui na íntegra. Por isso, o agravo interposto contra a liminar fica prejudicado por perda de objeto. — AI 5029533-59.2021.4.03.0000, 21/06/2022 · Prejudicado
+
+## IPTU cobrado de credora fiduciária em alienação fiduciária de imóvel (2)
+- Na alienação fiduciária de imóvel, o devedor fiduciante responde pelos tributos incidentes sobre o bem, salvo se o credor fiduciário for imitido na posse. Assim, a credora sem posse não é parte legítima para a execução do IPTU.</tese>
+<parameter name="resultado">Desprovido — ApCiv 0015142-44.2016.4.03.6182, 03/06/2022 · 
+-  — ApCiv 0024276-61.2017.4.03.6182, 03/06/2022 · 
+
+## Desbloqueio de valores bancários em execução fiscal; impenhorabilidade até quarenta salários mínimos (2)
+- A impenhorabilidade do artigo 833, X, do CPC alcança saldos bancários de qualquer espécie até quarenta salários mínimos, independentemente da natureza salarial dos valores. Decisão monocrática com base no artigo 932 do CPC, por jurisprudência do STJ.</tese>
+<parameter name="resultado">Provido — AI 5018109-20.2021.4.03.0000, 31/05/2022 · 
+-  — AI 5026236-44.2021.4.03.0000, 21/03/2022 · 
+
+## Execução fiscal de conselho profissional; sobrestamento por valor mínimo; lei nova (2)
+-  — AI 5024033-12.2021.4.03.0000, 25/04/2022 ·  · Tema 696/STJ
+-  — AI 5008964-03.2022.4.03.0000, 22/04/2022 ·  · Tema 696/STJ
+
+## Sobrestamento de execução fiscal de conselho profissional por valor baixo; Lei 14.195/2021 (2)
+- A nova regra sobre valor mínimo de execução de conselhos profissionais não se aplica às execuções já em curso. Vale o entendimento do REsp repetitivo que afastou a aplicação de norma processual nova aos processos em andamento. — AI 5006653-39.2022.4.03.0000, 12/04/2022 · Provido · Tema 696/STJ
+- A lei processual nova não se aplica às execuções fiscais já propostas, conforme a tese firmada em repetitivo sobre o art. 8º da Lei 12.514/2011. Dá-se provimento ao agravo para regular processamento da execução. — AI 5004901-32.2022.4.03.0000, 25/02/2022 · Provido · Tema 696/STJ
+
+## Sobrestamento de execução fiscal de conselho profissional por valor mínimo; aplicação da Lei 14.195/2021 a feitos anteriores (2)
+-  — AI 5007567-06.2022.4.03.0000, 29/03/2022 ·  · Tema 696/STJ
+-  — AI 5004411-10.2022.4.03.0000, 23/02/2022 ·  · Tema 696/STJ
+
+## Agravo contra recebimento de embargos sem efeito suspensivo em execução ambiental (1)
+- A tutela provisória de urgência exige probabilidade do direito e perigo de dano cumulativamente. Ausente um dos requisitos, a tutela é inviável. Ausente o perigo de dano, nega-se provimento ao agravo de instrumento. — AI 5000009-38.2026.4.03.0001, 08/12/2026 · Desprovido
+
+## Extinção de execução fiscal por pedido da exequente; perda de interesse processual em embargos (1)
+- A superveniência de fato que elimina a utilidade da tutela jurisdicional leva à extinção do processo sem resolução do mérito, matéria cognoscível de ofício. Extinta a execução fiscal, o objeto dos embargos desaparece e a apelação fica prejudicada. — ApCiv 5000614-52.2019.4.03.6007, 08/12/2026 · Prejudicado
+
+## Embargos à execução de conselho profissional; perda superveniente de interesse recursal após extinção da execução (1)
+- Extinta a execução fiscal sem resolução de mérito, com trânsito em julgado, a apelação nos embargos fica prejudicada por perda superveniente de interesse recursal, pois não há mais utilidade prática no provimento pretendido. — ApCiv 5002080-29.2024.4.03.6000, 08/12/2026 · Prejudicado
+
+## Nova avaliação de imóvel penhorado em execução fiscal (1)
+- O juiz pode ordenar medidas executivas para assegurar a satisfação do crédito, inclusive na execução fiscal. Nova avaliação do bem penhorado é admissível como medida de direção do processo executivo. — AI 5000859-92.2026.4.03.0001, 07/12/2026 · Desprovido
+
+## Penhora de imóvel sem valor comercial após recusa de oferta de outros bens (1)
+- A recusa da oferta de bens, justificada pelo Juízo em decisão já preclusa, não pode ser rediscutida em agravo contra a ordem de penhora posterior. A decisão monocrática negou provimento ao recurso por contrariedade à jurisprudência dominante do STJ, em linha com o artigo 932 do CPC. — AI 5013424-91.2026.4.03.0000, 07/12/2026 · Desprovido
+
+## Agravo de instrumento prejudicado por superveniência de sentença em execução fiscal (1)
+- A prolação de sentença nos autos principais substitui a decisão interlocutória agravada e esvazia o objeto do recurso. Por isso, o agravo de instrumento fica prejudicado, com fundamento no artigo 932, III, do CPC. — AI 5012422-23.2025.4.03.0000, 07/12/2026 · Prejudicado
+
+## Desbloqueio de valores via SisbaJud; falta de interesse recursal (1)
+-  — AI 5016367-52.2024.4.03.0000, 03/12/2026 · 
+
+## Apelação contra decisão parcial de mérito em embargos à execução fiscal (1)
+- Não cabe apelação contra decisão que extingue apenas em parte a execução fiscal, por não se tratar de sentença. A interposição do recurso errado constitui erro grosseiro, afastando a fungibilidade recursal. — ApCiv 0007294-38.2014.4.03.6000, 02/12/2026 · Não conhecido
+
+## Execução fiscal de anuidades de conselho de contabilidade; valor mínimo para ajuizamento (1)
+- O critério objetivo para viabilidade da execução é o valor fixo do artigo 8º da Lei 12.514/2011, na redação da Lei 14.195/2021, independentemente do valor fixado pelo conselho. Recurso desprovido por decisão monocrática.</tese>
+<parameter name="resultado">Desprovido — ApCiv 5000759-84.2023.4.03.6002, 02/12/2026 ·  · Tema 1.193/STJ
+
+## Renúncia à pretensão em embargos à execução; transação extraordinária da Lei 14.973/2024 (1)
+- A renúncia à pretensão formulada na ação, feita por procurador com poderes, independe de anuência da parte adversa e extingue o processo com resolução do mérito. Não são devidos honorários advocatícios, pois o encargo legal do Decreto-Lei 1.025/1969 substitui a condenação em honorários nas execuções fiscais.</tese>
+<parameter name="resultado">Outro — ApCiv 0000173-71.2019.4.03.6003, 02/12/2026 · 
+
+## FIES. Contrato de 2014. Taxa de juros zero não aplicável retroativamente (1)
+- A taxa de juros zero da Lei 13.530/2017 alcança apenas financiamentos concedidos a partir do primeiro semestre de 2018. Contrato anterior segue a taxa pactuada e a legislação vigente à época, sem renegociação judicial dos juros. — ApCiv 5005377-44.2024.4.03.6000, 30/11/2026 · Desprovido
+
+## Embargos à execução fiscal ANS; cancelamento administrativo da CDA por erro; honorários (1)
+-  — ApCiv 0001088-94.2017.4.03.6002, 30/11/2026 · 
+
+## Multas de conselho de farmácia por falta de responsável técnico em drogaria; coisa julgada anterior à Lei 13.021/2014 (1)
+- Título judicial transitado em julgado antes da Lei 13.021/2014 protege a responsabilidade técnica do técnico em farmácia na drogaria de sua propriedade, afastando a infração e a CDA. Configura-se litigância de má-fé do exequente que lavra autos de infração contrariando a coisa julgada.</tese>
+<parameter name="resultado">Desprovido — ApCiv 5000868-62.2018.4.03.6006, 30/11/2026 ·  · Tema 727/STJ, Tema 1.049/STF
+
+## Execução fiscal de conselho profissional de baixo valor; extinção sem resolução do mérito por falta de interesse de agir (1)
+-  — ApCiv 5000674-12.2020.4.03.6000, 30/11/2026 ·  · Tema 1.184/STF, Tema 109/STF
+
+## Conselho profissional. Anuidades. Notificação prévia do devedor para constituição do crédito (1)
+- A regular notificação do devedor sobre o lançamento de anuidade é requisito indispensável à constituição e execução do crédito. Não comprovada a notificação, mantém-se a extinção sem resolução do mérito. — ApCiv 0003540-11.2016.4.03.6003, 30/11/2026 · Desprovido
+
+## Anuidade de conselho profissional; notificação válida do devedor; extinção sem resolução do mérito (1)
+-  — ApCiv 0014423-94.2014.4.03.6000, 30/11/2026 · 
+
+## Execução fiscal de conselho profissional; extinção sem mérito por falta de protesto e de inscrição em cadastros de inadimplentes (1)
+- Nega-se provimento à apelação de conselho profissional. A execução de baixo valor é inviável sem protesto ou inscrição em cadastros de inadimplentes, conforme o entendimento do STF no Tema 1.184. O pedido de tutela recursal fica prejudicado. — ApCiv 5000646-44.2020.4.03.6000, 30/11/2026 · Desprovido · Tema 1.184/STF
+
+## Execução fiscal de conselho profissional; valor mínimo de ajuizamento; art. 8º da Lei 12.514/2011 (1)
+- O critério objetivo para a viabilidade da execução é o valor fixo previsto no art. 8º da Lei 12.514/2011, na redação da Lei 14.195/2021, independentemente do valor cobrado pelo conselho. Recurso negado com base no art. 932 do CPC, por jurisprudência consolidada do STJ e do TRF3.</tese>
+<parameter name="resultado">Desprovido — ApCiv 0014005-59.2014.4.03.6000, 30/11/2026 · 
+
+## Execução fiscal de baixo valor de conselho profissional; interesse de agir; protesto prévio da CDA (1)
+- A execução fiscal de baixo valor, sem prévio protesto da CDA, carece de interesse de agir, conforme o entendimento do STF no RE 1.355.208 (Tema 1.184). Apelação desprovida por decisão monocrática do relator. — ApCiv 5008374-10.2018.4.03.6000, 30/11/2026 · Desprovido · Tema 1.184/STF
+
+## Execução fiscal de conselho profissional; interesse de agir; protesto prévio; valor baixo (1)
+-  — ApCiv 5001896-49.2019.4.03.6000, 30/11/2026 ·  · Tema 1.184/STF
+
+## Execução fiscal de conselho profissional; extinção por falta de interesse de agir; prévio protesto da CDA (1)
+- Decisão monocrática negou provimento à apelação do conselho e manteve a extinção do processo sem resolução do mérito. O texto recebido não permite afirmar a fundamentação específica sobre protesto da CDA. — ApCiv 5006663-33.2019.4.03.6000, 30/11/2026 · Desprovido · Tema 1.184/STF, Tema 109/STF
+
+## Execução fiscal de conselho profissional; falta de protesto da CDA; interesse de agir (1)
+-  — ApCiv 5003584-75.2021.4.03.6000, 30/11/2026 ·  · Tema 109/STF
+
+## Execução fiscal de conselho profissional; falta de protesto da CDA e de inscrição em cadastros de inadimplentes (1)
+-  — ApCiv 5005503-07.2018.4.03.6000, 30/11/2026 ·  · Tema 109/STF
+
+## Extinção de execução fiscal de baixo valor proposta por conselho profissional (1)
+-  — ApCiv 5000244-42.2020.4.03.6006, 30/11/2026 · Desprovido · Tema 1.184/STF
+
+## Efeito suspensivo em embargos à execução de cédula de crédito rural (1)
+-  — AI 5007206-47.2026.4.03.0000, 30/11/2026 · Desprovido
+
+## Deserção de apelação por falta de preparo em dobro (1)
+- O preparo é requisito objetivo de admissibilidade recursal e deve ser comprovado no ato de interposição. A falta de recolhimento, mesmo após intimação específica, configura deserção e impõe o não conhecimento do recurso. — ApCiv 5000803-03.2023.4.03.6003, 30/11/2026 · Não conhecido
+
+## Notificação do devedor para pagamento de anuidade de conselho profissional (1)
+- A comprovação da regular notificação do devedor para pagamento é requisito indispensável à constituição e execução do crédito de anuidade de conselho profissional. Ausente essa prova, a sentença que extinguiu o processo sem resolução do mérito deve ser mantida. — ApCiv 5008801-70.2019.4.03.6000, 30/11/2026 · Desprovido
+
+## Execução fiscal de anuidades de conselho profissional sem notificação regular do devedor (1)
+-  — ApCiv 5000592-44.2021.4.03.6000, 30/11/2026 · 
+
+## Execução fiscal de anuidades de conselho profissional sem comprovação de notificação do devedor (1)
+-  — ApCiv 5000155-87.2018.4.03.6006, 30/11/2026 · 
+
+## Execução de anuidade de conselho profissional; notificação válida do lançamento (1)
+- A regular notificação do devedor é requisito indispensável à constituição e execução do crédito de anuidade de conselho profissional. Ausente a prova dessa notificação, mantém-se a extinção do processo sem resolução do mérito. — ApCiv 5003689-18.2022.4.03.6000, 30/11/2026 · Desprovido
+
+## Execução fiscal de anuidade de conselho profissional; notificação prévia do devedor e contraditório (1)
+- A comprovação da regular notificação do devedor é requisito indispensável à constituição e execução do crédito de anuidade de conselho. Por tratar-se de condição da ação, a matéria pode ser apreciada de ofício, sem ofensa ao princípio da não surpresa.</tese>
+<parameter name="resultado">Desprovido — ApCiv 5000084-48.2019.4.03.6007, 30/11/2026 · 
+
+## Execução fiscal de conselho profissional de baixo valor; extinção por falta de interesse de agir (1)
+- Não há interesse de agir ausente pela falta de protesto prévio da CDA. Execução fiscal de baixo valor pode ser extinta por falta de interesse de agir, conforme o RE 1.355.208, que admitiu a alteração legislativa que permitiu o protesto de CDA. — ApelRemNec 5002233-04.2020.4.03.6000, 30/11/2026 · Desprovido · Tema 109/STF, Tema 846/STJ
+
+## Execução fiscal de baixo valor de conselho profissional; interesse de agir e protesto prévio (1)
+- Não se conhece de apelação que, por decisão monocrática, nega provimento ao recurso contrário à jurisprudência. A extinção de execução fiscal de baixo valor por falta de interesse de agir é legítima, conforme entendimento do STF no RE 1.355.208. — ApCiv 5002155-05.2023.4.03.6000, 30/11/2026 · Desprovido · Tema 109/STF
+
+## Execução fiscal de conselho profissional; baixo valor; prévio protesto da CDA (1)
+-  — ApCiv 0011513-31.2013.4.03.6000, 30/11/2026 ·  · Tema 109/STF
+
+## Execução fiscal de conselho profissional. Falta de protesto da CDA. Interesse de agir (1)
+- Julgado monocrático negou provimento à apelação do conselho, mantendo a extinção do feito sem resolução do mérito. A decisão foi proferida com base no artigo 932 do CPC e na jurisprudência do STJ e do STF sobre execuções fiscais de baixo valor. — ApCiv 5007221-05.2019.4.03.6000, 30/11/2026 · Desprovido · Tema 109/STF
+
+## Execução fiscal de baixo valor de conselho profissional; extinção por falta de interesse de agir (1)
+- É legítima a extinção de execução fiscal de baixo valor pela ausência de interesse de agir, em razão do princípio da eficiência administrativa. Recurso desprovido por decisão monocrática com base no artigo 932 do CPC. — ApCiv 5000346-30.2021.4.03.6006, 30/11/2026 · Desprovido · Tema 109/STF
+
+## Execução fiscal de conselho profissional. Prévio protesto da CDA. Interesse de agir. Lei 14.195/2021 (1)
+- Decisão monocrática negou provimento à apelação e manteve a extinção, por falta de interesse de agir, da execução fiscal de baixo valor. Aplicou-se o RE 1.355.208 (Tema 109), que admite a extinção por falta de interesse de agir quando a cobrança extrajudicial foi viabilizada por alteração legislativa.</tese>
+<parameter name="resultado">Desprovido — ApCiv 5000550-29.2020.4.03.6000, 30/11/2026 ·  · Tema 109/STF
+
+## Execução fiscal de conselho profissional; interesse de agir; baixo valor (1)
+- É legítima a extinção de execução fiscal de baixo valor por falta de interesse de agir, com base no princípio da eficiência administrativa. Recurso do conselho desprovido por decisão monocrática. — ApCiv 5007503-72.2021.4.03.6000, 30/11/2026 · Desprovido · Tema 1.184/STF
+
+## Execução fiscal de conselho profissional; extinção por falta de interesse de agir; protesto prévio da CDA e negativação (1)
+- Negado provimento à apelação do conselho por decisão monocrática do relator, com base no artigo 932 do CPC e em precedentes citados no julgado. A decisão aplica o entendimento do STF no RE 1.355.208 sobre execução fiscal de baixo valor. — ApCiv 5010442-93.2019.4.03.6000, 30/11/2026 · Desprovido
+
+## Execução fiscal de conselho profissional. Valor mínimo para ajuizamento. Extinção sem resolução do mérito (1)
+- O critério objetivo de viabilidade da execução é o valor fixo previsto no art. 8º da Lei 12.514/2011, na redação da Lei 14.195/2021, independentemente do montante cobrado pelo conselho. Apelação do conselho desprovida por decisão monocrática. — ApCiv 5000116-56.2019.4.03.6006, 30/11/2026 · Desprovido
+
+## Execução fiscal de conselho profissional extinta sem resolução do mérito por falta de protesto e de inscrição em cadastros de inadimplentes (1)
+- Nega-se provimento à apelação, com base no artigo 932 do CPC, por se tratar de execução de baixo valor. A decisão reproduz trecho do RE 1.355.208 (Tema 1.193 do STF, citado no texto) sobre a inviabilidade de execuções fiscais de baixo valor. O texto recebido não permite afirmar, com segurança, a fundamentação integral sobre protesto e cadastros.</tese>
+<parameter name="resultado">Desprovido — ApCiv 5001783-86.2019.4.03.6003, 30/11/2026 ·  · Tema 1.193/STF
+
+## Anuidade de conselho profissional. Notificação válida do devedor como requisito do crédito (1)
+- A regular notificação do devedor é requisito indispensável à constituição e execução do crédito de anuidade de conselho profissional. Ausente a comprovação, a execução deve ser extinta sem resolução do mérito, afastado o argumento de aproveitamento de atos processuais. — ApCiv 0014734-85.2014.4.03.6000, 30/11/2026 · Desprovido
+
+## Execução fiscal de conselho profissional sem protesto prévio ou inscrição em cadastro de inadimplentes (1)
+-  — ApCiv 5000630-90.2020.4.03.6000, 30/11/2026 · 
+
+## Execução fiscal de conselho profissional extinta por pagamento; apelação prejudicada (1)
+- Havendo quitação integral do débito noticiada pelo exequente, extingue-se a execução de título extrajudicial pelo pagamento, com prejuízo da apelação. Aplica-se o artigo 924, II, do CPC. — ApCiv 5000496-37.2023.4.03.6007, 30/11/2026 · Prejudicado
+
+## Execução fiscal de conselho profissional; valor mínimo para ajuizamento; arquivamento sem baixa (1)
+- O critério objetivo para a viabilidade da execução é o valor fixo do artigo 8º da Lei 12.514/2011, na redação da Lei 14.195/2021, independentemente do valor de anuidade fixado pelo conselho. Não se aplica o quíntuplo da anuidade do conselho. — AI 5000194-76.2026.4.03.0001, 28/11/2026 · Desprovido
+
+## Extinção de execução fiscal de conselho profissional sem providências prévias ao ajuizamento (1)
+-  — ApCiv 0001069-76.2017.4.03.6006, 28/11/2026 · 
+
+## Execução fiscal de conselho profissional; piso de ajuizamento do art. 8º da Lei 12.514/2011 (1)
+- O critério para a viabilidade da execução de conselho profissional é o valor fixo previsto no art. 8º da Lei 12.514/2011, na redação da Lei 14.195/2021, anualmente corrigido, e não o valor cobrado pelo conselho. Cobrança abaixo desse piso leva à extinção sem resolução do mérito.</tese>
+<parameter name="resultado">Desprovido — ApelRemNec 5001862-26.2023.4.03.6003, 28/11/2026 · 
+
+## Execução fiscal de anuidades de conselho profissional; interesse de agir; notificação prévia (1)
+-  — ApCiv 5009481-50.2022.4.03.6000, 28/11/2026 · 
+
+## Execução fiscal de conselho profissional; valor mínimo para ajuizamento; arquivamento com prescrição intercorrente (1)
+-  — AI 5002516-72.2026.4.03.0000, 28/11/2026 · 
+
+## Penhora on-line de valor irrisório em execução fiscal; desbloqueio indevido (1)
+- A penhora de ativos financeiros não autoriza o levantamento apenas por ser irrisório o valor, pois não há risco de absorção pelos custos de expropriação. O artigo 836 do CPC não se aplica automaticamente à penhora em dinheiro. — AI 5036988-02.2026.4.03.0000, 28/11/2026 · Provido
+
+## Notificação prévia de anuidade de conselho profissional (1)
+-  — ApCiv 0001861-82.2016.4.03.6000, 28/11/2026 · 
+
+## Bloqueio SisbaJud e parcelamento fiscal posterior à constrição (1)
+-  — AI 5000856-40.2026.4.03.0001, 28/11/2026 ·  · Tema 1.012/STJ, Tema 365/STJ
+
+## Anuidades da OAB; suspensão de execução por Tema 1.302/STF (1)
+- Sem determinação de suspensão nacional ou em segunda instância pelo relator do tema, a execução deve prosseguir. A identidade de questões com tema de repercussão geral não basta para o sobrestamento. — AI 5028152-74.2025.4.03.0000, 28/11/2026 · Provido · Tema 1.302/STF
+
+## Execução fiscal de conselho profissional. Valor inferior ao mínimo do art. 8º da Lei 12.514/2011. Arquivamento sem baixa (1)
+-  — AI 5007256-73.2026.4.03.0000, 28/11/2026 · 
+
+## Anuidades da OAB; sobrestamento de execução até julgamento do Tema 1.302/STF (1)
+- Compete ao STF determinar a suspensão nacional de processos afetados em repercussão geral. Sem essa determinação, a execução deve prosseguir. O julgado ainda reforma decisão de sobrestamento. — AI 5027793-27.2025.4.03.0000, 28/11/2026 · Provido · Tema 1.302/STF
+
+## Execução fiscal de conselho profissional de baixo valor; interesse de agir sem protesto prévio da CDA (1)
+- Não se extingue por falta de interesse de agir a execução fiscal de baixo valor sem prévio protesto da CDA ou negativação do devedor, à luz do entendimento do STF no RE 1.355.208 sobre a inviabilidade de execuções de baixo valor. Apelação negada monocraticamente com base no artigo 932 do CPC.</tese>
+<parameter name="resultado">Desprovido — ApCiv 5004200-50.2021.4.03.6000, 28/11/2026 ·  · Tema 846/STJ, Tema 109/STF
+
+## Execução fiscal de conselho profissional; piso mínimo do art. 8º da Lei 12.514/2011 (1)
+- O critério para a viabilidade da execução de conselho profissional é o valor fixo do art. 8º da Lei 12.514/2011, na redação da Lei 14.195/2021, independentemente do valor cobrado pelo conselho. Execução de valor inferior ao piso é extinta sem resolução do mérito. — ApCiv 5001123-78.2022.4.03.6006, 28/11/2026 · Desprovido
+
+## Execução fiscal de conselho profissional de baixo valor sem protesto prévio da CDA (1)
+-  — ApCiv 5007340-29.2020.4.03.6000, 28/11/2026 ·  · Tema 109/STF
+
+## Suspensão de execução de anuidades da OAB até julgamento do Tema 1.302/STF (1)
+- Sem determinação de suspensão nacional pelo Ministro Relator do tema afetado, não se justifica o sobrestamento da execução. A decisão monocrática, fundada em jurisprudência dominante e no artigo 932 do CPC, foi usada para dar provimento ao agravo. — AI 5027464-15.2025.4.03.0000, 28/11/2026 · Provido · Tema 1.302/STF
+
+## Arresto prévio de ativos financeiros em execução fiscal; perda de objeto após desbloqueio e parcelamento (1)
+- Reconsiderada a constrição, com desbloqueio dos valores e suspensão da execução por parcelamento, cessa o interesse recursal. O agravo fica prejudicado, sem exame do mérito. — AI 5000127-14.2026.4.03.0001, 27/11/2026 · Prejudicado
+
+## Execução fiscal de conselho profissional; extinção sem resolução do mérito por falta de providências prévias (1)
+- A regular notificação extrajudicial do devedor é requisito indispensável à constituição e execução do crédito de anuidade de conselho profissional. Sem sua comprovação, a extinção do processo sem resolução do mérito é mantida.</tese>
+<parameter name="resultado">Desprovido — ApCiv 0001375-54.2017.4.03.6003, 26/11/2026 · 
+
+## Execução fiscal de anuidade de conselho profissional; extinção sem mérito por falta de providências prévias (1)
+- A regular notificação do devedor para pagamento é requisito indispensável à constituição e execução do crédito de anuidade de conselho profissional. A decisão monocrática do relator é admissível quando amparada em jurisprudência dominante ou súmula de Tribunal Superior. — ApCiv 0010638-56.2016.4.03.6000, 26/11/2026 · Provido
+
+## Piso mínimo para execução fiscal de conselho profissional (1)
+- O piso do artigo 8º da Lei 12.514/2011, na redação da Lei 14.195/2021, é valor fixo e predeterminado, corrigido anualmente. Ele independe do valor de anuidade cobrado pelo conselho, de modo que execução abaixo desse piso deve ser extinta. — ApCiv 5004498-71.2023.4.03.6000, 26/11/2026 · Desprovido
+
+## Extinção de execução fiscal de baixo valor por falta de interesse de agir em conselho profissional (1)
+- Resta consolidada a inviabilidade de execuções fiscais de baixo valor, conforme o precedente de repercussão geral citado. Nega-se provimento à apelação do conselho e mantém-se a extinção do processo. — ApCiv 5002043-07.2021.4.03.6000, 26/11/2026 · Desprovido · Tema 1.184/STF, Tema 1.026/STJ, Tema 1.193/STJ
+
+## Execução fiscal de anuidade de conselho profissional sem notificação prévia (1)
+- A regular notificação do devedor para pagamento é requisito indispensável à constituição e execução do crédito de anuidades de conselho profissional. Sem essa comprovação, a execução fiscal é extinta sem resolução do mérito.</tese>
+<parameter name="resultado">Desprovido — ApCiv 0000226-03.2015.4.03.6000, 26/11/2026 · 
+
+## Execução fiscal de conselho profissional; baixo valor; protesto e cadastros de inadimplentes (1)
+- Em execução fiscal de baixo valor, a extinção por falta de interesse de agir é inviável sem tentativa prévia de meios extrajudiciais de cobrança. Recurso negado por decisão monocrática, com base no artigo 932 do CPC. — ApCiv 5005575-57.2019.4.03.6000, 26/11/2026 · Desprovido · Tema 1.184/STF, Tema 109/STF
+
+## Execução fiscal de conselho profissional extinta sem resolução do mérito por ausência de protesto e inscrição em cadastros de inadimplentes (1)
+- A execução fiscal de baixo valor pode ser extinta por falta de interesse de agir quando não há prévia tentativa de recuperação extrajudicial do crédito, conforme o Tema 1.184/STF. A tese do exequente sobre a especialidade da Lei 12.514/2011 e a irretroatividade das medidas não foi acolhida no julgado.</tese>
+<parameter name="resultado">Desprovido — ApCiv 0005322-77.2007.4.03.6000, 26/11/2026 ·  · Tema 1.184/STF
+
+## Anuidade de conselho profissional. Notificação regular do devedor. Extinção sem resolução do mérito (1)
+- A comprovação da regular notificação do executado para pagamento de anuidade de conselho profissional é requisito indispensável à constituição e execução do crédito. A ausência dessa prova leva à extinção da execução sem resolução do mérito. — ApCiv 5002865-35.2017.4.03.6000, 26/11/2026 · Desprovido
+
+## Execução fiscal de conselho profissional; extinção sem resolução do mérito por falta de protesto e de inclusão em cadastros de inadimplentes (1)
+- Nega-se provimento à apelação por decisão monocrática do relator, com base em precedente do STF sobre execuções fiscais de baixo valor (Tema 1.184). A decisão aplicou o artigo 932 do CPC. O pedido de efeito suspensivo ficou prejudicado. — ApCiv 5007572-12.2018.4.03.6000, 25/11/2026 · Desprovido · Tema 1.184/STF
+
+## Execução fiscal de conselho profissional extinta sem mérito; apelação não conhecida por dissociação (1)
+- Recurso que não ataca o fundamento efetivamente adotado na sentença não deve ser conhecido. A ausência de impugnação específica torna inadmissível a apelação, nos termos do artigo 932, III, do CPC.</tese>
+<parameter name="resultado">Não conhecido — ApCiv 5002296-97.2018.4.03.6000, 25/11/2026 · 
+
+## Execução fiscal de conselho profissional extinta sem resolução do mérito; apelação não conhecida por dissociação (1)
+- Não se conhece de apelação que se limita a discutir a regularidade da notificação administrativa, quando a sentença extinguiu o feito por ausência de prévio protesto e de inclusão em cadastros de inadimplentes. O recurso não impugna o fundamento da decisão recorrida. — ApCiv 5001426-52.2018.4.03.6000, 25/11/2026 · Não conhecido · Tema 1.184/STF
+
+## Execução fiscal de conselho profissional de baixo valor; exigência de protesto prévio (1)
+-  — ApCiv 5002381-92.2023.4.03.6005, 25/11/2026 ·  · Tema 1.184/STF
+
+## Extinção de execução fiscal de baixo valor sem protesto prévio; conselho profissional (1)
+- Não há decisão surpresa quando o exequente foi intimado a se manifestar sobre a extinção à luz do Tema 1.184/STF. A execução fiscal de baixo valor pode ser extinta por falta de interesse de agir se não adotadas as providências prévias de protesto ou inclusão em cadastros de inadimplentes. Recurso desprovido, com decisão monocrática. — ApCiv 5002033-31.2019.4.03.6000, 25/11/2026 · Desprovido · Tema 1.184/STF
+
+## Execução fiscal de conselho profissional; piso legal de ajuizamento; honorários (1)
+-  — ApCiv 5001542-10.2022.4.03.6003, 25/11/2026 · 
+
+## Execução fiscal de conselho profissional de baixo valor; ausência de protesto e negativação (1)
+-  — ApCiv 5010443-78.2019.4.03.6000, 25/11/2026 ·  · Tema 1.184/STF
+
+## Extinção de execução fiscal de conselho profissional por falta de protesto e de inclusão em cadastros de inadimplentes (1)
+- Execução fiscal de baixo valor pode ser extinta por falta de interesse de agir, conforme o Tema 1.184/STF. Decisão monocrática com base no artigo 932 do CPC. A apelação foi desprovida. — ApCiv 5005674-27.2019.4.03.6000, 25/11/2026 · Desprovido · Tema 1.184/STF
+
+## Execução fiscal de conselho profissional de baixo valor; extinção sem resolução do mérito por falta de protesto e de inscrição em cadastros de inadimplentes (1)
+- Resta consolidada a jurisprudência quanto à inviabilidade de execuções fiscais de baixo valor, nos termos do Tema 1.184/STF. Nega-se provimento à apelação do conselho exequente, prejudicado o pedido de efeito suspensivo. — ApCiv 5008054-23.2019.4.03.6000, 25/11/2026 · Desprovido · Tema 1.184/STF
+
+## Extinção de execução de anuidades por falta de notificação do devedor (1)
+- A comprovação da regular notificação do devedor é requisito indispensável à constituição e execução do crédito de anuidades de conselho profissional. Sem ela, mantém-se a extinção do processo sem resolução de mérito. — ApCiv 5010378-20.2018.4.03.6000, 25/11/2026 · Desprovido
+
+## Execução fiscal de conselho profissional; óbito do executado antes da citação; extinção sem resolução do mérito (1)
+-  — ApCiv 5003898-16.2024.4.03.6000, 25/11/2026 ·  · Tema 1.393/STJ
+
+## Desbloqueio SisbaJud; impenhorabilidade de seguro de vida; preclusão pro judicato (1)
+- Não é possível rediscutir, sob os mesmos fundamentos, matéria já suscitada e decidida em outro incidente ou fase do processo, pois incide a preclusão pro judicato. O recurso não foi conhecido. — AI 5035827-54.2026.4.03.0000, 24/11/2026 · Não conhecido
 
 ## Execução fiscal de anuidades de conselho de enfermagem; notificação administrativa do devedor (1)
 -  — ApCiv 5002059-63.2018.4.03.6000, 19/11/2026 · 
 
 ## Execução fiscal de conselho profissional de baixo valor; extinção sem resolução do mérito por falta de protesto prévio (1)
 -  — ApCiv 0015295-75.2015.4.03.6000, 19/11/2026 ·  · Tema 1.184/STF, Tema 109/STF
-
-## Execução fiscal de conselho profissional de baixo valor; extinção sem resolução do mérito por ausência de protesto (1)
-- Nega-se provimento à apelação do conselho, mantendo a extinção da execução de baixo valor sem resolução do mérito, com base na jurisprudência do STF sobre a inviabilidade de execuções fiscais de baixo valor (Tema 1.184). A decisão aplica o art. 932 do CPC e julga prejudicado o pedido de tutela recursal.</tese>
-<parameter name="resultado">Desprovido — ApCiv 5002645-61.2022.4.03.6000, 19/11/2026 ·  · Tema 1.184/STF, Tema 109/STF
 
 ## Execução fiscal de conselho profissional extinta sem protesto ou inscrição em cadastros de inadimplentes (1)
 - Negado provimento à apelação do conselho, com base em decisão monocrática do relator e na jurisprudência do STF sobre execuções fiscais de baixo valor (Tema 1.184). A decisão do STF no RE 1.355.208 afasta a exigência de protesto e a alegada violação à segurança jurídica. — ApCiv 5007893-13.2019.4.03.6000, 19/11/2026 · Desprovido · Tema 1.184/STF
@@ -817,9 +1433,6 @@ Gerado do índice dos julgados do Relator (1547 julgados, 1212 assuntos). Teses 
 ## Execução fiscal de conselho profissional. Valor mínimo para ajuizamento. Piso fixo do artigo 8º da Lei 12.514/2011 (1)
 - O critério objetivo para a viabilidade da execução fiscal de conselho profissional é o valor fixo e predeterminado do artigo 8º da Lei 12.514/2011, corrigido anualmente pelo índice legal. O montante cobrado pelo conselho não altera esse critério.</tese>
 <parameter name="resultado">Desprovido — ApCiv 5002131-11.2022.4.03.6000, 19/11/2026 · 
-
-## Execução fiscal de conselho profissional; valor mínimo para ajuizamento; art. 8º da Lei 12.514/2011 (1)
--  — ApCiv 5002238-55.2022.4.03.6000, 19/11/2026 · 
 
 ## Execução fiscal de conselho profissional; extinção por ausência de protesto e negativação; baixo valor (1)
 -  — ApCiv 5001086-69.2022.4.03.6000, 19/11/2026 ·  · Tema 1.184/STF, Tema 109/STF
@@ -857,6 +1470,9 @@ Gerado do índice dos julgados do Relator (1547 julgados, 1212 assuntos). Teses 
 ## Inclusão de executado falecido, espólio, em cadastro de inadimplentes (SerasaJud) (1)
 - A inclusão no cadastro de inadimplentes não gera a utilidade pretendida contra o espólio, pois ele tem apenas capacidade processual enquanto o acervo não for partilhado. Cabe ao credor requerer constrição de bens nos autos do inventário ou junto aos sucessores. — AI 5033917-89.2026.4.03.0000, 14/11/2026 · Desprovido · Tema 1.026/STJ, Tema 1.393/STJ
 
+## Execução fiscal de conselho profissional sem prévia cobrança administrativa; agravo interno não conhecido por razões dissociadas (1)
+- Não se conhece de agravo interno que não ataca o fundamento determinante da decisão, qual seja a falta de comprovação da prévia cobrança administrativa do crédito de conselho profissional. Referência ao valor mínimo da Lei 12.514/2011 foi mero reforço argumentativo. — ApCiv 5008555-11.2018.4.03.6000, 14/11/2026 · Não conhecido · Tema 1.184/STF
+
 ## Deserção de apelação por falta de preparo pago via Pix sem comprovante da STN (1)
 - O pagamento do preparo por Pix só é aceito quando acompanhado do comprovante da Secretaria do Tesouro Nacional, que vincule o pagamento ao processo. Não atendida a intimação específica, configura-se a deserção e o recurso não é conhecido. — ApCiv 5002549-46.2022.4.03.6000, 12/11/2026 · Não conhecido
 
@@ -886,10 +1502,6 @@ Gerado do índice dos julgados do Relator (1547 julgados, 1212 assuntos). Teses 
 ## Juntada extemporânea de processo administrativo em apelação de execução fiscal (1)
 - Não é admissível a juntada em apelação de documento preexistente, encerrado antes do ajuizamento, sem demonstração de impedimento para apresentá-lo na origem. A medida configura inovação probatória decorrente de desídia da parte. Apelação desprovida, com honorários recursais. — ApCiv 5001607-53.2018.4.03.6000, 29/10/2026 · Desprovido
 
-## Execução fiscal de conselho profissional; valor mínimo para ajuizamento (1)
-- O critério objetivo para a viabilidade da execução de crédito de conselho profissional é o valor fixo previsto no art. 8º da Lei 12.514/2011, na redação da Lei 14.195/2021, independentemente do valor cobrado pelo conselho. A pretensão de usar cinco vezes a anuidade de cada conselho foi rejeitada.</tese>
-<parameter name="resultado">Desprovido — ApCiv 5000492-12.2023.4.03.6003, 29/10/2026 · 
-
 ## Execução fiscal de conselho profissional; exigência de protesto prévio da CDA; interesse de agir (1)
 -  — ApCiv 5009968-83.2023.4.03.6000, 29/10/2026 ·  · Tema 109/STF
 
@@ -902,9 +1514,6 @@ Gerado do índice dos julgados do Relator (1547 julgados, 1212 assuntos). Teses 
 ## Apelação prejudicada por perda superveniente do interesse recursal após extinção da execução pelo pagamento (1)
 - A extinção da execução fiscal pelo pagamento retira a utilidade prática do recurso nos embargos. Sem controvérsia executiva remanescente, o recurso fica prejudicado por perda de interesse recursal. — ApCiv 5005593-46.2018.4.03.9999, 29/10/2026 · Prejudicado
 
-## Execução fiscal de anuidades de conselho profissional; valor mínimo para ajuizamento (1)
--  — AI 5011398-23.2026.4.03.0000, 29/10/2026 ·  · Tema 1.193/STJ
-
 ## Execução fiscal de conselho profissional extinta sem resolução de mérito por ausência de protesto prévio e notificação extrajudicial (1)
 - O julgado negou provimento à apelação do conselho, sem reconhecer a exigência de protesto ou notificação prévia. Adotou o entendimento do STF sobre execuções fiscais de baixo valor, por falta de interesse de agir. — ApCiv 5001761-32.2022.4.03.6000, 28/10/2026 · Desprovido
 
@@ -913,9 +1522,6 @@ Gerado do índice dos julgados do Relator (1547 julgados, 1212 assuntos). Teses 
 
 ## Excesso de bloqueio SisbaJud; atualização do débito até a conversão em depósito judicial (1)
 - Em execução fiscal, a constrição suficiente para quitar o crédito não sujeita o executado aos encargos decorrentes da demora em converter o bloqueio em depósito judicial. A tese do Tema 677/STJ não se aplica a esse caso. — AI 5032587-57.2026.4.03.0000, 27/10/2026 · Desprovido
-
-## Execução fiscal de baixo valor de conselho profissional; extinção sem resolução do mérito (1)
-- Provido o recurso para afastar a extinção sem resolução do mérito e determinar o regular prosseguimento da execução fiscal. O protesto prévio da CDA, comprovado nos autos, afasta a falta de interesse de agir. — ApelRemNec 5012361-10.2025.4.03.6000, 27/10/2026 · Provido · Tema 109/STF
 
 ## Arquivamento de execução fiscal de conselho profissional por valor inferior ao piso do art. 8º da Lei 12.514/2011 (1)
 - O critério para a viabilidade da execução é o valor fixo previsto no art. 8º da Lei 12.514/2011, com redação da Lei 14.195/2021, anualmente corrigido. Esse critério independe do valor menor efetivamente cobrado pelo conselho segundo sua regulamentação.</tese>
@@ -982,9 +1588,6 @@ Gerado do índice dos julgados do Relator (1547 julgados, 1212 assuntos). Teses 
 
 ## Penhora de ativos financeiros de valor irrisório em execução fiscal (1)
 -  — AI 5024267-18.2026.4.03.0000, 14/09/2026 · 
-
-## Notificação válida de anuidade de conselho profissional em execução fiscal (1)
-- A regular notificação do devedor para pagamento é requisito indispensável à constituição e execução do crédito de anuidade de conselho profissional. Sem essa comprovação, a execução fiscal deve ser extinta sem resolução do mérito. — ApCiv 5001171-89.2021.4.03.6000, 14/09/2026 · Desprovido
 
 ## Execução fiscal de anuidades de conselho profissional; notificação válida do lançamento (1)
 - A comprovação da regular notificação do devedor para pagamento é requisito indispensável à constituição e execução do crédito de anuidades de conselho profissional. Ausente a comprovação, a extinção do processo sem resolução do mérito é mantida. — ApCiv 0001818-14.2017.4.03.6000, 14/09/2026 · Desprovido
@@ -1564,9 +2167,6 @@ Gerado do índice dos julgados do Relator (1547 julgados, 1212 assuntos). Teses 
 ## Bloqueio de ativos financeiros via Sisbajud com reiteração automática (1)
 - Na execução fiscal, o bloqueio de ativos financeiros é medida preferencial e independe do esgotamento de diligências prévias. A reiteração automática da ordem por trinta dias é admitida, observado o princípio da razoabilidade. — AI 5012255-74.2023.4.03.0000, 31/08/2023 · Provido
 
-## Honorários em extinção de execução fiscal por prescrição intercorrente sem resistência da exequente (1)
--  — ApCiv 0001499-15.1999.4.03.6182, 31/08/2023 · 
-
 ## Grupo econômico de fato em execução fiscal; embargos de declaração rejeitados (1)
 -  — ApCiv 0005148-51.2015.4.03.6109, 31/08/2023 · 
 
@@ -2043,10 +2643,6 @@ Gerado do índice dos julgados do Relator (1547 julgados, 1212 assuntos). Teses 
 ## Multa de conselho profissional de farmácia fixada em salários mínimos (1)
 -  — ApCiv 0006674-57.2017.4.03.6182, 13/04/2023 · 
 
-## Multa de conselho de farmácia fixada em salários mínimos (1)
-- É inconstitucional a indexação de multa administrativa ao salário mínimo. Resta restabelecida a redação originária do artigo 24, parágrafo único, da Lei 3.820/1960, com valores em cruzeiros convertidos e atualizados conforme a legislação.</tese>
-<parameter name="resultado">Desprovido — ApCiv 5004605-59.2020.4.03.6182, 13/04/2023 · 
-
 ## Arquivamento de execução fiscal de conselho profissional por valor mínimo; Lei 14.195/2021 (1)
 -  — AI 5008665-89.2023.4.03.0000, 10/04/2023 · 
 
@@ -2073,9 +2669,6 @@ Gerado do índice dos julgados do Relator (1547 julgados, 1212 assuntos). Teses 
 
 ## Constrição de ativos financeiros em execução fiscal contra empresa em recuperação judicial (1)
 -  — AI 5032040-56.2022.4.03.0000, 03/04/2023 ·  · Tema 987/STJ
-
-## Sobrestamento de execução fiscal de conselho profissional por valor baixo, Lei 14.195/2021 (1)
--  — AI 5008160-98.2023.4.03.0000, 03/04/2023 ·  · Tema 696/STJ
 
 ## Extinção sem mérito por falecimento do embargante sem habilitação de sucessores (1)
 - A ausência de habilitação de sucessores impede a constituição e o desenvolvimento válido do processo. Extingue-se o feito sem resolução do mérito, com prejuízo da sentença e do acórdão proferidos. — ApCiv 0009993-67.2013.4.03.6119, 03/04/2023 · Não conhecido
@@ -2212,9 +2805,6 @@ Gerado do índice dos julgados do Relator (1547 julgados, 1212 assuntos). Teses 
 
 ## Notificação do lançamento e presunção de certeza da CDA em execução fiscal (1)
 -  — ApCiv 5002689-65.2022.4.03.6102, 23/03/2023 · 
-
-## Execução fiscal de conselho profissional; valor mínimo; aplicação da Lei 14.195/2021 a processos em curso (1)
--  — AI 5006344-81.2023.4.03.0000, 23/03/2023 ·  · Tema 696/STJ
 
 ## Notificação do lançamento e presunção de certeza da CDA (1)
 - Cabe ao devedor provar a ausência de notificação regular do lançamento, pois a CDA goza de presunção de liquidez e certeza. Sentença que extinguiu a execução por essa falta foi reformada. — ApCiv 5008815-39.2019.4.03.6102, 23/03/2023 · Provido
@@ -2434,9 +3024,6 @@ Gerado do índice dos julgados do Relator (1547 julgados, 1212 assuntos). Teses 
 ## Embargos de declaração contra penhora de ativos financeiros em execução fiscal de empresa em recuperação judicial (1)
 - Embargos de declaração não servem para rediscutir a causa sob alegação de error in judicando. Confirmada a competência do juízo da execução para penhorar ativos financeiros e a do juízo recuperacional para eventual levantamento ou substituição da penhora, não há omissão a suprir. — AI 5002967-05.2023.4.03.0000, 09/03/2023 · Embargos rejeitados
 
-## Bloqueio reiterado de ativos financeiros via SISBAJUD em execução fiscal (1)
--  — AI 5006155-06.2023.4.03.0000, 09/03/2023 · 
-
 ## Redirecionamento ao sócio por dissolução irregular; perda de objeto do agravo após exclusão do polo passivo (1)
 -  — AI 5029028-68.2021.4.03.0000, 07/03/2023 · 
 
@@ -2539,9 +3126,6 @@ Gerado do índice dos julgados do Relator (1547 julgados, 1212 assuntos). Teses 
 ## Embargos à execução fiscal sem documentos indispensáveis; descumprimento de prazo de regularização (1)
 - Documentos indispensáveis à propositura dos embargos do devedor devem acompanhar a inicial. Não cumprida a intimação para regularização, a extinção do feito não configura cerceamento de defesa. — ApCiv 0001409-08.2017.4.03.6107, 16/02/2023 · Embargos rejeitados
 
-## Honorários em exceção de pré-executividade com prescrição intercorrente sem resistência da exequente (1)
--  — ApCiv 0000415-36.2020.4.03.9999, 16/02/2023 · 
-
 ## Manutenção de garantias penhoradas antes de parcelamento e transação tributária (1)
 -  — AI 5001187-64.2022.4.03.0000, 16/02/2023 · 
 
@@ -2618,9 +3202,6 @@ Gerado do índice dos julgados do Relator (1547 julgados, 1212 assuntos). Teses 
 ## Anuidades da OAB; execução; competência de vara de execução fiscal (1)
 - As contribuições devidas à OAB não têm natureza tributária, por isso a execução não segue a Lei 6.830/1980. A cobrança deve ocorrer pelo rito do CPC, em vara cível, e não em vara de execução fiscal. — AI 5001492-14.2023.4.03.0000, 14/02/2023 · Desprovido
 
-## Penhora em execução fiscal de empresa em recuperação judicial (1)
-- A suspensão nacional de execuções fiscais contra empresa em recuperação judicial não prevalece após a Lei 14.112/2020. Cabe ao juízo da recuperação verificar a viabilidade da constrição, por cooperação jurisdicional, sem paralisar a execução fiscal. — AI 5031737-76.2021.4.03.0000, 14/02/2023 · Desprovido · Tema 987/STJ
-
 ## Responsabilidade tributária de dirigente de entidade esportiva por dissolução irregular (1)
 - A contemporaneidade para responsabilidade tributária refere-se à prática do ato infracional, não à época dos fatos geradores. Quem exercia poderes de gerência ao tempo da infração pode responder, conforme o Tema 962. — AI 5028046-20.2022.4.03.0000, 14/02/2023 · Desprovido · Tema 962/STJ
 
@@ -2686,13 +3267,6 @@ Gerado do índice dos julgados do Relator (1547 julgados, 1212 assuntos). Teses 
 ## Anuidade de conselho profissional; notificação por carnê; extinção de execução fiscal (1)
 - A notificação regular do lançamento de anuidade profissional se aperfeiçoa com o envio do carnê para cobrança e pagamento, sem outra providência. Por isso, é válida a execução fundada nessa cobrança. — ApCiv 0002703-32.2017.4.03.6128, 08/02/2023 · Desprovido
 
-## Execução fiscal de conselho profissional; limite mínimo de valor; Lei 14.195/2021; aplicação a processos em curso (1)
-- A nova regra do artigo 8º da Lei 12.514/2011 não se aplica a execuções já propostas antes de sua vigência, conforme a Tese 696/STJ. Dá-se provimento ao agravo para regular processamento da execução.</tese>
-<parameter name="resultado">Provido — AI 5002146-98.2023.4.03.0000, 08/02/2023 ·  · Tema 696/STJ
-
-## Execução fiscal de conselho profissional, valor mínimo, Lei 14.195/2021, aplicação a processos em curso (1)
-- A nova regra de valor mínimo para execução de conselho profissional não se aplica a execuções ajuizadas antes de sua vigência, conforme o precedente repetitivo sobre a lei processual nova. Dá-se provimento para regular processamento da execução. — AI 5002152-08.2023.4.03.0000, 08/02/2023 · Provido · Tema 696/STJ
-
 ## Agravo de instrumento intempestivo contra decisão que determinou sobrestamento de execução fiscal (1)
 - Recurso interposto após o prazo legal é intempestivo e não deve ser conhecido. Intimação eletrônica com ciência registrada e prazo escoado antes da interposição configura a intempestividade. — AI 5002132-17.2023.4.03.0000, 08/02/2023 · Não conhecido
 
@@ -2701,9 +3275,6 @@ Gerado do índice dos julgados do Relator (1547 julgados, 1212 assuntos). Teses 
 
 ## Pesquisa de endereço do devedor via SISBAJUD em execução fiscal (1)
 - A localização do endereço do executado para citação é incumbência exclusiva da exequente, não transferida ao Judiciário. A citação por edital exige o esgotamento prévio das diligências a cargo da parte interessada. — AI 5001796-13.2023.4.03.0000, 08/02/2023 · Desprovido
-
-## Execução fiscal de conselho profissional; limite mínimo do art. 8º da Lei 12.514/2011 com redação da Lei 14.195/2021 (1)
-- A lei processual nova não se aplica às execuções fiscais já em curso, conforme o precedente repetitivo sobre a Lei 12.514/2011. Dá-se provimento ao agravo para regular processamento da execução. — AI 5002156-45.2023.4.03.0000, 08/02/2023 · Provido · Tema 696/STJ
 
 ## Sobrestamento de execução fiscal de conselho profissional por valor baixo, aplicação de lei nova (1)
 -  — AI 5002248-23.2023.4.03.0000, 08/02/2023 ·  · Tema 696/STJ
@@ -2719,9 +3290,6 @@ Gerado do índice dos julgados do Relator (1547 julgados, 1212 assuntos). Teses 
 
 ## Desbloqueio de ativos financeiros em execução fiscal; honorários advocatícios; dialeticidade recursal (1)
 - Recurso que não ataca especificamente os fundamentos da decisão recorrida não se conhece, por ofensa ao princípio da dialeticidade. Aplica-se o artigo 932, III, do CPC. — AI 5028218-93.2021.4.03.0000, 06/02/2023 · Não conhecido
-
-## Substituição de penhora on-line por seguro-garantia em execução fiscal (1)
-- Valores penhorados em execução fiscal só podem ser substituídos por seguro-garantia em situações excepcionais, que justifiquem a aplicação do princípio da menor onerosidade. A garantia em ação cautelar não vale quando a cautelar foi extinta sem julgamento de mérito. — AI 5019327-83.2021.4.03.0000, 06/02/2023 · Desprovido
 
 ## Prescrição parcial de CDAs após parcelamento; termo inicial na exclusão formal do programa (1)
 -  — AI 5026235-59.2021.4.03.0000, 06/02/2023 · 
@@ -3252,9 +3820,6 @@ Gerado do índice dos julgados do Relator (1547 julgados, 1212 assuntos). Teses 
 ## Suspensão de execução fiscal por prejudicialidade com seguro-garantia de ação anulatória (1)
 - A transferência da apólice de seguro-garantia de ação anulatória para a execução fiscal, sem justificativa específica, não se mostra razoável, pois os débitos não são idênticos. Cabe ao juízo da execução verificar a idoneidade, regularidade e suficiência da caução, inclusive em cotejo com a ordem de preferência da LEF. — AI 5001875-26.2022.4.03.0000, 02/12/2022 · Parcialmente provido
 
-## Prescrição para redirecionamento da execução fiscal a sócios por dissolução irregular (1)
-- Não há prescrição para o redirecionamento quando não se demonstra inércia da Fazenda Pública no lustro seguinte ao ato que deflagra o prazo. Cabe à instância ordinária examinar os atos concretos de cobrança praticados no curso do prazo. — AI 0019405-75.2015.4.03.0000, 02/12/2022 · Provido · Tema 444/STJ
-
 ## Prescrição para redirecionamento em execução fiscal por dissolução irregular (1)
 - Não há prescrição quando a Fazenda requer o redirecionamento dentro de cinco anos contados da ciência da dissolução irregular, nos termos do Tema 444 do STJ. Afasta-se a prescrição, em juízo de retratação, quando a decisão contraria o precedente repetitivo. — AI 0018815-98.2015.4.03.0000, 02/12/2022 · Provido · Tema 444/STJ
 
@@ -3349,10 +3914,6 @@ Gerado do índice dos julgados do Relator (1547 julgados, 1212 assuntos). Teses 
 ## Anuidade de conselho; notificação do lançamento; ônus probatório do devedor sobre a CDA (1)
 - A CDA goza de presunção de liquidez e certeza, e a impugnação cabe ao devedor, que deve provar o fato constitutivo da alegada falta de notificação. A sentença que extinguiu a execução por falta de comprovação da notificação pelo exequente foi reformada. — ApCiv 5007360-05.2020.4.03.6102, 18/11/2022 · Provido
 
-## Sobrestamento de execução fiscal de conselho profissional por valor mínimo; aplicação da Lei 14.195/2021 (1)
-- A aplicabilidade da lei processual nova aos processos em curso já foi definida pelo STJ em repetitivo, que afastou a aplicação do artigo 8º da Lei 12.514/2011 às execuções propostas antes de sua vigência. Por isso, o sobrestamento não se sustenta e a execução deve ter regular processamento.</tese>
-<parameter name="resultado">Provido — AI 5030588-11.2022.4.03.0000, 17/11/2022 ·  · Tema 696/STJ
-
 ## Pesquisa INFOJUD e SISBAJUD em execução fiscal para localização de bens (1)
 -  — AI 5029472-67.2022.4.03.0000, 17/11/2022 · 
 
@@ -3440,12 +4001,6 @@ Gerado do índice dos julgados do Relator (1547 julgados, 1212 assuntos). Teses 
 
 ## Renovação de bloqueio SISBAJUD em execução fiscal após penhora frustrada (1)
 -  — AI 5026291-58.2022.4.03.0000, 03/11/2022 · 
-
-## Sobrestamento de execução fiscal de conselho profissional por valor mínimo; lei nova (1)
--  — AI 5029521-11.2022.4.03.0000, 03/11/2022 ·  · Tema 696/STJ
-
-## Execução fiscal de conselho profissional ajuizada antes da Lei 14.195/2021 e sobrestamento (1)
-- A lei processual nova não se aplica às execuções fiscais já em curso quando ajuizadas antes de sua vigência. Por isso, o sobrestamento e o arquivamento sem baixa não podem ser aplicados a esses feitos. — AI 5029357-46.2022.4.03.0000, 03/11/2022 · Provido
 
 ## Prescrição intercorrente em execução fiscal de conselho profissional; anuidades (1)
 - Contribuições de conselhos profissionais têm natureza tributária e não podem ser instituídas ou majoradas por resolução. Ante o texto recebido, a apelação foi desprovida por decisão monocrática.</tese>
@@ -3587,9 +4142,6 @@ Gerado do índice dos julgados do Relator (1547 julgados, 1212 assuntos). Teses 
 ## Execução de anuidades de conselho profissional; limite mínimo do art. 8º da Lei 12.514/2011 em execuções já propostas (1)
 - O art. 8º da Lei 12.514/2011 não se aplica às execuções propostas antes de sua entrada em vigor. Dá-se provimento à apelação para que a execução fiscal tenha regular prosseguimento. — ApCiv 5000460-32.2022.4.03.6103, 06/10/2022 · Provido
 
-## Bloqueio de ativos financeiros via SISBAJUD com reiteração automática (teimosinha) em execução fiscal (1)
-- Na vigência da Lei 11.382/2006, a pesquisa, bloqueio e penhora eletrônica de ativos financeiros em execução fiscal não exige esgotamento de diligências prévias e não se submete ao artigo 185-A do CTN. Agravo provido por decisão monocrática. — AI 5027063-21.2022.4.03.0000, 06/10/2022 · Provido
-
 ## Limite mínimo de anuidades para execução de conselho profissional (1)
 -  — ApCiv 5000475-98.2022.4.03.6103, 06/10/2022 · 
 
@@ -3601,9 +4153,6 @@ Gerado do índice dos julgados do Relator (1547 julgados, 1212 assuntos). Teses 
 
 ## Parcelamento judicial em execução fiscal; perda superveniente de interesse em agravo de instrumento (1)
 - Concluído o parcelamento, perde-se a utilidade do agravo para reformar a decisão agravada, impondo-se o julgamento como prejudicado. Eventual saldo remanescente deve ser resolvido pelo juízo da execução. — AI 5023937-94.2021.4.03.0000, 06/10/2022 · Prejudicado
-
-## Execução fiscal de conselho profissional; valor mínimo; Lei 14.195/2021; aplicação a execuções em curso (1)
-- A regra do art. 8º da Lei 12.514/2011 não se aplica às execuções propostas antes de sua entrada em vigor, por se tratar de norma processual com aplicação imediata apenas a feitos novos. Afasta-se o sobrestamento e determina-se o regular processamento da execução. — AI 5026413-71.2022.4.03.0000, 03/10/2022 · Provido · Tema 696/STJ
 
 ## Anuidades de conselho profissional; inscrição sem exercício; benefício por incapacidade (1)
 - Na vigência da Lei 12.514/2011, o fato gerador da anuidade é a inscrição no conselho, e não o efetivo exercício profissional. Sem prova de cancelamento da inscrição no período, a cobrança é exigível.</tese>
@@ -3798,9 +4347,6 @@ Gerado do índice dos julgados do Relator (1547 julgados, 1212 assuntos). Teses 
 ## Prescrição para redirecionamento e intercorrente em execução fiscal; perda de objeto por sentença posterior (1)
 - Sobrevindo sentença que excluiu o embargante do polo passivo, o agravo perde utilidade e é julgado prejudicado. Aplica-se o artigo 932, III, do Código de Processo Civil. — AI 5020941-89.2022.4.03.0000, 31/08/2022 · Prejudicado
 
-## Extinção de execução fiscal por abandono sem intimação pessoal prévia (1)
-- A extinção do processo por abandono exige, após trinta dias de inércia, intimação pessoal da parte para suprir a falta em cinco dias. Ausente essa intimação, a sentença terminativa é reformada. — ApCiv 5002485-63.2020.4.03.6143, 30/08/2022 · Provido
-
 ## Execução fiscal de conselho profissional; limite mínimo de anuidades (art. 8º da Lei 12.514/2011) em execução ajuizada antes da lei (1)
 - É inaplicável o art. 8º da Lei 12.514/2011, que veda execução de anuidades abaixo de quatro vezes o valor cobrado, às execuções propostas antes de sua entrada em vigor. Aplica-se a regra tempus regit actum, com base em precedente repetitivo. — ApCiv 5010004-30.2021.4.03.6119, 30/08/2022 · Acórdão mantido · Tema 696/STJ
 
@@ -3883,16 +4429,9 @@ Gerado do índice dos julgados do Relator (1547 julgados, 1212 assuntos). Teses 
 ## Embargos de declaração rejeitados; ICMS na base do PIS/COFINS; excesso de execução não comprovado (1)
 - Embargos de declaração não servem para rediscutir o mérito quando inexistentes omissão, contradição ou obscuridade. Em embargos à execução fiscal, a tese de inconstitucionalidade exige prova documental do excesso de execução, não bastando a discussão abstrata da tese. — ApCiv 5003012-03.2019.4.03.6126, 25/08/2022 · Embargos rejeitados
 
-## Honorários em execução fiscal extinta por prescrição intercorrente (1)
-- A extinção da execução fiscal por prescrição intercorrente, sem resistência da exequente, não afasta o princípio da causalidade contra o devedor e não atrai a condenação da Fazenda Pública em honorários. O texto não permite concluir com segurança o desfecho quanto aos honorários no caso concreto, pois o trecho decisivo está incompleto.</tese>
-<parameter name="resultado">Desprovido — ApCiv 0008585-22.2005.4.03.6119, 25/08/2022 · 
-
 ## Embargos à execução fiscal; CDA; prescrição de multa administrativa; nulidade por valores de origens distintas (1)
 - Na multa administrativa, a prescrição só começa com o vencimento do crédito não pago, após encerrado o processo administrativo. A CDA que indica o valor inscrito e apresenta demonstrativo da correção aplicada não é nula por reunir valores de origens distintas, pois não há prejuízo à defesa.</tese>
 <parameter name="resultado">Desprovido — ApCiv 0045726-36.2012.4.03.6182, 24/08/2022 · 
-
-## Substituição de penhora em dinheiro por seguro-garantia em execução fiscal (1)
-- Valores penhorados em execução fiscal só podem ser substituídos por seguro-garantia em situações excepcionais que justifiquem a aplicação do princípio da menor onerosidade. A simples conveniência do devedor não basta para afastar a ordem legal de preferência. — AI 5021937-87.2022.4.03.0000, 24/08/2022 · Desprovido
 
 ## Execução fiscal de anuidades de conselho profissional; emenda de CDA (1)
 -  — ApCiv 0006265-23.2010.4.03.6119, 24/08/2022 · 
@@ -3911,10 +4450,6 @@ Gerado do índice dos julgados do Relator (1547 julgados, 1212 assuntos). Teses 
 
 ## Legitimidade recursal da empresa para alegar prescrição do redirecionamento ao sócio (1)
 -  — AI 5002621-59.2020.4.03.0000, 22/08/2022 · 
-
-## Execução fiscal de conselho profissional; sobrestamento por valor mínimo da dívida; Lei 14.195/2021 (1)
-- A norma processual nova não se aplica às execuções propostas antes de sua vigência, conforme o precedente repetitivo sobre a redação original do artigo 8º da Lei 12.514/2011. Em consequência, a execução deve ter regular processamento.</tese>
-<parameter name="resultado">Provido — AI 5022418-50.2022.4.03.0000, 22/08/2022 ·  · Tema 696/STJ
 
 ## Redirecionamento da execução fiscal ao sócio; agravo prejudicado (1)
 - Deferida pelo juízo de origem, em reconsideração, a inclusão do sócio, o agravo de instrumento fica prejudicado por perda de objeto. Aplica-se o artigo 932 do CPC. — AI 5022205-15.2020.4.03.0000, 22/08/2022 · Prejudicado
@@ -3975,9 +4510,6 @@ Gerado do índice dos julgados do Relator (1547 julgados, 1212 assuntos). Teses 
 ## Embargos de declaração rejeitados; rediscussão de mérito em execução de anuidades de conselho profissional (1)
 - Embargos de declaração não servem para rediscutir a causa nem corrigir error in judicando. Não havendo omissão, contradição ou obscuridade, o recurso é rejeitado. — ApCiv 5014643-36.2021.4.03.6105, 16/08/2022 · Embargos rejeitados
 
-## Sobrestamento de execução fiscal de conselho profissional por valor inferior ao mínimo da Lei 14.195/2021 (1)
-- A lei processual nova não se aplica às execuções propostas antes de sua vigência, conforme precedente repetitivo sobre o art. 8º da Lei 12.514/2011. Execução de valor inferior ao mínimo legal, ajuizada antes da nova lei, deve seguir seu regular processamento. — AI 5021675-40.2022.4.03.0000, 16/08/2022 · Provido · Tema 696/STJ
-
 ## Embargos de declaração contra decisão monocrática em execução de anuidade de conselho profissional (1)
 - Embargos de declaração não servem para rediscutir o mérito por error in judicando. Alegações de inconstitucionalidade, ilegalidade ou divergência jurisprudencial devem ser veiculadas em recurso próprio. — ApCiv 5000405-18.2022.4.03.6124, 16/08/2022 · Embargos rejeitados
 
@@ -4006,10 +4538,6 @@ Gerado do índice dos julgados do Relator (1547 julgados, 1212 assuntos). Teses 
 
 ## Requisição judicial à Receita Federal de DIMOF, DOI e DECRED em execução (1)
 - É possível a requisição judicial de declarações sobre atividades financeiras e operações imobiliárias do executado quando esgotadas as diligências na via extrajudicial. O exaurimento deve ser comprovado nos autos para a medida. — AI 5019949-65.2021.4.03.0000, 12/08/2022 · Outro
-
-## Redirecionamento da execução fiscal ao sócio por dissolução irregular (1)
-- Em execução fiscal, dissolvida irregularmente a empresa, está legitimado o redirecionamento ao sócio-gerente. A dissolução irregular é presumida quando a empresa deixa de funcionar no domicílio fiscal sem comunicação aos órgãos competentes.</tese>
-<parameter name="resultado">Desprovido — AI 5021813-75.2020.4.03.0000, 12/08/2022 ·  · Tema 630/STJ
 
 ## Redirecionamento da execução a sócios por dissolução irregular; prescrição (1)
 - Dissolução irregular da empresa legitima o redirecionamento ao sócio-gerente em execução fiscal, conforme jurisprudência consolidada. Recurso negado por decisão monocrática, com base no art. 932 do CPC. — AI 5029482-82.2020.4.03.0000, 12/08/2022 · Desprovido · Tema 630/STJ
@@ -4054,14 +4582,8 @@ Gerado do índice dos julgados do Relator (1547 julgados, 1212 assuntos). Teses 
 ## Liberação de valores bloqueados via Sisbajud; impenhorabilidade; gratuidade de justiça (1)
 - A alegação de hipossuficiência formulada por pessoa física presume-se verdadeira, em presunção relativa. Dá-se provimento à apelação para reformar a sentença que julgou improcedente o pedido de liberação de valores. — ApCiv 5000231-55.2022.4.03.6141, 04/08/2022 · Provido
 
-## Extinção de execução fiscal por abandono da causa sem intimação pessoal prévia (1)
-- A extinção do processo por abandono da causa exige, após inércia de trinta dias, intimação prévia e pessoal da parte exequente para suprir a falta no prazo de cinco dias. Não observada essa exigência, a sentença terminativa não se sustenta. — ApCiv 5000589-11.2021.4.03.6123, 04/08/2022 · Desprovido
-
 ## Reiteração de bloqueio SISBAJUD em execução fiscal sem alteração econômica (1)
 -  — AI 5016755-23.2022.4.03.0000, 04/08/2022 · 
-
-## Pesquisa RENAJUD em execução fiscal; localização de bens do executado (1)
-- A pesquisa RENAJUD para localizar devedor ou bens é medida executiva que não depende do esgotamento de outras diligências pelo executado. Não configura transferência indevida de ônus do exequente ao Judiciário. — AI 5020624-91.2022.4.03.0000, 04/08/2022 · Provido
 
 ## Penhora de ativos financeiros mantida diante de parcelamento fiscal posterior (1)
 - O parcelamento fiscal suspende a exigibilidade do crédito, mas não desconstitui garantias anteriormente constituídas, que permanecem vinculadas ao cumprimento do acordo. Penhora anterior ao parcelamento deve ser mantida. — AI 5020643-68.2020.4.03.0000, 04/08/2022 · Provido · Tema 1.012/STJ
@@ -4105,9 +4627,6 @@ Gerado do índice dos julgados do Relator (1547 julgados, 1212 assuntos). Teses 
 
 ## Execução fiscal de conselho profissional; limite mínimo de anuidades (art. 8º da Lei 12.514/2011) e aplicação a execuções já propostas (1)
 - A norma do art. 8º da Lei 12.514/2011, que impõe valor mínimo para execução de anuidades de conselhos, não se aplica às execuções propostas antes de sua vigência. Aplica-se a regra tempus regit actum, por se tratar de norma processual. — ApCiv 5010014-74.2021.4.03.6119, 01/08/2022 · Desprovido · Tema 696/STJ
-
-## Sobrestamento de execução fiscal de conselho profissional com valor inferior ao mínimo legal (1)
--  — AI 5020410-03.2022.4.03.0000, 01/08/2022 · Provido
 
 ## Execução fiscal de conselho profissional; valor inferior a cinco vezes a anuidade; sobrestamento sem baixa (1)
 - A nova regra de valor mínimo para execuções de conselhos profissionais não se aplica às execuções propostas antes da Lei 14.195/2021, conforme a tese firmada no repetitivo sobre a lei anterior. Aplica-se o princípio tempus regit actum. — AI 5020021-18.2022.4.03.0000, 01/08/2022 · Provido
@@ -4220,9 +4739,6 @@ Gerado do índice dos julgados do Relator (1547 julgados, 1212 assuntos). Teses 
 ## Execução fiscal; CDA; notificação do lançamento; ônus probatório do devedor (1)
 - A CDA goza de presunção de liquidez e certeza, cabendo ao devedor provar a falta de notificação válida do lançamento. Sentença que extinguiu a execução por falta dessa comprovação foi reformada. — ApCiv 5001996-42.2018.4.03.6128, 21/07/2022 · Provido
 
-## Honorários em execução fiscal extinta por prescrição intercorrente após exceção de pré-executividade (1)
-- Não cabe condenar a exequente em honorários quando não resistiu ao pedido de extinção, por causa da prescrição intercorrente. O princípio da causalidade afasta a sucumbência da Fazenda que não resistiu. A decisão monocrática nega provimento à apelação com base no art. 932 do CPC. — ApCiv 0001006-95.2020.4.03.9999, 21/07/2022 · Desprovido
-
 ## Execução fiscal extinta por falta de notificação do lançamento; ônus da prova do devedor (1)
 - A CDA goza de presunção de liquidez e certeza, e a impugnação cabe ao devedor, que deve alegar e provar a irregularidade da notificação. Assim, a sentença que extinguiu a execução por falta de prova do exequente foi reformada. — ApCiv 0010664-35.2013.4.03.6105, 21/07/2022 · Provido
 
@@ -4247,3 +4763,841 @@ Gerado do índice dos julgados do Relator (1547 julgados, 1212 assuntos). Teses 
 
 ## Execução fiscal contra sucedida FEPASA e RFFSA; erro formal na CDA (1)
 -  — ApCiv 5002446-71.2020.4.03.6109, 14/07/2022 · 
+
+## Exceção de pré-executividade. Prescrição quinquenal de multa administrativa não tributária (1)
+- Em dívida não tributária, o prazo prescricional é quinquenal, contado do fim do processo administrativo. Aplica-se também a suspensão de 180 dias prevista no artigo 2º, § 3º, da LEF. Não ocorreu prescrição no caso. — AI 0000847-84.2017.4.03.0000, 14/07/2022 · Desprovido
+
+## Extinção de execução fiscal por abandono; intimação pessoal prévia (1)
+- A extinção do processo por abandono exige, após trinta dias de inércia, intimação prévia e pessoal da exequente para suprir a falta em cinco dias. Ausente essa intimação, a extinção é indevida. — ApCiv 5000110-41.2019.4.03.6138, 14/07/2022 · Desprovido
+
+## Execução fiscal de anuidades de conselho profissional; piso mínimo da Lei 12.514/2011; dialeticidade recursal (1)
+-  — ApCiv 5026464-97.2021.4.03.6182, 14/07/2022 · Não conhecido
+
+## Prescrição intercorrente em execução fiscal; termo inicial após frustração de citação ou penhora (1)
+-  — ApCiv 0005095-37.2011.4.03.6133, 14/07/2022 ·  · Tema 566/STJ, Tema 568/STJ
+
+## Anuidades de conselho profissional fixadas por assembleia; delegação de competência tributária (1)
+-  — ApCiv 0002718-08.2006.4.03.6121, 13/07/2022 ·  · Tema 1.075/STF
+
+## Execução fiscal de conselho profissional. Valor mínimo de anuidades. Aplicação do art. 8º da Lei 12.514/2011 a execuções anteriores (1)
+- É inaplicável o art. 8º da Lei 12.514/2011 às execuções propostas antes da sua vigência, por se tratar de norma processual de aplicação imediata que não alcança atos já praticados. Apelação provida para que a execução prossiga. — ApCiv 5000413-92.2022.4.03.6124, 13/07/2022 · Provido · Tema 696/STJ
+
+## Execução fiscal de conselho profissional com valor inferior ao mínimo legal (1)
+-  — AI 5018523-81.2022.4.03.0000, 13/07/2022 ·  · Tema 696/STJ
+
+## Anuidades de conselho profissional cobradas sem lei que defina o valor (1)
+- Contribuições de conselhos de fiscalização profissional têm natureza tributária e sujeitam-se à legalidade tributária. Conselhos não podem instituir ou majorar anuidades por resolução, nem atualizá-las acima dos índices legais.</tese>
+<parameter name="resultado">Desprovido — ApCiv 0022047-03.2011.4.03.6130, 12/07/2022 ·  · Tema 1.075/STF
+
+## Anuidades de conselho de fiscalização profissional. Cobrança sem lei que fixe o valor (1)
+-  — ApCiv 0001522-97.2011.4.03.6130, 12/07/2022 · 
+
+## Execução fiscal de conselho profissional; valor mínimo; aplicação retroativa do art. 8º da Lei 12.514/2011 (1)
+-  — AI 5018441-50.2022.4.03.0000, 12/07/2022 ·  · Tema 696/STJ
+
+## Execução de anuidade de conselho; notificação do lançamento e presunção de liquidez da CDA (1)
+-  — ApCiv 5001296-32.2019.4.03.6128, 12/07/2022 · 
+
+## Execução fiscal de anuidades de conselho abaixo do piso da Lei 12.514/2011 (1)
+-  — ApCiv 5001137-84.2022.4.03.6128, 12/07/2022 ·  · Tema 696/STJ
+
+## Pesquisa RENAJUD em execução fiscal, localização de bens do executado (1)
+-  — AI 5017826-60.2022.4.03.0000, 12/07/2022 · 
+
+## Execução fiscal de anuidades de conselho profissional; nulidade das CDAs e cobrança de multa eleitoral (1)
+- Conselhos de fiscalização profissional não podem fixar ou majorar anuidades sem parâmetro legal, por ofensa à legalidade tributária. As contribuições têm natureza tributária, e a decisão monocrática nega provimento à apelação. — ApCiv 0006847-62.2010.4.03.6106, 11/07/2022 · Desprovido · Tema 540/STF
+
+## Execução fiscal de conselho profissional; valor mínimo; Lei 14.195/2021 (1)
+- A alteração do artigo 8º da Lei 12.514/2011 aplica-se a execuções em curso, conforme a orientação do STJ sobre a aplicação da lei processual nova. Mantém-se a extinção da execução de valor inferior ao mínimo legal. — ApCiv 5014637-29.2021.4.03.6105, 11/07/2022 · Desprovido
+
+## Execução fiscal de conselho profissional; valor mínimo da dívida após Lei 14.195/2021 (1)
+- A lei processual nova que fixa valor mínimo para execução fiscal de conselho profissional deve ser aplicada aos processos em curso, conforme a orientação do STJ no REsp 1.404.796 (Tema 696), que trata de regra da mesma natureza. Mantida a extinção da execução de dívida abaixo do piso legal.</tecse>
+<parameter name="resultado">Acórdão mantido — ApCiv 5014643-36.2021.4.03.6105, 11/07/2022 ·  · Tema 696/STJ
+
+## Execução fiscal de conselho profissional. Valor mínimo para ajuizamento após Lei 14.195/2021 (1)
+-  — ApCiv 5014679-78.2021.4.03.6105, 11/07/2022 ·  · Tema 696/STJ
+
+## Execução fiscal de conselho profissional. Valor mínimo para ajuizamento. Lei 14.195/2021. Aplicação imediata (1)
+-  — ApCiv 5014724-82.2021.4.03.6105, 11/07/2022 ·  · Tema 696/STJ
+
+## Execução fiscal de anuidades e multa eleitoral de conselho profissional (CRECI) (1)
+- Conselho de fiscalização profissional não pode fixar ou majorar anuidades sem parâmetro legal, por ofensa ao princípio da legalidade tributária. Lei que delega essa competência é inconstitucional, conforme ADI 1.717 e RE 704.292. Sentença que extinguiu a execução é mantida.</tese>
+<parameter name="resultado">Desprovido — ApCiv 0017099-61.2008.4.03.6182, 11/07/2022 · 
+
+## Impenhorabilidade de saldo bancário até 40 salários mínimos em execução fiscal (1)
+- A impenhorabilidade do artigo 833, X, CPC alcança saldos bancários de qualquer espécie, até o limite de quarenta salários mínimos. O excedente permanece sujeito à constrição. — AI 5028400-50.2019.4.03.0000, 11/07/2022 · Parcialmente provido
+
+## Suspensão de execução fiscal até julgamento de conflito de competência no STJ (1)
+- Com o trânsito em julgado do conflito de competência, perde o objeto o agravo que impugna a suspensão da execução fiscal. Há perda superveniente de interesse de agir. — AI 5026532-03.2020.4.03.0000, 11/07/2022 · Desprovido
+
+## Extinção de execução fiscal não embargada por inércia da exequente (1)
+- A inércia da Fazenda exequente, após intimação regular para promover o andamento do feito, implica extinção da execução fiscal não embargada de ofício. Não se aplica a Súmula 240/STJ nesses casos.</tese>
+<parameter name="resultado">Desprovido — ApCiv 5000113-41.2019.4.03.6123, 11/07/2022 ·  · Tema 314/STJ
+
+## Extinção de execução fiscal por falta de diligência; abandono da causa sem intimação pessoal (1)
+-  — ApCiv 5000880-82.2020.4.03.6143, 11/07/2022 · 
+
+## Agravo de instrumento intempestivo protocolado em juízo incompetente; pedido de reconsideração (1)
+- A interposição de agravo perante órgão incompetente não impede a consumação do prazo recursal. O pedido de reconsideração não suspende nem interrompe o prazo para o recurso próprio. Agravo considerado intempestivo e não conhecido. — AI 5000005-16.2021.4.03.9300, 11/07/2022 · Não conhecido
+
+## Pesquisa RENAJUD em execução fiscal para localização de bens (1)
+-  — AI 5017846-51.2022.4.03.0000, 11/07/2022 · 
+
+## Execução fiscal de dívida de conselho profissional; valor mínimo para ajuizamento; Lei 14.195/2021 (1)
+-  — ApCiv 5000118-18.2022.4.03.6007, 08/07/2022 · 
+
+## Execução fiscal de conselho profissional; valor mínimo; art. 8º da Lei 12.514/2011 com redação da Lei 14.195/2021 (1)
+- A alteração do valor mínimo para execução de dívidas de conselhos profissionais não atinge execuções já ajuizadas, conforme a diretriz firmada em repetitivo sobre a aplicação da lei processual nova. Provido o agravo para determinar o regular processamento da execução. — AI 5017831-82.2022.4.03.0000, 08/07/2022 · Provido · Tema 696/STJ
+
+## Anuidades de conselho profissional fixadas em salários mínimos sem lei em sentido estrito (1)
+-  — ApCiv 0050451-78.2006.4.03.6182, 07/07/2022 ·  · Tema 877/STF
+
+## Exceção de pré-executividade; dilação probatória; notificação para processo administrativo; nulidade da CDA (1)
+- A exceção de pré-executividade é admissível apenas para matérias conhecíveis de ofício que não demandem dilação probatória. Quando a alegação exige produção de prova, a exceção não é cabível. — AI 5006996-69.2021.4.03.0000, 05/07/2022 · Desprovido
+
+## Exceção de pré-executividade em execução fiscal; multa moratória de 20% (1)
+- É viável o exame de inconstitucionalidade ou ilegalidade em execução fiscal quando não há dilação probatória, por tratar de matéria de ordem pública. Decisão monocrática com base no art. 932 do CPC.</tese>
+<parameter name="resultado">Desprovido — AI 5015611-48.2021.4.03.0000, 05/07/2022 · 
+
+## Anuidades de conselho profissional em execução fiscal; inconstitucionalidade e limite legal de reajuste (1)
+- Contribuições de conselhos profissionais têm natureza tributária e sujeitam-se à legalidade tributária. Não podem ser instituídas ou majoradas por resolução, nem corrigidas acima dos índices legais. — ApCiv 0002888-35.2015.4.03.6130, 05/07/2022 · Desprovido · Tema 704/STF
+
+## Extinção de execução fiscal de anuidades de conselho profissional (1)
+-  — ApCiv 0013855-90.2009.4.03.6182, 05/07/2022 · Desprovido · Tema 540/STF
+
+## Anuidades de conselho profissional; legalidade tributária; execução fiscal extinta (1)
+- Contribuições de conselhos profissionais têm natureza tributária e sujeitam-se à legalidade. Conselho não pode fixar ou majorar anuidades por resolução, ainda que haja lei delegatória. — ApCiv 0033588-71.2011.4.03.6182, 05/07/2022 · Desprovido · Tema 704/STF
+
+## Execução fiscal de anuidades e multa eleitoral de conselho profissional; decisão monocrática (1)
+- Conselho de fiscalização profissional não pode fixar ou majorar anuidades sem parâmetro legal, por ofensa à legalidade tributária. A sentença que extinguiu a execução foi mantida com base nesses precedentes. — ApCiv 0002655-03.2013.4.03.6132, 05/07/2022 · Desprovido · Tema 540/STF
+
+## Ilegitimidade passiva da CEF em execução de IPTU e taxas sobre imóvel do PAR (1)
+-  — ApCiv 5002885-82.2020.4.03.6109, 04/07/2022 ·  · Tema 884/STF
+
+## Embargos à execução fiscal; CDA com erro na identificação do sujeito passivo (1)
+-  — ApCiv 0007348-35.2017.4.03.6182, 04/07/2022 · 
+
+## Embargos de declaração rejeitados; erro de preenchimento de DARF e DCTF com CNPJ de outra empresa (1)
+- Embargos de declaração não servem para rediscutir o mérito, por error in judicando, quando o acórdão é expresso, claro e motivado. Não havendo omissão, contradição ou obscuridade, devem ser rejeitados. — ApCiv 0010406-61.2008.4.03.6182, 04/07/2022 · Embargos rejeitados
+
+## Embargos de declaração rejeitados; substituição de penhora por fiança bancária (1)
+-  — AI 5014304-93.2020.4.03.0000, 04/07/2022 · 
+
+## Hasta pública anterior à comunicação de parcelamento do crédito tributário (1)
+- A arrematação ocorrida antes da comunicação do parcelamento ao Juízo da execução é regular. Para impedir a alienação, o parcelamento deve ser comunicado ao Juízo antes da arrematação. — AI 5019013-40.2021.4.03.0000, 04/07/2022 · Desprovido
+
+## Bloqueio BACENJUD em execução fiscal; impenhorabilidade de saldo bancário até 40 salários mínimos (1)
+- A impenhorabilidade do artigo 833, X, do CPC atinge saldos bancários de qualquer espécie até quarenta salários mínimos, independentemente da natureza salarial ou não dos valores. Entendimento reafirmado pela Corte Superior. — AI 5012096-05.2021.4.03.0000, 04/07/2022 · Desprovido
+
+## Prescrição intercorrente em execução fiscal; termo inicial após não localização de bens penhoráveis (1)
+- O termo inicial da prescrição intercorrente é a ciência da Fazenda Pública sobre a inexistência de bens penhoráveis, após o ano de suspensão do processo. Não se considera o período entre o despacho de citação e essa ciência. — AI 5022719-31.2021.4.03.0000, 04/07/2022 · Desprovido · Tema 566/STJ
+
+## Redirecionamento a sócio em execução fiscal por dissolução irregular e grupo econômico de fato (1)
+-  — AI 5025595-56.2021.4.03.0000, 04/07/2022 ·  · Tema 444/STJ
+
+## Execução fiscal contra empresa em recuperação judicial; sobrestamento e constrição de bens (1)
+- Após a Lei 14.112/2020 e a desafetação do Tema 987 pelo STJ, não se autoriza o sobrestamento da execução fiscal. Cabe ao juízo da recuperação judicial avaliar a constrição e a viabilidade do plano, sem suspensão das demandas. Agravo interno sem impugnação específica não é conhecido.</tese>
+<parameter name="resultado">Desprovido — AI 5025569-58.2021.4.03.0000, 04/07/2022 ·  · Tema 987/STJ
+
+## Prescrição intercorrente após penhora de imóvel posteriormente anulada (1)
+- A nulidade da penhora não altera retroativamente os prazos de prescrição intercorrente. A caracterização da prescrição exige inércia do credor, que não ocorre quando a exequente continua a impulsionar a cobrança após a penhora. — AI 5021877-51.2021.4.03.0000, 04/07/2022 · Desprovido
+
+## Bloqueio SISBAJUD com teimosinha em execução fiscal (1)
+- Na vigência da Lei 11.382/2006, a penhora eletrônica de ativos financeiros em execução fiscal não exige esgotamento de diligências prévias e não se submete ao artigo 185-A do CTN. Agravo provido, com base no artigo 932 do CPC.</tese>
+<parameter name="resultado">Provido — AI 5002853-03.2022.4.03.0000, 30/06/2022 · 
+
+## Reexame necessário de sentença que extinguiu execução fiscal por prescrição intercorrente (1)
+- Não cabe remessa oficial nas hipóteses do artigo 932 do CPC, admitindo-se decisão monocrática quando amparada em jurisprudência dominante. A prescrição intercorrente em execução fiscal segue a Súmula 314/STJ e o rito do REsp 1.340.553.</tese>
+<parameter name="resultado">Desprovido — RemNecCiv 0000608-17.2021.4.03.9999, 30/06/2022 · 
+
+## Incidente de desconsideração da personalidade jurídica em execução fiscal (1)
+-  — AI 5009097-45.2022.4.03.0000, 30/06/2022 ·  · Tema 1.075/STF
+
+## Consulta WEBSERVICE para localização de executado em execução fiscal (1)
+- O pedido de pesquisa no sistema WEBSERVICE para localizar devedor ou penhorar bens é medida executiva que não depende do exaurimento de outras diligências. Não configura transferência indevida de ônus do exequente ao Judiciário. — AI 5015833-79.2022.4.03.0000, 30/06/2022 · Provido
+
+## Honorários em extinção de execução fiscal por prescrição intercorrente após exceção de pré-executividade (1)
+- O acolhimento de exceção de pré-executividade que extingue execução fiscal permite a condenação da Fazenda Pública em honorários advocatícios. Aplica-se o precedente do STJ sob rito repetitivo, que afasta a limitação do art. 19, § 1º, I, da Lei 10.522/2002.</tese>
+<parameter name="resultado">Provido — ApCiv 0609005-69.1995.4.03.6105, 30/06/2022 · 
+
+## Redirecionamento da execução fiscal por grupo econômico de fato; multa do art. 1.026, § 2º (1)
+- Não é obrigatória a instauração de incidente de desconsideração da personalidade jurídica para redirecionar execução fiscal em grupo econômico de fato, pois o incidente é incompatível com a Lei 6.830/1980. Afasta-se a multa do art. 1.026, § 2º, do CPC por falta de demonstração de intuito protelatório.</tese>
+<parameter name="resultado">Parcialmente provido — AI 5012627-57.2022.4.03.0000, 30/06/2022 ·  · IRDR 0017610-97.2016.4.03.0000/SP
+
+## Prescrição intercorrente em execução fiscal; exceção de pré-executividade; citação e penhora (1)
+- Em execução fiscal, não localizados bens penhoráveis, suspende-se o processo por um ano, iniciando-se então o prazo da prescrição intercorrente. Decisão monocrática com base no art. 932 do CPC. — AI 5005980-46.2022.4.03.0000, 30/06/2022 · Provido
+
+## Remessa necessária contra decisão parcial em exceção de pré-executividade sobre multa de CDA (1)
+- Decisão que extingue parcialmente a execução fiscal, com prosseguimento quanto aos demais débitos, é interlocutória. O recurso cabível é o agravo de instrumento, e não cabe remessa necessária. — RemNecCiv 0001696-25.2009.4.03.6115, 29/06/2022 · Não conhecido
+
+## Indeferimento de prova pericial em embargos à execução fiscal; perda de objeto após sentença (1)
+- Proferida sentença posterior, o agravo de instrumento contra indeferimento de prova perde utilidade, pois a matéria pode ser discutida como preliminar em apelação. Recurso julgado prejudicado. — AI 5015173-22.2021.4.03.0000, 29/06/2022 · Prejudicado
+
+## Execução fiscal de empresa em recuperação judicial; levantamento de constrição (1)
+- A recuperação judicial não suspende a execução fiscal. Cabe ao juízo da recuperação verificar a viabilidade da constrição, observando o pedido de cooperação jurisdicional. Sem esse pronunciamento, impõe-se o prosseguimento da execução. — AI 5004416-71.2018.4.03.0000, 29/06/2022 · Provido
+
+## Inclusão de empresário no polo passivo de execução fiscal; perda de objeto por reconsideração (1)
+-  — AI 5001483-86.2022.4.03.0000, 29/06/2022 · 
+
+## Lei 14.195/2021, art. 8º da Lei 12.514/2011, sobrestamento de execução fiscal de conselho profissional (1)
+-  — AI 5015985-30.2022.4.03.0000, 29/06/2022 ·  · Tema 696/STJ
+
+## Execução fiscal de conselho profissional; sobrestamento e valor mínimo da dívida (art. 8º da Lei 12.514/2011) (1)
+-  — AI 5015470-92.2022.4.03.0000, 28/06/2022 · 
+
+## Renovação de bloqueio BACENJUD em execução fiscal (1)
+- A renovação do bloqueio de dinheiro pelo BACENJUD exige demonstração de alteração da condição econômica do executado ou decurso de tempo razoável desde a diligência frustrada. Havendo essa demonstração, a nova consulta é admissível. — AI 5008761-41.2022.4.03.0000, 28/06/2022 · Provido
+
+## Execução fiscal de conselho profissional; valor mínimo; sobrestamento e arquivamento sem baixa (1)
+-  — AI 5016777-81.2022.4.03.0000, 28/06/2022 ·  · Tema 696/STJ
+
+## Exceção de pré-executividade em execução fiscal; CDA, juros, multa e penhora SISBAJUD (1)
+- A exceção de pré-executividade é admissível em execução fiscal para matérias de ordem pública que não demandem dilação probatória. Recurso negado monocraticamente com base no artigo 932, CPC, por contrariedade a entendimento consolidado do STJ. — AI 5009801-58.2022.4.03.0000, 27/06/2022 · Desprovido
+
+## Sobrestamento de execução fiscal de conselho profissional por valor mínimo; aplicação da Lei 14.195/2021 a execuções em curso (1)
+- A questão da aplicação da lei processual nova a processos em curso já foi decidida pelo STJ no Tema 696, que afasta a aplicação do art. 8º da Lei 12.514/2011 às execuções propostas antes de sua vigência. Agravo provido para regular processamento da execução fiscal. — AI 5016064-09.2022.4.03.0000, 27/06/2022 · Provido · Tema 696/STJ
+
+## Redirecionamento da execução fiscal a sócios por dissolução irregular; gratuidade de justiça (1)
+- A declaração de hipossuficiência de pessoa física goza de presunção relativa, só afastável com elementos probatórios mínimos, que a Fazenda não apresentou. Mantida a gratuidade, nega-se provimento ao agravo. — AI 5001805-77.2020.4.03.0000, 27/06/2022 · Desprovido
+
+## Honorários em exceção de pré-executividade sem extinção da execução fiscal (1)
+- Os honorários são cabíveis no acolhimento de exceção de pré-executividade nos casos de extinção da execução fiscal ou de exclusão de sócio do polo passivo. Não sendo a execução extinta, a verba honorária foi afastada pelo julgado. O recurso foi provido monocraticamente. — AI 5017438-94.2021.4.03.0000, 24/06/2022 · Provido
+
+## Execução fiscal de conselho profissional; sobrestamento; aplicação retroativa do art. 8º da Lei 12.514/2011 (1)
+-  — AI 5016188-89.2022.4.03.0000, 24/06/2022 ·  · Tema 696/STJ
+
+## Redirecionamento ao sócio por dissolução irregular após distrato social (1)
+- O distrato social não basta para comprovar a liquidação regular da sociedade, pois a extinção exige a realização do ativo e o pagamento do passivo. Admite-se o redirecionamento da execução ao sócio quando o distrato não encerrou regularmente a empresa. — AI 5004426-13.2021.4.03.0000, 24/06/2022 · Desprovido
+
+## Suspensão de execução fiscal após sentença de embargos reformada em apelação (1)
+-  — AI 5015767-36.2021.4.03.0000, 24/06/2022 · 
+
+## Bloqueio de ativos financeiros via SISBAJUD em execução garantida por penhora de veículo (1)
+-  — AI 5021198-51.2021.4.03.0000, 24/06/2022 · 
+
+## Execução fiscal de conselho profissional; sobrestamento sem baixa; Lei 14.195/2021 (1)
+- A lei processual nova que impõe arquivamento sem baixa às execuções de baixo valor não se aplica às execuções já ajuizadas, conforme precedente repetitivo sobre a lei anterior. Dá-se provimento ao agravo para regular processamento da execução. — AI 5008779-62.2022.4.03.0000, 24/06/2022 · Provido · Tema 696/STJ
+
+## Redirecionamento de execução fiscal a sócios por dissolução irregular; mandado de constatação (1)
+-  — AI 5008967-89.2021.4.03.0000, 24/06/2022 · 
+
+## Exceção de pré-executividade em execução fiscal: requisitos da CDA, juros e multa, ICMS na base do IRPJ/CSL (1)
+- É admissível a exceção de pré-executividade para questões de ordem pública que não demandem dilação probatória, como certeza, liquidez e exigibilidade do título. Matérias que exigem produção de prova não são conhecidas por essa via. — AI 5001914-23.2022.4.03.0000, 22/06/2022 · Desprovido
+
+## Execução fiscal de conselho profissional ajuizada antes da Lei 14.195/2021; sobrestamento sem baixa (1)
+-  — AI 5015645-86.2022.4.03.0000, 21/06/2022 ·  · Tema 696/STJ
+
+## Redirecionamento e dissolução irregular; mandado de constatação por oficial de justiça (1)
+-  — AI 5009766-98.2022.4.03.0000, 21/06/2022 · 
+
+## Execução fiscal de conselho profissional. Sobrestamento sem baixa. Lei 14.195/2021 em processo ajuizado antes da vigência (1)
+- A nova regra de valor mínimo para execução de dívidas de conselhos profissionais não se aplica a execuções propostas antes de sua entrada em vigor. Essa conclusão segue a tese firmada em repetitivo para a redação original da lei. — AI 5015933-34.2022.4.03.0000, 21/06/2022 · Provido · Tema 696/STJ
+
+## Suspensão de execução fiscal por afetação do Tema 769 do STJ sobre penhora de faturamento (1)
+- Após a afetação do Tema 769/STJ, não podem ser apreciados pedidos de penhora de faturamento antes da definição da controvérsia pela Corte Superior. A penhora deferida nessas condições, quando requerida após o sobrestamento, está em desacordo com a determinação de suspensão. — AI 5012357-33.2022.4.03.0000, 15/06/2022 · Desprovido · Tema 769/STJ
+
+## Pesquisa RENAJUD em execução fiscal para localização de bens do executado (1)
+-  — AI 5015647-56.2022.4.03.0000, 15/06/2022 · 
+
+## Redirecionamento da execução fiscal a sócio por dissolução irregular da empresa (1)
+- Em execução fiscal, dissolvida irregularmente a empresa, está legitimado o redirecionamento ao sócio-gerente. Presume-se a dissolução irregular quando a empresa deixa de funcionar no domicílio fiscal sem comunicação aos órgãos competentes.</tese>
+<parameter name="resultado">Provido — AI 5031659-82.2021.4.03.0000, 15/06/2022 ·  · Tema 630/STJ
+
+## Exceção de pré-executividade em execução fiscal; inclusão do ICMS nas bases de PIS, COFINS, IRPJ e CSL (1)
+- Cabe exceção de pré-executividade em execução fiscal para matérias de ordem pública que não exijam dilação probatória, como certeza, liquidez e exigibilidade do título. Nega-se provimento ao agravo quando a discussão depende de prova. — AI 5016929-66.2021.4.03.0000, 14/06/2022 · Desprovido
+
+## Honorária em extinção de execução fiscal por prescrição intercorrente (1)
+- Recurso negado monocraticamente com base no art. 932 do CPC. Concedida a justiça gratuita sem prejuízo do desprovimento. O texto não define a tese sobre honorária. — ApCiv 0001126-41.2020.4.03.9999, 14/06/2022 · Desprovido
+
+## Honorários em exceção de pré-executividade acolhida com prescrição intercorrente (1)
+-  — ApCiv 0023620-22.2008.4.03.6182, 14/06/2022 · 
+
+## Honorários em exceção de pré-executividade com exclusão de sócio do polo passivo (1)
+- Observado o princípio da causalidade, é cabível a fixação de honorários advocatícios em exceção de pré-executividade quando o sócio é excluído do polo passivo da execução fiscal, que não é extinta. O recurso foi provido com base no artigo 932 do CPC. — AI 5016969-48.2021.4.03.0000, 13/06/2022 · Provido · Tema 961/STJ
+
+## Indisponibilidade de bens do devedor em execução fiscal de Taxa de Saúde Suplementar (1)
+- A indisponibilidade de bens do artigo 185-A do CTN pressupõe o exaurimento das diligências na busca por bens penhoráveis, caracterizado com o insucesso do pedido de constrição sobre ativos financeiros e da expedição de ofícios aos registros públicos, Denatran ou Detran. Recurso provido por decisão monocrática, com base no artigo 932 do CPC. — AI 5032047-82.2021.4.03.0000, 13/06/2022 · Provido
+
+## Indisponibilidade de bens do devedor em execução fiscal (art. 185-A do CTN) (1)
+-  — AI 5031538-54.2021.4.03.0000, 13/06/2022 · 
+
+## Substituição de penhora em dinheiro por imóveis; seguro-garantia sem anuência do exequente (1)
+- Na execução fiscal, a substituição da penhora em dinheiro por fiança bancária ou seguro-garantia independe de anuência do exequente. Substituição por outros bens, como imóveis, depende de concordância expressa do exequente. O agravo não foi conhecido por decisão monocrática. — AI 5013087-44.2022.4.03.0000, 13/06/2022 · Não conhecido
+
+## Atos constritivos em execução fiscal contra empresa em recuperação judicial (1)
+- Não há suspensão nacional de execuções fiscais contra empresa em recuperação judicial após a Lei 14.112/2020. Cabe ao juízo da recuperação verificar a viabilidade da constrição, por cooperação jurisdicional, podendo determinar substituição. — AI 5012262-03.2022.4.03.0000, 13/06/2022 · Desprovido · Tema 987/STJ
+
+## Inclusão de sócios em execução fiscal sem IDPJ; ilegitimidade recursal da empresa (1)
+- A pessoa jurídica não tem legitimidade recursal para defender direito alheio, ainda que de titularidade dos sócios. Recurso não conhecido com base no artigo 932, CPC. — AI 5012217-96.2022.4.03.0000, 13/06/2022 · Não conhecido
+
+## Reiteração de penhora on-line (SISBAJUD) sem prova de alteração econômica (1)
+-  — AI 5011989-24.2022.4.03.0000, 13/06/2022 · 
+
+## Inclusão do espólio na execução fiscal antes da citação do de cujus (1)
+- Sem citação prévia do falecido, o espólio não pode ser diretamente incluído na execução fiscal com base na mesma certidão da dívida. Não importa a data do pedido de redirecionamento nem a eventual demora na citação atribuível ao Judiciário. — AI 5000881-37.2018.4.03.0000, 09/06/2022 · Desprovido
+
+## Ação rescisória de acórdão em embargos à execução fiscal de anuidades e multas de conselho profissional (1)
+- Não cabe ação rescisória por violação manifesta de norma quando o acórdão não tratou da lei invocada e a questão foi decidida com base em outros dispositivos. A prova nova deve referir-se a fato controvertido e julgado no mérito. Erro na apreciação da prova não autoriza rescisão por erro de fato. Ação extinta sem resolução de mérito, com honorários de 10% e depósito revertido ao réu. — AR 5013105-02.2021.4.03.0000, 09/06/2022 · Não conhecido
+
+## Agravo de instrumento prejudicado por perda superveniente de objeto após extinção da execução pelo pagamento (1)
+-  — AI 5009381-53.2022.4.03.0000, 07/06/2022 · 
+
+## Prescrição intercorrente em execução fiscal sem penhora efetiva (1)
+- Em execução fiscal, não localizados bens penhoráveis, suspende-se o processo por um ano, findo o qual inicia-se o prazo de prescrição intercorrente. Sentença que reconheceu a prescrição intercorrente foi mantida.</tese>
+<parameter name="resultado">Desprovido — ApCiv 0034937-80.2009.4.03.6182, 07/06/2022 · 
+
+## Sobrestamento de execução fiscal de conselho profissional; aplicação retroativa do art. 8º da Lei 12.514/2011 (1)
+-  — AI 5014283-49.2022.4.03.0000, 06/06/2022 · Provido · Tema 696/STJ
+
+## Execução fiscal de conselho profissional; art. 8º da Lei 12.514/2011 com redação da Lei 14.195/2021; aplicação a processos em curso (1)
+-  — AI 5013950-97.2022.4.03.0000, 06/06/2022 ·  · Tema 696/STJ
+
+## Execução fiscal de anuidades de conselho; extinção parcial; apelação em vez de agravo (1)
+-  — ApCiv 0000658-76.2013.4.03.6134, 03/06/2022 · 
+
+## Extinção de execução fiscal de multa infracional de conselho profissional por valor mínimo (1)
+- O valor mínimo executável previsto no artigo 8º da Lei 12.514/2011 alcança apenas anuidades profissionais, não se aplicando à cobrança de multa infracional. Sentença que extinguiu a execução com base nesse dispositivo foi reformada. — ApCiv 0012734-80.2016.4.03.6182, 03/06/2022 · Provido
+
+## Indisponibilidade de bens em execução fiscal após frustrada localização patrimonial (1)
+- Não localizados bens do executado nem ativos após diligências nos sistemas regulares de busca, é cabível a decretação de indisponibilidade de bens, com comunicação aos órgãos competentes. A indisponibilidade alcança também patrimônio futuro, não sendo exigida indicação específica de bens; dificuldades operacionais não justificam o indeferimento. — AI 5011858-83.2021.4.03.0000, 03/06/2022 · Provido
+
+## Embargos à execução fiscal de IRPF suplementar; citação por edital; decadência e prescrição rejeitadas; impenhorabilidade de até quarenta salários-mínimos (1)
+- Esgotada a citação postal e pessoal, cabe citação por edital, que se considera efetivada com o comparecimento espontâneo do executado. Lançamento notificado antes do lustro decadencial e execução ajuizada dentro do prazo do artigo 174 do CTN não geram decadência nem prescrição. Valores até quarenta salários-mínimos em conta bancária são impenhoráveis. — ApCiv 0004325-62.2015.4.03.6114, 03/06/2022 · Parcialmente provido
+
+## Embargos de declaração rejeitados em embargos à execução fiscal sobre compensação não homologada e honorários (1)
+- Embargos de declaração não se prestam a rediscutir a causa quando o acórdão tratou expressamente dos pontos apontados. Inexistindo omissão, contradição ou obscuridade, devem ser rejeitados. — ApCiv 0019267-92.2016.4.03.6105, 03/06/2022 · Embargos rejeitados
+
+## Redirecionamento de execução fiscal; arresto de ativos financeiros; sucessão e confusão patrimonial (1)
+- Bloqueio de ativos financeiros antes da citação é cabível como medida cautelar quando demonstrado perigo na demora. Indícios suficientes de sucessão e confusão patrimonial justificam a integração do polo passivo, cabendo o mérito aos embargos. Prescrição e exigência de IDPJ foram afastadas.</tese>
+<parameter name="resultado">Acórdão mantido — AI 5009857-96.2019.4.03.0000, 03/06/2022 · 
+
+## Majoração de honorários recursais em embargos de declaração na execução fiscal (1)
+- Os embargos de declaração são cabíveis para suprir omissão do acórdão sobre honorários recursais. Preenchidos os requisitos cumulativos do artigo 85, § 11, do CPC, a verba é fixada em 2% sobre o valor atualizado da causa, acrescida à verba da sentença, conforme voto divergente. — ApCiv 0002188-53.2019.4.03.9999, 02/06/2022 · Embargos acolhidos
+
+## Execução fiscal de conselho profissional; limite de valor do art. 8º da Lei 12.514/2011; aplicação da Lei 14.195/2021 (1)
+-  — AI 5005595-98.2022.4.03.0000, 02/06/2022 ·  · Tema 696/STJ
+
+## Redirecionamento de execução fiscal a sócio-administrador por dissolução irregular (1)
+- Apurada a dissolução irregular por não localização da empresa no domicílio fiscal, os sócios-administradores respondem pessoalmente pelos débitos, com redirecionamento da execução. Agravo provido monocraticamente.</tese>
+<parameter name="resultado">Provido — AI 5030435-12.2021.4.03.0000, 02/06/2022 ·  · Tema 630/STJ
+
+## Nomeação de imóvel à penhora em execução fiscal; desbloqueio via Sisbajud (1)
+- A ordem legal de preferência para penhora em execução fiscal não pode ser afastada por iniciativa exclusiva do devedor, pois prevalecem os princípios do interesse público e da eficácia da prestação jurisdicional. O princípio da menor onerosidade não impede a penhora de outro bem, devendo ser aferida a adequação da garantia caso a caso.</tese>
+<parameter name="resultado">Desprovido — AI 5031240-62.2021.4.03.0000, 02/06/2022 · 
+
+## Exceção de pré-executividade por sócio não redirecionado após encerramento de falência (1)
+- Sem redirecionamento da execução, o sócio não integra o polo passivo e não tem legitimidade para opor exceção de pré-executividade em nome próprio, ainda que encerrado o procedimento falimentar da pessoa jurídica. — AI 5016372-79.2021.4.03.0000, 02/06/2022 · Desprovido
+
+## Desbloqueio de valores em conta bancária; impenhorabilidade até quarenta salários mínimos (1)
+- A impenhorabilidade do artigo 833, X, CPC alcança saldos bancários de qualquer espécie até o limite de quarenta salários mínimos, não apenas a caderneta de poupança. Desbloqueio determinado.</tese>
+<parameter name="resultado">Provido — AI 5029859-19.2021.4.03.0000, 31/05/2022 · 
+
+## Anuidades de conselho profissional; inconstitucionalidade da cobrança; execução fiscal extinta (1)
+-  — ApCiv 5003417-48.2018.4.03.6102, 31/05/2022 · Desprovido · Tema 1.075/STF
+
+## Execução fiscal de conselho profissional; valor inferior a cinco vezes o previsto; sobrestamento sem baixa (1)
+-  — AI 5012585-08.2022.4.03.0000, 30/05/2022 · 
+
+## Execução fiscal de conselho profissional, art. 8º da Lei 12.514/2011, alterado pela Lei 14.195/2021 (1)
+-  — AI 5013259-83.2022.4.03.0000, 30/05/2022 ·  · Tema 696/STJ
+
+## Execução fiscal de conselho profissional; sobrestamento por valor mínimo da dívida; lei nova (1)
+-  — AI 5023466-78.2021.4.03.0000, 30/05/2022 ·  · Tema 696/STJ
+
+## Protesto de certidão de dívida ativa; mandado de segurança para sustação (1)
+-  — ApCiv 5022138-54.2018.4.03.6100, 30/05/2022 · 
+
+## Conflito de competência entre execução fiscal e ação anulatória de débito superveniente (1)
+-  — CCCiv 5013681-58.2022.4.03.0000, 30/05/2022 · 
+
+## Prescrição de débitos de tributo sujeito a lançamento por homologação em embargos de terceiro (1)
+- Em tributo sujeito a lançamento por homologação, o termo inicial do prazo prescricional é o vencimento ou a entrega da declaração, o que for posterior. Dá-se provimento à apelação com base em decisão monocrática do relator. — ApCiv 0002698-73.2012.4.03.6002, 30/05/2022 · Provido
+
+## Prescrição quinquenal em execução fiscal municipal; impugnação administrativa sem efeito suspensivo (1)
+-  — ApelRemNec 0000833-30.2013.4.03.6115, 25/05/2022 · 
+
+## Prescrição de ressarcimento ao erário fundado em decisão do TCU; tomada de contas sem comprovação de interrupção (1)
+- A pretensão de ressarcimento ao erário fundada em decisão do Tribunal de Contas é prescritível, aplicando-se o prazo quinquenal da Lei 9.873/1999. Sem prova de notificação, citação ou andamento da apuração interna, não há interrupção ou suspensão do prazo, e o ônus de provar o ato interruptivo cabe à exequente. — ApCiv 5011898-06.2018.4.03.6100, 25/05/2022 · Desprovido · Tema 899/STF, Tema 897/STF
+
+## Redirecionamento de execução fiscal a sócio retirante por dissolução irregular (1)
+-  — ApCiv 0016739-97.2006.4.03.6182, 25/05/2022 ·  · Tema 962/STJ
+
+## Embargos de declaração rejeitados; compensação de CSLL com IPI; laudo pericial (1)
+-  — ApCiv 5001769-76.2018.4.03.6120, 25/05/2022 · 
+
+## Exceção de pré-executividade. Prescrição intercorrente. Penhora parcial via Bacenjud (1)
+- A penhora, ainda que parcial, garante a execução e afasta a inércia da exequente. A extinção por prescrição intercorrente exige inviabilidade do processo de persecução patrimonial, e não mera insuficiência da penhora. — AI 5020767-17.2021.4.03.0000, 25/05/2022 · Desprovido
+
+## Penhora de nua propriedade de imóvel gravado com usufruto; alegação de bem de família (1)
+- A penhora de nua propriedade não atinge o direito de usufruto de terceiro, por isso não há violação da impenhorabilidade de bem de família. O executado não pode defender em nome próprio direito alheio. — AI 5003526-30.2021.4.03.0000, 25/05/2022 · Desprovido
+
+## Redirecionamento da execução fiscal após distrato social sem liquidação (1)
+-  — AI 5019111-25.2021.4.03.0000, 25/05/2022 · 
+
+## Execução fiscal de conselho profissional, sobrestamento e arquivamento sem baixa após Lei 14.195/2021 (1)
+-  — AI 5010671-06.2022.4.03.0000, 25/05/2022 · 
+
+## Execução fiscal de conselho profissional, valor inferior ao mínimo, Lei 14.195/2021 (1)
+- A nova regra de valor mínimo para execuções de conselhos profissionais não se aplica às execuções já em trâmite. Aplica-se a Tese 696/STJ, que afasta a aplicação de norma processual nova às execuções propostas antes de sua vigência. — AI 5011974-55.2022.4.03.0000, 25/05/2022 · Provido · Tema 696/STJ
+
+## Execução fiscal de conselho profissional. Valor mínimo. Lei 14.195/2021. Aplicação a feitos em curso (1)
+- A norma processual nova não se aplica às execuções propostas antes de sua vigência, conforme o precedente repetitivo sobre a Lei 12.514/2011. Por isso, a execução deve ter regular processamento, sem arquivamento compulsório. — AI 5012450-93.2022.4.03.0000, 25/05/2022 · Provido · Tema 696/STJ
+
+## Execução fiscal de conselho profissional. Lei 14.195/2021. Sobrestamento sem baixa. Aplicação a processo em curso (1)
+-  — AI 5012115-74.2022.4.03.0000, 25/05/2022 ·  · Tema 696/STJ
+
+## Reiteração de bloqueio BACENJUD em execução fiscal infrutífera (1)
+-  — AI 5007930-90.2022.4.03.0000, 24/05/2022 · 
+
+## Pesquisa RENAJUD em execução fiscal sem exaurimento de diligências (1)
+- A pesquisa RENAJUD para localizar devedor ou penhorar bens é medida executiva que não depende do esgotamento de outras diligências. Não há transferência indevida de ônus do exequente ao Judiciário. — AI 5011853-27.2022.4.03.0000, 24/05/2022 · Provido
+
+## Embargos à execução fiscal. ICMS na base de cálculo do PIS/COFINS. Ausência de prova do excesso (1)
+-  — ApCiv 5003012-03.2019.4.03.6126, 23/05/2022 · 
+
+## Embargos à execução fiscal de COFINS; compensação com indébito de FINSOCIAL; correção monetária fixada em coisa julgada (1)
+- Não cabe na execução alterar o conteúdo e os termos do título judicial transitado em julgado. Laudo que desconsidera os índices de correção fixados na coisa julgada não serve para demonstrar a extinção do débito, que permanece válido. — ApCiv 0000652-95.2008.4.03.6182, 23/05/2022 · Desprovido
+
+## Cumulação de honorários em execução fiscal e embargos à execução (1)
+- É possível a cumulação de verbas sucumbenciais na execução fiscal e nos embargos do devedor, por constituírem ações autônomas, afastado o bis in idem. Recurso provido monocraticamente com base no artigo 932 do CPC. — ApCiv 0035596-55.2010.4.03.6182, 23/05/2022 · Provido
+
+## Embargos de declaração rejeitados; rediscussão de mérito em execução fiscal de multa administrativa (1)
+- Embargos de declaração não se prestam a rediscutir a causa nem a corrigir alegado error in judicando. Ausentes omissão, contradição ou obscuridade, o recurso é rejeitado. — AI 5008269-83.2021.4.03.0000, 23/05/2022 · Embargos rejeitados
+
+## Exceção de pré-executividade; perda de objeto após cancelamento da dívida (1)
+-  — AI 5006287-97.2022.4.03.0000, 20/05/2022 · 
+
+## Embargos de declaração em agravo de instrumento; exceção de pré-executividade; inclusão do ICMS na base de PIS/COFINS (1)
+-  — AI 5002322-14.2022.4.03.0000, 20/05/2022 · Embargos rejeitados
+
+## Execução fiscal de anuidades de conselho profissional; inconstitucionalidade da delegação de fixação de contribuições (1)
+-  — ApCiv 0024022-59.2015.4.03.6182, 17/05/2022 ·  · Tema 1.075/STF
+
+## Anuidades de conselho profissional, execução fiscal, legalidade tributária (1)
+- Contribuições anuais de conselhos de fiscalização profissional têm natureza tributária e sujeitam-se à legalidade tributária. Não podem ser instituídas ou majoradas por resolução, nem por delegação sem parâmetro legal. — ApCiv 0004812-23.2011.4.03.6130, 13/05/2022 · Desprovido · Tema 540/STF
+
+## Execução fiscal de anuidades de conselho profissional; extinção por valor inferior a quatro anuidades (1)
+-  — ApCiv 5008647-20.2021.4.03.6182, 11/05/2022 · 
+
+## Execução fiscal de anuidades e multa eleitoral de conselho profissional (1)
+-  — ApCiv 0007847-58.2013.4.03.6182, 11/05/2022 ·  · Tema 540/STF
+
+## Exceção de pré-executividade em execução fiscal; alegações de suspensão da exigibilidade, identidade de débitos e prescrição (1)
+- A exceção de pré-executividade é admissível para matérias de ordem pública conhecíveis de ofício que não demandem dilação probatória. Alegações que exijam análise minuciosa de fatos e provas não podem ser examinadas por essa via. — AI 5014188-53.2021.4.03.0000, 11/05/2022 · Desprovido
+
+## Anuidades de conselho de medicina veterinária; registro voluntário; fato gerador (1)
+-  — ApCiv 5005673-90.2020.4.03.6102, 11/05/2022 · 
+
+## Redirecionamento de execução fiscal a ex-administrador; honorários por exceção de pré-executividade (1)
+-  — AI 5024314-07.2017.4.03.0000, 11/05/2022 ·  · Tema 961/STJ, Tema 962/STJ
+
+## Substituição de penhora por apólice de seguro garantia em execução fiscal (1)
+- Homologada a desistência do recurso antes do julgamento, com fundamento no artigo 998 do CPC. O agravo é extinto sem resolução do mérito. — AI 5015390-65.2021.4.03.0000, 10/05/2022 · Não conhecido
+
+## Levantamento de bloqueio SISBAJUD após adesão a parcelamento (1)
+- O parcelamento suspende a exigibilidade do crédito, mas não desconstitui a garantia já constituída por decisão em execução fiscal. Não há levantamento do bloqueio anterior à adesão, e o recurso foi desprovido. — AI 5022066-29.2021.4.03.0000, 10/05/2022 · Desprovido · Tema 1.012/STJ
+
+## Embargos de declaração; exceção de pré-executividade; prescrição de anuidades de conselho profissional (1)
+-  — AI 5011789-51.2021.4.03.0000, 10/05/2022 · 
+
+## Execução fiscal; reiteração de consulta BACENJUD após tempo razoável; pesquisas RENAJUD e INFOJUD (1)
+- A consulta frustrada ao BACENJUD não impede nova diligência após decurso de tempo razoável ou alteração da situação econômica do devedor. Não se exige que o exequente esgote as diligências antes de pesquisas no RENAJUD e no INFOJUD. — AI 5006677-04.2021.4.03.0000, 09/05/2022 · Provido
+
+## Compensação de COFINS com créditos extemporâneos; despesas com fiança bancária e honorários por equidade (1)
+- Créditos de PIS/COFINS podem ser aproveitados dentro do prazo prescricional, mesmo após o prazo mensal de apuração, e não se confundem com créditos discutidos em mandado de segurança diverso quando a perícia comprova outra origem. Despesas com fiança bancária não são restituíveis, e os honorários podem ser fixados por equidade quando o valor da causa torna a aplicação inflexível desproporcional.</tese>
+<parameter name="resultado">Parcialmente provido — ApCiv 0054632-15.2012.4.03.6182, 09/05/2022 · 
+
+## Sucessão empresarial por arrendamento; limites da responsabilidade do sucessor (1)
+- A sucessão tributária do artigo 133 do CTN abrange operações que transmitem o uso dos elementos da empresa, como arrendamento e comodato. A responsabilidade do sucessor limita-se aos tributos dos estabelecimentos cuja atividade foi assumida. — ApCiv 5007372-87.2018.4.03.6102, 09/05/2022 · Parcialmente provido
+
+## Redirecionamento de execução fiscal a empresas de grupo econômico de fato com gerência familiar (1)
+-  — AI 5022741-60.2019.4.03.0000, 09/05/2022 ·  · Tema 987/STJ
+
+## Penhora de ativos financeiros; liberação por valor ínfimo; nomeação de crédito cedido (1)
+- A ordem legal de preferência favorece a penhora de dinheiro. Crédito cedido sem liquidez, certeza e atribuição comprovada à executada não prevalece sobre a constrição de dinheiro. Não cabe agravo preventivo contra atos que ainda não foram praticados. — AI 5027631-42.2019.4.03.0000, 09/05/2022 · Parcialmente provido
+
+## Impugnação à avaliação de imóvel com fontes de água exploradas comercialmente (1)
+- Imóvel com fontes de água exploradas comercialmente deve ter todos os bens de valor econômico avaliados. A exploração pode valorizar também o terreno e as construções, o que exige nova avaliação após laudo pericial. — AI 5004842-78.2021.4.03.0000, 09/05/2022 · Provido
+
+## Penhora de ativos financeiros de executada em recuperação judicial (1)
+- A constrição de ativos financeiros em execução fiscal é possível, cabendo ao juízo da recuperação judicial verificar a viabilidade da medida e eventual substituição, em regime de cooperação judicial. Os precedentes anteriores à Lei 14.112/2020 não impedem o prosseguimento da execução.</tese>
+<parameter name="resultado">Provido — AI 5000101-97.2018.4.03.0000, 09/05/2022 ·  · Tema 987/STJ
+
+## Embargos de declaração contra decisão monocrática sobre honorários em extinção por prescrição intercorrente (1)
+- Embargos de declaração não servem para rediscutir o mérito por error in judicando. Não há omissão, contradição ou obscuridade quando a decisão enfrenta expressamente os pontos alegados. — ApCiv 0000415-36.2020.4.03.9999, 09/05/2022 · Embargos rejeitados
+
+## Nulidade de CDA de anuidades e multa eleitoral de conselho profissional (1)
+- Contribuições de conselhos de fiscalização profissional têm natureza tributária e não podem ser instituídas ou majoradas por resolução. Lei que delega essa competência sem parâmetro legal é inconstitucional.</tese>
+<parameter name="resultado">Desprovido — ApCiv 0010627-05.2012.4.03.6182, 09/05/2022 ·  · Tema 540/STF
+
+## Renovação de penhora online (Sisbajud) e pesquisa Renajud em execução fiscal (1)
+- A renovação de penhora online em execução fiscal exige alteração da condição econômica do executado ou decurso de tempo razoável desde a diligência anterior. Não se pode transferir ao Judiciário a atribuição de diligências que cabe à exequente. — AI 5002251-12.2022.4.03.0000, 09/05/2022 · Provido
+
+## Anuidades de conselho profissional; execução fiscal; inconstitucionalidade e limite do artigo 8º da Lei 12.514/2011 (1)
+- Contribuições de conselhos profissionais têm natureza tributária e sujeitam-se à legalidade tributária. Lei que delega ao conselho a fixação ou majoração do valor, sem parâmetro legal, é inconstitucional, o que afasta a cobrança. — ApCiv 0002818-68.2016.4.03.6102, 06/05/2022 · Desprovido · Tema 877/STF
+
+## Execução fiscal de anuidades de conselho profissional; limite do art. 8º da Lei 12.514/2011 (1)
+-  — ApCiv 0000845-15.2015.4.03.6102, 06/05/2022 ·  · Tema 1.075/STF
+
+## Anuidades de conselho profissional; execução fiscal extinta; inconstitucionalidade da delegação de fixação de contribuições (1)
+-  — ApCiv 0006699-77.2013.4.03.6128, 06/05/2022 ·  · Tema 540/STF
+
+## Prescrição de anuidade de conselho profissional em execução fiscal; valor mínimo da Lei 12.514/2011 (1)
+- Não corre o prazo prescricional enquanto o valor da dívida, com acréscimos legais, não atinge o mínimo para ajuizamento da execução fiscal. A inércia só é culposa quando a exequente pode demandar. — AI 5010995-93.2022.4.03.0000, 06/05/2022 · Provido
+
+## Sobrestamento de execução fiscal sem baixa; superveniência de parcelamento (1)
+-  — AI 5025450-97.2021.4.03.0000, 06/05/2022 · 
+
+## Sobrestamento de execução fiscal de conselho profissional por lei nova de alçada (1)
+-  — AI 5022916-83.2021.4.03.0000, 05/05/2022 ·  · Tema 696/STJ
+
+## Reiteração de penhora on-line via SISBAJUD em execução fiscal (1)
+- A reiteração da penhora on-line é admitida quando houver alteração da condição econômica do executado ou decurso de tempo razoável desde a consulta frustrada. O simples decurso de tempo, sem prova de alteração patrimonial, não foi reconhecido como suficiente no texto. O agravo foi provido. — AI 5005163-79.2022.4.03.0000, 02/05/2022 · Provido
+
+## Redirecionamento de execução fiscal a sócios; dispensabilidade de incidente de desconsideração da personalidade jurídica (1)
+- Não é exigível o incidente de desconsideração da personalidade jurídica para o redirecionamento da execução fiscal aos sócios. A tese do IRDR 1/TRF3 não é vinculante enquanto houver recurso especial pendente, por efeito suspensivo automático (artigo 987, § 1º, do CPC).</tese>
+<parameter name="resultado">Provido — AI 5017361-27.2017.4.03.0000, 29/04/2022 ·  · Tema 962/STJ, Tema 981/STJ
+
+## Substituição de penhora em dinheiro por fiança bancária sem recusa da Fazenda (1)
+-  — AI 5014304-93.2020.4.03.0000, 29/04/2022 · 
+
+## Embargos de declaração rejeitados; exceção de pré-executividade; inclusão de imposto estadual na base de cálculo (1)
+- Embargos de declaração não servem para rediscutir error in judicando, apenas para sanar omissão, contradição ou obscuridade. Em exceção de pré-executividade, a inconstitucionalidade deve ser demonstrada de forma concreta, com iliquidez e incerteza do título. — AI 5004764-84.2021.4.03.0000, 29/04/2022 · Embargos rejeitados
+
+## Embargos de declaração rejeitados; rediscussão de penhora de ativos financeiros (1)
+- Embargos de declaração não se prestam à rediscussão de error in judicando. Só cabem para sanar omissão, contradição ou obscuridade, e a decisão embargada já tratou dos pontos alegados. — AI 5012581-05.2021.4.03.0000, 29/04/2022 · Embargos rejeitados
+
+## Anuidades de conselho profissional cobradas por resolução; execução fiscal extinta (1)
+- Contribuições de conselhos profissionais têm natureza tributária e sujeitam-se à legalidade tributária. Não podem ser instituídas nem majoradas por resolução, ainda que haja lei delegatória. Apelação desprovida por decisão monocrática. — ApCiv 0061708-22.2014.4.03.6182, 28/04/2022 · Desprovido · Tema 1.075/STF
+
+## Embargos de declaração contra decisão que reconheceu prescrição intercorrente em execução fiscal (1)
+- Embargos de declaração não servem para rediscutir error in judicando. Não há omissão, contradição ou obscuridade quando a decisão enfrenta expressamente o parcelamento e o transcurso do prazo prescricional. Embargos rejeitados. — ApCiv 0028528-88.2009.4.03.6182, 28/04/2022 · Embargos rejeitados
+
+## Sobrestamento de execução fiscal; intempestividade de agravo de instrumento após pedido de reconsideração (1)
+- O simples pedido de reconsideração não suspende nem interrompe o prazo recursal. Contado o prazo em dobro a partir da ciência do pedido, o agravo é intempestivo. — AI 5008786-54.2022.4.03.0000, 28/04/2022 · Não conhecido
+
+## Extinção de execução fiscal por valor mínimo de anuidades de conselho profissional (1)
+- Para o piso de quatro anuidades, consideram-se os débitos consolidados, com principal, correção monetária, juros e multa. Débito abaixo desse piso não autoriza o processamento da execução. Apelação desprovida por decisão monocrática. — ApCiv 0002649-81.2016.4.03.6102, 27/04/2022 · Desprovido
+
+## Execução fiscal de conselho profissional. Piso de valor do art. 8º da Lei 12.514/2011. Aplicação a processos em curso (1)
+- A regra do Tema 696/STJ aplica-se à execução fiscal ajuizada antes da vigência da nova lei. Por isso, a execução deve prosseguir, sem o sobrestamento e o arquivamento previstos no § 2º do art. 8º. — AI 5024429-86.2021.4.03.0000, 26/04/2022 · Provido · Tema 696/STJ
+
+## Execução fiscal de conselho profissional; sobrestamento por valor mínimo; Lei 14.195/2021 (1)
+-  — AI 5023341-13.2021.4.03.0000, 26/04/2022 ·  · Tema 696/STJ
+
+## Sobrestamento de execução fiscal sem baixa; desistência da ação na origem (1)
+- Extinto o feito de origem pela desistência, perde o interesse recursal e o agravo de instrumento fica prejudicado. Aplica-se o artigo 932, III, do Código de Processo Civil. — AI 5004408-55.2022.4.03.0000, 26/04/2022 · Prejudicado
+
+## Execução fiscal de conselho profissional. Lei 14.195/2021. Aplicação a feitos ajuizados antes da vigência (1)
+-  — AI 5025086-28.2021.4.03.0000, 26/04/2022 ·  · Tema 696/STJ
+
+## Execução fiscal de dívida de conselho profissional abaixo do valor mínimo; Lei 14.195/2021 (1)
+- A lei processual nova não se aplica às execuções fiscais já propostas antes de sua vigência, conforme precedente repetitivo sobre o art. 8º da Lei 12.514/2011. Dá-se provimento ao agravo para regular processamento da execução. — AI 5007893-63.2022.4.03.0000, 26/04/2022 · Provido · Tema 696/STJ
+
+## Execução fiscal de conselho profissional. Sobrestamento por valor mínimo. Lei 14.195/2021 em processos anteriores (1)
+-  — AI 5010156-68.2022.4.03.0000, 26/04/2022 ·  · Tema 696/STJ
+
+## Agravo de instrumento contra sentença que extinguiu execução fiscal; erro grosseiro (1)
+- Sentença que extingue execução fiscal sem resolução do mérito é impugnável por apelação, não por agravo de instrumento. A interposição do agravo configura erro grosseiro, afastando a fungibilidade recursal. — AI 5010159-23.2022.4.03.0000, 26/04/2022 · Não conhecido
+
+## Execução fiscal de conselho profissional; valor mínimo; Lei 14.195/2021; sobrestamento (1)
+-  — AI 5008011-39.2022.4.03.0000, 26/04/2022 ·  · Tema 696/STJ
+
+## Sobrestamento de execução fiscal de conselho profissional por valor inferior, Lei 14.195/2021 (1)
+- A nova regra de valor mínimo para execução de dívidas de conselhos profissionais não se aplica às execuções propostas antes de sua vigência, conforme precedente repetitivo sobre a lei anterior. O recurso foi provido monocraticamente para regular processamento da execução. — AI 5023892-90.2021.4.03.0000, 26/04/2022 · Provido · Tema 696/STJ
+
+## Execução fiscal de conselho profissional; limite mínimo do art. 8º da Lei 12.514/2011 com redação da Lei 14.195/2021; aplicação a execuções em curso (1)
+- A lei processual nova não se aplica às execuções fiscais já em curso, conforme decidido pelo STJ no rito repetitivo da Tese 696. Por isso, a execução deve ter regular processamento. — AI 5024752-91.2021.4.03.0000, 25/04/2022 · Provido · Tema 696/STJ
+
+## Execução fiscal de conselho profissional, valor mínimo, aplicação da Lei 14.195/2021 a processos em curso (1)
+-  — AI 5026349-95.2021.4.03.0000, 25/04/2022 ·  · Tema 696/STJ
+
+## Execução fiscal de conselho profissional. Sobrestamento e arquivamento por valor mínimo. Lei 14.195/2021 (1)
+- A nova regra de valor mínimo para execução fiscal de conselho profissional não se aplica a execuções propostas antes de sua vigência. Aplica-se a tese do Tema 696/STJ, segundo a qual a norma processual nova não atinge processos já em curso.</tese>
+<parameter name="resultado">Provido — AI 5026918-96.2021.4.03.0000, 25/04/2022 ·  · Tema 696/STJ
+
+## Execução fiscal de conselho profissional; sobrestamento e arquivamento por valor mínimo da Lei 14.195/2021 (1)
+-  — AI 5026886-91.2021.4.03.0000, 25/04/2022 ·  · Tema 696/STJ
+
+## Execução fiscal de conselho profissional. Valor mínimo. Lei 14.195/2021. Sobrestamento (1)
+-  — AI 5026414-90.2021.4.03.0000, 25/04/2022 ·  · Tema 696/STJ
+
+## Apelação prejudicada por quitação integral do débito em execução fiscal (1)
+- Com a satisfação integral da obrigação fiscal, há falta superveniente de interesse processual na apelação, que fica prejudicada. — ApCiv 0005303-73.2009.4.03.6106, 25/04/2022 · Prejudicado
+
+## Execução fiscal de conselho profissional. Limite mínimo da Lei 14.195/2021. Aplicação a processos em curso (1)
+- A nova regra do artigo 8º da Lei 12.514/2011 não alcança execuções fiscais já em curso. Aplica-se a tese do Tema 696/STJ, que afasta a aplicação do artigo 8º a execuções propostas antes da vigência da norma. Sobrestamento sem baixa na distribuição é afastado e a execução deve prosseguir.</tese>
+<parameter name="resultado">Provido — AI 5023456-34.2021.4.03.0000, 25/04/2022 ·  · Tema 696/STJ
+
+## Execução fiscal de conselho profissional; limite mínimo de valor; Lei 14.195/2021 (1)
+-  — AI 5023978-61.2021.4.03.0000, 25/04/2022 ·  · Tema 696/STJ
+
+## Execução fiscal de conselho profissional; sobrestamento com base no art. 8º da Lei 12.514/2011 alterada pela Lei 14.195/2021 (1)
+-  — AI 5026083-11.2021.4.03.0000, 25/04/2022 ·  · Tema 696/STJ
+
+## Execução fiscal de conselho profissional; sobrestamento e arquivamento por valor mínimo (1)
+-  — AI 5003339-85.2022.4.03.0000, 25/04/2022 ·  · Tema 696/STJ
+
+## Sobrestamento de execução fiscal de conselho profissional por dívida de valor baixo (1)
+-  — AI 5008950-19.2022.4.03.0000, 25/04/2022 ·  · Tema 696/STJ
+
+## Execução fiscal de conselho profissional. Lei 14.195/2021. Arquivamento de execução de valor baixo. Aplicação a processos em curso (1)
+- A lei processual nova não se aplica a execuções já propostas, conforme precedente repetitivo sobre o art. 8º da Lei 12.514/2011. Dá-se provimento ao agravo para regular processamento da execução fiscal. — AI 5008857-56.2022.4.03.0000, 25/04/2022 · Provido · Tema 696/STJ
+
+## Sobrestamento de execução fiscal de conselho profissional por valor mínimo; lei nova aplicada a feitos em curso (1)
+-  — AI 5024408-13.2021.4.03.0000, 25/04/2022 ·  · Tema 696/STJ
+
+## Execução fiscal de conselho profissional; valor mínimo; sobrestamento após Lei 14.195/2021 (1)
+-  — AI 5010158-38.2022.4.03.0000, 22/04/2022 ·  · Tema 696/STJ
+
+## Execução fiscal de anuidades de conselho profissional e valor mínimo de ajuizamento (1)
+- O art. 8º da Lei 12.514/2011, que limita a execução de anuidades de conselhos, é inaplicável às execuções propostas antes de sua vigência. Aplica-se o princípio tempus regit actum às normas processuais. — ApCiv 5003063-22.2021.4.03.6133, 20/04/2022 · Provido
+
+## Execução fiscal de conselho profissional; sobrestamento sem baixa; art. 8º da Lei 12.514/2011 com redação da Lei 14.195/2021 (1)
+- A lei processual nova não se aplica às execuções já propostas, conforme o precedente repetitivo sobre a aplicação do art. 8º da Lei 12.514/2011 a execuções em trâmite. Dá-se provimento ao agravo para regular processamento da execução. — AI 5007226-77.2022.4.03.0000, 20/04/2022 · Provido · Tema 696/STJ
+
+## Substituição de depósito judicial por seguro garantia em embargos à execução fiscal (1)
+-  — AI 5018699-31.2020.4.03.0000, 20/04/2022 · 
+
+## Apelação em execução fiscal prejudicada por quitação integral do débito (1)
+- Com a satisfação da obrigação fiscal, há falta superveniente de interesse processual na apelação, que fica prejudicada. O recurso não é conhecido por perda de objeto. — ApCiv 0006043-50.2016.4.03.6182, 19/04/2022 · Prejudicado
+
+## Anuidades de conselho de fisioterapia; cobrança por resolução sem parâmetro legal (1)
+-  — ApCiv 0071753-51.2015.4.03.6182, 19/04/2022 ·  · Tema 540/STF
+
+## Sobrestamento de execução fiscal de conselho profissional por valor baixo (1)
+-  — AI 5006933-10.2022.4.03.0000, 19/04/2022 · 
+
+## Anuidades de conselho profissional. Execução fiscal. Inconstitucionalidade da delegação de competência tributária (1)
+-  — ApCiv 0002076-31.2015.4.03.6182, 18/04/2022 ·  · Tema 704/STF
+
+## Anuidades de conselho profissional em execução fiscal; validade da cobrança e extinção sem resolução de mérito (1)
+- Contribuições de conselhos de fiscalização profissional têm natureza tributária e sujeitam-se à legalidade tributária. Lei que delega a conselho a fixação ou majoração de anuidades, sem parâmetro legal, é inconstitucional. — ApCiv 0064778-47.2014.4.03.6182, 18/04/2022 · Parcialmente provido · Tema 1.075/STF
+
+## Substituição de penhora em dinheiro por seguro-garantia ou fiança bancária em execução fiscal (1)
+- Valores penhorados em execução fiscal só podem ser substituídos por seguro-garantia em situações excepcionais que justifiquem a menor onerosidade, em detrimento da ordem legal de preferência. A mera alegação de dificuldades financeiras decorrentes da pandemia não basta para tanto. — AI 5034060-88.2020.4.03.0000, 18/04/2022 · Desprovido
+
+## Substituição de depósitos judiciais por seguro garantia em execução fiscal (1)
+-  — AI 5015489-69.2020.4.03.0000, 18/04/2022 · 
+
+## Substituição de depósitos judiciais por seguro garantia em execução fiscal, crise da pandemia (1)
+- Valores penhorados em execução fiscal só podem ser substituídos por seguro-garantia em situações excepcionais que justifiquem a aplicação do princípio da menor onerosidade, em detrimento da ordem legal de preferência. A mera alegação de crise financeira não basta. — AI 5016868-45.2020.4.03.0000, 18/04/2022 · Desprovido
+
+## Sobrestamento de execução fiscal de conselho profissional por dívida de valor baixo, Lei 14.195/2021 (1)
+-  — AI 5006744-32.2022.4.03.0000, 12/04/2022 ·  · Tema 696/STJ
+
+## Agravo de instrumento intempestivo contra decisões que não conheceram embargos à execução fiscal (1)
+- Agravo interposto após o prazo legal é intempestivo e não se conhece do recurso. Decisão anterior não recorrida no prazo está coberta por preclusão temporal, e o recurso não pode rescindir decisão transitada em julgado. — AI 5008245-21.2022.4.03.0000, 12/04/2022 · Não conhecido
+
+## Agravo de instrumento duplicado contra decisões em execução fiscal (1)
+-  — AI 5008248-73.2022.4.03.0000, 12/04/2022 · 
+
+## Sobrestamento de execução fiscal de conselho profissional; Lei 14.195/2021; aplicação imediata (1)
+-  — AI 5006894-13.2022.4.03.0000, 12/04/2022 ·  · Tema 696/STJ
+
+## Sobrestamento de execução fiscal de conselho profissional por valor baixo (art. 8º da Lei 12.514/2011, redação da Lei 14.195/2021) (1)
+-  — AI 5006897-65.2022.4.03.0000, 12/04/2022 · 
+
+## Execução fiscal de conselho profissional; valor mínimo; Lei 14.195/2021; aplicação a feitos em curso (1)
+-  — AI 5006418-72.2022.4.03.0000, 29/03/2022 ·  · Tema 696/STJ
+
+## Execução fiscal de conselho profissional; valor mínimo; lei nova em processos em curso (1)
+-  — AI 5007571-43.2022.4.03.0000, 29/03/2022 ·  · Tema 696/STJ
+
+## Sobrestamento de execução fiscal de conselho profissional por valor baixo, após Lei 14.195/2021 (1)
+-  — AI 5006232-49.2022.4.03.0000, 29/03/2022 · 
+
+## Execução fiscal de conselho profissional ajuizada antes da Lei 14.195/2021; sobrestamento por valor mínimo (1)
+-  — AI 5008776-10.2022.4.03.0000, 28/03/2022 ·  · Tema 696/STJ
+
+## Exceção de pré-executividade. Cancelamento de inscrição por suspensão da exigibilidade. Honorários por equidade (1)
+-  — ApCiv 0039141-26.2016.4.03.6182, 25/03/2022 · 
+
+## Embargos à execução fiscal por erro de CNPJ em DCTF e DARF com pagamento comprovado por perícia (1)
+- Havendo pagamento efetivo comprovado por perícia, a falta de termo de anuência para cessão de crédito entre empresas do mesmo grupo pode ser dispensada quando o erro for evidente e restrito ao CNPJ. Não cabe condenar o Fisco em honorários quando o erro decorreu de falha grosseira do contribuinte na via administrativa.</tese>
+<parameter name="resultado">Parcialmente provido — ApCiv 0010406-61.2008.4.03.6182, 25/03/2022 · 
+
+## Embargos à execução fiscal. Transação extrajudicial. Encargo de 20% substitui honorários (1)
+-  — ApCiv 0000121-64.2019.4.03.6136, 25/03/2022 · 
+
+## Execução fiscal extinta por desistência da exequente após reconhecimento administrativo de prescrição (1)
+- A exequente, após peticionar pela desistência da execução e juntar extrato administrativo de prescrição do crédito, não justificou a apelação genérica. Sem contraposição fundamentada, o recurso não se sustenta e é desprovido. — ApCiv 0518760-04.1997.4.03.6182, 25/03/2022 · Desprovido
+
+## Execução fiscal extinta após cancelamento do débito; honorários cumulados com embargos; verba exorbitante reduzida; arrolamento administrativo (1)
+-  — ApCiv 0005724-72.2019.4.03.9999, 25/03/2022 · 
+
+## Embargos à execução fiscal. IRPJ 1993. Revisão de declaração sem prévia intimação. Cerceamento de prova pericial (1)
+-  — ApCiv 5001106-11.2019.4.03.6115, 25/03/2022 · 
+
+## Embargos à execução fiscal de empresa falida; multa moratória e juros de mora (1)
+- A extinção sem resolução do mérito é mantida quando a multa de mora foi excluída da cobrança. Os juros anteriores à quebra são devidos; os posteriores só podem ser excluídos se o ativo for insuficiente para o principal, a ser apurado oportunamente. — ApCiv 5184858-37.2020.4.03.9999, 25/03/2022 · Parcialmente provido
+
+## Substituição de penhora em dinheiro por seguro garantia sem recusa da Fazenda (1)
+- A penhora em dinheiro tem preferência legal (artigo 11 da LEF), mantida após a Lei 13.043/2014. A substituição exige demonstração de efetiva impossibilidade de manter a constrição, o que não ocorreu. — AI 5013109-73.2020.4.03.0000, 25/03/2022 · Desprovido
+
+## Prescrição em execução fiscal após declaração, parcelamento e despacho de citação (1)
+-  — ApCiv 0003663-71.2016.4.03.6144, 25/03/2022 · 
+
+## Apelação contra decisão que extingue em parte execução fiscal de anuidades profissionais (1)
+- Contra decisão que extingue em parte execução fiscal cabe agravo de instrumento, e não apelação. A interposição de apelação configura erro grosseiro, afastando a fungibilidade recursal.</tese>
+<parameter name="resultado">Não conhecido — ApCiv 0014374-73.2013.4.03.6134, 24/03/2022 · 
+
+## Substituição de CDA em execução fiscal; ausência de dialeticidade (1)
+-  — AI 5028979-61.2020.4.03.0000, 23/03/2022 · 
+
+## Impugnação à arrematação intempestiva; ausência de dialeticidade no agravo (1)
+-  — AI 5023497-98.2021.4.03.0000, 22/03/2022 · 
+
+## Multa moratória fiscal em execução contra massa falida (1)
+- A multa moratória fiscal é devida pela massa falida na vigência da Lei 11.101/2005, observada a ordem de preferência legal no pagamento. Remessa necessária não conhecida por decisão monocrática. — RemNecCiv 5792893-68.2019.4.03.9999, 22/03/2022 · Não conhecido
+
+## Embargos à execução fiscal com garantia ínfima; gratuidade da justiça para pessoa jurídica em recuperação judicial (1)
+- A recuperação judicial não gera, por presunção, a hipossuficiência da pessoa jurídica. O benefício exige prova da insuficiência de recursos, e a declaração genérica de dificuldades é insuficiente. Sentença desconstituída para regular processamento dos embargos, com indeferimento da gratuidade. — ApCiv 0000224-84.2018.4.03.6143, 21/03/2022 · Parcialmente provido
+
+## Consulta ao Infojud em execução fiscal de valor irrisório (1)
+-  — AI 5012059-75.2021.4.03.0000, 18/03/2022 · 
+
+## Anuidades de conselho de corretores de imóveis; CDA sem fundamento legal vigente; nulidade do título (1)
+- A CDA que não descreve o critério legal vigente de fixação das anuidades é nula, por vício insanável do título executivo. A substituição só é admitida para erro material ou formal, não para trocar a norma que serviu de fundamento ao lançamento. — ApCiv 0002476-55.2010.4.03.6106, 15/03/2022 · Desprovido · Tema 540/STF, Tema 704/STF
+
+## Execução fiscal ajuizada durante parcelamento; falta de interesse de agir (1)
+-  — ApCiv 0004437-71.2000.4.03.6109, 15/03/2022 · 
+
+## Honorários em execução fiscal extinta por cancelamento da CDA após defesa (1)
+- Cancelamento da inscrição após o exercício da defesa, com reconhecimento da improcedência da execução, impõe condenação em honorários, pela causalidade. O valor, fixado sobre valor da causa excessivo, é reduzido por equidade.</tese>
+<parameter name="resultado">Parcialmente provido — ApCiv 5002323-36.2018.4.03.6144, 15/03/2022 · 
+
+## Penhora de dinheiro via Bacenjud; preferência legal; alegação de inviabilidade da continuidade de hospital (1)
+- A penhora em dinheiro tem preferência legal e pode ser exigida. A alegação de inviabilidade das atividades não se sustenta sem demonstração do impacto da medida, sobretudo quando o valor bloqueado excedia a dívida e houve liberação do excedente. — AI 5015689-76.2020.4.03.0000, 15/03/2022 · Desprovido
+
+## Penhora no rosto dos autos de precatórios; adesão posterior a parcelamento (1)
+-  — AI 5015551-75.2021.4.03.0000, 15/03/2022 · 
+
+## Embargos de terceiro; penhora de veículo alienado após inscrição em dívida ativa; fraude à execução (1)
+- Na execução fiscal, a alienação posterior à inscrição em dívida ativa configura fraude à execução, com presunção absoluta, sem exame da boa-fé do adquirente. Cabe ao adquirente provar que o devedor tinha bens suficientes para pagar a dívida, o que não ocorreu no caso.</tese>
+<parameter name="resultado">Desprovido — ApCiv 5000370-95.2020.4.03.6102, 15/03/2022 · 
+
+## Embargos de declaração em embargos à execução fiscal; nulidades e parcelamento (1)
+- Embargos de declaração não servem para rediscutir a matéria decidida, quando inexistentes omissão, contradição ou obscuridade. A questão do parcelamento já fora apreciada em exceção de pré-executividade. — ApCiv 0015001-62.2016.4.03.6105, 15/03/2022 · Embargos rejeitados
+
+## Prescrição intercorrente reconhecida a pedido da exequente; honorários indevidos (1)
+- Não há honorários devidos à Fazenda quando a prescrição intercorrente é reconhecida a seu pedido, pois não há sucumbência nem causalidade processual. A tese do Tema 421 não se aplica ao caso. — ApCiv 0804058-79.1995.4.03.6107, 15/03/2022 · Provido · Tema 421/STJ
+
+## Embargos de terceiro; penhora de imóvel; fraude à execução fiscal (1)
+-  — ApCiv 0039162-70.2014.4.03.6182, 15/03/2022 · 
+
+## Honorários por exceção de pré-executividade após parcelamento anterior ao ajuizamento (1)
+-  — ApCiv 0037110-04.2014.4.03.6182, 15/03/2022 · 
+
+## Embargos de terceiro. Penhora de imóvel alienado após inscrição em dívida ativa. Fraude à execução fiscal (1)
+- Na execução fiscal, a alienação após a inscrição em dívida ativa é ineficaz perante o credor tributário, sem exigir prova de má-fé do adquirente. Essa presunção de fraude cede se o devedor comprovar que tinha bens suficientes para quitar a dívida, o que não ocorreu no caso.</tese>
+<parameter name="resultado">Desprovido — ApCiv 0003512-54.2017.4.03.6182, 15/03/2022 · 
+
+## Honorários afastados em extinção de execução fiscal por prescrição intercorrente suscitada de ofício sem resistência da exequente (1)
+- Não cabe condenação em honorários da Fazenda quando a prescrição intercorrente é suscitada de ofício e a exequente não resiste. A causalidade deve ser aferida pela conduta processual da executada, que deu causa à execução e à prescrição.</tese>
+<parameter name="resultado">Desprovido — ApCiv 0001925-80.2003.4.03.6119, 15/03/2022 · 
+
+## Anuidades de conselho profissional; fixação por resolução sem parâmetro legal (1)
+-  — ApCiv 5005730-79.2018.4.03.6102, 25/02/2022 ·  · Tema 540/STF, Tema 704/STF
+
+## Bloqueio de ativos financeiros via SISBAJUD em execução fiscal de anuidades (1)
+-  — AI 5031910-03.2021.4.03.0000, 25/02/2022 · 
+
+## Anuidades de conselho profissional; fato gerador após Lei 12.514/2011; registro independente do exercício (1)
+- Na vigência da Lei 12.514/2011, o fato gerador das anuidades é a inscrição no conselho, independentemente do efetivo exercício da atividade. Dá-se provimento à apelação contra a extinção de ofício da execução. — ApCiv 0070636-25.2015.4.03.6182, 25/02/2022 · Provido
+
+## Exceção de pré-executividade em execução fiscal de PIS/COFINS com inclusão de ICMS na base de cálculo (1)
+- A exceção de pré-executividade é admissível para matérias de ordem pública que não demandem dilação probatória, como vícios objetivos da certeza, liquidez e exigibilidade do título. Não sendo esse o caso, a exceção não é cabível. — AI 5002322-14.2022.4.03.0000, 25/02/2022 · Desprovido
+
+## Anuidades de conselho profissional; fato gerador após Lei 12.514/2011; inscrição independe do exercício da atividade (1)
+- Na vigência da Lei 12.514/2011, o fato gerador da anuidade é a inscrição no conselho, independentemente do exercício efetivo da atividade. Extinção de ofício da execução fiscal não se sustenta. — ApCiv 5004256-05.2020.4.03.6102, 25/02/2022 · Provido
+
+## Anuidades de conselho profissional; registro; execução extinta de ofício (1)
+- Na vigência da Lei 12.514/2011, o fato gerador das anuidades é a existência de inscrição no conselho, independentemente da atividade efetivamente exercida. Por isso, é indevida a extinção da execução fundada apenas na ausência de atividade privativa. — ApCiv 5007081-19.2020.4.03.6102, 25/02/2022 · Provido
+
+## Anuidades de conselho profissional de medicina veterinária; fato gerador após Lei 12.514/2011 (1)
+-  — ApCiv 0003156-42.2016.4.03.6102, 25/02/2022 · 
+
+## Anuidades de conselho profissional de medicina veterinária; fato gerador com a Lei 12.514/2011 (1)
+- Na vigência da Lei 12.514/2011, o fato gerador da anuidade é a inscrição no conselho, independentemente do exercício da atividade. Eventual inconformismo com a obrigação de registro deve ser formalizado por pedido de cancelamento. — ApCiv 0003102-76.2016.4.03.6102, 25/02/2022 · Parcialmente provido
+
+## Certidão de regularidade fiscal; CDAs canceladas administrativamente; perda de objeto de agravo (1)
+- Com o cancelamento administrativo das CDAs e a extinção do feito por sentença posterior, perde o interesse recursal no agravo de instrumento. O recurso fica prejudicado, nos termos do artigo 932, III, do CPC. — AI 5025664-88.2021.4.03.0000, 25/02/2022 · Prejudicado
+
+## Lei 14.195/2021 e art. 8º da Lei 12.514/2011 em execuções fiscais já ajuizadas (1)
+-  — AI 5003583-14.2022.4.03.0000, 25/02/2022 ·  · Tema 696/STJ
+
+## Execução fiscal de conselho profissional; sobrestamento e arquivamento sem baixa; Lei 14.195/2021 (1)
+-  — AI 5002312-67.2022.4.03.0000, 25/02/2022 · 
+
+## Execução fiscal de conselho profissional; sobrestamento; Lei 14.195/2021; aplicação a processos em curso (1)
+-  — AI 5002289-24.2022.4.03.0000, 25/02/2022 ·  · Tema 696/STJ
+
+## Execução fiscal de conselho profissional. Sobrestamento por valor mínimo. Lei 14.195/2021. Aplicação a execuções em curso (1)
+- A nova regra de valor mínimo para execução de conselhos não se aplica a execuções ajuizadas antes da vigência da lei, conforme a tese firmada em repetitivo sobre a lei original. Provido o agravo para regular processamento da execução. — AI 5002654-78.2022.4.03.0000, 23/02/2022 · Provido · Tema 696/STJ
+
+## Sobrestamento de execução fiscal de conselho profissional; limite mínimo de cobrança; aplicação da lei nova a processo em curso (1)
+-  — AI 5003414-27.2022.4.03.0000, 23/02/2022 ·  · Tema 696/STJ
+
+## Sobrestamento de execução fiscal de conselho profissional por valor mínimo; lei nova aplicada a execução já ajuizada (1)
+- A aplicação da nova regra de valor mínimo a execuções fiscais de conselhos já ajuizadas é vedada, conforme a tese firmada no regime repetitivo do REsp 1.404.796 (Tema 696/STJ). Por isso, a execução deve ter regular processamento. — AI 5004136-61.2022.4.03.0000, 23/02/2022 · Provido · Tema 696/STJ
+
+## Sobrestamento de execução fiscal de conselho profissional por valor mínimo; aplicação da Lei 14.195/2021 a feito anterior (1)
+-  — AI 5003355-39.2022.4.03.0000, 23/02/2022 · 
+
+## Sobrestamento de execução fiscal de conselho profissional, valor mínimo, Lei 14.195/2021 (1)
+- A lei processual nova não se aplica às execuções já em curso, conforme a tese do Tema 696 do STJ. Dá-se provimento ao agravo para regular processamento da execução fiscal. — AI 5002745-71.2022.4.03.0000, 23/02/2022 · Provido · Tema 696/STJ
+
+## Sobrestamento de execução fiscal de conselho profissional por valor mínimo; lei nova aplicada a feito em curso (1)
+-  — AI 5003637-77.2022.4.03.0000, 23/02/2022 ·  · Tema 696/STJ
+
+## Ressarcimento ao SUS por operadora de plano de saúde em embargos à execução fiscal (1)
+- O ressarcimento ao SUS é constitucional e cabível mesmo em modalidade de custo operacional e com atendimento em unidade não credenciada. Procedimentos fora da cobertura contratual não podem ser cobrados, mas a cobrança por tratamento psiquiátrico é devida por ser coberta por lei. Não se comprovou excesso na tabela TUNEP/IVR, e a CDA é válida.</tese>
+<parameter name="resultado">Parcialmente provido — ApCiv 0006985-33.2013.4.03.6103, 21/02/2022 ·  · Tema 345/STF
+
+## Prescrição para redirecionamento após dissolução irregular posterior à citação da empresa (1)
+- Quando o ilícito do artigo 135, III, CTN ocorre após a citação da devedora principal, o prazo prescricional corre da data do ilícito, não da citação. Não decorrido o quinquênio desde a constatação da dissolução irregular, e sem inércia da exequente, afasta-se a prescrição e admite-se o prosseguimento da execução contra os responsáveis.</tese>
+<parameter name="resultado">Provido — AI 0027134-55.2015.4.03.0000, 18/02/2022 ·  · Tema 444/STJ
+
+## Embargos de declaração em embargos à execução fiscal de taxa de coleta de lixo; honorários e encargo legal (1)
+- O encargo legal do Decreto 1.025/1969 não incide no título executivo de execução fiscal promovida pelo Município, por isso não substitui a condenação em honorários nos embargos. Embargos acolhidos, com efeito infringente, para inverter a sucumbência quanto aos honorários. — ApCiv 0002462-58.2017.4.03.6128, 07/02/2022 · Embargos acolhidos
+
+## Prescrição intercorrente em execução fiscal com penhora mantida e leilões frustrados (1)
+-  — ApCiv 0007062-77.2006.4.03.6106, 07/02/2022 ·  · Tema 566/STJ, Tema 567/STJ, Tema 568/STJ, Tema 569/STJ, Tema 570/STJ, Tema 571/STJ
+
+## Embargos à execução fiscal. Multa por infração à legislação metrológica. Peso divergente de produtos pré-medidos (1)
+- O fabricante responde pelo peso e volume do produto até a entrega ao consumidor, ainda que haja concorrência de infração de intermediário. A multa com base em perícia administrativa, presumida legítima, é mantida quando não se demonstra nulidade ou prejuízo. — ApCiv 5002006-55.2019.4.03.6127, 07/02/2022 · Desprovido
+
+## Embargos de declaração rejeitados; suficiência de depósito judicial em execução de multa administrativa (1)
+- Embargos de declaração não servem para rediscutir o julgado, quando o acórdão enfrentou expressamente os pontos suscitados. Reconhecida a suficiência do depósito por manifestação expressa do exequente, a falta de baixa cadastral interna do órgão não impede seus efeitos. — ApCiv 5001776-39.2020.4.03.6107, 07/02/2022 · Embargos rejeitados
+
+## Execução fiscal de multa administrativa contra empresa distratada; redirecionamento ao sócio-gerente (1)
+- É admissível a execução contra empresa extinta quando se apura infração no ato de dissolução, cabendo ao Juízo verificar se a extinção foi irregular. Havendo distrato sem demonstração de liquidação do passivo, há indícios de dissolução irregular, permitindo a responsabilização do sócio-gerente, com direito de defesa preservado.</tese>
+<parameter name="resultado">Provido — ApCiv 0045555-79.2012.4.03.6182, 07/02/2022 ·  · Tema 630/STJ
+
+## Bloqueio via BACENJUD de proventos de aposentadoria em execução fiscal; razões dissociadas (1)
+-  — AI 5009649-44.2021.4.03.0000, 07/02/2022 · 
+
+## Embargos à execução fiscal de multa por infração à legislação metrológica (1)
+- O fabricante responde pelo peso e volume do produto até a entrega ao consumidor, inclusive por variações ocorridas no transporte ou acondicionamento. A perícia administrativa goza de presunção de legitimidade e veracidade, e erro no preenchimento de quadros demonstrativos não gera nulidade quando não há prova de prejuízo.</tese>
+<parameter name="resultado">Acórdão mantido — ApCiv 5010330-34.2017.4.03.6182, 07/02/2022 · 
+
+## Embargos de declaração rejeitados; indisponibilidade de ativos (BacenJud) antes da citação em execução fiscal (1)
+-  — AI 5012968-54.2020.4.03.0000, 07/02/2022 · 
+
+## Multa de trânsito após alienação anterior do veículo (1)
+- Não responde pela multa o antigo proprietário que comprova a alienação do veículo antes da infração, ainda que não tenha comunicado a transferência. Sem condenação na origem, não há honorários recursais. — ApCiv 5016742-10.2019.4.03.6182, 07/02/2022 · Desprovido
+
+## Exceção de pré-executividade em execução de anuidades de conselho profissional: gratuidade, notificação e prescrição (1)
+- A gratuidade é concedida quando os extratos bancários comprovam a hipossuficiência, sem prova genérica em contrário. A notificação do lançamento considera-se feita com o envio da guia ao endereço do contribuinte, cabendo a ele provar o não recebimento. Quando a lei exige valor mínimo para a execução, o quinquênio prescricional só começa a correr quando esse valor é atingido.</tese>
+<parameter name="resultado">Parcialmente provido — ApCiv 5006772-45.2018.4.03.6109, 07/02/2022 · 
+
+## Redirecionamento da execução fiscal a ex-gerente após dissolução irregular (1)
+- Não é possível considerar responsável tributário o sócio ou terceiro que, à época do fato gerador, dela regularmente se afastou, sem dar causa à posterior dissolução irregular. Aplica-se o entendimento do Tema 962/STJ. — AI 5001971-17.2017.4.03.0000, 04/02/2022 · Provido · Tema 962/STJ
+
+## Redirecionamento de execução fiscal a ex-administrador por dissolução irregular (1)
+-  — AI 5024314-07.2017.4.03.0000, 04/02/2022 ·  · Tema 962/STJ
+
+## Impenhorabilidade de saldo bancário até quarenta salários mínimos em execução fiscal (1)
+- A impenhorabilidade do artigo 833, X, CPC alcança saldos bancários de qualquer espécie até quarenta salários mínimos, independentemente da natureza salarial. Recurso julgado monocraticamente com base em jurisprudência dominante do STJ.</tese>
+<parameter name="resultado">Desprovido — AI 5010543-20.2021.4.03.0000, 02/02/2022 · 

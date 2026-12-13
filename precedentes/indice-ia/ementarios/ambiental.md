@@ -1,6 +1,10 @@
 # Ementário · Ambiental
 
-Gerado do índice dos julgados do Relator (35 julgados, 35 assuntos). Teses resumidas pelo modelo a partir da ementa: conferir no inteiro teor antes de citar.
+Gerado do índice dos julgados do Relator (54 julgados, 54 assuntos). Teses resumidas pelo modelo a partir da ementa: conferir no inteiro teor antes de citar.
+
+## Embargos de declaração rejeitados em execução fiscal de multa ambiental do IBAMA (1)
+- Embargos de declaração não se prestam à rediscussão do mérito. Não há omissão quando o acórdão enfrenta a manifestação administrativa e a tem por equivocada. Inexiste prescrição intercorrente quando os atos do processo administrativo afastam paralisação superior a três anos. A responsabilidade administrativa ambiental é subjetiva.</tese>
+<parameter name="resultado">Embargos rejeitados — ApCiv 5007270-41.2022.4.03.6000, 30/11/2026 · 
 
 ## Homologação de desistência de agravo de instrumento contra decisão de origem (1)
 - Homologada a desistência do recurso, nos termos do artigo 998 do CPC, com comunicação ao Juízo de origem e arquivamento oportuno dos autos. — AI 5000830-42.2026.4.03.0001, 24/11/2026 · Outro
@@ -10,6 +14,9 @@ Gerado do índice dos julgados do Relator (35 julgados, 35 assuntos). Teses resu
 
 ## Auto de infração ambiental IBAMA; prescrição intercorrente; dosimetria da multa; embargos de declaração (1)
 -  — ApCiv 0006495-87.2017.4.03.6000, 14/11/2026 · 
+
+## Multa ambiental IBAMA; defesa sem procuração; honorários sobre proveito econômico (1)
+-  — ApCiv 5009225-73.2023.4.03.6000, 14/11/2026 · 
 
 ## Autos de infração por manutenção de fauna silvestre em desacordo com autorização ambiental (1)
 - A falta de individualização de cada ave não invalida a autuação quando a irregularidade atinge todo o plantel que excede a licença. Cabe ao autuado provar a regularidade de cada espécime apreendido. — ApCiv 5000160-81.2019.4.03.6004, 26/10/2026 · Provido
@@ -109,3 +116,58 @@ Gerado do índice dos julgados do Relator (35 julgados, 35 assuntos). Teses resu
 
 ## Embargos de declaração rejeitados; inspeção sanitária animal; abate de ruminantes; multa diária (1)
 -  — ApelRemNec 0000933-97.2014.4.03.6131, 22/07/2022 · 
+
+## Ação civil pública. Edificação em APP às margens do Rio Paraná. Demolição e recuperação ambiental (1)
+- A obrigação de reparar dano ambiental é propter rem e recai sobre o atual proprietário ou possuidor. Construção em APP que impede a regeneração da vegetação configura infração continuada, sem direito adquirido à permanência. — ApCiv 0011422-85.2016.4.03.6112, 11/07/2022 · Parcialmente provido · Tema 1.075/STF
+
+## Dano ambiental em restinga, APP de 300 metros da preamar, terreno de marinha (1)
+-  — ApCiv 0001327-58.2015.4.03.6135, 04/07/2022 · 
+
+## Embargos de declaração rejeitados; obras com danos em APP; infrações distintas em embargos à execução fiscal (1)
+- Embargos de declaração não servem para rediscutir o mérito por suposto error in judicando. Não há vício quando o acórdão fundamenta, com dois laudos periciais, que os autos de infração tratam de danos distintos. — ApCiv 0002774-24.2014.4.03.6133, 03/06/2022 · Embargos rejeitados
+
+## Embargos de declaração rejeitados; dano ambiental em APP com edificação; Código Florestal de 1965 aplicável (1)
+-  — ApCiv 0006458-55.2011.4.03.6102, 03/06/2022 ·  · Tema 1.075/STJ
+
+## Prorrogação de registro de licença de extração mineral junto ao DNPM; prazo para documentação (1)
+-  — ApCiv 5000192-24.2018.4.03.6133, 25/05/2022 · 
+
+## Queima controlada de palha de cana-de-açúcar; licença ambiental estadual; competência supletiva do Ibama (1)
+- A competência para licenciar a queima da palha de cana-de-açúcar cabe ao órgão estadual, sendo a atuação federal apenas supletiva, quando os impactos forem de âmbito regional ou nacional ou houver omissão estadual. A dispensa de estudo prévio de impacto ambiental não é, em princípio, inconstitucional.</tese>
+<parameter name="resultado">Provido — ApelRemNec 5008327-46.2017.4.03.6105, 25/03/2022 · 
+
+## Inspeção sanitária de origem animal; abate de ruminantes por uso de subproduto proibido (1)
+- A alimentação de ruminantes com subproduto de origem animal proibido, em desacordo com as normas sanitárias, justifica a determinação de abate dos animais identificados. Configura-se interesse processual da União para a defesa do direito difuso à saúde pública. — ApelRemNec 0000933-97.2014.4.03.6131, 25/03/2022 · Parcialmente provido
+
+## Carga abandonada e destruição; perda superveniente de interesse de agir em ação civil pública (1)
+-  — RemNecCiv 5000325-19.2019.4.03.6105, 25/03/2022 · 
+
+## Dano ambiental em APP; cumulação de obrigações de fazer e não fazer com indenização (1)
+- Em dano ambiental, as obrigações de fazer e não fazer não impedem nem prejudicam a condenação cumulativa ao pagamento de indenização. O valor foi fixado em R$ 1.000,00, atualizado pela Selic, a ser destinado ao Fundo Nacional do Meio Ambiente. — ApCiv 0002876-80.2012.4.03.6112, 25/03/2022 · Parcialmente provido
+
+## Ação civil pública contra companhia aérea por emissão de gases de efeito estufa (1)
+- Não há previsão legal que limite a emissão de gases de efeito estufa por companhia aérea para impor compensação ou reparação ambiental. Falta interesse processual para a condenação pleiteada, e o processo deve ser extinto sem resolução de mérito.</tese>
+<parameter name="resultado">Desprovido — ApCiv 0006393-67.2015.4.03.6119, 25/03/2022 · 
+
+## Embargos à execução fiscal; auto de infração ambiental por dano em APP; prova emprestada de ACP (1)
+-  — ApCiv 0002774-24.2014.4.03.6133, 15/03/2022 · 
+
+## Ação civil pública. Dano ambiental em restinga e terreno de marinha. Responsabilidade propter rem (1)
+- A obrigação de reparar dano ambiental é propter rem e recai sobre o atual proprietário ou possuidor. Construções em faixa de restinga sem autorização são irregulares e admitem demolição, mas ocupações regularizadas perante o órgão patrimonial não são demolidas. — ApCiv 0001327-58.2015.4.03.6135, 15/03/2022 · Parcialmente provido
+
+## Dano ambiental em APP às margens do Rio Paraná; edificação; demolição; indenização (1)
+- Configura dano ambiental a ocupação ou edificação em APP com aptidão para suprimir ou impedir a regeneração da vegetação nativa. A condenação em obrigações de fazer e não fazer não impede a indenização cumulada, e não cabe condenação em honorários por isenção da Lei 7.347/1985.</tese>
+<parameter name="resultado">Parcialmente provido — RemNecCiv 0002273-41.2015.4.03.6002, 15/03/2022 · 
+
+## Dano ambiental em APP às margens de rio por edificação; demolição e indenização (1)
+- O novo Código Florestal não alcança fatos pretéritos que reduzam a proteção ambiental. A ocupação de APP em desacordo com a lei da época configura dano ambiental continuado, de responsabilidade propter rem do proprietário atual, cabendo demolição, recuperação e indenização. Não cabe condenação em honorários por força da isenção da ação civil pública.</tese>
+<parameter name="resultado">Provido — ApCiv 0006458-55.2011.4.03.6102, 15/03/2022 · 
+
+## Ação civil pública contra companhia aérea por emissão de gases de efeito estufa; ilegitimidade ativa do MPE (1)
+- Embargos de declaração são rejeitados quando buscam apenas rediscutir o julgado, sem vício sanável. Reconhecida a ilegitimidade ativa do Ministério Público estadual diante da atuação do Ministério Público Federal após a redistribuição, não se conhece da apelação estadual. — ApCiv 5002711-77.2019.4.03.6119, 18/02/2022 · Embargos rejeitados
+
+## Embargos de declaração rejeitados em exceção de pré-executividade sobre multa ambiental (1)
+-  — ApCiv 0006175-15.2013.4.03.6182, 07/02/2022 · Embargos rejeitados
+
+## Inadmissibilidade de agravo de instrumento contra antecipação de honorários periciais em ação civil pública ambiental (1)
+-  — AI 5003955-94.2021.4.03.0000, 07/02/2022 ·  · Tese 988/STJ
