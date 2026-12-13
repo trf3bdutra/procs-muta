@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-12T23:28:08.479Z",
+ "gerado_em": "2026-12-13T00:56:06.165Z",
  "tarefa": "Triagem de Gabinete",
  "rodada": 2,
  "analises": {
@@ -3690,7 +3690,7 @@
    "hipotese_932": "",
    "resultado_provavel": "negar provimento à apelação e à remessa oficial (exclusão do ISS mantida pela linha do Relator), salvo ressalva de modulação se o Tema 118/STF já tiver sido julgado",
    "certeza": "Média",
-   "fundamento_proposta": "A linha verificável do Relator (ApelRemNec 5001917-88.2020.4.03.6000, j. 28/04/2026) mantém a exclusão do ISS da base do PIS/COFINS pela ratio do Tema 69/STF. A monocrática só cabe se confirmado o julgamento do Tema 118/STF e o teor da modulação; sem isso, o caso vai a julgamento colegiado. O reexame deve enfrentar a falta de notificação da autoridade e de ciência à União antes da sentença.",
+   "fundamento_proposta": "A linha verificável do Relator (ApelRemNec 5001917-88.2020.4.03.6000, j. 28/04/2026) mantém a exclusão do ISS da base do PIS/COFINS pela ratio do Tema 69/STF. A monocrática só cabe se confirmado o julgamento do Tema 118/STF e o teor da modulação; sem isso, o caso vai a julgamento colegiado. O reexame deve enfrentar a falta de notificação da autoridade e de ciência à União antes da sentença. Orientação do Relator (08/12/2026): nos casos do Tema 118/STF, monocrática para dar parcial provimento só para ressalvar a modulação (modelo ApelRemNec 5009355-29.2024.4.03.6000, ID 414299203). Aqui fica em pauta pela questão processual: sentença sem notificação prévia da autoridade nem ciência à União (artigo 7º, I e II, da Lei 12.016/2009); superada essa questão, aplica-se o modelo.",
    "validar": [],
    "pendente_externo": [
     {
@@ -11395,8 +11395,8 @@
    "destino_proposto": "Monocrática",
    "hipotese_932": "jurisprudência dominante (Súmula 568/STJ) — negar provimento",
    "resultado_provavel": "Dar parcial provimento à apelação da União e à remessa necessária apenas para ressalvar a modulação de efeitos que sobrevier no Tema 118/STF, mantida a exclusão do ISS destacado das bases do PIS/COFINS e a compensação nos termos da sentença (variante: negar provimento, se o gabinete entender desnecessária a ressalva).",
-   "certeza": "Média",
-   "fundamento_proposta": "O Relator já aplicou o Tema 69/STF por analogia ao ISS e afastou o sobrestamento pelo Tema 118/STF, sem ordem de suspensão (ApelRemNec 5001917-88.2020, acórdão mantido em embargos). A remessa só exige conferir os critérios da compensação, que seguem o padrão (artigos 170-A do CTN e 26-A da Lei 11.457/2007). Se sobrevier julgamento ou ordem de suspensão no Tema 118/STF, o destino muda. Terceira leitura independente: mesmo destino; resultado ajustado (modulação do Tema 118/STF). Mesmo destino (Monocrática), resultado diferente na forma: a 2ª leitura propõe negar provimento com base na aplicação analógica do Tema 69 e na falta de suspensão do Tema 118. As monocráticas do Relator de 08/12/2026 (ApelRemNec 5009274-80.2024 e 5009355-29.2024) registram que o STF já firmou tese no Tema 118 e, em sentenças como esta — que afirmou não haver modulação aplicável ao ISS (ID 394831729) —, dão parcial provimento apenas para ressalvar a modulação que sobrevier; há, porém, uma monocrática do mesmo dia que nega provimento (5009286-94.2024). A leitura atualizada pelo Tema 118 é a mais bem fundamentada; a escolha da fórmula fica com o gabinete.",
+   "certeza": "Alta",
+   "fundamento_proposta": "O Relator já aplicou o Tema 69/STF por analogia ao ISS e afastou o sobrestamento pelo Tema 118/STF, sem ordem de suspensão (ApelRemNec 5001917-88.2020, acórdão mantido em embargos). A remessa só exige conferir os critérios da compensação, que seguem o padrão (artigos 170-A do CTN e 26-A da Lei 11.457/2007). Se sobrevier julgamento ou ordem de suspensão no Tema 118/STF, o destino muda. Terceira leitura independente: mesmo destino; resultado ajustado (modulação do Tema 118/STF). Mesmo destino (Monocrática), resultado diferente na forma: a 2ª leitura propõe negar provimento com base na aplicação analógica do Tema 69 e na falta de suspensão do Tema 118. As monocráticas do Relator de 08/12/2026 (ApelRemNec 5009274-80.2024 e 5009355-29.2024) registram que o STF já firmou tese no Tema 118 e, em sentenças como esta — que afirmou não haver modulação aplicável ao ISS (ID 394831729) —, dão parcial provimento apenas para ressalvar a modulação que sobrevier; há, porém, uma monocrática do mesmo dia que nega provimento (5009286-94.2024). A leitura atualizada pelo Tema 118 é a mais bem fundamentada; a escolha da fórmula fica com o gabinete. Orientação do Relator (08/12/2026): replicar no acervo a monocrática-modelo da ApelRemNec 5009355-29.2024.4.03.6000 (decisão ID 414299203): dar parcial provimento à apelação e à remessa necessária apenas para ressalvar a modulação dos efeitos que sobrevier no Tema 118/STF; no relatório, transcrever o dispositivo da sentença, inclusive os critérios da compensação.",
    "validar": [],
    "tempestividade": [
     {
@@ -17174,11 +17174,11 @@
     "mpf": "MPF sem interesse (IDs 395908515 e 401885241)",
     "situacao_atual": "concluso desde 02/10/2026; remessa necessária determinada na sentença"
    },
-   "destino_proposto": "Pauta",
-   "hipotese_932": "",
-   "resultado_provavel": "negar provimento",
-   "certeza": "Média",
-   "fundamento_proposta": "A linha do Relator exclui o ISS da base do PIS/COFINS por identidade de razões com o Tema 69/STF (ApelRemNec 5011265-72.2021 e ApelRemNec 5001917-88.2020), o que leva a negar provimento à apelação; na remessa, cabe ajustar a compensação à ressalva do artigo 26-A da Lei 11.457/2007, que a sentença não fez. Como há repetitivo do STJ em sentido contrário (Tema 634) e repercussão geral pendente (Tema 118), a decisão é própria do colegiado, que costuma julgar a matéria em acórdão.",
+   "destino_proposto": "Monocrática",
+   "hipotese_932": "linha consolidada do Relator (artigo 932 do CPC; modelo ApelRemNec 5009355-29.2024.4.03.6000)",
+   "resultado_provavel": "dar parcial provimento à apelação e à remessa necessária apenas para ressalvar a modulação dos efeitos que sobrevier no Tema 118/STF",
+   "certeza": "Alta",
+   "fundamento_proposta": "A linha do Relator exclui o ISS da base do PIS/COFINS por identidade de razões com o Tema 69/STF (ApelRemNec 5011265-72.2021 e ApelRemNec 5001917-88.2020), o que leva a negar provimento à apelação; na remessa, cabe ajustar a compensação à ressalva do artigo 26-A da Lei 11.457/2007, que a sentença não fez. Como há repetitivo do STJ em sentido contrário (Tema 634) e repercussão geral pendente (Tema 118), a decisão é própria do colegiado, que costuma julgar a matéria em acórdão. Orientação do Relator (08/12/2026): replicar no acervo a monocrática-modelo da ApelRemNec 5009355-29.2024.4.03.6000 (decisão ID 414299203): dar parcial provimento à apelação e à remessa necessária apenas para ressalvar a modulação dos efeitos que sobrevier no Tema 118/STF; no relatório, transcrever o dispositivo da sentença, inclusive os critérios da compensação.",
    "validar": [],
    "pendente_externo": [
     {
@@ -18985,8 +18985,8 @@
    "destino_proposto": "Monocrática",
    "hipotese_932": "IV b (acórdão do STF em repercussão geral, Tema 118), com parcial provimento só para ressalvar a modulação, como nas monocráticas do Relator de 08/12/2026",
    "resultado_provavel": "dar parcial provimento à apelação e à remessa necessária apenas para ressalvar a modulação dos efeitos que sobrevier no STF",
-   "certeza": "Média",
-   "fundamento_proposta": "O Relator decidiu monocraticamente, em 08/12/2026, casos idênticos de exclusão do ISS da base do PIS e da COFINS pelo Tema 118/STF, registrando que a pendência de exame da modulação não impede a aplicação do precedente. A sentença não ressalvou a modulação, o que, pela linha do Relator (ApelRemNec 5009274-80.2024.4.03.6000), leva a parcial provimento apenas para essa ressalva. Contraditório completo e apelação tempestiva. Terceira leitura independente: divergiu, mas reconheceu mais bem fundamentada a proposta anterior. O destino é o mesmo (monocrática). O resultado diverge: propus negar provimento à apelação e à remessa; a 2ª leitura propõe dar parcial provimento à apelação e à remessa apenas para ressalvar a modulação dos efeitos (IV b, Tema 118/STF). A leitura da 2ª rodada é mais bem fundamentada: as monocráticas do próprio Relator de 08/12/2026 em casos idênticos (ApelRemNec 5009274-80.2024.4.03.6000 e 5009355-29.2024.4.03.6000) aplicam o Tema 118/STF e dão parcial provimento só para a ressalva da modulação. Isso confirma o fato superveniente que eu tratara como alegação de parte não verificada (contrarrazões, ID 414615230). A sentença (ID 414615223) não contém essa ressalva.",
+   "certeza": "Alta",
+   "fundamento_proposta": "O Relator decidiu monocraticamente, em 08/12/2026, casos idênticos de exclusão do ISS da base do PIS e da COFINS pelo Tema 118/STF, registrando que a pendência de exame da modulação não impede a aplicação do precedente. A sentença não ressalvou a modulação, o que, pela linha do Relator (ApelRemNec 5009274-80.2024.4.03.6000), leva a parcial provimento apenas para essa ressalva. Contraditório completo e apelação tempestiva. Terceira leitura independente: divergiu, mas reconheceu mais bem fundamentada a proposta anterior. O destino é o mesmo (monocrática). O resultado diverge: propus negar provimento à apelação e à remessa; a 2ª leitura propõe dar parcial provimento à apelação e à remessa apenas para ressalvar a modulação dos efeitos (IV b, Tema 118/STF). A leitura da 2ª rodada é mais bem fundamentada: as monocráticas do próprio Relator de 08/12/2026 em casos idênticos (ApelRemNec 5009274-80.2024.4.03.6000 e 5009355-29.2024.4.03.6000) aplicam o Tema 118/STF e dão parcial provimento só para a ressalva da modulação. Isso confirma o fato superveniente que eu tratara como alegação de parte não verificada (contrarrazões, ID 414615230). A sentença (ID 414615223) não contém essa ressalva. Orientação do Relator (08/12/2026): replicar no acervo a monocrática-modelo da ApelRemNec 5009355-29.2024.4.03.6000 (decisão ID 414299203): dar parcial provimento à apelação e à remessa necessária apenas para ressalvar a modulação dos efeitos que sobrevier no Tema 118/STF; no relatório, transcrever o dispositivo da sentença, inclusive os critérios da compensação.",
    "validar": [],
    "tempestividade": [
     {
