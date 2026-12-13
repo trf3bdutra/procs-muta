@@ -1,0 +1,245 @@
+{
+ "schema": "gabcmt.lote",
+ "versao": 1,
+ "tipo": "triagem",
+ "tarefa": "Analisar tipo de decisão a proferir",
+ "origem": "Triagem de Gabinete · 12/12/2026",
+ "id": "serie-lc224-lucro-presumido",
+ "titulo": "Série · IRPJ/CSLL: acréscimo de 10% no lucro presumido (LC 224/2025)",
+ "descricao": "Processos indicados para pauta na triagem de 12/12/2026 com a mesma tese: acréscimo de 10% nos percentuais de presunção do IRPJ e da CSLL no lucro presumido (LC 224/2025). Modelo único a submeter ao Relator antes da aplicação ao lote. Nenhum processo pautado.",
+ "sessoes": [],
+ "filtro": {},
+ "criado_por": "Bruno",
+ "atualizado_em": "2026-12-12",
+ "colunas": [
+  {
+   "id": "URG",
+   "rotulo": "Urgência / liminar pendente"
+  },
+  {
+   "id": "MONO",
+   "rotulo": "Provável monocrática"
+  },
+  {
+   "id": "VAL",
+   "rotulo": "Pendência [VALIDAR]"
+  }
+ ],
+ "grupos": [
+  {
+   "id": "L1",
+   "rotulo": "Acréscimo de 10% nos percentuais de presunção (LC 224/2025)",
+   "cor": "#2f6db5",
+   "resultado": "Modelo único a definir com o Relator [VALIDAR]",
+   "modelo": ""
+  }
+ ],
+ "grupo_outros": {
+  "rotulo": "A triar",
+  "cor": "#9aa0a8"
+ },
+ "minutas": "acervo/minutas/serie-lc224-lucro-presumido/<processo>.json",
+ "itens": [
+  {
+   "sessao": "",
+   "item": 1,
+   "processo": "5000943-41.2026.4.03.6000",
+   "assunto_detalhado": "IRPJ e CSLL · lucro presumido · acréscimo de 10% nos percentuais de presunção sobre a receita excedente a R$ 5.000.000,00 (artigo 4º, § 4º, VII, e § 5º, da LC 224/2025)",
+   "grupo": "L1",
+   "tipo_caso": "Apelação da impetrante contra sentença que denegou a segurança contra o acréscimo de 10% nos percentuais de presunção do IRPJ e da CSLL instituído pela LC 224/2025; pede a concessão da segurança, com declaração incidental de inconstitucionalidade e abstenção de cobrança.",
+   "resultado": "Destino proposto na triagem de 12/12/2026: Pauta. Resultado provável: negar provimento (certeza Média) [VALIDAR]",
+   "modelo": "",
+   "variacoes": [
+    "VAL"
+   ],
+   "observacao": "K&N Comércio Atacadista e Serviços Ltda., optante pelo lucro presumido, impetrou mandado de segurança preventivo contra o Delegado da Receita Federal em Campo Grande. Sustenta que o lucro presumido é técnica de apuração da base de cálculo e não benefício fiscal, e que o acréscimo de 10% nos percentuais de presunção sobre a receita que excede R$ 5.000.000,00 anuais viola o conceito de renda, a capacidade contributiva, a isonomia e a segurança jurídica (sentença, ID 406793015; apelação, ID 406793023).",
+   "peculiaridades": "",
+   "orientacao": "A tese é nova e repetitiva no acervo, sem precedente vinculante e sem julgado de mérito do Relator achado, o que pede fixação pelo colegiado. A sentença tende a ser mantida porque o lucro presumido é regime opcional, mas convém julgar em conjunto com os demais casos da LC 224/2025 para uniformizar.",
+   "equipe": {
+    "minuta": "",
+    "correcao": "",
+    "situacao": "A minutar"
+   },
+   "pecas": [],
+   "mpf": "",
+   "triagem": {
+    "materia": "IRPJ e CSLL",
+    "complexidade": "Σ · Complexo",
+    "analisado_em": "12/12/2026",
+    "destino_proposto": "Pauta"
+   },
+   "ajustes": [],
+   "pendencias": [],
+   "minuta": false
+  },
+  {
+   "sessao": "",
+   "item": 2,
+   "processo": "5003154-50.2026.4.03.6000",
+   "assunto_detalhado": "IRPJ e CSLL · lucro presumido · acréscimo de 10% da LC 224/2025 · mandado de segurança denegado por inadequação da via (tese jurídica controvertida) · causa madura",
+   "grupo": "L1",
+   "tipo_caso": "Apelação da impetrante contra sentença que denegou a segurança por entender o mandado de segurança inadequado para tese jurídica controvertida; pede o afastamento da inadequação, o julgamento imediato do mérito para afastar o acréscimo de 10% nos percentuais de presunção da LC 224/2025, ou, subsidiariamente, a observância das anterioridades, com compensação.",
+   "resultado": "Destino proposto na triagem de 12/12/2026: Pauta. Resultado provável: dar parcial provimento para afastar a inadequação da via e, pela causa madura (artigo 1.013, § 3º, I, do CPC), examinar o mérito, com tendência à denegação, em linha com a ApCiv 5000943-41.2026.4.03.6000 (certeza Média) [VALIDAR]",
+   "modelo": "",
+   "variacoes": [
+    "VAL"
+   ],
+   "observacao": "Nascente Azul Empreendimentos Turísticos Ltda., optante pelo lucro presumido, impetrou mandado de segurança contra o Delegado da Receita Federal em Campo Grande para não se submeter ao acréscimo de 10% nos percentuais de presunção do IRPJ e da CSLL sobre a receita bruta anual que exceder R$ 5.000.000,00 (artigo 4º, § 4º, VII, e § 5º, da LC 224/2025) (sentença, ID 399905192). Sustenta que o lucro presumido é técnica de apuração e não benefício fiscal e alega violação à materialidade do imposto de renda, à capacidade contributiva, à isonomia, à segurança jurídica e às anterioridades (apelação, ID 399905194).",
+   "peculiaridades": "",
+   "orientacao": "O fundamento da sentença contraria a Súmula 625/STF, o que tende a afastar a inadequação da via; a causa está madura, por ser matéria de direito com informações e resposta da União, o que autoriza o exame imediato do mérito (artigo 1.013, § 3º, I, do CPC), sem retorno à origem. O mérito (LC 224/2025) é tese nova e repetitiva sem julgado de mérito do Relator, que convém fixar no colegiado junto com a ApCiv 5000943-41.2026.4.03.6000.",
+   "equipe": {
+    "minuta": "",
+    "correcao": "",
+    "situacao": "A minutar"
+   },
+   "pecas": [],
+   "mpf": "",
+   "triagem": {
+    "materia": "IRPJ e CSLL",
+    "complexidade": "Σ · Complexo",
+    "analisado_em": "12/12/2026",
+    "destino_proposto": "Pauta"
+   },
+   "ajustes": [],
+   "pendencias": [],
+   "minuta": false
+  },
+  {
+   "sessao": "",
+   "item": 3,
+   "processo": "5002864-35.2026.4.03.6000",
+   "assunto_detalhado": "Tributário · IRPJ e CSLL no lucro presumido · acréscimo de 10% nos percentuais de presunção (artigo 4º, § 4º, VII, e § 5º, da LC 224/2025) · segurança denegada",
+   "grupo": "L1",
+   "tipo_caso": "Apelação da impetrante contra sentença que denegou a segurança para afastar o acréscimo de 10% nos percentuais de presunção do lucro presumido e revogou a liminar; pede tutela recursal, a concessão da ordem e a compensação.",
+   "resultado": "Destino proposto na triagem de 12/12/2026: Pauta. Resultado provável: a definir no colegiado (matéria nova, sem julgado de mérito do Relator; na mesma série, a ApelRemNec 5000925-20.2026.4.03.6000 tem sentença em sentido oposto) (certeza Média) [VALIDAR]",
+   "modelo": "",
+   "variacoes": [
+    "VAL"
+   ],
+   "observacao": "Administradora de Cartão de Desconto Campo Grande Ltda, optante pelo lucro presumido, impetrou mandado de segurança contra o Delegado da Receita Federal em Campo Grande para afastar o acréscimo de 10% nos percentuais de presunção do IRPJ e da CSLL sobre a receita bruta anual superior a R$ 5.000.000,00, instituído pela LC 224/2025, com compensação ou restituição (petição inicial, ID 397259755; apelação, ID 397259781). A sentença entendeu que o regime é opcional, que o critério de receita é objetivo e que foram observadas as anterioridades (ID 397259775).",
+   "peculiaridades": "",
+   "orientacao": "Matéria nova, com sentenças em sentidos opostos e efeito multiplicador, sem julgado de mérito do Relator (só agravos julgados prejudicados, AI 5022338-47.2026.4.03.0000 e AI 5015444-55.2026.4.03.0000), exige o colegiado, de preferência em conjunto com a ApelRemNec 5000925-20.2026.4.03.6000, da mesma tese. O pedido de tutela recursal pode ser apreciado antes ou resolvido no próprio julgamento. Apelação tempestiva e preparada.",
+   "equipe": {
+    "minuta": "",
+    "correcao": "",
+    "situacao": "A minutar"
+   },
+   "pecas": [],
+   "mpf": "",
+   "triagem": {
+    "materia": "Tributário",
+    "complexidade": "Σ · Complexo",
+    "analisado_em": "12/12/2026",
+    "destino_proposto": "Pauta"
+   },
+   "ajustes": [],
+   "pendencias": [
+    "[Apreciação · tutela recursal] Pedido de tutela antecipada recursal na apelação (ID 397259781), sem decisão"
+   ],
+   "minuta": false
+  },
+  {
+   "sessao": "",
+   "item": 4,
+   "processo": "5001235-26.2026.4.03.6000",
+   "assunto_detalhado": "IRPJ e CSLL · lucro presumido · acréscimo de 10% nos percentuais de presunção (artigo 4º, § 4º, VII, e § 5º, da LC 224/2025) e regulamentação infralegal",
+   "grupo": "L1",
+   "tipo_caso": "Apelação da impetrante contra sentença que denegou mandado de segurança preventivo para recolher IRPJ e CSLL no lucro presumido sem o acréscimo de 10% nos percentuais de presunção da LC 224/2025; pede a concessão da segurança.",
+   "resultado": "Destino proposto na triagem de 12/12/2026: Pauta. Resultado provável: negar provimento (certeza Baixa) [VALIDAR]",
+   "modelo": "",
+   "variacoes": [
+    "VAL"
+   ],
+   "observacao": "CMR Distribuidora de Medicamentos e Produtos Veterinários Ltda., optante do lucro presumido em Campo Grande/MS, impugna o acréscimo de 10% nos percentuais de presunção do IRPJ e da CSLL sobre a receita bruta anual que exceder R$ 5.000.000,00 (artigo 4º, § 4º, VII, e § 5º, da LC 224/2025) e a antecipação trimestral do Decreto 12.808/2025 e das IN RFB 2.305/2025 e 2.306/2026. Sustenta que o lucro presumido é técnica de apuração da base de cálculo, não benefício fiscal, e alega ofensa ao conceito de renda, à capacidade contributiva, à isonomia e à legalidade. A União defende a validade da redução de benefício fiscal (resposta, ID 401098077).",
+   "peculiaridades": "",
+   "orientacao": "Matéria nova (LC 224/2025), sem precedente vinculante nem julgado de mérito do Relator, com efeito multiplicador e decisões liminares divergentes juntadas aos autos (TRF-3, ID 401098053; TRF-4, ID 401098055). A sentença denegou a segurança por tratar o lucro presumido como regime opcional; o resultado provável segue a sentença, com certeza baixa. Antes do julgamento, regularizar o preparo recolhido depois da interposição.",
+   "equipe": {
+    "minuta": "",
+    "correcao": "",
+    "situacao": "A minutar"
+   },
+   "pecas": [],
+   "mpf": "",
+   "triagem": {
+    "materia": "IRPJ e CSLL",
+    "complexidade": "Σ · Complexo",
+    "analisado_em": "12/12/2026",
+    "destino_proposto": "Pauta"
+   },
+   "ajustes": [],
+   "pendencias": [
+    "[Instrução] Preparo da apelação recolhido em 09/09/2026, oito dias após a interposição (ID 401098076): se a norma de custas do Tribunal não admitir o recolhimento posterior, intimar a apelante a recolher em dobro (artigo 1.007, § 4º, do CPC), sob pena de deserção"
+   ],
+   "minuta": false
+  },
+  {
+   "sessao": "",
+   "item": 5,
+   "processo": "5003322-52.2026.4.03.6000",
+   "assunto_detalhado": "Tributário · IRPJ e CSLL no lucro presumido · majoração de 10% dos percentuais de presunção pela LC 224/2025 (artigo 4º, §§ 4º, VII, e 5º) e Decreto 12.808/2025",
+   "grupo": "L1",
+   "tipo_caso": "Apelação da União e remessa necessária contra sentença que concedeu a segurança para afastar a majoração dos percentuais de presunção do IRPJ e da CSLL instituída pela LC 224/2025, com compensação; a União defende a validade da norma e pede efeito suspensivo.",
+   "resultado": "Destino proposto na triagem de 12/12/2026: Pauta. Resultado provável: a definir pelo colegiado: tese nova (constitucionalidade e legalidade da majoração pela LC 224/2025), sem julgado de mérito do Relator (certeza Baixa) [VALIDAR]",
+   "modelo": "",
+   "variacoes": [
+    "VAL"
+   ],
+   "observacao": "Premoldados Zortea Ltda., optante pelo lucro presumido, impetrou mandado de segurança para permanecer submetida aos percentuais da Lei 9.249/1995, sem a majoração da LC 224/2025 sobre a parcela da receita que exceder o limite nela fixado (petição inicial, ID 400511215). Sustenta que a lei trata indevidamente o lucro presumido como benefício fiscal e viola capacidade contributiva, isonomia, livre concorrência e segurança jurídica. A União sustenta a validade da majoração e a facultatividade do regime (ID 400511296).",
+   "peculiaridades": "",
+   "orientacao": "Tese tributária nova, com efeito multiplicador e sem julgado de mérito do Relator, envolvendo constitucionalidade de lei complementar recente. Deve ir ao colegiado para fixar a orientação da Turma; antes, conferir eventual ação no STF e o pedido de efeito suspensivo.",
+   "equipe": {
+    "minuta": "",
+    "correcao": "",
+    "situacao": "A minutar"
+   },
+   "pecas": [],
+   "mpf": "",
+   "triagem": {
+    "materia": "Tributário",
+    "complexidade": "Σ · Complexo",
+    "analisado_em": "12/12/2026",
+    "destino_proposto": "Pauta"
+   },
+   "ajustes": [],
+   "pendencias": [
+    "[Apreciação · efeito suspensivo] Pedido de efeito suspensivo na apelação da União (ID 400511296), se ainda não apreciado",
+    "[Instrução] Conferir a situação do AI 5021777-23.2026.4.03.0000 (União contra a liminar), provavelmente prejudicado pela sentença"
+   ],
+   "minuta": false
+  },
+  {
+   "sessao": "",
+   "item": 6,
+   "processo": "5000925-20.2026.4.03.6000",
+   "assunto_detalhado": "Tributário · IRPJ e CSLL no lucro presumido · acréscimo de 10% nos percentuais de presunção (artigo 4º, § 4º, VII, e § 5º, da LC 224/2025)",
+   "grupo": "L1",
+   "tipo_caso": "Apelação da União e remessa necessária contra sentença que concedeu a segurança para afastar o acréscimo de 10% nos percentuais de presunção do lucro presumido instituído pela LC 224/2025; a impetrante noticia a LC 239/2026, que elevou o acréscimo a 20%.",
+   "resultado": "Destino proposto na triagem de 12/12/2026: Pauta, depois de ato prévio. Resultado provável: a definir no colegiado (matéria nova, sem julgado de mérito do Relator; decisões divergentes em outros tribunais juntadas pela impetrante) (certeza Média) [VALIDAR]",
+   "modelo": "",
+   "variacoes": [
+    "VAL"
+   ],
+   "observacao": "Raghiant, Torres & Medeiros Advogados Associados S/S, optante pelo lucro presumido, impetrou mandado de segurança preventivo contra o Delegado da Receita Federal em Campo Grande para afastar o acréscimo de 10% nos percentuais de presunção do IRPJ e da CSLL sobre a parcela da receita bruta anual superior a R$ 5.000.000,00 (petição inicial, ID 397014902). Sustenta que o lucro presumido é técnica de apuração e não benefício fiscal, e alega violação ao conceito de renda, à capacidade contributiva e à segurança jurídica. A autoridade prestou informações (ID 397014917). Em 01/12/2026, a impetrante informou a LC 239, de 24/11/2026, que, segundo a transcrição da petição, deu nova redação ao artigo 4º, § 4º, VII, da LC 224/2025 para acréscimo de 20%, mantido o § 5º, com efeitos a partir de 01/01/2027 para o IRPJ e do primeiro dia do quarto mês subsequente à publicação para a CSLL (artigo 15), e pede que a segurança alcance a nova redação (ID 415398219).",
+   "peculiaridades": "",
+   "orientacao": "Matéria nova, com efeito multiplicador e sem julgado de mérito do Relator ou da Turma achado na busca, exige julgamento colegiado. Antes, cabe ouvir a União sobre a LC 239/2026 noticiada pela impetrante (artigo 933 do CPC). Apelação tempestiva e remessa necessária obrigatória (artigo 14, § 1º, da Lei 12.016/2009).",
+   "equipe": {
+    "minuta": "",
+    "correcao": "",
+    "situacao": "A minutar"
+   },
+   "pecas": [],
+   "mpf": "",
+   "triagem": {
+    "materia": "Tributário",
+    "complexidade": "Σ · Complexo",
+    "analisado_em": "12/12/2026",
+    "destino_proposto": "Pauta, depois de ato prévio"
+   },
+   "ajustes": [],
+   "pendencias": [
+    "[Instrução] Intimar a União para se manifestar sobre a petição da impetrante que noticia a LC 239/2026 (ID 415398219), no prazo do artigo 933 do CPC"
+   ],
+   "minuta": false
+  }
+ ]
+}

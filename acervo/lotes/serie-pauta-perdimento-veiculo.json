@@ -1,0 +1,496 @@
+{
+ "schema": "gabcmt.lote",
+ "versao": 1,
+ "tipo": "triagem",
+ "tarefa": "Analisar tipo de decisão a proferir",
+ "origem": "Triagem de Gabinete · 12/12/2026",
+ "id": "serie-pauta-perdimento-veiculo",
+ "titulo": "Série · Perdimento de veículo: responsabilidade e boa-fé do proprietário (pauta)",
+ "descricao": "Processos indicados para pauta na triagem de 12/12/2026 sobre perdimento de veículo (ou multa substitutiva) e boa-fé do proprietário. Modelo-base com variações por situação do veículo. Complementa a série adp-serie-perdimento. Nenhum processo pautado.",
+ "sessoes": [],
+ "filtro": {},
+ "criado_por": "Bruno",
+ "atualizado_em": "2026-12-12",
+ "colunas": [
+  {
+   "id": "URG",
+   "rotulo": "Urgência / liminar pendente"
+  },
+  {
+   "id": "MONO",
+   "rotulo": "Provável monocrática"
+  },
+  {
+   "id": "VAL",
+   "rotulo": "Pendência [VALIDAR]"
+  }
+ ],
+ "grupos": [
+  {
+   "id": "V1",
+   "rotulo": "Veículo arrendado ou locado",
+   "cor": "#2f6db5",
+   "resultado": "Modelo-base: responsabilidade do arrendador ou locador [VALIDAR]",
+   "modelo": ""
+  },
+  {
+   "id": "V2",
+   "rotulo": "Veículo conduzido por terceiro ou empregado",
+   "cor": "#a33b5c",
+   "resultado": "Modelo-base: culpa in vigilando ou in eligendo; prova da boa-fé [VALIDAR]",
+   "modelo": ""
+  },
+  {
+   "id": "V3",
+   "rotulo": "Transportadora ou veículo estrangeiro",
+   "cor": "#2a6a4a",
+   "resultado": "Variação: transporte de carga e ciência do proprietário [VALIDAR]",
+   "modelo": ""
+  },
+  {
+   "id": "V4",
+   "rotulo": "Multa ao proprietário",
+   "cor": "#b5832f",
+   "resultado": "Variação: multa no lugar do perdimento [VALIDAR]",
+   "modelo": ""
+  }
+ ],
+ "grupo_outros": {
+  "rotulo": "A triar",
+  "cor": "#9aa0a8"
+ },
+ "minutas": "acervo/minutas/serie-pauta-perdimento-veiculo/<processo>.json",
+ "itens": [
+  {
+   "sessao": "",
+   "item": 1,
+   "processo": "5012564-69.2025.4.03.6000",
+   "assunto_detalhado": "Direito aduaneiro · perdimento de caminhão-trator arrendado que transportava cigarros estrangeiros · boa-fé e dever de cautela da arrendante",
+   "grupo": "V1",
+   "tipo_caso": "Apelação da União e remessa necessária contra sentença que concedeu a segurança para anular a apreensão e liberar o caminhão-trator da impetrante, arrendado a terceiro e apreendido com cigarros estrangeiros; a União pede a denegação.",
+   "resultado": "Destino proposto na triagem de 12/12/2026: Pauta. Resultado provável: dar provimento (certeza Média) [VALIDAR]",
+   "modelo": "",
+   "variacoes": [
+    "VAL"
+   ],
+   "observacao": "Em 03/06/2025, em Água Clara/MS, a Polícia Federal apreendeu o caminhão-trator IVECO/Tector 170E30TSID, placa ENU9389, de propriedade de Transportes Venâncio de Votuporanga Ltda. - EPP, acoplado a semirreboque de terceiro, com 129.000 maços de cigarros de procedência estrangeira entre mercadorias lícitas; o condutor, Carlos Aparecido Troiane, declarou ter aceitado o transporte por R$ 120,00 por caixa (documentos policiais, ID 400519565). A impetrante alega atuar no arrendamento de veículos e que o caminhão estava arrendado desde 2019, por tempo indeterminado, a Monte Santo Logística Ltda. (antiga TRT Logística de Votuporanga Ltda.), cujo preposto conduzia o veículo (inicial, ID 400519561; contrato e auto de infração, ID 400519562). A autoridade afirmou nas informações que a proprietária é infratora contumaz, sem indicar autuações anteriores (ID 400519579). A União sustenta culpa in eligendo e in vigilando da proprietária e que o valor das mercadorias é quase o dobro do valor do veículo (ID 400519642), atribuído pela impetrante em R$ 218.173,00 (valor da causa).",
+   "peculiaridades": "",
+   "orientacao": "A linha do Relator responsabiliza a locadora ou arrendante que não demonstra cautela na escolha do locatário (ApCiv 5001473-64.2025 e ApCiv 5001999-40.2025, com provimento das apelações da União). A sentença se fundou apenas na anterioridade do arrendamento. A aplicação depende das provas sobre o histórico da arrendatária, o que recomenda o colegiado.",
+   "equipe": {
+    "minuta": "",
+    "correcao": "",
+    "situacao": "A minutar"
+   },
+   "pecas": [],
+   "mpf": "",
+   "triagem": {
+    "materia": "Direito aduaneiro",
+    "complexidade": "Α · Intermediário",
+    "analisado_em": "12/12/2026",
+    "destino_proposto": "Pauta"
+   },
+   "ajustes": [],
+   "pendencias": [],
+   "minuta": false
+  },
+  {
+   "sessao": "",
+   "item": 2,
+   "processo": "5000887-97.2020.4.03.6006",
+   "assunto_detalhado": "Aduaneiro · multa pelo transporte de cigarros contrabandeados · responsabilidade do arrendatário de caminhão alienado a terceiro antes da apreensão (contrato sem anuência do banco arrendador)",
+   "grupo": "V1",
+   "tipo_caso": "Apelação da União e remessa necessária contra sentença que anulou a multa aplicada ao autor, cujo caminhão, já cedido a terceiro, foi apreendido com cigarros contrabandeados; a União pede a manutenção da multa e a improcedência.",
+   "resultado": "Destino proposto na triagem de 12/12/2026: Pauta. Resultado provável: negar provimento (certeza Média) [VALIDAR]",
+   "modelo": "",
+   "variacoes": [
+    "VAL"
+   ],
+   "observacao": "Em 23/08/2010, a Polícia Rodoviária Federal apreendeu o caminhão placa COM8402 com dois semirreboques (GXA-6080 e GXA-6090) carregados de cigarros contrabandeados, conduzido por terceiro. Foram instaurados processos de perdimento e de multa (processo 10142.0021865/2010-5), este com citação do autor por edital, que deu origem à CDA da EF 0000699-34.2016.4.03.6006. O autor, Vergílio Fragata dos Santos, alega ter vendido os veículos a Elizandro Montegutti em 06/10/2008 (contrato com registro em cartório) e não ter participado do ilícito. A União sustenta que o contrato não vale sem anuência do banco arrendador (Itaucard) e que o autor permanecia formalmente possuidor.",
+   "peculiaridades": "",
+   "orientacao": "A linha do Relator nas infrações aduaneiras com veículo decide pelas circunstâncias do caso concreto, e aqui há prova documental da cessão da posse antes da apreensão, aceita pela sentença. A apelação controverte a eficácia do contrato e alega cerceamento, o que recomenda o colegiado. Conferir se o lote 'LOTE MULTA - APCIV' tem modelo do gabinete.",
+   "equipe": {
+    "minuta": "",
+    "correcao": "",
+    "situacao": "A minutar"
+   },
+   "pecas": [],
+   "mpf": "",
+   "triagem": {
+    "materia": "Aduaneiro",
+    "complexidade": "Α · Intermediário",
+    "analisado_em": "12/12/2026",
+    "destino_proposto": "Pauta"
+   },
+   "ajustes": [],
+   "pendencias": [],
+   "minuta": false
+  },
+  {
+   "sessao": "",
+   "item": 3,
+   "processo": "5001577-42.2023.4.03.6000",
+   "assunto_detalhado": "Aduaneiro · perdimento de veículo locado usado no transporte de cigarros estrangeiros em Ponta Porã/MS · proprietária locadora pessoa física alegadamente de boa-fé",
+   "grupo": "V1",
+   "tipo_caso": "Apelação da União contra sentença que anulou o perdimento do Ford Fiesta placa ENB7098 e determinou sua devolução à proprietária ou, se já destinado, o pagamento do valor de avaliação; pede a improcedência e efeito suspensivo.",
+   "resultado": "Destino proposto na triagem de 12/12/2026: Pauta. Resultado provável: a definir no exame da prova (certeza baixa): dar provimento, se prevalecer a linha da locadora sem cautela, reforçada pelo boletim de ocorrência posterior à apreensão; negar provimento, se pesar a antiguidade dos antecedentes do locatário (mais de 10 anos antes do contrato) e a falta de outro indício de risco na contratação (certeza Baixa) [VALIDAR]",
+   "modelo": "",
+   "variacoes": [
+    "VAL"
+   ],
+   "observacao": "Adriane Lopes de Almeida é proprietária do Ford/Fiesta Sedan 1.6, placa ENB7098, apreendido em 18/04/2022 em Ponta Porã/MS conduzido por Gilson Espíndola de Souza, seu locatário, com cigarros estrangeiros sem documentação (apelação, ID 392823255; processo administrativo, ID 392823072). A autora alega ser terceira de boa-fé, com contrato de locação e boletim de ocorrência prévio de apropriação indébita (contrarrazões, ID 392823256). A União sustenta falta de cautela na contratação e vigilância do bem, contrabando de cigarros, região de fronteira e reincidência do condutor.",
+   "peculiaridades": "",
+   "orientacao": "A linha do Relator, julgada em sessão, decide o perdimento de veículo locado pelas circunstâncias de cada caso: histórico infracional do locatário acessível à época do contrato (ApCiv 5001999-40.2025.4.03.6002 e 5001473-64.2025.4.03.6005) ou providências anteriores à apreensão (ApCiv 5001389-97.2024.4.03.6005). O caso tem elementos para os dois lados (boletim posterior à apreensão; antecedentes antigos), o que exige o colegiado. Preliminar de dialeticidade das contrarrazões afastável: a apelação enfrenta a boa-fé e a cautela. Suspeição do Des. Fed. Jean Marcos (ID 399561974) na composição.",
+   "equipe": {
+    "minuta": "",
+    "correcao": "",
+    "situacao": "A minutar"
+   },
+   "pecas": [],
+   "mpf": "",
+   "triagem": {
+    "materia": "Aduaneiro",
+    "complexidade": "Α · Intermediário",
+    "analisado_em": "12/12/2026",
+    "destino_proposto": "Pauta"
+   },
+   "ajustes": [],
+   "pendencias": [],
+   "minuta": false
+  },
+  {
+   "sessao": "",
+   "item": 4,
+   "processo": "5000232-36.2026.4.03.6000",
+   "assunto_detalhado": "Aduaneiro · perdimento de veículo locado a terceiro (descaminho) · proprietária alega boa-fé · mandado de segurança",
+   "grupo": "V1",
+   "tipo_caso": "Apelação da impetrante contra sentença que denegou a segurança para anular o perdimento de veículo de sua propriedade, apreendido no transporte de mercadorias estrangeiras; alega nulidade da sentença por contradição, boa-fé de proprietária locadora e desproporção, e pede tutela provisória recursal para impedir a destinação do veículo.",
+   "resultado": "Destino proposto na triagem de 12/12/2026: Pauta, depois de ato prévio. Resultado provável: negar provimento (certeza Média) [VALIDAR]",
+   "modelo": "",
+   "variacoes": [
+    "VAL"
+   ],
+   "observacao": "Aline Alves da Silva é proprietária do veículo Renault/Sandero 2016/2017, placas QAE7C12. Em 17/05/2025 o veículo foi apreendido conduzido por David de Melo Rodrigues, com 159 itens estrangeiros sem documentação, avaliados em R$ 23.198,78. A impetrante alega ter locado o veículo a Rodrigo Pereira dos Santos em 25/02/2025, por contrato com firma reconhecida (ID 397804704, sem texto). A Receita Federal aplicou o perdimento no processo administrativo 19715.721152/2025-88 (Auto de Infração 0100100-205130/2025), com fundamento em culpa in eligendo e in vigilando (informações, ID 397804722). A sentença registrou que as mercadorias correspondem a 61,23% do valor de avaliação do veículo.",
+   "peculiaridades": "",
+   "orientacao": "Há linha recente do Relator mantendo o perdimento em mandado de segurança sem prova pré-constituída de boa-fé (ApCiv 5000919-57.2019 e ApCiv 5001454-68.2019), mas a preliminar de contradição entre fundamentação e dispositivo pede exame do colegiado, e há pedido de tutela recursal a apreciar antes. A série sobre locadoras exige distinção, pois aqui a proprietária é pessoa física.",
+   "equipe": {
+    "minuta": "",
+    "correcao": "",
+    "situacao": "A minutar"
+   },
+   "pecas": [],
+   "mpf": "",
+   "triagem": {
+    "materia": "Aduaneiro",
+    "complexidade": "Α · Intermediário",
+    "analisado_em": "12/12/2026",
+    "destino_proposto": "Pauta, depois de ato prévio"
+   },
+   "ajustes": [],
+   "pendencias": [
+    "[Apreciação · tutela provisória recursal] Pedido, nas razões de apelação (ID 397804732), para que a autoridade se abstenha de destinar, alienar ou dispor do veículo até o julgamento do recurso"
+   ],
+   "minuta": false
+  },
+  {
+   "sessao": "",
+   "item": 5,
+   "processo": "5003643-58.2024.4.03.6000",
+   "assunto_detalhado": "Aduaneiro · pena de perdimento de veículo usado no transporte de cigarros estrangeiros · proprietária vítima de estelionato anterior à apreensão (Súmula 138/TFR)",
+   "grupo": "V2",
+   "tipo_caso": "Apelação da União (Fazenda Nacional) contra sentença que anulou a apreensão e as penalidades sobre o veículo da autora e determinou sua devolução; pede a manutenção do perdimento por responsabilidade do proprietário (culpa in eligendo e in vigilando).",
+   "resultado": "Destino proposto na triagem de 12/12/2026: Pauta. Resultado provável: negar provimento (certeza Média) [VALIDAR]",
+   "modelo": "",
+   "variacoes": [
+    "VAL"
+   ],
+   "observacao": "Lia Torres Martins é proprietária do Renault/Logan placa HSH4H22, apreendido pela Receita Federal em 21/11/2023 em Maracaju/MS, conduzido por terceiro, com cerca de 10.300 maços de cigarros estrangeiros. A autora alega que anunciou o veículo à venda em janeiro de 2023, entregou-o a terceiro identificado como 'Wendell', que não pagou, e registrou boletim de ocorrência de estelionato em 27/03/2023 (BO 52/2023, ID 398318420, sem texto; referido na sentença). A União sustenta responsabilidade objetiva do proprietário e aponta outro caso de apreensão de veículo da autora com cigarros e pneus (PA 10109.721634/2023-40, ID 398318643), formalizado na Alfândega de Ponta Porã em 20/04/2023 e apensado ao PA 10109.721632/2023-51 (ID 398318642).",
+   "peculiaridades": "",
+   "orientacao": "A linha do Relator sobre perdimento de veículo decide caso a caso, ora afastando ora reconhecendo a boa-fé. Aqui o boletim de ocorrência de estelionato é anterior à apreensão, o que favorece a manutenção da sentença, mas a União aponta outro procedimento de apreensão em nome da autora, formalizado em abril de 2023, cujo teor não foi extraído. Exame de prova recomenda o colegiado.",
+   "equipe": {
+    "minuta": "",
+    "correcao": "",
+    "situacao": "A minutar"
+   },
+   "pecas": [],
+   "mpf": "",
+   "triagem": {
+    "materia": "Aduaneiro",
+    "complexidade": "Α · Intermediário",
+    "analisado_em": "12/12/2026",
+    "destino_proposto": "Pauta"
+   },
+   "ajustes": [],
+   "pendencias": [
+    "[Apreciação · tutela recursal] Pedido da União, no fecho da apelação, de antecipação da tutela recursal para restabelecer a apreensão (ID 398318660), sem fundamentação autônoma de urgência; pode ser examinado com o mérito"
+   ],
+   "minuta": false
+  },
+  {
+   "sessao": "",
+   "item": 6,
+   "processo": "5003219-79.2025.4.03.6000",
+   "assunto_detalhado": "Direito aduaneiro · mandado de segurança contra perdimento de veículo (Toyota Corolla Cross) apreendido com mercadorias estrangeiras · titularidade controvertida e boa-fé do alegado adquirente",
+   "grupo": "V2",
+   "tipo_caso": "Apelação do impetrante contra sentença que denegou a segurança contra o perdimento do veículo conduzido por seu filho com mercadorias estrangeiras, por indícios de que o proprietário real é terceiro com histórico de apreensões; pede tutela recursal para restituição como fiel depositário e a anulação do perdimento.",
+   "resultado": "Destino proposto na triagem de 12/12/2026: Pauta. Resultado provável: Negar provimento à apelação do impetrante (perdimento de veículo; boa-fé e titularidade não demonstradas por prova pré-constituída) (certeza Média) [VALIDAR]",
+   "modelo": "",
+   "variacoes": [
+    "VAL"
+   ],
+   "observacao": "O veículo Toyota Corolla Cross XRE 2.0, placa BMN-1I72, foi apreendido em 12/12/2024, em Mundo Novo/MS, quando conduzido por André Luis Rodrigues Castilho, filho do impetrante, no transporte de mercadorias estrangeiras sem documentação, avaliadas em R$ 28.812,29 (auto de infração, ID 391667055; sentença, ID 391667059). O CRLV de 01/02/2024 e o auto de infração registram o veículo em nome de Maria Aparecida Rodrigues, e a financeira confirmou a propriedade dela, sem comunicação de venda (ID 391666878; ID 391667055); o impetrante alega tê-lo adquirido dela (inicial, ID 391666874). O condutor declarou à fiscalização que o veículo pertencia de fato a Rogério Menezes das Neves, que pagava as prestações e o aliciara para a viagem por R$ 500,00; a autoridade informou que a empresa de Rogério tem vários procedimentos de perdimento (informações transcritas na sentença). O impetrante alega supremacia da prova documental da propriedade sobre declarações verbais (apelação, ID 391667064).",
+   "peculiaridades": "",
+   "orientacao": "A boa-fé do proprietário não foi demonstrada de plano e há prova de que o veículo pertence de fato a terceiro com histórico de apreensões, o que exige dilação probatória incompatível com o mandado de segurança; a linha do Relator nega provimento nesses casos (ApCiv 5001454-68.2019.4.03.6005). O MPF opina pelo desprovimento. Terceira leitura independente divergiu da monocrática; prevaleceu a cautela (colegiado ou ato prévio). Mesmo resultado (negar provimento), destinos diferentes: a out2 propõe Monocrática (Súmula 568/STJ, com base na ApCiv 5001454-68.2019.4.03.6005); a 3ª propõe Pauta. Os precedentes de apelação do Relator sobre perdimento achados (ApCiv 5000919-57.2019.4.03.6000, 5001454-68.2019.4.03.6005, 5002161-60.2024.4.03.6005) são votos colegiados que pesam circunstâncias concretas, e aqui há controvérsia fática sobre a titularidade (registro em nome de terceira, ID 391666878; condutor aponta Rogério Menezes das Neves, ID 391667054). A tese de falta de prova pré-constituída sustenta a monocrática da out2; a 3ª leitura acha a pauta mais segura. As duas convergem no mérito e no parecer do MPF (ID 414163617).",
+   "equipe": {
+    "minuta": "",
+    "correcao": "",
+    "situacao": "A minutar"
+   },
+   "pecas": [],
+   "mpf": "",
+   "triagem": {
+    "materia": "Direito aduaneiro",
+    "complexidade": "Ω · Padrão",
+    "analisado_em": "12/12/2026",
+    "destino_proposto": "Pauta"
+   },
+   "ajustes": [],
+   "pendencias": [
+    "[Apreciação · tutela recursal] Pedido de restituição provisória do veículo formulado na apelação; pode ser resolvido no próprio julgamento"
+   ],
+   "minuta": false
+  },
+  {
+   "sessao": "",
+   "item": 7,
+   "processo": "5003279-52.2025.4.03.6000",
+   "assunto_detalhado": "Aduaneiro · perdimento de veículo de pessoa jurídica conduzido por empregada com mercadorias estrangeiras sem documentação",
+   "grupo": "V2",
+   "tipo_caso": "Apelação da União e remessa necessária contra sentença que concedeu a segurança, anulou a apreensão da caminhonete RAM/Rampage placa SLW0E07 e determinou sua devolução à impetrante; a União sustenta a responsabilidade da proprietária por culpa in eligendo e in vigilando e pede a denegação, com efeito suspensivo.",
+   "resultado": "Destino proposto na triagem de 12/12/2026: Pauta. Resultado provável: dar provimento (certeza Média) [VALIDAR]",
+   "modelo": "",
+   "variacoes": [
+    "VAL"
+   ],
+   "observacao": "Em 15/01/2025, a Polícia Rodoviária Federal apreendeu, na BR 060, em Sidrolândia/MS, a caminhonete RAM/Rampage placa SLW0E07 da Techhorse Importação e Distribuição de Produtos Agropecuários Ltda., conduzida por Luana Freitas Campos, com aparelhos eletrônicos estrangeiros sem documentação, parte em fundo falso no interior do veículo. No registro policial, a condutora declarou que se tratava de frete de Ponta Porã a Campo Grande, pelo qual receberia R$ 3.000,00, e que fazia cerca de duas viagens por semana (cópia do inquérito, ID 401004118). Em carta ao inquérito, a empresa informou que a condutora lhe prestava serviços (ID 401004131); a sentença registra que, no depoimento ao inquérito, ela disse que o veículo lhe fora cedido pela empregadora para o trabalho e que transportava as mercadorias sem o conhecimento desta (ID 401004891). A Receita Federal instaurou o processo 19715.720768/2025-31 e aplicou o perdimento do veículo. A impetrante alega que não teve ciência nem participação no ilícito (contrarrazões, ID 401004897).",
+   "peculiaridades": "",
+   "orientacao": "A linha do Relator sobre perdimento de veículo usado por terceiro decide pelas circunstâncias do caso e admite a responsabilidade da proprietária por culpa in vigilando e in eligendo (ApCiv 5000919-57.2019.4.03.6000). Aqui pesam a habitualidade declarada pela condutora e o fundo falso no veículo (ID 401004118), contra a alegação de desconhecimento da empresa. O exame dessas provas recomenda o colegiado.",
+   "equipe": {
+    "minuta": "",
+    "correcao": "",
+    "situacao": "A minutar"
+   },
+   "pecas": [],
+   "mpf": "",
+   "triagem": {
+    "materia": "Aduaneiro",
+    "complexidade": "Α · Intermediário",
+    "analisado_em": "12/12/2026",
+    "destino_proposto": "Pauta"
+   },
+   "ajustes": [],
+   "pendencias": [
+    "[Apreciação · efeito suspensivo] Pedido de efeito suspensivo na apelação da União (ID 401004895), não apreciado na origem nem no Tribunal"
+   ],
+   "minuta": false
+  },
+  {
+   "sessao": "",
+   "item": 8,
+   "processo": "5002129-21.2025.4.03.6005",
+   "assunto_detalhado": "Aduaneiro · pena de perdimento de semirreboques conduzidos por terceiro com cigarros e pneus estrangeiros · responsabilidade do proprietário e indenização substitutiva",
+   "grupo": "V2",
+   "tipo_caso": "Apelação da União contra sentença que anulou o perdimento de dois semirreboques do autor e a condenou em indenização substitutiva de R$ 160.000,00; a União pede a validade do perdimento, com base no artigo 123 do CTN e na jurisprudência sobre arrendamento mercantil, e, subsidiariamente, a indenização nos termos do artigo 30 do Decreto-Lei 1.455/1976.",
+   "resultado": "Destino proposto na triagem de 12/12/2026: Pauta, depois de ato prévio. Resultado provável: dar parcial provimento, para manter a anulação do perdimento e ajustar a indenização ao artigo 30 do Decreto-Lei 1.455/1976 (proposta dependente do exame da prova da responsabilidade do proprietário) (certeza Baixa) [VALIDAR]",
+   "modelo": "",
+   "variacoes": [
+    "VAL"
+   ],
+   "observacao": "Em 16/12/2024, os semirreboques SR/RANDON SR CA, placas ASQ1G91 e ASQ1G83, registrados em nome de Claudio Antonio Santana, foram apreendidos quando conduzidos por Alex de Souza Rosa com cigarros em fundo falso e pneus estrangeiros sem documentação. A Receita Federal aplicou o perdimento (Auto de Infração 0100100-340682025, processo administrativo 10109.726532/2024-00). O autor alega contrato particular com o condutor e ausência de participação, ciência ou proveito no ilícito. A União sustenta responsabilidade objetiva do proprietário, inoponibilidade do contrato ao Fisco e antecedentes do condutor. O autor faleceu no curso da ação e foram habilitadas as sucessoras, uma delas relativamente incapaz.",
+   "peculiaridades": "",
+   "orientacao": "A linha do Relator sobre perdimento de veículo de terceiro varia conforme a prova da responsabilidade do proprietário (ApCiv 5000867-10.2023, 07/12/2026, anulação com indenização pelo artigo 30 do Decreto-Lei 1.455/1976; ApCiv 5000919-57.2019 e ApCiv 0001497-61.2017, perdimento mantido por culpa in vigilando ou eligendo), o que pede julgamento colegiado. Antes, é preciso dar vista ao MPF, por haver sucessora indicada como menor. O critério da indenização fixada em valor certo com SELIC deve ser confrontado com o artigo 30 do Decreto-Lei 1.455/1976.",
+   "equipe": {
+    "minuta": "",
+    "correcao": "",
+    "situacao": "A minutar"
+   },
+   "pecas": [],
+   "mpf": "",
+   "triagem": {
+    "materia": "Aduaneiro",
+    "complexidade": "Σ · Complexo",
+    "analisado_em": "12/12/2026",
+    "destino_proposto": "Pauta, depois de ato prévio"
+   },
+   "ajustes": [],
+   "pendencias": [
+    "[Instrução] Vista ao MPF, por haver sucessora indicada como filha menor (Mariana Dias Santana, documentos ID 404109487 e 404109488) no polo ativo (artigo 178, II, do CPC)"
+   ],
+   "minuta": false
+  },
+  {
+   "sessao": "",
+   "item": 9,
+   "processo": "5002282-88.2024.4.03.6005",
+   "assunto_detalhado": "Direito aduaneiro · perdimento de veículo transportador de mercadorias estrangeiras (perfumes) · proporcionalidade e responsabilidade da proprietária",
+   "grupo": "V2",
+   "tipo_caso": "Apelação da União contra sentença que anulou o perdimento do veículo Chevrolet Tracker 2014/2015 da autora, apreendido com mercadorias estrangeiras sem documentação, por desproporcionalidade; pede a reforma total.",
+   "resultado": "Destino proposto na triagem de 12/12/2026: Pauta. Resultado provável: dar provimento (certeza Média) [VALIDAR]",
+   "modelo": "",
+   "variacoes": [
+    "VAL"
+   ],
+   "observacao": "Em 16/07/2024, o veículo Chevrolet/Tracker LTZ AT, placa FOF7F85, de propriedade de Zenilda Aparecida Grego, foi apreendido na rodovia MS-379 transportando perfumes estrangeiros sem documentação fiscal, e a Receita Federal decretou o perdimento (apelação, ID 399638504). A sentença (ID 399638500) registra que o veículo foi utilizado pela própria autora para o transporte e reconhece a sua responsabilidade subjetiva e má-fé; anulou o perdimento só pela desproporção entre as mercadorias (R$ 28.338,68) e o veículo (R$ 65.339,00) e pela falta de autuações anteriores da autora. A União sustenta a presunção de legitimidade do ato e a desnecessidade de valor mínimo das mercadorias para o perdimento (ID 399638504). O boletim de ocorrência juntado com a inicial (ID 399638486) está em imagem, sem texto extraível.",
+   "peculiaridades": "",
+   "orientacao": "A sentença reconheceu a participação direta e a má-fé da proprietária, que conduzia o veículo, e afastou o perdimento só pela proporcionalidade, com mercadorias equivalentes a cerca de 43% do valor do veículo. A linha do Relator decide o perdimento pelas circunstâncias do caso e o mantém quando afastada a boa-fé do proprietário (ApCiv 0001497-61.2017.4.03.6005, 26/10/2026; ApCiv 5000919-57.2019.4.03.6000, 28/09/2026; ED na ApCiv 5001504-61.2023.4.03.6003, 15/09/2026, participação direta do proprietário). O peso da proporcionalidade, sem habitualidade comprovada, e o conhecimento da segunda apelação recomendam o colegiado.",
+   "equipe": {
+    "minuta": "",
+    "correcao": "",
+    "situacao": "A minutar"
+   },
+   "pecas": [],
+   "mpf": "",
+   "triagem": {
+    "materia": "Direito aduaneiro",
+    "complexidade": "Α · Intermediário",
+    "analisado_em": "12/12/2026",
+    "destino_proposto": "Pauta"
+   },
+   "ajustes": [],
+   "pendencias": [],
+   "minuta": false
+  },
+  {
+   "sessao": "",
+   "item": 10,
+   "processo": "5000131-21.2026.4.03.6704",
+   "assunto_detalhado": "Aduaneiro · mandado de segurança para liberar caminhão-trator e semirreboques retidos com 34 pneus paraguaios (BR-163) · retenção prolongada e responsabilidade do proprietário",
+   "grupo": "V3",
+   "tipo_caso": "Apelação dos impetrantes contra sentença que denegou a segurança para liberar o caminhão-trator Scania (placa GVQ2I02/GVQ2102) e os semirreboques OAY9C99 e OAY9C49, retidos pela PRF; pedem a reforma, alegando retenção prolongada antes do auto de infração e ausência de responsabilidade individualizada.",
+   "resultado": "Destino proposto na triagem de 12/12/2026: Pauta. Resultado provável: Negar provimento à apelação (manter a denegação da segurança) (certeza Média) [VALIDAR]",
+   "modelo": "",
+   "variacoes": [
+    "VAL"
+   ],
+   "observacao": "Em 07/03/2026, na BR-163, a PRF reteve o conjunto veicular (caminhão-trator Scania R124 e dois semirreboques Facchini) com 34 pneus de origem paraguaia sem documentação fiscal. Edson Alves Feitosa é proprietário dos semirreboques; a Aguiar Serviços e Transportes Ltda. alega posse do caminhão-trator, registrado em nome de terceiro (Forghieri), com intenção de venda. Os impetrantes alegam retenção sem formalização do procedimento e ausência de participação no ilícito. A Receita Federal lavrou autos de infração (ID 396763817 e 396763818).",
+   "peculiaridades": "",
+   "orientacao": "A sentença segue a linha do Relator: em mandado de segurança, a boa-fé do proprietário do veículo usado no transporte irregular exige prova pré-constituída, e há culpa in vigilando e in eligendo (ApCiv 5001454-68.2019 e ApCiv 5000919-57.2019). A controvérsia de fato não cabe na via mandamental. Resta conferir a situação do caminhão-trator registrado em nome de terceiro. Terceira leitura independente divergiu da monocrática; prevaleceu a cautela (colegiado ou ato prévio). Mesmo resultado (negar provimento), destino diverso: a 2ª leitura aplica a Súmula 568/STJ pela linha do Relator sobre boa-fé e culpa in vigilando/in eligendo; esta leitura vê na apelação (ID 396763825) tese própria — ilegalidade da retenção por 106 dias antes dos autos de infração de 01/07/2026, reconhecidos como supervenientes na rejeição dos embargos (ID 396763824) — e a posição da possuidora não registral do caminhão, temas que os precedentes encontrados (acórdãos, exame caso a caso) não resolvem de modo idêntico. A monocrática é defensável se a minuta enfrentar a retenção anterior pela reiteração documentada; a pauta é a leitura mais segura.",
+   "equipe": {
+    "minuta": "",
+    "correcao": "",
+    "situacao": "A minutar"
+   },
+   "pecas": [],
+   "mpf": "",
+   "triagem": {
+    "materia": "Aduaneiro",
+    "complexidade": "Α · Intermediário",
+    "analisado_em": "12/12/2026",
+    "destino_proposto": "Pauta"
+   },
+   "ajustes": [],
+   "pendencias": [],
+   "minuta": false
+  },
+  {
+   "sessao": "",
+   "item": 11,
+   "processo": "5002400-30.2025.4.03.6005",
+   "assunto_detalhado": "Aduaneiro · perdimento de cavalo mecânico e semirreboques de transportadora (nafta com nota fiscal simulada; placas e chassis adulterados) · boa-fé · valor da causa corrigido de ofício",
+   "grupo": "V3",
+   "tipo_caso": "Apelação da transportadora contra sentença que extinguiu o mandado de segurança sem mérito quanto a três veículos e denegou a segurança quanto a outros três apreendidos para perdimento, e que corrigiu de ofício o valor da causa para R$ 1.132.800,00; pede a liberação dos veículos, a nulidade ou redução do valor da causa e tutela provisória recursal.",
+   "resultado": "Destino proposto na triagem de 12/12/2026: Pauta, depois de ato prévio. Resultado provável: negar provimento (certeza Média) [VALIDAR]",
+   "modelo": "",
+   "variacoes": [
+    "VAL"
+   ],
+   "observacao": "Transportadora Morales Ltda. impetrou mandado de segurança para liberar seis veículos apreendidos (cavalo EKH4F20, carretas MHW2455, MHW3665, NDX2014 e NDX2034 e cavalo FSH1C04), objeto dos Autos de Infração 0100100-269934/2025 e 0100100-270586/2025. Segundo a sentença, o conjunto transportava nafta petroquímica com notas fiscais que simulavam 'diluente de tinta suja', e os semirreboques NDX2014 e NDX2034 circulavam com placas falsas e chassis adulterados (Laudo 465/2025 – NUTEC/DPF). A impetrante alega ser terceira de boa-fé, contratada pela Potencial Transportes e Serviços Ltda., e que as adulterações eram imperceptíveis. As carretas MHW2455 e MHW3665 pertencem a A. A. Paiva Transportes Ltda., e a impetrante é arrendatária.",
+   "peculiaridades": "",
+   "orientacao": "A denegação por falta de prova pré-constituída de boa-fé segue a linha do Relator em perdimento de veículo por mandado de segurança, mas o caso tem várias questões (valor da causa corrigido de ofício, legitimidade de arrendatária, falta de interesse quanto ao FSH1C04) e alto valor, o que recomenda o colegiado. Antes, apreciar a tutela recursal e resolver o preparo estornado (artigo 1.007, § 4º, do CPC). A própria apelante reconhece jurisprudência do STJ contrária à tese de decisão-surpresa na correção do valor da causa.",
+   "equipe": {
+    "minuta": "",
+    "correcao": "",
+    "situacao": "A minutar"
+   },
+   "pecas": [],
+   "mpf": "",
+   "triagem": {
+    "materia": "Aduaneiro",
+    "complexidade": "Σ · Complexo",
+    "analisado_em": "12/12/2026",
+    "destino_proposto": "Pauta, depois de ato prévio"
+   },
+   "ajustes": [],
+   "pendencias": [
+    "[Apreciação · tutela provisória recursal] Pedido de tutela recursal para liberação dos veículos (ID 400126568, item 6)",
+    "[Instrução] Conferir o preparo: o recolhimento comprovado na interposição (ID 400126570) foi estornado e o novo pagamento é de 27/08/2026 (ID 400126573, sem texto); se insuficiente ou não comprovado no ato, intimar para recolhimento em dobro (artigo 1.007, § 4º, do CPC)"
+   ],
+   "minuta": false
+  },
+  {
+   "sessao": "",
+   "item": 12,
+   "processo": "5023800-39.2026.4.03.0000",
+   "assunto_detalhado": "Aduaneiro · perdimento de caminhão paraguaio com carga de mandioca · ciência por edital ao Ministério da Fazenda · proporcionalidade · tutela de urgência negada",
+   "grupo": "V3",
+   "tipo_caso": "Agravo de instrumento do proprietário, com pedido de tutela recursal, contra decisão que negou tutela de urgência para suspender o perdimento do caminhão ou liberá-lo como fiel depositário, mediante caução ou com bloqueio de destinação.",
+   "resultado": "Destino proposto na triagem de 12/12/2026: Pauta. Resultado provável: negar provimento ou dar parcial provimento só para impedir a destinação do veículo até a sentença (tendência a definir) (certeza Baixa) [VALIDAR]",
+   "modelo": "",
+   "variacoes": [
+    "VAL"
+   ],
+   "observacao": "Juan Bautista Franco Armoa é proprietário e condutor do caminhão M.Benz/1317, ano 1995, placas AAEJ923/PY, retido em 22/10/2025 na MS-295, em Iguatemi/MS, com 12.000 kg de mandioca, em deslocamento com outros três caminhões paraguaios (ID 390271659). Alega que a Receita Federal atribuiu a carga a terceiro (Antonio Gonzalez Pereira), lavrou auto de perdimento coletivo dos veículos como de proprietários desconhecidos e deu ciência por edital ao próprio Ministério da Fazenda. Sustenta desproporção entre o caminhão (R$ 120.000,00) e a carga transportada (R$ 7.680,00). A União defende a responsabilidade do proprietário e condutor (contraminuta, ID 405880042).",
+   "peculiaridades": "",
+   "orientacao": "Com contraminuta nos autos, o agravo pode ir direto à pauta, o que absorve a tutela recursal; se o julgamento demorar, a tutela deve ser apreciada antes pelo risco de destinação. A linha do Relator sobre perdimento decide pelas circunstâncias e já afastou o perdimento de veículo estrangeiro com bens destinados ao próprio país (ApCiv 5000324-70.2024.4.03.6004), o que exige distinção diante da exportação clandestina de mandioca relatada pela União (ID 405880042); a questão da ciência por edital também pede o colegiado.",
+   "equipe": {
+    "minuta": "",
+    "correcao": "",
+    "situacao": "A minutar"
+   },
+   "pecas": [],
+   "mpf": "",
+   "triagem": {
+    "materia": "Aduaneiro",
+    "complexidade": "Α · Intermediário",
+    "analisado_em": "12/12/2026",
+    "destino_proposto": "Pauta"
+   },
+   "ajustes": [],
+   "pendencias": [
+    "[Apreciação · tutela recursal] Pedido de tutela recursal (ID 390271659) postergado e não apreciado; pode ser absorvido pelo julgamento"
+   ],
+   "minuta": false
+  },
+  {
+   "sessao": "",
+   "item": 13,
+   "processo": "0000433-85.2018.4.03.6003",
+   "assunto_detalhado": "Aduaneiro · anulação de multa equivalente ao valor aduaneiro (conversão da pena de perdimento) por interposição fraudulenta · revelia administrativa e decisões do CARF em processos semelhantes",
+   "grupo": "V4",
+   "tipo_caso": "Apelação da importadora contra sentença que julgou improcedente o pedido de anulação do processo administrativo fiscal 11128.725080/2012-31, que converteu a pena de perdimento em multa de 100% do valor aduaneiro; pede a anulação do débito.",
+   "resultado": "Destino proposto na triagem de 12/12/2026: Pauta. Resultado provável: negar provimento (certeza Baixa) [VALIDAR]",
+   "modelo": "",
+   "variacoes": [
+    "VAL"
+   ],
+   "observacao": "Afil Importação Exportação e Comércio Ltda. (RF Importação Exportação e Comércio Ltda. no registro) importava gêneros alimentícios e alega ter sido vítima de concussão por policiais federais em Santos, apurada na 'Operação Avalanche' (ação penal 0014315-17.2008.4.03.6181), e de sucessivas autuações da Receita Federal. No PAF 11128.725080/2012-31, foi declarada revel e sofreu a conversão da pena de perdimento em multa de 100% do valor aduaneiro. Alega que perdeu o prazo por uma 'avalanche' de autuações simultâneas e que o CARF e a DRJ julgaram improcedentes autuações idênticas (como o PAF 11128.001874/2011-25). A União sustenta a validade da revelia, a independência das instâncias e a prova da interposição fraudulenta (contrarrazões, ID 392468411).",
+   "peculiaridades": "",
+   "orientacao": "Caso aduaneiro de prova, com revelia administrativa e invocação de decisões do CARF em processos semelhantes, sem linha do Relator idêntica. A narrativa de concussão e a série de autuações contra a mesma empresa recomendam o exame do colegiado.",
+   "equipe": {
+    "minuta": "",
+    "correcao": "",
+    "situacao": "A minutar"
+   },
+   "pecas": [],
+   "mpf": "",
+   "triagem": {
+    "materia": "Aduaneiro",
+    "complexidade": "Σ · Complexo",
+    "analisado_em": "12/12/2026",
+    "destino_proposto": "Pauta"
+   },
+   "ajustes": [],
+   "pendencias": [],
+   "minuta": false
+  }
+ ]
+}

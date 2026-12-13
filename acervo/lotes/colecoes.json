@@ -183,6 +183,18 @@
     "titulo": "Pré-triagem · candidatos à monocrática (falta ler os autos)",
     "tarefa": "Triagem de Gabinete",
     "n": 38
+   },
+   {
+    "id": "serie-lc224-lucro-presumido",
+    "titulo": "Série · IRPJ/CSLL: acréscimo de 10% no lucro presumido (LC 224/2025)",
+    "tarefa": "Analisar tipo de decisão a proferir",
+    "n": 6
+   },
+   {
+    "id": "serie-pauta-perdimento-veiculo",
+    "titulo": "Série · Perdimento de veículo: responsabilidade e boa-fé do proprietário (pauta)",
+    "tarefa": "Analisar tipo de decisão a proferir",
+    "n": 13
    }
   ],
   "avulsos": [
