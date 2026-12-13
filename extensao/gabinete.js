@@ -390,7 +390,7 @@ function merEnc() {
   /* 0.50: com a seta aberta, o que dá para obter sozinho vai para os campos vazios (marca "auto", Desfazer) */
   if (!G._seco) try { autoGab(); } catch (e) {} /* 0.77.56: a situação para julgar não se grava só por abrir; ver situacaoSync */
   var TR = window.MutaTriagem, mono = N(V('producao', 'Destino')) === 'monocratica';
-  var etqX = (TR && TR.etiquetasDe ? TR.etiquetasDe(G.op, G.fo) : '') + (window.MutaAlertas ? window.MutaAlertas.htmlRoteiro(G.cnj, V('triagem', 'Etiquetas sugeridas'), function () { render(); }) : '');
+  var etqX = (TR && TR.etiquetasDe ? TR.etiquetasDe(G.op, G.fo) : '') + (window.MutaAlertas ? window.MutaAlertas.htmlRoteiro(G.cnj, V('triagem', 'Etiquetas sugeridas'), function () { render(); }) : '') + (window.MutaEtiquetar ? window.MutaEtiquetar.vaga(G.cnj, V('triagem', 'Etiquetas sugeridas')) : ''); /* 0.90.0: quadro No PJe (etiquetar.js) */
   var ag = autoGabItens();
   return h + (ag.length ? '<div class="au-auto-av pm-auto"><span><b>' + ag.length + (ag.length === 1 ? ' campo preenchido' : ' campos preenchidos') + ' pela extensão</b> · marcados “auto”: confira</span><button type="button" class="lnk" data-autog="desfazer" title="Limpa o que a extensão pôs e não o repõe neste processo">Desfazer</button></div>' : '') +
     /* 0.64: síntese, questões, tipo de caso e especificidades foram para o painel acima dos roteiros (sinteseQuestoes) */
@@ -1165,6 +1165,7 @@ function corpoTriagem() {
   var AU = window.MutaAutos, TR = window.MutaTriagem, h = '';
   if (AU) h += AU.htmlConferencia();
   if (TR && TR.etiquetasDe) h += TR.etiquetasDe(G.op, G.fo);
+  h += (window.MutaEtiquetar ? window.MutaEtiquetar.vaga(G.cnj, V('triagem', 'Etiquetas sugeridas')) : '');
   var A = abaModelo('Triagem');
   if (A) h += A.grupos.filter(function (g) { return g.grupo !== 'Registro da triagem (lote)' && (!g.destino || g.destino === destino()) && grupoVisivel(g); }).map(function (g, i) {
     var g2 = Object.assign({}, g, { campos: g.campos.filter(function (c) { return !NO_TOPO[c.chave]; }) });
@@ -1299,7 +1300,7 @@ function corpoRoteiro() {
   var A = abaModelo('Triagem'), todos = [], TR = window.MutaTriagem, AU = window.MutaAutos;
   if (A) A.grupos.filter(function (g) { return (GRUPOS_TRIAGEM[g.grupo] || g.grupo === 'Matéria e gestão') && grupoVisivel(g); }).forEach(function (g) { g.campos.forEach(function (c) { if (c.secao && !FORA_ROT[c.chave] && (GRUPOS_TRIAGEM[g.grupo] || TRI_EXTRA[c.chave])) todos.push([c.secao, c.chave, c.rotulo]); }); });
   return window.MutaRoteiro.html(gRot(), campoRot, questoes, { todos: todos, barra: !heroV53() && AU && AU.barra ? AU.barra() : '',
-    etiquetas: (TR && TR.etiquetasDe ? TR.etiquetasDe(G.op, G.fo) : '') + (window.MutaAlertas ? window.MutaAlertas.htmlRoteiro(G.cnj, V('triagem', 'Etiquetas sugeridas'), function () { render(); }) : ''), registro: '' /* 0.46.1: o quadro "Registro da triagem" saiu do prontuário (pedido do gestor); triagem.js › registroDe fica */ });
+    etiquetas: (TR && TR.etiquetasDe ? TR.etiquetasDe(G.op, G.fo) : '') + (window.MutaAlertas ? window.MutaAlertas.htmlRoteiro(G.cnj, V('triagem', 'Etiquetas sugeridas'), function () { render(); }) : '') + (window.MutaEtiquetar ? window.MutaEtiquetar.vaga(G.cnj, V('triagem', 'Etiquetas sugeridas')) : ''), registro: '' /* 0.46.1: o quadro "Registro da triagem" saiu do prontuário (pedido do gestor); triagem.js › registroDe fica */ });
 }
 /* a aba Minuta › Gerador acompanha o prontuário: cada redesenho repinta o Gerador, se estiver à vista */
 
@@ -1427,7 +1428,10 @@ function heroOrganizarProntuario(){
     if(editable&&!readonly){var addrow=el('div','hero-tag-add'),input=el('input'),add=el('button','btn line sm','+');input.type='text';input.placeholder='Adicionar etiquetas, separadas por vírgula';input.setAttribute('aria-label','Adicionar '+title.toLowerCase());add.type='button';add.setAttribute('aria-label','Adicionar etiquetas');function save(){var values=tagList(input.value);if(!values.length)return;marcar(key,[...new Set(L.concat(values))].join(', '));agendar(400);render();}add.onclick=save;input.addEventListener('keydown',function(e){if(e.key==='Enter'){e.preventDefault();e.stopPropagation();save();}});addrow.append(input,add);sec.append(addrow);}
     tagsContent.append(sec);
   }
-  tagSection('Etiquetas do PJe',pjeList,false);tagSection('Etiquetas do gabinete',gabList,true);if(heroV53()){var sug=campoModelo('triagem','Etiquetas sugeridas'),sugList=tagList(V('triagem','Etiquetas sugeridas'));tagSection('Sugeridas para o PJe',sugList,!!sug&&editavel(sug),'triagem.Etiquetas sugeridas');tagsCount.textContent=String(pjeList.length+gabList.length+sugList.length);}
+  /* 0.90.0: "Etiquetas do PJe" passa a ser o quadro vivo (etiquetar.js): lê o PJe agora, inclui e remove com confirmação; sem a extensão, a lista do acervo */
+  var etqVivo=window.MutaEtiquetar&&!readonly?window.MutaEtiquetar.vaga(G.cnj,V('triagem','Etiquetas sugeridas')):'';
+  if(etqVivo){var secV=el('section','hero-tag-section');secV.append(el('h4','pm-mer-h','Etiquetas do PJe'));var dv=el('div');html(dv,etqVivo);while(dv.firstChild)secV.append(dv.firstChild);tagsContent.append(secV);}else tagSection('Etiquetas do PJe',pjeList,false);
+  tagSection('Etiquetas do gabinete',gabList,true);if(heroV53()){var sug=campoModelo('triagem','Etiquetas sugeridas'),sugList=tagList(V('triagem','Etiquetas sugeridas'));tagSection('Sugeridas para o PJe',sugList,!!sug&&editavel(sug),'triagem.Etiquetas sugeridas');tagsCount.textContent=String(pjeList.length+gabList.length+sugList.length);}
   /* Registro no acervo: integra os campos na Autuação, sem cartão ou resumo próprio. */
   var registros=Array.from(top.querySelectorAll('details.gg')).concat(Array.from(sig.querySelectorAll('details.gg'))).filter(function(x){var h=x.querySelector('summary h4');return h&&S(h.textContent)==='Registro no acervo';});
   var destinoReg=au||aut;
@@ -3189,6 +3193,8 @@ function gravarJa(keepalive){var f=filaAtual();if(!f)return Promise.resolve();pe
 function tentarFicha(){var f=filaAtual();if(!f)return;if(Object.keys(f.bloqueados).length&&!window.confirm('Há campos recusados ou alterados por outra interface. Deseja reenviar os valores pendentes?'))return;f.bloqueados=Object.create(null);f.erro='';persistirFila(f);return enviarFila(f);}
 function marcar(id,v){if(window.MUTA_WEB&&window.MUTA_WEB.leitura)return;var f=filaAtual();if(!f||!mesmaConta(f))return;if(!(id in f.campos))f.base[id]=valorOperacional(G.op,id);f.campos[id]=v;f.versoes[id]=++f.geracao;delete f.bloqueados[id];f.erro='';G.pend=f.campos;G.pendCnj=f.cnj;persistirFila(f);}
 function retomarFilas(){Object.keys(FILA_FICHA).forEach(function(k){var f=FILA_FICHA[k];if(mesmaConta(f))programarFila(f,800);});}
+/* 0.90.0: gravou etiqueta no PJe → redesenha (o quadro do catálogo passa a ver as etiquetas lidas agora) */
+if (typeof document !== 'undefined') document.addEventListener('muta:etqpje', function () { if (G.cnj) render(); });
 function copiar(t, el) { (navigator.clipboard ? navigator.clipboard.writeText(t) : Promise.reject()).then(function () { if (el) { var o = el.textContent; el.textContent = 'Copiado'; setTimeout(function () { el.textContent = o; }, 1100); } }, function () {}); }
 function questoesDe(sem) {
   var L = Array.prototype.map.call(caixa.querySelectorAll('[data-q]'), function (i) { return S(i.value); });

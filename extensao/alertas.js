@@ -64,7 +64,8 @@
     if (!x) return '<div class="etq-cat"><div class="etq-cat-h"><b>Regras do catálogo</b><small class="muted">conferindo as regras…</small></div></div>';
     if (x.erro) return '<div class="etq-cat"><div class="etq-cat-h"><b>Regras do catálogo</b><small class="muted">' + esc(x.erro) + '</small></div></div>';
     var cat = A.cat || { etiquetas: [] }, r = Object.assign({}, x.r);
-    var dev = E.devidas(r, cat), jaPje = E.N(r.etqPje || ''), sug = E.N(sugeridas || '');
+    var vivo = window.MutaEtiquetar ? window.MutaEtiquetar.atuaisTexto(cnj) : ''; /* 0.90.0: etiquetas lidas agora no PJe valem como já postas */
+    var dev = E.devidas(r, cat), jaPje = E.N((r.etqPje || '') + ' ' + vivo), sug = E.N(sugeridas || '');
     if (!dev.length) return '<div class="etq-cat"><div class="etq-cat-h"><b>Regras do catálogo</b><small class="muted">nenhuma se aplica a este processo</small></div></div>';
     var falta = [];
     var chips = dev.map(function (e) {
@@ -74,7 +75,7 @@
       return '<span class="etq-c' + (noPje ? ' ok' : '') + '" style="--c:' + cor + '" title="' + esc((e.descricao || '') + (noPje ? ' · já está no PJe' : ' · falta no PJe')) + '"><i></i>' + esc(e.nome) +
         (noPje ? '<em>no PJe</em>' : naSug ? '<em>sugerida</em>' : '<button type="button" class="lnk" data-add="' + esc(e.nome) + '" title="Incluir nas sugeridas">+ sugerir</button>') + '</span>';
     }).join('');
-    return '<div class="etq-cat"><div class="etq-cat-h"><b>Regras do catálogo</b>' + (falta.length ? '<button type="button" class="btn sm" data-copia="' + esc(falta.join('; ')) + '" title="Copiar as que faltam no PJe">Copiar ' + falta.length + '</button>' : '<small class="muted">todas já estão no PJe</small>') + '</div><div class="etq-cs">' + chips + '</div></div>';
+    return '<div class="etq-cat"><div class="etq-cat-h"><b>Regras do catálogo</b>' + (falta.length ? '<span class="etqpje-bt">' + (window.MutaEtiquetar && window.MutaEtiquetar.vaga(cnj) ? '<button type="button" class="btn sm" data-etqpje-cnj="' + esc(cnj) + '" data-etqpje-inc="' + esc(JSON.stringify(falta)) + '" title="Incluir no PJe as que faltam (confirma antes)">Etiquetar ' + falta.length + ' no PJe</button> ' : '') + '<button type="button" class="btn line sm" data-copia="' + esc(falta.join('; ')) + '" title="Copiar as que faltam no PJe">Copiar</button></span>' : '<small class="muted">todas já estão no PJe</small>') + '</div><div class="etq-cs">' + chips + '</div></div>';
   }
 
   /* ---------- sino ---------- */

@@ -3,7 +3,7 @@
    - Catálogo: padrao/etiquetas-gabinete.json, servido por GET /api/pauta?etiquetas=1 (o gestor edita no painel).
      Cada etiqueta tem condições sobre o resumo do processo (GET /api/pauta?fichas=…); todas precisam valer.
    - Prazos e alertas: urgência não apreciada, intercorrência em aberto, dias na tarefa, pendências; limites ajustáveis.
-   Só leitura no PJe: as etiquetas que faltam são copiadas para colar no PJe. */
+   0.90.0: a gravação no PJe (incluir e remover) é do etiquetar.js (painel) e do etiquetar-fundo.js (service worker); aqui seguem só as regras. */
 (function (g) {
   'use strict';
   var S = function (v) { return v == null ? '' : String(v).trim(); };

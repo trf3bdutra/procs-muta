@@ -5,6 +5,14 @@ Nome desde a 0.19.3 (antes: Muta). Os identificadores internos (`window.Muta*`, 
 Extensão do Chrome/Edge (Manifest V3) que abre o **Muta** num painel lateral, ao lado dos autos e das tarefas do PJe 2º grau do TRF-3.
 Base: o HTML independente *muta-independente-prontuario-completo* (Prontuário + Acervo).
 
+## O que muda na 0.90 · etiquetar no PJe
+Pedido do gestor (12/12/2026): a HERO põe e tira etiquetas do PJe, em vez de só copiar o nome para colar.
+- **Quadro "No PJe agora"** (`etiquetar.js`) no Acompanhamento › Etiquetas, na Triagem e no passo Etiquetas do Roteiro: lê as etiquetas que o processo tem agora no PJe (Reler), remove com × e inclui pelo campo com a lista do cadastro do gabinete. Toda gravação abre antes uma confirmação na própria tela (Confirmar | Cancelar) e mostra o resultado de cada etiqueta.
+- **Etiquetar N no PJe**: as sugeridas da triagem e as devidas pelo catálogo que faltam no PJe viram um botão que abre a mesma confirmação. "Copiar" continua.
+- **Gravação** (`etiquetar-fundo.js`, service worker) pela sessão do PJe aberta no Chrome, com as rotas do painel do usuário: acha o processo nas tarefas (`recuperarProcessosTarefaPendenteComCriterios`), lê o cadastro (`processoTags/todas`), inclui pelo nome (`processoTags/inserir`) e remove pelo código (`processoTags/remover`). Lista fechada de rotas; escrita nunca repetida sozinha; o resultado vem da releitura do processo.
+- **Limites**: só etiquetas que já existem no cadastro do gabinete (nome fora dele cria etiqueta nova: só o gestor, marcando a caixa própria); etiqueta posta pela automação do PJe não se remove por aqui; cada gravação fica no registro local `hero-etq-registro` (300 últimas, com quem, quando, processo e resultado). Lote (`hero-etq-lote`) pronto no service worker, só para o gestor, ainda sem tela.
+- [conferir no PJe real] o formato de `tagsProcessoList` (código da etiqueta e marca de automação) e a resposta do `inserir`; rotas conferidas no código do painel do PJe do TRF-3 em 12/12/2026.
+
 ## O que muda na 0.82 · prontuário no padrão do painel da Pauta
 O painel lateral passa a seguir o painel do processo da Pauta do Ex Officio (`gabinete.js › hpRender`; estilo no bloco 0.82 do fim de `hero-design.css`):
 - cabeçalho com a fase, o item e a sessão, o cartão do processo (número, classe, alertas, assunto, tipo de julgamento e partes), as etapas Minuta · Correção · Liberação (toque marca hoje) e quem minuta e quem corrige;

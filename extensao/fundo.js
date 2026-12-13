@@ -10,6 +10,7 @@ try { importScripts('etiquetas.js'); } catch (e) {}
 try { importScripts('autos-fundo.js'); } catch (e) {}
 try { importScripts('ronda-fundo.js'); } catch (e) {} /* 0.87.1: no pacote único; a ronda só roda para quem vê o Monitoramento */
 try { importScripts('acervo-pje-fundo.js'); } catch (e) {} /* 0.86.3 · acervo fonte pelo PJe; só no pacote do gestor */
+try { importScripts('etiquetar-fundo.js'); } catch (e) {} /* 0.90.0 · pôr e tirar etiquetas do PJe pela sessão do PJe */
 
 /* Depois de instalar ou atualizar a extensão, as abas do PJe já abertas ficam sem o leitor (o Chrome só o põe em páginas
    carregadas depois): injeta o conteudo-pje.js nelas, em todos os quadros, para o painel funcionar sem recarregar a página. */

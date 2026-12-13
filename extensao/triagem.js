@@ -7,7 +7,7 @@
    matéria e gestão) e o grupo "Registro da triagem (lote)" (proposta, grupo da matriz, situação atual, teor dos autos e peças com
    nota e trecho), gravado a partir dos lotes por scripts/triagem/ficha_lote.py.
    Grava só o que a pessoa mudou (POST /api/pauta?ficha=1 {cnj, campos}); o servidor recusa o que não é editável.
-   Daqui saem também: as etiquetas sugeridas para o PJe (copiar), a comparação do editor com a proposta e o precedente da
+   Daqui saem também: as etiquetas sugeridas para o PJe (copiar ou, desde a 0.90.0, etiquetar no PJe pelo etiquetar.js), a comparação do editor com a proposta e o precedente da
    triagem (aba Comparar) e, nos autos digitais, a leitura
    do painel esquerdo do PJe (autos.js: conferência das peças e preenchimento do prontuário). */
 (function () {
@@ -84,7 +84,7 @@ function campo(c) {
   if (tp === 'a') return '<label class="tr-f w' + (mud ? ' mud' : '') + '"><span>' + esc(rot) + '</span><textarea data-k="' + esc(id) + '" rows="3">' + esc(v) + '</textarea></label>';
   if (tp === 'e') {
     var sg = sugestoes();
-    return '<div class="tr-f w' + (mud ? ' mud' : '') + '"><span>' + esc(rot) + '</span><div class="tr-eq"><input type="text" data-k="' + esc(id) + '" value="' + esc(v) + '" placeholder="separe por vírgula"><button type="button" class="btn line" data-t="copia-etq">Copiar</button></div>' +
+    return '<div class="tr-f w' + (mud ? ' mud' : '') + '"><span>' + esc(rot) + '</span><div class="tr-eq"><input type="text" data-k="' + esc(id) + '" value="' + esc(v) + '" placeholder="separe por vírgula"><button type="button" class="btn line" data-t="copia-etq">Copiar</button>' + (window.MutaEtiquetar && S(V('triagem', 'Etiquetas sugeridas')) ? '<button type="button" class="btn line" data-etqpje-cnj="' + esc(T.cnj) + '" data-etqpje-inc="' + esc(JSON.stringify(S(V('triagem', 'Etiquetas sugeridas')).split(/\s*[;,|]\s*/).filter(Boolean))) + '" title="Incluir no PJe (confirma antes)">Etiquetar no PJe</button>' : '') + '</div>' +
       (sg.length ? '<div class="tr-sg">' + sg.map(function (x) { return '<button type="button" class="chip' + (x.tem ? ' tem' : '') + '" data-add="' + esc(x.e) + '" title="' + esc(x.por + (x.tem ? ' · já está no PJe' : '')) + '">' + (x.tem ? '✓ ' : '+ ') + esc(x.e) + '</button>'; }).join('') + '</div>' : '') +
       (etqPje().length ? '<p class="muted tr-pj">No PJe: ' + esc(etqPje().join(', ')) + '</p>' : '') + '</div>';
   }
@@ -165,7 +165,7 @@ function etiquetasDe(op, fo) {
     if (!sg.length && !L.length) return '';
     return '<section class="card pc-sec"><div class="pc-sh"><h3>Etiquetas sugeridas para o PJe</h3><small class="muted">nas regras do Caput</small></div>' +
       (sg.length ? '<div class="tr-sg">' + sg.map(function (x) { return '<button type="button" class="chip' + (x.tem ? ' tem' : '') + (L.some(function (e) { return N(e) === N(x.e); }) ? ' on' : '') + '" data-add="' + esc(x.e) + '" title="' + esc(x.por + (x.tem ? ' · o processo já tem' : '')) + '">+ ' + esc(x.e) + '</button>'; }).join('') + '</div>' : '') +
-      (L.length ? '<p class="tr-etq"><b>Escolhidas:</b> ' + esc(L.join('; ')) + ' <button type="button" class="lnk" data-etq-copia>Copiar</button></p>' : '<p class="muted">Clique numa etiqueta para incluir; "Copiar" leva ao PJe.</p>') + '</section>';
+      (L.length ? '<p class="tr-etq"><b>Escolhidas:</b> ' + esc(L.join('; ')) + ' <button type="button" class="lnk" data-etq-copia>Copiar</button>' + (window.MutaEtiquetar && br && br.chaveAtual() ? ' <button type="button" class="lnk" data-etqpje-cnj="' + esc(br.chaveAtual()) + '" data-etqpje-inc="' + esc(JSON.stringify(L)) + '" title="Incluir no PJe (confirma antes)">Etiquetar no PJe</button>' : '') + '</p>' : '<p class="muted">Clique numa etiqueta para incluir nas escolhidas; "Etiquetar no PJe" grava no processo, "Copiar" leva o texto.</p>') + '</section>';
   });
 }
 function registroDe(op, fo) {
