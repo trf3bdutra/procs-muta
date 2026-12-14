@@ -148,8 +148,11 @@ module.exports = async (req, res) => {
         const { dados, sha } = await ler(); dados.registros = dados.registros || [];
         const agora = new Date().toISOString(), mud = [];
         const por = new Map(); dados.registros.filter(t => !t.excluida && t.origemChave).forEach(t => por.set(t.origemChave, t));
+        /* limpeza de 14/12/2026 (pedido do gestor): o cartão limpo não volta sozinho enquanto a mesma origem seguir aberta */
+        const limpos = new Set(dados.registros.filter(t => t.excluida && t.limpeza && t.origemChave).map(t => t.origemChave));
         abertas.forEach((novo, chave) => {
           const t = por.get(chave);
+          if (!t && limpos.has(chave)) return;
           if (!t) {
             dados.registros.push(Object.assign({ id: 'pen-' + Date.now().toString(36) + Math.random().toString(36).slice(2, 6),
               creator: '', criadoEm: agora, _rev: 1, atualizadoEm: agora, atualizadoPor: '' }, novo, { stage: 'todo' }));
