@@ -2573,6 +2573,44 @@ html[data-theme=dark] #urg.urg-col .pc.ux{background:#132835!important;border-co
 :is(#pmono,#lst) tr.pm-pref>td:first-child{box-shadow:inset 3px 0 0 #c9a227}
 :is(#pmono,#lst) .pm-o.pf{background:#c9a227;color:#fff;border-color:#c9a227;font-weight:600}
 :is(#pmono,#lst) .pm-pfo{display:block;color:#7a5b00}
+/* percurso guiado · via monocrática (mesma tela do Mapa e regras do Caput) */
+#pmono .pp{margin:0 0 18px;padding:14px 16px 10px;border:1px solid var(--el);border-top:3px solid #3360b4;background:var(--ecd,#fff)}
+#pmono .pp-hd{display:flex;align-items:flex-start;gap:12px}
+#pmono .pp-hd>div{flex:1}
+#pmono .pp-k{margin:0;font:400 10px var(--emono);letter-spacing:.14em;text-transform:uppercase;color:#3360b4}
+#pmono .pp h3{margin:2px 0 0;font:600 20px var(--eser);color:var(--ei)}
+#pmono .pp h3 em{font:400 12px var(--emono);font-style:normal;color:#3360b4;margin-left:6px}
+#pmono .pp-sub{margin:2px 0 8px;font-size:13px;color:var(--em)}
+#pmono .pp-rota{display:flex;flex-wrap:wrap;align-items:center;gap:6px 6px;margin:4px 0 10px}
+#pmono .pp-ar{color:var(--em);font-style:normal}
+#pmono .pp-st{all:unset;cursor:pointer;display:inline-flex;align-items:center;gap:5px;padding:4px 10px;border:1px solid var(--el);border-left:3px solid #a17221;border-radius:14px;font-size:13px;color:var(--ei);background:var(--ew,#fff)}
+#pmono .pp-st.mo{border-left-color:#3360b4}
+#pmono .pp-st em{font-style:normal;font-weight:700;color:#a17221}
+#pmono .pp-st.mo em{color:#3360b4}
+#pmono .pp-st.on{box-shadow:inset 0 0 0 1px #3360b4;background:rgba(51,96,180,.07)}
+#pmono .pp-st:focus-visible{outline:2px solid var(--eg)}
+#pmono .pp-t{display:inline-block;min-width:14px;padding:0 3px;border-radius:3px;background:#173f3d;color:#fff;font:700 10px/15px var(--emono);text-align:center}
+#pmono .pp-tabs{display:flex;flex-wrap:wrap;gap:0 4px;border-bottom:1px solid var(--el);margin:0 0 10px}
+#pmono .pp-tabs button{all:unset;cursor:pointer;padding:6px 12px;font:400 11px var(--emono);letter-spacing:.08em;text-transform:uppercase;color:var(--em);border-bottom:2px solid transparent;margin-bottom:-1px}
+#pmono .pp-tabs button[aria-selected="true"]{color:var(--ei);border-bottom-color:#3360b4}
+#pmono .pp-tabs small{color:#3360b4;margin-left:3px}
+#pmono .pp-bar{display:flex;gap:8px;align-items:center;margin:0 0 8px;flex-wrap:wrap}
+#pmono .pp-q{flex:1;min-width:220px;padding:7px 10px;border:1px solid var(--el);font:inherit;background:var(--ew,#fff);color:var(--ei)}
+#pmono .pp-tb{width:100%;border-collapse:collapse;font-size:13px}
+#pmono .pp-tb th{text-align:left;font:400 10px var(--emono);letter-spacing:.1em;text-transform:uppercase;color:var(--em);padding:6px 8px;border-bottom:1px solid var(--el)}
+#pmono .pp-tb td{padding:7px 8px;border-bottom:1px solid var(--el);vertical-align:top}
+#pmono .pp-tb td small{display:block;color:var(--em)}
+#pmono .pp-tf{display:block;padding-left:8px;border-left:3px solid #a17221;color:#a17221}
+#pmono .pp-tf.mo{border-left-color:#3360b4;color:#3360b4}
+#pmono .pp-d{text-align:right;font:600 12px var(--emono);color:var(--em);white-space:nowrap}
+#pmono .pp-d.al{color:#a5402f}
+#pmono .pp-et{display:inline-block;margin:0 4px 4px 0;padding:1px 6px;border:1px solid #e0d6bb;background:#f5efd9;color:#645530;font-size:11.5px}
+#pmono .pp-pn{display:inline-block;margin:0 4px 4px 0;padding:1px 6px;border:1px solid #3360b4;color:#3360b4;font:400 10.5px var(--emono)}
+#pmono .pp-pn.pf{border-color:#c9a227;background:#c9a227;color:#fff}
+#pmono .pp-pr{display:inline-block;margin-left:4px;padding:0 4px;background:#a5402f;color:#fff;font:700 10px/15px var(--emono)}
+#pmono .pp-pr.sg{background:#173f3d}
+#pmono .pp-mais{margin:8px 0 0}
+#pmono .pp-rg{max-height:none}
 </style>
 </head>
 <body>
@@ -4308,8 +4346,8 @@ function pmFiltra(I,semBloco){var q=nq(PMS.q);return I.filter(function(x){var pj
 function pmPintar(MO){var box=$('#pmono'),vp=$('#v-pauta');if(!box)return;var P=S.painel;if(!MO||!P||!(P.itens||[]).length){box.hidden=true;if(vp)vp.classList.remove('pm-on');return;}box.hidden=false;
   var I=P.itens,nreg=((S.doc&&S.doc.itens)||[]).length;if(vp)vp.classList.toggle('pm-on',PMS.aba!=='reg');
   var abas=PM_ABAS.map(function(a){var n=a[0]==='reg'?nreg:I.filter(function(x){return x.aba===a[0]&&x.etapa!=='Assinada';}).length;return '<button type="button" role="tab" data-pm-aba="'+a[0]+'" aria-selected="'+(PMS.aba===a[0])+'">'+a[1]+' <small>'+n+'</small></button>';}).join('');
-  var h='<div class="pm-abas" role="tablist">'+abas+'</div>';
-  if(PMS.aba==='reg'){box.innerHTML=h;return;}
+  var h=pmPercurso()+'<div class="pm-abas" role="tablist">'+abas+'</div>';
+  if(PMS.aba==='reg'){box.innerHTML=h;pmRgMontar();return;}
   var A=I.filter(function(x){return x.aba===PMS.aba;}),cont={};PM_ET.forEach(function(e){cont[e]=pmFiltra(A.map(function(x){return x;}),false).filter(function(x){return x.etapa===e;}).length;});
   var nomes={};I.forEach(function(x){if(x.servidor)nomes[x.servidor]=1;});(S.eq||[]).forEach(function(n){if(n)nomes[n]=1;});
   var opt=function(v,t,cur){return '<option value="'+esc(v)+'"'+(v===cur?' selected':'')+'>'+esc(t)+'</option>';};
@@ -4323,7 +4361,7 @@ function pmPintar(MO){var box=$('#pmono'),vp=$('#v-pauta');if(!box)return;var P=
   var pfBt=npf?'<button type="button" class="b pm-pfb" data-pm-pref aria-pressed="'+!!PMS.pref+'" title="Casos preferenciais da triagem de monocrática dos conselhos profissionais, em qualquer situação no PJe">★ Preferenciais <small>'+npf+'</small></button>':'';
   var bar='<div class="pm-bar">'+pfBt+pjeSel+etSel+hpSel+rsSel+ctSel+grSel+(PMS.bloco?'<button type="button" class="b pm-blk" data-pm-bloco="" title="Tirar o filtro do bloco">'+esc(PMS.bloco)+' ×</button>':'')+
     '<input type="search" class="pm-q" placeholder="Buscar processo, matéria, precedente…" value="'+esc(PMS.q)+'"><span class="seg pm-modo"><button type="button" data-pm-modo="lista" aria-pressed="'+(PMS.modo==='lista')+'">Lista</button><button type="button" data-pm-modo="matriz" aria-pressed="'+(PMS.modo==='matriz')+'">Matriz</button></span></div>';
-  box.innerHTML=h+pmGuia()+bar;var lst=$('#lst');if(lst){lst.className='lst cards pm-lst';lst.innerHTML=PMS.modo==='matriz'?pmMatriz(A):pmLista(pmFiltra(A,false));}}
+  box.innerHTML=h+pmGuia()+bar;pmRgMontar();var lst=$('#lst');if(lst){lst.className='lst cards pm-lst';lst.innerHTML=PMS.modo==='matriz'?pmMatriz(A):pmLista(pmFiltra(A,false));}}
 function pmLista(L){if(!L.length)return '<div class="empty">Nenhum processo com esses filtros.</div>';var CO={Alta:0,'Média':1,Baixa:2},chave={bloco:function(x){return x.bloco;},resp:function(x){return x.servidor||'Sem responsável';},etapa:function(x){return x.etapa;}}[PMS.gr];
   L=L.slice().sort(function(a,b){return (b.preferencial?1:0)-(a.preferencial?1:0)||(CO[a.certeza]!=null?CO[a.certeza]:3)-(CO[b.certeza]!=null?CO[b.certeza]:3)||String(a.desde||'9').localeCompare(String(b.desde||'9'));});
   if(!chave)return L.map(pmCartao).join('');
@@ -4382,6 +4420,47 @@ document.addEventListener('input',function(e){if(!(e.target.classList&&e.target.
 document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('#lst .pm-it');if(!a||e.target.closest('button,input,select,textarea,a,label,summary,details'))return;
   var k=a.getAttribute('data-k');if(typeof lista==='function'&&lista().some(function(i){return dg(i.cnj)===k;}))return;
   e.stopImmediatePropagation();if(window.CMTUniversal)CMTUniversal.abrir(a.getAttribute('data-pm-cnj'),{modo:'pro'});},true);
+/* Percurso guiado · Via monocrática (14/12/2026, pedido do gestor): a mesma tela do Mapa e regras do Caput, no alto do Controle de decisões.
+   O caminho Recebidos → Triagem de Gabinete → Analisar → Minutar → Revisar → Assinar com a contagem do acervo (selo T: tarefa do escopo da
+   triagem); em abas, as regras que valem para a via (Destino provável, Monocrática · art. 932, Pronunciamentos e pendências, as mesmas
+   Regras gerais do Caput, só leitura) e os processos do percurso, com dias na tarefa, etiquetas e a situação no painel desta página
+   (aba, hipótese, etapa, preferencial). Clicar numa tarefa filtra os processos; o número abre o prontuário. */
+var PMP={tab:'',est:'',q:'',ord:'dias',rows:null,lendo:false,lim:150};
+var PMP_TABS=[['destino','Destino provável'],['art932','Monocrática · art. 932'],['pronunciamento','Pronunciamentos e pendências'],['procs','Processos']];
+function pmDias(d){if(!d)return null;var t=Date.parse(d+'T12:00:00');return isNaN(t)?null:Math.max(0,Math.floor((Date.now()-t)/864e5));}
+function pmPercurso(){var P=S.painel&&S.painel.percurso;if(!P||!P.est)return '';
+  var rota=P.est.map(function(e,i){return (i?'<i class="pp-ar" aria-hidden="true">→</i>':'')+'<button type="button" class="pp-st'+(PMP.est===e.id?' on':'')+(i<3?' en':' mo')+'" data-pmp-est="'+e.id+'" aria-pressed="'+(PMP.est===e.id)+'" title="Ver os processos em '+esc(e.nome)+'">'+esc(e.nome)+' <em>'+Number(e.n).toLocaleString('pt-BR')+'</em>'+(e.t?' <span class="pp-t" title="Entra na triagem (escopo da triagem)">T</span>':'')+'</button>';}).join('');
+  var tabs=PMP_TABS.map(function(t){return '<button type="button" role="tab" data-pmp-tab="'+t[0]+'" aria-selected="'+(PMP.tab===t[0])+'">'+t[1]+(t[0]==='procs'?' <small>'+Number(P.total).toLocaleString('pt-BR')+'</small>':'')+'</button>';}).join('');
+  var corpo='';if(PMP.tab==='procs')corpo=pmPcLista();else if(PMP.tab)corpo='<div id="pm-rg" class="pp-rg"><p class="pm-d">Carregando as regras…</p></div>';
+  return '<section class="pp" aria-label="Percurso guiado da via monocrática"><div class="pp-hd"><div><p class="pp-k">Percurso guiado</p><h3>Via monocrática <em>'+Number(P.total).toLocaleString('pt-BR')+' no percurso</em></h3><p class="pp-sub">Da triagem à assinatura da decisão singular (art. 932).</p></div>'+
+    ((PMP.est||PMP.tab)?'<button type="button" class="b pp-lp" data-pmp-limpa>× Limpar</button>':'')+'</div><div class="pp-rota">'+rota+'</div><div class="pp-tabs" role="tablist">'+tabs+'</div>'+corpo+'</section>';}
+function pmPcLista(){if(!PMP.rows){if(!PMP.lendo){PMP.lendo=true;api('/api/pauta?mono=1&percurso=1').then(function(d){PMP.rows=(d&&d.percurso)||[];PMP.lendo=false;pmPintar(true);}).catch(function(e){PMP.lendo=false;PMP.rows=[];toast('Não li os processos do percurso: '+(e.message||e.erro||'erro'));});}return '<p class="pm-d pp-ld">Lendo os processos do percurso…</p>';}
+  var I={};((S.painel||{}).itens||[]).forEach(function(x){I[dg(x.cnj)]=x;});var q=nq(PMP.q);
+  var L=PMP.rows.filter(function(r){return (!PMP.est||r.est===PMP.est)&&(!q||nq(r.cnj+' '+r.classe+' '+r.assunto+' '+r.tarefa+' '+r.etq.join(' ')).indexOf(q)>=0);});
+  L.forEach(function(r){r.d=pmDias(r.desde);});
+  L.sort(PMP.ord==='dias'?function(a,b){return (b.d==null?-1:b.d)-(a.d==null?-1:a.d);}:PMP.ord==='menos'?function(a,b){return (a.d==null?1e9:a.d)-(b.d==null?1e9:b.d);}:function(a,b){return (I[dg(b.cnj)]?1:0)-(I[dg(a.cnj)]?1:0)||(b.d||0)-(a.d||0);});
+  var opt=function(v,t){return '<option value="'+v+'"'+(PMS&&PMP.ord===v?' selected':'')+'>'+t+'</option>';};
+  var cab='<div class="pp-bar"><input type="search" class="pp-q" placeholder="Filtrar por número, classe, assunto, tarefa ou etiqueta" value="'+esc(PMP.q)+'"><select class="pm-sel pp-ord" aria-label="Ordem">'+opt('dias','mais tempo na tarefa')+opt('menos','menos tempo na tarefa')+opt('painel','primeiro os do painel')+'</select><small class="pm-d">'+L.length+' processo'+(L.length===1?'':'s')+'</small></div>';
+  if(!L.length)return cab+'<div class="empty">Nenhum processo com esse filtro.</div>';
+  var lin=L.slice(0,PMP.lim).map(function(r){var x=I[dg(r.cnj)],h=x&&x.hip&&PM_HIP[x.hip];
+    var pn=x?'<span class="pp-pn'+(x.preferencial?' pf':'')+'" title="No painel desta página">'+(x.preferencial?'★ ':'')+esc({agravo:'Agravos',apelacao:'Apelações',triagem:'Triagem'}[x.aba]||'')+(h?' · '+x.hip+' '+esc(h.t):'')+' · '+esc(x.etapa)+(x.servidor?' · '+esc(x.servidor):'')+'</span>':'';
+    var et=r.etq.slice(0,3).map(function(t){return '<span class="pp-et">'+esc(t)+'</span>';}).join('')+(r.etq.length>3?'<small class="pm-d">+'+(r.etq.length-3)+'</small>':'');
+    return '<tr><td><button type="button" class="pm-cnj" data-pm-pro="'+esc(r.cnj)+'" title="Abrir o prontuário">'+esc(r.cnj)+'</button>'+(r.prior?'<span class="pp-pr" title="Prioridade">P</span>':'')+(r.sigilo?'<span class="pp-pr sg" title="'+esc(r.sigilo)+'">S</span>':'')+'</td><td><b>'+esc(r.classe)+'</b><small>'+esc(r.assunto)+'</small></td><td><span class="pp-tf '+(['rec_unid','triagem','analisar'].indexOf(r.est)>=0?'en':'mo')+'">'+esc(r.tarefa)+'</span></td><td class="pp-d'+(r.d>180?' al':'')+'">'+(r.d==null?'—':r.d.toLocaleString('pt-BR'))+'</td><td>'+pn+et+'</td></tr>';}).join('');
+  return cab+'<div class="pm-tw"><table class="pp-tb"><thead><tr><th>Processo</th><th>Classe · assunto</th><th>Tarefa</th><th>Dias</th><th>Painel e etiquetas</th></tr></thead><tbody>'+lin+'</tbody></table></div>'+(L.length>PMP.lim?'<button type="button" class="b pp-mais" data-pmp-mais>Mostrar mais '+Math.min(150,L.length-PMP.lim)+' de '+(L.length-PMP.lim)+'</button>':'');}
+var PMP_RG=null;
+function pmRgMontar(){var el=document.getElementById('pm-rg');if(!el||!PMP.tab||PMP.tab==='procs')return;
+  var vai=function(){try{window.CMTRegrasGerais.embutir(el,{pagina:'triagem',aba:PMP.tab,abas:[PMP.tab],integrada:true});}catch(e){el.innerHTML='<p class="pm-d">Não consegui abrir as regras: '+esc(e.message||e)+'</p>';}};
+  if(window.CMTRegrasGerais)return vai();
+  if(!PMP_RG){PMP_RG=document.createElement('script');PMP_RG.src='/caput/assets/js/regras-gerais.js';document.head.appendChild(PMP_RG);}
+  PMP_RG.addEventListener('load',function(){if(document.getElementById('pm-rg'))pmRgMontar();});}
+document.addEventListener('click',function(e){var t=e.target.closest&&e.target.closest('#pmono [data-pmp-est],#pmono [data-pmp-tab],#pmono [data-pmp-limpa],#pmono [data-pmp-mais]');if(!t)return;
+  if(t.hasAttribute('data-pmp-est')){var v=t.getAttribute('data-pmp-est');PMP.est=PMP.est===v?'':v;PMP.tab='procs';PMP.lim=150;}
+  else if(t.hasAttribute('data-pmp-tab')){var a=t.getAttribute('data-pmp-tab');PMP.tab=PMP.tab===a?'':a;PMP.lim=150;}
+  else if(t.hasAttribute('data-pmp-limpa')){PMP.tab='';PMP.est='';PMP.q='';}
+  else if(t.hasAttribute('data-pmp-mais'))PMP.lim+=150;
+  pmPintar(true);});
+document.addEventListener('input',function(e){if(!e.target.matches||!e.target.matches('#pmono .pp-q'))return;PMP.q=e.target.value;PMP.lim=150;var pos=e.target.selectionStart;pmPintar(true);var n=document.querySelector('#pmono .pp-q');if(n){n.focus();try{n.setSelectionRange(pos,pos);}catch(x){}}});
+document.addEventListener('change',function(e){if(!e.target.matches||!e.target.matches('#pmono .pp-ord'))return;PMP.ord=e.target.value;pmPintar(true);});
 /* painel superior da pauta: título da sessão, marcos ligados pelo trilho (feito · hoje · próximo · futuro) e o progresso */
 var TRI={pautarAte:'<path d="M5 21V4h11l-2 4 2 4H5"/>',inicioPreparacao:'<rect x="6" y="4" width="12" height="17" rx="2"/><path d="M9 3h6v3H9zM9 12h6M9 16h4"/>',
   entregaMinutas:'<path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 14l2 2 4-4"/>',liberacao:'<rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 7.5-2"/>',

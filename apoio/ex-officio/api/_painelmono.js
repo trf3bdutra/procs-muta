@@ -114,6 +114,23 @@ async function ler(L, registros, base) {
   } catch (e) { tg = {}; }
   const conselhos = await L.lerGrande(CONS).then(o => (JSON.parse(o.txt).itens || [])).catch(() => []);
   const preferenciais = await L.lerGrande(PREF).then(o => (JSON.parse(o.txt).itens || [])).catch(() => []);
-  return montar({ fila, registros, base, tg, conselhos, preferenciais });
+  const escopo = await L.lerGrande('apoio/regras/escopo-triagem.json').then(o => (JSON.parse(o.txt).triar || []).map(x => x.tarefa || x[0] || '')).catch(() => []);
+  return Object.assign(montar({ fila, registros, base, tg, conselhos, preferenciais }), { percurso: percurso(base, escopo) });
 }
-module.exports = { ler, montar, etapa, aba, certeza, hipotese };
+/* Percurso guiado · Via monocrática (o mesmo do Mapa e regras do Caput, apoio/enciclopedia.json › mapaFluxos):
+   Recebidos da unidade → Triagem de Gabinete → Analisar tipo de decisão → Minutar → Revisar → Assinar, com a contagem do acervo
+   (acervo/fonte.json, tarefa atual) e o selo T nas tarefas do escopo da triagem (apoio/regras/escopo-triagem.json). */
+const VIA = [['rec_unid', 'Recebidos da unidade', /^recebidos da unidade/], ['triagem', 'Triagem de Gabinete', /^triagem de gabinete/], ['analisar', 'Analisar tipo de decisão', /^analisar tipo de decis/],
+  ['minutar', 'Minutar ato judicial', /^minutar ato judicial$/], ['revisar', 'Revisar ato judicial', /^revisar ato judicial$/], ['assinar', 'Assinar ato judicial', /^assinar ato judicial$/]];
+const estDe = t => { const n = String(t || '').trim().toLowerCase(); const v = VIA.find(x => x[2].test(n)); return v ? v[0] : ''; };
+function percurso(base, escopo) {
+  const c = {}; Object.values(base || {}).forEach(b => { const e = estDe(b.tarefa); if (e) c[e] = (c[e] || 0) + 1; });
+  const tri = (escopo || []).map(estDe).filter(Boolean);
+  const est = VIA.map(v => ({ id: v[0], nome: v[1], n: c[v[0]] || 0, t: tri.indexOf(v[0]) >= 0 }));
+  return { est, total: est.reduce((a, x) => a + x.n, 0) };
+}
+function percursoLista(base) {
+  return Object.values(base || {}).map(b => ({ b, e: estDe(b.tarefa) })).filter(x => x.e).map(({ b, e }) => ({ cnj: b.cnj, classe: b.classe || '', assunto: b.assunto || '', tarefa: b.tarefa, est: e,
+    desde: b.desde || '', etq: String(b.etiquetas || '').split(/\s*[,;|]\s*/).filter(Boolean), sigilo: b.sigilo || '', prior: /^(sim|s)$/i.test(String(b.prioridade || '')) }));
+}
+module.exports = { ler, montar, etapa, aba, certeza, hipotese, percurso, percursoLista, estDe };

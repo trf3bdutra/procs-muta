@@ -66,3 +66,13 @@ test('casos preferenciais dos conselhos entram sempre e vêm marcados', () => {
   assert.match(h, /data-pm-pref/); assert.match(h, /tr\.pm-pref/);
   assert.match(h, /function msitBarra\(/);
 });
+
+test('percurso guiado da via monocrática: contagem por tarefa e selo T', () => {
+  const base = { a: { cnj: 'a', tarefa: 'Triagem de Gabinete' }, b: { cnj: 'b', tarefa: 'Minutar ato judicial', etiquetas: '1ª Seção, PAD' }, c: { cnj: 'c', tarefa: 'Assinar ato judicial' }, d: { cnj: 'd', tarefa: '[Sessão] Aptos para julgamento' } };
+  const p = P.percurso(base, ['Triagem de Gabinete', 'Minutar ato judicial']);
+  assert.equal(p.total, 3);
+  assert.deepEqual(p.est.map(e => [e.id, e.n, e.t]), [['rec_unid', 0, false], ['triagem', 1, true], ['analisar', 0, false], ['minutar', 1, true], ['revisar', 0, false], ['assinar', 1, false]]);
+  const l = P.percursoLista(base); assert.equal(l.length, 3); assert.deepEqual(l.find(x => x.cnj === 'b').etq, ['1ª Seção', 'PAD']);
+  const h = fs.readFileSync(path.resolve(__dirname, '../index.html'), 'utf8');
+  assert.match(h, /function pmPercurso\(\)/); assert.match(h, /\/caput\/assets\/js\/regras-gerais\.js/);
+});

@@ -30,7 +30,7 @@ async function acervo() {
       const et = String(r.Etiquetas || r.etiquetas || ''), u = et.split(/[;,|]/).map(s => s.trim()).filter(s => URG.test(s))[0] || '';
       const b = { cnj, assunto: r.Assunto || r.Assunto_Principal || r.assunto_judicial || '', classe: r.classe_judicial || r.Classe || '',
         partes: [r.polo_ativo || r.Polo_Ativo, r.polo_passivo || r.Polo_Passivo].filter(Boolean).join(' x '), tarefa: r.tarefa_atual || '',
-        desde: iso(r.data_entrada_tarefa), prioridade: r.prioridade || '', urgAuto: u, sigilo: sigiloDe(r) };
+        desde: iso(r.data_entrada_tarefa), prioridade: r.prioridade || '', urgAuto: u, sigilo: sigiloDe(r), etiquetas: et };
       BASE[dg(cnj)] = b;
       if (u && b.tarefa && !FORA.test(b.tarefa)) SUG.push(b);
     });
@@ -98,6 +98,7 @@ module.exports = async (req, res, u) => {
     if (req.method === 'GET') {
       const [A, { doc }, urgAnt] = await Promise.all([acervo(), FICHA.lerOpLeitura(), require('./_urgbase').anteriores().catch(() => new Set())]);
       const registros = doc.registros || [];
+      if (req.query.percurso) return res.status(200).json({ mono: true, percurso: require('./_painelmono').percursoLista(A.base) }); /* lista do percurso guiado, pedida só quando a aba Processos abre */
       if (req.query.integracao) {
         const itens = registros.filter(r => (r.producao || {}).Destino === 'Monocrática')
           .map(r => itemIntegracao(r, A.base[dg(r.processo)] || {}));
