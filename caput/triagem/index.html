@@ -1516,7 +1516,7 @@ td.as-n{white-space:normal;min-width:240px;max-width:340px}
   <div>
     <p class="k">Caput · Coordenação › Equipe</p>
     <h1>Competências da equipe</h1>
-    <p class="s">Especialidade, preferências e matérias evitadas indicadas pela chefia, ao lado da experiência das pautas do procs-muta e do histórico de produção (27/04 a 13/11/2026).</p>
+    <p class="s">Especialidade, preferências e matérias evitadas indicadas pela chefia, ao lado da experiência registrada nas pautas, nas decisões do Ex Officio e no histórico de produção.</p>
   </div>
   <label class="ck hist" title="Pautas de 27/04 a 13/11/2026 do OneDrive (Historico_por_Servidor.xlsx): redator e conferente por processo. Fonte complementar."><input type="checkbox" id="incl-hist" checked> Incluir histórico de produção</label>
   <div class="papel" role="radiogroup" aria-label="Papel no histórico"><span>Ver como</span><button type="button" data-papel="s" aria-pressed="true">Redator</button><button type="button" data-papel="c" aria-pressed="false">Corretor</button></div>
@@ -1561,7 +1561,7 @@ td.as-n{white-space:normal;min-width:240px;max-width:340px}
     <div class="ctl">
       <div class="seg" role="group" aria-label="Agrupar"><span class="lb">Agrupar</span><button type="button" data-pr-grupo="pauta" aria-pressed="true">Por pauta</button><button type="button" data-pr-grupo="mes" aria-pressed="false">Por mês</button></div>
       <div class="seg" role="group" aria-label="Medida"><span class="lb">Medir em</span><button type="button" data-pr-med="n" aria-pressed="true">Minutas</button><button type="button" data-pr-med="p" aria-pressed="false" title="tipo × complexidade Ω/Α/Σ, com os pesos de apoio/regras/produtividade.json">Pontos</button></div>
-      <label class="ck"><input type="checkbox" id="pr-fut"> Incluir pautas futuras (30/11 e 07/12)</label>
+      <label class="ck"><input type="checkbox" id="pr-fut" checked> Incluir entregas de pautas futuras</label>
     </div>
     <div class="kpis" id="pr-kpis" style="margin-bottom:14px"></div>
     <div class="card"><div class="flh"><div><h3>Evolução por servidor</h3><p class="nota" style="margin:0">Clique num nome para pôr ou tirar a linha. Passe o mouse no gráfico para ver os números de cada pauta.</p></div></div>
@@ -1623,7 +1623,9 @@ window.CMTCompApp=function(document,window,location){
     if(!noCaput)return snap;
     aviso('Lendo a equipe, as regras e o histórico no procs-muta…');
     var w=await esperar();if(!w){aviso('O motor do Caput não respondeu. Recarregue a página.');return snap;}
-    try{var S=w.CMTSessao.estado(),mat=JSON.parse(await w.ProcsMuta.ler('apoio/equipe-matriz.json')),prod=null;
+    try{var S=w.CMTSessao.estado(),mat=await w.CMTSessao.atualizarMatriz(),prod=null;
+      if (!mat || !mat.tipos) throw Error('Histórico indisponível. Atualize a página.');
+      window.parent.CMTCaput.perfis(mat);
       try{prod=JSON.parse(await w.ProcsMuta.ler('apoio/regras/produtividade.json'));}catch(e){}
       if(!S.desig)S.desig={ordem:[],on:{},rows:{}};S.desig.rows=S.desig.rows||{};
       return {vivo:w,matriz:mat,prod:prod,desig:S.desig,
@@ -1686,7 +1688,7 @@ window.CMTCompApp=function(document,window,location){
     var h='<div class="card"><div class="ph"><span class="av">'+esc(ini(m.nome))+'</span><div><h2>'+esc(m.nome)+'</h2><span class="meta">'+esc([m.cargo||'sem cargo informado',m.papel==='assessoria'?'Assessoria':'Equipe'].join(' · '))+'</span></div><div class="pills">'+pl+'</div></div>'+(m.nota?'<p class="nota">'+esc(m.nota)+'</p>':'')+'</div>';
     if(x){var tp=TIPOS.filter(function(t){return x.tipos[t];}).sort(function(a,b){return x.tipos[b]-x.tipos[a];});
       var sec=Object.keys(x.secoes).filter(function(s){return s!=='sem seção';}).sort(function(a,b){return x.secoes[b]-x.secoes[a];});
-      h+='<div class="kpis"><div class="kpi"><b>'+nf(x.total)+'</b><span>minutas (pautas e histórico)</span></div><div class="kpi"><b>'+esc(CURTO[tp[0]]||'—')+'</b><span>tipo mais frequente</span></div><div class="kpi"><b>'+esc(sec[0]||'—')+'</b><span>seção principal</span></div><div class="kpi"><b>'+nf(x.correcoes||0)+'</b><span>correções no histórico</span></div></div>';}
+      h+='<div class="kpis"><div class="kpi"><b>'+nf(x.total)+'</b><span>minutas entregues</span></div><div class="kpi"><b>'+esc(CURTO[tp[0]]||'—')+'</b><span>tipo mais frequente</span></div><div class="kpi"><b>'+esc(sec[0]||'—')+'</b><span>seção principal</span></div><div class="kpi"><b>'+nf(x.correcoes||0)+'</b><span>correções registradas</span></div></div>';}
     h+='<div class="card"><h3>Competências indicadas pela chefia</h3><div class="comp">'+
       caixa(m,'exp','Especialidade','O que faz bem. Soma pontos na designação.')+
       caixa(m,'pref','Prefere','Matérias ou seções que gosta de minutar.')+
@@ -1705,7 +1707,7 @@ window.CMTCompApp=function(document,window,location){
 
   var RAMO_C={'DIREITO PREVIDENCIÁRIO':'Previdenciário','DIREITO ADMINISTRATIVO E OUTRAS MATÉRIAS DE DIREITO PÚBLICO':'Administrativo','DIREITO TRIBUTÁRIO':'Tributário','DIREITO À EDUCAÇÃO':'Educação','DIREITO CIVIL':'Civil','DIREITO ASSISTENCIAL':'Assistencial','DIREITO DA SAÚDE':'Saúde','DIREITO DO CONSUMIDOR':'Consumidor','DIREITO PROCESSUAL CIVIL E DO TRABALHO':'Processual civil','DIREITO AMBIENTAL':'Ambiental','DIREITO INTERNACIONAL':'Internacional','DIREITO DO TRABALHO':'Trabalho'};
   var rc=function(r){return r?(RAMO_C[r]||r.replace(/^DIREITO (DO |DA |DE |À )?/i,'').toLowerCase().replace(/^./,function(c){return c.toUpperCase();})):'';};
-  var MINT=(D.matriz.minutas||[]).map(function(r){return {red:r[0],cor:r[5]||'',tipo:r[1],secao:r[2]||'sem seção',ramo:rc(r[3])||'sem ramo',assunto:r[4]||'sem assunto',h:r[6]===1,ses:r[7]||'',dm:r[8]||'',proc:r[9]||'',cx:r[10]||1};});
+  var MINT=(D.matriz.minutas||[]).map(function(r){return {red:r[0],cor:r[5]||'',tipo:r[1],secao:r[2]||'sem seção',ramo:rc(r[3])||'sem ramo',assunto:r[4]||'sem assunto',h:r[6]===1,ses:r[7]||'',dm:r[8]||'',dc:r[11]||'',proc:r[9]||'',cx:r[10]||1};});
   var INCL_H=true, MIN0=MINT;
   var PAPEL='s', MIN=[];
   function aplicaPapel(){MIN0=INCL_H?MINT:MINT.filter(function(x){return !x.h;});MIN=MIN0.map(function(x){return Object.assign({},x,{s:PAPEL==='c'?x.cor:x.red});}).filter(function(x){return x.s&&!oculto(x.s);});
@@ -1743,7 +1745,7 @@ window.CMTCompApp=function(document,window,location){
       h+='<tr><td><b>Total</b></td>'+C.map(function(c){return '<td class="tot">'+nf(cat[c])+'</td>';}).join('')+'<td class="tot">'+nf(L.length)+'</td><td></td></tr>';
     }
     document.getElementById('tabela').innerHTML=L.length?h+'</tbody>':'<tbody><tr><td class="vazio" style="padding:16px">Nenhuma minuta com esses filtros.</td></tr></tbody>';
-    document.getElementById('leg-fonte').textContent='Pautas do Caput, Controle de Pauta, pautas arquivadas e ficha'+(INCL_H?', mais o histórico de produção (14 pautas de 27/04 a 13/11).':'.')+' Seção inferida pelo assunto quando o processo saiu do acervo; ramo pela tabela de assuntos do CNJ.';
+    document.getElementById('leg-fonte').textContent='Entregas datadas das pautas e decisões do Ex Officio'+(INCL_H?', mais o histórico de produção (14 pautas de 27/04 a 13/11).':'.')+' Seção inferida pelo assunto quando o processo saiu do acervo; ramo pela tabela de assuntos do CNJ.';
   }
 
   /* ---------- Mapa: fluxo (sankey) e árvore de competências ---------- */
@@ -1840,7 +1842,7 @@ window.CMTCompApp=function(document,window,location){
       return p?{nome:m.nome,p:Math.round(p*100)/100,h:h,w:w}:null;}).filter(Boolean).sort(function(a,b){return b.p-a.p||b.h-a.h||a.nome.localeCompare(b.nome,'pt-BR');});}
   var RK={busca:'',secao:'',ramo:'',div:false,sem:false};
   function ranking(){
-    var info={};MIN0.forEach(function(x){if(x.assunto==='sem assunto')return;var i=info[x.assunto]=info[x.assunto]||{n:0,sec:{},ram:{}};i.n++;i.sec[x.secao]=(i.sec[x.secao]||0)+1;i.ram[x.ramo]=(i.ram[x.ramo]||0)+1;});
+    var info={};MIN.forEach(function(x){if(x.assunto==='sem assunto')return;var i=info[x.assunto]=info[x.assunto]||{n:0,sec:{},ram:{}};i.n++;i.sec[x.secao]=(i.sec[x.secao]||0)+1;i.ram[x.ramo]=(i.ram[x.ramo]||0)+1;});
     Object.keys(DG.rows||{}).forEach(function(k){var c=k.split(':')[0],r=DG.rows[k];if(!CRIT_R[c]||!r.cap||/;/.test(r.cap))return;if(!Object.keys(info).some(function(a){return NK(a)===NK(r.cap);}))info[r.cap]={n:0,sec:{},ram:{}};});
     var top=function(o){return Object.keys(o).sort(function(a,b){return o[b]-o[a];})[0]||'—';};
     var A=Object.keys(info).map(function(a){var i=info[a];return {a:a,n:i.n,sec:top(i.sec),ram:top(i.ram),rd:rankDe(a,'d'),rc:rankDe(a,'c'),gd:regra(a,'d'),gc:regra(a,'c'),esp:EQ.filter(function(m){return casa(m.exp,a);}).length};});
@@ -1861,21 +1863,21 @@ window.CMTCompApp=function(document,window,location){
   }
 
   /* ---------- Produção: comparativo no tempo ---------- */
-  var HOJE=new Date().toISOString().slice(0,10);
-  var PR={grupo:'pauta',medida:'n',futuras:false,sel:null};
+  var HOJE=new Date().toLocaleDateString('sv-SE',{timeZone:'America/Cuiaba'});
+  var PR={grupo:'pauta',medida:'n',futuras:true,sel:null};
   var PP=(D.prod&&D.prod.pesos)||{}, pn=function(k,d){var v=Number(PP[k]);return isFinite(v)&&PP[k]!==''&&PP[k]!=null?v:d;};
   var PESO={'Embargos de declaração':pn('ed',0.5),'Agravo interno':pn('ed',0.5),'Decisão monocrática':pn('mono',1)}, PVOTO=pn('voto',1), PCX={1:pn('cx1',1),2:pn('cx2',2),3:pn('cx3',3),4:pn('cx4',4)};
   var CXR={1:'Ω',2:'Α',3:'Σ',4:'Ψ'};
   var pv=function(v){return String(Math.round(v*100)/100).replace('.',',');};
   var PAL=['#2f6db3','#c0612b','#2e8a57','#8c4bb0','#b8962e','#c23d5c','#3a9aa8','#6b7a2a','#7a5230','#5a6fd6','#a0527a','#4f8f3a'];
   var MES=['jan','fev','mar','abr','mai','jun','jul','ago','set','out','nov','dez'];
-  function rotPer(p){if(PR.grupo==='mes'){return MES[+p.slice(5,7)-1]+'/'+p.slice(2,4);}return p.slice(8,10)+'/'+p.slice(5,7);}
+  function rotPer(p){if(p==='0000')return 'Decisões';if(PR.grupo==='mes'){return MES[+p.slice(5,7)-1]+'/'+p.slice(2,4);}return p.slice(8,10)+'/'+p.slice(5,7);}
   function producao(){if(!document.getElementById('v-matriz').hidden)matriz();
     var med=PAPEL==='c'?'n':PR.medida;
     document.querySelectorAll('[data-pr-grupo]').forEach(function(b){b.setAttribute('aria-pressed',String(b.dataset.prGrupo===PR.grupo));});
     document.querySelectorAll('[data-pr-med]').forEach(function(b){b.setAttribute('aria-pressed',String(b.dataset.prMed===med));b.disabled=PAPEL==='c'&&b.dataset.prMed==='p';});
-    var L=MIN.filter(function(x){return x.ses&&(PR.futuras||x.ses<=HOJE);});
-    var per=function(x){return PR.grupo==='mes'?x.ses.slice(0,7):x.ses;};
+    var L=MIN.filter(function(x){return !x.ses||PR.futuras||x.ses<=HOJE;});
+    var per=function(x){return PR.grupo==='mes'?(PAPEL==='c'?x.dc:x.dm).slice(0,7):(x.ses||'0000');};
     var P=Object.keys(L.reduce(function(o,x){o[per(x)]=1;return o;},{})).sort();
     var val=function(x){return med==='p'?(PESO[x.tipo]!=null?PESO[x.tipo]:PVOTO)*(PCX[x.cx]||1):1;};
     var T={},tot={},nPer={};
@@ -1940,7 +1942,7 @@ window.CMTCompApp=function(document,window,location){
       h+='<tr data-pr-linha="'+esc(n)+'"'+(PR.sel.indexOf(n)>=0?' class="sel"':'')+'><td><i class="sw" style="background:'+cor[n]+'"></i><b>'+esc(n)+'</b>'+(cad(n)?'':' <span class="tag nao">saiu</span>')+'</td>'+P.map(function(p){var v=(T[n]||{})[p]||0;return '<td class="h" style="'+heat(v,maxc)+'">'+(v?fmtv(v):'·')+'</td>';}).join('')+'<td class="tot">'+fmtv(tot[n])+'</td><td class="h">'+fmtv(med_)+'</td><td class="tdn '+(d==null?'':d>0.1?'up':d<-0.1?'dn':'eq')+'">'+seta+'</td><td class="h">'+Math.round(tot[n]/TT*100)+'%</td></tr>';});
     h+='<tr><td><b>Total</b></td>'+P.map(function(p){return '<td class="tot">'+fmtv(nPer[p]||0)+'</td>';}).join('')+'<td class="tot">'+fmtv(TT)+'</td><td></td><td></td><td></td></tr>';
     document.getElementById('pr-tab').innerHTML=h+'</tbody>';
-    document.getElementById('pr-nota').textContent='Conta '+(PAPEL==='c'?'correções':'minutas')+' registradas por pauta'+(med==='p'?', em pontos: tipo (voto '+pv(PVOTO)+'; ED e agravo interno '+pv(PESO['Embargos de declaração'])+'; monocrática '+pv(PESO['Decisão monocrática'])+') × complexidade (Ω '+pv(PCX[1])+', Α '+pv(PCX[2])+', Σ '+pv(PCX[3])+'), pesos de apoio/regras/produtividade.json':'')+'. Complexidade informada: '+(function(){var c={1:0,2:0,3:0},inf=0;L.forEach(function(x){c[x.cx]=(c[x.cx]||0)+1;});var tot=L.length;return 'Ω '+nf(c[1])+' · Α '+nf(c[2])+' · Σ '+nf(c[3])+(c[2]+c[3]?'':' (nenhum processo com Α ou Σ marcado: sem nível, conta como Ω)');})()+'. É volume registrado, não produtividade aferida: não desconta férias, ausências nem complexidade, e cada processo conta uma vez, na pauta mais recente em que apareceu. '+(INCL_H?'Inclui o histórico de produção, que não comprova correção nem liberação.':'Sem o histórico, só há pautas de abril, outubro e novembro.')+' A pauta de 20/07 tem registro parcial.';
+    document.getElementById('pr-nota').textContent='Conta '+(PAPEL==='c'?'correções':'minutas')+' com data registrada'+(med==='p'?', em pontos: tipo (voto '+pv(PVOTO)+'; ED e agravo interno '+pv(PESO['Embargos de declaração'])+'; monocrática '+pv(PESO['Decisão monocrática'])+') × complexidade (Ω '+pv(PCX[1])+', Α '+pv(PCX[2])+', Σ '+pv(PCX[3])+'), pesos de apoio/regras/produtividade.json':'')+'. Complexidade informada: '+(function(){var c={1:0,2:0,3:0},inf=0;L.forEach(function(x){c[x.cx]=(c[x.cx]||0)+1;});var tot=L.length;return 'Ω '+nf(c[1])+' · Α '+nf(c[2])+' · Σ '+nf(c[3])+(c[2]+c[3]?'':' (nenhum processo com Α ou Σ marcado: sem nível, conta como Ω)');})()+'. Agrupamento mensal pela data da entrega de cada papel. A vista por pauta reúne as monocráticas em Decisões. '+(INCL_H?'Inclui registros históricos datados.':'Histórico complementar desativado.');
   }
 
   /* a matriz fica dentro de Produção (abaixo da evolução); no Caput, Perfis é a seção própria da Coordenação */
@@ -2033,7 +2035,13 @@ const core = () => (M() && M().__painelCentralComponent) || null;
 const SES = () => (M() && M().CMTSessao) || null;
 const PM = () => (M() && M().ProcsMuta) || null;
 /* Competências da equipe (Coordenação) leem e gravam pelo mesmo motor */
-W.CMTCaput = Object.assign(W.CMTCaput || {}, { motor: M, sessao: SES, procsMuta: PM });
+W.CMTCaput = Object.assign(W.CMTCaput || {}, { motor: M, sessao: SES, procsMuta: PM, perfis(mat) {
+  const el = D.getElementById('comp-base');
+  if (el) el.textContent = mat.erroLeitura ? 'Falha na atualização · base anterior' :
+    'Histórico de ' + new Date(mat.geradoEm).toLocaleString('pt-BR',{timeZone:'America/Cuiaba',day:'2-digit',month:'2-digit',hour:'2-digit',minute:'2-digit'}) +
+    ' · pautas do Caput · ' + (mat.decisoesAoVivo ? 'decisões do Ex Officio' : 'decisões da última matriz');
+  pfPinta();
+} });
 W.addEventListener('message', (e) => { if (e.origin !== location.origin) return; const d = e.data || {}; if (d.tipo === 'cmt:comp-perfil' && d.nome) { if (COMP.full) compTela(false); PF.sel = d.nome; PF.aba = 'comp'; pfPinta(); const sec = $('.co-pf'); if (sec) { sec.scrollIntoView({ block: 'start' }); W.scrollBy(0, -70); } return; } });
 function compEquipe(mostrar) {
   let w = D.getElementById('cg-comp');
@@ -2041,9 +2049,23 @@ function compEquipe(mostrar) {
     /* Coordenação: Competências é o conteúdo principal; Equipe e regras (#cg-coord, preenchido por montarCoord) é o painel lateral.
        Fica fora do #main, que o render refaz: a moldura das competências não recarrega a cada render. */
     w.innerHTML = '<div class="wrap"><div class="co-lay"><section class="cg-px co-pf"><header><span><span class="k">Perfis</span><b>Histórico, diligências e presença de cada servidor</b></span><span class="cg-tb"><span class="cg-status" id="pf-st"></span></span></header><div id="co-pf"><p class="cg-status" style="padding:14px">Lendo os perfis…</p></div></section>'+
-      '<aside class="co-lado"><section class="cg-px"><header><span><span class="k">Equipe e regras</span><b>Equipe, designação e produtividade</b></span></header><div id="cg-coord" aria-label="Equipe e regras"><p class="cg-status" style="padding:14px">Carregando equipe e regras…</p></div></section></aside><section class="cg-px cg-comp-p"><header><span><span class="k">Competências</span><b>Mapa, especialistas, produção e matriz</b></span><button type="button" class="btn" id="comp-tela" aria-pressed="false" title="Ver as competências em tela cheia (Esc fecha)">⛶ Tela cheia</button></header><div id="comp-host"><p class="cg-status" style="padding:14px">Lendo as competências…</p></div></section></div></div>';
+      '<aside class="co-lado"><section class="cg-px"><header><span><span class="k">Equipe e regras</span><b>Equipe, designação e produtividade</b></span></header><div id="cg-coord" aria-label="Equipe e regras"><p class="cg-status" style="padding:14px">Carregando equipe e regras…</p></div></section></aside><section class="cg-px cg-comp-p"><header><span><span class="k">Competências</span><b>Mapa, especialistas, produção e matriz</b><small id="comp-base" style="display:block">Conferindo entregas…</small></span><button type="button" class="btn" id="comp-sync">Atualizar histórico</button><button type="button" class="btn" id="comp-tela" aria-pressed="false" title="Ver as competências em tela cheia (Esc fecha)">⛶ Tela cheia</button></header><div id="comp-host"><p class="cg-status" style="padding:14px">Lendo as competências…</p></div></section></div></div>';
     const m = D.getElementById('main'); m.parentNode.insertBefore(w, m.nextSibling);
+    w.querySelector('#comp-sync').addEventListener('click', async e => {
+      const b = e.currentTarget, status = w.querySelector('#comp-base'), s = SES();
+      b.disabled = true;
+      try {
+        status.textContent = 'Conferindo pautas e decisões…';
+        if (!s || s.gravando() || !await s.recarregar()) {
+          status.textContent = 'Aguarde a gravação das alterações antes de atualizar.'; return;
+        }
+        if (s.repo().falhou?.size) throw Error('Leitura incompleta das pautas');
+        await compMonta();
+      } catch (err) { status.textContent = 'Não foi possível atualizar. ' + err.message; }
+      finally { b.disabled = false; }
+    });
     w.querySelector('#comp-tela').addEventListener('click', () => compTela()); }
+  if (w && w.hidden && mostrar) COMP.host = null;
   if (w) w.hidden = !mostrar;
   if (w && mostrar && !COMP.host) compMonta();
   if (!mostrar && COMP.full) compTela(false);
@@ -2557,14 +2579,16 @@ let CG_COORD_ABA='equipe';
 const PF = { sel: '', aba: 'comp', hist: 'min', f: {}, lim: {}, pen: null, penErr: '', lendoPen: false, sol: null };
 const pfN = (x) => String(x || '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().trim();
 const pfCnj = (d) => { d = String(d || '').replace(/\D/g, ''); return d.length === 20 ? d.slice(0, 7) + '-' + d.slice(7, 9) + '.' + d.slice(9, 13) + '.' + d.slice(13, 14) + '.' + d.slice(14, 16) + '.' + d.slice(16) : (d || '—'); };
-function pfDados(m) { const s = SES(); let st = {}; try { st = s.estado() || {}; } catch (e) {} let mat = null; try { mat = s.matriz && s.matriz(); } catch (e) {}
-  const ks = new Set([pfN(m.nome)].concat((m.aliases || []).map(pfN))), eu = (n) => ks.has(pfN(n)), MIN = [], COR = [], vistos = { d: new Set(), c: new Set() };
-  ((mat && mat.minutas) || []).forEach((r) => { const base = { data: r[8] || '', sessao: r[7] || '', proc: r[9] || '', tipo: r[1] || '', sec: r[2] || '', ass: r[4] || '', fonte: r[6] ? 'histórico' : 'pauta', feito: true };
-    if (eu(r[0])) { MIN.push(Object.assign({ par: r[5] || '' }, base)); vistos.d.add(base.proc + '|' + base.sessao); }
-    if (eu(r[5])) { COR.push(Object.assign({ par: r[0] || '' }, base)); vistos.c.add(base.proc + '|' + base.sessao); } });
-  (st.sessoes || []).forEach((ss) => (ss.itens || []).forEach((it) => { const pr = String(it.cnj || '').replace(/\D/g, ''), k = pr + '|' + ss.data, base = { sessao: ss.data, proc: pr, tipo: (it.classe || '').split(' - ')[0], sec: it.secao || '', ass: it.assunto || '', fonte: 'pauta', item: it.item || '' };
-    if (eu(it.servidor) && !vistos.d.has(k)) MIN.push(Object.assign({ data: it.dataMinuta || '', par: it.corretor || '', feito: !!it.dataMinuta }, base));
-    if (eu(it.corretor) && !vistos.c.has(k)) COR.push(Object.assign({ data: it.dataCorrecao || '', par: it.servidor || '', feito: !!it.dataCorrecao }, base)); }));
+function pfDados(m) {
+  const s = SES(), mat = s.matriz(), MIN = [], COR = [];
+  const ks = new Set([pfN(m.nome)].concat((m.aliases || []).map(pfN)).filter(Boolean));
+  const eu = n => ks.has(pfN(n));
+  for (const r of mat?.minutas || []) {
+    const base = {sessao:r[7],proc:r[9],tipo:r[1],sec:r[2],ass:r[4],item:r[13]||'',feito:true,
+      fonte:r[1]==='Decisão monocrática'?'Ex Officio · decisões':r[6]?'Histórico':'Pauta'};
+    if (r[8] && ks.has(pfN(r[0]))) MIN.push({...base,data:r[8],par:r[5]||''});
+    if (r[11] && ks.has(pfN(r[5]))) COR.push({...base,data:r[11],par:r[0]||''});
+  }
   const DIL = ((PF.pen && PF.pen.registros) || []).filter((t) => !t.excluida && eu(t.assignee));
   const AU = (s.ausencias ? s.ausencias() : []).filter((a) => eu(a.nome)), SOL = (PF.sol || []).filter((x) => eu(x.nome) && x.estado !== 'cancelada');
   return { MIN, COR, DIL, AU, SOL, mat: !!mat }; }
@@ -2584,7 +2608,7 @@ function pfComp(m, hist) { const x = pfMat(m), cx = (k, cls, tit, desc) => { con
   let h = '<div class="pfc-top"><span class="pfc-pl ' + (m.minuta ? 'on' : '') + '">Minuta' + (m.minuta ? '' : ' · não') + '</span><span class="pfc-pl ' + (m.correcao ? 'on' : '') + '">Correção' + (m.correcao ? '' : ' · não') + '</span><span class="pfc-pl ' + (m.auto !== false ? 'on' : '') + '">Automático' + (m.auto !== false ? '' : ' · não') + '</span>' +
     '<button type="button" class="pfc-pl pfc-dis' + (dis ? ' off' : '') + '" data-pfc-dis="1" title="Dissociar tira da matriz, do mapa, do ranking e da produção; não muda a designação">' + (dis ? 'Dissociado · religar' : 'Dissociar da matriz') + '</button>' + (m.nota ? '<span class="pfc-nota">' + esc(m.nota) + '</span>' : '') + '</div>';
   if (x) { const tp = Object.keys(x.tipos || {}).filter((t) => x.tipos[t]).sort((a, b) => x.tipos[b] - x.tipos[a]), sec = Object.keys(x.secoes || {}).filter((k) => k !== 'sem seção').sort((a, b) => x.secoes[b] - x.secoes[a]);
-    h += '<div class="cg-faixa pfc-k"><div><b>' + nf(x.total) + '</b><span>minutas (pautas e histórico)</span></div><div><b>' + esc(PF_TP[tp[0]] || tp[0] || '—') + '</b><span>tipo mais frequente</span></div><div><b>' + esc(sec[0] || '—') + '</b><span>seção principal</span></div><div><b>' + nf(x.correcoes || 0) + '</b><span>correções no histórico</span></div></div>'; }
+    h += '<div class="cg-faixa pfc-k"><div><b>' + nf(x.total) + '</b><span>minutas entregues</span></div><div><b>' + esc(PF_TP[tp[0]] || tp[0] || '—') + '</b><span>tipo mais frequente</span></div><div><b>' + esc(sec[0] || '—') + '</b><span>seção principal</span></div><div><b>' + nf(x.correcoes || 0) + '</b><span>correções registradas</span></div></div>'; }
   h += '<h4 class="pfc-h">Competências indicadas pela chefia</h4><div class="pfc-g">' + cx('exp', 'esp', 'Especialidade', 'O que faz bem. Soma pontos na designação.') + cx('pref', 'pre', 'Prefere', 'Matérias ou seções que gosta de minutar.') + cx('nao', 'nao', 'Evita', 'Matérias que não gosta. Funciona como veto na designação.') + '</div>';
   if (x) { const tp = Object.keys(x.tipos || {}).filter((t) => x.tipos[t]).sort((a, b) => x.tipos[b] - x.tipos[a]), mx = Math.max(1, ...tp.map((t) => x.tipos[t])), sg = Object.keys(x.assuntos || {}).filter((a) => x.assuntos[a] >= 3 && !pfMarca(m, a));
     h += '<div class="pfc-e"><div class="pfc-el"><h4 class="pfc-h">Experiência pelo histórico</h4>' + tp.map((t) => '<div class="pfc-b"><span>' + esc(PF_TP[t] || t) + '</span><i><em style="width:' + Math.max(3, Math.round(x.tipos[t] / mx * 100)) + '%"></em></i><b>' + nf(x.tipos[t]) + '</b></div>').join('') +
@@ -2629,12 +2653,12 @@ function pfPinta() { const el = $('#co-pf'); if (!el) return; const s = SES(); i
   const perSel = '<select data-pf-f="per">' + [['todos', 'Todo o período'], ['30', 'Últimos 30 dias'], ['90', 'Últimos 90 dias'], ['365', 'Últimos 12 meses']].map((o) => '<option value="' + o[0] + '"' + (o[0] === f.per ? ' selected' : '') + '>' + o[1] + '</option>').join('') + '</select>';
   if (HX === 'min' || HX === 'cor') { const L0 = FEITO[HX], tipos = [...new Set(L0.map((x) => x.tipo).filter(Boolean))].sort(), par = HX === 'min' ? 'Corretor' : 'Redator';
     const quando = (x) => x.data || x.sessao || '';
-    const L = L0.filter((x) => (!f.tipo || x.tipo === f.tipo) && (!per || quando(x) >= per) && (!q || pfN([pfCnj(x.proc), x.proc, x.ass, x.tipo, x.par, x.sec].join(' ')).includes(q))).sort((a, b) => quando(b).localeCompare(quando(a)));
-    PF.xls = { nome: m.nome, aba: HX === 'min' ? 'Minutas' : 'Correções', linhas: L.map((x) => ({ [HX === 'min' ? 'Minutada em' : 'Corrigida em']: x.data ? br(x.data) : '', 'Sessão': x.sessao ? br(x.sessao) : '', Item: x.item || '', Processo: pfCnj(x.proc), Tipo: x.tipo || '', Assunto: x.ass || '', 'Seção': x.sec || '', [par]: x.par || '' })) };
+    const L = L0.filter((x) => (!f.tipo || x.tipo === f.tipo) && (!per || quando(x) >= per) && (!q || pfN([pfCnj(x.proc), x.proc, x.ass, x.tipo, x.par, x.sec, x.fonte].join(' ')).includes(q))).sort((a, b) => quando(b).localeCompare(quando(a)));
+    PF.xls = { nome: m.nome, aba: HX === 'min' ? 'Minutas' : 'Correções', linhas: L.map((x) => ({ [HX === 'min' ? 'Minutada em' : 'Corrigida em']: x.data ? br(x.data) : '', 'Sessão': x.sessao ? br(x.sessao) : '', Origem: x.fonte, Item: x.item || '', Processo: pfCnj(x.proc), Tipo: x.tipo || '', Assunto: x.ass || '', 'Seção': x.sec || '', [par]: x.par || '' })) };
     hist = '<div class="pf-fl"><input data-pf-f="q" type="search" placeholder="Processo, assunto, ' + par.toLowerCase() + '…" value="' + esc(f.q) + '"><select data-pf-f="tipo"><option value="">Todos os tipos</option>' + tipos.map((t) => '<option' + (t === f.tipo ? ' selected' : '') + '>' + esc(t) + '</option>').join('') + '</select>' + perSel +
       '<span class="pf-n">' + nf(L.length) + ' de ' + nf(L0.length) + '</span>' + xls(L.length) + '</div>' +
       (L.length ? '<div class="pf-tb">' +
-        L.slice(0, lim).map((x) => '<div class="pf-hr"><span><b>' + (x.data ? br(x.data).slice(0, 5) + '<small>' + x.data.slice(0, 4) + '</small>' : '—') + '</b></span><span><b class="mono">' + esc(pfCnj(x.proc)) + '</b><small>' + esc([x.tipo || '', x.ass || '', x.sessao ? 'sessão ' + br(x.sessao).slice(0, 5) + (x.item ? ' · item ' + x.item : '') : ''].filter(Boolean).join(' · ')) + '</small></span><span title="' + par + '">' + esc(x.par || '—') + '</span></div>').join('') + '</div>' + mais(L.length)
+        L.slice(0, lim).map((x) => '<div class="pf-hr"><span><b>' + (x.data ? br(x.data).slice(0, 5) + '<small>' + x.data.slice(0, 4) + '</small>' : '—') + '</b></span><span><b class="mono">' + esc(pfCnj(x.proc)) + '</b><small>' + esc([x.tipo || '', x.ass || '', x.fonte, x.sessao ? 'sessão ' + br(x.sessao).slice(0, 5) + (x.item ? ' · item ' + x.item : '') : ''].filter(Boolean).join(' · ')) + '</small></span><span title="' + par + '">' + esc(x.par || '—') + '</span></div>').join('') + '</div>' + mais(L.length)
         : '<p class="cg-vz">' + (D0.mat || L0.length ? 'Nada feito com esses filtros.' : 'Lendo o histórico…') + '</p>'); }
   else { const L0 = FEITO.dil, quando = (t) => String(t.concluidaEm || t.respondidoEm || t.atualizadoEm || t.criadoEm || '').slice(0, 10);
     const L = L0.filter((t) => (!per || quando(t) >= per) && (!q || pfN([t.title, t.description, t.numero, t.urgency].join(' ')).includes(q))).sort((a, b) => quando(b).localeCompare(quando(a)));
