@@ -6,7 +6,7 @@
   "arquivo": "acervo/fonte.json",
   "chave": "processo"
  },
- "atualizado_em": "2026-12-14T16:15:51.000Z",
+ "atualizado_em": "2026-12-14T19:44:44.210Z",
  "registros": [
   {
    "processo": "0000011-75.2025.4.03.6000",
@@ -1023,7 +1023,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-14T13:44:49.985Z",
+    "atualizado_em": "2026-12-14T19:44:44.210Z",
     "Sentença - Data": "28/05/2025",
     "Origem - Juízo": "Mandado de segurança 0000081-29.2024.4.03.6000 (1ª Vara Federal de Campo Grande)",
     "Recursos": [
@@ -1146,7 +1146,7 @@
     "Dialeticidade": "Ausente",
     "Dialeticidade - Fundamento": "A sentença extinguiu o mandado de segurança pela decadência (artigo 23 da Lei 12.016/2009; ato de 28/07/2023, impetração após 120 dias; Súmula 430/STF). A apelação trata só do mérito (efetiva necessidade, atividade de risco, direito adquirido ao regime do Decreto 11.366/2023) e afirma que a sentença denegou a segurança por não comprovada a efetiva necessidade; não impugna a decadência.",
     "Inovação recursal": "Não identificada",
-    "Destino - Confirmado em": "2026-11-27",
+    "Destino - Confirmado em": "2026-12-14",
     "Destino - Confirmado por": "Bruno",
     "Status da triagem": "Triado",
     "Preparo - ID comprovante": "326872819, 326872820, 326872821",
@@ -1167,7 +1167,7 @@
     "Proposta de julgamento": "Não conhecer da apelação por ausência de impugnação específica (artigo 932, III, do CPC)."
    },
    "producao": {
-    "Destino": "Monocrática",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -1205,7 +1205,7 @@
     "Lote - Pendências": "",
     "Lote - Minuta": "sem minuta no lote",
     "Destino - Situação": "Pronto para julgar",
-    "Mono - Tipo de ato": "Decisão monocrática (art. 932)",
+    "Mono - Tipo de ato": "",
     "Mono - Título": "Porte de arma · MS extinto por decadência · apelação sem impugnação específica",
     "Mono - Fundamento": "Artigo 932, III, do CPC: não conhecimento da apelação por ausência de impugnação específica do fundamento da sentença (decadência; Súmula 430/STF)."
    },
@@ -1218,7 +1218,10 @@
     "Motivo da remarcação": "",
     "sessoes": []
    },
-   "controles": {}
+   "controles": {
+    "Monocrática - Atualizado por": "Bruno",
+    "Monocrática - Atualizado em": "2026-12-14"
+   }
   },
   {
    "processo": "0000086-51.2024.4.03.6000",
