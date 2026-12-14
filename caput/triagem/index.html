@@ -1100,6 +1100,10 @@ html[data-theme="dark"] #tri-prontuario .tp-s h3{color:#e6e2d6;background:linear
 .au-leg i.pr{background:#cfe5da}
 .pf-2{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:12px}.pf-2 h4{margin:0 0 6px;font:500 10px "JetBrains Mono",monospace;letter-spacing:.12em;text-transform:uppercase;color:var(--g)}.pf-2 h4 span{color:var(--m)}.pf-ls{list-style:none;margin:0;padding:0}.pf-ls li{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:8px;align-items:baseline;padding:5px 0;border-bottom:1px solid var(--l2);font-size:12.5px}.pf-ls li span{color:var(--m2);font-size:12px}.pf-ls li em{font-style:normal;font-size:11px;color:var(--m)}.pf-ls li.ag em{color:var(--r);font-weight:700}.pf-ls li.pa{opacity:.6}.pf-ls li.aprovada em{color:var(--ok)}.pf-ls li.recusada em{color:var(--r)}.pf-ls li.pendente em{color:var(--g);font-weight:700}
 @media(max-width:900px){.pf-cab{grid-template-columns:1fr}.pf-r{grid-template-columns:80px 1fr}.pf-r span:nth-child(n+3){grid-column:1/-1}.pf-cal{grid-template-columns:repeat(6,minmax(0,1fr))}.pf-2{grid-template-columns:1fr}}
+.co-lay.co-recolhida{grid-template-columns:minmax(0,1fr)}
+.co-lay .co-lado[hidden],.co-lay #co-abrir[hidden]{display:none!important}
+.co-lay #co-fechar,.co-lay #co-abrir{margin-left:auto;white-space:nowrap;flex-shrink:0}
+.co-lay .co-pf>header,.co-lay .co-lado>.cg-px>header{flex-wrap:wrap}
 .co-lado{position:relative;contain:size;min-height:520px}.co-lado>.cg-px{margin:0;display:flex;flex-direction:column;height:100%}.co-lado #cg-coord{flex:1;min-height:0;display:flex}
 .co-lado .rg.embutida{height:100%;grid-template-columns:minmax(0,1fr);grid-template-rows:auto minmax(0,1fr)}
 .co-lado .rg.embutida nav{flex-direction:row;flex-wrap:wrap;gap:4px;padding:8px;border-right:0;border-bottom:1px solid var(--b)}.co-lado .rg.embutida nav p{display:none}.co-lado .rg.embutida nav button{width:auto;flex:1 1 auto;text-align:left}
@@ -2048,9 +2052,24 @@ function compEquipe(mostrar) {
   if (!w && mostrar) { w = D.createElement('section'); w.id = 'cg-comp'; w.setAttribute('aria-label', 'Competências da equipe');
     /* Coordenação: Competências é o conteúdo principal; Equipe e regras (#cg-coord, preenchido por montarCoord) é o painel lateral.
        Fica fora do #main, que o render refaz: a moldura das competências não recarrega a cada render. */
-    w.innerHTML = '<div class="wrap"><div class="co-lay"><section class="cg-px co-pf"><header><span><span class="k">Perfis</span><b>Histórico, diligências e presença de cada servidor</b></span><span class="cg-tb"><span class="cg-status" id="pf-st"></span></span></header><div id="co-pf"><p class="cg-status" style="padding:14px">Lendo os perfis…</p></div></section>'+
-      '<aside class="co-lado"><section class="cg-px"><header><span><span class="k">Equipe e regras</span><b>Equipe, designação e produtividade</b></span></header><div id="cg-coord" aria-label="Equipe e regras"><p class="cg-status" style="padding:14px">Carregando equipe e regras…</p></div></section></aside><section class="cg-px cg-comp-p"><header><span><span class="k">Competências</span><b>Mapa, especialistas, produção e matriz</b><small id="comp-base" style="display:block">Conferindo entregas…</small></span><button type="button" class="btn" id="comp-sync">Atualizar histórico</button><button type="button" class="btn" id="comp-tela" aria-pressed="false" title="Ver as competências em tela cheia (Esc fecha)">⛶ Tela cheia</button></header><div id="comp-host"><p class="cg-status" style="padding:14px">Lendo as competências…</p></div></section></div></div>';
+    w.innerHTML = '<div class="wrap"><div class="co-lay"><section class="cg-px co-pf"><header><span><span class="k">Perfis</span><b>Histórico, diligências e presença de cada servidor</b></span><span class="cg-tb"><span class="cg-status" id="pf-st"></span><button type="button" id="co-abrir" class="btn" aria-controls="co-regras" aria-expanded="false" hidden>+ Equipe e regras</button></span></header><div id="co-pf"><p class="cg-status" style="padding:14px">Lendo os perfis…</p></div></section>'+
+      '<aside class="co-lado" id="co-regras"><section class="cg-px"><header><span><span class="k">Equipe e regras</span><b>Equipe, designação e produtividade</b></span><button type="button" class="btn" id="co-fechar" aria-controls="co-regras" aria-expanded="true" aria-label="Recolher Equipe e regras">− Recolher</button></header><div id="cg-coord" aria-label="Equipe e regras"><p class="cg-status" style="padding:14px">Carregando equipe e regras…</p></div></section></aside><section class="cg-px cg-comp-p"><header><span><span class="k">Competências</span><b>Mapa, especialistas, produção e matriz</b><small id="comp-base" style="display:block">Conferindo entregas…</small></span><button type="button" class="btn" id="comp-sync">Atualizar histórico</button><button type="button" class="btn" id="comp-tela" aria-pressed="false" title="Ver as competências em tela cheia (Esc fecha)">⛶ Tela cheia</button></header><div id="comp-host"><p class="cg-status" style="padding:14px">Lendo as competências…</p></div></section></div></div>';
     const m = D.getElementById('main'); m.parentNode.insertBefore(w, m.nextSibling);
+    const lado = w.querySelector('#co-regras'), abrir = w.querySelector('#co-abrir'), fechar = w.querySelector('#co-fechar');
+    const chaveLado = 'cmt.coordenacao.recolhida';
+    function recolherLado(sim, interacao) {
+      w.querySelector('.co-lay').classList.toggle('co-recolhida', sim);
+      lado.hidden = sim;
+      abrir.hidden = !sim;
+      for (const b of [abrir, fechar]) b.setAttribute('aria-expanded', String(!sim));
+      if (interacao) {
+        try { localStorage.setItem(chaveLado, sim ? '1' : '0'); } catch {}
+        (sim ? abrir : fechar).focus();
+      }
+    }
+    abrir.addEventListener('click', () => recolherLado(false, true));
+    fechar.addEventListener('click', () => recolherLado(true, true));
+    try { recolherLado(localStorage.getItem(chaveLado) === '1', false); } catch {}
     w.querySelector('#comp-sync').addEventListener('click', async e => {
       const b = e.currentTarget, status = w.querySelector('#comp-base'), s = SES();
       b.disabled = true;
