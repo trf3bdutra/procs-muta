@@ -2521,6 +2521,10 @@ html[data-theme=dark] #urg.urg-col .pc.ux{background:#132835!important;border-co
 #ft .ft-s.ok{color:var(--eg);border-color:var(--eg)}
 #ft .ft-s.ok2{color:#fff;background:var(--eg);border-color:var(--eg)}
 #ft .ft-s.fo{color:var(--em)}
+#ft .ft-s.mv{color:var(--er);border-color:var(--er)}
+#ft .ft-fz{display:inline-block;margin:0 5px 3px 0;font:500 9.5px var(--emono);letter-spacing:.06em;text-transform:uppercase;color:var(--eo2);border:1px solid var(--eo);border-radius:3px;padding:0 4px}
+#ft .ft-fz.pl{color:var(--eg);border-color:var(--eg);text-transform:none}
+#ft td>b{display:block}
 #ft .ft-rs{font:inherit;font-size:12px;padding:3px;border:1px solid var(--el);border-radius:3px;background:var(--ep);color:var(--ei)}
 #ft .ft-reg{white-space:nowrap;font-size:12px}
 @media (max-width:760px){#ft .ft-t thead{display:none}#ft .ft-t tr{display:block;padding:8px 0;border-bottom:1px solid var(--el)}#ft .ft-t td{display:block;border:0;padding:3px 0;max-width:none!important}#ft .ft-g td{padding:6px}}
@@ -4225,22 +4229,22 @@ function render(){
    foi distribuído (monocráticas, outro ato, ato prévio, mover para a sessão e triar), por pessoa e por bloco.
    Os dados vêm de GET /api/pauta?mono=1 › ft (api/_forca.js); a situação é lida da ficha e da tarefa no PJe.
    Registrar minuta usa o mesmo POST do Controle de decisões (registroMinuta), que põe o processo em monocrática. */
-var FTS={pes:'',fr:'mono',sit:'pend',q:'',ab:null};
-var FT_FR=[['mono','Monocráticas'],['outro','Outro ato'],['previo','Ato prévio'],['sessao','Mover para a sessão'],['triagem','Triar']];
-var FT_SITC={'A fazer':'af','A mover':'af','A triar':'af',Minutada:'ok','Para assinatura':'ok',Assinada:'ok2',Movido:'ok',Triado:'ok','Fora da tarefa':'fo'};
+var FTS={pes:'',fr:'agravo',sit:'pend',q:'',ab:null};
+var FT_FR=[['agravo','Agravos'],['apelacao','Apelações'],['triagem','Triagem'],['sessao','Para a sessão']];
+var FT_SITC={'Levar a Minutar':'mv','A fazer':'af','A mover':'af','A triar':'af',Minutada:'ok','Para assinatura':'ok',Assinada:'ok2',Movido:'ok',Triado:'ok','Fora da tarefa':'fo'};
 function ftMeu(x){return nq(x.resp)===nq(U.eu);}
 function ftPintar(MO){var box=$('#ft');if(!box)return;var F=S.ft;if(!MO||!F||!(F.itens||[]).length){box.hidden=true;return;}box.hidden=false;
   if(FTS.ab==null){try{FTS.ab=localStorage.getItem('ft-ab')!=='0';}catch(e){FTS.ab=true;}}
   if(FTS.pes===''&&!FTS._ini){FTS._ini=1;if(!U.gestor&&F.itens.some(ftMeu))FTS.pes=U.eu;}
-  var I=F.itens,trab=function(x){return x.frente==='mono'||x.frente==='outro'||x.frente==='previo';};
+  var I=F.itens,trab=function(x){return x.frente==='mono'||x.frente==='outro'||x.frente==='previo'||x.frente==='tutela';},abas=(F.abas&&F.abas.length)?F.abas:FT_FR;
   var tot=I.filter(trab),feitos=tot.filter(function(x){return x.feito;}).length,pc=tot.length?Math.round(100*feitos/tot.length):0;
   var per=F.periodo||{},pe=(per.de&&per.ate)?br(per.de).slice(0,5)+' a '+br(per.ate).slice(0,5):'';
   var pes=(F.equipe||[]).map(function(n){var m=I.filter(function(x){return nq(x.resp)===nq(n)&&trab(x);}),f=m.filter(function(x){return x.feito;}).length,mv=I.filter(function(x){return nq(x.resp)===nq(n)&&x.frente==='sessao';});
     var bl=(F.blocos||[]).filter(function(b){return nq(b.resp)===nq(n);}).map(function(b){return b.rotulo;}).join(' · ');
     return '<button type="button" class="ft-p'+(nq(FTS.pes)===nq(n)?' on':'')+'" data-ft-pes="'+esc(n)+'" title="'+esc(bl)+'"><b>'+esc(n)+'</b><small>'+f+' de '+m.length+(mv.length?' · '+mv.filter(function(x){return x.feito;}).length+'/'+mv.length+' movidos':'')+'</small><i><u style="width:'+(m.length?Math.round(100*f/m.length):0)+'%"></u></i></button>';}).join('');
   var base=I.filter(function(x){return !FTS.pes||nq(x.resp)===nq(FTS.pes);});
-  var frs=FT_FR.map(function(f){var m=base.filter(function(x){return x.frente===f[0];}),p=m.filter(function(x){return !x.feito;}).length;return '<button type="button" data-ft-fr="'+f[0]+'" aria-pressed="'+(FTS.fr===f[0])+'">'+f[1]+' <small>'+p+(p!==m.length?'/'+m.length:'')+'</small></button>';}).join('');
-  var q=nq(FTS.q),L=base.filter(function(x){return x.frente===FTS.fr&&(FTS.sit==='todos'||(FTS.sit==='pend'?!x.feito:x.feito))&&(!q||nq(x.cnj+' '+x.caso+' '+x.proposta+' '+x.precedente+' '+x.resp).indexOf(q)>=0);});
+  var frs=abas.map(function(f){var m=base.filter(function(x){return x.aba===f[0];}),p=m.filter(function(x){return !x.feito;}).length;return '<button type="button" data-ft-fr="'+f[0]+'" aria-pressed="'+(FTS.fr===f[0])+'">'+f[1]+' <small>'+p+(p!==m.length?'/'+m.length:'')+'</small></button>';}).join('');
+  var q=nq(FTS.q),L=base.filter(function(x){return x.aba===FTS.fr&&(FTS.sit==='todos'||(FTS.sit==='pend'?!x.feito:x.feito))&&(!q||nq(x.cnj+' '+x.caso+' '+x.proposta+' '+x.precedente+' '+x.resp).indexOf(q)>=0);});
   var grupos={};L.forEach(function(x){(grupos[x.bloco]=grupos[x.bloco]||[]).push(x);});
   var linhas=Object.keys(grupos).map(function(b){var g=grupos[b];return '<tr class="ft-g"><td colspan="6">'+esc(b)+' <small>'+g.length+'</small></td></tr>'+g.map(ftLinha).join('');}).join('');
   var flx=(F.fluxo||[]).map(function(t,i){return '<li><i>'+(i+1)+'</i>'+esc(t)+'</li>';}).join('');
@@ -4251,12 +4255,12 @@ function ftPintar(MO){var box=$('#ft');if(!box)return;var F=S.ft;if(!MO||!F||!(F
     '<div class="ft-bar"><span class="seg ft-fr">'+frs+'</span><span class="seg ft-sit"><button type="button" data-ft-sit="pend" aria-pressed="'+(FTS.sit==='pend')+'">Pendentes</button><button type="button" data-ft-sit="feito" aria-pressed="'+(FTS.sit==='feito')+'">Feitos</button><button type="button" data-ft-sit="todos" aria-pressed="'+(FTS.sit==='todos')+'">Todos</button></span><input type="search" class="ft-q" placeholder="Buscar processo, tema, precedente…" value="'+esc(FTS.q)+'"></div>'+
     (L.length?'<div class="ft-tw"><table class="ft-t"><thead><tr><th>Processo</th><th>Caso e proposta</th><th>Fundamento</th><th>Responsável</th><th>Situação</th><th></th></tr></thead><tbody>'+linhas+'</tbody></table></div>':'<div class="empty">Nada '+(FTS.sit==='pend'?'pendente':'aqui')+' com esses filtros.</div>'):'');
 }
-function ftLinha(x){var fz=x.frente==='mono'||x.frente==='outro'||x.frente==='previo',pode=U.gestor||ftMeu(x);
+function ftLinha(x){var fz=x.frente==='mono'||x.frente==='outro'||x.frente==='previo'||x.frente==='tutela',pode=U.gestor||ftMeu(x);
   var acao=fz&&!x.feito&&pode?'<button type="button" class="b pri ft-reg" data-ft-reg="'+esc(x.cnj)+'" title="Depois de salvar a minuta no PJe: registra quem minutou e a data de hoje">Registrar minuta</button>':'';
   var sel=U.gestor&&fz&&!x.feito?'<select class="ft-rs" data-ft-rs="'+esc(x.cnj)+'" aria-label="Responsável">'+(S.ft.equipe||[]).map(function(n){return '<option'+(nq(n)===nq(x.resp)?' selected':'')+'>'+esc(n)+'</option>';}).join('')+'</select>':esc(x.resp);
   var cert=x.certeza&&x.certeza!=='triado'?'<em class="ft-c '+nq(x.certeza).slice(0,2)+'">'+esc(x.certeza)+'</em>':'';
   return '<tr data-k="'+dg(x.cnj)+'"><td class="ft-n"><button type="button" class="ft-cnj" data-ft-fic="'+esc(x.cnj)+'" title="Abrir a ficha do processo">'+esc(x.cnj)+'</button><small>'+esc(x.classe||'')+'</small>'+(x.rascunho?'<em class="ft-ras" title="Já existe rascunho preparado para este processo">rascunho pronto</em>':'')+'</td>'+
-    '<td><b>'+esc(x.caso||'')+'</b>'+(x.proposta?'<small>'+esc(x.proposta)+'</small>':'')+'</td>'+
+    '<td><span class="ft-fz">'+esc(((S.ft.frentes||{})[x.frente])||x.frente)+'</span>'+(x.planilha?'<span class="ft-fz pl" title="Também na planilha da equipe">'+esc(x.planilha)+'</span>':'')+'<b>'+esc(x.caso||'')+'</b>'+(x.proposta?'<small>'+esc(x.proposta)+'</small>':'')+'</td>'+
     '<td>'+(x.art932?'<b class="ft-a">'+esc(x.art932)+'</b>':'')+cert+(x.precedente?'<small>'+esc(x.precedente)+'</small>':'')+'</td>'+
     '<td>'+sel+'</td><td><span class="ft-s '+(FT_SITC[x.situacao]||'')+'">'+esc(x.situacao)+'</span><small>'+esc(x.tarefa||'')+(x.dataMinuta?' · minutada em '+esc(br(x.dataMinuta)):'')+'</small></td><td>'+acao+'</td></tr>';}
 function ftPost(cnj,campos,ok){return api('/api/pauta?mono=1',{method:'POST',body:JSON.stringify({cnj:cnj,mono:true,campos:campos})}).then(function(){toast(ok);carregar(true);})

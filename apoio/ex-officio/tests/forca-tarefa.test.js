@@ -10,11 +10,13 @@ const doc = { titulo: 'FT', equipe: ['Bruno', 'José'], tarefas: TAR, itens: [
   { cnj: '5000002-11.2026.4.03.0000', frente: 'mono', bloco: 'B', resp: 'José' },
   { cnj: '5000003-11.2026.4.03.0000', frente: 'sessao', bloco: 'B', resp: 'Bruno' },
   { cnj: '5000004-11.2026.4.03.0000', frente: 'triagem', bloco: 'B', resp: 'Bruno' },
-  { cnj: '5000005-11.2026.4.03.0000', frente: 'mono', bloco: 'B', resp: 'José' } ] };
+  { cnj: '5000005-11.2026.4.03.0000', frente: 'mono', bloco: 'B', resp: 'José' },
+  { cnj: '5000006-11.2026.4.03.0000', frente: 'mono', bloco: 'B', resp: 'José' } ] };
 const dg = s => s.replace(/\D/g, '');
 const base = {}; doc.itens.forEach(x => { base[dg(x.cnj)] = { tarefa: 'Minutar ato judicial' }; });
 base[dg('5000003-11.2026.4.03.0000')].tarefa = '[Sessão] Preparar relatório e voto';
 base[dg('5000005-11.2026.4.03.0000')].tarefa = 'Assinar ato judicial';
+base[dg('5000006-11.2026.4.03.0000')].tarefa = 'Triagem de Gabinete';
 const regs = [
   { processo: '5000002-11.2026.4.03.0000', producao: { MINUTADO: '2026-12-15', SERVIDOR: 'Dalete', Destino: 'Monocrática' } },
   { processo: '5000004-11.2026.4.03.0000', triagem: { 'Status da triagem': 'Triado' }, producao: {} } ];
@@ -26,13 +28,14 @@ test('situação pela ficha e pela tarefa', () => {
   assert.equal(s['5000003'].situacao, 'Movido');
   assert.equal(s['5000004'].situacao, 'Triado');
   assert.equal(s['5000005'].situacao, 'Fora da tarefa'); assert.equal(s['5000005'].feito, true);
+  assert.equal(s['5000006'].situacao, 'Levar a Minutar'); assert.equal(s['5000006'].feito, false);
 });
 
 test('arquivo da distribuição: sem [VALIDAR] e com frentes conhecidas', () => {
   const d = JSON.parse(fs.readFileSync(path.resolve(__dirname, '../../../', F.ARQ), 'utf8'));
   assert.ok(d.itens.length > 0);
   assert.ok(!/\[VALIDAR/.test(JSON.stringify(d)));
-  d.itens.forEach(x => assert.ok(['mono', 'outro', 'previo', 'sessao', 'triagem'].includes(x.frente)));
+  d.itens.forEach(x => { assert.ok(['mono', 'outro', 'previo', 'tutela', 'sessao', 'triagem'].includes(x.frente)); assert.ok(['agravo', 'apelacao', 'triagem', 'sessao'].includes(x.aba)); });
 });
 
 test('página: faixa da força-tarefa no Controle de decisões', () => {
