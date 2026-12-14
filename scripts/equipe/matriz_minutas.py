@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Matriz de minutas por servidor: quem minutou o quê, por tipo de minuta, seção e assunto.
 
-Fontes (cada processo e tipo conta uma vez; vale a fonte mais recente):
+Fontes (cada processo, sessão e modalidade conta uma vez; vale a fonte mais recente):
   acervo/sessoes/AAAA-MM-DD.json                pautas do Caput (servidor, classe, julgamento ED/AgInt/JR)
   acervo/planilhas/controle-de-pauta-*.json     Controle de Pauta aposentado (classe, seção, servidor)
   acervo/planilhas/pauta-2026-*-bimestre.json   pautas dos bimestres (apreciação 1º julg / ED / Retrat)
@@ -51,20 +51,40 @@ def tipo(classe, aprec=''):
     if 'APELACAO' in c and 'EFEITO SUSPENSIVO' not in c: return 'Apelação'
     return 'Outras classes' if c else 'Apelação'   # sem classe na pauta e no acervo: 1º julgamento colegiado
 
-REG = {}   # (processo, tipo) -> registro; fontes lidas da mais antiga para a mais recente
-def poe(proc, serv, tp, classe, secao, assunto, fonte, data, detalhe='', corretor='', cx=''):
+def ses_de(f):   # data da pauta a partir da fonte ("sessão 2026-11-13", "controle 26-10-2026", "pauta 27/04/2026", "histórico 2026-06-08")
+    m = re.search(r'(\d{4})-(\d{2})-(\d{2})', f)
+    if m: return m[0]
+    m = re.search(r'(\d{2})[-/](\d{2})[-/](\d{4})', f)
+    return f'{m[3]}-{m[2]}-{m[1]}' if m else ''
+HOJE = datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=-4))).date()
+def valid(v):
+    for fmt in ('%Y-%m-%d','%d/%m/%Y'):
+        try:
+            dia = datetime.datetime.strptime(str(v or '').strip()[:10], fmt).date()
+            if dia <= HOJE: return dia.isoformat()
+        except ValueError: pass
+    return ''
+
+REG = {}   # (processo, sessão, modalidade) -> registro; fontes lidas da mais antiga para a mais recente
+def poe(proc, serv, tp, classe, secao, assunto, fonte, data, detalhe='', corretor='', cx='', revisao=''):
     p = dg(proc); s = pessoa(serv)
-    if len(p) != 20 or not (s or (fonte.startswith('histórico') and corretor)): return   # do histórico, vale também a conferência sem autoria identificada
+    if len(p) != 20 or not (s or corretor): return   # do histórico, vale também a conferência sem autoria identificada
     f = FONTE.get(p, {})
-    ant = REG.get((p, tp), {})
-    REG[(p, tp)] = {'processo': p, 'servidor': s, 'tipo': tp,
+    chave = (p, ses_de(fonte), tp if tp in TIPOS[4:8] else 'voto')
+    ant = REG.get(chave, {})
+    data, revisao = valid(data), valid(revisao)
+    oficial = fonte.startswith(('sessão ', 'decisão'))
+    if not oficial and not data and ant.get('data'):
+        s, data, fonte = ant['servidor'], ant['data'], ant['fonte']
+
+    REG[chave] = {'processo': p, 'servidor': s, 'tipo': tp,
                     'classe': classe or f.get('classe_judicial') or f.get('DataJud · Classe') or '',
                     'secao': secao or f.get('Seção Competente') or '',
-                    'assunto': assunto or f.get('Assunto') or f.get('assunto_judicial') or '', 'fonte': fonte, 'data': data, 'detalhe': detalhe,
+                    'assunto': assunto or f.get('Assunto') or f.get('assunto_judicial') or '', 'fonte': fonte, 'data': data, 'revisao': revisao, 'detalhe': detalhe,
                     'corretor': '' if '/' in str(corretor or '') else pessoa(corretor), 'cx': cxDe(cx or (f.get('COMPLEXIDADE') or f.get('Dificuldade') or ''))}   # corretor composto ("Bruno/Alex") era provisório: não conta
-    if REG[(p, tp)]['cx'] == 1 and ant.get('cx', 1) > 1: REG[(p, tp)]['cx'] = ant['cx']
-    for k in ('classe', 'secao', 'assunto', 'detalhe', 'data', 'corretor'):   # a fonte mais recente vale, mas não apaga o que a anterior sabia
-        if not REG[(p, tp)][k] and ant.get(k): REG[(p, tp)][k] = ant[k]
+    if REG[chave]['cx'] == 1 and ant.get('cx', 1) > 1: REG[chave]['cx'] = ant['cx']
+    for k in ('classe', 'secao', 'assunto', 'detalhe'):   # a fonte mais recente vale, mas não apaga o que a anterior sabia
+        if not REG[chave][k] and ant.get(k): REG[chave][k] = ant[k]
 
 # 0. histórico por servidor (acervo/planilhas/historico-por-servidor.json, pautas do OneDrive): o mais antigo em precedência
 HIST = R / 'acervo/planilhas/historico-por-servidor.json'
@@ -79,10 +99,10 @@ if HIST.exists():
 # 1. ficha: só o que não aparece nas pautas
 for r in ler('acervo/operacional.json')['registros']:
     pr = r.get('producao') or {}; s = pr.get('SERVIDOR')
-    if not s: continue
+    if N(pr.get('Destino')) != 'MONOCRATICA': continue
     f = FONTE.get(dg(r['processo']), {}); cl = f.get('classe_judicial') or f.get('DataJud · Classe') or ''
     tp = 'Decisão monocrática' if N(pr.get('Destino')) == 'MONOCRATICA' else tipo(cl)
-    poe(r['processo'], s, tp, cl, '', '', 'ficha', pr.get('MINUTADO') or '', '', pr.get('CORRETOR') or '', (r.get('triagem') or {}).get('COMPLEXIDADE') or '')
+    poe(r['processo'], s, tp, cl, '', '', 'decisão', pr.get('MINUTADO') or '', '', pr.get('CORRETOR') or '', (r.get('triagem') or {}).get('COMPLEXIDADE') or '', pr.get('Data da Revisão'))
 # 2. pautas dos bimestres
 for arq in sorted(glob.glob(str(R / 'acervo/planilhas/pauta-2026-*-bimestre.json'))):
     for ses, L in json.loads(pathlib.Path(arq).read_text(encoding='utf-8'))['pautas'].items():
@@ -101,9 +121,16 @@ for arq in sorted(glob.glob(str(R / 'acervo/sessoes/2*.json'))):
     S = json.loads(pathlib.Path(arq).read_text(encoding='utf-8'))
     for i in S.get('itens') or []:
         ap = i.get('julgamento') if i.get('julgamento') not in ('', '—', 'META', 'AI') else ''
-        poe(i.get('cnj'), i.get('servidor'), tipo(i.get('classe'), ap), i.get('classe'), '', i.get('assunto'), 'sessão ' + S.get('date', pathlib.Path(arq).stem), i.get('dataMinuta') or '', '', i.get('corretor') or '', i.get('complexidade') or (i.get('ctl') or {}).get('complexidade') or (i.get('ctl') or {}).get('cx') or '')
+        if i.get('tipoManual'): ap = i['tipoManual']
+        poe(i.get('cnj'), i.get('servidor'), tipo(i.get('classe'), ap), i.get('classe'), '', i.get('assunto'), 'sessão ' + S.get('date', pathlib.Path(arq).stem), i.get('dataMinuta') or '', '', i.get('corretor') or '', i.get('complexidade') or (i.get('ctl') or {}).get('complexidade') or (i.get('ctl') or {}).get('cx') or '', i.get('dataCorrecao'))
 
-regs = list(REG.values())
+# Uma designação sozinha não comprova entrega. Preservar os papéis separadamente.
+regs = []
+for x in REG.values():
+    if not x['data']: x['servidor'] = ''
+    if not x['revisao']: x['corretor'] = ''
+    if x['servidor'] or x['corretor']: regs.append(x)
+
 # ramo do direito (TPU/CNJ, apoio/assuntos-cnj.json): pelo código do assunto no acervo; senão pelo nome do assunto
 CNJ = ler('apoio/assuntos-cnj.json')['assuntos']
 RAMO_COD = {str(k): v.get('ramo') for k, v in CNJ.items()}
@@ -150,11 +177,6 @@ for x in regs:
         if not x['assunto'] and x['fonte'].startswith('histórico') and x['tipo'] != 'Embargos de declaração' and len(x['detalhe']) <= 80 and '\n' not in x['detalhe']: x['assunto'] = re.split(r'\s*[·|]\s*', x['detalhe'])[0].strip().rstrip('.')   # rótulo da pauta, como veio
         if x['assunto'] and not x['secao'] and SEC.get(N(x['assunto'])): x['secao'] = SEC[N(x['assunto'])].most_common(1)[0][0]; x['secaoInferida'] = True
 for x in regs: x['ramo'] = ramo(x)
-def ses_de(f):   # data da pauta a partir da fonte ("sessão 2026-11-13", "controle 26-10-2026", "pauta 27/04/2026", "histórico 2026-06-08")
-    m = re.search(r'(\d{4})-(\d{2})-(\d{2})', f)
-    if m: return m[0]
-    m = re.search(r'(\d{2})[-/](\d{2})[-/](\d{4})', f)
-    return f'{m[3]}-{m[2]}-{m[1]}' if m else ''
 for x in regs: x['sessao'] = ses_de(x['fonte'])
 ativos = {m['nome'] for m in EQ}
 por = collections.defaultdict(list)
@@ -171,11 +193,11 @@ def perfil(nome, L):
             'tipos': {k: t.get(k, 0) for k in TIPOS}, 'secoes': dict(s.most_common()), 'ramos': dict(rm.most_common()), 'assuntos': dict(a.most_common(12)),
             'cadastro': {'exp': m.get('exp') or [], 'pref': m.get('pref') or [], 'nao': m.get('nao') or []}}
 
-saida = {'schema': 'gabcmt.equipe.matriz', 'versao': 1, 'geradoEm': datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ'),
+saida = {'schema': 'gabcmt.equipe.matriz', 'versao': 2, 'geradoEm': datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ'),
          'geradoPor': 'scripts/equipe/matriz_minutas.py', 'tipos': TIPOS,
          'servidores': sorted((perfil(n, L) for n, L in por.items()), key=lambda p: -p['total']),
-         # uma linha por minuta: [redator, tipo, seção, ramo, assunto, corretor, só do histórico (1) ou das pautas do Git (0), data da pauta, data da minuta, processo (20 dígitos), complexidade 1 Ω · 2 Α · 3 Σ]
-         'minutas': sorted([x['servidor'], x['tipo'], x['secao'], x['ramo'], x['assunto'], x['corretor'], 1 if x['fonte'].startswith('histórico') else 0, x['sessao'], x['data'] or '', x['processo'], x['cx']] for x in regs)}
+         # uma linha por minuta: [redator, tipo, seção, ramo, assunto, corretor, só do histórico (1) ou das pautas do Git (0), data da pauta, data da minuta, processo (20 dígitos), complexidade 1 Ω · 2 Α · 3 Σ, data da correção, origem]
+         'minutas': sorted([x['servidor'], x['tipo'], x['secao'], x['ramo'], x['assunto'], x['corretor'], 1 if x['fonte'].startswith('histórico') else 0, x['sessao'], x['data'] or '', x['processo'], x['cx'], x['revisao'], x['fonte'].split(' ')[0]] for x in regs)}
 
 if '--gravar' in sys.argv:
     alvo = R / 'apoio/equipe-matriz.json'
