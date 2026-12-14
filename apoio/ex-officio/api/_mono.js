@@ -109,8 +109,8 @@ module.exports = async (req, res, u) => {
       }
       const itens = registros.filter(vale).map(r => { const k = dg(r.processo); return Object.assign({}, A.base[k] || { cnj: r.processo, tarefa: 'fora do acervo' }, item(r), { noAcervo: !!A.base[k], urgNova: !urgAnt.has(k) }); });
       const tem = {}; itens.forEach(i => { if (i.ctl.urgTipo) tem[dg(i.cnj)] = 1; });
-      const ft = await require('./_forca').ler(L, registros, A.base);
-      return res.status(200).json({ mono: true, itens, sugestoes: A.sug.filter(b => !tem[dg(b.cnj)]), previa: [], ft, atualizadoEm: doc.atualizado_em || '' });
+      const painel = await require('./_painelmono').ler(L, registros, A.base).catch(() => null);
+      return res.status(200).json({ mono: true, itens, sugestoes: A.sug.filter(b => !tem[dg(b.cnj)]), previa: [], painel, atualizadoEm: doc.atualizado_em || '' });
     }
     if (req.method !== 'POST') return res.status(405).json({ erro: 'método não aceito' });
     const b = req.body || {}, cnj = String(b.cnj || '');
