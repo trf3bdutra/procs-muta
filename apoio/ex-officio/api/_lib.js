@@ -32,12 +32,26 @@ function assinar(v) { return crypto.createHmac('sha256', segredo()).update(v).di
 const FUSO = 4 * 3600e3;
 function diaLocal(t) { return new Date(t - FUSO).toISOString().slice(0, 10); }
 function fimDoDia(t) { return Math.floor((t - FUSO) / 864e5) * 864e5 + 864e5 + FUSO; }
+/* Teams (14/12/2026): o site abre como guia "Site" do Teams, dentro de um iframe de teams.microsoft.com. Lá o cookie
+   SameSite=Lax não vai nas chamadas da página e o login não ficava. Por isso o cookie da sessão é SameSite=None, Secure e
+   Partitioned (CHIPS: guardado à parte para cada site que incorpora a página). Como o None deixaria o cookie ir também em
+   pedidos de outros sites, quem() recusa gravação (POST, PUT, DELETE) com Origin de outro site: o mesmo efeito que o Lax tinha. */
+const SESS_ATTR = 'Path=/; HttpOnly; Secure; SameSite=None; Partitioned';
+function origemOk(req) {
+  const m = String(req.method || 'GET').toUpperCase(); if (m === 'GET' || m === 'HEAD' || m === 'OPTIONS') return true;
+  const o = (req.headers || {}).origin; if (!o || o === 'null') return true;
+  if (/^(chrome|moz|safari-web)-extension:\/\//.test(o)) return true;
+  let h; try { h = new URL(o).host; } catch (e) { return false; }
+  const host = String((req.headers || {})['x-forwarded-host'] || (req.headers || {}).host || '').split(',')[0].trim();
+  return !!host && h === host;
+}
 function emitir(res, nome) {
   const agora = Date.now(), exp = Math.min(fimDoDia(agora), agora + HORAS * 3600e3), v = Buffer.from(JSON.stringify({ u: nome, e: exp, d: diaLocal(agora) })).toString('base64url');
-  res.setHeader('Set-Cookie', `cmt_eq=${v}.${assinar(v)}; Path=/; HttpOnly; Secure; SameSite=Lax; Max-Age=${Math.max(1, Math.ceil((exp - agora) / 1000))}`);
+  res.setHeader('Set-Cookie', `cmt_eq=${v}.${assinar(v)}; ${SESS_ATTR}; Max-Age=${Math.max(1, Math.ceil((exp - agora) / 1000))}`);
 }
-function sair(res) { res.setHeader('Set-Cookie', 'cmt_eq=; Path=/; HttpOnly; Secure; SameSite=Lax; Max-Age=0'); }
+function sair(res) { res.setHeader('Set-Cookie', ['cmt_eq=; ' + SESS_ATTR + '; Max-Age=0', 'cmt_eq=; Path=/; HttpOnly; Secure; SameSite=Lax; Max-Age=0']); }
 function quem(req) {
+  if (!origemOk(req)) return null;
   const m = /(?:^|;\s*)cmt_eq=([^;]+)/.exec(req.headers.cookie || ''); if (!m) return null;
   const [v, s] = m[1].split('.'); if (!v || !s) return null;
   try { if (!igual(assinar(v), s)) return null; const o = JSON.parse(Buffer.from(v, 'base64url').toString()), t = Date.now(); return o.e > t && o.d === diaLocal(t) ? o.u : null; } catch (e) { return null; }
@@ -286,6 +300,6 @@ async function quemConsulta(req) {
     return { nome: o.n || 'consulta', versao: o.v, usuario: 'Consulta · ' + (o.n || 'sem nome') };
   } catch (e) { return null; }
 }
-module.exports = { diaLocal, fimDoDia, ghFetch, gh, token, gestor, norm, equipe, conferir, emitir, sair, quem, exigir, lerJson, gravarJson, dataOk, acessos, lerGrande, commitArquivos,
+module.exports = { origemOk, diaLocal, fimDoDia, ghFetch, gh, token, gestor, norm, equipe, conferir, emitir, sair, quem, exigir, lerJson, gravarJson, dataOk, acessos, lerGrande, commitArquivos,
   cfgTriagem, chaveTriagem, confereChaveTriagem, emitirTriagem, sairTriagem, quemTriagem,
   cfgConsulta, chaveConsulta, confereChaveConsulta, emitirConsulta, sairConsulta, quemConsulta };

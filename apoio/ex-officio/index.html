@@ -2479,84 +2479,100 @@ html[data-theme=dark] #urg.urg-col .pc.ux{background:#132835!important;border-co
 </style>
 <style id="pm-css">
 #v-pauta:not(.mono) #pmono{display:none!important}
-#v-pauta.mono.pm-on .pt-corpo,#v-pauta.mono.pm-on #pp-lst,#v-pauta.mono.pm-on #mono-n{display:none!important}
+#v-pauta.mono.pm-on .pt-hd,#v-pauta.mono.pm-on #pp-lst,#v-pauta.mono.pm-on #mono-n{display:none!important}
 #pmono{margin:0 0 22px;color:var(--ei)}
-#pmono .pm-h h2{margin:2px 0 4px;font:400 26px var(--eser);color:var(--ei)}
-#pmono .pm-h h2 em{font-style:italic;color:var(--eo)}
-#pmono .pm-d{margin:0;font-size:12.5px;color:var(--em)}
-#pmono .pm-abas{display:flex;flex-wrap:wrap;gap:4px;margin:0 0 12px;border-bottom:1px solid var(--el)}
-#pmono .pm-abas button{all:unset;cursor:pointer;padding:8px 14px 9px;font-size:14px;font-weight:600;color:var(--em);border-bottom:3px solid transparent;margin-bottom:-1px}
-#pmono .pm-abas button small{font:400 11px var(--emono);margin-left:5px;opacity:.8}
-#pmono .pm-abas button[aria-selected=true]{color:var(--ei);border-bottom-color:var(--eo)}
-#pmono .pm-abas button:focus-visible{outline:2px solid var(--eg)}
-#pmono .pm-modo{margin-left:auto}
-#pmono .seg button small{opacity:.75;margin-left:3px}
-#pmono .pm-nums{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));border-top:2px solid var(--ei);border-bottom:1px solid var(--el);margin:4px 0 12px}
-#pmono .pm-n{all:unset;cursor:pointer;padding:10px 12px;border-right:1px solid var(--el)}
-#pmono .pm-n:last-child{border-right:0}
-#pmono .pm-n b{display:block;font:400 24px var(--eser);color:var(--ei)}
-#pmono .pm-n small{font:400 10px var(--emono);letter-spacing:.1em;text-transform:uppercase;color:var(--em)}
-#pmono .pm-n.on{background:var(--eos,#f5efd9);box-shadow:inset 0 -3px 0 var(--eo)}
-#pmono .pm-n:focus-visible,#pmono .pm-cel:focus-visible,#pmono .pm-cnj:focus-visible{outline:2px solid var(--eg)}
-#pmono .pm-bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0 0 10px}
-#pmono .pm-sel,#pmono .pm-rs{font:inherit;font-size:12.5px;padding:5px 6px;border:1px solid var(--el);border-radius:4px;background:var(--ep);color:var(--ei)}
-#pmono .pm-q{flex:1;min-width:220px;padding:6px 9px;border:1px solid var(--el);border-radius:4px;background:var(--ep);color:var(--ei);font:inherit;font-size:13px}
-#pmono .pm-blk{font-size:12px}
-#pmono .pm-tw{overflow:auto;border-top:1px solid var(--el)}
-#pmono .pm-t,#pmono .pm-m{width:100%;border-collapse:collapse;font-size:12.5px}
-#pmono th{text-align:left;font:400 10px var(--emono);letter-spacing:.1em;text-transform:uppercase;color:var(--em);padding:7px 8px;border-bottom:1px solid var(--el);background:var(--ecd,#fff)}
-#pmono .pm-t td{vertical-align:top;padding:8px;border-bottom:1px solid var(--el)}
-#pmono .pm-t td small{display:block;color:var(--em);margin-top:3px;line-height:1.35}
-#pmono .pm-t td>b{display:block}
-#pmono .pm-t td:nth-child(2){min-width:280px;max-width:480px}
-#pmono .pm-t td:nth-child(3){min-width:170px;max-width:320px}
-#pmono .pm-g td{background:var(--ep2);font:600 11px var(--emono);letter-spacing:.05em;text-transform:uppercase;color:var(--eo2)}
-#pmono .pm-g small{display:inline;color:var(--em);margin-left:6px}
-#pmono .pm-cnj{all:unset;cursor:pointer;font:500 12px var(--emono);color:var(--eg);white-space:nowrap}
-#pmono .pm-cnj:hover{text-decoration:underline}
-#pmono .pm-o{display:inline-block;margin:4px 4px 0 0;font:400 9.5px var(--emono);color:var(--eg);border:1px solid var(--eg);border-radius:3px;padding:0 4px}
-#pmono .pm-o.ur{color:var(--er);border-color:var(--er)}
-#pmono .pm-cf{font-style:italic}
-#pmono .pm-a{font:500 11.5px var(--emono)}
-#pmono .pm-c{margin-left:6px;font:400 10px var(--emono);font-style:normal;color:var(--em)}
-#pmono .pm-c.al{color:var(--eg)}#pmono .pm-c.ba{color:var(--er)}
-#pmono .pm-s{display:inline-block;font:500 10.5px var(--emono);padding:1px 6px;border-radius:3px;border:1px solid var(--el);white-space:nowrap}
-#pmono .pm-s.af{color:var(--eo2);border-color:var(--eo)}
-#pmono .pm-s.ok{color:var(--eg);border-color:var(--eg)}
-#pmono .pm-s.ok2{color:#fff;background:var(--eg);border-color:var(--eg)}
-#pmono .pm-tf.levar,#pmono .pm-lev{color:var(--er)!important}
-#pmono .pm-reg{white-space:nowrap;font-size:12px}
-#pmono .pm-m td{padding:3px;border-bottom:1px solid var(--el);text-align:center}
-#pmono .pm-m tbody th{font:400 12px var(--font,inherit);letter-spacing:0;text-transform:none;color:var(--ei);max-width:340px}
-#pmono .pm-cel{all:unset;cursor:pointer;display:block;padding:6px 4px;border-radius:3px;background:color-mix(in srgb,var(--eg) calc(var(--a)*45%),transparent)}
-#pmono .pm-cel b{font:500 14px var(--emono)}
-#pmono .pm-cel small{display:block;font:400 9.5px var(--emono);color:var(--ei)}
-#pmono .pm-tt{font:500 12px var(--emono);color:var(--em)}
-#pmono .pm-guia{margin:0 0 12px;border:1px solid var(--el);border-radius:4px;background:var(--ecd,#fff);padding:8px 12px}
-#pmono .pm-guia summary{cursor:pointer;font:400 10.5px var(--emono);letter-spacing:.12em;text-transform:uppercase;color:var(--eo2)}
-#pmono .pm-gh{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:10px;margin:10px 0}
-#pmono .pm-hp{border-left:3px solid var(--eo);padding:2px 0 2px 10px;font-size:12.5px}
-#pmono .pm-hp b i{font:600 12px var(--emono);color:var(--eo);font-style:normal;margin-right:6px}
-#pmono .pm-hb{display:block;font:400 10.5px var(--emono);color:var(--em)}
-#pmono .pm-hp p{margin:4px 0;color:var(--ei)}
-#pmono .pm-hp q{display:block;font:italic 12px var(--eser);color:var(--eg)}
-#pmono .pm-pa{margin:6px 0;font-size:12.5px;color:var(--em)}
-#pmono .pm-ro{margin:4px 0 6px 18px;padding:0;font-size:12.5px;columns:2;column-gap:28px}
-#pmono .pm-hip{display:inline-block;margin:0 6px 3px 0;font:500 10px var(--emono);color:var(--eo2);border:1px solid var(--eo);border-radius:3px;padding:0 4px}
-#pmono .pm-cp{all:unset;cursor:pointer;font:400 10px var(--emono);color:var(--eg);text-decoration:underline;margin-bottom:3px;display:inline-block}
-#pmono .pm-det{margin-top:6px;font-size:12px}
-#pmono .pm-det summary{cursor:pointer;font:400 10.5px var(--emono);color:var(--eg)}
-#pmono .pm-det dl{display:grid;grid-template-columns:auto 1fr;gap:3px 10px;margin:6px 0}
-#pmono .pm-det dt{font:500 10.5px var(--emono);color:var(--em)}
-#pmono .pm-det dd{margin:0}
-@media (max-width:760px){#pmono .pm-ro{columns:1}#pmono .pm-nums{grid-template-columns:repeat(3,minmax(0,1fr))}#pmono .pm-t thead{display:none}#pmono .pm-t tr{display:block;padding:8px 0;border-bottom:1px solid var(--el)}#pmono .pm-t td{display:block;border:0;padding:3px 0;max-width:none!important}}
-#pmono .pm-pfb{border-color:#c9a227;color:#7a5b00}
-#pmono .pm-pfb[aria-pressed="true"]{background:#c9a227;color:#fff}
-#pmono .pm-pfb small{font-weight:600;margin-left:2px}
-#pmono tr.pm-pref>td{background:rgba(201,162,39,.09)}
-#pmono tr.pm-pref>td:first-child{box-shadow:inset 3px 0 0 #c9a227}
-#pmono .pm-o.pf{background:#c9a227;color:#fff;border-color:#c9a227;font-weight:600}
-#pmono .pm-pfo{display:block;color:#7a5b00}
+:is(#pmono,#lst) .pm-h h2{margin:2px 0 4px;font:400 26px var(--eser);color:var(--ei)}
+:is(#pmono,#lst) .pm-h h2 em{font-style:italic;color:var(--eo)}
+:is(#pmono,#lst) .pm-d{margin:0;font-size:12.5px;color:var(--em)}
+:is(#pmono,#lst) .pm-abas{display:flex;flex-wrap:wrap;gap:4px;margin:0 0 12px;border-bottom:1px solid var(--el)}
+:is(#pmono,#lst) .pm-abas button{all:unset;cursor:pointer;padding:8px 14px 9px;font-size:14px;font-weight:600;color:var(--em);border-bottom:3px solid transparent;margin-bottom:-1px}
+:is(#pmono,#lst) .pm-abas button small{font:400 11px var(--emono);margin-left:5px;opacity:.8}
+:is(#pmono,#lst) .pm-abas button[aria-selected=true]{color:var(--ei);border-bottom-color:var(--eo)}
+:is(#pmono,#lst) .pm-abas button:focus-visible{outline:2px solid var(--eg)}
+:is(#pmono,#lst) .pm-modo{margin-left:auto}
+:is(#pmono,#lst) .seg button small{opacity:.75;margin-left:3px}
+:is(#pmono,#lst) .pm-nums{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));border-top:2px solid var(--ei);border-bottom:1px solid var(--el);margin:4px 0 12px}
+:is(#pmono,#lst) .pm-n{all:unset;cursor:pointer;padding:10px 12px;border-right:1px solid var(--el)}
+:is(#pmono,#lst) .pm-n:last-child{border-right:0}
+:is(#pmono,#lst) .pm-n b{display:block;font:400 24px var(--eser);color:var(--ei)}
+:is(#pmono,#lst) .pm-n small{font:400 10px var(--emono);letter-spacing:.1em;text-transform:uppercase;color:var(--em)}
+:is(#pmono,#lst) .pm-n.on{background:var(--eos,#f5efd9);box-shadow:inset 0 -3px 0 var(--eo)}
+:is(#pmono,#lst) .pm-n:focus-visible,:is(#pmono,#lst) .pm-cel:focus-visible,:is(#pmono,#lst) .pm-cnj:focus-visible{outline:2px solid var(--eg)}
+:is(#pmono,#lst) .pm-bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0 0 10px}
+:is(#pmono,#lst) .pm-sel,:is(#pmono,#lst) .pm-rs{font:inherit;font-size:12.5px;padding:5px 6px;border:1px solid var(--el);border-radius:4px;background:var(--ep);color:var(--ei)}
+:is(#pmono,#lst) .pm-q{flex:1;min-width:220px;padding:6px 9px;border:1px solid var(--el);border-radius:4px;background:var(--ep);color:var(--ei);font:inherit;font-size:13px}
+:is(#pmono,#lst) .pm-blk{font-size:12px}
+:is(#pmono,#lst) .pm-tw{overflow:auto;border-top:1px solid var(--el)}
+:is(#pmono,#lst) .pm-t,:is(#pmono,#lst) .pm-m{width:100%;border-collapse:collapse;font-size:12.5px}
+:is(#pmono,#lst) th{text-align:left;font:400 10px var(--emono);letter-spacing:.1em;text-transform:uppercase;color:var(--em);padding:7px 8px;border-bottom:1px solid var(--el);background:var(--ecd,#fff)}
+:is(#pmono,#lst) .pm-t td{vertical-align:top;padding:8px;border-bottom:1px solid var(--el)}
+:is(#pmono,#lst) .pm-t td small{display:block;color:var(--em);margin-top:3px;line-height:1.35}
+:is(#pmono,#lst) .pm-t td>b{display:block}
+:is(#pmono,#lst) .pm-t td:nth-child(2){min-width:280px;max-width:480px}
+:is(#pmono,#lst) .pm-t td:nth-child(3){min-width:170px;max-width:320px}
+:is(#pmono,#lst) .pm-g td{background:var(--ep2);font:600 11px var(--emono);letter-spacing:.05em;text-transform:uppercase;color:var(--eo2)}
+:is(#pmono,#lst) .pm-g small{display:inline;color:var(--em);margin-left:6px}
+:is(#pmono,#lst) .pm-cnj{all:unset;cursor:pointer;font:500 12px var(--emono);color:var(--eg);white-space:nowrap}
+:is(#pmono,#lst) .pm-cnj:hover{text-decoration:underline}
+:is(#pmono,#lst) .pm-o{display:inline-block;margin:4px 4px 0 0;font:400 9.5px var(--emono);color:var(--eg);border:1px solid var(--eg);border-radius:3px;padding:0 4px}
+:is(#pmono,#lst) .pm-o.ur{color:var(--er);border-color:var(--er)}
+:is(#pmono,#lst) .pm-cf{font-style:italic}
+:is(#pmono,#lst) .pm-a{font:500 11.5px var(--emono)}
+:is(#pmono,#lst) .pm-c{margin-left:6px;font:400 10px var(--emono);font-style:normal;color:var(--em)}
+:is(#pmono,#lst) .pm-c.al{color:var(--eg)}:is(#pmono,#lst) .pm-c.ba{color:var(--er)}
+:is(#pmono,#lst) .pm-s{display:inline-block;font:500 10.5px var(--emono);padding:1px 6px;border-radius:3px;border:1px solid var(--el);white-space:nowrap}
+:is(#pmono,#lst) .pm-s.af{color:var(--eo2);border-color:var(--eo)}
+:is(#pmono,#lst) .pm-s.ok{color:var(--eg);border-color:var(--eg)}
+:is(#pmono,#lst) .pm-s.ok2{color:#fff;background:var(--eg);border-color:var(--eg)}
+:is(#pmono,#lst) .pm-tf.levar,:is(#pmono,#lst) .pm-lev{color:var(--er)!important}
+:is(#pmono,#lst) .pm-reg{white-space:nowrap;font-size:12px}
+:is(#pmono,#lst) .pm-m td{padding:3px;border-bottom:1px solid var(--el);text-align:center}
+:is(#pmono,#lst) .pm-m tbody th{font:400 12px var(--font,inherit);letter-spacing:0;text-transform:none;color:var(--ei);max-width:340px}
+:is(#pmono,#lst) .pm-cel{all:unset;cursor:pointer;display:block;padding:6px 4px;border-radius:3px;background:color-mix(in srgb,var(--eg) calc(var(--a)*45%),transparent)}
+:is(#pmono,#lst) .pm-cel b{font:500 14px var(--emono)}
+:is(#pmono,#lst) .pm-cel small{display:block;font:400 9.5px var(--emono);color:var(--ei)}
+:is(#pmono,#lst) .pm-tt{font:500 12px var(--emono);color:var(--em)}
+:is(#pmono,#lst) .pm-guia{margin:0 0 12px;border:1px solid var(--el);border-radius:4px;background:var(--ecd,#fff);padding:8px 12px}
+:is(#pmono,#lst) .pm-guia summary{cursor:pointer;font:400 10.5px var(--emono);letter-spacing:.12em;text-transform:uppercase;color:var(--eo2)}
+:is(#pmono,#lst) .pm-gh{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:10px;margin:10px 0}
+:is(#pmono,#lst) .pm-hp{border-left:3px solid var(--eo);padding:2px 0 2px 10px;font-size:12.5px}
+:is(#pmono,#lst) .pm-hp b i{font:600 12px var(--emono);color:var(--eo);font-style:normal;margin-right:6px}
+:is(#pmono,#lst) .pm-hb{display:block;font:400 10.5px var(--emono);color:var(--em)}
+:is(#pmono,#lst) .pm-hp p{margin:4px 0;color:var(--ei)}
+:is(#pmono,#lst) .pm-hp q{display:block;font:italic 12px var(--eser);color:var(--eg)}
+:is(#pmono,#lst) .pm-pa{margin:6px 0;font-size:12.5px;color:var(--em)}
+:is(#pmono,#lst) .pm-ro{margin:4px 0 6px 18px;padding:0;font-size:12.5px;columns:2;column-gap:28px}
+:is(#pmono,#lst) .pm-hip{display:inline-block;margin:0 6px 3px 0;font:500 10px var(--emono);color:var(--eo2);border:1px solid var(--eo);border-radius:3px;padding:0 4px}
+:is(#pmono,#lst) .pm-cp{all:unset;cursor:pointer;font:400 10px var(--emono);color:var(--eg);text-decoration:underline;margin-bottom:3px;display:inline-block}
+:is(#pmono,#lst) .pm-det{margin-top:6px;font-size:12px}
+:is(#pmono,#lst) .pm-det summary{cursor:pointer;font:400 10.5px var(--emono);color:var(--eg)}
+:is(#pmono,#lst) .pm-det dl{display:grid;grid-template-columns:auto 1fr;gap:3px 10px;margin:6px 0}
+:is(#pmono,#lst) .pm-det dt{font:500 10.5px var(--emono);color:var(--em)}
+:is(#pmono,#lst) .pm-det dd{margin:0}
+@media (max-width:760px){#pmono .pm-ro{columns:1}:is(#pmono,#lst) .pm-nums{grid-template-columns:repeat(3,minmax(0,1fr))}:is(#pmono,#lst) .pm-t thead{display:none}:is(#pmono,#lst) .pm-t tr{display:block;padding:8px 0;border-bottom:1px solid var(--el)}:is(#pmono,#lst) .pm-t td{display:block;border:0;padding:3px 0;max-width:none!important}}
+/* cartões do painel no visual das monocráticas registradas */
+#lst.pm-lst .pm-it .pm-l2{display:flex;flex-direction:column;gap:2px;margin-top:3px;font-size:12px;color:var(--em);line-height:1.4}
+#lst.pm-lst .pm-it .pm-pp{color:var(--ei)}
+#lst.pm-lst .pm-it .pm-pc{font-size:11px}
+#lst.pm-lst .pm-it .pm-mt{display:flex;flex-wrap:wrap;gap:4px 8px;align-items:center}
+#lst.pm-lst .pm-it .pm-mt .pm-o{margin:0}
+#lst.pm-lst .pm-it .pm-tf{font:400 10.5px var(--emono)}
+#lst.pm-lst .pm-it .pm-tf.min{color:var(--eg)}
+#lst.pm-lst .pm-it .pm-tf.levar{color:var(--eo2)}
+#lst.pm-lst .pm-it .gb{align-items:center}
+#lst.pm-lst .pm-it .pm-rs{font:400 10.5px var(--emono);max-width:170px}
+#lst.pm-lst .pm-it{cursor:pointer}
+#lst.pm-lst .pm-it.pm-pref{background:rgba(201,162,39,.08)!important;box-shadow:inset 3px 0 0 #c9a227!important}
+#lst.pm-lst .pm-pfm{background:#c9a227!important;border-color:#c9a227!important;color:#fff!important;font-weight:600;padding:0 6px}
+#lst.pm-lst .pm-gh{padding:12px 10px 4px;font:400 10.5px var(--emono);letter-spacing:.1em;text-transform:uppercase;color:var(--eo2);border-bottom:1px solid var(--el)}
+#lst.pm-lst .pm-gh small{color:var(--em);margin-left:4px}
+:is(#pmono,#lst) .pm-pfb{border-color:#c9a227;color:#7a5b00}
+:is(#pmono,#lst) .pm-pfb[aria-pressed="true"]{background:#c9a227;color:#fff}
+:is(#pmono,#lst) .pm-pfb small{font-weight:600;margin-left:2px}
+:is(#pmono,#lst) tr.pm-pref>td{background:rgba(201,162,39,.09)}
+:is(#pmono,#lst) tr.pm-pref>td:first-child{box-shadow:inset 3px 0 0 #c9a227}
+:is(#pmono,#lst) .pm-o.pf{background:#c9a227;color:#fff;border-color:#c9a227;font-weight:600}
+:is(#pmono,#lst) .pm-pfo{display:block;color:#7a5b00}
 </style>
 </head>
 <body>
@@ -2570,6 +2586,8 @@ html[data-theme=dark] #urg.urg-col .pc.ux{background:#132835!important;border-co
       <p class="en-er" id="en-er" hidden></p>
       <button class="en-go" id="en-go" type="submit">Entrar</button>
       <p class="en-small">Acesso pessoal, criado pelo responsável pelo Gabinete. Esqueceu a senha? Procure-o.</p>
+      <p class="en-small" id="en-frame" hidden>Aberto dentro do Teams: se o login não ficar salvo, <a id="en-frame-a" href="/" target="_blank" rel="noopener">abra o site numa janela própria</a>.</p>
+      <script>try{if(window.top!==window){var ef=document.getElementById('en-frame');ef.hidden=false;document.getElementById('en-frame-a').href=location.href;}}catch(e){}</script>
     </form>
     <section class="en-story"><h2>Pauta da <em>equipe</em></h2>
       <p>Gabinete do Desembargador Federal Carlos Muta · Turma Regional de Mato Grosso do Sul.</p>
@@ -3654,10 +3672,10 @@ return {montar:montar,atrasadas:atrasadas};
     <div class="ctl-sec" id="ctl-sens"><div class="ctl-hd"><div><p class="ctl-k">Cuidar dos casos sensíveis</p><h2>Casos sensíveis</h2><p class="ctl-d">Saúde e outros casos que pedem acompanhamento mais próximo, pelo assunto, pelas etiquetas ou incluídos pela equipe.</p></div><span class="pil" id="pil-sens" role="group" aria-label="Ações da seção"></span></div></div>
     <section class="metas" id="sens"></section>
 
-    <section id="pmono" class="pmono" hidden aria-label="Painel de monocráticas"></section>
-    <div class="pt-mk" id="mk"></div>
+        <div class="pt-mk" id="mk"></div>
     <div class="pp-sec" id="pp-lst" data-m="pauta"><p class="ctl-k">03 / Preparar os votos</p><h2>Processos da pauta</h2><p class="ctl-d">Cada processo com minuta, correção e liberação, os controles do cartão e o prontuário ao lado.</p></div><div class="pt-corpo"><div class="pt-lista">
     <form class="urg-n mono-n" id="mono-n" hidden><b>Registrar minuta</b><input name="cnj" placeholder="nº CNJ do processo" required><select name="tipo"><option value="">pronunciamento…</option></select><input name="data" type="date" aria-label="Data da minuta" title="Data da minuta (hoje, se vazio)"><button class="b pri">Registrar</button><small class="mono-n-d">Se o processo estiver triado para monocrática, a minuta se vincula a ele; se não, o processo passa a monocrática e o destino anterior fica guardado.</small></form>
+    <section id="pmono" class="pmono" hidden aria-label="Painel de monocráticas"></section>
     <section class="pt-hd" aria-label="Filtros e seleção da lista">
     <div class="ed-tabs" id="ed-tabs" hidden><div class="ed-tags" id="ed-tags" role="group" aria-label="Filtros por tema" hidden></div><div class="ed-tg" id="ed-tl" role="group" aria-label="Escopo e exportação"></div><span class="sp"></span><div class="ed-tg" id="ed-tr"></div></div>
     <div class="ed-strip" id="ed-strip" role="group" aria-label="Busca, filtros e seleção" hidden></div>
@@ -4246,6 +4264,7 @@ function render(){
   $('#f-meta i').textContent=mt;$('#f-pri').setAttribute('aria-pressed',String(!!S.fPri));$('#f-meta').setAttribute('aria-pressed',String(!!S.fMeta));marcaSeg('#esc',S.escopo);marcaSeg('#modo',S.modo);
   var rs=$('#f-resp'),vr=S.fResp;rs.innerHTML='<option value="">Todos os responsáveis e revisores</option>'+nomesEquipe().map(function(x){return '<option'+(x===vr?' selected':'')+'>'+esc(x)+'</option>';}).join('');
   var ns=Object.keys(S.sel).filter(function(k){return S.sel[k];}).length;$('#sel-n').textContent=$('#v-pauta')._ed?'· '+ns+' selecionado'+(ns===1?'':'s'):ns+' selecionado(s)';
+  if(MO&&$('#v-pauta').classList.contains('pm-on'))return;/* o painel único já pintou a lista (pmPintar) */
   msitBarra(MO,ED,L);/* as abas de situação das decisões aparecem também com a lista vazia (antes ficavam escondidas e o filtro "Em produção" sumia com tudo) */
   if(!V.length){$('#lst').innerHTML='<div class="empty">'+(L.length?(S.escopo==='meus'?(MO?'Nenhuma monocrática sua. Clique em "Todos" ou registre uma acima.':'Nenhum processo seu nesta pauta. Clique em "Minhas minutas" para voltar a todos.'):'Nenhum processo com esses filtros.'):(MO?'Nenhuma monocrática registrada. Use a faixa Registrar monocrática ou crie a partir de uma urgência.':'Esta sessão ainda não tem pauta.'))+'</div>';return;}
   /* na pauta (visual editorial) a listagem é só em lista; a planilha continua nas Monocráticas */
@@ -4304,22 +4323,30 @@ function pmPintar(MO){var box=$('#pmono'),vp=$('#v-pauta');if(!box)return;var P=
   var pfBt=npf?'<button type="button" class="b pm-pfb" data-pm-pref aria-pressed="'+!!PMS.pref+'" title="Casos preferenciais da triagem de monocrática dos conselhos profissionais, em qualquer situação no PJe">★ Preferenciais <small>'+npf+'</small></button>':'';
   var bar='<div class="pm-bar">'+pfBt+pjeSel+etSel+hpSel+rsSel+ctSel+grSel+(PMS.bloco?'<button type="button" class="b pm-blk" data-pm-bloco="" title="Tirar o filtro do bloco">'+esc(PMS.bloco)+' ×</button>':'')+
     '<input type="search" class="pm-q" placeholder="Buscar processo, matéria, precedente…" value="'+esc(PMS.q)+'"><span class="seg pm-modo"><button type="button" data-pm-modo="lista" aria-pressed="'+(PMS.modo==='lista')+'">Lista</button><button type="button" data-pm-modo="matriz" aria-pressed="'+(PMS.modo==='matriz')+'">Matriz</button></span></div>';
-  box.innerHTML=h+pmGuia()+bar+(PMS.modo==='matriz'?pmMatriz(A):pmLista(pmFiltra(A,false)));}
+  box.innerHTML=h+pmGuia()+bar;var lst=$('#lst');if(lst){lst.className='lst cards pm-lst';lst.innerHTML=PMS.modo==='matriz'?pmMatriz(A):pmLista(pmFiltra(A,false));}}
 function pmLista(L){if(!L.length)return '<div class="empty">Nenhum processo com esses filtros.</div>';var CO={Alta:0,'Média':1,Baixa:2},chave={bloco:function(x){return x.bloco;},resp:function(x){return x.servidor||'Sem responsável';},etapa:function(x){return x.etapa;}}[PMS.gr];
   L=L.slice().sort(function(a,b){return (b.preferencial?1:0)-(a.preferencial?1:0)||(CO[a.certeza]!=null?CO[a.certeza]:3)-(CO[b.certeza]!=null?CO[b.certeza]:3)||String(a.desde||'9').localeCompare(String(b.desde||'9'));});
-  if(!chave)return '<div class="pm-tw"><table class="pm-t"><thead><tr><th>Processo</th><th>Matéria e proposta</th><th>Fundamento</th><th>Responsável</th><th>Etapa e tarefa</th><th></th></tr></thead><tbody>'+L.map(pmLinha).join('')+'</tbody></table></div>';
+  if(!chave)return L.map(pmCartao).join('');
   var g={},ord=[];L.forEach(function(x){var k=chave(x);if(!g[k]){g[k]=[];ord.push(k);}g[k].push(x);});
   ord.sort(function(a,b){return PMS.gr==='etapa'?PM_ET.indexOf(a)-PM_ET.indexOf(b):g[b].length-g[a].length||a.localeCompare(b,'pt');});
-  return '<div class="pm-tw"><table class="pm-t"><thead><tr><th>Processo</th><th>Matéria e proposta</th><th>Fundamento</th><th>Responsável</th><th>Etapa e tarefa</th><th></th></tr></thead><tbody>'+ord.map(function(b){return '<tr class="pm-g"><td colspan="6">'+esc(b)+' <small>'+g[b].length+'</small></td></tr>'+g[b].map(pmLinha).join('');}).join('')+'</tbody></table></div>';}
-function pmLinha(x){var pj=pmPje(x),meu=nq(x.servidor)===nq(U.eu)||!x.servidor;
-  var acao=x.etapa==='A minutar'&&pj==='min'&&(U.gestor||meu)?'<button type="button" class="b pri pm-reg" data-pm-reg="'+esc(x.cnj)+'" title="Depois de salvar a minuta no PJe: registra quem minutou e a data de hoje">Registrar minuta</button>':pj==='levar'&&x.etapa==='A minutar'?'<small class="pm-lev">mover para Minutar ato judicial</small>':'';
-  var sel=U.gestor&&x.etapa==='A minutar'?'<select class="pm-rs" data-pm-rs="'+esc(x.cnj)+'" aria-label="Responsável"><option value="">—</option>'+(S.eq||[]).map(function(n){return '<option'+(nq(n)===nq(x.servidor)?' selected':'')+'>'+esc(n)+'</option>';}).join('')+'</select>':esc(x.servidor||'—');
-  var cert=x.certeza?'<em class="pm-c '+nq(x.certeza).slice(0,2)+'">'+esc(x.certeza)+'</em>':'';
-  var pf=x.preferencial,org=(pf?'<span class="pm-o pf" title="Triagem de monocrática dos conselhos profissionais">★ preferencial</span>':'')+(x.origens||[]).filter(function(o){return o!=='Preferencial';}).map(function(o){return '<span class="pm-o">'+esc(o)+'</span>';}).join('')+(x.urgencia?'<span class="pm-o ur" title="Pedido urgente">urgente</span>':'');
-  return '<tr data-k="'+dg(x.cnj)+'"'+(pf?' class="pm-pref"':'')+'><td class="pm-nc"><button type="button" class="pm-cnj" data-pm-pro="'+esc(x.cnj)+'" title="Abrir o prontuário do processo">'+esc(x.cnj)+'</button><small>'+esc(x.classe||'')+'</small>'+org+'</td>'+
-    '<td><b>'+esc(x.materia||x.assunto||'')+'</b>'+(x.proposta?'<small>'+esc(x.proposta)+'</small>':'')+(x.conferencia&&!/^Sem pend/i.test(x.conferencia)?'<small class="pm-cf">'+esc(x.conferencia)+'</small>':'')+(pf?'<small class="pm-pfo">Triagem dos conselhos: '+esc([pf.apto,pf.obs,pf.data?br(pf.data):''].filter(Boolean).join(' · '))+'</small>':'')+pmDet(x.detalhe)+'</td>'+
-    '<td>'+(x.hip&&PM_HIP[x.hip]?'<span class="pm-hip" title="'+esc(PM_HIP[x.hip].b)+'">'+x.hip+' · '+esc(PM_HIP[x.hip].t)+'</span><button type="button" class="pm-cp" data-pm-cp="'+x.hip+'" title="Copiar o dispositivo padrão desta hipótese">copiar dispositivo</button>':'')+(x.art932?'<b class="pm-a">'+esc(x.art932)+'</b>':'')+cert+(x.precedente?'<small>'+esc(x.precedente)+'</small>':'')+'</td>'+
-    '<td>'+sel+'</td><td><span class="pm-s '+(PM_ETC[x.etapa]||'')+'">'+esc(x.etapa)+'</span><small class="pm-tf '+pj+'">'+esc(x.tarefa||'fora do acervo atual do PJe')+(x.dataMinuta?' · minutada em '+esc(br(x.dataMinuta)):'')+'</small></td><td>'+acao+'</td></tr>';}
+  return ord.map(function(b){return '<div class="pm-gh">'+esc(b)+' <small>'+g[b].length+'</small></div>'+g[b].map(pmCartao).join('');}).join('');}
+/* o processo do painel no mesmo cartão das monocráticas registradas (linha com número, classe, ato e assunto; responsável e etapas à direita) */
+function pmCartao(x){var pj=pmPje(x),meu=nq(x.servidor)===nq(U.eu)||!x.servidor,k=dg(x.cnj),pf=x.preferencial,oM=Math.max(0,PM_ET.indexOf(x.etapa)),h=x.hip&&PM_HIP[x.hip];
+  var sv=function(d){return '<svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+d+'</svg>';};
+  var stp=[['Minuta','<path d="M4 20h4l10-10-4-4L4 16z"/>'],['Revisão','<path d="M5 12.5l4.5 4.5L19 7.5"/>'],['Para assinatura','<path d="M4 12l15-7-5 15-3-6z"/>'],['Assinada','<path d="M4 17c3-6 5-9 7-9s0 8 2 8 2-4 4-4 2 3 4 3M4 21h16"/>']]
+    .map(function(e,i){var ok=i+1<=oM;return (i?'<i class="ln'+(ok?' ok':'')+'"></i>':'')+'<span class="sp'+(ok?' ok':'')+'" role="img" title="'+e[0]+(ok?'':' · ainda não')+'" aria-label="'+e[0]+(ok?'':' · ainda não')+'">'+sv(e[1])+'</span>';}).join('');
+  var acao=x.etapa==='A minutar'&&pj==='min'&&(U.gestor||meu)?'<button type="button" class="b pri pm-reg" data-pm-reg="'+esc(x.cnj)+'" title="Depois de salvar a minuta no PJe: registra quem minutou e a data de hoje">Registrar minuta</button>':'';
+  var resp=U.gestor&&x.etapa==='A minutar'?'<select class="pm-rs" data-pm-rs="'+esc(x.cnj)+'" aria-label="Responsável" title="Responsável pela minuta"><option value="">Min. —</option>'+(S.eq||[]).map(function(n){return '<option value="'+esc(n)+'"'+(nq(n)===nq(x.servidor)?' selected':'')+'>Min. '+esc(n)+'</option>';}).join('')+'</select>':(x.servidor?'<span class="mr-tg"><span>Min. <b>'+esc(x.servidor)+'</b>'+(x.dataMinuta?' · '+esc(br(x.dataMinuta).slice(0,5)):'')+'</span></span>':'');
+  var org=(x.origens||[]).filter(function(o){return o!=='Preferencial';}).map(function(o){return '<span class="pm-o">'+esc(o)+'</span>';}).join('');
+  var sit='<span class="pm-tf '+pj+'">'+esc(x.tarefa||'fora do acervo atual do PJe')+(x.desde?' · desde '+esc(br(x.desde)):'')+'</span>';
+  return '<article class="pc cpt edr mrw pm-it ee'+oM+(pf?' pm-pref':'')+'" data-k="'+k+'" data-pm-cnj="'+esc(x.cnj)+'" title="Clique na linha para abrir o prontuário">'+
+    '<div class="rw"><span class="ga"><div class="it" title="'+esc(h?'Hipótese '+x.hip+' · '+h.t+' ('+h.b+')':'')+'">'+(x.hip||'—')+'</div><div class="id">'+
+    '<span class="mr-l1"><span class="cnj">'+esc(x.cnj)+'</span>'+(x.classe?'<span class="mr-cl" title="Classe: '+esc(x.classe)+'">'+esc(siglaClasse(x.classe))+'</span>':'')+
+    '<span class="mr-ta" title="'+esc(h?h.b:'')+'">'+esc(h?h.t:(x.tipoAto||'pronunciamento não informado'))+'</span><span class="mr-as" title="'+esc(x.materia||x.assunto||'')+'">· '+esc(x.materia||x.assunto||'assunto não informado')+'</span>'+
+    (pf?'<em class="mt pm-pfm" title="'+esc('Triagem de monocrática dos conselhos profissionais: '+[pf.apto,pf.obs,pf.data?br(pf.data):''].filter(Boolean).join(' · '))+'">★ Preferencial</em>':'')+(x.certeza?'<em class="pm-c '+nq(x.certeza).slice(0,2)+'">'+esc(x.certeza)+'</em>':'')+(x.urgencia?'<em class="e-urg pend">urgente</em>':'')+'</span>'+
+    '<span class="pm-l2">'+(x.proposta?'<span class="pm-pp">'+esc(x.proposta)+'</span>':'')+(x.precedente?'<span class="pm-pc">'+esc(x.precedente)+'</span>':'')+(pf?'<span class="pm-pfo">Triagem dos conselhos: '+esc([pf.apto,pf.obs,pf.data?br(pf.data):''].filter(Boolean).join(' · '))+'</span>':'')+
+    '<span class="pm-mt">'+sit+org+(h?'<button type="button" class="pm-cp" data-pm-cp="'+x.hip+'" title="Copiar o dispositivo padrão desta hipótese">copiar dispositivo</button>':'')+'</span>'+pmDet(x.detalhe)+'</span></div></span>'+
+    '<span class="gb">'+acao+resp+'<div class="pr"><div class="stp" role="group" aria-label="Etapa: '+esc(x.etapa)+'">'+stp+'</div></div></span></div></article>';}
 function pmDet(d){if(!d)return '';var L=[['Sentença',d.sentenca],['Fundamento',d.fundamento],['Recurso',d.recurso],['Preparo',d.preparo],['Contrarrazões',d.contrarrazoes],['Pendências',d.pendencias]].filter(function(r){return r[1];});
   return '<details class="pm-det"><summary>Leitura dos autos</summary><dl>'+L.map(function(r){return '<dt>'+r[0]+'</dt><dd>'+esc(r[1])+'</dd>';}).join('')+'</dl><small>'+esc(d.fonte||'')+'</small></details>';}
 function pmMatriz(A){var L=pmFiltra(A,true),eixo=PMS.mx,cols,colDe,rowDe;
@@ -4333,7 +4360,7 @@ function pmMatriz(A){var L=pmFiltra(A,true),eixo=PMS.mx,cols,colDe,rowDe;
       return '<td>'+(v.length?'<button type="button" class="pm-cel" data-pm-cel="'+esc(eixo+'|'+r+'|'+c)+'" style="--a:'+Math.min(1,v.length/8)+'"><b>'+v.length+'</b>'+(eixo==='bc'&&pend!==v.length?'<small>'+pend+' a minutar</small>':'')+'</button>':'')+'</td>';}).join('')+'<td class="pm-tt">'+tot[r]+'</td></tr>';}).join('')+'</tbody></table></div>';}
 function pmPost(cnj,campos,ok){return api('/api/pauta?mono=1',{method:'POST',body:JSON.stringify({cnj:cnj,mono:true,campos:campos})}).then(function(){toast(ok);carregar(true);})
   .catch(function(e){if(e.status===401){entrada();return;}toast('Não gravou: '+(e.message||e.erro||'erro'));});}
-document.addEventListener('click',function(e){var t=e.target.closest&&e.target.closest('#pmono [data-pm-aba],#pmono [data-pm-pje],#pmono [data-pm-et],#pmono [data-pm-modo],#pmono [data-pm-mx],#pmono [data-pm-cel],#pmono [data-pm-bloco],#pmono [data-pm-reg],#pmono [data-pm-pro],#pmono [data-pm-cp],#pmono [data-pm-pref]');if(!t)return;
+document.addEventListener('click',function(e){var t=e.target.closest&&e.target.closest('#pmono [data-pm-aba],#pmono [data-pm-pje],#pmono [data-pm-et],#pmono [data-pm-modo],#pmono [data-pm-mx],#pmono [data-pm-cel],#pmono [data-pm-bloco],#pmono [data-pm-reg],#pmono [data-pm-pro],#pmono [data-pm-cp],#pmono [data-pm-pref],#lst [data-pm-cel],#lst [data-pm-reg],#lst [data-pm-cp],#lst [data-pm-mx]');if(!t)return;
   var a=function(n){return t.getAttribute(n);};
   if(t.hasAttribute('data-pm-aba')){PMS.aba=a('data-pm-aba');PMS.bloco='';if(PMS.aba==='reg'&&!S.msit)S.msit='todos';render();return;}
   if(t.hasAttribute('data-pm-pref')){PMS.pref=!PMS.pref;pmPintar(true);return;}
@@ -4346,11 +4373,15 @@ document.addEventListener('click',function(e){var t=e.target.closest&&e.target.c
   if(t.hasAttribute('data-pm-cp')){var hp=PM_HIP[+a('data-pm-cp')];if(hp){try{navigator.clipboard.writeText(hp.d);toast('Dispositivo copiado: '+hp.t);}catch(x){toast(hp.d);}}return;}
   if(t.hasAttribute('data-pm-pro')){var c=a('data-pm-pro');if(window.CMTUniversal&&window.CMTUniversal.abrir)window.CMTUniversal.abrir(c,{modo:'pro'});else{try{navigator.clipboard.writeText(c);toast('Número copiado.');}catch(x){}}return;}
   if(t.hasAttribute('data-pm-reg')){var cn=a('data-pm-reg'),x=(S.painel.itens||[]).filter(function(i){return i.cnj===cn;})[0]||{};t.disabled=true;t.textContent='Gravando…';var cp={registroMinuta:true};if(U.gestor&&x.servidor)cp.servidor=x.servidor;pmPost(cn,cp,'Minuta registrada: '+cn);}});
-document.addEventListener('change',function(e){var s=e.target.closest&&e.target.closest('#pmono [data-pm-rs],#pmono [data-pm-f]');if(!s)return;
+document.addEventListener('change',function(e){var s=e.target.closest&&e.target.closest('#lst [data-pm-rs],#pmono [data-pm-f]');if(!s)return;
   if(s.hasAttribute('data-pm-f')){PMS[s.getAttribute('data-pm-f')]=s.value;pmPintar(true);return;}
   var cn=s.getAttribute('data-pm-rs');pmPost(cn,{servidor:s.value},'Responsável: '+(s.value||'nenhum'));});
 document.addEventListener('toggle',function(e){if(e.target.classList&&e.target.classList.contains('pm-guia'))PMS.guia=e.target.open;},true);
 document.addEventListener('input',function(e){if(!(e.target.classList&&e.target.classList.contains('pm-q')))return;PMS.q=e.target.value;clearTimeout(PMS._t);PMS._t=setTimeout(function(){pmPintar(true);var q=document.querySelector('#pmono .pm-q');if(q){q.focus();q.setSelectionRange(q.value.length,q.value.length);}},220);});
+/* clique na linha de um processo do painel: o prontuário ao lado, se ele já for monocrática registrada; senão o prontuário completo */
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('#lst .pm-it');if(!a||e.target.closest('button,input,select,textarea,a,label,summary,details'))return;
+  var k=a.getAttribute('data-k');if(typeof lista==='function'&&lista().some(function(i){return dg(i.cnj)===k;}))return;
+  e.stopImmediatePropagation();if(window.CMTUniversal)CMTUniversal.abrir(a.getAttribute('data-pm-cnj'),{modo:'pro'});},true);
 /* painel superior da pauta: título da sessão, marcos ligados pelo trilho (feito · hoje · próximo · futuro) e o progresso */
 var TRI={pautarAte:'<path d="M5 21V4h11l-2 4 2 4H5"/>',inicioPreparacao:'<rect x="6" y="4" width="12" height="17" rx="2"/><path d="M9 3h6v3H9zM9 12h6M9 16h4"/>',
   entregaMinutas:'<path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 14l2 2 4-4"/>',liberacao:'<rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 7.5-2"/>',

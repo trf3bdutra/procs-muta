@@ -39,7 +39,10 @@ test('página: o painel substitui a lista; Registradas mostra a de antes', () =>
   assert.match(h, /function pmPintar\(MO\)/);
   assert.match(h, /function pmMatriz\(A\)/);
   assert.match(h, /S\.painel=d\.painel\|\|null/);
-  assert.match(h, /#v-pauta\.mono\.pm-on \.pt-corpo/);
+  assert.match(h, /#v-pauta\.mono\.pm-on \.pt-hd/);
+  assert.match(h, /function pmCartao\(x\)/);
+  const head = h.slice(0, h.indexOf('<body>')).replace(/<style[\s\S]*?<\/style>|<script[\s\S]*?<\/script>|<[^>]+>/g, '').trim();
+  assert.equal(head, 'Ex Officio · Gabinete CMT', 'nenhum CSS solto no head (aparecia como texto no carregamento)');
   assert.ok(!/Força-tarefa/.test(h.slice(h.indexOf('function pmPintar'), h.indexOf('function pmLista'))));
 });
 
