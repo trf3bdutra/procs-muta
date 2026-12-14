@@ -2484,7 +2484,12 @@ html[data-theme=dark] #urg.urg-col .pc.ux{background:#132835!important;border-co
 #pmono .pm-h h2{margin:2px 0 4px;font:400 26px var(--eser);color:var(--ei)}
 #pmono .pm-h h2 em{font-style:italic;color:var(--eo)}
 #pmono .pm-d{margin:0;font-size:12.5px;color:var(--em)}
-#pmono .pm-abas{display:flex;flex-wrap:wrap;margin:14px 0 12px}
+#pmono .pm-abas{display:flex;flex-wrap:wrap;gap:4px;margin:0 0 12px;border-bottom:1px solid var(--el)}
+#pmono .pm-abas button{all:unset;cursor:pointer;padding:8px 14px 9px;font-size:14px;font-weight:600;color:var(--em);border-bottom:3px solid transparent;margin-bottom:-1px}
+#pmono .pm-abas button small{font:400 11px var(--emono);margin-left:5px;opacity:.8}
+#pmono .pm-abas button[aria-selected=true]{color:var(--ei);border-bottom-color:var(--eo)}
+#pmono .pm-abas button:focus-visible{outline:2px solid var(--eg)}
+#pmono .pm-modo{margin-left:auto}
 #pmono .seg button small{opacity:.75;margin-left:3px}
 #pmono .pm-nums{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));border-top:2px solid var(--ei);border-bottom:1px solid var(--el);margin:4px 0 12px}
 #pmono .pm-n{all:unset;cursor:pointer;padding:10px 12px;border-right:1px solid var(--el)}
@@ -4230,8 +4235,8 @@ function render(){
    (Agravos, Apelações) e Triagem (o que ainda precisa ir para Minutar ato judicial), com modo Lista e modo Matriz.
    O número abre o prontuário (o mesmo da HERO); Registrar minuta usa o POST do Controle de decisões (registroMinuta).
    A aba Registradas mostra a lista de antes (cartões com produção, revisão e assinatura). */
-var PMS={aba:'agravo',modo:'lista',pje:'trab',et:'',resp:'',cert:'',q:'',bloco:'',mx:'bc'};
-var PM_ABAS=[['agravo','Agravos'],['apelacao','Apelações'],['triagem','Triagem · levar a Minutar'],['reg','Registradas']];
+var PMS={aba:'agravo',modo:'lista',pje:'trab',et:'',resp:'',cert:'',q:'',bloco:'',mx:'bc',gr:''};
+var PM_ABAS=[['agravo','Agravos'],['apelacao','Apelações'],['triagem','Triagem'],['reg','Registradas']];
 var PM_ET=['A minutar','Minutada','Revisada','Para assinatura','Assinada'],PM_CERT=['Alta','Média','Baixa',''];
 var PM_ETC={'A minutar':'af',Minutada:'ok',Revisada:'ok','Para assinatura':'ok','Assinada':'ok2'};
 function pmPje(x){var t=x.tarefa||'';return /^(Triagem de Gabinete|Analisar tipo de decis|Recebidos)/.test(t)?'levar':x.naMinutar?'min':/prazo em curso/i.test(t)?'prazo':/^\[Sess/.test(t)?'sessao':/Assinar|Revisar/.test(t)?'assinar':'outra';}
@@ -4242,21 +4247,25 @@ function pmFiltra(I,semBloco){var q=nq(PMS.q);return I.filter(function(x){var pj
     &&(semBloco||!PMS.bloco||x.bloco===PMS.bloco)&&(!q||nq(x.cnj+' '+x.materia+' '+x.proposta+' '+x.precedente+' '+x.bloco+' '+x.servidor+' '+x.assunto).indexOf(q)>=0);});}
 function pmPintar(MO){var box=$('#pmono'),vp=$('#v-pauta');if(!box)return;var P=S.painel;if(!MO||!P||!(P.itens||[]).length){box.hidden=true;if(vp)vp.classList.remove('pm-on');return;}box.hidden=false;
   var I=P.itens,nreg=((S.doc&&S.doc.itens)||[]).length;if(vp)vp.classList.toggle('pm-on',PMS.aba!=='reg');
-  var abas=PM_ABAS.map(function(a){var n=a[0]==='reg'?nreg:I.filter(function(x){return x.aba===a[0]&&x.etapa!=='Assinada';}).length;return '<button type="button" data-pm-aba="'+a[0]+'" aria-pressed="'+(PMS.aba===a[0])+'">'+a[1]+' <small>'+n+'</small></button>';}).join('');
-  var h='<div class="pm-h"><div><small class="ctl-k">02 / Controle de decisões · painel único</small><h2>Monocráticas <em>da fila à assinatura.</em></h2><p class="pm-d">Fila monocrática, ficha e indicações da Triagem de Gabinete numa lista só. Toda decisão se faz em Minutar ato judicial. O número do processo abre o prontuário.</p></div></div><div class="pm-abas seg">'+abas+'</div>';
+  var abas=PM_ABAS.map(function(a){var n=a[0]==='reg'?nreg:I.filter(function(x){return x.aba===a[0]&&x.etapa!=='Assinada';}).length;return '<button type="button" role="tab" data-pm-aba="'+a[0]+'" aria-selected="'+(PMS.aba===a[0])+'">'+a[1]+' <small>'+n+'</small></button>';}).join('');
+  var h='<div class="pm-abas" role="tablist">'+abas+'</div>';
   if(PMS.aba==='reg'){box.innerHTML=h;return;}
   var A=I.filter(function(x){return x.aba===PMS.aba;}),cont={};PM_ET.forEach(function(e){cont[e]=pmFiltra(A.map(function(x){return x;}),false).filter(function(x){return x.etapa===e;}).length;});
   var nomes={};I.forEach(function(x){if(x.servidor)nomes[x.servidor]=1;});(S.eq||[]).forEach(function(n){if(n)nomes[n]=1;});
-  var pjeCh=PM_PJE.map(function(p){var n=A.filter(function(x){var pj=pmPje(x);return p[0]==='tudo'||(p[0]==='trab'?(pj==='min'||pj==='levar'):pj===p[0]);}).length;return n||p[0]===PMS.pje?'<button type="button" data-pm-pje="'+p[0]+'" aria-pressed="'+(PMS.pje===p[0])+'">'+p[1]+' <small>'+n+'</small></button>':'';}).join('');
-  var nums=PM_ET.map(function(e){return '<button type="button" class="pm-n'+(PMS.et===e?' on':'')+'" data-pm-et="'+esc(e)+'"><b>'+cont[e]+'</b><small>'+esc(e)+'</small></button>';}).join('');
-  var bar='<div class="pm-nums">'+nums+'</div><div class="pm-bar"><span class="seg">'+pjeCh+'</span></div><div class="pm-bar"><span class="seg"><button type="button" data-pm-modo="lista" aria-pressed="'+(PMS.modo==='lista')+'">▤ Lista</button><button type="button" data-pm-modo="matriz" aria-pressed="'+(PMS.modo==='matriz')+'">▦ Matriz</button></span>'+
-    '<select class="pm-sel" data-pm-f="resp" aria-label="Responsável"><option value="">Todos os responsáveis</option><option value="—"'+(PMS.resp==='—'?' selected':'')+'>Sem responsável</option>'+Object.keys(nomes).sort(function(a,b){return a.localeCompare(b,'pt');}).map(function(n){return '<option'+(nq(n)===nq(PMS.resp)?' selected':'')+'>'+esc(n)+'</option>';}).join('')+'</select>'+
-    '<select class="pm-sel" data-pm-f="cert" aria-label="Certeza"><option value="">Toda certeza</option>'+['Alta','Média','Baixa','—'].map(function(c){return '<option'+(PMS.cert===c?' selected':'')+'>'+c+'</option>';}).join('')+'</select>'+
-    (PMS.bloco?'<button type="button" class="b pm-blk" data-pm-bloco="" title="Tirar o filtro do bloco">Bloco: '+esc(PMS.bloco)+' ×</button>':'')+
-    '<input type="search" class="pm-q" placeholder="Buscar processo, matéria, precedente, responsável…" value="'+esc(PMS.q)+'"></div>';
+  var opt=function(v,t,cur){return '<option value="'+esc(v)+'"'+(v===cur?' selected':'')+'>'+esc(t)+'</option>';};
+  var pjeSel='<select class="pm-sel" data-pm-f="pje" aria-label="Situação no PJe">'+PM_PJE.map(function(p){var n=A.filter(function(x){var pj=pmPje(x);return p[0]==='tudo'||(p[0]==='trab'?(pj==='min'||pj==='levar'):pj===p[0]);}).length;return n||p[0]===PMS.pje?opt(p[0],p[1]+' ('+n+')',PMS.pje):'';}).join('')+'</select>';
+  var etSel='<select class="pm-sel" data-pm-f="et" aria-label="Etapa">'+opt('','Toda etapa',PMS.et)+PM_ET.map(function(e){return opt(e,e+' ('+cont[e]+')',PMS.et);}).join('')+'</select>';
+  var rsSel='<select class="pm-sel" data-pm-f="resp" aria-label="Responsável">'+opt('','Todos os responsáveis',PMS.resp)+opt('—','Sem responsável',PMS.resp)+Object.keys(nomes).sort(function(a,b){return a.localeCompare(b,'pt');}).map(function(n){return opt(n,n,PMS.resp);}).join('')+'</select>';
+  var ctSel='<select class="pm-sel" data-pm-f="cert" aria-label="Certeza">'+opt('','Toda certeza',PMS.cert)+['Alta','Média','Baixa','—'].map(function(c){return opt(c,c==='—'?'Sem certeza':c,PMS.cert);}).join('')+'</select>';
+  var grSel=PMS.modo==='lista'?'<select class="pm-sel" data-pm-f="gr" aria-label="Agrupar">'+opt('','Sem agrupar',PMS.gr)+opt('bloco','Agrupar por bloco',PMS.gr)+opt('resp','Agrupar por responsável',PMS.gr)+opt('etapa','Agrupar por etapa',PMS.gr)+'</select>':'';
+  var bar='<div class="pm-bar">'+pjeSel+etSel+rsSel+ctSel+grSel+(PMS.bloco?'<button type="button" class="b pm-blk" data-pm-bloco="" title="Tirar o filtro do bloco">'+esc(PMS.bloco)+' ×</button>':'')+
+    '<input type="search" class="pm-q" placeholder="Buscar processo, matéria, precedente…" value="'+esc(PMS.q)+'"><span class="seg pm-modo"><button type="button" data-pm-modo="lista" aria-pressed="'+(PMS.modo==='lista')+'">Lista</button><button type="button" data-pm-modo="matriz" aria-pressed="'+(PMS.modo==='matriz')+'">Matriz</button></span></div>';
   box.innerHTML=h+bar+(PMS.modo==='matriz'?pmMatriz(A):pmLista(pmFiltra(A,false)));}
-function pmLista(L){if(!L.length)return '<div class="empty">Nenhum processo com esses filtros.</div>';var g={},ord=[];L.forEach(function(x){if(!g[x.bloco]){g[x.bloco]=[];ord.push(x.bloco);}g[x.bloco].push(x);});
-  ord.sort(function(a,b){return g[b].length-g[a].length||a.localeCompare(b,'pt');});
+function pmLista(L){if(!L.length)return '<div class="empty">Nenhum processo com esses filtros.</div>';var CO={Alta:0,'Média':1,Baixa:2},chave={bloco:function(x){return x.bloco;},resp:function(x){return x.servidor||'Sem responsável';},etapa:function(x){return x.etapa;}}[PMS.gr];
+  L=L.slice().sort(function(a,b){return (CO[a.certeza]!=null?CO[a.certeza]:3)-(CO[b.certeza]!=null?CO[b.certeza]:3)||String(a.desde||'9').localeCompare(String(b.desde||'9'));});
+  if(!chave)return '<div class="pm-tw"><table class="pm-t"><thead><tr><th>Processo</th><th>Matéria e proposta</th><th>Fundamento</th><th>Responsável</th><th>Etapa e tarefa</th><th></th></tr></thead><tbody>'+L.map(pmLinha).join('')+'</tbody></table></div>';
+  var g={},ord=[];L.forEach(function(x){var k=chave(x);if(!g[k]){g[k]=[];ord.push(k);}g[k].push(x);});
+  ord.sort(function(a,b){return PMS.gr==='etapa'?PM_ET.indexOf(a)-PM_ET.indexOf(b):g[b].length-g[a].length||a.localeCompare(b,'pt');});
   return '<div class="pm-tw"><table class="pm-t"><thead><tr><th>Processo</th><th>Matéria e proposta</th><th>Fundamento</th><th>Responsável</th><th>Etapa e tarefa</th><th></th></tr></thead><tbody>'+ord.map(function(b){return '<tr class="pm-g"><td colspan="6">'+esc(b)+' <small>'+g[b].length+'</small></td></tr>'+g[b].map(pmLinha).join('');}).join('')+'</tbody></table></div>';}
 function pmLinha(x){var pj=pmPje(x),meu=nq(x.servidor)===nq(U.eu)||!x.servidor;
   var acao=x.etapa==='A minutar'&&pj==='min'&&(U.gestor||meu)?'<button type="button" class="b pri pm-reg" data-pm-reg="'+esc(x.cnj)+'" title="Depois de salvar a minuta no PJe: registra quem minutou e a data de hoje">Registrar minuta</button>':pj==='levar'&&x.etapa==='A minutar'?'<small class="pm-lev">mover para Minutar ato judicial</small>':'';
