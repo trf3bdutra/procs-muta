@@ -564,26 +564,90 @@
     if (!(k in AUSC.v)) AUSC.v[k] = diasDisp(m, pr.de, pr.ate) === 0; return AUSC.v[k]; }
   /* matriz de minutas (apoio/equipe-matriz.json): histórico completo de redação e correção, inclusive o histórico de produção;
      linha = [redator, tipo, seção, ramo, assunto, corretor, só histórico, pauta, data da minuta, processo, complexidade] */
-  var MAT = null, MAT_LENDO = false;
+  // Mesma base de entregas para perfil, mapa, tabela e experiência da designação.
+  var MAT = null, MAT_LENDO = null;
+  function consolidarEntregas(base, decisoes) {
+    const hojeLocal = hoje(), tipos = base.tipos || [];
+    function data(v) {
+      const s = String(v || '').trim().slice(0,10).replace(/^(\d\d)\/(\d\d)\/(\d{4})$/, '$3-$2-$1');
+      const d = new Date(s + 'T00:00:00Z');
+      return s <= hojeLocal && isFinite(+d) && d.toISOString().slice(0,10) === s ? s : '';
+    }
+    function tipo(i) {
+      const j = N(i.tipoManual || i.julgamento), c = N(i.classe);
+      if (/^(ed|embargos de declaracao)/.test(j)) return tipos[4];
+      if (/^(agint|agravo interno)/.test(j)) return tipos[5];
+      if (/^(jr|retrat|juizo de retrat)/.test(j)) return tipos[6];
+      if (/agravo de instrumento|^ai$/.test(c)) return tipos[3];
+      if (/remessa/.test(c)) return tipos[/apelacao/.test(c) ? 1 : 2];
+      return tipos[!c || /apelacao/.test(c) ? 0 : 8];
+    }
+    const rows = new Map(), meta = new Map(), resumo = new Map();
+    const chave = r => [dig(r[9]),r[7],tipos.slice(4,8).includes(r[1]) ? r[1] : 'voto'].join('|');
+    function inserir(r) {
+      r[8] = data(r[8]); r[11] = data(r[11]);
+      r[0] = r[8] ? nomeCad(r[0]) : '';
+      r[5] = r[11] && !String(r[5]).includes('/') ? nomeCad(r[5]) : '';
+      if (r[0] || r[5]) rows.set(chave(r), r);
+    }
+    for (const r of base.minutas || []) {
+      meta.set(chave(r), r);
+      if (r[1] === tipos[7] && decisoes !== null) continue;
+      inserir(r.slice());
+    }
+    function atual(i, dia, mono) {
+      const cnj = dig(i.cnj); if (cnj.length !== 20) return;
+      const r = [i.servidor,mono ? tipos[7] : tipo(i),'','','',i.corretor,0,dia,i.dataMinuta,cnj,1,i.dataCorrecao,mono ? 'decisão' : 'sessão',i.item || ''];
+      const k = chave(r), old = meta.get(k) || [];
+      rows.delete(k);
+      if (!i.dataMinuta && !i.dataCorrecao) return;
+      const f = acervo().by.get(cnj) || {};
+      r[2] = i.secao || old[2] || f['Seção Competente'] || '';
+      r[3] = old[3] || f['Ramo do Direito'] || '';
+      r[4] = old[4] || i.assunto || f.Assunto || '';
+      r[10] = old[10] || 1;
+      inserir(r);
+    }
+    for (const ss of S.sessoes || []) if (ss.data) for (const it of ss.itens || []) atual(it,ss.data,false);
+    for (const it of decisoes || []) atual(it,'',true);
+    function perfil(n) {
+      if (!resumo.has(n)) resumo.set(n,{servidor:n,noCadastro:!!membro(n),total:0,correcoes:0,
+        tipos:{},secoes:{},ramos:{},assuntos:{},assuntosCorrigidos:{}});
+      return resumo.get(n);
+    }
+    function soma(o,k) { if(k) o[k]=(o[k]||0)+1; }
+    for (const r of rows.values()) {
+      if (r[0]) {
+        const p = perfil(r[0]); p.total++;
+        soma(p.tipos,r[1]); soma(p.secoes,r[2] || 'sem seção'); soma(p.ramos,r[3] || 'sem ramo'); soma(p.assuntos,r[4]);
+      }
+      if (r[5]) { const p = perfil(r[5]); p.correcoes++; soma(p.assuntosCorrigidos,r[4]); }
+    }
+    for (const p of resumo.values()) for (const k of ['assuntos','assuntosCorrigidos'])
+      p[k] = Object.fromEntries(Object.entries(p[k]).sort((a,b)=>b[1]-a[1]));
+    return Object.assign({},base,{minutas:Array.from(rows.values()),servidores:Array.from(resumo.values()),decisoesAoVivo:decisoes!==null});
+  }
   function matrizCarregar() {
-    if (MAT || MAT_LENDO || !W.ProcsMuta) return; MAT_LENDO = true;
-    Promise.resolve(W.ProcsMuta.ler('apoio/equipe-matriz.json')).then(function (t) { MAT = JSON.parse(t); HIST = null; }).catch(function () { MAT = { minutas: [] }; }).then(function () { MAT_LENDO = false; });
+    if (MAT_LENDO) return MAT_LENDO;
+    if (!W.ProcsMuta) return Promise.resolve(null);
+    MAT_LENDO = Promise.all([
+      W.ProcsMuta.ler('apoio/equipe-matriz.json').then(t=>JSON.parse(t)),
+      W.fetch('/api/pauta?mono=1&integracao=1',{cache:'no-store',signal:AbortSignal.timeout(15000)})
+        .then(r=>r.ok?r.json():null).then(d=>d && d.mono && Array.isArray(d.itens)?d.itens:null).catch(()=>null)
+    ]).then(([base,decisoes])=>{
+      MAT = consolidarEntregas(base,decisoes); HIST=null;
+      return MAT;
+    }).catch(()=>{ MAT=Object.assign({},MAT || {minutas:[],servidores:[]},{erroLeitura:true}); return MAT; })
+      .finally(()=>{ MAT_LENDO=null; });
+    return MAT_LENDO;
   }
   function historico() {
     if (!MAT) matrizCarregar();
     if (HIST) return HIST;
     var H = { d: new Map(), c: new Map() }, add = function (k, nome, a) { if (!a) return; var key = N(nome) + '|' + N(a); H[k].set(key, (H[k].get(key) || 0) + 1); };
-    var naMat = new Set();
-    if (MAT && MAT.minutas) MAT.minutas.forEach(function (r) { if (!r[4]) return; if (r[9]) naMat.add(r[9]); if (r[0]) add('d', nomeCad(r[0]), r[4]); if (r[5]) add('c', nomeCad(r[5]), r[4]); });
-    /* pautas do motor que ainda não entraram na matriz (designações novas) somam por cima, sem contar duas vezes */
-    S.sessoes.forEach(function (ss) { ss.itens.forEach(function (i) { if (naMat.has(dig(i.cnj))) return; if (i.servidor) add('d', nomeCad(i.servidor), i.assunto); if (i.corretor) add('c', nomeCad(i.corretor), i.assunto); }); });
-    acervo().rows.forEach(function (r) {
-      var a = campo(r, ['Assunto', 'Assunto_Principal']); if (!a) return;
-      etiquetas(r).forEach(function (t) {
-        var d = N(t), mm = /^(revisado|conferido|corrigido)\s+(?:dr\.?\s+)?(.+)$/.exec(d);
-        if (mm) { var x = membro(mm[2]); if (x) add('c', x.nome, a); return; }
-        var y = membro(t); if (y) add(y.papel === 'assessoria' ? 'c' : 'd', y.nome, a);
-      });
+    if (MAT) MAT.minutas.forEach(function (r) {
+      if (r[0]) add('d',r[0],r[4]);
+      if (r[5]) add('c',r[5],r[4]);
     });
     HIST = H; return H;
   }
@@ -2098,6 +2162,7 @@ html[data-theme=dark] .pc-s.inc{background:#2a1c1f;border-color:#6b3a36}html[dat
       if (!S.desig) S.desig = desigPadrao(); S.desig.rows = S.desig.rows || {};
       var k = cid + ':' + N(chave), r = S.desig.rows[k] || (S.desig.rows[k] = { d: '', c: '', cap: String(chave).trim() });
       r[kind] = nome ? (membro(nome) || { nome: nome }).nome : ''; HIST = null; salvar(); return true; },
+    atualizarMatriz: matrizCarregar,
     matriz: function () { if (!MAT) matrizCarregar(); return MAT; },
     /* dissociar da matriz de competências (false) ou religar (true); não muda Minuta, Correção nem a designação */
     equipeMatriz: function (nome, dentro) { var m = membro(nome); if (!m) return false; if (dentro) delete m.matriz; else m.matriz = false; salvar(); return true; },
