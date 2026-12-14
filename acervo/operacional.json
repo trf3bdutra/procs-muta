@@ -6,7 +6,7 @@
   "arquivo": "acervo/fonte.json",
   "chave": "processo"
  },
- "atualizado_em": "2026-12-14T16:15:02.960Z",
+ "atualizado_em": "2026-12-14T16:15:51.000Z",
  "registros": [
   {
    "processo": "0000011-75.2025.4.03.6000",
@@ -960,10 +960,11 @@
     "Especificidades": "",
     "_autoMetaTags": [
      "META 2 CNJ (até 2022)"
-    ]
+    ],
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -1735,10 +1736,11 @@
     "Especificidades": "",
     "_autoMetaTags": [
      "META 2 CNJ (até 2022)"
-    ]
+    ],
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -11931,10 +11933,11 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -25578,10 +25581,11 @@
     "Especificidades": "",
     "_autoMetaTags": [
      "META 2 CNJ (até 2022)"
-    ]
+    ],
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -28991,10 +28995,11 @@
     "Especificidades": "",
     "_autoMetaTags": [
      "META 2 CNJ (até 2022)"
-    ]
+    ],
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -30863,8 +30868,8 @@
     "Observações": "",
     "atualizado_em": "2026-12-14T13:44:49.286Z",
     "Origem - Juízo": "6ª Vara Federal de Campo Grande",
-    "Autos - Extraído em": "2026-11-21",
-    "Autos - Total": "36",
+    "Autos - Extraído em": "2026-11-23",
+    "Autos - Total": "37",
     "Autos - Sem texto": "57334675, 57334677, 57334679, 57334680, 57334681, 57337482, 57337483, 57337484, 57337485, 57337487, 57337488, 57337489, 57337493, 57337495, 57337496, 405420756, 405420760, 405420769",
     "Autos - Documentos": [
      {
@@ -34091,10 +34096,11 @@
     "Especificidades": "",
     "_autoMetaTags": [
      "META 2 CNJ (até 2022)"
-    ]
+    ],
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -47555,10 +47561,11 @@
     "Especificidades": "",
     "_autoMetaTags": [
      "META 2 CNJ (até 2022)"
-    ]
+    ],
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -48455,10 +48462,11 @@
     "O que falta sanar": "Extrair os autos e confirmar",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -51264,10 +51272,11 @@
     "Especificidades": "",
     "_autoMetaTags": [
      "META 2 CNJ (até 2022)"
-    ]
+    ],
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -52164,10 +52173,11 @@
     "Especificidades": "",
     "_autoMetaTags": [
      "META 2 CNJ (até 2022)"
-    ]
+    ],
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -55894,10 +55904,11 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -63125,10 +63136,11 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -64110,10 +64122,11 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -70639,10 +70652,11 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -79107,10 +79121,11 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -83543,10 +83558,13 @@
    "origem": {
     "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
-   "triagem": {},
+   "triagem": {
+    "Status da triagem": "Triado"
+   },
    "producao": {
     "SERVIDOR": "Rodrigo",
-    "CORRETOR": "Alexander"
+    "CORRETOR": "Alexander",
+    "Destino": "Sessão"
    },
    "pauta": {
     "sessoes": [
@@ -84436,10 +84454,11 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -84890,10 +84909,11 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -86407,10 +86427,11 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -91545,10 +91566,11 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -93874,10 +93896,11 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "José",
     "MINUTADO": "2026-10-23",
     "Refinado": "",
@@ -94767,10 +94790,11 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -95094,10 +95118,11 @@
     "Especificidades": "",
     "_autoMetaTags": [
      "META 2 CNJ (até 2022)"
-    ]
+    ],
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -97561,10 +97586,11 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -98715,10 +98741,11 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -106590,10 +106617,11 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -107774,10 +107802,11 @@
     "O que falta sanar": "Extrair os autos e confirmar",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -107999,10 +108028,11 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -108113,10 +108143,11 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -108227,10 +108258,11 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -108341,10 +108373,11 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -108449,10 +108482,11 @@
     "O que falta sanar": "Extrair os autos e confirmar",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -108592,10 +108626,11 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -108706,10 +108741,11 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -108820,10 +108856,11 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -109346,10 +109383,11 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -109679,10 +109717,11 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -109793,10 +109832,11 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -110094,10 +110134,11 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -110208,10 +110249,11 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -110316,10 +110358,11 @@
     "O que falta sanar": "Extrair os autos e confirmar",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -110439,10 +110482,11 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -110953,10 +110997,11 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -111207,10 +111252,11 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -111771,10 +111817,11 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -111885,10 +111932,11 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -111999,10 +112047,11 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -112290,10 +112339,11 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -112602,10 +112652,11 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -112716,10 +112767,11 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -114170,10 +114222,11 @@
     "O que falta sanar": "Extrair os autos e confirmar",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -114490,10 +114543,11 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -114604,10 +114658,11 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -114718,10 +114773,11 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -114934,10 +114990,11 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -115401,10 +115458,11 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -115512,10 +115570,11 @@
     "Especificidades": "",
     "_preparoAJG": true,
     "_preparoBeforeAJG": "Não Verificado",
-    "_ajgAuto": true
+    "_ajgAuto": true,
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -115626,10 +115685,11 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -115740,10 +115800,11 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -116084,10 +116145,11 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -116859,10 +116921,11 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -117481,10 +117544,11 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -117846,10 +117910,11 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -118735,10 +118800,11 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -120186,10 +120252,11 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -128366,10 +128433,11 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -130519,10 +130587,13 @@
    "origem": {
     "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
-   "triagem": {},
+   "triagem": {
+    "Status da triagem": "Triado"
+   },
    "producao": {
     "SERVIDOR": "Dalete",
-    "CORRETOR": "Vanilda"
+    "CORRETOR": "Vanilda",
+    "Destino": "Sessão"
    },
    "pauta": {
     "sessoes": [
@@ -131126,10 +131197,11 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -131714,10 +131786,11 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -133040,10 +133113,11 @@
     "O que falta sanar": "Extrair os autos e confirmar",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -140746,10 +140820,11 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -146143,10 +146218,11 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -153552,10 +153628,11 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -172346,8 +172423,8 @@
     ],
     "Sentença - Data": "19/02/2025",
     "Origem - Julgador": "Vitor Henrique Fernandez",
-    "Autos - Extraído em": "2026-11-19",
-    "Autos - Total": "6",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "44",
     "Autos - Sem texto": "",
     "Autos - Documentos": [
      {
@@ -172610,10 +172687,11 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -172857,10 +172935,11 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -176967,10 +177046,11 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -178396,10 +178476,11 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -179143,10 +179224,11 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "Alexander",
     "MINUTADO": "2026-10-16",
     "Refinado": "",
@@ -181329,10 +181411,13 @@
    "origem": {
     "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
-   "triagem": {},
+   "triagem": {
+    "Status da triagem": "Triado"
+   },
    "producao": {
     "SERVIDOR": "Maria Eduarda",
-    "CORRETOR": "Vanilda"
+    "CORRETOR": "Vanilda",
+    "Destino": "Sessão"
    },
    "pauta": {
     "sessoes": [
@@ -183931,10 +184016,11 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -186285,10 +186371,11 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -188612,10 +188699,11 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -188868,10 +188956,11 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -190356,10 +190445,11 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -191016,10 +191106,11 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -192445,10 +192536,11 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -195616,10 +195708,13 @@
    "origem": {
     "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
-   "triagem": {},
+   "triagem": {
+    "Status da triagem": "Triado"
+   },
    "producao": {
     "SERVIDOR": "Rodrigo",
-    "CORRETOR": "Bruno"
+    "CORRETOR": "Bruno",
+    "Destino": "Sessão"
    },
    "pauta": {
     "sessoes": [
@@ -195807,10 +195902,11 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -208206,10 +208302,11 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -214509,10 +214606,11 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -215341,10 +215439,11 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -219301,10 +219400,13 @@
    "origem": {
     "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
-   "triagem": {},
+   "triagem": {
+    "Status da triagem": "Triado"
+   },
    "producao": {
     "SERVIDOR": "Rodrigo",
-    "CORRETOR": "Bruno"
+    "CORRETOR": "Bruno",
+    "Destino": "Sessão"
    },
    "pauta": {
     "sessoes": [
@@ -225468,10 +225570,13 @@
    "origem": {
     "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
-   "triagem": {},
+   "triagem": {
+    "Status da triagem": "Triado"
+   },
    "producao": {
     "SERVIDOR": "Rodrigo",
-    "CORRETOR": "Bruno"
+    "CORRETOR": "Bruno",
+    "Destino": "Sessão"
    },
    "pauta": {
     "sessoes": [
@@ -226401,10 +226506,13 @@
    "origem": {
     "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
-   "triagem": {},
+   "triagem": {
+    "Status da triagem": "Triado"
+   },
    "producao": {
     "SERVIDOR": "Wellington",
-    "CORRETOR": "Bruno"
+    "CORRETOR": "Bruno",
+    "Destino": "Sessão"
    },
    "pauta": {
     "sessoes": [
@@ -227691,10 +227799,11 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -232376,10 +232485,11 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -233622,10 +233732,11 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -240374,8 +240485,8 @@
     ],
     "Sentença - Data": "20/02/2025",
     "Origem - Julgador": "Felipe Bittencourt Potrich",
-    "Autos - Extraído em": "2026-11-19",
-    "Autos - Total": "6",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "41",
     "Autos - Sem texto": "",
     "Autos - Documentos": [
      {
@@ -241533,10 +241644,11 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -242082,10 +242194,11 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -243484,10 +243597,11 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -243953,10 +244067,11 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -244067,10 +244182,11 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -252009,10 +252125,11 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -252123,10 +252240,11 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -252234,10 +252352,11 @@
     "Especificidades": "",
     "_autoMetaTags": [
      "META 2 CNJ (até 2022)"
-    ]
+    ],
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "José",
     "MINUTADO": "2026-05-11",
     "Refinado": "",
@@ -252887,10 +253006,11 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -255764,10 +255884,11 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -269039,10 +269160,11 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -269657,10 +269779,11 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -272380,10 +272503,11 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -282915,10 +283039,11 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -283131,10 +283256,11 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -283653,10 +283779,11 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -286252,10 +286379,11 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -291153,10 +291281,13 @@
    "origem": {
     "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
-   "triagem": {},
+   "triagem": {
+    "Status da triagem": "Triado"
+   },
    "producao": {
     "SERVIDOR": "Rodrigo",
-    "CORRETOR": "Bruno"
+    "CORRETOR": "Bruno",
+    "Destino": "Sessão"
    },
    "pauta": {
     "sessoes": [
@@ -291239,10 +291370,11 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -292648,10 +292780,11 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -293790,10 +293923,11 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -297100,10 +297234,13 @@
    "origem": {
     "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
-   "triagem": {},
+   "triagem": {
+    "Status da triagem": "Triado"
+   },
    "producao": {
     "SERVIDOR": "Rodrigo",
-    "CORRETOR": "Bruno"
+    "CORRETOR": "Bruno",
+    "Destino": "Sessão"
    },
    "pauta": {
     "sessoes": [
@@ -298936,10 +299073,11 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -299424,10 +299562,11 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -299547,10 +299686,11 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -300559,10 +300699,13 @@
    "origem": {
     "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
-   "triagem": {},
+   "triagem": {
+    "Status da triagem": "Triado"
+   },
    "producao": {
     "SERVIDOR": "Rodrigo",
-    "CORRETOR": "Alexander"
+    "CORRETOR": "Alexander",
+    "Destino": "Sessão"
    },
    "pauta": {
     "sessoes": [
@@ -300859,10 +301002,11 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -315424,10 +315568,11 @@
     "Especificidades": "",
     "_autoMetaTags": [
      "META 2 CNJ (até 2022)"
-    ]
+    ],
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -317861,10 +318006,11 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -319269,10 +319415,11 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -325221,10 +325368,11 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -325787,10 +325935,11 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -325901,10 +326050,11 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -327161,10 +327311,11 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -327639,10 +327790,11 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -328213,10 +328365,11 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -329161,10 +329314,13 @@
    "origem": {
     "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
-   "triagem": {},
+   "triagem": {
+    "Status da triagem": "Triado"
+   },
    "producao": {
     "SERVIDOR": "Rodrigo",
-    "CORRETOR": "CM"
+    "CORRETOR": "CM",
+    "Destino": "Sessão"
    },
    "pauta": {
     "sessoes": [
@@ -330987,10 +331143,11 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -331726,10 +331883,11 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -331948,10 +332106,11 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -332520,10 +332679,11 @@
     "O que falta sanar": "Extrair os autos e confirmar",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -332984,10 +333144,11 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -333248,10 +333409,13 @@
    "origem": {
     "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
-   "triagem": {},
+   "triagem": {
+    "Status da triagem": "Triado"
+   },
    "producao": {
     "SERVIDOR": "Rodrigo",
-    "CORRETOR": "Bruno"
+    "CORRETOR": "Bruno",
+    "Destino": "Sessão"
    },
    "pauta": {
     "sessoes": [
@@ -341111,10 +341275,11 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -341490,10 +341655,11 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -342263,10 +342429,11 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -344693,10 +344860,11 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -345841,10 +346009,11 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -349259,10 +349428,11 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -351971,10 +352141,11 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -356210,10 +356381,11 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -357170,10 +357342,11 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -359127,10 +359300,11 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -360040,10 +360214,11 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -366966,10 +367141,11 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -367080,10 +367256,11 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -368759,10 +368936,11 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -369265,10 +369443,11 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -375509,10 +375688,11 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "Rodrigo",
     "MINUTADO": "2026-10-23",
     "Refinado": "",
@@ -388841,10 +389021,11 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -394785,10 +394966,11 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -404672,10 +404854,11 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -404894,10 +405077,11 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -405191,10 +405375,11 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -405305,10 +405490,11 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -405419,10 +405605,11 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -405533,10 +405720,11 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -406244,10 +406432,11 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -407041,10 +407230,11 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -407149,10 +407339,11 @@
     "O que falta sanar": "Extrair os autos e confirmar",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -407272,10 +407463,11 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -407386,10 +407578,11 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -408014,10 +408207,11 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -413986,7 +414180,8 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Status da triagem": "Triado"
    },
    "producao": {
     "Destino": "Monocrática",
@@ -426154,10 +426349,11 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -427977,10 +428173,11 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -428094,10 +428291,11 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -428354,10 +428552,11 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -430598,10 +430797,11 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -430990,10 +431190,11 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -431495,10 +431696,11 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -432404,10 +432606,11 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -432858,10 +433061,11 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -433737,10 +433941,11 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -434128,10 +434333,11 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -434236,10 +434442,11 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -434353,10 +434560,11 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -434611,10 +434819,11 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -434734,10 +434943,11 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -434842,10 +435052,11 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -434959,10 +435170,11 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -435082,10 +435294,11 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -435321,10 +435534,11 @@
     "O que falta sanar": "Extrair os autos e confirmar",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -435556,10 +435770,11 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -435673,10 +435888,11 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -436104,10 +436320,11 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -436330,10 +436547,11 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -436447,10 +436665,11 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -436570,10 +436789,11 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -437242,10 +437462,11 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -437365,10 +437586,11 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -437708,10 +437930,11 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -437822,10 +438045,11 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -437930,10 +438154,11 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -438047,10 +438272,11 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -438295,10 +438521,11 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -438412,10 +438639,11 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -438647,10 +438875,11 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -450527,10 +450756,11 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Status da triagem": "Triado"
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Sessão",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -456338,8 +456568,8 @@
     "atualizado_em": "2026-12-14T13:44:49.297Z",
     "Autos - Inteiro teor": "Completo",
     "Autos - Peças essenciais sem texto": "",
-    "Autos - Extraído em": "2026-11-21",
-    "Autos - Total": "32",
+    "Autos - Extraído em": "2026-11-26",
+    "Autos - Total": "46",
     "Autos - Sem texto": "",
     "Autos - Documentos": [
      {
@@ -459390,7 +459620,7 @@
     "atualizado_em": "2026-12-14T13:44:49.197Z",
     "Autos - Inteiro teor": "Completo",
     "Autos - Peças essenciais sem texto": "",
-    "Autos - Extraído em": "2026-11-19",
+    "Autos - Extraído em": "2026-11-21",
     "Autos - Total": "19",
     "Autos - Sem texto": "376824316, 376824325, 376824328",
     "Autos - Documentos": [
@@ -488447,8 +488677,8 @@
     "atualizado_em": "2026-12-14T13:44:48.743Z",
     "Autos - Inteiro teor": "Completo",
     "Autos - Peças essenciais sem texto": "",
-    "Autos - Extraído em": "2026-11-19",
-    "Autos - Total": "5",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "42",
     "Autos - Sem texto": "",
     "Autos - Documentos": [
      {
@@ -488558,8 +488788,8 @@
     "atualizado_em": "2026-12-14T13:44:48.746Z",
     "Autos - Inteiro teor": "Completo",
     "Autos - Peças essenciais sem texto": "",
-    "Autos - Extraído em": "2026-11-19",
-    "Autos - Total": "8",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "42",
     "Autos - Sem texto": "",
     "Autos - Documentos": [
      {
@@ -488709,8 +488939,8 @@
     "atualizado_em": "2026-12-14T13:44:48.748Z",
     "Autos - Inteiro teor": "Completo",
     "Autos - Peças essenciais sem texto": "",
-    "Autos - Extraído em": "2026-11-19",
-    "Autos - Total": "9",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "39",
     "Autos - Sem texto": "",
     "Autos - Documentos": [
      {
@@ -488865,8 +489095,8 @@
     "atualizado_em": "2026-12-14T13:44:48.750Z",
     "Autos - Inteiro teor": "Completo",
     "Autos - Peças essenciais sem texto": "",
-    "Autos - Extraído em": "2026-11-19",
-    "Autos - Total": "9",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "42",
     "Autos - Sem texto": "",
     "Autos - Documentos": [
      {
@@ -489027,8 +489257,8 @@
     "atualizado_em": "2026-12-14T13:44:48.753Z",
     "Autos - Inteiro teor": "Completo",
     "Autos - Peças essenciais sem texto": "",
-    "Autos - Extraído em": "2026-11-19",
-    "Autos - Total": "6",
+    "Autos - Extraído em": "2026-11-24",
+    "Autos - Total": "44",
     "Autos - Sem texto": "",
     "Autos - Documentos": [
      {
@@ -489146,8 +489376,8 @@
     "atualizado_em": "2026-12-14T13:44:48.755Z",
     "Autos - Inteiro teor": "Completo",
     "Autos - Peças essenciais sem texto": "",
-    "Autos - Extraído em": "2026-11-19",
-    "Autos - Total": "7",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "39",
     "Autos - Sem texto": "",
     "Autos - Documentos": [
      {
@@ -489279,8 +489509,8 @@
     "atualizado_em": "2026-12-14T13:44:48.758Z",
     "Autos - Inteiro teor": "Completo",
     "Autos - Peças essenciais sem texto": "",
-    "Autos - Extraído em": "2026-11-19",
-    "Autos - Total": "6",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "32",
     "Autos - Sem texto": "",
     "Autos - Documentos": [
      {
@@ -489400,8 +489630,8 @@
     "atualizado_em": "2026-12-14T13:44:48.760Z",
     "Autos - Inteiro teor": "Completo",
     "Autos - Peças essenciais sem texto": "",
-    "Autos - Extraído em": "2026-11-19",
-    "Autos - Total": "6",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "39",
     "Autos - Sem texto": "",
     "Autos - Documentos": [
      {
@@ -489519,8 +489749,8 @@
     "atualizado_em": "2026-12-14T13:44:48.762Z",
     "Autos - Inteiro teor": "Completo",
     "Autos - Peças essenciais sem texto": "",
-    "Autos - Extraído em": "2026-11-19",
-    "Autos - Total": "4",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "32",
     "Autos - Sem texto": "",
     "Autos - Documentos": [
      {
@@ -489617,8 +489847,8 @@
     "atualizado_em": "2026-12-14T13:44:48.767Z",
     "Autos - Inteiro teor": "Peça essencial sem texto",
     "Autos - Peças essenciais sem texto": "341257025 (Procuração/substabelecimento com reserva de poderes); 341257014 (Procuração/substabelecimento com reserva de poderes)",
-    "Autos - Extraído em": "2026-11-19",
-    "Autos - Total": "3",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "65",
     "Autos - Sem texto": "",
     "Autos - Documentos": [
      {
@@ -489700,8 +489930,8 @@
     "atualizado_em": "2026-12-14T13:44:48.770Z",
     "Autos - Inteiro teor": "Peça essencial sem texto",
     "Autos - Peças essenciais sem texto": "340137851 (Procuração/substabelecimento com reserva de poderes); 340137838 (Procuração/substabelecimento com reserva de poderes); 340137425 (Procuração/substabelecimento com reserva de poderes)",
-    "Autos - Extraído em": "2026-11-19",
-    "Autos - Total": "5",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "39",
     "Autos - Sem texto": "",
     "Autos - Documentos": [
      {
@@ -489811,8 +490041,8 @@
     "atualizado_em": "2026-12-14T13:44:48.775Z",
     "Autos - Inteiro teor": "Peça essencial sem texto",
     "Autos - Peças essenciais sem texto": "333227755 (Procuração/substabelecimento com reserva de poderes)",
-    "Autos - Extraído em": "2026-11-19",
-    "Autos - Total": "8",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "36",
     "Autos - Sem texto": "",
     "Autos - Documentos": [
      {
@@ -489954,8 +490184,8 @@
     "atualizado_em": "2026-12-14T13:44:48.777Z",
     "Autos - Inteiro teor": "Peça essencial sem texto",
     "Autos - Peças essenciais sem texto": "310245653 (Procuração/substabelecimento com reserva de poderes)",
-    "Autos - Extraído em": "2026-11-19",
-    "Autos - Total": "8",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "38",
     "Autos - Sem texto": "",
     "Autos - Documentos": [
      {
@@ -490093,8 +490323,8 @@
     "atualizado_em": "2026-12-14T13:44:48.779Z",
     "Autos - Inteiro teor": "Peça essencial sem texto",
     "Autos - Peças essenciais sem texto": "310223926 (Procuração/substabelecimento com reserva de poderes); 310223885 (Procuração/substabelecimento com reserva de poderes)",
-    "Autos - Extraído em": "2026-11-19",
-    "Autos - Total": "6",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "39",
     "Autos - Sem texto": "",
     "Autos - Documentos": [
      {
@@ -490216,8 +490446,8 @@
     "atualizado_em": "2026-12-14T13:44:48.782Z",
     "Autos - Inteiro teor": "Peça essencial sem texto",
     "Autos - Peças essenciais sem texto": "310223696 (Procuração/substabelecimento com reserva de poderes); 310223631 (Procuração/substabelecimento com reserva de poderes)",
-    "Autos - Extraído em": "2026-11-19",
-    "Autos - Total": "7",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "37",
     "Autos - Sem texto": "",
     "Autos - Documentos": [
      {
@@ -490346,8 +490576,8 @@
     "atualizado_em": "2026-12-14T13:44:48.784Z",
     "Autos - Inteiro teor": "Peça essencial sem texto",
     "Autos - Peças essenciais sem texto": "310223199 (Procuração/substabelecimento com reserva de poderes); 310223123 (Procuração/substabelecimento com reserva de poderes)",
-    "Autos - Extraído em": "2026-11-19",
-    "Autos - Total": "8",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "38",
     "Autos - Sem texto": "",
     "Autos - Documentos": [
      {
@@ -490484,8 +490714,8 @@
     "atualizado_em": "2026-12-14T13:44:48.787Z",
     "Autos - Inteiro teor": "Peça essencial sem texto",
     "Autos - Peças essenciais sem texto": "320034743 (Procuração/substabelecimento com reserva de poderes); 310207639 (Documento Comprobatório); 310207568 (Procuração/substabelecimento com reserva de poderes); 310207557 (Procuração/substabelecimento com reserva de poderes)",
-    "Autos - Extraído em": "2026-11-19",
-    "Autos - Total": "8",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "56",
     "Autos - Sem texto": "",
     "Autos - Documentos": [
      {
@@ -490610,8 +490840,8 @@
     "atualizado_em": "2026-12-14T13:44:48.789Z",
     "Autos - Inteiro teor": "Peça essencial sem texto",
     "Autos - Peças essenciais sem texto": "300636099 (Procuração/substabelecimento com reserva de poderes); 300636084 (Procuração/substabelecimento com reserva de poderes)",
-    "Autos - Extraído em": "2026-11-19",
-    "Autos - Total": "7",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "35",
     "Autos - Sem texto": "",
     "Autos - Documentos": [
      {
@@ -490736,8 +490966,8 @@
     "atualizado_em": "2026-12-14T13:44:48.791Z",
     "Autos - Inteiro teor": "Peça essencial sem texto",
     "Autos - Peças essenciais sem texto": "300632789 (Procuração/substabelecimento com reserva de poderes); 300632222 (Procuração/substabelecimento com reserva de poderes)",
-    "Autos - Extraído em": "2026-11-19",
-    "Autos - Total": "7",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "34",
     "Autos - Sem texto": "",
     "Autos - Documentos": [
      {
@@ -490867,8 +491097,8 @@
     "atualizado_em": "2026-12-14T13:44:48.794Z",
     "Autos - Inteiro teor": "Peça essencial sem texto",
     "Autos - Peças essenciais sem texto": "300630342 (Procuração/substabelecimento com reserva de poderes); 300630332 (Procuração/substabelecimento com reserva de poderes)",
-    "Autos - Extraído em": "2026-11-19",
-    "Autos - Total": "7",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "31",
     "Autos - Sem texto": "",
     "Autos - Documentos": [
      {
@@ -490998,8 +491228,8 @@
     "atualizado_em": "2026-12-14T13:44:48.796Z",
     "Autos - Inteiro teor": "Peça essencial sem texto",
     "Autos - Peças essenciais sem texto": "300626104 (Contrarrazões de Recurso); 300626086 (Procuração/substabelecimento com reserva de poderes)",
-    "Autos - Extraído em": "2026-11-19",
-    "Autos - Total": "5",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "28",
     "Autos - Sem texto": "300626104",
     "Autos - Documentos": [
      {
@@ -491103,8 +491333,8 @@
     "atualizado_em": "2026-12-14T13:44:48.799Z",
     "Autos - Inteiro teor": "Peça essencial sem texto",
     "Autos - Peças essenciais sem texto": "300625789 (Procuração/substabelecimento com reserva de poderes); 300625326 (Procuração/substabelecimento com reserva de poderes); 300625314 (Procuração/substabelecimento com reserva de poderes)",
-    "Autos - Extraído em": "2026-11-19",
-    "Autos - Total": "7",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "41",
     "Autos - Sem texto": "",
     "Autos - Documentos": [
      {
@@ -495008,8 +495238,8 @@
     "atualizado_em": "2026-12-14T13:44:48.837Z",
     "Autos - Inteiro teor": "Completo",
     "Autos - Peças essenciais sem texto": "",
-    "Autos - Extraído em": "2026-11-19",
-    "Autos - Total": "11",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "43",
     "Autos - Sem texto": "",
     "Autos - Documentos": [
      {
@@ -495767,8 +495997,8 @@
     "atualizado_em": "2026-12-14T13:44:48.883Z",
     "Autos - Inteiro teor": "Lacunas em peças secundárias",
     "Autos - Peças essenciais sem texto": "",
-    "Autos - Extraído em": "2026-11-19",
-    "Autos - Total": "6",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "42",
     "Autos - Sem texto": "",
     "Autos - Documentos": [
      {
@@ -496038,8 +496268,8 @@
     "atualizado_em": "2026-12-14T13:44:48.686Z",
     "Autos - Inteiro teor": "Peça essencial sem texto",
     "Autos - Peças essenciais sem texto": "302665030 (Procuração/substabelecimento sem reserva de poderes)",
-    "Autos - Extraído em": "2026-11-19",
-    "Autos - Total": "7",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "39",
     "Autos - Sem texto": "",
     "Autos - Documentos": [
      {
@@ -496617,8 +496847,8 @@
     "atualizado_em": "2026-12-14T13:44:48.911Z",
     "Autos - Inteiro teor": "Lacunas em peças secundárias",
     "Autos - Peças essenciais sem texto": "",
-    "Autos - Extraído em": "2026-11-19",
-    "Autos - Total": "6",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "37",
     "Autos - Sem texto": "",
     "Autos - Documentos": [
      {
@@ -496969,8 +497199,8 @@
     "atualizado_em": "2026-12-14T13:44:48.919Z",
     "Autos - Inteiro teor": "Completo",
     "Autos - Peças essenciais sem texto": "",
-    "Autos - Extraído em": "2026-11-19",
-    "Autos - Total": "6",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "36",
     "Autos - Sem texto": "",
     "Autos - Documentos": [
      {
@@ -497408,8 +497638,8 @@
     "atualizado_em": "2026-12-14T13:44:48.959Z",
     "Autos - Inteiro teor": "Peça essencial sem texto",
     "Autos - Peças essenciais sem texto": "383340907 (Procuração/substabelecimento com reserva de poderes)",
-    "Autos - Extraído em": "2026-11-19",
-    "Autos - Total": "5",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "39",
     "Autos - Sem texto": "",
     "Autos - Documentos": [
      {
@@ -497505,8 +497735,8 @@
     "atualizado_em": "2026-12-14T13:44:48.707Z",
     "Autos - Inteiro teor": "Lacunas em peças secundárias",
     "Autos - Peças essenciais sem texto": "",
-    "Autos - Extraído em": "2026-11-19",
-    "Autos - Total": "6",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "37",
     "Autos - Sem texto": "",
     "Autos - Documentos": [
      {
@@ -497629,8 +497859,8 @@
     "atualizado_em": "2026-12-14T13:44:48.961Z",
     "Autos - Inteiro teor": "Peça essencial sem texto",
     "Autos - Peças essenciais sem texto": "361141537 (Procuração/substabelecimento com reserva de poderes)",
-    "Autos - Extraído em": "2026-11-19",
-    "Autos - Total": "8",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "47",
     "Autos - Sem texto": "",
     "Autos - Documentos": [
      {
@@ -497798,8 +498028,8 @@
     "atualizado_em": "2026-12-14T13:44:48.964Z",
     "Autos - Inteiro teor": "Lacunas em peças secundárias",
     "Autos - Peças essenciais sem texto": "",
-    "Autos - Extraído em": "2026-11-19",
-    "Autos - Total": "10",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "49",
     "Autos - Sem texto": "",
     "Autos - Documentos": [
      {
@@ -497957,8 +498187,8 @@
     "atualizado_em": "2026-12-14T13:44:48.710Z",
     "Autos - Inteiro teor": "Peça essencial sem texto",
     "Autos - Peças essenciais sem texto": "311854962 (Procuração/substabelecimento com reserva de poderes)",
-    "Autos - Extraído em": "2026-11-19",
-    "Autos - Total": "5",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "40",
     "Autos - Sem texto": "",
     "Autos - Documentos": [
      {
@@ -498068,8 +498298,8 @@
     "atualizado_em": "2026-12-14T13:44:48.967Z",
     "Autos - Inteiro teor": "Lacunas em peças secundárias",
     "Autos - Peças essenciais sem texto": "",
-    "Autos - Extraído em": "2026-11-19",
-    "Autos - Total": "4",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "33",
     "Autos - Sem texto": "",
     "Autos - Documentos": [
      {
@@ -498158,8 +498388,8 @@
     "atualizado_em": "2026-12-14T13:44:48.970Z",
     "Autos - Inteiro teor": "Lacunas em peças secundárias",
     "Autos - Peças essenciais sem texto": "",
-    "Autos - Extraído em": "2026-11-19",
-    "Autos - Total": "5",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "37",
     "Autos - Sem texto": "",
     "Autos - Documentos": [
      {
@@ -498261,8 +498491,8 @@
     "atualizado_em": "2026-12-14T13:44:48.972Z",
     "Autos - Inteiro teor": "Peça essencial sem texto",
     "Autos - Peças essenciais sem texto": "306635811 (Documento Comprobatório); 306635823 (Documento Comprobatório)",
-    "Autos - Extraído em": "2026-11-19",
-    "Autos - Total": "8",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "55",
     "Autos - Sem texto": "",
     "Autos - Documentos": [
      {
@@ -498399,8 +498629,8 @@
     "atualizado_em": "2026-12-14T13:44:48.975Z",
     "Autos - Inteiro teor": "Peça essencial sem texto",
     "Autos - Peças essenciais sem texto": "303291079 (Procuração/substabelecimento com reserva de poderes)",
-    "Autos - Extraído em": "2026-11-19",
-    "Autos - Total": "8",
+    "Autos - Extraído em": "2026-11-21",
+    "Autos - Total": "54",
     "Autos - Sem texto": "",
     "Autos - Documentos": [
      {
