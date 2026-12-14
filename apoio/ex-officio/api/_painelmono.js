@@ -6,7 +6,8 @@
    a mesma que a HERO e o prontuário leem e gravam. Toda decisão se faz na tarefa Minutar ato judicial: o que está em
    outra tarefa de entrada (Triagem de Gabinete, Analisar tipo de decisão) fica na aba Triagem, como "levar a Minutar".
    Só leitura; servido em GET /api/pauta?mono=1 (campo painel). */
-const FILA = 'acervo/lotes/monocraticas-planilha.json', TG_DIR = 'acervo/triagem-gabinete';
+const FILA = 'acervo/lotes/monocraticas-planilha.json', TG_DIR = 'acervo/triagem-gabinete', CONS = 'acervo/lotes/conselhos-caput-1911.json',
+  PREF = 'acervo/lotes/conselhos-triagem-mono.json'; /* triagem de monocrática dos conselhos profissionais feita pela equipe: casos preferenciais (gestor, 14/12/2026) */
 const MINUTAR = ['Minutar ato judicial', '[ED] Minutar ato judicial'];
 const ENTRADA = /^(Triagem de Gabinete|Analisar tipo de decis|Recebidos)/;
 const dg = s => String(s || '').replace(/\D/g, '');
@@ -21,13 +22,25 @@ function etapa(p) {
   if (p['Data da Revisão']) return 'Revisada';
   return 'Minutada';
 }
+/* hipótese do padrão Muta (guia "Monocráticas · padrão Muta", 28/11/2026, 832 monocráticas de 2026):
+   1 não conhecer · 2 prejudicado · 3 negar provimento · 4 dar provimento · 5 desistência ou acordo · 6 competência · 7 efeito suspensivo */
+function hipotese(art932, proposta) {
+  const a = String(art932 || ''), p = String(proposta || ''), t = (a + ' ' + p).toLowerCase();
+  if (/homolog|desist|acordo|transa[çc][ãa]o|ren[úu]ncia/.test(t)) return 5;
+  if (/incompet|redistribu|declinar|decl[íi]nio/.test(t)) return 6;
+  if (/julg(o|ar) prejudicad|prejudicad[oa]s? (o|a|os|as) (agravo|recurso|apela|remessa)|(agravo|recurso|apela[çc][ãa]o) (de instrumento )?prejudicad|perda (superveniente )?(do|de) objeto/.test(t)) return 2;
+  if (/^\s*III\b/.test(a) || /n[ãa]o conhec|deser[çc]|intempest|dialetic/.test(t)) return 1;
+  if (/^\s*V\b/.test(a) || /\bd(ar|ou)( parcial)? provimento|provimento (da|à|ao) (apela|remessa|agravo)/.test(t.replace(/negar provimento|nego provimento|desprovimento/g, ''))) return 4;
+  if (/efeito suspensivo|tutela recursal/.test(t) && !/nega|desprov/.test(t)) return 7;
+  return 3;
+}
 function aba(classe, tarefa) {
   if (ENTRADA.test(tarefa || '')) return 'triagem';
   return ehAgravo(classe) ? 'agravo' : 'apelacao';
 }
 
 /* monta a lista; fila = itens da planilha, registros = ficha, base = acervo (por dígitos), tg = análises da Triagem de Gabinete */
-function montar({ fila, registros, base, tg }) {
+function montar({ fila, registros, base, tg, conselhos, preferenciais }) {
   const R = {}; (registros || []).forEach(r => { R[dg(r.processo)] = r; });
   const M = new Map();
   const pega = cnj => { const k = dg(cnj); if (!M.has(k)) M.set(k, { cnj, origens: [] }); return M.get(k); };
@@ -51,6 +64,23 @@ function montar({ fila, registros, base, tg }) {
     x.art932 = limpa(t3.hipotese_932_3a || a.hipotese_932);
     x.precedente = limpa((t3.precedentes_3a || [])[0] || (a.sinais || {}).linha_relator || '');
   });
+  const CS = {}; (conselhos || []).forEach(c => { CS[dg(c.processo)] = c; });
+  Object.keys(CS).forEach(k => {
+    const c = CS[k], reg = R[k], d = reg && (reg.producao || {}).Destino;
+    if (d && d !== 'Monocrática') return; /* a ficha já decidiu outro destino */
+    const x = pega(c.processo); x.origens.push('Conselhos (Caput)');
+    if (!x.materia) x.materia = c.linha ? 'Conselho profissional · ' + c.linha : '';
+    if (!x.proposta) x.proposta = c.resultado || '';
+    if (!x.precedente) x.precedente = c.base || '';
+  });
+  /* casos preferenciais: entram sempre (a triagem da equipe já os indicou para monocrática) e vêm em destaque no topo */
+  const PF = {}; (preferenciais || []).forEach(c => { if (dg(c.processo)) PF[dg(c.processo)] = c; });
+  Object.keys(PF).forEach(k => {
+    const c = PF[k], x = pega(c.processo); x.origens.push('Preferencial');
+    if (!x.materia) x.materia = limpa(c.assunto);
+    if (!x.classeFila && /^AI\b/i.test(c.assunto || '')) x.classeFila = 'Agravo de Instrumento';
+    if (!x.proposta && /deser/i.test(c.apto || '')) x.proposta = 'Não conhecer: deserção';
+  });
   const itens = [];
   M.forEach((x, k) => {
     const r = R[k] || {}, p = r.producao || {}, t = r.triagem || {}, b = (base || {})[k] || {};
@@ -65,10 +95,13 @@ function montar({ fila, registros, base, tg }) {
       conferencia: x.conferencia || '', tarefa, desde: b.desde || '', naMinutar: MINUTAR.indexOf(tarefa) >= 0,
       aba: aba(classe, tarefa), etapa: etapa(p), destino: p.Destino || '',
       servidor: p.SERVIDOR || '', corretor: p.CORRETOR || '', dataMinuta: p.MINUTADO || '', tipoAto: p['Mono - Tipo de ato'] || '',
-      urgencia: t['Urgência'] || '', pjeFila: x.pjeFila || ''
+      urgencia: t['Urgência'] || '', pjeFila: x.pjeFila || '',
+      preferencial: PF[k] ? { assunto: limpa(PF[k].assunto), apto: PF[k].apto || '', obs: limpa(PF[k].observacao), data: PF[k].data || '' } : null,
+      detalhe: CS[k] ? { sentenca: CS[k].sentenca, fundamento: CS[k].fundamento, recurso: CS[k].recurso, preparo: CS[k].preparo, contrarrazoes: CS[k].contrarrazoes, pendencias: CS[k].pendencias, fonte: 'Triagem de conselhos (Caput), autos de 19/11' } : null
     });
+    const y = itens[itens.length - 1]; y.hip = hipotese(y.art932, y.proposta);
   });
-  return { itens, fontes: { fila: (fila || []).length, triagem: Object.keys(tg || {}).length } };
+  return { itens, fontes: { fila: (fila || []).length, triagem: Object.keys(tg || {}).length, preferenciais: Object.keys(PF).length } };
 }
 
 async function ler(L, registros, base) {
@@ -79,6 +112,8 @@ async function ler(L, registros, base) {
     const ult = (Array.isArray(lst) ? lst : []).map(f => f.name).filter(n => /^\d{4}-\d{2}-\d{2}\.json$/.test(n)).sort().pop();
     if (ult) tg = JSON.parse((await L.lerGrande(TG_DIR + '/' + ult)).txt).analises || {};
   } catch (e) { tg = {}; }
-  return montar({ fila, registros, base, tg });
+  const conselhos = await L.lerGrande(CONS).then(o => (JSON.parse(o.txt).itens || [])).catch(() => []);
+  const preferenciais = await L.lerGrande(PREF).then(o => (JSON.parse(o.txt).itens || [])).catch(() => []);
+  return montar({ fila, registros, base, tg, conselhos, preferenciais });
 }
-module.exports = { ler, montar, etapa, aba, certeza };
+module.exports = { ler, montar, etapa, aba, certeza, hipotese };

@@ -2532,7 +2532,33 @@ html[data-theme=dark] #urg.urg-col .pc.ux{background:#132835!important;border-co
 #pmono .pm-cel b{font:500 14px var(--emono)}
 #pmono .pm-cel small{display:block;font:400 9.5px var(--emono);color:var(--ei)}
 #pmono .pm-tt{font:500 12px var(--emono);color:var(--em)}
-@media (max-width:760px){#pmono .pm-nums{grid-template-columns:repeat(3,minmax(0,1fr))}#pmono .pm-t thead{display:none}#pmono .pm-t tr{display:block;padding:8px 0;border-bottom:1px solid var(--el)}#pmono .pm-t td{display:block;border:0;padding:3px 0;max-width:none!important}}
+#pmono .pm-guia{margin:0 0 12px;border:1px solid var(--el);border-radius:4px;background:var(--ecd,#fff);padding:8px 12px}
+#pmono .pm-guia summary{cursor:pointer;font:400 10.5px var(--emono);letter-spacing:.12em;text-transform:uppercase;color:var(--eo2)}
+#pmono .pm-gh{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:10px;margin:10px 0}
+#pmono .pm-hp{border-left:3px solid var(--eo);padding:2px 0 2px 10px;font-size:12.5px}
+#pmono .pm-hp b i{font:600 12px var(--emono);color:var(--eo);font-style:normal;margin-right:6px}
+#pmono .pm-hb{display:block;font:400 10.5px var(--emono);color:var(--em)}
+#pmono .pm-hp p{margin:4px 0;color:var(--ei)}
+#pmono .pm-hp q{display:block;font:italic 12px var(--eser);color:var(--eg)}
+#pmono .pm-pa{margin:6px 0;font-size:12.5px;color:var(--em)}
+#pmono .pm-ro{margin:4px 0 6px 18px;padding:0;font-size:12.5px;columns:2;column-gap:28px}
+#pmono .pm-hip{display:inline-block;margin:0 6px 3px 0;font:500 10px var(--emono);color:var(--eo2);border:1px solid var(--eo);border-radius:3px;padding:0 4px}
+#pmono .pm-cp{all:unset;cursor:pointer;font:400 10px var(--emono);color:var(--eg);text-decoration:underline;margin-bottom:3px;display:inline-block}
+#pmono .pm-det{margin-top:6px;font-size:12px}
+#pmono .pm-det summary{cursor:pointer;font:400 10.5px var(--emono);color:var(--eg)}
+#pmono .pm-det dl{display:grid;grid-template-columns:auto 1fr;gap:3px 10px;margin:6px 0}
+#pmono .pm-det dt{font:500 10.5px var(--emono);color:var(--em)}
+#pmono .pm-det dd{margin:0}
+@media (max-width:760px){#pmono .pm-ro{columns:1}#pmono .pm-nums{grid-template-columns:repeat(3,minmax(0,1fr))}#pmono .pm-t thead{display:none}#pmono .pm-t tr{display:block;padding:8px 0;border-bottom:1px solid var(--el)}#pmono .pm-t td{display:block;border:0;padding:3px 0;max-width:none!important}}
+</style>
+
+#pmono .pm-pfb{border-color:#c9a227;color:#7a5b00}
+#pmono .pm-pfb[aria-pressed="true"]{background:#c9a227;color:#fff}
+#pmono .pm-pfb small{font-weight:600;margin-left:2px}
+#pmono tr.pm-pref>td{background:rgba(201,162,39,.09)}
+#pmono tr.pm-pref>td:first-child{box-shadow:inset 3px 0 0 #c9a227}
+#pmono .pm-o.pf{background:#c9a227;color:#fff;border-color:#c9a227;font-weight:600}
+#pmono .pm-pfo{display:block;color:#7a5b00}
 </style>
 </head>
 <body>
@@ -4222,29 +4248,46 @@ function render(){
   $('#f-meta i').textContent=mt;$('#f-pri').setAttribute('aria-pressed',String(!!S.fPri));$('#f-meta').setAttribute('aria-pressed',String(!!S.fMeta));marcaSeg('#esc',S.escopo);marcaSeg('#modo',S.modo);
   var rs=$('#f-resp'),vr=S.fResp;rs.innerHTML='<option value="">Todos os responsáveis e revisores</option>'+nomesEquipe().map(function(x){return '<option'+(x===vr?' selected':'')+'>'+esc(x)+'</option>';}).join('');
   var ns=Object.keys(S.sel).filter(function(k){return S.sel[k];}).length;$('#sel-n').textContent=$('#v-pauta')._ed?'· '+ns+' selecionado'+(ns===1?'':'s'):ns+' selecionado(s)';
+  msitBarra(MO,ED,L);/* as abas de situação das decisões aparecem também com a lista vazia (antes ficavam escondidas e o filtro "Em produção" sumia com tudo) */
   if(!V.length){$('#lst').innerHTML='<div class="empty">'+(L.length?(S.escopo==='meus'?(MO?'Nenhuma monocrática sua. Clique em "Todos" ou registre uma acima.':'Nenhum processo seu nesta pauta. Clique em "Minhas minutas" para voltar a todos.'):'Nenhum processo com esses filtros.'):(MO?'Nenhuma monocrática registrada. Use a faixa Registrar monocrática ou crie a partir de uma urgência.':'Esta sessão ainda não tem pauta.'))+'</div>';return;}
   /* na pauta (visual editorial) a listagem é só em lista; a planilha continua nas Monocráticas */
   var modo=ED?'cards':S.modo;$('#lst').className='lst '+modo;
   $('#lst').innerHTML=modo==='planilha'?(MO?planilhaMono(V):planilha(V)):V.map(cartao).join('');
-  var MSv=MO&&ED;$('#msit').hidden=!MSv;$('#esc').hidden=MSv;if(MSv){$('#exp-meus').hidden=true;var cM={minuta:0,assin:0,conc:0,todos:L.length};L.forEach(function(i){cM[msitDe(i)]++;});
-    [].forEach.call($('#msit').children,function(b){var v=b.getAttribute('data-v');b.setAttribute('aria-pressed',String((S.msit||'minuta')===v));b.querySelector('small').textContent=cM[v];});$('#ed-tl').className='ed-tg';}else if(ED)$('#exp-meus').hidden=false;
+  msitBarra(MO,ED,L);
   var sx=S.prt&&$('#v-pauta').classList.contains('prt-on')&&document.querySelector('#lst .pc[data-k="'+S.prt+'"]');if(sx)sx.classList.add('prt-sel');
 }
+/* abas de situação das decisões (Em produção · Para assinatura · Concluídas · Todas) no Controle de decisões */
+function msitBarra(MO,ED,L){var MSv=MO&&ED;$('#msit').hidden=!MSv;$('#esc').hidden=MSv;if(MSv){$('#exp-meus').hidden=true;var cM={minuta:0,assin:0,conc:0,todos:L.length};L.forEach(function(i){cM[msitDe(i)]++;});
+    [].forEach.call($('#msit').children,function(b){var v=b.getAttribute('data-v');b.setAttribute('aria-pressed',String((S.msit||'minuta')===v));var sm=b.querySelector('small');if(sm)sm.textContent=cM[v];});$('#ed-tl').className='ed-tg';}else if(ED)$('#exp-meus').hidden=false;}
 /* Painel único das monocráticas (Controle de decisões, pedido do gestor de 14/12/2026): fila monocrática, ficha e
    indicações da Triagem de Gabinete numa lista só (GET /api/pauta?mono=1 › painel, api/_painelmono.js), em abas por classe
    (Agravos, Apelações) e Triagem (o que ainda precisa ir para Minutar ato judicial), com modo Lista e modo Matriz.
    O número abre o prontuário (o mesmo da HERO); Registrar minuta usa o POST do Controle de decisões (registroMinuta).
    A aba Registradas mostra a lista de antes (cartões com produção, revisão e assinatura). */
-var PMS={aba:'agravo',modo:'lista',pje:'trab',et:'',resp:'',cert:'',q:'',bloco:'',mx:'bc',gr:''};
+var PMS={aba:'agravo',modo:'lista',pje:'trab',et:'',resp:'',cert:'',q:'',bloco:'',mx:'bc',gr:'',hip:'',pref:false};
+/* guia "Monocráticas · padrão Muta" (28/11/2026): as 7 hipóteses, o que conferir e o dispositivo padrão de cada uma */
+var PM_HIP=[null,
+ {t:'Não conhecer',b:'artigo 932, III',c:'Deserção (preparo não comprovado e inércia após a intimação para recolher em dobro, artigo 1.007, § 4º); intempestividade (agravo em tribunal incompetente não interrompe o prazo); agravo fora do rol do artigo 1.015 sem urgência (Tema 988/STJ); despacho irrecorrível; razões dissociadas; falta de interesse recursal.',d:'Ante o exposto, com esteio no artigo 932, III, do CPC, não conheço do agravo de instrumento.'},
+ {t:'Julgar prejudicado',b:'artigo 932, III',c:'Sentença superveniente que substitui a liminar ou a tutela agravada (perda do objeto). Cumprimento da ordem só depois da sentença não prejudica a remessa.',d:'Ante o exposto, com esteio no artigo 932, III, do Código de Processo Civil, julgo prejudicado o agravo de instrumento.'},
+ {t:'Negar provimento',b:'artigo 932, IV, e jurisprudência dominante',c:'A decisão recorrida segue súmula, repetitivo, IRDR ou IAC, ou jurisprudência dominante do STJ, do TRF-3 ou da Turma. Mais comuns: remessa em MS por mora do INSS, agravo contra tutela, execução fiscal.',d:'Ante o exposto, nego provimento à remessa necessária.'},
+ {t:'Dar provimento',b:'artigo 932, V',c:'A decisão recorrida contraria súmula, repetitivo, IRDR ou jurisprudência dominante. Contrarrazões oportunizadas antes.',d:'Ante o exposto, com esteio no artigo 932, CPC, dou provimento ao agravo de instrumento para reformar a decisão agravada, nos termos supracitados.'},
+ {t:'Homologar desistência ou acordo',b:'artigos 932, I, e 998',c:'Petição de desistência ou de transação nos autos. Na desistência, não há honorários recursais (artigo 85, § 11).',d:'Ante o exposto, acolho a manifestação apresentada pelo apelante (ID …) como pedido de desistência do recurso e a homologo, nos termos do artigo 998, caput, do CPC.'},
+ {t:'Competência e regularidade',b:'artigos 64 e 485',c:'Incompetência (Justiça Estadual, Turma Recursal do JEF, outro órgão do TRF-3); distribuição em duplicidade; extinção de ofício (artigo 485, IV ou IX).',d:'Ante o exposto, declaro a incompetência desta Turma Regional e determino a redistribuição do feito.'},
+ {t:'Efeito suspensivo',b:'artigos 1.019, I, e 1.012, § 4º',c:'Probabilidade de provimento ou, sendo relevante a fundamentação, risco de dano grave. Não encerra o recurso: o mérito segue depois para a pauta, salvo hipótese de 1 a 4.',d:'Ante o exposto, defiro o pedido de efeito suspensivo … Comunique-se, com urgência, o Juízo de origem.'}];
+var PM_PAUTA='Vai à pauta: agravo interno contra monocrática; embargos de declaração contra acórdão; matéria sem tese firme; distinção necessária; prova controvertida; agravo de instrumento depois da liminar e da contraminuta, salvo hipóteses 1 a 4. Na dúvida sobre o enquadramento, pauta.';
+var PM_ROTEIRO=['Classe e ato recorrido, com o ID','Sobrestamento (tema com suspensão nacional)','Competência e duplicidade','Desistência ou acordo nos autos','Admissibilidade: tempestividade, preparo, cabimento, dialeticidade','Interesse recursal e perda do objeto (no agravo, consultar o 1º grau)','Mérito: súmula ou repetitivo, IRDR ou IAC, jurisprudência dominante; segue a tese = IV, contraria = V, sem tese ou com distinção = pauta','Fatos e IDs conferidos nos autos','Encargos: sem honorários recursais na desistência; majoração do artigo 85, § 11, caso a caso','Providências: no agravo, comunicar a origem; na apelação e na remessa, baixa com o trânsito'];
+function pmGuia(){return '<details class="pm-guia"'+(PMS.guia?' open':'')+'><summary>Como decidir · padrão do Relator</summary><div class="pm-gh">'+PM_HIP.slice(1).map(function(h,i){return '<div class="pm-hp"><b><i>'+(i+1)+'</i>'+esc(h.t)+'</b><small class="pm-hb">'+esc(h.b)+'</small><p>'+esc(h.c)+'</p><q>'+esc(h.d)+'</q></div>';}).join('')+'</div>'+
+  '<p class="pm-pa">'+esc(PM_PAUTA)+'</p><ol class="pm-ro">'+PM_ROTEIRO.map(function(r){return '<li>'+esc(r)+'</li>';}).join('')+'</ol><p class="pm-pa">Fórmulas fixas: “pelo artigo 932, III, do CPC”; fundamentar sempre com o inciso; verbos do dispositivo: não conheço, julgo prejudicado, nego provimento, dou provimento, homologo.</p></details>';}
+
 var PM_ABAS=[['agravo','Agravos'],['apelacao','Apelações'],['triagem','Triagem'],['reg','Registradas']];
 var PM_ET=['A minutar','Minutada','Revisada','Para assinatura','Assinada'],PM_CERT=['Alta','Média','Baixa',''];
 var PM_ETC={'A minutar':'af',Minutada:'ok',Revisada:'ok','Para assinatura':'ok','Assinada':'ok2'};
 function pmPje(x){var t=x.tarefa||'';return /^(Triagem de Gabinete|Analisar tipo de decis|Recebidos)/.test(t)?'levar':x.naMinutar?'min':/prazo em curso/i.test(t)?'prazo':/^\[Sess/.test(t)?'sessao':/Assinar|Revisar/.test(t)?'assinar':'outra';}
 var PM_PJE=[['trab','Em trabalho'],['min','Em Minutar'],['levar','Levar a Minutar'],['assinar','Assinar ou revisar'],['prazo','Prazo em curso'],['sessao','Em sessão'],['outra','Outras'],['tudo','Todas']];
 function pmFiltra(I,semBloco){var q=nq(PMS.q);return I.filter(function(x){var pj=pmPje(x);
-  return (PMS.aba==='todas'||x.aba===PMS.aba)&&(PMS.pje==='tudo'||(PMS.pje==='trab'?(pj==='min'||pj==='levar'):pj===PMS.pje))&&(!PMS.et||x.etapa===PMS.et)
+  return (PMS.aba==='todas'||x.aba===PMS.aba)&&(!PMS.pref||x.preferencial)&&(PMS.pref||PMS.pje==='tudo'||(PMS.pje==='trab'?(pj==='min'||pj==='levar'):pj===PMS.pje))&&(!PMS.et||x.etapa===PMS.et)
     &&(!PMS.resp||(PMS.resp==='—'?!x.servidor:nq(x.servidor)===nq(PMS.resp)))&&(PMS.cert===''||PMS.cert==null||(PMS.cert==='—'?!x.certeza:x.certeza===PMS.cert))
-    &&(semBloco||!PMS.bloco||x.bloco===PMS.bloco)&&(!q||nq(x.cnj+' '+x.materia+' '+x.proposta+' '+x.precedente+' '+x.bloco+' '+x.servidor+' '+x.assunto).indexOf(q)>=0);});}
+    &&(!PMS.hip||String(x.hip)===PMS.hip)&&(semBloco||!PMS.bloco||x.bloco===PMS.bloco)&&(!q||nq(x.cnj+' '+x.materia+' '+x.proposta+' '+x.precedente+' '+x.bloco+' '+x.servidor+' '+x.assunto).indexOf(q)>=0);});}
 function pmPintar(MO){var box=$('#pmono'),vp=$('#v-pauta');if(!box)return;var P=S.painel;if(!MO||!P||!(P.itens||[]).length){box.hidden=true;if(vp)vp.classList.remove('pm-on');return;}box.hidden=false;
   var I=P.itens,nreg=((S.doc&&S.doc.itens)||[]).length;if(vp)vp.classList.toggle('pm-on',PMS.aba!=='reg');
   var abas=PM_ABAS.map(function(a){var n=a[0]==='reg'?nreg:I.filter(function(x){return x.aba===a[0]&&x.etapa!=='Assinada';}).length;return '<button type="button" role="tab" data-pm-aba="'+a[0]+'" aria-selected="'+(PMS.aba===a[0])+'">'+a[1]+' <small>'+n+'</small></button>';}).join('');
@@ -4257,12 +4300,15 @@ function pmPintar(MO){var box=$('#pmono'),vp=$('#v-pauta');if(!box)return;var P=
   var etSel='<select class="pm-sel" data-pm-f="et" aria-label="Etapa">'+opt('','Toda etapa',PMS.et)+PM_ET.map(function(e){return opt(e,e+' ('+cont[e]+')',PMS.et);}).join('')+'</select>';
   var rsSel='<select class="pm-sel" data-pm-f="resp" aria-label="Responsável">'+opt('','Todos os responsáveis',PMS.resp)+opt('—','Sem responsável',PMS.resp)+Object.keys(nomes).sort(function(a,b){return a.localeCompare(b,'pt');}).map(function(n){return opt(n,n,PMS.resp);}).join('')+'</select>';
   var ctSel='<select class="pm-sel" data-pm-f="cert" aria-label="Certeza">'+opt('','Toda certeza',PMS.cert)+['Alta','Média','Baixa','—'].map(function(c){return opt(c,c==='—'?'Sem certeza':c,PMS.cert);}).join('')+'</select>';
+  var hpSel='<select class="pm-sel" data-pm-f="hip" aria-label="Hipótese">'+opt('','Toda hipótese',PMS.hip)+PM_HIP.slice(1).map(function(h,i){var n=A.filter(function(x){return x.hip===i+1;}).length;return opt(String(i+1),(i+1)+' · '+h.t+' ('+n+')',PMS.hip);}).join('')+'</select>';
   var grSel=PMS.modo==='lista'?'<select class="pm-sel" data-pm-f="gr" aria-label="Agrupar">'+opt('','Sem agrupar',PMS.gr)+opt('bloco','Agrupar por bloco',PMS.gr)+opt('resp','Agrupar por responsável',PMS.gr)+opt('etapa','Agrupar por etapa',PMS.gr)+'</select>':'';
-  var bar='<div class="pm-bar">'+pjeSel+etSel+rsSel+ctSel+grSel+(PMS.bloco?'<button type="button" class="b pm-blk" data-pm-bloco="" title="Tirar o filtro do bloco">'+esc(PMS.bloco)+' ×</button>':'')+
+  var npf=A.filter(function(x){return x.preferencial&&x.etapa!=='Assinada';}).length;
+  var pfBt=npf?'<button type="button" class="b pm-pfb" data-pm-pref aria-pressed="'+!!PMS.pref+'" title="Casos preferenciais da triagem de monocrática dos conselhos profissionais, em qualquer situação no PJe">★ Preferenciais <small>'+npf+'</small></button>':'';
+  var bar='<div class="pm-bar">'+pfBt+pjeSel+etSel+hpSel+rsSel+ctSel+grSel+(PMS.bloco?'<button type="button" class="b pm-blk" data-pm-bloco="" title="Tirar o filtro do bloco">'+esc(PMS.bloco)+' ×</button>':'')+
     '<input type="search" class="pm-q" placeholder="Buscar processo, matéria, precedente…" value="'+esc(PMS.q)+'"><span class="seg pm-modo"><button type="button" data-pm-modo="lista" aria-pressed="'+(PMS.modo==='lista')+'">Lista</button><button type="button" data-pm-modo="matriz" aria-pressed="'+(PMS.modo==='matriz')+'">Matriz</button></span></div>';
-  box.innerHTML=h+bar+(PMS.modo==='matriz'?pmMatriz(A):pmLista(pmFiltra(A,false)));}
+  box.innerHTML=h+pmGuia()+bar+(PMS.modo==='matriz'?pmMatriz(A):pmLista(pmFiltra(A,false)));}
 function pmLista(L){if(!L.length)return '<div class="empty">Nenhum processo com esses filtros.</div>';var CO={Alta:0,'Média':1,Baixa:2},chave={bloco:function(x){return x.bloco;},resp:function(x){return x.servidor||'Sem responsável';},etapa:function(x){return x.etapa;}}[PMS.gr];
-  L=L.slice().sort(function(a,b){return (CO[a.certeza]!=null?CO[a.certeza]:3)-(CO[b.certeza]!=null?CO[b.certeza]:3)||String(a.desde||'9').localeCompare(String(b.desde||'9'));});
+  L=L.slice().sort(function(a,b){return (b.preferencial?1:0)-(a.preferencial?1:0)||(CO[a.certeza]!=null?CO[a.certeza]:3)-(CO[b.certeza]!=null?CO[b.certeza]:3)||String(a.desde||'9').localeCompare(String(b.desde||'9'));});
   if(!chave)return '<div class="pm-tw"><table class="pm-t"><thead><tr><th>Processo</th><th>Matéria e proposta</th><th>Fundamento</th><th>Responsável</th><th>Etapa e tarefa</th><th></th></tr></thead><tbody>'+L.map(pmLinha).join('')+'</tbody></table></div>';
   var g={},ord=[];L.forEach(function(x){var k=chave(x);if(!g[k]){g[k]=[];ord.push(k);}g[k].push(x);});
   ord.sort(function(a,b){return PMS.gr==='etapa'?PM_ET.indexOf(a)-PM_ET.indexOf(b):g[b].length-g[a].length||a.localeCompare(b,'pt');});
@@ -4271,11 +4317,13 @@ function pmLinha(x){var pj=pmPje(x),meu=nq(x.servidor)===nq(U.eu)||!x.servidor;
   var acao=x.etapa==='A minutar'&&pj==='min'&&(U.gestor||meu)?'<button type="button" class="b pri pm-reg" data-pm-reg="'+esc(x.cnj)+'" title="Depois de salvar a minuta no PJe: registra quem minutou e a data de hoje">Registrar minuta</button>':pj==='levar'&&x.etapa==='A minutar'?'<small class="pm-lev">mover para Minutar ato judicial</small>':'';
   var sel=U.gestor&&x.etapa==='A minutar'?'<select class="pm-rs" data-pm-rs="'+esc(x.cnj)+'" aria-label="Responsável"><option value="">—</option>'+(S.eq||[]).map(function(n){return '<option'+(nq(n)===nq(x.servidor)?' selected':'')+'>'+esc(n)+'</option>';}).join('')+'</select>':esc(x.servidor||'—');
   var cert=x.certeza?'<em class="pm-c '+nq(x.certeza).slice(0,2)+'">'+esc(x.certeza)+'</em>':'';
-  var org=(x.origens||[]).map(function(o){return '<span class="pm-o">'+esc(o)+'</span>';}).join('')+(x.urgencia?'<span class="pm-o ur" title="Pedido urgente">urgente</span>':'');
-  return '<tr data-k="'+dg(x.cnj)+'"><td class="pm-nc"><button type="button" class="pm-cnj" data-pm-pro="'+esc(x.cnj)+'" title="Abrir o prontuário do processo">'+esc(x.cnj)+'</button><small>'+esc(x.classe||'')+'</small>'+org+'</td>'+
-    '<td><b>'+esc(x.materia||x.assunto||'')+'</b>'+(x.proposta?'<small>'+esc(x.proposta)+'</small>':'')+(x.conferencia&&!/^Sem pend/i.test(x.conferencia)?'<small class="pm-cf">'+esc(x.conferencia)+'</small>':'')+'</td>'+
-    '<td>'+(x.art932?'<b class="pm-a">'+esc(x.art932)+'</b>':'')+cert+(x.precedente?'<small>'+esc(x.precedente)+'</small>':'')+'</td>'+
-    '<td>'+sel+'</td><td><span class="pm-s '+(PM_ETC[x.etapa]||'')+'">'+esc(x.etapa)+'</span><small class="pm-tf '+pj+'">'+esc(x.tarefa||'tarefa não informada')+(x.dataMinuta?' · minutada em '+esc(br(x.dataMinuta)):'')+'</small></td><td>'+acao+'</td></tr>';}
+  var pf=x.preferencial,org=(pf?'<span class="pm-o pf" title="Triagem de monocrática dos conselhos profissionais">★ preferencial</span>':'')+(x.origens||[]).filter(function(o){return o!=='Preferencial';}).map(function(o){return '<span class="pm-o">'+esc(o)+'</span>';}).join('')+(x.urgencia?'<span class="pm-o ur" title="Pedido urgente">urgente</span>':'');
+  return '<tr data-k="'+dg(x.cnj)+'"'+(pf?' class="pm-pref"':'')+'><td class="pm-nc"><button type="button" class="pm-cnj" data-pm-pro="'+esc(x.cnj)+'" title="Abrir o prontuário do processo">'+esc(x.cnj)+'</button><small>'+esc(x.classe||'')+'</small>'+org+'</td>'+
+    '<td><b>'+esc(x.materia||x.assunto||'')+'</b>'+(x.proposta?'<small>'+esc(x.proposta)+'</small>':'')+(x.conferencia&&!/^Sem pend/i.test(x.conferencia)?'<small class="pm-cf">'+esc(x.conferencia)+'</small>':'')+(pf?'<small class="pm-pfo">Triagem dos conselhos: '+esc([pf.apto,pf.obs,pf.data?br(pf.data):''].filter(Boolean).join(' · '))+'</small>':'')+pmDet(x.detalhe)+'</td>'+
+    '<td>'+(x.hip&&PM_HIP[x.hip]?'<span class="pm-hip" title="'+esc(PM_HIP[x.hip].b)+'">'+x.hip+' · '+esc(PM_HIP[x.hip].t)+'</span><button type="button" class="pm-cp" data-pm-cp="'+x.hip+'" title="Copiar o dispositivo padrão desta hipótese">copiar dispositivo</button>':'')+(x.art932?'<b class="pm-a">'+esc(x.art932)+'</b>':'')+cert+(x.precedente?'<small>'+esc(x.precedente)+'</small>':'')+'</td>'+
+    '<td>'+sel+'</td><td><span class="pm-s '+(PM_ETC[x.etapa]||'')+'">'+esc(x.etapa)+'</span><small class="pm-tf '+pj+'">'+esc(x.tarefa||'fora do acervo atual do PJe')+(x.dataMinuta?' · minutada em '+esc(br(x.dataMinuta)):'')+'</small></td><td>'+acao+'</td></tr>';}
+function pmDet(d){if(!d)return '';var L=[['Sentença',d.sentenca],['Fundamento',d.fundamento],['Recurso',d.recurso],['Preparo',d.preparo],['Contrarrazões',d.contrarrazoes],['Pendências',d.pendencias]].filter(function(r){return r[1];});
+  return '<details class="pm-det"><summary>Leitura dos autos</summary><dl>'+L.map(function(r){return '<dt>'+r[0]+'</dt><dd>'+esc(r[1])+'</dd>';}).join('')+'</dl><small>'+esc(d.fonte||'')+'</small></details>';}
 function pmMatriz(A){var L=pmFiltra(A,true),eixo=PMS.mx,cols,colDe,rowDe;
   if(eixo==='re'){cols=PM_ET;colDe=function(x){return x.etapa;};rowDe=function(x){return x.servidor||'Sem responsável';};}else{cols=PM_CERT;colDe=function(x){return x.certeza||'';};rowDe=function(x){return x.bloco;};}
   var M={},tot={};L.forEach(function(x){var r=rowDe(x),c=colDe(x);M[r]=M[r]||{};M[r][c]=M[r][c]||[];M[r][c].push(x);tot[r]=(tot[r]||0)+1;});
@@ -4287,20 +4335,23 @@ function pmMatriz(A){var L=pmFiltra(A,true),eixo=PMS.mx,cols,colDe,rowDe;
       return '<td>'+(v.length?'<button type="button" class="pm-cel" data-pm-cel="'+esc(eixo+'|'+r+'|'+c)+'" style="--a:'+Math.min(1,v.length/8)+'"><b>'+v.length+'</b>'+(eixo==='bc'&&pend!==v.length?'<small>'+pend+' a minutar</small>':'')+'</button>':'')+'</td>';}).join('')+'<td class="pm-tt">'+tot[r]+'</td></tr>';}).join('')+'</tbody></table></div>';}
 function pmPost(cnj,campos,ok){return api('/api/pauta?mono=1',{method:'POST',body:JSON.stringify({cnj:cnj,mono:true,campos:campos})}).then(function(){toast(ok);carregar(true);})
   .catch(function(e){if(e.status===401){entrada();return;}toast('Não gravou: '+(e.message||e.erro||'erro'));});}
-document.addEventListener('click',function(e){var t=e.target.closest&&e.target.closest('#pmono [data-pm-aba],#pmono [data-pm-pje],#pmono [data-pm-et],#pmono [data-pm-modo],#pmono [data-pm-mx],#pmono [data-pm-cel],#pmono [data-pm-bloco],#pmono [data-pm-reg],#pmono [data-pm-pro]');if(!t)return;
+document.addEventListener('click',function(e){var t=e.target.closest&&e.target.closest('#pmono [data-pm-aba],#pmono [data-pm-pje],#pmono [data-pm-et],#pmono [data-pm-modo],#pmono [data-pm-mx],#pmono [data-pm-cel],#pmono [data-pm-bloco],#pmono [data-pm-reg],#pmono [data-pm-pro],#pmono [data-pm-cp],#pmono [data-pm-pref]');if(!t)return;
   var a=function(n){return t.getAttribute(n);};
-  if(t.hasAttribute('data-pm-aba')){PMS.aba=a('data-pm-aba');PMS.bloco='';render();return;}
+  if(t.hasAttribute('data-pm-aba')){PMS.aba=a('data-pm-aba');PMS.bloco='';if(PMS.aba==='reg'&&!S.msit)S.msit='todos';render();return;}
+  if(t.hasAttribute('data-pm-pref')){PMS.pref=!PMS.pref;pmPintar(true);return;}
   if(t.hasAttribute('data-pm-pje')){PMS.pje=a('data-pm-pje');pmPintar(true);return;}
   if(t.hasAttribute('data-pm-et')){PMS.et=PMS.et===a('data-pm-et')?'':a('data-pm-et');pmPintar(true);return;}
   if(t.hasAttribute('data-pm-modo')){PMS.modo=a('data-pm-modo');pmPintar(true);return;}
   if(t.hasAttribute('data-pm-mx')){PMS.mx=a('data-pm-mx');pmPintar(true);return;}
   if(t.hasAttribute('data-pm-bloco')){PMS.bloco=a('data-pm-bloco');pmPintar(true);return;}
   if(t.hasAttribute('data-pm-cel')){var p=a('data-pm-cel').split('|');if(p[0]==='re'){PMS.resp=p[1]==='Sem responsável'?'—':p[1];PMS.et=p[2];PMS.bloco='';}else{PMS.bloco=p[1];PMS.cert=p[2]||'—';}PMS.modo='lista';pmPintar(true);return;}
+  if(t.hasAttribute('data-pm-cp')){var hp=PM_HIP[+a('data-pm-cp')];if(hp){try{navigator.clipboard.writeText(hp.d);toast('Dispositivo copiado: '+hp.t);}catch(x){toast(hp.d);}}return;}
   if(t.hasAttribute('data-pm-pro')){var c=a('data-pm-pro');if(window.CMTUniversal&&window.CMTUniversal.abrir)window.CMTUniversal.abrir(c,{modo:'pro'});else{try{navigator.clipboard.writeText(c);toast('Número copiado.');}catch(x){}}return;}
   if(t.hasAttribute('data-pm-reg')){var cn=a('data-pm-reg'),x=(S.painel.itens||[]).filter(function(i){return i.cnj===cn;})[0]||{};t.disabled=true;t.textContent='Gravando…';var cp={registroMinuta:true};if(U.gestor&&x.servidor)cp.servidor=x.servidor;pmPost(cn,cp,'Minuta registrada: '+cn);}});
 document.addEventListener('change',function(e){var s=e.target.closest&&e.target.closest('#pmono [data-pm-rs],#pmono [data-pm-f]');if(!s)return;
   if(s.hasAttribute('data-pm-f')){PMS[s.getAttribute('data-pm-f')]=s.value;pmPintar(true);return;}
   var cn=s.getAttribute('data-pm-rs');pmPost(cn,{servidor:s.value},'Responsável: '+(s.value||'nenhum'));});
+document.addEventListener('toggle',function(e){if(e.target.classList&&e.target.classList.contains('pm-guia'))PMS.guia=e.target.open;},true);
 document.addEventListener('input',function(e){if(!(e.target.classList&&e.target.classList.contains('pm-q')))return;PMS.q=e.target.value;clearTimeout(PMS._t);PMS._t=setTimeout(function(){pmPintar(true);var q=document.querySelector('#pmono .pm-q');if(q){q.focus();q.setSelectionRange(q.value.length,q.value.length);}},220);});
 /* painel superior da pauta: título da sessão, marcos ligados pelo trilho (feito · hoje · próximo · futuro) e o progresso */
 var TRI={pautarAte:'<path d="M5 21V4h11l-2 4 2 4H5"/>',inicioPreparacao:'<rect x="6" y="4" width="12" height="17" rx="2"/><path d="M9 3h6v3H9zM9 12h6M9 16h4"/>',

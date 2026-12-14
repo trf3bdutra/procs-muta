@@ -42,3 +42,24 @@ test('página: o painel substitui a lista; Registradas mostra a de antes', () =>
   assert.match(h, /#v-pauta\.mono\.pm-on \.pt-corpo/);
   assert.ok(!/Força-tarefa/.test(h.slice(h.indexOf('function pmPintar'), h.indexOf('function pmLista'))));
 });
+
+test('hipótese do padrão do Relator', () => {
+  assert.equal(P.hipotese('III', 'não conhecer: deserção'), 1);
+  assert.equal(P.hipotese('', 'Julgar prejudicado o agravo pela sentença'), 2);
+  assert.equal(P.hipotese('IV b', 'negar provimento à apelação'), 3);
+  assert.equal(P.hipotese('V a', 'dar provimento ao agravo'), 4);
+  assert.equal(P.hipotese('', 'homologar a desistência'), 5);
+});
+
+test('casos preferenciais dos conselhos entram sempre e vêm marcados', () => {
+  const registros = [{ processo: '5000009-11.2026.4.03.6000', producao: { Destino: 'Sessão' } }];
+  const preferenciais = [{ processo: '5000009-11.2026.4.03.6000', assunto: 'ANUIDADE - CREA', apto: 'APTO', observacao: 'ENVIAR AO SALAH', data: '2026-11-11' },
+    { processo: '5000010-11.2026.4.03.0000', assunto: 'AI - ARQUIVAMENTO EF', apto: 'DESERÇÃO' }];
+  const r = P.montar({ registros, base: {}, preferenciais }), s = {}; r.itens.forEach(x => { s[x.cnj.slice(0, 7)] = x; });
+  assert.equal(r.itens.length, 2);
+  assert.equal(s['5000009'].preferencial.obs, 'ENVIAR AO SALAH');
+  assert.equal(s['5000010'].aba, 'agravo'); assert.equal(s['5000010'].hip, 1);
+  const h = fs.readFileSync(path.resolve(__dirname, '../index.html'), 'utf8');
+  assert.match(h, /data-pm-pref/); assert.match(h, /tr\.pm-pref/);
+  assert.match(h, /function msitBarra\(/);
+});
