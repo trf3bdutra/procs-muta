@@ -1,7 +1,7 @@
 {
  "schema": "gabcmt.calendario-sessoes",
  "versao": 1,
- "atualizadoEm": "2026-12-12T14:39:55.452Z",
+ "atualizadoEm": "2026-12-14T16:15:02.960Z",
  "sessoes": [
   {
    "nome": "14/09/2026",
@@ -176,7 +176,7 @@
    "date": "2027-01-29",
    "hora": "10:00",
    "numeroPje": "",
-   "arquivo": "",
+   "arquivo": "126495ac-0858-468f-8a1d-6bd93811633e.pdf",
    "planilha": "",
    "gabinete": "Gab. A da Turma Regional de Mato Grosso do Sul",
    "marcos": {
@@ -185,7 +185,7 @@
     "entregaMinutas": "",
     "liberacao": ""
    },
-   "processos": 0,
+   "processos": 321,
    "previa": 0,
    "cor": "",
    "excluidosPre": [],

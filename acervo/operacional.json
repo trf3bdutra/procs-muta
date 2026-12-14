@@ -6,7 +6,7 @@
   "arquivo": "acervo/fonte.json",
   "chave": "processo"
  },
- "atualizado_em": "2026-12-14T13:44:50.775Z",
+ "atualizado_em": "2026-12-14T16:15:02.960Z",
  "registros": [
   {
    "processo": "0000011-75.2025.4.03.6000",
@@ -911,7 +911,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-16T18:02:28.528Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -999,7 +999,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "281",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -1680,7 +1686,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-16T18:02:28.528Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -1777,7 +1783,13 @@
       "closed": false
      }
     ],
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "295",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -7088,7 +7100,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-12T10:53:59.882Z",
+    "atualizado_em": "2026-12-14T16:15:02.960Z",
     "Origem - Juízo": "1ª Vara Federal de Naviraí",
     "Autos - Extraído em": "2026-11-19",
     "Autos - Total": "19",
@@ -7347,6 +7359,11 @@
       "sessao": "2026-11-30",
       "item": "100",
       "resultado": "Retirado"
+     },
+     {
+      "sessao": "2027-01-29",
+      "item": "148",
+      "resultado": ""
      }
     ],
     "Pauta - Publicação": "04/11/2026",
@@ -10112,7 +10129,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-14T13:44:49.866Z",
+    "atualizado_em": "2026-12-14T16:15:02.960Z",
     "Sentença - Data": "04/07/2025",
     "Origem - Juízo": "Procedimento comum 0000617-06.2025.4.03.6000 (4ª Vara Federal de Campo Grande)",
     "Recursos": [
@@ -10304,7 +10321,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "43",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -11856,7 +11879,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-11T19:19:43.000Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -11947,7 +11970,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "282",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -12739,7 +12768,7 @@
     "Responsável": "",
     "Próxima ação": "Conferir os autos digitalizados no PJe (ID 285554587)",
     "Observações": "",
-    "atualizado_em": "2026-12-14T13:44:50.050Z",
+    "atualizado_em": "2026-12-14T16:15:02.960Z",
     "Origem - Juízo": "Processo 0000799-91.2013.4.03.6006 (Naviraí) [VALIDAR classe e vara]",
     "Sentença - Data": "",
     "Recursos": [
@@ -12889,7 +12918,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "149",
+      "resultado": ""
+     }
+    ]
    },
    "controles": {
     "Monocrática - Registrada em": "2026-11-25",
@@ -25494,7 +25529,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-16T18:02:28.528Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -25591,7 +25626,13 @@
       "closed": false
      }
     ],
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "297",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -28901,7 +28942,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-16T18:02:28.528Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -28998,7 +29039,13 @@
       "closed": false
      }
     ],
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "294",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -33995,7 +34042,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-16T18:02:28.528Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -34083,7 +34130,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "301",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -43025,7 +43078,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-27T22:41:38.000Z",
+    "atualizado_em": "2026-12-14T16:15:02.960Z",
     "Autos - Inteiro teor": "Peça essencial sem texto",
     "Autos - Peças essenciais sem texto": "262988317 (Procuração/Habilitação); 262988309 (Decisão); 262988128 (Procuração)",
     "Autos - Extraído em": "2026-11-26",
@@ -43148,7 +43201,13 @@
       "closed": false
      }
     ],
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "267",
+      "resultado": ""
+     }
+    ]
    },
    "controles": {
     "Monocrática - Registrada em": "2026-11-25",
@@ -47447,7 +47506,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-16T18:02:28.528Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -47544,7 +47603,13 @@
       "closed": false
      }
     ],
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "298",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -48344,7 +48409,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-28T02:38:14.639Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -48438,7 +48503,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "48",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -51144,7 +51215,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-16T18:02:28.528Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -51232,7 +51303,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "300",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -52038,7 +52115,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-16T18:02:28.528Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -52126,7 +52203,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "296",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -55765,7 +55848,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-16T18:02:28.528Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -55850,7 +55933,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "47",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -59010,7 +59099,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-28T02:38:14.642Z",
+    "atualizado_em": "2026-12-14T16:15:02.960Z",
     "Autos - Inteiro teor": "Peça essencial sem texto",
     "Autos - Peças essenciais sem texto": "386025667 (Documentos Diversos); 378317825 (Outros Documentos); 378317800 (Outros Documentos)",
     "Autos - Extraído em": "2026-11-30",
@@ -59112,7 +59201,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "219",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -62978,7 +63073,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-11T19:19:43.000Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -63069,7 +63164,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "75",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -63957,7 +64058,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-11T19:19:43.000Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -64048,7 +64149,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "57",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -67579,7 +67686,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-23T20:43:33.617Z",
+    "atualizado_em": "2026-12-14T16:15:02.960Z",
     "Autos - Inteiro teor": "Completo",
     "Autos - Peças essenciais sem texto": "",
     "Autos - Extraído em": "2026-11-23",
@@ -67703,7 +67810,13 @@
     "Status de Julgamento": "",
     "Motivo da remarcação": "",
     "Sustentação oral": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "55",
+      "resultado": ""
+     }
+    ]
    },
    "controles": {
     "Monocrática - Registrada em": "",
@@ -67955,7 +68068,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-14T13:44:49.949Z",
+    "atualizado_em": "2026-12-14T16:15:02.960Z",
     "Sentença - Data": "27/02/2025",
     "Origem - Juízo": "Procedimento comum 5000099-13.2025.4.03.6005 (1ª Vara Federal de Ponta Porã)",
     "Recursos": [
@@ -68132,7 +68245,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "89",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -70474,7 +70593,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-16T18:02:28.528Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -70559,7 +70678,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "81",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -70701,7 +70826,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-14T13:44:49.453Z",
+    "atualizado_em": "2026-12-14T16:15:02.960Z",
     "Origem - Juízo": "1ª Vara Federal de Naviraí",
     "Origem - Documentos 1G": [
      {
@@ -71226,6 +71351,11 @@
       "sessao": "2026-11-30",
       "item": "70",
       "resultado": ""
+     },
+     {
+      "sessao": "2027-01-29",
+      "item": "318",
+      "resultado": ""
      }
     ],
     "Pauta - Publicação": "03/11/2026",
@@ -71590,7 +71720,7 @@
     "Responsável": "",
     "Próxima ação": "Decisão sobre a tutela recursal e anotação dos advogados",
     "Observações": "",
-    "atualizado_em": "2026-12-14T13:44:49.893Z",
+    "atualizado_em": "2026-12-14T16:15:02.960Z",
     "Sentença - Data": "08/11/2024",
     "Origem - Juízo": "Mandado de segurança 5000125-51.2024.4.03.6003 (1ª Vara Federal de Três Lagoas)",
     "Recursos": [
@@ -71778,7 +71908,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "114",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -72392,7 +72528,7 @@
     "Responsável": "",
     "Próxima ação": "Conferir intimação e intimar sobre o interesse remanescente",
     "Observações": "",
-    "atualizado_em": "2026-11-27T22:32:26.000Z",
+    "atualizado_em": "2026-12-14T16:15:02.960Z",
     "Sentença - Data": "23/01/2023",
     "Origem - Juízo": "Mandado de segurança 5000129-59.2022.4.03.6003 (1ª Vara Federal de Três Lagoas)",
     "Recursos": [
@@ -72584,7 +72720,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "117",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -78913,7 +79055,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-11T19:19:43.000Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -79004,7 +79146,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "243",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -80453,7 +80601,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-14T13:44:49.967Z",
+    "atualizado_em": "2026-12-14T16:15:02.960Z",
     "Sentença - Data": "03/05/2026",
     "Origem - Juízo": "Mandado de segurança 5000176-94.2026.4.03.6002 (2ª Vara Federal de Dourados)",
     "Recursos": [
@@ -80645,7 +80793,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "140",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -83387,7 +83541,7 @@
   {
    "processo": "5000201-80.2021.4.03.6003",
    "origem": {
-    "atualizado_em": "2026-11-16T23:46:56.263Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {},
    "producao": {
@@ -83399,6 +83553,11 @@
      {
       "sessao": "2026-10-26",
       "item": "",
+      "resultado": ""
+     },
+     {
+      "sessao": "2027-01-29",
+      "item": "307",
       "resultado": ""
      }
     ]
@@ -84042,7 +84201,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-14T13:44:49.951Z",
+    "atualizado_em": "2026-12-14T16:15:02.960Z",
     "Sentença - Data": "23/10/2023",
     "Origem - Juízo": "Mandado de segurança 5000208-13.2023.4.03.6000 (2ª Vara Federal de Campo Grande)",
     "Recursos": [
@@ -84208,7 +84367,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "118",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -84225,7 +84390,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-16T18:02:28.528Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -84319,7 +84484,13 @@
       "closed": false
      }
     ],
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "303",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -84667,7 +84838,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-11T19:19:43.000Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -84758,7 +84929,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "56",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -86184,7 +86361,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-16T18:02:28.528Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -86269,7 +86446,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "83",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -91310,7 +91493,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-11T19:19:43.000Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -91401,7 +91584,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "221",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -93635,7 +93824,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-16T18:02:28.528Z",
+    "atualizado_em": "2026-12-14T16:15:02.960Z",
     "Autos - Inteiro teor": "Completo",
     "Autos - Peças essenciais sem texto": "",
     "Autos - Extraído em": "2026-12-12",
@@ -93737,6 +93926,11 @@
      {
       "sessao": "2026-11-13",
       "item": "",
+      "resultado": ""
+     },
+     {
+      "sessao": "2027-01-29",
+      "item": "302",
       "resultado": ""
      }
     ]
@@ -94527,7 +94721,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-16T18:02:28.528Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -94612,7 +94806,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "133",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -94845,7 +95045,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-16T18:02:28.528Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -94942,7 +95142,13 @@
       "closed": false
      }
     ],
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "293",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -97309,7 +97515,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-16T18:02:28.528Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -97394,7 +97600,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "79",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -98447,7 +98659,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-11T19:19:43.000Z",
+    "atualizado_em": "2026-12-14T16:15:02.960Z",
     "Autos - Inteiro teor": "Peça essencial sem texto",
     "Autos - Peças essenciais sem texto": "389098501 (Documentos Diversos)",
     "Autos - Extraído em": "2026-12-12",
@@ -98542,7 +98754,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "157",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -104538,7 +104756,7 @@
     "Responsável": "",
     "Próxima ação": "Conferir guia e comprovante de preparo no PJe",
     "Observações": "",
-    "atualizado_em": "2026-12-14T13:44:50.163Z",
+    "atualizado_em": "2026-12-14T16:15:02.960Z",
     "Origem - Juízo": "Procedimento comum 5000372-29.2024.4.03.6004 (1ª Vara Federal de Corumbá)",
     "Sentença - Data": "24/10/2024",
     "Recursos": [
@@ -104787,7 +105005,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "76",
+      "resultado": ""
+     }
+    ]
    },
    "controles": {}
   },
@@ -106310,7 +106534,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-11T19:19:43.000Z",
+    "atualizado_em": "2026-12-14T16:15:02.960Z",
     "Autos - Inteiro teor": "Completo",
     "Autos - Peças essenciais sem texto": "",
     "Autos - Extraído em": "2026-12-12",
@@ -106405,7 +106629,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "163",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -106637,7 +106867,7 @@
     "Responsável": "",
     "Próxima ação": "Despacho: resposta ao agravo interno e complementação do preparo",
     "Observações": "",
-    "atualizado_em": "2026-12-14T13:44:49.627Z",
+    "atualizado_em": "2026-12-14T16:15:02.960Z",
     "Origem - Juízo": "Relator",
     "Sentença - Data": "31/08/2026",
     "Recursos": [
@@ -106826,7 +107056,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "212",
+      "resultado": ""
+     }
+    ]
    },
    "controles": {
     "Monocrática - Registrada em": "21/11/2026",
@@ -107492,7 +107728,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-28T02:38:14.641Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -107586,7 +107822,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "173",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -107705,7 +107947,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-11T19:19:43.000Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -107796,7 +108038,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "196",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -107813,7 +108061,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-11T19:19:43.000Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -107904,7 +108152,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "193",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -107921,7 +108175,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-11T19:19:43.000Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -108012,7 +108266,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "187",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -108029,7 +108289,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-11T19:19:43.000Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -108120,7 +108380,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "190",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -108137,7 +108403,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-28T02:38:14.642Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -108231,7 +108497,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "171",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -108268,7 +108540,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-11T19:19:43.000Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -108359,7 +108631,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "186",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -108376,7 +108654,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-11T19:19:43.000Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -108467,7 +108745,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "206",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -108484,7 +108768,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-11T19:19:43.000Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -108575,7 +108859,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "165",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -109004,7 +109294,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-11T19:19:43.000Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -109095,7 +109385,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "169",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -109331,7 +109627,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-11T19:19:43.000Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -109422,7 +109718,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "188",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -109439,7 +109741,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-11T19:19:43.000Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -109530,7 +109832,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "198",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -109734,7 +110042,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-11T19:19:43.000Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -109825,7 +110133,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "200",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -109842,7 +110156,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-11T19:19:43.000Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -109933,7 +110247,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "192",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -109950,7 +110270,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-28T02:38:14.642Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -110044,7 +110364,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "172",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -110061,7 +110387,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-11T19:19:43.000Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -110152,7 +110478,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "201",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -110360,7 +110692,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-14T13:44:49.894Z",
+    "atualizado_em": "2026-12-14T16:15:02.960Z",
     "Sentença - Data": "01/07/2024",
     "Origem - Juízo": "Mandado de segurança 5000434-75.2024.4.03.6002 (2ª Vara Federal de Dourados)",
     "Recursos": [
@@ -110546,7 +110878,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "115",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -110563,7 +110901,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-11T19:19:43.000Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -110654,7 +110992,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "191",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -110811,7 +111155,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-11T19:19:43.000Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -110902,7 +111246,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "175",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -111369,7 +111719,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-11T19:19:43.000Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -111460,7 +111810,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "189",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -111477,7 +111833,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-11T19:19:43.000Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -111568,7 +111924,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "202",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -111585,7 +111947,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-11T19:19:43.000Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -111676,7 +112038,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "194",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -111870,7 +112238,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-11T19:19:43.000Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -111961,7 +112329,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "178",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -112176,7 +112550,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-11T19:19:43.000Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -112267,7 +112641,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "177",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -112284,7 +112664,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-11T19:19:43.000Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -112375,7 +112755,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "87",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -112586,7 +112972,7 @@
     "Responsável": "",
     "Próxima ação": "Despacho: resposta ao agravo interno e complementação do preparo",
     "Observações": "",
-    "atualizado_em": "2026-12-14T13:44:49.625Z",
+    "atualizado_em": "2026-12-14T16:15:02.960Z",
     "Origem - Juízo": "Relator",
     "Sentença - Data": "31/08/2026",
     "Recursos": [
@@ -112775,7 +113161,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "208",
+      "resultado": ""
+     }
+    ]
    },
    "controles": {
     "Monocrática - Registrada em": "21/11/2026",
@@ -112799,7 +113191,7 @@
     "Responsável": "",
     "Próxima ação": "Despacho: resposta ao agravo interno e complementação do preparo",
     "Observações": "",
-    "atualizado_em": "2026-12-14T13:44:49.626Z",
+    "atualizado_em": "2026-12-14T16:15:02.960Z",
     "Origem - Juízo": "Relator",
     "Sentença - Data": "31/08/2026",
     "Recursos": [
@@ -112988,7 +113380,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "210",
+      "resultado": ""
+     }
+    ]
    },
    "controles": {
     "Monocrática - Registrada em": "21/11/2026",
@@ -113114,7 +113512,7 @@
     "Responsável": "",
     "Próxima ação": "Despacho: resposta ao agravo interno e complementação do preparo",
     "Observações": "",
-    "atualizado_em": "2026-12-14T13:44:49.626Z",
+    "atualizado_em": "2026-12-14T16:15:02.960Z",
     "Origem - Juízo": "Relator",
     "Sentença - Data": "31/08/2026",
     "Recursos": [
@@ -113303,7 +113701,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "209",
+      "resultado": ""
+     }
+    ]
    },
    "controles": {
     "Monocrática - Registrada em": "21/11/2026",
@@ -113720,7 +114124,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-28T02:38:14.642Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -113814,7 +114218,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "170",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -114028,7 +114438,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-11T19:19:43.000Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -114119,7 +114529,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "164",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -114136,7 +114552,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-11T19:19:43.000Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -114227,7 +114643,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "195",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -114244,7 +114666,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-11T19:19:43.000Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -114335,7 +114757,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "199",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -114454,7 +114882,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-11T19:19:43.000Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -114545,7 +114973,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "205",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -114773,7 +115207,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-14T13:44:49.384Z",
+    "atualizado_em": "2026-12-14T16:15:02.960Z",
     "Autos - Inteiro teor": "Peça essencial sem texto",
     "Autos - Peças essenciais sem texto": "162021037 (Comprovante de Recolhimento de Preparo); 162020981 (Procuração)",
     "Autos - Extraído em": "2026-11-26",
@@ -114887,7 +115321,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "268",
+      "resultado": ""
+     }
+    ]
    },
    "controles": {
     "Monocrática - Registrada em": "2026-11-25",
@@ -114909,7 +115349,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-11T19:19:43.000Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -115000,7 +115440,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "167",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -115017,7 +115463,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-16T18:02:28.528Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -115105,7 +115551,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "152",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -115122,7 +115574,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-11T19:19:43.000Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -115213,7 +115665,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "203",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -115230,7 +115688,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-11T19:19:43.000Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -115321,7 +115779,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "197",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -115568,7 +116032,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-11T19:19:43.000Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -115659,7 +116123,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "204",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -116124,7 +116594,7 @@
     "Responsável": "",
     "Próxima ação": "Despacho: resposta ao agravo interno e complementação do preparo",
     "Observações": "",
-    "atualizado_em": "2026-12-14T13:44:49.628Z",
+    "atualizado_em": "2026-12-14T16:15:02.960Z",
     "Origem - Juízo": "Relator",
     "Sentença - Data": "31/08/2026",
     "Recursos": [
@@ -116313,7 +116783,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "213",
+      "resultado": ""
+     }
+    ]
    },
    "controles": {
     "Monocrática - Registrada em": "21/11/2026",
@@ -116337,7 +116813,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-16T18:02:28.528Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -116422,7 +116898,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "37",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -116947,7 +117429,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-11T19:19:43.000Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -117038,7 +117520,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "176",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -117306,7 +117794,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-11T19:19:43.000Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -117397,7 +117885,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "159",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -117750,7 +118244,7 @@
     "Responsável": "",
     "Próxima ação": "Despacho: resposta ao agravo interno e complementação do preparo",
     "Observações": "",
-    "atualizado_em": "2026-12-14T13:44:49.627Z",
+    "atualizado_em": "2026-12-14T16:15:02.960Z",
     "Origem - Juízo": "Relator",
     "Sentença - Data": "31/08/2026",
     "Recursos": [
@@ -117939,7 +118433,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "211",
+      "resultado": ""
+     }
+    ]
    },
    "controles": {
     "Monocrática - Registrada em": "21/11/2026",
@@ -118183,7 +118683,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-11T19:19:43.000Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -118274,7 +118774,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "166",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -119628,7 +120134,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-11T19:19:43.000Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -119719,7 +120225,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "41",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -124240,7 +124752,7 @@
     "Responsável": "",
     "Próxima ação": "Conferir a intimação da sentença e o preparo no PJe",
     "Observações": "",
-    "atualizado_em": "2026-11-27T22:32:26.000Z",
+    "atualizado_em": "2026-12-14T16:15:02.960Z",
     "Sentença - Data": "02/05/2024",
     "Origem - Juízo": "Mandado de segurança 5000556-31.2023.4.03.6000 (1ª Vara Federal de Campo Grande)",
     "Recursos": [
@@ -124429,7 +124941,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "110",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -127796,7 +128314,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-11T19:19:43.000Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -127887,7 +128405,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "94",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -128644,7 +129168,7 @@
     "Responsável": "",
     "Próxima ação": "Desprovimento do agravo interno, mantida a decisão ID 397005715, se o recurso apenas reiterar as razões do agravo; há minuta revisada pelo gabinete (etiqueta \"CMT REVISADO - NÃO MEXER\")",
     "Observações": "",
-    "atualizado_em": "2026-11-25T04:52:51.804Z",
+    "atualizado_em": "2026-12-14T16:15:02.960Z",
     "Origem - Juízo": "Relator",
     "Sentença - Data": "14/09/2026",
     "Recursos": [
@@ -128820,7 +129344,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "217",
+      "resultado": ""
+     }
+    ]
    },
    "controles": {
     "Monocrática - Registrada em": "2026-11-25",
@@ -129987,7 +130517,7 @@
   {
    "processo": "5000594-66.2025.4.03.6002",
    "origem": {
-    "atualizado_em": "2026-11-16T23:46:56.263Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {},
    "producao": {
@@ -129999,6 +130529,11 @@
      {
       "sessao": "2026-10-26",
       "item": "",
+      "resultado": ""
+     },
+     {
+      "sessao": "2027-01-29",
+      "item": "283",
       "resultado": ""
      }
     ]
@@ -130545,7 +131080,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-16T18:02:28.528Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -130639,7 +131174,13 @@
       "closed": false
      }
     ],
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "313",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -131127,7 +131668,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-16T18:02:28.528Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -131212,7 +131753,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "131",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -132447,7 +132994,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-28T02:38:14.641Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -132541,7 +133088,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "156",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -135306,7 +135859,7 @@
     "Responsável": "",
     "Próxima ação": "Conferir a intimação do INSS para contrarrazões",
     "Observações": "",
-    "atualizado_em": "2026-12-14T13:44:49.925Z",
+    "atualizado_em": "2026-12-14T16:15:02.960Z",
     "Sentença - Data": "17/03/2025",
     "Origem - Juízo": "Mandado de segurança 5000641-62.2024.4.03.6006 (1ª Vara Federal de Naviraí)",
     "Recursos": [
@@ -135485,7 +136038,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "124",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -138995,7 +139554,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-14T13:44:49.871Z",
+    "atualizado_em": "2026-12-14T16:15:02.960Z",
     "Sentença - Data": "26/07/2025",
     "Origem - Juízo": "Procedimento do juizado 5000666-41.2025.4.03.6006 (1ª Vara Federal de Naviraí)",
     "Recursos": [
@@ -139180,7 +139739,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "44",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -140129,7 +140694,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-11T19:19:43.000Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -140220,7 +140785,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "1",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -145526,7 +146097,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-16T18:02:28.528Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -145620,7 +146191,13 @@
       "closed": false
      }
     ],
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "253",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -152723,7 +153300,7 @@
     "Responsável": "",
     "Próxima ação": "Conferir comprovante do preparo e anotar a revogação de mandato",
     "Observações": "",
-    "atualizado_em": "2026-11-27T22:41:38.000Z",
+    "atualizado_em": "2026-12-14T16:15:02.960Z",
     "Sentença - Data": "26/08/2024",
     "Origem - Juízo": "Procedimento comum 5000807-43.2023.4.03.6002 (1ª Vara Federal de Dourados)",
     "Recursos": [
@@ -152906,7 +153483,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "49",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -152923,7 +153506,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-16T18:02:28.528Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -153008,7 +153591,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "73",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -154402,7 +154991,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-16T18:02:28.528Z",
+    "atualizado_em": "2026-12-14T16:15:02.960Z",
     "Autos - Inteiro teor": "Peça essencial sem texto",
     "Autos - Peças essenciais sem texto": "349379975 (Procuração/substabelecimento com reserva de poderes); 349379957 (Procuração/substabelecimento com reserva de poderes)",
     "Autos - Extraído em": "2026-11-30",
@@ -154495,7 +155084,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "96",
+      "resultado": ""
+     }
+    ]
    },
    "controles": {}
   },
@@ -154930,7 +155525,7 @@
     "Responsável": "",
     "Próxima ação": "Conferir comprovante do preparo",
     "Observações": "",
-    "atualizado_em": "2026-11-27T22:32:26.000Z",
+    "atualizado_em": "2026-12-14T16:15:02.960Z",
     "Sentença - Data": "18/12/2024",
     "Origem - Juízo": "Procedimento comum 5000827-85.2024.4.03.6006 (1ª Vara Federal de Naviraí)",
     "Recursos": [
@@ -155129,7 +155724,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "45",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -155881,7 +156482,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-14T13:44:49.894Z",
+    "atualizado_em": "2026-12-14T16:15:02.960Z",
     "Sentença - Data": "02/10/2025",
     "Origem - Juízo": "Mandado de segurança 5000840-93.2024.4.03.6003 (1ª Vara Federal de Três Lagoas)",
     "Recursos": [
@@ -156082,7 +156683,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "101",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -168084,7 +168691,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-14T13:44:50.081Z",
+    "atualizado_em": "2026-12-14T16:15:02.960Z",
     "Origem - Juízo": "Mandado de segurança 5000973-95.2025.4.03.6005 (2ª Vara Federal de Ponta Porã)",
     "Sentença - Data": "31/10/2025",
     "Recursos": [
@@ -168298,7 +168905,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "143",
+      "resultado": ""
+     }
+    ]
    },
    "controles": {
     "Monocrática - Registrada em": "21/11/2026",
@@ -169079,7 +169692,7 @@
     "Responsável": "",
     "Próxima ação": "Decisão sobre a tutela de urgência recursal",
     "Observações": "",
-    "atualizado_em": "2026-12-14T13:44:49.881Z",
+    "atualizado_em": "2026-12-14T16:15:02.960Z",
     "Sentença - Data": "03/02/2026",
     "Origem - Juízo": "Procedimento comum 5000997-26.2025.4.03.6005 (2ª Vara Federal de Ponta Porã)",
     "Recursos": [
@@ -169270,7 +169883,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "29",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -170269,7 +170888,7 @@
     "Responsável": "",
     "Próxima ação": "Conferir no PJe a data do protocolo da apelação",
     "Observações": "",
-    "atualizado_em": "2026-12-14T13:44:49.977Z",
+    "atualizado_em": "2026-12-14T16:15:02.960Z",
     "Sentença - Data": "05/11/2025",
     "Origem - Juízo": "Mandado de segurança 5001023-33.2025.4.03.6002 (2ª Vara Federal de Dourados)",
     "Recursos": [
@@ -170464,7 +171083,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "220",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -171933,7 +172558,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-11T19:19:43.000Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -172024,7 +172649,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "116",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -172180,7 +172811,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-16T18:02:28.528Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -172274,7 +172905,13 @@
       "closed": false
      }
     ],
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "304",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -176284,7 +176921,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-16T18:02:28.528Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -176369,7 +177006,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "82",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -177562,7 +178205,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-12T10:53:59.882Z",
+    "atualizado_em": "2026-12-14T16:15:02.960Z",
     "Origem - Juízo": "1ª Vara Federal de Três Lagoas",
     "Origem - Documentos 1G": [
      {
@@ -177678,6 +178321,11 @@
       "sessao": "2026-11-30",
       "item": "39",
       "resultado": ""
+     },
+     {
+      "sessao": "2027-01-29",
+      "item": "146",
+      "resultado": ""
      }
     ],
     "Pauta - Publicação": "28/10/2026",
@@ -177702,7 +178350,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-16T18:02:28.528Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -177787,7 +178435,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "92",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -178443,7 +179097,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-16T18:02:28.528Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -178532,6 +179186,11 @@
      {
       "sessao": "2026-11-13",
       "item": "",
+      "resultado": ""
+     },
+     {
+      "sessao": "2027-01-29",
+      "item": "258",
       "resultado": ""
      }
     ]
@@ -180074,7 +180733,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-14T13:44:49.924Z",
+    "atualizado_em": "2026-12-14T16:15:02.960Z",
     "Sentença - Data": "21/05/2024",
     "Origem - Juízo": "Mandado de segurança 5001241-04.2024.4.03.6000 (4ª Vara Federal de Campo Grande)",
     "Recursos": [
@@ -180240,7 +180899,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "125",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -180448,7 +181113,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-14T13:44:49.907Z",
+    "atualizado_em": "2026-12-14T16:15:02.960Z",
     "Sentença - Data": "04/11/2024",
     "Origem - Juízo": "Procedimento comum 5001253-53.2022.4.03.6205 (1ª Vara Federal de Ponta Porã)",
     "Recursos": [
@@ -180650,13 +181315,19 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "58",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
    "processo": "5001262-87.2018.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-11-16T23:46:56.263Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {},
    "producao": {
@@ -180668,6 +181339,11 @@
      {
       "sessao": "2026-10-26",
       "item": "",
+      "resultado": ""
+     },
+     {
+      "sessao": "2027-01-29",
+      "item": "285",
       "resultado": ""
      }
     ]
@@ -183209,7 +183885,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-16T18:02:28.528Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -183294,7 +183970,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "147",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -183513,7 +184195,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-27T18:11:33.000Z",
+    "atualizado_em": "2026-12-14T16:15:02.960Z",
     "Origem - Juízo": "4ª Vara Federal de Campo Grande",
     "Origem - Documentos 1G": [
      {
@@ -183619,6 +184301,11 @@
      {
       "sessao": "2026-11-30",
       "item": "41",
+      "resultado": ""
+     },
+     {
+      "sessao": "2027-01-29",
+      "item": "38",
       "resultado": ""
      }
     ],
@@ -185552,7 +186239,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-16T18:02:28.528Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -185637,7 +186324,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "26",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -186078,7 +186771,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-14T13:44:49.880Z",
+    "atualizado_em": "2026-12-14T16:15:02.960Z",
     "Sentença - Data": "19/12/2024",
     "Origem - Juízo": "Procedimento comum 5001379-62.2024.4.03.6002 (1ª Vara Federal de Dourados)",
     "Recursos": [
@@ -186323,7 +187016,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "95",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -187861,7 +188560,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-11T19:19:43.000Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -187952,7 +188651,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "126",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -188117,7 +188822,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-16T18:02:28.528Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -188202,7 +188907,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "85",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -189599,7 +190310,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-16T18:02:28.528Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -189684,7 +190395,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "86",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -190093,7 +190810,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-16T18:02:28.528Z",
+    "atualizado_em": "2026-12-14T16:15:02.960Z",
     "_recursos": [
      {
       "verbo": "",
@@ -190223,6 +190940,11 @@
       "sessao": "2026-10-26",
       "item": "",
       "resultado": ""
+     },
+     {
+      "sessao": "2027-01-29",
+      "item": "320",
+      "resultado": ""
      }
     ]
    },
@@ -190242,7 +190964,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-11T19:19:43.000Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -190333,7 +191055,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "121",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -191665,7 +192393,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-11T19:19:43.000Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -191756,7 +192484,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "71",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -193193,7 +193927,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-14T13:44:49.948Z",
+    "atualizado_em": "2026-12-14T16:15:02.960Z",
     "Sentença - Data": "04/03/2026",
     "Origem - Juízo": "Procedimento comum 5001550-73.2025.4.03.6005 (1ª Vara Federal de Ponta Porã)",
     "Recursos": [
@@ -193370,7 +194104,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "80",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -194874,7 +195614,7 @@
   {
    "processo": "5001591-21.2026.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-11-16T23:46:56.263Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {},
    "producao": {
@@ -194886,6 +195626,11 @@
      {
       "sessao": "2026-10-26",
       "item": "",
+      "resultado": ""
+     },
+     {
+      "sessao": "2027-01-29",
+      "item": "279",
       "resultado": ""
      }
     ]
@@ -195016,7 +195761,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-16T18:02:28.528Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -195101,7 +195846,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "74",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -196199,7 +196950,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-14T13:44:50.054Z",
+    "atualizado_em": "2026-12-14T16:15:02.960Z",
     "Origem - Juízo": "Mandado de segurança 5001635-16.2021.4.03.6000 (1ª Vara Federal de Campo Grande)",
     "Sentença - Data": "20/03/2023",
     "Recursos": [
@@ -196385,7 +197136,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "134",
+      "resultado": ""
+     }
+    ]
    },
    "controles": {}
   },
@@ -197303,7 +198060,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-14T13:44:49.880Z",
+    "atualizado_em": "2026-12-14T16:15:02.960Z",
     "Sentença - Data": "03/11/2025",
     "Origem - Juízo": "Procedimento comum 5001672-32.2024.4.03.6002 (1ª Vara Federal de Dourados)",
     "Recursos": [
@@ -197501,7 +198258,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "93",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -197751,7 +198514,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-14T13:44:49.863Z",
+    "atualizado_em": "2026-12-14T16:15:02.960Z",
     "Sentença - Data": "25/04/2024",
     "Origem - Juízo": "Procedimento comum 5001687-35.2023.4.03.6002 (2ª Vara Federal de Dourados)",
     "Recursos": [
@@ -197944,7 +198707,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "25",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -198634,7 +199403,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-12T03:17:47.608Z",
+    "atualizado_em": "2026-12-14T16:15:02.960Z",
     "Sentença - Data": "21/07/2025",
     "Autos - Inteiro teor": "Peça essencial sem texto",
     "Autos - Peças essenciais sem texto": "334446657 (Procuração/substabelecimento com reserva de poderes); 334446666 (Documento Comprobatório); 334446667 (Documento Comprobatório); 334446668 (Documento Comprobatório); 334446670 (Documento Comprobatório)",
@@ -198761,7 +199530,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "5",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -199184,7 +199959,7 @@
     "Responsável": "",
     "Próxima ação": "Despacho de vista à União sobre os documentos de 26/10/2025",
     "Observações": "",
-    "atualizado_em": "2026-11-27T22:32:26.000Z",
+    "atualizado_em": "2026-12-14T16:15:02.960Z",
     "Sentença - Data": "23/09/2024",
     "Origem - Juízo": "Mandado de segurança 5001724-28.2024.4.03.6002 (2ª Vara Federal de Dourados)",
     "Recursos": [
@@ -199372,7 +200147,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "103",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -200384,7 +201165,7 @@
     "Responsável": "",
     "Próxima ação": "Pautar a apelação da União; julgar o capítulo de honorários e examinar eventual majoração recursal (art. 85, §11, CPC e Tema 1.059/STJ).",
     "Observações": "O recurso PJe ID 604006182 devolve apenas a condenação em honorários; os capítulos de isenção de IRPF e repetição do indébito não são objeto do recurso. A decisão integrativa PJe ID 601989483 manteve a condenação. As contrarrazões suscitam ausência de dialeticidade, mas a apelação enfrenta o fundamento ao sustentar que houve reconhecimento condicional na contestação.",
-    "atualizado_em": "2026-11-30T07:51:24.663Z",
+    "atualizado_em": "2026-12-14T16:15:02.960Z",
     "Sentença - Data": "2026-04-14",
     "Origem - Juízo": "1ª Vara Federal de Dourados Rua Ponta Porã",
     "Outras peças": [
@@ -200815,7 +201596,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "70",
+      "resultado": ""
+     }
+    ]
    },
    "controles": {}
   },
@@ -204740,7 +205527,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-14T13:44:49.929Z",
+    "atualizado_em": "2026-12-14T16:15:02.960Z",
     "Sentença - Data": "02/04/2025",
     "Origem - Juízo": "Mandado de segurança 5001840-25.2024.4.03.6005 (1ª Vara Federal de Ponta Porã)",
     "Recursos": [
@@ -204934,7 +205721,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "145",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -207367,7 +208160,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-16T18:02:28.528Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -207452,7 +208245,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "40",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -209161,7 +209960,7 @@
     "Responsável": "",
     "Próxima ação": "Conferir o comprovante do preparo (ID 340373488)",
     "Observações": "",
-    "atualizado_em": "2026-11-27T22:32:26.000Z",
+    "atualizado_em": "2026-12-14T16:15:02.960Z",
     "Origem - Juízo": "Procedimento comum 5001956-79.2020.4.03.6002 (1ª Vara Federal de Dourados)",
     "Sentença - Data": "14/08/2025",
     "Recursos": [
@@ -209396,7 +210195,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "91",
+      "resultado": ""
+     }
+    ]
    },
    "controles": {}
   },
@@ -209414,7 +210219,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-14T13:44:49.881Z",
+    "atualizado_em": "2026-12-14T16:15:02.960Z",
     "Sentença - Data": "03/04/2025",
     "Origem - Juízo": "Procedimento comum 5001958-55.2020.4.03.6000 (4ª Vara Federal de Campo Grande)",
     "Recursos": [
@@ -209608,7 +210413,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "31",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -210861,7 +211672,7 @@
     "Responsável": "",
     "Próxima ação": "Conferir comprovante do preparo e contrarrazões",
     "Observações": "",
-    "atualizado_em": "2026-11-27T22:32:26.000Z",
+    "atualizado_em": "2026-12-14T16:15:02.960Z",
     "Sentença - Data": "18/03/2024",
     "Origem - Juízo": "Procedimento comum 5001993-69.2021.4.03.6003 (1ª Vara Federal de Três Lagoas)",
     "Recursos": [
@@ -211028,7 +211839,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "52",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -211237,7 +212054,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-12T10:53:59.882Z",
+    "atualizado_em": "2026-12-14T16:15:02.960Z",
     "Origem - Juízo": "1ª Vara Federal de Campo Grande",
     "Origem - Documentos 1G": [
      {
@@ -211354,6 +212171,11 @@
       "sessao": "2026-11-30",
       "item": "71",
       "resultado": ""
+     },
+     {
+      "sessao": "2027-01-29",
+      "item": "310",
+      "resultado": ""
      }
     ],
     "Pauta - Publicação": "03/11/2026",
@@ -211378,7 +212200,7 @@
     "Responsável": "",
     "Próxima ação": "Despacho para comprovação do preparo no PagTesouro",
     "Observações": "",
-    "atualizado_em": "2026-12-14T13:44:49.960Z",
+    "atualizado_em": "2026-12-14T16:15:02.960Z",
     "Sentença - Data": "16/01/2026",
     "Origem - Juízo": "Procedimento comum 5002020-95.2025.4.03.6202 (1ª Vara Federal de Dourados)",
     "Recursos": [
@@ -211561,7 +212383,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "33",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -212402,7 +213230,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-14T13:44:50.058Z",
+    "atualizado_em": "2026-12-14T16:15:02.960Z",
     "Origem - Juízo": "Mandado de segurança 5002036-10.2024.4.03.6000 (4ª Vara Federal de Campo Grande)",
     "Sentença - Data": "17/11/2025",
     "Recursos": [
@@ -212604,7 +213432,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "102",
+      "resultado": ""
+     }
+    ]
    },
    "controles": {}
   },
@@ -213629,7 +214463,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-16T18:02:28.528Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -213714,7 +214548,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "34",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -214449,7 +215289,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-11T19:19:43.000Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -214540,7 +215380,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "244",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -214776,7 +215622,7 @@
     "Responsável": "",
     "Próxima ação": "Conferir o comprovante juntado após a intimação",
     "Observações": "",
-    "atualizado_em": "2026-11-27T22:41:38.000Z",
+    "atualizado_em": "2026-12-14T16:15:02.960Z",
     "Sentença - Data": "27/03/2026",
     "Origem - Juízo": "Mandado de segurança 5002099-40.2021.4.03.6000 (4ª Vara Federal de Campo Grande)",
     "Recursos": [
@@ -214963,7 +215809,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "112",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -218447,7 +219299,7 @@
   {
    "processo": "5002200-72.2024.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-11-16T23:46:56.263Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {},
    "producao": {
@@ -218459,6 +219311,11 @@
      {
       "sessao": "2026-10-26",
       "item": "",
+      "resultado": ""
+     },
+     {
+      "sessao": "2027-01-29",
+      "item": "276",
       "resultado": ""
      }
     ]
@@ -218923,7 +219780,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-14T13:44:50.081Z",
+    "atualizado_em": "2026-12-14T16:15:02.960Z",
     "Origem - Juízo": "Mandado de segurança 5002204-46.2023.4.03.6000 (1ª Vara Federal de Campo Grande)",
     "Sentença - Data": "01/04/2025",
     "Recursos": [
@@ -219149,7 +220006,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "136",
+      "resultado": ""
+     }
+    ]
    },
    "controles": {}
   },
@@ -221633,7 +222496,7 @@
     "Responsável": "",
     "Próxima ação": "fgd",
     "Observações": "",
-    "atualizado_em": "2026-12-14T13:44:49.388Z",
+    "atualizado_em": "2026-12-14T16:15:02.960Z",
     "Autos - Inteiro teor": "Lacunas em peças secundárias",
     "Autos - Peças essenciais sem texto": "",
     "Autos - Extraído em": "2026-11-26",
@@ -221745,7 +222608,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "158",
+      "resultado": ""
+     }
+    ]
    },
    "controles": {
     "Monocrática - Registrada em": "2026-11-17",
@@ -224597,7 +225466,7 @@
   {
    "processo": "5002356-31.2022.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-11-16T23:46:56.263Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {},
    "producao": {
@@ -224609,6 +225478,11 @@
      {
       "sessao": "2026-10-26",
       "item": "",
+      "resultado": ""
+     },
+     {
+      "sessao": "2027-01-29",
+      "item": "284",
       "resultado": ""
      }
     ]
@@ -225525,7 +226399,7 @@
   {
    "processo": "5002376-07.2022.4.03.6005",
    "origem": {
-    "atualizado_em": "2026-11-16T23:46:56.263Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {},
    "producao": {
@@ -225537,6 +226411,11 @@
      {
       "sessao": "2026-10-26",
       "item": "",
+      "resultado": ""
+     },
+     {
+      "sessao": "2027-01-29",
+      "item": "291",
       "resultado": ""
      }
     ]
@@ -226760,7 +227639,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-11T19:19:43.000Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -226851,7 +227730,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "98",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -231445,7 +232330,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-16T18:02:28.528Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -231539,7 +232424,13 @@
       "closed": false
      }
     ],
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "223",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -232679,7 +233570,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-11T19:19:43.000Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -232770,7 +233661,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "122",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -234096,7 +234993,7 @@
     "Responsável": "",
     "Próxima ação": "Conferir comprovante do preparo",
     "Observações": "",
-    "atualizado_em": "2026-12-14T13:44:49.980Z",
+    "atualizado_em": "2026-12-14T16:15:02.960Z",
     "Sentença - Data": "30/04/2025",
     "Origem - Juízo": "Execução fiscal 5002713-05.2022.4.03.6002 (1ª Vara Federal de Dourados)",
     "Recursos": [
@@ -234268,7 +235165,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "53",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -235231,7 +236134,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-14T13:44:49.929Z",
+    "atualizado_em": "2026-12-14T16:15:02.960Z",
     "Sentença - Data": "27/08/2024",
     "Origem - Juízo": "Mandado de segurança 5002732-46.2024.4.03.6000 (2ª Vara Federal de Campo Grande)",
     "Recursos": [
@@ -235414,7 +236317,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "107",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -240572,7 +241481,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-11T19:19:43.000Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -240663,7 +241572,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "137",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -240905,7 +241820,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-14T13:44:49.871Z",
+    "atualizado_em": "2026-12-14T16:15:02.960Z",
     "Sentença - Data": "16/12/2024",
     "Origem - Juízo": "Mandado de segurança 5002983-58.2024.4.03.6002 (1ª Vara Federal de Dourados)",
     "Recursos": [
@@ -241092,7 +242007,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "109",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -241109,7 +242030,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-11T19:19:43.000Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -241200,7 +242121,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "42",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -242511,7 +243438,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-16T18:02:28.528Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -242596,7 +243523,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "144",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -242968,7 +243901,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-11T19:19:43.000Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -243059,7 +243992,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "30",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -243076,7 +244015,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-11T19:19:43.000Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -243167,7 +244106,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "155",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -244270,7 +245215,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-14T13:44:49.442Z",
+    "atualizado_em": "2026-12-14T16:15:02.960Z",
     "Origem - Juízo": "2ª Vara Federal de Campo Grande",
     "Origem - Documentos 1G": [
      {
@@ -244981,6 +245926,11 @@
      {
       "sessao": "2026-11-30",
       "item": "65",
+      "resultado": ""
+     },
+     {
+      "sessao": "2027-01-29",
+      "item": "317",
       "resultado": ""
      }
     ],
@@ -246658,7 +247608,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-14T13:44:49.975Z",
+    "atualizado_em": "2026-12-14T16:15:02.960Z",
     "Sentença - Data": "29/07/2025",
     "Origem - Juízo": "Mandado de segurança 5003186-89.2025.4.03.6000 (4ª Vara Federal de Campo Grande)",
     "Recursos": [
@@ -246842,7 +247792,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "138",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -251007,7 +251963,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-16T18:02:28.528Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -251092,7 +252048,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "123",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -251109,7 +252071,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-11T19:19:43.000Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -251200,7 +252162,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "142",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -251217,7 +252185,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-16T18:02:28.528Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -251318,6 +252286,11 @@
      {
       "sessao": "2026-11-13",
       "item": "",
+      "resultado": ""
+     },
+     {
+      "sessao": "2027-01-29",
+      "item": "289",
       "resultado": ""
      }
     ]
@@ -251868,7 +252841,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-16T18:02:28.528Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -251953,7 +252926,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "104",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -252325,7 +253304,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-14T13:44:50.206Z",
+    "atualizado_em": "2026-12-14T16:15:02.960Z",
     "Origem - Juízo": "Mandado de segurança 5003360-35.2024.4.03.6000 (2ª Vara Federal de Campo Grande)",
     "Sentença - Data": "11/09/2024",
     "Recursos": [
@@ -252545,7 +253524,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "106",
+      "resultado": ""
+     }
+    ]
    },
    "controles": {}
   },
@@ -254733,7 +255718,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-16T18:02:28.528Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -254827,7 +255812,13 @@
       "closed": false
      }
     ],
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "272",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -256388,7 +257379,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-14T13:44:49.924Z",
+    "atualizado_em": "2026-12-14T16:15:02.960Z",
     "Sentença - Data": "04/10/2024",
     "Origem - Juízo": "Mandado de segurança 5003521-45.2024.4.03.6000 (2ª Vara Federal de Campo Grande)",
     "Recursos": [
@@ -256558,7 +257549,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "129",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -256575,7 +257572,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-14T13:44:49.969Z",
+    "atualizado_em": "2026-12-14T16:15:02.960Z",
     "Sentença - Data": "02/03/2023",
     "Origem - Juízo": "Procedimento comum 5003530-51.2022.4.03.6202 (1ª Vara Federal de Dourados)",
     "Recursos": [
@@ -256809,7 +257806,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "63",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -265106,7 +266109,7 @@
     "Responsável": "",
     "Próxima ação": "Conferir o comprovante STN (ID 398546883)",
     "Observações": "",
-    "atualizado_em": "2026-12-12T03:17:47.688Z",
+    "atualizado_em": "2026-12-14T16:15:02.960Z",
     "Sentença - Data": "13/11/2025",
     "Autos - Inteiro teor": "Peça essencial sem texto",
     "Autos - Peças essenciais sem texto": "347482781 (Procuração/substabelecimento com reserva de poderes); 347482840 (Documento Comprobatório); 347482841 (Documento Comprobatório); 347482842 (Documento Comprobatório); 347482844 (Documento Comprobatório)",
@@ -265232,7 +266235,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "6",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -267984,7 +268993,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-16T18:02:28.528Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -268069,7 +269078,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "32",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -268590,7 +269605,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-11T19:19:43.000Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -268681,7 +269696,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "8",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -269253,7 +270274,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-14T13:44:50.207Z",
+    "atualizado_em": "2026-12-14T16:15:02.960Z",
     "Origem - Juízo": "Mandado de segurança 5004392-75.2024.4.03.6000 (2ª Vara Federal de Campo Grande)",
     "Sentença - Data": "17/06/2025",
     "Recursos": [
@@ -269465,7 +270486,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "108",
+      "resultado": ""
+     }
+    ]
    },
    "controles": {}
   },
@@ -270246,7 +271273,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-14T13:44:49.445Z",
+    "atualizado_em": "2026-12-14T16:15:02.960Z",
     "Origem - Juízo": "4ª Vara Federal de Campo Grande",
     "Origem - Documentos 1G": [
      {
@@ -270758,6 +271785,11 @@
      {
       "sessao": "2026-11-30",
       "item": "66",
+      "resultado": ""
+     },
+     {
+      "sessao": "2027-01-29",
+      "item": "316",
       "resultado": ""
      }
     ],
@@ -271296,7 +272328,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-11T19:19:43.000Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -271387,7 +272419,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "21",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -272146,7 +273184,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-14T13:44:49.390Z",
+    "atualizado_em": "2026-12-14T16:15:02.960Z",
     "Autos - Inteiro teor": "Peça essencial sem texto",
     "Autos - Peças essenciais sem texto": "318735845 (Procuração)",
     "Autos - Extraído em": "2026-11-27",
@@ -272266,7 +273304,13 @@
       "closed": false
      }
     ],
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "290",
+      "resultado": ""
+     }
+    ]
    },
    "controles": {
     "Monocrática - Registrada em": "2026-11-25",
@@ -276576,7 +277620,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-14T13:44:49.979Z",
+    "atualizado_em": "2026-12-14T16:15:02.960Z",
     "Sentença - Data": "21/01/2025",
     "Origem - Juízo": "Mandado de segurança 5004909-80.2024.4.03.6000 (4ª Vara Federal de Campo Grande)",
     "Recursos": [
@@ -276760,7 +277804,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "139",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -278768,7 +279818,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-14T13:44:50.165Z",
+    "atualizado_em": "2026-12-14T16:15:02.960Z",
     "Origem - Juízo": "Procedimento comum 5005012-58.2022.4.03.6000 (4ª Vara Federal de Campo Grande)",
     "Sentença - Data": "02/04/2025",
     "Recursos": [
@@ -278972,7 +280022,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "60",
+      "resultado": ""
+     }
+    ]
    },
    "controles": {}
   },
@@ -280301,7 +281357,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-14T13:44:49.876Z",
+    "atualizado_em": "2026-12-14T16:15:02.960Z",
     "Sentença - Data": "23/07/2024",
     "Origem - Juízo": "Procedimento comum 5005118-54.2021.4.03.6000 (1ª Vara Federal de Campo Grande)",
     "Recursos": [
@@ -280475,7 +281531,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "88",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -280711,7 +281773,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-14T13:44:49.390Z",
+    "atualizado_em": "2026-12-14T16:15:02.960Z",
     "Autos - Inteiro teor": "Lacunas em peças secundárias",
     "Autos - Peças essenciais sem texto": "",
     "Autos - Extraído em": "2026-11-27",
@@ -280837,7 +281899,13 @@
       "closed": false
      }
     ],
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "321",
+      "resultado": ""
+     }
+    ]
    },
    "controles": {
     "Monocrática - Registrada em": "2026-11-25",
@@ -281795,7 +282863,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-11T19:19:43.000Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -281886,7 +282954,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "9",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -282005,7 +283079,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-11T19:19:43.000Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -282096,7 +283170,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "10",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -282527,7 +283607,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-16T18:02:28.528Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -282612,7 +283692,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "7",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -284136,7 +285222,7 @@
     "Responsável": "",
     "Próxima ação": "Despacho de vista à PRR",
     "Observações": "",
-    "atualizado_em": "2026-11-27T22:43:01.000Z",
+    "atualizado_em": "2026-12-14T16:15:02.960Z",
     "Sentença - Data": "08/05/2026",
     "Recursos": [
      {
@@ -284351,7 +285437,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "54",
+      "resultado": ""
+     }
+    ]
    },
    "controles": {}
   },
@@ -284369,7 +285461,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-14T13:44:49.867Z",
+    "atualizado_em": "2026-12-14T16:15:02.960Z",
     "Sentença - Data": "20/03/2025",
     "Origem - Juízo": "Mandado de segurança 5005416-41.2024.4.03.6000 (2ª Vara Federal de Campo Grande)",
     "Recursos": [
@@ -284536,7 +285628,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "105",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -285102,7 +286200,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-11T19:19:43.000Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -285193,7 +286291,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "11",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -287558,7 +288662,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-14T13:44:50.165Z",
+    "atualizado_em": "2026-12-14T16:15:02.960Z",
     "Origem - Juízo": "Procedimento comum 5005632-70.2022.4.03.6000 (2ª Vara Federal de Campo Grande)",
     "Sentença - Data": "03/04/2025",
     "Recursos": [
@@ -287746,7 +288850,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "59",
+      "resultado": ""
+     }
+    ]
    },
    "controles": {}
   },
@@ -290041,7 +291151,7 @@
   {
    "processo": "5005900-56.2024.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-11-16T23:46:56.263Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {},
    "producao": {
@@ -290053,6 +291163,11 @@
      {
       "sessao": "2026-10-26",
       "item": "",
+      "resultado": ""
+     },
+     {
+      "sessao": "2027-01-29",
+      "item": "287",
       "resultado": ""
      }
     ]
@@ -290072,7 +291187,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-11T19:19:43.000Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -290163,7 +291278,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "18",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -290706,7 +291827,7 @@
     "Responsável": "",
     "Próxima ação": "Despacho/cadastro: regularizar a representação da ABCG (ID 407505964)",
     "Observações": "",
-    "atualizado_em": "2026-11-27T22:32:26.000Z",
+    "atualizado_em": "2026-12-14T16:15:02.960Z",
     "Sentença - Data": "05/09/2024",
     "Origem - Juízo": "Mandado de segurança 5005943-27.2023.4.03.6000 (1ª Vara Federal de Campo Grande)",
     "Recursos": [
@@ -290909,7 +292030,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "113",
+      "resultado": ""
+     }
+    ]
    },
    "controles": {}
   },
@@ -291469,7 +292596,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-11T19:19:43.000Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -291560,7 +292687,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "12",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -292605,7 +293738,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-11T19:19:43.000Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -292696,7 +293829,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "2",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -293379,7 +294518,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-14T13:44:49.945Z",
+    "atualizado_em": "2026-12-14T16:15:02.960Z",
     "Sentença - Data": "02/02/2026",
     "Origem - Juízo": "Mandado de segurança 5006100-29.2025.4.03.6000 (4ª Vara Federal de Campo Grande)",
     "Recursos": [
@@ -293565,7 +294704,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "132",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -294362,7 +295507,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-14T13:44:49.875Z",
+    "atualizado_em": "2026-12-14T16:15:02.960Z",
     "Sentença - Data": "23/08/2023",
     "Origem - Juízo": "Mandado de segurança 5006128-65.2023.4.03.6000 (2ª Vara Federal de Campo Grande)",
     "Recursos": [
@@ -294584,7 +295729,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "97",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -295947,7 +297098,7 @@
   {
    "processo": "5006204-84.2026.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-11-16T23:46:56.263Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {},
    "producao": {
@@ -295959,6 +297110,11 @@
      {
       "sessao": "2026-10-26",
       "item": "",
+      "resultado": ""
+     },
+     {
+      "sessao": "2027-01-29",
+      "item": "278",
       "resultado": ""
      }
     ]
@@ -297728,7 +298884,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-11T19:19:43.000Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -297819,7 +298975,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "154",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -298216,7 +299378,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-16T18:02:28.528Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -298310,7 +299472,13 @@
       "closed": false
      }
     ],
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "269",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -298327,7 +299495,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-11T19:19:43.000Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -298418,7 +299586,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "23",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -299383,7 +300557,7 @@
   {
    "processo": "5006437-86.2023.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-11-16T23:46:56.263Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {},
    "producao": {
@@ -299395,6 +300569,11 @@
      {
       "sessao": "2026-10-26",
       "item": "",
+      "resultado": ""
+     },
+     {
+      "sessao": "2027-01-29",
+      "item": "286",
       "resultado": ""
      }
     ]
@@ -299628,7 +300807,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-11T19:19:43.000Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -299719,7 +300898,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "24",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -300847,7 +302032,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-14T13:44:50.168Z",
+    "atualizado_em": "2026-12-14T16:15:02.960Z",
     "Origem - Juízo": "Procedimento comum 5006632-08.2022.4.03.6000 (4ª Vara Federal de Campo Grande)",
     "Sentença - Data": "12/12/2024",
     "Recursos": [
@@ -301083,7 +302268,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "65",
+      "resultado": ""
+     }
+    ]
    },
    "controles": {}
   },
@@ -305355,7 +306546,7 @@
     "Responsável": "",
     "Próxima ação": "Conferir preparo; despacho de intimação se ausente",
     "Observações": "",
-    "atualizado_em": "2026-11-27T22:41:38.000Z",
+    "atualizado_em": "2026-12-14T16:15:02.960Z",
     "Sentença - Data": "16/12/2024",
     "Origem - Juízo": "Procedimento comum 5006791-14.2023.4.03.6000 (4ª Vara Federal de Campo Grande)",
     "Recursos": [
@@ -305537,7 +306728,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "78",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -312186,7 +313383,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-14T13:44:49.939Z",
+    "atualizado_em": "2026-12-14T16:15:02.960Z",
     "Sentença - Data": "25/11/2024",
     "Origem - Juízo": "Procedimento comum 5007131-89.2022.4.03.6000 (4ª Vara Federal de Campo Grande)",
     "Recursos": [
@@ -312360,7 +313557,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "72",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -312554,7 +313757,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-14T13:44:49.958Z",
+    "atualizado_em": "2026-12-14T16:15:02.960Z",
     "Sentença - Data": "17/07/2024",
     "Origem - Juízo": "Procedimento comum 5007161-90.2023.4.03.6000 (4ª Vara Federal de Campo Grande)",
     "Recursos": [
@@ -312731,7 +313934,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "36",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -314166,7 +315375,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-16T18:02:28.528Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -314254,7 +315463,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "299",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -316600,7 +317815,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-16T18:02:28.528Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -316694,7 +317909,13 @@
       "closed": false
      }
     ],
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "273",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -317819,7 +319040,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-14T13:44:49.965Z",
+    "atualizado_em": "2026-12-14T16:15:02.960Z",
     "Sentença - Data": "24/03/2023",
     "Origem - Juízo": "Procedimento comum 5007449-14.2018.4.03.6000 (2ª Vara Federal de Campo Grande)",
     "Recursos": [
@@ -317979,7 +319200,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "35",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -317996,7 +319223,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-16T18:02:28.528Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -318090,7 +319317,13 @@
       "closed": false
      }
     ],
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "271",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -319477,7 +320710,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-14T13:44:49.880Z",
+    "atualizado_em": "2026-12-14T16:15:02.960Z",
     "Sentença - Data": "14/10/2024",
     "Origem - Juízo": "Procedimento comum 5007512-63.2023.4.03.6000 (4ª Vara Federal de Campo Grande)",
     "Recursos": [
@@ -319651,7 +320884,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "27",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -319668,7 +320907,7 @@
     "Responsável": "",
     "Próxima ação": "Conferir/renovar a intimação da DPU para contrarrazões",
     "Observações": "",
-    "atualizado_em": "2026-12-14T13:44:50.079Z",
+    "atualizado_em": "2026-12-14T16:15:02.960Z",
     "Origem - Juízo": "Mandado de segurança 5007529-31.2025.4.03.6000 (4ª Vara Federal de Campo Grande)",
     "Sentença - Data": "22/01/2026",
     "Recursos": [
@@ -319861,7 +321100,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "127",
+      "resultado": ""
+     }
+    ]
    },
    "controles": {
     "Monocrática - Registrada em": "26/11/2026",
@@ -323527,7 +324772,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-14T13:44:49.933Z",
+    "atualizado_em": "2026-12-14T16:15:02.960Z",
     "Sentença - Data": "01/12/2025",
     "Origem - Juízo": "Procedimento comum 5007849-52.2023.4.03.6000 (4ª Vara Federal de Campo Grande)",
     "Recursos": [
@@ -323704,7 +324949,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "69",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -323918,7 +325169,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-11T19:19:43.000Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -324009,7 +325260,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "3",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -324484,7 +325741,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-16T18:02:28.528Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -324569,7 +325826,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "135",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -324586,7 +325849,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-11T19:19:43.000Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -324677,7 +325940,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "20",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -325097,7 +326366,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-14T13:44:50.168Z",
+    "atualizado_em": "2026-12-14T16:15:02.960Z",
     "Origem - Juízo": "Procedimento comum 5008008-29.2022.4.03.6000 (2ª Vara Federal de Campo Grande)",
     "Sentença - Data": "30/06/2026",
     "Recursos": [
@@ -325325,7 +326594,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "66",
+      "resultado": ""
+     }
+    ]
    },
    "controles": {
     "Monocrática - Atualizado por": "Bruno",
@@ -325840,7 +327115,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-16T18:02:28.528Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -325934,7 +327209,13 @@
       "closed": false
      }
     ],
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "314",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -326312,7 +327593,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-16T18:02:28.528Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -326397,7 +327678,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "130",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -326874,7 +328161,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-11T19:19:43.000Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -326965,7 +328252,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "4",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -327241,7 +328534,7 @@
     "Responsável": "Bruno",
     "Próxima ação": "Despacho de regularização do preparo dos advogados",
     "Observações": "",
-    "atualizado_em": "2026-11-27T22:41:38.000Z",
+    "atualizado_em": "2026-12-14T16:15:02.960Z",
     "Sentença - Data": "05/09/2025",
     "Origem - Juízo": "Procedimento comum 5008161-28.2023.4.03.6000 (2ª Vara Federal de Campo Grande)",
     "Recursos": [
@@ -327531,7 +328824,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "61",
+      "resultado": ""
+     }
+    ]
    },
    "controles": {}
   },
@@ -327860,7 +329159,7 @@
   {
    "processo": "5008188-74.2024.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-11-16T23:46:56.263Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {},
    "producao": {
@@ -327872,6 +329171,11 @@
      {
       "sessao": "2026-10-26",
       "item": "",
+      "resultado": ""
+     },
+     {
+      "sessao": "2027-01-29",
+      "item": "280",
       "resultado": ""
      }
     ]
@@ -329637,7 +330941,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-16T18:02:28.528Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -329731,7 +331035,13 @@
       "closed": false
      }
     ],
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "274",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -330364,7 +331674,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-11T19:19:43.000Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -330455,7 +331765,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "19",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -330580,7 +331896,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-11T19:19:43.000Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -330671,7 +331987,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "22",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -331152,7 +332474,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-28T02:38:14.641Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -331246,7 +332568,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "51",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -331604,7 +332932,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-11T19:19:43.000Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -331695,7 +333023,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "68",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -331912,7 +333246,7 @@
   {
    "processo": "5008419-04.2024.4.03.6000",
    "origem": {
-    "atualizado_em": "2026-11-16T23:46:56.263Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {},
    "producao": {
@@ -331924,6 +333258,11 @@
      {
       "sessao": "2026-10-26",
       "item": "",
+      "resultado": ""
+     },
+     {
+      "sessao": "2027-01-29",
+      "item": "288",
       "resultado": ""
      }
     ]
@@ -335166,7 +336505,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-14T13:44:49.891Z",
+    "atualizado_em": "2026-12-14T16:15:02.960Z",
     "Sentença - Data": "25/03/2026",
     "Origem - Juízo": "Mandado de segurança 5008574-41.2023.4.03.6000 (4ª Vara Federal de Campo Grande)",
     "Recursos": [
@@ -335357,7 +336696,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "111",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -339313,7 +340658,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-14T13:44:49.973Z",
+    "atualizado_em": "2026-12-14T16:15:02.960Z",
     "Sentença - Data": "29/10/2025",
     "Origem - Juízo": "Mandado de segurança 5008818-33.2024.4.03.6000 (2ª Vara Federal de Campo Grande)",
     "Recursos": [
@@ -339483,7 +340828,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "128",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -339714,7 +341065,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-16T18:02:28.528Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -339808,7 +341159,13 @@
       "closed": false
      }
     ],
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "270",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -339825,7 +341182,7 @@
     "Responsável": "",
     "Próxima ação": "Despacho sobre os requerimentos de cumprimento ou inclusão em pauta",
     "Observações": "",
-    "atualizado_em": "2026-12-14T13:44:50.168Z",
+    "atualizado_em": "2026-12-14T16:15:02.960Z",
     "Origem - Juízo": "Procedimento comum 5008849-24.2022.4.03.6000 (2ª Vara Federal de Campo Grande)",
     "Sentença - Data": "25/02/2026",
     "Recursos": [
@@ -340057,7 +341414,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "67",
+      "resultado": ""
+     }
+    ]
    },
    "controles": {}
   },
@@ -340075,7 +341438,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-11T19:19:43.000Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -340166,7 +341529,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "13",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -340459,7 +341828,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-14T13:44:49.912Z",
+    "atualizado_em": "2026-12-14T16:15:02.960Z",
     "Sentença - Data": "09/12/2024",
     "Origem - Juízo": "Procedimento comum 5008876-07.2022.4.03.6000 (4ª Vara Federal de Campo Grande)",
     "Recursos": [
@@ -340635,7 +342004,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "90",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -340836,7 +342211,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-11T19:19:43.000Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -340927,7 +342302,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "150",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -343266,7 +344647,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-16T18:02:28.528Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -343360,7 +344741,13 @@
       "closed": false
      }
     ],
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "275",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -344402,7 +345789,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-11T19:19:43.000Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -344493,7 +345880,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "120",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -347820,7 +349213,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-16T18:02:28.528Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -347905,7 +349298,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "46",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -348667,7 +350066,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-14T13:44:49.869Z",
+    "atualizado_em": "2026-12-14T16:15:02.960Z",
     "Sentença - Data": "28/10/2025",
     "Origem - Juízo": "Mandado de segurança 5009646-29.2024.4.03.6000 (1ª Vara Federal de Campo Grande)",
     "Recursos": [
@@ -348853,7 +350252,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "119",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -349863,7 +351268,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-14T13:44:50.062Z",
+    "atualizado_em": "2026-12-14T16:15:02.960Z",
     "Origem - Juízo": "Procedimento comum 5009738-17.2018.4.03.6000 (1ª Vara Federal de Campo Grande)",
     "Sentença - Data": "16/01/2025",
     "Recursos": [
@@ -350081,7 +351486,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "50",
+      "resultado": ""
+     }
+    ]
    },
    "controles": {}
   },
@@ -350309,7 +351720,7 @@
     "Responsável": "",
     "Próxima ação": "Conferir intimação da sentença",
     "Observações": "",
-    "atualizado_em": "2026-11-27T22:41:38.000Z",
+    "atualizado_em": "2026-12-14T16:15:02.960Z",
     "Sentença - Data": "18/07/2024",
     "Origem - Juízo": "Procedimento comum 5009888-56.2022.4.03.6000 (4ª Vara Federal de Campo Grande)",
     "Recursos": [
@@ -350485,7 +351896,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "28",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -350502,7 +351919,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-11T19:19:43.000Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -350593,7 +352010,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "230",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -351342,7 +352765,7 @@
     "Responsável": "",
     "Próxima ação": "Conferir preparo; despacho de intimação se ausente",
     "Observações": "",
-    "atualizado_em": "2026-11-27T22:32:26.000Z",
+    "atualizado_em": "2026-12-14T16:15:02.960Z",
     "Sentença - Data": "18/09/2025",
     "Origem - Juízo": "Procedimento comum 5009949-77.2023.4.03.6000 (4ª Vara Federal de Campo Grande)",
     "Recursos": [
@@ -351524,7 +352947,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "77",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -354729,7 +356158,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-11T19:19:43.000Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -354820,7 +356249,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "14",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -355155,7 +356590,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-14T13:44:49.990Z",
+    "atualizado_em": "2026-12-14T16:15:02.960Z",
     "Sentença - Data": "24/02/2025",
     "Origem - Juízo": "Mandado de segurança 5010334-25.2023.4.03.6000 (1ª Vara Federal de Campo Grande)",
     "Recursos": [
@@ -355342,7 +356777,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "99",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -355677,7 +357118,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-11T19:19:43.000Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -355768,7 +357209,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "15",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -357628,7 +359075,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-11T19:19:43.000Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -357719,7 +359166,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "16",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -358541,7 +359994,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-16T18:02:28.528Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -358626,7 +360079,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "84",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -365455,7 +366914,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-11T19:19:43.000Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -365546,7 +367005,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "17",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -365563,7 +367028,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-11T19:19:43.000Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -365654,7 +367119,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "100",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -367242,7 +368713,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-16T18:02:28.528Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -367327,7 +368798,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "141",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -367597,7 +369074,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-28T02:38:13.149Z",
+    "atualizado_em": "2026-12-14T16:15:02.960Z",
     "Autos - Inteiro teor": "Lacunas em peças secundárias",
     "Autos - Peças essenciais sem texto": "",
     "Autos - Extraído em": "2026-11-27",
@@ -367713,7 +369190,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "153",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -367730,7 +369213,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-11T19:19:43.000Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -367821,7 +369304,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "39",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -368280,7 +369769,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-14T13:44:50.167Z",
+    "atualizado_em": "2026-12-14T16:15:02.960Z",
     "Origem - Juízo": "Procedimento comum 5012036-69.2024.4.03.6000 (2ª Vara Federal de Campo Grande)",
     "Sentença - Data": "17/06/2025",
     "Recursos": [
@@ -368524,7 +370013,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "64",
+      "resultado": ""
+     }
+    ]
    },
    "controles": {}
   },
@@ -368756,7 +370251,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-14T13:44:49.479Z",
+    "atualizado_em": "2026-12-14T16:15:02.960Z",
     "Origem - Juízo": "4ª Vara Federal de Campo Grande",
     "Origem - Documentos 1G": [
      {
@@ -369319,6 +370814,11 @@
      {
       "sessao": "2026-11-30",
       "item": "81",
+      "resultado": ""
+     },
+     {
+      "sessao": "2027-01-29",
+      "item": "315",
       "resultado": ""
      }
     ],
@@ -373963,7 +375463,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-16T18:02:28.528Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -374061,6 +375561,11 @@
      {
       "sessao": "2026-11-13",
       "item": "",
+      "resultado": ""
+     },
+     {
+      "sessao": "2027-01-29",
+      "item": "277",
       "resultado": ""
      }
     ]
@@ -376304,7 +377809,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-14T13:44:49.450Z",
+    "atualizado_em": "2026-12-14T16:15:02.960Z",
     "Origem - Juízo": "4ª Vara Federal de Campo Grande",
     "Origem - Documentos 1G": [
      {
@@ -376816,6 +378321,11 @@
      {
       "sessao": "2026-11-30",
       "item": "69",
+      "resultado": ""
+     },
+     {
+      "sessao": "2027-01-29",
+      "item": "319",
       "resultado": ""
      }
     ],
@@ -380511,7 +382021,7 @@
     "Responsável": "",
     "Próxima ação": "Conferir o julgamento do conflito de competência",
     "Observações": "",
-    "atualizado_em": "2026-12-14T13:44:49.561Z",
+    "atualizado_em": "2026-12-14T16:15:02.960Z",
     "Origem - Juízo": "1ª Vara Federal de Dourados/MS",
     "Recursos": [
      {
@@ -380725,7 +382235,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": [],
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "151",
+      "resultado": ""
+     }
+    ],
     "Sustentação oral": "Presencial"
    },
    "controles": {
@@ -387279,7 +388795,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-16T18:02:28.528Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -387373,7 +388889,13 @@
       "closed": false
      }
     ],
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "238",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -393211,7 +394733,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-11T19:19:43.000Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -393302,7 +394824,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "216",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -394278,7 +395806,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-14T13:44:49.615Z",
+    "atualizado_em": "2026-12-14T16:15:02.960Z",
     "Origem - Juízo": "Relator",
     "Sentença - Data": "28/09/2026",
     "Recursos": [
@@ -394488,7 +396016,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "218",
+      "resultado": ""
+     }
+    ]
    },
    "controles": {}
   },
@@ -403086,7 +404620,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-11T19:19:43.000Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -403177,7 +404711,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "184",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -403302,7 +404842,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-11T19:19:43.000Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -403393,7 +404933,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "180",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -403593,7 +405139,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-11T19:19:43.000Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -403684,7 +405230,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "183",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -403701,7 +405253,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-11T19:19:43.000Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -403792,7 +405344,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "181",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -403809,7 +405367,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-11T19:19:43.000Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -403900,7 +405458,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "168",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -403917,7 +405481,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-11T19:19:43.000Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -404008,7 +405572,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "182",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -404622,7 +406192,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-11T19:19:43.000Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -404713,7 +406283,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "185",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -405098,7 +406674,7 @@
     "Responsável": "",
     "Próxima ação": "Intimar a agravada (artigo 1.021, § 2º, do CPC)",
     "Observações": "",
-    "atualizado_em": "2026-11-27T22:41:38.000Z",
+    "atualizado_em": "2026-12-14T16:15:02.960Z",
     "Origem - Juízo": "Relator",
     "Sentença - Data": "24/09/2026",
     "Recursos": [
@@ -405281,7 +406857,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "207",
+      "resultado": ""
+     }
+    ]
    },
    "controles": {}
   },
@@ -405407,7 +406989,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-11T19:19:43.000Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -405498,7 +407080,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "160",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -405515,7 +407103,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-28T02:38:14.642Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -405609,7 +407197,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "174",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -405626,7 +407220,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-11T19:19:43.000Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -405717,7 +407311,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "161",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -405734,7 +407334,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-11T19:19:43.000Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -405825,7 +407425,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "179",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -406133,7 +407739,7 @@
     "Responsável": "",
     "Próxima ação": "Conferir publicação e intimar a agravada",
     "Observações": "",
-    "atualizado_em": "2026-12-14T13:44:49.629Z",
+    "atualizado_em": "2026-12-14T16:15:02.960Z",
     "Origem - Juízo": "Relator",
     "Sentença - Data": "24/09/2026",
     "Recursos": [
@@ -406328,7 +407934,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "214",
+      "resultado": ""
+     }
+    ]
    },
    "controles": {
     "Monocrática - Registrada em": "2026-11-25",
@@ -406350,7 +407962,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-11T19:19:43.000Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -406441,7 +408053,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "162",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -412322,7 +413940,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-16T18:02:28.528Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -412409,7 +414027,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "215",
+      "resultado": ""
+     }
+    ]
    },
    "controles": {
     "Monocrática - Registrada em": "2026-09-30",
@@ -423935,7 +425559,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-14T13:44:49.394Z",
+    "atualizado_em": "2026-12-14T16:15:02.960Z",
     "Autos - Inteiro teor": "Lacunas em peças secundárias",
     "Autos - Peças essenciais sem texto": "",
     "Autos - Extraído em": "2026-11-27",
@@ -424056,7 +425680,13 @@
       "closed": false
      }
     ],
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "247",
+      "resultado": ""
+     }
+    ]
    },
    "controles": {
     "Monocrática - Registrada em": "2026-11-25",
@@ -424337,7 +425967,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-14T13:44:49.394Z",
+    "atualizado_em": "2026-12-14T16:15:02.960Z",
     "Autos - Inteiro teor": "Lacunas em peças secundárias",
     "Autos - Peças essenciais sem texto": "",
     "Autos - Extraído em": "2026-11-27",
@@ -424450,7 +426080,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "248",
+      "resultado": ""
+     }
+    ]
    },
    "controles": {
     "Monocrática - Registrada em": "2026-11-25",
@@ -424472,7 +426108,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-16T18:02:28.528Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -424566,7 +426202,13 @@
       "closed": false
      }
     ],
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "233",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -424583,7 +426225,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-14T13:44:49.394Z",
+    "atualizado_em": "2026-12-14T16:15:02.960Z",
     "Autos - Inteiro teor": "Lacunas em peças secundárias",
     "Autos - Peças essenciais sem texto": "",
     "Autos - Extraído em": "2026-11-27",
@@ -424705,7 +426347,13 @@
       "closed": false
      }
     ],
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "229",
+      "resultado": ""
+     }
+    ]
    },
    "controles": {
     "Monocrática - Registrada em": "2026-11-25",
@@ -426283,7 +427931,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-16T18:02:28.528Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -426377,7 +428025,13 @@
       "closed": false
      }
     ],
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "232",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -426394,7 +428048,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-16T18:02:28.528Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -426488,7 +428142,13 @@
       "closed": false
      }
     ],
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "254",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -426642,7 +428302,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-11T19:19:43.000Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -426733,7 +428393,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "265",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -426891,7 +428557,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-27T22:32:26.000Z",
+    "atualizado_em": "2026-12-14T16:15:02.960Z",
     "Autos - Inteiro teor": "Lacunas em peças secundárias",
     "Autos - Peças essenciais sem texto": "",
     "Autos - Extraído em": "2026-11-27",
@@ -427004,7 +428670,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "225",
+      "resultado": ""
+     }
+    ]
    },
    "controles": {
     "Monocrática - Registrada em": "2026-11-25",
@@ -428880,7 +430552,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-16T18:02:28.528Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -428974,7 +430646,13 @@
       "closed": false
      }
     ],
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "257",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -429260,7 +430938,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-11T19:19:43.000Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -429351,7 +431029,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "263",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -429759,7 +431443,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-11T19:19:43.000Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -429850,7 +431534,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "241",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -430668,7 +432358,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-16T18:02:28.528Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -430762,7 +432452,13 @@
       "closed": false
      }
     ],
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "292",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -430966,7 +432662,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-14T13:44:49.394Z",
+    "atualizado_em": "2026-12-14T16:15:02.960Z",
     "Autos - Inteiro teor": "Lacunas em peças secundárias",
     "Autos - Peças essenciais sem texto": "",
     "Autos - Extraído em": "2026-11-27",
@@ -431088,7 +432784,13 @@
       "closed": false
      }
     ],
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "227",
+      "resultado": ""
+     }
+    ]
    },
    "controles": {
     "Monocrática - Registrada em": "2026-11-25",
@@ -431110,7 +432812,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-16T18:02:28.528Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -431204,7 +432906,13 @@
       "closed": false
      }
     ],
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "256",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -431977,7 +433685,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-11T19:19:43.000Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -432068,7 +433776,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "260",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -432085,7 +433799,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-14T13:44:49.395Z",
+    "atualizado_em": "2026-12-14T16:15:02.960Z",
     "Autos - Inteiro teor": "Lacunas em peças secundárias",
     "Autos - Peças essenciais sem texto": "",
     "Autos - Extraído em": "2026-11-27",
@@ -432197,7 +433911,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "246",
+      "resultado": ""
+     }
+    ]
    },
    "controles": {
     "Monocrática - Registrada em": "2026-11-25",
@@ -432356,7 +434076,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-11T19:19:43.000Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -432447,7 +434167,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "224",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -432464,7 +434190,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-16T18:02:28.528Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -432558,7 +434284,13 @@
       "closed": false
      }
     ],
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "311",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -432575,7 +434307,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-16T18:02:28.528Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -432669,7 +434401,13 @@
       "closed": false
      }
     ],
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "239",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -432686,7 +434424,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-14T13:44:49.395Z",
+    "atualizado_em": "2026-12-14T16:15:02.960Z",
     "Autos - Inteiro teor": "Lacunas em peças secundárias",
     "Autos - Peças essenciais sem texto": "",
     "Autos - Extraído em": "2026-11-27",
@@ -432799,7 +434537,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "249",
+      "resultado": ""
+     }
+    ]
    },
    "controles": {
     "Monocrática - Registrada em": "2026-11-25",
@@ -432821,7 +434565,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-16T18:02:28.528Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -432915,7 +434659,13 @@
       "closed": false
      }
     ],
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "237",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -432932,7 +434682,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-11T19:19:43.000Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -433023,7 +434773,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "261",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -433040,7 +434796,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-16T18:02:28.528Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -433134,7 +434890,13 @@
       "closed": false
      }
     ],
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "235",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -433151,7 +434913,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-16T18:02:28.528Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -433245,7 +435007,13 @@
       "closed": false
      }
     ],
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "240",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -433262,7 +435030,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-11T19:19:43.000Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -433353,7 +435121,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "266",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -433370,7 +435144,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-25T04:52:51.927Z",
+    "atualizado_em": "2026-12-14T16:15:02.960Z",
     "Autos - Inteiro teor": "Lacunas em peças secundárias",
     "Autos - Peças essenciais sem texto": "",
     "Autos - Extraído em": "2026-11-27",
@@ -433473,7 +435247,13 @@
       "closed": false
      }
     ],
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "228",
+      "resultado": ""
+     }
+    ]
    },
    "controles": {
     "Monocrática - Registrada em": "2026-11-25",
@@ -433495,7 +435275,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-28T02:38:14.641Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -433589,7 +435369,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "222",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -433724,7 +435510,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-16T18:02:28.528Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -433818,7 +435604,13 @@
       "closed": false
      }
     ],
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "255",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -433835,7 +435627,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-16T18:02:28.528Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -433929,7 +435721,13 @@
       "closed": false
      }
     ],
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "236",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -434260,7 +436058,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-16T18:02:28.528Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -434354,7 +436152,13 @@
       "closed": false
      }
     ],
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "252",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -434480,7 +436284,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-16T18:02:28.528Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -434574,7 +436378,13 @@
       "closed": false
      }
     ],
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "234",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -434591,7 +436401,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-16T18:02:28.528Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -434685,7 +436495,13 @@
       "closed": false
      }
     ],
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "231",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -434702,7 +436518,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-11T19:19:43.000Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -434793,7 +436609,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "259",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -435252,7 +437074,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-25T04:52:51.929Z",
+    "atualizado_em": "2026-12-14T16:15:02.960Z",
     "Autos - Inteiro teor": "Lacunas em peças secundárias",
     "Autos - Peças essenciais sem texto": "",
     "Autos - Extraído em": "2026-11-27",
@@ -435346,7 +437168,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "250",
+      "resultado": ""
+     }
+    ]
    },
    "controles": {
     "Monocrática - Registrada em": "2026-11-25",
@@ -435368,7 +437196,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-16T18:02:28.528Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -435462,7 +437290,13 @@
       "closed": false
      }
     ],
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "312",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -435479,7 +437313,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-11T19:19:43.000Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -435570,7 +437404,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "242",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -435694,7 +437534,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-25T04:52:51.930Z",
+    "atualizado_em": "2026-12-14T16:15:02.960Z",
     "Autos - Inteiro teor": "Lacunas em peças secundárias",
     "Autos - Peças essenciais sem texto": "",
     "Autos - Extraído em": "2026-11-27",
@@ -435788,7 +437628,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "245",
+      "resultado": ""
+     }
+    ]
    },
    "controles": {
     "Monocrática - Registrada em": "2026-11-25",
@@ -435810,7 +437656,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-11T19:19:43.000Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -435901,7 +437747,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "262",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -435918,7 +437770,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-11T19:19:43.000Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -436009,7 +437861,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "264",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -436026,7 +437884,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-16T18:02:28.528Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -436120,7 +437978,13 @@
       "closed": false
      }
     ],
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "306",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -436137,7 +438001,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-16T18:02:28.528Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -436231,7 +438095,13 @@
       "closed": false
      }
     ],
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "305",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -436248,7 +438118,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-25T04:52:51.932Z",
+    "atualizado_em": "2026-12-14T16:15:02.960Z",
     "Autos - Inteiro teor": "Lacunas em peças secundárias",
     "Autos - Peças essenciais sem texto": "",
     "Autos - Extraído em": "2026-11-27",
@@ -436351,7 +438221,13 @@
       "closed": false
      }
     ],
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "226",
+      "resultado": ""
+     }
+    ]
    },
    "controles": {
     "Monocrática - Registrada em": "2026-11-25",
@@ -436373,7 +438249,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-16T18:02:28.528Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -436467,7 +438343,13 @@
       "closed": false
      }
     ],
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "251",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -436484,7 +438366,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-16T18:02:28.528Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -436578,7 +438460,13 @@
       "closed": false
      }
     ],
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "309",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -436713,7 +438601,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-16T18:02:28.528Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -436807,7 +438695,13 @@
       "closed": false
      }
     ],
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "308",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
@@ -448581,7 +450475,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-12T05:33:48.000Z"
+    "atualizado_em": "2026-12-14T16:15:02.960Z"
    },
    "triagem": {
     "Urgência": "",
@@ -448672,7 +450566,13 @@
     "Nova sessão de destino": "",
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
-    "sessoes": []
+    "sessoes": [
+     {
+      "sessao": "2027-01-29",
+      "item": "62",
+      "resultado": ""
+     }
+    ]
    }
   },
   {
