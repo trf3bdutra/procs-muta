@@ -4260,3 +4260,31 @@ html[data-tema=escuro] .hb-vc button{background:#10222e;border-color:#1e3747;col
 .hero-pausa small{font-size:11px;color:#6b7478}
 html[data-tema=escuro] .hero-pausa{background:#13283a;border-color:#2b4a5c}html[data-tema=escuro] .hero-pausa-i{background:#1e3747}html[data-tema=escuro] .hero-pausa b{color:#ebeff1}html[data-tema=escuro] .hero-pausa small{color:#9fb0b8}
 /* ===== fim do bloco 0.89.4 ===== */
+
+/* ===== 0.90.2 (14/12/2026, pedido do dutra: "abas Prontuário, Triagem e Julgamento padronizadas e claras") =====
+   Uma régua só para as seções das abas Triagem e Julgamento: título no mesmo corpo (mono 10, ouro), campos na mesma
+   margem (10 px da borda da seção) em todas — a seção principal (colada à faixa das abas), as numeradas, a Competência
+   e as etapas da Estrutura do julgamento, que antes somavam recuos (12 + 10, 12 + 12 + 10) e desalinhavam rótulos e
+   larguras. Só aparência: nenhum campo entra, sai ou muda de lugar. */
+html body #gab#gab .hp-body>.hp-sec.hp-sec-prin,html body #gab#gab .hp-body>section.hp-sec-prin{padding:10px 0 8px!important}
+html body #gab#gab .hp-body>.hp-sec.hp-sec-prin>h3{margin:0 10px 6px!important;font-size:10px!important}
+html body #gab#gab .hp-body>.hp-sec.hp-sec-prin>*:not(h3):not(.gr):not(.hp-dec-c){margin-left:10px!important;margin-right:10px!important}
+html body #gab#gab .hp-body>.hp-sec>.gr{padding:6px 10px 8px!important;background:transparent!important;border:0!important;box-shadow:none!important}
+html body #gab#gab .hp-body>.hp-sec>h3{font-size:10px!important}
+html body #gab#gab .hp-body>.hp-sec .hp-cj{padding:0 10px!important}
+html body #gab#gab .hp-body>.hp-sec.hp-dec .hp-dec-c{padding:6px 0 4px!important;border:0!important;background:transparent!important}
+html body #gab#gab .hp-body>.hp-sec.hp-dec .hp-dec-c>*:not(.gr):not(.hp-dec-est){margin-left:10px!important;margin-right:10px!important}
+html body #gab#gab .hp-body>.hp-sec.hp-dec .hp-dec-est{border:0!important;padding:0!important}
+html body #gab#gab .hp-body>.hp-sec.hp-dec .hp-dec-est>.hp-dl{margin:4px 10px 2px!important}
+html body #gab#gab .hp-body>.hp-sec.hp-dec .hp-dec-et{padding:4px 0!important;border-top:1px solid var(--hp-linha,#e3e6e7)}
+html body #gab#gab .hp-body>.hp-sec.hp-dec .hp-dec-et>h4{margin:6px 10px 0!important}
+html body #gab#gab .hp-body>.hp-sec.hp-dec .hp-dec-et>.gr,html body #gab#gab .hp-body>.hp-sec.hp-dec .hp-dec-c>.gr{padding:4px 10px 6px!important;background:transparent!important;border:0!important}
+/* rótulo sempre em cima e controle com a largura toda da coluna, em todas as seções */
+html body #gab#gab .hp-body .gr>.hp-f>.gf>.gl{display:block;margin:0 0 3px}
+/* controles com contorno inteiro e altura única (antes sem borda: não se via onde estava o campo) */
+html body #gab#gab .hp-body .gr input:not([type=checkbox]):not([type=radio]),html body #gab#gab .hp-body .gr select,html body #gab#gab .hp-body .gr textarea{border:1px solid var(--hp-linha,#d8dfe3)!important;border-radius:4px!important;background:var(--hp-card,#fff)!important;box-shadow:none!important}
+html body #gab#gab .hp-body .gr input:not([type=checkbox]):not([type=radio]),html body #gab#gab .hp-body .gr select{height:28px!important;min-height:28px!important}
+html body #gab#gab .hp-body .gr textarea{min-height:44px!important}
+html body #gab#gab .hp-body .gr input:focus,html body #gab#gab .hp-body .gr select:focus,html body #gab#gab .hp-body .gr textarea:focus{border-color:var(--hp-acc,var(--hp-pet,#235a55))!important;outline:0!important}
+html[data-tema=escuro] body #gab#gab .hp-body .gr input:not([type=checkbox]):not([type=radio]),html[data-tema=escuro] body #gab#gab .hp-body .gr select,html[data-tema=escuro] body #gab#gab .hp-body .gr textarea{background:#10222e!important;border-color:#2c4a5b!important}
+/* fim do bloco 0.90.2 */
