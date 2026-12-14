@@ -55,6 +55,8 @@ function carregar(forcar) {
   }).catch(function (e) {
     if (tok !== G.tok) return;
     G.carregando = false; G.erro = e.status === 401 ? '' : e.message; render();
+    /* falha de rede: tenta de novo sozinho em 15 s, se o mesmo processo seguir aberto */
+    if (e.rede) setTimeout(function () { if (tok === G.tok && G.erro && G.cnj === cnj) carregar(true); }, 15000);
   });
 }
 

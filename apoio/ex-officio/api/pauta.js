@@ -148,7 +148,7 @@ module.exports = async (req, res) => {
     if (req.method !== 'POST') return res.status(405).json({ erro: 'método não aceito' });
     const r = await gravarItem(data, req.body || {}, u, L.gestor(u));
     res.status(r.status).json(r.body);
-  } catch (e) { res.status(e.status === 404 ? 404 : 500).json({ erro: e.message }); }
+  } catch (e) { if (e.status !== 404) console.error('[pauta] erro', req.method, data, e.status || '', e.message); res.status(e.status === 404 ? 404 : 500).json({ erro: e.message }); }
 };
 module.exports.gravarItem = gravarItem;
 

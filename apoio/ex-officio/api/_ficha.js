@@ -556,7 +556,7 @@ module.exports = async (req, res, u) => {
       return arqs;
     });
     return res.status(200).json(Object.assign({ ok: true, operacional: r, recusados: recus, cartoes: cart }, out.length ? {} : { semMudanca: true }));
-  } catch (e) { res.status([400,403,404,409].includes(e.status)?e.status:500).json({ erro: e.message }); }
+  } catch (e) { if(![400,403,404,409].includes(e.status))console.error('[ficha] erro', req.method, String(req.query.ficha||'').slice(0,30), e.status||'', e.message); res.status([400,403,404,409].includes(e.status)?e.status:500).json({ erro: e.message }); }
 };
 /* ---------- 0.38 · inteiro teor dos documentos, gravado pela extensão ----------
    acervo/autos/<CNJ>.json.gz, no formato do scripts/autos/registrar.py e da ação "autos" das coleções (api/_lote.js)
@@ -678,7 +678,7 @@ async function resumos(req, res) {
       };
     });
     return res.status(200).json({ resumos: out, em: agora() });
-  } catch (e) { return res.status(500).json({ erro: e.message }); }
+  } catch (e) { console.error('[ficha] erro resumo', e.status||'', e.message); return res.status(500).json({ erro: e.message }); }
 }
 module.exports.resumos = resumos;
 /* catálogo de etiquetas do gabinete (padrao/etiquetas-gabinete.json): GET para a equipe; POST só o gestor
@@ -709,7 +709,7 @@ async function etiquetasGab(req, res, u) {
     const dados = Object.assign({}, atual ? atual.dados : { schema: 'gabcmt.etiquetas-gabinete', versao: 1 }, { etiquetas: limpo, atualizadoEm: agora().slice(0, 10), atualizadoPor: u }, cats ? { categorias: cats } : {});
     await L.gravarJson(CAT, dados, atual ? atual.sha : undefined, 'Etiquetas do gabinete (' + u + '): ' + limpo.length + ' etiqueta(s)');
     return res.status(200).json({ ok: true, catalogo: dados });
-  } catch (e) { return res.status(500).json({ erro: e.message }); }
+  } catch (e) { console.error('[ficha] erro resumo', e.status||'', e.message); return res.status(500).json({ erro: e.message }); }
 }
 module.exports.etiquetasGab = etiquetasGab;
 module.exports.espelho = espelho;

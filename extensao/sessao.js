@@ -12,7 +12,15 @@
     op = op || {};
     var h = { 'Accept': 'application/json' };
     if (op.body) h['Content-Type'] = 'application/json';
-    return fetch(SITE + caminho, { method: op.method || 'GET', credentials: 'include', cache: 'no-store', headers: h, body: op.body })
+    var met = op.method || 'GET';
+    /* falha de rede ("Failed to fetch": a conexão caiu ou o site não respondeu): leitura tenta de novo sozinha, duas vezes; gravação nunca se repete sozinha */
+    function ir(n) {
+      return fetch(SITE + caminho, { method: met, credentials: 'include', cache: 'no-store', headers: h, body: op.body }).catch(function (e) {
+        if (met === 'GET' && n < 2) return new Promise(function (ok) { setTimeout(ok, n ? 2500 : 800); }).then(function () { return ir(n + 1); });
+        var x = new Error('sem conexão com o site agora (a rede caiu ou o site não respondeu)' + (met === 'GET' ? '; tentei 3 vezes' : '; nada foi gravado, tente de novo')); x.rede = true; x.original = e && e.message; throw x;
+      });
+    }
+    return ir(0)
       .then(function (r) {
         return r.json().catch(function () { return {}; }).then(function (j) {
           if (r.status === 401) { if (S.estado === 'on') { S.estado = 'off'; S.usuario = ''; avisar(); } }

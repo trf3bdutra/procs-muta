@@ -74,7 +74,7 @@ test('painel: etiquetar.js carregado no painel e no service worker; versão 0.90
   const html = fs.readFileSync(path.join(ext, 'painel.html'), 'utf8'), fundo = fs.readFileSync(path.join(ext, 'fundo.js'), 'utf8');
   assert.ok(html.includes('<script src="etiquetar.js"></script>'));
   assert.ok(fundo.includes("importScripts('etiquetar-fundo.js')"));
-  assert.equal(JSON.parse(fs.readFileSync(path.join(ext, 'manifest.json'), 'utf8')).version, '0.90.0');
+  assert.ok(/^0\.(9\d|\d{3,})\./.test(JSON.parse(fs.readFileSync(path.join(ext, 'manifest.json'), 'utf8')).version), 'versão 0.90.0 ou posterior');
   const src = fs.readFileSync(path.join(ext, 'etiquetar-fundo.js'), 'utf8');
   assert.match(src, /PERMITIDAS = \[/, 'lista fechada de rotas');
   assert.doesNotMatch(src, /movimentar\/|assinarDocumento|processoTags\/(?!todas|inserir|remover)/, 'não toca em movimentação, assinatura nem outras rotas de etiqueta');
