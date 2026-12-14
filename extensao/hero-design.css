@@ -4288,3 +4288,22 @@ html body #gab#gab .hp-body .gr textarea{min-height:44px!important}
 html body #gab#gab .hp-body .gr input:focus,html body #gab#gab .hp-body .gr select:focus,html body #gab#gab .hp-body .gr textarea:focus{border-color:var(--hp-acc,var(--hp-pet,#235a55))!important;outline:0!important}
 html[data-tema=escuro] body #gab#gab .hp-body .gr input:not([type=checkbox]):not([type=radio]),html[data-tema=escuro] body #gab#gab .hp-body .gr select,html[data-tema=escuro] body #gab#gab .hp-body .gr textarea{background:#10222e!important;border-color:#2c4a5b!important}
 /* fim do bloco 0.90.2 */
+
+/* ===== 0.90.3 · Leitura dos autos: baixar tudo ou cada coisa (pedido do dutra, 14/12/2026) ===== */
+#gab details.hp-aubx{position:relative;display:inline-block;margin-left:6px}
+#gab details.hp-aubx>summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;gap:4px}
+#gab details.hp-aubx>summary::-webkit-details-marker{display:none}
+#gab .hp-aubx-m{position:absolute;right:0;top:calc(100% + 4px);z-index:40;min-width:230px;padding:6px;background:var(--hp-card,#fff);border:1px solid var(--hp-linha,#d8dfe3);border-radius:6px;box-shadow:0 8px 24px rgba(20,40,40,.14);display:flex;flex-direction:column}
+#gab .hp-aubx-m>p{margin:6px 6px 2px;font:600 9.5px/1.2 var(--c2-mono,ui-monospace,monospace);letter-spacing:.12em;text-transform:uppercase;color:var(--p53-gold,#a57829)}
+#gab .hp-aubx-m>p.hp-aubx-n{font:italic 10.5px/1.35 Georgia,serif;letter-spacing:0;text-transform:none;color:#6b7a7d;margin:8px 6px 2px}
+#gab .hp-aubx-m>button{all:unset;cursor:pointer;padding:5px 8px;border-radius:4px;font:12px Inter,system-ui,sans-serif;color:var(--hp-tinta,#203b39)}
+#gab .hp-aubx-m>button:hover,#gab .hp-aubx-m>button:focus-visible{background:#f1efe7}
+#gab .hp-aubx-p{display:inline-flex;gap:2px;margin-left:4px;opacity:.55;transition:opacity .15s}
+#gab li:hover>.hp-aubx-p,#gab .hp-aubx-p:focus-within{opacity:1}
+#gab .hp-aubx-p>button{all:unset;cursor:pointer;padding:0 4px;border:1px solid var(--hp-linha,#d8dfe3);border-radius:3px;font:600 9.5px/16px var(--c2-mono,ui-monospace,monospace);color:var(--hp-pet,#235a55);background:var(--hp-card,#fff)}
+#gab .hp-aubx-p>button:hover{border-color:currentColor}
+#gab .hp-aubx-l{margin:0 0 4px;font:10.5px Inter,system-ui,sans-serif;color:#6b7a7d}
+html[data-tema=escuro] #gab .hp-aubx-m{background:#10222e;border-color:#2c4a5b}
+html[data-tema=escuro] #gab .hp-aubx-m>button:hover{background:#1e3747}
+html[data-tema=escuro] #gab .hp-aubx-p>button{background:#10222e;border-color:#2c4a5b;color:#6eba8a}
+/* fim do bloco 0.90.3 */

@@ -190,6 +190,51 @@ function baixarTudo() {
     A.todo = null; A.msg = 'Inteiro teor baixado: ' + L.length + ' documento(s)' + (faltam.length ? ', ' + faltam.length + ' sem texto' : '') + '.'; redesenhar();
   });
 }
+/* 0.90.3 (14/12/2026, pedido do dutra): baixar cada coisa ou tudo — peça em JSON, PDF (o arquivo do próprio PJe), texto ou OCR
+   (abre noutra aba); listas de peças, expedientes e movimentações em CSV ou JSON; tudo em JSON, texto ou os PDFs um a um.
+   Só lê no PJe; nada se grava. Sigiloso bloqueado como na leitura. */
+function baixarBlob(nome, blob) { var u = URL.createObjectURL(blob), a = document.createElement('a'); a.href = u; a.download = nome; document.body.appendChild(a); a.click(); a.remove(); setTimeout(function () { URL.revokeObjectURL(u); }, 8000); }
+function docDe(id) { return lista().filter(function (x) { return x.id === id; })[0] || { id: id }; }
+function nomeArq(id, ext) { var d = docDe(id); return cnjArq() + '_ID' + id + (d.tipo ? '_' + S(d.tipo).normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^\w]+/g, '-').replace(/^-|-$/g, '').slice(0, 40) : '') + '.' + ext; }
+function cabTxt(id) { var d = docDe(id), t = A.docs[id] || {}; return 'Processo ' + (A.cnj || cnjAtual()) + ' · ID ' + id + ' · ' + (d.tipo || '') + (d.desc && d.desc !== d.tipo ? ' (' + d.desc + ')' : '') + ' · juntado em ' + (d.data || '') + (d.hora ? ' ' + d.hora : '') + (t.fmt === 'pdf' ? ' · pdf ' + (t.pags || 0) + ' pág.' : '') + (t.ocr ? ' · OCR em ' + t.ocr + ' pág.' : ''); }
+function bloqueio() { if (sigBloq()) return Promise.reject(new Error('Processo sigiloso: nada se baixa sem liberação.')); if (!lidoDoProcesso()) return Promise.reject(new Error('Leia os autos deste processo primeiro.')); return null; }
+function aviso(m) { A.msg = m; redesenhar(); }
+function baixarTexto(id) { var b = bloqueio(); if (b) return b; return extrair(id).then(function (t) { if (!t || !t.texto) throw new Error('Sem texto nesta peça: tente o OCR.'); baixarBlob(nomeArq(id, 'txt'), new Blob([cabTxt(id) + '\n\n' + t.texto], { type: 'text/plain;charset=utf-8' })); }); }
+function baixarPdf(id) { var b = bloqueio(); if (b) return b; if (docBloq(docDe(id))) return Promise.reject(new Error('Documento sigiloso.'));
+  return window.MutaPje.lerDocumento(A.idp, id).then(function (r) {
+    if (r.fmt === 'pdf' && r.b64) { var bin = atob(r.b64), u8 = new Uint8Array(bin.length); for (var i = 0; i < bin.length; i++) u8[i] = bin.charCodeAt(i); baixarBlob(nomeArq(id, 'pdf'), new Blob([u8], { type: 'application/pdf' })); return 'pdf'; }
+    var h = r.html || ('<pre style="white-space:pre-wrap;font:14px Georgia,serif">' + esc(r.texto || '') + '</pre>');
+    baixarBlob(nomeArq(id, 'html'), new Blob(['<!DOCTYPE html><meta charset="utf-8"><title>' + esc(cabTxt(id)) + '</title>' + h], { type: 'text/html;charset=utf-8' })); return 'html'; }); }
+/* OCR: lê de novo todas as páginas pelo OCR e abre o texto numa aba nova (a janela abre já, para o navegador não barrar) */
+function abrirOcr(id) { var b = bloqueio(); if (b) return b; if (!window.MutaOcr || !MutaOcr.disponivel()) return Promise.reject(new Error('OCR indisponível neste navegador.'));
+  var w = window.open('', '_blank'); if (w) { try { w.document.write('<meta charset="utf-8"><title>OCR · ID ' + esc(id) + '</title><p style="font:14px system-ui;padding:24px">Passando as páginas pelo OCR… pode levar alguns minutos.</p>'); } catch (e) {} }
+  return extrair(id, 'ocr').then(function (t) { var txt = S(t && t.texto);
+    var html = '<!DOCTYPE html><html lang="pt-BR"><meta charset="utf-8"><title>OCR · ID ' + esc(id) + '</title><style>body{margin:0;background:#fbfaf5;color:#203b39;font:15px/1.6 Georgia,serif}header{position:sticky;top:0;background:#fff;border-bottom:1px solid #d8d3c6;padding:10px 24px;font:12px ui-monospace,monospace}main{max-width:820px;margin:0 auto;padding:24px;white-space:pre-wrap}</style><header>' + esc(cabTxt(id)) + '</header><main>' + (txt ? esc(txt) : '<i>O OCR não achou texto.</i>') + '</main></html>';
+    var u = URL.createObjectURL(new Blob([html], { type: 'text/html;charset=utf-8' }));
+    if (w && !w.closed) w.location.href = u; else if (window.MutaPje && MutaPje.abrir) MutaPje.abrir(u); else window.open(u, '_blank');
+  }, function (e) { try { if (w) w.close(); } catch (e2) {} throw e; }); }
+function csv(L, cols) { var q = function (v) { v = S(v); return /[";\n]/.test(v) ? '"' + v.replace(/"/g, '""') + '"' : v; }; return '﻿' + cols.map(function (c) { return c[0]; }).join(';') + '\n' + L.map(function (x) { return cols.map(function (c) { return q(c[1](x)); }).join(';'); }).join('\n'); }
+var EXP_RX = /EXPEDI|INTIMA|CITA[ÇC]|DECORRID|PUBLICAD|DISPONIBILIZAD|CI[ÊE]NCIA|PRAZO|CARTA|MANDADO|OF[ÍI]CIO|NOTIFICA/i;
+function baixarLista(qual, fmt) { var b = bloqueio(); if (b) return b;
+  var L, cols, nome;
+  if (qual === 'pc') { L = lista(); nome = 'pecas'; cols = [['ID', function (d) { return d.id; }], ['Juntada', function (d) { return d.data + (d.hora ? ' ' + d.hora : ''); }], ['Tipo', function (d) { return d.tipo; }], ['Descrição', function (d) { return d.desc; }], ['Categoria', function (d) { return d.rot; }], ['Anexo', function (d) { return d.anexo ? 'sim' : ''; }], ['Texto lido', function (d) { var t = A.docs[d.id]; return t && t.estado === 'ok' ? 'sim' : ''; }], ['Páginas', function (d) { return (A.docs[d.id] || {}).pags || ''; }], ['OCR', function (d) { return (A.docs[d.id] || {}).ocr || ''; }]]; }
+  else { var M = movimentos(); L = qual === 'ex' ? M.filter(function (m) { return EXP_RX.test(m.t); }) : M; nome = qual === 'ex' ? 'expedientes' : 'movimentacoes'; cols = [['Data', function (m) { return m.data; }], ['Hora', function (m) { return m.hora; }], ['Movimento', function (m) { return m.t; }]]; }
+  if (fmt === 'json') baixar(cnjArq() + '_' + nome + '.json', { cnj: A.cnj || cnjAtual(), extraido_em: new Date().toISOString(), itens: L.map(function (x) { var o = {}; cols.forEach(function (c) { o[c[0]] = c[1](x); }); return o; }) });
+  else baixarBlob(cnjArq() + '_' + nome + '.csv', new Blob([csv(L, cols)], { type: 'text/csv;charset=utf-8' }));
+  return Promise.resolve(); }
+/* tudo em texto: lê o que falta (três de cada vez) e junta num .txt, com as movimentações no começo */
+function baixarTextoTudo() { var b = bloqueio(); if (b) return b; var L = lista(), i = 0, falta = L.filter(function (d) { return !(A.docs[d.id] && /^(ok|sem)$/.test(A.docs[d.id].estado)); });
+  A.todo = { feitos: 0, total: falta.length }; redesenhar();
+  function trab() { if (i >= falta.length) return Promise.resolve(); var d = falta[i++]; return extrair(d.id).then(null, function () {}).then(function () { A.todo.feitos++; redesenhar(); }).then(trab); }
+  return Promise.all([trab(), trab(), trab()]).then(function () { A.todo = null;
+    var out = ['INTEIRO TEOR · ' + (A.cnj || cnjAtual()) + ' · extraído em ' + new Date().toLocaleString('pt-BR'), '', '===== MOVIMENTAÇÕES (mais recente primeiro) =====', movimentos().map(function (m) { return m.data + (m.hora ? ' ' + m.hora : '') + ' · ' + m.t; }).join('\n'), ''];
+    L.forEach(function (d) { out.push('===== ' + cabTxt(d.id) + ' =====', S((A.docs[d.id] || {}).texto) || '(sem texto)', ''); });
+    baixarBlob(cnjArq() + '_inteiro-teor.txt', new Blob([out.join('\n')], { type: 'text/plain;charset=utf-8' })); aviso('Inteiro teor em texto baixado: ' + L.length + ' peça(s).'); }); }
+/* todos os PDFs: um arquivo por peça, um de cada vez (o Chrome pode pedir licença para vários downloads) */
+function baixarPdfsTudo() { var b = bloqueio(); if (b) return b; var L = lista().filter(function (d) { return !docBloq(d); }), i = 0, ok = 0, er = 0;
+  A.todo = { feitos: 0, total: L.length }; redesenhar();
+  function prox() { if (i >= L.length) return Promise.resolve(); var d = L[i++]; return baixarPdf(d.id).then(function () { ok++; }, function () { er++; }).then(function () { A.todo.feitos++; redesenhar(); return new Promise(function (r) { setTimeout(r, 350); }); }).then(prox); }
+  return prox().then(function () { A.todo = null; aviso('Arquivos baixados: ' + ok + (er ? ' · ' + er + ' com erro' : '') + '.'); }); }
 /* as peças principais, da mais recente para a mais antiga, três de cada vez (no máximo 30) */
 function extrairPrincipais() {
   var L = lista().filter(function (d) { return PRINC[d.k] && !(A.docs[d.id] && /^(ok|sem)$/.test(A.docs[d.id].estado)); }).slice(0, 30);
@@ -1050,7 +1095,7 @@ function leituraPainel() {
     nMov: todosMov.length + todosExp.length };
 }
 document.addEventListener('muta:prontuario', function () { var c = cnjAtual(); if (A.cnj && c && Muta.chaveProcesso(A.cnj) !== Muta.chaveProcesso(c)) { A.sug = null; } });
-window.MutaAutos = { movimentos: function () { return lidoDoProcesso() ? movimentos() : []; }, leituraPainel: leituraPainel, /* 0.88.11/0.88.13: as peças principais da Leitura dos autos (sem procuração, custas e intimação), da mais antiga para a mais recente, cada uma com
+window.MutaAutos = { baixarPeca: function (id) { var b = bloqueio(); return b || baixarPeca(id); }, baixarTudoJson: function () { return baixarTudo(); }, baixarTexto: baixarTexto, baixarPdf: baixarPdf, abrirOcr: abrirOcr, baixarLista: baixarLista, baixarTextoTudo: baixarTextoTudo, baixarPdfsTudo: baixarPdfsTudo, movimentos: function () { return lidoDoProcesso() ? movimentos() : []; }, leituraPainel: leituraPainel, /* 0.88.11/0.88.13: as peças principais da Leitura dos autos (sem procuração, custas e intimação), da mais antiga para a mais recente, cada uma com
     data, hora e os expedientes que a seguem na linha do tempo (intimação, publicação, ciência, decurso de prazo…) até a peça principal seguinte */
  pecasPrincipais: function () { if (!A.itens || !lidoDoProcesso() || sigBloq()) return []; var EXP = /EXPEDI|INTIMA|CITA[ÇC]|DECORRID|PUBLICAD|DISPONIBILIZAD|CI[ÊE]NCIA|PRAZO|CARTA|MANDADO|OF[ÍI]CIO|NOTIFICA/i, out = [], pend = [];
    A.itens.forEach(function (it) { (it.movs || []).forEach(function (m) { if (EXP.test(m)) pend.push({ t: S(m), data: S(it.data), hora: S(it.hora) }); });
