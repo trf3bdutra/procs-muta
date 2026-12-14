@@ -6,7 +6,7 @@
   "arquivo": "acervo/fonte.json",
   "chave": "processo"
  },
- "atualizado_em": "2026-12-14T22:20:17.681Z",
+ "atualizado_em": "2026-12-14T22:20:57.000Z",
  "registros": [
   {
    "processo": "0000011-75.2025.4.03.6000",
@@ -502996,7 +502996,11 @@
     "Conferência dos autos": "",
     "Notas fixadas": "",
     "Observações": "",
-    "atualizado_em": "2026-12-14T21:35:28.947Z"
+    "atualizado_em": "2026-12-14T21:35:28.947Z",
+    "Autos - Inteiro teor": "Completo",
+    "Autos - Peças essenciais sem texto": "",
+    "Autos - Extraído em": "2026-12-14",
+    "Autos - Total": "60"
    },
    "triagem": {
     "Impugnada - ID": "",
