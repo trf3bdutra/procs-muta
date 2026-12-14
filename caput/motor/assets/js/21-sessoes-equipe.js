@@ -716,7 +716,7 @@
   function serialData(v) { v = String(v || ''); var m = /^(\d{4})-(\d{2})-(\d{2})/.exec(v) || /^(\d{2})\/(\d{2})\/(\d{4})/.exec(v); if (!m) return null; var y = +(m[1].length === 4 ? m[1] : m[3]), mo = +m[2], d = +(m[1].length === 4 ? m[3] : m[1]); return (Date.UTC(y, mo - 1, d) - Date.UTC(1899, 11, 30)) / 864e5; }
   function xmlEsc(v) { return String(v).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }).replace(/[\u0000-\u0008\u000b\u000c\u000e-\u001f]/g, ''); }
   function colLetra(i) { var s = ''; i++; while (i) { var r = (i - 1) % 26; s = String.fromCharCode(65 + r) + s; i = Math.floor((i - 1) / 26); } return s; }
-  async function exportarModelo(ss, linhas, nome) {
+  async function exportarModelo(ss, linhas, nome, curta) {
     var X = W.XLSX, CFB = X.CFB; if (linhas.length > 300) throw new Error('mais de 300 itens');
     var resp = await fetch('assets/modelos/controle-de-pauta.xlsx', { cache: 'no-cache' }); if (!resp.ok) throw new Error('modelo ' + resp.status);
     var cfb = CFB.read(new Uint8Array(await resp.arrayBuffer()), { type: 'array' });
@@ -732,22 +732,59 @@
         if (k === 'Minutado em') { put(ref, serialData(v), true); return; }
         if (k === 'Item') { var n = Number(v); put(ref, isNaN(n) || v === '' ? v : n, !isNaN(n) && v !== ''); return; }
         put(ref, v == null ? '' : String(v)); }); });
+    if (curta) for (var j = 0; j < 300; j++) V['G' + (21+j)] = { s: linhas[j] ? linhas[j].VOTO : '', f: true };
     var sh = ler('xl/worksheets/sheet1.xml');
     var xml = sh.t.replace(/<c r="([A-Z]+[0-9]+)"( s="\d+")?( t="[a-z]+")?(?:\/>|>(?:<f>[\s\S]*?<\/f>)?(?:<v>[^<]*<\/v>|<v\/>)?<\/c>)/g, function (m, ref, st) {
       var o = V[ref]; if (!o) return m; if (/<f>/.test(m) && !o.f) return m;
       return o.n != null ? '<c r="' + ref + '"' + (st || '') + '><v>' + o.n + '</v></c>' : '<c r="' + ref + '"' + (st || '') + ' t="inlineStr"><is><t xml:space="preserve">' + xmlEsc(o.s) + '</t></is></c>'; });
+    if (curta) {
+      // Mantém os campos auxiliares das fórmulas fora das dez colunas visíveis.
+      xml = xml.replace(/<cols>[\s\S]*?<\/cols>/, function (cols) {
+        return cols.replace(/<col [^>]*\/>/g, function (c) {
+          var min = Number(c.match(/ min="(\d+)"/)[1]);
+          if (min === 8) return c.replace('max="15"', 'max="10"') + '<col min="11" max="15" hidden="1" width="13" customWidth="1"/>';
+          return min > 10 && !/ hidden=/.test(c) ? c.replace('<col ', '<col hidden="1" ') : c;
+        });
+      }).replace('A20:Y320','A20:J320').replace('<t>Etapa</t>', '<t>VOTO</t>')
+        .replace('Minutado,Corrigido,Liberado','SIM,RETIRADO,ADIADO')
+        .replace('<t>Corrigidos</t>', '<t>Retirados</t>').replace('<t>Liberados</t>', '<t>Adiados</t>');
+      var formulas = { C3: 'COUNTIFS($B$21:$B$320,"?*",$G$21:$G$320,"")',
+        D3: 'IF(B3-I3-J3>0,H3/(B3-I3-J3),0)', H3: 'COUNTIF($G$21:$G$320,"SIM")',
+        I3: 'COUNTIF($G$21:$G$320,"RETIRADO")', J3: 'COUNTIF($G$21:$G$320,"ADIADO")' };
+      xml = xml.replace(/<c r="([CDHIJ]3|J(?:[789]|1[0-8]))"[^>]*><f>[^<]*<\/f>/g, function (c, ref) {
+        return formulas[ref] ? c.replace(/<f>.*<\/f>/, '<f>' + formulas[ref] + '</f>') : c.replace('"A fazer"', '""');
+      });
+    }
     grava(sh, xml);
     var wbx = ler('xl/workbook.xml'); grava(wbx, wbx.t.replace(/name="Sess[^"]*"/, 'name="Sessão ' + dd + '"'));
-    try { var tb = ler('xl/tables/table1.xml'); grava(tb, tb.t.replace(/(name|displayName)="Pauta_[^"]*"/g, '$1="Pauta_' + dd.replace('-', '') + '"')); } catch (e) {}
+    try { var tb = ler('xl/tables/table1.xml'); if (curta) tb.t = tb.t.replace('A20:Y320','A20:J320').replace('count="25"','count="10"').replace('name="Etapa"','name="VOTO"').replace(/<tableColumn id="11"[\s\S]*?<\/tableColumns>/,'</tableColumns>');
+      grava(tb, tb.t.replace(/(name|displayName)="Pauta_[^"]*"/g, '$1="Pauta_' + dd.replace('-', '') + '"')); } catch (e) {}
     var out = CFB.write(cfb, { type: 'array', fileType: 'zip' });
     var a = Dc.createElement('a'); a.href = URL.createObjectURL(new Blob([out], { type: 'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet' })); a.download = nome; Dc.body.appendChild(a); a.click(); setTimeout(function () { URL.revokeObjectURL(a.href); a.remove(); }, 800);
     return true;
   }
-  function exportarXlsx() {
+  function votoControle(it, l) {
+    var situacao = [it.resultado, it.ctl && it.ctl.planilhaEtapa, it.intercor, it.tarefa].join(' ');
+    if (/retirad/i.test(situacao)) return 'RETIRADO';
+    if (/adiad/i.test(situacao)) return 'ADIADO';
+    return l.Etapa === 'A fazer' ? '' : 'SIM';
+  }
+  function exportarXlsx(curta) {
     var ss = sessao(); if (!ss) return;
     var X = W.XLSX, linhas = planilhaLinhas(ss), nome = 'Pauta_Sessao_' + br(ss.data || hoje()).replace(/\//g, '-') + '.xlsx';
-    if (X && X.CFB && W.fetch && W.TextDecoder) { exportarModelo(ss, linhas, nome).then(function () { toast('Controle de Pauta de ' + br(ss.data) + ' no molde oficial: ' + linhas.length + ' itens.'); }).catch(function (e) { toast('Molde oficial indisponível (' + e.message + '): saiu a versão simples.'); exportarSimples(ss, linhas, nome); }); return; }
-    exportarSimples(ss, linhas, nome);
+    if (curta) {
+      nome = nome.replace('.xlsx', '_Voto.xlsx');
+      var itens = ss.itens.slice().sort(function (a,b) { return (+a.item || 0) - (+b.item || 0); });
+      linhas.forEach(function (l,i) { l.VOTO = votoControle(itens[i], l); });
+    }
+    function simples() {
+      var rows = curta ? linhas.map(function (l) {
+        var row = {}; PL_COLS.slice(0,10).forEach(function (k) { var key = k === 'Etapa' ? 'VOTO' : k; row[key] = l[key]; }); return row;
+      }) : linhas;
+      exportarSimples(ss, rows, nome);
+    }
+    if (X && X.CFB && W.fetch && W.TextDecoder) { exportarModelo(ss, linhas, nome, curta).then(function () { toast('Controle de Pauta de ' + br(ss.data) + ' no molde oficial: ' + linhas.length + ' itens.'); }).catch(function (e) { toast('Molde oficial indisponível (' + e.message + '): saiu a versão simples.'); simples(); }); return; }
+    simples();
   }
   function exportarSimples(ss, linhas, nome) {
     var X = W.XLSX;
@@ -1994,7 +2031,7 @@ html[data-theme=dark] .pc-s.inc{background:#2a1c1f;border-color:#6b3a36}html[dat
         comp[k] = { id: ent.id, nome: ent.nome, cargo: ent.cargo || '', papel: comp[k].papel, substitui: comp[k].nome, motivo: sb.motivo || '' }; });
       return comp; },
     planilha: function (id) { var sx = S.sessoes.find(function (x) { return x.id === id; }); return sx ? planilhaLinhas(sx) : []; },
-    exportarXlsx: function (id) { var sx = S.sessoes.find(function (x) { return x.id === id; }); if (!sx) return false; S.atual = sx.id; exportarXlsx(); return true; },
+    exportarXlsx: function (id, tipo) { var sx = S.sessoes.find(function (x) { return x.id === id; }); if (!sx) return false; S.atual = sx.id; exportarXlsx(tipo === "voto"); return true; },
     acervoDe: function (cnj) { try { return acervo().by.get(dig(cnj)) || null; } catch (e) { return null; } },
     catalogo: function () { return CATALOGO; }, ramoCurto: ramoCurto,
     regrasDesignacaoSessao: function (id) { var ss = S.sessoes.find(function (x) { return x.id === id || x.data === id; }); return ss ? clone(desigEfetiva(ss)) : null; },
