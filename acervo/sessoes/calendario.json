@@ -1,7 +1,7 @@
 {
  "schema": "gabcmt.calendario-sessoes",
  "versao": 1,
- "atualizadoEm": "2026-12-14T16:15:02.960Z",
+ "atualizadoEm": "2026-12-14T17:09:45.332Z",
  "sessoes": [
   {
    "nome": "14/09/2026",
@@ -189,7 +189,7 @@
    "previa": 0,
    "cor": "",
    "excluidosPre": [],
-   "publicada": false,
+   "publicada": true,
    "marcosPublicados": true
   },
   {
