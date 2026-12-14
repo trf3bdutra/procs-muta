@@ -6,7 +6,7 @@
   "arquivo": "acervo/fonte.json",
   "chave": "processo"
  },
- "atualizado_em": "2026-12-14T19:44:44.210Z",
+ "atualizado_em": "2026-12-14T21:29:14.000Z",
  "registros": [
   {
    "processo": "0000011-75.2025.4.03.6000",
@@ -87164,7 +87164,7 @@
    },
    "producao": {
     "Destino": "Monocrática",
-    "SERVIDOR": "",
+    "SERVIDOR": "Rodrigo",
     "MINUTADO": "",
     "Refinado": "",
     "CORRETOR": "",
@@ -91070,7 +91070,7 @@
    },
    "producao": {
     "Destino": "Sessão",
-    "SERVIDOR": "",
+    "SERVIDOR": "José",
     "MINUTADO": "",
     "Refinado": "",
     "CORRETOR": "",
@@ -95846,7 +95846,7 @@
    },
    "producao": {
     "Destino": "",
-    "SERVIDOR": "",
+    "SERVIDOR": "Rodrigo",
     "MINUTADO": "",
     "Refinado": "",
     "CORRETOR": "",
@@ -185272,7 +185272,7 @@
    },
    "producao": {
     "Destino": "Sessão",
-    "SERVIDOR": "",
+    "SERVIDOR": "José",
     "MINUTADO": "",
     "Refinado": "",
     "CORRETOR": "",
@@ -199432,7 +199432,7 @@
    },
    "producao": {
     "Destino": "Monocrática",
-    "SERVIDOR": "",
+    "SERVIDOR": "Wellington",
     "MINUTADO": "",
     "Refinado": "",
     "CORRETOR": "",
@@ -214956,7 +214956,7 @@
    },
    "producao": {
     "Destino": "Monocrática",
-    "SERVIDOR": "",
+    "SERVIDOR": "Wellington",
     "MINUTADO": "",
     "Refinado": "",
     "CORRETOR": "",
@@ -296979,7 +296979,7 @@
    },
    "producao": {
     "Destino": "Sessão",
-    "SERVIDOR": "",
+    "SERVIDOR": "Dalete",
     "MINUTADO": "",
     "Refinado": "",
     "CORRETOR": "",
@@ -297474,7 +297474,7 @@
    },
    "producao": {
     "Destino": "Monocrática",
-    "SERVIDOR": "",
+    "SERVIDOR": "Dalete",
     "MINUTADO": "",
     "Refinado": "",
     "CORRETOR": "",
@@ -323318,7 +323318,7 @@
    },
    "producao": {
     "Destino": "Monocrática",
-    "SERVIDOR": "",
+    "SERVIDOR": "Wellington",
     "MINUTADO": "",
     "Refinado": "",
     "CORRETOR": "",
