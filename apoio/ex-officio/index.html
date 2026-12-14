@@ -2479,6 +2479,8 @@ html[data-theme=dark] #urg.urg-col .pc.ux{background:#132835!important;border-co
 </style>
 <style id="ft-css">
 #v-pauta:not(.mono) #ft{display:none!important}
+#v-pauta.mono.ft-on .pt-corpo,#v-pauta.mono.ft-on #pp-lst,#v-pauta.mono.ft-on #mono-n{display:none!important}
+#v-pauta.mono.ft-on #ft .ft-tw{max-height:none}
 #ft{margin:0 0 22px;padding:16px 18px 14px;border:1px solid var(--el);border-top:3px solid var(--eo);background:var(--ecd,#fff);border-radius:4px;color:var(--ei)}
 #ft .ft-h{display:flex;align-items:flex-end;gap:18px;flex-wrap:wrap}
 #ft .ft-h>div:first-child{flex:1;min-width:240px}
@@ -4233,7 +4235,7 @@ var FTS={pes:'',fr:'agravo',sit:'pend',q:'',ab:null};
 var FT_FR=[['agravo','Agravos'],['apelacao','Apelações'],['triagem','Triagem'],['sessao','Para a sessão']];
 var FT_SITC={'Levar a Minutar':'mv','A fazer':'af','A mover':'af','A triar':'af',Minutada:'ok','Para assinatura':'ok',Assinada:'ok2',Movido:'ok',Triado:'ok','Fora da tarefa':'fo'};
 function ftMeu(x){return nq(x.resp)===nq(U.eu);}
-function ftPintar(MO){var box=$('#ft');if(!box)return;var F=S.ft;if(!MO||!F||!(F.itens||[]).length){box.hidden=true;return;}box.hidden=false;
+function ftPintar(MO){var box=$('#ft'),vp=$('#v-pauta');if(!box)return;var F=S.ft;if(!MO||!F||!(F.itens||[]).length){box.hidden=true;if(vp)vp.classList.remove('ft-on');return;}box.hidden=false;
   if(FTS.ab==null){try{FTS.ab=localStorage.getItem('ft-ab')!=='0';}catch(e){FTS.ab=true;}}
   if(FTS.pes===''&&!FTS._ini){FTS._ini=1;if(!U.gestor&&F.itens.some(ftMeu))FTS.pes=U.eu;}
   var I=F.itens,trab=function(x){return x.frente==='mono'||x.frente==='outro'||x.frente==='previo'||x.frente==='tutela';},abas=(F.abas&&F.abas.length)?F.abas:FT_FR;
@@ -4243,7 +4245,8 @@ function ftPintar(MO){var box=$('#ft');if(!box)return;var F=S.ft;if(!MO||!F||!(F
     var bl=(F.blocos||[]).filter(function(b){return nq(b.resp)===nq(n);}).map(function(b){return b.rotulo;}).join(' · ');
     return '<button type="button" class="ft-p'+(nq(FTS.pes)===nq(n)?' on':'')+'" data-ft-pes="'+esc(n)+'" title="'+esc(bl)+'"><b>'+esc(n)+'</b><small>'+f+' de '+m.length+(mv.length?' · '+mv.filter(function(x){return x.feito;}).length+'/'+mv.length+' movidos':'')+'</small><i><u style="width:'+(m.length?Math.round(100*f/m.length):0)+'%"></u></i></button>';}).join('');
   var base=I.filter(function(x){return !FTS.pes||nq(x.resp)===nq(FTS.pes);});
-  var frs=abas.map(function(f){var m=base.filter(function(x){return x.aba===f[0];}),p=m.filter(function(x){return !x.feito;}).length;return '<button type="button" data-ft-fr="'+f[0]+'" aria-pressed="'+(FTS.fr===f[0])+'">'+f[1]+' <small>'+p+(p!==m.length?'/'+m.length:'')+'</small></button>';}).join('');
+  var nreg=((S.doc&&S.doc.itens)||[]).length;var frs=abas.map(function(f){var m=base.filter(function(x){return x.aba===f[0];}),p=m.filter(function(x){return !x.feito;}).length;return '<button type="button" data-ft-fr="'+f[0]+'" aria-pressed="'+(FTS.fr===f[0])+'">'+f[1]+' <small>'+p+(p!==m.length?'/'+m.length:'')+'</small></button>';}).join('')+'<button type="button" data-ft-fr="reg" aria-pressed="'+(FTS.fr==='reg')+'" title="Decisões já registradas, com produção, revisão e assinatura">Registradas <small>'+nreg+'</small></button>';
+  if(vp)vp.classList.toggle('ft-on',!!FTS.ab&&FTS.fr!=='reg');
   var q=nq(FTS.q),L=base.filter(function(x){return x.aba===FTS.fr&&(FTS.sit==='todos'||(FTS.sit==='pend'?!x.feito:x.feito))&&(!q||nq(x.cnj+' '+x.caso+' '+x.proposta+' '+x.precedente+' '+x.resp).indexOf(q)>=0);});
   var grupos={};L.forEach(function(x){(grupos[x.bloco]=grupos[x.bloco]||[]).push(x);});
   var linhas=Object.keys(grupos).map(function(b){var g=grupos[b];return '<tr class="ft-g"><td colspan="6">'+esc(b)+' <small>'+g.length+'</small></td></tr>'+g.map(ftLinha).join('');}).join('');
@@ -4253,7 +4256,7 @@ function ftPintar(MO){var box=$('#ft');if(!box)return;var F=S.ft;if(!MO||!F||!(F
     (FTS.ab?'<div class="ft-pes"><button type="button" class="ft-p'+(!FTS.pes?' on':'')+'" data-ft-pes=""><b>Todos</b><small>'+feitos+' de '+tot.length+'</small><i><u style="width:'+pc+'%"></u></i></button>'+pes+'</div>'+
     '<details class="ft-flx"><summary>Como fazer cada processo</summary><ol>'+flx+'</ol></details>'+
     '<div class="ft-bar"><span class="seg ft-fr">'+frs+'</span><span class="seg ft-sit"><button type="button" data-ft-sit="pend" aria-pressed="'+(FTS.sit==='pend')+'">Pendentes</button><button type="button" data-ft-sit="feito" aria-pressed="'+(FTS.sit==='feito')+'">Feitos</button><button type="button" data-ft-sit="todos" aria-pressed="'+(FTS.sit==='todos')+'">Todos</button></span><input type="search" class="ft-q" placeholder="Buscar processo, tema, precedente…" value="'+esc(FTS.q)+'"></div>'+
-    (L.length?'<div class="ft-tw"><table class="ft-t"><thead><tr><th>Processo</th><th>Caso e proposta</th><th>Fundamento</th><th>Responsável</th><th>Situação</th><th></th></tr></thead><tbody>'+linhas+'</tbody></table></div>':'<div class="empty">Nada '+(FTS.sit==='pend'?'pendente':'aqui')+' com esses filtros.</div>'):'');
+    (FTS.fr==='reg'?'':L.length?'<div class="ft-tw"><table class="ft-t"><thead><tr><th>Processo</th><th>Caso e proposta</th><th>Fundamento</th><th>Responsável</th><th>Situação</th><th></th></tr></thead><tbody>'+linhas+'</tbody></table></div>':'<div class="empty">Nada '+(FTS.sit==='pend'?'pendente':'aqui')+' com esses filtros.</div>'):'');
 }
 function ftLinha(x){var fz=x.frente==='mono'||x.frente==='outro'||x.frente==='previo'||x.frente==='tutela',pode=U.gestor||ftMeu(x);
   var acao=fz&&!x.feito&&pode?'<button type="button" class="b pri ft-reg" data-ft-reg="'+esc(x.cnj)+'" title="Depois de salvar a minuta no PJe: registra quem minutou e a data de hoje">Registrar minuta</button>':'';

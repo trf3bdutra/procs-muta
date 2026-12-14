@@ -44,4 +44,7 @@ test('página: faixa da força-tarefa no Controle de decisões', () => {
   assert.match(h, /function ftPintar\(MO\)/);
   assert.match(h, /S\.ft=d\.ft\|\|null/);
   assert.match(h, /#v-pauta:not\(\.mono\) #ft\{display:none!important\}/);
+  /* a página inteira vira a força-tarefa: a lista antiga só na aba Registradas */
+  assert.match(h, /#v-pauta\.mono\.ft-on \.pt-corpo/);
+  assert.match(h, /data-ft-fr=\\?"reg/);
 });
