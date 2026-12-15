@@ -103,6 +103,8 @@ test('matriz: linhas por processo agrupadas pela tarefa, checagens da ficha, Reg
   assert.match(m, /data-pmx-etq="5000002-22\.2026\.4\.03\.0000"/, 'ícone Minutado com a etiqueta');
   assert.match(m, /etiqueta &quot;José&quot; no PJe/, 'a etiqueta é o nome do minutador');
   assert.match(m, /colspan="15"/, 'o grupo ocupa as 15 colunas');
+  assert.match(m, /data-pmx-lin="50000011120264030000"/, 'clicar na linha expande a ficha');
+  assert.doesNotMatch(m, /class="pm-it pmx-r/, 'a linha da matriz não abre o prontuário');
   assert.match(m, /pmx-s ok"[^>]*title="Tempestividade: Tempestivo"/);
   assert.match(m, /pmx-s cr"[^>]*title="Preparo: Não recolhido"/);
   assert.match(m, /pmx-s na"[^>]*title="MPF: Não se aplica"/);

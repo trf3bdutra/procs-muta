@@ -4466,9 +4466,9 @@ function pmxLinha(x){var k=dg(x.cnj),r=PMR[k],pj=pmPje(x),meu=nq(x.servidor)===n
     pmxSv('<path d="M4 20h4l10-10-4-4L4 16z"/><path d="M14.5 6.5l3 3"/>'+(et==='incluida'||et==='ja-tinha'?'<path d="M15 19l2 2 4-4"/>':'<path d="M18 15v6M15 18h6"/>'))+'<small>'+esc(x.etapa==='Minutada'?(x.dataMinuta?br(x.dataMinuta).slice(0,5):'minutada'):x.etapa)+'</small></button>';
   var dest=h?'<span class="pmx-de" title="'+esc('Hipótese '+x.hip+' · '+h.t+' ('+h.b+')'+(x.certeza?' · certeza '+x.certeza:''))+'">'+x.hip+' · '+esc(h.t)+'</span>':'<span class="pmx-de vz">'+esc(x.destino||'sem destino')+'</span>';
   var tags=(x.preferencial?'<span class="pmx-tg pf">★ preferencial</span>':'')+(x.urgencia?'<span class="pmx-tg ur">urgente</span>':'')+(x.certeza?'<span class="pmx-tg ct '+nq(x.certeza).slice(0,2)+'">certeza '+esc(x.certeza.toLowerCase())+'</span>':'');
-  var linha='<tr class="pm-it pmx-r'+(sel?' sel':'')+(ab?' ab':'')+'" data-k="'+k+'" data-pm-cnj="'+esc(x.cnj)+'" title="Clique na linha para abrir o prontuário">'+
+  var linha='<tr class="pmx-r'+(sel?' sel':'')+(ab?' ab':'')+'" data-k="'+k+'" data-pmx-lin="'+k+'" aria-expanded="'+ab+'" title="'+(ab?'Clique para recolher a ficha':'Clique para abrir a ficha resumida')+'">'+
     '<td class="pmx-cx"><input type="checkbox" data-pmx-sel="'+k+'"'+(sel?' checked':'')+' aria-label="Selecionar '+esc(x.cnj)+'"></td>'+
-    '<td class="pmx-p"><button type="button" class="pm-cnj" data-pm-pro="'+esc(x.cnj)+'" title="Abrir o prontuário">'+esc(x.cnj)+'</button></td>'+
+    '<td class="pmx-p"><span class="pm-cnj">'+esc(x.cnj)+'</span></td>'+
     '<td class="pmx-cl" title="'+esc(x.classe||'')+'">'+esc(x.classe?siglaClasse(x.classe):'—')+'</td>'+
     '<td class="pmx-as"><b title="'+esc(x.materia||x.assunto||'')+'">'+esc(x.assunto||x.materia||'assunto não informado')+'</b><small>'+esc((r&&r.secao)||'')+tags+'</small></td>'+
     '<td class="pmx-tf"><b class="'+pj+'">'+esc(x.tarefa||'fora do acervo atual do PJe')+'</b>'+(x.desde?'<small>desde '+esc(br(x.desde))+(dias!=null?' · '+dias+' d':'')+'</small>':'')+'</td>'+
@@ -4537,6 +4537,8 @@ document.addEventListener('click',function(e){var t=e.target.closest&&e.target.c
     t.disabled=true;var c={},i=0;toast('HERO: etiquetando '+M.length+' processo(s) no PJe…');
     (function prox(){if(i>=M.length){t.disabled=false;toast('Etiqueta do minutador: '+[['incluida','posta'],['ja-tinha','já tinha'],['nao-existe','sem a etiqueta no PJe'],['falhou','recusada'],['erro','não feita']].filter(function(p){return c[p[0]];}).map(function(p){return c[p[0]]+' '+p[1];}).join(' · ')+'.');pmPintar(true);return;}
       var x=M[i++];pmEtq(x.cnj,pmxNome(x),x.tarefa,true).then(function(est){c[est||'erro']=(c[est||'erro']||0)+1;prox();});})();return;}});
+/* 15/12/2026, pedido do gestor: clicar na linha da matriz expande a ficha resumida (não abre o prontuário; o prontuário fica só no ▤) */
+document.addEventListener('click',function(e){var tr=e.target.closest&&e.target.closest('#lst tr[data-pmx-lin]');if(!tr||e.target.closest('button,a,input,select,textarea,label'))return;if(String(window.getSelection&&window.getSelection()||'').trim())return;var k=tr.getAttribute('data-pmx-lin');PMX.ab[k]=!PMX.ab[k];pmPintar(true);});
 document.addEventListener('change',function(e){var s=e.target.closest&&e.target.closest('#lst [data-pmx-sel]');if(!s)return;PMX.sel[s.getAttribute('data-pmx-sel')]=s.checked;pmPintar(true);});
 function pmPost(cnj,campos,ok){return api('/api/pauta?mono=1',{method:'POST',body:JSON.stringify({cnj:cnj,mono:true,campos:campos})}).then(function(){toast(ok);carregar(true);return true;})
   .catch(function(e){if(e.status===401){entrada();return false;}toast('Não gravou: '+(e.message||e.erro||'erro'));return false;});}
