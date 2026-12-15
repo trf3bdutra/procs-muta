@@ -3485,6 +3485,10 @@
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
     "sessoes": []
+   },
+   "controles": {
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -3687,7 +3691,9 @@
     "Monocrática - Prazo": "26/12/2026",
     "Monocrática - Observação": "Triagem adp-ap-2s AP3",
     "Monocrática - Atualizado por": "Bruno",
-    "Monocrática - Atualizado em": "2026-11-26"
+    "Monocrática - Atualizado em": "2026-11-26",
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -5146,7 +5152,9 @@
     "Monocrática - Prazo": "26/12/2026",
     "Monocrática - Observação": "Triagem adp-ap-2s AP3",
     "Monocrática - Atualizado por": "Bruno",
-    "Monocrática - Atualizado em": "2026-11-26"
+    "Monocrática - Atualizado em": "2026-11-26",
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -9906,6 +9914,10 @@
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
     "sessoes": []
+   },
+   "controles": {
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -10016,7 +10028,10 @@
     "Motivo da remarcação": "",
     "sessoes": []
    },
-   "controles": {}
+   "controles": {
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
+   }
   },
   {
    "processo": "0000599-38.2009.4.03.6002",
@@ -10846,7 +10861,10 @@
     "Motivo da remarcação": "",
     "sessoes": []
    },
-   "controles": {}
+   "controles": {
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
+   }
   },
   {
    "processo": "0000669-02.2025.4.03.6000",
@@ -11320,6 +11338,10 @@
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
     "sessoes": []
+   },
+   "controles": {
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -14655,7 +14677,10 @@
    "controles": {
     "Monocrática - Registrada em": "2026-11-25",
     "Monocrática - Atualizado por": "Bruno",
-    "Monocrática - Atualizado em": "2026-11-25"
+    "Monocrática - Atualizado em": "2026-11-25",
+    "Monocrática - Certeza": "Média",
+    "Monocrática - Etapa": "Triada",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -15768,7 +15793,9 @@
     "Monocrática - Prazo": "26/12/2026",
     "Monocrática - Observação": "Triagem adp-ap-2s AP3",
     "Monocrática - Atualizado por": "Bruno",
-    "Monocrática - Atualizado em": "2026-11-26"
+    "Monocrática - Atualizado em": "2026-11-26",
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -22787,7 +22814,9 @@
     "Monocrática - Prazo": "26/12/2026",
     "Monocrática - Observação": "Triagem adp-ap-2s T99",
     "Monocrática - Atualizado por": "Bruno",
-    "Monocrática - Atualizado em": "2026-11-26"
+    "Monocrática - Atualizado em": "2026-11-26",
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -23777,7 +23806,10 @@
     "Sensível - Próxima verificação": "",
     "Sensível - Próxima providência": "",
     "Sensível - Responsável": "",
-    "Sensível - Observação": ""
+    "Sensível - Observação": "",
+    "Monocrática - Certeza": "Alta",
+    "Monocrática - Etapa": "Triada",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -24018,6 +24050,10 @@
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
     "sessoes": []
+   },
+   "controles": {
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -25048,7 +25084,9 @@
     "Sensível - Próxima verificação": "",
     "Sensível - Próxima providência": "",
     "Sensível - Responsável": "",
-    "Sensível - Observação": ""
+    "Sensível - Observação": "",
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -27470,7 +27508,7 @@
     ]
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Monocrática",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -27507,6 +27545,11 @@
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
     "sessoes": []
+   },
+   "controles": {
+    "Monocrática - Origem": "migracao_15_12",
+    "Monocrática - Certeza": "Alta",
+    "Monocrática - Etapa": "Minutada"
    }
   },
   {
@@ -28539,7 +28582,9 @@
     "Sensível - Próxima verificação": "",
     "Sensível - Próxima providência": "",
     "Sensível - Responsável": "",
-    "Sensível - Observação": ""
+    "Sensível - Observação": "",
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -33826,6 +33871,10 @@
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
     "sessoes": []
+   },
+   "controles": {
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -35602,6 +35651,10 @@
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
     "sessoes": []
+   },
+   "controles": {
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -40574,7 +40627,9 @@
    "controles": {
     "Monocrática - Registrada em": "2026-11-25",
     "Monocrática - Atualizado por": "Bruno",
-    "Monocrática - Atualizado em": "2026-11-26"
+    "Monocrática - Atualizado em": "2026-11-26",
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -40914,7 +40969,10 @@
     "Sensível - Próxima verificação": "",
     "Sensível - Próxima providência": "",
     "Sensível - Responsável": "",
-    "Sensível - Observação": ""
+    "Sensível - Observação": "",
+    "Monocrática - Certeza": "Alta",
+    "Monocrática - Etapa": "Triada",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -41336,6 +41394,10 @@
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
     "sessoes": []
+   },
+   "controles": {
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -41675,7 +41737,10 @@
     "Sensível - Próxima verificação": "",
     "Sensível - Próxima providência": "",
     "Sensível - Responsável": "",
-    "Sensível - Observação": ""
+    "Sensível - Observação": "",
+    "Monocrática - Certeza": "Média",
+    "Monocrática - Etapa": "Triada",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -43071,6 +43136,10 @@
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
     "sessoes": []
+   },
+   "controles": {
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -45219,7 +45288,7 @@
     ]
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Monocrática",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -45256,6 +45325,11 @@
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
     "sessoes": []
+   },
+   "controles": {
+    "Monocrática - Origem": "migracao_15_12",
+    "Monocrática - Certeza": "Alta",
+    "Monocrática - Etapa": "Minutada"
    }
   },
   {
@@ -47098,6 +47172,10 @@
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
     "sessoes": []
+   },
+   "controles": {
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -49316,7 +49394,9 @@
     "Monocrática - Prazo": "26/12/2026",
     "Monocrática - Observação": "Triagem adp-ap-2s AP3",
     "Monocrática - Atualizado por": "Bruno",
-    "Monocrática - Atualizado em": "2026-11-26"
+    "Monocrática - Atualizado em": "2026-11-26",
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -49957,7 +50037,10 @@
     "Sensível - Próxima verificação": "",
     "Sensível - Próxima providência": "",
     "Sensível - Responsável": "",
-    "Sensível - Observação": ""
+    "Sensível - Observação": "",
+    "Monocrática - Certeza": "Alta",
+    "Monocrática - Etapa": "Triada",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -50399,7 +50482,10 @@
     "Sensível - Próxima verificação": "",
     "Sensível - Próxima providência": "",
     "Sensível - Responsável": "",
-    "Sensível - Observação": ""
+    "Sensível - Observação": "",
+    "Monocrática - Certeza": "Média",
+    "Monocrática - Etapa": "Triada",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -53793,7 +53879,9 @@
     "Sensível - Próxima verificação": "",
     "Sensível - Próxima providência": "",
     "Sensível - Responsável": "",
-    "Sensível - Observação": ""
+    "Sensível - Observação": "",
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -54705,7 +54793,10 @@
     "Sensível - Próxima verificação": "",
     "Sensível - Próxima providência": "",
     "Sensível - Responsável": "",
-    "Sensível - Observação": ""
+    "Sensível - Observação": "",
+    "Monocrática - Certeza": "Média",
+    "Monocrática - Etapa": "Triada",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -55844,7 +55935,9 @@
     "Sensível - Próxima verificação": "",
     "Sensível - Próxima providência": "",
     "Sensível - Responsável": "",
-    "Sensível - Observação": ""
+    "Sensível - Observação": "",
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -57235,7 +57328,9 @@
     "Monocrática - Atualizado por": "Wellington",
     "Monocrática - Atualizado em": "2026-12-02",
     "Monocrática - Origem da indicação": "Ex Officio",
-    "Monocrática - Registrada em": "2026-12-02"
+    "Monocrática - Registrada em": "2026-12-02",
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -57857,7 +57952,9 @@
     "Monocrática - Atualizado por": "Wellington",
     "Monocrática - Atualizado em": "2026-12-02",
     "Monocrática - Origem da indicação": "Ex Officio",
-    "Monocrática - Registrada em": "2026-12-02"
+    "Monocrática - Registrada em": "2026-12-02",
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -58869,7 +58966,9 @@
     "Monocrática - Atualizado por": "Wellington",
     "Monocrática - Atualizado em": "2026-12-02",
     "Monocrática - Origem da indicação": "Ex Officio",
-    "Monocrática - Registrada em": "2026-12-02"
+    "Monocrática - Registrada em": "2026-12-02",
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -60222,7 +60321,9 @@
    },
    "controles": {
     "Monocrática - Atualizado por": "Bruno",
-    "Monocrática - Atualizado em": "2026-11-21"
+    "Monocrática - Atualizado em": "2026-11-21",
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -60844,7 +60945,9 @@
    "controles": {
     "Monocrática - Registrada em": "2026-11-21",
     "Monocrática - Atualizado por": "Bruno",
-    "Monocrática - Atualizado em": "2026-11-26"
+    "Monocrática - Atualizado em": "2026-11-26",
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -61196,7 +61299,9 @@
    },
    "controles": {
     "Monocrática - Atualizado por": "Bruno",
-    "Monocrática - Atualizado em": "2026-11-21"
+    "Monocrática - Atualizado em": "2026-11-21",
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -61586,7 +61691,7 @@
     ]
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Monocrática",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -61623,6 +61728,11 @@
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
     "sessoes": []
+   },
+   "controles": {
+    "Monocrática - Origem": "migracao_15_12",
+    "Monocrática - Certeza": "Alta",
+    "Monocrática - Etapa": "Triada"
    }
   },
   {
@@ -62623,7 +62733,9 @@
    },
    "controles": {
     "Monocrática - Atualizado por": "Bruno",
-    "Monocrática - Atualizado em": "2026-11-21"
+    "Monocrática - Atualizado em": "2026-11-21",
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -63619,7 +63731,9 @@
    },
    "controles": {
     "Monocrática - Atualizado por": "Bruno",
-    "Monocrática - Atualizado em": "2026-11-21"
+    "Monocrática - Atualizado em": "2026-11-21",
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -64510,7 +64624,9 @@
    },
    "controles": {
     "Monocrática - Atualizado por": "Bruno",
-    "Monocrática - Atualizado em": "2026-11-21"
+    "Monocrática - Atualizado em": "2026-11-21",
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -66276,6 +66392,10 @@
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
     "sessoes": []
+   },
+   "controles": {
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -66550,7 +66670,9 @@
    },
    "controles": {
     "Monocrática - Atualizado por": "Bruno",
-    "Monocrática - Atualizado em": "2026-11-21"
+    "Monocrática - Atualizado em": "2026-11-21",
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -66899,7 +67021,10 @@
     "Motivo da remarcação": "",
     "sessoes": []
    },
-   "controles": {}
+   "controles": {
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
+   }
   },
   {
    "processo": "5000090-84.2026.4.03.0001",
@@ -67108,7 +67233,9 @@
     "Monocrática - Observação": "Triagem adp-mono-terminativas t13",
     "Monocrática - Atualizado por": "Wellington",
     "Monocrática - Atualizado em": "2026-12-02",
-    "Monocrática - Origem da indicação": "Ex Officio"
+    "Monocrática - Origem da indicação": "Ex Officio",
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -68068,6 +68195,10 @@
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
     "sessoes": []
+   },
+   "controles": {
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -69310,7 +69441,7 @@
     ]
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Monocrática",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -69347,6 +69478,11 @@
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
     "sessoes": []
+   },
+   "controles": {
+    "Monocrática - Origem": "migracao_15_12",
+    "Monocrática - Certeza": "Alta",
+    "Monocrática - Etapa": "Minutada"
    }
   },
   {
@@ -70252,7 +70388,9 @@
    "controles": {
     "Monocrática - Registrada em": "2026-11-25",
     "Monocrática - Atualizado por": "Bruno",
-    "Monocrática - Atualizado em": "2026-11-25"
+    "Monocrática - Atualizado em": "2026-11-25",
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -70592,7 +70730,9 @@
     "Sensível - Próxima verificação": "",
     "Sensível - Próxima providência": "",
     "Sensível - Responsável": "",
-    "Sensível - Observação": ""
+    "Sensível - Observação": "",
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -72744,6 +72884,10 @@
       "resultado": ""
      }
     ]
+   },
+   "controles": {
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -73139,7 +73283,9 @@
    },
    "controles": {
     "Monocrática - Atualizado por": "Bruno",
-    "Monocrática - Atualizado em": "2026-11-21"
+    "Monocrática - Atualizado em": "2026-11-21",
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -74109,6 +74255,10 @@
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
     "sessoes": []
+   },
+   "controles": {
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -74858,7 +75008,10 @@
     "Motivo da remarcação": "",
     "sessoes": []
    },
-   "controles": {}
+   "controles": {
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
+   }
   },
   {
    "processo": "5000140-52.2026.4.03.6002",
@@ -75209,7 +75362,9 @@
    },
    "controles": {
     "Monocrática - Atualizado por": "Bruno",
-    "Monocrática - Atualizado em": "2026-11-21"
+    "Monocrática - Atualizado em": "2026-11-21",
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -75709,7 +75864,9 @@
    },
    "controles": {
     "Monocrática - Atualizado por": "Bruno",
-    "Monocrática - Atualizado em": "2026-11-21"
+    "Monocrática - Atualizado em": "2026-11-21",
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -75814,7 +75971,7 @@
     ]
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Monocrática",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -75860,6 +76017,11 @@
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
     "sessoes": []
+   },
+   "controles": {
+    "Monocrática - Origem": "migracao_15_12",
+    "Monocrática - Certeza": "Média",
+    "Monocrática - Etapa": "Triada"
    }
   },
   {
@@ -76665,6 +76827,10 @@
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
     "sessoes": []
+   },
+   "controles": {
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -76787,7 +76953,10 @@
     "Motivo da remarcação": "",
     "sessoes": []
    },
-   "controles": {}
+   "controles": {
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
+   }
   },
   {
    "processo": "5000151-42.2026.4.03.0001",
@@ -77046,7 +77215,10 @@
     "Motivo da remarcação": "",
     "sessoes": []
    },
-   "controles": {}
+   "controles": {
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
+   }
   },
   {
    "processo": "5000155-90.2018.4.03.6005",
@@ -77657,7 +77829,9 @@
    },
    "controles": {
     "Monocrática - Atualizado por": "Bruno",
-    "Monocrática - Atualizado em": "2026-11-21"
+    "Monocrática - Atualizado em": "2026-11-21",
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -79559,7 +79733,7 @@
     ]
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Monocrática",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -79596,6 +79770,11 @@
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
     "sessoes": []
+   },
+   "controles": {
+    "Monocrática - Origem": "migracao_15_12",
+    "Monocrática - Certeza": "Média",
+    "Monocrática - Etapa": "Triada"
    }
   },
   {
@@ -81153,7 +81332,9 @@
     "Monocrática - Prazo": "21/12/2026",
     "Monocrática - Observação": "Coleção Monocrática · Alienação fiduciária (Lei 9.514/1997): consolidação, intimação e leilão · triagem adp-ai L02",
     "Monocrática - Atualizado por": "Bruno",
-    "Monocrática - Atualizado em": "2026-11-26"
+    "Monocrática - Atualizado em": "2026-11-26",
+    "Monocrática - Etapa": "Minutada",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -81459,7 +81640,9 @@
    },
    "controles": {
     "Monocrática - Atualizado por": "Bruno",
-    "Monocrática - Atualizado em": "2026-11-21"
+    "Monocrática - Atualizado em": "2026-11-21",
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -82102,7 +82285,9 @@
    },
    "controles": {
     "Monocrática - Atualizado por": "Bruno",
-    "Monocrática - Atualizado em": "2026-11-21"
+    "Monocrática - Atualizado em": "2026-11-21",
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -82946,7 +83131,10 @@
     "Motivo da remarcação": "",
     "sessoes": []
    },
-   "controles": {}
+   "controles": {
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
+   }
   },
   {
    "processo": "5000196-96.2023.4.03.6000",
@@ -83553,7 +83741,9 @@
    },
    "controles": {
     "Monocrática - Atualizado por": "Bruno",
-    "Monocrática - Atualizado em": "2026-11-21"
+    "Monocrática - Atualizado em": "2026-11-21",
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -84169,7 +84359,7 @@
     ]
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Monocrática",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -84206,6 +84396,11 @@
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
     "sessoes": []
+   },
+   "controles": {
+    "Monocrática - Origem": "migracao_15_12",
+    "Monocrática - Certeza": "Média",
+    "Monocrática - Etapa": "Triada"
    }
   },
   {
@@ -85324,7 +85519,9 @@
    "controles": {
     "Monocrática - Registrada em": "2026-11-19",
     "Monocrática - Atualizado por": "Wellington",
-    "Monocrática - Atualizado em": "2026-11-19"
+    "Monocrática - Atualizado em": "2026-11-19",
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -87219,7 +87416,9 @@
     "Monocrática - Prazo": "26/12/2026",
     "Monocrática - Observação": "Triagem adp-serie-prof-substituto S1",
     "Monocrática - Atualizado por": "Bruno",
-    "Monocrática - Atualizado em": "2026-11-26"
+    "Monocrática - Atualizado em": "2026-11-26",
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -87328,6 +87527,10 @@
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
     "sessoes": []
+   },
+   "controles": {
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -87637,7 +87840,9 @@
    },
    "controles": {
     "Monocrática - Atualizado por": "Bruno",
-    "Monocrática - Atualizado em": "2026-11-21"
+    "Monocrática - Atualizado em": "2026-11-21",
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -89672,7 +89877,9 @@
     "Sensível - Próxima verificação": "",
     "Sensível - Próxima providência": "",
     "Sensível - Responsável": "",
-    "Sensível - Observação": ""
+    "Sensível - Observação": "",
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -91500,7 +91707,9 @@
    },
    "controles": {
     "Monocrática - Atualizado por": "Bruno",
-    "Monocrática - Atualizado em": "2026-11-21"
+    "Monocrática - Atualizado em": "2026-11-21",
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -92268,7 +92477,9 @@
    },
    "controles": {
     "Monocrática - Atualizado por": "Bruno",
-    "Monocrática - Atualizado em": "2026-11-21"
+    "Monocrática - Atualizado em": "2026-11-21",
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -92969,7 +93180,9 @@
    },
    "controles": {
     "Monocrática - Atualizado por": "Bruno",
-    "Monocrática - Atualizado em": "2026-11-21"
+    "Monocrática - Atualizado em": "2026-11-21",
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -93628,7 +93841,9 @@
     "Monocrática - Prazo": "21/12/2026",
     "Monocrática - Observação": "Coleção Monocrática · Casos individuais (sem série) · triagem adp-ai L03",
     "Monocrática - Atualizado por": "Bruno",
-    "Monocrática - Atualizado em": "2026-11-26"
+    "Monocrática - Atualizado em": "2026-11-26",
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -94174,7 +94389,9 @@
    },
    "controles": {
     "Monocrática - Atualizado por": "Bruno",
-    "Monocrática - Atualizado em": "2026-11-21"
+    "Monocrática - Atualizado em": "2026-11-21",
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -94730,7 +94947,9 @@
    },
    "controles": {
     "Monocrática - Atualizado por": "Bruno",
-    "Monocrática - Atualizado em": "2026-11-21"
+    "Monocrática - Atualizado em": "2026-11-21",
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -95055,7 +95274,9 @@
    },
    "controles": {
     "Monocrática - Atualizado por": "Bruno",
-    "Monocrática - Atualizado em": "2026-11-21"
+    "Monocrática - Atualizado em": "2026-11-21",
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -95773,7 +95994,9 @@
    },
    "controles": {
     "Monocrática - Atualizado por": "Bruno",
-    "Monocrática - Atualizado em": "2026-11-21"
+    "Monocrática - Atualizado em": "2026-11-21",
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -96095,6 +96318,10 @@
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
     "sessoes": []
+   },
+   "controles": {
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -96832,6 +97059,10 @@
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
     "sessoes": []
+   },
+   "controles": {
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -97070,7 +97301,9 @@
    "controles": {
     "Monocrática - Registrada em": "2026-11-25",
     "Monocrática - Atualizado por": "Bruno",
-    "Monocrática - Atualizado em": "2026-11-25"
+    "Monocrática - Atualizado em": "2026-11-25",
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -97527,7 +97760,10 @@
     "Motivo da remarcação": "",
     "sessoes": []
    },
-   "controles": {}
+   "controles": {
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
+   }
   },
   {
    "processo": "5000307-75.2026.4.03.6000",
@@ -98672,6 +98908,10 @@
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
     "sessoes": []
+   },
+   "controles": {
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -99969,7 +100209,9 @@
    },
    "controles": {
     "Monocrática - Atualizado por": "Bruno",
-    "Monocrática - Atualizado em": "2026-11-21"
+    "Monocrática - Atualizado em": "2026-11-21",
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -101109,7 +101351,9 @@
     "Sensível - Próxima verificação": "",
     "Sensível - Próxima providência": "",
     "Sensível - Responsável": "",
-    "Sensível - Observação": ""
+    "Sensível - Observação": "",
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -101511,7 +101755,10 @@
     "Motivo da remarcação": "",
     "sessoes": []
    },
-   "controles": {}
+   "controles": {
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
+   }
   },
   {
    "processo": "5000350-28.2025.4.03.6006",
@@ -101911,7 +102158,9 @@
    },
    "controles": {
     "Monocrática - Atualizado por": "Bruno",
-    "Monocrática - Atualizado em": "2026-11-21"
+    "Monocrática - Atualizado em": "2026-11-21",
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -102428,6 +102677,10 @@
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
     "sessoes": []
+   },
+   "controles": {
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -103051,6 +103304,10 @@
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
     "sessoes": []
+   },
+   "controles": {
+    "Monocrática - Etapa": "Minutada",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -107321,7 +107578,9 @@
    },
    "controles": {
     "Monocrática - Atualizado por": "Bruno",
-    "Monocrática - Atualizado em": "2026-11-21"
+    "Monocrática - Atualizado em": "2026-11-21",
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -116534,7 +116793,10 @@
     "Sensível - Próxima verificação": "",
     "Sensível - Próxima providência": "",
     "Sensível - Responsável": "",
-    "Sensível - Observação": ""
+    "Sensível - Observação": "",
+    "Monocrática - Certeza": "Média",
+    "Monocrática - Etapa": "Triada",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -117105,7 +117367,10 @@
    "controles": {
     "Monocrática - Registrada em": "2026-11-25",
     "Monocrática - Atualizado por": "Bruno",
-    "Monocrática - Atualizado em": "2026-11-25"
+    "Monocrática - Atualizado em": "2026-11-25",
+    "Monocrática - Certeza": "Alta",
+    "Monocrática - Etapa": "Triada",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -117376,7 +117641,9 @@
    "controles": {
     "Monocrática - Registrada em": "2026-11-25",
     "Monocrática - Atualizado por": "Bruno",
-    "Monocrática - Atualizado em": "2026-11-25"
+    "Monocrática - Atualizado em": "2026-11-25",
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -120913,7 +121180,9 @@
    "controles": {
     "Monocrática - Registrada em": "2026-11-21",
     "Monocrática - Atualizado por": "Bruno",
-    "Monocrática - Atualizado em": "2026-11-26"
+    "Monocrática - Atualizado em": "2026-11-26",
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -121525,7 +121794,10 @@
     "Motivo da remarcação": "",
     "sessoes": []
    },
-   "controles": {}
+   "controles": {
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
+   }
   },
   {
    "processo": "5000536-22.2023.4.03.6006",
@@ -124008,7 +124280,10 @@
     "Sensível - Próxima verificação": "",
     "Sensível - Próxima providência": "",
     "Sensível - Responsável": "",
-    "Sensível - Observação": ""
+    "Sensível - Observação": "",
+    "Monocrática - Certeza": "Alta",
+    "Monocrática - Etapa": "Triada",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -124492,7 +124767,7 @@
     ]
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Monocrática",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -124529,6 +124804,11 @@
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
     "sessoes": []
+   },
+   "controles": {
+    "Monocrática - Origem": "migracao_15_12",
+    "Monocrática - Certeza": "Média",
+    "Monocrática - Etapa": "Triada"
    }
   },
   {
@@ -126799,7 +127079,9 @@
     "Monocrática - Prazo": "21/12/2026",
     "Monocrática - Observação": "Coleção Monocrática · Segurança cumprida pelo INSS · triagem adp-serie-incapacidade-ms I1",
     "Monocrática - Atualizado por": "Bruno",
-    "Monocrática - Atualizado em": "2026-11-26"
+    "Monocrática - Atualizado em": "2026-11-26",
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -129426,7 +129708,9 @@
    "controles": {
     "Monocrática - Registrada em": "2026-11-25",
     "Monocrática - Atualizado por": "Bruno",
-    "Monocrática - Atualizado em": "2026-11-25"
+    "Monocrática - Atualizado em": "2026-11-25",
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -130377,7 +130661,10 @@
     "Sensível - Próxima verificação": "",
     "Sensível - Próxima providência": "",
     "Sensível - Responsável": "",
-    "Sensível - Observação": ""
+    "Sensível - Observação": "",
+    "Monocrática - Certeza": "Alta",
+    "Monocrática - Etapa": "Triada",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -130744,7 +131031,9 @@
    "controles": {
     "Monocrática - Registrada em": "2026-11-25",
     "Monocrática - Atualizado por": "Bruno",
-    "Monocrática - Atualizado em": "2026-11-25"
+    "Monocrática - Atualizado em": "2026-11-25",
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -133786,7 +134075,9 @@
    "controles": {
     "Monocrática - Registrada em": "2026-11-25",
     "Monocrática - Atualizado por": "Bruno",
-    "Monocrática - Atualizado em": "2026-11-25"
+    "Monocrática - Atualizado em": "2026-11-25",
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -134347,7 +134638,9 @@
     "Sensível - Próxima verificação": "",
     "Sensível - Próxima providência": "",
     "Sensível - Responsável": "",
-    "Sensível - Observação": ""
+    "Sensível - Observação": "",
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -137575,7 +137868,10 @@
     "Sensível - Próxima verificação": "",
     "Sensível - Próxima providência": "",
     "Sensível - Responsável": "",
-    "Sensível - Observação": ""
+    "Sensível - Observação": "",
+    "Monocrática - Certeza": "Média",
+    "Monocrática - Etapa": "Triada",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -138536,7 +138832,7 @@
     ]
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Monocrática",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -138573,6 +138869,11 @@
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
     "sessoes": []
+   },
+   "controles": {
+    "Monocrática - Origem": "migracao_15_12",
+    "Monocrática - Certeza": "Média",
+    "Monocrática - Etapa": "Triada"
    }
   },
   {
@@ -138963,7 +139264,7 @@
     ]
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Monocrática",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -139000,6 +139301,11 @@
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
     "sessoes": []
+   },
+   "controles": {
+    "Monocrática - Origem": "migracao_15_12",
+    "Monocrática - Certeza": "Média",
+    "Monocrática - Etapa": "Triada"
    }
   },
   {
@@ -140273,7 +140579,10 @@
     "Sensível - Próxima verificação": "",
     "Sensível - Próxima providência": "",
     "Sensível - Responsável": "",
-    "Sensível - Observação": ""
+    "Sensível - Observação": "",
+    "Monocrática - Certeza": "Média",
+    "Monocrática - Etapa": "Triada",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -142316,7 +142625,9 @@
     "Monocrática - Prazo": "2026-10-30",
     "Monocrática - Atualizado por": "Bruno",
     "Monocrática - Atualizado em": "2026-12-12",
-    "Monocrática - Origem da indicação": "Ex Officio"
+    "Monocrática - Origem da indicação": "Ex Officio",
+    "Monocrática - Etapa": "Minutada",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -144300,7 +144611,9 @@
     "Monocrática - Prazo": "21/12/2026",
     "Monocrática - Observação": "Coleção Monocrática · Segurança cumprida pelo INSS · triagem adp-serie-incapacidade-ms I1",
     "Monocrática - Atualizado por": "Bruno",
-    "Monocrática - Atualizado em": "2026-11-26"
+    "Monocrática - Atualizado em": "2026-11-26",
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -144816,6 +145129,10 @@
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
     "sessoes": []
+   },
+   "controles": {
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -146930,7 +147247,9 @@
     "Monocrática - Prazo": "21/12/2026",
     "Monocrática - Observação": "Coleção Monocrática · Remessa necessária · Monocrática de desprovimento (artigo 932 do CPC) · triagem adp-remessas RM1",
     "Monocrática - Atualizado por": "Bruno",
-    "Monocrática - Atualizado em": "2026-11-26"
+    "Monocrática - Atualizado em": "2026-11-26",
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -149704,7 +150023,10 @@
     "Motivo da remarcação": "",
     "sessoes": []
    },
-   "controles": {}
+   "controles": {
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
+   }
   },
   {
    "processo": "5000765-50.2026.4.03.0000",
@@ -149956,7 +150278,9 @@
    },
    "controles": {
     "Monocrática - Atualizado por": "Bruno",
-    "Monocrática - Atualizado em": "2026-11-21"
+    "Monocrática - Atualizado em": "2026-11-21",
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -150181,7 +150505,10 @@
     "Motivo da remarcação": "",
     "sessoes": []
    },
-   "controles": {}
+   "controles": {
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
+   }
   },
   {
    "processo": "5000774-49.2020.4.03.6005",
@@ -152354,7 +152681,9 @@
     "Monocrática - Prazo": "26/12/2026",
     "Monocrática - Observação": "Triagem adp-ap-2s T19",
     "Monocrática - Atualizado por": "Bruno",
-    "Monocrática - Atualizado em": "2026-11-26"
+    "Monocrática - Atualizado em": "2026-11-26",
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -152677,7 +153006,10 @@
     "Motivo da remarcação": "",
     "sessoes": []
    },
-   "controles": {}
+   "controles": {
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
+   }
   },
   {
    "processo": "5000803-03.2023.4.03.6003",
@@ -153016,7 +153348,10 @@
     "Sensível - Próxima verificação": "",
     "Sensível - Próxima providência": "",
     "Sensível - Responsável": "",
-    "Sensível - Observação": ""
+    "Sensível - Observação": "",
+    "Monocrática - Certeza": "Alta",
+    "Monocrática - Etapa": "Triada",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -154112,7 +154447,9 @@
    "controles": {
     "Monocrática - Registrada em": "2026-11-23",
     "Monocrática - Atualizado por": "Wellington",
-    "Monocrática - Atualizado em": "2026-11-23"
+    "Monocrática - Atualizado em": "2026-11-23",
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -155589,7 +155926,10 @@
     "Motivo da remarcação": "",
     "sessoes": []
    },
-   "controles": {}
+   "controles": {
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
+   }
   },
   {
    "processo": "5000827-85.2024.4.03.6006",
@@ -155944,7 +156284,10 @@
    "controles": {
     "Monocrática - Registrada em": "2026-11-25",
     "Monocrática - Atualizado por": "Bruno",
-    "Monocrática - Atualizado em": "2026-11-25"
+    "Monocrática - Atualizado em": "2026-11-25",
+    "Monocrática - Certeza": "Média",
+    "Monocrática - Etapa": "Triada",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -156144,7 +156487,9 @@
     "Sensível - Responsável": "",
     "Sensível - Observação": "",
     "Monocrática - Atualizado por": "Wellington",
-    "Monocrática - Atualizado em": "2026-11-24"
+    "Monocrática - Atualizado em": "2026-11-24",
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -156545,7 +156890,9 @@
     "Sensível - Observação": "",
     "Monocrática - Atualizado por": "Wellington",
     "Monocrática - Atualizado em": "2026-12-02",
-    "Monocrática - Origem da indicação": "Ex Officio"
+    "Monocrática - Origem da indicação": "Ex Officio",
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -157929,7 +158276,9 @@
     "Sensível - Responsável": "",
     "Sensível - Observação": "",
     "Monocrática - Atualizado por": "Wellington",
-    "Monocrática - Atualizado em": "2026-11-26"
+    "Monocrática - Atualizado em": "2026-11-26",
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -158242,7 +158591,9 @@
     "Monocrática - Prazo": "21/12/2026",
     "Monocrática - Observação": "Coleção Monocrática · Revisão da vida toda · triagem adp-ap-3s AP1",
     "Monocrática - Atualizado por": "Bruno",
-    "Monocrática - Atualizado em": "2026-11-26"
+    "Monocrática - Atualizado em": "2026-11-26",
+    "Monocrática - Etapa": "Minutada",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -159191,7 +159542,9 @@
     "Sensível - Responsável": "",
     "Sensível - Observação": "",
     "Monocrática - Atualizado por": "Wellington",
-    "Monocrática - Atualizado em": "2026-11-26"
+    "Monocrática - Atualizado em": "2026-11-26",
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -159910,7 +160263,9 @@
     "Sensível - Responsável": "",
     "Sensível - Observação": "",
     "Monocrática - Atualizado por": "Wellington",
-    "Monocrática - Atualizado em": "2026-11-27"
+    "Monocrática - Atualizado em": "2026-11-27",
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -161177,7 +161532,9 @@
     "Sensível - Responsável": "",
     "Sensível - Observação": "",
     "Monocrática - Atualizado por": "Wellington",
-    "Monocrática - Atualizado em": "2026-11-27"
+    "Monocrática - Atualizado em": "2026-11-27",
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -161503,7 +161860,9 @@
     "Sensível - Responsável": "",
     "Sensível - Observação": "",
     "Monocrática - Atualizado por": "Wellington",
-    "Monocrática - Atualizado em": "2026-11-27"
+    "Monocrática - Atualizado em": "2026-11-27",
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -164523,7 +164882,7 @@
     ]
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Monocrática",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -164560,6 +164919,11 @@
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
     "sessoes": []
+   },
+   "controles": {
+    "Monocrática - Origem": "migracao_15_12",
+    "Monocrática - Certeza": "Média",
+    "Monocrática - Etapa": "Triada"
    }
   },
   {
@@ -165139,7 +165503,7 @@
     ]
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Monocrática",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -165176,6 +165540,11 @@
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
     "sessoes": []
+   },
+   "controles": {
+    "Monocrática - Origem": "migracao_15_12",
+    "Monocrática - Certeza": "Média",
+    "Monocrática - Etapa": "Triada"
    }
   },
   {
@@ -165304,7 +165673,7 @@
     ]
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Monocrática",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -165341,6 +165710,11 @@
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
     "sessoes": []
+   },
+   "controles": {
+    "Monocrática - Origem": "migracao_15_12",
+    "Monocrática - Certeza": "Média",
+    "Monocrática - Etapa": "Triada"
    }
   },
   {
@@ -165569,7 +165943,10 @@
     "Motivo da remarcação": "",
     "sessoes": []
    },
-   "controles": {}
+   "controles": {
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
+   }
   },
   {
    "processo": "5000925-20.2026.4.03.6000",
@@ -167537,7 +167914,7 @@
     ]
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Monocrática",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -167574,6 +167951,11 @@
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
     "sessoes": []
+   },
+   "controles": {
+    "Monocrática - Origem": "migracao_15_12",
+    "Monocrática - Certeza": "Alta",
+    "Monocrática - Etapa": "Apta para minutar"
    }
   },
   {
@@ -168121,7 +168503,7 @@
     ]
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Monocrática",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -168158,6 +168540,11 @@
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
     "sessoes": []
+   },
+   "controles": {
+    "Monocrática - Origem": "migracao_15_12",
+    "Monocrática - Certeza": "Alta",
+    "Monocrática - Etapa": "Apta para minutar"
    }
   },
   {
@@ -168998,7 +169385,9 @@
     "Monocrática - Prazo": "21/12/2026",
     "Monocrática - Observação": "Coleção Monocrática · Remessa necessária · Monocrática de desprovimento (artigo 932 do CPC) · triagem adp-remessas RM1",
     "Monocrática - Atualizado por": "Bruno",
-    "Monocrática - Atualizado em": "2026-11-26"
+    "Monocrática - Atualizado em": "2026-11-26",
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -170355,6 +170744,10 @@
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
     "sessoes": []
+   },
+   "controles": {
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -171275,6 +171668,10 @@
       "resultado": ""
      }
     ]
+   },
+   "controles": {
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -174787,7 +175184,9 @@
    "controles": {
     "Monocrática - Registrada em": "2026-11-25",
     "Monocrática - Atualizado por": "Bruno",
-    "Monocrática - Atualizado em": "2026-11-25"
+    "Monocrática - Atualizado em": "2026-11-25",
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -175518,7 +175917,9 @@
    "controles": {
     "Monocrática - Registrada em": "2026-11-25",
     "Monocrática - Atualizado por": "Bruno",
-    "Monocrática - Atualizado em": "2026-11-25"
+    "Monocrática - Atualizado em": "2026-11-25",
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -178977,7 +179378,9 @@
     "Monocrática - Prazo": "21/12/2026",
     "Monocrática - Observação": "Coleção Monocrática · Casos individuais (sem série) · triagem adp-serie-pares C1",
     "Monocrática - Atualizado por": "Bruno",
-    "Monocrática - Atualizado em": "2026-11-26"
+    "Monocrática - Atualizado em": "2026-11-26",
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -179569,7 +179972,9 @@
     "Monocrática - Prazo": "26/12/2026",
     "Monocrática - Observação": "Triagem adp-ap-2s AP3",
     "Monocrática - Atualizado por": "Bruno",
-    "Monocrática - Atualizado em": "2026-11-26"
+    "Monocrática - Atualizado em": "2026-11-26",
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -182764,7 +183169,7 @@
     ]
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Monocrática",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -182801,6 +183206,11 @@
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
     "sessoes": []
+   },
+   "controles": {
+    "Monocrática - Origem": "migracao_15_12",
+    "Monocrática - Certeza": "Alta",
+    "Monocrática - Etapa": "Minutada"
    }
   },
   {
@@ -184061,7 +184471,9 @@
     "Sensível - Próxima verificação": "",
     "Sensível - Próxima providência": "",
     "Sensível - Responsável": "",
-    "Sensível - Observação": ""
+    "Sensível - Observação": "",
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -189742,6 +190154,10 @@
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
     "sessoes": []
+   },
+   "controles": {
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -191474,7 +191890,7 @@
     ]
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Monocrática",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -191520,6 +191936,11 @@
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
     "sessoes": []
+   },
+   "controles": {
+    "Monocrática - Origem": "migracao_15_12",
+    "Monocrática - Certeza": "Alta",
+    "Monocrática - Etapa": "Triada"
    }
   },
   {
@@ -191716,6 +192137,10 @@
      }
     ],
     "sessoes": []
+   },
+   "controles": {
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -194805,7 +195230,7 @@
     ]
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Monocrática",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -194842,6 +195267,11 @@
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
     "sessoes": []
+   },
+   "controles": {
+    "Monocrática - Origem": "migracao_15_12",
+    "Monocrática - Certeza": "Média",
+    "Monocrática - Etapa": "Triada"
    }
   },
   {
@@ -195562,7 +195992,10 @@
     "Motivo da remarcação": "",
     "sessoes": []
    },
-   "controles": {}
+   "controles": {
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
+   }
   },
   {
    "processo": "5001585-42.2025.4.03.6002",
@@ -198248,7 +198681,10 @@
     "Motivo da remarcação": "",
     "sessoes": []
    },
-   "controles": {}
+   "controles": {
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
+   }
   },
   {
    "processo": "5001672-32.2024.4.03.6002",
@@ -199456,7 +199892,10 @@
    "controles": {
     "Monocrática - Registrada em": "2026-11-25",
     "Monocrática - Atualizado por": "Bruno",
-    "Monocrática - Atualizado em": "2026-11-25"
+    "Monocrática - Atualizado em": "2026-11-25",
+    "Monocrática - Certeza": "Baixa",
+    "Monocrática - Etapa": "Triada",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -199590,7 +200029,10 @@
    "controles": {
     "Monocrática - Registrada em": "2026-11-25",
     "Monocrática - Atualizado por": "Bruno",
-    "Monocrática - Atualizado em": "2026-11-25"
+    "Monocrática - Atualizado em": "2026-11-25",
+    "Monocrática - Certeza": "Baixa",
+    "Monocrática - Etapa": "Triada",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -201353,7 +201795,10 @@
     "Motivo da remarcação": "",
     "sessoes": []
    },
-   "controles": {}
+   "controles": {
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
+   }
   },
   {
    "processo": "5001751-79.2022.4.03.6002",
@@ -203170,7 +203615,9 @@
     "Sensível - Próxima verificação": "",
     "Sensível - Próxima providência": "",
     "Sensível - Responsável": "",
-    "Sensível - Observação": ""
+    "Sensível - Observação": "",
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -203498,7 +203945,7 @@
     ]
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Monocrática",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -203535,6 +203982,11 @@
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
     "sessoes": []
+   },
+   "controles": {
+    "Monocrática - Origem": "migracao_15_12",
+    "Monocrática - Certeza": "Média",
+    "Monocrática - Etapa": "Triada"
    }
   },
   {
@@ -206304,6 +206756,10 @@
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
     "sessoes": []
+   },
+   "controles": {
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -207431,7 +207887,10 @@
     "Sensível - Próxima verificação": "",
     "Sensível - Próxima providência": "",
     "Sensível - Responsável": "",
-    "Sensível - Observação": ""
+    "Sensível - Observação": "",
+    "Monocrática - Certeza": "Alta",
+    "Monocrática - Etapa": "Triada",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -207653,6 +208112,10 @@
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
     "sessoes": []
+   },
+   "controles": {
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -208687,7 +209150,9 @@
    },
    "controles": {
     "Monocrática - Atualizado por": "Bruno",
-    "Monocrática - Atualizado em": "2026-11-21"
+    "Monocrática - Atualizado em": "2026-11-21",
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -209218,7 +209683,10 @@
     "Sensível - Próxima verificação": "",
     "Sensível - Próxima providência": "",
     "Sensível - Responsável": "",
-    "Sensível - Observação": ""
+    "Sensível - Observação": "",
+    "Monocrática - Certeza": "Alta",
+    "Monocrática - Etapa": "Triada",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -209925,7 +210393,9 @@
    "controles": {
     "Monocrática - Registrada em": "2026-11-25",
     "Monocrática - Atualizado por": "Bruno",
-    "Monocrática - Atualizado em": "2026-11-25"
+    "Monocrática - Atualizado em": "2026-11-25",
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -213032,7 +213502,9 @@
     "Monocrática - Prazo": "21/12/2026",
     "Monocrática - Observação": "Coleção Monocrática · Remessa necessária · Monocrática de desprovimento (artigo 932 do CPC) · triagem adp-remessas RM1",
     "Monocrática - Atualizado por": "Bruno",
-    "Monocrática - Atualizado em": "2026-11-26"
+    "Monocrática - Atualizado em": "2026-11-26",
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -215114,7 +215586,9 @@
    "controles": {
     "Monocrática - Registrada em": "2026-11-25",
     "Monocrática - Atualizado por": "Bruno",
-    "Monocrática - Atualizado em": "2026-11-25"
+    "Monocrática - Atualizado em": "2026-11-25",
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -215235,7 +215709,10 @@
     "Motivo da remarcação": "",
     "sessoes": []
    },
-   "controles": {}
+   "controles": {
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
+   }
   },
   {
    "processo": "5002082-81.2024.4.03.6005",
@@ -215478,7 +215955,9 @@
    "controles": {
     "Monocrática - Registrada em": "2026-11-25",
     "Monocrática - Atualizado por": "Bruno",
-    "Monocrática - Atualizado em": "2026-11-27"
+    "Monocrática - Atualizado em": "2026-11-27",
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -216023,6 +216502,10 @@
       "resultado": ""
      }
     ]
+   },
+   "controles": {
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -216524,6 +217007,10 @@
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
     "sessoes": []
+   },
+   "controles": {
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -216852,7 +217339,9 @@
     "Sensível - Próxima verificação": "",
     "Sensível - Próxima providência": "",
     "Sensível - Responsável": "",
-    "Sensível - Observação": ""
+    "Sensível - Observação": "",
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -218077,7 +218566,10 @@
     "Sensível - Próxima verificação": "",
     "Sensível - Próxima providência": "",
     "Sensível - Responsável": "",
-    "Sensível - Observação": ""
+    "Sensível - Observação": "",
+    "Monocrática - Certeza": "Alta",
+    "Monocrática - Etapa": "Triada",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -219464,7 +219956,7 @@
     ]
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Monocrática",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -219501,6 +219993,11 @@
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
     "sessoes": []
+   },
+   "controles": {
+    "Monocrática - Origem": "migracao_15_12",
+    "Monocrática - Certeza": "Alta",
+    "Monocrática - Etapa": "Apta para minutar"
    }
   },
   {
@@ -219868,7 +220365,9 @@
     "Sensível - Próxima verificação": "",
     "Sensível - Próxima providência": "",
     "Sensível - Responsável": "",
-    "Sensível - Observação": ""
+    "Sensível - Observação": "",
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -220746,7 +221245,7 @@
     ]
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Monocrática",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -220783,6 +221282,11 @@
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
     "sessoes": []
+   },
+   "controles": {
+    "Monocrática - Origem": "migracao_15_12",
+    "Monocrática - Certeza": "Alta",
+    "Monocrática - Etapa": "Apta para minutar"
    }
   },
   {
@@ -221917,7 +222421,10 @@
     "Sensível - Próxima verificação": "",
     "Sensível - Próxima providência": "",
     "Sensível - Responsável": "",
-    "Sensível - Observação": ""
+    "Sensível - Observação": "",
+    "Monocrática - Certeza": "Alta",
+    "Monocrática - Etapa": "Triada",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -222508,7 +223015,7 @@
     ]
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Monocrática",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -222554,6 +223061,11 @@
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
     "sessoes": []
+   },
+   "controles": {
+    "Monocrática - Origem": "migracao_15_12",
+    "Monocrática - Certeza": "Média",
+    "Monocrática - Etapa": "Triada"
    }
   },
   {
@@ -223035,6 +223547,10 @@
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
     "sessoes": []
+   },
+   "controles": {
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -225564,7 +226080,10 @@
    "controles": {
     "Monocrática - Registrada em": "2026-11-25",
     "Monocrática - Atualizado por": "Bruno",
-    "Monocrática - Atualizado em": "2026-11-25"
+    "Monocrática - Atualizado em": "2026-11-25",
+    "Monocrática - Certeza": "Média",
+    "Monocrática - Etapa": "Triada",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -229057,6 +229576,10 @@
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
     "sessoes": []
+   },
+   "controles": {
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -229168,7 +229691,7 @@
     ]
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Monocrática",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -229205,6 +229728,11 @@
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
     "sessoes": []
+   },
+   "controles": {
+    "Monocrática - Origem": "migracao_15_12",
+    "Monocrática - Certeza": "Alta",
+    "Monocrática - Etapa": "Apta para minutar"
    }
   },
   {
@@ -230714,7 +231242,9 @@
     "Monocrática - Prazo": "21/12/2026",
     "Monocrática - Observação": "Coleção Monocrática · Casos individuais (sem série) · triagem adp-serie-prof-substituto S1",
     "Monocrática - Atualizado por": "Bruno",
-    "Monocrática - Atualizado em": "2026-11-26"
+    "Monocrática - Atualizado em": "2026-11-26",
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -231384,6 +231914,10 @@
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
     "sessoes": []
+   },
+   "controles": {
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -233436,7 +233970,10 @@
     "Sensível - Próxima verificação": "",
     "Sensível - Próxima providência": "",
     "Sensível - Responsável": "",
-    "Sensível - Observação": ""
+    "Sensível - Observação": "",
+    "Monocrática - Certeza": "Média",
+    "Monocrática - Etapa": "Triada",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -234731,7 +235268,9 @@
    "controles": {
     "Monocrática - Registrada em": "2026-11-21",
     "Monocrática - Atualizado por": "Bruno",
-    "Monocrática - Atualizado em": "2026-11-26"
+    "Monocrática - Atualizado em": "2026-11-26",
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -236401,7 +236940,10 @@
     "Sensível - Próxima verificação": "",
     "Sensível - Próxima providência": "",
     "Sensível - Responsável": "",
-    "Sensível - Observação": ""
+    "Sensível - Observação": "",
+    "Monocrática - Certeza": "Alta",
+    "Monocrática - Etapa": "Triada",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -237401,7 +237943,10 @@
     "Sensível - Próxima verificação": "",
     "Sensível - Próxima providência": "",
     "Sensível - Responsável": "",
-    "Sensível - Observação": ""
+    "Sensível - Observação": "",
+    "Monocrática - Certeza": "Alta",
+    "Monocrática - Etapa": "Triada",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -238334,7 +238879,7 @@
     ]
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Monocrática",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -238371,6 +238916,11 @@
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
     "sessoes": []
+   },
+   "controles": {
+    "Monocrática - Origem": "migracao_15_12",
+    "Monocrática - Certeza": "Alta",
+    "Monocrática - Etapa": "Apta para minutar"
    }
   },
   {
@@ -239331,7 +239881,9 @@
    "controles": {
     "Monocrática - Registrada em": "2026-11-21",
     "Monocrática - Atualizado por": "Bruno",
-    "Monocrática - Atualizado em": "2026-11-26"
+    "Monocrática - Atualizado em": "2026-11-26",
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -240495,7 +241047,10 @@
     "Sensível - Próxima verificação": "",
     "Sensível - Próxima providência": "",
     "Sensível - Responsável": "",
-    "Sensível - Observação": ""
+    "Sensível - Observação": "",
+    "Monocrática - Certeza": "Alta",
+    "Monocrática - Etapa": "Triada",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -240653,7 +241208,7 @@
     ]
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Monocrática",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -240690,6 +241245,11 @@
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
     "sessoes": []
+   },
+   "controles": {
+    "Monocrática - Origem": "migracao_15_12",
+    "Monocrática - Certeza": "Média",
+    "Monocrática - Etapa": "Triada"
    }
   },
   {
@@ -241992,7 +242552,9 @@
     "Sensível - Próxima verificação": "",
     "Sensível - Próxima providência": "",
     "Sensível - Responsável": "",
-    "Sensível - Observação": ""
+    "Sensível - Observação": "",
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -244415,7 +244977,9 @@
    "controles": {
     "Monocrática - Registrada em": "2026-11-25",
     "Monocrática - Atualizado por": "Bruno",
-    "Monocrática - Atualizado em": "2026-11-25"
+    "Monocrática - Atualizado em": "2026-11-25",
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -247763,7 +248327,9 @@
     "Monocrática - Prazo": "21/12/2026",
     "Monocrática - Observação": "Coleção Monocrática · Revisão da vida toda · triagem adp-ap-3s AP1",
     "Monocrática - Atualizado por": "Bruno",
-    "Monocrática - Atualizado em": "2026-11-26"
+    "Monocrática - Atualizado em": "2026-11-26",
+    "Monocrática - Etapa": "Minutada",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -248755,7 +249321,9 @@
    },
    "controles": {
     "Monocrática - Atualizado por": "Bruno",
-    "Monocrática - Atualizado em": "2026-11-21"
+    "Monocrática - Atualizado em": "2026-11-21",
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -250973,7 +251541,9 @@
     "Monocrática - Prazo": "2026-12-17",
     "Monocrática - Atualizado por": "Bruno",
     "Monocrática - Atualizado em": "2026-11-26",
-    "Monocrática - Observação": "Destino ajustado pela triagem em 26/11/2026: conferência antes do julgamento"
+    "Monocrática - Observação": "Destino ajustado pela triagem em 26/11/2026: conferência antes do julgamento",
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -251878,6 +252448,10 @@
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
     "sessoes": []
+   },
+   "controles": {
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -254199,7 +254773,7 @@
     ]
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Monocrática",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -254236,6 +254810,11 @@
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
     "sessoes": []
+   },
+   "controles": {
+    "Monocrática - Origem": "migracao_15_12",
+    "Monocrática - Certeza": "Alta",
+    "Monocrática - Etapa": "Minutada"
    }
   },
   {
@@ -254567,7 +255146,9 @@
    },
    "controles": {
     "Monocrática - Atualizado por": "Bruno",
-    "Monocrática - Atualizado em": "2026-11-21"
+    "Monocrática - Atualizado em": "2026-11-21",
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -255588,6 +256169,10 @@
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
     "sessoes": []
+   },
+   "controles": {
+    "Monocrática - Etapa": "Minutada",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -256238,7 +256823,9 @@
     "Monocrática - Prazo": "21/12/2026",
     "Monocrática - Observação": "Coleção Monocrática · Salário-educação: titular de cartório (pessoa física) · triagem adp-remessas RA12",
     "Monocrática - Atualizado por": "Bruno",
-    "Monocrática - Atualizado em": "2026-11-26"
+    "Monocrática - Atualizado em": "2026-11-26",
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -257364,7 +257951,9 @@
    },
    "controles": {
     "Monocrática - Atualizado por": "Bruno",
-    "Monocrática - Atualizado em": "2026-11-21"
+    "Monocrática - Atualizado em": "2026-11-21",
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -259055,7 +259644,10 @@
     "Sensível - Próxima verificação": "",
     "Sensível - Próxima providência": "",
     "Sensível - Responsável": "",
-    "Sensível - Observação": ""
+    "Sensível - Observação": "",
+    "Monocrática - Certeza": "Média",
+    "Monocrática - Etapa": "Triada",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -260928,7 +261520,9 @@
    "controles": {
     "Monocrática - Registrada em": "2026-11-25",
     "Monocrática - Atualizado por": "Bruno",
-    "Monocrática - Atualizado em": "2026-11-25"
+    "Monocrática - Atualizado em": "2026-11-25",
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -261466,7 +262060,7 @@
     ]
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Monocrática",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -261503,6 +262097,11 @@
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
     "sessoes": []
+   },
+   "controles": {
+    "Monocrática - Origem": "migracao_15_12",
+    "Monocrática - Certeza": "Média",
+    "Monocrática - Etapa": "Triada"
    }
   },
   {
@@ -261982,6 +262581,10 @@
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
     "sessoes": []
+   },
+   "controles": {
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -265200,7 +265803,9 @@
     "Monocrática - Prazo": "21/12/2026",
     "Monocrática - Observação": "Coleção Monocrática · Salário-educação: titular de cartório (pessoa física) · triagem adp-remessas RA12",
     "Monocrática - Atualizado por": "Bruno",
-    "Monocrática - Atualizado em": "2026-11-26"
+    "Monocrática - Atualizado em": "2026-11-26",
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -266468,7 +267073,7 @@
     ]
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Monocrática",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -266505,6 +267110,11 @@
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
     "sessoes": []
+   },
+   "controles": {
+    "Monocrática - Origem": "migracao_15_12",
+    "Monocrática - Certeza": "Alta",
+    "Monocrática - Etapa": "Apta para minutar"
    }
   },
   {
@@ -270797,7 +271407,9 @@
    },
    "controles": {
     "Monocrática - Atualizado por": "Bruno",
-    "Monocrática - Atualizado em": "2026-11-21"
+    "Monocrática - Atualizado em": "2026-11-21",
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -271559,6 +272171,10 @@
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
     "sessoes": []
+   },
+   "controles": {
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -271796,7 +272412,9 @@
    },
    "controles": {
     "Monocrática - Atualizado por": "Bruno",
-    "Monocrática - Atualizado em": "2026-11-21"
+    "Monocrática - Atualizado em": "2026-11-21",
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -273184,7 +273802,7 @@
     ]
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Monocrática",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -273221,6 +273839,11 @@
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
     "sessoes": []
+   },
+   "controles": {
+    "Monocrática - Origem": "migracao_15_12",
+    "Monocrática - Certeza": "Alta",
+    "Monocrática - Etapa": "Apta para minutar"
    }
   },
   {
@@ -273355,7 +273978,9 @@
    "controles": {
     "Monocrática - Registrada em": "2026-11-25",
     "Monocrática - Atualizado por": "Bruno",
-    "Monocrática - Atualizado em": "2026-11-25"
+    "Monocrática - Atualizado em": "2026-11-25",
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -276709,6 +277334,10 @@
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
     "sessoes": []
+   },
+   "controles": {
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -276906,7 +277535,9 @@
    },
    "controles": {
     "Monocrática - Atualizado por": "Bruno",
-    "Monocrática - Atualizado em": "2026-11-21"
+    "Monocrática - Atualizado em": "2026-11-21",
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -280026,7 +280657,9 @@
     "Sensível - Próxima verificação": "",
     "Sensível - Próxima providência": "",
     "Sensível - Responsável": "",
-    "Sensível - Observação": ""
+    "Sensível - Observação": "",
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -280343,6 +280976,10 @@
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
     "sessoes": []
+   },
+   "controles": {
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -280819,6 +281456,10 @@
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
     "sessoes": []
+   },
+   "controles": {
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -280938,7 +281579,10 @@
     "Motivo da remarcação": "",
     "sessoes": []
    },
-   "controles": {}
+   "controles": {
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
+   }
   },
   {
    "processo": "5005056-43.2023.4.03.6000",
@@ -281882,6 +282526,10 @@
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
     "sessoes": []
+   },
+   "controles": {
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -283062,7 +283710,9 @@
     "Monocrática - Prazo": "26/12/2026",
     "Monocrática - Observação": "Triagem adp-mono-terminativas t07",
     "Monocrática - Atualizado por": "Bruno",
-    "Monocrática - Atualizado em": "2026-11-26"
+    "Monocrática - Atualizado em": "2026-11-26",
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -284468,7 +285118,10 @@
     "Motivo da remarcação": "",
     "sessoes": []
    },
-   "controles": {}
+   "controles": {
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
+   }
   },
   {
    "processo": "5005364-13.2023.4.03.9999",
@@ -284678,6 +285331,10 @@
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
     "sessoes": []
+   },
+   "controles": {
+    "Monocrática - Etapa": "Minutada",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -285177,7 +285834,9 @@
    "controles": {
     "Monocrática - Registrada em": "2026-11-25",
     "Monocrática - Atualizado por": "Bruno",
-    "Monocrática - Atualizado em": "2026-11-25"
+    "Monocrática - Atualizado em": "2026-11-25",
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -285602,7 +286261,9 @@
    },
    "controles": {
     "Monocrática - Atualizado por": "Bruno",
-    "Monocrática - Atualizado em": "2026-11-21"
+    "Monocrática - Atualizado em": "2026-11-21",
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -285713,7 +286374,7 @@
     ]
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Monocrática",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -285750,6 +286411,11 @@
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
     "sessoes": []
+   },
+   "controles": {
+    "Monocrática - Origem": "migracao_15_12",
+    "Monocrática - Certeza": "Alta",
+    "Monocrática - Etapa": "Apta para minutar"
    }
   },
   {
@@ -286619,7 +287285,9 @@
     "Monocrática - Prazo": "21/12/2026",
     "Monocrática - Observação": "Coleção Monocrática · Salário-educação: titular de cartório (pessoa física) · triagem adp-remessas RA12",
     "Monocrática - Atualizado por": "Bruno",
-    "Monocrática - Atualizado em": "2026-11-26"
+    "Monocrática - Atualizado em": "2026-11-26",
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -287591,7 +288259,10 @@
     "Sensível - Próxima verificação": "",
     "Sensível - Próxima providência": "",
     "Sensível - Responsável": "",
-    "Sensível - Observação": ""
+    "Sensível - Observação": "",
+    "Monocrática - Certeza": "Média",
+    "Monocrática - Etapa": "Triada",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -290483,7 +291154,9 @@
     "Monocrática - Prazo": "21/12/2026",
     "Monocrática - Observação": "Coleção Monocrática · Remessa necessária · Monocrática de desprovimento (artigo 932 do CPC) · triagem adp-remessas RM1",
     "Monocrática - Atualizado por": "Bruno",
-    "Monocrática - Atualizado em": "2026-11-26"
+    "Monocrática - Atualizado em": "2026-11-26",
+    "Monocrática - Etapa": "Minutada",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -290595,7 +291268,7 @@
     ]
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Monocrática",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -290632,6 +291305,11 @@
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
     "sessoes": []
+   },
+   "controles": {
+    "Monocrática - Origem": "migracao_15_12",
+    "Monocrática - Certeza": "Alta",
+    "Monocrática - Etapa": "Apta para minutar"
    }
   },
   {
@@ -294532,6 +295210,10 @@
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
     "sessoes": []
+   },
+   "controles": {
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -296041,7 +296723,9 @@
     "Monocrática - Prazo": "21/12/2026",
     "Monocrática - Observação": "Coleção Monocrática · Revisão da vida toda · triagem adp-ap-3s AP1",
     "Monocrática - Atualizado por": "Bruno",
-    "Monocrática - Atualizado em": "2026-11-26"
+    "Monocrática - Atualizado em": "2026-11-26",
+    "Monocrática - Etapa": "Minutada",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -297934,7 +298618,10 @@
     "Motivo da remarcação": "",
     "sessoes": []
    },
-   "controles": {}
+   "controles": {
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
+   }
   },
   {
    "processo": "5006216-35.2025.4.03.6000",
@@ -300717,7 +301404,9 @@
    },
    "controles": {
     "Monocrática - Atualizado por": "Bruno",
-    "Monocrática - Atualizado em": "2026-11-21"
+    "Monocrática - Atualizado em": "2026-11-21",
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -301109,6 +301798,10 @@
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
     "sessoes": []
+   },
+   "controles": {
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -301351,6 +302044,10 @@
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
     "sessoes": []
+   },
+   "controles": {
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -304392,7 +305089,9 @@
     "Sensível - Próxima verificação": "",
     "Sensível - Próxima providência": "",
     "Sensível - Responsável": "",
-    "Sensível - Observação": ""
+    "Sensível - Observação": "",
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -306683,7 +307382,9 @@
     "Monocrática - Prazo": "21/12/2026",
     "Monocrática - Observação": "Coleção Monocrática · Revisão da vida toda · triagem adp-ap-3s AP1",
     "Monocrática - Atualizado por": "Bruno",
-    "Monocrática - Atualizado em": "2026-11-26"
+    "Monocrática - Atualizado em": "2026-11-26",
+    "Monocrática - Etapa": "Minutada",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -312985,7 +313686,9 @@
    "controles": {
     "Monocrática - Registrada em": "2026-11-21",
     "Monocrática - Atualizado por": "Bruno",
-    "Monocrática - Atualizado em": "2026-11-26"
+    "Monocrática - Atualizado em": "2026-11-26",
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -313927,7 +314630,9 @@
    },
    "controles": {
     "Monocrática - Atualizado por": "Bruno",
-    "Monocrática - Atualizado em": "2026-11-21"
+    "Monocrática - Atualizado em": "2026-11-21",
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -314265,7 +314970,7 @@
     ]
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Monocrática",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -314302,6 +315007,11 @@
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
     "sessoes": []
+   },
+   "controles": {
+    "Monocrática - Origem": "migracao_15_12",
+    "Monocrática - Certeza": "Alta",
+    "Monocrática - Etapa": "Triada"
    }
   },
   {
@@ -314948,7 +315658,9 @@
    },
    "controles": {
     "Monocrática - Atualizado por": "Bruno",
-    "Monocrática - Atualizado em": "2026-11-21"
+    "Monocrática - Atualizado em": "2026-11-21",
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -315352,7 +316064,9 @@
    },
    "controles": {
     "Monocrática - Atualizado por": "Bruno",
-    "Monocrática - Atualizado em": "2026-11-21"
+    "Monocrática - Atualizado em": "2026-11-21",
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -315919,7 +316633,10 @@
     "Sensível - Próxima verificação": "",
     "Sensível - Próxima providência": "",
     "Sensível - Responsável": "",
-    "Sensível - Observação": ""
+    "Sensível - Observação": "",
+    "Monocrática - Certeza": "Alta",
+    "Monocrática - Etapa": "Triada",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -321257,7 +321974,9 @@
    "controles": {
     "Monocrática - Registrada em": "2026-11-25",
     "Monocrática - Atualizado por": "Bruno",
-    "Monocrática - Atualizado em": "2026-11-25"
+    "Monocrática - Atualizado em": "2026-11-25",
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -321677,7 +322396,9 @@
     "Monocrática - Prazo": "26/12/2026",
     "Monocrática - Observação": "Triagem adp-mono-terminativas t12",
     "Monocrática - Atualizado por": "Bruno",
-    "Monocrática - Atualizado em": "2026-11-26"
+    "Monocrática - Atualizado em": "2026-11-26",
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -322684,7 +323405,9 @@
    },
    "controles": {
     "Monocrática - Atualizado por": "Bruno",
-    "Monocrática - Atualizado em": "2026-11-21"
+    "Monocrática - Atualizado em": "2026-11-21",
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -323771,6 +324494,10 @@
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
     "sessoes": []
+   },
+   "controles": {
+    "Monocrática - Etapa": "Minutada",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -324412,7 +325139,9 @@
     "Monocrática - Prazo": "21/12/2026",
     "Monocrática - Observação": "Coleção Monocrática · Casos individuais (sem série) · triagem adp-serie-perdimento P2",
     "Monocrática - Atualizado por": "Bruno",
-    "Monocrática - Atualizado em": "2026-11-26"
+    "Monocrática - Atualizado em": "2026-11-26",
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -325319,7 +326048,10 @@
    "controles": {
     "Monocrática - Registrada em": "2026-11-25",
     "Monocrática - Atualizado por": "Bruno",
-    "Monocrática - Atualizado em": "2026-11-25"
+    "Monocrática - Atualizado em": "2026-11-25",
+    "Monocrática - Certeza": "Média",
+    "Monocrática - Etapa": "Triada",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -326768,7 +327500,9 @@
     "Monocrática - Prazo": "26/12/2026",
     "Monocrática - Observação": "Triagem adp-mono-terminativas t11",
     "Monocrática - Atualizado por": "Bruno",
-    "Monocrática - Atualizado em": "2026-11-26"
+    "Monocrática - Atualizado em": "2026-11-26",
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -327453,7 +328187,10 @@
     "Motivo da remarcação": "",
     "sessoes": []
    },
-   "controles": {}
+   "controles": {
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
+   }
   },
   {
    "processo": "5008033-08.2023.4.03.6000",
@@ -327666,6 +328403,10 @@
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
     "sessoes": []
+   },
+   "controles": {
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -328389,7 +329130,7 @@
     ]
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Monocrática",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -328426,6 +329167,11 @@
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
     "sessoes": []
+   },
+   "controles": {
+    "Monocrática - Origem": "migracao_15_12",
+    "Monocrática - Certeza": "Alta",
+    "Monocrática - Etapa": "Minutada"
    }
   },
   {
@@ -328533,6 +329279,10 @@
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
     "sessoes": []
+   },
+   "controles": {
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -329087,7 +329837,9 @@
    "controles": {
     "Monocrática - Registrada em": "2026-11-25",
     "Monocrática - Atualizado por": "Bruno",
-    "Monocrática - Atualizado em": "2026-11-25"
+    "Monocrática - Atualizado em": "2026-11-25",
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -331139,6 +331891,10 @@
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
     "sessoes": []
+   },
+   "controles": {
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -332231,7 +332987,9 @@
     "Monocrática - Prazo": "26/12/2026",
     "Monocrática - Observação": "Triagem adp-mono-terminativas t10",
     "Monocrática - Atualizado por": "Bruno",
-    "Monocrática - Atualizado em": "2026-11-26"
+    "Monocrática - Atualizado em": "2026-11-26",
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -332909,7 +333667,10 @@
     "Sensível - Próxima verificação": "",
     "Sensível - Próxima providência": "",
     "Sensível - Responsável": "",
-    "Sensível - Observação": ""
+    "Sensível - Observação": "",
+    "Monocrática - Certeza": "Média",
+    "Monocrática - Etapa": "Triada",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -336116,6 +336877,10 @@
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
     "sessoes": []
+   },
+   "controles": {
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -337924,7 +338689,9 @@
     "Monocrática - Prazo": "26/12/2026",
     "Monocrática - Observação": "Triagem adp-mono-terminativas t03",
     "Monocrática - Atualizado por": "Bruno",
-    "Monocrática - Atualizado em": "2026-11-26"
+    "Monocrática - Atualizado em": "2026-11-26",
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -339835,7 +340602,7 @@
     ]
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Monocrática",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -339872,6 +340639,11 @@
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
     "sessoes": []
+   },
+   "controles": {
+    "Monocrática - Origem": "migracao_15_12",
+    "Monocrática - Certeza": "Média",
+    "Monocrática - Etapa": "Triada"
    }
   },
   {
@@ -341074,7 +341846,9 @@
     "Sensível - Próxima verificação": "",
     "Sensível - Próxima providência": "",
     "Sensível - Responsável": "",
-    "Sensível - Observação": ""
+    "Sensível - Observação": "",
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -341629,7 +342403,9 @@
     "Monocrática - Prazo": "26/12/2026",
     "Monocrática - Observação": "Triagem adp-mono-terminativas t10",
     "Monocrática - Atualizado por": "Bruno",
-    "Monocrática - Atualizado em": "2026-11-26"
+    "Monocrática - Atualizado em": "2026-11-26",
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -343110,7 +343886,9 @@
    },
    "controles": {
     "Monocrática - Atualizado por": "Bruno",
-    "Monocrática - Atualizado em": "2026-11-21"
+    "Monocrática - Atualizado em": "2026-11-21",
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -344773,7 +345551,9 @@
     "Monocrática - Prazo": "21/12/2026",
     "Monocrática - Observação": "Coleção Despacho · Preparo: comprovante do Tesouro ou recolhimento em dobro · triagem adp-ai A3",
     "Monocrática - Atualizado por": "Bruno",
-    "Monocrática - Atualizado em": "2026-11-26"
+    "Monocrática - Atualizado em": "2026-11-26",
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -346126,7 +346906,9 @@
     "Monocrática - Prazo": "21/12/2026",
     "Monocrática - Observação": "Coleção Monocrática · ISS na base do PIS/COFINS (Tema 118/STF) · triagem adp-remessas RA5",
     "Monocrática - Atualizado por": "Bruno",
-    "Monocrática - Atualizado em": "2026-11-26"
+    "Monocrática - Atualizado em": "2026-11-26",
+    "Monocrática - Etapa": "Minutada",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -346357,7 +347139,9 @@
     "Monocrática - Prazo": "21/12/2026",
     "Monocrática - Observação": "Coleção Monocrática · ISS na base do PIS/COFINS (Tema 118/STF) · triagem adp-remessas RA5",
     "Monocrática - Atualizado por": "Bruno",
-    "Monocrática - Atualizado em": "2026-11-26"
+    "Monocrática - Atualizado em": "2026-11-26",
+    "Monocrática - Etapa": "Minutada",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -347060,7 +347844,9 @@
    },
    "controles": {
     "Monocrática - Atualizado por": "Bruno",
-    "Monocrática - Atualizado em": "2026-11-21"
+    "Monocrática - Atualizado em": "2026-11-21",
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -347290,7 +348076,9 @@
     "Monocrática - Prazo": "21/12/2026",
     "Monocrática - Observação": "Coleção Monocrática · ISS na base do PIS/COFINS (Tema 118/STF) · triagem adp-remessas RA5",
     "Monocrática - Atualizado por": "Bruno",
-    "Monocrática - Atualizado em": "2026-11-26"
+    "Monocrática - Atualizado em": "2026-11-26",
+    "Monocrática - Etapa": "Minutada",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -347742,7 +348530,9 @@
    },
    "controles": {
     "Monocrática - Atualizado por": "Bruno",
-    "Monocrática - Atualizado em": "2026-11-21"
+    "Monocrática - Atualizado em": "2026-11-21",
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -353093,7 +353883,7 @@
     ]
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Monocrática",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -353130,6 +353920,11 @@
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
     "sessoes": []
+   },
+   "controles": {
+    "Monocrática - Origem": "migracao_15_12",
+    "Monocrática - Certeza": "Média",
+    "Monocrática - Etapa": "Triada"
    }
   },
   {
@@ -354005,7 +354800,9 @@
    },
    "controles": {
     "Monocrática - Atualizado por": "Bruno",
-    "Monocrática - Atualizado em": "2026-11-21"
+    "Monocrática - Atualizado em": "2026-11-21",
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -354252,7 +355049,9 @@
    },
    "controles": {
     "Monocrática - Atualizado por": "Bruno",
-    "Monocrática - Atualizado em": "2026-11-21"
+    "Monocrática - Atualizado em": "2026-11-21",
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -355424,7 +356223,9 @@
     "Monocrática - Prazo": "21/12/2026",
     "Monocrática - Observação": "Coleção Monocrática · Casos individuais (sem série) · triagem adp-remessas RM2",
     "Monocrática - Atualizado por": "Bruno",
-    "Monocrática - Atualizado em": "2026-11-26"
+    "Monocrática - Atualizado em": "2026-11-26",
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -355982,7 +356783,10 @@
     "Sensível - Próxima verificação": "",
     "Sensível - Próxima providência": "",
     "Sensível - Responsável": "",
-    "Sensível - Observação": ""
+    "Sensível - Observação": "",
+    "Monocrática - Certeza": "Alta",
+    "Monocrática - Etapa": "Triada",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -356729,7 +357533,9 @@
    "controles": {
     "Monocrática - Registrada em": "2026-11-21",
     "Monocrática - Atualizado por": "Bruno",
-    "Monocrática - Atualizado em": "2026-11-26"
+    "Monocrática - Atualizado em": "2026-11-26",
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -357162,7 +357968,9 @@
    },
    "controles": {
     "Monocrática - Atualizado por": "Bruno",
-    "Monocrática - Atualizado em": "2026-11-21"
+    "Monocrática - Atualizado em": "2026-11-21",
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -358649,7 +359457,9 @@
     "Monocrática - Prazo": "21/12/2026",
     "Monocrática - Observação": "Coleção Monocrática · Casos individuais (sem série) · triagem adp-remessas RA8",
     "Monocrática - Atualizado por": "Bruno",
-    "Monocrática - Atualizado em": "2026-11-26"
+    "Monocrática - Atualizado em": "2026-11-26",
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -359081,7 +359891,9 @@
     "Monocrática - Prazo": "26/12/2026",
     "Monocrática - Observação": "Triagem adp-mono-terminativas t10",
     "Monocrática - Atualizado por": "Bruno",
-    "Monocrática - Atualizado em": "2026-11-26"
+    "Monocrática - Atualizado em": "2026-11-26",
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -359319,7 +360131,9 @@
     "Monocrática - Prazo": "26/12/2026",
     "Monocrática - Observação": "Triagem adp-mono-terminativas t10",
     "Monocrática - Atualizado por": "Bruno",
-    "Monocrática - Atualizado em": "2026-11-26"
+    "Monocrática - Atualizado em": "2026-11-26",
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -359648,7 +360462,9 @@
     "Sensível - Próxima verificação": "",
     "Sensível - Próxima providência": "",
     "Sensível - Responsável": "",
-    "Sensível - Observação": ""
+    "Sensível - Observação": "",
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -359889,7 +360705,7 @@
     ]
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Monocrática",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -359926,6 +360742,11 @@
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
     "sessoes": []
+   },
+   "controles": {
+    "Monocrática - Origem": "migracao_15_12",
+    "Monocrática - Certeza": "Alta",
+    "Monocrática - Etapa": "Apta para minutar"
    }
   },
   {
@@ -360458,7 +361279,9 @@
    },
    "controles": {
     "Monocrática - Atualizado por": "Bruno",
-    "Monocrática - Atualizado em": "2026-11-21"
+    "Monocrática - Atualizado em": "2026-11-21",
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -361321,7 +362144,9 @@
    },
    "controles": {
     "Monocrática - Atualizado por": "Bruno",
-    "Monocrática - Atualizado em": "2026-11-21"
+    "Monocrática - Atualizado em": "2026-11-21",
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -362519,7 +363344,9 @@
     "Monocrática - Prazo": "21/12/2026",
     "Monocrática - Observação": "Coleção Monocrática · Remessa necessária · Não conhecimento ou prejuízo · triagem adp-remessas RM3",
     "Monocrática - Atualizado por": "Bruno",
-    "Monocrática - Atualizado em": "2026-11-26"
+    "Monocrática - Atualizado em": "2026-11-26",
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -362845,6 +363672,10 @@
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
     "sessoes": []
+   },
+   "controles": {
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -363302,7 +364133,9 @@
    },
    "controles": {
     "Monocrática - Atualizado por": "Bruno",
-    "Monocrática - Atualizado em": "2026-11-21"
+    "Monocrática - Atualizado em": "2026-11-21",
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -363505,7 +364338,10 @@
     "Motivo da remarcação": "",
     "sessoes": []
    },
-   "controles": {}
+   "controles": {
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
+   }
   },
   {
    "processo": "5010923-56.2019.4.03.6000",
@@ -363829,6 +364665,10 @@
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
     "sessoes": []
+   },
+   "controles": {
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -364040,6 +364880,10 @@
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
     "sessoes": []
+   },
+   "controles": {
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -364667,6 +365511,10 @@
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
     "sessoes": []
+   },
+   "controles": {
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -365415,7 +366263,9 @@
    "controles": {
     "Monocrática - Registrada em": "2026-11-21",
     "Monocrática - Atualizado por": "Bruno",
-    "Monocrática - Atualizado em": "2026-11-26"
+    "Monocrática - Atualizado em": "2026-11-26",
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -365649,7 +366499,9 @@
    },
    "controles": {
     "Monocrática - Atualizado por": "Bruno",
-    "Monocrática - Atualizado em": "2026-11-21"
+    "Monocrática - Atualizado em": "2026-11-21",
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -366235,6 +367087,10 @@
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
     "sessoes": []
+   },
+   "controles": {
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -366436,6 +367292,10 @@
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
     "sessoes": []
+   },
+   "controles": {
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -366551,7 +367411,7 @@
     ]
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Monocrática",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -366588,6 +367448,11 @@
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
     "sessoes": []
+   },
+   "controles": {
+    "Monocrática - Origem": "migracao_15_12",
+    "Monocrática - Certeza": "Média",
+    "Monocrática - Etapa": "Triada"
    }
   },
   {
@@ -367453,7 +368318,7 @@
     ]
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Monocrática",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -367490,6 +368355,11 @@
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
     "sessoes": []
+   },
+   "controles": {
+    "Monocrática - Origem": "migracao_15_12",
+    "Monocrática - Certeza": "Média",
+    "Monocrática - Etapa": "Triada"
    }
   },
   {
@@ -367951,7 +368821,9 @@
    },
    "controles": {
     "Monocrática - Atualizado por": "Bruno",
-    "Monocrática - Atualizado em": "2026-11-21"
+    "Monocrática - Atualizado em": "2026-11-21",
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -368469,7 +369341,7 @@
     ]
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Monocrática",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -368506,6 +369378,11 @@
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
     "sessoes": []
+   },
+   "controles": {
+    "Monocrática - Origem": "migracao_15_12",
+    "Monocrática - Certeza": "Alta",
+    "Monocrática - Etapa": "Minutada"
    }
   },
   {
@@ -369078,7 +369955,9 @@
     "Monocrática - Prazo": "21/12/2026",
     "Monocrática - Observação": "Coleção Monocrática · Remessa necessária · Não conhecimento ou prejuízo · triagem adp-remessas RM3",
     "Monocrática - Atualizado por": "Bruno",
-    "Monocrática - Atualizado em": "2026-11-26"
+    "Monocrática - Atualizado em": "2026-11-26",
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -369290,7 +370169,9 @@
    },
    "controles": {
     "Monocrática - Atualizado por": "Bruno",
-    "Monocrática - Atualizado em": "2026-11-21"
+    "Monocrática - Atualizado em": "2026-11-21",
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -372386,7 +373267,9 @@
    },
    "controles": {
     "Monocrática - Atualizado por": "Bruno",
-    "Monocrática - Atualizado em": "2026-11-21"
+    "Monocrática - Atualizado em": "2026-11-21",
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -373252,7 +374135,9 @@
    },
    "controles": {
     "Monocrática - Atualizado por": "Bruno",
-    "Monocrática - Atualizado em": "2026-11-21"
+    "Monocrática - Atualizado em": "2026-11-21",
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -374140,6 +375025,10 @@
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
     "sessoes": []
+   },
+   "controles": {
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -374243,7 +375132,7 @@
     ]
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Monocrática",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -374280,6 +375169,11 @@
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
     "sessoes": []
+   },
+   "controles": {
+    "Monocrática - Origem": "migracao_15_12",
+    "Monocrática - Certeza": "Média",
+    "Monocrática - Etapa": "Triada"
    }
   },
   {
@@ -374490,7 +375384,9 @@
    },
    "controles": {
     "Monocrática - Atualizado por": "Bruno",
-    "Monocrática - Atualizado em": "2026-11-21"
+    "Monocrática - Atualizado em": "2026-11-21",
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -375146,7 +376042,9 @@
    },
    "controles": {
     "Monocrática - Atualizado por": "Bruno",
-    "Monocrática - Atualizado em": "2026-11-21"
+    "Monocrática - Atualizado em": "2026-11-21",
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -375496,7 +376394,9 @@
     "Monocrática - Prazo": "21/12/2026",
     "Monocrática - Observação": "Coleção Monocrática · Casos individuais (sem série) · triagem adp-ai A1",
     "Monocrática - Atualizado por": "Bruno",
-    "Monocrática - Atualizado em": "2026-11-26"
+    "Monocrática - Atualizado em": "2026-11-26",
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -375728,7 +376628,9 @@
    },
    "controles": {
     "Monocrática - Atualizado por": "Bruno",
-    "Monocrática - Atualizado em": "2026-11-21"
+    "Monocrática - Atualizado em": "2026-11-21",
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -376298,7 +377200,9 @@
    "controles": {
     "Monocrática - Registrada em": "2026-11-25",
     "Monocrática - Atualizado por": "Bruno",
-    "Monocrática - Atualizado em": "2026-11-25"
+    "Monocrática - Atualizado em": "2026-11-25",
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -376851,7 +377755,9 @@
    "controles": {
     "Monocrática - Registrada em": "2026-11-21",
     "Monocrática - Atualizado por": "Bruno",
-    "Monocrática - Atualizado em": "2026-11-26"
+    "Monocrática - Atualizado em": "2026-11-26",
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -377308,7 +378214,9 @@
     "Monocrática - Prazo": "21/12/2026",
     "Monocrática - Observação": "Coleção Monocrática · Remessa necessária · Não conhecimento ou prejuízo · triagem adp-remessas RM3",
     "Monocrática - Atualizado por": "Bruno",
-    "Monocrática - Atualizado em": "2026-11-26"
+    "Monocrática - Atualizado em": "2026-11-26",
+    "Monocrática - Etapa": "Minutada",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -379282,6 +380190,10 @@
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
     "sessoes": []
+   },
+   "controles": {
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -379537,7 +380449,7 @@
     ]
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Monocrática",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -379574,6 +380486,11 @@
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
     "sessoes": []
+   },
+   "controles": {
+    "Monocrática - Origem": "migracao_15_12",
+    "Monocrática - Certeza": "Média",
+    "Monocrática - Etapa": "Triada"
    }
   },
   {
@@ -380031,7 +380948,9 @@
    },
    "controles": {
     "Monocrática - Atualizado por": "Bruno",
-    "Monocrática - Atualizado em": "2026-11-21"
+    "Monocrática - Atualizado em": "2026-11-21",
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -380378,7 +381297,9 @@
     "Monocrática - Prazo": "26/12/2026",
     "Monocrática - Observação": "Triagem adp-mono-terminativas t07",
     "Monocrática - Atualizado por": "Bruno",
-    "Monocrática - Atualizado em": "2026-11-26"
+    "Monocrática - Atualizado em": "2026-11-26",
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -380609,7 +381530,10 @@
     "Motivo da remarcação": "",
     "sessoes": []
    },
-   "controles": {}
+   "controles": {
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
+   }
   },
   {
    "processo": "5014205-16.2026.4.03.0000",
@@ -380826,7 +381750,7 @@
     ]
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Monocrática",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -380863,6 +381787,11 @@
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
     "sessoes": []
+   },
+   "controles": {
+    "Monocrática - Origem": "migracao_15_12",
+    "Monocrática - Certeza": "Média",
+    "Monocrática - Etapa": "Triada"
    }
   },
   {
@@ -382146,7 +383075,9 @@
    },
    "controles": {
     "Monocrática - Atualizado por": "Bruno",
-    "Monocrática - Atualizado em": "2026-11-21"
+    "Monocrática - Atualizado em": "2026-11-21",
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -382359,7 +383290,10 @@
     "Motivo da remarcação": "",
     "sessoes": []
    },
-   "controles": {}
+   "controles": {
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
+   }
   },
   {
    "processo": "5015211-63.2023.4.03.0000",
@@ -382844,7 +383778,9 @@
    "controles": {
     "Monocrática - Registrada em": "2026-11-21",
     "Monocrática - Atualizado por": "Bruno",
-    "Monocrática - Atualizado em": "2026-11-26"
+    "Monocrática - Atualizado em": "2026-11-26",
+    "Monocrática - Etapa": "Publicada",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -383368,7 +384304,9 @@
     "Monocrática - Prazo": "21/12/2026",
     "Monocrática - Observação": "Coleção Monocrática · Alienação fiduciária (Lei 9.514/1997): consolidação, intimação e leilão · triagem adp-ai L02",
     "Monocrática - Atualizado por": "Bruno",
-    "Monocrática - Atualizado em": "2026-11-26"
+    "Monocrática - Atualizado em": "2026-11-26",
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -383715,7 +384653,7 @@
     ]
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Monocrática",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -383752,6 +384690,11 @@
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
     "sessoes": []
+   },
+   "controles": {
+    "Monocrática - Origem": "migracao_15_12",
+    "Monocrática - Certeza": "Média",
+    "Monocrática - Etapa": "Triada"
    }
   },
   {
@@ -383963,7 +384906,10 @@
     "Motivo da remarcação": "",
     "sessoes": []
    },
-   "controles": {}
+   "controles": {
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
+   }
   },
   {
    "processo": "5016294-12.2026.4.03.0000",
@@ -384170,7 +385116,9 @@
    },
    "controles": {
     "Monocrática - Atualizado por": "Bruno",
-    "Monocrática - Atualizado em": "2026-11-21"
+    "Monocrática - Atualizado em": "2026-11-21",
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -384413,7 +385361,10 @@
     "Motivo da remarcação": "",
     "sessoes": []
    },
-   "controles": {}
+   "controles": {
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
+   }
   },
   {
    "processo": "5016318-74.2025.4.03.0000",
@@ -384841,7 +385792,9 @@
     "Monocrática - Registrada em": "2026-11-26",
     "Monocrática - Atualizado por": "Wellington",
     "Monocrática - Atualizado em": "2026-12-02",
-    "Monocrática - Origem da indicação": "Ex Officio"
+    "Monocrática - Origem da indicação": "Ex Officio",
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -385044,7 +385997,9 @@
     "Monocrática - Prazo": "21/12/2026",
     "Monocrática - Observação": "Coleção Monocrática · Alienação fiduciária (Lei 9.514/1997): consolidação, intimação e leilão · triagem adp-ai L02",
     "Monocrática - Atualizado por": "Bruno",
-    "Monocrática - Atualizado em": "2026-11-26"
+    "Monocrática - Atualizado em": "2026-11-26",
+    "Monocrática - Etapa": "Minutada",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -385796,7 +386751,10 @@
     "Motivo da remarcação": "",
     "sessoes": []
    },
-   "controles": {}
+   "controles": {
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
+   }
   },
   {
    "processo": "5017015-95.2025.4.03.0000",
@@ -386654,7 +387612,9 @@
    },
    "controles": {
     "Monocrática - Atualizado por": "Bruno",
-    "Monocrática - Atualizado em": "2026-11-21"
+    "Monocrática - Atualizado em": "2026-11-21",
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -387749,7 +388709,10 @@
     "Motivo da remarcação": "",
     "sessoes": []
    },
-   "controles": {}
+   "controles": {
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
+   }
   },
   {
    "processo": "5017926-73.2026.4.03.0000",
@@ -388089,7 +389052,10 @@
     "Motivo da remarcação": "",
     "sessoes": []
    },
-   "controles": {}
+   "controles": {
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
+   }
   },
   {
    "processo": "5018288-75.2026.4.03.0000",
@@ -388495,7 +389461,7 @@
     ]
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Monocrática",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -388532,6 +389498,11 @@
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
     "sessoes": []
+   },
+   "controles": {
+    "Monocrática - Origem": "migracao_15_12",
+    "Monocrática - Certeza": "Alta",
+    "Monocrática - Etapa": "Triada"
    }
   },
   {
@@ -389003,6 +389974,10 @@
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
     "sessoes": []
+   },
+   "controles": {
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -390030,7 +391005,9 @@
    },
    "controles": {
     "Monocrática - Atualizado por": "Bruno",
-    "Monocrática - Atualizado em": "2026-11-21"
+    "Monocrática - Atualizado em": "2026-11-21",
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -390447,7 +391424,10 @@
     "Motivo da remarcação": "",
     "sessoes": []
    },
-   "controles": {}
+   "controles": {
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
+   }
   },
   {
    "processo": "5019752-37.2026.4.03.0000",
@@ -390718,7 +391698,9 @@
     "Monocrática - Prazo": "21/12/2026",
     "Monocrática - Observação": "Coleção Monocrática · Alienação fiduciária (Lei 9.514/1997): consolidação, intimação e leilão · triagem adp-ai L02",
     "Monocrática - Atualizado por": "Bruno",
-    "Monocrática - Atualizado em": "2026-11-26"
+    "Monocrática - Atualizado em": "2026-11-26",
+    "Monocrática - Etapa": "Minutada",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -391060,7 +392042,9 @@
     "Monocrática - Prazo": "26/12/2026",
     "Monocrática - Observação": "Triagem adp-mono-terminativas t06",
     "Monocrática - Atualizado por": "Bruno",
-    "Monocrática - Atualizado em": "2026-11-26"
+    "Monocrática - Atualizado em": "2026-11-26",
+    "Monocrática - Etapa": "Minutada",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -391262,7 +392246,10 @@
     "Motivo da remarcação": "",
     "sessoes": []
    },
-   "controles": {}
+   "controles": {
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
+   }
   },
   {
    "processo": "5020384-63.2026.4.03.0000",
@@ -391466,7 +392453,10 @@
     "Motivo da remarcação": "",
     "sessoes": []
    },
-   "controles": {}
+   "controles": {
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
+   }
   },
   {
    "processo": "5020425-64.2025.4.03.0000",
@@ -392496,7 +393486,10 @@
     "Motivo da remarcação": "",
     "sessoes": []
    },
-   "controles": {}
+   "controles": {
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
+   }
   },
   {
    "processo": "5020837-63.2023.4.03.0000",
@@ -392701,7 +393694,9 @@
    "controles": {
     "Monocrática - Registrada em": "2026-11-21",
     "Monocrática - Atualizado por": "Bruno",
-    "Monocrática - Atualizado em": "2026-11-26"
+    "Monocrática - Atualizado em": "2026-11-26",
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -393440,7 +394435,9 @@
    },
    "controles": {
     "Monocrática - Atualizado por": "Bruno",
-    "Monocrática - Atualizado em": "2026-11-21"
+    "Monocrática - Atualizado em": "2026-11-21",
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -393812,7 +394809,9 @@
     "Monocrática - Prazo": "21/12/2026",
     "Monocrática - Observação": "Coleção Monocrática · Alienação fiduciária (Lei 9.514/1997): consolidação, intimação e leilão · triagem adp-ai L02",
     "Monocrática - Atualizado por": "Bruno",
-    "Monocrática - Atualizado em": "2026-11-26"
+    "Monocrática - Atualizado em": "2026-11-26",
+    "Monocrática - Etapa": "Minutada",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -394094,7 +395093,10 @@
    "controles": {
     "Monocrática - Registrada em": "2026-11-25",
     "Monocrática - Atualizado por": "Bruno",
-    "Monocrática - Atualizado em": "2026-11-25"
+    "Monocrática - Atualizado em": "2026-11-25",
+    "Monocrática - Certeza": "Média",
+    "Monocrática - Etapa": "Triada",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -394303,7 +395305,9 @@
     "Monocrática - Prazo": "2026-12-17",
     "Monocrática - Atualizado por": "Bruno",
     "Monocrática - Atualizado em": "2026-11-26",
-    "Monocrática - Observação": "Destino ajustado pela triagem em 26/11/2026: ato a proferir é voto (Julgamento do agravo (voto) — modelo 28,86%)"
+    "Monocrática - Observação": "Destino ajustado pela triagem em 26/11/2026: ato a proferir é voto (Julgamento do agravo (voto) — modelo 28,86%)",
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -394439,7 +395443,9 @@
    "controles": {
     "Monocrática - Registrada em": "2026-11-25",
     "Monocrática - Atualizado por": "Bruno",
-    "Monocrática - Atualizado em": "2026-11-25"
+    "Monocrática - Atualizado em": "2026-11-25",
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -394946,7 +395952,10 @@
     "Motivo da remarcação": "",
     "sessoes": []
    },
-   "controles": {}
+   "controles": {
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
+   }
   },
   {
    "processo": "5022589-36.2024.4.03.0000",
@@ -395315,7 +396324,10 @@
     "Motivo da remarcação": "",
     "sessoes": []
    },
-   "controles": {}
+   "controles": {
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
+   }
   },
   {
    "processo": "5022598-27.2026.4.03.0000",
@@ -396281,7 +397293,9 @@
     "Monocrática - Prazo": "21/12/2026",
     "Monocrática - Observação": "Coleção Monocrática · Alienação fiduciária (Lei 9.514/1997): consolidação, intimação e leilão · triagem adp-ai L02",
     "Monocrática - Atualizado por": "Bruno",
-    "Monocrática - Atualizado em": "2026-11-26"
+    "Monocrática - Atualizado em": "2026-11-26",
+    "Monocrática - Etapa": "Minutada",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -396390,7 +397404,10 @@
     "Motivo da remarcação": "",
     "sessoes": []
    },
-   "controles": {}
+   "controles": {
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
+   }
   },
   {
    "processo": "5023103-18.2026.4.03.0000",
@@ -396838,7 +397855,9 @@
    },
    "controles": {
     "Monocrática - Atualizado por": "Bruno",
-    "Monocrática - Atualizado em": "2026-11-21"
+    "Monocrática - Atualizado em": "2026-11-21",
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -396961,7 +397980,7 @@
     ]
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Monocrática",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -396998,6 +398017,11 @@
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
     "sessoes": []
+   },
+   "controles": {
+    "Monocrática - Origem": "migracao_15_12",
+    "Monocrática - Certeza": "Média",
+    "Monocrática - Etapa": "Triada"
    }
   },
   {
@@ -397377,7 +398401,10 @@
     "Motivo da remarcação": "",
     "sessoes": []
    },
-   "controles": {}
+   "controles": {
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
+   }
   },
   {
    "processo": "5023610-13.2025.4.03.0000",
@@ -397590,7 +398617,9 @@
    },
    "controles": {
     "Monocrática - Atualizado por": "Bruno",
-    "Monocrática - Atualizado em": "2026-11-21"
+    "Monocrática - Atualizado em": "2026-11-21",
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -398086,7 +399115,7 @@
     ]
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Monocrática",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -398123,6 +399152,11 @@
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
     "sessoes": []
+   },
+   "controles": {
+    "Monocrática - Origem": "migracao_15_12",
+    "Monocrática - Certeza": "Baixa",
+    "Monocrática - Etapa": "Triada"
    }
   },
   {
@@ -398561,7 +399595,9 @@
    },
    "controles": {
     "Monocrática - Atualizado por": "Bruno",
-    "Monocrática - Atualizado em": "2026-11-21"
+    "Monocrática - Atualizado em": "2026-11-21",
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -398760,7 +399796,9 @@
    },
    "controles": {
     "Monocrática - Atualizado por": "Bruno",
-    "Monocrática - Atualizado em": "2026-11-21"
+    "Monocrática - Atualizado em": "2026-11-21",
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -398994,7 +400032,7 @@
     ]
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Monocrática",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -399031,6 +400069,11 @@
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
     "sessoes": []
+   },
+   "controles": {
+    "Monocrática - Origem": "migracao_15_12",
+    "Monocrática - Certeza": "Média",
+    "Monocrática - Etapa": "Triada"
    }
   },
   {
@@ -399144,7 +400187,10 @@
     "Motivo da remarcação": "",
     "sessoes": []
    },
-   "controles": {}
+   "controles": {
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
+   }
   },
   {
    "processo": "5024638-79.2026.4.03.0000",
@@ -399430,7 +400476,7 @@
     ]
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Monocrática",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -399467,6 +400513,11 @@
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
     "sessoes": []
+   },
+   "controles": {
+    "Monocrática - Origem": "migracao_15_12",
+    "Monocrática - Certeza": "Média",
+    "Monocrática - Etapa": "Triada"
    }
   },
   {
@@ -400051,7 +401102,7 @@
     ]
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Monocrática",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -400088,6 +401139,11 @@
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
     "sessoes": []
+   },
+   "controles": {
+    "Monocrática - Origem": "migracao_15_12",
+    "Monocrática - Certeza": "Média",
+    "Monocrática - Etapa": "Triada"
    }
   },
   {
@@ -400514,7 +401570,9 @@
     "Monocrática - Registrada em": "2026-11-17",
     "Monocrática - Prazo": "2026-12-17",
     "Monocrática - Atualizado por": "Bruno",
-    "Monocrática - Atualizado em": "2026-11-26"
+    "Monocrática - Atualizado em": "2026-11-26",
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -400750,7 +401808,9 @@
     "Monocrática - Prazo": "2026-12-17",
     "Monocrática - Atualizado por": "Bruno",
     "Monocrática - Atualizado em": "2026-11-26",
-    "Monocrática - Observação": "Destino ajustado pela triagem em 26/11/2026: ato a proferir é voto (Julgamento do agravo (voto))"
+    "Monocrática - Observação": "Destino ajustado pela triagem em 26/11/2026: ato a proferir é voto (Julgamento do agravo (voto))",
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -401402,7 +402462,10 @@
     "Motivo da remarcação": "",
     "sessoes": []
    },
-   "controles": {}
+   "controles": {
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
+   }
   },
   {
    "processo": "5025656-38.2026.4.03.0000",
@@ -402418,7 +403481,10 @@
     "Motivo da remarcação": "",
     "sessoes": []
    },
-   "controles": {}
+   "controles": {
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
+   }
   },
   {
    "processo": "5026632-45.2026.4.03.0000",
@@ -402849,7 +403915,7 @@
     ]
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Monocrática",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -402886,6 +403952,11 @@
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
     "sessoes": []
+   },
+   "controles": {
+    "Monocrática - Origem": "migracao_15_12",
+    "Monocrática - Certeza": "Média",
+    "Monocrática - Etapa": "Triada"
    }
   },
   {
@@ -403089,7 +404160,10 @@
     "Motivo da remarcação": "",
     "sessoes": []
    },
-   "controles": {}
+   "controles": {
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
+   }
   },
   {
    "processo": "5026912-50.2025.4.03.0000",
@@ -403568,7 +404642,9 @@
     "Monocrática - Registrada em": "2026-11-17",
     "Monocrática - Prazo": "2026-12-17",
     "Monocrática - Atualizado por": "Bruno",
-    "Monocrática - Atualizado em": "2026-11-26"
+    "Monocrática - Atualizado em": "2026-11-26",
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -404171,7 +405247,9 @@
    "controles": {
     "Monocrática - Registrada em": "2026-11-21",
     "Monocrática - Atualizado por": "Bruno",
-    "Monocrática - Atualizado em": "2026-11-25"
+    "Monocrática - Atualizado em": "2026-11-25",
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -404617,7 +405695,9 @@
    "controles": {
     "Monocrática - Registrada em": "2026-11-21",
     "Monocrática - Atualizado por": "Bruno",
-    "Monocrática - Atualizado em": "2026-11-26"
+    "Monocrática - Atualizado em": "2026-11-26",
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -405052,7 +406132,9 @@
    },
    "controles": {
     "Monocrática - Atualizado por": "Bruno",
-    "Monocrática - Atualizado em": "2026-11-21"
+    "Monocrática - Atualizado em": "2026-11-21",
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -409484,7 +410566,10 @@
     "Motivo da remarcação": "",
     "sessoes": []
    },
-   "controles": {}
+   "controles": {
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
+   }
   },
   {
    "processo": "5028581-07.2026.4.03.0000",
@@ -409822,7 +410907,10 @@
     "Motivo da remarcação": "",
     "sessoes": []
    },
-   "controles": {}
+   "controles": {
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
+   }
   },
   {
    "processo": "5028644-37.2023.4.03.0000",
@@ -410283,7 +411371,10 @@
     "Motivo da remarcação": "",
     "sessoes": []
    },
-   "controles": {}
+   "controles": {
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
+   }
   },
   {
    "processo": "5028851-31.2026.4.03.0000",
@@ -410553,7 +411644,7 @@
     ]
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Monocrática",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -410590,6 +411681,11 @@
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
     "sessoes": []
+   },
+   "controles": {
+    "Monocrática - Origem": "migracao_15_12",
+    "Monocrática - Certeza": "Alta",
+    "Monocrática - Etapa": "Triada"
    }
   },
   {
@@ -410809,7 +411905,10 @@
     "Motivo da remarcação": "",
     "sessoes": []
    },
-   "controles": {}
+   "controles": {
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
+   }
   },
   {
    "processo": "5029186-84.2025.4.03.0000",
@@ -411733,7 +412832,9 @@
    "controles": {
     "Monocrática - Registrada em": "2026-11-21",
     "Monocrática - Atualizado por": "Bruno",
-    "Monocrática - Atualizado em": "2026-11-26"
+    "Monocrática - Atualizado em": "2026-11-26",
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -412600,7 +413701,7 @@
     ]
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Monocrática",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -412637,6 +413738,11 @@
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
     "sessoes": []
+   },
+   "controles": {
+    "Monocrática - Origem": "migracao_15_12",
+    "Monocrática - Certeza": "Alta",
+    "Monocrática - Etapa": "Minutada"
    }
   },
   {
@@ -412858,7 +413964,10 @@
     "Motivo da remarcação": "",
     "sessoes": []
    },
-   "controles": {}
+   "controles": {
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
+   }
   },
   {
    "processo": "5030120-42.2025.4.03.0000",
@@ -413199,7 +414308,9 @@
     "Monocrática - Prazo": "2026-12-17",
     "Monocrática - Atualizado por": "Bruno",
     "Monocrática - Atualizado em": "2026-11-26",
-    "Monocrática - Observação": "Destino ajustado pela triagem em 26/11/2026: ato a proferir é voto (Julgamento do agravo (voto))"
+    "Monocrática - Observação": "Destino ajustado pela triagem em 26/11/2026: ato a proferir é voto (Julgamento do agravo (voto))",
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -413395,7 +414506,9 @@
    },
    "controles": {
     "Monocrática - Atualizado por": "Bruno",
-    "Monocrática - Atualizado em": "2026-11-21"
+    "Monocrática - Atualizado em": "2026-11-21",
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -414242,7 +415355,7 @@
     ]
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Monocrática",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -414279,6 +415392,11 @@
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
     "sessoes": []
+   },
+   "controles": {
+    "Monocrática - Origem": "migracao_15_12",
+    "Monocrática - Certeza": "Média",
+    "Monocrática - Etapa": "Triada"
    }
   },
   {
@@ -414567,7 +415685,9 @@
     "Monocrática - Registrada em": "2026-11-17",
     "Monocrática - Prazo": "2026-12-17",
     "Monocrática - Atualizado por": "Triagem (Ab Initio)",
-    "Monocrática - Atualizado em": "2026-11-17"
+    "Monocrática - Atualizado em": "2026-11-17",
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -414684,7 +415804,9 @@
     "Monocrática - Registrada em": "2026-09-30",
     "Monocrática - Prazo": "2026-10-30",
     "Monocrática - Atualizado por": "Planilha de monocráticas de 09/11/2026",
-    "Monocrática - Atualizado em": "2026-11-15"
+    "Monocrática - Atualizado em": "2026-11-15",
+    "Monocrática - Etapa": "Assinada",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -414907,7 +416029,10 @@
     "Motivo da remarcação": "",
     "sessoes": []
    },
-   "controles": {}
+   "controles": {
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
+   }
   },
   {
    "processo": "5030955-30.2025.4.03.0000",
@@ -415147,7 +416272,10 @@
     "Motivo da remarcação": "",
     "sessoes": []
    },
-   "controles": {}
+   "controles": {
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
+   }
   },
   {
    "processo": "5030963-07.2025.4.03.0000",
@@ -415355,7 +416483,9 @@
     "Monocrática - Prazo": "2026-12-17",
     "Monocrática - Atualizado por": "Bruno",
     "Monocrática - Atualizado em": "2026-11-26",
-    "Monocrática - Observação": "Destino ajustado pela triagem em 26/11/2026: ato a proferir é voto (Julgamento do agravo (voto))"
+    "Monocrática - Observação": "Destino ajustado pela triagem em 26/11/2026: ato a proferir é voto (Julgamento do agravo (voto))",
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -415578,7 +416708,10 @@
     "Motivo da remarcação": "",
     "sessoes": []
    },
-   "controles": {}
+   "controles": {
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
+   }
   },
   {
    "processo": "5031183-68.2026.4.03.0000",
@@ -416639,7 +417772,9 @@
    },
    "controles": {
     "Monocrática - Atualizado por": "Bruno",
-    "Monocrática - Atualizado em": "2026-11-21"
+    "Monocrática - Atualizado em": "2026-11-21",
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -417106,7 +418241,9 @@
    "controles": {
     "Monocrática - Registrada em": "2026-11-21",
     "Monocrática - Atualizado por": "Bruno",
-    "Monocrática - Atualizado em": "2026-11-26"
+    "Monocrática - Atualizado em": "2026-11-26",
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -417364,7 +418501,9 @@
     "Monocrática - Prazo": "21/12/2026",
     "Monocrática - Observação": "Coleção Despacho · Vista ao MPF · triagem adp-ai A5",
     "Monocrática - Atualizado por": "Bruno",
-    "Monocrática - Atualizado em": "2026-11-26"
+    "Monocrática - Atualizado em": "2026-11-26",
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -418034,7 +419173,9 @@
     "Monocrática - Registrada em": "2026-10-15",
     "Monocrática - Prazo": "2026-11-14",
     "Monocrática - Atualizado por": "Planilha de monocráticas de 09/11/2026",
-    "Monocrática - Atualizado em": "2026-11-15"
+    "Monocrática - Atualizado em": "2026-11-15",
+    "Monocrática - Etapa": "Assinada",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -418257,7 +419398,9 @@
    },
    "controles": {
     "Monocrática - Atualizado por": "Bruno",
-    "Monocrática - Atualizado em": "2026-11-21"
+    "Monocrática - Atualizado em": "2026-11-21",
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -418635,7 +419778,9 @@
     "Monocrática - Prazo": "2026-11-18",
     "Monocrática - Observação": "[VALIDAR] enviada para assinatura em 26/10/2026: a planilha não traz a data de envio; usada a data da minuta",
     "Monocrática - Atualizado por": "Bruno",
-    "Monocrática - Atualizado em": "2026-12-12"
+    "Monocrática - Atualizado em": "2026-12-12",
+    "Monocrática - Etapa": "Publicada",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -419020,7 +420165,10 @@
     "Motivo da remarcação": "",
     "sessoes": []
    },
-   "controles": {}
+   "controles": {
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
+   }
   },
   {
    "processo": "5033050-96.2026.4.03.0000",
@@ -419829,6 +420977,10 @@
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
     "sessoes": []
+   },
+   "controles": {
+    "Monocrática - Etapa": "Minutada",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -420630,7 +421782,7 @@
     ]
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Monocrática",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -420667,6 +421819,11 @@
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
     "sessoes": []
+   },
+   "controles": {
+    "Monocrática - Origem": "migracao_15_12",
+    "Monocrática - Certeza": "Média",
+    "Monocrática - Etapa": "Triada"
    }
   },
   {
@@ -421437,7 +422594,7 @@
     ]
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Monocrática",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -421474,6 +422631,11 @@
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
     "sessoes": []
+   },
+   "controles": {
+    "Monocrática - Origem": "migracao_15_12",
+    "Monocrática - Certeza": "Média",
+    "Monocrática - Etapa": "Triada"
    }
   },
   {
@@ -423713,7 +424875,9 @@
     "Sensível - Responsável": "",
     "Sensível - Observação": "",
     "Monocrática - Atualizado por": "Wellington",
-    "Monocrática - Atualizado em": "2026-11-27"
+    "Monocrática - Atualizado em": "2026-11-27",
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -424244,7 +425408,9 @@
     "Sensível - Responsável": "",
     "Sensível - Observação": "",
     "Monocrática - Atualizado por": "Wellington",
-    "Monocrática - Atualizado em": "2026-11-26"
+    "Monocrática - Atualizado em": "2026-11-26",
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -427669,7 +428835,10 @@
     "Motivo da remarcação": "",
     "sessoes": []
    },
-   "controles": {}
+   "controles": {
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
+   }
   },
   {
    "processo": "5119973-04.2026.4.03.9999",
@@ -436157,7 +437326,9 @@
    "controles": {
     "Monocrática - Registrada em": "2026-11-25",
     "Monocrática - Atualizado por": "Bruno",
-    "Monocrática - Atualizado em": "2026-11-25"
+    "Monocrática - Atualizado em": "2026-11-25",
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -437728,7 +438899,10 @@
      }
     ]
    },
-   "controles": {}
+   "controles": {
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
+   }
   },
   {
    "processo": "5313106-11.2026.4.03.9999",
@@ -438190,6 +439364,10 @@
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
     "sessoes": []
+   },
+   "controles": {
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -439262,7 +440440,9 @@
    "controles": {
     "Monocrática - Registrada em": "2026-11-25",
     "Monocrática - Atualizado por": "Bruno",
-    "Monocrática - Atualizado em": "2026-11-25"
+    "Monocrática - Atualizado em": "2026-11-25",
+    "Monocrática - Etapa": "Candidata",
+    "Monocrática - Origem": "migracao_15_12"
    }
   },
   {
@@ -439784,7 +440964,7 @@
     ]
    },
    "producao": {
-    "Destino": "",
+    "Destino": "Monocrática",
     "SERVIDOR": "",
     "MINUTADO": "",
     "Refinado": "",
@@ -439821,6 +441001,11 @@
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
     "sessoes": []
+   },
+   "controles": {
+    "Monocrática - Origem": "migracao_15_12",
+    "Monocrática - Certeza": "Alta",
+    "Monocrática - Etapa": "Apta para minutar"
    }
   },
   {
