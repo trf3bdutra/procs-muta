@@ -6,7 +6,7 @@
   "arquivo": "acervo/fonte.json",
   "chave": "processo"
  },
- "atualizado_em": "2026-12-15T18:09:32.955Z",
+ "atualizado_em": "2026-12-15T18:09:46.809Z",
  "registros": [
   {
    "processo": "0000011-75.2025.4.03.6000",
@@ -223520,7 +223520,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-15T18:09:32.955Z",
+    "atualizado_em": "2026-12-15T18:09:46.809Z",
     "Autos - Inteiro teor": "Peça essencial sem texto",
     "Autos - Peças essenciais sem texto": "407300202 (Procuração/Habilitação)",
     "Autos - Extraído em": "2026-12-15",
@@ -223930,7 +223930,10 @@
       "confirmado": "Não"
      }
     ],
-    "Preparo - Recorrente": "ROSELI TEREZINHA MARTINHAGO"
+    "Preparo - Recorrente": "ROSELI TEREZINHA MARTINHAGO",
+    "Preparo - ID recurso": "407301898",
+    "Preparo - ID AJG": "407301897",
+    "Preparo - Situação AJG": "Deferida"
    },
    "producao": {
     "Destino": "",
