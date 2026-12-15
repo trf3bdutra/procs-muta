@@ -12,8 +12,11 @@ on:
   workflow_dispatch:
 permissions:
   contents: write
+# Grupo próprio (15/12/2026): no grupo acervo-fonte, o lote do DJEN na fila cancelava a carga do acervo que estava na fila
+# (o GitHub guarda um só pendente por grupo) e a carga ficava parada em acervo/entrada até o próximo envio. A junção
+# refaz sozinha se o repositório andar no meio (3x), então pode correr ao lado da carga.
 concurrency:
-  group: acervo-fonte
+  group: djen-fonte
   cancel-in-progress: false
 jobs:
   juntar:
