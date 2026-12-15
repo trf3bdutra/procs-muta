@@ -6,7 +6,7 @@
   "arquivo": "acervo/fonte.json",
   "chave": "processo"
  },
- "atualizado_em": "2026-12-14T22:20:57.000Z",
+ "atualizado_em": "2026-12-15T07:00:20.901Z",
  "registros": [
   {
    "processo": "0000011-75.2025.4.03.6000",
@@ -395884,7 +395884,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-11-16T18:02:28.528Z"
+    "atualizado_em": "2026-12-15T07:00:20.901Z"
    },
    "triagem": {
     "Urgência": "",
@@ -395938,7 +395938,7 @@
    },
    "producao": {
     "Destino": "Monocrática",
-    "SERVIDOR": "",
+    "SERVIDOR": "Bruno",
     "MINUTADO": "",
     "Refinado": "",
     "CORRETOR": "",
@@ -395975,7 +395975,8 @@
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
     "sessoes": []
-   }
+   },
+   "controles": {}
   },
   {
    "processo": "5023103-18.2026.4.03.0000",
