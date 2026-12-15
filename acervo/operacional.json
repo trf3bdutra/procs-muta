@@ -6,7 +6,7 @@
   "arquivo": "acervo/fonte.json",
   "chave": "processo"
  },
- "atualizado_em": "2026-12-15T18:10:56.209Z",
+ "atualizado_em": "2026-12-15T18:34:16.048Z",
  "registros": [
   {
    "processo": "0000011-75.2025.4.03.6000",
@@ -169342,7 +169342,99 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-11T19:19:43.000Z"
+    "atualizado_em": "2026-12-15T18:34:16.048Z",
+    "Outras peças": [
+     {
+      "tipo": "Informação",
+      "ids": "415715543",
+      "data": "2026-12-03"
+     },
+     {
+      "tipo": "Certidão",
+      "ids": "415715542",
+      "data": "2026-12-03"
+     },
+     {
+      "tipo": "Diligência (intimação positiva LUCAS)",
+      "ids": "415715540",
+      "data": "2026-11-06"
+     },
+     {
+      "tipo": "Certidão de devolução de mandado (intimação positiva Lucas whatsapp)",
+      "ids": "415715541",
+      "data": "2026-11-06"
+     },
+     {
+      "tipo": "Despacho",
+      "ids": "415715539",
+      "data": "2026-10-15"
+     },
+     {
+      "tipo": "Despacho",
+      "ids": "384688790",
+      "data": "2026-07-07"
+     },
+     {
+      "tipo": "Informação",
+      "ids": "372607678",
+      "data": "2026-05-11"
+     },
+     {
+      "tipo": "Apelação",
+      "ids": "372607676",
+      "data": "2026-05-11"
+     },
+     {
+      "tipo": "Custas (5000991 91)",
+      "ids": "372607677",
+      "data": "2026-05-11"
+     },
+     {
+      "tipo": "Sentença",
+      "ids": "372607675",
+      "data": "2026-04-30"
+     },
+     {
+      "tipo": "Certidão",
+      "ids": "372607674",
+      "data": "2026-04-17"
+     },
+     {
+      "tipo": "Custas",
+      "ids": "372607673",
+      "data": "2026-04-16"
+     },
+     {
+      "tipo": "Petição Inicial",
+      "ids": "372607667",
+      "data": "2026-04-01"
+     },
+     {
+      "tipo": "Certidão de Dívida Ativa - CDA (CPD)",
+      "ids": "372607668",
+      "data": "2026-04-01"
+     },
+     {
+      "tipo": "Procuração/substabelecimento sem reserva de poderes (Procuração)",
+      "ids": "372607669",
+      "data": "2026-04-01"
+     },
+     {
+      "tipo": "Outros Documentos (POSIÇÃO FINANCEIRA)",
+      "ids": "372607670",
+      "data": "2026-04-01"
+     },
+     {
+      "tipo": "Outros Documentos (Receita Federal do Brasil)",
+      "ids": "372607671",
+      "data": "2026-04-01"
+     },
+     {
+      "tipo": "Outros Documentos (TERMO DE POSSE)",
+      "ids": "372607672",
+      "data": "2026-04-01"
+     }
+    ]
    },
    "triagem": {
     "Urgência": "",
@@ -169434,7 +169526,8 @@
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
     "sessoes": []
-   }
+   },
+   "controles": {}
   },
   {
    "processo": "5000993-92.2025.4.03.6003",
