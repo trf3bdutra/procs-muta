@@ -144,3 +144,13 @@ test('padrão único (15/12/2026): certeza e etapa da ficha, e a trava da Linha 
   assert.equal(F.mudancaCoerente(r, { producao: { 'Mono - Fundamento': 'IV · AI 5004733-88.2026.4.03.0000' }, controles: { 'Monocrática - Etapa': 'Apta para minutar' } }).controles['Monocrática - Etapa'], 'Apta para minutar');
   assert.equal(F.mudancaCoerente(r, { controles: { 'Monocrática - Etapa': 'Triada' } }).controles['Monocrática - Etapa'], 'Triada');
 });
+
+test('a regra da Linha do gabinete é a mesma no Cognitio e na HERO (15/12/2026)', () => {
+  const fs = require('node:fs'), path = require('node:path'), raiz = path.join(__dirname, '../../..');
+  const src = fs.readFileSync(path.join(raiz, 'apoio/ex-officio/api/_ficha.js'), 'utf8');
+  const [, inc, par] = /const LINHA_INC=(.*?), LINHA_PAR=(.*?);\n/.exec(src);
+  assert.ok(fs.readFileSync(path.join(raiz, 'cognitio/index.html'), 'utf8').includes('const COG_LINHA_INC=' + inc + ',COG_LINHA_PAR=' + par + ';'));
+  assert.ok(fs.readFileSync(path.join(raiz, 'extensao/gabinete.js'), 'utf8').includes('var HP_LINHA_INC=' + inc + ',HP_LINHA_PAR=' + par + ';'));
+  const F = require('../api/_ficha.js'), r = { triagem: { 'Hipóteses Monocrática': 'Linha do gabinete ou da Turma Regional (artigo 932 do CPC)', 'Art. 932 - Nota de enquadramento': 'IV · AI 5004733-88.2026.4.03.0000' } };
+  assert.equal(F.mudancaCoerente(r, { controles: { 'Monocrática - Etapa': 'Apta para minutar' } }).controles['Monocrática - Etapa'], 'Apta para minutar', 'o paradigma na nota de enquadramento basta');
+});

@@ -95,7 +95,7 @@ function montar({ fila, registros, base, tg, conselhos, preferenciais }) {
       proposta: x.proposta || limpa(p['Mono - Fundamento'] || t['Proposta de julgamento']),
       art932: x.art932 || limpa(t['Hipóteses Monocrática']), precedente: x.precedente || '',
       certeza: c['Monocrática - Certeza'] || x.certeza || '', etapaFicha: c['Monocrática - Etapa'] || '', pontoIncerto: limpa(c['Monocrática - Ponto incerto']),
-      minutaLink: c['Monocrática - Minuta (link)'] || '', linhaFalta: linhaFalta(t['Hipóteses Monocrática'], p['Mono - Fundamento']), bloco: x.bloco || (x.origens.indexOf('Triagem de Gabinete') >= 0 ? 'Triagem de Gabinete (12/12)' : (p['Lote - Tipo de caso'] || b.assunto || 'Sem bloco')),
+      minutaLink: c['Monocrática - Minuta (link)'] || '', linhaFalta: linhaFalta(t['Hipóteses Monocrática'], (p['Mono - Fundamento'] || '') + ' ' + (t['Art. 932 - Nota de enquadramento'] || '')), bloco: x.bloco || (x.origens.indexOf('Triagem de Gabinete') >= 0 ? 'Triagem de Gabinete (12/12)' : (p['Lote - Tipo de caso'] || b.assunto || 'Sem bloco')),
       conferencia: x.conferencia || '', tarefa, desde: b.desde || '', naMinutar: MINUTAR.indexOf(tarefa) >= 0,
       aba: aba(classe, tarefa), etapa: etapa(p), destino: p.Destino || '',
       servidor: p.SERVIDOR || '', corretor: p.CORRETOR || '', dataMinuta: p.MINUTADO || '', tipoAto: p['Mono - Tipo de ato'] || '',
