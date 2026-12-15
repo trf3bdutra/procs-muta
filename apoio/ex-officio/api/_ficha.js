@@ -357,13 +357,20 @@ function destinoCoerente(r,m){
 /* Normalização compartilhada: a data explícita prevalece sobre o indicador,
    sem inventar datas quando a equipe marca somente o indicador. */
 /* remessa necessária (marcada no painel → Reexame - Cabimento "Cabível"; desmarcada só limpa o "Cabível") e multa (art. 1.026 → ED - Multa; art. 1.021 → AgInt - Multa; "Sem multa" pelo tipo de julgamento) */
+/* 15/12/2026 (padrão único das monocráticas, decisão do gestor): "Linha do gabinete" só com o inciso do art. 932 e o número do paradigma
+   em "Precedente ou fundamento" (producao.Mono - Fundamento); sem os dois, o processo não passa a "Apta para minutar". A mesma regra está em _painelmono.js › linhaFalta e no Ex Officio (pmLinhaFalta). */
+const LINHA_INC=/(?:^|[^A-Za-z])(?:III|IV|V)(?:\s*,\s*[abc])?(?![A-Za-z])/, LINHA_PAR=/\d{7}-\d{2}\.\d{4}\.\d\.\d{2}\.\d{4}|\b(?:Tema|S[úu]mula|IRDR|IAC|ADI|ADC|ADPF|RE|REsp|AgInt|AI|ApCiv|ApelRemNec|RemNecCiv|CC|MS)\b[^\d\n]{0,14}\d/i;
+function linhaFalta(hip,fund){if(!/^Linha do gabinete/.test(String(hip||'')))return '';const f=String(fund||'');const a=[];if(!LINHA_INC.test(f))a.push('o inciso do art. 932');if(!LINHA_PAR.test(f))a.push('o número do paradigma');return a.join(' e ');}
+function travaLinha(r,m){const C=m.controles||{};if(!Object.prototype.hasOwnProperty.call(C,'Monocrática - Etapa')||C['Monocrática - Etapa']!=='Apta para minutar')return m;
+ const T=m.triagem||{},P=m.producao||{},has=(o,k)=>Object.prototype.hasOwnProperty.call(o,k),hip=has(T,'Hipóteses Monocrática')?T['Hipóteses Monocrática']:(r.triagem||{})['Hipóteses Monocrática'],fund=has(P,'Mono - Fundamento')?P['Mono - Fundamento']:(r.producao||{})['Mono - Fundamento'];
+ const falta=linhaFalta(hip,fund);if(falta){const e=new Error('Linha do gabinete: falta '+falta+' em "Precedente ou fundamento" para marcar "Apta para minutar".');e.status=400;throw e;}return m;}
 function resolveCartao(r,m){const K='_cartaoRes',x=m[K];delete m[K];if(!x)return m;const t=(r&&r.triagem)||{},set=(s,k,v)=>{(m[s]||(m[s]={}))[k]=v;};
  if(x.remessa===true)set('triagem','Reexame - Cabimento','Cabível');else if(x.remessa===false&&t['Reexame - Cabimento']==='Cabível')set('triagem','Reexame - Cabimento','');
  if(x.multa!=null){const tj=x.tipoJ||(m.triagem||{})['Tipo de Julgamento']||t['Tipo de Julgamento']||'',v=x.multa;
   const k=/1\.021/.test(v)?'AgInt - Multa':/1\.026/.test(v)?'ED - Multa':tj==='Agravo Interno'?'AgInt - Multa':tj==='Embargos de Declaração'?'ED - Multa':'';if(k)set('producao',k,v);}
  return m;}
 function mudancaCoerente(r,mud){
- const m=destinoCoerente(r,resolveCartao(r,JSON.parse(JSON.stringify(mud||{})))),p=m.producao||{};
+ const m=travaLinha(r,destinoCoerente(r,resolveCartao(r,JSON.parse(JSON.stringify(mud||{}))))),p=m.producao||{};
  [['Data da Revisão','CORRIGIDO'],['Minuta no PJe - Data','Minuta no PJe'],['Data da Liberação','LIBERADO'],['Data da Assinatura','Assinado'],['Mono - Data da publicação','Publicado']].forEach(([data,flag])=>{
    if(Object.prototype.hasOwnProperty.call(p,data))p[flag]=String(p[data]||'').trim()?'Sim':'';
  });
@@ -736,6 +743,7 @@ module.exports.fonteDe = fonteDe;
 module.exports.registro = registro;
 module.exports.aplica = aplica;
 module.exports.mudancaCoerente = mudancaCoerente;
+module.exports.linhaFalta = linhaFalta;
 module.exports.regras = regras;
 module.exports.ondeEsta = ondeEsta;
 module.exports.aplicaCartao = aplicaCartao;
