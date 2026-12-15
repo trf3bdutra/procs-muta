@@ -6,7 +6,7 @@
   "arquivo": "acervo/fonte.json",
   "chave": "processo"
  },
- "atualizado_em": "2026-12-15T18:02:07.233Z",
+ "atualizado_em": "2026-12-15T18:02:45.051Z",
  "registros": [
   {
    "processo": "0000011-75.2025.4.03.6000",
@@ -456553,7 +456553,268 @@
     "Contrarrazões - Situação": "",
     "Recursos": "",
     "Contrarrazões": "",
-    "Outras peças": "",
+    "Outras peças": [
+     {
+      "tipo": "Parecer \"Falta de Interesse\" (MP)",
+      "ids": "416877648",
+      "data": "2026-12-14"
+     },
+     {
+      "tipo": "Intimação",
+      "ids": "416569354",
+      "data": "2026-12-11"
+     },
+     {
+      "tipo": "Certidão",
+      "ids": "416569353",
+      "data": "2026-12-11"
+     },
+     {
+      "tipo": "Informação",
+      "ids": "414865447",
+      "data": "2026-11-27"
+     },
+     {
+      "tipo": "Outras peças (CIÊNCIA COM RENÚNCIA AO PRAZO)",
+      "ids": "414865446",
+      "data": "2026-10-29"
+     },
+     {
+      "tipo": "Ciência",
+      "ids": "414865445",
+      "data": "2026-10-20"
+     },
+     {
+      "tipo": "Informações Prestadas",
+      "ids": "414865442",
+      "data": "2026-10-13"
+     },
+     {
+      "tipo": "Informações Prestadas (Despacho de Encaminhamento (3))",
+      "ids": "414865443",
+      "data": "2026-10-13"
+     },
+     {
+      "tipo": "Informações Prestadas (Pesquisa Fiscal (9))",
+      "ids": "414865444",
+      "data": "2026-10-13"
+     },
+     {
+      "tipo": "Diligência",
+      "ids": "414865440",
+      "data": "2026-10-07"
+     },
+     {
+      "tipo": "Diligência (50034957620264036000 EMAIL CONFIRMAÇÃO DE RECEBIMENTO INTIMAÇÃO DELEGADO RECEITA FEDERAL)",
+      "ids": "414865441",
+      "data": "2026-10-07"
+     },
+     {
+      "tipo": "Intimação",
+      "ids": "414865439",
+      "data": "2026-10-05"
+     },
+     {
+      "tipo": "Parecer \"Falta de Interesse\" (MP)",
+      "ids": "414865437",
+      "data": "2026-09-03"
+     },
+     {
+      "tipo": "Outras peças (COMPROVANTE DE INSTERPOSIÇÃO DE AGRAVO DE INSTRUMENTO)",
+      "ids": "414865435",
+      "data": "2026-08-26"
+     },
+     {
+      "tipo": "Documento Comprobatório (comprovante)",
+      "ids": "414865436",
+      "data": "2026-08-26"
+     },
+     {
+      "tipo": "Informações Prestadas (10265306976202683 5003495 76.2026.4.03.6000)",
+      "ids": "414865434",
+      "data": "2026-08-17"
+     },
+     {
+      "tipo": "Certidão de devolução de mandado",
+      "ids": "414865433",
+      "data": "2026-08-08"
+     },
+     {
+      "tipo": "Diligência",
+      "ids": "414865432",
+      "data": "2026-08-08"
+     },
+     {
+      "tipo": "Manifestação (Ingresso em mandado de segurança)",
+      "ids": "414865331",
+      "data": "2026-08-04"
+     },
+     {
+      "tipo": "Notificação e intimação",
+      "ids": "414865330",
+      "data": "2026-07-31"
+     },
+     {
+      "tipo": "Certidão",
+      "ids": "414865329",
+      "data": "2026-07-31"
+     },
+     {
+      "tipo": "Decisão",
+      "ids": "414865328",
+      "data": "2026-07-27"
+     },
+     {
+      "tipo": "Emenda à Inicial",
+      "ids": "414865324",
+      "data": "2026-07-20"
+     },
+     {
+      "tipo": "Emenda à Inicial (MANIF EMENDA ALBERTO DE SOUZA COIMBRA adequar valor causa juntar custas complementares (1)8730)",
+      "ids": "414865325",
+      "data": "2026-07-20"
+     },
+     {
+      "tipo": "Documento Comprobatório (GRU GUIA DE CUSTAs complementar alberto873094)",
+      "ids": "414865326",
+      "data": "2026-07-20"
+     },
+     {
+      "tipo": "Documento Comprobatório (comprovante2026 07 17 144901 (1)873095)",
+      "ids": "414865327",
+      "data": "2026-07-20"
+     },
+     {
+      "tipo": "Despacho",
+      "ids": "414865323",
+      "data": "2026-06-23"
+     },
+     {
+      "tipo": "Comprovante de Recolhimento de Preparo",
+      "ids": "414865319",
+      "data": "2026-06-23"
+     },
+     {
+      "tipo": "Petição intercorrente (Pet Juntada851351)",
+      "ids": "414865320",
+      "data": "2026-06-23"
+     },
+     {
+      "tipo": "Documento Comprobatório (GRU GUIA DE CUSTAS (19) (1)851349)",
+      "ids": "414865321",
+      "data": "2026-06-23"
+     },
+     {
+      "tipo": "Documento Comprobatório (Comprovante Alberto851348)",
+      "ids": "414865322",
+      "data": "2026-06-23"
+     },
+     {
+      "tipo": "Outras peças (CIÊNCIA, COM RENÚNCIA AO PRAZO)",
+      "ids": "414865318",
+      "data": "2026-06-10"
+     },
+     {
+      "tipo": "Despacho",
+      "ids": "414865317",
+      "data": "2026-06-08"
+     },
+     {
+      "tipo": "Certidão",
+      "ids": "414865314",
+      "data": "2026-05-29"
+     },
+     {
+      "tipo": "Outros Documentos (QrCode para pagamento de custas complementares via pix)",
+      "ids": "414865315",
+      "data": "2026-05-29"
+     },
+     {
+      "tipo": "Outros Documentos (CÁLCULO CUSTAS COMPLEMENTARES)",
+      "ids": "414865316",
+      "data": "2026-05-29"
+     },
+     {
+      "tipo": "Petição intercorrente (Petição)",
+      "ids": "414865310",
+      "data": "2026-05-29"
+     },
+     {
+      "tipo": "Petição intercorrente (Pet Juntada830866)",
+      "ids": "414865311",
+      "data": "2026-05-29"
+     },
+     {
+      "tipo": "Custas (GRU GUIA DE CUSTAS (1) (7)830864)",
+      "ids": "414865312",
+      "data": "2026-05-29"
+     },
+     {
+      "tipo": "Documento Comprobatório (2026 05 28 172142830862)",
+      "ids": "414865313",
+      "data": "2026-05-29"
+     },
+     {
+      "tipo": "Certidão",
+      "ids": "414865309",
+      "data": "2026-05-27"
+     },
+     {
+      "tipo": "Petição intercorrente",
+      "ids": "414865305",
+      "data": "2026-05-27"
+     },
+     {
+      "tipo": "Petição intercorrente (RETIFICAR VALOR DA CAUSA827867)",
+      "ids": "414865306",
+      "data": "2026-05-27"
+     },
+     {
+      "tipo": "Documento Comprobatório (ALTERAÇÃO CONTRATO SOCIAL)",
+      "ids": "414865307",
+      "data": "2026-05-27"
+     },
+     {
+      "tipo": "Documento de Identificação (CNH)",
+      "ids": "414865308",
+      "data": "2026-05-27"
+     },
+     {
+      "tipo": "Despacho",
+      "ids": "414865304",
+      "data": "2026-05-08"
+     },
+     {
+      "tipo": "Certidão",
+      "ids": "414865303",
+      "data": "2026-05-06"
+     },
+     {
+      "tipo": "Petição Inicial (MANDADO DE SEGURANÇA COM PEDIDO DE TUTELA LIMINAR)",
+      "ids": "414865298",
+      "data": "2026-05-05"
+     },
+     {
+      "tipo": "Petição inicial - PDF (REVISÃO MS REMESSA ALBERTO DE SOUZA COIMBRA805448)",
+      "ids": "414865299",
+      "data": "2026-05-05"
+     },
+     {
+      "tipo": "Procuração/substabelecimento com reserva de poderes (PROCURAÇÃO JURÍDICA)",
+      "ids": "414865300",
+      "data": "2026-05-05"
+     },
+     {
+      "tipo": "Documento Comprobatório (CARTAO CNPJ805452)",
+      "ids": "414865301",
+      "data": "2026-05-05"
+     },
+     {
+      "tipo": "Documento Comprobatório (RelatórioSituaçãoFiscal 31021764000197 20260429805446)",
+      "ids": "414865302",
+      "data": "2026-05-05"
+     }
+    ],
     "Classificação documental": "",
     "Mapa de próximos passos": "",
     "Responsável": "",
@@ -456565,7 +456826,7 @@
     "Conferência dos autos": "",
     "Notas fixadas": "",
     "Observações": "",
-    "atualizado_em": "2026-12-15T18:02:07.232Z"
+    "atualizado_em": "2026-12-15T18:02:45.051Z"
    },
    "triagem": {
     "Impugnada - ID": "",
