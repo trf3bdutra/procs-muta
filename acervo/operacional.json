@@ -6,7 +6,7 @@
   "arquivo": "acervo/fonte.json",
   "chave": "processo"
  },
- "atualizado_em": "2026-12-15T18:34:16.048Z",
+ "atualizado_em": "2026-12-15T18:34:29.802Z",
  "registros": [
   {
    "processo": "0000011-75.2025.4.03.6000",
@@ -169342,7 +169342,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-15T18:34:16.048Z",
+    "atualizado_em": "2026-12-15T18:34:29.802Z",
     "Outras peças": [
      {
       "tipo": "Informação",
@@ -169454,14 +169454,14 @@
     "Tempest - Ciência": "",
     "Tempest - Hora protocolo": "",
     "Tempest - Limite PJe": "",
-    "Tipo de Julgamento": "",
+    "Tipo de Julgamento": "Apelação",
     "Hipóteses Monocrática": "",
     "Tempestividade": "",
     "Preparo": "",
     "AJG": "",
     "DPU (controle)": "",
     "Representação": "",
-    "ID da Procuração": "",
+    "ID da Procuração": "372607669",
     "Impedimento / Suspeição": "",
     "Observação do Impedimento": "",
     "Regularidade": "",
@@ -169486,7 +169486,15 @@
     "O que falta sanar": "",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Procurações": [
+     {
+      "id": "372607669",
+      "data": "2022-01-10",
+      "validade": "Válida",
+      "advogados": "LUIS CLAUDIO ALVES PEREIRA (OAB/MS 7.682) · MARCELO NOGUEIRA DA SILVA (OAB/MS 13.300)"
+     }
+    ]
    },
    "producao": {
     "Destino": "",
