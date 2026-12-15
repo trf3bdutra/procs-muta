@@ -154,3 +154,12 @@ test('a regra da Linha do gabinete é a mesma no Cognitio e na HERO (15/12/2026)
   const F = require('../api/_ficha.js'), r = { triagem: { 'Hipóteses Monocrática': 'Linha do gabinete ou da Turma Regional (artigo 932 do CPC)', 'Art. 932 - Nota de enquadramento': 'IV · AI 5004733-88.2026.4.03.0000' } };
   assert.equal(F.mudancaCoerente(r, { controles: { 'Monocrática - Etapa': 'Apta para minutar' } }).controles['Monocrática - Etapa'], 'Apta para minutar', 'o paradigma na nota de enquadramento basta');
 });
+
+test('a trava da Linha vale também quando já está Apta e se muda a hipótese ou o fundamento', () => {
+  const F = require('../api/_ficha.js'), L = 'Linha do gabinete ou da Turma Regional (artigo 932 do CPC)';
+  const apta = { triagem: { 'Hipóteses Monocrática': 'IV b · contrário a repetitivo do STF ou STJ' }, controles: { 'Monocrática - Etapa': 'Apta para minutar' } };
+  assert.throws(() => F.mudancaCoerente(apta, { triagem: { 'Hipóteses Monocrática': L } }), /Linha do gabinete: falta/);
+  const aptaL = { triagem: { 'Hipóteses Monocrática': L }, producao: { 'Mono - Fundamento': 'IV · AI 5004733-88.2026.4.03.0000' }, controles: { 'Monocrática - Etapa': 'Apta para minutar' } };
+  assert.throws(() => F.mudancaCoerente(aptaL, { producao: { 'Mono - Fundamento': '' } }), /Linha do gabinete: falta/);
+  assert.ok(F.mudancaCoerente({ ...aptaL, controles: { 'Monocrática - Etapa': 'Minutada' } }, { producao: { 'Mono - Fundamento': '' } }));
+});
