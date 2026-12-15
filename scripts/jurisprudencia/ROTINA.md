@@ -18,6 +18,8 @@ O DJEN (`comunicaapi.pje.jus.br`) e a Base de Jurisprudência do TRF-3 (`web.trf
 | Carga do acervo fonte | GitHub (`acervo-fonte.yml`) | a cada "Atualizar acervo fonte" | Regra do gabinete; histórico das movimentações de tarefa; histórico do DJEN para quem entrou na fonte; DataJud. |
 | Publicação | GitHub (`vercel-caput.yml`) | a cada envio | Republica o Compendium e o Amicus com a coleta nova. |
 
+Sem o computador do gabinete, a parte do acervo fonte também roda pelo navegador: Ex Officio › Caput › Acervo fonte e regras › DJEN › **Rodar agora** (lê o Gab. A dos últimos 30 dias e envia o lote; a API do DJEN responde ao navegador). A série do Relator e o Amicus continuam dependendo da diária.
+
 A janela de cada coleta diária começa 30 dias antes da última coleta registrada (`--margem 30`). Isso pega publicação atrasada. Repetição não entra duas vezes: o histórico junta pelo link do documento.
 
 ## 2. Requisitos do computador

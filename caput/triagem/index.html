@@ -4049,6 +4049,7 @@ function abrirAcervo(aba) {
     else if (k === 'pje') buscarPje();
     else if (/^pl-[si]-(ver|xlsx)$/.test(k)) planilhaAcervo(k[3] === 'i', k.slice(5));
     else if (k === 'datajud') rodarDataJud();
+    else if (k === 'djen') rodarDjen();
     else if (k === 'fechar') { if (IMP && IMP.ocupado) toast('O envio continua; o resultado aparece no painel quando o GitHub terminar.'); fecharGaveta(); } });
   g.addEventListener('change', (e) => { const t = e.target; if (t.dataset.papel != null) { IMP.papeis[t.dataset.papel] = t.value; pintaAcervo(); } });
   pintaAcervo(); iaAba(IMP.aba); fonteInfo().then((i) => { if (i && IMP) { IMP.fonte = i; pintaAcervo(); } }); djenInfo().then((i) => { if (IMP) { IMP.djen = i || { falhou: true }; pintaAcervo(); } }); datajudInfo().then((i) => { if (i && IMP) { IMP.dju = i; pintaAcervo(); } }); }
@@ -4236,7 +4237,9 @@ function pintaAcervo() { const c = $('#ia-c'); if (!c || !IMP) return; const L =
   else { const fo = J.fonte || {}, fi = J.ficha || {}, it = fi.itens || [];
     dj = '<span style="display:block;font-size:12px;margin-top:4px;color:var(--ok,#3f8a63)">● Última junção em ' + dt(J.em) + ' · ' + nf(J.documentos_novos || 0) + ' documento(s) novo(s) · ' + nf((fo.com_djen_novos || 0) + (fo.atualizados || 0)) + ' processo(s) da fonte atualizados · ' + nf(fi.registrados || 0) + ' registro(s) na ficha</span>' +
       (it.length ? '<details style="margin-top:4px;font-size:12px"><summary style="cursor:pointer;color:var(--v)">O que o DJEN registrou na ficha</summary><ul style="margin:4px 0 0;padding-left:18px">' + it.map((x) => '<li><span class="mono">' + esc(x.processo) + '</span> · ' + (x.tipo === 'acordao' ? 'acórdão' : 'decisão') + ' · ' + esc(Object.keys(x.campos || {}).map((k) => k.replace(/^(Acórdão|Mono) - /, '') + ': ' + (/^\d{4}-\d\d-\d\d$/.test(x.campos[k]) ? x.campos[k].split('-').reverse().join('/') : x.campos[k])).join(' · ')) + '</li>').join('') + '</ul></details>' : ''); }
-  h += linha('DJEN · Diário de Justiça Eletrônico' + tag('diário · 6h40', '#a57829'), 'Assinatura e publicação de decisões e acórdãos, destinatários e advogados (colunas "DJEN · …"); na ficha, preenche só o que está vazio. A coleta roda no computador do gabinete (o DJEN não responde da nuvem).', dj, '');
+  if (IMP.dje) dj = '<span style="display:block;font-size:12.5px;margin-top:4px;color:' + (IMP.djeBad ? 'var(--r)' : 'var(--ok)') + '">' + IMP.dje + '</span>' + dj;
+  h += linha('DJEN · Diário de Justiça Eletrônico' + tag('diário · 6h40', '#a57829'), 'Assinatura e publicação de decisões e acórdãos, destinatários e advogados (colunas "DJEN · …"); na ficha, preenche só o que está vazio. O DJEN não responde da nuvem: a diária roda no computador do gabinete, e o botão lê daqui, por este navegador, os últimos 30 dias do Gab. A (a série do Relator e o Amicus seguem na diária).', dj,
+    '<button type="button" class="btn" data-ia="djen"' + (IMP.ocupado || IMP.djeRodando ? ' disabled' : '') + '>' + (IMP.djeRodando ? 'DJEN rodando…' : 'Rodar agora') + '</button>');
   h += linha('DataJud · CNJ' + tag('a cada 6 h', '#a57829'), 'Classe, assuntos, órgão, situação e último movimento (colunas "DataJud · …"); não mexe na ficha. Roda sozinho às 2h13, 8h13, 14h13 e 20h13 e em toda carga; o botão roda agora.',
     IMP.dj ? '<span style="display:block;font-size:12.5px;margin-top:4px;color:' + (IMP.djBad ? 'var(--r)' : 'var(--ok)') + '">' + IMP.dj + '</span>' : (IMP.dju ? '<span style="display:block;font-size:12px;margin-top:4px;color:var(--ok,#3f8a63)">● Última rodada em ' + dt(IMP.dju.em) + '</span>' : ''),
     '<button type="button" class="btn" data-ia="datajud"' + (IMP.ocupado || IMP.djRodando ? ' disabled' : '') + '>' + (IMP.djRodando ? 'DataJud rodando…' : 'Rodar agora') + '</button>');
@@ -4259,6 +4262,62 @@ async function lerPlanilhas(files) { const AF = W.CMTAtualizarFonte, X = W.XLSX;
   try { IMP.lidos = await AF.classificar(files, X); IMP.log = ''; } catch (e) { IMP.bad = true; IMP.log = 'Não li as planilhas: ' + ((e && e.message) || e); }
   IMP.ocupado = false; pintaAcervo(); }
 /* DataJud: dispara o Action "Acervo fonte · atualizar" só com o DataJud (workflow_dispatch) e acompanha até gravar */
+/* 15/12/2026 (pedido do gestor): DJEN pelo navegador. A API pública do DJEN (comunicaapi.pje.jus.br) responde ao navegador
+   (CORS aberto), não à nuvem. Lê as comunicações do Gab. A (idOrgao 101584) dia a dia, desde 30 dias antes da última junção
+   (no máximo 60 dias), no formato de scripts/jurisprudencia/djen.py › bruto, e grava um lote em acervo/djen/entrada/*.json.gz:
+   o Action djen-fonte.yml junta ao histórico, atualiza as colunas "DJEN · …" de quem já está na fonte e registra assinatura e
+   publicação na ficha (só em campo vazio). Repetição não entra duas vezes (o histórico junta pelo link). A série do Relator e
+   o Amicus (Gabs. B e C) seguem na coleta diária do computador do gabinete. */
+const DJ_API = 'https://comunicaapi.pje.jus.br/api/v1/comunicacao', DJ_ORG = 101584;
+const DJ_PAPEIS = 'APELANTE|APELADO|AGRAVANTE|AGRAVADO|EMBARGANTE|EMBARGADO|IMPETRANTE|IMPETRADO|PARTE AUTORA|PARTE R[EÉ]|JUIZO RECORRENTE|INTERESSADO|TERCEIRO INTERESSADO|EXEQUENTE|EXECUTADO|RECORRENTE|RECORRIDO|REQUERENTE|REQUERIDO|AUTOR|R[EÉ]U|SUCEDIDO|SUCESSOR|REPRESENTANTE|ASSISTENTE|SUSCITANTE|SUSCITADO|PACIENTE|CUSTOS LEGIS';
+const djN = (t) => String(t == null ? '' : t).replace(/\s+/g, ' ').trim();
+const djRel = (t) => { const m = new RegExp('RELATOR(?:\\(A\\))?:\\s*(.+?)\\s+(?:' + DJ_PAPEIS + '|ADVOGADO|PROCURADOR)\\b').exec(t); return m ? m[1].trim() : ''; };
+const djRelC = (t) => { const m = /(?:Desembargador(?:a)? Federal|Ju[ií]za? Federal Convocad[oa]|Ju[ií]za? Federal)\s+([A-ZÀ-Ú][A-Za-zÀ-ú .'-]+?)\s*\((?:Relator|Relatora)\)/.exec(t || ''); return m ? m[1].trim() : ''; };
+const djIso = (v) => { v = String(v || '').trim(); let m = /(\d{4})-(\d{2})-(\d{2})/.exec(v); if (m) return m[0]; m = /(\d{2})\/(\d{2})\/(\d{4})/.exec(v); return m ? m[3] + '-' + m[2] + '-' + m[1] : ''; };
+const djAss = (l) => { const m = /x=(\d{6})/.exec(l || ''); return m ? '20' + m[1].slice(0, 2) + '-' + m[1].slice(2, 4) + '-' + m[1].slice(4, 6) : ''; };
+const djSan = (t) => String(t || '').replace(/\b\d{3}\.\d{3}\.\d{3}-\d{2}\b/g, '[CPF]').replace(/[\w.+-]+@[\w-]+(?:\.[\w-]+)+/g, '[e-mail]').replace(/\(\d{2}\)\s?9?\d{4}-?\d{4}/g, '[telefone]');
+function djBruto(it) { const t = djN(it.texto), ob = (x) => x && typeof x === 'object' && !Array.isArray(x);
+  const dest = (it.destinatarios || []).filter((d) => ob(d) && djN(d.nome)).map((d) => ({ nome: djN(d.nome), polo: djN(d.polo) }));
+  const adv = (it.destinatarioadvogados || []).map((a) => (ob(a) && ob(a.advogado) ? a.advogado : a)).filter((a) => ob(a) && djN(a.nome)).map((a) => ({ nome: djN(a.nome), oab: djN(a.numero_oab), uf: djN(a.uf_oab) }));
+  return { id: it.id, g: it.idOrgao, o: djN(it.nomeOrgao), p: djN(it.numeroprocessocommascara || it.numero_processo), t: djN(it.tipoDocumento), tc: djN(it.tipoComunicacao),
+    d: djIso(it.data_disponibilizacao || it.datadisponibilizacao), a: djAss(it.link), c: djN(it.nomeClasse), cc: it.codigoClasse, l: it.link || '', nc: it.numeroComunicacao, h: it.hash || '',
+    m: djN(it.meiocompleto || it.meio), st: djN(it.status), dest, adv, rel: djRel(t) || djRelC(t), n: t.length, ini: djSan(t.slice(0, 400)) }; }
+async function djGz64(txt) { const u = new Uint8Array(await new Response(new Blob([txt]).stream().pipeThrough(new CompressionStream('gzip'))).arrayBuffer()); let s = '';
+  for (let i = 0; i < u.length; i += 0x8000) s += String.fromCharCode.apply(null, u.subarray(i, i + 0x8000)); return btoa(s); }
+async function rodarDjen() { const P = PM(); if (!IMP || !P || !P.gravar) return; const k = P.atual || (P.token ? await P.token('Para rodar o DJEN.', true) : '');
+  const base = 'https://api.github.com/repos/trf3bdutra/procs-muta', H = { Accept: 'application/vnd.github+json', Authorization: 'Bearer ' + k, 'X-GitHub-Api-Version': '2022-11-28' };
+  const msg = (t, bad) => { if (!IMP) return; IMP.dje = esc(t); IMP.djeBad = !!bad; pintaAcervo(); };
+  const p2 = (n) => String(n).padStart(2, '0'), isoL = (x) => x.getFullYear() + '-' + p2(x.getMonth() + 1) + '-' + p2(x.getDate()), hoje = new Date();
+  const ult = IMP.djen && IMP.djen.em ? new Date(IMP.djen.em) : hoje, de = new Date(Math.max(Math.min(ult.getTime(), hoje.getTime()) - 30 * 864e5, hoje.getTime() - 60 * 864e5));
+  const dias = []; for (let d = new Date(de.getFullYear(), de.getMonth(), de.getDate()); d <= hoje; d.setDate(d.getDate() + 1)) dias.push(isoL(d));
+  IMP.djeRodando = true; const todos = [], vistos = new Set(), erros = [];
+  try {
+    for (let i = 0; i < dias.length; i++) { msg('Lendo o DJEN do Gab. A: ' + dias[i].split('-').reverse().join('/') + ' (' + (i + 1) + ' de ' + dias.length + ' dias) · ' + nf(todos.length) + ' comunicações…');
+      for (let pg = 1; pg <= 100; pg++) { let j = null;
+        for (let t = 0; t < 3 && !j; t++) { try { const r = await fetch(DJ_API + '?siglaTribunal=TRF3&orgaoId=' + DJ_ORG + '&dataDisponibilizacaoInicio=' + dias[i] + '&dataDisponibilizacaoFim=' + dias[i] + '&itensPorPagina=100&pagina=' + pg, { cache: 'no-store', headers: { Accept: 'application/json' } });
+          if (!r.ok) throw new Error('HTTP ' + r.status); j = await r.json(); } catch (e) { if (t === 2) erros.push(dias[i] + '#' + pg + ': ' + ((e && e.message) || e)); else await new Promise((x) => setTimeout(x, 2000 * (t + 1))); } }
+        if (!j) break; const itens = j.items || [];
+        itens.forEach((it) => { if (it && it.id != null && vistos.has(it.id)) return; if (it && it.id != null) vistos.add(it.id); todos.push(djBruto(it)); });
+        await new Promise((x) => setTimeout(x, 250)); if (itens.length < 100) break; } }
+    if (erros.length && !todos.length) throw new Error('o DJEN não respondeu (' + erros.slice(0, 3).join('; ') + ')');
+    if (!todos.length) { IMP.djeRodando = false; msg('Nenhuma comunicação do Gab. A no DJEN de ' + dias[0].split('-').reverse().join('/') + ' a hoje.'); return; }
+    msg('Enviando ' + nf(todos.length) + ' comunicações ao procs-muta…');
+    const nome = 'acervo/djen/entrada/' + hoje.getFullYear() + p2(hoje.getMonth() + 1) + p2(hoje.getDate()) + '-' + p2(hoje.getHours()) + p2(hoje.getMinutes()) + p2(hoje.getSeconds()) + '-navegador.json.gz';
+    const sha = await P.gravar({ [nome]: { base64: await djGz64(JSON.stringify(todos)) } }, 'DJEN: comunicações do Gab. A de ' + dias[0].split('-').reverse().join('/') + ' a ' + dias[dias.length - 1].split('-').reverse().join('/') + ' para o acervo fonte (' + todos.length + ') · pelo navegador' + (erros.length ? ' · ' + erros.length + ' página(s) com erro' : ''));
+    const t0 = Date.now(); let n = 0, fim = '';
+    while (n++ < 80) { await new Promise((x) => setTimeout(x, 15000)); const min = Math.round((Date.now() - t0) / 60000); let r = null;
+      try { r = await fetch(base + '/actions/runs?head_sha=' + sha + '&per_page=10', { cache: 'no-store', headers: H }); } catch (e) {}
+      if (!r || !r.ok) { fim = 'sem-actions'; break; }
+      const run = ((await r.json()).workflow_runs || []).find((x) => /djen-fonte\.yml$/.test(x.path || ''));
+      if (!run) { msg(nf(todos.length) + ' comunicações enviadas · na fila do GitHub…'); continue; }
+      if (run.status !== 'completed') { msg(nf(todos.length) + ' comunicações enviadas · junção rodando no GitHub (' + min + ' min)…'); continue; }
+      if (run.conclusion !== 'success') throw new Error('a junção terminou com “' + run.conclusion + '” (' + run.html_url + ')');
+      fim = 'ok'; break; }
+    const J = await djenInfo(); if (IMP) { if (J) IMP.djen = J; IMP.djeRodando = false;
+      msg(fim === 'ok' ? 'DJEN em dia: ' + nf(todos.length) + ' comunicações lidas de ' + dias[0].split('-').reverse().join('/') + ' a hoje' + (J ? ' · ' + nf(J.documentos_novos || 0) + ' documento(s) novo(s) no histórico' : '') + (erros.length ? ' · ' + erros.length + ' página(s) do DJEN não responderam' : '') + '.'
+        : nf(todos.length) + ' comunicações enviadas; a junção segue no GitHub e aparece aqui ao terminar.'); }
+    if (fim === 'ok') { try { const A = M().CMTAcervoDados; if (A && A.puxar) await A.puxar(false); } catch (e) {} try { await lerFonte(); construir(); render(); acervoData(); } catch (e) {} }
+  } catch (e) { if (IMP) { IMP.djeRodando = false; msg('Não rodou o DJEN: ' + ((e && e.message) || e), true); } } }
 async function rodarDataJud() { const P = PM(); if (!IMP || !P || !P.gravar) return; const k = P.atual || (P.token ? await P.token('Para rodar o DataJud.', true) : '');
   /* sem depender da permissão de Actions: grava um pedido em acervo/entrada/, que dispara o Action "Acervo fonte · atualizar" (o passo do DataJud roda em todo envio) */
   const base = 'https://api.github.com/repos/trf3bdutra/procs-muta', H = { Accept: 'application/vnd.github+json', Authorization: 'Bearer ' + k, 'X-GitHub-Api-Version': '2022-11-28' }, ramo = P.ramo || 'main';

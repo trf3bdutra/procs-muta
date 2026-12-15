@@ -74,12 +74,12 @@
     if(!r.ok){var m='';try{m=(await r.json()).message||''}catch(e){}throw new Error('HTTP '+r.status+(m?' · '+m:'')+' em '+caminho)}
     return r.json();
   }
-  /* grava vários arquivos num único commit no ramo principal (API Git Data); conteúdo null apaga o arquivo; repete se o ramo andar no meio */
+  /* grava vários arquivos num único commit no ramo principal (API Git Data); conteúdo null apaga o arquivo; {base64:'…'} grava binário (lote .json.gz do DJEN, 15/12/2026); repete se o ramo andar no meio */
   async function gravar(arquivos,mensagem){
     if(!GRAVA)throw new Error('a gravação está desligada nesta versão');
     for(var t=0;t<3;t++){
       var ref=await api('GET','/git/ref/heads/'+REPO.ramo),base=ref.object.sha,cm=await api('GET','/git/commits/'+base),arvore=[];
-      for(var c in arquivos){if(arquivos[c]===null){arvore.push({path:c,mode:'100644',type:'blob',sha:null});continue}var b=await api('POST','/git/blobs',{content:arquivos[c],encoding:'utf-8'});arvore.push({path:c,mode:'100644',type:'blob',sha:b.sha})}
+      for(var c in arquivos){if(arquivos[c]===null){arvore.push({path:c,mode:'100644',type:'blob',sha:null});continue}var v=arquivos[c],b=await api('POST','/git/blobs',v&&typeof v==='object'&&v.base64!=null?{content:v.base64,encoding:'base64'}:{content:v,encoding:'utf-8'});arvore.push({path:c,mode:'100644',type:'blob',sha:b.sha})}
       var nt=await api('POST','/git/trees',{base_tree:cm.tree.sha,tree:arvore});
       var nc=await api('POST','/git/commits',{message:mensagem,tree:nt.sha,parents:[base]});
       try{await api('PATCH','/git/refs/heads/'+REPO.ramo,{sha:nc.sha});return nc.sha}catch(e){if(!/HTTP 422/.test(e.message))throw e}
