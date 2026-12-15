@@ -544,6 +544,12 @@
    "em": "2026-12-15T17:58:20.526Z",
    "quem": "Dalete",
    "onde": "Ex Officio"
+  },
+  {
+   "em": "2026-12-15T18:00:37.647Z",
+   "quem": "nome não cadastrado",
+   "onde": "Ex Officio",
+   "falha": true
   }
  ]
 }
