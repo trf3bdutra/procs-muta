@@ -4724,6 +4724,60 @@
        "apelido": "monocratica_observacao"
       },
       {
+       "rotulo": "Certeza",
+       "chave": "Monocrática - Certeza",
+       "tipo": "lista",
+       "secao": "controles",
+       "opcoes": [
+        "Alta",
+        "Média",
+        "Baixa"
+       ],
+       "regra": "só depois da leitura dos autos; apagada se o destino virar Sessão",
+       "apelido": "monocratica_certeza"
+      },
+      {
+       "rotulo": "Ponto incerto",
+       "chave": "Monocrática - Ponto incerto",
+       "tipo": "texto-longo",
+       "secao": "controles",
+       "regra": "obrigatório na certeza média: o que falta confirmar",
+       "apelido": "monocratica_ponto_incerto"
+      },
+      {
+       "rotulo": "Etapa",
+       "chave": "Monocrática - Etapa",
+       "tipo": "lista",
+       "secao": "controles",
+       "opcoes": [
+        "Candidata",
+        "Triada",
+        "Apta para minutar",
+        "Minutada",
+        "Revisada",
+        "Assinada",
+        "Publicada"
+       ],
+       "regra": "a minuta só começa com certeza alta e sem pendência",
+       "apelido": "monocratica_etapa"
+      },
+      {
+       "rotulo": "Minuta final (link)",
+       "chave": "Monocrática - Minuta (link)",
+       "tipo": "texto",
+       "secao": "controles",
+       "regra": "link do arquivo na pasta única do Drive",
+       "apelido": "monocratica_minuta_link"
+      },
+      {
+       "rotulo": "Origem do dado",
+       "chave": "Monocrática - Origem",
+       "tipo": "texto",
+       "secao": "controles",
+       "regra": "migracao_15_12 = preenchido pela migração; nome = confirmado por pessoa",
+       "apelido": "monocratica_origem"
+      },
+      {
        "rotulo": "Atualizado por",
        "chave": "Monocrática - Atualizado por",
        "tipo": "texto",

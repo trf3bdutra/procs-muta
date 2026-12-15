@@ -350,6 +350,8 @@ function destinoCoerente(r,m){
  if(d!=='Monocrática'&&(has(P,'Destino')||has(T,'Seleção Prévia')))set('producao','Mono - Tipo de ato','');
  if(d!=='Outro destino'&&has(P,'Destino'))set('producao','Destino - Outro','');
  if(d!=='Sessão'&&(has(P,'Destino')||has(A,'Nova sessão de destino')))set('pauta','Nova sessão de destino','');
+ /* 15/12/2026 (padrão único das monocráticas): a certeza da monocrática se apaga quando o destino vira Sessão */
+ if(d==='Sessão'&&has(P,'Destino')&&(r.controles||{})['Monocrática - Certeza'])set('controles','Monocrática - Certeza','');
  return m;
 }
 /* Normalização compartilhada: a data explícita prevalece sobre o indicador,
