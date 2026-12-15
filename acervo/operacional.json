@@ -6,7 +6,7 @@
   "arquivo": "acervo/fonte.json",
   "chave": "processo"
  },
- "atualizado_em": "2026-12-15T18:03:00.544Z",
+ "atualizado_em": "2026-12-15T18:03:26.307Z",
  "registros": [
   {
    "processo": "0000011-75.2025.4.03.6000",
@@ -456826,7 +456826,7 @@
     "Conferência dos autos": "",
     "Notas fixadas": "",
     "Observações": "",
-    "atualizado_em": "2026-12-15T18:03:00.544Z"
+    "atualizado_em": "2026-12-15T18:03:26.307Z"
    },
    "triagem": {
     "Impugnada - ID": "",
@@ -456866,7 +456866,7 @@
     "Destino - Outro Nota": "",
     "Histórico de julgamento": "",
     "Tempestividade": "",
-    "Preparo": "",
+    "Preparo": "Não se aplica",
     "Preparo por recurso": "",
     "Preparo - Recorrente": "",
     "Preparo - ID recurso": "",
@@ -456920,7 +456920,7 @@
     "Dialeticidade - Fundamento": "",
     "Inovação recursal": "",
     "Inovação - Pontos": "",
-    "Reexame - Cabimento": "",
+    "Reexame - Cabimento": "Cabível",
     "Reexame - Fundamento": "",
     "Reexame - Hipótese": "",
     "Reexame - Proveito econômico": "",
