@@ -6,7 +6,7 @@
   "arquivo": "acervo/fonte.json",
   "chave": "processo"
  },
- "atualizado_em": "2026-12-15T18:34:59.000Z",
+ "atualizado_em": "2026-12-15T18:36:04.683Z",
  "registros": [
   {
    "processo": "0000011-75.2025.4.03.6000",
@@ -404398,7 +404398,7 @@
     "Responsável": "",
     "Próxima ação": "Despacho inicial: preparo e contraminuta",
     "Observações": "",
-    "atualizado_em": "2026-12-14T13:44:49.527Z",
+    "atualizado_em": "2026-12-15T18:36:04.683Z",
     "Origem - Juízo": "Vara Federal de Campo Grande [VALIDAR]",
     "Recursos": [
      {
@@ -404415,7 +404415,39 @@
     "Autos - Total": "5",
     "Autos - Sem texto": "340124368",
     "Autos - Inteiro teor": "Lacunas em peças secundárias",
-    "Autos - Peças essenciais sem texto": ""
+    "Autos - Peças essenciais sem texto": "",
+    "Outras peças": [
+     {
+      "tipo": "Decisão Monocrática Terminativa Com Resolução de Mérito",
+      "ids": "414143446",
+      "data": "2026-11-28"
+     },
+     {
+      "tipo": "Certidão",
+      "ids": "365310052",
+      "data": "2026-04-09"
+     },
+     {
+      "tipo": "Decisão",
+      "ids": "362248928",
+      "data": "2026-03-24"
+     },
+     {
+      "tipo": "Custas",
+      "ids": "340124368",
+      "data": "2025-10-20"
+     },
+     {
+      "tipo": "Certidão",
+      "ids": "340110104",
+      "data": "2025-10-20"
+     },
+     {
+      "tipo": "Petição Inicial",
+      "ids": "340087358",
+      "data": "2025-10-20"
+     }
+    ]
    },
    "triagem": {
     "Urgência": "",
