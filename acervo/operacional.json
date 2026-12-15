@@ -6,7 +6,7 @@
   "arquivo": "acervo/fonte.json",
   "chave": "processo"
  },
- "atualizado_em": "2026-12-15T18:36:51.000Z",
+ "atualizado_em": "2026-12-15T20:25:03.198Z",
  "registros": [
   {
    "processo": "0000011-75.2025.4.03.6000",
@@ -368605,7 +368605,7 @@
     "Responsável": "",
     "Próxima ação": "Decisão monocrática do agravo",
     "Observações": "",
-    "atualizado_em": "2026-12-14T13:44:49.573Z",
+    "atualizado_em": "2026-12-15T20:25:03.197Z",
     "Origem - Juízo": "Justiça Federal em Campo Grande [VALIDAR vara]",
     "Recursos": [
      {
@@ -368768,8 +368768,8 @@
    },
    "producao": {
     "Destino": "Monocrática",
-    "SERVIDOR": "",
-    "MINUTADO": "",
+    "SERVIDOR": "Bruno",
+    "MINUTADO": "2026-12-15",
     "Refinado": "",
     "CORRETOR": "",
     "CORRIGIDO": "",
@@ -368820,9 +368820,11 @@
    },
    "controles": {
     "Monocrática - Atualizado por": "Bruno",
-    "Monocrática - Atualizado em": "2026-11-21",
+    "Monocrática - Atualizado em": "2026-12-15",
     "Monocrática - Etapa": "Candidata",
-    "Monocrática - Origem": "migracao_15_12"
+    "Monocrática - Origem": "migracao_15_12",
+    "Monocrática - Origem da indicação": "Ex Officio",
+    "Monocrática - Registrada em": "2026-12-15"
    }
   },
   {
