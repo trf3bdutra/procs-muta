@@ -6,7 +6,7 @@
   "arquivo": "acervo/fonte.json",
   "chave": "processo"
  },
- "atualizado_em": "2026-12-15T18:08:23.000Z",
+ "atualizado_em": "2026-12-15T18:09:32.955Z",
  "registros": [
   {
    "processo": "0000011-75.2025.4.03.6000",
@@ -223520,7 +223520,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-15T18:07:48.010Z",
+    "atualizado_em": "2026-12-15T18:09:32.955Z",
     "Autos - Inteiro teor": "Peça essencial sem texto",
     "Autos - Peças essenciais sem texto": "407300202 (Procuração/Habilitação)",
     "Autos - Extraído em": "2026-12-15",
@@ -223929,7 +223929,8 @@
       "evidencia": "Calendário forense (triagem 12/12/2026): limite 2026-09-22. prazo.js: termo em 31/08/2026, 15 dias úteis, pulado 07/09/2026; limite 22/09/2026, igual ao do PJe.",
       "confirmado": "Não"
      }
-    ]
+    ],
+    "Preparo - Recorrente": "ROSELI TEREZINHA MARTINHAGO"
    },
    "producao": {
     "Destino": "",
