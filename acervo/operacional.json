@@ -6,7 +6,7 @@
   "arquivo": "acervo/fonte.json",
   "chave": "processo"
  },
- "atualizado_em": "2026-12-15T18:10:41.906Z",
+ "atualizado_em": "2026-12-15T18:10:56.209Z",
  "registros": [
   {
    "processo": "0000011-75.2025.4.03.6000",
@@ -223520,7 +223520,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-15T18:10:41.906Z",
+    "atualizado_em": "2026-12-15T18:10:56.209Z",
     "Autos - Inteiro teor": "Peça essencial sem texto",
     "Autos - Peças essenciais sem texto": "407300202 (Procuração/Habilitação)",
     "Autos - Extraído em": "2026-12-15",
@@ -223934,7 +223934,8 @@
     "Preparo - ID recurso": "407301898",
     "Preparo - ID AJG": "407301897",
     "Preparo - Situação AJG": "Deferida",
-    "Status da triagem": "Triado"
+    "Status da triagem": "A triar",
+    "Destino - Confirmado por": "Dalete"
    },
    "producao": {
     "Destino": "",
