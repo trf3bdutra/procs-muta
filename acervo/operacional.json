@@ -6,7 +6,7 @@
   "arquivo": "acervo/fonte.json",
   "chave": "processo"
  },
- "atualizado_em": "2026-12-15T07:00:20.901Z",
+ "atualizado_em": "2026-12-15T15:02:34.978645+00:00",
  "registros": [
   {
    "processo": "0000011-75.2025.4.03.6000",
@@ -458637,7 +458637,12 @@
     "LIBERADO": "2026-11-26",
     "Data da Liberação": "2026-11-26",
     "SERVIDOR": "Victor",
-    "CORRETOR": "Vanilda"
+    "CORRETOR": "Vanilda",
+    "Acórdão - Assinado": "Sim",
+    "Acórdão - Data da publicação": "2026-12-15",
+    "Acórdão - Publicado": "Sim",
+    "DJEN - Registro": "Acórdão assinado em 07/12/2026, disponibilizado no DJEN em 14/12/2026 · Acórdão - Assinado, Acórdão - Data da publicação, Acórdão - Publicado · 2026-12-15",
+    "atualizado_em": "2026-12-15T15:02:34.978645+00:00"
    },
    "pauta": {
     "sessoes": [
