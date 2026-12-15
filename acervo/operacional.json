@@ -6,7 +6,7 @@
   "arquivo": "acervo/fonte.json",
   "chave": "processo"
  },
- "atualizado_em": "2026-12-15T20:25:03.198Z",
+ "atualizado_em": "2026-12-15T21:20:29.732Z",
  "registros": [
   {
    "processo": "0000011-75.2025.4.03.6000",
@@ -380968,7 +380968,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-12T14:08:40.000Z",
+    "atualizado_em": "2026-12-15T21:20:29.731Z",
     "Autos - Inteiro teor": "Lacunas em peças secundárias",
     "Autos - Peças essenciais sem texto": "",
     "Autos - Extraído em": "2026-12-12",
@@ -380980,6 +380980,53 @@
       "parte": "agravante",
       "teses": "efeito suspendivo",
       "pedidos": "A A gravante requer seja o presente recurso conhecido e provido, pugnando , desde logo, pel a concessão de efeito suspensivo. A o final, requer seja dado provimento ao presente recurso para reformar integralmente a decisão agravada, acolhendo-se a exceção de pré - executividade para declarar a…"
+     }
+    ],
+    "Outras peças": [
+     {
+      "tipo": "Certidão",
+      "ids": "405411543",
+      "data": "2026-10-19"
+     },
+     {
+      "tipo": "Decisão",
+      "ids": "378302113",
+      "data": "2026-10-16"
+     },
+     {
+      "tipo": "Comprovante de Recolhimento de Preparo",
+      "ids": "377091667",
+      "data": "2026-05-29"
+     },
+     {
+      "tipo": "Despacho",
+      "ids": "374592493",
+      "data": "2026-05-20"
+     },
+     {
+      "tipo": "Comprovante de Recolhimento de Preparo",
+      "ids": "374344771",
+      "data": "2026-05-18"
+     },
+     {
+      "tipo": "Documento Comprobatório (maria margarina pgmto)",
+      "ids": "374344773",
+      "data": "2026-05-18"
+     },
+     {
+      "tipo": "Certidão",
+      "ids": "374287377",
+      "data": "2026-05-18"
+     },
+     {
+      "tipo": "Documento Comprobatório (5009193 05.2022.4.03.6000 1778884889629 365595 processo)",
+      "ids": "373746115",
+      "data": "2026-05-15"
+     },
+     {
+      "tipo": "Documento Comprobatório (5009193 05.2022.4.03.6000 1778874050102 365595 decisao)",
+      "ids": "373746114",
+      "data": "2026-05-15"
      }
     ]
    },
@@ -381076,7 +381123,8 @@
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
     "sessoes": []
-   }
+   },
+   "controles": {}
   },
   {
    "processo": "5013965-27.2026.4.03.0000",
