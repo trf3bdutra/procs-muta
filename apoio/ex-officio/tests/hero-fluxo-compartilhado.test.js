@@ -29,3 +29,9 @@ test('designação a partir da ficha conserva histórico no cartão sem duplicar
  assert.equal(fn(item,v,'Gestor'),true);assert.deepEqual(item.ctl.historicoDesignacoes[0].alteracoes,[{papel:'minuta',de:'A',para:'C'}]);assert.equal(item.ctl.historicoDesignacoes[0].por,'Gestor');assert.equal(fn(item,v,'Gestor'),false);assert.equal(item.ctl.historicoDesignacoes.length,1);
 });
 test('pré-pauta não espelha resultado oficial; Ex Officio transmite autor da alteração',()=>{const p=read('apoio/ex-officio/api/pauta.js');assert.match(p,/if\(lista==='previa'\)delete Cf\.resultado/);assert.match(p,/FICHA\.espelho\([^\n]+,u\)/);});
+test('destino que vira Sessão apaga a certeza da monocrática (15/12/2026)',()=>{
+ const r={producao:{Destino:'Monocrática'},controles:{'Monocrática - Certeza':'Baixa'}};
+ assert.equal(norm(r,{producao:{Destino:'Sessão'}}).controles['Monocrática - Certeza'],'');
+ assert.equal(norm(r,{producao:{Destino:'Monocrática','Mono - Tipo de ato':'Decisão monocrática (art. 932)'}}).controles,undefined);
+ assert.equal(norm({producao:{Destino:'Monocrática'}},{producao:{Destino:'Sessão'}}).controles,undefined);
+});

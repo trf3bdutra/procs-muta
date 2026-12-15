@@ -114,7 +114,10 @@ def main():
         mexeu = False
 
         # certeza
-        c_tg = certeza_de(an.get('certeza'))
+        dp = str(an.get('destino_proposto', '') or '')
+        c_tg = certeza_de(an.get('certeza')) if dp.startswith('Monocrática') else None
+        if dp and not dp.startswith('Monocrática'):
+            confere(cnj, 'Destino', f'Triagem 12/12 propõe: {dp}', 'a análise de 12/12 não confirma a monocrática; o gestor confirma o destino (a certeza dela não foi usada)')
         c_lote = certeza_lote(p.get('Lote - Variações'))
         if c_lote == '?':
             confere(cnj, 'Certeza', p.get('Lote - Variações'), 'mais de uma certeza nas marcas do lote')
