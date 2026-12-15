@@ -6,7 +6,7 @@
   "arquivo": "acervo/fonte.json",
   "chave": "processo"
  },
- "atualizado_em": "2026-12-15T18:06:17.646Z",
+ "atualizado_em": "2026-12-15T18:07:48.010Z",
  "registros": [
   {
    "processo": "0000011-75.2025.4.03.6000",
@@ -223520,7 +223520,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-15T18:06:17.646Z",
+    "atualizado_em": "2026-12-15T18:07:48.010Z",
     "Autos - Inteiro teor": "Peça essencial sem texto",
     "Autos - Peças essenciais sem texto": "407300202 (Procuração/Habilitação)",
     "Autos - Extraído em": "2026-12-12",
@@ -223543,6 +223543,308 @@
       "parte": "União",
       "teses": "ausência de direito à reversão da pensão de ex-combatente",
       "pedidos": "Por todo o exposto, requer a UNIÃO que seja negado provimento ao recurso de apelação e mantida a sentença em todos os seus termos"
+     }
+    ],
+    "Outras peças": [
+     {
+      "tipo": "Certidão",
+      "ids": "413657628",
+      "data": "2026-11-19"
+     },
+     {
+      "tipo": "Informação",
+      "ids": "407301901",
+      "data": "2026-10-28"
+     },
+     {
+      "tipo": "Ato ordinatório",
+      "ids": "407301899",
+      "data": "2026-09-02"
+     },
+     {
+      "tipo": "Despacho",
+      "ids": "407301895",
+      "data": "2026-06-18"
+     },
+     {
+      "tipo": "Outros Documentos (OFÃCIO REQUISITÃRIO DE PAGAMENTO DE HONORÃRIOS PERICIAIS 5002297 14)",
+      "ids": "407301896",
+      "data": "2026-06-18"
+     },
+     {
+      "tipo": "Petição intercorrente (P PETIÇÃO (OUTRAS) 3255379553 EM 16/06/2026 16:56:10)",
+      "ids": "407301891",
+      "data": "2026-06-16"
+     },
+     {
+      "tipo": "Documentos Diversos (A ANEXO 3255385439 EM 16/06/2026 16:56:11)",
+      "ids": "407301892",
+      "data": "2026-06-16"
+     },
+     {
+      "tipo": "Documentos Diversos (A ANEXO 3255385440 EM 16/06/2026 16:56:13)",
+      "ids": "407301893",
+      "data": "2026-06-16"
+     },
+     {
+      "tipo": "Petição intercorrente (A OFÍCIO 3255385444 EM 16/06/2026 16:56:15)",
+      "ids": "407301894",
+      "data": "2026-06-16"
+     },
+     {
+      "tipo": "Petição intercorrente",
+      "ids": "407301890",
+      "data": "2026-06-04"
+     },
+     {
+      "tipo": "Ato ordinatório",
+      "ids": "407301888",
+      "data": "2026-06-01"
+     },
+     {
+      "tipo": "Outros Documentos (laudo pericial Roseli Terezinha Martinhago)",
+      "ids": "407301889",
+      "data": "2026-06-01"
+     },
+     {
+      "tipo": "Diligência",
+      "ids": "407301886",
+      "data": "2026-05-31"
+     },
+     {
+      "tipo": "Certidão de devolução de mandado (FOTO DE CIT E INT POR WHATSAPP DA PERITA CAROLINA ALBUQUERQUE ARROYO)",
+      "ids": "407301887",
+      "data": "2026-05-31"
+     },
+     {
+      "tipo": "Despacho de Inspeção",
+      "ids": "407301885",
+      "data": "2026-05-26"
+     },
+     {
+      "tipo": "Mandado",
+      "ids": "407301884",
+      "data": "2026-05-14"
+     },
+     {
+      "tipo": "Outros Documentos (Juntada de e mail enviado à perita)",
+      "ids": "407301883",
+      "data": "2026-04-27"
+     },
+     {
+      "tipo": "Ato ordinatório",
+      "ids": "407301882",
+      "data": "2026-04-27"
+     },
+     {
+      "tipo": "Diligência",
+      "ids": "407301880",
+      "data": "2026-02-06"
+     },
+     {
+      "tipo": "Outros Documentos (Intimação Roseli Terezinha Martinhago)",
+      "ids": "407301881",
+      "data": "2026-02-06"
+     },
+     {
+      "tipo": "Ato ordinatório",
+      "ids": "407301878",
+      "data": "2026-02-02"
+     },
+     {
+      "tipo": "Outros Documentos (Doc2 (2) (1))",
+      "ids": "407301879",
+      "data": "2026-02-02"
+     },
+     {
+      "tipo": "Ato ordinatório",
+      "ids": "407301876",
+      "data": "2026-01-19"
+     },
+     {
+      "tipo": "Juntada de Informações Prestadas (Doc2)",
+      "ids": "407301877",
+      "data": "2026-01-19"
+     },
+     {
+      "tipo": "Ato ordinatório",
+      "ids": "407301874",
+      "data": "2025-12-11"
+     },
+     {
+      "tipo": "Outros Documentos (Aceita nomeação e designacao perícia campo grande)",
+      "ids": "407301875",
+      "data": "2025-12-11"
+     },
+     {
+      "tipo": "Outros Documentos",
+      "ids": "407301872",
+      "data": "2025-12-11"
+     },
+     {
+      "tipo": "Outros Documentos (8 Aceita nomeação e designacao perícia campo grande)",
+      "ids": "407301873",
+      "data": "2025-12-11"
+     },
+     {
+      "tipo": "Diligência",
+      "ids": "407301870",
+      "data": "2025-11-10"
+     },
+     {
+      "tipo": "Diligência (Intimação perita Carolina)",
+      "ids": "407301871",
+      "data": "2025-11-10"
+     },
+     {
+      "tipo": "Mandado",
+      "ids": "407301869",
+      "data": "2025-10-24"
+     },
+     {
+      "tipo": "Certidão",
+      "ids": "407301868",
+      "data": "2025-08-22"
+     },
+     {
+      "tipo": "Diligência (Diligência positiva Carolina Arroyo)",
+      "ids": "407301866",
+      "data": "2025-07-28"
+     },
+     {
+      "tipo": "Diligência (arroyo)",
+      "ids": "407301867",
+      "data": "2025-07-28"
+     },
+     {
+      "tipo": "Despacho",
+      "ids": "407301865",
+      "data": "2025-07-09"
+     },
+     {
+      "tipo": "Petição intercorrente",
+      "ids": "407301864",
+      "data": "2025-06-24"
+     },
+     {
+      "tipo": "Diligência",
+      "ids": "407301862",
+      "data": "2025-06-16"
+     },
+     {
+      "tipo": "Certidão de devolução de mandado (FOTO DE INT POR WHATSAPP DE CAROLINA ARROYO)",
+      "ids": "407301863",
+      "data": "2025-06-16"
+     },
+     {
+      "tipo": "Despacho de Inspeção",
+      "ids": "407301861",
+      "data": "2025-05-27"
+     },
+     {
+      "tipo": "Ato ordinatório",
+      "ids": "407301860",
+      "data": "2025-05-20"
+     },
+     {
+      "tipo": "Certidão",
+      "ids": "407301859",
+      "data": "2025-05-15"
+     },
+     {
+      "tipo": "Petição intercorrente",
+      "ids": "407301858",
+      "data": "2025-05-15"
+     },
+     {
+      "tipo": "Sentença",
+      "ids": "407301857",
+      "data": "2025-04-15"
+     },
+     {
+      "tipo": "Outras peças",
+      "ids": "407301854",
+      "data": "2024-10-16"
+     },
+     {
+      "tipo": "Outros Documentos (receitas médicas)",
+      "ids": "407301855",
+      "data": "2024-10-16"
+     },
+     {
+      "tipo": "Outros Documentos (RECEITUARIOS MÉDICOS)",
+      "ids": "407301856",
+      "data": "2024-10-16"
+     },
+     {
+      "tipo": "Petição intercorrente",
+      "ids": "407301853",
+      "data": "2024-08-12"
+     },
+     {
+      "tipo": "Ato ordinatório",
+      "ids": "407301852",
+      "data": "2024-06-27"
+     },
+     {
+      "tipo": "Petição intercorrente",
+      "ids": "407301850",
+      "data": "2024-06-27"
+     },
+     {
+      "tipo": "Documento Comprobatório (Ofício Roseli)",
+      "ids": "407301851",
+      "data": "2024-06-27"
+     },
+     {
+      "tipo": "Ato ordinatório",
+      "ids": "407301849",
+      "data": "2024-06-11"
+     },
+     {
+      "tipo": "Outros Documentos (JUNTADA DE EXPEDIÇÃO DE PAGTO PARA PERITA NAYRELLE DE ALENCAR FERREIRA GOMES 5002297 14.pdf)",
+      "ids": "407301848",
+      "data": "2024-06-11"
+     },
+     {
+      "tipo": "Outras peças",
+      "ids": "407301847",
+      "data": "2024-06-06"
+     },
+     {
+      "tipo": "Despacho de Inspeção",
+      "ids": "407301846",
+      "data": "2024-05-20"
+     },
+     {
+      "tipo": "Petição intercorrente",
+      "ids": "407301844",
+      "data": "2024-05-05"
+     },
+     {
+      "tipo": "Petição intercorrente",
+      "ids": "407301845",
+      "data": "2024-05-05"
+     },
+     {
+      "tipo": "Ato ordinatório",
+      "ids": "407301842",
+      "data": "2024-05-03"
+     },
+     {
+      "tipo": "Outros Documentos (ROSELI TEREZINHA MARTINHAGO laudo pericial)",
+      "ids": "407301843",
+      "data": "2024-05-03"
+     },
+     {
+      "tipo": "Outras peças (MANIFESTAÇÃO)",
+      "ids": "407301841",
+      "data": "2024-04-11"
+     },
+     {
+      "tipo": "Petição intercorrente",
+      "ids": "407301838",
+      "data": "2024-04-05"
      }
     ]
    },
