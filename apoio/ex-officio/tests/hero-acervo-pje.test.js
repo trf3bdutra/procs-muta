@@ -27,7 +27,7 @@ test('ponte do site: só gabinete-cmt.com, só os tipos permitidos, no pacote ú
   const cs = man.content_scripts.find((c) => c.js.includes('ponte-site.js'));
   assert.ok(cs && cs.all_frames && cs.matches.every((u) => /gabinete-cmt\.com/.test(u)));
   const p = ler('extensao/ponte-site.js');
-  assert.ok(p.includes("var PODE = { 'hero-acervo-pje': 1 }") && p.includes('ev.source !== window'));
+  assert.ok(p.includes("var PODE = { 'hero-acervo-pje': 1, 'hero-etq-minutador': 1 }") && p.includes('ev.source !== window'));
   assert.doesNotMatch(ler('scripts/extensao/pacote.py'), /SO_GESTOR/, '0.87.1: pacote único, a ponte vai para todos (o Caput, que a usa, é só do gestor)');
   assert.ok(ler('extensao/fundo.js').includes("importScripts('acervo-pje-fundo.js')"));
 });

@@ -2532,6 +2532,54 @@ html[data-theme=dark] #urg.urg-col .pc.ux{background:#132835!important;border-co
 :is(#pmono,#lst) .pm-cel b{font:500 14px var(--emono)}
 :is(#pmono,#lst) .pm-cel small{display:block;font:400 9.5px var(--emono);color:var(--ei)}
 :is(#pmono,#lst) .pm-tt{font:500 12px var(--emono);color:var(--em)}
+/* matriz do Controle de decisões (15/12/2026): a tabela da Triagem com checagens, minutador e etiqueta pela HERO */
+#lst .pmx-bar{gap:10px}#lst .pmx-n{font:500 11px var(--emono);letter-spacing:.06em;text-transform:uppercase;color:var(--em)}
+#lst .pmx-lg{margin-left:auto;font:400 10.5px var(--emono);color:var(--em);display:flex;gap:4px;align-items:center;flex-wrap:wrap}
+#lst .pmx-hero{font:500 9.5px var(--emono);letter-spacing:.1em;text-transform:uppercase;border:1px solid var(--el);border-radius:3px;padding:2px 6px;color:var(--em)}#lst .pmx-hero.ok{color:var(--eg);border-color:var(--eg)}
+#lst .pmx-tw{border:1px solid var(--el);border-radius:6px;background:var(--ew,#fff);max-height:calc(100vh - 140px)}
+#lst .pmx-t{width:100%;border-collapse:collapse;font-size:12.5px;color:var(--ei)}
+#lst .pmx-t thead th{position:sticky;top:0;z-index:2;text-align:left;font:500 9.5px var(--emono);letter-spacing:.12em;text-transform:uppercase;color:var(--em);padding:9px 8px;border-bottom:1px solid var(--el);background:var(--ep);white-space:nowrap}
+#lst .pmx-t td{padding:7px 8px;border-bottom:1px solid var(--el);vertical-align:middle}
+#lst .pmx-r{cursor:pointer}#lst .pmx-r:hover td{background:color-mix(in srgb,var(--eg) 5%,transparent)}#lst .pmx-r.sel td,#lst .pmx-r.ab td{background:color-mix(in srgb,var(--eo) 9%,transparent)}
+#lst .pmx-g td{padding:0;background:var(--ep);border-bottom:1px solid var(--el)}
+#lst .pmx-gb{all:unset;cursor:pointer;display:flex;align-items:baseline;gap:9px;width:100%;box-sizing:border-box;padding:9px 12px;font:600 13px var(--font,inherit);color:var(--ei)}
+#lst .pmx-gb i{font:400 13px var(--emono);font-style:normal;color:var(--eo2);width:10px}#lst .pmx-gb small{font:500 10px var(--emono);letter-spacing:.08em;text-transform:uppercase;color:var(--em)}
+#lst .pmx-gb:focus-visible,#lst .pmx-ib:focus-visible,#lst .pmx-mt:focus-visible{outline:2px solid var(--eg);outline-offset:1px}
+#lst .pmx-cx{width:28px;text-align:center}#lst .pmx-cx input{margin:0;cursor:pointer}
+#lst .pmx-p .pm-cnj{color:#2f5f8f;font-size:12px}html[data-theme=dark] #lst .pmx-p .pm-cnj{color:#7fb2e0}
+#lst .pmx-cl{white-space:nowrap;font-size:12px}
+#lst .pmx-as{min-width:170px;max-width:260px}#lst .pmx-as b{display:block;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#lst .pmx-as small,#lst .pmx-tf small{display:block;color:var(--em);font-size:11.5px;margin-top:2px}
+#lst .pmx-tf{white-space:nowrap;max-width:210px}#lst .pmx-tf b{display:block;font-weight:500;overflow:hidden;text-overflow:ellipsis}#lst .pmx-tf b.levar{color:var(--er,#a7433d)}#lst .pmx-tf small{font:400 11px var(--emono)}
+#lst .pmx-tg{display:inline-block;margin-left:6px;font:500 9px var(--emono);letter-spacing:.06em;text-transform:uppercase;border:1px solid var(--el);border-radius:3px;padding:0 4px;color:var(--em)}
+#lst .pmx-tg.pf{color:var(--eo2);border-color:var(--eo)}#lst .pmx-tg.ur{color:var(--er,#a7433d);border-color:var(--er,#a7433d)}#lst .pmx-tg.ct.al{color:var(--eg);border-color:var(--eg)}#lst .pmx-tg.ct.ba{color:var(--er,#a7433d)}
+#lst .pmx-de{display:inline-block;max-width:170px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;vertical-align:middle;font:500 9.5px var(--emono);letter-spacing:.08em;text-transform:uppercase;color:#2f5f8f;background:color-mix(in srgb,#2f5f8f 9%,transparent);border:1px solid color-mix(in srgb,#2f5f8f 35%,transparent);border-radius:3px;padding:3px 6px}
+#lst .pmx-de.vz{color:var(--em);background:none;border-color:var(--el)}html[data-theme=dark] #lst .pmx-de:not(.vz){color:#9cc4ea}
+#lst .pmx-ck{text-align:center;width:38px;padding-left:1px;padding-right:1px}#lst .pmx-t thead th.pmx-ck{letter-spacing:.04em;padding-left:2px;padding-right:2px;text-align:center}
+#lst .pmx-s{display:inline-grid;place-items:center;min-width:20px;height:20px;border-radius:4px;font:600 12px var(--emono);color:var(--em)}
+#lst .pmx-s.ok{color:var(--eg);background:color-mix(in srgb,var(--eg) 12%,transparent)}#lst .pmx-s.cr{color:#fff;background:var(--er,#a7433d)}
+#lst .pmx-s.al{color:var(--eo2);background:color-mix(in srgb,var(--eo) 18%,transparent)}#lst .pmx-s.na{color:var(--em)}#lst .pmx-s.ld{opacity:.5}
+#lst .pmx-mi{white-space:nowrap}#lst .pmx-mn{font-size:12px}#lst .pmx-mn.vz{color:var(--em)}#lst .pmx-rs{max-width:130px}
+#lst .pmx-ac{white-space:nowrap}#lst .pmx-reg{font-size:11.5px;padding:4px 9px}#lst .pmx-pd{font:400 10.5px var(--emono);color:var(--em)}
+#lst .pmx-mt{all:unset;cursor:pointer;display:inline-flex;align-items:center;gap:5px;padding:3px 7px;border:1px solid var(--eg);border-radius:4px;color:var(--eg)}
+#lst .pmx-mt small{font:500 10px var(--emono)}#lst .pmx-mt:hover{background:color-mix(in srgb,var(--eg) 10%,transparent)}
+#lst .pmx-mt.incluida,#lst .pmx-mt.ja-tinha{background:var(--eg);color:#fff}#lst .pmx-mt.nao-existe,#lst .pmx-mt.falhou,#lst .pmx-mt.erro{border-color:var(--er,#a7433d);color:var(--er,#a7433d)}
+#lst .pmx-mt[disabled]{opacity:.55;cursor:progress}
+#lst .pmx-ic{white-space:nowrap;text-align:right;width:68px;position:sticky;right:0;z-index:1;background:var(--ew,#fff);box-shadow:-6px 0 6px -6px rgba(0,0,0,.18)}
+#lst .pmx-t thead th.pmx-ic{z-index:3;background:var(--ep)}#lst .pmx-r:hover td.pmx-ic{background:linear-gradient(color-mix(in srgb,var(--eg) 5%,transparent),color-mix(in srgb,var(--eg) 5%,transparent)),var(--ew,#fff)}
+#lst .pmx-r.sel td.pmx-ic,#lst .pmx-r.ab td.pmx-ic{background:linear-gradient(color-mix(in srgb,var(--eo) 9%,transparent),color-mix(in srgb,var(--eo) 9%,transparent)),var(--ew,#fff)}
+#lst .pmx-ib{all:unset;cursor:pointer;display:inline-grid;place-items:center;width:26px;height:26px;margin-left:4px;border:1px solid var(--el);border-radius:5px;color:var(--ei);background:var(--ew,#fff)}
+#lst .pmx-ib:hover,#lst .pmx-ex[aria-expanded=true]{border-color:var(--eg);color:var(--eg)}
+#lst .pmx-dr td{padding:0 12px 14px 42px;background:color-mix(in srgb,var(--eo) 5%,transparent);cursor:default}
+#lst .pmx-fi{border-left:3px solid var(--eo);padding:10px 0 0 14px}#lst .pmx-ld{margin:6px 0;color:var(--em);font-size:12.5px}
+#lst .pmx-fg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0}
+#lst .pmx-co{display:flex;flex-direction:column;gap:10px;min-width:0;padding:0 18px;border-left:1px solid var(--el)}#lst .pmx-co:first-child{padding-left:0;border-left:0}#lst .pmx-co:last-child{padding-right:0}
+#lst .pmx-co>h3{margin:0 0 2px;font:600 12.5px var(--font,inherit);color:var(--ei);padding-bottom:5px;border-bottom:1px solid var(--el)}
+#lst .pmx-fg>.pmx-ld{grid-column:1/-1}
+@media (max-width:1000px){#lst .pmx-fg{grid-template-columns:1fr;gap:14px}#lst .pmx-co{padding:0;border-left:0}}
+#lst .pmx-f h4{margin:0 0 3px;font:500 9.5px var(--emono);letter-spacing:.12em;text-transform:uppercase;color:var(--eo2)}
+#lst .pmx-f p{margin:0;font-size:12.5px;line-height:1.45;white-space:pre-line;color:var(--ei)}
+#lst .pmx-f dl{display:grid;grid-template-columns:max-content 1fr;gap:3px 12px;margin:0;font-size:12.5px}#lst .pmx-f dt{color:var(--em)}#lst .pmx-f dd{margin:0}
 :is(#pmono,#lst) .pm-guia{margin:0 0 12px;border:1px solid var(--el);border-radius:4px;background:var(--ecd,#fff);padding:8px 12px}
 :is(#pmono,#lst) .pm-guia summary{cursor:pointer;font:400 10.5px var(--emono);letter-spacing:.12em;text-transform:uppercase;color:var(--eo2)}
 :is(#pmono,#lst) .pm-gh{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:10px;margin:10px 0}
@@ -4387,18 +4435,112 @@ function pmCartao(x){var pj=pmPje(x),meu=nq(x.servidor)===nq(U.eu)||!x.servidor,
     '<span class="gb">'+acao+resp+'<div class="pr"><div class="stp" role="group" aria-label="Etapa: '+esc(x.etapa)+'">'+stp+'</div></div></span></div></article>';}
 function pmDet(d){if(!d)return '';var L=[['Sentença',d.sentenca],['Fundamento',d.fundamento],['Recurso',d.recurso],['Preparo',d.preparo],['Contrarrazões',d.contrarrazoes],['Pendências',d.pendencias]].filter(function(r){return r[1];});
   return '<details class="pm-det"><summary>Leitura dos autos</summary><dl>'+L.map(function(r){return '<dt>'+r[0]+'</dt><dd>'+esc(r[1])+'</dd>';}).join('')+'</dl><small>'+esc(d.fonte||'')+'</small></details>';}
-function pmMatriz(A){var L=pmFiltra(A,true),eixo=PMS.mx,cols,colDe,rowDe;
-  if(eixo==='re'){cols=PM_ET;colDe=function(x){return x.etapa;};rowDe=function(x){return x.servidor||'Sem responsável';};}else{cols=PM_CERT;colDe=function(x){return x.certeza||'';};rowDe=function(x){return x.bloco;};}
-  var M={},tot={};L.forEach(function(x){var r=rowDe(x),c=colDe(x);M[r]=M[r]||{};M[r][c]=M[r][c]||[];M[r][c].push(x);tot[r]=(tot[r]||0)+1;});
-  var rows=Object.keys(M).sort(function(a,b){return tot[b]-tot[a]||a.localeCompare(b,'pt');});
-  var cab='<div class="pm-bar"><span class="seg"><button type="button" data-pm-mx="bc" aria-pressed="'+(eixo==='bc')+'">Bloco × certeza</button><button type="button" data-pm-mx="re" aria-pressed="'+(eixo==='re')+'">Responsável × etapa</button></span><small class="pm-d">Clique numa célula para ver os processos na lista.</small></div>';
-  if(!rows.length)return cab+'<div class="empty">Nenhum processo com esses filtros.</div>';
-  return cab+'<div class="pm-tw"><table class="pm-m"><thead><tr><th>'+(eixo==='re'?'Responsável':'Bloco')+'</th>'+cols.map(function(c){return '<th>'+esc(c||'Sem certeza')+'</th>';}).join('')+'<th>Total</th></tr></thead><tbody>'+rows.map(function(r){
-    return '<tr><th>'+esc(r)+'</th>'+cols.map(function(c){var v=(M[r]||{})[c]||[],pend=v.filter(function(x){return x.etapa==='A minutar';}).length;
-      return '<td>'+(v.length?'<button type="button" class="pm-cel" data-pm-cel="'+esc(eixo+'|'+r+'|'+c)+'" style="--a:'+Math.min(1,v.length/8)+'"><b>'+v.length+'</b>'+(eixo==='bc'&&pend!==v.length?'<small>'+pend+' a minutar</small>':'')+'</button>':'')+'</td>';}).join('')+'<td class="pm-tt">'+tot[r]+'</td></tr>';}).join('')+'</tbody></table></div>';}
-function pmPost(cnj,campos,ok){return api('/api/pauta?mono=1',{method:'POST',body:JSON.stringify({cnj:cnj,mono:true,campos:campos})}).then(function(){toast(ok);carregar(true);})
-  .catch(function(e){if(e.status===401){entrada();return;}toast('Não gravou: '+(e.message||e.erro||'erro'));});}
-document.addEventListener('click',function(e){var t=e.target.closest&&e.target.closest('#pmono [data-pm-aba],#pmono [data-pm-pje],#pmono [data-pm-et],#pmono [data-pm-modo],#pmono [data-pm-mx],#pmono [data-pm-cel],#pmono [data-pm-bloco],#pmono [data-pm-reg],#pmono [data-pm-pro],#pmono [data-pm-cp],#pmono [data-pm-pref],#lst [data-pm-cel],#lst [data-pm-reg],#lst [data-pm-cp],#lst [data-pm-mx]');if(!t)return;
+/* Matriz do Controle de decisões (15/12/2026, pedido do gestor; substitui os cruzamentos bloco × certeza e responsável × etapa):
+   a tabela da Triagem (caixa, Processo, Classe, Assunto · Seção, Tarefa atual no PJe · desde, Destino), agrupada pela tarefa, com o
+   minutador, Registrar minuta e o ícone Minutado e as checagens da ficha (tempestividade, preparo, representação, cabimento,
+   dialeticidade, MPF); o ícone Minutado que pede à HERO (ponte do site, tipo hero-etq-minutador) a etiqueta com o nome do minutador no PJe; sem a etiqueta no
+   cadastro do PJe, só avisa. O ▾ abre, abaixo da linha, a ficha resumida (GET /api/pauta?fichas=, os mesmos resumos do Monitoramento). */
+var PMR={},PMX={ab:{},sel:{},fe:{},etq:{},lendo:false};
+var PMX_ADM=[['tempest','Temp.','Tempestividade'],['preparo','Prep.','Preparo'],['repres','Repr.','Representação'],['cabim','Cab.','Cabimento recursal'],['dialet','Dial.','Dialeticidade'],['mpfSit','MPF','MPF']];
+function pmResumos(L){if(PMX.lendo)return;var falta=L.map(function(x){return dg(x.cnj);}).filter(function(k){return k.length===20&&!PMR[k];});if(!falta.length)return;PMX.lendo=true;
+  var lotes=[];for(var i=0;i<falta.length;i+=150)lotes.push(falta.slice(i,i+150));
+  Promise.all(lotes.map(function(l){return api('/api/pauta?fichas='+l.join(',')).catch(function(){return {};});})).then(function(rs){rs.forEach(function(r){var o=(r&&r.resumos)||{};Object.keys(o).forEach(function(k){PMR[k]=o[k];});});})
+    .then(function(){falta.forEach(function(k){if(!PMR[k])PMR[k]={_vazio:1};});PMX.lendo=false;if(PMS.modo==='matriz'&&PMS.aba!=='reg')pmPintar(true);});}
+function pmxSim(v){v=String(v||'').trim();if(!v||/^n[aã]o verificad/i.test(v))return ['·','','não verificado'];
+  if(/^(n[aã]o se aplica|n[aã]o interv|sem interven)/i.test(v))return ['—','na',v];
+  if(/^(intempestiv|incab[íi]vel|irregular|ausente|deser|n[aã]o recolhid|recolhid[oa] a menor|n[aã]o comprovad|descumpri|inexistente|inova[çc][ãa]o)/i.test(v))return ['✕','cr',v];
+  if(/^(tempestiv|comprovad|regular|cab[íi]vel|presente|com parecer|parecer juntado|recolhid|isent|dispensad|gratuidade|justi[çc]a gratuita|n[aã]o identificad)/i.test(v))return ['✓','ok',v];
+  return ['!','al',v];}
+var pmxIso=function(v){return String(v||'').replace(/(\d{4})-(\d{2})-(\d{2})(T[\d:.]+Z?)?/g,'$3/$2/$1');};
+function pmxDias(d){if(!d)return null;var t=new Date(String(d).slice(0,10)+'T12:00:00');return isNaN(t)?null:Math.max(0,Math.round((Date.now()-t)/864e5));}
+function pmxSv(d,w){return '<svg viewBox="0 0 24 24" width="'+(w||15)+'" height="'+(w||15)+'" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+d+'</svg>';}
+function pmxNome(x){return (U.gestor&&x.servidor)?x.servidor:(x.servidor||U.eu||'');}
+function pmxLinha(x){var k=dg(x.cnj),r=PMR[k],pj=pmPje(x),meu=nq(x.servidor)===nq(U.eu)||!x.servidor,h=x.hip&&PM_HIP[x.hip],ab=!!PMX.ab[k],sel=!!PMX.sel[k],dias=pmxDias(x.desde);
+  var adm=PMX_ADM.map(function(c){if(!r)return '<td class="pmx-ck"><span class="pmx-s ld" title="Lendo a ficha…">…</span></td>';var s=pmxSim(r[c[0]]);return '<td class="pmx-ck"><span class="pmx-s '+s[1]+'" role="img" title="'+esc(c[2]+': '+s[2])+'" aria-label="'+esc(c[2]+': '+s[2])+'">'+s[0]+'</span></td>';}).join('');
+  var resp=U.gestor&&x.etapa==='A minutar'?'<select class="pm-rs pmx-rs" data-pm-rs="'+esc(x.cnj)+'" aria-label="Minutador de '+esc(x.cnj)+'"><option value="">—</option>'+(S.eq||[]).map(function(n){return '<option value="'+esc(n)+'"'+(nq(n)===nq(x.servidor)?' selected':'')+'>'+esc(n)+'</option>';}).join('')+'</select>'
+    :'<span class="pmx-mn'+(x.servidor?'':' vz')+'">'+esc(x.servidor||'—')+'</span>';
+  var et=PMX.etq[k],nome=pmxNome(x),acao;
+  if(x.etapa==='A minutar')acao=pj==='min'&&(U.gestor||meu)?'<button type="button" class="b pri pm-reg pmx-reg" data-pm-reg="'+esc(x.cnj)+'" title="Depois de salvar a minuta no PJe: registra quem minutou e a data de hoje e, com a HERO ativa e o PJe aberto, põe a etiqueta do minutador">Registrar minuta</button>'
+    :'<span class="pmx-pd" title="'+esc(pj==='levar'?'Ainda não está em Minutar ato judicial':'A minutar')+'">a minutar</span>';
+  else acao='<button type="button" class="pmx-mt'+(et?' '+et:'')+'" data-pmx-etq="'+esc(x.cnj)+'" title="'+esc('Minutado'+(x.servidor?' por '+x.servidor:'')+(x.dataMinuta?' em '+br(x.dataMinuta):'')+' · '+x.etapa+(et==='incluida'||et==='ja-tinha'?' · etiqueta "'+nome+'" no PJe':' · clique para a HERO pôr a etiqueta "'+nome+'" no PJe'))+'" aria-label="Minutado; pôr a etiqueta do minutador no PJe">'+
+    pmxSv('<path d="M4 20h4l10-10-4-4L4 16z"/><path d="M14.5 6.5l3 3"/>'+(et==='incluida'||et==='ja-tinha'?'<path d="M15 19l2 2 4-4"/>':'<path d="M18 15v6M15 18h6"/>'))+'<small>'+esc(x.etapa==='Minutada'?(x.dataMinuta?br(x.dataMinuta).slice(0,5):'minutada'):x.etapa)+'</small></button>';
+  var dest=h?'<span class="pmx-de" title="'+esc('Hipótese '+x.hip+' · '+h.t+' ('+h.b+')'+(x.certeza?' · certeza '+x.certeza:''))+'">'+x.hip+' · '+esc(h.t)+'</span>':'<span class="pmx-de vz">'+esc(x.destino||'sem destino')+'</span>';
+  var tags=(x.preferencial?'<span class="pmx-tg pf">★ preferencial</span>':'')+(x.urgencia?'<span class="pmx-tg ur">urgente</span>':'')+(x.certeza?'<span class="pmx-tg ct '+nq(x.certeza).slice(0,2)+'">certeza '+esc(x.certeza.toLowerCase())+'</span>':'');
+  var linha='<tr class="pm-it pmx-r'+(sel?' sel':'')+(ab?' ab':'')+'" data-k="'+k+'" data-pm-cnj="'+esc(x.cnj)+'" title="Clique na linha para abrir o prontuário">'+
+    '<td class="pmx-cx"><input type="checkbox" data-pmx-sel="'+k+'"'+(sel?' checked':'')+' aria-label="Selecionar '+esc(x.cnj)+'"></td>'+
+    '<td class="pmx-p"><button type="button" class="pm-cnj" data-pm-pro="'+esc(x.cnj)+'" title="Abrir o prontuário">'+esc(x.cnj)+'</button></td>'+
+    '<td class="pmx-cl" title="'+esc(x.classe||'')+'">'+esc(x.classe?siglaClasse(x.classe):'—')+'</td>'+
+    '<td class="pmx-as"><b title="'+esc(x.materia||x.assunto||'')+'">'+esc(x.assunto||x.materia||'assunto não informado')+'</b><small>'+esc((r&&r.secao)||'')+tags+'</small></td>'+
+    '<td class="pmx-tf"><b class="'+pj+'">'+esc(x.tarefa||'fora do acervo atual do PJe')+'</b>'+(x.desde?'<small>desde '+esc(br(x.desde))+(dias!=null?' · '+dias+' d':'')+'</small>':'')+'</td>'+
+    '<td class="pmx-dt">'+dest+'</td><td class="pmx-mi">'+resp+'</td><td class="pmx-ac">'+acao+'</td>'+adm+
+    '<td class="pmx-ic"><button type="button" class="pmx-ib" data-pm-pro="'+esc(x.cnj)+'" title="Abrir o prontuário" aria-label="Abrir o prontuário de '+esc(x.cnj)+'">'+pmxSv('<rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 8h6M9 12h6M9 16h4"/>',14)+'</button>'+
+    '<button type="button" class="pmx-ib pmx-ex" data-pmx-ab="'+k+'" aria-expanded="'+ab+'" title="'+(ab?'Fechar':'Abrir')+' a ficha resumida" aria-label="'+(ab?'Fechar':'Abrir')+' a ficha resumida de '+esc(x.cnj)+'">'+pmxSv(ab?'<path d="M6 15l6-6 6 6"/>':'<path d="M6 9l6 6 6-6"/>',14)+'</button></td></tr>';
+  return linha+(ab?'<tr class="pmx-dr"><td colspan="'+(9+PMX_ADM.length)+'">'+pmxDet(x,r)+'</td></tr>':'');}
+function pmxDet(x,r){if(!r)return '<div class="pmx-fi"><p class="pmx-ld">Lendo a ficha…</p></div>';
+  var bl=function(t,v,lg){v=String(v==null?'':v).trim();return v?'<div class="pmx-f'+(lg?' lg':'')+'"><h4>'+esc(t)+'</h4><p>'+esc(pmxIso(v))+'</p></div>':'';};
+  var mov=[r.movimento,r.movimentoEm?br(r.movimentoEm):''].filter(Boolean).join(' · ');
+  /* três colunas (15/12/2026, pedido do gestor): o caso · as sínteses · andamento e admissibilidade */
+  var col=function(t,h){return h?'<section class="pmx-co"><h3>'+t+'</h3>'+h+'</section>':'';};
+  var c1=bl('Detalhamento do caso',r.detalhamento)+bl('Assunto',[r.assuntoDet||x.materia,x.assunto].filter(Boolean).filter(function(v,i,a){return a.indexOf(v)===i;}).join(' · ')+((r.subassuntos||[]).length?' · '+r.subassuntos.join(' · '):''))+bl('Tipo de caso',r.tipoCaso)+
+    bl('Proposta',x.proposta)+bl('Precedente',x.precedente)+bl('Hipótese do art. 932',x.art932);
+  var c2=bl('Síntese fática',r.sinteseFat)+bl('Síntese processual',r.sintese)+bl('Alegações',(r.questoes||[]).join('\n'));
+  var c3=bl('Último movimento',mov)+bl('Movimentação na tarefa',r.tarefaMov)+bl('Última decisão',r.ultDecisao)+bl('Último despacho',r.ultDespacho)+bl('Último acórdão',r.ultAcordao)+bl('Próxima ação',r.proxima)+
+    ((r.admObs||[]).length?'<div class="pmx-f"><h4>Admissibilidade · na ficha</h4><dl>'+r.admObs.map(function(o){return '<dt>'+esc(o[0])+'</dt><dd>'+esc(pmxIso(o[1]))+'</dd>';}).join('')+'</dl></div>':'')+
+    ((r.pendT||[]).length?bl('O que falta sanar',r.pendT.join('\n')):'');
+  var corpo=col('O caso',c1)+col('Sínteses',c2)+col('Andamento e admissibilidade',c3);
+  if(!corpo&&!x.detalhe)corpo='<p class="pmx-ld">'+(r._erro?'Não consegui ler a ficha agora.':'A ficha deste processo ainda não tem esses campos preenchidos.')+'</p>';
+  return '<div class="pmx-fi"><div class="pmx-fg">'+corpo+'</div>'+pmDet(x.detalhe)+'</div>';}
+function pmMatriz(A){var L=pmFiltra(A,false),cols=9+PMX_ADM.length;pmResumos(L);
+  var hero=document.documentElement.getAttribute('data-hero-ponte'),heroOk=hero&&/\bhero-etq-minutador\b/.test(document.documentElement.getAttribute('data-hero-ponte-tipos')||'');
+  var ns=L.filter(function(x){return PMX.sel[dg(x.cnj)];}).length;
+  var cab='<div class="pm-bar pmx-bar"><span class="pmx-n">'+L.length+' processo'+(L.length===1?'':'s')+(ns?' · '+ns+' selecionado'+(ns===1?'':'s'):'')+'</span>'+
+    (ns?'<button type="button" class="b" data-pmx-cp>Copiar números</button><button type="button" class="b" data-pmx-etqsel title="Põe no PJe, pela HERO, a etiqueta com o nome do minutador em cada processo selecionado que já foi minutado">Etiquetar minutador</button><button type="button" class="b" data-pmx-limpa>Limpar seleção</button>':'<button type="button" class="b" data-pmx-todos>Selecionar todos</button>')+
+    '<small class="pmx-lg"><span class="pmx-s ok">✓</span> regular <span class="pmx-s cr">✕</span> irregular <span class="pmx-s al">!</span> a conferir <span class="pmx-s na">—</span> não se aplica <span class="pmx-s">·</span> não verificado</small>'+
+    '<small class="pmx-hero '+(heroOk?'ok':'')+'" title="'+esc(heroOk?'A HERO '+hero+' põe a etiqueta do minutador no PJe (com o PJe aberto no Chrome).':hero?'A HERO '+hero+' ainda não etiqueta pelo site: atualize para a 0.90.4 e recarregue.':'A HERO não está ativa nesta página: a etiqueta do minutador fica para depois.')+'">HERO '+(heroOk?'ativa':hero?'desatualizada':'inativa')+'</small></div>';
+  if(!L.length)return cab+'<div class="empty">Nenhum processo com esses filtros.</div>';
+  var g={},ord=[];L.forEach(function(x){var t=x.tarefa||'Fora do acervo atual do PJe';if(!g[t]){g[t]=[];ord.push(t);}g[t].push(x);});
+  ord.sort(function(a,b){var m=function(t){return /^Minutar ato judicial$/.test(t)?0:/Minutar/.test(t)?1:2;};return m(a)-m(b)||g[b].length-g[a].length||a.localeCompare(b,'pt');});
+  var CO={Alta:0,'Média':1,Baixa:2};
+  var corpo=ord.map(function(t){var G=g[t].slice().sort(function(a,b){return (b.preferencial?1:0)-(a.preferencial?1:0)||(pmxDias(b.desde)||0)-(pmxDias(a.desde)||0)||(CO[a.certeza]!=null?CO[a.certeza]:3)-(CO[b.certeza]!=null?CO[b.certeza]:3);}),fe=!!PMX.fe[t];
+    var am=G.filter(function(x){return x.etapa==='A minutar';}).length,cp=G.filter(function(x){var r=PMR[dg(x.cnj)];return r&&(r.triado||r.registrado&&r.detalhamento);}).length;
+    return '<tr class="pmx-g"><td colspan="'+cols+'"><button type="button" class="pmx-gb" data-pmx-g="'+esc(t)+'" aria-expanded="'+!fe+'"><i>'+(fe?'+':'−')+'</i><b>'+esc(t)+'</b><small>'+G.length+' processo'+(G.length===1?'':'s')+' · '+am+' a minutar · '+cp+' com prontuário</small></button></td></tr>'+(fe?'':G.map(pmxLinha).join(''));}).join('');
+  return cab+'<div class="pm-tw pmx-tw"><table class="pmx-t"><thead><tr><th class="pmx-cx"></th><th>Processo</th><th>Classe</th><th>Assunto · Seção</th><th>Tarefa atual no PJe · desde</th><th>Destino</th><th>Minutador</th><th>Minuta</th>'+
+    PMX_ADM.map(function(c){return '<th class="pmx-ck" title="'+esc(c[2])+'">'+esc(c[1])+'</th>';}).join('')+'<th class="pmx-ic"></th></tr></thead><tbody>'+corpo+'</tbody></table></div>';}
+/* pedido à HERO pela ponte do site (extensao/ponte-site.js), como o Buscar no PJe do Caput */
+function pmHero(tipo,dados,ms){return new Promise(function(ok,falha){if(!document.documentElement.getAttribute('data-hero-ponte')){falha(new Error('a HERO não está ativa nesta página; instale ou atualize a extensão e recarregue'));return;}
+  var id='pmx'+Date.now()+Math.random().toString(36).slice(2),t;function fim(m){clearTimeout(t);window.removeEventListener('message',ouvir);if(m.erro)falha(m.erro);else ok(m.r);}
+  function ouvir(ev){var m=ev.data;if(ev.source===window&&m&&m.heroPonte==='resposta'&&m.id===id)fim({r:m.resultado});}
+  t=setTimeout(function(){fim({erro:new Error('a HERO não respondeu em '+Math.round((ms||120000)/1000)+' s')});},ms||120000);window.addEventListener('message',ouvir);window.postMessage({heroPonte:'pedido',id:id,tipo:tipo,dados:dados},location.origin);});}
+var pmHeroEtqOk=function(){return !!document.documentElement.getAttribute('data-hero-ponte')&&/\bhero-etq-minutador\b/.test(document.documentElement.getAttribute('data-hero-ponte-tipos')||'');};
+/* etiqueta com o nome do minutador no processo, no PJe; sem a etiqueta no cadastro do gabinete a HERO não cria: só avisa */
+function pmEtq(cnj,nome,tarefa,quieto){nome=String(nome||'').trim();var k=dg(cnj);
+  if(!nome){if(!quieto)toast('Sem minutador: defina quem minutou antes de etiquetar.');return Promise.resolve('');}
+  if(!pmHeroEtqOk()){if(!quieto)toast(document.documentElement.getAttribute('data-hero-ponte')?'Etiqueta não posta: atualize a HERO (0.90.4 ou mais nova) e recarregue a página.':'Etiqueta não posta: a HERO não está ativa nesta página.');return Promise.resolve('');}
+  if(!quieto)toast('HERO: pondo a etiqueta "'+nome+'" no PJe…');
+  return pmHero('hero-etq-minutador',{numero:cnj,tarefa:tarefa||'',nome:nome,quem:U.eu||''}).then(function(r){
+    if(!r||!r.ok){if(!quieto)toast('Etiqueta não posta em '+cnj+': '+((r&&r.erro)||'a HERO não respondeu'));return 'erro';}
+    var e=(r.resultado||[])[0]||{},est=e.estado||'';PMX.etq[k]=est;
+    if(!quieto)toast({incluida:'Etiqueta "'+nome+'" posta no PJe: '+cnj,'ja-tinha':cnj+' já tinha a etiqueta "'+nome+'" no PJe.','nao-existe':'Não há etiqueta "'+nome+'" no PJe do gabinete: nada foi posto em '+cnj+'.',falhou:'O PJe recusou a etiqueta "'+nome+'" em '+cnj+(e.obs?': '+e.obs:'.'),'sem-conferencia':'Etiqueta enviada para '+cnj+', mas não consegui reler o processo: confira no PJe.'}[est]||('HERO: '+(est||'sem resultado')));
+    if(PMS.modo==='matriz')pmPintar(true);return est;
+  }).catch(function(x){if(!quieto)toast('Etiqueta não posta em '+cnj+': '+((x&&x.message)||x));return 'erro';});}
+document.addEventListener('click',function(e){var t=e.target.closest&&e.target.closest('#lst [data-pmx-ab],#lst [data-pmx-g],#lst [data-pmx-etq],#lst [data-pmx-cp],#lst [data-pmx-etqsel],#lst [data-pmx-todos],#lst [data-pmx-limpa]');if(!t)return;
+  var I=(S.painel&&S.painel.itens)||[],vis=function(){return pmFiltra(I.filter(function(x){return x.aba===PMS.aba;}),false);};
+  if(t.hasAttribute('data-pmx-ab')){var k=t.getAttribute('data-pmx-ab');PMX.ab[k]=!PMX.ab[k];pmPintar(true);return;}
+  if(t.hasAttribute('data-pmx-g')){var g=t.getAttribute('data-pmx-g');PMX.fe[g]=!PMX.fe[g];pmPintar(true);return;}
+  if(t.hasAttribute('data-pmx-todos')){vis().forEach(function(x){PMX.sel[dg(x.cnj)]=true;});pmPintar(true);return;}
+  if(t.hasAttribute('data-pmx-limpa')){PMX.sel={};pmPintar(true);return;}
+  var selL=vis().filter(function(x){return PMX.sel[dg(x.cnj)];});
+  if(t.hasAttribute('data-pmx-cp')){var txt=selL.map(function(x){return x.cnj;}).join('\n');try{navigator.clipboard.writeText(txt);toast(selL.length+' número(s) copiado(s).');}catch(x){toast(txt);}return;}
+  if(t.hasAttribute('data-pmx-etq')){var cn=t.getAttribute('data-pmx-etq'),x=I.filter(function(i){return i.cnj===cn;})[0]||{};t.disabled=true;pmEtq(cn,pmxNome(x),x.tarefa).then(function(){t.disabled=false;});return;}
+  if(t.hasAttribute('data-pmx-etqsel')){var M=selL.filter(function(x){return x.etapa!=='A minutar'&&pmxNome(x);});
+    if(!M.length){toast('Nenhum processo selecionado já minutado.');return;}if(!pmHeroEtqOk()){pmEtq('','x','',false);return;}
+    t.disabled=true;var c={},i=0;toast('HERO: etiquetando '+M.length+' processo(s) no PJe…');
+    (function prox(){if(i>=M.length){t.disabled=false;toast('Etiqueta do minutador: '+[['incluida','posta'],['ja-tinha','já tinha'],['nao-existe','sem a etiqueta no PJe'],['falhou','recusada'],['erro','não feita']].filter(function(p){return c[p[0]];}).map(function(p){return c[p[0]]+' '+p[1];}).join(' · ')+'.');pmPintar(true);return;}
+      var x=M[i++];pmEtq(x.cnj,pmxNome(x),x.tarefa,true).then(function(est){c[est||'erro']=(c[est||'erro']||0)+1;prox();});})();return;}});
+document.addEventListener('change',function(e){var s=e.target.closest&&e.target.closest('#lst [data-pmx-sel]');if(!s)return;PMX.sel[s.getAttribute('data-pmx-sel')]=s.checked;pmPintar(true);});
+function pmPost(cnj,campos,ok){return api('/api/pauta?mono=1',{method:'POST',body:JSON.stringify({cnj:cnj,mono:true,campos:campos})}).then(function(){toast(ok);carregar(true);return true;})
+  .catch(function(e){if(e.status===401){entrada();return false;}toast('Não gravou: '+(e.message||e.erro||'erro'));return false;});}
+document.addEventListener('click',function(e){var t=e.target.closest&&e.target.closest('#pmono [data-pm-aba],#pmono [data-pm-pje],#pmono [data-pm-et],#pmono [data-pm-modo],#pmono [data-pm-mx],#pmono [data-pm-cel],#pmono [data-pm-bloco],#pmono [data-pm-reg],#pmono [data-pm-pro],#pmono [data-pm-cp],#pmono [data-pm-pref],#lst [data-pm-pro],#lst [data-pm-cel],#lst [data-pm-reg],#lst [data-pm-cp],#lst [data-pm-mx]');if(!t)return;
   var a=function(n){return t.getAttribute(n);};
   if(t.hasAttribute('data-pm-aba')){PMS.aba=a('data-pm-aba');PMS.bloco='';if(PMS.aba==='reg'&&!S.msit)S.msit='todos';render();return;}
   if(t.hasAttribute('data-pm-pref')){PMS.pref=!PMS.pref;pmPintar(true);return;}
@@ -4410,7 +4552,7 @@ document.addEventListener('click',function(e){var t=e.target.closest&&e.target.c
   if(t.hasAttribute('data-pm-cel')){var p=a('data-pm-cel').split('|');if(p[0]==='re'){PMS.resp=p[1]==='Sem responsável'?'—':p[1];PMS.et=p[2];PMS.bloco='';}else{PMS.bloco=p[1];PMS.cert=p[2]||'—';}PMS.modo='lista';pmPintar(true);return;}
   if(t.hasAttribute('data-pm-cp')){var hp=PM_HIP[+a('data-pm-cp')];if(hp){try{navigator.clipboard.writeText(hp.d);toast('Dispositivo copiado: '+hp.t);}catch(x){toast(hp.d);}}return;}
   if(t.hasAttribute('data-pm-pro')){var c=a('data-pm-pro');if(window.CMTUniversal&&window.CMTUniversal.abrir)window.CMTUniversal.abrir(c,{modo:'pro'});else{try{navigator.clipboard.writeText(c);toast('Número copiado.');}catch(x){}}return;}
-  if(t.hasAttribute('data-pm-reg')){var cn=a('data-pm-reg'),x=(S.painel.itens||[]).filter(function(i){return i.cnj===cn;})[0]||{};t.disabled=true;t.textContent='Gravando…';var cp={registroMinuta:true};if(U.gestor&&x.servidor)cp.servidor=x.servidor;pmPost(cn,cp,'Minuta registrada: '+cn);}});
+  if(t.hasAttribute('data-pm-reg')){var cn=a('data-pm-reg'),x=(S.painel.itens||[]).filter(function(i){return i.cnj===cn;})[0]||{};t.disabled=true;t.textContent='Gravando…';var cp={registroMinuta:true};if(U.gestor&&x.servidor)cp.servidor=x.servidor;pmPost(cn,cp,'Minuta registrada: '+cn).then(function(ok){/* 15/12/2026: com a HERO ativa, a etiqueta do minutador vai junto para o PJe */if(ok&&pmHeroEtqOk())setTimeout(function(){pmEtq(cn,cp.servidor||U.eu,x.tarefa);},1200);});}});
 document.addEventListener('change',function(e){var s=e.target.closest&&e.target.closest('#lst [data-pm-rs],#pmono [data-pm-f]');if(!s)return;
   if(s.hasAttribute('data-pm-f')){PMS[s.getAttribute('data-pm-f')]=s.value;pmPintar(true);return;}
   var cn=s.getAttribute('data-pm-rs');pmPost(cn,{servidor:s.value},'Responsável: '+(s.value||'nenhum'));});

@@ -76,3 +76,47 @@ test('percurso guiado da via monocrática: contagem por tarefa e selo T', () => 
   const h = fs.readFileSync(path.resolve(__dirname, '../index.html'), 'utf8');
   assert.match(h, /function pmPercurso\(\)/); assert.match(h, /\/caput\/assets\/js\/regras-gerais\.js/);
 });
+
+/* Matriz do Controle de decisões (15/12/2026, pedido do gestor): tabela da Triagem com checagens, minutador, Minutado e a etiqueta pela HERO */
+test('matriz: linhas por processo agrupadas pela tarefa, checagens da ficha, Registrar minuta, Minutado e ficha expansível', () => {
+  const h = fs.readFileSync(path.resolve(__dirname, '../index.html'), 'utf8');
+  const ini = h.indexOf('var PMR={},PMX='), fim = h.indexOf('/* pedido à HERO pela ponte do site');
+  assert.ok(ini > 0 && fim > ini, 'bloco da matriz');
+  assert.doesNotMatch(h, /Bloco × certeza|Responsável × etapa/, 'os cruzamentos antigos saíram');
+  const vm = require('vm'), esc = v => String(v == null ? '' : v).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+  const nq = s => String(s || '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().trim();
+  const ctx = { document: { documentElement: { getAttribute: n => ({ 'data-hero-ponte': '0.90.4', 'data-hero-ponte-tipos': 'hero-acervo-pje hero-etq-minutador' }[n] || null) } },
+    U: { eu: 'Bruno', gestor: false }, S: { eq: ['Bruno', 'José'] }, PMS: { modo: 'matriz', aba: 'agravo' }, esc, nq, dg, br: d => d.split('-').reverse().join('/'), siglaClasse: () => 'AI',
+    PM_HIP: [null, { t: 'Não conhecer', b: 'III' }, { t: 'Prejudicado', b: 'III' }, { t: 'Negar provimento', b: 'IV' }], pmDet: () => '', pmPje: x => (x.naMinutar ? 'min' : 'outra'),
+    pmFiltra: L => L, api: () => new Promise(() => {}), pmPintar: () => {}, toast: () => {}, Date, Math, String, Object, Promise, isNaN };
+  vm.createContext(ctx); vm.runInContext(h.slice(ini, fim), ctx);
+  ctx.PMR['50000011120264030000'] = { secao: '2ª Seção', tempest: 'Tempestivo', preparo: 'Não recolhido', repres: 'Regular', cabim: 'Cabível', dialet: '', mpfSit: 'Não se aplica',
+    detalhamento: 'Anuidade de conselho', sintese: 'Agravo contra decisão…', movimento: 'Conclusos para decisão', movimentoEm: '2026-12-01', ultDecisao: 'Decisão · disponibilizado em 03/12/2026', admObs: [['Preparo', 'GRU não juntada']], triado: '2026-12-10' };
+  const A = [{ cnj: '5000001-11.2026.4.03.0000', classe: 'Agravo de Instrumento', assunto: 'Anuidade', tarefa: 'Minutar ato judicial', desde: '2026-12-01', naMinutar: true, etapa: 'A minutar', hip: 3, aba: 'agravo' },
+    { cnj: '5000002-22.2026.4.03.0000', classe: 'Agravo de Instrumento', assunto: 'Multa', tarefa: 'Minutar ato judicial', desde: '2026-11-01', naMinutar: true, etapa: 'Minutada', servidor: 'José', dataMinuta: '2026-12-14', hip: 1, aba: 'agravo' }];
+  ctx.PMX.ab['50000011120264030000'] = true;
+  const m = ctx.pmMatriz(A);
+  for (const x of ['Assunto · Seção', 'Tarefa atual no PJe · desde', 'Destino', 'Temp.', 'Prep.', 'Repr.', 'Cab.', 'Dial.', 'MPF', 'Minutador', 'Minuta', 'HERO ativa'])
+    assert.ok(m.includes(x), x);
+  assert.match(m, /<b>Minutar ato judicial<\/b><small>2 processos · 1 a minutar · 1 com prontuário<\/small>/);
+  assert.match(m, /data-pm-reg="5000001-11\.2026\.4\.03\.0000"/, 'Registrar minuta para quem minuta');
+  assert.match(m, /data-pmx-etq="5000002-22\.2026\.4\.03\.0000"/, 'ícone Minutado com a etiqueta');
+  assert.match(m, /etiqueta &quot;José&quot; no PJe/, 'a etiqueta é o nome do minutador');
+  assert.match(m, /colspan="15"/, 'o grupo ocupa as 15 colunas');
+  assert.match(m, /pmx-s ok"[^>]*title="Tempestividade: Tempestivo"/);
+  assert.match(m, /pmx-s cr"[^>]*title="Preparo: Não recolhido"/);
+  assert.match(m, /pmx-s na"[^>]*title="MPF: Não se aplica"/);
+  assert.match(m, /<h4>Detalhamento do caso<\/h4>/); assert.match(m, /<h4>Último movimento<\/h4><p>Conclusos para decisão · 01\/12\/2026/); assert.match(m, /<dt>Preparo<\/dt><dd>GRU não juntada/);
+  assert.ok(m.indexOf('5000002-22') < m.indexOf('5000001-11'), 'há mais tempo na tarefa vem antes');
+});
+
+test('ponte do site: a etiqueta do minutador só inclui uma etiqueta existente (nunca remove nem cria)', () => {
+  const p = fs.readFileSync(path.resolve(__dirname, '../../../extensao/ponte-site.js'), 'utf8');
+  assert.match(p, /'hero-etq-minutador': function \(d\)/);
+  assert.match(p, /tipo: 'hero-etq-aplicar'[^}]*incluir: nome \? \[nome\] : \[\], remover: \[\], criar: false/);
+  assert.match(p, /data-hero-ponte-tipos/);
+  const R = require(path.resolve(__dirname, '../api/_ficha'));
+  assert.equal(typeof R.resumos === 'function' || typeof R === 'function', true);
+  const f = fs.readFileSync(path.resolve(__dirname, '../api/_ficha.js'), 'utf8');
+  for (const x of ['cabim:', 'dialet:', 'sinteseFat:', 'tarefaMov:', 'ultDecisao:', 'admObs:']) assert.ok(f.includes(x), x);
+});

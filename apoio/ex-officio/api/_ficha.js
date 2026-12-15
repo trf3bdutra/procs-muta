@@ -670,6 +670,12 @@ async function resumos(req, res) {
         detalhamento: detalhamento(t), tipoCaso: tipoCasoDe(detalhamento(t)), tema: detalhamento(t).slice(0, 300), etqTri: etqTriagem(t, f),
         /* famílias do cartão (0.31): classificação, movimentação, estado atual e próxima providência */
         secao: String(f['Seção Competente'] || '').trim(),
+        /* matriz do Controle de decisões (15/12/2026, pedido do gestor): admissibilidade e o painel expansível da ficha */
+        cabim: t['Cabimento recursal'] || '', dialet: t.Dialeticidade || '', sinteseFat: t['Síntese Fática'] || '', assuntoDet: t['Assunto detalhado'] || '',
+        tarefaMov: String(f['Tarefa · Última movimentação'] || '').trim(), ultDecisao: String(f['DJEN · Última decisão'] || '').trim(),
+        ultDespacho: String(f['DJEN · Último despacho'] || '').trim(), ultAcordao: String(f['DJEN · Último acórdão'] || '').trim(),
+        admObs: [['Tempestividade', [t['Tempest - Publicação'] && 'publicação ' + t['Tempest - Publicação'], t['Tempest - Protocolo'] && 'protocolo ' + t['Tempest - Protocolo'], t['Tempest - Prazo legal'] && 'prazo ' + t['Tempest - Prazo legal'] + ' dias' + (/^(1|sim)$/i.test(String(t['Tempest - Dobro'] || '')) ? ' em dobro' : '')].filter(Boolean).join(' · ')],
+          ['Cabimento', t['Cabimento - Fundamento']], ['Preparo', t['Preparo - Conferência']], ['Representação', t['Observação da Representação']], ['MPF', t['Observação MPF']]].filter(x => String(x[1] || '').trim()),
         subassuntos: [...new Set(String(f['DataJud · Assuntos'] || '').split(/\s*;\s*/).map(x => x.trim()).filter(x => x && SN(x) !== SN(f.Assunto)))].slice(0, 4),
         especificidade: detalhamento(t).split(/\n+/).map(x => x.trim()).filter(Boolean)[0] || '',
         movimento: String(f.ultimo_movimento || '').trim().slice(0, 240), movimentoEm: String(f['Data Último Movimento'] || '').trim(),

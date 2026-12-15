@@ -3,18 +3,25 @@
    Só atende pedidos da própria página (mesma janela e origem gabinete-cmt.com) e só os tipos da lista PODE.
    Pedido:   window.postMessage({ heroPonte: 'pedido', id, tipo: 'hero-acervo-pje', dados }, location.origin)
    Resposta: { heroPonte: 'resposta', id, resultado } · andamento: { heroPonte: 'andamento', ... }
-   A presença da HERO fica em <html data-hero-ponte="versão">. */
+   A presença da HERO fica em <html data-hero-ponte="versão">; os tipos aceitos, em data-hero-ponte-tipos.
+   0.90.4 (15/12/2026, pedido do gestor): hero-etq-minutador { numero, tarefa?, nome, quem? } — a matriz do Controle de decisões
+   põe no PJe a etiqueta com o nome do minutador. Só inclui uma etiqueta que já existe no cadastro do PJe: nunca remove nem cria
+   (vira um hero-etq-aplicar com remover vazio e criar falso; sem a etiqueta no PJe a resposta diz nao-existe). */
 (function () {
   'use strict';
   if (window.__heroPonte) return;
   window.__heroPonte = true;
-  var PODE = { 'hero-acervo-pje': 1 };
+  var PODE = { 'hero-acervo-pje': 1, 'hero-etq-minutador': 1 };
+  var txt = function (v, n) { return String(v == null ? '' : v).trim().slice(0, n); };
+  /* etiqueta do minutador: um nome só, só incluir, nunca criar */
+  var MONTA = { 'hero-etq-minutador': function (d) { d = d || {}; var nome = txt(d.nome, 60);
+    return { tipo: 'hero-etq-aplicar', numero: txt(d.numero, 30), tarefa: txt(d.tarefa, 120), incluir: nome ? [nome] : [], remover: [], criar: false, quem: txt(d.quem, 80) }; } };
   var ORIGENS = /^https:\/\/(www\.)?gabinete-cmt\.com$/;
-  try { document.documentElement.setAttribute('data-hero-ponte', chrome.runtime.getManifest().version); } catch (e) {}
+  try { document.documentElement.setAttribute('data-hero-ponte', chrome.runtime.getManifest().version); document.documentElement.setAttribute('data-hero-ponte-tipos', Object.keys(PODE).join(' ')); } catch (e) {}
   window.addEventListener('message', function (ev) {
     var m = ev.data;
     if (ev.source !== window || !ORIGENS.test(ev.origin) || !m || m.heroPonte !== 'pedido' || !PODE[m.tipo]) return;
-    var pedido = Object.assign({}, m.dados || {}, { tipo: m.tipo });
+    var pedido = MONTA[m.tipo] ? MONTA[m.tipo](m.dados) : Object.assign({}, m.dados || {}, { tipo: m.tipo });
     chrome.runtime.sendMessage(pedido).then(function (r) {
       window.postMessage({ heroPonte: 'resposta', id: m.id, resultado: r || { ok: false, erro: 'a HERO não respondeu' } }, ev.origin);
     }, function (e) {
