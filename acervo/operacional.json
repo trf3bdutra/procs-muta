@@ -6,7 +6,7 @@
   "arquivo": "acervo/fonte.json",
   "chave": "processo"
  },
- "atualizado_em": "2026-12-16T20:45:29.000Z",
+ "atualizado_em": "2026-12-16T23:13:30.159Z",
  "registros": [
   {
    "processo": "0000011-75.2025.4.03.6000",
@@ -413807,7 +413807,7 @@
   {
    "processo": "5029960-80.2026.4.03.0000",
    "origem": {
-    "atualizado_em": "2026-12-12T14:17:57.000Z",
+    "atualizado_em": "2026-12-16T23:13:30.159Z",
     "Sentença - Decisão": "",
     "Sentença - ID": "",
     "Sentença - Honorários": "",
@@ -413830,6 +413830,38 @@
       "parte": "agravado",
       "teses": "nomes e endereços dos advogados\nminuta do agravo de instrumento\ncondicionamento legal do registro ao procedimento de revalidação completo\ndistinção entre aprovação no revalida e direito ao registro\nausência dos requisitos para a concessão da medida liminar\ndos pedidos",
       "pedidos": "requer o Conselho Regional de Medicina do Estado de Mato Grosso do Sul – CRM - MS:\no conhecimento e provimento do presente agravo de instrumento, para reformar integralmente a decisão recorrida e indeferir a medida liminar concedida, uma vez que não restou comprovada a existência de direito líquido e certo à inscrição profissional req uerida pela parte agravada, especialmente…\no reconhecimento da legalidade da atuação administrativa do Conselho Regional de Medicina do Estado de Mato Grosso do Sul – CRM - MS, exercida no âmbito de seu poder - dever de fiscalização profissional e de verificação do cumprimento dos requisitos legais indispensáveis ao exercício da medicina"
+     }
+    ],
+    "Outras peças": [
+     {
+      "tipo": "Certidão",
+      "ids": "406878301",
+      "data": "2026-10-26"
+     },
+     {
+      "tipo": "Decisão",
+      "ids": "406072898",
+      "data": "2026-10-26"
+     },
+     {
+      "tipo": "Despacho",
+      "ids": "401714970",
+      "data": "2026-10-01"
+     },
+     {
+      "tipo": "Certidão",
+      "ids": "400046812",
+      "data": "2026-09-23"
+     },
+     {
+      "tipo": "Documento Comprobatório (Procuração)",
+      "ids": "399762075",
+      "data": "2026-09-22"
+     },
+     {
+      "tipo": "Documento Comprobatório (Termo de posse)",
+      "ids": "399762079",
+      "data": "2026-09-22"
      }
     ]
    },
