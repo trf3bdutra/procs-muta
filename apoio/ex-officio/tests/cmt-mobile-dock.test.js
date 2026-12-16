@@ -91,3 +91,11 @@ test('celular funcional: barra da seleção, Liberar em lote e Devolver | Assina
   assert.ok(css.replace(/@media[^{]*\{[\s\S]*$/,'').trim().split('\n').filter(l=>/\{/.test(l)).every(l=>/^#cmt-mlote\{display:none\}/.test(l)),'fora do celular, só esconde a barra');
   assert.ok(css.includes('#cmt-ass .cmt-ar .cmt-stp>li.ac{grid-column:span 3!important}'));
 });
+
+test('painel simplificado: sem Urgências, Diligências, Ementário e Editor na tela (16/12/2026)',()=>{
+  const css=html.match(/<style id="cmt-simples">([\s\S]*?)<\/style>/);
+  assert.ok(css,'bloco cmt-simples');
+  for(const sel of ['#cmt-b-dil','#cmt-b-urg','.cmt-pill','#cmt-urg-p','#cmt-editor','#cmt-p-dil','#cmt-cmp','[data-cmt-dock="u"]','[data-cmt-dock="dil"]'])
+    assert.ok(css[1].includes(sel),sel);
+  assert.ok(css[1].includes('repeat(4,minmax(0,1fr))'),'rodapé do celular com quatro abas');
+});
