@@ -6,7 +6,7 @@
   "arquivo": "acervo/fonte.json",
   "chave": "processo"
  },
- "atualizado_em": "2026-12-16T17:19:06.240Z",
+ "atualizado_em": "2026-12-16T17:49:01.520Z",
  "registros": [
   {
    "processo": "0000011-75.2025.4.03.6000",
@@ -1690,7 +1690,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-14T16:15:02.960Z"
+    "atualizado_em": "2026-12-16T17:49:01.520Z"
    },
    "triagem": {
     "Urgência": "",
@@ -1750,8 +1750,8 @@
     "CORRETOR": "",
     "CORRIGIDO": "",
     "Data da Revisão": "",
-    "LIBERADO": "",
-    "Data da Liberação": "",
+    "LIBERADO": "Sim",
+    "Data da Liberação": "2026-12-16",
     "Rev - Atenção": "",
     "Tópico-síntese": "",
     "Rev - Ementa": "",
@@ -1795,7 +1795,8 @@
       "resultado": ""
      }
     ]
-   }
+   },
+   "controles": {}
   },
   {
    "processo": "0000115-32.2014.4.03.6007",

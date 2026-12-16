@@ -3,7 +3,7 @@
  "versao": 1,
  "nome": "29/01/2027",
  "date": "2027-01-29",
- "atualizadoEm": "2026-12-14T16:15:02.960Z",
+ "atualizadoEm": "2026-12-16T17:49:01.118Z",
  "itens": [
   {
    "cnj": "5000682-47.2024.4.03.6000",
@@ -5347,10 +5347,12 @@
    "resultado": "",
    "dataMinuta": "",
    "dataCorrecao": "",
-   "dataLiberacao": "",
+   "dataLiberacao": "2026-12-16",
    "obs": "",
    "ctl": {
-    "meta": "M2"
+    "meta": "M2",
+    "editadoPor": "Bruno · painel CMT",
+    "editadoEm": "2026-12-16T17:49:01.118Z"
    }
   },
   {
