@@ -8,7 +8,9 @@
         Só o gestor. Grava acervo/entrada/<data-hora>.json no formato da carga do Caput (padrao/acervo-fonte.js › montarCarga),
         com papel "tarefa" (lista de tarefa: atualiza o paradeiro e acrescenta quem faltava; ninguém sai da fonte) — o Action
         "Acervo fonte · atualizar" aplica. Trava, como no botão Buscar no PJe do Caput: não grava leitura incompleta nem a que
-        trouxer menos de 80% dos processos da fonte (409, com o motivo). Registra o envio em apoio/fontes-pje.json. */
+        trouxer menos de 80% dos processos da fonte (409, com o motivo). Registra o envio em apoio/fontes-pje.json.
+   POST /api/pauta?fontes=1&batida=1  { ok, origem, motivo, total, entraram }   (0.91.0) batida da sonda de urgências: cada rodada da
+        HERO, com ou sem leitura, fica em apoio/fontes-pje.json › sonda; sem leitura depois de um horário, aviso ao gestor (eventoSonda). */
 const L = require('./_lib');
 const dg = s => String(s || '').replace(/\D/g, '');
 const ARQ = 'apoio/fontes-pje.json', PASTA = 'acervo/entrada/';
@@ -21,6 +23,33 @@ function proxDatajud(agora) {
   const a = new Date(agora || Date.now());
   for (let k = 0; k < 6; k++) { const d = new Date(Date.UTC(a.getUTCFullYear(), a.getUTCMonth(), a.getUTCDate(), 6 * k, 13)); if (d > a) return d.toISOString(); }
   return '';
+}
+/* 0.91.0 · sonda de urgências da HERO (extensao/monitor-fundo.js › sondar): roda nestes horários dos dias úteis, em Cuiabá
+   (UTC−4). Os mesmos horários estão na extensão (há teste). */
+const HORARIOS_SONDA = ['08:00', '12:00', '13:30', '15:00', '16:30', '18:00'], TOL_SONDA = 30;
+/* o último horário que já devia ter rodado (passados TOL_SONDA min) e não tem rodada com leitura feita depois dele, ou null.
+   Devolve { horario: ISO, desde: ISO da última leitura feita, motivo da última tentativa } */
+function sondaAtrasada(sonda, agora) {
+  const t = agora == null ? Date.now() : +agora, loc = new Date(t - 4 * 3600e3), w = loc.getUTCDay();
+  if (w < 1 || w > 5) return null;
+  const min = loc.getUTCHours() * 60 + loc.getUTCMinutes(); let alvo = -1;
+  HORARIOS_SONDA.forEach(h => { const m = +h.slice(0, 2) * 60 + +h.slice(3); if (m + TOL_SONDA <= min) alvo = m; });
+  if (alvo < 0) return null;
+  const hIso = new Date(Date.UTC(loc.getUTCFullYear(), loc.getUTCMonth(), loc.getUTCDate(), Math.floor(alvo / 60), alvo % 60) + 4 * 3600e3).toISOString();
+  const s = sonda || {}, ok = s.okEm ? Date.parse(s.okEm) : 0;
+  if (ok >= Date.parse(hIso) - 5 * 60e3) return null; /* 5 min de folga: relógio do computador */
+  return { horario: hIso, desde: s.okEm || '', motivo: (s.ultima && !s.ultima.ok && Date.parse(s.ultima.em) >= Date.parse(hIso) - 5 * 60e3) ? s.ultima.motivo || 'sem leitura' : 'sem rodada' };
+}
+/* evento para as Notificações do gestor quando a sonda perde um horário */
+async function eventoSonda(u) {
+  if (!L.gestor(u)) return [];
+  const { dados } = await lerRegistro(); const a = sondaAtrasada(dados.sonda);
+  if (!a) return [];
+  const hm = iso => new Date(Date.parse(iso) - 4 * 3600e3).toISOString().slice(11, 16).replace(':', 'h');
+  return [{ id: 'sonda-' + a.horario, time: new Date(Date.parse(a.horario) + TOL_SONDA * 60e3).toISOString(), action: 'sonda', nivel: 'urgente',
+    title: 'Sonda de urgências parada · horário das ' + hm(a.horario),
+    message: (a.motivo === 'sem rodada' ? 'A HERO não rodou (Chrome fechado ou extensão parada).' : 'A HERO tentou e não leu o PJe: ' + a.motivo + '.') +
+      (a.desde ? ' Última leitura feita às ' + hm(a.desde) + '.' : '') + ' Abra o PJe no Chrome do gestor e use Rodar agora.' }];
 }
 async function lerRegistro() {
   try { const { dados, sha } = await L.lerJson(ARQ); return { dados: dados && typeof dados === 'object' ? dados : {}, sha }; }
@@ -107,7 +136,8 @@ async function handler(req, res, u) {
         fonte: { em: fonteEm },
         djen: djen ? { em: djen.em || djen.gerado_em || '', documentos_novos: djen.documentos_novos || 0, atualizados: (fo.com_djen_novos || 0) + (fo.atualizados || 0), registrados: fi.registrados || 0, horario: '6h40' } : { falhou: true, horario: '6h40' },
         datajud: { em: djuEm, prox: proxDatajud() },
-        pje: { ultimo: reg.dados.ultimo || null, historico: (reg.dados.historico || []).slice(-20) }
+        pje: { ultimo: reg.dados.ultimo || null, historico: (reg.dados.historico || []).slice(-20) },
+        sonda: { horarios: HORARIOS_SONDA, ultima: (reg.dados.sonda || {}).ultima || null, okEm: (reg.dados.sonda || {}).okEm || '', atraso: sondaAtrasada(reg.dados.sonda) }
       });
     }
     if (req.method === 'POST' && req.query.carga) {
@@ -127,9 +157,21 @@ async function handler(req, res, u) {
       const { dados } = await lerRegistro();
       const ultimo = { em: new Date(agora).toISOString(), lidoEm: String(b.lidoEm || ''), por: u, origem: b.origem === 'auto' ? 'auto' : 'pedido', processos: linhas.length, tarefas: Object.keys(tarefas).length, fonte: n, carga: caminho };
       const hist = (dados.historico || []).concat([ultimo]).slice(-60);
-      await L.commitArquivos([{ path: caminho, txt: JSON.stringify(carga) }, { path: ARQ, txt: JSON.stringify({ schema: 'gabA.fontes-pje', ultimo, historico: hist }, null, 1) + '\n' }],
+      await L.commitArquivos([{ path: caminho, txt: JSON.stringify(carga) }, { path: ARQ, txt: JSON.stringify(Object.assign({}, dados, { schema: 'gabA.fontes-pje', ultimo, historico: hist }), null, 1) + '\n' }],
         'Acervo fonte: carga da leitura ' + (ultimo.origem === 'auto' ? 'automática' : 'sob pedido') + ' do PJe pela HERO (' + linhas.length + ' processos em ' + ultimo.tarefas + ' tarefas)');
       return res.status(200).json({ ok: true, ultimo });
+    }
+    if (req.method === 'POST' && req.query.batida) {
+      if (!L.gestor(u)) return res.status(403).json({ erro: 'A sonda do PJe é do gestor.' });
+      const b = req.body && typeof req.body === 'object' ? req.body : {};
+      const x = { em: new Date().toISOString(), ok: !!b.ok, origem: String(b.origem || '').slice(0, 20), motivo: String(b.motivo || '').slice(0, 200) };
+      if (Number.isFinite(+b.total)) x.total = +b.total; if (Number.isFinite(+b.entraram)) x.entraram = +b.entraram;
+      const { dados } = await lerRegistro();
+      const sonda = Object.assign({}, dados.sonda || {}, { ultima: x }); if (x.ok) sonda.okEm = x.em;
+      sonda.batidas = ((dados.sonda || {}).batidas || []).concat([x]).slice(-40);
+      await L.commitArquivos([{ path: ARQ, txt: JSON.stringify(Object.assign({}, dados, { schema: 'gabA.fontes-pje', sonda }), null, 1) + '\n' }],
+        'Sonda do PJe: rodada ' + (x.ok ? 'feita' : 'sem leitura') + ' (' + (x.origem || 'auto') + ')');
+      return res.status(200).json({ ok: true, sonda: { ultima: x, okEm: sonda.okEm || '' } });
     }
     return res.status(405).json({ erro: 'Método não aceito.' });
   } catch (e) { return res.status(e.status === 409 ? 409 : 500).json({ erro: (e && e.message) || String(e) }); }
@@ -138,3 +180,6 @@ module.exports = handler;
 module.exports.proxDatajud = proxDatajud;
 module.exports.nomeCarga = nomeCarga;
 module.exports.objetos = objetos;
+module.exports.sondaAtrasada = sondaAtrasada;
+module.exports.eventoSonda = eventoSonda;
+module.exports.HORARIOS_SONDA = HORARIOS_SONDA;

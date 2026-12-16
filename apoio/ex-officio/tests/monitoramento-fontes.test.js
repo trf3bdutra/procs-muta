@@ -45,13 +45,21 @@ test('DataJud: próxima rodada nos horários do acervo-fonte.yml', () => {
   assert.match(ler('.github/workflows/acervo-fonte.yml'), /cron: '13 0,6,12,18 \* \* \*'/);
 });
 
-test('leitura automática: alarme de 2 h, dias úteis das 7h às 19h, só o gestor; retrato e diferença por tarefa', () => {
+test('leitura automática: horários fixos dos dias úteis (0.91.0), só o gestor; retrato e diferença por tarefa', () => {
   const src = ler('extensao/monitor-fundo.js');
   assert.ok(ler('extensao/fundo.js').includes("importScripts('monitor-fundo.js')"));
-  const ctx = { self: {}, chrome: { alarms: { onAlarm: { addListener() {} }, create() {}, get: () => Promise.resolve({}) }, runtime: { onInstalled: { addListener() {} }, onStartup: { addListener() {} }, onMessage: { addListener() {} } } }, Promise, Date, Object };
+  const ctx = { self: {}, chrome: { alarms: { onAlarm: { addListener() {} }, create() {}, clear: () => Promise.resolve(true), get: () => Promise.resolve({}) }, storage: { local: { get: () => Promise.resolve({}), set: () => Promise.resolve() } }, notifications: { onButtonClicked: { addListener() {} } }, runtime: { onInstalled: { addListener() {} }, onStartup: { addListener() {} }, onMessage: { addListener() {} } } }, Promise, Date, Object };
   vm.createContext(ctx); vm.runInContext(src, ctx);
   const M = ctx.self.HeroMonPje;
-  assert.equal(M.PERIODO, 120); assert.equal(M.H_INI, 7); assert.equal(M.H_FIM, 19);
+  assert.deepEqual(Array.from(M.HORARIOS), ['08:00', '12:00', '13:30', '15:00', '16:30', '18:00']);
+  const px = (d) => { const x = M.proximoHorario(d); return [x.getDate(), x.getHours(), x.getMinutes()]; };
+  assert.deepEqual(px(new Date(2026, 11, 14, 7, 0)), [14, 8, 0], 'segunda 7h → 8h');
+  assert.deepEqual(px(new Date(2026, 11, 14, 12, 0)), [14, 13, 30], 'no horário exato → o seguinte');
+  assert.deepEqual(px(new Date(2026, 11, 14, 18, 30)), [15, 8, 0], 'depois das 18h → dia seguinte');
+  assert.deepEqual(px(new Date(2026, 11, 18, 19, 0)), [21, 8, 0], 'sexta à noite → segunda');
+  assert.equal(M.ultimoHorario(new Date(2026, 11, 14, 7, 59)), null, 'antes das 8h');
+  assert.equal(M.ultimoHorario(new Date(2026, 11, 14, 14, 0)).getHours(), 13);
+  assert.equal(M.ultimoHorario(new Date(2026, 11, 13, 14, 0)), null, 'domingo');
   assert.equal(M.horaUtil(new Date(2026, 11, 14, 8, 0)), true, 'segunda 8h');
   assert.equal(M.horaUtil(new Date(2026, 11, 14, 19, 5)), false, 'depois das 19h');
   assert.equal(M.horaUtil(new Date(2026, 11, 12, 10, 0)), false, 'sábado');
@@ -67,7 +75,7 @@ test('leitura automática: alarme de 2 h, dias úteis das 7h às 19h, só o gest
 test('painel: Monitoramento = Entradas · Tarefas · Sessões · Vigiados; Monocráticas nas Deliberações; faixa das Fontes', () => {
   const g = ler('extensao/painel-gabinete.js'), m = ler('extensao/monitor.js');
   assert.ok(g.includes("['acervo', 'Acervo'") && g.includes("['ntri', 'Triagem'") && g.includes("['pautas', 'Minutas e votos'") && g.includes("['vig', 'Vigiados'") && g.includes("return vista() === 'mono' ? 'cl' : 'mon'"));
-  assert.ok(m.includes("fontesHost.id = 'mon-fontes'") && m.includes("tipo: 'hero-mon-ler'") && m.includes("'/api/pauta?fontes=1'"));
+  assert.ok(m.includes("fontesHost.id = 'mon-fontes'") && m.includes("tipo: 'hero-sonda-rodar'") && m.includes("'/api/pauta?fontes=1'"));
   assert.ok(ler('apoio/ex-officio/api/pauta.js').includes("if (req.query.fontes) return require('./_fontes')(req, res, u);"));
 });
 
@@ -123,4 +131,60 @@ test('Triagem: o funil da Triagem do Ex Officio (padrao/triagem-funil.js) com as
   assert.equal(F.escopo({ triar: [{ tarefa: 'Triagem de Gabinete' }] })('Triagem  de   Gabinete'), true);
   assert.ok(ler('apoio/ex-officio/api/_fontes.js').includes("require('../../../padrao/triagem-funil.js')"));
   const m = ler('extensao/monitor.js'); assert.ok(m.includes('Triagem inicial das chegadas') && m.includes('data-ob-fn') && m.includes('#triagem'));
+});
+
+test('sonda de urgências (0.91.0): sem PJe, "!" e notificação com Abrir PJe e Rodar agora; batida ao site; os mesmos horários na extensão, no painel e no servidor', () => {
+  const src = ler('extensao/monitor-fundo.js'), fundo = ler('extensao/fundo.js'), mon = ler('extensao/monitor.js');
+  assert.ok(src.includes("buttons: [{ title: 'Abrir PJe' }, { title: 'Rodar agora' }]") && src.includes('requireInteraction: true'));
+  assert.ok(src.includes("'/api/pauta?fontes=1&batida=1'") && src.includes("tipo !== 'hero-sonda-rodar'"));
+  assert.ok(src.includes("if (LENDO) return { ok: false"), 'agendada e manual não se sobrepõem');
+  assert.ok(src.includes('chrome.alarms.create(ALARME, { when: a.getTime() })') && !src.includes('periodInMinutes: PERIODO'), 'alarme por horário, não periódico');
+  assert.ok(src.includes('onStartup.addListener(function () { agendar(); recuperar(); })'), 'recupera o horário perdido ao abrir o Chrome');
+  assert.ok(fundo.includes("if (BADGE.sonda)") && fundo.includes("setBadgeText({ text: '!' })"));
+  assert.ok(mon.includes("tipo: 'hero-sonda-rodar'"), 'o Ler agora do painel usa a mesma rodada');
+  const lista = (t, nome) => JSON.parse(t.match(new RegExp(nome + "\\s*=\\s*(\\[[^\\]]+\\])"))[1].replace(/'/g, '"'));
+  const H = lista(src, 'HORARIOS');
+  assert.deepEqual(lista(mon, 'HORARIOS_SONDA'), H);
+  assert.deepEqual(lista(ler('apoio/ex-officio/api/_fontes.js'), 'HORARIOS_SONDA'), H);
+});
+
+test('sonda de urgências: batida grava em fontes-pje.json sem apagar a carga; atraso só depois de 30 min de um horário sem leitura', async () => {
+  const commits = []; let arq = { schema: 'gabA.fontes-pje', ultimo: { em: 'x' }, historico: [1] };
+  const lib = { gestor: (u) => u === 'Bruno', lerJson: async () => ({ dados: arq, sha: 's' }), commitArquivos: async (a) => { commits.push(a); arq = JSON.parse(a[0].txt); return {}; }, gh: async () => [] };
+  await comLib(lib, async (H) => {
+    let r = res(); await H({ method: 'POST', query: { fontes: '1', batida: '1' }, body: { ok: true } }, r, 'Fulano'); assert.equal(r.code, 403);
+    r = res(); await H({ method: 'POST', query: { fontes: '1', batida: '1' }, body: { ok: true, origem: 'agendada', total: 10 } }, r, 'Bruno');
+    assert.equal(r.code, 200); assert.equal(arq.ultimo.em, 'x', 'mantém o registro da carga'); assert.ok(arq.sonda.okEm); assert.equal(arq.sonda.ultima.total, 10);
+    r = res(); await H({ method: 'POST', query: { fontes: '1', batida: '1' }, body: { ok: false, origem: 'agendada', motivo: 'sem aba' } }, r, 'Bruno');
+    assert.equal(arq.sonda.ultima.ok, false); assert.ok(arq.sonda.okEm, 'falha não apaga a última leitura feita');
+    const A = H.sondaAtrasada, T = (s) => Date.parse(s); /* horários em UTC: 12h UTC = 8h em Cuiabá */
+    assert.equal(A({}, T('2026-12-14T12:20:00Z')), null, 'segunda 8h20: ainda na tolerância');
+    assert.equal(A({}, T('2026-12-14T12:31:00Z')).horario, '2026-12-14T12:00:00.000Z', 'segunda 8h31 sem leitura');
+    assert.equal(A({ okEm: '2026-12-14T12:01:00Z' }, T('2026-12-14T12:31:00Z')), null, 'leu às 8h01');
+    assert.equal(A({ okEm: '2026-12-14T12:01:00Z' }, T('2026-12-14T16:45:00Z')).horario, '2026-12-14T16:00:00.000Z', '12h perdida');
+    assert.equal(A({ okEm: '2026-12-14T12:01:00Z', ultima: { em: '2026-12-14T16:00:10Z', ok: false, motivo: 'sem aba' } }, T('2026-12-14T16:45:00Z')).motivo, 'sem aba');
+    assert.equal(A({}, T('2026-12-13T16:45:00Z')), null, 'domingo');
+    assert.equal(A({}, T('2026-12-14T11:00:00Z')), null, 'antes das 8h');
+    arq.sonda = { okEm: '2026-12-14T12:01:00Z' };
+    const ev = await H.eventoSonda('Bruno'); assert.ok(Array.isArray(ev));
+    assert.deepEqual(await H.eventoSonda('Fulano'), [], 'só o gestor');
+  });
+});
+
+test('sonda de urgências: leitura incompleta por sessão vencida (401) não conta como rodada feita', async () => {
+  const src = ler('extensao/monitor-fundo.js'), bat = [], notif = [], st = { 'muta-gestor': true };
+  const ctx = { self: {}, console, Promise, Date, JSON, Object, String, Number, Array, Math, setTimeout,
+    SITE: 'https://x', BADGE: { pje: 0, app: 0, sonda: false }, badge() {},
+    fetch: (url, o) => { if (/batida=1/.test(url)) bat.push(JSON.parse(o.body)); return Promise.resolve({ ok: true, json: () => Promise.resolve({}) }); },
+    chrome: { alarms: { onAlarm: { addListener() {} }, create() {}, clear: () => Promise.resolve(true), get: () => Promise.resolve({}) },
+      storage: { local: { get: (k) => Promise.resolve(Object.fromEntries([].concat(k).map((x) => [x, st[x]]))), set: (o) => { Object.assign(st, o); return Promise.resolve(); } } },
+      notifications: { onButtonClicked: { addListener() {} }, create: (id, o) => notif.push(id), clear() {} },
+      tabs: { query: () => Promise.resolve([{ id: 1 }]) },
+      runtime: { onInstalled: { addListener() {} }, onStartup: { addListener() {} }, onMessage: { addListener() {} }, sendMessage: () => Promise.resolve() } } };
+  ctx.self.HeroAcervoPje = { lerPje: () => Promise.resolve({ ok: true, incompleto: true, linhas: [], tarefas: {}, avisos: ['A lista de tarefas do painel não veio (o PJe pediu login de novo; entre e tente outra vez)'] }) };
+  vm.createContext(ctx); vm.runInContext(src, ctx);
+  await ctx.self.HeroMonPje.sondar('agendada');
+  await new Promise((r) => setTimeout(r, 10));
+  assert.equal(bat.length, 1); assert.equal(bat[0].ok, false, 'batida de falha'); assert.match(bat[0].motivo, /login/);
+  assert.ok(notif.includes('hero-sonda-pje'), 'avisa com Abrir PJe e Rodar agora'); assert.equal(ctx.BADGE.sonda, true);
 });

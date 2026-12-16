@@ -136,6 +136,8 @@ module.exports = async (req, res) => {
       ev.push({ id: 'au-' + a.id + '-' + a.estado, time: a.decididoEm, action: 'ausencia', user: a.decididoPor || 'Responsável', title: 'Ausência ' + a.estado + ' · ' + a.tipo, message: a.de.split('-').reverse().join('/') + (a.ate !== a.de ? ' a ' + a.ate.split('-').reverse().join('/') : '') + (a.obs ? ' · ' + a.obs : '') }); });
     /* chegadas ao gabinete vistas pela extensão na lista do PJe (só o gestor): urgências e relatório do dia */
     try { (await require('./_chegadas').eventos(u)).forEach(e => ev.push(e)); } catch (e) { /* registro ilegível: segue sem ele */ }
+    /* 0.91.0: sonda de urgências da HERO sem rodada depois de um horário (só o gestor) */
+    try { (await require('./_fontes').eventoSonda(u)).forEach(e => ev.push(e)); } catch (e) { /* registro ilegível: segue sem ele */ }
     ev.sort((a, b) => String(b.time).localeCompare(String(a.time)));
     let lidas = [];
     try { lidas = ((await CMT.lerLeitura(u)).dados || {}).registros || []; } catch (e) { /* leitura ilegível: tudo aparece como não lido */ }
