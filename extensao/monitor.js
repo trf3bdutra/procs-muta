@@ -493,10 +493,12 @@
   var CH_ST = ['hero-mon-ultima', 'hero-mon-retrato', 'hero-mon-dif', 'hero-mon-hist', 'hero-mon-envio', 'hero-mon-pulada', 'hero-ronda-ultima'];
   function hm(iso) { var d = new Date(iso); if (!iso || isNaN(d)) return '—'; var h = d.toLocaleTimeString('pt-BR', { hour: '2-digit', minute: '2-digit' }), hj = new Date().toDateString() === d.toDateString(); return hj ? h : d.toLocaleDateString('pt-BR', { day: '2-digit', month: '2-digit' }) + ' ' + h; }
   function haQuanto(iso) { var m = Math.round((Date.now() - Date.parse(iso)) / 60000); if (!isFinite(m)) return ''; return m < 1 ? 'agora' : m < 60 ? 'há ' + m + ' min' : m < 1440 ? 'há ' + Math.floor(m / 60) + ' h' : 'há ' + Math.floor(m / 1440) + ' d'; }
-  function horaUtil(d) { d = d || new Date(); var dw = d.getDay(), h = d.getHours(); return dw >= 1 && dw <= 5 && h >= 7 && h < 19; }
-  function proxPje(u) { var b = u && u.em ? Date.parse(u.em) + 120 * 60000 : Date.now(), d = new Date(Math.max(b, Date.now() + 60000));
-    for (var i = 0; i < 400 && !horaUtil(d); i++) d = new Date(d.getTime() + 30 * 60000);
-    return d; }
+  /* 0.91.0: a leitura automática (sonda de urgências) roda nestes horários dos dias úteis — os mesmos de monitor-fundo.js */
+  var HORARIOS_SONDA = ['08:00', '12:00', '13:30', '15:00', '16:30', '18:00'];
+  function proxPje() { var ag = new Date();
+    for (var k = 0; k < 8; k++) { var d = new Date(ag.getFullYear(), ag.getMonth(), ag.getDate() + k), w = d.getDay(); if (w < 1 || w > 5) continue;
+      for (var i = 0; i < HORARIOS_SONDA.length; i++) { var p = HORARIOS_SONDA[i].split(':'), a = new Date(d.getFullYear(), d.getMonth(), d.getDate(), +p[0], +p[1]); if (a > ag) return a; } }
+    return new Date(ag.getTime() + 864e5); }
   function lerFontes(forca) {
     if (!(window.MutaPerfil && MutaPerfil.monitor())) { fontesHost.innerHTML = ''; return; }
     var ks = CH_ST.slice();
@@ -537,7 +539,7 @@
   }
   function lerPjeAgora() {
     if (FT.lendo) return; FT.lendo = true; FT.prog = ''; FT.msg = ''; pintarFontes(); if (M.vista === 'tarefas') pintarTarefas();
-    chrome.runtime.sendMessage({ tipo: 'hero-mon-ler' }).then(function (r) {
+    chrome.runtime.sendMessage({ tipo: 'hero-sonda-rodar' }).then(function (r) {
       FT.lendo = false; FT.msg = r && r.ok ? 'Leitura feita: ' + r.total + ' processos em ' + r.tarefas + ' tarefas' + (r.base ? ' (primeira leitura: vira a base da comparação).' : ' · ' + r.entraram + ' entrada(s), ' + r.sairam + ' saída(s).') + (r.envio && r.envio.msg ? ' ' + r.envio.msg : '') : 'Não li o PJe: ' + ((r && r.erro) || 'sem resposta');
       lerFontes(true);
     }, function (e) { FT.lendo = false; FT.msg = 'Não li o PJe: ' + (e.message || e); pintarFontes(); });

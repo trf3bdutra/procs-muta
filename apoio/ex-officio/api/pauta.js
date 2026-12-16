@@ -1,6 +1,6 @@
 /* GET  /api/pauta?mono=1                      monocráticas (ver _mono.js)
    GET|POST /api/pauta?chegadas=1               chegadas ao gabinete vistas pela extensão na lista do PJe (só o gestor; ver _chegadas.js)
-   GET|POST /api/pauta?fontes=1[&carga=1]     Monitoramento › Fontes: estado das fontes; carga da leitura do PJe pela HERO (só o gestor; ver _fontes.js)
+   GET|POST /api/pauta?fontes=1[&carga=1|&batida=1] Monitoramento › Fontes: estado das fontes; carga da leitura do PJe pela HERO (só o gestor; ver _fontes.js)
    GET  /api/pauta?data=AAAA-MM-DD            pauta da sessão (itens e pré-pauta)
    POST /api/pauta?data=AAAA-MM-DD  {cnj, lista, campos}   grava campos de um processo, num commit, com nova tentativa se o arquivo mudou;
                                                           o mesmo commit leva os campos à ficha do processo em acervo/operacional.json

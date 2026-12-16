@@ -141,9 +141,11 @@ chrome.runtime.onMessage.addListener(function (msg) { if (msg && msg.tipo === 'm
 /* ---------- 0.21 · notificações do app, chegadas do PJe (só o gestor) e relatório do fim do dia ----------
    Distinção visual: chegadas do PJe com ícone laranja; avisos do app do gabinete com ícone azul e título "Gabinete ·".
    O número no ícone da extensão soma chegadas urgentes do dia (vermelho) e avisos do app (azul). */
-var BADGE = { pje: 0, app: 0 };
+var BADGE = { pje: 0, app: 0, sonda: false };
 function badge() {
   var n = BADGE.pje + BADGE.app;
+  /* 0.91.0: sonda de urgências sem PJe aberto ou logado → "!" vermelho (monitor-fundo.js › marcaSonda) */
+  if (BADGE.sonda) { try { chrome.action.setBadgeBackgroundColor({ color: '#d93025' }); chrome.action.setBadgeText({ text: '!' }); } catch (e) {} return; }
   try { chrome.action.setBadgeBackgroundColor({ color: BADGE.pje ? '#c4402f' : '#2f6fb0' }); chrome.action.setBadgeText({ text: n ? String(n) : '' }); } catch (e) {}
 }
 function fmtCnj(k) { return String(k).replace(/^(\d{7})(\d{2})(\d{4})(\d)(\d{2})(\d{4})$/, '$1-$2.$3.$4.$5.$6'); }
