@@ -170,3 +170,21 @@ test('sonda de urgências: batida grava em fontes-pje.json sem apagar a carga; a
     assert.deepEqual(await H.eventoSonda('Fulano'), [], 'só o gestor');
   });
 });
+
+test('sonda de urgências: leitura incompleta por sessão vencida (401) não conta como rodada feita', async () => {
+  const src = ler('extensao/monitor-fundo.js'), bat = [], notif = [], st = { 'muta-gestor': true };
+  const ctx = { self: {}, console, Promise, Date, JSON, Object, String, Number, Array, Math, setTimeout,
+    SITE: 'https://x', BADGE: { pje: 0, app: 0, sonda: false }, badge() {},
+    fetch: (url, o) => { if (/batida=1/.test(url)) bat.push(JSON.parse(o.body)); return Promise.resolve({ ok: true, json: () => Promise.resolve({}) }); },
+    chrome: { alarms: { onAlarm: { addListener() {} }, create() {}, clear: () => Promise.resolve(true), get: () => Promise.resolve({}) },
+      storage: { local: { get: (k) => Promise.resolve(Object.fromEntries([].concat(k).map((x) => [x, st[x]]))), set: (o) => { Object.assign(st, o); return Promise.resolve(); } } },
+      notifications: { onButtonClicked: { addListener() {} }, create: (id, o) => notif.push(id), clear() {} },
+      tabs: { query: () => Promise.resolve([{ id: 1 }]) },
+      runtime: { onInstalled: { addListener() {} }, onStartup: { addListener() {} }, onMessage: { addListener() {} }, sendMessage: () => Promise.resolve() } } };
+  ctx.self.HeroAcervoPje = { lerPje: () => Promise.resolve({ ok: true, incompleto: true, linhas: [], tarefas: {}, avisos: ['A lista de tarefas do painel não veio (o PJe pediu login de novo; entre e tente outra vez)'] }) };
+  vm.createContext(ctx); vm.runInContext(src, ctx);
+  await ctx.self.HeroMonPje.sondar('agendada');
+  await new Promise((r) => setTimeout(r, 10));
+  assert.equal(bat.length, 1); assert.equal(bat[0].ok, false, 'batida de falha'); assert.match(bat[0].motivo, /login/);
+  assert.ok(notif.includes('hero-sonda-pje'), 'avisa com Abrir PJe e Rodar agora'); assert.equal(ctx.BADGE.sonda, true);
+});

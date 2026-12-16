@@ -73,7 +73,7 @@
             : r.incompleto ? Promise.resolve({ em: new Date().toISOString(), ok: false, msg: 'Leitura incompleta: não enviei ao acervo. ' + (r.avisos || []).join(' ') })
             : enviar(r, origem);
           return cheg.then(function () { return env; }).then(function (envio) {
-            var ult = { em: novo.em, origem: origem, ok: true, total: novo.total, tarefas: Object.keys(T).length, entraram: dif.entraram, sairam: dif.sairam, base: dif.base, incompleto: novo.incompleto };
+            var ult = { em: novo.em, origem: origem, ok: true, total: novo.total, tarefas: Object.keys(T).length, entraram: dif.entraram, sairam: dif.sairam, base: dif.base, incompleto: novo.incompleto, avisos: (novo.avisos || []).slice(0, 5) };
             return chrome.storage.local.set({ 'hero-mon-retrato': novo, 'hero-mon-dif': dif, 'hero-mon-hist': hist, 'hero-mon-envio': envio, 'hero-mon-ultima': ult })
               .then(function () { avisarPainel(); return Object.assign({ envio: envio }, ult); });
           });
@@ -136,10 +136,14 @@
         }
         if (LENDO) return { ok: false, erro: 'Já estou lendo o PJe.', emCurso: true }; /* agendada e manual não se sobrepõem */
         return rondar(origem === 'manual' ? 'pedido' : 'auto').then(function (r) {
-          var ok = !!(r && r.ok !== false && !r.erro);
-          if (ok) { marcaSonda(false); try { chrome.notifications.clear(NOTIF); } catch (e) {} }
-          else if (semLogin(r && r.erro)) avisarSemPje('sem login ou sem resposta');
-          batida({ em: new Date().toISOString(), ok: ok, origem: origem, motivo: ok ? '' : String((r && r.erro) || 'falhou').slice(0, 200), total: r && r.total, entraram: r && r.entraram });
+          /* o leitor devolve ok com a leitura incompleta quando o PJe recusa (401/403 da sessão vencida): sem processos, ou incompleta
+             por falta de login, não é leitura feita — conta como falha, mantém o aviso e manda a batida de falha */
+          var av = (r && r.avisos) || [], avLogin = av.some(function (x) { return semLogin(x); });
+          var leu = !!(r && r.ok !== false && !r.erro) && (r.total || 0) > 0 && !(r.incompleto && avLogin);
+          var motivo = leu ? '' : (r && r.erro) || (avLogin ? 'o PJe pediu login de novo' : (r && !(r.total > 0)) ? 'a leitura não trouxe processos' : 'falhou');
+          if (leu) { marcaSonda(false); try { chrome.notifications.clear(NOTIF); } catch (e) {} }
+          else if (semLogin(motivo) || avLogin || !(r && r.total > 0)) avisarSemPje('sem login ou sem resposta');
+          batida({ em: new Date().toISOString(), ok: leu, origem: origem, motivo: String(motivo).slice(0, 200), total: r && r.total, entraram: r && r.entraram });
           return r;
         });
       });
