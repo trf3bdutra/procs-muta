@@ -6,7 +6,7 @@
   "arquivo": "acervo/fonte.json",
   "chave": "processo"
  },
- "atualizado_em": "2026-12-16T18:27:03.000Z",
+ "atualizado_em": "2026-12-16T18:27:14.307Z",
  "registros": [
   {
    "processo": "0000011-75.2025.4.03.6000",
@@ -81352,7 +81352,7 @@
     "Responsável": "",
     "Próxima ação": "Decisão monocrática",
     "Observações": "",
-    "atualizado_em": "2026-12-14T13:44:49.562Z",
+    "atualizado_em": "2026-12-16T18:27:14.307Z",
     "Origem - Juízo": "Vara Federal de Dourados",
     "Recursos": [
      {
@@ -81370,15 +81370,19 @@
       "parte": "FUNAI",
       "ids": "389437935",
       "data": "29/07/2026",
-      "preliminares": "",
       "teses": "União, contraminuta ID 390350834 (03/08/2026): preliminar de deserção (guia \"aguardando pagamento\"); presunção de legitimidade do RICD e necessidade de dilação probatória. FUNAI, contraminuta ID 389437935 (29/07/2026): regularidade do procedimento (Decreto 1.775/1996) e artigo 231 da CF/1988."
      },
      {
       "parte": "União",
       "ids": "390350834",
       "data": "03/08/2026",
-      "preliminares": "",
       "teses": "União, contraminuta ID 390350834 (03/08/2026): preliminar de deserção (guia \"aguardando pagamento\"); presunção de legitimidade do RICD e necessidade de dilação probatória. FUNAI, contraminuta ID 389437935 (29/07/2026): regularidade do procedimento (Decreto 1.775/1996) e artigo 231 da CF/1988."
+     },
+     {
+      "parte": "MARCELO WALTON",
+      "ids": "389232849",
+      "data": "2026-07-28",
+      "teses": "fundamentação:"
      }
     ],
     "Autos - Extraído em": "2026-12-16",
@@ -81440,6 +81444,11 @@
       "tipo": "Petição Inicial",
       "ids": "380002265",
       "data": "2026-06-12"
+     },
+     {
+      "tipo": "Decisão",
+      "ids": "416528776",
+      "data": "2026-12-14"
      }
     ]
    },
