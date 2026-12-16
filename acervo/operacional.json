@@ -6,7 +6,7 @@
   "arquivo": "acervo/fonte.json",
   "chave": "processo"
  },
- "atualizado_em": "2026-12-15T21:20:53.000Z",
+ "atualizado_em": "2026-12-16T17:16:47.986Z",
  "registros": [
   {
    "processo": "0000011-75.2025.4.03.6000",
@@ -285583,7 +285583,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-12T03:17:47.705Z",
+    "atualizado_em": "2026-12-16T17:16:47.986Z",
     "Sentença - Data": "12/12/2025",
     "Autos - Inteiro teor": "Completo",
     "Autos - Peças essenciais sem texto": "",
@@ -285591,11 +285591,11 @@
     "Autos - Total": "6"
    },
    "triagem": {
-    "Urgência": "Efeito suspensivo",
-    "Urgência - Observação": "Tutela recursal não concedida in limine (ID 366996871, 20/05/2026, publicada em 25/05/2026).",
+    "Urgência": "",
+    "Urgência - Observação": "",
     "Urgência - Nível": "",
-    "Urgência - Apreciação": "Apreciada · indeferida",
-    "Urgência - Data": "2026-03-03",
+    "Urgência - Apreciação": "",
+    "Urgência - Data": "",
     "Urgência - Painel": "",
     "Tempest - Publicação": "2025-12-23",
     "Tempest - Protocolo": "2026-03-03",
@@ -285701,7 +285701,8 @@
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
     "sessoes": []
-   }
+   },
+   "controles": {}
   },
   {
    "processo": "5005378-63.2023.4.03.6000",
