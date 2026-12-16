@@ -14899,6 +14899,14 @@ html[data-theme=dark] body #v-pauta#v-pauta#v-pauta #prq#prq#prq .prt.pmn2 .pm-c
   sair.hidden=true;sair.style.display='none';if(prod){prod.hidden=true;prod.style.display='none';}
 })();
 </script>
+<style id="cmt-simples">
+/* Painel do Desembargador simplificado (16/12/2026, pedido do dutra): saem da tela Urgências, Diligências,
+   Ementário e Editor do Compendium (cabeçalho, gaveta Gabinete e rodapé do celular). Só a tela: os dados,
+   as rotas e as outras páginas (Ex Officio, HERO, Compendium) seguem iguais. */
+#v-cmt #cmt-b-dil,#v-cmt #cmt-b-urg,#v-cmt .cmt-pill,#v-cmt #cmt-urg-p,#v-cmt #cmt-editor,#v-cmt #cmt-p-dil,#v-cmt #cmt-cmp,
+#v-cmt [data-cmt-dock="u"],#v-cmt [data-cmt-dock="dil"]{display:none!important}
+html body #v-cmt .cmt-mobile-dock{grid-template-columns:repeat(4,minmax(0,1fr))!important}
+</style>
 <style id="cmt-mobile-func">
 /* Painel do Desembargador · celular funcional (16/12/2026). Só até 780 px: o computador não muda.
    1. barra fixa da seleção da pauta (Liberar em lote estava escondido em Filtros);
