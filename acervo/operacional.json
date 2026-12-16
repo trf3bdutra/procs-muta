@@ -6,7 +6,7 @@
   "arquivo": "acervo/fonte.json",
   "chave": "processo"
  },
- "atualizado_em": "2026-12-16T17:49:01.520Z",
+ "atualizado_em": "2026-12-16T17:59:11.177Z",
  "registros": [
   {
    "processo": "0000011-75.2025.4.03.6000",
@@ -1690,7 +1690,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-16T17:49:01.520Z"
+    "atualizado_em": "2026-12-16T17:59:11.177Z"
    },
    "triagem": {
     "Urgência": "",
@@ -1745,7 +1745,7 @@
    "producao": {
     "Destino": "Sessão",
     "SERVIDOR": "",
-    "MINUTADO": "",
+    "MINUTADO": "2026-12-16",
     "Refinado": "",
     "CORRETOR": "",
     "CORRIGIDO": "",
