@@ -63,7 +63,8 @@ test('classificação conservadora dos atos, sem conclusão fictícia',()=>{
 test('aba Monocráticas oferece filtros independentes de certeza e situação da minuta e agrupa por assunto',()=>{
  assert.match(html,/data-cog-mono-cert/);
  assert.match(html,/data-cog-mono-minuta/);
- assert.match(html,/o\.monoCerteza=vars\.includes\('ALTA'\)/);
+ assert.match(html,/o\.monoCerteza=cfF\?/,'a certeza da ficha vem primeiro');
+ assert.match(html,/vars\.includes\('ALTA'\)/,'a planilha só completa a certeza');
  const mi=html.indexOf('o.monoMinuta='),mj=html.indexOf(';',mi);
  assert.ok(mi>=0&&mj>mi,'a situação da minuta deve ser derivada da projeção da planilha');
  const minuta=new Function('it','return '+html.slice(mi+'o.monoMinuta='.length,mj)+';');
@@ -96,8 +97,8 @@ test('aba Monocráticas reproduz a fila ativa e preserva os 22 destinos colegiad
  assert.equal(lote.itens.filter(x=>['1','2','3'].includes(x.levantamento_28_11?.grupo)).length,67);
  assert.ok(lote.itens.every(x=>String(x.destino||'').startsWith('Monocrática')));
  assert.ok(lote.fora_fila.every(x=>String(x.destino||'').startsWith('Sessão')));
- const start=html.indexOf('function cogMonoBase(){'),end=html.indexOf('function cogDestinoCarregar()',start);
- assert.ok(start>=0&&end>start,'a aba deve montar sua base a partir da projeção da planilha');
+ const start=html.indexOf('const COG_LINHA_INC='),end=html.indexOf('function cogDestinoCarregar()',start);
+ assert.ok(start>=0&&end>start&&html.indexOf('function cogMonoBase(){',start)>start,'a aba deve montar sua base a partir da projeção da planilha');
  const rows=new Map(ids.map(d=>[d,{d,cnj:d,row:{Destino:'Sessão'},etq:[],classe:'Classe',cl:'Cl',assunto:'Assunto',tarefa:'Tarefa',secao:'Seção',partes:'Partes'}]));
  const make=new Function('COG_MONO_LOTE','IDX','dg','cogMonoFallback','nz','COG_MONO_BY_ID',html.slice(start,end)+';return cogMonoBase;');
  const base=make(lote,rows,x=>String(x||'').replace(/\D/g,''),()=>{throw Error('fallback inesperado');},x=>String(x||'').toLowerCase(),new Map())();
