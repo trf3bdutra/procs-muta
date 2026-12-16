@@ -6,7 +6,7 @@
   "arquivo": "acervo/fonte.json",
   "chave": "processo"
  },
- "atualizado_em": "2026-12-16T18:29:41.947Z",
+ "atualizado_em": "2026-12-16T20:42:48.499Z",
  "registros": [
   {
    "processo": "0000011-75.2025.4.03.6000",
@@ -103825,7 +103825,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-12T13:03:45.000Z",
+    "atualizado_em": "2026-12-16T20:42:48.499Z",
     "Autos - Inteiro teor": "Completo",
     "Autos - Peças essenciais sem texto": "",
     "Autos - Extraído em": "2026-12-12",
@@ -103836,6 +103836,33 @@
       "data": "2026-08-11",
       "teses": "necessidade de concessão de efeito suspensivo e desbloqueio de bens\nwowk penteado\nviolação ao princípio da dignidade da pessoa humana",
       "pedidos": "O recebimento do recurso e a concessão liminar de EFEITO SUSPENSIVO, para obstar imediatamente todo e qualquer ato de bloqueio, penhora ou desconto de valores contra o Agravante até o julgamento de mérito por este Colegiado\nA intimação do Agravado (INSS), por meio de sua Procuradoria Federal, para apresentar contraminuta no prazo legal\nNo mérito, o CONHECIMENTO E PROVIMENTO do presente Agravo de Instrumento para reformar a r. decisão interlocutória, acolhendo-se a Impugnação ao Cumprimento de Sentença para julgar extinta a execução em face do Agravante"
+     }
+    ],
+    "Outras peças": [
+     {
+      "tipo": "Informação",
+      "ids": "391753254",
+      "data": "2026-08-13"
+     },
+     {
+      "tipo": "Outras peças (DOCS PESSOAIS ANAIKE)",
+      "ids": "391468254",
+      "data": "2026-08-11"
+     },
+     {
+      "tipo": "Outras peças (CERTIDÃO DE INTIMAÇÃO)",
+      "ids": "391468255",
+      "data": "2026-08-11"
+     },
+     {
+      "tipo": "Outras peças (DECISÃO AGRAVADA)",
+      "ids": "391468259",
+      "data": "2026-08-11"
+     },
+     {
+      "tipo": "Outras peças (DECISÃO QUE CONCEDEU TUTELA E JUSTIÇA GRATUITA)",
+      "ids": "391468260",
+      "data": "2026-08-11"
      }
     ]
    },
@@ -103981,7 +104008,8 @@
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
     "sessoes": []
-   }
+   },
+   "controles": {}
   },
   {
    "processo": "5000368-93.2018.4.03.6006",
