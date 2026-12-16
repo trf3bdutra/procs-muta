@@ -6,7 +6,7 @@
   "arquivo": "acervo/fonte.json",
   "chave": "processo"
  },
- "atualizado_em": "2026-12-16T20:43:16.000Z",
+ "atualizado_em": "2026-12-16T20:44:05.671Z",
  "registros": [
   {
    "processo": "0000011-75.2025.4.03.6000",
@@ -400294,7 +400294,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-12T13:03:45.000Z",
+    "atualizado_em": "2026-12-16T20:44:05.670Z",
     "Autos - Inteiro teor": "Lacunas em peças secundárias",
     "Autos - Peças essenciais sem texto": "",
     "Autos - Extraído em": "2026-12-12",
@@ -400315,6 +400315,63 @@
       "parte": "Caixa Econômica Federal",
       "teses": "ciência pessoal materialmente demonstrada e do atendimento à finalidade protegida pelo tema 1.296/stj; jurisprudência da corte especial do STJ sobre as astreintes vencidas; expedição posterior de ofício ao registro de imóveis; indeferimento do efeito suspensivo - da ausência de perigo de dano – valor integralmente depositado em juízo",
       "pedidos": "o indeferimento do pedido de efeito suspensivo\no reconhecimento da relevância probatória da petição de ID 351375807, na qual a CEF declarou ter encaminhado internamente a determinação judicial e requereu prazo adicional de quinze dias para cumprimento\no reconhecimento de que o termo inicial da incidência das astreintes considerou justamente a dilação postulada pela própria Agravante, circunstância que afasta a alegação de imposição prematura da multa\no exame conjunto dos atos de comunicação e da manifestação da própria CEF, à luz da Súmula 410 e do Tema 1.296/STJ\na rejeição da pretensão de redução das astreintes, diante da duração do descumprimento, da conduta da Agravante e da jurisprudência da Corte Especial do STJ relativa às multas vencidas\no reconhecimento de que a posterior expedição de ofício ao Registro de Imóveis não extingue retroativamente as astreintes regularmente incidentes\nsubsidiariamente, caso afastado o primeiro marco temporal, a preservação da multa a partir do primeiro marco posterior juridicamente válido, mediante exame dos atos processuais subsequentes\nao final, o DESPROVIMENTO DO AGRAVO DE INSTRUMENTO, mantendo-se integralmente a decisão agravada, inclusive quanto à exigibilidade das astreintes no valor de R$ 180.000,00, como de inteira J U S T I Ç A ! Três Lagoas/MS, 25 de outubro de 2026 PAULA BARBOSA CUPPARI OAB/MS nº 13.001-B"
+     }
+    ],
+    "Outras peças": [
+     {
+      "tipo": "Outras peças (Decisão autos 0002981 88.2015.4.03.6003)",
+      "ids": "417074992",
+      "data": "2026-12-15"
+     },
+     {
+      "tipo": "Contraminuta",
+      "ids": "406658244",
+      "data": "2026-10-25"
+     },
+     {
+      "tipo": "Documento Comprobatório (Id 12384446 01dw peticao de dilacao de prazo)",
+      "ids": "406658245",
+      "data": "2026-10-25"
+     },
+     {
+      "tipo": "Documento comprobatório (Id 376147777 decisao concessiva prazo CEF)",
+      "ids": "406658246",
+      "data": "2026-10-25"
+     },
+     {
+      "tipo": "Certidão",
+      "ids": "391964653",
+      "data": "2026-08-14"
+     },
+     {
+      "tipo": "Decisão",
+      "ids": "391573354",
+      "data": "2026-08-14"
+     },
+     {
+      "tipo": "Certidão",
+      "ids": "391566637",
+      "data": "2026-08-12"
+     },
+     {
+      "tipo": "Petição Inicial",
+      "ids": "391291056",
+      "data": "2026-08-10"
+     },
+     {
+      "tipo": "Petição inicial - PDF (17. CEF X NILTON CEZAR DE LIMA SALAZAR, DEIZE DE LIMA SALAZAR ESCOBAR trf3 (distribuir 2º grau))",
+      "ids": "391291061",
+      "data": "2026-08-10"
+     },
+     {
+      "tipo": "Procuração/substabelecimento com reserva de poderes (PROCURAÇÃO DIJUR JURIR E CN Nova)",
+      "ids": "391291059",
+      "data": "2026-08-10"
+     },
+     {
+      "tipo": "Substabelecimento (Subs)",
+      "ids": "391291060",
+      "data": "2026-08-10"
      }
     ]
    },
@@ -400454,7 +400511,8 @@
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
     "sessoes": []
-   }
+   },
+   "controles": {}
   },
   {
    "processo": "5024659-55.2026.4.03.0000",
