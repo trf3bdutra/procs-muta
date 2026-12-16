@@ -1049,6 +1049,7 @@ html[data-theme=dark] #v-pauta.ed.mono .urg{--ubg:#2a1a18;--ul:#5a3434;--ur:#e07
   html,body{overflow-x:hidden}
 }
 #app header.nx a.nx-home{color:inherit;text-decoration:none;cursor:pointer}#app header.nx a.br.nx-home{display:inline-flex}#app header.nx a.nx-home:hover .star{opacity:.85}#app header.nx .nx-cad a.nx-on.nx-home:hover{color:var(--eo2,#805b18)}
+#lst .pmx-tg.ef{color:#4a71d1;border-color:#6687d8}#lst .pmx-tg.lf{color:var(--er,#a7433d);border-color:var(--er,#a7433d);border-style:dashed}.pm-lf{color:var(--er,#a7433d);font-size:11px;margin:4px 0 0}
 </style>
 <style id="nx-css">
 /* ===== Barra editorial (Expediente): duas linhas. Em cima, a marca, os cadernos (Ex Officio · Compendium) e os utilitários; embaixo, as seções numeradas.
@@ -4455,6 +4456,9 @@ var pmxIso=function(v){return String(v||'').replace(/(\d{4})-(\d{2})-(\d{2})(T[\
 function pmxDias(d){if(!d)return null;var t=new Date(String(d).slice(0,10)+'T12:00:00');return isNaN(t)?null:Math.max(0,Math.round((Date.now()-t)/864e5));}
 function pmxSv(d,w){return '<svg viewBox="0 0 24 24" width="'+(w||15)+'" height="'+(w||15)+'" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+d+'</svg>';}
 function pmxNome(x){return (U.gestor&&x.servidor)?x.servidor:(x.servidor||U.eu||'');}
+/* "Linha do gabinete" só com o inciso do art. 932 e o número do paradigma (15/12/2026, decisão do gestor; a mesma regra de _ficha.js › linhaFalta, que recusa "Apta para minutar" sem eles) */
+var PM_LINHA_INC=/(?:^|[^A-Za-z])(?:III|IV|V)(?:\s*,\s*[abc])?(?![A-Za-z])/,PM_LINHA_PAR=/\d{7}-\d{2}\.\d{4}\.\d\.\d{2}\.\d{4}|\b(?:Tema|S[úu]mula|IRDR|IAC|ADI|ADC|ADPF|RE|REsp|AgInt|AI|ApCiv|ApelRemNec|RemNecCiv|CC|MS)\b[^\d\n]{0,14}\d/i;
+function pmLinhaFalta(hip,fund){if(!/^Linha do gabinete/.test(String(hip||'')))return '';var f=String(fund||''),a=[];if(!PM_LINHA_INC.test(f))a.push('o inciso do art. 932');if(!PM_LINHA_PAR.test(f))a.push('o número do paradigma');return a.join(' e ');}
 function pmxLinha(x){var k=dg(x.cnj),r=PMR[k],pj=pmPje(x),meu=nq(x.servidor)===nq(U.eu)||!x.servidor,h=x.hip&&PM_HIP[x.hip],ab=!!PMX.ab[k],sel=!!PMX.sel[k],dias=pmxDias(x.desde);
   var adm=PMX_ADM.map(function(c){if(!r)return '<td class="pmx-ck"><span class="pmx-s ld" title="Lendo a ficha…">…</span></td>';var s=pmxSim(r[c[0]]);return '<td class="pmx-ck"><span class="pmx-s '+s[1]+'" role="img" title="'+esc(c[2]+': '+s[2])+'" aria-label="'+esc(c[2]+': '+s[2])+'">'+s[0]+'</span></td>';}).join('');
   var resp=U.gestor&&x.etapa==='A minutar'?'<select class="pm-rs pmx-rs" data-pm-rs="'+esc(x.cnj)+'" aria-label="Minutador de '+esc(x.cnj)+'"><option value="">—</option>'+(S.eq||[]).map(function(n){return '<option value="'+esc(n)+'"'+(nq(n)===nq(x.servidor)?' selected':'')+'>'+esc(n)+'</option>';}).join('')+'</select>'
@@ -4465,7 +4469,7 @@ function pmxLinha(x){var k=dg(x.cnj),r=PMR[k],pj=pmPje(x),meu=nq(x.servidor)===n
   else acao='<button type="button" class="pmx-mt'+(et?' '+et:'')+'" data-pmx-etq="'+esc(x.cnj)+'" title="'+esc('Minutado'+(x.servidor?' por '+x.servidor:'')+(x.dataMinuta?' em '+br(x.dataMinuta):'')+' · '+x.etapa+(et==='incluida'||et==='ja-tinha'?' · etiqueta "'+nome+'" no PJe':' · clique para a HERO pôr a etiqueta "'+nome+'" no PJe'))+'" aria-label="Minutado; pôr a etiqueta do minutador no PJe">'+
     pmxSv('<path d="M4 20h4l10-10-4-4L4 16z"/><path d="M14.5 6.5l3 3"/>'+(et==='incluida'||et==='ja-tinha'?'<path d="M15 19l2 2 4-4"/>':'<path d="M18 15v6M15 18h6"/>'))+'<small>'+esc(x.etapa==='Minutada'?(x.dataMinuta?br(x.dataMinuta).slice(0,5):'minutada'):x.etapa)+'</small></button>';
   var dest=h?'<span class="pmx-de" title="'+esc('Hipótese '+x.hip+' · '+h.t+' ('+h.b+')'+(x.certeza?' · certeza '+x.certeza:''))+'">'+x.hip+' · '+esc(h.t)+'</span>':'<span class="pmx-de vz">'+esc(x.destino||'sem destino')+'</span>';
-  var tags=(x.preferencial?'<span class="pmx-tg pf">★ preferencial</span>':'')+(x.urgencia?'<span class="pmx-tg ur">urgente</span>':'')+(x.certeza?'<span class="pmx-tg ct '+nq(x.certeza).slice(0,2)+'">certeza '+esc(x.certeza.toLowerCase())+'</span>':'');
+  var tags=(x.preferencial?'<span class="pmx-tg pf">★ preferencial</span>':'')+(x.urgencia?'<span class="pmx-tg ur">urgente</span>':'')+(x.certeza?'<span class="pmx-tg ct '+nq(x.certeza).slice(0,2)+'">certeza '+esc(x.certeza.toLowerCase())+'</span>':'')+(x.etapaFicha?'<span class="pmx-tg ef" title="Etapa na ficha (padrão único)">'+esc(x.etapaFicha.toLowerCase())+'</span>':'')+(x.linhaFalta?'<span class="pmx-tg lf" title="'+esc('Linha do gabinete: falta '+x.linhaFalta+' em Precedente ou fundamento')+'">linha sem '+(/inciso/.test(x.linhaFalta)&&/paradigma/.test(x.linhaFalta)?'inciso e paradigma':/inciso/.test(x.linhaFalta)?'inciso':'paradigma')+'</span>':'');
   var linha='<tr class="pmx-r'+(sel?' sel':'')+(ab?' ab':'')+'" data-k="'+k+'" data-pmx-lin="'+k+'" aria-expanded="'+ab+'" title="'+(ab?'Clique para recolher a ficha':'Clique para abrir a ficha resumida')+'">'+
     '<td class="pmx-cx"><input type="checkbox" data-pmx-sel="'+k+'"'+(sel?' checked':'')+' aria-label="Selecionar '+esc(x.cnj)+'"></td>'+
     '<td class="pmx-p"><span class="pm-cnj">'+esc(x.cnj)+'</span></td>'+
@@ -4482,7 +4486,8 @@ function pmxDet(x,r){if(!r)return '<div class="pmx-fi"><p class="pmx-ld">Lendo a
   /* três colunas (15/12/2026, pedido do gestor): o caso · as sínteses · andamento e admissibilidade */
   var col=function(t,h){return h?'<section class="pmx-co"><h3>'+t+'</h3>'+h+'</section>':'';};
   var c1=bl('Detalhamento do caso',r.detalhamento)+bl('Assunto',[r.assuntoDet||x.materia,x.assunto].filter(Boolean).filter(function(v,i,a){return a.indexOf(v)===i;}).join(' · ')+((r.subassuntos||[]).length?' · '+r.subassuntos.join(' · '):''))+bl('Tipo de caso',r.tipoCaso)+
-    bl('Proposta',x.proposta)+bl('Precedente',x.precedente)+bl('Hipótese do art. 932',x.art932);
+    bl('Proposta',x.proposta)+bl('Precedente',x.precedente)+bl('Hipótese do art. 932',x.art932)+bl('Certeza',[x.certeza,x.etapaFicha?'etapa: '+x.etapaFicha.toLowerCase():''].filter(Boolean).join(' · '))+bl('Ponto incerto',x.pontoIncerto)+
+    (x.minutaLink?'<div class="pmx-f"><h4>Minuta final</h4><p><a href="'+esc(x.minutaLink)+'" target="_blank" rel="noopener">abrir no Drive ↗</a></p></div>':'');
   var c2=bl('Síntese fática',r.sinteseFat)+bl('Síntese processual',r.sintese)+bl('Alegações',(r.questoes||[]).join('\n'));
   var c3=bl('Último movimento',mov)+bl('Movimentação na tarefa',r.tarefaMov)+bl('Última decisão',r.ultDecisao)+bl('Último despacho',r.ultDespacho)+bl('Último acórdão',r.ultAcordao)+bl('Próxima ação',r.proxima)+
     ((r.admObs||[]).length?'<div class="pmx-f"><h4>Admissibilidade · na ficha</h4><dl>'+r.admObs.map(function(o){return '<dt>'+esc(o[0])+'</dt><dd>'+esc(pmxIso(o[1]))+'</dd>';}).join('')+'</dl></div>':'')+
@@ -5232,7 +5237,7 @@ function prtMono2(it,secs,o3,ix,V){var c=it.ctl||{},k=S.prt,uon=!!urgDe(it),du=d
       (esp==='mono'||esp==='adm'||esp==='ret'?(ms?'<div><p class="pm-lb">Honorários</p><p class="mut">Mandado de segurança: sem honorários (art. 25 da Lei 12.016/2009; Súmula 512/STF).</p></div>':
        '<div><p class="pm-lb">Honorários</p><label class="pm-sel"><span>'+esc(hon||'—')+'</span>'+chv+solto(hid('honor',CP.honor,hon)).replace('<select','<select aria-label="Honorários"')+'</label></div>'):'')+
       (inss||top?'<div><p class="pm-lb">Tópico-síntese (INSS)</p><div class="pm-tog">'+CP.simnao.map(function(x){return '<button type="button" class="'+(top===x?'on':'')+'" data-pm-set="topico" data-v="'+x+'">'+x+'</button>';}).join('')+'</div>'+hid('topico',CP.simnao,top)+'</div>':'')+'</div>':'')+
-     (esp==='desp'?'':'<p class="pm-lb">Precedente ou fundamento</p><label class="pm-in">'+pm2Sv('<path d="M5 4h11l3 3v13H5z"/><path d="M9 11h6M9 15h6"/>')+'<input data-c="fundamento" value="'+esc(c.fundamento||'')+'" placeholder="súmula, tema repetitivo, IRDR/IAC ou dispositivo"></label>')+
+     (esp==='desp'?'':'<p class="pm-lb">Precedente ou fundamento</p><label class="pm-in">'+pm2Sv('<path d="M5 4h11l3 3v13H5z"/><path d="M9 11h6M9 15h6"/>')+'<input data-c="fundamento" value="'+esc(c.fundamento||'')+'" placeholder="'+(/^Linha do gabinete/.test(hipV)?'inciso do art. 932 e número do paradigma (ex.: IV · AI 5004733-88.2026.4.03.0000)':'súmula, tema repetitivo, IRDR/IAC ou dispositivo')+'"></label>'+(function(){var lf=pmLinhaFalta(hipV,(c.fundamento||'')+' '+(c.notaEnq||''));return lf?'<p class="pm-lf" role="note">Linha do gabinete: falta '+esc(lf)+'. Sem isso o processo não passa a "Apta para minutar".</p>':'';})())+
      '<details class="pm-ft"'+(it.obs?' open':'')+'><summary><span class="pm-chv">›</span>Detalhes da minuta<small>'+(it.obs?'preenchido':'vazio')+'</small></summary><textarea rows="3" data-d="obs" placeholder="Anotações da minuta: o que considerar, o que falta, o que conferir">'+esc(it.obs||'')+'</textarea></details>'+
     '</div></section>'+
     /* assinatura e publicação (ID, prazo, datas) ficam só na ficha do processo; no prontuário basta a etapa Assinada (30/11/2026) */

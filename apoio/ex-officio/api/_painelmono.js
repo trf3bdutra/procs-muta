@@ -15,6 +15,9 @@ const limpa = s => String(s == null ? '' : s).replace(/\[VALIDAR:?\s*([^\]]*)\]/
 const certeza = s => { const t = String(s || ''); return /alta/i.test(t) ? 'Alta' : /m[ée]dia/i.test(t) ? 'Média' : /baixa/i.test(t) ? 'Baixa' : ''; };
 const ehAgravo = c => /agravo|peti[çc][ãa]o/i.test(String(c || '')) && !/interno/i.test(String(c || ''));
 
+/* "Linha do gabinete" sem inciso ou paradigma (a mesma regra de _ficha.js › linhaFalta; há teste que confere as duas) */
+const LINHA_INC=/(?:^|[^A-Za-z])(?:III|IV|V)(?:\s*,\s*[abc])?(?![A-Za-z])/, LINHA_PAR=/\d{7}-\d{2}\.\d{4}\.\d\.\d{2}\.\d{4}|\b(?:Tema|S[úu]mula|IRDR|IAC|ADI|ADC|ADPF|RE|REsp|AgInt|AI|ApCiv|ApelRemNec|RemNecCiv|CC|MS)\b[^\d\n]{0,14}\d/i;
+function linhaFalta(hip,fund){if(!/^Linha do gabinete/.test(String(hip||'')))return '';const f=String(fund||'');const a=[];if(!LINHA_INC.test(f))a.push('o inciso do art. 932');if(!LINHA_PAR.test(f))a.push('o número do paradigma');return a.join(' e ');}
 function etapa(p) {
   if (p.Assinado === 'Sim' || p['Data da Assinatura']) return 'Assinada';
   if (!p.MINUTADO) return 'A minutar';
@@ -83,7 +86,7 @@ function montar({ fila, registros, base, tg, conselhos, preferenciais }) {
   });
   const itens = [];
   M.forEach((x, k) => {
-    const r = R[k] || {}, p = r.producao || {}, t = r.triagem || {}, b = (base || {})[k] || {};
+    const r = R[k] || {}, p = r.producao || {}, t = r.triagem || {}, c = r.controles || {}, b = (base || {})[k] || {};
     const classe = b.classe || x.classeFila || '';
     const tarefa = b.tarefa || '';
     itens.push({
@@ -91,7 +94,8 @@ function montar({ fila, registros, base, tg, conselhos, preferenciais }) {
       materia: x.materia || limpa(t['Detalhamento do caso'] || b.assunto), assunto: b.assunto || '',
       proposta: x.proposta || limpa(p['Mono - Fundamento'] || t['Proposta de julgamento']),
       art932: x.art932 || limpa(t['Hipóteses Monocrática']), precedente: x.precedente || '',
-      certeza: x.certeza || '', bloco: x.bloco || (x.origens.indexOf('Triagem de Gabinete') >= 0 ? 'Triagem de Gabinete (12/12)' : (p['Lote - Tipo de caso'] || b.assunto || 'Sem bloco')),
+      certeza: c['Monocrática - Certeza'] || x.certeza || '', etapaFicha: c['Monocrática - Etapa'] || '', pontoIncerto: limpa(c['Monocrática - Ponto incerto']),
+      minutaLink: c['Monocrática - Minuta (link)'] || '', linhaFalta: linhaFalta(t['Hipóteses Monocrática'], (p['Mono - Fundamento'] || '') + ' ' + (t['Art. 932 - Nota de enquadramento'] || '')), bloco: x.bloco || (x.origens.indexOf('Triagem de Gabinete') >= 0 ? 'Triagem de Gabinete (12/12)' : (p['Lote - Tipo de caso'] || b.assunto || 'Sem bloco')),
       conferencia: x.conferencia || '', tarefa, desde: b.desde || '', naMinutar: MINUTAR.indexOf(tarefa) >= 0,
       aba: aba(classe, tarefa), etapa: etapa(p), destino: p.Destino || '',
       servidor: p.SERVIDOR || '', corretor: p.CORRETOR || '', dataMinuta: p.MINUTADO || '', tipoAto: p['Mono - Tipo de ato'] || '',
@@ -133,4 +137,4 @@ function percursoLista(base) {
   return Object.values(base || {}).map(b => ({ b, e: estDe(b.tarefa) })).filter(x => x.e).map(({ b, e }) => ({ cnj: b.cnj, classe: b.classe || '', assunto: b.assunto || '', tarefa: b.tarefa, est: e,
     desde: b.desde || '', etq: String(b.etiquetas || '').split(/\s*[,;|]\s*/).filter(Boolean), sigilo: b.sigilo || '', prior: /^(sim|s)$/i.test(String(b.prioridade || '')) }));
 }
-module.exports = { ler, montar, etapa, aba, certeza, hipotese, percurso, percursoLista, estDe };
+module.exports = { ler, montar, linhaFalta, etapa, aba, certeza, hipotese, percurso, percursoLista, estDe };

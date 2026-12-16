@@ -4307,3 +4307,7 @@ html[data-tema=escuro] #gab .hp-aubx-m{background:#10222e;border-color:#2c4a5b}
 html[data-tema=escuro] #gab .hp-aubx-m>button:hover{background:#1e3747}
 html[data-tema=escuro] #gab .hp-aubx-p>button{background:#10222e;border-color:#2c4a5b;color:#6eba8a}
 /* fim do bloco 0.90.3 */
+
+/* 15/12/2026 · padrão único das monocráticas: aviso da Linha do gabinete e certeza/etapa na Decisão (gabinete.js › hpLinhaAviso) */
+#gab .hp-linha-falta{color:#a7433d;font-size:11px;margin:4px 0 0}
+#gab .hp-mono-ce{color:var(--p53-mute,#6b7378);font:500 10px var(--p53-mono,monospace);letter-spacing:.04em;text-transform:uppercase;margin:4px 0 0}

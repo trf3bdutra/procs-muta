@@ -122,3 +122,44 @@ test('ponte do site: a etiqueta do minutador só inclui uma etiqueta existente (
   const f = fs.readFileSync(path.resolve(__dirname, '../api/_ficha.js'), 'utf8');
   for (const x of ['cabim:', 'dialet:', 'sinteseFat:', 'tarefaMov:', 'ultDecisao:', 'admObs:']) assert.ok(f.includes(x), x);
 });
+
+test('padrão único (15/12/2026): certeza e etapa da ficha, e a trava da Linha do gabinete igual no servidor, no painel e na página', () => {
+  const fs = require('node:fs'), path = require('node:path');
+  const P = require('../api/_painelmono.js'), F = require('../api/_ficha.js');
+  const registros = [{ processo: '5000001-11.2026.4.03.6000', producao: { Destino: 'Monocrática', 'Mono - Fundamento': 'Súmula 568/STJ' },
+    triagem: { 'Hipóteses Monocrática': 'Linha do gabinete ou da Turma Regional (artigo 932 do CPC)' },
+    controles: { 'Monocrática - Certeza': 'Média', 'Monocrática - Etapa': 'Triada', 'Monocrática - Ponto incerto': 'prova da mora' } }];
+  const x = P.montar({ registros, base: {} }).itens[0];
+  assert.equal(x.certeza, 'Média'); assert.equal(x.etapaFicha, 'Triada'); assert.equal(x.pontoIncerto, 'prova da mora');
+  assert.equal(x.linhaFalta, 'o inciso do art. 932');
+  for (const [h, f, falta] of [['Linha do gabinete', '', 'o inciso do art. 932 e o número do paradigma'], ['Linha do gabinete', 'art. 932, IV; AI 5004733-88.2026.4.03.0000', ''],
+    ['Linha do gabinete', 'IV, b · Tema 1.150/STJ', ''], ['IV b · contrário a repetitivo do STF ou STJ', '', '']]) {
+    assert.equal(F.linhaFalta(h, f), falta); assert.equal(P.linhaFalta(h, f), falta);
+  }
+  const html = fs.readFileSync(path.join(__dirname, '../index.html'), 'utf8'), src = fs.readFileSync(path.join(__dirname, '../api/_ficha.js'), 'utf8');
+  const [, inc, par] = /const LINHA_INC=(.*?), LINHA_PAR=(.*?);\n/.exec(src);
+  assert.ok(html.includes('var PM_LINHA_INC=' + inc + ',PM_LINHA_PAR=' + par + ';'), 'a página usa a mesma regra do servidor');
+  const r = { producao: { Destino: 'Monocrática' }, triagem: { 'Hipóteses Monocrática': 'Linha do gabinete ou da Turma Regional (artigo 932 do CPC)' } };
+  assert.throws(() => F.mudancaCoerente(r, { controles: { 'Monocrática - Etapa': 'Apta para minutar' } }), /Linha do gabinete: falta/);
+  assert.equal(F.mudancaCoerente(r, { producao: { 'Mono - Fundamento': 'IV · AI 5004733-88.2026.4.03.0000' }, controles: { 'Monocrática - Etapa': 'Apta para minutar' } }).controles['Monocrática - Etapa'], 'Apta para minutar');
+  assert.equal(F.mudancaCoerente(r, { controles: { 'Monocrática - Etapa': 'Triada' } }).controles['Monocrática - Etapa'], 'Triada');
+});
+
+test('a regra da Linha do gabinete é a mesma no Cognitio e na HERO (15/12/2026)', () => {
+  const fs = require('node:fs'), path = require('node:path'), raiz = path.join(__dirname, '../../..');
+  const src = fs.readFileSync(path.join(raiz, 'apoio/ex-officio/api/_ficha.js'), 'utf8');
+  const [, inc, par] = /const LINHA_INC=(.*?), LINHA_PAR=(.*?);\n/.exec(src);
+  assert.ok(fs.readFileSync(path.join(raiz, 'cognitio/index.html'), 'utf8').includes('const COG_LINHA_INC=' + inc + ',COG_LINHA_PAR=' + par + ';'));
+  assert.ok(fs.readFileSync(path.join(raiz, 'extensao/gabinete.js'), 'utf8').includes('var HP_LINHA_INC=' + inc + ',HP_LINHA_PAR=' + par + ';'));
+  const F = require('../api/_ficha.js'), r = { triagem: { 'Hipóteses Monocrática': 'Linha do gabinete ou da Turma Regional (artigo 932 do CPC)', 'Art. 932 - Nota de enquadramento': 'IV · AI 5004733-88.2026.4.03.0000' } };
+  assert.equal(F.mudancaCoerente(r, { controles: { 'Monocrática - Etapa': 'Apta para minutar' } }).controles['Monocrática - Etapa'], 'Apta para minutar', 'o paradigma na nota de enquadramento basta');
+});
+
+test('a trava da Linha vale também quando já está Apta e se muda a hipótese ou o fundamento', () => {
+  const F = require('../api/_ficha.js'), L = 'Linha do gabinete ou da Turma Regional (artigo 932 do CPC)';
+  const apta = { triagem: { 'Hipóteses Monocrática': 'IV b · contrário a repetitivo do STF ou STJ' }, controles: { 'Monocrática - Etapa': 'Apta para minutar' } };
+  assert.throws(() => F.mudancaCoerente(apta, { triagem: { 'Hipóteses Monocrática': L } }), /Linha do gabinete: falta/);
+  const aptaL = { triagem: { 'Hipóteses Monocrática': L }, producao: { 'Mono - Fundamento': 'IV · AI 5004733-88.2026.4.03.0000' }, controles: { 'Monocrática - Etapa': 'Apta para minutar' } };
+  assert.throws(() => F.mudancaCoerente(aptaL, { producao: { 'Mono - Fundamento': '' } }), /Linha do gabinete: falta/);
+  assert.ok(F.mudancaCoerente({ ...aptaL, controles: { 'Monocrática - Etapa': 'Minutada' } }, { producao: { 'Mono - Fundamento': '' } }));
+});
