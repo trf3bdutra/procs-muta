@@ -6,7 +6,7 @@
   "arquivo": "acervo/fonte.json",
   "chave": "processo"
  },
- "atualizado_em": "2026-12-16T20:44:46.000Z",
+ "atualizado_em": "2026-12-16T20:44:54.840Z",
  "registros": [
   {
    "processo": "0000011-75.2025.4.03.6000",
@@ -103464,7 +103464,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-12T13:12:52.000Z",
+    "atualizado_em": "2026-12-16T20:44:54.840Z",
     "Autos - Inteiro teor": "Completo",
     "Autos - Peças essenciais sem texto": "",
     "Autos - Extraído em": "2026-12-12",
@@ -103475,6 +103475,63 @@
       "data": "2026-08-10",
       "teses": "nomes e endereços completos dos advogados\ndos documentos",
       "pedidos": "o recebimento do presente Agravo de Instrumento, com a concessão de efeito suspensivo/antecipação de tutela recursal, nos termos do item V\na intimação da Agravada para, querendo, apresentar contrarrazões, e a intimação do Juízo a quo para prestar informações, nos termos do art. 1.019, II, do CPC\nao final, o provimento do recurso , para reformar a decisão agravada, determinando-se: c.1) a impossibilidade de apuração de saldo devedor exequível contra o exequente/Agravante, devendo a compensação entre a remuneração militar devida e os valores recebidos em atividade civil operar, no máximo,…\na condenação da Agravada ao pagamento das custas e honorários advocatícios recursais, nos termos do art. 85, § 11, do CPC. VII – DOS NOMES E ENDEREÇOS COMPLETOS DOS ADVOGADOS Representam os agravantes os advogados: - HENRIQUE DA SILVA LIMA (OAB/MS 9.979) - PAULO DE TARSO PEGOLO (OAB/MS 10.789)…"
+     }
+    ],
+    "Outras peças": [
+     {
+      "tipo": "Certidão",
+      "ids": "395565582",
+      "data": "2026-09-03"
+     },
+     {
+      "tipo": "Despacho",
+      "ids": "395149461",
+      "data": "2026-09-01"
+     },
+     {
+      "tipo": "Certidão (Decisão C.C. nº 5026891 40.2026.4.03.0000)",
+      "ids": "395142637",
+      "data": "2026-09-01"
+     },
+     {
+      "tipo": "Certidão (Protocolo Conflito de Competência)",
+      "ids": "393980101",
+      "data": "2026-08-27"
+     },
+     {
+      "tipo": "Outros Documentos (Protocolo C.C.)",
+      "ids": "393980102",
+      "data": "2026-08-27"
+     },
+     {
+      "tipo": "Ofício",
+      "ids": "393801514",
+      "data": "2026-08-26"
+     },
+     {
+      "tipo": "Decisão",
+      "ids": "393636815",
+      "data": "2026-08-26"
+     },
+     {
+      "tipo": "Certidão",
+      "ids": "392450594",
+      "data": "2026-08-18"
+     },
+     {
+      "tipo": "Decisão",
+      "ids": "392276633",
+      "data": "2026-08-17"
+     },
+     {
+      "tipo": "Certidão",
+      "ids": "391752808",
+      "data": "2026-08-13"
+     },
+     {
+      "tipo": "Petição Inicial",
+      "ids": "391424227",
+      "data": "2026-08-10"
      }
     ]
    },
@@ -103606,7 +103663,8 @@
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
     "sessoes": []
-   }
+   },
+   "controles": {}
   },
   {
    "processo": "5000368-18.2026.4.03.6005",
