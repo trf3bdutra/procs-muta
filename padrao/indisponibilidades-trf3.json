@@ -3153,6 +3153,90 @@
  ],
  "certidoes": [
   {
+   "de": "2026-12-07",
+   "ate": "2026-12-11",
+   "graus": [
+    "1G",
+    "2G"
+   ],
+   "tipo": "Certidão",
+   "abrangencia": "Caixa Econômica Federal - CEF",
+   "restrita": false,
+   "links": [
+    {
+     "rotulo": "1º Grau",
+     "url": "https://www.trf3.jus.br/documentos/dpje/Certidoes_de_indisponibilidade/SEI_13769812_Portaria_CJF3R_896.pdf"
+    },
+    {
+     "rotulo": "2º Grau",
+     "url": "https://www.trf3.jus.br/documentos/dpje/Certidoes_de_indisponibilidade/SEI_13769794_Portaria_CATRF3R_66.pdf"
+    }
+   ],
+   "texto": "07/12/2026 a 11/12/2026 | 1º e 2º GRAU (Caixa Econômica Federal - CEF)"
+  },
+  {
+   "de": "2026-11-12",
+   "ate": "2026-11-13",
+   "graus": [
+    "1G",
+    "2G"
+   ],
+   "tipo": "Portaria",
+   "abrangencia": "",
+   "restrita": false,
+   "links": [
+    {
+     "rotulo": "Portaria",
+     "url": "https://www.trf3.jus.br/documentos/dpje/Certidoes_de_indisponibilidade/portaria_CNJ_55.pdf"
+    }
+   ],
+   "texto": "12/11/2026 a 13/11/2026 | 1º e 2º GRAU"
+  },
+  {
+   "de": "2026-09-22",
+   "ate": "2026-10-06",
+   "graus": [
+    "1G",
+    "2G"
+   ],
+   "tipo": "Certidão",
+   "abrangencia": "Defensoria Pública da União - DPU",
+   "restrita": false,
+   "links": [
+    {
+     "rotulo": "1º Grau",
+     "url": "https://www.trf3.jus.br/documentos/dpje/Certidoes_de_indisponibilidade/SEI_13511632_Portaria_CJF3R_874.pdf"
+    },
+    {
+     "rotulo": "2º Grau",
+     "url": "https://www.trf3.jus.br/documentos/dpje/Certidoes_de_indisponibilidade/SEI_13511614_Portaria_CATRF3R_63.pdf"
+    }
+   ],
+   "texto": "22/09/2026 a 06/10/2026 | 1º e 2º GRAU (Defensoria Pública da União - DPU)"
+  },
+  {
+   "de": "2026-09-17",
+   "ate": "2026-10-01",
+   "graus": [
+    "1G",
+    "2G"
+   ],
+   "tipo": "Certidão",
+   "abrangencia": "Caixa Econômica Federal - CEF",
+   "restrita": false,
+   "links": [
+    {
+     "rotulo": "1º Grau",
+     "url": "https://www.trf3.jus.br/documentos/dpje/Certidoes_de_indisponibilidade/SEI_13514755_Portaria_CJF3R_875.pdf"
+    },
+    {
+     "rotulo": "2º Grau",
+     "url": "https://www.trf3.jus.br/documentos/dpje/Certidoes_de_indisponibilidade/SEI_13514745_Portaria_CATRF3R_64.pdf"
+    }
+   ],
+   "texto": "17/09/2026 a 01/10/2026 | 1º e 2º GRAU (Caixa Econômica Federal - CEF)"
+  },
+  {
    "de": "2026-03-16",
    "ate": "2026-03-20",
    "graus": [
@@ -4241,9 +4325,9 @@
   "registro": "https://www.trf3.jus.br/seti/indisponibilidade-dos-sistemas-judiciais-eletronicos",
   "certidoes": "https://www.trf3.jus.br/pje/suspensao-de-prazos-por-indisponibilidade-do-sistema-pje"
  },
- "atualizado": "2026-12-12T03:30Z",
+ "atualizado": "2026-12-16T04:47Z",
  "coleta": {
-  "em": "2026-12-12T03:30Z",
+  "em": "2026-12-16T04:47Z",
   "origem": {
    "registro": "https://www.trf3.jus.br/seti/indisponibilidade-dos-sistemas-judiciais-eletronicos",
    "certidoes": "https://www.trf3.jus.br/pje/suspensao-de-prazos-por-indisponibilidade-do-sistema-pje"
