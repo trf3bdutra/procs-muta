@@ -81,3 +81,13 @@ test('computador em três colunas e textos de monocrática no Para assinar',()=>
   assert.ok(html.includes('class="cmt-cp"'),'copiar número do processo');
   assert.ok(html.includes('function cmtIrPara(mudo)'),'busca sem Enter');
 });
+
+test('celular funcional: barra da seleção, Liberar em lote e Devolver | Assinar largos (16/12/2026)',()=>{
+  assert.ok(html.includes('function cmtMLote(n)'),'barra da seleção');
+  assert.ok(html.includes("cmtMLote(n);}"),'cmtAtuLote atualiza a barra');
+  assert.ok(html.includes('id="cmt-mobile-func"'));
+  const css=html.match(/<style id="cmt-mobile-func">([\s\S]*?)<\/style>/)[1];
+  assert.ok(css.includes('@media (max-width:780px)'),'só no celular');
+  assert.ok(css.replace(/@media[^{]*\{[\s\S]*$/,'').trim().split('\n').filter(l=>/\{/.test(l)).every(l=>/^#cmt-mlote\{display:none\}/.test(l)),'fora do celular, só esconde a barra');
+  assert.ok(css.includes('#cmt-ass .cmt-ar .cmt-stp>li.ac{grid-column:span 3!important}'));
+});
