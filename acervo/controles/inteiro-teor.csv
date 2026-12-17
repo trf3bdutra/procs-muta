@@ -523,6 +523,7 @@ processo,inteiro_teor,extraido_em,documentos,pecas_essenciais_sem_texto
 5000544-06.2026.4.03.6002,Peça essencial sem texto,2026-11-26,40,399786910 (Procuração/substabelecimento sem reserva de poderes)
 5000544-96.2023.4.03.6006,Peça essencial sem texto,2026-11-21,59,335905940 (Procuração/substabelecimento com reserva de poderes); 335905871 (Procuração/substabelecimento sem reserva de poderes)
 5000548-50.2020.4.03.6003,Peça essencial sem texto,2026-11-21,61,356735597 (Procuração); 356735600 (Documento Comprobatório)
+5000548-64.2017.4.03.6000,Peça essencial sem texto,2026-12-17,233,335287287 (Sentença); 335287282 (Petição inicial - PDF); 335287283 (Comprovação de Interposição de Agravo); 3628831 (Procuração/Habilitação); 3628799 (Procuração/Habilitação); 3628800 (Procuração/Habilitação); 3628798 (Procuração)
 5000549-90.2024.4.03.6004,Peça essencial sem texto,2026-11-21,42,328546501 (Procuração/substabelecimento com reserva de poderes)
 5000550-29.2020.4.03.6000,Peça essencial sem texto,2026-11-30,43,403307768 (Procuração/substabelecimento sem reserva de poderes); 403307765 (Procuração/substabelecimento sem reserva de poderes); 403307734 (Procuração)
 5000552-05.2025.4.03.6006,Peça essencial sem texto,2026-11-21,38,366297563 (Procuração/substabelecimento com reserva de poderes); 366297532 (Procuração/substabelecimento com reserva de poderes)
@@ -1960,17 +1961,22 @@ processo,inteiro_teor,extraido_em,documentos,pecas_essenciais_sem_texto
 5027918-58.2026.4.03.0000,Completo,2026-11-30,4,
 5027951-82.2025.4.03.0000,Completo,2026-11-21,12,
 5028035-49.2026.4.03.0000,Lacunas em peças secundárias,2026-12-12,18,
+5028105-66.2026.4.03.0000,Lacunas em peças secundárias,2026-12-17,18,
 5028150-70.2026.4.03.0000,Lacunas em peças secundárias,2026-11-21,11,
 5028151-55.2026.4.03.0000,Lacunas em peças secundárias,2026-12-12,18,
+5028228-64.2026.4.03.0000,Lacunas em peças secundárias,2026-12-17,18,
 5028252-92.2026.4.03.0000,Lacunas em peças secundárias,2026-12-12,18,
+5028253-77.2026.4.03.0000,Lacunas em peças secundárias,2026-12-17,18,
 5028259-84.2026.4.03.0000,Completo,2026-11-20,11,
 5028265-91.2026.4.03.0000,Lacunas em peças secundárias,2026-11-21,11,
 5028270-16.2026.4.03.0000,Lacunas em peças secundárias,2026-12-12,18,
 5028271-98.2026.4.03.0000,Lacunas em peças secundárias,2026-12-12,18,
 5028278-90.2026.4.03.0000,Completo,2026-11-20,14,
+5028283-15.2026.4.03.0000,Lacunas em peças secundárias,2026-12-17,18,
 5028285-82.2026.4.03.0000,Lacunas em peças secundárias,2026-11-21,11,
 5028290-07.2026.4.03.0000,Lacunas em peças secundárias,2026-11-21,11,
 5028315-20.2026.4.03.0000,Lacunas em peças secundárias,2026-12-12,18,
+5028324-79.2026.4.03.0000,Lacunas em peças secundárias,2026-12-17,18,
 5028326-49.2026.4.03.0000,Lacunas em peças secundárias,2026-11-21,16,
 5028334-26.2026.4.03.0000,Lacunas em peças secundárias,2026-11-21,11,
 5028407-32.2025.4.03.0000,Completo,2026-11-21,5,
@@ -2038,9 +2044,11 @@ processo,inteiro_teor,extraido_em,documentos,pecas_essenciais_sem_texto
 5035015-12.2026.4.03.0000,Completo,2026-12-12,7,
 5035043-82.2023.4.03.0000,Completo,2026-11-27,18,
 5035330-40.2026.4.03.0000,Completo,2026-11-30,7,
+5035349-46.2026.4.03.0000,Completo,2026-12-17,12,
 5035507-04.2026.4.03.0000,Peça essencial sem texto,2026-11-27,24,409669454 (Documentos Diversos)
 5035653-45.2026.4.03.0000,Completo,2026-12-12,4,
 5035655-15.2026.4.03.0000,Lacunas em peças secundárias,2026-11-27,23,
+5035699-34.2026.4.03.0000,Peça essencial sem texto,2026-12-17,6,409888769 (Petição Inicial)
 5035827-54.2026.4.03.0000,Peça essencial sem texto,2026-11-27,15,410029803 (Procuração/substabelecimento com reserva de poderes)
 5035884-72.2026.4.03.0000,Completo,2026-11-27,9,
 5035947-97.2026.4.03.0000,Completo,2026-11-27,9,
@@ -2164,3 +2172,4 @@ processo,inteiro_teor,extraido_em,documentos,pecas_essenciais_sem_texto
 5514620-15.2026.4.03.9999,Lacunas em peças secundárias,2026-12-12,68,
 5514709-38.2026.4.03.9999,Lacunas em peças secundárias,2026-12-12,77,
 5514723-22.2026.4.03.9999,Lacunas em peças secundárias,2026-12-12,67,
+5515220-36.2026.4.03.9999,Lacunas em peças secundárias,2026-12-17,60,
