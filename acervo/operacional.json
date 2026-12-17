@@ -6,7 +6,7 @@
   "arquivo": "acervo/fonte.json",
   "chave": "processo"
  },
- "atualizado_em": "2026-12-17T19:02:29.405Z",
+ "atualizado_em": "2026-12-17T19:02:48.979Z",
  "registros": [
   {
    "processo": "0000011-75.2025.4.03.6000",
@@ -3716,7 +3716,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-12T12:34:48.000Z",
+    "atualizado_em": "2026-12-17T19:02:48.979Z",
     "Autos - Inteiro teor": "Lacunas em peças secundárias",
     "Autos - Peças essenciais sem texto": "",
     "Autos - Extraído em": "2026-12-12",
@@ -3738,7 +3738,9 @@
       "teses": "acerto da sentença quanto à nulidade material dos lançamentos por erro na identificação do sujeito passivo e cerceamento de defesa; decadência do crédito tributário; ilegalidade material da base de cálculo (vtn); violação aos princípios constitucionais tributários; manutenção dos ônus sucumbenciais; seja negado provimento; seja majorado",
       "pedidos": "os Apelados requerem a Vossas Excelências que: 1. SEJA NEGADO PROVIMENTO ao Recurso de Apelação interposto pela UNIÃO FEDERAL – FAZENDA NACIONAL, mantendo-se integralmente a r. sentença de primeiro grau em todos os seus termos. 2. SEJA MAJORADO os honorários advocatícios em sede recursal, nos…"
      }
-    ]
+    ],
+    "Próximo pronunciamento": "Acórdão",
+    "Ato a proferir": "Pauta: dar provimento (provável), a confirmar no colegiado"
    },
    "triagem": {
     "Urgência": "",
@@ -3834,7 +3836,8 @@
       "evidencia": "Calendário forense (triagem 12/12/2026): limite 2026-06-30. prazo.js: ciência tácita em 18/05/2026, 30 dias úteis, pulado 04/06/2026 (Corpus Christi), limite 30/06/2026, sem prorrogação.",
       "confirmado": "Não"
      }
-    ]
+    ],
+    "Status da triagem": "Triado"
    },
    "producao": {
     "Destino": "",
@@ -3864,7 +3867,8 @@
     "Voto - Resultado": "",
     "Voto - Honorários": "",
     "Mídias Necessárias": "",
-    "Voto - Descrição": ""
+    "Voto - Descrição": "",
+    "Mono - Tipo de ato": "Acórdão"
    },
    "pauta": {
     "Status de Julgamento": "",
@@ -3874,7 +3878,8 @@
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
     "sessoes": []
-   }
+   },
+   "controles": {}
   },
   {
    "processo": "0000193-37.2011.4.03.6005",
