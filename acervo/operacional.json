@@ -6,7 +6,7 @@
   "arquivo": "acervo/fonte.json",
   "chave": "processo"
  },
- "atualizado_em": "2026-12-17T21:01:36.000Z",
+ "atualizado_em": "2026-12-17T21:04:04.000Z",
  "registros": [
   {
    "processo": "0000011-75.2025.4.03.6000",
@@ -158437,7 +158437,11 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-11T19:19:43.000Z"
+    "atualizado_em": "2026-12-11T19:19:43.000Z",
+    "Autos - Inteiro teor": "Lacunas em peças secundárias",
+    "Autos - Peças essenciais sem texto": "",
+    "Autos - Extraído em": "2026-12-17",
+    "Autos - Total": "11"
    },
    "triagem": {
     "Urgência": "",
@@ -164048,7 +164052,11 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-11T19:19:43.000Z"
+    "atualizado_em": "2026-12-11T19:19:43.000Z",
+    "Autos - Inteiro teor": "Completo",
+    "Autos - Peças essenciais sem texto": "",
+    "Autos - Extraído em": "2026-12-17",
+    "Autos - Total": "9"
    },
    "triagem": {
     "Urgência": "",
@@ -403973,7 +403981,11 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-11T19:19:43.000Z"
+    "atualizado_em": "2026-12-11T19:19:43.000Z",
+    "Autos - Inteiro teor": "Lacunas em peças secundárias",
+    "Autos - Peças essenciais sem texto": "",
+    "Autos - Extraído em": "2026-12-17",
+    "Autos - Total": "11"
    },
    "triagem": {
     "Urgência": "",
@@ -424543,7 +424555,11 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-11T19:19:43.000Z"
+    "atualizado_em": "2026-12-11T19:19:43.000Z",
+    "Autos - Inteiro teor": "Completo",
+    "Autos - Peças essenciais sem texto": "",
+    "Autos - Extraído em": "2026-12-17",
+    "Autos - Total": "13"
    },
    "triagem": {
     "Urgência": "",
@@ -425303,7 +425319,11 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-11T19:19:43.000Z"
+    "atualizado_em": "2026-12-11T19:19:43.000Z",
+    "Autos - Inteiro teor": "Peça essencial sem texto",
+    "Autos - Peças essenciais sem texto": "414131878 (Documento Comprobatório)",
+    "Autos - Extraído em": "2026-12-17",
+    "Autos - Total": "10"
    },
    "triagem": {
     "Urgência": "",
