@@ -6,7 +6,7 @@
   "arquivo": "acervo/fonte.json",
   "chave": "processo"
  },
- "atualizado_em": "2026-12-17T19:03:04.204Z",
+ "atualizado_em": "2026-12-17T19:03:22.022Z",
  "registros": [
   {
    "processo": "0000011-75.2025.4.03.6000",
@@ -8448,7 +8448,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-12T12:34:48.000Z",
+    "atualizado_em": "2026-12-17T19:03:22.022Z",
     "Autos - Inteiro teor": "Lacunas em peças secundárias",
     "Autos - Peças essenciais sem texto": "",
     "Autos - Extraído em": "2026-12-12",
@@ -8530,7 +8530,9 @@
       "parte": "ELIO TOYOSHIGUE TANAKA",
       "teses": "andro b ontolanza"
      }
-    ]
+    ],
+    "Próximo pronunciamento": "Acórdão",
+    "Ato a proferir": "Pauta: negar provimento à apelação e à remessa necessária, salvo ajuste de honorários (proposta preliminar, dependente do exame da prova e do resultado do conexo 0000564-97.2017)"
    },
    "triagem": {
     "Urgência": "",
@@ -8625,7 +8627,8 @@
       "evidencia": "Calendário forense (triagem 12/12/2026): limite 2020-11-09. prazo.js: ciência tácita em 24/09/2020 (10 dias do envio de 14/09/2020); 30 dias úteis; pulados 12/10/2020 (Nossa Senhora Aparecida) e 02/11/2020 (Finados); limite 09/11/2020; sem prorrogações nem avisos. Os embargos de declaração do autor só integraram a sentença quanto à tutela.",
       "confirmado": "Não"
      }
-    ]
+    ],
+    "Status da triagem": "Triado"
    },
    "producao": {
     "Destino": "",
@@ -8655,7 +8658,8 @@
     "Voto - Resultado": "",
     "Voto - Honorários": "",
     "Mídias Necessárias": "",
-    "Voto - Descrição": ""
+    "Voto - Descrição": "",
+    "Mono - Tipo de ato": "Acórdão"
    },
    "pauta": {
     "Status de Julgamento": "",
@@ -8665,7 +8669,8 @@
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
     "sessoes": []
-   }
+   },
+   "controles": {}
   },
   {
    "processo": "0000548-58.2008.4.03.6003",
