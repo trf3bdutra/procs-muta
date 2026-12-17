@@ -6,7 +6,7 @@
   "arquivo": "acervo/fonte.json",
   "chave": "processo"
  },
- "atualizado_em": "2026-12-17T19:03:22.022Z",
+ "atualizado_em": "2026-12-17T19:03:35.501Z",
  "registros": [
   {
    "processo": "0000011-75.2025.4.03.6000",
@@ -8890,7 +8890,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-12T13:50:01.000Z",
+    "atualizado_em": "2026-12-17T19:03:35.501Z",
     "Autos - Inteiro teor": "Peça essencial sem texto",
     "Autos - Peças essenciais sem texto": "392253556 (Procuração/substabelecimento com reserva de poderes); 392253559 (Procuração/substabelecimento com reserva de poderes); 392253538 (Procuração/Habilitação); 392253539 (Procuração/Habilitação); 392253540 (Procuração/Habilitação)",
     "Autos - Extraído em": "2026-12-12",
@@ -8926,7 +8926,9 @@
       "teses": "determinar\nreconhecer\ndeclarar prejudicada\nnulidade da sentença\nlegitimidade da parte autora - regularização",
       "pedidos": "DE NOVA DECISÃO Ante o estabelecido no artigo 1013 e parágrafos do CPC-2015, a apelante reitera todos os termos de sua contestação, de modo a fazerem parte integrante destas razões de apelação. EX POSITIS , requer a União:\no recebimento deste apelo nos efeitos devolutivo e suspensivo, nos termos do art. 1.011 “caput”, art. 1012 “caput” e art. 1013 “caput” todos do CPC-2015\na reforma da r. sentença, julgando-se totalmente improcedente a ação com a condenação a parte autora, ora apelada, nas verbas da sucumbência, por ser medida de JUSTIÇA !"
      }
-    ]
+    ],
+    "Próximo pronunciamento": "Despacho",
+    "Ato a proferir": "Ato prévio: [Instrução] Regularizar a representação do espólio de Fátima Nara Gabriel, diante da alegada extinção do inventário (artigo 76 do CPC), e conferir a intimação do espólio para contrarrazões · Depois: a definir no exame da prova da união estável e da representação do espólio (sem propos…"
    },
    "triagem": {
     "Urgência": "",
@@ -9032,7 +9034,8 @@
       "evidencia": "Calendário forense (triagem 12/12/2026): limite 2026-07-15. prazo.js com ciência em 02/06/2026: 30 dias úteis; limite 15/07/2026 (o PJe indicava 17/07/2026).",
       "confirmado": "Não"
      }
-    ]
+    ],
+    "Status da triagem": "Triado"
    },
    "producao": {
     "Destino": "",
@@ -9062,7 +9065,8 @@
     "Voto - Resultado": "",
     "Voto - Honorários": "",
     "Mídias Necessárias": "",
-    "Voto - Descrição": ""
+    "Voto - Descrição": "",
+    "Mono - Tipo de ato": "Despacho"
    },
    "pauta": {
     "Status de Julgamento": "",
@@ -9072,7 +9076,8 @@
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
     "sessoes": []
-   }
+   },
+   "controles": {}
   },
   {
    "processo": "0000564-97.2017.4.03.6002",
