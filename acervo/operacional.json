@@ -6,7 +6,7 @@
   "arquivo": "acervo/fonte.json",
   "chave": "processo"
  },
- "atualizado_em": "2026-12-17T19:04:14.944Z",
+ "atualizado_em": "2026-12-17T19:04:29.305Z",
  "registros": [
   {
    "processo": "0000011-75.2025.4.03.6000",
@@ -36108,7 +36108,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-12T13:31:24.000Z",
+    "atualizado_em": "2026-12-17T19:04:29.304Z",
     "Autos - Inteiro teor": "Lacunas em peças secundárias",
     "Autos - Peças essenciais sem texto": "",
     "Autos - Extraído em": "2026-12-12",
@@ -36142,7 +36142,9 @@
       "parte": "Caixa Econômica Federal",
       "teses": "ausência de nulidade. sentença devidamente fundamentada; acerto da homologação dos cálculos da contadoria judicial; inexistência de saldo remanescente comprovado"
      }
-    ]
+    ],
+    "Próximo pronunciamento": "Acórdão",
+    "Ato a proferir": "Pauta: Negar provimento à apelação, rejeitada a preliminar de nulidade (provável); mérito depende do confronto dos critérios de atualização do título com os cálculos da Contadoria"
    },
    "triagem": {
     "Urgência": "",
@@ -36241,7 +36243,8 @@
       "evidencia": "Calendário forense (triagem 12/12/2026): limite 2026-07-15. prazo.js: sem dias pulados, prorrogações nem avisos; limite 15/07/2026, data do protocolo",
       "confirmado": "Não"
      }
-    ]
+    ],
+    "Status da triagem": "Triado"
    },
    "producao": {
     "Destino": "",
@@ -36271,7 +36274,8 @@
     "Voto - Resultado": "",
     "Voto - Honorários": "",
     "Mídias Necessárias": "",
-    "Voto - Descrição": ""
+    "Voto - Descrição": "",
+    "Mono - Tipo de ato": "Acórdão"
    },
    "pauta": {
     "Status de Julgamento": "",
@@ -36281,7 +36285,8 @@
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
     "sessoes": []
-   }
+   },
+   "controles": {}
   },
   {
    "processo": "0005558-86.2008.4.03.6002",
