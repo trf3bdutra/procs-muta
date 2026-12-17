@@ -6,7 +6,7 @@
   "arquivo": "acervo/fonte.json",
   "chave": "processo"
  },
- "atualizado_em": "2026-12-17T19:02:08.440Z",
+ "atualizado_em": "2026-12-17T19:02:29.405Z",
  "registros": [
   {
    "processo": "0000011-75.2025.4.03.6000",
@@ -1528,7 +1528,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-12T13:31:24.000Z",
+    "atualizado_em": "2026-12-17T19:02:29.405Z",
     "Autos - Inteiro teor": "Lacunas em peças secundárias",
     "Autos - Peças essenciais sem texto": "",
     "Autos - Extraído em": "2026-12-12",
@@ -1550,7 +1550,9 @@
       "parte": "União",
       "teses": "j oão antonio de santana neto; contrarrazões ao recurso de apelação; inaplicabilidade da tese 3.1 da apelação por erro no enquadramento de carreira; existência de prejuízo demonstrado pelo prazo de compensação de horas extras"
      }
-    ]
+    ],
+    "Próximo pronunciamento": "Acórdão",
+    "Ato a proferir": "Pauta: negar provimento"
    },
    "triagem": {
     "Urgência": "",
@@ -1634,7 +1636,8 @@
       "evidencia": "Calendário forense (triagem 12/12/2026): limite 2026-04-17. prazo.js: 30 dias úteis contados de 24/02/2026, limite 17/04/2026; pulados 16 a 20/03/2026 (certidão de suspensão do TRF3) e 01 a 03/04/2026 (Semana Santa); sem prorrogação (queda de 35 min no último dia). Protocolo em 03/03/2026 é tempestivo mesmo pelo termo mais antigo possível.",
       "confirmado": "Não"
      }
-    ]
+    ],
+    "Status da triagem": "Triado"
    },
    "producao": {
     "Destino": "",
@@ -1664,7 +1667,8 @@
     "Voto - Resultado": "",
     "Voto - Honorários": "",
     "Mídias Necessárias": "",
-    "Voto - Descrição": ""
+    "Voto - Descrição": "",
+    "Mono - Tipo de ato": "Acórdão"
    },
    "pauta": {
     "Status de Julgamento": "",
@@ -1674,7 +1678,8 @@
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
     "sessoes": []
-   }
+   },
+   "controles": {}
   },
   {
    "processo": "0000105-32.2016.4.03.6002",
