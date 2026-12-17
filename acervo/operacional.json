@@ -6,7 +6,7 @@
   "arquivo": "acervo/fonte.json",
   "chave": "processo"
  },
- "atualizado_em": "2026-12-17T19:02:48.979Z",
+ "atualizado_em": "2026-12-17T19:03:04.204Z",
  "registros": [
   {
    "processo": "0000011-75.2025.4.03.6000",
@@ -6956,7 +6956,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-13T13:03:09.056Z",
+    "atualizado_em": "2026-12-17T19:03:04.204Z",
     "Autos - Inteiro teor": "Peça essencial sem texto",
     "Autos - Peças essenciais sem texto": "392468409 (Custas)",
     "Autos - Extraído em": "2026-12-12",
@@ -6977,7 +6977,9 @@
       "teses": "da preclusão administrativa e da higidez formal da revelia; da independência das instâncias e do caráter não - vinculante das decisões do carf; do ônus da prova no âmbito judicial e da materialidade da interposição fraudulenta no caso concreto; dos pedidos",
       "pedidos": "Por todo o exposto, conclui-se que não merece reparos a sentença ora apelada. Assim , pugna-se pela manutenção da sentença, desprovendo-se o recurso de apelação da parte recorrente. Requer, ainda, que este E. Tribunal se pronuncie expressamente acerca das matérias ora suscitadas, que ficam desde…"
      }
-    ]
+    ],
+    "Próximo pronunciamento": "Acórdão",
+    "Ato a proferir": "Pauta: negar provimento"
    },
    "triagem": {
     "Urgência": "",
@@ -7060,7 +7062,8 @@
       "evidencia": "Calendário forense (triagem 12/12/2026): limite 2025-08-21. prazo.js: publicação em 29/07/2025, 15 dias úteis; pulados 01/08/2025 (certidão de suspensão de prazos do TRF3) e 11/08/2025; limite 21/08/2025.",
       "confirmado": "Não"
      }
-    ]
+    ],
+    "Status da triagem": "Triado"
    },
    "producao": {
     "Destino": "",
@@ -7098,7 +7101,8 @@
     "Lote - Caso": "",
     "Lote - Observação": "Afil Importação Exportação e Comércio Ltda. (RF Importação Exportação e Comércio Ltda. no registro) importava gêneros alimentícios e alega ter sido vítima de concussão por policiais federais em Santos, apurada na 'Operação Avalanche' (ação penal 0014315-17.2008.4.03.6181), e de sucessivas autuações da Receita Federal. No PAF 11128.725080/2012-31, foi declarada revel e sofreu a conversão da pena de perdimento em multa de 100% do valor aduaneiro. Alega que perdeu o prazo por uma 'avalanche' de autuações simultâneas e que o CARF e a DRJ julgaram improcedentes autuações idênticas (como o PAF 11128.001874/2011-25). A União sustenta a validade da revelia, a independência das instâncias e a prova da interposição fraudulenta (contrarrazões, ID 392468411).",
     "Lote - Ajustes da correção": [],
-    "Lote - Pendências": ""
+    "Lote - Pendências": "",
+    "Mono - Tipo de ato": "Acórdão"
    },
    "pauta": {
     "Status de Julgamento": "",
@@ -7108,7 +7112,8 @@
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
     "sessoes": []
-   }
+   },
+   "controles": {}
   },
   {
    "processo": "0000461-20.2013.4.03.6006",
