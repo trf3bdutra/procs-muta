@@ -637,6 +637,12 @@
    "em": "2026-12-17T20:28:27.903Z",
    "quem": "Maria Eduarda",
    "onde": "Ex Officio"
+  },
+  {
+   "em": "2026-12-17T20:57:35.200Z",
+   "quem": "Bruno",
+   "onde": "Ex Officio",
+   "falha": true
   }
  ]
 }
