@@ -6,7 +6,7 @@
   "arquivo": "acervo/fonte.json",
   "chave": "processo"
  },
- "atualizado_em": "2026-12-17T19:04:29.305Z",
+ "atualizado_em": "2026-12-17T21:01:36.000Z",
  "registros": [
   {
    "processo": "0000011-75.2025.4.03.6000",
@@ -266197,7 +266197,11 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-11T19:19:43.000Z"
+    "atualizado_em": "2026-12-11T19:19:43.000Z",
+    "Autos - Inteiro teor": "Peça essencial sem texto",
+    "Autos - Peças essenciais sem texto": "253594641 (Comprovante de Recolhimento de Preparo)",
+    "Autos - Extraído em": "2026-12-17",
+    "Autos - Total": "13"
    },
    "triagem": {
     "Urgência": "",
@@ -310806,7 +310810,11 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-11T19:19:43.000Z"
+    "atualizado_em": "2026-12-11T19:19:43.000Z",
+    "Autos - Inteiro teor": "Peça essencial sem texto",
+    "Autos - Peças essenciais sem texto": "361215246 (Comprovante de Recolhimento de Preparo)",
+    "Autos - Extraído em": "2026-12-17",
+    "Autos - Total": "9"
    },
    "triagem": {
     "Urgência": "",
@@ -421519,7 +421527,11 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-11T19:19:43.000Z"
+    "atualizado_em": "2026-12-11T19:19:43.000Z",
+    "Autos - Inteiro teor": "Completo",
+    "Autos - Peças essenciais sem texto": "",
+    "Autos - Extraído em": "2026-12-17",
+    "Autos - Total": "8"
    },
    "triagem": {
     "Urgência": "",
