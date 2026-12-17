@@ -6,7 +6,7 @@
   "arquivo": "acervo/fonte.json",
   "chave": "processo"
  },
- "atualizado_em": "2026-12-17T19:03:49.000Z",
+ "atualizado_em": "2026-12-17T19:04:02.339Z",
  "registros": [
   {
    "processo": "0000011-75.2025.4.03.6000",
@@ -28876,11 +28876,13 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-12T12:34:48.000Z",
+    "atualizado_em": "2026-12-17T19:04:02.339Z",
     "Autos - Inteiro teor": "Completo",
     "Autos - Peças essenciais sem texto": "",
     "Autos - Extraído em": "2026-12-12",
-    "Autos - Total": "24"
+    "Autos - Total": "24",
+    "Próximo pronunciamento": "Acórdão",
+    "Ato a proferir": "Pauta: a definir: juízo de retratação negativo (manter o acórdão) se a dissolução irregular for anterior à citação da pessoa jurídica ou não demonstrada; positivo se posterior e sem inércia da União no quinquênio"
    },
    "triagem": {
     "Urgência": "",
@@ -28970,7 +28972,8 @@
       "evidencia": "Calendário forense (triagem 12/12/2026): limite None. prazo.js não rodado: não há prazo recursal em exame no retorno para juízo de retratação",
       "confirmado": "Não"
      }
-    ]
+    ],
+    "Status da triagem": "Triado"
    },
    "producao": {
     "Destino": "",
@@ -29000,7 +29003,8 @@
     "Voto - Resultado": "",
     "Voto - Honorários": "",
     "Mídias Necessárias": "",
-    "Voto - Descrição": ""
+    "Voto - Descrição": "",
+    "Mono - Tipo de ato": "Acórdão"
    },
    "pauta": {
     "Status de Julgamento": "",
@@ -29010,7 +29014,8 @@
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
     "sessoes": []
-   }
+   },
+   "controles": {}
   },
   {
    "processo": "0003755-93.2016.4.03.6000",
