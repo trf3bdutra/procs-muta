@@ -6,7 +6,7 @@
   "arquivo": "acervo/fonte.json",
   "chave": "processo"
  },
- "atualizado_em": "2026-12-17T19:03:35.501Z",
+ "atualizado_em": "2026-12-17T19:03:49.000Z",
  "registros": [
   {
    "processo": "0000011-75.2025.4.03.6000",
@@ -26484,7 +26484,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-12T14:08:40.000Z",
+    "atualizado_em": "2026-12-17T19:03:48.999Z",
     "Autos - Inteiro teor": "Lacunas em peças secundárias",
     "Autos - Peças essenciais sem texto": "",
     "Autos - Extraído em": "2026-12-12",
@@ -26508,7 +26508,9 @@
       "parte": "MARISA DO AMARAL DE SOUZA",
       "teses": "quesitos técnicos; tese de impossibilidade de retroação dos efeitos do laudo pericial; discussão."
      }
-    ]
+    ],
+    "Próximo pronunciamento": "Decisão interlocutória",
+    "Ato a proferir": "ApCiv de feito de JEF já julgado pela Turma Recursal; conferir competência [VALIDAR]"
    },
    "triagem": {
     "Urgência": "",
@@ -26551,10 +26553,12 @@
     "Mídias": "",
     "Etiquetas": "",
     "Alegações": "",
-    "O que falta sanar": "",
+    "O que falta sanar": "[VALIDAR] ApCiv de feito de JEF já julgado pela Turma Recursal; conferir competência [VALIDAR]",
     "Intercorrências": "",
     "Síntese Processual": "",
-    "Especificidades": ""
+    "Especificidades": "",
+    "Status da triagem": "Triado",
+    "Proposta de julgamento": "ApCiv de feito de JEF já julgado pela Turma Recursal; conferir competência [VALIDAR]"
    },
    "producao": {
     "Destino": "",
@@ -26584,7 +26588,8 @@
     "Voto - Resultado": "",
     "Voto - Honorários": "",
     "Mídias Necessárias": "",
-    "Voto - Descrição": ""
+    "Voto - Descrição": "",
+    "Mono - Tipo de ato": "Decisão interlocutória"
    },
    "pauta": {
     "Status de Julgamento": "",
@@ -26594,7 +26599,8 @@
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
     "sessoes": []
-   }
+   },
+   "controles": {}
   },
   {
    "processo": "0003158-64.2020.4.03.6201",
