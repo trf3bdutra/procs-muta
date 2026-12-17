@@ -6,7 +6,7 @@
   "arquivo": "acervo/fonte.json",
   "chave": "processo"
  },
- "atualizado_em": "2026-12-17T19:04:02.339Z",
+ "atualizado_em": "2026-12-17T19:04:14.944Z",
  "registros": [
   {
    "processo": "0000011-75.2025.4.03.6000",
@@ -29688,7 +29688,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-12T12:34:48.000Z",
+    "atualizado_em": "2026-12-17T19:04:14.944Z",
     "Autos - Inteiro teor": "Completo",
     "Autos - Peças essenciais sem texto": "",
     "Autos - Extraído em": "2026-12-12",
@@ -29709,7 +29709,9 @@
       "preliminares": "Apelação de sentença que acolheu a preliminar de coisa julgada em relação à pretensão dirigida contra os termos do negócio jurídico original, rejeitou a preliminar de obrigatoriedade da juntada da memória de cálculo discriminada\nAlega o apelante que deve ser afastada a preliminar de coisa julgada, posto que foram incorporados aos saldos da suposta dívida encargos ilegais, que destoam dos termos do negócio jurídico celebrado",
       "teses": "recurso especial parcialmente provido"
      }
-    ]
+    ],
+    "Próximo pronunciamento": "Acórdão",
+    "Ato a proferir": "Pauta: a definir no colegiado, a partir da preliminar de desistência dos embargos e da novação pelo acordo; vencida a preliminar, a linha do Relator tende a manter a limitação de juros e o afastamento da mora"
    },
    "triagem": {
     "Urgência": "",
@@ -29811,7 +29813,8 @@
       "evidencia": "Calendário forense (triagem 12/12/2026): limite 2026-03-13. prazo.js com o termo mais desfavorável (13/01/2026, data da própria decisão): recesso até 20/01/2026 pulado, prazo em dobro (30 dias úteis), limite 13/03/2026; avisos de portarias do 2º grau que não alcançam o 1º grau e queda de 28 minutos no último dia, sem prorrogação; a apelação de 28/01/2026 é tempestiva em qualquer hipótese",
       "confirmado": "Não"
      }
-    ]
+    ],
+    "Status da triagem": "Triado"
    },
    "producao": {
     "Destino": "",
@@ -29841,7 +29844,8 @@
     "Voto - Resultado": "",
     "Voto - Honorários": "",
     "Mídias Necessárias": "",
-    "Voto - Descrição": ""
+    "Voto - Descrição": "",
+    "Mono - Tipo de ato": "Acórdão"
    },
    "pauta": {
     "Status de Julgamento": "",
@@ -29851,7 +29855,8 @@
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
     "sessoes": []
-   }
+   },
+   "controles": {}
   },
   {
    "processo": "0003926-94.2009.4.03.6000",
