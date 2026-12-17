@@ -6,7 +6,7 @@
   "arquivo": "acervo/fonte.json",
   "chave": "processo"
  },
- "atualizado_em": "2026-12-16T23:13:56.000Z",
+ "atualizado_em": "2026-12-17T19:02:08.440Z",
  "registros": [
   {
    "processo": "0000011-75.2025.4.03.6000",
@@ -176819,7 +176819,7 @@
     "Responsável": "",
     "Próxima ação": "",
     "Observações": "",
-    "atualizado_em": "2026-12-12T14:36:15.000Z",
+    "atualizado_em": "2026-12-17T19:02:08.440Z",
     "Autos - Inteiro teor": "Peça essencial sem texto",
     "Autos - Peças essenciais sem texto": "405874850 (Documento Comprobatório)",
     "Autos - Extraído em": "2026-12-12",
@@ -176879,7 +176879,9 @@
       "teses": "decadência administrativa (art. 54 da lei nº 9.784/99); não aplicação do tema 445 do STF e da súmula 258 do tcu; legalidade da base de cálculo e do alcance dos acórdãos do tcu; direito adquirido, da segurança jurídica e da irredutibilidade de proventos",
       "pedidos": "requer seja recebida a presente contrarrazões ao recurso de apelação, por tempestiva e cabível, bem como seja NEGADO PROVIMENTO à apelação interposta pela União, mantendo - s e integralmente a r. sentença por seus próprios fundamentos, e INDEFERIDO o pedido de atribuição de efeito suspensivo à…"
      }
-    ]
+    ],
+    "Próximo pronunciamento": "Homologação / extinção",
+    "Ato a proferir": "União pediu desistência da apelação (27/11): homologar (art. 998)"
    },
    "triagem": {
     "Urgência": "",
@@ -176933,7 +176935,10 @@
       "validade": "A verificar",
       "advogados": "OAB/MS 15140"
      }
-    ]
+    ],
+    "Status da triagem": "Triado",
+    "Etiquetas sugeridas": "monocrática terminativa",
+    "Proposta de julgamento": "União pediu desistência da apelação (27/11): homologar (art. 998)"
    },
    "producao": {
     "Destino": "",
@@ -176963,7 +176968,8 @@
     "Voto - Resultado": "",
     "Voto - Honorários": "",
     "Mídias Necessárias": "",
-    "Voto - Descrição": ""
+    "Voto - Descrição": "",
+    "Mono - Tipo de ato": "Decisão monocrática (art. 932)"
    },
    "pauta": {
     "Status de Julgamento": "",
@@ -176973,7 +176979,8 @@
     "JULGAMENTO": "",
     "Motivo da remarcação": "",
     "sessoes": []
-   }
+   },
+   "controles": {}
   },
   {
    "processo": "5001137-85.2019.4.03.6000",
