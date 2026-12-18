@@ -6,7 +6,7 @@
   "arquivo": "acervo/fonte.json",
   "chave": "processo"
  },
- "atualizado_em": "2026-12-18T19:58:24.594Z",
+ "atualizado_em": "2026-12-18T19:58:37.746Z",
  "registros": [
   {
    "processo": "0000011-75.2025.4.03.6000",
@@ -460227,20 +460227,20 @@
   {
    "processo": "5006437-52.2024.4.03.6000",
    "origem": {
-    "Origem - Juízo": "",
+    "Origem - Juízo": "2ª Vara Federal de Campo Grande Rua Delegado",
     "Origem - Julgador": "",
-    "Origem - Valor da causa": "",
+    "Origem - Valor da causa": "R$ 650.907,89",
     "Origem - Peças vinculadas 1G": "",
     "Origem - Data de ajuizamento": "",
     "1G - Sentença recorrida": "",
     "Sentença - Decisão": "",
-    "Sentença - ID": "",
+    "Sentença - ID": "382188515",
     "Sentença - Honorários": "",
     "Sentença - Custas": "",
     "Sentença - Resultado": "",
     "Sentença - Fundamento": "",
     "Sentença - Providências": "",
-    "Sentença - Data": "",
+    "Sentença - Data": "2026-03-31",
     "Sentença - Reexame": "",
     "Sentença - Tutela": "",
     "Sentença - Comandos": "",
@@ -460278,9 +460278,23 @@
     "2G - Acórdão Resultado": "",
     "2G - Acórdão Ementa": "",
     "Sucumbência da decisão recorrida": "",
-    "Contrarrazões - Situação": "",
-    "Recursos": "",
-    "Contrarrazões": "",
+    "Contrarrazões - Situação": "apresentadas",
+    "Recursos": [
+     {
+      "parte": "parte exequente",
+      "ids": "382188516",
+      "data": "2026-04-10",
+      "teses": "benefícios da justiça gratuita\njuiz convocado marcelo guerra, 7ª"
+     }
+    ],
+    "Contrarrazões": [
+     {
+      "parte": "JOSE BENJAMIN MORAES FERREIRA",
+      "ids": "382188518",
+      "data": "2026-06-18",
+      "teses": "da tempestividade"
+     }
+    ],
     "Outras peças": [
      {
       "tipo": "Certidão Trânsito em Julgado",
@@ -460524,7 +460538,7 @@
     "Conferência dos autos": "",
     "Notas fixadas": "",
     "Observações": "",
-    "atualizado_em": "2026-12-18T19:58:24.594Z"
+    "atualizado_em": "2026-12-18T19:58:37.746Z"
    },
    "triagem": {
     "Impugnada - ID": "",
@@ -460552,7 +460566,7 @@
     "Questões destacadas": "",
     "Questões jurídicas individualizadas": "",
     "Temas e súmulas citados": "",
-    "Tipo de Julgamento": "",
+    "Tipo de Julgamento": "Apelação",
     "Status da triagem": "",
     "Seleção Prévia": "",
     "Destino - Confirmado em": "",
@@ -460629,11 +460643,11 @@
     "Tempestividade por recurso": "",
     "MPF": "",
     "MPF - Custos Legis": "",
-    "ID do Parecer MPF": "",
+    "ID do Parecer MPF": "389435584",
     "Parecer - Sentido": "",
     "MPF - Info adicional": "",
     "Observação MPF": "",
-    "MPF - Data": "",
+    "MPF - Data": "2026-07-29",
     "Parecer - Sentido (outro)": "",
     "O que falta sanar": "",
     "Intercorrências": "",
