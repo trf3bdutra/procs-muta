@@ -1,6 +1,6 @@
 # Ementário · Outro
 
-Gerado do índice dos julgados do Relator (119 julgados, 89 assuntos). Teses resumidas pelo modelo a partir da ementa: conferir no inteiro teor antes de citar.
+Gerado do índice dos julgados do Relator (124 julgados, 94 assuntos). Teses resumidas pelo modelo a partir da ementa: conferir no inteiro teor antes de citar.
 
 ## Homologação de acordo entre CEF e parte autora (11)
 - Homologada a transação proposta pela CEF e aceita pela parte autora, com resolução do mérito. Pagamento em 15 dias úteis a contar da homologação. Recurso prejudicado. — ApCiv 0006652-69.2009.4.03.6120, 06/11/2023 · Prejudicado
@@ -315,3 +315,19 @@ Gerado do índice dos julgados do Relator (119 julgados, 89 assuntos). Teses res
 
 ## Homologação de acordo em ação civil pública sobre permanência de comunidade indígena em parque estadual (1)
 - Homologa-se transação celebrada em mediação, com fundamento no artigo 487, III, "b", do CPC, para que suas condições produzam efeitos. Ficou acordada a permanência provisória da comunidade na área até o trânsito em julgado, sob condições fixadas no termo. — ApCiv 0001218-26.2004.4.03.6104, 24/03/2022 · Outro
+
+## Embargos de declaração em mandado de segurança sobre residência de refugiado (1)
+- Embargos de declaração não servem para rediscutir o mérito. O pedido de refúgio assegura residência provisória, e o benefício não se estende a pedido separado de residência permanente sem as exigências próprias. — ApelRemNec 5015350-87.2019.4.03.6100, 14/12/2021 · Embargos rejeitados
+
+## Agravo de instrumento; acórdão sem ementa lavrada (1)
+- O texto recebido não traz fundamentação. Consta apenas que a lavratura da ementa foi dispensada nos termos do artigo 84 do RI/TRF3. — AI 5032504-85.2019.4.03.0000, 09/09/2021 · Outro
+
+## Estrangeiro sem regularização. Multa migratória afastada por hipossuficiência e prole brasileira (1)
+- Não subsiste a multa migratória quando a hipossuficiência econômica inviabiliza a regularização e a boa-fé do migrante é demonstrada. Aplica-se também a isenção de multas prevista no Acordo sobre Residência do Mercosul, Bolívia e Chile.</tese>
+<parameter name="resultado">Desprovido — ApCiv 5014394-42.2017.4.03.6100, 19/08/2021 · 
+
+## Expulsão de estrangeiro condenado por tráfico internacional de drogas (1)
+-  — ApCiv 5006252-15.2018.4.03.6100, 19/08/2021 · 
+
+## Autorização de residência sem atestado de antecedentes do país de origem (1)
+- Em pedidos de autorização de residência de solicitante de refúgio oriundo de país em crise humanitária, admite-se mitigar a exigência de atestado de antecedentes do país de origem. A rigidez procedimental deve ceder à regularização migratória, que interessa à própria Administração. — ApelRemNec 5030750-78.2018.4.03.6100, 22/06/2021 · Desprovido

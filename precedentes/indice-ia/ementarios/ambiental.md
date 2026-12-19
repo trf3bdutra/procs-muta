@@ -1,6 +1,6 @@
 # Ementário · Ambiental
 
-Gerado do índice dos julgados do Relator (54 julgados, 54 assuntos). Teses resumidas pelo modelo a partir da ementa: conferir no inteiro teor antes de citar.
+Gerado do índice dos julgados do Relator (71 julgados, 71 assuntos). Teses resumidas pelo modelo a partir da ementa: conferir no inteiro teor antes de citar.
 
 ## Embargos de declaração rejeitados em execução fiscal de multa ambiental do IBAMA (1)
 - Embargos de declaração não se prestam à rediscussão do mérito. Não há omissão quando o acórdão enfrenta a manifestação administrativa e a tem por equivocada. Inexiste prescrição intercorrente quando os atos do processo administrativo afastam paralisação superior a três anos. A responsabilidade administrativa ambiental é subjetiva.</tese>
@@ -171,3 +171,55 @@ Gerado do índice dos julgados do Relator (54 julgados, 54 assuntos). Teses resu
 
 ## Inadmissibilidade de agravo de instrumento contra antecipação de honorários periciais em ação civil pública ambiental (1)
 -  — AI 5003955-94.2021.4.03.0000, 07/02/2022 ·  · Tese 988/STJ
+
+## Exceção de pré-executividade. Multa ambiental. Prescrição intercorrente e honorários (1)
+-  — ApCiv 0006175-15.2013.4.03.6182, 13/11/2021 · 
+
+## TCFA. Exceção de pré-executividade. Decadência e prescrição. Inatividade declarada em DIPJ (1)
+- Lançamento de ofício feito dentro do quinquênio não gera decadência, e não há prescrição quando não consumado novo quinquênio até o despacho citatório. A inatividade deve ser informada ao IBAMA pelo procedimento específico; a declaração na DIPJ não basta. — AI 5026560-68.2020.4.03.0000, 12/11/2021 · Desprovido
+
+## Auto de infração do IBAMA por manter aves silvestres em cativeiro sem autorização (1)
+- Embargos de declaração não servem para rediscutir o mérito ou alegar error in judicando, quando o acórdão enfrentou expressamente a alegação de cerceamento de defesa. A falta de descrição detalhada das aves no auto de infração milita contra a presunção de legitimidade do ato, limitando a irregularidade às aves excedentes ou não coincidentes com as autorizadas.</tese>
+<parameter name="resultado">Embargos rejeitados — ApCiv 0050167-23.2014.4.03.6301, 12/11/2021 · 
+
+## Prescrição de multa ambiental; termo inicial e interrupção na execução fiscal (1)
+- A prescrição da multa administrativa ambiental segue a Lei 9.873/1999, com termo inicial na constituição definitiva do crédito. O despacho de citação na execução fiscal interrompe o prazo quinquenal, e, no caso, não houve decurso do prazo legal. — ApCiv 5006951-75.2020.4.03.9999, 12/11/2021 · Provido
+
+## Auto de infração do IBAMA por criação irregular de aves silvestres nativas (1)
+-  — ApCiv 0050167-23.2014.4.03.6301, 13/10/2021 · 
+
+## Metas compulsórias de descarbonização (CBIOs) para distribuidoras de combustíveis em 2019 e 2020 (1)
+-  — AI 5033452-90.2020.4.03.0000, 13/10/2021 · 
+
+## Embargos de declaração rejeitados em auto de infração ambiental por importação de pneus (1)
+- Embargos de declaração são improcedentes quando buscam rediscutir o mérito. O ato administrativo presume-se verídico e legítimo, e meras alegações não afastam essa presunção. A retificação posterior dos dados não elide a infração, pois o prazo para informações já havia vencido. — ApCiv 5020872-32.2018.4.03.6100, 13/10/2021 · Embargos rejeitados
+
+## Decadência de multa ambiental em execução fiscal; marco de fatos anteriores (1)
+-  — AI 5015106-57.2021.4.03.0000, 28/09/2021 · 
+
+## Auto de infração por omissão em informações sobre importação de pneumáticos (1)
+- Há materialidade da infração quando as informações ao sistema oficial não foram prestadas no prazo legal, ainda que retificadas depois. Não há ofensa ao devido processo quando a defesa administrativa foi apreciada e a decisão foi fundamentada. — ApCiv 5020872-32.2018.4.03.6100, 19/08/2021 · Provido
+
+## RENOVABIO: metas compulsórias de descarbonização para distribuidoras de combustíveis (1)
+- A Lei 13.576/2017 e o Decreto 9.888/2019 não condicionam o cálculo das metas à prévia comprovação da disponibilidade de créditos. A legislação exige apenas a disponibilidade de oferta de biocombustíveis por produtores e importadores certificados. Não se comprovou ausência de créditos no mercado, pois houve revisão das metas e aquisição validada de créditos suficiente. — AI 5033452-90.2020.4.03.0000, 19/08/2021 · Desprovido
+
+## Execução fiscal de multa IBAMA; nulidade da CDA; extinção de ofício sem oitiva (1)
+- Não é nula a CDA de multa ambiental quando a área autuada está inserida no reservatório, por ser ilha cercada de água. Extinção de ofício sem oportunidade de manifestação da exequente viola o princípio da não surpresa. — ApelRemNec 0004334-04.2018.4.03.9999, 10/08/2021 · Provido
+
+## Desocupação e destruição em área de proteção ambiental suspensas para tratativas de composição (1)
+-  — AI 5002868-06.2021.4.03.0000, 06/08/2021 · 
+
+## Protesto indevido de CDA e criação de pássaros fora da licença (1)
+- Protesto ou inscrição indevida em cadastro de inadimplentes gera dano moral in re ipsa. Autuação ambiental goza de presunção relativa de veracidade, e infrações constatadas por agentes não exigem laudo técnico nem são afastadas por alegação não comprovada. — ApCiv 5000167-46.2020.4.03.6131, 27/07/2021 · Parcialmente provido
+
+## Manutenção de posse de ave silvestre criada em ambiente doméstico (1)
+-  — ApCiv 5001870-03.2020.4.03.6134, 27/07/2021 · 
+
+## Importação de instrumento musical com chifre sem licença prévia; auto de infração e apreensão (1)
+- A importação sem prévia licença ambiental configura infração consumada, e a licença obtida depois não a elide. A apreensão do bem é sanção legalmente prevista, observado o devido processo legal administrativo. — ApCiv 5000701-03.2019.4.03.6138, 27/07/2021 · Provido
+
+## Multa ambiental do IBAMA por uso de produto tóxico vencido (1)
+-  — ApCiv 0000688-60.2017.4.03.6138, 14/07/2021 · 
+
+## Auto de infração por aquisição de madeira com DOF ideologicamente falso (1)
+-  — ApCiv 5006341-38.2018.4.03.6100, 07/06/2021 · 

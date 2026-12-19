@@ -1,6 +1,6 @@
 # Ementário · Assistencial (BPC/LOAS)
 
-Gerado do índice dos julgados do Relator (312 julgados, 283 assuntos). Teses resumidas pelo modelo a partir da ementa: conferir no inteiro teor antes de citar.
+Gerado do índice dos julgados do Relator (318 julgados, 284 assuntos). Teses resumidas pelo modelo a partir da ementa: conferir no inteiro teor antes de citar.
 
 ## Mora administrativa na análise de benefício assistencial à pessoa com deficiência (6)
 - Configura-se mora ilegal quando o requerimento administrativo permanece sem apreciação além do prazo legal, sem motivo que justifique a demora. Viola a razoável duração do processo administrativo e os prazos da Lei 9.784/1999. — RemNecCiv 5000218-52.2026.4.03.6000, 21/07/2026 · Desprovido
@@ -10,6 +10,15 @@ Gerado do índice dos julgados do Relator (312 julgados, 283 assuntos). Teses re
 <parameter name="resultado">Desprovido — RemNecCiv 5010980-64.2025.4.03.6000, 15/06/2026 · 
 - A ausência de apreciação de requerimento administrativo além do prazo legal caracteriza mora ilegal, violando o direito à razoável duração do processo administrativo. Mantida a ordem para conclusão do processo em trinta dias. — RemNecCiv 5000548-34.2026.4.03.6005, 12/06/2026 · Desprovido
 - A ausência de apreciação do requerimento administrativo além do prazo legal, sem fundamento que justifique a demora, configura mora ilegal. Nega-se provimento à remessa necessária, mantendo a ordem para conclusão do processo. — RemNecCiv 5000199-31.2026.4.03.6005, 12/06/2026 · Desprovido
+
+## Mora administrativa em pedido de benefício assistencial à pessoa com deficiência (6)
+-  — RemNecCiv 5008806-57.2021.4.03.6183, 21/06/2022 · 
+- Não se conhece da remessa necessária quando a sentença concedeu ordem para apreciação de pedido administrativo com excesso de prazo. A jurisprudência sobre a razoável duração do processo administrativo está consolidada. — RemNecCiv 5001099-75.2021.4.03.6106, 18/01/2022 · Não conhecido
+-  — RemNecCiv 5000982-19.2020.4.03.6139, 17/01/2022 · 
+- A demora excessiva na análise de pedido administrativo viola a razoável duração do processo e os prazos da Lei 9.784/1999. Remessa necessária não conhecida, com base no artigo 496, § 4º, do CPC, e decisão monocrática do relator. — RemNecCiv 5013809-48.2021.4.03.6100, 17/01/2022 · Não conhecido
+- Não se conhece da remessa necessária quando a sentença segue jurisprudência consolidada sobre a razoável duração do processo administrativo. Aplica-se o art. 496, § 4º, II, do CPC. — RemNecCiv 5007226-47.2021.4.03.6100, 03/09/2021 · Não conhecido
+- Há mora administrativa quando a Administração não observa o prazo legal para decidir pedido, violando a razoável duração do processo. A remessa necessária não é conhecida, com base no art. 496, § 4º, II, do CPC, mantendo-se a sentença.</tese>
+<parameter name="resultado">Não conhecido — RemNecCiv 5013611-24.2019.4.03.6183, 02/09/2021 · 
 
 ## Mora administrativa na análise de benefício assistencial ao idoso (5)
 - Configura mora ilegal a ausência de apreciação de requerimento administrativo além do prazo legal, sem fundamento que justifique o atraso. Cabe ordem para conclusão do processo no prazo fixado. — RemNecCiv 5000775-24.2026.4.03.6005, 09/07/2026 · Desprovido
@@ -915,12 +924,12 @@ Gerado do índice dos julgados do Relator (312 julgados, 283 assuntos). Teses re
 ## Multa por falta de farmacêutico em dispensário de medicamentos (1)
 - Dispensário de medicamentos em clínica ou pequena unidade hospitalar não está sujeito à exigência de farmacêutico durante o funcionamento. Aplica-se a Súmula 140/TFR e o precedente repetitivo do STJ. — ApCiv 0022945-44.2017.4.03.6182, 04/08/2022 · Desprovido
 
-## Mora administrativa em pedido de benefício assistencial à pessoa com deficiência (1)
--  — RemNecCiv 5008806-57.2021.4.03.6183, 21/06/2022 · 
-
 ## Estrangeiro com pedido de refúgio pleiteia autorização de residência sem documentação exigida (1)
 -  — ApelRemNec 5018240-96.2019.4.03.6100, 09/05/2022 · 
 
 ## Ressarcimento ao SUS por operadora de plano de saúde; tabela TUNEP/IVR (1)
 - O ressarcimento ao SUS previsto no art. 32 da Lei 9.656/1998 é constitucional, com contraditório e ampla defesa no âmbito administrativo. Não ficou comprovado que a tabela TUNEP/IVR gerou valores acima da média praticada pelas operadoras.</tese>
 <parameter name="resultado">Desprovido — ApCiv 5024136-23.2019.4.03.6100, 18/02/2022 ·  · Tema 345/STF
+
+## Mora administrativa em análise de pedido de benefício assistencial à pessoa com deficiência (1)
+- Excesso de prazo para decidir pedido administrativo viola a razoável duração do processo e os prazos da Lei 9.784/1999. Remessa necessária não conhecida com base no artigo 496, § 4º, do CPC, por se tratar de hipótese prevista no artigo 932 do CPC. — RemNecCiv 5000966-45.2021.4.03.6005, 18/01/2022 · Não conhecido

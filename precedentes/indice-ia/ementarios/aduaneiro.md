@@ -1,6 +1,6 @@
 # Ementário · Aduaneiro
 
-Gerado do índice dos julgados do Relator (106 julgados, 105 assuntos). Teses resumidas pelo modelo a partir da ementa: conferir no inteiro teor antes de citar.
+Gerado do índice dos julgados do Relator (141 julgados, 140 assuntos). Teses resumidas pelo modelo a partir da ementa: conferir no inteiro teor antes de citar.
 
 ## Perdimento de veículo transportador de mercadorias estrangeiras sem entrada regular; proprietário não condutor (2)
 - A pena de perdimento do veículo exige avaliação de aspectos objetivos e subjetivos, como boa-fé, reincidência e proporcionalidade. O proprietário responde se concorreu, ao menos com culpa, para a infração, e a desproporção de valores não é fator único para afastar o perdimento.</tese>
@@ -343,3 +343,116 @@ Gerado do índice dos julgados do Relator (106 julgados, 105 assuntos). Teses re
 
 ## Reclassificação tributária e exigência de recolhimento ou caução para desembaraço aduaneiro (1)
 - É cabível a interrupção do despacho aduaneiro até o recolhimento de diferenças de tributos e multas decorrentes de reclassificação. Quando a pendência for apenas crédito em aberto da Administração, o procedimento pode ser concluído com simples garantia, nos termos da Portaria 389/1976 do Ministério da Fazenda. — ApCiv 5003158-76.2020.4.03.6104, 02/02/2022 · Provido
+
+## Taxa Siscomex majorada pela Portaria MF 257/2011; dispensa de remessa oficial (1)
+-  — RemNecCiv 5007313-22.2020.4.03.6105, 18/01/2022 · 
+
+## Regime aduaneiro de depósito especial; produtos sujeitos a controle da ANVISA; prazo para análise administrativa (1)
+- Embargos de declaração não servem para rediscutir o mérito. Inexistindo omissão, contradição ou obscuridade, são rejeitados. Não cabe ao Judiciário criar prazo diverso do previsto em lei para a Administração, aplicando-se o prazo de 30 dias do artigo 49 da Lei 9.784/1999.</tese>
+<parameter name="resultado">Embargos rejeitados — ApCiv 0005319-35.2015.4.03.6100, 17/12/2021 · 
+
+## Tarifa de armazenagem e capatazia sobre obras de arte temporariamente admitidas para exposição cultural (1)
+-  — RemNecCiv 5011625-75.2019.4.03.6105, 17/12/2021 · 
+
+## Desembaraço aduaneiro com prestação de garantia; arbitramento de valor sem auto de infração (1)
+-  — RemNecCiv 5005878-16.2020.4.03.6104, 17/12/2021 · 
+
+## Licença de importação de produto com uso direto em aplicações domissanitárias (1)
+- Havendo possibilidade de uso direto do produto em aplicações domissanitárias, ainda que não exclusiva, é exigível a licença de importação. A Resolução ANVISA RDC 18/2002 só se aplica a matéria-prima, insumo ou componente de produção industrial, o que não ficou comprovado por prova técnica.</tese>
+<parameter name="resultado">Desprovido — ApCiv 5005097-28.2019.4.03.6104, 17/12/2021 · 
+
+## Ex-tarifário de Imposto de Importação; liberação de mercadoria no desembaraço; agravo de instrumento não conhecido (1)
+- O pedido de ex-tarifário não gera direito automático à redução de alíquota, pois o benefício se aplica ao bem e não ao requerente. A decisão agravada, não impugnada em seu fundamento, mantém o indeferimento da liminar. — AI 5031654-60.2021.4.03.0000, 17/12/2021 · Não conhecido
+
+## Taxa de utilização do SISCOMEX; majoração por portaria; legalidade tributária; correção monetária e repetição do indébito (1)
+- É inconstitucional a majoração da taxa de utilização do SISCOMEX por portaria, por ofensa à legalidade tributária. Admite-se apenas a atualização dos valores em percentual não superior aos índices oficiais de correção monetária. — ApelRemNec 5004799-02.2020.4.03.6104, 29/11/2021 · Parcialmente provido
+
+## Multa por prestação intempestiva de informações de carga; denúncia espontânea não aplicável; embargos de declaração rejeitados (1)
+- Embargos de declaração não servem para rediscutir a causa quando o acórdão tratou expressamente dos pontos suscitados. A denúncia espontânea não exclui sanção por infração cujo cerne é a conduta extemporânea do agente. — ApCiv 5006823-03.2020.4.03.6104, 12/11/2021 · Embargos rejeitados
+
+## Drawback suspensão; descumprimento de condições do ato concessório; exportação sem código de drawback (1)
+- O registro de exportação sem o código de drawback e a exportação por estabelecimento não indicado no ato concessório descumprem condições relevantes do benefício, não se tratando de mero erro formal. A fiscalização quanto ao correto enquadramento da operação é legítima, afastando a alegação de nulidade da autuação.</tese>
+<parameter name="resultado">Desprovido — ApCiv 0033244-51.2015.4.03.6182, 12/11/2021 · 
+
+## Multa por prestação intempestiva de informações de carga ao SISCOMEX (1)
+- A infração de prestação intempestiva de informações de carga independe de dano específico ou de dolo, sendo apurada pela data de chegada da embarcação. Não cabe denúncia espontânea em infração cujo cerne é a ação extemporânea, e a multa é válida mesmo com a revogação parcial da norma regulamentar, por continuidade típico-normativa. — ApCiv 5003451-63.2017.4.03.6100, 12/11/2021 · Desprovido
+
+## Drawback suspensão; descumprimento de condições do ato concessório; registro de exportação (1)
+- A ausência de vinculação correta da exportação ao regime de drawback, com código próprio e número do ato concessório, não é mero erro formal. Sua falta justifica a desconsideração do benefício e a exigência do tributo. — ApCiv 0033244-51.2015.4.03.6182, 13/10/2021 · Desprovido
+
+## Agravo de instrumento contra negativa de tutela; auto de infração por falsa declaração de conteúdo; prejudicado por sentença (1)
+- Proferida sentença na ação originária, o agravo de instrumento contra decisão interlocutória de tutela perde objeto e é julgado prejudicado, nos termos do artigo 932, inciso III, do CPC. — AI 5005909-78.2021.4.03.0000, 24/09/2021 · Prejudicado
+
+## Embargos de declaração; contrarrazões não juntadas; ausência de prejuízo; classificação tarifária e interrupção do despacho aduaneiro (1)
+- A falta de juntada de contrarrazões, sem prejuízo processual, configura mera irregularidade. Não há omissão quando o acórdão examina as questões levantadas, e a discordância quanto ao mérito deve ser veiculada por recurso próprio. — ApelRemNec 5006562-09.2018.4.03.6104, 20/09/2021 · Embargos rejeitados
+
+## Embargos de declaração rejeitados; declaração de voto que adere a precedente não gera vício no julgamento (1)
+- A certidão de julgamento que especifica o voto de cada julgador, somada às declarações escritas, não gera vício. Voto que apenas adere a outro precedente dispensa declaração escrita, e embargos que visam apenas inconformismo com o resultado são rejeitados. — ApCiv 5002060-24.2018.4.03.6105, 20/09/2021 · Embargos rejeitados
+
+## Mandado de segurança para liberação de veículo apreendido; decadência e prova pré-constituída (1)
+- Mandado de segurança repressivo contra apreensão de veículo submete-se ao prazo decadencial de 120 dias. A via é inadequada quando a certeza do direito depende de dilação probatória e de prova pré-constituída ausente. — ApCiv 5000066-31.2019.4.03.6135, 09/09/2021 · Desprovido
+
+## Multa por prestação intempestiva de informações de carga por agente de cargas (1)
+-  — ApCiv 5006823-03.2020.4.03.6104, 19/08/2021 · 
+
+## Reclassificação tarifária; interrupção do despacho aduaneiro por falta de pagamento; soluções de consulta sem efeito vinculante (1)
+- Soluções de consulta de Superintendências Regionais só vinculam o respectivo consulente; apenas decisões da COSIT têm caráter normativo. A interrupção do despacho até o pagamento do crédito apurado na conferência aduaneira tem previsão legal e não configura apreensão coercitiva de tributos. — ApelRemNec 5006562-09.2018.4.03.6104, 10/08/2021 · Provido
+
+## Regime Aduaneiro de Depósito Especial; anuência da ANVISA; prazo para análise (1)
+- Não há base legal para fixar prazo de 20 dias para a análise da ANVISA. O prazo de 30 dias do artigo 49 da Lei 9.784/1999 é aplicável, e abusos concretos podem ser coibidos pelos remédios cabíveis. — ApCiv 0005319-35.2015.4.03.6100, 06/08/2021 · Desprovido
+
+## Multa por prestação intempestiva de informações de carga; agente de carga (1)
+- Não há decadência nem prescrição quando o procedimento administrativo ainda está em curso. A infração independe de dano específico, e a denúncia espontânea não se aplica a atraso no cumprimento da obrigação. A multa não é confiscatória nem desproporcional. — ApCiv 5005354-87.2018.4.03.6104, 06/08/2021 · Desprovido
+
+## Perdimento de bens; delegação ao Delegado da Receita Federal; instância única (1)
+- É válida a delegação de competência do Ministro da Fazenda ao Delegado da Receita Federal para aplicar a pena de perdimento. Não há obrigatoriedade de duplo grau de jurisdição na via administrativa.</tese>
+<parameter name="resultado">Desprovido — ApCiv 5001629-34.2020.4.03.6100, 06/08/2021 · 
+
+## Suspensão de pagamento de tributos aduaneiros para desembaraço de importação durante a pandemia (1)
+- A postergação ou suspensão de tributos depende de lei específica, não podendo ser decidida por via judicial individual. A exigência de comprovação do pagamento de tributos aduaneiros antes do desembaraço é legal e não configura meio coercitivo. — ApelRemNec 5003882-35.2020.4.03.6119, 06/08/2021 · Provido
+
+## Retenção e interrupção do despacho aduaneiro por reclassificação tarifária; liberação mediante garantia (1)
+- A interrupção do despacho aduaneiro para pagamento ou garantia de crédito tributário tem previsão legal e não viola o devido processo legal. A liberação pode ser feita mediante garantia, e o contraditório se exerce após a lavratura do auto de infração. — ApCiv 5000244-91.2020.4.03.6119, 27/07/2021 · Embargos rejeitados · Tema 1.042/STF
+
+## Reclassificação fiscal de partes e peças de alto-falantes; direitos antidumping (1)
+- Laudo técnico oficial goza de presunção de legitimidade e veracidade e só pode ser contraditado por perícia judicial. Não provado erro na reclassificação, mantém-se o crédito apurado. — ApCiv 5023953-86.2018.4.03.6100, 27/07/2021 · Parcialmente provido
+
+## Valor aduaneiro de jogos de videogame; suporte físico; Solução de Consulta 446/2017 (1)
+- A Solução de Consulta 446/2017 é ilegal, pois o artigo 81 do Decreto 6.759/2009 restringe o tratamento preferencial ao suporte físico com circuitos integrados e às gravações de som, cinema ou vídeo. A finalidade recreativa do software não autoriza exclusão do benefício; o importador deve apenas destacar o custo do suporte físico nos documentos.</tese>
+<parameter name="resultado">Desprovido — ApelRemNec 5012536-53.2020.4.03.6105, 27/07/2021 · 
+
+## Embargos de declaração rejeitados; imposto de importação; exceção tarifária Ex024; multa por descrição incorreta de mercadoria (1)
+-  — ApCiv 5006523-45.2019.4.03.6114, 27/07/2021 · 
+
+## Pena de perdimento; intimação por edital sem tentativa pessoal; nulidade dos atos subsequentes ao auto de infração (1)
+- É inválida a intimação do contribuinte por edital, nos termos do Decreto-Lei 1.455/1976, se não precedida de tentativa de notificação pessoal, por prejudicar o direito de defesa. Remessa necessária não conhecida com base no artigo 496, § 4º, do CPC. — RemNecCiv 5005701-49.2020.4.03.6105, 22/06/2021 · Não conhecido
+
+## Embargos de declaração rejeitados em mandado de segurança sobre interrupção do despacho de reexportação por irregularidade fiscal (1)
+- Os embargos de declaração não servem para rediscutir a causa quando o acórdão tratou expressamente dos pontos suscitados. Na reexportação, a regularidade fiscal da operação é etapa legal do despacho aduaneiro, e não apreensão coercitiva vedada pela Súmula 323/STF.</tese>
+<parameter name="resultado">Embargos rejeitados — ApCiv 5002381-59.2018.4.03.6105, 18/06/2021 ·  · Tema 1.042/STF
+
+## Taxa de utilização do SISCOMEX; majoração por portaria; legalidade tributária (1)
+- A majoração da taxa de utilização do SISCOMEX por portaria viola a legalidade tributária. Admite-se apenas atualização dos valores em percentual não superior aos índices oficiais de correção monetária. — RemNecCiv 5003452-31.2020.4.03.6104, 09/06/2021 · Parcialmente provido
+
+## Embargos de declaração rejeitados. Perdimento de veículo locado por empresa de boa-fé (1)
+-  — ApCiv 5000805-06.2019.4.03.6005, 07/06/2021 · 
+
+## Embargos de declaração rejeitados; perdimento de veículo locado usado em contrabando; boa-fé do proprietário (1)
+- Embargos de declaração não se prestam à rediscussão do mérito quando não há omissão, contradição ou obscuridade. A pena de perdimento do veículo exige análise da boa-fé do proprietário e das circunstâncias do caso, e não pode recair sobre o proprietário que não concorreu para o ilícito praticado por terceiro.</tese>
+<parameter name="resultado">Embargos rejeitados — ApCiv 0010819-91.2015.4.03.6000, 07/06/2021 · 
+
+## Embargos de declaração rejeitados; perdimento de veículo locado; boa-fé da locadora (1)
+-  — ApCiv 5000608-51.2019.4.03.6005, 07/06/2021 · 
+
+## Reexportação irregular com interrupção do despacho aduaneiro até pagamento de multa (1)
+-  — ApCiv 5002060-24.2018.4.03.6105, 11/05/2021 · 
+
+## Reexportação irregular com interrupção do despacho aduaneiro em mandado de segurança (1)
+- A interrupção do despacho de reexportação para regularização é legítima quando a legislação exige o cumprimento do requisito não observado. Não há apreensão coercitiva de bens nem direito líquido e certo violado.</tese>
+<parameter name="resultado">Desprovido — ApCiv 5002381-59.2018.4.03.6105, 11/05/2021 · 
+
+## Regime de exceção tarifária EX024 para máquinas de moldagem de preforma em termoplástico; multa por descrição incorreta de mercadoria (1)
+-  — ApCiv 5006523-45.2019.4.03.6114, 07/05/2021 · 
+
+## Mandado de segurança contra apreensão de numerário ingressado irregularmente no país (1)
+- A via do mandado de segurança não se presta quando a análise exige dilação probatória e a narrativa da inicial não demonstra violação de direito líquido e certo. Extinção sem resolução do mérito por inadequação da via é mais favorável que a denegação de mérito. — ApCiv 5000806-51.2020.4.03.6006, 07/05/2021 · Desprovido

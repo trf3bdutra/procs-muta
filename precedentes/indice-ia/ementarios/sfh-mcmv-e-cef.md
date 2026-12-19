@@ -1,6 +1,41 @@
 # Ementário · SFH, MCMV e CEF
 
-Gerado do índice dos julgados do Relator (747 julgados, 446 assuntos). Teses resumidas pelo modelo a partir da ementa: conferir no inteiro teor antes de citar.
+Gerado do índice dos julgados do Relator (786 julgados, 460 assuntos). Teses resumidas pelo modelo a partir da ementa: conferir no inteiro teor antes de citar.
+
+## Homologação de transação em apelação cível; extinção com resolução do mérito (31)
+- Celebrada transação quanto ao objeto da ação, ela é homologada e o processo é extinto com resolução do mérito, nos termos do artigo 487, III, b, do CPC. O recurso fica prejudicado. — ApCiv 0000825-77.2009.4.03.6120, 23/03/2023 · Prejudicado
+- Havendo transação entre as partes que põe fim à controvérsia, homologa-se o acordo e extingue-se o processo com resolução do mérito, nos termos do artigo 487, III, b, do CPC, ficando prejudicado o recurso. — ApCiv 0000239-19.2009.4.03.6127, 21/03/2023 · Prejudicado
+- A transação firmada pelas partes, com poderes para tanto, é homologada. O processo é extinto com resolução do mérito, nos termos do artigo 487, III, b, do CPC, e o recurso fica prejudicado. — ApCiv 0012682-96.2008.4.03.6107, 24/01/2023 · Prejudicado
+- Celebrada transação pelas partes quanto ao objeto da ação, homologa-se o acordo e extingue-se o processo com resolução do mérito, nos termos do artigo 487, III, b, do CPC, com recurso prejudicado. — ApCiv 0016589-70.2008.4.03.6110, 19/01/2023 · Prejudicado
+- As partes celebraram transação quanto ao objeto da ação, pondo fim à controvérsia. Homologado o acordo, o processo é extinto com resolução do mérito, ficando prejudicado o recurso. — ApCiv 0005752-26.2012.4.03.6106, 16/12/2022 · Prejudicado
+- Celebrada transação quanto ao objeto da ação, o processo é extinto com resolução do mérito, nos termos do art. 487, III, b, do CPC, e o recurso fica prejudicado. — ApCiv 0008431-85.2010.4.03.6100, 28/10/2022 · Prejudicado
+- Celebrada transação quanto ao objeto da ação, ela é homologada e o processo é extinto com resolução do mérito, nos termos do artigo 487, III, b, do CPC. O recurso fica prejudicado. — ApCiv 0000739-51.2009.4.03.6106, 30/09/2022 · Prejudicado
+- Celebrada transação quanto ao objeto da ação, o juízo homologa o acordo e extingue o processo com resolução do mérito, com prejuízo do recurso. Habilitação de sucessores deferida nos termos do artigo 110 do CPC. — ApCiv 0001652-33.2009.4.03.6106, 13/09/2022 · Prejudicado
+- Celebrada transação quanto ao objeto da ação, ela é homologada e o processo é extinto com resolução do mérito, nos termos do artigo 487, III, b, do CPC, ficando prejudicado o recurso. — ApCiv 0000842-16.2009.4.03.6120, 29/06/2022 · Prejudicado
+- Celebrada transação quanto ao objeto da ação, ela é homologada e o processo é extinto com resolução do mérito, nos termos do artigo 487, III, b, do CPC. O recurso fica prejudicado. — ApCiv 0000858-12.2010.4.03.6127, 24/06/2022 · Prejudicado
+- Celebrada transação quanto ao objeto da ação, ela é homologada e o processo é extinto com resolução do mérito, ficando prejudicado o recurso. — ApCiv 0000692-77.2009.4.03.6106, 24/06/2022 · Prejudicado
+- Celebrada transação quanto ao objeto da ação, o juízo homologa o acordo e extingue o processo com resolução do mérito, nos termos do artigo 487, III, b, do CPC. O recurso fica prejudicado. — ApCiv 0010767-70.2008.4.03.6120, 25/05/2022 · Prejudicado
+- Celebrada transação por partes capazes e representadas, com poderes para tanto, e havendo concordância da CEF, a transação é homologada. O processo é extinto com resolução do mérito, nos termos do artigo 487, III, b, do CPC, ficando prejudicado o recurso. — ApCiv 0004617-43.2007.4.03.6109, 23/05/2022 · Prejudicado
+- Celebrada transação pelas partes, pondo fim à controvérsia, a sentença homologa o acordo e extingue o processo com resolução do mérito, nos termos do artigo 487, III, b, do CPC. O recurso fica prejudicado. — ApCiv 0018001-30.2008.4.03.6112, 10/05/2022 · Prejudicado
+- Celebrada transação entre as partes, ela é homologada e o processo é extinto com resolução do mérito, com o recurso prejudicado. Os autos retornam à origem para cumprimento do acordo. — ApCiv 0013456-48.2007.4.03.6112, 09/05/2022 · Prejudicado
+- Celebrada transação quanto ao objeto da ação, ela é homologada e o processo extinto com resolução do mérito, nos termos do artigo 487, III, b, do CPC. O recurso fica prejudicado. — ApCiv 0001275-51.2008.4.03.6121, 09/05/2022 · Prejudicado
+- Celebrada transação quanto ao objeto da ação, ela é homologada e o processo extinto com resolução do mérito, nos termos do art. 487, III, b, do CPC. O recurso fica prejudicado. — ApCiv 0023591-87.2009.4.03.6100, 09/05/2022 · Prejudicado
+- Celebrada transação quanto ao objeto da ação, o juiz homologa o acordo e extingue o processo com resolução do mérito, nos termos do artigo 487, III, b, do CPC. O recurso fica prejudicado. — ApCiv 0001258-46.2011.4.03.6109, 05/05/2022 · Prejudicado
+- Partes celebraram transação quanto ao objeto da ação, pondo fim à controvérsia. Transação homologada e processo extinto com resolução do mérito, nos termos do artigo 487, III, b, do CPC, com recurso prejudicado.</tese>
+<parameter name="resultado">Prejudicado — ApCiv 0008798-53.2008.4.03.6109, 05/05/2022 · 
+- Celebrada transação quanto ao objeto da ação, ela é homologada e o processo é extinto com resolução do mérito, nos termos do artigo 487, III, b, do CPC. O recurso fica prejudicado. — ApCiv 0002652-34.2010.4.03.6106, 05/05/2022 · Prejudicado
+- Celebrada transação pelas partes, com poderes para tanto, o juízo a homologa e extingue o processo com resolução do mérito, nos termos do art. 487, III, b, do CPC. O recurso fica prejudicado. — ApCiv 0014191-47.2008.4.03.6112, 04/05/2022 · Prejudicado
+- Celebrada transação quanto ao objeto da ação, o juiz homologa o acordo e extingue o processo com resolução do mérito, nos termos do artigo 487, III, b, do CPC, ficando prejudicado o recurso. — ApCiv 0012062-44.2009.4.03.6109, 07/03/2022 · Prejudicado
+- Celebrada transação quanto ao objeto da ação, ela é homologada e o processo extinto com resolução do mérito, nos termos do artigo 487, III, b, do CPC. O recurso fica prejudicado. — ApCiv 0001678-45.2007.4.03.6124, 15/09/2021 · Prejudicado
+- Havendo transação entre as partes quanto ao objeto da ação, o processo é extinto com resolução do mérito, nos termos do artigo 487, III, b, do CPC, ficando prejudicado o recurso. — ApCiv 0013832-21.2008.4.03.6105, 15/09/2021 · Prejudicado
+- Celebrada transação pelas partes quanto ao objeto da ação, ela é homologada e o processo é extinto com resolução do mérito, ficando prejudicado o recurso. Os autos retornam à origem para apreciar o cumprimento do acordo.</tese>
+<parameter name="resultado">Prejudicado — ApCiv 0000331-54.2009.4.03.6108, 15/06/2021 · 
+- Celebrada transação quanto ao objeto da ação, ela é homologada e o processo extinto com resolução do mérito, nos termos do artigo 487, III, b, do CPC. O recurso fica prejudicado. — ApCiv 0012764-24.2008.4.03.6109, 09/06/2021 · Prejudicado
+- Celebrada transação quanto ao objeto da ação, ela é homologada e o processo é extinto com resolução do mérito, nos termos do artigo 487, III, b, do CPC. O recurso fica prejudicado. — ApCiv 0002149-45.2008.4.03.6118, 27/05/2021 · Prejudicado
+- Celebrada transação quanto ao objeto da ação, ela é homologada e o processo extinto com resolução do mérito, nos termos do artigo 487, III, b, do CPC. O recurso fica prejudicado. — ApCiv 0000747-37.2009.4.03.6103, 27/05/2021 · Prejudicado
+- Celebrada transação quanto ao objeto da ação, ela é homologada e o processo é extinto com resolução do mérito, nos termos do artigo 487, III, b, do CPC. O recurso fica prejudicado. — ApCiv 0000327-66.2008.4.03.6103, 27/05/2021 · Prejudicado
+- Havendo expressa concordância da parte autora com proposta de acordo formulada no Gabinete da Conciliação, e representação com poderes, a transação é homologada. O processo é extinto com resolução do mérito, nos termos do artigo 487, III, b, do CPC, e o recurso fica prejudicado. — ApCiv 0002242-93.2008.4.03.6122, 16/05/2021 · Prejudicado
+- … e mais 1 julgados.
 
 ## Ação indenizatória por vícios de construção em empreendimento do Minha Casa Minha Vida (28)
 - Descrito o empreendimento e os vícios construtivos comuns às moradias, a especificação de danos por unidade pode ser apurada na instrução. O decurso do tempo e problemas não resolvidos bastam para o interesse de agir, sendo prematura a extinção do processo sem resolução do mérito.</tese>
@@ -51,31 +86,6 @@ Gerado do índice dos julgados do Relator (747 julgados, 446 assuntos). Teses re
 - A inicial que descreve o empreendimento e vícios construtivos comuns às moradias não é inepta, pois a individualização dos danos pode ocorrer na instrução. Em empreendimento entregue há anos, com vícios não resolvidos, há interesse de agir, sendo prematura a extinção sem resolução do mérito. — ApCiv 5001496-21.2022.4.03.6003, 25/10/2023 · Provido
 -  — ApCiv 5000223-07.2022.4.03.6003, 11/10/2023 · 
 
-## Homologação de transação em apelação cível; extinção com resolução do mérito (22)
-- Celebrada transação quanto ao objeto da ação, ela é homologada e o processo é extinto com resolução do mérito, nos termos do artigo 487, III, b, do CPC. O recurso fica prejudicado. — ApCiv 0000825-77.2009.4.03.6120, 23/03/2023 · Prejudicado
-- Havendo transação entre as partes que põe fim à controvérsia, homologa-se o acordo e extingue-se o processo com resolução do mérito, nos termos do artigo 487, III, b, do CPC, ficando prejudicado o recurso. — ApCiv 0000239-19.2009.4.03.6127, 21/03/2023 · Prejudicado
-- A transação firmada pelas partes, com poderes para tanto, é homologada. O processo é extinto com resolução do mérito, nos termos do artigo 487, III, b, do CPC, e o recurso fica prejudicado. — ApCiv 0012682-96.2008.4.03.6107, 24/01/2023 · Prejudicado
-- Celebrada transação pelas partes quanto ao objeto da ação, homologa-se o acordo e extingue-se o processo com resolução do mérito, nos termos do artigo 487, III, b, do CPC, com recurso prejudicado. — ApCiv 0016589-70.2008.4.03.6110, 19/01/2023 · Prejudicado
-- As partes celebraram transação quanto ao objeto da ação, pondo fim à controvérsia. Homologado o acordo, o processo é extinto com resolução do mérito, ficando prejudicado o recurso. — ApCiv 0005752-26.2012.4.03.6106, 16/12/2022 · Prejudicado
-- Celebrada transação quanto ao objeto da ação, o processo é extinto com resolução do mérito, nos termos do art. 487, III, b, do CPC, e o recurso fica prejudicado. — ApCiv 0008431-85.2010.4.03.6100, 28/10/2022 · Prejudicado
-- Celebrada transação quanto ao objeto da ação, ela é homologada e o processo é extinto com resolução do mérito, nos termos do artigo 487, III, b, do CPC. O recurso fica prejudicado. — ApCiv 0000739-51.2009.4.03.6106, 30/09/2022 · Prejudicado
-- Celebrada transação quanto ao objeto da ação, o juízo homologa o acordo e extingue o processo com resolução do mérito, com prejuízo do recurso. Habilitação de sucessores deferida nos termos do artigo 110 do CPC. — ApCiv 0001652-33.2009.4.03.6106, 13/09/2022 · Prejudicado
-- Celebrada transação quanto ao objeto da ação, ela é homologada e o processo é extinto com resolução do mérito, nos termos do artigo 487, III, b, do CPC, ficando prejudicado o recurso. — ApCiv 0000842-16.2009.4.03.6120, 29/06/2022 · Prejudicado
-- Celebrada transação quanto ao objeto da ação, ela é homologada e o processo é extinto com resolução do mérito, nos termos do artigo 487, III, b, do CPC. O recurso fica prejudicado. — ApCiv 0000858-12.2010.4.03.6127, 24/06/2022 · Prejudicado
-- Celebrada transação quanto ao objeto da ação, ela é homologada e o processo é extinto com resolução do mérito, ficando prejudicado o recurso. — ApCiv 0000692-77.2009.4.03.6106, 24/06/2022 · Prejudicado
-- Celebrada transação quanto ao objeto da ação, o juízo homologa o acordo e extingue o processo com resolução do mérito, nos termos do artigo 487, III, b, do CPC. O recurso fica prejudicado. — ApCiv 0010767-70.2008.4.03.6120, 25/05/2022 · Prejudicado
-- Celebrada transação por partes capazes e representadas, com poderes para tanto, e havendo concordância da CEF, a transação é homologada. O processo é extinto com resolução do mérito, nos termos do artigo 487, III, b, do CPC, ficando prejudicado o recurso. — ApCiv 0004617-43.2007.4.03.6109, 23/05/2022 · Prejudicado
-- Celebrada transação pelas partes, pondo fim à controvérsia, a sentença homologa o acordo e extingue o processo com resolução do mérito, nos termos do artigo 487, III, b, do CPC. O recurso fica prejudicado. — ApCiv 0018001-30.2008.4.03.6112, 10/05/2022 · Prejudicado
-- Celebrada transação entre as partes, ela é homologada e o processo é extinto com resolução do mérito, com o recurso prejudicado. Os autos retornam à origem para cumprimento do acordo. — ApCiv 0013456-48.2007.4.03.6112, 09/05/2022 · Prejudicado
-- Celebrada transação quanto ao objeto da ação, ela é homologada e o processo extinto com resolução do mérito, nos termos do artigo 487, III, b, do CPC. O recurso fica prejudicado. — ApCiv 0001275-51.2008.4.03.6121, 09/05/2022 · Prejudicado
-- Celebrada transação quanto ao objeto da ação, ela é homologada e o processo extinto com resolução do mérito, nos termos do art. 487, III, b, do CPC. O recurso fica prejudicado. — ApCiv 0023591-87.2009.4.03.6100, 09/05/2022 · Prejudicado
-- Celebrada transação quanto ao objeto da ação, o juiz homologa o acordo e extingue o processo com resolução do mérito, nos termos do artigo 487, III, b, do CPC. O recurso fica prejudicado. — ApCiv 0001258-46.2011.4.03.6109, 05/05/2022 · Prejudicado
-- Partes celebraram transação quanto ao objeto da ação, pondo fim à controvérsia. Transação homologada e processo extinto com resolução do mérito, nos termos do artigo 487, III, b, do CPC, com recurso prejudicado.</tese>
-<parameter name="resultado">Prejudicado — ApCiv 0008798-53.2008.4.03.6109, 05/05/2022 · 
-- Celebrada transação quanto ao objeto da ação, ela é homologada e o processo é extinto com resolução do mérito, nos termos do artigo 487, III, b, do CPC. O recurso fica prejudicado. — ApCiv 0002652-34.2010.4.03.6106, 05/05/2022 · Prejudicado
-- Celebrada transação pelas partes, com poderes para tanto, o juízo a homologa e extingue o processo com resolução do mérito, nos termos do art. 487, III, b, do CPC. O recurso fica prejudicado. — ApCiv 0014191-47.2008.4.03.6112, 04/05/2022 · Prejudicado
-- Celebrada transação quanto ao objeto da ação, o juiz homologa o acordo e extingue o processo com resolução do mérito, nos termos do artigo 487, III, b, do CPC, ficando prejudicado o recurso. — ApCiv 0012062-44.2009.4.03.6109, 07/03/2022 · Prejudicado
-
 ## Homologação de acordo entre autora e CEF com pagamento em 15 dias úteis (18)
 - Homologada a transação apresentada pela CEF e aceita pela parte autora, com resolução do mérito e recursos prejudicados. A CEF deve comprovar o pagamento em 15 dias. — ApCiv 0010629-60.2008.4.03.6102, 11/12/2023 · Prejudicado
 - Homologada a transação entre as partes, com resolução do mérito e prejuízo dos recursos interpostos. A decisão homologatória vale como alvará judicial, com comprovação do pagamento em 15 dias. — ApCiv 0008030-15.2008.4.03.6114, 06/11/2023 · Prejudicado
@@ -114,6 +124,24 @@ Gerado do índice dos julgados do Relator (747 julgados, 446 assuntos). Teses re
 - Homologada a transação, com resolução do mérito nos termos do art. 487, III, "b", do CPC. Pagamento deve ocorrer em 15 dias úteis a contar da homologação, com comprovação em 15 dias. A decisão vale como alvará judicial. — ApCiv 0009350-81.2009.4.03.6109, 23/05/2022 · Prejudicado
 - Homologada a transação proposta pela CEF e aceita pela parte autora, com resolução do mérito e prejuízo dos recursos interpostos. Pagamento a ser comprovado em 15 dias. — ApCiv 0011186-93.2008.4.03.6119, 13/05/2022 · Prejudicado
 
+## Homologação de transação em apelação cível com extinção do processo (16)
+- Celebrada transação quanto ao objeto da ação, o processo é extinto com resolução do mérito, com homologação do acordo. O recurso fica prejudicado. — ApCiv 0003523-74.2009.4.03.6114, 20/03/2023 · Prejudicado
+- Celebrada transação pelas partes, com poderes para tanto, a transação é homologada e o processo extinto com resolução do mérito, nos termos do artigo 487, III, b, do CPC. O recurso fica prejudicado. — ApCiv 0009509-17.2010.4.03.6100, 26/01/2023 · Prejudicado
+- Celebrada transação entre as partes quanto ao objeto da ação, a transação é homologada e o processo é extinto com resolução do mérito, ficando prejudicado o recurso. — ApCiv 0012495-91.2008.4.03.6106, 13/12/2022 · Prejudicado
+- Celebrada transação que põe fim à controvérsia, homologa-se o acordo e julga-se extinto o processo com resolução do mérito, nos termos do artigo 487, III, b, do CPC, prejudicado o recurso. — ApCiv 0010740-57.2007.4.03.6109, 25/07/2022 · Prejudicado
+-  — ApCiv 0009302-26.2008.4.03.6120, 26/05/2022 · 
+- Celebrada transação quanto ao objeto da ação, homologa-se o acordo e extingue-se o processo com resolução do mérito, com o recurso prejudicado. — ApCiv 0010330-29.2008.4.03.6120, 20/05/2022 · Prejudicado
+- Celebrada transação quanto ao objeto da ação, ela é homologada e o processo é extinto com resolução do mérito, ficando prejudicado o recurso. — ApCiv 0011642-82.2008.4.03.6106, 09/05/2022 · Prejudicado
+- Celebrada transação quanto ao objeto da ação, o processo é extinto com resolução do mérito por homologação do acordo, nos termos do artigo 487, III, b, do Código de Processo Civil. O recurso fica prejudicado. — ApCiv 0008381-37.2007.4.03.6109, 05/05/2022 · Prejudicado
+- Celebrada transação pelas partes, ela é homologada e o processo é extinto com resolução do mérito, nos termos do artigo 487, III, b, do CPC. O recurso fica prejudicado. — ApCiv 0014070-37.2008.4.03.6106, 05/05/2022 · Prejudicado
+- Celebrada transação quanto ao objeto da ação, o juízo a homologa e extingue o processo com resolução do mérito, nos termos do artigo 487, III, b, do CPC, ficando prejudicado o recurso. — ApCiv 0002468-13.2008.4.03.6118, 05/05/2022 · Prejudicado
+- Transação celebrada pelas partes, noticiada nos autos, põe fim à controvérsia. Homologa-se o acordo e extingue-se o processo com resolução do mérito, prejudicado o recurso. — ApCiv 0005279-85.2008.4.03.6104, 07/03/2022 · Prejudicado
+- Celebrada transação quanto ao objeto da ação, o juízo homologa o acordo e extingue o processo com resolução do mérito. O recurso fica prejudicado. — ApCiv 0009414-91.2009.4.03.6109, 07/03/2022 · Prejudicado
+- Celebrada transação quanto ao objeto da ação, homologa-se o acordo e extingue-se o processo com resolução do mérito, com prejuízo do recurso. — ApCiv 0010282-69.2009.4.03.6109, 15/09/2021 · Prejudicado
+- Celebrada transação quanto ao objeto da ação, homologa-se o acordo e extingue-se o processo com resolução do mérito, nos termos do artigo 487, III, b, do CPC. O recurso fica prejudicado. — ApCiv 0002004-59.2008.4.03.6127, 28/05/2021 · Prejudicado
+- Celebrada transação entre as partes, ela é homologada e o processo é extinto com resolução do mérito. O recurso fica prejudicado. — ApCiv 0009496-77.2008.4.03.6103, 27/05/2021 · Prejudicado
+- Havendo concordância expressa das partes com proposta de acordo, representadas e com poderes, a transação é homologada e o processo extinto com resolução do mérito, ficando prejudicado o recurso. — ApCiv 0001646-74.2010.4.03.6111, 27/05/2021 · Prejudicado
+
 ## Homologação de acordo com pagamento pela CEF em 15 dias úteis (14)
 - Homologada a transação entre as partes, com resolução do mérito nos termos do art. 487, III, "b", do CPC. Recursos prejudicados. A CEF deve comprovar o pagamento em 15 dias, e a decisão vale como alvará judicial. — ApCiv 0002257-33.2006.4.03.6122, 27/02/2024 · Prejudicado
 - Homologada a transação com resolução do mérito, prejudicados os recursos interpostos. A CEF deve comprovar o pagamento em 15 dias, e a decisão vale como alvará judicial. — ApCiv 0011437-08.2007.4.03.6100, 06/02/2024 · Prejudicado
@@ -147,20 +175,6 @@ Gerado do índice dos julgados do Relator (747 julgados, 446 assuntos). Teses re
 - Não é inepta a inicial que descreve o empreendimento e vícios construtivos comuns às moradias, podendo a individualização dos danos ocorrer na instrução. O decurso do tempo com problemas não resolvidos configura interesse processual, sendo prematura a extinção sem resolução do mérito. — ApCiv 5000540-39.2021.4.03.6003, 25/10/2023 · Provido
 - Não é inepta a inicial que descreve o empreendimento e vícios construtivos comuns às moradias, podendo a individualização dos danos ser apurada na instrução. O decurso do tempo e problemas não resolvidos configuram interesse de agir, sendo prematura a extinção sem resolução do mérito. — ApCiv 5000632-17.2021.4.03.6003, 25/10/2023 · Provido
 -  — ApCiv 5000684-76.2022.4.03.6003, 11/10/2023 · 
-
-## Homologação de transação em apelação cível com extinção do processo (12)
-- Celebrada transação quanto ao objeto da ação, o processo é extinto com resolução do mérito, com homologação do acordo. O recurso fica prejudicado. — ApCiv 0003523-74.2009.4.03.6114, 20/03/2023 · Prejudicado
-- Celebrada transação pelas partes, com poderes para tanto, a transação é homologada e o processo extinto com resolução do mérito, nos termos do artigo 487, III, b, do CPC. O recurso fica prejudicado. — ApCiv 0009509-17.2010.4.03.6100, 26/01/2023 · Prejudicado
-- Celebrada transação entre as partes quanto ao objeto da ação, a transação é homologada e o processo é extinto com resolução do mérito, ficando prejudicado o recurso. — ApCiv 0012495-91.2008.4.03.6106, 13/12/2022 · Prejudicado
-- Celebrada transação que põe fim à controvérsia, homologa-se o acordo e julga-se extinto o processo com resolução do mérito, nos termos do artigo 487, III, b, do CPC, prejudicado o recurso. — ApCiv 0010740-57.2007.4.03.6109, 25/07/2022 · Prejudicado
--  — ApCiv 0009302-26.2008.4.03.6120, 26/05/2022 · 
-- Celebrada transação quanto ao objeto da ação, homologa-se o acordo e extingue-se o processo com resolução do mérito, com o recurso prejudicado. — ApCiv 0010330-29.2008.4.03.6120, 20/05/2022 · Prejudicado
-- Celebrada transação quanto ao objeto da ação, ela é homologada e o processo é extinto com resolução do mérito, ficando prejudicado o recurso. — ApCiv 0011642-82.2008.4.03.6106, 09/05/2022 · Prejudicado
-- Celebrada transação quanto ao objeto da ação, o processo é extinto com resolução do mérito por homologação do acordo, nos termos do artigo 487, III, b, do Código de Processo Civil. O recurso fica prejudicado. — ApCiv 0008381-37.2007.4.03.6109, 05/05/2022 · Prejudicado
-- Celebrada transação pelas partes, ela é homologada e o processo é extinto com resolução do mérito, nos termos do artigo 487, III, b, do CPC. O recurso fica prejudicado. — ApCiv 0014070-37.2008.4.03.6106, 05/05/2022 · Prejudicado
-- Celebrada transação quanto ao objeto da ação, o juízo a homologa e extingue o processo com resolução do mérito, nos termos do artigo 487, III, b, do CPC, ficando prejudicado o recurso. — ApCiv 0002468-13.2008.4.03.6118, 05/05/2022 · Prejudicado
-- Transação celebrada pelas partes, noticiada nos autos, põe fim à controvérsia. Homologa-se o acordo e extingue-se o processo com resolução do mérito, prejudicado o recurso. — ApCiv 0005279-85.2008.4.03.6104, 07/03/2022 · Prejudicado
-- Celebrada transação quanto ao objeto da ação, o juízo homologa o acordo e extingue o processo com resolução do mérito. O recurso fica prejudicado. — ApCiv 0009414-91.2009.4.03.6109, 07/03/2022 · Prejudicado
 
 ## Homologação de acordo entre CEF e autora; pagamento em 15 dias úteis (11)
 - Homologada a transação entre as partes, com resolução do mérito, prejudicados os recursos interpostos. A decisão homologatória vale como alvará judicial, e a CEF deve comprovar o pagamento em 15 dias. — ApCiv 0002181-38.2008.4.03.6122, 06/02/2024 · Prejudicado
@@ -254,6 +268,14 @@ Gerado do índice dos julgados do Relator (747 julgados, 446 assuntos). Teses re
 - Homologa-se a transação com resolução do mérito, por concordância das partes. O pagamento deve ser comprovado no prazo de 15 dias, e a decisão vale como alvará judicial. — ApCiv 0001627-68.2010.4.03.6111, 21/06/2022 · Prejudicado
 - Homologa-se a transação com resolução do mérito, por reconhecimento da procedência do pedido, prejudicados os recursos. O pagamento deve ser comprovado no prazo fixado, e a decisão vale como alvará judicial. — ApCiv 0001609-47.2010.4.03.6111, 21/06/2022 · Prejudicado
 
+## Homologação de transação entre CEF e autor em apelação (6)
+- As partes celebraram transação quanto ao objeto da ação, o que põe fim à controvérsia. A transação foi homologada, extinguindo-se o processo com resolução do mérito, e o recurso foi declarado prejudicado. — ApCiv 0052367-76.2009.4.03.6301, 31/03/2023 · Prejudicado
+- Havendo transação entre as partes quanto ao objeto da ação, homologa-se o acordo e extingue-se o processo com resolução do mérito, prejudicado o recurso. — ApCiv 0012517-52.2008.4.03.6106, 24/06/2022 · Prejudicado
+- Celebrada transação entre as partes, homologa-se o acordo e extingue-se o processo com resolução do mérito, nos termos do artigo 487, III, b, do CPC. O recurso fica prejudicado. — ApCiv 0002930-94.2008.4.03.6109, 12/05/2022 · Prejudicado
+- Celebrada transação entre as partes, ela é homologada e o processo é extinto com resolução do mérito, ficando prejudicado o recurso interposto. — ApCiv 0005966-87.2007.4.03.6107, 09/05/2022 · Prejudicado
+- Celebrada transação quanto ao objeto da ação, o processo é extinto com resolução do mérito por homologação do acordo, nos termos do artigo 487, III, b, do CPC. O recurso fica prejudicado. — ApCiv 0005044-67.2008.4.03.6121, 04/02/2022 · Prejudicado
+- Celebrada transação quanto ao objeto da ação, homologa-se o acordo e extingue-se o processo com resolução do mérito, com recurso prejudicado. — ApCiv 0000097-77.2011.4.03.6116, 27/05/2021 · Prejudicado
+
 ## Atraso na entrega de imóvel do MCMV-Entidades; lucros cessantes e dano moral (5)
 -  — ApCiv 5000915-60.2023.4.03.6006, 07/12/2026 ·  · Tema 996/STJ, Tema 971/STJ
 -  — ApCiv 5000910-38.2023.4.03.6006, 07/12/2026 ·  · Tema 996/STJ, Tema 971/STJ
@@ -289,19 +311,19 @@ Gerado do índice dos julgados do Relator (747 julgados, 446 assuntos). Teses re
 - Homologada a transação, com resolução do mérito nos termos do art. 487, III, "b", do CPC. Recurso prejudicado. Decisão homologatória válida como alvará judicial. — ApCiv 0002064-59.2008.4.03.6118, 05/07/2022 · Prejudicado
 - Homologada a transação com concordância da parte autora. Pagamento em 15 dias úteis, com comprovação no prazo de 15 dias. Recursos prejudicados. — ApCiv 0011720-67.2008.4.03.6109, 20/04/2022 · Prejudicado
 
-## Homologação de transação entre CEF e autor em apelação (5)
-- As partes celebraram transação quanto ao objeto da ação, o que põe fim à controvérsia. A transação foi homologada, extinguindo-se o processo com resolução do mérito, e o recurso foi declarado prejudicado. — ApCiv 0052367-76.2009.4.03.6301, 31/03/2023 · Prejudicado
-- Havendo transação entre as partes quanto ao objeto da ação, homologa-se o acordo e extingue-se o processo com resolução do mérito, prejudicado o recurso. — ApCiv 0012517-52.2008.4.03.6106, 24/06/2022 · Prejudicado
-- Celebrada transação entre as partes, homologa-se o acordo e extingue-se o processo com resolução do mérito, nos termos do artigo 487, III, b, do CPC. O recurso fica prejudicado. — ApCiv 0002930-94.2008.4.03.6109, 12/05/2022 · Prejudicado
-- Celebrada transação entre as partes, ela é homologada e o processo é extinto com resolução do mérito, ficando prejudicado o recurso interposto. — ApCiv 0005966-87.2007.4.03.6107, 09/05/2022 · Prejudicado
-- Celebrada transação quanto ao objeto da ação, o processo é extinto com resolução do mérito por homologação do acordo, nos termos do artigo 487, III, b, do CPC. O recurso fica prejudicado. — ApCiv 0005044-67.2008.4.03.6121, 04/02/2022 · Prejudicado
-
 ## Homologação de acordo sobre expurgos inflacionários da poupança (5)
 - Homologada a transação extrajudicial confirmada pela parte autora, com resolução do mérito nos termos do art. 487, III, "b", do CPC. Recursos pendentes ficam prejudicados. — ApCiv 0004596-27.2008.4.03.6111, 19/07/2022 · Prejudicado
 - Homologa-se a transação extrajudicial confirmada pela parte autora, com resolução do mérito nos termos do art. 487, III, "b", do CPC. Recurso interposto fica prejudicado. — ApCiv 0000002-85.2009.4.03.6126, 18/07/2022 · Prejudicado
 - Havendo acordo extrajudicial confirmado pela parte autora, homologa-se a transação e resolve-se o mérito, com prejuízo dos recursos interpostos. — ApCiv 0009143-10.2008.4.03.6112, 18/07/2022 · Prejudicado
 - Celebrado acordo extrajudicial com a CEF sobre expurgos da poupança, a transação é homologada e o mérito resolvido, com prejudicialidade do recurso. A parte autora, intimada, não se manifestou sobre sua adesão. — ApCiv 0000405-95.2010.4.03.6004, 27/06/2022 · Prejudicado
 - Homologa-se a transação extrajudicial sobre expurgos inflacionários da poupança, com resolução do mérito e prejudicados os recursos interpostos. A parte autora, intimada, não se manifestou sobre a adesão. — ApCiv 0002694-75.2009.4.03.6120, 23/05/2022 · Prejudicado
+
+## Homologação de transação em apelação cível (5)
+- Celebrada transação pelas partes, homologa-se o acordo e extingue-se o processo com resolução do mérito, nos termos do artigo 487, III, b, do CPC. Recurso prejudicado. — ApCiv 0002163-38.2008.4.03.6115, 26/05/2022 · Prejudicado
+- Celebrada transação pelas partes quanto ao objeto da ação, ela é homologada e o processo é extinto com resolução do mérito, nos termos do artigo 487, III, b, do CPC, ficando prejudicado o recurso. — ApCiv 0001797-89.2010.4.03.6127, 11/05/2022 · Prejudicado
+- Celebrada transação entre as partes, homologa-se o acordo e extingue-se o processo com resolução do mérito, nos termos do artigo 487, III, b, do CPC. O recurso fica prejudicado. — ApCiv 0012156-26.2008.4.03.6109, 06/05/2022 · Prejudicado
+- Celebrada transação quanto ao objeto da ação, ela é homologada e o processo é extinto com resolução do mérito, nos termos do artigo 487, III, b, do CPC. O recurso fica prejudicado. — ApCiv 0005376-16.2007.4.03.6106, 05/05/2022 · Prejudicado
+-  — ApCiv 0001934-71.2010.4.03.6127, 27/05/2021 · 
 
 ## Agravo de instrumento contra decisão que defere perícia técnica em ação de vícios construtivos em imóvel do MCMV (4)
 - Não cabe agravo de instrumento contra decisão que defere perícia técnica, por não constar do rol do artigo 1.015 do CPC e por inexistir urgência ou risco de inutilidade do julgamento na apelação. Demais alegações desprovidas. — AI 5028334-26.2026.4.03.0000, 24/09/2026 · Não conhecido · Tema 988/STJ
@@ -365,17 +387,17 @@ Gerado do índice dos julgados do Relator (747 julgados, 446 assuntos). Teses re
 - Homologada a transação apresentada pela CEF e aceita pela parte autora, com resolução do mérito. Pagamento em 15 dias úteis, com comprovação no prazo de 15 dias. Recursos prejudicados. — ApCiv 0001093-82.2009.4.03.6104, 27/04/2022 · Prejudicado
 - Homologada a transação apresentada pela CEF e aceita pela parte autora, com extinção do processo com resolução do mérito. Recurso prejudicado. Pagamento em 15 dias úteis, com comprovação nos autos. — ApCiv 0002171-91.2008.4.03.6122, 20/04/2022 · Prejudicado
 
-## Homologação de transação em apelação cível (4)
-- Celebrada transação pelas partes, homologa-se o acordo e extingue-se o processo com resolução do mérito, nos termos do artigo 487, III, b, do CPC. Recurso prejudicado. — ApCiv 0002163-38.2008.4.03.6115, 26/05/2022 · Prejudicado
-- Celebrada transação pelas partes quanto ao objeto da ação, ela é homologada e o processo é extinto com resolução do mérito, nos termos do artigo 487, III, b, do CPC, ficando prejudicado o recurso. — ApCiv 0001797-89.2010.4.03.6127, 11/05/2022 · Prejudicado
-- Celebrada transação entre as partes, homologa-se o acordo e extingue-se o processo com resolução do mérito, nos termos do artigo 487, III, b, do CPC. O recurso fica prejudicado. — ApCiv 0012156-26.2008.4.03.6109, 06/05/2022 · Prejudicado
-- Celebrada transação quanto ao objeto da ação, ela é homologada e o processo é extinto com resolução do mérito, nos termos do artigo 487, III, b, do CPC. O recurso fica prejudicado. — ApCiv 0005376-16.2007.4.03.6106, 05/05/2022 · Prejudicado
-
 ## Homologação de transação entre CEF e autores; extinção com resolução do mérito (4)
 - Celebrada transação quanto ao objeto da ação, ela é homologada e o processo extinto com resolução do mérito. O recurso fica prejudicado. — ApCiv 0002579-56.2010.4.03.6108, 06/05/2022 · Prejudicado
 - Celebrada transação quanto ao objeto da ação, ela é homologada e o processo extinto com resolução do mérito, nos termos do art. 487, III, b, do CPC. O recurso fica prejudicado. — ApCiv 0001299-59.2006.4.03.6118, 05/05/2022 · Prejudicado
 - Havendo transação entre as partes sobre o objeto da ação, ela é homologada e o processo é extinto com resolução do mérito, ficando prejudicado o recurso. — ApCiv 0001710-07.2008.4.03.6127, 05/05/2022 · Prejudicado
 - Celebrada transação entre as partes que põe fim à controvérsia, homologa-se o acordo e julga-se extinto o processo com resolução do mérito, prejudicado o recurso. — ApCiv 0000883-25.2010.4.03.6127, 05/05/2022 · Prejudicado
+
+## Homologação de transação entre CEF e autores em apelação (4)
+- Celebrada transação quanto ao objeto da ação, o processo é extinto com resolução do mérito, com homologação do acordo, nos termos do artigo 487, III, b, do CPC. O recurso fica prejudicado. — ApCiv 0012695-89.2008.4.03.6109, 04/02/2022 · Prejudicado
+- Celebrada transação quanto ao objeto da ação, ela é homologada e o processo é extinto com resolução do mérito. O recurso fica prejudicado. — ApCiv 0010375-35.2009.4.03.6108, 15/09/2021 · Prejudicado
+- Celebrada transação pelas partes, cabe homologá-la e extinguir o processo com resolução do mérito, nos termos do artigo 487, III, b, do CPC. O recurso fica prejudicado. — ApCiv 0010318-15.2008.4.03.6120, 12/05/2021 · Prejudicado
+- Celebrada transação entre as partes, homologa-se o acordo e extingue-se o processo com resolução do mérito, nos termos do artigo 487, III, b, do CPC. O recurso fica prejudicado. — ApCiv 0000027-19.2009.4.03.6120, 12/05/2021 · Prejudicado
 
 ## Ação indenizatória por vícios de construção em imóvel do MCMV; embargos de declaração rejeitados (3)
 - Embargos de declaração não se prestam à rediscussão de matéria decidida, mesmo quando se alega error in judicando. O acórdão que enfrentou os pontos essenciais, com fundamentação suficiente, não apresenta vício sanável na via eleita. — ApCiv 5001464-55.2018.4.03.6003, 29/02/2024 · Embargos rejeitados
@@ -423,10 +445,20 @@ Gerado do índice dos julgados do Relator (747 julgados, 446 assuntos). Teses re
 - A transação proposta pela CEF e aceita pela parte autora foi homologada, com resolução do mérito nos termos do art. 487, III, "b", do CPC. Os recursos foram considerados prejudicados. A decisão homologatória vale como alvará judicial. — ApCiv 0001388-50.2008.4.03.6106, 02/06/2022 · Prejudicado
 - Homologada a transação apresentada pela CEF e aceita pela parte autora, com pagamento em quinze dias úteis, resolvido o mérito nos termos do art. 487, III, "b", do CPC. Recursos prejudicados. — ApCiv 0005614-48.2010.4.03.6100, 21/03/2022 · Prejudicado
 
+## Transação homologada em apelação cível; extinção com resolução do mérito (3)
+- Celebrada transação pelas partes, ela é homologada e o processo é extinto com resolução do mérito, nos termos do artigo 487, III, b, do CPC. O recurso interposto fica prejudicado. — ApCiv 0010933-05.2008.4.03.6120, 25/05/2022 · Prejudicado
+- Celebrada transação quanto ao objeto da ação, ela é homologada e o processo extinto com resolução do mérito, nos termos do artigo 487, III, b, do CPC. O recurso fica prejudicado. — ApCiv 0010726-09.2008.4.03.6119, 07/03/2022 · Prejudicado
+- Celebrada transação quanto ao objeto da ação, ela é homologada e o processo é extinto com resolução do mérito, ficando prejudicado o recurso. — ApCiv 0007392-31.2007.4.03.6109, 17/08/2021 · Prejudicado
+
 ## Homologação de transação em apelação cível da CEF (3)
 - Celebrada transação quanto ao objeto da ação, ela é homologada e o processo é extinto com resolução do mérito, nos termos do artigo 487, III, b, do CPC. O recurso fica prejudicado. — ApCiv 0018311-36.2008.4.03.6112, 10/05/2022 · Prejudicado
 - Celebrada transação quanto ao objeto da ação, homologa-se o acordo e julga-se extinto o processo com resolução do mérito, nos termos do artigo 487, III, b, do CPC, prejudicado o recurso. — ApCiv 0000537-07.2011.4.03.6138, 06/05/2022 · Prejudicado
 - Celebrada transação pelas partes, homologa-se o acordo e extingue-se o processo com resolução do mérito, com recurso prejudicado. A decisão baseou-se no artigo 487, III, b, do CPC. — ApCiv 0007497-56.2008.4.03.6114, 05/05/2022 · Prejudicado
+
+## Homologação de transação entre autora e CEF; extinção com resolução do mérito (3)
+- Celebrada transação entre as partes, o acordo é homologado e o processo é extinto com resolução do mérito, nos termos do artigo 487, III, b, do CPC. O recurso fica prejudicado. — ApCiv 0014954-48.2008.4.03.6112, 17/02/2022 · Prejudicado
+- Havendo concordância expressa da parte com proposta de acordo, celebrada com poderes, a transação é homologada e o processo extinto com resolução do mérito, nos termos do artigo 487, III, b, do CPC. O recurso fica prejudicado. — ApCiv 0010329-80.2008.4.03.6108, 16/05/2021 · Prejudicado
+- Celebrada transação por partes representadas e com poderes, ela é homologada e o processo é extinto com resolução do mérito, nos termos do artigo 487, III, b, do CPC. O recurso fica prejudicado. — ApCiv 0003447-79.2007.4.03.6127, 12/05/2021 · Prejudicado
 
 ## Atraso na entrega de imóvel do MCMV-Entidades; legitimidade da CEF; lucros cessantes e dano moral (2)
 -  — ApCiv 5000895-81.2023.4.03.6002, 07/12/2026 ·  · Tema 996/STJ
@@ -567,17 +599,29 @@ Gerado do índice dos julgados do Relator (747 julgados, 446 assuntos). Teses re
 - Celebrada transação quanto ao objeto da ação, ela é homologada e o processo é extinto com resolução do mérito, nos termos do artigo 487, III, b, do CPC, com prejuízo do recurso. — ApCiv 0004163-48.2007.4.03.6114, 27/05/2022 · Prejudicado
 - Celebrada transação quanto ao objeto da ação, ela é homologada e o processo extinto com resolução do mérito, nos termos do artigo 487, III, b, do CPC. Honorários devidos à entidade indicada no acordo, sem depósito na conta do patrono da parte autora. — ApCiv 0012777-48.2007.4.03.6112, 18/05/2022 · Prejudicado
 
+## Homologação de transação entre CEF e parte autora; extinção do processo (2)
+- Celebrada transação entre as partes quanto ao objeto da ação, ela é homologada e o processo é extinto com resolução do mérito, ficando prejudicado o recurso interposto. — ApCiv 0009510-10.2008.4.03.6120, 26/05/2022 · Prejudicado
+- Celebrada transação entre as partes e não havendo impugnação da parte credora, a transação é homologada. O processo é extinto com resolução do mérito, nos termos do artigo 487, III, b, do CPC, e o recurso fica prejudicado. — ApCiv 0000344-59.2009.4.03.6106, 27/05/2021 · Prejudicado
+
 ## Homologação de transação em apelação cível, extinção com resolução do mérito (2)
 - Celebrada transação quanto ao objeto da ação, ela é homologada e o processo é extinto com resolução do mérito, nos termos do artigo 487, III, b, do CPC. O recurso fica prejudicado. — ApCiv 0010891-53.2008.4.03.6120, 25/05/2022 · Prejudicado
 - Celebrada transação quanto ao objeto da ação, ela é homologada e o processo é extinto com resolução do mérito, nos termos do artigo 487, III, b, do CPC. O recurso interposto fica prejudicado. — ApCiv 0001760-62.2010.4.03.6127, 10/05/2022 · Prejudicado
 
-## Transação homologada em apelação cível; extinção com resolução do mérito (2)
-- Celebrada transação pelas partes, ela é homologada e o processo é extinto com resolução do mérito, nos termos do artigo 487, III, b, do CPC. O recurso interposto fica prejudicado. — ApCiv 0010933-05.2008.4.03.6120, 25/05/2022 · Prejudicado
-- Celebrada transação quanto ao objeto da ação, ela é homologada e o processo extinto com resolução do mérito, nos termos do artigo 487, III, b, do CPC. O recurso fica prejudicado. — ApCiv 0010726-09.2008.4.03.6119, 07/03/2022 · Prejudicado
+## Homologação de transação em apelação; extinção com resolução do mérito (2)
+- Celebrada transação quanto ao objeto da ação, ela é homologada e o processo é extinto com resolução do mérito, ficando prejudicado o recurso interposto. — ApCiv 0010839-57.2008.4.03.6120, 18/05/2022 · Prejudicado
+- Havendo transação entre as partes, devidamente representadas, o juízo homologa o acordo e extingue o processo com resolução do mérito, com prejuízo do recurso. Os autos retornam à origem para cumprimento do acordo. — ApCiv 0017183-78.2008.4.03.6112, 14/06/2021 · Prejudicado
+
+## Homologação de acordo em apelação; extinção com resolução do mérito (2)
+- Partes capazes e com poderes celebraram transação sobre o objeto da ação. Homologada a transação, o processo é extinto com resolução do mérito, com recurso prejudicado. — ApCiv 0007275-04.2011.4.03.6108, 11/05/2022 · Prejudicado
+- Havendo concordância expressa da parte com proposta de acordo formulada no Gabinete de Conciliação, e partes capazes e com poderes, a transação é homologada. Extingue-se o processo com resolução do mérito, com recurso prejudicado. — ApCiv 0002226-42.2008.4.03.6122, 16/05/2021 · Prejudicado
 
 ## Homologação de transação em apelação cível com CEF (2)
 - Celebrada transação quanto ao objeto da ação, o processo é extinto com resolução do mérito, nos termos do art. 487, III, b, do CPC, com prejuízo do recurso. — ApCiv 0002043-42.2010.4.03.6109, 10/05/2022 · Prejudicado
 - Celebrada transação entre as partes quanto ao objeto da ação, homologa-se o acordo e extingue-se o processo com resolução do mérito, nos termos do artigo 487, III, b, do CPC, prejudicado o recurso. — ApCiv 0000971-54.2009.4.03.6109, 06/05/2022 · Prejudicado
+
+## Homologação de transação entre CEF e autora em apelação (2)
+- Transação celebrada pelas partes, com poderes para tanto, pôs fim à controvérsia. Homologado o acordo, o processo é extinto com resolução do mérito e o recurso fica prejudicado. — ApCiv 0012133-80.2008.4.03.6109, 15/09/2021 · Prejudicado
+- Celebrada transação quanto ao objeto da ação, homologa-se o acordo e extingue-se o processo com resolução do mérito, prejudicado o recurso. Não há tese jurídica de mérito fixada. — ApCiv 0015367-61.2008.4.03.6112, 15/09/2021 · Prejudicado
 
 ## Alienação fiduciária de imóvel; consolidação da propriedade; tutela de urgência para suspender expropriação (1)
 - A tutela provisória de urgência exige probabilidade do direito e perigo de dano cumulativamente, nos termos do artigo 300 do CPC; a ausência de um dos requisitos basta para o indeferimento. Recurso negado monocraticamente por estar em consonância com jurisprudência do STJ. — AI 5016428-39.2026.4.03.0000, 08/12/2026 · Desprovido
@@ -1670,17 +1714,11 @@ Gerado do índice dos julgados do Relator (747 julgados, 446 assuntos). Teses re
 ## Transação homologada entre CEF e autor; recurso prejudicado (1)
 - Celebrada transação pelas partes que põe fim à controvérsia, homologa-se o acordo e extingue-se o processo com resolução do mérito, nos termos do art. 487, III, b, do CPC. Recurso fica prejudicado. — ApCiv 0000251-02.2009.4.03.6105, 27/05/2022 · Prejudicado
 
-## Homologação de transação entre CEF e parte autora; extinção do processo (1)
-- Celebrada transação entre as partes quanto ao objeto da ação, ela é homologada e o processo é extinto com resolução do mérito, ficando prejudicado o recurso interposto. — ApCiv 0009510-10.2008.4.03.6120, 26/05/2022 · Prejudicado
-
 ## Homologação de transação parcial em apelação contra a CEF (1)
 - Havendo transação celebrada por partes representadas e com poderes, o acordo é homologado e o processo é parcialmente extinto com resolução do mérito, nos termos do art. 487, III, b, do CPC. O recurso fica prejudicado quanto aos autores que transacionaram. — ApCiv 0000339-71.2009.4.03.6127, 24/05/2022 · Prejudicado
 
 ## Homologação de transação entre parte autora e CEF; extinção com resolução do mérito (1)
 - Celebrada transação entre as partes quanto ao objeto da ação, ela é homologada e o processo é extinto com resolução do mérito, nos termos do artigo 487, III, b, do CPC. O recurso fica prejudicado. — ApCiv 0005422-05.2008.4.03.6127, 20/05/2022 · Prejudicado
-
-## Homologação de transação em apelação; extinção com resolução do mérito (1)
-- Celebrada transação quanto ao objeto da ação, ela é homologada e o processo é extinto com resolução do mérito, ficando prejudicado o recurso interposto. — ApCiv 0010839-57.2008.4.03.6120, 18/05/2022 · Prejudicado
 
 ## Homologação de transação entre CEF e parte autora (1)
 - Celebrada transação entre as partes quanto ao objeto da ação, ela é homologada e o processo extinto com resolução do mérito, ficando prejudicado o recurso. Também se defere a habilitação de sucessores.</tese>
@@ -1694,9 +1732,6 @@ Gerado do índice dos julgados do Relator (747 julgados, 446 assuntos). Teses re
 
 ## Transação homologada entre partes; extinção do processo com resolução do mérito (1)
 - Celebrada transação quanto ao objeto da ação, ela é homologada e o processo é extinto com resolução do mérito, nos termos do artigo 487, III, b, do CPC. Recurso prejudicado. — ApCiv 0007823-56.2007.4.03.6112, 11/05/2022 · Prejudicado
-
-## Homologação de acordo em apelação; extinção com resolução do mérito (1)
-- Partes capazes e com poderes celebraram transação sobre o objeto da ação. Homologada a transação, o processo é extinto com resolução do mérito, com recurso prejudicado. — ApCiv 0007275-04.2011.4.03.6108, 11/05/2022 · Prejudicado
 
 ## Homologação de acordo entre autora e CEF, extinção com resolução do mérito (1)
 - Havendo concordância expressa da parte autora com proposta de acordo da CEF, e partes representadas com poderes, a transação é homologada. O processo é extinto com resolução do mérito, nos termos do artigo 487, III, b, do CPC, ficando prejudicado o recurso. — ApCiv 0018055-93.2008.4.03.6112, 11/05/2022 · Prejudicado
@@ -1731,8 +1766,42 @@ Gerado do índice dos julgados do Relator (747 julgados, 446 assuntos). Teses re
 ## Transação homologada em apelação; extinção do processo com resolução do mérito (1)
 - Celebrada transação pelas partes, devidamente representadas, o juízo homologa o acordo e extingue o processo com resolução do mérito, nos termos do artigo 487, III, b, do CPC. O recurso fica prejudicado. — ApCiv 0004620-55.2008.4.03.6111, 12/04/2022 · Prejudicado
 
-## Homologação de transação entre autora e CEF; extinção com resolução do mérito (1)
-- Celebrada transação entre as partes, o acordo é homologado e o processo é extinto com resolução do mérito, nos termos do artigo 487, III, b, do CPC. O recurso fica prejudicado. — ApCiv 0014954-48.2008.4.03.6112, 17/02/2022 · Prejudicado
+## Homologação de transação entre CEF e autores (1)
+- Celebrada transação pelas partes, com poderes para tanto, o acordo é homologado e o processo é extinto com resolução do mérito, nos termos do artigo 487, III, b, do CPC. O recurso fica prejudicado. — ApCiv 0004747-60.2008.4.03.6121, 06/10/2021 · Prejudicado
 
-## Homologação de transação entre CEF e autores em apelação (1)
-- Celebrada transação quanto ao objeto da ação, o processo é extinto com resolução do mérito, com homologação do acordo, nos termos do artigo 487, III, b, do CPC. O recurso fica prejudicado. — ApCiv 0012695-89.2008.4.03.6109, 04/02/2022 · Prejudicado
+## Homologação de transação entre CEF e autor, extinção com resolução do mérito (1)
+- Celebrada transação quanto ao objeto da ação, ela é homologada e o processo extinto com resolução do mérito, nos termos do artigo 487, III, b, do CPC. O recurso fica prejudicado e os autos retornam à origem para acompanhar o cumprimento do acordo.</tese>
+<parameter name="resultado">Prejudicado — ApCiv 0001866-24.2010.4.03.6127, 15/09/2021 · 
+
+## Transação entre CEF e autores homologada em apelação (1)
+- Celebrada transação quanto ao objeto da ação, ela é homologada e o processo extinto com resolução do mérito, com recurso prejudicado. — ApCiv 0000292-21.2009.4.03.6120, 09/09/2021 · Prejudicado
+
+## Homologação de transação entre CEF e particular em apelação (1)
+- Celebrada transação quanto ao objeto da ação, ela é homologada e o processo extinto com resolução do mérito, nos termos do artigo 487, III, b, do CPC. O recurso fica prejudicado e os autos retornam à origem para cumprimento do acordo. — ApCiv 0002134-82.2008.4.03.6116, 14/06/2021 · Prejudicado
+
+## Homologação de transação entre CEF e parte; extinção do processo (1)
+- Celebrada transação pelas partes, com poderes para tanto, o juiz homologa o acordo e extingue o processo com resolução do mérito, nos termos do artigo 487, III, b, do CPC. O recurso fica prejudicado e os autos retornam à origem para cumprimento do acordo. — ApCiv 0000841-14.2007.4.03.6116, 14/06/2021 · Prejudicado
+
+## Homologação de transação entre CEF e autor; extinção do processo (1)
+- Celebrada transação quanto ao objeto da ação, ela é homologada e o processo é extinto com resolução do mérito, ficando prejudicado o recurso interposto. — ApCiv 0002367-73.2008.4.03.6118, 09/06/2021 · Prejudicado
+
+## Homologação de transação em apelação cível; extinção do processo (1)
+- Celebrada transação quanto ao objeto da ação, o processo é extinto com resolução do mérito, nos termos do artigo 487, III, b, do CPC, e o recurso fica prejudicado. — ApCiv 0002685-32.2007.4.03.6105, 27/05/2021 · Prejudicado
+
+## Homologação de transação entre CEF e mutuários; extinção com resolução do mérito (1)
+- Transação celebrada pelas partes, comunicada por petições conjuntas, põe fim à controvérsia. Homologa-se o acordo e extingue-se o processo com resolução do mérito, nos termos do artigo 487, III, b, do CPC, prejudicado o recurso. — ApCiv 0001617-71.2008.4.03.6118, 27/05/2021 · Prejudicado
+
+## Transação homologada entre CEF e autora; extinção com resolução do mérito (1)
+- Celebrada transação quanto ao objeto da ação, ela é homologada e o processo extinto com resolução do mérito, com o recurso prejudicado. — ApCiv 0001886-15.2010.4.03.6127, 27/05/2021 · Prejudicado
+
+## Homologação de transação entre CEF e autor (1)
+- Celebrada transação pelas partes, homologa-se o acordo e extingue-se o processo com resolução do mérito. O recurso interposto fica prejudicado. — ApCiv 0009205-77.2008.4.03.6103, 27/05/2021 · Prejudicado
+
+## Homologação de transação entre CEF e autor; extinção com resolução de mérito (1)
+- Celebrada transação quanto ao objeto da ação, ela é homologada e o processo é extinto com resolução de mérito, nos termos do art. 487, III, b, do CPC. O recurso fica prejudicado. — ApCiv 0009355-06.2009.4.03.6109, 27/05/2021 · Prejudicado
+
+## Homologação de transação entre CEF e autor com extinção do processo (1)
+- Havendo transação entre as partes, ela é homologada e o processo é extinto com resolução do mérito, ficando prejudicado o recurso. Os termos da transação não constam do texto. — ApCiv 0001873-73.2010.4.03.6108, 27/05/2021 · Prejudicado
+
+## Homologação de acordo em apelação cível; extinção com resolução do mérito (1)
+- Havendo concordância expressa da parte autora com proposta de acordo formulada pela CEF no Gabinete da Conciliação, e poderes para transigir, a transação é homologada. Processo extinto com resolução do mérito, com recurso prejudicado. — ApCiv 0006557-75.2009.4.03.6108, 12/05/2021 · Prejudicado

@@ -1,6 +1,6 @@
 # Ementário · Saúde
 
-Gerado do índice dos julgados do Relator (87 julgados, 87 assuntos). Teses resumidas pelo modelo a partir da ementa: conferir no inteiro teor antes de citar.
+Gerado do índice dos julgados do Relator (121 julgados, 121 assuntos). Teses resumidas pelo modelo a partir da ementa: conferir no inteiro teor antes de citar.
 
 ## Atraso na entrega de imóvel do Minha Casa Minha Vida-Entidades; lucros cessantes e dano moral (1)
 - Dificuldades na execução da obra constituem fortuito interno e não excluem a responsabilidade pelo descumprimento do prazo de entrega. O prejuízo do adquirente é presumido e atraso considerável em moradia de baixa renda gera dano moral indenizável. — ApCiv 5000908-68.2023.4.03.6006, 07/12/2026 · Parcialmente provido · Tema 996/STJ, Tema 971/STJ
@@ -291,3 +291,114 @@ Gerado do índice dos julgados do Relator (87 julgados, 87 assuntos). Teses resu
 ## Fornecimento de insulina detemir por paciente diabética hipossuficiente (1)
 - O fornecimento de medicamento fora do SUS exige laudo fundamentado que demonstre a imprescindibilidade do fármaco e a ineficácia dos disponíveis, além da incapacidade financeira e do registro na Anvisa. Não comprovados os requisitos, o pedido é indeferido, sem prejuízo de nova demanda com provas adequadas.</tese>
 <parameter name="resultado">Desprovido — ApCiv 0001073-37.2008.4.03.6004, 07/02/2022 ·  · Tema 106/STJ
+
+## Fornecimento de medicamento não incorporado ao SUS; doença por depósito de IgG4; Rituximabe (1)
+- A concessão de medicamento não incorporado ao SUS exige laudo médico que comprove sua imprescindibilidade e a ineficácia dos fármacos fornecidos pelo SUS, incapacidade financeira do paciente e registro na ANVISA. Presentes esses requisitos, o fornecimento deve ser mantido.</tese>
+<parameter name="resultado">Desprovido — ApCiv 5015642-72.2019.4.03.6100, 19/12/2021 · 
+
+## Multa ANS por falta de cobertura assistencial; termo inicial de juros e correção (1)
+-  — ApCiv 5014123-96.2018.4.03.6100, 17/12/2021 · 
+
+## Embargos de declaração rejeitados; reajuste por faixa etária em plano de saúde sem índice contratual (1)
+-  — ApCiv 0002620-94.2017.4.03.6102, 12/11/2021 ·  · Tema 1.568/STJ
+
+## Ressarcimento ao SUS por operadora de plano de saúde; custo operacional; ação coletiva de sindicato (1)
+- O ressarcimento ao SUS é devido independentemente da modalidade contratual, pois se vincula ao efetivo atendimento com recursos públicos. A sentença em ação coletiva de sindicato alcança apenas os substituídos com domicílio nos limites territoriais do órgão prolator, na data do ajuizamento.</tese>
+<parameter name="resultado">Desprovido — ApCiv 5000290-41.2020.4.03.6132, 12/11/2021 ·  · Tema 345/STF
+
+## Ressarcimento ao SUS por operadora de plano de saúde; prescrição quinquenal; embargos rejeitados (1)
+-  — ApCiv 5026007-25.2018.4.03.6100, 12/11/2021 · 
+
+## Fornecimento de canabidiol não registrado na ANVISA; embargos de declaração rejeitados (1)
+- Medicamento não registrado pode ser fornecido pelo Estado quando a ANVISA admite sua importação para uso próprio e o paciente é hipossuficiente. A forma de cumprimento e a marca prescrita já estão definidas na decisão embargada, não havendo vício a sanar. — AI 5020375-77.2021.4.03.0000, 14/10/2021 · Embargos rejeitados
+
+## Embargos de declaração rejeitados; ressarcimento ao SUS por operadora de plano de saúde e cessão de carteira (1)
+-  — ApCiv 0017508-30.2015.4.03.6105, 13/10/2021 · 
+
+## Fornecimento de medicamento após falecimento do autor; extinção sem resolução de mérito (1)
+- A multa por descumprimento de tutela não é transmissível aos herdeiros, por ser obrigação personalíssima. Os réus que resistiram administrativamente e judicialmente à pretensão respondem pela sucumbência, mesmo com a morte do autor, com honorários fixados em 10% do valor atualizado da causa.</tese>
+<parameter name="resultado">Parcialmente provido — ApCiv 5006791-10.2020.4.03.6100, 13/10/2021 · 
+
+## Fornecimento de medicamento Spinraza (nusinersena) para AME tipo II (1)
+-  — ApCiv 5012785-24.2017.4.03.6100, 13/10/2021 ·  · Tema 106/STJ
+
+## Embargos de declaração rejeitados; fornecimento de medicamento (alfaglicosidase); responsabilidade solidária e honorários (1)
+- Embargos de declaração não servem para rediscutir o mérito. Inexistindo omissão, o acórdão que reconhece responsabilidade solidária dos entes do SUS e aplica honorários por equidade é mantido. — ApelRemNec 5005678-32.2018.4.03.6119, 09/09/2021 · Embargos rejeitados · Tema 106/STJ
+
+## Multa da ANS por condicionar exclusão de beneficiário ao pagamento de multa rescisória (1)
+- Condicionar a exclusão de beneficiário ao pagamento de multa configura infração que prevê sanção pecuniária fixa, sem alternativa de advertência. Não se comprovou reparação voluntária e eficaz nem reparação posterior, e a atenuante não foi pedida na inicial. — ApCiv 5001458-56.2020.4.03.6107, 09/09/2021 · Desprovido
+
+## Fornecimento de medicamento nusinersena (Spinraza) para atrofia muscular espinhal; necessidade de perícia (1)
+-  — ApCiv 5002973-84.2019.4.03.6100, 09/09/2021 ·  · Tema 106/STJ
+
+## Ressarcimento ao SUS por operadora de plano de saúde; urgência e suspensão temporária de cobertura (1)
+- Não há prescrição intercorrente no processo administrativo de ressarcimento, regido pelo Decreto 20.910/1932. O atendimento de urgência ou emergência não se sujeita à carência superior a 24 horas, mesmo em suspensão parcial temporária, e a operadora não desconstituiu a presunção de validade do ato administrativo.</tese>
+<parameter name="resultado">Desprovido — ApCiv 5000980-52.2020.4.03.6138, 19/08/2021 · 
+
+## Multa da ANS por rescisão de plano sem notificação válida (1)
+-  — ApCiv 5003621-46.2019.4.03.6106, 19/08/2021 · 
+
+## Embargos de declaração rejeitados; ressarcimento ao SUS por operadora de plano de saúde; prescrição e IVR (1)
+- Os embargos de declaração não se prestam a rediscutir a causa quando o acórdão enfrentou expressamente os pontos alegados. Não há omissão, contradição ou obscuridade a sanar. Não se aplica a Lei 9.873/1999 ao ressarcimento ao SUS, e o prazo prescricional segue o Decreto 20.910/1932, contado a partir da notificação final do processo administrativo.</tese>
+<parameter name="resultado">Embargos rejeitados — ApCiv 5006482-23.2019.4.03.6100, 19/08/2021 ·  · Tema 345/STF
+
+## Fornecimento de medicamento de alto custo (alfaglicosidase) para doença de Pompe (1)
+- O Poder Público deve fornecer medicamento registrado na Anvisa, ainda que fora de atos normativos do SUS, quando comprovada por laudo a necessidade e a ineficácia dos fornecidos pelo SUS, e a incapacidade financeira do paciente. Os limites orçamentários não afastam esse dever, e a necessidade do tratamento pode ser reavaliada ao longo do tempo. — ApelRemNec 5005678-32.2018.4.03.6119, 06/08/2021 · Desprovido · Tema 106/STJ
+
+## Ressarcimento ao SUS por operadora de plano de saúde; prescrição quinquenal; tabela TUNEP/IVR (1)
+-  — ApCiv 0023654-68.2016.4.03.6100, 06/08/2021 ·  · Tema 345/STF
+
+## Ressarcimento ao SUS por operadora de plano de saúde; ônus da prova (1)
+-  — ApCiv 5003261-59.2020.4.03.6112, 06/08/2021 · 
+
+## Multa ANS por rescisão unilateral de plano de saúde por inadimplência (1)
+-  — ApCiv 5003621-46.2019.4.03.6106, 06/08/2021 · 
+
+## Fornecimento de medicamento ocrelizumabe para esclerose múltipla; perícia judicial; hipossuficiência (1)
+- O fornecimento de medicamento registrado na Anvisa é devido quando há laudo fundamentado de imprescindibilidade, ineficácia das alternativas do SUS e incapacidade financeira do paciente. Limites orçamentários não afastam o direito à saúde. Com o óbito superveniente da autora, o comando de fornecimento perde objeto após a data da morte.</tese>
+<parameter name="resultado">Parcialmente provido — ApCiv 5002071-71.2020.4.03.6141, 06/08/2021 ·  · Tema 106/STJ
+
+## Fornecimento de medicamento alfagalsidase (Replagal) para doença de Fabry; responsabilidade solidária do ente público (1)
+- O fornecimento de medicamento registrado na Anvisa é devido quando há laudo médico fundamentado sobre a imprescindibilidade e a ineficácia das alternativas do SUS e quando o paciente não tem capacidade financeira para custeá-lo. Os limites orçamentários não afastam esse dever, e o tratamento pode ser reavaliado na fase de cumprimento. — ApelRemNec 5025686-87.2018.4.03.6100, 06/08/2021 · Acórdão mantido · Tema 106/STJ
+
+## Fornecimento de medicamento oncológico; prevenção e litispendência com ação estadual (1)
+- A determinação de juntada de cópias de ações anteriores, para verificar prevenção e litispendência antes da análise da tutela, não é ilegal. Não há risco de dano que justifique afastar essa análise prévia. Recurso sem interesse recursal manifesto, negado seguimento. — AI 5017679-68.2021.4.03.0000, 06/08/2021 · Não conhecido
+
+## Ressarcimento ao SUS por operadora de plano de saúde; prescrição; IVR (1)
+- A prescrição intercorrente da Lei 9.873/1999 não se aplica ao ressarcimento ao SUS, que segue o prazo quinquenal do Decreto 20.910/1932, contado da notificação da decisão final. A incidência do IVR é legítima, sem prova de valores superiores à média do mercado.</tese>
+<parameter name="resultado">Desprovido — ApCiv 5006482-23.2019.4.03.6100, 27/07/2021 · 
+
+## Ressarcimento ao SUS por operadora de plano de saúde; cobrança de AIHs (1)
+-  — ApCiv 5008792-97.2018.4.03.6112, 27/07/2021 · 
+
+## Embargos de declaração rejeitados. Ressarcimento ao SUS por operadora de plano de saúde. Perícia contábil indeferida (1)
+- Embargos de declaração não se prestam a rediscutir a causa por error in judicando. Cabe à parte produzir prova documental do fato constitutivo alegado, e a perícia contábil não substitui essa prova. — ApCiv 5001799-40.2019.4.03.6100, 07/06/2021 · Embargos rejeitados
+
+## Fornecimento de medicamento autoinjetável (Epipen) com princípio ativo já fornecido pelo SUS em ampolas (1)
+-  — ApCiv 5000162-11.2020.4.03.6103, 07/06/2021 ·  · Tema 106/STJ
+
+## Embargos de declaração rejeitados. Fornecimento de medicamento Spinraza fora da faixa etária estudada (1)
+- Embargos de declaração são rejeitados quando não há omissão, contradição ou obscuridade e a parte busca rediscutir o mérito. Fornecimento de medicamento exige comprovação de imprescindibilidade, incapacidade financeira e registro na Anvisa; ausente a eficácia comprovada para a faixa etária, o pedido é negado.</tese>
+<parameter name="resultado">Embargos rejeitados — ApCiv 5022062-30.2018.4.03.6100, 07/06/2021 ·  · Tema 106/STJ
+
+## Embargos à execução fiscal. Multa da ANS. Operadora em falência (1)
+- Decretada a falência da operadora, cessa o regime de liquidação extrajudicial e a multa administrativa é crédito da massa falida, sujeito à ordem de preferência do artigo 83 da Lei 11.101/2005. A sentença que excluiu a multa e extinguiu a execução foi reformada.</tese>
+<parameter name="resultado">Provido — ApCiv 5001643-97.2019.4.03.6182, 27/05/2021 · 
+
+## Embargos de declaração rejeitados; farmácia hospitalar e responsável técnico farmacêutico (1)
+-  — ApelRemNec 5002160-73.2018.4.03.6106, 14/05/2021 · 
+
+## Embargos de declaração rejeitados em anulatória de multa da ANS por reajuste abusivo em plano coletivo por adesão (1)
+- Embargos de declaração não servem para rediscutir o mérito quando inexistem omissão, contradição ou obscuridade. Consideram-se prequestionados os elementos suscitados, nos termos do artigo 1.025 do CPC. — ApCiv 5008927-08.2019.4.03.6102, 07/05/2021 · Embargos rejeitados
+
+## Ressarcimento ao SUS por operadora de plano de saúde; ação anulatória (1)
+- O ressarcimento ao SUS é constitucional e exige apenas a comprovação do atendimento pela rede pública, sem inversão do ônus da prova contra a autarquia, pois os atos administrativos gozam de presunção de legitimidade. Os encargos moratórios são devidos desde o vencimento do prazo de pagamento, mesmo durante o contencioso administrativo. — ApCiv 5005686-93.2019.4.03.6112, 07/05/2021 · Desprovido · Tema 345/STF
+
+## Ressarcimento ao SUS por operadora de planos de saúde; prescrição; excesso de cobrança (1)
+-  — ApCiv 0059193-43.2016.4.03.6182, 07/05/2021 · Parcialmente provido · Tema 345/STF
+
+## Fornecimento de medicamento eculizumabe fora da lista do SUS; perícia indeferida (1)
+- Para obrigar o Estado a fornecer medicamento fora da lista do SUS, é necessária perícia médica que verifique a necessidade do fármaco e a ineficácia do tratamento oficial. Indeferir essa prova gera cerceamento de defesa e nulidade da sentença. — ApCiv 0004051-09.2016.4.03.6100, 07/05/2021 · Parcialmente provido · Tema 106/STJ, Tema 6/STF
+
+## Fornecimento de medicamento; sequestro de verbas de precatórios cancelados; perda de objeto (1)
+-  — AI 5026394-36.2020.4.03.0000, 07/05/2021 · 

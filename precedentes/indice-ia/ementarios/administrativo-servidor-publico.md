@@ -1,6 +1,6 @@
 # Ementário · Administrativo · servidor público
 
-Gerado do índice dos julgados do Relator (355 julgados, 328 assuntos). Teses resumidas pelo modelo a partir da ementa: conferir no inteiro teor antes de citar.
+Gerado do índice dos julgados do Relator (373 julgados, 346 assuntos). Teses resumidas pelo modelo a partir da ementa: conferir no inteiro teor antes de citar.
 
 ## Cumprimento individual de sentença coletiva. Vantagem de 28,86%. Acordo individual ou transação administrativa (7)
 - Pagamentos da vantagem registrados em fichas financeiras do SIAPE indicam acordo administrativo e impedem nova cobrança em cumprimento individual. A falta do termo de acordo não altera essa conclusão, pois não há prova de prévia ação judicial do servidor. — ApCiv 5007207-45.2024.4.03.6000, 30/11/2026 · Desprovido · Tema 550/STJ, Tema 1.102/STJ
@@ -1084,3 +1084,59 @@ Gerado do índice dos julgados do Relator (355 julgados, 328 assuntos). Teses re
 
 ## Mandado de segurança contra portaria sobre vacinação COVID-19 para acesso a prédio da Justiça Federal (1)
 - Homologada a desistência do mandado de segurança, extinto o processo sem resolução do mérito. Não houve julgamento do mérito da questão. — MSCiv 5000095-51.2022.4.03.0000, 16/02/2022 · Não conhecido
+
+## Limite etário para curso de formação de oficial dentista; embargos de declaração rejeitados (1)
+-  — ApCiv 5001003-58.2020.4.03.6118, 13/10/2021 ·  · Tema 600/STF
+
+## Indenização por danos morais a anistiado político demitido por motivação política (1)
+-  — ApCiv 5000738-37.2016.4.03.6105, 13/10/2021 · 
+
+## Concurso militar para sargento; limite etário de 26 anos e requisitos de estado civil (1)
+- Em concurso para ingresso nas Forças Armadas, o limite de idade deve estar fixado em lei. A Lei 12.705/2012 prevê limite de 26 anos para o curso de sargento músico e de saúde, o que legitima a exigência do edital.</tese>
+<parameter name="resultado">Desprovido — AI 5015579-43.2021.4.03.0000, 30/09/2021 ·  · Tema 1.075/STF
+
+## Agravo de instrumento prejudicado por sentença superveniente em nomeação de perito criminal (1)
+-  — AI 5005153-69.2021.4.03.0000, 30/09/2021 · 
+
+## Exclusão de candidato em concurso por não comparecimento à convocação (1)
+-  — AI 5006091-64.2021.4.03.0000, 09/09/2021 · 
+
+## Processo disciplinar; apelação sem impugnação específica; cerceamento de defesa por indeferimento de prova testemunhal (1)
+-  — ApCiv 5000759-68.2020.4.03.6106, 19/08/2021 · 
+
+## Concurso público, vaga para deficiente, exclusão na inspeção médica, litisconsórcio necessário (1)
+-  — ApelRemNec 0009280-61.2013.4.03.6000, 06/08/2021 · 
+
+## Embargos de declaração em ação rescisória sobre anistia política e demissão de servidor por movimento paredista (1)
+- Embargos de declaração são rejeitados quando não há omissão, contradição ou obscuridade no julgado. Tentativa de rediscutir o mérito e de reverter a solução dada pela Turma não cabe nessa via recursal. — CumSen 5009091-09.2020.4.03.0000, 05/08/2021 · Embargos rejeitados
+
+## Concurso público com cotas para negros e pessoas com deficiência; formação de cadastro de reserva (1)
+- As listas de cadastro de reserva devem incluir na ampla concorrência todos os aprovados, inclusive cotistas, até o número total de vagas. Em seguida, formam-se listas separadas por cota, com 20% para negros e 5% para pessoas com deficiência, entre candidatos que não alcançaram a ampla concorrência.</tese>
+<parameter name="resultado">Provido — ApelRemNec 5001118-70.2019.4.03.6100, 27/07/2021 · 
+
+## Concurso público. Pontuação por experiência profissional. Documentação em desconformidade com o edital (1)
+-  — ApCiv 5012598-45.2019.4.03.6100, 27/07/2021 · 
+
+## Limite etário em concurso para oficial dentista das Forças Armadas (1)
+- Em concurso para as Forças Armadas, o limite de idade deve constar de lei, e a lei em vigor o fixa. A limitação é legítima pelas peculiaridades da carreira militar e não viola a isonomia. — ApCiv 5001003-58.2020.4.03.6118, 27/07/2021 · Desprovido · Tema 600/STF
+
+## Prorrogação de contrato temporário de docente para vaga distinta (1)
+-  — AI 5000010-02.2021.4.03.0000, 14/07/2021 ·  · Tema 403/STF
+
+## Embargos de declaração em concurso público; exclusão na fase de títulos; critério de desempate (1)
+-  — ApCiv 5024380-49.2019.4.03.6100, 07/06/2021 · 
+
+## Concurso público para magistério superior; inscrição deferida; remessa necessária não conhecida (1)
+- Não cabe remessa necessária quando a Fazenda Pública reconhece o pedido na via administrativa e manifesta ciência e desinteresse de recorrer da sentença. Aplica-se a hipótese do artigo 496, § 4º, IV, do CPC. — RemNecCiv 5002645-03.2018.4.03.6000, 27/05/2021 · Não conhecido
+
+## Concurso público; nomeação posterior ao ajuizamento; perda superveniente de interesse processual (1)
+-  — ApCiv 5003155-60.2017.4.03.6126, 07/05/2021 · 
+
+## Processo seletivo militar; limite etário; data de incorporação alterada (1)
+- O requisito de idade máxima deve ser comprovado na data da inscrição no certame. Candidato que só ultrapassou o limite por adiamento da incorporação, decorrente da suspensão do certame, tem direito líquido e certo à continuidade no processo. — ApelRemNec 5017991-14.2020.4.03.6100, 07/05/2021 · Desprovido
+
+## Concurso CEF técnico bancário; preterição de ampla concorrência por candidatos PCD (1)
+- Não há preterição imotivada quando a nomeação de candidatos da cota decorre de cumprimento de decisão judicial e de orientação do TCU. Não se configura direito subjetivo à investidura sem previsão no edital e sem ato ilegal da Administração. — RemNecCiv 5006345-35.2019.4.03.6102, 07/05/2021 · Segurança denegada · Tema 784/STF, Tema 992/STF
+
+## Concurso público do INPE; prorrogação de validade, novas vagas e convocação por especialidade (1)
+-  — ApCiv 0002576-77.2014.4.03.6103, 07/05/2021 ·  · Tema 784/STF

@@ -1,8 +1,8 @@
 # Ementário · Previdenciário
 
-Gerado do índice dos julgados do Relator (2087 julgados, 1898 assuntos). Teses resumidas pelo modelo a partir da ementa: conferir no inteiro teor antes de citar.
+Gerado do índice dos julgados do Relator (2325 julgados, 2026 assuntos). Teses resumidas pelo modelo a partir da ementa: conferir no inteiro teor antes de citar.
 
-## Mora administrativa em recurso previdenciário; prazo legal em mandado de segurança (26)
+## Mora administrativa em recurso previdenciário; prazo legal em mandado de segurança (56)
 - A demora da Administração em decidir recurso administrativo, além do prazo legal, viola a razoável duração do processo. A remessa necessária não foi conhecida, com base no artigo 496, § 4º, do CPC, e no artigo 932 do CPC. — RemNecCiv 5031628-61.2022.4.03.6100, 31/03/2023 · Não conhecido
 - A Administração deve decidir recurso administrativo dentro do prazo legal. A demora injustificada viola a razoável duração do processo e o direito de petição. Remessa necessária não conhecida com base no artigo 496, § 4º, CPC. — RemNecCiv 5024340-62.2022.4.03.6100, 29/03/2023 · Não conhecido
 - A Administração deve decidir recurso administrativo dentro do prazo legal, sob pena de violação da razoável duração do processo. A remessa necessária não foi conhecida, com base no artigo 496, § 4º, do CPC, e na decisão monocrática do relator. — RemNecCiv 5010515-51.2022.4.03.6100, 20/03/2023 · Não conhecido
@@ -33,6 +33,11 @@ Gerado do índice dos julgados do Relator (2087 julgados, 1898 assuntos). Teses 
 - A remessa necessária não é conhecida com base no artigo 496 do CPC. A mora administrativa na apreciação de pedido viola a razoável duração do processo e os prazos da Lei 9.784/1999. — RemNecCiv 5002384-94.2021.4.03.6109, 28/03/2022 · Não conhecido
 - A demora injustificada da Administração em decidir processo administrativo viola a razoável duração do processo e o dever de decidir no prazo legal. Remessa oficial não conhecida com base no artigo 496 do CPC. — RemNecCiv 5001884-97.2021.4.03.6183, 25/03/2022 · Não conhecido
 - A mora administrativa em observar o prazo legal para decidir recurso administrativo viola a razoável duração do processo. Não se conhece da remessa oficial quando a sentença concessiva da segurança está em consonância com a jurisprudência consolidada. — RemNecCiv 5010074-07.2021.4.03.6100, 31/01/2022 · Não conhecido
+- Há violação à razoável duração do processo e aos prazos da Lei 9.784/1999 quando a Administração deixa de decidir recurso no prazo legal. Remessa necessária não conhecida, com base no artigo 496 do CPC. — RemNecCiv 5010135-62.2021.4.03.6100, 20/01/2022 · Não conhecido
+- A Administração deve decidir recurso administrativo dentro do prazo legal, sob pena de violação à razoável duração do processo. Remessa necessária não conhecida, com base no artigo 496, § 4º, do CPC, e julgamento monocrático segundo o artigo 932 do CPC. — RemNecCiv 5009468-76.2021.4.03.6100, 18/01/2022 · Não conhecido
+- A mora administrativa em observar prazo legal para decidir recurso viola a Lei 9.784/1999 e a razoável duração do processo. Diante da jurisprudência consolidada, a remessa necessária não foi conhecida com base no art. 496, § 4º, do CPC, combinado com o art. 932 do CPC. — RemNecCiv 5005221-52.2021.4.03.6100, 18/01/2022 · Não conhecido
+- A Administração deve decidir recursos administrativos dentro do prazo legal, sob pena de violação da razoável duração do processo. A remessa oficial não foi conhecida, com base no artigo 496, § 4º, do CPC, e no artigo 932 do CPC. — RemNecCiv 5004251-52.2021.4.03.6100, 18/01/2022 · Não conhecido
+- … e mais 26 julgados.
 
 ## Homologação de acordo sobre correção monetária em cumprimento de sentença (21)
 - Havendo concordância expressa da parte contrária, o acordo sobre critérios de correção monetária é homologado por decisão monocrática, valendo como título executivo judicial. Os embargos de declaração opostos pela autarquia são julgados prejudicados. — ApCiv 5002085-51.2024.4.03.6000, 30/11/2026 · Outro
@@ -57,6 +62,66 @@ Gerado do índice dos julgados do Relator (2087 julgados, 1898 assuntos). Teses 
 - Havendo concordância expressa da parte autora, homologa-se o acordo sobre correção monetária, com força de título executivo judicial. Os embargos de declaração opostos pela autarquia ficam prejudicados. — ApCiv 5144718-48.2026.4.03.9999, 24/06/2026 · Outro
 - Havendo concordância expressa da parte autora, homologa-se o acordo sobre correção monetária e julgam-se prejudicados os embargos de declaração. A decisão homologatória vale como título executivo judicial. — ApCiv 5087384-56.2026.4.03.9999, 08/06/2026 · Prejudicado
 
+## Mora administrativa em implementar aposentadoria por tempo de contribuição (17)
+- Não cabe remessa necessária quando o julgamento se dá monocraticamente nos termos do artigo 932 do CPC. A mora administrativa na implementação de benefício já concedido viola a razoável duração do processo.</tese>
+<parameter name="resultado">Não conhecido — RemNecCiv 5034704-30.2021.4.03.6100, 27/06/2022 · 
+- Remessa necessária não conhecida com base no artigo 496, § 4º, do CPC, por se tratar de decisão monocrática fundada em jurisprudência dominante. A demora administrativa na implementação do benefício viola a razoável duração do processo. — RemNecCiv 5034375-18.2021.4.03.6100, 27/06/2022 · Não conhecido
+-  — RemNecCiv 5033937-89.2021.4.03.6100, 27/06/2022 · 
+- Não cabe remessa necessária quando a hipótese se enquadra no artigo 932 do CPC, por ser jurisprudência consolidada. A mora administrativa em observar prazo legal, com violação da Lei 9.784/1999 e da duração razoável do processo, justifica o julgamento monocrático.</tese>
+<parameter name="resultado">Não conhecido — RemNecCiv 5003985-65.2021.4.03.6100, 30/05/2022 · 
+- Não cabe remessa necessária quando a decisão se funda em jurisprudência consolidada, nos termos do artigo 496, § 4º, do CPC. A mora administrativa em observar prazo legal para implementar benefício já concedido viola a razoável duração do processo. — RemNecCiv 5001875-38.2021.4.03.6183, 23/05/2022 · Não conhecido
+- A demora da Administração em observar prazo legal para implementar benefício já concedido viola a duração razoável do processo. Não se conhece da remessa oficial por decisão monocrática, nos termos do artigo 932 do CPC e do § 4º do artigo 496. — RemNecCiv 5026514-78.2021.4.03.6100, 28/03/2022 · Não conhecido
+-  — RemNecCiv 5003962-64.2021.4.03.6183, 10/02/2022 · 
+- A demora administrativa em observar prazo legal para implementar benefício já concedido viola a Lei 9.784/1999 e a duração razoável do processo. Julgamento monocrático com base no artigo 932 do CPC dispensa remessa oficial, nos termos do artigo 496, § 4º, do CPC. — RemNecCiv 5003000-54.2021.4.03.6114, 01/02/2022 · Outro
+- Não cabe remessa necessária quando a decisão monocrática se fundamenta nas hipóteses do artigo 932 do CPC, conforme o § 4º do artigo 496. A mora administrativa em observar prazo legal viola a duração razoável do processo. — RemNecCiv 5001673-35.2021.4.03.6127, 13/12/2021 · Não conhecido
+- A demora da Administração em observar prazo legal para implementar benefício já concedido viola a razoável duração do processo. Não se conhece da remessa oficial, por decisão monocrática do relator, nos termos do artigo 932 do CPC e do § 4º do artigo 496 do CPC. — RemNecCiv 5004084-77.2021.4.03.6183, 30/11/2021 · Não conhecido
+- Não cabe remessa necessária quando o julgamento se dá monocraticamente nos termos do artigo 932 do CPC. A mora administrativa em observar prazo legal, com violação da razoável duração do processo, justifica a concessão da segurança. — RemNecCiv 5002499-21.2021.4.03.6108, 30/11/2021 · Outro
+- Não cabe remessa necessária quando o julgamento se dá monocraticamente com base em súmula ou jurisprudência dominante, nos termos do artigo 932 do CPC. A mora administrativa em observar prazo legal foi reconhecida com base em jurisprudência consolidada. — RemNecCiv 5018863-92.2021.4.03.6100, 30/11/2021 · Outro
+-  — RemNecCiv 5005816-51.2021.4.03.6100, 09/11/2021 · 
+-  — RemNecCiv 5017211-40.2021.4.03.6100, 14/10/2021 · 
+- Não cabe remessa necessária quando a decisão monocrática do relator se ampara em súmula ou jurisprudência dominante, nos termos do artigo 496, § 4º, CPC. A mora administrativa em observar prazo legal viola a razoável duração do processo.</tese>
+<parameter name="resultado">Não conhecido — RemNecCiv 5005913-51.2021.4.03.6100, 10/09/2021 · 
+-  — RemNecCiv 5005190-73.2019.4.03.6109, 27/08/2021 · 
+- Excesso de prazo na análise de processo administrativo viola a razoável duração do processo e os prazos da Lei 9.784/1999. Remessa necessária não conhecida com base no artigo 496, § 4º, CPC, e no artigo 932 do CPC. — RemNecCiv 5023031-74.2020.4.03.6100, 27/05/2021 · Não conhecido
+
+## Mora administrativa em decidir recurso sobre benefício previdenciário (17)
+- A Administração deve observar o prazo legal para decidir recurso administrativo, sob pena de violação à duração razoável do processo. A decisão de primeiro grau que garantiu essa apreciação foi mantida, e a remessa oficial não foi conhecida. — RemNecCiv 5035662-16.2021.4.03.6100, 27/06/2022 · Não conhecido
+- Não se conhece da remessa necessária, com base no artigo 496 do CPC. A decisão monocrática segue a jurisprudência consolidada sobre a mora administrativa. — RemNecCiv 5019443-59.2020.4.03.6100, 22/04/2022 · Não conhecido
+- A Administração deve observar o prazo legal para decidir processo administrativo, sob pena de violação à razoável duração do processo. Remessa necessária não conhecida, com base no artigo 496 do CPC. — RemNecCiv 5003748-73.2021.4.03.6183, 18/04/2022 · Não conhecido
+- Não se conhece da remessa necessária. A mora administrativa em observar prazo legal para decidir processo administrativo viola a duração razoável do processo e os artigos 49 e 59, § 1º, da Lei 9.784/1999. — RemNecCiv 5001593-22.2021.4.03.6111, 28/03/2022 · Não conhecido
+- A Administração deve observar o prazo legal para decidir processo administrativo, sob pena de violação à duração razoável do processo. Remessa necessária não conhecida por decisão monocrática. — RemNecCiv 5004123-39.2020.4.03.6109, 28/03/2022 · Não conhecido
+- A demora da Administração em decidir processo administrativo, além do prazo legal, viola a razoável duração do processo. Remessa necessária não conhecida, com base no artigo 496 do CPC. — RemNecCiv 5022589-74.2021.4.03.6100, 20/01/2022 · Não conhecido
+-  — RemNecCiv 5023137-02.2021.4.03.6100, 20/01/2022 · 
+- Remessa necessária não conhecida com base no artigo 496 do CPC. A mora administrativa em observar prazo legal viola a duração razoável do processo e o dever de decidir. — RemNecCiv 5002311-40.2021.4.03.6104, 13/10/2021 · Não conhecido
+- Não se conhece da remessa necessária, nos termos do artigo 496 do CPC. A mora administrativa em observar prazo legal viola a duração razoável do processo e a Lei 9.784/1999.</tese>
+<parameter name="resultado">Não conhecido — RemNecCiv 5019223-61.2020.4.03.6100, 28/09/2021 · 
+- Não se conhece da remessa necessária, por decisão monocrática, em mandado de segurança contra mora administrativa. A demora na análise de recurso viola a razoável duração do processo e os prazos da Lei 9.784/1999. — RemNecCiv 5006211-43.2021.4.03.6100, 20/09/2021 · Não conhecido
+- Não se conhece da remessa necessária. A mora administrativa em observar prazo legal viola a razoável duração do processo e o dever de decidir. — RemNecCiv 5001701-84.2021.4.03.6100, 29/07/2021 · Não conhecido
+- Remessa necessária não conhecida com base no artigo 496 do CPC. A mora administrativa em observar prazo legal viola a razoável duração do processo e o dever de decidir. — RemNecCiv 5009568-65.2020.4.03.6100, 29/07/2021 · Não conhecido
+- Não se conhece da remessa necessária em mandado de segurança que assegurou a apreciação de recurso administrativo no prazo legal. A mora administrativa viola a razoável duração do processo e os prazos da Lei 9.784/1999. — RemNecCiv 5019065-06.2020.4.03.6100, 23/07/2021 · Não conhecido
+- Não se conhece da remessa necessária em mandado de segurança contra mora administrativa em observar prazo legal de recurso. A jurisprudência é consolidada no sentido de que a demora excessiva da Administração viola a razoável duração do processo e o direito de petição. — RemNecCiv 5000030-96.2021.4.03.6109, 23/07/2021 · Não conhecido
+- Não se conhece da remessa necessária. A mora administrativa em observar prazo legal viola a razoável duração do processo e o dever de decidir. — RemNecCiv 5019872-26.2020.4.03.6100, 23/07/2021 · Não conhecido
+- A mora administrativa em observar prazo legal para decidir processo administrativo viola a Lei 9.784/1999 e o princípio da duração razoável do processo. Remessa necessária não conhecida, com base no artigo 496 do CPC. — RemNecCiv 5001830-89.2021.4.03.6100, 15/07/2021 · Não conhecido
+- A mora administrativa em observar o prazo legal para decidir recurso viola a razoável duração do processo e a Lei 9.784/1999. Concedida a segurança, a remessa necessária não foi conhecida por decisão monocrática. — RemNecCiv 5025183-95.2020.4.03.6100, 06/07/2021 · Não conhecido
+
+## Mora administrativa em aposentadoria por tempo de contribuição; remessa necessária não conhecida (13)
+-  — RemNecCiv 5000787-63.2022.4.03.6139, 24/03/2023 · 
+- Não cabe remessa necessária em decisão monocrática fundada no artigo 932 do CPC, conforme o § 4º do artigo 496. A mora administrativa em observar prazo legal, com violação da razoável duração do processo, é matéria já consolidada na jurisprudência. — RemNecCiv 5005065-49.2021.4.03.6105, 10/05/2022 · Não conhecido
+- Não cabe remessa necessária quando a decisão monocrática do relator se fundamenta no artigo 932 do CPC, por jurisprudência consolidada. A demora administrativa em observar prazo legal, com violação da duração razoável do processo, está consolidada na jurisprudência. — RemNecCiv 5001063-30.2021.4.03.6107, 25/03/2022 · Não conhecido
+- Não cabe remessa necessária quando o julgamento se dá monocraticamente com base em jurisprudência dominante ou súmula, nos termos do artigo 932 do CPC. A demora administrativa em observar prazo legal viola a razoável duração do processo. — RemNecCiv 5003011-04.2021.4.03.6108, 25/03/2022 · Não conhecido
+- Há jurisprudência consolidada sobre a mora administrativa em observar prazo legal, afastando a remessa necessária nos casos do artigo 932 do CPC. A decisão monocrática é cabível quando amparada em jurisprudência dominante ou súmula. — RemNecCiv 5024880-47.2021.4.03.6100, 10/02/2022 · Não conhecido
+- Não cabe remessa oficial quando o julgamento se dá monocraticamente com base em jurisprudência dominante, nos termos do artigo 496, § 4º, CPC. A demora administrativa em cumprir prazo legal para implementar benefício já concedido viola a razoável duração do processo. — RemNecCiv 5005024-97.2021.4.03.6100, 31/01/2022 · Não conhecido
+- A mora administrativa em observar prazo legal em processo administrativo viola a razoável duração do processo e a Lei 9.784/1999. Remessa necessária não conhecida por decisão monocrática, com base no artigo 496, § 4º, do CPC.</tese>
+<parameter name="resultado">Não conhecido — RemNecCiv 5003427-51.2021.4.03.6114, 18/01/2022 · 
+- A demora excessiva da Administração em decidir processo administrativo viola a razoável duração do processo e o dever de resposta tempestiva. Remessa necessária não conhecida por decisão monocrática, com base no artigo 496, § 4º, do CPC. — RemNecCiv 5002488-23.2020.4.03.6109, 18/01/2022 · Não conhecido
+-  — RemNecCiv 5017863-70.2019.4.03.6183, 27/08/2021 · 
+- A demora excessiva na análise de pedido administrativo viola a razoável duração do processo e o dever de resposta tempestiva da Administração. Diante da jurisprudência consolidada, a remessa necessária não é conhecida monocraticamente. — RemNecCiv 5000444-03.2021.4.03.6107, 24/08/2021 · Não conhecido
+- Em caso de mora administrativa na implantação de benefício já concedido, a remessa necessária não é cabível quando a decisão monocrática se fundamenta em jurisprudência dominante. Aplica-se o artigo 496, § 4º, do CPC.</tese>
+<parameter name="resultado">Não conhecido — RemNecCiv 5003112-65.2021.4.03.6100, 20/08/2021 · 
+- Não cabe remessa necessária em hipótese decidida monocraticamente nos termos do artigo 932 do CPC, nos termos do § 4º do artigo 496. A mora administrativa em observar prazo legal viola a razoável duração do processo. — RemNecCiv 5001970-28.2020.4.03.6143, 29/07/2021 · Não conhecido
+- Por decisão monocrática do relator, com base em jurisprudência consolidada, não cabe remessa necessária nas hipóteses do artigo 932 do CPC. A demora administrativa em observar prazo legal viola a razoável duração do processo.</tese>
+<parameter name="resultado">Não conhecido — RemNecCiv 5005176-40.2020.4.03.6114, 14/06/2021 · 
+
 ## Aposentadoria por idade rural; segurada especial; ausência de início de prova material (8)
 -  — ApCiv 5353066-71.2026.4.03.9999, 26/10/2026 · Parcialmente provido · Tema 629/STJ, Tema 692/STJ, Tema 642/STJ
 - Documentos que apenas indicam residência em propriedade rural, ou vínculos de empregado rural do companheiro, não comprovam o trabalho pessoal da segurada. A prova testemunhal não supre a falta de início de prova material contemporânea à carência. Extingue-se o processo sem resolução do mérito, com cassação da tutela antecipada.</tese>
@@ -78,17 +143,44 @@ Gerado do índice dos julgados do Relator (2087 julgados, 1898 assuntos). Teses 
 - A certidão eleitoral, a CTPS com vínculos antigos e distantes da carência, a certidão de casamento sem menção rural, a união estável apenas declaratória e o holerite de terceiro não comprovam atividade rural em economia familiar no período de carência. A prova oral não supre a ausência de início de prova material, impondo extinção do processo sem resolução do mérito. — ApCiv 5135516-47.2026.4.03.9999, 10/08/2026 · Outro · Tema 629/STJ
 - Certidões de nascimento dos filhos, não corroboradas por prova testemunhal robusta e distantes no tempo do período alegado, não servem como início de prova material. Documentos autodeclaratórios são inaptos. Sem prova eficaz, o processo é extinto sem resolução do mérito. — ApCiv 5001777-46.2024.4.03.9999, 14/04/2026 · Outro · Tema 629/STJ
 
-## Mora administrativa em implementar aposentadoria por tempo de contribuição (8)
-- Não cabe remessa necessária quando o julgamento se dá monocraticamente nos termos do artigo 932 do CPC. A mora administrativa na implementação de benefício já concedido viola a razoável duração do processo.</tese>
-<parameter name="resultado">Não conhecido — RemNecCiv 5034704-30.2021.4.03.6100, 27/06/2022 · 
-- Remessa necessária não conhecida com base no artigo 496, § 4º, do CPC, por se tratar de decisão monocrática fundada em jurisprudência dominante. A demora administrativa na implementação do benefício viola a razoável duração do processo. — RemNecCiv 5034375-18.2021.4.03.6100, 27/06/2022 · Não conhecido
--  — RemNecCiv 5033937-89.2021.4.03.6100, 27/06/2022 · 
-- Não cabe remessa necessária quando a hipótese se enquadra no artigo 932 do CPC, por ser jurisprudência consolidada. A mora administrativa em observar prazo legal, com violação da Lei 9.784/1999 e da duração razoável do processo, justifica o julgamento monocrático.</tese>
-<parameter name="resultado">Não conhecido — RemNecCiv 5003985-65.2021.4.03.6100, 30/05/2022 · 
-- Não cabe remessa necessária quando a decisão se funda em jurisprudência consolidada, nos termos do artigo 496, § 4º, do CPC. A mora administrativa em observar prazo legal para implementar benefício já concedido viola a razoável duração do processo. — RemNecCiv 5001875-38.2021.4.03.6183, 23/05/2022 · Não conhecido
-- A demora da Administração em observar prazo legal para implementar benefício já concedido viola a duração razoável do processo. Não se conhece da remessa oficial por decisão monocrática, nos termos do artigo 932 do CPC e do § 4º do artigo 496. — RemNecCiv 5026514-78.2021.4.03.6100, 28/03/2022 · Não conhecido
--  — RemNecCiv 5003962-64.2021.4.03.6183, 10/02/2022 · 
-- A demora administrativa em observar prazo legal para implementar benefício já concedido viola a Lei 9.784/1999 e a duração razoável do processo. Julgamento monocrático com base no artigo 932 do CPC dispensa remessa oficial, nos termos do artigo 496, § 4º, do CPC. — RemNecCiv 5003000-54.2021.4.03.6114, 01/02/2022 · Outro
+## Mora administrativa em implementar aposentadoria por tempo de contribuição já concedida (8)
+- A demora da Administração em cumprir decisão administrativa favorável ao segurado, sem justificativa, viola a razoável duração do processo. Cabe mandado de segurança para garantir o cumprimento do acórdão. Remessa necessária não conhecida por decisão monocrática do relator, nos termos do artigo 932 do CPC. — RemNecCiv 5033095-12.2021.4.03.6100, 30/06/2022 · Não conhecido
+- A demora da Administração em cumprir decisão e implementar benefício já concedido viola a razoável duração do processo e os prazos da Lei 9.784/1999. Remessa necessária não conhecida por decisão monocrática, nos termos do art. 932 do CPC e do § 4º do art. 496 do CPC. — RemNecCiv 5018583-24.2021.4.03.6100, 18/04/2022 · Não conhecido
+- Não cabe remessa necessária quando o julgamento se dá monocraticamente com base em jurisprudência dominante ou súmula, nos termos do artigo 932 do CPC. A demora administrativa em cumprir prazo legal pode ser discutida por mandado de segurança, por violar a razoável duração do processo. — RemNecCiv 5018687-16.2021.4.03.6100, 28/03/2022 · Não conhecido
+- A demora excessiva da Administração em observar prazo legal para implementar benefício já concedido viola a razoável duração do processo. Não cabe remessa oficial em hipóteses do artigo 932 do CPC, por decisão monocrática. — RemNecCiv 5022481-45.2021.4.03.6100, 25/03/2022 · Não conhecido
+-  — RemNecCiv 5015304-09.2020.4.03.6183, 25/02/2022 · 
+- A demora administrativa em observar prazo legal para implementar benefício já concedido viola a razoável duração do processo. Não cabe remessa oficial em decisão monocrática fundada no art. 932 do CPC. — RemNecCiv 5005030-49.2021.4.03.6183, 30/11/2021 · Outro
+- A demora excessiva da Administração em observar prazo legal para implementar benefício já concedido viola a razoável duração do processo. Não cabe remessa oficial quando a decisão se funda em súmula ou jurisprudência dominante, nos termos do artigo 496, § 4º, do CPC. — RemNecCiv 5004819-68.2021.4.03.6100, 30/09/2021 · Não conhecido
+- Há mora administrativa quando o órgão não observa o prazo legal para implementar benefício já concedido, violando a duração razoável do processo. Não cabe remessa necessária em hipóteses do artigo 932 do CPC, por decisão monocrática fundada em precedentes. — RemNecCiv 5019334-45.2020.4.03.6100, 10/09/2021 · Não conhecido
+
+## Mora administrativa em decidir recurso previdenciário; prazo legal (8)
+- A Administração deve decidir o recurso administrativo dentro do prazo legal, sob pena de violação da razoável duração do processo. Remessa necessária não conhecida, com base no artigo 496 do CPC. — RemNecCiv 5019202-51.2021.4.03.6100, 27/06/2022 · Não conhecido
+- A Administração deve decidir o recurso administrativo dentro do prazo legal, sob pena de violação ao princípio da duração razoável do processo. O texto não informa o resultado final da remessa, pois a decisão a declarou não conhecida. — RemNecCiv 5004893-19.2021.4.03.6102, 16/05/2022 · Não conhecido
+- Não se conhece da remessa necessária quando a sentença concessiva de segurança apenas assegura a observância do prazo legal para análise de recurso administrativo, em consonância com a jurisprudência consolidada sobre mora administrativa. O relator pode decidir monocraticamente com base no art. 932, IV e V, do CPC. — RemNecCiv 5004395-60.2020.4.03.6100, 25/02/2022 · Não conhecido
+- A demora injustificada da Administração em decidir processo administrativo viola a razoável duração do processo e o dever de decidir no prazo legal. Remessa necessária não conhecida, nos termos do artigo 496 do CPC. — RemNecCiv 5006729-33.2021.4.03.6100, 02/02/2022 · Não conhecido
+- A demora da Administração em decidir processo administrativo, além do prazo legal, viola a razoável duração do processo e o direito de petição. Remessa necessária não conhecida com base no artigo 496 do CPC. — RemNecCiv 5015801-44.2021.4.03.6100, 30/11/2021 · Não conhecido
+- A demora administrativa injustificada em decidir pedido ou recurso viola o prazo legal e a razoável duração do processo. A remessa oficial não foi conhecida. — RemNecCiv 5003786-50.2020.4.03.6109, 15/10/2021 · Não conhecido
+- A Administração deve decidir os processos administrativos dentro do prazo legal e com razoável duração. A demora injustificada viola a Lei 9.784/1999 e o princípio da eficiência. O relator pode decidir monocraticamente com base em jurisprudência dominante. — RemNecCiv 5009177-76.2021.4.03.6100, 10/09/2021 · Não conhecido
+- A demora injustificada da Administração em decidir processo administrativo, além do prazo legal, viola a duração razoável do processo. Remessa necessária não conhecida, com base no artigo 496 do CPC. — RemNecCiv 5026189-40.2020.4.03.6100, 29/07/2021 · Não conhecido
+
+## Mora administrativa em recurso sobre benefício previdenciário; prazo legal (7)
+- Não se conhece da remessa necessária, com base no artigo 496 do CPC, em caso de mora administrativa em observar prazo legal. A jurisprudência sobre a matéria é consolidada. — RemNecCiv 5012835-74.2022.4.03.6100, 15/02/2023 · Não conhecido
+- A mora administrativa em observar prazo legal para decidir processo administrativo viola a Lei 9.784/1999 e a razoável duração do processo. Remessa necessária não conhecida, com base no art. 496 do CPC. — RemNecCiv 5022997-65.2021.4.03.6100, 28/06/2022 · Não conhecido
+-  — RemNecCiv 5020184-65.2021.4.03.6100, 30/04/2022 · 
+- A mora administrativa em observar prazo legal para decidir processo administrativo viola a razoável duração do processo. Remessa necessária não conhecida com base no artigo 496 do CPC. — RemNecCiv 5000104-25.2021.4.03.6183, 25/02/2022 · Não conhecido
+- Não se conhece da remessa necessária com base no artigo 496 do CPC. A mora administrativa na apreciação de recurso afronta a duração razoável do processo e a Lei 9.784/1999. — RemNecCiv 5001188-61.2021.4.03.6183, 28/01/2022 · Não conhecido
+- A demora excessiva da Administração em decidir processo administrativo viola a razoável duração do processo e o dever de decidir no prazo legal. A remessa necessária não foi conhecida, com base no art. 496 do CPC. — RemNecCiv 5022934-74.2020.4.03.6100, 12/07/2021 · Não conhecido
+- A mora administrativa em observar prazo legal para decidir processo administrativo viola a razoável duração do processo. Não cabe remessa oficial em hipóteses do artigo 932 do CPC. — RemNecCiv 5006572-94.2020.4.03.6100, 14/06/2021 · Não conhecido
+
+## Mora administrativa em recurso sobre benefício previdenciário (7)
+- Não se conhece da remessa necessária em mandado de segurança contra mora administrativa em observar prazo legal. A jurisprudência do STJ admite julgamento monocrático com base no art. 932, IV e V, do CPC. — RemNecCiv 5017759-31.2022.4.03.6100, 15/02/2023 · Não conhecido
+-  — RemNecCiv 5001485-63.2021.4.03.6120, 27/06/2022 · 
+- Não se conhece da remessa necessária em mandado de segurança que assegurou a observância do prazo legal para análise de recurso administrativo. A jurisprudência sobre a mora administrativa está consolidada. — RemNecCiv 5007363-29.2021.4.03.6100, 25/02/2022 · Não conhecido
+- Há mora administrativa quando a Administração não aprecia recurso no prazo legal, violando a razoável duração do processo. A remessa oficial não foi conhecida, com base no artigo 496 do CPC. — RemNecCiv 5026876-17.2020.4.03.6100, 25/02/2022 · Não conhecido
+- Remessa necessária não conhecida com base no artigo 496 do CPC. A mora administrativa em observar prazo legal viola a razoável duração do processo. — RemNecCiv 5007808-47.2021.4.03.6100, 19/11/2021 · Não conhecido
+- A administração deve decidir o recurso administrativo no prazo legal, sob pena de violação à eficiência e à razoável duração do processo. Alegações de dificuldades operacionais não afastam essa obrigação. — ApelRemNec 5012081-82.2019.4.03.6183, 04/08/2021 · Desprovido
+- Não cabe remessa necessária quando a decisão monocrática se fundamenta em jurisprudência consolidada, nos termos do art. 496, § 4º, CPC. A mora administrativa em observar prazo legal viola a razoável duração do processo.</tese>
+<parameter name="resultado">Não conhecido — RemNecCiv 5001377-95.2020.4.03.6111, 08/06/2021 · 
 
 ## Agravo de instrumento contra decisão que defere perícia técnica em ação de vícios construtivos em imóvel do MCMV (6)
 - Não cabe agravo de instrumento contra decisão que defere perícia técnica, por não constar do rol do artigo 1.015 do CPC e por inexistir urgência que justifique a mitigação da taxatividade. O recurso não foi conhecido quanto a esse ponto e foi negado provimento quanto aos demais. — AI 5028265-91.2026.4.03.0000, 24/09/2026 · Desprovido
@@ -98,6 +190,32 @@ Gerado do índice dos julgados do Relator (2087 julgados, 1898 assuntos). Teses 
 <parameter name="resultado">Desprovido — AI 5028288-37.2026.4.03.0000, 15/09/2026 ·  · Tema 988/STJ
 - Não cabe agravo de instrumento contra decisão que defere perícia técnica, por não constar do rol do artigo 1.015 do CPC e por inexistir urgência que justifique a mitigação da taxatividade. Demais questões do agravo foram rejeitadas, com negativa de provimento ao recurso. — AI 5000484-91.2026.4.03.0001, 31/08/2026 · Não conhecido · Tema 988/STJ
 - Não cabe agravo de instrumento contra decisão que defere perícia técnica, pois a hipótese não consta do rol do artigo 1.015 do CPC e não há urgência ou risco de inutilidade do julgamento na apelação. As demais questões foram desprovidas. — AI 5000403-45.2026.4.03.0001, 31/08/2026 · Parcialmente provido · Tema 988/STJ
+
+## Mora administrativa em aposentadoria por tempo de contribuição (6)
+- A mora administrativa em observar prazo legal viola a duração razoável do processo. Não se conhece da remessa oficial, por decisão monocrática, com base no artigo 496, § 4º, CPC. — RemNecCiv 5032880-02.2022.4.03.6100, 23/03/2023 · Não conhecido
+- Prazo legal excedido em processo administrativo viola a razoável duração do processo. Admite-se ordem para impulsionar o procedimento. Remessa necessária não conhecida com base no artigo 496, § 4º, CPC. — RemNecCiv 5030258-81.2021.4.03.6100, 15/06/2022 · Não conhecido
+- A demora da Administração em observar prazo legal e a duração razoável do processo justificam a concessão da segurança. Em remessa oficial, o relator aplica o artigo 932 do CPC e não conhece da remessa. — RemNecCiv 5003582-12.2021.4.03.6128, 18/01/2022 · Não conhecido
+- A demora excessiva da Administração em decidir processo administrativo viola a razoável duração do processo e o dever de resposta tempestiva. Remessa necessária não conhecida com base no artigo 496, § 4º, II, do CPC. — RemNecCiv 5003245-20.2020.4.03.6108, 02/09/2021 · Não conhecido
+- Há violação à razoável duração do processo e aos prazos da Lei 9.784/1999 quando a Administração não implementa benefício já concedido. Remessa necessária não conhecida por decisão monocrática, com base no art. 496, § 4º, CPC. — RemNecCiv 5002951-62.2020.4.03.6109, 28/05/2021 · Não conhecido
+-  — RemNecCiv 5004071-77.2020.4.03.6130, 14/05/2021 · 
+
+## Mora administrativa em apreciar recurso de benefício previdenciário (6)
+- Não se conhece da remessa necessária em mandado de segurança contra mora administrativa em observar prazo legal. A demora excessiva da Administração viola a razoável duração do processo e o direito de petição. — RemNecCiv 5017593-33.2021.4.03.6100, 27/06/2022 · Não conhecido
+- Há mora administrativa quando o recurso não é apreciado no prazo legal, violando a razoável duração do processo. Remessa necessária não conhecida, com base no artigo 496 do CPC. — RemNecCiv 5019496-74.2019.4.03.6100, 27/06/2022 · Não conhecido
+- Não se conhece da remessa necessária em mandado de segurança que assegurou a apreciação de recurso administrativo no prazo legal. A mora administrativa viola a razoável duração do processo e o direito de petição. — RemNecCiv 5006393-71.2021.4.03.6183, 25/02/2022 · Não conhecido
+- Não se conhece da remessa necessária, com base no artigo 496 do CPC. A demora administrativa em observar prazo legal viola a duração razoável do processo. — RemNecCiv 5001948-10.2021.4.03.6183, 13/10/2021 · Não conhecido
+- A demora administrativa além do prazo legal para decidir recurso viola a razoável duração do processo. Remessa necessária não conhecida, com base no artigo 496 do CPC. — RemNecCiv 5008760-45.2020.4.03.6105, 28/09/2021 · Não conhecido
+- Não se conhece da remessa necessária em mandado de segurança que assegurou a observância do prazo legal para decidir recurso administrativo. A demora administrativa injustificada viola a razoável duração do processo. — RemNecCiv 5025344-08.2020.4.03.6100, 23/07/2021 · Não conhecido
+
+## Mora administrativa em implementação de aposentadoria por tempo de contribuição (6)
+-  — RemNecCiv 5004711-33.2021.4.03.6102, 27/05/2022 · 
+-  — RemNecCiv 5011384-90.2021.4.03.6183, 20/04/2022 · 
+- Não cabe remessa necessária quando o caso se enquadra no artigo 932 do CPC, por decisão monocrática baseada em jurisprudência consolidada. A mora administrativa em observar prazo legal viola a razoável duração do processo.</tese>
+<parameter name="resultado">Não conhecido — RemNecCiv 5000020-79.2021.4.03.6100, 28/03/2022 · 
+-  — RemNecCiv 5017555-21.2021.4.03.6100, 19/11/2021 · 
+- Não cabe remessa necessária quando a decisão se fundamenta em hipóteses do artigo 932 do CPC, por expressa previsão do § 4º do artigo 496. A mora administrativa em observar prazo legal viola a razoável duração do processo.</tese>
+<parameter name="resultado">Não conhecido — RemNecCiv 5001828-29.2020.4.03.6109, 27/10/2021 · 
+-  — RemNecCiv 5011640-88.2021.4.03.6100, 15/10/2021 · 
 
 ## Aposentadoria por idade híbrida; segurado especial rural; ausência de início de prova material (5)
 -  — ApCiv 5265688-77.2026.4.03.9999, 15/09/2026 ·  · Tema 629/STJ
@@ -113,26 +231,20 @@ Gerado do índice dos julgados do Relator (2087 julgados, 1898 assuntos). Teses 
 - Declarações de terceiros sobre cessão de pequena área rural não bastam para provar atividade rural em economia familiar. Diante da falta de prova eficaz, o processo deve ser extinto sem resolução do mérito, com apelação prejudicada. — ApCiv 5004774-36.2023.4.03.9999, 26/05/2026 · Outro · Tema 629/STJ
 -  — ApCiv 5003292-53.2023.4.03.9999, 12/05/2026 ·  · Tema 642/STJ, Tema 629/STJ
 
-## Mora administrativa em aposentadoria por tempo de contribuição; remessa necessária não conhecida (5)
--  — RemNecCiv 5000787-63.2022.4.03.6139, 24/03/2023 · 
-- Não cabe remessa necessária em decisão monocrática fundada no artigo 932 do CPC, conforme o § 4º do artigo 496. A mora administrativa em observar prazo legal, com violação da razoável duração do processo, é matéria já consolidada na jurisprudência. — RemNecCiv 5005065-49.2021.4.03.6105, 10/05/2022 · Não conhecido
-- Não cabe remessa necessária quando a decisão monocrática do relator se fundamenta no artigo 932 do CPC, por jurisprudência consolidada. A demora administrativa em observar prazo legal, com violação da duração razoável do processo, está consolidada na jurisprudência. — RemNecCiv 5001063-30.2021.4.03.6107, 25/03/2022 · Não conhecido
-- Não cabe remessa necessária quando o julgamento se dá monocraticamente com base em jurisprudência dominante ou súmula, nos termos do artigo 932 do CPC. A demora administrativa em observar prazo legal viola a razoável duração do processo. — RemNecCiv 5003011-04.2021.4.03.6108, 25/03/2022 · Não conhecido
-- Há jurisprudência consolidada sobre a mora administrativa em observar prazo legal, afastando a remessa necessária nos casos do artigo 932 do CPC. A decisão monocrática é cabível quando amparada em jurisprudência dominante ou súmula. — RemNecCiv 5024880-47.2021.4.03.6100, 10/02/2022 · Não conhecido
+## Mora administrativa em concessão de aposentadoria por tempo de contribuição (5)
+- Não se conhece da remessa oficial em mandado de segurança que visa garantir o cumprimento de acórdão em processo administrativo previdenciário, com base no artigo 496, § 4º, do CPC, e decisão monocrática nos termos do artigo 932 do CPC. — RemNecCiv 5024160-46.2022.4.03.6100, 29/03/2023 · Não conhecido
+- Não cabe remessa necessária quando a decisão se fundamenta nas hipóteses do artigo 932 do CPC, conforme o § 4º do artigo 496. A mora administrativa na análise de processo com prazo legal viola a duração razoável do processo.</tese>
+<parameter name="resultado">Não conhecido — RemNecCiv 5027688-25.2021.4.03.6100, 27/06/2022 · 
+- A demora excessiva e injustificada da Administração em decidir processo administrativo viola o prazo legal e a razoável duração do processo. Admite-se o julgamento monocrático do recurso com base em jurisprudência dominante. — AI 5020113-30.2021.4.03.0000, 30/05/2022 · Provido
+-  — RemNecCiv 5004209-10.2020.4.03.6109, 30/11/2021 · 
+- Há mora administrativa quando o órgão não cumpre prazo legal para implementar benefício já concedido, violando a razoável duração do processo. Remessa necessária não conhecida por decisão monocrática do relator, nos termos do art. 932 do CPC. — RemNecCiv 5003955-15.2021.4.03.6105, 19/11/2021 · Não conhecido
 
-## Mora administrativa em implementar aposentadoria por tempo de contribuição já concedida (5)
-- A demora da Administração em cumprir decisão administrativa favorável ao segurado, sem justificativa, viola a razoável duração do processo. Cabe mandado de segurança para garantir o cumprimento do acórdão. Remessa necessária não conhecida por decisão monocrática do relator, nos termos do artigo 932 do CPC. — RemNecCiv 5033095-12.2021.4.03.6100, 30/06/2022 · Não conhecido
-- A demora da Administração em cumprir decisão e implementar benefício já concedido viola a razoável duração do processo e os prazos da Lei 9.784/1999. Remessa necessária não conhecida por decisão monocrática, nos termos do art. 932 do CPC e do § 4º do art. 496 do CPC. — RemNecCiv 5018583-24.2021.4.03.6100, 18/04/2022 · Não conhecido
-- Não cabe remessa necessária quando o julgamento se dá monocraticamente com base em jurisprudência dominante ou súmula, nos termos do artigo 932 do CPC. A demora administrativa em cumprir prazo legal pode ser discutida por mandado de segurança, por violar a razoável duração do processo. — RemNecCiv 5018687-16.2021.4.03.6100, 28/03/2022 · Não conhecido
-- A demora excessiva da Administração em observar prazo legal para implementar benefício já concedido viola a razoável duração do processo. Não cabe remessa oficial em hipóteses do artigo 932 do CPC, por decisão monocrática. — RemNecCiv 5022481-45.2021.4.03.6100, 25/03/2022 · Não conhecido
--  — RemNecCiv 5015304-09.2020.4.03.6183, 25/02/2022 · 
-
-## Mora administrativa em decidir recurso sobre benefício previdenciário (5)
-- A Administração deve observar o prazo legal para decidir recurso administrativo, sob pena de violação à duração razoável do processo. A decisão de primeiro grau que garantiu essa apreciação foi mantida, e a remessa oficial não foi conhecida. — RemNecCiv 5035662-16.2021.4.03.6100, 27/06/2022 · Não conhecido
-- Não se conhece da remessa necessária, com base no artigo 496 do CPC. A decisão monocrática segue a jurisprudência consolidada sobre a mora administrativa. — RemNecCiv 5019443-59.2020.4.03.6100, 22/04/2022 · Não conhecido
-- A Administração deve observar o prazo legal para decidir processo administrativo, sob pena de violação à razoável duração do processo. Remessa necessária não conhecida, com base no artigo 496 do CPC. — RemNecCiv 5003748-73.2021.4.03.6183, 18/04/2022 · Não conhecido
-- Não se conhece da remessa necessária. A mora administrativa em observar prazo legal para decidir processo administrativo viola a duração razoável do processo e os artigos 49 e 59, § 1º, da Lei 9.784/1999. — RemNecCiv 5001593-22.2021.4.03.6111, 28/03/2022 · Não conhecido
-- A Administração deve observar o prazo legal para decidir processo administrativo, sob pena de violação à duração razoável do processo. Remessa necessária não conhecida por decisão monocrática. — RemNecCiv 5004123-39.2020.4.03.6109, 28/03/2022 · Não conhecido
+## Mora administrativa em apreciar recurso sobre benefício previdenciário (5)
+- A demora da Administração em observar o prazo legal para decidir processo administrativo viola a razoável duração do processo. A remessa necessária não foi conhecida, com base no artigo 496 do CPC. — RemNecCiv 5027831-14.2021.4.03.6100, 17/02/2023 · Não conhecido
+- Não se conhece da remessa necessária. A mora administrativa em observar prazo legal viola a razoável duração do processo e o direito de petição. — RemNecCiv 5001389-72.2021.4.03.6112, 28/03/2022 · Não conhecido
+- Há mora administrativa quando a Administração não observa prazo legal para decidir processo administrativo, violando a razoável duração do processo. A remessa necessária não foi conhecida com base no artigo 496 do CPC. — RemNecCiv 5006467-08.2020.4.03.6104, 23/07/2021 · Não conhecido
+- Não cabe remessa necessária quando a decisão se enquadra no artigo 932 do CPC, por garantir celeridade na prestação jurisdicional. A demora administrativa em observar prazo legal viola a razoável duração do processo. — RemNecCiv 5014172-48.2019.4.03.6183, 11/05/2021 · Não conhecido
+- A demora excessiva da Administração em decidir processo administrativo viola a razoável duração do processo e o dever de resposta. Remessa necessária não conhecida com base no artigo 496, § 4º, do CPC, por se tratar de hipótese do artigo 932. — RemNecCiv 5012946-71.2020.4.03.6183, 11/05/2021 · Não conhecido
 
 ## Aposentadoria por idade rural de segurada especial; início de prova material com prova testemunhal (4)
 - Início de prova material corroborado por prova testemunhal coerente e convergente comprova o trabalho rural em regime de economia familiar pelo período de carência. Cumprido o requisito etário, a aposentadoria é devida desde o requerimento administrativo, reformando-se apenas os consectários legais. — ApCiv 5062176-07.2025.4.03.9999, 15/09/2026 · Parcialmente provido
@@ -159,23 +271,24 @@ Gerado do índice dos julgados do Relator (2087 julgados, 1898 assuntos). Teses 
 - A desistência do recurso, formulada antes do julgamento, é homologada nos termos do art. 998 do CPC. Com a homologação, transita em julgado a decisão recorrida. — ApCiv 5001626-85.2021.4.03.9999, 11/10/2022 · Outro
 - Homologada a desistência do recurso de apelação, com fundamento no art. 998 do CPC. Determinado o trânsito em julgado e a devolução dos autos à Vara de origem. — ApCiv 6119988-97.2019.4.03.9999, 26/09/2022 · Outro
 
-## Mora administrativa em recurso sobre benefício previdenciário; prazo legal (4)
-- Não se conhece da remessa necessária, com base no artigo 496 do CPC, em caso de mora administrativa em observar prazo legal. A jurisprudência sobre a matéria é consolidada. — RemNecCiv 5012835-74.2022.4.03.6100, 15/02/2023 · Não conhecido
-- A mora administrativa em observar prazo legal para decidir processo administrativo viola a Lei 9.784/1999 e a razoável duração do processo. Remessa necessária não conhecida, com base no art. 496 do CPC. — RemNecCiv 5022997-65.2021.4.03.6100, 28/06/2022 · Não conhecido
--  — RemNecCiv 5020184-65.2021.4.03.6100, 30/04/2022 · 
-- A mora administrativa em observar prazo legal para decidir processo administrativo viola a razoável duração do processo. Remessa necessária não conhecida com base no artigo 496 do CPC. — RemNecCiv 5000104-25.2021.4.03.6183, 25/02/2022 · Não conhecido
+## Mora administrativa em recurso previdenciário; prazo legal para decisão (4)
+- A administração deve decidir o recurso administrativo no prazo legal, sob pena de violação à razoável duração do processo. A remessa oficial não foi conhecida, com base no artigo 496, § 4º, do CPC e no artigo 932 do CPC. — RemNecCiv 5008608-83.2022.4.03.6183, 10/03/2023 · Não conhecido
+-  — RemNecCiv 5017767-55.2019.4.03.6183, 23/07/2021 · 
+- A demora injustificada da Administração em decidir processo administrativo viola o prazo legal e a razoável duração do processo. A remessa oficial não foi conhecida, com base no artigo 496 do CPC. — RemNecCiv 5005335-88.2021.4.03.6100, 13/07/2021 · Não conhecido
+- A demora da Administração em decidir recurso administrativo, além do prazo legal, viola a razoável duração do processo. Remessa necessária não conhecida, com fundamento no artigo 496 do CPC. — RemNecCiv 5004378-94.2020.4.03.6109, 12/07/2021 · Não conhecido
 
-## Mora administrativa em recurso sobre benefício previdenciário (4)
-- Não se conhece da remessa necessária em mandado de segurança contra mora administrativa em observar prazo legal. A jurisprudência do STJ admite julgamento monocrático com base no art. 932, IV e V, do CPC. — RemNecCiv 5017759-31.2022.4.03.6100, 15/02/2023 · Não conhecido
--  — RemNecCiv 5001485-63.2021.4.03.6120, 27/06/2022 · 
-- Não se conhece da remessa necessária em mandado de segurança que assegurou a observância do prazo legal para análise de recurso administrativo. A jurisprudência sobre a mora administrativa está consolidada. — RemNecCiv 5007363-29.2021.4.03.6100, 25/02/2022 · Não conhecido
-- Há mora administrativa quando a Administração não aprecia recurso no prazo legal, violando a razoável duração do processo. A remessa oficial não foi conhecida, com base no artigo 496 do CPC. — RemNecCiv 5026876-17.2020.4.03.6100, 25/02/2022 · Não conhecido
+## Mora administrativa em aposentadoria por tempo de contribuição; remessa oficial não conhecida (4)
+- Não cabe remessa oficial quando o julgamento se dá monocraticamente com base no art. 932 do CPC, conforme o § 4º do art. 496. A demora em cumprir prazo legal para implementar benefício já concedido viola a razoável duração do processo administrativo. — RemNecCiv 5000559-11.2022.4.03.6100, 15/02/2023 · Não conhecido
+- Decisão monocrática do relator com base no artigo 932 do CPC dispensa remessa oficial, nos termos do artigo 496, § 4º, do CPC. A demora administrativa além do prazo legal viola a razoável duração do processo. — RemNecCiv 5016981-95.2021.4.03.6100, 28/03/2022 · Não conhecido
+- Decisão monocrática do relator, fundada em jurisprudência consolidada, dispensa remessa oficial, nos termos do artigo 496, § 4º, CPC. A remessa não foi conhecida. — RemNecCiv 5001462-80.2021.4.03.6100, 25/03/2022 · Não conhecido
+- Não cabe remessa oficial quando o julgamento é monocrático nos termos do artigo 932 do CPC, conforme o artigo 496, § 4º. A demora administrativa em observar prazo legal viola a razoável duração do processo e o direito de petição. — RemNecCiv 5025058-30.2020.4.03.6100, 26/10/2021 · Não conhecido
 
-## Mora administrativa em decidir recurso previdenciário; prazo legal (4)
-- A Administração deve decidir o recurso administrativo dentro do prazo legal, sob pena de violação da razoável duração do processo. Remessa necessária não conhecida, com base no artigo 496 do CPC. — RemNecCiv 5019202-51.2021.4.03.6100, 27/06/2022 · Não conhecido
-- A Administração deve decidir o recurso administrativo dentro do prazo legal, sob pena de violação ao princípio da duração razoável do processo. O texto não informa o resultado final da remessa, pois a decisão a declarou não conhecida. — RemNecCiv 5004893-19.2021.4.03.6102, 16/05/2022 · Não conhecido
-- Não se conhece da remessa necessária quando a sentença concessiva de segurança apenas assegura a observância do prazo legal para análise de recurso administrativo, em consonância com a jurisprudência consolidada sobre mora administrativa. O relator pode decidir monocraticamente com base no art. 932, IV e V, do CPC. — RemNecCiv 5004395-60.2020.4.03.6100, 25/02/2022 · Não conhecido
-- A demora injustificada da Administração em decidir processo administrativo viola a razoável duração do processo e o dever de decidir no prazo legal. Remessa necessária não conhecida, nos termos do artigo 496 do CPC. — RemNecCiv 5006729-33.2021.4.03.6100, 02/02/2022 · Não conhecido
+## Mora administrativa em implantar aposentadoria por tempo de contribuição (4)
+- Excesso de prazo em procedimento administrativo viola a razoável duração do processo e a Lei 9.784/1999. Remessa necessária não conhecida por decisão monocrática, nos termos do art. 496, § 4º, do CPC. — RemNecCiv 5002376-66.2021.4.03.6126, 23/05/2022 · Não conhecido
+-  — RemNecCiv 5004952-32.2021.4.03.6126, 28/03/2022 · 
+- A demora da Administração em observar prazo legal para implementar benefício já concedido viola a razoável duração do processo. Por isso, o mandado de segurança deve ser deferido. Remessa necessária não conhecida, nos termos do artigo 496, § 4º, do CPC, por se tratar de hipótese do artigo 932.</tese>
+<parameter name="resultado">Não conhecido — RemNecCiv 5006589-24.2020.4.03.6103, 24/02/2022 · 
+- Não cabe remessa necessária quando a decisão se fundamenta em julgamento monocrático previsto no artigo 932 do CPC. Aplica-se o artigo 496, § 4º, do CPC, por celeridade processual. — RemNecCiv 5002226-42.2021.4.03.6108, 22/11/2021 · Não conhecido
 
 ## Aposentadoria rural por idade; ausência de início de prova material; extinção sem resolução do mérito (3)
 - A certidão de casamento não informa profissão, e a CTPS e a carta de concessão do cônjuge não comprovam atividade rural pessoal da autora. Sem início de prova material, a prova testemunhal não basta e cabe extinção sem resolução do mérito, sem impedir nova demanda. — ApCiv 5395166-41.2026.4.03.9999, 04/12/2026 · Desprovido · Tema 629/STJ
@@ -215,11 +328,10 @@ Gerado do índice dos julgados do Relator (2087 julgados, 1898 assuntos). Teses 
 - Não há previsão legal para transformar remuneração integral de gestante afastada na pandemia em salário-maternidade para compensação. As Leis 14.151/2021 e 14.311/2022 não criam responsabilidade patrimonial da União, e a pretensão exigiria lei e fonte de custeio específicas.</tese>
 <parameter name="resultado">Desprovido — ApCiv 5004705-05.2021.4.03.6109, 03/08/2023 · 
 
-## Mora administrativa em concessão de aposentadoria por tempo de contribuição (3)
-- Não se conhece da remessa oficial em mandado de segurança que visa garantir o cumprimento de acórdão em processo administrativo previdenciário, com base no artigo 496, § 4º, do CPC, e decisão monocrática nos termos do artigo 932 do CPC. — RemNecCiv 5024160-46.2022.4.03.6100, 29/03/2023 · Não conhecido
-- Não cabe remessa necessária quando a decisão se fundamenta nas hipóteses do artigo 932 do CPC, conforme o § 4º do artigo 496. A mora administrativa na análise de processo com prazo legal viola a duração razoável do processo.</tese>
-<parameter name="resultado">Não conhecido — RemNecCiv 5027688-25.2021.4.03.6100, 27/06/2022 · 
-- A demora excessiva e injustificada da Administração em decidir processo administrativo viola o prazo legal e a razoável duração do processo. Admite-se o julgamento monocrático do recurso com base em jurisprudência dominante. — AI 5020113-30.2021.4.03.0000, 30/05/2022 · Provido
+## Mora administrativa em recurso previdenciário, prazo legal em mandado de segurança (3)
+- A demora da Administração em decidir recurso administrativo, além do prazo legal, viola a razoável duração do processo e o direito de petição. A remessa oficial não foi conhecida, com base no art. 932 e no art. 496, § 4º, do CPC. — RemNecCiv 5018404-56.2022.4.03.6100, 31/03/2023 · Não conhecido
+- A demora excessiva para decidir recurso administrativo viola a razoável duração do processo e a Lei 9.784/1999. Não cabe remessa oficial em hipóteses do artigo 932 do CPC, por decisão monocrática fundada em jurisprudência consolidada. — RemNecCiv 5005540-12.2020.4.03.6114, 28/05/2021 · Não conhecido
+- A demora da Administração em decidir processo administrativo, além do prazo legal, viola a razoável duração do processo e o dever de resposta. Remessa necessária não conhecida, com base no artigo 496, §4º, CPC, em decisão monocrática. — RemNecCiv 5005321-83.2020.4.03.6183, 12/05/2021 · Não conhecido
 
 ## Mora administrativa em revisão de benefício assistencial à pessoa com deficiência (3)
 - A mora administrativa em decidir pedido dentro do prazo legal viola a razoável duração do processo. Remessa oficial não conhecida, com base no artigo 496, § 4º, do CPC, e decisão monocrática do relator. — RemNecCiv 5001340-65.2021.4.03.6133, 22/03/2023 · Não conhecido
@@ -231,27 +343,30 @@ Gerado do índice dos julgados do Relator (2087 julgados, 1898 assuntos). Teses 
 - Remessa oficial não conhecida por decisão monocrática, nos termos do artigo 496, § 4º, do CPC, com base no artigo 932 do CPC. A jurisprudência consolidada reconhece a violação à razoável duração do processo administrativo. — RemNecCiv 5013181-25.2022.4.03.6100, 17/02/2023 · Não conhecido
 - Remessa oficial não conhecida por decisão monocrática, com base no artigo 496, § 4º, do CPC e no artigo 932 do CPC. A jurisprudência é consolidada sobre a razoável duração do processo administrativo. — RemNecCiv 5001312-60.2022.4.03.6134, 17/02/2023 · Não conhecido
 
-## Mora administrativa em aposentadoria por tempo de contribuição; remessa oficial não conhecida (3)
-- Não cabe remessa oficial quando o julgamento se dá monocraticamente com base no art. 932 do CPC, conforme o § 4º do art. 496. A demora em cumprir prazo legal para implementar benefício já concedido viola a razoável duração do processo administrativo. — RemNecCiv 5000559-11.2022.4.03.6100, 15/02/2023 · Não conhecido
-- Decisão monocrática do relator com base no artigo 932 do CPC dispensa remessa oficial, nos termos do artigo 496, § 4º, do CPC. A demora administrativa além do prazo legal viola a razoável duração do processo. — RemNecCiv 5016981-95.2021.4.03.6100, 28/03/2022 · Não conhecido
-- Decisão monocrática do relator, fundada em jurisprudência consolidada, dispensa remessa oficial, nos termos do artigo 496, § 4º, CPC. A remessa não foi conhecida. — RemNecCiv 5001462-80.2021.4.03.6100, 25/03/2022 · Não conhecido
+## Mora administrativa em aposentadoria por tempo de contribuição; remessa necessária (3)
+- Não cabe remessa necessária quando a decisão monocrática se fundamenta no artigo 932 do CPC, conforme o § 4º do artigo 496. A demora administrativa além do prazo legal viola a razoável duração do processo.</tese>
+<parameter name="resultado">Não conhecido — RemNecCiv 5003681-87.2022.4.03.6114, 15/02/2023 · 
+- Não cabe remessa necessária quando a decisão se enquadra no artigo 932 do CPC, nos termos do artigo 496, § 4º. A demora administrativa viola a duração razoável do processo e os prazos da Lei 9.784/1999. — RemNecCiv 5000763-89.2021.4.03.6100, 16/06/2021 · Não conhecido
+- Não cabe remessa necessária quando o julgamento se dá monocraticamente pelo relator, nos termos do artigo 932 do CPC. A mora administrativa em observar prazo legal viola a razoável duração do processo.</tese>
+<parameter name="resultado">Não conhecido — RemNecCiv 5000754-30.2021.4.03.6100, 27/05/2021 · 
 
-## Mora administrativa em apreciar recurso de benefício previdenciário (3)
-- Não se conhece da remessa necessária em mandado de segurança contra mora administrativa em observar prazo legal. A demora excessiva da Administração viola a razoável duração do processo e o direito de petição. — RemNecCiv 5017593-33.2021.4.03.6100, 27/06/2022 · Não conhecido
-- Há mora administrativa quando o recurso não é apreciado no prazo legal, violando a razoável duração do processo. Remessa necessária não conhecida, com base no artigo 496 do CPC. — RemNecCiv 5019496-74.2019.4.03.6100, 27/06/2022 · Não conhecido
-- Não se conhece da remessa necessária em mandado de segurança que assegurou a apreciação de recurso administrativo no prazo legal. A mora administrativa viola a razoável duração do processo e o direito de petição. — RemNecCiv 5006393-71.2021.4.03.6183, 25/02/2022 · Não conhecido
+## Mora administrativa em recurso previdenciário pendente há mais de trinta dias (3)
+-  — ApCiv 5000490-22.2022.4.03.6118, 21/09/2022 · 
+- A Administração deve decidir recurso administrativo dentro do prazo legal, sob pena de violação à razoável duração do processo e à eficiência. Concedida a ordem para análise do recurso em trinta dias. — ApCiv 5001054-68.2021.4.03.6107, 24/06/2022 · Provido
+- A demora excessiva da Administração em decidir recurso administrativo viola o prazo legal e o princípio da razoável duração do processo. Cabe conceder a segurança para que a autoridade analise o recurso em prazo determinado. — ApCiv 5001152-20.2021.4.03.6118, 30/11/2021 · Segurança concedida
 
-## Mora administrativa em implementação de aposentadoria por tempo de contribuição (3)
--  — RemNecCiv 5004711-33.2021.4.03.6102, 27/05/2022 · 
--  — RemNecCiv 5011384-90.2021.4.03.6183, 20/04/2022 · 
-- Não cabe remessa necessária quando o caso se enquadra no artigo 932 do CPC, por decisão monocrática baseada em jurisprudência consolidada. A mora administrativa em observar prazo legal viola a razoável duração do processo.</tese>
-<parameter name="resultado">Não conhecido — RemNecCiv 5000020-79.2021.4.03.6100, 28/03/2022 · 
+## Mora administrativa em cumprimento de acórdão sobre aposentadoria por tempo de contribuição (3)
+- Não cabe remessa necessária em casos decididos monocraticamente com base no art. 932 do CPC, conforme o § 4º do art. 496 do CPC. Mora administrativa em observar prazo legal viola a razoável duração do processo. — RemNecCiv 5001257-17.2022.4.03.6100, 27/05/2022 · Não conhecido
+- Não cabe remessa necessária quando a decisão se funda em jurisprudência dominante, nos termos do artigo 496, § 4º, do CPC. A mora administrativa em observar prazo legal viola a razoável duração do processo.</tese>
+<parameter name="resultado">Outro — RemNecCiv 5007427-58.2020.4.03.6105, 22/11/2021 · 
+- Não cabe remessa necessária quando a decisão monocrática do relator se ampara em jurisprudência dominante, nos termos do artigo 496, § 4º, do CPC. A mora administrativa em observar prazo legal, com violação da razoável duração do processo, é matéria consolidada na jurisprudência.</tese>
+<parameter name="resultado">Não conhecido — RemNecCiv 5000500-57.2021.4.03.6100, 14/06/2021 · 
 
-## Mora administrativa em implantar aposentadoria por tempo de contribuição (3)
-- Excesso de prazo em procedimento administrativo viola a razoável duração do processo e a Lei 9.784/1999. Remessa necessária não conhecida por decisão monocrática, nos termos do art. 496, § 4º, do CPC. — RemNecCiv 5002376-66.2021.4.03.6126, 23/05/2022 · Não conhecido
--  — RemNecCiv 5004952-32.2021.4.03.6126, 28/03/2022 · 
-- A demora da Administração em observar prazo legal para implementar benefício já concedido viola a razoável duração do processo. Por isso, o mandado de segurança deve ser deferido. Remessa necessária não conhecida, nos termos do artigo 496, § 4º, do CPC, por se tratar de hipótese do artigo 932.</tese>
-<parameter name="resultado">Não conhecido — RemNecCiv 5006589-24.2020.4.03.6103, 24/02/2022 · 
+## Mora administrativa em recurso previdenciário; prazo legal; remessa oficial (3)
+- A demora injustificada da Administração em decidir processo administrativo viola a razoável duração do processo e o dever de resposta. Remessa oficial não conhecida, nos termos do artigo 496 do CPC. — RemNecCiv 5025082-24.2021.4.03.6100, 29/04/2022 · Não conhecido
+- Há mora administrativa em observar prazo legal para decidir processo administrativo, violando a duração razoável do processo. A remessa oficial não foi conhecida, com base no artigo 496 do CPC.</tese>
+<parameter name="resultado">Não conhecido — RemNecCiv 5020479-05.2021.4.03.6100, 10/02/2022 · 
+- A mora administrativa em observar prazo legal para decidir recurso viola a razoável duração do processo. Não se conheceu da remessa oficial, com base no artigo 496 do CPC. — RemNecCiv 5015554-42.2020.4.03.6183, 14/10/2021 · Não conhecido
 
 ## Benefício por incapacidade; cerceamento de defesa; laudo pericial suficiente (2)
 - Laudo judicial com elementos suficientes afasta o cerceamento de defesa quando não há vício técnico demonstrado. Não comprovada incapacidade laborativa, a prova testemunhal é desnecessária e a apelação é desprovida. — ApCiv 5423130-09.2026.4.03.9999, 04/12/2026 · Desprovido
@@ -408,21 +523,25 @@ Gerado do índice dos julgados do Relator (2087 julgados, 1898 assuntos). Teses 
 - A demora da Administração em decidir requerimento, além do prazo legal, viola a duração razoável do processo e o direito de petição. A remessa oficial não foi conhecida, com base no artigo 496, CPC. — RemNecCiv 5013597-90.2022.4.03.6100, 11/04/2023 · Não conhecido
 - A Administração deve decidir o requerimento administrativo dentro do prazo legal, sob pena de violação da razoável duração do processo. A remessa necessária não foi conhecida, com base no artigo 496, § 4º, do CPC, e no artigo 932 do CPC. — RemNecCiv 5001626-63.2022.4.03.6115, 28/03/2023 · Não conhecido
 
-## Mora administrativa em aposentadoria por tempo de contribuição (2)
-- A mora administrativa em observar prazo legal viola a duração razoável do processo. Não se conhece da remessa oficial, por decisão monocrática, com base no artigo 496, § 4º, CPC. — RemNecCiv 5032880-02.2022.4.03.6100, 23/03/2023 · Não conhecido
-- Prazo legal excedido em processo administrativo viola a razoável duração do processo. Admite-se ordem para impulsionar o procedimento. Remessa necessária não conhecida com base no artigo 496, § 4º, CPC. — RemNecCiv 5030258-81.2021.4.03.6100, 15/06/2022 · Não conhecido
+## Mora administrativa em recurso previdenciário; prazo para decidir (2)
+- A demora excessiva da Administração em decidir recurso administrativo viola o prazo legal e a razoável duração do processo. Por isso, a remessa oficial não foi conhecida, com base no artigo 496, CPC. — RemNecCiv 5008210-79.2022.4.03.6105, 28/03/2023 · Não conhecido
+- A jurisprudência considera excessiva a demora da Administração em decidir pedido ou recurso administrativo, por violar o prazo legal e a razoável duração do processo. Na remessa oficial, o relator não conheceu do recurso. — RemNecCiv 5004247-15.2021.4.03.6100, 14/10/2021 · Não conhecido
 
 ## Indenização por danos morais por cessação de auxílio-doença após perícia administrativa (2)
 -  — ApCiv 5002596-19.2019.4.03.6002, 20/03/2023 · 
 - A cessação de auxílio-doença por perícia administrativa, sem conduta particularmente gravosa, não gera dano moral indenizável. O indeferimento insere-se no regular exercício do poder-dever da Administração. — ApCiv 5004594-70.2020.4.03.6104, 23/09/2022 · Desprovido
 
+## Mora administrativa em decidir recurso previdenciário; prazo legal da Lei 9.784/1999 (2)
+- A administração deve decidir o recurso administrativo no prazo legal, sob pena de violação da razoável duração do processo. Remessa necessária não conhecida, com base no artigo 496, CPC, por decisão monocrática do relator. — RemNecCiv 5012029-39.2022.4.03.6100, 15/03/2023 · Não conhecido
+- A demora da Administração em decidir processo administrativo além do prazo legal viola a razoável duração do processo e o dever de resposta tempestiva. Remessa necessária não conhecida, com fundamento no artigo 496 do CPC. — RemNecCiv 5016762-82.2021.4.03.6100, 20/01/2022 · Não conhecido
+
 ## Mora administrativa em recurso sobre benefício previdenciário; multa diária em mandado de segurança (2)
 - Reconhece-se o dever da Administração de decidir recurso no prazo legal, mas a multa diária não se mantém. Remessa necessária conhecida em parte e provida parcialmente, nos termos do artigo 932 do CPC. — RemNecCiv 5000516-54.2022.4.03.6139, 17/02/2023 · Parcialmente provido
 -  — RemNecCiv 5000552-65.2022.4.03.6117, 17/02/2023 · 
 
-## Mora administrativa em apreciar recurso sobre benefício previdenciário (2)
-- A demora da Administração em observar o prazo legal para decidir processo administrativo viola a razoável duração do processo. A remessa necessária não foi conhecida, com base no artigo 496 do CPC. — RemNecCiv 5027831-14.2021.4.03.6100, 17/02/2023 · Não conhecido
-- Não se conhece da remessa necessária. A mora administrativa em observar prazo legal viola a razoável duração do processo e o direito de petição. — RemNecCiv 5001389-72.2021.4.03.6112, 28/03/2022 · Não conhecido
+## Mora administrativa em recurso sobre benefício previdenciário; prazo legal em mandado de segurança (2)
+- A Administração deve apreciar recurso administrativo dentro do prazo legal, sob pena de violação da razoável duração do processo. Remessa necessária não conhecida, com base no artigo 496 do CPC. — RemNecCiv 5012628-75.2022.4.03.6100, 15/02/2023 · Não conhecido
+-  — RemNecCiv 5000113-42.2021.4.03.6100, 12/08/2021 · 
 
 ## Mora administrativa em apreciar recurso previdenciário em mandado de segurança (2)
 - Não se conhece da remessa necessária. A mora administrativa em observar prazo legal viola a razoável duração do processo e o direito de petição. — RemNecCiv 5017127-05.2022.4.03.6100, 15/02/2023 · Não conhecido
@@ -441,27 +560,50 @@ Gerado do índice dos julgados do Relator (2087 julgados, 1898 assuntos). Teses 
 <parameter name="resultado">Provido — ApCiv 5003042-21.2021.4.03.6109, 24/11/2022 · 
 - O recurso pendente de julgamento no Conselho de Recursos da Previdência Social, órgão vinculado ao Ministério da Economia, afasta a legitimidade passiva do INSS. Por isso, a autarquia deve ser excluída da lide. — ApCiv 5016419-71.2021.4.03.6105, 26/09/2022 · Provido
 
-## Mora administrativa em recurso previdenciário pendente há mais de trinta dias (2)
--  — ApCiv 5000490-22.2022.4.03.6118, 21/09/2022 · 
-- A Administração deve decidir recurso administrativo dentro do prazo legal, sob pena de violação à razoável duração do processo e à eficiência. Concedida a ordem para análise do recurso em trinta dias. — ApCiv 5001054-68.2021.4.03.6107, 24/06/2022 · Provido
-
 ## Mora administrativa em recurso sobre aposentadoria por tempo de contribuição (2)
 - Há mora administrativa quando a Administração não observa o prazo legal para decidir processo administrativo, violando a duração razoável do processo. Com base no art. 496, § 4º, do CPC, não se conhece da remessa necessária nessa hipótese. — RemNecCiv 5014468-36.2020.4.03.6183, 30/06/2022 · Não conhecido
 - A demora da Administração em decidir recurso administrativo, além do prazo legal, viola a duração razoável do processo e a Lei 9.784/1999. Remessa necessária não conhecida, com base no artigo 496, § 4º, do CPC, e decisão monocrática do relator. — RemNecCiv 5023111-04.2021.4.03.6100, 30/06/2022 · Não conhecido
+
+## Mandado de segurança. Demora na análise de recurso administrativo previdenciário. Ilegitimidade passiva do INSS (2)
+- A alegação de ilegitimidade passiva não prospera, pois o processo administrativo ficou parado por demora da autoridade impetrada antes de ser remetido à instância recursal. Aplica-se o princípio da duração razoável do processo e os deveres de eficiência e razoabilidade da Administração. — ApCiv 5001003-70.2021.4.03.6135, 31/05/2022 · Desprovido
+- A alegação de ilegitimidade passiva não é acolhida. O processo administrativo foi retido pela demora em diligência da autoridade impetrada, antes de voltar à instância recursal. Dever de célere tramitação decorre da duração razoável do processo e da eficiência administrativa. — ApelRemNec 5013930-26.2018.4.03.6183, 26/01/2022 · Desprovido
 
 ## Mora administrativa em recurso previdenciário em mandado de segurança (2)
 - Remessa necessária não conhecida com base no artigo 496 do CPC, em decisão monocrática do relator. A mora administrativa em observar prazo legal viola a razoável duração do processo. — RemNecCiv 5008486-05.2021.4.03.6119, 23/05/2022 · Não conhecido
 - A Administração deve decidir recurso administrativo dentro do prazo legal, sob pena de violação à duração razoável do processo. A remessa oficial não foi conhecida, com fundamento no artigo 496 do CPC. — RemNecCiv 5009856-21.2021.4.03.6183, 22/04/2022 · Não conhecido
 
-## Mora administrativa em recurso previdenciário; prazo legal; remessa oficial (2)
-- A demora injustificada da Administração em decidir processo administrativo viola a razoável duração do processo e o dever de resposta. Remessa oficial não conhecida, nos termos do artigo 496 do CPC. — RemNecCiv 5025082-24.2021.4.03.6100, 29/04/2022 · Não conhecido
-- Há mora administrativa em observar prazo legal para decidir processo administrativo, violando a duração razoável do processo. A remessa oficial não foi conhecida, com base no artigo 496 do CPC.</tese>
-<parameter name="resultado">Não conhecido — RemNecCiv 5020479-05.2021.4.03.6100, 10/02/2022 · 
+## Mora administrativa em recurso previdenciário; mandado de segurança; remessa necessária (2)
+- A demora excessiva e injustificada da Administração em decidir processo administrativo viola o dever de decidir no prazo legal e a razoável duração do processo. Não se conhece da remessa necessária, por ser o caso de decisão monocrática do relator. — RemNecCiv 5008120-65.2021.4.03.6183, 18/05/2022 · Não conhecido
+- Não cabe remessa necessária nas hipóteses do artigo 932 do CPC, por decisão monocrática fundada em jurisprudência consolidada. A mora administrativa em observar prazo legal viola a razoável duração do processo administrativo.</tese>
+<parameter name="resultado">Não conhecido — RemNecCiv 5022196-86.2020.4.03.6100, 21/06/2021 · 
 
 ## Mora administrativa em decidir recurso previdenciário em mandado de segurança (2)
 - Não se conhece da remessa necessária em mandado de segurança contra mora administrativa em decidir recurso previdenciário. A jurisprudência consolidada reconhece o direito à razoável duração do processo administrativo.</tese>
 <parameter name="resultado">Não conhecido — RemNecCiv 5019657-16.2021.4.03.6100, 25/04/2022 · 
 - A demora injustificada da Administração em decidir processo administrativo viola o prazo legal e a razoável duração do processo. Remessa necessária não conhecida, nos termos do artigo 496 do CPC. — RemNecCiv 5008358-82.2021.4.03.6119, 28/03/2022 · Não conhecido
+
+## Mora administrativa na implementação de aposentadoria por idade já concedida (2)
+- Não cabe remessa necessária quando a decisão se fundamenta em jurisprudência dominante e em súmula ou julgados de tribunais superiores, nos termos do artigo 496, § 4º, do CPC. A mora em observar prazo legal, sem razão justificada, viola a razoável duração do processo administrativo.</tese>
+<parameter name="resultado">Não conhecido — RemNecCiv 5004504-56.2020.4.03.6106, 13/04/2022 · 
+- Não cabe remessa necessária quando a decisão se enquadra nas hipóteses do artigo 932 do CPC, por expressa previsão do § 4º do artigo 496. Mora administrativa em implementar benefício já concedido viola a razoável duração do processo.</tese>
+<parameter name="resultado">Não conhecido — RemNecCiv 5000580-85.2021.4.03.6111, 30/07/2021 · 
+
+## Mora administrativa em apreciar recurso previdenciário; prazo legal (2)
+- A mora administrativa em observar o prazo legal para decidir recurso administrativo viola a razoável duração do processo. Por isso, a sentença que concedeu a segurança para garantir a apreciação do recurso foi mantida em remessa necessária, que não foi conhecida. — RemNecCiv 5004464-92.2020.4.03.6100, 18/01/2022 · Não conhecido
+- A Administração deve decidir os recursos administrativos no prazo legal, sob pena de violação da razoável duração do processo. A remessa oficial não foi conhecida, com base no artigo 496 do CPC. — RemNecCiv 5022032-24.2020.4.03.6100, 08/07/2021 · Não conhecido
+
+## Mora administrativa em recurso previdenciário; prazo legal; remessa necessária em mandado de segurança (2)
+- A Administração deve observar o prazo legal para decidir recurso administrativo, em respeito à razoável duração do processo. Em remessa necessária, o relator não conheceu do recurso, com base no artigo 496 do CPC. — RemNecCiv 5003379-37.2021.4.03.6100, 14/10/2021 · Não conhecido
+- Não se conhece da remessa necessária em mandado de segurança que determinou a observância do prazo legal para análise de recurso administrativo. A mora administrativa viola a duração razoável do processo e as regras da Lei 9.784/1999. — RemNecCiv 5000123-86.2021.4.03.6100, 24/09/2021 · Não conhecido
+
+## Mora administrativa em decidir recurso previdenciário (2)
+- Não se conhece da remessa necessária, com base no artigo 496 do CPC. A jurisprudência consolidada reconhece a mora administrativa em observar prazo legal para decidir processo administrativo. — RemNecCiv 5001412-61.2020.4.03.6109, 28/09/2021 · Não conhecido
+- A mora da Administração em observar prazo legal para decidir processo administrativo viola a razoável duração do processo. Não se conhece da remessa oficial, por decisão monocrática, com base em jurisprudência consolidada. — RemNecCiv 5003727-55.2021.4.03.6100, 22/09/2021 · Não conhecido
+
+## Mora administrativa em recurso previdenciário, prazo legal, mandado de segurança (2)
+- A mora da Administração em decidir recurso administrativo, além do prazo legal, viola o dever de razoável duração do processo. Não se conhece da remessa oficial nos termos do artigo 496, § 4º, CPC, por se tratar de hipótese de julgamento monocrático.</tese>
+<parameter name="resultado">Outro — RemNecCiv 5003406-54.2020.4.03.6100, 01/06/2021 · 
+- A Administração deve decidir o recurso administrativo dentro do prazo legal, sob pena de violação à razoável duração do processo. Remessa necessária não conhecida com base no artigo 496, § 4º, do CPC, em alinhamento ao artigo 932 do CPC. — RemNecCiv 5004238-87.2020.4.03.6100, 27/05/2021 · Não conhecido
 
 ## Revisão de RMI com integração de auxílio-alimentação pago por vale, cartão ou tíquete até 11/11/2017; embargos rejeitados (1)
 - A repercussão geral não suspende automaticamente os processos, exigindo determinação específica de sobrestamento. Os embargos não se prestam à rediscussão do mérito, e os consectários devem observar os critérios fixados para cada período, em razão das EC 113/2021 e 136/2025. — ApelRemNec 5003036-73.2023.4.03.6002, 07/12/2026 · Embargos rejeitados · Tema 600/STF, Tema 810/STF, Tema 1.419/STF, Tema 1.437/STF, Tema 1.457/STF, Tema 1.484/STF
@@ -1264,9 +1406,6 @@ Gerado do índice dos julgados do Relator (2087 julgados, 1898 assuntos). Teses 
 ## Salário-maternidade de contribuinte individual sem carência em mandado de segurança (1)
 - A exigência de carência para salário-maternidade de contribuinte individual foi declarada inconstitucional, mas a qualidade de segurada na data do parto deve ser comprovada. Efeitos patrimoniais anteriores à impetração não são devidos na via mandamental. — ApCiv 5000073-21.2025.4.03.6003, 14/11/2026 · Parcialmente provido · Tema 831/STF
 
-## Aposentadoria rural por idade; tutela de urgência; comprovante de residência (1)
-- A tutela provisória de urgência exige a presença cumulativa da probabilidade do direito e do perigo de dano, nos termos do artigo 300 do CPC. A ausência de um dos requisitos basta para o indeferimento. — AI 5027471-70.2026.4.03.0000, 14/11/2026 · Desprovido
-
 ## Aposentadoria por tempo de contribuição; reconhecimento de tempo rural em regime de economia familiar; início de prova material insuficiente (1)
 - A prova de atividade rural exige início de prova material eficaz, corroborado por prova testemunhal idônea, e não pode ser suprida apenas por testemunhas. Documentos que qualificam o cônjuge como lavrador, sem comprovar trabalho pessoal da segurada, e registro urbano posterior não bastam para o reconhecimento do período.</tese>
 <parameter name="resultado">Desprovido — ApCiv 0002889-76.2016.4.03.6003, 14/11/2026 · 
@@ -1284,6 +1423,9 @@ Gerado do índice dos julgados do Relator (2087 julgados, 1898 assuntos). Teses 
 
 ## Aposentadoria por idade rural; segurada especial; regime de economia familiar não comprovado (1)
 - A prova material e testemunhal não demonstrou participação pessoal da segurada em atividade rural em regime de economia familiar durante a carência, diante de arrendamentos do imóvel a terceiros e vínculos do cônjuge. Diante da deficiência probatória, o processo é extinto sem resolução do mérito, possibilitando nova propositura com provas adequadas. — ApCiv 5000728-93.2025.4.03.6002, 14/11/2026 · Outro · Tema 629/STJ
+
+## Aposentadoria rural por idade; tutela de urgência; comprovante de residência (1)
+- A tutela provisória de urgência exige a presença cumulativa da probabilidade do direito e do perigo de dano, nos termos do artigo 300 do CPC. A ausência de um dos requisitos basta para o indeferimento. — AI 5027471-70.2026.4.03.0000, 14/11/2026 · Desprovido
 
 ## Servidora pública; lapso entre exoneração estadual e posse federal; regras de transição de aposentadoria (1)
 - Pedido de efeito suspensivo à apelação julgado improcedente, sem exame exauriente da matéria. Na sentença, o curto intervalo entre os vínculos foi considerado compatível com a continuidade do serviço público para fins de transição. — SuspApel 5009910-33.2026.4.03.0000, 13/11/2026 · Outro · Tema 139/STF
@@ -5748,9 +5890,6 @@ Gerado do índice dos julgados do Relator (2087 julgados, 1898 assuntos). Teses 
 ## Mora administrativa em recurso previdenciário; prazo legal; razoável duração do processo (1)
 - A Administração deve decidir o recurso administrativo dentro do prazo legal, sob pena de violação da razoável duração do processo. A remessa oficial não foi conhecida com base no artigo 496, § 4º, do CPC, por se tratar de hipótese de julgamento monocrático. — RemNecCiv 5001626-76.2022.4.03.6143, 11/04/2023 · Não conhecido
 
-## Mora administrativa em recurso previdenciário, prazo legal em mandado de segurança (1)
-- A demora da Administração em decidir recurso administrativo, além do prazo legal, viola a razoável duração do processo e o direito de petição. A remessa oficial não foi conhecida, com base no art. 932 e no art. 496, § 4º, do CPC. — RemNecCiv 5018404-56.2022.4.03.6100, 31/03/2023 · Não conhecido
-
 ## Mora administrativa em concessão de benefício previdenciário; prazo legal em processo administrativo (1)
 -  — RemNecCiv 5026103-98.2022.4.03.6100, 31/03/2023 · 
 
@@ -5759,9 +5898,6 @@ Gerado do índice dos julgados do Relator (2087 julgados, 1898 assuntos). Teses 
 
 ## Mora administrativa em aposentadoria por tempo de contribuição; razoável duração do processo (1)
 - A mora administrativa em observar prazo legal em processo administrativo viola a razoável duração do processo e os deveres de decidir previstos na Lei 9.784/1999. Remessa necessária não conhecida, com fundamento no artigo 496, § 4º, do CPC, por aplicação do artigo 932 do CPC. — RemNecCiv 5016617-26.2021.4.03.6100, 29/03/2023 · Não conhecido
-
-## Mora administrativa em recurso previdenciário; prazo para decidir (1)
-- A demora excessiva da Administração em decidir recurso administrativo viola o prazo legal e a razoável duração do processo. Por isso, a remessa oficial não foi conhecida, com base no artigo 496, CPC. — RemNecCiv 5008210-79.2022.4.03.6105, 28/03/2023 · Não conhecido
 
 ## Mora administrativa em recurso de benefício previdenciário (1)
 - A Administração deve decidir o processo administrativo dentro do prazo legal, sob pena de violação da razoável duração do processo. Na remessa oficial, o relator não conheceu do reexame com base no artigo 496, § 4º, do CPC. — RemNecCiv 5011843-16.2022.4.03.6100, 27/03/2023 · Não conhecido
@@ -5790,14 +5926,8 @@ Gerado do índice dos julgados do Relator (2087 julgados, 1898 assuntos). Teses 
 ## Mandado de segurança contra omissão do INSS em recurso de benefício acidentário (1)
 - Não há perda de objeto quando o ato omissivo persiste após a impetração. O processo deve ser extinto sem resolução do mérito quando a autoridade informa que aguarda decisão de órgão externo. Apelação desprovida por decisão monocrática. — ApCiv 5001873-05.2022.4.03.6128, 15/03/2023 · Desprovido
 
-## Mora administrativa em decidir recurso previdenciário; prazo legal da Lei 9.784/1999 (1)
-- A administração deve decidir o recurso administrativo no prazo legal, sob pena de violação da razoável duração do processo. Remessa necessária não conhecida, com base no artigo 496, CPC, por decisão monocrática do relator. — RemNecCiv 5012029-39.2022.4.03.6100, 15/03/2023 · Não conhecido
-
 ## Mora administrativa em aposentadoria por idade; remessa oficial em mandado de segurança (1)
 -  — RemNecCiv 5025506-32.2022.4.03.6100, 10/03/2023 · 
-
-## Mora administrativa em recurso previdenciário; prazo legal para decisão (1)
-- A administração deve decidir o recurso administrativo no prazo legal, sob pena de violação à razoável duração do processo. A remessa oficial não foi conhecida, com base no artigo 496, § 4º, do CPC e no artigo 932 do CPC. — RemNecCiv 5008608-83.2022.4.03.6183, 10/03/2023 · Não conhecido
 
 ## Perda de objeto de agravo de instrumento em mandado de segurança sobre análise de DCTF retificadora (1)
 - Com a análise requerida e a expedição da certidão, perde o objeto o agravo contra decisão que indeferiu liminar. A agravante não manifestou interesse no prosseguimento do recurso. — AI 5028234-13.2022.4.03.0000, 09/03/2023 · Prejudicado
@@ -5855,13 +5985,6 @@ Gerado do índice dos julgados do Relator (2087 julgados, 1898 assuntos). Teses 
 
 ## Mora administrativa em aposentadoria por tempo de contribuição; remessa necessária em mandado de segurança (1)
 - Não cabe remessa necessária quando a decisão monocrática do relator se ampara em súmula ou jurisprudência dominante, nos termos do artigo 496, § 4º, CPC. Há jurisprudência consolidada sobre a mora administrativa em observar prazo legal. — RemNecCiv 5003832-74.2021.4.03.6183, 15/02/2023 · Outro
-
-## Mora administrativa em aposentadoria por tempo de contribuição; remessa necessária (1)
-- Não cabe remessa necessária quando a decisão monocrática se fundamenta no artigo 932 do CPC, conforme o § 4º do artigo 496. A demora administrativa além do prazo legal viola a razoável duração do processo.</tese>
-<parameter name="resultado">Não conhecido — RemNecCiv 5003681-87.2022.4.03.6114, 15/02/2023 · 
-
-## Mora administrativa em recurso sobre benefício previdenciário; prazo legal em mandado de segurança (1)
-- A Administração deve apreciar recurso administrativo dentro do prazo legal, sob pena de violação da razoável duração do processo. Remessa necessária não conhecida, com base no artigo 496 do CPC. — RemNecCiv 5012628-75.2022.4.03.6100, 15/02/2023 · Não conhecido
 
 ## Mora administrativa em recurso sobre benefício previdenciário; remessa necessária não conhecida (1)
 - A demora injustificada da Administração em decidir processo administrativo viola a razoável duração do processo e o prazo legal. O reexame necessário não foi conhecido, nos termos do artigo 496 do CPC. — RemNecCiv 5000188-12.2021.4.03.6123, 15/02/2023 · Não conhecido
@@ -6111,14 +6234,8 @@ Gerado do índice dos julgados do Relator (2087 julgados, 1898 assuntos). Teses 
 ## Mora administrativa em pedido de benefício previdenciário; remessa oficial não conhecida (1)
 - Está consolidada a jurisprudência de que a Administração deve apreciar pedidos administrativos dentro do prazo legal, respeitada a duração razoável do processo. Com base no art. 496, § 4º, CPC, e no art. 932 do CPC, não se conhece da remessa oficial. — RemNecCiv 5023759-81.2021.4.03.6100, 14/06/2022 · Não conhecido
 
-## Mandado de segurança. Demora na análise de recurso administrativo previdenciário. Ilegitimidade passiva do INSS (1)
-- A alegação de ilegitimidade passiva não prospera, pois o processo administrativo ficou parado por demora da autoridade impetrada antes de ser remetido à instância recursal. Aplica-se o princípio da duração razoável do processo e os deveres de eficiência e razoabilidade da Administração. — ApCiv 5001003-70.2021.4.03.6135, 31/05/2022 · Desprovido
-
 ## Mora administrativa em revisão de aposentadoria por tempo de contribuição (1)
 - Descumprido o prazo legal para decisão administrativa, a demora viola a razoável duração do processo. Cabe julgamento monocrático e não se conhece da remessa oficial, nos termos do art. 496, § 4º, do CPC. — RemNecCiv 5034697-38.2021.4.03.6100, 30/05/2022 · Não conhecido
-
-## Mora administrativa em cumprimento de acórdão sobre aposentadoria por tempo de contribuição (1)
-- Não cabe remessa necessária em casos decididos monocraticamente com base no art. 932 do CPC, conforme o § 4º do art. 496 do CPC. Mora administrativa em observar prazo legal viola a razoável duração do processo. — RemNecCiv 5001257-17.2022.4.03.6100, 27/05/2022 · Não conhecido
 
 ## Mora administrativa em recurso previdenciário; prazo legal da Lei 9.784/1999 (1)
 - A Administração deve observar o prazo legal para decidir recurso administrativo, sob pena de violação da razoável duração do processo. Remessa necessária não conhecida, com base no artigo 496, § 4º, CPC, e no artigo 932 do CPC. — RemNecCiv 5005045-43.2021.4.03.6110, 24/05/2022 · Não conhecido
@@ -6133,9 +6250,6 @@ Gerado do índice dos julgados do Relator (2087 julgados, 1898 assuntos). Teses 
 
 ## Demora do INSS em requerimento de aposentadoria por tempo de contribuição; mandado de segurança (1)
 -  — ApelRemNec 5000229-15.2021.4.03.6111, 23/05/2022 · 
-
-## Mora administrativa em recurso previdenciário; mandado de segurança; remessa necessária (1)
-- A demora excessiva e injustificada da Administração em decidir processo administrativo viola o dever de decidir no prazo legal e a razoável duração do processo. Não se conhece da remessa necessária, por ser o caso de decisão monocrática do relator. — RemNecCiv 5008120-65.2021.4.03.6183, 18/05/2022 · Não conhecido
 
 ## Mandado de segurança contra demora na análise de recurso administrativo de revisão de aposentadoria (1)
 - A demora na fase recursal, originada em diligência pendente da autoridade impetrada, enseja legitimidade passiva. Não importa que o recurso estivesse posteriormente em outra instância. Viola-se a duração razoável do processo e a eficiência administrativa. — ApelRemNec 5000718-85.2021.4.03.6100, 17/05/2022 · Desprovido
@@ -6170,10 +6284,6 @@ Gerado do índice dos julgados do Relator (2087 julgados, 1898 assuntos). Teses 
 
 ## Mora do INSS em analisar recurso administrativo de benefício previdenciário (1)
 -  — ApelRemNec 5002117-52.2021.4.03.6100, 18/04/2022 · 
-
-## Mora administrativa na implementação de aposentadoria por idade já concedida (1)
-- Não cabe remessa necessária quando a decisão se fundamenta em jurisprudência dominante e em súmula ou julgados de tribunais superiores, nos termos do artigo 496, § 4º, do CPC. A mora em observar prazo legal, sem razão justificada, viola a razoável duração do processo administrativo.</tese>
-<parameter name="resultado">Não conhecido — RemNecCiv 5004504-56.2020.4.03.6106, 13/04/2022 · 
 
 ## Mora do INSS em apreciar pedido de CTC em mandado de segurança (1)
 -  — ApelRemNec 5003594-26.2021.4.03.6128, 12/04/2022 · 
@@ -6253,3 +6363,393 @@ Gerado do índice dos julgados do Relator (2087 julgados, 1898 assuntos). Teses 
 ## Mandado de segurança. Desistência após julgamento de recurso administrativo. Remessa oficial prejudicada (1)
 - É lícito ao impetrante desistir do mandado de segurança a qualquer momento antes do término do julgamento, independentemente de aquiescência da autoridade coatora. A desistência não visa impedir revisão de ilegalidade, pois a jurisprudência é favorável ao impetrante e não há prejuízo à Fazenda Pública.</tese>
 <parameter name="palavras_chave">["mandado de segurança", "desistência", "remessa necessária", "recurso administrativo", "benefício previdenciário", "perda de objeto"] — RemNecCiv 5004170-22.2020.4.03.6106, 31/01/2022 · Outro · Tema 530/STF
+
+## Mora administrativa em retificação de Certidão de Tempo de Contribuição (1)
+- Não cabe remessa oficial em caso de julgamento monocrático nos termos do artigo 932 do CPC, conforme o § 4º do artigo 496 do CPC. A mora administrativa na apreciação de pedido viola a razoável duração do processo. — RemNecCiv 5004780-65.2021.4.03.6102, 27/01/2022 · Não conhecido
+
+## Mora do INSS em decidir recurso administrativo previdenciário (1)
+- A demora excessiva da Administração em decidir processo administrativo viola a razoável duração do processo e a eficiência. Cabe ao Poder Público decidir o recurso dentro de prazo razoável. — ApCiv 5000932-41.2021.4.03.6144, 27/01/2022 · Provido
+
+## Cumprimento de acórdão administrativo de benefício previdenciário; perda de objeto (1)
+- Praticado o ato cuja omissão gerou a demanda, há perda de objeto e falta de interesse de agir superveniente. Apelação desprovida por decisão monocrática, com base em jurisprudência consolidada do STJ. — ApCiv 5013280-08.2020.4.03.6183, 26/01/2022 · Desprovido
+
+## Mora administrativa em recurso previdenciário; prazo legal (1)
+-  — RemNecCiv 5014073-44.2020.4.03.6183, 25/01/2022 · 
+
+## Mora administrativa em aposentadoria por tempo de contribuição; prazo em processo administrativo (1)
+- A demora da Administração em observar o prazo legal para decidir processo administrativo viola a razoável duração do processo. Remessa necessária não conhecida, com fundamento no artigo 496, § 4º, do CPC, e no artigo 932 do CPC. — RemNecCiv 5003243-38.2020.4.03.6112, 24/01/2022 · Não conhecido
+
+## Mora administrativa em recurso sobre benefício assistencial; prazo do artigo 49 da Lei 9.784/1999 (1)
+- A demora injustificada na análise de recurso administrativo viola o prazo legal e a razoável duração do processo, justificando a concessão da ordem. A ilegitimidade passiva confunde-se com o mérito e é examinada com ele. — ApelRemNec 5000207-84.2021.4.03.6004, 21/01/2022 · Desprovido
+
+## Mora administrativa em pedido de aposentadoria por tempo de contribuição; prazo para análise (1)
+- A demora injustificada na análise de pedido administrativo viola o prazo legal e a razoável duração do processo, autorizando ordem para decisão. A multa diária, porém, não deve ser mantida. — ApelRemNec 5000306-54.2021.4.03.6004, 21/01/2022 · Parcialmente provido
+
+## Desistência de mandado de segurança após sentença concessiva, benefício previdenciário (1)
+- É lícito ao impetrante desistir da ação de mandado de segurança a qualquer tempo antes do término do julgamento, independentemente de aquiescência da autoridade coatora, mesmo após sentença concessiva. Homologada a desistência, extingue-se o processo sem resolução do mérito e fica prejudicada a remessa necessária.</tese>
+<parameter name="resultado">Prejudicado — RemNecCiv 5023347-87.2020.4.03.6100, 21/01/2022 ·  · Tema 530/STF
+
+## Mora administrativa em pedido de saldo residual de benefício previdenciário (1)
+- A Administração deve decidir pedido administrativo dentro de prazo razoável, conforme a Lei 9.784/1999 e o princípio da duração razoável do processo. Mora injustificada autoriza determinação judicial para apreciação do pedido. — ApCiv 5009045-19.2021.4.03.6100, 21/01/2022 · Parcialmente provido
+
+## Mora administrativa em benefício de aposentadoria por tempo de contribuição (1)
+- Remessa necessária não conhecida por decisão monocrática, com base no artigo 496, §4º, do CPC, em hipótese de mora administrativa já consolidada na jurisprudência. Julgado com fundamento no artigo 932 do CPC. — RemNecCiv 5006517-54.2021.4.03.6183, 18/01/2022 · Não conhecido
+
+## Mora administrativa em benefício de salário-maternidade; prazo para análise de pedido (1)
+- A mora administrativa em observar prazo legal para decidir pedido viola a razoável duração do processo e a Lei 9.784/1999. Caso admitido, a remessa necessária não foi conhecida com base no artigo 496, § 4º, CPC.</tese>
+<parameter name="resultado">Não conhecido — RemNecCiv 5000035-18.2021.4.03.6110, 18/01/2022 · 
+
+## Mora administrativa em recurso previdenciário; prazo em mandado de segurança (1)
+- A demora da Administração em decidir recurso administrativo, além do prazo legal, viola a razoável duração do processo e o dever de resposta. Remessa necessária não conhecida, com base no artigo 496, § 4º, CPC, e decisão monocrática nos termos do artigo 932 do CPC. — RemNecCiv 5024847-91.2020.4.03.6100, 18/01/2022 · Não conhecido
+
+## Mora administrativa em pedido de revisão de benefício previdenciário (1)
+- Não se conhece da remessa necessária quando a mora administrativa em observar prazo legal já tem jurisprudência consolidada. A solução segue o artigo 932 do CPC, aplicado por força do § 4º do artigo 496. — RemNecCiv 5013359-08.2021.4.03.6100, 17/01/2022 · Não conhecido
+
+## Mora administrativa em análise de aposentadoria por tempo de contribuição de pessoa com deficiência (1)
+- Remessa necessária não conhecida por decisão monocrática, com base no artigo 496, § 4º, do CPC e no artigo 932 do CPC. A mora administrativa em observar prazo legal está consolidada na jurisprudência. — RemNecCiv 5011998-72.2020.4.03.6105, 17/01/2022 · Não conhecido
+
+## Mora administrativa em pedido de aposentadoria por idade; duração razoável do processo (1)
+- A mora da Administração em decidir pedido administrativo, além do prazo legal, viola a duração razoável do processo e as regras da Lei 9.784/1999. Remessa necessária não conhecida, com base no artigo 496, § 4º, CPC, e julgamento monocrático. — RemNecCiv 5003395-47.2019.4.03.6104, 17/01/2022 · Não conhecido
+
+## Mandado de segurança contra ato de Junta de Recursos do CRPS; notificação irregular da autoridade coatora (1)
+- Havendo irregularidade na notificação da autoridade coatora, e sendo o ato imputado a órgão vinculado a outro ministério, a sentença de mérito deve ser anulada. Os autos devem retornar à origem para regular processamento. — ApCiv 5013415-20.2020.4.03.6183, 17/12/2021 · Provido
+
+## Multa diária por demora do INSS em recurso administrativo de benefício (1)
+-  — RemNecCiv 5000195-75.2020.4.03.6143, 17/12/2021 · 
+
+## Mandado de segurança contra omissão do INSS em cumprir acórdão do CRPS (1)
+- Omissão no cumprimento de acórdão de recurso administrativo é imputável ao INSS, não ao Ministério da Economia. A justificativa de priorização de requerimentos iniciais não afasta o descumprimento de prazos legais. Implantado o benefício, confirma-se a improcedência das alegações. — ApCiv 5005512-78.2019.4.03.6114, 17/12/2021 · Desprovido
+
+## Mandado de segurança contra omissão do INSS em pedido de revisão após julgamento pelo CRPS (1)
+- A omissão no processamento de pedido posterior ao julgamento do recurso administrativo é imputável à unidade do INSS responsável pela análise, e não ao órgão vinculado ao Ministério da Economia. A alegação de julgamento pelo CRPS não afasta o objeto do mandado de segurança.</tese>
+<parameter name="resultado">Desprovido — ApCiv 5006487-53.2020.4.03.6183, 17/12/2021 · 
+
+## Mandado de segurança contra omissão no envio de recurso administrativo previdenciário (1)
+- A omissão no envio de recurso administrativo, anterior ao exame pelo conselho, é imputável à unidade do INSS responsável pelo processamento. Por isso, não há ilegitimidade passiva nem vício de representação processual. — ApCiv 5007466-15.2020.4.03.6183, 17/12/2021 · Desprovido
+
+## Demora na apreciação de pedidos de ressarcimento e compensação; prazo de 360 dias (1)
+- O prazo de 360 dias do artigo 24 da Lei 11.457/2007 para decisão administrativa gera correção pela Selic a partir do exaurimento do prazo. A compensação de ofício não alcança débitos com exigibilidade suspensa, e o direito reconhecido é o de decisão no prazo, não o de restituição imediata. — ApelRemNec 5002830-31.2020.4.03.6110, 16/12/2021 · Parcialmente provido · Tema 1003/STJ
+
+## Demora do INSS em apreciar requerimento de aposentadoria rural; astreintes (1)
+- A Administração tem dever de decidir em prazo razoável, nos termos do art. 5º, LXXVIII, e do art. 37 da CF, e o prazo legal de 30 dias para decidir é descumprido sem justificativa. A multa diária deve ser limitada a valor que coíba a demora sem gerar enriquecimento sem causa.</tese>
+<parameter name="resultado">Parcialmente provido — RemNecCiv 5001998-44.2020.4.03.6127, 16/12/2021 · 
+
+## Demora do INSS em apreciar pedido de aposentadoria; limitação de astreintes (1)
+-  — RemNecCiv 5003501-06.2020.4.03.6126, 16/12/2021 · 
+
+## Demora injustificada do INSS em recurso administrativo de revisão de pensão por morte (1)
+- A Administração tem o dever de decidir em prazo razoável, conforme o art. 5º, LXXVIII, da CF e o art. 49 da Lei 9.784/1999. A omissão injustificada do INSS sujeita-se ao controle jurisdicional por mandado de segurança. A multa cominatória deve ser limitada a dez mil reais, para evitar desproporção e enriquecimento sem causa. — ApelRemNec 5009917-13.2020.4.03.6183, 16/12/2021 · Parcialmente provido
+
+## Demora injustificada do INSS em recurso administrativo de aposentadoria (1)
+-  — RemNecCiv 5001244-52.2021.4.03.6100, 16/12/2021 · 
+
+## Mora do INSS em pedido de aposentadoria por tempo de contribuição; astreintes (1)
+-  — ApelRemNec 5005158-19.2020.4.03.6114, 16/12/2021 · 
+
+## Demora do INSS em análise de revisão de benefício; astreintes (1)
+- A demora injustificada da Administração na apreciação de requerimento previdenciário viola a razoável duração do processo e a eficiência, sujeitando-se ao controle judicial. A multa diária pode ser fixada em valor limitado, para coibir a demora sem gerar enriquecimento sem causa. — RemNecCiv 5011256-07.2020.4.03.6183, 16/12/2021 · Parcialmente provido
+
+## Demora do INSS em recurso administrativo previdenciário; astreintes (1)
+- A demora injustificada da Administração na análise de requerimento previdenciário viola a razoável duração do processo e a eficiência, sujeitando-se ao controle judicial via mandado de segurança. A multa diária deve coibir a demora sem gerar enriquecimento sem causa, fixada em cem reais até dez mil reais. — RemNecCiv 5022904-39.2020.4.03.6100, 16/12/2021 · Parcialmente provido
+
+## Mora administrativa em implementar benefício previdenciário já concedido (1)
+- Não cabe remessa necessária contra decisão monocrática fundada em súmula ou jurisprudência dominante, nos termos do artigo 496, § 4º, do CPC. A mora administrativa em observar prazo legal viola a razoável duração do processo.</tese>
+<parameter name="resultado">Outro — RemNecCiv 5003576-34.2021.4.03.6183, 01/12/2021 · 
+
+## Mora do INSS em julgar recurso administrativo de benefício previdenciário (1)
+- A demora excessiva na apreciação de recurso administrativo viola o prazo legal e a razoável duração do processo, impondo à Administração resposta em tempo adequado. Concedida a ordem para análise em trinta dias. — ApCiv 5000916-68.2021.4.03.6118, 29/11/2021 · Provido
+
+## Mora na análise de pedido administrativo de benefício; perda de objeto por apreciação superveniente (1)
+-  — ApCiv 5000051-60.2021.4.03.6113, 17/11/2021 · 
+
+## Prazo para decisão administrativa de restituição; artigo 24 da Lei 11.457/2007; mandado de segurança (1)
+-  — ApCiv 5025698-33.2020.4.03.6100, 12/11/2021 · 
+
+## Indenização por danos morais por demora na análise de benefício previdenciário (1)
+- O atraso na análise de pedido de benefício, por si só, não gera responsabilidade civil. Sem demonstração concreta de lesão efetiva, mero aborrecimento não basta, e o atraso deve ser resolvido com encargos moratórios na ação previdenciária. — ApCiv 5000206-28.2020.4.03.6136, 12/11/2021 · Desprovido
+
+## Pensão especial e indenização por dano moral, síndrome da talidomida (1)
+- A concessão da pensão especial e da indenização depende de nascimento a partir de 01/03/1958 e de deformidades vinculadas ao uso da talidomida. Laudos periciais confirmaram o nexo e a incapacidade total, o que autoriza a pontuação máxima. Honorários observam o percentual mínimo de cada faixa do artigo 85, § 3º, CPC.</tese>
+<parameter name="resultado">Parcialmente provido — ApCiv 5021654-73.2017.4.03.6100, 12/11/2021 · 
+
+## Mora administrativa em recurso previdenciário; prazo para decisão (1)
+- A demora injustificada na decisão de recurso administrativo viola a razoável duração do processo e o prazo legal. Impõe-se à Administração decidir em prazo adequado. — ApCiv 5006711-12.2021.4.03.6100, 12/11/2021 · Provido
+
+## Mora administrativa em implementar aposentadoria por idade já concedida (1)
+- Não cabe remessa necessária quando o julgamento se dá monocraticamente com base no artigo 932 do CPC, nos termos do § 4º do artigo 496. A mora administrativa em observar prazo legal viola a razoável duração do processo.</tese>
+<parameter name="resultado">Não conhecido — RemNecCiv 5004007-26.2021.4.03.6100, 09/11/2021 · 
+
+## Mora administrativa em análise de recurso previdenciário; remessa oficial não conhecida (1)
+- A mora administrativa em observar prazo legal para decidir processo administrativo viola a razoável duração do processo e os artigos 49 e 59, § 1º, da Lei 9.784/1999. O julgado não conheceu da remessa oficial, nos termos do artigo 496 do CPC. — RemNecCiv 5000970-95.2020.4.03.6109, 09/11/2021 · Não conhecido
+
+## Mora administrativa em recurso previdenciário; prazo legal; mandado de segurança (1)
+- A Administração deve decidir recursos administrativos dentro do prazo legal, sob pena de violação à duração razoável do processo. A demora injustificada viola o direito de petição e o princípio da eficiência. — RemNecCiv 5009048-71.2021.4.03.6100, 09/11/2021 · Outro
+
+## Mora do INSS em apreciar recurso administrativo previdenciário (1)
+-  — ApelRemNec 5004499-65.2020.4.03.6128, 28/10/2021 · 
+
+## Mora do INSS em recurso administrativo; multa diária por descumprimento de ordem (1)
+- Cabe multa diária para compelir a autarquia a cumprir a ordem de processar recurso administrativo parado além do prazo legal. A remessa oficial não é conhecida por se tratar de hipótese do artigo 932 do CPC. — ApelRemNec 5007885-35.2020.4.03.6183, 27/10/2021 · Parcialmente provido
+
+## Mora do INSS em analisar requerimento de benefício assistencial; mandado de segurança (1)
+- A demora excessiva da Administração em decidir pedido administrativo viola a razoável duração do processo e o dever de eficiência. Cabe mandado de segurança para determinar a apreciação do pedido em prazo fixado. — ApCiv 5000902-78.2021.4.03.6120, 27/10/2021 · Provido
+
+## Mora do INSS em recurso administrativo; prazo do artigo 49 da Lei 9.784/1999 (1)
+- A mora administrativa em decidir processo, além do prazo legal, viola a razoável duração do processo e o dever de eficiência da Administração. Cabe ordem para que o recurso seja processado, decidido por decisão monocrática com base no artigo 932 do CPC. — ApelRemNec 5000030-35.2021.4.03.6000, 27/10/2021 · Desprovido
+
+## Mora administrativa em implementar benefício previdenciário concedido; razoável duração do processo (1)
+- A mora administrativa em observar prazo legal para implementar benefício já concedido é tema consolidado. Não cabe remessa necessária contra decisão monocrática fundada no art. 932 do CPC. — RemNecCiv 5002299-80.2021.4.03.6183, 15/10/2021 · Não conhecido
+
+## Mandado de segurança. Foro do domicílio do impetrante. Benefício previdenciário (1)
+- O impetrante pode ajuizar mandado de segurança no foro de seu domicílio, com base no artigo 109, § 2º, da Constituição Federal. Não há incompetência absoluta a ser declarada pelo juízo do domicílio. — CCCiv 5022920-23.2021.4.03.0000, 08/10/2021 · Provido
+
+## Conflito de competência em mandado de segurança contra ato do INSS, foro do domicílio do impetrante (1)
+- O impetrante pode ajuizar o mandado de segurança no foro de seu domicílio ou na sede funcional da autoridade impetrada, nos termos do artigo 109, § 2º, da Constituição Federal. Não há incompetência absoluta na escolha do foro do domicílio. — CCCiv 5017486-53.2021.4.03.0000, 04/10/2021 · Provido
+
+## Mandado de segurança contra Junta de Recursos da Previdência; foro do domicílio do impetrante (1)
+- O impetrante pode ajuizar mandado de segurança no foro de seu domicílio, por opção do artigo 109, § 2º, da Constituição Federal. Não há incompetência absoluta na escolha desse foro. — CCCiv 5023025-97.2021.4.03.0000, 04/10/2021 · Provido · Tema 374/STF
+
+## PASEP: manutenção da União no polo passivo e competência da Justiça Federal (1)
+- A competência da Justiça Federal e a legitimidade passiva da União existem apenas quando se discutem atos atribuíveis diretamente ao Conselho Diretor do Fundo PIS/PASEP. Na hipótese, o recurso foi desprovido por decisão monocrática. — AI 5004450-41.2021.4.03.0000, 29/09/2021 · Desprovido
+
+## Mandado de segurança. Prazo para decisão em pedidos de restituição administrativos. Remessa necessária (1)
+- Não cabe remessa necessária quando a sentença concede segurança para fixar prazo de decisão em pedido administrativo fiscal, nos termos do art. 24 da Lei 11.457/2007, conforme precedente do STJ. Remessa oficial não conhecida com base no art. 496, § 4º, II, do CPC. — RemNecCiv 5010033-59.2020.4.03.6105, 29/09/2021 · Não conhecido
+
+## Mora administrativa em pedido de benefício previdenciário; prazo para decisão (1)
+-  — ApCiv 5000659-52.2021.4.03.6115, 28/09/2021 · 
+
+## Mora administrativa em decidir recurso sobre benefício previdenciário em mandado de segurança (1)
+-  — RemNecCiv 5004223-91.2020.4.03.6109, 28/09/2021 · 
+
+## Mandado de segurança para compensação de indébito tributário quinquenal (1)
+- Cabe mandado de segurança para garantir compensação de valores recolhidos indevidamente, respeitada a prescrição quinquenal. Não há violação à Súmula 271/STF. — AI 5009960-35.2021.4.03.0000, 27/09/2021 · Provido
+
+## Mora administrativa em recurso previdenciário; prazo legal; remessa oficial em mandado de segurança (1)
+- A Administração deve decidir recurso administrativo dentro do prazo legal, sob pena de violação da duração razoável do processo. A remessa oficial não foi conhecida. — RemNecCiv 5020044-65.2020.4.03.6100, 24/09/2021 · Não conhecido
+
+## Mora administrativa em implementação de benefício previdenciário concedido (1)
+- A demora da Administração em cumprir acórdão e implementar benefício já concedido viola a razoável duração do processo. Na remessa necessária, aplica-se o artigo 496, § 4º, do CPC para não conhecer do reexame. — RemNecCiv 5003769-49.2021.4.03.6183, 24/09/2021 · Não conhecido
+
+## Mora administrativa em implantação de benefício previdenciário já concedido (1)
+- Não cabe remessa oficial quando a decisão se funda em jurisprudência consolidada, nos termos do artigo 496, § 4º, CPC. Trata-se de mora administrativa em observar prazo legal e a razoável duração do processo. — RemNecCiv 5001010-38.2021.4.03.6143, 22/09/2021 · Não conhecido
+
+## Mora administrativa em implantação de aposentadoria por idade (1)
+- Remessa necessária não conhecida com base no art. 496, § 4º, CPC, por decisão monocrática fundada em jurisprudência consolidada sobre razoável duração do processo administrativo. — RemNecCiv 5004995-47.2021.4.03.6100, 20/09/2021 · Não conhecido
+
+## Mora administrativa em cumprimento de acórdão de aposentadoria por tempo de contribuição (1)
+- A demora excessiva e injustificada da Administração em decidir ou cumprir decisão administrativa viola a razoável duração do processo. Nega-se provimento à apelação que pretendia a extinção do feito sem mérito. — ApCiv 5000438-36.2021.4.03.6126, 11/09/2021 · Desprovido
+
+## Mandado de segurança. Atualização cadastral. Pedido concluído antes da impetração. Falta de interesse de agir (1)
+- A prática do ato omitido antes da impetração afasta o interesse processual no mandado de segurança. Não há mora a ser reparada pelo Judiciário, e o processo é extinto sem resolução do mérito. — ApCiv 5002144-30.2020.4.03.6113, 11/09/2021 · Desprovido
+
+## Mora administrativa em recurso sobre pensão por morte (1)
+-  — ApCiv 5013415-20.2020.4.03.6183, 11/09/2021 · 
+
+## Mora administrativa em implementar aposentadoria especial já concedida (1)
+- A mora da Administração em observar o prazo legal para implementar benefício já concedido viola a razoável duração do processo. Nessa hipótese, não cabe remessa oficial por decisão monocrática do relator. — RemNecCiv 5002238-80.2021.4.03.6100, 10/09/2021 · Não conhecido
+
+## Embargos de declaração em juízo de retratação; imunidade e CEBAS; Lei 12.101/2009 (1)
+- Os embargos que apenas rediscutem o mérito, sem omissão, contradição ou obscuridade, são rejeitados. A exigência de CEBAS por lei ordinária é examinada caso a caso, sem invalidar a certificação em abstrato. — ApelRemNec 5001004-96.2017.4.03.6102, 09/09/2021 · Embargos rejeitados · Tema 32/STF
+
+## Mora administrativa em benefício previdenciário já concedido (1)
+- Não cabe remessa oficial quando a decisão se fundamenta em súmula ou jurisprudência dominante, nos termos do artigo 932 do CPC. A mora administrativa na implementação de benefício já concedido viola a razoável duração do processo.</tese>
+<parameter name="resultado">Não conhecido — RemNecCiv 5013286-15.2020.4.03.6183, 31/08/2021 · 
+
+## Mora administrativa do INSS em análise de pedido de benefício previdenciário (1)
+-  — ApCiv 5000884-20.2021.4.03.6100, 31/08/2021 · 
+
+## Mandado de segurança. Recurso administrativo previdenciário. Ilegitimidade passiva da autoridade coatora (1)
+- Havendo encaminhamento do recurso ao órgão julgador antes da impetração, a autoridade que o remeteu não pratica ato ilegal ou abusivo, e a extinção sem mérito por ilegitimidade passiva é mantida. A prática do ato omitido afasta o interesse processual no mandado de segurança. — ApCiv 5000657-62.2020.4.03.6133, 31/08/2021 · Desprovido
+
+## Desistência de mandado de segurança após prolação de sentença, com benefício concedido na via administrativa (1)
+- O impetrante pode desistir da ação de mandado de segurança sem aquiescência da autoridade coatora, inclusive após sentença de mérito, conforme Tema 530 do STF. Homologada a desistência, o processo é extinto sem resolução do mérito e fica prejudicada a remessa necessária.</tese>
+<parameter name="resultado">Outro — RemNecCiv 5000065-83.2021.4.03.6100, 31/08/2021 ·  · Tema 530/STF
+
+## Mandado de segurança contra demora do INSS em benefício de aposentadoria (1)
+- A Administração deve decidir pedidos de benefício em prazo razoável; a omissão injustificada viola o prazo legal e os princípios constitucionais, sujeitando-se ao controle judicial. A multa diária pode ser fixada em valor proporcional, com teto, para coibir a demora sem enriquecimento sem causa. — ApelRemNec 5007295-58.2020.4.03.6183, 12/08/2021 · Parcialmente provido
+
+## Demora do INSS em recurso administrativo de aposentadoria; astreintes (1)
+- A Administração deve decidir pedidos em prazo razoável, sob pena de violação à razoável duração do processo e à eficiência. A omissão injustificada sujeita-se ao controle jurisdicional, cabendo multa diária em valor proporcional ao conteúdo econômico da prestação. — ApelRemNec 5001297-83.2020.4.03.6127, 12/08/2021 · Parcialmente provido
+
+## Demora do INSS em cumprir decisão de recurso administrativo de benefício (1)
+-  — RemNecCiv 5004887-10.2020.4.03.6114, 12/08/2021 · 
+
+## Mora administrativa em recurso previdenciário; remessa necessária em mandado de segurança (1)
+- A demora excessiva da Administração em decidir processo administrativo viola o prazo legal e a razoável duração do processo. A remessa necessária não foi conhecida, com base no artigo 496 do CPC. — RemNecCiv 5003433-03.2021.4.03.6100, 12/08/2021 · Não conhecido
+
+## Mora administrativa em cumprimento de acórdão para restabelecimento de benefício (1)
+- Não cabe remessa oficial quando o julgamento se dá monocraticamente com base em jurisprudência dominante, nos termos do art. 932 do CPC. A mora administrativa em observar prazo legal segue jurisprudência consolidada, inclusive do STJ.</tese>
+<parameter name="resultado">Não conhecido — RemNecCiv 5001660-75.2021.4.03.6114, 04/08/2021 · 
+
+## Mandado de segurança. Demora na análise de recurso administrativo do INSS. Ilegitimidade passiva afastada (1)
+- A alegação de ilegitimidade passiva não prospera, pois o processo administrativo estava na fase recursal após demora da autoridade impetrada. O dever de decidir com eficiência e razoável duração do processo justifica a concessão da segurança.</tese>
+<parameter name="resultado">Desprovido — ApelRemNec 5023252-57.2020.4.03.6100, 04/08/2021 · 
+
+## Mora administrativa do INSS em pedido de benefício assistencial, prazo de 30 dias (1)
+- A demora do INSS em decidir pedido administrativo, além do prazo legal, viola o dever de célere tramitação e autoriza a concessão da ordem. Com a conclusão do pedido no curso do recurso, a apelação foi desprovida e a remessa oficial não foi conhecida. — ApelRemNec 5001256-24.2021.4.03.6114, 31/07/2021 · Desprovido
+
+## Mora administrativa em recursos de benefício previdenciário; prazo legal em mandado de segurança (1)
+- A Administração deve decidir pedidos e recursos administrativos dentro do prazo legal, sob pena de violação à razoável duração do processo. Remessa necessária não conhecida, com base no artigo 496 do CPC. — RemNecCiv 5002858-31.2019.4.03.6143, 30/07/2021 · Não conhecido
+
+## Mandado de segurança. Omissão na análise de benefício. Perda de objeto após conclusão do pedido (1)
+- Praticado o ato administrativo cuja omissão motivou a impetração, o mandado de segurança perde o objeto. Mantém-se a extinção sem resolução do mérito. — ApCiv 5003172-70.2020.4.03.6133, 29/07/2021 · Desprovido
+
+## Mora do INSS em recurso administrativo; prazo de análise (1)
+- A demora administrativa além do prazo legal viola a duração razoável do processo e os princípios da eficiência e razoabilidade. Cabe ao Poder Público decidir o requerimento dentro do prazo legal. — ApelRemNec 5001154-20.2021.4.03.6108, 29/07/2021 · Desprovido
+
+## Mora administrativa em decidir recurso de benefício previdenciário em mandado de segurança (1)
+- A Administração deve decidir o processo administrativo dentro do prazo legal e com duração razoável. A mora injustificada viola o direito de petição e o princípio da eficiência. Remessa oficial não conhecida, com base no art. 496 do CPC. — RemNecCiv 5009136-12.2021.4.03.6100, 29/07/2021 · Não conhecido
+
+## Mora administrativa em benefício previdenciário; prazo para decisão em processo administrativo (1)
+-  — ApCiv 5000718-13.2020.4.03.6006, 29/07/2021 · 
+
+## Contribuição patronal sobre salário-maternidade e terceiros; compensação (1)
+-  — ApCiv 5003343-63.2019.4.03.6100, 27/07/2021 ·  · Tema 1.075/STF
+
+## Mora administrativa em julgar recurso previdenciário; prazo legal (1)
+- A mora administrativa em observar prazo legal para decidir recurso viola a razoável duração do processo e o dever de decidir. Por isso, a ordem que fixa prazo para apreciação deve ser mantida. Remessa necessária não conhecida, nos termos do artigo 496 do CPC. — RemNecCiv 5003128-72.2020.4.03.6126, 23/07/2021 · Não conhecido
+
+## Prazo para análise de pedido administrativo de restituição; correção pela Selic (1)
+-  — RemNecCiv 5002057-22.2021.4.03.6119, 23/07/2021 · 
+
+## Mora administrativa do INSS em análise de requerimento de benefício (1)
+-  — ApelRemNec 5004267-53.2018.4.03.6183, 23/07/2021 · 
+
+## Mora do INSS em recurso administrativo; prazo legal para decidir; mandado de segurança (1)
+- A mora administrativa em observar prazo legal para análise de recurso viola a duração razoável do processo e a eficiência. A superveniente análise do recurso não prejudica o writ, pois ocorreu por força da liminar e da sentença. Afastada a ilegitimidade passiva da autoridade impetrada. — ApelRemNec 5013927-37.2019.4.03.6183, 23/07/2021 · Desprovido
+
+## Mora administrativa em implantar aposentadoria especial já concedida (1)
+-  — RemNecCiv 5000462-64.2021.4.03.6126, 23/07/2021 · 
+
+## Prazo para decisão de manifestações de inconformidade em PER/DCOMP (1)
+- Aplica-se o prazo de 360 dias do artigo 24 da Lei 11.457/2007 a pleitos administrativos fiscais, conforme precedente repetitivo do STJ. Cabe julgamento monocrático com base no artigo 932 do CPC e não cabe remessa necessária nesses casos (artigo 496, § 4º, do CPC).</tese>
+<parameter name="resultado">Não conhecido — RemNecCiv 5009483-25.2019.4.03.6000, 23/07/2021 · 
+
+## Mandado de segurança para apreciação de pedido administrativo previdenciário pendente há mais de trinta dias (1)
+-  — ApCiv 5000001-19.2021.4.03.6118, 23/07/2021 · 
+
+## Mora administrativa na implementação de aposentadoria por incapacidade permanente (1)
+- Não cabe remessa necessária em hipótese de julgamento monocrático com base em jurisprudência dominante, nos termos do artigo 496, § 4º, CPC. A demora em cumprir prazo legal para implementar benefício já concedido viola a razoável duração do processo e o dever de resposta da Administração.</tese>
+<parameter name="resultado">Não conhecido — RemNecCiv 5002496-09.2020.4.03.6106, 23/07/2021 · 
+
+## Mora administrativa em recurso previdenciário pendente no CRPS; mandado de segurança (1)
+- A Administração deve decidir recursos administrativos dentro do prazo legal, em respeito à razoável duração do processo e à eficiência. Excesso de prazo sem justificativa autoriza a determinação de prosseguimento da análise. — ApCiv 5001387-96.2021.4.03.6114, 08/07/2021 · Provido
+
+## Mora administrativa em decidir recurso previdenciário; prazo legal; remessa oficial (1)
+- A demora excessiva da Administração em decidir processo administrativo viola o prazo legal e a razoável duração do processo. A remessa oficial não foi conhecida. — RemNecCiv 5003486-66.2021.4.03.6105, 06/07/2021 · Não conhecido
+
+## Mandado de segurança contra indeferimento de benefício e demora em recurso administrativo (1)
+-  — ApCiv 5000648-13.2021.4.03.6183, 02/07/2021 · 
+
+## Mora do INSS em julgar recurso administrativo previdenciário; prazo legal; remessa necessária não conhecida (1)
+- Não cabe remessa necessária quando o relator decide monocraticamente com base em súmula ou jurisprudência dominante, nos termos do artigo 496, § 4º, do CPC. Identificada a autoridade correta, não há nulidade por correção do polo passivo. — RemNecCiv 5010276-94.2019.4.03.6183, 30/06/2021 · Não conhecido
+
+## Mora do INSS em concessão de aposentadoria por tempo de contribuição (1)
+- A demora administrativa além do prazo legal viola a duração razoável do processo e os princípios da eficiência e razoabilidade. A ordem cronológica dos pedidos não afasta esse dever. — ApelRemNec 5002213-57.2019.4.03.6126, 28/06/2021 · Desprovido
+
+## Mora do INSS em analisar pedido administrativo de benefício (1)
+-  — ApelRemNec 5002139-29.2020.4.03.6106, 25/06/2021 · 
+
+## Mora do INSS em remeter recurso ordinário ao CRPS (1)
+- A demora administrativa em observar prazo legal para decidir ou remeter recurso viola o princípio da duração razoável do processo e a eficiência. Nega-se provimento à apelação e não se conhece da remessa oficial, por decisão monocrática. — ApelRemNec 5001246-23.2020.4.03.6111, 25/06/2021 · Desprovido
+
+## Contribuições a terceiros com limitação da base de cálculo; sobrestamento de feito; tutela de urgência (1)
+- A suspensão nacional de feitos afetados a repetitivo não veda o exame de pedidos e tutelas de urgência. Agravo de instrumento negado monocraticamente, com base no art. 932 do CPC. — AI 5007599-45.2021.4.03.0000, 23/06/2021 · Desprovido · Tema 1.079/STJ
+
+## Mora administrativa em recurso de benefício previdenciário, prazo legal (1)
+-  — RemNecCiv 5004051-24.2020.4.03.6183, 23/06/2021 · 
+
+## Compensação cruzada de créditos tributários com contribuições previdenciárias e de terceiros após eSocial (1)
+- O pedido de compensação sem limitação da legislação específica já foi enfrentado pela jurisprudência superior consolidada, o que autoriza julgamento monocrático do recurso. Agravo de instrumento negado com base no artigo 932 do CPC. — AI 5008614-49.2021.4.03.0000, 23/06/2021 · Desprovido
+
+## Mandado de segurança contra demora em recurso administrativo de aposentadoria por tempo de contribuição (1)
+- A apelação é intempestiva, pois interposta após o prazo em dobro. A ilegitimidade passiva não é acolhida, porque a demora decorreu de diligência da autoridade impetrada antes da remessa à instância recursal. Não se conhece da apelação nem da remessa oficial. — ApelRemNec 5003079-25.2020.4.03.6128, 22/06/2021 · Não conhecido
+
+## Mora administrativa em implementar aposentadoria por tempo de contribuição; remessa oficial em mandado de segurança (1)
+- Não cabe remessa oficial quando o julgamento se dá por decisão monocrática com base em jurisprudência dominante, nos termos do artigo 932 do CPC. A mora administrativa em observar prazo legal para implementar benefício já concedido é tema consolidado na jurisprudência. — RemNecCiv 5001348-02.2021.4.03.6114, 22/06/2021 · Não conhecido
+
+## Mora administrativa em aposentadoria por tempo de contribuição; remessa oficial monocrática (1)
+- Não cabe remessa oficial em hipóteses do artigo 932 do CPC, por decisão monocrática do relator. A mora administrativa em observar prazo legal em processo de benefício já concedido é matéria já consolidada na jurisprudência.</tese>
+<parameter name="resultado">Não conhecido — RemNecCiv 5000353-44.2021.4.03.6128, 22/06/2021 · 
+
+## Mandado de segurança. Demora na análise de requerimento administrativo de benefício. Apelação sem interesse recursal (1)
+- Não há interesse recursal da parte que obteve a ordem, pois a sentença lhe foi favorável. Eventual descumprimento deve ser tratado na fase de execução da sentença. — ApCiv 5000491-69.2021.4.03.6141, 21/06/2021 · Não conhecido
+
+## Mora administrativa do INSS em análise de requerimento; prazo do artigo 49 da Lei 9.784/1999 (1)
+- É dever da Administração decidir pedidos administrativos em prazo razoável, conforme a Lei 9.784/1999 e a Constituição. A impetrante perdeu o interesse após o cumprimento do pedido. Recurso desprovido por decisão monocrática, e remessa oficial não conhecida.</tese>
+<parameter name="resultado">Desprovido — ApelRemNec 5008146-95.2020.4.03.6119, 16/06/2021 · 
+
+## Agravo de instrumento prejudicado por sentença superveniente em mandado de segurança (1)
+- Sobrevinda de sentença no processo principal prejudica o agravo de instrumento interposto contra decisão interlocutória, por perda superveniente de objeto. Recurso e agravo interno prejudicados. — AI 5033559-37.2020.4.03.0000, 16/06/2021 · Prejudicado
+
+## Pensão por morte. Alteração fraudulenta de conta para depósito. Mandado de segurança. Remessa necessária não conhecida (1)
+- Não cabe remessa necessária quando a sentença adota solução coincidente com a orientação administrativa e não há dano evidente à Fazenda Pública. No caso, o próprio órgão reconheceu que a alteração de conta exigia comparecimento pessoal do titular.</tese>
+<parameter name="resultado">Não conhecido — RemNecCiv 5003450-64.2020.4.03.6103, 09/06/2021 · 
+
+## Mora administrativa em implantação de aposentadoria por tempo de contribuição (1)
+-  — RemNecCiv 5012210-93.2020.4.03.6105, 02/06/2021 · 
+
+## Mandado de segurança contra gerência do INSS; foro do domicílio do impetrante (1)
+- O impetrante pode escolher o foro de seu domicílio ou o da sede funcional da autoridade impetrada, não havendo incompetência absoluta. Conflito julgado procedente para reconhecer competente o juízo do domicílio do impetrante. — CCCiv 5012076-14.2021.4.03.0000, 01/06/2021 · Provido · Tema 374/STF
+
+## Mandado de segurança contra INSS; foro do domicílio do impetrante; BPC à pessoa com deficiência (1)
+-  — CCCiv 5011354-77.2021.4.03.0000, 28/05/2021 ·  · Tema 374/STF
+
+## Mora administrativa em pedido de auxílio-acidente; razoável duração do processo (1)
+- A jurisprudência consolidada reconhece a mora administrativa em observar prazo legal para decidir pedido administrativo. Não se conhece da remessa oficial, com base no artigo 496, § 4º, CPC, e julgamento monocrático pelo artigo 932, CPC. — RemNecCiv 5004339-46.2020.4.03.6126, 27/05/2021 · Não conhecido
+
+## Mora administrativa em apreciar pedido de auxílio-doença (1)
+- A Administração tem o dever de decidir pedidos administrativos em prazo razoável, conforme a Lei 9.784/1999 e o princípio da duração razoável do processo. Mora injustificada autoriza ordem para que a autoridade aprecie o pedido. — ApCiv 5006049-40.2020.4.03.6114, 27/05/2021 · Provido
+
+## Prazo para análise de pedido administrativo de restituição tributária (1)
+-  — RemNecCiv 5004103-60.2020.4.03.6105, 27/05/2021 · 
+
+## Mora administrativa em pedido de reabertura de processo previdenciário (1)
+- A Administração deve decidir pedidos administrativos no prazo legal, sob pena de violação da razoável duração do processo e dos princípios da eficiência e razoabilidade. Apelação desprovida por decisão monocrática. — ApCiv 5004074-44.2020.4.03.6126, 27/05/2021 · Desprovido
+
+## Mora administrativa em pedido de benefício previdenciário; remessa necessária (1)
+- Não cabe remessa necessária quando a decisão monocrática se funda em jurisprudência dominante, nos termos do artigo 496, § 4º, do CPC. A demora excessiva na análise de pedido administrativo viola a razoável duração do processo. — RemNecCiv 5016819-16.2019.4.03.6183, 27/05/2021 · Não conhecido
+
+## Mora administrativa em pedido de aposentadoria por idade (1)
+- A mora administrativa em decidir pedido, após prazo legal e sem justificativa, viola a razoável duração do processo e o dever de decidir. Remessa necessária não conhecida, com base no artigo 496, § 4º, do CPC, por decisão monocrática. — RemNecCiv 5010966-89.2020.4.03.6183, 27/05/2021 · Não conhecido
+
+## Arrolamento de bens e certidão de regularidade fiscal em mandado de segurança (1)
+- Não cabe remessa necessária quando a Fazenda reconhece administrativamente o direito do impetrante. Aplica-se o artigo 496, § 4º, IV, do CPC. — RemNecCiv 5002187-18.2017.4.03.6130, 27/05/2021 · Não conhecido
+
+## Mandado de segurança. Demora em recurso administrativo de aposentadoria. Ilegitimidade passiva do INSS afastada (1)
+- A demora na tramitação do recurso administrativo, anterior à remessa à instância recursal, justifica o writ contra a autoridade e afasta a ilegitimidade passiva do INSS. A razoável duração do processo e os princípios da eficiência e razoabilidade obrigam a Administração a decidir em prazo adequado.</tese>
+<parameter name="resultado">Desprovido — ApCiv 5000707-41.2021.4.03.6105, 27/05/2021 · 
+
+## Mora administrativa em benefício previdenciário; prazo para análise de pedido (1)
+- A demora excessiva na análise de requerimento administrativo viola o dever de decidir em prazo legal e a razoável duração do processo. Cabe ao Judiciário determinar a apreciação do pedido, sem que a autarquia possa invocar dificuldades administrativas para justificar a mora.</tese>
+<parameter name="resultado">Desprovido — ApelRemNec 5002057-71.2020.4.03.6114, 27/05/2021 · 
+
+## Mandado de segurança para apreciação de pedido administrativo de revisão de benefício; perda de objeto após prática do ato (1)
+- Praticado o ato cuja omissão motivou a impetração, há perda de objeto do mandado de segurança e de interesse de agir. Apelação desprovida por decisão monocrática do relator. — ApCiv 5011622-04.2020.4.03.6100, 27/05/2021 · Desprovido
+
+## Mandado de segurança contra demora do INSS em requerimento administrativo (1)
+-  — ApelRemNec 5004582-68.2020.4.03.6100, 10/05/2021 · 
+
+## Mandado de segurança contra demora injustificada do INSS em requerimento de benefício (1)
+- A demora injustificada da Administração em decidir requerimento de benefício viola a razoável duração do processo e os prazos legais. Cabe fixar multa diária, em valor limitado para evitar desproporção e enriquecimento sem causa. — ApCiv 5005154-09.2020.4.03.6105, 10/05/2021 · Parcialmente provido
+
+## Mandado de segurança contra demora do INSS em requerimento de benefício (1)
+-  — ApelRemNec 5003086-59.2020.4.03.6114, 10/05/2021 · 
+
+## Contribuição previdenciária sobre prêmios e verbas remuneratórias da folha (1)
+- Verbas pagas em razão do contrato de trabalho e de natureza remuneratória integram a base de cálculo da contribuição previdenciária. Adicionais de hora extra, noturno, insalubridade, periculosidade e descanso semanal remunerado seguem essa orientação, conforme precedentes citados. — ApCiv 5003136-30.2020.4.03.6100, 10/05/2021 · Parcialmente provido
+
+## Mora administrativa do INSS em recurso previdenciário; prazo legal e razoável duração do processo (1)
+-  — ApelRemNec 5004299-39.2020.4.03.6102, 10/05/2021 · 
+
+## Contribuições previdenciárias patronais sobre terço de férias, 13º sobre aviso prévio indenizado e primeiros quinze dias de afastamento; compensação (1)
+-  — ApelRemNec 5004463-44.2019.4.03.6100, 07/05/2021 ·  · Tema 985/STF
+
+## Embargos de declaração rejeitados; prazo de 360 dias para decisão em processo administrativo fiscal (1)
+-  — RemNecCiv 5003220-65.2019.4.03.6100, 07/05/2021 · 
+
+## Contribuição patronal sobre salário-maternidade em mandado de segurança (1)
+- O salário-maternidade é benefício previdenciário, não contraprestação pelo trabalho. Por isso não incide a contribuição patronal sobre ele. O STF declarou a inconstitucionalidade incidental do art. 28, §2º, e §9º, "a", da Lei 8.212/1991. — ApCiv 5001420-64.2019.4.03.6144, 07/05/2021 · Parcialmente provido · Tema 72/STF
+
+## Contribuições previdenciárias sobre vale-transporte, plano de saúde e vale-alimentação pagos a empregados (1)
+- Substituída a decisão agravada por outra, com fundamentação distinta, e não interposto recurso contra a nova decisão, sobrevém a perda de interesse recursal. O agravo de instrumento é julgado prejudicado. — AI 5002653-30.2021.4.03.0000, 07/05/2021 · Prejudicado

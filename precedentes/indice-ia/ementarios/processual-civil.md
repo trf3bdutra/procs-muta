@@ -1,8 +1,8 @@
 # Ementário · Processual civil
 
-Gerado do índice dos julgados do Relator (2815 julgados, 1849 assuntos). Teses resumidas pelo modelo a partir da ementa: conferir no inteiro teor antes de citar.
+Gerado do índice dos julgados do Relator (3359 julgados, 2102 assuntos). Teses resumidas pelo modelo a partir da ementa: conferir no inteiro teor antes de citar.
 
-## Agravo de instrumento contra liminar prejudicado por sentença superveniente em mandado de segurança (96)
+## Agravo de instrumento contra liminar prejudicado por sentença superveniente em mandado de segurança (189)
 -  — AI 5016362-64.2023.4.03.0000, 05/12/2023 · 
 - A sentença superveniente substitui a liminar na íntegra, pois tem conteúdo cognitivo mais amplo. Com isso, o agravo interposto contra a liminar fica prejudicado por perda de objeto. — AI 5030006-74.2023.4.03.0000, 22/11/2023 · Prejudicado
 - A sentença superveniente substitui a liminar na íntegra, pois tem conteúdo cognitivo mais amplo. Com isso, o agravo interposto contra a liminar fica prejudicado por perda de objeto. — AI 5030479-94.2022.4.03.0000, 29/05/2023 · Prejudicado
@@ -41,9 +41,9 @@ Gerado do índice dos julgados do Relator (2815 julgados, 1849 assuntos). Teses 
 - A sentença superveniente substitui a liminar na íntegra, pois tem conteúdo cognitivo mais amplo. Com isso, o agravo interposto contra a liminar fica sem utilidade e é julgado prejudicado. — AI 5029993-12.2022.4.03.0000, 24/01/2023 · Prejudicado
 - A sentença superveniente substitui a liminar na íntegra, pois tem cognição mais ampla. Com isso, o agravo interposto contra a liminar fica prejudicado por perda de objeto. — AI 5030477-27.2022.4.03.0000, 18/01/2023 · Prejudicado
 - A sentença superveniente substitui a liminar, pois tem conteúdo cognitivo mais amplo. Por isso o agravo de instrumento interposto contra a liminar fica prejudicado por perda de objeto. — AI 5000989-27.2022.4.03.0000, 17/01/2023 · Prejudicado
-- … e mais 66 julgados.
+- … e mais 159 julgados.
 
-## Agravo de instrumento prejudicado por sentença superveniente em mandado de segurança (75)
+## Agravo de instrumento prejudicado por sentença superveniente em mandado de segurança (127)
 -  — AI 5020732-81.2026.4.03.0000, 07/12/2026 · 
 -  — AI 5000161-86.2026.4.03.0001, 29/10/2026 · 
 -  — AI 5000274-40.2026.4.03.0001, 29/10/2026 · 
@@ -80,7 +80,7 @@ Gerado do índice dos julgados do Relator (2815 julgados, 1849 assuntos). Teses 
 -  — AI 5019932-92.2022.4.03.0000, 07/11/2022 · 
 - A sentença superveniente substitui a decisão liminar, pois tem conteúdo cognitivo mais amplo. Com isso, o agravo de instrumento contra a liminar perde o objeto. — AI 5021082-11.2022.4.03.0000, 07/11/2022 · Prejudicado
 -  — AI 5015133-06.2022.4.03.0000, 04/11/2022 · 
-- … e mais 45 julgados.
+- … e mais 97 julgados.
 
 ## Desistência de apelação do INSS homologada (63)
 - Homologada a desistência do recurso, nos termos do art. 998 do CPC. Trânsito em julgado certificado e autos devolvidos ao juízo de origem para apreciar a habilitação de herdeiros. — ApCiv 6208907-62.2019.4.03.9999, 24/08/2023 · Outro
@@ -115,6 +115,39 @@ Gerado do índice dos julgados do Relator (2815 julgados, 1849 assuntos). Teses 
 - Homologada a desistência do recurso de apelação, nos termos do art. 998 do CPC. Determinado o trânsito em julgado e a devolução dos autos à Vara de origem. — ApCiv 5249701-11.2020.4.03.9999, 15/08/2023 · Outro
 - … e mais 33 julgados.
 
+## Homologação de desistência de agravo de instrumento (50)
+- A desistência do recurso pode ser homologada a qualquer tempo, antes do julgamento, nos termos do artigo 998 do CPC. Homologada a desistência, o processo é arquivado. — AI 5009943-23.2026.4.03.0000, 24/04/2026 · Prejudicado
+- A desistência do recurso pode ser homologada a pedido da parte, nos termos do artigo 998 do Código de Processo Civil. Os autos seguem para arquivamento após a publicação. — AI 5002196-90.2024.4.03.0000, 14/02/2024 · Outro
+- A desistência do recurso é homologada, com fundamento no artigo 998 do Código de Processo Civil. Os autos seguem para arquivamento. — AI 5028540-45.2023.4.03.0000, 09/11/2023 · Prejudicado
+- A desistência do recurso é homologada nos termos do artigo 998 do CPC, produzindo seus regulares efeitos. Feito encerrado com arquivamento após publicação. — AI 0020491-18.2014.4.03.0000, 08/11/2023 · Prejudicado
+- A desistência do recurso é homologada nos termos do artigo 998 do CPC, produzindo seus regulares efeitos. O recurso é extinto sem julgamento de mérito. — AI 5025713-61.2023.4.03.0000, 10/10/2023 · Não conhecido
+- A desistência do recurso é homologada nos termos do artigo 998 do CPC. Não há análise do mérito do recurso. — AI 5019137-52.2023.4.03.0000, 20/07/2023 · Outro
+- A desistência do recurso pode ser homologada pelo relator, nos termos do artigo 998 do Código de Processo Civil. Homologada a desistência, os autos são baixados para arquivamento. — AI 5016242-21.2023.4.03.0000, 27/06/2023 · Prejudicado
+- Homologado o pedido de desistência do recurso, para que produza seus regulares efeitos. Não há análise do mérito. — AI 5034512-30.2022.4.03.0000, 14/04/2023 · Outro
+- A desistência do recurso é homologada com base no artigo 998 do Código de Processo Civil. O processo é então arquivado. — AI 5009203-70.2023.4.03.0000, 11/04/2023 · Outro
+- Homologa-se a desistência do recurso, nos termos do artigo 998 do CPC, para que produza seus efeitos. — AI 5032259-69.2022.4.03.0000, 23/03/2023 · Outro
+- A desistência do recurso é homologada nos termos do artigo 998 do CPC, produzindo seus regulares efeitos. O recurso é extinto por desistência. — AI 5002225-77.2023.4.03.0000, 08/02/2023 · Não conhecido
+- A desistência do recurso é homologada, produzindo seus regulares efeitos. Não há conhecimento do mérito da controvérsia. — AI 5022453-44.2021.4.03.0000, 06/02/2023 · Prejudicado
+- Homologado o pedido de desistência do recurso, que produz seus regulares efeitos. Não há análise do mérito do agravo. — AI 5006685-78.2021.4.03.0000, 26/01/2023 · Outro
+- A desistência do recurso é homologada nos termos do artigo 998 do CPC, produzindo seus efeitos. O recurso é extinto por desistência. — AI 5018043-06.2022.4.03.0000, 17/01/2023 · Outro
+- Havendo pedido de desistência do recurso, ele é homologado para produzir seus efeitos legais. Não há análise do mérito do agravo. — AI 5031690-68.2022.4.03.0000, 11/01/2023 · Prejudicado
+- Homologa-se a desistência do recurso, nos termos do artigo 998 do CPC, para que produza seus regulares efeitos. — AI 5000949-79.2021.4.03.0000, 14/12/2022 · Outro
+- A desistência do recurso pode ser homologada quando formulada pela parte, nos termos do artigo 998 do Código de Processo Civil. Homologada a desistência, o processo é baixado para arquivamento. — AI 5001948-32.2021.4.03.0000, 05/12/2022 · Outro
+- A desistência do recurso pode ser homologada nos termos do artigo 998 do Código de Processo Civil, com determinação de arquivamento após a publicação. — AI 5016406-88.2020.4.03.0000, 08/09/2022 · Prejudicado
+- A desistência do recurso é homologada nos termos do artigo 998 do CPC, produzindo seus regulares efeitos. — AI 5012769-61.2022.4.03.0000, 19/08/2022 · Outro
+- Homologada a desistência do recurso, para que produza seus regulares efeitos. Decisão monocrática sem análise do mérito da controvérsia. — AI 5001476-94.2022.4.03.0000, 18/08/2022 · Outro
+- A desistência do recurso é homologada nos termos do artigo 998 do CPC, produzindo seus efeitos regulares. — AI 5016434-85.2022.4.03.0000, 04/08/2022 · Outro
+- Homologado o pedido de desistência do recurso, para que produza seus regulares efeitos. A decisão não enfrenta o mérito da controvérsia. — AI 5017762-50.2022.4.03.0000, 21/07/2022 · Prejudicado
+- Havendo pedido de desistência do recurso, ele é homologado nos termos do artigo 998 do Código de Processo Civil. Após, os autos seguem para arquivamento. — AI 5012888-22.2022.4.03.0000, 20/07/2022 · Prejudicado
+- Homologado o pedido de desistência do recurso, com base no artigo 998 do Código de Processo Civil. O recurso é extinto por desistência. — AI 5006305-21.2022.4.03.0000, 26/05/2022 · Outro
+- A desistência do recurso é homologada, nos termos do artigo 998 do Código de Processo Civil. Os autos seguem para arquivamento. — AI 5012101-90.2022.4.03.0000, 24/05/2022 · Outro
+- A desistência do recurso é homologada nos termos do artigo 998 do Código de Processo Civil, produzindo seus efeitos. A decisão limita-se à homologação do pedido. — AI 5012055-04.2022.4.03.0000, 20/05/2022 · Outro
+- A desistência do recurso é homologada por decisão monocrática do relator, nos termos do CPC, para que produza seus efeitos legais. O julgado não traz fundamentação além da citação dos dispositivos. — AI 5028556-67.2021.4.03.0000, 13/05/2022 · Não conhecido
+- Homologada a desistência do recurso, nos termos do CPC, para que surta os efeitos legais. Decisão sem análise do mérito da controvérsia. — AI 5007838-83.2020.4.03.0000, 13/05/2022 · Não conhecido
+- A desistência do recurso foi homologada por decisão monocrática do relator, para que produza seus efeitos legais. Não houve análise do mérito da controvérsia. — AI 5011668-86.2022.4.03.0000, 09/05/2022 · Outro
+- A desistência do recurso pode ser homologada a qualquer tempo, antes do julgamento, nos termos do artigo 998 do Código de Processo Civil. Homologada a desistência, o processo é baixado para arquivamento. — AI 5030496-67.2021.4.03.0000, 27/04/2022 · Outro
+- … e mais 20 julgados.
+
 ## Homologação de acordo sobre expurgos inflacionários da poupança (43)
 - Homologada a transação celebrada entre as partes, com resolução do mérito nos termos do art. 487, III, "b", do CPC. Recurso prejudicado em razão do acordo. — ApCiv 0009475-50.2008.4.03.6120, 06/11/2023 · Prejudicado
 - Celebrado acordo extrajudicial com a instituição financeira, sem manifestação contrária da parte autora, a transação é homologada e o mérito resolvido nos termos do art. 487, III, "b", do CPC. O recurso interposto fica prejudicado. — ApCiv 0005169-35.2008.4.03.6121, 15/09/2023 · Prejudicado
@@ -148,38 +181,42 @@ Gerado do índice dos julgados do Relator (2815 julgados, 1849 assuntos). Teses 
 - Celebrado acordo extrajudicial com comprovação nos autos, homologa-se a transação e resolve-se o mérito, prejudicado o recurso. A parte autora, intimada, não se manifestou sobre a adesão. — ApCiv 0001497-61.2008.4.03.6107, 03/06/2022 · Prejudicado
 - … e mais 13 julgados.
 
-## Homologação de desistência de agravo de instrumento (36)
-- A desistência do recurso pode ser homologada a qualquer tempo, antes do julgamento, nos termos do artigo 998 do CPC. Homologada a desistência, o processo é arquivado. — AI 5009943-23.2026.4.03.0000, 24/04/2026 · Prejudicado
-- A desistência do recurso pode ser homologada a pedido da parte, nos termos do artigo 998 do Código de Processo Civil. Os autos seguem para arquivamento após a publicação. — AI 5002196-90.2024.4.03.0000, 14/02/2024 · Outro
-- A desistência do recurso é homologada, com fundamento no artigo 998 do Código de Processo Civil. Os autos seguem para arquivamento. — AI 5028540-45.2023.4.03.0000, 09/11/2023 · Prejudicado
-- A desistência do recurso é homologada nos termos do artigo 998 do CPC, produzindo seus regulares efeitos. Feito encerrado com arquivamento após publicação. — AI 0020491-18.2014.4.03.0000, 08/11/2023 · Prejudicado
-- A desistência do recurso é homologada nos termos do artigo 998 do CPC, produzindo seus regulares efeitos. O recurso é extinto sem julgamento de mérito. — AI 5025713-61.2023.4.03.0000, 10/10/2023 · Não conhecido
-- A desistência do recurso é homologada nos termos do artigo 998 do CPC. Não há análise do mérito do recurso. — AI 5019137-52.2023.4.03.0000, 20/07/2023 · Outro
-- A desistência do recurso pode ser homologada pelo relator, nos termos do artigo 998 do Código de Processo Civil. Homologada a desistência, os autos são baixados para arquivamento. — AI 5016242-21.2023.4.03.0000, 27/06/2023 · Prejudicado
-- Homologado o pedido de desistência do recurso, para que produza seus regulares efeitos. Não há análise do mérito. — AI 5034512-30.2022.4.03.0000, 14/04/2023 · Outro
-- A desistência do recurso é homologada com base no artigo 998 do Código de Processo Civil. O processo é então arquivado. — AI 5009203-70.2023.4.03.0000, 11/04/2023 · Outro
-- Homologa-se a desistência do recurso, nos termos do artigo 998 do CPC, para que produza seus efeitos. — AI 5032259-69.2022.4.03.0000, 23/03/2023 · Outro
-- A desistência do recurso é homologada nos termos do artigo 998 do CPC, produzindo seus regulares efeitos. O recurso é extinto por desistência. — AI 5002225-77.2023.4.03.0000, 08/02/2023 · Não conhecido
-- A desistência do recurso é homologada, produzindo seus regulares efeitos. Não há conhecimento do mérito da controvérsia. — AI 5022453-44.2021.4.03.0000, 06/02/2023 · Prejudicado
-- Homologado o pedido de desistência do recurso, que produz seus regulares efeitos. Não há análise do mérito do agravo. — AI 5006685-78.2021.4.03.0000, 26/01/2023 · Outro
-- A desistência do recurso é homologada nos termos do artigo 998 do CPC, produzindo seus efeitos. O recurso é extinto por desistência. — AI 5018043-06.2022.4.03.0000, 17/01/2023 · Outro
-- Havendo pedido de desistência do recurso, ele é homologado para produzir seus efeitos legais. Não há análise do mérito do agravo. — AI 5031690-68.2022.4.03.0000, 11/01/2023 · Prejudicado
-- Homologa-se a desistência do recurso, nos termos do artigo 998 do CPC, para que produza seus regulares efeitos. — AI 5000949-79.2021.4.03.0000, 14/12/2022 · Outro
-- A desistência do recurso pode ser homologada quando formulada pela parte, nos termos do artigo 998 do Código de Processo Civil. Homologada a desistência, o processo é baixado para arquivamento. — AI 5001948-32.2021.4.03.0000, 05/12/2022 · Outro
-- A desistência do recurso pode ser homologada nos termos do artigo 998 do Código de Processo Civil, com determinação de arquivamento após a publicação. — AI 5016406-88.2020.4.03.0000, 08/09/2022 · Prejudicado
-- A desistência do recurso é homologada nos termos do artigo 998 do CPC, produzindo seus regulares efeitos. — AI 5012769-61.2022.4.03.0000, 19/08/2022 · Outro
-- Homologada a desistência do recurso, para que produza seus regulares efeitos. Decisão monocrática sem análise do mérito da controvérsia. — AI 5001476-94.2022.4.03.0000, 18/08/2022 · Outro
-- A desistência do recurso é homologada nos termos do artigo 998 do CPC, produzindo seus efeitos regulares. — AI 5016434-85.2022.4.03.0000, 04/08/2022 · Outro
-- Homologado o pedido de desistência do recurso, para que produza seus regulares efeitos. A decisão não enfrenta o mérito da controvérsia. — AI 5017762-50.2022.4.03.0000, 21/07/2022 · Prejudicado
-- Havendo pedido de desistência do recurso, ele é homologado nos termos do artigo 998 do Código de Processo Civil. Após, os autos seguem para arquivamento. — AI 5012888-22.2022.4.03.0000, 20/07/2022 · Prejudicado
-- Homologado o pedido de desistência do recurso, com base no artigo 998 do Código de Processo Civil. O recurso é extinto por desistência. — AI 5006305-21.2022.4.03.0000, 26/05/2022 · Outro
-- A desistência do recurso é homologada, nos termos do artigo 998 do Código de Processo Civil. Os autos seguem para arquivamento. — AI 5012101-90.2022.4.03.0000, 24/05/2022 · Outro
-- A desistência do recurso é homologada nos termos do artigo 998 do Código de Processo Civil, produzindo seus efeitos. A decisão limita-se à homologação do pedido. — AI 5012055-04.2022.4.03.0000, 20/05/2022 · Outro
-- A desistência do recurso é homologada por decisão monocrática do relator, nos termos do CPC, para que produza seus efeitos legais. O julgado não traz fundamentação além da citação dos dispositivos. — AI 5028556-67.2021.4.03.0000, 13/05/2022 · Não conhecido
-- Homologada a desistência do recurso, nos termos do CPC, para que surta os efeitos legais. Decisão sem análise do mérito da controvérsia. — AI 5007838-83.2020.4.03.0000, 13/05/2022 · Não conhecido
-- A desistência do recurso foi homologada por decisão monocrática do relator, para que produza seus efeitos legais. Não houve análise do mérito da controvérsia. — AI 5011668-86.2022.4.03.0000, 09/05/2022 · Outro
-- A desistência do recurso pode ser homologada a qualquer tempo, antes do julgamento, nos termos do artigo 998 do Código de Processo Civil. Homologada a desistência, o processo é baixado para arquivamento. — AI 5030496-67.2021.4.03.0000, 27/04/2022 · Outro
-- … e mais 6 julgados.
+## Agravo de instrumento prejudicado por sentença superveniente de improcedência (39)
+- A sentença de mérito superveniente substitui a decisão liminar, tornando prejudicado o agravo de instrumento interposto contra ela. Cabe julgar prejudicado o recurso por perda de objeto, nos termos do artigo 932, III, do CPC. — AI 5026051-35.2023.4.03.0000, 07/12/2023 · Prejudicado
+- A sentença de mérito superveniente substitui a decisão liminar, tornando prejudicado o agravo de instrumento interposto contra ela. Aplica-se o artigo 932, III, do CPC. — AI 5025963-94.2023.4.03.0000, 07/12/2023 · Prejudicado
+- A sentença superveniente substitui a decisão liminar na íntegra, pois tem conteúdo cognitivo mais amplo. Por isso, o agravo contra a liminar fica prejudicado por perda de objeto. — AI 5003442-58.2023.4.03.0000, 30/08/2023 · Prejudicado
+- A sentença superveniente substitui a decisão liminar, pois tem conteúdo cognitivo mais amplo. Por isso, o agravo contra a liminar fica prejudicado por perda de objeto. — AI 5021574-03.2022.4.03.0000, 14/04/2023 · Prejudicado
+- A sentença superveniente substitui a decisão liminar, pois tem cognição mais ampla. Por isso o agravo contra a liminar fica prejudicado por perda de objeto. — AI 5009261-10.2022.4.03.0000, 04/04/2023 · Prejudicado
+- A sentença superveniente substitui a decisão liminar na íntegra, pois tem conteúdo cognitivo mais amplo. Com isso, o agravo de instrumento contra a liminar fica prejudicado por perda de objeto. — AI 5007715-51.2021.4.03.0000, 04/04/2023 · Prejudicado
+- A sentença superveniente substitui a decisão liminar na íntegra, pois tem conteúdo cognitivo mais amplo. Por isso o agravo de instrumento fica prejudicado por perda de objeto.</tese>
+<parameter name="resultado">Prejudicado — AI 5001996-20.2023.4.03.0000, 28/03/2023 · 
+- A sentença superveniente substitui a decisão liminar na íntegra, pois tem conteúdo cognitivo mais amplo. Com isso, o agravo contra a liminar perde o objeto e fica prejudicado. — AI 5016766-52.2022.4.03.0000, 04/11/2022 · Prejudicado
+- A sentença superveniente substitui a decisão liminar, tornando o agravo de instrumento contra ela prejudicado por perda de objeto. O recurso não é conhecido por falta de utilidade. — AI 5008422-82.2022.4.03.0000, 03/11/2022 · Prejudicado
+- A sentença superveniente substitui a decisão liminar na íntegra, pois tem conteúdo cognitivo mais amplo. Com isso, o agravo contra a liminar fica prejudicado por perda de objeto. — AI 5007937-82.2022.4.03.0000, 28/10/2022 · Não conhecido
+- A sentença superveniente substitui a decisão liminar, por ter cognição mais ampla. Assim, o agravo de instrumento contra a liminar fica prejudicado por perda de objeto. — AI 5021062-54.2021.4.03.0000, 26/09/2022 · Não conhecido
+- A sentença superveniente substitui a decisão liminar na íntegra, tornando prejudicado o agravo de instrumento interposto contra o indeferimento da liminar. O recurso é julgado prejudicado com base no artigo 932, III, do Código de Processo Civil. — AI 5030201-30.2021.4.03.0000, 30/08/2022 · Prejudicado
+- A sentença superveniente substitui a decisão liminar na íntegra, pois tem conteúdo cognitivo mais amplo. Com isso, o agravo de instrumento contra a liminar fica prejudicado por perda de objeto.</tese>
+<parameter name="resultado">Prejudicado — AI 5000166-53.2022.4.03.0000, 04/08/2022 · 
+-  — AI 5010389-65.2022.4.03.0000, 25/07/2022 · 
+- A sentença superveniente substitui a decisão liminar, pois tem conteúdo cognitivo mais amplo. Por isso, o agravo contra a liminar fica prejudicado por perda de objeto. — AI 5000282-59.2022.4.03.0000, 01/07/2022 · Prejudicado
+- A sentença superveniente substitui a liminar, pois tem conteúdo cognitivo mais amplo. Com isso, o agravo de instrumento contra a medida liminar fica prejudicado. — AI 5026027-75.2021.4.03.0000, 30/06/2022 · Prejudicado
+- A sentença superveniente substitui a decisão liminar, tornando o agravo de instrumento contra ela prejudicado por perda de objeto. Aplica-se o artigo 932, III, do CPC. — AI 5015739-68.2021.4.03.0000, 30/06/2022 · Prejudicado
+- A sentença superveniente substitui a decisão liminar e torna o agravo de instrumento sem utilidade. Por isso o recurso é julgado prejudicado, com base no artigo 932, III, do CPC.</tese>
+<parameter name="resultado">Prejudicado — AI 5024990-13.2021.4.03.0000, 30/06/2022 · 
+- A sentença superveniente substitui a liminar, pois tem conteúdo cognitivo mais amplo. Com isso, o agravo contra a liminar fica prejudicado por perda de objeto. — AI 5020765-81.2020.4.03.0000, 24/06/2022 · Prejudicado
+- A sentença superveniente substitui a decisão liminar na íntegra, pois tem cognição mais ampla. Com isso, o agravo contra a liminar fica prejudicado por perda de objeto. — AI 5033948-22.2020.4.03.0000, 27/05/2022 · Prejudicado
+- A sentença superveniente substitui a decisão liminar, pois tem conteúdo cognitivo mais amplo. Por isso o agravo de instrumento contra a liminar fica prejudicado por perda de objeto. — AI 5010659-26.2021.4.03.0000, 26/05/2022 · Prejudicado
+- A sentença de mérito superveniente substitui a decisão liminar na íntegra. Com isso, o agravo de instrumento contra a liminar fica prejudicado por perda de objeto. — AI 5029147-29.2021.4.03.0000, 26/05/2022 · Prejudicado
+- A sentença superveniente substitui a decisão liminar na íntegra, pois tem conteúdo cognitivo mais amplo. Por isso o agravo de instrumento fica prejudicado por perda de objeto. — AI 5019768-64.2021.4.03.0000, 25/04/2022 · Prejudicado
+- A sentença superveniente substitui a decisão liminar, pois tem cognição mais ampla. Com isso, o agravo contra a liminar fica prejudicado por perda de objeto. — AI 5023737-87.2021.4.03.0000, 25/02/2022 · Prejudicado
+- A sentença superveniente substitui a decisão liminar, pois tem conteúdo cognitivo mais amplo. Com isso, o agravo de instrumento contra a liminar fica prejudicado por perda de objeto.</tese>
+<parameter name="resultado">Prejudicado — AI 5012938-82.2021.4.03.0000, 26/01/2022 · 
+- A sentença de mérito superveniente substitui a liminar, pois tem conteúdo cognitivo mais amplo. Por isso, o agravo de instrumento interposto contra a medida liminar fica prejudicado por perda de objeto. — AI 5017309-89.2021.4.03.0000, 26/01/2022 · Prejudicado
+- A sentença superveniente substitui a decisão liminar, pois tem conteúdo cognitivo mais amplo. Com isso, o agravo de instrumento perde o objeto e fica prejudicado. — AI 5017336-72.2021.4.03.0000, 26/01/2022 · Prejudicado
+-  — AI 5013214-16.2021.4.03.0000, 16/12/2021 · 
+-  — AI 5032945-32.2020.4.03.0000, 30/11/2021 · 
+- A sentença superveniente substitui a decisão liminar, pois tem conteúdo cognitivo mais amplo. Com isso, o agravo de instrumento contra a liminar fica prejudicado por perda de objeto. — AI 5023841-16.2020.4.03.0000, 30/11/2021 · Prejudicado
+- … e mais 9 julgados.
 
 ## Deserção de apelação por falta de preparo em dobro (25)
 -  — ApCiv 5001942-04.2020.4.03.6000, 30/11/2026 · 
@@ -213,7 +250,7 @@ Gerado do índice dos julgados do Relator (2815 julgados, 1849 assuntos). Teses 
 - O preparo é requisito objetivo de admissibilidade recursal. Não recolhido o preparo em dobro após intimação, configura-se a deserção e o recurso não é conhecido.</tese>
 <parameter name="resultado">Não conhecido — ApCiv 5000608-07.2026.4.03.6005, 12/06/2026 · 
 
-## Deserção de agravo de instrumento por falta de preparo (24)
+## Deserção de agravo de instrumento por falta de preparo (25)
 -  — AI 5034721-62.2023.4.03.0000, 27/02/2024 · 
 - Não recolhidas as custas após intimação, o recurso é declarado deserto. Por isso, não se conhece do agravo de instrumento. — AI 5033036-20.2023.4.03.0000, 06/02/2024 · Não conhecido
 - Não recolhidas as custas após intimação, o recurso é declarado deserto e não é conhecido. Aplica-se o art. 1.007, § 2º, do CPC. — AI 5032109-54.2023.4.03.0000, 18/12/2023 · Não conhecido
@@ -239,35 +276,38 @@ Gerado do índice dos julgados do Relator (2815 julgados, 1849 assuntos). Teses 
 - Não recolhidas as custas após intimação, o recurso é declarado deserto e não é conhecido. Decisão monocrática do relator com base no artigo 932, III, do CPC. — AI 5004833-48.2023.4.03.0000, 22/03/2023 · Não conhecido
 -  — AI 5031299-16.2022.4.03.0000, 22/03/2023 · 
 - Não recolhido o preparo após intimação, o recurso é declarado deserto. Não se conhece do agravo de instrumento. — AI 5001699-13.2023.4.03.0000, 27/02/2023 · Não conhecido
+- Não recolhido o preparo após intimação, o recurso é declarado deserto. Por isso, o agravo de instrumento não é conhecido, nos termos do art. 932, III, do CPC. — AI 5017885-82.2021.4.03.0000, 07/10/2021 · Não conhecido
 
-## Agravo de instrumento prejudicado por sentença superveniente de improcedência (24)
-- A sentença de mérito superveniente substitui a decisão liminar, tornando prejudicado o agravo de instrumento interposto contra ela. Cabe julgar prejudicado o recurso por perda de objeto, nos termos do artigo 932, III, do CPC. — AI 5026051-35.2023.4.03.0000, 07/12/2023 · Prejudicado
-- A sentença de mérito superveniente substitui a decisão liminar, tornando prejudicado o agravo de instrumento interposto contra ela. Aplica-se o artigo 932, III, do CPC. — AI 5025963-94.2023.4.03.0000, 07/12/2023 · Prejudicado
-- A sentença superveniente substitui a decisão liminar na íntegra, pois tem conteúdo cognitivo mais amplo. Por isso, o agravo contra a liminar fica prejudicado por perda de objeto. — AI 5003442-58.2023.4.03.0000, 30/08/2023 · Prejudicado
-- A sentença superveniente substitui a decisão liminar, pois tem conteúdo cognitivo mais amplo. Por isso, o agravo contra a liminar fica prejudicado por perda de objeto. — AI 5021574-03.2022.4.03.0000, 14/04/2023 · Prejudicado
-- A sentença superveniente substitui a decisão liminar, pois tem cognição mais ampla. Por isso o agravo contra a liminar fica prejudicado por perda de objeto. — AI 5009261-10.2022.4.03.0000, 04/04/2023 · Prejudicado
-- A sentença superveniente substitui a decisão liminar na íntegra, pois tem conteúdo cognitivo mais amplo. Com isso, o agravo de instrumento contra a liminar fica prejudicado por perda de objeto. — AI 5007715-51.2021.4.03.0000, 04/04/2023 · Prejudicado
-- A sentença superveniente substitui a decisão liminar na íntegra, pois tem conteúdo cognitivo mais amplo. Por isso o agravo de instrumento fica prejudicado por perda de objeto.</tese>
-<parameter name="resultado">Prejudicado — AI 5001996-20.2023.4.03.0000, 28/03/2023 · 
-- A sentença superveniente substitui a decisão liminar na íntegra, pois tem conteúdo cognitivo mais amplo. Com isso, o agravo contra a liminar perde o objeto e fica prejudicado. — AI 5016766-52.2022.4.03.0000, 04/11/2022 · Prejudicado
-- A sentença superveniente substitui a decisão liminar, tornando o agravo de instrumento contra ela prejudicado por perda de objeto. O recurso não é conhecido por falta de utilidade. — AI 5008422-82.2022.4.03.0000, 03/11/2022 · Prejudicado
-- A sentença superveniente substitui a decisão liminar na íntegra, pois tem conteúdo cognitivo mais amplo. Com isso, o agravo contra a liminar fica prejudicado por perda de objeto. — AI 5007937-82.2022.4.03.0000, 28/10/2022 · Não conhecido
-- A sentença superveniente substitui a decisão liminar, por ter cognição mais ampla. Assim, o agravo de instrumento contra a liminar fica prejudicado por perda de objeto. — AI 5021062-54.2021.4.03.0000, 26/09/2022 · Não conhecido
-- A sentença superveniente substitui a decisão liminar na íntegra, tornando prejudicado o agravo de instrumento interposto contra o indeferimento da liminar. O recurso é julgado prejudicado com base no artigo 932, III, do Código de Processo Civil. — AI 5030201-30.2021.4.03.0000, 30/08/2022 · Prejudicado
-- A sentença superveniente substitui a decisão liminar na íntegra, pois tem conteúdo cognitivo mais amplo. Com isso, o agravo de instrumento contra a liminar fica prejudicado por perda de objeto.</tese>
-<parameter name="resultado">Prejudicado — AI 5000166-53.2022.4.03.0000, 04/08/2022 · 
--  — AI 5010389-65.2022.4.03.0000, 25/07/2022 · 
-- A sentença superveniente substitui a decisão liminar, pois tem conteúdo cognitivo mais amplo. Por isso, o agravo contra a liminar fica prejudicado por perda de objeto. — AI 5000282-59.2022.4.03.0000, 01/07/2022 · Prejudicado
-- A sentença superveniente substitui a liminar, pois tem conteúdo cognitivo mais amplo. Com isso, o agravo de instrumento contra a medida liminar fica prejudicado. — AI 5026027-75.2021.4.03.0000, 30/06/2022 · Prejudicado
-- A sentença superveniente substitui a decisão liminar, tornando o agravo de instrumento contra ela prejudicado por perda de objeto. Aplica-se o artigo 932, III, do CPC. — AI 5015739-68.2021.4.03.0000, 30/06/2022 · Prejudicado
-- A sentença superveniente substitui a decisão liminar e torna o agravo de instrumento sem utilidade. Por isso o recurso é julgado prejudicado, com base no artigo 932, III, do CPC.</tese>
-<parameter name="resultado">Prejudicado — AI 5024990-13.2021.4.03.0000, 30/06/2022 · 
-- A sentença superveniente substitui a liminar, pois tem conteúdo cognitivo mais amplo. Com isso, o agravo contra a liminar fica prejudicado por perda de objeto. — AI 5020765-81.2020.4.03.0000, 24/06/2022 · Prejudicado
-- A sentença superveniente substitui a decisão liminar na íntegra, pois tem cognição mais ampla. Com isso, o agravo contra a liminar fica prejudicado por perda de objeto. — AI 5033948-22.2020.4.03.0000, 27/05/2022 · Prejudicado
-- A sentença superveniente substitui a decisão liminar, pois tem conteúdo cognitivo mais amplo. Por isso o agravo de instrumento contra a liminar fica prejudicado por perda de objeto. — AI 5010659-26.2021.4.03.0000, 26/05/2022 · Prejudicado
-- A sentença de mérito superveniente substitui a decisão liminar na íntegra. Com isso, o agravo de instrumento contra a liminar fica prejudicado por perda de objeto. — AI 5029147-29.2021.4.03.0000, 26/05/2022 · Prejudicado
-- A sentença superveniente substitui a decisão liminar na íntegra, pois tem conteúdo cognitivo mais amplo. Por isso o agravo de instrumento fica prejudicado por perda de objeto. — AI 5019768-64.2021.4.03.0000, 25/04/2022 · Prejudicado
-- A sentença superveniente substitui a decisão liminar, pois tem cognição mais ampla. Com isso, o agravo contra a liminar fica prejudicado por perda de objeto. — AI 5023737-87.2021.4.03.0000, 25/02/2022 · Prejudicado
+## Agravo de instrumento prejudicado por sentença superveniente de procedência (25)
+- A sentença superveniente substitui a liminar na íntegra, pois tem conteúdo cognitivo mais amplo. Por isso o agravo de instrumento contra a liminar fica prejudicado. — AI 5030891-88.2023.4.03.0000, 18/12/2023 · Prejudicado
+- A sentença superveniente tem conteúdo cognitivo mais amplo que a liminar e a substitui por completo. Por isso o agravo contra a liminar fica prejudicado por perda de objeto. — AI 5032380-68.2020.4.03.0000, 04/04/2023 · Prejudicado
+- A sentença superveniente substitui a liminar na íntegra, pois tem conteúdo cognitivo mais amplo. Com isso, o agravo contra a medida liminar fica prejudicado por perda de objeto. — AI 5011039-49.2021.4.03.0000, 04/04/2023 · Prejudicado
+- A sentença superveniente substitui a decisão liminar na íntegra, pois tem conteúdo cognitivo mais amplo. Com isso, o agravo contra a liminar perde a utilidade e fica prejudicado. — AI 5023863-74.2020.4.03.0000, 23/03/2023 · Prejudicado
+- A sentença superveniente substitui a decisão liminar na íntegra, por ter cognição mais ampla. Com isso, o agravo de instrumento contra a liminar fica prejudicado por perda de objeto.</tese>
+<parameter name="resultado">Prejudicado — AI 5006936-62.2022.4.03.0000, 26/09/2022 · 
+- A sentença superveniente substitui a medida liminar e prejudica o agravo de instrumento interposto contra ela. Com isso, o recurso perde o objeto e não é conhecido. — AI 5004936-89.2022.4.03.0000, 18/08/2022 · Prejudicado
+- A sentença superveniente substitui a liminar, pois tem conteúdo cognitivo mais amplo. Por isso, o agravo interposto contra a liminar fica prejudicado por perda de objeto.</tese>
+<parameter name="resultado">Prejudicado — AI 5003664-60.2022.4.03.0000, 01/07/2022 · 
+- A sentença superveniente substitui integralmente a medida liminar, pois tem conteúdo cognitivo mais amplo. Com isso, o agravo de instrumento contra a liminar fica prejudicado por perda de objeto. — AI 5001548-81.2022.4.03.0000, 01/07/2022 · Prejudicado
+- A sentença superveniente substitui a decisão liminar e torna prejudicado o agravo de instrumento interposto contra ela. Aplica-se o artigo 932, III, do CPC. — AI 5026140-29.2021.4.03.0000, 30/06/2022 · Prejudicado
+- A sentença superveniente substitui a decisão liminar na íntegra, por ter cognição mais ampla. Com isso, o agravo contra a liminar fica prejudicado por perda de objeto. — AI 5015272-89.2021.4.03.0000, 25/04/2022 · Prejudicado
+- A sentença superveniente substitui a decisão liminar na íntegra, pois tem conteúdo cognitivo mais amplo. Por isso, o agravo contra a liminar fica prejudicado por perda de objeto.</tese>
+<parameter name="resultado">Prejudicado — AI 5031205-39.2020.4.03.0000, 12/04/2022 · 
+- A sentença superveniente substitui a liminar indeferida, pois tem conteúdo cognitivo mais amplo. Com isso, o agravo de instrumento fica prejudicado por perda de objeto. — AI 5004534-42.2021.4.03.0000, 17/03/2022 · Prejudicado
+- A sentença superveniente substitui a liminar na íntegra, pois tem conteúdo cognitivo mais amplo. Por isso, o agravo contra a liminar fica prejudicado por perda de objeto. — AI 5015512-15.2020.4.03.0000, 26/01/2022 · Prejudicado
+- A sentença superveniente substitui a decisão liminar na íntegra, pois tem cognição mais ampla. Com isso, o agravo contra a liminar fica prejudicado por perda de objeto. — AI 5023031-07.2021.4.03.0000, 26/01/2022 · Prejudicado
+- A sentença superveniente substitui a liminar na íntegra, por ter cognição mais ampla. Com isso, o agravo interposto contra a medida liminar fica prejudicado por perda de objeto. — AI 5019632-04.2020.4.03.0000, 30/11/2021 · Prejudicado
+- A sentença superveniente substitui a liminar na íntegra, pois tem conteúdo cognitivo mais amplo. Por isso, o agravo interposto contra a liminar fica prejudicado por perda de objeto. — AI 5001357-70.2021.4.03.0000, 29/09/2021 · Prejudicado
+- A sentença superveniente substitui a liminar na íntegra, pois tem conteúdo cognitivo mais amplo. Por isso, o agravo de instrumento interposto contra a liminar fica prejudicado. — AI 5013928-73.2021.4.03.0000, 29/09/2021 · Prejudicado
+- A sentença superveniente substitui a liminar na íntegra, por ter conteúdo cognitivo mais amplo. Com isso, o agravo de instrumento interposto contra a medida liminar fica prejudicado por perda de objeto. — AI 5004899-96.2021.4.03.0000, 29/09/2021 · Prejudicado
+- A sentença superveniente substitui a liminar na íntegra, pois tem conteúdo cognitivo mais amplo. Com isso, o agravo interposto contra a liminar fica prejudicado por perda de objeto. — AI 5024682-11.2020.4.03.0000, 30/08/2021 · Prejudicado
+- A sentença superveniente substitui a decisão liminar na íntegra, por ter cognição mais ampla. Com isso, o agravo de instrumento interposto contra a liminar fica prejudicado por perda de objeto. — AI 5021551-28.2020.4.03.0000, 30/08/2021 · Prejudicado
+- A sentença superveniente substitui a decisão liminar na íntegra, pois tem conteúdo cognitivo mais amplo. Com isso, o agravo contra a liminar fica prejudicado por perda de objeto.</tese>
+<parameter name="resultado">Prejudicado — AI 5001200-97.2021.4.03.0000, 30/08/2021 · 
+- A sentença superveniente substitui a liminar na íntegra, pois tem cognição mais ampla. Por isso o agravo contra a medida liminar fica prejudicado por perda de objeto. — AI 5008546-36.2020.4.03.0000, 30/07/2021 · Prejudicado
+- A sentença superveniente substitui a liminar na íntegra, pois tem conteúdo cognitivo mais amplo. Com isso, o agravo interposto contra a liminar fica prejudicado por perda de objeto. — AI 5032066-25.2020.4.03.0000, 30/07/2021 · Prejudicado
+- A sentença superveniente substitui a liminar na íntegra, pois tem conteúdo cognitivo mais amplo. Por isso, o agravo de instrumento interposto contra a liminar fica prejudicado por perda de objeto. — AI 5013200-32.2021.4.03.0000, 23/07/2021 · Prejudicado
+- A sentença superveniente substitui a liminar na íntegra, pois tem conteúdo cognitivo mais amplo. Por isso o agravo interposto contra a liminar fica prejudicado por perda de objeto. — AI 5006495-18.2021.4.03.0000, 30/06/2021 · Prejudicado
 
 ## Embargos de declaração rejeitados; inépcia da inicial em ação de vícios construtivos do MCMV (23)
 - Embargos de declaração não se prestam à rediscussão de matéria decidida nem à alegação de error in judicando. Não havendo omissão, contradição, obscuridade ou erro material, os embargos são rejeitados. — ApCiv 5001776-26.2021.4.03.6003, 29/02/2024 · Embargos rejeitados
@@ -320,6 +360,57 @@ Gerado do índice dos julgados do Relator (2815 julgados, 1849 assuntos). Teses 
 - Havendo pedido de desistência do recurso, ele é homologado nos termos do art. 998 do CPC, com trânsito em julgado certificado e restituição dos autos à origem. — ApelRemNec 0003455-84.2014.4.03.6103, 15/06/2022 · Outro
 - Homologado o pedido de desistência do recurso de apelação, nos termos do art. 998 do CPC. Certificado o trânsito em julgado e restituídos os autos à Vara de origem. — ApCiv 0040112-11.2013.4.03.9999, 13/06/2022 · Outro
 
+## Agravo de instrumento prejudicado por sentença superveniente de mérito (20)
+-  — AI 5032460-32.2020.4.03.0000, 17/11/2022 · 
+- A sentença superveniente tem conteúdo cognitivo mais amplo que a liminar e a substitui por completo. Com isso, o agravo contra a liminar fica prejudicado por perda de objeto. — AI 5026426-41.2020.4.03.0000, 17/11/2022 · Prejudicado
+-  — AI 5001488-11.2022.4.03.0000, 03/11/2022 · 
+- Sobrevinda sentença de mérito, o agravo contra a liminar perde o objeto, pois a sentença substitui a medida liminar. O recurso é julgado prejudicado com base no artigo 932, III, do CPC. — AI 5031871-06.2021.4.03.0000, 28/10/2022 · Prejudicado
+- A sentença superveniente substitui a decisão liminar na íntegra, pois tem conteúdo cognitivo mais amplo. Com isso, o agravo contra a liminar fica prejudicado por perda de objeto.</tese>
+<parameter name="resultado">Prejudicado — AI 5007627-76.2022.4.03.0000, 30/08/2022 · 
+- A sentença de mérito superveniente substitui a medida liminar, tornando prejudicado o agravo de instrumento interposto contra ela. Aplica-se o artigo 932, III, do CPC.</tese>
+<parameter name="resultado">Prejudicado — AI 5001048-15.2022.4.03.0000, 01/07/2022 · 
+-  — AI 5009474-16.2022.4.03.0000, 27/05/2022 · 
+- A sentença superveniente de mérito substitui a decisão liminar na íntegra, tornando prejudicado o agravo de instrumento e o agravo interno contra a liminar. Recurso julgado prejudicado por perda de objeto. — AI 5019371-05.2021.4.03.0000, 25/04/2022 · Prejudicado
+- A sentença superveniente substitui a decisão liminar na íntegra, por ter conteúdo cognitivo mais amplo. Com isso, o agravo de instrumento contra a liminar fica prejudicado por perda de objeto. — AI 5003697-50.2022.4.03.0000, 25/04/2022 · Prejudicado
+- A sentença superveniente substitui a decisão liminar na íntegra, pois tem conteúdo cognitivo mais amplo. Por isso o agravo interposto contra a liminar fica prejudicado por perda de objeto. — AI 5017690-34.2020.4.03.0000, 12/04/2022 · Prejudicado
+- A sentença superveniente substitui a medida liminar com cognição mais ampla. Por isso, o agravo interposto contra a liminar fica prejudicado por perda de objeto.</tese>
+<parameter name="resultado">Prejudicado — AI 5023904-07.2021.4.03.0000, 08/03/2022 · 
+- A sentença superveniente substitui integralmente a decisão liminar, pois tem conteúdo cognitivo mais amplo. Por isso, o agravo de instrumento interposto contra a liminar fica prejudicado por perda de objeto. — AI 5017426-80.2021.4.03.0000, 30/11/2021 · Prejudicado
+-  — AI 5020472-77.2021.4.03.0000, 30/11/2021 · 
+- Sobrevinda sentença de mérito substitui a liminar, e o agravo interposto contra ela perde o objeto. O recurso é julgado prejudicado. — AI 5012412-18.2021.4.03.0000, 13/10/2021 · Prejudicado
+- A sentença superveniente substitui a decisão liminar na íntegra, pois tem conteúdo cognitivo mais amplo. Por isso, o recurso interposto contra a liminar fica prejudicado por perda de objeto.</tese>
+<parameter name="resultado">Prejudicado — AI 5004238-20.2021.4.03.0000, 30/08/2021 · 
+- A sentença superveniente substitui a liminar na íntegra, pois tem conteúdo cognitivo mais amplo. Por isso, o agravo de instrumento contra a liminar fica prejudicado por perda de objeto. — AI 5013940-87.2021.4.03.0000, 25/08/2021 · Prejudicado
+- A sentença superveniente substitui a liminar na íntegra, pois tem cognição mais ampla. Com isso, o recurso contra a medida liminar fica prejudicado por perda de objeto. — AI 5005892-42.2021.4.03.0000, 30/07/2021 · Prejudicado
+- A sentença superveniente substitui a medida liminar, tornando sem utilidade o agravo de instrumento interposto contra o indeferimento da liminar. O recurso é julgado prejudicado. — AI 5027433-68.2020.4.03.0000, 28/06/2021 · Prejudicado
+- A sentença superveniente substitui a liminar em sua integridade, pois tem conteúdo cognitivo mais amplo. Com isso, o agravo de instrumento contra a liminar fica prejudicado por perda de objeto.</tese>
+<parameter name="resultado">Prejudicado — AI 5031523-22.2020.4.03.0000, 28/06/2021 · 
+- A sentença superveniente substitui a liminar na íntegra, pois tem conteúdo cognitivo mais amplo. Por isso o agravo de instrumento contra a liminar fica prejudicado. — AI 5004670-39.2021.4.03.0000, 24/06/2021 · Prejudicado
+
+## Agravo de instrumento contra liminar prejudicado por sentença superveniente (19)
+- A sentença superveniente substitui a liminar na íntegra, pois tem conteúdo cognitivo mais amplo. Com isso, o agravo interposto contra a liminar fica prejudicado por perda de objeto. — AI 5025503-10.2023.4.03.0000, 31/01/2024 · Prejudicado
+- A sentença superveniente substitui a liminar na íntegra, pois tem conteúdo cognitivo mais amplo. Por isso, o agravo interposto contra a liminar fica prejudicado por perda de objeto. — AI 5002615-47.2023.4.03.0000, 14/04/2023 · Prejudicado
+- A sentença superveniente substitui a medida liminar na íntegra, pois tem conteúdo cognitivo mais amplo. Com isso, o agravo contra a liminar fica prejudicado por perda de objeto. — AI 5029351-73.2021.4.03.0000, 28/03/2023 · Prejudicado
+- A sentença superveniente substitui a medida liminar indeferida, tornando o agravo de instrumento sem utilidade. O recurso é julgado prejudicado por perda de objeto.</tese>
+<parameter name="resultado">Prejudicado — AI 5000417-71.2022.4.03.0000, 17/01/2023 · 
+- Sobrevinda sentença de mérito substitui a decisão liminar, prejudicando o agravo de instrumento interposto contra ela. Recurso julgado prejudicado com base no artigo 932, III, do CPC. — AI 5018413-82.2022.4.03.0000, 12/01/2023 · Prejudicado
+- A sentença superveniente substitui a liminar na íntegra, pois tem conteúdo cognitivo mais amplo. Com isso, o agravo contra a liminar fica prejudicado por perda de objeto. — AI 5023318-33.2022.4.03.0000, 24/11/2022 · Prejudicado
+- A sentença superveniente substitui a decisão liminar, pois tem cognição mais ampla. Por isso, o agravo de instrumento interposto contra a liminar fica prejudicado por perda de objeto.</tese>
+<parameter name="resultado">Prejudicado — AI 5025258-04.2020.4.03.0000, 17/11/2022 · 
+- A sentença superveniente substitui a decisão liminar na íntegra, o que torna o agravo de instrumento contra a liminar prejudicado. O recurso é julgado prejudicado por perda de objeto, com base no artigo 932, III, do CPC. — AI 5003514-79.2022.4.03.0000, 03/11/2022 · Prejudicado
+- A sentença superveniente substitui a liminar na íntegra, pois tem conteúdo cognitivo mais amplo. Com isso, o agravo interposto contra a liminar fica prejudicado por perda de objeto. — AI 5023836-91.2020.4.03.0000, 28/10/2022 · Prejudicado
+- A sentença superveniente substitui a decisão liminar, pois tem conteúdo cognitivo mais amplo. Com isso, o agravo interposto contra a liminar fica prejudicado por perda de objeto. — AI 5022792-03.2021.4.03.0000, 26/09/2022 · Prejudicado
+- A sentença superveniente substitui a liminar na íntegra, pois tem conteúdo cognitivo mais amplo. Com isso, o agravo interposto contra a liminar fica prejudicado por perda de objeto. — AI 5011686-44.2021.4.03.0000, 23/09/2022 · Prejudicado
+- A sentença superveniente substitui a liminar na íntegra, pois tem conteúdo cognitivo mais amplo. Com isso, o agravo de instrumento contra a liminar fica prejudicado por perda superveniente de objeto. — AI 5010004-88.2020.4.03.0000, 25/07/2022 · Prejudicado
+- A sentença superveniente substitui a decisão liminar na íntegra, pois tem conteúdo cognitivo mais amplo. Por isso o agravo de instrumento contra a liminar fica prejudicado por perda de objeto. — AI 5030694-07.2021.4.03.0000, 18/07/2022 · Prejudicado
+- A sentença superveniente substitui a decisão liminar na íntegra, pois tem conteúdo cognitivo mais amplo. Assim, o agravo contra a liminar fica prejudicado por perda de objeto. — AI 5001682-11.2022.4.03.0000, 01/07/2022 · Prejudicado
+- A sentença superveniente substitui a decisão liminar na íntegra, pois tem cognição mais ampla. Por isso o agravo contra a liminar fica prejudicado por perda de objeto. — AI 5010729-43.2021.4.03.0000, 29/06/2022 · Prejudicado
+- A sentença superveniente substitui a liminar, pois tem conteúdo cognitivo mais amplo. Com isso, o agravo contra a decisão liminar fica prejudicado por perda de objeto. — AI 5005739-09.2021.4.03.0000, 17/03/2022 · Prejudicado
+- A sentença superveniente substitui a medida liminar na íntegra, pois tem conteúdo cognitivo mais amplo. Por isso, o agravo contra a liminar fica prejudicado por perda de objeto. — AI 5000444-88.2021.4.03.0000, 28/10/2021 · Prejudicado
+- A sentença superveniente substitui a liminar na íntegra, pois tem conteúdo cognitivo mais amplo. Com isso, o agravo contra a liminar fica sem utilidade e é julgado prejudicado. — AI 5012814-02.2021.4.03.0000, 30/09/2021 · Prejudicado
+- A sentença superveniente substitui a decisão liminar e prejudica o agravo de instrumento e o agravo interno interpostos contra ela. A questão deve ser impugnada pela via recursal adequada contra a sentença.</tese>
+<parameter name="resultado">Prejudicado — AI 5028487-69.2020.4.03.0000, 27/09/2021 · 
+
 ## Extinção sem mérito por falecimento da parte autora sem habilitação de sucessores (18)
 -  — ApCiv 0003707-31.2008.4.03.6125, 23/03/2023 · 
 -  — ApCiv 0000742-06.2010.4.03.6127, 23/03/2023 · 
@@ -340,27 +431,7 @@ Gerado do índice dos julgados do Relator (2815 julgados, 1849 assuntos). Teses 
 - A ausência de habilitação de sucessores impede a constituição e o desenvolvimento válido do processo, levando à extinção sem resolução de mérito. Fica prejudicada a sentença e o recurso interposto. — ApCiv 0001418-14.2010.4.03.6107, 02/12/2022 · Não conhecido
 -  — ApCiv 0012502-20.2007.4.03.6106, 02/12/2022 · Não conhecido
 
-## Agravo de instrumento contra liminar prejudicado por sentença superveniente (16)
-- A sentença superveniente substitui a liminar na íntegra, pois tem conteúdo cognitivo mais amplo. Com isso, o agravo interposto contra a liminar fica prejudicado por perda de objeto. — AI 5025503-10.2023.4.03.0000, 31/01/2024 · Prejudicado
-- A sentença superveniente substitui a liminar na íntegra, pois tem conteúdo cognitivo mais amplo. Por isso, o agravo interposto contra a liminar fica prejudicado por perda de objeto. — AI 5002615-47.2023.4.03.0000, 14/04/2023 · Prejudicado
-- A sentença superveniente substitui a medida liminar na íntegra, pois tem conteúdo cognitivo mais amplo. Com isso, o agravo contra a liminar fica prejudicado por perda de objeto. — AI 5029351-73.2021.4.03.0000, 28/03/2023 · Prejudicado
-- A sentença superveniente substitui a medida liminar indeferida, tornando o agravo de instrumento sem utilidade. O recurso é julgado prejudicado por perda de objeto.</tese>
-<parameter name="resultado">Prejudicado — AI 5000417-71.2022.4.03.0000, 17/01/2023 · 
-- Sobrevinda sentença de mérito substitui a decisão liminar, prejudicando o agravo de instrumento interposto contra ela. Recurso julgado prejudicado com base no artigo 932, III, do CPC. — AI 5018413-82.2022.4.03.0000, 12/01/2023 · Prejudicado
-- A sentença superveniente substitui a liminar na íntegra, pois tem conteúdo cognitivo mais amplo. Com isso, o agravo contra a liminar fica prejudicado por perda de objeto. — AI 5023318-33.2022.4.03.0000, 24/11/2022 · Prejudicado
-- A sentença superveniente substitui a decisão liminar, pois tem cognição mais ampla. Por isso, o agravo de instrumento interposto contra a liminar fica prejudicado por perda de objeto.</tese>
-<parameter name="resultado">Prejudicado — AI 5025258-04.2020.4.03.0000, 17/11/2022 · 
-- A sentença superveniente substitui a decisão liminar na íntegra, o que torna o agravo de instrumento contra a liminar prejudicado. O recurso é julgado prejudicado por perda de objeto, com base no artigo 932, III, do CPC. — AI 5003514-79.2022.4.03.0000, 03/11/2022 · Prejudicado
-- A sentença superveniente substitui a liminar na íntegra, pois tem conteúdo cognitivo mais amplo. Com isso, o agravo interposto contra a liminar fica prejudicado por perda de objeto. — AI 5023836-91.2020.4.03.0000, 28/10/2022 · Prejudicado
-- A sentença superveniente substitui a decisão liminar, pois tem conteúdo cognitivo mais amplo. Com isso, o agravo interposto contra a liminar fica prejudicado por perda de objeto. — AI 5022792-03.2021.4.03.0000, 26/09/2022 · Prejudicado
-- A sentença superveniente substitui a liminar na íntegra, pois tem conteúdo cognitivo mais amplo. Com isso, o agravo interposto contra a liminar fica prejudicado por perda de objeto. — AI 5011686-44.2021.4.03.0000, 23/09/2022 · Prejudicado
-- A sentença superveniente substitui a liminar na íntegra, pois tem conteúdo cognitivo mais amplo. Com isso, o agravo de instrumento contra a liminar fica prejudicado por perda superveniente de objeto. — AI 5010004-88.2020.4.03.0000, 25/07/2022 · Prejudicado
-- A sentença superveniente substitui a decisão liminar na íntegra, pois tem conteúdo cognitivo mais amplo. Por isso o agravo de instrumento contra a liminar fica prejudicado por perda de objeto. — AI 5030694-07.2021.4.03.0000, 18/07/2022 · Prejudicado
-- A sentença superveniente substitui a decisão liminar na íntegra, pois tem conteúdo cognitivo mais amplo. Assim, o agravo contra a liminar fica prejudicado por perda de objeto. — AI 5001682-11.2022.4.03.0000, 01/07/2022 · Prejudicado
-- A sentença superveniente substitui a decisão liminar na íntegra, pois tem cognição mais ampla. Por isso o agravo contra a liminar fica prejudicado por perda de objeto. — AI 5010729-43.2021.4.03.0000, 29/06/2022 · Prejudicado
-- A sentença superveniente substitui a liminar, pois tem conteúdo cognitivo mais amplo. Com isso, o agravo contra a decisão liminar fica prejudicado por perda de objeto. — AI 5005739-09.2021.4.03.0000, 17/03/2022 · Prejudicado
-
-## Agravo de instrumento contra liminar em mandado de segurança prejudicado por sentença superveniente (16)
+## Agravo de instrumento contra liminar em mandado de segurança prejudicado por sentença superveniente (17)
 - A sentença superveniente tem conteúdo cognitivo mais amplo que a liminar e a substitui na íntegra. Com isso, o agravo contra a liminar perde o objeto e fica prejudicado. — AI 5013054-20.2023.4.03.0000, 02/06/2023 · Prejudicado
 - A sentença superveniente, de conteúdo cognitivo mais amplo, substitui a decisão liminar. Assim, o agravo de instrumento interposto contra a liminar fica prejudicado por perda de objeto. — AI 5024636-51.2022.4.03.0000, 29/03/2023 · Prejudicado
 - A sentença superveniente substitui a liminar indeferida, pois tem conteúdo cognitivo mais amplo. Por isso, o agravo contra a liminar fica prejudicado por perda de objeto.</tese>
@@ -379,6 +450,7 @@ Gerado do índice dos julgados do Relator (2815 julgados, 1849 assuntos). Teses 
 - A sentença superveniente substitui a liminar na íntegra, pois tem conteúdo cognitivo mais amplo. Por isso, o agravo de instrumento interposto contra a liminar fica prejudicado por perda de objeto.</tese>
 <parameter name="resultado">Prejudicado — AI 5006235-38.2021.4.03.0000, 25/04/2022 · 
 -  — AI 5012303-04.2021.4.03.0000, 18/04/2022 · 
+- A sentença superveniente substitui integralmente a liminar, por ter conteúdo cognitivo mais amplo. Com isso, o agravo de instrumento interposto contra a liminar fica prejudicado por perda de objeto. — AI 5010524-48.2020.4.03.0000, 28/06/2021 · Prejudicado
 
 ## Competência do Juizado Especial Federal para cumprimento de sentença por cessionário (15)
 - Proferida sentença condenatória pelo Juizado Especial Federal, sua competência absoluta para o cumprimento da sentença é mantida, nos termos do art. 516 do CPC. A pretensão de deslocar o cumprimento para a Vara Federal comum é manifestamente infundada. — AI 5004886-24.2026.4.03.0000, 12/06/2026 · Desprovido
@@ -427,23 +499,6 @@ Gerado do índice dos julgados do Relator (2815 julgados, 1849 assuntos). Teses 
 - Homologada a transação entre as partes, com resolução do mérito nos termos do art. 487, III, "b", do CPC. Recurso considerado prejudicado. Pagamento deve ser comprovado pela CEF em 15 dias. — ApCiv 0002221-20.2008.4.03.6122, 20/04/2022 · Prejudicado
 - Homologada a transação entre as partes, com resolução do mérito nos termos do art. 487, III, "b", do CPC. Recursos interpostos ficam prejudicados. Pagamento deve ser comprovado no prazo de 15 dias. — ApCiv 0002234-19.2008.4.03.6122, 24/03/2022 · Prejudicado
 
-## Agravo de instrumento prejudicado por sentença superveniente de procedência (12)
-- A sentença superveniente substitui a liminar na íntegra, pois tem conteúdo cognitivo mais amplo. Por isso o agravo de instrumento contra a liminar fica prejudicado. — AI 5030891-88.2023.4.03.0000, 18/12/2023 · Prejudicado
-- A sentença superveniente tem conteúdo cognitivo mais amplo que a liminar e a substitui por completo. Por isso o agravo contra a liminar fica prejudicado por perda de objeto. — AI 5032380-68.2020.4.03.0000, 04/04/2023 · Prejudicado
-- A sentença superveniente substitui a liminar na íntegra, pois tem conteúdo cognitivo mais amplo. Com isso, o agravo contra a medida liminar fica prejudicado por perda de objeto. — AI 5011039-49.2021.4.03.0000, 04/04/2023 · Prejudicado
-- A sentença superveniente substitui a decisão liminar na íntegra, pois tem conteúdo cognitivo mais amplo. Com isso, o agravo contra a liminar perde a utilidade e fica prejudicado. — AI 5023863-74.2020.4.03.0000, 23/03/2023 · Prejudicado
-- A sentença superveniente substitui a decisão liminar na íntegra, por ter cognição mais ampla. Com isso, o agravo de instrumento contra a liminar fica prejudicado por perda de objeto.</tese>
-<parameter name="resultado">Prejudicado — AI 5006936-62.2022.4.03.0000, 26/09/2022 · 
-- A sentença superveniente substitui a medida liminar e prejudica o agravo de instrumento interposto contra ela. Com isso, o recurso perde o objeto e não é conhecido. — AI 5004936-89.2022.4.03.0000, 18/08/2022 · Prejudicado
-- A sentença superveniente substitui a liminar, pois tem conteúdo cognitivo mais amplo. Por isso, o agravo interposto contra a liminar fica prejudicado por perda de objeto.</tese>
-<parameter name="resultado">Prejudicado — AI 5003664-60.2022.4.03.0000, 01/07/2022 · 
-- A sentença superveniente substitui integralmente a medida liminar, pois tem conteúdo cognitivo mais amplo. Com isso, o agravo de instrumento contra a liminar fica prejudicado por perda de objeto. — AI 5001548-81.2022.4.03.0000, 01/07/2022 · Prejudicado
-- A sentença superveniente substitui a decisão liminar e torna prejudicado o agravo de instrumento interposto contra ela. Aplica-se o artigo 932, III, do CPC. — AI 5026140-29.2021.4.03.0000, 30/06/2022 · Prejudicado
-- A sentença superveniente substitui a decisão liminar na íntegra, por ter cognição mais ampla. Com isso, o agravo contra a liminar fica prejudicado por perda de objeto. — AI 5015272-89.2021.4.03.0000, 25/04/2022 · Prejudicado
-- A sentença superveniente substitui a decisão liminar na íntegra, pois tem conteúdo cognitivo mais amplo. Por isso, o agravo contra a liminar fica prejudicado por perda de objeto.</tese>
-<parameter name="resultado">Prejudicado — AI 5031205-39.2020.4.03.0000, 12/04/2022 · 
-- A sentença superveniente substitui a liminar indeferida, pois tem conteúdo cognitivo mais amplo. Com isso, o agravo de instrumento fica prejudicado por perda de objeto. — AI 5004534-42.2021.4.03.0000, 17/03/2022 · Prejudicado
-
 ## Agravo de instrumento prejudicado por perda de objeto após sentença (12)
 - Proferida sentença, perde objeto o agravo de instrumento contra decisão liminar de indeferimento de tutela provisória. O recurso fica prejudicado. — AI 5014109-40.2022.4.03.0000, 26/06/2023 · Prejudicado
 -  — AI 5000363-71.2023.4.03.0000, 08/06/2023 · 
@@ -458,6 +513,22 @@ Gerado do índice dos julgados do Relator (2815 julgados, 1849 assuntos). Teses 
 -  — AI 5015437-39.2021.4.03.0000, 25/04/2022 · 
 -  — AI 5003177-90.2022.4.03.0000, 25/04/2022 · 
 
+## Conflito negativo de competência em mandado de segurança; foro do domicílio do impetrante (12)
+- O mandado de segurança pode ser ajuizado no foro do domicílio do impetrante ou no foro da sede funcional da autoridade impetrada, sem declinação por incompetência absoluta. Conflito julgado procedente para reconhecer competente o juízo escolhido pelo impetrante. — CCCiv 5006854-94.2023.4.03.0000, 16/03/2023 · Provido
+- O impetrante pode escolher o foro de seu domicílio ou o foro da sede funcional da autoridade impetrada para o mandado de segurança, sem declinação por incompetência absoluta. Conflito julgado procedente para reconhecer competente o juízo escolhido pelo impetrante. — CCCiv 5023837-08.2022.4.03.0000, 06/09/2022 · Provido · Tema 374/STF
+- O impetrante pode optar pelo foro de seu domicílio ou pelo foro da sede funcional da autoridade impetrada, sem declinação por incompetência absoluta. Conflito julgado procedente para reconhecer competente o juízo escolhido pelo impetrante. — CCCiv 5022743-25.2022.4.03.0000, 29/08/2022 · Provido · Tema 374/STF
+-  — CCCiv 5019692-06.2022.4.03.0000, 25/07/2022 · 
+- O impetrante pode optar pelo foro de seu domicílio para o mandado de segurança contra autoridade federal, com base no artigo 109, § 2º, da Constituição Federal. Não há incompetência absoluta quando a escolha recai sobre esse foro. Conflito julgado procedente, reconhecendo competente o juízo suscitado.</tese>
+<parameter name="resultado">Provido — CCCiv 5014782-33.2022.4.03.0000, 06/06/2022 ·  · Tema 374/STF
+-  — CCCiv 5007296-94.2022.4.03.0000, 15/03/2022 · 
+- O mandado de segurança pode ser ajuizado no foro do domicílio do impetrante ou no foro da sede funcional da autoridade impetrada, por aplicação do artigo 109, § 2º, da Constituição Federal. Não há incompetência absoluta na escolha do domicílio do impetrante.</tese>
+<parameter name="resultado">Provido — CCCiv 5004531-53.2022.4.03.0000, 21/02/2022 · 
+- O impetrante pode ajuizar mandado de segurança no foro de seu domicílio, com base no artigo 109, § 2º, da Constituição Federal. Não há declinação por incompetência absoluta nessa hipótese. — CCCiv 5015858-29.2021.4.03.0000, 17/12/2021 · Provido
+- O mandado de segurança pode ser ajuizado no foro do domicílio do impetrante ou no foro da sede funcional da autoridade impetrada, sem declinação por incompetência absoluta. Aplica-se a opção de foro do artigo 109, § 2º, da Constituição Federal. — CCCiv 5028982-79.2021.4.03.0000, 29/11/2021 · Outro · Tema 374/STF
+- O impetrante pode optar pelo foro de seu domicílio ou pelo foro da sede funcional da autoridade impetrada, nos termos do artigo 109, § 2º, da Constituição Federal. Não há incompetência absoluta a ser declarada na hipótese de escolha do domicílio. — CCCiv 5020552-41.2021.4.03.0000, 29/11/2021 · Outro · Tema 374/STF
+- O mandado de segurança pode ser ajuizado no foro do domicílio do impetrante ou no foro da sede funcional da autoridade impetrada, sem declinação por incompetência absoluta. Conflito julgado procedente para reconhecer competente o juízo do domicílio do impetrante. — CCCiv 5014764-46.2021.4.03.0000, 30/06/2021 · Provido · Tema 374/STF
+- O mandado de segurança pode ser ajuizado no foro do domicílio do impetrante ou no foro da sede funcional da autoridade impetrada, por aplicação do artigo 109, § 2º, da Constituição Federal. Não há declinação por incompetência absoluta. — CCCiv 5011195-37.2021.4.03.0000, 27/05/2021 · Provido
+
 ## Homologação de desistência de apelação pelo INSS (11)
 - Homologa-se a desistência do recurso de apelação nos termos do art. 998 do CPC. O recurso adesivo da parte autora fica prejudicado. — ApCiv 5000622-81.2019.4.03.9999, 23/08/2023 · Prejudicado
 - A desistência do recurso pode ser homologada nos termos do art. 998 do CPC. Após a homologação, certifica-se o trânsito em julgado e os autos retornam à Vara de origem. — ApCiv 6085919-39.2019.4.03.9999, 23/08/2023 · Outro
@@ -470,22 +541,6 @@ Gerado do índice dos julgados do Relator (2815 julgados, 1849 assuntos). Teses 
 - Homologada a desistência do recurso de apelação apresentada pelo INSS, nos termos do art. 998 do CPC. Determinado o trânsito em julgado e a devolução dos autos à Vara de origem. — ApCiv 0002430-36.2014.4.03.6006, 13/06/2022 · Outro
 - Havendo pedido de desistência do recurso de apelação, ele é homologado nos termos do art. 998 do CPC, com certificação do trânsito em julgado. — ApCiv 0003331-09.2016.4.03.6111, 13/06/2022 · Outro
 - Desistência de recurso formulada antes do julgamento é homologada nos termos do art. 998 do CPC, com trânsito em julgado certificado. — ApCiv 0015078-63.2015.4.03.9999, 08/06/2022 · Outro
-
-## Agravo de instrumento prejudicado por sentença superveniente de mérito (11)
--  — AI 5032460-32.2020.4.03.0000, 17/11/2022 · 
-- A sentença superveniente tem conteúdo cognitivo mais amplo que a liminar e a substitui por completo. Com isso, o agravo contra a liminar fica prejudicado por perda de objeto. — AI 5026426-41.2020.4.03.0000, 17/11/2022 · Prejudicado
--  — AI 5001488-11.2022.4.03.0000, 03/11/2022 · 
-- Sobrevinda sentença de mérito, o agravo contra a liminar perde o objeto, pois a sentença substitui a medida liminar. O recurso é julgado prejudicado com base no artigo 932, III, do CPC. — AI 5031871-06.2021.4.03.0000, 28/10/2022 · Prejudicado
-- A sentença superveniente substitui a decisão liminar na íntegra, pois tem conteúdo cognitivo mais amplo. Com isso, o agravo contra a liminar fica prejudicado por perda de objeto.</tese>
-<parameter name="resultado">Prejudicado — AI 5007627-76.2022.4.03.0000, 30/08/2022 · 
-- A sentença de mérito superveniente substitui a medida liminar, tornando prejudicado o agravo de instrumento interposto contra ela. Aplica-se o artigo 932, III, do CPC.</tese>
-<parameter name="resultado">Prejudicado — AI 5001048-15.2022.4.03.0000, 01/07/2022 · 
--  — AI 5009474-16.2022.4.03.0000, 27/05/2022 · 
-- A sentença superveniente de mérito substitui a decisão liminar na íntegra, tornando prejudicado o agravo de instrumento e o agravo interno contra a liminar. Recurso julgado prejudicado por perda de objeto. — AI 5019371-05.2021.4.03.0000, 25/04/2022 · Prejudicado
-- A sentença superveniente substitui a decisão liminar na íntegra, por ter conteúdo cognitivo mais amplo. Com isso, o agravo de instrumento contra a liminar fica prejudicado por perda de objeto. — AI 5003697-50.2022.4.03.0000, 25/04/2022 · Prejudicado
-- A sentença superveniente substitui a decisão liminar na íntegra, pois tem conteúdo cognitivo mais amplo. Por isso o agravo interposto contra a liminar fica prejudicado por perda de objeto. — AI 5017690-34.2020.4.03.0000, 12/04/2022 · Prejudicado
-- A sentença superveniente substitui a medida liminar com cognição mais ampla. Por isso, o agravo interposto contra a liminar fica prejudicado por perda de objeto.</tese>
-<parameter name="resultado">Prejudicado — AI 5023904-07.2021.4.03.0000, 08/03/2022 · 
 
 ## Agravo de instrumento contra decisão que defere perícia técnica em ação de vícios construtivos (10)
 - Não cabe agravo de instrumento contra decisão que defere perícia técnica, por não estar no rol do artigo 1.015 do CPC e por inexistir urgência ou risco de inutilidade do julgamento na apelação. Demais alegações foram rejeitadas e o agravo foi negado. — AI 5028278-90.2026.4.03.0000, 24/09/2026 · Parcialmente provido · Tema 988/STJ
@@ -536,6 +591,28 @@ Gerado do índice dos julgados do Relator (2815 julgados, 1849 assuntos). Teses 
 - Homologada a transação com concordância da parte autora, resolvido o mérito e prejudicados os recursos interpostos. A decisão homologatória serve como alvará judicial e a CEF deve comprovar o pagamento em 15 dias. — ApCiv 0001238-21.2008.4.03.6122, 10/05/2022 · Prejudicado
 - Homologada a transação entre as partes, com resolução do mérito nos termos do art. 487, III, "b", do CPC. Recursos prejudicados. A CEF deve comprovar o pagamento em 15 dias, e a decisão vale como alvará judicial. — ApCiv 0002482-45.2008.4.03.6005, 20/04/2022 · Prejudicado
 
+## Agravo de instrumento contra liminar em mandado de segurança; perda de objeto após sentença sem resolução do mérito (9)
+- A sentença que substitui a liminar indeferida torna prejudicado o agravo de instrumento, por ausência de utilidade do recurso. O efeito se aplica sobretudo quando a sentença extingue o processo sem resolução do mérito. — AI 5021727-36.2022.4.03.0000, 28/03/2023 · Prejudicado
+- A sentença superveniente substitui a liminar e, extinta a ação originária, não subsiste utilidade do agravo para reformar a decisão liminar. Recurso julgado prejudicado. — AI 5031600-94.2021.4.03.0000, 19/07/2022 · Prejudicado
+- A sentença superveniente que substitui a liminar faz perder o objeto do agravo de instrumento interposto contra o indeferimento da medida. Isso ocorre sobretudo quando a sentença extingue o processo sem resolução do mérito. — AI 5016869-30.2020.4.03.0000, 24/06/2022 · Prejudicado
+- A superveniência de sentença que substitui a liminar faz perder o objeto do agravo de instrumento, sobretudo quando a sentença extingue o processo sem resolução do mérito. Não subsiste utilidade do recurso para reformar a liminar indeferida. — AI 5008637-58.2022.4.03.0000, 26/05/2022 · Prejudicado
+- A superveniência de sentença que substitui a liminar indeferida faz perder o objeto do agravo de instrumento. O recurso deixa de ter utilidade quando extinta a ação originária. — AI 5000700-94.2022.4.03.0000, 25/04/2022 · Prejudicado
+- A sentença superveniente substitui a liminar e, com a extinção da ação originária sem resolução do mérito, perde o objeto o agravo de instrumento interposto contra o indeferimento da liminar. O recurso fica prejudicado por falta de utilidade para reformar a decisão. — AI 5028906-55.2021.4.03.0000, 01/12/2021 · Prejudicado
+- A sentença superveniente substitui a liminar e, extinto o processo de origem, não subsiste a utilidade do agravo de instrumento contra o indeferimento da medida. Recurso julgado prejudicado com base no artigo 932, III, do CPC. — AI 5023574-10.2021.4.03.0000, 16/11/2021 · Prejudicado
+- A sentença que substitui a liminar indeferida, extinguindo o processo sem resolução do mérito, torna prejudicado o agravo de instrumento por perda de utilidade do recurso. — AI 5010568-33.2021.4.03.0000, 30/08/2021 · Prejudicado
+- A superveniência de sentença substitui a liminar e leva à perda de objeto do agravo de instrumento interposto contra o seu deferimento. Isso ocorre sobretudo quando a sentença extingue o processo sem resolução do mérito. — AI 5020389-95.2020.4.03.0000, 30/08/2021 · Prejudicado
+
+## Pedido de efeito suspensivo à apelação prejudicado por distribuição da apelação (9)
+- Distribuída a apelação, a discussão sobre a suspensão dos efeitos da sentença deve ser concentrada nos autos do recurso principal. Assim, o pedido autônomo perde utilidade e fica prejudicado. — SuspApel 5027842-73.2022.4.03.0000, 13/01/2023 · Prejudicado
+- O pedido de efeito suspensivo deve ser decidido nos autos da apelação, onde se concentra a discussão. Por fato superveniente, perde a utilidade o expediente autônomo, que fica prejudicado. — SuspApel 5027561-20.2022.4.03.0000, 13/01/2023 · Prejudicado
+- O pedido de efeito suspensivo fica prejudicado quando a apelação é distribuída, pois a discussão deve ser concentrada nos autos do recurso principal. Fato superveniente esvazia a utilidade do processamento em separado. — SuspApel 5009239-49.2022.4.03.0000, 11/01/2023 · Prejudicado
+- Distribuída a apelação, a discussão sobre a suspensão dos efeitos da sentença deve concentrar-se nos autos do recurso principal. O pedido autônomo perde utilidade e fica prejudicado. — SuspApel 5012666-54.2022.4.03.0000, 06/06/2022 · Prejudicado
+- Distribuída a apelação, a discussão, inclusive o pedido de suspensão da sentença, deve ser concentrada nos autos do recurso principal. Assim, o pedido autuado em separado perde utilidade e fica prejudicado. — SuspApel 5001782-97.2021.4.03.0000, 05/08/2021 · Prejudicado
+- Após a distribuição da apelação, a discussão sobre a suspensão dos efeitos da sentença deve ser concentrada nos autos do recurso principal. O pedido autônomo perde utilidade e fica prejudicado. — SuspApel 5006803-25.2019.4.03.0000, 30/07/2021 · Prejudicado
+- Distribuída a apelação, a análise do pedido de suspensão dos efeitos da sentença deve ocorrer nos autos principais. O expediente em separado perde utilidade processual por fato superveniente. — SuspApel 5018804-08.2020.4.03.0000, 30/07/2021 · Prejudicado
+- Após a distribuição da apelação, a discussão sobre a suspensão dos efeitos da sentença deve ser concentrada nos autos do recurso principal. O pedido autuado em separado perde utilidade e é julgado prejudicado, com base no artigo 932, III, do Código de Processo Civil. — SuspApel 5033525-62.2020.4.03.0000, 30/07/2021 · Prejudicado
+- Distribuída a apelação, a discussão sobre a suspensão dos efeitos da sentença deve ocorrer nos autos principais. O pedido autônomo perde utilidade por fato superveniente e fica prejudicado. — SuspApel 5018501-28.2019.4.03.0000, 30/07/2021 · Prejudicado
+
 ## Revalidação de diploma estrangeiro de Medicina; tramitação simplificada vedada; exigência do Revalida (8)
 - A Resolução CNE/CES 2/2024, vigente à época do requerimento, vedou a tramitação simplificada para diplomas estrangeiros de Medicina e condicionou a revalidação à aprovação no Revalida. Não há direito líquido e certo à modalidade simplificada ou a procedimento alternativo, nem direito adquirido à regra anterior.</tese>
 <parameter name="resultado">Desprovido — ApCiv 5011007-47.2025.4.03.6000, 14/11/2026 ·  · Tema 599/STJ, Tema 615/STJ
@@ -571,6 +648,37 @@ Gerado do índice dos julgados do Relator (2815 julgados, 1849 assuntos). Teses 
 - Acordo apresentado pela CEF e aceito pela parte autora é homologado, com resolução do mérito nos termos do art. 487, III, "b", do CPC. Os recursos ficam prejudicados e a decisão homologatória vale como alvará judicial. — ApCiv 0000736-44.2006.4.03.6125, 21/06/2022 · Prejudicado
 - Havendo transação entre as partes, homologa-se o acordo e resolve-se o mérito, com prejudicialidade do recurso interposto. Os autos retornam ao juízo de origem para cumprimento do avençado. — ApCiv 0002162-75.2012.4.03.6127, 23/05/2022 · Prejudicado
 
+## Homologação de transação e extinção do processo com resolução do mérito (8)
+- Celebrada transação pelas partes, com poderes para tanto, homologa-se o acordo e extingue-se o processo com resolução do mérito, nos termos do artigo 487, III, b, do CPC. O recurso interposto fica prejudicado. — ApCiv 0004111-87.2009.4.03.6112, 18/01/2023 · Prejudicado
+- Celebrada transação pelas partes, com poderes para tanto, o juízo a homologa e extingue o processo com resolução do mérito, prejudicado o recurso interposto. — ApCiv 0003545-25.2010.4.03.6106, 16/05/2022 · Prejudicado
+- Celebrada transação entre as partes, com poderes para tanto, ela é homologada e o processo é extinto com resolução do mérito, nos termos do artigo 487, III, b, do CPC. O recurso fica prejudicado. — ApCiv 0018251-63.2008.4.03.6112, 12/05/2022 · Prejudicado
+- Celebrada transação pelas partes, com poderes para tanto, o juízo a homologa e extingue o processo com resolução do mérito, nos termos do artigo 487, III, b, do CPC, prejudicado o recurso. — ApCiv 0009138-85.2008.4.03.6112, 04/05/2022 · Prejudicado
+- Celebrada transação pelas partes devidamente representadas, homologa-se o acordo e julga-se extinto o processo com resolução do mérito, nos termos do art. 487, III, b, do CPC. Recurso prejudicado. — ApCiv 0001305-94.2009.4.03.6107, 04/02/2022 · Prejudicado
+- Celebrada transação quanto ao objeto da ação, com poderes das partes, ela é homologada e o processo é extinto com resolução do mérito, nos termos do artigo 487, III, b, do CPC, ficando prejudicado o recurso. — ApCiv 0014044-39.2008.4.03.6106, 04/02/2022 · Prejudicado
+- Celebrada transação pelas partes, ela é homologada e o processo extinto com resolução do mérito, nos termos do artigo 487, III, b, do CPC. O recurso fica prejudicado. — ApCiv 0000585-72.2010.4.03.6114, 04/02/2022 · Prejudicado
+- Celebrada transação quanto ao objeto da ação, ela é homologada e o processo é extinto com resolução do mérito, com o recurso prejudicado. — ApCiv 0017244-36.2008.4.03.6112, 14/06/2021 · Prejudicado
+
+## Agravo de instrumento deserto por falta de recolhimento de custas (8)
+- Não recolhidas as custas após intimação, o recurso é declarado deserto. Não se conhece do agravo de instrumento por decisão monocrática. — AI 5030552-66.2022.4.03.0000, 16/01/2023 · Não conhecido
+- Não recolhidas as custas após intimação, o recurso é declarado deserto e não é conhecido monocraticamente. — AI 5015972-31.2022.4.03.0000, 30/11/2022 · Não conhecido
+- Não recolhidas as custas após intimação, o recurso é declarado deserto. Por isso, não se conhece do agravo de instrumento. — AI 5024330-82.2022.4.03.0000, 06/10/2022 · Não conhecido
+- Não recolhidas as custas após intimação, o recurso é declarado deserto. Por isso o agravo não é conhecido, nos termos do art. 932, III, do CPC.</tese>
+<parameter name="resultado">Não conhecido — AI 5008984-91.2022.4.03.0000, 26/05/2022 · 
+- Não recolhidas as custas após intimação, o recurso é declarado deserto e não é conhecido. Aplica-se o art. 1.007, § 2º, do CPC. — AI 5008864-48.2022.4.03.0000, 26/05/2022 · Não conhecido
+- Não recolhidas as custas após intimação, o recurso é declarado deserto. Por isso, não se conhece do agravo de instrumento, nos termos do art. 932, III, do CPC. — AI 5027882-89.2021.4.03.0000, 13/12/2021 · Não conhecido
+- Não recolhidas as custas após intimação, o recurso é deserto e não é conhecido. Aplica-se o art. 932, III, do CPC. — AI 5012991-63.2021.4.03.0000, 08/09/2021 · Não conhecido
+- Não recolhidas as custas após intimação, o recurso é declarado deserto e não é conhecido. Aplica-se o art. 1.007, §§ 2º e 4º, do CPC, e o art. 932, III, do CPC. — AI 5015586-35.2021.4.03.0000, 08/09/2021 · Não conhecido
+
+## Gratuidade de justiça; declaração de hipossuficiência; presunção relativa (7)
+- A declaração de hipossuficiência de pessoa física gera presunção relativa, não vinculante. Pode ser afastada se o exame do caso revelar renda elevada e ausência de comprovação de gastos essenciais. — AI 5025803-69.2023.4.03.0000, 29/02/2024 · Desprovido
+- A presunção de hipossuficiência de pessoa física é relativa e pode ser afastada pelo exame do caso concreto. Não apresentados documentos após intimação, a gratuidade é negada. — AI 5006978-77.2023.4.03.0000, 01/02/2024 · Desprovido
+- A presunção de veracidade da declaração de hipossuficiência é relativa. O juízo pode examinar fatos e circunstâncias do caso concreto que a afastem, e a isenção deve ser interpretada de forma estrita. — AI 5015925-23.2023.4.03.0000, 14/11/2023 · Desprovido
+- A presunção de hipossuficiência decorrente da declaração é relativa, podendo o juízo verificar o cumprimento dos requisitos legais. Agravo desprovido por decisão monocrática, com base no artigo 932 do CPC.</tese>
+<parameter name="resultado">Desprovido — AI 5015925-23.2023.4.03.0000, 13/07/2023 · 
+- A presunção de hipossuficiência de pessoa física é relativa e pode ser afastada por fatos e circunstâncias do caso concreto. Na espécie, a documentação apresentada é compatível com a declaração, o que afasta a decisão que negou o benefício. — AI 5004880-22.2023.4.03.0000, 08/06/2023 · Provido
+- A presunção de veracidade da declaração de hipossuficiência é relativa. O juízo pode examinar o cumprimento dos requisitos legais e exigir comprovação da insuficiência de recursos. — AI 5010059-34.2023.4.03.0000, 18/04/2023 · Desprovido
+- A declaração de pobreza gera presunção relativa, que só se afasta com elementos probatórios mínimos. Para aferir a capacidade de arcar com custas, deve-se cotejar a renda com as despesas correntes de subsistência do núcleo familiar. — AI 5009368-25.2020.4.03.0000, 07/05/2021 · Provido
+
 ## Desistência de apelação do INSS homologada; recurso adesivo prejudicado (7)
 - A desistência do recurso, formulada antes do julgamento, é homologada nos termos do art. 998 do CPC. Com a desistência, o recurso adesivo fica prejudicado. — ApCiv 5290548-55.2020.4.03.9999, 23/08/2023 · Prejudicado
 - A desistência do recurso de apelação, formulada antes do julgamento, é homologada nos termos do art. 998 do CPC. Com isso, o recurso adesivo da parte autora fica prejudicado. — ApCiv 5047732-08.2021.4.03.9999, 23/08/2023 · Prejudicado
@@ -599,25 +707,26 @@ Gerado do índice dos julgados do Relator (2815 julgados, 1849 assuntos). Teses 
 -  — ApCiv 0000463-31.2011.4.03.6112, 02/12/2022 · 
 -  — ApCiv 0003075-49.2010.4.03.6120, 02/12/2022 · Não conhecido
 
-## Conflito negativo de competência em mandado de segurança; foro do domicílio do impetrante (7)
-- O mandado de segurança pode ser ajuizado no foro do domicílio do impetrante ou no foro da sede funcional da autoridade impetrada, sem declinação por incompetência absoluta. Conflito julgado procedente para reconhecer competente o juízo escolhido pelo impetrante. — CCCiv 5006854-94.2023.4.03.0000, 16/03/2023 · Provido
-- O impetrante pode escolher o foro de seu domicílio ou o foro da sede funcional da autoridade impetrada para o mandado de segurança, sem declinação por incompetência absoluta. Conflito julgado procedente para reconhecer competente o juízo escolhido pelo impetrante. — CCCiv 5023837-08.2022.4.03.0000, 06/09/2022 · Provido · Tema 374/STF
-- O impetrante pode optar pelo foro de seu domicílio ou pelo foro da sede funcional da autoridade impetrada, sem declinação por incompetência absoluta. Conflito julgado procedente para reconhecer competente o juízo escolhido pelo impetrante. — CCCiv 5022743-25.2022.4.03.0000, 29/08/2022 · Provido · Tema 374/STF
--  — CCCiv 5019692-06.2022.4.03.0000, 25/07/2022 · 
-- O impetrante pode optar pelo foro de seu domicílio para o mandado de segurança contra autoridade federal, com base no artigo 109, § 2º, da Constituição Federal. Não há incompetência absoluta quando a escolha recai sobre esse foro. Conflito julgado procedente, reconhecendo competente o juízo suscitado.</tese>
-<parameter name="resultado">Provido — CCCiv 5014782-33.2022.4.03.0000, 06/06/2022 ·  · Tema 374/STF
--  — CCCiv 5007296-94.2022.4.03.0000, 15/03/2022 · 
-- O mandado de segurança pode ser ajuizado no foro do domicílio do impetrante ou no foro da sede funcional da autoridade impetrada, por aplicação do artigo 109, § 2º, da Constituição Federal. Não há incompetência absoluta na escolha do domicílio do impetrante.</tese>
-<parameter name="resultado">Provido — CCCiv 5004531-53.2022.4.03.0000, 21/02/2022 · 
+## Agravo de instrumento contra liminar prejudicado por superveniência de sentença em mandado de segurança (7)
+- A sentença superveniente substitui a liminar na íntegra, por ter cognição mais ampla. Com isso, o agravo interposto contra a liminar fica prejudicado por perda de objeto.</tese>
+<parameter name="resultado">Prejudicado — AI 5003139-44.2023.4.03.0000, 28/03/2023 · 
+-  — AI 5010818-32.2022.4.03.0000, 26/09/2022 · 
+-  — AI 5014022-84.2022.4.03.0000, 25/07/2022 · 
+- A sentença de mérito superveniente substitui a liminar na íntegra, pois tem conteúdo cognitivo mais amplo. Com isso, o agravo interposto contra a liminar perde a utilidade e fica prejudicado. — AI 5005720-03.2021.4.03.0000, 17/12/2021 · Prejudicado
+-  — AI 5028810-40.2021.4.03.0000, 16/12/2021 · 
+- A sentença superveniente substitui a decisão liminar na íntegra, pois tem conteúdo cognitivo mais amplo. Por isso, o agravo interposto contra a liminar fica prejudicado por perda de objeto.</tese>
+<parameter name="resultado">Prejudicado — AI 5009080-43.2021.4.03.0000, 30/08/2021 · 
+- A sentença superveniente substitui a liminar na íntegra, pois tem conteúdo cognitivo mais amplo. Com isso, o agravo de instrumento interposto contra a liminar fica prejudicado por perda de objeto. — AI 5003276-94.2021.4.03.0000, 24/06/2021 · Prejudicado
 
-## Homologação de transação e extinção do processo com resolução do mérito (7)
-- Celebrada transação pelas partes, com poderes para tanto, homologa-se o acordo e extingue-se o processo com resolução do mérito, nos termos do artigo 487, III, b, do CPC. O recurso interposto fica prejudicado. — ApCiv 0004111-87.2009.4.03.6112, 18/01/2023 · Prejudicado
-- Celebrada transação pelas partes, com poderes para tanto, o juízo a homologa e extingue o processo com resolução do mérito, prejudicado o recurso interposto. — ApCiv 0003545-25.2010.4.03.6106, 16/05/2022 · Prejudicado
-- Celebrada transação entre as partes, com poderes para tanto, ela é homologada e o processo é extinto com resolução do mérito, nos termos do artigo 487, III, b, do CPC. O recurso fica prejudicado. — ApCiv 0018251-63.2008.4.03.6112, 12/05/2022 · Prejudicado
-- Celebrada transação pelas partes, com poderes para tanto, o juízo a homologa e extingue o processo com resolução do mérito, nos termos do artigo 487, III, b, do CPC, prejudicado o recurso. — ApCiv 0009138-85.2008.4.03.6112, 04/05/2022 · Prejudicado
-- Celebrada transação pelas partes devidamente representadas, homologa-se o acordo e julga-se extinto o processo com resolução do mérito, nos termos do art. 487, III, b, do CPC. Recurso prejudicado. — ApCiv 0001305-94.2009.4.03.6107, 04/02/2022 · Prejudicado
-- Celebrada transação quanto ao objeto da ação, com poderes das partes, ela é homologada e o processo é extinto com resolução do mérito, nos termos do artigo 487, III, b, do CPC, ficando prejudicado o recurso. — ApCiv 0014044-39.2008.4.03.6106, 04/02/2022 · Prejudicado
-- Celebrada transação pelas partes, ela é homologada e o processo extinto com resolução do mérito, nos termos do artigo 487, III, b, do CPC. O recurso fica prejudicado. — ApCiv 0000585-72.2010.4.03.6114, 04/02/2022 · Prejudicado
+## Conflito de competência em mandado de segurança; foro do domicílio do impetrante (7)
+- O impetrante pode ajuizar mandado de segurança contra autoridade federal no foro de seu domicílio, além do foro da sede funcional da autoridade. Não há incompetência absoluta do juízo escolhido pelo impetrante.</tese>
+<parameter name="resultado">Provido — CCCiv 5000214-75.2023.4.03.0000, 09/01/2023 · 
+- O mandado de segurança pode ser ajuizado no foro do domicílio do impetrante ou no foro da sede funcional da autoridade impetrada. Não há incompetência absoluta do juízo escolhido pelo impetrante. — CCCiv 5018283-92.2022.4.03.0000, 11/07/2022 · Provido
+- O mandado de segurança pode ser ajuizado no foro do domicílio do impetrante ou no foro da sede funcional da autoridade impetrada, sem declinação por incompetência absoluta. Conflito julgado procedente para reconhecer a competência do juízo do domicílio do impetrante. — CCCiv 5020057-94.2021.4.03.0000, 31/08/2021 · Parcialmente provido · Tema 374/STF
+- Em mandado de segurança contra autoridade federal, o impetrante pode optar pelo foro de seu domicílio, nos termos do artigo 109, § 2º, da Constituição Federal. Não há incompetência absoluta do juízo escolhido. — CCCiv 5017740-26.2021.4.03.0000, 05/08/2021 · Provido
+- Em mandado de segurança, o impetrante pode escolher o foro de seu domicílio ou o da sede funcional da autoridade impetrada, aplicando-se o artigo 109, § 2º, da Constituição Federal. Não há incompetência absoluta a ser declarada. — CCCiv 5014761-91.2021.4.03.0000, 30/06/2021 · Provido
+- O mandado de segurança pode ser impetrado no foro do domicílio do impetrante ou no foro da sede funcional da autoridade impetrada, sem declinação por incompetência absoluta. Conflito julgado procedente para reconhecer a competência do juízo do domicílio do impetrante. — CCCiv 5010756-26.2021.4.03.0000, 16/05/2021 · Provido · Tema 374/STF
+- Em mandado de segurança contra autoridade federal, o impetrante pode optar pelo foro de seu domicílio, aplicando-se o artigo 109, § 2º, da Constituição Federal. Não há declinação por incompetência absoluta. — CCCiv 5010279-03.2021.4.03.0000, 12/05/2021 · Provido
 
 ## Homologação de acordo em apelação cível da CEF (7)
 - Homologada a transação apresentada pela CEF e aceita pela parte autora, com resolução do mérito e prejuízo dos recursos. A CEF deve comprovar o pagamento em 15 dias. — ApCiv 0009697-69.2008.4.03.6103, 11/11/2022 · Prejudicado
@@ -648,15 +757,6 @@ Gerado do índice dos julgados do Relator (2815 julgados, 1849 assuntos). Teses 
 <parameter name="resultado">Desprovido — AI 5029700-37.2025.4.03.0000, 15/09/2026 ·  · Tema 988/STJ, Tema 1.396/STJ
 - A decisão que defere prova pericial não está no rol do artigo 1.015 do CPC, e a alegação de custos periciais não demonstra urgência apta à taxatividade mitigada. A suspensão pelo Tema 1.396/STJ não se aplica quando não há identidade plena com a controvérsia decidida.</tese>
 <parameter name="resultado">Desprovido — AI 5031466-28.2025.4.03.0000, 15/09/2026 ·  · Tema 988/STJ, Tema 1.396/STJ
-
-## Gratuidade de justiça; declaração de hipossuficiência; presunção relativa (6)
-- A declaração de hipossuficiência de pessoa física gera presunção relativa, não vinculante. Pode ser afastada se o exame do caso revelar renda elevada e ausência de comprovação de gastos essenciais. — AI 5025803-69.2023.4.03.0000, 29/02/2024 · Desprovido
-- A presunção de hipossuficiência de pessoa física é relativa e pode ser afastada pelo exame do caso concreto. Não apresentados documentos após intimação, a gratuidade é negada. — AI 5006978-77.2023.4.03.0000, 01/02/2024 · Desprovido
-- A presunção de veracidade da declaração de hipossuficiência é relativa. O juízo pode examinar fatos e circunstâncias do caso concreto que a afastem, e a isenção deve ser interpretada de forma estrita. — AI 5015925-23.2023.4.03.0000, 14/11/2023 · Desprovido
-- A presunção de hipossuficiência decorrente da declaração é relativa, podendo o juízo verificar o cumprimento dos requisitos legais. Agravo desprovido por decisão monocrática, com base no artigo 932 do CPC.</tese>
-<parameter name="resultado">Desprovido — AI 5015925-23.2023.4.03.0000, 13/07/2023 · 
-- A presunção de hipossuficiência de pessoa física é relativa e pode ser afastada por fatos e circunstâncias do caso concreto. Na espécie, a documentação apresentada é compatível com a declaração, o que afasta a decisão que negou o benefício. — AI 5004880-22.2023.4.03.0000, 08/06/2023 · Provido
-- A presunção de veracidade da declaração de hipossuficiência é relativa. O juízo pode examinar o cumprimento dos requisitos legais e exigir comprovação da insuficiência de recursos. — AI 5010059-34.2023.4.03.0000, 18/04/2023 · Desprovido
 
 ## Homologação de acordo entre CEF e autor; recurso prejudicado (6)
 - Homologada a transação entre as partes, com resolução do mérito nos termos do art. 487, III, "b", do CPC. Recurso prejudicado em razão do acordo. A decisão homologatória serve como alvará judicial. — ApCiv 0000222-31.2009.4.03.6111, 01/02/2024 · Prejudicado
@@ -693,6 +793,32 @@ Gerado do índice dos julgados do Relator (2815 julgados, 1849 assuntos). Teses 
 - Homologa-se a desistência do recurso de apelação apresentada pela autarquia, com fundamento no art. 998 do CPC. Determina-se o trânsito em julgado e a devolução dos autos à Vara de origem.</tese>
 <parameter name="resultado">Prejudicado — ApCiv 5001698-77.2018.4.03.9999, 15/08/2023 · 
 
+## Agravo de instrumento prejudicado por sentença superveniente (6)
+- A sentença superveniente substitui por completo a decisão liminar, pois tem cognição mais ampla. Com isso, o agravo de instrumento e os embargos de declaração ficam prejudicados. — AI 5013723-10.2022.4.03.0000, 08/06/2023 · Prejudicado
+- A sentença superveniente substitui a liminar na íntegra, pois tem conteúdo cognitivo mais amplo. Por isso, o agravo contra a liminar fica prejudicado, por perda de objeto. — AI 5031322-59.2022.4.03.0000, 29/05/2023 · Prejudicado
+-  — AI 5019035-98.2021.4.03.0000, 28/03/2023 · 
+- A sentença superveniente substitui a liminar na íntegra, pois tem conteúdo cognitivo mais amplo. Por isso, o recurso interposto contra a liminar fica prejudicado por perda de objeto.</tese>
+<parameter name="resultado">Prejudicado — AI 5027147-90.2020.4.03.0000, 30/11/2021 · 
+- Sobrevinda de sentença de mérito substitui a decisão liminar. Com isso, o agravo de instrumento interposto contra a liminar perde o objeto e fica prejudicado. — AI 5012098-09.2020.4.03.0000, 28/10/2021 · Prejudicado
+- A sentença superveniente substitui a liminar na íntegra, por ter cognição mais ampla. Por isso o recurso contra a liminar fica prejudicado. — AI 5018704-53.2020.4.03.0000, 30/08/2021 · Prejudicado
+
+## Agravo de instrumento contra liminar prejudicado por sentença denegatória superveniente (6)
+-  — AI 5007005-60.2023.4.03.0000, 28/03/2023 · 
+- A sentença superveniente substitui a decisão liminar na íntegra, pois tem conteúdo cognitivo mais amplo. Com isso, o agravo interposto contra a liminar fica prejudicado por perda de objeto. — AI 5032308-13.2022.4.03.0000, 14/02/2023 · Prejudicado
+- A sentença superveniente substitui a decisão liminar na íntegra, pois tem conteúdo cognitivo mais amplo. Com isso, o agravo contra a liminar fica prejudicado por perda de objeto. — AI 5007418-10.2022.4.03.0000, 04/11/2022 · Prejudicado
+-  — AI 5015203-57.2021.4.03.0000, 30/09/2021 · 
+- A sentença superveniente, de conteúdo cognitivo mais amplo, substitui a liminar. Por isso o agravo interposto contra a liminar fica prejudicado por perda de objeto. — AI 5020126-29.2021.4.03.0000, 27/09/2021 · Não conhecido
+-  — AI 5001764-76.2021.4.03.0000, 27/05/2021 · 
+
+## Ingresso de terceiros destinatários de contribuições em mandado de segurança tributário (6)
+-  — AI 5015021-37.2022.4.03.0000, 06/10/2022 · 
+- Após a Lei 11.457/2007, entidades destinatárias de contribuições para terceiros não têm interesse jurídico para integrar a ação que discute a incidência fiscal e a restituição ou compensação. A legitimidade passiva é exclusiva da Fazenda Nacional. — AI 5001198-93.2022.4.03.0000, 21/02/2022 · Desprovido
+- Após a Lei 11.457/2007, entidades destinatárias de contribuições a terceiros não têm interesse jurídico para integrar o polo passivo em ações sobre incidência fiscal e repetição ou compensação. Não há legitimidade para ingresso como assistentes.</tese>
+<parameter name="resultado">Desprovido — AI 5030539-38.2020.4.03.0000, 30/09/2021 · 
+-  — AI 5014238-79.2021.4.03.0000, 30/09/2021 · 
+-  — AI 5011059-40.2021.4.03.0000, 30/09/2021 · 
+-  — AI 5010732-95.2021.4.03.0000, 30/09/2021 · 
+
 ## Homologação de acordo extrajudicial em expurgos inflacionários da poupança (6)
 - Celebrado acordo extrajudicial com a CEF, o recurso fica prejudicado e a transação é homologada com resolução do mérito, nos termos do art. 487, III, "b", do CPC. A parte autora, intimada a confirmar a adesão, não se manifestou.</tese>
 <parameter name="resultado">Prejudicado — ApCiv 0008361-42.2009.4.03.6120, 03/06/2022 · 
@@ -709,6 +835,14 @@ Gerado do índice dos julgados do Relator (2815 julgados, 1849 assuntos). Teses 
 - Mandados de segurança contra o mesmo ato, mas com impetrantes e situações jurídicas autônomas, não geram conexão pela mera reprodução de tese jurídica. Julgou-se procedente o conflito, com fundamento no artigo 955, parágrafo único, do CPC. — CCCiv 5008565-71.2022.4.03.0000, 18/04/2022 · Outro
 - A mera reprodução de tese jurídica, contra o mesmo ato, não gera conexão quando as relações jurídicas são autônomas e podem ser decididas de forma distinta. Assim, não há prevenção do primeiro juízo que conhecer da controvérsia. — CCCiv 5004126-17.2022.4.03.0000, 21/02/2022 · Provido
 - A mera identidade de ato coator ou de tese jurídica não gera conexão quando as relações jurídicas são autônomas e podem ser decididas de forma distinta. Não há prevenção do primeiro juízo sem risco de decisões conflitantes. — CCCiv 5004387-79.2022.4.03.0000, 21/02/2022 · Procedente
+
+## Competência da Justiça Federal para diploma de curso superior em instituição privada (6)
+-  — AI 5021658-38.2021.4.03.0000, 27/04/2022 ·  · Tema 1.075/STF
+-  — AI 5024970-22.2021.4.03.0000, 27/04/2022 · Provido · Tema 1.075/STF
+-  — AI 5011501-06.2021.4.03.0000, 30/09/2021 ·  · Tema 1.075/STF
+- Compete à Justiça Federal processar feitos sobre expedição de diploma de curso superior em instituição privada do Sistema Federal de Ensino, mesmo que a pretensão se limite a indenização. Agravo provido com base no art. 932 do CPC. — AI 5013870-70.2021.4.03.0000, 30/09/2021 · Provido · Tema 1.075/STF
+-  — AI 5005348-54.2021.4.03.0000, 29/09/2021 ·  · Tema 1.075/STF
+- Compete à Justiça Federal processar e julgar feitos sobre expedição de diploma de conclusão de curso superior em instituição privada do Sistema Federal de Ensino, mesmo que a pretensão se limite a indenização. Agravo provido por decisão monocrática do relator. — AI 5006799-51.2020.4.03.0000, 11/09/2021 · Provido · Tema 1.075/STF
 
 ## Revalidação de diploma estrangeiro de Medicina; tramitação simplificada; exigência de Revalida (5)
 - A Resolução CNE/CES 2/2024 afastou a tramitação simplificada para diplomas estrangeiros de Medicina e exigiu aprovação no Revalida, com vigência imediata. Não há direito líquido e certo a procedimento alternativo, e a conclusão do curso sob a norma anterior não gera direito adquirido ao regime revogado.</tese>
@@ -758,12 +892,21 @@ Gerado do índice dos julgados do Relator (2815 julgados, 1849 assuntos). Teses 
 - Não há vícios sanáveis por embargos de declaração. Os dispositivos apontados foram considerados no acórdão, que reconheceu a ausência de interesse jurídico de ANTT e DNIT, sem obrigar ente federal a litigar contra sua vontade.</tese>
 <parameter name="resultado">Embargos rejeitados — AI 5026645-83.2022.4.03.0000, 26/06/2023 · 
 
-## Agravo de instrumento contra liminar em mandado de segurança; perda de objeto após sentença sem resolução do mérito (5)
-- A sentença que substitui a liminar indeferida torna prejudicado o agravo de instrumento, por ausência de utilidade do recurso. O efeito se aplica sobretudo quando a sentença extingue o processo sem resolução do mérito. — AI 5021727-36.2022.4.03.0000, 28/03/2023 · Prejudicado
-- A sentença superveniente substitui a liminar e, extinta a ação originária, não subsiste utilidade do agravo para reformar a decisão liminar. Recurso julgado prejudicado. — AI 5031600-94.2021.4.03.0000, 19/07/2022 · Prejudicado
-- A sentença superveniente que substitui a liminar faz perder o objeto do agravo de instrumento interposto contra o indeferimento da medida. Isso ocorre sobretudo quando a sentença extingue o processo sem resolução do mérito. — AI 5016869-30.2020.4.03.0000, 24/06/2022 · Prejudicado
-- A superveniência de sentença que substitui a liminar faz perder o objeto do agravo de instrumento, sobretudo quando a sentença extingue o processo sem resolução do mérito. Não subsiste utilidade do recurso para reformar a liminar indeferida. — AI 5008637-58.2022.4.03.0000, 26/05/2022 · Prejudicado
-- A superveniência de sentença que substitui a liminar indeferida faz perder o objeto do agravo de instrumento. O recurso deixa de ter utilidade quando extinta a ação originária. — AI 5000700-94.2022.4.03.0000, 25/04/2022 · Prejudicado
+## Pedido de efeito suspensivo à apelação prejudicado por julgamento do recurso (5)
+- Julgada a apelação, o pedido de efeito suspensivo fica prejudicado por perda superveniente de objeto e de interesse processual. Aplica-se o artigo 932, III, do CPC. — SuspApel 5013318-71.2022.4.03.0000, 29/05/2023 · Prejudicado
+-  — SuspApel 5001068-40.2021.4.03.0000, 14/04/2023 · 
+- Julgada a apelação, perde o objeto o pedido de efeito suspensivo a ela referente, por falta de interesse processual superveniente. O pedido é julgado prejudicado com base no artigo 932, III, do Código de Processo Civil. — SuspApel 5024512-05.2021.4.03.0000, 31/08/2022 · Prejudicado
+-  — SuspApel 5009048-72.2020.4.03.0000, 25/05/2022 · 
+- Julgada a apelação, perde objeto o pedido de efeito suspensivo a ela referente, por ausência de interesse processual superveniente. Com isso, fica prejudicado também o agravo interno interposto contra a decisão que negou a tutela. — SuspApel 5033264-34.2019.4.03.0000, 29/07/2021 · Prejudicado
+
+## Agravo de instrumento prejudicado por sentença superveniente que substitui liminar (5)
+- A sentença superveniente substitui a liminar indeferida, pois tem conteúdo cognitivo mais amplo. Com isso, o agravo de instrumento fica prejudicado por perda de objeto.</tese>
+<parameter name="resultado">Prejudicado — AI 5001279-42.2022.4.03.0000, 28/03/2023 · 
+- A sentença superveniente tem conteúdo cognitivo mais amplo que a liminar e a substitui na íntegra. Por isso, o agravo interposto contra a liminar perde o objeto e fica prejudicado. — AI 5000880-13.2022.4.03.0000, 28/10/2022 · Prejudicado
+- A sentença superveniente substitui a medida liminar indeferida, pois tem conteúdo cognitivo mais amplo. Com isso, o agravo de instrumento fica prejudicado por perda de objeto.</tese>
+<parameter name="resultado">Prejudicado — AI 5007560-48.2021.4.03.0000, 26/05/2022 · 
+- A sentença superveniente substitui a medida liminar indeferida, tornando o agravo de instrumento prejudicado por perda de objeto. O recurso não é conhecido por falta de utilidade. — AI 5027058-33.2021.4.03.0000, 08/03/2022 · Prejudicado
+- A sentença superveniente, de conteúdo cognitivo mais amplo, substitui a decisão liminar. Por isso, o agravo de instrumento contra a liminar fica prejudicado por perda de objeto. — AI 5001344-71.2021.4.03.0000, 26/01/2022 · Prejudicado
 
 ## Homologação de transação em apelação cível; extinção com resolução do mérito (5)
 - Celebrada transação quanto ao objeto da ação, o processo é extinto com resolução do mérito, nos termos do artigo 487, III, b, do CPC, ficando prejudicado o recurso interposto. — ApCiv 0014192-32.2008.4.03.6112, 24/01/2023 · Prejudicado
@@ -773,13 +916,12 @@ Gerado do índice dos julgados do Relator (2815 julgados, 1849 assuntos). Teses 
 - Havendo concordância expressa das partes, representadas e com poderes, com proposta de acordo, a transação é homologada e o processo extinto com resolução do mérito, nos termos do artigo 487, III, b, do CPC, ficando prejudicado o recurso.</tese>
 <parameter name="resultado">Prejudicado — ApCiv 0002156-25.2008.4.03.6122, 14/02/2022 · 
 
-## Agravo de instrumento deserto por falta de recolhimento de custas (5)
-- Não recolhidas as custas após intimação, o recurso é declarado deserto. Não se conhece do agravo de instrumento por decisão monocrática. — AI 5030552-66.2022.4.03.0000, 16/01/2023 · Não conhecido
-- Não recolhidas as custas após intimação, o recurso é declarado deserto e não é conhecido monocraticamente. — AI 5015972-31.2022.4.03.0000, 30/11/2022 · Não conhecido
-- Não recolhidas as custas após intimação, o recurso é declarado deserto. Por isso, não se conhece do agravo de instrumento. — AI 5024330-82.2022.4.03.0000, 06/10/2022 · Não conhecido
-- Não recolhidas as custas após intimação, o recurso é declarado deserto. Por isso o agravo não é conhecido, nos termos do art. 932, III, do CPC.</tese>
-<parameter name="resultado">Não conhecido — AI 5008984-91.2022.4.03.0000, 26/05/2022 · 
-- Não recolhidas as custas após intimação, o recurso é declarado deserto e não é conhecido. Aplica-se o art. 1.007, § 2º, do CPC. — AI 5008864-48.2022.4.03.0000, 26/05/2022 · Não conhecido
+## Desistência de mandado de segurança após sentença concessiva (5)
+- É lícito ao impetrante desistir do mandado de segurança sem aquiescência da autoridade coatora, a qualquer momento antes do término do julgamento, mesmo após sentença concessiva. Homologada a desistência, extingue-se o processo sem resolução do mérito e fica prejudicada a remessa necessária. — RemNecCiv 5007072-92.2022.4.03.6100, 27/09/2022 · Outro · Tema 530/STF
+- É lícito ao impetrante desistir do mandado de segurança sem aquiescência da autoridade coatora, inclusive após sentença concessiva. Não se aplica o consentimento do réu exigido pelo CPC para a desistência da ação. — RemNecCiv 5036171-44.2021.4.03.6100, 19/08/2022 · Outro · Tema 530/STF
+- É lícito ao impetrante desistir do mandado de segurança, sem aquiescência da autoridade coatora, mesmo após sentença concessiva. Homologada a desistência, extingue-se o processo sem resolução do mérito e fica prejudicada a remessa necessária. — RemNecCiv 5000073-45.2021.4.03.6105, 25/02/2022 · Outro · Tema 530/STF
+- É lícito ao impetrante desistir da ação de mandado de segurança a qualquer momento antes do término do julgamento, mesmo após sentença concessiva, sem aquiescência da autoridade coatora. Homologada a desistência, o processo é extinto sem resolução do mérito e ficam prejudicados os embargos de declaração. — ApelRemNec 5005082-36.2019.4.03.6144, 26/11/2021 · Prejudicado · Tema 530/STF
+- É lícito ao impetrante desistir da ação de mandado de segurança, sem aquiescência da autoridade coatora, mesmo após sentença concessiva. Homologada a desistência, extingue-se o processo sem resolução do mérito e fica prejudicada a apelação e a remessa oficial. — ApelRemNec 5001845-47.2020.4.03.6115, 07/06/2021 · Prejudicado · Tema 530/STF
 
 ## Homologação de acordo entre autor e CEF em apelação (5)
 - Havendo proposta de acordo aceita pela parte autora, a transação é homologada e o mérito resolvido nos termos do art. 487, III, "b", do CPC. Os recursos interpostos ficam prejudicados. — ApCiv 0000004-61.2009.4.03.6124, 26/08/2022 · Prejudicado
@@ -869,11 +1011,13 @@ Gerado do índice dos julgados do Relator (2815 julgados, 1849 assuntos). Teses 
 -  — PetCiv 5003918-41.2023.4.03.6000, 27/10/2023 · 
 - O valor da causa deve corresponder ao proveito econômico pretendido e pode ser corrigido de ofício quando a estimativa for aleatória ou exorbitante. Havendo incompetência absoluta, a sentença deve ser desconstituída para remessa dos autos ao Juizado Especial Federal, e não extinta sem resolução do mérito. — PetCiv 5004096-87.2023.4.03.6000, 27/10/2023 · Parcialmente provido
 
-## Pedido de efeito suspensivo à apelação prejudicado por julgamento do recurso (4)
-- Julgada a apelação, o pedido de efeito suspensivo fica prejudicado por perda superveniente de objeto e de interesse processual. Aplica-se o artigo 932, III, do CPC. — SuspApel 5013318-71.2022.4.03.0000, 29/05/2023 · Prejudicado
--  — SuspApel 5001068-40.2021.4.03.0000, 14/04/2023 · 
-- Julgada a apelação, perde o objeto o pedido de efeito suspensivo a ela referente, por falta de interesse processual superveniente. O pedido é julgado prejudicado com base no artigo 932, III, do Código de Processo Civil. — SuspApel 5024512-05.2021.4.03.0000, 31/08/2022 · Prejudicado
--  — SuspApel 5009048-72.2020.4.03.0000, 25/05/2022 · 
+## Pedido de efeito suspensivo à apelação prejudicado por julgamento do recurso principal (4)
+- Julgado o recurso principal na mesma sessão, há perda superveniente de objeto e de interesse processual no pedido de efeito suspensivo. Por isso, o pedido e o agravo interno ficam prejudicados.</tese>
+<parameter name="resultado">Prejudicado — SuspApel 5017326-91.2022.4.03.0000, 06/07/2023 · 
+- Julgado o recurso principal, fica prejudicado o pedido de efeito suspensivo à apelação e o agravo interno a ele relativo. O feito foi julgado em conjunto com o processo principal.</tese>
+<parameter name="resultado">Prejudicado — SuspApel 5000294-78.2019.4.03.0000, 17/01/2022 · 
+- Julgado o recurso principal, fica prejudicado o pedido de efeito suspensivo à apelação e o agravo interno correlato. O feito foi julgado em conjunto com o processo principal. — SuspApel 5014651-97.2018.4.03.0000, 17/01/2022 · Prejudicado
+- Com o julgamento da apelação nos autos principais, perde o objeto o pedido de efeito suspensivo. O agravo interno interposto contra a decisão que o analisou também fica prejudicado. — SuspApel 5002908-56.2019.4.03.0000, 17/01/2022 · Prejudicado
 
 ## Agravo de instrumento interposto em duplicidade; não conhecimento (4)
 - Recurso interposto em duplicidade, após outro já protocolado contra a mesma decisão, não é conhecido. Aplica-se o artigo 932, III, do CPC. — AI 5032138-41.2022.4.03.0000, 16/05/2023 · Não conhecido
@@ -881,19 +1025,30 @@ Gerado do índice dos julgados do Relator (2815 julgados, 1849 assuntos). Teses 
 - Recurso interposto em duplicidade, após outro já protocolado para a mesma decisão, não é conhecido. Aplica-se o artigo 932, III, do CPC. — AI 5002665-73.2023.4.03.0000, 08/02/2023 · Não conhecido
 - Não se conhece de agravo de instrumento interposto em duplicidade a recurso anteriormente protocolado. A decisão foi proferida monocraticamente com base no artigo 932, III, do CPC. — AI 5033419-32.2022.4.03.0000, 15/12/2022 · Não conhecido
 
-## Agravo de instrumento prejudicado por sentença superveniente que substitui liminar (4)
-- A sentença superveniente substitui a liminar indeferida, pois tem conteúdo cognitivo mais amplo. Com isso, o agravo de instrumento fica prejudicado por perda de objeto.</tese>
-<parameter name="resultado">Prejudicado — AI 5001279-42.2022.4.03.0000, 28/03/2023 · 
-- A sentença superveniente tem conteúdo cognitivo mais amplo que a liminar e a substitui na íntegra. Por isso, o agravo interposto contra a liminar perde o objeto e fica prejudicado. — AI 5000880-13.2022.4.03.0000, 28/10/2022 · Prejudicado
-- A sentença superveniente substitui a medida liminar indeferida, pois tem conteúdo cognitivo mais amplo. Com isso, o agravo de instrumento fica prejudicado por perda de objeto.</tese>
-<parameter name="resultado">Prejudicado — AI 5007560-48.2021.4.03.0000, 26/05/2022 · 
-- A sentença superveniente substitui a medida liminar indeferida, tornando o agravo de instrumento prejudicado por perda de objeto. O recurso não é conhecido por falta de utilidade. — AI 5027058-33.2021.4.03.0000, 08/03/2022 · Prejudicado
+## Pedido de efeito suspensivo à apelação prejudicado por perda de objeto (4)
+- Julgada a apelação, o pedido de efeito suspensivo perde o objeto e o interesse processual, sendo julgado prejudicado. Aplica-se o artigo 932, III, do CPC. — SuspApel 5018962-97.2019.4.03.0000, 14/04/2023 · Prejudicado
+- Julgada a apelação, fica prejudicado o pedido de efeito suspensivo a ela dirigido, por perda superveniente de objeto e de interesse processual. Aplica-se o artigo 932, III, do Código de Processo Civil. — SuspApel 5002023-71.2021.4.03.0000, 28/10/2022 · Prejudicado
+- Julgada a apelação, o pedido de efeito suspensivo perde o objeto e o interesse processual. Por isso o pedido é julgado prejudicado, com base no artigo 932, III, CPC. — SuspApel 5016565-94.2021.4.03.0000, 13/10/2021 · Prejudicado
+- Julgada a apelação, perde objeto o pedido de efeito suspensivo, por falta de interesse processual superveniente. O pedido fica prejudicado com base no artigo 932, III, do Código de Processo Civil. — SuspApel 5018057-92.2019.4.03.0000, 28/09/2021 · Prejudicado
 
-## Pedido de efeito suspensivo à apelação prejudicado por distribuição da apelação (4)
-- Distribuída a apelação, a discussão sobre a suspensão dos efeitos da sentença deve ser concentrada nos autos do recurso principal. Assim, o pedido autônomo perde utilidade e fica prejudicado. — SuspApel 5027842-73.2022.4.03.0000, 13/01/2023 · Prejudicado
-- O pedido de efeito suspensivo deve ser decidido nos autos da apelação, onde se concentra a discussão. Por fato superveniente, perde a utilidade o expediente autônomo, que fica prejudicado. — SuspApel 5027561-20.2022.4.03.0000, 13/01/2023 · Prejudicado
-- O pedido de efeito suspensivo fica prejudicado quando a apelação é distribuída, pois a discussão deve ser concentrada nos autos do recurso principal. Fato superveniente esvazia a utilidade do processamento em separado. — SuspApel 5009239-49.2022.4.03.0000, 11/01/2023 · Prejudicado
-- Distribuída a apelação, a discussão sobre a suspensão dos efeitos da sentença deve concentrar-se nos autos do recurso principal. O pedido autônomo perde utilidade e fica prejudicado. — SuspApel 5012666-54.2022.4.03.0000, 06/06/2022 · Prejudicado
+## Desistência de mandado de segurança após sentença, sem anuência da autoridade (4)
+- É lícito ao impetrante desistir da ação de mandado de segurança, independentemente de anuência da autoridade coatora, mesmo após sentença. Homologada a desistência, extingue-se o processo sem resolução do mérito. — ApelRemNec 5001040-02.2021.4.03.6005, 17/03/2023 · Outro · Tema 530/STF
+- É lícito ao impetrante desistir da ação de mandado de segurança a qualquer momento antes do término do julgamento, independentemente de aquiescência da autoridade coatora. Não se aplica a exigência de consentimento do réu do CPC/1973, art. 267, § 4º. — ApCiv 5027233-60.2021.4.03.6100, 18/08/2022 · Outro · Tema 530/STF
+- É lícito ao impetrante desistir da ação de mandado de segurança a qualquer momento antes do término do julgamento, independentemente de aquiescência da autoridade coatora, mesmo após sentença. Não se aplica o § 4º do art. 267 do CPC/1973. — ApCiv 5009987-91.2021.4.03.6119, 29/06/2022 · Outro · Tema 530/STF
+- É lícito ao impetrante desistir do mandado de segurança sem anuência da autoridade coatora, a qualquer momento antes do término do julgamento, inclusive após a sentença. Não se aplica a exigência de consentimento do réu prevista no CPC. — ApCiv 5001495-98.2020.4.03.6005, 13/08/2021 · Prejudicado · Tema 530/STF
+
+## Homologação de desistência de recurso de apelação (4)
+- Homologa-se a desistência do recurso, nos termos do artigo 998 do Código de Processo Civil, com determinação de intimação e arquivamento. — SuspApel 5027842-73.2022.4.03.0000, 27/02/2023 · Outro
+- Homologada a desistência do recurso, nos termos dos artigos 932 e 998 do CPC, para que surta os efeitos legais. O recurso é extinto sem exame de mérito. — ApCiv 0001035-75.2015.4.03.6102, 05/05/2022 · Não conhecido
+- A desistência do recurso é homologada por decisão monocrática do relator, nos termos dos artigos 932 e 998 do CPC, para que produza seus efeitos legais. — ApCiv 0005566-90.2017.4.03.6182, 26/01/2022 · Outro
+- Homologada a desistência do recurso, nos termos dos artigos 932 e 998 do CPC, para que surta os efeitos legais. Julgado extinto sem análise do mérito recursal. — ApCiv 5016793-39.2020.4.03.6100, 26/01/2022 · Outro
+
+## Agravo de instrumento contra liminar prejudicado por sobrevinda de sentença em mandado de segurança (4)
+- A sentença superveniente, por ter conteúdo cognitivo mais amplo, substitui a liminar indeferida. Com isso, o agravo interposto contra a liminar perde o objeto e fica prejudicado. — AI 5032303-88.2022.4.03.0000, 06/02/2023 · Prejudicado
+- A sentença superveniente substitui a decisão liminar na íntegra, pois tem cognição mais ampla. Por isso, o agravo interposto contra a liminar fica prejudicado por perda de objeto. — AI 5019083-57.2021.4.03.0000, 30/09/2021 · Prejudicado
+- A sentença superveniente substitui a liminar na íntegra, por ter conteúdo cognitivo mais amplo. Com isso, o agravo contra a liminar fica prejudicado por perda de objeto. — AI 5019308-77.2021.4.03.0000, 27/09/2021 · Prejudicado
+- A sentença superveniente substitui a liminar na íntegra, pois tem conteúdo cognitivo mais amplo. Com isso, o agravo interposto contra a liminar fica prejudicado por perda de objeto.</tese>
+<parameter name="resultado">Prejudicado — AI 5010132-11.2020.4.03.0000, 30/07/2021 · 
 
 ## Homologação de acordo com pagamento pela CEF em quinze dias úteis (4)
 - Havendo proposta de acordo e concordância da parte autora, a transação é homologada e o mérito resolvido. Os recursos interpostos ficam prejudicados. — ApCiv 0009658-72.2008.4.03.6103, 16/09/2022 · Prejudicado
@@ -1030,6 +1185,11 @@ Gerado do índice dos julgados do Relator (2815 julgados, 1849 assuntos). Teses 
 - O cumprimento de sentença promovido somente contra o Banco do Brasil é de competência da Justiça Estadual. A competência federal só se desloca se comprovada a transferência do crédito à União, com interesse jurídico definido, ou se a cobrança for dirigida a ente federal em caso de solidariedade. — AI 5020768-31.2023.4.03.0000, 29/11/2023 · Provido · Tema 1.169/STJ
 - O cumprimento de sentença promovido só contra o Banco do Brasil é de competência da Justiça Estadual. A competência federal exige transferência comprovada do crédito à União ou cobrança dirigida a ente federal em caso de solidariedade. — AI 5022642-51.2023.4.03.0000, 29/11/2023 · Provido · Tema 1.169/STJ
 
+## Deserção de agravo de instrumento por falta de recolhimento de custas (3)
+- Não recolhidas as custas após intimação, o recurso é declarado deserto e não é conhecido. Aplica-se o art. 1.007, § 2º, do CPC. — AI 5026009-83.2023.4.03.0000, 01/12/2023 · Não conhecido
+- A guia paga que se refere a processo distinto não comprova o preparo do recurso. Assim, o recurso é declarado deserto e não é conhecido. — AI 5017089-23.2023.4.03.0000, 14/08/2023 · Não conhecido
+- Sem o recolhimento das custas após intimação, o recurso é declarado deserto e não é conhecido. Aplica-se o art. 1.007, §§ 2º e 4º, do CPC. — AI 5027046-19.2021.4.03.0000, 13/12/2021 · Não conhecido
+
 ## Cumprimento de sentença extinto por pagamento administrativo comprovado por contadoria judicial (3)
 -  — ApCiv 0024169-06.2016.4.03.6100, 14/11/2023 · 
 -  — ApCiv 0024213-25.2016.4.03.6100, 11/10/2023 · Desprovido
@@ -1039,6 +1199,12 @@ Gerado do índice dos julgados do Relator (2815 julgados, 1849 assuntos). Teses 
 - Homologada a transação com concordância da parte autora. Extinção do mérito por acordo e recurso prejudicado. Pagamento deve ser comprovado no prazo de 15 dias. — ApCiv 0001381-76.2008.4.03.6003, 06/11/2023 · Prejudicado
 - Homologada a transação com concordância da parte autora. Resolvido o mérito e prejudicados os recursos. O pagamento deve ser comprovado no prazo fixado. — ApCiv 0001620-76.2010.4.03.6111, 02/06/2022 · Prejudicado
 - Homologa-se a transação com resolução do mérito, nos termos do art. 487, III, "b", do CPC, prejudicado o recurso. A CEF deve comprovar o pagamento em 15 dias. — ApCiv 0003048-61.2008.4.03.6112, 23/05/2022 · Prejudicado
+
+## Justiça gratuita; presunção relativa de hipossuficiência; indeferimento (3)
+-  — AI 5026635-05.2023.4.03.0000, 29/09/2023 · 
+- A presunção de hipossuficiência decorrente da declaração é relativa, podendo o juízo averiguar o cumprimento dos requisitos legais. Decisão monocrática com base no artigo 932 do CPC é válida, pois o colegiado pode revisá-la em agravo interno. — AI 5022797-54.2023.4.03.0000, 29/09/2023 · Desprovido
+- A presunção de veracidade da declaração de hipossuficiência é relativa. O juízo pode verificar o cumprimento dos requisitos legais para o benefício.</tese>
+<parameter name="resultado">Desprovido — AI 5016937-43.2021.4.03.0000, 11/09/2021 · 
 
 ## Agravo de instrumento contra determinação de manifestação da parte sem carga decisória (3)
 -  — AI 5025014-70.2023.4.03.0000, 11/09/2023 · 
@@ -1066,15 +1232,15 @@ Gerado do índice dos julgados do Relator (2815 julgados, 1849 assuntos). Teses 
 -  — ApCiv 0002404-83.2015.4.03.6109, 25/05/2023 · 
 -  — ApelRemNec 0011317-81.2015.4.03.6100, 25/05/2023 · 
 
-## Agravo de instrumento prejudicado por sentença superveniente (3)
-- A sentença superveniente substitui por completo a decisão liminar, pois tem cognição mais ampla. Com isso, o agravo de instrumento e os embargos de declaração ficam prejudicados. — AI 5013723-10.2022.4.03.0000, 08/06/2023 · Prejudicado
-- A sentença superveniente substitui a liminar na íntegra, pois tem conteúdo cognitivo mais amplo. Por isso, o agravo contra a liminar fica prejudicado, por perda de objeto. — AI 5031322-59.2022.4.03.0000, 29/05/2023 · Prejudicado
--  — AI 5019035-98.2021.4.03.0000, 28/03/2023 · 
-
 ## Homologação de desistência de embargos de declaração (3)
 - A desistência de recurso pode ser homologada independentemente de consentimento da parte contrária. Homologada a desistência, certifica-se o trânsito em julgado. — ApCiv 0005540-57.2016.4.03.6108, 06/06/2023 · Outro
 - A desistência do recurso pode ser homologada a qualquer tempo, antes do julgamento, nos termos do artigo 998 do CPC. Os embargos de declaração ficam extintos sem exame do mérito. — ApCiv 5003215-77.2018.4.03.6100, 28/04/2023 · Outro
 - Pedido de desistência formulado pelo embargante antes do julgamento dos embargos de declaração é homologado. Não há análise do mérito do recurso. — AI 5021011-09.2022.4.03.0000, 14/04/2023 · Outro
+
+## Homologação de desistência de apelação (3)
+- A desistência do recurso, apresentada antes do julgamento, é homologada nos termos do artigo 998 do CPC, produzindo seus efeitos. Os autos retornam à Vara de origem. — ApCiv 5003010-41.2020.4.03.6112, 30/05/2023 · Outro
+- A desistência do recurso pode ser homologada pelo relator, nos termos dos artigos 932 e 998 do CPC. O pedido é apresentado antes do julgamento do mérito do recurso. — ApCiv 5001682-72.2021.4.03.6102, 14/03/2022 · Prejudicado
+- Havendo pedido de desistência do recurso, cabe sua homologação monocrática, nos termos dos artigos 932 e 998 do CPC. O recurso é extinto sem exame do mérito. — ApCiv 5015576-77.2019.4.03.6105, 29/07/2021 · Outro
 
 ## Agravo de instrumento prejudicado por sentença superveniente em embargos à execução (3)
 - A sentença superveniente substitui a decisão liminar, pois tem conteúdo cognitivo mais amplo. Assim, o agravo contra a liminar perde a utilidade e fica prejudicado.</tese>
@@ -1083,26 +1249,10 @@ Gerado do índice dos julgados do Relator (2815 julgados, 1849 assuntos). Teses 
 <parameter name="resultado">Prejudicado — AI 5017032-39.2022.4.03.0000, 06/03/2023 · 
 - A sentença superveniente substitui a decisão liminar, pois tem conteúdo cognitivo mais amplo. Com isso, o agravo de instrumento contra a liminar perde o objeto e fica prejudicado. — AI 5030342-15.2022.4.03.0000, 03/03/2023 · Prejudicado
 
-## Agravo de instrumento contra liminar prejudicado por superveniência de sentença em mandado de segurança (3)
-- A sentença superveniente substitui a liminar na íntegra, por ter cognição mais ampla. Com isso, o agravo interposto contra a liminar fica prejudicado por perda de objeto.</tese>
-<parameter name="resultado">Prejudicado — AI 5003139-44.2023.4.03.0000, 28/03/2023 · 
--  — AI 5010818-32.2022.4.03.0000, 26/09/2022 · 
--  — AI 5014022-84.2022.4.03.0000, 25/07/2022 · 
-
-## Agravo de instrumento contra liminar prejudicado por sentença denegatória superveniente (3)
--  — AI 5007005-60.2023.4.03.0000, 28/03/2023 · 
-- A sentença superveniente substitui a decisão liminar na íntegra, pois tem conteúdo cognitivo mais amplo. Com isso, o agravo interposto contra a liminar fica prejudicado por perda de objeto. — AI 5032308-13.2022.4.03.0000, 14/02/2023 · Prejudicado
-- A sentença superveniente substitui a decisão liminar na íntegra, pois tem conteúdo cognitivo mais amplo. Com isso, o agravo contra a liminar fica prejudicado por perda de objeto. — AI 5007418-10.2022.4.03.0000, 04/11/2022 · Prejudicado
-
 ## Extinção sem mérito por falta de habilitação de herdeiros após falecimento da parte autora (3)
 -  — ApCiv 0002201-32.2008.4.03.6121, 21/03/2023 · 
 -  — ApCiv 0001414-14.2009.4.03.6106, 16/03/2023 · 
 - A ausência de habilitação de sucessores após o falecimento da parte autora impede a continuidade do feito, por falta de pressuposto de desenvolvimento válido e regular do processo. Extingue-se o processo sem resolução de mérito, com prejuízo da sentença e do recurso. — ApCiv 0002182-17.2008.4.03.6124, 02/12/2022 · Não conhecido
-
-## Desistência de mandado de segurança após sentença, sem anuência da autoridade (3)
-- É lícito ao impetrante desistir da ação de mandado de segurança, independentemente de anuência da autoridade coatora, mesmo após sentença. Homologada a desistência, extingue-se o processo sem resolução do mérito. — ApelRemNec 5001040-02.2021.4.03.6005, 17/03/2023 · Outro · Tema 530/STF
-- É lícito ao impetrante desistir da ação de mandado de segurança a qualquer momento antes do término do julgamento, independentemente de aquiescência da autoridade coatora. Não se aplica a exigência de consentimento do réu do CPC/1973, art. 267, § 4º. — ApCiv 5027233-60.2021.4.03.6100, 18/08/2022 · Outro · Tema 530/STF
-- É lícito ao impetrante desistir da ação de mandado de segurança a qualquer momento antes do término do julgamento, independentemente de aquiescência da autoridade coatora, mesmo após sentença. Não se aplica o § 4º do art. 267 do CPC/1973. — ApCiv 5009987-91.2021.4.03.6119, 29/06/2022 · Outro · Tema 530/STF
 
 ## Agravo interno contra acórdão colegiado; erro grosseiro; fungibilidade recursal (3)
 - O agravo interno é cabível apenas contra decisão monocrática do relator, não contra acórdão de órgão colegiado. Interpor o recurso errado configura erro grosseiro, afastando a fungibilidade recursal. — ApCiv 5001604-03.2020.4.03.6106, 16/03/2023 · Não conhecido
@@ -1121,15 +1271,20 @@ Gerado do índice dos julgados do Relator (2815 julgados, 1849 assuntos). Teses 
 - A transação apresentada pela CEF e aceita pela parte autora é homologada, com resolução do mérito, prejudicados os recursos interpostos. O pagamento deve ser comprovado no prazo de quinze dias. — ApCiv 0002230-98.2007.4.03.6127, 11/11/2022 · Prejudicado
 - Homologada a transação entre as partes, com resolução do mérito. O pagamento deve ser comprovado no prazo de quinze dias, e a decisão vale como alvará judicial. — ApCiv 0001524-27.2007.4.03.6124, 23/05/2022 · Outro
 
-## Desistência de mandado de segurança após sentença concessiva (3)
-- É lícito ao impetrante desistir do mandado de segurança sem aquiescência da autoridade coatora, a qualquer momento antes do término do julgamento, mesmo após sentença concessiva. Homologada a desistência, extingue-se o processo sem resolução do mérito e fica prejudicada a remessa necessária. — RemNecCiv 5007072-92.2022.4.03.6100, 27/09/2022 · Outro · Tema 530/STF
-- É lícito ao impetrante desistir do mandado de segurança sem aquiescência da autoridade coatora, inclusive após sentença concessiva. Não se aplica o consentimento do réu exigido pelo CPC para a desistência da ação. — RemNecCiv 5036171-44.2021.4.03.6100, 19/08/2022 · Outro · Tema 530/STF
-- É lícito ao impetrante desistir do mandado de segurança, sem aquiescência da autoridade coatora, mesmo após sentença concessiva. Homologada a desistência, extingue-se o processo sem resolução do mérito e fica prejudicada a remessa necessária. — RemNecCiv 5000073-45.2021.4.03.6105, 25/02/2022 · Outro · Tema 530/STF
-
 ## Homologação de acordo entre autora e CEF; recurso prejudicado (3)
 - Havendo proposta de acordo aceita pela parte autora, homologa-se a transação e resolve-se o mérito, ficando prejudicados os recursos interpostos. A decisão homologatória vale como alvará judicial. — ApCiv 0000795-50.2010.4.03.6106, 27/09/2022 · Prejudicado
 - Havendo concordância da parte autora com a proposta de acordo apresentada pela CEF, a transação é homologada e o mérito resolvido. Os recursos interpostos ficam prejudicados. — ApCiv 0003136-02.2008.4.03.6112, 29/06/2022 · Prejudicado
 - Homologada a transação por concordância das partes, com resolução do mérito nos termos do art. 487, III, "b", do CPC. Recurso prejudicado. Pagamento a ser comprovado em 15 dias. — ApCiv 0013819-19.2008.4.03.6106, 26/05/2022 · Prejudicado
+
+## Conflito negativo de competência entre execução fiscal e ação de antecipação de garantia (3)
+- A prevenção não se aplica entre ação de antecipação de garantia para certidão de regularidade fiscal e execução fiscal, pois a primeira não discute a exigibilidade do crédito. Razões de interesse público e risco de tumulto processual também pesam contra a redistribuição. — CCCiv 5025967-68.2022.4.03.0000, 27/09/2022 · Provido
+- Havendo ação anterior com garantia de grande número de inscrições, a redistribuição de execuções fiscais e embargos gera risco de tumulto processual. Por isso, o conflito foi julgado procedente, em decisão monocrática. — CCCiv 5029804-68.2021.4.03.0000, 13/12/2021 · Provido
+- Em caso de 178 inscrições garantidas em ação anterior, a prevenção não autoriza a redistribuição de execução fiscal isolada, por risco de desmembramentos e tumulto processual. O conflito foi julgado procedente, com decisão monocrática do relator. — CCCiv 5029801-16.2021.4.03.0000, 13/12/2021 · Provido
+
+## Pedido de efeito suspensivo à apelação prejudicado por perda de objeto após julgamento da apelação (3)
+- Julgada a apelação, o pedido de efeito suspensivo a ela referente fica prejudicado por perda superveniente de objeto e de interesse processual. Aplica-se o artigo 932, III, do Código de Processo Civil. — SuspApel 5011089-41.2022.4.03.0000, 01/09/2022 · Prejudicado
+- Julgada a apelação, o pedido de efeito suspensivo perde objeto e interesse processual. Nesse caso, o pedido fica prejudicado, com base no artigo 932, III, do CPC. — SuspApel 5028617-59.2020.4.03.0000, 24/03/2022 · Prejudicado
+- Julgada a apelação, perde objeto o pedido de efeito suspensivo, por falta de interesse processual superveniente. Prejudicado também o agravo interno interposto contra a decisão que negou a tutela. — SuspApel 5018351-13.2020.4.03.0000, 29/07/2021 · Prejudicado
 
 ## Conflito negativo de competência entre varas federais; mandados de segurança com mesmo ato coator (3)
 -  — CCCiv 5016740-54.2022.4.03.0000, 07/07/2022 · Outro
@@ -1140,6 +1295,16 @@ Gerado do índice dos julgados do Relator (2815 julgados, 1849 assuntos). Teses 
 - Transação homologada com resolução do mérito, com pagamento em quinze dias úteis a contar da homologação. Recurso prejudicado. — ApCiv 0000002-85.2009.4.03.6126, 30/06/2022 · Prejudicado
 - Homologada a transação entre as partes, com resolução do mérito nos termos do art. 487, III, "b", do CPC. Recurso prejudicado. Pagamento a ser comprovado em 15 dias, valendo a decisão como alvará. — ApCiv 0002418-61.2010.4.03.6103, 10/05/2022 · Prejudicado
 - Homologada a transação entre as partes, com resolução do mérito e prejuízo do recurso interposto. Pagamento a ser comprovado no prazo de 15 dias, valendo a decisão como alvará. — ApCiv 0001902-71.2007.4.03.6127, 27/04/2022 · Prejudicado
+
+## Agravo de instrumento repetido; não conhecimento por duplicidade de recurso (3)
+- Havendo dois agravos de instrumento com peças idênticas, o prosseguimento deve ocorrer no primeiro protocolado, sendo o segundo não conhecido. A decisão corrigiu erro material na decisão anterior. — AI 5029718-97.2021.4.03.0000, 25/04/2022 · Não conhecido
+- Havendo réplica de peça de agravo de instrumento já protocolado, o prosseguimento deve ocorrer nos autos do primeiro recurso, não se conhecendo do segundo. — AI 5002453-86.2022.4.03.0000, 22/02/2022 · Não conhecido
+- Havendo agravo de instrumento com peça inicial idêntica a outro já protocolado, o prosseguimento deve ocorrer nos autos do primeiro, e o segundo recurso não é conhecido. — AI 5031308-12.2021.4.03.0000, 28/01/2022 · Não conhecido
+
+## Agravo de instrumento prejudicado por sentença superveniente na ação originária (3)
+- A sentença superveniente substitui a liminar na íntegra, pois tem conteúdo cognitivo mais amplo. Por isso, o agravo contra a liminar fica prejudicado por perda de objeto. — AI 5012132-47.2021.4.03.0000, 24/01/2022 · Prejudicado
+-  — AI 5003632-89.2021.4.03.0000, 30/08/2021 · 
+- A sentença superveniente substitui a liminar, pois tem conteúdo cognitivo mais amplo. Por isso o agravo interposto contra a liminar fica prejudicado por perda de objeto. — AI 5033151-46.2020.4.03.0000, 30/07/2021 · Prejudicado
 
 ## Cumprimento de sentença de ACP sobre reajuste de 28,86%; ilegitimidade passiva de BACEN e União (2)
 -  — ApCiv 5007636-12.2024.4.03.6000, 07/12/2026 ·  · Tema 1.178/STJ, Tema 1.059/STJ
@@ -1273,6 +1438,10 @@ Gerado do índice dos julgados do Relator (2815 julgados, 1849 assuntos). Teses 
 <parameter name="resultado">Provido — ApCiv 5003798-61.2024.4.03.6000, 12/05/2026 ·  · Tema 1.075/STF, Tema 733/STF, Tema 499/STF
 - Não há limitação territorial expressa no título executivo. Após o Tema 1.075/STF, é inconstitucional a limitação territorial automática da coisa julgada em ACP, e a ausência de prova do pagamento administrativo afasta a extinção do processo. — ApCiv 5004337-27.2024.4.03.6000, 12/05/2026 · Provido · Tema 1.075/STF, Tema 733/STF, Tema 499/STF
 
+## Deserção de agravo de instrumento por falta de preparo após indeferimento de gratuidade (2)
+-  — AI 5029160-86.2025.4.03.0000, 22/04/2026 · 
+-  — AI 5019838-81.2021.4.03.0000, 07/10/2021 · 
+
 ## Gratuidade de justiça para pessoa jurídica sem comprovação de hipossuficiência (2)
 - A pessoa jurídica só obtém gratuidade de justiça se demonstrar a impossibilidade de arcar com os encargos processuais, não havendo presunção de hipossuficiência em seu favor. Documento unilateral, sem lastro em meio de prova oficial, é insuficiente, e a comprovação deve ser feita com a interposição do recurso.</tese>
 <parameter name="resultado">Desprovido — AI 5018595-34.2023.4.03.0000, 29/02/2024 · 
@@ -1304,10 +1473,6 @@ Gerado do índice dos julgados do Relator (2815 julgados, 1849 assuntos). Teses 
 ## Deserção de apelação por falta de recolhimento de custas (2)
 - Não recolhidas as custas após intimação, o recurso é declarado deserto e não é conhecido. Aplica-se o art. 1.007, § 2º, do CPC. — ApCiv 5002131-24.2021.4.03.6104, 13/12/2023 · Não conhecido
 - Não recolhidas as custas após intimação, o recurso é declarado deserto e não é conhecido. A decisão é monocrática, com base no artigo 932, III, do CPC. — ApCiv 5006248-70.2021.4.03.6100, 26/01/2023 · Não conhecido
-
-## Deserção de agravo de instrumento por falta de recolhimento de custas (2)
-- Não recolhidas as custas após intimação, o recurso é declarado deserto e não é conhecido. Aplica-se o art. 1.007, § 2º, do CPC. — AI 5026009-83.2023.4.03.0000, 01/12/2023 · Não conhecido
-- A guia paga que se refere a processo distinto não comprova o preparo do recurso. Assim, o recurso é declarado deserto e não é conhecido. — AI 5017089-23.2023.4.03.0000, 14/08/2023 · Não conhecido
 
 ## Embargos de terceiro; fraude à execução fiscal após inscrição em dívida ativa (2)
 - Na execução fiscal, a alienação posterior à inscrição em dívida ativa é presumidamente fraudulenta e ineficaz perante o credor tributário, sem exame da boa-fé do adquirente. A exceção exige que o adquirente prove a solvência do devedor. — ApCiv 5004264-30.2022.4.03.6128, 29/11/2023 · Desprovido
@@ -1346,10 +1511,6 @@ Gerado do índice dos julgados do Relator (2815 julgados, 1849 assuntos). Teses 
 ## Suspensão do processo até trânsito em julgado de ação rescisória (2)
 -  — AI 5012207-52.2022.4.03.0000, 10/10/2023 · 
 -  — AI 5011012-32.2022.4.03.0000, 10/10/2023 · 
-
-## Justiça gratuita; presunção relativa de hipossuficiência; indeferimento (2)
--  — AI 5026635-05.2023.4.03.0000, 29/09/2023 · 
-- A presunção de hipossuficiência decorrente da declaração é relativa, podendo o juízo averiguar o cumprimento dos requisitos legais. Decisão monocrática com base no artigo 932 do CPC é válida, pois o colegiado pode revisá-la em agravo interno. — AI 5022797-54.2023.4.03.0000, 29/09/2023 · Desprovido
 
 ## Deserção de apelação por falta de preparo (2)
 - Não recolhidas as custas após intimação, o recurso é declarado deserto e não é conhecido. Decisão monocrática do relator com base no artigo 932, III, do CPC. — ApCiv 0008040-94.2005.4.03.6104, 25/09/2023 · Não conhecido
@@ -1422,10 +1583,6 @@ Gerado do índice dos julgados do Relator (2815 julgados, 1849 assuntos). Teses 
 -  — CCCiv 5007781-94.2022.4.03.0000, 06/06/2023 · 
 -  — CCCiv 5005765-70.2022.4.03.0000, 06/06/2023 · 
 
-## Homologação de desistência de apelação (2)
-- A desistência do recurso, apresentada antes do julgamento, é homologada nos termos do artigo 998 do CPC, produzindo seus efeitos. Os autos retornam à Vara de origem. — ApCiv 5003010-41.2020.4.03.6112, 30/05/2023 · Outro
-- A desistência do recurso pode ser homologada pelo relator, nos termos dos artigos 932 e 998 do CPC. O pedido é apresentado antes do julgamento do mérito do recurso. — ApCiv 5001682-72.2021.4.03.6102, 14/03/2022 · Prejudicado
-
 ## Homologação de desistência de recurso pelo INSS (2)
 - Homologada a desistência dos recursos interpostos pelo INSS, nos termos do art. 998 do CPC. Determinado o trânsito em julgado e a restituição dos autos à Vara de origem. — ApCiv 5013961-52.2019.4.03.6105, 09/05/2023 · Outro
 - A desistência do recurso, formulada antes do julgamento, é homologada e o trânsito em julgado é certificado quanto à parte desistente. Os autos seguem ao relator para apreciar o recurso especial da parte autora. — ApelRemNec 0005505-47.2008.4.03.6183, 07/11/2022 · Outro
@@ -1433,10 +1590,6 @@ Gerado do índice dos julgados do Relator (2815 julgados, 1849 assuntos). Teses 
 ## Homologação de acordo entre CEF e autor em apelação (2)
 - Homologada a transação por concordância da parte autora com a proposta de pagamento em quinze dias úteis. Acordo resolve o mérito nos termos do art. 487, III, "b", do CPC, com decisão válida como alvará judicial. — ApCiv 0000299-85.2010.4.03.6117, 19/04/2023 · Outro
 - Homologada a transação celebrada entre as partes, com resolução do mérito nos termos do art. 487, III, "b", do CPC. Recurso prejudicado pela composição. — ApCiv 0018045-22.2007.4.03.6100, 30/11/2022 · Prejudicado
-
-## Pedido de efeito suspensivo à apelação prejudicado por perda de objeto (2)
-- Julgada a apelação, o pedido de efeito suspensivo perde o objeto e o interesse processual, sendo julgado prejudicado. Aplica-se o artigo 932, III, do CPC. — SuspApel 5018962-97.2019.4.03.0000, 14/04/2023 · Prejudicado
-- Julgada a apelação, fica prejudicado o pedido de efeito suspensivo a ela dirigido, por perda superveniente de objeto e de interesse processual. Aplica-se o artigo 932, III, do Código de Processo Civil. — SuspApel 5002023-71.2021.4.03.0000, 28/10/2022 · Prejudicado
 
 ## Agravo de instrumento prejudicado por desistência da impetração originária (2)
 - Com a desistência da ação originária, não subsiste interesse processual na reforma da decisão liminar, e o agravo de instrumento é julgado prejudicado monocraticamente. — AI 5001758-98.2023.4.03.0000, 28/03/2023 · Prejudicado
@@ -1450,19 +1603,14 @@ Gerado do índice dos julgados do Relator (2815 julgados, 1849 assuntos). Teses 
 -  — AI 5005803-48.2023.4.03.0000, 09/03/2023 · 
 -  — AI 5003900-75.2023.4.03.0000, 22/02/2023 · 
 
-## Homologação de desistência de recurso de apelação (2)
-- Homologa-se a desistência do recurso, nos termos do artigo 998 do Código de Processo Civil, com determinação de intimação e arquivamento. — SuspApel 5027842-73.2022.4.03.0000, 27/02/2023 · Outro
-- Homologada a desistência do recurso, nos termos dos artigos 932 e 998 do CPC, para que surta os efeitos legais. O recurso é extinto sem exame de mérito. — ApCiv 0001035-75.2015.4.03.6102, 05/05/2022 · Não conhecido
+## Agravo interno contra acórdão colegiado; erro grosseiro; não conhecimento (2)
+- O agravo interno é cabível apenas contra decisão monocrática do relator, nos termos do artigo 1.021 do CPC. A interposição contra acórdão colegiado configura erro grosseiro, que impede a aplicação da fungibilidade recursal. — ApCiv 5003920-77.2021.4.03.6130, 06/02/2023 · Não conhecido
+- Não cabe agravo interno contra acórdão de órgão colegiado, pois o recurso é previsto apenas contra decisão monocrática do relator. O equívoco configura erro grosseiro, afastando a fungibilidade recursal. — ApCiv 5001211-42.2019.4.03.6000, 09/11/2021 · Não conhecido
 
 ## Agravo de instrumento contra decisão que negou redução de honorários periciais (2)
 - Não cabe agravo de instrumento contra decisão que nega redução de honorários periciais, por não estar no rol do artigo 1.015 do CPC. A taxatividade mitigada exige urgência e inutilidade do julgamento na apelação, não demonstradas no caso.</tese>
 <parameter name="resultado">Não conhecido — AI 5019547-81.2021.4.03.0000, 27/01/2023 ·  · Tema 988/STJ
 - Decisão sobre honorários periciais não está no rol do artigo 1.015 do CPC. Pela taxatividade mitigada, o cabimento exige urgência, com inutilidade do julgamento na apelação, o que não se demonstrou. — AI 5015083-77.2022.4.03.0000, 04/08/2022 · Não conhecido · Tema 988/STJ
-
-## Conflito de competência em mandado de segurança; foro do domicílio do impetrante (2)
-- O impetrante pode ajuizar mandado de segurança contra autoridade federal no foro de seu domicílio, além do foro da sede funcional da autoridade. Não há incompetência absoluta do juízo escolhido pelo impetrante.</tese>
-<parameter name="resultado">Provido — CCCiv 5000214-75.2023.4.03.0000, 09/01/2023 · 
-- O mandado de segurança pode ser ajuizado no foro do domicílio do impetrante ou no foro da sede funcional da autoridade impetrada. Não há incompetência absoluta do juízo escolhido pelo impetrante. — CCCiv 5018283-92.2022.4.03.0000, 11/07/2022 · Provido
 
 ## Homologação de acordo entre CEF e parte autora; recurso prejudicado (2)
 - Havendo proposta de acordo com comprovação do pagamento e concordância da parte autora, a transação é homologada e o mérito resolvido nos termos do art. 487, III, "b", do CPC, ficando o recurso prejudicado. — ApCiv 0005363-30.2010.4.03.6100, 15/12/2022 · Prejudicado
@@ -1472,21 +1620,25 @@ Gerado do índice dos julgados do Relator (2815 julgados, 1849 assuntos). Teses 
 - Havendo acordo extrajudicial noticiado pela CEF e confirmado pela parte autora, a transação é homologada e o mérito resolvido nos termos do art. 487, III, "b", do CPC, com prejuízo do recurso interposto. — ApCiv 0009820-08.2010.4.03.6100, 13/12/2022 · Prejudicado
 - Homologada a transação celebrada extrajudicialmente, com resolução do mérito nos termos do art. 487, III, "b", do CPC, e prejudicado o recurso interposto. A parte autora foi intimada a confirmar adesão e abrangência, mas não se manifestou. — ApCiv 0003593-73.2009.4.03.6120, 18/04/2022 · Prejudicado
 
+## Justiça gratuita e presunção relativa de hipossuficiência (2)
+- A presunção de hipossuficiência decorrente de declaração da pessoa natural é relativa e pode ser examinada pelo juízo. No caso, o agravante comprovou ausência de renda atual e o benefício foi concedido. — AI 5029632-92.2022.4.03.0000, 11/11/2022 · Provido
+- A presunção de hipossuficiência do artigo 99, § 3º, do CPC é relativa. O juízo pode examinar o cumprimento dos requisitos legais, inclusive quando a declaração for impugnada nos autos. — AI 5013573-63.2021.4.03.0000, 23/07/2021 · Desprovido
+
 ## Homologação de acordo entre autor e CEF; recurso prejudicado (2)
 - Havendo concordância da parte autora com a proposta de acordo, a transação é homologada e o mérito resolvido, ficando prejudicado o recurso interposto. O pagamento deve ser comprovado no prazo fixado. — ApCiv 0001494-41.2010.4.03.6106, 07/11/2022 · Prejudicado
 - Homologada a transação com resolução do mérito, prejudicado o recurso interposto. A CEF deve comprovar o pagamento no prazo de 15 dias, e a decisão vale como alvará judicial. — ApCiv 0006483-77.2007.4.03.6112, 13/05/2022 · Prejudicado
 
-## Ingresso de terceiros destinatários de contribuições em mandado de segurança tributário (2)
--  — AI 5015021-37.2022.4.03.0000, 06/10/2022 · 
-- Após a Lei 11.457/2007, entidades destinatárias de contribuições para terceiros não têm interesse jurídico para integrar a ação que discute a incidência fiscal e a restituição ou compensação. A legitimidade passiva é exclusiva da Fazenda Nacional. — AI 5001198-93.2022.4.03.0000, 21/02/2022 · Desprovido
+## Agravo de instrumento prejudicado por sentença superveniente em embargos à execução fiscal (2)
+-  — AI 5015119-22.2022.4.03.0000, 27/09/2022 · Prejudicado
+-  — AI 5008256-84.2021.4.03.0000, 26/01/2022 · 
 
 ## Homologação de transação e extinção do processo com resolução de mérito (2)
 - Celebrada transação pelas partes, representadas e com poderes, o juízo a homologa e extingue o processo com resolução do mérito, nos termos do artigo 487, III, b, do CPC. O recurso fica prejudicado. — ApCiv 0000617-75.2009.4.03.6126, 15/09/2022 · Prejudicado
 - Celebrada transação quanto ao objeto da ação, ela é homologada e o processo é extinto com resolução do mérito, nos termos do artigo 487, III, b, do CPC. O recurso fica prejudicado. — ApCiv 0007186-13.2009.4.03.6120, 14/06/2022 · Prejudicado
 
-## Pedido de efeito suspensivo à apelação prejudicado por perda de objeto após julgamento da apelação (2)
-- Julgada a apelação, o pedido de efeito suspensivo a ela referente fica prejudicado por perda superveniente de objeto e de interesse processual. Aplica-se o artigo 932, III, do Código de Processo Civil. — SuspApel 5011089-41.2022.4.03.0000, 01/09/2022 · Prejudicado
-- Julgada a apelação, o pedido de efeito suspensivo perde objeto e interesse processual. Nesse caso, o pedido fica prejudicado, com base no artigo 932, III, do CPC. — SuspApel 5028617-59.2020.4.03.0000, 24/03/2022 · Prejudicado
+## Competência em mandado de segurança: foro do domicílio do impetrante (2)
+- O impetrante pode ajuizar o mandado de segurança no foro de seu domicílio ou no foro da sede da autoridade coatora, sem declinação por incompetência absoluta. Sentença que extinguiu o feito por esse motivo foi anulada. — ApCiv 5014746-24.2022.4.03.6100, 24/08/2022 · Provido
+-  — ApCiv 5006372-81.2020.4.03.6102, 07/05/2021 · 
 
 ## Homologação de acordo em apelação cível com resolução do mérito (2)
 - Havendo transação entre as partes, o acordo é homologado e o mérito resolvido nos termos do art. 487, III, "b", do CPC. Os recursos interpostos ficam prejudicados. — ApCiv 0007477-98.2018.4.03.9999, 01/08/2022 · Prejudicado
@@ -1500,6 +1652,14 @@ Gerado do índice dos julgados do Relator (2815 julgados, 1849 assuntos). Teses 
 ## Agravo de instrumento prejudicado por desistência homologada em mandado de segurança (2)
 -  — AI 5001487-26.2022.4.03.0000, 22/07/2022 · 
 - Extinto o mandado de segurança por desistência homologada, não subsiste interesse processual na reforma da decisão liminar. O agravo de instrumento é julgado prejudicado. — AI 5000511-19.2022.4.03.0000, 08/07/2022 · Prejudicado
+
+## Pedido de efeito suspensivo prejudicado por perda de objeto após julgamento da apelação (2)
+- Julgada a apelação, o pedido de efeito suspensivo perde o objeto por falta de interesse processual superveniente. Nesse caso, o pedido é julgado prejudicado com base no artigo 932, III, do Código de Processo Civil. — SuspApel 5007813-02.2022.4.03.0000, 21/07/2022 · Prejudicado
+- Julgado o recurso cujo efeito suspensivo se pretendia, o pedido perde objeto e interesse processual. Pedido de efeito suspensivo e agravo interno julgados prejudicados. — SuspApel 5009947-70.2020.4.03.0000, 29/07/2021 · Prejudicado
+
+## Agravo de instrumento contra indeferimento de prova pericial e documental; rol taxativo do art. 1.015 (2)
+- Não cabe agravo de instrumento contra decisão que indefere produção de prova documental e pericial, por não constar do rol do art. 1.015 do CPC. A relativização da taxatividade exige demonstração de urgência, que não ficou comprovada. — AI 5016239-37.2021.4.03.0000, 29/06/2022 · Não conhecido · Tema 988/STJ
+- Não cabe agravo de instrumento contra decisão que indefere produção de prova pericial e documental, hipótese fora do rol do art. 1.015 do CPC. A relativização da taxatividade exige urgência e inutilidade do julgamento na apelação, não demonstrada no caso. — AI 5027861-16.2021.4.03.0000, 26/11/2021 · Não conhecido · Tema 988/STJ
 
 ## Juntada de extrato detalhado de bloqueio via SISBAJUD (2)
 - Não é exigível a prática de ato processual quando suprida a providência por outro ato do Juízo, dispensando reprodução sem utilidade prática. Agravo provido para determinar a juntada do extrato. — AI 5009923-71.2022.4.03.0000, 27/06/2022 · Provido
@@ -1531,21 +1691,34 @@ Gerado do índice dos julgados do Relator (2815 julgados, 1849 assuntos). Teses 
 <parameter name="resultado">Prejudicado — AI 5000823-29.2021.4.03.0000, 27/05/2022 · 
 - A sentença que substitui a liminar indeferida torna o agravo de instrumento prejudicado, por perda de utilidade do recurso. Extinta a ação originária, não subsiste interesse em reformar a medida liminar. — AI 5021107-58.2021.4.03.0000, 25/02/2022 · Prejudicado
 
+## Conflito negativo de competência entre varas de execução fiscal por prevenção de ação de antecipação de garantia (2)
+- A prevenção não se aplica quando a ação anterior visa apenas à antecipação de garantia para certidão de regularidade fiscal, sem discutir a exigibilidade do crédito. A redistribuição geraria tumulto processual em muitos feitos, o que afasta a prevenção por interesse público. — CCCiv 5002281-47.2022.4.03.0000, 23/05/2022 · Provido
+- A prevenção decorrente de ação de antecipação de garantia afasta a distribuição isolada da execução fiscal a outro juízo. A medida evita paralisação e tumulto em múltiplos processos conexos, ainda que o exequente não tenha observado a prevenção. — CCCiv 5018293-73.2021.4.03.0000, 24/08/2021 · Provido
+
 ## Homologação de acordo com pagamento pela CEF (2)
 - Homologada a transação apresentada pela CEF e aceita pela parte autora, com resolução do mérito. Pagamento a ser comprovado em 15 dias. — ApCiv 0018737-48.2008.4.03.6112, 23/05/2022 · Prejudicado
 - Homologada a transação com resolução de mérito, nos termos do art. 487, III, "b", do CPC. Recursos pendentes prejudicados. Pagamento a ser comprovado em 15 dias. — ApCiv 0036885-46.2008.4.03.6100, 13/05/2022 · Prejudicado
 
-## Competência da Justiça Federal para diploma de curso superior em instituição privada (2)
--  — AI 5021658-38.2021.4.03.0000, 27/04/2022 ·  · Tema 1.075/STF
--  — AI 5024970-22.2021.4.03.0000, 27/04/2022 · Provido · Tema 1.075/STF
+## Desistência de mandado de segurança após sentença e apelação (2)
+- É lícito ao impetrante desistir da ação de mandado de segurança a qualquer momento antes do término do julgamento, independentemente de aquiescência da autoridade coatora, mesmo após sentença. Homologada a desistência, extingue-se o processo sem resolução do mérito e fica prejudicada a apelação. — ApCiv 5018774-69.2021.4.03.6100, 19/05/2022 · Prejudicado · Tema 530/STF
+-  — ApCiv 5014214-21.2020.4.03.6100, 15/09/2021 ·  · Tema 530/STF
+
+## Competência da Justiça Federal após exclusão da União do polo passivo (2)
+-  — AI 5031069-08.2021.4.03.0000, 27/04/2022 ·  · Tema 1.075/STF
+-  — AI 5015149-91.2021.4.03.0000, 26/01/2022 ·  · Tema 1.075/STF
+
+## Agravo de instrumento contra liminar em mandado de segurança; perda de objeto após sentença sem mérito (2)
+- A sentença superveniente substitui a liminar e, extinta a ação originária, não subsiste utilidade ao agravo contra o indeferimento da medida. Recurso julgado prejudicado por perda de objeto. — AI 5030743-48.2021.4.03.0000, 25/04/2022 · Prejudicado
+- A sentença que substitui a liminar indeferida torna prejudicado o agravo de instrumento. Não subsiste utilidade do recurso quando a ação originária foi extinta. — AI 5021817-78.2021.4.03.0000, 16/12/2021 · Prejudicado
 
 ## Agravo de instrumento contra liminar em mandado de segurança prejudicado por sentença denegatória superveniente (2)
 -  — AI 5027204-74.2021.4.03.0000, 25/04/2022 · 
 -  — AI 5020391-31.2021.4.03.0000, 25/04/2022 · 
 
-## Agravo de instrumento repetido; não conhecimento por duplicidade de recurso (2)
-- Havendo dois agravos de instrumento com peças idênticas, o prosseguimento deve ocorrer no primeiro protocolado, sendo o segundo não conhecido. A decisão corrigiu erro material na decisão anterior. — AI 5029718-97.2021.4.03.0000, 25/04/2022 · Não conhecido
-- Havendo réplica de peça de agravo de instrumento já protocolado, o prosseguimento deve ocorrer nos autos do primeiro recurso, não se conhecendo do segundo. — AI 5002453-86.2022.4.03.0000, 22/02/2022 · Não conhecido
+## Agravo de instrumento contra liminar em mandado de segurança; perda de objeto após sentença (2)
+- Com a sentença que extinguiu o feito com julgamento de mérito, não subsiste utilidade do agravo para reformar a liminar indeferida. Por isso, o recurso fica prejudicado por perda superveniente de interesse. — AI 5016659-42.2021.4.03.0000, 25/04/2022 · Prejudicado
+- A superveniência de sentença substitui a liminar e torna o agravo de instrumento prejudicado, por não subsistir utilidade para reformar a decisão liminar. Isso vale especialmente quando a sentença extingue o processo sem resolução do mérito.</tese>
+<parameter name="resultado">Prejudicado — AI 5012335-09.2021.4.03.0000, 30/07/2021 · 
 
 ## Agravo interno sem dissociação entre razões e decisão agravada (2)
 - Agravo interno não é conhecido quando as razões recursais não impugnam os fundamentos da decisão agravada. Há dissociação entre o recurso e a decisão recorrida. — AI 5027130-54.2020.4.03.0000, 25/03/2022 · Não conhecido
@@ -1554,6 +1727,59 @@ Gerado do índice dos julgados do Relator (2815 julgados, 1849 assuntos). Teses 
 ## Conflito negativo de competência entre varas federais em mandados de segurança conexos (2)
 -  — CCCiv 5007802-70.2022.4.03.0000, 21/03/2022 · 
 - A mera reprodução de tese jurídica não gera, em regra, conexão entre causas quando as relações jurídicas são autônomas e podem ser decididas de maneira distinta. Conflito julgado procedente por decisão monocrática do relator. — CCCiv 5007423-32.2022.4.03.0000, 17/03/2022 · Provido
+
+## Agravo de instrumento duplicado; não conhecimento por prevenção ao primeiro recurso (2)
+- Recurso que reproduz peça de agravo de instrumento anteriormente protocolado não é conhecido. O prosseguimento deve ocorrer nos autos do primeiro recurso. — AI 5002855-70.2022.4.03.0000, 23/02/2022 · Não conhecido
+- Recurso com peça inicial replicada de agravo anteriormente protocolado não é conhecido. O prosseguimento deve ocorrer nos autos do primeiro recurso. — AI 5029718-97.2021.4.03.0000, 20/01/2022 · Não conhecido
+
+## Embargos de terceiro. Penhora de parte ideal de imóvel. Fraude à execução fiscal (2)
+- Na execução fiscal, a alienação posterior à inscrição em dívida ativa presume-se fraudulenta, sem investigação da boa-fé do adquirente, salvo prova de solvência do devedor. Não comprovada a solvência, a aquisição é ineficaz perante o credor tributário. — ApCiv 5078934-03.2021.4.03.9999, 07/02/2022 · Desprovido · Tema 1.075/STF
+- Na execução fiscal, a alienação de bem após a inscrição em dívida ativa, sem outros bens que garantam o débito, é ineficaz perante a exequente, com presunção absoluta de fraude. A penhora alcança apenas a fração ideal transferida, e a discussão sobre doação feita por outros coproprietários foge ao escopo dos embargos de terceiro.</tese>
+<parameter name="resultado">Desprovido — ApCiv 5265074-82.2020.4.03.9999, 09/09/2021 · 
+
+## Desistência de mandado de segurança após sentença (2)
+- É lícito ao impetrante desistir da ação de mandado de segurança a qualquer tempo antes do término do julgamento, independentemente da anuência da autoridade coatora. Homologada a desistência, o processo é extinto sem resolução do mérito e a apelação fica prejudicada. — ApCiv 5002687-38.2021.4.03.6100, 31/01/2022 · Prejudicado · Tema 530/STF
+- É lícito ao impetrante desistir da ação de mandado de segurança a qualquer tempo antes do término do julgamento, independentemente de aquiescência da autoridade coatora, mesmo após sentença concessiva. Não se aplica o art. 267, § 4º, do CPC/1973. — ApelRemNec 5005056-55.2019.4.03.6106, 24/09/2021 · Prejudicado · Tema 530/STF
+
+## Agravo de instrumento contra indeferimento de tutela provisória; perda de objeto após sentença (2)
+- A sentença substitui a decisão liminar por ter cognição mais ampla, o que prejudica o recurso interposto contra a liminar. Embargos de declaração acolhidos. — AI 5029408-28.2020.4.03.0000, 13/10/2021 · Prejudicado
+- Proferida sentença, perde objeto o agravo de instrumento interposto contra o indeferimento de tutela de cunho liminar. O recurso fica prejudicado. — AI 5016439-78.2020.4.03.0000, 19/08/2021 · Prejudicado
+
+## Competência da Justiça Federal para cancelamento de registro de diploma (2)
+-  — AI 5012014-71.2021.4.03.0000, 20/09/2021 · Provido · Tema 1.075/STF
+-  — AI 5008736-62.2021.4.03.0000, 20/09/2021 ·  · Tema 1.075/STF
+
+## Agravo de instrumento prejudicado por sentença superveniente em embargos de terceiros (2)
+-  — AI 5033072-67.2020.4.03.0000, 30/08/2021 · 
+- A sentença superveniente substitui a decisão liminar e torna o agravo de instrumento contra ela prejudicado, por perda de objeto. Aplica-se o artigo 932, III, do CPC.</tese>
+<parameter name="resultado">Prejudicado — AI 5030394-79.2020.4.03.0000, 05/08/2021 · 
+
+## Ação rescisória extinta por litispendência com outra rescisória (2)
+-  — AR 5016086-04.2021.4.03.0000, 05/08/2021 · 
+-  — AR 5016077-42.2021.4.03.0000, 05/08/2021 · 
+
+## Pedido de efeito suspensivo à apelação prejudicado por superveniência da apelação (2)
+- Distribuída a apelação, a discussão, inclusive o pedido de suspensão da sentença, deve ser concentrada nos autos principais. O incidente em separado perde utilidade e fica prejudicado. — SuspApel 5028175-64.2018.4.03.0000, 05/08/2021 · Prejudicado
+- Distribuída a apelação, a discussão, inclusive o pedido de suspensão da sentença, deve concentrar-se nos autos do recurso principal. Assim, o pedido autuado em separado perde utilidade e fica prejudicado. — SuspApel 5010868-29.2020.4.03.0000, 30/07/2021 · Prejudicado
+
+## Pedido de efeito suspensivo à apelação, prejudicado por distribuição da apelação (2)
+-  — SuspApel 5027684-86.2020.4.03.0000, 30/07/2021 · 
+- Distribuída a apelação, a discussão sobre a suspensão dos efeitos da sentença deve ser concentrada nos autos do recurso principal. O pedido autônomo perde utilidade e fica prejudicado. — SuspApel 5018893-65.2019.4.03.0000, 30/07/2021 · Prejudicado
+
+## Remessa necessária não conhecida em mandado de segurança; União dispensada de recorrer (2)
+-  — RemNecCiv 5007216-37.2020.4.03.6100, 29/07/2021 · 
+-  — RemNecCiv 5025765-95.2020.4.03.6100, 14/05/2021 · 
+
+## Embargos de terceiro. Penhora de imóvel em execução fiscal. Fraude à execução após inscrição em dívida ativa (2)
+- Em execução fiscal, a alienação posterior à inscrição em dívida ativa, na vigência da LC 118/2005, presume-se fraudulenta, sem discussão sobre boa ou má-fé. Cabe ao adquirente provar que o executado tinha bens suficientes para pagar a dívida.</tese>
+<parameter name="resultado">Desprovido — ApCiv 0000532-53.2018.4.03.6133, 27/07/2021 · 
+- Na execução fiscal, a alienação após a inscrição em dívida ativa, na vigência da LC 118/2005, presume-se fraudulenta, sem exigir discussão sobre boa-fé, quando o executado não comprova solvência. Documentos juntados em apelação, sem justo impedimento, não são admitidos.</tese>
+<parameter name="resultado">Desprovido — ApCiv 5000505-96.2019.4.03.6117, 14/07/2021 · 
+
+## Embargos de declaração rejeitados; exceção de pré-executividade sobre exclusão do ICMS da base do PIS/COFINS (2)
+-  — AI 5002097-28.2021.4.03.0000, 07/06/2021 · 
+- Embargos de declaração não servem para rediscutir o mérito do julgado. Não há omissão, contradição ou obscuridade quando a tese questionada é reexame de error in judicando. A discussão sobre excesso de execução que exige dilação probatória não cabe na exceção de pré-executividade.</tese>
+<parameter name="resultado">Embargos rejeitados — AI 5010205-80.2020.4.03.0000, 07/06/2021 · 
 
 ## Agravo de instrumento prejudicado por sentença superveniente em cumprimento de sentença (1)
 - A sentença superveniente que substitui a decisão provisória esvazia o objeto do agravo de instrumento, havendo perda de interesse recursal. O recurso é julgado prejudicado com base no artigo 932, III, do CPC. — AI 5003864-28.2026.4.03.0000, 09/12/2026 · Prejudicado
@@ -2850,9 +3076,6 @@ Gerado do índice dos julgados do Relator (2815 julgados, 1849 assuntos). Teses 
 ## Agravo de instrumento contra decisão que corrige de ofício o valor da causa (1)
 - Decisão que corrige de ofício o valor da causa não se enquadra no rol do art. 1.015 do CPC e não há urgência decorrente da inutilidade de seu exame em preliminar de apelação. O recurso não ultrapassa o juízo de admissibilidade.</tese>
 <parameter name="resultado">Não conhecido — AI 5008625-05.2026.4.03.0000, 24/04/2026 ·  · Tema 988/STJ
-
-## Deserção de agravo de instrumento por falta de preparo após indeferimento de gratuidade (1)
--  — AI 5029160-86.2025.4.03.0000, 22/04/2026 · 
 
 ## Apelação contra decisão interlocutória em execução; cabimento de agravo de instrumento (1)
 - A decisão que resolve impugnação à penhora on-line em execução é interlocutória e impugnável por agravo de instrumento, nos termos do art. 1.015, parágrafo único, do CPC. Não se aplica o princípio da fungibilidade recursal diante do erro grosseiro. Apelação não conhecida.</tese>
@@ -4338,10 +4561,6 @@ Gerado do índice dos julgados do Relator (2815 julgados, 1849 assuntos). Teses 
 ## Embargos de declaração sem vícios; rediscussão de capitalização de juros em cédula de crédito bancário (1)
 - Embargos de declaração não se prestam à rediscussão do mérito por suposto error in judicando. Inexistindo vício sanável, o recurso é rejeitado, e o acórdão considera prequestionados os elementos suscitados (CPC, art. 1.025). — ApCiv 0002363-14.2015.4.03.6143, 06/07/2023 · Embargos rejeitados
 
-## Pedido de efeito suspensivo à apelação prejudicado por julgamento do recurso principal (1)
-- Julgado o recurso principal na mesma sessão, há perda superveniente de objeto e de interesse processual no pedido de efeito suspensivo. Por isso, o pedido e o agravo interno ficam prejudicados.</tese>
-<parameter name="resultado">Prejudicado — SuspApel 5017326-91.2022.4.03.0000, 06/07/2023 · 
-
 ## Embargos de declaração rejeitados; rediscussão de posse e usucapião em embargos de terceiro (1)
 -  — ApCiv 0000407-77.2015.4.03.6105, 06/07/2023 · 
 
@@ -5369,9 +5588,6 @@ Gerado do índice dos julgados do Relator (2815 julgados, 1849 assuntos). Teses 
 ## Embargos de declaração rejeitados; agravo de instrumento intempestivo; rediscussão da causa (1)
 - Embargos de declaração não servem para rediscutir a causa nem corrigir error in judicando. A juntada da petição nos autos de origem não equivale à interposição do recurso, e a tempestividade é requisito essencial de admissibilidade. — AI 5033546-67.2022.4.03.0000, 06/02/2023 · Embargos rejeitados
 
-## Agravo interno contra acórdão colegiado; erro grosseiro; não conhecimento (1)
-- O agravo interno é cabível apenas contra decisão monocrática do relator, nos termos do artigo 1.021 do CPC. A interposição contra acórdão colegiado configura erro grosseiro, que impede a aplicação da fungibilidade recursal. — ApCiv 5003920-77.2021.4.03.6130, 06/02/2023 · Não conhecido
-
 ## Efeito suspensivo à apelação prejudicado por perda de objeto após julgamento do recurso (1)
 - Julgado o recurso cujo efeito suspensivo se pretendia, o pedido fica prejudicado por perda superveniente de objeto e de interesse processual. Aplica-se o artigo 932, III, do Código de Processo Civil. — SuspApel 5017802-32.2022.4.03.0000, 06/02/2023 · Prejudicado
 
@@ -5383,9 +5599,6 @@ Gerado do índice dos julgados do Relator (2815 julgados, 1849 assuntos). Teses 
 
 ## Homologação de acordo extrajudicial em apelação cível (1)
 - Havendo acordo extrajudicial com concessões recíprocas, homologa-se a transação e resolve-se o mérito, com recurso prejudicado. Os autos retornam ao juízo de origem para cumprimento do acordo. — ApCiv 0001222-07.2006.4.03.6100, 06/02/2023 · Prejudicado
-
-## Agravo de instrumento contra liminar prejudicado por sobrevinda de sentença em mandado de segurança (1)
-- A sentença superveniente, por ter conteúdo cognitivo mais amplo, substitui a liminar indeferida. Com isso, o agravo interposto contra a liminar perde o objeto e fica prejudicado. — AI 5032303-88.2022.4.03.0000, 06/02/2023 · Prejudicado
 
 ## Seguro garantia aceito para certidão positiva com efeito de negativa; suspensão de exigibilidade afastada (1)
 - Apólice de seguro garantia que contém os dados essenciais e cobre o débito autoriza certidão positiva com efeito de negativa. O seguro garantia não suspende a exigibilidade do crédito tributário, pois não consta do rol do artigo 151 do CTN. — AI 5030196-08.2021.4.03.0000, 03/02/2023 · Parcialmente provido
@@ -5632,9 +5845,6 @@ Gerado do índice dos julgados do Relator (2815 julgados, 1849 assuntos). Teses 
 ## Redirecionamento em execução fiscal; desnecessidade de IDPJ; IRDR suspenso (1)
 - A eficácia vinculante da tese do IRDR 0017610-97.2016.4.03.0000 está suspensa por força de recursos extraordinário e especial com efeito suspensivo automático. Dispensa-se a instauração de IDPJ no caso. — AI 5021603-87.2021.4.03.0000, 11/11/2022 · Provido
 
-## Justiça gratuita e presunção relativa de hipossuficiência (1)
-- A presunção de hipossuficiência decorrente de declaração da pessoa natural é relativa e pode ser examinada pelo juízo. No caso, o agravante comprovou ausência de renda atual e o benefício foi concedido. — AI 5029632-92.2022.4.03.0000, 11/11/2022 · Provido
-
 ## Homologação de acordo com a CEF; recurso prejudicado (1)
 - Havendo proposta de acordo aceita pelas partes, homologa-se a transação com resolução do mérito. Os recursos interpostos ficam prejudicados. — ApCiv 0005615-20.2008.4.03.6127, 11/11/2022 · Prejudicado
 
@@ -5758,14 +5968,8 @@ Gerado do índice dos julgados do Relator (2815 julgados, 1849 assuntos). Teses 
 ## Deserção de agravo de instrumento por preparo insuficiente (1)
 - Recolhimento simples das custas, após intimação para o recolhimento em dobro e sem justificativa de impedimento, implica deserção do recurso. Não conhecimento do agravo com base no artigo 932, III, do CPC. — AI 5024940-50.2022.4.03.0000, 30/09/2022 · Não conhecido
 
-## Agravo de instrumento prejudicado por sentença superveniente em embargos à execução fiscal (1)
--  — AI 5015119-22.2022.4.03.0000, 27/09/2022 · Prejudicado
-
 ## Conflito negativo de competência entre varas de execução fiscal por prevenção (1)
 - A ação de antecipação de garantia não gera prevenção para execução fiscal, pois não discute a exigibilidade do crédito. A redistribuição geraria tumulto processual com risco de desmembramentos em série. — CCCiv 5025937-33.2022.4.03.0000, 27/09/2022 · Provido
-
-## Conflito negativo de competência entre execução fiscal e ação de antecipação de garantia (1)
-- A prevenção não se aplica entre ação de antecipação de garantia para certidão de regularidade fiscal e execução fiscal, pois a primeira não discute a exigibilidade do crédito. Razões de interesse público e risco de tumulto processual também pesam contra a redistribuição. — CCCiv 5025967-68.2022.4.03.0000, 27/09/2022 · Provido
 
 ## Embargos de declaração protelatórios após juízo de retratação sobre ICMS na base do PIS/COFINS (1)
 - Embargos de declaração sem omissão, contradição ou obscuridade, que apenas rediscutem o julgado, são manifestamente improcedentes.配 Pedido dirigido a outro órgão, sem impugnação oportuna da remessa dos autos, considera-se precluso, e a oposição de embargos nessas condições autoriza multa por abuso do direito de recorrer. — ApelRemNec 5008148-02.2019.4.03.6119, 23/09/2022 · Embargos rejeitados · Tema 1.072/STF
@@ -5936,9 +6140,6 @@ Gerado do índice dos julgados do Relator (2815 julgados, 1849 assuntos). Teses 
 ## Ação anulatória tributária. Majoração de honorários advocatícios por equidade (1)
 - A equidade deve orientar o arbitramento dos honorários para evitar valor irrisório ou excessivo. Mantém-se a verba fixada na sentença quando ela remunera de forma proporcional o trabalho realizado. — ApCiv 5000536-48.2016.4.03.6109, 24/08/2022 · Desprovido
 
-## Competência em mandado de segurança: foro do domicílio do impetrante (1)
-- O impetrante pode ajuizar o mandado de segurança no foro de seu domicílio ou no foro da sede da autoridade coatora, sem declinação por incompetência absoluta. Sentença que extinguiu o feito por esse motivo foi anulada. — ApCiv 5014746-24.2022.4.03.6100, 24/08/2022 · Provido
-
 ## Desistência de agravo de instrumento após sentença extintiva (1)
 - Havendo sentença extintiva no processo de origem e manifestação de desinteresse no prosseguimento, homologa-se o pedido de desistência do recurso. A desistência produz seus regulares efeitos. — AI 5015213-67.2022.4.03.0000, 22/08/2022 · Prejudicado
 
@@ -6088,9 +6289,6 @@ Gerado do índice dos julgados do Relator (2815 julgados, 1849 assuntos). Teses 
 ## Agravo de instrumento prejudicado por suspensão determinada pelo STJ em conflito de competência (1)
 - Havendo suspensão determinada pelo STJ e designação de outro juízo para medidas urgentes, o TRF-3 perde competência para apreciar o recurso. Não cabe remessa ao TRF-1 para revisar decisão de juízo de primeiro grau de outra região considerado incompetente. — AI 5019054-07.2021.4.03.0000, 21/07/2022 · Prejudicado
 
-## Pedido de efeito suspensivo prejudicado por perda de objeto após julgamento da apelação (1)
-- Julgada a apelação, o pedido de efeito suspensivo perde o objeto por falta de interesse processual superveniente. Nesse caso, o pedido é julgado prejudicado com base no artigo 932, III, do Código de Processo Civil. — SuspApel 5007813-02.2022.4.03.0000, 21/07/2022 · Prejudicado
-
 ## Assistência judiciária gratuita; indeferimento por falta de hipossuficiência; presunção relativa (1)
 - A presunção de hipossuficiência decorrente da declaração é relativa, podendo o juízo verificar os requisitos legais. Indeferimento da gratuidade mantido diante da renda demonstrada nos autos. — AI 5016836-69.2022.4.03.0000, 20/07/2022 · Desprovido
 
@@ -6187,9 +6385,6 @@ Gerado do índice dos julgados do Relator (2815 julgados, 1849 assuntos). Teses 
 ## Agravo de instrumento prejudicado por superveniente sentença de improcedência; competência em naturalização (1)
 - Prolatada sentença posterior, perde o interesse recursal o agravo de instrumento contra decisão de redistribuição. A questão de competência pode ser rediscutida como preliminar da apelação.</tese>
 <parameter name="resultado">Prejudicado — AI 5019665-57.2021.4.03.0000, 30/06/2022 · 
-
-## Agravo de instrumento contra indeferimento de prova pericial e documental; rol taxativo do art. 1.015 (1)
-- Não cabe agravo de instrumento contra decisão que indefere produção de prova documental e pericial, por não constar do rol do art. 1.015 do CPC. A relativização da taxatividade exige demonstração de urgência, que não ficou comprovada. — AI 5016239-37.2021.4.03.0000, 29/06/2022 · Não conhecido · Tema 988/STJ
 
 ## Agravo de instrumento prejudicado por perda de objeto após extinção do feito (1)
 -  — AI 5022695-03.2021.4.03.0000, 29/06/2022 · Prejudicado
@@ -6360,9 +6555,6 @@ Gerado do índice dos julgados do Relator (2815 julgados, 1849 assuntos). Teses 
 - Pessoa jurídica, com ou sem fins lucrativos, deve demonstrar a impossibilidade de arcar com os encargos processuais para obter a gratuidade. A declaração de hipossuficiência não basta.</tese>
 <parameter name="resultado">Desprovido — AI 5008337-96.2022.4.03.0000, 25/05/2022 · 
 
-## Conflito negativo de competência entre varas de execução fiscal por prevenção de ação de antecipação de garantia (1)
-- A prevenção não se aplica quando a ação anterior visa apenas à antecipação de garantia para certidão de regularidade fiscal, sem discutir a exigibilidade do crédito. A redistribuição geraria tumulto processual em muitos feitos, o que afasta a prevenção por interesse público. — CCCiv 5002281-47.2022.4.03.0000, 23/05/2022 · Provido
-
 ## Homologação de acordo entre autora e Caixa, com pagamento em 15 dias úteis (1)
 - Homologada a transação com resolução do mérito, nos termos do art. 487, III, "b", do CPC. Recursos pendentes prejudicados. A decisão homologatória vale como alvará judicial. — ApCiv 0000283-71.2009.4.03.6116, 23/05/2022 · Prejudicado
 
@@ -6371,9 +6563,6 @@ Gerado do índice dos julgados do Relator (2815 julgados, 1849 assuntos). Teses 
 
 ## Remessa necessária em mandado de segurança por demora em processo administrativo (1)
 - Não cabe remessa necessária quando a sentença se fundamenta em precedente do STJ sobre prazo de decisão em processo administrativo fiscal. O prazo do art. 24 da Lei 11.457/2007 serve de parâmetro para a mora do Fisco. — RemNecCiv 5000410-14.2021.4.03.6144, 19/05/2022 · Não conhecido
-
-## Desistência de mandado de segurança após sentença e apelação (1)
-- É lícito ao impetrante desistir da ação de mandado de segurança a qualquer momento antes do término do julgamento, independentemente de aquiescência da autoridade coatora, mesmo após sentença. Homologada a desistência, extingue-se o processo sem resolução do mérito e fica prejudicada a apelação. — ApCiv 5018774-69.2021.4.03.6100, 19/05/2022 · Prejudicado · Tema 530/STF
 
 ## Homologação de acordo entre autora e Caixa, com prejudicialidade de recurso (1)
 - Havendo concordância da parte autora com a proposta da Caixa, a transação é homologada e o mérito resolvido nos termos do art. 487, III, "b", do CPC. O recurso interposto fica prejudicado. A decisão homologatória vale como alvará judicial. — ApCiv 0002404-10.2007.4.03.6127, 13/05/2022 · Prejudicado
@@ -6469,15 +6658,9 @@ Gerado do índice dos julgados do Relator (2815 julgados, 1849 assuntos). Teses 
 ## Mandado de segurança contra Ministro de Estado; competência originária do STJ; agravo prejudicado (1)
 - Reconhecida a incompetência absoluta do juízo e determinada a remessa dos autos ao STJ, o agravo de instrumento fica prejudicado por perda superveniente do interesse recursal. — AI 5000449-76.2022.4.03.0000, 27/04/2022 · Prejudicado
 
-## Competência da Justiça Federal após exclusão da União do polo passivo (1)
--  — AI 5031069-08.2021.4.03.0000, 27/04/2022 ·  · Tema 1.075/STF
-
 ## Remessa necessária em mandado de segurança contra demora administrativa (1)
 - Não se conhece da remessa necessária, com fundamento no artigo 496 do CPC. O texto não informa o fundamento específico do não conhecimento.</tese>
 <parameter name="resultado">Não conhecido — RemNecCiv 5024531-44.2021.4.03.6100, 27/04/2022 · 
-
-## Agravo de instrumento contra liminar em mandado de segurança; perda de objeto após sentença sem mérito (1)
-- A sentença superveniente substitui a liminar e, extinta a ação originária, não subsiste utilidade ao agravo contra o indeferimento da medida. Recurso julgado prejudicado por perda de objeto. — AI 5030743-48.2021.4.03.0000, 25/04/2022 · Prejudicado
 
 ## Homologação de acordo com a Caixa, recurso prejudicado (1)
 - Havendo proposta de acordo pela Caixa e concordância da parte autora, a transação é homologada e o mérito resolvido. Os recursos interpostos ficam prejudicados. — ApCiv 0000176-84.2010.4.03.6118, 25/04/2022 · Prejudicado
@@ -6487,9 +6670,6 @@ Gerado do índice dos julgados do Relator (2815 julgados, 1849 assuntos). Teses 
 
 ## Perda de objeto de agravo de instrumento após sentença extintiva (1)
 -  — AI 5030082-69.2021.4.03.0000, 25/04/2022 · 
-
-## Agravo de instrumento contra liminar em mandado de segurança; perda de objeto após sentença (1)
-- Com a sentença que extinguiu o feito com julgamento de mérito, não subsiste utilidade do agravo para reformar a liminar indeferida. Por isso, o recurso fica prejudicado por perda superveniente de interesse. — AI 5016659-42.2021.4.03.0000, 25/04/2022 · Prejudicado
 
 ## Agravo de instrumento prejudicado por perda de objeto após sentença de extinção sem mérito (1)
 -  — AI 5019630-97.2021.4.03.0000, 25/04/2022 · 
@@ -6631,9 +6811,6 @@ Gerado do índice dos julgados do Relator (2815 julgados, 1849 assuntos). Teses 
 ## Competência para mandado de segurança contra autoridade federal; opção de foro do impetrante (1)
 -  — CCCiv 5005728-43.2022.4.03.0000, 03/03/2022 · 
 
-## Agravo de instrumento duplicado; não conhecimento por prevenção ao primeiro recurso (1)
-- Recurso que reproduz peça de agravo de instrumento anteriormente protocolado não é conhecido. O prosseguimento deve ocorrer nos autos do primeiro recurso. — AI 5002855-70.2022.4.03.0000, 23/02/2022 · Não conhecido
-
 ## Agravo de instrumento duplicado; não conhecimento por repetição de recurso (1)
 - Havendo agravo de instrumento com peça inicial idêntica a outro já protocolado, o prosseguimento deve ocorrer nos autos do primeiro, não se conhecendo do segundo. — AI 5004420-69.2022.4.03.0000, 23/02/2022 · Não conhecido
 
@@ -6703,9 +6880,6 @@ Gerado do índice dos julgados do Relator (2815 julgados, 1849 assuntos). Teses 
 ## Competência da Justiça Federal para diploma de ensino superior (1)
 - Compete à Justiça Federal apreciar demandas sobre ensino superior, inclusive expedição e registro de diplomas, ainda que a ação seja ajuizada só contra a instituição. Há interesse jurídico da União, que deve integrar a lide. — AI 5006799-51.2020.4.03.0000, 07/02/2022 · Desprovido · Tema 1.154/STF
 
-## Embargos de terceiro. Penhora de parte ideal de imóvel. Fraude à execução fiscal (1)
-- Na execução fiscal, a alienação posterior à inscrição em dívida ativa presume-se fraudulenta, sem investigação da boa-fé do adquirente, salvo prova de solvência do devedor. Não comprovada a solvência, a aquisição é ineficaz perante o credor tributário. — ApCiv 5078934-03.2021.4.03.9999, 07/02/2022 · Desprovido · Tema 1.075/STF
-
 ## Agravo de instrumento de terceira entidade antes da decisão sobre ingresso na lide (1)
 - Não se conhece de recurso de terceiro cujo pedido de ingresso na lide ainda pende de apreciação na origem, por ilegitimidade recursal e supressão de instância. Razões recursais dissociadas da decisão agravada violam a dialeticidade e impedem o conhecimento. — AI 5029356-32.2020.4.03.0000, 07/02/2022 · Não conhecido · Tema 1.079/STJ
 
@@ -6724,5 +6898,775 @@ Gerado do índice dos julgados do Relator (2815 julgados, 1849 assuntos). Teses 
 ## Agravo de instrumento contra liminar prejudicado por sentença superveniente em ação civil pública (1)
 - A sentença superveniente substitui a decisão liminar na íntegra, por ter conteúdo cognitivo mais amplo. Por isso, o agravo interposto contra a liminar fica prejudicado por perda de objeto. — AI 5009666-17.2020.4.03.0000, 31/01/2022 · Prejudicado
 
-## Desistência de mandado de segurança após sentença (1)
-- É lícito ao impetrante desistir da ação de mandado de segurança a qualquer tempo antes do término do julgamento, independentemente da anuência da autoridade coatora. Homologada a desistência, o processo é extinto sem resolução do mérito e a apelação fica prejudicada. — ApCiv 5002687-38.2021.4.03.6100, 31/01/2022 · Prejudicado · Tema 530/STF
+## Competência da Justiça Federal para diploma de curso superior de instituição privada (1)
+-  — AI 5005223-86.2021.4.03.0000, 27/01/2022 ·  · Tema 1.075/STF
+
+## Competência da Justiça Federal para diploma de curso em instituição privada (1)
+-  — AI 5026264-12.2021.4.03.0000, 26/01/2022 ·  · Tema 1.075/STF
+
+## Competência da Justiça Federal para expedição de diploma por instituição privada do Sistema Federal de Ensino (1)
+- Compete à Justiça Federal processar e julgar controvérsia sobre expedição de diploma de instituição privada do Sistema Federal de Ensino, mesmo que a pretensão se limite a indenização. Decisão monocrática com base no art. 932 do CPC. — AI 5021933-84.2021.4.03.0000, 26/01/2022 · Provido · Tema 1.075/STF
+
+## Agravo de instrumento deserto por preparo em dobro não comprovado (1)
+-  — AI 5027264-47.2021.4.03.0000, 26/01/2022 · 
+
+## Agravo de instrumento prejudicado por sentença superveniente de extinção sem mérito (1)
+-  — AI 5008885-58.2021.4.03.0000, 26/01/2022 · 
+
+## Mandado de segurança contra decisão judicial de bloqueio de valores (1)
+-  — ApCiv 5009797-88.2021.4.03.6100, 26/01/2022 · 
+
+## Agravo de instrumento não conhecido por inexistência de recurso; petição é cópia da inicial de mandado de segurança (1)
+-  — AI 5024626-41.2021.4.03.0000, 26/01/2022 · 
+
+## Agravo de instrumento prejudicado por superveniência de sentença sem mérito (1)
+- A superveniência de sentença que extingue o processo sem resolução do mérito substitui a liminar. Com isso, não subsiste utilidade ao agravo interposto contra o indeferimento da liminar, e o recurso é julgado prejudicado. — AI 5030800-66.2021.4.03.0000, 24/01/2022 · Prejudicado
+
+## Reexame necessário em mandado de segurança denegado, não cabimento (1)
+- A sentença que denega a segurança não se sujeita ao reexame necessário. Por isso, a remessa oficial não é conhecida. — RemNecCiv 5023712-10.2021.4.03.6100, 21/01/2022 · Não conhecido
+
+## Embargos de declaração contra decisão sobre suspensão de leilão de imóvel penhorado (1)
+- Embargos manifestamente improcedentes, sem vícios apontados, pois visam rediscutir a causa. Área contaminada reconhecida pela CETESB abrange o complexo do qual faz parte o imóvel penhorado, ainda que a informação citada se refira a outra via. — AI 5005611-86.2021.4.03.0000, 19/01/2022 · Embargos rejeitados
+
+## Reclamação por usurpação de competência do Tribunal, julgada em conjunto com apelação (1)
+- A reclamação foi julgada em conjunto com a apelação da ação principal e conhecida. Foi julgada procedente em parte, nos termos da fundamentação do voto, com translado do inteiro teor do julgado principal. — Rcl 5008187-23.2019.4.03.0000, 17/01/2022 · Parcialmente provido
+
+## Desistência de apelação em liquidação de sentença mandamental sobre ICMS no PIS/COFINS (1)
+- A desistência do recurso é homologada, nos termos do artigo 998 do CPC, por ter a apelante optado pela compensação na via administrativa. O recurso é extinto sem análise do mérito.</tese>
+<parameter name="resultado">Outro — ApCiv 5005073-88.2020.4.03.6128, 17/01/2022 · 
+
+## Remessa necessária em mandado de segurança sobre mora administrativa em pedido de revisão de benefício (1)
+- Não se conhece da remessa necessária quando a sentença está em consonância com jurisprudência consolidada sobre a razoável duração do processo administrativo. Aplica-se o artigo 496, § 4º, do CPC, com decisão monocrática do relator. — RemNecCiv 5001139-14.2019.4.03.6143, 17/01/2022 · Não conhecido
+
+## Conflito negativo de competência relativa por domicílio em ação de medicamento (1)
+- A incompetência relativa não pode ser declarada de ofício. Declinação fundada em domicílio da autora, sem alegação da parte, é vedada por lei e pela jurisprudência consolidada.</tese>
+<parameter name="resultado">Provido — CCCiv 5032062-51.2021.4.03.0000, 13/01/2022 · 
+
+## Restituição de pagamento indevido por DARF em vez de GARE-ICMS; formalidade de papel (1)
+- A boa-fé do credor que pagou a quem não era credor impede que ele seja prejudicado pela demora administrativa. A prescrição não corre enquanto a repartição pública estuda o pedido, nos termos do art. 4º do Decreto 20.910/32. A União não justificou a retenção do valor, que era devido ao Estado.</tese>
+<parameter name="resultado">Desprovido — ApCiv 5015855-49.2017.4.03.6100, 19/12/2021 · 
+
+## Incidente de desconsideração da personalidade jurídica em redirecionamento de execução fiscal (1)
+-  — ApCiv 5001216-22.2019.4.03.6111, 19/12/2021 · 
+
+## Exceção de pré-executividade. ICMS na base do PIS/COFINS. Excesso de execução não comprovado (1)
+- A inconstitucionalidade da inclusão do ICMS na base do PIS/COFINS é questão de direito. Porém, para desconstituir a liquidez e certeza da CDA, é preciso provar e quantificar o excesso de execução, o que exige dilação probatória incompatível com a exceção de pré-executividade.</tese>
+<parameter name="resultado">Desprovido — AI 5011308-88.2021.4.03.0000, 17/12/2021 · 
+
+## Agravo de instrumento deserto por guia de custas com número de processo incorreto (1)
+- A parte que pede prazo para regularizar guia de custas e, ao mesmo tempo, afirma não haver irregularidade, não cumpre a diligência determinada. Persistindo o vício, impõe-se o reconhecimento da deserção. — AI 5007678-24.2021.4.03.0000, 17/12/2021 · Desprovido
+
+## Embargos de declaração rejeitados; fraude à execução fiscal em embargos de terceiro (1)
+- Embargos de declaração não se prestam a rediscutir o mérito, nem há vício no acórdão que aplicou presunção absoluta de fraude à execução fiscal. Na vigência da LC 118/2005, basta a alienação após a inscrição em dívida ativa, sendo irrelevante a boa-fé do adquirente.</tese>
+<parameter name="resultado">Embargos rejeitados — ApCiv 5005956-84.2018.4.03.6102, 17/12/2021 · 
+
+## Exceção de pré-executividade. Inclusão do ICMS na base do PIS/COFINS e IRPJ/CSL. Excesso de execução não comprovado (1)
+- A inconstitucionalidade alegada não basta para afastar a liquidez e certeza da CDA. Cabe ao executado provar o excesso de execução, o que demanda dilação probatória incompatível com a exceção de pré-executividade. O simples cálculo aritmético não transfere ao Fisco o ônus dessa prova. — AI 5012919-13.2020.4.03.0000, 17/12/2021 · Desprovido
+
+## Agravo interno. Entidade terceira. Ingresso na lide pendente. Dialeticidade ausente (1)
+- Não se conhece de agravo de instrumento de terceiro sem legitimidade recursal, pois o ingresso na lide ainda não fora apreciado na origem. Razões dissociadas da decisão agravada também impedem o conhecimento do recurso. — AI 5033322-03.2020.4.03.0000, 17/12/2021 · Não conhecido · Tema 1.079/STJ
+
+## Exceção de pré-executividade. Exclusão de sócio em execução fiscal. Honorários com concordância da exequente (1)
+- Acolhida exceção de pré-executividade para excluir sócio do polo passivo, cabe fixar honorários pela causalidade. A dispensa do artigo 19, § 1º, da Lei 10.522/2002 não se aplica à execução fiscal ajuizada por agência reguladora. Cabe também honorário de sucumbência recursal.</tese>
+<parameter name="resultado">Desprovido — AI 5029415-20.2020.4.03.0000, 17/12/2021 ·  · Tema 961/STJ
+
+## Agravo de instrumento deserto por falta de recolhimento em dobro das custas (1)
+- Não recolhido o preparo até o primeiro dia útil seguinte e descumprida a intimação para recolhimento em dobro, impõe-se a deserção. Não cabe complementação do preparo, e a ausência de justo impedimento afasta a exceção do artigo 1.007, § 6º, CPC. — AI 5030600-93.2020.4.03.0000, 17/12/2021 · Desprovido
+
+## Deserção de agravo de instrumento por falta de recolhimento de custas no prazo (1)
+-  — AI 5001234-72.2021.4.03.0000, 17/12/2021 · Desprovido
+
+## Gratuidade da justiça à pessoa jurídica em recuperação judicial; deserção de apelação (1)
+- Para pessoa jurídica, a mera declaração não basta para presumir hipossuficiência. A situação de recuperação judicial, por si só, não comprova a incapacidade de arcar com custas. Não havendo comprovação, o recurso é declarado deserto. — ApCiv 5003249-43.2018.4.03.6103, 17/12/2021 · Desprovido
+
+## Agravo de instrumento de terceira entidade antes da análise do pedido de ingresso na lide (1)
+-  — AI 5026571-97.2020.4.03.0000, 17/12/2021 · Não conhecido · Tema 1.079/STJ
+
+## Embargos de terceiro. Penhora de imóvel. Fraude à execução fiscal após inscrição em dívida ativa (1)
+- Na execução fiscal, a alienação posterior à inscrição em dívida ativa configura fraude à execução, com presunção absoluta, quando o adquirente não prova que o devedor possuía bens suficientes para quitar a dívida. Não basta o instrumento particular sem registro ou prova documental de anterioridade do negócio.</tese>
+<parameter name="resultado">Desprovido — ApCiv 5004317-85.2019.4.03.6105, 17/12/2021 · 
+
+## Embargos de terceiro; honorários por falta de registro da compra e venda do imóvel (1)
+-  — ApCiv 5164654-35.2021.4.03.9999, 17/12/2021 · 
+
+## Conflito de competência entre varas cíveis federais; conexão com mandado de segurança já sentenciado (1)
+- A conexão não determina a reunião de processos quando um deles já foi julgado. Por isso, não há redistribuição por dependência e o conflito negativo é julgado procedente. — CCCiv 5031560-15.2021.4.03.0000, 17/12/2021 · Provido
+
+## Justiça gratuita; hipossuficiência; presunção relativa de pobreza (1)
+-  — AI 5021670-86.2020.4.03.0000, 17/12/2021 · 
+
+## Pedido de efeito suspensivo à apelação prejudicado por julgamento superveniente (1)
+- Julgada a apelação, o pedido de efeito suspensivo fica prejudicado por perda superveniente de objeto e de interesse processual. O agravo interno contra a tutela concedida também fica prejudicado. — SuspApel 5023057-39.2020.4.03.0000, 17/12/2021 · Prejudicado
+
+## Agravo de instrumento prejudicado por sentença superveniente em mandado de segurança coletivo (1)
+- A sentença superveniente substitui a liminar indeferida, por ter cognição mais ampla. Com isso, o agravo de instrumento interposto contra a liminar fica prejudicado por perda de objeto. — AI 5027153-63.2021.4.03.0000, 17/12/2021 · Prejudicado
+
+## Mandado de segurança. Foro do domicílio do impetrante. Art. 109, §2º, CF (1)
+- O impetrante pode ajuizar mandado de segurança contra ato de autoridade federal no foro de seu domicílio, por aplicação do artigo 109, §2º, da CF. Não há incompetência absoluta a justificar a declinação. Conflito julgado procedente. — CCCiv 5030847-40.2021.4.03.0000, 17/12/2021 · Provido · Tema 374/STF
+
+## Agravo de instrumento contra decisão que fixa honorários periciais; taxatividade do art. 1.015 (1)
+-  — AI 5005657-75.2021.4.03.0000, 16/12/2021 ·  · Tema 988/STJ
+
+## Cumprimento de sentença; repetição de Imposto de Renda sobre previdência complementar (1)
+-  — ApCiv 0003646-32.2014.4.03.6103, 16/12/2021 · Desprovido
+
+## Desistência de mandado de segurança após sentença; extinção sem resolução do mérito (1)
+- É lícito ao impetrante desistir da ação de mandado de segurança a qualquer momento antes do término do julgamento, mesmo após sentença concessiva, independentemente de aquiescência da autoridade coatora. Homologada a desistência, o processo é extinto sem resolução do mérito e ficam prejudicados o recurso e a remessa necessária. — ApelRemNec 5005306-79.2019.4.03.6109, 16/12/2021 · Prejudicado · Tema 530/STF
+
+## Agravo de instrumento prejudicado por superveniente sentença de extinção sem mérito (1)
+-  — AI 5018026-04.2021.4.03.0000, 16/12/2021 · 
+
+## Agravo de instrumento prejudicado por reconsideração da decisão agravada em mandado de segurança (1)
+- Havendo reconsideração pelo juízo de origem que concede a medida pleiteada, o agravo de instrumento fica sem utilidade e é julgado prejudicado. A perda de interesse recursal impede o exame do mérito do agravo. — AI 5024645-47.2021.4.03.0000, 15/12/2021 · Prejudicado
+
+## Inclusão de litisconsorte passivo necessário em anulatória de IRPF (1)
+- Decisão que determina inclusão de litisconsorte não está entre as hipóteses do artigo 1.015 do CPC. A taxatividade mitigada não se aplica por ser reversível a decisão e impugnável em preliminar de apelação. — AI 5028392-05.2021.4.03.0000, 15/12/2021 · Não conhecido · Tema 988/STJ
+
+## Agravo de instrumento contra emenda da inicial em tutela cautelar antecedente (1)
+- O rol do artigo 1.015 do CPC é de taxatividade mitigada, não cabendo agravo de instrumento contra decisão que determina correção do valor da causa, por ausência de urgência decorrente da inutilidade do julgamento no recurso de apelação. A adequação do rito foi reformada por decisão monocrática. — AI 5031066-53.2021.4.03.0000, 14/12/2021 · Parcialmente provido · Tema 988/STJ
+
+## Conflito de competência entre JEF e Vara Federal em ação anulatória de TCFA (1)
+- A taxa de controle e fiscalização ambiental, por ser taxa em razão do poder de polícia, tem natureza tributária. Assim, a ação anulatória do lançamento se enquadra na exceção de lançamento fiscal do artigo 3º, § 1º, III, da Lei 10.259/2001 e pode tramitar no Juizado Especial Federal.</tese>
+<parameter name="resultado">Outro — CCCiv 5030550-33.2021.4.03.0000, 13/12/2021 · 
+
+## Agravo de instrumento prejudicado por perda de interesse após desistência de pedido e revogação de perícia (1)
+-  — AI 5019282-16.2020.4.03.0000, 01/12/2021 · 
+
+## Cumprimento individual de sentença coletiva; foro de competência; domicílio do credor (1)
+- O cumprimento individual de sentença coletiva pode ser promovido, a critério do credor, no juízo da condenação ou no juízo de seu domicílio. Recurso negado monocraticamente com base em jurisprudência dominante do STJ. — AI 5029202-14.2020.4.03.0000, 29/11/2021 · Desprovido
+
+## Agravo de instrumento intempestivo por interposição perante tribunal incompetente (1)
+- A interposição de recurso perante tribunal incompetente configura erro grosseiro e não suspende nem interrompe o prazo recursal. A tempestividade é aferida pela data de entrada no protocolo do tribunal competente. Recurso não conhecido por intempestividade. — AI 5029064-13.2021.4.03.0000, 26/11/2021 · Não conhecido
+
+## Tutela antecipada revogada por sentença de improcedência em embargos de terceiro (1)
+-  — AI 5028396-42.2021.4.03.0000, 26/11/2021 · 
+
+## Ação rescisória contra acórdão que negou agravo interno por erro grosseiro e fungibilidade (1)
+- Decisão que apenas aprecia condições da ação ou do recurso não é de mérito, e por isso não cabe ação rescisória contra ela. A inicial é indeferida e o processo extinto sem resolução do mérito. — AR 5026037-22.2021.4.03.0000, 18/11/2021 · Não conhecido
+
+## Embargos de declaração contra decisão sobre efeito suspensivo a apelação; medida concedida em plantão judiciário (1)
+- A medida suspensiva concedida em plantão judiciário permanece válida até sua reapreciação pelo relator nos autos principais da apelação. Não há omissão quando a decisão embargada já delimitou essa eficácia. — SuspApel 5012611-40.2021.4.03.0000, 18/11/2021 · Embargos rejeitados
+
+## Remessa necessária em mandado de segurança sobre demora em aposentadoria (1)
+- Não cabe remessa necessária quando a decisão se funda em jurisprudência consolidada, nos termos do artigo 496, § 4º, do CPC. A mora administrativa em observar prazo legal para implementar benefício já concedido viola a razoável duração do processo.</tese>
+<parameter name="resultado">Não conhecido — RemNecCiv 5004016-07.2021.4.03.6126, 18/11/2021 · 
+
+## Tutela cautelar antecedente. Remessa necessária não subida. Sentença em mandado de segurança contra a União (1)
+- Sentença contra a União, inclusive em mandado de segurança, não produz efeitos sem confirmação pelo Tribunal (art. 496, CPC). Cumprimento da sentença não pode extrapolar o conteúdo do provimento concessivo da ordem. Concedida a tutela para remessa dos autos ao Tribunal para reexame obrigatório. — TutCautAnt 5015911-10.2021.4.03.0000, 18/11/2021 · Parcialmente provido
+
+## Ingresso de entidade destinatária de contribuição a terceiros em mandado de segurança (1)
+- Após a Lei 11.457/2007, entidades destinatárias de contribuições a terceiros não têm interesse jurídico para integrar o polo passivo em ações de restituição ou compensação. Agravo de instrumento negado monocraticamente. — AI 5023563-78.2021.4.03.0000, 17/11/2021 · Desprovido
+
+## Agravo de instrumento contra indeferimento de substituição de perito e nova perícia (1)
+- A decisão que indefere substituição de perito e nova perícia não está no rol do artigo 1.015 do CPC. Não se demonstrou urgência que justifique a relativização da taxatividade, por isso o recurso não é conhecido.</tese>
+<parameter name="resultado">Não conhecido — AI 5028127-03.2021.4.03.0000, 16/11/2021 ·  · Tema 988/STJ
+
+## Cumprimento de sentença; embargos do devedor; IRPF sobre proventos recebidos acumuladamente; cálculo da contadoria judicial (1)
+- Na fase de cumprimento de sentença não se pode alterar o título transitado em julgado, sob pena de violação da coisa julgada. Deve prevalecer o cálculo da contadoria judicial que observa o título. Os honorários de sucumbência incidem sobre a diferença entre o valor do exequente e o da contadoria. — ApCiv 0021449-03.2015.4.03.6100, 12/11/2021 · Parcialmente provido
+
+## Embargos de declaração rejeitados; depósito judicial em ação anulatória de multa IBAMA não substituível por seguro garantia (1)
+- Inexistindo omissão, contradição ou obscuridade, os embargos não se prestam a rediscutir o mérito. O depósito judicial, realizado em ação anulatória, fica vinculado ao desfecho da demanda, nos termos do art. 1º, § 3º, I, da Lei 9.703/1998. — AI 5022834-86.2020.4.03.0000, 12/11/2021 · Embargos rejeitados
+
+## Cumprimento provisório de acórdão em ação civil pública; transação homologada em instância superior; extinção sem resolução de mérito (1)
+- Acórdão cujo mérito foi extinto por transação homologada na instância superior não serve de título para execução provisória. Acordo celebrado após o recurso, sem homologação judicial prévia, confirma a falta de interesse processual, e a extinção sem resolução de mérito é mantida. Não há honorários recursais sem condenação na origem.</tese>
+<parameter name="resultado">Desprovido — ApCiv 0017811-25.2016.4.03.6100, 12/11/2021 · 
+
+## Embargos de declaração. Registro de diploma. Legitimidade passiva. Exclusão de corréus (1)
+- A legitimidade passiva em ação sobre diploma de instituição privada de ensino superior exige participação comprovada na oferta, contratação, expedição ou registro do diploma. Locação de salas, mera semelhança de diretoria ou ausência de prova de sucessão não bastam para manter a entidade no polo passivo. — AI 5010755-75.2020.4.03.0000, 12/11/2021 · Embargos rejeitados · Tema 1.075/STF
+
+## Embargos de terceiro; penhora de imóvel; fraude à execução fiscal após citação válida (1)
+- Na redação original do artigo 185 do CTN, a alienação posterior à citação válida na execução fiscal é presumida em fraude à execução, sem investigação de boa-fé do adquirente. Cabe ao adquirente provar a solvência do devedor, o que não ocorreu. — ApCiv 5005617-91.2019.4.03.6102, 12/11/2021 · Desprovido
+
+## Embargos de terceiro. Indisponibilidade de bem em cautelar fiscal. Fraude à execução (1)
+- Na vigência da LC 118/2005, a alienação feita após a inscrição em dívida ativa presume-se fraudulenta, independentemente da boa-fé do adquirente. A presunção se aplica também à cautelar fiscal, pois protege o crédito tributário inscrito. — ApCiv 5005956-84.2018.4.03.6102, 12/11/2021 · Provido
+
+## Embargos de declaração sem vício; seguro garantia em execução fiscal; cumulação com sustação de protesto e CADIN (1)
+- Embargos de declaração são rejeitados quando inexistem omissão, contradição ou obscuridade e a parte pretende rediscutir a causa. A cumulação de pedidos de sustação de protesto e de abstenção de inscrição no CADIN, na execução fiscal, exige ação cognitiva própria.</tese>
+<parameter name="resultado">Embargos rejeitados — AI 5011457-21.2020.4.03.0000, 12/11/2021 · 
+
+## Embargos de declaração rejeitados; pedido de suspensão de coisa julgada em mandado de segurança sobre IRPF e destinação de depósito judicial (1)
+- Embargos de declaração não servem para rediscutir o mérito por suposto error in judicando. Não há questão prejudicial quando o primeiro mandado de segurança já transitou em julgado, e o depósito permanece vinculado àquele feito. — AI 5010462-08.2020.4.03.0000, 12/11/2021 · Embargos rejeitados
+
+## Embargos de declaração rejeitados; fornecimento de medicamento Spinraza; honorários por equidade (1)
+- Não há omissão quando o acórdão, após citar a jurisprudência aplicada, fundamenta expressamente a fixação equitativa dos honorários. Embargos de declaração rejeitados por inexistência de vício. — ApCiv 5012785-24.2017.4.03.6100, 12/11/2021 · Embargos rejeitados
+
+## Embargos de declaração contra deserção de agravo por guia de custas incorreta (1)
+- Não há omissão quando a decisão embargada analisou o pedido de prazo e o agravante, intimado para regularizar o preparo, apenas reafirmou que a guia estava correta. A tentativa de rediscutir a deserção por embargos de declaração não é via adequada. — AI 5010776-17.2021.4.03.0000, 09/11/2021 · Embargos rejeitados
+
+## Agravo de instrumento duplicado; prevenção de recurso anterior (1)
+- Havendo réplica de peça inicial de agravo já protocolado, o prosseguimento ocorre nos autos do primeiro recurso, não se conhecendo do segundo. — AI 5026286-70.2021.4.03.0000, 09/11/2021 · Não conhecido
+
+## Renúncia de patronos sem regularização da representação processual (1)
+-  — AI 5007986-60.2021.4.03.0000, 27/10/2021 · 
+
+## Agravo de instrumento em mandado de segurança sobre PIS/COFINS; aplicação da Súmula 271/STF (1)
+- A ressalva quanto aos efeitos da concessão da ordem não tem efeito imediato nem preclusivo, pois diz respeito ao mérito ainda não julgado. Falta interesse recursal, por inexistir lesão atual, e o recurso não foi conhecido. — AI 5023307-38.2021.4.03.0000, 27/10/2021 · Não conhecido
+
+## Justiça gratuita; hipossuficiência; presunção relativa; agravo de instrumento (1)
+- A declaração de hipossuficiência gera presunção relativa, que pode ser afastada pelo juízo quando houver elementos nos autos. Decisão monocrática com base no artigo 932 do CPC, com provimento do agravo.</tese>
+<parameter name="resultado">Provido — AI 5016133-75.2021.4.03.0000, 26/10/2021 · 
+
+## Embargos de declaração contra decisão de sobrestamento por tema repetitivo; alegada urgência (1)
+- Não há dano imediato demonstrado que justifique medida urgente quando o sobrestamento decorre de determinação do STJ para suspender processos sobre a mesma controvérsia. A tutela cautelar exige gravame concreto e de difícil reparação, o que não foi comprovado.</tese>
+<parameter name="resultado">Embargos rejeitados — AI 5011281-08.2021.4.03.0000, 25/10/2021 ·  · Tema 1.079/STJ
+
+## Agravo de instrumento contra indeferimento de prova testemunhal; rol taxativo do art. 1.015 (1)
+- A decisão que indefere prova testemunhal não está no rol do art. 1.015 do CPC. A relativização da taxatividade (Tema 988/STJ) exige urgência decorrente da inutilidade do julgamento em apelação, que não foi demonstrada. — AI 5023925-80.2021.4.03.0000, 25/10/2021 · Não conhecido · Tema 988/STJ
+
+## Ingresso de entidades terceiras como assistentes em mandado de segurança tributário (1)
+- Após a Lei 11.457/2007, a transferência à Receita Federal da fiscalização, arrecadação e cobrança das contribuições a terceiros retira delas o interesse jurídico para integrar o polo passivo. Nega-se provimento ao agravo. — AI 5012583-72.2021.4.03.0000, 25/10/2021 · Desprovido
+
+## Embargos de declaração contra decisão de sobrestamento por tema repetitivo (1)
+- O sobrestamento decorre de determinação do STJ para suspender processos sobre a controvérsia. A medida cautelar exige dano concreto e de difícil reparação, o que não foi demonstrado. Embargos rejeitados.</tese>
+<parameter name="resultado">Embargos rejeitados — AI 5008038-56.2021.4.03.0000, 25/10/2021 ·  · Tema 1.079/STJ
+
+## Embargos de declaração contra sobrestamento de agravo por controvérsia repetitiva (1)
+-  — AI 5010587-39.2021.4.03.0000, 25/10/2021 ·  · Tema 1.079/STJ
+
+## Embargos de declaração em agravo de instrumento contra liminar em mandado de segurança; legitimidade recursal de terceiras entidades (1)
+- Embargos de declaração não servem para impugnar o mérito da decisão, cujo exame exige recurso próprio. A legitimidade recursal é questão preliminar que independe de devolução, e o ingresso na lide não pode ser discutido na instância recursal enquanto pendente o pedido na origem. — AI 5026010-73.2020.4.03.0000, 15/10/2021 · Embargos rejeitados
+
+## Agravo de instrumento prejudicado por sentença superveniente em mandado de segurança sobre contribuições ao FNDE e ao Sistema S (1)
+- Sobrevindo decisão de mérito no processo principal, que substitui a liminar em relação aos pedidos principal e subsidiário, o agravo de instrumento contra a liminar fica prejudicado por perda de objeto. Aplica-se o artigo 932, III, do CPC. — AI 5006373-05.2021.4.03.0000, 14/10/2021 · Prejudicado
+
+## Sobrestamento de mandado de segurança sobre base de cálculo de contribuições de terceiros (1)
+- A suspensão nacional de processos afetados ao rito repetitivo não impede exame de tutela de urgência, desde que presentes os requisitos do artigo 300 do CPC. No caso, o sobrestamento apenas cumpriu determinação do STJ, sem reforma possível. — AI 5011362-54.2021.4.03.0000, 14/10/2021 · Desprovido · Tema 1.079/STJ
+
+## Cumprimento provisório de acórdão em ação civil pública sobre caderneta de poupança; transação homologada (1)
+- Não há título judicial que ampare a execução provisória quando a ação civil pública foi extinta por transação homologada na instância superior. Mantém-se a extinção do processo sem resolução de mérito, ainda que por fundamento diverso, e a verba honorária fixada em grau recursal fica suspensa pela gratuidade da justiça.</tese>
+<parameter name="resultado">Desprovido — ApCiv 5003686-29.2019.4.03.6110, 13/10/2021 · 
+
+## Execução fiscal extinta por abandono sem dupla intimação (1)
+- A extinção por abandono exige duas intimações: a primeira após trinta dias de inércia, e a segunda, pessoal, com prazo de cinco dias e advertência expressa da extinção. A sentença só pode ser proferida após a segunda intimação não atendida.</tese>
+<parameter name="resultado">Provido — ApCiv 5002751-25.2020.4.03.9999, 13/10/2021 · 
+
+## Rateio de honorários periciais em prova determinada de ofício contra a Fazenda Nacional (1)
+-  — AI 5010307-05.2020.4.03.0000, 13/10/2021 · 
+
+## Honorários advocatícios em execução fiscal após reforma pelo STJ (1)
+-  — AI 5017661-18.2019.4.03.0000, 13/10/2021 · 
+
+## Embargos de declaração rejeitados; penhora de imóvel em execução fiscal; fraude à execução (1)
+- Embargos de declaração não servem para rediscutir o mérito. Não há vício quando o acórdão enfrenta expressamente os pontos suscitados, como a fraude à execução fiscal presumida após a LC 118/2005 e a alegação de revelia. — ApCiv 5227130-46.2020.4.03.9999, 13/10/2021 · Embargos rejeitados
+
+## Embargos de terceiros; honorários sucumbenciais; gratuidade da justiça; majoração por equidade (1)
+-  — ApCiv 5139775-61.2021.4.03.9999, 13/10/2021 · 
+
+## Agravo de instrumento interposto em tribunal incompetente, intempestividade (1)
+- A interposição de agravo de instrumento em outro tribunal não suspende nem interrompe o prazo recursal. Com o prazo já esgotado quando o recurso chegou ao tribunal competente, o agravo é intempestivo e não é conhecido.</tese>
+<parameter name="resultado">Não conhecido — AI 5033359-30.2020.4.03.0000, 13/10/2021 · 
+
+## Embargos de declaração em embargos de declaração protelatórios; multa (1)
+-  — ApCiv 5000759-68.2020.4.03.6106, 13/10/2021 · 
+
+## Embargos de declaração rejeitados; rol taxativo do art. 1.015 do CPC (1)
+-  — AI 5029461-09.2020.4.03.0000, 13/10/2021 ·  · Tema 988/STJ
+
+## Expurgos inflacionários em poupança; exibição de documentos e inversão do ônus da prova (1)
+-  — ApCiv 0031972-21.2008.4.03.6100, 13/10/2021 · 
+
+## Embargos de declaração rejeitados; dispensa de honorários após reconhecimento da procedência do pedido (1)
+-  — ApCiv 0024041-83.2016.4.03.6100, 13/10/2021 · 
+
+## Embargos de declaração rejeitados; honorários sobre indébito tributário e prazo de homologação da compensação (1)
+- Embargos de declaração não servem para rediscutir o mérito nem para corrigir suposto error in judicando. Considera-se prequestionado o que foi suscitado, nos termos do artigo 1.025 do CPC. — AI 5020656-67.2020.4.03.0000, 13/10/2021 · Embargos rejeitados
+
+## Embargos de declaração rejeitados; penhora no rosto dos autos e impugnação de ato judicial diverso (1)
+- Não há vício sanável em embargos de declaração quando a parte busca rediscutir a causa. A impugnação do registro de penhora não pode desconstituir penhora deferida por outro juízo, em outro processo, devendo a discussão ocorrer no juízo que a determinou. — AI 5023411-64.2020.4.03.0000, 13/10/2021 · Embargos rejeitados
+
+## Embargos de declaração sem omissão; habeas data; descabimento de honorários advocatícios (1)
+- Não cabem honorários advocatícios em habeas data, aplicando-se o artigo 25 da Lei 12.016/2009. Embargos de declaração não servem para rediscutir a causa, e o prequestionamento está atendido pelo artigo 1.025 do CPC. — ApCiv 5002141-92.2018.4.03.6130, 13/10/2021 · Embargos rejeitados
+
+## Agravo de instrumento contra rejeição de embargos de declaração; razões dissociadas da decisão agravada (1)
+- Não se conhece de recurso cujas razões estão dissociadas da decisão recorrida, por ausência de impugnação de seus fundamentos. Ilegitimidade passiva não foi discutida nos embargos e a agravante não impugnou esse ponto. — AI 5014687-37.2021.4.03.0000, 13/10/2021 · Não conhecido
+
+## Agravo de instrumento não conhecido por desistência da ação principal (1)
+-  — AI 5013400-39.2021.4.03.0000, 11/10/2021 · 
+
+## INSS sem isenção de custas em ação acidentária na Justiça Estadual (1)
+- O INSS não goza de isenção de custas em ações acidentárias e de benefícios propostas na Justiça Estadual. Apelação negada monocraticamente com base em súmula do STJ. — ApCiv 0001456-80.2015.4.03.6000, 08/10/2021 · Desprovido
+
+## Assistência litisconsorcial em agravo de instrumento; ilegitimidade recursal de terceiro não integrante da lide (1)
+-  — AI 5027130-54.2020.4.03.0000, 08/10/2021 ·  · Tema 1.079/STJ
+
+## Ingresso como assistente litisconsorcial pendente; ilegitimidade recursal de quem não é parte (1)
+- Quem ainda não é parte no processo de origem não tem legitimidade para recorrer. Pedido de ingresso na lide pendente de apreciação não supre essa condição, e a matéria de assistência não pode ser examinada em agravo sem supressão de instância.</tese>
+<parameter name="resultado">Não conhecido — AI 5026010-73.2020.4.03.0000, 08/10/2021 ·  · Tema 1.079/STJ
+
+## Gratuidade de justiça para pessoa jurídica em cumprimento de sentença (1)
+- A gratuidade de justiça à pessoa jurídica exige prova da impossibilidade de arcar com as despesas processuais, sem presunção de hipossuficiência. Balancetes e manifestação contábil não bastaram para comprovar a situação alegada. — AI 5002471-44.2021.4.03.0000, 08/10/2021 · Desprovido
+
+## Embargos de declaração contra honorários em exceção de pré-executividade; erro material x error in judicando (1)
+- Alegação de que houve error in judicando na fixação da verba honorária não configura erro material sanável por embargos de declaração. A discussão deve ser feita por agravo interno. — AI 5004315-29.2021.4.03.0000, 08/10/2021 · Embargos rejeitados
+
+## Ilegitimidade recursal de terceiro não parte em agravo de instrumento (1)
+- Quem não é parte no processo na data da interposição do recurso não tem legitimidade recursal. O pedido de ingresso como assistente não pode ser examinado em agravo que não o tenha como objeto. — AI 5031142-14.2020.4.03.0000, 08/10/2021 · Não conhecido
+
+## Agravo de instrumento não conhecido por ilegitimidade recursal de quem pediu ingresso como assistente (1)
+- Quem não integra a relação processual à época da interposição não tem legitimidade para recorrer. A matéria do pedido de ingresso não pode ser examinada se não foi objeto da decisão agravada. — AI 5031379-48.2020.4.03.0000, 08/10/2021 · Não conhecido · Tema 1.079/STJ
+
+## Agravo de instrumento não conhecido; assistência litisconsorcial pendente de admissão; ilegitimidade recursal (1)
+- Quem ainda não integra a relação processual, por pedido de ingresso pendente de apreciação, não tem legitimidade para recorrer. A discussão sobre a possibilidade de ingresso como assistente não pode ser examinada em agravo, sob pena de supressão de instância.</tese>
+<parameter name="resultado">Não conhecido — AI 5030200-79.2020.4.03.0000, 08/10/2021 ·  · Tema 1.079/STJ
+
+## Agravo de instrumento não conhecido por ilegitimidade recursal de quem não era parte (1)
+-  — AI 5031134-37.2020.4.03.0000, 08/10/2021 ·  · Tema 1.079/STJ
+
+## Agravo de instrumento de terceiro pendente de ingresso como assistente (1)
+-  — AI 5026571-97.2020.4.03.0000, 08/10/2021 ·  · Tema 1.079/STJ
+
+## Agravo de instrumento não conhecido por ilegitimidade recursal de quem pleiteia ingresso como assistente (1)
+- Quem não é parte no processo de origem à época da interposição não tem legitimidade para recorrer. O pedido de ingresso como assistente pendente no juízo de origem deve ser impugnado por recurso próprio contra a decisão que o apreciar. — AI 5026682-81.2020.4.03.0000, 08/10/2021 · Não conhecido
+
+## Ingresso de terceiros como assistentes em mandado de segurança; agravo sem legitimidade recursal (1)
+- Quem ainda não é parte no processo de origem não tem legitimidade para recorrer. A questão do ingresso como assistente não pode ser examinada em agravo, sob pena de supressão de instância. — AI 5029356-32.2020.4.03.0000, 08/10/2021 · Não conhecido · Tema 1.079/STJ
+
+## Deserção de agravo de instrumento por falta de preparo em local incorreto (1)
+-  — AI 5004279-84.2021.4.03.0000, 07/10/2021 · 
+
+## Ingresso de entidades terceiras como assistentes em mandado de segurança (1)
+- Após a Lei 11.457/2007, a Receita Federal arrecada as contribuições destinadas a terceiros, e as entidades destinatárias não têm interesse jurídico para integrar a ação. Agravo desprovido por decisão monocrática.</tese>
+<parameter name="resultado">Desprovido — AI 5011936-77.2021.4.03.0000, 07/10/2021 · 
+
+## Ingresso de assistentes em mandado de segurança; agravo sem legitimidade recursal (1)
+- Quem não integra a relação processual à época da interposição não tem legitimidade para recorrer. O pedido de ingresso como assistente, não apreciado pelo juízo de origem, não pode ser examinado no agravo contra a decisão que suspendeu a exigibilidade das contribuições. — AI 5032498-44.2020.4.03.0000, 07/10/2021 · Não conhecido · Tema 1.079/STJ
+
+## Agravo de instrumento não conhecido; ilegitimidade recursal de terceiros não integrantes da lide (1)
+-  — AI 5031655-79.2020.4.03.0000, 07/10/2021 · 
+
+## Duplicidade de agravos de instrumento contra a mesma decisão (1)
+- Havendo duplicidade de recursos interpostos pela mesma parte contra a mesma decisão, configura-se preclusão consumativa e não se conhece do segundo recurso. Aplica-se o princípio da unirrecorribilidade. — AI 5007291-09.2021.4.03.0000, 06/10/2021 · Não conhecido
+
+## Ilegitimidade passiva de entidades terceiras em mandado de segurança sobre contribuições (1)
+-  — AI 5005406-57.2021.4.03.0000, 06/10/2021 · 
+
+## Embargos de declaração rejeitados; exclusão de honorários em ação rescisória contra a União (1)
+-  — CumSen 0016841-31.2012.4.03.0000, 05/10/2021 · 
+
+## Ação rescisória por ofensa à literal disposição de norma; parcelamento com confissão de dívida; interesse de agir (1)
+- A adesão a parcelamento com confissão de dívida não impede a discussão judicial de aspectos jurídicos da dívida confessada. Por isso não há violação manifesta de norma que autorize a rescisória, e a ação é extinta por falta de interesse-adequação. — AR 5032241-19.2020.4.03.0000, 05/10/2021 · Não conhecido
+
+## Ação rescisória. Honorários de sucumbência da Fazenda. Equidade. Art. 20, § 4º, CPC/1973 (1)
+- Vencida a Fazenda Pública, os honorários devem ser fixados por equidade, nos termos do art. 20, § 4º, do CPC/1973, sem vinculação ao percentual mínimo do § 3º. A coisa julgada que apenas citou o art. 20, sem examinar o § 4º nem as circunstâncias do caso, viola literalmente o dispositivo. Cabe novo arbitramento por equidade.</tese>
+<parameter name="resultado">Provido — CumSen 0009456-32.2012.4.03.0000, 05/10/2021 · 
+
+## Desistência de apelação homologada; honorários recursais afastados (1)
+- Homologada a desistência do recurso, não cabe condenação em honorários. A desistência foi do réu, não da ação pela autora, e a sentença de origem não fixou verba honorária a ser acrescida em grau recursal.</tese>
+<parameter name="resultado">Outro — ApCiv 5000324-27.2017.4.03.6130, 05/10/2021 · 
+
+## Ingresso de entidades terceiras como assistentes em mandado de segurança sobre contribuições (1)
+-  — AI 5021247-92.2021.4.03.0000, 05/10/2021 · 
+
+## Ingresso de SESI e SENAI em mandado de segurança sobre contribuições de terceiros (1)
+- Após a transferência à Receita Federal, pela Lei 11.457/2007, da fiscalização, arrecadação e cobrança das contribuições destinadas a terceiros, as entidades destinatárias não têm interesse jurídico para integrar a ação. Agravo desprovido por decisão monocrática. — AI 5003769-71.2021.4.03.0000, 30/09/2021 · Desprovido
+
+## Preparo recursal em agravo de instrumento; guia GRU com número de processo de origem (1)
+- O preparo deve ser recolhido após a distribuição do recurso, com o número do processo do próprio recurso na guia. Guia com número do processo de origem descumpre a norma regulamentar e não pode ser usada para o recurso. Embargos rejeitados, com prazo de cinco dias para regularizar sob pena de deserção. — AI 5020328-06.2021.4.03.0000, 30/09/2021 · Embargos rejeitados
+
+## Agravo de instrumento prejudicado por desistência da ação de origem (1)
+-  — AI 5010877-54.2021.4.03.0000, 30/09/2021 · 
+
+## Ingresso de entidades terceiras como assistentes em ação tributária sobre contribuições (1)
+- Com a transferência à Receita Federal da arrecadação das contribuições destinadas a terceiros, pela Lei 11.457/2007, as entidades destinatárias não têm interesse jurídico para integrar a ação. Agravo desprovido por decisão monocrática. — AI 5007132-66.2021.4.03.0000, 30/09/2021 · Desprovido
+
+## Ingresso de terceiros interessados em mandado de segurança; contribuições destinadas a terceiros (1)
+-  — AI 5030309-93.2020.4.03.0000, 28/09/2021 · 
+
+## Pedido de efeito suspensivo à apelação prejudicado pela distribuição da apelação (1)
+- Distribuída a apelação, a discussão sobre a suspensão dos efeitos da sentença deve ser concentrada nos autos do recurso. O pedido autônomo perde utilidade por fato superveniente e fica prejudicado. — SuspApel 5002401-27.2021.4.03.0000, 28/09/2021 · Prejudicado
+
+## Deserção de agravo de instrumento por insuficiência de preparo (1)
+-  — AI 5012013-86.2021.4.03.0000, 28/09/2021 · 
+
+## Restauração de autos físicos de apelação cível extraviados (1)
+- Autos extraviados podem ser restaurados quando instruídos com cópias das principais peças processuais obtidas com colaboração das partes. Após a restauração, o feito segue para a UVIP, nos termos do art. 716 do CPC. — ApelRemNec 0675748-18.1991.4.03.6100, 27/09/2021 · Outro
+
+## Penhora on-line via SISBAJUD em cumprimento de sentença sem esgotamento de diligências (1)
+-  — AI 5012581-05.2021.4.03.0000, 27/09/2021 · 
+
+## Bloqueio on-line de valores em cumprimento de sentença de honorários (1)
+- Na vigência da Lei 11.382/2006, a penhora on-line de ativos financeiros no cumprimento de sentença não exige esgotamento de diligências prévias. Agravo de instrumento negado com base no art. 932 do CPC. — AI 5006354-96.2021.4.03.0000, 27/09/2021 · Desprovido
+
+## Honorários em exceção de pré-executividade; perda de interesse recursal (1)
+-  — AI 5001304-65.2016.4.03.0000, 27/09/2021 · 
+
+## Deserção de agravo de instrumento por guia de custas sem número do processo (1)
+-  — AI 5010700-90.2021.4.03.0000, 27/09/2021 · 
+
+## Desistência de mandado de segurança após sentença, sem aquiescência da autoridade (1)
+- É lícito ao impetrante desistir da ação de mandado de segurança a qualquer momento antes do término do julgamento, independentemente de aquiescência da autoridade coatora, mesmo após sentença concessiva. Homologada a desistência, extingue-se o processo sem resolução do mérito, com prejuízo dos embargos de declaração.</tese>
+<parameter name="resultado">Outro — ApCiv 5006275-31.2019.4.03.6130, 24/09/2021 ·  · Tema 530/STF
+
+## Agravo de instrumento contra decisão sobre honorários após exclusão da União; taxatividade mitigada do art. 1.015 (1)
+- Após o retorno do STJ, a taxatividade mitigada do art. 1.015 aplica-se apenas às decisões publicadas após 19/12/2018. Por isso, o relator não conhece do agravo, por inadmissibilidade, com base no art. 932, III, do CPC.</tese>
+<parameter name="resultado">Não conhecido — AI 0021669-31.2016.4.03.0000, 22/09/2021 · 
+
+## Cumprimento de sentença sem oportunidade de impugnação ao valor; retratação e prejudicialidade do agravo (1)
+- Havendo retratação do juízo de origem que torna sem efeito a decisão agravada e reabre prazo para impugnação, cessa o interesse recursal. O agravo de instrumento é julgado prejudicado. — AI 5003986-17.2021.4.03.0000, 20/09/2021 · Prejudicado
+
+## Agravo de instrumento contra liminar em mandado de segurança; perda de objeto por sentença superveniente (1)
+- A sentença superveniente que extingue o processo de origem substitui a liminar indeferida e torna o agravo de instrumento prejudicado por perda de interesse recursal. O recurso não é mais útil para reformar a medida, já que a ação originária foi extinta. — AI 5016055-81.2021.4.03.0000, 20/09/2021 · Prejudicado
+
+## Deserção de agravo de instrumento por preparo com número de processo de origem na GRU (1)
+- O recolhimento do preparo deve indicar o número do feito recursal distribuído na Corte, pois vincula o pagamento à sua causa geradora. A irregularidade persistente após intimação para saneamento enseja deserção.</tese>
+<parameter name="resultado">Não conhecido — AI 5010776-17.2021.4.03.0000, 15/09/2021 · 
+
+## Deserção de agravo de instrumento por falta de preparo, após intimação (1)
+- Não recolhido o preparo após intimação para tanto, o recurso é declarado deserto e não é conhecido. A parte apenas manifestou ciência do prazo, sem providências. — AI 5010450-57.2021.4.03.0000, 15/09/2021 · Não conhecido
+
+## Agravo de instrumento deserto por falta de preparo (1)
+-  — AI 5016912-30.2021.4.03.0000, 15/09/2021 · 
+
+## Embargos de declaração rejeitados; irregularidade no recolhimento de custas recursais em agravo de instrumento (1)
+- Não há omissão sanável por embargos quando a decisão aponta com clareza o desatendimento à Resolução PRES 138/2017, que exige recolhimento por GRU na Caixa Econômica Federal. Mantém-se a intimação para regularizar as custas em cinco dias, sob pena de deserção.</tese>
+<parameter name="resultado">Embargos rejeitados — AI 5015742-23.2021.4.03.0000, 11/09/2021 · 
+
+## Justiça gratuita; presunção relativa de hipossuficiência de pessoa natural (1)
+-  — AI 5017599-07.2021.4.03.0000, 11/09/2021 · 
+
+## Cumprimento de sentença. Rateio do FPM. Saldo zero. Honorários (1)
+- Cabe apelação contra decisão que reconhece não haver obrigação a ser satisfeita pelo executado. Não viola a coisa julgada apurar saldo zero quando comprovada a inexistência de repasse a menor, mantendo-se a condenação em honorários. — ApCiv 0001234-52.2006.4.03.6122, 09/09/2021 · Desprovido
+
+## Cumprimento de sentença de repetição de IRPF; excesso de execução e honorários (1)
+- Há excesso de execução quando se incluem valores não abrangidos pela coisa julgada, como encargos devidos pelo depositário e honorários e despesas não discutidos na ação. A parte sucumbente no excesso é a parte autora, não o patrono. A intimação para pagamento de verba sucumbencial depende de requerimento da parte interessada (art. 523 do CPC).</tese>
+<parameter name="resultado">Parcialmente provido — ApCiv 0024299-30.2015.4.03.6100, 09/09/2021 · 
+
+## Honorários em liquidação de compensação pendente de homologação administrativa (1)
+-  — AI 5020656-67.2020.4.03.0000, 09/09/2021 · 
+
+## Desistência da ação; honorários advocatícios por equidade; sucumbência recursal (1)
+-  — ApCiv 5025346-46.2018.4.03.6100, 09/09/2021 · 
+
+## Reconhecimento da procedência do pedido e dispensa de honorários advocatícios (1)
+- A lei pode prever hipóteses de dispensa de honorários, como no reconhecimento da procedência do pedido pela Fazenda Pública, sem que isso viole a Constituição. A norma especial prevalece sobre a regra geral do artigo 85 do CPC. — ApCiv 0024041-83.2016.4.03.6100, 09/09/2021 · Desprovido
+
+## Habeas data. Honorários advocatícios. Descabimento (1)
+- Não cabe fixação de honorários advocatícios em habeas data. Aplica-se o artigo 25 da Lei 12.016/2009 e as Súmulas 105/STJ e 512/STF. — ApCiv 5002141-92.2018.4.03.6130, 09/09/2021 · Desprovido
+
+## Embargos de declaração rejeitados; penhora de valores para pagamento de salários por Bacenjud (1)
+-  — AI 5010921-10.2020.4.03.0000, 09/09/2021 · 
+
+## Desistência de mandado de segurança após sentença e acórdãos (1)
+- É lícito ao impetrante desistir da ação de mandado de segurança, independentemente de aquiescência da autoridade coatora, mesmo após sentença concessiva. Homologada a desistência, o processo é extinto sem resolução do mérito.</tese>
+<parameter name="resultado">Outro — ApelRemNec 5018127-79.2018.4.03.6100, 03/09/2021 ·  · Tema 530/STF
+
+## Homologação de desistência de agravo interno em agravo de instrumento (1)
+- A desistência do recurso é homologada nos termos do artigo 998 do Código de Processo Civil, produzindo seus regulares efeitos. Não há outras questões de mérito decididas. — AI 5014889-14.2021.4.03.0000, 03/09/2021 · Prejudicado
+
+## Pedido de efeito suspensivo à apelação em mandado de segurança; desistência homologada com extinção sem mérito (1)
+- Com a homologação da desistência e a extinção do processo sem exame de mérito, há superveniente perda de interesse recursal. O pedido de efeito suspensivo fica prejudicado. — SuspApel 5002497-42.2021.4.03.0000, 31/08/2021 · Prejudicado
+
+## Agravo de instrumento prejudicado por reconsideração da decisão agravada (1)
+- Reconsiderada a decisão agravada, perde-se o interesse recursal no agravo de instrumento, que fica prejudicado. Aplica-se o artigo 932, III, do CPC. — AI 5012523-02.2021.4.03.0000, 30/08/2021 · Prejudicado
+
+## Desistência de mandado de segurança após sentença e recurso (1)
+-  — ApCiv 5002305-52.2020.4.03.6109, 27/08/2021 ·  · Tema 530/STF
+
+## Desistência de apelação em ação de expurgos inflacionários da poupança (1)
+- A desistência de recurso pode ser homologada nos termos do artigo 998 do CPC, sem condenação em honorários nesta sede. A desistência da ação, fora do mandado de segurança, só cabe antes da sentença. — ApCiv 0004506-59.2007.4.03.6109, 23/08/2021 · Outro · Tema 530/STF
+
+## Embargos de declaração contra decisão de sobrestamento de apelação em mandado de segurança (1)
+- Determinação de sobrestamento de processos pendentes, imposta pelo STJ em controvérsia repetitiva, não configura decisão surpresa. Não havendo demonstração de dano imediato ou urgência, rejeitam-se os embargos. — ApelRemNec 5001935-40.2020.4.03.6120, 20/08/2021 · Embargos rejeitados · Tema 1.079/STJ
+
+## Gratuidade da justiça indeferida apenas pela renda do requerente (1)
+- A presunção relativa de hipossuficiência não pode ser afastada só pela renda bruta. É preciso considerar as despesas correntes e a situação econômica geral do requerente. — AI 5005378-26.2020.4.03.0000, 19/08/2021 · Provido
+
+## Agravo de instrumento; rol taxativo; exclusão de corréus; cumulação indevida de pedidos; competência da Justiça Federal (1)
+-  — AI 5010755-75.2020.4.03.0000, 19/08/2021 · 
+
+## Cumprimento de sentença. Cálculos. Assistência judiciária gratuita. Pensão mensal. Correção (1)
+- A miserabilidade persiste até a satisfação da obrigação, sem prova de modificação por causa distinta. A pensão mensal deve ser corrigida pela SELIC até a sentença e, depois, pelos índices da categoria profissional, quando o critério não foi esclarecido nos cálculos. — AI 5025860-92.2020.4.03.0000, 19/08/2021 · Parcialmente provido
+
+## Embargos de declaração rejeitados em ação anulatória contra atos da execução fiscal (1)
+- A ação anulatória do artigo 38 da LEF não serve para impugnar atos do próprio processo de execução fiscal. Essas matérias de ordem pública devem ser discutidas por exceção de pré-executividade ou embargos. Embargos de declaração que apenas rediscutem o mérito são rejeitados. — ApCiv 5014395-56.2019.4.03.6100, 19/08/2021 · Embargos rejeitados
+
+## Ação civil pública; agravo de instrumento prejudicado por sentença homologatória de acordo (1)
+- Homologado acordo entre as partes, com extinção do processo com resolução de mérito e trânsito em julgado, cessa o interesse processual no agravo interposto contra decisão interlocutória. O recurso fica prejudicado. — AI 5006497-22.2020.4.03.0000, 19/08/2021 · Prejudicado
+
+## Cumprimento de sentença; excesso de execução; perda de interesse recursal (1)
+- Havendo reconsideração da decisão agravada, com acolhimento dos cálculos no valor apontado como correto no recurso, há perda de interesse recursal. O agravo fica prejudicado. — AI 5024226-61.2020.4.03.0000, 19/08/2021 · Prejudicado
+
+## Agravo de instrumento contra indeferimento de prova; rol taxativo do art. 1.015 do CPC (1)
+- Não cabe agravo de instrumento contra decisão que indefere prova, por estar fora do rol do artigo 1.015 do CPC. A taxatividade mitigada exige urgência e excepcionalidade demonstradas, o que não ocorre quando a decisão é reversível e impugnável em preliminar de apelação.</tese>
+<parameter name="resultado">Não conhecido — AI 5029461-09.2020.4.03.0000, 19/08/2021 ·  · Tema 988/STJ
+
+## Agravo de instrumento contra liminar indeferida em mandado de segurança; perda de objeto após reconsideração (1)
+- Proferida decisão que reconsidera e concede a liminar, perde objeto o agravo que impugnava o indeferimento. O recurso fica prejudicado. — AI 5017146-46.2020.4.03.0000, 19/08/2021 · Prejudicado
+
+## Penhora no rosto dos autos de mandado de segurança; registro de constrição ordenada em outro juízo (1)
+-  — AI 5023411-64.2020.4.03.0000, 19/08/2021 · 
+
+## Suspensão de cumprimento de coisa julgada em mandado de segurança sobre IRPF (1)
+- Após o trânsito em julgado, não cabe suspensão do processo por prejudicialidade externa. Impedir o cumprimento da coisa julgada por simples petição e agravo de instrumento viola o devido processo legal, pois só a ação rescisória permitiria tal resultado. O depósito judicial está vinculado ao primeiro mandado de segurança, não ao segundo. — AI 5010462-08.2020.4.03.0000, 19/08/2021 · Desprovido
+
+## Agravo de instrumento contra indeferimento de tutela de urgência em ação declaratória; prolação de sentença (1)
+- Proferida sentença, perde o objeto o agravo de instrumento contra o indeferimento de tutela de urgência. Recurso prejudicado. — AI 5032194-16.2018.4.03.0000, 12/08/2021 · Prejudicado
+
+## Coisa julgada em embargos à execução fiscal; nova verba honorária (1)
+- Acórdão transitado em julgado que extinguiu a execução fiscal e fixou honorários abrangendo ambos os processos não admite nova condenação sem violar a coisa julgada. A possibilidade de cumulação de honorários depende do exame do contexto fático-processual de cada caso. — ApCiv 0005707-61.2007.4.03.6182, 06/08/2021 · Desprovido
+
+## Honorários de sucumbência irrisórios; arbitramento por equidade (1)
+- A equidade pode ser aplicada para afastar honorários irrisórios ou excessivos, considerando os critérios do §2º do artigo 85. Na espécie, o valor fixado não era incompatível com esses critérios, e foi acrescido verba de R$ 500,00 pela sucumbência recursal. — ApelRemNec 5001062-12.2020.4.03.6000, 06/08/2021 · Desprovido
+
+## Ação cautelar. Perda de eficácia após sentença na ação principal (1)
+- A cautelar ajuizada para garantir a utilidade da sentença final perde eficácia com o julgamento de mérito da ação principal. Apelações e remessa oficial ficam prejudicadas. — ApCiv 5002282-26.2018.4.03.6126, 06/08/2021 · Prejudicado
+
+## Embargos de declaração rejeitados; honorários por equidade; rediscussão do mérito (1)
+-  — ApCiv 0014644-68.2014.4.03.6100, 06/08/2021 · 
+
+## Embargos de declaração rejeitados; sobrestamento de feito por repercussão geral pendente (1)
+-  — ApelRemNec 5001117-21.2017.4.03.6144, 06/08/2021 ·  · Tema 1.072/STF
+
+## Mandado de segurança sobre isenção de IPI e IOF; competência do juízo do domicílio do impetrante; anulação da sentença (1)
+-  — RemNecCiv 5006328-75.2019.4.03.6109, 06/08/2021 · 
+
+## Embargos de declaração rejeitados; penhora de veículo em execução fiscal, fraude à execução (1)
+-  — ApCiv 6205031-02.2019.4.03.9999, 06/08/2021 · 
+
+## Ação rescisória contra sentença de embargos de terceiro; fraude à execução (1)
+- A ação rescisória é manifestamente inviável por falta de interesse-adequação, o que leva à extinção sem resolução do mérito. O texto não delimita outra conclusão sobre o mérito da rescisória. — AR 5015958-81.2021.4.03.0000, 06/08/2021 · Não conhecido
+
+## Levantamento de precatório depositado para penhora em execução fiscal; perda de objeto do agravo (1)
+-  — AI 5022012-97.2020.4.03.0000, 06/08/2021 · 
+
+## Ação rescisória. Honorários advocatícios fixados por equidade. Reconhecimento da procedência pela União (1)
+- Honorários fixados por equidade, afastado o valor exorbitante da causa, com observância dos critérios do artigo 85, §2º, do CPC. A dispensa do artigo 19, §1º, I, da Lei 10.522/2002 exige causa enquadrada no artigo 18 da mesma lei, o que não ocorreu. Ação rescisória julgada procedente. — CumSen 0016841-31.2012.4.03.0000, 05/08/2021 · Provido
+
+## Deserção de agravo de instrumento por guia de preparo com número de processo de origem (1)
+- Guia de recolhimento com número do processo de origem, e não do recurso, descumpre a regulamentação do preparo e enseja deserção. Embargos de declaração são rejeitados quando a irregularidade persiste sem omissão. — AI 5007678-24.2021.4.03.0000, 05/08/2021 · Não conhecido
+
+## Ação rescisória extinta por perda superveniente de objeto após desistência de honorários (1)
+-  — AR 5006699-62.2021.4.03.0000, 05/08/2021 · 
+
+## Agravo de instrumento prejudicado por superveniência de sentença que confirma multa cominatória (1)
+- Prolatada sentença que confirma a multa cominatória, o agravo de instrumento perde o interesse recursal, pois a sentença tem conteúdo cognitivo mais amplo que a decisão interlocutória. A mesma questão foi impugnada em apelação. — AI 5008257-06.2020.4.03.0000, 05/08/2021 · Prejudicado
+
+## Remessa oficial em mandado de segurança por mora administrativa (1)
+- Não cabe remessa oficial quando a decisão é monocrática com base em jurisprudência consolidada, nos termos do artigo 496, § 4º, do CPC. A demora excessiva na análise de pedido administrativo viola a duração razoável do processo.</tese>
+<parameter name="resultado">Não conhecido — RemNecCiv 5002755-85.2021.4.03.6100, 31/07/2021 · 
+
+## Pedido de efeito suspensivo à apelação; prejudicado por superveniente distribuição da apelação (1)
+- Distribuída a apelação, a discussão sobre a suspensão dos efeitos da sentença deve ser concentrada nos autos do recurso principal. Com isso, o pedido autônomo perde utilidade e fica prejudicado. — SuspApel 5027604-25.2020.4.03.0000, 30/07/2021 · Prejudicado
+
+## Agravo de instrumento contra liminar indeferida em mandado de segurança; perda de objeto após sentença extintiva sem resolução do mérito (1)
+-  — AI 5011411-32.2020.4.03.0000, 30/07/2021 · 
+
+## Agravo de instrumento contra liminar em mandado de segurança; prejudicado por sentença sem resolução do mérito (1)
+- A superveniência de sentença substitui a liminar e faz perder o objeto do agravo de instrumento interposto contra o indeferimento da medida. Com a extinção da ação originária, não subsiste utilidade do recurso, que é julgado prejudicado. — AI 5014995-10.2020.4.03.0000, 30/07/2021 · Prejudicado
+
+## Efeito suspensivo à apelação em embargos à execução fiscal; perda de objeto após julgamento da apelação (1)
+- Julgada a apelação, perde objeto o pedido de efeito suspensivo a ela referente, por falta de interesse processual superveniente. Assim, o pedido e o agravo interno são julgados prejudicados, com base no artigo 932, III, do CPC. — SuspApel 5008899-13.2019.4.03.0000, 29/07/2021 · Prejudicado
+
+## Pedido de efeito suspensivo à apelação em mandado de segurança; perda de objeto após julgamento da apelação (1)
+- Julgada a apelação, o pedido de efeito suspensivo perde objeto e fica prejudicado. Cabe decisão monocrática com base no artigo 932, III, do CPC. — SuspApel 5029408-62.2019.4.03.0000, 29/07/2021 · Prejudicado
+
+## Pedido de efeito suspensivo prejudicado por julgamento da apelação (1)
+- Julgada a apelação, perde objeto o pedido de efeito suspensivo a ela referente, por ausência de interesse processual superveniente. Aplica-se o artigo 932, III, do CPC para julgar prejudicados o pedido e o agravo interno.</tese>
+<parameter name="resultado">Prejudicado — SuspApel 5009928-64.2020.4.03.0000, 29/07/2021 · 
+
+## Pedido de efeito suspensivo à apelação em mandado de segurança prejudicado (1)
+- Julgada a apelação, o pedido de efeito suspensivo a ela referente fica prejudicado por perda superveniente de objeto e de interesse processual. Aplica-se o artigo 932, III, do Código de Processo Civil. — SuspApel 5010566-97.2020.4.03.0000, 29/07/2021 · Prejudicado
+
+## Mandado de segurança; improcedência liminar do pedido; nulidade absoluta da sentença (1)
+-  — ApCiv 5005516-26.2020.4.03.6100, 27/07/2021 · 
+
+## Embargos de declaração; intimação de advogados do mesmo escritório; honorários recursais limitados por faixa (1)
+-  — ApCiv 5008762-83.2018.4.03.6105, 27/07/2021 · 
+
+## Ação anulatória de dívida ativa para discutir atos da execução fiscal (1)
+- A ação anulatória do artigo 38 da Lei 6.830/1980 deve versar sobre a discussão judicial da dívida ativa, não sobre atos do processo de execução fiscal. Essas matérias devem ser alegadas em embargos à execução ou, se cabível, em exceção de pré-executividade.</tese>
+<parameter name="resultado">Desprovido — ApCiv 5014395-56.2019.4.03.6100, 27/07/2021 · 
+
+## Impenhorabilidade de saldo bancário até quarenta salários mínimos em execução (1)
+-  — AI 5013665-41.2021.4.03.0000, 23/07/2021 · 
+
+## Embargos à execução fiscal. Honorários advocatícios sobre valor atualizado da execução (1)
+-  — ApCiv 0002637-87.2018.4.03.6105, 14/07/2021 · 
+
+## Embargos de terceiro; indisponibilidade de fração ideal; coproprietário não atingido; falta de interesse de agir (1)
+- Não havendo penhora ou ato constritivo sobre a fração ideal do terceiro, falta-lhe legitimidade e interesse de agir. A impenhorabilidade de bem de família é matéria que cabe ao devedor, não ao terceiro, em embargos de terceiro. — ApCiv 0000817-59.2019.4.03.6182, 14/07/2021 · Desprovido
+
+## Protesto de CDA sustado após parcelamento e penhora; sucumbência pelo princípio da causalidade (1)
+-  — ApCiv 5009108-55.2019.4.03.6119, 14/07/2021 · 
+
+## Embargos de terceiro contra penhora de imóvel com compromisso de compra e venda não registrado (1)
+- Embargos de terceiro são cabíveis com base em posse decorrente de compromisso de compra e venda sem registro, conforme a Súmula 84/STJ. Havendo boa-fé do adquirente e alienação anterior à execução, a constrição é desconstituída. A sucumbência recai sobre quem descumpriu o dever de registro e atualização cadastral, pelo princípio da causalidade. — ApCiv 5009681-19.2020.4.03.6100, 14/07/2021 · Parcialmente provido
+
+## Embargos de terceiro. Penhora de veículo. Propriedade não comprovada (1)
+- Uso de bem pelo embargante, por laços familiares, não comprova propriedade contra registros oficiais. A transferência de bem móvel exige plena comprovação da vontade negocial. — ApCiv 5567129-64.2019.4.03.9999, 14/07/2021 · Desprovido
+
+## Embargos de terceiro. Penhora de veículo em execução fiscal. Fraude à execução (1)
+- Na vigência da LC 118/2005, a alienação posterior à inscrição em dívida ativa presume-se fraudulenta, sem exigir discussão sobre boa-fé, salvo prova de solvência do executado. O vício de origem se transmite a toda a cadeia sucessória do bem. — ApCiv 6205031-02.2019.4.03.9999, 14/07/2021 · Desprovido
+
+## Extinção sem mérito por falta de complemento de custas após valor da causa alterado de ofício (1)
+-  — ApCiv 5001758-15.2020.4.03.6108, 14/07/2021 · 
+
+## Agravo interno contra decisão colegiada sem previsão legal (1)
+- Não cabe agravo interno contra decisão colegiada, por falta de previsão legal. A interposição configura erro grosseiro, afastando a fungibilidade recursal. — ApCiv 5005284-14.2020.4.03.6100, 08/07/2021 · Não conhecido
+
+## Honorários em execução fiscal extinta por prescrição intercorrente (1)
+- Acolhida a exceção de pré-executividade, é possível condenar a Fazenda Pública em honorários advocatícios. Quando a prescrição intercorrente decorre de desinteresse da exequente, aplica-se o princípio da causalidade. A sentença que afastou a verba foi reformada nesse ponto.</tese>
+<parameter name="resultado">Desprovido — ApelRemNec 0075835-87.1999.4.03.6182, 30/06/2021 · 
+
+## Remessa necessária em mandado de segurança para apreciação de pedidos de restituição administrativos (1)
+- Não cabe remessa necessária quando a sentença trata de demora no exame de pleito administrativo fiscal já vencido o prazo do artigo 24 da Lei 11.457/2007. Aplica-se o artigo 496, § 4º, II, do CPC. — RemNecCiv 5005980-44.2020.4.03.6102, 25/06/2021 · Não conhecido
+
+## Agravo de instrumento prejudicado por acordo em execução de título extrajudicial (1)
+- Havendo acordo com reconhecimento do débito nos autos de origem, o agravo perde o objeto por carência superveniente de interesse processual. O recurso é julgado prejudicado com base no artigo 932, III, do CPC. — AI 5013187-33.2021.4.03.0000, 25/06/2021 · Prejudicado
+
+## Justiça gratuita; declaração de hipossuficiência de pessoa natural; presunção relativa (1)
+- A presunção de veracidade da declaração de hipossuficiência é relativa e não impede o juízo de examinar o cumprimento dos requisitos legais. Com base nessa orientação, o relator deu provimento ao agravo de instrumento. — AI 5018000-40.2020.4.03.0000, 25/06/2021 · Provido
+
+## Agravo de instrumento prejudicado por perda de eficácia de decreto municipal de restrição de funcionamento (1)
+-  — AI 5012336-91.2021.4.03.0000, 25/06/2021 · Prejudicado
+
+## Agravo de instrumento deserto por falta de preparo após indeferimento de gratuidade (1)
+-  — AI 5000339-14.2021.4.03.0000, 24/06/2021 · 
+
+## Agravo de instrumento prejudicado por sentença superveniente que extingue mandado de segurança (1)
+- A sentença superveniente substitui a decisão liminar, pois tem conteúdo cognitivo mais amplo. Por isso, o agravo contra a liminar fica prejudicado por perda de objeto. — AI 5013022-83.2021.4.03.0000, 23/06/2021 · Prejudicado
+
+## Agravo de instrumento prejudicado por ausência de interesse da União e devolução à Justiça Estadual (1)
+- Reconhecida pelo juízo de origem a inexistência de interesse da União e a incompetência absoluta, sem recurso, o feito deixa de tramitar no juízo agravado e o agravo fica prejudicado. Aplica-se o artigo 932, III, do CPC.</tese>
+<parameter name="resultado">Prejudicado — AI 5017252-08.2020.4.03.0000, 22/06/2021 · 
+
+## Legitimidade passiva da União em ação sobre cancelamento de diploma (1)
+- Recurso prejudicado quando o juízo de origem já reconheceu a ausência de interesse da União e a incompetência absoluta, sem recurso da decisão e com baixa definitiva dos autos. O feito não permanece sob a competência do juízo agravado, e a decisão agravada fica sujeita à ratificação do juízo estadual.</tese>
+<parameter name="resultado">Prejudicado — AI 5011078-80.2020.4.03.0000, 22/06/2021 · 
+
+## Assistência judiciária gratuita à pessoa física em mandado de segurança (1)
+-  — ApCiv 5020149-42.2020.4.03.6100, 22/06/2021 · 
+
+## Embargos de declaração rejeitados; honorários por equidade em anulatória tributária (1)
+- Embargos de declaração não se prestam a rediscutir o critério de arbitramento de honorários. Inexistindo omissão, contradição ou obscuridade, a alegação de error in judicando deve ser veiculada em recurso próprio. — ApelRemNec 5022697-45.2017.4.03.6100, 18/06/2021 · Embargos rejeitados
+
+## Embargos de declaração rejeitados; ICMS na base do IRPJ e CSL; ressarcimento de indébito (1)
+-  — ApCiv 5001450-41.2018.4.03.6110, 18/06/2021 · 
+
+## Embargos de declaração rejeitados; honorários em execução fiscal extinta; princípio da causalidade (1)
+- Embargos de declaração não se prestam a rediscutir o mérito quando inexistem omissão, contradição ou obscuridade. Eventual erro de julgamento deve ser impugnado por recurso próprio. — ApCiv 0031267-87.2016.4.03.6182, 18/06/2021 · Embargos rejeitados
+
+## Embargos de declaração rejeitados em ação anulatória; perda superveniente de objeto e verba sucumbencial (1)
+- Embargos de declaração não servem para rediscutir o mérito ou o arbitramento de honorários quando o acórdão enfrentou todos os pontos. A perda superveniente de objeto extingue o processo sem resolução do mérito, independentemente de concordância da parte contrária. — ApCiv 0005744-96.2014.4.03.6100, 18/06/2021 · Embargos rejeitados
+
+## Impenhorabilidade de veículo de transportadora em cumprimento de sentença (1)
+- A impenhorabilidade do artigo 833, V, do CPC não se aplica, em regra, à pessoa jurídica. Excepcionalmente, alcança microempresas, empresas de pequeno porte e empresários individuais, em que os sócios exerçam a profissão pessoalmente, e apenas os bens indispensáveis à atividade. Não é essa a situação do caso.</tese>
+<parameter name="resultado">Desprovido — AI 5003153-96.2021.4.03.0000, 09/06/2021 · 
+
+## Deserção de agravo de instrumento por guia de custas com número de processo incorreto (1)
+-  — AI 5005041-03.2021.4.03.0000, 09/06/2021 · 
+
+## Conflito negativo de competência; mandado de segurança; desistência homologada; prevenção inexistente (1)
+-  — CCCiv 5010124-97.2021.4.03.0000, 08/06/2021 · 
+
+## Honorários recursais em embargos de declaração sobre o teto do artigo 85, § 11, CPC (1)
+- Honorários recursais devem respeitar o teto legal, mas entre o mínimo já fixado e o máximo existe espaço para arbitramento judicial conforme os critérios do § 2º. Embargos acolhidos apenas para esclarecimento, sem efeito infringente. — ApCiv 0004152-53.2016.4.03.6130, 07/06/2021 · Parcialmente provido
+
+## Embargos de declaração intempestivos contra acórdão de apelação em execução fiscal (1)
+-  — ApCiv 0005957-59.2015.4.03.6103, 07/06/2021 · 
+
+## Embargos de declaração em ação rescisória; enquadramento jurídico pelo tribunal; Súmula 343 e controvérsia constitucional (1)
+- Os embargos de declaração são rejeitados quando inexistem os vícios apontados e a parte busca rediscutir o julgado. O tribunal pode enquadrar a narrativa fática no inciso de cabimento da rescisória, sem inovação da causa de pedir. Mudança posterior de interpretação não autoriza rescisória, nos termos da Súmula 343/STF.</tese>
+<parameter name="resultado">Embargos rejeitados — AR 5018143-29.2020.4.03.0000, 07/06/2021 ·  · Tema 322/STF, Tema 590/STF
+
+## Nulidade de julgamento por intimação eletrônica via PJe (1)
+- Havendo cadastro do advogado no PJe e concordância expressa com intimações pelo sistema, as comunicações eletrônicas são válidas e equivalem a intimação pessoal. Não há nulidade do julgamento quando as intimações seguiram essas regras. — ApCiv 0015830-77.2015.4.03.6105, 07/06/2021 · Embargos rejeitados
+
+## Embargos de declaração. Honorários advocatícios. Sucumbência recursal. Omissão inexistente (1)
+- Não há omissão quando o acórdão fixa expressamente os honorários, inclusive a majoração por sucumbência recursal, com os critérios legais. Alegação genérica de excesso, sem comprovação, não enseja embargos. Os temas suscitados consideram-se prequestionados. — ApCiv 5001938-33.2018.4.03.6130, 07/06/2021 · Embargos rejeitados
+
+## Embargos de declaração rejeitados; ação anulatória não substitui rescisória (1)
+-  — ApCiv 5011836-63.2018.4.03.6100, 07/06/2021 · 
+
+## Agravo interno contra acórdão colegiado, erro grosseiro, não conhecimento (1)
+- O agravo interno do artigo 1.021 do CPC cabe apenas contra decisão monocrática do relator, não contra acórdão colegiado. A interposição do recurso errado constitui erro grosseiro, o que impede a aplicação da fungibilidade recursal. — ApCiv 0003041-41.2018.4.03.6105, 07/06/2021 · Não conhecido
+
+## Desistência de apelação em ação para fornecimento de vacina contra COVID-19 (1)
+- A desistência do recurso pode ser homologada nos termos do artigo 998 do CPC, produzindo seus efeitos. Não há condenação em honorários em sede de desistência de recurso. — ApCiv 5002115-71.2020.4.03.6115, 07/06/2021 · Outro · Tema 530/STF
+
+## Honorários advocatícios fixados por equidade em favor de Fazenda vencedora; apelação monocrática (1)
+-  — ApCiv 5000798-40.2018.4.03.6137, 31/05/2021 · 
+
+## Tutela cautelar antecedente à apelação; perda de objeto após desistência (1)
+-  — TutCautAnt 5031799-53.2020.4.03.0000, 31/05/2021 · 
+
+## Remessa necessária em mandado de segurança sobre mora administrativa em aposentadoria (1)
+- Não cabe remessa necessária quando a decisão se funda em jurisprudência dominante e os parâmetros do artigo 932 do CPC. A mora administrativa em observar prazo legal viola a razoável duração do processo. — RemNecCiv 5005039-22.2020.4.03.6126, 31/05/2021 · Não conhecido
+
+## Apelação contra sentença que exclui litisconsorte ativo em mandado de segurança previdenciário (1)
+- A decisão que exclui litisconsorte, sem extinguir o processo por inteiro, não é sentença e é impugnável por agravo de instrumento. A interposição de apelação nesse caso é erro grosseiro, e não se aplica o princípio da fungibilidade. — ApCiv 5021847-83.2020.4.03.6100, 28/05/2021 · Não conhecido
+
+## Exceção de pré-executividade em execução de ressarcimento ao SUS com depósito integral prévio (1)
+- Não há prescrição quando o prazo quinquenal do Decreto-lei 20.910/1932 não transcorreu, pois não flui enquanto pendente recurso administrativo. Depósito integral e prévio à inscrição do débito, feito em ação que suspende a exigibilidade, impõe a extinção da execução; cabe honorários em exceção de pré-executividade julgada procedente com efeito terminativo.</tese>
+<parameter name="resultado">Parcialmente provido — AI 5020354-38.2020.4.03.0000, 27/05/2021 · 
+
+## Ação anulatória. Perda superveniente do objeto. Honorários por causalidade (1)
+- Nos casos de perda de objeto, os honorários são devidos por quem deu causa à instauração do processo. O valor deve ser proporcional e razoável, refletindo o trabalho desenvolvido e a duração do feito. — ApCiv 0005744-96.2014.4.03.6100, 27/05/2021 · Parcialmente provido
+
+## Execução de sentença de imposto de renda pessoa física pelo regime de competência (1)
+- Reconstituir declarações de ajuste anual é necessário para apurar o indébito quando a sentença determina o regime de competência. Não se trata de exigir retificação para alterar a forma de recebimento do indébito. — ApCiv 0002655-26.2010.4.03.6126, 27/05/2021 · Desprovido
+
+## Embargos de declaração contra decisão de sobrestamento por tema repetitivo do STJ (1)
+- Não há decisão surpresa quando se cumpre determinação do STJ de suspensão de processos sobre a controvérsia. A antecipação de tutela recursal exige gravame concreto, desmedido e de difícil reparação, o que não foi demonstrado. — ApCiv 5001239-98.2020.4.03.6121, 27/05/2021 · Embargos rejeitados · Tema 1.079/STJ
+
+## Competência para cumprimento individual de sentença coletiva (FUNDEF) (1)
+- Não havendo prevenção com a ação civil pública, a competência para o cumprimento individual segue o juízo que seria competente para ação individual do beneficiário. Agravo de instrumento desprovido por decisão monocrática, nos termos do artigo 932 do CPC. — AI 5005425-63.2021.4.03.0000, 27/05/2021 · Desprovido
+
+## Competência para cumprimento individual de sentença coletiva do FUNDEF (1)
+-  — AI 5007586-46.2021.4.03.0000, 27/05/2021 · 
+
+## Mandado de segurança, matrícula em disciplinas de adaptação, impetração intempestiva (1)
+- Não se conhece de agravo que deixa de impugnar o fundamento da decisão agravada. O aluno não comprovou recusa injustificada da instituição e procurou regularizar a situação após o prazo de matrícula. — AI 5010736-35.2021.4.03.0000, 27/05/2021 · Não conhecido
+
+## Agravo de instrumento contra decisão que não conheceu embargos de declaração de terceiro em mandado de segurança (1)
+- A decisão que julga embargos de declaração opostos à sentença tem natureza de sentença, sendo cabível apelação e não agravo de instrumento. Recurso inadequado não é conhecido.</tese>
+<parameter name="resultado">Não conhecido — AI 5009077-88.2021.4.03.0000, 27/05/2021 · 
+
+## Mandado de segurança. Concurso público CEF. Apelação intempestiva. Remessa necessária não cabível (1)
+- A sentença que denega mandado de segurança não está sujeita a reexame necessário. A apelação é intempestiva quando interposta após o prazo de 15 dias úteis contados da intimação regular pelo Diário Eletrônico.</tese>
+<parameter name="resultado">Não conhecido — RemNecCiv 5000819-76.2019.4.03.6138, 27/05/2021 · 
+
+## Remessa necessária em mandado de segurança; reconhecimento administrativo do direito (1)
+- Não cabe remessa necessária quando a autoridade impetrada reconhece na via administrativa o direito pleiteado, nos termos do artigo 496, § 4º, IV, do CPC. Não se conhece da remessa oficial nessa hipótese. — RemNecCiv 5004781-90.2020.4.03.6100, 27/05/2021 · Não conhecido
+
+## Agravo de instrumento contra liminar prejudicado por sentença superveniente em mandado de segurança coletivo (1)
+- A sentença superveniente substitui a decisão liminar na íntegra, pois tem conteúdo cognitivo mais amplo. Com isso, o agravo interposto contra a liminar fica prejudicado por perda de objeto.</tese>
+<parameter name="resultado">Prejudicado — AI 5030759-36.2020.4.03.0000, 27/05/2021 · 
+
+## Agravo de instrumento prejudicado por perda de interesse após concessão de tutela na origem (1)
+- Havendo reconsideração da decisão agravada pelo juízo de origem, que defere a medida pleiteada, há perda superveniente de interesse recursal. O agravo é julgado prejudicado, nos termos do artigo 932, III, do CPC. — AI 5008430-93.2021.4.03.0000, 13/05/2021 · Prejudicado
+
+## Homologação de transação em apelação cível; extinção do processo com resolução do mérito (1)
+- Celebrada transação por partes devidamente representadas, ela é homologada e o processo é extinto com resolução do mérito, nos termos do artigo 487, III, b, do CPC. O recurso interposto fica prejudicado. — ApCiv 0009516-09.2010.4.03.6100, 10/05/2021 · Prejudicado
+
+## Ação popular extinta sem mérito por perda de objeto; remessa necessária não conhecida (1)
+- A anulação, cassação, revogação ou expiração, na esfera administrativa, do ato impugnado em ação popular leva à perda do objeto. Com base no artigo 932 do CPC, o relator pode decidir monocraticamente, não conhecendo da remessa necessária. — RemNecCiv 0001715-12.2015.4.03.6118, 10/05/2021 · Não conhecido
+
+## Renúncia de patronos sem constituição de novo advogado (1)
+- Dispensável a intimação pessoal da parte para nova constituição de patrono quando comprovada a ciência da renúncia. Cabe à parte demonstrar interesse em nomear novo procurador, pois os pressupostos processuais devem ser mantidos durante todo o trâmite. — ApCiv 5005784-74.2020.4.03.6102, 07/05/2021 · Desprovido
+
+## Embargos de terceiro; penhora de imóvel indivisível do casal; meação (1)
+-  — ApCiv 5382724-53.2020.4.03.9999, 07/05/2021 · 
+
+## Embargos à execução de sentença; honorários de sucumbência recíproca; impugnação genérica; pedido de juntada de documentos (1)
+-  — ApCiv 0024704-03.2014.4.03.6100, 07/05/2021 · 
+
+## Honorários de sucumbência por equidade e majoração de verba irrisória (1)
+-  — ApCiv 0002886-53.2015.4.03.6134, 07/05/2021 · 
+
+## Majoração de honorários por equidade após extinção de execução fiscal (1)
+- A equidade deve ser aplicada para afastar honorários irrisórios ou excessivos, observados os critérios do artigo 85, § 2º, do CPC. Honorários irrisórios em sentença devem ser majorados para remuneração condigna e proporcional.</tese>
+<parameter name="resultado">Parcialmente provido — ApCiv 5010010-50.2019.4.03.6105, 07/05/2021 · 
+
+## Execução fiscal extinta por distrato social; efeitos suspensos até julgamento de recurso especial sobre redirecionamento (1)
+- Enquanto pendente recurso especial sobre a regularidade do distrato e o redirecionamento, a sentença de extinção não subsiste. Os efeitos da extinção ficam suspensos até a decisão da Corte Superior, sem impedir o prosseguimento da execução se for reconhecida a irregularidade do distrato.</tese>
+<parameter name="resultado">Parcialmente provido — ApCiv 0060161-15.2012.4.03.6182, 07/05/2021 · 
+
+## Embargos de declaração rejeitados; compensação de parcelamento PERT com precatório cedido por terceiro (1)
+- Embargos de declaração não servem para rediscutir o mérito quando o acórdão enfrentou expressamente a questão e não há omissão, contradição ou obscuridade. A alegação de error in judicando deve ser veiculada em recurso próprio. — ApCiv 5002342-27.2017.4.03.6128, 07/05/2021 · Embargos rejeitados
+
+## Inversão do ônus da prova, intempestividade e gratuidade de justiça (1)
+- Pedido de reconsideração não interrompe o prazo de agravo de instrumento. A declaração de hipossuficiência tem presunção relativa e pode ser afastada pela prova dos autos. — AI 5025657-33.2020.4.03.0000, 07/05/2021 · Parcialmente provido
+
+## Embargos de declaração rejeitados; rediscussão do mérito; honorários por equidade (1)
+- Embargos de declaração não servem para rediscutir o julgado. Não há omissão quando o acórdão enfrenta a equidade e os critérios do § 2º do artigo 85 do CPC, ainda que a parte cite precedentes divergentes. — ApCiv 5005134-76.2019.4.03.6000, 07/05/2021 · Embargos rejeitados
