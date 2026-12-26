@@ -1,6 +1,10 @@
 # Ementário · Saúde
 
-Gerado do índice dos julgados do Relator (121 julgados, 121 assuntos). Teses resumidas pelo modelo a partir da ementa: conferir no inteiro teor antes de citar.
+Gerado do índice dos julgados do Relator (140 julgados, 139 assuntos). Teses resumidas pelo modelo a partir da ementa: conferir no inteiro teor antes de citar.
+
+## Fornecimento de medicamento autoinjetável (Epipen) com princípio ativo já fornecido pelo SUS em ampolas (2)
+-  — ApCiv 5000162-11.2020.4.03.6103, 07/06/2021 ·  · Tema 106/STJ
+- A condenação ao fornecimento de medicamento fora da lista do SUS exige prova cumulativa de hipossuficiência, imprescindibilidade e ineficiência do tratamento oferecido pelo sistema público. Não comprovada a ineficiência da forma disponibilizada em ampolas, o pedido não se acolhe. — ApCiv 5000162-11.2020.4.03.6103, 23/04/2021 · Desprovido
 
 ## Atraso na entrega de imóvel do Minha Casa Minha Vida-Entidades; lucros cessantes e dano moral (1)
 - Dificuldades na execução da obra constituem fortuito interno e não excluem a responsabilidade pelo descumprimento do prazo de entrega. O prejuízo do adquirente é presumido e atraso considerável em moradia de baixa renda gera dano moral indenizável. — ApCiv 5000908-68.2023.4.03.6006, 07/12/2026 · Parcialmente provido · Tema 996/STJ, Tema 971/STJ
@@ -374,9 +378,6 @@ Gerado do índice dos julgados do Relator (121 julgados, 121 assuntos). Teses re
 ## Embargos de declaração rejeitados. Ressarcimento ao SUS por operadora de plano de saúde. Perícia contábil indeferida (1)
 - Embargos de declaração não se prestam a rediscutir a causa por error in judicando. Cabe à parte produzir prova documental do fato constitutivo alegado, e a perícia contábil não substitui essa prova. — ApCiv 5001799-40.2019.4.03.6100, 07/06/2021 · Embargos rejeitados
 
-## Fornecimento de medicamento autoinjetável (Epipen) com princípio ativo já fornecido pelo SUS em ampolas (1)
--  — ApCiv 5000162-11.2020.4.03.6103, 07/06/2021 ·  · Tema 106/STJ
-
 ## Embargos de declaração rejeitados. Fornecimento de medicamento Spinraza fora da faixa etária estudada (1)
 - Embargos de declaração são rejeitados quando não há omissão, contradição ou obscuridade e a parte busca rediscutir o mérito. Fornecimento de medicamento exige comprovação de imprescindibilidade, incapacidade financeira e registro na Anvisa; ausente a eficácia comprovada para a faixa etária, o pedido é negado.</tese>
 <parameter name="resultado">Embargos rejeitados — ApCiv 5022062-30.2018.4.03.6100, 07/06/2021 ·  · Tema 106/STJ
@@ -402,3 +403,60 @@ Gerado do índice dos julgados do Relator (121 julgados, 121 assuntos). Teses re
 
 ## Fornecimento de medicamento; sequestro de verbas de precatórios cancelados; perda de objeto (1)
 -  — AI 5026394-36.2020.4.03.0000, 07/05/2021 · 
+
+## Unidade básica de saúde com dispensário de medicamentos sem profissional farmacêutico (1)
+-  — ApelRemNec 5005880-66.2018.4.03.6100, 23/04/2021 · Embargos rejeitados
+
+## Multa administrativa da ANS por negativa de cobertura; embargos à execução fiscal (1)
+- Não há inconstitucionalidade na MP 2.177-44/2001 nem violação à legalidade na tipificação da infração. Não ocorrem prescrição quinquenal ou intercorrente, nem reparação voluntária eficaz. Encargos moratórios são devidos desde o vencimento. O encargo de 20% substitui a condenação em honorários nos embargos à execução fiscal. Sentença ultra petita foi afastada no ponto da CDA não pedida.</tese>
+<parameter name="resultado">Provido — ApCiv 0007296-08.2014.4.03.6000, 23/04/2021 ·  · Tema 969/STJ
+
+## Home care para paciente com necessidade de ventilação mecânica (1)
+-  — AI 5022203-45.2020.4.03.0000, 23/04/2021 ·  · Tema 106/STJ
+
+## Prioridade a produtos importados para tratamento de saúde; desistência da ação originária (1)
+- Havendo desistência da ação na primeira instância, com pedido de extinção sem exame de mérito, fica prejudicado o agravo de instrumento por perda superveniente de interesse recursal. — AI 5031051-21.2020.4.03.0000, 07/04/2021 · Prejudicado
+
+## Responsável técnico farmacêutico em dispensário de medicamentos de hospital (1)
+-  — ApelRemNec 5002160-73.2018.4.03.6106, 30/03/2021 · 
+
+## Ressarcimento ao SUS por operadora de plano de saúde (1)
+-  — ApCiv 5001799-40.2019.4.03.6100, 04/03/2021 ·  · Tema 345/STF
+
+## Fornecimento de medicamento Lemtrada (alemtuzumabe) a hipossuficiente com laudo pericial favorável (1)
+- Presentes a necessidade atestada por laudo, a incapacidade financeira e o registro na Anvisa, o Poder Público deve fornecer o medicamento, sem que limites orçamentários impeçam a efetivação do direito à saúde. A multa diária deve ser proporcional, e o fornecimento pode ser rediscutido na fase de cumprimento. — ApelRemNec 0021601-17.2016.4.03.6100, 04/03/2021 · Desprovido · Tema 106/STJ
+
+## Fornecimento de medicamento Spinraza sem eficácia comprovada para a faixa etária (1)
+- Não há obrigação de fornecimento quando não há evidência robusta de benefício do medicamento para a faixa etária do paciente, mesmo com registro na Anvisa e hipossuficiência. Tratamento experimental não pode ser custeado com verba pública. — ApCiv 5022062-30.2018.4.03.6100, 04/03/2021 · Desprovido · Tema 106/STJ
+
+## Ressarcimento ao SUS por operadora de plano de saúde em embargos à execução fiscal (1)
+- O ressarcimento ao SUS é devido independentemente da modalidade contratada, pois decorre do atendimento a beneficiários de planos privados com recursos públicos. A cobrança segue o prazo quinquenal do Decreto 20.910/1932, e a Lei 9.873/1999 não se aplica. A CDA é válida ao indicar o artigo 32 da Lei 9.656/1998 como fundamento.</tese>
+<parameter name="resultado">Parcialmente provido — ApCiv 0007914-68.2015.4.03.6112, 22/02/2021 ·  · Tema 345/STF
+
+## Operadora de plano de saúde. Recusa de cobertura com diretriz de utilização. Multa da ANS (1)
+- A operadora deve instaurar junta médica ou solicitar ao médico justificativas quando há pedido médico para procedimento com diretriz de utilização. Indeferir a cobertura de imediato configura infração administrativa. Não há cerceamento de defesa quando a parte exerceu sua defesa com clareza. — ApCiv 5002895-84.2019.4.03.6102, 05/02/2021 · Desprovido
+
+## Multa ANS por recusa de inclusão de menor sob guarda como dependente (1)
+-  — ApCiv 5003971-16.2019.4.03.6112, 03/02/2021 · 
+
+## Multa ANS por negativa de cobertura; embargos à execução fiscal improcedentes (1)
+- Não há cerceamento de defesa nem nulidade por demora do processo administrativo sem prejuízo demonstrado. A negativa de cobertura de procedimento do rol obrigatório, sob alegação de doença preexistente sem motivação legítima, justifica a multa. A Resolução RDC 124/2006 tem respaldo na Lei 9.656/1998. Os encargos moratórios incidem desde o vencimento, e não há honorários na execução fiscal além do encargo do Decreto-lei 1.025/1969. — ApCiv 0004895-41.2016.4.03.6105, 03/02/2021 · Parcialmente provido
+
+## Multa da ANS por falta de junta médica em negativa de cobertura de material cirúrgico (1)
+- Havendo divergência médica sobre a necessidade de material para o procedimento, a operadora deve instaurar junta médica, e não negar a cobertura de pronto. A autuação é legal, pois a conduta está prevista como infração e a multa observou os parâmetros legais. — ApCiv 5017485-72.2019.4.03.6100, 03/02/2021 · Desprovido
+
+## Multa da ANS por infração; substituição por advertência (1)
+-  — ApCiv 5003265-31.2017.4.03.6103, 03/02/2021 · Provido
+
+## Anulatória de auto de infração da ANS por recusa de cobertura odontológica (1)
+-  — ApCiv 5009789-82.2019.4.03.6100, 03/02/2021 · 
+
+## Ressarcimento ao SUS por operadora de plano de saúde em autogestão (1)
+-  — ApCiv 5003654-67.2019.4.03.6128, 03/02/2021 ·  · Tema 345/STF
+
+## Honorários por causalidade em ação de cirurgia pelo SUS (1)
+- Havendo demora injustificável do Poder Público na cirurgia indicada, a parte ré dá causa à ação e responde por honorários, inclusive solidariamente entre os entes. O valor fixado em primeira instância foi mantido e majorado em grau recursal. — ApCiv 0001367-06.2016.4.03.6135, 03/02/2021 · Desprovido
+
+## Propaganda de medicamento sob prescrição e controle especial em bloco de anotações (1)
+- A propaganda de medicamento sujeito à prescrição e controle especial deve ter caráter técnico, com linguagem compreensível apenas por profissionais de saúde. A ANVISA tem competência normativa para regular a publicidade, e a autuação é presumidamente válida quando o sancionado não prova ilegalidade.</tese>
+<parameter name="resultado">Desprovido — ApCiv 5001872-17.2016.4.03.6100, 18/01/2021 · 

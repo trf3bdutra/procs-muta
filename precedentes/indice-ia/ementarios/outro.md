@@ -1,6 +1,6 @@
 # Ementário · Outro
 
-Gerado do índice dos julgados do Relator (124 julgados, 94 assuntos). Teses resumidas pelo modelo a partir da ementa: conferir no inteiro teor antes de citar.
+Gerado do índice dos julgados do Relator (134 julgados, 104 assuntos). Teses resumidas pelo modelo a partir da ementa: conferir no inteiro teor antes de citar.
 
 ## Homologação de acordo entre CEF e parte autora (11)
 - Homologada a transação proposta pela CEF e aceita pela parte autora, com resolução do mérito. Pagamento em 15 dias úteis a contar da homologação. Recurso prejudicado. — ApCiv 0006652-69.2009.4.03.6120, 06/11/2023 · Prejudicado
@@ -331,3 +331,37 @@ Gerado do índice dos julgados do Relator (124 julgados, 94 assuntos). Teses res
 
 ## Autorização de residência sem atestado de antecedentes do país de origem (1)
 - Em pedidos de autorização de residência de solicitante de refúgio oriundo de país em crise humanitária, admite-se mitigar a exigência de atestado de antecedentes do país de origem. A rigidez procedimental deve ceder à regularização migratória, que interessa à própria Administração. — ApelRemNec 5030750-78.2018.4.03.6100, 22/06/2021 · Desprovido
+
+## Apelação cível julgada em 26/04/2021 (1)
+- <UNKNOWN> — ApCiv 0005324-59.2017.4.03.6109, 26/04/2021 · Outro
+
+## PASEP. correção monetária e juros. prescrição quinquenal. ilegitimidade passiva do Banco do Brasil (1)
+- Cessados os depósitos individuais do PASEP em 1988, prescreve em cinco anos a pretensão de correção e juros, contada da última creditação pleiteada. A União é a única legítima para responder por ações dessa espécie, afastando-se os agentes administradores. — ApCiv 5014091-57.2019.4.03.6100, 04/03/2021 · Desprovido
+
+## PASEP. prescrição quinquenal. correção monetária e juros. saques indevidos. ilegitimidade passiva do Banco do Brasil (1)
+- A pretensão de correção e juros sobre contas do PASEP prescreve em cinco anos, a contar da última creditação devida. Cessados os depósitos individuais em 1988, a ação ajuizada em 2018 está prescrita. A União é a parte legitimada para responder por ações sobre o fundo. — ApCiv 5001945-52.2018.4.03.6121, 04/03/2021 · Desprovido
+
+## Agravo de instrumento; lavratura de acórdão dispensada por questão de ordem (1)
+- Dispensada a lavratura de acórdão e a elaboração de ementa, nos termos do voto proferido em questão de ordem. O texto não traz fundamentação de mérito. — AI 5028861-22.2019.4.03.0000, 03/02/2021 · Outro
+
+## Opção pela nacionalidade brasileira; ausência de prova de residência no Brasil (1)
+- A residência no Brasil é condição essencial para deferir a opção pela nacionalidade brasileira de nascido no estrangeiro filho de brasileiro, quando não há registro em repartição brasileira. Sem prova dessa residência, o pedido não pode ser deferido.</tese>
+<parameter name="resultado">Provido — ApCiv 5002151-95.2019.4.03.6100, 03/02/2021 · 
+
+## Agravo de instrumento. Acórdão sem ementa por questão de ordem (1)
+- Dispensada a lavratura de acórdão e de ementa, nos termos do voto proferido em questão de ordem. O texto recebido não traz fundamentação de mérito. — AI 5015816-48.2019.4.03.0000, 03/02/2021 · Outro
+
+## Reconhecimento de nacionalidade estrangeira pelo Brasil; dupla cidadania (1)
+- Não cabe ao Brasil, pela via judicial ou administrativa, reconhecer nacionalidade estrangeira. O pedido é juridicamente impossível, pois a cidadania estrangeira deve ser pleiteada perante o próprio Estado estrangeiro, e não há extinção por falta de exaurimento da via administrativa.</tese>
+<parameter name="resultado">Desprovido — ApCiv 5002408-23.2019.4.03.6100, 03/02/2021 · 
+
+## Regularização migratória de nacional do Haiti reconhecido como refugiado; dispensa de passaporte e antecedentes (1)
+- A desistência do recurso independe de homologação e não extingue, por si, o processo, que subsiste para apreciação da remessa oficial. Para estrangeiro refugiado, dispensa-se passaporte válido ou certidão de antecedentes do país de origem, bastando comprovar a identidade civil por outros meios.</tese>
+<parameter name="resultado">Desprovido — ApCiv 5021093-78.2019.4.03.6100, 03/02/2021 · 
+
+## Matrícula extemporânea em curso de Medicina após quitação de mensalidades (1)
+- A negativa de matrícula não decorreu apenas de pendências financeiras já quitadas, mas do não cumprimento de disciplinas da grade curricular. Impetração após o prazo de 120 dias do mandado de segurança impede a apreciação da questão. Remessa necessária desprovida. — RemNecCiv 5010170-75.2019.4.03.6105, 18/01/2021 · Desprovido
+
+## Matrícula em ensino superior barrada por inadimplência de disciplinas não cobertas pelo FIES (1)
+- Embora a instituição possa obstar a renovação de matrícula de inadimplentes, não pode fazê-lo quando a dívida decorre de inclusão de disciplinas feita por ela mesma sem ciência prévia do aluno e sem demonstração de pré-requisito. Prevalece o direito à educação, assegurada a matrícula no semestre adequado.</tese>
+<parameter name="resultado">Desprovido — RemNecCiv 5013705-27.2019.4.03.6100, 18/01/2021 · 

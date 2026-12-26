@@ -1,6 +1,6 @@
 # Ementário · FGTS
 
-Gerado do índice dos julgados do Relator (128 julgados, 101 assuntos). Teses resumidas pelo modelo a partir da ementa: conferir no inteiro teor antes de citar.
+Gerado do índice dos julgados do Relator (129 julgados, 102 assuntos). Teses resumidas pelo modelo a partir da ementa: conferir no inteiro teor antes de citar.
 
 ## Homologação de acordo sobre expurgos inflacionários da poupança (13)
 - Havendo acordo comprovado pela CEF e ausência de oposição da parte autora, a transação é homologada e resolve o mérito, com prejudicados os recursos. Os autos retornam ao juízo de origem para cumprimento do acordo. — ApCiv 0001338-29.2010.4.03.6114, 27/02/2024 · Prejudicado
@@ -355,3 +355,6 @@ Gerado do índice dos julgados do Relator (128 julgados, 101 assuntos). Teses re
 
 ## Expurgos inflacionários; acordo homologado com uma coautora (1)
 -  — ApCiv 0008482-31.2008.4.03.6112, 24/03/2022 · 
+
+## PIS/PASEP: prescrição quinquenal, correção de depósitos e alegado saque indevido (1)
+- A pretensão de correção das contas de PIS/PASEP prescreve em cinco anos, contados da data do último crédito pleiteado. Sem prova de movimentação indevida, não há dano indenizável. — ApCiv 5002022-30.2020.4.03.6141, 23/04/2021 · Desprovido

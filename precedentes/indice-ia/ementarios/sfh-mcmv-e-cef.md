@@ -1,6 +1,6 @@
 # Ementário · SFH, MCMV e CEF
 
-Gerado do índice dos julgados do Relator (786 julgados, 460 assuntos). Teses resumidas pelo modelo a partir da ementa: conferir no inteiro teor antes de citar.
+Gerado do índice dos julgados do Relator (788 julgados, 461 assuntos). Teses resumidas pelo modelo a partir da ementa: conferir no inteiro teor antes de citar.
 
 ## Homologação de transação em apelação cível; extinção com resolução do mérito (31)
 - Celebrada transação quanto ao objeto da ação, ela é homologada e o processo é extinto com resolução do mérito, nos termos do artigo 487, III, b, do CPC. O recurso fica prejudicado. — ApCiv 0000825-77.2009.4.03.6120, 23/03/2023 · Prejudicado
@@ -618,6 +618,10 @@ Gerado do índice dos julgados do Relator (786 julgados, 460 assuntos). Teses re
 ## Homologação de transação em apelação cível com CEF (2)
 - Celebrada transação quanto ao objeto da ação, o processo é extinto com resolução do mérito, nos termos do art. 487, III, b, do CPC, com prejuízo do recurso. — ApCiv 0002043-42.2010.4.03.6109, 10/05/2022 · Prejudicado
 - Celebrada transação entre as partes quanto ao objeto da ação, homologa-se o acordo e extingue-se o processo com resolução do mérito, nos termos do artigo 487, III, b, do CPC, prejudicado o recurso. — ApCiv 0000971-54.2009.4.03.6109, 06/05/2022 · Prejudicado
+
+## Homologação de transação em apelação cível; extinção do processo com resolução do mérito (2)
+- Celebrada transação quanto ao objeto da ação, ela é homologada e o processo é extinto com resolução do mérito, nos termos do art. 487, III, b, do CPC. O recurso fica prejudicado. — ApCiv 0007958-68.2007.4.03.6112, 06/05/2022 · Prejudicado
+- Celebrada transação pelas partes, com poderes para tanto, ela é homologada e o processo é extinto com resolução do mérito, nos termos do art. 487, III, b, do CPC. O recurso fica prejudicado. — ApCiv 0007625-50.2010.4.03.6100, 05/05/2021 · Prejudicado
 
 ## Homologação de transação entre CEF e autora em apelação (2)
 - Transação celebrada pelas partes, com poderes para tanto, pôs fim à controvérsia. Homologado o acordo, o processo é extinto com resolução do mérito e o recurso fica prejudicado. — ApCiv 0012133-80.2008.4.03.6109, 15/09/2021 · Prejudicado
@@ -1748,9 +1752,6 @@ Gerado do índice dos julgados do Relator (786 julgados, 460 assuntos). Teses re
 ## Homologação de transação entre CEF e parte autora; extinção com resolução de mérito (1)
 - Celebrada transação entre as partes quanto ao objeto da ação, ela é homologada e o processo é extinto com resolução do mérito, nos termos do art. 487, III, b, do CPC. O recurso fica prejudicado. — ApCiv 0003277-05.2009.4.03.6106, 10/05/2022 · Prejudicado
 
-## Homologação de transação em apelação cível; extinção do processo com resolução do mérito (1)
-- Celebrada transação quanto ao objeto da ação, ela é homologada e o processo é extinto com resolução do mérito, nos termos do art. 487, III, b, do CPC. O recurso fica prejudicado. — ApCiv 0007958-68.2007.4.03.6112, 06/05/2022 · Prejudicado
-
 ## Transação homologada em apelação; extinção com resolução do mérito (1)
 - Celebrada transação quanto ao objeto da ação, o acordo é homologado e o processo extinto com resolução do mérito, nos termos do artigo 487, III, b, do CPC. O recurso fica prejudicado. — ApCiv 0002075-88.2008.4.03.6118, 05/05/2022 · Prejudicado
 
@@ -1805,3 +1806,6 @@ Gerado do índice dos julgados do Relator (786 julgados, 460 assuntos). Teses re
 
 ## Homologação de acordo em apelação cível; extinção com resolução do mérito (1)
 - Havendo concordância expressa da parte autora com proposta de acordo formulada pela CEF no Gabinete da Conciliação, e poderes para transigir, a transação é homologada. Processo extinto com resolução do mérito, com recurso prejudicado. — ApCiv 0006557-75.2009.4.03.6108, 12/05/2021 · Prejudicado
+
+## Homologação de transação entre CEF e parte; extinção com resolução do mérito (1)
+- Celebrada transação quanto ao objeto da ação, ela é homologada e o processo é extinto com resolução do mérito, ficando prejudicado o recurso. — ApCiv 0017168-12.2008.4.03.6112, 19/03/2021 · Prejudicado

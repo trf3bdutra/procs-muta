@@ -1,11 +1,22 @@
 # Ementário · Aduaneiro
 
-Gerado do índice dos julgados do Relator (141 julgados, 140 assuntos). Teses resumidas pelo modelo a partir da ementa: conferir no inteiro teor antes de citar.
+Gerado do índice dos julgados do Relator (188 julgados, 185 assuntos). Teses resumidas pelo modelo a partir da ementa: conferir no inteiro teor antes de citar.
 
 ## Perdimento de veículo transportador de mercadorias estrangeiras sem entrada regular; proprietário não condutor (2)
 - A pena de perdimento do veículo exige avaliação de aspectos objetivos e subjetivos, como boa-fé, reincidência e proporcionalidade. O proprietário responde se concorreu, ao menos com culpa, para a infração, e a desproporção de valores não é fator único para afastar o perdimento.</tese>
 <parameter name="resultado">Desprovido — ApCiv 5005031-30.2023.4.03.6000, 09/06/2026 · 
 - O proprietário que não comprova boa-fé responde pelo perdimento do veículo se concorreu, ao menos com culpa, para a infração do condutor. Não basta alegar desconhecimento sem prova mínima, e a pena observa a proporcionalidade entre o valor do veículo e o das mercadorias. — ApCiv 0003203-16.2016.4.03.6005, 09/06/2026 · Desprovido
+
+## Perdimento de veículo transportador por importação irregular; boa-fé do proprietário afastada (2)
+- A pena de perdimento do veículo depende da análise das circunstâncias do caso, incluindo a boa-fé do responsável pelo veículo, o valor do bem frente às mercadorias, a reincidência e a proporcionalidade. Havendo incongruência de versões e prova de má-fé, a sanção é legítima. Embargos de declaração que apenas rediscutem o mérito são rejeitados.</tese>
+<parameter name="resultado">Embargos rejeitados — ApCiv 5001092-66.2019.4.03.6005, 23/04/2021 · 
+- A pena de perdimento de veículo depende da análise das circunstâncias do caso, como a boa-fé do responsável, o valor do veículo frente à mercadoria, a reincidência e a proporcionalidade. No caso, a boa-fé da proprietária foi afastada, e o perdimento foi mantido. — ApCiv 5000874-04.2020.4.03.6005, 04/03/2021 · Desprovido
+
+## Taxa de utilização do SISCOMEX; majoração pela Portaria MF 257/2011; compensação (2)
+- A majoração da taxa do SISCOMEX por portaria ofende a legalidade tributária, pois a lei delegadora não fixou balizas. Reconhece-se apenas a atualização dos valores em percentual não superior aos índices oficiais de correção monetária. A compensação segue os artigos 168 e 170-A do CTN, com incidência exclusiva da Taxa SELIC.</tese>
+<parameter name="resultado">Parcialmente provido — RemNecCiv 5010611-56.2019.4.03.6105, 04/03/2021 ·  · Tema 1.075/STF
+- A majoração da taxa do SISCOMEX por portaria, sem balizas legais, é inexigível por ofensa à legalidade tributária, admitindo-se apenas atualização até os índices oficiais de correção monetária. A compensação segue os critérios de prescrição quinquenal, trânsito em julgado e incidência exclusiva da Taxa SELIC, observado o regime vigente ao ajuizamento da ação.</tese>
+<parameter name="resultado">Desprovido — ApelRemNec 5003784-50.2020.4.03.6119, 22/02/2021 ·  · Tema 1.075/STF
 
 ## Perdimento de veículo transportador com reserva de domínio; ausência de culpa do proprietário; conversão em indenização (1)
 -  — ApCiv 5000867-10.2023.4.03.6004, 07/12/2026 · 
@@ -456,3 +467,145 @@ Gerado do índice dos julgados do Relator (141 julgados, 140 assuntos). Teses re
 
 ## Mandado de segurança contra apreensão de numerário ingressado irregularmente no país (1)
 - A via do mandado de segurança não se presta quando a análise exige dilação probatória e a narrativa da inicial não demonstra violação de direito líquido e certo. Extinção sem resolução do mérito por inadequação da via é mais favorável que a denegação de mérito. — ApCiv 5000806-51.2020.4.03.6006, 07/05/2021 · Desprovido
+
+## Taxa de utilização do Siscomex; compensação de indébito; inviabilidade de repetição administrativa (1)
+- Admite-se apenas o direito à compensação do indébito fiscal. A repetição é inviável, pois a via mandamental não comporta liquidação de sentença, expedição de precatório e embargos à execução. — ApelRemNec 5010420-66.2019.4.03.6119, 30/04/2021 · Embargos rejeitados
+
+## Taxa SISCOMEX; majoração pela Portaria MF 257/2011; correção monetária (1)
+- A majoração da Taxa SISCOMEX por portaria ofende a legalidade tributária. Admite-se apenas a atualização do valor por índice oficial de correção monetária. — ApCiv 5005061-49.2020.4.03.6104, 29/04/2021 · Parcialmente provido
+
+## Embargos de declaração rejeitados em mandado de segurança sobre caução para liberação de mercadoria (1)
+- A exigência de garantia no montante dos tributos e multas da importação, para liberação de mercadoria, tem respaldo nos artigos 51, §§ 1º e 2º, do DL 37/1966 e 571 do Regulamento Aduaneiro. Embargos de declaração não servem para rediscutir o mérito, e inexistem omissão, contradição ou obscuridade.</tese>
+<parameter name="resultado">Embargos rejeitados — ApCiv 5007468-11.2018.4.03.6100, 23/04/2021 ·  · Tema 1.042/STF
+
+## Perdimento de veículo por contrabando; locação; boa-fé do proprietário; restituição (1)
+-  — ApCiv 0010819-91.2015.4.03.6000, 23/04/2021 · 
+
+## Importação de medicamento por remessa expressa para uso próprio de pessoa física (1)
+- Irregularidade formal na importação não autoriza a retenção de medicamento para uso urgente de pessoa física em tratamento de doença grave, quando não há indício de fraude ou burla ao controle aduaneiro. A aquisição para uso próprio foi comprovada nos autos. — RemNecCiv 5013029-64.2019.4.03.6105, 23/04/2021 · Desprovido
+
+## Taxa de utilização do SISCOMEX; majoração pela Portaria MF 257/2011; limite do INPC (1)
+- A majoração excessiva de taxa fixada em ato infralegal, por delegação defeituosa, não invalida o tributo. O Executivo pode apenas atualizar os valores por índice oficial de correção monetária, como o INPC. O indébito fiscal não pode ser restituído apenas pela via administrativa, devendo observar a regra do precatório.</tese>
+<parameter name="resultado">Parcialmente provido — ApelRemNec 5014400-63.2019.4.03.6105, 23/04/2021 ·  · Tema 1.085/STF, Tema 831/STF
+
+## Importação de medicamento com lacres violados; liminar em mandado de segurança (1)
+- A vedação de importação de produto com embalagem primária ou secundária violada, prevista na RDC 81/2008, não é afastada em juízo liminar quando a extração dos lacres torna concreto o risco sanitário. Não há ilegalidade flagrante na conduta da autoridade sanitária. — AI 5025261-56.2020.4.03.0000, 23/04/2021 · Acórdão mantido
+
+## Perdimento de veículo locado; boa-fé da locadora; indenização pelo equivalente (1)
+- A locadora de boa-fé não responde por infração aduaneira cometida exclusivamente por terceiro locatário, pois não há responsabilidade objetiva sem amparo legal. Destinado o veículo à hasta pública, cabe indenização pelo equivalente, com base na avaliação do auto de infração, corrigida desde a apreensão.</tese>
+<parameter name="resultado">Desprovido — ApCiv 5000608-51.2019.4.03.6005, 23/04/2021 · 
+
+## Perdimento de veículo locado por terceiro; boa-fé da locadora (1)
+-  — ApCiv 5000805-06.2019.4.03.6005, 23/04/2021 · 
+
+## Procedimento especial de fiscalização aduaneira por subfaturamento e falsidade ideológica; retenção da DI e interrupção do despacho (1)
+- Em caso de subfaturamento, a pena de perdimento é inviável e cabe multa. Ainda assim, é legítima a submissão da DI ao canal vermelho e a interrupção do despacho até a análise física e documental, sem incidência da Súmula 323/STF.</tese>
+<parameter name="resultado">Embargos rejeitados — ApCiv 5016359-84.2019.4.03.6100, 23/04/2021 · 
+
+## Retenção de mercadorias em canal vermelho; exigências no Siscomex; liberação mediante garantia (1)
+- Não há excesso de prazo na retenção quando as exigências documentais são formuladas no canal vermelho e o importador demora a apresentá-las. A instauração de procedimento especial de fiscalização admite a liberação da mercadoria mediante prestação de garantia. — ApelRemNec 5000926-46.2020.4.03.6119, 23/04/2021 · Desprovido
+
+## Embargos de declaração rejeitados; suspensão de tributos aduaneiros na pandemia (1)
+- Não há direito líquido e certo à postergação de tributos aduaneiros sem lei específica. O pagamento deve preceder o desembaraço aduaneiro, e a compensação depende de previsão legal, vedada para débitos de importação pelo artigo 74, § 3º, II, da Lei 9.430/1996.</tese>
+<parameter name="resultado">Embargos rejeitados — ApCiv 5002176-62.2020.4.03.6104, 23/04/2021 · 
+
+## Taxa Siscomex; embargos de declaração rejeitados; compensação e restituição de indébito (1)
+- Embargos de declaração não se prestam a rediscutir o mérito por suposto error in judicando. Os critérios de compensação de indébito fiscal reconhecido judicialmente foram expressamente fixados no acórdão, sem omissão a sanar. — ApCiv 5003889-42.2020.4.03.6114, 23/04/2021 · Embargos rejeitados · Tema 831/STF
+
+## Retenção e interrupção do despacho aduaneiro para reclassificação tarifária; liberação mediante caução (1)
+- O controle aduaneiro regular, com interrupção do despacho para pagamento ou caucionamento do crédito, é constitucional e tem lastro legal expresso. A existência de previsão legal afasta a aplicação da Súmula 323/STF. — ApCiv 5000244-91.2020.4.03.6119, 23/04/2021 · Desprovido · Tema 1.042/STF
+
+## Siscomex. Reenquadramento RADAR. Revisão de estimativas. Irretroatividade. Apelação não conhecida (1)
+- Apelação não conhecida por ausência de impugnação específica do capítulo da sentença que deferiu o pedido subsidiário de não retroação. As razões recursais estão dissociadas da sentença. — ApelRemNec 5003205-96.2019.4.03.6100, 23/04/2021 · Não conhecido
+
+## Reimportação de bem enviado ao exterior para reparo; divergência de valores declarados; retenção indevida (1)
+- Produto já nacionalizado, enviado ao exterior para reparo, não gera fato gerador de imposto de importação na reentrada. Valor declarado em montante inferior ao de mercado configura subfaturamento sujeito a multa, não a perdimento, de modo que o bem deve ser liberado. — ApelRemNec 5002508-60.2019.4.03.6105, 23/04/2021 · Desprovido
+
+## Taxa Siscomex; majoração por portaria; ilegalidade; restituição e compensação (1)
+-  — ApCiv 5001574-83.2020.4.03.6100, 19/04/2021 · 
+
+## Desunitização de cargas e devolução de contêineres em mandado de segurança (1)
+- Unidades de carga não se confundem com o objeto transportado, por serem acessórios do veículo transportador. Por isso, os contêineres devem ser desunitizados e devolvidos a quem de direito. — RemNecCiv 5003535-47.2020.4.03.6104, 29/03/2021 · Desprovido
+
+## Taxa SISCOMEX; majoração por Portaria MF 257/2011; inconstitucionalidade (1)
+- A majoração da Taxa SISCOMEX por ato infralegal viola a legalidade tributária. Admite-se apenas a atualização dos valores por percentual não superior aos índices oficiais de correção monetária. — RemNecCiv 5003933-91.2020.4.03.6104, 29/03/2021 · Parcialmente provido
+
+## Taxa de utilização do SISCOMEX; majoração por Portaria MF 257/2011; inconstitucionalidade (1)
+- É inconstitucional a majoração da taxa de utilização do SISCOMEX por ato infralegal, por ofensa à legalidade tributária. Admite-se apenas a atualização dos valores em percentual não superior aos índices oficiais de correção monetária. — ApelRemNec 5000677-43.2020.4.03.6104, 22/03/2021 · Parcialmente provido
+
+## Veículo registrado no Paraguai, internação definitiva, pena de perdimento, prova de propriedade (1)
+- A prova não demonstra que o veículo pertença à empresa estrangeira. A declaração tardia e contraditória do condutor não afasta a presunção do auto de infração. Não se examina, em nome próprio, a alegação de domicílio de terceiro sem legitimação extraordinária. — ApCiv 5001237-25.2019.4.03.6005, 04/03/2021 · Desprovido
+
+## Desembaraço aduaneiro sem comprovação de tributos na pandemia; compensação vedada (1)
+- Não há direito líquido e certo à suspensão ou prorrogação de tributos aduaneiros por decisão judicial individual, pois a alteração do vencimento depende de lei. A exigência de comprovação do pagamento antes do desembaraço e a vedação de compensação do artigo 74, § 3º, II, da Lei 9.430/1996 são legítimas.</tese>
+<parameter name="resultado">Desprovido — ApCiv 5002176-62.2020.4.03.6104, 04/03/2021 · 
+
+## Liberação aduaneira parcial; reclassificação tarifária; licença não automática do INMETRO (1)
+- A Súmula 323/STF não se aplica quando a retenção envolve exigência de anuência de órgão regulador. Sem licença não automática apresentada, o despacho aduaneiro permanece interrompido, mesmo com o pagamento dos tributos.</tese>
+<parameter name="resultado">Desprovido — ApCiv 5019748-77.2019.4.03.6100, 04/03/2021 · 
+
+## Subfaturamento de importação, procedimento especial de fiscalização e multa aduaneira (1)
+- Subfaturamento é fraude por declaração ideologicamente falsa, sujeita à multa e não ao perdimento. A submissão da DI suspeita ao canal vermelho e a retenção até a conclusão da fiscalização são legítimas, e não se aplica a Súmula 323/STF. — ApCiv 5016359-84.2019.4.03.6100, 04/03/2021 · Desprovido
+
+## Perdimento de veículo por contrabando de cigarros; boa-fé de proprietária (1)
+- A pena de perdimento de veículo depende da análise das circunstâncias do caso, incluindo a boa-fé do responsável, o valor do veículo frente às mercadorias, a reincidência, a gravidade do ilícito e a proporcionalidade. No caso, a boa-fé da proprietária foi afastada e a pena foi mantida.</tese>
+<parameter name="resultado">Desprovido — ApCiv 5000367-92.2019.4.03.6000, 04/03/2021 · 
+
+## Cancelamento de declaração de importação por erro formal de suspensão da habilitação no SISCOMEX (1)
+-  — ApelRemNec 5012316-89.2019.4.03.6105, 04/03/2021 · 
+
+## Perdimento de veículo transportador em importação irregular; boa-fé do proprietário afastada (1)
+- A pena de perdimento do veículo depende da análise das circunstâncias do caso, incluindo a boa-fé do responsável, o valor do veículo frente à mercadoria, a reincidência, a gravidade do ilícito e a proporcionalidade. No caso, a boa-fé do proprietário foi afastada e a sanção foi mantida.</tese>
+<parameter name="resultado">Desprovido — ApCiv 5001092-66.2019.4.03.6005, 04/03/2021 · 
+
+## Majoração da Taxa SISCOMEX pela Portaria MF 257/2011 e compensação do indébito (1)
+- A majoração da Taxa SISCOMEX por ato infralegal viola a legalidade tributária, pois a delegação legal não fixou balizas máximas para o reajuste. O indébito deve ser corrigido pela Selic e compensado administrativamente, observados o trânsito em julgado e a prescrição quinquenal. — ApCiv 5012170-63.2019.4.03.6100, 23/02/2021 · Parcialmente provido
+
+## Execução fiscal de multa aduaneira; CDA; prescrição; SELIC (1)
+- A multa administrativa aduaneira é exigível independentemente do trânsito em julgado da ação penal, pela autonomia das instâncias. A prescrição quinquenal foi interrompida pelo despacho de citação, com retroação à data do ajuizamento. A SELIC é válida como índice de correção e juros, e não há limite percentual para esses encargos.</tese>
+<parameter name="resultado">Desprovido — ApCiv 5357481-10.2020.4.03.9999, 22/02/2021 · 
+
+## Taxa de utilização do SISCOMEX; majoração pela Portaria MF 257/2011; compensação e restituição (1)
+- A majoração da taxa do SISCOMEX por portaria, sem balizas legais máximas, ofende a legalidade tributária. Admite-se apenas a atualização dos valores por índices oficiais de correção monetária, e a compensação segue o regime vigente ao tempo da propositura da ação. — ApelRemNec 5002701-44.2020.4.03.6104, 22/02/2021 · Parcialmente provido · Tema 831/STF
+
+## Exportação liberada pela Alfândega; retenção de contêineres por pendência do exportador (1)
+-  — ApCiv 5008878-58.2019.4.03.6104, 22/02/2021 · 
+
+## Importação de mercadoria com suportes de madeira em desconformidade fitossanitária; dissociação e liberação (1)
+- Havendo desconformidade fitossanitária apenas no material de acondicionamento, a devolução integral da carga é desproporcional. Cabe dissociar o material, destruí-lo às expensas do importador e liberar a mercadoria. — ApelRemNec 5008653-38.2019.4.03.6104, 22/02/2021 · Desprovido
+
+## Apreensão e perdimento de veículo por internação irregular de pneus (1)
+- A pena de perdimento é legítima quando o proprietário conduz o veículo e ingressa com bens estrangeiros sem internação regular, em volume que revela comércio clandestino. Não se exige habitualidade ou reincidência para reconhecer a gravidade da conduta, e a desproporcionalidade não foi comprovada. — ApCiv 5001231-52.2018.4.03.6005, 19/02/2021 · Desprovido
+
+## Multa por prestação intempestiva de informações de carga; agente de carga; decadência, prescrição e voto de qualidade (1)
+- Não há decadência nem prescrição quando o auto de infração foi notificado e o prazo quinquenal não se exauriu após a decisão administrativa final. A prestação intempestiva de informações de carga enseja multa, sem necessidade de dano específico, e não cabe denúncia espontânea nesse caso. — ApCiv 5021024-17.2017.4.03.6100, 05/02/2021 · Desprovido
+
+## Imunidade de livros aplicada a cards infanto-juvenis; PIS e COFINS-importação; compensação (1)
+- Cards ilustrados que integram universo de ficção infanto-juvenil equiparam-se a livro, por serem materiais avulsos relacionados ao livro. Assim, sujeitam-se à alíquota zero de PIS e COFINS, com compensação segundo a legislação vigente à época da propositura da ação.</tese>
+<parameter name="resultado">Provido — ApCiv 5021655-24.2018.4.03.6100, 05/02/2021 · 
+
+## Multa por prestação intempestiva de informações de carga; denúncia espontânea (1)
+- Não cabe denúncia espontânea em infração cujo cerne é a conduta extemporânea do agente, pois a própria infração consiste em atender a obrigação fora do prazo. A informação de carga deve ser prestada tempestivamente, quarenta e oito horas antes da chegada da embarcação. — ApCiv 5001809-55.2017.4.03.6100, 03/02/2021 · Desprovido
+
+## Reclassificação fiscal de vitaminas para ração animal; embargos de declaração rejeitados (1)
+- Embargos de declaração são rejeitados quando inexistem omissão, contradição ou obscuridade e o recurso visa apenas rediscutir a causa. Laudo pericial judicial que indica uso do produto em ração animal e presença de compostos não autorizados na posição 2936 justifica a reclassificação fiscal e a validade do crédito tributário. — ApCiv 0019443-57.2014.4.03.6100, 03/02/2021 · Embargos rejeitados
+
+## Embargos de declaração rejeitados. Perdimento de veículo transportador de mercadorias estrangeiras. Boa-fé do proprietário afastada (1)
+- Embargos de declaração não servem para rediscutir o mérito. Não há omissão, contradição ou obscuridade quando o acórdão fundamenta a responsabilidade do proprietário com base na prova dos autos. A reiterada utilização do veículo para ilícito autoriza o perdimento, independentemente de desproporcionalidade em relação ao valor das mercadorias.</tese>
+<parameter name="resultado">Embargos rejeitados — ApCiv 5006288-84.2019.4.03.6112, 03/02/2021 · 
+
+## Taxa SISCOMEX: correção monetária após exclusão do reajuste da Portaria MF 257/2011 (1)
+- A exclusão do reajuste da Portaria MF 257/2011 não afasta a correção monetária por índices oficiais no período. Eventual inconstitucionalidade do paradigma do STF deve ser discutida por recurso extraordinário. — RemNecCiv 5005479-18.2019.4.03.6105, 03/02/2021 · Desprovido
+
+## Perda de objeto de agravo contra liminar em PECA após sentença denegatória (1)
+-  — AI 5022516-06.2020.4.03.0000, 02/02/2021 · 
+
+## Mandado de segurança; liberação de mercadorias condicionada a caução para tributos e multas (1)
+- A exigência de garantia para desembaraço aduaneiro tem previsão legal expressa e não se confunde com a vedação da Súmula 323/STF. Está afastada a alegação de coerção ilegal ao pagamento. — ApCiv 5007468-11.2018.4.03.6100, 18/01/2021 · Desprovido · Tema 1.042/STF
+
+## Reclassificação fiscal de vitaminas importadas; auto de infração; multa aduaneira de 1% (1)
+- Não há cerceamento de defesa quando o importador foi cientificado do procedimento de revisão interna e recorreu na via administrativa. A reclassificação é válida quando perícia judicial confirma o enquadramento fiscal, e o ato declaratório normativo antigo não afasta a multa prevista em medida provisória e regulamento vigente.</tese>
+<parameter name="resultado">Desprovido — ApCiv 0019443-57.2014.4.03.6100, 18/01/2021 · 
+
+## Subfaturamento de importação; pena de perdimento afastada; liberação mediante caução (1)
+- O subfaturamento configura falsidade ideológica, sujeita à multa do artigo 108, parágrafo único, e não à pena de perdimento do artigo 105, VI. Por isso, a mercadoria pode ser liberada mediante caução idônea exigida pela autoridade aduaneira. — RemNecCiv 5004115-48.2018.4.03.6104, 18/01/2021 · Acórdão mantido

@@ -1,6 +1,6 @@
 # Ementário · Administrativo · servidor público
 
-Gerado do índice dos julgados do Relator (373 julgados, 346 assuntos). Teses resumidas pelo modelo a partir da ementa: conferir no inteiro teor antes de citar.
+Gerado do índice dos julgados do Relator (384 julgados, 357 assuntos). Teses resumidas pelo modelo a partir da ementa: conferir no inteiro teor antes de citar.
 
 ## Cumprimento individual de sentença coletiva. Vantagem de 28,86%. Acordo individual ou transação administrativa (7)
 - Pagamentos da vantagem registrados em fichas financeiras do SIAPE indicam acordo administrativo e impedem nova cobrança em cumprimento individual. A falta do termo de acordo não altera essa conclusão, pois não há prova de prévia ação judicial do servidor. — ApCiv 5007207-45.2024.4.03.6000, 30/11/2026 · Desprovido · Tema 550/STJ, Tema 1.102/STJ
@@ -1140,3 +1140,37 @@ Gerado do índice dos julgados do Relator (373 julgados, 346 assuntos). Teses re
 
 ## Concurso público do INPE; prorrogação de validade, novas vagas e convocação por especialidade (1)
 -  — ApCiv 0002576-77.2014.4.03.6103, 07/05/2021 ·  · Tema 784/STF
+
+## Concurso público. Vaga para deficiente. Inspeção médica oficial. Embargos rejeitados (1)
+- A condição de deficiente é apurada por corpo médico oficial no momento da inspeção, e não apenas por documentos de período anterior. Embargos de declaração sem omissão, contradição ou obscuridade, usados para rediscutir o mérito, são rejeitados. — AI 5002881-39.2020.4.03.0000, 23/04/2021 · Embargos rejeitados
+
+## Destinação de honorários sucumbenciais à advocacia pública (1)
+- Não há previsão legal para destinar honorários de sucumbência a outra parcela ou entidade diversa da carreira. A legislação vigente direciona os honorários à carreira da advocacia pública, e o Judiciário não pode atuar como legislador positivo. O STF declarou constitucional o recebimento de honorários por advogados públicos, com teto remuneratório.</tese>
+<parameter name="resultado">Provido — ApCiv 5018442-10.2018.4.03.6100, 23/04/2021 · 
+
+## Candidato autodeclarado pardo eliminado por comissão de heteroidentificação em concurso (1)
+- A comissão de heteroidentificação, constituída regularmente e com decisão motivada segundo critérios objetivos do edital e da Lei 12.990/2014, não pratica ilegalidade. Não há direito líquido e certo quando não há prova documental inconteste da condição autodeclarada. — ApCiv 5001897-28.2019.4.03.6002, 04/03/2021 · Desprovido
+
+## Ação rescisória por erro de fato sobre readmissão de anistiado político (1)
+-  — CumSen 5009091-09.2020.4.03.0000, 03/03/2021 · 
+
+## Mandado de segurança. Prescrição punitiva reconhecida administrativamente. Perda de objeto (1)
+-  — ApelRemNec 5001245-24.2018.4.03.6106, 25/02/2021 · 
+
+## Concurso público. Candidata fora das vagas. Novas vagas por especialidade. Ausência de preterição (1)
+-  — ApCiv 0002576-77.2014.4.03.6103, 22/02/2021 ·  · Tema 784/STF
+
+## Concurso público. Ausência em heteroidentificação. Eliminação da ampla concorrência (1)
+-  — RemNecCiv 5016219-84.2018.4.03.6100, 05/02/2021 · 
+
+## Concurso público, comprovação de experiência profissional, documentação insuficiente (1)
+- A declaração do empregado sem descrição das atividades não comprova a experiência exigida pelo edital. Documentos juntados em recurso não podem suprir deficiência originária da inscrição, sob pena de violação à isonomia e à vinculação ao edital. — ApCiv 5017013-42.2017.4.03.6100, 03/02/2021 · Desprovido
+
+## Concurso público. Prazo exíguo para apresentação de exames médicos. Razoabilidade e isonomia (1)
+-  — ApCiv 5011893-81.2018.4.03.6100, 03/02/2021 · 
+
+## Concurso público. Pontuação de experiência docente anterior à licenciatura específica (1)
+-  — ApelRemNec 5008491-55.2019.4.03.6100, 18/01/2021 · 
+
+## Eliminação de concurso para praças temporários por falta de declaração de tempo de serviço (1)
+- A exclusão de candidato por ausência de declaração unipessoal viola a razoabilidade e a proporcionalidade quando documentos oficiais idôneos atestam as mesmas informações. A irregularidade meramente formal não justifica a eliminação, sobretudo sem outros candidatos prejudicados. — RemNecCiv 5000667-42.2019.4.03.6004, 18/01/2021 · Desprovido

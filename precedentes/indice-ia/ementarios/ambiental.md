@@ -1,6 +1,6 @@
 # Ementário · Ambiental
 
-Gerado do índice dos julgados do Relator (71 julgados, 71 assuntos). Teses resumidas pelo modelo a partir da ementa: conferir no inteiro teor antes de citar.
+Gerado do índice dos julgados do Relator (78 julgados, 78 assuntos). Teses resumidas pelo modelo a partir da ementa: conferir no inteiro teor antes de citar.
 
 ## Embargos de declaração rejeitados em execução fiscal de multa ambiental do IBAMA (1)
 - Embargos de declaração não se prestam à rediscussão do mérito. Não há omissão quando o acórdão enfrenta a manifestação administrativa e a tem por equivocada. Inexiste prescrição intercorrente quando os atos do processo administrativo afastam paralisação superior a três anos. A responsabilidade administrativa ambiental é subjetiva.</tese>
@@ -223,3 +223,25 @@ Gerado do índice dos julgados do Relator (71 julgados, 71 assuntos). Teses resu
 
 ## Auto de infração por aquisição de madeira com DOF ideologicamente falso (1)
 -  — ApCiv 5006341-38.2018.4.03.6100, 07/06/2021 · 
+
+## Auto de infração por aquisição de madeira de origem ilícita com documentos falsos (1)
+- A multa exige responsabilidade subjetiva, com demonstração de culpa do adquirente, que não se presume. A apreensão da madeira de origem ilícita, porém, deve ser mantida para coibir o uso comercial de produto ilegal. — ApCiv 5006341-38.2018.4.03.6100, 23/04/2021 · Parcialmente provido
+
+## Multa ambiental do IBAMA por produto nocivo com validade vencida; competência, nulidades e reincidência (1)
+- A competência comum dos entes federativos e a designação do agente por portaria afastam a alegada incompetência do fiscal. A reincidência comprovada por certidões autoriza o agravamento da multa, e a ausência de cópia do auto anterior no processo configura mera irregularidade. — ApCiv 0000688-60.2017.4.03.6138, 23/04/2021 · Desprovido
+
+## Multa IBAMA por descumprimento de PRAD em reserva legal; embargos rejeitados (1)
+- Embargos de declaração são manifestamente improcedentes quando buscam rediscutir o mérito, sem vício sanável. Laudos posteriores à vistoria que fundamentou a autuação não desconstituem os fatos apurados. Órgãos técnicos têm caráter consultivo e não vinculam a autoridade decisória. — ApCiv 0002478-61.2015.4.03.6005, 23/04/2021 · Embargos rejeitados
+
+## Multa IBAMA por descumprimento de PRAD em reserva legal (1)
+-  — ApCiv 0002478-61.2015.4.03.6005, 04/03/2021 · 
+
+## TCFA. Execução fiscal. Empresa inativa por falência. Inexigibilidade da taxa (1)
+-  — ApCiv 5000366-51.2017.4.03.6106, 05/02/2021 · 
+
+## TCFA devida por transportadora com depósito de combustível; cobrança retroativa (1)
+- O cadastro e a taxa alcançam quem exerce atividade potencialmente poluidora prevista no Anexo VIII, independentemente do ramo econômico principal da empresa. Sem prova de cobrança retroativa, falta interesse processual para esse pedido. A atualização dos valores por portaria tem autorização legal expressa.</tese>
+<parameter name="resultado">Desprovido — ApCiv 5001598-98.2017.4.03.6106, 05/02/2021 · 
+
+## TCFA. IBAMA. Cancelamento de cadastro por equívoco. Comércio varejista de plantas e flores. Inexigibilidade (1)
+- Atividade de comércio varejista de plantas e flores não importa automaticamente em enquadramento no Anexo VIII da Lei 6.938/1981, sem prova de atividade potencialmente poluidora ou de comércio de subprodutos florestais. Cancelamento de cadastro por equívoco deve ser admitido, e a TCFA e a multa são inexigíveis. — ApCiv 5005225-73.2019.4.03.6128, 05/02/2021 · Desprovido
