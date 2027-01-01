@@ -3,6 +3,23 @@
  "versao": 1,
  "registros": [
   {
+   "id": "av-cmt-des-mydigmru",
+   "time": "2027-01-01T21:34:38.922Z",
+   "user": "CMT",
+   "title": "Designação do Desembargador · 5005254-67.2025.4.03.0000",
+   "message": "Urgência Antecipação da tutela recursal · Média.\nMinuta: Wellington",
+   "link": "/equipe/#mono",
+   "linkTxt": "Abrir as monocráticas",
+   "nivel": "importante",
+   "painel": false,
+   "notificacao": true,
+   "para": [
+    "Wellington"
+   ],
+   "ate": "2027-01-08",
+   "fixo": false
+  },
+  {
    "id": "av-cmt-des-mydifwk3",
    "time": "2027-01-01T21:34:04.947Z",
    "user": "CMT",
@@ -135,5 +152,5 @@
    "fixo": false
   }
  ],
- "atualizadoEm": "2027-01-01T21:34:04.947Z"
+ "atualizadoEm": "2027-01-01T21:34:38.922Z"
 }
