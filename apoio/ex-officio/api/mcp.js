@@ -36,7 +36,9 @@ const mesmo = (a, b) => { const x = Buffer.from(String(a)), y = Buffer.from(Stri
 function marca(nome) {
   let u = {}; try { u = JSON.parse(process.env.CMT_USERS_JSON || '{}'); } catch (e) {}
   const k = Object.keys(u).find(x => L.norm(x) === L.norm(nome)), s = k ? String(u[k]) : String(process.env.TEAM_LOGIN_PASSWORD || '');
-  return mac('senha|' + L.norm(nome) + '|' + s).slice(0, 16);
+  /* a conta do Desembargador tem também a senha própria da entrada "Dr. Carlos Muta" (_lib.js › DES_LOGIN): mudou uma ou outra, os acessos dele caem */
+  const des = L.norm(nome) === L.norm(process.env.CMT_CONTA_DESEMBARGADOR || 'CM') ? '|' + String(process.env.CMT_SENHA_DESEMBARGADOR || '') : '';
+  return mac('senha|' + L.norm(nome) + '|' + s + des).slice(0, 16);
 }
 function emitir(tipo, nome, mais) {
   const v = Buffer.from(JSON.stringify(Object.assign({ t: tipo, u: nome, m: marca(nome), e: Date.now() + VALE[tipo] }, mais))).toString('base64url');
@@ -65,7 +67,7 @@ function pagina(res, status, q, aviso) {
     'label{display:block;margin:14px 0 4px}input{box-sizing:border-box;width:100%;padding:11px;border:1px solid #c8c3b6;border-radius:0;font:inherit;background:#fff;color:inherit}button{margin-top:18px;width:100%;padding:12px;border:0;background:#1b5878;color:#fff;font:inherit}.a{color:#a7433d}</style>' +
     '<main><h1>Gabinete CMT</h1>' + (q === null ? '' : '<p>O Claude pede acesso para ler a pauta, as urgências e as diligências e para registrar, em seu nome, liberações, etapas, assinaturas, designações e devolutivas.</p>') +
     (aviso ? '<p class="a" role="alert">' + esc(aviso) + '</p>' : '') +
-    (q === null ? '' : '<form method="post" action="/api/mcp?rota=autorizar">' + campos + '<label for="u">Nome</label><input id="u" name="usuario" autocomplete="username" required><label for="s">Senha do Ex Officio</label><input id="s" name="senha" type="password" autocomplete="current-password" required><button>Permitir</button></form>') + '</main></html>');
+    (q === null ? '' : '<form method="post" action="/api/mcp?rota=autorizar">' + campos + '<label for="u">Nome, como na entrada do Ex Officio</label><input id="u" name="usuario" autocomplete="username" required><label for="s">Senha do Ex Officio</label><input id="s" name="senha" type="password" autocomplete="current-password" required><button>Permitir</button></form>') + '</main></html>');
 }
 function corpo(req) {
   const b = req.body;

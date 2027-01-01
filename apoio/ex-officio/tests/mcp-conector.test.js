@@ -117,3 +117,12 @@ test('leituras marcadas como leitura; gravações, não', async () => {
   assert.deepEqual(l.filter(x => x.annotations.readOnlyHint).map(x => x.name), ['ver_pauta', 'ver_gabinete']);
   assert.ok(l.every(x => !x.fn));
 });
+test('trocar a senha própria do Desembargador também derruba os acessos dele', async () => {
+  const m = montar(); process.env.CMT_SENHA_DESEMBARGADOR = 'uma';
+  try {
+    const t = (await m.tokens(await m.entrar('CM', 'senha-cm'))).body.access_token;
+    assert.ok((await m.usar(t)('ver_pauta', {})).structuredContent);
+    process.env.CMT_SENHA_DESEMBARGADOR = 'outra';
+    assert.equal((await m.usar(t)('ver_pauta', {})).code, 401);
+  } finally { delete process.env.CMT_SENHA_DESEMBARGADOR; }
+});
