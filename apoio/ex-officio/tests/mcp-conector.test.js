@@ -84,7 +84,7 @@ test('PKCE conferido; código não serve de acesso; trocar a senha derruba os ac
 test('ver_pauta: etapas, ordem e só sessões publicadas', async () => {
   const m = montar(), r = (await (await m.logar())('ver_pauta', {})).structuredContent;
   assert.deepEqual(r.totais, { processos: 4, pendente: 1, minutado: 1, corrigido: 2, liberado: 0 });
-  assert.equal(r.sessao.dias, 26); assert.equal(r.itens[0].cnj, C); assert.equal(r.prazos[0].marco, 'Peço dia');
+  assert.equal(r.sessao.dias, 26); assert.equal(r.itens[0].cnj, C); assert.equal(r.prazos[0].marco, 'Pautar até');
   assert.ok(!JSON.stringify(r).includes('2027-03-05'));
 });
 test('ver_gabinete: só urgência pendente, novas antes das históricas; chegadas de entrada; diligências abertas', async () => {
@@ -116,7 +116,7 @@ test('designar mantém o nome não informado; fora da equipe é recusado; erro d
 test('leituras marcadas como leitura; gravações, não', async () => {
   const m = montar(), t = (await m.tokens(await m.entrar('CM', 'senha-cm'))).body.access_token;
   const l = (await m.http('POST', {}, { jsonrpc: '2.0', id: 1, method: 'tools/list' }, { authorization: 'Bearer ' + t })).body.result.tools;
-  assert.deepEqual(l.filter(x => x.annotations.readOnlyHint).map(x => x.name), ['ver_pauta', 'ver_gabinete', 'ver_ficha', 'ver_avisos']);
+  assert.deepEqual(l.filter(x => x.annotations.readOnlyHint).map(x => x.name), ['ver_pauta', 'ver_gabinete', 'ver_ficha', 'ver_avisos', 'ver_calendario']);
   assert.ok(l.every(x => !x.fn));
 });
 test('trocar a senha própria do Desembargador também derruba os acessos dele', async () => {
@@ -144,4 +144,12 @@ test('ver_avisos: minutado e corrigido, urgência de entrada e questão urgente 
   const r = (await (await m.logar())('ver_avisos', {})).structuredContent;
   assert.deepEqual([r.corrigidos, r.urgencias, r.questoes], [1, 1, 1]);
   assert.equal(r.itens.find(x => x.tipo === 'corrigido').cnj, C); assert.equal(r.itens.find(x => x.tipo === 'urgencia').cnj, A);
+});
+test('ver_calendario: semanas inteiras, marcos com a ordem da sessão, produção e sessão não publicada fora', async () => {
+  const m = montar(), f = await m.logar(), r = (await f('ver_calendario', {})).structuredContent, d = x => r.dias.find(y => y.data === x);
+  assert.equal(r.dias.length % 7, 0); assert.equal(r.dias[0].data, '2026-12-27'); assert.equal(d('2026-12-27').fora, true);
+  assert.deepEqual(d('2027-01-08').marcos, [{ letra: 'P', ordem: 2, sessao: '2027-02-12' }]); assert.equal(d('2027-01-29').marcos[0].letra, 'S');
+  assert.equal(r.votos, 3); assert.deepEqual(r.sessoes.map(x => x.data), ['2027-01-29', '2027-02-12']); assert.ok(!JSON.stringify(r).includes('2027-03-05'));
+  assert.equal((await f('ver_calendario', { mes: '2027-02' })).structuredContent.dias[0].data, '2027-01-31');
+  assert.equal((await f('ver_calendario', { mes: '2027-13' })).isError, true);
 });

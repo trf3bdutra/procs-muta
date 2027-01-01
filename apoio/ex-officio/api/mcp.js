@@ -111,7 +111,7 @@ async function token(req, res) {
 /* ---------- leituras ---------- */
 const etapaDe = i => i.dataLiberacao ? 'liberado' : i.dataCorrecao ? 'corrigido' : i.dataMinuta ? 'minutado' : 'pendente';
 const opc = async (rel, vazio) => { try { return (await L.lerJson(rel)).dados; } catch (e) { if (e.status === 404) return vazio; throw e; } };
-const MARCOS = { pautarAte: 'Peço dia', inicioPreparacao: 'Início da preparação', entregaMinutas: 'Entrega das minutas', liberacao: 'Liberação' };
+const MARCOS = { pautarAte: 'Pautar até', inicioPreparacao: 'Início da preparação', entregaMinutas: 'Entrega das minutas', liberacao: 'Liberação' };
 
 async function verPauta(a) {
   const cal = await opc('acervo/sessoes/calendario.json', {}), hj = hoje();
@@ -237,6 +237,27 @@ async function verAvisos(a, u) {
   return { hoje: hj, total: out.length, deHoje: out.filter(x => x.em === hj).length, corrigidos: n('corrigido'), urgencias: n('urgencia'), decisoes: n('decisao'), questoes: n('questao'), itens: out.slice(0, 30) };
 }
 
+/* calendário do gabinete, como no painel (/cmt): marcos (P I E L) e sessões (S) por dia, produção lançada e as próximas três sessões.
+   A cor do marco segue a ordem da sessão (1ª, 2ª e 3ª próximas). Vem com as semanas inteiras do mês, de domingo a sábado */
+async function verCalendario(a) {
+  const F = require('./_ficha'), MONO = require('./_mono'), hj = hoje(), mes = a.mes || hj.slice(0, 7), LETRA = { pautarAte: 'P', inicioPreparacao: 'I', entregaMinutas: 'E', liberacao: 'L' };
+  const ini = new Date(mes + '-01T12:00:00Z'), iso = d => d.toISOString().slice(0, 10), soma = (d, n) => new Date(d.getTime() + n * 864e5);
+  const fimMes = new Date(Date.UTC(ini.getUTCFullYear(), ini.getUTCMonth() + 1, 0, 12)), de = soma(ini, -ini.getUTCDay()), total = Math.ceil((ini.getUTCDay() + fimMes.getUTCDate()) / 7) * 7;
+  const [{ doc }, cal] = await Promise.all([F.lerOpLeitura(), opc('acervo/sessoes/calendario.json', {})]);
+  const vis = (cal.sessoes || []).filter(s => s.publicada || s.marcosPublicados).sort((x, y) => String(x.date).localeCompare(String(y.date))), prox = vis.filter(s => s.date >= hj).slice(0, 3);
+  const D = {}, dia = d => (D[d] = D[d] || { marcos: [], voto: 0, mono: 0 }), n = {};
+  vis.forEach(s => { const cor = prox.indexOf(s) + 1;
+    Object.keys(LETRA).forEach(k => { const d = (s.marcos || {})[k]; if (L.dataOk(d)) dia(d).marcos.push({ letra: LETRA[k], ordem: cor, sessao: s.date }); });
+    dia(s.date).marcos.push({ letra: 'S', ordem: cor, sessao: s.date }); });
+  const lanca = (d, k) => { const x = String(d || '').slice(0, 10); if (L.dataOk(x)) dia(x)[k]++; };
+  (doc.registros || []).forEach(r => { if ((r.producao || {}).Destino !== 'Monocrática') return; const i = MONO.item(r); if (i.mono) lanca(i.dataMinuta, 'mono'); });
+  const pubs = vis.filter(s => s.publicada), docs = await Promise.all(pubs.map(s => opc('acervo/sessoes/' + s.date + '.json', {})));
+  docs.forEach((d, k) => { const lst = (d.itens || []).length ? d.itens : d.previa || []; n[pubs[k].date] = lst.length; lst.forEach(i => lanca(i.dataMinuta, 'voto')); });
+  const dias_ = Array.from({ length: total }, (_, k) => { const d = iso(soma(de, k)), x = D[d] || { marcos: [], voto: 0, mono: 0 }; return { data: d, fora: d.slice(0, 7) !== mes, marcos: x.marcos.slice(0, 3), voto: x.voto, mono: x.mono }; }), dentro = dias_.filter(x => !x.fora);
+  return { hoje: hj, mes, dias: dias_, votos: dentro.reduce((t, x) => t + x.voto, 0), monocraticas: dentro.reduce((t, x) => t + x.mono, 0),
+    sessoes: prox.map((s, k) => ({ data: s.date, hora: s.hora || '', dias: dias(s.date, hj), ordem: k + 1, processos: n[s.date] || 0, marcos: Object.keys(LETRA).map(m => ({ letra: LETRA[m], nome: MARCOS[m], data: L.dataOk((s.marcos || {})[m]) ? s.marcos[m] : '' })) })) };
+}
+
 /* ---------- gravações: a mesma porta do painel do Desembargador ---------- */
 function painel(u, body) {
   return new Promise((ok, no) => {
@@ -300,6 +321,7 @@ const FERR = [
   T('ver_gabinete', 'Ver urgências, chegadas e diligências', 'Urgências pendentes de apreciação, chegadas, diligências abertas e decisões à espera de assinatura.', {}, [], verGabinete, true),
   T('ver_ficha', 'Ver a ficha do processo', 'Resumo da ficha de um processo: fase, quem minuta e quem corrige, caso, sínteses, questões, sentença, admissibilidade e próxima ação. Processo sigiloso vem sem partes nem textos.', { cnj: CNJ }, ['cnj'], verFicha, true),
   T('ver_avisos', 'Ver os avisos', 'O que é novo para o Desembargador: votos e monocráticas que ficaram minutados e corrigidos, urgências que chegaram, decisões urgentes para assinar e questões urgentes dirigidas a ele.', {}, [], verAvisos, true),
+  T('ver_calendario', 'Ver o calendário', 'Calendário do gabinete no mês: marcos das sessões, sessões, minutas lançadas por dia e as três próximas sessões.', { mes: S('Mês, AAAA-MM; sem ele, o atual', { pattern: '^20\\d{2}-(0[1-9]|1[0-2])$' }) }, [], verCalendario, true),
   T('informar_liberacao', 'Informar liberação', 'Registra no Gabinete CMT que o voto foi liberado, ou desfaz. Não libera o voto no PJe.', { sessao: SES, cnj: CNJ, desfazer: DESF }, ['sessao', 'cnj'], informarLiberacao),
   T('informar_liberacao_lote', 'Informar liberação em lote', 'Registra a liberação dos votos já corrigidos da lista. Não libera no PJe. Devolve quantos restam.', { sessao: SES, cnjs: { type: 'array', items: CNJ, minItems: 1, maxItems: 40 } }, ['sessao', 'cnjs'], informarLiberacaoLote),
   T('marcar_etapa', 'Marcar minutado ou corrigido', 'Marca ou desfaz a etapa do processo na pauta.', { sessao: SES, cnj: CNJ, etapa: S('Etapa', { enum: ['minutado', 'corrigido'] }), desfazer: DESF }, ['sessao', 'cnj', 'etapa'], marcarEtapa),
