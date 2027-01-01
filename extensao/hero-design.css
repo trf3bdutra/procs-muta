@@ -4311,3 +4311,10 @@ html[data-tema=escuro] #gab .hp-aubx-p>button{background:#10222e;border-color:#2
 /* 15/12/2026 · padrão único das monocráticas: aviso da Linha do gabinete e certeza/etapa na Decisão (gabinete.js › hpLinhaAviso) */
 #gab .hp-linha-falta{color:#a7433d;font-size:11px;margin:4px 0 0}
 #gab .hp-mono-ce{color:var(--p53-mute,#6b7378);font:500 10px var(--p53-mono,monospace);letter-spacing:.04em;text-transform:uppercase;margin:4px 0 0}
+/* 1/1/2027 (pedido do gestor) · servidores só com o Compendium e a HERO (perfil.js › soCompendio): sem atalhos para o Ex Officio */
+html[data-hero-socomp] #tab-pauta,
+html[data-hero-socomp] a[href*="gabinete-cmt.com/#"],
+html[data-hero-socomp] a[href^="/#"],
+html[data-hero-socomp] a[href*="/#controle"],
+html[data-hero-socomp] a[href*="/#triagem"],
+html[data-hero-socomp] a[href*="/#caput"]{display:none!important}

@@ -6,6 +6,6 @@ test('site abre a ficha pelo endereço e a HERO aponta para ele', () => {
   const h = R('apoio/ex-officio/index.html'), g = R('extensao/gabinete.js');
   assert.match(h, /P\.dados=null;vista\(rotaHash\(\)\);fichaPorEndereco\(\);/);
   assert.match(h, /function fichaPorEndereco\(\)\{[\s\S]*?searchParams\.delete\('ficha'\)[\s\S]*?CMTFicha\.abrir\(q,/);
-  assert.match(g, /SITE\+'\/\?ficha='\+encodeURIComponent\(c\)/);
+  assert.match(g, /'\/compendio\/\?ficha=':'\/\?ficha='\)\+encodeURIComponent\(c\)/); /* 1/1/2027: servidores (soCompendio) abrem a ficha no Compendium */
   assert.ok(!fs.existsSync(path.resolve(__dirname, '../../../extensao/padrao-ficha-dialogo.js')));
 });

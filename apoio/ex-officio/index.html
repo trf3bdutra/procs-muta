@@ -1050,6 +1050,9 @@ html[data-theme=dark] #v-pauta.ed.mono .urg{--ubg:#2a1a18;--ul:#5a3434;--ur:#e07
 }
 #app header.nx a.nx-home{color:inherit;text-decoration:none;cursor:pointer}#app header.nx a.br.nx-home{display:inline-flex}#app header.nx a.nx-home:hover .star{opacity:.85}#app header.nx .nx-cad a.nx-on.nx-home:hover{color:var(--eo2,#805b18)}
 #lst .pmx-tg.ef{color:#4a71d1;border-color:#6687d8}#lst .pmx-tg.lf{color:var(--er,#a7433d);border-color:var(--er,#a7433d);border-style:dashed}.pm-lf{color:var(--er,#a7433d);font-size:11px;margin:4px 0 0}
+
+/* 1/1/2027: o Desembargador no topo da tela de entrada, na linha inteira */
+#roster .en-des{grid-column:1/-1;border-color:rgba(230,194,122,.55);background:rgba(230,194,122,.08);padding:9px 10px}#roster .en-des b{background:#173f3d;border:1px solid #e6c27a;color:#e6c27a}#roster .en-des span{display:flex;flex-direction:column;align-items:flex-start;gap:1px}#roster .en-des small{font-size:10.5px;font-weight:500;opacity:.7}
 </style>
 <style id="nx-css">
 /* ===== Barra editorial (Expediente): duas linhas. Em cima, a marca, os cadernos (Ex Officio · Compendium) e os utilitários; embaixo, as seções numeradas.
@@ -3857,8 +3860,9 @@ function entrada(){
   if(cmtEndereco()){if(!document.body.classList.contains('cmt-link'))cmtModoLink();return;}
   $('#entrada').hidden=false;$('#app').hidden=true;
   var h=new Date().getHours();$('#en-sauda').textContent=h<12?'Bom dia':h<18?'Boa tarde':'Boa noite';
-  api('/api/equipe').then(function(j){var L=j.equipe||[];
-    $('#roster').innerHTML=L.map(function(n,i){return '<button type="button" data-u="'+esc(n)+'" aria-pressed="false"><b style="--av:'+CORES[i%CORES.length]+'">'+esc(n.slice(0,2).toUpperCase())+'</b><span>'+esc(n)+'</span></button>';}).join('')||'<p class="en-er">Nenhum acesso cadastrado ainda.</p>';
+  /* 1/1/2027 (pedido do gestor): "Dr. Carlos Muta" no topo, com senha exclusiva; quem entra por ele vai ao Painel do Desembargador (/cmt/) */
+  api('/api/equipe').then(function(j){var L=j.entrada||j.equipe||[],DES=j.desembargador||'';
+    $('#roster').innerHTML=L.map(function(n,i){var d=DES&&n===DES;return '<button type="button" data-u="'+esc(n)+'" aria-pressed="false"'+(d?' class="en-des" title="Painel do Desembargador"':'')+'><b style="--av:'+(d?'#173f3d':CORES[i%CORES.length])+'">'+esc(d?'CM':n.slice(0,2).toUpperCase())+'</b><span>'+esc(n)+(d?'<small>Painel do Desembargador</small>':'')+'</span></button>';}).join('')||'<p class="en-er">Nenhum acesso cadastrado ainda.</p>';
     try{var ult=localStorage.getItem('eq_ultimo');if(ult){var b=document.querySelector('#roster [data-u="'+ult.replace(/"/g,'')+'"]');if(b)b.click();}}catch(e){}
   }).catch(function(e){$('#roster').innerHTML='<p class="en-er">Não consegui ler a equipe: '+esc(e.message)+'</p>';});
 }
@@ -3866,7 +3870,7 @@ $('#roster').addEventListener('click',function(e){var b=e.target.closest('[data-
 $('#en-form').addEventListener('submit',function(e){e.preventDefault();var er=$('#en-er');er.hidden=true;
   if(!U.sel){er.textContent='Selecione o seu nome.';er.hidden=false;return;}
   var bt=$('#en-go');bt.disabled=true;bt.textContent='Conferindo…';
-  api('/api/login',{method:'POST',body:JSON.stringify({usuario:U.sel,senha:$('#en-senha').value})}).then(function(j){try{localStorage.setItem('eq_ultimo',U.sel);}catch(x){}$('#en-senha').value='';U.des=!!j.desembargador||!!j.gestor;U.assessoria=!!j.assessoria;U.tria=!!j.tria||!!j.gestor;iniciar(j.usuario,j.gestor);})
+  api('/api/login',{method:'POST',body:JSON.stringify({usuario:U.sel,senha:$('#en-senha').value})}).then(function(j){try{localStorage.setItem('eq_ultimo',U.sel);}catch(x){}$('#en-senha').value='';if(soCompIr(j))return;U.des=!!j.desembargador||!!j.gestor;U.assessoria=!!j.assessoria;U.tria=!!j.tria||!!j.gestor;iniciar(j.usuario,j.gestor);})
     .catch(function(x){er.textContent=x.message;er.hidden=false;}).then(function(){bt.disabled=false;bt.textContent='Entrar';});});
 $('#sair').onclick=function(){if(nPend()&&!confirm('Há alterações não salvas. Sair mesmo assim?'))return;api('/api/login',{method:'DELETE'}).catch(function(){}).then(function(){location.reload();});};
 (function(){var nm=$('#nx-mais'),mn=$('#nx-mn');if(!nm||!mn)return;nm.onclick=function(){var o=mn.classList.toggle('ab');nm.setAttribute('aria-expanded',String(o));};document.addEventListener('click',function(e){if(!e.target.closest('.nx-ut')){mn.classList.remove('ab');nm.setAttribute('aria-expanded','false');}});})();
@@ -8408,7 +8412,14 @@ function cmtEndereco(){return /^#cmt/.test(location.hash)||/\/cmt\/?$/.test(loca
 /* o endereço próprio do painel abre direto, sem entrada e sem perfil: a chave do link é a credencial */
 function cmtModoLink(){U.eu='';U.des=true;document.body.classList.add('cmt-link');
   var en=$('#entrada'),ap=$('#app');if(en)en.hidden=true;if(ap)ap.hidden=false;vista('cmt');}
-api('/api/login').then(function(j){U.des=!!j.desembargador||!!j.gestor;U.assessoria=!!j.assessoria;U.tria=!!j.tria||!!j.gestor;iniciar(j.usuario,j.gestor);})
+/* 1/1/2027 (pedido do gestor): servidores só com o Compendium e a HERO (apoio/acessos.json › soCompendio). Depois do login, quem não é o gestor
+   vai ao Compendium (com a ficha pedida no endereço, ?ficha=, aberta lá); o Desembargador vai ao painel dele (/cmt/) e nele fica. Nada se apaga:
+   o login é o mesmo da HERO e as APIs seguem iguais. Dentro de quadro (iframe) não redireciona. */
+function soCompIr(j){if(!j||!j.soCompendio)return false;try{if(window.self!==window.top)return false;}catch(e){return false;}
+  var p=location.pathname,q='';try{q=new URLSearchParams(location.search).get('ficha')||'';}catch(e){}
+  if(j.desembargador&&/^\/cmt(\/|$)/.test(p))return false;
+  location.replace(j.desembargador&&!q?'/cmt/':'/compendio/'+(q?'?ficha='+encodeURIComponent(q):''));return true;}
+api('/api/login').then(function(j){if(soCompIr(j))return;U.des=!!j.desembargador||!!j.gestor;U.assessoria=!!j.assessoria;U.tria=!!j.tria||!!j.gestor;iniciar(j.usuario,j.gestor);})
   .catch(function(){if(CMTK||cmtEndereco())cmtModoLink();else entrada();});
 })();
 </script>

@@ -11,6 +11,40 @@ ROUTES = (
     'amicus/index.html', 'cognitio/index.html', 'caput/index.html',
     'modus/index.html', 'compendio/index.html', 'editor/index.html',
 )
+# 1/1/2027 (pedido do gestor): servidores só com o Compendium e a HERO (apoio/acessos.json › soCompendio). No Compendium e no Editor:
+# a quem tem soCompendio some o atalho "Ex Officio" da barra, e a ficha completa do processo abre aqui mesmo, como diálogo
+# (?ficha=<CNJ> no endereço, ou window.CMTFichaCompendio(cnj)), com a mesma ficha única do Ex Officio e do Caput (caput/assets).
+JS += r"""
+(function(){
+'use strict';
+var D=document,W=window,path=location.pathname;
+if(!/^\/(?:compendio|modus|editor|amicus\/compendium)(?:\/|$)/.test(path))return;
+var SES=null;
+function api(u,o){o=o||{};o.credentials='same-origin';o.cache='no-store';o.headers=Object.assign({'Content-Type':'application/json'},o.headers||{});
+  return fetch(u,o).then(function(r){return r.json().catch(function(){return {};}).then(function(j){if(!r.ok)throw new Error(j.erro||('HTTP '+r.status));return j;});});}
+function semOffice(){var n=0;(function tira(){D.querySelectorAll('a.amicus-office[href="/#inicio"]').forEach(function(a){a.remove();});if(++n<20)setTimeout(tira,300);})();}
+var carga=null;
+function carregaFicha(){if(W.CMTFicha)return Promise.resolve();if(carga)return carga;
+  carga=new Promise(function(ok,err){var l=D.createElement('link');l.rel='stylesheet';l.href='/caput/assets/css/95-ficha-unica.css';D.head.appendChild(l);
+    var s=D.createElement('script');s.src='/caput/assets/js/cmt-ficha.js';s.onload=function(){ok();};s.onerror=function(){carga=null;err(new Error('A ficha não carregou.'));};D.body.appendChild(s);});
+  return carga;}
+function aviso(t){try{var b=D.createElement('div');b.className='cmp-ficha-aviso';b.setAttribute('role','status');b.textContent=t;b.style.cssText='position:fixed;left:50%;bottom:18px;transform:translateX(-50%);z-index:2147483000;background:#203b39;color:#fff;padding:8px 14px;font:500 13px Figtree,system-ui,sans-serif;border-radius:4px;box-shadow:0 4px 16px rgba(0,0,0,.2)';D.body.appendChild(b);setTimeout(function(){b.remove();},5000);}catch(e){}}
+function abrir(cnj){cnj=String(cnj||'').trim();if(!cnj)return;
+  if(!SES||!SES.usuario){aviso('Entre com o seu nome e senha para abrir a ficha do processo.');return;}
+  carregaFicha().then(function(){W.CMTFicha.abrir(cnj,{lista:[],teor:true,avisar:aviso,
+    carregar:function(c){return api('/api/pauta?ficha='+encodeURIComponent(c));},
+    gravar:function(c,campos){return api('/api/pauta?ficha=1',{method:'POST',body:JSON.stringify({cnj:c,campos:campos})});},
+    irPara:function(){}});},function(e){aviso(e.message);});}
+W.CMTFichaCompendio=abrir;
+/* links para a ficha no Ex Officio (/?ficha=…) abrem a ficha aqui */
+D.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href]');if(!a||!SES||!SES.soCompendio)return;var u;try{u=new URL(a.getAttribute('href'),location.href);}catch(x){return;}
+  if(u.origin===location.origin&&/^\/(?:|office\/?|exofficio\/?|equipe\/?)$/.test(u.pathname)&&u.searchParams.get('ficha')){e.preventDefault();abrir(u.searchParams.get('ficha'));}},true);
+var q='';try{q=new URLSearchParams(location.search).get('ficha')||'';}catch(e){}
+if(q){try{var u=new URL(location.href);u.searchParams.delete('ficha');history.replaceState(null,'',u.pathname+(u.search||'')+u.hash);}catch(e){}}
+api('/api/login').then(function(j){SES=j;if(j.soCompendio)semOffice();if(q)abrir(q);},function(){SES=null;if(q)aviso('Entre com o seu nome e senha para abrir a ficha do processo.');});
+})();
+"""
+
 def apply(html):
     if 'id="amicus-shared-header"' in html:
         return html

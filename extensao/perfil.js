@@ -23,6 +23,9 @@
   function verComo() { try { var v = localStorage.getItem('hero-ver-como') || ''; return NIVEIS.indexOf(v) >= 0 ? v : ''; } catch (e) { return ''; } }
   /* Monitoramento: o desenvolvedor (salvo quando vê como outro perfil) e quem ele designar (api/acesso.js › monitoramento) */
   function monitor() { var S = window.MutaSessao && MutaSessao.estado ? MutaSessao.estado() : null; if (!S || S.estado !== 'on') return false; return (real() === 'desenvolvedor' && !verComo()) || !!S.monitoramento; }
+  /* 1/1/2027 (pedido do gestor): servidores só com o Compendium e a HERO (apoio/acessos.json › soCompendio, pelo login). Sem atalhos para o
+     Ex Officio (Controle de pauta, Triagem, Caput); a ficha completa abre no Compendium. O desenvolvedor vê assim no "ver como". */
+  function soCompendio() { var S = window.MutaSessao && MutaSessao.estado ? MutaSessao.estado() : null; if (!S || S.estado !== 'on') return false; if (real() === 'desenvolvedor') return !!verComo(); return !!S.soCompendio; }
   function nivel() { var r = real(); return r === 'desenvolvedor' && verComo() ? verComo() : r; }
   function simples() {
     var n = nivel(); if (n !== 'servidor' && n !== 'assessor') return false;
@@ -38,11 +41,12 @@
     if (sm) sm.textContent = novo ? novo[1] : sm.dataset.orig;
   }
   function aplicar() {
-    var n = nivel() + (monitor() ? '+mon' : '') + (simples() ? '+s' : ''); if (n === atual) return;
+    var n = nivel() + (monitor() ? '+mon' : '') + (simples() ? '+s' : '') + (soCompendio() ? '+c' : ''); if (n === atual) return;
     atual = n; n = nivel();
     var h = document.documentElement;
     if (n) h.dataset.heroPerfil = n; else delete h.dataset.heroPerfil;
     if (simples()) h.dataset.heroSimples = '1'; else delete h.dataset.heroSimples;
+    if (soCompendio()) h.dataset.heroSocomp = '1'; else delete h.dataset.heroSocomp;
     /* as abas da barra têm regras próprias de exibição: o estilo em linha com !important vence todas */
     /* o Corretor vira "Produção" e mostra só a Conformidade da minuta (acórdão ou monocrática) */
     rotular('tab-min', h.dataset.heroSimples ? ['Produção', 'Conformidade da minuta'] : null);
@@ -57,6 +61,7 @@
   window.MutaPerfil = {
     nivel: nivel, real: real,
     monitor: monitor,
+    soCompendio: soCompendio,
     simples: simples,
     /* rótulo igual ao da Coordenação › Equipe */
     rotulo: function () { return { desenvolvedor: 'Desenvolvedor', desembargador: 'Desembargador', assessor: 'Assessoria', servidor: 'Equipe' }[nivel()] || ''; },

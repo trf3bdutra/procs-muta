@@ -18,9 +18,18 @@ function equipe() {
   Object.values(U).forEach(x => { out[norm(x.nome)] = x.nome; }); extra.forEach(n => { if (!out[norm(n)]) out[norm(n)] = n; });
   return Object.values(out).sort((a, b) => a.localeCompare(b, 'pt'));
 }
+/* 1/1/2027 (pedido do gestor): login próprio do Desembargador — "Dr. Carlos Muta", no topo da tela de entrada, com senha exclusiva
+   (variável CMT_SENHA_DESEMBARGADOR na Vercel; sem ela, a opção não aparece). A sessão é a do perfil dele no cadastro (CMT_CONTA_DESEMBARGADOR, padrão "CM"),
+   e quem entra por ela vai ao Painel do Desembargador (/cmt/). */
+const DES_LOGIN = 'Dr. Carlos Muta';
+const desConta = () => String(process.env.CMT_CONTA_DESEMBARGADOR || 'CM').trim() || 'CM';
+const desSenha = () => String(process.env.CMT_SENHA_DESEMBARGADOR || '');
+/* nomes da tela de entrada: o Desembargador primeiro (quando a senha dele está configurada), sem repetir a conta dele, e depois a equipe */
+function entrada() { const E = equipe(); if (!desSenha()) return E; return [DES_LOGIN].concat(E.filter(n => norm(n) !== norm(desConta()))); }
 function igual(a, b) { const x = Buffer.from(String(a)), y = Buffer.from(String(b)); return x.length === y.length && crypto.timingSafeEqual(x, y); }
 function conferir(usuario, senha) {
   const k = norm(usuario), U = usuarios();
+  if (k === norm(DES_LOGIN)) return desSenha() && igual(desSenha(), senha) ? desConta() : null;
   if (U[k]) return igual(U[k].senha, senha) ? U[k].nome : null;
   const time = process.env.TEAM_LOGIN_PASSWORD, nomes = equipe();
   const n = nomes.find(x => norm(x) === k);
@@ -203,7 +212,9 @@ async function acessos(usuario) {
      cargo Desembargador, "corrige", e as marcas heroSimples (versão simples) e monitora (Monitoramento); as listas antigas de acessos.json ainda valem */
   const desembargador = tem(P.desembargador) || !!(reg && /^desembargador/i.test(String(reg.cargo || ''))), editor = desembargador || tem(P.editor) || !!(reg && reg.edita === true), avancado = editor || tem(P.avancado);
   return { perfil: desembargador ? 'desembargador' : editor ? 'editor' : avancado ? 'avancado' : 'equipe', avancado, editor, desembargador, assessoria: !!(reg && reg.papel === 'assessoria'), monitoramento: tem(P.monitoramento) || !!(reg && reg.monitora === true), versaoSimples: tem(P.versaoSimples) || !!(reg && reg.heroSimples === true),
-    papel: reg ? (reg.papel === 'assessoria' ? 'Assessoria' : 'Equipe') : '', tria: !!(reg && reg.tria === true), edita: !!(reg && reg.edita === true), cargo: reg ? String(reg.cargo || '') : '', corrige: !!(reg && (reg.correcao != null ? reg.correcao : reg.papel === 'assessoria')), minuta: !!(reg && (reg.minuta != null ? reg.minuta : reg.papel === 'equipe')) };
+    papel: reg ? (reg.papel === 'assessoria' ? 'Assessoria' : 'Equipe') : '', tria: !!(reg && reg.tria === true), edita: !!(reg && reg.edita === true), cargo: reg ? String(reg.cargo || '') : '', corrige: !!(reg && (reg.correcao != null ? reg.correcao : reg.papel === 'assessoria')), minuta: !!(reg && (reg.minuta != null ? reg.minuta : reg.papel === 'equipe')),
+    /* 1/1/2027 (pedido do gestor): servidores só com o Compendium e a HERO — apoio/acessos.json › soCompendio (o gestor nunca) */
+    soCompendio: !!(ACC.a.soCompendio && ACC.a.soCompendio.ativo !== false && ACC.a.soCompendio.ativo) && !gestor(usuario) && !tem(ACC.a.soCompendio.exceto) };
 }
 /* arquivos grandes (mais de 1 MB) vêm pelo blob. O texto fica guardado nesta instância do servidor e só é baixado
    de novo quando o arquivo muda no GitHub (a conferência do sha é uma consulta leve). */
@@ -300,6 +311,6 @@ async function quemConsulta(req) {
     return { nome: o.n || 'consulta', versao: o.v, usuario: 'Consulta · ' + (o.n || 'sem nome') };
   } catch (e) { return null; }
 }
-module.exports = { origemOk, diaLocal, fimDoDia, ghFetch, gh, token, gestor, norm, equipe, conferir, emitir, sair, quem, exigir, lerJson, gravarJson, dataOk, acessos, lerGrande, commitArquivos,
+module.exports = { origemOk, diaLocal, fimDoDia, ghFetch, gh, token, gestor, norm, equipe, entrada, DES_LOGIN, conferir, emitir, sair, quem, exigir, lerJson, gravarJson, dataOk, acessos, lerGrande, commitArquivos,
   cfgTriagem, chaveTriagem, confereChaveTriagem, emitirTriagem, sairTriagem, quemTriagem,
   cfgConsulta, chaveConsulta, confereChaveConsulta, emitirConsulta, sairConsulta, quemConsulta };

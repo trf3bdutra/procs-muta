@@ -80,7 +80,7 @@
     if(sw.parentNode!==faixa||faixa.firstChild!==sw)faixa.insertBefore(sw,faixa.firstChild);
     sw.hidden=true; /* 0.88.25: a chave Processo | Gabinete saiu */
     ['tab-pauta','tab-urg'].forEach(function(id){var b=$(id);if(b&&b.parentNode!==slot)slot.appendChild(b);});
-    var pa=$('tab-pauta'),lb=pa&&pa.querySelector('.nav-text b');if(pa)pa.hidden=!q.on||mon;if(lb)lb.textContent='Controle de pauta';
+    var pa=$('tab-pauta'),lb=pa&&pa.querySelector('.nav-text b');if(pa)pa.hidden=!q.on||mon||!!(window.MutaPerfil&&MutaPerfil.soCompendio&&MutaPerfil.soCompendio());if(lb)lb.textContent='Controle de pauta';
     if(mon){var cb=window.MutaMonitor&&MutaMonitor.cabecalho&&MutaMonitor.cabecalho();if(cb&&cb.parentNode)cb.parentNode.removeChild(cb);}
     /* botões do modo Gabinete, no rodapé */
     var pdP=window.MutaPainelGab&&MutaPainelGab.pode?!!MutaPainelGab.pode(q):!!(q.gestor||q.des);
@@ -976,6 +976,7 @@
     if(t==='dil'){if(window.MutaAbas)(MutaAbas.diligencias||MutaAbas.ir)('dil');return;}
     if(t==='gab')return irDeliberar(k);
     if(t==='pront'){var BR=window.MutaProntuarioBridge;if(window.MutaAbas)MutaAbas.ir('pront');if(BR&&BR.abrirProcesso)BR.abrirProcesso(k);return;}
+    if(t==='site'&&window.MutaPerfil&&MutaPerfil.soCompendio&&MutaPerfil.soCompendio())return;
     if(t==='site'){var u=site()+'/#controle:'+k;try{if(window.chrome&&chrome.tabs&&chrome.tabs.create){chrome.tabs.create({url:u});return;}}catch(e){}window.open(u,'_blank','noopener');return;}
     /* com: a Comunicação completa; com:<grupo> abre com aquele grupo do Para deliberar expandido */
     if(k){X.categoriasFechadas.decidir=false;X.categoriasFechadas[k]=false;}

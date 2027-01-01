@@ -2924,7 +2924,7 @@ function hpResPill(){var res=S(V('producao','Voto - Resultado'));if(!res)return 
   return '<span class="hp-res-pill r-'+k+'" title="Resultado: '+esc(res)+'">'+SV('<circle cx="12" cy="12" r="8"/><path d="M8.5 12h7"/>',11)+'<small>Resultado</small><b>'+esc(hpResAbrev(res))+'</b></span>';}
 /* 0.82.16: o botão Ficha abre o site (Ex Officio) com o diálogo padrão da ficha do processo (gabinete-cmt.com/?ficha=<CNJ>, padrao/ficha-dialogo.js);
    antes grava o que estiver na fila do painel. Sem número de processo, cai na ficha por cima do painel. */
-function hpFichaDialogo(){var c=S(G.cnj);if(!c){G.hpFicha=true;render();return;}var u=SITE+'/?ficha='+encodeURIComponent(c);
+function hpFichaDialogo(){var c=S(G.cnj);if(!c){G.hpFicha=true;render();return;}var u=SITE+((window.MutaPerfil&&MutaPerfil.soCompendio&&MutaPerfil.soCompendio())?'/compendio/?ficha=':'/?ficha=')+encodeURIComponent(c);/* 1/1/2027: servidores abrem a ficha no Compendium */
   var abre=function(){try{if(window.chrome&&chrome.tabs&&chrome.tabs.create){chrome.tabs.create({url:u});return;}}catch(e){}window.open(u,'_blank','noopener');};
   gravarJa().then(abre,abre);}
 function hpFicha(){if(!G.hpFicha)return '';var A=((G.F&&G.F.abas)||[]).map(function(a){var g=grupos(a.aba,null,function(){return false;});return g?'<h3 class="hp-fa">'+esc(a.aba)+'</h3>'+g:'';}).join('');

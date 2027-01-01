@@ -186,6 +186,7 @@ function abrirAba(i,escolha){
   /* 0.88.1: as Diligências do cabeçalho abrem num balão; o painel completo, por MutaAbas.diligencias */
   if(NOMES[i]==='dil'&&!dilCompleta&&!($('tab-dil')&&$('tab-dil').closest('#pv-nav-main'))&&window.MutaGestao&&MutaGestao.dilPop){MutaGestao.dilPop();return;} /* 0.89.0: no rodapé, abre o quadro completo */
   /* 0.82.17: o botão Pauta abre o Controle de pauta do site (gabinete-cmt.com/#controle); Solicitações e Sustentações ficam no Monitoramento */
+  if(NOMES[i]==='pauta'&&window.MutaPerfil&&MutaPerfil.soCompendio&&MutaPerfil.soCompendio())return;
   if(NOMES[i]==='pauta'){var up=((window.Muta&&Muta.SITE)||'https://gabinete-cmt.com')+'/#controle';try{if(window.chrome&&chrome.tabs&&chrome.tabs.create){chrome.tabs.create({url:up});return;}}catch(e){}window.open(up,'_blank','noopener');return;}
   selectTab(mainTabs,i);var n=NOMES[i];
   /* 0.87: o modo (Processo | Gabinete) segue a aba aberta; Diligências e Notificações não mudam o modo */
