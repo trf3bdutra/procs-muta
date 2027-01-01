@@ -46,7 +46,7 @@ function correio(resp){var to=[].map.call(document.querySelectorAll('#pp input:c
 function pronto(resp){var c=correio(resp);$('f').hidden=true;$('fim').hidden=false;$('ol').href=c.ol;$('ml').href=c.ml;st('Resposta registrada no Gabinete CMT. Falta enviar o e-mail.');return c;}
 if(!id){st('Nenhuma dúvida ou pedido indicado.','Abrir o painel');return;}
 api('/api/painel?cmt=1&responder='+encodeURIComponent(id)).then(function(j){
-  T=j;$('qm').textContent=(j.tipo==='duvida'?'Dúvida':'Pedido de '+j.tipo)+(j.numero?' · '+j.numero:'');$('q').textContent=(j.tipo==='duvida'?j.titulo+(j.texto?'\n':''):'')+j.texto;
+  T=j;$('qm').textContent=(j.tipo==='duvida'?'Dúvida':'Pedido de '+j.tipo)+(j.numero?' · '+j.numero:'');$('q').textContent=(j.tipo==='duvida'&&!/^Dúvida\s*(·\s*[\d.\-]+\s*)?$/.test(j.titulo)?j.titulo+(j.texto?'\n':''):'')+j.texto;
   if(!$('q').textContent)$('q').textContent=j.titulo;
   if(j.tipo!=='duvida'){$('opb').hidden=false;$('txl').textContent='Observação, se houver';}
   j.pessoas.forEach(function(p,i){var l=el('label','d'),c=el('input');c.type='checkbox';c.value=p.email;c.checked=!i&&!!p.email;c.disabled=!p.email;var d=el('span','',p.nome+' ');d.append(el('small','',p.papel+' · '+(p.email||'sem e-mail cadastrado')));l.append(c,d);$('pp').append(l);});

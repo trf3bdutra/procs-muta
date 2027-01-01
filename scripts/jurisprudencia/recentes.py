@@ -30,7 +30,7 @@ def materia(ementa):
 
 
 # título curto para a lista: os verbetes que dizem a matéria, sem a classe e o ramo, em caixa baixa
-GENERICO = re.compile(r"^(direito|processual|processo civil|apela[çc]|remessa|reexame|agravo|recurso|mandado de seguran|a[çc][ãa]o (ordin|civil|de)|ementa|ju[íi]zo de retrata)", re.I)
+GENERICO = re.compile(r"^(direito|processual|processo civil|apela[çc]|remessa|reexame|agravo|embargos de declara|recurso|mandado de seguran|a[çc][ãa]o (ordin|civil|de)|ementa|ju[íi]zo de retrata)", re.I)
 SIGLAS = set("INSS BPC LOAS SUS FGTS CEF STF STJ TNU EC CDA ICMS PIS COFINS INCRA IBAMA ANTT ANATEL ANVISA CNIS DER DIB DII PPP EPI SFH MCMV FAR FIES OAB CREA CRM CPC CF IRPF IRPJ CSLL IPI ISS MS MP LC CNJ TRF GDASS RMI RPPS RGPS CTPS IN UFMS IFMS DNIT FUNAI FUNASA IRDR PAD NB TR IPCA INPC SELIC".split())
 DIZ = re.compile(r"\b(nego|dou|julgo|n[ãa]o conhe[çc]o|conhe[çc]o|homologo|defiro|indefiro|declino|rejeito|acolho|extingo|reconhe[çc]o|determino|concedo|anulo|reconsidero)\b", re.I)
 
