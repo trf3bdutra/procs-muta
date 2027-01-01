@@ -284,18 +284,24 @@ async function responderDeliberacao(a, u) {
   return { ok: true, id: a.id, resposta: texto, para: t.creator || '' };
 }
 
-/* ementário recente da Turma (scripts/jurisprudencia/recentes.py, gerado na publicação): Gab. A, o Relator; Gabs. B e C */
+/* ementário recente da Turma (scripts/jurisprudencia/recentes.py, gerado na publicação): Gab. A, o Relator; Gabs. B e C.
+   Cada filtro traz as suas opções com a contagem feita sob os demais filtros, como no Ementário do site. O precedente inteiro abre
+   no Compendium (Relator) ou no Amicus (demais gabinetes), já aberto: #v=ement&proc=<número>&abre=<A|M>-<data> */
 const EMENTARIO = () => { try { return require('./_ementario.json').itens || []; } catch (e) { throw erro(503, 'Ementário fora do ar.'); } };
 const MATERIAS = ['Previdenciário', 'Administrativo', 'Tributário', 'Civil', 'Saúde', 'Processual'];
+const RESULTADOS = ['Provido', 'Parcialmente provido', 'Desprovido', 'Não conhecido', 'Prejudicado', 'Embargos acolhidos', 'Embargos rejeitados'];
 const NOMES = s => String(s || '').toLowerCase().replace(/(^|\s)(\S)/g, (m, x, y) => x + y.toUpperCase()).replace(/\b(De|Da|Do|Dos|Das)\b/g, x => x.toLowerCase());
 async function verEmentario(a) {
-  const g = a.gabinete || 'A', L0 = EMENTARIO().filter(x => x.g === g && (!a.tipo || x.t === (a.tipo === 'acordao' ? 'A' : 'M'))), L1 = a.materia ? L0.filter(x => x.m === a.materia) : L0;
-  return { gabinete: g, total: L1.length, ate: (L0[0] || {}).d || '', materias: MATERIAS.map(m => ({ materia: m, n: L0.filter(x => x.m === m).length })).filter(x => x.n),
-    itens: L1.slice(0, Math.min(Number(a.limite) || 20, 40)).map(x => ({ id: x.id, tipo: x.t === 'A' ? 'acordao' : 'monocratica', cnj: x.n, classe: x.c, data: x.d, relator: NOMES(x.rl), materia: x.m, titulo: limpo(x.a, 160), resultado: limpo(x.r.replace(/^por unanimidade,?\s*/i, ''), 90) })) };
-}
-async function verEmenta(a) {
-  const x = EMENTARIO().find(y => y.id === a.id); if (!x) throw erro(404, 'Julgado fora do ementário recente.');
-  return { id: x.id, cnj: x.n, classe: x.c, data: x.d, relator: NOMES(x.rl), resultado: x.r, blocos: trechos(x.e).map((t, i) => ({ titulo: (x.t === 'A' ? 'Ementa' : 'Dispositivo') + (i ? ' (' + (i + 1) + ')' : ''), texto: t })) };
+  const g = a.gabinete || 'A', hj = hoje(), base = EMENTARIO().filter(x => x.g === g);
+  const F = { tipo: x => x.t === (a.tipo === 'acordao' ? 'A' : 'M'), materia: x => x.m === a.materia, resultado: x => x.k === a.resultado, assunto: x => x.a === a.assunto, dias: x => dias(hj, x.d) <= a.dias };
+  const com = menos => base.filter(x => Object.keys(F).every(k => k === menos || a[k] == null || F[k](x)));
+  const conta = (k, campo, ordem) => { const n = {}; com(k).forEach(x => { if (x[campo] && (k !== 'assunto' || x.t === 'A')) n[x[campo]] = (n[x[campo]] || 0) + 1; }); return (ordem ? ordem.filter(v => n[v]) : Object.keys(n).sort((x, y) => n[y] - n[x]).slice(0, 8)).map(v => ({ valor: v, n: n[v] })); };
+  const L1 = com(), semTipo = com('tipo'), semDias = com('dias');
+  return { gabinete: g, total: L1.length, ate: (base[0] || {}).d || '', de: (base[base.length - 1] || {}).d || '',
+    filtros: { tipo: [['acordao', 'A'], ['monocratica', 'M']].map(([valor, t]) => ({ valor, n: semTipo.filter(x => x.t === t).length })), resultado: conta('resultado', 'k', RESULTADOS), materia: conta('materia', 'm', MATERIAS),
+      assunto: conta('assunto', 'a').filter(x => x.n > 1), dias: [60, 120].map(n => ({ valor: n, n: semDias.filter(x => dias(hj, x.d) <= n).length })) },
+    itens: L1.slice(0, Math.min(Number(a.limite) || 20, 40)).map(x => ({ id: x.id, tipo: x.t === 'A' ? 'acordao' : 'monocratica', cnj: x.n, classe: x.c, data: x.d, relator: NOMES(x.rl), materia: x.m, assunto: x.a, detalhe: x.x, classeResultado: x.k, resultado: x.r, tese: x.s, ementa: x.e,
+      link: 'https://www.gabinete-cmt.com/' + (g === 'A' ? 'compendio' : 'amicus') + '/#v=ement&proc=' + x.n + '&abre=' + x.t + '-' + x.d })) };
 }
 
 /* calendário do gabinete, como no painel (/cmt): marcos (P I E L) e sessões (S) por dia, produção lançada e as próximas três sessões.
@@ -383,8 +389,7 @@ const FERR = [
   T('ver_ficha', 'Ver a ficha do processo', 'Resumo da ficha de um processo: fase, quem minuta e quem corrige, caso, sínteses, questões, sentença, admissibilidade e próxima ação. Processo sigiloso vem sem partes nem textos.', { cnj: CNJ }, ['cnj'], verFicha, true),
   T('ver_avisos', 'Ver as notificações', 'Notificações do Desembargador (dúvidas, pedidos de retirada e adiamento, sustentação oral, preferência, urgências que chegaram, decisões urgentes para assinar, votos e decisões prontos) e o resumo do dia: entradas, saídas, minutas, correções e decisões.', {}, [], verAvisos, true),
   T('ver_calendario', 'Ver o calendário', 'Calendário do gabinete no mês: marcos das sessões, sessões, minutas lançadas por dia e as três próximas sessões.', { mes: S('Mês, AAAA-MM; sem ele, o atual', { pattern: '^20\\d{2}-(0[1-9]|1[0-2])$' }) }, [], verCalendario, true),
-  T('ver_ementario', 'Ver o ementário', 'Julgados recentes da Turma Regional de MS, por gabinete (A, o Relator Carlos Muta; B e C, os demais), do mais novo para o mais antigo, com matéria, título e resultado.', { gabinete: S('Gabinete', { enum: ['A', 'B', 'C'] }), tipo: S('Espécie', { enum: ['acordao', 'monocratica'] }), materia: S('Matéria', { enum: MATERIAS }), limite: { type: 'integer', minimum: 1, maximum: 40 } }, [], verEmentario, true),
-  T('ver_ementa', 'Ver a ementa', 'Ementa inteira do acórdão, ou dispositivo da monocrática, pelo id do ementário.', { id: S('Id do julgado', { pattern: '^[A-Z]{1,2}\\d{3,7}$' }) }, ['id'], verEmenta, true),
+  T('ver_ementario', 'Ver o ementário', 'Julgados recentes da Turma Regional de MS, por gabinete (A, o Relator Carlos Muta; B e C, os demais), do mais novo para o mais antigo, com assunto, resultado, tese, início da ementa e o endereço do precedente; filtra por espécie, resultado, matéria, assunto e período.', { gabinete: S('Gabinete', { enum: ['A', 'B', 'C'] }), tipo: S('Espécie', { enum: ['acordao', 'monocratica'] }), resultado: S('Resultado', { enum: RESULTADOS }), materia: S('Matéria', { enum: MATERIAS }), assunto: S('Assunto, como veio nos filtros'), dias: { type: 'integer', minimum: 1, maximum: 400 }, limite: { type: 'integer', minimum: 1, maximum: 40 } }, [], verEmentario, true),
   T('responder_deliberacao', 'Responder dúvida ou pedido', 'Responde uma dúvida dirigida ao Desembargador ou defere ou indefere pedido de retirada ou adiamento. Deferir registra também a situação na pauta. Conclui a diligência.', { id: S('Id da dúvida ou do pedido'), resposta: S('Resposta', { enum: RESPOSTAS }) }, ['id', 'resposta'], responderDeliberacao),
   T('informar_liberacao', 'Informar liberação', 'Registra no Gabinete CMT que o voto foi liberado, ou desfaz. Não libera o voto no PJe.', { sessao: SES, cnj: CNJ, desfazer: DESF }, ['sessao', 'cnj'], informarLiberacao),
   T('informar_liberacao_lote', 'Informar liberação em lote', 'Registra a liberação dos votos já corrigidos da lista. Não libera no PJe. Devolve quantos restam.', { sessao: SES, cnjs: { type: 'array', items: CNJ, minItems: 1, maxItems: 40 } }, ['sessao', 'cnjs'], informarLiberacaoLote),

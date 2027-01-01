@@ -119,7 +119,7 @@ test('designar mantém o nome não informado; fora da equipe é recusado; erro d
 test('leituras marcadas como leitura; gravações, não', async () => {
   const m = montar(), t = (await m.tokens(await m.entrar('CM', 'senha-cm'))).body.access_token;
   const l = (await m.http('POST', {}, { jsonrpc: '2.0', id: 1, method: 'tools/list' }, { authorization: 'Bearer ' + t })).body.result.tools;
-  assert.deepEqual(l.filter(x => x.annotations.readOnlyHint).map(x => x.name), ['ver_pauta', 'ver_gabinete', 'ver_ficha', 'ver_avisos', 'ver_calendario', 'ver_ementario', 'ver_ementa']);
+  assert.deepEqual(l.filter(x => x.annotations.readOnlyHint).map(x => x.name), ['ver_pauta', 'ver_gabinete', 'ver_ficha', 'ver_avisos', 'ver_calendario', 'ver_ementario']);
   assert.ok(l.every(x => !x.fn));
 });
 test('trocar a senha própria do Desembargador também derruba os acessos dele', async () => {
@@ -162,17 +162,18 @@ test('responder_deliberacao: deferir grava a situação e a resposta; indeferir,
   assert.equal(m.posts.length, 3); assert.equal(m.posts[2].b.texto, 'Retirada indeferida.');
   await f('responder_deliberacao', { id: 'd1', resposta: 'De acordo' }); assert.equal(m.posts[3].b.texto, 'De acordo.');
 });
-test('ementário: por gabinete e matéria, com a ementa inteira em trechos', async () => {
-  const e = api('_ementario.json'); require.cache[e] = { id: e, filename: e, loaded: true, exports: { itens: [
-    { id: 'A1000', t: 'A', g: 'A', n: A, c: 'ApCiv', d: '2026-12-07', rl: 'CARLOS MUTA', m: 'Civil', a: 'Atraso na entrega', r: 'por unanimidade, negou provimento à apelação', e: 'Frase longa da ementa. '.repeat(30) },
-    { id: 'CM1000', t: 'M', g: 'B', n: B, c: 'AI', d: '2026-12-08', rl: 'JEAN MARCOS', m: '', a: 'Nego provimento', r: '', e: 'Nego provimento.' }] } };
-  const M = require('module'), res = M._resolveFilename; M._resolveFilename = function (r, ...x) { return r === './_ementario.json' ? e : res.call(this, r, ...x); };
+test('ementário: por gabinete, com filtros contados sob os demais e o endereço que abre o precedente', async () => {
+  const x = (id, t, g, d, m, k, a) => ({ id, t, g, n: A, c: 'ApCiv', d, rl: 'CARLOS MUTA', m, k, a, x: '', r: '', s: 'Tese.', e: 'EMENTA.' });
+  const e = api('_ementario.json'); require.cache[e] = { id: e, filename: e, loaded: true, exports: { itens: [x('A1', 'A', 'A', '2026-12-07', 'Civil', 'Provido', 'Seguro'), x('A2', 'A', 'A', '2026-10-01', 'Civil', 'Desprovido', 'Seguro'), x('M1', 'M', 'A', '2026-09-01', '', 'Desprovido', 'Nego'), x('C1', 'A', 'B', '2026-12-01', 'Civil', 'Provido', 'Outro')] } };
+  const M = require('module'), res = M._resolveFilename; M._resolveFilename = function (r, ...y) { return r === './_ementario.json' ? e : res.call(this, r, ...y); };
   try {
-    const f = await montar().logar(), r = (await f('ver_ementario', {})).structuredContent;
-    assert.deepEqual([r.total, r.itens[0].relator, r.itens[0].resultado, r.materias], [1, 'Carlos Muta', 'negou provimento à apelação', [{ materia: 'Civil', n: 1 }]]);
-    assert.equal((await f('ver_ementario', { gabinete: 'B' })).structuredContent.itens[0].tipo, 'monocratica');
-    const x = (await f('ver_ementa', { id: 'A1000' })).structuredContent; assert.ok(x.blocos.length > 1 && x.blocos.every(b => b.texto.length <= 300));
-    assert.equal((await f('ver_ementa', { id: 'A9999' })).isError, true);
+    const f = await montar().logar(), r = (await f('ver_ementario', { resultado: 'Desprovido', tipo: 'acordao' })).structuredContent;
+    assert.deepEqual([r.total, r.itens[0].id, r.itens[0].relator], [1, 'A2', 'Carlos Muta']);
+    assert.deepEqual(r.filtros.resultado, [{ valor: 'Provido', n: 1 }, { valor: 'Desprovido', n: 1 }]); assert.deepEqual(r.filtros.tipo.map(y => y.n), [1, 1]);
+    assert.equal(r.itens[0].link, 'https://www.gabinete-cmt.com/compendio/#v=ement&proc=' + A + '&abre=A-2026-10-01');
+    assert.equal((await f('ver_ementario', { dias: 60 })).structuredContent.total, 1);
+    assert.match((await f('ver_ementario', { gabinete: 'B' })).structuredContent.itens[0].link, /\/amicus\//);
+    assert.equal((await f('ver_ementario', { resultado: 'Talvez' })).isError, true);
   } finally { M._resolveFilename = res; delete require.cache[e]; }
 });
 test('ver_calendario: semanas inteiras, marcos com a ordem da sessão, produção e sessão não publicada fora', async () => {
