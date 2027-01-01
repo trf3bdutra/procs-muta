@@ -22,11 +22,14 @@ function montar() {
   const lib = { norm, diaLocal: () => '2027-01-03', dataOk: s => /^\d{4}-\d{2}-\d{2}$/.test(s || ''), equipe: () => ['CM', 'Ana', 'Bruno'], gestor: u => norm(u) === 'BRUNO',
     conferir: (u, s) => { const x = JSON.parse(process.env.CMT_USERS_JSON), k = Object.keys(x).find(n => norm(n) === norm(u)); return k && x[k] === s ? k : null; },
     acessos: async u => ({ desembargador: norm(u) === 'CM' }),
+    lerGrande: async r => { throw new Error('404 ' + r); },
     lerJson: async r => { if (!arq[r]) throw Object.assign(new Error('404'), { status: 404 }); return { dados: arq[r], sha: 'x' }; } };
   const posts = [], cmt = async (req, res, u) => { posts.push({ u, b: req.body });
     const b = req.body, i = arq['acervo/sessoes/2027-01-29.json'].itens.find(x => x.cnj === b.cnj);
     if (b.acao === 'liberar') { i.dataLiberacao = b.desfazer ? '' : '2027-01-03'; return res.status(200).json({ ok: true, dataLiberacao: i.dataLiberacao }); }
     if (b.acao === 'etapa') { i[b.campo] = b.desfazer ? '' : '2027-01-03'; return res.status(200).json({ ok: true }); }
+    if (b.acao === 'situacao') return res.status(200).json({ ok: true, resultado: b.valor });
+    if (b.acao === 'responder') return res.status(200).json({ ok: true, task: {} });
     if (b.acao === 'designar') return res.status(200).json({ ok: true, cnj: b.cnj, servidor: b.servidor, corretor: b.corretor });
     return res.status(409).json({ erro: 'Recusado pelo painel.' }); };
   const fichas = [{ processo: A, triagem: { 'Urgência': 'x' }, c: { urgTipo: 'Liminar', urgSit: 'Pendente · não apreciada', urgEm: '2026-12-30' } },
@@ -116,7 +119,7 @@ test('designar mantém o nome não informado; fora da equipe é recusado; erro d
 test('leituras marcadas como leitura; gravações, não', async () => {
   const m = montar(), t = (await m.tokens(await m.entrar('CM', 'senha-cm'))).body.access_token;
   const l = (await m.http('POST', {}, { jsonrpc: '2.0', id: 1, method: 'tools/list' }, { authorization: 'Bearer ' + t })).body.result.tools;
-  assert.deepEqual(l.filter(x => x.annotations.readOnlyHint).map(x => x.name), ['ver_pauta', 'ver_gabinete', 'ver_ficha', 'ver_avisos', 'ver_calendario']);
+  assert.deepEqual(l.filter(x => x.annotations.readOnlyHint).map(x => x.name), ['ver_pauta', 'ver_gabinete', 'ver_ficha', 'ver_avisos', 'ver_calendario', 'ver_ementario', 'ver_ementa']);
   assert.ok(l.every(x => !x.fn));
 });
 test('trocar a senha própria do Desembargador também derruba os acessos dele', async () => {
@@ -137,13 +140,40 @@ test('ver_ficha: só blocos preenchidos, etapa da pauta; sigiloso sem partes nem
   assert.equal(s.sigiloso, true); assert.deepEqual(s.blocos, []); assert.ok(!JSON.stringify(s).includes('SEGREDO'));
   assert.equal((await f('ver_ficha', { cnj: '5999999-99.2024.4.03.6000' })).isError, true);
 });
-test('ver_avisos: minutado e corrigido, urgência de entrada e questão urgente dirigida a ele; o já liberado não avisa', async () => {
+test('ver_avisos: dúvida, pedido, sustentação, urgência e o que ficou pronto; resumo do dia; o já liberado não avisa', async () => {
   const m = montar();
   Object.assign(m.arq['acervo/sessoes/2027-01-29.json'].itens[3], { dataLiberacao: '2027-01-03' });
-  m.arq['apoio/equipe-pendencias.json'].registros.push({ title: 'Tutela do item 3', stage: 'todo', urgency: 'Urgente', assignee: 'CM', creator: 'Ana', numero: C }, { title: 'De outro', stage: 'todo', urgency: 'Urgente', assignee: 'Ana' });
-  const r = (await (await m.logar())('ver_avisos', {})).structuredContent;
-  assert.deepEqual([r.corrigidos, r.urgencias, r.questoes], [1, 1, 1]);
-  assert.equal(r.itens.find(x => x.tipo === 'corrigido').cnj, C); assert.equal(r.itens.find(x => x.tipo === 'urgencia').cnj, A);
+  m.arq['apoio/equipe-pendencias.json'].registros.push({ id: 'd1', title: 'Dúvida · ' + C, description: 'Aplica o tema?', stage: 'todo', assignee: 'CM', creator: 'Ana', numero: C, criadoEm: '2027-01-04T01:30:00Z' }, { id: 'x', title: 'De outro', stage: 'todo', urgency: 'Urgente', assignee: 'Ana' },
+    { id: 'p1', title: 'Pedido de adiamento · ' + A, razao: 'Falta mídia', stage: 'todo', assignee: 'Bruno', creator: 'Ana', numero: A, sessao: '2027-01-29' });
+  m.arq['apoio/sustentacoes.json'] = { registros: [{ cnj: A, tipo: 'Presencial', data: '2027-01-29', recebidoEm: '2027-01-02T12:00:00Z', advogado: 'Fulano' }, { cnj: B, tipo: 'Preferência', data: '2026-12-01', recebidoEm: '2027-01-02T12:00:00Z' }] };
+  const r = (await (await m.logar())('ver_avisos', {})).structuredContent, n = t => r.itens.filter(x => x.tipo === t).map(x => x.cnj);
+  assert.deepEqual(['corrigido', 'urgencia', 'duvida', 'pedido', 'sustentacao', 'preferencia'].map(n), [[C], [A], [C], [A], [A], []]);
+  assert.equal(r.itens.find(x => x.tipo === 'duvida').detalhe, 'Aplica o tema?'); assert.equal(r.responder, 2);
+  assert.deepEqual([r.dia.entradas, r.dia.entradasUrgentes, r.dia.liberadas, r.dia.saidas, r.dia.prontas], [1, 1, 1, 1, 1]);
+});
+test('responder_deliberacao: deferir grava a situação e a resposta; indeferir, só a resposta; dúvida não se defere', async () => {
+  const m = montar(), P = m.arq['apoio/equipe-pendencias.json'].registros, s = '2027-01-29';
+  P.push({ id: 'p1', title: 'Pedido de retirada · ' + A, stage: 'todo', creator: 'Ana', numero: A, sessao: s }, { id: 'd1', title: 'Dúvida', stage: 'todo', assignee: 'CM' });
+  const f = await m.logar();
+  assert.equal((await f('responder_deliberacao', { id: 'd1', resposta: 'Deferir' })).isError, true); assert.equal(m.posts.length, 0);
+  assert.equal((await f('responder_deliberacao', { id: 'p1', resposta: 'Deferir' })).structuredContent.resposta, 'Retirada deferida.');
+  assert.deepEqual(m.posts.map(x => [x.b.acao, x.b.valor || x.b.texto]), [['situacao', 'Retirado'], ['responder', 'Retirada deferida.']]);
+  await f('responder_deliberacao', { id: 'p1', resposta: 'Indeferir' });
+  assert.equal(m.posts.length, 3); assert.equal(m.posts[2].b.texto, 'Retirada indeferida.');
+  await f('responder_deliberacao', { id: 'd1', resposta: 'De acordo' }); assert.equal(m.posts[3].b.texto, 'De acordo.');
+});
+test('ementário: por gabinete e matéria, com a ementa inteira em trechos', async () => {
+  const e = api('_ementario.json'); require.cache[e] = { id: e, filename: e, loaded: true, exports: { itens: [
+    { id: 'A1000', t: 'A', g: 'A', n: A, c: 'ApCiv', d: '2026-12-07', rl: 'CARLOS MUTA', m: 'Civil', a: 'Atraso na entrega', r: 'por unanimidade, negou provimento à apelação', e: 'Frase longa da ementa. '.repeat(30) },
+    { id: 'CM1000', t: 'M', g: 'B', n: B, c: 'AI', d: '2026-12-08', rl: 'JEAN MARCOS', m: '', a: 'Nego provimento', r: '', e: 'Nego provimento.' }] } };
+  const M = require('module'), res = M._resolveFilename; M._resolveFilename = function (r, ...x) { return r === './_ementario.json' ? e : res.call(this, r, ...x); };
+  try {
+    const f = await montar().logar(), r = (await f('ver_ementario', {})).structuredContent;
+    assert.deepEqual([r.total, r.itens[0].relator, r.itens[0].resultado, r.materias], [1, 'Carlos Muta', 'negou provimento à apelação', [{ materia: 'Civil', n: 1 }]]);
+    assert.equal((await f('ver_ementario', { gabinete: 'B' })).structuredContent.itens[0].tipo, 'monocratica');
+    const x = (await f('ver_ementa', { id: 'A1000' })).structuredContent; assert.ok(x.blocos.length > 1 && x.blocos.every(b => b.texto.length <= 300));
+    assert.equal((await f('ver_ementa', { id: 'A9999' })).isError, true);
+  } finally { M._resolveFilename = res; delete require.cache[e]; }
 });
 test('ver_calendario: semanas inteiras, marcos com a ordem da sessão, produção e sessão não publicada fora', async () => {
   const m = montar(), f = await m.logar(), r = (await f('ver_calendario', {})).structuredContent, d = x => r.dias.find(y => y.data === x);

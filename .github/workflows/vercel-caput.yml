@@ -107,6 +107,8 @@ jobs:
           test "$n" -le 12 || { echo "Mais de 12 funções: agrupe as rotas antes de publicar."; exit 1; }
           # /cmt/ é o endereço próprio do painel do relator (mesma página da Ex Officio).
           mkdir -p site/public/cmt && cp apoio/ex-officio/index.html site/public/cmt/index.html
+          # Resposta do Desembargador a uma dúvida ou pedido, aberta pelo widget das notificações
+          mkdir -p site/public/responder && cp apoio/ex-officio/responder.html site/public/responder/index.html
           mkdir -p site/public/editor && cp apoio/modus-operandi/modus-operandi-editor.html site/public/editor/index.html
           # Amicus Curiae: o /amicus/ é o Amicus (julgados da Turma Regional de MS); o Compendium fica em /compendio/ (desde 11/12/2026, /amicus/compendium/ redireciona para lá).
           # Em 11/12/2026 saíram o Cortex (endereços → Ex Officio), o portal das Referências (agora na Enciclopédia do Compendium,
@@ -115,6 +117,8 @@ jobs:
           mkdir -p site/public/amicus
           cp apoio/modus-operandi/collegium.html site/public/amicus/index.html
           cp apoio/enciclopedia.json site/api/_enciclopedia.json
+          # Ementário recente da Turma, lido pelo conector do Claude (api/mcp.js › ver_ementario)
+          python3 scripts/jurisprudencia/recentes.py --saida site/api/_ementario.json
           # A aplicação modular precisa manter todos os assets e o motor sob o mesmo prefixo.
           mkdir -p site/public/monitor
           cp caput/index.html site/public/monitor/index.html

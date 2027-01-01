@@ -256,6 +256,18 @@ async function painel(req, res, u) {
       return res.status(400).json({ erro: 'Ação desconhecida.' });
     } catch (e) { return res.status(e.status || 500).json({ erro: e.message }); }
   }
+  /* página /responder/ (aberta pelo widget): só a dúvida ou o pedido e os e-mails institucionais de quem pode receber a resposta.
+     Os endereços ficam na variável CMT_EMAILS_JSON ({"Nome":"endereço"}), nunca no repositório */
+  if (req.query && req.query.responder) {
+    const t = ((await opc('apoio/equipe-pendencias.json') || {}).registros || []).find(r => r.id === String(req.query.responder) && !r.excluida);
+    const ped = t && PEDIDO.exec(String(t.title || ''));
+    if (!t || (!ped && L.norm(t.assignee) !== L.norm(u))) return res.status(404).json({ erro: 'Dúvida ou pedido não encontrado.' });
+    let E = {}; try { E = JSON.parse(process.env.CMT_EMAILS_JSON || '{}'); } catch (e) {}
+    const it = L.dataOk(t.sessao) && t.numero ? (((await opc('acervo/sessoes/' + t.sessao + '.json')) || {}).itens || []).find(i => i.cnj === t.numero) || {} : {}, vistos = {};
+    const pessoas = [[t.creator, 'perguntou'], [it.servidor, 'minuta'], [it.corretor, 'corrige']].filter(([n]) => n && !vistos[L.norm(n)] && (vistos[L.norm(n)] = 1))
+      .map(([nome, papel]) => ({ nome, papel, email: E[Object.keys(E).find(k => L.norm(k) === L.norm(nome))] || '' }));
+    return res.status(200).json({ id: t.id, tipo: ped ? ped[1].toLowerCase() : 'duvida', titulo: t.title || '', texto: [t.razao, t.description].filter(Boolean).join('\n'), numero: t.numero || '', sessao: t.sessao || '', obs: it.obs || '', concluida: t.stage === 'done', resposta: t.resposta || '', pessoas });
+  }
   const [cal, doc, aus, pen, com, avi, sus] = await Promise.all([
     opc('acervo/sessoes/calendario.json'),
     FICHA.lerOpLeitura().then(x => x.doc).catch(() => null),

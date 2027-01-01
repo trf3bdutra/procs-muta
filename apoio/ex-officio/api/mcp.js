@@ -131,9 +131,13 @@ async function verPauta(a) {
   const itens = filtro.map((i, n) => [i, n]).sort((x, y) => peso(x[0]) - peso(y[0]) || x[1] - y[1]).slice(0, limite).map(([i]) => ({
     cnj: i.cnj, item: String(i.item || ''), classe: String(i.classe || '').split(' - ')[0], assunto: String(i.assunto || '').slice(0, 90), servidor: i.servidor || '', corretor: i.corretor || '',
     etapa: etapaDe(i), resultado: /^(Retirado|Adiado)$/i.test(i.resultado || '') ? i.resultado : '', meta: String((i.ctl || {}).meta || ''), intercorrencia: !!((i.ctl || {}).intercor && !(i.ctl || {}).intercorOk) }));
+  /* últimos andamentos da pauta: a etapa mais avançada de cada processo, da data mais nova para a mais antiga */
+  const passo = { liberado: 'dataLiberacao', corrigido: 'dataCorrecao', minutado: 'dataMinuta' }, pesoM = { liberado: 0, corrigido: 1, minutado: 2 };
+  const andamentos = lista.filter(i => passo[etapaDe(i)]).map(i => ({ cnj: i.cnj, item: String(i.item || ''), etapa: etapaDe(i), em: String(i[passo[etapaDe(i)]] || '').slice(0, 10), servidor: i.servidor || '', corretor: i.corretor || '' }))
+    .filter(x => L.dataOk(x.em)).sort((x, y) => y.em.localeCompare(x.em) || pesoM[x.etapa] - pesoM[y.etapa]);
   const prazos = visiveis.flatMap(x => Object.keys(MARCOS).filter(k => L.dataOk((x.marcos || {})[k])).map(k => ({ sessao: x.date, marco: MARCOS[k], data: x.marcos[k] })))
     .filter(p => p.data >= hj).sort((x, y) => x.data.localeCompare(y.data)).slice(0, 8);
-  return { hoje: hj, sessao: { data: alvo, hora: s.hora || '', dias: dias(alvo, hj), previa }, totais, encontrados: filtro.length, itens,
+  return { hoje: hj, sessao: { data: alvo, hora: s.hora || '', dias: dias(alvo, hj), previa }, totais, encontrados: filtro.length, itens, andamentos: andamentos.slice(0, 20), andamentosHoje: andamentos.filter(x => x.em === hj).length,
     servidores: Object.values(serv).sort((x, y) => y.total - x.total).slice(0, 20), prazos, sessoes: pubs.filter(x => x.date >= hj).slice(0, 6).map(x => x.date) };
 }
 
@@ -209,32 +213,89 @@ async function verFicha(a) {
   return out;
 }
 
-/* avisos ao Desembargador: o voto ou a monocrática que ficou minutado e corrigido, a urgência que chegou, a decisão urgente enviada
-   para assinatura e a questão urgente dirigida a ele. Os dois últimos ficam enquanto pendentes; os demais, sete dias */
+/* notificações do Desembargador: dúvida dirigida a ele, pedido de retirada ou de adiamento, pedido de sustentação oral ou de
+   preferência, urgência que chegou, decisão urgente para assinar e o que ficou minutado e corrigido. Dúvida, pedido e assinatura ficam
+   enquanto pendentes; os demais, sete dias. Com elas vem o resumo do dia */
+const PEDIDO = /^Pedido de (retirada|adiamento)\b/i;
+const diaDe = v => { const x = String(v || ''); return /T\d/.test(x) && Number.isFinite(Date.parse(x)) ? L.diaLocal(Date.parse(x)) : x.slice(0, 10); };
+const horaDe = v => (/T\d/.test(String(v || '')) && Number.isFinite(Date.parse(v)) ? new Date(v).toLocaleTimeString('pt-BR', { timeZone: 'America/Cuiaba', hour: '2-digit', minute: '2-digit' }) : '');
 async function verAvisos(a, u) {
   const F = require('./_ficha'), MONO = require('./_mono'), CH = require('./_chegadas'), hj = hoje(), out = [];
   const recente = d => { const x = String(d || '').slice(0, 10); return L.dataOk(x) && x <= hj && dias(hj, x) < 7; };
-  const [{ doc }, cal, chd, pen] = await Promise.all([F.lerOpLeitura(), opc('acervo/sessoes/calendario.json', {}), opc('apoio/chegadas.json', {}), opc('apoio/equipe-pendencias.json', {})]);
-  const novo = (tipo, x) => out.push(Object.assign({ tipo, cnj: '', em: '', hora: '', texto: '', servidor: '', corretor: '', sessao: '' }, x)), visto = new Set();
+  const [{ doc }, cal, chd, pen, sus, arq] = await Promise.all([F.lerOpLeitura(), opc('acervo/sessoes/calendario.json', {}), opc('apoio/chegadas.json', {}), opc('apoio/equipe-pendencias.json', {}), opc('apoio/sustentacoes.json', {}),
+    L.lerGrande('acervo/operacional-arquivo.json').then(x => JSON.parse(x.txt)).catch(() => ({}))]);
+  const novo = (tipo, x) => out.push(Object.assign({ tipo, id: '', cnj: '', em: '', hora: '', texto: '', detalhe: '', servidor: '', corretor: '', sessao: '' }, x)), visto = new Set();
+  const R = { entradas: 0, entradasUrgentes: 0, saidas: 0, minutas: 0, corrigidas: 0, liberadas: 0, decisoes: 0, prontas: 0 }, sai = new Set(), deHoje = v => String(v || '').slice(0, 10) === hj;
   for (const s of (cal.sessoes || []).filter(y => y.publicada && y.date >= hj).sort((x, y) => x.date.localeCompare(y.date)).slice(0, 4))
     ((await opc('acervo/sessoes/' + s.date + '.json', {})).itens || []).forEach(i => {
-      if (!i.dataMinuta || !i.dataCorrecao || i.dataLiberacao || !recente(i.dataCorrecao)) return;
-      visto.add(dg(i.cnj)); novo('corrigido', { cnj: i.cnj, em: String(i.dataCorrecao).slice(0, 10), texto: 'Voto minutado e corrigido', servidor: i.servidor || '', corretor: i.corretor || '', sessao: s.date }); });
+      visto.add(dg(i.cnj)); R.minutas += deHoje(i.dataMinuta); R.corrigidas += deHoje(i.dataCorrecao); R.liberadas += deHoje(i.dataLiberacao);
+      if (deHoje(i.dataLiberacao)) sai.add(dg(i.cnj));
+      if (!i.dataMinuta || !i.dataCorrecao || i.dataLiberacao) return;
+      R.prontas++;
+      if (recente(i.dataCorrecao)) novo('corrigido', { cnj: i.cnj, em: String(i.dataCorrecao).slice(0, 10), texto: 'Voto minutado e corrigido', servidor: i.servidor || '', corretor: i.corretor || '', sessao: s.date }); });
   (doc.registros || []).forEach(r => {
-    if ((r.producao || {}).Destino !== 'Monocrática') return;
-    const i = MONO.item(r), c = i.ctl || {}; if (!i.mono || i.assinado) return;
+    const p = r.producao || {}, k = dg(r.processo);
+    if (['Data da Liberação', 'Data da Assinatura', 'Acórdão - Assinado', 'Mono - Data da publicação', 'Acórdão - Data da publicação'].some(c => deHoje(p[c]))) sai.add(k);
+    if (p.Destino !== 'Monocrática') return;
+    const i = MONO.item(r), c = i.ctl || {}; if (!i.mono) return;
+    R.decisoes += deHoje(p['Data da Assinatura']);
+    if (!visto.has(k)) { R.minutas += deHoje(i.dataMinuta); R.corrigidas += deHoje(i.dataCorrecao); R.liberadas += deHoje(i.dataLiberacao); }
+    if (i.assinado) return;
     const urg = !!c.urgTipo && !/^(Apreciada|Afastada)/.test(String(c.urgSit || ''));
-    if (i.dataLiberacao && urg) novo('decisao', { cnj: i.cnj, em: String(i.dataLiberacao).slice(0, 10), texto: 'Decisão urgente para assinar', servidor: i.servidor || '', corretor: i.corretor || '' });
-    else if (!i.dataLiberacao && i.dataMinuta && i.dataCorrecao && recente(i.dataCorrecao) && !visto.has(dg(i.cnj))) novo('corrigido', { cnj: i.cnj, em: String(i.dataCorrecao).slice(0, 10), texto: 'Decisão minutada e corrigida', servidor: i.servidor || '', corretor: i.corretor || '' });
+    if (i.dataLiberacao && urg) novo('assinar', { cnj: i.cnj, em: String(i.dataLiberacao).slice(0, 10), texto: 'Decisão urgente para assinar', servidor: i.servidor || '', corretor: i.corretor || '' });
+    else if (!i.dataLiberacao && i.dataMinuta && i.dataCorrecao && !visto.has(k)) { R.prontas++; if (recente(i.dataCorrecao)) novo('corrigido', { cnj: i.cnj, em: String(i.dataCorrecao).slice(0, 10), texto: 'Decisão minutada e corrigida', servidor: i.servidor || '', corretor: i.corretor || '' }); }
   });
-  (chd.registros || []).filter(x => x.urg && CH.deEntrada(x) && recente(x.dia)).forEach(x => novo('urgencia', { cnj: x.cnj, em: x.dia, hora: x.em ? new Date(x.em).toLocaleTimeString('pt-BR', { timeZone: 'America/Cuiaba', hour: '2-digit', minute: '2-digit' }) : '', texto: limpo('Urgência' + ((x.motivos || []).length ? ': ' + x.motivos[0] : ' na chegada'), 32) }));
+  (arq.registros || []).forEach(r => { if (deHoje((r.origem || {}).saiu_do_gabinete)) sai.add(dg(r.processo)); });
+  const ent = (chd.registros || []).filter(CH.deEntrada);
+  R.entradas = ent.filter(x => x.dia === hj).length; R.entradasUrgentes = ent.filter(x => x.dia === hj && x.urg).length; R.saidas = sai.size;
+  ent.filter(x => x.urg && recente(x.dia)).forEach(x => novo('urgencia', { cnj: x.cnj, em: x.dia, hora: horaDe(x.em), texto: limpo('Urgência' + ((x.motivos || []).length ? ': ' + x.motivos[0] : ' na chegada'), 40) }));
   const dele = [L.norm(u), L.norm(process.env.CMT_CONTA_DESEMBARGADOR || 'CM')];
-  (pen.registros || []).filter(t => !t.excluida && t.stage !== 'done' && /alta|urg/i.test(t.urgency || '') && dele.includes(L.norm(t.assignee)))
-    .forEach(t => novo('questao', { cnj: t.numero || '', em: String(t.criadoEm || '').slice(0, 10), texto: limpo(t.title || 'Questão urgente', 60), servidor: t.creator || '' }));
-  const peso = { decisao: 0, urgencia: 1, questao: 2, corrigido: 3 };
+  (pen.registros || []).filter(t => !t.excluida && t.stage !== 'done').forEach(t => {
+    const ped = PEDIDO.exec(String(t.title || ''));
+    if (!ped && !dele.includes(L.norm(t.assignee))) return;
+    const em = t.criadoEm || t.atualizadoEm || '';
+    novo(ped ? 'pedido' : 'duvida', { id: String(t.id || ''), cnj: t.numero || '', em: diaDe(em), hora: horaDe(em), texto: ped ? 'Pedido de ' + ped[1].toLowerCase() : limpo(String(t.title || '').replace(/^Dúvida\s*·\s*[\d.\-]{20,25}\s*·?\s*/i, ''), 60) || 'Dúvida', detalhe: limpo([t.razao, t.description].filter(Boolean).join(' · '), 300), servidor: t.creator || '', sessao: t.sessao || '' });
+  });
+  (sus.registros || []).filter(p => p.cnj && (!p.data || p.data >= hj) && recente(diaDe(p.vinculadoEm || p.recebidoEm))).forEach(p => { const em = p.vinculadoEm || p.recebidoEm;
+    novo(p.tipo === 'Preferência' ? 'preferencia' : 'sustentacao', { cnj: p.cnj, em: diaDe(em), hora: horaDe(em), texto: p.tipo === 'Preferência' ? 'Preferência' : p.tipo === 'Presencial' ? 'Sustentação presencial' : 'Sustentação por vídeo', servidor: limpo(p.advogado, 40), sessao: (p.vinculo || {}).sessao || p.data || '' }); });
+  const peso = { assinar: 0, urgencia: 1, pedido: 2, duvida: 3, sustentacao: 4, preferencia: 5, corrigido: 6 };
   out.sort((x, y) => y.em.localeCompare(x.em) || peso[x.tipo] - peso[y.tipo] || y.hora.localeCompare(x.hora));
-  const n = k => out.filter(x => x.tipo === k).length;
-  return { hoje: hj, total: out.length, deHoje: out.filter(x => x.em === hj).length, corrigidos: n('corrigido'), urgencias: n('urgencia'), decisoes: n('decisao'), questoes: n('questao'), itens: out.slice(0, 30) };
+  return { hoje: hj, total: out.length, deHoje: out.filter(x => x.em === hj).length, responder: out.filter(x => x.id).length, dia: R, itens: out.slice(0, 30) };
+}
+/* resposta pronta a uma dúvida ou decisão sobre um pedido, como no painel (/cmt): deferir grava também a retirada ou o adiamento na pauta */
+const RESPOSTAS = ['De acordo', 'Não autorizo', 'Falar comigo', 'Deferir', 'Indeferir'];
+async function responderDeliberacao(a, u) {
+  const t = ((await opc('apoio/equipe-pendencias.json', {})).registros || []).find(x => x.id === a.id && !x.excluida);
+  if (!t) throw erro(404, 'Pedido ou dúvida não encontrado.');
+  if (t.stage === 'done') throw erro(409, 'Já respondido.');
+  const ped = PEDIDO.exec(String(t.title || '')), def = /^(Def|Indef)erir$/.test(a.resposta);
+  if (!!ped !== def) throw erro(400, ped ? 'Pedido se defere ou se indefere.' : 'Dúvida se responde, não se defere.');
+  let texto = a.resposta + '.';
+  if (ped) {
+    const ret = /retirada/i.test(ped[1]), ok = a.resposta === 'Deferir';
+    texto = ok ? (ret ? 'Retirada deferida.' : 'Adiamento deferido.') : ret ? 'Retirada indeferida.' : 'Adiamento indeferido.';
+    if (ok) {
+      if (!L.dataOk(t.sessao)) throw erro(409, 'O pedido não diz a sessão. Decida no painel.');
+      const i = await itemDaPauta(t.sessao, t.numero), nota = (ret ? 'Retirado de pauta' : 'Adiado') + ' em ' + hoje().split('-').reverse().join('/') + ' por decisão do relator' + (t.creator ? ', a pedido de ' + t.creator : '') + '.', o = String(i.obs || '').trim();
+      await painel(u, { acao: 'situacao', sessao: t.sessao, cnj: i.cnj, valor: ret ? 'Retirado' : 'Adiado', obs: !o ? nota : o.includes(nota) ? o : o + ' · ' + nota });
+    }
+  }
+  await painel(u, { acao: 'responder', id: a.id, texto });
+  return { ok: true, id: a.id, resposta: texto, para: t.creator || '' };
+}
+
+/* ementário recente da Turma (scripts/jurisprudencia/recentes.py, gerado na publicação): Gab. A, o Relator; Gabs. B e C */
+const EMENTARIO = () => { try { return require('./_ementario.json').itens || []; } catch (e) { throw erro(503, 'Ementário fora do ar.'); } };
+const MATERIAS = ['Previdenciário', 'Administrativo', 'Tributário', 'Civil', 'Saúde', 'Processual'];
+const NOMES = s => String(s || '').toLowerCase().replace(/(^|\s)(\S)/g, (m, x, y) => x + y.toUpperCase()).replace(/\b(De|Da|Do|Dos|Das)\b/g, x => x.toLowerCase());
+async function verEmentario(a) {
+  const g = a.gabinete || 'A', L0 = EMENTARIO().filter(x => x.g === g && (!a.tipo || x.t === (a.tipo === 'acordao' ? 'A' : 'M'))), L1 = a.materia ? L0.filter(x => x.m === a.materia) : L0;
+  return { gabinete: g, total: L1.length, ate: (L0[0] || {}).d || '', materias: MATERIAS.map(m => ({ materia: m, n: L0.filter(x => x.m === m).length })).filter(x => x.n),
+    itens: L1.slice(0, Math.min(Number(a.limite) || 20, 40)).map(x => ({ id: x.id, tipo: x.t === 'A' ? 'acordao' : 'monocratica', cnj: x.n, classe: x.c, data: x.d, relator: NOMES(x.rl), materia: x.m, titulo: limpo(x.a, 160), resultado: limpo(x.r.replace(/^por unanimidade,?\s*/i, ''), 90) })) };
+}
+async function verEmenta(a) {
+  const x = EMENTARIO().find(y => y.id === a.id); if (!x) throw erro(404, 'Julgado fora do ementário recente.');
+  return { id: x.id, cnj: x.n, classe: x.c, data: x.d, relator: NOMES(x.rl), resultado: x.r, blocos: trechos(x.e).map((t, i) => ({ titulo: (x.t === 'A' ? 'Ementa' : 'Dispositivo') + (i ? ' (' + (i + 1) + ')' : ''), texto: t })) };
 }
 
 /* calendário do gabinete, como no painel (/cmt): marcos (P I E L) e sessões (S) por dia, produção lançada e as próximas três sessões.
@@ -320,8 +381,11 @@ const FERR = [
   T('ver_pauta', 'Ver a pauta', 'Pauta da próxima sessão (ou da sessão pedida): totais por etapa (pendente, minutado, corrigido, liberado), por servidor, itens e prazos.', { sessao: SES, etapa: S('Filtra por etapa', { enum: ETAPAS }), servidor: S('Filtra pelo nome do servidor'), limite: { type: 'integer', minimum: 1, maximum: 60 } }, [], verPauta, true),
   T('ver_gabinete', 'Ver urgências, chegadas e diligências', 'Urgências pendentes de apreciação, chegadas, diligências abertas e decisões à espera de assinatura.', {}, [], verGabinete, true),
   T('ver_ficha', 'Ver a ficha do processo', 'Resumo da ficha de um processo: fase, quem minuta e quem corrige, caso, sínteses, questões, sentença, admissibilidade e próxima ação. Processo sigiloso vem sem partes nem textos.', { cnj: CNJ }, ['cnj'], verFicha, true),
-  T('ver_avisos', 'Ver os avisos', 'O que é novo para o Desembargador: votos e monocráticas que ficaram minutados e corrigidos, urgências que chegaram, decisões urgentes para assinar e questões urgentes dirigidas a ele.', {}, [], verAvisos, true),
+  T('ver_avisos', 'Ver as notificações', 'Notificações do Desembargador (dúvidas, pedidos de retirada e adiamento, sustentação oral, preferência, urgências que chegaram, decisões urgentes para assinar, votos e decisões prontos) e o resumo do dia: entradas, saídas, minutas, correções e decisões.', {}, [], verAvisos, true),
   T('ver_calendario', 'Ver o calendário', 'Calendário do gabinete no mês: marcos das sessões, sessões, minutas lançadas por dia e as três próximas sessões.', { mes: S('Mês, AAAA-MM; sem ele, o atual', { pattern: '^20\\d{2}-(0[1-9]|1[0-2])$' }) }, [], verCalendario, true),
+  T('ver_ementario', 'Ver o ementário', 'Julgados recentes da Turma Regional de MS, por gabinete (A, o Relator Carlos Muta; B e C, os demais), do mais novo para o mais antigo, com matéria, título e resultado.', { gabinete: S('Gabinete', { enum: ['A', 'B', 'C'] }), tipo: S('Espécie', { enum: ['acordao', 'monocratica'] }), materia: S('Matéria', { enum: MATERIAS }), limite: { type: 'integer', minimum: 1, maximum: 40 } }, [], verEmentario, true),
+  T('ver_ementa', 'Ver a ementa', 'Ementa inteira do acórdão, ou dispositivo da monocrática, pelo id do ementário.', { id: S('Id do julgado', { pattern: '^[A-Z]{1,2}\\d{3,7}$' }) }, ['id'], verEmenta, true),
+  T('responder_deliberacao', 'Responder dúvida ou pedido', 'Responde uma dúvida dirigida ao Desembargador ou defere ou indefere pedido de retirada ou adiamento. Deferir registra também a situação na pauta. Conclui a diligência.', { id: S('Id da dúvida ou do pedido'), resposta: S('Resposta', { enum: RESPOSTAS }) }, ['id', 'resposta'], responderDeliberacao),
   T('informar_liberacao', 'Informar liberação', 'Registra no Gabinete CMT que o voto foi liberado, ou desfaz. Não libera o voto no PJe.', { sessao: SES, cnj: CNJ, desfazer: DESF }, ['sessao', 'cnj'], informarLiberacao),
   T('informar_liberacao_lote', 'Informar liberação em lote', 'Registra a liberação dos votos já corrigidos da lista. Não libera no PJe. Devolve quantos restam.', { sessao: SES, cnjs: { type: 'array', items: CNJ, minItems: 1, maxItems: 40 } }, ['sessao', 'cnjs'], informarLiberacaoLote),
   T('marcar_etapa', 'Marcar minutado ou corrigido', 'Marca ou desfaz a etapa do processo na pauta.', { sessao: SES, cnj: CNJ, etapa: S('Etapa', { enum: ['minutado', 'corrigido'] }), desfazer: DESF }, ['sessao', 'cnj', 'etapa'], marcarEtapa),
