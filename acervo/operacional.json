@@ -6,7 +6,7 @@
   "arquivo": "acervo/fonte.json",
   "chave": "processo"
  },
- "atualizado_em": "2027-01-01T21:34:30.772Z",
+ "atualizado_em": "2027-01-01T21:35:02.495Z",
  "registros": [
   {
    "processo": "0000011-75.2025.4.03.6000",
@@ -385919,7 +385919,7 @@
     "Responsável": "",
     "Próxima ação": "Ler o agravo no PJe",
     "Observações": "",
-    "atualizado_em": "2026-11-27T22:41:38.000Z",
+    "atualizado_em": "2027-01-01T21:35:02.494Z",
     "Recursos": [
      {
       "parte": "Parte autora",
@@ -386053,7 +386053,7 @@
    },
    "producao": {
     "Destino": "Monocrática",
-    "SERVIDOR": "",
+    "SERVIDOR": "Estela",
     "MINUTADO": "",
     "Refinado": "",
     "CORRETOR": "",
