@@ -169,6 +169,74 @@ async function verGabinete(a, u) {
     motivosDevolutiva: MOTIVOS };
 }
 
+/* ficha resumida, em blocos de leitura para a tela pequena: só o que está preenchido; processo sigiloso não traz partes nem textos */
+const limpo = (v, n) => { const x = String(v == null ? '' : v).replace(/\s+/g, ' ').trim(); if (x.length <= n) return x; const c = x.slice(0, n - 1), i = c.lastIndexOf(' '); return (i > n * 0.6 ? c.slice(0, i) : c).replace(/[ ,;:(]+$/, '') + '…'; };
+/* a tela pequena mostra um trecho inteiro por vez: até 300 letras, cortado no fim da frase, no ponto e vírgula ou, sem isso, na palavra */
+function trechos(x, n = 300) {
+  const out = []; let r = x;
+  while (r.length > n) { const c = r.slice(0, n), i = [/^.*[.!?](?= )/s, /^.*;(?= )/s, /^.*,(?= )/s, /^.*(?= )/s].map(q => (q.exec(c) || [''])[0].length).find(k => k > n * 0.4) || n; out.push(r.slice(0, i).trim()); r = r.slice(i).trim(); }
+  return out.concat(r || []);
+}
+const VAZIO = /^(não verificado|não se aplica|none)?$/i;
+async function verFicha(a) {
+  const F = require('./_ficha'), k = dg(a.cnj), hj = hoje();
+  const [{ doc }, fonte, cal] = await Promise.all([F.lerOpLeitura(), F.fonteDe(a.cnj), opc('acervo/sessoes/calendario.json', {})]);
+  const r = (doc.registros || []).find(x => dg(x.processo) === k);
+  let ses = '', it = null;
+  for (const x of (cal.sessoes || []).filter(y => y.publicada && y.date >= hj).sort((x, y) => x.date.localeCompare(y.date)).slice(0, 4)) {
+    it = ((await opc('acervo/sessoes/' + x.date + '.json', {})).itens || []).find(i => dg(i.cnj) === k) || null;
+    if (it) { ses = x.date; break; }
+  }
+  if (!r && !fonte && !it) throw erro(404, 'Processo sem ficha.');
+  const t = (r || {}).triagem || {}, p = (r || {}).producao || {}, o = (r || {}).origem || {}, f = fonte || {}, m = r ? require('./_mono').item(r) : {}, q = it || m;
+  const sigiloso = !!require('./_sigilo').sigiloDe(fonte);
+  const out = { cnj: (r || it || f).processo || (it || {}).cnj || a.cnj, sigiloso, classe: limpo(f['DataJud · Classe'] || f.classe_judicial || (it || {}).classe, 60), assunto: sigiloso ? '' : limpo((it || {}).assunto || f.Assunto, 90),
+    tarefa: limpo(f.tarefa_atual, 70), sessao: ses, item: it ? String(it.item || '') : '', destino: String(p.Destino || ''), etapa: etapaDe(q), servidor: q.servidor || '', corretor: q.corretor || '', blocos: [] };
+  if (sigiloso) return out;
+  const B = (titulo, texto, n) => { const x = limpo(texto, n || 900); if (x && !VAZIO.test(x)) trechos(x).forEach((y, i) => out.blocos.push({ titulo: titulo + (i ? ' (' + (i + 1) + ')' : ''), texto: y })); };
+  const par = (rot, v) => { const x = limpo(v, 90); return x && !VAZIO.test(x) ? rot + ': ' + x : ''; };
+  const caso = limpo(t['Detalhamento do caso'] || t.Tema, 400);
+  B('Urgência', [t['Urgência'], t['Urgência - Nível'], t['Urgência - Apreciação'], t['Urgência - Observação']].map(v => limpo(v, 300)).filter(v => !VAZIO.test(v)).join(' · '), 500);
+  B('Caso', caso, 400);
+  B('Partes', [f.polo_ativo, f.polo_passivo].map(v => limpo(v, 120)).filter(Boolean).join(' × ') || (it || {}).partes, 260);
+  B('Síntese fática', t['Síntese Fática']);
+  B('Síntese processual', t['Síntese Processual']);
+  B('Questões', t['Alegações']);
+  B('Sentença', o['Sentença - Decisão'] || o['Sentença - Resultado']);
+  B('Admissibilidade', [par('Tempestividade', t.Tempestividade), par('Preparo', t.Preparo), par('Representação', t['Representação']), par('Cabimento', t['Cabimento recursal']), par('Dialeticidade', t.Dialeticidade), par('Inovação', t['Inovação recursal'])].filter(Boolean).join('. '), 500);
+  B('Proposta', p['Mono - Título'] || t['Proposta de julgamento'], 500);
+  B('Próxima ação', o['Próxima ação'], 300);
+  return out;
+}
+
+/* avisos ao Desembargador: o voto ou a monocrática que ficou minutado e corrigido, a urgência que chegou, a decisão urgente enviada
+   para assinatura e a questão urgente dirigida a ele. Os dois últimos ficam enquanto pendentes; os demais, sete dias */
+async function verAvisos(a, u) {
+  const F = require('./_ficha'), MONO = require('./_mono'), CH = require('./_chegadas'), hj = hoje(), out = [];
+  const recente = d => { const x = String(d || '').slice(0, 10); return L.dataOk(x) && x <= hj && dias(hj, x) < 7; };
+  const [{ doc }, cal, chd, pen] = await Promise.all([F.lerOpLeitura(), opc('acervo/sessoes/calendario.json', {}), opc('apoio/chegadas.json', {}), opc('apoio/equipe-pendencias.json', {})]);
+  const novo = (tipo, x) => out.push(Object.assign({ tipo, cnj: '', em: '', hora: '', texto: '', servidor: '', corretor: '', sessao: '' }, x)), visto = new Set();
+  for (const s of (cal.sessoes || []).filter(y => y.publicada && y.date >= hj).sort((x, y) => x.date.localeCompare(y.date)).slice(0, 4))
+    ((await opc('acervo/sessoes/' + s.date + '.json', {})).itens || []).forEach(i => {
+      if (!i.dataMinuta || !i.dataCorrecao || i.dataLiberacao || !recente(i.dataCorrecao)) return;
+      visto.add(dg(i.cnj)); novo('corrigido', { cnj: i.cnj, em: String(i.dataCorrecao).slice(0, 10), texto: 'Voto minutado e corrigido', servidor: i.servidor || '', corretor: i.corretor || '', sessao: s.date }); });
+  (doc.registros || []).forEach(r => {
+    if ((r.producao || {}).Destino !== 'Monocrática') return;
+    const i = MONO.item(r), c = i.ctl || {}; if (!i.mono || i.assinado) return;
+    const urg = !!c.urgTipo && !/^(Apreciada|Afastada)/.test(String(c.urgSit || ''));
+    if (i.dataLiberacao && urg) novo('decisao', { cnj: i.cnj, em: String(i.dataLiberacao).slice(0, 10), texto: 'Decisão urgente para assinar', servidor: i.servidor || '', corretor: i.corretor || '' });
+    else if (!i.dataLiberacao && i.dataMinuta && i.dataCorrecao && recente(i.dataCorrecao) && !visto.has(dg(i.cnj))) novo('corrigido', { cnj: i.cnj, em: String(i.dataCorrecao).slice(0, 10), texto: 'Decisão minutada e corrigida', servidor: i.servidor || '', corretor: i.corretor || '' });
+  });
+  (chd.registros || []).filter(x => x.urg && CH.deEntrada(x) && recente(x.dia)).forEach(x => novo('urgencia', { cnj: x.cnj, em: x.dia, hora: x.em ? new Date(x.em).toLocaleTimeString('pt-BR', { timeZone: 'America/Cuiaba', hour: '2-digit', minute: '2-digit' }) : '', texto: limpo('Urgência' + ((x.motivos || []).length ? ': ' + x.motivos[0] : ' na chegada'), 32) }));
+  const dele = [L.norm(u), L.norm(process.env.CMT_CONTA_DESEMBARGADOR || 'CM')];
+  (pen.registros || []).filter(t => !t.excluida && t.stage !== 'done' && /alta|urg/i.test(t.urgency || '') && dele.includes(L.norm(t.assignee)))
+    .forEach(t => novo('questao', { cnj: t.numero || '', em: String(t.criadoEm || '').slice(0, 10), texto: limpo(t.title || 'Questão urgente', 60), servidor: t.creator || '' }));
+  const peso = { decisao: 0, urgencia: 1, questao: 2, corrigido: 3 };
+  out.sort((x, y) => y.em.localeCompare(x.em) || peso[x.tipo] - peso[y.tipo] || y.hora.localeCompare(x.hora));
+  const n = k => out.filter(x => x.tipo === k).length;
+  return { hoje: hj, total: out.length, deHoje: out.filter(x => x.em === hj).length, corrigidos: n('corrigido'), urgencias: n('urgencia'), decisoes: n('decisao'), questoes: n('questao'), itens: out.slice(0, 30) };
+}
+
 /* ---------- gravações: a mesma porta do painel do Desembargador ---------- */
 function painel(u, body) {
   return new Promise((ok, no) => {
@@ -230,6 +298,8 @@ const T = (name, title, description, props, required, fn, le) => ({ name, title,
 const FERR = [
   T('ver_pauta', 'Ver a pauta', 'Pauta da próxima sessão (ou da sessão pedida): totais por etapa (pendente, minutado, corrigido, liberado), por servidor, itens e prazos.', { sessao: SES, etapa: S('Filtra por etapa', { enum: ETAPAS }), servidor: S('Filtra pelo nome do servidor'), limite: { type: 'integer', minimum: 1, maximum: 60 } }, [], verPauta, true),
   T('ver_gabinete', 'Ver urgências, chegadas e diligências', 'Urgências pendentes de apreciação, chegadas, diligências abertas e decisões à espera de assinatura.', {}, [], verGabinete, true),
+  T('ver_ficha', 'Ver a ficha do processo', 'Resumo da ficha de um processo: fase, quem minuta e quem corrige, caso, sínteses, questões, sentença, admissibilidade e próxima ação. Processo sigiloso vem sem partes nem textos.', { cnj: CNJ }, ['cnj'], verFicha, true),
+  T('ver_avisos', 'Ver os avisos', 'O que é novo para o Desembargador: votos e monocráticas que ficaram minutados e corrigidos, urgências que chegaram, decisões urgentes para assinar e questões urgentes dirigidas a ele.', {}, [], verAvisos, true),
   T('informar_liberacao', 'Informar liberação', 'Registra no Gabinete CMT que o voto foi liberado, ou desfaz. Não libera o voto no PJe.', { sessao: SES, cnj: CNJ, desfazer: DESF }, ['sessao', 'cnj'], informarLiberacao),
   T('informar_liberacao_lote', 'Informar liberação em lote', 'Registra a liberação dos votos já corrigidos da lista. Não libera no PJe. Devolve quantos restam.', { sessao: SES, cnjs: { type: 'array', items: CNJ, minItems: 1, maxItems: 40 } }, ['sessao', 'cnjs'], informarLiberacaoLote),
   T('marcar_etapa', 'Marcar minutado ou corrigido', 'Marca ou desfaz a etapa do processo na pauta.', { sessao: SES, cnj: CNJ, etapa: S('Etapa', { enum: ['minutado', 'corrigido'] }), desfazer: DESF }, ['sessao', 'cnj', 'etapa'], marcarEtapa),

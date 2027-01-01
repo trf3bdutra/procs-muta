@@ -33,7 +33,9 @@ function montar() {
     { processo: B, triagem: { 'Urgência': 'x' }, c: { urgTipo: 'Liminar', urgSit: 'Apreciada · deferida' } },
     { processo: C, triagem: { 'Urgência': 'x' }, c: { urgTipo: 'Efeito suspensivo', urgSit: 'Pendente · não apreciada' } },
     { processo: D, producao: { Destino: 'Monocrática' }, lib: '2027-01-02' }];
-  const mocks = { '_lib.js': lib, '_cmt.js': cmt, 'login.js': { registrarEntrada: async () => {} }, '_ficha.js': { lerOpLeitura: async () => ({ doc: { registros: fichas } }) },
+  const fontes = { [A]: { processo: A, polo_ativo: 'FULANO', polo_passivo: 'INSS', classe_judicial: 'APELAÇÃO CÍVEL' }, [B]: { processo: B, polo_ativo: 'SEGREDO', Sigiloso: 'Sim' } };
+  const mocks = { '_lib.js': lib, '_cmt.js': cmt, 'login.js': { registrarEntrada: async () => {} }, '_ficha.js': { lerOpLeitura: async () => ({ doc: { registros: fichas } }), fonteDe: async c => fontes[c] || null },
+    '_sigilo.js': { sigiloDe: f => f && f.Sigiloso === 'Sim' ? 'Sigiloso' : '' },
     '_mono.js': { item: r => ({ cnj: r.processo, mono: !!r.producao, servidor: 'Ana', corretor: 'CM', dataLiberacao: r.lib || '', ctl: r.c || {} }) },
     '_urgbase.js': { filtro: async () => cnj => cnj === A } };
   Object.entries(mocks).forEach(([k, e]) => { require.cache[api(k)] = { id: api(k), filename: api(k), exports: e, loaded: true }; });
@@ -114,7 +116,7 @@ test('designar mantém o nome não informado; fora da equipe é recusado; erro d
 test('leituras marcadas como leitura; gravações, não', async () => {
   const m = montar(), t = (await m.tokens(await m.entrar('CM', 'senha-cm'))).body.access_token;
   const l = (await m.http('POST', {}, { jsonrpc: '2.0', id: 1, method: 'tools/list' }, { authorization: 'Bearer ' + t })).body.result.tools;
-  assert.deepEqual(l.filter(x => x.annotations.readOnlyHint).map(x => x.name), ['ver_pauta', 'ver_gabinete']);
+  assert.deepEqual(l.filter(x => x.annotations.readOnlyHint).map(x => x.name), ['ver_pauta', 'ver_gabinete', 'ver_ficha', 'ver_avisos']);
   assert.ok(l.every(x => !x.fn));
 });
 test('trocar a senha própria do Desembargador também derruba os acessos dele', async () => {
@@ -125,4 +127,21 @@ test('trocar a senha própria do Desembargador também derruba os acessos dele',
     process.env.CMT_SENHA_DESEMBARGADOR = 'outra';
     assert.equal((await m.usar(t)('ver_pauta', {})).code, 401);
   } finally { delete process.env.CMT_SENHA_DESEMBARGADOR; }
+});
+test('ver_ficha: só blocos preenchidos, etapa da pauta; sigiloso sem partes nem textos; sem ficha é recusado', async () => {
+  const m = montar(), f = await m.logar(), r = (await f('ver_ficha', { cnj: A })).structuredContent;
+  assert.deepEqual([r.sessao, r.item, r.etapa, r.servidor, r.sigiloso], ['2027-01-29', '1', 'pendente', 'Ana', false]);
+  assert.deepEqual(r.blocos.find(b => b.titulo === 'Partes'), { titulo: 'Partes', texto: 'FULANO × INSS' });
+  assert.ok(r.blocos.every(b => b.texto));
+  const s = (await f('ver_ficha', { cnj: B })).structuredContent;
+  assert.equal(s.sigiloso, true); assert.deepEqual(s.blocos, []); assert.ok(!JSON.stringify(s).includes('SEGREDO'));
+  assert.equal((await f('ver_ficha', { cnj: '5999999-99.2024.4.03.6000' })).isError, true);
+});
+test('ver_avisos: minutado e corrigido, urgência de entrada e questão urgente dirigida a ele; o já liberado não avisa', async () => {
+  const m = montar();
+  Object.assign(m.arq['acervo/sessoes/2027-01-29.json'].itens[3], { dataLiberacao: '2027-01-03' });
+  m.arq['apoio/equipe-pendencias.json'].registros.push({ title: 'Tutela do item 3', stage: 'todo', urgency: 'Urgente', assignee: 'CM', creator: 'Ana', numero: C }, { title: 'De outro', stage: 'todo', urgency: 'Urgente', assignee: 'Ana' });
+  const r = (await (await m.logar())('ver_avisos', {})).structuredContent;
+  assert.deepEqual([r.corrigidos, r.urgencias, r.questoes], [1, 1, 1]);
+  assert.equal(r.itens.find(x => x.tipo === 'corrigido').cnj, C); assert.equal(r.itens.find(x => x.tipo === 'urgencia').cnj, A);
 });
