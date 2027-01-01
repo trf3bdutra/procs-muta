@@ -31,3 +31,19 @@ test('servidores só com o Compendium e a HERO, sem apagar nada', () => {
   assert.ok(p.includes('soCompendio: soCompendio') && p.includes('h.dataset.heroSocomp'));
   assert.ok(gst.includes('MutaPerfil.soCompendio()') && css.includes('html[data-hero-socomp] #tab-pauta'));
 });
+
+test('CMT_GESTOR é a senha exclusiva do gestor; os nomes ficam em CMT_GESTOR_NOMES (padrão: Bruno)', () => {
+  const { L, volta } = lib({ CMT_USERS_JSON: JSON.stringify({ Giovana: 'g1' }), CMT_EQUIPE: 'Renato', TEAM_LOGIN_PASSWORD: 'comum', CMT_GESTOR: 'senha-do-bruno', CMT_GESTOR_NOMES: null, CMT_SENHA_DESEMBARGADOR: null });
+  try {
+    assert.equal(L.gestor('Bruno'), true); assert.equal(L.gestor('senha-do-bruno'), false, 'a senha nunca vira nome de gestor');
+    assert.deepEqual(L.gestores(), ['Bruno']);
+    assert.ok(L.equipe().includes('Bruno'), 'o gestor aparece na tela de entrada');
+    assert.equal(L.conferir('Bruno', 'senha-do-bruno'), 'Bruno');
+    assert.equal(L.conferir('Bruno', 'comum'), null, 'a senha comum não vale para o gestor');
+    assert.equal(L.conferir('Renato', 'comum'), 'Renato', 'os demais seguem com a senha comum');
+    assert.equal(L.conferir('Renato', 'senha-do-bruno'), null);
+  } finally { volta(); }
+  const sem = lib({ CMT_USERS_JSON: JSON.stringify({ Bruno: 'b1' }), CMT_GESTOR: null, CMT_GESTOR_NOMES: null, TEAM_LOGIN_PASSWORD: null });
+  try { assert.equal(sem.L.conferir('Bruno', 'b1'), 'Bruno', 'sem CMT_GESTOR, vale a senha de antes'); assert.equal(sem.L.gestor('Bruno'), true); } finally { sem.volta(); }
+  assert.ok(!/process\.env\.CMT_GESTOR \|\|/.test(ler('apoio/ex-officio/api/_cmt.js')), 'avisos nunca usam CMT_GESTOR como destinatário');
+});

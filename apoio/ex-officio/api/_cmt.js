@@ -70,7 +70,7 @@ async function avisarEquipe(titulo, texto, op) {
 /* cópia ao gestor do que o desembargador fez pela extensão HERO18810 (pedido do gestor, 21/11/2026) */
 async function copiaGestor(u, titulo, texto) {
   if (L.gestor(u)) return;
-  const G = String(process.env.CMT_GESTOR || 'Bruno').split(',').map(x => x.trim()).filter(Boolean);
+  const G = L.gestores(); /* CMT_GESTOR_NOMES (CMT_GESTOR é a senha do gestor desde 1/1/2027) */
   try { await avisarEquipe(titulo, texto, { tipo: 'cop', para: G, painel: false, link: '/cmt/', linkTxt: 'Abrir o painel do Desembargador' }); } catch (e) {}
 }
 async function avisarAcesso(u) {
@@ -82,7 +82,7 @@ async function avisarAcesso(u) {
     const agora = new Date(), q = new Date(agora.getTime() - 4 * 3600e3);
     const dia = q.toISOString().slice(0, 10), hora = q.toISOString().slice(11, 16);
     const ate = new Date(q.getTime() + 7 * 86400e3).toISOString().slice(0, 10);
-    const gestor = process.env.CMT_GESTOR || 'Bruno';
+    const gestor = L.gestores().join(',');
     /* guarda as quatro entradas anteriores, para o gestor ver a sequência sem o arquivo crescer */
     const acessos = dados.registros.filter(r => /^av-cmt-acesso-/.test(String(r.id || '')))
       .sort((x, y) => String(x.time).localeCompare(String(y.time))).slice(-4);
@@ -94,7 +94,7 @@ async function avisarAcesso(u) {
       title: 'O relator entrou no painel',
       message: 'Entrada em ' + dia.slice(8, 10) + '/' + dia.slice(5, 7) + '/' + dia.slice(0, 4) + ', às ' + hora + '.',
       link: '/cmt/', linkTxt: 'Abrir o painel do relator',
-      nivel: 'info', painel: false, notificacao: true, para: [gestor], ate, fixo: false,
+      nivel: 'info', painel: false, notificacao: true, para: L.gestores(), ate, fixo: false,
     });
     dados.atualizadoEm = agora.toISOString();
     try { await L.gravarJson(AVISOS, dados, sha, 'Painel do relator: entrada ' + (L.norm(u) === L.norm(process.env.CMT_RELATOR || 'CM') ? 'do Desembargador' : 'de ' + u) + ' registrada para ' + gestor); return antigos; }

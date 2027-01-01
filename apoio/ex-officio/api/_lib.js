@@ -8,7 +8,9 @@
    TEAM_LOGIN_PASSWORD senha comum, opcional, para quem não estiver em CMT_USERS_JSON (só nomes de CMT_EQUIPE)
    CMT_EQUIPE          lista de nomes separados por vírgula, opcional (aparece na tela de entrada)
    CMT_SESSION_SECRET  segredo longo e aleatório para assinar o cookie de sessão
-   CMT_GESTOR          nomes com acesso restrito de gestão (avisos e notificações), separados por vírgula; padrão: Bruno */
+   CMT_GESTOR          senha exclusiva do gestor (1/1/2027, pedido do gestor): com ela definida, o gestor entra só com essa senha
+   CMT_GESTOR_NOMES    nomes com acesso restrito de gestão (avisos e notificações), separados por vírgula; padrão: Bruno
+   CMT_SENHA_DESEMBARGADOR  senha exclusiva do Desembargador ("Dr. Carlos Muta" na tela de entrada) */
 const crypto = require('crypto');
 const REPO = 'trf3bdutra/procs-muta', RAMO = 'main', HORAS = 12;
 const norm = s => String(s || '').normalize('NFD').replace(/[̀-ͯ]/g, '').trim().toUpperCase();
@@ -16,6 +18,7 @@ function usuarios() { let u = {}; try { u = JSON.parse(process.env.CMT_USERS_JSO
 function equipe() {
   const U = usuarios(), extra = String(process.env.CMT_EQUIPE || '').split(',').map(s => s.trim()).filter(Boolean), out = {};
   Object.values(U).forEach(x => { out[norm(x.nome)] = x.nome; }); extra.forEach(n => { if (!out[norm(n)]) out[norm(n)] = n; });
+  if (process.env.CMT_GESTOR) String(process.env.CMT_GESTOR_NOMES || 'Bruno').split(',').map(n => n.trim()).filter(Boolean).forEach(n => { if (!out[norm(n)]) out[norm(n)] = n; });
   return Object.values(out).sort((a, b) => a.localeCompare(b, 'pt'));
 }
 /* 1/1/2027 (pedido do gestor): login próprio do Desembargador — "Dr. Carlos Muta", no topo da tela de entrada, com senha exclusiva
@@ -30,6 +33,8 @@ function igual(a, b) { const x = Buffer.from(String(a)), y = Buffer.from(String(
 function conferir(usuario, senha) {
   const k = norm(usuario), U = usuarios();
   if (k === norm(DES_LOGIN)) return desSenha() && igual(desSenha(), senha) ? desConta() : null;
+  const gSenha = String(process.env.CMT_GESTOR || ''), gNome = gSenha && gestores().find(n => norm(n) === k);
+  if (gNome) return igual(gSenha, senha) ? gNome : null;
   if (U[k]) return igual(U[k].senha, senha) ? U[k].nome : null;
   const time = process.env.TEAM_LOGIN_PASSWORD, nomes = equipe();
   const n = nomes.find(x => norm(x) === k);
@@ -195,7 +200,9 @@ async function gravarJson(rel, dados, sha, msg) {
   const r = await gh('/contents/' + rel, { method: 'PUT', body: JSON.stringify({ message: msg, content: Buffer.from(JSON.stringify(dados, null, 1) + '\n').toString('base64'), sha, branch: RAMO }) });
   await avisarPlanilha(msg); return r;
 }
-const gestor = u => String(process.env.CMT_GESTOR || 'Bruno').split(',').map(norm).filter(Boolean).includes(norm(u));
+/* 1/1/2027 (pedido do gestor): CMT_GESTOR passou a ser a senha exclusiva do gestor; os nomes ficam em CMT_GESTOR_NOMES (padrão: Bruno) */
+const gestores = () => String(process.env.CMT_GESTOR_NOMES || 'Bruno').split(',').map(s => s.trim()).filter(Boolean);
+const gestor = u => gestores().map(norm).includes(norm(u));
 const dataOk = d => /^\d{4}-\d{2}-\d{2}$/.test(String(d || ''));
 /* perfil no Modus Operandi (apoio/acessos.json): equipe (padrão) < avancado < editor < desembargador; cada perfil inclui o anterior; vale o nome do login ou um apelido do cadastro da equipe */
 let ACC = null, ACC_T = 0;
@@ -311,6 +318,6 @@ async function quemConsulta(req) {
     return { nome: o.n || 'consulta', versao: o.v, usuario: 'Consulta · ' + (o.n || 'sem nome') };
   } catch (e) { return null; }
 }
-module.exports = { origemOk, diaLocal, fimDoDia, ghFetch, gh, token, gestor, norm, equipe, entrada, DES_LOGIN, conferir, emitir, sair, quem, exigir, lerJson, gravarJson, dataOk, acessos, lerGrande, commitArquivos,
+module.exports = { origemOk, diaLocal, fimDoDia, ghFetch, gh, token, gestor, gestores, norm, equipe, entrada, DES_LOGIN, conferir, emitir, sair, quem, exigir, lerJson, gravarJson, dataOk, acessos, lerGrande, commitArquivos,
   cfgTriagem, chaveTriagem, confereChaveTriagem, emitirTriagem, sairTriagem, quemTriagem,
   cfgConsulta, chaveConsulta, confereChaveConsulta, emitirConsulta, sairConsulta, quemConsulta };

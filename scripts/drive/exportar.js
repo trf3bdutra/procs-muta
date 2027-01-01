@@ -20,7 +20,7 @@ const trata = (m, u, b, a) => (m === 'GET' ? GH.trata(m, u, b, a) : { status: 40
 process.env.GH_TOKEN = 'exportador-local';
 process.env.CMT_SESSION_SECRET = 'exportador-local-' + require('crypto').randomBytes(12).toString('hex');
 process.env.CMT_USERS_JSON = JSON.stringify({ Exportador: 'exportador-local' });
-process.env.CMT_GESTOR = 'Exportador';
+process.env.CMT_GESTOR_NOMES = 'Exportador'; delete process.env.CMT_GESTOR;
 const fetch0 = global.fetch;
 global.fetch = async (url, op = {}) => {
   url = String(url);
