@@ -3,6 +3,23 @@
  "versao": 1,
  "registros": [
   {
+   "id": "av-cmt-des-mydihbqk",
+   "time": "2027-01-01T21:35:11.276Z",
+   "user": "CMT",
+   "title": "Designação do Desembargador · 5016367-52.2024.4.03.0000",
+   "message": "Urgência Efeito suspensivo.\nMinuta: Estela",
+   "link": "/equipe/#mono",
+   "linkTxt": "Abrir as monocráticas",
+   "nivel": "importante",
+   "painel": false,
+   "notificacao": true,
+   "para": [
+    "Estela"
+   ],
+   "ate": "2027-01-08",
+   "fixo": false
+  },
+  {
    "id": "av-cmt-des-mydigmru",
    "time": "2027-01-01T21:34:38.922Z",
    "user": "CMT",
@@ -152,5 +169,5 @@
    "fixo": false
   }
  ],
- "atualizadoEm": "2027-01-01T21:34:38.922Z"
+ "atualizadoEm": "2027-01-01T21:35:11.276Z"
 }
