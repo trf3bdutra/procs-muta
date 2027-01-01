@@ -71,3 +71,4 @@ async function eventos(u) {
 module.exports = handler;
 module.exports.eventos = eventos;
 module.exports.diaMS = diaMS;
+module.exports.deEntrada = deEntrada;
