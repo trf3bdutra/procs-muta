@@ -6,7 +6,7 @@
   "arquivo": "acervo/fonte.json",
   "chave": "processo"
  },
- "atualizado_em": "2027-01-01T19:13:46.437Z",
+ "atualizado_em": "2027-01-01T21:33:56.631Z",
  "registros": [
   {
    "processo": "0000011-75.2025.4.03.6000",
@@ -336266,7 +336266,7 @@
     "Responsável": "",
     "Próxima ação": "Despacho: vista à PRR, se o Relator entender cabível",
     "Observações": "",
-    "atualizado_em": "2026-12-14T13:44:49.580Z",
+    "atualizado_em": "2027-01-01T21:33:56.631Z",
     "Origem - Juízo": "6ª Vara Federal de Campo Grande",
     "Recursos": [
      {
@@ -336438,7 +336438,7 @@
    },
    "producao": {
     "Destino": "Sessão",
-    "SERVIDOR": "",
+    "SERVIDOR": "Bruno",
     "MINUTADO": "",
     "Refinado": "",
     "CORRETOR": "",
