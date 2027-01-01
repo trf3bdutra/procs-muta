@@ -3,7 +3,7 @@
  "versao": 1,
  "nome": "29/01/2027",
  "date": "2027-01-29",
- "atualizadoEm": "2026-12-16T17:59:10.686Z",
+ "atualizadoEm": "2027-01-01T21:36:32.432Z",
  "itens": [
   {
    "cnj": "5000682-47.2024.4.03.6000",
@@ -19,9 +19,12 @@
    "resultado": "",
    "dataMinuta": "",
    "dataCorrecao": "",
-   "dataLiberacao": "",
+   "dataLiberacao": "2027-01-01",
    "obs": "",
-   "ctl": {}
+   "ctl": {
+    "editadoPor": "Desembargador · painel CMT",
+    "editadoEm": "2027-01-01T21:36:32.432Z"
+   }
   },
   {
    "cnj": "5006044-30.2024.4.03.6000",
