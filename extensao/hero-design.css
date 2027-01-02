@@ -4589,7 +4589,11 @@ html[data-hero-des] body #pv-nav-main#pv-nav-main#pv-nav-main [role=tab]{padding
 html[data-hero-des] body #pv-nav-main#pv-nav-main#pv-nav-main [role=tab] .nav-text b{font-size:11.5px!important}
 html[data-hero-des] body #pv-nav-main#pv-nav-main#pv-nav-main>.hc-g.hc-gab{border-top:0!important;border-right:0!important;border-bottom:0!important;border-radius:0!important;outline:0!important}
 html[data-hero-des] body #pv-nav-main#pv-nav-main#pv-nav-main [role=tab]{min-width:max-content!important;flex:0 0 auto!important;max-width:none!important}
-/* painel estreito: só a aba aberta leva o nome; as outras ficam no ícone (o nome no title e no aria-label) */
-@media (max-width:540px){html[data-hero-des] body #pv-nav-main#pv-nav-main#pv-nav-main [role=tab]:not([aria-selected=true]) .nav-text{display:none!important}
- html[data-hero-des] body #pv-nav-main#pv-nav-main#pv-nav-main [role=tab]:not([aria-selected=true]){padding:0 9px!important}}
 html[data-hero-des] body #pv-nav-main#pv-nav-main#pv-nav-main{justify-content:flex-start!important}html[data-hero-des] body #pv-nav-main#pv-nav-main#pv-nav-main>.hc-g.hc-g.hc-g{flex:0 0 auto!important;width:auto!important;min-width:0!important;max-width:none!important;justify-content:flex-start!important}
+/* 1/1/2027 (pedido do gestor): nome compacto sob o ícone em todas as abas do cabeçalho, menos Urgências (o ícone basta) */
+html[data-hero-des] body #pv-nav-main#pv-nav-main#pv-nav-main [role=tab]{flex-direction:column!important;justify-content:center!important;gap:3px!important;height:42px!important;padding:0 7px!important}
+html[data-hero-des] body #pv-nav-main#pv-nav-main#pv-nav-main [role=tab] .nav-icon svg{width:15px!important;height:15px!important}
+html[data-hero-des] body #pv-nav-main#pv-nav-main#pv-nav-main [role=tab] .nav-text{display:block!important;line-height:1!important}
+html[data-hero-des] body #pv-nav-main#pv-nav-main#pv-nav-main [role=tab] .nav-text b{display:block!important;font:600 9.5px/1.05 var(--cmt-font,system-ui)!important;letter-spacing:.03em!important;text-transform:uppercase!important;white-space:nowrap!important}
+html[data-hero-des] body #pv-nav-main#pv-nav-main#pv-nav-main #tab-urgd .nav-text{display:none!important}
+html[data-hero-des] body #pv-nav-main#pv-nav-main#pv-nav-main #tab-urgd{padding:0 10px!important}

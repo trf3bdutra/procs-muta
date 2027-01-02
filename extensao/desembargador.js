@@ -32,7 +32,7 @@
     var on = ativo(), h = document.documentElement; if (on === atual) return; atual = on;
     if (on) h.dataset.heroDes = '1'; else delete h.dataset.heroDes;
     ['tab-urgd', 'tab-acd'].forEach(function (id) { var b = $(id); if (b) b.hidden = !on; });
-    rotular('tab-pront', on ? 'Processo' : null, on ? 'Ficha do processo em tela' : null);
+    rotular('tab-pront', on ? 'Processo em tela' : null, on ? 'Ficha do processo em tela' : null);
     casca();
     if (on) { lerUrg(false); edLigar(); } else edDesligar();
     /* quem estava numa aba que saiu do rodapé volta ao Processo */
