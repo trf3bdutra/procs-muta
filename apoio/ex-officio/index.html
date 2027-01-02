@@ -2664,6 +2664,52 @@ html[data-theme=dark] #urg.urg-col .pc.ux{background:#132835!important;border-co
 #pmono .pp-mais{margin:8px 0 0}
 #pmono .pp-rg{max-height:none}
 </style>
+<style id="cmt-mobile-padrao">
+/* 1/1/2027 (pedido do gestor): Painel do Desembargador no celular com um só desenho em todas as páginas (Pauta · Assinar · Análise · Gabinete),
+   o mesmo dos cartões da HERO (MutaCartao.hc: moldura fina, etiqueta do tipo em letra de máquina, título em Georgia, linha de dados em mono)
+   e o mesmo cabeçalho de página. Só CSS, só no celular (até 780 px); dados, ações e rotas intactos. */
+@media (max-width:780px){
+  html body.navcmt,html body.cmt-pg{--pdh-line:#d8d3c6;--pdh-ink:#203b39;--pdh-mut:#5b666a;--pdh-g:#235a55;--pdh-au:#a57829;--pdh-pap:#fbfaf5;--pdh-mono:'JetBrains Mono',ui-monospace,monospace}
+  /* cabeçalho das páginas: título em Georgia com ponto dourado e a contagem em letra de máquina, como "Painel do Desembargador." */
+  html body .cmt-mobile-pn-h{background:var(--pdh-pap)!important;border-bottom:1px solid var(--pdh-line)!important;padding:14px 14px 10px!important;align-items:baseline!important}
+  html body #v-cmt .cmt-mobile-pn-h #cmt-mobile-pn-title,html body .cmt-mobile-pn-title{font:700 21px/1.15 Figtree,system-ui,sans-serif!important;color:var(--pdh-ink)!important;letter-spacing:-.02em}
+  html body .cmt-mobile-pn-title em{font:italic 400 23px/1 Georgia,'Times New Roman',serif;color:var(--pdh-au);letter-spacing:0}
+  html body .cmt-mobile-pn-count{font:500 9.5px/1 var(--pdh-mono)!important;letter-spacing:.14em!important;text-transform:uppercase!important;color:var(--pdh-au)!important}
+  /* cartões: uma só moldura */
+  html body #v-cmt #cmt-rows tr,html body #cmt-ass .cmt-am,html body #cmt-c-dv .cmt-an,html body #cmt-l-urg>article{background:#fff!important;border:1px solid var(--pdh-line)!important;border-radius:7px!important;box-shadow:none!important;padding:10px 12px!important;margin:0 0 8px!important}
+  html body #cmt-ass .cmt-am{display:block}
+  html body #cmt-ass,html body #cmt-c-dv{border-top:0!important;background:transparent!important}
+  /* número do processo à esquerda, em letra de máquina verde sublinhada */
+  html body #cmt-ass .cmt-cnjf,html body #cmt-c-dv .cmt-an-ft b{text-align:left!important;justify-content:flex-start!important;font:600 12px/1.4 var(--pdh-mono)!important;letter-spacing:.02em;color:var(--pdh-g)!important;text-decoration:none!important}
+  html body #v-cmt #cmt-rows td.cnj{text-align:left!important;justify-content:flex-start!important;font:600 12px/1.4 var(--pdh-mono)!important;letter-spacing:.02em;color:var(--pdh-g)!important;text-decoration:none!important}
+  /* etiqueta do tipo (item da pauta, para assinatura, dúvida/pedido) */
+  html body #v-cmt #cmt-rows td.cmt-ii,html body #cmt-c-dv .cmt-an-k>span{display:inline-block!important;font:600 9px/1 var(--pdh-mono)!important;letter-spacing:.08em!important;text-transform:uppercase!important;color:var(--pdh-au)!important;background:#f6f1e4!important;border:1px solid color-mix(in srgb,var(--pdh-au) 30%,transparent)!important;border-radius:3px!important;padding:3px 6px!important;width:auto!important}
+  html body #cmt-ass .cmt-am::before{content:'Para assinatura';display:inline-block;margin:0 0 6px;font:600 9px/1 var(--pdh-mono);letter-spacing:.08em;text-transform:uppercase;color:#5a4a9e;background:#f0eefa;border:1px solid #d9d4f0;border-radius:3px;padding:3px 6px}
+  /* título do caso em Georgia; partes e quem em letra de máquina apagada */
+  html body #v-cmt #cmt-rows .cmt-pauta-assunto,html body #cmt-ass .cmt-am-s,html body #cmt-c-dv .cmt-an-t,html body #cmt-c-dv .cmt-an-rz{font:700 14px/1.3 Georgia,serif!important;color:var(--pdh-ink)!important;text-align:left!important}
+  html body #v-cmt #cmt-rows .cmt-pt,html body #cmt-ass .cmt-am-p,html body #cmt-c-dv .cmt-an-k time{font:500 9.5px/1.45 var(--pdh-mono)!important;letter-spacing:.04em;text-transform:uppercase;color:var(--pdh-mut)!important;text-align:left!important}
+  /* vazio: o mesmo aviso em todas as páginas */
+  html body .cmt-vazio{border:1px dashed var(--pdh-line)!important;border-radius:7px!important;background:transparent!important;padding:18px 14px!important;text-align:center!important;font:500 12.5px/1.4 Figtree,system-ui,sans-serif!important;color:var(--pdh-mut)!important;box-shadow:none!important}
+  /* botões dos cartões na mesma altura */
+  html body #cmt-ass .cmt-am button:not(.cmt-cp),html body #cmt-c-dv .cmt-an button{min-height:34px;border-radius:6px!important}
+  /* os painéis de fora (cmt-q) sem moldura: só os cartões têm moldura, como na Pauta */
+  html body .cmt-q.cmt-ass,html body .cmt-q.cmt-dvp,html body #cmt-urg-p.cmt-q{border:0!important;background:transparent!important;box-shadow:none!important;padding-left:0!important;padding-right:0!important}
+  html body .cmt-q.cmt-ass>*,html body .cmt-q.cmt-dvp>*{border-left:0!important;border-right:0!important}
+  /* o sublinhado e a letra de máquina só no número do processo (não nas partes e no assunto que moram na mesma célula) */
+  html body #v-cmt #cmt-rows td.cnj>small{text-decoration:none!important;font-family:inherit}
+  html body #v-cmt #cmt-rows td.cnj>small.cmt-pt{font:500 9.5px/1.45 var(--pdh-mono)!important}
+  html body #v-cmt #cmt-rows td.cnj>small.cmt-pauta-assunto{font:700 14px/1.3 Georgia,serif!important}
+  /* cartão da pauta: etiqueta do item no alto, depois o número, como nos demais cartões */
+  html body #v-cmt #cmt-rows tr{grid-template-areas:"sel item item" "sel cnj cnj" "sel assunto assunto" "sel resp resp" "sel etapa etapa" "sel acoes acoes"!important;grid-template-columns:30px minmax(0,1fr) auto!important;row-gap:4px}
+  html body #v-cmt #cmt-rows td.cmt-ii::before{content:'Item '}
+  html body #v-cmt #cmt-rows td.cmt-ii{justify-self:start}
+  /* cabeçalho de página: a linha do gabinete em cima do título, como na Pauta */
+  html body .cmt-mobile-pn-h .cmt-ey{display:block!important;order:-1;flex:0 0 100%;margin:0 0 4px!important;font:500 9px/1 var(--pdh-mono)!important;letter-spacing:.14em!important;text-transform:uppercase;color:var(--pdh-mut)!important}
+  html[data-theme=dark] #v-cmt #cmt-rows tr,html[data-theme=dark] #cmt-ass .cmt-am,html[data-theme=dark] #cmt-c-dv .cmt-an{background:#10222e!important;border-color:#24404f!important}
+  html[data-theme=dark] .cmt-mobile-pn-h{background:#0c1b24!important;border-color:#24404f!important}
+  html[data-theme=dark] .cmt-mobile-pn-title,html[data-theme=dark] #v-cmt #cmt-rows .cmt-pauta-assunto,html[data-theme=dark] #cmt-ass .cmt-am-s{color:#ebeff1!important}
+}
+</style>
 </head>
 <body>
 <div id="entrada" hidden>
@@ -7950,7 +7996,8 @@ function cmtMobileSync(){
  var dr=$('#cmt-dr'),open=!!(dr&&dr.classList.contains('on'));
  var nt=$('#cmt-p-not'),dl=$('#cmt-p-dil'),pnNot=!!(nt&&!nt.hidden),pnDil=!!(dl&&!dl.hidden);
  var aba=cmtAba(),title=$('#cmt-mobile-pn-title'),count=$('#cmt-mobile-pn-count');
- if(title)title.textContent=({a:'Para assinatura',u:'Urgências',d:'Para análise',m:'Gabinete'})[aba]||'Painéis';
+ /* 1/1/2027 (pedido do gestor): título no desenho de "Painel do Desembargador." e "Calendário do gabinete." (a última palavra em itálico dourado) */
+ if(title)title.innerHTML=({a:'Para <em>assinatura.</em>',u:'<em>Urgências.</em>',d:'Para <em>análise.</em>',m:'Painel do <em>gabinete.</em>'})[aba]||'Painéis';
  if(count)count.textContent=aba==='m'?'':String(c[aba]||0)+' registro'+(c[aba]===1?'':'s');
  var more=$('#cmt-mobile-more');
  if(more){more.textContent=aba==='m'?'Assinar':'Gabinete';more.setAttribute('aria-label',aba==='m'?'Voltar a Para assinatura':'Abrir informações do gabinete');}
