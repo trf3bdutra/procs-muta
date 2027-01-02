@@ -41539,7 +41539,7 @@
    "tese": "A autarquia empregadora, e não a União, é parte legítima para cumprimento de sentença sobre remuneração de seus servidores. Para acordo administrativo que não teve origem em ação individual, fichas financeiras comprovam o pagamento, dispensada a homologação judicial."
   }
  ],
- "Tema 779/STJ": [
+ "Tema 780/STJ": [
   {
    "id": "A01739",
    "processo": "5007942-83.2021.4.03.6000",
@@ -41941,7 +41941,7 @@
    "tese": "Somente a correção de erro material na indicação dos números das teses foi acolhida. Os demais vícios não existem, pois os embargos visavam rediscutir o mérito. O conceito de insumo segue os critérios da essencialidade ou relevância, conforme os Temas 779 e 780 do STJ."
   }
  ],
- "Tema 780/STJ": [
+ "Tema 779/STJ": [
   {
    "id": "A01739",
    "processo": "5007942-83.2021.4.03.6000",
@@ -52195,7 +52195,7 @@
    "tese": "Não se conhece do agravo cujas razões se dissociam da motivação da decisão agravada. Os argumentos sobre natureza alimentar dos valores não enfrentam o fundamento do juízo de origem."
   }
  ],
- "Tema 567/STJ": [
+ "Tema 569/STJ": [
   {
    "id": "A01103",
    "processo": "5154425-74.2025.4.03.9999",
@@ -52413,7 +52413,7 @@
    "tese": null
   }
  ],
- "Tema 569/STJ": [
+ "Tema 567/STJ": [
   {
    "id": "A01103",
    "processo": "5154425-74.2025.4.03.9999",
@@ -61199,7 +61199,7 @@
    "tese": null
   }
  ],
- "Tema 269/STJ": [
+ "Tema 270/STJ": [
   {
    "id": "M03450",
    "processo": "5001637-48.2020.4.03.6120",
@@ -61257,7 +61257,7 @@
    "tese": "Não cabe remessa necessária em casos do artigo 932 do CPC, por decisão monocrática do relator. O exame de pleitos administrativos submete-se ao prazo do artigo 24 da Lei 11.457/2007."
   }
  ],
- "Tema 270/STJ": [
+ "Tema 269/STJ": [
   {
    "id": "M03450",
    "processo": "5001637-48.2020.4.03.6120",
@@ -62955,7 +62955,7 @@
    "tese": "A União, por meio da Receita Federal do Brasil, atua de forma exclusiva na defesa das contribuições destinadas a terceiros, salvo previsão legal de cobrança direta pela destinatária. Os embargos de declaração que apenas rediscutem o mérito são rejeitados."
   }
  ],
- "Tema 616/STJ": [
+ "Tema 617/STJ": [
   {
    "id": "M00324",
    "processo": "5001247-45.2023.4.03.6000",
@@ -62989,7 +62989,7 @@
    "tese": "O registro profissional e a contratação de responsável técnico só são exigíveis se a empresa desenvolve atividade básica ou presta serviço na área de medicina veterinária. Remessa necessária não conhecida com base no art. 496, § 4º, II, do CPC."
   }
  ],
- "Tema 617/STJ": [
+ "Tema 616/STJ": [
   {
    "id": "M00324",
    "processo": "5001247-45.2023.4.03.6000",
@@ -64613,24 +64613,6 @@
    "tese": null
   }
  ],
- "Tema 89/STF": [
-  {
-   "id": "A00123",
-   "processo": "5340359-71.2026.4.03.9999",
-   "classe": "ApCiv",
-   "data": "2026-10-05",
-   "resultado": null,
-   "tese": null
-  },
-  {
-   "id": "A01772",
-   "processo": "5135921-20.2025.4.03.9999",
-   "classe": "ApCiv",
-   "data": "2026-04-27",
-   "resultado": "Provido",
-   "tese": "Na vigência da Lei 13.846/2019, o divisor da média não é fixado pelos doze meses, mas pelos meses com salário de contribuição apurado. Sem fonte de custeio, não se amplia o benefício. Apelação do INSS provida, com inversão da sucumbência."
-  }
- ],
  "Tema 1.421/STJ": [
   {
    "id": "A00123",
@@ -64647,6 +64629,24 @@
    "data": "2026-09-15",
    "resultado": "Parcialmente provido",
    "tese": "Sem prova administrativa do primeiro recolhimento, aplica-se o Tema 1.124/STJ e o benefício só é devido a partir da citação ou de data posterior com requisitos preenchidos, o que afasta parcelas se a reclusão já cessou. No segundo recolhimento, requerido após 180 dias, o termo inicial fixa-se na DER, conforme o Tema 1.421/STJ."
+  }
+ ],
+ "Tema 89/STF": [
+  {
+   "id": "A00123",
+   "processo": "5340359-71.2026.4.03.9999",
+   "classe": "ApCiv",
+   "data": "2026-10-05",
+   "resultado": null,
+   "tese": null
+  },
+  {
+   "id": "A01772",
+   "processo": "5135921-20.2025.4.03.9999",
+   "classe": "ApCiv",
+   "data": "2026-04-27",
+   "resultado": "Provido",
+   "tese": "Na vigência da Lei 13.846/2019, o divisor da média não é fixado pelos doze meses, mas pelos meses com salário de contribuição apurado. Sem fonte de custeio, não se amplia o benefício. Apelação do INSS provida, com inversão da sucumbência."
   }
  ],
  "Tema 96/STF": [
@@ -65063,24 +65063,6 @@
    "tese": "Horas extras, adicional noturno e faltas abonadas inferiores a quinze dias integram a base de cálculo das contribuições previdenciárias, com extensão às contribuições a terceiros. O agravo interno que apenas reitera a tese já afastada pela jurisprudência do STJ é desprovido."
   }
  ],
- "Tema 1.111/STF": [
-  {
-   "id": "A03083",
-   "processo": "5003155-98.2020.4.03.6144",
-   "classe": "ApCiv",
-   "data": "2023-08-17",
-   "resultado": null,
-   "tese": "O precedente do ICMS no PIS/COFINS não se aplica a outras receitas nem à CPRB, pois não há presunção de inconstitucionalidade nem analogia possível. A inclusão do ISS e do PIS/COFINS na apuração da CPRB é válida, conforme precedentes do STF.</tese>\n<parameter name=\"resultado\">Desprovido"
-  },
-  {
-   "id": "A06697",
-   "processo": "5006410-65.2021.4.03.6100",
-   "classe": "ApCiv",
-   "data": "2022-02-07",
-   "resultado": "Desprovido",
-   "tese": "O precedente do ICMS no PIS/COFINS não se estende a outras receitas incluídas na apuração. O \"cálculo por dentro\" não é presumidamente inconstitucional, e a CPRB tem forma de apuração própria, não aplicável o RE 574.706."
-  }
- ],
  "Tema 1.187/STF": [
   {
    "id": "A03083",
@@ -65097,6 +65079,24 @@
    "data": "2022-07-04",
    "resultado": "Embargos rejeitados",
    "tese": "Corrige-se de ofício erro material incompatível com a fundamentação. Embargos sem omissão real são rejeitados, considerando-se prequestionados os elementos suscitados, nos termos do artigo 1.025 do CPC."
+  }
+ ],
+ "Tema 1.111/STF": [
+  {
+   "id": "A03083",
+   "processo": "5003155-98.2020.4.03.6144",
+   "classe": "ApCiv",
+   "data": "2023-08-17",
+   "resultado": null,
+   "tese": "O precedente do ICMS no PIS/COFINS não se aplica a outras receitas nem à CPRB, pois não há presunção de inconstitucionalidade nem analogia possível. A inclusão do ISS e do PIS/COFINS na apuração da CPRB é válida, conforme precedentes do STF.</tese>\n<parameter name=\"resultado\">Desprovido"
+  },
+  {
+   "id": "A06697",
+   "processo": "5006410-65.2021.4.03.6100",
+   "classe": "ApCiv",
+   "data": "2022-02-07",
+   "resultado": "Desprovido",
+   "tese": "O precedente do ICMS no PIS/COFINS não se estende a outras receitas incluídas na apuração. O \"cálculo por dentro\" não é presumidamente inconstitucional, e a CPRB tem forma de apuração própria, não aplicável o RE 574.706."
   }
  ],
  "Tema 344/STF": [
@@ -65333,7 +65333,7 @@
    "tese": "Não localizados bens penhoráveis, suspende-se a execução por um ano, e então se inicia o prazo da prescrição quinquenal intercorrente. Aplica-se a orientação do repetitivo sobre a contagem desse prazo, e a decisão monocrática é válida com base em jurisprudência dominante."
   }
  ],
- "Tema 64/STJ": [
+ "Tema 75/STJ": [
   {
    "id": "A04816",
    "processo": "0018529-47.2001.4.03.6100",
@@ -65351,7 +65351,7 @@
    "tese": "Afastada a prescrição, os critérios de correção e juros seguem o precedente repetitivo do STJ. A União responde solidariamente pelo valor nominal dos títulos convertidos, sem direito de regresso. Não é exigida a juntada de todas as faturas de energia, bastando comprovar a condição de usuário.</tese>\n<parameter name=\"resultado\">Desprovido"
   }
  ],
- "Tema 75/STJ": [
+ "Tema 78/STJ": [
   {
    "id": "A04816",
    "processo": "0018529-47.2001.4.03.6100",
@@ -65387,7 +65387,7 @@
    "tese": "Afastada a prescrição, os critérios de correção e juros seguem o precedente repetitivo do STJ. A União responde solidariamente pelo valor nominal dos títulos convertidos, sem direito de regresso. Não é exigida a juntada de todas as faturas de energia, bastando comprovar a condição de usuário.</tese>\n<parameter name=\"resultado\">Desprovido"
   }
  ],
- "Tema 78/STJ": [
+ "Tema 64/STJ": [
   {
    "id": "A04816",
    "processo": "0018529-47.2001.4.03.6100",
@@ -65623,7 +65623,7 @@
    "tese": "Em empreitada por preço unitário, paga-se apenas o serviço efetivamente executado e medido. Item licitado sem composição de custos unitários não autoriza pagamento de componentes não executados."
   }
  ],
- "Tema 1.335/STF": [
+ "Tema 834/STJ": [
   {
    "id": "A26446",
    "processo": "0003643-26.2013.4.03.6002",
@@ -65633,7 +65633,7 @@
    "tese": null
   }
  ],
- "Tema 834/STJ": [
+ "Tema 1.335/STF": [
   {
    "id": "A26446",
    "processo": "0003643-26.2013.4.03.6002",
@@ -65683,26 +65683,6 @@
    "tese": null
   }
  ],
- "Tema 185/?": [
-  {
-   "id": "A26559",
-   "processo": "5434689-60.2026.4.03.9999",
-   "classe": "ApCiv",
-   "data": "2026-12-04",
-   "resultado": "Desprovido",
-   "tese": "A renda per capita acima de meio salário-mínimo não impede a análise de outros elementos objetivos de hipossuficiência. Despesas e moradia que não evidenciam privação afastam a concessão do benefício."
-  }
- ],
- "Tema 1.105/?": [
-  {
-   "id": "A26559",
-   "processo": "5434689-60.2026.4.03.9999",
-   "classe": "ApCiv",
-   "data": "2026-12-04",
-   "resultado": "Desprovido",
-   "tese": "A renda per capita acima de meio salário-mínimo não impede a análise de outros elementos objetivos de hipossuficiência. Despesas e moradia que não evidenciam privação afastam a concessão do benefício."
-  }
- ],
  "Tema 640/?": [
   {
    "id": "A26559",
@@ -65713,7 +65693,7 @@
    "tese": "A renda per capita acima de meio salário-mínimo não impede a análise de outros elementos objetivos de hipossuficiência. Despesas e moradia que não evidenciam privação afastam a concessão do benefício."
   }
  ],
- "Tema 660/?": [
+ "Tema 350/?": [
   {
    "id": "A26559",
    "processo": "5434689-60.2026.4.03.9999",
@@ -65733,6 +65713,16 @@
    "tese": "A renda per capita acima de meio salário-mínimo não impede a análise de outros elementos objetivos de hipossuficiência. Despesas e moradia que não evidenciam privação afastam a concessão do benefício."
   }
  ],
+ "Tema 185/?": [
+  {
+   "id": "A26559",
+   "processo": "5434689-60.2026.4.03.9999",
+   "classe": "ApCiv",
+   "data": "2026-12-04",
+   "resultado": "Desprovido",
+   "tese": "A renda per capita acima de meio salário-mínimo não impede a análise de outros elementos objetivos de hipossuficiência. Despesas e moradia que não evidenciam privação afastam a concessão do benefício."
+  }
+ ],
  "Tema 312/?": [
   {
    "id": "A26559",
@@ -65743,7 +65733,17 @@
    "tese": "A renda per capita acima de meio salário-mínimo não impede a análise de outros elementos objetivos de hipossuficiência. Despesas e moradia que não evidenciam privação afastam a concessão do benefício."
   }
  ],
- "Tema 350/?": [
+ "Tema 1.105/?": [
+  {
+   "id": "A26559",
+   "processo": "5434689-60.2026.4.03.9999",
+   "classe": "ApCiv",
+   "data": "2026-12-04",
+   "resultado": "Desprovido",
+   "tese": "A renda per capita acima de meio salário-mínimo não impede a análise de outros elementos objetivos de hipossuficiência. Despesas e moradia que não evidenciam privação afastam a concessão do benefício."
+  }
+ ],
+ "Tema 660/?": [
   {
    "id": "A26559",
    "processo": "5434689-60.2026.4.03.9999",
@@ -65893,7 +65893,7 @@
    "tese": null
   }
  ],
- "Tema 1.268/STF": [
+ "Tema 1.194/STF": [
   {
    "id": "A26109",
    "processo": "0000684-12.2009.4.03.6006",
@@ -65903,7 +65903,7 @@
    "tese": null
   }
  ],
- "Tema 1.194/STF": [
+ "Tema 1.268/STF": [
   {
    "id": "A26109",
    "processo": "0000684-12.2009.4.03.6006",
@@ -66333,6 +66333,16 @@
    "tese": "O militar temporário não estável, incapaz apenas para o serviço militar, tem direito à reforma quando comprovado o nexo causal com a atividade militar. A reforma com soldo do grau hierárquico imediato exige invalidez total para qualquer trabalho, o que não ocorre se houver capacidade para atividades civis. Proventos de reforma por acidente em serviço são isentos de imposto de renda, e a compensação pecuniária recebida no licenciamento deve ser compensada com os vencimentos do período de afastamento."
   }
  ],
+ "Tema 176/STJ": [
+  {
+   "id": "A00994",
+   "processo": "5007014-22.2023.4.03.0000",
+   "classe": "AR",
+   "data": "2026-07-10",
+   "resultado": null,
+   "tese": null
+  }
+ ],
  "Tema 1.073/STJ": [
   {
    "id": "A00994",
@@ -66353,16 +66363,6 @@
    "tese": null
   }
  ],
- "Tema 176/STJ": [
-  {
-   "id": "A00994",
-   "processo": "5007014-22.2023.4.03.0000",
-   "classe": "AR",
-   "data": "2026-07-10",
-   "resultado": null,
-   "tese": null
-  }
- ],
  "Tema 1.428/STF": [
   {
    "id": "A01068",
@@ -66373,7 +66373,7 @@
    "tese": "A extinção de execução fiscal de baixo valor por falta de interesse de agir não configura decisão surpresa. Aplica-se o Tema 1.184/STF e a Resolução CNJ 547/2024 quando a execução tramita por longo período sem localização do executado ou de bens penhoráveis e sem movimentação útil.</tese>\n<parameter name=\"resultado\">Desprovido"
   }
  ],
- "Tema 2/STF": [
+ "Tema 3/STF": [
   {
    "id": "A01129",
    "processo": "5006055-46.2026.4.03.0000",
@@ -66383,7 +66383,7 @@
    "tese": "A desconstituição de CDA por exceção de pré-executividade exige vício formal comprovado de plano. Multa moratória limitada a vinte por cento não é confiscatória, e a Fazenda que reconhece prescrição na primeira manifestação não responde por honorários sobre a parcela extinta."
   }
  ],
- "Tema 267/STJ": [
+ "Tema 2/STF": [
   {
    "id": "A01129",
    "processo": "5006055-46.2026.4.03.0000",
@@ -66403,7 +66403,7 @@
    "tese": "A desconstituição de CDA por exceção de pré-executividade exige vício formal comprovado de plano. Multa moratória limitada a vinte por cento não é confiscatória, e a Fazenda que reconhece prescrição na primeira manifestação não responde por honorários sobre a parcela extinta."
   }
  ],
- "Tema 3/STF": [
+ "Tema 267/STJ": [
   {
    "id": "A01129",
    "processo": "5006055-46.2026.4.03.0000",
@@ -66663,16 +66663,6 @@
    "tese": null
   }
  ],
- "Tema 211/STJ": [
-  {
-   "id": "A02356",
-   "processo": "0017156-69.1987.4.03.6100",
-   "classe": "RemNecCiv",
-   "data": "2023-11-29",
-   "resultado": null,
-   "tese": null
-  }
- ],
  "Tema 282/STJ": [
   {
    "id": "A02356",
@@ -66684,6 +66674,16 @@
   }
  ],
  "Tema 280/STJ": [
+  {
+   "id": "A02356",
+   "processo": "0017156-69.1987.4.03.6100",
+   "classe": "RemNecCiv",
+   "data": "2023-11-29",
+   "resultado": null,
+   "tese": null
+  }
+ ],
+ "Tema 211/STJ": [
   {
    "id": "A02356",
    "processo": "0017156-69.1987.4.03.6100",
@@ -66863,7 +66863,7 @@
    "tese": "Não cabe retratação quando o acórdão não tratou das teses fixadas nos temas invocados, por se tratar de matéria estranha ao contexto processual da ação. Juízo de retratação rejeitado."
   }
  ],
- "Tema 204/STJ": [
+ "Tema 208/STJ": [
   {
    "id": "A03237",
    "processo": "0011965-40.2011.4.03.6120",
@@ -66883,7 +66883,7 @@
    "tese": "A prescrição quinquenal é a regra para demandas contra a Fazenda Pública, conforme o Tema 608 do STF, com modulação pela data de 13/11/2014. Quando o pedido abrange depósitos anteriores e posteriores a essa data, aplica-se a prescrição trintenária às parcelas anteriores ao corte temporal. São devidos a capitalização progressiva de juros para optantes e os expurgos inflacionários dos planos econômicos.</tese>\n<parameter name=\"resultado\">Desprovido"
   }
  ],
- "Tema 205/STJ": [
+ "Tema 204/STJ": [
   {
    "id": "A03237",
    "processo": "0011965-40.2011.4.03.6120",
@@ -66893,7 +66893,7 @@
    "tese": "A prescrição quinquenal é a regra para demandas contra a Fazenda Pública, conforme o Tema 608 do STF, com modulação pela data de 13/11/2014. Quando o pedido abrange depósitos anteriores e posteriores a essa data, aplica-se a prescrição trintenária às parcelas anteriores ao corte temporal. São devidos a capitalização progressiva de juros para optantes e os expurgos inflacionários dos planos econômicos.</tese>\n<parameter name=\"resultado\">Desprovido"
   }
  ],
- "Tema 208/STJ": [
+ "Tema 205/STJ": [
   {
    "id": "A03237",
    "processo": "0011965-40.2011.4.03.6120",
@@ -67003,7 +67003,7 @@
    "tese": null
   }
  ],
- "Tema 1.035/STF": [
+ "Tema 1.041/STF": [
   {
    "id": "A03404",
    "processo": "5000311-55.2016.4.03.6100",
@@ -67013,7 +67013,7 @@
    "tese": "Embargos de declaração não servem para rediscutir o mérito por suposto error in judicando. Não há omissão quando o acórdão afasta, de forma expressa, a extensão do RE 574.706 à CPRB, com base nos Temas 1.048/STF e 944/STJ."
   }
  ],
- "Tema 1.041/STF": [
+ "Tema 1.035/STF": [
   {
    "id": "A03404",
    "processo": "5000311-55.2016.4.03.6100",
@@ -67033,7 +67033,7 @@
    "tese": "Embargos de declaração não se prestam a rediscutir a matéria decidida, por mera inconformidade com o julgamento. Ausentes omissão, contradição, obscuridade ou erro material, os embargos são rejeitados."
   }
  ],
- "Tema 521/STJ": [
+ "Tema 523/STJ": [
   {
    "id": "A03804",
    "processo": "5000970-84.2019.4.03.6124",
@@ -67043,7 +67043,7 @@
    "tese": "Após 25/10/1996, é indispensável a anuência da instituição financeira para a cessão de direitos sobre imóvel financiado no SFH. Contrato de gaveta firmado somente entre cedente e cessionário não serve para esse fim, e o adquirente sem posse transferida tem mera detenção.</tese>\n<parameter name=\"resultado\">Desprovido"
   }
  ],
- "Tema 523/STJ": [
+ "Tema 521/STJ": [
   {
    "id": "A03804",
    "processo": "5000970-84.2019.4.03.6124",
@@ -67263,17 +67263,7 @@
    "tese": "A União responde solidariamente, no valor nominal dos títulos convertidos, sem direito de regresso. A prescrição quinquenal conta-se da assembleia que homologou a conversão, e a correção sobre juros remuneratórios segue o precedente repetitivo."
   }
  ],
- "Tema 69/STJ": [
-  {
-   "id": "A04816",
-   "processo": "0018529-47.2001.4.03.6100",
-   "classe": "ApelRemNec",
-   "data": "2022-12-02",
-   "resultado": "Acórdão mantido",
-   "tese": "A União responde solidariamente, no valor nominal dos títulos convertidos, sem direito de regresso. A prescrição quinquenal conta-se da assembleia que homologou a conversão, e a correção sobre juros remuneratórios segue o precedente repetitivo."
-  }
- ],
- "Tema 67/STJ": [
+ "Tema 66/STJ": [
   {
    "id": "A04816",
    "processo": "0018529-47.2001.4.03.6100",
@@ -67293,27 +67283,7 @@
    "tese": "A União responde solidariamente, no valor nominal dos títulos convertidos, sem direito de regresso. A prescrição quinquenal conta-se da assembleia que homologou a conversão, e a correção sobre juros remuneratórios segue o precedente repetitivo."
   }
  ],
- "Tema 66/STJ": [
-  {
-   "id": "A04816",
-   "processo": "0018529-47.2001.4.03.6100",
-   "classe": "ApelRemNec",
-   "data": "2022-12-02",
-   "resultado": "Acórdão mantido",
-   "tese": "A União responde solidariamente, no valor nominal dos títulos convertidos, sem direito de regresso. A prescrição quinquenal conta-se da assembleia que homologou a conversão, e a correção sobre juros remuneratórios segue o precedente repetitivo."
-  }
- ],
- "Tema 70/STJ": [
-  {
-   "id": "A04816",
-   "processo": "0018529-47.2001.4.03.6100",
-   "classe": "ApelRemNec",
-   "data": "2022-12-02",
-   "resultado": "Acórdão mantido",
-   "tese": "A União responde solidariamente, no valor nominal dos títulos convertidos, sem direito de regresso. A prescrição quinquenal conta-se da assembleia que homologou a conversão, e a correção sobre juros remuneratórios segue o precedente repetitivo."
-  }
- ],
- "Tema 71/STJ": [
+ "Tema 74/STJ": [
   {
    "id": "A04816",
    "processo": "0018529-47.2001.4.03.6100",
@@ -67333,7 +67303,37 @@
    "tese": "A União responde solidariamente, no valor nominal dos títulos convertidos, sem direito de regresso. A prescrição quinquenal conta-se da assembleia que homologou a conversão, e a correção sobre juros remuneratórios segue o precedente repetitivo."
   }
  ],
- "Tema 74/STJ": [
+ "Tema 71/STJ": [
+  {
+   "id": "A04816",
+   "processo": "0018529-47.2001.4.03.6100",
+   "classe": "ApelRemNec",
+   "data": "2022-12-02",
+   "resultado": "Acórdão mantido",
+   "tese": "A União responde solidariamente, no valor nominal dos títulos convertidos, sem direito de regresso. A prescrição quinquenal conta-se da assembleia que homologou a conversão, e a correção sobre juros remuneratórios segue o precedente repetitivo."
+  }
+ ],
+ "Tema 69/STJ": [
+  {
+   "id": "A04816",
+   "processo": "0018529-47.2001.4.03.6100",
+   "classe": "ApelRemNec",
+   "data": "2022-12-02",
+   "resultado": "Acórdão mantido",
+   "tese": "A União responde solidariamente, no valor nominal dos títulos convertidos, sem direito de regresso. A prescrição quinquenal conta-se da assembleia que homologou a conversão, e a correção sobre juros remuneratórios segue o precedente repetitivo."
+  }
+ ],
+ "Tema 70/STJ": [
+  {
+   "id": "A04816",
+   "processo": "0018529-47.2001.4.03.6100",
+   "classe": "ApelRemNec",
+   "data": "2022-12-02",
+   "resultado": "Acórdão mantido",
+   "tese": "A União responde solidariamente, no valor nominal dos títulos convertidos, sem direito de regresso. A prescrição quinquenal conta-se da assembleia que homologou a conversão, e a correção sobre juros remuneratórios segue o precedente repetitivo."
+  }
+ ],
+ "Tema 67/STJ": [
   {
    "id": "A04816",
    "processo": "0018529-47.2001.4.03.6100",
@@ -67573,7 +67573,7 @@
    "tese": null
   }
  ],
- "Tema 863/STF": [
+ "Tema 1.195/STF": [
   {
    "id": "A05836",
    "processo": "5019381-49.2021.4.03.0000",
@@ -67583,7 +67583,7 @@
    "tese": "A multa punitiva deve limitar-se a 100% do valor da obrigação principal, em respeito ao princípio de não confisco. Essa limitação vale mesmo quando lei prevê percentual maior em casos qualificados."
   }
  ],
- "Tema 1.195/STF": [
+ "Tema 863/STF": [
   {
    "id": "A05836",
    "processo": "5019381-49.2021.4.03.0000",
