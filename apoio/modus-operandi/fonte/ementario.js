@@ -28,10 +28,18 @@ function base(){
   return BASEP;
 }
 /* classificação derivada do índice: automática, sujeita a conferência */
+// "negou provimento ao agravo de instrumento e julgou prejudicado o agravo interno": vale o resultado do recurso principal,
+// não o do acessório. O "não conheceu" só prevalece antes do "prejudicado" ("julgo prejudicado … e dele não conheço" é prejudicado).
+// A mesma regra está em scripts/jurisprudencia/recentes.py › principal.
+function resPrincipal(s){
+  s=s.replace(/\b(que|qual|quais)\s+(lhes?\s+)?(neg|deu|dar|rejeit|acolh|nao\s+conhec)\w*/g,' ');
+  return /\b(neg(o|ou|ar|ando)|dou|deu|dar|dando)\s*(-?lhes?\s+)?(\w+\s+){0,2}provimento|\bprovid\w*\s+em\s+parte|\brejeit\w*\s+(os\s+)?embarg|\bacolh\w*\s+(parcialmente\s+)?(os\s+)?embarg/.test(s)
+    ||!/perda (superveniente )?(de |do )?objeto|superveniente perda/.test(s)&&/^((?!prejudicad)[\s\S])*\b(nao\s+conhec|nao\s+conheco|deix\w+\s+de\s+conhec)/.test(s);
+}
 function classRes(r){
   var s=nz(r);
   if(!s)return 'Sem dispositivo no índice';
-  if(/prejudicad|perda (superveniente )?(de |do )?objeto/.test(s))return 'Prejudicado';
+  if(/prejudicad|perda (superveniente )?(de |do )?objeto/.test(s)&&!resPrincipal(s))return 'Prejudicado';
   if(/embarg/.test(s)&&/acolh/.test(s)&&!/rejeit|nao acolh/.test(s))return 'Embargos acolhidos';
   if(/rejeit\w*\s+(os\s+)?embarg|embarg[^.]{0,40}rejeit/.test(s))return 'Embargos rejeitados';
   if(/parcial\s+provimento|provimento\s+parcial|parcialmente\s+provid|provid\w*\s+em\s+parte|parcial\s+procedencia/.test(s))return 'Parcialmente provido';
