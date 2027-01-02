@@ -29,13 +29,15 @@ test('ficha compacta: só o que está preenchido, sem edição', () => {
   assert.match(g, /MutaDes\.ativo\(\)\)\{G\.hpAutos=false;return/);
   const f = g.slice(g.indexOf('function hpFichaDes()'), g.indexOf('function hpFichaDes()') + 1200);
   assert.doesNotMatch(f, /<input|<select|<textarea|data-hp-ed/);
-  const fn = new Function('S', 'esc', 'V', 'G', g.slice(g.indexOf('var HP_DES_FORA'), g.indexOf('function hpRender(')) + 'return {hpFichaDes:hpFichaDes,hpDesValor:hpDesValor};');
+  const SV = (d) => '<svg>' + d + '</svg>';
+  const fn = new Function('S', 'esc', 'V', 'G', 'SV', g.slice(g.indexOf('var HP_DES_FORA'), g.indexOf('function hpRender(')) + 'return {hpFichaDes:hpFichaDes,hpDesValor:hpDesValor};');
   const S = (v) => String(v == null ? '' : v).trim(), esc = (v) => String(v == null ? '' : v).replace(/</g, '&lt;');
   const dados = { triagem: { A: 'x', B: '', C: '2026-12-05', T: '[{"Tipo":"Apelação","ID":"123"}]' } };
   const G = { F: { abas: [{ aba: 'Triagem', grupos: [{ grupo: 'G1', campos: [{ rotulo: 'A', chave: 'A', secao: 'triagem' }, { rotulo: 'B', chave: 'B', secao: 'triagem' }, { rotulo: 'C', chave: 'C', secao: 'triagem', tipo: 'data' }, { rotulo: 'T', chave: 'T', secao: 'triagem', tipo: 'tabela' }] }, { grupo: 'Registro no acervo', campos: [{ rotulo: 'A', chave: 'A', secao: 'triagem' }] }] }] } };
-  const o = fn(S, esc, (s, k) => (dados[s] || {})[k], G).hpFichaDes();
-  assert.match(o, /<dt>A<\/dt><dd>x<\/dd>/);
-  assert.doesNotMatch(o, /<dt>B<\/dt>/);
+  const o = fn(S, esc, (s, k) => (dados[s] || {})[k], G, SV).hpFichaDes();
+  assert.match(o, /<div class="hp-ds-t"><span>A<\/span><b>x<\/b><\/div>/);
+  assert.doesNotMatch(o, /<span>B<\/span>/);
+  assert.match(o, /class="hp-ds-ab" data-hp-ficha/); assert.match(o, /class="hp-ds-h">Triagem</);
   assert.match(o, /05\/12\/2026/);
   assert.match(o, /<i>Tipo<\/i> Apelação/);
   assert.doesNotMatch(o, /Registro no acervo/);
@@ -94,4 +96,12 @@ test('/cmt: Encaminhar por Outlook no diálogo da dúvida e do pedido, sem grava
   const f = h.slice(h.indexOf('function cmtOutlook('), h.indexOf('function cmtDuvDlg('));
   assert.match(f, /ms-outlook:\/\/compose\?/); assert.match(f, /mailto:\?/);
   assert.doesNotMatch(f, /fetch\(|\/api\//);
+});
+
+test('0.90.9: casca do Desembargador — rodapé no cabeçalho, balões do perfil, marca no canto de baixo', () => {
+  const c = ler('extensao/hero-design.css'), d = ler('extensao/desembargador.js');
+  assert.match(c, /html\[data-hero-des\] body \.nav\{position:fixed!important;top:0!important;bottom:auto!important/);
+  assert.match(c, /#topo-u \.hero-header-utilities:is\(:hover,\.hd-ut-on,:focus-within\)>:not\(#tu-sino\)/);
+  assert.match(c, /html\[data-hero-des\] #hd-marca\{display:inline-flex;align-items:center;gap:6px;position:fixed;left:0;bottom:0/);
+  assert.match(d, /m\.id = 'hd-marca'/); assert.match(d, /u\.classList\.toggle\('hd-ut-on'\)/);
 });

@@ -2968,12 +2968,17 @@ function hpDesValor(c,v){if(v==null)return '';if(typeof v==='boolean')return v?'
   return esc(t).replace(/\n/g,'<br>');}
 function hpDesTab(L){var R=L.map(function(o){var ks=Object.keys(o).filter(function(k){return S(o[k])&&!/^_/.test(k);});return ks.map(function(k){return '<i>'+esc(k)+'</i> '+esc(S(o[k]));}).join(' · ');}).filter(Boolean);
   return R.length?'<ul class="hp-ds-tb">'+R.map(function(r){return '<li>'+r+'</li>';}).join('')+'</ul>':'';}
+/* 1/1/2027 (pedido do gestor): no desenho da ficha do processo do aplicativo — por aba, cartão com ícone e título, "Abrir ›"
+   para a ficha completa e os campos em quadros (rótulo em cima, valor em negrito), dois por linha; longos na largura toda */
+var HP_DES_IC={'Processo':'<path d="M7 3h7l4 4v14H7z"/><path d="M14 3v4h4M10 12h5M10 16h5"/>','Triagem':'<path d="M18 5H7l6 7-6 7h11"/>','Produção':'<path d="M4 20h4l11-11-4-4L4 16z"/><path d="M13 7l4 4"/>',
+  'Controles especiais':'<path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/>','Pauta':'<rect x="4" y="5" width="16" height="15" rx="1.5"/><path d="M8 3v4M16 3v4M4 10h16"/>'};
 function hpFichaDes(){var A=(G.F&&G.F.abas)||[],h='',n=0;
   A.forEach(function(a){var gs='';(a.grupos||[]).forEach(function(g){if(HP_DES_FORA.test(g.grupo||''))return;var L=[];
     (g.campos||[]).forEach(function(c){if(!c||!c.chave||/^@/.test(c.chave)||c.chave==='Mapa de próximos passos')return;var t=hpDesValor(c,V(c.secao,c.chave));if(!t)return;n++;
-      L.push('<div class="hp-ds-f'+(c.tipo==='texto-longo'||c.tipo==='tabela'?' lg':'')+'"><dt>'+esc(c.rotulo||c.chave)+'</dt><dd>'+t+'</dd></div>');});
-    if(L.length)gs+='<section class="hp-ds-g"><h4>'+esc(g.grupo)+'</h4><dl>'+L.join('')+'</dl></section>';});
-    if(gs)h+='<section class="hp-sec hp-ds-a"><h3 class="hp-sec-h">'+esc(a.aba)+'</h3>'+gs+'</section>';});
+      var lg=c.tipo==='texto-longo'||c.tipo==='tabela'||t.length>90;
+      L.push('<div class="hp-ds-t'+(lg?' lg':'')+'"><span>'+esc(c.rotulo||c.chave)+'</span><b>'+t+'</b></div>');});
+    if(L.length)gs+='<p class="hp-ds-gt">'+esc(g.grupo)+'</p><div class="hp-ds-tiles">'+L.join('')+'</div>';});
+    if(gs)h+='<section class="hp-ds-c"><h3><span class="hp-ds-ic" aria-hidden="true">'+SV(HP_DES_IC[a.aba]||HP_DES_IC.Processo,13)+'</span><span class="hp-ds-h">'+esc(a.aba)+'</span><button type="button" class="hp-ds-ab" data-hp-ficha title="Abrir a ficha completa">Abrir ›</button></h3>'+gs+'</section>';});
   return '<div class="hp-ds">'+(h||'<p class="gbn-vz">A ficha deste processo ainda não tem campos preenchidos.</p>')+'</div>';}
 function hpRender(st0){G.hpVerso=false;if(G.hp==='caso'){G.hp='tri';G.hpAutos=true;setTimeout(hpIrAutos,0);}if(window.MutaDes&&MutaDes.ativo()){G.hpAutos=false;return '<div class="hp hp-des'+hpPrClasse()+'">'+hpCabeca()+st0+'<div class="gbody hp-body" data-hp-aba="des">'+hpFichaDes()+'</div></div>';}if(G.hpAutos)return hpAutosPg();if(!G.hp||!HP_ABAS.some(function(a){return a[0]===G.hp;}))G.hp='tri';var corpo=hpCorpo(G.hp);
   /* 0.88.9 (pedido do gestor): o destaque do prontuário segue o pronunciamento (vocabulario.json › cores): acórdão, monocrática

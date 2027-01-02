@@ -33,6 +33,7 @@
     if (on) h.dataset.heroDes = '1'; else delete h.dataset.heroDes;
     ['tab-urgd', 'tab-acd'].forEach(function (id) { var b = $(id); if (b) b.hidden = !on; });
     rotular('tab-pront', on ? 'Processo' : null, on ? 'Ficha do processo em tela' : null);
+    casca();
     if (on) { lerUrg(false); edLigar(); } else edDesligar();
     /* quem estava numa aba que saiu do rodapé volta ao Processo */
     if (on) { var ab = document.querySelector('.nav [role=tab][aria-selected=true]'), ok = ['tab-pront', 'tab-urgd', 'tab-acd', 'tab-cl', 'tab-dil'];
@@ -155,6 +156,21 @@
   }
   document.addEventListener('click', function (e) { var b = e.target.closest && e.target.closest('[data-hd-cor]'); if (b) { e.preventDefault(); encaminhar(); } });
 
+  /* ---------- casca (1/1/2027): a marca desce para o canto de baixo; o quadro do perfil abre os balões do cabeçalho ---------- */
+  function casca() {
+    var m = $('hd-marca');
+    if (!ativo()) { if (m) m.remove(); return; }
+    ['tab-pront', 'tab-cl', 'tab-dil', 'tab-urgd', 'tab-acd'].forEach(function (id) { var b = $(id), B = b && b.querySelector('.nav-text b'); if (b && B && !b.title) b.title = B.textContent.trim(); });
+    if (!m) { m = document.createElement('div'); m.id = 'hd-marca'; m.setAttribute('aria-label', 'HERO18810');
+      m.innerHTML = '<svg aria-hidden="true" fill="currentColor" viewBox="0 0 64 72"><path d="M31 0v18c0 7-5 12-12 12H0l8-8h9c6 0 10-4 10-10V4zM33 72V54c0-7 5-12 12-12h19l-8 8h-9c-6 0-10 4-10 10v8zM0 34h18c7 0 12 5 12 12v18l-8-8v-9c0-6-4-10-10-10H4zM64 38H46c-7 0-12-5-12-12V8l8 8v9c0 6 4 10 10 10h8z"/></svg><span>HERO <i>18810</i></span>';
+      document.body.appendChild(m); }
+  }
+  /* clicar no quadro do perfil mostra (ou recolhe) os balões; fora dele, recolhe */
+  document.addEventListener('click', function (e) {
+    if (!ativo()) return; var u = document.querySelector('.hero-header-utilities'); if (!u) return;
+    if (e.target.closest && e.target.closest('#tu-sino')) { u.classList.toggle('hd-ut-on'); return; }
+    if (!(e.target.closest && e.target.closest('.hero-header-utilities'))) u.classList.remove('hd-ut-on');
+  }, true);
   function abrir(n) { if (n === 'urgd') { pintarUrg(); lerUrg(false); } else if (n === 'acd') { pintarAc(); lerAc(false); } }
   /* o ↻ do cabeçalho relê tudo */
   document.addEventListener('click', function (e) { var b = e.target.closest && e.target.closest('[data-tu-atu]'); if (b && ativo()) { lerUrg(true); lerAc(true); } }, true);
