@@ -2708,6 +2708,14 @@ html[data-theme=dark] #urg.urg-col .pc.ux{background:#132835!important;border-co
   html[data-theme=dark] #v-cmt #cmt-rows tr,html[data-theme=dark] #cmt-ass .cmt-am,html[data-theme=dark] #cmt-c-dv .cmt-an{background:#10222e!important;border-color:#24404f!important}
   html[data-theme=dark] .cmt-mobile-pn-h{background:#0c1b24!important;border-color:#24404f!important}
   html[data-theme=dark] .cmt-mobile-pn-title,html[data-theme=dark] #v-cmt #cmt-rows .cmt-pauta-assunto,html[data-theme=dark] #cmt-ass .cmt-am-s{color:#ebeff1!important}
+  /* barra do alto única (pedido do gestor: "se tenho a barra na Pauta, as outras páginas também"): a mesma barra da Pauta — marca
+     "Painel do Desembargador.", busca, notificações, tema e atualizar — fica presa no alto em todas as páginas, e os painéis de
+     Assinar, Análise e Gabinete abrem logo abaixo dela */
+  html body #v-cmt .cmt-hd2{position:fixed!important;top:0;left:0;right:0;z-index:130!important;height:64px;box-sizing:border-box;margin:0!important;padding:6px 14px 8px!important;background:rgb(238,242,244)!important;border-bottom:1px solid var(--pdh-line)}
+  html body #v-cmt .cmt-wrap{padding-top:64px!important}
+  html body.cmt-mobile-modal #cmt-dr{top:64px!important}
+  html body.cmt-mobile-modal #cmt-dr-b{top:64px!important;height:auto!important;bottom:68px!important}
+  html[data-theme=dark] body #v-cmt .cmt-hd2{background:#0c1b24!important;border-color:#24404f}
 }
 </style>
 </head>
