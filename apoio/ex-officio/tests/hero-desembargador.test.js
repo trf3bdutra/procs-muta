@@ -109,3 +109,15 @@ test('0.90.9: casca do Desembargador — rodapé no cabeçalho, balões do perfi
   assert.match(c, /#tab-acd\{order:2!important\}html\[data-hero-des\] body #pv-nav-main#pv-nav-main#pv-nav-main #tab-urgd\{order:3!important\}/);
   assert.match(d, /m\.id = 'hd-marca'/); assert.match(d, /u\.classList\.toggle\('hd-ut-on'\)/);
 });
+
+test('/cmt: Assinar e Análise viram Deliberações, e o ponto final do título sai do painel', () => {
+  const h = ler('apoio/ex-officio/index.html');
+  assert.match(h, /data-cmt-dock="a" aria-label="Deliberações"/); assert.match(h, /<span>Deliberações<\/span>/);
+  assert.match(h, /#cmt-mobile-dock \[data-cmt-dock="d"\],html body #v-cmt #cmt-b-dvt\{display:none!important\}/);
+  assert.match(h, /#v-cmt \.cmt-dr\[data-t="a"\] #cmt-dv-p\{display:block\}/);
+  assert.match(h, /if\(a==='d'\)\{a='a';/);
+  assert.match(h, /var n=k==='a'\?\(c\.a\|\|0\)\+\(c\.d\|\|0\):c\[k\]\|\|0/);
+  assert.match(h, /Painel do <em>Desembargador<span class="cmt-pt" role="button" tabindex="0" title="Sair do painel"/);
+  assert.match(h, /function cmtSairPonto\(\)\{if\(!confirm\('Sair do painel\?'\)\)return;/);
+  assert.match(h, /function cmtDelCol\(\)/);
+});
