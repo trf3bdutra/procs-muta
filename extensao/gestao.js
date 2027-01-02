@@ -67,8 +67,10 @@
        Deliberações, Diligências); o Monitoramento vira ícone no cabeçalho. Só move os botões que já existem: nada perde a função. */
     var grupoNav=function(k,rot){var g=faixa.querySelector(':scope>.hc-g.'+k);if(!g){g=document.createElement('div');g.className='hc-g '+k;g.dataset.l=rot;g.setAttribute('role','group');g.setAttribute('aria-label',rot);}faixa.appendChild(g);return g;};
     var gP=grupoNav('hc-p','Processo'),gG=grupoNav('hc-gab','Gabinete');
-    ['tab-pront','tab-autos','tab-min','tab-acervo'].forEach(function(id){var b=$(id);if(b&&(b.parentNode!==gP||gP.lastElementChild!==b))gP.appendChild(b);});
-    ['tab-gab','tab-cl','tab-dil','tab-urgd','tab-acd'].forEach(function(id){var b=$(id);if(b&&(b.parentNode!==gG||gG.lastElementChild!==b))gG.appendChild(b);});
+    /* 1/1/2027 (pedido do gestor): na HERO do Desembargador, o Acervo (rótulo Monitor) fica no grupo do processo, logo depois de Processo em tela */
+    var des=document.documentElement.hasAttribute('data-hero-des');
+    (des?['tab-pront','tab-acd','tab-autos','tab-min','tab-acervo']:['tab-pront','tab-autos','tab-min','tab-acervo']).forEach(function(id){var b=$(id);if(b&&(b.parentNode!==gP||gP.lastElementChild!==b))gP.appendChild(b);});
+    (des?['tab-gab','tab-cl','tab-dil','tab-urgd']:['tab-gab','tab-cl','tab-dil','tab-urgd','tab-acd']).forEach(function(id){var b=$(id);if(b&&(b.parentNode!==gG||gG.lastElementChild!==b))gG.appendChild(b);});
     var divisor=faixa.querySelector('.pv-nav-divider');if(divisor)divisor.remove();
     if(slot.parentNode!==topo)topo.appendChild(slot);
     /* a chave Processo | Gabinete (no rodapé), no lugar dos botões Gabinete e Monitoramento do cabeçalho */

@@ -4605,3 +4605,5 @@ html[data-hero-des] body #pv-nav-main#pv-nav-main#pv-nav-main #tab-cl{order:3!im
 html[data-hero-des] body #pv-nav-main#pv-nav-main#pv-nav-main #tab-cl::before{content:""!important;display:block!important;position:absolute!important;left:-4px!important;top:6px!important;bottom:6px!important;width:1px!important;background:var(--p53-line,#e1ddd2)!important}
 html[data-hero-des] body #pv-nav-main#pv-nav-main#pv-nav-main #tab-dil{order:4!important}
 html[data-hero-des] body #pv-nav-main#pv-nav-main#pv-nav-main #tab-acd{order:5!important}
+/* 1/1/2027 (pedido do gestor, depois do bloco acima): o Acervo, agora Monitor, logo à direita de Processo em tela; depois, Urgências; após o fio, Deliberações e Diligências */
+html[data-hero-des] body #pv-nav-main#pv-nav-main#pv-nav-main #tab-acd{order:2!important}html[data-hero-des] body #pv-nav-main#pv-nav-main#pv-nav-main #tab-urgd{order:3!important}html[data-hero-des] body #pv-nav-main#pv-nav-main#pv-nav-main #tab-cl{order:4!important}html[data-hero-des] body #pv-nav-main#pv-nav-main#pv-nav-main #tab-dil{order:5!important}

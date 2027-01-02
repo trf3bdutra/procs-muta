@@ -105,5 +105,7 @@ test('0.90.9: casca do Desembargador — rodapé no cabeçalho, balões do perfi
   assert.match(c, /html\[data-hero-des\] #hd-marca\{display:inline-flex;align-items:center;gap:6px;position:fixed;left:0;bottom:0/);
   assert.match(d, /rotular\('tab-pront', on \? 'Processo em tela'/);
   assert.match(c, /#tab-urgd \.nav-text\{display:none!important\}/);
+  assert.match(d, /rotular\('tab-acd', on \? 'Monitor'/);
+  assert.match(c, /#tab-acd\{order:2!important\}html\[data-hero-des\] body #pv-nav-main#pv-nav-main#pv-nav-main #tab-urgd\{order:3!important\}/);
   assert.match(d, /m\.id = 'hd-marca'/); assert.match(d, /u\.classList\.toggle\('hd-ut-on'\)/);
 });

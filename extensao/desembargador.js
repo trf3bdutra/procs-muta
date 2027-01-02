@@ -33,6 +33,10 @@
     if (on) h.dataset.heroDes = '1'; else delete h.dataset.heroDes;
     ['tab-urgd', 'tab-acd'].forEach(function (id) { var b = $(id); if (b) b.hidden = !on; });
     rotular('tab-pront', on ? 'Processo em tela' : null, on ? 'Ficha do processo em tela' : null);
+    rotular('tab-acd', on ? 'Monitor' : null, on ? 'Decisões, entradas e perfil do mês' : null);
+    /* o Monitor fica logo depois de Processo em tela (gestao.js › gestaoNaFaixa faz o mesmo nas próximas montagens) */
+    var tp = $('tab-pront'), ta = $('tab-acd'), gG = document.querySelector('#pv-nav-main>.hc-g.hc-gab');
+    if (tp && ta) { if (on) { if (tp.nextElementSibling !== ta) tp.parentNode.insertBefore(ta, tp.nextSibling); } else if (gG && ta.parentNode !== gG) gG.appendChild(ta); }
     casca();
     if (on) { lerUrg(false); edLigar(); } else edDesligar();
     /* quem estava numa aba que saiu do rodapé volta ao Processo */
