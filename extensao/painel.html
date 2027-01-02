@@ -28,6 +28,9 @@
       <button role="tab" id="tab-modelos" aria-controls="panel-modelos" aria-selected="false" tabindex="-1" hidden>Modelos</button>
       <button role="tab" id="tab-pauta" aria-controls="panel-pauta" aria-selected="false" tabindex="-1" hidden><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="5" width="16" height="15" rx="1.5"/><path d="M8 3v4M16 3v4M4 10h16M8 14h3M8 17h6"/></svg></span><span class="nav-text"><b>Pauta</b><small>Sessões, etapas e sustentações</small></span></button>
       <button role="tab" id="tab-gab" aria-controls="panel-gab" aria-selected="false" tabindex="-1" hidden><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="5" width="17" height="15" rx="1.5"/><path d="M3.5 9.5h17M8 3v4M16 3v4M7.5 13h2M11 13h2M14.5 13h2M7.5 16.5h2M11 16.5h2"/></svg></span><span class="nav-text"><b>Gabinete <i class="conf-badge" id="gab-badge" hidden></i></b><small>Calendário do gabinete</small></span></button>
+      <!-- 1/1/2027 (pedido do gestor): a versão do Desembargador — Processo, Correção, Deliberações, Diligências, Urgências e Acervo (módulo do Desembargador) -->
+      <button role="tab" id="tab-urgd" aria-controls="panel-urgd" aria-selected="false" tabindex="-1" hidden><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l9.5 17h-19z"/><path d="M12 10v4M12 17h.01"/></svg></span><span class="nav-text"><b>Urgências <i class="conf-badge" id="urgd-badge" hidden></i></b><small>Tutelas, liminares e em que pé estão</small></span></button>
+      <button role="tab" id="tab-acd" aria-controls="panel-acd" aria-selected="false" tabindex="-1" hidden><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></span><span class="nav-text"><b>Acervo</b><small>Decisões, entradas e perfil do mês</small></span></button>
       <!-- 0.87 (pedido do gestor): modo Gabinete — Calendário · Chegadas e liberações · Monitoramento; este botão abre as Chegadas (Monitoramento) ou as Deliberações (Gabinete) -->
       <button role="tab" type="button" id="tab-cl" aria-controls="panel-mon" aria-selected="false" tabindex="-1" hidden><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 13h4l2 3h4l2-3h4"/><path d="M4 13 6.5 5h11L20 13v6H4z"/><path d="M12 7v5M9.5 9.5 12 12l2.5-2.5"/></svg></span><span class="nav-text"><b>Chegadas e liberações <i class="conf-badge" id="cl-badge" hidden></i></b><small>Chegadas, deliberações da pauta e decisões</small></span></button>
       <button role="tab" id="tab-mon" aria-controls="panel-mon" aria-selected="false" tabindex="-1" hidden><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3"/><path d="M12 4v2M12 18v2M4 12h2M18 12h2"/></svg></span><span class="nav-text"><b>Monitoramento</b><small>Entradas e sessão</small></span></button>
@@ -178,6 +181,8 @@
     <section id="panel-gab" role="tabpanel" aria-labelledby="tab-gab" hidden><div class="wrap"><nav class="gb-modos" id="gb-modos" role="tablist" aria-label="Gabinete"></nav><div id="gbn-app" class="gx-app gbn-app"></div></div></section>
     <section id="panel-mon" role="tabpanel" aria-labelledby="tab-mon" hidden><div class="wrap"><nav class="gb-modos" id="gb-modos-m" role="tablist" aria-label="Gabinete"></nav><div id="mon-app" class="gx-app"></div><div id="ronda-app"></div><div id="pauta-app" class="gx-app pa-app mo-pauta"></div></div></section>
     <section id="panel-urg" role="tabpanel" aria-labelledby="tab-urg" hidden><div class="wrap"><div id="urg-app" class="gx-app"></div></div></section>
+    <section id="panel-urgd" role="tabpanel" aria-labelledby="tab-urgd" hidden><div class="wrap"><div id="urgd-app" class="gx-app gbn-app hd-app"></div></div></section>
+    <section id="panel-acd" role="tabpanel" aria-labelledby="tab-acd" hidden><div class="wrap"><div id="acd-app" class="gx-app gbn-app hd-app"></div></div></section>
     <section id="panel-del" role="tabpanel" aria-labelledby="tab-del" hidden><div class="wrap"><div id="del-app" class="gx-app"></div></div></section>
     <section id="panel-ctl" role="tabpanel" aria-labelledby="tab-ctl" hidden><div class="wrap"><div id="ctl-app" class="gx-app ctl-app"></div></div></section>
 
@@ -263,6 +268,7 @@
 <script src="ronda.js"></script>
 <script src="monitor.js"></script>
 <script src="painel-gabinete.js"></script>
+<script src="desembargador.js"></script>
 <script src="prontuario.js"></script>
 <script src="ementario.js"></script>
 <script src="ficha.js"></script>

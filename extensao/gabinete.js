@@ -2956,7 +2956,26 @@ function hpIrAutos(){G.hpAutos=true;if(window.MutaAbas&&MutaAbas.ir)MutaAbas.ir(
 function hpAutosPg(){var cl=fonteVal({fonte:['classe_judicial','Classe']}),ab=(pjeDoProcesso()?window.MutaPje.classe():'')||S(cl).split(/\s*[\/(-]/)[0];try{var sg=window.ClassesCNJ&&ClassesCNJ.sigla(ab||cl);if(sg&&sg.s)ab=sg.s;}catch(x){}
   var pa=fonteVal({fonte:['Polo Ativo','polo_ativo']}),pp=fonteVal({fonte:['Polo Passivo','polo_passivo']}),partes=pa?pa+(pp?' x '+pp:''):fonteVal({fonte:['Partes']});
   return '<div class="hp hp-autos-pg'+hpPrClasse()+'"><section class="hp-cab hp-cab2"><div class="hp-card"><div class="hp-hd"><div class="hp-l1">'+(ab?'<span class="hp-tg2"><b>'+esc(ab)+'</b></span>':'')+'<button type="button" class="mono pc-cnj" data-copia="'+esc(G.cnj)+'" title="Copiar o número">'+esc(G.cnj)+'</button></div>'+hpObjCompacto(partes).replace(/<button type="button" class="hp-obc-ed"[^>]*>✎<\/button>/,'')+'</div></div></section><div class="gbody hp-body hp-autos-b">'+hpCasoDock()+'</div></div>';}
-function hpRender(st0){G.hpVerso=false;if(G.hp==='caso'){G.hp='tri';G.hpAutos=true;setTimeout(hpIrAutos,0);}if(G.hpAutos)return hpAutosPg();if(!G.hp||!HP_ABAS.some(function(a){return a[0]===G.hp;}))G.hp='tri';var corpo=hpCorpo(G.hp);
+/* 1/1/2027 (pedido do gestor) · versão do Desembargador (desembargador.js): a ficha do processo compacta, numa aba só, com o que está
+   preenchido, na ordem da ficha (Processo, Triagem, Produção, Controles especiais, Pauta › grupos), só leitura; o cabeçalho do caso fica */
+var HP_DES_FORA=/^(Registro no acervo|Lote e correção \(Index\))$/;
+function hpDesValor(c,v){if(v==null)return '';if(typeof v==='boolean')return v?'Sim':'';
+  if(Array.isArray(v)){if(!v.length)return '';if(v.every(function(x){return x&&typeof x==='object';}))return hpDesTab(v);return esc(v.map(S).filter(Boolean).join(', '));}
+  if(typeof v==='object'){var ks=Object.keys(v).filter(function(k){return S(v[k]);});return ks.length?esc(ks.map(function(k){return k+': '+S(v[k]);}).join(' · ')):'';}
+  var t=S(v);if(!t||t==='—')return '';
+  if(c.tipo==='tabela'||/^\s*[\[{]/.test(t)){try{var j=JSON.parse(t);return hpDesValor(c,j);}catch(e){}}
+  var m=/^(\d{4})-(\d{2})-(\d{2})(?:T|$)/.exec(t);if(m)return m[3]+'/'+m[2]+'/'+m[1];
+  return esc(t).replace(/\n/g,'<br>');}
+function hpDesTab(L){var R=L.map(function(o){var ks=Object.keys(o).filter(function(k){return S(o[k])&&!/^_/.test(k);});return ks.map(function(k){return '<i>'+esc(k)+'</i> '+esc(S(o[k]));}).join(' · ');}).filter(Boolean);
+  return R.length?'<ul class="hp-ds-tb">'+R.map(function(r){return '<li>'+r+'</li>';}).join('')+'</ul>':'';}
+function hpFichaDes(){var A=(G.F&&G.F.abas)||[],h='',n=0;
+  A.forEach(function(a){var gs='';(a.grupos||[]).forEach(function(g){if(HP_DES_FORA.test(g.grupo||''))return;var L=[];
+    (g.campos||[]).forEach(function(c){if(!c||!c.chave||/^@/.test(c.chave)||c.chave==='Mapa de próximos passos')return;var t=hpDesValor(c,V(c.secao,c.chave));if(!t)return;n++;
+      L.push('<div class="hp-ds-f'+(c.tipo==='texto-longo'||c.tipo==='tabela'?' lg':'')+'"><dt>'+esc(c.rotulo||c.chave)+'</dt><dd>'+t+'</dd></div>');});
+    if(L.length)gs+='<section class="hp-ds-g"><h4>'+esc(g.grupo)+'</h4><dl>'+L.join('')+'</dl></section>';});
+    if(gs)h+='<section class="hp-sec hp-ds-a"><h3 class="hp-sec-h">'+esc(a.aba)+'</h3>'+gs+'</section>';});
+  return '<div class="hp-ds">'+(h||'<p class="gbn-vz">A ficha deste processo ainda não tem campos preenchidos.</p>')+'</div>';}
+function hpRender(st0){G.hpVerso=false;if(G.hp==='caso'){G.hp='tri';G.hpAutos=true;setTimeout(hpIrAutos,0);}if(window.MutaDes&&MutaDes.ativo()){G.hpAutos=false;return '<div class="hp hp-des'+hpPrClasse()+'">'+hpCabeca()+st0+'<div class="gbody hp-body" data-hp-aba="des">'+hpFichaDes()+'</div></div>';}if(G.hpAutos)return hpAutosPg();if(!G.hp||!HP_ABAS.some(function(a){return a[0]===G.hp;}))G.hp='tri';var corpo=hpCorpo(G.hp);
   /* 0.88.9 (pedido do gestor): o destaque do prontuário segue o pronunciamento (vocabulario.json › cores): acórdão, monocrática
      terminativa, interlocutória ou despacho; sem destino, fica o padrão */
   return '<div class="hp'+hpPrClasse()+'">'+hpCabeca()+st0+'<div class="gbody hp-body" data-hp-aba="'+G.hp+'">'+corpo+'</div>'+hpFicha()+hpAcoDock()+'</div>';}

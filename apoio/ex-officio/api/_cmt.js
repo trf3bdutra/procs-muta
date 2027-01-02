@@ -368,6 +368,8 @@ async function painel(req, res, u) {
   regs.forEach(r => { const i = MONO.item(r); if (i.mono) lanca(i.dataMinuta, 'mono'); });
   const ordem = (x, y) => String(x.desde || x.pedidoEm || '').localeCompare(String(y.desde || y.pedidoEm || ''));
   assinar.assinatura.sort((x, y) => (!!y.urg - !!x.urg) || ordem(x, y)); assinar.liberacao.sort(ordem);
+  /* 1/1/2027 (pedido do gestor): o painel de urgências do Desembargador na HERO mostra o caso (classe e assunto do acervo) */
+  if (urgencias.length) { if (!Object.keys(ACV).length) { try { ACV = (await MONO.acervo()).base || {}; } catch (e) {} } urgencias.forEach(x => { const a = ACV[dgs0(x.cnj)] || {}; x.classe = a.classe || ''; x.assunto = a.assunto || ''; x.partes = a.partes || ''; }); }
   urgencias.sort((x, y) => (y.espera || 0) - (x.espera || 0));
   /* também nas notificações do relator: dúvidas dirigidas a ele, pedidos (possível causa de retirada ou adiamento),
      decisões submetidas à assinatura e urgências em aberto; cada uma pela data em que chegou */

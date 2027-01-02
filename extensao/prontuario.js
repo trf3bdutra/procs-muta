@@ -168,8 +168,8 @@ function wireTabs(tabs,onSelect){
 }
 function selectTab(tabs,idx){var active=tabs[idx],target=active.getAttribute('aria-controls');tabs.forEach(function(t,i){var on=i===idx;t.setAttribute('aria-selected',on);t.tabIndex=on?0:-1;var p=$(t.getAttribute('aria-controls'));if(p)p.hidden=p.id!==target;});var p=$(target);if(p&&tabs.filter(function(t){return t.getAttribute('aria-controls')===target;}).length>1)p.setAttribute('aria-labelledby',active.id);}
 /* 0.11: Prontuário (com a triagem), Minuta (lote, comparar e conformidade), Ementário, Parágrafos-padrão e Diretrizes; a Ajuda abre pelo "?" */
-var mainTabs=[$('tab-pront'),$('tab-min'),$('tab-acervo'),$('tab-par'),$('tab-ajuda'),$('tab-dil'),$('tab-del'),$('tab-ctl'),$('tab-pauta'),$('tab-modelos'),$('tab-urg'),$('tab-mon'),$('tab-gab'),$('tab-autos')];
-var NOMES=['pront','min','ementario','par','ajuda','dil','del','ctl','pauta','modelos','urg','mon','gab','autos'];
+var mainTabs=[$('tab-pront'),$('tab-min'),$('tab-acervo'),$('tab-par'),$('tab-ajuda'),$('tab-dil'),$('tab-del'),$('tab-ctl'),$('tab-pauta'),$('tab-modelos'),$('tab-urg'),$('tab-mon'),$('tab-gab'),$('tab-autos'),$('tab-urgd'),$('tab-acd')];
+var NOMES=['pront','min','ementario','par','ajuda','dil','del','ctl','pauta','modelos','urg','mon','gab','autos','urgd','acd'];
 var ALIAS={processo:'pront',tri:'pront',lote:'min',cmp:'min',conf:'min',ger:'min',acervo:'ementario',diligencias:'dil',deliberacoes:'del',urgencias:'del',gabinete:'gab',controle:'ctl'};
 var comCompleta=false,dilCompleta=false;
 function abrirAba(i,escolha){
@@ -180,6 +180,8 @@ function abrirAba(i,escolha){
     if(!u||u.estado!=='on'||(NOMES[i]!=='del'&&NOMES[i]!=='dil'&&!(u.gestor||u.perfil==='desembargador')&&!(NOMES[i]==='gab'&&window.MutaPerfil&&MutaPerfil.monitor())))return; /* 0.83: Diligências para todos que entram, como no app */
   }
   if(NOMES[i]==='mon'&&!(window.MutaPerfil&&MutaPerfil.monitor()))return;
+  /* 1/1/2027: Urgências e Acervo são do Desembargador (e do desenvolvedor vendo como ele) */
+  if((NOMES[i]==='urgd'||NOMES[i]==='acd')&&!(window.MutaDes&&MutaDes.ativo()))return;
   if(NOMES[i]==='gab'&&window.MUTA_WEB)return; /* 0.84.3: no prontuário embutido no site, o Gabinete não abre */
   /* 0.83.17: a Comunicação abre num balão sob o botão do cabeçalho (gestao.js › comPop); a completa, por MutaAbas.comunicacao */
   if(NOMES[i]==='del'&&!comCompleta&&window.MutaGestao&&MutaGestao.comPop){MutaGestao.comPop();return;}
@@ -197,6 +199,7 @@ function abrirAba(i,escolha){
   /* 0.47: Parágrafos-padrão é sub-aba do Ementário: a barra mantém o Ementário marcado */
   if(n==='par'||n==='modelos'){var te=$('tab-acervo');if(te)te.setAttribute('aria-selected','true');}
   if((n==='gab'||n==='mon')&&window.MutaPainelGab)window.MutaPainelGab.abrir(n);
+  if((n==='urgd'||n==='acd')&&window.MutaDes)window.MutaDes.abrir(n);
   /* 12/12/2026 (pedido do gestor): Autos (o antigo Caso da faixa do pé) é aba própria, ao lado do Prontuário, no mesmo painel */
   if((n==='pront'||n==='autos')&&window.MutaGabinete){var g=window.MutaGabinete;if(g.autosPg)g.autosPg(n==='autos');g.render();}
   if(n==='ementario'&&window.MutaEmentario)window.MutaEmentario.abrir();

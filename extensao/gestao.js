@@ -68,7 +68,7 @@
     var grupoNav=function(k,rot){var g=faixa.querySelector(':scope>.hc-g.'+k);if(!g){g=document.createElement('div');g.className='hc-g '+k;g.dataset.l=rot;g.setAttribute('role','group');g.setAttribute('aria-label',rot);}faixa.appendChild(g);return g;};
     var gP=grupoNav('hc-p','Processo'),gG=grupoNav('hc-gab','Gabinete');
     ['tab-pront','tab-autos','tab-min','tab-acervo'].forEach(function(id){var b=$(id);if(b&&(b.parentNode!==gP||gP.lastElementChild!==b))gP.appendChild(b);});
-    ['tab-gab','tab-cl','tab-dil'].forEach(function(id){var b=$(id);if(b&&(b.parentNode!==gG||gG.lastElementChild!==b))gG.appendChild(b);});
+    ['tab-gab','tab-cl','tab-dil','tab-urgd','tab-acd'].forEach(function(id){var b=$(id);if(b&&(b.parentNode!==gG||gG.lastElementChild!==b))gG.appendChild(b);});
     var divisor=faixa.querySelector('.pv-nav-divider');if(divisor)divisor.remove();
     if(slot.parentNode!==topo)topo.appendChild(slot);
     /* a chave Processo | Gabinete (no rodapé), no lugar dos botões Gabinete e Monitoramento do cabeçalho */

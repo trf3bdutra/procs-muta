@@ -56,7 +56,7 @@ async function objetos(dias, per) {
   /* saídas no período */
   const said = [], noP = d => d && d >= corte && d <= hoje;
   Object.keys(O).forEach(k => { const r = O[k], p = r.producao || {}, c = caso(k, r), dest = S(p.Destino);
-    const add = (tipo, d) => { if (noP(d)) said.push(Object.assign({ cnj: r.processo, tipo, data: d, destino: dest }, c)); };
+    const add = (tipo, d) => { if (noP(d)) said.push(Object.assign({ cnj: r.processo, tipo, data: d, destino: dest, ato: S(p['Mono - Tipo de ato']) }, c)); }; /* ato: 1/1/2027, para contar as decisões terminativas */
     add('liberacao', DT(p['Data da Liberação']));
     add('assinatura', DT(p['Data da Assinatura']));
     add('acordao', DT(p['Acórdão - Assinado']));
@@ -81,7 +81,7 @@ async function objetos(dias, per) {
   const nt = FN.nao.slice().sort(ord).map(enx); nt.forEach(x => { porT[x.tarefa || '—'] = (porT[x.tarefa || '—'] || 0) + 1; });
   /* entradas no período: as chegadas registradas pela HERO (apoio/chegadas.json), só as das tarefas de entrada (como _chegadas.js › deEntrada) */
   const ENT = /^\s*(recebidos da unidade|recebidos com (ed|embargos)|triagem de gabinete|analisar tipo de decis)/i, ent = [];
-  ((chg && chg.registros) || []).forEach(r => { const d = DT(r.dia || r.em); if (!noP(d) || (r.tarefa && !ENT.test(r.tarefa))) return; ent.push({ cnj: r.cnj || r.k, data: d, urg: !!r.urg, motivos: r.motivos || [], tarefa: S(r.tarefa) }); });
+  ((chg && chg.registros) || []).forEach(r => { const d = DT(r.dia || r.em); if (!noP(d) || (r.tarefa && !ENT.test(r.tarefa))) return; ent.push(Object.assign({ cnj: r.cnj || r.k, data: d, urg: !!r.urg, motivos: r.motivos || [] }, caso(dg(r.cnj || r.k)), { tarefa: S(r.tarefa) })); /* classe e assunto: 1/1/2027, perfil de entrada */ });
   ent.sort((a, b) => b.data.localeCompare(a.data) || (b.urg - a.urg));
   /* atualizações projetadas pelo DJEN (última disponibilização no período) e pelo DataJud (último movimento no período), por processo da fonte */
   const dje = [], dju = [];
@@ -89,7 +89,7 @@ async function objetos(dias, per) {
     const d1 = DT(f['DJEN · Última disponibilização']); if (noP(d1)) dje.push(Object.assign({ cnj, data: d1, doc: S(f['DJEN · Último documento']), com: S(f['DJEN · Última comunicação']), link: /^https:\/\/pje2g\.trf3\.jus\.br/.test(S(f['DJEN · Último link'])) ? S(f['DJEN · Último link']) : '' }, c));
     const d2 = DT(f['DataJud · Data movimento']); if (noP(d2)) dju.push(Object.assign({ cnj, data: d2, mov: S(f['DataJud · Último movimento']) }, c)); });
   dje.sort((a, b) => b.data.localeCompare(a.data)); dju.sort((a, b) => b.data.localeCompare(a.data));
-  return { hoje, dias, de: corte, entradas: { n: ent.length, urg: ent.filter(x => x.urg).length, itens: ent.slice(0, 400) }, saidas: { cont, itens: said.slice(0, 1500) }, atualizacoes: { djen: { n: dje.length, itens: dje.slice(0, 400) }, datajud: { n: dju.length, itens: dju.slice(0, 400) } }, naoTriados: { n: nt.length, urg: nt.filter(x => x.urg).length, porTarefa: porT, itens: nt.slice(0, 600) }, triagem };
+  return { hoje, dias, de: corte, entradas: { n: ent.length, urg: ent.filter(x => x.urg).length, itens: ent.slice(0, 1500) }, saidas: { cont, itens: said.slice(0, 1500) }, atualizacoes: { djen: { n: dje.length, itens: dje.slice(0, 400) }, datajud: { n: dju.length, itens: dju.slice(0, 400) } }, naoTriados: { n: nt.length, urg: nt.filter(x => x.urg).length, porTarefa: porT, itens: nt.slice(0, 600) }, triagem };
 }
 async function handler(req, res, u) {
   res.setHeader('Cache-Control', 'no-store');

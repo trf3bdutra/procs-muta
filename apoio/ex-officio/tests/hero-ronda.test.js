@@ -174,7 +174,7 @@ test('Cabeçalho e rodapé da HERO; pauta de referência no Monitoramento', () =
   /* 0.89.0: rodapé em dois grupos — Processo (Prontuário, Autos, Correção, Repertório) e Gabinete (Calendário, Deliberações,
      Diligências); o Monitoramento vira ícone no cabeçalho, depois do sino */
   assert.match(g, /\['tab-pront','tab-autos','tab-min','tab-acervo'\]\.forEach\(function\(id\)\{var b=\$\(id\);if\(b&&\(b\.parentNode!==gP/, 'grupo Processo');
-  assert.match(g, /\['tab-gab','tab-cl','tab-dil'\]\.forEach\(function\(id\)\{var b=\$\(id\);if\(b&&\(b\.parentNode!==gG/, 'grupo Gabinete, com as Diligências');
+  assert.match(g, /\['tab-gab','tab-cl','tab-dil','tab-urgd','tab-acd'\]\.forEach\(function\(id\)\{var b=\$\(id\);if\(b&&\(b\.parentNode!==gG/, 'grupo Gabinete, com as Diligências');
   assert.match(g, /tm\.classList\.add\('tu-mon'\)/, 'Monitoramento no cabeçalho');
   assert.match(g, /function modo\(m\)/); assert.match(gb, /if\(monNoTopo&&on\)utils\.appendChild\(monBtn\)/); assert.match(g, /pa\.hidden=!q\.on\|\|mon/, 'quem vê o Monitoramento não tem o botão Pauta');
   assert.match(g, /document\.querySelector\('#tu-main \.hero-header-utilities'\)/); assert.match(gb, /if\(comBtn&&on\)utils\.appendChild\(comBtn\)/);
