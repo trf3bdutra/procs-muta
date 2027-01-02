@@ -679,6 +679,12 @@
    "em": "2027-01-01T20:23:12.732Z",
    "quem": "CM",
    "onde": "Ex Officio"
+  },
+  {
+   "em": "2027-01-02T03:04:03.855Z",
+   "quem": "Bruno",
+   "onde": "Ex Officio",
+   "falha": true
   }
  ]
 }
