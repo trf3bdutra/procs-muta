@@ -111,7 +111,7 @@ async function token(req, res) {
 /* ---------- leituras ---------- */
 const etapaDe = i => i.dataLiberacao ? 'liberado' : i.dataCorrecao ? 'corrigido' : i.dataMinuta ? 'minutado' : 'pendente';
 const opc = async (rel, vazio) => { try { return (await L.lerJson(rel)).dados; } catch (e) { if (e.status === 404) return vazio; throw e; } };
-const MARCOS = { pautarAte: 'Peço dia', inicioPreparacao: 'Início da preparação', entregaMinutas: 'Entrega das minutas', liberacao: 'Liberação' };
+const MARCOS = { pautarAte: 'Pautar até', inicioPreparacao: 'Início da preparação', entregaMinutas: 'Entrega das minutas', liberacao: 'Liberação' };
 
 async function verPauta(a) {
   const cal = await opc('acervo/sessoes/calendario.json', {}), hj = hoje();
@@ -131,9 +131,13 @@ async function verPauta(a) {
   const itens = filtro.map((i, n) => [i, n]).sort((x, y) => peso(x[0]) - peso(y[0]) || x[1] - y[1]).slice(0, limite).map(([i]) => ({
     cnj: i.cnj, item: String(i.item || ''), classe: String(i.classe || '').split(' - ')[0], assunto: String(i.assunto || '').slice(0, 90), servidor: i.servidor || '', corretor: i.corretor || '',
     etapa: etapaDe(i), resultado: /^(Retirado|Adiado)$/i.test(i.resultado || '') ? i.resultado : '', meta: String((i.ctl || {}).meta || ''), intercorrencia: !!((i.ctl || {}).intercor && !(i.ctl || {}).intercorOk) }));
+  /* últimos andamentos da pauta: a etapa mais avançada de cada processo, da data mais nova para a mais antiga */
+  const passo = { liberado: 'dataLiberacao', corrigido: 'dataCorrecao', minutado: 'dataMinuta' }, pesoM = { liberado: 0, corrigido: 1, minutado: 2 };
+  const andamentos = lista.filter(i => passo[etapaDe(i)]).map(i => ({ cnj: i.cnj, item: String(i.item || ''), etapa: etapaDe(i), em: String(i[passo[etapaDe(i)]] || '').slice(0, 10), servidor: i.servidor || '', corretor: i.corretor || '' }))
+    .filter(x => L.dataOk(x.em)).sort((x, y) => y.em.localeCompare(x.em) || pesoM[x.etapa] - pesoM[y.etapa]);
   const prazos = visiveis.flatMap(x => Object.keys(MARCOS).filter(k => L.dataOk((x.marcos || {})[k])).map(k => ({ sessao: x.date, marco: MARCOS[k], data: x.marcos[k] })))
     .filter(p => p.data >= hj).sort((x, y) => x.data.localeCompare(y.data)).slice(0, 8);
-  return { hoje: hj, sessao: { data: alvo, hora: s.hora || '', dias: dias(alvo, hj), previa }, totais, encontrados: filtro.length, itens,
+  return { hoje: hj, sessao: { data: alvo, hora: s.hora || '', dias: dias(alvo, hj), previa }, totais, encontrados: filtro.length, itens, andamentos: andamentos.slice(0, 20), andamentosHoje: andamentos.filter(x => x.em === hj).length,
     servidores: Object.values(serv).sort((x, y) => y.total - x.total).slice(0, 20), prazos, sessoes: pubs.filter(x => x.date >= hj).slice(0, 6).map(x => x.date) };
 }
 
@@ -167,6 +171,158 @@ async function verGabinete(a, u) {
     assinatura: { total: assinar.length, itens: assinar.slice(0, 20) },
     equipe: { minutantes: pessoas.filter(r => r.minuta === true).map(r => r.nome), corretores: pessoas.filter(r => r.papel === 'assessoria' && !['RENATO', 'CM'].includes(L.norm(r.nome))).map(r => r.nome) },
     motivosDevolutiva: MOTIVOS };
+}
+
+/* ficha resumida, em blocos de leitura para a tela pequena: só o que está preenchido; processo sigiloso não traz partes nem textos */
+const limpo = (v, n) => { const x = String(v == null ? '' : v).replace(/\s+/g, ' ').trim(); if (x.length <= n) return x; const c = x.slice(0, n - 1), i = c.lastIndexOf(' '); return (i > n * 0.6 ? c.slice(0, i) : c).replace(/[ ,;:(]+$/, '') + '…'; };
+/* a tela pequena mostra um trecho inteiro por vez: até 300 letras, cortado no fim da frase, no ponto e vírgula ou, sem isso, na palavra */
+function trechos(x, n = 300) {
+  const out = []; let r = x;
+  while (r.length > n) { const c = r.slice(0, n), i = [/^.*[.!?](?= )/s, /^.*;(?= )/s, /^.*,(?= )/s, /^.*(?= )/s].map(q => (q.exec(c) || [''])[0].length).find(k => k > n * 0.4) || n; out.push(r.slice(0, i).trim()); r = r.slice(i).trim(); }
+  return out.concat(r || []);
+}
+const VAZIO = /^(não verificado|não se aplica|none)?$/i;
+async function verFicha(a) {
+  const F = require('./_ficha'), k = dg(a.cnj), hj = hoje();
+  const [{ doc }, fonte, cal] = await Promise.all([F.lerOpLeitura(), F.fonteDe(a.cnj), opc('acervo/sessoes/calendario.json', {})]);
+  const r = (doc.registros || []).find(x => dg(x.processo) === k);
+  let ses = '', it = null;
+  for (const x of (cal.sessoes || []).filter(y => y.publicada && y.date >= hj).sort((x, y) => x.date.localeCompare(y.date)).slice(0, 4)) {
+    it = ((await opc('acervo/sessoes/' + x.date + '.json', {})).itens || []).find(i => dg(i.cnj) === k) || null;
+    if (it) { ses = x.date; break; }
+  }
+  if (!r && !fonte && !it) throw erro(404, 'Processo sem ficha.');
+  const t = (r || {}).triagem || {}, p = (r || {}).producao || {}, o = (r || {}).origem || {}, f = fonte || {}, m = r ? require('./_mono').item(r) : {}, q = it || m;
+  const sigiloso = !!require('./_sigilo').sigiloDe(fonte);
+  const out = { cnj: (r || it || f).processo || (it || {}).cnj || a.cnj, sigiloso, classe: limpo(f['DataJud · Classe'] || f.classe_judicial || (it || {}).classe, 60), assunto: sigiloso ? '' : limpo((it || {}).assunto || f.Assunto, 90),
+    tarefa: limpo(f.tarefa_atual, 70), sessao: ses, item: it ? String(it.item || '') : '', destino: String(p.Destino || ''), etapa: etapaDe(q), servidor: q.servidor || '', corretor: q.corretor || '', blocos: [] };
+  if (sigiloso) return out;
+  const B = (titulo, texto, n) => { const x = limpo(texto, n || 900); if (x && !VAZIO.test(x)) trechos(x).forEach((y, i) => out.blocos.push({ titulo: titulo + (i ? ' (' + (i + 1) + ')' : ''), texto: y })); };
+  const par = (rot, v) => { const x = limpo(v, 90); return x && !VAZIO.test(x) ? rot + ': ' + x : ''; };
+  const caso = limpo(t['Detalhamento do caso'] || t.Tema, 400);
+  B('Urgência', [t['Urgência'], t['Urgência - Nível'], t['Urgência - Apreciação'], t['Urgência - Observação']].map(v => limpo(v, 300)).filter(v => !VAZIO.test(v)).join(' · '), 500);
+  B('Caso', caso, 400);
+  B('Partes', [f.polo_ativo, f.polo_passivo].map(v => limpo(v, 120)).filter(Boolean).join(' × ') || (it || {}).partes, 260);
+  B('Síntese fática', t['Síntese Fática']);
+  B('Síntese processual', t['Síntese Processual']);
+  B('Questões', t['Alegações']);
+  B('Sentença', o['Sentença - Decisão'] || o['Sentença - Resultado']);
+  B('Admissibilidade', [par('Tempestividade', t.Tempestividade), par('Preparo', t.Preparo), par('Representação', t['Representação']), par('Cabimento', t['Cabimento recursal']), par('Dialeticidade', t.Dialeticidade), par('Inovação', t['Inovação recursal'])].filter(Boolean).join('. '), 500);
+  B('Proposta', p['Mono - Título'] || t['Proposta de julgamento'], 500);
+  B('Próxima ação', o['Próxima ação'], 300);
+  return out;
+}
+
+/* notificações do Desembargador: dúvida dirigida a ele, pedido de retirada ou de adiamento, pedido de sustentação oral ou de
+   preferência, urgência que chegou, decisão urgente para assinar e o que ficou minutado e corrigido. Dúvida, pedido e assinatura ficam
+   enquanto pendentes; os demais, sete dias. Com elas vem o resumo do dia */
+const PEDIDO = /^Pedido de (retirada|adiamento)\b/i;
+const diaDe = v => { const x = String(v || ''); return /T\d/.test(x) && Number.isFinite(Date.parse(x)) ? L.diaLocal(Date.parse(x)) : x.slice(0, 10); };
+const horaDe = v => (/T\d/.test(String(v || '')) && Number.isFinite(Date.parse(v)) ? new Date(v).toLocaleTimeString('pt-BR', { timeZone: 'America/Cuiaba', hour: '2-digit', minute: '2-digit' }) : '');
+async function verAvisos(a, u) {
+  const F = require('./_ficha'), MONO = require('./_mono'), CH = require('./_chegadas'), hj = hoje(), out = [];
+  const recente = d => { const x = String(d || '').slice(0, 10); return L.dataOk(x) && x <= hj && dias(hj, x) < 7; };
+  const [{ doc }, cal, chd, pen, sus, arq] = await Promise.all([F.lerOpLeitura(), opc('acervo/sessoes/calendario.json', {}), opc('apoio/chegadas.json', {}), opc('apoio/equipe-pendencias.json', {}), opc('apoio/sustentacoes.json', {}),
+    L.lerGrande('acervo/operacional-arquivo.json').then(x => JSON.parse(x.txt)).catch(() => ({}))]);
+  const novo = (tipo, x) => out.push(Object.assign({ tipo, id: '', cnj: '', em: '', hora: '', texto: '', detalhe: '', servidor: '', corretor: '', sessao: '' }, x)), visto = new Set();
+  const R = { entradas: 0, entradasUrgentes: 0, saidas: 0, minutas: 0, corrigidas: 0, liberadas: 0, decisoes: 0, prontas: 0 }, sai = new Set(), deHoje = v => String(v || '').slice(0, 10) === hj;
+  for (const s of (cal.sessoes || []).filter(y => y.publicada && y.date >= hj).sort((x, y) => x.date.localeCompare(y.date)).slice(0, 4))
+    ((await opc('acervo/sessoes/' + s.date + '.json', {})).itens || []).forEach(i => {
+      visto.add(dg(i.cnj)); R.minutas += deHoje(i.dataMinuta); R.corrigidas += deHoje(i.dataCorrecao); R.liberadas += deHoje(i.dataLiberacao);
+      if (deHoje(i.dataLiberacao)) sai.add(dg(i.cnj));
+      if (!i.dataMinuta || !i.dataCorrecao || i.dataLiberacao) return;
+      R.prontas++;
+      if (recente(i.dataCorrecao)) novo('corrigido', { cnj: i.cnj, em: String(i.dataCorrecao).slice(0, 10), texto: 'Voto minutado e corrigido', servidor: i.servidor || '', corretor: i.corretor || '', sessao: s.date }); });
+  (doc.registros || []).forEach(r => {
+    const p = r.producao || {}, k = dg(r.processo);
+    if (['Data da Liberação', 'Data da Assinatura', 'Acórdão - Assinado', 'Mono - Data da publicação', 'Acórdão - Data da publicação'].some(c => deHoje(p[c]))) sai.add(k);
+    if (p.Destino !== 'Monocrática') return;
+    const i = MONO.item(r), c = i.ctl || {}; if (!i.mono) return;
+    R.decisoes += deHoje(p['Data da Assinatura']);
+    if (!visto.has(k)) { R.minutas += deHoje(i.dataMinuta); R.corrigidas += deHoje(i.dataCorrecao); R.liberadas += deHoje(i.dataLiberacao); }
+    if (i.assinado) return;
+    const urg = !!c.urgTipo && !/^(Apreciada|Afastada)/.test(String(c.urgSit || ''));
+    if (i.dataLiberacao && urg) novo('assinar', { cnj: i.cnj, em: String(i.dataLiberacao).slice(0, 10), texto: 'Decisão urgente para assinar', servidor: i.servidor || '', corretor: i.corretor || '' });
+    else if (!i.dataLiberacao && i.dataMinuta && i.dataCorrecao && !visto.has(k)) { R.prontas++; if (recente(i.dataCorrecao)) novo('corrigido', { cnj: i.cnj, em: String(i.dataCorrecao).slice(0, 10), texto: 'Decisão minutada e corrigida', servidor: i.servidor || '', corretor: i.corretor || '' }); }
+  });
+  (arq.registros || []).forEach(r => { if (deHoje((r.origem || {}).saiu_do_gabinete)) sai.add(dg(r.processo)); });
+  const ent = (chd.registros || []).filter(CH.deEntrada);
+  R.entradas = ent.filter(x => x.dia === hj).length; R.entradasUrgentes = ent.filter(x => x.dia === hj && x.urg).length; R.saidas = sai.size;
+  ent.filter(x => x.urg && recente(x.dia)).forEach(x => novo('urgencia', { cnj: x.cnj, em: x.dia, hora: horaDe(x.em), texto: limpo('Urgência' + ((x.motivos || []).length ? ': ' + x.motivos[0] : ' na chegada'), 40) }));
+  const dele = [L.norm(u), L.norm(process.env.CMT_CONTA_DESEMBARGADOR || 'CM')];
+  (pen.registros || []).filter(t => !t.excluida && t.stage !== 'done').forEach(t => {
+    const ped = PEDIDO.exec(String(t.title || ''));
+    if (!ped && !dele.includes(L.norm(t.assignee))) return;
+    const em = t.criadoEm || t.atualizadoEm || '';
+    novo(ped ? 'pedido' : 'duvida', { id: String(t.id || ''), cnj: t.numero || '', em: diaDe(em), hora: horaDe(em), texto: ped ? 'Pedido de ' + ped[1].toLowerCase() : limpo(String(t.title || '').replace(/^Dúvida\s*·\s*[\d.\-]{20,25}\s*·?\s*/i, ''), 60) || 'Dúvida', detalhe: limpo([t.razao, t.description].filter(Boolean).join(' · '), 300), servidor: t.creator || '', sessao: t.sessao || '' });
+  });
+  (sus.registros || []).filter(p => p.cnj && (!p.data || p.data >= hj) && recente(diaDe(p.vinculadoEm || p.recebidoEm))).forEach(p => { const em = p.vinculadoEm || p.recebidoEm;
+    novo(p.tipo === 'Preferência' ? 'preferencia' : 'sustentacao', { cnj: p.cnj, em: diaDe(em), hora: horaDe(em), texto: p.tipo === 'Preferência' ? 'Preferência' : p.tipo === 'Presencial' ? 'Sustentação presencial' : 'Sustentação por vídeo', servidor: limpo(p.advogado, 40), sessao: (p.vinculo || {}).sessao || p.data || '' }); });
+  const peso = { assinar: 0, urgencia: 1, pedido: 2, duvida: 3, sustentacao: 4, preferencia: 5, corrigido: 6 };
+  out.sort((x, y) => y.em.localeCompare(x.em) || peso[x.tipo] - peso[y.tipo] || y.hora.localeCompare(x.hora));
+  return { hoje: hj, total: out.length, deHoje: out.filter(x => x.em === hj).length, responder: out.filter(x => x.id).length, dia: R, itens: out.slice(0, 30) };
+}
+/* resposta pronta a uma dúvida ou decisão sobre um pedido, como no painel (/cmt): deferir grava também a retirada ou o adiamento na pauta */
+const RESPOSTAS = ['De acordo', 'Não autorizo', 'Falar comigo', 'Deferir', 'Indeferir'];
+async function responderDeliberacao(a, u) {
+  const t = ((await opc('apoio/equipe-pendencias.json', {})).registros || []).find(x => x.id === a.id && !x.excluida);
+  if (!t) throw erro(404, 'Pedido ou dúvida não encontrado.');
+  if (t.stage === 'done') throw erro(409, 'Já respondido.');
+  const ped = PEDIDO.exec(String(t.title || '')), def = /^(Def|Indef)erir$/.test(a.resposta);
+  if (!!ped !== def) throw erro(400, ped ? 'Pedido se defere ou se indefere.' : 'Dúvida se responde, não se defere.');
+  let texto = a.resposta + '.';
+  if (ped) {
+    const ret = /retirada/i.test(ped[1]), ok = a.resposta === 'Deferir';
+    texto = ok ? (ret ? 'Retirada deferida.' : 'Adiamento deferido.') : ret ? 'Retirada indeferida.' : 'Adiamento indeferido.';
+    if (ok) {
+      if (!L.dataOk(t.sessao)) throw erro(409, 'O pedido não diz a sessão. Decida no painel.');
+      const i = await itemDaPauta(t.sessao, t.numero), nota = (ret ? 'Retirado de pauta' : 'Adiado') + ' em ' + hoje().split('-').reverse().join('/') + ' por decisão do relator' + (t.creator ? ', a pedido de ' + t.creator : '') + '.', o = String(i.obs || '').trim();
+      await painel(u, { acao: 'situacao', sessao: t.sessao, cnj: i.cnj, valor: ret ? 'Retirado' : 'Adiado', obs: !o ? nota : o.includes(nota) ? o : o + ' · ' + nota });
+    }
+  }
+  await painel(u, { acao: 'responder', id: a.id, texto });
+  return { ok: true, id: a.id, resposta: texto, para: t.creator || '' };
+}
+
+/* ementário recente da Turma (scripts/jurisprudencia/recentes.py, gerado na publicação): Gab. A, o Relator; Gabs. B e C.
+   Cada filtro traz as suas opções com a contagem feita sob os demais filtros, como no Ementário do site. O precedente inteiro abre
+   no Compendium (Relator) ou no Amicus (demais gabinetes), já aberto: #v=ement&proc=<número>&abre=<A|M>-<data> */
+const EMENTARIO = () => { try { return require('./_ementario.json').itens || []; } catch (e) { throw erro(503, 'Ementário fora do ar.'); } };
+const MATERIAS = ['Previdenciário', 'Administrativo', 'Tributário', 'Civil', 'Saúde', 'Processual'];
+const RESULTADOS = ['Provido', 'Parcialmente provido', 'Desprovido', 'Não conhecido', 'Prejudicado', 'Embargos acolhidos', 'Embargos rejeitados'];
+const NOMES = s => String(s || '').toLowerCase().replace(/(^|\s)(\S)/g, (m, x, y) => x + y.toUpperCase()).replace(/\b(De|Da|Do|Dos|Das)\b/g, x => x.toLowerCase());
+async function verEmentario(a) {
+  const g = a.gabinete || 'A', hj = hoje(), base = EMENTARIO().filter(x => x.g === g);
+  const F = { tipo: x => x.t === (a.tipo === 'acordao' ? 'A' : 'M'), materia: x => x.m === a.materia, resultado: x => x.k === a.resultado, assunto: x => x.a === a.assunto, dias: x => dias(hj, x.d) <= a.dias };
+  const com = menos => base.filter(x => Object.keys(F).every(k => k === menos || a[k] == null || F[k](x)));
+  const conta = (k, campo, ordem) => { const n = {}; com(k).forEach(x => { if (x[campo] && (k !== 'assunto' || x.t === 'A')) n[x[campo]] = (n[x[campo]] || 0) + 1; }); return (ordem ? ordem.filter(v => n[v]) : Object.keys(n).sort((x, y) => n[y] - n[x]).slice(0, 8)).map(v => ({ valor: v, n: n[v] })); };
+  const L1 = com(), semTipo = com('tipo'), semDias = com('dias');
+  return { gabinete: g, total: L1.length, ate: (base[0] || {}).d || '', de: (base[base.length - 1] || {}).d || '',
+    filtros: { tipo: [['acordao', 'A'], ['monocratica', 'M']].map(([valor, t]) => ({ valor, n: semTipo.filter(x => x.t === t).length })), resultado: conta('resultado', 'k', RESULTADOS), materia: conta('materia', 'm', MATERIAS),
+      assunto: conta('assunto', 'a').filter(x => x.n > 1), dias: [60, 120].map(n => ({ valor: n, n: semDias.filter(x => dias(hj, x.d) <= n).length })) },
+    itens: L1.slice(0, Math.min(Number(a.limite) || 20, 40)).map(x => ({ id: x.id, tipo: x.t === 'A' ? 'acordao' : 'monocratica', cnj: x.n, classe: x.c, data: x.d, relator: NOMES(x.rl), materia: x.m, assunto: x.a, detalhe: x.x, classeResultado: x.k, resultado: x.r, tese: x.s, ementa: x.e,
+      link: 'https://www.gabinete-cmt.com/' + (g === 'A' ? 'compendio' : 'amicus') + '/#v=ement&proc=' + x.n + '&abre=' + x.t + '-' + x.d })) };
+}
+
+/* calendário do gabinete, como no painel (/cmt): marcos (P I E L) e sessões (S) por dia, produção lançada e as próximas três sessões.
+   A cor do marco segue a ordem da sessão (1ª, 2ª e 3ª próximas). Vem com as semanas inteiras do mês, de domingo a sábado */
+async function verCalendario(a) {
+  const F = require('./_ficha'), MONO = require('./_mono'), hj = hoje(), mes = a.mes || hj.slice(0, 7), LETRA = { pautarAte: 'P', inicioPreparacao: 'I', entregaMinutas: 'E', liberacao: 'L' };
+  const ini = new Date(mes + '-01T12:00:00Z'), iso = d => d.toISOString().slice(0, 10), soma = (d, n) => new Date(d.getTime() + n * 864e5);
+  const fimMes = new Date(Date.UTC(ini.getUTCFullYear(), ini.getUTCMonth() + 1, 0, 12)), de = soma(ini, -ini.getUTCDay()), total = Math.ceil((ini.getUTCDay() + fimMes.getUTCDate()) / 7) * 7;
+  const [{ doc }, cal] = await Promise.all([F.lerOpLeitura(), opc('acervo/sessoes/calendario.json', {})]);
+  const vis = (cal.sessoes || []).filter(s => s.publicada || s.marcosPublicados).sort((x, y) => String(x.date).localeCompare(String(y.date))), prox = vis.filter(s => s.date >= hj).slice(0, 3);
+  const D = {}, dia = d => (D[d] = D[d] || { marcos: [], voto: 0, mono: 0 }), n = {};
+  vis.forEach(s => { const cor = prox.indexOf(s) + 1;
+    Object.keys(LETRA).forEach(k => { const d = (s.marcos || {})[k]; if (L.dataOk(d)) dia(d).marcos.push({ letra: LETRA[k], ordem: cor, sessao: s.date }); });
+    dia(s.date).marcos.push({ letra: 'S', ordem: cor, sessao: s.date }); });
+  const lanca = (d, k) => { const x = String(d || '').slice(0, 10); if (L.dataOk(x)) dia(x)[k]++; };
+  (doc.registros || []).forEach(r => { if ((r.producao || {}).Destino !== 'Monocrática') return; const i = MONO.item(r); if (i.mono) lanca(i.dataMinuta, 'mono'); });
+  const pubs = vis.filter(s => s.publicada), docs = await Promise.all(pubs.map(s => opc('acervo/sessoes/' + s.date + '.json', {})));
+  docs.forEach((d, k) => { const lst = (d.itens || []).length ? d.itens : d.previa || []; n[pubs[k].date] = lst.length; lst.forEach(i => lanca(i.dataMinuta, 'voto')); });
+  const dias_ = Array.from({ length: total }, (_, k) => { const d = iso(soma(de, k)), x = D[d] || { marcos: [], voto: 0, mono: 0 }; return { data: d, fora: d.slice(0, 7) !== mes, marcos: x.marcos.slice(0, 3), voto: x.voto, mono: x.mono }; }), dentro = dias_.filter(x => !x.fora);
+  return { hoje: hj, mes, dias: dias_, votos: dentro.reduce((t, x) => t + x.voto, 0), monocraticas: dentro.reduce((t, x) => t + x.mono, 0),
+    sessoes: prox.map((s, k) => ({ data: s.date, hora: s.hora || '', dias: dias(s.date, hj), ordem: k + 1, processos: n[s.date] || 0, marcos: Object.keys(LETRA).map(m => ({ letra: LETRA[m], nome: MARCOS[m], data: L.dataOk((s.marcos || {})[m]) ? s.marcos[m] : '' })) })) };
 }
 
 /* ---------- gravações: a mesma porta do painel do Desembargador ---------- */
@@ -230,6 +386,11 @@ const T = (name, title, description, props, required, fn, le) => ({ name, title,
 const FERR = [
   T('ver_pauta', 'Ver a pauta', 'Pauta da próxima sessão (ou da sessão pedida): totais por etapa (pendente, minutado, corrigido, liberado), por servidor, itens e prazos.', { sessao: SES, etapa: S('Filtra por etapa', { enum: ETAPAS }), servidor: S('Filtra pelo nome do servidor'), limite: { type: 'integer', minimum: 1, maximum: 60 } }, [], verPauta, true),
   T('ver_gabinete', 'Ver urgências, chegadas e diligências', 'Urgências pendentes de apreciação, chegadas, diligências abertas e decisões à espera de assinatura.', {}, [], verGabinete, true),
+  T('ver_ficha', 'Ver a ficha do processo', 'Resumo da ficha de um processo: fase, quem minuta e quem corrige, caso, sínteses, questões, sentença, admissibilidade e próxima ação. Processo sigiloso vem sem partes nem textos.', { cnj: CNJ }, ['cnj'], verFicha, true),
+  T('ver_avisos', 'Ver as notificações', 'Notificações do Desembargador (dúvidas, pedidos de retirada e adiamento, sustentação oral, preferência, urgências que chegaram, decisões urgentes para assinar, votos e decisões prontos) e o resumo do dia: entradas, saídas, minutas, correções e decisões.', {}, [], verAvisos, true),
+  T('ver_calendario', 'Ver o calendário', 'Calendário do gabinete no mês: marcos das sessões, sessões, minutas lançadas por dia e as três próximas sessões.', { mes: S('Mês, AAAA-MM; sem ele, o atual', { pattern: '^20\\d{2}-(0[1-9]|1[0-2])$' }) }, [], verCalendario, true),
+  T('ver_ementario', 'Ver o ementário', 'Julgados recentes da Turma Regional de MS, por gabinete (A, o Relator Carlos Muta; B e C, os demais), do mais novo para o mais antigo, com assunto, resultado, tese, início da ementa e o endereço do precedente; filtra por espécie, resultado, matéria, assunto e período.', { gabinete: S('Gabinete', { enum: ['A', 'B', 'C'] }), tipo: S('Espécie', { enum: ['acordao', 'monocratica'] }), resultado: S('Resultado', { enum: RESULTADOS }), materia: S('Matéria', { enum: MATERIAS }), assunto: S('Assunto, como veio nos filtros'), dias: { type: 'integer', minimum: 1, maximum: 400 }, limite: { type: 'integer', minimum: 1, maximum: 40 } }, [], verEmentario, true),
+  T('responder_deliberacao', 'Responder dúvida ou pedido', 'Responde uma dúvida dirigida ao Desembargador ou defere ou indefere pedido de retirada ou adiamento. Deferir registra também a situação na pauta. Conclui a diligência.', { id: S('Id da dúvida ou do pedido'), resposta: S('Resposta', { enum: RESPOSTAS }) }, ['id', 'resposta'], responderDeliberacao),
   T('informar_liberacao', 'Informar liberação', 'Registra no Gabinete CMT que o voto foi liberado, ou desfaz. Não libera o voto no PJe.', { sessao: SES, cnj: CNJ, desfazer: DESF }, ['sessao', 'cnj'], informarLiberacao),
   T('informar_liberacao_lote', 'Informar liberação em lote', 'Registra a liberação dos votos já corrigidos da lista. Não libera no PJe. Devolve quantos restam.', { sessao: SES, cnjs: { type: 'array', items: CNJ, minItems: 1, maxItems: 40 } }, ['sessao', 'cnjs'], informarLiberacaoLote),
   T('marcar_etapa', 'Marcar minutado ou corrigido', 'Marca ou desfaz a etapa do processo na pauta.', { sessao: SES, cnj: CNJ, etapa: S('Etapa', { enum: ['minutado', 'corrigido'] }), desfazer: DESF }, ['sessao', 'cnj', 'etapa'], marcarEtapa),

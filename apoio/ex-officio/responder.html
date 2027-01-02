@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>Responder · Gabinete CMT</title>
+<style>
+:root{--f:#fbfaf5;--t:#1c3344;--c:#56646b;--l:#d8d3c6;--p:#1b5878;--sp:#fff;--o:#805b18;--v:#a7433d;--b:#fff}
+@media(prefers-color-scheme:dark){:root{--f:#10222e;--t:#ebeff1;--c:#b4bec3;--l:#2c4a5c;--p:#76bae6;--sp:#0a1821;--o:#e6c27a;--v:#f2a397;--b:#16303f}}
+*{box-sizing:border-box}body{margin:0;background:var(--f);color:var(--t);font:16px/1.5 -apple-system,Inter,system-ui,sans-serif}
+main{max-width:560px;margin:0 auto;padding:24px 20px 40px}h1{font-size:22px;line-height:1.25;margin:0 0 4px}h1 i{font-family:Georgia,serif;font-weight:400;color:var(--o)}
+.m{font:12px/1.4 ui-monospace,Menlo,monospace;text-transform:uppercase;letter-spacing:.04em;color:var(--c);margin:22px 0 6px;display:block}
+.q{border-left:3px solid var(--o);padding:2px 0 2px 12px;white-space:pre-wrap;overflow-wrap:anywhere}
+textarea{width:100%;min-height:130px;padding:12px;border:1px solid var(--l);background:var(--b);color:inherit;font:inherit;border-radius:2px}
+.d{display:flex;gap:10px;align-items:center;min-height:44px;border-bottom:1px solid var(--l)}.d input{width:20px;height:20px;accent-color:var(--p)}.d small{color:var(--c);overflow-wrap:anywhere}
+.op{display:flex;gap:8px}.op label{flex:1;border:1px solid var(--l);min-height:44px;display:flex;align-items:center;justify-content:center;gap:8px;border-radius:2px}.op label:has(:checked){border-color:var(--p);box-shadow:inset 0 0 0 1px var(--p)}
+button,.bt{display:flex;align-items:center;justify-content:center;width:100%;min-height:48px;margin-top:20px;border:0;border-radius:2px;background:var(--p);color:var(--sp);font:600 16px/1.2 inherit;font-family:inherit;text-decoration:none}button:disabled{opacity:.55}
+.bt.s{background:none;color:var(--p);border:1px solid var(--p);margin-top:10px}.av{color:var(--v)}[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<main>
+<h1 id="h">Resposta do <i>Desembargador.</i></h1>
+<p id="st" role="status">Abrindo…</p>
+<form id="f" hidden>
+  <span class="m" id="qm"></span><div class="q" id="q"></div>
+  <div id="opb" hidden><span class="m">Decisão</span><div class="op"><label><input type="radio" name="dec" value="d">Deferir</label><label><input type="radio" name="dec" value="i">Indeferir</label></div></div>
+  <label class="m" for="tx" id="txl">Resposta</label><textarea id="tx" maxlength="1800"></textarea>
+  <span class="m">Vai para</span><div id="pp"></div>
+  <p class="av" id="er" role="alert" hidden></p>
+  <button id="ok">Registrar e abrir no Outlook</button>
+</form>
+<div id="fim" hidden><a class="bt" id="ol">Abrir no Outlook</a><a class="bt s" id="ml">Abrir em outro e-mail</a></div>
+</main>
+<script>
+(function(){
+var $=function(i){return document.getElementById(i);},id=new URLSearchParams(location.search).get('id')||'',T=null;
+function st(t,l){$('st').textContent=t;$('st').hidden=!t;if(l){var a=document.createElement('a');a.href='/cmt/';a.className='bt';a.textContent=l;$('st').after(a);}}
+/* o painel também entra pelo link pessoal, com a chave guardada no aparelho */
+function api(u,b){var h={},k='';try{k=localStorage.getItem('cmt_k')||'';}catch(e){}if(k)h['x-cmt-chave']=k;if(b)h['Content-Type']='application/json';return fetch(u,{method:b?'POST':'GET',credentials:'same-origin',headers:h,body:b?JSON.stringify(b):undefined}).then(function(r){return r.json().catch(function(){return {};}).then(function(j){if(!r.ok)throw Object.assign(new Error(j.erro||'Não foi possível concluir.'),{status:r.status});return j;});});}
+function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e;}
+function br(d){return String(d||'').split('-').reverse().join('/');}
+/* o Outlook do iPhone abre pelo endereço ms-outlook://compose, já com destinatários, assunto e texto */
+function correio(resp){var to=[].map.call(document.querySelectorAll('#pp input:checked'),function(c){return c.value;}).filter(Boolean).join(','),
+  as='Resposta do Desembargador'+(T.numero?' · '+T.numero:''),tx=resp+(T.numero?'\n\nProcesso '+T.numero:'')+(T.sessao?'\nSessão de '+br(T.sessao):'')+'\n\nSobre: '+T.titulo+(T.texto?'\n'+T.texto:''),q='subject='+encodeURIComponent(as)+'&body='+encodeURIComponent(tx);
+  return {ol:'ms-outlook://compose?to='+encodeURIComponent(to)+'&'+q,ml:'mailto:'+to.split(',').map(encodeURIComponent).join(',')+'?'+q};}
+function pronto(resp){var c=correio(resp);$('f').hidden=true;$('fim').hidden=false;$('ol').href=c.ol;$('ml').href=c.ml;st('Resposta registrada no Gabinete CMT. Falta enviar o e-mail.');return c;}
+if(!id){st('Nenhuma dúvida ou pedido indicado.','Abrir o painel');return;}
+api('/api/painel?cmt=1&responder='+encodeURIComponent(id)).then(function(j){
+  T=j;$('qm').textContent=(j.tipo==='duvida'?'Dúvida':'Pedido de '+j.tipo)+(j.numero?' · '+j.numero:'');$('q').textContent=(j.tipo==='duvida'&&!/^Dúvida\s*(·\s*[\d.\-]+\s*)?$/.test(j.titulo)?j.titulo+(j.texto?'\n':''):'')+j.texto;
+  if(!$('q').textContent)$('q').textContent=j.titulo;
+  if(j.tipo!=='duvida'){$('opb').hidden=false;$('txl').textContent='Observação, se houver';}
+  j.pessoas.forEach(function(p,i){var l=el('label','d'),c=el('input');c.type='checkbox';c.value=p.email;c.checked=!i&&!!p.email;c.disabled=!p.email;var d=el('span','',p.nome+' ');d.append(el('small','',p.papel+' · '+(p.email||'sem e-mail cadastrado')));l.append(c,d);$('pp').append(l);});
+  if(!j.pessoas.length)$('pp').append(el('small','','Escolha o destinatário no Outlook.'));
+  if(j.concluida){pronto(j.resposta);st('Já respondida: '+j.resposta);return;}
+  $('f').hidden=false;st('');
+}).catch(function(e){if(e.status===401)st('Entre no Gabinete CMT para responder e toque de novo no widget.','Entrar');else st(e.message,'Abrir o painel');});
+$('f').addEventListener('submit',function(ev){ev.preventDefault();
+  var tx=$('tx').value.trim(),dec=(document.querySelector('[name=dec]:checked')||{}).value,ped=T.tipo!=='duvida',ret=T.tipo==='retirada',erro=function(m){$('er').textContent=m;$('er').hidden=false;$('ok').disabled=false;};
+  $('er').hidden=true;if(ped&&!dec)return erro('Escolha deferir ou indeferir.');if(!ped&&!tx)return erro('Escreva a resposta.');
+  if(dec==='d'&&!T.sessao)return erro('O pedido não diz a sessão. Decida no painel.');
+  var resp=ped?(ret?'Retirada ':'Adiamento ')+(dec==='d'?(ret?'deferida.':'deferido.'):(ret?'indeferida.':'indeferido.'))+(tx?' · '+tx:''):tx,h=new Date(),hj=('0'+h.getDate()).slice(-2)+'/'+('0'+(h.getMonth()+1)).slice(-2)+'/'+h.getFullYear();
+  var nota=(ret?'Retirado de pauta':'Adiado')+' em '+hj+' por decisão do relator'+(T.pessoas[0]&&T.pessoas[0].papel==='perguntou'?', a pedido de '+T.pessoas[0].nome:'')+'.',ob=String(T.obs||'').trim();
+  $('ok').disabled=true;
+  (dec==='d'?api('/api/painel?cmt=1',{acao:'situacao',sessao:T.sessao,cnj:T.numero,valor:ret?'Retirado':'Adiado',obs:!ob?nota:ob.indexOf(nota)>=0?ob:ob+' · '+nota}):Promise.resolve())
+  .then(function(){return api('/api/painel?cmt=1',{acao:'responder',id:id,texto:resp});})
+  .then(function(){location.href=pronto(resp).ol;}).catch(function(e){erro(e.message);});
+});
+})();
+</script>
+</body>
+</html>

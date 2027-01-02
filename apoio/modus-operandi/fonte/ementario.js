@@ -1589,7 +1589,12 @@ function irEmentarioProc(nums,lab,pre){
   function lerHash(){var p={};location.hash.replace(/^#/,'').split('&').forEach(function(kv){var i=kv.indexOf('=');if(i>0)p[kv.slice(0,i)]=decodeURIComponent(kv.slice(i+1));});return p;}
   var ult='';
   function vai(){var p=lerHash();if(p.v!=='ement'||(!p.proc&&!p.q&&!p.rl&&!p.t))return;if(location.hash===ult)return;ult=location.hash;
-    if(p.proc){irEmentarioProc(p.proc.split(',').filter(Boolean),p.lab||'processo do prontuário','Relacionados a');return;}
+    if(p.proc){irEmentarioProc(p.proc.split(',').filter(Boolean),p.lab||'processo do prontuário','Relacionados a');
+      /* abre=<A|M>-<AAAA-MM-DD> (widget do Ementário): abre o julgado daquela espécie e data; a série chega depois da base curada */
+      var ab=/^([AM])-(\d{4}-\d{2}-\d{2})$/.exec(p.abre||'');if(!ab)return;
+      var alvo=repCnj(p.proc),k=0,meu=location.hash;(function espera(){if(location.hash!==meu)return;var L=(E.idx||[]).filter(function(x){return repCnj(x.n)===alvo;}),
+        x=L.filter(function(y){return y.t===ab[1]&&y.d===ab[2];})[0];if(!x&&(SER.ok||SER.erro||k>66))x=L.filter(function(y){return y.t===ab[1];})[0]||L[0];
+        if(x){abrirIT(x);return;}if(k++<100)setTimeout(espera,300);})();return;}
     irEmentarioProc([],'',null);E.plist=null;E.q=p.q||'';E.qparts=[];try{var parts=JSON.parse(p.qt||'[]');if(Array.isArray(parts)&&parts.every(function(v){return typeof v==='string';})&&parts.join(' ')===E.q)E.qparts=parts;}catch(e){}$('#e-q').value='';qTermRender();
     if(p.t==='A'||p.t==='M')E.F.t=p.t==='A'?'Acórdão':'Monocrática';
     if(p.rl&&DIM.rl)E.F.rl=p.rl;
