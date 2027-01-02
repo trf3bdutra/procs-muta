@@ -86,3 +86,12 @@ test('celular: barra do alto sem Buscar e Atualizar, com o título da página ab
   assert.match(h, /function cmtHdTitulo\(open,aba,c,pnCor\)/); assert.match(h, /cmtHdTitulo\(open,aba,c,pnCor\);/);
   assert.ok(h.indexOf('<style id="cmt-mobile-titulo">') < h.indexOf('</head>'));
 });
+
+test('/cmt: Encaminhar por Outlook no diálogo da dúvida e do pedido, sem gravar', () => {
+  const h = ler('apoio/ex-officio/index.html');
+  assert.match(h, /data-col="'\+esc\(x\.id\)\+'"/);
+  assert.equal((h.match(/Encaminhar por Outlook<\/button>/g) || []).length, 2);
+  const f = h.slice(h.indexOf('function cmtOutlook('), h.indexOf('function cmtDuvDlg('));
+  assert.match(f, /ms-outlook:\/\/compose\?/); assert.match(f, /mailto:\?/);
+  assert.doesNotMatch(f, /fetch\(|\/api\//);
+});

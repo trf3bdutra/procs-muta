@@ -2785,6 +2785,11 @@ html[data-theme=dark] #urg.urg-col .pc.ux{background:#132835!important;border-co
  html body #v-cmt .cmt-pn-cor>.cmt-pn-h{display:none!important}
 }
 </style>
+<style id="cmt-outlook">
+/* 1/1/2027: Encaminhar por Outlook no diálogo da dúvida e do pedido (cmtOutlook) */
+.cmt-dvdlg .cmt-ol{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;margin-top:10px;padding:10px 12px;border:1px solid var(--el2,#c8c3b6);border-radius:2px;background:transparent;color:var(--ei,#1c3344);font:600 13px Figtree,system-ui,sans-serif;cursor:pointer}
+.cmt-dvdlg .cmt-ol svg{color:var(--eg,#1b5878)}
+</style>
 </head>
 <body>
 <div id="entrada" hidden>
@@ -7868,8 +7873,25 @@ return '<div class="dv-q">'+(ped&&x.razao?'<p class="cmt-dv-rz">'+esc(x.razao)+'
 '<p class="q">'+esc(x.texto||'(sem texto)')+'</p>'+
 (x.resposta?'<p class="cmt-fc-k">Já respondida</p><p class="cmt-fc-r">'+esc(x.resposta)+'</p>':'')+'</div>'+
 '<div class="dv-r"><p class="cmt-fc-k">'+(ped?'Decisão':'Devolutiva')+'</p><label class="vh" for="cmt-dv-tx">'+(ped?'Decisão':'Devolutiva')+'</label><textarea id="cmt-dv-tx" rows="'+(ped?3:4)+'" placeholder="'+(ped?'Fundamento da decisão, se quiser registrar…':'Escreva a orientação à equipe…')+'"></textarea>'+
-(ped?'<div class="ac"><button type="button" class="pri" data-cpd="defere" data-cid="'+esc(x.id)+'">Deferir o pedido</button><button type="button" data-cpd="indefere" data-cid="'+esc(x.id)+'">Indeferir</button></div></div>'
-   :'<div class="ac"><button type="button" class="pri" data-crs="'+esc(x.id)+'">Responder'+(x.de?' a '+esc(x.de):'')+'</button><button type="button" data-crm="'+esc(x.id)+'">Responder sem concluir</button></div></div>');}
+(ped?'<div class="ac"><button type="button" class="pri" data-cpd="defere" data-cid="'+esc(x.id)+'">Deferir o pedido</button><button type="button" data-cpd="indefere" data-cid="'+esc(x.id)+'">Indeferir</button></div>'+'<button type="button" class="cmt-ol" data-col="'+esc(x.id)+'" title="Abre uma mensagem no Outlook com o pedido ou a dúvida; você escolhe para quem vai">'+CMT_OL_IC+'Encaminhar por Outlook</button>'+'</div>'
+   :'<div class="ac"><button type="button" class="pri" data-crs="'+esc(x.id)+'">Responder'+(x.de?' a '+esc(x.de):'')+'</button><button type="button" data-crm="'+esc(x.id)+'">Responder sem concluir</button></div>'+'<button type="button" class="cmt-ol" data-col="'+esc(x.id)+'" title="Abre uma mensagem no Outlook com o pedido ou a dúvida; você escolhe para quem vai">'+CMT_OL_IC+'Encaminhar por Outlook</button>'+'</div>');}
+/* 1/1/2027 (pedido do gestor): "Encaminhar por Outlook" no diálogo da dúvida e do pedido — abre uma mensagem nova no Outlook
+   com o tipo, o processo, quem pediu, o texto e o que já foi escrito na decisão ou devolutiva; ele escolhe o destinatário.
+   No celular, o app do Outlook (ms-outlook://); se não abrir, o e-mail padrão (mailto:). Nada se grava. */
+var CMT_OL_IC='<svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="1.5"/><path d="M3.5 6l8.5 7 8.5-7"/></svg>';
+function cmtOutlook(x){var ped=x.tipo!=='duvida',tipo=ped?(x.tipo==='retirada'?'Pedido de retirada de pauta':'Pedido de adiamento'):'Dúvida';
+  var tx=document.getElementById('cmt-dv-tx'),escrito=tx?String(tx.value||'').trim():'',ses=x.sessao?' · sessão de '+br(String(x.sessao).slice(0,10)):'';
+  var assunto=tipo+(x.numero?' · '+x.numero:'');
+  var corpo=[tipo+(x.numero?' no processo '+x.numero:'')+ses+'.',x.de?(ped?'Pedido de ':'Dúvida de ')+x.de+(x.em?', em '+br(String(x.em).slice(0,10)):'')+'.':'',
+    ped&&x.razao?'Razão: '+x.razao:'',x.texto&&x.texto!==x.razao?(ped?'Detalhe: ':'Pergunta: ')+x.texto:'',
+    escrito?(ped?'Decisão (rascunho): ':'Devolutiva (rascunho): ')+escrito:'','','Painel do Desembargador: https://gabinete-cmt.com/cmt/'].filter(function(l,i,a){return l!==''||i===a.length-2;}).join('\n');
+  var q='subject='+encodeURIComponent(assunto)+'&body='+encodeURIComponent(corpo);
+  var mail='mailto:?'+q;
+  if(cmtMobileMode()&&/iPhone|iPad|Android/i.test(navigator.userAgent)){var t0=Date.now();location.href='ms-outlook://compose?'+q;
+    setTimeout(function(){if(!document.hidden&&Date.now()-t0<2500)location.href=mail;},1400);}
+  else location.href=mail;}
+document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('[data-col]');if(!b)return;e.preventDefault();
+  var id=b.getAttribute('data-col'),x=cmtDuvLista().filter(function(y){return y.id===id;})[0];if(x)cmtOutlook(x);});
 function cmtDuvDlg(id){var x=cmtDuvLista().filter(function(y){return y.id===id;})[0];if(!x)return;CMT.dv=id;
 var o=document.getElementById('cmt-dvdlg');if(o)o.remove();var ped=x.tipo!=='duvida';
 var d=document.createElement('dialog');d.id='cmt-dvdlg';d.className='dv-dlg cmt-dlg cmt-dvdlg';
