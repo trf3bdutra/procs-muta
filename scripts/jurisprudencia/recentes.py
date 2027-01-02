@@ -110,9 +110,16 @@ CURADO = {"desprovido": "Desprovido", "provido": "Provido", "parcialmente provid
 CURTO = {"Rural": "Aposentadoria por idade rural", "Híbrida": "Aposentadoria por idade híbrida", "Índice de 28,86% Lei 8.622/1993 e 8.627/1993": "Índice de 28,86%"}
 
 
+def principal(x):
+    """O recurso principal teve resultado próprio e só o acessório ficou prejudicado (ementario.js › resPrincipal)."""
+    x = re.sub(r"\b(que|qual|quais)\s+(lhes?\s+)?(neg|deu|dar|rejeit|acolh|nao\s+conhec)\w*", " ", x)
+    return bool(re.search(r"\b(neg(o|ou|ar|ando)|dou|deu|dar|dando)\s*(-?lhes?\s+)?(\w+\s+){0,2}provimento|\bprovid\w*\s+em\s+parte|\brejeit\w*\s+(os\s+)?embarg|\bacolh\w*\s+(parcialmente\s+)?(os\s+)?embarg", x)
+                or not re.search(r"perda (superveniente )?(de |do )?objeto|superveniente perda", x) and re.match(r"((?!prejudicad).)*\b(nao\s+conhec|nao\s+conheco|deix\w+\s+de\s+conhec)", x, re.S))
+
+
 def classe_res(x):
     x = nz(x)
-    return next((n for n, rx in CLASSES if re.search(rx, x, re.S)), "Outro")
+    return next((n for n, rx in CLASSES if re.search(rx, x, re.S) and not (n == "Prejudicado" and principal(x))), "Outro")
 
 
 def curados():
@@ -130,7 +137,7 @@ def corta(x, n):
 
 
 def tese(em):
-    m = re.search(r"Teses? de julgamento:?\s*(.+?)(?:\s*_{3,}|\s*Dispositivos? (?:relevantes?|legais?|citados?)|\s*Jurisprud[êe]ncia relevante|$)", em, re.I)
+    m = re.search(r"Teses? de julgamento:\s*(?!Dispositivos? (?:relevantes?|legais?|citados?)|Jurisprud[êe]ncia)(.+?)(?:\s*_{3,}|\s*Dispositivos? (?:relevantes?|legais?|citados?)|\s*Jurisprud[êe]ncia relevante|$)", em, re.I)
     return re.sub(r"^[\s:“”\"']+|[\s“”\"']+$", "", m.group(1)) if m else ""
 
 
