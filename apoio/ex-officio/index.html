@@ -2718,6 +2718,73 @@ html[data-theme=dark] #urg.urg-col .pc.ux{background:#132835!important;border-co
   html[data-theme=dark] body #v-cmt .cmt-hd2{background:#0c1b24!important;border-color:#24404f}
 }
 </style>
+<style id="cmt-correcao">
+/* 1/1/2027 (pedido do gestor): Correção no painel do Desembargador — o texto vem da HERO (Encaminhar para correção) ou colado;
+   a avaliação é a Conformidade da HERO (conformidade-motor.js, o mesmo motor), no desenho dos cartões da HERO */
+#v-cmt .cmt-pn-cor{top:var(--cmt-top,0px);right:0;bottom:0;width:min(820px,calc(100vw - 24px))}
+@media(max-width:780px){html body #v-cmt .cmt-pn-cor{position:fixed!important;left:0!important;right:0!important;top:64px!important;bottom:68px!important;width:100%!important;height:auto!important;max-height:none!important;border-top:0;z-index:70}}
+#v-cmt .cmt-pn-cor .cmt-pn-h h2 em{font-family:var(--eser);font-style:italic;font-weight:400;color:var(--eo)}
+#v-cmt .cmt-pn-cor .cmt-pn-b{overflow:auto;flex:1;padding:14px 18px 30px}
+#v-cmt .cmt-cor{display:flex;flex-direction:column;gap:14px;font:400 12.5px/1.45 Figtree,system-ui,sans-serif;color:var(--ei)}
+#v-cmt .cmt-cor .cc-fonte{display:flex;align-items:center;gap:10px;flex-wrap:wrap;padding:8px 10px;border:1px solid var(--el);border-radius:8px;background:var(--ew)}
+#v-cmt .cmt-cor .cc-fonte .cc-ok{display:inline-grid;place-items:center;width:26px;height:26px;border:1px solid var(--el);border-radius:6px;color:var(--eg);background:var(--ep)}
+#v-cmt .cmt-cor .cc-fonte .cc-ft{flex:1;min-width:0;display:flex;flex-direction:column}
+#v-cmt .cmt-cor .cc-k{font:400 9.5px var(--emono);letter-spacing:.12em;text-transform:uppercase;color:var(--eo)}
+#v-cmt .cmt-cor .cc-ft small{font:400 11px var(--emono);color:var(--em);overflow-wrap:anywhere}
+#v-cmt .cmt-cor .cc-bt{appearance:none;border:1px solid var(--el2);background:var(--ew);color:var(--ei);border-radius:6px;padding:5px 9px;font:500 11.5px Figtree,system-ui,sans-serif;cursor:pointer}
+#v-cmt .cmt-cor .cc-bt.pri{background:var(--eg);border-color:var(--eg);color:#fff}
+#v-cmt .cmt-cor .cc-nota{display:grid;grid-template-columns:auto 1fr;gap:4px 14px;align-items:center;padding:12px 14px;border:1px solid var(--el);border-top:2px solid var(--eg);border-radius:8px;background:var(--ew)}
+#v-cmt .cmt-cor .cc-nota[data-sev=alta]{border-top-color:var(--er)}#v-cmt .cmt-cor .cc-nota[data-sev=media]{border-top-color:var(--eo)}
+#v-cmt .cmt-cor .cc-n{grid-row:span 2;font:400 34px/1 var(--eser);color:var(--ei)}#v-cmt .cmt-cor .cc-n small{font-size:13px;color:var(--em)}
+#v-cmt .cmt-cor .cc-nota p{margin:0}
+#v-cmt .cmt-cor .cc-cont{display:flex;gap:6px;flex-wrap:wrap}
+#v-cmt .cmt-cor .cc-cont span{font:400 10px var(--emono);letter-spacing:.06em;text-transform:uppercase;border:1px solid var(--el);border-radius:3px;padding:2px 6px;color:var(--em)}
+#v-cmt .cmt-cor .cc-cont span b{color:var(--ei)}
+#v-cmt .cmt-cor .cc-bl{border:1px solid var(--el);border-radius:8px;background:var(--ew);overflow:hidden}
+#v-cmt .cmt-cor .cc-bl>summary{list-style:none;display:flex;align-items:center;gap:8px;padding:9px 12px;cursor:pointer;font:600 10px var(--emono);letter-spacing:.12em;text-transform:uppercase;color:var(--eo)}
+#v-cmt .cmt-cor .cc-bl>summary::-webkit-details-marker{display:none}
+#v-cmt .cmt-cor .cc-bl>summary .cc-sp{flex:1}
+#v-cmt .cmt-cor .cc-bl>summary i{font-style:normal;color:var(--em)}
+#v-cmt .cmt-cor .cc-bl>summary .ok{color:var(--eg)}
+#v-cmt .cmt-cor .cc-bl ol{list-style:none;margin:0;padding:0 12px 10px;display:flex;flex-direction:column;gap:8px}
+#v-cmt .cmt-cor .cc-it{border:1px solid var(--el);border-left:3px solid var(--el2);border-radius:6px;padding:8px 10px;background:var(--ep)}
+#v-cmt .cmt-cor .cc-it[data-sev=alta]{border-left-color:var(--er)}#v-cmt .cmt-cor .cc-it[data-sev=media]{border-left-color:var(--eo)}
+#v-cmt .cmt-cor .cc-it-h{display:flex;gap:8px;align-items:center;margin-bottom:3px}
+#v-cmt .cmt-cor .cc-sev{font:600 9.5px var(--emono);letter-spacing:.1em;text-transform:uppercase;color:var(--em)}
+#v-cmt .cmt-cor .cc-it[data-sev=alta] .cc-sev{color:var(--er)}#v-cmt .cmt-cor .cc-it[data-sev=media] .cc-sev{color:var(--eo2)}
+#v-cmt .cmt-cor .cc-pos{font:400 10px var(--emono);color:var(--em)}
+#v-cmt .cmt-cor .cc-it p{margin:0}
+#v-cmt .cmt-cor .cc-tr{margin:6px 0 0;padding:6px 8px;border-left:2px solid var(--el2);font:400 12px/1.5 var(--eser);color:var(--ei2)}
+#v-cmt .cmt-cor .cc-tr mark{background:rgba(165,120,41,.22);color:inherit;padding:0 1px}
+#v-cmt .cmt-cor .cc-sug{margin-top:4px!important;font-size:12px}
+#v-cmt .cmt-cor .cc-txt{border:1px solid var(--el);border-radius:8px;background:var(--ew)}
+#v-cmt .cmt-cor .cc-txt>summary{list-style:none;padding:9px 12px;cursor:pointer;font:600 10px var(--emono);letter-spacing:.12em;text-transform:uppercase;color:var(--eo)}
+#v-cmt .cmt-cor .cc-txt>summary::-webkit-details-marker{display:none}
+#v-cmt .cmt-cor .cc-txt .cc-ps{padding:4px 16px 14px;font:400 13px/1.6 var(--eser);color:var(--ei)}
+#v-cmt .cmt-cor .cc-txt .cc-ps p{margin:0 0 8px;text-align:left}
+#v-cmt .cmt-cor .cc-txt .cc-ps p.h{font:600 10px var(--emono);letter-spacing:.12em;text-transform:uppercase;color:var(--em);margin-top:12px}
+#v-cmt .cmt-cor .cc-txt .cc-ps p.on{background:rgba(165,120,41,.10);box-shadow:-6px 0 0 rgba(165,120,41,.35)}
+#v-cmt .cmt-cor .cc-colar textarea{width:100%;min-height:180px;box-sizing:border-box;border:1px solid var(--el2);border-radius:6px;padding:8px 10px;font:400 12.5px/1.5 var(--eser);color:var(--ei);background:var(--ew)}
+#v-cmt .cmt-cor .cc-vz{margin:0;padding:14px;border:1px dashed var(--el2);border-radius:8px;color:var(--em);text-align:left}
+#v-cmt .cmt-cor .cc-lin{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+#v-cmt .cmt-cor .cc-bl>summary .cc-sp{background:none;border:0;height:auto;min-width:8px}
+/* rodapé do celular com a Correção: cinco botões (Pauta · Assinar · Análise · Correção · Gabinete); no celular o botão do alto sai */
+@media(max-width:780px){html body #v-cmt .cmt-mobile-dock.cmt-dock5{grid-template-columns:repeat(5,minmax(0,1fr))!important}html body #v-cmt #cmt-b-cor{display:none!important}}
+</style>
+<style id="cmt-mobile-titulo">
+/* 1/1/2027 (pedido do gestor): no celular, a barra do alto fica sem Buscar e Atualizar e leva o título da página aberta
+   (cmtMobileSync › cmtHdTitulo); o cabeçalho próprio de cada página sai, e o conteúdo ganha o espaço */
+@media(max-width:780px){
+ html body #v-cmt .cmt-hd2 #cmt-b-bus,html body #v-cmt .cmt-hd2 #cmt-atu2{display:none!important}
+ html body #v-cmt .cmt-hd2 .cmt-hd2-t{min-width:0;flex:1}
+ html body #v-cmt .cmt-hd2 .cmt-hd2-t .cmt-ey{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+ html body #v-cmt .cmt-hd2 .cmt-hd2-h{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+ html body #v-cmt #cmt-mobile-pn-title,html body #v-cmt #cmt-mobile-pn-count,html body #v-cmt .cmt-mobile-pn-h>.cmt-ey{display:none!important}
+ html body #v-cmt .cmt-dr:not([data-t="a"]) .cmt-mobile-pn-h{display:none!important}
+ html body #v-cmt .cmt-dr[data-t="a"] .cmt-mobile-pn-h{padding:6px 14px!important;min-height:0!important}
+ html body #v-cmt .cmt-pn-cor>.cmt-pn-h{display:none!important}
+}
+</style>
 </head>
 <body>
 <div id="entrada" hidden>
@@ -3621,6 +3688,7 @@ return {montar:montar,atrasadas:atrasadas};
         <button type="button" class="hb ic" id="cmt-b-bus" title="Buscar item ou processo" aria-label="Buscar item ou processo" aria-controls="cmt-fastnav" aria-expanded="false"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m16 16 4 4"/></svg></button>
         <button type="button" class="hb hbx nx-tx" id="cmt-b-not" data-cpn="not" title="Notificações" aria-label="Notificações"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg><span>Notificações</span><i class="bdg" id="cmt-n-not" hidden></i></button>
         <button type="button" class="hb hbx nx-tx" id="cmt-b-dil" data-cpn="dil" title="Diligências" aria-label="Diligências"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M8 2v4M16 2v4M3 10h18M8 15l2 2 4-4"/></svg><span>Diligências</span><i class="bdg" id="cmt-n-dil" hidden></i></button>
+        <button type="button" class="hb hbx nx-tx" id="cmt-b-cor" data-cpn="cor" title="Correção da minuta (o texto vem da HERO)" aria-label="Correção"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="7.5" height="16" rx="1.2"/><rect x="13.5" y="4" width="7.5" height="16" rx="1.2"/><path d="M5.5 8.5h2.5M5.5 12h2.5M16 8.5h2.5M16 12h2.5M16 15.5h2.5"/></svg><span>Correção</span></button>
         <button type="button" class="hb hbx nx-tx" id="cmt-b-urg" data-cdt="u" title="Urgências" aria-label="Urgências" aria-expanded="false"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2M9 2h6"/></svg><span>Urgências</span><i class="bdg" id="cmt-n-urg-t" hidden></i><i class="bdg nv" id="cmt-n-urg-nv" hidden></i></button>
         <button type="button" class="hb hbx nx-tx" id="cmt-b-dvt" data-cdt="d" title="Dúvidas e pedidos" aria-label="Dúvidas e pedidos" aria-expanded="false"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.6 2.2c-.8.4-1.1 1-1.1 1.8M12 17v.5"/></svg><span>Dúvidas</span><i class="bdg" id="cmt-n-dv-t" hidden></i></button>
         <button type="button" class="hb hbx nx-tx" id="cmt-b-gab" data-cdt="m" title="Gabinete: calendário, comunicados e equipe" aria-label="Gabinete" aria-expanded="false"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M3 10h18M8 2v4M16 2v4"/></svg><span>Gabinete</span></button>
@@ -3756,8 +3824,13 @@ return {montar:montar,atrasadas:atrasadas};
       <div class="cmt-pn-h"><h2>Diligências</h2><span class="cmt-n" id="cmt-n-dil2">—</span><span class="cmt-sp"></span><button type="button" class="cmt-pn-x" data-cpx="dil" aria-label="Fechar">×</button></div>
       <div class="cmt-pn-b"><div class="cmt-cols4" id="cmt-l-dil"></div></div>
     </aside>
+    <!-- 1/1/2027 (pedido do gestor): a Correção saiu da HERO do Desembargador e mora aqui; o texto vem da HERO ("Encaminhar para correção") -->
+    <aside class="cmt-pn cmt-pn-cor" id="cmt-p-cor" hidden aria-label="Correção">
+      <div class="cmt-pn-h"><h2>Correção <em>da minuta.</em></h2><span class="cmt-n" id="cmt-n-cor">—</span><span class="cmt-sp"></span><button type="button" class="cmt-pn-x" data-cpx="cor" aria-label="Fechar">×</button></div>
+      <div class="cmt-pn-b"><div id="cmt-cor-b" class="cmt-cor"></div></div>
+    </aside>
 
-    <nav class="cmt-mobile-dock" id="cmt-mobile-dock" aria-label="Acesso rápido aos painéis do desembargador">
+    <nav class="cmt-mobile-dock cmt-dock5" id="cmt-mobile-dock" aria-label="Acesso rápido aos painéis do desembargador">
       <button type="button" class="cmt-mobile-action" data-cmt-dock="pauta" aria-label="Pauta" aria-pressed="true">
         <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6h11M9 12h11M9 18h11M4.5 6h.01M4.5 12h.01M4.5 18h.01"/></svg>
         <span>Pauta</span>
@@ -3776,6 +3849,11 @@ return {montar:montar,atrasadas:atrasadas};
         <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v12H8l-4 3V5z"/><path d="M9 10a3 3 0 0 1 6 0c0 2-3 2-3 4M12 16h.01"/></svg>
         <span>Análise</span>
         <i class="cmt-mobile-count" data-cmt-count="d" hidden></i>
+      </button>
+      <button type="button" class="cmt-mobile-action" data-cmt-dock="cor" aria-label="Correção" aria-pressed="false">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="7.5" height="16" rx="1.2"/><rect x="13.5" y="4" width="7.5" height="16" rx="1.2"/><path d="M5.5 8.5h2.5M5.5 12h2.5M16 8.5h2.5M16 12h2.5M16 15.5h2.5"/></svg>
+        <span>Correção</span>
+        <i class="cmt-mobile-count" data-cmt-count="cor" hidden></i>
       </button>
       <button type="button" class="cmt-mobile-action" data-cmt-dock="dil" aria-label="Diligências" aria-pressed="false">
         <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="17" rx="1"/><path d="M8 2v4M16 2v4M4 10h16M9 16l2 2 4-4"/></svg>
@@ -7995,6 +8073,14 @@ document.addEventListener('pointerdown',function(e){var g=e.target.closest&&e.ta
   window.addEventListener('resize',function(){clearTimeout(cmtAslPos._t);cmtAslPos._t=setTimeout(cmtAslPos,120);});
   document.addEventListener('click',function(e){if(e.target.closest&&e.target.closest('#cmt-asl-k'))cmtAslMin(!document.body.classList.contains('cmt-asl-min'));});
   cmtAslPos();if(document.body.classList.contains('cmt-asl-min'))cmtAslMin(true);})();
+function cmtHdTitulo(open,aba,c,pnCor){
+ /* 1/1/2027: no celular, o título da página aberta vai à barra do alto (a contagem no lugar do "Gabinete do Des. Fed.") */
+ var h=document.querySelector('#v-cmt .cmt-hd2-h'),e=document.querySelector('#v-cmt .cmt-hd2-t .cmt-ey');if(!h||!e)return;
+ if(!h.dataset.o){h.dataset.o=h.innerHTML;e.dataset.o=e.textContent;}
+ if(!cmtMobileMode()||!(open||pnCor)){h.innerHTML=h.dataset.o;e.textContent=e.dataset.o;return;}
+ if(pnCor){var n=document.getElementById('cmt-n-cor');h.innerHTML='Correção <em>da minuta.</em>';e.textContent=n&&n.textContent!=='—'?'nota '+n.textContent:'texto da HERO ou colado';return;}
+ h.innerHTML=({a:'Para <em>assinatura.</em>',u:'<em>Urgências.</em>',d:'Para <em>análise.</em>',m:'Painel do <em>gabinete.</em>'})[aba]||h.dataset.o;
+ e.textContent=aba==='m'?'Calendário, marcos e equipe':String(c[aba]||0)+' registro'+(c[aba]===1?'':'s');}
 function cmtMobileSync(){
  var j=CMT.dados||{},a=j.assinar||{},c={
  a:(a.assinatura||[]).length,u:(j.urgencias||[]).length,
@@ -8002,22 +8088,23 @@ function cmtMobileSync(){
  not:(j.notificacoes||[]).length,
  dil:(j.diligencias||[]).filter(function(x){return x.minha;}).length};
  var dr=$('#cmt-dr'),open=!!(dr&&dr.classList.contains('on'));
- var nt=$('#cmt-p-not'),dl=$('#cmt-p-dil'),pnNot=!!(nt&&!nt.hidden),pnDil=!!(dl&&!dl.hidden);
+ var nt=$('#cmt-p-not'),dl=$('#cmt-p-dil'),cr=$('#cmt-p-cor'),pnNot=!!(nt&&!nt.hidden),pnDil=!!(dl&&!dl.hidden),pnCor=!!(cr&&!cr.hidden);
  var aba=cmtAba(),title=$('#cmt-mobile-pn-title'),count=$('#cmt-mobile-pn-count');
  /* 1/1/2027 (pedido do gestor): título no desenho de "Painel do Desembargador." e "Calendário do gabinete." (a última palavra em itálico dourado) */
  if(title)title.innerHTML=({a:'Para <em>assinatura.</em>',u:'<em>Urgências.</em>',d:'Para <em>análise.</em>',m:'Painel do <em>gabinete.</em>'})[aba]||'Painéis';
+ cmtHdTitulo(open,aba,c,pnCor);
  if(count)count.textContent=aba==='m'?'':String(c[aba]||0)+' registro'+(c[aba]===1?'':'s');
  var more=$('#cmt-mobile-more');
  if(more){more.textContent=aba==='m'?'Assinar':'Gabinete';more.setAttribute('aria-label',aba==='m'?'Voltar a Para assinatura':'Abrir informações do gabinete');}
  document.querySelectorAll('#cmt-mobile-dock [data-cmt-dock]').forEach(function(bt){
   var k=bt.getAttribute('data-cmt-dock'),active=k==='search'?document.body.classList.contains('cmt-search-on'):
-   k==='pauta'?!(open||pnNot||pnDil):k==='not'?pnNot:k==='dil'?pnDil:open&&aba===k;
+   k==='pauta'?!(open||pnNot||pnDil||pnCor):k==='not'?pnNot:k==='dil'?pnDil:k==='cor'?pnCor:open&&aba===k;
   bt.setAttribute('aria-pressed',String(active));
   if(k==='search')bt.setAttribute('aria-expanded',String(active));
   else{
    var n=c[k]||0,b=bt.querySelector('[data-cmt-count]');
    if(b){b.textContent=n>99?'99+':String(n);b.hidden=!n;}
-   bt.setAttribute('aria-label',({pauta:'Pauta',m:'Gabinete',a:'Assinar',u:'Urgências',d:'Dúvidas',not:'Notificações',dil:'Diligências'})[k]+(n?' · '+n+' registros':''));
+   bt.setAttribute('aria-label',({pauta:'Pauta',m:'Gabinete',a:'Assinar',u:'Urgências',d:'Dúvidas',not:'Notificações',dil:'Diligências',cor:'Correção'})[k]+(n?' · '+n+' registros':''));
   }
  });
  var vis=$('#cmt-vis'),hh=document.querySelector('.cmt-mobile-pn-h'),h2a=document.querySelector('#cmt-ass>h2');
@@ -8025,7 +8112,7 @@ function cmtMobileSync(){
   else{if(vis.parentNode!==h2a)h2a.insertBefore(vis,h2a.querySelector('.cmt-sp'));vis.hidden=false;}}
  var bb=$('#cmt-b-bus');if(bb)bb.setAttribute('aria-expanded',String(document.body.classList.contains('cmt-search-on')));
  if(dr)dr.setAttribute('aria-modal',String(cmtMobileMode()&&open));
- document.body.classList.toggle('cmt-mobile-modal',cmtMobileMode()&&(open||pnNot||pnDil));
+ document.body.classList.toggle('cmt-mobile-modal',cmtMobileMode()&&(open||pnNot||pnDil||pnCor));
 }
 document.addEventListener('click',function(e){var cp=e.target.closest&&e.target.closest('.cmt-cp');if(!cp||cp.hasAttribute('data-cfi'))return;
  e.preventDefault();e.stopPropagation();var n=cp.getAttribute('data-ccp')||'';
@@ -8045,9 +8132,9 @@ document.addEventListener('click',function(e){
  var b=e.target.closest&&e.target.closest('#cmt-mobile-dock [data-cmt-dock]');
  if(b&&cmtMobileMode()){
   e.preventDefault();var k=b.getAttribute('data-cmt-dock');
-  if(k==='pauta'){cmtGaveta(false);cmtPainel('not',false);cmtPainel('dil',false);document.body.classList.remove('cmt-search-on');cmtMobileSync();window.scrollTo(0,0);}
+  if(k==='pauta'){cmtGaveta(false);cmtPainel('not',false);cmtPainel('dil',false);cmtPainel('cor',false);document.body.classList.remove('cmt-search-on');cmtMobileSync();window.scrollTo(0,0);}
   else if(k==='search')cmtMobileSearch(!document.body.classList.contains('cmt-search-on'));
-  else if(k==='not'||k==='dil'){var p=$(k==='not'?'#cmt-p-not':'#cmt-p-dil');cmtPainel(k,!!(p&&p.hidden));}
+  else if(k==='not'||k==='dil'||k==='cor'){var p=$(k==='not'?'#cmt-p-not':k==='cor'?'#cmt-p-cor':'#cmt-p-dil');cmtPainel(k,!!(p&&p.hidden));}
   else{var dr=$('#cmt-dr'),on=!!(dr&&dr.classList.contains('on'));cmtGaveta(!on||cmtAba()!==k,k);}
   return;
  }
@@ -8096,8 +8183,8 @@ if(ab&&!cmtMobileMode()){if(aba==='a')cmtAslMin(false);else cmtGv(aba||'u',true)
 cmtTopo();if(aba)cmtAba(aba);
 var g=$('#cmt-dr');if(!g)return;
 if(ab&&cmtMobileMode()){
- var n=$('#cmt-p-not'),d=$('#cmt-p-dil');
- if(n)n.hidden=true;if(d)d.hidden=true;
+ var n=$('#cmt-p-not'),d=$('#cmt-p-dil'),cr=$('#cmt-p-cor');
+ if(n)n.hidden=true;if(d)d.hidden=true;if(cr)cr.hidden=true;
  document.body.classList.remove('cmt-pn-on','cmt-search-on');
 }
 g.classList.toggle('on',ab);document.body.classList.toggle('cmt-dr-on',ab);
@@ -8249,22 +8336,22 @@ document.addEventListener('click',function(e){var b=e.target.closest&&e.target.c
 /* painéis próprios: notificações à direita, diligências em faixa larga */
 function cmtPainel(k,ab){if(k==='dil'&&!cmtMobileMode()){cmtGv(ab?'dil':null,true);return;}
 if(k==='not'&&cmtGslNot()){if(ab){cmtGslMin(false);cmtGslTab('not');}return;}
-var m={not:'#cmt-p-not',dil:'#cmt-p-dil'},el=$(m[k]);if(!el)return;
+var m={not:'#cmt-p-not',dil:'#cmt-p-dil',cor:'#cmt-p-cor'},el=$(m[k]);if(!el)return;
 if(ab&&cmtMobileMode()){cmtGaveta(false);document.body.classList.remove('cmt-search-on');}
 Object.keys(m).forEach(function(z){var o=$(m[z]);if(o&&z!==k)o.hidden=true;});
 el.hidden=!ab;document.body.classList.toggle('cmt-pn-on',!!ab);
 if(ab&&window.innerWidth>780){var hd=document.querySelector('#v-cmt .cmt-hd2'),t=hd?Math.max(0,Math.round(hd.getBoundingClientRect().bottom)):0;el.style.top=t+'px';}else{el.style.top='';}
-if(ab){if(k==='not')cmtNotif();else cmtDilig();var x=el.querySelector('.cmt-pn-x');if(x)x.focus();}
+if(ab){if(k==='not')cmtNotif();else if(k==='cor')cmtCor();else cmtDilig();var x=el.querySelector('.cmt-pn-x');if(x)x.focus();}
 cmtMobileSync();}
 document.addEventListener('click',function(e){
 var b=e.target.closest&&e.target.closest('[data-cpn]');
-if(b){var k=b.getAttribute('data-cpn'),el=$(k==='not'?'#cmt-p-not':'#cmt-p-dil');
+if(b){var k=b.getAttribute('data-cpn'),el=$(k==='not'?'#cmt-p-not':k==='cor'?'#cmt-p-cor':'#cmt-p-dil');
   if(k==='not'&&cmtGslNot()){var gs=$('#cmt-gsl'),ja=gs&&gs.getAttribute('data-tab')==='not'&&!document.body.classList.contains('cmt-gsl-min');
     if(ja)cmtGslTab('gab');else{cmtGslMin(false);cmtGslTab('not');}return;}
   cmtPainel(k,!!(el&&el.hidden));return;}
 var x=e.target.closest&&e.target.closest('[data-cpx]');
 if(x){cmtPainel(x.getAttribute('data-cpx'),false);return;}});
-document.addEventListener('keydown',function(e){if(e.key!=='Escape')return;['not','dil'].forEach(function(k){var el=$(k==='not'?'#cmt-p-not':'#cmt-p-dil');if(el&&!el.hidden)cmtPainel(k,false);});});
+document.addEventListener('keydown',function(e){if(e.key!=='Escape')return;['not','dil','cor'].forEach(function(k){var el=$(k==='not'?'#cmt-p-not':k==='cor'?'#cmt-p-cor':'#cmt-p-dil');if(el&&!el.hidden)cmtPainel(k,false);});});
 
 function cmtInd(){
 var j=CMT.dados||{},as=j.assinar||{},el=$('#cmt-ind');if(!el)return;
@@ -15005,5 +15092,77 @@ html[data-theme=dark] body.cmt-msel #v-cmt #cmt-mlote{background:#0d1b24;border:
 }
 @media (max-width:380px){#v-cmt #cmt-mlote .cmt-ml-t{display:none!important}}
 </style>
+<script id="cmt-correcao-js">
+/* 1/1/2027 (pedido do gestor): Correção do painel do Desembargador. O texto do editor do PJe chega pela HERO
+   (ponte do site, hero-correcao-texto; correcao-fundo.js o guarda no navegador ao tocar em "Encaminhar para correção"),
+   ou é colado aqui. A avaliação é a mesma Conformidade da HERO (MutaConformidadeMotor.enxuto, só o texto), com as regras
+   de redação do Compendium (/extensao/dados/base.json.gz). Nada se grava e nada mexe no PJe. */
+function ccQ(q){return document.querySelector(q);}
+var CC={it:null,r:null,dados:null,erro:'',lendo:false,colar:false,em:0};
+var CC_SEV={alta:'grave',media:'a revisar',baixa:'sugestão'},CC_SEC={cabecalho:'cabeçalho',relatorio:'relatório',voto:'voto',ementa:'ementa',acordao:'acórdão'};
+var CC_PECA={acordao:'acórdão (relatório, voto, ementa e acórdão)',decisao:'decisão monocrática',despacho:'despacho',texto:'texto sem estrutura de peça reconhecida'};
+function ccEsc(v){return String(v==null?'':v).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
+function ccScript(src){return new Promise(function(ok,ko){if(window.MutaConformidadeMotor)return ok();var t=document.createElement('script');t.src=src;t.onload=function(){ok();};t.onerror=function(){ko(new Error('motor da conformidade indisponível'));};document.head.appendChild(t);});}
+function ccGz(u){return fetch(u,{credentials:'same-origin'}).then(function(r){if(!r.ok)throw new Error('HTTP '+r.status);return r.arrayBuffer();}).then(function(b){var u8=new Uint8Array(b);
+  if(u8[0]===0x1f&&u8[1]===0x8b&&window.DecompressionStream)return new Response(new Blob([b]).stream().pipeThrough(new DecompressionStream('gzip'))).text();return new TextDecoder().decode(u8);}).then(JSON.parse);}
+function ccBase(){if(CC.dados)return Promise.resolve(CC.dados);return Promise.all([ccScript('/extensao/previa/painel/conformidade-motor.js'),ccGz('/extensao/dados/base.json.gz').catch(function(){return {};})]).then(function(r){CC.dados=r[1]||{};return CC.dados;});}
+/* pede o texto à HERO pela ponte do site */
+function ccPonte(tipo,dados){return new Promise(function(ok,ko){if(!document.documentElement.getAttribute('data-hero-ponte'))return ko(new Error('sem HERO neste navegador'));
+  var id='cc'+Date.now()+Math.random().toString(36).slice(2,6),t=setTimeout(function(){window.removeEventListener('message',f);ko(new Error('a HERO não respondeu'));},8000);
+  var f=function(ev){var m=ev.data;if(ev.source!==window||!m||m.heroPonte!=='resposta'||m.id!==id)return;clearTimeout(t);window.removeEventListener('message',f);ok(m.resultado||{});};
+  window.addEventListener('message',f);window.postMessage({heroPonte:'pedido',id:id,tipo:tipo,dados:dados||{}},location.origin);});}
+function ccDaHero(){
+  /* prévia da HERO (sem extensão): o texto vem do armazenamento local do mesmo site */
+  try{var pv=localStorage.getItem('hero-correcao-previa');if(pv&&!document.documentElement.getAttribute('data-hero-ponte')){var o=JSON.parse(pv);if(o&&Date.now()-(o.em||0)<12*3600e3)return Promise.resolve(o);}}catch(e){}
+  return ccPonte('hero-correcao-texto').then(function(r){if(!r.ok)throw new Error(r.erro||'a HERO recusou');return r.item;});}
+function ccParas(t){return String(t||'').split(/\n+/).map(function(x){return {t:x.trim()};}).filter(function(p){return p.t;});}
+function ccAvaliar(){var it=CC.it;if(!it||!window.MutaConformidadeMotor){CC.r=null;return;}
+  var ps=(it.paragrafos&&it.paragrafos.length?it.paragrafos:ccParas(it.texto));
+  try{CC.r=MutaConformidadeMotor.enxuto(ps,{diretrizes:(CC.dados||{}).diretrizes||[],manual:(CC.dados||{}).manual||[]});CC.erro='';}catch(e){CC.r=null;CC.erro='Não consegui avaliar: '+e.message;}
+  CC.em=Date.now();}
+function cmtCor(forca){var b=ccQ('#cmt-cor-b');if(!b)return;if(CC.lendo)return;
+  if(CC.it&&!forca){ccPinta();return;}
+  CC.lendo=true;ccPinta();
+  ccBase().then(function(){return ccDaHero().catch(function(e){CC.erro=CC.it?'':e.message;return null;});}).then(function(it){if(it){CC.it=it;CC.colar=false;}ccAvaliar();},
+    function(e){CC.erro=e.message;}).then(function(){CC.lendo=false;ccPinta();});}
+function ccItem(x){var ond=x.sec?(CC_SEC[x.sec]||x.sec)+(x.par!=null?' · § '+(x.par+1):''):'';var tr=x.trecho&&x.trecho.alvo?'<blockquote class="cc-tr">'+ccEsc(x.trecho.antes)+'<mark>'+ccEsc(x.trecho.alvo)+'</mark>'+ccEsc(x.trecho.depois)+'</blockquote>':'';
+  var sg=x.sug?'<p class="cc-sug">Sugestão: <b>'+ccEsc(x.sug)+'</b></p>':x.troca!=null?'<p class="cc-sug">Sugestão: <b>'+(x.troca?ccEsc(x.troca):'suprimir')+'</b></p>':'';
+  return '<li class="cc-it" data-sev="'+x.sev+'"'+(x.par!=null?' data-cc-par="'+x.par+'"':'')+'><div class="cc-it-h"><span class="cc-sev">'+CC_SEV[x.sev]+'</span>'+(ond?'<span class="cc-pos">'+ccEsc(ond)+'</span>':'')+'</div><p>'+ccEsc(x.msg)+'</p>'+tr+sg+'</li>';}
+function ccPinta(){var b=ccQ('#cmt-cor-b'),n=ccQ('#cmt-n-cor');if(!b)return;var it=CC.it,r=CC.r;
+  if(n)n.textContent=r?r.nota+'/100':'—';if(typeof cmtMobileSync==='function')try{cmtMobileSync();}catch(e){}
+  var hd=function(){var quando=it&&it.em?new Date(it.em).toLocaleTimeString('pt-BR',{hour:'2-digit',minute:'2-digit'}):'';
+    return '<div class="cc-fonte"><span class="cc-ok" aria-hidden="true"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7"/></svg></span>'+
+      '<span class="cc-ft"><span class="cc-k">'+(it&&it.colado?'Texto colado':'Texto do editor do PJe')+'</span><small>'+ccEsc([it&&(it.numero||it.cnj)||'',quando?'recebido às '+quando:'',it&&it.quem?'por '+it.quem:''].filter(Boolean).join(' · '))+'</small></span>'+
+      '<span class="cc-lin"><button type="button" class="cc-bt" data-cc="hero" title="Pede de novo à HERO o último texto encaminhado">Receber da HERO</button><button type="button" class="cc-bt" data-cc="colar">Colar texto</button>'+(r?'<button type="button" class="cc-bt" data-cc="copiar">Copiar apontamentos</button>':'')+'</span></div>';};
+  if(CC.lendo&&!it){b.innerHTML='<p class="cc-vz">Lendo o texto da HERO…</p>';return;}
+  if(CC.colar||!it){b.innerHTML=(it?hd():'')+(CC.erro&&!CC.colar?'<p class="cc-vz">'+ccEsc(/HERO|respondeu|recusou/.test(CC.erro)?'Nenhum texto recebido da HERO':CC.erro)+'. No computador, com a HERO aberta ao lado do PJe, toque em “Encaminhar para correção” no Processo; ou cole o texto abaixo.</p>':'')+
+    '<div class="cc-colar"><p class="cc-k">Colar o texto da minuta</p><textarea id="cc-ta" placeholder="Cole aqui o relatório, o voto e a ementa, ou a decisão"></textarea><div class="cc-lin" style="margin-top:8px"><button type="button" class="cc-bt pri" data-cc="avaliar">Avaliar</button>'+(it?'<button type="button" class="cc-bt" data-cc="voltar">Voltar ao texto recebido</button>':'')+'</div></div>';return;}
+  if(!r){b.innerHTML=hd()+'<p class="cc-vz">'+ccEsc(CC.erro||'Avaliando…')+'</p>';return;}
+  var sev=r.resumo.alta?'alta':r.resumo.media?'media':'ok',el=(r.elementos||[]);
+  var nota='<div class="cc-nota" data-sev="'+sev+'"><span class="cc-n">'+r.nota+'<small>/100</small></span><p><b>'+ccEsc(CC_PECA[r.peca]||r.peca)+'</b>'+(r.resultado?' · resultado: '+ccEsc(r.resultado):'')+'</p>'+
+    '<div class="cc-cont"><span><b>'+r.resumo.alta+'</b> graves</span><span><b>'+r.resumo.media+'</b> a revisar</span><span><b>'+r.resumo.baixa+'</b> sugestões</span>'+(el.length?'<span><b>'+el.filter(function(e){return e.ok;}).length+'/'+el.length+'</b> elementos</span>':'')+'</div></div>';
+  var bls=(r.blocos||[]).map(function(bl){var nn=bl.itens.length,pes=bl.itens.filter(function(x){return x.sev!=='baixa';}).length;
+    return '<details class="cc-bl"'+(pes?' open':'')+'><summary>'+ccEsc(bl.t)+'<span class="cc-sp"></span>'+(nn?'<i>'+nn+(nn===1?' ponto':' pontos')+'</i>':'<i class="ok">✓ ok</i>')+'</summary>'+(nn?'<ol>'+bl.itens.map(ccItem).join('')+'</ol>':'')+'</details>';}).join('');
+  var marc={};(r.itens||[]).forEach(function(x){if(x.par!=null&&x.sev!=='baixa')marc[x.par]=1;});
+  var ps=(it.paragrafos&&it.paragrafos.length?it.paragrafos:ccParas(it.texto)),CAB=/^(relat[óo]rio|voto|e\s*m\s*e\s*n\s*t\s*a|ac[óo]rd[ãa]o)\.?$/i,k=-1;
+  var txt='<details class="cc-txt"><summary>Texto em tela · '+ps.length+' parágrafos</summary><div class="cc-ps">'+ps.map(function(p,i){var t=String(p.t||'').trim();return '<p class="'+(CAB.test(t)?'h':'')+(marc[i]?' on':'')+'" data-cc-i="'+i+'">'+ccEsc(t)+'</p>';}).join('')+'</div></details>';
+  b.innerHTML=hd()+nota+bls+txt;}
+function ccRelatorio(){var r=CC.r;if(!r)return '';return ['Correção · nota '+r.nota+'/100 · '+(CC_PECA[r.peca]||r.peca)].concat([].concat.apply([],(r.blocos||[]).map(function(bl){return [bl.t+(bl.itens.length?'':': ok')].concat(bl.itens.map(function(x,i){return '  '+(i+1)+'. ['+CC_SEV[x.sev]+'] '+x.msg+(x.trecho&&x.trecho.alvo?'\n     Trecho: …'+x.trecho.alvo+'…':'')+(x.sug?'\n     Sugestão: '+x.sug:'');}));}))).join('\n');}
+document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('#cmt-cor-b [data-cc]');if(!b)return;var k=b.getAttribute('data-cc');e.preventDefault();
+  if(k==='hero'){CC.it=null;CC.r=null;CC.erro='';cmtCor(true);}
+  else if(k==='colar'){CC.colar=true;ccPinta();var ta=ccQ('#cc-ta');if(ta)ta.focus();}
+  else if(k==='voltar'){CC.colar=false;ccPinta();}
+  else if(k==='avaliar'){var ta=ccQ('#cc-ta'),t=ta?ta.value:'';if(!t.trim())return;CC.it={texto:t,paragrafos:ccParas(t),colado:true,em:Date.now(),quem:(window.U&&U.eu)||''};CC.colar=false;ccBase().then(ccAvaliar,function(e){CC.erro=e.message;}).then(ccPinta);}
+  else if(k==='copiar'){var tx=ccRelatorio();if(navigator.clipboard)navigator.clipboard.writeText(tx).then(function(){if(typeof toast==='function')toast('Apontamentos copiados');});}});
+/* um apontamento leva ao parágrafo no texto em tela */
+document.addEventListener('click',function(e){var li=e.target.closest&&e.target.closest('#cmt-cor-b .cc-it[data-cc-par]');if(!li)return;var d=document.querySelector('#cmt-cor-b .cc-txt');if(!d)return;d.open=true;
+  var p=d.querySelector('[data-cc-i="'+li.getAttribute('data-cc-par')+'"]');if(p)p.scrollIntoView({block:'center',behavior:'smooth'});});
+/* a HERO avisa que chegou texto novo (aba já aberta) */
+window.addEventListener('message',function(ev){var m=ev.data;if(ev.source!==window||!m||m.heroPonte!=='aviso'||m.tipo!=='hero-correcao-nova')return;CC.it=null;CC.r=null;CC.erro='';
+  if(typeof cmtPainel==='function')cmtPainel('cor',true);});
+/* endereço próprio: /cmt/#cmt-correcao abre a Correção */
+function ccRota(){if(!/^#cmt-correcao\b/.test(location.hash))return;var t=0,f=function(){var v=ccQ('#v-cmt');if(v&&!v.hidden&&typeof cmtPainel==='function'){CC.it=null;CC.r=null;cmtPainel('cor',true);}else if(t++<40)setTimeout(f,250);};f();}
+window.addEventListener('hashchange',ccRota);setTimeout(ccRota,0);
+</script>
 </body>
 </html>

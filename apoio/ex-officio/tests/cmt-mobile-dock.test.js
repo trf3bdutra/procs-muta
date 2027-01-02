@@ -6,14 +6,14 @@ const path=require('node:path');
 const vm=require('node:vm');
 const html=fs.readFileSync(path.resolve(__dirname,'../index.html'),'utf8');
 
-test('rodapé fixo contém seis abas (com Gabinete); busca e notificações ficam no cabeçalho',()=>{
-  const dock=html.match(/<nav class="cmt-mobile-dock"[\s\S]*?<\/nav>/);
+test('rodapé fixo contém sete botões (com Gabinete e, desde 1/1/2027, Correção); busca e notificações ficam no cabeçalho',()=>{
+  const dock=html.match(/<nav class="cmt-mobile-dock[^"]*"[\s\S]*?<\/nav>/);
   assert.ok(dock,'rodapé próprio do desembargador');
-  for(const key of ['pauta','a','u','d','dil','m']){
+  for(const key of ['pauta','a','u','d','cor','dil','m']){
     assert.ok(dock[0].includes('data-cmt-dock="'+key+'"'),key);
     assert.equal((dock[0].match(new RegExp('data-cmt-dock="'+key+'"','g'))||[]).length,1);
   }
-  assert.equal((dock[0].match(/data-cmt-dock=/g)||[]).length,6);
+  assert.equal((dock[0].match(/data-cmt-dock=/g)||[]).length,7);
   assert.ok(html.includes('id="cmt-b-bus"'),'busca no cabeçalho');
   assert.ok(html.includes('id="cmt-b-not"'),'notificações no cabeçalho');
   assert.ok(html.includes('enterkeyhint="go"'));

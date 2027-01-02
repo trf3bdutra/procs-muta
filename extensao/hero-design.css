@@ -4478,7 +4478,7 @@ html[data-tema=escuro] #urgd-app .gbn-es-t b,html[data-tema=escuro] #acd-app .gb
 #urgd-app .gbn-topo,#acd-app .gbn-topo{margin:0 0 6px!important}
 /* 1/1/2027 (pedido do gestor) · versão do Desembargador (desembargador.js, html[data-hero-des]): rodapé só com Processo, Correção,
    Urgências e Acervo; a ficha compacta e só leitura; os painéis no desenho das demais telas (gbn-q, hc, gbn-es2), sem cores novas */
-html[data-hero-des] #tab-autos,html[data-hero-des] #tab-acervo,html[data-hero-des] #tab-gab,html[data-hero-des] #tab-mon,html[data-hero-des] #tu-mon{display:none!important}
+html[data-hero-des] #tab-autos,html[data-hero-des] #tab-min,html[data-hero-des] #tab-acervo,html[data-hero-des] #tab-gab,html[data-hero-des] #tab-mon,html[data-hero-des] #tu-mon{display:none!important}
 html:not([data-hero-des]) #tab-urgd,html:not([data-hero-des]) #tab-acd{display:none!important}
 /* cabeçalho do caso só para ler: sem editar, sem marcar etapas; as abas Triagem | Julgamento ficam só como estado */
 html[data-hero-des] #gab .hp-des [data-hp-deted],html[data-hero-des] #gab .hp-des .hp-urgk,html[data-hero-des] #gab .hp-des .hp-sgf-pl,html[data-hero-des] #gab .hp-des .hp-vira2,html[data-hero-des] #gab .hp-des .hp-acod{display:none!important}
@@ -4517,3 +4517,17 @@ html[data-tema=escuro] :is(#urgd-app,#acd-app) .hd-chips li{background:#10222e;b
 html[data-hero-des] #gab .hp-des{pointer-events:auto}
 html[data-hero-des] #gab .hp-des .hp-etf2 select,html[data-hero-des] #gab .hp-des .hp-etf2 input,html[data-hero-des] #gab .hp-des .hp-tabs2,html[data-hero-des] #gab .hp-des .hp-st2{pointer-events:none}
 html[data-hero-des] #gab .hp-des textarea:placeholder-shown{display:none}
+
+/* 0.90.8 · Encaminhar para correção (desembargador.js › pintarCor): só no Processo, acima do rodapé, no desenho dos cartões hc */
+#hd-cor{position:fixed;left:10px;right:10px;bottom:calc(var(--hd-nav-h,78px) + 8px);z-index:40;display:flex;align-items:center;gap:10px;flex-wrap:wrap;padding:8px 10px;background:#fff;border:1px solid var(--p53-line,#d8d3c6);border-radius:8px;box-shadow:0 6px 18px rgba(32,59,57,.12);font:400 12px/1.3 var(--cmt-font,system-ui);color:var(--p53-ink,#203b39)}
+#hd-cor[hidden]{display:none}
+html:not([data-hero-des]) #hd-cor,body:not(:has(#panel-pront:not([hidden]))) #hd-cor{display:none}
+#hd-cor .hd-cor-ok{display:inline-grid;place-items:center;width:26px;height:26px;border:1px solid var(--p53-line,#d8d3c6);border-radius:6px;color:var(--p53-pet,#235a55);background:var(--p53-paper,#fbfaf5)}
+#hd-cor .hd-cor-t{display:flex;flex-direction:column;min-width:0;flex:1}
+#hd-cor .hd-cor-t b{font:600 9.5px var(--cmt-mono,ui-monospace,monospace);letter-spacing:.12em;text-transform:uppercase;color:var(--p53-gold,#a57829)}
+#hd-cor .hd-cor-t small{font:400 11px var(--cmt-mono,ui-monospace,monospace);color:var(--cmt-muted,#5b666a);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#hd-cor .hd-cor-b{appearance:none;border:1px solid var(--p53-pet,#235a55);background:var(--p53-pet,#235a55);color:#fff;border-radius:6px;padding:6px 10px;font:600 11.5px var(--cmt-font,system-ui);cursor:pointer}
+#hd-cor .hd-cor-b[disabled]{opacity:.6;cursor:default}
+#hd-cor .hd-cor-m{flex-basis:100%;margin:0;font-size:11px;color:var(--cmt-muted,#5b666a)}
+html[data-hero-des] #panel-pront .hp-des{padding-bottom:64px}
+html[data-tema=escuro] #hd-cor{background:#10222e;border-color:#24404f;color:#ebeff1}

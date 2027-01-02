@@ -1,6 +1,7 @@
 /* HERO · versão do Desembargador (1/1/2027, pedido do gestor)
    Para o perfil desembargador (login do Dr. Carlos Muta; o desenvolvedor vê assim pelo "ver como"), o rodapé fica só com
-   Deliberações e Diligências (como antes) e:
+   Deliberações e Diligências (como antes) e os abaixo. 0.90.8: a Correção saiu daqui e mora no painel dele no aplicativo
+   (/cmt/#cmt-correcao); com texto no editor do PJe aparece "Encaminhar para correção" (correcao-fundo.js leva o texto).
      Processo   · a ficha do processo compacta, numa aba só, com o que está preenchido (gabinete.js › hpFichaDes), sem editar
      Correção   · a de sempre (Revisão e Conformidade)
      Urgências  · as urgências atuais (pedidos não apreciados: tutelas, liminares, efeito suspensivo…), em que pé estão, e as chegadas com urgência
@@ -32,9 +33,9 @@
     if (on) h.dataset.heroDes = '1'; else delete h.dataset.heroDes;
     ['tab-urgd', 'tab-acd'].forEach(function (id) { var b = $(id); if (b) b.hidden = !on; });
     rotular('tab-pront', on ? 'Processo' : null, on ? 'Ficha do processo em tela' : null);
-    if (on) { lerUrg(false); }
+    if (on) { lerUrg(false); edLigar(); } else edDesligar();
     /* quem estava numa aba que saiu do rodapé volta ao Processo */
-    if (on) { var ab = document.querySelector('.nav [role=tab][aria-selected=true]'), ok = ['tab-pront', 'tab-min', 'tab-urgd', 'tab-acd', 'tab-cl', 'tab-dil'];
+    if (on) { var ab = document.querySelector('.nav [role=tab][aria-selected=true]'), ok = ['tab-pront', 'tab-urgd', 'tab-acd', 'tab-cl', 'tab-dil'];
       if (ab && ok.indexOf(ab.id) < 0 && window.MutaAbas && MutaAbas.ir) { try { MutaAbas.ir('pront'); } catch (e) {} } }
   }
 
@@ -117,11 +118,48 @@
       secao('hd-per', 'Perfil de entrada <em>' + (antes ? 'do mês anterior.' : 'do mês.') + '</em>', nP + pl(nP, ' entrada', ' entradas'), perfil + (cmp ? '<p class="gbn-vz">▲▼ diferença em relação ao mês anterior.</p>' : ''));
   }
 
+
+  /* ---------- Encaminhar para correção (0.90.8) ---------- */
+  var ED0 = null, edOn = false;
+  function edEstado() { var E = window.MutaEditor && MutaEditor.estado ? MutaEditor.estado() : null; return E && !E.erro && S(E.texto) ? E : null; }
+  function S(v) { return String(v == null ? '' : v).trim(); }
+  function edLigar() {
+    if (!window.MutaEditor) return;
+    if (!edOn) { edOn = true; if (!ED0) { ED0 = MutaEditor.automaticoLigado ? MutaEditor.automaticoLigado() : false; MutaEditor.ouvir(function () { pintarCor(); }); } if (MutaEditor.automatico) MutaEditor.automatico(true); }
+    pintarCor();
+  }
+  function edDesligar() { if (edOn && window.MutaEditor && MutaEditor.automatico && !ED0) MutaEditor.automatico(false); edOn = false; pintarCor(); }
+  function pintarCor(msg) {
+    var b = $('hd-cor'), E = ativo() ? edEstado() : null;
+    if (!E) { if (b) b.hidden = true; return; }
+    if (!b) { b = document.createElement('div'); b.id = 'hd-cor'; b.className = 'hd-cor'; b.setAttribute('role', 'region'); b.setAttribute('aria-label', 'Texto no editor do PJe'); document.body.appendChild(b); }
+    var n = (E.paragrafos || []).length, num = S(E.numero);
+    b.innerHTML = '<span class="hd-cor-ok" aria-hidden="true"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7"/></svg></span>' +
+      '<span class="hd-cor-t"><b>Texto no editor</b><small>' + esc((num ? num + ' · ' : '') + n + (n === 1 ? ' parágrafo' : ' parágrafos')) + '</small></span>' +
+      '<button type="button" class="hd-cor-b" data-hd-cor' + (msg === '…' ? ' disabled' : '') + '>' + (msg === '…' ? 'Abrindo…' : 'Encaminhar para correção') + ' <span aria-hidden="true">↗</span></button>' +
+      (msg && msg !== '…' ? '<p class="hd-cor-m">' + esc(msg) + '</p>' : '');
+    b.hidden = false;
+    var nv = document.querySelector('nav.nav') || document.querySelector('.nav'); if (nv) document.documentElement.style.setProperty('--hd-nav-h', Math.round(nv.getBoundingClientRect().height) + 'px');
+  }
+  function encaminhar() {
+    var E = edEstado(); if (!E) return;
+    var g = window.MutaGabinete, cnj = g && g.cnj ? g.cnj() : '', S0 = ses() || {};
+    var m = { tipo: 'hero-correcao-guardar', texto: E.texto, paragrafos: E.paragrafos, numero: E.numero, fonte: E.fonte, cnj: cnj, quem: S0.nome || S0.usuario || '' };
+    if (window.MUTA_PREVIA || !(window.chrome && chrome.runtime && chrome.runtime.sendMessage)) {
+      try { localStorage.setItem('hero-correcao-previa', JSON.stringify(Object.assign({ em: Date.now() }, m))); } catch (e) {}
+      window.open('/cmt/#cmt-correcao', '_blank'); pintarCor('Aberto numa aba nova (prévia).'); return;
+    }
+    pintarCor('…');
+    chrome.runtime.sendMessage(m).then(function (r) { pintarCor(r && r.ok ? 'Aberto no painel do aplicativo.' : 'Não abriu: ' + ((r && r.erro) || 'a HERO não respondeu')); },
+      function (e) { pintarCor('Não abriu: ' + ((e && e.message) || 'erro')); });
+  }
+  document.addEventListener('click', function (e) { var b = e.target.closest && e.target.closest('[data-hd-cor]'); if (b) { e.preventDefault(); encaminhar(); } });
+
   function abrir(n) { if (n === 'urgd') { pintarUrg(); lerUrg(false); } else if (n === 'acd') { pintarAc(); lerAc(false); } }
   /* o ↻ do cabeçalho relê tudo */
   document.addEventListener('click', function (e) { var b = e.target.closest && e.target.closest('[data-tu-atu]'); if (b && ativo()) { lerUrg(true); lerAc(true); } }, true);
   document.addEventListener('hero:perfil', aplicar);
   if (window.MutaSessao && MutaSessao.ouvir) MutaSessao.ouvir(function () { atual = null; aplicar(); });
   setTimeout(aplicar, 0);
-  window.MutaDes = { ativo: ativo, abrir: abrir, aplicar: aplicar, _D: D };
+  window.MutaDes = { ativo: ativo, abrir: abrir, aplicar: aplicar, cor: pintarCor, _D: D };
 })();

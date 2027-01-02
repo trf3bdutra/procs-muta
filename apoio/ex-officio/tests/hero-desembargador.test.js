@@ -14,12 +14,12 @@ test('painel.html carrega o módulo e tem as abas Urgências e Acervo', () => {
   assert.ok(h.indexOf('src="desembargador.js"') > h.indexOf('src="painel-gabinete.js"'));
 });
 
-test('o rodapé do Desembargador tira só Autos, Repertório, Calendário e Monitoramento', () => {
+test('o rodapé do Desembargador tira Autos, Correção, Repertório, Calendário e Monitoramento', () => {
   const c = ler('extensao/hero-design.css');
   const r = /html\[data-hero-des\] #tab-autos,[^{]*\{display:none!important\}/.exec(c);
   assert.ok(r, 'regra de ocultação');
-  for (const id of ['tab-autos', 'tab-acervo', 'tab-gab', 'tab-mon']) assert.match(r[0], new RegExp('#' + id + '\\b'));
-  for (const id of ['tab-min', 'tab-cl', 'tab-dil', 'tab-pront']) assert.doesNotMatch(r[0], new RegExp('#' + id + '\\b'));
+  for (const id of ['tab-autos', 'tab-min', 'tab-acervo', 'tab-gab', 'tab-mon']) assert.match(r[0], new RegExp('#' + id + '\\b'));
+  for (const id of ['tab-cl', 'tab-dil', 'tab-pront']) assert.doesNotMatch(r[0], new RegExp('#' + id + '\\b'));
   assert.match(c, /html:not\(\[data-hero-des\]\) #tab-urgd/);
 });
 
@@ -62,4 +62,27 @@ test('CSS do Gabinete copiado sem quebrar seletores com :is()', () => {
   const c = ler('extensao/hero-design.css');
   assert.doesNotMatch(c, /#urgd-app :is\(\.[\w-]+,#acd-app/);
   assert.match(c, /:is\(#panel-urgd,#panel-acd\)\{--gb-p:/);
+});
+
+test('0.90.8: Encaminhar para correção leva o texto do editor à Correção do /cmt, sem URL nem servidor', () => {
+  const d = ler('extensao/desembargador.js'), f = ler('extensao/correcao-fundo.js'), p = ler('extensao/ponte-site.js'), fu = ler('extensao/fundo.js'), h = ler('apoio/ex-officio/index.html');
+  assert.match(d, /Encaminhar para correção/); assert.match(d, /tipo: 'hero-correcao-guardar'/);
+  assert.match(fu, /importScripts\('correcao-fundo\.js'\)/);
+  assert.match(f, /chrome\.storage\.session/); assert.match(f, /URL_COR = 'https:\/\/gabinete-cmt\.com\/cmt\/#cmt-correcao'/);
+  assert.match(f, /if \(sender && sender\.tab\) return;/); assert.match(f, /SITE_RX\.test\(sender\.url\)/);
+  assert.doesNotMatch(f, /fetch\(/);
+  assert.match(p, /'hero-correcao-texto': 1/); assert.match(p, /hero-correcao-nova/);
+  assert.match(h, /id="cmt-p-cor"/); assert.match(h, /data-cmt-dock="cor"/); assert.match(h, /id="cmt-b-cor" data-cpn="cor"/);
+  assert.match(h, /MutaConformidadeMotor\.enxuto\(ps,/); assert.match(h, /\/extensao\/previa\/painel\/conformidade-motor\.js/);
+  assert.match(h, /ccPonte\('hero-correcao-texto'\)/);
+  const js = h.slice(h.indexOf('<script id="cmt-correcao-js">'), h.indexOf('</script>', h.indexOf('<script id="cmt-correcao-js">')));
+  assert.doesNotMatch(js, /method:\s*'POST'|\/api\//, 'a Correção do /cmt não grava');
+});
+
+test('celular: barra do alto sem Buscar e Atualizar, com o título da página aberta', () => {
+  const h = ler('apoio/ex-officio/index.html');
+  assert.match(h, /<style id="cmt-mobile-titulo">/);
+  assert.match(h, /#v-cmt \.cmt-hd2 #cmt-b-bus,html body #v-cmt \.cmt-hd2 #cmt-atu2\{display:none!important\}/);
+  assert.match(h, /function cmtHdTitulo\(open,aba,c,pnCor\)/); assert.match(h, /cmtHdTitulo\(open,aba,c,pnCor\);/);
+  assert.ok(h.indexOf('<style id="cmt-mobile-titulo">') < h.indexOf('</head>'));
 });
