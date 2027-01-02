@@ -2819,6 +2819,27 @@ html body #v-cmt .cmt-dr[data-t="a"] :is(#cmt-ass,#cmt-dv-p)>h2>i.nn,html body #
 #v-cmt .cmt-hd2-h .cmt-pt{cursor:pointer;border-radius:2px}
 #v-cmt .cmt-hd2-h .cmt-pt:hover,#v-cmt .cmt-hd2-h .cmt-pt:focus-visible{color:var(--er);outline:none}
 </style>
+<style id="cmt-cartao-delib">
+/* 1/1/2027: Para assinatura no cartão da análise (cmtCartaoDelib); no celular, as mesmas regras do cartão de #cmt-c-dv */
+#v-cmt #cmt-c-ass .cmt-an{padding:12px 16px;border-bottom:1px solid var(--el)}
+html body #v-cmt #cmt-lcol.cmt-del1 :is(#cmt-c-ass,#cmt-c-dv)>.cmt-an{padding:10px 6px!important}
+html body #v-cmt #cmt-c-ass:has(>.cmt-an){display:block!important;background:none!important;border:0!important;padding:0!important;box-shadow:none!important}
+#v-cmt .cmt-an.ass .cmt-an-k span{border-color:#cfc7ee;background:#f0eefa;color:#5a4a9e}
+#v-cmt .cmt-an.ass .cmt-an-k em.al{color:var(--er)}
+#v-cmt .cmt-an-ft button.sec,#v-cmt #cmt-c-dv .cmt-an-ft button.sec{background:var(--ew)!important;border-color:var(--el2)!important;color:var(--ei)!important}
+#v-cmt .cmt-an-ft button.pri[data-cas]{background:#5a4a9e!important;border-color:#5a4a9e!important;color:#fff!important}
+#v-cmt .cmt-an.ass .cmt-an-de{margin:4px 0 0;font-size:11.5px;color:var(--er)}
+@media(max-width:780px){
+html body #cmt-c-ass .cmt-an{background:#fff!important;border:1px solid var(--pdh-line)!important;border-radius:7px!important;box-shadow:none!important;padding:10px 12px!important;margin:0 0 8px!important}
+html body #cmt-c-ass .cmt-an-ft b{text-align:left!important;justify-content:flex-start!important;font:600 12px/1.4 var(--pdh-mono)!important;letter-spacing:.02em;color:var(--pdh-g)!important;text-decoration:none!important}
+html body #cmt-c-ass .cmt-an-k>span{display:inline-block!important;font:600 9px/1 var(--pdh-mono)!important;letter-spacing:.08em!important;text-transform:uppercase!important;color:var(--pdh-au)!important;background:#f6f1e4!important;border:1px solid color-mix(in srgb,var(--pdh-au) 30%,transparent)!important;border-radius:3px!important;padding:3px 6px!important;width:auto!important}
+html body #cmt-c-ass .cmt-an-t,html body #cmt-c-ass .cmt-an-rz{font:700 14px/1.3 Georgia,serif!important;color:var(--pdh-ink)!important;text-align:left!important}
+html body #cmt-c-ass .cmt-an-k time{font:500 9.5px/1.45 var(--pdh-mono)!important;letter-spacing:.04em;text-transform:uppercase;color:var(--pdh-mut)!important;text-align:left!important}
+html body #cmt-c-ass .cmt-an button{min-height:34px;border-radius:6px!important}
+html[data-theme=dark] #cmt-c-ass .cmt-an{background:#10222e!important;border-color:#24404f!important}
+ html body #cmt-ass .cmt-an.ass::before{content:none!important}
+}
+</style>
 </head>
 <body>
 <div id="entrada" hidden>
@@ -7815,6 +7836,20 @@ return '<ol class="cmt-stp" aria-label="Etapas da monocrática">'+
  /* as duas saídas da monocrática viram os próprios botões do cartão: devolver à equipe ou confirmar a assinatura */
  '<li class="ac dv"><button type="button" data-cdv="'+esc(x.cnj)+'" title="Devolver com apontamento para quem minutou" aria-label="Devolver '+esc(x.cnj)+'"><i>'+cmtSvg(CMTIC.dev,13)+'</i><b>Devolver</b><small>&nbsp;</small></button></li>'+
  '<li class="ac sp"><button type="button" data-cas="'+esc(x.cnj)+'" title="Confirmar que foi assinada no PJe'+(x.aguarda?' · aguarda '+cmtDiasTx(x.aguarda):'')+'" aria-label="Confirmar a assinatura de '+esc(x.cnj)+'"><i>'+cmtSvg(CMTICO.a,13)+'</i><b>Assinar</b><small>'+(x.aguarda!=null?esc(x.aguarda===0?'hoje':x.aguarda+' d'):'&nbsp;')+'</small></button></li></ol>';}
+/* 1/1/2027 (pedido do gestor): o que vai à deliberação tem um cartão só — a monocrática para assinar no mesmo desenho da dúvida e
+   do pedido (cmt-an): etiqueta do tipo, quem · quando, o título do caso, o número (abre a ficha) e as ações à direita; as etapas ficam no título */
+function cmtCartaoDelib(x){var u=x.urg,hj=((CMT.dados||{}).hoje)||'',atr=!!(x.prazo&&hj&&x.prazo<hj);
+var sub=x.titulo||x.assunto||x.julgamento||'Caso sem título na ficha';
+var dd=function(v){return v?br(v):'';},etp=['Minutada'+(x.dataMinuta?' em '+dd(x.dataMinuta):'')+(x.servidor?' por '+x.servidor:''),(x.dataCorrecao||x.corretor)?'corrigida'+(x.dataCorrecao?' em '+dd(x.dataCorrecao):'')+(x.corretor?' por '+x.corretor:''):'sem correção registrada',x.desde?'enviada em '+dd(x.desde):''].filter(Boolean).join(' · ');
+var qd=x.desde?(x.desde===hj?'hoje':br(x.desde)):'';
+var tg=(u?'<em class="al" title="'+esc([u.tipo,u.nivel].filter(Boolean).join(' · '))+'">urgência</em>':'')+(atr?'<em class="al" title="Prazo '+esc(br(x.prazo))+'">prazo passou</em>':x.prazo?'<em title="Prazo registrado para a monocrática">prazo '+esc(br(x.prazo).slice(0,5))+'</em>':'')+(x.meta?'<em>'+esc(x.meta)+'</em>':'');
+var nota=[x.atencao,x.notaAtencao,u&&u.obs].filter(Boolean).join(' · ');
+return '<article class="cmt-an ass'+(u?' u':'')+'" title="'+esc(etp)+'"><p class="cmt-an-k"><span>Para assinatura</span>'+tg+'<time>'+esc([x.servidor,qd].filter(Boolean).join(' · '))+'</time></p>'+
+ '<p class="cmt-an-t" title="'+esc([x.titulo&&x.assunto?x.assunto:'',x.classe,x.partes].filter(Boolean).join(' · '))+'">'+esc(sub)+'</p>'+
+ (nota?'<p class="cmt-an-de">'+esc(nota)+'</p>':'')+
+ '<div class="cmt-an-ft"><span title="'+esc(x.cnj)+'"><b class="cmt-cnjf" data-cfi="'+esc(x.cnj)+'" role="button" tabindex="0" title="Abrir a ficha completa do processo">'+esc(x.cnj)+'</b></span>'+
+ '<button type="button" class="sec" data-cdv="'+esc(x.cnj)+'" title="Devolver com apontamento para quem minutou">Devolver</button>'+
+ '<button type="button" class="pri" data-cas="'+esc(x.cnj)+'" title="Confirmar que foi assinada no PJe'+(x.aguarda?' · aguarda '+esc(cmtDiasTx(x.aguarda)):'')+'">Assinar</button></div></article>';}
 function cmtCartaoMono(x){var u=x.urg,hj=((CMT.dados||{}).hoje)||'',atr=!!(x.prazo&&hj&&x.prazo<hj);
 /* linha do caso no lugar do tipo de ato: o título da monocrática (prontuário) ou, sem ele, o assunto do acervo; partes na dica */
 var sub=x.titulo||x.assunto||x.julgamento||'Caso sem título na ficha',subT=[x.titulo&&x.assunto?x.assunto:'',x.classe,x.partes].filter(Boolean).join(' · ');
@@ -7848,7 +7883,7 @@ var fb=$('#cmt-fbar');if(fb){fb.hidden=(modo!=='fila'||!L.length);fb.innerHTML=L
 if(!al)return;
 if(!L.length){al.innerHTML='<p class="cmt-vazio">Nenhuma monocrática aguardando assinatura.</p>';if(ft)ft.innerHTML='';return;}
 if(modo==='lista'){
-al.innerHTML=L.map(cmtCartaoMono).join('');
+al.innerHTML=L.map(cmtCartaoDelib).join(''); /* 1/1/2027: o mesmo cartão das dúvidas e dos pedidos (cmtCartaoDelib); o antigo segue em cmtCartaoMono */
 if(ft)ft.innerHTML='';return;}
 var x=L[pos],meta=[x.item?'item '+x.item:'',x.servidor,x.corretor?'corrigido por '+x.corretor:''].filter(Boolean).join(' · ');
 al.innerHTML='<div class="cmt-fc-tg">'+(x.resultado?'<span class="cmt-tag ok">'+esc(x.resultado)+'</span>':'')+(x.meta?'<span class="cmt-tag mt">Meta</span>':'')+(x.urgente?'<span class="cmt-tag al">Urgente</span>':'')+(meta?'<span class="cmt-fc-m">'+esc(meta)+'</span>':'')+'</div>'+
